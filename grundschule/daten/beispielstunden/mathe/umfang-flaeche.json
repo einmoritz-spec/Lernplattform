@@ -356,20 +356,28 @@
    },
    "bs": [
     {
-     "typ": "punktfeld",
      "anw": "Lege Rechtecke mit 12 Stäbchen und zeichne sie. Ein Stäbchen ist eine Kästchenlänge.",
      "art": "karo",
-     "achse": "keine",
      "breite": 18,
      "hoehe": 10,
-     "k": "10"
+     "achse": "keine",
+     "k": "10",
+     "modus": "spiegeln",
+     "figurArt": "motiv",
+     "motiv": "",
+     "stufe": "mittel",
+     "typ": "punktfeld",
+     "motivName": "",
+     "figur": []
     },
     {
-     "typ": "text",
-     "text": "Trage jedes Gehege ein."
+     "text": "Trage jedes Gehege ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Gehege",
@@ -400,13 +408,19 @@
      "sp": 4,
      "kopf": true,
      "zh": 12,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist bei allen gleich? Was ist verschieden?",
+     "loesung": "Der Umfang ist immer 12 Stäbchen. Der Flächeninhalt ist verschieden: 5, 8 und 9 Kästchen.",
+     "niveau": 0,
      "z": 3,
-     "loesung": "Der Umfang ist immer 12 Stäbchen. Der Flächeninhalt ist verschieden: 5, 8 und 9 Kästchen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -420,34 +434,42 @@
    },
    "bs": [
     {
-     "typ": "richtigfalsch",
      "anw": "Kreuze an: richtig oder falsch?",
-     "niveau": 1,
-     "text": "Der Umfang beschreibt, wie lang der Rand ist. = r\nDer Flächeninhalt wird in Stäbchenlängen angegeben. = f\nFiguren mit gleichem Umfang sind immer gleich groß. = f\nDer Flächeninhalt sagt, wie viel Platz eine Fläche hat. = r"
+     "text": "Der Umfang beschreibt, wie lang der Rand ist. = r\nDer Flächeninhalt wird in Stäbchenlängen angegeben. = f\nFiguren mit gleichem Umfang sind immer gleich groß. = f\nDer Flächeninhalt sagt, wie viel Platz eine Fläche hat. = r",
+     "typ": "richtigfalsch",
+     "niveau": 1
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne zwei Rechtecke mit je 12 Kästchen Flächeninhalt. Wie lang ist jeweils der Umfang?",
+     "loesung": "Zum Beispiel 6 und 2: Umfang 16. 4 und 3: Umfang 14. 12 und 1: Umfang 26.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Zum Beispiel 6 und 2: Umfang 16. 4 und 3: Umfang 14. 12 und 1: Umfang 26."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "punktfeld",
      "anw": "Hier ist Platz für deine Rechtecke.",
-     "niveau": 2,
      "art": "karo",
-     "achse": "keine",
      "breite": 30,
      "hoehe": 10,
-     "k": "5"
+     "achse": "keine",
+     "k": "5",
+     "modus": "spiegeln",
+     "figurArt": "motiv",
+     "motiv": "",
+     "stufe": "mittel",
+     "typ": "punktfeld",
+     "niveau": 2,
+     "motivName": "",
+     "figur": []
     },
     {
-     "typ": "aufgabe",
      "anw": "Du hast 16 Stäbchen. Welches Rechteck bietet am meisten Platz? Probiere und begründe.",
+     "loesung": "Das Quadrat mit 4 und 4: 16 Kästchen. 7 und 1 hat nur 7, 6 und 2 hat 12, 5 und 3 hat 15 Kästchen.",
      "niveau": 3,
      "z": 5,
-     "loesung": "Das Quadrat mit 4 und 4: 16 Kästchen. 7 und 1 hat nur 7, 6 und 2 hat 12, 5 und 3 hat 15 Kästchen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

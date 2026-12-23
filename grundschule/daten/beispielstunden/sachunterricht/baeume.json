@@ -443,19 +443,20 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Bestimmungskarte",
      "text": "**Eiche:** Rand mit runden Buchten, Frucht: Eichel\n**Buche:** Blatt oval, Frucht: Buchecker\n**Ahorn:** Blatt wie eine Hand, Frucht wie ein Propeller\n**Birke:** kleines Blatt mit Zacken, Stamm weiß\n**Fichte:** einzelne Nadeln, Zapfen hängen\n**Kiefer:** immer zwei lange Nadeln zusammen",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bildwort",
      "anw": "Welcher Baum ist es? Schreibe den Namen unter das Bild.",
      "sym": [
       "schreiben"
      ],
      "satz": "sb-baeume-blaetter",
      "modus": "beschriften",
+     "n": 6,
      "items": [
       "sachunterricht/baeume/ahorn-blatt",
       "sachunterricht/baeume/fichte-blatt",
@@ -464,19 +465,112 @@
       "sachunterricht/baeume/kiefer-blatt",
       "sachunterricht/baeume/buche-blatt"
      ],
-     "n": 6,
      "fest": true,
+     "artikel": false,
      "speicher": false,
+     "luecken": "vokale",
+     "kart": "paare",
      "gr": 28,
+     "gross": "normal",
      "spalten": "3",
-     "zeilen": 1
+     "anordnung": "oben",
+     "lage": "unter",
+     "zeilen": 1,
+     "wahlen": 3,
+     "wortPos": "unten",
+     "rahmen": true,
+     "name": true,
+     "typ": "bildwort",
+     "mix": [
+      0.650048929109591,
+      0.9439786488076928,
+      0.753492789661506,
+      0.46725579113202165,
+      0.8800326148593668,
+      0.7286311291230055,
+      0.2473749925521529,
+      0.08993341892335471,
+      0.6801710666410186,
+      0.7717010244745539,
+      0.5306768052232965,
+      0.6206008123223774,
+      0.6462143749450178,
+      0.34064360559089135,
+      0.7422175911332668,
+      0.22674135224451997,
+      0.09281020898749892,
+      0.6715733951312756,
+      0.39854090246656704,
+      0.5960121524019163,
+      0.10380299510002833,
+      0.32112995450246395,
+      0.9535269146090963,
+      0.20096727956156724,
+      0.7437287161783495,
+      0.31870074633853185,
+      0.22457673237436426,
+      0.7246904082566175,
+      0.8067350320951294,
+      0.8070213202076346,
+      0.16259939034657211,
+      0.8654191132241706,
+      0.4056839595146713,
+      0.34377270961378426,
+      0.6673504322552267,
+      0.8258723632283141,
+      0.892027572825384,
+      0.584260167230008,
+      0.07814783232315137,
+      0.012287486598141162
+     ],
+     "abl": {
+      "sachunterricht/baeume/ahorn-blatt": [
+       "sachunterricht/baeume/douglasie-blatt",
+       "sachunterricht/baeume/kirsche-blatt",
+       "sachunterricht/baeume/tanne-blatt"
+      ],
+      "sachunterricht/baeume/fichte-blatt": [
+       "sachunterricht/baeume/douglasie-blatt",
+       "sachunterricht/baeume/tanne-blatt",
+       "sachunterricht/baeume/ahorn-blatt"
+      ],
+      "sachunterricht/baeume/eiche-blatt": [
+       "sachunterricht/baeume/laerche-blatt",
+       "sachunterricht/baeume/fichte-blatt",
+       "sachunterricht/baeume/eberesche-blatt"
+      ],
+      "sachunterricht/baeume/birke-blatt": [
+       "sachunterricht/baeume/linde-blatt",
+       "sachunterricht/baeume/tanne-blatt",
+       "sachunterricht/baeume/eberesche-blatt"
+      ],
+      "sachunterricht/baeume/kiefer-blatt": [
+       "sachunterricht/baeume/ahorn-blatt",
+       "sachunterricht/baeume/buche-blatt",
+       "sachunterricht/baeume/kirsche-blatt"
+      ],
+      "sachunterricht/baeume/buche-blatt": [
+       "sachunterricht/baeume/tanne-blatt",
+       "sachunterricht/baeume/kiefer-blatt",
+       "sachunterricht/baeume/birke-blatt"
+      ]
+     },
+     "pos": {
+      "sachunterricht/baeume/ahorn-blatt": 0.6101733538682942,
+      "sachunterricht/baeume/fichte-blatt": 0.5893965758057753,
+      "sachunterricht/baeume/eiche-blatt": 0.46189655287818665,
+      "sachunterricht/baeume/birke-blatt": 0.34455680621312323,
+      "sachunterricht/baeume/kiefer-blatt": 0.20127422743925538,
+      "sachunterricht/baeume/buche-blatt": 0.23637936138789084
+     }
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche zwei Bäume sind Nadelbäume?",
+     "loesung": "Fichte und Kiefer",
      "niveau": 1,
      "z": 1,
-     "loesung": "Fichte und Kiefer"
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -490,11 +584,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Lege ein Blatt unter das Papier. Reibe mit der Kreide darüber."
+     "text": "Lege ein Blatt unter das Papier. Reibe mit der Kreide darüber.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -503,10 +599,14 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 62
+     "zh": 62,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Mein Blatt",
@@ -532,26 +632,33 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "zh": 9
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Woran erkennst du deinen Baum? Schreibe einen Satz.",
+     "loesung": "Zum Beispiel: Die Eiche erkenne ich an den runden Buchten.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Zum Beispiel: Die Eiche erkenne ich an den runden Buchten."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche mit einem Partnerkind. Was ist an euren Blättern verschieden?",
+     "loesung": "Zum Beispiel: Mein Blatt hat Buchten, das andere hat Zacken.",
      "niveau": 3,
      "z": 1,
-     "loesung": "Zum Beispiel: Mein Blatt hat Buchten, das andere hat Zacken."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut kann ich meinen Baum erkennen:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   }

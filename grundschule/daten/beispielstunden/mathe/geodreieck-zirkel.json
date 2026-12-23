@@ -307,37 +307,46 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Prüfe jedes Kreuz mit der Nulllinie deines Geodreiecks.",
+     "loesung": "",
      "niveau": 1,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%2056%22%20width%3D%22720%22%20height%3D%22224%22%3E%3Cline%20x1%3D%225.00%22%20y1%3D%2232.00%22%20x2%3D%2241.00%22%20y2%3D%2232.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2223.00%22%20y1%3D%2250.00%22%20x2%3D%2223.00%22%20y2%3D%2214.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%223%22%20y%3D%229%22%20font-family%3D%22sans-serif%22%20font-size%3D%228%22%20fill%3D%22%231d2733%22%3EA%3C/text%3E%3Cline%20x1%3D%2250.00%22%20y1%3D%2232.00%22%20x2%3D%2286.00%22%20y2%3D%2232.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2264.26%22%20y1%3D%2249.61%22%20x2%3D%2271.74%22%20y2%3D%2214.39%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2248%22%20y%3D%229%22%20font-family%3D%22sans-serif%22%20font-size%3D%228%22%20fill%3D%22%231d2733%22%3EB%3C/text%3E%3Cline%20x1%3D%2298.26%22%20y1%3D%2242.32%22%20x2%3D%22127.74%22%20y2%3D%2221.68%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22123.32%22%20y1%3D%2246.74%22%20x2%3D%22102.68%22%20y2%3D%2217.26%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2293%22%20y%3D%229%22%20font-family%3D%22sans-serif%22%20font-size%3D%228%22%20fill%3D%22%231d2733%22%3EC%3C/text%3E%3Cline%20x1%3D%22141.09%22%20y1%3D%2225.84%22%20x2%3D%22174.91%22%20y2%3D%2238.16%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22154.87%22%20y1%3D%2249.73%22%20x2%3D%22161.13%22%20y2%3D%2214.27%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22138%22%20y%3D%229%22%20font-family%3D%22sans-serif%22%20font-size%3D%228%22%20fill%3D%22%231d2733%22%3ED%3C/text%3E%3C/svg%3E",
      "ratio": 0.3111,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Senkrecht sind die Kreuze:",
+     "loesung": "A und C. B und D sind nicht senkrecht.",
      "niveau": 1,
      "z": 2,
-     "loesung": "A und C. B und D sind nicht senkrecht."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne durch jeden roten Punkt eine Senkrechte zur Geraden. Markiere einen rechten Winkel.",
+     "loesung": "",
      "niveau": 2,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%2090%22%20width%3D%22720%22%20height%3D%22360%22%3E%3Cline%20x1%3D%227.00%22%20y1%3D%2245.00%22%20x2%3D%2253.00%22%20y2%3D%2245.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2245%22%20r%3D%221.4%22%20fill%3D%22%23d33%22/%3E%3Ctext%20x%3D%226%22%20y%3D%228%22%20font-family%3D%22sans-serif%22%20font-size%3D%227%22%20fill%3D%22%231d2733%22%3Ed%3C/text%3E%3Cline%20x1%3D%2269.15%22%20y1%3D%2254.72%22%20x2%3D%22110.85%22%20y2%3D%2235.28%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2245%22%20r%3D%221.4%22%20fill%3D%22%23d33%22/%3E%3Ctext%20x%3D%2266%22%20y%3D%228%22%20font-family%3D%22sans-serif%22%20font-size%3D%227%22%20fill%3D%22%231d2733%22%3Ee%3C/text%3E%3Cline%20x1%3D%22138.50%22%20y1%3D%2264.92%22%20x2%3D%22161.50%22%20y2%3D%2225.08%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2245%22%20r%3D%221.4%22%20fill%3D%22%23d33%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%228%22%20font-family%3D%22sans-serif%22%20font-size%3D%227%22%20fill%3D%22%231d2733%22%3Ef%3C/text%3E%3C/svg%3E",
      "ratio": 0.5,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -350,39 +359,45 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Zeichne eine Parallele zur Geraden g mit 2 cm Abstand.",
+     "loesung": "",
      "niveau": 2,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%2060%22%20width%3D%22720%22%20height%3D%22240%22%3E%3Cline%20x1%3D%2221.53%22%20y1%3D%2250.55%22%20x2%3D%22158.47%22%20y2%3D%2221.45%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%228%22%20y%3D%2257%22%20font-family%3D%22sans-serif%22%20font-size%3D%227%22%20fill%3D%22%231d2733%22%3Eg%3C/text%3E%3C/svg%3E",
      "ratio": 0.3333,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne ein Rechteck: 6 cm lang und 4 cm breit. Nutze die Nulllinie für jede Ecke.",
+     "loesung": "",
      "niveau": 3,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "abstand",
-     "h": 75
+     "h": 75,
+     "typ": "abstand"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne zwei Kreuze: eines senkrecht, eines nur fast. Dein Nachbarkind prüft.",
+     "loesung": "",
      "niveau": 3,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "abstand",
-     "h": 35
+     "h": 35,
+     "typ": "abstand"
     }
    ]
   }

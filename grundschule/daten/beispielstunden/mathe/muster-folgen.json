@@ -372,11 +372,12 @@
    },
    "bs": [
     {
-     "typ": "muster",
      "anw": "Kreise ein, was sich wiederholt. Male weiter.",
-     "niveau": 1,
      "modus": "formen",
      "n": 3,
+     "wachs": "treppe",
+     "typ": "muster",
+     "niveau": 1,
      "reihen": [
       {
        "kern": "AB",
@@ -424,11 +425,12 @@
      ]
     },
     {
-     "typ": "muster",
      "anw": "Schwerer: Kreise ein und male weiter.",
-     "niveau": 2,
      "modus": "formen",
      "n": 2,
+     "wachs": "treppe",
+     "typ": "muster",
+     "niveau": 2,
      "reihen": [
       {
        "kern": "AABB",
@@ -463,9 +465,6 @@
      ]
     },
     {
-     "typ": "tabelle",
-     "anw": "Male nur das Stück, das sich wiederholt: aus Reihe 1, 2 und 3.",
-     "niveau": 1,
      "zellen": [
       [
        "Reihe 1",
@@ -492,9 +491,15 @@
      "zl": 3,
      "sp": 5,
      "kopf": false,
-     "kopfSp": true,
+     "zh": 20,
      "align": "mitte",
-     "zh": 20
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Male nur das Stück, das sich wiederholt: aus Reihe 1, 2 und 3.",
+     "niveau": 1,
+     "kopfSp": true
     }
    ]
   },
@@ -513,9 +518,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Ein Zeichen passt nicht. Kreise es ein.",
-     "niveau": 2,
      "zellen": [
       [
        "●",
@@ -551,24 +553,32 @@
      "zl": 3,
      "sp": 8,
      "kopf": false,
+     "zh": 14,
      "align": "mitte",
-     "zh": 14
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Ein Zeichen passt nicht. Kreise es ein.",
+     "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Welches Zeichen muss dort stehen? Male es auf die Linie.",
+     "loesung": "Reihe 1: ■ an Platz 6. Reihe 2: ▲ an Platz 8. Reihe 3: ■ an Platz 7.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Reihe 1: ■ an Platz 6. Reihe 2: ▲ an Platz 8. Reihe 3: ■ an Platz 7."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde ein schweres Muster. Lege es zuerst mit Plättchen, dann male es.",
+     "loesung": "",
      "niveau": 3,
-     "z": 0
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -596,7 +606,12 @@
      "zl": 2,
      "sp": 9,
      "kopf": false,
-     "zh": 18
+     "zh": 18,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -616,8 +631,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Male dein Muster. Lass die letzten Felder leer.",
      "zellen": [
       [
        "",
@@ -633,10 +646,15 @@
      "zl": 1,
      "sp": 8,
      "kopf": false,
-     "zh": 22
+     "zh": 22,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Male dein Muster. Lass die letzten Felder leer."
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -652,10 +670,14 @@
      "zl": 1,
      "sp": 8,
      "kopf": false,
-     "zh": 22
+     "zh": 22,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -671,10 +693,14 @@
      "zl": 1,
      "sp": 8,
      "kopf": false,
-     "zh": 22
+     "zh": 22,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -690,10 +716,14 @@
      "zl": 1,
      "sp": 8,
      "kopf": false,
-     "zh": 22
+     "zh": 22,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -709,10 +739,14 @@
      "zl": 1,
      "sp": 8,
      "kopf": false,
-     "zh": 22
+     "zh": 22,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -728,7 +762,12 @@
      "zl": 1,
      "sp": 8,
      "kopf": false,
-     "zh": 22
+     "zh": 22,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

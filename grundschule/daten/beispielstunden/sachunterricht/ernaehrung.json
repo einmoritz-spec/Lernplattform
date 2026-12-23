@@ -303,19 +303,17 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Zum Frühstück gehören",
+     "text": "Brot oder Flocken · Obst oder Gemüse · Milch oder Milchprodukt · ein Getränk",
      "stil": "info",
-     "text": "Brot oder Flocken · Obst oder Gemüse · Milch oder Milchprodukt · ein Getränk"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "gruppen",
      "anw": "Wohin gehört das? Kreuze an.",
      "vorlage": "eigen",
      "modus": "tabelle",
      "n": 8,
-     "eigenSpalten": "Brot oder Flocken, Obst oder Gemüse, Milchprodukt, Getränk",
-     "eigenItems": "Vollkornbrot = 1\nApfel = 2\nKäse = 3\nWasser = 4\nHaferflocken = 1\nGurke = 2\nNaturjoghurt = 3\nungesüßter Tee = 4",
      "items": [
       [
        "Vollkornbrot",
@@ -349,14 +347,19 @@
        "ungesüßter Tee",
        3
       ]
-     ]
+     ],
+     "eigenSpalten": "Brot oder Flocken, Obst oder Gemüse, Milchprodukt, Getränk",
+     "eigenItems": "Vollkornbrot = 1\nApfel = 2\nKäse = 3\nWasser = 4\nHaferflocken = 1\nGurke = 2\nNaturjoghurt = 3\nungesüßter Tee = 4",
+     "typ": "gruppen",
+     "lin": "4"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ist Milch ein Getränk zum Durstlöschen? Schreibe ja oder nein.",
+     "loesung": "nein, Milch ist ein Milchprodukt",
      "niveau": 1,
      "z": 1,
-     "loesung": "nein, Milch ist ein Milchprodukt"
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -370,18 +373,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Was ist in der Dose? Kreuze an.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "zl": 4,
-     "sp": 5,
-     "kopf": true,
-     "kopfSp": true,
-     "zh": 13,
-     "breiten": "inhalt",
      "zellen": [
       [
        "Dose",
@@ -411,28 +410,41 @@
        "",
        ""
       ]
-     ]
+     ],
+     "zl": 4,
+     "sp": 5,
+     "kopf": true,
+     "zh": 13,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Was fehlt in Dose 1, 2 und 3? Schreibe oder male.",
+     "loesung": "Dose 1: Obst oder Gemüse. Dose 2: Brot oder Flocken. Dose 3: ein Getränk.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Dose 1: Obst oder Gemüse. Dose 2: Brot oder Flocken. Dose 3: ein Getränk."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Womit kannst du Dose 1 ergänzen? Schreibe einen Satz.",
+     "loesung": "Zum Beispiel: Ich lege einen Apfel dazu.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Zum Beispiel: Ich lege einen Apfel dazu."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stelle ein Frühstück mit allen vier Bausteinen zusammen. Warum passt es zu dir?",
+     "loesung": "Zum Beispiel: Haferflocken, Joghurt, Banane und Wasser. Es schmeckt mir und hat alle Bausteine.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Haferflocken, Joghurt, Banane und Wasser. Es schmeckt mir und hat alle Bausteine."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

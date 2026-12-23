@@ -434,12 +434,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**Station 1:** Schätze zuerst. Wiege dann.",
-     "gr": "normal"
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Gegenstand",
@@ -470,17 +471,22 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 12,
      "align": "mitte",
-     "zh": 12
-    },
-    {
-     "typ": "text",
-     "text": "**Station 2:** Finde mit der Balkenwaage.",
-     "gr": "normal"
-    },
-    {
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**Station 2:** Finde mit der Balkenwaage.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "zellen": [
       [
        "So schwer wie",
@@ -498,17 +504,22 @@
      "zl": 3,
      "sp": 2,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 13,
      "align": "mitte",
-     "zh": 13
-    },
-    {
-     "typ": "text",
-     "text": "**Station 3:** Vergleiche an der Bügelwaage.",
-     "gr": "normal"
-    },
-    {
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**Station 3:** Vergleiche an der Bügelwaage.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "zellen": [
       [
        "Paar",
@@ -529,16 +540,21 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 13,
      "align": "mitte",
-     "zh": 13
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Findest du ein Paar, bei dem das Kleine schwerer ist? Schreibe es auf.",
+     "loesung": "Zum Beispiel: Der Stein ist kleiner als der Schwamm, aber schwerer. Die Kartoffel ist kleiner als der Ballon, aber schwerer.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zum Beispiel: Der Stein ist kleiner als der Schwamm, aber schwerer. Die Kartoffel ist kleiner als der Ballon, aber schwerer."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -558,30 +574,33 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Station 1: Schätzen und Wiegen (9 Minuten)",
+     "text": "1. Jedes Kind schätzt leise und schreibt auf.\n2. Stellt die Küchenwaage auf 0.\n3. Wiegt die vier Dinge und tragt ein.",
      "stil": "rahmen",
-     "text": "1. Jedes Kind schätzt leise und schreibt auf.\n2. Stellt die Küchenwaage auf 0.\n3. Wiegt die vier Dinge und tragt ein."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Station 2: Balkenwaage (9 Minuten)",
+     "text": "1. Legt die Schokolade in eine Schale und 100 g in die andere.\n2. Sucht Dinge, die so schwer wie 100 g sind.\n3. Sucht Dinge für 1 kg. Beginnt mit dem größten Stück.",
      "stil": "rahmen",
-     "text": "1. Legt die Schokolade in eine Schale und 100 g in die andere.\n2. Sucht Dinge, die so schwer wie 100 g sind.\n3. Sucht Dinge für 1 kg. Beginnt mit dem größten Stück."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Station 3: Groß oder schwer? (9 Minuten)",
+     "text": "1. Schätzt: Was ist schwerer?\n2. Hängt beide Dinge in die Tüten am Bügel.\n3. Schreibt auf, was größer und was schwerer ist.",
      "stil": "rahmen",
-     "text": "1. Schätzt: Was ist schwerer?\n2. Hängt beide Dinge in die Tüten am Bügel.\n3. Schreibt auf, was größer und was schwerer ist."
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -595,11 +614,23 @@
    },
    "bs": [
     {
-     "typ": "paeckchen",
      "anw": "Wandle um.",
-     "niveau": 1,
+     "aufbau": "zufall",
      "art": "gewicht",
+     "n": 12,
      "sp": 2,
+     "form": "linie",
+     "reihe": 0,
+     "eigene": "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13",
+     "op": "+",
+     "muster": "erster",
+     "bis": "20",
+     "schritt": "1",
+     "pk": 3,
+     "frage": false,
+     "fz": 2,
+     "typ": "paeckchen",
+     "niveau": 1,
      "items": [
       {
        "t": "1 kg = {} g",
@@ -640,11 +671,23 @@
      ]
     },
     {
-     "typ": "paeckchen",
      "anw": "Wandle um.",
-     "niveau": 2,
+     "aufbau": "zufall",
      "art": "gewicht",
+     "n": 12,
      "sp": 2,
+     "form": "linie",
+     "reihe": 0,
+     "eigene": "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13",
+     "op": "+",
+     "muster": "erster",
+     "bis": "20",
+     "schritt": "1",
+     "pk": 3,
+     "frage": false,
+     "fz": 2,
+     "typ": "paeckchen",
+     "niveau": 2,
      "items": [
       {
        "t": "2 kg 350 g = {} g",
@@ -675,23 +718,25 @@
      ]
     },
     {
-     "typ": "ablesen",
      "anw": "Wie viel Gramm zeigt die Waage?",
-     "niveau": 2,
      "geraet": "waage",
      "modus": "ablesen",
+     "n": 4,
      "items": [
       300,
       750,
       450
-     ]
+     ],
+     "typ": "ablesen",
+     "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Schwein wiegt 350 kg, eine Kuh 600 kg. Passen beide auf eine Waage, die 1 t trägt? Rechne und erkläre.",
+     "loesung": "350 kg + 600 kg = 950 kg. 1 t sind 1000 kg. 950 kg sind weniger, die beiden passen auf die Waage.",
      "niveau": 3,
      "z": 3,
-     "loesung": "350 kg + 600 kg = 950 kg. 1 t sind 1000 kg. 950 kg sind weniger, die beiden passen auf die Waage."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

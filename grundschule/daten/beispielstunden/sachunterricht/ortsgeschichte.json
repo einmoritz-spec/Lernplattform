@@ -388,39 +388,45 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20300%22%20fill%3D%22none%22%20stroke%3D%22%231f2a33%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20font-family%3D%22sans-serif%22%3E%3Cpath%20d%3D%22M10%20270H590%22/%3E%3Cpath%20d%3D%22M170%20270V120L320%2030L470%20120V270Z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M155%20130L320%2030L485%20130%22%20stroke-width%3D%227%22/%3E%3Cpath%20d%3D%22M170%20140H470M245%20140V270M395%20140V270M170%20205H245M395%20205H470M170%20140L245%20205M470%20140L395%20205%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22190%22%20y%3D%22155%22%20width%3D%2240%22%20height%3D%2236%22%20fill%3D%22%23dde3e8%22/%3E%3Crect%20x%3D%22410%22%20y%3D%22155%22%20width%3D%2240%22%20height%3D%2236%22%20fill%3D%22%23dde3e8%22/%3E%3Crect%20x%3D%22300%22%20y%3D%2280%22%20width%3D%2240%22%20height%3D%2236%22%20fill%3D%22%23dde3e8%22/%3E%3Cpath%20d%3D%22M285%20270V212Q285%20188%20320%20188Q355%20188%20355%20212V270Z%22%20fill%3D%22%23dde3e8%22/%3E%3Crect%20x%3D%22272%22%20y%3D%22148%22%20width%3D%2296%22%20height%3D%2232%22%20rx%3D%224%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%22320%22%20y%3D%22173%22%20text-anchor%3D%22middle%22%20font-size%3D%2227%22%20font-weight%3D%22bold%22%20fill%3D%22%231f2a33%22%20stroke%3D%22none%22%3E1787%3C/text%3E%3Cpath%20d%3D%22M75%20270V80%22%20stroke-width%3D%225%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2250%22%20width%3D%22140%22%20height%3D%2240%22%20rx%3D%225%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2278%22%20text-anchor%3D%22middle%22%20font-size%3D%2224%22%20fill%3D%22%231f2a33%22%20stroke%3D%22none%22%3EM%C3%BChlgasse%3C/text%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22228%22%20r%3D%2240%22%20fill%3D%22%23cfd5da%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22228%22%20r%3D%2210%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M520%20188V218M520%20238V268M480%20228H510M530%20228H560%22%20stroke-width%3D%222%22/%3E%3C/svg%3E",
      "ratio": 0.5,
      "breite": 66,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was siehst du? Schreibe zwei Dinge auf, auf die du zeigen kannst.",
+     "loesung": "Über der Tür steht 1787. Die Straße heißt Mühlgasse. An der Seite lehnt ein runder Stein.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Über der Tür steht 1787. Die Straße heißt Mühlgasse. An der Seite lehnt ein runder Stein."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was vermutest du? Schreibe: Ich vermute, dass …",
+     "loesung": "Ich vermute, dass hier früher eine Mühle war und das Haus 1787 gebaut wurde.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Ich vermute, dass hier früher eine Mühle war und das Haus 1787 gebaut wurde."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Jahre ist 1787 ungefähr her? Rechne oder zähle am Zeitstrahl.",
+     "loesung": "Ungefähr 240 Jahre.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Ungefähr 240 Jahre."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie kannst du deine Vermutung nachprüfen?",
+     "loesung": "Zum Beispiel in einer Chronik nachlesen, ein altes Ansichtsbild suchen oder ältere Menschen fragen.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel in einer Chronik nachlesen, ein altes Ansichtsbild suchen oder ältere Menschen fragen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -434,11 +440,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Unsere Gruppe:"
+     "text": "Unsere Gruppe:",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unsere Spur (zeichnen, benennen)",
@@ -449,10 +457,15 @@
      ],
      "zl": 1,
      "sp": 4,
-     "kopf": true
+     "kopf": true,
+     "zh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "1",
@@ -477,6 +490,11 @@
      "sp": 4,
      "kopf": false,
      "zh": 58,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "oben"
     }
    ]
@@ -491,7 +509,6 @@
    },
    "bs": [
     {
-     "typ": "zuordnen",
      "anw": "Wo findest du eine Antwort? Verbinde.",
      "text": "Wie sah der Platz früher aus? = altes Ansichtsbild\nWie haben Oma und Opa hier gespielt? = Oma und Opa fragen\nWann wurde das Denkmal errichtet? = Inschrift lesen\nWas geschah vor sehr langer Zeit im Ort? = Chronik\nWelche alten Dinge gab es hier? = Stadtmuseum",
      "reihe": [
@@ -500,34 +517,39 @@
       4,
       2,
       1
-     ]
+     ],
+     "typ": "zuordnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Forscherfrage:",
+     "loesung": "Zum Beispiel: War in der Mühlgasse früher eine Mühle?",
      "niveau": 1,
      "z": 2,
-     "loesung": "Zum Beispiel: War in der Mühlgasse früher eine Mühle?"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Diese Quelle nutzen wir, weil …",
+     "loesung": "Zum Beispiel: Wir lesen in der Chronik, weil dort Ereignisse aus der Geschichte des Ortes stehen.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: Wir lesen in der Chronik, weil dort Ereignisse aus der Geschichte des Ortes stehen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Ortsnamen erzählen oft etwas",
      "text": "…dorf: eine Endung aus dem Mittelalter\n…rode oder …reut: Hier wurde Wald gerodet.\n…leben: vererbter Besitz, Erbe",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Findet einen Ortsnamen aus eurer Nähe mit so einer Endung. Was könnte er erzählen?",
+     "loesung": "Zum Beispiel: Ein Ort auf …rode. Dort wurde vermutlich Wald gerodet.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Ein Ort auf …rode. Dort wurde vermutlich Wald gerodet."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

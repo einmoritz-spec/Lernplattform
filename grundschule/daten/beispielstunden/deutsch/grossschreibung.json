@@ -325,13 +325,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Wortkasten",
      "text": "dunkle · große · kleine · riesige · plötzliche · stille · echte · laute",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stufe",
@@ -361,21 +361,28 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 14
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ergänze den Merksatz: Ein Wort schreibe ich groß, wenn …",
      "loesung": "… ich davor ein passendes Wort setzen kann und das Wort am Ende bleibt, zum Beispiel die große Angst.",
+     "niveau": 1,
      "z": 2,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Setze große vor rund in „Der Ball ist rund.“ Passt das? Was folgt daraus?",
      "loesung": "Nein. „Der Ball ist große rund“ geht nicht. Darum schreibe ich rund klein.",
+     "niveau": 2,
      "z": 2,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -388,10 +395,16 @@
    },
    "bs": [
     {
-     "typ": "treppensatz",
-     "art": "gross",
      "anw": "Setze das Testwort davor. Kreuze an und schreibe das Wort richtig.",
-     "text": "Tim hat *Angst* vor dem Gewitter.\nDer Hund will *laufen*.\nWir haben *Glück*.\nDie Wolke ist *grau*.\nMia hat *Durst*."
+     "sym": [
+      "schreiben",
+      "forschen"
+     ],
+     "art": "gross",
+     "satz": "katze",
+     "eigen": "Das Kind | malt | ein Bild",
+     "text": "Tim hat *Angst* vor dem Gewitter.\nDer Hund will *laufen*.\nWir haben *Glück*.\nDie Wolke ist *grau*.\nMia hat *Durst*.",
+     "typ": "treppensatz"
     }
    ]
   },
@@ -404,17 +417,24 @@
    },
    "bs": [
     {
-     "typ": "treppensatz",
-     "art": "gross",
      "anw": "Setze das Testwort davor. Kreuze an und schreibe das Wort richtig.",
-     "text": "Ben macht mir eine *Freude*.\nPaul zeigt *Mut*.\nDas *Lachen* steckt alle an.\nDer Ball ist *rund*.\nIm Wald ist *Ruhe*.\nIch habe *Sehnsucht* nach Oma.\nWir wollen *rennen*."
+     "sym": [
+      "schreiben",
+      "forschen"
+     ],
+     "art": "gross",
+     "satz": "katze",
+     "eigen": "Das Kind | malt | ein Bild",
+     "text": "Ben macht mir eine *Freude*.\nPaul zeigt *Mut*.\nDas *Lachen* steckt alle an.\nDer Ball ist *rund*.\nIm Wald ist *Ruhe*.\nIch habe *Sehnsucht* nach Oma.\nWir wollen *rennen*.",
+     "typ": "treppensatz"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe selbst einen Satz mit einem Gefühl. Zeige die Probe.",
      "loesung": "Zum Beispiel: Lea hat Wut. Sie hat große Wut.",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -387,18 +387,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Reibe ein Blatt. Zeichne es. Kreise ein, was passt."
+     "text": "Reibe ein Blatt. Zeichne es. Kreise ein, was passt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
-     "zl": 5,
-     "sp": 3,
-     "kopf": true,
-     "kopfSp": true,
-     "zh": 27,
-     "align": "mitte",
-     "farbe": "gruen",
      "zellen": [
       [
        "Kraut",
@@ -425,14 +420,25 @@
        "",
        "schmal / rund\nfrisch / würzig\nweich / hart"
       ]
-     ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 27,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Profis: Vergleiche zwei Kräuter.",
+     "loesung": "Rosmarin hat schmale Blätter. Salbei hat breitere Blätter.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Rosmarin hat schmale Blätter. Salbei hat breitere Blätter."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -446,13 +452,13 @@
    },
    "bs": [
     {
-     "typ": "bildwort",
      "anw": "Schreibe den Namen unter das Bild.",
      "sym": [
       "schreiben"
      ],
      "satz": "sb-kraeuter-wildpflanzen-kuechenkraeuter",
      "modus": "beschriften",
+     "n": 4,
      "items": [
       "schulgarten/fibel/pfefferminze",
       "schulgarten/fibel/salbei",
@@ -460,11 +466,21 @@
       "schulgarten/fibel/thymian"
      ],
      "fest": true,
-     "n": 4,
-     "gr": 44,
-     "spalten": "2",
-     "speicher": true,
      "artikel": false,
+     "speicher": true,
+     "luecken": "vokale",
+     "kart": "paare",
+     "gr": 44,
+     "gross": "normal",
+     "spalten": "2",
+     "anordnung": "oben",
+     "lage": "unter",
+     "zeilen": 1,
+     "wahlen": 3,
+     "wortPos": "unten",
+     "rahmen": true,
+     "name": true,
+     "typ": "bildwort",
      "mix": [
       0.1134020618556701,
       0.4948453608247423,
@@ -506,19 +522,50 @@
       0.2268041237113402,
       0.6082474226804123,
       0.9896907216494846
-     ]
+     ],
+     "abl": {
+      "schulgarten/fibel/pfefferminze": [
+       "schulgarten/fibel/thymian",
+       "schulgarten/fibel/schnittlauch",
+       "schulgarten/fibel/petersilie"
+      ],
+      "schulgarten/fibel/salbei": [
+       "schulgarten/fibel/petersilie",
+       "schulgarten/fibel/schnittlauch",
+       "schulgarten/fibel/thymian"
+      ],
+      "schulgarten/fibel/rosmarin": [
+       "schulgarten/fibel/basilikum",
+       "schulgarten/fibel/thymian",
+       "schulgarten/fibel/petersilie"
+      ],
+      "schulgarten/fibel/thymian": [
+       "schulgarten/fibel/rosmarin",
+       "schulgarten/fibel/pfefferminze",
+       "schulgarten/fibel/basilikum"
+      ]
+     },
+     "pos": {
+      "schulgarten/fibel/pfefferminze": 0.20662165916581243,
+      "schulgarten/fibel/salbei": 0.9130645117496639,
+      "schulgarten/fibel/rosmarin": 0.44014101214297274,
+      "schulgarten/fibel/thymian": 0.6753284363302384
+     }
     },
     {
-     "typ": "kasten",
      "titel": "Regel",
+     "text": "Nur schauen, nicht kauen! Ich esse nur, was ein Erwachsener sicher kennt.",
      "stil": "merk",
-     "text": "Nur schauen, nicht kauen! Ich esse nur, was ein Erwachsener sicher kennt."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male für jedes Kraut, das du im Beet findest, einen Stern aus: ☆ ☆ ☆ ☆",
+     "loesung": "",
      "niveau": 1,
-     "z": 0
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -531,22 +578,25 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Station 1: Riechen",
+     "text": "1. Ein Kind macht die Augen zu.\n2. Das andere hält ein Döschen hin.\n3. Rate den Namen.\n4. Schau unten auf das Döschen.",
      "stil": "info",
-     "text": "1. Ein Kind macht die Augen zu.\n2. Das andere hält ein Döschen hin.\n3. Rate den Namen.\n4. Schau unten auf das Döschen."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Station 2: Schauen und zeichnen",
+     "text": "1. Nimm ein Blatt und die Lupe.\n2. Zeichne das Blatt in dein Heft.\n3. Kreise ein, was passt.",
      "stil": "tipp",
-     "text": "1. Nimm ein Blatt und die Lupe.\n2. Zeichne das Blatt in dein Heft.\n3. Kreise ein, was passt."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Station 3: Bild und Name",
+     "text": "1. Schau dir die Bilder an.\n2. Schreibe den Namen darunter.\n3. Vergleiche mit dem Topf.",
      "stil": "idee",
-     "text": "1. Schau dir die Bilder an.\n2. Schreibe den Namen darunter.\n3. Vergleiche mit dem Topf."
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

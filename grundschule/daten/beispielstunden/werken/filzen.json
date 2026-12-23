@@ -423,69 +423,70 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Merke",
      "text": "Erst **sanft**, dann **fest**!",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Ccircle%20cx%3D%2266%22%20cy%3D%2264%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%2294%22%20cy%3D%2264%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2252%22%20r%3D%2216%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2268%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%2270%22%20cy%3D%2262%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2262%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2256%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2266%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22136%22%20cy%3D%2249%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22164%22%20cy%3D%2249%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2237%22%20r%3D%2216%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2253%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%2247%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22160%22%20cy%3D%2247%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2241%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2251%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22206%22%20cy%3D%2274%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22234%22%20cy%3D%2274%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22220%22%20cy%3D%2262%22%20r%3D%2216%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22220%22%20cy%3D%2278%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%2272%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22230%22%20cy%3D%2272%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22220%22%20cy%3D%2266%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22220%22%20cy%3D%2276%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%2286%22%20cy%3D%22129%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22114%22%20cy%3D%22129%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22117%22%20r%3D%2216%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22133%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%22127%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22127%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22121%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22131%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22171%22%20cy%3D%22134%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22199%22%20cy%3D%22134%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22185%22%20cy%3D%22122%22%20r%3D%2216%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22185%22%20cy%3D%22138%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22175%22%20cy%3D%22132%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22195%22%20cy%3D%22132%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22185%22%20cy%3D%22126%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22185%22%20cy%3D%22136%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2230%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E1%3C%2Ftext%3E%3C%2Fsvg%3E",
      "ratio": 0.6,
      "breite": 84,
      "align": "mitte",
      "rahmen": false,
      "unter": "Zupfe die Wolle.",
+     "typ": "bild",
      "bf": 0.5
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Ccircle%20cx%3D%22113.6%22%20cy%3D%22100.4%22%20r%3D%2233.800000000000004%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22186.4%22%20cy%3D%22100.4%22%20r%3D%2233.800000000000004%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%2269.2%22%20r%3D%2241.6%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%22110.8%22%20r%3D%2233.800000000000004%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22124.0%22%20cy%3D%2295.2%22%20r%3D%2226.0%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22176.0%22%20cy%3D%2295.2%22%20r%3D%2226.0%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%2279.6%22%20r%3D%2233.800000000000004%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%22105.6%22%20r%3D%2226.0%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2230%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E2%3C%2Ftext%3E%3C%2Fsvg%3E",
      "ratio": 0.6,
      "breite": 84,
      "align": "mitte",
      "rahmen": false,
      "unter": "Lege eine lockere Kugel.",
+     "typ": "bild",
      "bf": 0.5
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpath%20d%3D%22M60%20105%20Q75%20165%20150%20165%20Q225%20165%20240%20105%20Z%22%20fill%3D%22%23bfe3f5%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22126.2%22%20cy%3D%22101.8%22%20r%3D%2222.099999999999998%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22173.8%22%20cy%3D%22101.8%22%20r%3D%2222.099999999999998%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%2281.4%22%20r%3D%2227.2%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%22108.6%22%20r%3D%2222.099999999999998%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22133.0%22%20cy%3D%2298.4%22%20r%3D%2217.0%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22167.0%22%20cy%3D%2298.4%22%20r%3D%2217.0%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%2288.2%22%20r%3D%2222.099999999999998%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%22105.2%22%20r%3D%2217.0%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Cpath%20d%3D%22M75%2052%20Q65%2068%2075%2076%20Q85%2068%2075%2052Z%22%20fill%3D%22%234f8fe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M225%2045%20Q215%2061%20225%2069%20Q235%2061%20225%2045Z%22%20fill%3D%22%234f8fe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22112%22%20r%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22205%22%20cy%3D%22110%22%20r%3D%2212%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2230%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E3%3C%2Ftext%3E%3C%2Fsvg%3E",
      "ratio": 0.6,
      "breite": 84,
      "align": "mitte",
      "rahmen": false,
      "unter": "Tauche sie in Seifenwasser.",
+     "typ": "bild",
      "bf": 0.5
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cellipse%20cx%3D%22150%22%20cy%3D%22150%22%20rx%3D%22100%22%20ry%3D%2222%22%20fill%3D%22%23f6cba6%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%2F%3E%3Cellipse%20cx%3D%22150%22%20cy%3D%2242%22%20rx%3D%2280%22%20ry%3D%2220%22%20fill%3D%22%23f6cba6%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2296%22%20r%3D%2233%22%20fill%3D%22%23d1492e%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%2F%3E%3Cpath%20d%3D%22M75%2080%20Q60%2096%2075%20112%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M225%2080%20Q240%2096%20225%20112%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M75%2080%20l-2%2012%20M75%2080%20l12%202%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M225%20112%20l2%20-12%20M225%20112%20l-12%20-2%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2230%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E4%3C%2Ftext%3E%3C%2Fsvg%3E",
      "ratio": 0.6,
      "breite": 84,
      "align": "mitte",
      "rahmen": false,
      "unter": "Rolle sie zwischen den Händen.",
+     "typ": "bild",
      "bf": 0.5
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22122%22%20r%3D%2246%22%20fill%3D%22%23d1492e%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%2F%3E%3Cpath%20d%3D%22M158%2082%20Q175%2070%20190%2066%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cellipse%20cx%3D%22198%22%20cy%3D%2234%22%20rx%3D%2216%22%20ry%3D%2230%22%20transform%3D%22rotate%2820%20198%2034%29%22%20fill%3D%22%23f6cba6%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%2F%3E%3Cellipse%20cx%3D%22232%22%20cy%3D%2276%22%20rx%3D%2234%22%20ry%3D%2215%22%20transform%3D%22rotate%2812%20232%2076%29%22%20fill%3D%22%23f6cba6%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2230%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E5%3C%2Ftext%3E%3C%2Fsvg%3E",
      "ratio": 0.6,
      "breite": 84,
      "align": "mitte",
      "rahmen": false,
      "unter": "Fingerprobe: Geht nichts mehr ab?",
+     "typ": "bild",
      "bf": 0.5
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpath%20d%3D%22M60%2040%20H140%20V65%22%20fill%3D%22none%22%20stroke%3D%22%235b6b82%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M140%2080%20v10%20M128%2085%20v10%20M152%2085%20v10%22%20fill%3D%22none%22%20stroke%3D%22%234f8fe0%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22128%22%20r%3D%2230%22%20fill%3D%22%23d1492e%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%2F%3E%3Cpath%20d%3D%22M50%20160%20H250%22%20fill%3D%22none%22%20stroke%3D%22%237fb26a%22%20stroke-width%3D%2216%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2230%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E6%3C%2Ftext%3E%3C%2Fsvg%3E",
      "ratio": 0.6,
      "breite": 84,
      "align": "mitte",
      "rahmen": false,
      "unter": "Spüle sie aus und drücke sie im Handtuch.",
+     "typ": "bild",
      "bf": 0.5
     }
    ]
@@ -500,7 +501,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Die Flocke",
@@ -521,34 +521,39 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
+     "zh": 14,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 14
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male beide Flocken nach dem Reiben.",
+     "loesung": "Trocken: locker. Mit Seifenwasser: fest.",
      "niveau": 1,
      "z": 0,
-     "loesung": "Trocken: locker. Mit Seifenwasser: fest."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20600%20198%22%20width%3D%22600%22%20height%3D%22198%22%3E%3Crect%20x%3D%222%22%20y%3D%224%22%20width%3D%22292%22%20height%3D%22190%22%20rx%3D%2210%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22148%22%20y%3D%2228%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%3Etrocken%3C%2Ftext%3E%3Crect%20x%3D%22306%22%20y%3D%224%22%20width%3D%22292%22%20height%3D%22190%22%20rx%3D%2210%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22452%22%20y%3D%2228%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%3Emit%20Seifenwasser%3C%2Ftext%3E%3C%2Fsvg%3E",
      "ratio": 0.33,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie fühlt sich die Wolle an?",
+     "loesung": "Zum Beispiel weich und kraus.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Zum Beispiel weich und kraus."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Meine Kugel",
@@ -569,13 +574,17 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
+     "zh": 12,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 12
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "selbst",
      "text": "So gut ist mein Ball gelungen:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   }

@@ -392,34 +392,43 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So vergleicht man",
      "text": "gleich: **so** lang **wie** · verschieden: läng**er als** · von allen: **am** läng**sten**",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Station 1: Legt drei Stifte nebeneinander. Vergleicht: Wie lang?",
+     "loesung": "Der rote Stift ist so lang wie … Er ist länger als … Der blaue ist am längsten.",
+     "niveau": 0,
      "z": 3,
-     "loesung": "Der rote Stift ist so lang wie … Er ist länger als … Der blaue ist am längsten."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Station 2: Springt aus dem Stand. Vergleicht: Wie weit?",
+     "loesung": "Mia springt so weit wie … Ben springt weiter als … Ali springt am weitesten.",
+     "niveau": 0,
      "z": 3,
-     "loesung": "Mia springt so weit wie … Ben springt weiter als … Ali springt am weitesten."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Station 3: Hebt die Taschen. Vergleicht: Wie schwer?",
+     "loesung": "Tasche A ist schwerer als B. Tasche C ist am schwersten.",
+     "niveau": 0,
      "z": 3,
-     "loesung": "Tasche A ist schwerer als B. Tasche C ist am schwersten."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Station 4: Baut Becher zu Türmen. Vergleicht: Wie hoch?",
+     "loesung": "Turm A ist so hoch wie … Turm B ist höher als A. Turm C ist am höchsten.",
+     "niveau": 0,
      "z": 3,
-     "loesung": "Turm A ist so hoch wie … Turm B ist höher als A. Turm C ist am höchsten."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -433,12 +442,9 @@
    },
    "bs": [
     {
-     "typ": "steigern",
      "anw": "Ergänze die Steigerungstreppe.",
-     "niveau": 1,
      "modus": "tabelle",
-     "eigenAn": true,
-     "eigenST": "lang\nweit\nschwer\nklein\nhoch",
+     "n": 5,
      "items": [
       [
        "lang",
@@ -471,22 +477,27 @@
        0
       ]
      ],
-     "n": 5,
-     "gemischt": false
+     "gemischt": false,
+     "wafarb": true,
+     "typ": "steigern",
+     "niveau": 1,
+     "eigenAn": true,
+     "eigenST": "lang\nweit\nschwer\nklein\nhoch"
     },
     {
-     "typ": "fehlertext",
      "anw": "Hier sind drei Fehler. Streiche durch und verbessere.",
-     "niveau": 2,
      "text": "Mein Turm ist höher {wie|als} deiner.\nLina ist so schnell {als|wie} Tom.\nHeute schmeckt der Apfel {guter|besser} als gestern.",
-     "anzahl": true
+     "anzahl": true,
+     "typ": "fehlertext",
+     "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zwei eigene Vergleichssätze mit „gut“ oder „viel“.",
+     "loesung": "Ich male besser als früher. Meine Oma liest am meisten.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Ich male besser als früher. Meine Oma liest am meisten."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

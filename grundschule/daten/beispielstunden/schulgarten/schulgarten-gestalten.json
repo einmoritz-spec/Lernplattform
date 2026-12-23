@@ -423,13 +423,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Unsere Regeln",
      "text": "1. Das Gemüsebeet liegt sonnig und neben dem Wasserhahn.\n2. Die Regentonne steht neben der Schule und hat einen Deckel.\n3. Der Teich liegt sonnig und nicht neben dem Spielplatz.\n4. Die Sitzecke liegt im Schatten und nicht neben dem Spielplatz.\n5. Die Hecke liegt neben der Sitzecke und neben dem Spielplatz.\n**Neben** heißt: Zwei Felder haben eine gemeinsame Seite.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "A1\nSchule",
@@ -460,8 +460,12 @@
      "sp": 4,
      "kopf": false,
      "zh": 38,
-     "senk": "oben",
      "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben",
      "anw": "Legt die Karten auf freie Felder. Tragt am Ende die Namen ein."
     }
    ]
@@ -475,13 +479,13 @@
    },
    "bs": [
     {
-     "typ": "begriffskarten",
      "karten": "Gemüsebeet | viel Sonne, nah am Wasser\nRegentonne | neben der Schule, mit Deckel\nTeich | Sonne, weg vom Spielen\nSitzecke | Schatten, Ruhe\nSpielplatz | viel Platz, darf laut sein\nHecke | trennt Spielen und Ruhe\nEigene Karte | Was braucht sie?",
      "inhalt": "worterkl",
      "proSeite": "16",
      "artikel": false,
      "schnitt": true,
-     "quelle": false
+     "quelle": false,
+     "typ": "begriffskarten"
     }
    ]
   },
@@ -495,7 +499,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Regel",
@@ -532,35 +535,44 @@
      "sp": 3,
      "kopf": true,
      "zh": 9,
+     "align": "links",
      "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "anw": "Prüft den Plan einer anderen Gruppe."
     },
     {
-     "typ": "aufgabe",
      "anw": "Gut ist … Ändern könntet ihr …",
+     "loesung": "Zum Beispiel: Gut ist, dass der Teich weit weg vom Spielplatz liegt. Ändern könntet ihr die Sitzecke, sie soll in den Schatten.",
+     "niveau": 0,
      "z": 2,
-     "loesung": "Zum Beispiel: Gut ist, dass der Teich weit weg vom Spielplatz liegt. Ändern könntet ihr die Sitzecke, sie soll in den Schatten."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wähle zwei Dinge aus deinem Plan. Warum stehen sie genau dort?",
+     "loesung": "Zum Beispiel: Das Gemüsebeet braucht Sonne und Wasser. Die Regentonne fängt das Wasser vom Dach der Schule.",
      "niveau": 1,
      "z": 3,
-     "loesung": "Zum Beispiel: Das Gemüsebeet braucht Sonne und Wasser. Die Regentonne fängt das Wasser vom Dach der Schule."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wo habt ihr einen Kompromiss gefunden? Wer hat dabei etwas nachgegeben?",
+     "loesung": "Zum Beispiel: Wir wollten den Spielplatz neben der Sitzecke. Jetzt liegt die Hecke dazwischen.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Zum Beispiel: Wir wollten den Spielplatz neben der Sitzecke. Jetzt liegt die Hecke dazwischen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Kind im Rollstuhl soll überall hinkommen. Wie breit sind die Wege? Was braucht es noch?",
+     "loesung": "Hauptwege 1,50 m, Nebenwege mindestens 90 cm. Die Wege sind eben und rutschfest, und es gibt Platz zum Wenden.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Hauptwege 1,50 m, Nebenwege mindestens 90 cm. Die Wege sind eben und rutschfest, und es gibt Platz zum Wenden."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

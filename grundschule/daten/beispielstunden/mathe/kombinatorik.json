@@ -312,20 +312,27 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Male jeden Turm rot und blau an. Schneide an den gestrichelten Linien aus. Lege dann gleiche Türme übereinander und behalte nur einen."
+     "text": "Male jeden Turm rot und blau an. Schneide an den gestrichelten Linien aus. Lege dann gleiche Türme übereinander und behalte nur einen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20520%20282%22%20width%3D%22520%22%20height%3D%22282%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2220%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%2288%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22111%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22111%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22111%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22106%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22174%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22197%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22197%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22197%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22192%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22260%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22283%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22283%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22283%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22278%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22346%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22369%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22369%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22369%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22364%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22432%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22455%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22455%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22455%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22450%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%222%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2220%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%2288%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22111%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22111%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22111%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22106%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22174%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22197%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22197%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22197%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22192%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22260%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22283%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22283%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22283%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22278%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22346%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22369%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22369%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22369%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22364%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22432%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22455%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22455%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22455%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22450%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3C/svg%3E",
      "ratio": 0.5423,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Legeplan",
+     "text": "Lege deine Türme so auf den Tisch, dass man sofort sieht, ob einer fehlt. Der graue Balken ist unten.",
      "stil": "idee",
-     "text": "Lege deine Türme so auf den Tisch, dass man sofort sieht, ob einer fehlt. Der graue Balken ist unten."
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -339,32 +346,48 @@
    },
    "bs": [
     {
-     "typ": "kombinatorik",
+     "anw": "Türme aus 2 Würfeln. Finde alle. Male sie in das Feld.",
      "kontext": "tuerme",
      "k": 2,
-     "niveau": 1,
-     "anw": "Türme aus 2 Würfeln. Finde alle. Male sie in das Feld."
+     "m": 3,
+     "gleich": false,
+     "ziffern": [
+      2,
+      5,
+      7
+     ],
+     "typ": "kombinatorik",
+     "niveau": 1
     },
     {
-     "typ": "kombinatorik",
+     "anw": "Türme aus 3 Würfeln. Male deine geordneten Türme in das Feld.",
      "kontext": "tuerme",
      "k": 3,
-     "niveau": 2,
-     "anw": "Türme aus 3 Würfeln. Male deine geordneten Türme in das Feld."
+     "m": 3,
+     "gleich": false,
+     "ziffern": [
+      2,
+      5,
+      7
+     ],
+     "typ": "kombinatorik",
+     "niveau": 2
     },
     {
-     "typ": "aufgabe",
+     "anw": "Woher weißt du, dass kein Turm fehlt? Schreibe auf.",
+     "loesung": "Unten liegt entweder Rot oder Blau. Zu jedem unteren Würfel gibt es 4 Türme, denn darüber passen die 4 Türme aus 2 Würfeln. 4 und 4 sind 8.",
      "niveau": 2,
      "z": 3,
-     "anw": "Woher weißt du, dass kein Turm fehlt? Schreibe auf.",
-     "loesung": "Unten liegt entweder Rot oder Blau. Zu jedem unteren Würfel gibt es 4 Türme, denn darüber passen die 4 Türme aus 2 Würfeln. 4 und 4 sind 8."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
+     "anw": "Wie viele Türme aus 4 Würfeln gibt es? Erkläre ohne alle zu bauen.",
+     "loesung": "16. Auf jeden der 8 Türme kommt oben entweder Rot oder Blau: 8 und 8 sind 16.",
      "niveau": 3,
      "z": 2,
-     "anw": "Wie viele Türme aus 4 Würfeln gibt es? Erkläre ohne alle zu bauen.",
-     "loesung": "16. Auf jeden der 8 Türme kommt oben entweder Rot oder Blau: 8 und 8 sind 16."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

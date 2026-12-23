@@ -350,19 +350,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**1. Der alte Garten:** Male die Monate an, in denen die Pflanze blüht."
+     "text": "**1. Der alte Garten:** Male die Monate an, in denen die Pflanze blüht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
-     "zl": 4,
-     "sp": 9,
-     "kopf": true,
-     "kopfSp": false,
-     "breiten": "inhalt",
-     "align": "mitte",
-     "zh": 9,
-     "farbe": "gruen",
      "zellen": [
       [
        "Pflanze und Blühzeit",
@@ -408,34 +402,41 @@
        "",
        ""
       ]
-     ]
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "In welchen Monaten finden die Bienen hier nichts?",
-     "z": 1,
-     "loesung": "Von Juni bis Oktober blüht hier nichts."
-    },
-    {
-     "typ": "kasten",
-     "titel": "Pflanzen für das neue Beet",
-     "text": "Klee: Mai bis September\nTaubnessel: April bis Juni\nLavendel: Juli bis September\nSonnenblume: Juli bis September\nKapuzinerkresse: Juli bis Oktober\nAster: August bis November",
-     "stil": "info"
-    },
-    {
-     "typ": "text",
-     "text": "**2. Das neue Beet:** Wählt Pflanzen aus und malt die Blühmonate an.\n★ 2 Pflanzen: Jeden Monat von Juni bis Oktober blüht etwas.\n★★ 4 Pflanzen: Jeden dieser Monate blühen zwei."
-    },
-    {
-     "typ": "tabelle",
-     "zl": 5,
+     ],
+     "zl": 4,
      "sp": 9,
      "kopf": true,
-     "kopfSp": false,
-     "breiten": "inhalt",
-     "align": "mitte",
      "zh": 9,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
      "farbe": "gruen",
+     "typ": "tabelle",
+     "kopfSp": false
+    },
+    {
+     "anw": "In welchen Monaten finden die Bienen hier nichts?",
+     "loesung": "Von Juni bis Oktober blüht hier nichts.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "titel": "Pflanzen für das neue Beet",
+     "text": "Klee: Mai bis September\nTaubnessel: April bis Juni\nLavendel: Juli bis September\nSonnenblume: Juli bis September\nKapuzinerkresse: Juli bis Oktober\nAster: August bis November",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "text": "**2. Das neue Beet:** Wählt Pflanzen aus und malt die Blühmonate an.\n★ 2 Pflanzen: Jeden Monat von Juni bis Oktober blüht etwas.\n★★ 4 Pflanzen: Jeden dieser Monate blühen zwei.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "zellen": [
       [
        "Meine neue Pflanze",
@@ -492,7 +493,17 @@
        "",
        ""
       ]
-     ]
+     ],
+     "zl": 5,
+     "sp": 9,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle",
+     "kopfSp": false
     }
    ]
   },
@@ -506,31 +517,46 @@
    },
    "bs": [
     {
-     "typ": "lueckentext",
      "anw": "Setze ein.",
      "text": "Die Biene sammelt [Nektar] und Pollen. Dabei bringt sie Pollen von Blüte zu [Blüte]. Nur so tragen Apfelbäume [Früchte]. Deshalb soll im Garten von März bis [Oktober] etwas blühen.",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      3,
+      1,
+      0,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was passiert mit den Bienen, wenn im Sommer nichts mehr blüht?",
+     "loesung": "Sie finden kein Futter.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Sie finden kein Futter."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum hat der Mensch etwas davon, wenn die Bienen genug Futter finden? Erkläre am Apfelbaum.",
+     "loesung": "Bienen bestäuben die Apfelblüten. Nur dann wachsen Äpfel.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Bienen bestäuben die Apfelblüten. Nur dann wachsen Äpfel."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Oma möchte eine Dahlie mit ganz vielen Blütenblättern. Was rätst du ihr? Begründe.",
+     "loesung": "Eine ungefüllte oder halbgefüllte Dahlie wählen. Nur solche Sorten eignen sich für Bienen.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Eine ungefüllte oder halbgefüllte Dahlie wählen. Nur solche Sorten eignen sich für Bienen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

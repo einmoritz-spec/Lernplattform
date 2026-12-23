@@ -288,18 +288,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schneide auf oder schau mit der Lupe. Wo sind die Kerne?"
+     "text": "Schneide auf oder schau mit der Lupe. Wo sind die Kerne?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
-     "zl": 5,
-     "sp": 4,
-     "kopf": true,
-     "kopfSp": true,
-     "zh": 30,
-     "align": "mitte",
-     "farbe": "rot",
      "zellen": [
       [
        "Frucht",
@@ -331,7 +326,17 @@
        "[außen]",
        "[Sammelnussfrucht]"
       ]
-     ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 30,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "rot",
+     "typ": "tabelle",
+     "kopfSp": true
     }
    ]
   },
@@ -344,22 +349,25 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Beere",
+     "text": "Saftig, mit mehreren Samen innen, aus einem Fruchtknoten.\nBeispiel: Johannisbeere",
      "stil": "merk",
-     "text": "Saftig, mit mehreren Samen innen, aus einem Fruchtknoten.\nBeispiel: Johannisbeere"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Sammelsteinfrucht",
+     "text": "Viele kleine Steinfrüchte sitzen zusammen.\nBeispiel: Himbeere",
      "stil": "info",
-     "text": "Viele kleine Steinfrüchte sitzen zusammen.\nBeispiel: Himbeere"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Sammelnussfrucht",
+     "text": "Viele kleine Nüsschen sitzen außen auf der Frucht.\nBeispiel: Erdbeere",
      "stil": "tipp",
-     "text": "Viele kleine Nüsschen sitzen außen auf der Frucht.\nBeispiel: Erdbeere"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -373,12 +381,10 @@
    },
    "bs": [
     {
-     "typ": "gruppen",
      "anw": "Kreuze an: Zu welcher Gruppe gehört die Frucht?",
      "vorlage": "eigen",
      "modus": "tabelle",
-     "eigenSpalten": "Beere, Sammelsteinfrucht, Sammelnussfrucht",
-     "eigenItems": "Heidelbeere = 1\nStachelbeere = 1\nGurke = 1\nKürbis = 1\nBrombeere = 2\nHagebutte = 3",
+     "n": 6,
      "items": [
       [
        "Heidelbeere",
@@ -405,21 +411,26 @@
        0
       ]
      ],
-     "n": 6
+     "eigenSpalten": "Beere, Sammelsteinfrucht, Sammelnussfrucht",
+     "eigenItems": "Heidelbeere = 1\nStachelbeere = 1\nGurke = 1\nKürbis = 1\nBrombeere = 2\nHagebutte = 3",
+     "typ": "gruppen",
+     "lin": "4"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Erdbeere ist keine Beere, weil …",
+     "loesung": "… ihre Kerne viele kleine Nüsschen sind und außen sitzen.",
      "niveau": 1,
      "z": 2,
-     "loesung": "… ihre Kerne viele kleine Nüsschen sind und außen sitzen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Profis: Vergleiche Erdbeere und Himbeere.",
+     "loesung": "Beide bestehen aus vielen kleinen Früchten. Bei der Erdbeere sind es Nüsschen außen, bei der Himbeere kleine Steinfrüchte.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Beide bestehen aus vielen kleinen Früchten. Bei der Erdbeere sind es Nüsschen außen, bei der Himbeere kleine Steinfrüchte."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

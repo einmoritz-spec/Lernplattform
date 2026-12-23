@@ -342,14 +342,20 @@
    },
    "bs": [
     {
-     "typ": "lesetext",
      "anw": "Lies den Text. Beantworte dann die Fragen.",
      "text": "eigen",
+     "niveaus": [
+      "1",
+      "2",
+      "3"
+     ],
+     "nummern": false,
+     "zeigeNiveau": true,
+     "zeilen": 2,
      "titel": "Ein Museum erzählt von früher",
      "eigenText": "Vor etwa 100 Jahren schrieben die Kinder auf einer Schiefertafel. Die Griffel bewahrten sie in einem Holzkasten auf.\n\nSie lernten vor allem Lesen, Schreiben und Rechnen. Oft saßen sehr viele Kinder in einer Klasse. Wer störte, bekam manchmal mit dem Stock auf die Finger.\n\nNach der Schule halfen die Kinder im Haushalt und passten auf jüngere Geschwister auf. Manche liefen mehrere Kilometer zur Schule.\n\nIn der Freizeit spielten sie zum Beispiel Himmel und Hölle, Gummitwist oder Murmeln.",
      "eigenFragen": "★ Womit schrieben die Kinder damals? Womit schreibst du heute? = Damals mit dem Griffel auf der Schiefertafel. Heute mit Stift oder Füller ins Heft.\n★★ Nenne drei Unterschiede zur heutigen Schule und eine Gemeinsamkeit. = Unterschiede: Schiefertafel statt Heft, Stock als Strafe, sehr volle Klassen. Gemeinsam: Lesen, Schreiben, Rechnen.\n★★★ Dieser Text ist eine Darstellung. Warum ist er keine Quelle aus der Zeit? = Er wurde erst viel später geschrieben.",
-     "zeilen": 2,
-     "nummern": false
+     "typ": "lesetext"
     }
    ]
   },
@@ -363,21 +369,22 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine Frage an eine ältere Person. Beginne mit Wie, Was oder Womit.",
+     "loesung": "Womit habt ihr in der Schule geschrieben?",
      "niveau": 1,
      "z": 2,
-     "loesung": "Womit habt ihr in der Schule geschrieben?"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine Frage, die nach einer Veränderung fragt.",
+     "loesung": "Was war in deiner Schule anders als heute?",
      "niveau": 2,
      "z": 2,
-     "loesung": "Was war in deiner Schule anders als heute?"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Das erzählt die Person",
@@ -399,14 +406,19 @@
      "sp": 3,
      "kopf": true,
      "zh": 22,
-     "breiten": "inhalt"
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein alter Mann sagt: „Früher waren alle Kinder brav.“ Wie sicher ist das? Wie kannst du es prüfen?",
+     "loesung": "Nicht sicher, es ist nur eine Person. Ich frage andere oder suche Fotos und Texte aus der Zeit.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Nicht sicher, es ist nur eine Person. Ich frage andere oder suche Fotos und Texte aus der Zeit."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

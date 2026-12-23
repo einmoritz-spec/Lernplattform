@@ -368,19 +368,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Teste Möhre A und Möhre B. Male oder schreibe in jedes Feld.",
+     "loesung": "",
      "niveau": 1,
-     "z": 0
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "zl": 6,
-     "sp": 3,
-     "kopf": true,
-     "kopfSp": true,
-     "zh": 16,
-     "breiten": "gleich",
      "zellen": [
       [
        "Sinn",
@@ -412,27 +407,40 @@
        "",
        ""
       ]
-     ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 16,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "kasten",
      "titel": "Wörter",
+     "text": "knackig · saftig · süß · hart · weich · rau · glatt",
      "stil": "tipp",
-     "text": "knackig · saftig · süß · hart · weich · rau · glatt"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Möhre B ist …",
+     "loesung": "zum Beispiel: süß und knackig",
      "niveau": 2,
      "z": 1,
-     "loesung": "zum Beispiel: süß und knackig"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Darf die krumme Möhre in den Müll? Warum?",
+     "loesung": "Nein. Sie schmeckt auch und man kann sie essen.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Nein. Sie schmeckt auch und man kann sie essen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

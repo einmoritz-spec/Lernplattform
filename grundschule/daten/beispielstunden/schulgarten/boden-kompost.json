@@ -405,33 +405,96 @@
    },
    "bs": [
     {
-     "typ": "nuetzlinge",
-     "modus": "bild",
-     "gruppe": "boden",
      "anw": "Wie heißen die Tiere? Schreibe die Namen unter die Bilder.",
+     "sym": [
+      "schreiben"
+     ],
+     "modus": "bild",
+     "n": 4,
      "items": [
       "Regenwurm",
       "Schnurfüßer",
       "Kugelassel",
       "Steinkriecher"
      ],
-     "n": 4,
+     "fest": true,
+     "was": "nisthilfe",
      "pro": 4,
+     "gruppe": "boden",
+     "korr": false,
      "speicher": true,
-     "fest": true
+     "pflanze": "stockrose",
+     "zeilen": 2,
+     "loesText": true,
+     "typ": "nuetzlinge",
+     "perm": [
+      3,
+      0,
+      1,
+      2
+     ],
+     "perm2": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "mix": [
+      0.21614968607026497,
+      0.06127353248422396,
+      0.8622881359649897,
+      0.4379709368756556,
+      0.42078487112139495,
+      0.4819159445647617,
+      0.6947801363815249,
+      0.16070094915712319,
+      0.24013021721748884,
+      0.3159006804423409,
+      0.8154744512749301,
+      0.5323795513550167,
+      0.22267121795489586,
+      0.08458784911386386,
+      0.4227010406609071,
+      0.15562553238684784,
+      0.08815118950077305,
+      0.5185033534330197,
+      0.21930048731327112,
+      0.8221130292162412,
+      0.1438089042531776,
+      0.3883793395270504,
+      0.7848859872647549,
+      0.43072970237687613,
+      0.5108597333268898,
+      0.44951377054794206,
+      0.9864674344840847,
+      0.7252223309969091,
+      0.594120745189448,
+      0.7088166471762924
+     ],
+     "_items": [
+      "Regenwurm",
+      "Schnurfüßer",
+      "Kugelassel",
+      "Steinkriecher"
+     ],
+     "_n": 4,
+     "_sig": "[[\"Regenwurm\",\"Schnurfüßer\",\"Kugelassel\",\"Steinkriecher\"],\"bild\",4,true,\"nisthilfe\",\"boden\"]"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne ein Tier, das du gefunden hast.",
+     "loesung": "freie Zeichnung",
+     "niveau": 0,
      "z": 5,
      "lin": "0",
-     "loesung": "freie Zeichnung"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie bewegt sich dein Tier? Schreibe einen Satz.",
+     "loesung": "zum Beispiel: Es kriecht.",
+     "niveau": 0,
      "z": 2,
-     "loesung": "zum Beispiel: Es kriecht."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -445,13 +508,10 @@
    },
    "bs": [
     {
-     "typ": "gruppen",
+     "anw": "Kreuze an.",
      "vorlage": "eigen",
      "modus": "tabelle",
-     "anw": "Kreuze an.",
      "n": 8,
-     "eigenSpalten": "darf drauf, darf nicht drauf",
-     "eigenItems": "Apfelschale = 1\nEierschale = 1\nTeebeutel = 1\nUnkraut = 1\ngekochte Nudeln = 2\nWurst = 2\nPlastiktüte = 2\nGlasflasche = 2",
      "items": [
       [
        "Apfelschale",
@@ -485,28 +545,35 @@
        "Glasflasche",
        1
       ]
-     ]
+     ],
+     "eigenSpalten": "darf drauf, darf nicht drauf",
+     "eigenItems": "Apfelschale = 1\nEierschale = 1\nTeebeutel = 1\nUnkraut = 1\ngekochte Nudeln = 2\nWurst = 2\nPlastiktüte = 2\nGlasflasche = 2",
+     "typ": "gruppen",
+     "lin": "4"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male oder schreibe eine Sache, die nicht auf den Kompost darf.",
+     "loesung": "zum Beispiel Plastiktüte",
      "niveau": 1,
      "z": 1,
-     "loesung": "zum Beispiel Plastiktüte"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum dürfen keine gekochten Nudeln auf den Kompost?",
+     "loesung": "Gekochte Essensreste locken Ratten an.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Gekochte Essensreste locken Ratten an."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Eine Plastiktüte liegt ein Jahr im Kompost. Was ist mit ihr passiert?",
+     "loesung": "Sie ist fast noch wie vorher. Kunststoff bleibt sehr lange unverändert.",
      "niveau": 3,
      "z": 1,
-     "loesung": "Sie ist fast noch wie vorher. Kunststoff bleibt sehr lange unverändert."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -520,22 +587,27 @@
    },
    "bs": [
     {
-     "typ": "kreislauf",
+     "anw": "Schreibe die Stationen in die Kästchen. Beginne oben.",
      "vorlage": "eigen",
      "modus": "beschriften",
-     "anw": "Schreibe die Stationen in die Kästchen. Beginne oben.",
+     "wortspeicher": true,
+     "mitte": true,
+     "farbig": true,
+     "farbe": "salbei",
+     "mix": [],
+     "lin": "4",
+     "typ": "kreislauf",
      "eigenSt": "Apfel wächst, Wir essen den Apfel, Schale auf den Kompost, Tiere fressen die Schale, Neue Erde",
      "anzahl": "5",
-     "mitte": true,
-     "titelText": "Kreislauf",
-     "wortspeicher": true,
-     "farbig": true
+     "titelText": "Kreislauf"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist fertiger Kompost gut für die Pflanzen im Garten?",
+     "loesung": "Er bringt Nährstoffe zurück in den Boden.",
+     "niveau": 0,
      "z": 2,
-     "loesung": "Er bringt Nährstoffe zurück in den Boden."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -385,19 +385,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Feuerregeln",
+     "text": "Haare zusammenbinden, Ärmel hochschieben. Nur die Lehrkraft zündet an. Das heiße Glas nicht anfassen.",
      "stil": "tipp",
-     "text": "Haare zusammenbinden, Ärmel hochschieben. Nur die Lehrkraft zündet an. Das heiße Glas nicht anfassen."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vermute: Welche Kerze geht zuerst aus? Schreibe einen Satz.",
      "loesung": "Ich vermute, dass die Kerze im kleinen Glas zuerst ausgeht.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Glas",
@@ -423,29 +425,37 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 11
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Setze fort: Je größer das Glas ist, desto …",
      "loesung": "desto länger brennt die Kerze.",
+     "niveau": 1,
      "z": 1,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist das so? Erkläre mit dem Wort Sauerstoff.",
      "loesung": "Die Flamme braucht Sauerstoff aus der Luft. Im großen Glas ist mehr Luft, also auch mehr Sauerstoff.",
+     "niveau": 2,
      "z": 3,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Du nimmst ein noch viel größeres Glas. Was vermutest du? Begründe.",
      "loesung": "Die Kerze brennt noch länger, weil noch mehr Sauerstoff im Glas ist.",
+     "niveau": 3,
      "z": 3,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -459,30 +469,44 @@
    },
    "bs": [
     {
-     "typ": "lueckentext",
      "anw": "Setze die passenden Wörter ein.",
      "text": "Ein Feuer brennt nur, wenn drei Dinge da sind: ein brennbares [Material], [Sauerstoff] aus der Luft und die [Zündtemperatur]. Nimmt man eines davon weg, geht das Feuer [aus].",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      2,
+      1,
+      0,
+      3
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "auswahl",
      "anw": "Was wird weggenommen? Kreuze an.",
      "text": "Du stülpst ein Glas über die Kerze.\n+ die Luft\n- der brennbare Stoff\n- die Wärme\nWasser kommt auf brennendes Holz.\n- die Luft\n- der brennbare Stoff\n+ die Wärme\nRund um das Lagerfeuer wird trockenes Laub weggeräumt.\n- die Luft\n+ der brennbare Stoff\n- die Wärme\nEin Deckel kommt auf den brennenden Topf.\n+ die Luft\n- der brennbare Stoff\n- die Wärme",
-     "nebeneinander": true
+     "nebeneinander": true,
+     "typ": "auswahl"
     },
     {
-     "typ": "aufgabe",
      "anw": "Fett brennt im Topf. Warum darf niemand Wasser hineingießen?",
      "loesung": "Das Wasser verdampft sofort und reißt brennendes Fett mit. Es entsteht eine hohe Stichflamme.",
+     "niveau": 2,
      "z": 3,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Papierkorb brennt. Was tust du? Schreibe in der richtigen Reihenfolge.",
      "loesung": "Ich gehe sofort raus, schließe die Tür und rufe Erwachsene oder die 112.",
+     "niveau": 3,
      "z": 3,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

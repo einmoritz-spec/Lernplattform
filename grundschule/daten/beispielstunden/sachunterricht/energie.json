@@ -324,13 +324,13 @@
    },
    "bs": [
     {
-     "typ": "begriffskarten",
      "karten": "die Sonne | Solarzellen machen aus Sonnenlicht Strom.\nder Wind | Er dreht Windkraftanlagen, die Strom erzeugen.\ndas Wasser | Es treibt Wasserkraftwerke an, zum Beispiel an Talsperren.\ndie Biomasse | Nachwachsende Stoffe wie Holz liefern Wärme.\ndie Erdwärme | Wärme aus dem Inneren der Erde.\ndie Kohle | Sie wird in Kraftwerken verbrannt und wächst nicht nach.\ndas Erdöl | Es wird verbrannt und ist nicht unendlich da.\ndas Erdgas | Es wird verbrannt, zum Beispiel zum Heizen.",
      "inhalt": "worterkl",
      "proSeite": "8",
      "artikel": false,
      "schnitt": true,
-     "quelle": false
+     "quelle": false,
+     "typ": "begriffskarten"
     }
    ]
   },
@@ -344,12 +344,9 @@
    },
    "bs": [
     {
-     "typ": "gruppen",
      "anw": "Welche Kiste passt? Kreuze an.",
      "vorlage": "eigen",
      "modus": "tabelle",
-     "eigenSpalten": "kommt immer wieder, wird weniger",
-     "eigenItems": "Sonne = 1\nKohle = 2\nWind = 1\nErdöl = 2\nWasser = 1\nErdgas = 2\nBiomasse = 1\nErdwärme = 1",
      "n": 8,
      "items": [
       [
@@ -384,28 +381,35 @@
        "Erdwärme",
        0
       ]
-     ]
+     ],
+     "eigenSpalten": "kommt immer wieder, wird weniger",
+     "eigenItems": "Sonne = 1\nKohle = 2\nWind = 1\nErdöl = 2\nWasser = 1\nErdgas = 2\nBiomasse = 1\nErdwärme = 1",
+     "typ": "gruppen",
+     "lin": "4"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum wird die Kohle weniger, das Sonnenlicht aber nicht?",
      "loesung": "Kohle wächst nicht nach. Die Sonne schickt uns jeden Tag neues Licht.",
+     "niveau": 1,
      "z": 2,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Der Propeller dreht sich. Beschreibe den Weg der Energie mit den Wörtern Licht, Strom und Bewegung.",
      "loesung": "Das Licht trifft die Solarzelle. Dort entsteht Strom. Der Motor macht daraus Bewegung.",
+     "niveau": 2,
      "z": 2,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Sonne scheint jeden Tag. Warum sparen wir trotzdem Energie? Mache einen Vorschlag.",
      "loesung": "Solarzellen und Windräder brauchen Rohstoffe. Ich mache zum Beispiel das Licht aus, wenn ich gehe.",
+     "niveau": 3,
      "z": 3,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

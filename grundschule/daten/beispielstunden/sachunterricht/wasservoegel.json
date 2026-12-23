@@ -336,6 +336,7 @@
      "anordnung": "oben",
      "lage": "unter",
      "zeilen": 1,
+     "wahlen": 3,
      "wortPos": "unten",
      "rahmen": true,
      "name": true,
@@ -381,7 +382,29 @@
       0.8245703403367199,
       0.7247780658004115,
       0.23809988408697624
-     ]
+     ],
+     "abl": {
+      "voegel/stockente-a": [
+       "voegel/reiherente",
+       "voegel/blaesshuhn",
+       "voegel/zwergtaucher"
+      ],
+      "voegel/reiherente": [
+       "voegel/teichrohrsaenger",
+       "voegel/rohrammer-a",
+       "voegel/lachmoewe"
+      ],
+      "voegel/haubentaucher": [
+       "voegel/graugans",
+       "voegel/kormoran",
+       "voegel/teichrohrsaenger"
+      ]
+     },
+     "pos": {
+      "voegel/stockente-a": 0.8327838791626375,
+      "voegel/reiherente": 0.4350552833385585,
+      "voegel/haubentaucher": 0.6785725614686876
+     }
     },
     {
      "titel": "Vogelkarten",

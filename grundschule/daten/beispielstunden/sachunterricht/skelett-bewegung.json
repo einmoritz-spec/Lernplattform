@@ -389,18 +389,22 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+CjxyZWN0IHg9IjE5MCIgeT0iMjAiIHdpZHRoPSI1NiIgaGVpZ2h0PSIzMDAiIHJ4PSIyOCIgZmlsbD0iI2U5ZDNhNyIgc3Ryb2tlPSIjNmI1NjM0IiBzdHJva2Utd2lkdGg9IjMiLz4KPGc+PHJlY3QgeD0iMTUwIiB5PSIyNjQiIHdpZHRoPSIzMzAiIGhlaWdodD0iNTIiIHJ4PSIyNiIgZmlsbD0iI2RmYzE4NyIgc3Ryb2tlPSIjNmI1NjM0IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+CjxjaXJjbGUgY3g9IjIxOCIgY3k9IjI5MCIgcj0iMTMiIGZpbGw9IiM4YThhOGEiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxjaXJjbGUgY3g9IjIxOCIgY3k9IjI5MCIgcj0iNCIgZmlsbD0iIzMzMyIvPgo8cGF0aCBkPSJNMjM2IDYwIFEzMDAgMTcwIDMzMCAyNzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHBhdGggZD0iTTIwMCA2MCBRMTEwIDE5MCAxNjYgMjgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtZGFzaGFycmF5PSIxNiA5Ii8+CjxjaXJjbGUgY3g9IjIzNiIgY3k9IjYwIiByPSI4IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMzMwIiBjeT0iMjcyIiByPSI4IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMjAwIiBjeT0iNjAiIHI9IjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIxNjYiIGN5PSIyODAiIHI9IjgiIGZpbGw9IiMyMjIiLz4KPGcgZm9udC1zaXplPSIyNSIgZmlsbD0iIzExMSI+Cjx0ZXh0IHg9IjMzMCIgeT0iMTIwIj5CYW5kIEE8L3RleHQ+PHBhdGggZD0iTTMyNiAxMTYgTDI5MiAxNTgiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjMwIiB5PSIxMzAiPkJhbmQgQjwvdGV4dD48cGF0aCBkPSJNMTEwIDEzOCBMMTUwIDE2NSIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iMjY4IiB5PSIzNCI+T2JlcmFybSAoUGFwcGUpPC90ZXh0PjxwYXRoIGQ9Ik0yNjQgMjggTDI0NiA0MCIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iMzg4IiB5PSIyNTAiPlVudGVyYXJtIChQYXBwZSk8L3RleHQ+PHBhdGggZD0iTTQyMCAyNTYgTDQxMCAyNjYiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjI0MCIgeT0iMzcwIj5LbGFtbWVyID0gR2VsZW5rPC90ZXh0PjxwYXRoIGQ9Ik0yNTAgMzQ4IEwyMjQgMzAzIiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMiIvPgo8L2c+PC9zdmc+",
      "ratio": 0.625,
      "breite": 72,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "text",
-     "text": "**So baust du:** Verbinde die Pappstreifen mit der Klammer. Befestige Band A vorne und Band B hinten."
+     "text": "**So baust du:** Verbinde die Pappstreifen mit der Klammer. Befestige Band A vorne und Band B hinten.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Das mache ich",
@@ -423,21 +427,27 @@
      "sp": 2,
      "kopf": true,
      "zh": 12,
-     "breiten": "gleich"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male den Beuger rot und den Strecker blau an.",
+     "loesung": "Band A ist der Beuger (rot), Band B ist der Strecker (blau). Tabelle: Er beugt sich. Er streckt sich. Nichts passiert.",
      "niveau": 1,
      "z": 0,
-     "loesung": "Band A ist der Beuger (rot), Band B ist der Strecker (blau). Tabelle: Er beugt sich. Er streckt sich. Nichts passiert."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum braucht der Arm zwei Muskeln? Schreibe mit „weil“.",
+     "loesung": "Weil ein Muskel nur ziehen kann. Einer zieht den Unterarm hoch, der andere zieht ihn wieder herunter.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Weil ein Muskel nur ziehen kann. Einer zieht den Unterarm hoch, der andere zieht ihn wieder herunter."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -451,29 +461,45 @@
    },
    "bs": [
     {
-     "typ": "lueckentext",
      "anw": "Setze die passenden Wörter ein.",
      "text": "Beim Beugen zieht sich der [Bizeps] zusammen. Der [Trizeps] ist dann entspannt. Muskeln können nur [ziehen]. Eine [Sehne] überträgt den Zug auf den [Knochen]. Beuger und Strecker sind [Gegenspieler].",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      1,
+      0,
+      5,
+      2,
+      3,
+      4
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "richtigfalsch",
      "anw": "Richtig oder falsch? Kreuze an.",
-     "text": "Muskeln sind am Skelett befestigt. = r\nEin Muskel kann den Knochen wegdrücken. = f\nDen Bizeps kann ich selbst steuern. = r\nDer Herzmuskel wartet auf meinen Befehl. = f"
+     "text": "Muskeln sind am Skelett befestigt. = r\nEin Muskel kann den Knochen wegdrücken. = f\nDen Bizeps kann ich selbst steuern. = r\nDer Herzmuskel wartet auf meinen Befehl. = f",
+     "typ": "richtigfalsch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Setz dich und strecke ein Bein. Fühle am Oberschenkel. Wo wird er hart, oben oder unten? Was ist das für ein Muskel?",
+     "loesung": "Oben wird er hart. Dort arbeitet der Strecker: Er zieht das Bein gerade.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Oben wird er hart. Dort arbeitet der Strecker: Er zieht das Bein gerade."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mia sagt: „Zum Strecken drückt mein Bizeps den Arm nach unten.“ Hat Mia recht? Erkläre.",
+     "loesung": "Nein. Der Bizeps kann nur ziehen. Zum Strecken zieht der Trizeps auf der Rückseite.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Nein. Der Bizeps kann nur ziehen. Zum Strecken zieht der Trizeps auf der Rückseite."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

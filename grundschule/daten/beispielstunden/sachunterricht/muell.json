@@ -341,11 +341,10 @@
    },
    "bs": [
     {
-     "typ": "gruppen",
      "anw": "Kreuze an: In welche Tonne gehört es?",
      "vorlage": "eigen",
      "modus": "tabelle",
-     "eigenSpalten": "Gelbe Tonne, Blaue Tonne, Biotonne, Glas­container, Rest­müll",
+     "n": 8,
      "items": [
       [
        "Zeitung",
@@ -380,14 +379,18 @@
        1
       ]
      ],
-     "n": 8
+     "eigenSpalten": "Gelbe Tonne, Blaue Tonne, Biotonne, Glas­container, Rest­müll",
+     "eigenItems": "",
+     "typ": "gruppen",
+     "lin": "4"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wähle ein Ding. Schreibe: Es gehört dorthin, weil …",
+     "loesung": "Zum Beispiel: Die Dose gehört in die Gelbe Tonne, weil sie eine Verpackung aus Metall ist.",
      "niveau": 1,
      "z": 4,
-     "loesung": "Zum Beispiel: Die Dose gehört in die Gelbe Tonne, weil sie eine Verpackung aus Metall ist."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -401,31 +404,35 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Ein Trinkglas ist kaputt. Darf es in den Glascontainer? Warum?",
+     "loesung": "Nein. Dorthin kommen nur leere Glasverpackungen. Ein Trinkglas ist Geschirr.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Nein. Dorthin kommen nur leere Glasverpackungen. Ein Trinkglas ist Geschirr."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Eine Batterie ist leer. Was machst du damit?",
+     "loesung": "Ich werfe sie in keine Tonne. Ich gebe sie getrennt ab.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Ich werfe sie in keine Tonne. Ich gebe sie getrennt ab."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Deine Idee: So mache ich in der Pause weniger Müll. Male oder schreibe.",
+     "loesung": "Zum Beispiel: Brotdose statt Folie, Trinkflasche statt Trinkpäckchen.",
      "niveau": 1,
      "z": 3,
-     "loesung": "Zum Beispiel: Brotdose statt Folie, Trinkflasche statt Trinkpäckchen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Merke",
      "text": "Müll **vermeiden** ist am besten.",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

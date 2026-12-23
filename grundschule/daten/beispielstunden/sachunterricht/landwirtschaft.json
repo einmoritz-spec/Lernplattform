@@ -379,21 +379,22 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/landwirtschaft/haushuhn.webp",
      "ratio": 1.17,
      "breite": 18,
      "align": "mitte",
-     "unter": "Das Haushuhn"
+     "rahmen": false,
+     "unter": "Das Haushuhn",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Der Code auf dem Ei",
+     "text": "Fast jedes Ei in der EU hat einen Code. Die **erste Ziffer** zeigt, wie die Henne gelebt hat.\n\n**0 Ökologische Haltung (Bio):** Im Stall teilen sich 6 Hennen 1 m². Jede Henne hat draußen 4 m² Auslauf.\n**1 Freilandhaltung:** Im Stall teilen sich 9 Hennen 1 m². Jede Henne hat draußen 4 m² Auslauf.\n**2 Bodenhaltung:** Im Stall teilen sich 9 Hennen 1 m². Sie haben keinen Auslauf draußen.",
      "stil": "info",
-     "text": "Fast jedes Ei in der EU hat einen Code. Die **erste Ziffer** zeigt, wie die Henne gelebt hat.\n\n**0 Ökologische Haltung (Bio):** Im Stall teilen sich 6 Hennen 1 m². Jede Henne hat draußen 4 m² Auslauf.\n**1 Freilandhaltung:** Im Stall teilen sich 9 Hennen 1 m². Jede Henne hat draußen 4 m² Auslauf.\n**2 Bodenhaltung:** Im Stall teilen sich 9 Hennen 1 m². Sie haben keinen Auslauf draußen."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ziffer",
@@ -423,19 +424,21 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 14,
+     "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "gelb"
+     "farbe": "gelb",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Legt 1 m² mit Klebeband auf den Boden. Legt 9 Blätter Papier als Hennen hinein, dann nur 6. Was fällt euch auf?",
+     "loesung": "Bei 9 Hennen ist es sehr eng. Bei 6 Hennen hat jede Henne mehr Platz.",
      "niveau": 1,
      "z": 3,
      "lin": "4",
-     "loesung": "Bei 9 Hennen ist es sehr eng. Bei 6 Hennen hat jede Henne mehr Platz."
+     "typ": "aufgabe"
     }
    ]
   },
@@ -449,33 +452,33 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Du findest diese Eier: 0-DE-1234567 und 2-DE-7654321. Welche Henne hatte mehr Platz? Erkläre.",
+     "loesung": "Die Henne von Ei 0. Sie hatte im Stall mehr Platz und durfte nach draußen.",
      "niveau": 1,
      "z": 2,
      "lin": "4",
-     "loesung": "Die Henne von Ei 0. Sie hatte im Stall mehr Platz und durfte nach draußen."
+     "typ": "aufgabe"
     },
     {
-     "typ": "richtigfalsch",
      "anw": "Richtig oder falsch? Kreuze an.",
-     "text": "Die erste Ziffer zeigt, wie die Henne gelebt hat. = r\nBio-Hennen haben im Stall weniger Platz als Hennen in Bodenhaltung. = f\nDie Farbe der Federn bestimmt, welche Farbe das Ei hat. = f\nDas Wort „artgerecht“ ist genauso geschützt wie „bio“. = f"
+     "text": "Die erste Ziffer zeigt, wie die Henne gelebt hat. = r\nBio-Hennen haben im Stall weniger Platz als Hennen in Bodenhaltung. = f\nDie Farbe der Federn bestimmt, welche Farbe das Ei hat. = f\nDas Wort „artgerecht“ ist genauso geschützt wie „bio“. = f",
+     "typ": "richtigfalsch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche Freiland und Bio. Was ist gleich? Was ist verschieden?",
+     "loesung": "Gleich: Beide haben draußen 4 m² Auslauf. Verschieden: Im Stall sind es bei Freiland 9 und bei Bio 6 Hennen auf 1 m².",
      "niveau": 2,
      "z": 3,
      "lin": "4",
-     "loesung": "Gleich: Beide haben draußen 4 m² Auslauf. Verschieden: Im Stall sind es bei Freiland 9 und bei Bio 6 Hennen auf 1 m²."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Eine Familie sagt: „Bio-Eier sind uns zu teuer.“ Eine andere sagt: „Uns ist der Platz der Hennen wichtig.“ Schreibe, warum beide Gründe verständlich sind.",
+     "loesung": "Mehr Platz und Auslauf kosten mehr Geld. Nicht jeder kann oder will das bezahlen. Andere finden, dass Hennen mehr Platz brauchen.",
      "niveau": 3,
      "z": 4,
      "lin": "4",
-     "loesung": "Mehr Platz und Auslauf kosten mehr Geld. Nicht jeder kann oder will das bezahlen. Andere finden, dass Hennen mehr Platz brauchen."
+     "typ": "aufgabe"
     }
    ]
   }

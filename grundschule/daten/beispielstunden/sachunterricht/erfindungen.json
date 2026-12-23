@@ -390,13 +390,13 @@
    },
    "bs": [
     {
-     "typ": "begriffskarten",
      "karten": "Rad | vor über 5 000 Jahren: Mit dem Wagen kann man Lasten fahren.\nBuchdruck | um 1450: Gutenberg druckt mit beweglichen Buchstaben.\nDampfmaschine | 1769: James Watt verbessert sie.\nLaufmaschine | 1817: Karl von Drais fährt damit, ein Vorläufer des Fahrrads.\nTelefon | um 1860: Philipp Reis baut ein Telefon.\nAuto | 1886: Carl Benz baut ein Auto mit Motor.\nComputer | 1941: Konrad Zuse baut den Computer Z3.\nSmartphone | 1994: Das erste Smartphone kommt in die Läden.",
      "inhalt": "worterkl",
      "proSeite": "8",
      "artikel": false,
      "schnitt": true,
-     "quelle": false
+     "quelle": false,
+     "typ": "begriffskarten"
     }
    ]
   },
@@ -410,52 +410,59 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Unser Maßstab",
      "text": "1 m = 1 000 Jahre   ·   10 cm = 100 Jahre   ·   1 cm = 10 Jahre\nBeispiel Buchdruck: 2027 − 1450 = 577, gerundet 580 Jahre, also 58 cm.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Erfindung: Wie viele Jahre ist sie her? Rechne 2027 minus Jahr. Runde auf Zehner.",
+     "loesung": "Beispiel Auto: 2027 − 1886 = 141, gerundet 140 Jahre.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Beispiel Auto: 2027 − 1886 = 141, gerundet 140 Jahre."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Zentimeter messen wir von „heute“ aus?",
+     "loesung": "Auto: 14 cm.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Auto: 14 cm."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Zentimeter liegen zwischen eurer Karte und dem Buchdruck (58 cm)?",
+     "loesung": "Auto: 58 cm − 14 cm = 44 cm, also 440 Jahre.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Auto: 58 cm − 14 cm = 44 cm, also 440 Jahre."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Vorteil (denkt an Arbeit, Wege, Nachrichten):",
+     "loesung": "Auto: Menschen kommen leichter und schneller an andere Orte.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Auto: Menschen kommen leichter und schneller an andere Orte."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Nachteil (denkt an Energie, Umwelt, Berufe):",
+     "loesung": "Auto: Es braucht viel Energie und kann die Umwelt belasten.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Auto: Es braucht viel Energie und kann die Umwelt belasten."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie könnte man die Erfindung verbessern, damit der Nachteil kleiner wird?",
+     "loesung": "Zum Beispiel: ein Auto, das weniger Energie braucht.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: ein Auto, das weniger Energie braucht."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -469,22 +476,25 @@
    },
    "bs": [
     {
-     "typ": "zeitleiste",
      "anw": "Trage ein, welche Erfindung zu welchem Jahr gehört.",
      "vorlage": "eigen",
      "modus": "ereignisse",
-     "schritt": 100,
+     "alter": 10,
      "von": 1400,
      "bis": 2000,
+     "schritt": 100,
+     "eigenEv": "1450 | Buchdruck\n1769 | Dampfmaschine\n1817 | Laufmaschine\n1886 | Auto\n1941 | Computer\n1994 | Smartphone",
      "wortspeicher": true,
-     "eigenEv": "1450 | Buchdruck\n1769 | Dampfmaschine\n1817 | Laufmaschine\n1886 | Auto\n1941 | Computer\n1994 | Smartphone"
+     "typ": "zeitleiste",
+     "lin": "4"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wo läge das Rad auf dieser Leiste? Erkläre.",
+     "loesung": "Gar nicht auf dem Blatt. Es ist über 5 000 Jahre alt und läge weit links von 1450.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Gar nicht auf dem Blatt. Es ist über 5 000 Jahre alt und läge weit links von 1450."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

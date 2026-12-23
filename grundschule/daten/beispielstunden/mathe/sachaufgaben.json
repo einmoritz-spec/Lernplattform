@@ -422,42 +422,52 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Sabine, die Schnecke, will über eine **8 Meter** hohe Mauer. Am Tag kriecht sie **3 Meter** hoch. In der Nacht rutscht sie **2 Meter** zurück. An welchem Tag ist sie oben?"
+     "text": "Sabine, die Schnecke, will über eine **8 Meter** hohe Mauer. Am Tag kriecht sie **3 Meter** hoch. In der Nacht rutscht sie **2 Meter** zurück. An welchem Tag ist sie oben?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Vermutung: Am wievielten Tag kommt sie oben an?",
      "loesung": "Die Vermutung ist frei, häufig „am 8. Tag“.",
+     "niveau": 1,
      "z": 1,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne weiter. Hoch in blau, zurück in braun.",
      "loesung": "Tag 6: von 5 m auf 8 m. Dann ist sie oben.",
+     "niveau": 1,
      "z": 0,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22506%22%20height%3D%22270%22%20viewBox%3D%220%200%20506%20270%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Cline%20x1%3D%2270%22%20y1%3D%22222%22%20x2%3D%22486%22%20y2%3D%22222%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22227%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E0%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22196%22%20x2%3D%22486%22%20y2%3D%22196%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22201%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E1%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22170%22%20x2%3D%22486%22%20y2%3D%22170%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22175%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E2%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22144%22%20x2%3D%22486%22%20y2%3D%22144%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22149%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E3%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22118%22%20x2%3D%22486%22%20y2%3D%22118%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22123%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E4%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2292%22%20x2%3D%22486%22%20y2%3D%2292%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2297%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E5%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2266%22%20x2%3D%22486%22%20y2%3D%2266%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2271%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E6%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2240%22%20x2%3D%22486%22%20y2%3D%2240%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2245%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E7%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%22486%22%20y2%3D%2214%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2219%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E8%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%22486%22%20y2%3D%2214%22%20stroke%3D%22%23b4442f%22%20stroke-width%3D%224%22/%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%2270%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22122%22%20y1%3D%2214%22%20x2%3D%22122%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22174%22%20y1%3D%2214%22%20x2%3D%22174%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22226%22%20y1%3D%2214%22%20x2%3D%22226%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22278%22%20y1%3D%2214%22%20x2%3D%22278%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22330%22%20y1%3D%2214%22%20x2%3D%22330%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22382%22%20y1%3D%2214%22%20x2%3D%22382%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22434%22%20y1%3D%2214%22%20x2%3D%22434%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22486%22%20y1%3D%2214%22%20x2%3D%22486%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2296.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Ctext%20x%3D%22148.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22200.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Ctext%20x%3D%22252.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22304.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E5%3C/text%3E%3Ctext%20x%3D%22356.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E6%3C/text%3E%3Ctext%20x%3D%22408.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E7%3C/text%3E%3Ctext%20x%3D%22460.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E8%3C/text%3E%3Ctext%20x%3D%22278.0%22%20y%3D%22264%22%20font-size%3D%2215%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3ETag%3C/text%3E%3Cline%20x1%3D%2276%22%20y1%3D%22222%22%20x2%3D%2296.0%22%20y2%3D%22144%22%20stroke%3D%22%231d6fb8%22%20stroke-width%3D%223%22%20/%3E%3Cpolygon%20points%3D%2296.0%2C144.0%2098.2%2C154.8%2088.9%2C152.4%22%20fill%3D%22%231d6fb8%22/%3E%3Cline%20x1%3D%2296.0%22%20y1%3D%22144%22%20x2%3D%22118%22%20y2%3D%22196%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%226%204%22/%3E%3Cpolygon%20points%3D%22118.0%2C196.0%20109.7%2C188.7%20118.5%2C185.0%22%20fill%3D%22%238a5a2b%22/%3E%3C/svg%3E",
      "ratio": 0.5336,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Antwort: Am … Tag ist sie oben.",
      "loesung": "Am 6. Tag ist die Schnecke oben.",
+     "niveau": 1,
      "z": 1,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum kommt sie früher an, als du dachtest?",
      "loesung": "Am letzten Tag rutscht sie nicht zurück. Am Morgen ist sie bei 5 Metern und kriecht 3 Meter hoch.",
+     "niveau": 2,
      "z": 2,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -471,37 +481,46 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Eine Mauer ist 6 Meter hoch. Die Schnecke kriecht am Tag 3 Meter hoch und rutscht in der Nacht 2 Meter zurück. Zeichne die Skizze weiter. Wann ist sie oben?",
      "loesung": "Am 4. Tag. Sie startet bei 3 m und kriecht 3 m hoch.",
+     "niveau": 1,
      "z": 1,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22390%22%20height%3D%22218%22%20viewBox%3D%220%200%20390%20218%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Cline%20x1%3D%2270%22%20y1%3D%22170%22%20x2%3D%22370%22%20y2%3D%22170%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22175%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E0%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22144%22%20x2%3D%22370%22%20y2%3D%22144%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22149%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E1%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22118%22%20x2%3D%22370%22%20y2%3D%22118%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22123%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E2%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2292%22%20x2%3D%22370%22%20y2%3D%2292%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2297%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E3%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2266%22%20x2%3D%22370%22%20y2%3D%2266%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2271%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E4%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2240%22%20x2%3D%22370%22%20y2%3D%2240%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2245%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E5%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%22370%22%20y2%3D%2214%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2219%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E6%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%22370%22%20y2%3D%2214%22%20stroke%3D%22%23b4442f%22%20stroke-width%3D%224%22/%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%2270%22%20y2%3D%22170%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22130%22%20y1%3D%2214%22%20x2%3D%22130%22%20y2%3D%22170%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22190%22%20y1%3D%2214%22%20x2%3D%22190%22%20y2%3D%22170%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22250%22%20y1%3D%2214%22%20x2%3D%22250%22%20y2%3D%22170%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22310%22%20y1%3D%2214%22%20x2%3D%22310%22%20y2%3D%22170%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22370%22%20y1%3D%2214%22%20x2%3D%22370%22%20y2%3D%22170%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%22100.0%22%20y%3D%22192%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Ctext%20x%3D%22160.0%22%20y%3D%22192%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22220.0%22%20y%3D%22192%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Ctext%20x%3D%22280.0%22%20y%3D%22192%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22340.0%22%20y%3D%22192%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E5%3C/text%3E%3Ctext%20x%3D%22220.0%22%20y%3D%22212%22%20font-size%3D%2215%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3ETag%3C/text%3E%3Cline%20x1%3D%2276%22%20y1%3D%22170%22%20x2%3D%22100.0%22%20y2%3D%2292%22%20stroke%3D%22%231d6fb8%22%20stroke-width%3D%223%22%20/%3E%3Cpolygon%20points%3D%22100.0%2C92.0%20101.7%2C102.9%2092.5%2C100.1%22%20fill%3D%22%231d6fb8%22/%3E%3Cline%20x1%3D%22100.0%22%20y1%3D%2292%22%20x2%3D%22126%22%20y2%3D%22144%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%226%204%22/%3E%3Cpolygon%20points%3D%22126.0%2C144.0%20117.3%2C137.3%20125.8%2C133.0%22%20fill%3D%22%238a5a2b%22/%3E%3C/svg%3E",
      "ratio": 0.559,
-     "breite": 50
+     "breite": 50,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Frosch sitzt in einem 10 Meter tiefen Brunnen. Am Tag springt er 4 Meter hoch, in der Nacht rutscht er 1 Meter zurück. Zeichne selbst. Wann ist er oben?",
      "loesung": "Am 3. Tag. Am Morgen ist er bei 6 m, 6 m und 4 m sind 10 m.",
+     "niveau": 2,
      "z": 1,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22390%22%20height%3D%22322%22%20viewBox%3D%220%200%20390%20322%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Cline%20x1%3D%2270%22%20y1%3D%22274%22%20x2%3D%22370%22%20y2%3D%22274%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22279%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E0%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22248%22%20x2%3D%22370%22%20y2%3D%22248%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22253%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E1%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22222%22%20x2%3D%22370%22%20y2%3D%22222%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22227%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E2%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22196%22%20x2%3D%22370%22%20y2%3D%22196%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22201%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E3%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22170%22%20x2%3D%22370%22%20y2%3D%22170%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22175%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E4%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22144%22%20x2%3D%22370%22%20y2%3D%22144%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22149%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E5%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22118%22%20x2%3D%22370%22%20y2%3D%22118%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22123%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E6%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2292%22%20x2%3D%22370%22%20y2%3D%2292%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2297%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E7%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2266%22%20x2%3D%22370%22%20y2%3D%2266%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2271%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E8%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2240%22%20x2%3D%22370%22%20y2%3D%2240%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2245%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E9%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%22370%22%20y2%3D%2214%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2219%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E10%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%22370%22%20y2%3D%2214%22%20stroke%3D%22%23b4442f%22%20stroke-width%3D%224%22/%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%2270%22%20y2%3D%22274%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22130%22%20y1%3D%2214%22%20x2%3D%22130%22%20y2%3D%22274%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22190%22%20y1%3D%2214%22%20x2%3D%22190%22%20y2%3D%22274%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22250%22%20y1%3D%2214%22%20x2%3D%22250%22%20y2%3D%22274%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22310%22%20y1%3D%2214%22%20x2%3D%22310%22%20y2%3D%22274%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22370%22%20y1%3D%2214%22%20x2%3D%22370%22%20y2%3D%22274%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%22100.0%22%20y%3D%22296%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Ctext%20x%3D%22160.0%22%20y%3D%22296%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22220.0%22%20y%3D%22296%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Ctext%20x%3D%22280.0%22%20y%3D%22296%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22340.0%22%20y%3D%22296%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E5%3C/text%3E%3Ctext%20x%3D%22220.0%22%20y%3D%22316%22%20font-size%3D%2215%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3ETag%3C/text%3E%3C/svg%3E",
      "ratio": 0.8256,
-     "breite": 45
+     "breite": 45,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde eine eigene Geschichte mit Hochklettern und Zurückrutschen. Schreibe eine Frage und löse sie.",
      "loesung": "Zum Beispiel: Ein Käfer klettert am Tag 5 m und rutscht in der Nacht 2 m zurück. Die Wand ist 11 m hoch. Er ist am 3. Tag oben.",
+     "niveau": 3,
      "z": 6,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

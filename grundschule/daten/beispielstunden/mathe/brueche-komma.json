@@ -372,8 +372,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Lege ab, miss und trage ein. m, dm, cm und alles in cm.",
      "zellen": [
       [
        "Länge",
@@ -435,23 +433,30 @@
      "zl": 8,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 10,
      "align": "mitte",
-     "zh": 10
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Lege ab, miss und trage ein. m, dm, cm und alles in cm.",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Längen in der Tafel sind gleich? Welche sehen ähnlich aus und sind verschieden?",
+     "loesung": "Gleich sind 3,7 m und 3,70 m. Ähnlich, aber verschieden sind 3 m 7 cm und 3,7 m.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Gleich sind 3,7 m und 3,70 m. Ähnlich, aber verschieden sind 3 m 7 cm und 3,7 m."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum sind 3 m 7 cm nicht 3,7 m? Erkläre mit der Tafel.",
+     "loesung": "Bei 3,7 m steht die 7 bei den Dezimetern, das sind 70 cm. Bei 3 m 7 cm sind es nur 7 cm.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Bei 3,7 m steht die 7 bei den Dezimetern, das sind 70 cm. Bei 3 m 7 cm sind es nur 7 cm."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -465,13 +470,18 @@
    },
    "bs": [
     {
-     "typ": "groessen",
      "anw": "Wandle um.",
-     "niveau": 1,
-     "sp": 2,
+     "art": "einfach",
      "bereiche": [
       "laenge"
      ],
+     "gross": false,
+     "n": 12,
+     "sp": 2,
+     "frage": false,
+     "fz": 2,
+     "typ": "groessen",
+     "niveau": 1,
      "items": [
       {
        "t": "1 m 20 cm = {} cm",
@@ -500,13 +510,18 @@
      ]
     },
     {
-     "typ": "groessen",
      "anw": "Setze <, > oder = ein.",
-     "niveau": 2,
-     "sp": 2,
+     "art": "einfach",
      "bereiche": [
       "laenge"
      ],
+     "gross": false,
+     "n": 12,
+     "sp": 2,
+     "frage": false,
+     "fz": 2,
+     "typ": "groessen",
+     "niveau": 2,
      "items": [
       {
        "t": "1,4 m {o} 1 m 4 cm",
@@ -535,18 +550,20 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Lea sagt: „¾ m ist 15 cm länger als ½ m.“ Stimmt das? Begründe.",
+     "loesung": "Nein. ¾ m sind 75 cm, ½ m sind 50 cm. Der Unterschied ist 25 cm. 15 ist richtig bei Stunden, nicht bei Metern.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Nein. ¾ m sind 75 cm, ½ m sind 50 cm. Der Unterschied ist 25 cm. 15 ist richtig bei Stunden, nicht bei Metern."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Tim rechnet 3,48 m + 4,3 m = 7,51 m. Finde den Fehler und rechne richtig.",
+     "loesung": "Tim hat 48 und 3 addiert. 3 sind aber 3 Dezimeter, also 30 cm. 348 cm + 430 cm = 778 cm = 7,78 m.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Tim hat 48 und 3 addiert. 3 sind aber 3 Dezimeter, also 30 cm. 348 cm + 430 cm = 778 cm = 7,78 m."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -566,12 +583,13 @@
    },
    "bs": [
     {
-     "typ": "ticket",
      "art": "frage",
+     "woerter": "",
      "frage": "Was ist länger: 2,5 m oder 2 m 45 cm? Begründe mit m, dm und cm.",
      "sp": 2,
      "n": 6,
-     "name": true
+     "name": true,
+     "typ": "ticket"
     }
    ]
   }

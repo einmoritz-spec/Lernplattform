@@ -405,16 +405,15 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/werken/feilen.svg",
      "ratio": 0.6667,
      "breite": 54,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "zuordnen",
      "anw": "Verbinde jedes Werkzeug mit seiner Wirkung.",
      "text": "Feinsäge = trennt ein Stück ab\nRaspel = nimmt viel ab, die Fläche ist rau\nFeile = glättet die Raspelspuren\nSchleifpapier = bricht Kanten und macht fein",
      "reihe": [
@@ -422,13 +421,22 @@
       0,
       3,
       1
-     ]
+     ],
+     "typ": "zuordnen"
     },
     {
-     "typ": "ordnen",
      "anw": "Nummeriere deinen Arbeitsplan in der richtigen Reihenfolge.",
      "geschichte": "eigen",
-     "text": "Ich spanne die Leiste fest ein.\nIch säge ein Stück mit der Feinsäge ab.\nIch raspele die Kanten rund.\nIch feile die Raspelspuren glatt.\nIch schleife erst mit Körnung 80, dann mit 120.\nIch prüfe mit den Fingern und einem Tuch."
+     "text": "Ich spanne die Leiste fest ein.\nIch säge ein Stück mit der Feinsäge ab.\nIch raspele die Kanten rund.\nIch feile die Raspelspuren glatt.\nIch schleife erst mit Körnung 80, dann mit 120.\nIch prüfe mit den Fingern und einem Tuch.",
+     "typ": "ordnen",
+     "reihe": [
+      4,
+      0,
+      3,
+      2,
+      1,
+      5
+     ]
     }
    ]
   },
@@ -442,7 +450,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüfe dein Werkstück",
@@ -473,41 +480,49 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
+     "zh": 11,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 11
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wann drückst du beim Feilen: beim Vorschieben oder beim Zurückziehen?",
+     "loesung": "Beim Vorschieben. Beim Zurückziehen drücke ich nicht.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Beim Vorschieben. Beim Zurückziehen drücke ich nicht."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum feilst du, bevor du schleifst?",
+     "loesung": "Die Feile glättet die tiefen Raspelspuren. Mit Schleifpapier allein würde es lange dauern.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Die Feile glättet die tiefen Raspelspuren. Mit Schleifpapier allein würde es lange dauern."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum formst du das Holz nicht mit Schleifpapier? Denke an den Staub.",
+     "loesung": "Dabei entsteht viel Schleifstaub. Die Form macht man vorher mit Säge, Raspel und Feile.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Dabei entsteht viel Schleifstaub. Die Form macht man vorher mit Säge, Raspel und Feile."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Tipp für das nächste Mal:",
+     "loesung": "Zum Beispiel: Ich schleife immer in Faserrichtung.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: Ich schleife immer in Faserrichtung."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut ist mein Handschmeichler gelungen:",
-     "art": "sterne"
+     "art": "sterne",
+     "typ": "selbst"
     }
    ]
   }

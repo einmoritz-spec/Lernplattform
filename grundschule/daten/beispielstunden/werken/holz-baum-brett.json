@@ -425,37 +425,39 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/werken/baum-brett.svg",
      "ratio": 0.6667,
      "breite": 40,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Damit die Probe fair ist: Was muss bei allen Hölzern gleich sein?",
+     "loesung": "Gleicher Nagel, gleicher Hammer, gleich viele Schläge, gleiche Höhe, dasselbe Kind.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Gleicher Nagel, gleicher Hammer, gleich viele Schläge, gleiche Höhe, dasselbe Kind."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vermute: In welches Holz geht der Nagel am tiefsten?",
+     "loesung": "Eigene Vermutung, zum Beispiel Linde.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Eigene Vermutung, zum Beispiel Linde."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Miss und trage ein. Eindringtiefe = 40 mm minus Rest.",
+     "loesung": "Eigene Messwerte. Die Buche hat in der Regel die kleinste Eindringtiefe.",
      "niveau": 2,
      "z": 0,
-     "loesung": "Eigene Messwerte. Die Buche hat in der Regel die kleinste Eindringtiefe."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Holz",
@@ -491,22 +493,28 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
+     "zh": 11,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 11
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ordne die Hölzer von weich nach hart.",
+     "loesung": "Zum Beispiel: Fichte, Linde, Buche (nach den eigenen Messwerten).",
      "niveau": 2,
      "z": 1,
-     "loesung": "Zum Beispiel: Fichte, Linde, Buche (nach den eigenen Messwerten)."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stimmt die Regel „Laubholz ist hart“? Begründe mit der Linde.",
+     "loesung": "Nein, nicht immer. Die Linde ist ein Laubbaum, ihr Holz ist aber weich.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Nein, nicht immer. Die Linde ist ein Laubbaum, ihr Holz ist aber weich."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -520,13 +528,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Hart oder weich?",
      "text": "**Hartholz** ist im trockenen Zustand sehr dicht. **Weichholz** ist weniger dicht.\nDie Baumart allein verrät das nicht: Die Linde ist ein Laubbaum und trotzdem weich.",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "zuordnen",
      "anw": "Verbinde jedes Holz mit seiner Verwendung.",
      "text": "Fichte = Bauholz für den Dachstuhl\nBuche = lässt sich biegen, für Möbel\nLinde = helles Holz zum Schnitzen\nEsche = zäh, für Sportgeräte und Werkzeuge",
      "reihe": [
@@ -534,35 +542,38 @@
       0,
       3,
       1
-     ]
+     ],
+     "typ": "zuordnen"
     },
     {
-     "typ": "bild",
      "src": "bilder/werken/holzwerkstoffe.svg",
      "ratio": 0.6667,
      "breite": 42,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schau auf die Schnittkante deines Sperrholzes: Wie laufen die Fasern in den Schichten?",
+     "loesung": "Von Schicht zu Schicht um 90 Grad gedreht.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Von Schicht zu Schicht um 90 Grad gedreht."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Du baust einen Stiel für eine Hacke. Welches Holz nimmst du? Begründe.",
+     "loesung": "Esche, weil ihr Holz zäh und elastisch ist.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Esche, weil ihr Holz zäh und elastisch ist."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut kann ich Hartholz und Weichholz unterscheiden:",
-     "art": "sterne"
+     "art": "sterne",
+     "typ": "selbst"
     }
    ]
   }

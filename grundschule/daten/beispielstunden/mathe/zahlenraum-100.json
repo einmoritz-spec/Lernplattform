@@ -417,17 +417,20 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht es",
+     "text": "Legt immer 10 Stäbchen zusammen. Bindet sie mit einem Ring. Ein Kind zählt nach.",
      "stil": "tipp",
-     "text": "Legt immer 10 Stäbchen zusammen. Bindet sie mit einem Ring. Ein Kind zählt nach."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "text",
-     "text": "Schreibt auf, wie viele Stäbchen im Säckchen sind."
+     "text": "Schreibt auf, wie viele Stäbchen im Säckchen sind.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Säckchen",
@@ -463,23 +466,29 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 12,
      "align": "mitte",
-     "zh": 12
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Säckchen D hat keine einzelnen Stäbchen. Was schreibt ihr bei den Einern? Warum?",
+     "loesung": "Bei den Einern steht 0. Es sind 6 Zehner und kein Einer.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Bei den Einern steht 0. Es sind 6 Zehner und kein Einer."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine eurer Zahlen als Wort und zerlege sie.",
+     "loesung": "zum Beispiel: siebenundvierzig, 47 = 40 + 7",
      "niveau": 2,
      "z": 1,
-     "loesung": "zum Beispiel: siebenundvierzig, 47 = 40 + 7"
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -493,38 +502,47 @@
    },
    "bs": [
     {
-     "typ": "stellenwert",
      "anw": "Schreibe die Zahlen. Jeder Punkt in der Spalte Z ist ein Zehnerbündel.",
-     "niveau": 1,
      "stellen": "ZE",
+     "n": 4,
      "modus": "punkte",
+     "plaettchen": 3,
+     "spalte": "E",
+     "frage": false,
+     "fz": 2,
+     "typ": "stellenwert",
+     "niveau": 1,
      "items": [
       36,
       52,
       70,
       45
-     ],
-     "n": 4
+     ]
     },
     {
-     "typ": "stellenwert",
      "anw": "Trage die Zahlen in die Stellenwerttafel ein.",
-     "niveau": 1,
      "stellen": "ZE",
+     "n": 3,
      "modus": "zahl",
+     "plaettchen": 3,
+     "spalte": "E",
+     "frage": false,
+     "fz": 2,
+     "typ": "stellenwert",
+     "niveau": 1,
      "items": [
       28,
       82,
       40
-     ],
-     "n": 3
+     ]
     },
     {
-     "typ": "vergleichen",
      "anw": "Setze <, > oder = ein.",
-     "niveau": 2,
      "modus": "zeichen",
      "bis": "100",
+     "schritt": "10",
+     "richtung": "auf",
+     "n": 4,
      "items": [
       [
        47,
@@ -543,14 +561,16 @@
        31
       ]
      ],
-     "n": 4
+     "typ": "vergleichen",
+     "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Zahl hat 5 Zehner. Sie hat 3 Einer weniger als Zehner. Wie heißt sie?",
+     "loesung": "52, denn 5 Zehner und 2 Einer.",
      "niveau": 3,
      "z": 1,
-     "loesung": "52, denn 5 Zehner und 2 Einer."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -570,25 +590,29 @@
    },
    "bs": [
     {
-     "typ": "wortkarten",
      "woerter": "Zehner, Einer, bündeln, die Null",
+     "art": "karte",
      "proZeile": 2,
      "artikel": false,
-     "groesse": 3
+     "groesse": 3,
+     "typ": "wortkarten"
     },
     {
-     "typ": "wortkarten",
      "woerter": "47, 74, 60, 63",
+     "art": "karte",
      "proZeile": 4,
      "artikel": false,
-     "groesse": 4
+     "groesse": 4,
+     "typ": "wortkarten"
     },
     {
-     "typ": "merkplakat",
      "titel": "Merke",
      "text": "**10 Einer** sind **1 Zehner**. Die Zahl zeigt links die Zehner und rechts die Einer.",
      "beispiel": "47: 4 Zehner und 7 Einer\n74: 7 Zehner und 4 Einer",
-     "hoehe": "inhalt"
+     "symbol": "merken",
+     "farbe": "gelb",
+     "hoehe": "inhalt",
+     "typ": "merkplakat"
     }
    ]
   }

@@ -426,22 +426,22 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/werken/oberflaechen.svg",
      "ratio": 0.6667,
      "breite": 56,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "So testest du fair",
      "text": "Gleiches Holz, drei Tropfen auf jedes Brettchen, 5 Minuten warten, dann abwischen.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Brettchen",
@@ -477,28 +477,36 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 10
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Auf welchen Brettchen blieb der Tropfen stehen?",
+     "loesung": "Auf den Brettchen B, C und D (bei B kann er nach einer Weile einziehen).",
      "niveau": 1,
      "z": 1,
-     "loesung": "Auf den Brettchen B, C und D (bei B kann er nach einer Weile einziehen)."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist der Test nur fair, wenn alle Brettchen aus demselben Holz sind?",
+     "loesung": "Sonst weiß man nicht, ob der Unterschied vom Holz oder von der Schicht kommt.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Sonst weiß man nicht, ob der Unterschied vom Holz oder von der Schicht kommt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was kann der Test nicht zeigen? Nenne eine Frage, die noch offen ist.",
+     "loesung": "Zum Beispiel: Er zeigt nicht, wie lange die Schicht hält, wenn man sie oft wäscht.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Er zeigt nicht, wie lange die Schicht hält, wenn man sie oft wäscht."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -512,19 +520,26 @@
    },
    "bs": [
     {
-     "typ": "ordnen",
      "anw": "Nummeriere die Schritte in der richtigen Reihenfolge.",
      "geschichte": "eigen",
-     "text": "Ich wische den Staub vom Brettchen.\nIch nehme wenig Wachs auf den Lappen.\nIch reibe das Wachs kräftig in die linke Hälfte.\nIch poliere mit dem sauberen Lappen nach.\nIch lege beide Lappen in die Metalldose."
+     "text": "Ich wische den Staub vom Brettchen.\nIch nehme wenig Wachs auf den Lappen.\nIch reibe das Wachs kräftig in die linke Hälfte.\nIch poliere mit dem sauberen Lappen nach.\nIch lege beide Lappen in die Metalldose.",
+     "typ": "ordnen",
+     "reihe": [
+      0,
+      2,
+      3,
+      4,
+      1
+     ]
     },
     {
-     "typ": "kasten",
      "titel": "Achtung Lappen",
      "text": "Lappen mit Öl können sich selbst entzünden. Manches Wachs enthält Öl. Lege deine Lappen gleich in die Dose und schließe den Deckel.",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Mein Tropfentest",
@@ -545,26 +560,33 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "zh": 9
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Schicht schützt das Holz, weil …",
+     "loesung": "… sie zwischen Wasser und Holz liegt, sodass das Wasser schlechter eindringt.",
      "niveau": 1,
      "z": 2,
-     "loesung": "… sie zwischen Wasser und Holz liegt, sodass das Wasser schlechter eindringt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Kochlöffel, eine Gartenbank, ein Holzspielzeug: Wähle einen Gegenstand. Welche Oberfläche passt? Warum?",
+     "loesung": "Zum Beispiel: Die Gartenbank braucht eine Schicht, die Regen abhält. Beim Kochlöffel und beim Spielzeug darf nichts Ungeeignetes in den Mund gelangen, man liest die Angaben auf der Dose.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Die Gartenbank braucht eine Schicht, die Regen abhält. Beim Kochlöffel und beim Spielzeug darf nichts Ungeeignetes in den Mund gelangen, man liest die Angaben auf der Dose."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut habe ich gewachst und auf die Lappen geachtet:",
-     "art": "sterne"
+     "art": "sterne",
+     "typ": "selbst"
     }
    ]
   }

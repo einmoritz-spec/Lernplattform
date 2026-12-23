@@ -340,21 +340,22 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Springe am Zeitstrahl zuerst zur vollen Stunde. Schreibe dann die Dauer auf.",
-     "gr": "normal"
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%2040%22%20width%3D%221000%22%20height%3D%22200%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Cline%20x1%3D%223%22%20y1%3D%2228%22%20x2%3D%22197%22%20y2%3D%2228%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22/%3E%3Cline%20x1%3D%2212.00%22%20y1%3D%2224.5%22%20x2%3D%2212.00%22%20y2%3D%2231.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22/%3E%3Ctext%20x%3D%2212.00%22%20y%3D%2237%22%20font-size%3D%225%22%20text-anchor%3D%22middle%22%3E8%20Uhr%3C/text%3E%3Cline%20x1%3D%2214.93%22%20y1%3D%2227.0%22%20x2%3D%2214.93%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2217.87%22%20y1%3D%2227.0%22%20x2%3D%2217.87%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2220.80%22%20y1%3D%2226.25%22%20x2%3D%2220.80%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%2223.73%22%20y1%3D%2227.0%22%20x2%3D%2223.73%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2226.67%22%20y1%3D%2227.0%22%20x2%3D%2226.67%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2229.60%22%20y1%3D%2225.5%22%20x2%3D%2229.60%22%20y2%3D%2230.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.45%22/%3E%3Cline%20x1%3D%2232.53%22%20y1%3D%2227.0%22%20x2%3D%2232.53%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2235.47%22%20y1%3D%2227.0%22%20x2%3D%2235.47%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2238.40%22%20y1%3D%2226.25%22%20x2%3D%2238.40%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%2241.33%22%20y1%3D%2227.0%22%20x2%3D%2241.33%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2244.27%22%20y1%3D%2227.0%22%20x2%3D%2244.27%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2247.20%22%20y1%3D%2224.5%22%20x2%3D%2247.20%22%20y2%3D%2231.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22/%3E%3Ctext%20x%3D%2247.20%22%20y%3D%2237%22%20font-size%3D%225%22%20text-anchor%3D%22middle%22%3E9%20Uhr%3C/text%3E%3Cline%20x1%3D%2250.13%22%20y1%3D%2227.0%22%20x2%3D%2250.13%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2253.07%22%20y1%3D%2227.0%22%20x2%3D%2253.07%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2256.00%22%20y1%3D%2226.25%22%20x2%3D%2256.00%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%2258.93%22%20y1%3D%2227.0%22%20x2%3D%2258.93%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2261.87%22%20y1%3D%2227.0%22%20x2%3D%2261.87%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2264.80%22%20y1%3D%2225.5%22%20x2%3D%2264.80%22%20y2%3D%2230.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.45%22/%3E%3Cline%20x1%3D%2267.73%22%20y1%3D%2227.0%22%20x2%3D%2267.73%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2270.67%22%20y1%3D%2227.0%22%20x2%3D%2270.67%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2273.60%22%20y1%3D%2226.25%22%20x2%3D%2273.60%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%2276.53%22%20y1%3D%2227.0%22%20x2%3D%2276.53%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2279.47%22%20y1%3D%2227.0%22%20x2%3D%2279.47%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2282.40%22%20y1%3D%2224.5%22%20x2%3D%2282.40%22%20y2%3D%2231.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22/%3E%3Ctext%20x%3D%2282.40%22%20y%3D%2237%22%20font-size%3D%225%22%20text-anchor%3D%22middle%22%3E10%20Uhr%3C/text%3E%3Cline%20x1%3D%2285.33%22%20y1%3D%2227.0%22%20x2%3D%2285.33%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2288.27%22%20y1%3D%2227.0%22%20x2%3D%2288.27%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2291.20%22%20y1%3D%2226.25%22%20x2%3D%2291.20%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%2294.13%22%20y1%3D%2227.0%22%20x2%3D%2294.13%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2297.07%22%20y1%3D%2227.0%22%20x2%3D%2297.07%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22100.00%22%20y1%3D%2225.5%22%20x2%3D%22100.00%22%20y2%3D%2230.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.45%22/%3E%3Cline%20x1%3D%22102.93%22%20y1%3D%2227.0%22%20x2%3D%22102.93%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22105.87%22%20y1%3D%2227.0%22%20x2%3D%22105.87%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22108.80%22%20y1%3D%2226.25%22%20x2%3D%22108.80%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%22111.73%22%20y1%3D%2227.0%22%20x2%3D%22111.73%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22114.67%22%20y1%3D%2227.0%22%20x2%3D%22114.67%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22117.60%22%20y1%3D%2224.5%22%20x2%3D%22117.60%22%20y2%3D%2231.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22/%3E%3Ctext%20x%3D%22117.60%22%20y%3D%2237%22%20font-size%3D%225%22%20text-anchor%3D%22middle%22%3E11%20Uhr%3C/text%3E%3Cline%20x1%3D%22120.53%22%20y1%3D%2227.0%22%20x2%3D%22120.53%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22123.47%22%20y1%3D%2227.0%22%20x2%3D%22123.47%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22126.40%22%20y1%3D%2226.25%22%20x2%3D%22126.40%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%22129.33%22%20y1%3D%2227.0%22%20x2%3D%22129.33%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22132.27%22%20y1%3D%2227.0%22%20x2%3D%22132.27%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22135.20%22%20y1%3D%2225.5%22%20x2%3D%22135.20%22%20y2%3D%2230.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.45%22/%3E%3Cline%20x1%3D%22138.13%22%20y1%3D%2227.0%22%20x2%3D%22138.13%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22141.07%22%20y1%3D%2227.0%22%20x2%3D%22141.07%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22144.00%22%20y1%3D%2226.25%22%20x2%3D%22144.00%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%22146.93%22%20y1%3D%2227.0%22%20x2%3D%22146.93%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22149.87%22%20y1%3D%2227.0%22%20x2%3D%22149.87%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22152.80%22%20y1%3D%2224.5%22%20x2%3D%22152.80%22%20y2%3D%2231.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22/%3E%3Ctext%20x%3D%22152.80%22%20y%3D%2237%22%20font-size%3D%225%22%20text-anchor%3D%22middle%22%3E12%20Uhr%3C/text%3E%3Cline%20x1%3D%22155.73%22%20y1%3D%2227.0%22%20x2%3D%22155.73%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22158.67%22%20y1%3D%2227.0%22%20x2%3D%22158.67%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22161.60%22%20y1%3D%2226.25%22%20x2%3D%22161.60%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%22164.53%22%20y1%3D%2227.0%22%20x2%3D%22164.53%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22167.47%22%20y1%3D%2227.0%22%20x2%3D%22167.47%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22170.40%22%20y1%3D%2225.5%22%20x2%3D%22170.40%22%20y2%3D%2230.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.45%22/%3E%3Cline%20x1%3D%22173.33%22%20y1%3D%2227.0%22%20x2%3D%22173.33%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22176.27%22%20y1%3D%2227.0%22%20x2%3D%22176.27%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22179.20%22%20y1%3D%2226.25%22%20x2%3D%22179.20%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%22182.13%22%20y1%3D%2227.0%22%20x2%3D%22182.13%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22185.07%22%20y1%3D%2227.0%22%20x2%3D%22185.07%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22188.00%22%20y1%3D%2224.5%22%20x2%3D%22188.00%22%20y2%3D%2231.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22/%3E%3Ctext%20x%3D%22188.00%22%20y%3D%2237%22%20font-size%3D%225%22%20text-anchor%3D%22middle%22%3E13%20Uhr%3C/text%3E%3C/svg%3E",
      "ratio": 0.2,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Was?",
@@ -408,16 +409,21 @@
      "zl": 6,
      "sp": 6,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 18,
      "align": "mitte",
-     "zh": 18
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist länger: die Busfahrt oder die Rückfahrt? Erkläre.",
+     "loesung": "Tabelle: Rundgang: 25 min und 50 min, Dauer 1 h 15 min. Fütterung: 10 min und 5 min, Dauer 15 min. Picknick: 45 min. Rückfahrt: 20 min und 15 min, Dauer 35 min. Beide Fahrten dauern gleich lang: 35 Minuten.",
      "niveau": 0,
      "z": 4,
-     "loesung": "Tabelle: Rundgang: 25 min und 50 min, Dauer 1 h 15 min. Fütterung: 10 min und 5 min, Dauer 15 min. Picknick: 45 min. Rückfahrt: 20 min und 15 min, Dauer 35 min. Beide Fahrten dauern gleich lang: 35 Minuten."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -431,11 +437,16 @@
    },
    "bs": [
     {
-     "typ": "uhr",
      "anw": "Wie lange dauert es?",
-     "niveau": 1,
+     "n": 6,
+     "genau": "halb",
      "modus": "spanne",
+     "text": "wort",
+     "sprech": "",
+     "satz": true,
      "groesse": 28,
+     "typ": "uhr",
+     "niveau": 1,
      "items": [
       [
        8,
@@ -460,18 +471,20 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Mia rechnet: Von 9.50 Uhr bis 10.10 Uhr sind es 1010 − 950 = 60 Minuten. Stimmt das? Begründe.",
+     "loesung": "Nein. Von 9.50 Uhr bis 10 Uhr sind es 10 Minuten, dann noch 10 Minuten. Es sind 20 Minuten. Eine Stunde hat 60 Minuten, nicht 100.",
      "niveau": 2,
      "z": 5,
-     "loesung": "Nein. Von 9.50 Uhr bis 10 Uhr sind es 10 Minuten, dann noch 10 Minuten. Es sind 20 Minuten. Eine Stunde hat 60 Minuten, nicht 100."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Führung dauert 1 h 35 min. Sie endet um 12.15 Uhr. Wann beginnt sie?",
+     "loesung": "Von 12.15 Uhr eine Stunde zurück ist 11.15 Uhr, dann 35 Minuten zurück. Die Führung beginnt um 10.40 Uhr.",
      "niveau": 3,
      "z": 5,
-     "loesung": "Von 12.15 Uhr eine Stunde zurück ist 11.15 Uhr, dann 35 Minuten zurück. Die Führung beginnt um 10.40 Uhr."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -491,12 +504,13 @@
    },
    "bs": [
     {
-     "typ": "ticket",
      "art": "frage",
+     "woerter": "",
      "frage": "Von 10.40 Uhr bis 11.10 Uhr sind es … Minuten. Male einen Daumen: Wie sicher bist du?",
      "sp": 2,
      "n": 6,
-     "name": true
+     "name": true,
+     "typ": "ticket"
     }
    ]
   }

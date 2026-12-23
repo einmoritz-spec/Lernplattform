@@ -312,13 +312,13 @@
    },
    "bs": [
     {
-     "typ": "begriffskarten",
      "karten": "das Schilfrohr | Gras mit Rispe. Am Ufer, noch bis 2 m tiefes Wasser. | bilder/sachunterricht/tpw/pflanzen/schilfrohr.webp | tpw S. 248–255\nder Rohrkolben | Braune Kolben. Wächst im Röhricht am Ufer. | bilder/sachunterricht/tpw/pflanzen/breitblaettriger-rohrkolben.webp | tpw S. 248–255\ndie Seerose | Wurzeln im Schlamm, Blätter oben. Stiele bis 3 m. | bilder/sachunterricht/tpw/pflanzen/weisse-seerose.webp | tpw S. 270–271\ndie Teichrose | Blätter auf dem Wasser. Wächst bis 6 m Tiefe. | bilder/sachunterricht/tpw/pflanzen/gelbe-teichrose.webp | tpw S. 278–279\ndas Hornblatt | Lebt ganz unter Wasser. Es hat keine Wurzeln. | bilder/sachunterricht/tpw/pflanzen/raues-hornblatt.webp | tpw S. 260–261\ndas Laichkraut | Krauses Laichkraut. Unter Wasser, liefert Sauerstoff. | bilder/sachunterricht/tpw/pflanzen/krauses-laichkraut.webp | tpw S. 256–257\ndie Armleuchteralge | Eine Alge. Wächst in klarem Wasser ganz tief. | bilder/sachunterricht/tpw/pflanzen/armleuchteralge.webp | tpw S. 296–297\ndie Wasserlinse | Winzige Blütenpflanze. Schwimmt frei oben. | bilder/sachunterricht/tpw/pflanzen/kleine-wasserlinse.webp | tpw S. 258–259",
      "inhalt": "alles",
      "proSeite": "8",
      "artikel": false,
      "schnitt": true,
-     "quelle": true
+     "quelle": true,
+     "typ": "begriffskarten"
     }
    ]
   },
@@ -332,19 +332,25 @@
    },
    "bs": [
     {
-     "typ": "pflanzenzonen",
      "anw": "Wie heißen die Zonen? Schreibe die Namen zu den Zahlen. In welcher Zone wächst die Pflanze? Kreuze an.",
+     "sym": [
+      "schreiben"
+     ],
      "zonen": true,
      "pflanzen": true,
      "speicher": true,
+     "n": 4,
      "items": [
       "tpw-schilfrohr",
       "tpw-weisse-seerose",
       "tpw-raues-hornblatt",
       "tpw-armleuchteralge"
      ],
-     "n": 4,
      "fest": true,
+     "zeige": "beides",
+     "quelle": true,
+     "lin": "4",
+     "typ": "pflanzenzonen",
      "mix": [
       0.6,
       0.2,
@@ -386,8 +392,7 @@
       0.5,
       0.5,
       0.5
-     ],
-     "lin": "4"
+     ]
     }
    ]
   },
@@ -401,28 +406,28 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Lina sagt: „Die Seerose schwimmt frei auf dem Wasser.“ Stimmt das? Erkläre.",
+     "loesung": "Nein. Die Seerose wurzelt im Schlamm. Nur Blätter und Blüten liegen oben.",
      "niveau": 1,
      "z": 4,
      "lin": "4",
-     "loesung": "Nein. Die Seerose wurzelt im Schlamm. Nur Blätter und Blüten liegen oben."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "In einem flachen Teich ist oft der ganze Boden bewachsen. Warum?",
+     "loesung": "Das Licht reicht bis zum Boden. Darum können dort Pflanzen wachsen.",
      "niveau": 2,
      "z": 4,
      "lin": "4",
-     "loesung": "Das Licht reicht bis zum Boden. Darum können dort Pflanzen wachsen."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "An der Bleilochtalsperre in Thüringen steigt und sinkt das Wasser stark. Was bedeutet das für das Schilf?",
+     "loesung": "Dort bildet sich meist kein Schilfgürtel, weil der Wasserstand stark schwankt.",
      "niveau": 3,
      "z": 4,
      "lin": "4",
-     "loesung": "Dort bildet sich meist kein Schilfgürtel, weil der Wasserstand stark schwankt."
+     "typ": "aufgabe"
     }
    ]
   }

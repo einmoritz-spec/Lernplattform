@@ -399,15 +399,20 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schneide eine Karte aus. Falte sie an der gestrichelten Linie, die Zeichnung ist außen. Schneide die Figur aus."
+     "text": "Schneide eine Karte aus. Falte sie an der gestrichelten Linie, die Zeichnung ist außen. Schneide die Figur aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzY0Ij48cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE3MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMTAwIiB5MT0iNCIgeDI9IjEwMCIgeTI9IjE3NiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAwIDIyKSBzY2FsZSgxLjU1KSI+PHBhdGggZD0iTTAsMjIgQzgsMCA1NSwyIDU1LDMyIEM1NSw1NSAyMiw3MCAwLDg4IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9nPjx0ZXh0IHg9IjEyIiB5PSIyMiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iI2M5OGEwMCI+4piFPC90ZXh0PjxyZWN0IHg9IjIwNCIgeT0iNCIgd2lkdGg9IjE5MiIgaGVpZ2h0PSIxNzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjMwMCIgeTE9IjQiIHgyPSIzMDAiIHkyPSIxNzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwMCAyMikgc2NhbGUoMS41NSkiPjxwYXRoIGQ9Ik0wLDIgTDI4LDM0IEwxNCwzNCBMNDQsNjYgTDI0LDY2IEw1Miw4MCBMMTAsODAgTDEwLDkwIEwwLDkwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9nPjx0ZXh0IHg9IjIxMiIgeT0iMjIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiNjOThhMDAiPuKYhTwvdGV4dD48cmVjdCB4PSI0IiB5PSIxODQiIHdpZHRoPSIxOTIiIGhlaWdodD0iMTcyIiBmaWxsPSJub25lIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSIxMDAiIHkxPSIxODQiIHgyPSIxMDAiIHkyPSIzNTYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMCAyMDIpIHNjYWxlKDEuNTUpIj48cGF0aCBkPSJNMCw4IEw1Miw0NCBMNDAsNDQgTDQwLDg4IEwyMCw4OCBMMjAsNjIgTDAsNjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L2c+PHRleHQgeD0iMTIiIHk9IjIwMiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iI2M5OGEwMCI+4piF4piFPC90ZXh0PjxyZWN0IHg9IjIwNCIgeT0iMTg0IiB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE3MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzAwIiB5MT0iMTg0IiB4Mj0iMzAwIiB5Mj0iMzU2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMDAgMjAyKSBzY2FsZSgxLjU1KSI+PHBhdGggZD0iTTAsMTQgQzE4LDAgNTUsMCA1NSwyMiBDNTUsNDAgMzQsNDQgMTgsNDUgQzQ2LDQ4IDU0LDgwIDMyLDg2IEMxOCw5MCA2LDc0IDAsNjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L2c+PHRleHQgeD0iMjEyIiB5PSIyMDIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiNjOThhMDAiPuKYheKYheKYhTwvdGV4dD48L3N2Zz4=",
      "ratio": 0.91,
      "breite": 100,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -420,25 +425,29 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Verbinde jeden Faltschnitt mit seiner Figur.",
-     "z": 0,
      "loesung": "a und 3, b und 5, c und 1, d und 4",
-     "niveau": 1
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MTUgNTY1Ij48dGV4dCB4PSI4IiB5PSI2NyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiI+YTwvdGV4dD48cmVjdCB4PSI0MCIgeT0iMTUiIHdpZHRoPSI3MiIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNmMWYxZjEiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIxIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAgMjApIj48cGF0aCBkPSJNMCwyMiBDOCwwIDU1LDIgNTUsMzIgQzU1LDU1IDIyLDcwIDAsODggWiIgZmlsbD0iI2Y0YTNhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz48bGluZSB4MT0iNDAiIHkxPSIxMSIgeDI9IjQwIiB5Mj0iMTE5IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0Ii8+PGNpcmNsZSBjeD0iMTM4IiBjeT0iNjUiIHI9IjQiIGZpbGw9IiMyMjIiLz48dGV4dCB4PSI4IiB5PSIyMDQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiPmI8L3RleHQ+PHJlY3QgeD0iNDAiIHk9IjE1MiIgd2lkdGg9IjcyIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2YxZjFmMSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjEiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MCAxNTcpIj48cGF0aCBkPSJNMCwyIEwyOCwzNCBMMTQsMzQgTDQ0LDY2IEwyNCw2NiBMNTIsODAgTDEwLDgwIEwxMCw5MCBMMCw5MCBaIiBmaWxsPSIjYjllMmJkIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9nPjxsaW5lIHgxPSI0MCIgeTE9IjE0OCIgeDI9IjQwIiB5Mj0iMjU2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0Ii8+PGNpcmNsZSBjeD0iMTM4IiBjeT0iMjAyIiByPSI0IiBmaWxsPSIjMjIyIi8+PHRleHQgeD0iOCIgeT0iMzQxIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIj5jPC90ZXh0PjxyZWN0IHg9IjQwIiB5PSIyODkiIHdpZHRoPSI3MiIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNmMWYxZjEiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIxIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAgMjk0KSI+PHBhdGggZD0iTTAsNiBDMzUsNiA1NSwzMCA1NSw1MCBMMTgsNTAgTDIyLDg4IEwwLDg4IFoiIGZpbGw9IiNmYmUwOGEiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L2c+PGxpbmUgeDE9IjQwIiB5MT0iMjg1IiB4Mj0iNDAiIHkyPSIzOTMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz48Y2lyY2xlIGN4PSIxMzgiIGN5PSIzMzkiIHI9IjQiIGZpbGw9IiMyMjIiLz48dGV4dCB4PSI4IiB5PSI0NzgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiPmQ8L3RleHQ+PHJlY3QgeD0iNDAiIHk9IjQyNiIgd2lkdGg9IjcyIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2YxZjFmMSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjEiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MCA0MzEpIj48cGF0aCBkPSJNMCw4IEw1Miw0NCBMNDAsNDQgTDQwLDg4IEwyMCw4OCBMMjAsNjIgTDAsNjIgWiIgZmlsbD0iI2E5YzhmNSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz48bGluZSB4MT0iNDAiIHkxPSI0MjIiIHgyPSI0MCIgeTI9IjUzMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPjxjaXJjbGUgY3g9IjEzOCIgY3k9IjQ3NiIgcj0iNCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjI2MiIgY3k9IjU2IiByPSI0IiBmaWxsPSIjMjIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzMwIDgpIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTAsNiBDMzUsNiA1NSwzMCA1NSw1MCBMMTgsNTAgTDIyLDg4IEwwLDg4IFoiIHRyYW5zZm9ybT0ic2NhbGUoLTEsMSkiLz48cGF0aCBkPSJNMCw2IEMzNSw2IDU1LDMwIDU1LDUwIEwxOCw1MCBMMjIsODggTDAsODggWiIgLz48L2c+PGcgZmlsbD0iI2ZiZTA4YSIgc3Ryb2tlPSIjZmJlMDhhIiBzdHJva2Utd2lkdGg9IjAuOSI+PHBhdGggZD0iTTAsNiBDMzUsNiA1NSwzMCA1NSw1MCBMMTgsNTAgTDIyLDg4IEwwLDg4IFoiIHRyYW5zZm9ybT0ic2NhbGUoLTEsMSkiLz48cGF0aCBkPSJNMCw2IEMzNSw2IDU1LDMwIDU1LDUwIEwxOCw1MCBMMjIsODggTDAsODggWiIgLz48L2c+PC9nPjx0ZXh0IHg9IjM5OCIgeT0iNjIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj4xPC90ZXh0PjxjaXJjbGUgY3g9IjI2MiIgY3k9IjE2NyIgcj0iNCIgZmlsbD0iIzIyMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMzMCAxMTkpIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTAsOCBMNTIsNDQgTDQwLDQ0IEw0MCw4OCBMMjAsODggTDIwLDYyIEwwLDYyIFoiIHRyYW5zZm9ybT0ic2NhbGUoLTEsMSkiLz48cGF0aCBkPSJNMCw4IEw1Miw0NCBMNDAsNDQgTDQwLDg4IEwyMCw4OCBMMjAsNjIgTDAsNjIgWiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAxNikiLz48L2c+PGcgZmlsbD0iI2E5YzhmNSIgc3Ryb2tlPSIjYTljOGY1IiBzdHJva2Utd2lkdGg9IjAuOSI+PHBhdGggZD0iTTAsOCBMNTIsNDQgTDQwLDQ0IEw0MCw4OCBMMjAsODggTDIwLDYyIEwwLDYyIFoiIHRyYW5zZm9ybT0ic2NhbGUoLTEsMSkiLz48cGF0aCBkPSJNMCw4IEw1Miw0NCBMNDAsNDQgTDQwLDg4IEwyMCw4OCBMMjAsNjIgTDAsNjIgWiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAxNikiLz48L2c+PC9nPjx0ZXh0IHg9IjM5OCIgeT0iMTczIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+MjwvdGV4dD48Y2lyY2xlIGN4PSIyNjIiIGN5PSIyNzgiIHI9IjQiIGZpbGw9IiMyMjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMzAgMjMwKSI+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0wLDIyIEM4LDAgNTUsMiA1NSwzMiBDNTUsNTUgMjIsNzAgMCw4OCBaIiB0cmFuc2Zvcm09InNjYWxlKC0xLDEpIi8+PHBhdGggZD0iTTAsMjIgQzgsMCA1NSwyIDU1LDMyIEM1NSw1NSAyMiw3MCAwLDg4IFoiIC8+PC9nPjxnIGZpbGw9IiNmNGEzYTAiIHN0cm9rZT0iI2Y0YTNhMCIgc3Ryb2tlLXdpZHRoPSIwLjkiPjxwYXRoIGQ9Ik0wLDIyIEM4LDAgNTUsMiA1NSwzMiBDNTUsNTUgMjIsNzAgMCw4OCBaIiB0cmFuc2Zvcm09InNjYWxlKC0xLDEpIi8+PHBhdGggZD0iTTAsMjIgQzgsMCA1NSwyIDU1LDMyIEM1NSw1NSAyMiw3MCAwLDg4IFoiIC8+PC9nPjwvZz48dGV4dCB4PSIzOTgiIHk9IjI4NCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPjM8L3RleHQ+PGNpcmNsZSBjeD0iMjYyIiBjeT0iMzg5IiByPSI0IiBmaWxsPSIjMjIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzMwIDM0MSkiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMCw4IEw1Miw0NCBMNDAsNDQgTDQwLDg4IEwyMCw4OCBMMjAsNjIgTDAsNjIgWiIgdHJhbnNmb3JtPSJzY2FsZSgtMSwxKSIvPjxwYXRoIGQ9Ik0wLDggTDUyLDQ0IEw0MCw0NCBMNDAsODggTDIwLDg4IEwyMCw2MiBMMCw2MiBaIiAvPjwvZz48ZyBmaWxsPSIjYTljOGY1IiBzdHJva2U9IiNhOWM4ZjUiIHN0cm9rZS13aWR0aD0iMC45Ij48cGF0aCBkPSJNMCw4IEw1Miw0NCBMNDAsNDQgTDQwLDg4IEwyMCw4OCBMMjAsNjIgTDAsNjIgWiIgdHJhbnNmb3JtPSJzY2FsZSgtMSwxKSIvPjxwYXRoIGQ9Ik0wLDggTDUyLDQ0IEw0MCw0NCBMNDAsODggTDIwLDg4IEwyMCw2MiBMMCw2MiBaIiAvPjwvZz48L2c+PHRleHQgeD0iMzk4IiB5PSIzOTUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj40PC90ZXh0PjxjaXJjbGUgY3g9IjI2MiIgY3k9IjUwMCIgcj0iNCIgZmlsbD0iIzIyMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMzMCA0NTIpIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTAsMiBMMjgsMzQgTDE0LDM0IEw0NCw2NiBMMjQsNjYgTDUyLDgwIEwxMCw4MCBMMTAsOTAgTDAsOTAgWiIgdHJhbnNmb3JtPSJzY2FsZSgtMSwxKSIvPjxwYXRoIGQ9Ik0wLDIgTDI4LDM0IEwxNCwzNCBMNDQsNjYgTDI0LDY2IEw1Miw4MCBMMTAsODAgTDEwLDkwIEwwLDkwIFoiIC8+PC9nPjxnIGZpbGw9IiNiOWUyYmQiIHN0cm9rZT0iI2I5ZTJiZCIgc3Ryb2tlLXdpZHRoPSIwLjkiPjxwYXRoIGQ9Ik0wLDIgTDI4LDM0IEwxNCwzNCBMNDQsNjYgTDI0LDY2IEw1Miw4MCBMMTAsODAgTDEwLDkwIEwwLDkwIFoiIHRyYW5zZm9ybT0ic2NhbGUoLTEsMSkiLz48cGF0aCBkPSJNMCwyIEwyOCwzNCBMMTQsMzQgTDQ0LDY2IEwyNCw2NiBMNTIsODAgTDEwLDgwIEwxMCw5MCBMMCw5MCBaIiAvPjwvZz48L2c+PHRleHQgeD0iMzk4IiB5PSI1MDYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj41PC90ZXh0Pjwvc3ZnPg==",
      "ratio": 1.3614,
      "breite": 62,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Eine Figur bleibt übrig. Warum hat sie keine Spiegelachse?",
-     "z": 2,
      "loesung": "Figur 2: Die Hälften sind verschoben und liegen nicht aufeinander.",
-     "niveau": 2
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -451,15 +460,17 @@
    },
    "bs": [
     {
-     "typ": "punktfeld",
      "anw": "Zeichne die Spiegelachse ein.",
      "art": "karo",
      "breite": 12,
      "hoehe": 8,
-     "k": "7",
      "achse": "senkrecht",
+     "k": "7",
      "modus": "finden",
      "figurArt": "motiv",
+     "motiv": "",
+     "stufe": "mittel",
+     "typ": "punktfeld",
      "figur": [
       [
        [
@@ -490,15 +501,17 @@
      "niveau": 1
     },
     {
-     "typ": "punktfeld",
      "anw": "Zeichne das Spiegelbild.",
      "art": "karo",
      "breite": 12,
      "hoehe": 8,
-     "k": "7",
      "achse": "senkrecht",
+     "k": "7",
      "modus": "spiegeln",
      "figurArt": "motiv",
+     "motiv": "",
+     "stufe": "mittel",
+     "typ": "punktfeld",
      "figur": [
       [
        [
@@ -537,15 +550,17 @@
      "niveau": 2
     },
     {
-     "typ": "punktfeld",
      "anw": "Zeichne das Spiegelbild unter die Achse.",
      "art": "karo",
      "breite": 16,
      "hoehe": 8,
-     "k": "7",
      "achse": "waagerecht",
+     "k": "7",
      "modus": "spiegeln",
      "figurArt": "motiv",
+     "motiv": "",
+     "stufe": "mittel",
+     "typ": "punktfeld",
      "figur": [
       [
        [

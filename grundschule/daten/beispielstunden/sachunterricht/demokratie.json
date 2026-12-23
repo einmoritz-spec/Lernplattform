@@ -432,19 +432,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Vier Wahlregeln",
      "text": "**allgemein:** Alle dürfen wählen.   **frei:** Niemand wird gedrängt.\n**gleich:** Jede Stimme zählt gleich viel.   **geheim:** Niemand sieht, was ich wähle.",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüfe jeden Fall. Schreibe ja oder nein und die fehlende Regel auf.",
+     "loesung": "1: nein, gleich. 2: nein, allgemein. 3: nein, geheim. 4: nein, frei. 5: ja, keine Regel fehlt.",
+     "niveau": 0,
      "z": 0,
-     "loesung": "1: nein, gleich. 2: nein, allgemein. 3: nein, geheim. 4: nein, frei. 5: ja, keine Regel fehlt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Fall",
@@ -481,28 +483,35 @@
      "sp": 3,
      "kopf": true,
      "zh": 10,
-     "breiten": "inhalt"
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wähle einen Fall mit „nein“. Wie wird die Wahl fair?",
+     "loesung": "Zum Beispiel Fall 3: Jedes Kind kreuzt allein auf einem Zettel an.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Zum Beispiel Fall 3: Jedes Kind kreuzt allein auf einem Zettel an."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist die geheime Wahl wichtig, wenn ein Kind sehr beliebt ist?",
+     "loesung": "Niemand sieht meine Stimme. Ich kann wählen, was ich will, ohne Ärger zu bekommen.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Niemand sieht meine Stimme. Ich kann wählen, was ich will, ohne Ärger zu bekommen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Es gibt noch die Regel unmittelbar. Sie bedeutet: Wir wählen direkt. Erfinde einen Fall, in dem sie fehlt.",
+     "loesung": "Zum Beispiel: Die Klasse wählt nur drei Kinder, und die drei bestimmen dann den Klassensprecher.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Die Klasse wählt nur drei Kinder, und die drei bestimmen dann den Klassensprecher."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -516,7 +525,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Spiel",
@@ -547,28 +555,36 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 14
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welches Spiel hat die meisten Stimmen?",
+     "loesung": "Das Spiel mit den meisten Strichen. Die Antwort hängt von unserer Wahl ab.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Das Spiel mit den meisten Strichen. Die Antwort hängt von unserer Wahl ab."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was schlägst du für die Kinder vor, deren Spiel nicht gewonnen hat?",
+     "loesung": "Zum Beispiel: Nächste Woche spielen wir das zweite Spiel. Das ist ein Kompromiss.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Zum Beispiel: Nächste Woche spielen wir das zweite Spiel. Das ist ein Kompromiss."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist es nicht genug, wenn nur die Mehrheit bestimmt?",
+     "loesung": "Die Minderheit soll nicht übergangen werden. Auch ihre Wünsche zählen.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Die Minderheit soll nicht übergangen werden. Auch ihre Wünsche zählen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -587,13 +603,13 @@
    },
    "bs": [
     {
-     "typ": "begriffskarten",
      "karten": "Wahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist\nWahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist\nWahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist\nWahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist\nWahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist\nWahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist\nWahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist\nWahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist",
      "inhalt": "worterkl",
      "proSeite": "8",
      "artikel": false,
      "schnitt": true,
-     "quelle": false
+     "quelle": false,
+     "typ": "begriffskarten"
     }
    ]
   }

@@ -329,12 +329,16 @@
    },
    "bs": [
     {
-     "typ": "tierruf",
+     "anw": "",
+     "sym": [
+      "sprechen",
+      "schreiben"
+     ],
      "s1": "en",
      "s2": "tr",
      "s3": "fr",
      "hilfe": true,
-     "anw": ""
+     "typ": "tierruf"
     }
    ]
   },
@@ -348,7 +352,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Tier",
@@ -380,21 +383,27 @@
      "sp": 3,
      "kopf": true,
      "zh": 24,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
+     "anw": "Welcher Ruf gefällt dir am besten? Schreibe ihn so, wie er klingt.",
+     "loesung": "Zum Beispiel: cocorico.",
      "niveau": 1,
      "z": 2,
-     "anw": "Welcher Ruf gefällt dir am besten? Schreibe ihn so, wie er klingt.",
-     "loesung": "Zum Beispiel: cocorico."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
+     "anw": "Was ist bei allen gleich, was ist anders? Schreibe oder sprich.",
+     "loesung": "Zum Beispiel: Die Katze klingt fast gleich, der Hahn ganz verschieden.",
      "niveau": 3,
      "z": 2,
-     "anw": "Was ist bei allen gleich, was ist anders? Schreibe oder sprich.",
-     "loesung": "Zum Beispiel: Die Katze klingt fast gleich, der Hahn ganz verschieden."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

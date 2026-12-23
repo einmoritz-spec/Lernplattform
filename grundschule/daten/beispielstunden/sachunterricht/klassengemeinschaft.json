@@ -313,13 +313,13 @@
    },
    "bs": [
     {
-     "typ": "begriffskarten",
      "karten": "Im Stuhlkreis | Viele reden gleichzeitig. Mia versteht nichts.\nIn der Bauecke | Alle wollen die langen Steine.\nBeim Aufräumen | Immer räumen die zwei gleichen Kinder alles auf.\nIn der Pause | Ben steht allein. Keiner fragt ihn.",
      "inhalt": "worterkl",
      "proSeite": "4",
      "artikel": false,
      "schnitt": true,
-     "quelle": false
+     "quelle": false,
+     "typ": "begriffskarten"
     }
    ]
   },
@@ -333,25 +333,29 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Das Problem ist … und es stört …",
+     "loesung": "Alle wollen die Steine. Das stört alle in der Bauecke.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Alle wollen die Steine. Das stört alle in der Bauecke."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Regel: Wir …",
+     "loesung": "Wir wechseln uns ab.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Wir wechseln uns ab."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "Unser Regel-Check: Kreuzt an."
+     "text": "Unser Regel-Check: Kreuzt an.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Frage",
@@ -377,15 +381,20 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
+     "zh": 11,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 11
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was machen wir, wenn es doch passiert?",
+     "loesung": "Wir sagen freundlich Stopp.",
      "niveau": 3,
      "z": 1,
-     "loesung": "Wir sagen freundlich Stopp."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

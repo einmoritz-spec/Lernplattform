@@ -373,14 +373,14 @@
    },
    "bs": [
     {
-     "typ": "zahlenstrahl",
      "anw": "Knicke, halbiere und rechne: Welche Zahl liegt in der Mitte?",
      "von": 600000,
      "bis": 800000,
      "schritt": 50000,
      "beschr": 4,
-     "modus": "mitte",
      "anzahl": 3,
+     "modus": "mitte",
+     "typ": "zahlenstrahl",
      "marken": [],
      "paare": [
       [
@@ -398,30 +398,33 @@
      ]
     },
     {
-     "typ": "zahlenstrahl",
      "anw": "Zoome hinein: Trage 730 500 in diesen Abschnitt ein.",
      "von": 700000,
      "bis": 750000,
      "schritt": 25000,
      "beschr": 2,
-     "modus": "eintragen",
      "anzahl": 1,
+     "modus": "eintragen",
+     "typ": "zahlenstrahl",
      "marken": [
       730500
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Erkläre: Wie findest du den Platz einer großen Zahl?",
      "loesung": "Ich bilde immer wieder die Mitte zwischen zwei Zahlen, bis die gesuchte Zahl ganz nah ist.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: 795 000 zwischen 600 000 und 800 000. Geht es schneller als mit der Mitte?",
-     "niveau": 3,
      "loesung": "Ja. 800 000 minus 5 000 ist 795 000, also liegt die Zahl ganz knapp vor 800 000.",
-     "z": 2
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -435,14 +438,14 @@
    },
    "bs": [
     {
-     "typ": "zahlenstrahl",
      "anw": "Trage die Zahlen ein.",
      "von": 0,
      "bis": 1000000,
      "schritt": 100000,
      "beschr": 5,
-     "modus": "eintragen",
      "anzahl": 3,
+     "modus": "eintragen",
+     "typ": "zahlenstrahl",
      "marken": [
       200000,
       600000,
@@ -451,14 +454,14 @@
      "niveau": 1
     },
     {
-     "typ": "zahlenstrahl",
      "anw": "Trage die Zahlen ein. Nenne deine Hilfszahl.",
      "von": 300000,
      "bis": 400000,
      "schritt": 50000,
      "beschr": 2,
-     "modus": "eintragen",
      "anzahl": 3,
+     "modus": "eintragen",
+     "typ": "zahlenstrahl",
      "marken": [
       310000,
       355000,
@@ -467,18 +470,20 @@
      "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "240 000 wurde ganz nah bei 300 000 eingetragen (Strahl von 200 000 bis 300 000). Kann das stimmen? Begründe.",
-     "niveau": 3,
      "loesung": "Nein. Die Mitte ist 250 000. 240 000 liegt knapp links von der Mitte, nicht bei 300 000.",
-     "z": 3
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Denke dir eine Zahl zwischen 100 000 und 200 000. Dein Nachbarkind findet sie mit Fragen nach der Mitte.",
-     "niveau": 3,
      "loesung": "Eigene Lösung. Gute Frage: Ist die Zahl größer als 150 000?",
-     "z": 2
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -498,11 +503,12 @@
    },
    "bs": [
     {
-     "typ": "wortkarten",
      "woerter": "0, 400 000, 500 000, 600 000, 700 000, 730 500, 750 000, 775 000, 795 000, 800 000, 1 000 000",
+     "art": "karte",
      "proZeile": 2,
      "artikel": false,
-     "groesse": 3
+     "groesse": 3,
+     "typ": "wortkarten"
     }
    ]
   }

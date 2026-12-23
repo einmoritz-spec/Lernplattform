@@ -426,16 +426,15 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20480%20210%22%20width%3D%22480%22%20height%3D%22210%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cline%20x1%3D%22110%22%20y1%3D%2230%22%20x2%3D%2230%22%20y2%3D%22160%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22110%22%20y1%3D%2230%22%20x2%3D%2230%22%20y2%3D%22160%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2230%22%20y1%3D%22160%22%20x2%3D%22190%22%20y2%3D%22160%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2230%22%20y1%3D%22160%22%20x2%3D%22190%22%20y2%3D%22160%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22190%22%20y1%3D%22160%22%20x2%3D%22110%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22190%22%20y1%3D%22160%22%20x2%3D%22110%22%20y2%3D%2230%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%2230%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%2230%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%22160%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%22160%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%22160%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%22160%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%22110%22%20y%3D%22200%22%20text-anchor%3D%22middle%22%20font-size%3D%2224%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EDreieck%3C/text%3E%3Cline%20x1%3D%22300%22%20y1%3D%2230%22%20x2%3D%22440%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22300%22%20y1%3D%2230%22%20x2%3D%22440%22%20y2%3D%2230%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22440%22%20y1%3D%2230%22%20x2%3D%22440%22%20y2%3D%22160%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22440%22%20y1%3D%2230%22%20x2%3D%22440%22%20y2%3D%22160%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22440%22%20y1%3D%22160%22%20x2%3D%22300%22%20y2%3D%22160%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22440%22%20y1%3D%22160%22%20x2%3D%22300%22%20y2%3D%22160%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22300%22%20y1%3D%22160%22%20x2%3D%22300%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22300%22%20y1%3D%22160%22%20x2%3D%22300%22%20y2%3D%2230%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%2230%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%2230%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22440%22%20cy%3D%2230%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22440%22%20cy%3D%2230%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22440%22%20cy%3D%22160%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22440%22%20cy%3D%22160%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22160%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22160%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%22370%22%20y%3D%22200%22%20text-anchor%3D%22middle%22%20font-size%3D%2224%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EViereck%3C/text%3E%3C/svg%3E",
      "ratio": 0.4375,
      "breite": 62,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Beim Drücken",
@@ -456,30 +455,37 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "zh": 10
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was passiert beim Viereck, wenn du drückst?",
+     "loesung": "Es wird schief. Die Ecken drehen sich.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Es wird schief. Die Ecken drehen sich."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mach das Viereck fest. Zeichne deine Leiste ein.",
+     "loesung": "Eine schräge Leiste von einer Ecke zur gegenüberliegenden Ecke.",
      "niveau": 2,
      "z": 0,
-     "loesung": "Eine schräge Leiste von einer Ecke zur gegenüberliegenden Ecke."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20220%20220%22%20width%3D%22220%22%20height%3D%22220%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cline%20x1%3D%2220%22%20y1%3D%2220%22%20x2%3D%22200%22%20y2%3D%2220%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2220%22%20y1%3D%2220%22%20x2%3D%22200%22%20y2%3D%2220%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22200%22%20y1%3D%2220%22%20x2%3D%22200%22%20y2%3D%22200%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22200%22%20y1%3D%2220%22%20x2%3D%22200%22%20y2%3D%22200%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22200%22%20y1%3D%22200%22%20x2%3D%2220%22%20y2%3D%22200%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22200%22%20y1%3D%22200%22%20x2%3D%2220%22%20y2%3D%22200%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2220%22%20y1%3D%22200%22%20x2%3D%2220%22%20y2%3D%2220%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2220%22%20y1%3D%22200%22%20x2%3D%2220%22%20y2%3D%2220%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%2220%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%2220%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%22200%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%22200%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E",
      "ratio": 1,
      "breite": 45,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -493,39 +499,42 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20560%20246%22%20width%3D%22560%22%20height%3D%22246%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cline%20x1%3D%2260%22%20y1%3D%2230%22%20x2%3D%22250%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2260%22%20y1%3D%2230%22%20x2%3D%22250%22%20y2%3D%2230%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22250%22%20y1%3D%2230%22%20x2%3D%22215%22%20y2%3D%22200%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22250%22%20y1%3D%2230%22%20x2%3D%22215%22%20y2%3D%22200%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22215%22%20y1%3D%22200%22%20x2%3D%2225%22%20y2%3D%22200%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22215%22%20y1%3D%22200%22%20x2%3D%2225%22%20y2%3D%22200%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2225%22%20y1%3D%22200%22%20x2%3D%2260%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2225%22%20y1%3D%22200%22%20x2%3D%2260%22%20y2%3D%2230%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2230%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2230%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22250%22%20cy%3D%2230%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22250%22%20cy%3D%2230%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22215%22%20cy%3D%22200%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22215%22%20cy%3D%22200%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2225%22%20cy%3D%22200%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%2225%22%20cy%3D%22200%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%22140%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20font-size%3D%2224%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ETor%3C/text%3E%3Cline%20x1%3D%22330%22%20y1%3D%22110%22%20x2%3D%22430%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22330%22%20y1%3D%22110%22%20x2%3D%22430%22%20y2%3D%2230%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22430%22%20y1%3D%2230%22%20x2%3D%22530%22%20y2%3D%22110%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22430%22%20y1%3D%2230%22%20x2%3D%22530%22%20y2%3D%22110%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22530%22%20y1%3D%22110%22%20x2%3D%22490%22%20y2%3D%22200%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22530%22%20y1%3D%22110%22%20x2%3D%22490%22%20y2%3D%22200%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22490%22%20y1%3D%22200%22%20x2%3D%22370%22%20y2%3D%22200%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22490%22%20y1%3D%22200%22%20x2%3D%22370%22%20y2%3D%22200%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22370%22%20y1%3D%22200%22%20x2%3D%22330%22%20y2%3D%22110%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22370%22%20y1%3D%22200%22%20x2%3D%22330%22%20y2%3D%22110%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22110%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22110%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22430%22%20cy%3D%2230%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22430%22%20cy%3D%2230%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22530%22%20cy%3D%22110%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22530%22%20cy%3D%22110%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22490%22%20cy%3D%22200%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22490%22%20cy%3D%22200%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22370%22%20cy%3D%22200%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22370%22%20cy%3D%22200%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%22430%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20font-size%3D%2224%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EF%C3%BCnfeck%3C/text%3E%3C/svg%3E",
      "ratio": 0.4393,
      "breite": 82,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das Tor ist schief. Zeichne eine Strebe in das Tor.",
+     "loesung": "Eine Leiste schräg von Ecke zu Ecke.",
      "niveau": 1,
      "z": 0,
-     "loesung": "Eine Leiste schräg von Ecke zu Ecke."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe fertig: Mit der Strebe entstehen …",
+     "loesung": "… zwei Dreiecke. Dreiecke bleiben fest.",
      "niveau": 2,
      "z": 2,
-     "loesung": "… zwei Dreiecke. Dreiecke bleiben fest."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Streben braucht das Fünfeck? Zeichne sie ein und baue nach.",
+     "loesung": "Zwei Streben, zum Beispiel von der Spitze zu den beiden unteren Ecken.",
      "niveau": 3,
      "z": 1,
-     "loesung": "Zwei Streben, zum Beispiel von der Spitze zu den beiden unteren Ecken."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut kann ich Formen fest machen:",
-     "art": "sterne"
+     "art": "sterne",
+     "typ": "selbst"
     }
    ]
   }

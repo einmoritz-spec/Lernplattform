@@ -340,14 +340,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
+     "anw": "Stelle deinen Roboter auf den Start. Dein Partner liest das Programm vor. Du führst es genau aus. Bei welchem Zeichen kommt der Roboter an?",
+     "loesung": "Beim Stern.",
      "niveau": 1,
      "z": 0,
-     "anw": "Stelle deinen Roboter auf den Start. Dein Partner liest das Programm vor. Du führst es genau aus. Bei welchem Zeichen kommt der Roboter an?",
-     "loesung": "Beim Stern."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "1. vor",
@@ -360,31 +360,40 @@
      "zl": 1,
      "sp": 5,
      "kopf": false,
+     "zh": 10,
      "align": "mitte",
-     "zh": 10
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20204%20164%22%20width%3D%22204%22%20height%3D%22164%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22200%22%20height%3D%22160%22%20fill%3D%22none%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Cpolygon%20points%3D%22102.0%2C48.0%20105.5%2C57.1%20115.3%2C57.7%20107.7%2C63.9%20110.2%2C73.3%20102.0%2C68.0%2093.8%2C73.3%2096.3%2C63.9%2088.7%2C57.7%2098.5%2C57.1%22%20fill%3D%22%23f0b400%22%20stroke%3D%22%237a5a00%22/%3E%3Ccircle%20cx%3D%2222.0%22%20cy%3D%2262.0%22%20r%3D%2211%22%20fill%3D%22%23e5484d%22%20stroke%3D%22%237a1f22%22/%3E%3Cpath%20d%3D%22M102.0%20129.0L115.0%20152.0L89.0%20152.0Z%22%20fill%3D%22%2322a35a%22%20stroke%3D%22%230f5a30%22/%3E%3Cpath%20d%3D%22M62.0%2034.0C42.0%2020.0%2053.0%205.0%2062.0%2016.0C71.0%205.0%2082.0%2020.0%2062.0%2034.0Z%22%20fill%3D%22%23e0567a%22%20stroke%3D%22%237a2440%22/%3E%3Cg%20transform%3D%22rotate%280%2022.0%20144.0%29%22%3E%3Crect%20x%3D%2210.75%22%20y%3D%22135.75%22%20width%3D%2222.5%22%20height%3D%2221.75%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M13.0%20135.75L22.0%20126.0L31.0%20135.75Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%2217.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2226.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.8039,
      "breite": 36,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
+     "anw": "Schreibe ein Programm, mit dem der Roboter zum Herz kommt. Durch die grauen Felder kann er nicht. Dein Partner testet es.",
+     "loesung": "",
      "niveau": 2,
      "z": 0,
-     "anw": "Schreibe ein Programm, mit dem der Roboter zum Herz kommt. Durch die grauen Felder kann er nicht. Dein Partner testet es."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20204%20164%22%20width%3D%22204%22%20height%3D%22164%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%238a96a3%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%238a96a3%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%238a96a3%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22200%22%20height%3D%22160%22%20fill%3D%22none%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M142.0%2074.0C122.0%2060.0%20133.0%2045.0%20142.0%2056.0C151.0%2045.0%20162.0%2060.0%20142.0%2074.0Z%22%20fill%3D%22%23e0567a%22%20stroke%3D%22%237a2440%22/%3E%3Cg%20transform%3D%22rotate%280%2022.0%20144.0%29%22%3E%3Crect%20x%3D%2210.75%22%20y%3D%22135.75%22%20width%3D%2222.5%22%20height%3D%2221.75%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M13.0%20135.75L22.0%20126.0L31.0%20135.75Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%2217.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2226.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.8039,
      "breite": 36,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "1. [vor]",
@@ -402,21 +411,25 @@
      "zl": 2,
      "sp": 4,
      "kopf": false,
+     "zh": 11,
      "align": "mitte",
-     "zh": 11
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
+     "anw": "Dieses Programm soll zum Herz führen. Es hat genau einen Fehler. Teste es, streiche den Fehler durch und schreibe den richtigen Befehl auf.",
+     "loesung": "Der 6. Befehl ist falsch. Statt rechts muss es links heißen.",
      "niveau": 2,
      "z": 2,
-     "anw": "Dieses Programm soll zum Herz führen. Es hat genau einen Fehler. Teste es, streiche den Fehler durch und schreibe den richtigen Befehl auf.",
-     "loesung": "Der 6. Befehl ist falsch. Statt rechts muss es links heißen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "1. vor",
@@ -431,29 +444,38 @@
      "zl": 1,
      "sp": 7,
      "kopf": false,
+     "zh": 10,
      "align": "mitte",
-     "zh": 10
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20204%20164%22%20width%3D%22204%22%20height%3D%22164%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22200%22%20height%3D%22160%22%20fill%3D%22none%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M102.0%2034.0C82.0%2020.0%2093.0%205.0%20102.0%2016.0C111.0%205.0%20122.0%2020.0%20102.0%2034.0Z%22%20fill%3D%22%23e0567a%22%20stroke%3D%22%237a2440%22/%3E%3Ccircle%20cx%3D%22102.0%22%20cy%3D%22102.0%22%20r%3D%2211%22%20fill%3D%22%23e5484d%22%20stroke%3D%22%237a1f22%22/%3E%3Cg%20transform%3D%22rotate%280%2022.0%20144.0%29%22%3E%3Crect%20x%3D%2210.75%22%20y%3D%22135.75%22%20width%3D%2222.5%22%20height%3D%2221.75%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M13.0%20135.75L22.0%20126.0L31.0%20135.75Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%2217.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2226.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.8039,
      "breite": 36,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
+     "anw": "Schleife: Wiederhole 4-mal: vor, vor, rechts. Zeichne den Weg ein. Welche Figur fährt der Roboter? Wo steht er am Ende?",
+     "loesung": "Er fährt ein Quadrat und steht am Ende wieder auf dem Start und schaut wie am Anfang.",
      "niveau": 3,
      "z": 2,
-     "anw": "Schleife: Wiederhole 4-mal: vor, vor, rechts. Zeichne den Weg ein. Welche Figur fährt der Roboter? Wo steht er am Ende?",
-     "loesung": "Er fährt ein Quadrat und steht am Ende wieder auf dem Start und schaut wie am Anfang."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20204%20164%22%20width%3D%22204%22%20height%3D%22164%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2242%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2282%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22122%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%222%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2242%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%2282%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22162%22%20y%3D%22122%22%20width%3D%2240%22%20height%3D%2240%22%20fill%3D%22%23fff%22%20stroke%3D%22%235b6773%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22200%22%20height%3D%22160%22%20fill%3D%22none%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22rotate%280%2062.0%20144.0%29%22%3E%3Crect%20x%3D%2250.75%22%20y%3D%22135.75%22%20width%3D%2222.5%22%20height%3D%2221.75%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M53.0%20135.75L62.0%20126.0L71.0%20135.75Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%2257.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2266.5%22%20cy%3D%22146.0%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.8039,
      "breite": 36,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -473,28 +495,37 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Die großen Karten liegen beim Spiel auf dem Boden. Die kleinen Roboter werden ausgeschnitten, jedes Paar bekommt einen. Die Spitze zeigt, wohin der Roboter schaut."
+     "text": "Die großen Karten liegen beim Spiel auf dem Boden. Die kleinen Roboter werden ausgeschnitten, jedes Paar bekommt einen. Die Spitze zeigt, wohin der Roboter schaut.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "wortkarten",
      "woerter": "vor, vor, vor, vor, links, links, rechts, rechts",
+     "art": "karte",
      "proZeile": 2,
      "artikel": false,
-     "groesse": 3
+     "groesse": 3,
+     "typ": "wortkarten"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20528%2066%22%20width%3D%22528%22%20height%3D%2266%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%2033%2035%29%22%3E%3Crect%20x%3D%2218.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M21.0%2024.0L33%2011.0L45.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%2228.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2237.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Crect%20x%3D%2269%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%2099%2035%29%22%3E%3Crect%20x%3D%2284.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M87.0%2024.0L99%2011.0L111.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%2294.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22103.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Crect%20x%3D%22135%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%20165%2035%29%22%3E%3Crect%20x%3D%22150.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M153.0%2024.0L165%2011.0L177.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%22160.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22169.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Crect%20x%3D%22201%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%20231%2035%29%22%3E%3Crect%20x%3D%22216.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M219.0%2024.0L231%2011.0L243.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%22226.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22235.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Crect%20x%3D%22267%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%20297%2035%29%22%3E%3Crect%20x%3D%22282.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M285.0%2024.0L297%2011.0L309.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%22292.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22301.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Crect%20x%3D%22333%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%20363%2035%29%22%3E%3Crect%20x%3D%22348.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M351.0%2024.0L363%2011.0L375.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%22358.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22367.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Crect%20x%3D%22399%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%20429%2035%29%22%3E%3Crect%20x%3D%22414.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M417.0%2024.0L429%2011.0L441.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%22424.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22433.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3Crect%20x%3D%22465%22%20y%3D%223%22%20width%3D%2260%22%20height%3D%2260%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22/%3E%3Cg%20transform%3D%22rotate%280%20495%2035%29%22%3E%3Crect%20x%3D%22480.0%22%20y%3D%2224.0%22%20width%3D%2230.0%22%20height%3D%2229.0%22%20rx%3D%224%22%20fill%3D%22%237aa7ee%22%20stroke%3D%22%231f3f70%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M483.0%2024.0L495%2011.0L507.0%2024.0Z%22%20fill%3D%22%231f3f70%22/%3E%3Ccircle%20cx%3D%22490.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22499.5%22%20cy%3D%2237%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.125,
-     "breite": 55
+     "breite": 55,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "merkplakat",
      "titel": "So programmieren wir",
      "text": "Ein Befehl nach dem anderen. Der Roboter macht **genau**, was im Programm steht.",
      "beispiel": "vor: ein Feld nach vorn\nlinks: auf dem Feld nach links drehen\nrechts: auf dem Feld nach rechts drehen",
-     "hoehe": "inhalt"
+     "symbol": "merken",
+     "farbe": "gelb",
+     "hoehe": "inhalt",
+     "typ": "merkplakat"
     }
    ]
   }

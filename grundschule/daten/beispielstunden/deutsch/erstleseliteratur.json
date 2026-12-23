@@ -353,162 +353,195 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**Wo ist Mimi?**",
+     "align": "links",
      "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text",
      "bf": 0.6
     },
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/haustiere/hauskatze.webp",
      "ratio": 0.7,
      "breite": 100,
      "align": "links",
      "rahmen": false,
      "unter": "",
+     "typ": "bild",
      "bf": 0.18
     },
     {
-     "typ": "text",
      "text": "Ist Mimi im",
+     "align": "links",
      "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text",
      "bf": 0.42
     },
     {
-     "typ": "bild",
      "src": "bilder/deutsch/bwgs/haus.webp",
      "ratio": 0.8,
      "breite": 62,
      "align": "links",
      "rahmen": false,
      "unter": "",
+     "typ": "bild",
      "bf": 0.18
     },
     {
-     "typ": "text",
      "text": "?",
+     "align": "links",
      "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text",
      "bf": 0.1
     },
     {
-     "typ": "text",
      "text": "Nein, nein, nein.",
-     "gr": "riesig"
+     "align": "links",
+     "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "text",
      "text": "Ist Mimi in der",
+     "align": "links",
      "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text",
      "bf": 0.42
     },
     {
-     "typ": "bild",
      "src": "bilder/deutsch/bwgs/tasche.webp",
      "ratio": 0.8,
      "breite": 62,
      "align": "links",
      "rahmen": false,
      "unter": "",
+     "typ": "bild",
      "bf": 0.18
     },
     {
-     "typ": "text",
      "text": "?",
+     "align": "links",
      "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text",
      "bf": 0.1
     },
     {
-     "typ": "text",
      "text": "Nein, nein, nein.",
-     "gr": "riesig"
+     "align": "links",
+     "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "text",
      "text": "Ist Mimi in der",
+     "align": "links",
      "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text",
      "bf": 0.42
     },
     {
-     "typ": "bild",
      "src": "bilder/deutsch/bwgs/kiste.webp",
      "ratio": 0.8,
      "breite": 62,
      "align": "links",
      "rahmen": false,
      "unter": "",
+     "typ": "bild",
      "bf": 0.18
     },
     {
-     "typ": "text",
      "text": "?",
+     "align": "links",
      "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text",
      "bf": 0.1
     },
     {
-     "typ": "text",
      "text": "Nein, nein, nein.",
-     "gr": "riesig"
+     "align": "links",
+     "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "text",
      "text": "Ist Mimi am",
+     "align": "links",
      "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text",
      "bf": 0.42
     },
     {
-     "typ": "bild",
      "src": "bilder/deutsch/bwgs/ball.webp",
      "ratio": 0.8,
      "breite": 62,
      "align": "links",
      "rahmen": false,
      "unter": "",
+     "typ": "bild",
      "bf": 0.18
     },
     {
-     "typ": "text",
      "text": "?",
+     "align": "links",
      "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text",
      "bf": 0.1
     },
     {
-     "typ": "text",
      "text": "Nein, nein, nein.",
-     "gr": "riesig"
-    },
-    {
-     "typ": "text",
-     "text": "Miau!",
-     "gr": "riesig"
-    },
-    {
-     "typ": "text",
-     "text": "Mimi ist im",
+     "align": "links",
      "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "Miau!",
+     "align": "links",
+     "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "Mimi ist im",
+     "align": "links",
+     "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text",
      "bf": 0.42
     },
     {
-     "typ": "bild",
      "src": "bilder/deutsch/bwgs/baum.webp",
      "ratio": 0.8,
      "breite": 62,
      "align": "links",
      "rahmen": false,
      "unter": "",
+     "typ": "bild",
      "bf": 0.18
     },
     {
-     "typ": "text",
      "text": ".",
+     "align": "links",
      "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text",
      "bf": 0.1
     },
     {
-     "typ": "aufgabe",
      "anw": "Welcher Satz kommt immer wieder? Male die Zeilen gelb an.",
-     "z": 0,
+     "loesung": "Nein, nein, nein.",
      "niveau": 1,
-     "loesung": "Nein, nein, nein."
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -522,34 +555,38 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Wo ist Mimi?\n\nIst Mimi im Haus?\nNein, nein, nein.\n\nIst Mimi in der Tasche?\nNein, nein, nein.\n\nIst Mimi in der Kiste?\nNein, nein, nein.\n\nIst Mimi am Ball?\nNein, nein, nein.\n\nMiau!\nMimi ist im Baum.",
+     "align": "links",
      "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text",
      "bf": 0.65
     },
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/haustiere/hauskatze.webp",
      "ratio": 0.75,
      "breite": 90,
      "align": "links",
      "rahmen": false,
      "unter": "",
+     "typ": "bild",
      "bf": 0.35
     },
     {
-     "typ": "aufgabe",
      "anw": "Unterstreiche, was immer wieder kommt.",
-     "z": 0,
+     "loesung": "„Ist Mimi …?“ und „Nein, nein, nein.“",
      "niveau": 2,
-     "loesung": "„Ist Mimi …?“ und „Nein, nein, nein.“"
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine neue Seite: Wo sucht man Mimi noch? Zum Beispiel: im Bett, im Korb, im Topf.",
-     "z": 2,
+     "loesung": "Ist Mimi im Korb?\nNein, nein, nein.",
      "niveau": 3,
-     "loesung": "Ist Mimi im Korb?\nNein, nein, nein."
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -568,13 +605,13 @@
    },
    "bs": [
     {
-     "typ": "begriffskarten",
      "karten": "das Haus |  | bilder/deutsch/bwgs/haus.webp\ndie Tasche |  | bilder/deutsch/bwgs/tasche.webp\ndie Kiste |  | bilder/deutsch/bwgs/kiste.webp\nder Ball |  | bilder/deutsch/bwgs/ball.webp\nder Baum |  | bilder/deutsch/bwgs/baum.webp\ndie Katze |  | bilder/sachunterricht/haustiere/hauskatze.webp",
      "inhalt": "wortbild",
      "proSeite": "6",
      "artikel": true,
      "schnitt": true,
-     "quelle": false
+     "quelle": false,
+     "typ": "begriffskarten"
     }
    ]
   }

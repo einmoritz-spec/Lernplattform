@@ -425,7 +425,6 @@
    },
    "bs": [
     {
-     "typ": "bildwort",
      "anw": "Verbinde das Bild mit dem Wort.",
      "sym": [
       "verbinden"
@@ -439,10 +438,94 @@
       "harke",
       "giesskanne"
      ],
-     "gr": 22
+     "fest": false,
+     "artikel": false,
+     "speicher": true,
+     "luecken": "vokale",
+     "kart": "paare",
+     "gr": 22,
+     "gross": "normal",
+     "spalten": "0",
+     "anordnung": "oben",
+     "lage": "unter",
+     "zeilen": 1,
+     "wahlen": 3,
+     "wortPos": "unten",
+     "rahmen": true,
+     "name": true,
+     "typ": "bildwort",
+     "mix": [
+      0.7171676052988504,
+      0.6363418596945132,
+      0.8283354379528075,
+      0.7143430683869864,
+      0.5429875906291038,
+      0.8190651220859206,
+      0.3539486969658673,
+      0.8021742445068816,
+      0.0774187013684634,
+      0.6174507989035782,
+      0.6686111373142594,
+      0.7467616950541972,
+      0.8447418833694776,
+      0.2187576294282748,
+      0.9157783575912705,
+      0.6972438329746393,
+      0.4997062875698812,
+      0.6070799974182618,
+      0.8011630327161736,
+      0.5709775355254275,
+      0.14511882826811107,
+      0.7984206271494804,
+      0.8436852301260717,
+      0.947495149643522,
+      0.7786274811519275,
+      0.48904219242353797,
+      0.992999994146957,
+      0.24287611397666542,
+      0.05780820206529225,
+      0.31201681756350197,
+      0.6559361336984452,
+      0.506523345407735,
+      0.7324200886469979,
+      0.40716716385010787,
+      0.7222385288255989,
+      0.01963888856061391,
+      0.17028435867774583,
+      0.08819627744612157,
+      0.15134371032569638,
+      0.06463119972259046
+     ],
+     "abl": {
+      "pflanzschaufel": [
+       "pflanzschnur",
+       "mistgabel",
+       "astschere"
+      ],
+      "handrechen": [
+       "mistgabel",
+       "pflanzschaufel",
+       "sauzahn"
+      ],
+      "harke": [
+       "schaufel",
+       "kleiner-krail",
+       "hacke"
+      ],
+      "giesskanne": [
+       "gartenschere",
+       "harke",
+       "buegelhacke"
+      ]
+     },
+     "pos": {
+      "pflanzschaufel": 0.28913532923480245,
+      "handrechen": 0.9623392253939022,
+      "harke": 0.6226914958506572,
+      "giesskanne": 0.5231677873801147
+     }
     },
     {
-     "typ": "bildwort",
      "anw": "Wofür braucht man das? Verbinde.",
      "sym": [
       "verbinden"
@@ -455,13 +538,89 @@
       "giesskanne",
       "pflanzschaufel"
      ],
+     "fest": false,
+     "artikel": false,
+     "speicher": true,
+     "luecken": "vokale",
+     "kart": "paare",
      "gr": 18,
+     "gross": "normal",
+     "spalten": "0",
+     "anordnung": "oben",
+     "lage": "unter",
+     "zeilen": 1,
+     "wahlen": 3,
+     "wortPos": "unten",
+     "rahmen": true,
+     "name": false,
+     "typ": "bildwort",
      "niveau": 3,
-     "name": false
+     "mix": [
+      0.2518199178978121,
+      0.24603515906832818,
+      0.9162556626386614,
+      0.16609371558293995,
+      0.7616858772792557,
+      0.6571149169856308,
+      0.08736090616415293,
+      0.9970365123609461,
+      0.5247575556921803,
+      0.04629085692977075,
+      0.9668971310236399,
+      0.06780860659604548,
+      0.07814736757670282,
+      0.28432294429959726,
+      0.6358885404877769,
+      0.11673522407382242,
+      0.1941956897274847,
+      0.9242856024048436,
+      0.24601493500072003,
+      0.7231458852488949,
+      0.17898319933346007,
+      0.751437808228856,
+      0.17570147775587863,
+      0.6521932189502144,
+      0.4204441471781243,
+      0.5454738729457346,
+      0.018746572698654984,
+      0.010625455822414365,
+      0.39074729413625886,
+      0.09568005786771638,
+      0.07716467326836507,
+      0.4806549391732554,
+      0.16124147093790142,
+      0.797447016000627,
+      0.12924291689044753,
+      0.12540539958526553,
+      0.06950491637286582,
+      0.19011707945485545,
+      0.6181020572017785,
+      0.02446113493547275
+     ],
+     "abl": {
+      "harke": [
+       "kleiner-krail",
+       "mistgabel",
+       "astschere"
+      ],
+      "giesskanne": [
+       "buegelhacke",
+       "laubbesen",
+       "gartenschere"
+      ],
+      "pflanzschaufel": [
+       "handrechen",
+       "grubber",
+       "buegelhacke"
+      ]
+     },
+     "pos": {
+      "harke": 0.24512620360521975,
+      "giesskanne": 0.10029279249008971,
+      "pflanzschaufel": 0.14049172599122484
+     }
     },
     {
-     "typ": "tabelle",
-     "anw": "Male: So liegt die Harke sicher.",
      "zellen": [
       [
        ""
@@ -470,7 +629,13 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 32
+     "zh": 32,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Male: So liegt die Harke sicher."
     }
    ]
   },
@@ -484,14 +649,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Meine Regel",
      "text": "Spitzen und Zinken zeigen **nach unten**.",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
-     "anw": "Hier kommt dein Stempel hin.",
      "zellen": [
       [
        "Gerät",
@@ -540,14 +704,20 @@
      "sp": 4,
      "kopf": true,
      "zh": 16,
-     "breiten": "inhalt"
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Hier kommt dein Stempel hin."
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum dürfen die Zinken nicht nach oben liegen?",
+     "loesung": "Jemand tritt darauf und bekommt den Stiel an den Kopf.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Jemand tritt darauf und bekommt den Stiel an den Kopf."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

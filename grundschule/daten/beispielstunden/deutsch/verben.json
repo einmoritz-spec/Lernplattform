@@ -325,15 +325,14 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Merke",
      "text": "**Perfekt** (erzählen): haben oder sein + Verb: Ich habe gespielt.\n**Präteritum** (Geschichten schreiben): ein Wort: Ich spielte.",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "zuordnen",
      "anw": "Verbinde, was zusammengehört.",
-     "niveau": 1,
      "text": "ich habe gespielt = ich spielte\nich habe gelacht = ich lachte\nich habe gemalt = ich malte\nich bin gelaufen = ich lief\nich bin gekommen = ich kam\nich habe gesehen = ich sah",
      "reihe": [
       3,
@@ -342,22 +341,28 @@
       1,
       2,
       4
-     ]
+     ],
+     "typ": "zuordnen",
+     "niveau": 1
     },
     {
-     "typ": "umschreiben",
      "anw": "Nora erzählt. Schreibe ihre Sätze im Präteritum auf, so wie in einem Buch.",
-     "niveau": 2,
      "text": "Ich habe einen Turm gebaut. = Ich baute einen Turm.\nMein Bruder hat gelacht. = Mein Bruder lachte.\nDann sind wir in den Garten gerannt. = Dann rannten wir in den Garten.\nDort haben wir gespielt. = Dort spielten wir.",
      "zeilen": 1,
-     "nummern": true
+     "nummern": true,
+     "lin": "",
+     "gsgu": "",
+     "uzahl": 3,
+     "typ": "umschreiben",
+     "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe im Präteritum auf, was dein Partnerkind erzählt hat.",
+     "loesung": "Zum Beispiel: Ben spielte Fußball.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Ben spielte Fußball."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

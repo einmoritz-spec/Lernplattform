@@ -337,30 +337,30 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/gebiss.svg",
      "ratio": 0.57,
      "breite": 90,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Wortspeicher",
+     "text": "schmal · spitz · breit · abbeißen · kauen",
      "stil": "tipp",
-     "text": "schmal · spitz · breit · abbeißen · kauen"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schau in den Spiegel, beiß ab und kau. Trage ein.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "zl": 4,
-     "sp": 3,
-     "kopf": true,
-     "kopfSp": true,
-     "zh": 22,
      "zellen": [
       [
        "Zahn",
@@ -382,7 +382,17 @@
        "",
        ""
       ]
-     ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 22,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     }
    ]
   },
@@ -396,43 +406,63 @@
    },
    "bs": [
     {
-     "typ": "lueckentext",
      "anw": "Setze die Wörter ein.",
      "text": "Die [Schneidezähne] haben eine schmale Kante. Die [Eckzähne] sind spitz. Mit ihnen beiße ich [ab]. Die [Backenzähne] sind breit. Mit ihnen [kaue] ich.",
      "speicher": true,
-     "laenge": "gleich"
+     "laenge": "gleich",
+     "reihe": [
+      3,
+      2,
+      1,
+      4,
+      0
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male deine Zahnlücke oder deinen Wackelzahn.",
+     "loesung": "",
      "niveau": 1,
-     "z": 0
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "zl": 1,
-     "sp": 1,
-     "kopf": false,
-     "zh": 30,
      "zellen": [
       [
        ""
       ]
-     ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 30,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mia fehlen vorne zwei Zähne. Warum ist das Abbeißen schwer für sie?",
+     "loesung": "Die Schneidezähne beißen Stücke ab. Ihr fehlen welche.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Die Schneidezähne beißen Stücke ab. Ihr fehlen welche."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was kann Mia essen? Wie pflegt sie die neuen Zähne?",
+     "loesung": "Zum Beispiel kleine Stücke, die sie hinten kaut. Sie putzt morgens und abends mit Fluorid-Zahnpasta.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel kleine Stücke, die sie hinten kaut. Sie putzt morgens und abends mit Fluorid-Zahnpasta."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

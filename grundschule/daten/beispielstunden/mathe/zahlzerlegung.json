@@ -411,11 +411,16 @@
    },
    "bs": [
     {
-     "typ": "zwanzigerfeld",
      "anw": "Zerlege die 5. Male rot und blau. Schreibe auf.",
      "feld": "10",
+     "n": 4,
      "modus": "zerlegen",
      "zahl": 5,
+     "ordnung": "geordnet",
+     "fast": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "zwanzigerfeld",
      "niveau": 1,
      "items": [
       {
@@ -433,11 +438,16 @@
      ]
     },
     {
-     "typ": "zwanzigerfeld",
      "anw": "Zerlege die 7. Male rot und blau. Schreibe auf.",
      "feld": "10",
+     "n": 4,
      "modus": "zerlegen",
      "zahl": 7,
+     "ordnung": "geordnet",
+     "fast": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "zwanzigerfeld",
      "niveau": 2,
      "items": [
       {
@@ -467,12 +477,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Lege die 7 in drei Teile. Schreibe zwei Beispiele.",
+     "loesung": "7 = 3 + 2 + 2\n7 = 4 + 2 + 1",
      "niveau": 3,
      "z": 2,
      "lin": "1",
-     "loesung": "7 = 3 + 2 + 2\n7 = 4 + 2 + 1"
+     "typ": "aufgabe"
     }
    ]
   },
@@ -485,12 +495,12 @@
    },
    "bs": [
     {
-     "typ": "zahlenhaus",
      "anw": "Fülle die Häuser der Reihe nach. 5 ★, 8 ★★, 10 ★★★",
      "dach": 0,
      "n": 3,
      "stockwerke": 11,
      "modus": "geordnet",
+     "typ": "zahlenhaus",
      "items": [
       {
        "dach": 5,
@@ -640,18 +650,19 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Stockwerke hat jedes Haus? Was fällt dir auf?",
+     "loesung": "6, 9 und 11 Stockwerke. Immer eins mehr als oben im Dach.",
      "niveau": 3,
      "z": 2,
      "lin": "1",
-     "loesung": "6, 9 und 11 Stockwerke. Immer eins mehr als oben im Dach."
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Tipp",
+     "text": "Links wird es immer 1 mehr.\nRechts wird es immer 1 weniger.",
      "stil": "tipp",
-     "text": "Links wird es immer 1 mehr.\nRechts wird es immer 1 weniger."
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -671,30 +682,33 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Station 1: Plättchen werfen",
+     "text": "Schüttle 7 Plättchen im Becher.\nKippe sie aus. Wie viele sind rot, wie viele blau?\nMale und schreibe.\nSage: 7 ist … und …\nDu brauchst: Becher, 7 Plättchen.",
      "stil": "rahmen",
-     "text": "Schüttle 7 Plättchen im Becher.\nKippe sie aus. Wie viele sind rot, wie viele blau?\nMale und schreibe.\nSage: 7 ist … und …\nDu brauchst: Becher, 7 Plättchen."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Station 2: Stange brechen",
+     "text": "Stecke 7 Würfel zu einer Stange.\nBrich sie in zwei Teile.\nMale und schreibe.\nSage: 7 ist … und …\nDu brauchst: 7 Steckwürfel.",
      "stil": "rahmen",
-     "text": "Stecke 7 Würfel zu einer Stange.\nBrich sie in zwei Teile.\nMale und schreibe.\nSage: 7 ist … und …\nDu brauchst: 7 Steckwürfel."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Station 3: Schüttelbox",
+     "text": "Lege 7 Steine in die Box. Schüttle.\nZähle beide Seiten. Male und schreibe.\nStern: Decke eine Seite ab und rate.\nSage: 7 ist … und …\nDu brauchst: Box, 7 Steine, Tuch.",
      "stil": "rahmen",
-     "text": "Lege 7 Steine in die Box. Schüttle.\nZähle beide Seiten. Male und schreibe.\nStern: Decke eine Seite ab und rate.\nSage: 7 ist … und …\nDu brauchst: Box, 7 Steine, Tuch."
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

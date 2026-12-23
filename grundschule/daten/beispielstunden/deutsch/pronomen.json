@@ -334,29 +334,46 @@
    },
    "bs": [
     {
-     "typ": "lueckentext",
      "anw": "Setze er, sie, es oder ihn ein.",
-     "niveau": 1,
      "text": "Lena hat ein Kaninchen. [Es] heißt Flocke. Lena hat auch einen Ball. [Er] ist rot. Lena wirft [ihn] in den Garten. Die Kinder lachen, denn [sie] finden das lustig.",
-     "speicher": false
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      1,
+      0,
+      3,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext",
+     "niveau": 1
     },
     {
-     "typ": "aufgabe",
      "anw": "„Tim nimmt Pauls Ball. Er freut sich.“ Wer könnte gemeint sein? Schreibe den zweiten Satz so, dass es klar ist.",
+     "loesung": "Gemeint sein kann Tim oder Paul. Klar ist: Tim freut sich.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Gemeint sein kann Tim oder Paul. Klar ist: Tim freut sich."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "**Bruno und der Ball**\nPia hat einen Hund. Der Hund heißt Bruno. Der Hund mag den Ball. Pia wirft den Ball, und der Hund holt den Ball. Dann gibt der Hund den Ball Pia. Der Hund hört gern Pias Stimme."
+     "text": "**Bruno und der Ball**\nPia hat einen Hund. Der Hund heißt Bruno. Der Hund mag den Ball. Pia wirft den Ball, und der Hund holt den Ball. Dann gibt der Hund den Ball Pia. Der Hund hört gern Pias Stimme.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Überarbeite die Geschichte. Ersetze manche Wörter durch er, ihn, ihr oder ihre. Prüfe, ob man weiß, wer gemeint ist.",
+     "loesung": "Pia hat einen Hund. Er heißt Bruno und mag den Ball. Pia wirft ihn, und Bruno holt ihn. Dann gibt er ihr den Ball. Er hört gern ihre Stimme.",
      "niveau": 3,
      "z": 5,
-     "loesung": "Pia hat einen Hund. Er heißt Bruno und mag den Ball. Pia wirft ihn, und Bruno holt ihn. Dann gibt er ihr den Ball. Er hört gern ihre Stimme."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

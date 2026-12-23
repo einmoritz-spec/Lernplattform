@@ -315,12 +315,12 @@
    },
    "bs": [
     {
-     "typ": "wortkarten",
      "woerter": "in die Schule gehen\nspielen und sich ausruhen\nbei Krankheit zum Arzt gehen\nohne Schläge aufwachsen\ndie eigene Meinung sagen\neinen eigenen Namen haben\ndie Eltern sehen dürfen\nim Krieg geschützt werden\nein eigenes Handy\njeden Tag Eis essen\nneues Spielzeug bekommen\nabends ewig aufbleiben",
      "art": "karte",
      "proZeile": 2,
      "artikel": false,
-     "groesse": 1.8
+     "groesse": 1.8,
+     "typ": "wortkarten"
     }
    ]
   },
@@ -334,13 +334,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Kinderrechte",
      "text": "Alle Kinder haben die gleichen Rechte.\nGesund leben: Ich darf gesund aufwachsen.\nSpielen: Ich darf spielen und mich erholen.\nLernen: Ich darf lernen.\nMitbestimmen: Ich darf sagen, was ich denke.\nPrivatleben: Meine Geheimnisse und meine Würde werden geachtet.\nSchutz: Niemand darf mir Gewalt antun.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "zuordnen",
      "anw": "Welches Recht gehört zur Situation? Verbinde.",
      "text": "Ali darf nicht mitspielen, weil er anders spricht. = gleiche Rechte\nSina ist krank und geht zur Ärztin. = gesund leben\nNoah tobt nach der Schule draußen. = spielen\nLea sagt im Klassenrat ihre Meinung. = mitbestimmen\nJemand liest heimlich Mias Tagebuch. = Privatleben\nTom lernt in der Schule lesen. = lernen",
      "reihe": [
@@ -350,21 +350,24 @@
       5,
       1,
       3
-     ]
+     ],
+     "typ": "zuordnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Jonas trommelt laut. Mira will Hausaufgaben machen. Welche Rechte treffen sich?",
+     "loesung": "Jonas’ Recht zu spielen und Miras Recht zu lernen.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Jonas’ Recht zu spielen und Miras Recht zu lernen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Finde eine Lösung, bei der beide zu ihrem Recht kommen.",
+     "loesung": "Jonas trommelt später oder in einem anderen Raum.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Jonas trommelt später oder in einem anderen Raum."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

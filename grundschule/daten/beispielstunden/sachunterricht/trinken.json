@@ -384,11 +384,8 @@
    },
    "bs": [
     {
-     "typ": "forscherbogen",
      "anw": "In beiden Gläsern ist gleich viel Zucker. In Glas 2 ist außerdem Zitronensaft.",
      "versuch": "eigen",
-     "frageEigen": "Welches Glas schmeckt süßer?",
-     "materialEigen": "2 Gläser Wasser mit Zucker, halbe Zitrone, mein Becher",
      "modus": "protokoll",
      "teile": [
       "frage",
@@ -400,7 +397,10 @@
      ],
      "hilfen": true,
      "wortspeicher": false,
-     "kreislauf": false
+     "kreislauf": false,
+     "frageEigen": "Welches Glas schmeckt süßer?",
+     "materialEigen": "2 Gläser Wasser mit Zucker, halbe Zitrone, mein Becher",
+     "typ": "forscherbogen"
     }
    ]
   },
@@ -414,32 +414,38 @@
    },
    "bs": [
     {
-     "typ": "zucker",
      "anw": "Die Zahlen sind von Übungsetiketten. Ein Würfel sind 3 g. Wie viele Würfel sind es? Male sie.",
+     "sym": [
+      "malen"
+     ],
      "liste": "Leitungswasser = 0\nLimonade = 9\nEistee = 6\nApfelsaft = 12\nSaftschorle 1 : 3 = 3",
      "wuerfel": 3,
-     "angabe": true
+     "angabe": true,
+     "typ": "zucker"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welches Getränk ist ein guter Durstlöscher? Schreibe einen Grund.",
+     "loesung": "Leitungswasser, weil es keinen Zucker enthält.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Leitungswasser, weil es keinen Zucker enthält."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Apfelschorle 1 : 3: Wie viele Becher Wasser kommen zu 1 Becher Saft? Warum hat sie weniger Zucker?",
+     "loesung": "3 Becher Wasser. Der Zucker vom Saft verteilt sich auf 4 Becher.",
      "niveau": 2,
      "z": 2,
-     "loesung": "3 Becher Wasser. Der Zucker vom Saft verteilt sich auf 4 Becher."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "In einer Flasche sind 500 ml Eistee. Wie viele Würfel Zucker sind darin?",
+     "loesung": "In 500 ml sind 5 mal 6 g, also 30 g. Das sind 10 Würfel.",
      "niveau": 3,
      "z": 2,
-     "loesung": "In 500 ml sind 5 mal 6 g, also 30 g. Das sind 10 Würfel."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

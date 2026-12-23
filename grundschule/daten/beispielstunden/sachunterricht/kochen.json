@@ -408,19 +408,30 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Startklar-Check",
      "text": "Gesund? Ringe, Uhr, Armbänder ab? Lange Haare zusammen? Lange Ärmel hoch? Saubere Hände? Saubere Schürze? Geschirrtuch da?",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "ernte",
      "anw": "Bringe die Schritte in die richtige Reihenfolge. Schreibe die Zahlen davor.",
      "sym": [
       "nummerieren"
      ],
      "modus": "reihe",
+     "n": 8,
+     "items": [],
+     "fest": false,
      "was": "haende",
+     "rez": "kompott",
+     "art": "gemischt",
+     "erste": false,
+     "korr": false,
+     "speicher": true,
+     "zutaten": true,
+     "loesText": true,
+     "typ": "ernte",
      "perm": [
       1,
       2,
@@ -465,18 +476,20 @@
      "_sig": "[[],\"reihe\",8,false,\"haende\",\"kompott\",\"gemischt\"]"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was prüfst du vor dem Kochen? Nenne zwei Dinge.",
+     "loesung": "Zum Beispiel: Sind meine Hände sauber? Sind meine Haare zusammengebunden?",
      "niveau": 1,
      "z": 2,
-     "loesung": "Zum Beispiel: Sind meine Hände sauber? Sind meine Haare zusammengebunden?"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum braucht man für die Chefkochprobe zwei Löffel?",
+     "loesung": "Damit keine Spucke ins Essen kommt.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Damit keine Spucke ins Essen kommt."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -489,11 +502,13 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/material/fdk-9.webp",
      "ratio": 1.414,
      "breite": 87,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -506,11 +521,13 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/material/fdk-10.webp",
      "ratio": 1.414,
      "breite": 87,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   }

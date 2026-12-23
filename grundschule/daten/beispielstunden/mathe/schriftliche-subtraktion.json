@@ -478,30 +478,40 @@
    },
    "bs": [
     {
-     "typ": "zahlenstrahl",
      "anw": "Von 283 bis 526: Springe zuerst zu den Einern, dann zu den Zehnern, dann zu den Hundertern.",
      "von": 283,
      "bis": 526,
      "schritt": 243,
      "beschr": 1,
-     "modus": "leer",
      "anzahl": 0,
+     "modus": "leer",
+     "typ": "zahlenstrahl",
      "marken": []
     },
     {
-     "typ": "abstand",
-     "h": 8
+     "h": 8,
+     "typ": "abstand"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe deine Sprünge auf. Wie viel hast du insgesamt ergänzt?",
      "loesung": "283 + 3 = 286, 286 + 40 = 326, 326 + 200 = 526. Insgesamt 3 + 40 + 200 = 243.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "schriftlich",
      "anw": "Rechne dieselbe Aufgabe untereinander.",
+     "aufbau": "zufall",
      "op": "−",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
      "items": [
       {
        "zs": [
@@ -512,16 +522,20 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist gleich? Was ist verschieden? Male gleiche Sprünge und Ziffern gleich an.",
      "loesung": "Gleich: Ich ergänze Einer, Zehner und Hunderter nacheinander. Verschieden: Untereinander schreibe ich nur Ziffern und eine kleine Eins.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wofür steht die kleine Eins bei den Hundertern?",
      "loesung": "Sie steht für den Hunderter, über den ich beim Zehnersprung gekommen bin (286 und 40 sind 326).",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -535,11 +549,19 @@
    },
    "bs": [
     {
-     "typ": "schriftlich",
      "anw": "Höchstens ein Übertrag. Rechne.",
+     "aufbau": "zufall",
+     "op": "−",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
      "niveau": 1,
      "plusZ": 3,
-     "op": "−",
      "items": [
       {
        "zs": [
@@ -562,11 +584,19 @@
      ]
     },
     {
-     "typ": "schriftlich",
      "anw": "Zwei Überträge. Überschlage zuerst.",
+     "aufbau": "zufall",
+     "op": "−",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
      "niveau": 2,
      "plusZ": 3,
-     "op": "−",
      "items": [
       {
        "zs": [
@@ -589,11 +619,19 @@
      ]
     },
     {
-     "typ": "schriftlich",
      "anw": "Mit Nullen und kürzeren Zahlen. Achte auf die Stellen.",
+     "aufbau": "zufall",
+     "op": "−",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
      "niveau": 3,
      "plusZ": 3,
-     "op": "−",
      "items": [
       {
        "zs": [
@@ -616,11 +654,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Wie rechnest du 701 − 698 am klügsten? Erkläre.",
-     "niveau": 3,
      "loesung": "Von 698 bis 701 fehlen 3. Das geht im Kopf und braucht kein schriftliches Verfahren.",
-     "z": 2
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

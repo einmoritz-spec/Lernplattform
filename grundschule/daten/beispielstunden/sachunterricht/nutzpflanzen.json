@@ -388,31 +388,30 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/pflanze-teile.svg",
      "ratio": 0.769,
      "breite": 40,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Wortspeicher",
+     "text": "Blatt · Blütenstand · Stängel · Knolle · Samen · Frucht",
      "stil": "tipp",
-     "text": "Blatt · Blütenstand · Stängel · Knolle · Samen · Frucht"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Trage ein: Welchen Teil nutzen wir? Woran siehst du das?",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
-     "niveau": 0
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "zl": 7,
-     "sp": 3,
-     "kopf": true,
-     "kopfSp": true,
-     "zh": 13,
      "zellen": [
       [
        "Pflanze",
@@ -449,14 +448,25 @@
        "",
        ""
       ]
-     ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Der Kohlrabi ist keine Wurzel. Warum? Schreibe einen Satz.",
+     "loesung": "An ihm wachsen Blätter. Blätter wachsen am Stängel und nicht an der Wurzel.",
      "niveau": 2,
      "z": 2,
-     "loesung": "An ihm wachsen Blätter. Blätter wachsen am Stängel und nicht an der Wurzel."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -470,7 +480,6 @@
    },
    "bs": [
     {
-     "typ": "zuordnen",
      "anw": "Verbinde: Welchen Teil essen wir?",
      "text": "Rotkohl = die Blätter\nBlumenkohl = den Blütenstand\nKohlrabi = den dicken Stängel\nKartoffel = die Knolle\nHafer = die Körner (Samen)\nKirsche = die Frucht",
      "reihe": [
@@ -480,28 +489,32 @@
       5,
       1,
       3
-     ]
+     ],
+     "typ": "zuordnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nenne eine Pflanze, von der wir die Blätter essen, und eine, von der wir die Samen essen.",
+     "loesung": "Zum Beispiel: Blätter vom Wirsing, Samen vom Hafer.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Zum Beispiel: Blätter vom Wirsing, Samen vom Hafer."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Jonas sagt: „Die Kartoffel ist eine Frucht.“ Was antwortest du ihm?",
+     "loesung": "Nein. Die Kartoffel ist eine Knolle unter der Erde. Darin speichert die Pflanze Vorräte.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Nein. Die Kartoffel ist eine Knolle unter der Erde. Darin speichert die Pflanze Vorräte."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde eine Suppe mit fünf Teilen: Blatt, Blütenstand, Stängel, Knolle und Samen.",
+     "loesung": "Zum Beispiel: Wirsing (Blatt), Brokkoli (Blütenstand), Kohlrabi (Stängel), Kartoffel (Knolle), Erbsen (Samen).",
      "niveau": 3,
      "z": 4,
-     "loesung": "Zum Beispiel: Wirsing (Blatt), Brokkoli (Blütenstand), Kohlrabi (Stängel), Kartoffel (Knolle), Erbsen (Samen)."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

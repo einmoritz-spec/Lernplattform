@@ -306,32 +306,38 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20400%22%20width%3D%22600%22%20height%3D%22400%22%3E%3Crect%20width%3D%22600%22%20height%3D%22400%22%20rx%3D%2218%22%20fill%3D%22%236c2bd9%22/%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22215%22%20r%3D%22120%22%20fill%3D%22%23ffd21f%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%2262%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2250%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%20%3EKNUSPER-STERNE%3C/text%3E%3Cpolygon%20points%3D%22130%2C120%20158%2C176%20220%2C186%20176%2C230%20186%2C292%20130%2C263%2074%2C292%2084%2C230%2040%2C186%20102%2C176%22%20fill%3D%22%23ffb100%22%20stroke%3D%22%237a4a00%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22108%22%20cy%3D%22205%22%20r%3D%229%22%20fill%3D%22%23222%22/%3E%3Ccircle%20cx%3D%22152%22%20cy%3D%22205%22%20r%3D%229%22%20fill%3D%22%23222%22/%3E%3Cpath%20d%3D%22M100%20232%20Q130%20265%20160%20232%22%20stroke%3D%22%23222%22%20stroke-width%3D%227%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%22290%22%20y%3D%2292%22%20width%3D%22280%22%20height%3D%2254%22%20rx%3D%2227%22%20fill%3D%22%23e5232f%22/%3E%3Ctext%20x%3D%22430%22%20y%3D%22129%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2226%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%20%3ENUR%20DIESE%20WOCHE%21%3C/text%3E%3Ctext%20x%3D%22430%22%20y%3D%22190%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffe066%22%20text-anchor%3D%22middle%22%20%3EAlle%20Kinder%3C/text%3E%3Ctext%20x%3D%22430%22%20y%3D%22228%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffe066%22%20text-anchor%3D%22middle%22%20%3Elieben%20sie%21%3C/text%3E%3Crect%20x%3D%22330%22%20y%3D%22248%22%20width%3D%22200%22%20height%3D%2284%22%20rx%3D%2210%22%20fill%3D%22%23ffffff%22%20transform%3D%22rotate%28-4%20430%20290%29%22/%3E%3Ctext%20x%3D%22430%22%20y%3D%22282%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22bold%22%20fill%3D%22%236c2bd9%22%20text-anchor%3D%22middle%22%20%3EMit%20SAMMELKARTE%3C/text%3E%3Ctext%20x%3D%22430%22%20y%3D%22310%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23e5232f%22%20text-anchor%3D%22middle%22%20%3ESammle%20alle%2012%21%3C/text%3E%3Ctext%20x%3D%22300%22%20y%3D%22370%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%20%3EMacht%20dich%20stark%20wie%20ein%20Held%21%3C/text%3E%3Ctext%20x%3D%22300%22%20y%3D%22392%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20fill%3D%22%23c9b3ff%22%20text-anchor%3D%22middle%22%20%3EZutaten%20auf%20der%20R%C3%BCckseite%3C/text%3E%3Cpolygon%20points%3D%2238%2C20%2044%2C35%2061%2C37%2048%2C47%2052%2C63%2038%2C55%2024%2C63%2028%2C47%2015%2C37%2032%2C35%22%20fill%3D%22%23ffe066%22%20stroke%3D%22%237a4a00%22%20stroke-width%3D%222%22/%3E%3Cpolygon%20points%3D%22545%2C338%20551%2C352%20566%2C353%20555%2C363%20558%2C378%20545%2C370%20532%2C378%20535%2C363%20524%2C353%20539%2C352%22%20fill%3D%22%23ffe066%22%20stroke%3D%22%237a4a00%22%20stroke-width%3D%222%22/%3E%3C/svg%3E",
      "ratio": 0.667,
-     "breite": 84
+     "breite": 84,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was wird verkauft? Für wen ist die Anzeige?",
+     "loesung": "Verkauft wird ein Frühstücksessen mit Sternen. Die Anzeige ist für Kinder.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Verkauft wird ein Frühstücksessen mit Sternen. Die Anzeige ist für Kinder."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Kreise oben ein, womit die Anzeige lockt. Schreibe in die Tabelle.",
+     "loesung": "",
      "niveau": 1,
-     "z": 0
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Tricks",
+     "text": "Figur · Farben · Zeitdruck · Sammeln · „Alle machen es“ · Versprechen",
      "stil": "tipp",
-     "text": "Figur · Farben · Zeitdruck · Sammeln · „Alle machen es“ · Versprechen"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Trick",
@@ -354,37 +360,45 @@
      "sp": 2,
      "kopf": true,
      "zh": 12,
-     "breiten": "gleich"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "kasten",
      "titel": "Das steht auf der Packung und am Regal",
+     "text": "Zutaten: Weizen, **Zucker**, Glukosesirup, Öl, Aroma, Farbstoff.\nPreis: 3,99 € für 300 g.\nIn jeder Packung liegt **eine** Sammelkarte.",
      "stil": "info",
-     "text": "Zutaten: Weizen, **Zucker**, Glukosesirup, Öl, Aroma, Farbstoff.\nPreis: 3,99 € für 300 g.\nIn jeder Packung liegt **eine** Sammelkarte."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche Anzeige und Packung. Was verrät die Anzeige nicht?",
+     "loesung": "Die Anzeige sagt nichts vom Zucker und vom Preis. Sie zeigt nur das Schöne.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Die Anzeige sagt nichts vom Zucker und vom Preis. Sie zeigt nur das Schöne."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Kaufst du die Knusper-Sterne? Frage dich: Brauche ich das wirklich, und jetzt?",
+     "loesung": "Ich kaufe sie nicht, weil ich schon Frühstück zu Hause habe und nur die Karte haben möchte.",
      "niveau": 1,
      "z": 3,
-     "loesung": "Ich kaufe sie nicht, weil ich schon Frühstück zu Hause habe und nur die Karte haben möchte."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Influencerin Mia zeigt die Sterne in ihrem Video und bekommt dafür Geld. Was muss man gleich am Anfang sehen? Warum?",
+     "loesung": "Man muss deutlich sehen, dass es Werbung ist. Sonst denken Kinder, Mia findet die Sterne einfach so gut.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Man muss deutlich sehen, dass es Werbung ist. Sonst denken Kinder, Mia findet die Sterne einfach so gut."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

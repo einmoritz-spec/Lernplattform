@@ -385,29 +385,30 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Auftrag",
      "text": "Das Licht soll **angehen, wenn es dunkel ist**, und **ausgehen, wenn es hell ist**.",
-     "stil": "idee"
+     "stil": "idee",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Trage in den Plan ein: die Frage in die Raute, was das Licht tut in die Kästen.",
+     "loesung": "Raute: Ist es dunkel? Kasten bei ja: Licht an. Kasten bei nein: Licht aus.",
      "niveau": 1,
      "z": 0,
-     "loesung": "Raute: Ist es dunkel? Kasten bei ja: Licht an. Kasten bei nein: Licht aus."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20225%22%20width%3D%22600%22%20height%3D%22225%22%3E%3Crect%20x%3D%22230%22%20y%3D%228%22%20width%3D%22140%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%2234%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2216%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EStart%3C/text%3E%3Cline%20x1%3D%22300%22%20y1%3D%2248%22%20x2%3D%22300%22%20y2%3D%2278%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M300%2078%20L304.8%2068.1%20L295.2%2068.1%20Z%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M300%2080%20L420%20130%20L300%20180%20L180%20130%20Z%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%22126%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%2364748b%22%3EFrage%3F%3C/text%3E%3Cline%20x1%3D%22420%22%20y1%3D%22130%22%20x2%3D%22488%22%20y2%3D%22130%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M488%20130%20L478.1%20125.2%20L478.1%20134.8%20Z%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22450%22%20y%3D%22120%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2215%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eja%3C/text%3E%3Cline%20x1%3D%22180%22%20y1%3D%22130%22%20x2%3D%22112%22%20y2%3D%22130%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M112%20130%20L121.9%20134.8%20L121.9%20125.2%20Z%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22150%22%20y%3D%22120%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2215%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Enein%3C/text%3E%3Crect%20x%3D%22490%22%20y%3D%22105%22%20width%3D%22104%22%20height%3D%2250%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%226%22%20y%3D%22105%22%20width%3D%22104%22%20height%3D%2250%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M58%20155%20V215%20H300%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M542%20155%20V215%20H300%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22300%22%20y1%3D%22215%22%20x2%3D%22300%22%20y2%3D%22183%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M300%20183%20L295.2%20192.9%20L304.8%20192.9%20Z%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22330%22%20y%3D%22205%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%2364748b%22%3Ewieder%20pr%C3%BCfen%3C/text%3E%3C/svg%3E",
      "ratio": 0.375,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Was macht der Minicomputer?",
@@ -429,15 +430,20 @@
      "zl": 4,
      "sp": 2,
      "kopf": true,
+     "zh": 12,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 12
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum prüft das Programm immer wieder? Erkläre.",
+     "loesung": "Es wird später dunkel oder wieder hell. Deshalb muss das Programm neu messen.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Es wird später dunkel oder wieder hell. Deshalb muss das Programm neu messen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -451,45 +457,49 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So suchst du den Fehler",
      "text": "1. Laufen lassen: Was passiert?\n2. Was sollte passieren?\n3. Block für Block lesen. 4. Fehlerstelle suchen.\n5. Ändern und noch einmal testen.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20225%22%20width%3D%22600%22%20height%3D%22225%22%3E%3Ctext%20x%3D%2299%22%20y%3D%2216%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2215%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EProgramm%201%3C/text%3E%3Crect%20x%3D%224%22%20y%3D%2226%22%20width%3D%22190%22%20height%3D%2228%22%20rx%3D%228%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%2245%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Edauerhaft%3C/text%3E%3Crect%20x%3D%224%22%20y%3D%2250%22%20width%3D%2214%22%20height%3D%22100%22%20rx%3D%223%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Crect%20x%3D%224%22%20y%3D%22150%22%20width%3D%22120%22%20height%3D%2212%22%20rx%3D%225%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Crect%20x%3D%2220%22%20y%3D%2256%22%20width%3D%22174%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232f8f7a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%2230%22%20y%3D%2275%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Ewenn%20hell%20%26lt%3B%2030%20dann%3C/text%3E%3Crect%20x%3D%2236%22%20y%3D%2286%22%20width%3D%22140%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%2246%22%20y%3D%22105%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3ELED%20an%3C/text%3E%3Ctext%20x%3D%22299%22%20y%3D%2216%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2215%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EProgramm%202%3C/text%3E%3Crect%20x%3D%22204%22%20y%3D%2226%22%20width%3D%22190%22%20height%3D%2228%22%20rx%3D%228%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22214%22%20y%3D%2245%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Ebeim%20Start%3C/text%3E%3Crect%20x%3D%22204%22%20y%3D%2250%22%20width%3D%2214%22%20height%3D%22160%22%20rx%3D%223%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Crect%20x%3D%22204%22%20y%3D%22210%22%20width%3D%22120%22%20height%3D%2212%22%20rx%3D%225%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Crect%20x%3D%22220%22%20y%3D%2256%22%20width%3D%22174%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232f8f7a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22230%22%20y%3D%2275%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Ewenn%20hell%20%26lt%3B%2030%20dann%3C/text%3E%3Crect%20x%3D%22236%22%20y%3D%2286%22%20width%3D%22140%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22246%22%20y%3D%22105%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3ELED%20an%3C/text%3E%3Crect%20x%3D%22220%22%20y%3D%22116%22%20width%3D%22174%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232f8f7a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22230%22%20y%3D%22135%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Esonst%3C/text%3E%3Crect%20x%3D%22236%22%20y%3D%22146%22%20width%3D%22140%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22246%22%20y%3D%22165%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3ELED%20aus%3C/text%3E%3Ctext%20x%3D%22499%22%20y%3D%2216%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2215%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EProgramm%203%3C/text%3E%3Crect%20x%3D%22404%22%20y%3D%2226%22%20width%3D%22190%22%20height%3D%2228%22%20rx%3D%228%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22414%22%20y%3D%2245%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Edauerhaft%3C/text%3E%3Crect%20x%3D%22404%22%20y%3D%2250%22%20width%3D%2214%22%20height%3D%22160%22%20rx%3D%223%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Crect%20x%3D%22404%22%20y%3D%22210%22%20width%3D%22120%22%20height%3D%2212%22%20rx%3D%225%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Crect%20x%3D%22420%22%20y%3D%2256%22%20width%3D%22174%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232f8f7a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22430%22%20y%3D%2275%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Ewenn%20hell%20%26gt%3B%2030%20dann%3C/text%3E%3Crect%20x%3D%22436%22%20y%3D%2286%22%20width%3D%22140%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22446%22%20y%3D%22105%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3ELED%20an%3C/text%3E%3Crect%20x%3D%22420%22%20y%3D%22116%22%20width%3D%22174%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232f8f7a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22430%22%20y%3D%22135%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Esonst%3C/text%3E%3Crect%20x%3D%22436%22%20y%3D%22146%22%20width%3D%22140%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22446%22%20y%3D%22165%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3ELED%20aus%3C/text%3E%3C/svg%3E",
      "ratio": 0.375,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": "„hell“ ist die gemessene Helligkeit. Dein Nachtlicht soll nur im Dunkeln leuchten."
+     "unter": "„hell“ ist die gemessene Helligkeit. Dein Nachtlicht soll nur im Dunkeln leuchten.",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Programm 1: Das Licht geht an, aber nie wieder aus. Was fehlt?",
+     "loesung": "Der Teil „sonst LED aus“.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Der Teil „sonst LED aus“."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Programm 2: Das Licht prüft nur ein einziges Mal. Warum? Was änderst du?",
+     "loesung": "Es steht „beim Start“. Ich ersetze es durch „dauerhaft“.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Es steht „beim Start“. Ich ersetze es durch „dauerhaft“."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Programm 3: Wann leuchtet das Licht? Verbessere das Programm.",
+     "loesung": "Das Licht leuchtet im Hellen. Statt > muss es < heißen.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Das Licht leuchtet im Hellen. Statt > muss es < heißen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So geduldig habe ich nach dem Fehler gesucht:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   }

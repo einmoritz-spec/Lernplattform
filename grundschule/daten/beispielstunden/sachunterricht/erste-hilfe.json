@@ -361,20 +361,20 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Situation ⭐",
      "text": "Tom ist auf dem Schulhof gegen eine Tür gelaufen. Er hat eine große Beule an der Stirn.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Situation ⭐⭐",
      "text": "Mia ist auf dem Spielplatz am Waldweg vom Klettergerüst gefallen. Ihr Arm tut sehr weh. Sie weint.",
-     "stil": "idee"
+     "stil": "idee",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
-     "anw": "Leitstelle: Frage. Beobachter: Hake ab.",
      "zellen": [
       [
        "Die Leitstelle fragt",
@@ -404,15 +404,21 @@
      "zl": 6,
      "sp": 2,
      "kopf": true,
+     "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 10
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Leitstelle: Frage. Beobachter: Hake ab."
     },
     {
-     "typ": "aufgabe",
      "anw": "Gib dem Anrufer einen freundlichen Tipp.",
+     "loesung": "Zum Beispiel: Sag zuerst den Ort ganz genau.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: Sag zuerst den Ort ganz genau."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -426,24 +432,39 @@
    },
    "bs": [
     {
-     "typ": "lueckentext",
      "anw": "Setze ein.",
      "text": "Bei einem Notfall wähle ich die [112]. Ich sage, [wo] es passiert ist und [was] passiert ist. Ich lege nicht [auf], bis die [Leitstelle] das sagt.",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      4,
+      1,
+      3,
+      0,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum legst du nicht sofort auf?",
+     "loesung": "Die Leitstelle hat vielleicht noch Fragen.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Die Leitstelle hat vielleicht noch Fragen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was kannst du für das verletzte Kind tun, während du wartest?",
+     "loesung": "Ich tröste es, spreche mit ihm und bleibe bei ihm.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Ich tröste es, spreche mit ihm und bleibe bei ihm."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

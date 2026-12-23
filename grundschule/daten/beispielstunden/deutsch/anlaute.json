@@ -374,21 +374,22 @@
    },
    "bs": [
     {
-     "typ": "anlaut",
      "anw": "Sprich das Bild. Schreibe den ersten Buchstaben.",
+     "woerter": "Mama, Oma, Sofa, Nase, Limo",
      "modus": "anlaut",
-     "laute": "M, O, A, S, L, F, N, R, W",
-     "gr": 40
+     "gr": 40,
+     "typ": "anlaut",
+     "laute": "M, O, A, S, L, F, N, R, W"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male ein Ding mit M und eins mit S.",
+     "loesung": "Zum Beispiel: M wie Mond. S wie Seife.",
      "niveau": 2,
      "z": 0,
-     "loesung": "Zum Beispiel: M wie Mond. S wie Seife."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "M m",
@@ -400,14 +401,19 @@
      "kopf": false,
      "zh": 40,
      "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "oben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe ein Wort, so wie du es hörst.",
+     "loesung": "Zum Beispiel: Mama",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Mama"
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -420,7 +426,11 @@
    },
    "bs": [
     {
-     "typ": "lautelegen",
+     "anw": "Sprich langsam. Lege für jeden Laut einen Stein. Schreibe dann die Buchstaben.",
+     "sym": [
+      "sprechen",
+      "schreiben"
+     ],
      "stufe": "eigene",
      "items": [
       "maus",
@@ -431,7 +441,8 @@
      ],
      "plan": true,
      "kaesten": "passend",
-     "schreiben": true
+     "schreiben": true,
+     "typ": "lautelegen"
     }
    ]
   }

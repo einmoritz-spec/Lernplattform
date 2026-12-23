@@ -289,19 +289,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Drei Regeln",
      "text": "Beim Essen bleibt der Bildschirm aus.\nEine Stunde vor dem Schlafen bleibt er aus.\nAm Tag höchstens 60 Minuten.",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wo ist der Bildschirm an? Schreibe die Minuten auf.",
+     "loesung": "14.00: 30. 15.00: 30. 17.00: 30. 18.30: 60.",
+     "niveau": 0,
      "z": 0,
-     "loesung": "14.00: 30. 15.00: 30. 17.00: 30. 18.30: 60."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Uhrzeit",
@@ -353,21 +355,27 @@
      "sp": 3,
      "kopf": true,
      "zh": 10,
-     "breiten": "inhalt"
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Minuten sind es zusammen?",
+     "loesung": "150 Minuten",
      "niveau": 1,
      "z": 1,
-     "loesung": "150 Minuten"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wo hält Lina eine Regel nicht ein?",
+     "loesung": "Beim Essen, kurz vor dem Schlafen, und es ist zu lange.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Beim Essen, kurz vor dem Schlafen, und es ist zu lange."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -381,20 +389,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Ideen",
      "text": "draußen spielen · Buch lesen · Hörspiel · basteln · Freund treffen · Video · Spiel am Tablet",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Plane neu. Denke an die drei Regeln.",
+     "loesung": "Zum Beispiel: Video um 15 Uhr 30 Minuten, Spiel um 16 Uhr 30 Minuten.",
      "niveau": 1,
      "z": 0,
-     "loesung": "Zum Beispiel: Video um 15 Uhr 30 Minuten, Spiel um 16 Uhr 30 Minuten."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Uhrzeit",
@@ -441,21 +450,27 @@
      "sp": 3,
      "kopf": true,
      "zh": 12,
-     "breiten": "inhalt"
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was tust du abends gern ohne Bildschirm?",
+     "loesung": "Zum Beispiel: Ich lese oder höre eine Geschichte.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Zum Beispiel: Ich lese oder höre eine Geschichte."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Film dauert 90 Minuten. Passt er in den Plan? Erkläre.",
+     "loesung": "Nein. Am Tag sind höchstens 60 Minuten erlaubt.",
      "niveau": 3,
      "z": 1,
-     "loesung": "Nein. Am Tag sind höchstens 60 Minuten erlaubt."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

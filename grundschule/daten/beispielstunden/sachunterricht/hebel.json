@@ -372,18 +372,22 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Lege das Buch auf die 0. Schiebe den Klotz unter das Lineal. Drücke immer bei 30 cm."
+     "text": "Lege das Buch auf die 0. Schiebe den Klotz unter das Lineal. Drücke immer bei 30 cm.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22700%22%20height%3D%22452%22%20viewBox%3D%220%200%20700%20452%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Ctext%20x%3D%228%22%20y%3D%2234%22%20font-size%3D%2223%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3E1%3A%20Klotz%20bei%2010%20cm%3C/text%3E%3Cline%20x1%3D%2230%22%20y1%3D%22140%22%20x2%3D%22660%22%20y2%3D%22140%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2270%22%20y1%3D%22137%22%20x2%3D%22610%22%20y2%3D%2250.0%22%20stroke%3D%22%23e0a526%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20/%3E%3Cpath%20d%3D%22M231.0%20140%20L250.0%20110%20L269.0%20140%20Z%22%20fill%3D%22%239fb8d9%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cg%20transform%3D%22rotate%28-9.15%2070%20137%29%22%3E%3Crect%20x%3D%2270%22%20y%3D%22105%22%20width%3D%2262%22%20height%3D%2227%22%20rx%3D%224%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ctext%20x%3D%22101%22%20y%3D%22125%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20%3EBuch%3C/text%3E%3C/g%3E%3Cpath%20d%3D%22M604%208.0%20V40.0%20M595%2029.0%20L604%2041.0%20L613%2029.0%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%22620%22%20y%3D%2226.0%22%20font-size%3D%2218%22%20text-anchor%3D%22start%22%20%3EFinger%3C/text%3E%3Ctext%20x%3D%228%22%20y%3D%22184%22%20font-size%3D%2223%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3E2%3A%20Klotz%20bei%2015%20cm%3C/text%3E%3Cline%20x1%3D%2230%22%20y1%3D%22290%22%20x2%3D%22660%22%20y2%3D%22290%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2270%22%20y1%3D%22287%22%20x2%3D%22610%22%20y2%3D%22230.0%22%20stroke%3D%22%23e0a526%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20/%3E%3Cpath%20d%3D%22M321.0%20290%20L340.0%20260%20L359.0%20290%20Z%22%20fill%3D%22%239fb8d9%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cg%20transform%3D%22rotate%28-6.03%2070%20287%29%22%3E%3Crect%20x%3D%2270%22%20y%3D%22255%22%20width%3D%2262%22%20height%3D%2227%22%20rx%3D%224%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ctext%20x%3D%22101%22%20y%3D%22275%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20%3EBuch%3C/text%3E%3C/g%3E%3Cpath%20d%3D%22M604%20188.0%20V220.0%20M595%20209.0%20L604%20221.0%20L613%20209.0%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%22620%22%20y%3D%22206.0%22%20font-size%3D%2218%22%20text-anchor%3D%22start%22%20%3EFinger%3C/text%3E%3Ctext%20x%3D%228%22%20y%3D%22334%22%20font-size%3D%2223%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3E3%3A%20Klotz%20bei%2020%20cm%3C/text%3E%3Cline%20x1%3D%2230%22%20y1%3D%22440%22%20x2%3D%22660%22%20y2%3D%22440%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2270%22%20y1%3D%22437%22%20x2%3D%22610%22%20y2%3D%22395.0%22%20stroke%3D%22%23e0a526%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20/%3E%3Cpath%20d%3D%22M411.0%20440%20L430.0%20410%20L449.0%20440%20Z%22%20fill%3D%22%239fb8d9%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cg%20transform%3D%22rotate%28-4.45%2070%20437%29%22%3E%3Crect%20x%3D%2270%22%20y%3D%22405%22%20width%3D%2262%22%20height%3D%2227%22%20rx%3D%224%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ctext%20x%3D%22101%22%20y%3D%22425%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20%3EBuch%3C/text%3E%3C/g%3E%3Cpath%20d%3D%22M604%20353.0%20V385.0%20M595%20374.0%20L604%20386.0%20L613%20374.0%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%22620%22%20y%3D%22371.0%22%20font-size%3D%2218%22%20text-anchor%3D%22start%22%20%3EFinger%3C/text%3E%3C/svg%3E",
      "ratio": 0.6457,
      "breite": 92,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Aufbau",
@@ -423,41 +427,54 @@
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze die Wörter ein.",
      "text": "Der Klotz ist der [Drehpunkt]. Je [länger] das Stück vom Klotz bis zum Finger ist, desto [weniger] Kraft brauche ich. Dafür wird der Weg meines Fingers [länger].",
      "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      3,
+      2,
+      0,
+      1,
+      4
+     ],
      "extra": true,
      "extraAnz": 1,
-     "extraText": "mehr"
+     "extraText": "mehr",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche Aufbau 1 und 3. Was ist bei Aufbau 1 besser, was ist schlechter?",
+     "loesung": "Besser: Ich brauche weniger Kraft. Schlechter: Mein Finger muss weiter nach unten.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Besser: Ich brauche weniger Kraft. Schlechter: Mein Finger muss weiter nach unten."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Kiste ist schwer. Wohin legst du den Klotz unter die Latte? Begründe.",
+     "loesung": "Nah an die Kiste. Dann ist mein Kraftarm lang und ich brauche weniger Kraft.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Nah an die Kiste. Dann ist mein Kraftarm lang und ich brauche weniger Kraft."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne deinen besten Hebel für die Kiste. Beschrifte Drehpunkt, Kraftarm und Last.",
+     "loesung": "Klotz nah an der Kiste (Last), Hand weit weg.",
      "niveau": 1,
      "z": 8,
      "lin": "k5",
-     "loesung": "Klotz nah an der Kiste (Last), Hand weit weg."
+     "typ": "aufgabe"
     }
    ]
   },
@@ -471,29 +488,36 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Male den **Drehpunkt rot** an. Male den **Kraftarm blau** nach: vom Drehpunkt bis zur Hand. Beginne mit A und B."
+     "text": "Male den **Drehpunkt rot** an. Male den **Kraftarm blau** nach: vom Drehpunkt bis zur Hand. Beginne mit A und B.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22695%22%20height%3D%22416%22%20viewBox%3D%220%200%20695%20416%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22340%22%20height%3D%22200%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%221.5%22%20/%3E%3Ctext%20x%3D%2214%22%20y%3D%2230%22%20font-size%3D%2222%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3EA%20Zange%3C/text%3E%3Cpath%20d%3D%22M75%2045%20V70%20M66%2061%20L75%2072%20L84%2061%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M75%20197%20V172%20M66%20181%20L75%20170%20L84%20181%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%2292%22%20y%3D%2258%22%20font-size%3D%2218%22%20text-anchor%3D%22start%22%20%3EHand%20dr%C3%BCckt%3C/text%3E%3Cpath%20d%3D%22M45%2075%20C110%2080%20150%20108%20190%20112%20L285%20130%22%20fill%3D%22none%22%20stroke%3D%22%23c4463c%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M45%20165%20C110%20160%20150%20132%20190%20128%20L285%20110%22%20fill%3D%22none%22%20stroke%3D%22%23c4463c%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%22120%22%20r%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22270%22%20y%3D%22108%22%20width%3D%2245%22%20height%3D%2224%22%20rx%3D%223%22%20fill%3D%22none%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Cpath%20d%3D%22M285%20130%20L312%20123%20M285%20110%20L312%20117%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Crect%20x%3D%22355%22%20y%3D%220%22%20width%3D%22340%22%20height%3D%22200%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%221.5%22%20/%3E%3Ctext%20x%3D%22369%22%20y%3D%2230%22%20font-size%3D%2222%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3EB%20Wippe%3C/text%3E%3Cline%20x1%3D%22385%22%20y1%3D%2285%22%20x2%3D%22665%22%20y2%3D%22150%22%20stroke%3D%22%23e0a526%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20/%3E%3Cpath%20d%3D%22M495%20172%20L525%20118%20L555%20172%20Z%22%20fill%3D%22%239fb8d9%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cline%20x1%3D%22370%22%20y1%3D%22174%22%20x2%3D%22680%22%20y2%3D%22174%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Ctext%20x%3D%22452%22%20y%3D%2262%22%20font-size%3D%2218%22%20text-anchor%3D%22start%22%20%3EHand%20dr%C3%BCckt%3C/text%3E%3Cpath%20d%3D%22M430%2040%20V75%20M421%2064%20L430%2076%20L439%2064%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Crect%20x%3D%22625%22%20y%3D%22113%22%20width%3D%2240%22%20height%3D%2235%22%20rx%3D%224%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ctext%20x%3D%22645%22%20y%3D%22105%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20%3ELast%3C/text%3E%3Crect%20x%3D%220%22%20y%3D%22215%22%20width%3D%22340%22%20height%3D%22200%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%221.5%22%20/%3E%3Ctext%20x%3D%2214%22%20y%3D%22245%22%20font-size%3D%2222%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3EC%20Flaschen%C3%B6ffner%3C/text%3E%3Crect%20x%3D%2252%22%20y%3D%22300%22%20width%3D%2266%22%20height%3D%22100%22%20rx%3D%2212%22%20fill%3D%22%23cfe8d4%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%2264%22%20y%3D%22282%22%20width%3D%2242%22%20height%3D%2220%22%20rx%3D%224%22%20fill%3D%22%23c9ccd1%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Cpath%20d%3D%22M66%20274%20L240%20244%20Q302%20238%20305%20256%20Q300%20272%20240%20264%20L116%20281%20L116%20294%20L103%20296%20L103%20290%20L108%20289%20L108%20282%20L70%20282%20Z%22%20fill%3D%22%23b9c2cc%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%22268%22%20y%3D%22232%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20%3EHand%20zieht%20hoch%3C/text%3E%3Cpath%20d%3D%22M290%20300%20V280%20M281%20289%20L290%20278%20L299%20289%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Crect%20x%3D%22355%22%20y%3D%22215%22%20width%3D%22340%22%20height%3D%22200%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%221.5%22%20/%3E%3Ctext%20x%3D%22369%22%20y%3D%22245%22%20font-size%3D%2222%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3ED%20T%C3%BCrklinke%3C/text%3E%3Crect%20x%3D%22380%22%20y%3D%22255%22%20width%3D%2280%22%20height%3D%22145%22%20rx%3D%222%22%20fill%3D%22%23d9b38c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%22425%22%20cy%3D%22310%22%20r%3D%2222%22%20fill%3D%22%23c9ccd1%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22425%22%20y%3D%22300%22%20width%3D%22205%22%20height%3D%2220%22%20rx%3D%2210%22%20fill%3D%22%23b9c2cc%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%22425%22%20cy%3D%22310%22%20r%3D%225%22%20fill%3D%22%231d2733%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22600%22%20y%3D%22265%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20%3EHand%20dr%C3%BCckt%3C/text%3E%3Cpath%20d%3D%22M610%20273%20V296%20M601%20286%20L610%20297%20L619%20286%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3C/svg%3E",
      "ratio": 0.5986,
      "breite": 100,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe auf: Was ist in A, B, C und D der Drehpunkt?",
+     "loesung": "A: die Niete in der Mitte. B: der Klotz. C: das vordere Ende oben auf dem Deckel. D: die Mitte der Scheibe.",
      "niveau": 1,
      "z": 3,
-     "loesung": "A: die Niete in der Mitte. B: der Klotz. C: das vordere Ende oben auf dem Deckel. D: die Mitte der Scheibe."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wo liegen Hand und Last auf derselben Seite vom Drehpunkt?",
+     "loesung": "Beim Flaschenöffner (C). Bei der Klinke (D) ist die Last versteckt im Schloss.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Beim Flaschenöffner (C). Bei der Klinke (D) ist die Last versteckt im Schloss."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

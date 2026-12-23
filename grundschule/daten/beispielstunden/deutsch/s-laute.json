@@ -378,14 +378,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Wörter zum Forschen",
+     "text": "Rose · Wasser · Straße · Tasse · Hose · Füße · essen · Wiese · gießen · Kasse · Nase · heißen",
      "stil": "rahmen",
-     "text": "Rose · Wasser · Straße · Tasse · Hose · Füße · essen · Wiese · gießen · Kasse · Nase · heißen"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
-     "anw": "Sprich jedes Wort. Ordne es ein.",
      "zellen": [
       [
        "Selbstlaut kurz",
@@ -417,14 +416,20 @@
      "sp": 3,
      "kopf": true,
      "zh": 12,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Sprich jedes Wort. Ordne es ein."
     },
     {
-     "typ": "aufgabe",
      "anw": "Was fällt dir auf? Schreibe zu jeder Spalte, welches s steht.",
+     "loesung": "Nach kurzem Selbstlaut steht ss. Nach langem Selbstlaut oder Zwielaut steht ß, wenn es zischt, und s, wenn es summt.",
      "niveau": 2,
      "z": 4,
-     "loesung": "Nach kurzem Selbstlaut steht ss. Nach langem Selbstlaut oder Zwielaut steht ß, wenn es zischt, und s, wenn es summt."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -438,15 +443,30 @@
    },
    "bs": [
     {
-     "typ": "lueckentext",
      "anw": "Setze s, ss oder ß ein.",
+     "text": "Lina gie[ß]t die Ro[s]en.\nSie holt Wa[ss]er aus dem Fa[ss].\nDie Sonne ist hei[ß].\nLina i[ss]t eine sü[ß]e Birne.\nIhre Fü[ß]e sind na[ss] vom Ra[s]en.",
      "speicher": false,
      "laenge": "passend",
-     "text": "Lina gie[ß]t die Ro[s]en.\nSie holt Wa[ss]er aus dem Fa[ss].\nDie Sonne ist hei[ß].\nLina i[ss]t eine sü[ß]e Birne.\nIhre Fü[ß]e sind na[ss] vom Ra[s]en."
+     "reihe": [
+      9,
+      7,
+      1,
+      5,
+      4,
+      0,
+      6,
+      3,
+      8,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "tabelle",
-     "anw": "Am Wortende: Verlängere und schreibe das Wort richtig.",
      "zellen": [
       [
        "Lücke",
@@ -478,14 +498,20 @@
      "sp": 3,
      "kopf": true,
      "zh": 11,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Am Wortende: Verlängere und schreibe das Wort richtig."
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum schreibt man Wüste und Geister nur mit s?",
+     "loesung": "Nach dem s folgt im Wortstamm noch ein Mitlaut, das t. Dann bleibt es bei s, auch nach langem Selbstlaut oder Zwielaut.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Nach dem s folgt im Wortstamm noch ein Mitlaut, das t. Dann bleibt es bei s, auch nach langem Selbstlaut oder Zwielaut."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

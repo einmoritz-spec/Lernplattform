@@ -413,11 +413,20 @@
    },
    "bs": [
     {
-     "typ": "vergroessern",
+     "anw": "Zeichne den Winkel doppelt so groß. Beginne am Punkt.",
      "faktor": "2",
-     "niveau": 1,
-     "kaestchen": "5",
+     "figur": "mix",
+     "n": 2,
      "start": true,
+     "items": [
+      [
+       "eigen:0"
+      ]
+     ],
+     "anordnung": "auto",
+     "kaestchen": "5",
+     "typ": "vergroessern",
+     "niveau": 1,
      "eigeneAn": true,
      "eigene": [
       {
@@ -449,20 +458,16 @@
        ],
        "zu": true
       }
-     ],
-     "items": [
-      [
-       "eigen:0"
-      ]
-     ],
-     "anw": "Zeichne den Winkel doppelt so groß. Beginne am Punkt."
+     ]
     },
     {
-     "typ": "text",
-     "text": "Trage jede Seitenlänge ein. Gemessen wird in Kästchen."
+     "text": "Trage jede Seitenlänge ein. Gemessen wird in Kästchen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Seite",
@@ -495,16 +500,21 @@
      "zl": 3,
      "sp": 7,
      "kopf": true,
-     "kopfSp": true,
      "zh": 12,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche die beiden Zeilen. Schreibe einen Satz.",
+     "loesung": "Jede Seite ist doppelt so lang.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Jede Seite ist doppelt so lang."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -518,31 +528,37 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schneide die vier kleinen Winkel aus und lege die große Figur damit aus.",
+     "loesung": "",
      "niveau": 1,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%20142%22%20width%3D%22720%22%20height%3D%22568%22%3E%3Cpolygon%20points%3D%2250%2C6%2090%2C6%2090%2C46%20130%2C46%20130%2C86%2050%2C86%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cpolygon%20points%3D%223%2C98%2023%2C98%2023%2C118%2043%2C118%2043%2C138%203%2C138%22%20fill%3D%22%23cfe0fb%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22%20stroke-dasharray%3D%223%202%22/%3E%3Cpolygon%20points%3D%2247%2C98%2067%2C98%2067%2C118%2087%2C118%2087%2C138%2047%2C138%22%20fill%3D%22%23cfe0fb%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22%20stroke-dasharray%3D%223%202%22/%3E%3Cpolygon%20points%3D%2291%2C98%20111%2C98%20111%2C118%20131%2C118%20131%2C138%2091%2C138%22%20fill%3D%22%23cfe0fb%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22%20stroke-dasharray%3D%223%202%22/%3E%3Cpolygon%20points%3D%22135%2C98%20155%2C98%20155%2C118%20175%2C118%20175%2C138%20135%2C138%22%20fill%3D%22%23cfe0fb%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22%20stroke-dasharray%3D%223%202%22/%3E%3C/svg%3E",
      "ratio": 0.7889,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "So viele kleine Winkel passen hinein. Die Fläche ist … mal so groß, weil …",
+     "loesung": "4 kleine Winkel passen hinein. Die Fläche ist viermal so groß, weil aus jedem Kästchen vier Kästchen werden.",
      "niveau": 2,
      "z": 2,
-     "loesung": "4 kleine Winkel passen hinein. Die Fläche ist viermal so groß, weil aus jedem Kästchen vier Kästchen werden."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Lege zwei kleine Winkel zu einem Rechteck. Zeichne daraus ein Parkett auf Karopapier.",
+     "loesung": "",
      "niveau": 3,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -556,11 +572,20 @@
    },
    "bs": [
     {
-     "typ": "vergroessern",
+     "anw": "Zeichne den Winkel dreimal so groß. Wie oft passt der kleine wohl hinein? Zähle die Kästchen.",
      "faktor": "3",
-     "niveau": 3,
-     "kaestchen": "5",
+     "figur": "mix",
+     "n": 2,
      "start": true,
+     "items": [
+      [
+       "eigen:0"
+      ]
+     ],
+     "anordnung": "auto",
+     "kaestchen": "5",
+     "typ": "vergroessern",
+     "niveau": 3,
      "eigeneAn": true,
      "eigene": [
       {
@@ -592,37 +617,34 @@
        ],
        "zu": true
       }
-     ],
-     "items": [
-      [
-       "eigen:0"
-      ]
-     ],
-     "anw": "Zeichne den Winkel dreimal so groß. Wie oft passt der kleine wohl hinein? Zähle die Kästchen."
+     ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Zähle die Kästchen im kleinen und im großen Winkel.",
+     "loesung": "Klein: 12 Kästchen. Groß: 108 Kästchen. Das ist neunmal so viel.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Klein: 12 Kästchen. Groß: 108 Kästchen. Das ist neunmal so viel."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "vergroessern",
+     "anw": "Zeichne den Pfeil doppelt so groß. Beginne am Punkt.",
      "faktor": "2",
-     "niveau": 3,
-     "kaestchen": "5",
-     "start": true,
      "figur": "auswahl",
-     "figuren": [
-      "pfeil"
-     ],
+     "n": 2,
+     "start": true,
      "items": [
       [
        "pfeil"
       ]
      ],
-     "anw": "Zeichne den Pfeil doppelt so groß. Beginne am Punkt."
+     "anordnung": "auto",
+     "kaestchen": "5",
+     "typ": "vergroessern",
+     "niveau": 3,
+     "figuren": [
+      "pfeil"
+     ]
     }
    ]
   }

@@ -399,17 +399,21 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Rechne 347 + 125 halbschriftlich. Beginne mit den Einern.",
+     "loesung": "7 + 5 = 12, 40 + 20 = 60, 300 + 100 = 400, 12 + 60 + 400 = 472",
+     "niveau": 0,
      "z": 4,
-     "loesung": "7 + 5 = 12, 40 + 20 = 60, 300 + 100 = 400, 12 + 60 + 400 = 472"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "Jetzt schriftlich. Trage die kleine 1 und das Ergebnis ein."
+     "text": "Jetzt schriftlich. Trage die kleine 1 und das Ergebnis ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -444,23 +448,30 @@
      ],
      "zl": 5,
      "sp": 4,
-     "kopfSp": true,
+     "kopf": true,
+     "zh": 10,
      "align": "mitte",
-     "zh": 10
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Male in beiden Wegen gleiche Zahlen in der gleichen Farbe an. Woher kommt die kleine 1?",
+     "loesung": "Die 1 ist ein Zehner. 7 Einer und 5 Einer sind 12 Einer. 10 Einer werden zu 1 Zehner getauscht.",
      "niveau": 1,
      "z": 4,
-     "loesung": "Die 1 ist ein Zehner. 7 Einer und 5 Einer sind 12 Einer. 10 Einer werden zu 1 Zehner getauscht."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Rechne 476 + 258 schriftlich. Erkläre beide Überträge.",
+     "loesung": "476 + 258 = 734. 14 Einer sind 1 Zehner und 4 Einer. 13 Zehner sind 1 Hunderter und 3 Zehner.",
      "niveau": 3,
      "z": 4,
-     "loesung": "476 + 258 = 734. 14 Einer sind 1 Zehner und 4 Einer. 13 Zehner sind 1 Hunderter und 3 Zehner."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -474,10 +485,18 @@
    },
    "bs": [
     {
-     "typ": "schriftlich",
      "anw": "Rechne schriftlich.",
-     "niveau": 1,
+     "aufbau": "zufall",
      "op": "+",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "niveau": 1,
      "eigenAn": true,
      "items": [
       {
@@ -501,10 +520,18 @@
      ]
     },
     {
-     "typ": "schriftlich",
      "anw": "Jetzt zwei Überträge. Rechne schriftlich.",
-     "niveau": 2,
+     "aufbau": "zufall",
      "op": "+",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "niveau": 2,
      "eigenAn": true,
      "items": [
       {
@@ -528,10 +555,18 @@
      ]
     },
     {
-     "typ": "schriftlich",
      "anw": "Drei Zahlen. Pass auf: Du musst vielleicht eine 2 übertragen.",
-     "niveau": 3,
+     "aufbau": "zufall",
      "op": "+",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "niveau": 3,
      "eigenAn": true,
      "items": [
       {
@@ -551,11 +586,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Ben rechnet 241 + 582 = 723. Überschlage und berichtige.",
+     "loesung": "Überschlag: 200 + 600 = 800. Ben hat den Übertrag vergessen. Richtig ist 823.",
      "niveau": 1,
      "z": 3,
-     "loesung": "Überschlag: 200 + 600 = 800. Ben hat den Übertrag vergessen. Richtig ist 823."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -575,11 +611,13 @@
    },
    "bs": [
     {
-     "typ": "merkplakat",
      "titel": "Der Übertrag",
      "text": "Sind es **10 Einer** oder mehr, tausche ich 10 Einer in **1 Zehner**.",
      "beispiel": "7 Einer plus 5 Einer gleich 12 Einer.\nIch schreibe 2 Einer.\nIch übertrage 1 Zehner.",
-     "hoehe": "seite"
+     "symbol": "merken",
+     "farbe": "gelb",
+     "hoehe": "seite",
+     "typ": "merkplakat"
     }
    ]
   }

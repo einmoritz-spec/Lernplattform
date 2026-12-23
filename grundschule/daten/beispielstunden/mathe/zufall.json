@@ -409,17 +409,21 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Regel:** Würfelt mit zwei Würfeln und zählt beide Zahlen zusammen. Bei 2, 3, 4, 10, 11 oder 12 bekommt der **Spieler** den Punkt. Bei 5, 6, 7, 8 oder 9 bekommt die **Bank** den Punkt."
+     "text": "**Regel:** Würfelt mit zwei Würfeln und zählt beide Zahlen zusammen. Bei 2, 3, 4, 10, 11 oder 12 bekommt der **Spieler** den Punkt. Bei 5, 6, 7, 8 oder 9 bekommt die **Bank** den Punkt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
-     "z": 1,
      "anw": "Vermute vor dem Spiel: Wer bekommt öfter den Punkt? Warum?",
-     "loesung": "Vermutungen sind offen."
+     "loesung": "Vermutungen sind offen.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Augensumme",
@@ -498,10 +502,13 @@
      "sp": 4,
      "kopf": true,
      "zh": 9,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Punkte für den Spieler",
@@ -516,13 +523,19 @@
      "sp": 2,
      "kopf": true,
      "zh": 11,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
-     "z": 2,
      "anw": "Vergleiche mit deiner Vermutung. Was stellst du fest?",
-     "loesung": "Meistens bekommt die Bank öfter den Punkt, obwohl der Spieler mehr Gewinnzahlen hat."
+     "loesung": "Meistens bekommt die Bank öfter den Punkt, obwohl der Spieler mehr Gewinnzahlen hat.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -536,13 +549,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
-     "z": 0,
+     "anw": "Der rote Würfel und der blaue Würfel: Trage in jedes Feld die Augensumme ein. Male die Felder der Bank grün und die Felder des Spielers gelb an.",
+     "loesung": "",
      "niveau": 1,
-     "anw": "Der rote Würfel und der blaue Würfel: Trage in jedes Feld die Augensumme ein. Male die Felder der Bank grün und die Felder des Spielers gelb an."
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "rot / blau",
@@ -611,30 +625,37 @@
      "zl": 7,
      "sp": 7,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
-     "z": 1,
-     "niveau": 1,
      "anw": "Zähle: Wie viele Felder gehören der Bank, wie viele dem Spieler?",
-     "loesung": "Bank: 24 Felder. Spieler: 12 Felder."
+     "loesung": "Bank: 24 Felder. Spieler: 12 Felder.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
-     "z": 3,
-     "niveau": 2,
      "anw": "Der Spieler hat sechs Gewinnzahlen, die Bank nur fünf. Warum gewinnt die Bank trotzdem öfter?",
-     "loesung": "Nicht die Anzahl der Gewinnzahlen zählt, sondern die Anzahl der Würfelmöglichkeiten. Die Zahlen der Bank liegen in der Mitte und entstehen auf viele Arten, zum Beispiel die 7 auf sechs Arten, die 2 nur auf eine."
+     "loesung": "Nicht die Anzahl der Gewinnzahlen zählt, sondern die Anzahl der Würfelmöglichkeiten. Die Zahlen der Bank liegen in der Mitte und entstehen auf viele Arten, zum Beispiel die 7 auf sechs Arten, die 2 nur auf eine.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
-     "z": 3,
-     "niveau": 3,
      "anw": "Erfinde eine faire Regel. Beweise mit der Tabelle, dass beide gleich viele Felder haben.",
-     "loesung": "Zum Beispiel: Der Spieler bekommt den Punkt bei geraden Summen, die Bank bei ungeraden. Beide haben 18 Felder."
+     "loesung": "Zum Beispiel: Der Spieler bekommt den Punkt bei geraden Summen, die Bank bei ungeraden. Beide haben 18 Felder.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

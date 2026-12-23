@@ -376,12 +376,18 @@
    },
    "bs": [
     {
-     "typ": "zahlenmauer",
      "anw": "Legt 3, 4 und 8 unten immer neu. Schreibt und rechnet. Die erste Mauer ist schon gelegt.",
      "aufbau": "umordnen",
+     "stufen": 3,
      "max": 30,
      "n": 6,
+     "modus": "unten",
+     "stein": "mitte",
+     "schritt": "1",
+     "ziel": 20,
      "frage": false,
+     "fz": 2,
+     "typ": "zahlenmauer",
      "items": [
       {
        "reihen": [
@@ -492,22 +498,27 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Kreise den größten Deckstein ein. Welche Zahl steht dann in der Mitte?",
      "loesung": "Der größte Deckstein ist 23. Dann steht die 8 in der Mitte.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist das so? Schreibe oder male.",
      "loesung": "Die Zahl in der Mitte steckt zweimal im Deckstein. Darum macht die große Zahl in der Mitte den Deckstein groß.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Wortspeicher",
+     "text": "der Deckstein, der Grundstein, in der Mitte, außen, zweimal\nDie Zahl in der Mitte …",
      "stil": "tipp",
-     "text": "der Deckstein, der Grundstein, in der Mitte, außen, zweimal\nDie Zahl in der Mitte …"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -521,13 +532,19 @@
    },
    "bs": [
     {
-     "typ": "zahlenmauer",
      "anw": "Die Mitte wird immer um 1 größer. Rechne.",
-     "niveau": 1,
      "aufbau": "entdecken",
-     "stein": "mitte",
+     "stufen": 3,
      "max": 30,
      "n": 3,
+     "modus": "unten",
+     "stein": "mitte",
+     "schritt": "1",
+     "ziel": 20,
+     "frage": false,
+     "fz": 2,
+     "typ": "zahlenmauer",
+     "niveau": 1,
      "items": [
       {
        "reihen": [
@@ -595,19 +612,27 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Was passiert mit dem Deckstein? Erkläre.",
-     "niveau": 1,
      "loesung": "Der Deckstein wird immer um 2 größer, weil die Mitte zweimal darin steckt.",
-     "z": 2
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zahlenmauer",
      "anw": "Lege 12, 31 und 25 so, dass der Deckstein am größten wird. Vermute erst, dann rechne.",
-     "niveau": 2,
      "aufbau": "umordnen",
+     "stufen": 3,
      "max": 100,
      "n": 1,
+     "modus": "unten",
+     "stein": "mitte",
+     "schritt": "1",
+     "ziel": 20,
+     "frage": false,
+     "fz": 2,
+     "typ": "zahlenmauer",
+     "niveau": 2,
      "items": [
       {
        "reihen": [
@@ -629,13 +654,19 @@
      ]
     },
     {
-     "typ": "zahlenmauer",
      "anw": "Vier Stufen: Lege 1, 2, 3 und 4 unten so, dass der Deckstein am größten wird.",
-     "niveau": 3,
      "aufbau": "umordnen",
      "stufen": 4,
      "max": 30,
      "n": 1,
+     "modus": "unten",
+     "stein": "mitte",
+     "schritt": "1",
+     "ziel": 20,
+     "frage": false,
+     "fz": 2,
+     "typ": "zahlenmauer",
+     "niveau": 3,
      "items": [
       {
        "reihen": [
@@ -663,11 +694,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Zahlen hast du nach innen gelegt? Warum?",
-     "niveau": 3,
      "loesung": "3 und 4 liegen innen. Die inneren Zahlen stecken dreimal im Deckstein, die äußeren nur einmal.",
-     "z": 2
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -687,25 +719,29 @@
    },
    "bs": [
     {
-     "typ": "wortkarten",
      "woerter": "3, 4, 8, 2, 9, 5",
+     "art": "karte",
      "proZeile": 3,
      "artikel": false,
-     "groesse": 4
+     "groesse": 4,
+     "typ": "wortkarten"
     },
     {
-     "typ": "wortkarten",
      "woerter": "der Deckstein, der Grundstein, in der Mitte, zweimal",
+     "art": "karte",
      "proZeile": 2,
      "artikel": false,
-     "groesse": 2
+     "groesse": 2,
+     "typ": "wortkarten"
     },
     {
-     "typ": "merkplakat",
      "titel": "Merke",
      "text": "Die Zahl in der Mitte steckt **zweimal** im Deckstein. Die größte Zahl in der Mitte ergibt den größten Deckstein.",
      "beispiel": "3 und 8 und 4: Der Deckstein ist 23.",
-     "hoehe": "inhalt"
+     "symbol": "merken",
+     "farbe": "gelb",
+     "hoehe": "inhalt",
+     "typ": "merkplakat"
     }
    ]
   }

@@ -301,13 +301,13 @@
    },
    "bs": [
     {
-     "typ": "begriffskarten",
      "karten": "der Salat |  | bilder/sachunterricht/ernaehrung/salat.webp | \ndie Schnecke |  | bilder/schulgarten/fibel/schnecke.webp | \ndie Amsel |  | bilder/schulgarten/fibel/amsel.webp | \ndie Haselnuss |  | bilder/sachunterricht/baeume/haselnuss.webp | \ndie Maus |  | bilder/schulgarten/fibel/feldmaus.webp | \nder Waldkauz |  | bilder/sachunterricht/wald/waldkauz.webp | \nder Igel |  | bilder/schulgarten/fibel/igel.webp | \nwird gefressen von → |  |  | \nwird gefressen von → |  |  | ",
      "inhalt": "wortbild",
      "proSeite": "9",
      "artikel": false,
      "schnitt": true,
-     "quelle": false
+     "quelle": false,
+     "typ": "begriffskarten"
     }
    ]
   },
@@ -321,12 +321,12 @@
    },
    "bs": [
     {
-     "typ": "ueberschrift",
      "text": "Schreibe zwei Nahrungsketten auf.",
-     "stufe": "3"
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "[Salat]",
@@ -350,37 +350,39 @@
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "gruen"
+     "farbe": "gruen",
+     "typ": "tabelle"
     },
     {
-     "typ": "kasten",
      "titel": "Wörter",
+     "text": "Waldkauz · Schnecke · Salat · Maus · Amsel · Haselnuss",
      "stil": "tipp",
-     "text": "Waldkauz · Schnecke · Salat · Maus · Amsel · Haselnuss"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was bedeutet der Pfeil? Schreibe den Satz zu Ende: Der Salat …",
+     "loesung": "Der Salat wird von der Schnecke gefressen.",
      "niveau": 1,
      "z": 2,
      "lin": "4",
-     "loesung": "Der Salat wird von der Schnecke gefressen."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Der Igel frisst auch Schnecken. Schreibe eine Kette mit dem Igel.",
+     "loesung": "Salat → Schnecke → Igel",
      "niveau": 2,
      "z": 2,
      "lin": "4",
-     "loesung": "Salat → Schnecke → Igel"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stell dir vor, im Garten gibt es keine Amseln und keine Igel mehr. Was kann mit dem Salat passieren? Begründe.",
+     "loesung": "Weniger Tiere fressen die Schnecken. Dann kann es mehr Schnecken geben und sie fressen mehr Salat.",
      "niveau": 3,
      "z": 3,
      "lin": "4",
-     "loesung": "Weniger Tiere fressen die Schnecken. Dann kann es mehr Schnecken geben und sie fressen mehr Salat."
+     "typ": "aufgabe"
     }
    ]
   }

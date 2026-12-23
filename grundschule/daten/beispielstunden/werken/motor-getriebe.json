@@ -399,23 +399,23 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20150%22%20width%3D%22600%22%20height%3D%22150%22%3E%3Cline%20x1%3D%2234.8%22%20y1%3D%2262.3%22%20x2%3D%22131.5%22%20y2%3D%2244.6%22%20stroke%3D%22%237f1d1d%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2234.8%22%20y1%3D%2297.7%22%20x2%3D%22131.5%22%20y2%3D%22115.4%22%20stroke%3D%22%237f1d1d%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2280%22%20r%3D%2218%22%20fill%3D%22%23f6c445%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2280%22%20r%3D%224%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22138%22%20cy%3D%2280%22%20r%3D%2236%22%20fill%3D%22%237db2ea%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%22138%22%20cy%3D%2280%22%20r%3D%224%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%2222%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EA%3C/text%3E%3Ctext%20x%3D%2238%22%20y%3D%22135%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EAntrieb%3C/text%3E%3Ctext%20x%3D%22138%22%20y%3D%22135%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EAbtrieb%3C/text%3E%3Cline%20x1%3D%22248.5%22%20y1%3D%2244.6%22%20x2%3D%22345.2%22%20y2%3D%2262.3%22%20stroke%3D%22%237f1d1d%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22248.5%22%20y1%3D%22115.4%22%20x2%3D%22345.2%22%20y2%3D%2297.7%22%20stroke%3D%22%237f1d1d%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22242%22%20cy%3D%2280%22%20r%3D%2236%22%20fill%3D%22%23f6c445%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%22242%22%20cy%3D%2280%22%20r%3D%224%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22342%22%20cy%3D%2280%22%20r%3D%2218%22%20fill%3D%22%237db2ea%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%22342%22%20cy%3D%2280%22%20r%3D%224%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22218%22%20y%3D%2222%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EB%3C/text%3E%3Ctext%20x%3D%22242%22%20y%3D%22135%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EAntrieb%3C/text%3E%3Ctext%20x%3D%22342%22%20y%3D%22135%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EAbtrieb%3C/text%3E%3Cline%20x1%3D%22442.0%22%20y1%3D%2253.0%22%20x2%3D%22542.0%22%20y2%3D%2253.0%22%20stroke%3D%22%237f1d1d%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22442.0%22%20y1%3D%22107.0%22%20x2%3D%22542.0%22%20y2%3D%22107.0%22%20stroke%3D%22%237f1d1d%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22442%22%20cy%3D%2280%22%20r%3D%2227%22%20fill%3D%22%23f6c445%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%22442%22%20cy%3D%2280%22%20r%3D%224%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22542%22%20cy%3D%2280%22%20r%3D%2227%22%20fill%3D%22%237db2ea%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%22542%22%20cy%3D%2280%22%20r%3D%224%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22418%22%20y%3D%2222%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EC%3C/text%3E%3Ctext%20x%3D%22442%22%20y%3D%22135%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EAntrieb%3C/text%3E%3Ctext%20x%3D%22542%22%20y%3D%22135%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%3EAbtrieb%3C/text%3E%3C/svg%3E",
      "ratio": 0.25,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Gelb ist der Antrieb, hier drehst du. Blau ist der Abtrieb. Die große Scheibe ist doppelt so groß wie die kleine."
+     "unter": "Gelb ist der Antrieb, hier drehst du. Blau ist der Abtrieb. Die große Scheibe ist doppelt so groß wie die kleine.",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vermute: Bei welchem Aufbau dreht sich die blaue Scheibe am langsamsten?",
+     "loesung": "Bei Aufbau A, denn die blaue Scheibe ist größer als die gelbe.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Bei Aufbau A, denn die blaue Scheibe ist größer als die gelbe."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Aufbau",
@@ -445,26 +445,37 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
+     "zh": 11,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 11
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze ein.",
      "text": "Ist die blaue Scheibe größer als die gelbe, dreht sie sich [langsamer]. Ist sie kleiner, dreht sie sich [schneller]. Sind beide gleich groß, drehen sie sich [gleich] oft.",
      "speicher": true,
+     "laenge": "gleich",
      "reihe": [
       1,
       2,
       0
-     ]
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Der Riemen rutscht durch, und du zählst zu wenige Umdrehungen. Was änderst du?",
+     "loesung": "Ich spanne den Riemen straffer, zum Beispiel mit einem engeren Gummiring.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Ich spanne den Riemen straffer, zum Beispiel mit einem engeren Gummiring."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -478,48 +489,53 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/werken/antrieb.svg",
      "ratio": 0.6667,
      "breite": 44,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welcher Antrieb passt zum Karussell? Begründe.",
+     "loesung": "Der indirekte Antrieb, weil die große Scheibe am Karussell die Drehung langsamer macht.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Der indirekte Antrieb, weil die große Scheibe am Karussell die Drehung langsamer macht."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Scheibe kommt auf den Motor, welche ans Karussell?",
+     "loesung": "Die kleine Scheibe kommt auf die Motorwelle, die große ans Karussell.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Die kleine Scheibe kommt auf die Motorwelle, die große ans Karussell."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das Karussellrad ist doppelt so groß wie das Rad am Motor. Der Motor dreht sich 20-mal. Wie oft dreht sich das Karussell?",
+     "loesung": "10-mal, denn ein doppelt so großes Rad dreht sich nur halb so oft.",
      "niveau": 2,
      "z": 1,
-     "loesung": "10-mal, denn ein doppelt so großes Rad dreht sich nur halb so oft."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wo braucht dein Karussell eine Abdeckung? Zeichne oder schreibe.",
+     "loesung": "Um den Riemen und die Scheiben, damit keine Haare und Finger erfasst werden.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Um den Riemen und die Scheiben, damit keine Haare und Finger erfasst werden."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Du willst es noch langsamer haben. Schreibe eine Idee auf.",
+     "loesung": "Zum Beispiel eine noch größere Scheibe am Karussell oder eine zweite Übersetzung mit kleiner und großer Scheibe.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel eine noch größere Scheibe am Karussell oder eine zweite Übersetzung mit kleiner und großer Scheibe."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

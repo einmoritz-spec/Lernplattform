@@ -363,21 +363,28 @@
    },
    "bs": [
     {
-     "typ": "absetzen",
      "anw": "",
+     "sym": [
+      "schreiben",
+      "forschen"
+     ],
      "wort": "Eichhörnchen",
-     "paare": true
+     "paare": true,
+     "typ": "absetzen"
     },
     {
-     "typ": "kasten",
      "titel": "Für Schnelle ★★★",
      "text": "Schreibe noch ein Wort mit ch oder ie. Wo hebst du den Stift?",
-     "stil": "idee"
+     "stil": "idee",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linien",
      "z": 1,
-     "modus": "leer"
+     "lin": "",
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
     }
    ]
   },
@@ -391,17 +398,22 @@
    },
    "bs": [
     {
-     "typ": "schriftcheck",
      "anw": "Schreibe den Satz.",
+     "sym": [
+      "schreiben",
+      "sprechen"
+     ],
      "art": "gespraech",
-     "satz": "Die kleine Schnecke kriecht in ihr Haus."
+     "satz": "Die kleine Schnecke kriecht in ihr Haus.",
+     "typ": "schriftcheck"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe den Satz noch einmal, so schnell es geht. Ist er noch lesbar?",
+     "loesung": "Zum Beispiel: Ja, nur das k ist undeutlich.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Ja, nur das k ist undeutlich."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

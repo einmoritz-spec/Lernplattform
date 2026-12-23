@@ -439,8 +439,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Übe deine Rolle. Markiere Pausen und Betonung.",
      "zellen": [
       [
        "Wer spricht?",
@@ -502,9 +500,13 @@
      "zl": 14,
      "sp": 2,
      "kopf": true,
-     "breiten": "inhalt",
+     "zh": 9,
      "align": "links",
-     "zh": 9
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Übe deine Rolle. Markiere Pausen und Betonung."
     }
    ]
   },
@@ -518,8 +520,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Male den Haken in das Feld, wenn du fertig bist.",
      "zellen": [
       [
        "Schritt",
@@ -545,12 +545,15 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
+     "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 10
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Male den Haken in das Feld, wenn du fertig bist."
     },
     {
-     "typ": "tabelle",
-     "anw": "Rückmeldung: Mein Partnerkind kreuzt an.",
      "zellen": [
       [
        "Das hast du gemacht",
@@ -576,14 +579,21 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
+     "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 10
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Rückmeldung: Mein Partnerkind kreuzt an."
     },
     {
-     "typ": "aufgabe",
      "anw": "Das war gut. Das übe ich noch.",
+     "loesung": "Zum Beispiel: Du hast laut „Halt!“ gerufen. Ich übe die Pause nach dem Punkt.",
+     "niveau": 0,
      "z": 2,
-     "loesung": "Zum Beispiel: Du hast laut „Halt!“ gerufen. Ich übe die Pause nach dem Punkt."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

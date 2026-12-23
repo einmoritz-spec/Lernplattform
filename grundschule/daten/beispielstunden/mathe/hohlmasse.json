@@ -428,14 +428,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So messen wir",
+     "text": "Erst schätzen und aufschreiben. Dann das Gefäß füllen und in den Messbecher gießen. Auf Augenhöhe ablesen.\n**1 Liter (l) = 1000 Milliliter (ml)**",
      "stil": "tipp",
-     "text": "Erst schätzen und aufschreiben. Dann das Gefäß füllen und in den Messbecher gießen. Auf Augenhöhe ablesen.\n**1 Liter (l) = 1000 Milliliter (ml)**"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
-     "anw": "Trage deine Schätzung und deine Messung ein.",
      "zellen": [
       [
        "Gefäß",
@@ -466,29 +465,38 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 9
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Trage deine Schätzung und deine Messung ein.",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Trinkbecher füllen zusammen ungefähr einen Liter? Schreibe auf, wie du es herausfindest.",
+     "loesung": "Zum Beispiel: Mein Becher fasst 200 ml. 5 Becher sind 1000 ml, also 1 l.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Zum Beispiel: Mein Becher fasst 200 ml. 5 Becher sind 1000 ml, also 1 l."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele kleine Flaschen passen in die große Flasche? Rechne mit euren Messwerten.",
+     "loesung": "Zum Beispiel: 500 ml + 500 ml + 500 ml = 1500 ml. 3 kleine Flaschen passen hinein.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: 500 ml + 500 ml + 500 ml = 1500 ml. 3 kleine Flaschen passen hinein."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Messbecher wird nach oben immer weiter. Ist er bei halber Höhe auch halb voll? Begründe.",
+     "loesung": "Nein. Unten ist er schmaler, dort passt weniger hinein. Bis zur halben Höhe ist weniger als die Hälfte drin.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Nein. Unten ist er schmaler, dort passt weniger hinein. Bis zur halben Höhe ist weniger als die Hälfte drin."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -502,7 +510,6 @@
    },
    "bs": [
     {
-     "typ": "ablesen",
      "anw": "Wie viel Wasser ist im Messbecher? Schreibe die Zahl auf.",
      "geraet": "becher",
      "modus": "ablesen",
@@ -512,16 +519,22 @@
       250,
       350,
       450
-     ]
+     ],
+     "typ": "ablesen"
     },
     {
-     "typ": "groessen",
      "anw": "Wandle um.",
-     "niveau": 1,
-     "sp": 2,
+     "art": "einfach",
      "bereiche": [
       "hohl"
      ],
+     "gross": false,
+     "n": 12,
+     "sp": 2,
+     "frage": false,
+     "fz": 2,
+     "typ": "groessen",
+     "niveau": 1,
      "items": [
       {
        "t": "1 l = {} ml",
@@ -550,13 +563,18 @@
      ]
     },
     {
-     "typ": "groessen",
      "anw": "Wandle um oder setze <, > oder = ein.",
-     "niveau": 2,
-     "sp": 2,
+     "art": "einfach",
      "bereiche": [
       "hohl"
      ],
+     "gross": false,
+     "n": 12,
+     "sp": 2,
+     "frage": false,
+     "fz": 2,
+     "typ": "groessen",
+     "niveau": 2,
      "items": [
       {
        "t": "1 l 250 ml = {} ml",
@@ -586,13 +604,18 @@
      ]
     },
     {
-     "typ": "groessen",
      "anw": "Wandle um.",
-     "niveau": 3,
-     "sp": 2,
+     "art": "einfach",
      "bereiche": [
       "hohl"
      ],
+     "gross": false,
+     "n": 12,
+     "sp": 2,
+     "frage": false,
+     "fz": 2,
+     "typ": "groessen",
+     "niveau": 3,
      "items": [
       {
        "t": "1,5 l = {} ml",
@@ -609,11 +632,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Kann das stimmen? „In unsere Badewanne passen 150 ml Wasser.“ Begründe mit einem Stützpunkt.",
+     "loesung": "Nein. 150 ml sind weniger als ein Trinkbecher. In eine Badewanne passen etwa 150 Liter.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Nein. 150 ml sind weniger als ein Trinkbecher. In eine Badewanne passen etwa 150 Liter."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -633,14 +657,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Merke",
-     "stil": "merk",
      "text": "**1 Liter (l) = 1000 Milliliter (ml)**",
-     "align": "mitte"
+     "stil": "merk",
+     "align": "mitte",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Gefäß",
@@ -682,9 +705,13 @@
      "zl": 9,
      "sp": 2,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 18,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
      "farbe": "blau",
-     "zh": 18
+     "typ": "tabelle",
+     "kopfSp": true
     }
    ]
   }

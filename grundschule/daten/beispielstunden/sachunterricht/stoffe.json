@@ -349,71 +349,99 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Kreise jedes Ding in seiner Farbe ein.\nHolz braun · Metall grau · Glas blau\nPapier gelb · Wolle rot",
-     "gr": "gross"
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "bilder/deutsch/bwgs/schluessel.webp",
      "ratio": 1.23,
      "breite": 36,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild",
      "bf": 0.499
     },
     {
-     "typ": "bild",
      "src": "bilder/deutsch/bwgs/buch.webp",
      "ratio": 1.19,
      "breite": 37,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild",
      "bf": 0.499
     },
     {
-     "typ": "bild",
      "src": "bilder/deutsch/bwgs/glas.webp",
      "ratio": 1.67,
      "breite": 26,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild",
      "bf": 0.499
     },
     {
-     "typ": "bild",
      "src": "bilder/deutsch/bwgs/schal.webp",
      "ratio": 0.94,
      "breite": 47,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild",
      "bf": 0.499
     },
     {
-     "typ": "bild",
      "src": "bilder/deutsch/bwgs/kiste.webp",
      "ratio": 1.08,
      "breite": 41,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild",
      "bf": 0.499
     },
     {
-     "typ": "bild",
      "src": "bilder/deutsch/bwgs/dose.webp",
      "ratio": 0.84,
      "breite": 49,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild",
      "bf": 0.499
     },
     {
-     "typ": "bild",
      "src": "bilder/deutsch/bwgs/wolle.webp",
      "ratio": 1.12,
      "breite": 39,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild",
      "bf": 0.499
     },
     {
-     "typ": "bild",
      "src": "bilder/deutsch/bwgs/papier.webp",
      "ratio": 0.64,
      "breite": 49,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild",
      "bf": 0.499
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeige: Welche Dinge haben die gleiche Farbe?",
+     "loesung": "Schlüssel, Dose: grau. Buch, Papier: gelb. Schal, Wolle: rot. Glas: blau. Kiste: braun.",
+     "niveau": 0,
      "z": 0,
-     "loesung": "Schlüssel, Dose: grau. Buch, Papier: gelb. Schal, Wolle: rot. Glas: blau. Kiste: braun."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -427,8 +455,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Suche und male.",
      "zellen": [
       [
        "Material",
@@ -465,14 +491,20 @@
      "sp": 3,
      "kopf": true,
      "zh": 24,
-     "breiten": "gleich"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Suche und male."
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist ein Fenster aus Glas?",
+     "loesung": "Man kann durchsehen.",
      "niveau": 3,
      "z": 1,
-     "loesung": "Man kann durchsehen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

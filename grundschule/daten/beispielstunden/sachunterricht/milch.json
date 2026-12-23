@@ -361,11 +361,13 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/material/mfj-22.webp",
      "ratio": 1.414,
      "breite": 87,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -379,24 +381,39 @@
    },
    "bs": [
     {
-     "typ": "lueckentext",
      "anw": "Setze ein.",
      "text": "Die Kuh wird [gemolken]. Die Milch wird [gekühlt]. Der [Tankwagen] bringt sie zur [Molkerei]. Zu Hause kommt sie in den [Kühlschrank].",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      1,
+      0,
+      3,
+      2,
+      4
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum muss die Milch kalt bleiben?",
+     "loesung": "Sonst verdirbt sie.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Sonst verdirbt sie."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie gehst du gut mit Milch um? Schreibe oder male.",
+     "loesung": "Zum Beispiel: Ich stelle sie gleich wieder in den Kühlschrank und mache die Packung zu.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Zum Beispiel: Ich stelle sie gleich wieder in den Kühlschrank und mache die Packung zu."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

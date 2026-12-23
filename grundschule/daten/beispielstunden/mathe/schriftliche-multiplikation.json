@@ -465,9 +465,13 @@
    },
    "bs": [
     {
-     "typ": "rechentabelle",
      "anw": "Fülle das Malkreuz für 23 · 14.",
      "op": "·",
+     "max": 10,
+     "maxL": 10,
+     "zeilen": 2,
+     "spalten": 2,
+     "typ": "rechentabelle",
      "oben": [
       20,
       3
@@ -475,20 +479,28 @@
      "links": [
       10,
       4
-     ],
-     "zeilen": 2,
-     "spalten": 2
+     ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Rechne die beiden Zeilen zusammen und dann das Ergebnis.",
      "loesung": "Zehnerzeile: 200 + 30 = 230. Einerzeile: 80 + 12 = 92. Zusammen: 230 + 92 = 322.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "schriftlich",
      "anw": "Rechne untereinander. Färbe gleiche Teilergebnisse wie im Malkreuz.",
+     "aufbau": "zufall",
      "op": "·",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
      "items": [
       {
        "zs": [
@@ -500,16 +512,20 @@
      "plusZ": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum steht das erste Teilergebnis eine Stelle weiter links?",
      "loesung": "Die 1 in der 14 ist ein Zehner. 23 mal 10 sind 230, darum gehört die 23 in die Zehnerstelle.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wo steht die Null, die man sich denken kann?",
      "loesung": "Rechts neben der 23 an der Einerstelle: 230.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -523,9 +539,17 @@
    },
    "bs": [
     {
-     "typ": "schriftlich",
      "anw": "Überschlage, dann rechne. Kontrolliere mit dem Malkreuz.",
+     "aufbau": "zufall",
      "op": "·",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
      "items": [
       {
        "zs": [
@@ -550,9 +574,17 @@
      "plusZ": 2
     },
     {
-     "typ": "schriftlich",
      "anw": "Jetzt mit Überträgen.",
+     "aufbau": "zufall",
      "op": "·",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
      "items": [
       {
        "zs": [
@@ -577,9 +609,17 @@
      "plusZ": 2
     },
     {
-     "typ": "schriftlich",
      "anw": "Mit Null und dreistelligem Faktor.",
+     "aufbau": "zufall",
      "op": "·",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
      "items": [
       {
        "zs": [
@@ -604,11 +644,12 @@
      "plusZ": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Ziffernkarten 1, 2, 3 und 4: Lege zwei zweistellige Zahlen mit möglichst großem Ergebnis. Probiere.",
-     "niveau": 3,
      "loesung": "Am größten ist 41 · 32 = 1312.",
-     "z": 3
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

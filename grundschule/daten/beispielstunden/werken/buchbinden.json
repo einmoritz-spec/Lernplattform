@@ -445,41 +445,54 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "So liegen Deckel und Rücken beim Leimen auf dem Leinen (blau), bevor oben und unten umgeschlagen wird.",
-     "gr": "normal"
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20940%20740%22%20width%3D%22940%22%20height%3D%22740%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%22392.0%22%20y%3D%2270%22%20width%3D%22149.5%22%20height%3D%22621.0%22%20fill%3D%22%232f4f86%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%2270%22%20y%3D%22116.0%22%20width%3D%22368.0%22%20height%3D%22529.0%22%20fill%3D%22%23cdb592%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20fill-opacity%3D%220.94%22/%3E%3Crect%20x%3D%22449.5%22%20y%3D%22116.0%22%20width%3D%2234.5%22%20height%3D%22529.0%22%20fill%3D%22%23cdb592%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22495.49999999999994%22%20y%3D%22116.0%22%20width%3D%22368.0%22%20height%3D%22529.0%22%20fill%3D%22%23cdb592%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20fill-opacity%3D%220.94%22/%3E%3Ctext%20x%3D%22231.0%22%20y%3D%22369.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2230%22%20fill%3D%22%231e2633%22%3EDeckel%3C/text%3E%3Ctext%20x%3D%22691.0%22%20y%3D%22369.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2230%22%20fill%3D%22%231e2633%22%3EDeckel%3C/text%3E%3Ctext%20x%3D%22466.74999999999994%22%20y%3D%22369.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20transform%3D%22rotate%28-90%20466.74999999999994%20369.0%29%22%3ER%C3%BCcken%3C/text%3E%3Cpath%20d%3D%22M70%20721.0L438.0%20721.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M62%20729.0L78%20713.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M430.0%20729.0L446.0%20713.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22254.0%22%20y%3D%22713.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2222%22%20fill%3D%22%23d1492e%22%3E160%20mm%3C/text%3E%3Cpath%20d%3D%22M495.49999999999994%20721.0L863.4999999999999%20721.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M487.49999999999994%20729.0L503.49999999999994%20713.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M855.4999999999999%20729.0L871.4999999999999%20713.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22679.4999999999999%22%20y%3D%22713.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2222%22%20fill%3D%22%23d1492e%22%3E160%20mm%3C/text%3E%3Cpath%20d%3D%22M392.0%2045L541.5%2045%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M384.0%2053L400.0%2037%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M533.5%2053L549.5%2037%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22466.75%22%20y%3D%2237.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2222%22%20fill%3D%22%23d1492e%22%3ELeinen%2065%20mm%3C/text%3E%3Cpath%20d%3D%22M45%20116.0L45%20645.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M37%20116.0L53%20116.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M37%20645.0L53%20645.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2235.0%22%20y%3D%22380.5%22%20text-anchor%3D%22middle%22%20font-size%3D%2222%22%20fill%3D%22%23d1492e%22%20transform%3D%22rotate%28-90%2035.0%20380.5%29%22%3E230%20mm%3C/text%3E%3Cpath%20d%3D%22M903.4999999999999%2070L903.4999999999999%20691.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M895.4999999999999%2070L911.4999999999999%2070%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M895.4999999999999%20691.0L911.4999999999999%20691.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22893.4999999999999%22%20y%3D%22380.5%22%20text-anchor%3D%22middle%22%20font-size%3D%2222%22%20fill%3D%22%23d1492e%22%20transform%3D%22rotate%28-90%20893.4999999999999%20380.5%29%22%3E270%20mm%3C/text%3E%3C/svg%3E",
      "ratio": 0.787,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
      "text": "**Anreißplan** für die Rückseite des Leinenstreifens",
-     "gr": "normal"
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20900%20620%22%20width%3D%22900%22%20height%3D%22620%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%22130%22%20y%3D%2290%22%20width%3D%22650%22%20height%3D%22470%22%20fill%3D%22%23dfe6f5%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20/%3E%3Cpath%20d%3D%22M330%2090v470%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2210%207%22/%3E%3Cpath%20d%3D%22M380%2090v470%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2210%207%22/%3E%3Cpath%20d%3D%22M530%2090v470%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2210%207%22/%3E%3Cpath%20d%3D%22M580%2090v470%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2210%207%22/%3E%3Cpath%20d%3D%22M130%20200h650%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2210%207%22/%3E%3Cpath%20d%3D%22M130%20450h650%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2210%207%22/%3E%3Cpath%20d%3D%22M130%2070L330%2070%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M122%2078L138%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M322%2078L338%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22230.0%22%20y%3D%2262.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%23d1492e%22%3E20%3C/text%3E%3Cpath%20d%3D%22M330%2070L380%2070%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M322%2078L338%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M372%2078L388%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22355.0%22%20y%3D%2262.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%23d1492e%22%3E5%3C/text%3E%3Cpath%20d%3D%22M380%2070L530%2070%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M372%2078L388%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M522%2078L538%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22455.0%22%20y%3D%2262.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%23d1492e%22%3E15%3C/text%3E%3Cpath%20d%3D%22M530%2070L580%2070%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M522%2078L538%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M572%2078L588%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22555.0%22%20y%3D%2262.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%23d1492e%22%3E5%3C/text%3E%3Cpath%20d%3D%22M580%2070L780%2070%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M572%2078L588%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M772%2078L788%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22680.0%22%20y%3D%2262.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%23d1492e%22%3E20%3C/text%3E%3Cpath%20d%3D%22M100%2090L100%20200%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M92%2090L108%2090%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M92%20200L108%20200%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2290.0%22%20y%3D%22145.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%23d1492e%22%20transform%3D%22rotate%28-90%2090.0%20145.0%29%22%3E20%3C/text%3E%3Cpath%20d%3D%22M100%20450L100%20560%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M92%20450L108%20450%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M92%20560L108%20560%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2290.0%22%20y%3D%22505.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%23d1492e%22%20transform%3D%22rotate%28-90%2090.0%20505.0%29%22%3E20%3C/text%3E%3Cpath%20d%3D%22M830%2090L830%20560%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M822%2090L838%2090%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M822%20560L838%20560%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22820.0%22%20y%3D%22325.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2226%22%20fill%3D%22%23d1492e%22%20transform%3D%22rotate%28-90%20820.0%20325.0%29%22%3E270%20%28verk%C3%BCrzt%20gezeichnet%29%3C/text%3E%3Ctext%20x%3D%22230%22%20y%3D%22325.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%231e2633%22%3EDeckel%3C/text%3E%3Ctext%20x%3D%22455.0%22%20y%3D%22325.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%231e2633%22%3ER%C3%BCcken%3C/text%3E%3Ctext%20x%3D%22680%22%20y%3D%22325.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%231e2633%22%3EDeckel%3C/text%3E%3Ctext%20x%3D%22455.0%22%20y%3D%22605%22%20text-anchor%3D%22middle%22%20font-size%3D%2226%22%20fill%3D%22%231e2633%22%3EAlle%20Ma%C3%9Fe%20in%20Millimetern.%20Leinen%2065%20mm%20breit.%3C/text%3E%3C/svg%3E",
      "ratio": 0.689,
      "breite": 85,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "ordnen",
      "anw": "In welcher Reihenfolge arbeitest du? Nummeriere die Schritte.",
      "geschichte": "eigen",
-     "text": "Linien auf der Rückseite des Leinens anreißen.\nDie Streifen ausschneiden.\nDas Leinen mit Leim einstreichen.\nDeckel, Rücken und Deckel an die Linien legen.\nOben und unten das Leinen umschlagen.\nDen Innenstreifen (60 mm × 220 mm) aufkleben und andrücken.\nDie Mappe vorsichtig zuklappen und beschweren."
+     "text": "Linien auf der Rückseite des Leinens anreißen.\nDie Streifen ausschneiden.\nDas Leinen mit Leim einstreichen.\nDeckel, Rücken und Deckel an die Linien legen.\nOben und unten das Leinen umschlagen.\nDen Innenstreifen (60 mm × 220 mm) aufkleben und andrücken.\nDie Mappe vorsichtig zuklappen und beschweren.",
+     "typ": "ordnen",
+     "reihe": [
+      3,
+      1,
+      2,
+      5,
+      6,
+      4,
+      0
+     ]
     }
    ]
   },
@@ -493,7 +506,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Modell",
@@ -519,25 +531,30 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
+     "zh": 11,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 11
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum braucht die Mappe das Gelenk und den Rücken?",
+     "loesung": "Ohne Spalt stoßen die Pappen aneinander. Der Spalt lässt das Leinen biegen, und der Rücken schafft Platz für die Blätter.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Ohne Spalt stoßen die Pappen aneinander. Der Spalt lässt das Leinen biegen, und der Rücken schafft Platz für die Blätter."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Deine Mappe soll 20 mm dicke Blätter fassen. Wie breit wird dein Rücken, wie breit dein Leinen?",
+     "loesung": "Rücken 20 mm. Leinen 20 + 5 + 20 + 5 + 20 = 70 mm.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Rücken 20 mm. Leinen 20 + 5 + 20 + 5 + 20 = 70 mm."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüfliste für meine Mappe",
@@ -568,13 +585,17 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
+     "zh": 9,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 9
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "selbst",
      "text": "So gut ist mir das Gelenk gelungen:",
-     "art": "sterne"
+     "art": "sterne",
+     "typ": "selbst"
     }
    ]
   }

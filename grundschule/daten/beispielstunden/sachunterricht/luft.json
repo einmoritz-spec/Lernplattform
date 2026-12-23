@@ -396,7 +396,6 @@
    },
    "bs": [
     {
-     "typ": "forscherbogen",
      "anw": "Forsche und schreibe oder zeichne auf.",
      "versuch": "luft",
      "modus": "protokoll",
@@ -409,7 +408,10 @@
      ],
      "hilfen": true,
      "wortspeicher": true,
-     "kreislauf": false
+     "kreislauf": false,
+     "frageEigen": "",
+     "materialEigen": "",
+     "typ": "forscherbogen"
     }
    ]
   },
@@ -421,24 +423,40 @@
    },
    "bs": [
     {
-     "typ": "lueckentext",
      "anw": "Setze die passenden Wörter ein.",
      "text": "Das Glas sieht [leer] aus. In Wirklichkeit ist es voller [Luft]. Wenn ich es senkrecht ins Wasser drücke, kann die Luft nicht [heraus]. Darum passt kein [Wasser] hinein. Das Taschentuch bleibt [trocken]. Luft ist nicht nichts. Luft braucht [Platz].",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      5,
+      2,
+      1,
+      3,
+      0,
+      4
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Du hältst das Glas im Wasser schräg. Was siehst du? Erkläre.",
+     "loesung": "Es steigen Blasen auf. Die Luft geht aus dem Glas heraus und das Wasser kommt hinein.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Es steigen Blasen auf. Die Luft geht aus dem Glas heraus und das Wasser kommt hinein."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Trichter sitzt ganz dicht auf einer Flasche. Du gießt Wasser hinein. Warum läuft es nicht in die Flasche? Was kannst du ändern?",
+     "loesung": "In der Flasche ist Luft. Sie kann nicht heraus, darum hat das Wasser keinen Platz. Wenn ich den Trichter etwas anhebe, kann die Luft heraus und das Wasser läuft hinein.",
      "niveau": 2,
      "z": 3,
-     "loesung": "In der Flasche ist Luft. Sie kann nicht heraus, darum hat das Wasser keinen Platz. Wenn ich den Trichter etwas anhebe, kann die Luft heraus und das Wasser läuft hinein."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

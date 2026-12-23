@@ -346,14 +346,14 @@
    },
    "bs": [
     {
-     "typ": "rechenstrich",
      "anw": "Rechne mit dem Trick. Zeichne die Sprünge ein.",
-     "niveau": 1,
      "modus": "leer",
-     "strategie": "hilfs",
      "op": "−",
      "bis": "1000",
+     "strategie": "hilfs",
      "n": 2,
+     "typ": "rechenstrich",
+     "niveau": 1,
      "eigenAn": true,
      "items": [
       {
@@ -371,18 +371,20 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Jonas rechnet 543 − 198 so: 543 − 200 = 343 und 343 − 2 = 341. Was ist falsch? Verbessere.",
+     "loesung": "Er hat 200 weggenommen, das sind 2 zu viel. Er muss 2 zurückholen: 343 + 2 = 345.",
      "niveau": 2,
      "z": 5,
-     "loesung": "Er hat 200 weggenommen, das sind 2 zu viel. Er muss 2 zurückholen: 343 + 2 = 345."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bei welchen Aufgaben lohnt sich der Trick? 625 − 299, 625 − 247, 802 − 397. Rechne eine davon aus und begründe.",
+     "loesung": "Bei 625 − 299 und 802 − 397, denn 299 ist fast 300 und 397 fast 400. Zum Beispiel 802 − 400 + 3 = 405. 247 liegt weit von 300 weg.",
      "niveau": 3,
      "z": 5,
-     "loesung": "Bei 625 − 299 und 802 − 397, denn 299 ist fast 300 und 397 fast 400. Zum Beispiel 802 − 400 + 3 = 405. 247 liegt weit von 300 weg."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -402,11 +404,13 @@
    },
    "bs": [
     {
-     "typ": "merkplakat",
      "titel": "Hilfsaufgabe",
      "text": "Ich nehme erst **zu viel** weg. Dann hole ich **zurück**.",
      "beispiel": "Trick: 543 − 200 = 343, dann 343 + 2 = 345\nSchrittweise: 543 − 100 = 443, 443 − 90 = 353, 353 − 8 = 345",
-     "hoehe": "seite"
+     "symbol": "merken",
+     "farbe": "gelb",
+     "hoehe": "seite",
+     "typ": "merkplakat"
     }
    ]
   },
@@ -426,12 +430,13 @@
    },
    "bs": [
     {
-     "typ": "ticket",
      "art": "frage",
+     "woerter": "",
      "frage": "602 − 199 oder 602 − 147: Rechne eine mit dem Trick. Warum diese?",
      "sp": 1,
      "n": 4,
-     "name": true
+     "name": true,
+     "typ": "ticket"
     }
    ]
   }

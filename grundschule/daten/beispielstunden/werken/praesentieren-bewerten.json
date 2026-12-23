@@ -363,30 +363,33 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Zwei Sterne und ein Wunsch",
      "text": "**Stern:** Das ist gelungen, und daran sehe ich es.\n**Wunsch:** Das kannst du noch tun.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "auswahl",
      "anw": "Welcher Satz hilft dem Kind weiter? Kreuze an.",
+     "text": "Zum Stiftehalter:\n- Schön!\n+ Er steht fest, er wackelt nicht.\nZu den Kanten:\n+ Klebe die linke Kante noch einmal, dort ist ein Spalt.\n- Das sieht komisch aus.\nZum Arbeiten:\n- Du warst halt langsam.\n+ Dein Arbeitsplatz war aufgeräumt, du hast alles schnell gefunden.",
      "nebeneinander": false,
-     "text": "Zum Stiftehalter:\n- Schön!\n+ Er steht fest, er wackelt nicht.\nZu den Kanten:\n+ Klebe die linke Kante noch einmal, dort ist ein Spalt.\n- Das sieht komisch aus.\nZum Arbeiten:\n- Du warst halt langsam.\n+ Dein Arbeitsplatz war aufgeräumt, du hast alles schnell gefunden."
+     "typ": "auswahl"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mache aus „Schön!“ einen Satz, der hilft.",
+     "loesung": "Zum Beispiel: Deine Farben sind kräftig, und alle Kanten sind dicht geklebt.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Deine Farben sind kräftig, und alle Kanten sind dicht geklebt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schau den Stiftehalter vorne an. Schreibe einen Stern und einen Wunsch.",
+     "loesung": "Zum Beispiel: Stern: Er steht fest, er wackelt nicht. Wunsch: Klebe die offene Kante noch einmal und drücke sie an.",
      "niveau": 2,
      "z": 4,
-     "loesung": "Zum Beispiel: Stern: Er steht fest, er wackelt nicht. Wunsch: Klebe die offene Kante noch einmal und drücke sie an."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -400,12 +403,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**Werkstück:** Stiftehalter\n**Gebaut von:**",
-     "gr": "gross"
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "So ist mein Stiftehalter",
@@ -436,32 +440,40 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
+     "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 10
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Arbeitsweg: Schwierig war … Ich habe es so gelöst: …",
+     "loesung": "Zum Beispiel: Schwierig war die Ecke. Ich habe sie mit dem Finger lange angedrückt.",
      "niveau": 1,
      "z": 3,
-     "loesung": "Zum Beispiel: Schwierig war die Ecke. Ich habe sie mit dem Finger lange angedrückt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe einen eigenen Prüfpunkt auf und prüfe ihn.",
+     "loesung": "Zum Beispiel: Die Verzierung hält fest. Geprüft: ja.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Die Verzierung hält fest. Geprüft: ja."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
+     "art": "linie",
      "typ": "linie"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nach dem Rundgang: Ich will … ändern. Dafür brauche ich …",
+     "loesung": "Zum Beispiel: Ich will die linke Kante nachkleben. Dafür brauche ich Kleber und 1 Minute Zeit zum Andrücken.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Zum Beispiel: Ich will die linke Kante nachkleben. Dafür brauche ich Kleber und 1 Minute Zeit zum Andrücken."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -474,7 +486,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Für:",
@@ -484,10 +495,14 @@
      "zl": 1,
      "sp": 2,
      "kopf": false,
-     "zh": 11
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "★ Gelungen ist …, das sehe ich an …"
@@ -503,13 +518,18 @@
      "sp": 1,
      "kopf": false,
      "zh": 27,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "oben"
     },
     {
+     "art": "linie",
      "typ": "linie"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Für:",
@@ -519,10 +539,14 @@
      "zl": 1,
      "sp": 2,
      "kopf": false,
-     "zh": 11
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "★ Gelungen ist …, das sehe ich an …"
@@ -538,6 +562,11 @@
      "sp": 1,
      "kopf": false,
      "zh": 27,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "oben"
     }
    ]

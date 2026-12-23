@@ -368,31 +368,35 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Seit Montag hängt am Haken neben meinem eine blaue Jacke.\nSie gehört keinem aus unserer Klasse. Ich habe alle gefragt.\nAm Dienstag lag eine Kastanie in der Tasche.\nAm Mittwoch waren es zwei.\nAm Donnerstag habe ich selbst eine dazugelegt, eine besonders glatte.\nWarum, weiß ich nicht.\nAm Freitag war die Jacke weg.\nAn meinem Haken hing ein kleiner Zettel.\nDarauf stand nur: „Nicht diese.“\nSeitdem schaue ich jeden Morgen zuerst auf die Haken.",
+     "align": "links",
      "gr": "normal",
-     "zeilenNr": true
+     "zeilenNr": true,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unterstreiche eine Stelle, die dir gefällt oder die dir seltsam vorkommt.",
+     "loesung": "",
      "niveau": 1,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine Frage auf, die du an die Geschichte hast.",
+     "loesung": "Zum Beispiel: Wem gehört die Jacke? Was bedeutet „Nicht diese“?",
      "niveau": 2,
      "z": 3,
-     "loesung": "Zum Beispiel: Wem gehört die Jacke? Was bedeutet „Nicht diese“?"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was könnte „Nicht diese“ bedeuten? Schreibe zwei verschiedene Vermutungen auf.",
+     "loesung": "Zum Beispiel: Nicht diese Kastanie, weil sie nicht zu den anderen passt. Oder: Nicht diese Jacke, jemand hat nach einer anderen gesucht.",
      "niveau": 3,
      "z": 6,
-     "loesung": "Zum Beispiel: Nicht diese Kastanie, weil sie nicht zu den anderen passt. Oder: Nicht diese Jacke, jemand hat nach einer anderen gesucht."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -406,13 +410,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Gesprächsbrücken",
+     "text": "Ich sehe das auch so, weil im Text steht …\nIch habe etwas anderes gedacht: …\nZu dem, was du gesagt hast, möchte ich fragen: …\nDas verstehe ich noch nicht: …",
      "stil": "tipp",
-     "text": "Ich sehe das auch so, weil im Text steht …\nIch habe etwas anderes gedacht: …\nZu dem, was du gesagt hast, möchte ich fragen: …\nDas verstehe ich noch nicht: …"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Für den Außenkreis: Mache einen Strich, wenn …",
@@ -434,34 +438,41 @@
      "zl": 4,
      "sp": 2,
      "kopf": true,
+     "zh": 9,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 9
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Worüber haben wir gesprochen?",
+     "loesung": "Zum Beispiel: über den Zettel und darüber, warum das Kind eine Kastanie dazulegt.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Zum Beispiel: über den Zettel und darüber, warum das Kind eine Kastanie dazulegt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Deutung hat dich überrascht? Was spricht im Text dafür?",
+     "loesung": "Zum Beispiel: Jemand meinte, der Zettel ist eine Antwort auf die Kastanie. Dafür spricht, dass er am selben Haken hing.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Zum Beispiel: Jemand meinte, der Zettel ist eine Antwort auf die Kastanie. Dafür spricht, dass er am selben Haken hing."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Worüber möchtest du noch weiter nachdenken? Warum geht die Frage nicht so leicht auf?",
+     "loesung": "Zum Beispiel: Wer hat den Zettel geschrieben? Der Text nennt keinen Namen, deshalb können mehrere Antworten passen.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zum Beispiel: Wer hat den Zettel geschrieben? Der Text nennt keinen Namen, deshalb können mehrere Antworten passen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut habe ich an andere angeknüpft:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   }

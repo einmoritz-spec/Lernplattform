@@ -360,11 +360,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Lege die Bilder mit Plättchen. Rechne mit der leichten Aufgabe. Leere Kreise gehen weg."
+     "text": "Lege die Bilder mit Plättchen. Rechne mit der leichten Aufgabe. Leere Kreise gehen weg.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "★ 6 Vierer",
@@ -385,15 +387,21 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
+     "zh": 0,
      "align": "mitte",
-     "senk": "oben",
-     "linien": "alle"
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum legst du bei 6 Vierern eine Gruppe dazu, bei 9 Vierern aber eine weg?",
+     "loesung": "6 ist eine Gruppe mehr als 5. 9 ist eine Gruppe weniger als 10.",
+     "niveau": 0,
      "z": 2,
-     "loesung": "6 ist eine Gruppe mehr als 5. 9 ist eine Gruppe weniger als 10."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -413,25 +421,29 @@
    },
    "bs": [
     {
-     "typ": "wortkarten",
      "woerter": "1 · 4 = 4, 2 · 4 = 8, 5 · 4 = 20, 10 · 4 = 40",
+     "art": "karte",
      "proZeile": 2,
      "artikel": false,
-     "groesse": 3
+     "groesse": 3,
+     "typ": "wortkarten"
     },
     {
-     "typ": "wortkarten",
      "woerter": "die Gruppe, der Vierer, dazu, weg",
+     "art": "karte",
      "proZeile": 4,
      "artikel": false,
-     "groesse": 2
+     "groesse": 2,
+     "typ": "wortkarten"
     },
     {
-     "typ": "merkplakat",
      "titel": "Merke",
      "text": "**6 Vierer** sind **5 Vierer** und **1 Vierer**.",
      "beispiel": "5 · 4 = 20 und 1 · 4 = 4, zusammen 24",
-     "hoehe": "inhalt"
+     "symbol": "merken",
+     "farbe": "gelb",
+     "hoehe": "inhalt",
+     "typ": "merkplakat"
     }
    ]
   }

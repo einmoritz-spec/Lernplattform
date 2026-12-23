@@ -373,20 +373,21 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Abends muss Nele die Zeitung holen.\nDas Licht im Treppenhaus geht nicht.\nUnten neben der Tür steht der alte, braune Schrank.\nNele hört ein Kratzen.\nDie Schranktür ist einen Spalt offen.\nZwei grüne Punkte leuchten darin.\nNele hält die Luft an.\nDa maunzt es.",
+     "align": "links",
      "gr": "gross",
-     "zeilenNr": true
+     "zeilenNr": true,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male dein Kopfkino. Der Schrank, der Türspalt und die zwei grünen Punkte müssen zu sehen sein.",
+     "loesung": "",
      "niveau": 1,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -395,21 +396,28 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 38
+     "zh": 38,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was hörst du in deinem Kopf? Schreibe ein oder zwei Geräusche.",
+     "loesung": "Zum Beispiel: Kratzen, Maunzen, Neles Schritte.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Zum Beispiel: Kratzen, Maunzen, Neles Schritte."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male etwas dazu, das nicht im Text steht. Kreise es gelb ein. Schreibe auf, warum es passt.",
+     "loesung": "Zum Beispiel: Ein Besen lehnt am Schrank. Das passt, weil Treppenhäuser oft geputzt werden.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Ein Besen lehnt am Schrank. Das passt, weil Treppenhäuser oft geputzt werden."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -423,24 +431,26 @@
    },
    "bs": [
     {
-     "typ": "auswahl",
      "anw": "Steht das im Text, oder hat das jemand dazugedacht? Kreuze an.",
      "text": "Der Schrank ist alt.\n+ steht im Text\n- dazugedacht\nNele trägt eine rote Jacke.\n- steht im Text\n+ dazugedacht\nDie Schranktür ist einen Spalt offen.\n+ steht im Text\n- dazugedacht\nNele hört ein Kratzen.\n+ steht im Text\n- dazugedacht\nIm Schrank sitzt eine schwarze Katze.\n- steht im Text\n+ dazugedacht",
-     "nebeneinander": true
+     "nebeneinander": true,
+     "typ": "auswahl"
     },
     {
-     "typ": "aufgabe",
      "anw": "Im Kopfkino von Ali ist der Schrank blau. Darf das sein? Begründe mit dem Text.",
+     "loesung": "Nein, er ist braun.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Nein, er ist braun."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bei Mia ist die Katze weiß, bei Ben grau. Wer hat recht? Begründe.",
+     "loesung": "Beide. Der Text nennt keine Farbe für die Katze.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Beide. Der Text nennt keine Farbe für die Katze."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

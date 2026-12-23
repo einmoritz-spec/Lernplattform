@@ -449,30 +449,82 @@
    },
    "bs": [
     {
-     "typ": "ernte",
      "anw": "Bringe die Schritte in die richtige Reihenfolge. Schreibe die Zahlen davor.",
      "sym": [
       "nummerieren"
      ],
      "modus": "reihe",
-     "was": "apfelringe",
-     "erste": true,
-     "items": [],
      "n": 8,
-     "fest": false
+     "items": [],
+     "fest": false,
+     "was": "apfelringe",
+     "rez": "kompott",
+     "art": "gemischt",
+     "erste": true,
+     "korr": false,
+     "speicher": true,
+     "zutaten": true,
+     "loesText": true,
+     "typ": "ernte",
+     "perm": [
+      0,
+      6,
+      4,
+      3,
+      2,
+      5,
+      1
+     ],
+     "mix": [
+      0.6374961161961035,
+      0.011011726129397492,
+      0.3845308378040174,
+      0.36646035250670994,
+      0.30337090652356324,
+      0.16795995492213645,
+      0.7277251934928032,
+      0.7812296600263388,
+      0.1735564296436296,
+      0.764374086459933,
+      0.21071441733976237,
+      0.02692183482157029,
+      0.20925056388326768,
+      0.40134330406560215,
+      0.23991703326514036,
+      0.7026316394421904,
+      0.5171680657429201,
+      0.2040851648192049,
+      0.984108600793278,
+      0.333761729338516,
+      0.6301683260258729,
+      0.9842650998489799,
+      0.38679837594888933,
+      0.6008535404011612,
+      0.1690864567039021,
+      0.5100502880712273,
+      0.3521520061392437,
+      0.1490292846280593,
+      0.7073528078495007,
+      0.8076037765774794
+     ],
+     "_items": [],
+     "_n": 8,
+     "_sig": "[[],\"reihe\",8,false,\"apfelringe\",\"kompott\",\"gemischt\"]"
     },
     {
-     "typ": "kasten",
      "titel": "So arbeiten wir sicher",
      "text": "Wasche zuerst deine Hände.\nDer Apfel liegt immer auf dem Brett.\nSchneide mit dem Krallengriff: Die Fingerspitzen zeigen nach innen.\nDen Backofen bedient nur die Lehrkraft.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne deinen Apfelring und schreibe dazu, wie dick er ungefähr ist.",
+     "loesung": "Zeichnung eines Rings mit Loch, etwa 5 mm dick",
+     "niveau": 0,
      "z": 4,
      "lin": "0",
-     "loesung": "Zeichnung eines Rings mit Loch, etwa 5 mm dick"
+     "typ": "aufgabe"
     }
    ]
   },
@@ -486,21 +538,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Ich vermute: Der getrocknete Ring hält länger, weil …",
+     "loesung": "Ich vermute, dass der getrocknete Ring länger hält, weil er kaum noch Wasser hat und Pilze dann nicht wachsen.",
+     "niveau": 0,
      "z": 2,
-     "loesung": "Ich vermute, dass der getrocknete Ring länger hält, weil er kaum noch Wasser hat und Pilze dann nicht wachsen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "zl": 5,
-     "sp": 3,
-     "kopf": true,
-     "kopfSp": true,
-     "breiten": "gleich",
-     "align": "mitte",
-     "zh": 11,
-     "farbe": "gruen",
      "zellen": [
       [
        "",
@@ -527,20 +572,44 @@
        "[nur kurz]",
        "[mindestens ein Jahr]"
       ]
-     ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Vortagsprobe: Gewicht frisch (Schild) minus Gewicht trocken. Wie viel ist verloren gegangen? Was ist das wohl?",
+     "loesung": "Gewicht frisch minus Gewicht trocken (eigene Messwerte). Vor allem Wasser ist aus dem Apfel herausgegangen.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Gewicht frisch minus Gewicht trocken (eigene Messwerte). Vor allem Wasser ist aus dem Apfel herausgegangen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "lueckentext",
      "anw": "Merksatz: Setze ein.",
      "text": "Beim Trocknen geht [Wasser] aus dem Apfel. Dann haben [Pilze] und [Bakterien] keine Chance. Die Ringe bleiben lange [haltbar]. Wir bewahren sie in einer dichten [Dose] auf.",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      3,
+      1,
+      4,
+      0,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     }
    ]
   },
@@ -554,12 +623,12 @@
    },
    "bs": [
     {
-     "typ": "ernte",
      "anw": "Wie lagert man das? Schreibe es dazu.",
      "sym": [
       "schreiben"
      ],
      "modus": "lager",
+     "n": 6,
      "items": [
       "Kartoffeln",
       "Möhren",
@@ -568,30 +637,86 @@
       "Scharfe Paprika",
       "Zwiebeln"
      ],
-     "n": 6,
      "fest": true,
-     "speicher": true
+     "was": "wurzel",
+     "rez": "kompott",
+     "art": "gemischt",
+     "erste": false,
+     "korr": false,
+     "speicher": true,
+     "zutaten": true,
+     "loesText": true,
+     "typ": "ernte",
+     "perm": [
+      0,
+      1
+     ],
+     "mix": [
+      0.2664098336125561,
+      0.7981331012185691,
+      0.8357824884230731,
+      0.31941794286590874,
+      0.7068328939526155,
+      0.29682380088552385,
+      0.7396818534980274,
+      0.8910145853319449,
+      0.25722592450757165,
+      0.3196220842614711,
+      0.5061194213050411,
+      0.814981050560425,
+      0.7505056465689158,
+      0.3750127795574655,
+      0.20368608043380065,
+      0.09386430634530196,
+      0.0816843246698451,
+      0.3666964542129456,
+      0.0016995385368895333,
+      0.8300080040770246,
+      0.03837964646764114,
+      0.99145977326094,
+      0.15389307269509345,
+      0.42690746445372674,
+      0.7470046954808188,
+      0.973908888835369,
+      0.7955963768406537,
+      0.969353997916308,
+      0.043209996504698256,
+      0.2798179133542116
+     ],
+     "_items": [
+      "Kartoffeln",
+      "Möhren",
+      "Kohlköpfe",
+      "Feldsalat",
+      "Scharfe Paprika",
+      "Zwiebeln"
+     ],
+     "_n": 6,
+     "_sig": "[[\"Kartoffeln\",\"Möhren\",\"Kohlköpfe\",\"Feldsalat\",\"Scharfe Paprika\",\"Zwiebeln\"],\"lager\",6,true,\"wurzel\",\"kompott\",\"gemischt\"]"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum lagert man Kartoffeln dunkel?",
+     "loesung": "Im Licht werden sie grün und durch Solanin giftig.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Im Licht werden sie grün und durch Solanin giftig."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mia wäscht die Möhren, bevor sie sie in den Keller bringt. Was rätst du ihr? Warum?",
+     "loesung": "Nicht waschen. Kleine Verletzungen führen leicht zu Fäulnis.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Nicht waschen. Kleine Verletzungen führen leicht zu Fäulnis."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Im Keller liegt eine faulige Möhre bei den guten. Was tust du und warum?",
+     "loesung": "Ich sortiere sie sofort aus, sonst steckt sie die anderen an.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Ich sortiere sie sofort aus, sonst steckt sie die anderen an."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

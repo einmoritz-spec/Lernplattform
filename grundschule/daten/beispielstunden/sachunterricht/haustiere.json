@@ -306,29 +306,34 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Familie A ★",
      "text": "Wir haben 1 Stunde am Tag. Tagsüber ist oft keiner da. Wir haben 50 Euro im Monat. Wir wollen das Tier beobachten.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Familie B ★★",
      "text": "Wir haben 2 Stunden und mehr. Wir haben 100 Euro im Monat. Wir wollen mit dem Tier toben.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Familie C ★★★",
      "text": "Wir haben 1 Stunde am Tag. Tagsüber ist oft keiner da. Wir haben 50 Euro im Monat. Wir wollen das Tier streicheln.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "text",
-     "text": "Lest nur die Zeilen, die zu eurer Familie passen. Streicht die Tiere, bei denen dort „nein“ steht."
+     "text": "Lest nur die Zeilen, die zu eurer Familie passen. Streicht die Tiere, bei denen dort „nein“ steht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Das zählt",
@@ -406,14 +411,20 @@
      "zl": 9,
      "sp": 6,
      "kopf": true,
-     "kopfSp": true,
-     "breiten": "inhalt",
+     "zh": 8,
      "align": "mitte",
-     "zh": 8
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "text",
-     "text": "Die Bewertung stammt aus der Haustierfibel. Je nach Tier kann mehr Zeit und Geld nötig sein."
+     "text": "Die Bewertung stammt aus der Haustierfibel. Je nach Tier kann mehr Zeit und Geld nötig sein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     }
    ]
   },
@@ -427,35 +438,41 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Unsere Familie: A, B oder C? Welche Zeilen der Tabelle passen zu ihr?",
+     "loesung": "Zum Beispiel Familie A: 1 Stunde am Tag, tagsüber oft keiner da, 50 Euro, Beobachten.",
+     "niveau": 0,
      "z": 2,
-     "loesung": "Zum Beispiel Familie A: 1 Stunde am Tag, tagsüber oft keiner da, 50 Euro, Beobachten."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wir empfehlen dieses Tier, weil … Schreibt zwei Gründe auf.",
+     "loesung": "A: Maus oder Fisch, denn sie haben in allen passenden Zeilen „gut“. B: Hund, denn nur er passt zum Toben. C: Meerschweinchen oder Katze. Beide haben aber Zeilen mit „mittel“.",
+     "niveau": 0,
      "z": 4,
-     "loesung": "A: Maus oder Fisch, denn sie haben in allen passenden Zeilen „gut“. B: Hund, denn nur er passt zum Toben. C: Meerschweinchen oder Katze. Beide haben aber Zeilen mit „mittel“."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welches Tier passt nicht? Nennt den Grund.",
+     "loesung": "Zum Beispiel: Der Hund passt nicht, weil tagsüber oft keiner da ist.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: Der Hund passt nicht, weil tagsüber oft keiner da ist."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was muss die Familie vor dem Kauf noch klären? Schreibt zwei Fragen.",
+     "loesung": "Zum Beispiel: Wer versorgt das Tier im Urlaub? Wer bringt es zum Tierarzt?",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zum Beispiel: Wer versorgt das Tier im Urlaub? Wer bringt es zum Tierarzt?"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut konnten wir abwägen:",
-     "art": "ampel"
+     "art": "ampel",
+     "typ": "selbst"
     }
    ]
   }

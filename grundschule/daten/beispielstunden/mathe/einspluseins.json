@@ -360,10 +360,16 @@
    },
    "bs": [
     {
-     "typ": "zwanzigerfeld",
      "anw": "Rechne. Nutze die Verdopplung.",
-     "modus": "verdoppeln",
      "feld": "20",
+     "n": 4,
+     "modus": "verdoppeln",
+     "zahl": 7,
+     "ordnung": "geordnet",
+     "fast": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "zwanzigerfeld",
      "niveau": 1,
      "items": [
       {
@@ -385,10 +391,16 @@
      ]
     },
     {
-     "typ": "zwanzigerfeld",
      "anw": "Rechne. Nutze die Verdopplung.",
-     "modus": "verdoppeln",
      "feld": "20",
+     "n": 4,
+     "modus": "verdoppeln",
+     "zahl": 7,
+     "ordnung": "geordnet",
+     "fast": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "zwanzigerfeld",
      "niveau": 2,
      "items": [
       {
@@ -402,20 +414,20 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist 6 + 7 um 1 größer als 6 + 6?",
+     "loesung": "Ein Plättchen kommt dazu.",
      "niveau": 2,
      "z": 1,
      "lin": "1",
-     "loesung": "Ein Plättchen kommt dazu."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Finde zwei leichte Aufgaben für 7 + 8.",
+     "loesung": "7 + 7 und 8 + 8",
      "niveau": 3,
      "z": 1,
      "lin": "1",
-     "loesung": "7 + 7 und 8 + 8"
+     "typ": "aufgabe"
     }
    ]
   },
@@ -435,11 +447,12 @@
    },
    "bs": [
     {
-     "typ": "wortkarten",
      "woerter": "5 + 5, 5 + 6, 6 + 6, 6 + 7, 8 + 8, 8 + 7, 9 + 9, 7 + 8",
+     "art": "karte",
      "proZeile": 2,
      "artikel": false,
-     "groesse": 4
+     "groesse": 4,
+     "typ": "wortkarten"
     }
    ]
   }

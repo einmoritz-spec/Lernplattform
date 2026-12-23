@@ -432,16 +432,15 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20680%20200%22%20width%3D%22680%22%20height%3D%22200%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%2250%22%20y%3D%2223%22%20width%3D%2270%22%20height%3D%22120%22%20rx%3D%223%22%20fill%3D%22%23e8c48f%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2213%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%2222%22%20y%3D%2227%22%20font-size%3D%2216%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E1%3C/text%3E%3Ctext%20x%3D%2285%22%20y%3D%22185%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ERahmen%3C/text%3E%3Crect%20x%3D%22220%22%20y%3D%2223%22%20width%3D%2270%22%20height%3D%22120%22%20rx%3D%223%22%20fill%3D%22%23e8c48f%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%2246%22%20x2%3D%22301%22%20y2%3D%2246%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%2246%22%20x2%3D%22301%22%20y2%3D%2246%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%22120%22%20x2%3D%22301%22%20y2%3D%22120%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%22120%22%20x2%3D%22301%22%20y2%3D%22120%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22192%22%20cy%3D%2222%22%20r%3D%2213%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22192%22%20y%3D%2227%22%20font-size%3D%2216%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E2%3C/text%3E%3Ctext%20x%3D%22255%22%20y%3D%22185%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ELager%3C/text%3E%3Crect%20x%3D%22390%22%20y%3D%2223%22%20width%3D%2270%22%20height%3D%22120%22%20rx%3D%223%22%20fill%3D%22%23e8c48f%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%2246%22%20x2%3D%22471%22%20y2%3D%2246%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%2246%22%20x2%3D%22471%22%20y2%3D%2246%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%22120%22%20x2%3D%22471%22%20y2%3D%22120%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%22120%22%20x2%3D%22471%22%20y2%3D%22120%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22361%22%20y1%3D%2246.0%22%20x2%3D%22489%22%20y2%3D%2246.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22361%22%20y%3D%2229%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22477%22%20y%3D%2229%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22361%22%20y1%3D%22120.0%22%20x2%3D%22489%22%20y2%3D%22120.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22361%22%20y%3D%22103%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22477%22%20y%3D%22103%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ccircle%20cx%3D%22362%22%20cy%3D%2222%22%20r%3D%2213%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22362%22%20y%3D%2227%22%20font-size%3D%2216%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E3%3C/text%3E%3Ctext%20x%3D%22425%22%20y%3D%22185%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ER%C3%A4der%3C/text%3E%3Crect%20x%3D%22560%22%20y%3D%2223%22%20width%3D%2270%22%20height%3D%22120%22%20rx%3D%223%22%20fill%3D%22%23e8c48f%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22549%22%20y1%3D%2246%22%20x2%3D%22641%22%20y2%3D%2246%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22549%22%20y1%3D%2246%22%20x2%3D%22641%22%20y2%3D%2246%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22549%22%20y1%3D%22120%22%20x2%3D%22641%22%20y2%3D%22120%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22549%22%20y1%3D%22120%22%20x2%3D%22641%22%20y2%3D%22120%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22531%22%20y1%3D%2246.0%22%20x2%3D%22659%22%20y2%3D%2246.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22531%22%20y%3D%2229%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22526%22%20y%3D%2241%22%20width%3D%226%22%20height%3D%2210%22%20rx%3D%221%22%20fill%3D%22%23e5484d%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20/%3E%3Crect%20x%3D%22647%22%20y%3D%2229%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22659%22%20y%3D%2241%22%20width%3D%226%22%20height%3D%2210%22%20rx%3D%221%22%20fill%3D%22%23e5484d%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20/%3E%3Cline%20x1%3D%22531%22%20y1%3D%22120.0%22%20x2%3D%22659%22%20y2%3D%22120.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22531%22%20y%3D%22103%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22526%22%20y%3D%22115%22%20width%3D%226%22%20height%3D%2210%22%20rx%3D%221%22%20fill%3D%22%23e5484d%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20/%3E%3Crect%20x%3D%22647%22%20y%3D%22103%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22659%22%20y%3D%22115%22%20width%3D%226%22%20height%3D%2210%22%20rx%3D%221%22%20fill%3D%22%23e5484d%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20/%3E%3Ccircle%20cx%3D%22532%22%20cy%3D%2222%22%20r%3D%2213%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22532%22%20y%3D%2227%22%20font-size%3D%2216%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E4%3C/text%3E%3Ctext%20x%3D%22595%22%20y%3D%22185%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EStellring%3C/text%3E%3C/svg%3E",
      "ratio": 0.2941,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Der Flitzer von unten gesehen"
+     "unter": "Der Flitzer von unten gesehen",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Bild",
@@ -472,21 +471,27 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
+     "zh": 12,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 12
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "kasten",
      "titel": "So rollt das Rad frei",
      "text": "Zwischen **Rad** und **Halm** bleibt eine kleine Lücke.\nDie **Achse** dreht sich locker im Halm.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Baut eine Ladefläche. Die Räder müssen frei bleiben.",
      "loesung": "Die Ladefläche liegt auf dem Rahmen und berührt kein Rad.",
      "niveau": 3,
-     "z": 0
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -500,7 +505,6 @@
    },
    "bs": [
     {
-     "typ": "zuordnen",
      "anw": "Wozu ist das Teil da? Verbinde.",
      "text": "der Rahmen = trägt alle Teile\ndie Achse = trägt die Räder\ndas Rad = rollt\ndas Lager = hält die Achse, sie dreht sich darin",
      "reihe": [
@@ -508,19 +512,19 @@
       0,
       3,
       1
-     ]
+     ],
+     "typ": "zuordnen"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20510%20190%22%20width%3D%22510%22%20height%3D%22190%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%2250%22%20y%3D%2220%22%20width%3D%2270%22%20height%3D%22120%22%20rx%3D%223%22%20fill%3D%22%23e8c48f%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2243%22%20x2%3D%22120%22%20y2%3D%2243%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2243%22%20x2%3D%22120%22%20y2%3D%2243%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2250%22%20y1%3D%22117%22%20x2%3D%22120%22%20y2%3D%22117%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2250%22%20y1%3D%22117%22%20x2%3D%22120%22%20y2%3D%22117%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2238%22%20y1%3D%2243.0%22%20x2%3D%22132%22%20y2%3D%2243.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%2238%22%20y%3D%2226%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22120%22%20y%3D%2226%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%2238%22%20y1%3D%22117.0%22%20x2%3D%22132%22%20y2%3D%22117.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%2238%22%20y%3D%22100%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22120%22%20y%3D%22100%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%2285%22%20y%3D%22180%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EA%3C/text%3E%3Crect%20x%3D%22220%22%20y%3D%2220%22%20width%3D%2270%22%20height%3D%22120%22%20rx%3D%223%22%20fill%3D%22%23e8c48f%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%2243%22%20x2%3D%22301%22%20y2%3D%2243%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%2243%22%20x2%3D%22301%22%20y2%3D%2243%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%22101%22%20x2%3D%22301%22%20y2%3D%22133%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%22101%22%20x2%3D%22301%22%20y2%3D%22133%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22191%22%20y1%3D%2243.0%22%20x2%3D%22319%22%20y2%3D%2243.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22191%22%20y%3D%2226%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22307%22%20y%3D%2226%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22191%22%20y1%3D%2298.6%22%20x2%3D%22319%22%20y2%3D%22135.4%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22191%22%20y%3D%2284%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22307%22%20y%3D%22116%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22255%22%20y%3D%22180%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EB%3C/text%3E%3Crect%20x%3D%22390%22%20y%3D%2220%22%20width%3D%2270%22%20height%3D%22120%22%20rx%3D%223%22%20fill%3D%22%23e8c48f%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%2243%22%20x2%3D%22471%22%20y2%3D%2243%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%2243%22%20x2%3D%22471%22%20y2%3D%2243%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%22117%22%20x2%3D%22471%22%20y2%3D%22117%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%22117%22%20x2%3D%22471%22%20y2%3D%22117%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22361%22%20y1%3D%2243.0%22%20x2%3D%22489%22%20y2%3D%2243.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22361%22%20y%3D%2226%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22477%22%20y%3D%2226%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22361%22%20y1%3D%22117.0%22%20x2%3D%22489%22%20y2%3D%22117.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22361%22%20y%3D%22100%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22485%22%20y%3D%22137%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20transform%3D%22rotate%2855%20491%20154%29%22/%3E%3Ctext%20x%3D%22425%22%20y%3D%22180%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EC%3C/text%3E%3C/svg%3E",
      "ratio": 0.3725,
      "breite": 58,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Drei Fehler, die bremsen oder stören: A, B und C"
+     "unter": "Drei Fehler, die bremsen oder stören: A, B und C",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unsere Fahrt",
@@ -542,34 +546,41 @@
      "zl": 4,
      "sp": 2,
      "kopf": true,
+     "zh": 8,
+     "align": "links",
      "breiten": "gleich",
-     "zh": 8
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welcher Fehler war es bei euch? Schreibe A, B, C oder „keiner“.",
      "loesung": "Je nach Flitzer.",
      "niveau": 1,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was habt ihr geändert?",
      "loesung": "Das Rad vom Rahmen weggezogen.",
      "niveau": 2,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum hat der Fehler gebremst?",
      "loesung": "Das Rad hat gerieben.",
      "niveau": 3,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "Fehler finden:",
-     "art": "sterne"
+     "art": "sterne",
+     "typ": "selbst"
     }
    ]
   }

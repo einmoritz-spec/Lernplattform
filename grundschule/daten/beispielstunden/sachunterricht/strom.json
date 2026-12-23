@@ -401,13 +401,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Sicher forschen",
+     "text": "Nur mit Batterien, nie mit der Steckdose. Verbinde nie beide Pole direkt mit einem Draht. Teste nur kurz.",
      "stil": "tipp",
-     "text": "Nur mit Batterien, nie mit der Steckdose. Verbinde nie beide Pole direkt mit einem Draht. Teste nur kurz."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Meine Vermutung:",
@@ -419,28 +419,36 @@
      "sp": 3,
      "kopf": false,
      "zh": 62,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "oben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe: Das Lämpchen leuchtet, wenn …",
      "loesung": "das Gewinde und der Fußkontakt mit je einem Pol verbunden sind.",
+     "niveau": 1,
      "z": 3,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Fahre in deiner leuchtenden Zeichnung den Weg des Stroms mit Buntstift nach. Was fällt dir auf?",
      "loesung": "Der Weg ist ein Kreis: von einem Pol durch das Lämpchen zum anderen Pol.",
+     "niveau": 2,
      "z": 2,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Finde eine zweite Anordnung, bei der es leuchtet. Zeichne sie auf die Rückseite und erkläre den Unterschied.",
      "loesung": "Zum Beispiel: Die Pole sind vertauscht. Das Lämpchen leuchtet trotzdem.",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -454,7 +462,6 @@
    },
    "bs": [
     {
-     "typ": "stromkreis",
      "anw": "Fahre den Weg mit dem Finger nach. Leuchtet die Lampe? Kreuze an.",
      "modus": "leuchtet",
      "n": 4,
@@ -472,20 +479,27 @@
       {
        "schalter": "keiner"
       }
-     ]
+     ],
+     "hoch": 60,
+     "typ": "stromkreis",
+     "lin": "4"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erkläre bei c), warum die Lampe nicht leuchtet.",
      "loesung": "Die Leitung hat eine Lücke. Der Kreis ist nicht geschlossen, darum fließt kein Strom.",
+     "niveau": 2,
      "z": 2,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "stromkreis",
      "anw": "Stern-Aufgabe: Zeichne mit den Schaltzeichen einen Stromkreis mit Schalter, in dem die Lampe leuchtet.",
      "modus": "zeichnen",
-     "hoch": 55
+     "n": 4,
+     "items": [],
+     "hoch": 55,
+     "typ": "stromkreis",
+     "lin": "4"
     }
    ]
   }

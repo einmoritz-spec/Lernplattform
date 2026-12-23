@@ -387,39 +387,43 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Plan A: Supermarkt",
+     "text": "Ein Laden mit Parkplatz. 20 Menschen bekommen Arbeit. Der Weg zum Einkaufen wird kürzer. Die Wiese wird zugebaut, und es fahren mehr Autos.",
      "stil": "info",
-     "text": "Ein Laden mit Parkplatz. 20 Menschen bekommen Arbeit. Der Weg zum Einkaufen wird kürzer. Die Wiese wird zugebaut, und es fahren mehr Autos."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Plan B: Blumenwiese",
+     "text": "Die Wiese bleibt. Insekten und Vögel finden Futter. Kinder können draußen spielen. Die Gemeinde bekommt kein Geld dafür und muss die Wiese mähen.",
      "stil": "info",
-     "text": "Die Wiese bleibt. Insekten und Vögel finden Futter. Kinder können draußen spielen. Die Gemeinde bekommt kein Geld dafür und muss die Wiese mähen."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Plan C: Obstbäume und Markt",
+     "text": "Ein Spielplatz mit Obstbäumen und ein Platz für den Wochenmarkt am Freitag. Bauern verkaufen dort. Der Umbau kostet die Gemeinde viel Geld.",
      "stil": "info",
-     "text": "Ein Spielplatz mit Obstbäumen und ein Platz für den Wochenmarkt am Freitag. Bauern verkaufen dort. Der Umbau kostet die Gemeinde viel Geld."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Unsere Brille (kreuzt an)",
+     "text": "☐ Umwelt: Was passiert mit Tieren, Pflanzen und Boden?\n☐ Wirtschaft: Wer arbeitet, wer bezahlt, wer verdient?\n☐ Menschen heute: Wer braucht den Platz jetzt?\n☐ Menschen später: Was bleibt für Kinder in 30 Jahren?",
      "stil": "tipp",
-     "text": "☐ Umwelt: Was passiert mit Tieren, Pflanzen und Boden?\n☐ Wirtschaft: Wer arbeitet, wer bezahlt, wer verdient?\n☐ Menschen heute: Wer braucht den Platz jetzt?\n☐ Menschen später: Was bleibt für Kinder in 30 Jahren?"
+     "align": "links",
+     "typ": "kasten"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "ueberschrift",
      "text": "Unsere Prüfung",
-     "stufe": "3"
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Plan",
@@ -446,14 +450,19 @@
      "sp": 3,
      "kopf": true,
      "zh": 34,
-     "breiten": "gleich"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was wollt ihr noch wissen?",
+     "loesung": "Zum Beispiel: Gibt es schon einen Laden in der Nähe? Wie viele Tiere leben auf der Wiese?",
      "niveau": 2,
      "z": 4,
-     "loesung": "Zum Beispiel: Gibt es schon einen Laden in der Nähe? Wie viele Tiere leben auf der Wiese?"
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -467,38 +476,43 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Für welchen Plan bist du? Auch eine Mischung ist möglich.",
+     "loesung": "Ich bin für Plan C, weil Kinder dort spielen und Bauern verkaufen können.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Ich bin für Plan C, weil Kinder dort spielen und Bauern verkaufen können."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Begründe mit mindestens zwei Brillen.",
+     "loesung": "Umwelt: Obstbäume geben Futter für Insekten. Menschen später: Der Boden wird nicht zugebaut.",
      "niveau": 2,
      "z": 4,
-     "loesung": "Umwelt: Obstbäume geben Futter für Insekten. Menschen später: Der Boden wird nicht zugebaut."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Gut für … aber schlecht für … Wo widerspricht sich dein Plan?",
+     "loesung": "Gut für Kinder und Bauern, aber schlecht für die Gemeindekasse, weil der Umbau viel Geld kostet.",
      "niveau": 1,
      "z": 3,
-     "loesung": "Gut für Kinder und Bauern, aber schlecht für die Gemeindekasse, weil der Umbau viel Geld kostet."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie kann man den Nachteil kleiner machen?",
+     "loesung": "Zum Beispiel: Die Bäume werden mit Helfern aus dem Dorf gepflanzt, dann kostet es weniger.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zum Beispiel: Die Bäume werden mit Helfern aus dem Dorf gepflanzt, dann kostet es weniger."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Welche Ziele passen? Kreise ein.",
+     "text": "**3** Gesund leben · **8** Gute Arbeit · **11** Gut leben im Ort\n**12** Überlegt einkaufen · **15** Böden, Tiere und Pflanzen schützen",
      "stil": "rahmen",
-     "text": "**3** Gesund leben · **8** Gute Arbeit · **11** Gut leben im Ort\n**12** Überlegt einkaufen · **15** Böden, Tiere und Pflanzen schützen"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

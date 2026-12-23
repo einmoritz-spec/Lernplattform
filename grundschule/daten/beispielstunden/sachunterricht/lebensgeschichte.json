@@ -396,12 +396,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schneide aus. Male in jede Karte, was du weißt.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "**0** Ich werde geboren.",
@@ -424,8 +426,12 @@
      "sp": 2,
      "kopf": false,
      "zh": 52,
-     "senk": "oben",
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
     }
    ]
   },
@@ -439,12 +445,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Deine Zeitleiste geht von links nach rechts. Schreibe zu jedem Alter ein Wort, das du weißt.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "0",
@@ -472,14 +480,18 @@
      "kopf": true,
      "zh": 40,
      "align": "mitte",
-     "linien": "alle"
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Frag zu Hause: Was war dein erstes Wort? Schreibe oder male es.",
+     "loesung": "Jedes Kind hat eine eigene Antwort.",
      "niveau": 3,
      "z": 1,
-     "loesung": "Jedes Kind hat eine eigene Antwort."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

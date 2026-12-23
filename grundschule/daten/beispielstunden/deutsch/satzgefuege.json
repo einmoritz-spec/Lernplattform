@@ -347,28 +347,34 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schneide aus. Lege: Ich nehme den Schirm mit. Es regnet heute. Verbinde dann mit weil. Male die Verben rot an. Die Karte Komma steht für das Zeichen."
+     "text": "Schneide aus. Lege: Ich nehme den Schirm mit. Es regnet heute. Verbinde dann mit weil. Male die Verben rot an. Die Karte Komma steht für das Zeichen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "wortkarten",
      "woerter": "Ich, nehme, den Schirm, mit, weil, es, heute, regnet, Komma",
      "art": "karte",
      "proZeile": 3,
      "artikel": false,
-     "groesse": 2.4
+     "groesse": 2.4,
+     "typ": "wortkarten"
     },
     {
-     "typ": "text",
-     "text": "Stern: Verbinde auch diese Sätze: Tim bleibt im Bett. Er hat Fieber."
+     "text": "Stern: Verbinde auch diese Sätze: Tim bleibt im Bett. Er hat Fieber.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "wortkarten",
      "woerter": "Tim, bleibt, im Bett, weil, er, Fieber, hat, Komma",
      "art": "karte",
      "proZeile": 3,
      "artikel": false,
-     "groesse": 2.4
+     "groesse": 2.4,
+     "typ": "wortkarten"
     }
    ]
   },
@@ -382,25 +388,34 @@
    },
    "bs": [
     {
-     "typ": "umschreiben",
-     "niveau": 1,
      "anw": "Verbinde mit weil. Setze das Komma und kreise das Verb im Nebensatz ein.",
+     "text": "Ich ziehe eine Jacke an. Mir ist kalt. = Ich ziehe eine Jacke an, weil mir kalt ist.\nTim bleibt im Bett. Er hat Fieber. = Tim bleibt im Bett, weil er Fieber hat.\nDie Blumen wachsen gut. Oma gießt sie oft. = Die Blumen wachsen gut, weil Oma sie oft gießt.",
      "zeilen": 1,
-     "text": "Ich ziehe eine Jacke an. Mir ist kalt. = Ich ziehe eine Jacke an, weil mir kalt ist.\nTim bleibt im Bett. Er hat Fieber. = Tim bleibt im Bett, weil er Fieber hat.\nDie Blumen wachsen gut. Oma gießt sie oft. = Die Blumen wachsen gut, weil Oma sie oft gießt."
-    },
-    {
+     "nummern": true,
+     "lin": "",
+     "gsgu": "",
+     "uzahl": 3,
      "typ": "umschreiben",
-     "niveau": 2,
-     "anw": "Verbinde mit dem Wort in Klammern.",
-     "zeilen": 1,
-     "text": "Wir gehen baden. Es ist kühl. (obwohl) = Wir gehen baden, obwohl es kühl ist.\nIch helfe dir. Ich habe Zeit. (wenn) = Ich helfe dir, wenn ich Zeit habe."
+     "niveau": 1
     },
     {
-     "typ": "aufgabe",
+     "anw": "Verbinde mit dem Wort in Klammern.",
+     "text": "Wir gehen baden. Es ist kühl. (obwohl) = Wir gehen baden, obwohl es kühl ist.\nIch helfe dir. Ich habe Zeit. (wenn) = Ich helfe dir, wenn ich Zeit habe.",
+     "zeilen": 1,
+     "nummern": true,
+     "lin": "",
+     "gsgu": "",
+     "uzahl": 3,
+     "typ": "umschreiben",
+     "niveau": 2
+    },
+    {
+     "anw": "Stelle den Nebensatz an den Anfang: Ich ziehe eine Jacke an, weil mir kalt ist. Wo steht jetzt das Verb ziehe?",
+     "loesung": "Weil mir kalt ist, ziehe ich eine Jacke an. Ziehe steht gleich nach dem Komma.",
      "niveau": 3,
      "z": 3,
-     "anw": "Stelle den Nebensatz an den Anfang: Ich ziehe eine Jacke an, weil mir kalt ist. Wo steht jetzt das Verb ziehe?",
-     "loesung": "Weil mir kalt ist, ziehe ich eine Jacke an. Ziehe steht gleich nach dem Komma."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

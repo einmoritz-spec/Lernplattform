@@ -420,34 +420,36 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Flechtregel",
      "text": "**Außen in die Mitte.**\nEinmal links, einmal rechts.",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "bilder/werken/zopf-zeichnung.webp",
      "ratio": 0.3583,
      "breite": 88,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Zeichnung: Stilfehler, Wikimedia Commons, CC BY-SA 3.0"
+     "unter": "Zeichnung: Stilfehler, Wikimedia Commons, CC BY-SA 3.0",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Schritt für Schritt",
      "text": "1. Mach oben einen Knoten.\n2. Lege den linken Strang in die Mitte.\n3. Lege den rechten Strang in die Mitte.\n4. Immer links, rechts, links, rechts.\n5. Mach unten einen Knoten.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "bilder/werken/ueberhandknoten-zeichnung.webp",
      "ratio": 0.4547,
      "breite": 34,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Überhandknoten (Zeichnung: Buz11, Wikimedia Commons, CC BY-SA 4.0, bearbeitet)"
+     "unter": "Überhandknoten (Zeichnung: Buz11, Wikimedia Commons, CC BY-SA 4.0, bearbeitet)",
+     "typ": "bild"
     }
    ]
   },
@@ -461,7 +463,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüfe dein Band",
@@ -487,24 +488,40 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
+     "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 10
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze die Wörter ein.",
      "text": "Immer ein [äußerer] Strang kommt in die [Mitte]. Einmal von [links], einmal von [rechts].",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Flechtforscher: Wo liegen die Farben nach jedem Schritt? Trage ein.",
+     "loesung": "Nach 6 Schritten liegen die Farben wieder wie am Anfang.",
      "niveau": 3,
      "z": 0,
-     "loesung": "Nach 6 Schritten liegen die Farben wieder wie am Anfang."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Schritt",
@@ -558,13 +575,17 @@
      "zl": 8,
      "sp": 4,
      "kopf": true,
+     "zh": 9,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 9
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "selbst",
      "text": "So gut kann ich flechten:",
-     "art": "sterne"
+     "art": "sterne",
+     "typ": "selbst"
     }
    ]
   }

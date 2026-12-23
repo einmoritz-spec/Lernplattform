@@ -394,14 +394,15 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgMjYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+CjxsaW5lIHgxPSIyMCIgeTE9IjIxMCIgeDI9IjYyMCIgeTI9IjIxMCIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjQiLz4KPGcgZmlsbD0iI2NmZTBmMiIgc3Ryb2tlPSIjM2Q1YTgwIiBzdHJva2Utd2lkdGg9IjMiPjxyZWN0IHg9IjQwIiB5PSIxODAiIHdpZHRoPSIxMDAiIGhlaWdodD0iMzAiLz48cmVjdCB4PSI0MCIgeT0iMTUwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjMwIi8+PHJlY3QgeD0iNDAiIHk9IjEyMCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzMCIvPjwvZz4KPHBhdGggZD0iTTYwIDExNiBMMjkwIDIwNyIgc3Ryb2tlPSIjOGE2ZDNiIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODQgMTA4KSByb3RhdGUoMjEuNikiPjxyZWN0IHg9IjAiIHk9Ii0zMCIgd2lkdGg9IjYyIiBoZWlnaHQ9IjIyIiByeD0iOCIgZmlsbD0iI2Q5NTM0ZiIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIxNCIgY3k9Ii02IiByPSI5IiBmaWxsPSIjMzMzIi8+PGNpcmNsZSBjeD0iNDgiIGN5PSItNiIgcj0iOSIgZmlsbD0iIzMzMyIvPjwvZz4KPGxpbmUgeDE9IjI5MCIgeTE9IjE5NiIgeDI9IjI5MCIgeTI9IjIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iNTQwIiB5MT0iMTk2IiB4Mj0iNTQwIiB5Mj0iMjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cGF0aCBkPSJNMjk0IDIyOCBMNTM2IDIyOCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjggNiIvPgo8ZyBmb250LXNpemU9IjI2IiBmaWxsPSIjMTExIj48dGV4dCB4PSIxNTAiIHk9IjEwMCI+UmFtcGUgYXVzIFBhcHBlPC90ZXh0Pjx0ZXh0IHg9IjQwIiB5PSIyNDQiPkLDvGNoZXI8L3RleHQ+PHRleHQgeD0iMjM2IiB5PSIyNTYiPk1lc3NzdGFydDwvdGV4dD48dGV4dCB4PSI1MTUiIHk9IjI1NiI+U3RvcHA8L3RleHQ+PHRleHQgeD0iMzUyIiB5PSIxOTYiPm1lc3NlbiAoY20pPC90ZXh0PjwvZz48L3N2Zz4=",
      "ratio": 0.406,
      "breite": 68,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unsere Frage",
@@ -423,16 +424,22 @@
      "zl": 4,
      "sp": 2,
      "kopf": false,
-     "kopfSp": true,
      "zh": 12,
-     "breiten": "gleich"
-    },
-    {
-     "typ": "text",
-     "text": "**Messt:** Lasst das Auto oben an derselben Stelle nur los. Messt in cm, wie weit es vom Ende der Rampe rollt."
-    },
-    {
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**Messt:** Lasst das Auto oben an derselben Stelle nur los. Messt in cm, wie weit es vom Ende der Rampe rollt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "zellen": [
       [
        "Messung",
@@ -459,21 +466,27 @@
      "sp": 3,
      "kopf": true,
      "zh": 9,
-     "breiten": "gleich"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stimmt eure Vermutung? Schreibt mit „weil“.",
+     "loesung": "Offen. Zum Beispiel: Unsere Vermutung stimmt, weil das Auto bei drei Büchern jedes Mal weiter gerollt ist.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Offen. Zum Beispiel: Unsere Vermutung stimmt, weil das Auto bei drei Büchern jedes Mal weiter gerollt ist."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum war euer Versuch fair?",
+     "loesung": "Wir haben nur eine Sache geändert. Alles andere war gleich.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Wir haben nur eine Sache geändert. Alles andere war gleich."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -487,24 +500,26 @@
    },
    "bs": [
     {
-     "typ": "auswahl",
      "anw": "Ist der Versuch fair? Kreuze an.",
+     "text": "Höhe: gleiches Auto, gleicher Boden, ein Buch oder drei Bücher.\n+ fair\n- unfair\nBoden: Teppich mit leichtem Auto, Fliesen mit schwerem Auto.\n- fair\n+ unfair\nSchwimmen: ein großer Holzklotz und eine kleine Eisenkugel.\n- fair\n+ unfair\nPflanzen: gleiche Erde, gleiches Wasser, eine steht im Licht, eine im Dunkeln.\n+ fair\n- unfair",
      "nebeneinander": true,
-     "text": "Höhe: gleiches Auto, gleicher Boden, ein Buch oder drei Bücher.\n+ fair\n- unfair\nBoden: Teppich mit leichtem Auto, Fliesen mit schwerem Auto.\n- fair\n+ unfair\nSchwimmen: ein großer Holzklotz und eine kleine Eisenkugel.\n- fair\n+ unfair\nPflanzen: gleiche Erde, gleiches Wasser, eine steht im Licht, eine im Dunkeln.\n+ fair\n- unfair"
+     "typ": "auswahl"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wähle einen unfairen Versuch von oben. Was musst du ändern?",
+     "loesung": "Zum Beispiel beim Boden: Auf beiden Böden das gleiche Auto verwenden. Dann ändert sich nur der Boden.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel beim Boden: Auf beiden Böden das gleiche Auto verwenden. Dann ändert sich nur der Boden."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schmilzt ein Eiswürfel am Fenster schneller als im Schrank? Plane einen fairen Versuch.",
+     "loesung": "Zwei gleich große Eiswürfel in gleichen Schalen. Nur der Ort ist verschieden. Gleichzeitig beginnen und die Zeit messen.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zwei gleich große Eiswürfel in gleichen Schalen. Nur der Ort ist verschieden. Gleichzeitig beginnen und die Zeit messen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

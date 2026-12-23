@@ -395,74 +395,84 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**Seite 1:** „Tom räumt sein Zimmer auf.“",
-     "gr": "gross"
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20310%22%20width%3D%221200%22%20height%3D%22620%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%20300%20H590%20M10%2020%20V300%20M590%2020%20V300%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22250%22%20y%3D%2245%22%20width%3D%2290%22%20height%3D%2280%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M295%2045%20v80%20M250%2085%20h90%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2230%22%20y%3D%22145%22%20width%3D%2214%22%20height%3D%22130%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2244%22%20y%3D%22215%22%20width%3D%22200%22%20height%3D%2230%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22244%22%20y%3D%22185%22%20width%3D%2214%22%20height%3D%2290%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2250%22%20y%3D%22193%22%20width%3D%2250%22%20height%3D%2222%22%20rx%3D%2210%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M100%20215%20C120%20197%20180%20197%20244%20209%20V215%20Z%22%20fill%3D%22%23eee%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M52%20245%20v30%20M236%20245%20v30%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22283%22%20r%3D%2216%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M84%20283%20Q100%20272.3333333333333%20116%20283%20M84%20283%20Q100%20293.6666666666667%20116%20283%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M130%20296%20v-12%20h10%20l8%20-12%20h22%20l8%2012%20h10%20v12%20z%22%20fill%3D%22%23fff%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22143%22%20cy%3D%22298%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22175%22%20cy%3D%22298%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22196%22%20y%3D%22276%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22360%22%20cy%3D%22200%22%20r%3D%2227%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M333%20196%20C336%20162%20384%20162%20387%20196%20C366%20182%20352%20190%20333%20196%20Z%22%20fill%3D%22%23777%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22348%22%20cy%3D%22200%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22364%22%20cy%3D%22200%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M348%20211%20q8%208%2016%200%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M348%20227%20L384%20226%20L394%20266%20L356%20270%20Z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M386%20268%20L410%20298%20L446%20298%20M366%20270%20L362%20298%20L400%20298%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M354%20238%20L300%20270%20L264%20280%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22238%22%20cy%3D%22265%22%20r%3D%228%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22262%22%20cy%3D%22265%22%20r%3D%228%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22250%22%20cy%3D%22279%22%20r%3D%2218%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22244%22%20cy%3D%22275%22%20r%3D%222.5%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22275%22%20r%3D%222.5%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M246%20285%20q4%204%208%200%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M300%20252%20h16%20v30%20q0%2016%20-16%2016%20h-12%20q-10%20-10%202%20-14%20l10%20-4%20z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M300%20261%20h16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22470%22%20y%3D%22289%22%20width%3D%2236%22%20height%3D%2210%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M474%20294%20h28%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22530%22%20y%3D%22278%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22470%22%20y%3D%22150%22%20width%3D%22100%22%20height%3D%2290%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M470%20180%20h100%20M470%20210%20h100%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22165%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22195%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22225%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3C/svg%3E",
      "ratio": 0.5166666666666667,
      "breite": 68,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was zeigt das Bild? Schreibe.",
-     "z": 1,
      "loesung": "Tom schiebt die Spielsachen unter das Bett. Er versteckt sie.",
-     "niveau": 1
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "**Seite 2:** „Nun ist alles ganz ordentlich.“",
-     "gr": "gross"
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20310%22%20width%3D%221200%22%20height%3D%22620%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%20300%20H590%20M10%2020%20V300%20M590%2020%20V300%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22250%22%20y%3D%2245%22%20width%3D%2290%22%20height%3D%2280%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M295%2045%20v80%20M250%2085%20h90%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2230%22%20y%3D%22145%22%20width%3D%2214%22%20height%3D%22130%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2244%22%20y%3D%22215%22%20width%3D%22200%22%20height%3D%2230%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22244%22%20y%3D%22185%22%20width%3D%2214%22%20height%3D%2290%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2250%22%20y%3D%22193%22%20width%3D%2250%22%20height%3D%2222%22%20rx%3D%2210%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M100%20215%20C120%20160%20180%20145%20244%20209%20V215%20Z%22%20fill%3D%22%23eee%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M52%20245%20v30%20M236%20245%20v30%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22285%22%20r%3D%2216%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M79%20285%20Q95%20274.3333333333333%20111%20285%20M79%20285%20Q95%20295.6666666666667%20111%20285%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M150%20296%20v-12%20h10%20l8%20-12%20h22%20l8%2012%20h10%20v12%20z%22%20fill%3D%22%23fff%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22163%22%20cy%3D%22298%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22195%22%20cy%3D%22298%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M215%20262%20h16%20v30%20q0%2016%20-16%2016%20h-12%20q-10%20-10%202%20-14%20l10%20-4%20z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M215%20271%20h16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22148.0%22%20r%3D%2226.0%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M304.0%20144.0%20C306.0%20112.0%20354.0%20112.0%20356.0%20144.0%20C338.0%20130.0%20322.0%20138.0%20304.0%20144.0%20Z%22%20fill%3D%22%23777%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22321.0%22%20cy%3D%22147.0%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22339.0%22%20cy%3D%22147.0%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M320.0%20157.0%20Q330%20168.0%20340.0%20157.0%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M312.0%20174.0%20H348.0%20V243.0%20H312.0%20Z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M320.0%20243.0%20L314.0%20298%20M340.0%20243.0%20L346.0%20298%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M314.0%20184.0%20L294.0%20226.0%20M346.0%20184.0%20L374.0%20194.0%20L380.0%20180.0%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M380.0%20180.0%20v-16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22445%22%20y%3D%2275%22%20width%3D%22120%22%20height%3D%22220%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M505%2075%20C515%20145%20515%20225%20505%20295%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22495%22%20cy%3D%22185%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22525%22%20cy%3D%22185%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M455%20295%20v10%20M555%20295%20v10%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M448%20250%20q-22%206%20-18%2022%20q4%2014%2022%206%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M563%20190%20q20%20-4%2024%2012%20l-24%208%22%20fill%3D%22%23bbb%22%20stroke-width%3D%223%22/%3E%3C/svg%3E",
      "ratio": 0.5166666666666667,
      "breite": 68,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was zeigt das Bild? Schreibe.",
-     "z": 1,
      "loesung": "Ball, Auto und Socke schauen unter dem Bett hervor.",
-     "niveau": 1
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "**Seite 3:** „Mama freut sich.“",
-     "gr": "gross"
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20310%22%20width%3D%221200%22%20height%3D%22620%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%20300%20H590%20M10%2020%20V300%20M590%2020%20V300%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22430%22%20y%3D%2270%22%20width%3D%22120%22%20height%3D%22220%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22438%22%20y%3D%2278%22%20width%3D%22104%22%20height%3D%22204%22%20rx%3D%223%22%20fill%3D%22%23ccc%22/%3E%3Cpath%20d%3D%22M430%2070%20L396%2088%20V308%20L430%20290%22%20fill%3D%22%23fff%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M440%20290%20v10%20M540%20290%20v10%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M266.4%20156.4%20C252.0%2065.2%20348.0%2065.2%20333.6%20156.4%20Z%22%20fill%3D%22%23999%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22118.0%22%20r%3D%2231.2%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22289.2%22%20cy%3D%22116.8%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22310.8%22%20cy%3D%22116.8%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22133.6%22%20r%3D%228.4%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M300%20149.2%20L264.0%20244.0%20H336.0%20Z%22%20fill%3D%22%23bbb%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M288.0%20244.0%20V298%20M312.0%20244.0%20V298%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M280.8%20161.2%20L242.4%20108.39999999999999%20M319.2%20161.2%20L357.6%20108.39999999999999%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22110%22%20r%3D%2218%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M372%20110%20Q390%2098.0%20408%20110%20M372%20110%20Q390%20122.0%20408%20110%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22393%22%20cy%3D%22176%22%20r%3D%228%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22417%22%20cy%3D%22176%22%20r%3D%228%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22405%22%20cy%3D%22190%22%20r%3D%2218%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22399%22%20cy%3D%22186%22%20r%3D%222.5%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22411%22%20cy%3D%22186%22%20r%3D%222.5%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M401%20196%20q4%204%208%200%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M365%20218%20h16%20v30%20q0%2016%20-16%2016%20h-12%20q-10%20-10%202%20-14%20l10%20-4%20z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M365%20227%20h16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22455%22%20y%3D%22262%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22486%22%20y%3D%22276%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M375%20290%20v-12%20h10%20l8%20-12%20h22%20l8%2012%20h10%20v12%20z%22%20fill%3D%22%23fff%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22388%22%20cy%3D%22292%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22420%22%20cy%3D%22292%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22520%22%20y%3D%22292%22%20width%3D%2236%22%20height%3D%2210%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M524%20297%20h28%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22505%22%20cy%3D%22240%22%20r%3D%2215%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M490%20240%20Q505%20230.0%20520%20240%20M490%20240%20Q505%20250.0%20520%20240%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22232%22%20y%3D%2270%22%20width%3D%2236%22%20height%3D%2210%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M236%2075%20h28%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M245%20120%20h16%20v30%20q0%2016%20-16%2016%20h-12%20q-10%20-10%202%20-14%20l10%20-4%20z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M245%20129%20h16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22178.0%22%20r%3D%2220.8%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M74.2%20174.8%20C75.8%20149.2%20114.2%20149.2%20115.8%20174.8%20C101.4%20163.6%2088.6%20170.0%2074.2%20174.8%20Z%22%20fill%3D%22%23777%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2287.8%22%20cy%3D%22177.2%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22102.2%22%20cy%3D%22177.2%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M88.6%20189.2%20h12.8%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M80.6%20198.8%20H109.4%20V254.0%20H80.6%20Z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M87.0%20254.0%20L82.2%20298%20M103.0%20254.0%20L107.8%20298%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M82.2%20206.8%20L66.2%20240.4%20M107.8%20206.8%20L123.8%20240.4%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M360%2070%20l18%20-16%20M380%2092%20l26%20-10%20M228%2040%20l-14%20-12%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3C/svg%3E",
      "ratio": 0.5166666666666667,
      "breite": 68,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was zeigt das Bild? Schreibe.",
-     "z": 1,
      "loesung": "Mama öffnet den Schrank und alles fällt heraus. Sie erschrickt.",
-     "niveau": 1
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche Text und Bild auf Seite 3. Erzählen beide dasselbe? Begründe mit „weil“.",
+     "loesung": "Nein, weil der Text sagt, dass Mama sich freut. Im Bild erschrickt sie, weil alles aus dem Schrank fällt.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Nein, weil der Text sagt, dass Mama sich freut. Im Bild erschrickt sie, weil alles aus dem Schrank fällt."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -476,39 +486,44 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**Der Text sagt:** „Der Hund schläft brav in seinem Korb.“",
-     "gr": "gross"
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male ein Bild, das etwas anderes erzählt als der Text.",
-     "z": 0,
+     "loesung": "Zum Beispiel: Der Korb ist leer. Der Hund sitzt in der Küche und frisst die Wurst.",
      "niveau": 1,
-     "loesung": "Zum Beispiel: Der Korb ist leer. Der Hund sitzt in der Küche und frisst die Wurst."
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20250%22%20width%3D%221200%22%20height%3D%22500%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22594%22%20height%3D%22244%22%20rx%3D%2210%22%20stroke-dasharray%3D%2214%209%22/%3E%3C/svg%3E",
      "ratio": 0.4166666666666667,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe in zwei Sätzen, was dein Bild verrät, das der Text nicht sagt.",
-     "z": 2,
+     "loesung": "Zum Beispiel: Der Hund schläft gar nicht. Er nascht in der Küche.",
      "niveau": 2,
-     "loesung": "Zum Beispiel: Der Hund schläft gar nicht. Er nascht in der Küche."
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde eine zweite Seite auf der Rückseite: ein Satz und ein Bild, das ihm widerspricht.",
-     "z": 0,
+     "loesung": "Zum Beispiel: „Oma findet den Kuchen lecker.“ Im Bild versteckt sie ihr Stück in der Serviette.",
      "niveau": 3,
-     "loesung": "Zum Beispiel: „Oma findet den Kuchen lecker.“ Im Bild versteckt sie ihr Stück in der Serviette."
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

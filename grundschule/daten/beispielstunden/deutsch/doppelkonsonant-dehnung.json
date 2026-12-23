@@ -319,9 +319,14 @@
    },
    "bs": [
     {
-     "typ": "worthaus",
+     "anw": "Schreibe die Wörter in die Häuser.",
+     "sym": [
+      "schreiben",
+      "forschen"
+     ],
      "satz": "eigen",
-     "text": "Ha-se\nTan-te\nHü-te\nHüt-te"
+     "text": "Ha-se\nTan-te\nHü-te\nHüt-te",
+     "typ": "worthaus"
     }
    ]
   },
@@ -335,19 +340,24 @@
    },
    "bs": [
     {
-     "typ": "worthaus",
+     "anw": "Schreibe die Wörter in die Häuser.",
+     "sym": [
+      "schreiben",
+      "forschen"
+     ],
      "satz": "eigen",
-     "text": "Hü-te\nHüt-te\nO-fen\nof-fen\nRa-be\nWel-le"
+     "text": "Hü-te\nHüt-te\nO-fen\nof-fen\nRa-be\nWel-le",
+     "typ": "worthaus"
     },
     {
-     "typ": "aufgabe",
      "anw": "Finde ein eigenes Paar wie Hüte und Hütte.",
      "loesung": "Zum Beispiel: Miete und Mitte.",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wort",
@@ -388,14 +398,20 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "zh": 12
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erkläre einem Kind aus deiner Klasse: Wann schreibst du zwei gleiche Mitlaute?",
      "loesung": "Zum Beispiel: Wenn der Selbstlaut kurz klingt und nur ein Mitlaut zu hören ist.",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

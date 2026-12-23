@@ -446,72 +446,87 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Marienkäfer",
      "text": "Ich fresse am Tag etwa **50** Blattläuse.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/marienkaefer.webp",
+     "ratio": 0.75,
      "breite": 27,
      "align": "mitte",
-     "ratio": 0.75
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Florfliege",
      "text": "Meine Kinder heißen Larven. Sie saugen Läuse aus.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/florfliege.webp",
+     "ratio": 0.75,
      "breite": 27,
      "align": "mitte",
-     "ratio": 0.75
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Schwebfliege",
      "text": "Viele meiner Larven jagen Blattläuse.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/schwebfliege.webp",
+     "ratio": 0.75,
      "breite": 27,
      "align": "mitte",
-     "ratio": 0.75
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "kasten",
      "titel": "Schlupfwespe",
      "text": "Ich lege mein Kind in die Laus. Es frisst die Laus von innen.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/schlupfwespe.webp",
+     "ratio": 0.75,
      "breite": 27,
      "align": "mitte",
-     "ratio": 0.75
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Ohrwurm",
      "text": "Ich fresse gern Läuse. Ich ziehe in Töpfe mit Holzwolle ein.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/ohrwurm.webp",
+     "ratio": 0.75,
      "breite": 27,
      "align": "mitte",
-     "ratio": 0.75
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -525,13 +540,13 @@
    },
    "bs": [
     {
-     "typ": "bildwort",
      "anw": "Schreibe den Namen unter das Bild.",
      "sym": [
       "schreiben"
      ],
      "satz": "sb-nuetzlinge-alle",
      "modus": "beschriften",
+     "n": 5,
      "items": [
       "schulgarten/fibel/marienkaefer",
       "schulgarten/fibel/florfliege",
@@ -539,16 +554,115 @@
       "schulgarten/fibel/schlupfwespe",
       "schulgarten/fibel/ohrwurm"
      ],
-     "n": 5,
      "fest": true,
+     "artikel": false,
      "speicher": true,
-     "gr": 26
+     "luecken": "vokale",
+     "kart": "paare",
+     "gr": 26,
+     "gross": "normal",
+     "spalten": "0",
+     "anordnung": "oben",
+     "lage": "unter",
+     "zeilen": 1,
+     "wahlen": 3,
+     "wortPos": "unten",
+     "rahmen": true,
+     "name": true,
+     "typ": "bildwort",
+     "mix": [
+      0.13249144283430725,
+      0.9527782052084178,
+      0.6052735868866062,
+      0.027913799065043543,
+      0.7474678012874025,
+      0.7933495991188078,
+      0.6729014455591452,
+      0.17943338216252258,
+      0.4003500740401724,
+      0.5250168145656282,
+      0.20874570443959373,
+      0.9446501548562534,
+      0.8477191132181044,
+      0.2444601805188188,
+      0.5717291104494986,
+      0.7013173923152796,
+      0.517378500967285,
+      0.1288371392405836,
+      0.1948548387135669,
+      0.8099996393880995,
+      0.38713005574098747,
+      0.5291765041535251,
+      0.9228761722973411,
+      0.6414418064744951,
+      0.2766868967650111,
+      0.7738499951344631,
+      0.658948285560854,
+      0.6214013811485098,
+      0.353223673599821,
+      0.3914050137922708,
+      0.8551620808379041,
+      0.6545930932945548,
+      0.6472903516360226,
+      0.38305846544586897,
+      0.9451537255566738,
+      0.864068096874368,
+      0.04938958332498189,
+      0.7369177112229767,
+      0.3225724008827823,
+      0.7683082947263798
+     ],
+     "abl": {
+      "schulgarten/fibel/marienkaefer": [
+       "schulgarten/fibel/springschwanz",
+       "schulgarten/fibel/schwalbenschwanz",
+       "schulgarten/fibel/schwebfliege"
+      ],
+      "schulgarten/fibel/florfliege": [
+       "schulgarten/fibel/igel",
+       "schulgarten/fibel/grasfrosch",
+       "schulgarten/fibel/zitronenfalter"
+      ],
+      "schulgarten/fibel/schwebfliege": [
+       "schulgarten/fibel/florfliege",
+       "schulgarten/fibel/ohrwurm",
+       "schulgarten/fibel/eichhoernchen"
+      ],
+      "schulgarten/fibel/schlupfwespe": [
+       "schulgarten/fibel/eichhoernchen",
+       "schulgarten/fibel/springschwanz",
+       "schulgarten/fibel/kleiner-kohlweissling"
+      ],
+      "schulgarten/fibel/ohrwurm": [
+       "schulgarten/fibel/ameise",
+       "schulgarten/fibel/eichhoernchen",
+       "schulgarten/fibel/springschwanz"
+      ]
+     },
+     "pos": {
+      "schulgarten/fibel/marienkaefer": 0.26805433136012424,
+      "schulgarten/fibel/florfliege": 0.4917785371006743,
+      "schulgarten/fibel/schwebfliege": 0.4009625572578912,
+      "schulgarten/fibel/schlupfwespe": 0.8974392381951879,
+      "schulgarten/fibel/ohrwurm": 0.19085558015298199
+     }
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze ein.",
      "text": "Die Läusejäger fressen [Blattläuse]. Gift trifft auch die [Helfer]. Der Ohrwurm mag einen Topf mit [Holzwolle].",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      2,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     }
    ]
   },
@@ -561,35 +675,38 @@
    },
    "bs": [
     {
-     "typ": "stationskarte",
      "nr": 1,
      "titel": "Ein Versteck für Ohrwürmer",
      "auftrag": "1. Stopft Holzwolle fest in den Topf.\n2. Die Lehrkraft zieht die Schnur durch das Loch.\n3. Dreht den Topf um. Die Öffnung zeigt nach unten.\n4. Hängt ihn in einen Obstbaum.\n5. Schaut nach zwei Wochen vorsichtig nach.",
      "material": "Blumentopf, Holzwolle, Schnur, Stöckchen",
      "sozial": "gruppe",
      "zeit": 18,
-     "hoehe": "halb"
+     "hoehe": "halb",
+     "typ": "stationskarte"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nenne zwei Tiere, die Läuse fressen.",
+     "loesung": "Marienkäfer und Florfliege",
      "niveau": 1,
      "z": 1,
-     "loesung": "Marienkäfer und Florfliege"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ben will Gift spritzen. Warum ist das keine gute Idee?",
+     "loesung": "Gift trifft auch die Helfer.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Gift trifft auch die Helfer."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Alle Läuse sind weg. Was fehlt dann dem Marienkäfer?",
+     "loesung": "Er hat nichts zu fressen.",
      "niveau": 3,
      "z": 1,
-     "loesung": "Er hat nichts zu fressen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

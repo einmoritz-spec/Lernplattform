@@ -388,17 +388,19 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjYwMCI+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSI5NiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48dGV4dCB4PSIxMDAuMCIgeT0iMzkuMCIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+WElJPC90ZXh0PjxsaW5lIHgxPSIxMDAuMCIgeTE9IjEyLjAiIHgyPSIxMDAuMCIgeTI9IjUuMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMzQuMCIgeT0iNDguMSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+STwvdGV4dD48bGluZSB4MT0iMTQ0LjAiIHkxPSIyMy44IiB4Mj0iMTQ3LjUiIHkyPSIxNy43IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE1OC45IiB5PSI3My4wIiBmb250LWZhbWlseT0iR2VvcmdpYSwgc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5JSTwvdGV4dD48bGluZSB4MT0iMTc2LjIiIHkxPSI1Ni4wIiB4Mj0iMTgyLjMiIHkyPSI1Mi41IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE2OC4wIiB5PSIxMDcuMCIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+SUlJPC90ZXh0PjxsaW5lIHgxPSIxODguMCIgeTE9IjEwMC4wIiB4Mj0iMTk1LjAiIHkyPSIxMDAuMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxNTguOSIgeT0iMTQxLjAiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCBzZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPklWPC90ZXh0PjxsaW5lIHgxPSIxNzYuMiIgeTE9IjE0NC4wIiB4Mj0iMTgyLjMiIHkyPSIxNDcuNSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMzQuMCIgeT0iMTY1LjkiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCBzZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPlY8L3RleHQ+PGxpbmUgeDE9IjE0NC4wIiB5MT0iMTc2LjIiIHgyPSIxNDcuNSIgeTI9IjE4Mi4zIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEwMC4wIiB5PSIxNzUuMCIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+Vkk8L3RleHQ+PGxpbmUgeDE9IjEwMC4wIiB5MT0iMTg4LjAiIHgyPSIxMDAuMCIgeTI9IjE5NS4wIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjY2LjAiIHk9IjE2NS45IiBmb250LWZhbWlseT0iR2VvcmdpYSwgc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5WSUk8L3RleHQ+PGxpbmUgeDE9IjU2LjAiIHkxPSIxNzYuMiIgeDI9IjUyLjUiIHkyPSIxODIuMyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI0MS4xIiB5PSIxNDEuMCIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+VklJSTwvdGV4dD48bGluZSB4MT0iMjMuOCIgeTE9IjE0NC4wIiB4Mj0iMTcuNyIgeTI9IjE0Ny41IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyLjAiIHk9IjEwNy4wIiBmb250LWZhbWlseT0iR2VvcmdpYSwgc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5JWDwvdGV4dD48bGluZSB4MT0iMTIuMCIgeTE9IjEwMC4wIiB4Mj0iNS4wIiB5Mj0iMTAwLjAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNDEuMSIgeT0iNzMuMCIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+WDwvdGV4dD48bGluZSB4MT0iMjMuOCIgeTE9IjU2LjAiIHgyPSIxNy43IiB5Mj0iNTIuNSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2Ni4wIiB5PSI0OC4xIiBmb250LWZhbWlseT0iR2VvcmdpYSwgc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5YSTwvdGV4dD48bGluZSB4MT0iNTYuMCIgeTE9IjIzLjgiIHgyPSI1Mi41IiB5Mj0iMTcuNyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMTAwIiB5MT0iMTAwIiB4Mj0iMTAwIiB5Mj0iNDgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMTAwIiB5MT0iMTAwIiB4Mj0iMTMyIiB5Mj0iMTE5IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSI1IiBmaWxsPSIjMjIyIi8+PC9zdmc+",
      "ratio": 1,
      "breite": 34,
      "align": "mitte",
-     "unter": "Eine Uhr mit römischen Zahlen"
+     "rahmen": false,
+     "unter": "Eine Uhr mit römischen Zahlen",
+     "typ": "bild"
     },
     {
-     "typ": "roemisch",
      "anw": "Lies die Uhr. Schreibe unsere Zahl dazu.",
      "modus": "zuArabisch",
+     "bis": "20",
+     "n": 6,
      "items": [
       [
        4,
@@ -416,12 +418,14 @@
        11,
        1
       ]
-     ]
+     ],
+     "typ": "roemisch"
     },
     {
-     "typ": "roemisch",
      "anw": "L ist 50. Legt mit den Karten und rechnet.",
      "modus": "zuArabisch",
+     "bis": "20",
+     "n": 6,
      "items": [
       [
        40,
@@ -431,19 +435,24 @@
        60,
        1
       ]
-     ]
+     ],
+     "typ": "roemisch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleicht VI und IV. Was passiert, wenn das kleine Zeichen vorne steht?",
      "loesung": "Steht das kleine Zeichen hinten, wird es dazugezählt. Steht es vorne, wird es abgezogen.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Legt selbst eine Zahl. Schreibt sie römisch und mit unseren Ziffern.",
      "loesung": "Eigene Lösung, zum Beispiel XXIII = 23.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -463,18 +472,20 @@
    },
    "bs": [
     {
-     "typ": "wortkarten",
      "woerter": "I, I, I, V, X, X, X, L",
+     "art": "karte",
      "proZeile": 4,
      "artikel": false,
-     "groesse": 4
+     "groesse": 4,
+     "typ": "wortkarten"
     },
     {
-     "typ": "wortkarten",
      "woerter": "C, V, I, X",
+     "art": "karte",
      "proZeile": 4,
      "artikel": false,
-     "groesse": 4
+     "groesse": 4,
+     "typ": "wortkarten"
     }
    ]
   },
@@ -488,10 +499,10 @@
    },
    "bs": [
     {
-     "typ": "roemisch",
      "anw": "Schreibe unsere Zahl.",
-     "niveau": 1,
      "modus": "zuArabisch",
+     "bis": "20",
+     "n": 6,
      "items": [
       [
        3,
@@ -517,13 +528,15 @@
        19,
        1
       ]
-     ]
+     ],
+     "typ": "roemisch",
+     "niveau": 1
     },
     {
-     "typ": "roemisch",
      "anw": "Schreibe römisch. C ist 100.",
-     "niveau": 2,
      "modus": "zuRoemisch",
+     "bis": "20",
+     "n": 6,
      "items": [
       [
        24,
@@ -549,21 +562,25 @@
        95,
        0
       ]
-     ]
+     ],
+     "typ": "roemisch",
+     "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Auf manchen Uhren steht IIII. Wie müsste es nach der Regel heißen?",
-     "niveau": 3,
      "loesung": "Nach der Regel heißt es IV. IIII ist auf Uhren aber üblich.",
-     "z": 2
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Kind schreibt für 99 die Zahl IC. Was ist falsch? Schreibe richtig.",
-     "niveau": 3,
      "loesung": "I darf nur vor V und X stehen. Richtig ist XCIX.",
-     "z": 2
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

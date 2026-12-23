@@ -409,6 +409,7 @@
      "anordnung": "oben",
      "lage": "unter",
      "zeilen": 1,
+     "wahlen": 3,
      "wortPos": "unten",
      "rahmen": true,
      "name": true,
@@ -454,7 +455,47 @@
       0.9649037181321717,
       0.5857314611761666,
       0.8223294140726325
-     ]
+     ],
+     "abl": {
+      "haus": [
+       "schal",
+       "baum",
+       "blume"
+      ],
+      "ball": [
+       "feder",
+       "baum",
+       "blume"
+      ],
+      "apfel": [
+       "schluessel",
+       "wolle",
+       "ball"
+      ],
+      "feder": [
+       "nest",
+       "apfel",
+       "vase"
+      ],
+      "vogel": [
+       "schal",
+       "schluessel",
+       "salat"
+      ],
+      "nest": [
+       "schal",
+       "vogel",
+       "schluessel"
+      ]
+     },
+     "pos": {
+      "haus": 0.024038592210377074,
+      "ball": 0.48203067784573606,
+      "apfel": 0.1527217452565195,
+      "feder": 0.4769260150529748,
+      "vogel": 0.3149855364789429,
+      "nest": 0.3263944055733824
+     }
     },
     {
      "anw": "Schreibe die Mehrzahl auf.",

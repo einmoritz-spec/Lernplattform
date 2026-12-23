@@ -394,35 +394,38 @@
    },
    "bs": [
     {
-     "typ": "ablesen",
      "anw": "Lies ab. Schreibe die Zahl auf.",
      "geraet": "thermo",
      "modus": "ablesen",
+     "n": 4,
      "items": [
       10,
       20,
       15,
       23
      ],
+     "typ": "ablesen",
      "niveau": 1
     },
     {
-     "typ": "ablesen",
      "anw": "Zeichne die Temperatur ein.",
      "geraet": "thermo",
      "modus": "einzeichnen",
+     "n": 4,
      "items": [
       5,
       18
      ],
+     "typ": "ablesen",
      "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Welches Thermometer oben zeigt am meisten an? Wie viel Grad mehr als das erste?",
+     "loesung": "Das vierte zeigt 23 Grad. Das sind 13 Grad mehr als beim ersten.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Das vierte zeigt 23 Grad. Das sind 13 Grad mehr als beim ersten."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -436,14 +439,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Wir vermuten: Wo zeigt das Thermometer mehr an?",
+     "loesung": "Offen. Zum Beispiel: in der Sonne.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Offen. Zum Beispiel: in der Sonne."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ort",
@@ -466,21 +469,27 @@
      "sp": 2,
      "kopf": true,
      "zh": 14,
-     "breiten": "gleich"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wo war es wärmer? Wie viel Grad ist der Unterschied?",
+     "loesung": "Offen. Meist zeigt das Thermometer in der Sonne mehr an. Der Unterschied ist die größere minus die kleinere Zahl.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Offen. Meist zeigt das Thermometer in der Sonne mehr an. Der Unterschied ist die größere minus die kleinere Zahl."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum misst man die Luft im Schatten? Schreibe mit „weil“.",
+     "loesung": "Weil die Sonne das Thermometer aufwärmt. Dann zeigt es mehr an, als die Luft hat.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Weil die Sonne das Thermometer aufwärmt. Dann zeigt es mehr an, als die Luft hat."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

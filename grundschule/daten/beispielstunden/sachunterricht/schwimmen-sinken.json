@@ -416,9 +416,17 @@
    },
    "bs": [
     {
-     "typ": "denkblasen",
+     "anw": "Lest, was die Kinder sagen. Was denkst du?",
+     "sym": [
+      "sprechen",
+      "schreiben"
+     ],
      "thema": "schiff",
-     "zeilen": true
+     "frage": "Warum fliegt der Drachen?",
+     "aussagen": "Der Wind trägt ihn.\nDie Schnur hält ihn oben.\nEr ist leichter als Luft.\nDie Sonne zieht ihn hoch.",
+     "richtig": 1,
+     "zeilen": true,
+     "typ": "denkblasen"
     }
    ]
   },
@@ -432,8 +440,13 @@
    },
    "bs": [
     {
-     "typ": "knetboot",
-     "boote": 3
+     "anw": "Baut, zählt und verändert.",
+     "sym": [
+      "forschen",
+      "zeichnen"
+     ],
+     "boote": 3,
+     "typ": "knetboot"
     }
    ]
   },
@@ -447,31 +460,47 @@
    },
    "bs": [
     {
-     "typ": "lueckentext",
      "anw": "Setze die passenden Wörter ein.",
      "text": "Wir haben aus der Knete eine Kugel gemacht. Die Kugel [sinkt]. Aus derselben Knete haben wir ein Boot geformt. Das Boot [schwimmt]. Das Boot braucht mehr [Platz] im Wasser. Es drückt [mehr] Wasser weg als die Kugel. Deshalb steigt der Wasserstand beim Boot [höher].",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      1,
+      0,
+      4,
+      2,
+      3
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie sah dein bestes Boot aus? Zeichne oder schreibe.",
+     "loesung": "Zum Beispiel: Es hatte einen breiten Boden und hohe Ränder.",
      "niveau": 1,
      "z": 3,
-     "loesung": "Zum Beispiel: Es hatte einen breiten Boden und hohe Ränder."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Schiff aus Eisen ist sehr schwer. Warum schwimmt es trotzdem?",
+     "loesung": "Es ist hohl und drückt so viel Wasser weg, dass das Wasser es tragen kann.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Es ist hohl und drückt so viel Wasser weg, dass das Wasser es tragen kann."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Eine Porzellandose mit Deckel ist voller Luft und sinkt. Was sagt das über die Idee mit der Luft?",
+     "loesung": "Luft allein reicht nicht. Die Dose ist für das Wasser, das sie wegdrückt, zu schwer.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Luft allein reicht nicht. Die Dose ist für das Wasser, das sie wegdrückt, zu schwer."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

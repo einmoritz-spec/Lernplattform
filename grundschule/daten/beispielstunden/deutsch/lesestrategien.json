@@ -422,7 +422,6 @@
    },
    "bs": [
     {
-     "typ": "lesetext",
      "anw": "Lies den Text. Beantworte die Fragen und schreibe die Zeile dazu.",
      "text": "wasser",
      "niveaus": [
@@ -432,7 +431,11 @@
      ],
      "nummern": true,
      "zeigeNiveau": true,
-     "zeilen": 3
+     "zeilen": 3,
+     "titel": "Mein Text",
+     "eigenText": "",
+     "eigenFragen": "★ Wer …? = \n★★ Warum …? = \n★★★ Was meinst du …? =",
+     "typ": "lesetext"
     }
    ]
   },
@@ -446,12 +449,12 @@
    },
    "bs": [
     {
-     "typ": "reflexion",
+     "farbe": "beige",
      "sp": 2,
      "hoehe": 62,
      "linien": false,
-     "farbe": "beige",
-     "text": "Vorhersagen: Ich vermute, im nächsten Abschnitt geht es um …\nFragen: Meine Frage an euch ist: Wer? Was? Wo? Warum? …\nKlären: Ein Wort oder Satz ist mir unklar: … Ich glaube, es bedeutet …\nZusammenfassen: In diesem Abschnitt geht es darum, dass …"
+     "text": "Vorhersagen: Ich vermute, im nächsten Abschnitt geht es um …\nFragen: Meine Frage an euch ist: Wer? Was? Wo? Warum? …\nKlären: Ein Wort oder Satz ist mir unklar: … Ich glaube, es bedeutet …\nZusammenfassen: In diesem Abschnitt geht es darum, dass …",
+     "typ": "reflexion"
     }
    ]
   },
@@ -465,8 +468,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Schreibe nach jedem Abschnitt auf.",
      "zellen": [
       [
        "Abschnitt",
@@ -492,15 +493,22 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "breiten": "gleich",
      "zh": 26,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Schreibe nach jedem Abschnitt auf.",
      "senk": "oben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Diese Aufgabe fiel uns leicht oder schwer, weil …",
+     "loesung": "Zum Beispiel: Zusammenfassen war schwer, weil viel Wichtiges im Abschnitt stand.",
+     "niveau": 0,
      "z": 3,
-     "loesung": "Zum Beispiel: Zusammenfassen war schwer, weil viel Wichtiges im Abschnitt stand."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

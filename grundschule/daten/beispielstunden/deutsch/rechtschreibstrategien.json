@@ -312,11 +312,14 @@
    },
    "bs": [
     {
-     "typ": "rechtschreibung",
      "anw": "Verlängere. Setze den Buchstaben ein.",
      "modus": "verlaengern",
      "text": "Hund = Hunde\nBerg = Berge\nZelt = Zelte\nKorb = Körbe\nWald = Wälder\nZug = Züge",
      "n": 6,
+     "sp": 2,
+     "zeilen": 3,
+     "wafarb": true,
+     "typ": "rechtschreibung",
      "beweis": true,
      "form": "nomen",
      "reihe": [
@@ -329,11 +332,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Finde ein eigenes Wort. Verlängere es.",
+     "loesung": "Zum Beispiel: Rad, viele Räder.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: Rad, viele Räder."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -347,18 +351,24 @@
    },
    "bs": [
     {
-     "typ": "wortzerlegen",
      "anw": "Zerlege, verlängere und setze ein.",
+     "sym": [
+      "schreiben"
+     ],
      "text": "Han[d] + tuch = Hände\nBer[g] + weg = Berge\nWal[d] + weg = Wälder",
-     "frage": false
+     "frage": false,
+     "typ": "wortzerlegen"
     },
     {
-     "typ": "rechtschreibung",
      "anw": "Verlängere. Setze den Buchstaben ein.",
      "modus": "verlaengern",
-     "form": "verb",
      "text": "er fra[g]t = fragen\nsie zei[g]t = zeigen\ndu schie[b]st = schieben",
      "n": 3,
+     "sp": 2,
+     "zeilen": 3,
+     "wafarb": true,
+     "typ": "rechtschreibung",
+     "form": "verb",
      "beweis": true,
      "reihe": [
       0,

@@ -394,18 +394,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Forscherfrage:** Ist totes Holz wirklich Abfall? Schau genau. Die Tiere bleiben beim Holz."
+     "text": "**Forscherfrage:** Ist totes Holz wirklich Abfall? Schau genau. Die Tiere bleiben beim Holz.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
-     "zl": 6,
-     "sp": 3,
-     "kopf": true,
-     "breiten": "inhalt",
-     "align": "mitte",
-     "zh": 11,
-     "farbe": "gruen",
      "zellen": [
       [
        "Das suche ich",
@@ -437,29 +432,40 @@
        "○",
        "○"
       ]
-     ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male deinen Fund.",
+     "loesung": "Zum Beispiel Löcher im Holz, ein Pilz, eine Spinne oder ein Käfer",
      "niveau": 1,
      "z": 6,
      "lin": "0",
-     "loesung": "Zum Beispiel Löcher im Holz, ein Pilz, eine Spinne oder ein Käfer"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie sieht das alte Holz aus und wie fühlt es sich an? Beschreibe in einem Satz.",
+     "loesung": "Zum Beispiel: Das Holz ist weich, krümelig und hat viele Löcher.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: Das Holz ist weich, krümelig und hat viele Löcher."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum leben so viele Tiere in diesem Holz? Vermute.",
+     "loesung": "Zum Beispiel: Sie finden dort ein Versteck, eine Wohnung oder einen Platz zum Brüten.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zum Beispiel: Sie finden dort ein Versteck, eine Wohnung oder einen Platz zum Brüten."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -473,53 +479,212 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So bauen wir",
+     "text": "1. Der Haufen steht am Rand des Gartens.\n2. Unten dicke Äste, oben Reisig. Nichts darf rollen.\n3. Höchstens 1 Meter hoch.\n4. Nur Erwachsene sägen und schneiden.",
      "stil": "merk",
-     "text": "1. Der Haufen steht am Rand des Gartens.\n2. Unten dicke Äste, oben Reisig. Nichts darf rollen.\n3. Höchstens 1 Meter hoch.\n4. Nur Erwachsene sägen und schneiden."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bildwort",
      "anw": "Wer kann totes Holz nutzen? Schreibe die Namen.",
+     "sym": [
+      "verbinden"
+     ],
      "satz": "sb-nuetzlinge-alle",
      "modus": "beschriften",
+     "n": 2,
      "items": [
       "schulgarten/fibel/spinne",
       "schulgarten/fibel/igel"
      ],
-     "n": 2,
-     "spalten": "2",
+     "fest": false,
+     "artikel": false,
      "speicher": true,
+     "luecken": "vokale",
+     "kart": "paare",
      "gr": 18,
-     "lin": "4"
+     "gross": "normal",
+     "spalten": "2",
+     "anordnung": "oben",
+     "lage": "unter",
+     "zeilen": 1,
+     "wahlen": 3,
+     "wortPos": "unten",
+     "rahmen": true,
+     "name": true,
+     "typ": "bildwort",
+     "lin": "4",
+     "mix": [
+      0.9581911201875177,
+      0.006413200773216388,
+      0.3695628970478544,
+      0.032168068018052276,
+      0.38841283962423045,
+      0.9190153676883914,
+      0.3500086658130398,
+      0.06119209333300524,
+      0.2168943078954909,
+      0.6706323283938678,
+      0.7810514233806566,
+      0.8322930931105322,
+      0.26981955368589094,
+      0.9386837042182135,
+      0.07318143128890409,
+      0.7224485544788835,
+      0.8642278630223341,
+      0.6739474310189298,
+      0.5126560651438758,
+      0.6503146536847585,
+      0.8762163476378187,
+      0.7685068655876626,
+      0.3636291287096626,
+      0.998529863056039,
+      0.4158019149655048,
+      0.014575611415207801,
+      0.3618009386830837,
+      0.5691705310183575,
+      0.9557692834215205,
+      0.8584084615369474,
+      0.760450166887358,
+      0.990750742584544,
+      0.8649802067473698,
+      0.2606736891435376,
+      0.26366819041808576,
+      0.39010109267729587,
+      0.9675573014170932,
+      0.4284147898571047,
+      0.7872071423932011,
+      0.7817265148403512
+     ],
+     "abl": {
+      "schulgarten/fibel/spinne": [
+       "schulgarten/fibel/schwalbenschwanz",
+       "schulgarten/fibel/assel",
+       "schulgarten/fibel/wespe"
+      ],
+      "schulgarten/fibel/igel": [
+       "schulgarten/fibel/kleiner-fuchs",
+       "schulgarten/fibel/schlupfwespe",
+       "schulgarten/fibel/zitronenfalter"
+      ]
+     },
+     "pos": {
+      "schulgarten/fibel/spinne": 0.3653540959269701,
+      "schulgarten/fibel/igel": 0.906508762881637
+     }
     },
     {
-     "typ": "bildwort",
      "anw": "Auch Vögel nutzen totes Holz. Wie heißen diese beiden?",
+     "sym": [
+      "verbinden"
+     ],
      "satz": "sb-voegel-gartenvoegel",
      "modus": "beschriften",
+     "n": 2,
      "items": [
       "schulgarten/fibel/rotkehlchen",
       "schulgarten/fibel/kohlmeise"
      ],
-     "n": 2,
-     "spalten": "2",
+     "fest": false,
+     "artikel": false,
      "speicher": true,
+     "luecken": "vokale",
+     "kart": "paare",
      "gr": 18,
-     "lin": "4"
+     "gross": "normal",
+     "spalten": "2",
+     "anordnung": "oben",
+     "lage": "unter",
+     "zeilen": 1,
+     "wahlen": 3,
+     "wortPos": "unten",
+     "rahmen": true,
+     "name": true,
+     "typ": "bildwort",
+     "lin": "4",
+     "mix": [
+      0.3006119277879382,
+      0.9840881673131304,
+      0.07146860181839965,
+      0.21496239878124146,
+      0.16790980339659167,
+      0.7794586423167214,
+      0.15515635446905374,
+      0.36920794921333855,
+      0.11195361953982363,
+      0.49576701390592814,
+      0.37740590101972504,
+      0.9897054283349449,
+      0.4625038704569423,
+      0.5985715791327761,
+      0.3042532962748249,
+      0.10571325587955649,
+      0.4392549679651364,
+      0.39847223655458075,
+      0.68972132653051,
+      0.900883542335654,
+      0.32775687661663144,
+      0.2550764999411649,
+      0.95597975478333,
+      0.9854586653484741,
+      0.5733111484003125,
+      0.020013027247207216,
+      0.024214633473041425,
+      0.5638265587564544,
+      0.3430341457234245,
+      0.8583840691910336,
+      0.5656175472949714,
+      0.10440246898904104,
+      0.42100594741922526,
+      0.9380445368894785,
+      0.6612851951517567,
+      0.5038086653560867,
+      0.571955456998086,
+      0.47179837607018704,
+      0.7722560238757816,
+      0.6197237747502053
+     ],
+     "abl": {
+      "schulgarten/fibel/rotkehlchen": [
+       "schulgarten/fibel/schwanzmeise",
+       "schulgarten/fibel/blaumeise",
+       "schulgarten/fibel/tannenmeise"
+      ],
+      "schulgarten/fibel/kohlmeise": [
+       "schulgarten/fibel/tannenmeise",
+       "schulgarten/fibel/rotkehlchen",
+       "schulgarten/fibel/weidenmeise"
+      ]
+     },
+     "pos": {
+      "schulgarten/fibel/rotkehlchen": 0.41511759931639014,
+      "schulgarten/fibel/kohlmeise": 0.298579892021799
+     }
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze ein.",
      "text": "Totes Holz ist kein [Abfall]. Es ist ein [Zuhause] für Pilze und viele [Tiere].",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      1,
+      0,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe einen Satz für euer Schild. Bitte Besucher, den Haufen in Ruhe zu lassen.",
+     "loesung": "Zum Beispiel: Hier wohnt jemand. Bitte nichts wegräumen.",
      "niveau": 3,
      "z": 1,
-     "loesung": "Zum Beispiel: Hier wohnt jemand. Bitte nichts wegräumen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

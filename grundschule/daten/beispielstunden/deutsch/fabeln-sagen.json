@@ -363,29 +363,45 @@
    },
    "bs": [
     {
-     "typ": "ordnen",
      "anw": "Die Sätze sind durcheinander. Lies alle und nummeriere sie von 1 bis 10.",
-     "geschichte": "loewe-maus"
+     "geschichte": "loewe-maus",
+     "text": "Ein Löwe lag im Gras und schlief.\nNun kroch eine Maus in das Fell des Löwen und weckte den König der Tiere.\nDer Löwe wurde böse, er schnappte sich die Maus mit seinen Tatzen.\nDie Maus sprach: „Lass mich am Leben, ich werde mich dafür erkenntlich zeigen.“\n„Da muss ich lachen“, entgegnete der Löwe.\nAber er verschonte das Nagetier und ließ es laufen.\nNach einigen Tagen hörte die Maus auf einmal, wie der Löwe brüllte.\nVerzweifelt war der Löwe gefangen in einem Netz, das ein Jäger ausgelegt hatte.\nSehr geschickt nagte die Maus am Netz, sodass der Löwe bald frei war.\nDer Herrscher der Tiere bedankte sich und verschwand.",
+     "typ": "ordnen",
+     "reihe": [
+      0,
+      1,
+      3,
+      4,
+      9,
+      2,
+      5,
+      8,
+      7,
+      6
+     ]
     },
     {
-     "typ": "kasten",
      "titel": "Wortspeicher",
      "text": "stark, klein, mächtig, geschickt, wütend, ängstlich, großzügig, dankbar, hilfsbereit",
-     "stil": "strich"
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie sind die Tiere? Schreibe zwei Wörter zum Löwen und zwei Wörter zur Maus.",
+     "loesung": "Löwe: stark, mächtig (auch wütend, großzügig, dankbar)\nMaus: klein, geschickt (auch hilfsbereit, dankbar)",
      "niveau": 1,
      "z": 2,
-     "loesung": "Löwe: stark, mächtig (auch wütend, großzügig, dankbar)\nMaus: klein, geschickt (auch hilfsbereit, dankbar)"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zu einem Wort die Nummer des Satzes, der es zeigt.",
+     "loesung": "Zum Beispiel: geschickt, Satz 9. Wütend, Satz 3.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: geschickt, Satz 9. Wütend, Satz 3."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -399,37 +415,41 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So prüfst du eine Lehre",
      "text": "Kommt ein Tier darin vor? Dann erzählt der Satz noch die Geschichte.\nGilt der Satz auch für uns Menschen? Dann kann es die Lehre sein.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "auswahl",
      "anw": "Welcher Satz ist die Lehre der Fabel? Kreuze an.",
      "text": "- Die Maus nagt das Netz durch und rettet den Löwen.\n+ Auch wer klein ist, kann einem Großen helfen.\n- Wer groß und stark ist, braucht niemals Hilfe.",
-     "nebeneinander": false
+     "nebeneinander": false,
+     "typ": "auswahl"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wann hat dir jemand geholfen, der kleiner oder jünger ist als du? Oder wann könnte das passieren?",
+     "loesung": "Zum Beispiel: Meine kleine Schwester hat meinen Radiergummi unter dem Schrank gefunden.",
      "niveau": 1,
      "z": 3,
-     "loesung": "Zum Beispiel: Meine kleine Schwester hat meinen Radiergummi unter dem Schrank gefunden."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Finde noch eine andere Lehre zu dieser Fabel. Darin darf kein Tier vorkommen.",
+     "loesung": "Zum Beispiel: Wenn du gut zu anderen bist, helfen sie dir vielleicht auch.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: Wenn du gut zu anderen bist, helfen sie dir vielleicht auch."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stimmt die Lehre „Auch wer klein ist, kann einem Großen helfen“ immer? Begründe mit „weil“.",
+     "loesung": "Zum Beispiel: Nicht immer, weil Kleine manche schweren Dinge nicht schaffen. Aber oft können sie mit etwas anderem helfen.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zum Beispiel: Nicht immer, weil Kleine manche schweren Dinge nicht schaffen. Aber oft können sie mit etwas anderem helfen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

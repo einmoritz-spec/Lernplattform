@@ -422,17 +422,21 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Welches Werkzeug ist für welches Futter am besten? Schreibe deine Vermutung.",
+     "loesung": "Ich vermute, dass die Pinzette am besten für die Würmer ist, weil sie spitz zugreift.",
+     "niveau": 0,
      "z": 3,
-     "loesung": "Ich vermute, dass die Pinzette am besten für die Würmer ist, weil sie spitz zugreift."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "Jede Runde dauert 20 Sekunden. Zähle die Stücke in deinem Becher."
+     "text": "Jede Runde dauert 20 Sekunden. Zähle die Stücke in deinem Becher.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Werkzeug",
@@ -468,23 +472,29 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 13,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Kreise in jeder Spalte die größte Zahl ein. Welches Werkzeug war wofür am besten?",
+     "loesung": "Zum Beispiel: Löffel für Reiskörner, Pinzette für Würmer, Sieb für Futter im Wasser.",
      "niveau": 1,
      "z": 3,
-     "loesung": "Zum Beispiel: Löffel für Reiskörner, Pinzette für Würmer, Sieb für Futter im Wasser."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Gibt es ein Werkzeug, das für alles gut ist? Begründe.",
+     "loesung": "Nein. Jedes Werkzeug ist nur für manches Futter gut, weil seine Form nicht zu allem passt.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Nein. Jedes Werkzeug ist nur für manches Futter gut, weil seine Form nicht zu allem passt."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -498,11 +508,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Rotkehlchen:** Sein spitzer Schnabel spießt Würmer und Beeren auf.\n**Stieglitz:** Mit seinem kegelförmigen Schnabel holt er verborgene Samen heraus.\n**Blaumeise:** Sie frisst Insekten und Sämereien. Ihr Schnabel ist kurz und kräftig.\n**Neuntöter:** Sein scharfer, gekrümmter Schnabel zerteilt Beute.\n**Grünspecht:** Er stochert mit seinem starken Schnabel in Ameisenhaufen."
+     "text": "**Rotkehlchen:** Sein spitzer Schnabel spießt Würmer und Beeren auf.\n**Stieglitz:** Mit seinem kegelförmigen Schnabel holt er verborgene Samen heraus.\n**Blaumeise:** Sie frisst Insekten und Sämereien. Ihr Schnabel ist kurz und kräftig.\n**Neuntöter:** Sein scharfer, gekrümmter Schnabel zerteilt Beute.\n**Grünspecht:** Er stochert mit seinem starken Schnabel in Ameisenhaufen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "zuordnen",
      "anw": "Lies oben nach. Verbinde jeden Vogel mit dem Namen seines Schnabels.",
      "text": "Rotkehlchen = Pinzetten-Schnabel\nStieglitz = Finken-Schnabel\nBlaumeise = Kompakt-Schnabel\nNeuntöter = Haken-Schnabel\nGrünspecht = Meißelschnabel",
      "reihe": [
@@ -511,28 +523,32 @@
       0,
       1,
       3
-     ]
+     ],
+     "typ": "zuordnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welches Werkzeug aus dem Versuch passt am besten zum Schnabel des Rotkehlchens?",
+     "loesung": "Die Pinzette, denn beide sind spitz.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Die Pinzette, denn beide sind spitz."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wähle einen Vogel. Warum passt sein Schnabel zu seinem Futter?",
+     "loesung": "Zum Beispiel: Der Schnabel des Neuntöters passt, weil er gekrümmt und scharf ist. Damit kann er Beute festhalten und zerteilen.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Zum Beispiel: Der Schnabel des Neuntöters passt, weil er gekrümmt und scharf ist. Damit kann er Beute festhalten und zerteilen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche zwei Schnäbel. Was ist verschieden und warum?",
+     "loesung": "Zum Beispiel: Der Pinzetten-Schnabel ist dünn und spitz, der Meißelschnabel stark. Der Grünspecht stochert damit im Boden.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zum Beispiel: Der Pinzetten-Schnabel ist dünn und spitz, der Meißelschnabel stark. Der Grünspecht stochert damit im Boden."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

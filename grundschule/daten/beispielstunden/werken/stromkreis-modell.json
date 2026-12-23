@@ -474,38 +474,47 @@
    },
    "bs": [
     {
-     "typ": "stromkreis",
      "anw": "Wie heißen die Schaltzeichen? Schreibe die Namen auf.",
-     "modus": "zeichen"
+     "modus": "zeichen",
+     "n": 4,
+     "items": [],
+     "hoch": 60,
+     "typ": "stromkreis",
+     "lin": "4"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20380%20205%22%20width%3D%22380%22%20height%3D%22205%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cline%20x1%3D%2260%22%20y1%3D%2240%22%20x2%3D%22150%22%20y2%3D%2240%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2240%22%20r%3D%224%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22150%22%20y1%3D%2240%22%20x2%3D%22188%22%20y2%3D%2218%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22195%22%20cy%3D%2240%22%20r%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22199%22%20y1%3D%2240%22%20x2%3D%22300%22%20y2%3D%2240%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22300%22%20y1%3D%2240%22%20x2%3D%22300%22%20y2%3D%2282%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22100%22%20r%3D%2218%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22287.3%22%20y1%3D%2287.3%22%20x2%3D%22312.7%22%20y2%3D%22112.7%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22287.3%22%20y1%3D%22112.7%22%20x2%3D%22312.7%22%20y2%3D%2287.3%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22300%22%20y1%3D%22118%22%20x2%3D%22300%22%20y2%3D%22170%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22300%22%20y1%3D%22170%22%20x2%3D%2260%22%20y2%3D%22170%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2260%22%20y1%3D%22170%22%20x2%3D%2260%22%20y2%3D%22112%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2260%22%20y1%3D%2240%22%20x2%3D%2260%22%20y2%3D%2296%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2238%22%20y1%3D%2296%22%20x2%3D%2282%22%20y2%3D%2296%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2248%22%20y1%3D%22112%22%20x2%3D%2272%22%20y2%3D%22112%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20/%3E%3Ctext%20x%3D%2228%22%20y%3D%2292%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3E%2B%3C/text%3E%3Ctext%20x%3D%2228%22%20y%3D%22124%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3E%E2%88%92%3C/text%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%22142%22%20r%3D%2213%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%2217%22%20y%3D%22147%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E1%3C/text%3E%3Ccircle%20cx%3D%22172%22%20cy%3D%2270%22%20r%3D%2213%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22172%22%20y%3D%2275%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E2%3C/text%3E%3Ccircle%20cx%3D%22348%22%20cy%3D%22100%22%20r%3D%2213%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22348%22%20y%3D%22105%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E3%3C/text%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%22191%22%20r%3D%2213%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22180%22%20y%3D%22196%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E4%3C/text%3E%3C/svg%3E",
      "ratio": 0.5395,
      "breite": 50,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Der Schaltplan der Schatztruhe"
+     "unter": "Der Schaltplan der Schatztruhe",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Bauteile stecken hinter den Nummern 1 bis 4?",
      "loesung": "1 Batterie, 2 Schalter, 3 Lampe, 4 Leitung",
      "niveau": 1,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Leuchtet die Lampe so, wie der Plan gezeichnet ist? Begründe.",
      "loesung": "Nein. Der Schalter ist offen, der Kreis ist nicht geschlossen.",
      "niveau": 2,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "stromkreis",
      "anw": "Zeichne deinen Schaltplan, bei dem die Lampe leuchtet. Für Profis: zwei Lampen.",
      "modus": "zeichnen",
-     "hoch": 40
+     "n": 4,
+     "items": [],
+     "hoch": 40,
+     "typ": "stromkreis",
+     "lin": "4"
     }
    ]
   },
@@ -519,13 +528,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Prüfweg",
      "text": "Schalter zu? Lampe fest? Metall blank? Weg von Pol zu Pol? Batterie tauschen.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Station",
@@ -556,11 +565,14 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
+     "zh": 6,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 6
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "stromkreis",
      "anw": "Leuchtet die Lampe? Kreuze an.",
      "modus": "leuchtet",
      "n": 4,
@@ -578,19 +590,23 @@
       {
        "schalter": "keiner"
       }
-     ]
+     ],
+     "hoch": 60,
+     "typ": "stromkreis",
+     "lin": "4"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erkläre für b) oder c), was du ändern musst.",
      "loesung": "b: Den Schalter schließen. c: Die Lücke mit einer Leitung schließen.",
      "niveau": 2,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "Fehler finden:",
-     "art": "sterne"
+     "art": "sterne",
+     "typ": "selbst"
     }
    ]
   }

@@ -410,8 +410,12 @@
    },
    "bs": [
     {
-     "typ": "vonoben",
-     "teil": "alle"
+     "anw": "Wie sieht das von oben aus? Zeichne.",
+     "sym": [
+      "zeichnen"
+     ],
+     "teil": "alle",
+     "typ": "vonoben"
     }
    ]
   },
@@ -425,21 +429,23 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Stellt die Klötze auf. Fahrt herum. Nehmt die Klötze weg. Erklärt eure Zeichen.",
+     "loesung": "",
      "niveau": 1,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22700%22%20height%3D%22530%22%20viewBox%3D%220%200%20700%20530%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22694%22%20height%3D%22520%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%223%22%20/%3E%3Ctext%20x%3D%22350%22%20y%3D%2240%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20%3EHier%20stellt%20ihr%20eure%20Kl%C3%B6tze%20auf.%3C/text%3E%3Crect%20x%3D%223%22%20y%3D%22523%22%20width%3D%22694%22%20height%3D%220.1%22%20rx%3D%220%22%20fill%3D%22none%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22290%22%20y%3D%22509%22%20width%3D%22120%22%20height%3D%2214%22%20rx%3D%222%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Ctext%20x%3D%22350%22%20y%3D%22498%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20%3EHier%20sitze%20ich.%3C/text%3E%3C/svg%3E",
      "ratio": 0.7571,
      "breite": 100,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Mein Zeichen",
@@ -469,7 +475,8 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -483,26 +490,29 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Kreise den Plan ein, der zum Bauplatz passt.",
+     "loesung": "Plan B passt.",
      "niveau": 2,
      "z": 0,
-     "loesung": "Plan B passt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22750%22%20height%3D%22450%22%20viewBox%3D%220%200%20750%20450%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Ctext%20x%3D%2210%22%20y%3D%2228%22%20font-size%3D%2226%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3ESo%20steht%20der%20Bauplatz%3A%3C/text%3E%3Cpath%20d%3D%22M150.0%20230.0%20L380.0%20230.0%20L451.5%20158.5%20L221.5%20158.5%20Z%22%20fill%3D%22%23efece4%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M208.5%20191.5%20L258.5%20191.5%20L258.5%20141.5%20L208.5%20141.5%20Z%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M258.5%20191.5%20L286.0%20164.0%20L286.0%20114.0%20L258.5%20141.5%20Z%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M208.5%20141.5%20L258.5%20141.5%20L286.0%20114.0%20L236.0%20114.0%20Z%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M305.5%20180.5%20V118.5%20H353.5%20V180.5%20A24%2011%200%200%201%20305.5%20180.5%20Z%22%20fill%3D%22%237ea6e0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cellipse%20cx%3D%22329.5%22%20cy%3D%22118.5%22%20rx%3D%2224%22%20ry%3D%2211%22%20fill%3D%22%23b8d0f0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M288.2%20221.8%20L368.2%20221.8%20L368.2%20199.8%20L288.2%20199.8%20Z%22%20fill%3D%22%238ccf8f%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M368.2%20221.8%20L384.8%20205.2%20L384.8%20183.2%20L368.2%20199.8%20Z%22%20fill%3D%22%238ccf8f%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M288.2%20199.8%20L368.2%20199.8%20L384.8%20183.2%20L304.8%20183.2%20Z%22%20fill%3D%22%238ccf8f%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Crect%20x%3D%2210%22%20y%3D%22270%22%20width%3D%22230%22%20height%3D%22130%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22125%22%20y%3D%22435%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EA%3C/text%3E%3Crect%20x%3D%2230%22%20y%3D%22280%22%20width%3D%2250%22%20height%3D%2250%22%20rx%3D%222%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22140%22%20y%3D%22355%22%20width%3D%2280%22%20height%3D%2230%22%20rx%3D%222%22%20fill%3D%22%238ccf8f%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22116%22%20y%3D%22280%22%20width%3D%2248%22%20height%3D%2270%22%20rx%3D%222%22%20fill%3D%22%237ea6e0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Cellipse%20cx%3D%22140%22%20cy%3D%22280%22%20rx%3D%2224%22%20ry%3D%228%22%20fill%3D%22%23b8d0f0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22260%22%20y%3D%22270%22%20width%3D%22230%22%20height%3D%22130%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22375%22%20y%3D%22435%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EB%3C/text%3E%3Crect%20x%3D%22280%22%20y%3D%22280%22%20width%3D%2250%22%20height%3D%2250%22%20rx%3D%222%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22390%22%20y%3D%22355%22%20width%3D%2280%22%20height%3D%2230%22%20rx%3D%222%22%20fill%3D%22%238ccf8f%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22310%22%20r%3D%2224%22%20fill%3D%22%237ea6e0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22510%22%20y%3D%22270%22%20width%3D%22230%22%20height%3D%22130%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22625%22%20y%3D%22435%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EC%3C/text%3E%3Crect%20x%3D%22670%22%20y%3D%22280%22%20width%3D%2250%22%20height%3D%2250%22%20rx%3D%222%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22530%22%20y%3D%22355%22%20width%3D%2280%22%20height%3D%2230%22%20rx%3D%222%22%20fill%3D%22%238ccf8f%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%22610%22%20cy%3D%22310%22%20r%3D%2224%22%20fill%3D%22%237ea6e0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 94,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist bei den anderen Plänen falsch?",
+     "loesung": "Bei A sieht man die Dose von der Seite. Bei C sind links und rechts vertauscht.",
      "niveau": 3,
      "z": 3,
      "lin": "4",
-     "loesung": "Bei A sieht man die Dose von der Seite. Bei C sind links und rechts vertauscht."
+     "typ": "aufgabe"
     }
    ]
   }

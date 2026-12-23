@@ -314,13 +314,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Das ist Familie Sommer",
+     "text": "**Mama** arbeitet im Krankenhaus. Sie kommt um 17 Uhr.\n**Papa** backt früh in der Bäckerei. Um 13 Uhr ist er zu Hause.\n**Lena** ist 8 Jahre alt. **Ben** ist 4 Jahre alt.\nWarum? **Z** = hat Zeit · **K** = kann das · **G** = ist gerecht",
      "stil": "info",
-     "text": "**Mama** arbeitet im Krankenhaus. Sie kommt um 17 Uhr.\n**Papa** backt früh in der Bäckerei. Um 13 Uhr ist er zu Hause.\n**Lena** ist 8 Jahre alt. **Ben** ist 4 Jahre alt.\nWarum? **Z** = hat Zeit · **K** = kann das · **G** = ist gerecht"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Aufgabe",
@@ -372,19 +372,24 @@
      "sp": 3,
      "kopf": true,
      "zh": 8,
-     "breiten": "gleich"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mama kommt heute erst um 19 Uhr. Was ändert ihr? Schreibe einen Satz.",
+     "loesung": "Papa kocht das Abendessen, weil er am Nachmittag Zeit hat.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Papa kocht das Abendessen, weil er am Nachmittag Zeit hat."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "Ich kann meine Gründe sagen:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   }

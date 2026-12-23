@@ -421,13 +421,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So prüfst du",
      "text": "**Ohr:** Bewege die Probe neben dem Ohr. Raschelt sie, klingt sie dumpf oder klopft sie?\n**Hände:** Biege vorsichtig. Biegt sie sich leicht, federt sie oder knickt sie?",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Probe",
@@ -475,17 +475,21 @@
      "zl": 7,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
-     "breiten": "gleich",
      "zh": 15,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Probe G ist Wellpappe. Biege sie längs und quer zu den Rillen. Was merkst du?",
+     "loesung": "In eine Richtung lässt sie sich leicht biegen, in die andere Richtung nur schwer.",
      "niveau": 3,
      "z": 2,
-     "loesung": "In eine Richtung lässt sie sich leicht biegen, in die andere Richtung nur schwer."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -499,39 +503,42 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Merke",
      "text": "**Papier** ist leicht und dünn.\n**Karton** ist fester und federt.\n**Pappe** ist dick und am schwersten.",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "zuordnen",
      "anw": "Verbinde: Was nimmst du wofür?",
      "text": "Papierflieger = Papier\nGlückwunschkarte = Karton\nBuchdeckel = Pappe",
      "reihe": [
       1,
       2,
       0
-     ]
+     ],
+     "typ": "zuordnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für mein Tischkärtchen nehme ich …, weil …",
+     "loesung": "Ich nehme Karton, weil er sich falten lässt und stehen bleibt.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Ich nehme Karton, weil er sich falten lässt und stehen bleibt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum passt die dicke Pappe nicht für dein Kärtchen?",
+     "loesung": "Die dicke Pappe lässt sich kaum falten, sie knickt oder bricht.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Die dicke Pappe lässt sich kaum falten, sie knickt oder bricht."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut steht mein Kärtchen:",
-     "art": "sterne"
+     "art": "sterne",
+     "typ": "selbst"
     }
    ]
   }

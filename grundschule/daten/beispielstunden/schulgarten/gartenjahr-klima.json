@@ -338,20 +338,20 @@
    },
    "bs": [
     {
-     "typ": "wortkarten",
      "woerter": "Die Hasel blüht\nDie Forsythie blüht\nDer Apfelbaum blüht\nDer Holunder blüht\nFrühe Äpfel sind reif\nDie Eicheln sind reif\nDie Blätter werden bunt\nAlle Bäume sind kahl",
      "art": "karte",
      "proZeile": 2,
      "artikel": false,
-     "groesse": 1.3
+     "groesse": 1.3,
+     "typ": "wortkarten"
     },
     {
-     "typ": "wortkarten",
      "woerter": "Salat säen\ngießen und ernten\nLaub aufschichten\nSamen sortieren",
      "art": "karte",
      "proZeile": 2,
      "artikel": false,
-     "groesse": 1.3
+     "groesse": 1.3,
+     "typ": "wortkarten"
     }
    ]
   },
@@ -365,13 +365,10 @@
    },
    "bs": [
     {
-     "typ": "gruppen",
      "anw": "Zu welcher Jahreszeit gehört das Zeichen? Kreuze an.",
      "vorlage": "eigen",
      "modus": "tabelle",
      "n": 6,
-     "eigenSpalten": "Frühling, Sommer, Herbst, Winter",
-     "eigenItems": "Die Hasel blüht = 1\nDer Apfelbaum blüht = 1\nDer Holunder blüht = 2\nFrühe Äpfel sind reif = 2\nDie Blätter werden bunt = 3\nAlle Bäume sind kahl = 4",
      "items": [
       [
        "Der Holunder blüht",
@@ -397,28 +394,35 @@
        "Frühe Äpfel sind reif",
        1
       ]
-     ]
+     ],
+     "eigenSpalten": "Frühling, Sommer, Herbst, Winter",
+     "eigenItems": "Die Hasel blüht = 1\nDer Apfelbaum blüht = 1\nDer Holunder blüht = 2\nFrühe Äpfel sind reif = 2\nDie Blätter werden bunt = 3\nAlle Bäume sind kahl = 4",
+     "typ": "gruppen",
+     "lin": "4"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male oder schreibe: Was macht die Gärtnerin im Frühling?",
+     "loesung": "Zum Beispiel: Salat säen",
      "niveau": 1,
      "z": 1,
-     "loesung": "Zum Beispiel: Salat säen"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Hasel blüht noch nicht. Ist es im Garten schon Frühling? Warum?",
+     "loesung": "Nein, erst mit der Haselblüte.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Nein, erst mit der Haselblüte."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "In den Bergen blühen die Pflanzen später. Was bedeutet das für die Gärtnerin?",
+     "loesung": "Sie beginnt später.",
      "niveau": 3,
      "z": 1,
-     "loesung": "Sie beginnt später."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -432,18 +436,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schaut jede Woche nach. Schreibt oder malt, was ihr seht."
+     "text": "Schaut jede Woche nach. Schreibt oder malt, was ihr seht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
-     "zl": 7,
-     "sp": 3,
-     "kopf": true,
-     "breiten": "gleich",
-     "align": "mitte",
-     "zh": 26,
-     "farbe": "gruen",
      "zellen": [
       [
        "Datum",
@@ -480,7 +479,16 @@
        "",
        ""
       ]
-     ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 26,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle"
     }
    ]
   }

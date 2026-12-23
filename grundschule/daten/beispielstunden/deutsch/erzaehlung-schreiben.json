@@ -446,17 +446,22 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Eines Abends steht eine Tür offen, die sonst immer zu ist.** In deiner Geschichte kommen vor: **Taschenlampe**, **Geräusch**, **Schlüssel**."
+     "text": "**Eines Abends steht eine Tür offen, die sonst immer zu ist.** In deiner Geschichte kommen vor: **Taschenlampe**, **Geräusch**, **Schlüssel**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20170%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2217%22%3E%0A%3Cpath%20d%3D%22M20%20140%20C120%20138%20160%20125%20220%20108%20C280%2090%20300%2075%20350%2028%20C360%2018%20375%2018%20385%2030%20C430%2085%20470%20120%20580%20130%22%20fill%3D%22none%22%20stroke%3D%22%23c62828%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%0A%3Ccircle%20cx%3D%2260%22%20cy%3D%22139%22%20r%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23c62828%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22220%22%20cy%3D%22108%22%20r%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23c62828%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22368%22%20cy%3D%2220%22%20r%3D%2212%22%20fill%3D%22%23c62828%22/%3E%3Ccircle%20cx%3D%22530%22%20cy%3D%22128%22%20r%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23c62828%22%20stroke-width%3D%223%22/%3E%0A%3Ctext%20x%3D%2218%22%20y%3D%22165%22%3E1%20Einleitung%3C/text%3E%3Ctext%20x%3D%22162%22%20y%3D%2288%22%3E2%20Es%20beginnt%3C/text%3E%3Ctext%20x%3D%22388%22%20y%3D%2222%22%20font-weight%3D%22bold%22%3E3%20H%C3%B6hepunkt%3C/text%3E%3Ctext%20x%3D%22490%22%20y%3D%22163%22%3E4%20Schluss%3C/text%3E%3C/svg%3E",
      "ratio": 0.283,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Teil und Frage",
@@ -486,15 +491,21 @@
      "zl": 6,
      "sp": 2,
      "kopf": true,
-     "senk": "oben",
-     "zh": 19
+     "zh": 19,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde eine falsche Spur: Die Lesenden denken zuerst an etwas anderes.",
+     "loesung": "Zum Beispiel: Ein Kratzen klingt wie ein Einbrecher, aber es ist nur die Katze.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Ein Kratzen klingt wie ein Einbrecher, aber es ist nur die Katze."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -508,25 +519,32 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Zeitlupe am Höhepunkt",
      "text": "**Ich sah** …  **Ich hörte** …  **Ich fühlte** …  **Ich dachte** …  „ …“, **flüsterte ich**.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Satzanfänge und Wörter",
      "text": "Zuerst · Auf einmal · Plötzlich · Vorsichtig · Da · Endlich · Zum Schluss\nschleichen · lauschen · rascheln · zittern · dunkel · kalt · kratzen · mein Herz klopfte",
-     "stil": "strich"
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "text",
-     "text": "Schreibe zuerst deine Überschrift. Erzähle dann in der Vergangenheit."
+     "text": "Schreibe zuerst deine Überschrift. Erzähle dann in der Vergangenheit.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "linien",
      "z": 40,
-     "lin": "4"
+     "lin": "4",
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
     }
    ]
   },
@@ -540,30 +558,37 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Unterstreiche deinen Höhepunkt. Kreise die Zeitlupen-Wörter ein: sah, hörte, fühlte, dachte, sagte.",
+     "loesung": "Unterstrichen ist die spannendste Stelle mit den Zeitlupen-Wörtern.",
      "niveau": 1,
      "z": 0,
-     "loesung": "Unterstrichen ist die spannendste Stelle mit den Zeitlupen-Wörtern."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "schreibplan",
      "anw": "Prüfe den Text mit der Textlupe.",
      "art": "textlupe",
+     "thema": "",
+     "wort": "HERBST",
+     "zeilen": 8,
+     "hilfen": true,
      "lupe": [
       "ueberschrift",
       "anfaenge",
       "reihenfolge",
       "woerter",
       "gelesen"
-     ]
+     ],
+     "wortspeicher": "",
+     "typ": "schreibplan"
     },
     {
-     "typ": "aufgabe",
      "anw": "Füge am Höhepunkt einen Vergleich oder wörtliche Rede ein.",
+     "loesung": "Zum Beispiel: Es war so still wie in einer Höhle. „Wer ist da?“, rief ich.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: Es war so still wie in einer Höhle. „Wer ist da?“, rief ich."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

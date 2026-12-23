@@ -448,18 +448,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Forscherfrage:** Was braucht ein Kressesamen zum Keimen? Keimen heißt: Eine kleine Wurzel kommt heraus."
+     "text": "**Forscherfrage:** Was braucht ein Kressesamen zum Keimen? Keimen heißt: Eine kleine Wurzel kommt heraus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
-     "zl": 5,
-     "sp": 4,
-     "kopf": true,
-     "breiten": "gleich",
-     "align": "mitte",
-     "zh": 13,
-     "farbe": "gruen",
      "zellen": [
       [
        "Becher",
@@ -491,20 +486,41 @@
        "ja  /  nein",
        "[keine oder wenige]"
       ]
-     ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 13,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne einen gekeimten Samen aus Becher A.",
+     "loesung": "Samen mit kleiner weißer Wurzel",
+     "niveau": 0,
      "z": 5,
      "lin": "0",
-     "loesung": "Samen mit kleiner weißer Wurzel"
+     "typ": "aufgabe"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze ein.",
      "text": "Ein Samen braucht zum Keimen [Wasser], [Wärme] und [Luft].",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      2,
+      1,
+      0
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     }
    ]
   },
@@ -518,37 +534,42 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Mia legt Samen auf trockene Watte ans warme Fenster. Was fehlt?",
+     "loesung": "Es fehlt das Wasser.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Es fehlt das Wasser."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ben legt 10 Samen auf nasse Watte. Nur 3 keimen. Was macht er beim Säen im Beet?",
+     "loesung": "Er sät dichter oder besorgt neue Samen.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Er sät dichter oder besorgt neue Samen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Tim sagt: „Ohne Erde keimt kein Samen.“ Stimmt das? Begründe.",
+     "loesung": "Nein. In Becher A haben Samen auf nasser Watte gekeimt, ganz ohne Erde.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Nein. In Becher A haben Samen auf nasser Watte gekeimt, ganz ohne Erde."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "ueberschrift",
-     "text": "Mein Keimtagebuch"
+     "text": "Mein Keimtagebuch",
+     "stufe": "1",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "beobachtung",
      "anw": "Schau an den nächsten Tagen nach deinem Becher.",
      "art": "frei",
-     "eigenSp": "Tag, Mein Becher, Das sehe ich",
+     "n": 3,
      "tage": "frei",
-     "n": 3
+     "eigenSp": "Tag, Mein Becher, Das sehe ich",
+     "typ": "beobachtung"
     }
    ]
   },
@@ -561,14 +582,14 @@
    },
    "bs": [
     {
-     "typ": "stationskarte",
      "nr": 1,
      "titel": "Unsere vier Becher",
      "auftrag": "1. Jedes Kind nimmt einen Becher: A, B, C oder D.\n2. Lege Watte hinein.\n3. Zähle 10 Samen ab und lege sie auf die Watte.\n4. A und C: Mach die Watte nass.\nB: Die Watte bleibt trocken.\nD: Gieße viel Wasser ein.\n5. Schreibe Buchstabe, Datum und Kresse auf das Schild.\n6. C kommt in den Kühlschrank.\nA, B und D kommen unter den Karton.\n7. Wasche deine Hände.",
      "material": "Becher, Watte, Samen, Wasser",
      "sozial": "gruppe",
      "zeit": 18,
-     "hoehe": "ganz"
+     "hoehe": "ganz",
+     "typ": "stationskarte"
     }
    ]
   }

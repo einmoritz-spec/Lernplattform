@@ -292,20 +292,26 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Großer Punkt: viel Obst von hier. Kleiner Punkt: wenig Obst von hier."
+     "text": "Großer Punkt: viel Obst von hier. Kleiner Punkt: wenig Obst von hier.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/saison/obstkalender.webp",
      "ratio": 0.508,
      "breite": 100,
      "align": "mitte",
-     "unter": "Obst- und Gemüsekalender, BZfE (CC BY-NC-SA 4.0)"
+     "rahmen": false,
+     "unter": "Obst- und Gemüsekalender, BZfE (CC BY-NC-SA 4.0)",
+     "typ": "bild"
     },
     {
-     "typ": "saisonkalender",
      "anw": "In welchen Monaten ist das Angebot groß oder sehr groß? Male die Kästchen an.",
+     "sym": [
+      "malen"
+     ],
      "art": "obst",
      "stufe": "viel",
      "n": 4,
@@ -315,6 +321,8 @@
       "Kirschen, süß",
       "Pflaumen, Zwetschgen"
      ],
+     "fest": false,
+     "typ": "saisonkalender",
      "_items": [
       "Äpfel",
       "Erdbeeren",
@@ -324,11 +332,12 @@
      "_sig": "[\"obst\",4]"
     },
     {
-     "typ": "aufgabe",
      "anw": "Im Januar gibt es von hier vor allem …",
+     "loesung": "Äpfel aus dem Lager, auch wenige Birnen.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Äpfel aus dem Lager, auch wenige Birnen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -342,31 +351,36 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Du planst im Januar einen Obstsalat. Schreibe auf, was hineinkommt.",
+     "loesung": "Äpfel, Birnen, Nüsse",
      "niveau": 1,
      "z": 3,
-     "loesung": "Äpfel, Birnen, Nüsse"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Du möchtest eine Zutat von weit her. Nimmst du Banane oder Mango? Begründe.",
+     "loesung": "Die Banane. Sie kommt mit dem Schiff. Die Mango wird geflogen, das ist schlecht für das Klima.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Die Banane. Sie kommt mit dem Schiff. Die Mango wird geflogen, das ist schlecht für das Klima."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Im Laden liegen im Januar Erdbeeren. Würdest du sie kaufen? Nenne zwei Gründe.",
+     "loesung": "Eher nicht. Draußen wachsen bei uns jetzt keine. Sie kommen von weit her oder brauchen ein beheiztes Gewächshaus. Lieber Obst von hier aus dem Lager.",
      "niveau": 3,
      "z": 4,
-     "loesung": "Eher nicht. Draußen wachsen bei uns jetzt keine. Sie kommen von weit her oder brauchen ein beheiztes Gewächshaus. Lieber Obst von hier aus dem Lager."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ich kaufe im Sommer …",
+     "loesung": "zum Beispiel Erdbeeren, Kirschen oder Pflaumen aus der Nähe",
+     "niveau": 0,
      "z": 2,
-     "loesung": "zum Beispiel Erdbeeren, Kirschen oder Pflaumen aus der Nähe"
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

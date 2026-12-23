@@ -455,11 +455,12 @@
    },
    "bs": [
     {
-     "typ": "modellblatt",
      "anw": "",
      "sym": [],
      "thema": "regen",
-     "pruefen": true
+     "frage": "Wohin geht das Wasser beim Wäschetrocknen?",
+     "pruefen": true,
+     "typ": "modellblatt"
     }
    ]
   },
@@ -473,43 +474,49 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Was siehst du unter der Folie? Schreibe auf.",
+     "loesung": "Die Folie beschlägt. Unter den Eiswürfeln hängen Tropfen, die wieder nach unten fallen.",
      "niveau": 0,
      "z": 2,
-     "loesung": "Die Folie beschlägt. Unter den Eiswürfeln hängen Tropfen, die wieder nach unten fallen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kreislauf",
      "anw": "Beschrifte den Kreislauf.",
      "vorlage": "wasser",
      "modus": "beschriften",
      "wortspeicher": true,
      "mitte": true,
-     "titelText": "Wasser",
+     "farbig": true,
      "farbe": "blau",
-     "lin": "4"
+     "mix": [],
+     "lin": "4",
+     "typ": "kreislauf",
+     "titelText": "Wasser"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das Wasser im Versuch verdunstet. Wo ist es dann?",
+     "loesung": "Es ist als unsichtbarer Wasserdampf in der Luft unter der Folie.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Es ist als unsichtbarer Wasserdampf in der Luft unter der Folie."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum bilden sich die Tropfen unter den Eiswürfeln?",
+     "loesung": "Dort ist die Folie kalt. Der Wasserdampf kühlt ab und wird wieder flüssig.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Dort ist die Folie kalt. Der Wasserdampf kühlt ab und wird wieder flüssig."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Regentropfen fällt auf eine Wiese. Beschreibe zwei Wege, die er nehmen kann.",
+     "loesung": "Zum Beispiel: Er verdunstet wieder. Oder er versickert, wird Grundwasser und fließt über eine Quelle in den Bach.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zum Beispiel: Er verdunstet wieder. Oder er versickert, wird Grundwasser und fließt über eine Quelle in den Bach."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

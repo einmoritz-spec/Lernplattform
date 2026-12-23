@@ -298,25 +298,52 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Vier Arten zu klettern",
+     "text": "**Winder** wickeln sich mit dem Stängel um eine Stütze.\n**Ranker** greifen mit dünnen Ranken zu.\n**Haftkletterer** halten sich mit Haftwurzeln oder Haftscheiben an der Wand fest.\n**Spreizklimmer** haken sich mit Stacheln ein.",
      "stil": "info",
-     "text": "**Winder** wickeln sich mit dem Stängel um eine Stütze.\n**Ranker** greifen mit dünnen Ranken zu.\n**Haftkletterer** halten sich mit Haftwurzeln oder Haftscheiben an der Wand fest.\n**Spreizklimmer** haken sich mit Stacheln ein."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "klettern",
-     "modus": "bild",
      "anw": "Schreibe unter jedes Foto, womit sich die Pflanze festhält.",
+     "sym": [
+      "schreiben"
+     ],
+     "modus": "bild",
+     "n": 4,
      "items": [
       "Waldrebe",
       "Kletterrose",
       "Jungfernrebe",
       "Kletterhortensie"
      ],
-     "n": 4,
+     "fest": true,
      "pro": 2,
      "speicher": true,
-     "fest": true
+     "korr": false,
+     "erste": false,
+     "loesText": true,
+     "typ": "klettern",
+     "perm": [
+      1,
+      0,
+      2,
+      3
+     ],
+     "perm2": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "_items": [
+      "Waldrebe",
+      "Kletterrose",
+      "Jungfernrebe",
+      "Kletterhortensie"
+     ],
+     "_n": 4,
+     "_sig": "[[\"Waldrebe\",\"Kletterrose\",\"Jungfernrebe\",\"Kletterhortensie\"],\"bild\",4,true]"
     }
    ]
   },
@@ -330,14 +357,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "zl": 5,
-     "sp": 5,
-     "kopf": true,
-     "breiten": "inhalt",
-     "align": "mitte",
-     "zh": 11,
-     "farbe": "gruen",
      "zellen": [
       [
        "Pflanze und so klettert sie",
@@ -374,28 +393,40 @@
        "",
        "[x]"
       ]
-     ]
+     ],
+     "zl": 5,
+     "sp": 5,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wähle eine Pflanze aus der Tabelle. Begründe, warum ihre Kletterhilfe passt.",
+     "loesung": "Die Erbse braucht Draht, weil sie mit Ranken dünne Dinge greift.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Die Erbse braucht Draht, weil sie mit Ranken dünne Dinge greift."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ben will eine Stangenbohne an einer glatten Wand ziehen. Was fehlt ihr? Erkläre.",
+     "loesung": "Sie braucht eine Stange zum Umwickeln. An der glatten Wand findet sie nichts zum Festhalten.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Sie braucht eine Stange zum Umwickeln. An der glatten Wand findet sie nichts zum Festhalten."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Plane für eine Wand oder einen Zaun an unserer Schule: Welche Kletterpflanze? Welche Kletterhilfe? Warum?",
+     "loesung": "Zum Beispiel: Erbsen am Zaun, sie greifen mit ihren Ranken in die Latten. Jede begründete Lösung zählt.",
      "niveau": 3,
      "z": 4,
-     "loesung": "Zum Beispiel: Erbsen am Zaun, sie greifen mit ihren Ranken in die Latten. Jede begründete Lösung zählt."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

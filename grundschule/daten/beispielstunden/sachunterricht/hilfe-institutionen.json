@@ -397,40 +397,44 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Feuerwehr",
+     "text": "Du rufst sie mit der **112**. Sie hilft bei **Bränden, Unfällen und Überschwemmungen**.\nSie **pumpt** nach starkem Regen **Keller aus** und **holt auch Tiere** aus Gefahr.\n★ Ihre Aufgaben heißen Retten, Löschen, Bergen, Schützen. In der freiwilligen Feuerwehr helfen Menschen mit anderen Berufen, meist ohne Lohn.",
      "stil": "info",
-     "text": "Du rufst sie mit der **112**. Sie hilft bei **Bränden, Unfällen und Überschwemmungen**.\nSie **pumpt** nach starkem Regen **Keller aus** und **holt auch Tiere** aus Gefahr.\n★ Ihre Aufgaben heißen Retten, Löschen, Bergen, Schützen. In der freiwilligen Feuerwehr helfen Menschen mit anderen Berufen, meist ohne Lohn."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Polizei",
+     "text": "Du rufst sie mit der **110**. Sie sorgt für **Sicherheit und Ordnung**.\nSie **wehrt Gefahren ab**, **schützt Menschen** und **verfolgt Straftaten**.\n★ Am häufigsten triffst du die Schutz- und Verkehrspolizei. Auf dem Wasser ist die Wasserschutzpolizei zuständig.",
      "stil": "info",
-     "text": "Du rufst sie mit der **110**. Sie sorgt für **Sicherheit und Ordnung**.\nSie **wehrt Gefahren ab**, **schützt Menschen** und **verfolgt Straftaten**.\n★ Am häufigsten triffst du die Schutz- und Verkehrspolizei. Auf dem Wasser ist die Wasserschutzpolizei zuständig."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Technisches Hilfswerk (THW)",
+     "text": "Das THW hilft **mit Technik** bei **Katastrophen**.\nEs kann zum Beispiel für **sauberes Trinkwasser** sorgen.\n★ Fast alle Helfenden machen ehrenamtlich mit, also ohne Lohn. In die THW-Jugend kann man ab 10 Jahren.",
      "stil": "info",
-     "text": "Das THW hilft **mit Technik** bei **Katastrophen**.\nEs kann zum Beispiel für **sauberes Trinkwasser** sorgen.\n★ Fast alle Helfenden machen ehrenamtlich mit, also ohne Lohn. In die THW-Jugend kann man ab 10 Jahren."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "Rettungsdienst und DLRG",
+     "text": "Der **Rettungsdienst** kommt mit der **112**. Er **versorgt Verletzte und Kranke** und bringt sie ins Krankenhaus.\nDie **DLRG** kennt sich **mit Wasser** aus. Sie **rettet Menschen aus dem Wasser**.\n★ Die DLRG bringt Menschen auch das Schwimmen bei. Das DRK ist eine Hilfsorganisation und fährt auch Rettungsdienst.",
      "stil": "info",
-     "text": "Der **Rettungsdienst** kommt mit der **112**. Er **versorgt Verletzte und Kranke** und bringt sie ins Krankenhaus.\nDie **DLRG** kennt sich **mit Wasser** aus. Sie **rettet Menschen aus dem Wasser**.\n★ Die DLRG bringt Menschen auch das Schwimmen bei. Das DRK ist eine Hilfsorganisation und fährt auch Rettungsdienst."
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -444,12 +448,12 @@
    },
    "bs": [
     {
-     "typ": "ueberschrift",
      "text": "Unsere Fachleute",
-     "stufe": "3"
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Organisation",
@@ -481,24 +485,29 @@
      "sp": 3,
      "kopf": true,
      "zh": 32,
-     "breiten": "gleich"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "ueberschrift",
      "text": "Der Einsatzplan",
-     "stufe": "3"
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "kasten",
      "titel": "Diese Helfenden gibt es",
+     "text": "Feuerwehr · Polizei · THW · Rettungsdienst · DLRG",
      "stil": "tipp",
-     "text": "Feuerwehr · Polizei · THW · Rettungsdienst · DLRG"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Meldung",
@@ -540,21 +549,27 @@
      "sp": 3,
      "kopf": true,
      "zh": 15,
-     "breiten": "gleich"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Meldung braucht zwei Helfende? Begründe.",
+     "loesung": "Meldung 3: Die DLRG holt den Mann aus dem Wasser, der Rettungsdienst versorgt ihn.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Meldung 3: Die DLRG holt den Mann aus dem Wasser, der Rettungsdienst versorgt ihn."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum legen Helfende schon vor einem Unglück fest, wer was macht?",
+     "loesung": "So weiß im Notfall jeder sofort, was er tun muss, und es geht schneller.",
      "niveau": 3,
      "z": 2,
-     "loesung": "So weiß im Notfall jeder sofort, was er tun muss, und es geht schneller."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -416,24 +416,26 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht eine Stichwortkarte",
      "text": "Keine ganzen Sätze, nur Stichwörter.\nGroß und deutlich schreiben.\nBeispiel: Name: Ben. Gießen: sonntags.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "wortkarten",
      "woerter": "Anfang: Mein Thema\nTeil 1: Das mache ich\nTeil 2: Das mag ich\nSchluss: Mein Tipp",
      "art": "kartei",
      "proZeile": 2,
      "artikel": false,
-     "groesse": 1.4
+     "groesse": 1.4,
+     "typ": "wortkarten"
     },
     {
-     "typ": "kasten",
      "titel": "Satzanfänge für deinen Vortrag",
      "text": "Mein Thema ist …\nIch mache das, weil …\nAm liebsten mag ich …\nMein Tipp für euch ist …",
-     "stil": "strich"
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -447,33 +449,37 @@
    },
    "bs": [
     {
-     "typ": "bewertung",
      "thema": "eigen",
      "form": "check",
      "punkte": false,
      "name": false,
+     "spalten": 12,
+     "typ": "bewertung",
      "text": "Blick | Du hast die Zuhörer angeschaut.\nStimme | Du hast laut und deutlich gesprochen.\nSätze | Du hast in ganzen Sätzen gesprochen.\nAufbau | Es gab einen Anfang und einen Schluss."
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine Frage auf, die du danach stellst.",
+     "loesung": "Zum Beispiel: Wie oft machst du das?",
      "niveau": 1,
      "z": 2,
-     "loesung": "Zum Beispiel: Wie oft machst du das?"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mir hat gefallen, dass …",
+     "loesung": "Zum Beispiel: du uns angeschaut hast.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Zum Beispiel: du uns angeschaut hast."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Tipp: … Nenne eine Stelle aus dem Vortrag.",
+     "loesung": "Zum Beispiel: Sprich beim Schluss etwas langsamer.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: Sprich beim Schluss etwas langsamer."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

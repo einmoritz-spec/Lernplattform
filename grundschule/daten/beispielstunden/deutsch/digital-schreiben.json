@@ -329,13 +329,12 @@
    },
    "bs": [
     {
-     "typ": "fehlertext",
      "anw": "Der Text „Am Mehr“ hat Fehler. Verbessere ihn am Gerät. Trage hier jeden Fehler ein.",
      "text": "Am {Mehr|Meer}\nAm Montag sind wir mit dem Bus an die Ostsee {gefaren|gefahren}. Am {Strant|Strand} war es windig. Dann {viel|fiel} mein Rucksack ins Wasser. Frau Schiwek hat gelacht. Am Nachmittag haben wir {muscheln|Muscheln} gesammelt. „Ihr {seit|seid} die beste Klasse!“, sagte sie.",
-     "anzahl": true
+     "anzahl": true,
+     "typ": "fehlertext"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wort mit Fehler",
@@ -381,7 +380,12 @@
      "zl": 8,
      "sp": 3,
      "kopf": true,
-     "zh": 15
+     "zh": 15,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -395,36 +399,40 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht es am Gerät",
      "text": "1 Öffne „Am Mehr“. Tippe oder klicke mit rechts auf ein markiertes Wort.\n2 Lies alle Vorschläge. Entscheide selbst.\n3 Falsch gewählt? Drücke „Rückgängig“.\n4 Lies den ganzen Text noch einmal.\n5 Speichere unter deinem Namen.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ich muss den Text selbst lesen, weil …",
+     "loesung": "Zum Beispiel: weil das Programm Mehr und viel nicht als Fehler erkennt.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Zum Beispiel: weil das Programm Mehr und viel nicht als Fehler erkennt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Manche Programme markieren den Namen „Schiwek“. Ist er dann falsch? Begründe.",
+     "loesung": "Zum Beispiel: Nein. Das Programm kennt den Namen nur nicht.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: Nein. Das Programm kennt den Namen nur nicht."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe einen eigenen Satz mit einem Fehler, den das Programm nicht findet. Lass dein Partnerkind suchen.",
+     "loesung": "Zum Beispiel: Wir singen ein schönes Lid. (richtig: Lied)",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Wir singen ein schönes Lid. (richtig: Lied)"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "Ich prüfe jeden Vorschlag:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   }

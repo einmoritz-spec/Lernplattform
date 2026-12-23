@@ -364,12 +364,14 @@
    },
    "bs": [
     {
-     "typ": "rechenstrich",
      "anw": "Rechne erst die leichtere Aufgabe. Springe am Rechenstrich.",
-     "niveau": 1,
      "modus": "leer",
+     "op": "+",
+     "bis": "100",
      "strategie": "hilfs",
      "n": 2,
+     "typ": "rechenstrich",
+     "niveau": 1,
      "eigenAn": true,
      "items": [
       {
@@ -387,12 +389,14 @@
      ]
     },
     {
-     "typ": "rechenstrich",
      "anw": "Noch weiter. Springe erst zu weit und dann zurück.",
-     "niveau": 2,
      "modus": "leer",
+     "op": "+",
+     "bis": "100",
      "strategie": "hilfs",
      "n": 1,
+     "typ": "rechenstrich",
+     "niveau": 2,
      "eigenAn": true,
      "items": [
       {
@@ -404,13 +408,14 @@
      ]
     },
     {
-     "typ": "rechenstrich",
      "anw": "Jetzt minus. Überlege: In welche Richtung musst du zurück?",
-     "niveau": 3,
      "modus": "leer",
      "op": "−",
+     "bis": "100",
      "strategie": "hilfs",
      "n": 1,
+     "typ": "rechenstrich",
+     "niveau": 3,
      "eigenAn": true,
      "items": [
       {
@@ -422,10 +427,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum musst du bei 38 + 19 am Ende 1 wegnehmen?",
+     "loesung": "Ich bin 20 gesprungen, es sollten aber nur 19 sein.",
+     "niveau": 0,
      "z": 1,
-     "loesung": "Ich bin 20 gesprungen, es sollten aber nur 19 sein."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -445,25 +452,29 @@
    },
    "bs": [
     {
-     "typ": "wortkarten",
      "woerter": "38 + 19, 38 + 20, 45 + 29, 32 + 14, 27 + 49, 53 + 22, 66 + 18",
+     "art": "karte",
      "proZeile": 2,
      "artikel": false,
-     "groesse": 3
+     "groesse": 3,
+     "typ": "wortkarten"
     },
     {
-     "typ": "wortkarten",
      "woerter": "hilft, hilft nicht so gut",
+     "art": "karte",
      "proZeile": 2,
      "artikel": false,
-     "groesse": 2
+     "groesse": 2,
+     "typ": "wortkarten"
     },
     {
-     "typ": "merkplakat",
      "titel": "Merke",
      "text": "Fast ein Zehner? Erst den **ganzen Zehner** dazu, dann **das Zuviel wieder weg**.",
      "beispiel": "38 + 19: 38 + 20 = 58 und 58 − 1 = 57",
-     "hoehe": "inhalt"
+     "symbol": "merken",
+     "farbe": "gelb",
+     "hoehe": "inhalt",
+     "typ": "merkplakat"
     }
    ]
   }

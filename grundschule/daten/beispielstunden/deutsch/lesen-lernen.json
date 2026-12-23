@@ -382,12 +382,12 @@
    },
    "bs": [
     {
-     "typ": "wortkarten",
      "woerter": "Ma, ma, La, Li, mo, Sa, la, mi, O, Ni, na, so",
      "art": "karte",
      "proZeile": 3,
      "artikel": false,
-     "groesse": 3.6
+     "groesse": 3.6,
+     "typ": "wortkarten"
     }
    ]
   },
@@ -401,14 +401,13 @@
    },
    "bs": [
     {
-     "typ": "silben",
      "anw": "Lies die Wörter in Silben.",
      "text": "Ma|ma  O|ma  La|ma\nLi|mo  Ni|na  Sa|la|mi",
      "art": "boegen",
-     "gr": "riesig"
+     "gr": "riesig",
+     "typ": "silben"
     },
     {
-     "typ": "lesemal",
      "anw": "Lies das Wort. Male.",
      "modus": "malen",
      "n": 4,
@@ -417,7 +416,8 @@
       "Salami",
       "Limo",
       "Oma"
-     ]
+     ],
+     "typ": "lesemal"
     }
    ]
   },
@@ -431,7 +431,6 @@
    },
    "bs": [
     {
-     "typ": "lesemal",
      "anw": "Lies den Satz. Male.",
      "modus": "malen",
      "n": 4,
@@ -440,7 +439,8 @@
       "Oma isst Salami.",
       "Mimi ist am Ast.",
       "Toni malt Lama Lola."
-     ]
+     ],
+     "typ": "lesemal"
     }
    ]
   }

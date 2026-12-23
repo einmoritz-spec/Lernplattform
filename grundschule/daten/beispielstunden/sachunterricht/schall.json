@@ -417,11 +417,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Probiere. Schau und fühle. Dann halte fest."
+     "text": "Probiere. Schau und fühle. Dann halte fest.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Station",
@@ -453,15 +455,20 @@
      "sp": 3,
      "kopf": true,
      "zh": 23,
+     "align": "links",
      "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "mitte"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist an allen Stationen gleich? Schreibe.",
-     "z": 3,
+     "loesung": "Überall schwingt etwas. Halte ich es fest, ist der Ton weg.",
      "niveau": 0,
-     "loesung": "Überall schwingt etwas. Halte ich es fest, ist der Ton weg."
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -475,7 +482,6 @@
    },
    "bs": [
     {
-     "typ": "wasschwingt",
      "anw": "Was schwingt? Verbinde.",
      "sym": [
       "verbinden"
@@ -489,6 +495,10 @@
       "Xylofon",
       "Flöte"
      ],
+     "fest": false,
+     "rohr": false,
+     "quelle": true,
+     "typ": "wasschwingt",
      "mix": [
       0.61,
       0.2,
@@ -510,25 +520,28 @@
      "_sig": "[[\"Gitarre\",\"Trommel\",\"Triangel\",\"Xylofon\",\"Flöte\"],5,false,false]"
     },
     {
-     "typ": "aufgabe",
      "anw": "Du zupfst ein Gummi und hältst es dann fest. Was hörst du? Warum?",
+     "loesung": "Der Ton ist weg, weil das Gummi nicht mehr schwingt.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Der Ton ist weg, weil das Gummi nicht mehr schwingt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Auf einer Trommel liegt Reis. Du schlägst zu. Was passiert? Warum?",
+     "loesung": "Die Körner hüpfen, weil das Trommelfell schwingt.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Die Körner hüpfen, weil das Trommelfell schwingt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Tim sagt: „Der Ton kommt, weil ich haue.“ Erkläre es genauer.",
+     "loesung": "Durch das Hauen fängt etwas an zu schwingen. Erst das Schwingen macht den Ton.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Durch das Hauen fängt etwas an zu schwingen. Erst das Schwingen macht den Ton."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

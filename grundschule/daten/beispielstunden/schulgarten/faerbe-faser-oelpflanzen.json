@@ -314,18 +314,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Quetsche jede Probe in ihr Feld und verreibe sie. Prüfe nach dem Trocknen noch einmal."
+     "text": "Quetsche jede Probe in ihr Feld und verreibe sie. Prüfe nach dem Trocknen noch einmal.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
-     "zl": 6,
-     "sp": 4,
-     "kopf": true,
-     "kopfSp": true,
-     "zh": 32,
-     "align": "mitte",
-     "farbe": "gelb",
      "zellen": [
       [
        "Probe",
@@ -363,7 +358,17 @@
        "",
        "[verschwunden]"
       ]
-     ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 32,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gelb",
+     "typ": "tabelle",
+     "kopfSp": true
     }
    ]
   },
@@ -377,39 +382,44 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/faerbe/saat-lein-blueten.webp",
      "ratio": 0.6,
      "breite": 45,
      "align": "mitte",
-     "unter": "Blühender Saat-Lein"
+     "rahmen": false,
+     "unter": "Blühender Saat-Lein",
+     "typ": "bild"
     },
     {
-     "typ": "kasten",
      "titel": "Merke",
+     "text": "Aus 5 kg Sonnenblumenkernen gibt es höchstens 1 Liter Öl.",
      "stil": "merk",
-     "text": "Aus 5 kg Sonnenblumenkernen gibt es höchstens 1 Liter Öl."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viel Öl gibt es höchstens aus 10 kg Kernen? Rechne.",
+     "loesung": "10 kg sind 2-mal 5 kg. Es gibt höchstens 2 Liter Öl.",
      "niveau": 1,
      "z": 2,
-     "loesung": "10 kg sind 2-mal 5 kg. Es gibt höchstens 2 Liter Öl."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Beschreibe: Woran erkennst du den Fettfleck?",
+     "loesung": "Er bleibt nach dem Trocknen und ist durchscheinend.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Er bleibt nach dem Trocknen und ist durchscheinend."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Profis: Wie viele Kilogramm Kerne braucht man mindestens für einen halben Liter Öl?",
+     "loesung": "Man braucht mindestens 2 kg 500 g.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Man braucht mindestens 2 kg 500 g."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

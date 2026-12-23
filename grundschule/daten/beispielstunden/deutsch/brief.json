@@ -443,16 +443,23 @@
    },
    "bs": [
     {
-     "typ": "briefanrede",
-     "anw": "Was passt zu wem? Schreibe auf."
+     "anw": "Was passt zu wem? Schreibe auf.",
+     "sym": [
+      "schreiben"
+     ],
+     "typ": "briefanrede"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "brieffehler",
      "anw": "Lies den Brief.",
-     "brief": "privat"
+     "sym": [
+      "lesen",
+      "schreiben"
+     ],
+     "brief": "privat",
+     "typ": "brieffehler"
     }
    ]
   },
@@ -466,24 +473,38 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Satzanfänge",
      "text": "Ich schreibe dir, weil … · Ich wünsche mir … · Ich möchte dir erzählen, dass … · Kannst du …? · Können Sie …?",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "schreibplan",
      "anw": "Schreibe deinen Brief.",
      "art": "brief",
-     "lin": "4",
+     "thema": "",
+     "wort": "HERBST",
      "zeilen": 6,
-     "wortspeicher": "Liebe, Lieber, Sehr geehrte, Liebe Grüße, Mit freundlichen Grüßen, Antwort"
+     "hilfen": true,
+     "lupe": [
+      "ueberschrift",
+      "anfaenge",
+      "reihenfolge",
+      "woerter",
+      "zeichen",
+      "gross",
+      "gelesen"
+     ],
+     "wortspeicher": "Liebe, Lieber, Sehr geehrte, Liebe Grüße, Mit freundlichen Grüßen, Antwort",
+     "typ": "schreibplan",
+     "lin": "4"
     },
     {
-     "typ": "kasten",
      "titel": "Prüfe deinen Brief",
      "text": "☐ Ort und Datum stehen oben rechts.\n☐ Nach der Anrede steht ein Komma, dann geht es klein weiter.\n☐ du oder Sie passt zur Person.\n☐ Nach dem Gruß steht kein Komma, darunter mein Name.",
-     "stil": "strich"
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -497,9 +518,12 @@
    },
    "bs": [
     {
-     "typ": "briefumschlag",
      "anw": "Beschrifte den Briefumschlag.",
-     "adressen": "mia"
+     "sym": [
+      "schreiben"
+     ],
+     "adressen": "mia",
+     "typ": "briefumschlag"
     }
    ]
   }

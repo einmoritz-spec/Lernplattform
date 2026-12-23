@@ -424,69 +424,70 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht jeder Schritt",
      "text": "Ecke genau anlegen, festhalten, mit dem **Falzbein** flach und mehrmals über den Knick streichen.\nGestrichelte Linie: Hier entsteht eine **Talfalte**.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpolygon%20points%3D%22150.0%2C10.0%20230.0%2C90.0%20150.0%2C170.0%2070.0%2C90.0%22%20fill%3D%22%23fde3a0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M70.0%2090.0L230.0%2090.0%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223.2%22%20stroke-dasharray%3D%229%206%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M150.0%20162.0Q212.0%2091.0%20155.3%2026.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%223.4%22%20fill%3D%22none%22/%3E%3Cpolygon%20points%3D%22150.0%2C20.0%20164.5%2C25.9%20153.9%2C35.1%22%20fill%3D%22%23d1492e%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2215%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%2227%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E1%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 82,
      "align": "mitte",
      "rahmen": false,
      "unter": "Bunte Seite nach unten. Falte die untere Ecke genau auf die obere Ecke.",
+     "typ": "bild",
      "bf": 0.5
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpolygon%20points%3D%2225.0%2C155.0%20275.0%2C155.0%20150.0%2C30.0%22%20fill%3D%22%23fde3a0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M171.4%20155.0L201.8%2081.8%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223.2%22%20stroke-dasharray%3D%229%206%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M271.0%20151.0Q159.3%20181.3%20104.3%2088.7%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%223.4%22%20fill%3D%22none%22/%3E%3Cpolygon%20points%3D%22100.2%2C81.8%20113.4%2C90.2%20101.4%2C97.4%22%20fill%3D%22%23d1492e%22/%3E%3Ccircle%20cx%3D%2298.2%22%20cy%3D%2281.8%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2215%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%2227%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E2%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 82,
      "align": "mitte",
      "rahmen": false,
      "unter": "Falte die rechte Ecke zum Punkt links. Die neue Kante oben liegt gerade.",
+     "typ": "bild",
      "bf": 0.5
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpolygon%20points%3D%2225.0%2C155.0%20171.4%2C155.0%20201.8%2C81.8%20150.0%2C30.0%22%20fill%3D%22%23fde3a0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpolygon%20points%3D%22171.4%2C155.0%20201.8%2C81.8%2098.2%2C81.8%22%20fill%3D%22%23f6d77a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M128.6%20155.0L98.2%2081.8%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223.2%22%20stroke-dasharray%3D%229%206%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M29.0%20151.0Q140.7%20181.3%20195.7%2088.7%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%223.4%22%20fill%3D%22none%22/%3E%3Cpolygon%20points%3D%22199.8%2C81.8%20198.6%2C97.4%20186.6%2C90.2%22%20fill%3D%22%23d1492e%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2215%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%2227%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E3%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 82,
      "align": "mitte",
      "rahmen": false,
      "unter": "Falte die linke Ecke auf die andere Seite.",
+     "typ": "bild",
      "bf": 0.5
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpolygon%20points%3D%22128.6%2C155.0%20171.4%2C155.0%20201.8%2C81.8%20150.0%2C30.0%2098.2%2C81.8%22%20fill%3D%22%23fde3a0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpolygon%20points%3D%22171.4%2C155.0%20201.8%2C81.8%2098.2%2C81.8%22%20fill%3D%22%23f6d77a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpolygon%20points%3D%22128.6%2C155.0%2098.2%2C81.8%20201.8%2C81.8%22%20fill%3D%22%23f6d77a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M98.2%2081.8L201.8%2081.8%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223.2%22%20stroke-dasharray%3D%229%206%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M150.0%2035.0Q116.0%2078.8%20145.1%20116.2%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%223.4%22%20fill%3D%22none%22/%3E%3Cpolygon%20points%3D%22150.0%2C122.5%20135.9%2C115.7%20146.9%2C107.2%22%20fill%3D%22%23d1492e%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2215%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%2227%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E4%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 82,
      "align": "mitte",
      "rahmen": false,
      "unter": "Falte oben nur das vordere Blatt nach unten.",
+     "typ": "bild",
      "bf": 0.5
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpolygon%20points%3D%22128.6%2C155.0%20171.4%2C155.0%20201.8%2C81.8%20150.0%2C30.0%2098.2%2C81.8%22%20fill%3D%22%23fde3a0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M98.2%2081.8L201.8%2081.8%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223.2%22%20stroke-dasharray%3D%229%206%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M150.0%2035.0Q116.0%2078.8%20145.1%20116.2%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%223.4%22%20fill%3D%22none%22/%3E%3Cpolygon%20points%3D%22150.0%2C122.5%20135.9%2C115.7%20146.9%2C107.2%22%20fill%3D%22%23d1492e%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2215%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%2227%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E5%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 82,
      "align": "mitte",
      "rahmen": false,
      "unter": "Dreh alles um. Falte das zweite Blatt nach unten.",
+     "typ": "bild",
      "bf": 0.5
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpolygon%20points%3D%22128.6%2C155.0%20171.4%2C155.0%20201.8%2C81.8%2098.2%2C81.8%22%20fill%3D%22%23f6d77a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cellipse%20cx%3D%22150%22%20cy%3D%2281.8%22%20rx%3D%2251.8%22%20ry%3D%2214%22%20fill%3D%22%23c99a2e%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22/%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%2279.8%22%20r%3D%229%22%20fill%3D%22%234f8fe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22152%22%20cy%3D%2283.8%22%20r%3D%229%22%20fill%3D%22%234f8fe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22172%22%20cy%3D%2278.8%22%20r%3D%229%22%20fill%3D%22%234f8fe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2215%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%2227%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E6%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 82,
      "align": "mitte",
      "rahmen": false,
      "unter": "Drück den Becher oben auf. Fertig ist dein Schatzbecher!",
+     "typ": "bild",
      "bf": 0.5
     }
    ]
@@ -501,23 +502,23 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/werken/falten.svg",
      "ratio": 0.6667,
      "breite": 36,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Knick mit der Hand und Knick mit dem Falzbein: Was ist anders?",
+     "loesung": "Der Knick mit dem Falzbein ist scharf und glatt. Der Knick mit der Hand ist weicher und steht mehr auf.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Der Knick mit dem Falzbein ist scharf und glatt. Der Knick mit der Hand ist weicher und steht mehr auf."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüfe deinen Becher",
@@ -543,27 +544,33 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
+     "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 10
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe einen Tipp für das nächste Falten.",
+     "loesung": "Zum Beispiel: Halte das Papier fest, bevor du mit dem Falzbein streichst.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Zum Beispiel: Halte das Papier fest, bevor du mit dem Falzbein streichst."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Falte einen kleinen Becher. In welchen passt mehr? Warum?",
+     "loesung": "In den großen Becher, weil sein Quadrat größer war.",
      "niveau": 3,
      "z": 1,
-     "loesung": "In den großen Becher, weil sein Quadrat größer war."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut kann ich mit dem Falzbein falzen:",
-     "art": "sterne"
+     "art": "sterne",
+     "typ": "selbst"
     }
    ]
   }

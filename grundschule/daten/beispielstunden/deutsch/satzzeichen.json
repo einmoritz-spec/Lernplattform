@@ -416,24 +416,30 @@
    },
    "bs": [
     {
-     "typ": "markieren",
      "anw": "Unterstreiche das Gesprochene blau und den Begleitsatz grün.",
+     "text": "[g:Lea fragt:] „[b:Kommst du mit?]“\n„[b:Nein, ich habe keine Lust!]“, [g:ruft Tim.]\n[g:Mama sagt:] „[b:Dann gehe ich allein.]“\n„[b:Warte auf mich!]“, [g:ruft Tim.]",
      "art": "unter",
-     "text": "[g:Lea fragt:] „[b:Kommst du mit?]“\n„[b:Nein, ich habe keine Lust!]“, [g:ruft Tim.]\n[g:Mama sagt:] „[b:Dann gehe ich allein.]“\n„[b:Warte auf mich!]“, [g:ruft Tim.]"
+     "liste": false,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "typ": "markieren"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was steht direkt vor und nach dem Gesprochenen?",
      "loesung": "Vor dem Gesprochenen steht „ unten, danach “ oben. Frage- und Ausrufezeichen bleiben davor.",
+     "niveau": 1,
      "z": 2,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche den ersten und den zweiten Satz: Wo steht der Doppelpunkt, wo das Komma?",
      "loesung": "Steht der Begleitsatz vorne, folgt ein Doppelpunkt. Steht er hinten, folgt nach dem Redezeichen ein Komma.",
+     "niveau": 2,
      "z": 3,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -447,10 +453,11 @@
    },
    "bs": [
     {
-     "typ": "rede",
+     "anw": "Setze die Satzzeichen der wörtlichen Rede ein.",
      "modus": "zeichen",
      "stellung": "gemischt",
-     "anw": "Setze die Satzzeichen der wörtlichen Rede ein.",
+     "n": 6,
+     "typ": "rede",
      "items": [
       {
        "r": [
@@ -509,18 +516,20 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Stelle den Begleitsatz in Satz 2 nach hinten. Schreibe neu.",
      "loesung": "„Wo ist sie jetzt?“, fragt Ben.",
+     "niveau": 2,
      "z": 2,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe Satz 1 so, dass der Begleitsatz in der Mitte steht.",
      "loesung": "„Ich habe“, sagt Mia, „eine Katze gefunden.“",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -534,30 +543,34 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Wortkasten",
      "text": "fragt · ruft · sagt · antwortet · flüstert · meint · jubelt",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "comic",
+     "anw": "Zwei Kinder finden eine Katze. Zeichne. Was sagt ein Kind, was denkt das andere?",
      "modus": "blasen",
      "n": 2,
-     "anw": "Zwei Kinder finden eine Katze. Zeichne. Was sagt ein Kind, was denkt das andere?"
+     "erzaehl": "Am Morgen steht Lisa auf.\nDraußen regnet es.\nLisa nimmt ihren Schirm.\nPlötzlich scheint die Sonne!",
+     "typ": "comic"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe das Gespräch als Text. Setze die Zeichen der wörtlichen Rede. (Mindestens 3 Sätze)",
      "loesung": "Zum Beispiel: Mia ruft: „Schau mal, eine Katze!“ „Ist sie allein?“, fragt Ben. Mia sagt: „Wir holen Mama.“",
+     "niveau": 1,
      "z": 4,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe noch einen Satz mit dem Begleitsatz in der Mitte.",
      "loesung": "„Wenn du still bist“, flüstert Mia, „kommt sie näher.“",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -416,25 +416,34 @@
    },
    "bs": [
     {
-     "typ": "punktfeld",
      "anw": "Lege und falte zuerst. Zeichne dann jedes Würfelnetz in das Karofeld. Ein Quadrat ist ein Kästchen.",
      "art": "karo",
-     "achse": "keine",
      "breite": 24,
      "hoehe": 22,
-     "k": "7"
+     "achse": "keine",
+     "k": "7",
+     "modus": "spiegeln",
+     "figurArt": "motiv",
+     "motiv": "",
+     "stufe": "mittel",
+     "typ": "punktfeld",
+     "motivName": "",
+     "figur": []
     },
     {
-     "typ": "aufgabe",
      "anw": "So viele verschiedene Würfelnetze haben wir gefunden:",
+     "loesung": "Es gibt höchstens elf verschiedene Würfelnetze.",
+     "niveau": 0,
      "z": 1,
-     "loesung": "Es gibt höchstens elf verschiedene Würfelnetze."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Tipp (erst selbst probieren)",
+     "text": "Lege vier Quadrate in eine Reihe. Lege oben und unten je ein Quadrat an. Schiebe ein Quadrat an der Reihe entlang.",
      "stil": "tipp",
-     "text": "Lege vier Quadrate in eine Reihe. Lege oben und unten je ein Quadrat an. Schiebe ein Quadrat an der Reihe entlang."
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -448,10 +457,12 @@
    },
    "bs": [
     {
-     "typ": "wuerfelnetz",
      "anw": "Falte im Kopf und kreuze an. Schreibe K (im Kopf) oder M (gelegt) neben das Netz.",
      "aufbau": "erkennen",
      "n": 6,
+     "frage": false,
+     "fz": 2,
+     "typ": "wuerfelnetz",
      "niveau": 1,
      "items": [
       {
@@ -631,17 +642,20 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Wähle ein Netz, das kein Würfelnetz ist. Warum nicht? Beginne so: Beim Falten liegen …",
+     "loesung": "Zum Beispiel: Beim Falten liegen zwei Flächen übereinander. Darum fehlt an einer anderen Stelle eine Fläche.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Zum Beispiel: Beim Falten liegen zwei Flächen übereinander. Darum fehlt an einer anderen Stelle eine Fläche."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "wuerfelnetz",
      "anw": "Male die Fläche an, die beim Würfel der gelben Fläche gegenüber liegt.",
      "aufbau": "gegenueber",
      "n": 3,
+     "frage": false,
+     "fz": 2,
+     "typ": "wuerfelnetz",
      "niveau": 3,
      "items": [
       {

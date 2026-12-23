@@ -379,31 +379,35 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Nur zwei Dinge passen hinein: Ball, Bücher, Kartenspiel oder Malsachen. Welche zwei wählst du? Begründe mit „weil“.",
+     "loesung": "Zum Beispiel: Kartenspiel und Malsachen, weil man damit am Platz leise spielen und malen kann.",
      "niveau": 1,
      "z": 3,
-     "loesung": "Zum Beispiel: Kartenspiel und Malsachen, weil man damit am Platz leise spielen und malen kann."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "So knüpfst du an",
      "text": "★ Ich sehe das wie …, weil …\n★ Ich sehe das anders als …, weil …\n★★ Ich möchte zu … noch etwas sagen: …\n★★ Meinst du, dass …?",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Kind sagt: „Ich will den Ball, weil ich mich bewegen möchte.“ Antworte mit einem Anknüpf-Satz.",
+     "loesung": "Zum Beispiel: Ich sehe das anders als du, weil man im Klassenraum nicht gut Ball spielen kann.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Zum Beispiel: Ich sehe das anders als du, weil man im Klassenraum nicht gut Ball spielen kann."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Finde einen Kompromiss, mit dem auch dieses Kind zufrieden sein kann.",
+     "loesung": "Zum Beispiel: Wir nehmen einen weichen Ball nur für die Hofpause und am Regentag das Kartenspiel.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zum Beispiel: Wir nehmen einen weichen Ball nur für die Hofpause und am Regentag das Kartenspiel."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -417,16 +421,19 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Mache einen Strich, wenn ein Kind anknüpft."
+     "text": "Mache einen Strich, wenn ein Kind anknüpft.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "ueberschrift",
      "text": "Runde 1",
-     "stufe": "3"
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Name",
@@ -460,15 +467,20 @@
      "zl": 4,
      "sp": 5,
      "kopf": true,
-     "zh": 14
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "ueberschrift",
      "text": "Runde 2",
-     "stufe": "3"
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Name",
@@ -502,21 +514,28 @@
      "zl": 4,
      "sp": 5,
      "kopf": true,
-     "zh": 14
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Sage nach deiner Runde einem Kind: „Mir gefällt, dass du …“ Schreibe den Satz auf.",
+     "loesung": "Zum Beispiel: Mir gefällt, dass du gefragt hast, was Sami meint.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Zum Beispiel: Mir gefällt, dass du gefragt hast, was Sami meint."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe einen Satz auf, mit dem ein Kind besonders gut angeknüpft hat.",
+     "loesung": "Zum Beispiel: „Ich sehe das wie Lea, aber vielleicht reicht auch ein Kartenspiel.“",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: „Ich sehe das wie Lea, aber vielleicht reicht auch ein Kartenspiel.“"
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -478,31 +478,35 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "In der großen Pause stellen sich alle am Tor auf.\nJule und Murat wählen die Mannschaften.\nBen steht an der Mauer und bindet seinen Schuh. Er bindet ihn sehr lange.\n„Ben, spielst du mit?“, ruft Jule.\n„Keine Lust“, sagt Ben.\nEr dreht sich weg und tritt gegen einen Stein. Der Stein rollt bis zum Gully.\nDann setzt er sich auf die Bank. Von dort kann man das Tor gut sehen.\nAls Murat danebenschießt, springt Ben auf. Schnell setzt er sich wieder.\nNach der Pause fragt Jule: „Warum wolltest du nicht?“\nBen schaut auf seine Schuhe. Vorn an seinem linken Schuh hat sich die Sohle gelöst.",
+     "align": "links",
      "gr": "normal",
-     "zeilenNr": true
+     "zeilenNr": true,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unterstreiche blau, was Ben sagt. Unterstreiche grün, was Ben tut.",
+     "loesung": "",
      "niveau": 1,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was passt nicht zu „Keine Lust“? Schreibe eine Textstelle mit Zeilennummer auf.",
+     "loesung": "Zum Beispiel: Zeile 8: Als Murat danebenschießt, springt Ben auf.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Zum Beispiel: Zeile 8: Als Murat danebenschießt, springt Ben auf."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum will Ben nicht mitspielen? Schreibe deine Vermutung auf und nenne eine Stelle als Hinweis.",
+     "loesung": "Zum Beispiel: Sein Schuh ist kaputt. In der letzten Zeile hat sich die Sohle gelöst.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zum Beispiel: Sein Schuh ist kaputt. In der letzten Zeile hat sich die Sohle gelöst."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -516,25 +520,28 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Zeile 3: Ben bindet sehr lange seinen Schuh. Was denkt er? Schreibe seine Gedanken in der Ich-Form.",
+     "loesung": "Zum Beispiel: Hoffentlich merkt keiner, dass die Sohle ab ist. Ich tue so, als ob ich beschäftigt bin.",
      "niveau": 1,
      "z": 4,
-     "loesung": "Zum Beispiel: Hoffentlich merkt keiner, dass die Sohle ab ist. Ich tue so, als ob ich beschäftigt bin."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeile 5: Ben sagt „Keine Lust“. Was denkt er dabei wirklich?",
+     "loesung": "Zum Beispiel: Eigentlich will ich so gern mitspielen. Aber mit diesem Schuh geht das nicht.",
      "niveau": 1,
      "z": 4,
-     "loesung": "Zum Beispiel: Eigentlich will ich so gern mitspielen. Aber mit diesem Schuh geht das nicht."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeile 8: Ben springt auf und setzt sich schnell wieder. Was denkt er? Was fühlt er?",
+     "loesung": "Zum Beispiel: Oh nein, so knapp! Ich hätte den Ball reingemacht. Schnell hinsetzen, sonst sehen sie, dass es mich doch interessiert.",
      "niveau": 2,
      "z": 6,
-     "loesung": "Zum Beispiel: Oh nein, so knapp! Ich hätte den Ball reingemacht. Schnell hinsetzen, sonst sehen sie, dass es mich doch interessiert."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -548,27 +555,29 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Satzanfänge",
+     "text": "Ich sitze hier und …  Am liebsten würde ich …\nHoffentlich …  Ich schäme mich, weil …  Wenn Jule fragt, …",
      "stil": "tipp",
-     "text": "Ich sitze hier und …  Am liebsten würde ich …\nHoffentlich …  Ich schäme mich, weil …  Wenn Jule fragt, …"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Du bist Ben und sitzt auf der Bank. Was denkst und fühlst du? Schreibe mindestens fünf Sätze in der Ich-Form.",
+     "loesung": "Zum Beispiel: Ich sitze hier und tue so, als wäre mir alles egal. Am liebsten würde ich mitspielen. Hoffentlich guckt niemand auf meinen Schuh. Als Murat danebengeschossen hat, bin ich fast losgerannt. Wenn Jule fragt, weiß ich nicht, was ich sagen soll.",
      "niveau": 1,
      "z": 8,
-     "loesung": "Zum Beispiel: Ich sitze hier und tue so, als wäre mir alles egal. Am liebsten würde ich mitspielen. Hoffentlich guckt niemand auf meinen Schuh. Als Murat danebengeschossen hat, bin ich fast losgerannt. Wenn Jule fragt, weiß ich nicht, was ich sagen soll."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zusatz: Du bist Jule. Was denkst du nach der Pause? Schreibe nur, was Jule wissen kann.",
+     "loesung": "Zum Beispiel: Ben hat Nein gesagt. Trotzdem ist er beim Tor aufgesprungen. Vielleicht wollte er doch. Ob etwas mit seinem Schuh ist?",
      "niveau": 3,
      "z": 5,
-     "loesung": "Zum Beispiel: Ben hat Nein gesagt. Trotzdem ist er beim Tor aufgesprungen. Vielleicht wollte er doch. Ob etwas mit seinem Schuh ist?"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüft in der Gruppe",
@@ -594,8 +603,12 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
+     "zh": 9,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 9
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

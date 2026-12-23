@@ -462,17 +462,21 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Vier Klassen teilen sich das Geld vom Spendenlauf. Verteilt zuerst die Hunderter, dann die Zehner, dann die Einer."
+     "text": "Vier Klassen teilen sich das Geld vom Spendenlauf. Verteilt zuerst die Hunderter, dann die Zehner, dann die Einer.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "624 Euro: Füllt nach jedem Schritt eine Zeile aus.",
+     "loesung": "",
      "niveau": 1,
-     "z": 0
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stelle",
@@ -506,24 +510,31 @@
      "zl": 4,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 11,
      "align": "mitte",
-     "zh": 11
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Jede Klasse bekommt … Euro. Prüft: Zählt die vier Anteile zusammen.",
      "loesung": "Jede Klasse bekommt 156 Euro. 156 + 156 + 156 + 156 = 624",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Weiter: 732 Euro für vier Klassen. Verteilt und schreibt auf.",
+     "loesung": "",
      "niveau": 2,
-     "z": 0
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stelle",
@@ -557,15 +568,21 @@
      "zl": 4,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 11,
      "align": "mitte",
-     "zh": 11
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Was macht ihr, wenn an einer Stelle etwas übrig bleibt?",
      "loesung": "Was übrig ist, wechseln wir in die nächstkleinere Stelle und verteilen weiter.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -579,38 +596,45 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22600%22%20height%3D%22250%22%20viewBox%3D%220%200%20600%20250%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22280%22%20height%3D%22246%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22142.0%22%20y%3D%2228%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3ETimo%3C/text%3E%3Ctext%20x%3D%22142.0%22%20y%3D%2248%22%20font-size%3D%2214%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3Erechnet%20schrittweise%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%2290%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22end%22%3E600%20%3A%203%20%3D%3C/text%3E%3Ctext%20x%3D%22215%22%20y%3D%2290%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22end%22%3E200%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%22128%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22end%22%3E240%20%3A%203%20%3D%3C/text%3E%3Ctext%20x%3D%22215%22%20y%3D%22128%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22end%22%3E80%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%22166%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22end%22%3E12%20%3A%203%20%3D%3C/text%3E%3Ctext%20x%3D%22215%22%20y%3D%22166%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22end%22%3E4%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%22214%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E200%20%2B%2080%20%2B%204%20%3D%20284%3C/text%3E%3Crect%20x%3D%22318%22%20y%3D%222%22%20width%3D%22280%22%20height%3D%22246%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22458.0%22%20y%3D%2228%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EAiko%3C/text%3E%3Ctext%20x%3D%22458.0%22%20y%3D%2248%22%20font-size%3D%2214%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3Erechnet%20schriftlich%3C/text%3E%3Ctext%20x%3D%22410%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22390%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E5%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E8%3C/text%3E%3Ctext%20x%3D%22438.0%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E%3A%3C/text%3E%3Ctext%20x%3D%22458.0%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Ctext%20x%3D%22482.0%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E%3D%3C/text%3E%3Ctext%20x%3D%22550%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22530%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E8%3C/text%3E%3Ctext%20x%3D%22510%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%22107%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E6%3C/text%3E%3Ctext%20x%3D%22350%22%20y%3D%22107%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E%E2%88%92%3C/text%3E%3Cline%20x1%3D%22341%22%20y1%3D%22113%22%20x2%3D%22379%22%20y2%3D%22113%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%221.6%22/%3E%3Ctext%20x%3D%22390%22%20y%3D%22132%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E5%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%22132%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22390%22%20y%3D%22157%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%22157%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22350%22%20y%3D%22157%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E%E2%88%92%3C/text%3E%3Cline%20x1%3D%22341%22%20y1%3D%22163%22%20x2%3D%22399%22%20y2%3D%22163%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%221.6%22/%3E%3Ctext%20x%3D%22410%22%20y%3D%22182%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22390%22%20y%3D%22182%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Ctext%20x%3D%22410%22%20y%3D%22207%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22390%22%20y%3D%22207%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%22207%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E%E2%88%92%3C/text%3E%3Cline%20x1%3D%22361%22%20y1%3D%22213%22%20x2%3D%22419%22%20y2%3D%22213%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%221.6%22/%3E%3Ctext%20x%3D%22410%22%20y%3D%22232%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E0%3C/text%3E%3C/svg%3E",
      "ratio": 0.4167,
-     "breite": 90
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male Timos Schritte und Aikos Zeilen in derselben Farbe an: Hunderter blau, Zehner rot, Einer grün.",
-     "niveau": 1,
      "loesung": "Blau: 600 : 3 = 200 gehört zur 6 und zur 2 im Ergebnis. Rot: 240 : 3 = 80 gehört zur 25, zur 24 und zur 8. Grün: 12 : 3 = 4 gehört zur 12 und zur 4.",
-     "z": 0
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Was rechnet Aiko statt 600 : 3 = 200? Warum geht das auch?",
      "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was rechnet Aiko statt 600 : 3 = 200? Warum geht das auch?",
      "loesung": "Aiko rechnet 6 : 3 = 2. Die 2 steht an der Hunderterstelle und bedeutet 200.",
-     "z": 2
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist bei beiden gleich? Was ist verschieden?",
-     "niveau": 2,
      "loesung": "Gleich: Beide teilen zuerst die Hunderter, dann die Zehner, dann die Einer und bekommen 284. Verschieden: Timo schreibt ganze Zahlen und rechnet am Ende plus. Aiko schreibt einzelne Ziffern.",
-     "z": 2
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Timo könnte 852 auch anders zerlegen, Aiko nicht. Finde eine andere Zerlegung für Timo.",
-     "niveau": 3,
      "loesung": "Zum Beispiel 750 : 3 = 250 und 102 : 3 = 34, zusammen 284.",
-     "z": 1
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -624,17 +648,25 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So sprichst du",
+     "text": "Ich beginne mit der größten Stelle. Wie oft passt die Zahl hinein? Dann rechne ich mal und minus. Ich hole die nächste Ziffer herunter.",
      "stil": "tipp",
-     "text": "Ich beginne mit der größten Stelle. Wie oft passt die Zahl hinein? Dann rechne ich mal und minus. Ich hole die nächste Ziffer herunter."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "schriftlich",
-     "op": ":",
      "anw": "Rechne schriftlich. Du darfst H, Z und E über die Ziffern schreiben.",
-     "niveau": 1,
+     "aufbau": "zufall",
+     "op": ":",
      "n": 3,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "niveau": 1,
      "items": [
       {
        "zs": [
@@ -660,11 +692,18 @@
      ]
     },
     {
-     "typ": "schriftlich",
-     "op": ":",
      "anw": "Achtung: Passt die Zahl in die erste Ziffer? Brauchst du eine Null?",
-     "niveau": 2,
+     "aufbau": "zufall",
+     "op": ":",
      "n": 2,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "niveau": 2,
      "items": [
       {
        "zs": [
@@ -683,11 +722,18 @@
      ]
     },
     {
-     "typ": "schriftlich",
-     "op": ":",
      "anw": "Hier bleibt ein Rest. Schreibe R und den Rest.",
-     "niveau": 3,
+     "aufbau": "zufall",
+     "op": ":",
      "n": 2,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "niveau": 3,
      "items": [
       {
        "zs": [
@@ -706,18 +752,26 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Marvin rechnet 2 358 : 3 = 6 186. Überschlage, finde seinen Fehler und gib ihm einen Tipp.",
-     "niveau": 3,
      "loesung": "Überschlag: 2 400 : 3 = 800. Richtig ist 786. Marvin hat in die 23 die 3 nur 6-mal genommen, der Rest 5 ist größer als 3. Tipp: Der Rest muss immer kleiner als der Divisor sein.",
-     "z": 3
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "schriftlich",
-     "op": "·",
      "anw": "Probe: Rechne mal. Kommt wieder die erste Zahl aus Aufgabe 1 heraus?",
-     "niveau": 1,
+     "aufbau": "zufall",
+     "op": "·",
      "n": 3,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "niveau": 1,
      "items": [
       {
        "zs": [
@@ -740,11 +794,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde eine eigene Geteiltaufgabe mit einer Null im Ergebnis. Rechne sie schriftlich.",
-     "niveau": 2,
      "loesung": "Zum Beispiel 824 : 4 = 206",
-     "z": 14
+     "niveau": 2,
+     "z": 14,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -338,8 +338,10 @@
    },
    "bs": [
     {
-     "typ": "bildwort",
      "anw": "Verbinde Bild und Name.",
+     "sym": [
+      "verbinden"
+     ],
      "satz": "sb-kraeuter-wildpflanzen-kuechenkraeuter",
      "modus": "verbinden",
      "n": 4,
@@ -349,21 +351,101 @@
       "schulgarten/fibel/salbei",
       "schulgarten/fibel/thymian"
      ],
-     "gr": 24
+     "fest": false,
+     "artikel": false,
+     "speicher": true,
+     "luecken": "vokale",
+     "kart": "paare",
+     "gr": 24,
+     "gross": "normal",
+     "spalten": "0",
+     "anordnung": "oben",
+     "lage": "unter",
+     "zeilen": 1,
+     "wahlen": 3,
+     "wortPos": "unten",
+     "rahmen": true,
+     "name": true,
+     "typ": "bildwort",
+     "mix": [
+      0.05745403223541268,
+      0.001259270307873095,
+      0.5911872275949908,
+      0.11500198680060936,
+      0.3683362671225222,
+      0.434063664885456,
+      0.1424263669115099,
+      0.7416806522395021,
+      0.6540286184355072,
+      0.6570860409555734,
+      0.23611877124677783,
+      0.7966868902514753,
+      0.8720156806395436,
+      0.050365195669283325,
+      0.3307064087105359,
+      0.16364585971785617,
+      0.4696493793640746,
+      0.27547449730466544,
+      0.1358212331607025,
+      0.493780102105823,
+      0.2827093965102452,
+      0.5194371134480029,
+      0.9003650195871559,
+      0.7430925511788113,
+      0.14270346016212554,
+      0.5026940263766405,
+      0.9743964665381308,
+      0.4020092002389738,
+      0.42445049316498196,
+      0.11575927166654565,
+      0.4004929141272072,
+      0.20273303811151921,
+      0.6149258823835335,
+      0.3957000140573599,
+      0.3927523045763316,
+      0.6952116770461844,
+      0.17827566475618606,
+      0.781361052577671,
+      0.37275006847483627,
+      0.01972672312661372
+     ],
+     "abl": {
+      "schulgarten/fibel/pfefferminze": [
+       "schulgarten/fibel/basilikum",
+       "schulgarten/fibel/petersilie",
+       "schulgarten/fibel/salbei"
+      ],
+      "schulgarten/fibel/basilikum": [
+       "schulgarten/fibel/petersilie",
+       "schulgarten/fibel/pfefferminze",
+       "schulgarten/fibel/rosmarin"
+      ],
+      "schulgarten/fibel/salbei": [
+       "schulgarten/fibel/basilikum",
+       "schulgarten/fibel/pfefferminze",
+       "schulgarten/fibel/petersilie"
+      ],
+      "schulgarten/fibel/thymian": [
+       "schulgarten/fibel/salbei",
+       "schulgarten/fibel/basilikum",
+       "schulgarten/fibel/pfefferminze"
+      ]
+     },
+     "pos": {
+      "schulgarten/fibel/pfefferminze": 0.26035610759007966,
+      "schulgarten/fibel/basilikum": 0.5916976357295692,
+      "schulgarten/fibel/salbei": 0.3756430688588621,
+      "schulgarten/fibel/thymian": 0.6653710131437117
+     }
     },
     {
-     "typ": "text",
-     "text": "Wie stark riecht es? Kreuze an."
+     "text": "Wie stark riecht es? Kreuze an.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
-     "zl": 5,
-     "sp": 3,
-     "kopf": true,
-     "breiten": "gleich",
-     "align": "mitte",
-     "zh": 14,
-     "farbe": "gruen",
      "zellen": [
       [
        "Pflanze",
@@ -390,7 +472,16 @@
        "○ wenig  ○ stark",
        "○ wenig  ○ stark"
       ]
-     ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 14,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle"
     }
    ]
   },
@@ -404,26 +495,28 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male die Pflanze, die du am liebsten riechst.",
+     "loesung": "Eigene Wahl",
      "niveau": 1,
      "z": 8,
      "lin": "0",
-     "loesung": "Eigene Wahl"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "So riecht sie:",
+     "loesung": "frisch, würzig",
      "niveau": 2,
      "z": 2,
-     "loesung": "frisch, würzig"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum reibst du das Blatt?",
+     "loesung": "Damit es stärker riecht.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Damit es stärker riecht."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

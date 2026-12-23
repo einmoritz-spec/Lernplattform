@@ -371,12 +371,8 @@
    },
    "bs": [
     {
-     "typ": "lesetext",
      "anw": "Lies die Geschichte. Beantworte die Fragen.",
      "text": "eigen",
-     "titel": "Die Ausrede",
-     "eigenText": "Am Montag legt Lena einen Zettel auf Pauls Tisch. „Am Samstag werde ich zehn. Komm um drei!“ Paul liest den Zettel zweimal. Er freut sich. Dann denkt er an die anderen. Jonas hat Lena im letzten Jahr ein großes Spiel geschenkt. Mira will ihr Kopfhörer kaufen.\n\nZu Hause fragt Paul seine Mutter nach Geld. Sie schaut lange in ihre Geldbörse. „Diese Woche geht es nicht“, sagt sie leise. „Erst am Monatsende wieder.“ Paul nickt. Er fragt nicht noch einmal.\n\nAm Mittwoch steht Lena neben ihm am Zaun. „Du kommst doch am Samstag?“, fragt sie. Paul schaut auf seine Schuhe. „Geht nicht“, sagt er. „Wir fahren zu meiner Oma.“ Lena wird still. „Schade“, sagt sie. „Ich hätte dich gern dabeigehabt.“ Dann geht sie weg.\n\nAm Abend liegt Paul wach. Seine Oma wohnt nur zwei Häuser weiter.",
-     "eigenFragen": "★ Was sagt Paul am Mittwoch zu Lena? = Er sagt, dass er nicht kommen kann, weil sie zur Oma fahren.\n★★ Warum sagt Paul nicht die Wahrheit? Schreibe auch eine Zeilennummer dazu. = Er hat kein Geld für ein Geschenk und schämt sich (zum Beispiel Zeile 6: Die Mutter sagt, dass es diese Woche nicht geht).\n★★★ Woran merkst du, dass Paul seine Ausrede nicht egal ist? = Er liegt am Abend wach und die Oma wohnt nur zwei Häuser weiter.",
      "niveaus": [
       "1",
       "2",
@@ -384,7 +380,11 @@
      ],
      "nummern": true,
      "zeigeNiveau": true,
-     "zeilen": 2
+     "zeilen": 2,
+     "titel": "Die Ausrede",
+     "eigenText": "Am Montag legt Lena einen Zettel auf Pauls Tisch. „Am Samstag werde ich zehn. Komm um drei!“ Paul liest den Zettel zweimal. Er freut sich. Dann denkt er an die anderen. Jonas hat Lena im letzten Jahr ein großes Spiel geschenkt. Mira will ihr Kopfhörer kaufen.\n\nZu Hause fragt Paul seine Mutter nach Geld. Sie schaut lange in ihre Geldbörse. „Diese Woche geht es nicht“, sagt sie leise. „Erst am Monatsende wieder.“ Paul nickt. Er fragt nicht noch einmal.\n\nAm Mittwoch steht Lena neben ihm am Zaun. „Du kommst doch am Samstag?“, fragt sie. Paul schaut auf seine Schuhe. „Geht nicht“, sagt er. „Wir fahren zu meiner Oma.“ Lena wird still. „Schade“, sagt sie. „Ich hätte dich gern dabeigehabt.“ Dann geht sie weg.\n\nAm Abend liegt Paul wach. Seine Oma wohnt nur zwei Häuser weiter.",
+     "eigenFragen": "★ Was sagt Paul am Mittwoch zu Lena? = Er sagt, dass er nicht kommen kann, weil sie zur Oma fahren.\n★★ Warum sagt Paul nicht die Wahrheit? Schreibe auch eine Zeilennummer dazu. = Er hat kein Geld für ein Geschenk und schämt sich (zum Beispiel Zeile 6: Die Mutter sagt, dass es diese Woche nicht geht).\n★★★ Woran merkst du, dass Paul seine Ausrede nicht egal ist? = Er liegt am Abend wach und die Oma wohnt nur zwei Häuser weiter.",
+     "typ": "lesetext"
     }
    ]
   },
@@ -398,32 +398,36 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Hättest du das auch gemacht? Antworte mit „weil“.",
-     "z": 2,
+     "loesung": "Zum Beispiel: Ich hätte Lena die Wahrheit gesagt, weil Freunde das verstehen.",
      "niveau": 0,
-     "loesung": "Zum Beispiel: Ich hätte Lena die Wahrheit gesagt, weil Freunde das verstehen."
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe als Paul am Abend in dein Tagebuch. Beginne mit „Heute habe ich …“",
-     "z": 4,
+     "loesung": "Heute habe ich Lena angelogen. Ich habe gesagt, dass wir zur Oma fahren. Dabei habe ich nur kein Geld für ein Geschenk. Ich schäme mich.",
      "niveau": 1,
-     "loesung": "Heute habe ich Lena angelogen. Ich habe gesagt, dass wir zur Oma fahren. Dabei habe ich nur kein Geld für ein Geschenk. Ich schäme mich."
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Könnte das wirklich passieren? Nenne zwei Stellen, die dafür sprechen.",
-     "z": 2,
+     "loesung": "Zum Beispiel: eine Einladung zum Geburtstag und die Mutter, die gerade kein Geld hat.",
      "niveau": 2,
-     "loesung": "Zum Beispiel: eine Einladung zum Geburtstag und die Mutter, die gerade kein Geld hat."
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe, was Lena denkt, als Paul absagt. Achte darauf, was sie weiß und was nicht.",
-     "z": 2,
+     "loesung": "Zum Beispiel: Vielleicht will er nicht mit mir feiern. Lena weiß nichts von dem fehlenden Geld.",
      "niveau": 3,
-     "loesung": "Zum Beispiel: Vielleicht will er nicht mit mir feiern. Lena weiß nichts von dem fehlenden Geld."
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -404,10 +404,16 @@
    },
    "bs": [
     {
-     "typ": "steckbrief",
      "art": "buch",
+     "name": "",
+     "bild": false,
      "modus": "ausfuellen",
-     "bild": false
+     "spalten": "0",
+     "bilder": "alle",
+     "gr": 70,
+     "text": false,
+     "quelle": true,
+     "typ": "steckbrief"
     }
    ]
   },
@@ -421,11 +427,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Wähle drei Dinge, die in deinem Buch wichtig sind. Verrate das Ende nicht."
+     "text": "Wähle drei Dinge, die in deinem Buch wichtig sind. Verrate das Ende nicht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Mein Ding (male es)",
@@ -452,22 +460,28 @@
      "sp": 3,
      "kopf": true,
      "zh": 30,
+     "align": "links",
      "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "mitte"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welches deiner drei Dinge ist am wichtigsten? Begründe.",
+     "loesung": "Zum Beispiel: der Schlüssel, weil ohne ihn die Geschichte nicht beginnen würde.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: der Schlüssel, weil ohne ihn die Geschichte nicht beginnen würde."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Figur passt zu diesem Ding? Schreibe, was sie fühlt.",
+     "loesung": "Zum Beispiel: Die Hauptfigur ist aufgeregt, weil sie nicht weiß, was hinter der Tür ist.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Die Hauptfigur ist aufgeregt, weil sie nicht weiß, was hinter der Tür ist."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -481,25 +495,28 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So stellst du dein Buch vor",
      "text": "1. Mein Buch heißt … Geschrieben hat es …\n2. Die Hauptfigur ist …\n3. In meiner Kiste liegt …, weil … (Seite …)\n4. Ich lese eine kurze Stelle vor.\n5. Ich empfehle das Buch allen, die …\n**Das Ende verrate ich nicht!**",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bewertung",
      "thema": "eigen",
      "form": "smiley",
-     "name": false,
      "punkte": false,
+     "name": false,
+     "spalten": 12,
+     "typ": "bewertung",
      "text": "Ich habe den Titel und die Hauptfigur erfahren.\nDie Dinge wurden gut erklärt.\nDas Vorlesen war gut zu verstehen.\nIch habe Lust auf das Buch bekommen.\nDas Ende wurde nicht verraten."
     },
     {
-     "typ": "aufgabe",
      "anw": "Dieses hat mir gefallen und diese Frage habe ich noch:",
-     "z": 2,
+     "loesung": "",
      "niveau": 0,
-     "loesung": ""
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

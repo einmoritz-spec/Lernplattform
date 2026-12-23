@@ -388,17 +388,15 @@
    },
    "bs": [
     {
-     "typ": "ueberschrift",
      "text": "Station 1: Ordne nach dem Abc",
-     "stufe": "3"
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "woerterbuch",
-     "modus": "abc",
      "anw": "Schreibe nach dem Abc geordnet auf, suche und trage die Seitenzahl ein.",
-     "eigenAn": true,
-     "eigenWB": "Brot\nBaum\nBlume\nBlatt\nBruder\nBlitz",
-     "wbBuch": "duden",
+     "modus": "abc",
+     "n": 6,
      "items": [
       [
        "Brot",
@@ -430,15 +428,21 @@
        "Blitz",
        31
       ]
-     ]
+     ],
+     "seiten": [],
+     "wafarb": true,
+     "typ": "woerterbuch",
+     "eigenAn": true,
+     "eigenWB": "Brot\nBaum\nBlume\nBlatt\nBruder\nBlitz",
+     "wbBuch": "duden"
     },
     {
-     "typ": "ueberschrift",
      "text": "Station 2: Suche die Einzahl",
-     "stufe": "3"
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Im Text steht",
@@ -474,7 +478,12 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "zh": 10
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -488,15 +497,15 @@
    },
    "bs": [
     {
-     "typ": "ueberschrift",
      "text": "Station 3: Suche die Grundform",
-     "stufe": "3"
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "woerterbuch",
-     "modus": "grundform",
      "anw": "Bilde die Grundform, suche sie und trage die Seitenzahl ein.",
-     "wbBuch": "duden",
+     "modus": "grundform",
+     "n": 6,
      "items": [
       [
        "du siehst",
@@ -528,20 +537,22 @@
        "schlafen",
        137
       ]
-     ]
-    },
-    {
-     "typ": "ueberschrift",
-     "text": "Station 4: Zerlege und suche beide Wörter",
-     "stufe": "3"
-    },
-    {
+     ],
+     "seiten": [],
+     "wafarb": true,
      "typ": "woerterbuch",
-     "modus": "zerlegen",
+     "wbBuch": "duden"
+    },
+    {
+     "text": "Station 4: Zerlege und suche beide Wörter",
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
      "anw": "Zerlege das Wort. Schlage beide Teile nach.",
-     "eigenAn": true,
-     "eigenWB": "Türschloss\neiskalt\nBaumhaus",
-     "wbBuch": "duden",
+     "modus": "zerlegen",
+     "n": 6,
      "items": [
       [
        "Türschloss",
@@ -576,7 +587,13 @@
         71
        ]
       ]
-     ]
+     ],
+     "seiten": [],
+     "wafarb": true,
+     "typ": "woerterbuch",
+     "eigenAn": true,
+     "eigenWB": "Türschloss\neiskalt\nBaumhaus",
+     "wbBuch": "duden"
     }
    ]
   },
@@ -590,17 +607,15 @@
    },
    "bs": [
     {
-     "typ": "ueberschrift",
      "text": "Station 5 für Profis: Schwieriger Anfang",
-     "stufe": "3"
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "woerterbuch",
-     "modus": "anfang",
      "anw": "Wie beginnt das Wort im Wörterbuch? Suche und trage die Seitenzahl ein.",
-     "eigenAn": true,
-     "eigenWB": "Vase\nVogel\nClown\nQualle",
-     "wbBuch": "duden",
+     "modus": "anfang",
+     "n": 6,
      "items": [
       [
        "Vase",
@@ -626,21 +641,29 @@
        "Kw",
        122
       ]
-     ]
+     ],
+     "seiten": [],
+     "wafarb": true,
+     "typ": "woerterbuch",
+     "eigenAn": true,
+     "eigenWB": "Vase\nVogel\nClown\nQualle",
+     "wbBuch": "duden"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unter welchem fett gedruckten Wort findest du „gefährlich“? Schreibe auch die Seite auf.",
      "loesung": "Unter „Gefahr“, Seite 60.",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde eine Nachschlage-Frage für ein anderes Paar.",
      "loesung": "Zum Beispiel: Unter welchem Wort findest du „er lief“? Unter „laufen“, Seite 93.",
+     "niveau": 3,
      "z": 3,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

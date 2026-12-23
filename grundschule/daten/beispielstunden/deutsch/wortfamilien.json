@@ -357,13 +357,13 @@
    },
    "bs": [
     {
-     "typ": "begriffskarten",
      "karten": "fahren\ndas Fahrrad\nder Fahrer\ndie Fahrt\nabfahren\ndie Fahne\nspielen\ndas Spiel\nder Spieler\nder Spielplatz\nmitspielen\nder Spiegel\ndie Fähre",
      "inhalt": "wort",
      "proSeite": "16",
      "artikel": true,
      "schnitt": true,
-     "quelle": false
+     "quelle": false,
+     "typ": "begriffskarten"
     }
    ]
   },
@@ -377,30 +377,39 @@
    },
    "bs": [
     {
-     "typ": "markieren",
      "anw": "Kreise in jedem Wort den Wortstamm ein.",
-     "niveau": 1,
      "text": "[Fahr]rad, [Fahr]er, ab[fahr]en, [Spiel]er, [Spiel]platz, mit[spiel]en",
      "art": "kreis",
-     "liste": true
+     "liste": true,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "typ": "markieren",
+     "niveau": 1
     },
     {
-     "typ": "aufgabe",
      "anw": "Welches Wort gehört nicht dazu? Streiche es und sage, warum: lesen, Leser, Lesebuch, Leiter",
+     "loesung": "Leiter gehört nicht dazu. Es hat einen anderen Stamm und nichts mit Lesen zu tun.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Leiter gehört nicht dazu. Es hat einen anderen Stamm und nichts mit Lesen zu tun."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "wortbausteine",
      "anw": "Baue neue Wörter und schreibe sie auf.",
-     "niveau": 3,
      "modus": "kasten",
      "vorne": "ab, mit, vor",
      "stamm": "fahren, spielen",
      "hinten": "",
      "loesung": "abfahren, mitfahren, vorfahren, abspielen, mitspielen, vorspielen",
-     "zeilen": 3
+     "zeilen": 3,
+     "lin": "",
+     "paare": "der Mut = mutig\ndas Glück = glücklich\nder Tag = täglich",
+     "sp": 2,
+     "gsgw": "",
+     "wafarb": true,
+     "typ": "wortbausteine",
+     "niveau": 3
     }
    ]
   }

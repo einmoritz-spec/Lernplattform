@@ -376,28 +376,32 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Expertenkarte 1: Eisenach",
      "text": "Bei Eisenach steht die **Wartburg**. Sie ist **UNESCO-Welterbe**. Martin Luther übersetzte hier das Neue Testament.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Expertenkarte 2: Weimar",
      "text": "Weimar ist die Stadt von **Goethe** und **Schiller**. Walter Gropius gründete hier 1919 das **Bauhaus**. In Weimar wurde 1919 auch die Weimarer Republik gegründet.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Expertenkarte 3: Erfurt",
      "text": "Erfurt ist die **Landeshauptstadt**. Die **Krämerbrücke** ist 120 Meter lang. Die Alte Synagoge, die Mikwe (ein Ritualbad) und das Steinerne Haus sind **UNESCO-Welterbe**. Über dem Domplatz stehen der Dom und die Severikirche.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Expertenkarte 4: Hainich",
      "text": "Der **Nationalpark Hainich** schützt alte **Buchenwälder**. Er ist **UNESCO-Weltnaturerbe**. Dort gibt es auch einen **Baumkronenpfad**.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -410,17 +414,16 @@
    },
    "bs": [
     {
-     "typ": "beschriften",
      "anw": "Suche im Atlas: Eisenach, Hainich und Weimar. Schreibe die Namen zu den Nummern.",
      "bildart": "eigen",
-     "src": "bilder/sachunterricht/bundesland-th.svg",
-     "ratio": 1,
-     "modus": "nummern",
      "pkte": "Eisenach | 23 | 49\nHainich | 28 | 41\nWeimar | 52 | 47.5",
+     "modus": "nummern",
+     "ratio": 1,
+     "typ": "beschriften",
+     "src": "bilder/sachunterricht/bundesland-th.svg",
      "lin": "4"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ort",
@@ -451,36 +454,40 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 22,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 22
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welcher Ort gefällt dir am besten? Schreibe: Am besten gefällt mir …, weil …",
+     "loesung": "Zum Beispiel: Am besten gefällt mir die Wartburg, weil Luther dort das Neue Testament übersetzt hat.",
      "niveau": 1,
      "z": 3,
      "lin": "4",
-     "loesung": "Zum Beispiel: Am besten gefällt mir die Wartburg, weil Luther dort das Neue Testament übersetzt hat."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Gast hat nur einen Tag. Wohin führst du ihn? Begründe.",
+     "loesung": "Zum Beispiel: Ich führe ihn in den Hainich, weil dort alte Buchenwälder geschützt werden.",
      "niveau": 2,
      "z": 4,
      "lin": "4",
-     "loesung": "Zum Beispiel: Ich führe ihn in den Hainich, weil dort alte Buchenwälder geschützt werden."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine Regel, wie Besucher einen dieser Orte schützen können. Warum ist sie wichtig?",
+     "loesung": "Zum Beispiel: Im Nationalpark bleibe ich auf den Wegen, damit Pflanzen und Tiere nicht gestört werden.",
      "niveau": 3,
      "z": 4,
      "lin": "4",
-     "loesung": "Zum Beispiel: Im Nationalpark bleibe ich auf den Wegen, damit Pflanzen und Tiere nicht gestört werden."
+     "typ": "aufgabe"
     }
    ]
   }

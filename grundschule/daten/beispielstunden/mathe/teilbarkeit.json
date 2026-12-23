@@ -330,14 +330,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Legt jede Zahl. Geht sie ohne Rest in 2, 5 oder 10 gleiche Teile? Schreibt ja oder nein.",
      "loesung": "Die Lösungen stehen in der Tabelle.",
+     "niveau": 1,
      "z": 0,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zahl",
@@ -378,37 +378,45 @@
      "zl": 5,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 10,
      "align": "mitte",
-     "zh": 10
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Nehmt eine Zehnerstange. In wie viele gleiche Teile geht sie ohne Rest?",
      "loesung": "Eine Stange geht in 2 mal 5, in 5 mal 2 und in 10 mal 1.",
+     "niveau": 1,
      "z": 2,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibt eure Regel: Eine Zahl ist durch 2 teilbar, wenn … Durch 5, wenn … Durch 10, wenn …",
      "loesung": "Durch 2 teilbar, wenn die letzte Ziffer 0, 2, 4, 6 oder 8 ist. Durch 5, wenn sie 0 oder 5 ist. Durch 10, wenn sie 0 ist.",
+     "niveau": 2,
      "z": 4,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum reicht die letzte Ziffer? Erklärt mit den Zehnern.",
      "loesung": "Die Zehner gehen immer ohne Rest auf. Darum entscheiden nur die Einer.",
+     "niveau": 2,
      "z": 3,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Gilt das auch für 4? Prüft 14 und 24 und dann die Hunderterplatte.",
      "loesung": "Nein. 10 geht nicht ohne Rest durch 4, aber 100 schon. Darum zählen bei 4 die letzten zwei Ziffern.",
+     "niveau": 3,
      "z": 3,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -422,32 +430,120 @@
    },
    "bs": [
     {
-     "typ": "hundertertafel",
      "anw": "Male alle Zahlen der 5er-Reihe an.",
+     "start": 1,
+     "zeilen": 10,
+     "spalten": 10,
+     "luecken": 35,
      "modus": "reihe",
+     "n": 4,
+     "typ": "hundertertafel",
      "reihe": 5,
-     "niveau": 1
+     "niveau": 1,
+     "frageText": "Welches Muster entsteht? Begründe.",
+     "items": [
+      25,
+      84,
+      12,
+      1,
+      90,
+      77,
+      28,
+      52,
+      60,
+      8,
+      57,
+      66,
+      82,
+      55,
+      69,
+      92,
+      93,
+      11,
+      67,
+      22,
+      91,
+      40,
+      0,
+      94,
+      83,
+      75,
+      23,
+      7,
+      38,
+      65,
+      80,
+      46,
+      71,
+      18,
+      86
+     ]
     },
     {
-     "typ": "aufgabe",
      "anw": "In welchen Spalten liegen deine Felder? Welche letzte Ziffer haben diese Zahlen?",
      "loesung": "Sie liegen in zwei Spalten. Die Zahlen enden auf 5 oder 0.",
+     "niveau": 1,
      "z": 2,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "hundertertafel",
      "anw": "Male alle Zahlen der 4er-Reihe an.",
+     "start": 1,
+     "zeilen": 10,
+     "spalten": 10,
+     "luecken": 35,
      "modus": "reihe",
+     "n": 4,
+     "typ": "hundertertafel",
      "reihe": 4,
-     "niveau": 3
+     "niveau": 3,
+     "frageText": "Welches Muster entsteht? Begründe.",
+     "items": [
+      66,
+      48,
+      64,
+      51,
+      99,
+      30,
+      27,
+      16,
+      94,
+      69,
+      22,
+      63,
+      84,
+      41,
+      49,
+      62,
+      46,
+      11,
+      85,
+      96,
+      50,
+      31,
+      2,
+      20,
+      81,
+      13,
+      18,
+      36,
+      26,
+      1,
+      12,
+      91,
+      58,
+      45,
+      38
+     ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Erkennt man die 4er-Reihe auch an der letzten Ziffer? Begründe mit deiner Tafel.",
      "loesung": "Nein. Die Zahlen der 4er-Reihe enden auf 0, 2, 4, 6 oder 8. Aber 14 endet auf 4 und gehört nicht dazu, denn 10 ist nicht durch 4 teilbar.",
+     "niveau": 3,
      "z": 3,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

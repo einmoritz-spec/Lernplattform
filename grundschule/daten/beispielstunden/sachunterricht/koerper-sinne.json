@@ -393,25 +393,23 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/sinne-karte.svg",
      "ratio": 0.667,
      "breite": 55,
-     "align": "mitte"
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Male oder schreibe, was du entdeckst.",
-     "z": 0
-    },
-    {
-     "typ": "tabelle",
-     "zl": 5,
-     "sp": 3,
-     "kopf": true,
-     "kopfSp": true,
-     "zh": 30,
      "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Male oder schreibe, was du entdeckst.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
      "zellen": [
       [
        "Sinn",
@@ -438,7 +436,17 @@
        "",
        ""
       ]
-     ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 30,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     }
    ]
   },
@@ -452,7 +460,6 @@
    },
    "bs": [
     {
-     "typ": "zuordnen",
      "anw": "Verbinde.",
      "text": "Auge = sehen\nOhr = hören\nNase = riechen\nZunge = schmecken\nHaut = fühlen",
      "reihe": [
@@ -461,39 +468,48 @@
       4,
       1,
       2
-     ]
+     ],
+     "typ": "zuordnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male: Was riechst du gern?",
+     "loesung": "",
      "niveau": 1,
-     "z": 0
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "zl": 1,
-     "sp": 1,
-     "kopf": false,
-     "zh": 28,
      "zellen": [
       [
        ""
       ]
-     ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 28,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Es ist dunkel. Welche Sinne helfen dir? Schreibe oder male.",
+     "loesung": "Zum Beispiel: hören und fühlen.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: hören und fühlen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Kind kann nicht sehen. Wie hilfst du ihm? Schreibe oder male.",
+     "loesung": "Zum Beispiel: Ich sage ihm, wo die Tür ist, und führe es, wenn es das möchte.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: Ich sage ihm, wo die Tür ist, und führe es, wenn es das möchte."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

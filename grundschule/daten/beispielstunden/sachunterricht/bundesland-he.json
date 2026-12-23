@@ -291,32 +291,47 @@
    },
    "bs": [
     {
-     "typ": "beschriften",
      "anw": "Suche die Städte im Atlas. Schreibe ihre Namen zu den Nummern.",
      "bildart": "eigen",
-     "src": "bilder/sachunterricht/bundesland-he.svg",
-     "ratio": 1,
-     "modus": "nummern",
      "pkte": "Frankfurt | 42.8 | 64.5\nKassel | 60.7 | 23\nDarmstadt | 42.1 | 72.8\nGießen | 42.7 | 48.2\nMarburg | 44.7 | 40.4\nFulda | 64.7 | 49.2",
+     "modus": "nummern",
+     "ratio": 1,
+     "typ": "beschriften",
+     "src": "bilder/sachunterricht/bundesland-he.svg",
      "lin": "4"
     },
     {
-     "typ": "text",
-     "text": "**Diese Städte suchst du:** Darmstadt, Frankfurt, Fulda, Gießen, Kassel, Marburg"
+     "text": "**Diese Städte suchst du:** Darmstadt, Frankfurt, Fulda, Gießen, Kassel, Marburg",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze die Himmelsrichtung ein.",
      "text": "Kassel liegt [nördlich] von Fulda. Darmstadt liegt [südlich] von Frankfurt. Frankfurt liegt [östlich] von Wiesbaden. Gießen liegt [westlich] von Fulda.",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      3,
+      0,
+      2,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ben sagt: „Frankfurt ist am größten. Also ist es die Landeshauptstadt.“ Stimmt das? Erkläre.",
+     "loesung": "Nein. Frankfurt ist die größte Stadt, aber die Landeshauptstadt ist Wiesbaden.",
      "niveau": 3,
      "z": 2,
      "lin": "4",
-     "loesung": "Nein. Frankfurt ist die größte Stadt, aber die Landeshauptstadt ist Wiesbaden."
+     "typ": "aufgabe"
     }
    ]
   }

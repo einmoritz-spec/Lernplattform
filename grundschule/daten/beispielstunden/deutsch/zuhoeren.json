@@ -398,24 +398,26 @@
    },
    "bs": [
     {
-     "typ": "auswahl",
      "anw": "Höre genau. Kreuze an, was in der Durchsage gesagt wird.",
+     "text": "An welchem Tag ist der Wandertag?\n- Montag\n+ Donnerstag\n- Freitag\nWo trefft ihr euch?\n+ am Schultor\n- im Klassenraum\n- am Teich\nUm wie viel Uhr?\n+ um 8 Uhr\n- um 9 Uhr\n- um halb eins\nWas braucht ihr nicht?\n- Regenjacke\n+ Sitzkissen\n- Trinkflasche\nWann seid ihr zurück?\n- um 8 Uhr\n+ um halb eins\n- um halb zwei\nBis wann muss der Zettel da sein?\n+ bis Dienstag\n- bis Donnerstag\n- bis Freitag",
      "nebeneinander": true,
-     "text": "An welchem Tag ist der Wandertag?\n- Montag\n+ Donnerstag\n- Freitag\nWo trefft ihr euch?\n+ am Schultor\n- im Klassenraum\n- am Teich\nUm wie viel Uhr?\n+ um 8 Uhr\n- um 9 Uhr\n- um halb eins\nWas braucht ihr nicht?\n- Regenjacke\n+ Sitzkissen\n- Trinkflasche\nWann seid ihr zurück?\n- um 8 Uhr\n+ um halb eins\n- um halb zwei\nBis wann muss der Zettel da sein?\n+ bis Dienstag\n- bis Donnerstag\n- bis Freitag"
+     "typ": "auswahl"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was sollst du einpacken? Schreibe Stichwörter.",
+     "loesung": "Trinkflasche, Frühstück, Regenjacke, etwas zum Beobachten (Lupe oder Fernglas)",
      "niveau": 1,
      "z": 2,
-     "loesung": "Trinkflasche, Frühstück, Regenjacke, etwas zum Beobachten (Lupe oder Fernglas)"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Nachfrage: „Ich habe nicht verstanden, …“",
+     "loesung": "Zum Beispiel: Ich habe nicht verstanden, was wir zum Beobachten mitbringen sollen.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: Ich habe nicht verstanden, was wir zum Beobachten mitbringen sollen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -429,11 +431,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Höre die Durchsage. Schreibe nur Stichwörter."
+     "text": "Höre die Durchsage. Schreibe nur Stichwörter.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Frage",
@@ -480,21 +484,27 @@
      "sp": 2,
      "kopf": true,
      "zh": 12,
-     "breiten": "gleich"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Angabe ist ungenau? Schreibe deine Nachfrage auf.",
+     "loesung": "„Etwas zum Beobachten“ ist ungenau. Zum Beispiel: Was sollen wir zum Beobachten mitbringen? Antwort: eine Lupe oder ein Fernglas, wenn ihr eins habt.",
      "niveau": 2,
      "z": 2,
-     "loesung": "„Etwas zum Beobachten“ ist ungenau. Zum Beispiel: Was sollen wir zum Beobachten mitbringen? Antwort: eine Lupe oder ein Fernglas, wenn ihr eins habt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum braucht ihr kein Sitzkissen? Schreibe den Grund auf.",
+     "loesung": "Am Teich stehen Bänke.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Am Teich stehen Bänke."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -508,30 +518,36 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Scanne den Code. Dann hörst du die Durchsage noch einmal. Prüfe deinen Hörzettel mit einer anderen Farbe."
+     "text": "Scanne den Code. Dann hörst du die Durchsage noch einmal. Prüfe deinen Hörzettel mit einer anderen Farbe.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "qr",
      "ziel": "vorlesen",
+     "url": "",
      "text": "Liebe Klasse 4, am Donnerstag wandern wir zum Waldteich. Wir treffen uns um 8 Uhr am Schultor, nicht im Klassenraum. Zieht feste Schuhe an. Packt eine Trinkflasche, ein Frühstück und eine Regenjacke ein. Ein Sitzkissen braucht ihr nicht, am Teich stehen Bänke. Bringt auch etwas zum Beobachten mit. Um halb eins sind wir zurück. Wer abgeholt wird, gibt bis Dienstag einen Zettel der Eltern ab.",
      "groesse": 55,
      "align": "mitte",
-     "unter": "Durchsage zum Wandertag"
+     "unter": "Durchsage zum Wandertag",
+     "typ": "qr"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine eigene Durchsage mit vier Angaben: Was? Wann? Wo? Was mitbringen?",
+     "loesung": "Zum Beispiel: Am Freitag ist Lesenacht. Kommt um 18 Uhr in die Turnhalle. Bringt einen Schlafsack und ein Buch mit.",
      "niveau": 2,
      "z": 4,
-     "loesung": "Zum Beispiel: Am Freitag ist Lesenacht. Kommt um 18 Uhr in die Turnhalle. Bringt einen Schlafsack und ein Buch mit."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Lies deine Durchsage vor. Dein Partnerkind notiert Stichwörter. Vergleicht: Was hat gefehlt?",
+     "loesung": "Zum Beispiel: Die Uhrzeit hat gefehlt, weil ich sie zu schnell gesagt habe.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zum Beispiel: Die Uhrzeit hat gefehlt, weil ich sie zu schnell gesagt habe."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

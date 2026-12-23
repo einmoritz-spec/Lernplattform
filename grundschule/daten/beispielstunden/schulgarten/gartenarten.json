@@ -315,25 +315,26 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/gartentypen-1.webp",
      "ratio": 1.249,
      "breite": 96,
-     "bf": 0.5,
      "align": "mitte",
-     "unter": "oben Garten 1, unten Garten 2"
+     "rahmen": false,
+     "unter": "oben Garten 1, unten Garten 2",
+     "typ": "bild",
+     "bf": 0.5
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/fibel/gartentypen-2.webp",
      "ratio": 1.356,
      "breite": 89,
-     "bf": 0.5,
      "align": "mitte",
-     "unter": "oben 3, Mitte 4, unten 5"
+     "rahmen": false,
+     "unter": "oben 3, Mitte 4, unten 5",
+     "typ": "bild",
+     "bf": 0.5
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Garten",
@@ -384,37 +385,44 @@
      "zh": 11,
      "align": "links",
      "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "anw": "Was siehst du? Wofür ist der Garten da? Kreuze an."
     },
     {
-     "typ": "kasten",
      "titel": "Wörter",
      "text": "das Haus, der Rasen, der Baum, die Kisten, der Zaun, das Dach, die Blumen, die Kräuter, die Steine",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Familie Aydin hat keinen Garten. Sie will mit anderen Gemüse ziehen. Welcher Garten passt?",
+     "loesung": "Der Gemeinschaftsgarten, Garten 2.",
      "niveau": 1,
      "z": 3,
-     "loesung": "Der Gemeinschaftsgarten, Garten 2."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welchen Garten möchtest du haben? Schreibe mit „weil“.",
+     "loesung": "Zum Beispiel: Ich möchte den Bauerngarten, weil dort viele bunte Blumen wachsen.",
      "niveau": 2,
      "z": 5,
-     "loesung": "Zum Beispiel: Ich möchte den Bauerngarten, weil dort viele bunte Blumen wachsen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was kann ein Schulgarten noch, außer ernten und ausruhen?",
+     "loesung": "Zum Beispiel: Man kann dort Pflanzen und Tiere erforschen und lernen.",
      "niveau": 3,
      "z": 4,
-     "loesung": "Zum Beispiel: Man kann dort Pflanzen und Tiere erforschen und lernen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

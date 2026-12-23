@@ -339,15 +339,17 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "In der Pubertät werden aus Kindern junge Erwachsene. Botenstoffe im Körper, die **Hormone**, starten diese Zeit.\n**Bei allen:** Man wächst. Haare wachsen unter den Achseln und im Intimbereich. Der Schweiß riecht. Fast alle bekommen Pickel. Die Gefühle gehen auf und ab.\n**Bei Mädchen:** Die Brust wächst. Hüfte und Po werden runder. Die erste Regelblutung kommt, meist zwischen 11 und 15 Jahren.\n**Bei Jungen:** Die Stimme bricht (Stimmbruch). Barthaare wachsen. Die Schultern werden breiter. Der erste Samenerguss kommt, oft im Schlaf."
+     "text": "In der Pubertät werden aus Kindern junge Erwachsene. Botenstoffe im Körper, die **Hormone**, starten diese Zeit.\n**Bei allen:** Man wächst. Haare wachsen unter den Achseln und im Intimbereich. Der Schweiß riecht. Fast alle bekommen Pickel. Die Gefühle gehen auf und ab.\n**Bei Mädchen:** Die Brust wächst. Hüfte und Po werden runder. Die erste Regelblutung kommt, meist zwischen 11 und 15 Jahren.\n**Bei Jungen:** Die Stimme bricht (Stimmbruch). Barthaare wachsen. Die Schultern werden breiter. Der erste Samenerguss kommt, oft im Schlaf.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "gruppen",
      "anw": "Bei wem passiert das? Kreuze an.",
      "vorlage": "eigen",
      "modus": "tabelle",
-     "eigenSpalten": "Mädchen, Jungen, beide",
+     "n": 10,
      "items": [
       [
        "Man wächst.",
@@ -390,21 +392,26 @@
        2
       ]
      ],
-     "n": 10
+     "eigenSpalten": "Mädchen, Jungen, beide",
+     "eigenItems": "",
+     "typ": "gruppen",
+     "lin": "4"
     },
     {
-     "typ": "aufgabe",
      "anw": "Tom ist 11 und merkt noch nichts. Lina ist 10 und wächst schon schnell. Ist das normal? Erkläre.",
+     "loesung": "Ja. Die Pubertät beginnt bei jedem Kind zu einer anderen Zeit, bei manchen früher und bei anderen später.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Ja. Die Pubertät beginnt bei jedem Kind zu einer anderen Zeit, bei manchen früher und bei anderen später."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Jemand fühlt sich unsicher und fragt sich: Ist bei mir alles normal? Was kann helfen?",
+     "loesung": "Mit einer vertrauten Person sprechen, eine Frage in die Box werfen oder die Nummer gegen Kummer anrufen.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Mit einer vertrauten Person sprechen, eine Frage in die Box werfen oder die Nummer gegen Kummer anrufen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -422,12 +429,13 @@
    },
    "bs": [
     {
-     "typ": "ticket",
      "art": "frage",
+     "woerter": "",
      "frage": "Schreibe deine Frage auf oder „Ich habe keine Frage“. Kein Name.",
      "sp": 2,
      "n": 8,
-     "name": false
+     "name": false,
+     "typ": "ticket"
     }
    ]
   }

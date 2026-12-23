@@ -283,19 +283,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So ist ein Passwort stark",
      "text": "Mindestens 12 Zeichen. Große und kleine Buchstaben. Zahlen und Sonderzeichen.\nNicht aus Namen oder Geburtstagen. Für jedes Konto ein eigenes Passwort.",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüfe die Passwörter. Schreibe ja oder nein in jedes Feld.",
+     "loesung": "1234: nein, nein, ja, nein, ja. bello: nein, nein, nein, nein, ja. Bello2016: nein, ja, ja, nein, ja. MHBw…: ja, ja, ja, ja, nein. Passwort123!: ja, ja, ja, ja, ja.",
+     "niveau": 0,
      "z": 0,
-     "loesung": "1234: nein, nein, ja, nein, ja. bello: nein, nein, nein, nein, ja. Bello2016: nein, ja, ja, nein, ja. MHBw…: ja, ja, ja, ja, nein. Passwort123!: ja, ja, ja, ja, ja."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Passwort",
@@ -350,21 +352,27 @@
      "sp": 6,
      "kopf": true,
      "zh": 14,
-     "breiten": "inhalt"
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zähle die Zeichen von Bello2016. Wie viele fehlen bis 12?",
+     "loesung": "9 Zeichen, es fehlen 3.",
      "niveau": 1,
      "z": 1,
-     "loesung": "9 Zeichen, es fehlen 3."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist „Passwort123!“ trotzdem schlecht?",
+     "loesung": "Es ist ein bekanntes Wort mit einer einfachen Zahlenfolge. Das kann man leicht raten.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Es ist ein bekanntes Wort mit einer einfachen Zahlenfolge. Das kann man leicht raten."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -378,20 +386,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Der Merksatz-Trick",
      "text": "**Mein Hund Bello wurde 2019 geboren und liebt rote Bälle!**\nVon jedem Wort den ersten Buchstaben, Zahlen ganz, das Satzzeichen dazu: **MHBw2019gulrB!**",
-     "stil": "idee"
+     "stil": "idee",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mach ein Passwort aus diesem Satz: Am Samstag essen 3 kleine Igel gern 2 rote saftige Birnen!",
+     "loesung": "ASe3kIg2rsB!",
      "niveau": 1,
      "z": 1,
-     "loesung": "ASe3kIg2rsB!"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "1",
@@ -425,21 +434,28 @@
      "zl": 2,
      "sp": 12,
      "kopf": true,
-     "zh": 12
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde einen eigenen Satz zum Üben. Er soll eine Zahl und ein Satzzeichen haben.",
+     "loesung": "Zum Beispiel: In meiner roten Kiste liegen 7 grüne Frösche und 2 Bälle!",
      "niveau": 2,
      "z": 3,
-     "loesung": "Zum Beispiel: In meiner roten Kiste liegen 7 grüne Frösche und 2 Bälle!"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe das Übungspasswort zu deinem Satz. Zähle: Sind es mindestens 12 Zeichen?",
+     "loesung": "Zum Beispiel: ImrKl7gFu2B! Das sind 12 Zeichen.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Zum Beispiel: ImrKl7gFu2B! Das sind 12 Zeichen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

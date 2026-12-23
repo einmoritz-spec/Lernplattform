@@ -345,13 +345,14 @@
    },
    "bs": [
     {
-     "typ": "wuerfelbau",
      "anw": "Baue nach dem Bauplan. Wie viele Würfel sind es?",
      "modus": "bauen",
      "feld": "3",
-     "eigen": true,
      "n": 2,
+     "stufe": "mittel",
      "planN": "3",
+     "typ": "wuerfelbau",
+     "eigen": true,
      "geb": [
       [
        [
@@ -469,13 +470,14 @@
      "niveau": 1
     },
     {
-     "typ": "wuerfelbau",
      "anw": "Baue. Sage zuerst, wie viele Würfel du brauchst.",
      "modus": "bauen",
      "feld": "3",
-     "eigen": true,
      "n": 1,
+     "stufe": "mittel",
      "planN": "3",
+     "typ": "wuerfelbau",
+     "eigen": true,
      "geb": [
       [
        [
@@ -538,11 +540,12 @@
      "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Welches Gebäude ist am schwierigsten? Warum?",
-     "z": 2,
      "loesung": "Zum Beispiel: Das Gebäude in Aufgabe 2, weil es drei Reihen hat.",
-     "niveau": 3
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -556,13 +559,14 @@
    },
    "bs": [
     {
-     "typ": "wuerfelbau",
      "anw": "Schreibe den Bauplan. Baue, wenn du unsicher bist.",
      "modus": "bauplan",
      "feld": "3",
-     "eigen": true,
      "n": 2,
+     "stufe": "mittel",
      "planN": "3",
+     "typ": "wuerfelbau",
+     "eigen": true,
      "geb": [
       [
        [
@@ -680,13 +684,14 @@
      "niveau": 1
     },
     {
-     "typ": "wuerfelbau",
      "anw": "Schreibe den Bauplan.",
      "modus": "bauplan",
      "feld": "3",
-     "eigen": true,
      "n": 1,
+     "stufe": "mittel",
      "planN": "3",
+     "typ": "wuerfelbau",
+     "eigen": true,
      "geb": [
       [
        [
@@ -749,11 +754,12 @@
      "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Baue ein eigenes Gebäude aus 10 Würfeln. Schreibe den Bauplan auf ein Blatt.",
-     "z": 0,
      "loesung": "Eigene Lösung. Summe der Zahlen im Plan: 10.",
-     "niveau": 3
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -767,13 +773,14 @@
    },
    "bs": [
     {
-     "typ": "wuerfelbau",
      "anw": "Welche Baupläne passen zum Gebäude? Kreuze alle an.",
      "modus": "passt",
      "feld": "2",
-     "eigen": true,
      "n": 2,
+     "stufe": "mittel",
      "planN": "3",
+     "typ": "wuerfelbau",
+     "eigen": true,
      "geb": [
       [
        [
@@ -911,11 +918,12 @@
      "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum passen bei beiden Gebäuden zwei Pläne?",
-     "z": 3,
      "loesung": "Ein Würfel hinten kann von vorne verdeckt sein. Im Bild sieht man nicht, ob er da ist.",
-     "niveau": 3
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

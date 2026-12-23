@@ -378,12 +378,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Lege 7 Euro. Tausche ein Stück. Trage jede Börse ein.",
-     "gr": "gross"
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Börse",
@@ -438,15 +439,20 @@
      "zl": 7,
      "sp": 5,
      "kopf": true,
+     "zh": 19,
      "align": "mitte",
-     "zh": 19
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male die Börse mit den wenigsten Stücken rot an und die mit den meisten blau.",
+     "loesung": "Die sechs Börsen, nach Stücken geordnet: 5+2 (2 Stücke), 5+1+1 (3), 2+2+2+1 (4), 2+2+1+1+1 (5), 2+1+1+1+1+1 (6), 1+1+1+1+1+1+1 (7). Die wenigsten Stücke hat Börse 1, die meisten die Börse mit sieben 1-Euro-Münzen.",
      "niveau": 0,
      "z": 0,
-     "loesung": "Die sechs Börsen, nach Stücken geordnet: 5+2 (2 Stücke), 5+1+1 (3), 2+2+2+1 (4), 2+2+1+1+1 (5), 2+1+1+1+1+1 (6), 1+1+1+1+1+1+1 (7). Die wenigsten Stücke hat Börse 1, die meisten die Börse mit sieben 1-Euro-Münzen."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -460,10 +466,17 @@
    },
    "bs": [
     {
-     "typ": "geld",
      "anw": "Wie viel Geld ist es?",
-     "niveau": 1,
+     "n": 4,
+     "max": 10,
+     "cent": true,
      "modus": "zaehlen",
+     "serie": "euro",
+     "arten": 3,
+     "frage": false,
+     "fz": 2,
+     "typ": "geld",
+     "niveau": 1,
      "items": [
       600,
       800,
@@ -471,24 +484,31 @@
      ]
     },
     {
-     "typ": "geld",
      "anw": "Zeichne den Betrag mit wenigen Münzen und Scheinen.",
-     "niveau": 2,
+     "n": 4,
+     "max": 10,
+     "cent": true,
      "modus": "legen",
+     "serie": "euro",
+     "arten": 3,
+     "frage": false,
+     "fz": 2,
+     "typ": "geld",
+     "niveau": 2,
      "items": [
       900,
       1400
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Tom hat weniger Stücke als Mia, aber mehr Geld. Male.",
+     "loesung": "Zum Beispiel: Tom hat zwei 2-Euro-Münzen (4 Euro, 2 Stücke). Mia hat drei 1-Euro-Münzen (3 Euro, 3 Stücke).",
      "niveau": 3,
      "z": 0,
-     "loesung": "Zum Beispiel: Tom hat zwei 2-Euro-Münzen (4 Euro, 2 Stücke). Mia hat drei 1-Euro-Münzen (3 Euro, 3 Stücke)."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Tom",
@@ -502,8 +522,12 @@
      "zl": 2,
      "sp": 2,
      "kopf": true,
+     "zh": 14,
      "align": "mitte",
-     "zh": 14
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

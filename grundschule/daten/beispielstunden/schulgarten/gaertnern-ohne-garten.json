@@ -367,14 +367,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "zl": 6,
-     "sp": 3,
-     "kopf": true,
-     "breiten": "inhalt",
-     "align": "links",
-     "zh": 11,
-     "farbe": "gruen",
      "zellen": [
       [
        "Schritt",
@@ -406,16 +398,26 @@
        "Ich gieße, bis unten Wasser kommt.",
        "☐"
       ]
-     ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle"
     },
     {
-     "typ": "beschriften",
      "anw": "So sieht es in der Tüte aus. Schreibe die Wörter an die Linien.",
      "bildart": "eigen",
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20400%22%20width%3D%22300%22%20height%3D%22400%22%3E%3Cpath%20d%3D%22M55%2030%20L245%2030%20L245%20370%20L55%20370%20Z%22%20fill%3D%22%23ffffff%22/%3E%3Crect%20x%3D%2257%22%20y%3D%22100%22%20width%3D%22186%22%20height%3D%22225%22%20fill%3D%22%238a6240%22/%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%22135%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22180%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22170%22%20cy%3D%22230%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22260%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22215%22%20cy%3D%22280%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22300%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%2275%22%20cy%3D%22210%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22225%22%20cy%3D%22215%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%22130%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22105%22%20cy%3D%22160%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%22190%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22125%22%20cy%3D%22245%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22255%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Cellipse%20cx%3D%22105%22%20cy%3D%22116%22%20rx%3D%229%22%20ry%3D%226%22%20fill%3D%22%23d98b3a%22%20stroke%3D%22%235a3010%22%20stroke-width%3D%222%22/%3E%3Cellipse%20cx%3D%22150%22%20cy%3D%22116%22%20rx%3D%229%22%20ry%3D%226%22%20fill%3D%22%23d98b3a%22%20stroke%3D%22%235a3010%22%20stroke-width%3D%222%22/%3E%3Cellipse%20cx%3D%22195%22%20cy%3D%22116%22%20rx%3D%229%22%20ry%3D%226%22%20fill%3D%22%23d98b3a%22%20stroke%3D%22%235a3010%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2257%22%20y%3D%22325%22%20width%3D%22186%22%20height%3D%2243%22%20fill%3D%22%23f1dcae%22/%3E%3Crect%20x%3D%2262%22%20y%3D%22332%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%2815%2072%20337%29%22/%3E%3Crect%20x%3D%2292%22%20y%3D%22345%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-20%20102%20350%29%22/%3E%3Crect%20x%3D%22120%22%20y%3D%22330%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%2830%20130%20335%29%22/%3E%3Crect%20x%3D%22150%22%20y%3D%22348%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-10%20160%20353%29%22/%3E%3Crect%20x%3D%22180%22%20y%3D%22333%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%2825%20190%20338%29%22/%3E%3Crect%20x%3D%22212%22%20y%3D%22345%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-25%20222%20350%29%22/%3E%3Crect%20x%3D%2275%22%20y%3D%22352%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%285%2085%20357%29%22/%3E%3Crect%20x%3D%22135%22%20y%3D%22352%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%2840%20145%20357%29%22/%3E%3Crect%20x%3D%22195%22%20y%3D%22354%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%280%20205%20359%29%22/%3E%3Crect%20x%3D%22225%22%20y%3D%22330%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-35%20235%20335%29%22/%3E%3Crect%20x%3D%22108%22%20y%3D%22336%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-5%20118%20341%29%22/%3E%3Crect%20x%3D%22165%22%20y%3D%22336%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-40%20175%20341%29%22/%3E%3Cpath%20d%3D%22M55%2030%20L55%20370%20L130%20370%20M170%20370%20L245%20370%20L245%2030%22%20fill%3D%22none%22%20stroke%3D%22%231f4f8a%22%20stroke-width%3D%227%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E",
-     "ratio": 0.75,
+     "pkte": "Samen | 35 | 29\nErde | 68 | 55\nHolz | 30 | 87\nLoch | 50 | 92.5",
      "modus": "wort",
-     "pkte": "Samen | 35 | 29\nErde | 68 | 55\nHolz | 30 | 87\nLoch | 50 | 92.5"
+     "ratio": 0.75,
+     "typ": "beschriften",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20400%22%20width%3D%22300%22%20height%3D%22400%22%3E%3Cpath%20d%3D%22M55%2030%20L245%2030%20L245%20370%20L55%20370%20Z%22%20fill%3D%22%23ffffff%22/%3E%3Crect%20x%3D%2257%22%20y%3D%22100%22%20width%3D%22186%22%20height%3D%22225%22%20fill%3D%22%238a6240%22/%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%22135%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22180%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22170%22%20cy%3D%22230%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22260%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22215%22%20cy%3D%22280%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22300%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%2275%22%20cy%3D%22210%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22225%22%20cy%3D%22215%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%22130%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22105%22%20cy%3D%22160%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%22190%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22125%22%20cy%3D%22245%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22255%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Cellipse%20cx%3D%22105%22%20cy%3D%22116%22%20rx%3D%229%22%20ry%3D%226%22%20fill%3D%22%23d98b3a%22%20stroke%3D%22%235a3010%22%20stroke-width%3D%222%22/%3E%3Cellipse%20cx%3D%22150%22%20cy%3D%22116%22%20rx%3D%229%22%20ry%3D%226%22%20fill%3D%22%23d98b3a%22%20stroke%3D%22%235a3010%22%20stroke-width%3D%222%22/%3E%3Cellipse%20cx%3D%22195%22%20cy%3D%22116%22%20rx%3D%229%22%20ry%3D%226%22%20fill%3D%22%23d98b3a%22%20stroke%3D%22%235a3010%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2257%22%20y%3D%22325%22%20width%3D%22186%22%20height%3D%2243%22%20fill%3D%22%23f1dcae%22/%3E%3Crect%20x%3D%2262%22%20y%3D%22332%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%2815%2072%20337%29%22/%3E%3Crect%20x%3D%2292%22%20y%3D%22345%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-20%20102%20350%29%22/%3E%3Crect%20x%3D%22120%22%20y%3D%22330%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%2830%20130%20335%29%22/%3E%3Crect%20x%3D%22150%22%20y%3D%22348%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-10%20160%20353%29%22/%3E%3Crect%20x%3D%22180%22%20y%3D%22333%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%2825%20190%20338%29%22/%3E%3Crect%20x%3D%22212%22%20y%3D%22345%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-25%20222%20350%29%22/%3E%3Crect%20x%3D%2275%22%20y%3D%22352%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%285%2085%20357%29%22/%3E%3Crect%20x%3D%22135%22%20y%3D%22352%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%2840%20145%20357%29%22/%3E%3Crect%20x%3D%22195%22%20y%3D%22354%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%280%20205%20359%29%22/%3E%3Crect%20x%3D%22225%22%20y%3D%22330%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-35%20235%20335%29%22/%3E%3Crect%20x%3D%22108%22%20y%3D%22336%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-5%20118%20341%29%22/%3E%3Crect%20x%3D%22165%22%20y%3D%22336%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-40%20175%20341%29%22/%3E%3Cpath%20d%3D%22M55%2030%20L55%20370%20L130%20370%20M170%20370%20L245%20370%20L245%2030%22%20fill%3D%22none%22%20stroke%3D%22%231f4f8a%22%20stroke-width%3D%227%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E",
+     "lin": "4"
     }
    ]
   },
@@ -429,34 +431,36 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Die Tüte hat ein Loch. Wohin läuft das Wasser? Male es.",
+     "loesung": "Wasser tropft unten in die Schale.",
      "niveau": 1,
      "z": 2,
      "lin": "0",
-     "loesung": "Wasser tropft unten in die Schale."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum braucht die Tüte ein Loch?",
+     "loesung": "Sonst steht das Wasser. Die Wurzeln brauchen Luft.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Sonst steht das Wasser. Die Wurzeln brauchen Luft."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Es hat geregnet. Musst du trotzdem gießen? Sag, warum.",
+     "loesung": "Ja, vielleicht. In die kleine Tüte fällt wenig Regen.",
      "niveau": 3,
      "z": 1,
-     "loesung": "Ja, vielleicht. In die kleine Tüte fällt wenig Regen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "beobachtung",
      "anw": "Fühle jeden Tag mit dem Finger. Ist die Erde trocken, dann gieße.",
      "art": "frei",
-     "eigenSp": "Tag, trocken?, gegossen?",
+     "n": 5,
      "tage": "wochentage",
-     "n": 5
+     "eigenSp": "Tag, trocken?, gegossen?",
+     "typ": "beobachtung"
     }
    ]
   }

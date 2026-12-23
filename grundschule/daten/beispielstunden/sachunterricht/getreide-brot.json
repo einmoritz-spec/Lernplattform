@@ -426,29 +426,40 @@
    },
    "bs": [
     {
-     "typ": "beschriften",
      "anw": "Beschrifte das Getreidekorn.",
      "bildart": "eigen",
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20360%22%20width%3D%22300%22%20height%3D%22360%22%3E%3Cpath%20d%3D%22M150%2012C232%2040%20262%20130%20258%20210C254%20298%20206%20348%20150%20348C94%20348%2046%20298%2042%20210C38%20130%2068%2040%20150%2012Z%22%20fill%3D%22%23c8924f%22%20stroke%3D%22%235b3a16%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M150%2038C212%2066%20236%20138%20234%20208C231%20282%20196%20324%20150%20324C104%20324%2069%20282%2066%20208C64%20138%2088%2066%20150%2038Z%22%20fill%3D%22%23fbf1d4%22%20stroke%3D%22%238a6a35%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M76%20240C100%20228%20140%20244%20152%20270C164%20296%20152%20318%20134%20318C106%20314%2082%20286%2076%20240Z%22%20fill%3D%22%23f0b429%22%20stroke%3D%22%238a5a00%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M150%2050C142%20110%20158%20170%20148%20225%22%20fill%3D%22none%22%20stroke%3D%22%23c9a968%22%20stroke-width%3D%223%22/%3E%3C/svg%3E",
-     "ratio": 0.833,
      "pkte": "Schale | 17 | 45\nMehlkörper | 62 | 38\nKeimling | 36 | 78",
-     "modus": "wort"
+     "modus": "wort",
+     "ratio": 0.833,
+     "typ": "beschriften",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20360%22%20width%3D%22300%22%20height%3D%22360%22%3E%3Cpath%20d%3D%22M150%2012C232%2040%20262%20130%20258%20210C254%20298%20206%20348%20150%20348C94%20348%2046%20298%2042%20210C38%20130%2068%2040%20150%2012Z%22%20fill%3D%22%23c8924f%22%20stroke%3D%22%235b3a16%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M150%2038C212%2066%20236%20138%20234%20208C231%20282%20196%20324%20150%20324C104%20324%2069%20282%2066%20208C64%20138%2088%2066%20150%2038Z%22%20fill%3D%22%23fbf1d4%22%20stroke%3D%22%238a6a35%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M76%20240C100%20228%20140%20244%20152%20270C164%20296%20152%20318%20134%20318C106%20314%2082%20286%2076%20240Z%22%20fill%3D%22%23f0b429%22%20stroke%3D%22%238a5a00%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M150%2050C142%20110%20158%20170%20148%20225%22%20fill%3D%22none%22%20stroke%3D%22%23c9a968%22%20stroke-width%3D%223%22/%3E%3C/svg%3E",
+     "lin": "4"
     },
     {
-     "typ": "zuordnen",
      "anw": "Was steckt vor allem darin? Verbinde.",
      "text": "Schale = Ballaststoffe, Mineralstoffe und Vitamine\nMehlkörper = Stärke\nKeimling = Fett",
      "reihe": [
       1,
       2,
       0
-     ]
+     ],
+     "typ": "zuordnen"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze ein.",
      "text": "Werden alle essbaren Teile des [Korns] verwendet, spricht man von [Vollkorn].",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     }
    ]
   },
@@ -462,8 +473,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Erst ansehen, dann riechen, dann kosten. Schreibe deine Wörter auf.",
      "zellen": [
       [
        "",
@@ -499,28 +508,37 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 17
+     "zh": 17,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Erst ansehen, dann riechen, dann kosten. Schreibe deine Wörter auf.",
+     "kopfSp": true
     },
     {
-     "typ": "kasten",
      "titel": "Wortspeicher",
      "text": "Sehen: hell, dunkel, fein, grob, mit Körnern\nRiechen: würzig, frisch, mild\nKauen: hart, weich, locker, fest, körnig\nSchmecken: würzig, süß, salzig, mild",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ich vermute: Welches Brot ist ein Vollkornbrot? Warum?",
+     "loesung": "Freie Vermutung mit Begründung. Überprüft wird sie mit den Zutatenlisten: Es ist Brot B.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Freie Vermutung mit Begründung. Überprüft wird sie mit den Zutatenlisten: Es ist Brot B."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche zwei Brote: Was ist gleich, was ist verschieden?",
+     "loesung": "Zum Beispiel: B und C sind beide fest, aber nur bei C sieht man ganze Körner.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: B und C sind beide fest, aber nur bei C sieht man ganze Körner."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -534,19 +552,20 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Die Regel",
      "text": "Nur wenn mindestens **90 %** des Getreides Vollkorn sind, ist es ein Vollkornbrot. 90 % heißt: mindestens 9 von 10 Teilen.",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Zutatenlisten",
      "text": "**Brot A** (sehr dunkel): Weizenmehl, Wasser, Sonnenblumenkerne, Gerstenmalzextrakt, Hefe, Salz. Vollkorn: 0 % vom Getreide\n**Brot B** (braun, ganz fein): Roggenvollkornmehl, Weizenvollkornmehl, Wasser, Hefe, Salz. Vollkorn: 100 % vom Getreide\n**Brot C** (hell, mit Körnern): Weizenmehl, Weizenvollkornmehl, Wasser, Haferflocken, Leinsamen, Hefe, Salz. Vollkorn: 30 % vom Getreide",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Brot",
@@ -572,28 +591,36 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 8
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welches Brot ist ein Vollkornbrot? Woran erkennst du das?",
+     "loesung": "Brot B. 100 % vom Getreide sind Vollkorn, das sind mehr als 90 %.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Brot B. 100 % vom Getreide sind Vollkorn, das sind mehr als 90 %."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Tim sagt: „Brot A ist am dunkelsten. Also ist es Vollkornbrot.“ Hat er recht? Begründe.",
+     "loesung": "Nein. Brot A hat kein Vollkorn. Die Farbe kommt vom Gerstenmalzextrakt.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Nein. Brot A hat kein Vollkorn. Die Farbe kommt vom Gerstenmalzextrakt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "In Brot C sieht man Körner. Warum ist es trotzdem kein Vollkornbrot?",
+     "loesung": "Nur 30 % vom Getreide sind Vollkorn. Körner zum Ansehen reichen nicht, es müssen mindestens 90 % sein.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Nur 30 % vom Getreide sind Vollkorn. Körner zum Ansehen reichen nicht, es müssen mindestens 90 % sein."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

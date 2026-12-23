@@ -338,12 +338,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Die Sanduhr läuft eine Minute. Zeichne danach ein kurzes oder ein langes Stöckchen.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Was ich tue",
@@ -362,28 +364,35 @@
      "sp": 2,
      "kopf": true,
      "zh": 26,
-     "align": "links"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Minute kam dir länger vor? Schreibe den Satz zu Ende: Länger kam mir die Minute vor beim …",
+     "loesung": "Zum Beispiel: Beim Warten.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Zum Beispiel: Beim Warten."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Sanduhr lief beide Male gleich lang. Warum fühlt es sich verschieden an?",
+     "loesung": "Beim Warten passiert wenig. Man achtet auf die Zeit, sie scheint langsam.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Beim Warten passiert wenig. Man achtet auf die Zeit, sie scheint langsam."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum richten sich in der Schule alle nach der Uhr? Nenne ein Beispiel.",
+     "loesung": "Damit alle gleichzeitig zur Pause gehen und niemand warten muss.",
      "niveau": 3,
      "z": 1,
-     "loesung": "Damit alle gleichzeitig zur Pause gehen und niemand warten muss."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -396,8 +405,10 @@
    },
    "bs": [
     {
-     "typ": "zeitschaetzen",
      "anw": "Wie lange dauert das? Schätze zuerst. Miss dann.",
+     "sym": [
+      "schreiben"
+     ],
      "items": [
       "abc",
       "schuhe",
@@ -407,7 +418,8 @@
      "einheit": "s",
      "bilder": true,
      "frage": true,
-     "quelle": true
+     "quelle": true,
+     "typ": "zeitschaetzen"
     }
    ]
   }

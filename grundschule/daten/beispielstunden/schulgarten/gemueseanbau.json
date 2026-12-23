@@ -389,18 +389,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**So liest du:** Suche links deine Pflanze. Lies dann, wer ein guter und wer ein schlechter Nachbar ist."
+     "text": "**So liest du:** Suche links deine Pflanze. Lies dann, wer ein guter und wer ein schlechter Nachbar ist.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
-     "zl": 4,
-     "sp": 3,
-     "kopf": true,
-     "kopfSp": true,
-     "breiten": "inhalt",
-     "zh": 22,
-     "farbe": "gruen",
      "zellen": [
       [
        "Pflanze",
@@ -422,13 +417,24 @@
        "Bohne, Erbse, Kohlrabi, Möhre, Radieschen, Tomate",
        "Petersilie, Sellerie"
       ]
-     ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 22,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "kasten",
      "titel": "Mischkultur",
+     "text": "Verschiedene Gemüse wachsen zusammen in einem Beet.",
      "stil": "info",
-     "text": "Verschiedene Gemüse wachsen zusammen in einem Beet."
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -442,7 +448,6 @@
    },
    "bs": [
     {
-     "typ": "gemuese",
      "anw": "Kreuze an: Sind das gute oder schlechte Nachbarn? Schau auf der Karte nach.",
      "sym": [
       "ankreuzen"
@@ -461,6 +466,12 @@
       "Kohlrabi"
      ],
      "fest": true,
+     "mitte": "Tomaten",
+     "art": "gemischt",
+     "vorg": false,
+     "speicher": true,
+     "loesText": true,
+     "typ": "gemuese",
      "mix": [
       0.1134020618556701,
       0.4948453608247423,
@@ -579,18 +590,20 @@
      "_n": 8
     },
     {
-     "typ": "aufgabe",
      "anw": "Nenne zwei Nachbarn der Gurke, die nicht passen.",
+     "loesung": "Radieschen und Tomate.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Radieschen und Tomate."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Profis: Warum ist es gut, wenn Pflanzen mit tiefen und mit flachen Wurzeln in einem Beet stehen?",
+     "loesung": "Sie holen Wasser und Nährstoffe aus verschiedenen Bodenschichten.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Sie holen Wasser und Nährstoffe aus verschiedenen Bodenschichten."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -603,16 +616,19 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schneide die Karten aus. Die Zahl ist der Abstand in der Reihe."
+     "text": "Schneide die Karten aus. Die Zahl ist der Abstand in der Reihe.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "wortkarten",
      "woerter": "Tomate: 50 cm\nKopfsalat: 25 cm\nKohlrabi: 25 cm\nRote Bete: 10 cm\nSpinat: 5 cm\nBuschbohne: 5 cm\nMöhre: 4 cm\nRadieschen: 3 cm\nGurke: 30 cm\nKartoffel: 30 cm\nErbse: 5 cm\nTagetes: zwischen die Tomaten",
      "art": "karte",
      "proZeile": 2,
      "artikel": false,
-     "groesse": 1.8
+     "groesse": 1.8,
+     "typ": "wortkarten"
     }
    ]
   },
@@ -626,18 +642,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "In jede Reihe passen 100 cm. Teile 100 cm durch den Abstand."
+     "text": "In jede Reihe passen 100 cm. Teile 100 cm durch den Abstand.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
-     "zl": 4,
-     "sp": 4,
-     "kopf": true,
-     "kopfSp": true,
-     "zh": 16,
-     "align": "mitte",
-     "farbe": "gruen",
      "zellen": [
       [
        "Reihe",
@@ -663,28 +674,41 @@
        "",
        ""
       ]
-     ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 16,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Pflanzen stehen in eurem ganzen Beet? Rechne.",
+     "loesung": "Beispiel mit zweimal Kopfsalat: 4 + 2 + 4 = 10 Pflanzen.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Beispiel mit zweimal Kopfsalat: 4 + 2 + 4 = 10 Pflanzen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Begründet eure Wahl: Neben die Tomate passt …, weil …",
+     "loesung": "Neben die Tomate passt der Kopfsalat, weil er bei den guten Nachbarn der Tomate steht.",
      "niveau": 1,
      "z": 3,
-     "loesung": "Neben die Tomate passt der Kopfsalat, weil er bei den guten Nachbarn der Tomate steht."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Profis: Ihr pflanzt Radieschen. Wie viele passen in eine Reihe? Was bleibt übrig?",
+     "loesung": "100 cm : 3 cm = 33 Rest 1. Es passen 33 Radieschen, 1 cm bleibt übrig.",
      "niveau": 3,
      "z": 2,
-     "loesung": "100 cm : 3 cm = 33 Rest 1. Es passen 33 Radieschen, 1 cm bleibt übrig."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

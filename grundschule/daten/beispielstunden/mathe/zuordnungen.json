@@ -372,16 +372,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Angebot",
-     "stil": "info",
      "text": "**3 Waffeln kosten 4 €.**",
-     "align": "mitte"
+     "stil": "info",
+     "align": "mitte",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
-     "anw": "Fülle die Tabelle. Schreibe unten, wie du rechnest.",
-     "niveau": 1,
      "zellen": [
       [
        "Waffeln",
@@ -408,14 +405,17 @@
      "zl": 3,
      "sp": 5,
      "kopf": false,
-     "kopfSp": true,
+     "zh": 13,
      "align": "mitte",
-     "zh": 13
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Fülle die Tabelle. Schreibe unten, wie du rechnest.",
+     "niveau": 1,
+     "kopfSp": true
     },
     {
-     "typ": "tabelle",
-     "anw": "Jetzt geht es mit Zusammenzählen.",
-     "niveau": 2,
      "zellen": [
       [
        "Waffeln",
@@ -445,23 +445,31 @@
      "zl": 3,
      "sp": 6,
      "kopf": false,
-     "kopfSp": true,
+     "zh": 13,
      "align": "mitte",
-     "zh": 13
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Jetzt geht es mit Zusammenzählen.",
+     "niveau": 2,
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie kommst du von 6 Waffeln zu 9 Waffeln? Und beim Preis?",
+     "loesung": "Ich rechne 6 + 3 = 9 Waffeln und 8 € + 4 € = 12 €.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Ich rechne 6 + 3 = 9 Waffeln und 8 € + 4 € = 12 €."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe einen Satz: Je mehr Waffeln, …",
+     "loesung": "Je mehr Waffeln ich kaufe, desto mehr Euro bezahle ich. Doppelt so viele Waffeln kosten doppelt so viel.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Je mehr Waffeln ich kaufe, desto mehr Euro bezahle ich. Doppelt so viele Waffeln kosten doppelt so viel."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -475,9 +483,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Limostand: 2 Becher kosten 3 €.",
-     "niveau": 1,
      "zellen": [
       [
        "Becher",
@@ -497,14 +502,17 @@
      "zl": 2,
      "sp": 5,
      "kopf": false,
-     "kopfSp": true,
+     "zh": 11,
      "align": "mitte",
-     "zh": 11
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Limostand: 2 Becher kosten 3 €.",
+     "niveau": 1,
+     "kopfSp": true
     },
     {
-     "typ": "tabelle",
-     "anw": "Eintritt: 4 Karten kosten 10 €. Nutze Halbieren.",
-     "niveau": 2,
      "zellen": [
       [
        "Karten",
@@ -524,23 +532,31 @@
      "zl": 2,
      "sp": 5,
      "kopf": false,
-     "kopfSp": true,
+     "zh": 11,
      "align": "mitte",
-     "zh": 11
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Eintritt: 4 Karten kosten 10 €. Nutze Halbieren.",
+     "niveau": 2,
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Am Limostand gibt es auch: 8 Becher für 10 €. Passt das zur Tabelle? Begründe.",
+     "loesung": "Nein. Nach der Tabelle kosten 8 Becher 12 €. Das Angebot ist 2 € billiger.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Nein. Nach der Tabelle kosten 8 Becher 12 €. Das Angebot ist 2 € billiger."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde ein Angebot, bei dem die große Menge nicht billiger ist. Erkläre.",
+     "loesung": "Zum Beispiel: 1 Becher kostet 2 €, 5 Becher kosten 11 €. Einzeln wären es nur 10 €.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zum Beispiel: 1 Becher kostet 2 €, 5 Becher kosten 11 €. Einzeln wären es nur 10 €."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -560,11 +576,12 @@
    },
    "bs": [
     {
-     "typ": "wortkarten",
      "woerter": "3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln",
+     "art": "karte",
      "proZeile": 2,
      "artikel": false,
-     "groesse": 2.5
+     "groesse": 2.5,
+     "typ": "wortkarten"
     }
    ]
   }

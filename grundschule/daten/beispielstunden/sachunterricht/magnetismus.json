@@ -324,12 +324,23 @@
    },
    "bs": [
     {
-     "typ": "forscherbogen",
      "anw": "Vermute, prüfe und kreuze an.",
      "versuch": "magnet",
      "modus": "tabelle",
+     "teile": [
+      "frage",
+      "vermutung",
+      "material",
+      "durchfuehrung",
+      "beobachtung",
+      "ergebnis"
+     ],
+     "hilfen": true,
+     "wortspeicher": false,
      "kreislauf": false,
-     "wortspeicher": false
+     "frageEigen": "",
+     "materialEigen": "",
+     "typ": "forscherbogen"
     }
    ]
   },
@@ -343,8 +354,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Kreuze an.",
      "zellen": [
       [
        "Münze",
@@ -380,34 +389,45 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 8
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Kreuze an."
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüfe deine Kreuze mit dem Magneten.",
+     "loesung": "5 Cent fest, 2 Euro wenig, 20 und 50 Cent nicht.",
+     "niveau": 0,
      "z": 0,
-     "loesung": "5 Cent fest, 2 Euro wenig, 20 und 50 Cent nicht."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male oder schreibe ein Ding, das der Magnet anzieht.",
+     "loesung": "die Büroklammer",
      "niveau": 1,
      "z": 1,
-     "loesung": "die Büroklammer"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Kim sagt: „Der Magnet zieht alle Metalle an.“ Stimmt das?",
+     "loesung": "Nein, Alufolie nicht.",
      "niveau": 2,
      "z": 1,
-     "loesung": "Nein, Alufolie nicht."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "In der Spardose sind 5-Cent- und 20-Cent-Münzen. Wie trennst du sie mit dem Magneten?",
+     "loesung": "Der Magnet holt nur die 5 Cent heraus.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Der Magnet holt nur die 5 Cent heraus."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

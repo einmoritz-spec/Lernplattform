@@ -381,34 +381,45 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%2052%22%3E%3Crect%20x%3D%224%22%20y%3D%226%22%20width%3D%2292%22%20height%3D%2216%22%20rx%3D%223%22%20fill%3D%22%23fff%22%20stroke%3D%22%23555%22%20stroke-width%3D%220.8%22/%3E%3Ccircle%20cx%3D%2211.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2222.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2233.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2244.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2255.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2266.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2277.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2288.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Crect%20x%3D%224%22%20y%3D%2234%22%20width%3D%2292%22%20height%3D%2216%22%20rx%3D%223%22%20fill%3D%22%23fff%22%20stroke%3D%22%23555%22%20stroke-width%3D%220.8%22/%3E%3Ccircle%20cx%3D%2211.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2222.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2233.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2244.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2255.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2266.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2277.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2288.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3C/svg%3E",
      "ratio": 0.26,
-     "breite": 48
+     "breite": 48,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Oben liegt Tilos Streifen. Unten ist er umgedreht. Schreibe zu beiden die Plusaufgabe.",
+     "loesung": "5 + 3 = 8 und 3 + 5 = 8",
+     "niveau": 0,
      "z": 1,
-     "loesung": "5 + 3 = 8 und 3 + 5 = 8"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Lege einen eigenen Streifen. Dreh ihn um. Schreibe beide Aufgaben.",
+     "loesung": "zum Beispiel 6 + 2 = 8 und 2 + 6 = 8",
+     "niveau": 0,
      "z": 1,
-     "loesung": "zum Beispiel 6 + 2 = 8 und 2 + 6 = 8"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Tilo sagt: 8 − 3 ist dasselbe wie 3 − 8. Lege mit Plättchen. Stimmt das?",
+     "loesung": "Nein. 8 − 3 = 5. Von 3 Plättchen kann ich nicht 8 wegnehmen.",
+     "niveau": 0,
      "z": 2,
-     "loesung": "Nein. 8 − 3 = 5. Von 3 Plättchen kann ich nicht 8 wegnehmen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wann darf ich tauschen? Schreibe: Ich darf tauschen, wenn …",
+     "loesung": "Ich darf tauschen, wenn ich plus rechne, weil kein Plättchen dazukommt oder wegkommt.",
+     "niveau": 0,
      "z": 2,
-     "loesung": "Ich darf tauschen, wenn ich plus rechne, weil kein Plättchen dazukommt oder wegkommt."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -422,10 +433,23 @@
    },
    "bs": [
     {
-     "typ": "paeckchen",
      "anw": "Tausche und rechne. Fang mit der großen Zahl an.",
-     "niveau": 1,
+     "aufbau": "zufall",
+     "art": "plus20",
+     "n": 12,
      "sp": 1,
+     "form": "linie",
+     "reihe": 0,
+     "eigene": "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13",
+     "op": "+",
+     "muster": "erster",
+     "bis": "20",
+     "schritt": "1",
+     "pk": 3,
+     "frage": false,
+     "fz": 2,
+     "typ": "paeckchen",
+     "niveau": 1,
      "eigenAn": true,
      "items": [
       {
@@ -463,10 +487,23 @@
      ]
     },
     {
-     "typ": "paeckchen",
      "anw": "Welche zwei Zahlen ergeben zusammen einen Zehner? Rechne sie zuerst.",
-     "niveau": 2,
+     "aufbau": "zufall",
+     "art": "plus20",
+     "n": 12,
      "sp": 1,
+     "form": "linie",
+     "reihe": 0,
+     "eigene": "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13",
+     "op": "+",
+     "muster": "erster",
+     "bis": "20",
+     "schritt": "1",
+     "pk": 3,
+     "frage": false,
+     "fz": 2,
+     "typ": "paeckchen",
+     "niveau": 2,
      "eigenAn": true,
      "items": [
       {
@@ -496,11 +533,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Darf man auch beim Malrechnen tauschen? Male Punkte für 3 · 4 und 4 · 3. Erkläre.",
+     "loesung": "Ja. 3 Reihen mit 4 Punkten und 4 Reihen mit 3 Punkten sind dasselbe Punktefeld, nur gedreht. Beide Male sind es 12.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Ja. 3 Reihen mit 4 Punkten und 4 Reihen mit 3 Punkten sind dasselbe Punktefeld, nur gedreht. Beide Male sind es 12."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -520,11 +558,13 @@
    },
    "bs": [
     {
-     "typ": "merkplakat",
      "titel": "Tauschen",
      "text": "Beim **Plus** darf ich die Zahlen tauschen. Beim **Minus** darf ich nicht tauschen.",
      "beispiel": "5 + 3 = 3 + 5\n8 − 3 geht, 3 − 8 geht nicht mit Plättchen",
-     "hoehe": "seite"
+     "symbol": "merken",
+     "farbe": "gelb",
+     "hoehe": "seite",
+     "typ": "merkplakat"
     }
    ]
   }

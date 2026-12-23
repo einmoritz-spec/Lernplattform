@@ -336,13 +336,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Merke",
+     "text": "**Wo** ist etwas? Dann heißt es **dem** oder **der**.\n**Wohin** kommt etwas? Dann heißt es **den**, **die** oder **das**.",
      "stil": "merk",
-     "text": "**Wo** ist etwas? Dann heißt es **dem** oder **der**.\n**Wohin** kommt etwas? Dann heißt es **den**, **die** oder **das**."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nomen",
@@ -368,14 +368,18 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "align": "links"
+     "zh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze ein: den, dem, die, der oder das.",
-     "niveau": 1,
+     "text": "Die Katze springt auf [den] Tisch.\nJetzt sitzt die Katze auf [dem] Tisch.\nPapa stellt die Tasche in [die] Ecke.\nNun steht die Tasche in [der] Ecke.\nDer Hund läuft unter [das] Sofa.\nDort liegt er unter [dem] Sofa.",
      "speicher": true,
-     "einmal": false,
+     "laenge": "gleich",
      "reihe": [
       2,
       0,
@@ -384,14 +388,22 @@
       5,
       3
      ],
-     "text": "Die Katze springt auf [den] Tisch.\nJetzt sitzt die Katze auf [dem] Tisch.\nPapa stellt die Tasche in [die] Ecke.\nNun steht die Tasche in [der] Ecke.\nDer Hund läuft unter [das] Sofa.\nDort liegt er unter [dem] Sofa."
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext",
+     "niveau": 1,
+     "einmal": false
     },
     {
-     "typ": "aufgabe",
+     "anw": "Hier ist ein Fehler: Ich lege das Buch auf dem Tisch. Schreibe den Satz richtig und erkläre.",
+     "loesung": "Ich lege das Buch auf den Tisch. Das Buch bewegt sich, ich frage Wohin?, darum heißt es den.",
      "niveau": 2,
      "z": 3,
-     "anw": "Hier ist ein Fehler: Ich lege das Buch auf dem Tisch. Schreibe den Satz richtig und erkläre.",
-     "loesung": "Ich lege das Buch auf den Tisch. Das Buch bewegt sich, ich frage Wohin?, darum heißt es den."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -405,27 +417,29 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/deutsch/bwgs/haus-schnitt.webp",
      "ratio": 1.1,
      "breite": 55,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Bild: Duden – Basiswissen Grundschule Deutsch"
+     "unter": "Bild: Duden – Basiswissen Grundschule Deutsch",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
+     "anw": "Wo ist jemand im Haus? Schreibe drei Sätze mit Wo, zum Beispiel: Der Hund sitzt neben …",
+     "loesung": "Zum Beispiel: Der Hund sitzt neben der Frau. Die Eltern schlafen unter dem Dach. Der Mann sitzt in dem Sessel.",
      "niveau": 2,
      "z": 3,
-     "anw": "Wo ist jemand im Haus? Schreibe drei Sätze mit Wo, zum Beispiel: Der Hund sitzt neben …",
-     "loesung": "Zum Beispiel: Der Hund sitzt neben der Frau. Die Eltern schlafen unter dem Dach. Der Mann sitzt in dem Sessel."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
+     "anw": "Stell dir vor, jemand geht los. Schreibe zwei Sätze mit Wohin.",
+     "loesung": "Zum Beispiel: Der Mann geht in den Garten. Der Hund läuft in die Küche.",
      "niveau": 3,
      "z": 3,
-     "anw": "Stell dir vor, jemand geht los. Schreibe zwei Sätze mit Wohin.",
-     "loesung": "Zum Beispiel: Der Mann geht in den Garten. Der Hund läuft in die Küche."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

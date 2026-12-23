@@ -406,18 +406,22 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Halte den Ball in den Stellungen 1 bis 4. Male in jedem leeren Kreis den dunklen Teil aus, so wie du den Ball siehst."
+     "text": "Halte den Ball in den Stellungen 1 bis 4. Male in jedem leeren Kreis den dunklen Teil aus, so wie du den Ball siehst.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20450%22%20width%3D%22640%22%20height%3D%22450%22%3E%3Ccircle%20cx%3D%22270%22%20cy%3D%22225%22%20r%3D%22145%22%20fill%3D%22none%22%20stroke%3D%22%239aa6b2%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%206%22/%3E%3Ccircle%20cx%3D%22580%22%20cy%3D%22225%22%20r%3D%2244%22%20fill%3D%22%23ffd34d%22%20stroke%3D%22%23e0a400%22%20stroke-width%3D%224%22/%3E%3Ctext%20x%3D%22580%22%20y%3D%22296%22%20font-family%3D%22sans-serif%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3ELampe%3C/text%3E%3Cpath%20d%3D%22M525%20205h-38m10-8l-10%208%2010%208M525%20245h-38m10-8l-10%208%2010%208%22%20fill%3D%22none%22%20stroke%3D%22%23e0a400%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22270%22%20cy%3D%22225%22%20r%3D%2234%22%20fill%3D%22%23cfe3ff%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22270%22%20y%3D%22232%22%20font-family%3D%22sans-serif%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3EDu%3C/text%3E%3Ccircle%20cx%3D%22415%22%20cy%3D%22225%22%20r%3D%2228%22%20fill%3D%22%234a5568%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M415%20197A28%2028%200%200%201%20415%20253Z%22%20fill%3D%22%23ffd34d%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22415%22%20y%3D%22278%22%20font-family%3D%22sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3E1%3C/text%3E%3Ccircle%20cx%3D%22270%22%20cy%3D%2280%22%20r%3D%2228%22%20fill%3D%22%234a5568%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M270%2052A28%2028%200%200%201%20270%20108Z%22%20fill%3D%22%23ffd34d%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22270%22%20y%3D%2236%22%20font-family%3D%22sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3E2%3C/text%3E%3Ccircle%20cx%3D%22125%22%20cy%3D%22225%22%20r%3D%2228%22%20fill%3D%22%234a5568%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M125%20197A28%2028%200%200%201%20125%20253Z%22%20fill%3D%22%23ffd34d%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22125%22%20y%3D%22278%22%20font-family%3D%22sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3E3%3C/text%3E%3Ccircle%20cx%3D%22270%22%20cy%3D%22370%22%20r%3D%2228%22%20fill%3D%22%234a5568%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M270%20342A28%2028%200%200%201%20270%20398Z%22%20fill%3D%22%23ffd34d%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22270%22%20y%3D%22424%22%20font-family%3D%22sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3E4%3C/text%3E%3Ccircle%20cx%3D%22462%22%20cy%3D%22160%22%20r%3D%2230%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%22345%22%20cy%3D%2262%22%20r%3D%2230%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22225%22%20r%3D%2230%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%22345%22%20cy%3D%22390%22%20r%3D%2230%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M225%2087A145%20145%200%200%200%20134%20175%22%20fill%3D%22none%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M130%20187L142%20172L126%20168Z%22%20fill%3D%22%231f2937%22/%3E%3C/svg%3E",
      "ratio": 0.703125,
      "breite": 85,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stellung",
@@ -448,16 +452,21 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 9,
+     "align": "links",
      "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true,
      "senk": "mitte"
     },
     {
-     "typ": "kasten",
      "titel": "Wortspeicher",
      "text": "Neumond · zunehmender Halbmond · Vollmond · abnehmender Halbmond",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -471,7 +480,6 @@
    },
    "bs": [
     {
-     "typ": "denkblasen",
      "anw": "Lest, was die Kinder sagen. Kreuzt an, was ihr denkt, und begründet.",
      "sym": [
       "sprechen",
@@ -481,14 +489,16 @@
      "frage": "Warum sehen wir manchmal nur einen halben Mond?",
      "aussagen": "Der Schatten der Erde verdeckt ein Stück.\nEine Wolke schiebt sich davor.\nWir sehen nur einen Teil der Seite, die die Sonne beleuchtet.\nDer Mond leuchtet selbst nur zur Hälfte.",
      "richtig": 3,
-     "zeilen": true
+     "zeilen": true,
+     "typ": "denkblasen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bei einer Mondfinsternis verschwindet der Mond im Schatten der Erde. Warum ist das keine Mondphase?",
+     "loesung": "Bei den Mondphasen wirft die Erde keinen Schatten auf den Mond. Wir sehen nur je nach Stellung verschieden viel von der beleuchteten Seite.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Bei den Mondphasen wirft die Erde keinen Schatten auf den Mond. Wir sehen nur je nach Stellung verschieden viel von der beleuchteten Seite."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -502,11 +512,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schau an verschiedenen Tagen nach dem Mond. Schau nie in die Sonne. Zeichne, was du siehst. Ist er nicht zu sehen, schreibe „nicht zu sehen“."
+     "text": "Schau an verschiedenen Tagen nach dem Mond. Schau nie in die Sonne. Zeichne, was du siehst. Ist er nicht zu sehen, schreibe „nicht zu sehen“.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Datum",
@@ -553,14 +565,19 @@
      "sp": 3,
      "kopf": true,
      "zh": 18,
-     "breiten": "gleich"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche nach vier Wochen: Was ist dir aufgefallen?",
+     "loesung": "Zum Beispiel: Der helle Teil wird erst größer und dann wieder kleiner.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zum Beispiel: Der helle Teil wird erst größer und dann wieder kleiner."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

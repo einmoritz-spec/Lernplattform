@@ -448,28 +448,34 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Satz 1: Schneide die Karten aus und lege den Satz: Mia liest am Abend ein spannendes Buch."
+     "text": "Satz 1: Schneide die Karten aus und lege den Satz: Mia liest am Abend ein spannendes Buch.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "wortkarten",
      "woerter": "Mia, liest, am, Abend, ein, spannendes, Buch",
      "art": "karte",
      "proZeile": 3,
      "artikel": false,
-     "groesse": 2.4
+     "groesse": 2.4,
+     "typ": "wortkarten"
     },
     {
-     "typ": "text",
-     "text": "Satz 2 (Stern): Der Gärtner gießt am Morgen die Blumen."
+     "text": "Satz 2 (Stern): Der Gärtner gießt am Morgen die Blumen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "wortkarten",
      "woerter": "Der, Gärtner, gießt, am, Morgen, die, Blumen",
      "art": "karte",
      "proZeile": 3,
      "artikel": false,
-     "groesse": 2.4
+     "groesse": 2.4,
+     "typ": "wortkarten"
     }
    ]
   },
@@ -483,23 +489,40 @@
    },
    "bs": [
     {
-     "typ": "satzglieder",
-     "niveau": 1,
+     "anw": "Trenne die Satzglieder durch Striche. Stelle zum Prüfen um.",
      "modus": "trennen",
+     "bez": "ortzeit",
      "saetze": "eigen",
      "n": 4,
-     "anw": "Trenne die Satzglieder durch Striche. Stelle zum Prüfen um.",
-     "text": "Lena {S} | füttert {P} | am Morgen {Z} | die Hühner {A}.\nDer alte Bauer {S} | holt {P} | frische Eier {A}.\nIm Stall {O} | schläft {P} | eine Katze {S}.\nNach der Schule {Z} | spielen {P} | die Kinder {S} | im Garten {O}."
+     "zl": 1,
+     "hilfe": true,
+     "text": "Lena {S} | füttert {P} | am Morgen {Z} | die Hühner {A}.\nDer alte Bauer {S} | holt {P} | frische Eier {A}.\nIm Stall {O} | schläft {P} | eine Katze {S}.\nNach der Schule {Z} | spielen {P} | die Kinder {S} | im Garten {O}.",
+     "wafarb": true,
+     "typ": "satzglieder",
+     "niveau": 1,
+     "liste": [
+      "Lena {S} | füttert {P} | am Morgen {Z} | die Hühner {A}.",
+      "Der alte Bauer {S} | holt {P} | frische Eier {A}.",
+      "Im Stall {O} | schläft {P} | eine Katze {S}.",
+      "Nach der Schule {Z} | spielen {P} | die Kinder {S} | im Garten {O}."
+     ]
     },
     {
-     "typ": "satzglieder",
-     "niveau": 2,
+     "anw": "Stelle den Satz um. Schreibe ihn neu auf. Unterstreiche das Prädikat rot.",
      "modus": "umstellen",
+     "bez": "ortzeit",
      "saetze": "eigen",
      "n": 2,
      "zl": 2,
-     "anw": "Stelle den Satz um. Schreibe ihn neu auf. Unterstreiche das Prädikat rot.",
-     "text": "Die Kinder {S} | bauen {P} | im Wald {O} | eine Hütte {A}.\nOma {S} | backt {P} | am Sonntag {Z} | einen Kuchen {A}."
+     "hilfe": true,
+     "text": "Die Kinder {S} | bauen {P} | im Wald {O} | eine Hütte {A}.\nOma {S} | backt {P} | am Sonntag {Z} | einen Kuchen {A}.",
+     "wafarb": true,
+     "typ": "satzglieder",
+     "niveau": 2,
+     "liste": [
+      "Die Kinder {S} | bauen {P} | im Wald {O} | eine Hütte {A}.",
+      "Oma {S} | backt {P} | am Sonntag {Z} | einen Kuchen {A}."
+     ]
     }
    ]
   },
@@ -513,31 +536,35 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Pauls Tag",
+     "text": "Paul frühstückt am Morgen in der Küche. Paul füttert danach seine Katze. Paul spielt am Nachmittag im Garten Fußball. Paul liest am Abend ein spannendes Buch.",
      "stil": "rahmen",
-     "text": "Paul frühstückt am Morgen in der Küche. Paul füttert danach seine Katze. Paul spielt am Nachmittag im Garten Fußball. Paul liest am Abend ein spannendes Buch."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
+     "anw": "Alle Sätze beginnen mit Paul. Schreibe zwei Sätze so um, dass sie anders anfangen.",
+     "loesung": "Zum Beispiel: Am Morgen frühstückt Paul in der Küche. Danach füttert Paul seine Katze.",
      "niveau": 1,
      "z": 3,
-     "anw": "Alle Sätze beginnen mit Paul. Schreibe zwei Sätze so um, dass sie anders anfangen.",
-     "loesung": "Zum Beispiel: Am Morgen frühstückt Paul in der Küche. Danach füttert Paul seine Katze."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
+     "anw": "Schreibe den ganzen Text neu. Die Sätze sollen verschieden anfangen.",
+     "loesung": "Am Morgen frühstückt Paul in der Küche. Danach füttert er seine Katze. Im Garten spielt Paul am Nachmittag Fußball. Am Abend liest er ein spannendes Buch.",
      "niveau": 2,
      "z": 4,
-     "anw": "Schreibe den ganzen Text neu. Die Sätze sollen verschieden anfangen.",
-     "loesung": "Am Morgen frühstückt Paul in der Küche. Danach füttert er seine Katze. Im Garten spielt Paul am Nachmittag Fußball. Am Abend liest er ein spannendes Buch."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
+     "anw": "Welcher Satz darf mit Paul beginnen? Begründe.",
+     "loesung": "Zum Beispiel: Der erste Satz, weil man dann gleich weiß, um wen es geht.",
      "niveau": 3,
      "z": 2,
-     "anw": "Welcher Satz darf mit Paul beginnen? Begründe.",
-     "loesung": "Zum Beispiel: Der erste Satz, weil man dann gleich weiß, um wen es geht."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

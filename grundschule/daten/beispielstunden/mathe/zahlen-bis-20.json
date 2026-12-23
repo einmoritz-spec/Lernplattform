@@ -348,10 +348,16 @@
    },
    "bs": [
     {
-     "typ": "zwanzigerfeld",
      "anw": "Wie viele sind es? Schreibe die Zahl.",
-     "modus": "anzahl",
      "feld": "20",
+     "n": 4,
+     "modus": "anzahl",
+     "zahl": 7,
+     "ordnung": "geordnet",
+     "fast": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "zwanzigerfeld",
      "niveau": 1,
      "items": [
       {
@@ -369,10 +375,16 @@
      ]
     },
     {
-     "typ": "zwanzigerfeld",
      "anw": "Wie viele sind es? Schreibe die Zahl.",
-     "modus": "anzahl",
      "feld": "20",
+     "n": 4,
+     "modus": "anzahl",
+     "zahl": 7,
+     "ordnung": "geordnet",
+     "fast": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "zwanzigerfeld",
      "niveau": 2,
      "items": [
       {
@@ -390,10 +402,16 @@
      ]
     },
     {
-     "typ": "zwanzigerfeld",
      "anw": "Male die Plättchen.",
-     "modus": "malen",
      "feld": "20",
+     "n": 4,
+     "modus": "malen",
+     "zahl": 7,
+     "ordnung": "geordnet",
+     "fast": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "zwanzigerfeld",
      "niveau": 2,
      "items": [
       {
@@ -405,10 +423,16 @@
      ]
     },
     {
-     "typ": "zwanzigerfeld",
      "anw": "Male beide Zahlen.",
-     "modus": "malen",
      "feld": "20",
+     "n": 4,
+     "modus": "malen",
+     "zahl": 7,
+     "ordnung": "geordnet",
+     "fast": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "zwanzigerfeld",
      "niveau": 3,
      "items": [
       {
@@ -420,17 +444,17 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist bei 6 und 16 gleich?",
+     "loesung": "Bei beiden sehe ich 6 Plättchen. Bei 16 ist noch ein Zehner dabei.",
      "niveau": 3,
      "z": 2,
      "lin": "1",
-     "loesung": "Bei beiden sehe ich 6 Plättchen. Bei 16 ist noch ein Zehner dabei."
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut war mein Blitzblick:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   },
@@ -450,17 +474,19 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht es",
+     "text": "Ziehe eine Karte. Lege die Zahl verdeckt.\nZeige sie kurz. Was sieht dein Partner?",
      "stil": "tipp",
-     "text": "Ziehe eine Karte. Lege die Zahl verdeckt.\nZeige sie kurz. Was sieht dein Partner?"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "wortkarten",
      "woerter": "5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20",
+     "art": "karte",
      "proZeile": 4,
      "artikel": false,
-     "groesse": 4
+     "groesse": 4,
+     "typ": "wortkarten"
     }
    ]
   }

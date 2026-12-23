@@ -454,30 +454,89 @@
    },
    "bs": [
     {
-     "typ": "saatgut",
      "anw": "Bringe die Schritte in die richtige Reihenfolge. Schreibe die Zahlen davor.",
      "sym": [
       "nummerieren"
      ],
      "modus": "reihe",
-     "was": "kopf",
-     "erste": true,
-     "items": [],
      "n": 8,
-     "fest": false
+     "items": [],
+     "fest": false,
+     "was": "kopf",
+     "texte": false,
+     "erste": true,
+     "korr": false,
+     "speicher": true,
+     "loesText": true,
+     "typ": "saatgut",
+     "perm": [
+      4,
+      2,
+      0,
+      5,
+      1,
+      3,
+      6
+     ],
+     "perm2": [
+      3,
+      0,
+      6,
+      1,
+      5,
+      2,
+      4
+     ],
+     "mix": [
+      0.7803265927186653,
+      0.061510074664960834,
+      0.13287647436721362,
+      0.7296918013580369,
+      0.9399430695453542,
+      0.6067451570439318,
+      0.7447177703140777,
+      0.3577442684403972,
+      0.9142944953662541,
+      0.2311612202643889,
+      0.6694633418691398,
+      0.29941785483287364,
+      0.18331999175389646,
+      0.9514735898554647,
+      0.3204652274471588,
+      0.08957348712900026,
+      0.6584265523171663,
+      0.5184610318598809,
+      0.709566524410648,
+      0.5194240915707811,
+      0.4492460164487231,
+      0.01962377186334452,
+      0.8037827473087628,
+      0.16232677790461159,
+      0.7427506794721539,
+      0.2803656783267754,
+      0.3763996577692986,
+      0.3246322704495551,
+      0.12810373250198803,
+      0.6956724379982271
+     ],
+     "_items": [],
+     "_n": 8,
+     "_sig": "[[],\"reihe\",8,false,\"kopf\",false]"
     },
     {
-     "typ": "kasten",
      "titel": "So arbeiten wir sicher",
      "text": "Das scharfe Messer führt nur die Lehrkraft.\nSchere nur geschlossen weitergeben.\nNach der Arbeit mit Sand Hände waschen.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum müssen die unteren Blattknoten im feuchten Sand stecken?",
+     "loesung": "Dort bilden sich aus Wundgewebe die Wurzeln.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Dort bilden sich aus Wundgewebe die Wurzeln."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -491,32 +550,36 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Ich vermute: Wie bekommt man aus Salbei neue Pflanzen ohne Samen?",
+     "loesung": "Ich vermute, dass man eine Triebspitze abschneiden und in feuchten Sand stecken kann.",
+     "niveau": 0,
      "z": 2,
-     "loesung": "Ich vermute, dass man eine Triebspitze abschneiden und in feuchten Sand stecken kann."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ich vermute: Wo wachsen die Wurzeln besser, im Wasser oder im feuchten Sand? Warum?",
+     "loesung": "Ich vermute, dass … (eigene Vermutung mit Begründung)",
+     "niveau": 0,
      "z": 2,
-     "loesung": "Ich vermute, dass … (eigene Vermutung mit Begründung)"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "beobachtung",
      "anw": "Schau einmal in der Woche nach und trage ein.",
      "art": "frei",
-     "eigenSp": "Datum, Wasserglas, feuchter Sand",
+     "n": 5,
      "tage": "frei",
-     "n": 5
+     "eigenSp": "Datum, Wasserglas, feuchter Sand",
+     "typ": "beobachtung"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nach vier Wochen: Was zeigt dein Versuch? Zeichne eine Wurzel.",
+     "loesung": "Eigene Beobachtung mit Zeichnung der Wurzeln am Blattknoten",
      "niveau": 2,
      "z": 6,
      "lin": "0",
-     "loesung": "Eigene Beobachtung mit Zeichnung der Wurzeln am Blattknoten"
+     "typ": "aufgabe"
     }
    ]
   },
@@ -530,12 +593,12 @@
    },
    "bs": [
     {
-     "typ": "saatgut",
      "anw": "Kreuze an: Entsteht die neue Pflanze aus Samen oder aus einem Pflanzenteil?",
      "sym": [
       "ankreuzen"
      ],
      "modus": "gv",
+     "n": 5,
      "items": [
       "Einen Kopfsteckling von Lavendel schneiden",
       "Sonnenblumenkerne in die Erde legen",
@@ -543,28 +606,102 @@
       "Erbsen aus der Eigenernte säen",
       "Kartoffelknollen legen"
      ],
-     "n": 5,
-     "fest": true
+     "fest": true,
+     "was": "zyklus",
+     "texte": false,
+     "erste": false,
+     "korr": false,
+     "speicher": true,
+     "loesText": true,
+     "typ": "saatgut",
+     "perm": [
+      1,
+      2,
+      0,
+      3,
+      4
+     ],
+     "perm2": [
+      1,
+      4,
+      3,
+      0,
+      2
+     ],
+     "mix": [
+      0.9330824210916958,
+      0.42589233598996223,
+      0.28346071569495657,
+      0.9967543110091719,
+      0.8864223079119016,
+      0.20571750637395125,
+      0.088663112533785,
+      0.47298082017154786,
+      0.5311721779845152,
+      0.42884430700667864,
+      0.20039979274100606,
+      0.11075529478034918,
+      0.8711582175248557,
+      0.5083344565578877,
+      0.8284054480128938,
+      0.8016951073306336,
+      0.03753775618167299,
+      0.2282063941292981,
+      0.5906471822341883,
+      0.3770456406467868,
+      0.6044878343972206,
+      0.05619324336958309,
+      0.9670965631461488,
+      0.882398964601309,
+      0.9345318506673884,
+      0.03453006015022886,
+      0.7400155801284694,
+      0.5856955617952792,
+      0.386346256200076,
+      0.08420924424160914
+     ],
+     "_items": [
+      "Einen Kopfsteckling von Lavendel schneiden",
+      "Sonnenblumenkerne in die Erde legen",
+      "Erdbeer-Ausläufer einpflanzen",
+      "Erbsen aus der Eigenernte säen",
+      "Kartoffelknollen legen"
+     ],
+     "_n": 5,
+     "_sig": "[[\"Einen Kopfsteckling von Lavendel schneiden\",\"Sonnenblumenkerne in die Erde legen\",\"Erdbeer-Ausläufer einpflanzen\",\"Erbsen aus der Eigenernte säen\",\"Kartoffelknollen legen\"],\"gv\",5,true,\"zyklus\",false]"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze ein.",
      "text": "Aus einem Steckling wächst eine Pflanze, die genau so ist wie die [Mutterpflanze]. Man nennt sie einen [Klon]. Aus Samen wachsen Pflanzen mit neu [gemischten] Erbanlagen.",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Tim sät den Kern eines süßen Apfels. Bekommt er denselben Apfel? Begründe.",
+     "loesung": "Nein. Aus dem Kern wird ein Zufallssämling, die Erbanlagen sind neu gemischt.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Nein. Aus dem Kern wird ein Zufallssämling, die Erbanlagen sind neu gemischt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Deine neue Pflanze soll genau so duften wie die alte. Säen oder Steckling? Begründe.",
+     "loesung": "Steckling. Die Pflanze aus dem Steckling hat dieselben Erbanlagen wie die Mutterpflanze.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Steckling. Die Pflanze aus dem Steckling hat dieselben Erbanlagen wie die Mutterpflanze."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

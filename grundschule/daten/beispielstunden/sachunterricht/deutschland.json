@@ -319,11 +319,13 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/material/hdk-1.webp",
      "ratio": 1.4065,
      "breite": 86,
-     "unter": "Plakat „Herzlich willkommen in Deutschland!“ (bpb, HanisauLand)"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Plakat „Herzlich willkommen in Deutschland!“ (bpb, HanisauLand)",
+     "typ": "bild"
     }
    ]
   },
@@ -336,42 +338,56 @@
    },
    "bs": [
     {
-     "typ": "lueckentext",
      "anw": "Suche auf dem Plakat und schreibe die Landeshauptstadt auf.",
      "text": "Die Landeshauptstadt von Thüringen ist [Erfurt]. Die Landeshauptstadt von Hessen ist [Wiesbaden]. Die Landeshauptstadt von Bayern ist [München]. Die Landeshauptstadt von Sachsen ist [Dresden]. Die Landeshauptstadt von Sachsen-Anhalt ist [Magdeburg]. Die Landeshauptstadt von Niedersachsen ist [Hannover].",
-     "speicher": false
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      4,
+      0,
+      1,
+      2,
+      3,
+      5
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Länder liegen direkt neben Thüringen? Schreibe sie auf.",
+     "loesung": "Niedersachsen, Sachsen-Anhalt, Sachsen, Bayern und Hessen",
      "niveau": 1,
      "z": 2,
      "lin": "4",
-     "loesung": "Niedersachsen, Sachsen-Anhalt, Sachsen, Bayern und Hessen"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Drei Länder heißen so wie ihre Stadt. Man nennt sie Stadtstaaten. Schreibe sie auf.",
+     "loesung": "Berlin, Hamburg und Bremen",
      "niveau": 2,
      "z": 1,
      "lin": "4",
-     "loesung": "Berlin, Hamburg und Bremen"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mia sagt: „Berlin ist die Hauptstadt von Thüringen.“ Was stimmt nicht? Erkläre.",
+     "loesung": "Die Landeshauptstadt von Thüringen ist Erfurt. Berlin ist die Hauptstadt von ganz Deutschland.",
      "niveau": 3,
      "z": 3,
      "lin": "4",
-     "loesung": "Die Landeshauptstadt von Thüringen ist Erfurt. Berlin ist die Hauptstadt von ganz Deutschland."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wähle zwei weitere Länder. Schreibe ihre Landeshauptstadt und ein Bild vom Plakat auf.",
+     "loesung": "Zum Beispiel: Nordrhein-Westfalen, Düsseldorf, Kölner Dom. Sachsen, Dresden, Semperoper.",
      "niveau": 2,
      "z": 2,
      "lin": "4",
-     "loesung": "Zum Beispiel: Nordrhein-Westfalen, Düsseldorf, Kölner Dom. Sachsen, Dresden, Semperoper."
+     "typ": "aufgabe"
     }
    ]
   },
@@ -384,11 +400,13 @@
    },
    "bs": [
     {
-     "typ": "ticket",
      "art": "frage",
+     "woerter": "",
      "frage": "Welche Hauptstadt hat Deutschland? Welche Landeshauptstadt hat Thüringen?",
      "sp": 2,
-     "n": 8
+     "n": 8,
+     "name": true,
+     "typ": "ticket"
     }
    ]
   }

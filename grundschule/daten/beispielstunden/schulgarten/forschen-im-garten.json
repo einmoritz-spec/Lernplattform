@@ -406,11 +406,9 @@
    },
    "bs": [
     {
-     "typ": "forscherbogen",
      "anw": "Forsche und schreibe auf. Begründe deine Vermutung mit weil.",
      "versuch": "eigen",
      "modus": "protokoll",
-     "frageEigen": "Was passiert, wenn man beim Basilikum die Spitze regelmäßig abschneidet?",
      "teile": [
       "frage",
       "vermutung",
@@ -420,21 +418,26 @@
      "hilfen": true,
      "wortspeicher": false,
      "kreislauf": false,
+     "frageEigen": "Was passiert, wenn man beim Basilikum die Spitze regelmäßig abschneidet?",
+     "materialEigen": "",
+     "typ": "forscherbogen",
      "lin": "4"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Gärtnerregel: Wenn man die Spitze beim Basilikum regelmäßig abschneidet, …",
+     "loesung": "… verzweigt sich die Pflanze und bildet viele Blätter.",
      "niveau": 1,
      "z": 2,
-     "loesung": "… verzweigt sich die Pflanze und bildet viele Blätter."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum brauchen wir dafür die Kontrollpflanze?",
+     "loesung": "Nur im Vergleich mit ihr sieht man, was das Schneiden bewirkt.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Nur im Vergleich mit ihr sieht man, was das Schneiden bewirkt."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -448,14 +451,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "zl": 6,
-     "sp": 3,
-     "kopf": true,
-     "breiten": "gleich",
-     "align": "mitte",
-     "zh": 11,
-     "farbe": "gruen",
      "zellen": [
       [
        "",
@@ -487,28 +482,40 @@
        "[ja]",
        "[nein]"
       ]
-     ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist bei Pflanze A und B anders?",
+     "loesung": "Nur bei Pflanze B wird die Spitze abgeschnitten.",
      "niveau": 1,
      "z": 1,
-     "loesung": "Nur bei Pflanze B wird die Spitze abgeschnitten."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Tom stellt eine geschnittene Pflanze ans Fenster und eine ungeschnittene ins dunkle Regal. Warum ist das nicht fair?",
+     "loesung": "Zwei Dinge sind anders: Licht und Schnitt. Man weiß nicht, woran der Unterschied liegt.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Zwei Dinge sind anders: Licht und Schnitt. Man weiß nicht, woran der Unterschied liegt."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Plane selbst: Du willst wissen, ob Dünger beim Basilikum hilft. Was bleibt gleich, was ist anders?",
+     "loesung": "Gleich: Topf, Erde, Wasser, Licht. Anders: nur eine Pflanze bekommt Dünger, die andere ist die Kontrolle.",
      "niveau": 3,
      "z": 4,
-     "loesung": "Gleich: Topf, Erde, Wasser, Licht. Anders: nur eine Pflanze bekommt Dünger, die andere ist die Kontrolle."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -522,18 +529,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schaut jede Woche nach. **A** ist die Kontrolle, **B** wird immer wieder geschnitten."
+     "text": "Schaut jede Woche nach. **A** ist die Kontrolle, **B** wird immer wieder geschnitten.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
-     "zl": 6,
-     "sp": 5,
-     "kopf": true,
-     "breiten": "gleich",
-     "align": "mitte",
-     "zh": 16,
-     "farbe": "gruen",
      "zellen": [
       [
        "Datum",
@@ -577,14 +579,24 @@
        "",
        ""
       ]
-     ]
+     ],
+     "zl": 6,
+     "sp": 5,
+     "kopf": true,
+     "zh": 16,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche nach vier Wochen A und B. Was hat sich verändert?",
+     "loesung": "Zum Beispiel: B hat mehr Seitentriebe und Blätter, A hat eher Blüten.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Zum Beispiel: B hat mehr Seitentriebe und Blätter, A hat eher Blüten."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

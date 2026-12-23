@@ -402,11 +402,10 @@
    },
    "bs": [
     {
-     "typ": "gruppen",
      "anw": "Kreuze an, was auf der Packung steht.",
      "vorlage": "eigen",
      "modus": "tabelle",
-     "eigenSpalten": "Mindestens haltbar bis, Zu verbrauchen bis, kein Datum",
+     "n": 8,
      "items": [
       [
        "Joghurt",
@@ -441,20 +440,36 @@
        0
       ]
      ],
-     "n": 8
+     "eigenSpalten": "Mindestens haltbar bis, Zu verbrauchen bis, kein Datum",
+     "eigenItems": "",
+     "typ": "gruppen",
+     "lin": "4"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze die Wörter in den Merksatz ein.",
      "text": "Ist das Mindesthaltbarkeitsdatum vorbei, will ich erst [prüfen]. Ich schaue, [rieche] und schmecke. Ist das Verbrauchsdatum vorbei, darf ich es [nicht] mehr essen. Bei [Schimmel] probiere ich nicht.",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum braucht Zucker kein Mindesthaltbarkeitsdatum?",
+     "loesung": "Zucker ist fast unbegrenzt haltbar.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zucker ist fast unbegrenzt haltbar."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -468,7 +483,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüfschritt",
@@ -504,31 +518,38 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 13,
+     "align": "links",
      "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true,
      "senk": "mitte"
     },
     {
-     "typ": "aufgabe",
      "anw": "Begründe: Kann man den Joghurt noch essen?",
+     "loesung": "Ich esse ihn, weil er gut aussieht, gut riecht und gut schmeckt. Das Mindesthaltbarkeitsdatum ist kein Wegwerfdatum.",
      "niveau": 1,
      "z": 2,
-     "loesung": "Ich esse ihn, weil er gut aussieht, gut riecht und gut schmeckt. Das Mindesthaltbarkeitsdatum ist kein Wegwerfdatum."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Im Kühlschrank liegt Hackfleisch. Das Verbrauchsdatum war gestern. Was tust du? Warum?",
+     "loesung": "Ich esse es nicht mehr. Es können Keime darin sein.",
      "niveau": 2,
      "z": 2,
-     "loesung": "Ich esse es nicht mehr. Es können Keime darin sein."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Schokolade hat einen weißen Reif. Ist sie verdorben? Erkläre.",
+     "loesung": "Nein. Der weiße Reif kommt von zu warmer Lagerung und ist kein Verderb.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Nein. Der weiße Reif kommt von zu warmer Lagerung und ist kein Verderb."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }
