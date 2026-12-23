@@ -15201,6 +15201,526 @@
     "web": true
   },
   {
+    "id": "bpbth22",
+    "kurz": "bpb: Thüringen",
+    "titel": "Land (Freistaat) Thüringen",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202065/land-freistaat-thueringen/",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202065/land-freistaat-thueringen/",
+      "jahr": "2022"
+    },
+    "web": true
+  },
+  {
+    "id": "koelntr",
+    "kurz": "Uni Köln: Salz, Sand, Eisen trennen",
+    "titel": "Versuch Nr. 4: Trennung eines Salz-Sand-Eisen-Gemisches",
+    "autoren": "",
+    "verlag": "Universität zu Köln, Didaktik der Chemie",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.uni-koeln.de/math-nat-fak/didaktiken/chemie/material/fachdid_praktikum/04_trennung_salz_sand_eisen.pdf",
+    "apa": {
+      "org": "Universität zu Köln, Didaktik der Chemie",
+      "url": "https://www.uni-koeln.de/math-nat-fak/didaktiken/chemie/material/fachdid_praktikum/04_trennung_salz_sand_eisen.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "gg13",
+    "kurz": "Grundgesetz",
+    "titel": "Grundgesetz für die Bundesrepublik Deutschland (GG)",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/gg/BJNR000010949.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "url": "https://www.gesetze-im-internet.de/gg/BJNR000010949.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "gg3",
+    "kurz": "Grundgesetz, Art. 3",
+    "titel": "Art 3 GG (Grundgesetz für die Bundesrepublik Deutschland)",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/gg/art_3.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "url": "https://www.gesetze-im-internet.de/gg/art_3.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hlvor",
+    "kurz": "HanisauLand: Vorurteil",
+    "titel": "Vorurteil",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung (HanisauLand)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/v/vorurteil.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung (HanisauLand)",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/v/vorurteil.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hlras",
+    "kurz": "HanisauLand: Rassismus",
+    "titel": "Rassismus",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung (HanisauLand)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/r/rassismus.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung (HanisauLand)",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/r/rassismus.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hlanti",
+    "kurz": "HanisauLand: Antisemitismus",
+    "titel": "Antisemitismus",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung (HanisauLand)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/a/antisemitismus.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung (HanisauLand)",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/a/antisemitismus.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hlziv",
+    "kurz": "HanisauLand: Zivilcourage",
+    "titel": "Zivilcourage",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung (HanisauLand)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/index.php/wissen/lexikon/grosses-lexikon/z/zivilcourage.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung (HanisauLand)",
+      "url": "https://www.hanisauland.de/index.php/wissen/lexikon/grosses-lexikon/z/zivilcourage.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hlfam",
+    "kurz": "HanisauLand: Familie",
+    "titel": "Unterrichtseinheit Familie",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung (HanisauLand)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/system/files/2026-01/arbeitsblaetter-ue-familie.pdf",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung (HanisauLand)",
+      "url": "https://www.hanisauland.de/system/files/2026-01/arbeitsblaetter-ue-familie.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hlarb",
+    "kurz": "HanisauLand: Arbeitslosigkeit",
+    "titel": "Arbeitslosigkeit",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung (HanisauLand)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/a/arbeitslosigkeit.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung (HanisauLand)",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/a/arbeitslosigkeit.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hllohn",
+    "kurz": "HanisauLand: Lohn",
+    "titel": "Lohn / Gehalt",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung (HanisauLand)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/l/lohn.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung (HanisauLand)",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/l/lohn.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "hldienst",
+    "kurz": "HanisauLand: Dienstleistung",
+    "titel": "Dienstleistung",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung (HanisauLand)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/d/dienstleistung.html",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung (HanisauLand)",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/d/dienstleistung.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "iabsuch",
+    "kurz": "Internet-ABC: Suchmaschine",
+    "titel": "Suchmaschine",
+    "autoren": "",
+    "verlag": "Internet-ABC e. V.",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.internet-abc.de/kinder/lexikon/s/suchmaschine/",
+    "apa": {
+      "org": "Internet-ABC e. V.",
+      "url": "https://www.internet-abc.de/kinder/lexikon/s/suchmaschine/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "iabhard",
+    "kurz": "Internet-ABC: Hardware",
+    "titel": "Hardware",
+    "autoren": "",
+    "verlag": "Internet-ABC e. V.",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.internet-abc.de/kinder/lexikon/h/hardware/",
+    "apa": {
+      "org": "Internet-ABC e. V.",
+      "url": "https://www.internet-abc.de/kinder/lexikon/h/hardware/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "iabsoft",
+    "kurz": "Internet-ABC: Software",
+    "titel": "Software",
+    "autoren": "",
+    "verlag": "Internet-ABC e. V.",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.internet-abc.de/kinder/lexikon/s/software/",
+    "apa": {
+      "org": "Internet-ABC e. V.",
+      "url": "https://www.internet-abc.de/kinder/lexikon/s/software/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "iabdsch",
+    "kurz": "Internet-ABC: Datenschutz",
+    "titel": "Datenschutz",
+    "autoren": "",
+    "verlag": "Internet-ABC e. V.",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.internet-abc.de/kinder/lexikon/d/datenschutz/",
+    "apa": {
+      "org": "Internet-ABC e. V.",
+      "url": "https://www.internet-abc.de/kinder/lexikon/d/datenschutz/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klkiam",
+    "kurz": "klicksafe: KI and me",
+    "titel": "KI and me. Wie künstliche Intelligenz unser Leben prägt. Arbeitsmaterial für Schule und Jugendarbeit",
+    "autoren": "",
+    "verlag": "klicksafe",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 26,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.klicksafe.de/fileadmin/cms/download/Material/KI-and-me_Material-paed-Praxis_klicksafe.pdf",
+    "apa": {
+      "org": "klicksafe",
+      "url": "https://www.klicksafe.de/fileadmin/cms/download/Material/KI-and-me_Material-paed-Praxis_klicksafe.pdf",
+      "jahr": "2026"
+    },
+    "web": true
+  },
+  {
+    "id": "dguvtw",
+    "kurz": "DGUV: Toter Winkel",
+    "titel": "Tag der Verkehrssicherheit: Gesetzliche Unfallversicherung warnt vor den Gefahren des toten Winkels",
+    "autoren": "",
+    "verlag": "Deutsche Gesetzliche Unfallversicherung",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://dguv.de/de/mediencenter/pm/tag-der-verkehrssicherheit-2026.jsp",
+    "apa": {
+      "org": "Deutsche Gesetzliche Unfallversicherung",
+      "url": "https://dguv.de/de/mediencenter/pm/tag-der-verkehrssicherheit-2026.jsp",
+      "jahr": "2026"
+    },
+    "web": true
+  },
+  {
+    "id": "adacnrw",
+    "kurz": "ADAC NRW: Sicherer Schulweg",
+    "titel": "Sicherer Schulweg in NRW: Tipps für Eltern",
+    "autoren": "",
+    "verlag": "ADAC",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.adac.de/der-adac/regionalclubs/nrw/verkehr-sicherheit/verkehrssicherheit-nrw-eltern/",
+    "apa": {
+      "org": "ADAC",
+      "url": "https://www.adac.de/der-adac/regionalclubs/nrw/verkehr-sicherheit/verkehrssicherheit-nrw-eltern/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "ssw22",
+    "kurz": "Der sichere Schulweg",
+    "titel": "Der sichere Schulweg",
+    "autoren": "",
+    "verlag": "Landeskriminalamt Baden-Württemberg",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://t3.gib-acht-im-verkehr.de/uploads/tx_aimeos/1.d/files/9/4/941e6bcb_2022-02-der-sichere-schulweg-aufl-11-1.pdf",
+    "apa": {
+      "org": "Landeskriminalamt Baden-Württemberg",
+      "url": "https://t3.gib-acht-im-verkehr.de/uploads/tx_aimeos/1.d/files/9/4/941e6bcb_2022-02-der-sichere-schulweg-aufl-11-1.pdf",
+      "jahr": "2022"
+    },
+    "web": true
+  },
+  {
+    "id": "lhth",
+    "kurz": "Lernhelfer: Thüringen",
+    "titel": "Bundesland Thüringen",
+    "autoren": "",
+    "verlag": "Lernhelfer",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.lernhelfer.de/schuelerlexikon/geografie/artikel/bundesland-thueringen",
+    "apa": {
+      "org": "Lernhelfer",
+      "url": "https://www.lernhelfer.de/schuelerlexikon/geografie/artikel/bundesland-thueringen",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbbuch",
+    "kurz": "bpb: Gedenkstätte Buchenwald",
+    "titel": "Gedenkstätte Buchenwald",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/themen/holocaust/erinnerungsorte/502990/gedenkstaette-buchenwald/",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/themen/holocaust/erinnerungsorte/502990/gedenkstaette-buchenwald/",
+      "jahr": "2021"
+    },
+    "web": true
+  },
+  {
+    "id": "buchwvb",
+    "kurz": "Gedenkstätte Buchenwald: Vorbereitung",
+    "titel": "Vorbereitung",
+    "autoren": "",
+    "verlag": "Gedenkstätte Buchenwald",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.buchenwald.de/en/bildung/vor-nachbereitung/vorbereitung",
+    "apa": {
+      "org": "Gedenkstätte Buchenwald",
+      "url": "https://www.buchenwald.de/en/bildung/vor-nachbereitung/vorbereitung",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "thbrat",
+    "kurz": "Thüringen entdecken: Bratwurst",
+    "titel": "Thüringer Rostbratwurst",
+    "autoren": "",
+    "verlag": "Thüringer Tourismus GmbH",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.thueringen-entdecken.de/bratwurst?fontsize=1",
+    "apa": {
+      "org": "Thüringer Tourismus GmbH",
+      "url": "https://www.thueringen-entdecken.de/bratwurst?fontsize=1",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mvpth",
+    "kurz": "MVP: Thüringen",
+    "titel": "Thüringen",
+    "autoren": "",
+    "verlag": "mvp.de",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.mvp.de/thueringen/",
+    "apa": {
+      "org": "mvp.de",
+      "url": "https://www.mvp.de/thueringen/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "pwharz",
+    "kurz": "Planet Wissen: Nationalpark Harz",
+    "titel": "Nationalpark Harz",
+    "autoren": "",
+    "verlag": "Westdeutscher Rundfunk (Planet Wissen)",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.planet-wissen.de/kultur/mittelgebirge/harz/pwienationalparkharz100.html",
+    "apa": {
+      "org": "Westdeutscher Rundfunk (Planet Wissen)",
+      "url": "https://www.planet-wissen.de/kultur/mittelgebirge/harz/pwienationalparkharz100.html",
+      "jahr": "2020"
+    },
+    "web": true
+  },
+  {
     "id": "tihe20",
     "kurz": "Tourismus in Hessen",
     "titel": "Tourismus in Hessen 2020. Zahlen und Fakten",
@@ -19140,6 +19660,146 @@
     "web": true
   },
   {
+    "id": "vdikran",
+    "kurz": "VDIni-Club: Krane",
+    "titel": "VDIni-Club-Magazin 04.2022: Krane",
+    "autoren": "",
+    "verlag": "Verein Deutscher Ingenieure (VDI)",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 24,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.vdi.de/fileadmin/pages/vdini_club/Magazine/PDF/RZ_vdini_magazin_krane_DRUCK_01.pdf",
+    "apa": {
+      "org": "Verein Deutscher Ingenieure (VDI)",
+      "url": "https://www.vdi.de/fileadmin/pages/vdini_club/Magazine/PDF/RZ_vdini_magazin_krane_DRUCK_01.pdf",
+      "jahr": "2022"
+    },
+    "web": true
+  },
+  {
+    "id": "tuvkran",
+    "kurz": "TÜV SÜD: Baukrane",
+    "titel": "Baukrane",
+    "autoren": "",
+    "verlag": "TÜV SÜD",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.tuvsud.com/de-de/indust-re/krane-hebezeuge-tore-info/krananlagen/baukrane",
+    "apa": {
+      "org": "TÜV SÜD",
+      "url": "https://www.tuvsud.com/de-de/indust-re/krane-hebezeuge-tore-info/krananlagen/baukrane",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "wdsperr",
+    "kurz": "wissen.de: Sperrklinke",
+    "titel": "Sperrklinke",
+    "autoren": "",
+    "verlag": "wissen.de",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.wissen.de/lexikon/sperrklinke",
+    "apa": {
+      "org": "wissen.de",
+      "url": "https://www.wissen.de/lexikon/sperrklinke",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "wdwagen",
+    "kurz": "wissen.de: Wagen",
+    "titel": "Wagen",
+    "autoren": "",
+    "verlag": "wissen.de",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.wissen.de/lexikon/wagen",
+    "apa": {
+      "org": "wissen.de",
+      "url": "https://www.wissen.de/lexikon/wagen",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mbdreh",
+    "kurz": "Mercedes-Benz: Achsschenkel-Lenkung",
+    "titel": "1893: Carl Benz und die Achsschenkel-Lenkung",
+    "autoren": "",
+    "verlag": "Mercedes-Benz Passion Blog",
+    "jahr": "2018",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://mbpassion.de/2018/02/1893-carl-benz-und-die-achsschenkel-lenkung/",
+    "apa": {
+      "org": "Mercedes-Benz Passion Blog",
+      "url": "https://mbpassion.de/2018/02/1893-carl-benz-und-die-achsschenkel-lenkung/",
+      "jahr": "2018"
+    },
+    "web": true
+  },
+  {
+    "id": "wdnatur",
+    "kurz": "wissen.de: Orientieren ohne GPS",
+    "titel": "Wie wir uns ohne GPS in der Natur orientieren können",
+    "autoren": "",
+    "verlag": "wissen.de",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.wissen.de/wie-wir-uns-ohne-gps-der-natur-orientieren-koennen",
+    "apa": {
+      "org": "wissen.de",
+      "url": "https://www.wissen.de/wie-wir-uns-ohne-gps-der-natur-orientieren-koennen",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "uhbaum",
+    "kurz": "Uni Halle: Himmelsrichtung an Bäumen",
+    "titel": "Lehrerhandreichung: Himmelsrichtung bestimmen – Bäume",
+    "autoren": "",
+    "verlag": "Center for Outdoor Education, Martin-Luther-Universität Halle-Wittenberg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://outdooredu.geo.uni-halle.de/sites/default/files/Lehrerhandreichung_Himmelsrichtung-B%C3%A4ume_0.pdf",
+    "apa": {
+      "org": "Center for Outdoor Education, Martin-Luther-Universität Halle-Wittenberg",
+      "url": "https://outdooredu.geo.uni-halle.de/sites/default/files/Lehrerhandreichung_Himmelsrichtung-B%C3%A4ume_0.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
     "id": "leiwell",
     "kurz": "LEIFIphysik: Wellrad",
     "titel": "Wellrad",
@@ -21065,6 +21725,13 @@
     "fach": "sachunterricht",
     "seiten": 434,
     "versatz": 8,
+    "seitenkarte": {
+      "15": 21,
+      "18": 24,
+      "295": 309,
+      "296": 310,
+      "297": 311
+    },
     "drive": "",
     "pdf": "literatur/sachunterricht/moelmg.pdf",
     "apa": {

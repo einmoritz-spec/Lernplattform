@@ -90,6 +90,12 @@ Für den Werkunterricht sind vor allem Schnittholz und Furniersperrholz von Bede
 ### Handelsformen
 Schnittholz wird nach dem Querschnitt unterschieden: **Brett** (8–40 mm stark, 80–300 mm breit), **Bohle** (mindestens 40 mm stark, breiter als doppelt so stark), **Kantholz** (mindestens 60 mm breit, Höhe mindestens so groß wie die Breite) und **Latte** (höchstens 40 mm breit und 80 mm hoch). [[urwfho 1]]
 
+## Typische Fehler
+- „Einen Baum fällen ist immer schlecht für den Wald.“ Nachhaltig heißt: Es wird nur so viel Holz entnommen, wie nachwächst. [[wf 7]]
+- Hartholz stamme immer vom Laubbaum. Entscheidend ist die Dichte des trockenen Holzes. [[bnwdarr 1]] Die Linde ist ein Laubbaum mit weichem Holz. [[ohne Beleg]]
+- Ein Brett verändere sich nicht mehr. Holz schrumpft beim Trocknen und quillt bei Nässe. [[wb 20]]
+- Holzstapel im Wald werden als Klettergerüst benutzt. Das ist sehr gefährlich und verboten. [[wf 84]]
+
 ## Bilder
 ![Vom Baum zum Brett](werken/baum-brett.svg)
 ![Holzwerkstoffe im Querschnitt](werken/holzwerkstoffe.svg)

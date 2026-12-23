@@ -6,7 +6,7 @@ kurz: Werkzeuge kennen, richtig benutzen, pflegen – und Regeln für die Sicher
 lehrplan: th26-sg-4, th10-sg-2, pr-te-tb2
 bild: schulgarten/buch/geraete-lkb29.webp
 laender: th
-buch: lkb 22, 29–31, 115–116 | mat 1.9 | gaf 43, 51
+buch: lkb 22, 29–31, 115–116 | mat 1.9 | gaf 43, 51 | lkb 32, 139
 schlagworte: Gartengeräte, Spaten, Grabegabel, Harke, Rechen, Hacke, Pflanzkelle, Gießkanne, Schubkarre, Gartenschere, Sicherheit, Handschuhe, Giftpflanzen, Unfall
 ---
 ## Sachinfo
@@ -72,9 +72,10 @@ Mit Wort und Bild beschilderte Aufhängevorrichtungen (Piktogramme) halten die O
 - **Winterfest machen:** Wasserbehälter und Regentonnen müssen geleert werden, damit der Frost sie nicht beschädigt; der Gartenschlauch sollte ebenfalls ins Winterquartier ziehen. Die Werkzeuge können gereinigt und das Gewächshaus für die nächste Gartensaison auf Vordermann gebracht werden. [[gaf 51]]
 
 ## Typische Fehler
-- Die Harke liegt mit den Zinken nach oben – Verletzungsgefahr.
-- Mit dem Spaten wird gehebelt – er kann zerbrechen.
-- Beeren und Blätter werden einfach probiert – vieles im Garten ist giftig.
+- Die Harke bleibt mit den Zinken nach oben liegen. Wer darauf tritt, bekommt den Stiel an den Kopf. [[lkb 22]]
+- Mit dem Spaten wird gehebelt, dabei kann er zerbrechen. Besser wird immer nur wenig Erde bewegt. [[lkb 31]]
+- Beeren und Blätter werden einfach probiert, obwohl manche giftig sind. [[lkb 115–116]]
+- Geräte und Handschuhe kommen nass oder schmutzig in den Schuppen. Geräte werden gründlich gereinigt [[lkb 32]], nasse Handschuhe zuerst getrocknet. [[lkb 31]]
 
 ## Bilder
 ![Gartengeräte {ganz}](schulgarten/buch/geraete-lkb29.webp)
@@ -87,6 +88,10 @@ Mit Wort und Bild beschilderte Aufhängevorrichtungen (Piktogramme) halten die O
 ### Weitere Ideen
 - **Ordnungssystem für die Geräte** mit Piktogrammen anlegen, damit jedes Gerät seinen Platz hat. [[lkb 32]]
 - **Giftpflanzengarten** klar begrenzt und beschildert anlegen (Giftpflanzen kennenlernen).
+
+- **Geräte winterfest machen:** Im Oktober bürsten die Kinder die Geräte sauber und reiben sie mit einem Tuch ab, das leicht mit Speiseöl getränkt ist. So rosten sie nicht. [[lkb 32]]
+- **Zwei Gruppen im Wechsel:** Eine Gruppe arbeitet mit den Geräten am Beet, die andere spielt oder setzt Kompost um. Nach der Pause wird getauscht. So reichen die Geräte, und die Lehrkraft behält alle im Blick. [[lkb 139]]
+- **Regeln für den Garten:** Die Klasse stellt gemeinsam Regeln auf und hängt sie im Klassenzimmer auf. [[lkb 139]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten mit den Gerätenamen, Umrisswand.

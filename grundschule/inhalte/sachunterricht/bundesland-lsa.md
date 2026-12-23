@@ -6,7 +6,7 @@ kurz: Landkreise, Städte, Harz, Elbe, Börde und Welterbe in Sachsen-Anhalt.
 laender: lsa
 lehrplan: lsa-s34-bundesland, lsa-s34-region, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-lsa.svg
-buch: lsast 1 | lsakk 1 | lpslsa26 24 | lsagm 1 | nphar 1 | bpbst 1 | lmhim 1 | ltlsaw 1 | lsahoh 1 | ltlsav 1 | lsawein 1 | lsarom 1 | lsawill 2, 5, 20, 22, 24, 28, 30, 32 | lsamal 12–13, 16, 22, 30, 34, 36 | lsakr 1 | lsagesch 1 | lsageb 1
+buch: lsast 1 | lsakk 1 | lpslsa26 24 | lsagm 1 | nphar 1 | bpbst 1 | lmhim 1 | ltlsaw 1 | lsahoh 1 | ltlsav 1 | lsawein 1 | lsarom 1 | lsawill 2, 5, 20, 22, 24, 28, 30, 32 | lsamal 12–13, 16, 22, 30, 34, 36 | lsakr 1 | lsagesch 1 | lsageb 1 | pwharz 1 | adaerde18 224–225 | schubert18 150
 schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, Harz, Brocken, Elbe, Saale, Bode, Börde, Altmark, Nationalpark Harz, Biosphärenreservat Mittelelbe, Himmelsscheibe von Nebra, Bauhaus, Landkreise
 ---
 ## Sachinfo
@@ -29,7 +29,8 @@ schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, 
 ### Natur und Kultur
 - **Nationalpark Harz** mit dem Brocken als höchstem Punkt [[nphar 1]] und **Biosphärenreservat Mittelelbe** [[lsawill 20]]
 - **Biber** in den Wäldern und Auen an der Elbe, z. B. bei Burg [[lsakr 1]]
-- Luchs und Brockenbahn im Harz [[ohne Beleg]]
+- **Luchs:** Im Harz war er seit dem frühen 19. Jahrhundert ausgerottet. Von 2000 bis 2006 wurden im Nationalpark 24 Luchse freigelassen, seitdem vermehren sie sich dort. [[pwharz 1]]
+- Brockenbahn auf den Brocken [[ohne Beleg]]
 - **UNESCO-Welterbe:** Quedlinburg, Naumburger Dom, Bauhaus in Dessau, Gartenreich Dessau-Wörlitz, Luthergedenkstätten in Wittenberg und Eisleben [[lsawill 2, 5]]
 - **Himmelsscheibe von Nebra:** rund 3 600 Jahre alt, zeigt die älteste bekannte konkrete Darstellung des Himmels; im Landesmuseum in Halle [[lmhim 1]]
 - Magdeburger Dom und **Straße der Romanik**, eine rund 1200 km lange Route auf den Spuren der ottonischen Kaiser [[lsarom 1]]
@@ -49,18 +50,23 @@ Sachsen-Anhalt gibt es seit **1990** wieder. Zu DDR-Zeiten war es ab 1952 in die
 
 **Ottonen:** **Otto I.** ließ sich 962 zum Kaiser krönen und gründete 968 das Erzbistum Magdeburg. Nach seinem Tod 973 wurde er im Magdeburger Dom beigesetzt. [[lsagesch 1]]
 
+## Typische Fehler
+- Halle wird für die Landeshauptstadt gehalten. Die Stadt ist fast so groß wie Magdeburg, Landeshauptstadt ist aber Magdeburg. [[lsast 1]]
+- Kinder kennen einzelne Orte, etwa von Verwandten oder Ausflügen, aber nicht, wie sie zueinander liegen. [[adaerde18 224]] Lage und Entfernung werden sicherer, wenn solche Aufgaben mehrmals gelöst werden. [[adaerde18 224–225]]
+- Manche Kinder glauben, Flüsse fließen vom Meer ins Land. [[schubert18 150]] An Saale und Elbe lässt sich der Weg des Wassers mit dem Finger verfolgen.
+- Seen gelten immer als natürlich. Der Geiseltalsee ist künstlich, er füllt ein früheres Braunkohlegebiet. [[lsawill 32]]
+
 ## Bilder
 ![Sachsen-Anhalt mit Landeshauptstadt, Flüssen und höchstem Berg](sachunterricht/bundesland-lsa.svg)
 
 ## Unterrichtsideen
-- **Sachsen-Anhalt-Puzzle** der Landkreise.
-- **Landtag in Magdeburg** besuchen.
-- **Arche Nebra** oder Landesmuseum Halle besuchen.
-- **Harzausflug (Brocken).**
-- **Bauhaus-Werkstatt:** Geometrische Formen und Farben.
-- **Lutherstadt Wittenberg erkunden.**
-- **Börde-Besuch:** Zuckerrübenanbau.
-- **Sachsen-Anhalt-Quiz.**
+- **Meine Orte in Sachsen-Anhalt:** Jedes Kind markiert auf einer Umrisskarte Orte, die es kennt. Gemeinsam sucht die Klasse, was dazwischenliegt, und wiederholt die Aufgabe nach einigen Wochen. So wachsen die einzelnen Ortsinseln zusammen. [[adaerde18 224–225]]
+- **Sachsen-Anhalt-Puzzle:** Die 11 Landkreise und 3 kreisfreien Städte [[lsakk 1]] ausschneiden, zusammenlegen und den eigenen Kreis farbig hervorheben.
+- **Vom Tagebau zum See:** Die Kinder vermuten, wie der Geiseltalsee entstanden ist, und ordnen Bilder zu Braunkohle, Flutung und Badesee. [[lsawill 32]]
+- **Der Luchs kehrt zurück:** Eine Zeitleiste von der Ausrottung bis zur Auswilderung legen und besprechen, was der Luchs zum Leben braucht. [[pwharz 1]]
+- **Himmelsscheibe von Nebra:** Sonne, Mond und Sterne auf dem Bild suchen, dann eine eigene Scheibe aus dunklem Karton und Goldpapier gestalten. Das Original liegt im Landesmuseum in Halle. [[lmhim 1]]
+- **Bauhaus-Werkstatt:** Ein Bild oder Muster nur aus Kreis, Quadrat und Dreieck gestalten und das Bauhaus in Dessau auf der Karte zeigen. [[ohne Beleg]]
+- **Ausflug mit Forscherauftrag:** Landtag in Magdeburg, Harz, Wittenberg oder ein Rübenfeld in der Börde. Vorher sammelt die Klasse Fragen, danach entsteht ein Steckbrief des Ortes. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Memory: Sehenswürdigkeiten.**
@@ -77,7 +83,7 @@ Sachsen-Anhalt gibt es seit **1990** wieder. Zu DDR-Zeiten war es ab 1952 in die
 
 ## Wortschatz
 ### Land und Verwaltung
-- das Bundesland: Teil Deutschlands mit eigener Landesregierung und eigenem Landtag; Sachsen-Anhalt wurde 1990 wiedergegründet [[ohne Beleg]]
+- das Bundesland: Teil Deutschlands mit eigener Landesregierung und eigenem Landtag; Sachsen-Anhalt gibt es seit 1990 wieder [[ltlsaw 1]]
 - die Landeshauptstadt: Sitz der Landesregierung; in Sachsen-Anhalt ist es Magdeburg [[lsakk 1]]
 - der Landkreis: Verwaltungseinheit; Sachsen-Anhalt hat 11 Landkreise [[lsakk 1]]
 - die Kreisstadt: Hauptort eines Landkreises [[ohne Beleg]]
@@ -93,7 +99,7 @@ Sachsen-Anhalt gibt es seit **1990** wieder. Zu DDR-Zeiten war es ab 1952 in die
 - das Saale-Unstrut-Gebiet: Gegend an Saale und Unstrut; Weinbau gibt es dort seit über 1000 Jahren [[lsawein 1]]
 ### Natur und Kultur
 - das Biosphärenreservat: Schutzgebiet, z. B. Mittelelbe [[lsawill 20]]
-- der Nationalpark: Schutzgebiet für Natur; in Sachsen-Anhalt der Nationalpark Harz mit Luchs und Brockenbahn [[ohne Beleg]]
+- der Nationalpark: Schutzgebiet für Natur; in Sachsen-Anhalt der Nationalpark Harz, in dem wieder Luchse leben [[pwharz 1]]
 - das Welterbe: von der UNESCO geschützte Stätte, z. B. Quedlinburg, Naumburger Dom, Bauhaus in Dessau [[lsawill 2, 5]]
 - die Himmelsscheibe von Nebra: rund 3 600 Jahre alt, älteste bekannte konkrete Darstellung des Himmels; im Landesmuseum in Halle [[lmhim 1]]
 

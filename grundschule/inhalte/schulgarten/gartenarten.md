@@ -6,7 +6,7 @@ kurz: Wozu ein Schulgarten dienen kann: Erholung, Erfahrung, Lernen, Arbeiten, E
 lehrplan: th26-sg-2, th10-sg-6, pr-geo-tb2, pr-hist-tb3
 bild: schulgarten/gartenarten.svg
 laender: th
-buch: lkb 11–19 | gaf 6–8
+buch: lkb 11–19 | gaf 6–8 | lkb 18–19
 schlagworte: Schulgarten, Arbeitsgarten, Ertragsgarten, Liefergarten, Lehrgarten, Erholungsraum, Erfahrungsraum, Schulbiotop, Schulgartenbewegung, Lerngarten, Kleingarten, Nutzgarten, Ziergarten, Gartenarten
 ---
 ## Sachinfo
@@ -69,6 +69,7 @@ Egal ob als Nutzgarten oder doch lieber als Ruheoase – rund 35 Millionen Mensc
 - Ein Schulgarten sei nur ein Gemüsegarten. Er kann auch Erholungsraum, Lehrgarten, Lebensraum und Ertragsgarten sein. [[lkb 11–18]]
 - Ohne eigene Fläche gehe kein Schulgarten. Es gibt Zentralschulgärten, geliehene Flächen und auch Beete bei den Kindern zu Hause. [[lkb 11–12]]
 - Im Wildnisbereich solle man aufräumen. Dort gilt „Tu nichts!“. [[lkb 12–13]]
+- Gleich alles auf einmal anlegen wollen. Besser klein beginnen, etwa mit einer Pflanzaktion, und das Projekt fünf oder sechs Jahre pflegen. [[lkb 18]]
 
 ## Bilder
 ![Gartentypen: Schrebergarten, Gemeinschaftsgarten](schulgarten/fibel/gartentypen-1.webp)
@@ -82,7 +83,13 @@ Egal ob als Nutzgarten oder doch lieber als Ruheoase – rund 35 Millionen Mensc
 - **Ernte in der Schulküche** verarbeiten, Slow-Mobil oder Kochaktion. [[lkb 16–17]]
 - **Sukzessionsfläche** sich selbst überlassen und Veränderungen dokumentieren. [[lkb 18]]
 
+- **Geländeplan mit fünf Räumen:** Auf einem Plan des Schulgeländes färben die Kinder ein, wo gespielt, geredet, etwas getan, Natur erlebt und mit den Sinnen entdeckt wird. Welcher Raum fehlt? [[lkb 18–19]]
+- **Wunschgelände:** Wünsche sammeln und nach Räumen ordnen. Besprechen, warum Spiel- und Ruheräume getrennt liegen sollen, zum Beispiel durch Hecke oder Mauer. [[lkb 19]]
+- **Gartenarten vergleichen:** Mit den Bildern Schrebergarten, Gemeinschaftsgarten, Kräutergarten, Dachgarten und Bauerngarten vergleichen: Wer gärtnert dort, was wächst, wie viel Platz braucht es? [[ohne Beleg]]
+- **Tue Gutes und rede darüber:** Die Klasse kündigt ihre Pflanzaktion mit Plakat oder Einladung an und feiert die Einweihung. [[lkb 18]]
+
 ## Differenzierung
+- **Hilfen:** Bildkarten der Gartenarten und Symbole für „Tu was!“, „Pflege!“ und „Tu nichts!“. [[lkb 12]]
 - **Fordern:** Die drei Bereiche Tu was, Pflege, Tu nichts am Schulgelände unterscheiden und begründen. [[lkb 12]]
 - **Hinweis:** Nicht alle Kinder haben einen Garten. Fehlt ein eigener Garten, wird die Fensterbank, der Balkon oder sogar der öffentliche Raum genutzt. [[lkb 163]]
 
