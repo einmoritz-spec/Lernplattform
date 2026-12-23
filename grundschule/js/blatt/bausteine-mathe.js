@@ -711,7 +711,15 @@ baustein("zahlenhaus", {
 /* ---------- Zahlenstrahl ---------- */
 const STRAHL_ANW = { ablesen: "Welche Zahlen sind markiert?", eintragen: "Trage die Zahlen ein.", leer: "", mitte: "Welche Zahl liegt in der Mitte?", nachbar: "Ergänze die Nachbarzehner." };
 const STRAHL_FRAGE = { ablesen: "Wie hast du die Zahlen gefunden?", eintragen: "Wie hast du die Stellen gefunden?", leer: "Was fällt dir auf?", mitte: "Wie findest du die Mitte? Erkläre.", nachbar: "Wie findest du die Nachbarzehner?" };
+/* höchstens 150 Striche: mehr lässt sich nicht lesen (und „bis 1 Million“ in Einerschritten hielt den Editor an) */
+function strahlMasse(d) {
+  if (d.bis <= d.von) d.bis = d.von + 20 * d.schritt;
+  if ((d.bis - d.von) / d.schritt <= 150) return;
+  const roh = (d.bis - d.von) / 100, p = 10 ** Math.floor(Math.log10(roh));
+  d.schritt = [1, 2, 5, 10].map(x => x * p).find(x => x >= roh) || roh; d.beschr = 10;
+}
 function strahlGen(d) {
+  strahlMasse(d);
   standards(d, STRAHL_ANW, STRAHL_FRAGE, d.modus || "ablesen");
   const n = d.anzahl || 4, set = new Set();
   if (d.modus === "mitte" || d.modus === "nachbar") {
@@ -740,8 +748,8 @@ baustein("zahlenstrahl", {
   f: [{ t: "zahl", k: "von", l: "Von", min: 0, max: 100000, gen: true }, { t: "zahl", k: "bis", l: "Bis", min: 1, max: 1000000, gen: true },
     { t: "zahl", k: "schritt", l: "Schritt je Strich", min: 1, max: 10000, gen: true }, { t: "zahl", k: "beschr", l: "Beschriftung (an jedem n-ten Strich)", min: 1, max: 50, gen: true },
     { t: "katwahl", k: "modus", l: "Aufgabe", o: [["Zahlen", [["ablesen", "Markierte Zahlen ablesen"], ["eintragen", "Zahlen eintragen"], ["leer", "Nur der Zahlenstrahl"]]], ["Entdecken", [["mitte", "Mitte zwischen zwei Zahlen"], ["nachbar", "Nachbarzehner/-hunderter"]]]], gen: true },
-    { t: "zahl", k: "anzahl", l: "Anzahl", min: 0, max: 12, gen: true },
-    { t: "an", k: "folge", l: "In gleichen Abständen (Muster)", gen: true }, { t: "zahl", k: "folgeSchritt", l: "Abstand (Striche)", min: 1, max: 50, gen: true, wenn: d => d.folge }, { t: "wuerfel" }],
+    { t: "zahl", k: "anzahl", l: "Anzahl", min: 0, max: 12, gen: true, wenn: d => d.modus !== "leer" },
+    { t: "an", k: "folge", l: "In gleichen Abständen (Muster)", gen: true, wenn: d => ["ablesen", "eintragen"].includes(d.modus || "ablesen") }, { t: "zahl", k: "folgeSchritt", l: "Abstand (Striche)", min: 1, max: 50, gen: true, wenn: d => d.folge && ["ablesen", "eintragen"].includes(d.modus || "ablesen") }, { t: "wuerfel" }],
   gen: strahlGen,
   eigen: {
     felder: [{ k: "eigStrahl", l: "Zahlen am Zahlenstrahl", z: 3, modi: ["ablesen", "eintragen"], beispiel: d => [3, 8, 14, 17].map(i => d.von + i * d.schritt).filter(v => v < d.bis).join(", "), platzhalter: "z. B. 3, 8, 14" }],
@@ -755,7 +763,7 @@ baustein("zahlenstrahl", {
     },
   },
   render(d, c) {
-    if (!d.marken) strahlGen(d);
+    if (!d.marken || (d.bis - d.von) / d.schritt > 150 || d.bis <= d.von) strahlGen(d);
     const n = Math.max(1, Math.round((d.bis - d.von) / d.schritt)), x0 = 4, x1 = c.w - 6, dx = (x1 - x0) / n;
     const ab = d.modus === "ablesen", marken0 = d.marken || [];
     // Kästchen, die sich überlappen würden, eine Ebene höher setzen
@@ -842,7 +850,7 @@ baustein("hundertertafel", {
   render(d, c) {
     if (!d.items) tafelGen(d);
     const stellen = String(d.start + d.zeilen * d.spalten).length, k = Math.min(c.w / d.spalten, Math.max(9, stellen * 3 + 3), 15);
-    const fs = Math.min(c.size, k * .5 / PT * (stellen > 3 ? .8 : 1));
+    const fs = Math.min(c.size, k * .5 / PT * (stellen > 3 ? .8 : 1), (k - 1.4) / Math.max(.01, AB.txtBreite(zahl(d.start + d.zeilen * d.spalten), { fam: c.fam, size: 1 })));
     if (d.modus === "ausschnitt") {
       const pw = 3 * k, gap = 8, R = raster(d.items.length, c.w, pw, gap); let svg = "";
       d.items.forEach((v, i) => {
@@ -1057,7 +1065,7 @@ baustein("uhr", {
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["ablesen", "Ablesen"], ["zeichnen", "Zeiger zeichnen"], ["spanne", "Zeitspanne"]], gen: true },
     { t: "wahl", k: "genau", l: "Genauigkeit", o: [["stunde", "Volle"], ["halb", "Halbe"], ["viertel", "Viertel"], ["5min", "5 Minuten"], ["minute", "Minute"]], gen: true },
     { t: "wahl", k: "text", l: "Uhrzeit als", o: [["wort", "Worte"], ["digital", "Ziffern"]], wenn: d => d.modus !== "spanne" },
-    { t: "wahl", k: "sprech", l: "Sprechweise", o: [["", "zwanzig nach"], ["halb", "zehn vor halb"], ["regional", "viertel / dreiviertel"]], std: "", wenn: d => d.text !== "digital" && d.modus !== "spanne" },
+    { t: "wahl", k: "sprech", l: "Sprechweise", o: [["", "zwanzig nach"], ["halb", "zehn vor halb"], ["regional", "viertel / dreiviertel"]], std: "", wenn: d => d.text !== "digital" && d.modus !== "spanne" && !["stunde", "halb"].includes(d.genau) },
     { t: "an", k: "satz", l: "Als ganzer Satz („Es ist …“)", standard: true },
     { t: "zahl", k: "groesse", l: "Größe (mm)", min: 20, max: 80, step: 2 },
     { t: "an", k: "folge", l: "Zeitfolge (gleicher Abstand)", gen: true, wenn: d => d.modus !== "spanne" }, { t: "wahl", k: "abstand", l: "Abstand", o: [["5", "5 min"], ["15", "15 min"], ["30", "30 min"], ["60", "1 h"], ["90", "1½ h"]], gen: true, wenn: d => d.folge && d.modus !== "spanne" },

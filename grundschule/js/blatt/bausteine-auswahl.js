@@ -52,11 +52,12 @@ const THEMEN = {
 };
 for (const t of [...WEG, ...DOPPELT]) if (B[t]) B[t].nurSammlung = true;
 for (const t of WEG) if (B[t]) B[t].gestrichen = true;   // auch nicht im Baustein-Verzeichnis
-AB.auswahlFehler = [];   // Namen, die es nicht (mehr) gibt – prüft tools/test/pruef_auswahl.js
+AB.auswahlFehler = [];   // Namen, die es in den Themenlisten nicht (mehr) gibt
 for (const [k, r] of Object.entries(THEMEN)) {
   const alle = (AB.themenBausteine || []).filter(t => t.fach + "|" + t.thema === k).flatMap(t => t.eintraege);
   const suche = n => { const e = alle.find(x => x.name === n); if (!e) AB.auswahlFehler.push(k + ": " + n); return e; };
   for (const n of r.weg || []) { const e = suche(n); if (e) e.nurSammlung = true; }
   for (const [alt, [name, such]] of Object.entries(r.neu || {})) { const e = suche(alt); if (e) { e.such = [e.such || (B[e.typ]?.versteckt && B[e.typ].such) || "", such].join(" ").trim(); e.name = name; } }
 }
+if (AB.auswahlFehler.length) console.warn("bausteine-auswahl.js: Eintrag nicht gefunden –", AB.auswahlFehler.join(", "));
 })();

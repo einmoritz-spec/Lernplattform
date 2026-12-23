@@ -60,3 +60,21 @@ Bausteinliste, Baustein-Browser, Suche (Liste und Browser zeigen bei Sammlungen 
 4. Zusammengehörige Blätter als Satz, mit Kurzbeschreibung je Blatt (aus dem Blatt gelesen, nichts erfinden).
 5. Zuordnung zu den Themenseiten in `js/blatt/vorschlaege.js` ergänzen.
 6. Liste, Browser, Suche und Pop-up per Screenshot prüfen (Desktop und Handy 390 px); `tools/sprachen_pruefen.py`.
+
+## Durchsicht aller Bausteine (23.12.2026)
+Maßstab: Ein Eintrag bleibt nur, wenn die Aufgabe etwas üben, erforschen oder zeigen lässt, das kein anderer Eintrag schon kann. Umgesetzt in `js/blatt/bausteine-auswahl.js` (nur ausblenden und umbenennen, nie löschen: gespeicherte Blätter und Favoriten brauchen die Typen und die Reihenfolge der Themenlisten).
+
+**Ganz aus der Liste** (Typ bleibt für alte Blätter und fertige Arbeitsblätter):
+| Baustein | Grund |
+|---|---|
+| Wörtersuchsel | Kinder suchen Buchstabenmuster, ohne das Wort zu verstehen oder zu schreiben. Kreuzworträtsel verlangt beides. |
+| Kästchenwörter | Wortumrisse sagen nichts über die Schreibweise. |
+| Geheimschrift | Entschlüsseln statt lesen, kein Lernziel. |
+| Buchstabensalat | Silbenrätsel übt dasselbe in sinnvollen Einheiten. |
+| Schein und Wirklichkeit | Bilder vergleichen ohne Bezug zu einem Lernziel. |
+
+**Zusammengelegt:** Unterschieden sich Einträge nur durch eine Einstellung (Bildart, Aufgabe, Thema der Reihenfolge), gibt es jetzt einen Eintrag; die Fassung wählt man in den Einstellungen. „Blitzlesen: Mo im Wunderwald“ ist eine Satzauswahl in „Stolperwörter“.
+
+**Schulgarten gestrafft:** Zu speziell für die Grundschule oder doppelt waren z. B. Okulieren, Begriffe erklären, Spindelbusch, Fruchtform, Vitamin C und Nachbarschaftstabelle.
+
+**Regel für neue Einträge:** Eine weitere Fassung eines vorhandenen Bausteins wird eine Einstellung, kein neuer Listeneintrag.

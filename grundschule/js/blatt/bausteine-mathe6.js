@@ -97,9 +97,12 @@ baustein("einmaleins", {
 /* =====================================================================
    Kombinatorik – alle Möglichkeiten finden
    ===================================================================== */
-const SORTEN = ["Schoko", "Vanille", "Erdbeere", "Zitrone"], NAMEN = ["Mia", "Ben", "Lea", "Tom", "Zoe"], HOSEN = ["blaue", "schwarze", "graue"], SHIRTS = ["rotes", "weißes", "gelbes", "grünes"];
+const SORTEN = ["Schoko", "Vanille", "Erdbeere", "Zitrone", "Himbeere"], NAMEN = ["Mia", "Ben", "Lea", "Tom", "Zoe"], HOSEN = ["blaue", "schwarze", "graue", "grüne", "braune"], SHIRTS = ["rotes", "weißes", "gelbes", "grünes"];
+/* größte Anzahl je Aufgabe: mehr Ziffern oder höhere Türme ergeben zu viele Möglichkeiten für ein Blatt */
+const KOMBI_MAX = { ziffern: 4, tuerme: 3 };
+const kombiK = d => Math.max(2, Math.min(KOMBI_MAX[d.kontext] || 5, d.k || 3));
 function kombis(d) {
-  const k = d.k || 3, m = d.m || 3;
+  const k = kombiK(d), m = d.m || 3;
   if (d.kontext === "eis") { const s = SORTEN.slice(0, k), r = []; for (let i = 0; i < k; i++) for (let j = i; j < k; j++) if (i !== j || d.gleich) r.push(s[i] + " + " + s[j]); return r; }
   if (d.kontext === "kleidung") return null;
   if (d.kontext === "ziffern") { const z = (d.ziffern && d.ziffern.length === k ? d.ziffern : [2, 5, 7, 4].slice(0, k)), r = []; const perm = (a, p = []) => a.length ? a.flatMap((v, i) => perm([...a.slice(0, i), ...a.slice(i + 1)], [...p, v])) : [p.join("")]; return perm(z).map(Number).sort((a, b) => a - b).map(String); }
@@ -111,12 +114,12 @@ baustein("kombinatorik", {
   name: "Kombinatorik", kat: "mathe", such: "kombinatorik möglichkeiten eis kugeln outfit hose shirt ziffern handschlag türme systematisch zählen wahrscheinlichkeit daten zufall",
   ic: "M12 4v6M12 10L5 16M12 10l7 6M4 16h2.5M17.5 16H20M10.5 16H13.5",
   neu: () => ({ anw: "Finde alle Möglichkeiten. Gehe der Reihe nach vor.", kontext: "eis", k: 3, m: 3, gleich: false, ziffern: [2, 5, 7] }),
-  f: [{ t: "wahl", k: "kontext", l: "Aufgabe", o: [["eis", "Eis mit zwei Kugeln"], ["kleidung", "Hose und Shirt"], ["ziffern", "Zahlen aus Ziffernkarten"], ["haende", "Handschlag"], ["tuerme", "Türme aus Steckwürfeln"]] },
-    { t: "zahl", k: "k", l: "Anzahl (Sorten / Hosen / Ziffern / Kinder / Höhe)", min: 2, max: 5 }, { t: "zahl", k: "m", l: "Anzahl Shirts", min: 2, max: 4, wenn: d => d.kontext === "kleidung" },
+  f: [{ t: "wahl", k: "kontext", l: "Aufgabe", o: [["eis", "Eis mit zwei Kugeln"], ["kleidung", "Hose und Shirt"], ["ziffern", "Zahlen aus Ziffernkarten"], ["haende", "Handschlag"], ["tuerme", "Türme aus Steckwürfeln"]], gen: true },
+    ...[["eis", "Eissorten"], ["kleidung", "Anzahl Hosen"], ["ziffern", "Ziffernkarten"], ["haende", "Kinder"], ["tuerme", "Höhe der Türme"]].map(([kx, l]) => ({ t: "zahl", k: "k", l, min: 2, max: KOMBI_MAX[kx] || 5, gen: true, wenn: d => d.kontext === kx })), { t: "zahl", k: "m", l: "Anzahl Shirts", min: 2, max: 4, wenn: d => d.kontext === "kleidung" },
     { t: "an", k: "gleich", l: "Beide Kugeln dürfen gleich sein", wenn: d => d.kontext === "eis" }],
-  gen(d) { if (d.kontext === "ziffern") { const k = Math.max(2, Math.min(4, d.k || 3)); d.ziffern = mischen([1, 2, 3, 4, 5, 6, 7, 8, 9]).slice(0, k); } },
+  gen(d) { d.k = kombiK(d); if (d.kontext === "ziffern") { const k = d.k; d.ziffern = mischen([1, 2, 3, 4, 5, 6, 7, 8, 9]).slice(0, k); } },
   render(d, c) {
-    const o = { fam: c.fam, size: c.size }, k = Math.max(2, d.k || 3), m = Math.max(2, d.m || 3); let y = 0, svg = "";
+    const o = { fam: c.fam, size: c.size }, k = kombiK(d), m = Math.max(2, d.m || 3); let y = 0, svg = "";
     let text;
     if (d.kontext === "eis") text = `Beim Eisverkäufer gibt es ${k} Sorten: ${SORTEN.slice(0, k).join(", ")}. Ein Eisbecher hat zwei Kugeln. ${d.gleich ? "Beide Kugeln dürfen die gleiche Sorte sein." : "Die Kugeln müssen verschiedene Sorten sein."} Es kommt nicht darauf an, welche Kugel oben liegt.`;
     else if (d.kontext === "kleidung") text = `Du hast ${k} Hosen (${HOSEN.slice(0, k).join(", ")}) und ${m} Shirts (${SHIRTS.slice(0, m).join(", ")}). Wie viele verschiedene Outfits kannst du anziehen?`;
