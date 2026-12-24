@@ -135,7 +135,11 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Karte A groß, Tafel, Schreibblätter"
+      "name": "Aufgabe 701 − 698 groß an der Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Schreibblätter"
      }
     ],
     "kommentar": "Die Probe an derselben Aufgabe zeigt den Unterschied am eigenen Tun. Es geht nicht um Schnelligkeit einzelner Kinder, sondern um die Zahl der Schritte, deshalb rechnet eine ganze Seite je Weg."
@@ -160,13 +164,33 @@
     "kinder": "Ziehen, legen und begründen, zum Beispiel „800 minus 500 sind 8 minus 5 Hunderter“.\nLegen strittige Karten in die Mitte.\nRechnen eine Karte auf dem gewählten Weg, das Nachbarkind prüft mit der Plusaufgabe.\nSchnelle Gruppen nehmen die Wandelkarte.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Aufgabenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kistenblätter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wandelkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzanfänge"
+     },
+     {
       "typ": "frei",
-      "name": "je Gruppe 3 Kistenblätter, Karten A bis I oder A, B, C, D, G, H, Schreibblätter"
+      "name": "Schreibblätter"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
     "kommentar": "Vor dem Rechnen wird auf die Zahlen geschaut. Die Mitte für Streitfälle erlaubt, dass zwei Wege vernünftig sein können, und liefert den Stoff für die nächste Phase.",
@@ -178,6 +202,16 @@
      "Fertig, wenn jede Karte liegt und jedes Kind eine gerechnet hat.",
      "Das Nachbarkind rechnet die Plusaufgabe zur Probe.",
      "Kartensortieren"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Gruppen sortieren nur A, B, C, D, G und H und dürfen die Satzanfänge ablesen. Zum Rechnen nehmen sie die Streifen mit dem Rechenstrich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vier Gruppen sortieren alle neun Karten. Liegt alles, ändern sie mit der Wandelkarte eine Zahl und rechnen eine Aufgabe auf zwei Wegen."
+     }
     ]
    },
    {
@@ -199,8 +233,13 @@
     "kinder": "Nennen Karten und führen Wege vor: 645 − 200 = 445, dann 1 dazu, 446. Oder untereinander.\n602 − 347: 347 + 3 = 350, + 250 = 600, + 2 = 602, also 255.\nSagen, wo Fehler drohen: „Beim Zurückgeben der 1“, „Beim Übertrag an der Null“.\nStimmen ab und begründen.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Aufgabenkarten C und I"
+     },
+     {
       "typ": "frei",
-      "name": "Karten groß, Tafel"
+      "name": "Tafel"
      }
     ],
     "kommentar": "Im Streit muss die Wahl an den Zahlen belegt werden. Die Frage nach der Fehlerstelle hilft, Wege zu bewerten statt nur zu nennen."
@@ -225,8 +264,17 @@
     "kinder": "Nennen Merkmale: „Die Zahlen liegen nah beieinander.“ „Eine Zahl ist glatt.“ „Knapp unter einem Hunderter.“\nErfinden eine passende Aufgabe und kleben sie auf.\nLesen zwei Zettel und prüfen, ob sie passen.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     },
+     {
       "typ": "frei",
-      "name": "Plakat mit drei Spalten, 24 Klebezettel"
+      "name": "Plakat mit drei Spalten"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Klebezettel"
      }
     ],
     "kommentar": "Das Plakat hält Merkmale statt Regeln fest und bleibt im Raum. Die eigene Aufgabe zeigt, ob ein Kind ein Merkmal anwenden kann."
@@ -250,15 +298,21 @@
     "kinder": "Zeigen ihre Wahl mit den Fingern.\nBegründen, zum Beispiel „Von 497 bis 503 sind es nur 6“.\nAntworten: „Nein, das hängt von den Zahlen ab.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "drei Aufgabenstreifen"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Streifen für die Reflexion"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Lösungen für die Lehrkraft"
      }
     ],
     "kommentar": "Neue Aufgaben zeigen, ob die Kinder die Merkmale übertragen. Bei 862 − 437 sind mehrere Antworten richtig."
    }
   ],
-  "material": "Für 6 Vierergruppen: je 3 Kistenblätter (A4): „Kopf: Ich sehe es fast sofort“, „halbschriftlich: Ich schreibe Schritte oder zeichne den Rechenstrich“, „untereinander: Ich rechne schriftlich“\nKartensätze, je Karte Buchstabe und Aufgabe (4 Gruppen alle neun, 2 Gruppen nur A, B, C, D, G, H):\nA 701 − 698\nB 800 − 500\nC 645 − 199\nD 563 − 200\nE 780 − 250\nF 465 − 132\nG 853 − 476\nH 934 − 568\nI 602 − 347\nWandelkarte (Erweitert), 4 Stück: „Sucht eine Karte aus der Kopfkiste. Ändert eine Zahl so, dass ihr lieber untereinander rechnet. Begründet.“\nRechenstrich-Streifen (Basis): leere Linien, je Kind 2\nKarten A, C, I groß; Plakat mit drei Spalten; 24 Klebezettel; Aufgabenstreifen 503 − 497, 700 − 299, 862 − 437; Schreibblätter; Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Nicht das Verfahren üben, sondern entscheiden, ob es sich lohnt. Die Ausführung muss vorher eingeführt sein.\n– Untereinander wird mit dem in der Klasse vereinbarten Verfahren gerechnet.\n– Die Kiste ist keine Richtig-falsch-Frage. Falsch kann ein Ergebnis sein, die Wahl braucht einen Grund.\nLösungen\n– A 3, B 300, C 446, D 363, E 530, F 333, G 377, H 366, I 255.\n– Reflexion: 6, 401, 425.\nErwartete Wahl\n– Meist Kopf: A, B, D. Hilfsaufgabe: C. Kopf oder halbschriftlich: E, F. Oft untereinander: G, H. Strittig: C, F, I.\n– Wandelbeispiel: aus 800 − 500 wird 823 − 576 (= 247).\nDifferenzierung\n– Basis: sechs deutliche Karten, Rechenstrich-Streifen, Satzanfänge „Die Zahlen liegen nah, deshalb …“ und „Eine Zahl ist glatt, deshalb …“.\n– Erweitert: neun Karten, Wandelkarte, eine Aufgabe auf zwei Wegen.\n– Alle stimmen im Streitgespräch ab und begründen.\nTafelbild\n– Überschrift: Erst auf die Zahlen schauen.\n– Nah beieinander: ergänzen. Glatte Zahl: im Kopf. Knapp unter dem Hunderter: erst zu viel abziehen, dann zurückgeben. Viele Übergänge: untereinander geht auch.\nWenn die Zeit knapp wird\n– Jede Gruppe sortiert nur A, C, D, G; im Streitgespräch nur eine Karte.\n– Die Klebezettel können in der nächsten Stunde folgen.",
+  "material": "Je Gruppe (6 Vierergruppen): Schreibblätter\nBasisgruppen: je Kind 2 Papierstreifen mit leerem Rechenstrich\nLehrkraft: 1 Plakat mit drei Spalten, 24 Klebezettel, Timer",
+  "notizen": "Plan B\n– Zeit knapp: jede Gruppe sortiert nur A, C, D und G, im Streitgespräch nur eine Karte, die Klebezettel folgen später.\n– Niemand widerspricht: Karte C selbst in die falsch wirkende Kiste legen und fragen, was dafür spricht.\nErwartete Ergebnisse\n– Die Wahl darf bei E, F, C und I verschieden sein. Ein Grund an den Zahlen ist nötig.\n– Ergebnisse stehen bei den Lösungen für die Lehrkraft.\nOrganisation\n– Das schriftliche Verfahren muss vorher eingeführt sein. Gerechnet wird mit dem Verfahren der Klasse.",
   "sachanalyse": "Flexibel rechnen\n– Aufgabenbezogen zwischen Kopfrechnen, halbschriftlichem und schriftlichem Rechnen zu wählen, heißt flexibles Rechnen [[pkbsr 2]]\n– Keine Methode soll grundsätzlich vorgezogen werden, auch nicht die schriftliche [[pkbsr 2]]\n– Bei 701 − 698 bietet sich das Ergänzen an, denn das schriftliche Verfahren braucht zwei Überträge [[pkbsr 2]]\n– Das schriftliche Rechnen ist keinesfalls die beste Methode [[pkbsasm 7]]\n– Halbschriftliches Rechnen bleibt eine wichtige Grundlage für späteres algebraisches Denken [[pkbsasm 7]]\nFehlerstellen beim schriftlichen Weg\n– Manche meinen, beim Abziehen zweier Nullen entstehe ein Übertrag [[pkbmsk7b 147]]\n– Manche meinen, die Null setze sich immer durch [[pkbmsk7b 147]]\nIm Unterricht\n– Nach dem Einführen soll deutlich werden, dass der schriftliche Algorithmus kein Königsweg ist [[pkbpsub 16]]",
   "lernvoraussetzungen": "Die Kinder subtrahieren im Kopf und halbschriftlich, kennen den Rechenstrich und haben ein schriftliches Verfahren eingeführt. Viele nutzen das zuletzt gelernte Verfahren für jede Aufgabe.",
   "lv": {
@@ -328,7 +382,196 @@
    "Der Schüler kann in der Streitrunde mit Blick auf die Zahlen begründen, warum sein Weg bei dieser Aufgabe geschickt ist.",
    "Der Schüler kann an einer selbst gewählten Karte richtig die Aufgabe auf dem gewählten Weg lösen.",
    "Der Schüler kann am Ende der Sortierrunde mit passenden Zahlen eine Minusaufgabe zu einem Merkmal erfinden."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Aufgabenkarten A bis I",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "A   701 − 698",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B   800 − 500",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C   645 − 199",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D   563 − 200",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E   780 − 250",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F   465 − 132",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "G   853 − 476",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "H   934 − 568",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "I   602 − 347",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kistenblätter",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Kopf\nIch sehe es fast sofort.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "halbschriftlich\nIch schreibe Schritte oder zeichne den Rechenstrich.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "untereinander\nIch rechne schriftlich.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wandelkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Nimm eine Karte aus der Kopfkiste. Ändere eine Zahl so, dass du lieber untereinander rechnest. Begründe.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzanfänge zum Begründen",
+    "art": "text",
+    "text": "Die Zahlen liegen nah beieinander, deshalb …\nEine Zahl ist glatt, deshalb …\nDie Zahl ist fast ein voller Hunderter, deshalb …\nIch sehe das anders, weil …"
+   },
+   {
+    "id": "k5",
+    "name": "Streifen für die Reflexion",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "503 − 497",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "700 − 299",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "862 − 437",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild: Erst auf die Zahlen schauen",
+    "art": "text",
+    "text": "Erst auf die Zahlen schauen!\nNah beieinander: ergänzen.\nGlatte Zahl: im Kopf.\nKnapp unter dem Hunderter: erst zu viel wegnehmen, dann zurückgeben.\nViele Übergänge: untereinander hilft."
+   },
+   {
+    "id": "k7",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "A 3   B 300   C 446   D 363   E 530   F 333   G 377   H 366   I 255\nReflexion: 6, 401, 425\nMeist Kopf: A, B, D. Hilfsaufgabe: C. Kopf oder halbschriftlich: E, F. Oft untereinander: G, H. Strittig: C, F, I.\nWandelbeispiel: Aus 800 − 500 wird 823 − 576 = 247."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Aufgabenkarten und Kistenblätter drucken, schneiden und je Gruppe bündeln. Aus zwei Sätzen E, F und I herausnehmen.",
+    "tage": 1
+   },
+   {
+    "t": "Plakat mit den Spalten Kopf, halbschriftlich, untereinander vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Lineal-lose Rechenstriche auf Papierstreifen ziehen, zwei je Kind der Basisgruppen",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mach die Aufgabe leichter",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt 534 − 298 und darunter 536 − 300 an: „Warum kommt dasselbe heraus? Zeigt es am Rechenstrich.“\nGibt danach 702 − 495: „Macht daraus selbst eine leichte Aufgabe.“",
+   "kinder": "Zeigen, dass beide Zahlen um 2 größer werden und der Abstand gleich bleibt: beide Male 236.\nVerändern 702 − 495 zu 707 − 500 und erhalten 207.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel mit Rechenstrich"
+    }
+   ],
+   "kommentar": "Lohnt sich nach einem schnellen Streitgespräch. Hier wählen die Kinder nicht nur unter drei Wegen, sie verändern die Zahlen so, dass ein Weg leicht wird."
+  },
+  "dida": {
+   "exemplar": "Die neun Aufgaben stehen für die Frage, die vor jeder Rechnung liegt: Was verraten mir die Zahlen? Nahe Nachbarn, glatte Hunderter und Zahlen knapp darunter sind die häufigsten Fälle, in denen ein Verfahren mehr Arbeit macht als nötig.",
+   "gegenwart": "Nach der Einführung rechnen viele Drittklässler alles untereinander, weil es neu ist und nach den Großen aussieht. Sie erleben heute an 701 − 698, dass ihr neues Verfahren bei dieser Aufgabe der längere Weg ist.",
+   "zukunft": "Wer vor dem Rechnen auf die Zahlen schaut, kann später überschlagen, im Kopf mit großen Zahlen rechnen und beim Sachrechnen Ergebnisse prüfen. Die Gewohnheit zählt auch beim schriftlichen Multiplizieren und Dividieren.",
+   "struktur": "Ob ein Weg geschickt ist, hängt vom Verhältnis der beiden Zahlen ab: von ihrem Abstand, von glatten Stellen und von der Zahl der Übergänge. Das Ergebnis ist auf allen Wegen gleich, verschieden sind die Zahl der Schritte und die Stellen, an denen man sich vertut.",
+   "zugang": "Die halbe Klasse rechnet dieselbe Aufgabe schriftlich, die andere im Kopf. Der sichtbare Unterschied im Aufwand erzeugt die Frage, ob untereinander immer lohnt. Danach machen die Karten in der Hand das Entscheiden vom Rechnen getrennt sichtbar.",
+   "reduktion": "Ausgewählt sind Aufgaben mit dreistelligen Zahlen und zwei Gliedern. Die drei Kisten vereinfachen: In Wirklichkeit mischen sich Kopfrechnen und Notizen. Die Vereinfachung trägt, weil strittige Karten in der Mitte liegen dürfen.",
+   "methodik": "Sortiert wird, bevor gerechnet wird, damit die Entscheidung nicht vom schon gefundenen Ergebnis abhängt. Reihum ziehen lässt jedes Kind begründen, ein Arbeitsblatt würde still abgearbeitet. Auf ein Blatt wird verzichtet, weil es zum Ausrechnen aller Aufgaben verleitet.",
+   "diff": "Alle sortieren, begründen und rechnen mindestens eine Karte. Basisgruppen haben sechs deutliche Karten, Satzanfänge und Rechenstrich. Erweiterte Gruppen haben neun Karten mit Streitfällen und die Wandelkarte. Die Lehrkraft teilt nach der Sicherheit beim halbschriftlichen Rechnen ein.",
+   "schwierig": "Kinder begründen mit „Das kann ich besser“: nachfragen, was an den Zahlen dazu passt. Bei 602 − 347 entsteht an der Null ein Fehler: mit der Plusaufgabe prüfen lassen. Eine Gruppe streitet lange um eine Karte: in die Mitte legen und im Gespräch aufgreifen."
+  }
  },
  "blaetter": []
 }

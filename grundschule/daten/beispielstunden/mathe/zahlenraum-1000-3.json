@@ -1,7 +1,7 @@
 {
  "thema": "mathe/zahlenraum-1000",
  "titel": "Mehr als zehn? Viel mehr? Unsere Schätzgläser",
- "kurz": "Die Kinder schätzen mit einem Zehnerglas, ob weniger, etwa 10 oder viel mehr Dinge im Glas sind, prüfen am Zehnerfeld und ordnen die Gläser.",
+ "kurz": "Die Kinder schätzen mit einem Zehnerglas, ob viel weniger, etwa 10 oder viel mehr Dinge im Glas sind, prüfen am Zehnerfeld und ordnen die Gläser.",
  "klasse": "1",
  "dauer": 45,
  "funktion": "Einführung",
@@ -22,7 +22,7 @@
    "Mathematisch argumentieren",
    "Mathematisch darstellen"
   ],
-  "kinderziel": "Ich schätze, ob im Glas weniger, etwa 10 oder viel mehr sind, und prüfe nach.",
+  "kinderziel": "Ich schätze, ob im Glas viel weniger, etwa 10 oder viel mehr sind, und prüfe nach.",
   "zieleMeta": [
    {
     "teile": {
@@ -127,7 +127,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt ein Glas mit genau 10 Kastanien in die Mitte und zählt sie mit allen hinein.\nStellt wortlos ein gleiches Glas mit 17 Kastanien daneben.\nFragt: „Sind es weniger, etwa 10 oder viel mehr? Nicht zählen, nur schauen.“\nLässt mit den Armen zeigen: eng für weniger, gerade für etwa 10, weit für viel mehr.\nFragt: „Woran hast du das gesehen?“",
+    "lehrer": "Stellt ein Glas mit genau 10 Kastanien in die Mitte und zählt sie mit allen hinein.\nStellt wortlos ein gleiches Glas mit 17 Kastanien daneben.\nFragt: „Sind es viel weniger, etwa 10 oder viel mehr? Nicht zählen, nur schauen.“\nLässt mit den Armen zeigen: eng für viel weniger, gerade für etwa 10, weit für viel mehr.\nFragt: „Woran hast du das gesehen?“",
     "kinder": "Zählen beim Füllen laut bis 10.\nSchauen und zeigen mit den Armen.\nSagen: „Das zweite ist höher voll.“ „Da liegen mehr übereinander.“",
     "medien": [
      {
@@ -276,19 +276,19 @@
     "tz": [
      4
     ],
-    "lehrer": "Stellt ein Glas mit 12 Walnüssen neben ein Glas mit 20 Linsen: „Wo sind mehr Dinge?“\nSchüttet beide aus und legt je in Zehnerfelder.\nFragt: „Warum sah das Nussglas voller aus?“\nDaumenprobe: „Ich kann mit dem Zehnerglas besser schätzen.“",
-    "kinder": "Vermuten: „Bei den Nüssen.“\nZählen: 12 Nüsse, 20 Linsen.\nSagen: „Die Nüsse sind groß und brauchen viel Platz.“\nZeigen mit dem Daumen.",
+    "lehrer": "Stellt ein Glas mit 12 Korken neben ein Glas mit 20 Linsen: „Wo sind mehr Dinge?“\nSchüttet beide aus und legt je in Zehnerfelder.\nFragt: „Warum sah das Korkenglas voller aus?“\nDaumenprobe: „Ich kann mit dem Zehnerglas besser schätzen.“",
+    "kinder": "Vermuten: „Bei den Korken.“\nZählen: 12 Korken, 20 Linsen.\nSagen: „Die Korken sind groß und brauchen viel Platz.“\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "1 Glas mit 12 Walnüssen, 1 Glas mit 20 Linsen, 4 Zehnerfelder"
+      "name": "1 Glas mit 12 Korken, 1 Glas mit 20 Linsen, 4 Zehnerfelder"
      }
     ],
     "kommentar": "Der Irrtum am Ende schützt vor der Regel „voll gleich viel“. Ein Glas taugt nur zum Vergleich, wenn die Dinge darin gleich groß sind."
    }
   ],
-  "material": "24 gleiche Schraubgläser für die Gruppen, 4 weitere für vorn und je Gruppe 1 Zwanzigerglas für die Erweitert-Kinder\nKastanien, Muggelsteine, Nudeln, Bausteine, Walnüsse, Kronkorken nach Füllplan\nEinstieg: 27 Kastanien. Reflexion: 12 Walnüsse, 20 Linsen\n6 Tabletts, 18 Zehnerfelder mit großen Kästchen, 24 Steine zum Tippen, 1 Gong",
-  "notizen": "Plan B\n– Zeit knapp: nur die Gläser A und C prüfen.\n– Keine Kastanien: Holzperlen oder große Knöpfe nehmen, immer innerhalb einer Gruppe dieselbe Sorte.\nErwartetes Ergebnis\n– Siehe Füllplan. 9 bis 11 gilt als „etwa 10“.\nSicherheit\n– Nichts in den Mund. Gläser auf dem Tablett lassen, bei Glasbruch ruft das Kind die Lehrkraft. Besser Gläser aus Kunststoff. Nussallergie vorher klären, sonst Korken statt Nüsse.",
+  "material": "24 gleiche Gläser aus Kunststoff (etwa 1 l) für die Gruppen, 4 weitere für vorn, je Gruppe 1 Glas mit 20 Dingen für Erweitert\nKastanien, Muggelsteine, Nudeln, Bausteine, Korken, Kronkorken nach Füllplan\n27 Kastanien für den Einstieg; 12 Korken und 20 Linsen für die Reflexion\n6 Tabletts, 18 Zehnerfelder mit großen Kästchen, 24 Steine zum Tippen, 1 Gong",
+  "notizen": "Plan B\n– Zeit knapp: nur die Gläser A und C prüfen.\n– Keine Kastanien: Holzperlen oder große Knöpfe nehmen, in einer Gruppe immer dieselbe Sorte.\nErwartete Ergebnisse\n– Siehe Füllplan. 9 bis 11 gilt als „etwa 10“.\nSicherheit\n– Nichts in den Mund. Gläser auf dem Tablett lassen. Keine Nüsse verwenden.\n– Kronkorken ohne scharfe Kanten aussuchen.\nOrganisation\n– In der Gläserreihe zeigen die Kinder, die gerade kein Glas tragen, die Lücke mit den Fingern.",
   "sachanalyse": "Schätzen und ordnen\n– Eine größere Menge wird zuerst geschätzt und dann durch Ordnen genau gezählt [[padbenz21 84–85]]\n– Ein fundiertes Zahlverständnis im kleinen Zahlraum geht den größeren Zahlräumen voraus [[pkbor1000 1]]\n– Das Ordnen von Zahlen zeigt, ob jede Zahl ihren Platz in der Folge hat [[pkbor1000 2]]\n– Nachbarzahlen zu nennen prüft die Vorstellung von der Reihenfolge [[pkbor1000 2]]\n– Strukturiertes Anschauungsmaterial stützt Kinder, die beim Zahlaufbau unsicher sind [[pkbkzl 2]]\nAnzahlen erfassen und vergleichen\n– Mengen lassen sich durch Abzählen, Eins-zu-Eins-Zuordnung oder Strukturen vergleichen [[pkazvh 1]]\n– Schulanfänger erfassen meist nur bis zu vier oder fünf Dinge auf einen Blick [[pkarsv 22]]\n– Material mit Fünfern und Zehnern erleichtert das Erfassen größerer Anzahlen [[pkarsv 22]]\n– Ein Zehnerfeld sollte nicht durchnummeriert sein, weil es um die Gesamtmenge geht [[pkabk 5]]",
   "lernvoraussetzungen": "Zählen bis 20 wird geübt, das Zehnerfeld ist eingeführt. Die Wörter mehr und weniger sind bekannt. Arbeiten in Vierergruppen am Tablett braucht klare Zeichen.",
   "lv": {
@@ -352,11 +352,11 @@
   },
   "vorher": [
    {
-    "t": "Bei den Eltern nach gleichen Gläsern (möglichst aus Kunststoff) fragen",
+    "t": "Bei den Eltern nach gleichen Gläsern aus Kunststoff fragen (etwa 1 Liter)",
     "tage": 14
    },
    {
-    "t": "Nussallergien in der Klasse klären",
+    "t": "Probefüllen: 20 Kastanien und 12 Korken passen in ein Glas, 17 Korken im Glas von Gruppe 5 auch",
     "tage": 7
    },
    {
@@ -374,7 +374,7 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "weniger als 10",
+      "v": "viel weniger",
       "r": "",
       "bild": "punkte:5"
      },
@@ -424,7 +424,7 @@
     "id": "k3",
     "name": "Füllplan",
     "art": "text",
-    "text": "Gruppe: Zehnerglas, A, B, C (das Glas mit * kommt in die Reihe)\n1 Kastanien: 10, 4*, 11, 20\n2 Muggelsteine: 10, 5*, 9, 19\n3 Nudeln: 10, 5, 11, 18*\n4 Bausteine: 10, 4, 9*, 20\n5 Walnüsse: 10, 5, 11*, 17\n6 Kronkorken: 10, 3, 9, 20*\n\nReihe: 4, 5, 9, 11, 18, 20"
+    "text": "Gruppe: Zehnerglas, A, B, C (das Glas mit * kommt in die Reihe)\n1 Kastanien: 10, 4*, 11, 20\n2 Muggelsteine: 10, 5*, 9, 19\n3 Nudeln: 10, 5, 11, 18*\n4 Bausteine: 10, 4, 9*, 20\n5 Korken: 10, 5, 11*, 17\n6 Kronkorken: 10, 3, 9, 20*\n\nReihe: 4, 5, 9, 11, 18, 20"
    },
    {
     "id": "k4",
@@ -481,7 +481,7 @@
     1,
     2
    ],
-   "lehrer": "Sagt: „Ein Kind nimmt eine Handvoll Muggelsteine. Das andere schätzt: weniger, etwa 10 oder viel mehr. Dann legt ihr ins Zehnerfeld.“\nFragt: „Wer hat die größere Hand? Passt da immer mehr hinein?“",
+   "lehrer": "Sagt: „Ein Kind nimmt eine Handvoll Muggelsteine. Das andere schätzt: viel weniger, etwa 10 oder viel mehr. Dann legt ihr ins Zehnerfeld.“\nFragt: „Wer hat die größere Hand? Passt da immer mehr hinein?“",
    "kinder": "Greifen, schätzen, legen und tauschen die Rollen.\nVergleichen Hände und Anzahlen.",
    "medien": [
     {

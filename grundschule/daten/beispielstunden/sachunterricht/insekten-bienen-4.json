@@ -138,16 +138,21 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt jeder Gruppe zehn Belegkarten.\nLeitet an: „Sortiert: Was sagt etwas über Honigbienen, was über Wildbienen, was über beide? Dann entscheidet: Stützt die Karte die Behauptung, widerspricht sie oder sagt sie nichts dazu?“\nGeht herum und fragt: „Was hat die Karte mit Honig zu tun?“",
-    "kinder": "Lesen die Karten reihum vor und legen sie in drei Spalten.\nStreiten über einzelne Karten, zum Beispiel Karte 10, und einigen sich.\nNotieren die zwei stärksten Karten.",
+    "lehrer": "Gibt jeder Gruppe zehn Belegkarten und drei Schilder.\nLeitet an: „Sortiert: Spricht die Karte für die Behauptung, dagegen, oder sagt sie dazu nichts?“\nGeht herum und fragt: „Was hat die Karte mit dem Honigkaufen zu tun?“",
+    "kinder": "Lesen die Karten reihum vor und legen sie in drei Spalten.\nStreiten über einzelne Karten, zum Beispiel Karte 10, und einigen sich.\nStellen fest, dass unter „dafür“ kaum oder gar nichts liegt.\nNotieren die zwei stärksten Karten.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k1",
       "name": "Belegkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Spaltenschilder"
      }
     ],
-    "kommentar": "Die Kinder trennen Fakten von der Meinung. Dass Karte 10 die Honigfrage nicht entscheidet, ist der entscheidende Denkschritt.",
+    "kommentar": "Die Kinder müssen jede Aussage auf die Behauptung beziehen. Dass viele Karten richtig sind und trotzdem nichts über das Honigkaufen sagen, ist der entscheidende Denkschritt.",
     "auftrag": [
      "14 Minuten",
      "Prüft die Behauptung mit den Belegkarten.",
@@ -160,7 +165,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Sortiert drei Karten (1, 4, 8) in „Honigbiene“ oder „Wildbiene“ und nennt eine davon."
+      "t": "Sortiert zuerst die Karten 1, 4 und 8 nach „Honigbiene“ oder „Wildbiene“ und legt sie dann mit der Gruppe in die Spalten."
      },
      {
       "n": "Erweitert",
@@ -378,8 +383,8 @@
     "kommentar": "Der Vergleich mit dem Anfang zeigt, dass Meinungen sich durch Belege ändern dürfen und sollen."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 Klemmbrett, Bleistifte, 3 Schilder „Honigbiene“, „Wildbiene“, „beide“\nKlebeband für die Linie, Schilder „stimmt“ und „stimmt nicht“, Klebepunkte, Zielscheibe, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Bedroht sind vor allem die Wildbienen. Ihnen helfen Nistplätze und Blüten, nicht mehr Honigbienenvölker.\n– Die Behauptung wird fair geprüft: Imkerei und Honigbienen werden nicht schlecht gemacht.\nDifferenzierung\n– Basis: drei Karten sortieren, Maßnahmenkarten zum Auswählen, Satzanfänge.\n– Erweitert: offene Frage formulieren, zwei Maßnahmen mit Pflegeplan, Gegenargumente beantworten.\n– Alle haben eine Rolle im Streitgespräch und gehen mit hinaus.\nSicherheit\n– Vorher Allergien gegen Bienen- und Wespengift bei den Eltern abfragen. Notfallmedikamente und Telefon mitnehmen.\n– Nichts anfassen, nicht nach Tieren schlagen, Totholz nicht anheben. Die Kinder bleiben in Sichtweite.\nUmgang mit Angst\n– Wer Angst vor Stichen hat, hält Abstand und übernimmt das Zeichnen. Die Rolle mit Stichangst wird als Frage ernst genommen.\nWenn die Zeit knapp wird\n– Der Geländegang dauert 10 Minuten, nur drei Gruppen stellen vor. Der Antrag bekommt eine Maßnahme.",
+  "material": "Je Gruppe (6 Gruppen): 1 Klemmbrett, Bleistifte\nKlebeband für die Linie, 2 Schilder „stimmt“ und „stimmt nicht“, 24 Klebepunkte, Zielscheibe, Timer",
+  "notizen": "Plan B\n– Regen oder Schnee: Die Gruppen untersuchen Fotos vom Schulhof oder schauen vom Fenster und zeichnen aus dem Gedächtnis.\n– Zeit knapp: Geländegang 10 Minuten, nur drei Gruppen stellen vor, der Antrag bekommt eine Maßnahme.\nErwartete Ergebnisse\n– Die Behauptung hält nicht: Gekaufter Honig schafft weder Nistplätze noch Blüten für Wildbienen. Honig kaufen ist trotzdem nicht falsch.\nSicherheit\n– Vorher Allergien gegen Bienen- und Wespengift erfragen. Notfallmedikamente und Telefon mitnehmen.\n– Nichts anfassen, nicht nach Tieren schlagen, Totholz nicht anheben. Die Kinder bleiben in Sichtweite.\nUmgang mit Angst\n– Wer Angst vor Stichen hat, hält Abstand und übernimmt das Zeichnen.\nOrganisation\n– Im Winter werden Stellen gesucht, an denen später etwas blühen oder genistet werden kann.",
   "sachanalyse": "Wer ist bedroht?\n– Ein Sterben aller Bienen gibt es nicht: Weltweit sind es sogar mehr Honigbienenvölker geworden, in Gefahr sind vor allem Wildbienen [[kater20 78]]\n– Die typische Biene lebt nicht im Staat, sondern versorgt ihre Brut allein [[kater20 78]]\n– Viele Wildbienenarten legen ihre Nester im Erdboden an [[kater20 79]]\n– Ungefähr jede zweite heimische Wildbienenart gilt als bedroht, ihnen fehlen Blühflächen und Pflanzenschutzmittel schaden [[bfp 10]]\nWarum es zählt\n– Vom Schutz der Bestäuber hängt ein großer Teil der Nahrungspflanzen ab, rund 80 von 100 Arten brauchen Insekten [[bfp 10]]\n– Außer Bienen bestäuben Hummeln, Schwebfliegen, Schmetterlinge und manche Käfer [[bfp 4]]\n– Der Rückgang gehört zum Verlust der Vielfalt von Lebensräumen, Arten und Genen [[kater20 78]]\n– In Teilen Chinas bestäuben Menschen die Blüten schon von Hand, weil Insekten fehlen [[kater20 77]]\n– Für Kinder lässt sich ein Bienenparadies planen mit Pflanzen wie Schlehe, Weißdorn und Wildrose [[kater20 86]]\nWas Kinder mitbringen\n– Viele Kinder verstehen unter „Biene“ nur die Honigbiene, in einer erprobten fünften Klasse war der Unterschied zu Wildbienen unbekannt [[kater20 80–81]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass Bienen Blüten besuchen und Honig machen. Kurze Sachtexte lesen sie selbstständig, sie haben schon in Rollen diskutiert und in Gruppen gearbeitet.",
   "lv": {
@@ -600,15 +605,80 @@
     "id": "k4",
     "name": "Lösungshilfe für die Lehrkraft",
     "art": "text",
-    "text": "Die Behauptung hält der Prüfung nicht stand. Gekaufter Honig stützt die Imkerei mit Honigbienen. Deren Völker sind weltweit nicht weniger geworden (Karte 1). Bedroht sind vor allem Wildbienen (Karte 2 und 4). Sie brauchen Nistplätze in der Erde (Karte 6) und Blüten (Karte 7). Honig kaufen schafft weder das eine noch das andere.\nFair bleibt: Die Imkerin liegt richtig, dass auch Honigbienen bestäuben. Honig zu kaufen ist nicht falsch.\nOffene Fragen (Beispiele): Welche Wildbienen leben bei uns? Welche Blumen blühen auf unserem Schulhof? Hilft unsere Maßnahme wirklich?"
+    "text": "Die Behauptung hält der Prüfung nicht stand. Gekaufter Honig stützt die Imkerei mit Honigbienen. Deren Völker sind weltweit nicht weniger geworden (Karte 1). Bedroht sind vor allem Wildbienen (Karte 2 und 4). Sie brauchen Nistplätze in der Erde (Karte 6) und Blüten (Karte 7). Honig kaufen schafft weder das eine noch das andere.\nFair bleibt: Die Imkerin liegt richtig, dass auch Honigbienen bestäuben. Honig zu kaufen ist nicht falsch.\nOffene Fragen (Beispiele): Welche Wildbienen leben bei uns? Welche Blumen blühen auf unserem Schulhof? Hilft unsere Maßnahme wirklich?\n\nSortierung: dagegen 1, 2, 4, 6, 7. Dazu nichts: 3, 5, 8, 9, 10. Für die Behauptung spricht keine Karte. Andere Zuordnungen gelten, wenn sie begründet werden."
    },
    {
     "id": "k5",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Behauptung: „Kauft mehr Honig, rettet die Bienen!“\nstimmt                 stimmt nicht (Linie mit Punkten vorher und nachher)\nBelege: Wer ist bedroht? Was fehlt?\nWildbienen brauchen: Nistplätze  +  Blüten  +  weniger Gift"
+    "text": "Behauptung: „Kauft mehr Honig, rettet die Bienen!“\n\nstimmt ............................. stimmt nicht\n\nBelege: Wer ist bedroht? Was fehlt?\nWildbienen brauchen: Nistplätze + Blüten + weniger Gift"
+   },
+   {
+    "id": "k6",
+    "name": "Spaltenschilder",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "spricht dafür",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "spricht dagegen",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "sagt dazu nichts",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Reicht ein Insektenhotel?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Schreibt eine neue Behauptung an: „Ein Insektenhotel an der Wand reicht für alle Wildbienen.“\nSagt: „Prüft sie mit euren Karten. Welche Karte entscheidet? Was würdet ihr am Antrag ändern?“",
+   "kinder": "Suchen passende Karten: „Karte 6: Viele Arten nisten in der Erde.“ „Karte 7: Ohne Blüten fehlt das Futter.“\nFormulieren einen Zusatz zum Antrag, zum Beispiel eine freie Sandstelle.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Belegkarten"
+    }
+   ],
+   "kommentar": "Die Kinder wenden das Prüfverfahren allein auf eine zweite, ebenso beliebte Behauptung an. Zugleich wird ihr Antrag kritisch geprüft. Lohnt sich, wenn die Anträge früh vorgestellt sind."
+  },
+  "dida": {
+   "exemplar": "Der Satz vom rettenden Honig steht für viele gut klingende Behauptungen zum Naturschutz: Sie nennen etwas Richtiges und schließen daraus zu viel. An ihm lässt sich üben, wer eigentlich bedroht ist, was ihm fehlt und ob eine Handlung daran etwas ändert.",
+   "gegenwart": "Kinder in Klasse 4 hören vom Bienensterben, sehen Aufkleber zur Rettung der Bienen und kennen Honig vom Frühstück. Unter Biene verstehen viele nur die Honigbiene. Der Schulhof ist ein Ort, an dem sie mitreden können.",
+   "zukunft": "Behauptungen mit Belegen prüfen, Rollen einnehmen und einen begründeten Antrag stellen sind Werkzeuge für jede weitere Streitfrage. Der Blick auf Lebensbedingungen einer Tiergruppe trägt später in den Artenschutz insgesamt.",
+   "struktur": "Ob eine Maßnahme hilft, hängt an drei Fragen: Welche Tiere sind in Gefahr, was fehlt ihnen, und verschafft die Maßnahme genau das. Honigbienen und Wildbienen unterscheiden sich in Lebensweise und Bedrohung, Wildbienen hängen an Nistplatz und Blüten zugleich.",
+   "zugang": "Die Aufstellung auf der Linie macht jede Meinung sichtbar, bevor es Belege gibt. Weil der Satz vernünftig klingt, lohnt sich die Prüfung. Der Geländegang führt dieselbe Frage an den eigenen Ort.",
+   "bildung": "Die Kinder erfahren, dass gute Absicht und wirksames Handeln zweierlei sind. Sie erleben sich als Menschen, die ihre Meinung mit Gründen ändern dürfen und am eigenen Schulgelände etwas vorschlagen können, das ein Erwachsener beantworten muss.",
+   "reduktion": "Ausgewählt ist der Gegensatz von Honigbiene und Wildbienen mit den Bedingungen Nistplatz, Blüten und Pflanzenschutzmittel. Krankheiten der Honigbiene, Klima und Konkurrenz zwischen Arten bleiben weg. Zehn kurze Aussagen ersetzen Sachtexte und sind in ihrer Zuspitzung trotzdem richtig.",
+   "lernaufgabe": "„Stimmt es, dass mehr Honig die Bienen rettet? Prüft den Satz und sagt der Schulleitung, was Wildbienen bei uns wirklich brauchen.“ Die Frage hat eine Meinung als Ausgang und ein Handeln als Ziel. Dazwischen müssen die Kinder sortieren, streiten, nachsehen und auswählen.",
+   "methodik": "Erst werden Belege sortiert, dann gestritten, damit im Streit nicht nur Vorwissen aufeinandertrifft. Die Rollen erlauben, eine fremde Sicht zu vertreten. Der Antrag kommt nach dem Geländegang, weil Maßnahmen zum Ort passen müssen und nicht aus einer Liste abgeschrieben werden sollen.",
+   "diff": "Alle sortieren mit, haben eine Rolle, gehen hinaus und schreiben am Antrag. Basis beginnt mit drei Karten, wählt eine Maßnahmenkarte und nutzt den Satzanfang mit „weil“. Erweitert notiert offene Fragen und plant die Pflege. Wer beim Sortieren nach wenigen Minuten nur vorliest und nicht legt, bekommt die drei Basiskarten.",
+   "schwierig": "Die Kinder halten jede wahre Karte für einen Beleg: fragen, was sie über das Honigkaufen sagt. Aus der Prüfung wird ein Urteil gegen die Imkerei: auf Karte 9 und den Satz verweisen, dass Honig kaufen nicht falsch ist. Draußen gibt es im Winter scheinbar nichts: nach Stellen fragen, wo etwas wachsen könnte.",
+   "momente": "Beim Sortieren: Begründet das Kind, warum eine Karte nichts entscheidet? Im Streitgespräch: Geht es auf das Argument davor ein? Auf dem Gelände: Verbindet es eine Stelle mit Nistplatz oder Nahrung? Beim zweiten Gang auf die Linie: Nennt es die Karte, die seinen Platz verändert hat?"
+  }
  },
  "blaetter": [
   {
@@ -643,7 +713,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 40
+     "zh": 55
     },
     {
      "typ": "aufgabe",

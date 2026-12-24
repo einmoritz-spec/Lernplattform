@@ -114,7 +114,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt das große Foto der Himmelsscheibe in die Mitte, ganz von einem Tuch bedeckt. Wartet.\nZieht das Tuch in drei Schritten weg und fragt jedes Mal: „Was siehst du?“\nLegt neben jedes genannte Zeichen die passende Wortkarte.\nLiest den Vorlesetext: ein sehr altes Bild, gefunden in unserem Bundesland.\nFragt: „Was könnte jemand damit gemalt haben?“",
+    "lehrer": "Legt das große Foto der Himmelsscheibe in die Mitte, ganz von einem Tuch bedeckt. Wartet.\nZieht das Tuch in drei Schritten weg und fragt jedes Mal: „Was siehst du?“\nLegt neben jedes genannte Zeichen die passende Wortkarte.\nLiest den Vorlesetext: ein sehr altes Bild, gefunden in unserem Bundesland.\nFragt: „Was könnte jemand damit gemalt haben?“\nNennt das Ziel: „Heute entdeckt ihr Sonne, Mond und Sterne auf diesem sehr alten Bild.“",
     "kinder": "Sagen, was sie sehen: „Ein Kreis!“, „Eine Banane!“, „Viele Punkte!“\nZeigen mit dem Finger auf das Zeichen.\nHören zu.\nVermuten: „Den Himmel“, „Die Sonne“, „Die Nacht“.",
     "medien": [
      {
@@ -287,8 +287,8 @@
      4,
      1
     ],
-    "lehrer": "Lässt die Scheiben in die Kreismitte um das Foto legen: „Jetzt sind wir ein Museum.“\nGeht mit allen einmal außen herum, leise wie im Museum.\nRuft sechs bis acht Kinder auf: „Beschreibe deine Scheibe.“\nZeigt auf das Foto: „Das echte Bild ist rund 3600 Jahre alt. Das ist viel älter als alle Uromas. Es liegt in einem Museum in Halle.“\nDaumenprobe: „Ich kann drei Zeichen auf der Scheibe nennen.“",
-    "kinder": "Legen ihre Scheiben ab.\nGehen und schauen.\nSagen: „Auf meiner Scheibe ist eine Sichel und viele Sterne.“\nStaunen und fragen nach.\nNennen mit dem Nachbarkind noch einmal: rund, Sichel, Punkte. Zeigen den Daumen.",
+    "lehrer": "Lässt die Scheiben in die Kreismitte um das Foto legen: „Jetzt sind wir ein Museum.“\nGeht mit allen einmal leise außen herum.\nSagt: „Erzähl deinem Nachbarkind: Auf meiner Scheibe ist …“\nRuft dann vier oder fünf Kinder auf.\nZeigt auf das Foto: „Das echte Bild ist rund 3 600 Jahre alt. Das ist viel älter als alle Uromas. Es liegt in einem Museum in Halle.“\nDaumenprobe: „Ich kann drei Zeichen auf der Scheibe nennen.“",
+    "kinder": "Legen ihre Scheiben ab.\nGehen und schauen.\nErzählen dem Nachbarkind: „Auf meiner Scheibe ist eine Sichel und viele Sterne.“\nEinige sagen es der ganzen Klasse.\nStaunen, fragen nach und zeigen den Daumen.",
     "medien": [
      {
       "typ": "frei",
@@ -299,11 +299,11 @@
       "name": "fertige Scheiben"
      }
     ],
-    "kommentar": "Die eigenen Werke rahmen das alte Bild ein. Wer heute nicht drankommt, hängt seine Scheibe aus und erzählt in der nächsten Gesprächsrunde."
+    "kommentar": "Zuerst spricht jedes Kind seinen Satz zum Nachbarkind, so muss niemand auf eine Gelegenheit warten. Die eigenen Werke rahmen das alte Bild ein."
    }
   ],
   "material": "Foto der Himmelsscheibe von Nebra, mindestens A3, 1 Tuch\nMondversuch: 1 Lampe ohne Schirm mit LED-Birne, Verlängerungskabel, Klebeband, 24 Styroporkugeln (etwa 6 cm) auf stumpfen Holzstäben\nJe Kind: 1 Scheibe aus dunkelblauem oder schwarzem Karton (20 cm), Klebestift\nFür die Klasse: 8 Bögen goldenes Tonpapier, 8 Tüten mit vorgeschnittenen Kreisen, Sicheln und Punkten, 1 fertige Beispielscheibe",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: In Sachsen-Anhalt wurde ein sehr altes Bild vom Himmel gefunden. Wir erkennen darauf Zeichen wieder, die wir vom Himmel kennen.\n– Was die Zeichen bedeuteten, bleibt offen. Sonne oder Vollmond wird nicht entschieden.\n– Der Versuch zeigt Formen. Warum der Mond sie annimmt, wird in Klasse 1 nicht erklärt.\nDifferenzierung\n– Basis: zeigen statt begründen, vorgeschnittene Formen, Satzanfang.\n– Erweitert: „weil“-Vermutung, zwei selbst gerissene Mondformen, eigenes Erlebnis.\nSicherheit\n– Nicht in die Lampe und nie in die Sonne schauen. Kabel festkleben. Beim Abdunkeln bleibt so viel Licht, dass niemand stolpert.\n– Die Stäbe bleiben nach oben gerichtet, Abstand eine Armlänge.\nWenn die Zeit knapp wird\n– Beim Gestalten nur legen und fotografieren, in der nächsten Stunde kleben.\nWer früher fertig ist\n– Sucht auf dem Foto noch einmal die kleinen Punkte und zählt, so weit er kann.",
+  "notizen": "Plan B\n– Raum wird nicht dunkel: Mondversuch in einem Nebenraum oder die Kinder einzeln nah an die Lampe stellen.\n– Zeit knapp: Scheiben nur legen und fotografieren, später kleben.\nErwartete Ergebnisse\n– Alle zeigen Kreis, Sichel und Punkte. Beim Drehen sieht jedes Kind den hellen Teil wachsen und schrumpfen.\nSache\n– Ob der große Kreis Sonne oder Vollmond ist, bleibt offen. Warum der Mond so aussieht, wird in Klasse 1 nicht erklärt.\nSicherheit\n– Nicht in die Lampe und nie in die Sonne schauen. Kabel festkleben, Restlicht lassen. Stäbe nach oben, eine Armlänge Abstand.\nOrganisation\n– Wer früher fertig ist, zählt die kleinen Punkte auf dem Foto, so weit er kann.",
   "sachanalyse": "Die Scheibe von Nebra\n– Die Himmelsscheibe von Nebra ist rund 3 600 Jahre alt [[lmhim]]\n– Sie zeigt die älteste bekannte konkrete Darstellung des Himmels [[lmhim]]\n– Sie liegt im Landesmuseum in Halle [[lmhim]]\nDer Mond\n– Der Mond leuchtet nicht selbst, er spiegelt das Licht der Sonne [[wisag]]\n– Darum sehen wir Mondphasen wie Neumond, Halbmond und Vollmond [[wisag]]\n– Er umkreist die Erde in rund 27 bis 29 Tagen [[wisag]]\nVorstellungen der Kinder\n– Aus einer 1. Klasse wird berichtet, dass Kinder die Mondphasen mit Wolken erklärten, die den Mond verdecken [[schubert18 141]]",
   "lernvoraussetzungen": "Die Kinder haben Sonne, Mond und Sterne schon gesehen und kennen die Wörter rund und Punkt. Das Wort Sichel wird in der Stunde eingeführt. Lesen ist nicht nötig, Reißen und Kleben sind geübt.",
   "lv": {
@@ -395,17 +395,17 @@
      {
       "v": "Kreis",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='24'/></svg>"
      },
      {
       "v": "Sichel",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 8a24 24 0 1 0 0 48a30 30 0 0 1 0-48z'/></svg>"
      },
      {
       "v": "Punkte",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 16h1M34 12h1M50 22h1M22 34h1M42 38h1M16 50h1M36 52h1M52 48h1' stroke-width='8'/></svg>"
      }
     ]
    },
@@ -418,19 +418,19 @@
     "saetze": 12,
     "liste": [
      {
-      "v": "großer Kreis",
+      "v": "Kreis",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='24'/></svg>"
      },
      {
       "v": "Sichel",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 8a24 24 0 1 0 0 48a30 30 0 0 1 0-48z'/></svg>"
      },
      {
-      "v": "viele Punkte",
+      "v": "Punkte",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 16h1M34 12h1M50 22h1M22 34h1M42 38h1M16 50h1M36 52h1M52 48h1' stroke-width='8'/></svg>"
      }
     ]
    },
@@ -449,19 +449,19 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "runder Mond",
+      "v": "rund",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='24'/></svg>"
      },
      {
-      "v": "halber Mond",
+      "v": "halb",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='24'/><path d='M32 8v48'/><path d='M32 16h-16M32 24h-21M32 32h-24M32 40h-21M32 48h-16'/></svg>"
      },
      {
       "v": "Sichel",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 8a24 24 0 1 0 0 48a30 30 0 0 1 0-48z'/></svg>"
      }
     ]
    },
@@ -490,7 +490,45 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welche Scheibe meine ich?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    4,
+    1
+   ],
+   "lehrer": "Sagt: „Ich beschreibe eine Scheibe. Zeig sie mir erst, wenn ich fertig bin.“\nBeschreibt eine mit zwei Zeichen, zum Beispiel: „Eine Sichel oben, viele Punkte unten.“\nLässt danach ein Kind beschreiben.",
+   "kinder": "Hören bis zum Ende zu und zeigen auf die passende Scheibe.\nBeschreiben selbst mit „Kreis“, „Sichel“, „Punkte“, „oben“, „unten“.\nPrüfen: Passt noch eine zweite Scheibe?",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die fertigen Scheiben in der Kreismitte"
+    }
+   ],
+   "kommentar": "Die Wörter für die Zeichen werden gebraucht, um verstanden zu werden. Lohnt sich, wenn alle Scheiben früh im Kreis liegen."
+  },
+  "dida": {
+   "exemplar": "Die Himmelsscheibe steht für Dinge, die Menschen vor sehr langer Zeit gemacht haben und die uns noch heute etwas erzählen. Die Kinder üben an ihr, einem alten Bild Zeichen zu entnehmen und zu trennen, was man sieht und was man vermutet.",
+   "gegenwart": "Sonne, Mond und Sterne kennen die Kinder vom eigenen Abendhimmel und aus Bilderbüchern. Dass der Mond nicht immer rund aussieht, haben sie bemerkt. Auf der Scheibe finden sie diese Zeichen wieder.",
+   "zukunft": "Später begegnen ihnen weitere Funde und Bilder als Quellen der Geschichte. Die Mondformen werden in höheren Klassen als Phasen erklärt; die eigene Beobachtung am Ball gibt dieser Erklärung etwas, woran sie anknüpft.",
+   "struktur": "Ein Bild besteht aus Zeichen, die für etwas am Himmel stehen können. Der Mond selbst leuchtet nicht; je nachdem, wie man auf die beleuchtete Seite blickt, sieht man ihn rund, halb oder als Sichel. In der Stunde wird nur das Sehen dieser Formen verbunden mit dem Zeichen auf der Scheibe.",
+   "zugang": "Das verdeckte Bild wird in Schritten sichtbar und lädt zum Raten ein. Alle Aufgaben gehen ohne Lesen: zeigen, sich drehen, legen, erzählen. Die Sichel auf dem alten Bild erscheint kurz darauf am eigenen Ball.",
+   "bildung": "Die Kinder erfahren, dass Menschen schon sehr früh den Himmel angeschaut und festgehalten haben, was sie sahen. Sie erleben sich als Menschen, die selbst hinschauen und ihren Himmel gestalten. Bei offenen Fragen darf man vermuten.",
+   "reduktion": "Von der Scheibe werden nur der große Kreis, die Sichel und die Punkte betrachtet; die Bögen am Rand und ihre Deutung bleiben weg. Die Entstehung der Mondformen wird nicht erklärt, nur gesehen. Die Lampe als Sonne und der Ball als Mond sind ein Modell ohne Erde, die Kinder sind selbst der Beobachtungsort.",
+   "lernaufgabe": "„Gestalte deinen Abendhimmel aus Gold und erzähle, was darauf ist.“ Die Kinder müssen entscheiden, welche Formen sie wählen, und greifen dabei auf das alte Bild und den Mondversuch zurück. Es gibt kein richtiges Muster zum Nachmachen.",
+   "methodik": "Zuerst wird das Bild gelesen, dann der Versuch gemacht, damit die Kinder wissen, wonach sie am Ball suchen. Jedes Kind hat einen eigenen Ball, weil eine Vorführung nur von einer Stelle aus richtig aussieht. Gestaltet wird nach dem Versuch, das Beispiel wird abgedeckt. So wird nicht abgeschaut.",
+   "diff": "Alle suchen Zeichen, drehen sich mit dem Ball, gestalten eine Scheibe und erzählen davon. Basis zeigt auf Karten, nutzt vorgeschnittene Formen und den Satzanfang. Erweitert vermutet mit „weil“, reißt zwei Mondformen und berichtet eigene Beobachtungen. Wer beim Reißen nach kurzer Zeit nicht weiterkommt, bekommt die Tüte mit Formen.",
+   "schwierig": "Kinder schauen in die Lampe: sofort anhalten und den Ball zwischen Augen und Licht halten lassen. Der eigene Kopf verschattet den Ball: höher halten lassen. Der Mond gilt als „kaputt“ oder von Wolken verdeckt: am Ball zeigen, dass er ganz bleibt und nur ein Teil hell ist.",
+   "momente": "Beim Aufdecken: Benennt das Kind, was es sieht, oder deutet es sofort? Am Ball: Ruft es „Sichel“ bei schmalem hellem Rand? Beim Gestalten: Unterscheidet es die Formen deutlich? Beim Erzählen: Gebraucht es die Wörter rund, Sichel und Punkte?"
+  }
  },
  "blaetter": []
 }

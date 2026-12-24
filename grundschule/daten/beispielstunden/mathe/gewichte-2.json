@@ -136,11 +136,11 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Eimer mit Wasser, auf der Personenwaage geprüft (10 kg)"
+      "name": "Eimer mit Wasser, zusammen 10 kg"
      },
      {
       "typ": "frei",
-      "name": "Quadrat 3 m mal 3 m aus Klebeband auf dem Boden"
+      "name": "Quadrat 3 m mal 3 m aus Klebeband"
      }
     ],
     "kommentar": "Eine Tonne lässt sich nicht anheben. Der gefühlte Eimer wird deshalb vervielfacht und als Fläche sichtbar. So bekommt die Einheit eine Größe, bevor mit ihr gerechnet wird."
@@ -167,8 +167,9 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit den drei Tiergewichten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild Tierspedition"
      }
     ],
     "kommentar": "Die Ladegrenze und das Ziel „so wenige Fahrten wie möglich“ machen aus dem Addieren ein Problem. Die Beispielzeile klärt das Protokoll, ohne eine gute Lösung vorwegzunehmen."
@@ -188,8 +189,8 @@
      2,
      3
     ],
-    "lehrer": "Teilt 12 Paare ein und gibt den Frachtzettel aus. Basis-Paare bekommen dazu Balken und Kästchenstreifen.\nLässt Auftrag A planen und erinnert: „Prüft jede Zeile: höchstens 1000 kg. Sind am Ende alle Tiere weg?“\nFragt Paare mit vier Fuhren: „Wo ist noch Platz? Welches Tier passt dort hinein?“\nFragt Paare mit drei Fuhren: „Könnten auch zwei reichen? Woran seht ihr das?“\nGibt schnellen Paaren Auftrag B auf dem Blatt „Sonderfracht und Chefsache“.",
-    "kinder": "Lesen die Frachtliste und verteilen die Rollen: Ein Kind lädt, ein Kind rechnet und trägt ein, beim nächsten Auftrag wird getauscht.\nStellen Fuhren zusammen, rechnen und zählen die verladenen Tiere nach. Basis-Paare legen erst die Streifen auf den Balken und schreiben dann.\nSchieben Tiere um, bis eine Fuhre wegfällt.\nVergleichen die Summe aller Tiere mit 2000 kg.\nBeginnen Auftrag B und die Chefaufgabe.",
+    "lehrer": "Teilt 12 Paare ein und gibt den Frachtzettel aus. Paare, die eine Anschauung brauchen, bekommen Balken und Streifen.\nErinnert: „Prüft jede Zeile: höchstens 1000 kg. Sind am Ende alle Tiere weg?“\nFragt Paare mit vier Fuhren: „Wo ist noch Platz? Welches Tier passt dort hinein?“\nFragt Paare mit drei Fuhren: „Könnten auch zwei reichen? Woran seht ihr das?“",
+    "kinder": "Lesen die Frachtliste und verteilen die Rollen: Ein Kind lädt, ein Kind rechnet und trägt ein. Nach jedem Auftrag wird getauscht.\nStellen Fuhren zusammen, rechnen und zählen die verladenen Tiere nach.\nSchieben Tiere um, bis eine Fuhre wegfällt.",
     "medien": [
      {
       "typ": "blatt",
@@ -200,8 +201,13 @@
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild Tierspedition"
+     },
+     {
       "typ": "frei",
-      "name": "je Basis-Paar: 1000-kg-Balken und Kästchenstreifen (siehe Material)"
+      "name": "je Basis-Paar Balken und Kästchenstreifen"
      },
      {
       "typ": "werkz",
@@ -218,6 +224,16 @@
      "Fertig, wenn alle Tiere verladen sind und jede Fuhre geprüft ist.",
      "Zählt die Tiere in eurem Plan und vergleicht mit der Liste.",
      "Frachtzettel, danach Auftrag B"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt jede Fuhre zuerst mit Kästchenstreifen auf den 1000-kg-Balken und schreibt sie dann in den Frachtzettel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant Auftrag A nur rechnend, dann Auftrag B in Tonnen und die Chefaufgabe auf Blatt 2."
+     }
     ]
    },
    {
@@ -259,8 +275,13 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lösungen"
+     },
+     {
       "typ": "frei",
-      "name": "großer 1000-kg-Balken dreimal, Streifen zu Auftrag A"
+      "name": "drei große 1000-kg-Balken und Streifen für die Tafel"
      }
     ],
     "kommentar": "Der Vergleich trennt zwei Fragen: Geht mein Plan? Geht es noch besser? Die Gesamtsumme liefert die untere Grenze und ist der Kern der Begründung."
@@ -289,8 +310,14 @@
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Stellentafel t | kg an der Tafel"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild Tierspedition"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Das Nashorn durchbricht die bisherige Strategie: Verteilen geht nur, wenn die Last aus einzelnen Stücken besteht. Die Vergleiche mit Kuh und Eimer halten die großen Zahlen anschaulich.",
@@ -302,6 +329,16 @@
      "Fertig, wenn die Aufgaben 1 bis 3 gelöst sind.",
      "Vergleicht eure Antworten und Rechnungen.",
      "Blatt „Sonderfracht und Chefsache“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Löst Aufgabe 1 bis 3 zu Nashorn und Elefant mit der Stellentafel an der Tafel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst 1 bis 3 knapp und bearbeitet dann Auftrag B und die Chefsache."
+     }
     ]
    },
    {
@@ -330,8 +367,8 @@
     "kommentar": "Zwei knappe Grenzfälle zeigen, ob die 1000 kg sicher genutzt werden. Die eigene Erklärung zur Tonne sichert den Stützpunkt."
    }
   ],
-  "material": "Vorführen: 1 Eimer mit Wasser, zusammen mit dem Eimer 10 kg (etwa 9,5 l, vorher auf der Personenwaage prüfen und nachfüllen), Kreppband für ein Quadrat 3 m mal 3 m\nJe Kind: Frachtzettel und Blatt „Sonderfracht und Chefsache“\nJe Basis-Paar, aus Karopapier mit 1-cm-Kästchen geschnitten, 1 Kästchen steht für 50 kg: 3 Balken mit 20 Kästchen („höchstens 1000 kg“), 2 Streifen „Kuh 600 kg“ (12 Kästchen), 4 Streifen „Schwein 350 kg“ (7 Kästchen), 4 Streifen „2 Hunde 50 kg“ (1 Kästchen)\nFür die Tafel: dieselben Streifen und 3 Balken groß (1 Kästchen 5 cm breit), Magnete\nBasis in der Hand: Balken und Streifen. Erweitert: Auftrag B in Tonnen und die Chefaufgabe auf Blatt 2",
-  "notizen": "Didaktischer Schwerpunkt\n– 1 t sind 1000 kg. Die Tonne wird über 100 Eimer vorstellbar und dann als Ladegrenze benutzt.\n– Nicht das Wiegen, sondern das Planen mit Gewichten steht im Mittelpunkt.\nLösungen\n– Auftrag A: zum Beispiel Kuh, Schwein, 2 Hunde (1000 kg); Kuh, Schwein, 2 Hunde (1000 kg); 2 Schweine, 4 Hunde (800 kg). Weniger als 3 Fuhren geht nicht.\n– Auftrag B: dreimal Kuh, Schwein, 2 Hunde, jede Fuhre genau 1 t.\n– Chefaufgabe: 4 Kühe und 1 Schwein sind zusammen 2 t 750 kg, trotzdem braucht man 4 Fuhren, weil nie zwei Kühe zusammen passen.\nDifferenzierung\n– Basis: Streifen auf den Balken legen, erst dann rechnen. Blatt 2: Aufgaben 1 bis 3.\n– Erweitert: Auftrag B mit Tonnenangaben, Aufgaben mit drei Sternen, Schreibweise 3,5 t.\n– Sprache: „höchstens“, „zusammen“, „mindestens 3 Fahrten“ an die Tafel schreiben und erklären.\nSicherheit\n– Den Eimer nur freiwillig, kurz, mit beiden Händen und aus den Knien anheben. Kinder mit Rückenbeschwerden schauen zu. Nasse Stellen sofort aufwischen.\nWenn die Zeit knapp wird\n– Auftrag B und die Aufgabe zum Elefanten entfallen. Die Bewegungspause bleibt kurz.",
+  "material": "1 Eimer mit Wasser (zusammen 10 kg), Kreppband\nJe Kind: Frachtzettel und Blatt „Sonderfracht und Chefsache“\nFür 4 Basis-Paare je ein Satz aus Balken und Kästchenstreifen (1 Kästchen steht für 50 kg)\nFür die Tafel: 3 große Balken, große Streifen, Magnete",
+  "notizen": "Plan B\n– Kein Platz für das Quadrat: 10 Reihen zu 10 Eimern als Punktefeld an die Tafel zeichnen.\n– Zeit knapp: Auftrag B und die Elefantenaufgabe entfallen, die Pause bleibt kurz.\nErwartete Ergebnisse\n– Auftrag A: 3 Fuhren, viele Paare beginnen mit 4. Alle Lösungen liegen bei den Karten.\nSicherheit\n– Den Eimer nur freiwillig, kurz, mit beiden Händen und aus den Knien anheben. Kinder mit Rückenbeschwerden schauen zu. Nasse Stellen sofort wischen.\nOrganisation\n– 12 Paare. Basis-Paare vorab festlegen, die Streifen liegen in Briefumschlägen bereit.",
   "sachanalyse": "Große Gewichte vorstellen\n– Sehr schwere Gewichte faszinieren Kinder, für Aufgaben dazu brauchen sie Stützpunktvorstellungen zur Einheit Tonne [[pkepkschw 1]]\n– Als Repräsentanten eignen sich etwa ein Eimer Wasser für 10 kg und ein PKW für 1 t [[pkepkgew 1]]\n– Als Vergleichsgewichte aus dem Tierreich dienen Schäferhund 25 kg, Schwein 350 kg, Kuh 600 kg, Nashorn 3500 kg und Elefant 6000 kg [[pkdstego pkdstego:1]]\nMit Größen arbeiten\n– Größenvorstellungen entstehen in Sachkontexten, in denen Kinder Maßzahlen und Einheiten verwenden und damit rechnen [[pkdwgm]]\n– Gewichtsangaben lassen sich in Tabellen sammeln und zum Rechnen und Vergleichen nutzen [[pkdstego pkdstego:1]]\n– Eine „Kann das stimmen?“-Aufgabe fragt, ob eine ganze Klasse mit einem Aufzug mit 300 kg Höchstlast wirklich mehr als zehnmal fahren muss [[pkdkdsup3 1]]\n– Das Kind soll eine zur Situation passende Maßeinheit auswählen können [[pkdwmessen]]\nSprache\n– Die Vergleichswörter leichter als, genauso schwer wie und schwerer als werden an Balkenwaagen geübt [[pkddomgew pkddomgew:1]]",
   "lernvoraussetzungen": "Die Kinder addieren Zehner- und Hunderterzahlen bis über 1000 sicher und kennen Gramm und Kilogramm. Von der Tonne haben viele gehört, haben aber meist noch keine Vorstellung davon.",
   "lv": {
@@ -401,6 +438,73 @@
    "Der Schüler kann mit den Gewichten auf dem Frachtzettel ohne eine Fuhre über 1000 kg die Tiere eines Auftrags auf Fuhren verteilen.",
    "Der Schüler kann am eigenen Fahrplan mit der Rechnung begründen, warum zwei Fahrten nicht ausreichen.",
    "Der Schüler kann an den Sonderfrachten Nashorn und Elefant richtig Gewichte in Kilogramm in Tonnen und Kilogramm umwandeln."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild Tierspedition",
+    "art": "text",
+    "text": "Tierspedition: höchstens 1 t je Fuhre\n\nKuh               600 kg\nSchwein           350 kg\nSchäferhund        25 kg\n\n1 t = 1000 kg\n\nBeispiel: 1 Kuh + 2 Hunde = 650 kg\n\nMindestens … Fahrten, weil …\n\nStellentafel     t | kg\n                 3 | 500"
+   },
+   {
+    "id": "k2",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Auftrag A: zum Beispiel Kuh, Schwein, 2 Hunde (1000 kg); Kuh, Schwein, 2 Hunde (1000 kg); 2 Schweine, 4 Hunde (800 kg). Alle Tiere wiegen 2800 kg, mit 2 Fuhren schafft man nur 2000 kg. Also mindestens 3.\n\nAuftrag B: dreimal Kuh, Schwein, 2 Hunde. Jede Fuhre wiegt genau 1 t.\n\nChefsache: 4 Kühe und 1 Schwein wiegen zusammen 2 t 750 kg. Trotzdem braucht man 4 Fuhren, weil nie zwei Kühe zusammen passen.\n\nElefant: 6 t, so viel wie 10 Kühe.\nNashorn: 3 t 500 kg, so viel wie 350 Eimer zu 10 kg."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Genau eine Tonne",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Ab heute fahren auch Katzen mit, jede wiegt 5 kg. Erfindet Fuhren, die genau 1 t wiegen. Wer findet eine, die sonst niemand hat?“\nSammelt drei Fuhren und lässt die Klasse nachrechnen.",
+   "kinder": "Bauen Fuhren und rechnen, zum Beispiel: Kuh und 16 Hunde; 2 Schweine und 12 Hunde; Kuh, Schwein und 10 Katzen.\nPrüfen die Fuhren anderer Paare.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Aufträge früh fertig sind. Die Kinder ergänzen nun gezielt auf 1000 kg, statt nur unter der Grenze zu bleiben."
+  },
+  "dida": {
+   "gegenwart": "Lastwagen, Aufzüge und Brücken mit Gewichtsschildern sehen die Kinder auf dem Schulweg. Die Tonne hören sie oft, etwa bei Autos oder großen Tieren, sie können sie aber nicht anheben und deshalb schwer einschätzen. Höchstlasten kennen manche vom Aufzug.",
+   "zukunft": "Die Beziehung 1 t = 1000 kg wird bei Angaben mit Komma und beim Umrechnen weiter genutzt. Das Planen mit einer Obergrenze und das Begründen, dass es mit weniger nicht geht, kommt in vielen Sachaufgaben der weiterführenden Schule wieder.",
+   "struktur": "Jede Fuhre muss höchstens 1000 kg wiegen, zugleich sollen alle Tiere mit. Die Gesamtlast geteilt durch die Ladegrenze gibt an, wie viele Fuhren man mindestens braucht. Ob diese Zahl reicht, hängt davon ab, welche Tiere zusammenpassen, denn Tiere sind unteilbar.",
+   "exemplar": "Die Tierspedition steht für Verteilungsprobleme mit Obergrenze, etwa beim Packen oder beim Beladen eines Aufzugs. An ihr lässt sich der Unterschied zeigen zwischen „so geht es“ und „besser geht es nicht“.",
+   "zugang": "Der Eimer macht 10 kg spürbar, hundert davon als Fläche auf dem Boden machen 1 t vorstellbar. Die Frage, wie oft der Transporter fahren muss, gibt dem Addieren ein Ziel. Die Streifen zeigen Gewicht als Länge, sodass freier Platz sichtbar wird.",
+   "reduktion": "Die Tiergewichte sind runde Vergleichswerte, echte Tiere wiegen mehr oder weniger. Platz im Wagen, Tierschutz beim Transport und das Gewicht der Ladeklappe bleiben weg, damit nur die Last zählt. Die Tonne wird nicht gewogen, sondern aus Eimern zusammengedacht.",
+   "methodik": "Zuerst wird die Einheit groß gemacht, dann erst mit ihr geplant. Ohne dieses Bild wäre 1 t nur eine andere Schreibweise für 1000. Paare statt Gruppen sorgen dafür, dass jedes Kind rechnet. Verglichen werden bewusst ein Plan mit vier und einer mit drei Fuhren, weil am Unterschied die Strategie sichtbar wird.",
+   "diff": "Alle planen Auftrag A und wandeln die Gewichte von Nashorn und Elefant um. Basis hat Balken und Streifen in der Hand und löst auf Blatt 2 die Aufgaben 1 bis 3. Erweitert arbeitet mit Tonnenangaben und prüft die Behauptung des Chefs. Die Lehrkraft gibt die Streifen aus, wenn ein Paar eine Zeile über 1000 kg nicht selbst bemerkt.",
+   "schwierig": "Fuhren über 1000 kg: Die Zeile laut vorrechnen lassen und die Streifen auf den Balken legen. Tiere werden vergessen oder doppelt verladen: verladene Tiere in der Liste abstreichen. „2800 kg, also reichen 3, das muss man nicht prüfen“: die Chefsache vorlegen und zwei Kühe auf einen Balken legen lassen."
+  },
+  "vorher": [
+   {
+    "t": "Eimer mit Wasser füllen und auf der Personenwaage auf 10 kg bringen",
+    "tage": 1
+   },
+   {
+    "t": "Aus Karopapier mit 1-cm-Kästchen je Basis-Paar schneiden: 3 Balken zu 20 Kästchen („höchstens 1000 kg“), 2 Streifen Kuh (12), 4 Streifen Schwein (7), 4 Streifen „2 Hunde“ (1)",
+    "tage": 2
+   },
+   {
+    "t": "Für die Tafel dieselben Balken und Streifen groß schneiden, 1 Kästchen 5 cm breit, mit Magneten",
+    "tage": 2
+   },
+   {
+    "t": "Frachtzettel und Blatt „Sonderfracht und Chefsache“ kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Quadrat 3 m mal 3 m mit Kreppband kleben",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -474,7 +578,7 @@
      "anw": "Wie viele Kilogramm wiegen alle Tiere zusammen?",
      "loesung": "1200 kg + 1400 kg + 200 kg = 2800 kg",
      "niveau": 2,
-     "z": 4,
+     "z": 5,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -482,7 +586,7 @@
      "anw": "Wie viele Fahrten braucht man mindestens? Begründe.",
      "loesung": "Wir brauchen mindestens 3 Fahrten, weil 2 Fahrten nur 2000 kg schaffen und die Tiere 2800 kg wiegen.",
      "niveau": 2,
-     "z": 5,
+     "z": 6,
      "lin": "",
      "typ": "aufgabe"
     }

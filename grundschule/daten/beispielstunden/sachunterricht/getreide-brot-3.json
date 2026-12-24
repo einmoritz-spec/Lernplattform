@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "An Speisen aus verschiedenen Ländern Essgewohnheiten rund um das Getreide beschreiben und vergleichen",
+  "grobziel": "An Speisen aus verschiedenen Ländern kulturelle Gemeinsamkeiten und Unterschiede beim Essen von Getreide erkennen",
   "grobMeta": {
    "th": [
     "sach",
     "sozial"
    ],
    "quelle": {
-    "id": "lsa-s12-koerper",
-    "t": "eigene Ernährungsgewohnheiten und gesundheitsfördernde Verhaltensweisen beschreiben"
+    "id": "th26-s-27",
+    "t": "an ausgewählten Beispielen kulturelle Unterschiede und Gemeinsamkeiten zwischen Menschen bzw. Gruppen erkennen"
    }
   },
   "kinderziel": "Heute finde ich heraus, welches Korn hinter Brot, Reis und Popcorn steckt.",
@@ -587,6 +587,16 @@
       "bild": "zeichen:essen"
      },
      {
+      "v": "Milchreis: in Deutschland beliebt",
+      "r": "aus Reis",
+      "bild": "bilder/sachunterricht/getreide-brot/reis.webp"
+     },
+     {
+      "v": "Polenta, ein Brei: in Italien beliebt",
+      "r": "aus Mais",
+      "bild": "zeichen:essen"
+     },
+     {
       "v": "Unsere Familienspeise:",
       "r": "aus …",
       "bild": "malen",
@@ -629,7 +639,7 @@
     "id": "k6",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Was steckt dahinter?\n\nWeizen: Fladenbrot, Nudeln, Couscous, Brötchen\nReis: gekochter Reis, Reiswaffel\nMais: Popcorn, Tortilla\nHafer: Haferflocken, Porridge\n\nGleich: Alles kommt von Getreide.\nVerschieden: was man daraus macht."
+    "text": "Was steckt dahinter?\n\nWeizen: Fladenbrot, Nudeln, Couscous, Brötchen\nReis: gekochter Reis, Milchreis, Reiswaffel\nMais: Popcorn, Tortilla, Polenta\nHafer: Haferflocken, Porridge\n\nGleich: Alles kommt von Getreide.\nVerschieden: was man daraus macht."
    }
   ],
   "reserve": {

@@ -101,7 +101,7 @@
   ],
   "phasen": [
    {
-    "phase": "Einstieg: Die bleiche Kartoffel",
+    "phase": "Einstieg: Der Schatten unter der Pflanze",
     "min": 12,
     "soz": [
      "kl"
@@ -114,16 +114,12 @@
     "tz": [
      3
     ],
-    "lehrer": "Stellt die im Dunkeln ausgetriebene Kartoffel neben eine grüne Topfpflanze: „Was fällt euch auf?“\nErzählt: „Die Kartoffel lag wochenlang im dunklen Karton.“\nFragt: „Was fehlte ihr?“ und schreibt an: „Pflanzen brauchen Licht zum Leben.“\nLässt zwei Kinder die Topfpflanze von oben ansehen: „Wie viele Blätter seht ihr ganz?“\nStellt die Frage des Tages: „Wie müssen Blätter stehen, damit viele Licht abbekommen?“ und sammelt Vermutungen.",
-    "kinder": "Beschreiben: „Der Trieb ist weiß und lang“, „Die andere ist grün“.\nAntworten: „Ihr fehlte Licht.“\nSchauen von oben und berichten: „Fast jedes Blatt guckt ein bisschen hervor.“\nVermuten: „Nebeneinander“, „oben ein großes“.",
+    "lehrer": "Dunkelt etwas ab, stellt die Topfpflanze auf ein weißes Plakat und leuchtet von oben darauf.\nWartet, dann: „Was seht ihr unter der Pflanze?“\nFragt: „Das Licht kam von oben. Wo ist es geblieben?“ und schreibt an: „Pflanzen brauchen Licht zum Leben.“\nLässt zwei Kinder die Pflanze von oben ansehen: „Wie viele Blätter seht ihr ganz?“\nStellt die Frage des Tages: „Wie müssen Blätter stehen, damit viele Licht abbekommen?“ und sammelt Vermutungen.",
+    "kinder": "Beschreiben: „Da ist ein Schatten“, „Er sieht aus wie Blätter.“\nAntworten: „Die Blätter haben es aufgehalten.“\nSchauen von oben und berichten: „Fast jedes Blatt guckt ein bisschen hervor.“\nVermuten: „Nebeneinander“, „oben ein großes“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "1 im Dunkeln ausgetriebene Kartoffel"
-     },
-     {
-      "typ": "frei",
-      "name": "1 buschige Topfpflanze"
+      "name": "1 buschige Topfpflanze, 1 starke Taschenlampe, 1 weißes Plakat, Vorhänge"
      },
      {
       "typ": "karten",
@@ -131,7 +127,7 @@
       "name": "Tafelbild"
      }
     ],
-    "kommentar": "Der bleiche Trieb zeigt, dass Licht nicht nur angenehm ist. Der Blick von oben lenkt auf genau die Sicht, aus der das Licht kommt."
+    "kommentar": "Der Schatten zeigt: Wo Blätter das Licht auffangen, kommt unten keines an. Damit ist das Messprinzip der Stunde schon gesehen, und der Blick von oben lenkt auf die Sicht, aus der das Licht kommt."
    },
    {
     "phase": "Erfinderwerkstatt: Wir bauen Lichtfänger",
@@ -195,12 +191,12 @@
     "tz": [
      2
     ],
-    "lehrer": "Dunkelt ab und verteilt je zwei Paaren eine Lampe und zwei Rasterblätter.\nMacht vor: Modell mitten aufs Raster, Lampe senkrecht darüber, immer so hoch wie der Meterstab. Ein Kind hält die Lampe, das Partnerpaar fährt den Schatten der Blätter nach.\nZeigt die Zählregel an der Tafel: Ein Kästchen zählt, wenn mehr als die Hälfte im Schatten liegt.\nHilft beim Zählen in Fünferschritten.",
+    "lehrer": "Dunkelt ab und verteilt je zwei Paaren eine Lampe und vier Rasterblätter, für jedes Paar eines pro Test.\nMacht vor: Modell mitten aufs Raster, Lampe senkrecht darüber, immer so hoch wie der Meterstab. Ein Kind hält die Lampe, das Partnerpaar fährt den Schatten der Blätter nach.\nZeigt die Zählregel an der Tafel: Ein Kästchen zählt, wenn mehr als die Hälfte im Schatten liegt.\nHilft beim Zählen in Fünferschritten.",
     "kinder": "Ein Paar leuchtet und hält den Stab, das andere umfährt den Schatten. Dann wird getauscht.\nMalen die gezählten Kästchen mit einem Punkt an und schreiben die Zahl unter „1. Test“.\nSagen: „Unser Schatten hat 14 Kästchen.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Taschenlampen, 6 Meterstäbe"
+      "name": "6 Taschenlampen, 6 Meterstäbe, 24 Rasterblätter mit 2-cm-Kästchen"
      },
      {
       "typ": "frei",
@@ -225,11 +221,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt auf jedes gezählte Kästchen einen Plättchenstein und zählt dann die Steine in Zehnern."
+      "t": "Legt auf jedes gezählte Kästchen einen Plättchen und zählt dann die Plättchen in Zehnern."
      },
      {
       "n": "Erweitert",
-      "t": "Zählt direkt im Raster und vergleicht mit dem Höchstwert: Sechs Blätter könnten etwa 24 Kästchen bedecken."
+      "t": "Zählt direkt im Raster und vergleicht mit dem Höchstwert: Sechs Blätter könnten etwa 30 Kästchen bedecken."
      }
     ]
    },
@@ -359,8 +355,8 @@
     "kommentar": "Der Satz verbindet Bauweise und Licht. Die Antwort auf das Wozu bleibt knapp, weil das Geschehen im Blatt eine eigene Stunde braucht."
    }
   ],
-  "material": "Je Paar (12 Paare): 1 Knetkugel, 1 dicker Papiertrinkhalm, 3 Pfeifenreiniger (30 cm, halbiert), 6 Pappblätter 4 cm mal 4 cm, 1 Rasterblatt A4 mit 2-cm-Kästchen, Bleistift\nFür 6 Lampenplätze: 6 Taschenlampen, 6 Meterstäbe, je 30 Plättchen\nLehrkraft: 1 im Dunkeln ausgetriebene Kartoffel, 1 buschige Topfpflanze für den Einstieg, 6 Topfpflanzen oder Zweige, 2 Vergleichsmodelle, 6 Stapelpflanzen für Basis, Zielscheibe, 24 Klebepunkte\nFür die Reserve: 12 Blätter Papier A4, Scheren",
-  "notizen": "Plan B\n– Raum nicht dunkel genug: Lichtprobe unter den Tischen oder im Flur.\n– Zeit knapp: beim zweiten Test nur die Vergleichsmodelle für alle prüfen, eigene Pflanzen von oben ansehen.\nErwartetes Ergebnis\n– Gestapelt etwa 4 bis 8 Kästchen, weit versetzt 18 bis 30. Die Lampe vergrößert Schatten etwas, verglichen werden nur Zahlen bei gleicher Höhe.\nSicherheit\n– Nicht in die Lampen schauen. Drahtenden der Pfeifenreiniger umbiegen. Kabel und Stäbe nicht in die Gänge.\n– Knete nach der Stunde abwischen, Allergien bei Pflanzen vorher klären.\nOrganisation\n– Material je Paar in eine Schale, die Zahlen bleiben bei der Pflanze stehen.",
+  "material": "Je Paar (12): 1 Knetkugel, 1 dicker Papiertrinkhalm, 3 Pfeifenreiniger (30 cm, halbiert), 6 Pappblätter 4 cm mal 4 cm, 2 Rasterblätter A4 mit 2-cm-Kästchen, Klebestreifen, Bleistift\nFür 6 Lampenplätze: 6 Taschenlampen, 6 Meterstäbe, je 30 Plättchen\nLehrkraft: 1 buschige Topfpflanze, 1 weißes Plakat, 1 Lampe, 6 Topfpflanzen oder Zweige, 2 Vergleichsmodelle, 6 Stapelpflanzen für Basis, Zielscheibe, 24 Klebepunkte\nFür die Reserve: 12 Blätter A4, Scheren",
+  "notizen": "Plan B\n– Raum nicht dunkel genug: Lichtprobe unter den Tischen oder im Flur.\n– Zeit knapp: beim zweiten Test nur die Vergleichsmodelle für alle prüfen, eigene Pflanzen von oben ansehen.\nErwartetes Ergebnis\n– Gestapelt etwa 4 bis 8 Kästchen, weit versetzt 20 bis 35. Die Lampe vergrößert Schatten etwas, verglichen werden nur Zahlen bei gleicher Höhe.\nSicherheit\n– Nicht in die Lampen schauen. Drahtenden der Pfeifenreiniger umbiegen. Kabel und Stäbe nicht in die Gänge.\n– Knete nach der Stunde abwischen, Allergien bei Pflanzen vorher klären.\nOrganisation\n– Material je Paar in eine Schale, die Zahlen bleiben bei der Pflanze stehen.",
   "sachanalyse": "Licht und Pflanze\n– Grüne Pflanzen stellen mit Sonnenenergie in den Blättern aus Kohlenstoffdioxid und Wasser Kohlenhydrate her [[wb 12]]\n– Das Licht liefert dafür die Energie [[wb 24]]\n– Aus dem Zucker baut die Pflanze Blätter, Wurzeln, Früchte und Holz [[wb 24]]\nWenn Licht fehlt\n– Im Dunkeln bleiben die Blätter klein, die Sprossabschnitte werden sehr lang, meist bildet sich kein Blattgrün [[spetio]]\n– Schattenpflanzen geben schon bei viel weniger Licht mehr Sauerstoff ab, als sie veratmen, Lichtpflanzen erst bei mehr Licht [[splkp]]\nBau der Pflanze\n– Sprosspflanzen haben drei Grundorgane: Wurzel, Sprossachse und Blatt [[splgo]]\n– Im Zimmer ist für das Wachstum viel Licht nötig, direkte Sonne kann aber austrocknen [[lkb 34]]\nWas Kinder mitbringen\n– Manche Kinder halten Pflanzen für tote Lebewesen und trauen ihnen kaum Aktivität zu [[schrenk18 95]]",
   "lernvoraussetzungen": "Die Kinder können zu zweit etwas bauen, kleben und bis 30 in Schritten zählen. Sie wissen, dass Pflanzen Wasser brauchen. Kurze Regeln an der Tafel können sie lesen.",
   "lv": {
@@ -426,19 +422,19 @@
   },
   "vorher": [
    {
-    "t": "Eine Kartoffel in einen dunklen Karton legen, bis ein langer heller Trieb gewachsen ist",
-    "tage": 35
-   },
-   {
     "t": "Lichtprobe selbst ausprobieren: Stapelpflanze und versetzte Pflanze müssen bei Lampenhöhe 1 m deutlich verschiedene Schatten werfen",
     "tage": 5
    },
    {
-    "t": "72 Pappblätter 4 cm mal 4 cm schneiden und 12 Rasterblätter mit 2-cm-Kästchen (8 mal 10) zeichnen oder kopieren, dazu je 12 Reserveblätter",
+    "t": "72 Pappblätter 4 cm mal 4 cm schneiden und 24 Rasterblätter mit 2-cm-Kästchen (8 mal 10) kopieren, dazu Reserveblätter",
     "tage": 2
    },
    {
     "t": "6 Stapelpflanzen und 2 Vergleichsmodelle bauen, Pflanzen und Lampen bereitstellen",
+    "tage": 1
+   },
+   {
+    "t": "Prüfen, ob sich der Raum so weit abdunkeln lässt, dass der Schatten auf dem Plakat gut zu sehen ist",
     "tage": 1
    }
   ],
@@ -534,12 +530,12 @@
    "zukunft": "Aus der Einsicht, dass Blätter Licht auffangen, wächst später die Frage, was im Blatt damit geschieht. Außerdem üben die Kinder, ein Modell zu bauen, gezielt zu ändern und an der Natur zu prüfen.",
    "struktur": "Die Menge aufgefangenen Lichts hängt davon ab, wie viel Blattfläche von der Lichtquelle aus frei zu sehen ist. Verdeckt ein Blatt ein anderes, zählt die Fläche nur einmal. Stellung und Höhe sind die Stellschrauben, die Blattzahl bleibt gleich.",
    "exemplar": "Die Modellpflanze steht für den Zusammenhang von Körperbau und Lebensbedingung: Eine Form hilft einem Lebewesen, etwas zu bekommen, was es braucht. Dieselbe Frage lässt sich später an Wurzeln, Schnäbel oder Pfoten stellen.",
-   "zugang": "Der weiße Trieb der Kartoffel macht Licht zum Problem. Beim Bauen wird aus der Frage eine Aufgabe für die Hände, und der Schatten macht unsichtbar aufgefangenes Licht sichtbar und zählbar.",
+   "zugang": "Der Schatten unter der angeleuchteten Pflanze zeigt, dass Blätter das Licht abfangen. Beim Bauen wird aus der Frage eine Aufgabe für die Hände, und derselbe Schatten macht später das aufgefangene Licht zählbar.",
    "bildung": "Die Kinder erfahren, dass an Lebewesen die Form mit dem Leben zusammenhängt und dass man das prüfen kann. Sie erleben sich als Erfinder, die aus einem schwachen ersten Ergebnis eine bessere Lösung machen.",
    "reduktion": "Ausgewählt ist nur das Auffangen von Licht durch Stellung der Blätter. Der Stoffwechsel wird auf den Satz „in den Blättern entsteht Nahrung“ verkürzt. Schräges Licht im Tageslauf kommt nur für Erweitert vor. Schattenfläche als Maß für Licht ist vereinfacht und bei fester Lampenhöhe ausreichend richtig.",
    "lernaufgabe": "„Baut mit sechs Blättern eine Pflanze, die so viel Licht wie möglich auffängt. Prüft mit der Lampe und baut sie noch besser.“ Die Aufgabe hat viele Lösungen, ein messbares Ergebnis und verlangt, das eigene Werk kritisch anzusehen.",
    "methodik": "Erst bauen, dann messen: So hat jedes Paar eine eigene Idee, an der die Zahl etwas bedeutet. Die Vergleichsmodelle kommen erst nach dem ersten Test, damit niemand nur nachbaut. Echte Pflanzen folgen am Schluss, weil die Kinder dann wissen, worauf sie schauen.",
-   "diff": "Alle bauen, messen, verbessern und vergleichen. Basis steckt eine fertige Stapelpflanze um und zählt mit Plättchen. Erweitert baut frei in mehreren Höhen und prüft zusätzlich mit schräger Lampe. Wer nach fünf Minuten noch kein Blatt befestigt hat, erhält die Stapelpflanze.",
+   "diff": "Alle bauen, messen, verbessern und vergleichen. Basis steckt eine fertige Stapelpflanze um und zählt mit Plättchen auf den Kästchen. Erweitert baut frei in mehreren Höhen und prüft zusätzlich mit schräger Lampe. Wer nach fünf Minuten noch kein Blatt befestigt hat, erhält die Stapelpflanze.",
    "schwierig": "Paare bauen hoch statt breit: von oben schauen lassen und fragen, welches Blatt man nicht sieht. Die Lampe wandert beim Messen: der Meterstab steht immer auf dem Tisch. Gezählt wird unterschiedlich: Zählregel zeigen und das zweite Paar nachzählen lassen.",
    "momente": "Beim Bauen: Dreht das Kind ein verdecktes Blatt von sich aus weg? Beim zweiten Test: Sagt es voraus, ob die Zahl größer wird? Beim Vergleich: Sieht es auch, wo die echte Pflanze anders ist? Der „weil“-Satz zeigt, ob Verdecken als Grund verstanden wurde."
   },

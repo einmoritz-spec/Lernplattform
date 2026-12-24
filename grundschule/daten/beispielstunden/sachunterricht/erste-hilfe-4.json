@@ -619,12 +619,12 @@
     "id": "k6",
     "name": "Prüfkarte",
     "art": "karten",
-    "gr": "mittel",
+    "gr": "gross",
     "stufe": "",
     "saetze": 4,
     "liste": [
      {
-      "v": "Haken, wenn es stimmt: □ Niemand zieht am Arm. □ Emil bleibt liegen. □ Er ist zugedeckt, das Gesicht frei. □ Jemand bleibt immer bei ihm.",
+      "v": "Haken, wenn es stimmt:\n□ Niemand zieht am Arm.\n□ Emil bleibt liegen.\n□ Zugedeckt, Gesicht frei.\n□ Jemand bleibt bei ihm.",
       "r": "",
       "bild": "zeichen:lupe"
      }

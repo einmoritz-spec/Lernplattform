@@ -418,12 +418,12 @@
      {
       "v": "am Fenster",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' width='200' height='60' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 8 h60 v44 h-60 z M100 8 v44 M70 30 h60'/><circle cx='150' cy='18' r='9'/><path d='M150 3 v3 M165 18 h-3 M161 7 l-3 3 M161 29 l-3 -3'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23222' stroke-width='4'><rect x='18' y='22' width='64' height='60'/><path d='M50 22 v60 M18 52 h64'/><circle cx='86' cy='14' r='8' fill='%23ffd21f'/></svg>"
      },
      {
       "v": "im Schrank",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' width='200' height='60' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 8 h60 v44 h-60 z M100 8 v44'/><circle cx='93' cy='30' r='2.5'/><circle cx='107' cy='30' r='2.5'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23222' stroke-width='4'><rect x='20' y='10' width='60' height='80'/><path d='M50 10 v80'/><circle cx='43' cy='50' r='3'/><circle cx='57' cy='50' r='3'/></svg>"
      }
     ]
    },
@@ -438,22 +438,22 @@
      {
       "v": "gelb",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='100' cy='70' r='50' fill='%23fdd835'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23222' stroke-width='4'><rect x='12' y='12' width='76' height='76' rx='8' fill='%23ffd21f'/></svg>"
      },
      {
       "v": "grün",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='100' cy='70' r='50' fill='%2366bb6a'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23222' stroke-width='4'><rect x='12' y='12' width='76' height='76' rx='8' fill='%233a9d3a'/></svg>"
      },
      {
       "v": "lang",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M100 15 v110' stroke-width='14'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23222' stroke-width='4'><path d='M40 92 Q48 50 36 10 M60 92 Q52 50 66 12'/><ellipse cx='36' cy='9' rx='7' ry='5'/><ellipse cx='67' cy='10' rx='7' ry='5'/></svg>"
      },
      {
       "v": "kurz",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M100 90 v35' stroke-width='14'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23222' stroke-width='4'><path d='M40 92 v-30 M60 92 v-30'/><ellipse cx='40' cy='58' rx='10' ry='7'/><ellipse cx='60' cy='58' rx='10' ry='7'/></svg>"
      }
     ]
    },
@@ -473,7 +473,7 @@
      {
       "v": "ans Fenster",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' width='200' height='60' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 8 h60 v44 h-60 z M100 8 v44 M70 30 h60'/><circle cx='150' cy='18' r='9'/><path d='M150 3 v3 M165 18 h-3 M161 7 l-3 3 M161 29 l-3 -3'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23222' stroke-width='4'><rect x='18' y='22' width='64' height='60'/><path d='M50 22 v60 M18 52 h64'/><circle cx='86' cy='14' r='8' fill='%23ffd21f'/></svg>"
      },
      {
       "v": "wärmer stellen",

@@ -182,8 +182,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt die Schritte: Streifen hochkant legen, oben 0 schreiben, darunter 1 bis 9, das unterste Feld bleibt leer.\nDas obere Ende auf das leere Feld kleben, sodass ein lockerer Ring entsteht.\nRinge auf die Rolle schieben, links Zehner, rechts Einer. Die Wülste aus Kreppband halten sie.\nPrüft bei jedem Kind: „Schieb nach oben. Kommt nach der 3 die 4?“",
-    "kinder": "Schreiben die Ziffern in die Felder und kleben zwei Ringe.\nSchieben die Ringe auf und setzen den Wulst davor.\nDrehen zur Probe von 0 bis 9 und helfen dem Nachbarkind.",
+    "lehrer": "Zeigt die Schritte: Streifen hochkant legen, oben 0 schreiben, darunter 1 bis 9, das unterste Feld bleibt leer.\nDas obere Ende auf das leere Feld kleben, sodass ein lockerer Ring entsteht.\nRinge auf die Rolle schieben, links Zehner, rechts Einer. Die Wülste aus Kreppband halten sie.\nMalt auf beide Wülste in einer Linie einen Pfeil: „Die Zahl zwischen den Pfeilen zählt.“\nPrüft bei jedem Kind: „Stelle die 3 zwischen die Pfeile. Schieb nach oben. Kommt jetzt die 4?“",
+    "kinder": "Schreiben die Ziffern in die Felder und kleben zwei Ringe.\nSchieben die Ringe auf, setzen den Wulst davor und malen die zwei Pfeile.\nDrehen zur Probe von 0 bis 9 und helfen dem Nachbarkind.",
     "medien": [
      {
       "typ": "frei",
@@ -377,7 +377,7 @@
       "bild": "zeichen:pfeil"
      },
      {
-      "v": "4 Wulst aus Kreppband davor, dann drehen",
+      "v": "4 Wulst davor, Pfeile malen, drehen",
       "r": "",
       "bild": "zeichen:bauen"
      }
@@ -487,7 +487,7 @@
     "tage": 14
    },
    {
-    "t": "Ein Zählwerk zur Probe bauen: Die Ringe müssen sich leicht drehen und zwischen den Kreppwülsten bleiben",
+    "t": "Ein Zählwerk zur Probe bauen: Die Ringe müssen sich leicht drehen, zwischen den Kreppwülsten bleiben und die Zahl zwischen den Pfeilen gut lesbar zeigen",
     "tage": 5
    },
    {
@@ -523,7 +523,7 @@
    ],
    "kommentar": "Lohnt sich für schnelle Paare nach dem Protokoll. Das Entbündeln zeigt, dass die Regel in beide Richtungen gilt."
   },
-  "notizen": "Plan B\n– Bau dauert länger: die Ringe fertig geklebt ausgeben, die Kinder schreiben nur die Ziffern.\n– Ringe klemmen: Streifen einen halben Zentimeter länger zusammenkleben.\nErwartete Ergebnisse\n– Klick bei 27 + 5, 38 + 4, 56 + 7, 19 + 1, 85 + 6. Kein Klick bei 61 + 3, 42 + 5, 73 + 4.\nOrganisation\n– Zählwerke mit Namen versehen, sie bleiben im Klassenraum.\n– Ziffern stehen auf dem Streifen untereinander, die 0 oben. Geschoben wird von unten nach oben.",
+  "notizen": "Plan B\n– Bau dauert länger: die Ringe fertig geklebt ausgeben, die Kinder schreiben nur die Ziffern.\n– Ringe klemmen: Streifen einen halben Zentimeter länger zusammenkleben.\nErwartete Ergebnisse\n– Klick bei 27 + 5, 38 + 4, 56 + 7, 19 + 1, 85 + 6. Kein Klick bei 61 + 3, 42 + 5, 73 + 4.\nOrganisation\n– Zählwerke mit Namen versehen, sie bleiben im Klassenraum.\n– Ziffern stehen auf dem Streifen untereinander, die 0 oben. Geschoben wird von unten nach oben.\n– Abgelesen wird immer die Zahl zwischen den beiden Pfeilen.",
   "sachanalyse": "Der Zähler als Modell\n– Aus einer Papprolle und Papierstreifen baut jedes Kind einen eigenen Zähler [[gallin12 14–15]]\n– Geht das hinterste Rad über die 9 hinaus, muss das nächste mitgedreht werden, so wird der Übertrag beim Zählen erlebbar [[gallin12 14–15]]\n– Das hinterste Rad dreht am schnellsten, die Räder weiter links träger [[gallin12 14–15]]\n– Mit dem Zähler lässt sich auch erproben, ob man bei den Einern oder den Zehnern beginnt [[gallin12 16]]\nBündeln und Stellen\n– Ein tiefes Verständnis des Bündelns ist Voraussetzung für das spätere schriftliche Verfahren [[pkbpadd 1]]\n– Zehn Einheiten werden gebündelt und beim nächstgrößeren Stellenwert vermerkt [[pkbsr 3]]\nSchwierigkeiten im Zahlenraum bis 100\n– Der Stellenwertübergang und das stellengerechte Notieren bereiten manchen Kindern Probleme [[pkahsh 5–7]]\n– Zählendes Rechnen über den Anfang von Klasse 2 hinaus erschwert das Erkennen von Zahlstrukturen [[pkarsv 40]]",
   "lernvoraussetzungen": "Die Kinder zählen sicher bis 100 und kennen Zehnerstange und Einerwürfel. Sie können mit Klebestift und Kreppband arbeiten und zu zweit Rollen wechseln.",
   "lv": {
@@ -589,7 +589,7 @@
    "reduktion": "Addiert wird nur eine Einerzahl zu einer Zahl bis 100, durch Weiterzählen. Untereinander schreiben und Übertragszeichen bleiben weg. Dass das Gerät in Einzelschritten zählt, ist langsamer als Rechnen, macht aber jeden Übergang sichtbar.",
    "methodik": "Gebaut wird selbst, weil die zehn Felder des Streifens die Begründung tragen. Ein fertiges Rechengerät wäre schneller, aber undurchsichtig. Danach arbeiten Paare mit zwei Darstellungen zugleich, die sich gegenseitig prüfen. Die Regel wird erst am Ende aus den Protokollen formuliert.",
    "diff": "Alle bauen, drehen und legen. Basis bearbeitet vier Aufgaben in Einzelschritten. Erweitert begründet den Tipp mit den Einern und nutzt ein drittes Rad. Die Lehrkraft entscheidet beim Probedrehen: Wer den Klick bei 19 nicht vorhersagt, beginnt mit den vier Aufgaben.",
-   "schwierig": "Die Ringe drehen sich gemeinsam: Ringe einzeln mit zwei Fingern schieben und den Wulst nachziehen. Das linke Rad wird vergessen: Partnerkind ruft „Klick“. Beim Drehen wird die Startzahl mitgezählt: den ersten Schritt gemeinsam sagen, „einer“ erst nach dem Schieben."
+   "schwierig": "Die Ringe drehen sich gemeinsam: Ringe einzeln mit zwei Fingern schieben. Ein Kind liest die falsche Ziffer ab: auf die Pfeile zeigen und nur diese Reihe lesen. Das linke Rad wird vergessen: Das Partnerkind ruft „Klick“. Die Startzahl wird mitgezählt: erst nach dem Schieben „eins“ sagen."
   },
   "ziele": [
    "Der Schüler kann aus Papprolle und Ziffernstreifen sorgfältig ein Zählwerk mit Einerrad und Zehnerrad herstellen.",

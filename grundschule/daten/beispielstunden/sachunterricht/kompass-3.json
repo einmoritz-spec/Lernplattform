@@ -433,14 +433,14 @@
     "saetze": 12,
     "liste": [
      {
-      "v": "Geh zu: Fenster, Tür, Tafel, Regal",
+      "v": "Zum Zeichen",
       "r": "",
       "bild": "zeichen:haus"
      },
      {
-      "v": "Geh vor, dreh dich nach rechts, stopp",
+      "v": "Nach rechts",
       "r": "",
-      "bild": "zeichen:bewegen"
+      "bild": "zeichen:pfeil"
      }
     ]
    },
@@ -481,7 +481,7 @@
    "exemplar": "Der Klassenraum mit vier Seiten steht für jeden Ort, an dem man sich an etwas Unverrückbarem festhalten kann. Fenster und Tür sind dafür geeignet, weil alle Kinder sie jederzeit sehen und anfassen können.",
    "zugang": "Die eigene Vierteldrehung macht „rechts“ plötzlich zu etwas anderem. Dieser Widerspruch ist körperlich spürbar und weckt die Frage, was nun gilt. Mit dem Klebepunkt haben auch unsichere Kinder ihre rechte Hand vor Augen.",
    "bildung": "Bildungsinhalt ist, dass eine Angabe davon abhängen kann, wer sie macht und wohin er schaut. Die Kinder erfahren, dass Verständigen gelingt, wenn man sich auf etwas einigt, das alle gleich sehen.",
-   "reduktion": "Ausgewählt sind nur vier Lagewörter, eine Vierteldrehung und vier Zeichen im Raum. Himmelsrichtungen, Kompass, Sonne und Plan bleiben weg. Dass Fenster und Tür auch zu Bezugspunkten anderer Menschen werden können, ohne sich zu bewegen, genügt als Vereinfachung.",
+   "reduktion": "Ausgewählt sind nur vier Lagewörter, eine Vierteldrehung und vier Zeichen im Raum. Himmelsrichtungen, Kompass, Sonne und Plan bleiben weg. „Das Fenster bleibt“ gilt für den Platz im Raum. Dass es auch dann links oder rechts sein kann, je nachdem, wie jemand steht, ist gerade der Inhalt der Stunde.",
    "lernaufgabe": "„Dreh dich. Was ist jetzt hinter dir, und was ist noch an seinem Platz?“ Die Frage lässt jedes Kind am eigenen Körper prüfen und führt über das Vergleichen mit dem Partner zu der Einsicht, dass feste Dinge für alle gleich liegen.",
    "methodik": "Zuerst schauen alle in eine Richtung, damit das spätere Durcheinander auffällt. Die Schilder entstehen vor dem Spiel, weil die Kinder sie dann sicher erkennen. Beim Lotsen bleiben die Augen offen, damit nicht Angst, sondern die Ansage über den Weg entscheidet. Die Halbierung in Gehende und Prüfende hält den Raum überschaubar.",
    "diff": "Alle drehen, zeigen und lotsen. Basis: „vor mir“ und „hinter mir“, Lotsen nur mit festen Zeichen. Erweitert: alle vier Lagewörter, Voraussage vor der Drehung, beide Lotsenarten im Vergleich. Die Lehrkraft schaut beim ersten Paardurchgang: Wer zögert, bleibt bei zwei Lagewörtern.",

@@ -13,8 +13,8 @@
     "methode"
    ],
    "quelle": {
-    "id": "th26-we-2",
-    "t": "den Prozess der Papiergewinnung vom Baum zum Papier nachvollziehen und beschreiben"
+    "id": "th26-we-8",
+    "t": "den Prozess der Holzgewinnung vom Baum zum Brett nachvollziehen und beschreiben"
    }
   },
   "kinderziel": "Heute spiele ich, wie aus einem Baum ein Brett wird.",
@@ -54,7 +54,7 @@
     "daw": "praesentieren",
     "diff": {
      "an": true,
-     "basis": "mit dem Satz von der Stationskarte und dem Bild als Stütze",
+     "basis": "mit dem Satz von der Stationskarte und dem Requisit als Stütze",
      "erw": "als Reporterkind mit einer eigenen Frage zu Schutzkleidung oder Abstand"
     }
    },
@@ -114,13 +114,13 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt sechs Kinder als Bäume auf und hängt ihnen Zeichen um: zweimal Strich, zweimal Punkt, zweimal R.\nErzählt: „Försterinnen und Förster malen Zeichen auf die Stämme. Was bedeuten sie?“\nErklärt nacheinander: Strich: wird gefällt. Punkt: darf weiter wachsen. R: hier fahren die großen Maschinen.\nFragt: „Wer darf stehen bleiben? Wer wird zum Brett?“",
-    "kinder": "Raten die Bedeutung.\nSetzen sich die Strich-Bäume hin, die Punkt-Bäume bleiben stehen.\nZeigen beim R mit den Armen die Fahrspur.",
+    "lehrer": "Stellt sechs Kinder als Bäume auf und hängt ihnen Zeichen um: zweimal Strich, zweimal Punkt, zweimal R.\nErzählt: „Försterinnen und Förster malen Zeichen auf die Stämme. Was könnten sie bedeuten?“\nLöst nacheinander auf: Strich: wird gefällt. Punkt: darf weiter wachsen. R: Hier beginnt der Weg für die großen Maschinen.\nSagt: „In anderen Wäldern können die Zeichen anders aussehen.“\nFragt die Zuschauenden: „Welcher Baum wird zum Brett?“ und nennt die Frage der Stunde: „Wie wird aus diesem Baum ein Brett?“",
+    "kinder": "Raten die Bedeutung.\nDie Strich-Bäume setzen sich hin, die Punkt-Bäume bleiben stehen.\nDie R-Bäume strecken die Arme aus und zeigen die Fahrspur.\nDie anderen zeigen auf die Strich-Bäume und vermuten, was mit ihnen geschieht.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Waldzeichen"
+      "name": "Waldzeichen zum Umhängen"
      }
     ],
     "kommentar": "Das Zeichen lässt die Kinder entscheiden. So beginnt der Weg eines Baumes mit einer Frage."
@@ -139,8 +139,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Bildet fünf Gruppen und gibt jeder eine Stationskarte und ein Requisit.\nSagt: „Lest die Karte. Wer seid ihr? Was tut ihr? Baut ein Standbild.“\nGeht herum, liest schwache Sätze mit und fragt: „Womit zeigst du das?“\nBestimmt je Gruppe das Reporterkind und gibt ihm die Fragekarte.",
-    "kinder": "Lesen die zwei Sätze reihum.\nÜben ein eingefrorenes Bild mit Requisit.\nSprechen nacheinander: „Ich bin die Försterin und ich male Zeichen an die Stämme.“",
+    "lehrer": "Bildet fünf Gruppen (vier mit 5 Kindern, eine mit 4) und gibt jeder eine Stationskarte und ein Requisit.\nSagt: „Lest die Karte. Wer seid ihr? Was tut ihr? Baut ein Standbild.“\nGeht herum, liest schwierige Wörter mit und fragt: „Womit zeigt ihr das?“\nBestimmt je Gruppe ein Reporterkind und gibt ihm die Fragekarten.",
+    "kinder": "Lesen den Satz reihum.\nÜben ein eingefrorenes Bild mit Requisit.\nSprechen nacheinander oder gemeinsam: „Ich male Zeichen an die Bäume.“\nDie Reporterkinder lesen ihre Fragen und suchen eine aus.",
     "medien": [
      {
       "typ": "karten",
@@ -148,8 +148,13 @@
       "name": "Stationskarten"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fragekarten für Reporter"
+     },
+     {
       "typ": "frei",
-      "name": "Requisiten: Helm, Seil, Karton-Greifarm, Pappe als Lenkrad, Brettstück"
+      "name": "Requisiten: Pappdose als Farbspray, 2 Helme, Greifarm aus Karton, Lenkrad aus Pappe, Brettstück"
      }
     ],
     "kommentar": "Die zwei Sätze liefern den Inhalt, das Standbild die eigene Entscheidung. Auch wer wenig spricht, hat eine Aufgabe.",
@@ -169,7 +174,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Als Reporterkind: die Fragekarte lesen und eine eigene Frage zu Schutzkleidung oder Abstand überlegen. Im Standbild steht das Kind mit seiner Gruppe."
+      "t": "Als Reporterkind eine Fragekarte lesen und eine eigene Frage zu Schutzkleidung oder Abstand überlegen. Im Standbild steht das Kind mit seiner Gruppe."
      }
     ]
    },
@@ -189,11 +194,11 @@
      3
     ],
     "lehrer": "Führt die Gruppen in den Flur: „Stellt euch so auf, dass der Baum zum Brett werden kann.“\nLässt die Gruppen reden, ohne zu helfen. Fragt: „Kann der Lastwagen fahren, bevor der Baum gefällt ist?“\nGibt zum Schluss die Richtung an: „Nun wandert der Stamm.“",
-    "kinder": "Verhandeln und stellen sich in die Reihe Försterin, Forstwirte, Rückezug, Lastwagen, Sägewerk.\nBegründen: „Zuerst muss der Baum ausgesucht werden.“\nBleiben an ihren Plätzen stehen.",
+    "kinder": "Verhandeln und stellen sich in die Reihe Försterin, Forstwirte, Rückezug, Lastwagen, Sägewerk.\nBegründen: „Zuerst muss der Baum ausgesucht werden.“ „Der Lastwagen kann erst fahren, wenn die Stämme am Weg liegen.“\nBleiben an ihren Plätzen stehen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Papprolle als Stamm, Brettstück, freier Flur"
+      "name": "Papprolle als Stamm, freier Flur"
      },
      {
       "typ": "karten",
@@ -218,8 +223,8 @@
      2,
      3
     ],
-    "lehrer": "Schickt den Stamm los: Jede Station zeigt ihr Standbild, spricht den Satz und gibt den Stamm weiter.\nDie Reporterkinder befragen danach die nächste Station. Die Lehrkraft stoppt nach jeder Station und fragt die Zuschauenden: „Was kommt jetzt?“\nLässt beim Sägewerk das Brett hochhalten.",
-    "kinder": "Zeigen nacheinander ihre Standbilder, sagen den Satz und reichen die Papprolle weiter.\nReporterkinder fragen: „Warum trägst du Schutzkleidung?“ „Warum muss man Abstand halten?“\nRufen das nächste Glied der Kette.",
+    "lehrer": "Schickt den Stamm los: Jede Station zeigt ihr Standbild, spricht den Satz und bekommt eine Reporterfrage von der Gruppe davor.\nStoppt nach jeder Station und fragt die Zuschauenden: „Was kommt jetzt?“\nErgänzt beim Holzstapel am Weg das Wort Holzpolter.\nLässt beim Sägewerk das Brett hochhalten.",
+    "kinder": "Zeigen nacheinander ihre Standbilder, sagen den Satz und reichen die Papprolle weiter.\nReporterkinder fragen: „Warum trägst du Schutzkleidung?“ „Warum muss man Abstand halten?“\nDie befragten Kinder antworten: „Weil die Arbeit gefährlich ist.“\nDie anderen rufen die nächste Station.",
     "medien": [
      {
       "typ": "frei",
@@ -231,7 +236,7 @@
       "name": "Fragekarten für Reporter"
      }
     ],
-    "kommentar": "Jede Station wird zweimal gebraucht: beim Zeigen und beim Antworten. Die Fragen holen die Gefahren ins Gespräch."
+    "kommentar": "Jede Station wird zweimal gebraucht: beim Zeigen und beim Antworten. Die Zuschauenden sagen die nächste Station voraus und üben so die Folge, ohne selbst zu spielen."
    },
    {
     "phase": "Unser Stoppschild",
@@ -248,12 +253,12 @@
     "tz": [
      4
     ],
-    "lehrer": "Erzählt: „Am Waldweg liegt ein großer Holzstapel, er heißt Holzpolter. Ein Kind will hinaufklettern.“\nFragt: „Was kann passieren?“ Sammelt: Stämme rollen, man fällt, man wird eingeklemmt.\nSagt: „Gesperrte Waldflächen dürfen nicht betreten werden. Gestaltet ein Schild, das jeder versteht.“\nHängt am Ende die Schilder nebeneinander.",
-    "kinder": "Nennen Gefahren.\nMalen ein Stoppschild mit Zeichen und kurzem Wort, zum Beispiel „Nicht klettern!“.\nZeigen ihr Schild dem Nachbarkind und fragen: „Verstehst du es ohne Worte?“",
+    "lehrer": "Erinnert an den Holzstapel am Weg, den Holzpolter: „Ein Kind will hinaufklettern.“\nFragt: „Was kann passieren?“ Sammelt: Stämme rollen, man fällt, man wird eingeklemmt.\nSagt: „Auf Holzstapel klettern ist verboten, es ist lebensgefährlich. Gestaltet ein Schild, das jeder versteht.“\nLegt die Warnwörter auf die Tische.\nHängt am Ende alle Schilder nebeneinander und lässt die Kinder daran vorbeigehen.",
+    "kinder": "Nennen Gefahren.\nMalen ein Warnschild mit Zeichen und kurzem Wort, zum Beispiel „Nicht klettern!“.\nZeigen es dem Nachbarkind, ohne etwas zu sagen: „Wovor warnt mein Schild?“\nVerbessern, was nicht verstanden wurde.\nGehen an allen Schildern vorbei und zeigen auf eines, das sie sofort verstehen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind 1 A4-Blatt, roter Stift, Filzstifte"
+      "name": "je Kind 1 A4-Blatt, roter Stift, Filzstifte; 8 Blätter mit vorgezeichnetem Achteck"
      },
      {
       "typ": "karten",
@@ -267,14 +272,14 @@
      "Gestalte ein Schild, das vor dem Holzstapel warnt.",
      "Allein, dann Probe zu zweit",
      "Warnwörter, vorgezeichnetes Achteck",
-     "Fertig, wenn Zeichen und Wort gut zu lesen sind.",
+     "Fertig, wenn Zeichen und Wort gut zu erkennen sind.",
      "Nachbarkind sagt, wovor das Schild warnt.",
-     "Stoppschild"
+     "Warnschild"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Auf dem vorgezeichneten Achteck STOPP schreiben, rot anmalen und eine kleine Figur am Stapel zeichnen."
+      "t": "Auf dem vorgezeichneten Achteck STOPP schreiben, rot anmalen und eine kleine Figur am Holzstapel zeichnen."
      },
      {
       "n": "Erweitert",
@@ -298,7 +303,7 @@
      3,
      4
     ],
-    "lehrer": "Legt die fünf Stationskarten ungeordnet in die Mitte und lässt ein Kind sie nacheinander legen.\nFragt: „Welche Arbeit war dir neu?“\nFragt: „Was sagst du, wenn jemand auf den Holzstapel klettern will?“",
+    "lehrer": "Legt die fünf Stationskarten ungeordnet in die Mitte und lässt fünf Kinder sie nacheinander legen.\nFragt: „Welche Arbeit war dir neu?“\nZeigt auf den Anfang: „Wie wird aus dem Baum ein Brett?“\nFragt: „Was sagst du, wenn jemand auf den Holzstapel klettern will?“",
     "kinder": "Ordnen die Karten und erzählen den Weg in einem Satz je Station.\nAntworten: „Geh runter, die Stämme können rollen.“\nZeigen mit Smileys, wie gut sie den Weg erklären können.",
     "medien": [
      {
@@ -310,8 +315,8 @@
     "kommentar": "Das Legen der Karten sichert die Folge noch einmal ohne Körper. Die Warnung bleibt als Satz im Kopf."
    }
   ],
-  "material": "Zeichenschilder an Schnur (6), Requisiten: 2 Helme, 1 Seil, Karton-Greifarm, 1 Lenkrad aus Pappe, 1 Brettstück, 1 lange Papprolle als Stamm\nJe Kind: A4-Blatt, roter Buntstift, Filzstifte; 8 Blätter mit vorgezeichnetem Achteck\nFreier Flur oder Klassenraum mit breiter Gasse",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Vor dem Brett stehen mehrere Arbeiten in fester Folge, jede hat eigene Menschen und Gefahren.\n– Es wird nicht gesägt. Die Stationen werden gespielt.\n– Harvester und Motorsäge: Große Maschinen übernehmen heute oft das Fällen. Wer will, erwähnt das in der Station Forstwirte.\nDifferenzierung\n– Basis: ein Satz mit Karte, vorgezeichnetes Schild.\n– Erweitert: Reporterfrage, Warnsatz mit „weil“. Reporterkinder spielen in ihrer Gruppe mit.\nSicherheit\n– Seil nur in der Hand, nie um den Hals oder Körper. Im Flur langsam gehen, Fluchtwege freihalten.\nBeim Waldbesuch\n– Waldzeichen unterscheiden sich von Wald zu Wald. Die örtlichen Zeichen beim Forstamt erfragen.\nWenn die Zeit knapp wird\n– Beim Stoppschild nur Zeichen und Wort, die Probe entfällt.\nPlan B ohne Flur\n– Die Wegekette steht im Klassenraum entlang der Wand.",
+  "material": "Requisiten: 1 Pappdose als Farbspray, 2 Helme, 1 Greifarm aus Karton, 1 Lenkrad aus Pappe, 1 Brettstück, 1 lange Papprolle als Stamm\nSchnur für 6 Waldzeichen\nJe Kind: 1 A4-Blatt, roter Buntstift, Filzstifte; 8 Blätter mit vorgezeichnetem Achteck\nFreier Flur oder Klassenraum mit breiter Gasse",
+  "notizen": "Sicherheit\n– Es wird nicht gesägt, die Stationen werden nur gespielt.\n– Schnüre der Waldzeichen locker und reißbar, etwa mit Klebestreifen verbunden.\n– Im Flur langsam gehen, Fluchtwege freihalten.\nErwartete Ergebnisse\n– Reihenfolge: aussuchen und markieren, fällen, an den Weg bringen, zum Sägewerk fahren, sägen.\nBeim Waldbesuch\n– Waldzeichen unterscheiden sich von Wald zu Wald. Beim Forstamt fragen.\n– Heute übernehmen oft Holzerntemaschinen das Fällen. Wer will, erwähnt das bei den Forstwirten.\nPlan B\n– Ohne Flur steht die Wegekette an der Klassenwand.\n– Zeit knapp: beim Schild nur Zeichen und Wort.",
   "sachanalyse": "Der Weg des Holzes\n– Forstleute wählen aus und markieren, welche Bäume entnommen werden [[wf 84]]\n– Forstwirtinnen und Forstwirte fällen Bäume, pflanzen junge Bäume und kümmern sich um Waldwege [[wf 77]]\n– Ein Rückezug bringt das Holz an den Waldweg und stapelt es dort zum Holzpolter [[wf 84]]\n– Lastwagen holen das Holz am Waldweg ab und fahren es ins Sägewerk [[wf 84]]\n– Im Sägewerk vermessen Computer den Stamm, dann wird er nach Kundenwunsch eingeschnitten [[wb 38]]\nMenschen und Zeichen\n– Försterinnen und Förster leiten die Waldarbeit und wählen die Bäume aus [[wf 76]]\n– Die Zeichen sind nicht überall gleich, häufig bedeutet ein senkrechter Strich Fällen und ein Punkt Zukunftsbaum [[wf 23]]\n– Ein R steht für die Rückegasse, dort fahren die schweren Fahrzeuge [[wf 23]]\nGefahren\n– Waldarbeit ist gefährlich, Schutzkleidung ist Pflicht [[wf 77]]\n– Gesperrte Waldflächen dürfen nicht betreten werden, auf Holzpoltern zu klettern ist lebensgefährlich [[wf 84]]",
   "lernvoraussetzungen": "Die Kinder kennen den Wald vom Spazierengehen und Schilder aus dem Verkehr. Sie lesen kurze Sätze. Standbilder haben manche schon gebaut.",
   "lv": {
@@ -387,7 +392,7 @@
     "tage": 2
    },
    {
-    "t": "Stations-, Zeichen- und Fragekarten drucken, Zeichen mit Schnur versehen, Achtecke vorzeichnen",
+    "t": "Karten drucken, Waldzeichen mit Schnur versehen, 8 Achtecke vorzeichnen",
     "tage": 1
    }
   ],
@@ -401,28 +406,23 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Försterin oder Förster: Ich wähle die Bäume aus. Ich male Zeichen an die Stämme.",
-      "r": "",
-      "bild": "zeichen:schauen"
+      "v": "Försterin: Ich male Zeichen an die Bäume.",
+      "bild": "zeichen:malen"
      },
      {
-      "v": "Forstwirte: Wir fällen den Baum mit der Motorsäge. Wir tragen Schutzkleidung.",
-      "r": "",
+      "v": "Forstwirte: Wir fällen den Baum.",
       "bild": "zeichen:bauen"
      },
      {
-      "v": "Rückezug: Ich bringe die Stämme an den Waldweg. Dort staple ich sie.",
-      "r": "",
+      "v": "Rückezug: Ich bringe Stämme zum Weg.",
       "bild": "zeichen:holen"
      },
      {
-      "v": "Lastwagen: Ich hole die Stämme am Waldweg ab. Ich fahre sie zum Sägewerk.",
-      "r": "",
-      "bild": "zeichen:tauschen"
+      "v": "Lastwagen: Ich fahre Stämme zum Werk.",
+      "bild": "zeichen:pfeil"
      },
      {
-      "v": "Sägewerk: Ein Computer misst den Stamm. Dann sägen wir ihn zu Brettern.",
-      "r": "",
+      "v": "Sägewerk: Wir sägen Bretter.",
       "bild": "zeichen:schneiden"
      }
     ]
@@ -436,19 +436,16 @@
     "saetze": 2,
     "liste": [
      {
-      "v": "I   wird gefällt",
-      "r": "",
-      "bild": ""
+      "v": "wird gefällt",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20130%22%20width%3D%22200%22%20height%3D%22130%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%3E%3Cpath%20d%3D%22M60%205V125M140%205V125%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%226%22/%3E%3Crect%20x%3D%2263%22%20y%3D%225%22%20width%3D%2274%22%20height%3D%22120%22%20fill%3D%22%23e3c9a1%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M100%2030V100%22%20stroke%3D%22%23e8590c%22%20stroke-width%3D%2216%22/%3E%3C/svg%3E"
      },
      {
-      "v": "●   darf weiter wachsen",
-      "r": "",
-      "bild": ""
+      "v": "darf wachsen",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20130%22%20width%3D%22200%22%20height%3D%22130%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%3E%3Cpath%20d%3D%22M60%205V125M140%205V125%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%226%22/%3E%3Crect%20x%3D%2263%22%20y%3D%225%22%20width%3D%2274%22%20height%3D%22120%22%20fill%3D%22%23e3c9a1%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%2265%22%20r%3D%2222%22%20fill%3D%22%23e8590c%22%20stroke%3D%22none%22/%3E%3C/svg%3E"
      },
      {
-      "v": "R   Weg für die Maschinen",
-      "r": "",
-      "bild": ""
+      "v": "Maschinenweg",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20130%22%20width%3D%22200%22%20height%3D%22130%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%3E%3Cpath%20d%3D%22M60%205V125M140%205V125%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%226%22/%3E%3Crect%20x%3D%2263%22%20y%3D%225%22%20width%3D%2274%22%20height%3D%22120%22%20fill%3D%22%23e3c9a1%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M82%20105V30h20a20%2020%200%20010%2040H82M102%2070l20%2035%22%20stroke%3D%22%23e8590c%22%20stroke-width%3D%2212%22/%3E%3C/svg%3E"
      }
     ]
    },
@@ -458,22 +455,19 @@
     "art": "karten",
     "gr": "mittel",
     "stufe": "erw",
-    "saetze": 2,
+    "saetze": 5,
     "liste": [
      {
-      "v": "Warum trägst du Schutzkleidung?",
-      "r": "",
-      "bild": "zeichen:sprechen"
+      "v": "Warum trägst du Schutz?",
+      "bild": "zeichen:fragen"
      },
      {
-      "v": "Warum muss man bei dir Abstand halten?",
-      "r": "",
-      "bild": "zeichen:sprechen"
+      "v": "Warum muss man Abstand halten?",
+      "bild": "zeichen:fragen"
      },
      {
-      "v": "Was passiert mit dem Stamm als Nächstes?",
-      "r": "",
-      "bild": "zeichen:sprechen"
+      "v": "Was passiert mit dem Stamm?",
+      "bild": "zeichen:fragen"
      }
     ]
    },
@@ -507,7 +501,43 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine Station streikt",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Think-Pair-Share",
+    "Kreisgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Nimmt eine Stationskarte aus der gelegten Reihe und dreht sie um: „Der Rückezug ist kaputt. Was passiert jetzt mit den Stämmen? Wer muss warten?“\nWiederholt es mit dem Lastwagen oder dem Sägewerk.",
+   "kinder": "Flüstern zu zweit und antworten: „Die Stämme bleiben im Wald liegen. Der Lastwagen kann sie nicht holen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Stationskarten"
+    }
+   ],
+   "kommentar": "Wer erklären kann, was ohne eine Station geschieht, hat die Folge als Abhängigkeit begriffen und nicht nur auswendig gereiht. Lohnt sich, wenn die Schilder früh hängen."
+  },
+  "dida": {
+   "exemplar": "Der Weg vom markierten Baum zum Brett steht dafür, dass hinter einem alltäglichen Ding eine Kette von Arbeiten steckt, die aufeinander angewiesen sind. Holz eignet sich dafür, weil sich jede Station mit dem Körper zeigen lässt.",
+   "gegenwart": "Kinder sehen beim Spazierengehen bunte Zeichen an Stämmen, Holzstapel am Weg und Lastwagen mit langem Holz. Die Stapel laden zum Klettern ein, und die Zeichen wirken wie Gekritzel.",
+   "zukunft": "Später werden Holzarten und Holzwerkstoffe unterschieden und auch der Weg vom Baum zum Papier verfolgt. Die Frage, wer vor uns an einem Produkt gearbeitet hat und in welcher Folge, lässt sich auf Milch, Brot oder Kleidung übertragen.",
+   "struktur": "Jede Station braucht das Ergebnis der vorigen: Ohne Auswahl wird nicht gefällt, ohne Rückezug erreicht der Lastwagen die Stämme nicht, ohne Transport gibt es im Sägewerk nichts zu sägen. An jeder Station arbeiten Menschen mit eigenen Aufgaben und Gefahren.",
+   "zugang": "Als Kinderbäume mit Zeichen um den Hals sind die Kinder selbst betroffen: Stehen bleiben oder hinsetzen. Aus dieser Entscheidung entsteht die Frage, was mit dem gefällten Baum weiter geschieht.",
+   "reduktion": "Aus der Waldarbeit sind fünf Stationen ausgewählt. Pflanzen, Pflege, Trocknen und Verkauf bleiben weg, ebenso die Technik der Maschinen. Die Zeichen werden als häufige, nicht als überall gültige vorgestellt, weil sie sich von Region zu Region unterscheiden.",
+   "methodik": "Standbilder verlangen, eine Tätigkeit auf eine Haltung zu verdichten, und bleiben lange genug stehen, um betrachtet zu werden. Die Reihenfolge wird nicht gezeigt, sondern im Flur von den Gruppen ausgehandelt. Ein Bilderbogen zum Nummerieren wäre schneller, zeigte aber nicht, warum eine Station vor der anderen kommen muss. Das Warnschild steht am Ende, weil die Kinder den Holzstapel dann aus der Kette kennen.",
+   "diff": "Alle stellen eine Station dar, ordnen die Kette und gestalten ein Schild. Basis stützt sich auf Satz, Requisit und vorgezeichnetes Achteck. Erweitert übernimmt die Reporterrolle und schreibt einen Warnsatz mit „weil“. Die Lehrkraft gibt die Fragekarten an ein Kind, das den Stationssatz beim ersten Lesen flüssig schafft.",
+   "schwierig": "Gruppen wollen den Ablauf spielen statt stillzustehen: ein Klatschen als Zeichen zum Einfrieren vereinbaren. Beim Ordnen setzen sich laute Kinder durch: jede Gruppe darf erst sprechen, wenn sie den Stamm in der Hand hat. „Bäume fällen ist immer schlecht“: auf die Punkt-Bäume zeigen und sagen, dass nicht mehr Holz entnommen werden soll, als nachwächst."
+  }
  },
  "blaetter": []
 }

@@ -142,7 +142,7 @@
      1
     ],
     "lehrer": "Zeigt die vier Spielkarten und teilt sechs Gruppen ein: Fangen 1, Kegeln 2, Ballzuwerfen 2, Koffer packen 1.\nGibt die Figurenkarten so aus: Fangen Tom, Kegeln Noor und Tom, Ballzuwerfen Noor und Jule, Koffer packen Ela.\nErinnert: „Beim Fangen wird nur gegangen.“\nFragt nach zwei Minuten: „Wo käme eure Figur nicht mit? Zeigt auf die Regel.“",
-    "kinder": "Lesen ihre Spielkarte.\nLesen die Figurenkarte vor.\nSpielen eine Runde nach der alten Regel.\nAntworten etwa „Beim Kegeln kann Noor nicht weit genug werfen.“",
+    "kinder": "Lesen ihre Spielkarte.\nLesen die Figurenkarte vor.\nSpielen eine Runde nach der alten Regel.\nAntworten etwa: „Beim Ballzuwerfen scheidet Jule aus, weil sie den Ball spät sieht.“",
     "medien": [
      {
       "typ": "karten",
@@ -199,12 +199,17 @@
      },
      {
       "typ": "karten",
+      "ref": "k7",
+      "name": "Zwei Prüffragen an der Tafel"
+     },
+     {
+      "typ": "karten",
       "ref": "k4",
       "name": "Figurenkarten"
      },
      {
       "typ": "frei",
-      "name": "Stuhl, Pappe als Rampe, Klebeband"
+      "name": "1 Stuhl, Pappe als Rampe, Klebeband"
      }
     ],
     "kommentar": "Wer die Regel selbst ändert und testet, erlebt Mitbestimmung. Der Figurenanwalt sorgt dafür, dass die Figur beim Testen nicht vergessen wird.",
@@ -292,7 +297,7 @@
      4,
      3
     ],
-    "lehrer": "Lässt jede Gruppe ihre Karte in einem Satz vorstellen.\nFragt: „Welche Regel hilft mehreren Figuren auf einmal?“\nFragt: „Wer darf beim Ändern einer Spielregel mitreden?“\nDaumenprobe: „Ich kann eine Regel ändern, damit alle mitspielen.“\nLegt die Karten in eine Kiste: „Die nächste Pause probiert ihr eine Regel aus.“",
+    "lehrer": "Lässt jede Gruppe ihre Karte in einem Satz vorstellen.\nFragt: „Welche Regel hilft mehreren Figuren auf einmal?“\nFragt: „Wer darf beim Ändern einer Spielregel mitreden?“\nDaumenprobe: „Ich kann eine Regel ändern, damit alle mitspielen.“\nLegt die Karten in eine Kiste: „In der nächsten Pause probiert ihr eine Regel aus.“",
     "kinder": "Stellen ihre Regel vor.\nVergleichen und nennen Beispiele wie „Nur gehen“.\nAntworten „Alle, die mitspielen.“\nZeigen mit dem Daumen.\nFreuen sich auf die Pause.",
     "medien": [
      {
@@ -303,8 +308,8 @@
     "kommentar": "Der Vergleich zeigt, dass manche Änderungen vielen helfen. Die Kartei verbindet die Stunde mit der echten Pause."
    }
   ],
-  "material": "2 Kegelspiele aus Plastik mit weichen Bällen, 2 weiche Bälle\n1 Stuhl, 2 Stück Pappe für eine Rampe, Klebeband\nRaum mit Platz: Aula, Turnhalle oder Schulhof",
-  "notizen": "Didaktischer Schwerpunkt\n– Alle Kinder haben das Recht zu spielen. Regeln kann man ändern, Kinder dürfen dabei mitbestimmen.\n– Kein Kind spielt eine Behinderung nach. Die Figur liegt als Karte bei der Gruppe.\nDifferenzierung\n– Basis: zwei Änderungen zur Wahl, Prüffragen.\n– Erweitert: eigene Änderung für alle vier Figuren, Begründung mit einem Recht.\nSicherheit\n– Fangen nur im Gehen, weiche Bälle, genug Abstand zwischen den Gruppen.\nFrühe Kinder\n– Legen eine zweite Figurenkarte dazu und prüfen, ob die neue Regel auch für sie passt.\nWenn die Zeit knapp wird\n– Karteikarte nur mit Satz, Malen später.",
+  "material": "2 Kegelspiele aus Plastik mit weichen Bällen, 2 weiche Bälle\n1 Stuhl, 2 Stück Pappe für eine Rampe, Klebeband\n6 Stifte, 1 Kiste für die Kartei\nRaum mit Platz: Aula, Turnhalle oder Schulhof",
+  "notizen": "Plan B\n– Zeit knapp: Karteikarte nur mit Satz, Malen später.\n– Kein Platz für Fangen: stattdessen ein zweites Ballzuwerfen.\nErwartete Ergebnisse\n– Fangen: Alle gehen, ein Ruheplatz. Kegeln: Strich näher oder Rampe. Ballzuwerfen: rollen, Namen rufen. Koffer packen: Geste oder Bild dazu.\n– Manche Regel hilft mehreren Figuren, etwa „Alle gehen nur“.\nSicherheit und Organisation\n– Fangen nur im Gehen, weiche Bälle, Abstand zwischen den Spielfeldern.\n– Sechs Gruppen: Fangen 1, Kegeln 2, Ballzuwerfen 2, Koffer packen 1.\nSensibel umgehen\n– Kein Kind spielt eine Behinderung nach. Die Figur liegt als Karte bei der Gruppe.\n– Die Figuren sind erfunden. Ähnelt ein Kind einer Figur, wird es nicht darauf angesprochen oder als Beispiel benutzt.",
   "sachanalyse": "Die Rechte hinter dem Spiel\n– Alle Kinder haben die gleichen Rechte, kein Kind darf benachteiligt werden [[mkr 2]]\n– Kinder haben das Recht, zu spielen und sich zu erholen [[mkr 2]]\n– Kinder dürfen bei allem, was sie betrifft, mitbestimmen und sagen, was sie denken [[mkr 2]]\n– Kinder mit Behinderung haben das Recht auf besondere Fürsorge, damit sie aktiv am Leben teilnehmen können [[mkr 2]]\nRechte im Alltag\n– Kinderrechte wirken erst, wenn sie selbstverständlich zum Alltag gehören [[mkr 4]]\n– Erwachsene sind dafür verantwortlich, dass Kinder ihre Rechte kennen und leben können [[mkr 2]]\nGerechtigkeit\n– Schon kleine Kinder haben ein Gefühl dafür, was gerecht ist [[biethand18 284]]\n– Befragte Kinder von 6 bis 11 Jahren wollten meist gleich viel für alle, oft aber nur auf Gegenseitigkeit [[biethand18 285]]",
   "lernvoraussetzungen": "Die Kinder kennen die Spiele Fangen und Kegeln und lesen kurze Sätze. Sie können in der Gruppe eine Regel besprechen.",
   "lv": {
@@ -523,18 +528,77 @@
     "id": "k6",
     "name": "Karteikarten für die Spielekartei",
     "art": "karten",
-    "gr": "mittel",
+    "gr": "gross",
     "stufe": "",
     "saetze": 6,
     "liste": [
      {
-      "v": "Damit ____ mitspielen kann,",
+      "v": "Damit … mitspielen kann,",
       "r": "",
       "bild": "malen"
      }
     ]
+   },
+   {
+    "id": "k7",
+    "name": "Prüffragen an der Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Macht es allen Spaß?",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "Kann die Figur mitmachen?",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Versteht die Nachbargruppe unsere Karte?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "im Schulhaus",
+   "methoden": [
+    "Lernspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Lässt zwei Gruppen ihre Karteikarten tauschen: „Spielt nur nach dem, was auf der Karte steht. Fragt nicht nach.“\nFragt danach: „Was fehlte auf der Karte? Passt die Regel auch zu eurer Figur?“",
+   "kinder": "Lesen die fremde Karte, spielen eine Runde und prüfen mit ihrer Figurenkarte.\nSagen: „Da steht nicht, wo der neue Strich ist.“\nDie Autoren ergänzen den Satz.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Karteikarten und die Spielsachen der Gruppen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Karten früh fertig sind. Fremde Leser zeigen, ob die Regel für andere verständlich ist und mehr als einer Figur hilft. Das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "Vier bekannte Spiele stehen für jede gemeinsame Tätigkeit, die durch eine Regel jemanden draußen lässt. Das Muster ist immer gleich: merken, wo es hakt, die Regel ändern, ausprobieren. Weil die Kinder die Spiele können, bleibt der Kopf frei für dieses Muster.",
+   "gegenwart": "In jeder Pause entscheiden Zweitklässler, wer mitspielen darf, und erleben „Du kannst das nicht“ selbst oder bei anderen. Eine Regel zu ändern, haben viele schon getan, ohne darüber zu sprechen. Die Kartei macht daraus etwas, das morgen benutzt werden kann.",
+   "zukunft": "Regeln als veränderbar zu sehen, ist die Voraussetzung für Klassenrat und Absprachen in Gruppen. Später lässt sich daran anknüpfen, dass auch Gesetze und Gebäude so gestaltet werden können, dass mehr Menschen teilhaben.",
+   "struktur": "Ob jemand mitspielen kann, hängt nicht nur vom Kind ab, sondern von der Regel. Eine Regel legt fest, was man können muss: rennen, weit werfen, schnell sehen, Deutsch sprechen. Ändert man diese Anforderung, ändert sich, wer dabei ist. Spaß für alle bleibt die Probe.",
+   "zugang": "Vier erfundene Kinder schauen beim Fangen zu. Die Frage „Haben sie einfach Pech?“ reizt zum Widerspruch. Beim Spielen nach alter Regel wird die schwierige Stelle am eigenen Tun sichtbar, ohne dass jemand eine Einschränkung nachahmt.",
+   "bildung": "Die Kinder erfahren, dass ein Recht zu spielen erst gilt, wenn das Spiel es zulässt, und dass sie selbst daran etwas ändern dürfen. Ziel ist Rücksicht, die nicht Mitleid ist, sondern eine bessere Regel sucht.",
+   "reduktion": "Vom Recht auf Spiel und auf Mitbestimmung wird nur genutzt, was eine Spielregel betrifft. Ausgleich wird nicht als Begriff eingeführt. Die Figurenkarten nennen je ein Merkmal. Das verkürzt, was Menschen ausmacht, hält die Suche nach der Regel aber überschaubar.",
+   "lernaufgabe": "„Ändert genau eine Regel so, dass eure Figur mitmachen kann und es allen Spaß macht.“ Die Aufgabe ist am Spiel selbst prüfbar. „Genau eine“ zwingt dazu, die Stelle zu finden, die ausschließt, statt das Spiel neu zu erfinden.",
+   "methodik": "Die alte Regel wird zuerst gespielt, damit die Änderung ein wirkliches Problem löst. Testen folgt sofort, weil erst das Spiel zeigt, ob der Einfall trägt. Ein Gespräch im Kreis allein bliebe bei „Man muss nett sein“. Der Figurenanwalt hält die betroffene Figur im Blick.",
+   "diff": "Alle spielen, ändern, testen und schreiben eine Karte. Basis: wählt aus zwei Änderungskarten. Erweitert: eigene Änderung, die allen vier Figuren hilft. Die Lehrkraft entscheidet nach zwei Minuten Umbauzeit: Wer noch keinen Einfall hat, bekommt die Karten.",
+   "schwierig": "Die Gruppe schließt die Figur in eine Sonderrolle wie Schiedsrichter aus: fragen, ob sie so mitspielt. Kinder ändern mehrere Regeln zugleich: auf eine zurückgehen und testen. Das Spiel macht dann keinen Spaß: gemeinsam fragen, was gefehlt hat, und nachbessern.",
+   "momente": "Beim alten Spiel: Zeigt das Kind auf die Regel oder auf die Figur als Ursache? Beim Testen: Fragt es von sich aus, ob die Figur mitmachen kann? Auf der Karte: Steht hinter „Damit“ eine Änderung, die wirklich hilft?"
+  }
  },
  "blaetter": []
 }

@@ -140,7 +140,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt jeder Gruppe 3 Schuhe und die Bildkarten gemischt.\nSagt: „Legt die Menschen vom jüngsten zum ältesten. Legt die Schuhe dazu, die passen können.“\nGeht herum und fragt: „Woran erkennt ihr, dass das Kind älter ist?“\nBleibt eine Gruppe beim alten Menschen stecken, fragt sie: „Was hat er in der Hand?“",
+    "lehrer": "Gibt jeder Gruppe 3 Schuhe und die Bildkarten gemischt.\nSagt: „Legt die Menschen vom jüngsten zum ältesten. Legt die Schuhe dazu, die passen können. Ein Schuh darf auch zwischen zwei Bildern liegen.“\nGeht herum und fragt: „Woran erkennt ihr, dass das Kind älter ist?“\nBleibt eine Gruppe beim sehr alten Menschen stecken, fragt sie: „Was hat er in der Hand?“",
     "kinder": "Legen die Karten in eine Reihe und ordnen die Schuhe zu.\nBegründen: „Das Kind geht schon zur Schule, es hat einen Ranzen.“\nEntdecken: Der Schuh des alten Menschen ist nicht größer als der des Erwachsenen.",
     "medien": [
      {
@@ -224,7 +224,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Legt mit Kreppband sechs Stufen auf den Boden. Jede Gruppe stellt ihr Bild und einen Schuh auf ihre Stufe.\nZeigt auf zwei Stufen und fragt: „Was kann der Mensch hier, was er dort noch nicht konnte?“\nFragt: „Was bleibt gleich?“\nFotografiert die fertige Treppe.",
+    "lehrer": "Legt mit Kreppband sechs Stufen auf den Boden. Jede Gruppe stellt das Bild aus ihrem Standbild und einen passenden Schuh auf die Stufe mit dem gleichen Schild.\nZeigt auf zwei Stufen und fragt: „Was kann der Mensch hier, was er dort noch nicht konnte?“\nFragt: „Was bleibt gleich?“\nFotografiert die fertige Treppe.",
     "kinder": "Stellen Bild und Schuh auf die Stufe.\nAntworten: „Das Schulkind kann lesen, das Baby nicht.“\nSagen: „Der Mensch bleibt derselbe, er hat noch seinen Namen.“",
     "medien": [
      {
@@ -277,7 +277,7 @@
   ],
   "sachanalyse": "Wachsen und sich verändern\n– Alle Lebewesen wachsen und verändern sich [[taenzer14 109]]\n– Am Körper erleben Kinder das an Größe, Gewicht, Haaren und Zähnen und daran, was sie als Baby noch nicht konnten [[taenzer14 108, 120–121]]\n– Die Zeit der Pubertät beginnt im Durchschnitt bei Mädchen um das 9., bei Jungen um das 11. Lebensjahr, das ist für diese Stunde nur Hintergrund [[iqpu]]\n– Nicht jedes Kind ist zur selben Zeit so weit, manche früher und manche später [[iqpu]]\nWas Kinder mitbringen und brauchen\n– Schon Erstklässler haben sehr unterschiedliche Vorstellungen davon, wie Kinder entstehen und sich entwickeln [[bietenhard18 76]]\n– Regeln wie zuhören, niemanden auslachen und Persönliches nicht weitersagen gehören vor das erste Gespräch [[bzgm29 11]]\n– Ein Faltbuch zur Babyzeit zeigt Kindern, wie verschieden sich Menschen entwickeln [[bzgm29 21]]\n– In Thüringen gehört Sexualerziehung zu den Aufgaben der Schule, Eltern werden über Ziel, Inhalt und Formen unterrichtet [[thschg 46]]",
   "material": "1 Babysocke, 1 großer Arbeitsschuh\nJe Gruppe (6 Gruppen) 3 Schuhe in drei Größen (Baby, Kind, Erwachsene), zusammen 18, mitgebracht oder geliehen\nKreppband für die 6 Stufen, Kamera oder Tablet",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Menschen wachsen und verändern sich vom Baby bis ins Alter, jeder auf seine Weise. Die Pubertät und Körperbegriffe sind noch nicht Thema.\n– Kein Kind wird gemessen, gewogen oder mit anderen verglichen. Verglichen werden nur Schuhe, Bilder und Figuren.\n– Fragt ein Kind nach Babys im Bauch oder nach Geschlechtsmerkmalen, sachlich und kurz antworten und eine spätere Zeit ankündigen.\nDifferenzierung\n– Basis: drei Karten, drei Schuhe, Haltung nachmachen.\n– Erweitert: sechs Karten mit Begründung, Sätze als Figur, die Frage nach Größe und Alter.\n– Alle legen, stellen und spielen mit.\nWenn die Zeit knapp wird\n– Nur drei Gruppen zeigen Standbilder, die anderen beim nächsten Mal.",
+  "notizen": "Plan B\n– Schuhe fehlen: je Gruppe drei verschieden lange Papierfüße aus Karton nehmen.\n– Die Zeit wird knapp: Nur drei Gruppen zeigen ihr Standbild, die anderen beim nächsten Mal.\nErwartete Ergebnisse\n– Reihe: Baby, Kindergartenkind, Schulkind, Jugendliche, Erwachsene, sehr alte Person. Der Schuh wächst bis zum Erwachsenen und bleibt dann etwa gleich.\nSicherheit und Schutz\n– Kein Kind wird gemessen, gewogen oder verglichen. Verglichen werden nur Schuhe, Bilder und Figuren.\n– Fragt ein Kind nach Babys im Bauch oder Geschlechtsmerkmalen, kurz und sachlich antworten und eine spätere Stunde ankündigen.\n– Beim Standbild niemanden anfassen, sicher stehen.\nOrganisation\n– Saubere Schuhe nur anfassen, nicht anziehen. Danach Hände waschen.",
   "lernvoraussetzungen": "Die Kinder kennen aus der Familie Menschen verschiedenen Alters. Bilder beschreiben und etwas nach Größe ordnen gelingt den meisten. Lesen ist nicht nötig.",
   "lv": {
    "vw": [
@@ -440,7 +440,46 @@
    "Der Schüler kann im Standbild mit der Gruppe deutlich eine typische Haltung eines Lebensalters darstellen.",
    "Der Schüler kann an der gelegten Wachstreppe mit einem Beispiel etwas, das ein Mensch in einem höheren Alter besser kann, nennen.",
    "Der Schüler kann am Ende der Stunde in eigenen Worten erklären, dass sich Menschen auch verändern, wenn sie nicht mehr größer werden."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer kann was?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Nennt nacheinander Tätigkeiten: krabbeln, Schleife binden, Auto fahren, Geschichten erzählen, Neues lernen.\nSagt: „Stellt euch in Gedanken auf die Treppe. Zeig mit dem Finger auf alle Stufen, wo ein Mensch das kann.“\nFragt: „Warum zeigt ihr auf mehr als eine Stufe?“",
+   "kinder": "Zeigen auf eine oder mehrere Stufen.\nBegründen: „Neues lernen kann auch die alte Frau.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die gelegte Wachstreppe"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Treppe früh liegt. Die Kinder merken, dass Fähigkeiten nicht nur an eine Stufe gehören und dass man sich auch ohne Größerwerden verändert."
+  },
+  "dida": {
+   "exemplar": "Die Reihe vom Baby bis zur sehr alten Person zeigt an einem Menschenleben, dass Lebewesen sich ständig verändern und dabei sie selbst bleiben. Am Schuh lässt sich ein Merkmal verfolgen, das eine Zeit lang wächst und dann nicht mehr.",
+   "gegenwart": "Erstklässler haben Babys, Geschwister und Großeltern vor Augen und spüren selbst, dass Schuhe zu klein werden. Sie hören oft „Du bist aber groß geworden“ und halten Größe deshalb leicht für das Alter.",
+   "zukunft": "Auf der Treppe bauen der Lebenslauf, die Zeitleiste und in Klasse 3 und 4 die Entwicklung in der Pubertät auf. Das Unterscheiden von „größer“ und „älter“ wird beim Vergleich von Lebensaltern immer wieder gebraucht.",
+   "struktur": "Mit dem Alter ändern sich Körpergröße und Können, aber nicht im gleichen Takt. Am Anfang wächst beides schnell, später bleibt die Größe gleich und das Können verschiebt sich. Die Person bleibt über alle Stufen dieselbe.",
+   "zugang": "Babysocke und Arbeitsschuh sind ein Gegensatz, den jedes Kind mit den Augen versteht. Die Frage, ob der große Mensch einmal so klein war, führt ohne Text in das Nachdenken über die Zeit.",
+   "bildung": "Die Kinder erfahren, dass jeder Mensch einmal klein war und älter wird und dass jede Lebenszeit ihr eigenes Können hat. So können sie Menschen anderen Alters als Personen sehen und nicht nur als groß oder klein.",
+   "reduktion": "Ausgewählt sind sechs Lebensalter mit Schuhgröße und Fähigkeiten. Geschlechtsmerkmale, Pubertät und Körperfunktionen bleiben weg, weil sie für Klasse 1 nicht der Kern sind. Dass Schuhe im Erwachsenenalter gleich groß bleiben, ist eine Vereinfachung, die im Alltag gut trägt.",
+   "lernaufgabe": "„Legt die Menschen vom jüngsten zum ältesten und die Schuhe dazu, die passen können.“ Beim sehr alten Menschen stimmt die einfache Regel „älter, also größer“ nicht mehr. An dieser Stelle müssen die Kinder reden und neu überlegen.",
+   "methodik": "Die Gruppe legt erst selbst, dann spielt sie ein Alter und erst danach entsteht die gemeinsame Treppe auf dem Boden. So hat jedes Kind eine Reihenfolge im Kopf, bevor es sie im Kreis sieht. Fotos der Kinder als Babys werden bewusst nicht verlangt, weil nicht alle welche mitbringen können.",
+   "diff": "Alle legen, spielen und stellen an die Treppe. Basis legt drei Karten mit drei Schuhen und macht eine Haltung nach. Erweitert legt sechs Karten, begründet und spricht als Figur. Wer beim Legen nach zwei Minuten nichts bewegt, bekommt zuerst nur Baby und Erwachsene und setzt dann das Schulkind dazwischen.",
+   "schwierig": "Kinder ordnen nur nach Größe: auf Stock und Ranzen zeigen und fragen „Woran siehst du das Alter?“. Im Standbild wird die alte Person nur gebückt und gebrechlich: fragen, was alte Menschen gut können. Ein Kind nennt private Erlebnisse wie einen Todesfall: ruhig annehmen und später allein nachfragen.",
+   "momente": "Beim Legen zeigt sich, ob ein Kind den Ranzen oder den Stock als Hinweis nutzt. Beim alten Schuh wird sichtbar, ob es „älter“ und „größer“ trennt. Am Schluss zeigt die Antwort auf die Frage nach dem Weiterverändern, ob das Kind Veränderung auch ohne Wachsen denkt."
+  }
  },
  "blaetter": []
 }

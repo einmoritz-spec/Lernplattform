@@ -14,8 +14,8 @@
     "sozial"
    ],
    "quelle": {
-    "id": "th15-s-12",
-    "t": "Maßnahmen der Müllvermeidung benennen"
+    "id": "th26-s-9",
+    "t": "verantwortungsbewusst zur Ressourcenschonung im Klassen- und Schulkontext beitragen."
    }
   },
   "kinderziel": "Heute messe ich, was bei uns im Eimer landet, frage nach Gründen und schlage etwas vor, das helfen kann.",
@@ -167,7 +167,7 @@
     "auftrag": [
      "22 Minuten",
      "Tragt die Werte ein, zeichnet Säulen und rechnet auf ein Schuljahr hoch.",
-     "In der Vierergruppe, jeder zeichnet zwei Säulen",
+     "In der Vierergruppe, jedes Kind füllt sein Blatt aus",
      "Wandliste, Lineal, Taschenrechner zum Prüfen",
      "Fertig, wenn Aufgabe 1 bis 3 gelöst sind.",
      "Vergleicht mit der Nachbargruppe.",
@@ -378,7 +378,7 @@
     "kommentar": "Der Rückblick trennt, was gemessen und was vermutet wurde, und hält die Aufgabe offen, bis erneut gewogen ist."
    }
   ],
-  "material": "Vorbereitet: 2 Eimer mit Deckel, Schilder „vermeidbar“ und „nicht vermeidbar“, Einmalhandschuhe, Küchenwaage, Wandliste für die Messwerte\nJe Kind: Protokollblatt, Lineal, Stifte\nJe Gruppe: Klemmbrett, Notizzettel\n48 Klebepunkte, Taschenrechner zum Prüfen",
+  "material": "Vorbereitet: 2 Eimer mit Deckel und 6 Beutel zum Einhängen, Schilder „vermeidbar“ und „nicht vermeidbar“, Einmalhandschuhe, Küchenwaage, Wandliste für die Messwerte\nJe Kind: Protokollblatt, Lineal, Stifte\nJe Gruppe: Klemmbrett, Notizzettel\n48 Klebepunkte, Taschenrechner zum Prüfen",
   "notizen": "Plan B\n– Messung ausgefallen: Übungszahlen verwenden und so benennen.\n– Keine Nachbarklasse frei: Die Gruppen befragen sich gegenseitig, jeweils reihum die nächste Gruppe.\nErwartete Ergebnisse\n– Gründe etwa: keinen Hunger, zu viel in der Dose, zu wenig Zeit, schmeckt nicht.\nSicherheit und Organisation\n– Sammeln nur mit Deckel, Wiegen mit Handschuhen, Reste täglich in die Biotonne, danach Hände waschen.\n– Nie fragen oder sagen, wer etwas weggeworfen hat.\n– Tauschkiste nur mit Obst in Schale und Verpacktem, mit der Schulleitung klären.\n– Den Antrag übergibt die Klasse erst, wenn die Lehrkraft ihn gelesen hat.",
   "sachanalyse": "Wie viel und wo\n– In Deutschland fallen jährlich rund 11 Millionen Tonnen Lebensmittelabfälle an, 58 % in privaten Haushalten [[zgt 1]]\n– Je Person sind es im Haushalt 74,5 kg im Jahr; darin stecken auch Schalen und Kaffeesatz, knapp die Hälfte wäre vermeidbar [[zgt 1]]\n– Unter den vermeidbaren Abfällen liegen Obst und Gemüse mit 35 % vorn, Brot und Backwaren machen 13 % aus [[zgt 1]]\nWarum\n– Verdorben ist der häufigste Grund (36 %), dann zu viel gekocht oder aufgetan (21 %) und unappetitlich oder alt (18 %); das Mindesthaltbarkeitsdatum ist nur selten der Grund (5 %) [[zgt 1]]\nFolgen\n– Verschwendung heißt, dass mehr erzeugt werden muss, mit mehr Wasser, Energie und Fläche, was Preise treiben kann [[zgt 4]]\n– Für ein Kilogramm Äpfel werden mehr als 800 Liter Wasser gebraucht [[zgt 4]]\nSelbst erforschen\n– Eine anonyme Umfrage zu Wegwerfen und Resten eignet sich als Forscherprojekt [[zgt 2–3]]\n– Eine Mensa-Recherche mit eigenen Fragen und Auswertung fordert fortgeschrittene Kinder heraus [[mlr mlr:8]]\n– Was einzelne Kinder wegwerfen, wird nicht vor der Klasse besprochen oder bewertet [[zgt 2]]",
   "lernvoraussetzungen": "Die Kinder können Tabellen ausfüllen, schriftlich addieren und multiplizieren und ein Säulendiagramm lesen. Gramm und Kilogramm sind bekannt. Befragungen haben nicht alle schon durchgeführt.",
@@ -445,7 +445,7 @@
     "tage": 14
    },
    {
-    "t": "Eimer beschriften, Küchenwaage und Handschuhe bereitstellen, mit der Klasse die Regel für das Sammeln verabreden",
+    "t": "Eimer beschriften, Beutel zum Einhängen, Küchenwaage und Handschuhe bereitstellen. Gewogen wird nur der Beutel, nicht der Eimer. Mit der Klasse die Regel für das Sammeln verabreden",
     "tage": 5
    },
    {

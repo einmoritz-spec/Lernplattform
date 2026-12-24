@@ -171,8 +171,8 @@
      1,
      2
     ],
-    "lehrer": "Bildet zwölf Paare: acht Tierpaare und vier Maklerpaare.\nGibt jedem Tierpaar einen Steckbrief (k2) und den Anzeigenzettel: „Ich bin … Ich brauche … Ich wohne …“\nDie Maklerpaare bekommen die Schilder und die Fragekarte (k3) und üben: „Was brauchst du? Warum gerade dort?“\nHilft beim Lesen, liest bei Bedarf leise vor.",
-    "kinder": "Tierpaare lesen abwechselnd, markieren den Hinweis auf den Wohnort, überlegen das Stockwerk und schreiben die Anzeige.\nMaklerpaare sortieren die Schilder und üben die Fragen an einem Stofftier.",
+    "lehrer": "Bildet zwölf Paare: acht Tierpaare und vier Maklerpaare.\nGibt jedem Tierpaar einen Steckbrief und den Anzeigenzettel.\nGibt jedem Maklerpaar alle acht Steckbriefe, die Stockwerkschilder und die Fragekarten: „Legt zu jedem Tier das Schild, das ihr vermutet. Wo ihr unsicher seid, fragt ihr nachher nach.“\nHilft beim Lesen, liest bei Bedarf leise vor.",
+    "kinder": "Tierpaare lesen abwechselnd, markieren den Hinweis auf den Wohnort, überlegen das Stockwerk und schreiben die Anzeige.\nMaklerpaare lesen die Steckbriefe, ordnen sie den Schildern zu und üben die Fragen.",
     "medien": [
      {
       "typ": "karten",
@@ -185,28 +185,29 @@
       "name": "Fragekarten"
      },
      {
-      "typ": "frei",
-      "name": "12 Anzeigenzettel mit drei Satzanfängen"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Anzeigenzettel"
      }
     ],
     "kommentar": "Der Steckbrief liefert das Wissen, die Anzeige zwingt zum eigenen Formulieren. Maklerkinder lernen die Stockwerke, um sie prüfen zu können.",
     "auftrag": [
      "18 Minuten",
-     "Lest euren Steckbrief und schreibt eine Suchanzeige.",
+     "Tierpaare schreiben eine Suchanzeige. Maklerpaare ordnen alle Tiere vermutend den Stockwerken zu.",
      "Zu zweit: ein Tier oder ein Maklerbüro",
      "Satzanfänge, Lehrkraft liest vor",
-     "Fertig, wenn alle Satzanfänge ergänzt sind.",
-     "Lest eure Anzeige einander vor",
+     "Fertig, wenn die Anzeige steht oder alle acht Tiere bei einem Schild liegen.",
+     "Tierpaare lesen sich die Anzeige vor, Makler merken sich die Fragezeichen.",
      "Wohnung für euer Tier"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Steckbrief mit Bild: liest mit dem Finger und ergänzt je ein Wort vom Steckbrief."
+      "t": "Tierpaare: lesen den Steckbrief mit dem Finger und ergänzen in jedem Satzanfang ein Wort vom Steckbrief."
      },
      {
       "n": "Erweitert",
-      "t": "Maklerpaare überlegen zu jedem Tier, welches Stockwerk nicht passen würde, und warum."
+      "t": "Maklerpaare: lesen alle acht Steckbriefe, ordnen die Tiere den Stockwerken zu und überlegen, welches Stockwerk jeweils nicht passen würde."
      }
     ]
    },
@@ -259,8 +260,9 @@
       "name": "Fragekarten"
      },
      {
-      "typ": "frei",
-      "name": "8 Mietscheine (Zettel mit Name und Stockwerk)"
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Mietscheine"
      }
     ],
     "kommentar": "Im Gespräch muss das Tier sein Zuhause begründen. So wird aus dem Ablesen eine Erklärung.",
@@ -358,7 +360,7 @@
     "kommentar": "Die zweite Frage führt den Gedanken weiter, dass jedes Tier besondere Bedingungen braucht."
    }
   ],
-  "material": "Plakat: 1 blaues Papier etwa 150 x 100 cm mit Teichquerschnitt, 1 braunes Tuch, Magnete\nJe Tierpaar: 1 Steckbrief, 1 Anzeigenzettel mit drei Satzanfängen (Ich bin …, Ich brauche …, Ich wohne …), Stift\nLehrkraft: 1 Glasschale mit Wasser und Sand, 1 Stofftier, 8 Mietscheine, 8 Tierbilder zum Anheften\nJe Kind: 3 Smileykarten",
+  "material": "Plakat: 1 blaues Papier etwa 150 x 100 cm mit Teichquerschnitt, 1 braunes Tuch, Magnete\nJe Tierpaar: 1 Steckbrief, 1 Anzeigenzettel, Stift\nLehrkraft: 1 Glasschale mit Wasser und Sand, 1 Stofftier, 8 Tierbilder zum Anheften\nJe Kind: 3 Smileykarten\nFür die Maklerpaare: je Maklerpaar ein eigener Satz mit allen acht Steckbriefen",
   "notizen": "Plan B\n– Weniger Kinder: nur drei Maklerbüros, ein Maklerpaar betreut drei Tierpaare.\n– Zeit knapp: Hausbesichtigung nur mit der Uferfrage.\nErwartete Ergebnisse\n– Oben: Wasserläufer. Darunter: Rückenschwimmer. Mitten: Rotauge, Wasserfloh. Grund: Schnecke, Muschel, Libellenlarve. Ufer: Frosch.\n– Die Schnecke kriecht auch an Pflanzen, eine begründete andere Antwort gilt.\nSicherheit\n– Nur Bilder und Steckbriefe, keine Tiere im Klassenraum. Die Glasschale steht fest auf dem Tisch.",
   "sachanalyse": "Wo im Teich Tiere leben\n– An der Wasseroberfläche leben Tiere und Pflanzen, die die Oberflächenspannung nutzen; Wasserläufer laufen darauf [[tpw 15]]\n– Rückenschwimmer halten sich gern direkt unter der Oberfläche auf [[tpw 15]]\n– Im freien Wasser schwimmen Fische und schweben kleine Lebewesen wie Wasserflöhe [[tpw 14–15]]\n– Am Gewässerboden leben besonders viele Tiere, etwa Libellenlarven, Muscheln und Schnecken [[tpw 15]]\n– In der Uferregion leben die meisten Pflanzen und Tiere [[gwf 72–73]]\n– Grasfrösche laichen gern in Tümpeln, Weihern und Teichen [[tpw 16]]\nFressen und gefressen werden\n– Rotauge und Brachse fressen Zooplankton, Würmer und Insektenlarven und werden selbst von Hecht, Zander, Wels und Fischadler gefressen [[gwf 83]]\nWeiher und Teiche\n– In flachen Gewässern dringt das Sonnenlicht bis zum Boden, deshalb wachsen Pflanzen dort oft üppig [[tpw 17]]",
   "lernvoraussetzungen": "Die Kinder kennen Teich und einige Tiere am Wasser. Sie lesen kurze Sätze, schreiben einfache Sätze mit Satzanfang und arbeiten zu zweit.",
@@ -424,7 +426,7 @@
   ],
   "vorher": [
    {
-    "t": "Stockwerkschilder, Steckbriefe und Fragekarten drucken und schneiden",
+    "t": "Stockwerkschilder, Steckbriefe (5 Sätze: einer für die Tierpaare, vier für die Makler) und Fragekarten drucken und schneiden",
     "tage": 2
    },
    {
@@ -482,7 +484,7 @@
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
-    "saetze": 1,
+    "saetze": 5,
     "liste": [
      {
       "v": "Ich bin der Wasserläufer. Meine Beine sind lang und dünn. Die Wasserhaut trägt mich. Ich gehe nicht unter.",
@@ -561,6 +563,36 @@
     "name": "Anfragen",
     "art": "text",
     "text": "Anfrage 1: Ich laufe gern auf dem Wasser. Wo kann ich wohnen?\nAnfrage 2: Ich habe zwei Schalen und bewege mich wenig. Wo stecke ich?\nAnfrage 3: Ich lege im Frühling meine Eier ins Wasser. Wo sitze ich danach?"
+   },
+   {
+    "id": "k5",
+    "name": "Anzeigenzettel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich bin …\n\nIch brauche …\n\nIch wohne …",
+      "r": "",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Mietscheine",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mietschein\nTier: ______\nStockwerk: ______",
+      "r": "",
+      "n": 8
+     }
+    ]
    }
   ],
   "reserve": {

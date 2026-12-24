@@ -109,7 +109,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt ein weißes Blatt in die Mitte und reibt wortlos mit dem Daumen ein Blütenblatt darauf. Wartet.\nFragt: „Womit habe ich gemalt?“\nHält eine zweite, andersfarbige Blüte hoch: „Welcher Stift passt zu der Farbe, die gleich kommt? Haltet ihn hoch.“\nReibt und lässt vergleichen. Wiederholt das mit einem grünen Blatt.\nSagt: „Heute macht ihr aus Blüten einen Wimpel für unsere Klassenkette.“",
+    "lehrer": "Legt ein weißes Blatt in die Mitte und reibt wortlos mit dem Daumen ein Blütenblatt darauf. Wartet.\nFragt: „Womit habe ich gemalt?“\nHält eine zweite, andersfarbige Blüte hoch: „Welcher Stift passt zu der Farbe, die gleich kommt? Haltet ihn hoch.“\nReibt und lässt vergleichen. Wiederholt das mit einem grünen Blatt.\nSagt: „Heute macht ihr aus Blüten einen Wimpel für unsere Klassenkette.“\nWartet nach jeder Vermutung, bis alle einen Stift oben haben.",
     "kinder": "Antworten: „Mit der Blume.“, „Da ist Farbe drin.“\nHalten je einen Buntstift hoch.\nRufen die Farbe, die sie sehen, und sagen: „Stimmt“ oder „Anders“.",
     "medien": [
      {
@@ -137,8 +137,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt am Eingang die drei Auftragskarten und spricht die Regel vor: „Nur hinter der Schnur. Eine Blüte, zwei Blätter. Nichts in den Mund.“\nMacht vor: Stiel mit zwei Fingernägeln abknipsen, die Pflanze bleibt stehen.\nStellt sich an die Pflückecke und fragt jedes Kind beim Zurückkommen: „Welche Farbe erwartest du?“",
-    "kinder": "Sprechen die Regel nach.\nKnipsen eine Blüte und zwei Blätter und legen sie in ihren Becher.\nNennen ihre Farbvermutung und waschen am Ende noch nicht die Hände, weil gleich gedruckt wird.",
+    "lehrer": "Zeigt am Eingang die drei Auftragskarten und spricht die Regel vor: „Nur hinter der Schnur. Eine Blüte, zwei Blätter. Nichts in den Mund.“\nMacht vor: Stiel mit zwei Fingernägeln abknipsen, die Pflanze bleibt stehen.\nTeilt die Klasse in zwei Hälften. Ruft nach drei Minuten: „Wechsel!“\nBleibt an der Schnur und fragt jedes Kind, das pflückt: „Welche Farbe erwartest du?“",
+    "kinder": "Sprechen die Regel nach.\nKnipsen eine Blüte und zwei Blätter und legen sie in ihren Becher.\nNennen ihre Farbvermutung.\nTauschen die Aufgabe beim Ruf „Wechsel“.",
     "medien": [
      {
       "typ": "karten",
@@ -150,7 +150,17 @@
       "name": "Schnur um die Pflückecke, 24 kleine Becher mit Namen"
      }
     ],
-    "kommentar": "Wenige Pflanzenteile je Kind schonen das Beet. Die Schnur macht die Grenze sichtbar, ohne dass man lesen muss."
+    "kommentar": "Zwei Hälften mit eigener Aufgabe halten das Gedränge an der Schnur klein, und niemand steht nur herum. Wenige Pflanzenteile je Kind schonen das Beet.",
+    "teile": [
+     {
+      "n": "Hälfte A",
+      "t": "Pflückt an der Schnur eine Blüte und zwei Blätter in den eigenen Becher."
+     },
+     {
+      "n": "Hälfte B",
+      "t": "Sucht mit den Augen drei verschiedene Grün im Garten und zeigt sie dem Partnerkind, ohne etwas abzureißen. Danach Wechsel."
+     }
+    ]
    },
    {
     "phase": "Klopfen, bis die Farbe kommt",
@@ -166,8 +176,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Macht am Gruppentisch in vier Schritten vor, je Schritt eine Karte an der Tafel: Blüte mit dem Gesicht nach unten auf den Stoff, Küchenpapier darüber, Papier mit Kreppband festkleben, Klotz mit beiden Händen fassen und klopfen.\nSagt: „Klopft, bis ihr die Form durch das Papier seht. Nicht schieben.“\nStartet mit dem Klatschsignal, stoppt nach 5 Minuten für eine Ohrenpause (10 Sekunden leise).\nHilft beim Kleben und fragt: „Wo musst du noch klopfen?“",
-    "kinder": "Legen den Wimpel auf ihr Brett, darauf die Blüte, decken ab und kleben fest.\nKlopfen mit beiden Händen am Klotz, Stelle für Stelle, auch den Rand der Blüte.\nDrucken danach die beiden Blätter daneben.",
+    "lehrer": "Macht am Gruppentisch in vier Schritten vor und hängt je Schritt eine Karte an: Blüte mit dem Gesicht nach unten auf den Stoff, Küchenpapier darüber, Papier mit Kreppband festkleben, Klotz mit beiden Händen fassen und klopfen.\nSagt: „Klopft, bis ihr die Farbe durch das Papier seht. Nicht schieben.“\nStartet mit dem Klatschsignal und macht nach 5 Minuten eine Ohrenpause von 10 Sekunden.\nHilft beim Kleben und fragt: „Wo musst du noch klopfen?“",
+    "kinder": "Legen den Wimpel auf ihr Brett, darauf die Blüte, decken ab und kleben fest.\nKlopfen mit beiden Händen am Klotz, Stelle für Stelle, auch am Rand der Blüte.\nDrucken danach die beiden Blätter daneben.",
     "medien": [
      {
       "typ": "karten",
@@ -176,7 +186,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Kind 1 Stoffwimpel, 1 Brett, 1 Holzklotz, 1 Blatt Küchenpapier, Kreppband"
+      "name": "je Kind 1 Stoffwimpel, 1 Brett, 1 Holzklotz, 2 Blatt Küchenpapier; je Gruppe Kreppband"
      }
     ],
     "kommentar": "Beide Hände am Klotz: So kann kein Finger unter den Schlag geraten. Das Festkleben ersetzt die Haltehand.",
@@ -185,7 +195,7 @@
      "Klopf deine Blüte auf deinen Wimpel.",
      "Jedes Kind am eigenen Brett",
      "Schrittkarten an der Tafel, Sitznachbarkind hält das Kreppband",
-     "Fertig, wenn du die Form durch das Papier siehst.",
+     "Fertig, wenn du die Farbe durch das Papier siehst.",
      "Nur eine Ecke anheben und nachsehen",
      "Pflanzendruck auf dem Wimpel"
     ],
@@ -218,8 +228,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Zählt mit allen bis drei: Jetzt wird das Papier abgezogen.\nGibt jedem Kind eine zweite, frische Blüte derselben Sorte aus dem Vorrat zum Danebenlegen.\nSagt: „Zeig deinem Partnerkind: So sah die Blüte aus, so sieht der Druck aus.“\nSchreibt nichts an, hört zu und merkt sich zwei überraschende Drucke.",
-    "kinder": "Ziehen Papier und Pflanzenreste vorsichtig ab.\nLegen die frische Blüte neben den Druck.\nSagen zum Beispiel: „Meine Blüte war rot, mein Druck ist lila.“",
+    "lehrer": "Zählt mit allen bis drei: Jetzt wird das Papier abgezogen.\nGibt jedem Kind eine zweite, frische Blüte derselben Sorte aus dem Vorrat zum Danebenlegen.\nSagt: „Zeig deinem Partnerkind: So sah die Blüte aus, so sieht der Druck aus.“\nSchreibt nichts an, hört zu und merkt sich zwei überraschende Drucke.\nSchickt danach alle zum Händewaschen.",
+    "kinder": "Ziehen Papier und Pflanzenreste vorsichtig ab.\nLegen die frische Blüte neben den Druck.\nSagen zum Beispiel: „Meine Blüte war rot, mein Druck ist lila.“\nWaschen die Hände.",
     "medien": [
      {
       "typ": "frei",
@@ -243,7 +253,7 @@
      1,
      4
     ],
-    "lehrer": "Spannt die Schnur. Jedes Kind klammert seinen Wimpel an und sagt Blume und Farbe.\nZeigt zwei überraschende Drucke: „Hier kam eine andere Farbe. Wer hatte das auch?“\nFragt: „Wo war die Farbe, bevor wir geklopft haben?“\nSagt: „Die Wimpel bleiben im Schatten. Wir schauen nächste Woche, ob sie noch so aussehen.“",
+    "lehrer": "Spannt die Schnur. Die Kinder klammern ihre Wimpel an, immer vier zugleich, und sagen dabei im Halbkreis Blume und Farbe.\nZeigt zwei überraschende Drucke: „Hier kam eine andere Farbe. Wer hatte das auch?“\nFragt: „Wo war die Farbe, bevor wir geklopft haben?“\nSagt: „Die Wimpel bleiben im Schatten. Nächste Woche schauen wir, ob sie noch so aussehen.“",
     "kinder": "Hängen auf und sagen einen Satz.\nHeben die Hand, wenn ihr Druck auch anders aussah.\nAntworten: „In der Blume drin.“, „Im Blatt.“\nVermuten, ob die Farbe bleibt.",
     "medien": [
      {
@@ -254,9 +264,9 @@
     "kommentar": "Jedes Kind kommt mit einem eigenen Ergebnis zu Wort. Die offene Frage zum Verblassen hält die Beobachtung am Leben."
    }
   ],
-  "material": "Je Kind: 1 Wimpel aus heller, gewaschener Baumwolle (etwa 20 x 25 cm, altes Bettlaken), 1 Brett, 1 Holzklotz, 2 Blatt Küchenpapier, 1 Becher, 4 Buntstifte\nJe Vierergruppe: 1 Rolle Kreppband, 1 Probestreifen Stoff, 1 Restschale\nAus dem Beet: etwa 40 Blüten (Stiefmütterchen oder Hornveilchen, Kornblume, Studentenblume) und Erdbeerblätter\nKlasse: Schnur um die Pflückecke, Wimpelschnur, 24 Wäscheklammern",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: In Blüten und Blättern steckt Farbe. Man kann sie herausdrücken, und sie sieht auf dem Stoff nicht immer so aus wie an der Pflanze.\n– Kein Kochen, keine Beize, keine Fachwörter. Das Erklären der Farbänderung bleibt offen.\nDifferenzierung\n– Basis: eine große, festgeklebte Blüte, ein Satzanfang.\n– Erweitert: Reihung aus Blüte und Blatt, Vermutung zum Farbunterschied.\n– Alle pflücken, klopfen und vergleichen.\nSicherheit\n– Nur Pflanzen aus der freigegebenen Ecke. Nichts in den Mund, nach dem Drucken Hände waschen.\n– Kinder mit bekannten Pflanzenallergien fassen die Studentenblume nicht an und drucken mit Stiefmütterchen.\n– Keine Hämmer. Klötze nur mit beiden Händen und nur auf dem Brett.\nWenn die Zeit knapp wird\n– Nur die Blüte drucken, die Blätter entfallen. Aufhängen ohne Sprechrunde, die Vergleichsfrage bleibt.\nPlan B\n– Blüht nichts oder regnet es stark: Blüten vorher ernten und feucht in Dosen aufbewahren, dann am Tisch verteilen.",
-  "sachanalyse": "Farbe in der Pflanze\n– Farbstoffe und Pigmente sitzen nicht nur in Blüten und Früchten, sondern auch in Blättern, Stängeln, Wurzeln und Rinde [[lkb 105]]\n– Die Mischung dieser Stoffe ist von Pflanzenteil zu Pflanzenteil verschieden [[lkb 105]]\n– Welcher Farbton am Ende zu sehen ist, hängt auch davon ab, welcher Stoff verwendet wird [[lkb 105]]\nStoff und Haltbarkeit\n– Der Baumwollwimpel besteht aus Zellulosefasern, also aus Pflanzenfasern [[lkb 106]]\n– Damit eine Färbung von Dauer ist, werden Stoffe in der Regel vorher gebeizt [[lkb 106]]\nFärben früher und im Garten\n– Mit Pflanzen zu färben ist so alt wie die Menschheit [[lkb 105]]\n– Zum Färben wird eine große Menge an Pflanzen gebraucht, darum muss man viele anbauen [[lkb 105]]",
+  "material": "Je Kind: 1 Wimpel aus heller, gewaschener Baumwolle (etwa 20 x 25 cm), 1 Brett, 1 Holzklotz, 2 Blatt Küchenpapier, 1 Becher, 4 Buntstifte (rot, blau, gelb, grün)\nJe Vierergruppe: 1 Rolle Kreppband, 1 Probestreifen Stoff, 1 Restschale\nAus dem Beet: etwa 40 Blüten (Hornveilchen oder Stiefmütterchen, Kornblume, Studentenblume) und Erdbeerblätter\nLehrkraft: 1 weißes Blatt A3, 2 Blüten, 1 grünes Blatt\nKlasse: Schnur um die Pflückecke, Wimpelschnur, 24 Wäscheklammern\nReserve: je Paar 3 verschiedene Blätter",
+  "notizen": "Erwartetes Ergebnis\n– Jeder Wimpel zeigt mindestens eine Farbspur. Manche Blüten geben eine andere Farbe ab als erwartet. Welche, zeigt der Probedruck.\nPlan B\n– Blüht nichts oder regnet es: Blüten vorher ernten, feucht in Dosen aufbewahren und am Tisch verteilen.\n– Zeit knapp: nur die Blüte drucken, Aufhängen ohne Sprechrunde, die Vergleichsfrage bleibt.\nSicherheit\n– Nur Pflanzen aus der freigegebenen Ecke. Nichts in den Mund, nach dem Drucken Hände waschen.\n– Kinder mit bekannten Pflanzenallergien fassen die Studentenblume nicht an.\n– Keine Hämmer. Klötze nur mit beiden Händen und nur auf dem Brett.\nOrganisation\n– Für den Pflückgang möglichst eine zweite erwachsene Person.",
+  "sachanalyse": "Farbe in der Pflanze\n– Farbstoffe und Pigmente sitzen nicht nur in Blüten und Früchten, sondern auch in Blättern, Stängeln, Wurzeln und Rinde [[lkb 105]]\n– Die Mischung dieser Stoffe ist von Pflanzenteil zu Pflanzenteil verschieden [[lkb 105]]\n– Welcher Farbton am Ende zu sehen ist, hängt auch davon ab, welcher Stoff verwendet wird [[lkb 105]]\nStoff und Haltbarkeit\n– Baumwolle, der Stoff der Wimpel, besteht aus pflanzlichen Zellulosefasern [[lkb 106]]\n– Damit eine Färbung von Dauer ist, werden Stoffe in der Regel vorher gebeizt [[lkb 106]]\nFärben früher und im Garten\n– Mit Pflanzen zu färben ist so alt wie die Menschheit [[lkb 105]]\n– Zum Färben wird eine große Menge an Pflanzen gebraucht, darum muss man viele anbauen [[lkb 105]]",
   "lernvoraussetzungen": "Die Kinder kennen einige Farbwörter und haben schon Blumen angesehen. Lesen und Schreiben sind nicht nötig. Aufträge werden mündlich und mit Bildzeichen gegeben.",
   "lv": {
    "vw": [
@@ -358,17 +368,17 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Nur hinter der Schnur",
+      "v": "Hinter der Schnur",
       "r": "",
       "bild": "zeichen:schauen"
      },
      {
-      "v": "Eine Blüte, zwei Blätter",
+      "v": "1 Blüte, 2 Blätter",
       "r": "",
       "bild": "zeichen:pflanze"
      },
      {
-      "v": "Nichts in den Mund",
+      "v": "Nicht in den Mund",
       "r": "",
       "bild": "zeichen:nein"
      }
@@ -383,28 +393,67 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "1 Blüte mit dem Gesicht nach unten",
+      "v": "1 Blüte nach unten",
       "r": "",
       "bild": "zeichen:pflanze"
      },
      {
-      "v": "2 Küchenpapier darüber",
+      "v": "2 Papier drauf",
       "r": "",
       "bild": "zeichen:pfeil"
      },
      {
-      "v": "3 Festkleben",
+      "v": "3 festkleben",
       "r": "",
       "bild": "zeichen:kleben"
      },
      {
-      "v": "4 Klopfen, beide Hände am Klotz",
+      "v": "4 klopfen",
       "r": "",
       "bild": "zeichen:klopfen"
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welches Blatt war das?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Beobachten",
+    "Lernspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Legt jedem Paar drei verschiedene frische Blätter hin, eines davon hat ein Kind gedruckt.\nSagt: „Schaut auf den Rand und die Linien im Blatt. Welches Blatt war das? Zeigt es eurem Partnerkind.“\nFragt: „Woran habt ihr es erkannt?“",
+   "kinder": "Vergleichen Umriss und Adern von Blatt und Druck, zeigen das passende Blatt und sagen: „Hier sind die gleichen Zacken.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 3 verschiedene frische Blätter"
+    }
+   ],
+   "kommentar": "Der Druck gibt nicht nur Farbe, sondern auch die Form weiter. Lohnt sich für Kinder, die früh fertig sind, und braucht nur Blätter aus dem Beet."
+  },
+  "dida": {
+   "exemplar": "Die geklopfte Blüte steht dafür, dass Farbe etwas ist, das in der Pflanze steckt und heraus kann. Daran lässt sich im ersten Schuljahr ohne Kochen und Beize erleben, was Färben mit Pflanzen bedeutet. Jede weitere Färbepflanze im Garten kann mit derselben Frage angeschaut werden.",
+   "gegenwart": "Die Kinder kennen grüne Knie von der Wiese und Flecken von Beeren auf dem T-Shirt. Sie erleben also schon, dass Pflanzen abfärben, meist als Ärgernis. In dieser Stunde wird daraus etwas, das sie absichtlich herstellen und aufhängen.",
+   "zukunft": "Hier wird zum ersten Mal Vermuten, Ausprobieren und Vergleichen an der Pflanze geübt. Später folgt das Färben im Farbbad, wo dieselbe Frage nach der Farbe und dem Stoff wiederkommt. Die Pflückregel gilt in jeder weiteren Gartenstunde.",
+   "struktur": "Farbstoff sitzt in Blüte und Blatt. Beim Klopfen wird die Pflanze zerdrückt und ihr Saft geht in den Stoff. Auf dem Stoff kann der Ton anders aussehen als an der Pflanze. Blatt und Blüte geben außerdem ihre Form weiter.",
+   "zugang": "Die Lehrkraft malt wortlos mit einem Blütenblatt: Das irritiert, denn man erwartet einen Stift. Jedes Kind legt sich mit einem Buntstift fest und prüft dann mit den eigenen Händen. Lesen und Schreiben sind dafür nicht nötig.",
+   "bildung": "Die Kinder erfahren, dass in Pflanzen mehr steckt, als man beim Anschauen sieht, und dass sie es mit eigener Kraft herausholen können. Sie erleben, dass man Pflanzen nur behutsam und in kleiner Menge nimmt. Der Wimpel zeigt ihnen, dass sie mit etwas aus dem Garten gestalten können.",
+   "reduktion": "Gefärbt wird nicht im Topf, sondern durch Klopfen. Warum sich manche Farbe ändert und wie man sie haltbar macht, bleibt offen. Die Aussage „Die Farbe steckt in der Pflanze“ ist vereinfacht, denn es sind mehrere Farbstoffe, sie ist für dieses Alter aber richtig.",
+   "lernaufgabe": "„Hol mit dem Klotz die Farbe aus deiner Blüte auf deinen Wimpel und schau, ob sie so aussieht wie an der Blume.“ Das Kind hat ein sichtbares Ziel und muss selbst entscheiden, wo es noch klopft. Der Vergleich mit der frischen Blüte bringt die Frage, warum es manchmal anders kommt.",
+   "methodik": "Erst staunen und raten, dann pflücken, dann drucken: So hat jedes Kind eine Erwartung, die der eigene Wimpel prüft. Der Klotz statt Hammer und das Festkleben schützen die Finger. Gearbeitet wird einzeln, weil jedes Kind sein eigenes Ergebnis braucht, verglichen wird zu zweit, weil Sprechen beim Zeigen leichter fällt.",
+   "diff": "Alle pflücken, klopfen und vergleichen. Basis: eine große Blüte, die festgehalten wird, und der vorgesprochene Satzanfang. Erweitert: eine Reihe aus Blüte und Blatt. Wer nach zwei Minuten noch nicht festgeklebt hat, bekommt Hilfe beim Kleben und die große Blüte.",
+   "schwierig": "Ein Kind klopft nur in die Mitte und die Form fehlt: Die Hand auf dem Klotz führen und an den Rand setzen. Die Blüte verrutscht beim Schieben: noch einmal festkleben lassen und „nur von oben“ zeigen. Kommt fast keine Farbe, liegt das an der Pflanze und nicht am Kind: eine saftige Ersatzblüte geben.",
+   "momente": "Beim Stift-Hochhalten sieht man, ob ein Kind die Blütenfarbe eins zu eins erwartet. Beim Abziehen zeigt der erste Ausruf, ob es den Unterschied bemerkt. Bei der Frage „Wo war die Farbe?“ wird hörbar, ob es die Pflanze oder den Klotz nennt."
+  }
  },
  "blaetter": []
 }

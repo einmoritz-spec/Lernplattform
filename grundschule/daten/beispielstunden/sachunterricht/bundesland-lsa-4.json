@@ -111,7 +111,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt groß das Foto vom Geiseltalsee. Wartet.\nSagt: „Das ist der größte See in Sachsen-Anhalt. War der schon immer da?“\nLässt tippen: beide Arme hoch für „schon immer“, Hände vor der Brust kreuzen für „früher nicht“.\nFragt: „Wie könnte ein so großer See entstehen?“ Malt Ideen als kleine Skizzen an die Tafel.\nSagt: „Heute bauen wir nach, was hier passiert ist.“",
+    "lehrer": "Zeigt groß das Foto vom Geiseltalsee. Wartet.\nSagt: „Das ist der größte See in Sachsen-Anhalt. War der schon immer da?“\nLässt tippen: beide Arme hoch für „schon immer“, Hände vor der Brust kreuzen für „früher nicht“.\nFragt: „Wie könnte ein so großer See entstehen?“ Malt Ideen als kleine Skizzen an die Tafel.\nSagt: „Heute bauen wir nach, was hier passiert ist.“\nNennt das Ziel: „Heute findet ihr heraus, wie aus einem Loch ein See werden kann.“",
     "kinder": "Beschreiben: Wasser, Ufer, Bäume, vielleicht Boote.\nTippen mit den Armen.\nVermuten: „Es hat viel geregnet.“ „Ein Fluss.“ „Jemand hat ein Loch gegraben.“\nHören, dass sie es selbst herausfinden.",
     "medien": [
      {
@@ -135,8 +135,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt sechs Gruppen zu vier Kindern ein und verteilt die Rollenkarten.\nErzählt: „Unter vielen Wiesen liegt nichts Besonderes. Hier aber lag tief in der Erde Braunkohle.“\nMacht vor: erst eine Schicht dunkle Steine, darüber dicker feuchter Sand, oben Wiese, Häuser, Bäume.\nFragt jede Gruppe: „Was liegt unter euren Häusern?“\nGibt das Zeichen „Foto 1“: Alle zeigen auf die Kohle, die man nicht sieht.",
-    "kinder": "Nehmen ihre Rollen: Schichtenbauer, Häuserbauer, Wiesengestalter, Berichter.\nFüllen Steine ein, verteilen den Sand bis zum Rand der Schicht und drücken ihn fest.\nSetzen Häuschen, Bäume und eine Wiese darauf.\nAntworten: „Die Kohle. Die sieht man nicht.“",
+    "lehrer": "Teilt sechs Gruppen zu vier Kindern ein und verteilt die Rollenkarten.\nErzählt: „Unter vielen Wiesen liegt nichts Besonderes. Hier aber lag tief in der Erde Braunkohle.“\nMacht vor: erst eine Schicht dunkle Steine, darüber dicker feuchter Sand, oben Wiese, Häuser, Bäume.\nFragt jede Gruppe: „Was liegt unter euren Häusern?“\nRuft zum Schluss: „Zeigt auf eure Kohle!“",
+    "kinder": "Nehmen ihre Rollen: Schichtenbauer, Häuserbauer, Wiesengestalter, Berichter.\nFüllen Steine ein, verteilen den Sand bis zum Rand der Schicht und drücken ihn fest.\nSetzen Häuschen, Bäume und eine Wiese darauf.\nZeigen auf den Sand und antworten: „Die Kohle ist darunter. Die sieht man nicht.“",
     "medien": [
      {
       "typ": "frei",
@@ -341,8 +341,8 @@
    }
   ],
   "material": "Je Gruppe (6 Gruppen): 1 wasserdichte Wanne (etwa 40 × 30 cm), 1 Becher dunkle Kiesel, etwa 3 Liter feuchter Spielsand, Moos oder grünes Papier, 4 Häuschen (Streichholzschachteln), kleine Zweige, 2 Löffel, 1 Becher als Lastwagen, 1 Gefrierbeutel (6 Liter), 1 Messbecher mit 0,5 Liter Wasser\nFür alle: Zeitungen oder Wachstuch, Lappen, 1 Eimer für nassen Sand, Buntstifte\nJe Paar: 1 Satz mit 3 Fotos vom Probebau\nFoto vom Geiseltalsee zum Zeigen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Menschen verändern Landschaften. Der Geiseltalsee ist künstlich und füllt ein früheres Braunkohlegebiet.\n– Das Modell vereinfacht stark: Es zeigt die Abfolge, nicht Größe, Dauer oder Technik. Das wird am Ende kurz gesagt.\nDifferenzierung\n– Basis: Fotos ordnen und dazu sprechen, Fotosätze und Wunschkarten als Hilfe.\n– Erweitert: eigene Sätze, Uferstück mit Blick auf Störungen, Zusatzfrage zu Gewinn und Verlust.\nSicherheit\n– Sand nicht werfen und nicht in die Augen reiben, danach Hände waschen. Nasse Stellen sofort wischen. Wannen stehen und werden nicht getragen.\n– Kinder, deren Familien umziehen mussten, erzählen nur, wenn sie möchten.\nWenn die Zeit knapp wird\n– Auf dem Blatt nur zwei Bilder zeichnen (zuerst und heute), den mittleren Schritt mündlich erzählen.\nWer früher fertig ist\n– Malt ein Schild für das eigene Ufer.",
-  "sachanalyse": "Der Geiseltalsee\n– Der Geiseltalsee ist der größte See in Sachsen-Anhalt [[lsageb]]\n– Er wurde künstlich angelegt, in einem früheren Braunkohlegebiet [[lsawill 32]]\n– Seen sind also nicht immer natürlich [[lsawill 32]]\nWeitere Seen im Land\n– Die Goitzsche bei Bitterfeld ist der zweitgrößte See [[lsamal 12–13]]\n– Im Norden liegt der Arendsee [[lsageb]]\n– Außerdem gibt es den Süßen See [[lsakr]]",
+  "notizen": "Plan B\n– Folie hält nicht: eine zweite Schale in das Loch stellen und dort hineingießen.\n– Zeit knapp: auf dem Blatt nur „Zuerst“ und „Heute“ zeichnen, „Dann“ mündlich erzählen.\nErwartete Ergebnisse\n– Land über der Kohle, dann ein Loch, dann ein See.\nSache\n– Das Modell zeigt die Abfolge, nicht Größe, Dauer oder Technik. Das wird am Ende gesagt.\nSicherheit\n– Sand nicht werfen, nicht in die Augen reiben, Hände waschen. Nasse Stellen sofort wischen. Wannen werden nicht getragen.\n– Niemand muss erzählen, ob die Familie einmal umziehen musste.\nOrganisation\n– 6 Gruppen zu 4. Wer früher fertig ist, malt ein Schild fürs eigene Ufer.",
+  "sachanalyse": "Der Geiseltalsee\n– Der Geiseltalsee ist der größte See in Sachsen-Anhalt [[lsageb]]\n– Er wurde künstlich angelegt, in einem früheren Braunkohlegebiet [[lsawill 32]]\n– Seen sind also nicht immer natürlich [[lsawill 32]]\nWeitere Seen im Land\n– Die Goitzsche bei Bitterfeld ist der zweitgrößte See [[lsamal 12–13]]\n– Im Norden liegt der Arendsee [[lsageb]]\n– Außerdem gibt es den Süßen See [[lsakr]]\nWasser und Boden (für das Modell)\n– Trifft Regen auf den Boden, versickert er oder fließt bei Gefälle ab; tonreiche Böden lassen wenig Wasser hinein [[langesch16 31]]\n– Grundwasser füllt die Poren im Untergrund vollständig aus und tritt als Quelle aus oder fließt in Flüsse [[langesch16 31–32]]",
   "lernvoraussetzungen": "Die Kinder haben schon an Seen oder Teichen gestanden und im Sand gegraben. Das Wort Braunkohle ist den meisten neu. Kurze Sätze mit Satzanfang schreiben sie, in Gruppen mit Rollen haben sie gearbeitet.",
   "lv": {
    "vw": [
@@ -540,7 +540,45 @@
     "art": "text",
     "text": "Vom Loch zum See\n\nZuerst: Land, darunter Kohle\nDann: Kohle weg, ein Loch\nHeute: ein See\n\nMenschen haben das Land verändert."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Ufer für alle",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Legt jeder Gruppe die Wunschkarten hin: „Ihr dürft nur drei Wünsche an euer Ufer bauen. Alle sollen damit leben können.“\nFragt: „Was stört sich? Wohin legt ihr es, damit es nicht stört?“",
+   "kinder": "Wählen drei Karten und legen sie an verschiedene Stellen der Wanne.\nHandeln aus: „Das Schilf kommt auf die andere Seite, weit weg vom Steg.“\nSagen, auf welchen Wunsch sie verzichtet haben und warum.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Wunschkarten"
+    }
+   ],
+   "kommentar": "Aus dem eigenen Wunsch wird eine Entscheidung, bei der etwas zurückstehen muss. Lohnt sich, wenn die Blätter früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Der Geiseltalsee steht für Landschaften, die Menschen tiefgreifend umgestaltet haben. An ihm lässt sich zeigen, dass auch etwas, das natürlich aussieht, eine Geschichte aus Entscheidungen haben kann. Steinbrüche, Kiesgruben oder neue Wohngebiete folgen demselben Muster.",
+   "gegenwart": "Viele Kinder kennen Badeseen, Baustellen und das Graben im Sand. Dass ein großer See vor einigen Jahrzehnten noch gar nicht da war, liegt außerhalb ihrer Erfahrung. Gerade das macht die Frage spannend.",
+   "zukunft": "In Klasse 3 und 4 untersuchen die Kinder, wie sich Orte verändert haben, und machen Vorschläge für ihren Nahraum. Die Einsicht, dass heutige Entscheidungen lange nachwirken, ist dafür die Grundlage.",
+   "struktur": "Menschen brauchen einen Rohstoff, räumen dafür alles darüber weg und hinterlassen ein Loch. Wird es mit Wasser gefüllt, entsteht eine neue Landschaft mit neuen Nutzungen. Jeder Schritt bringt manchen etwas und nimmt anderen etwas.",
+   "zugang": "Die Frage, ob der See schon immer da war, widerspricht dem, was das Foto zu zeigen scheint. In der Wanne stellen die Kinder die Veränderung mit den Händen selbst her. Die Häuser, die weichen müssen, machen sie zu einer Sache von Menschen.",
+   "bildung": "Die Kinder erfahren, dass Landschaft nicht einfach da ist, sondern von Menschen mitgeformt wird. Über sich lernen sie, dass auch ihre Wünsche Folgen für andere haben. Bildungsziel ist, bei Gestaltung an Betroffene zu denken.",
+   "reduktion": "Das Modell zeigt Abbau und Füllen in drei Schritten. Maschinen, Grundwasserabsenkung, die Dauer der Flutung und die Gründe für das Ende des Abbaus bleiben weg. Die Folie ersetzt den Untergrund, der das Wasser halten würde. Für die Abfolge und das Eingreifen der Menschen bleibt das Bild richtig.",
+   "lernaufgabe": "„Baut das Land, holt die Kohle heraus, füllt das Loch und entscheidet, was an euer Ufer kommt.“ Die Kinder müssen Häuser versetzen und Wünsche wählen. Daraus entstehen eigene Fragen, etwa wohin die Menschen gezogen sind.",
+   "methodik": "Gebaut wird vor dem Erklären, damit später jedes Kind weiß, was unter den Häusern lag. Das Graben geschieht von Hand und kostet Zeit, weil ein fertiges Loch den Eingriff verschweigen würde. Die Gruppenrollen geben allen an der engen Wanne etwas zu tun. Erst nach dem Modell wird gezeichnet, die Fotos vom Probebau stützen nur die Erinnerung.",
+   "diff": "Alle bauen, graben, gießen und äußern einen Wunsch. Basis baut nach der Aufbaukarte, ordnet Fotos und Fotosätze und wählt eine Wunschkarte. Erweitert erfindet ein Uferstück, schreibt eigene Sätze und fragt, wer etwas verliert. Wer beim Ordnen zögert, darf am Modell noch einmal erzählen.",
+   "schwierig": "Die Kinder meinen, das Loch fülle sich sofort: auf das viel längere Füllen beim echten See hinweisen. Sand rutscht über die Kohle und das Loch verschwindet: feuchteren Sand nehmen und die Kante andrücken. Wünsche widersprechen sich und werden zum Streit: beide an verschiedene Ufer legen und fragen, wen sie stören.",
+   "momente": "Beim Versetzen der Häuser: Denkt ein Kind an die Menschen darin? Beim Graben: Sagt es, warum gegraben wird? Beim Erzählen: Nennt es die drei Schritte in der richtigen Folge? Beim Wunsch: Begründet es nur mit sich selbst oder auch mit anderen?"
+  }
  },
  "blaetter": [
   {
@@ -580,7 +618,7 @@
      "zl": 1,
      "sp": 3,
      "kopf": false,
-     "zh": 55
+     "zh": 48
     },
     {
      "typ": "aufgabe",
@@ -598,13 +636,16 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Wer freut sich heute über den See? Wer hatte früher dort etwas anderes?",
+     "anw": "Wer freut sich über den See, wer verlor etwas?",
      "niveau": 3,
-     "z": 2,
+     "z": 1,
      "lin": "2",
-     "loesung": "Badegäste freuen sich. Früher hatten Menschen dort Häuser oder Felder."
+     "loesung": "Badende freuen sich. Dorfleute verloren Häuser."
     }
    ]
   }
+ ],
+ "quellenThemen": [
+  "sachunterricht/wasser"
  ]
 }

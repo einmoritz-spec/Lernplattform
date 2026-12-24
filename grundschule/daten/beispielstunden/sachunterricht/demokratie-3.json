@@ -238,8 +238,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Ruft die Kreise nacheinander. Jedes Kind legt sein Bild zu gleichen oder ähnlichen Bildern in die Mitte und sagt: „Meins passt zu …, weil …“\nStellt vor jeden Stapel einen Becher und legt ein Bild obenauf.\nGibt jedem Kind 2 Steckwürfel: „Jeder Würfel ist eine Stimme. Wirf sie in zwei verschiedene Becher. Dein eigener Wunsch darf dabei sein.“\nRuft gruppenweise auf; die anderen schließen die Augen.\nSteckt mit den Kindern aus jedem Becher einen Turm, stellt die Türme nebeneinander und fragt: „Welche drei sind am höchsten?“\nSind zwei Türme auf Platz drei gleich hoch, stimmen alle noch einmal nur über diese zwei ab, jedes Kind mit einer Hand.\nLegt die drei Siegerbilder in die drei Reifen.",
-    "kinder": "Sortieren die Bilder und begründen, warum sie zusammengehören.\nWerfen ihre zwei Würfel ein.\nSehen zu, wie die Türme wachsen, und vergleichen sie.\nSagen: „Der Turm für die Kissen ist höher als der für die Pflanze.“",
+    "lehrer": "Ruft die Kreise nacheinander. Jeder Kreis bringt seine Häufchen in die Mitte und legt sie zu gleichen oder ähnlichen. Ein Kind sagt: „Das passt zusammen, weil …“\nStellt vor jeden Stapel einen Becher und legt ein Bild obenauf.\nGibt jedem Kind 2 Steckwürfel: „Jeder Würfel ist eine Stimme. Wirf sie in zwei verschiedene Becher. Dein eigener Wunsch darf dabei sein.“\nRuft gruppenweise auf; die anderen schließen die Augen.\nSteckt mit den Kindern aus jedem Becher einen Turm, stellt die Türme nebeneinander und fragt: „Welche drei sind am höchsten?“\nSind zwei Türme auf Platz drei gleich hoch, stimmen alle noch einmal nur über diese zwei ab, jedes Kind mit einer Hand.\nLegt die drei Siegerbilder in die drei Reifen.",
+    "kinder": "Legen ihre Häufchen zusammen und begründen, warum die Bilder zueinander gehören.\nWerfen ihre zwei Würfel ein.\nSehen zu, wie die Türme wachsen, und vergleichen sie.\nSagen: „Der Turm für die Kissen ist höher als der für die Pflanze.“",
     "medien": [
      {
       "typ": "frei",
@@ -289,7 +289,7 @@
    }
   ],
   "material": "Freigeräumte Ecke mit 1 Buch und 3 Gymnastikreifen\n24 Blätter A5, dicke Stifte, 1 Gong\n4 Redesteine\n10 Becher, 48 Steckwürfel in einer Farbe\nTafel und Kreide",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Mitbestimmen heißt, einen Wunsch mit Grund zu sagen, anderen zuzuhören und dann gemeinsam auszuwählen.\n– Es ist ein echtes Vorhaben. Mindestens ein Siegerding muss bis Freitag wirklich in der Ecke stehen.\n– Die Lehrkraft stimmt nicht mit ab und lenkt die Wahl nicht.\nErwartete Stapel\n– Kissen, Decke, Teppich, Pflanze, Kuscheltier, Bilder, Regal. Höchstens 10 Stapel, sonst ähnliche zusammenlegen lassen.\nDifferenzierung\n– Basis: Bild zeigen und ein Wort sagen, beim Wiederholen zeigen.\n– Erweitert: „weil“-Satz, ganzer Satz beim Wiederholen, Lösung für zwei Wünsche.\n– Alle stimmen mit gleich vielen Würfeln ab.\nWenn ein Kind nicht sprechen mag\n– Es zeigt sein Bild. Das Nachbarkind sagt, was es sieht, und fragt: „Stimmt das?“\nFrühe Kinder\n– Beim Malen: den Grund als zweites kleines Bild malen. Im Kreis: Bilder sortieren.\nWenn die Zeit knapp wird\n– Die Aufgabenverteilung am nächsten Morgen im Morgenkreis nachholen, die Frage nach dem Wunsch ohne Platz bleibt.",
+  "notizen": "Plan B\n– Zeit knapp: Aufgaben am nächsten Morgen verteilen, die Frage nach dem Wunsch ohne Platz bleibt.\n– Ein Kind mag nicht sprechen: Es zeigt sein Bild, das Nachbarkind sagt, was es sieht, und fragt „Stimmt das?“.\n\nErwartetes Ergebnis\n– Stapel wie Kissen, Decke, Teppich, Pflanze, Kuscheltier, Bilder, Regal. Höchstens 10, sonst ähnliche zusammenlegen.\n– Mindestens ein Siegerding steht bis Freitag in der Ecke.\n\nOrganisation\n– Die Lehrkraft stimmt nicht mit ab und lenkt die Wahl nicht.\n– Schnelle Kinder malen beim Wunschbild den Grund als zweites Bild und ordnen im Kreis die Bilder.",
   "sachanalyse": "Mitreden\n– Zur Demokratie gehört die Meinungsfreiheit: Alle dürfen ihre Meinung frei sagen, aber niemanden beleidigen [[hlmei]]\n– Demokratie heißt „Herrschaft des Volkes“: Das Volk bestimmt in Wahlen, wer regieren soll [[bpbvp]]\nEntscheiden\n– Bei einer Abstimmung wird gemacht, was die Mehrheit entscheidet [[hldir]]\n– Bei einem Kompromiss stecken alle ein Stück zurück [[bpbkom]]\n– Ein Konsens ist eine Einigung trotz verschiedener Meinungen [[bpbkon]]\nWer verliert\n– Auch Minderheiten werden geschützt, wichtige Entscheidungen dürfen ihre berechtigten Interessen nicht übergehen [[hldekl]]\n– Kinder gehen oft davon aus, dass es für alle eine einzige gute Lösung gibt, dabei gehört der Streit zum Aushandeln dazu [[daengeli18 260–261]]\nIm Klassenraum\n– Persönliche Streitigkeiten gehören nicht ohne Weiteres vor die ganze Klasse [[daengeli18 261]]",
   "lernvoraussetzungen": "Die Kinder können ein Ding erkennbar malen und kurz davon erzählen. Lesen und Schreiben sind nicht nötig. Der Sitzkreis ist bekannt.",
   "lv": {
@@ -422,7 +422,41 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine Regel für unsere Ecke",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Kreisgespräch",
+    "Daumenprobe"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Fragt: „Alle wollen in die neue Ecke. Was machen wir dann?“\nSammelt zwei oder drei Vorschläge mit Grund und lässt mit dem Daumen abstimmen.\nMalt die gewählte Regel als Zeichen auf ein Blatt für die Ecke.",
+   "kinder": "Schlagen vor, zum Beispiel: „Immer vier Kinder“, „Die Sanduhr zeigt, wann man wechselt.“\nBegründen kurz und zeigen den Daumen.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Aufgaben schnell verteilt sind. Die Kinder merken, dass auch nach der Auswahl noch etwas gemeinsam geregelt werden muss."
+  },
+  "dida": {
+   "exemplar": "Die leere Ecke steht für alles in der Klasse, das nicht schon festgelegt ist und das Kinder mitgestalten können. An drei freien Plätzen lässt sich zeigen, was Mitbestimmen heißt: sagen, zuhören, auswählen und dann auch tun. Weil die Dinge wirklich einziehen, ist es kein Spiel mit folgenlosen Wünschen.",
+   "gegenwart": "Erstklässler wünschen sich viel und erleben, dass meist Erwachsene entscheiden, was im Raum steht. Sie kennen auch, dass der Lauteste sich durchsetzt. Hier bekommt jedes Kind ein Bild, eine Redezeit und gleich viele Stimmen.",
+   "zukunft": "Wunsch mit Grund, Zuhören und Auszählen kehren im Klassenrat und bei der ersten Klassensprecherwahl wieder. Die Türme bereiten außerdem das Vergleichen von Anzahlen in einem Schaubild vor.",
+   "struktur": "Am Anfang steht eine Grenze, die für alle Wünsche gilt. Innerhalb dieser Grenze ist jeder Wunsch gleich viel wert, bis die Stimmen gezählt sind. Die Auswahl lässt Wünsche übrig, und erst verteilte Aufgaben machen aus dem Ergebnis eine Veränderung im Raum.",
+   "zugang": "Die wirklich leere, ungemütliche Ecke stellt die Frage ohne ein Wort. Das gemalte Bild hält den Wunsch fest, auch wenn ein Kind wenig spricht. Die Würfeltürme zeigen das Ergebnis zum Anschauen und Anfassen.",
+   "bildung": "Die Kinder erfahren, dass ihr Raum gemeinsam gemacht wird und dass sie dabei eine Stimme haben, die genau so viel zählt wie jede andere. Sie erleben auch, dass man nicht alles bekommt und trotzdem dazugehört. Daraus soll die Bereitschaft wachsen, für das Gewählte etwas zu tun.",
+   "reduktion": "Ausgewählt sind Wünschen, Wiederholen, Stimmen mit Würfeln und Aufgaben verteilen. Wörter wie Mehrheit oder Minderheit bleiben weg, die Kinder sagen „höher“ und „hat keinen Platz“. Zwei Stimmen je Kind sind kein Wahlgrundsatz aus der Politik, aber jedes Kind hat gleich viele, und darauf kommt es an.",
+   "lernaufgabe": "„Unsere Ecke ist leer. Wünsch dir etwas für die Leseecke, sag warum, und sucht gemeinsam drei Dinge aus, die wirklich hineinkommen.“ Die Aufgabe führt vom eigenen Bild zur Entscheidung aller. Weil am Freitag etwas dastehen soll, fragen die Kinder von selbst, wer was holt.",
+   "methodik": "Jedes Kind malt zuerst allein, damit es nicht einfach den Wunsch des Nachbarkindes übernimmt. Erzählt wird in Sechserkreisen statt im Kreis mit allen, sonst wartet ein Kind sehr lange. Würfel in Bechern sind einer Abstimmung per Handzeichen vorzuziehen, weil man dort leicht den anderen folgt.",
+   "diff": "Alle malen, erzählen, stimmen mit zwei Würfeln ab und hören, was mit den übrigen Wünschen wird. Basis zeigt das Bild, sagt ein Wort und zeigt auf eine Aufgabenkarte. Erweitert spricht mit „weil“, wiederholt in ganzen Sätzen und sucht eine Lösung für zwei Wünsche. Die Lehrkraft hört es im Flüstergespräch beim Malen.",
+   "schwierig": "Ein Kind wünscht etwas, das nicht geht: sofort freundlich sagen, warum, und nach etwas Ähnlichem fragen. Ein Kind weint, weil sein Turm niedrig bleibt: die Enttäuschung benennen und gemeinsam suchen, wo ein Stück davon Platz hat. Würfel wandern in denselben Becher: zwei Becher vorher mit dem Finger zeigen lassen.",
+   "momente": "Beim Malen: Kann das Kind sagen, wozu sein Ding in der Ecke gut ist? Im Kreis: Gibt es den Wunsch davor wieder oder wartet es nur auf den eigenen? An den Türmen: Liest es das Ergebnis an der Höhe ab, auch gegen den eigenen Wunsch?"
+  }
  },
  "blaetter": []
 }

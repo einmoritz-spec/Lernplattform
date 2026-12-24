@@ -218,8 +218,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Erinnert an Händewaschen und verteilt Teller mit 32 Würfeln, Zahnstocher, Wasser und Ablaufkarten.\nLegt fest: Das Kind mit Allergie oder ohne Lust zum Kosten gibt, protokolliert oder wacht.\nGeht herum und prüft: Nase wirklich zu, Augen zu, Würfel ohne Kommentar.\nSagt nach je 6 Minuten: „Rollen wechseln.“",
-    "kinder": "Vier Rollen: Testerin oder Tester, Geber, Protokoll, Wächter.\nTester hält bei „zu“ die Nase zu, bevor der Würfel in den Mund kommt, und nennt eines der vier Lebensmittel.\nProtokoll trägt auf dem Blatt des Testers ein. Nach 8 Proben wechseln alle eine Rolle weiter.",
+    "lehrer": "Erinnert an Händewaschen und verteilt Teller mit 32 Würfeln, Zahnstocher, Wasser und Ablaufkarten.\nLegt fest: Das Kind mit Allergie oder ohne Lust zum Kosten gibt, protokolliert oder wacht.\nGeht herum und prüft: Augen zu, Würfel ohne Kommentar. Bei „zu“ bleibt die Nase zu, bis geraten ist.\nSagt nach je 6 Minuten: „Rollen wechseln.“",
+    "kinder": "Vier Rollen: Testerin oder Tester, Geber, Protokoll, Wächter.\nDie Testperson hält bei „zu“ die Nase zu, bevor der Würfel in den Mund kommt, kaut und nennt eines der vier Lebensmittel. Erst dann lässt sie los.\nDas Protokollkind trägt auf dem Blatt der Testperson ein. Nach 8 Proben wechseln alle eine Rolle weiter.",
     "medien": [
      {
       "typ": "karten",
@@ -373,7 +373,7 @@
    }
   ],
   "material": "Für 6 Gruppen: 3 Äpfel, 3 Birnen, 4 Möhren, 2 Kohlrabi, geschält und in Würfel von 1 cm geschnitten (48 Würfel je Sorte)\nJe Gruppe: 1 Teller mit Fächern für die 4 Sorten, 32 Zahnstocher, 4 Becher mit Wasser, 1 Küchentuch\nSchälmesser und Brett für die Lehrkraft, 4 Vorzeigeschalen",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder planen und prüfen den Versuch selbst. Das Ergebnis darf anders ausfallen als erwartet, dann wird nach Störungen gesucht.\nDifferenzierung\n– Basis: Bildplan ordnen, vier Säulen, Satzanfang.\n– Erweitert: Störquellen finden, acht Säulen, zweiten Durchgang planen.\n– Alle kosten, wenn sie wollen und dürfen, und haben eine Rolle.\nWenn Gruppen früher fertig sind\n– Sie überlegen, wie man mit derselben Methode prüfen könnte, ob die Augen mitschmecken.\nSicherheit und Hygiene\n– Allergien vorher bei den Eltern erfragen. Apfel, Birne und Möhre vertragen manche Kinder mit Pollenallergie nicht. Wer nicht kosten darf, gibt, schreibt oder wacht.\n– Hände waschen, jeder Würfel mit eigenem Zahnstocher, Würfel im Sitzen kauen.\n– Niemand muss probieren.\nWenn die Zeit knapp wird\n– Nur die vier Säulen für Apfel und Birne malen.",
+  "notizen": "Plan B\n– Zeit knapp: nur die vier Säulen für Apfel und Birne malen.\n– Lebensmittel nicht möglich: mit zwei Sorten Fruchtsaft in Bechern testen.\nErwartete Ergebnisse\n– Mit zugehaltener Nase werden Apfel und Birne meist schlechter erkannt. Möhre und Kohlrabi erkennt man oft auch an der Härte. Ein anderes Ergebnis bleibt stehen, dann wird nach Störungen gesucht.\n– Gruppen, die früh fertig sind, prüfen ihr Protokoll und überlegen eine Verbesserung.\nSicherheit und Hygiene\n– Manche Kinder mit Pollenallergie vertragen Apfel, Birne oder Möhre nicht. Wer nicht kosten darf, gibt, schreibt oder wacht.\n– Hände waschen, jeder Würfel mit eigenem Zahnstocher, im Sitzen kauen.\n– Niemand muss probieren.",
   "sachanalyse": "Schmecken und Riechen\n– Die Zunge schmeckt nur wenige Richtungen, die Nase erkennt Obst an seinen Aromastoffen [[gigleich]] [[ods 10]]\n– Mit zugehaltener Nase sind Apfel und Birne schwer zu unterscheiden [[gigleich]] [[ods 10]]\n– Die Zunge unterscheidet süß, sauer, salzig, bitter und umami [[gigesch]] [[ods 10]]\nVom Reiz zur Wahrnehmung\n– Reize laufen über Nerven zum Gehirn, erst dort entsteht die Wahrnehmung [[iqohr]]\n– Reichen die Angaben der Sinne nicht, ergänzt das Gehirn aus Erfahrung und kann sich irren [[dgillu]]\n– Derselbe Reiz wird nicht immer gleich gedeutet [[boeschl18 123]]\nRegeln beim Kosten\n– Beim bewussten Kosten ist man ruhig und setzt alle Sinne ein [[mot 17]] [[sas 7]]\n– Niemand verrät seine Eindrücke vorab [[mot 17]] [[sas 7]]",
   "lernvoraussetzungen": "Die Kinder können mit Tabellen umgehen, bis 24 addieren, durch 4 teilen und in Gruppen Rollen übernehmen. Versuche wurden schon durchgeführt, eigenständiges Planen ist neu.",
   "lv": {
@@ -445,11 +445,11 @@
   ],
   "vorher": [
    {
-    "t": "Eltern nach Lebensmittelallergien fragen und Einverständnis zum Kosten einholen",
+    "t": "Eltern nach Lebensmittelallergien fragen und das Einverständnis zum Kosten einholen",
     "tage": 7
    },
    {
-    "t": "Den Test mit zwei Erwachsenen durchspielen und die Zeit je Testperson messen: 8 Proben in etwa 5 Minuten",
+    "t": "Den Test mit zwei Erwachsenen durchspielen: 8 Proben sollen in etwa 5 Minuten gelingen, Möhre und Kohlrabi dürfen nicht zu hart sein",
     "tage": 2
    },
    {
@@ -457,7 +457,7 @@
     "tage": 1
    },
    {
-    "t": "Obst, Möhren und Kohlrabi waschen, schälen und kurz vor der Stunde würfeln, abgedeckt lagern",
+    "t": "Obst, Möhren und Kohlrabi waschen, schälen, kurz vor der Stunde würfeln und abgedeckt lagern",
     "tage": 0
    }
   ],
@@ -568,7 +568,46 @@
     "art": "text",
     "text": "Geschmack passiert nur auf der Zunge?\nStimmt ___   Stimmt nicht ___   Weiß nicht ___\n\nUnser Plan: Nur die Nase ändert sich.\nGleich bleiben: Augen zu, Würfelgröße, Wasser, Schweigen.\n\nRichtig geraten (höchstens 24):\n          Apfel | Birne | Möhre | Kohlrabi | alle\noffen:\nzu:\n\nRaten trifft etwa 1 von 4, bei 24 Proben etwa 6."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Schmecken die Augen mit?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Fragt: „Schmeckt roter Saft anders als gelber, auch wenn es derselbe ist? Plant den Test. Was ändert sich, was bleibt gleich?“\nLässt eine Gruppe vorstellen und die anderen nach Störungen suchen. Gekostet wird nichts.",
+   "kinder": "Planen in drei Sätzen, etwa: „Derselbe Apfelsaft, einmal rot gefärbt. Gleiche Becher, gleiche Menge. Die Testperson weiß nicht, dass es derselbe ist.“\nPrüfen den Plan der anderen Gruppe und nennen eine Störung.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Heft und Stift für jede Gruppe"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Forscherkongress früh endet. Die Regel „nur eine Sache ändern“ wird auf eine neue Frage übertragen, ohne dass wieder gekostet werden muss."
+  },
+  "dida": {
+   "exemplar": "Der Apfel-Birne-Test steht für die Prüfung einer Behauptung durch einen fairen Vergleich. Er zeigt an einem Fall aus dem eigenen Mund, dass Sinne zusammenwirken. Der Weg von der Behauptung über den Plan zu den Zahlen lässt sich auf andere Fragen der Naturwissenschaft übertragen.",
+   "gegenwart": "Viertklässler wissen, dass bei Schnupfen alles fade schmeckt, und halten trotzdem die Zunge für das einzige Organ des Geschmacks. Behauptungen aus Gesprächen und Videos nehmen sie oft ungeprüft. Die Stunde lässt sie eine davon selbst testen.",
+   "zukunft": "Nur eine Sache ändern, alles andere gleich halten und viele Werte sammeln ist die Grundform späterer Experimente. Auch das Lesen von Säulen und das Vergleichen mit der Zahl, die man durch Raten erreichen würde, kommen in Mathematik und Naturwissenschaften wieder.",
+   "struktur": "Die Frage, der Plan und die Aussage hängen zusammen: Nur wenn sich allein die Nase ändert, darf ein Unterschied ihr zugeschrieben werden. Die Aussage gilt für die getesteten Sorten und Personen. Treffer entstehen auch durch Raten und durch Fühlen der Härte.",
+   "zugang": "Die Behauptung „Geschmack passiert nur auf der Zunge“ spaltet die Klasse, und die Abstimmung macht die eigene Meinung sichtbar. Jedes Kind prüft sie im eigenen Mund. Die Störfälle zeigen anschaulich, was Fairness beim Testen heißt.",
+   "bildung": "Die Kinder erfahren, dass sich eine Behauptung prüfen lässt und dass ein ehrliches Ergebnis auch sagt, was offen bleibt. Sie erleben, dass ihre Wahrnehmung aus mehreren Sinnen entsteht und dass sie selbst nicht merken, woher ein Eindruck kommt, bis sie etwas weglassen.",
+   "reduktion": "Getestet werden nur vier Sorten und nur der Unterschied zwischen offener und zugehaltener Nase. Geschmacksrichtungen und der Weg der Reize bleiben weg. Die Aussage „Die Nase schmeckt mit“ vereinfacht, dass der Geruch zum Geschmackseindruck beiträgt, was für den Schulversuch richtig bleibt.",
+   "lernaufgabe": "„Plant einen Test, der zeigt, ob die Nase beim Schmecken hilft, und sagt danach, was ihr wirklich wisst.“ Die Aufgabe gibt das Ziel, aber nicht den Weg. Sie verlangt Entscheidungen über Gleiches und Verschiedenes und am Ende ein Urteil über die eigene Methode.",
+   "methodik": "Die Kinder planen vor dem Kosten, weil ein nachträglich erklärter Versuch nur noch befolgt wird. Die gemeinsame Planprüfung einigt die Klasse auf ein Verfahren, damit sich die Zahlen addieren lassen. Feste Ablaufkarten verhindern, dass jemand die Reihenfolge errät. Ein Vorführversuch mit einer Testperson gäbe zu wenige Werte.",
+   "diff": "Alle planen mit, übernehmen eine Rolle und malen Säulen. Basis ordnet den Bildplan, zählt Striche, malt vier Säulen und hat den Satzanfang. Erweitert plant ohne Karten, sucht Störquellen und malt acht Säulen. Die Lehrkraft gibt den Bildplan, wenn eine Gruppe nach der Einzelzeit keinen ersten Schritt findet.",
+   "schwierig": "Die Testperson lässt die Nase vor dem Raten los: Wächter erinnert, die Probe wird mit neuem Würfel wiederholt. Die Ergebnisse zeigen keinen Unterschied: die Störfallkarten auflegen und fragen, was der Plan nicht ausgeschlossen hat. Ein Kind sagt „Bewiesen“: fragen, für welche Sorten und wie viele Kinder das gilt.",
+   "momente": "Beim Planen: Nennt ein Kind etwas, das gleich bleiben muss, und kann sagen warum? Beim Testen: Verrät der Geber etwas, und bemerkt es jemand? Im Kongress: Trennt das Kind zwischen „bei uns war es so“ und „so ist es immer“?"
+  }
  },
  "blaetter": [
   {

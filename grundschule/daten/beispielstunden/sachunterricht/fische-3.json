@@ -296,8 +296,8 @@
      2,
      3
     ],
-    "lehrer": "Lässt die sechs Fische in die Mitte legen und zeigt auf das Tafelbild.\nGibt den Sprechstein reihum an sechs Kinder, je Gruppe eines: „Sag einen Satz: Ich habe …, der Fisch hat …“\nHält die Zeigekarte „Kiemen“ hoch: „Wozu braucht er sie?“\nDaumenprobe: „Ich kann erklären, womit der Fisch atmet.“",
-    "kinder": "Legen ihre Fische ab.\nSagen: „Ich habe Beine, der Fisch hat Flossen.“\nAntworten: „Zum Atmen im Wasser.“\nZeigen mit dem Daumen.",
+    "lehrer": "Lässt die sechs Fische in die Mitte legen und zeigt auf das Tafelbild.\nLässt zuerst jedes Kind seinem Nachbarn einen Satz sagen: „Ich habe …, der Fisch hat …“\nGibt dann den Sprechstein an sechs Kinder, je Gruppe eines.\nHält die Zeigekarte „Kiemen“ hoch: „Wozu braucht er sie?“\nDaumenprobe: „Ich kann erklären, womit der Fisch atmet.“",
+    "kinder": "Legen ihre Fische ab.\nSagen dem Nachbarkind ihren Satz.\nSagen: „Ich habe Beine, der Fisch hat Flossen.“\nAntworten: „Zum Atmen im Wasser.“\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "karten",
@@ -420,7 +420,7 @@
      {
       "v": "Auge",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M30 65 C55 25 120 25 160 60 C120 100 55 105 30 65 Z'/><path d='M160 60 L192 35 L184 62 L192 92 Z' fill='none'/><path d='M80 37 L105 14 L122 39 Z' fill='none'/><path d='M90 90 L104 112 L112 92 Z' fill='none'/><path d='M75 72 L100 82 L78 88 Z' fill='none'/><circle cx='50' cy='55' r='7' fill='gray'/><circle cx='50' cy='55' r='2' fill='black'/><path d='M31 68 L46 72'/><path d='M66 42 C78 55 78 75 66 90' stroke-width='3'/><path d='M92 45 C101 48 101 56 92 59' stroke-width='2'/><path d='M108 45 C117 48 117 56 108 59' stroke-width='2'/><path d='M124 47 C133 50 133 58 124 61' stroke-width='2'/><path d='M100 59 C109 62 109 70 100 73' stroke-width='2'/><path d='M116 59 C125 62 125 70 116 73' stroke-width='2'/><path d='M132 59 C141 62 141 70 132 73' stroke-width='2'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M30 65 C55 25 120 25 160 60 C120 100 55 105 30 65 Z'/><path d='M160 60 L192 35 L184 62 L192 92 Z' fill='none'/><path d='M80 37 L105 14 L122 39 Z' fill='none'/><path d='M90 90 L104 112 L112 92 Z' fill='none'/><path d='M75 72 L100 82 L78 88 Z' fill='none'/><circle cx='50' cy='55' r='8' fill='black'/><circle cx='50' cy='55' r='17' stroke-width='6'/><path d='M31 68 L46 72'/><path d='M66 42 C78 55 78 75 66 90' stroke-width='3'/><path d='M92 45 C101 48 101 56 92 59' stroke-width='2'/><path d='M108 45 C117 48 117 56 108 59' stroke-width='2'/><path d='M124 47 C133 50 133 58 124 61' stroke-width='2'/><path d='M100 59 C109 62 109 70 100 73' stroke-width='2'/><path d='M116 59 C125 62 125 70 116 73' stroke-width='2'/><path d='M132 59 C141 62 141 70 132 73' stroke-width='2'/></svg>"
      }
     ]
    },
@@ -428,7 +428,7 @@
     "id": "k2",
     "name": "Rätsel und Suchrufe",
     "art": "text",
-    "text": "Vor dem Aufdecken:\n„Unter dem Tuch liegt etwas, das du erraten sollst. Frage so, dass ich nur Ja oder Nein sagen kann.“\n\nBeim Aufdecken:\n„Das ist eine Forelle. Sie ist schon tot. Sie kommt aus dem Laden, Menschen essen sie. Darum gehen wir behutsam mit ihr um. Niemand muss sie anfassen.“\n\nSuchrufe, immer erst am Fisch, dann an dir:\n1. Auge! Kann der Fisch es zumachen? (Nein, er hat kein Lid.)\n2. Maul! Und bei dir? (Mund)\n3. Nase! (Zwei kleine Löcher. Der Fisch riecht damit, er atmet damit nicht.)\n4. Ohr! (Außen ist keines zu sehen.)\n5. Arme! (Vorn sitzen zwei Flossen.)\n6. Beine! (Weiter hinten sitzen zwei Flossen.)\n7. Was hat der Fisch noch, das du nicht hast? (Schwanzflosse, Rückenflosse, Schuppen)"
+    "text": "Vor dem Aufdecken:\n„Unter dem Tuch liegt etwas, das du erraten sollst. Frage so, dass ich nur Ja oder Nein sagen kann.“\n\nBeim Aufdecken:\n„Das ist eine Forelle. Sie ist schon tot. Sie kommt aus dem Laden, Menschen essen sie. Darum gehen wir behutsam mit ihr um. Niemand muss sie anfassen.“\n\nSuchrufe, immer erst am Fisch, dann an dir:\n1. Auge! Kann der Fisch es zumachen? (Nein, er hat kein Lid.)\n2. Maul! Und bei dir? (Mund)\n3. Nase! (Kleine Löcher vorn am Kopf. Der Fisch riecht damit, er atmet damit nicht.)\n4. Ohr! (Außen ist keines zu sehen.)\n5. Arme! (Vorn sitzen zwei Flossen.)\n6. Beine! (Weiter hinten sitzen zwei Flossen.)\n7. Was hat der Fisch noch, das du nicht hast? (Schwanzflosse, Rückenflosse, Schuppen)"
    },
    {
     "id": "k3",

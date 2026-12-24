@@ -53,7 +53,7 @@
     "diff": {
      "an": true,
      "basis": "mit den vier Frage-Bildkarten und der Situation Radsturz",
-     "erw": "mit der Situation Sturz vom Klettergerüst, ohne die Karten anzusehen"
+     "erw": "mit der Situation Roller-Unfall mit zwei Verletzten, ohne die Karten anzusehen"
     },
     "quelle": {
      "id": "th15-s-22",
@@ -118,8 +118,14 @@
     "kinder": "Überlegen und nennen Ideen, zum Beispiel „Einen Erwachsenen rufen“ oder „Anrufen“.\nLesen die 112 und zeigen sie mit den Fingern.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "große Karte mit der 112"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext und Satzanfänge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die 112 für die Tafel"
      },
      {
       "typ": "frei",
@@ -145,16 +151,22 @@
      2,
      4
     ],
-    "lehrer": "Spielt die Leitstelle und fragt ein Kind: „Notruf, wo ist es passiert?“, „Was ist passiert?“, „Wie viele sind verletzt?“, „Was ist verletzt?“\nLegt zu jeder Frage eine Bildkarte an die Tafel.\nLegt absichtlich sofort nach einer Antwort auf und fragt: „Was fehlt der Leitstelle jetzt?“\nSagt: „Ich lege erst auf, wenn die Leitstelle es sagt.“\nZeigt kurz die 110: „Damit ruft man die Polizei. Wenn jemand verletzt ist, wählen wir die 112.“",
+    "lehrer": "Spielt die Leitstelle und fragt ein Kind: „Notruf, wo ist es passiert?“, „Was ist passiert?“, „Wie viele sind verletzt?“, „Was ist verletzt?“\nLegt zu jeder Frage eine Karte an die Tafel.\nLegt absichtlich sofort nach einer Antwort auf und fragt: „Was fehlt der Leitstelle jetzt?“\nSagt: „Ich lege erst auf, wenn die Leitstelle es sagt.“\nZeigt kurz die 110: „Damit ruft man die Polizei. Wenn jemand verletzt ist, wählen wir die 112.“",
     "kinder": "Antworten auf die Fragen mit dem Beispiel Mia.\nErklären, warum das Auflegen schadet: Die Leitstelle kann nichts mehr fragen.\nSprechen die vier Fragen im Chor nach und zeigen dazu vier Finger.\nOrdnen an Beispielen zu: 110 Polizei, 112 Feuerwehr und Rettungsdienst.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "vier Frage-Bildkarten (Ort, was, wie viele, Verletzung) und eine Karte „Warten“"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragekarten der Leitstelle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die 112 für die Tafel"
      },
      {
       "typ": "frei",
-      "name": "Spieltelefon"
+      "name": "Spielzeugtelefon"
      }
     ],
     "kommentar": "Das Vormachen mit dem absichtlichen Fehler zeigt den Grund für die Regel, die sonst nur auswendig gelernt würde. Die vier Finger geben eine Merkhilfe."
@@ -174,16 +186,12 @@
      2,
      3
     ],
-    "lehrer": "Erklärt die drei Rollen: Anrufer, Leitstelle, Beobachter, und spielt eine Runde kurz vor.\nSagt deutlich: „Zum Üben rufen wir nie wirklich die 112 an. Wir nehmen nur das Spieltelefon.“\nGeht herum, hört zu und erinnert: „Sprich langsam, hör genau zu, antworte ganz.“",
+    "lehrer": "Erklärt die drei Rollen: Anrufer, Leitstelle, Beobachter, und spielt eine Runde kurz vor.\nSagt deutlich: „Zum Üben rufen wir nie wirklich die 112 an. Wir nehmen nur das Spielzeugtelefon.“\nGeht herum, hört zu und erinnert: „Sprich langsam, hör genau zu, antworte ganz.“",
     "kinder": "Wählen eine Situation vom Bogen und spielen den Notruf, Rücken an Rücken.\nDie Leitstelle stellt die Fragen vom Bogen, der Beobachter hakt ab.\nTauschen die Rollen, bis jedes Kind angerufen hat.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
-     },
-     {
-      "typ": "frei",
-      "name": "je Gruppe ein Spieltelefon"
      },
      {
       "typ": "werkz",
@@ -199,6 +207,20 @@
       "typ": "thema",
       "ref": "sachunterricht/erste-hilfe?abschnitt=versuche",
       "name": "Versuch „Notruf üben“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragekarten der Leitstelle"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe ein Spielzeugtelefon"
      }
     ],
     "kommentar": "Nur wer selbst gefragt wird, erlebt, ob die Antworten reichen. Rücken an Rücken ist das Gespräch wie am Telefon: Gesten helfen nicht, die Worte müssen stimmen.",
@@ -210,6 +232,16 @@
      "Fertig, wenn jedes Kind einmal angerufen hat.",
      "Der Beobachter sagt, welche Frage noch fehlt.",
      "Rollenspiel mit Blatt „Notruf üben“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spielt Toms Radsturz. Die Fragekarten liegen auf dem Tisch. Als Beobachter nur abhaken."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielt den Roller-Unfall mit zwei Verletzten ohne die Fragekarten. Der Beobachter gibt zusätzlich einen freundlichen Tipp."
+     }
     ]
    },
    {
@@ -232,6 +264,11 @@
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext und Satzanfänge"
      }
     ],
     "kommentar": "Die eigene Karte sichert die Nummer und die Regel und kann zu Hause neben das Telefon gehängt werden.",
@@ -264,19 +301,20 @@
     "kinder": "Nennen die schwierigste Frage, oft den genauen Ort.\nSchlagen vor: „Sie trösten und bei ihr bleiben.“\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Puppe als verletztes Kind"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragekarten der Leitstelle"
      },
      {
       "typ": "frei",
-      "name": "vier Frage-Bildkarten"
+      "name": "Puppe als verletztes Kind"
      }
     ],
     "kommentar": "Das Trösten gehört zum Helfen und nimmt die Sorge, mehr tun zu müssen. Die Daumenprobe zeigt, wer noch ein weiteres Üben braucht."
    }
   ],
-  "material": "Für die Tafel: große Karte mit der 112, vier Frage-Bildkarten (Ort, Ereignis, Anzahl, Verletzung), Karte „Warten“\nJe Dreiergruppe: ein Spieltelefon oder ausgeschaltetes altes Handy, ein Blatt 1\nPuppe als verletztes Kind\nVorher: Eltern kurz informieren und bei Kindern mit belastenden Erlebnissen behutsam vorgehen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Hilfe holen, nicht behandeln: Die Kinder sagen der Leitstelle, was sie wissen muss, und warten am Telefon.\n– Kühlen, Seitenlage und Verbände sind eigene Stunden.\n\nSicherheit\n– Nie zum Üben die echte 112 wählen. Spieltelefone oder ausgeschaltete alte Handys nehmen und klar sagen, dass nur gespielt wird.\n– Beim Nasenbluten den Kopf nicht nach hinten legen, falls Kinder danach fragen.\n– Wenn ein Kind von einem eigenen Notfall berichtet, in Ruhe zuhören und nach der Stunde nachfragen.\n\nDifferenzierung\n– Basis: Situation Radsturz, Bildkarten an der Tafel, nur abhaken als Beobachter, Satzanfänge.\n– Erweitert: Situation Sturz mit Armschmerzen, Rückmeldung geben, 110 und 112 unterscheiden.\n– Sprache: Die Wörter Leitstelle, verletzt, auflegen und warten mit Bild an die Tafel.\n\nWenn die Zeit knapp wird\n– Die Sicherung entfällt als Blatt und wird mündlich mit den vier Fingern wiederholt.",
+  "material": "8 Spielzeugtelefone oder alte Handys ohne Akku\n1 Puppe als verletztes Kind\nJe Dreiergruppe: 1 Blatt „Wir üben den Notruf“; je Kind: 1 Blatt „Meine Notruf-Karte“\nTimer",
+  "notizen": "Plan B\n– Zeit knapp: Die Notruf-Karte wird mündlich mit vier Fingern wiederholt und später ausgefüllt.\n\nErwartetes Ergebnis\n– Jedes Kind nennt 112 und beantwortet: wo, was, wie viele, welche Verletzung. Es legt erst auf, wenn die Leitstelle es sagt.\n\nSicherheit\n– Nie zum Üben die echte 112 wählen. Alte Handys nur ohne Akku ausgeben.\n– Berichtet ein Kind von einem eigenen Notfall, ruhig zuhören und nach der Stunde nachfragen.\n– Kühlen, Seitenlage und Verbände gehören in eigene Stunden.\n\nOrganisation\n– Acht Dreiergruppen, jede Rolle etwa 4 Minuten. Rücken an Rücken sitzen.",
   "sachanalyse": "Hilfe holen\n– Bei einem Notfall wird über die 112 der Notruf abgesetzt [[dguveh 18]]\n– 112: Feuerwehr und Rettungsdienst, kostenlos über Festnetz und Handy, europaweit gültig [[dguveh 8]]\n– 110 ist die Nummer der Polizei [[johnot]]\n– Verletzte Kinder werden angesprochen und getröstet [[dguveh 19–20]]\n\nWas die Leitstelle wissen muss\n– Wo ist es passiert und was ist passiert? [[dguveh 8]]\n– Wie viele Verletzte gibt es, bei Kindern auch das ungefähre Alter, und welche Verletzungen? [[dguveh 8]]\n– Nicht auflegen, auf Rückfragen warten, bis die Leitstelle das Gespräch beendet [[dguveh 8]]\n\nBis die Hilfe kommt\n– Verletzte beruhigen, zudecken und ständig betreuen [[dguveh 89–90]]\n– Sturz mit Verdacht auf Knochenbruch: beruhigen, möglichst nicht bewegen, Notruf 112 [[dguveh 89–90]]\n– Bei einer Beule kühlen, das Kühlpack nie direkt auf die Haut legen [[dguveh 86]]",
   "lernvoraussetzungen": "Die Kinder haben oft schon von 110 und 112 gehört, verwechseln sie aber. Ihre eigene Adresse oder den Ort nennen können nicht alle sicher. Kurze Rollenspiele in Kleingruppen sind bekannt.",
   "lv": {
@@ -348,7 +386,135 @@
    "Der Schüler kann im Rollenspiel vollständig die Fragen der Leitstelle beantworten.",
    "Der Schüler kann als Beobachter im Rollenspiel genau mit der Checkliste den Notruf eines Partnerkindes überprüfen.",
    "Der Schüler kann am Beispiel eines Unfalls mit eigenen Worten begründen, warum man beim Notruf nicht sofort auflegen darf."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Die 112 für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "112",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fragekarten der Leitstelle",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wo ist es?",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Was ist passiert?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Wie viele?",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "Was tut weh?",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Warten!",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Anrufer",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Leitstelle",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Beobachter",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Erzähltext und Satzanfänge",
+    "art": "text",
+    "text": "Zu Beginn:\n„Auf dem Spielplatz fällt Mia vom Klettergerüst. Ihr Arm tut sehr weh. Kein Erwachsener ist in der Nähe. Was kannst du tun?“\n\nWörter an der Tafel: die Leitstelle, verletzt, auflegen, warten\n\nSatzanfänge:\nEs ist passiert bei …\nEs ist … gestürzt.\nIch lege nicht auf, weil …"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo genau bist du?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Die Leitstelle kann dich nicht sehen. Denk an eine Stelle in unserer Schule. Beschreibe sie, ohne den Namen zu sagen oder hinzuzeigen.“\nMacht ein Beispiel vor: „Bei der großen Treppe, neben der Tür zum Hof.“",
+   "kinder": "Beschreiben abwechselnd eine Stelle in der Schule.\nDas Partnerkind rät den Ort und fragt nach, wenn er noch unklar ist.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn alle Rollen einmal dran waren. Der Ort ist die erste Frage der Leitstelle und gelingt oft nur ungenau."
+  },
+  "vorher": [
+   {
+    "t": "Eltern kurz informieren und nach belastenden Erlebnissen einzelner Kinder fragen",
+    "tage": 7
+   },
+   {
+    "t": "Spielzeugtelefone oder alte Handys ohne Akku besorgen, je Dreiergruppe eines",
+    "tage": 3
+   },
+   {
+    "t": "Karten und Blätter drucken",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Notruf nach einem Sturz steht für jede Lage, in der ein Kind Hilfe holen muss, die nicht im Raum ist. Wer hier lernt, dass der andere nichts sieht und deshalb fragen muss, kann das auch bei einem Brand oder einem Unfall auf der Straße. Geübt wird nicht das Behandeln, sondern das Berichten.",
+   "gegenwart": "Zweitklässler haben oft von 112 und 110 gehört und verwechseln sie. Sie sind zunehmend auch ohne Erwachsene auf dem Spielplatz oder auf dem Schulweg. Am Telefon erzählen sie sonst gern die Geschichte und vergessen den Ort.",
+   "zukunft": "In Klasse 3 und 4 kommen kleine Hilfen, das Betreuen bis zum Eintreffen und die Seitenlage dazu; alle enden mit diesem Anruf. Die Fragen Wo und Was helfen später auch beim Melden an Polizei oder Schulsekretariat.",
+   "struktur": "Die Leitstelle braucht den Ort, um jemanden zu schicken, und die Art des Unfalls, um das Richtige zu schicken. Weil sie nur hört, hängt ihre Hilfe an den Antworten. Daraus folgt das Warten: Wer auflegt, nimmt ihr die Möglichkeit nachzufragen.",
+   "zugang": "Mias Sturz ohne Erwachsene stellt eine Frage, die Kinder sofort beantworten wollen. Der absichtlich zu frühe Abbruch macht sichtbar, was die Leitstelle noch nicht weiß. Rücken an Rücken erleben sie, dass Zeigen am Telefon nichts nützt.",
+   "bildung": "Die Kinder erfahren, dass es Menschen gibt, die auf einen Anruf hin helfen, und dass auch ein Kind diese Hilfe in Gang setzen darf. Sie erleben sich als jemand, der in einem Schreck etwas Bestimmtes tun kann, ohne alles allein lösen zu müssen.",
+   "reduktion": "Ausgewählt sind die 112, vier Fragen und das Warten. Die 110 wird nur benannt, andere Nummern bleiben weg. Echte Leitstellen fragen in eigener Reihenfolge und manchmal mehr; die vier Fragen reichen, weil die Leitstelle das Gespräch führt.",
+   "lernaufgabe": "„Ruf am Spielzeugtelefon Hilfe für das verletzte Kind, so dass die Leitstelle alles weiß, und leg erst auf, wenn sie es sagt.“ Ob es gelungen ist, zeigt die Gegenseite: Fehlt etwas, kann sie niemanden richtig losschicken. Das bringt die Kinder dazu, selbst nach dem fehlenden Punkt zu suchen.",
+   "methodik": "Vorgemacht wird zuerst mit einem Fehler, dann üben Dreiergruppen mit festen Rollen. Nur ein Arbeitsblatt zu den W-Fragen ließe offen, ob ein Kind unter Nachfragen antworten kann. Das Beobachterkind zwingt zum genauen Hinhören, und die Karte zum Ausfüllen kommt erst nach dem Sprechen.",
+   "diff": "Alle rufen an, fragen als Leitstelle und beobachten. Basis spielt den Radsturz mit den Fragekarten vor sich. Erweitert spielt den Unfall mit zwei Verletzten ohne Karten und gibt einen Tipp. Die Lehrkraft entscheidet in der ersten Runde: Wer den Ort ohne Nachfrage nennt, bekommt die zweite Situation.",
+   "schwierig": "Ein Kind nennt als Ort nur „bei uns“: als Leitstelle weiterfragen, bis man hinfinden könnte. Die Gruppe kichert und spielt die Verletzung aus: an die Rolle der Leitstelle erinnern, die nur zuhört. Ein Kind traut sich nicht zu sprechen: erst Leitstelle mit den Karten sein lassen.",
+   "momente": "Beim Vormachen: Merkt das Kind selbst, was nach dem Auflegen fehlt? Im Rollenspiel: Beginnt es mit dem Ort und antwortet auf Nachfragen genauer? Wartet es auf das Ende durch die Leitstelle? In der Reflexion: Nennt es für das Warten etwas, das es wirklich tun kann?"
+  }
  },
  "blaetter": [
   {
@@ -370,7 +536,7 @@
     },
     {
      "titel": "Situation ⭐⭐",
-     "text": "Mia ist auf dem Spielplatz am Waldweg vom Klettergerüst gefallen. Ihr Arm tut sehr weh. Sie weint.",
+     "text": "Im Park sind Ali und Jana mit ihren Rollern zusammengestoßen. Ali hat eine tiefe Wunde am Knie. Jana hält ihren Arm, er tut sehr weh.",
      "stil": "idee",
      "align": "links",
      "typ": "kasten"
@@ -398,7 +564,7 @@
        ""
       ],
       [
-       "Hat das Kind gewartet?",
+       "Wurde erst am Schluss aufgelegt?",
        ""
       ]
      ],

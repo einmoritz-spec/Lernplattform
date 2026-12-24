@@ -6,7 +6,7 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Maßnahmen zur gesunden Lebensweise ableiten, indem Angaben auf Getränkeverpackungen kritisch geprüft werden",
+  "grobziel": "Die eigene Getränkewahl mit Angaben auf Verpackungen prüfen und diskutieren",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,8 +14,8 @@
     "selbst"
    ],
    "quelle": {
-    "id": "th15-s-2",
-    "t": "Maßnahmen zur gesunden Lebensweise ableiten und nennen"
+    "id": "th26-s-5",
+    "t": "ihr eigenes Verhalten in Bezug auf Maßnahmen zur gesunden Lebensweise reflektieren und diskutieren (BNE)."
    }
   },
   "kinderziel": "Heute finde ich heraus, was wirklich in der Flasche ist, egal was vorne drauf ist.",
@@ -541,7 +541,7 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Jetzt würde ich lieber … wählen, weil …",
+      "v": "Ich wähle lieber …, weil …",
       "r": "",
       "bild": ""
      },

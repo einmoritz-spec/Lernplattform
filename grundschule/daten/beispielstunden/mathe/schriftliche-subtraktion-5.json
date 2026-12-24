@@ -241,7 +241,7 @@
      3
     ],
     "lehrer": "Bildet acht Dreiergruppen aus je einem Kind A, B und C und schreibt 5 204 − 1 876 an.\nSagt: „Alle rechnen erst für sich auf eigene Art. Dann erklärt jedes reihum. Die anderen fragen nach.“\nFragt: „Wo merkt sich jeder Weg den Übertrag? Was ist gleich?“",
-    "kinder": "Rechnen 5 204 − 1 876 und erhalten 3 328.\nErklären ihren Weg in der Reihenfolge A, B, C.\nMarkieren auf ihren Karoblättern Gleiches grün und Verschiedenes orange.\nHalten fest: „Alle rechnen Stelle für Stelle von rechts, nur der Übertrag wird anders behandelt.“",
+    "kinder": "Rechnen 5 204 − 1 876 und erhalten 3 328, mit Zeit auch 7 000 − 2 456 = 4 544.\nErklären ihren Weg in der Reihenfolge A, B, C.\nMarkieren auf ihren Karoblättern Gleiches grün und Verschiedenes orange.\nHalten fest: „Alle rechnen Stelle für Stelle von rechts, nur der Übertrag wird anders behandelt.“",
     "medien": [
      {
       "typ": "karten",
@@ -347,8 +347,8 @@
     "kommentar": "Die Familienwege werden gewürdigt statt ersetzt. Die Zielscheibe zeigt, wer beim Erklären noch Hilfe braucht."
    }
   ],
-  "material": "Je Gruppe (6 Expertengruppen): Zehner-System-Material, für Gruppe B Papierstreifen für Rechenstriche\nJe Kind: Expertenblatt A, B oder C, Karopapier, Briefpapier, grüner und oranger Stift\nPlakat mit Zielscheibe, 24 Klebepunkte",
-  "notizen": "Didaktischer Schwerpunkt\n– Die drei Verfahren werden nicht bewertet, sondern verstanden. Gleich ist: Stelle für Stelle von rechts. Verschieden ist der Übertrag.\n– Kein Kind wechselt heute sein Verfahren. Wer ein anderes als Experte lernt, rechnet danach wieder wie gewohnt.\nDifferenzierung\n– Basis: eigenes Verfahren, Sprechweise offen, Brief-Gerüst.\n– Erweitert: Erweitern, Begründung mit eigenen Zahlen, Aufgabe mit Null.\nFrühe Gruppen\n– Rechnen 903 − 456 auf allen drei Wegen.\nPlan B\n– Bringt niemand eine Familienrechnung mit, reichen die drei Musterrechnungen. Niemand muss erzählen, wer zu Hause hilft.\nWenn die Zeit knapp wird\n– Der Brief wird nur begonnen und als Hausaufgabe fertig geschrieben.",
+  "material": "Je Expertengruppe (6): Zehner-System-Material, für die B-Gruppen Papierstreifen für Rechenstriche\nJe Kind: Karopapier, 1 Briefbogen, grüner und oranger Stift\nLehrkraft: 1 Plakat mit Zielscheibe, 24 Klebepunkte, Timer",
+  "notizen": "Plan B\n– Keine Familienrechnung da: die drei Musterrechnungen reichen. Niemand muss sagen, wer zu Hause hilft.\n– Zeit knapp: den Brief nur beginnen und als Hausaufgabe beenden.\nErwartete Ergebnisse\n– 652 − 178 = 474, 934 − 567 = 367, 903 − 456 = 447.\n– 5 204 − 1 876 = 3 328, 7 000 − 2 456 = 4 544.\nOrganisation\n– Kein Kind wechselt heute sein Verfahren.\n– Je zwei Gruppen A, B und C, danach acht Dreiergruppen aus A, B und C.",
   "sachanalyse": "Die Verfahren\n– Sie unterscheiden sich in der Art, die Differenz zu bestimmen, und darin, wie der Übertrag behandelt wird [[pkbbi2 3]]\n– Welche Technik eingeführt wird, entscheidet die Lehrperson [[pkbmsk7b 144]]\n– Beim Entbündeln bleibt, anders als beim Erweitern, die Aufgabe selbst gleich [[pkbbi2 4]]\n– Beim Erweitern werden beide Zahlen verändert, etwa 94 − 48 zu 104 − 58, mit demselben Ergebnis [[pkbeentb 1]]\nVerstehen\n– Hinter dem Erweitern steht die Konstanz der Differenz [[pkbeentb 2]]\n– Es kann ausgeführt werden, ohne dass klar ist, woher die kleine Eins unten kommt [[pkbeentb 2]]\n– Jedes Kind sollte eine Übertragstechnik beherrschen [[pkbmsk7b 145]]\nElternhaus\n– Ein Elternbrief bittet, dem Kind nicht das eigene Verfahren beizubringen, und erklärt das Verfahren der Schule [[pkbpsub 1]]",
   "lernvoraussetzungen": "Die Kinder beherrschen ein Verfahren der schriftlichen Subtraktion, lesen Zahlen mit Stellenwerten sicher und haben schon in Gruppen Rollen übernommen.",
   "lv": {
@@ -435,7 +435,7 @@
     "saetze": 8,
     "liste": [
      {
-      "v": "5 204 − 1 876\n1. Jeder rechnet auf seine Art.\n2. A, B, C erklären reihum.\n3. Grün: gleich. Orange: verschieden.",
+      "v": "5 204 − 1 876\n1. Jeder rechnet auf seine Art.\n2. A, B, C erklären reihum.\n3. Grün: gleich. Orange: verschieden.\nDann: 7 000 − 2 456",
       "r": "",
       "bild": "zeichen:gruppe"
      }
@@ -453,7 +453,42 @@
    "Der Schüler kann in der Stammgruppe in nachvollziehbaren Schritten das eigene Verfahren an 5 204 − 1 876 erklären.",
    "Der Schüler kann beim Vergleich der drei Rechnungen genau Gleiches und Verschiedenes beim Übertrag markieren.",
    "Der Schüler kann im Elternbrief an einem Zahlenbeispiel begründen, warum verschiedene Rechenwege zum selben Ergebnis führen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welcher Übertrag fehlt?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Schreibt 5 204 − 1 876 = 4 438 untereinander an: „So hat ein ausgedachtes Kind gerechnet. Überschlagt, findet den Fehler und sagt, wie er in eurem Verfahren aussähe.“",
+   "kinder": "Überschlagen 5 200 − 1 900 = 3 300 und merken, dass 4 438 viel zu groß ist.\nFinden: An keiner Stelle wurde der Übertrag berücksichtigt.\nZeigen, was beim Tauschen durchgestrichen oder beim Auffüllen und Erweitern unten als kleine 1 stehen müsste.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel mit der Fehlerrechnung"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Briefe früh fertig sind. Derselbe Fehler sieht in jedem Verfahren anders aus, das prüft, ob die Kinder die Überträge wirklich vergleichen können."
+  },
+  "dida": {
+   "exemplar": "Drei Verfahren für dieselbe Aufgabe zeigen, was ein schriftliches Verfahren überhaupt ist: eine vereinbarte Art, Stelle für Stelle zu rechnen und den Übertrag festzuhalten. Die Beziehung zwischen Vereinbarung und Begründung gilt für jeden Rechenalgorithmus.",
+   "gegenwart": "Viertklässler erleben oft, dass Eltern, Großeltern oder neu zugezogene Kinder anders untereinander rechnen. Dann steht schnell die Frage im Raum, wer es falsch macht. Die Stunde nimmt diese Erfahrung auf.",
+   "zukunft": "In den weiterführenden Schulen treffen Kinder aus verschiedenen Grundschulen mit verschiedenen Verfahren zusammen. Das gleichsinnige Verändern wird später bei Termen und beim Rechnen mit Kommazahlen wieder wichtig.",
+   "struktur": "Alle drei Wege rechnen von rechts und Stelle für Stelle. Tauschen verändert nur die Bündelung der oberen Zahl, Auffüllen deutet die Aufgabe als Ergänzung, Erweitern vergrößert beide Zahlen gleich. Jedes Mal bleibt der Unterschied erhalten.",
+   "zugang": "Die Rechnungen aus den Familien hängen nebeneinander, mit demselben Ergebnis und verschiedenen Zeichen. Der Widerspruch „anders geschrieben, trotzdem richtig“ verlangt eine Erklärung. Die Kinder wissen, für wen sie erklären, nämlich für ihre Familie.",
+   "reduktion": "Verglichen werden drei verbreitete Verfahren an Aufgaben mit zwei Zahlen. Das Auffüllen und das Erweitern stehen jeweils nur in einer Sprechweise da. Kein Kind muss ein zweites Verfahren beherrschen, ein Verfahren sicher zu können bleibt das Ziel.",
+   "methodik": "Im Gruppenpuzzle muss jedes Kind erklären, ein Vortrag der Lehrkraft zu drei Verfahren ginge an den meisten vorbei. Erst die Expertenphase sichert, dass in der Stammgruppe niemand mit leeren Händen kommt. Geschrieben wird am Ende, wenn der Vergleich gelaufen ist.",
+   "diff": "Alle rechnen, erklären, vergleichen und schreiben den Brief. Basis bleibt beim gewohnten Verfahren und nutzt Sprechweise und Brief-Gerüst. Erweitert übernimmt das Erweitern und begründet die gleiche Differenz. Die Lehrkraft setzt nach dem letzten Fehlerbild ein, wer welches Blatt bekommt.",
+   "schwierig": "Kinder mischen in der Stammgruppe zwei Verfahren: jedes rechnet zuerst still und zeigt dann nur seine Kästchen. Die Null in 5 204 stockt beim Tauschen: am Material zwei Mal nacheinander tauschen. Ein Kind hält den fremden Weg für falsch: mit der Plusaufgabe prüfen lassen."
+  }
  },
  "blaetter": [
   {

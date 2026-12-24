@@ -1,20 +1,20 @@
 {
  "thema": "sachunterricht/gewaesser-erkunden",
  "titel": "Tümpel-Forscher: fangen, anschauen, zurück ins Wasser",
- "kurz": "Vor dem Ausflug zum Teich üben die Kinder an einer Wasserschüssel, wie man Kleintiere schonend fängt, anschaut und wieder freilässt.",
+ "kurz": "Vor dem Ausflug üben die Kinder an einer Wasserschüssel, wie man Kleintiere schonend fängt, anschaut und am selben Fleck wieder freilässt.",
  "klasse": "2",
  "dauer": 45,
  "funktion": "Einführung",
  "plan": {
-  "grobziel": "Eine Erkundung an einem Gewässer als außerschulischem Lernort vorbereiten",
+  "grobziel": "Das eigene Verhalten beim Erforschen von Wassertieren mit Rücksicht auf die Tiere und auf die eigene Sicherheit begründen",
   "grobMeta": {
    "th": [
     "methode",
     "selbst"
    ],
    "quelle": {
-    "id": "th15-s-6",
-    "t": "Erkundungen und Exkursionen zu außerschulischen Lernorten vorbereiten, durchführen, auswerten und dokumentieren"
+    "id": "th26-s-4",
+    "t": "Verantwortungsbewusstsein für das eigene Verhalten an und in Gewässern entwickeln (BNE)"
    }
   },
   "kinderziel": "Heute üben wir, wie Forscher Wassertiere anschauen, ohne ihnen weh zu tun.",
@@ -52,8 +52,8 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit Bildkarten der Schritte und einer festen Rolle",
-     "erw": "als Gruppenchef, der die Schritte für die anderen ansagt"
+     "basis": "mit den Schrittkarten neben der Schüssel",
+     "erw": "ohne Karten und mit Ansage jedes Schritts für die Gruppe"
     },
     "quelle": {
      "id": "th15-s-6",
@@ -101,10 +101,11 @@
   ],
   "phasen": [
    {
-    "phase": "Einstieg",
-    "min": 7,
+    "phase": "Einstieg: Werkzeug für den Teich",
+    "min": 6,
     "soz": [
-     "kl"
+     "kl",
+     "pa"
     ],
     "ort": "Sitzkreis",
     "methoden": [
@@ -114,19 +115,19 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt Sieb, weiße Schale, Lupe, Handtuch und Marmeladenglas in die Mitte, schweigend.\nFragt: „Wofür brauchen Forscher am Teich diese Dinge?“\nKündigt an: „Bald gehen wir an den Teich. Heute üben wir.“",
-    "kinder": "Nehmen ein Ding und erklären es: „Damit fange ich Tiere“, „Damit sehe ich sie groß.“\nÄußern Fragen, zum Beispiel „Tut das den Tieren weh?“",
+    "lehrer": "Legt Sieb, weiße Schale, Becherlupe, Handtuch und Marmeladenglas in die Mitte und wartet.\nFragt: „Wofür brauchen Forscher am Teich diese Dinge? Flüstert zu zweit drei Ideen.“\nGibt nacheinander fünf Kindern je ein Ding in die Hand.\nKündigt an: „Bald gehen wir an den Teich. Heute üben wir so, dass kein Tier leiden muss.“",
+    "kinder": "Flüstern mit dem Nachbarkind.\nErklären am Ding: „Damit fange ich Tiere.“ „Damit sehe ich sie groß.“ „In das Glas kommt Wasser.“\nÄußern Fragen, zum Beispiel „Tut das den Tieren weh?“",
     "medien": [
      {
       "typ": "frei",
       "name": "Sieb, weiße Schale, Becherlupe, Handtuch, Marmeladenglas"
      }
     ],
-    "kommentar": "Die echten Dinge machen den Ausflug greifbar. Die Sorge um die Tiere darf sofort auftauchen und führt zum Kern der Stunde."
+    "kommentar": "Das Flüstern zu zweit lässt jedes Kind drei Zwecke formulieren, bevor wenige vor allen sprechen. Die Sorge um die Tiere darf sofort auftauchen und führt zum Kern."
    },
    {
-    "phase": "Erarbeitung",
-    "min": 12,
+    "phase": "Vormachen: Die fünf Forscherschritte",
+    "min": 9,
     "soz": [
      "kl"
     ],
@@ -139,50 +140,67 @@
      2,
      4
     ],
-    "lehrer": "Macht es an einer Schüssel mit Wasser vor und spricht dazu: erst still sein, mit dem Sieb vorsichtig fangen, in die weiße Schale mit Wasser setzen und in den Schatten stellen, anschauen, am Fangort zurücksetzen.\nFragt: „Warum stelle ich die Schale in den Schatten?“\nHängt zu jedem Schritt eine Bildkarte an die Tafel. Nennt: Frösche und Libellen fängt man nicht.",
-    "kinder": "Schauen zu und sprechen die Schritte mit.\nVermuten: „In der Sonne wird das Wasser zu warm.“",
+    "lehrer": "Zeigt die Übungsschüssel mit einem Stein auf der linken Seite: „Das ist unser Teich. Unter dem Stein liegt ein Tier.“\nMacht die fünf Schritte vor und spricht dazu (Vormachtext): still sein, mit dem Sieb fangen, in die weiße Schale mit Wasser setzen, mit der Lupe anschauen, unter den Stein zurücksetzen.\nFragt: „Warum steht meine Schale auf dem Schattenplatz?“ und „Warum lege ich das Tier genau unter den Stein zurück?“\nHängt zu jedem Schritt eine Karte an die Tafel. Sagt: „Frösche und Libellen fängt niemand. Sie sind geschützt.“",
+    "kinder": "Schauen zu und sprechen jeden Schritt leise mit.\nVermuten: „In der Sonne wird das Wasser zu warm.“ „Unter dem Stein ist sein Zuhause.“\nWiederholen die fünf Schritte mit den Karten.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Schüssel mit Wasser, Sieb, weiße Schale"
+      "name": "1 Schüssel mit Wasser und Stein, Sieb, weiße Schale, Becherlupe, dunkles Blatt Papier als Schattenplatz"
      },
      {
-      "typ": "frei",
-      "name": "fünf Bildkarten zu den Schritten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Vormachtext"
      }
     ],
-    "kommentar": "Erst vormachen, dann nachmachen: Die Kinder sehen die Behutsamkeit, bevor sie selbst handeln. Gründe werden zu jedem Schritt genannt."
+    "kommentar": "Der Stein gibt dem Fangort eine sichtbare Stelle. So wird aus „zurücksetzen“ eine Handlung, die man richtig oder falsch machen kann."
    },
    {
-    "phase": "Übung",
-    "min": 18,
+    "phase": "Üben an der Teichschüssel",
+    "min": 15,
     "soz": [
-     "ga",
-     "ea"
+     "ga"
     ],
     "ort": "an Stationen",
     "methoden": [
      "Lernspiel",
-     "Aufgaben bearbeiten"
+     "Rollenspiel"
     ],
     "tz": [
      2,
-     3
+     4
     ],
-    "lehrer": "Teilt Gruppen ein und vergibt Rollen: Fänger, Schalenträger, Lupenchef, Zurücksetzer.\nBeobachtet, ob leise und vorsichtig gearbeitet wird, und lobt genau.\nSchnelle Gruppen bestimmen einen Gruppenchef, der die Schritte für die anderen ansagt.\nGibt nach dem zweiten Durchgang das Blatt aus. Wer früher fertig ist, schreibt eine eigene Forscherregel auf die Rückseite.",
-    "kinder": "Fangen die Tierkarten in Folie aus der Schüssel, legen sie in die Schale, schauen mit der Lupe und setzen sie zurück.\nWechseln die Rollen und ordnen danach die Sätze auf dem Blatt.",
+    "lehrer": "Stellt je Vierergruppe die Übungsschüssel an einen festen Platz und verteilt die Rollenkarten.\nStartet: „Jede Runde gehört einem Tier. Danach gebt ihr die Rolle nach links weiter.“\nGibt alle 3 Minuten ein Zeichen zum Wechsel.\nBeobachtet: Wird das Tier mit Wasser in die Schale gesetzt? Kommt es an seinen Fleck zurück?\nFragt an den Tischen: „Woher weißt du, wo es hingehört?“",
+    "kinder": "Fangen eine Tierkarte mit dem Sieb, setzen sie in die weiße Schale, schauen mit der Lupe und legen sie an denselben Fleck zurück.\nSagen in jeder Runde an, was sie tun.\nWechseln viermal die Rolle.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b2"
-     },
-     {
-      "typ": "blatt",
-      "ref": "b1"
-     },
-     {
       "typ": "frei",
-      "name": "je Gruppe eine Schüssel mit Wasser, Sieb, weiße Schale, Becherlupe, Handtuch"
+      "name": "je Gruppe 1 Schüssel mit Wasser und Stein, Sieb, weiße Schale, Becherlupe, Handtuch, dunkles Blatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten"
      },
      {
       "typ": "werkz",
@@ -190,20 +208,80 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Trockenübung trennt die Handhabung vom Ausflug. Am Teich sind die Schritte dann bekannt und die Aufmerksamkeit bleibt bei den Tieren.",
+    "kommentar": "Vier Runden mit wechselnden Rollen führen jedes Kind einmal durch jeden Handgriff. Am Teich sind die Schritte dann bekannt und die Aufmerksamkeit bleibt bei den Tieren.",
     "auftrag": [
-     "18 Minuten",
-     "Fangt, schaut und setzt zurück. Ordnet dann die Schritte auf dem Blatt.",
-     "In der Gruppe üben, das Blatt allein",
-     "Bildkarten an der Tafel, das Nachbarkind liest vor",
-     "Fertig, wenn jedes Kind eine Rolle hatte und die Sätze nummeriert sind.",
-     "Vergleicht eure Reihenfolge mit den Bildkarten an der Tafel.",
-     "Tierkarten, Sieb, Schale und das Forscherblatt"
+     "15 Minuten",
+     "Fangt, schaut an und setzt an denselben Fleck zurück.",
+     "In der Vierergruppe mit Rollenkarten",
+     "Schrittkarten an der Tafel",
+     "Fertig, wenn jedes Kind jede Rolle einmal hatte.",
+     "Die Gruppe prüft: Liegt jedes Tier wieder an seinem Fleck?",
+     "Teichschüssel, Sieb, Schale, Lupe und Tierkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spielt mit den Schrittkarten neben der Schüssel und zeigt bei jeder Handlung auf die passende Karte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielt ohne Karten. Das Lupenkind beschreibt dem Tier auf der Karte zwei Merkmale, das Zurücksetzkind nennt den Grund für den Fleck."
+     }
     ]
    },
    {
-    "phase": "Reflexion",
+    "phase": "Sichern: So forschen wir",
     "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Teilt das Blatt aus und liest mit dem Finger jede Aufgabennummer vor.\nSagt: „Nummeriert allein. Dann vergleicht ihr mit dem Nachbarkind.“\nHilft beim Lesen und fragt: „Was passiert vor der Lupe?“\nVergleicht zum Schluss die Reihenfolge mit den Karten an der Tafel.",
+    "kinder": "Nummerieren die Sätze, kreuzen richtig oder falsch an, malen ein Tier in seine Schale und schreiben den Grund fürs Zurücksetzen.\nVergleichen zu zweit und verbessern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten"
+     }
+    ],
+    "kommentar": "Nach dem Tun wird dieselbe Reihenfolge in Sätzen wiedergefunden. Der Vergleich mit der Tafel zeigt sofort, wer die Schritte vertauscht.",
+    "auftrag": [
+     "8 Minuten",
+     "Ordne die Schritte, kreuze an und begründe.",
+     "Erst allein, dann zu zweit",
+     "Karten an der Tafel, das Nachbarkind liest vor",
+     "Fertig, wenn alle fünf Sätze eine Nummer haben.",
+     "Vergleich mit den Karten an der Tafel",
+     "Blatt „So forschen wir“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgaben 1 bis 3. Das Nachbarkind liest die Sätze vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle vier Aufgaben und auf der Rückseite eine eigene Forscherregel mit Grund."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Darf es mit nach Hause?",
+    "min": 7,
     "soz": [
      "kl"
     ],
@@ -216,23 +294,24 @@
      1,
      4
     ],
-    "lehrer": "Setzt eine Tierkarte in die Schale und fragt: „Darf ich es mit nach Hause nehmen?“\nLässt begründen und mit dem Daumen zeigen: „Ich weiß, wie ich ein Wassertier behandle.“\nSammelt, was zum Ausflug mitmuss: Gummistiefel oder Wasserschuhe, Handtuch, passende Kleidung.",
-    "kinder": "Begründen: „Nein, das Tier braucht sein Wasser und seinen Platz.“\nZeigen mit dem Daumen und nennen, was sie mitbringen.",
+    "lehrer": "Setzt eine Tierkarte in die Schale: „Dieses Tier gefällt mir. Darf ich es mit nach Hause nehmen?“\nLässt begründen: „Was fehlt ihm bei mir?“\nHält Sieb, Lupe und Schale hoch: „Wozu brauchen wir das am Teich?“\nDaumenprobe: „Ich weiß, wie ich ein Wassertier behandle.“\nSammelt, was zum Ausflug mitmuss: Gummistiefel oder Wasserschuhe, Handtuch, passende Kleidung.",
+    "kinder": "Begründen: „Nein, es braucht sein Wasser und seinen Platz.“\nNennen den Zweck der Dinge.\nZeigen mit dem Daumen und sagen, was sie mitbringen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "eine Tierkarte und die weiße Schale"
+      "name": "1 weiße Schale, Sieb, Becherlupe"
      },
      {
-      "typ": "frei",
-      "name": "Liste für den Ausflug an der Tafel"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
      }
     ],
-    "kommentar": "Die Frage fordert die Begründung heraus und zeigt, ob die Kinder die Regel verstanden und nicht nur nachgesprochen haben."
+    "kommentar": "Die Versuchung, das Tier zu behalten, fordert die Begründung heraus und zeigt, ob die Regel verstanden oder nur nachgesprochen wurde."
    }
   ],
-  "material": "je Gruppe: Waschschüssel mit Wasser, feines Sieb, weiße flache Schale, Becherlupe, Handtuch, Tierkarten in Folie\nfür vorn: Marmeladenglas, fünf Bildkarten zu den Schritten, Forscherblatt für jedes Kind, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit steht im Mittelpunkt: behutsam fangen, kurz anschauen und am Fangort freilassen. Arten bestimmen und Pflanzen kommen beim Ausflug.\n– Geübt wird mit Karten, damit kein Tier unter dem Lernen leidet.\n\nDifferenzierung\n– Basis: Bildkarten, feste Rolle, Sätze werden vom Nachbarkind vorgelesen.\n– Erweitert: Gruppenchef sagt die Schritte an und findet eine eigene Regel.\n– Sprache: Sieb, Schale, Lupe und Fangort werden mit dem Ding gezeigt.\n\nWenn die Zeit knapp wird\n– Ein Durchgang an der Schüssel genügt, das Ankreuzen wird mündlich im Kreis gemacht.\n\nSicherheit\n– Wasser auf dem Boden sofort aufwischen. Beim Ausflug nur flache, gefahrlose Uferstellen wählen, feste Schuhe tragen und die Kinder nie unbeaufsichtigt ans Wasser lassen.",
+  "material": "6 Gruppentabletts, je 1 Waschschüssel mit Wasser, 1 flacher Stein, 1 feines Sieb, 1 weiße flache Schale, 1 Becherlupe, 1 Handtuch, 1 dunkles Blatt Papier\n1 weiterer Satz zum Vormachen, 1 Marmeladenglas\nTimer, Buntstifte",
+  "notizen": "Plan B\n– Kein Sieb in Klassenstärke: Suppenkellen oder Teesiebe nehmen.\n– Zeit knapp: nur zwei Übungsrunden, Aufgabe 2 mündlich.\nErwartete Ergebnisse\n– Reihenfolge: still sitzen, fangen, in die Schale setzen, anschauen, zurücksetzen.\n– Richtig oder falsch: richtig, falsch, falsch, richtig.\nSicherheit\n– Verschüttetes Wasser sofort aufwischen.\n– Beim Ausflug nur flache, gefahrlose Uferstellen, feste Schuhe, Kinder nie unbeaufsichtigt ans Wasser.\nOrganisation\n– Geübt wird nur mit Karten, kein Tier wird zum Lernen gefangen.",
   "sachanalyse": "Ausrüstung und Vorbereitung\n– Zur Ausrüstung gehören Becherlupe, Sieb oder Kescher, flache Schale, Glas, Handtuch sowie Wasserschuhe oder Stiefel [[tpw 46]]\n– Ein großer Müllbeutel wiegt wenig und hilft, Müll am Gewässer einzusammeln [[tpw 50]]\n\nSchonend beobachten\n– Wassertiere sind meist weich und verletzlich und verdienen Respekt [[tpw 48]]\n– Gefangen wird vorsichtig mit feinem Sieb, Kescher oder kleinen Gefäßen [[tpw 48]]\n– Die Tiere kommen in eine flache Schale mit Wasser; weiße Schalen bieten guten Kontrast [[tpw 48]]\n– Die Schale steht im Schatten, damit sich das Wasser nicht zu sehr erwärmt [[tpw 48]]\n– Die Tiere werden nur kurz beobachtet und am Fangort wieder freigelassen [[tpw 48]]\n– Alle heimischen Amphibien und Libellenarten stehen unter Naturschutz und werden mit Abstand beobachtet [[tpw 48]]\n\nVerhalten am Wasser\n– Gute Stellen sind flache, gefahrlose Ufer [[tpw 46–48]] [[tpw 48]]\n– Kinder spielen nie unbeaufsichtigt am Gewässer, sie können die Gefahren oft noch nicht einschätzen [[tpw 46–48]] [[tpw 48]]\n– Erst einige Minuten still am Ufer sitzen, dann kommen die ersten Entdeckungen [[tpw 46–48]] [[tpw 48]]\n– Im Bach finden viele Wasserorganismen unter Steinen Schutz vor der Strömung [[tpw 47]]",
   "lernvoraussetzungen": "Die Kinder kennen Teich, Bach oder Pfütze aus der Umgebung und wissen, dass Tiere Lebewesen sind. Kurze Sätze können sie lesen oder sich vorlesen lassen. In Gruppen mit verteilten Aufgaben zu arbeiten, ist in Grundzügen bekannt.",
   "lv": {
@@ -293,30 +372,176 @@
    "Der Schüler kann an der Übungsschüssel in der richtigen Reihenfolge das Fangen, Anschauen und Freilassen eines Wassertiers durchführen.",
    "Der Schüler kann mit dem Forscherblatt richtig die Forscherschritte ordnen.",
    "Der Schüler kann am Beispiel eines gefangenen Wassertiers mit einem Grund begründen, warum es bald an seinen Fangort zurückkommt."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Unser Fang ist in Not",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Liest drei Notfälle vor (Notfälle für Forscher): Schale in der Sonne, kaum Wasser in der Schale, Tier seit dem Vormittag gefangen.\nFragt nach jedem: „Was ist falsch? Was tust du zuerst?“",
+   "kinder": "Besprechen zu zweit und antworten: „In den Schatten stellen.“ „Sofort Wasser nachfüllen.“ „Zurück an seinen Platz.“\nSagen jeweils, was das Tier braucht.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Notfälle für Forscher"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Blatt früh fertig ist. Die Kinder wenden die Gründe auf Fälle an, die beim Üben nicht vorkamen."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tierkarten (in Folie)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "der Wasserläufer",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/gemeiner-wasserlaeufer.webp"
+     },
+     {
+      "v": "die Posthornschnecke",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/posthornschnecke.webp"
+     },
+     {
+      "v": "der Gelbrandkäfer",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/gelbrandkaefer.webp"
+     },
+     {
+      "v": "der Rückenschwimmer",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/rueckenschwimmer.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schrittkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Still sein",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "2 Fangen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "3 In die Schale",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "4 Anschauen",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "5 Zurücksetzen",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Fangkind",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Schalenkind",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Lupenkind",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Zurücksetzkind",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Vormachtext",
+    "art": "text",
+    "text": "„Zuerst sitze ich still und schaue.“\n„Ich fahre langsam mit dem Sieb unter das Tier. Nicht schlagen, nicht quetschen.“\n„Die Schale hat schon Wasser. Ich setze das Tier hinein und stelle die Schale auf den Schattenplatz.“\n„Ich schaue mit der Lupe: Wie ist sein Körper? Wie bewegt es sich?“\n„Nach kurzer Zeit kommt es genau an seinen Fleck zurück, hier unter den Stein.“"
+   },
+   {
+    "id": "k5",
+    "name": "Notfälle für Forscher",
+    "art": "text",
+    "text": "1. „Deine Schale steht in der prallen Sonne.“\n   Lösung: in den Schatten stellen, weil sich das Wasser erwärmt.\n2. „In deiner Schale ist nur noch eine Pfütze.“\n   Lösung: sofort Wasser aus dem Gewässer nachfüllen.\n3. „Das Tier ist seit heute Morgen in der Schale.“\n   Lösung: am Fangort freilassen. Tiere werden nur kurz beobachtet."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Tierkarten drucken, in Folie schweißen und prüfen, ob man sie mit dem Sieb gut aus dem Wasser heben kann",
+    "tage": 2
+   },
+   {
+    "t": "Schrittkarten und Rollenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "6 flache Steine sauber bürsten und 7 Schüsseln mit Sieb, Schale, Lupe und Handtuch auf Tabletts packen",
+    "tage": 1
+   },
+   {
+    "t": "Schüsseln knapp halb mit Wasser füllen und auf die Gruppentische stellen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Fangen, anschauen und freilassen steht für jede Erkundung, bei der Kinder Lebewesen kurz in die Hand bekommen. Wer am Wassertier lernt, dass Forschen dem Untersuchten nicht schaden darf, kann das auf den Regenwurm, die Assel oder die Blüte am Wegrand übertragen.",
+   "gegenwart": "Zweitklässler haben an Pfützen, am Parkteich oder im Urlaub schon Schnecken aufgehoben und Kaulquappen im Eimer betrachtet. Dabei steht der Eimer leicht in der Sonne oder das Tier wandert mit nach Hause. Genau diese beiden Handlungen stellt die Stunde zur Frage.",
+   "zukunft": "Die fünf Schritte sind beim Ausflug und bei späteren Gewässeruntersuchungen das Handwerk, auf dem das Bestimmen von Arten aufbaut. Der Gedanke, dass ein Lebewesen an einen bestimmten Ort gehört, trägt später die Frage, wie Tiere an ihren Lebensraum angepasst sind.",
+   "struktur": "Die Sache besteht aus einer Kette, in der jeder Schritt einen Grund beim Tier hat: Ruhe vor dem Fangen, weil es sonst flüchtet, Wasser und Schatten, weil es beides braucht, der Fangort, weil es dort zu Hause ist. Fehlt ein Glied, ist die Beobachtung für das Tier eine Gefahr.",
+   "zugang": "Die Übungsschüssel mit Stein ist ein Teich im Kleinen, an dem jeder Handgriff sichtbar wird. Fragwürdig wird die Sache, sobald das Vorführtier unter dem Stein gefunden ist: Wohin kommt es danach, und darf man es behalten?",
+   "bildung": "Die Kinder erfahren, dass Neugier auf ein Tier mit Verantwortung für sein Wohlergehen verbunden ist. Über sich selbst erfahren sie, dass sie mit ruhigen Händen etwas tun können, wovon ein Lebewesen abhängt. Ziel ist, dass sie das Zurücksetzen nicht als Verbot, sondern als Teil des Forschens ansehen.",
+   "reduktion": "Ausgewählt sind fünf Handgriffe und vier Kleintiere auf Fotos. Artmerkmale, Fangtechnik im Schlamm und Pflanzen bleiben für den Ausflug. Dass das Tier „an denselben Fleck“ zurückkommt, verkürzt den Begriff Fangort, trifft ihn aber richtig. Echte Tiere bewegen sich schneller als Karten, das wird beim Vormachen gesagt.",
+   "lernaufgabe": "„Fangt das Tier, schaut es an und bringt es so zurück, dass es ihm gut geht.“ Die Aufgabe lässt sich nicht durch Nachsagen lösen: Die Kinder müssen an der Schüssel entscheiden, ob Wasser in der Schale ist, wo sie steht und unter welchen Stein das Tier gehört.",
+   "methodik": "Erst wird vorgemacht, weil vorsichtiges Fangen aus einer Beschreibung nicht zu lernen ist. Geübt wird an der Schüssel statt am Ufer, damit Fehler niemandem schaden und wiederholt werden können. Das Blatt kommt nach dem Tun: Die Sätze bezeichnen dann Handlungen, die jedes Kind schon ausgeführt hat.",
+   "diff": "Alle durchlaufen die vier Rollen und bearbeiten das Blatt. Basis spielt mit Schrittkarten und bekommt die Sätze vorgelesen. Erweitert spielt ohne Karten, begründet den Fangort und schreibt eine eigene Regel. Ob eine Gruppe die Karten noch braucht, entscheidet die Lehrkraft nach der ersten Runde.",
+   "schwierig": "Die Kinder schlagen mit dem Sieb ins Wasser: anhalten, Hand führen und langsam unter die Karte fahren lassen. Die Schale wird leer befüllt: fragen „Was braucht das Tier gerade?“. Beim Blatt wird „still sitzen“ hinten eingeordnet, weil zuletzt geübt wurde: auf die erste Tafelkarte zeigen und die Runde nachspielen lassen.",
+   "momente": "Beim Üben: Legt das Kind das Tier von sich aus unter den Stein zurück oder irgendwo ins Wasser? Beim Blatt: Nennt der Satz zu Aufgabe 4 etwas, das das Tier braucht? In der Schlussrunde: Begründet das Kind das Nein zum Mitnehmen mit dem Tier und nicht nur mit „das darf man nicht“?"
+  }
  },
  "blaetter": [
-  {
-   "id": "b1",
-   "name": "Tierkarten für die Übungsschüssel",
-   "s": {
-    "titel": "Tierkarten zum Fangen",
-    "groesse": 16,
-    "klasse": "2",
-    "lin": "2"
-   },
-   "bs": [
-    {
-     "karten": "der Wasserläufer |  | bilder/sachunterricht/tpw/wirbellose/gemeiner-wasserlaeufer.webp | Foto: Frank Hecker\ndie Posthornschnecke |  | bilder/sachunterricht/tpw/wirbellose/posthornschnecke.webp | Foto: Frank Hecker\nder Gelbrandkäfer |  | bilder/sachunterricht/tpw/wirbellose/gelbrandkaefer.webp | Foto: Frank Hecker\nder Rückenschwimmer |  | bilder/sachunterricht/tpw/wirbellose/rueckenschwimmer.webp | Foto: Frank Hecker",
-     "inhalt": "wortbild",
-     "proSeite": "4",
-     "artikel": false,
-     "schnitt": true,
-     "quelle": true,
-     "typ": "begriffskarten"
-    }
-   ]
-  },
   {
    "id": "b2",
    "name": "Forscherblatt Tümpeln",

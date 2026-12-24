@@ -140,6 +140,11 @@
       "typ": "karten",
       "ref": "k4",
       "name": "Regeln und Sätze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regeln und Sätze"
      }
     ],
     "kommentar": "Die Kakaohand stellt ein Problem, das jedes Kind sofort versteht, ohne über den Körper eines Kindes zu sprechen."
@@ -158,8 +163,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt je Tisch Creme, Kakao, Papiertücher, Seife, 2 Schüsseln Wasser.\nSagt: „Jedes Kind bekommt einen kleinen Klecks Creme und eine Prise Kakao auf den Handrücken. Wer nicht möchte oder empfindliche Haut hat, macht es am Handschuh.“\nSchritt 1: „Mit dem trockenen Tuch wischen. Legt das Tuch auf das Feld ‚trocken‘.“\nSchritt 2: „Jetzt nur Wasser.“ Schritt 3: „Jetzt Wasser und Seife, gut reiben.“\nFragt: „Was blieb beim ersten Tuch, was beim zweiten auf der Haut?“",
-    "kinder": "Reiben Creme und Kakao ein und helfen sich.\nWischen mit je einem frischen Tuch und legen die drei Tücher nebeneinander auf die Feldkarten.\nBeschreiben: „Trocken bleibt es klebrig“, „Mit Wasser rutscht es weg, aber nicht ganz“, „Mit Seife geht es weg“.\nRäumen Schüsseln und Tücher weg.",
+    "lehrer": "Gibt je Tisch Creme, Kakao, Papiertücher, Seife, 2 Schüsseln Wasser und die drei Feldkarten.\nSagt: „Drei Hände bekommen den gleichen Klecks Creme mit Kakao. Wer nicht möchte oder empfindliche Haut hat, nimmt einen Einmalhandschuh.“\nRegel für einen fairen Vergleich: „Jede Hand wird gleich lang gerieben. Zählt bis 20.“\nHand 1: nur mit einem Tuch wischen. Hand 2: in Wasser reiben. Hand 3: mit Wasser und Seife reiben.\n„Dann tupft jede Hand mit einem neuen Tuch ab. Dieses Prüftuch zeigt, was noch auf der Haut war. Legt es auf die passende Feldkarte.“\nFragt: „Welches Prüftuch ist am saubersten? Warum?“",
+    "kinder": "Rühren Creme und Kakao an und geben auf drei Hände einen gleich großen Klecks.\nBehandeln jede Hand auf ihre Art und zählen bis 20.\nTupfen mit je einem neuen Prüftuch ab und legen die Tücher auf die Feldkarten.\nBeschreiben: „Trocken bleibt viel Braunes“, „Mit Wasser ist es noch fettig“, „Mit Seife ist fast alles weg“.\nWaschen am Ende alle Hände mit Seife und räumen auf.",
     "medien": [
      {
       "typ": "frei",
@@ -171,24 +176,24 @@
       "name": "Feldkarten Versuch"
      }
     ],
-    "kommentar": "Drei Tücher nebeneinander zeigen das Ergebnis, ohne dass es jemand behaupten muss. Jedes Kind wäscht selbst.",
+    "kommentar": "Gleicher Klecks und gleiche Zeit machen den Vergleich fair. Die Prüftücher halten fest, was auf der Haut blieb, ohne dass es jemand behaupten muss.",
     "auftrag": [
      "18 Minuten",
-     "Macht die Hand in drei Schritten sauber und vergleicht die Tücher.",
-     "Zu zweit, erst das eine, dann das andere Kind",
+     "Vergleicht an drei Händen, was trockenes Wischen, Wasser und Seife schaffen.",
+     "Zu zweit, drei von vier Händen",
      "Feldkarten trocken, Wasser, Seife",
-     "Fertig, wenn alle drei Tücher liegen und beide Hände sauber sind.",
-     "Seht euch das Tuch des Nachbarpaares an.",
+     "Fertig, wenn drei Prüftücher liegen und alle Hände sauber sind.",
+     "Seht euch die Tücher des Nachbarpaares an.",
      "Versuch Kakaohände"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Führen die drei Schritte aus und zeigen auf das Tuch, auf dem am meisten ist."
+      "t": "Führen die Schritte mit der Lehrkraft aus und zeigen auf das Prüftuch, auf dem am meisten ist."
      },
      {
       "n": "Erweitert",
-      "t": "Beschreiben jeden Schritt in einem Satz und vermuten, warum Wasser die Creme nicht gut löst."
+      "t": "Erklären, warum alle Hände gleich lang gerieben werden, und vermuten, warum Wasser die Creme schlecht löst."
      }
     ]
    },
@@ -390,7 +395,7 @@
      4,
      5
     ],
-    "lehrer": "Legt die drei Tücher noch einmal in die Mitte: „Was hat Seife gemacht?“\nLässt reihum einen Satz sagen: „Mein Tipp ist …“, wer mag.\nDaumenprobe: „Ich weiß, warum ältere Kinder öfter duschen.“\nSagt: „Fragen zum Körper darfst du mir auch leise allein stellen.“",
+    "lehrer": "Legt drei Prüftücher noch einmal in die Mitte: „Was hat Seife gemacht?“\nLässt reihum einen Satz sagen: „Mein Tipp ist …“, wer mag.\nDaumenprobe: „Ich weiß, warum ältere Kinder öfter duschen.“\nSagt: „Fragen zum Körper darfst du mir auch leise allein stellen.“",
     "kinder": "Antworten: „Mit Seife geht es besser.“\nSagen ihren Tipp oder geben weiter.\nZeigen mit dem Daumen.",
     "medien": [
      {
@@ -402,8 +407,8 @@
    }
   ],
   "sachanalyse": "Pflege und Älterwerden\n– Häufigeres Duschen und ein Deo gehören für viele Jugendliche zum Alltag [[bioel]]\n– Zu den Veränderungen bei Mädchen und Jungen zählt auch Schweißgeruch [[gbpu]]\n– Hinter den Veränderungen stehen Botenstoffe und Geschlechtshormone [[gbpu]]\n– Pickel kommen bei fast allen irgendwann vor [[iqak]]\n– Mädchen kommen oft etwa mit 9 Jahren, Jungen etwa mit 11 Jahren in die Pubertät, bei einzelnen Kindern weicht das ab [[iqpu]]\nUmgang in der Klasse\n– Die Frage, ob alles am eigenen Körper normal ist, kommt häufig auf [[bioel]]\n– Persönliches soll nicht weitererzählt und niemand ausgelacht werden [[bzgm29 11]]\n– Über Ziel, Inhalt und Formen der Sexualerziehung werden die Eltern unterrichtet [[thschg 46]]",
-  "material": "Je Tisch (6): 1 parfümfreie Handcreme, 1 Schälchen reiner Kakao, 1 Stück Seife, 2 Schüsseln mit lauwarmem Wasser, 1 Eimer für Schmutzwasser, 1 Handtuch, etwa 12 Papiertücher\nKoffer: 1 Seife, 1 Waschlappen, 1 frisches T-Shirt, 1 Paar Socken, 1 Haarbürste, 1 Päckchen Taschentücher\nDazu: 1 Puppe, 1 Deostift (nur zeigen), Einmalhandschuhe, Pinnwand, Buntstifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wasser allein reicht bei fettigem Schmutz oft nicht. Mit Seife und frischer Kleidung bleiben wir sauber, und mit dem Älterwerden braucht es mehr Pflege.\n– Geschlechtsmerkmale und Regelblutung sind hier kein Thema. Kommt eine Frage, sachlich und kurz antworten.\n– Über den Geruch oder die Sauberkeit einzelner Kinder wird nie gesprochen.\nDifferenzierung\n– Basis: zeigen, ein Satz von der Satzkarte, Tipp mit Bild und Wort.\n– Erweitert: drei Sätze frei, Nachfrage beantworten, Reihenfolge nach dem Sport, „weil“-Satz.\n– Alle waschen selbst und gehören zu einer Gruppe.\nSicherheit\n– Vorher Allergien und empfindliche Haut bei den Eltern klären, parfümfreie Creme, nicht auf wunde Stellen, Ersatz ist der Einmalhandschuh.\n– Kakao und Creme nicht in Augen und Mund. Verschüttetes Wasser sofort wischen.\n– Bürsten nie teilen: nur an der Puppe oder am eigenen Haar.\nWenn die Zeit knapp wird\n– Erklärrunde auf 1,5 Minuten je Gruppe kürzen, Tippkarte nur malen.",
+  "material": "Je Tisch (6): 1 parfümfreie Handcreme, 1 Schälchen reiner Kakao, 1 Stück Seife, 2 Schüsseln mit lauwarmem Wasser, 1 Eimer für Schmutzwasser, 1 Handtuch, etwa 20 Papiertücher\nPflegekoffer: 1 Seife, 1 Waschlappen, 1 frisches T-Shirt, 1 Paar Socken, 1 Haarbürste, 1 Päckchen Taschentücher\n1 Puppe, 1 Deostift (nur zeigen), Einmalhandschuhe, Pinnwand, Buntstifte, Schüssel Wasser für die Erklärrunde",
+  "notizen": "Plan B\n– Die Tücher unterscheiden sich kaum: gemeinsam auf die Haut schauen und mit dem Finger prüfen, wo sie noch glatt ist. Offen sagen, dass der Versuch nicht immer deutlich wird.\n– Die Zeit wird knapp: Erklärrunde auf 1,5 Minuten je Gruppe kürzen, Tippkarte nur malen.\nErwartete Ergebnisse\n– Trocken bleibt am meisten, mit Wasser bleibt ein fettiger Rest, mit Seife geht fast alles weg.\nSicherheit\n– Allergien und empfindliche Haut vorher klären, parfümfreie Creme, nicht auf wunde Stellen.\n– Kakao und Creme nicht in Augen und Mund. Verschüttetes Wasser sofort wischen.\n– Bürsten nie teilen, Deo nicht sprühen.\nOrganisation\n– Über Geruch oder Sauberkeit einzelner Kinder wird nie gesprochen.",
   "lernvoraussetzungen": "Die Kinder waschen sich die Hände selbstständig, können kurze Sätze lesen und schreiben und in Vierergruppen arbeiten. Ein Versuch zu zweit ist nicht neu.",
   "lv": {
    "vw": [
@@ -466,7 +471,7 @@
     "tage": 14
    },
    {
-    "t": "Versuch an der eigenen Hand ausprobieren: Nur trocken und nur Wasser müssen sichtbar Reste lassen, Seife deutlich weniger",
+    "t": "Versuch mit drei Händen ausprobieren: Trocken gewischt und nur Wasser müssen sichtbare Reste lassen, Seife deutlich weniger. Sonst mehr Creme nehmen.",
     "tage": 3
    },
    {
@@ -642,7 +647,39 @@
    "Der Schüler kann beim Vormachen in der Erklärrunde richtig die Handhabung eines Pflegedings darstellen.",
    "Der Schüler kann am Beispiel eines großen Bruders sachlich begründen, warum ältere Kinder öfter duschen und die Kleidung wechseln.",
    "Der Schüler kann zu zweit auf einer Tippkarte mit Bild und kurzem Satz einen Tipp zur Körperpflege formulieren."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Jonas zieht das alte Shirt an",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Erzählt: „Jonas duscht nach dem Sport. Dann zieht er das verschwitzte T-Shirt wieder an. Reicht das?“\nFragt: „Was würdet ihr Jonas raten? Warum?“",
+   "kinder": "Überlegen zu zweit und antworten: „Nein, das Shirt riecht noch.“\nSagen den Rat in einem Satz mit „weil“.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn der Tipp auf den Karten früh fertig ist. Die Kinder verbinden Waschen und frische Kleidung und begründen es an einem neuen Fall."
+  },
+  "dida": {
+   "exemplar": "Die Kakaocreme steht für Schmutz, der fettig auf der Haut haftet. An ihr wird ein Grundsatz der Körperpflege sichtbar: Wie man etwas reinigt, hängt davon ab, was darauf ist, und ein Mittel wie Seife leistet, was Wasser allein schlecht schafft.",
+   "gegenwart": "Zweitklässler waschen sich selbst, oft schnell und nur mit Wasser. Nach dem Sportunterricht, nach dem Essen und vor dem Frühstück begegnen ihnen klebrige Hände und verschwitzte Shirts.",
+   "zukunft": "Aus dem fairen Vergleich wird später das Planen von Versuchen mit nur einer veränderten Bedingung. Der Hinweis auf ältere Kinder bahnt die Stunden zu Pubertät und Hygiene in Klasse 3 und 4 an.",
+   "struktur": "Schmutz, Mittel und Zeit bestimmen das Ergebnis. Beim Menschen kommt hinzu, dass sich mit dem Älterwerden der Schweiß verändert und dann mehr Pflege und frische Kleidung nötig sind. Sauberkeit dient der Gesundheit und dem Wohlfühlen.",
+   "zugang": "Die versteckte Kakaohand macht ohne Worte ein Problem auf, das jedes Kind lösen will. Weil alle an der eigenen Haut arbeiten, ist das Ergebnis spürbar, und Jonas gibt dem Älterwerden eine Person, über die man reden darf.",
+   "bildung": "Die Kinder erfahren, dass sie für ihren Körper selbst sorgen können und dass diese Sorge sich mit dem Wachsen verändert. Sie lernen, Pflege als etwas Normales zu besprechen, ohne andere nach Geruch oder Aussehen zu bewerten.",
+   "reduktion": "Verglichen werden nur drei Reinigungsarten an fettigem Schmutz. Keime, Hautschutz und die Ursache der Seifenwirkung bleiben weg. Gesagt wird, dass Seife fettigen Schmutz lösen hilft, das reicht für die Beobachtung und ist fachlich richtig.",
+   "lernaufgabe": "„Macht drei Hände auf drei Arten sauber und findet mit dem Prüftuch heraus, welche Art am meisten schafft.“ Die Kinder müssen vergleichen und gleich lang reiben. So entsteht die Einsicht aus ihrem Ergebnis und nicht aus einem Merksatz.",
+   "methodik": "Der Versuch steht vor dem Pflegekoffer, weil er zeigt, warum Seife mehr ist als eine Gewohnheit. Die Erklärrunde mit Rollen verlangt, dass jedes Kind zeigt, spricht, fragt oder prüft. Ein Film über Keime würde Ursachen behaupten, die die Kinder nicht prüfen können.",
+   "diff": "Alle führen den Versuch durch, erklären einen Gegenstand und gestalten einen Tipp. Basis zeigt und sagt einen Satz von der Satzkarte, malt und schreibt ein Wort. Erweitert erklärt frei, begründet die gleiche Reibezeit und schreibt einen Satz mit „weil“. Wer beim Sprechen stockt, bekommt die Satzkarte mit dem ersten Satz.",
+   "schwierig": "Kinder reiben eine Hand länger: gemeinsam laut bis 20 zählen. Die Tücher werden vertauscht: Feldkarten vorher hinlegen und das Tuch sofort ablegen. Über ein Kind wird gesagt, es rieche: sofort stoppen, auf die Regel verweisen und später allein mit beiden sprechen.",
+   "momente": "Beim Prüftuch zeigt sich, ob ein Kind aus dem Tuch auf die Haut schließt. In der Erklärrunde hört man, ob es nur den Namen oder den Nutzen nennt. Bei Jonas wird sichtbar, ob es „größer werden“ mit „mehr Pflege“ verbindet und nicht bloß „weil er will“ sagt."
+  }
  },
  "blaetter": []
 }

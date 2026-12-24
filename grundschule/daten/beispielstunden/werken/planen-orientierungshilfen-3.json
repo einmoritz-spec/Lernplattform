@@ -231,7 +231,7 @@
    },
    {
     "phase": "Den Fangbecher bauen",
-    "min": 24,
+    "min": 22,
     "soz": [
      "ea",
      "pa"
@@ -244,20 +244,20 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt die Prickelregel: Becher umgedreht auf die Unterlage, Hand seitlich am Becher, von oben stechen.\nSteht beim Prickeln dabei und lässt Original neben dem Kind stehen.\nWer etwas vergessen hat, schreibt es zuerst in anderer Farbe auf den Zettel und geht dann in den Laden.\nImpuls: „Schau, wie der Knoten beim Original aussieht.“",
+    "lehrer": "Zeigt die Prickelregel: Becher umgedreht auf die Unterlage, Hand seitlich am Becher, von oben stechen. Danach liegt die Nadel flach auf dem Tablett.\nGeht beim Prickeln von Tisch zu Tisch und sammelt nach zehn Minuten alle Nadeln in einer Dose ein. Die Originale bleiben bei den Kindern stehen.\nWer etwas vergessen hat, schreibt es zuerst in anderer Farbe auf den Zettel und geht dann in den Laden.\nImpuls: „Schau, wie der Knoten beim Original aussieht.“",
     "kinder": "Stechen das Loch, fädeln die Schnur, knoten innen, fädeln die Perle auf und knoten.\nVergleichen mit dem Original.\nKaufen Vergessenes nach.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Tabletts, Originale"
+      "name": "Tabletts, Originale, 1 Dose für die Nadeln"
      }
     ],
     "kommentar": "Das Original steht als Orientierungshilfe griffbereit. Es ersetzt die Erklärung Schritt für Schritt.",
     "auftrag": [
-     "24 Minuten",
+     "22 Minuten",
      "Baue deinen Fangbecher wie das Original.",
      "Allein, das Partnerkind hält beim Knoten",
-     "Original, Lehrkraft beim Prickeln",
+     "Original, Partnerkind, Lehrkraft",
      "Fertig, wenn die Perle beim Schütteln nicht abfällt.",
      "Zugtest an der Perle",
      "Fangbecher"
@@ -265,17 +265,17 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Bekommt beim zweiten Knoten Hilfe und zieht ihn gemeinsam fest."
+      "t": "Bekommt beim zweiten Knoten Hilfe vom Partnerkind und zieht ihn gemeinsam fest. Danach Zugtest und Fangen üben."
      },
      {
       "n": "Erweitert",
-      "t": "Knotet selbst, hilft einem anderen Kind nur durch Zeigen am Original."
+      "t": "Knotet selbst, hilft einem anderen Kind nur durch Zeigen am Original und führt beim Fangen eine Strichliste mit 10 Versuchen."
      }
     ]
    },
    {
     "phase": "Ausprobieren und vergleichen: Was wurde vergessen?",
-    "min": 16,
+    "min": 18,
     "soz": [
      "kl",
      "ga"
@@ -288,7 +288,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Lässt 3 Minuten spielen: „Wie oft fängst du bei 10 Versuchen?“\nLegt die Zettel mit Nachkäufen in die Mitte und macht Striche an der Tafel.\nFragt: „Was wurde am häufigsten vergessen? Woran hätte man es am Original sehen können?“",
+    "lehrer": "Lässt 5 Minuten spielen: „Wie oft fängst du bei 10 Versuchen?“\nLegt die Zettel mit Nachkäufen in die Mitte und macht Striche an der Tafel.\nFragt: „Was wurde am häufigsten vergessen? Woran hätte man es am Original sehen können?“",
     "kinder": "Spielen und zählen ihre Fänge.\nNennen: „Die Unterlage“, „Die Nadel sieht man nicht, nur das Loch.“\nZeigen die Stelle am Original.",
     "medien": [
      {
@@ -312,8 +312,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Fragt: „Du willst eine Kette aus Perlen nachbauen. Was schaust du am Original an?“\nLässt die Kinder auf einem Zettel ein Gesicht malen: „Mein Zettel war vollständig.“",
-    "kinder": "Sagen: „Wie viele Perlen, welche Schnur.“\nMalen ihr Gesicht.",
+    "lehrer": "Fragt: „Du willst ein Lesezeichen mit Loch und Band nachbauen. Was schaust du am Original an?“\nLässt die Kinder auf einem Zettel ein Gesicht malen: „Mein Packzettel hat mir geholfen.“",
+    "kinder": "Sagen: „Welches Papier, welches Band, wie das Loch gemacht ist.“\nMalen ihr Gesicht.",
     "medien": [
      {
       "typ": "frei",
@@ -323,8 +323,8 @@
     "kommentar": "Die neue Aufgabe zeigt, ob das Vorgehen übertragen wird."
    }
   ],
-  "material": "Je Kind (24 und 2 Reserve): 1 Pappbecher, 1 Holzperle mit Loch, 1 Schnur 40 cm, 1 Tablett oder Deckel\nLäden (4): zusammen die Becher, Perlen und Schnüre, 24 Prickelnadeln, 24 Filzunterlagen, 24 Scheren, je ein paar Klebestifte, Pinsel und Buntpapier\nOriginale: 6 fertige Fangbecher und 1 zum Vorspielen\nJe Kind: ein Packzettel (Bilder oder Profi), 1 Lineal für Profis",
-  "notizen": "Didaktischer Schwerpunkt\n– Das Original zeigt Teile und Anzahlen direkt. Werkzeug erschließt man aus den Spuren: Loch, abgeschnittene Enden.\n– Eine Schrittfolge wird nicht geordnet, sie kommt nur beim Bauen vor.\nErwartete Lösung\n– Material: 1 Becher, 1 Perle, 1 Schnur. Werkzeug und Hilfsmittel: Prickelnadel, Unterlage, Schere. Kein Kleber, kein Pinsel, kein Papier.\nDifferenzierung\n– Basis: Bilder, Anzahl, Durchstreichen, Hilfe beim Knoten.\n– Erweitert: selbst schreiben, Werkzeug trennen, Schnur messen, Ladenkind.\nSicherheit\n– Prickelnadel nur an der Station mit Unterlage, die Hand nie unter der Nadel. Nadel nicht herumtragen, zurück in den Laden.\n– Die Schnur nicht um Hals oder Finger wickeln.\nWenn die Zeit knapp wird\n– Löcher vorstechen, dann entfällt Prickelnadel als Bauschritt, bleibt aber auf dem Zettel besprochen.",
+  "material": "Je Kind (24 und 2 Reserve): 1 Pappbecher, 1 Holzperle mit Loch, 1 Schnur 40 cm, 1 Tablett oder Deckel\nLäden (4): zusammen die Becher, Perlen und Schnüre, 24 Prickelnadeln, 24 Filzunterlagen, 24 Scheren, je ein paar Klebestifte, Pinsel und Buntpapier\nOriginale: 6 fertige Fangbecher und 1 zum Vorspielen\nJe Kind: ein Packzettel (Bilder oder Profi); Profis: 1 Maßband\n1 Dose für die Prickelnadeln; Reserve: 6 Perlenketten, je 5 Holzperlen",
+  "notizen": "Plan B\n– Zeit knapp: Löcher vorstechen. Die Prickelnadel bleibt auf dem Zettel und wird besprochen.\n– Schnur geht nicht durchs Loch: Loch mit der Nadel weiten, Ende neu mit Klebefilm umwickeln.\nErwartete Lösung\n– Material: 1 Becher, 1 Perle, 1 Schnur.\n– Werkzeug und Hilfsmittel: Prickelnadel, Unterlage, Schere. Kein Kleber, kein Pinsel, kein Papier.\nSicherheit\n– Gestochen wird nur im Sitzen auf der Unterlage, die Hand nie unter der Nadel. Die Nadel wird nicht herumgetragen und kommt in die Dose.\n– Die Schnur nicht um Hals oder Finger wickeln.\nOrganisation\n– Erste Ladenrunde: 8 Ladenkinder, 16 Kundschaft. Zweite Runde: die 8 Ladenkinder kaufen ein, während die anderen bauen.",
   "sachanalyse": "Orientierungshilfen\n– In der Schuleingangsphase nutzen Kinder beim Arbeiten Hilfen wie Original, Methodische Reihe, Piktogramme und technische Skizze [[lpwe26 11]]\n– Ausgehend vom Zweck wählen Kinder das passende Material aus und legen Werkzeuge und Hilfsmittel fest [[lpwe26 11]]\nPlanen beim Fertigen\n– Zur Vorbereitung gehört in Klasse 1/2, den Arbeitsplatz einzurichten und Werkzeuge bereitzulegen [[swk 7, 11]]\n– Eine Fertigung beginnt mit einem Bezug zur Lebenswelt, dem Benennen des Objekts und dem Besprechen der Aufgabe [[swk 37]]\n– Am Schluss wird das Werkstück getestet und nach vorher festgelegten Merkmalen besprochen [[swk 37]]\n– Wer sofort losbaut, übergeht das Prüfen und Messen des Materials vor dem Fertigen [[swk 22]]",
   "lernvoraussetzungen": "Die Kinder kennen Becher, Perle, Schere und Klebestift, lesen kurze Wörter und zählen sicher. Ein Überhandknoten wurde geübt.",
   "lv": {
@@ -407,6 +407,10 @@
    {
     "t": "Vier Läden aufbauen",
     "tage": 0
+   },
+   {
+    "t": "Je Tisch eine Perlenkette mit fünf Holzperlen als Original auffädeln",
+    "tage": 2
    }
   ],
   "karten": [
@@ -449,18 +453,58 @@
     "saetze": 4,
     "liste": [
      {
-      "v": "Kundschaft: „Ich brauche … Stück …“",
+      "v": "Kundschaft: „Ich brauche …“",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Ladenkind: „Hier sind … Stück. Noch etwas?“",
+      "v": "Ladenkind: „Bitte. Noch etwas?“",
       "r": "",
       "bild": ""
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Packzettel für eine Perlenkette",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Legt je Tisch eine fertige Kette aus fünf Holzperlen mit zwei Knoten hin: „Schreibt den Packzettel. Was sieht man, was muss man sich denken?“",
+   "kinder": "Zählen die Perlen, schreiben „5 Perlen, 1 Schnur, Schere“ und erklären: „Die Schere sieht man nicht, aber die Enden sind abgeschnitten.“\nVergleichen: „Eine Prickelnadel braucht man hier nicht, die Perlen haben schon Löcher.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Tisch 1 Perlenkette als Original"
+    },
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Zettel und Bleistift"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Becher früh fertig sind. Die Kinder übertragen das Ablesen auf ein neues Original und merken, dass nicht jedes Werkstück dieselben Werkzeuge braucht."
+  },
+  "dida": {
+   "exemplar": "Der Fangbecher hat drei Teile, die man sieht, und drei Werkzeuge, die man aus Spuren erschließen muss. An ihm lernen die Kinder, ein Original als Informationsquelle zu befragen: Woraus ist es, wie viele, womit wurde es bearbeitet? Diese Fragen passen auf jedes Werkstück, das man nachbauen will.",
+   "gegenwart": "Zweitklässler packen ihren Ranzen und erleben, was es heißt, etwas vergessen zu haben. Sie schauen sich Gebautes anderer an und wollen es auch haben. Ein Fangspiel zum Mitnehmen lohnt die Mühe.",
+   "zukunft": "Aus dem Packzettel wird in Klasse 3 die Stückliste mit Maßen und die Liste der Arbeitsmittel im Ablaufplan. Das Original bleibt neben Methodischer Reihe und Skizze eine Orientierungshilfe. Vor dem Fertigen das Material zu klären, gehört zu jeder späteren Werkaufgabe.",
+   "struktur": "Material steckt nach dem Bauen im Werkstück, Werkzeug und Unterlage sind wieder weg. Vom Loch schließt man auf die Nadel und die Unterlage, von den kurzen Enden auf die Schere. Die Anzahl gehört zu jeder Sache, und die Schnur braucht wegen der Knoten mehr Länge, als am fertigen Becher zu sehen ist.",
+   "zugang": "Die Regel, nur einmal in den Laden zu dürfen, macht aus dem Hinsehen eine Aufgabe mit Folgen. Das Original darf gedreht und befühlt werden. Was auf dem Zettel fehlt, fehlt nachher sichtbar auf dem Tablett.",
+   "reduktion": "Verlangt ist nur, was man braucht und wie viel, nicht die Reihenfolge der Schritte. Der Unterschied zwischen Material und Werkzeug wird so gefasst: Material bleibt im Becher, Werkzeug nicht. Hilfsmittel wie die Unterlage stehen mit beim Werkzeug.",
+   "methodik": "Der Zettel entsteht vor dem Material, sonst würde das Ausgeteilte die Antwort verraten. Der Materialladen prüft den Zettel ohne Urteil der Lehrkraft: Das Ladenkind gibt genau das Verlangte. Nachkaufen ist erlaubt und wird in anderer Farbe notiert, damit die Lücken im Gespräch nutzbar sind.",
+   "diff": "Alle untersuchen das Original, schreiben, kaufen ein und bauen. Basis hat Bilder mit Kästchen für die Anzahl, Erweitert schreibt frei, trennt Material von Werkzeug, misst die Schnur und bedient zuerst im Laden. Die Lehrkraft entscheidet nach der Schreibsicherheit und wechselt während der Stunde nicht den Zettel.",
+   "schwierig": "Die Prickelnadel wird vergessen, weil man sie nicht sieht: beim Nachkauf fragen, wie das Loch entstanden ist. Kinder kreuzen Kleber an, weil Basteln für sie Kleben heißt: am Original nach einer Klebestelle suchen lassen. Der Knoten rutscht durch das Loch: doppelten Knoten zeigen."
+  }
  },
  "blaetter": [
   {
@@ -482,7 +526,7 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgNjAwIDYwMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik03MCAzMCBMMTMwIDMwIEwxMTggMTEwIEw4MiAxMTAgWiIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QmVjaGVyPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDApIj48cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iMTg4IiBoZWlnaHQ9IjE4OCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIzIj48Y2lyY2xlIGN4PSIxMDAiIGN5PSI3MCIgcj0iMzAiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSI3MCIgcj0iNyIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGVybGU8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDAsMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik00MCA5MCBDNjAgMjAgOTAgMTMwIDExMCA2MCBTMTUwIDQwIDE2MCA4MCIgLz48L2c+PHRleHQgeD0iMTAwIiB5PSIxNDgiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNjaG51cjwvdGV4dD48dGV4dCB4PSIzMCIgeT0iMTgwIiBmb250LXNpemU9IjIwIj5BbnphaGw6PC90ZXh0PjxyZWN0IHg9IjExMiIgeT0iMTU4IiB3aWR0aD0iNDgiIGhlaWdodD0iMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMjAwKSI+PHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjE4OCIgaGVpZ2h0PSIxODgiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMyI+PGNpcmNsZSBjeD0iNjUiIGN5PSI1MCIgcj0iMTQiLz48Y2lyY2xlIGN4PSI2NSIgY3k9Ijk1IiByPSIxNCIvPjxwYXRoIGQ9Ik03NyA1NyBMMTYwIDkyIE03NyA4OCBMMTYwIDUzIi8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TY2hlcmU8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAsMjAwKSI+PHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjE4OCIgaGVpZ2h0PSIxODgiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMyI+PHJlY3QgeD0iNDUiIHk9IjU4IiB3aWR0aD0iNTUiIGhlaWdodD0iMjQiIHJ4PSIxMCIvPjxwYXRoIGQ9Ik0xMDAgNzAgTDE2NSA3MCIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UHJpY2tlbG5hZGVsPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAwLDIwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik01MCA0NSBMMTcwIDQ1IEwxNDUgMTA1IEwyNSAxMDUgWiIvPjxwYXRoIGQ9Ik0yNSAxMDUgTDI1IDExNSBMMTQ1IDExNSBMMTcwIDU1Ii8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5VbnRlcmxhZ2U8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxyZWN0IHg9Ijc1IiB5PSI0NSIgd2lkdGg9IjUwIiBoZWlnaHQ9IjY4IiByeD0iNiIvPjxyZWN0IHg9IjgwIiB5PSIyNSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjIwIi8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5LbGViZXN0aWZ0PC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik00MCAxMDUgTDEyMCA1NSIvPjxwYXRoIGQ9Ik0xMTggNjIgTDExMiA1MCBMMTUwIDI1IEwxNTggNDAgWiIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGluc2VsPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxyZWN0IHg9IjYwIiB5PSIyOCIgd2lkdGg9IjcwIiBoZWlnaHQ9Ijg1Ii8+PHJlY3QgeD0iNzUiIHk9IjQwIiB3aWR0aD0iNzAiIGhlaWdodD0iODUiLz48L2c+PHRleHQgeD0iMTAwIiB5PSIxNDgiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJ1bnRwYXBpZXI8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48L3N2Zz4=",
+     "src": "data:image/svg+xml;charset=utf-8,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgNjAwIDYwMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik03MCAzMCBMMTMwIDMwIEwxMTggMTEwIEw4MiAxMTAgWiIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QmVjaGVyPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDApIj48cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iMTg4IiBoZWlnaHQ9IjE4OCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIzIj48Y2lyY2xlIGN4PSIxMDAiIGN5PSI3MCIgcj0iMzAiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSI3MCIgcj0iNyIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGVybGU8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDAsMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik00MCA5MCBDNjAgMjAgOTAgMTMwIDExMCA2MCBTMTUwIDQwIDE2MCA4MCIgLz48L2c+PHRleHQgeD0iMTAwIiB5PSIxNDgiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNjaG51cjwvdGV4dD48dGV4dCB4PSIzMCIgeT0iMTgwIiBmb250LXNpemU9IjIwIj5BbnphaGw6PC90ZXh0PjxyZWN0IHg9IjExMiIgeT0iMTU4IiB3aWR0aD0iNDgiIGhlaWdodD0iMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMjAwKSI+PHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjE4OCIgaGVpZ2h0PSIxODgiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMyI+PGNpcmNsZSBjeD0iNjUiIGN5PSI1MCIgcj0iMTQiLz48Y2lyY2xlIGN4PSI2NSIgY3k9Ijk1IiByPSIxNCIvPjxwYXRoIGQ9Ik03NyA1NyBMMTYwIDkyIE03NyA4OCBMMTYwIDUzIi8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TY2hlcmU8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAsMjAwKSI+PHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjE4OCIgaGVpZ2h0PSIxODgiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMyI+PHJlY3QgeD0iNDUiIHk9IjU4IiB3aWR0aD0iNTUiIGhlaWdodD0iMjQiIHJ4PSIxMCIvPjxwYXRoIGQ9Ik0xMDAgNzAgTDE2NSA3MCIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UHJpY2tlbG5hZGVsPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAwLDIwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik01MCA0NSBMMTcwIDQ1IEwxNDUgMTA1IEwyNSAxMDUgWiIvPjxwYXRoIGQ9Ik0yNSAxMDUgTDI1IDExNSBMMTQ1IDExNSBMMTcwIDU1Ii8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5VbnRlcmxhZ2U8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxyZWN0IHg9Ijc1IiB5PSI0NSIgd2lkdGg9IjUwIiBoZWlnaHQ9IjY4IiByeD0iNiIvPjxyZWN0IHg9IjgwIiB5PSIyNSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjIwIi8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5LbGViZXN0aWZ0PC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik00MCAxMDUgTDEyMCA1NSIvPjxwYXRoIGQ9Ik0xMTggNjIgTDExMiA1MCBMMTUwIDI1IEwxNTggNDAgWiIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGluc2VsPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxyZWN0IHg9IjYwIiB5PSIyOCIgd2lkdGg9IjcwIiBoZWlnaHQ9Ijg1Ii8+PHJlY3QgeD0iNzUiIHk9IjQwIiB3aWR0aD0iNzAiIGhlaWdodD0iODUiLz48L2c+PHRleHQgeD0iMTAwIiB5PSIxNDgiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJ1bnRwYXBpZXI8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48L3N2Zz4=",
      "ratio": 1,
      "breite": 82,
      "unter": "",
@@ -501,7 +545,7 @@
    "id": "b2",
    "name": "Packzettel für Profis",
    "s": {
-    "titel": "Mein Packzettel",
+    "titel": "Mein Packzettel für Profis",
     "groesse": 14,
     "lin": "2",
     "klasse": "2"

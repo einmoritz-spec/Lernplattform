@@ -1,20 +1,20 @@
 {
  "thema": "sachunterricht/fische",
  "titel": "Unter dem Eis: Wie überstehen Fische den Winter?",
- "kurz": "Die Kinder beobachten, wo Eis schwimmt, zeichnen Fische in einen Wintersee und erklären, warum viele in der Tiefe bleiben.",
+ "kurz": "Die Kinder prüfen, wo Eis schwimmt, messen in einem hohen Glas oben und unten und erklären, warum viele Fische im Winter in der Tiefe bleiben.",
  "klasse": "4",
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Die Abhängigkeit der Fische von Wasser und Temperatur am Beispiel des Winters begründen",
+  "grobziel": "Am Beispiel des Winters erklären, wie Fische an das Leben in einem See angepasst sind",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "pr-ls-nawi34",
-    "t": "die Abhängigkeit der lebenden (hier: Tiere) von der nicht lebenden Natur (z.B. Boden, Wasser, Luft) erkennen"
+    "id": "th26-s-4",
+    "t": "erkennen, wie ausgewählte Lebewesen an ihren Lebensraum angepasst sind"
    }
   },
   "kinderziel": "Heute finden wir heraus, wie Fische unter dem Eis überleben.",
@@ -102,7 +102,7 @@
   "phasen": [
    {
     "phase": "Einstieg",
-    "min": 8,
+    "min": 7,
     "soz": [
      "kl",
      "pa"
@@ -115,8 +115,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt das Foto einer Eisdecke auf einem Gewässer und wartet.\nFragt: „Unter dem Eis leben Fische. Wie kann das gehen?“\nSammelt Vermutungen und schreibt sie ohne Wertung an die Tafel.",
-    "kinder": "Beschreiben das Foto und überlegen erst allein, dann zu zweit.\nVermuten, zum Beispiel „Die Fische frieren fest“ oder „Unten ist es wärmer“.",
+    "lehrer": "Zeigt das Foto einer Eisdecke auf einem Gewässer und wartet.\nFragt: „Unter dem Eis leben Fische. Wie kann das gehen?“\nSammelt Vermutungen und schreibt sie ohne Wertung an die Tafel.\nFüllt vor allen ein hohes Glas mit kaltem Wasser, gibt viele Eiswürfel hinein, stellt oben und unten ein Thermometer: „Das bleibt ruhig stehen. Am Ende lesen wir ab.“",
+    "kinder": "Beschreiben das Foto und überlegen erst allein, dann zu zweit.\nVermuten, zum Beispiel „Die Fische frieren fest“ oder „Unten ist es wärmer“.\nSagen voraus, welches Thermometer mehr anzeigen wird.",
     "medien": [
      {
       "typ": "thema",
@@ -126,13 +126,17 @@
      {
       "typ": "frei",
       "name": "Tafel für die Vermutungen"
+     },
+     {
+      "typ": "frei",
+      "name": "1 hohes Glas mit kaltem Wasser, Eiswürfel, 2 Thermometer"
      }
     ],
     "kommentar": "Die Frage lässt viele Vermutungen zu, auch die falsche, dass alle Fische schlafen oder erfrieren. Sie werden später geprüft."
    },
    {
     "phase": "Versuch",
-    "min": 10,
+    "min": 9,
     "soz": [
      "pa"
     ],
@@ -144,8 +148,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Gibt je Paar ein Glas Wasser und zwei Eiswürfel aus und fragt vorher: „Wo bleibt das Eis?“\nLässt beobachten und fragt: „Was passiert, wenn du den Würfel nach unten drückst und loslässt?“\nErklärt, dass Eis leichter ist als das Wasser und deshalb oben bleibt.",
-    "kinder": "Vermuten und notieren auf dem Forscherbogen.\nLegen die Eiswürfel ins Glas, drücken einen mit dem Löffel hinunter und lassen los.\nSchreiben auf, dass das Eis wieder nach oben kommt.",
+    "lehrer": "Gibt je Paar ein Glas Wasser und zwei Eiswürfel aus und fragt vorher: „Wo bleibt das Eis?“\nLässt beobachten: „Was passiert, wenn du den Würfel nach unten drückst und loslässt?“\nSagt: „Gleich große Stücke: Eis ist leichter als Wasser. Darum bleibt es oben.“\nFragt: „Was heißt das für einen See?“",
+    "kinder": "Notieren ihre Vermutung auf dem Forscherbogen.\nLegen die Eiswürfel ins Glas, drücken einen mit dem Löffel hinunter und lassen los.\nSchreiben auf, dass das Eis wieder nach oben kommt.\nVermuten: „Der See friert oben zu.“",
     "medien": [
      {
       "typ": "blatt",
@@ -156,9 +160,9 @@
       "name": "je Paar: durchsichtiges Glas, Wasser, zwei Eiswürfel, Löffel, Tuch"
      }
     ],
-    "kommentar": "Der kurze Versuch zeigt sicher eine Tatsache, auf der die Erklärung aufbaut. Die Temperatur von 4 °C wird nicht gemessen, sie steht im Infotext.",
+    "kommentar": "Der Versuch zeigt sicher die Tatsache, auf der die ganze Erklärung aufbaut: Ein See bekommt seinen Deckel oben. Jedes Paar erlebt selbst, dass Eis sich nicht unten halten lässt.",
     "auftrag": [
-     "8 Minuten",
+     "7 Minuten",
      "Vermute, probiere aus und schreibe deine Beobachtung auf.",
      "Zu zweit",
      "Satzanfang auf dem Forscherbogen",
@@ -168,8 +172,8 @@
     ]
    },
    {
-    "phase": "Erarbeitung",
-    "min": 19,
+    "phase": "Erarbeitung: Wo sind die Fische jetzt?",
+    "min": 15,
     "soz": [
      "ea",
      "pa"
@@ -181,11 +185,10 @@
      "Partnerkontrolle"
     ],
     "tz": [
-     3,
-     4
+     3
     ],
-    "lehrer": "Liest den Infotext gemeinsam an und klärt das Wort wechselwarm: Der Körper wird so warm wie das Wasser.\nGeht herum und fragt: „Wo hat es der Fisch am wärmsten?“ und „Warum frisst er nur wenig?“\nSammelt am Ende zwei Erklärungen mit dem Seebild an der Tafel.",
-    "kinder": "Lesen den Infotext und zeichnen Fische in das Bild des Sees.\nBearbeiten die Aussagen und wählen eine Sternaufgabe.\nErklären ihre Zeichnung dem Nachbarkind.",
+    "lehrer": "Liest den Infotext gemeinsam an und klärt das Wort wechselwarm: Der Körper wird so warm oder kalt wie das Wasser.\nGeht herum und fragt: „Wo ist es für den Fisch am wärmsten?“ und „Warum braucht er wenig Futter?“",
+    "kinder": "Lesen den Infotext und zeichnen Fische in das Bild des Sees.\nKreuzen die Aussagen an und bearbeiten die Sternaufgaben.\nErklären ihre Zeichnung dem Nachbarkind.",
     "medien": [
      {
       "typ": "blatt",
@@ -199,18 +202,57 @@
     ],
     "kommentar": "Text und Bild werden verbunden: Wer einen Fisch in die Tiefe zeichnet, muss sich für eine Stelle entscheiden und sie begründen.",
     "auftrag": [
-     "14 Minuten",
+     "13 Minuten",
      "Lies, zeichne die Fische ein und erkläre.",
      "Zuerst allein, dann mit dem Nachbarkind",
      "Infotext, Seebild, Satzanfänge an der Tafel",
      "Fertig, wenn die Fische im Bild sind und eine Sternaufgabe gelöst ist.",
      "Vergleiche mit dem Nachbarkind.",
      "Blatt „Fische im Winter“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest mit dem Partnerkind, zeichnet mindestens einen Fisch in die Tiefe und bearbeitet die Aufgaben 1 und 2."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beschriftet zwei Fischarten im See, bearbeitet alle vier Aufgaben und bereitet die Erklärung zum sinkenden Eis für die Sicherung vor."
+     }
     ]
    },
    {
+    "phase": "Sicherung: Der See im Schnitt",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeichnet den See an die Tafel und lässt ihn beschriften: „Wo ist das Eis? Wo sind 0 °C, wo 4 °C? Wohin gehören die Fische?“\nLässt zwei Kinder die Thermometer im hohen Glas ablesen und fragt: „Passt das zu unserem Bild?“\nSagt bei Bedarf: „Wasser von 4 °C ist am schwersten. Es sammelt sich unten.“\nLässt zu zweit den Merksatz mit Eis, Tiefe und wechselwarm sprechen.",
+    "kinder": "Nennen Stellen und Temperaturen.\nLesen ab und vergleichen, zum Beispiel „Unten ist es wärmer als oben“.\nSagen: „Das Eis schwimmt oben. In der Tiefe bleibt es 4 °C warm. Die Fische sind wechselwarm und ruhen dort.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "das hohe Glas mit den 2 Thermometern"
+     }
+    ],
+    "kommentar": "Die Messung am Glas macht aus der gelesenen Zahl eine Beobachtung. Das gemeinsame Schnittbild ordnet die einzelnen Sätze zu einer Erklärungskette."
+   },
+   {
     "phase": "Reflexion",
-    "min": 8,
+    "min": 7,
     "soz": [
      "kl"
     ],
@@ -234,9 +276,9 @@
     "kommentar": "Die Vermutungen vom Anfang werden geprüft. Die Sicherheitsregel ist im Winter wichtig, weil die Kinder vom Eis zu Versuchen verlockt werden könnten."
    }
   ],
-  "material": "Für die Klasse: Foto einer Eisdecke aus dem Thema Wasser, Tafel, Timer\nFür jedes Paar: durchsichtiges Glas, Wasser, zwei Eiswürfel, Löffel, Tuch\nFür jedes Kind: Forscherbogen „Wo bleibt das Eis?“ und Blatt „Fische im Winter“, Bleistift\nVorher: Eiswürfel im Gefrierfach vorbereiten.",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern ist der Zusammenhang: Eis schwimmt oben, in der Tiefe bleibt das Wasser 4 °C warm, dorthin ziehen sich viele Fische zurück und sparen Kraft.\n– Kiemen und Sauerstoff kommen nur am Rand vor und eignen sich für eine weitere Stunde.\n– Die Aussage zu 4 °C gilt für tiefe Seen, nicht für jeden flachen Teich.\n\nDifferenzierung\n– Basis: Satzanfänge, ein Fisch im Bild, Aussagen zum Ankreuzen.\n– Erweitert: Fischarten aus dem Text ins Seebild schreiben, Gedankenversuch zum sinkenden Eis.\n– Sprache: wechselwarm, Oberfläche und Tiefe werden am Seebild gezeigt.\n\nSicherheit\n– Gläser mit Abstand zur Tischkante, Wasser sofort aufwischen. Niemals auf zugefrorene Gewässer gehen.\n\nWenn die Zeit knapp wird\n– Der Versuch wird vorne gemeinsam vorgemacht.",
-  "sachanalyse": "Der See im Winter\n– Im See ist das Tiefenwasser im Winter 4 °C warm, das Wasser an der Oberfläche kann bis 0 °C abkühlen und gefrieren [[tpw 14]]\n– Wasser ist bei 4 °C am schwersten, das leichtere Eis schwimmt obenauf und schützt vor weiterer Abkühlung [[tpw 8]]\n– Unter dem Eis bleibt die Tiefe bei 4 °C [[tpw 14]]\nWie Fische den Winter überstehen\n– Viele Fischarten ziehen sich im Spätherbst und Winter in tiefere Zonen zurück [[tpw 14]]\n– Fische sind wechselwarm, ihre Körpertemperatur folgt der Wassertemperatur [[tpw 14]]\n– Die meisten bleiben wach, verhalten sich sehr ruhig, ihr Stoffwechsel ist heruntergefahren und sie fressen nur wenig [[tpw 14]]\n– Einige Fische wie die Schleie verfallen sogar in Winterstarre [[tpw 14]]\n– Der Karpfen hört unter 8 °C auf zu fressen und verfällt in Winterstarre [[gwf 74–75]]\n– Rotauge, Rotfeder und Brachse fühlen sich im Tiefenwasser wohler als im kälteren Wasser an der Oberfläche [[tpw 14]]\nZur Einordnung\n– Fische holen den Sauerstoff mit ihren Kiemen aus dem Wasser [[tpw 9]]\n– Nie allein ans Wasser gehen [[gwf 77]]",
+  "material": "Für die Klasse: Foto einer Eisdecke aus dem Thema Wasser, 1 hohes Glas oder Vase (etwa 25 cm), 2 Thermometer, etwa 25 Eiswürfel, Timer\nJe Paar (12): 1 durchsichtiges Glas mit Wasser, 2 Eiswürfel, 1 Löffel, 1 Tuch",
+  "notizen": "Plan B\n– Zeit knapp: Den Versuch der Paare vorn gemeinsam vormachen.\n– Glas zeigt keinen Unterschied: sagen, dass das Glas zu klein oder umgerührt war, und am Tafelbild weiterarbeiten.\nErwartete Ergebnisse\n– Das Eis schwimmt. Im Glas ist es unten meist wärmer als oben.\n– Richtig oder falsch: falsch, richtig, falsch.\n– Die 4 °C gelten für ausreichend tiefe Seen, nicht für jeden flachen Teich.\nSicherheit\n– Gläser mit Abstand zur Tischkante, Wasser sofort aufwischen.\n– Niemand geht allein ans Wasser. Zugefrorene Gewässer werden nicht betreten.",
+  "sachanalyse": "Der See im Winter\n– Im See ist das Tiefenwasser im Winter 4 °C warm, das Wasser an der Oberfläche kann bis 0 °C abkühlen und gefrieren [[tpw 14]]\n– Wasser ist bei 4 °C am schwersten, das leichtere Eis schwimmt obenauf und schützt vor weiterer Abkühlung [[tpw 8]]\n– Unter dem Eis bleibt die Tiefe bei 4 °C [[tpw 14]]\nWie Fische den Winter überstehen\n– Viele Fischarten ziehen sich im Spätherbst und Winter in tiefere Zonen zurück [[tpw 14]]\n– Fische sind wechselwarm, ihre Körpertemperatur folgt der Wassertemperatur [[tpw 14]]\n– Hecht, Barsch und Zander folgen als Raubfische ihren Beutefischen in die Tiefe [[tpw 14]]\n– Die meisten bleiben wach, verhalten sich sehr ruhig, ihr Stoffwechsel ist heruntergefahren und sie fressen nur wenig [[tpw 14]]\n– Einige Fische wie die Schleie verfallen sogar in Winterstarre [[tpw 14]]\n– Der Karpfen hört unter 8 °C auf zu fressen und verfällt in Winterstarre [[gwf 74–75]]\n– Rotauge, Rotfeder und Brachse fühlen sich im Tiefenwasser wohler als im kälteren Wasser an der Oberfläche [[tpw 14]]\nZur Einordnung\n– Fische holen den Sauerstoff mit ihren Kiemen aus dem Wasser [[tpw 9]]\n– Nie allein ans Wasser gehen [[gwf 77]]",
   "lernvoraussetzungen": "Die Kinder kennen Eis aus dem Alltag und wissen, dass ein Eiswürfel im Getränk oben schwimmt, oft ohne darüber nachgedacht zu haben. Fische als Tiere im Wasser sind bekannt, die Wörter wechselwarm und Winterstarre meist nicht.",
   "lv": {
    "vw": [
@@ -292,7 +334,7 @@
      "art": "sprache"
     },
     {
-     "t": "Eiswürfel rechtzeitig vorbereiten und Tücher bereitlegen",
+     "t": "Eis rechtzeitig vorbereiten, das hohe Glas vorher ausprobieren und Tücher bereitlegen",
      "art": "orga"
     }
    ],
@@ -304,7 +346,70 @@
    "Der Schüler kann mit einem Glas Wasser und Eiswürfeln genau die Lage des Eises beobachten.",
    "Der Schüler kann mit Hilfe des Infotextes richtig den Aufenthaltsort der Fische im Bild des Sees einzeichnen.",
    "Der Schüler kann mit Hilfe des Seebildes mit den Wörtern Eis, Tiefe und wechselwarm erklären, warum viele Fische den Winter unter dem Eis überstehen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Und wo ist der Hecht?",
+   "min": 5,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Zeigt auf das Tafelbild: „Die Rotaugen sind in der Tiefe. Der Hecht frisst Fische. Wo sucht ihr ihn im Winter? Begründet.“\nFragt: „Was wäre anders, wenn nur die kleinen Fische nach unten gingen?“",
+   "kinder": "Besprechen zu zweit und antworten: „Der Hecht ist auch unten, weil dort sein Futter ist.“\nÜberlegen: „Oben müsste er hungern oder lange suchen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Tafelbild"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Sicherung zügig gelingt. Die Kinder verbinden den Aufenthaltsort mit der Nahrung und sehen, dass im See eins vom anderen abhängt."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie überstehen Fische den Winter?\n\nWinterluft:  unter 0 °C\n______________________________________\nEis:  leichter als Wasser, schwimmt oben\n______________________________________\nDirekt unter dem Eis:  etwa 0 °C\n\nTiefe:  4 °C (dieses Wasser ist am schwersten)\n          ><>   ><>   viele Fische ruhen hier\n______________________________________\nGrund\n\nMerksatz: Das Eis schwimmt oben. In der Tiefe bleibt es 4 °C warm.\nViele Fische sind wechselwarm, ruhen dort und brauchen wenig Futter."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Mit dem hohen Glas ausprobieren: kaltes Leitungswasser und viele Eiswürfel, nicht umrühren. Nach 25 Minuten soll es unten mindestens 2 Grad wärmer sein als oben. Sonst nur das Tafelbild nutzen",
+    "tage": 3
+   },
+   {
+    "t": "Eiswürfel für 12 Paare und das hohe Glas einfrieren (etwa 50 Stück)",
+    "tage": 1
+   },
+   {
+    "t": "Blätter drucken, Gläser, Löffel und Tücher bereitstellen, Kühltasche für das Eis packen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Winter im See zeigt an einem Fall, dass Tiere mit den Eigenschaften ihres Lebensraums leben: Weil Eis schwimmt und unten 4 °C bleiben, gibt es einen Ort zum Ausharren. Dieselbe Frage lässt sich für Frösche, Igel oder Vögel im Winter stellen.",
+   "gegenwart": "Viertklässler sehen im Winter zugefrorene Teiche und hören die Warnung, das Eis nicht zu betreten. Was unter der Decke geschieht, bleibt unsichtbar. Viele vermuten, die Tiere dort müssten erfrieren oder schliefen alle.",
+   "zukunft": "Die Sonderrolle des Wassers bei 4 °C und die Abhängigkeit der Körpertemperatur von der Umgebung tragen später in Biologie und Physik. Auch der Gedanke, eine Erklärung aus mehreren belegten Gliedern zu bauen, wird wieder gebraucht.",
+   "struktur": "Die Erklärung ist eine Kette: Eis ist leichter und schwimmt, die Decke schirmt ab, das schwerste Wasser von 4 °C liegt unten, der wechselwarme Fisch wird dort so kalt wie dieses Wasser, bewegt sich wenig und braucht wenig Futter. Raubfische folgen der Beute.",
+   "zugang": "Das Foto der Eisdecke stellt eine Frage, deren Antwort man nicht sehen kann. Zwei Versuche machen Teile davon sichtbar: der wieder auftauchende Eiswürfel und die zwei Thermometer im hohen Glas, die über die Stunde still arbeiten.",
+   "bildung": "Die Kinder erfahren, dass eine unscheinbare Eigenschaft des Wassers darüber entscheidet, ob Lebewesen den Winter überstehen. Über sich selbst erfahren sie, dass sie etwas Unsichtbares aus Versuchen und Text erschließen und anderen erklären können.",
+   "reduktion": "Ausgewählt sind Schichtung, Wechselwärme und sparsame Lebensweise. Dichtekurve, Sauerstoff unter dem Eis und die Winterstarre einzelner Arten werden nur gestreift. „In der Tiefe 4 °C“ ist auf tiefe Seen begrenzt, das sagt die Lehrkraft ausdrücklich.",
+   "lernaufgabe": "„Erklärt mit einem Bild des Sees, wie ein Fisch den Winter überlebt, obwohl oben Eis ist.“ Die Kinder müssen entscheiden, wohin sie den Fisch zeichnen, und diese Stelle mit Eis, Temperatur und Körper begründen.",
+   "methodik": "Das Glas mit den Thermometern wird gleich zu Beginn angesetzt, weil die Schichtung Zeit braucht und so am Ende ein Befund vorliegt, der den Text prüft. Der Paarversuch kommt vor dem Lesen. Die Sicherung ist eine eigene Phase, weil die Kette aus vier Gliedern beim Einzelarbeiten leicht zerfällt.",
+   "diff": "Alle führen den Versuch durch und zeichnen Fische in den See. Basis liest mit Partner und löst zwei Aufgaben, die Satzanfänge an der Tafel stützen. Erweitert beschriftet Arten und denkt durch, was bei sinkendem Eis geschähe. Zeigt ein Paar den Fisch oben im Bild, liest die Lehrkraft mit ihm den Satz zur Tiefe noch einmal.",
+   "schwierig": "Kinder halten 4 °C für kalt und das Wasser oben für wärmer, weil oben die Luft ist: die Zahlen nebeneinander ans Tafelbild schreiben. Wechselwarm wird als „mal warm, mal kalt“ verstanden: am Beispiel sagen, so warm wie das Wasser ringsum. „Alle Fische schlafen“: auf den Satz verweisen, dass die meisten wach bleiben.",
+   "momente": "Beim Versuch: Überträgt ein Kind das schwimmende Eis von selbst auf den See? Beim Einzeichnen: Begründet es den Platz mit der Temperatur? Beim Merksatz: Sind alle Glieder verbunden oder nur Wörter aufgezählt?"
+  }
  },
  "blaetter": [
   {
@@ -349,7 +454,7 @@
    "bs": [
     {
      "titel": "Der See im Winter",
-     "text": "Oben kann das Wasser gefrieren. Das Eis ist leichter und schwimmt obenauf. In der Tiefe bleibt das Wasser 4 °C warm. Viele Fische ziehen sich dorthin zurück. Sie sind wechselwarm: Ihr Körper wird so kalt wie das Wasser. Sie bewegen sich wenig und fressen wenig. Rotauge, Rotfeder und Brachse sind lieber in der Tiefe.",
+     "text": "In einem tiefen See kann das Wasser oben gefrieren. Das Eis ist leichter als Wasser und schwimmt obenauf. In der Tiefe bleibt das Wasser 4 °C warm. Viele Fische ziehen sich dorthin zurück. Sie sind wechselwarm: Ihr Körper wird so kalt wie das Wasser. Sie bewegen sich wenig und fressen wenig. Rotauge, Rotfeder und Brachse sind lieber in der Tiefe.",
      "stil": "info",
      "align": "links",
      "typ": "kasten"
@@ -365,7 +470,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22500%22%20height%3D%22270%22%20viewBox%3D%220%200%20500%20270%22%3E%3Crect%20width%3D%22500%22%20height%3D%22270%22%20fill%3D%22%23ffffff%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2240%22%20width%3D%22480%22%20height%3D%2228%22%20fill%3D%22%23eef7fd%22%20stroke%3D%22%234b5563%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M10%2068%20H490%20V235%20Q370%20262%20250%20250%20Q120%20262%2010%20232%20Z%22%20fill%3D%22%23d6ebf8%22%20stroke%3D%22%234b5563%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M10%20232%20Q120%20262%20250%20250%20Q370%20262%20490%20235%20V268%20H10%20Z%22%20fill%3D%22%23d8c7a6%22%20stroke%3D%22%234b5563%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M10%20165%20H490%22%20stroke%3D%22%234b5563%22%20stroke-width%3D%221.5%22%20stroke-dasharray%3D%228%206%22/%3E%3Cpath%20d%3D%22M440%20232%20q-8%20-20%202%20-38%20q8%20-16%20-2%20-30%20M458%20232%20q8%20-18%200%20-36%22%20fill%3D%22none%22%20stroke%3D%22%233f7d53%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%2228%22%20font-family%3D%22sans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231f2937%22%3EWinterluft%3C/text%3E%3Ctext%20x%3D%2220%22%20y%3D%2260%22%20font-family%3D%22sans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231f2937%22%3EEis%3C/text%3E%3Ctext%20x%3D%2220%22%20y%3D%2292%22%20font-family%3D%22sans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231f2937%22%3EOberfl%C3%A4che%3A%200%20%C2%B0C%3C/text%3E%3Ctext%20x%3D%2220%22%20y%3D%22190%22%20font-family%3D%22sans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231f2937%22%3ETiefe%3A%204%20%C2%B0C%3C/text%3E%3C/svg%3E",
      "ratio": 0.54,
-     "breite": 68,
+     "breite": 55,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -378,15 +483,15 @@
     },
     {
      "anw": "Warum fressen Fische im Winter nur wenig? Erkläre.",
-     "loesung": "Sie bewegen sich wenig und brauchen wenig Futter.",
+     "loesung": "Ihr Körper ist so kalt wie das Wasser. Sie bewegen sich wenig und brauchen darum wenig Futter.",
      "niveau": 2,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
      "anw": "Stell dir vor, Eis würde nach unten sinken. Was wäre dann anders?",
-     "loesung": "Der See könnte von unten zufrieren. Dann wäre in der Tiefe kein Platz.",
+     "loesung": "Das Eis läge am Grund. Der See könnte von unten her zufrieren, die Fische verlören ihren Platz.",
      "niveau": 3,
      "z": 2,
      "lin": "",

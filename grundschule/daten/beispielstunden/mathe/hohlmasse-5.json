@@ -256,8 +256,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Alle waschen die Hände. Richtet zwei Safttheken ein. Je drei Gruppen teilen sich eine.\nJede Gruppe misst genau 1 l: 500 ml Tee, 250 ml Apfelsaft, 250 ml Orangensaft, und kippt ihn in den 10-l-Topf.\nBittet die wartenden Gruppen: „Lest die Rezeptkarte und schreibt sie inzwischen ab.“\nSchaut beim Ablesen zu: „Wo sind deine Augen?“",
-    "kinder": "Lesen am Messbecher auf Augenhöhe ab, zwei Kinder prüfen mit.\nTeilen: eine Person misst Tee, eine Apfelsaft, eine Orangensaft, eine prüft.\nSchreiben das Rezept von der Karte ab, solange sie warten.\nRühren im Topf um.",
+    "lehrer": "Alle waschen die Hände. Richtet zwei Safttheken ein. Je drei Gruppen teilen sich eine.\nJede Gruppe misst genau 1 l: 500 ml Tee, 250 ml Apfelsaft, 250 ml Orangensaft, und kippt ihn in den 10-l-Topf.\nGibt den wartenden Gruppen den Auftrag: „Zu Hause habt ihr einen Familienkrug mit 2 Litern. Schreibt das Rezept dafür auf.“\nSchaut beim Ablesen zu: „Wo sind deine Augen?“",
+    "kinder": "Lesen am Messbecher auf Augenhöhe ab, zwei Kinder prüfen mit.\nTeilen: eine Person misst Tee, eine Apfelsaft, eine Orangensaft, eine prüft.\nRechnen beim Warten das Rezept für 2 l: 1 l Tee, 500 ml Apfelsaft, 500 ml Orangensaft.\nRühren im Topf um.",
     "medien": [
      {
       "typ": "karten",
@@ -269,13 +269,13 @@
       "name": "6 Messbecher, Tee in Kannen, Saftpackungen, 10-l-Topf, Schöpfkelle"
      }
     ],
-    "kommentar": "Jeder Liter ist selbst gemessen. Dass sechs gleiche Liter den berechneten Topfstand ergeben, prüft die Planung.",
+    "kommentar": "Jede Gruppe misst einen ganzen Liter selbst. Beim Warten wird das Rezept noch einmal in eine andere Menge übertragen, statt nur abgeschrieben.",
     "auftrag": [
      "18 Minuten",
      "Messt eure Zutaten ab und kippt sie in den Topf.",
      "In der Vierergruppe an der Safttheke",
      "Marke am Messbecher",
-     "Fertig, wenn euer Liter im Topf und das Rezept abgeschrieben ist.",
+     "Fertig, wenn euer Liter im Topf und das Rezept für 2 l aufgeschrieben ist.",
      "Ein zweites Kind liest mit",
      "Punsch mischen"
     ]
@@ -294,7 +294,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Richtet drei Ausschenkstellen mit je einem Messbecher ein. Je 8 Kinder holen ein Glas mit 250 ml.\nSchaut nach dem letzten Glas in den Topf und in die Packungen. Fragt: „Ist alles so wie geplant?“\nNotiert: Rest im Topf, Rest Apfelsaft, Rest Orangensaft.\nLädt zum Trinken ein.",
+    "lehrer": "Richtet drei Ausschenkstellen mit je einem Messbecher ein. Je 8 Kinder holen ein Glas mit 250 ml.\nFüllt für jede Stelle eine Kanne aus dem Topf und gießt Reste zurück. Hält 1 l kalten Tee als Nachschub bereit, falls das letzte Glas nicht voll wird.\nSchaut nach dem letzten Glas in den Topf und in die Packungen. Fragt: „Ist alles so wie geplant?“\nNotiert: Rest im Topf, Rest Apfelsaft, Rest Orangensaft.\nLädt zum Trinken ein.",
     "kinder": "Schenken sich mit dem Messbecher ein, die nächsten prüfen die Marke.\nSehen nach: In den Packungen sind etwa 500 ml übrig.\nBeschreiben: „Im Topf ist ein wenig übrig“ oder „Es hat nicht ganz gereicht“.\nTrinken gemeinsam.",
     "medien": [
      {
@@ -366,7 +366,7 @@
    ],
    "kommentar": "Die neue Zahl verlangt den ganzen Weg noch einmal und führt zur Frage, ob der kleine Topf jetzt genügt. Lohnt sich bei schnellem Ausschenken."
   },
-  "material": "Zutaten: 3 l kalter Früchtetee, 2 Packungen Apfelsaft und 2 Packungen Orangensaft zu je 1 l\nGeräte: 1 Topf mit 5 l (leer), 1 Topf mit 10 l, 9 Messbecher mit 250-ml-Marken (6 zum Mischen, 3 zum Ausschenken), 1 Schöpfkelle, 3 Kannen für den Tee\nGläser: 24 Becher mit Marke bei 250 ml, 4 Gläser für den Einstieg, 1 Flasche mit 1 l Wasser\nHygiene: Seife, Handtücher, saubere Tücher, 6 Tabletts",
+  "material": "Zutaten: 4 l kalter Früchtetee (3 l für den Punsch, 1 l Nachschub), 2 Packungen Apfelsaft und 2 Packungen Orangensaft zu je 1 l\nGeräte: 1 Topf mit 5 l (leer), 1 Topf mit 10 l, 9 Messbecher mit 250-ml-Marken (6 zum Mischen, 3 zum Ausschenken), 1 Schöpfkelle, 3 Kannen für den Tee, 3 Kannen zum Ausschenken\nGläser: 24 Becher mit Marke bei 250 ml, 4 Gläser für den Einstieg, 1 Flasche mit 1 l Wasser\nHygiene: Seife, Handtücher, saubere Tücher, 6 Tabletts",
   "notizen": "Plan B\n– Ohne Küche: Punsch durch gefärbtes Wasser ersetzen, das Rechnen bleibt.\n– Zeit knapp: nur ein Mischgang mit 3 Gruppen zu je 2 l.\nErwartete Ergebnisse\n– 24 Gläser zu 250 ml sind 6 l. Tee 3 l, Apfelsaft und Orangensaft je 1 l 500 ml, je 2 Packungen, 500 ml Rest je Saft. 30 Gläser zu 200 ml sind 6 l.\nSicherheit und Hygiene\n– Nur kaltes Getränk. Hände waschen, saubere Becher, keine angebrochenen Packungen. Allergien und Unverträglichkeiten vorher erfragen, Wasser als Ersatz anbieten.",
   "sachanalyse": "Einheiten und Teile\n– Liter und Milliliter sind die Einheiten für Hohlmaße, ein Liter hat 1000 Milliliter [[ptbsi]]\n– Ein Viertelliter sind 250 ml, ein halber Liter 500 ml [[pkddomhohl pkddomhohl:1]]\n– Eine Maßeinheit in feinere Einheiten zerlegen zu können gehört zum Umgang mit Größen [[pkdwmessen]]\nMessen und Prüfen\n– Messen heißt, eine Einheit immer wieder zu nutzen und bei Bedarf zur kleineren zu wechseln [[pkepkmk]]\n– Beim Ablesen am Messbecher wird auf Milliliter gerundet, jede Messung ist ungenau [[pkepkmk]]\n– Trichterförmige Messbecher haben keine gleichmäßige Skala [[pkepkgv]]\nRechnen mit Vorstellung\n– Umgewandelte Größen sollen an Vorstellungen auf Plausibilität geprüft werden [[pkdwrechnen]]\n– Wie viele gefüllte Becher in einen Messbecher passen, klärt ein Versuch [[pkdkdsexp pkdkdsexp:1]]",
   "lernvoraussetzungen": "Die Kinder kennen Liter und Milliliter aus dem Alltag, rechnen sicher mit Malaufgaben bis 100 und addieren glatte Zahlen bis 1000. Ablesen am Messbecher ist bekannt oder wird an der Marke gezeigt.",
@@ -446,7 +446,7 @@
     "tage": 7
    },
    {
-    "t": "Früchtetee kochen (3 l), abkühlen lassen und kühl stellen",
+    "t": "Früchtetee kochen (4 l), abkühlen lassen und kühl stellen",
     "tage": 1
    },
    {

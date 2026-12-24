@@ -193,7 +193,7 @@
      2,
      4
     ],
-    "lehrer": "Gibt jeder Gruppe Schachtel, Schale, zwei Körbchen, Kastanien und die Lieferscheine A bis H.\nSagt: „Gruppe 1 beginnt mit Schein A, Gruppe 2 mit B und so weiter.“\nLäutet nach jeder zweiten Lieferung: „Rollen wandern.“\nFragt am Tisch: „Sag mir vorher: Wird der Deckel zugehen?“",
+    "lehrer": "Gibt jeder Gruppe Schachtel, Schale, zwei Körbchen, Kastanien und die Lieferscheine A bis H.\nSagt: „Gruppe 1 beginnt mit Schein A, Gruppe 2 mit B und so weiter.“ Gruppen, die Hilfe brauchen, beginnen mit C, D oder F.\nLäutet nach jeder zweiten Lieferung: „Rollen wandern.“\nFragt am Tisch: „Sag mir vorher: Wird der Deckel zugehen?“",
     "kinder": "Zwei Lieferkinder füllen je ein Körbchen nach dem Schein.\nDas Packkind legt je eine Kastanie in eine Mulde.\nAlle sagen: „Eine volle und …“ oder „Der Deckel bleibt offen.“\nLeeren die Schachtel und nehmen den nächsten Schein.",
     "medien": [
      {
@@ -229,7 +229,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Das Packkind legt erst das linke, dann das rechte Körbchen in die Mulden und zählt danach den Rest. Scheine C, D und F zuerst."
+      "t": "Das Packkind legt erst das linke, dann das rechte Körbchen in die Mulden und zählt danach den Rest. Diese Gruppen beginnen mit den Scheinen C, D und F."
      },
      {
       "n": "Erweitert",
@@ -251,7 +251,7 @@
      1,
      2
     ],
-    "lehrer": "Sagt: „Jede Gruppe packt jetzt noch einmal ihren eigenen Schein: Gruppe 1 den Schein A, Gruppe 8 den Schein H.“\nZeigt das Regal mit den Schildern „Deckel zu“ und „Deckel offen“.\nSchickt jede Gruppe zum Nachbartisch: „Deckel auf, schaut nach, zeigt den Rest.“",
+    "lehrer": "Sagt: „Jede Gruppe packt jetzt noch einmal ihren eigenen Schein: Gruppe 1 den Schein A, Gruppe 8 den Schein H.“\nZeigt das Regal mit den Schildern „Deckel zu“ und „Deckel offen“.\nSchickt jede Gruppe zum Nachbartisch: „Deckel auf, schaut nach. Zeigt den Rest in der Schale.“",
     "kinder": "Packen ihre Lieferung und stellen den Schein dazu.\nPrüfen am Nachbartisch die Mulden und den Rest.\nTragen die Schachtel zum passenden Schild.",
     "medien": [
      {

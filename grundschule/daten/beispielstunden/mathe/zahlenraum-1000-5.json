@@ -286,7 +286,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Nimmt fünfstellige Zahlen und prüft die Sternaufgabe: Gibt es einen Unterschied, den zwei Wege erzeugen?"
+      "t": "Zaubert mit fünfstelligen Zahlen und prüft an Aufgabe 4, warum bei zwei Plättchen der Unterschied den Weg nicht mehr verrät."
      }
     ]
    },
@@ -317,7 +317,7 @@
     "kommentar": "Die Grenze des Tricks schärft, worauf er beruht: auf genau einem verschobenen Plättchen."
    }
   ],
-  "material": "Magnetische Stellenwerttafel mit 10 Plättchen\nJe Paar: Stellenwerttafel bis ZT, 16 Plättchen, 1 Hunderterplatte, 2 Zehnerstangen, 2 Einerwürfel",
+  "material": "Magnetische Stellenwerttafel mit 10 Plättchen\nJe Paar: Stellenwerttafel bis ZT, 10 Plättchen und Ersatz, 1 Hunderterplatte, 2 Zehnerstangen, 2 Einerwürfel",
   "notizen": "Plan B\n– Zeit knapp: nur H, Z, E, Vorhersagen als Hausaufgabe.\n– Kein Würfelmaterial: Platte und Stange auf Karopapier zeichnen und schneiden.\nErwartetes Ergebnis\n– Ab 352: 262, 253, 442, 343, 451, 361.\nOrganisation\n– Die Erklärkarte darf nach Hause mitgenommen werden, um den Trick dort vorzuführen.\n– Zahlen wählen, in deren Ausgangsspalte mindestens ein Plättchen liegt.",
   "sachanalyse": "Stellenwerte und Verschieben\n– Die Stelle einer Ziffer bestimmt, ob sie Einer, Zehner oder Hunderter zählt [[pkbkzl 2]]\n– Dieselbe Ziffer hat an einer anderen Stelle einen anderen Wert, etwa bei 540 und 504 [[pkbkzl 3]]\n– In der Stellentafel kann man Plättchen dazulegen, wegnehmen oder verschieben [[padbenz21 87–88]]\n– Alle Zahlen mit vier Plättchen zu finden vertieft das Stellenwertverständnis [[padbenz21 87–88]]\nDarstellungen verbinden\n– Würfelmaterial, Stellenwerttafel und Zahlzeichen bilden dieselbe Zehnerstruktur ab [[pkbor1000 1]]\n– Die Farbe der Stellenwerte hilft anfangs, später zählt allein die Position [[pkbkzl 3]]\nZur Neun\n– Bei der Neunerreihe bis 90 braucht man stets 9 Teile, weil ein Zehner dazukommt und ein Einer wegfällt [[pkbkzl 12]]",
   "lernvoraussetzungen": "Stellenwerttafel bis Zehntausender, Subtrahieren mit drei- und vierstelligen Zahlen im Kopf oder halbschriftlich. Das Wort teilbar ist aus dem Einmaleins bekannt. Partnerarbeit ist geübt.",
@@ -413,7 +413,12 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Ich drehe mich um. Schiebe genau ein Plättchen. Sage nur: Die Zahl ist um … größer oder kleiner.",
+      "v": "Schiebe ein Plättchen.",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Sag nur: um … größer oder kleiner.",
       "r": "",
       "bild": "zeichen:sprechen"
      }
@@ -445,7 +450,7 @@
   },
   "dida": {
    "exemplar": "Am Verschieben eines Plättchens wird sichtbar, dass eine Zahl aus Wert und Stelle besteht. Die Frage, was eine Veränderung an der Darstellung bewirkt, lässt sich auf alle Stellen und jedes Stellenwertsystem mit Bündeln übertragen.",
-   "gegenwart": "Viertklässler lieben Zaubertricks und wollen sie selbst vorführen. Stellenwerte begegnen ihnen bei Kontoständen, Einwohnerzahlen und Kilometerständen, wo eine falsche Ziffer viel ändert.",
+   "gegenwart": "Zaubertricks kennen die Kinder aus Büchern und vom Kindergeburtstag, und einen eigenen vorzuführen ist ein lohnendes Ziel. Stellenwerte begegnen ihnen bei Kontoständen, Einwohnerzahlen und Kilometerständen, wo eine falsche Ziffer viel ändert.",
    "zukunft": "Aus der Teilbarkeit der Unterschiede wächst die Quersummenregel für die 9 in Klasse 5. Dass Änderungen berechnet werden können, ohne beide Zahlen auszurechnen, ist ein früher Schritt zum Arbeiten mit Termen.",
    "struktur": "Jedes Plättchen zählt so viel wie seine Spalte. Beim Verschieben geht der alte Wert weg und der neue kommt dazu. Alle übrigen Plättchen bleiben, darum spielt die Startzahl keine Rolle. Zehn, hundert und tausend sind jeweils um eins größer als eine Neunerzahl.",
    "zugang": "Der Trick gelingt vor den Augen der Klasse und widerspricht der Erwartung. Weil jedes Kind sofort selbst schieben kann, wird aus dem Staunen eine Forschungsfrage.",

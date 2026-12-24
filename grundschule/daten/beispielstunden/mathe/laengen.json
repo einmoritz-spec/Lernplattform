@@ -91,7 +91,7 @@
     "diff": {
      "an": true,
      "basis": "mit dem vorgezeichneten Nullstrich und einem kurzen Streifen für die Zahlen 0 bis 5",
-     "erw": "mit einem 10 Zentimeter langen Streifen und Strichen für halbe Zentimeter"
+     "erw": "mit dem Weiterlegen des Streifens an einem Ding, das länger als 10 Zentimeter ist"
     }
    },
    {
@@ -123,7 +123,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "mit den Stützpunkten Fingerbreite und Handbreite",
+     "bed": "mit den Stützpunkten Fingerbreite und 10-Zentimeter-Abstand an der Hand",
      "mass": "ungefähr",
      "inhalt": "die Länge eines Gegenstandes",
      "op": "schätzen"
@@ -139,7 +139,7 @@
     "diff": {
      "an": true,
      "basis": "mit dem Vergleich zur Fingerbreite als 1 Zentimeter",
-     "erw": "mit einer Begründung, welcher Stützpunkt für welche Länge passt"
+     "erw": "mit einer Begründung, welcher Stützpunkt zu welcher Länge passt"
     }
    }
   ],
@@ -184,8 +184,8 @@
      1,
      2
     ],
-    "lehrer": "Zeigt an der Tischkante, wie eine Handspanne an die nächste gesetzt wird, ohne Lücke und ohne Übereinander.\nVerteilt das Blatt „Unsere Maße“.\nGeht herum und fragt: „Wo beginnt deine zweite Spanne? Zeig mir, dass keine Lücke ist.“\nRegt schnelle Paare an, vorher zu schätzen und den Rest in Fingerbreiten anzugeben.",
-    "kinder": "Schätzen zuerst, messen dann Tisch, Mathebuch und Tafelkante mit den eigenen Handspannen.\nEin Kind misst, das andere zählt und kontrolliert die Lücken, dann wird getauscht.\nTragen beide Zahlen ein und vergleichen.",
+    "lehrer": "Zeigt an der Tischkante, wie eine Handspanne an die nächste gesetzt wird, ohne Lücke und ohne Übereinander.\nVerteilt das Blatt „Unsere Maße“: Jedes Paar misst seinen eigenen Tisch, ein Mathebuch und einen Stuhlsitz.\nGeht herum und fragt: „Wo beginnt deine zweite Spanne? Zeig mir, dass keine Lücke ist.“\nRegt schnelle Paare an, vorher zu schätzen und den Rest in Fingerbreiten anzugeben.",
+    "kinder": "Schätzen zuerst, messen dann den eigenen Tisch, das Mathebuch und den Stuhlsitz mit den eigenen Handspannen.\nEin Kind misst, das andere zählt und kontrolliert die Lücken, dann wird getauscht.\nTragen beide Zahlen ein und vergleichen.",
     "medien": [
      {
       "typ": "blatt",
@@ -229,6 +229,11 @@
      {
       "typ": "frei",
       "name": "Zahlen an der Tafel, 1-cm-Würfel und ein großer Papierstreifen für die Vorführung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten"
      }
     ],
     "kommentar": "Die Kinder kommen aus den eigenen Daten zur Forderung nach der gleichen Einheit. Der Würfel macht den Zentimeter greifbar, bevor er als Strich auf dem Lineal erscheint."
@@ -267,16 +272,16 @@
      3,
      4
     ],
-    "lehrer": "Macht vor: erst den Nullstrich am Anfang des Streifens, dann Würfel an Würfel legen und nach jedem Würfel einen Strich ziehen, dann die Zahlen an die Striche schreiben.\nGeht herum und fragt: „Wo steht die 0? Wie viele Würfel liegen zwischen der 0 und der 3?“\nLegt zum Schluss ein Lineal daneben: „Was ist gleich?“",
-    "kinder": "Legen die Würfel ohne Lücke an und zeichnen nach jedem Würfel einen Strich.\nSchreiben die Zahlen 0 bis 10 an die Striche.\nVergleichen mit dem Nachbarkind und mit einem echten Lineal: Striche, Zahlen, die 0 am Anfang.",
+    "lehrer": "Macht vor: erst den Nullstrich am Anfang des Streifens, dann Würfel an Würfel legen, nach jedem Würfel einen Strich ziehen, die Zahlen an die Striche schreiben.\nGeht herum und fragt: „Wo steht die 0? Wie viele Würfel liegen zwischen der 0 und der 3?“\nLegt zum Schluss ein Lineal daneben: „Was ist gleich?“",
+    "kinder": "Schauen zu und sagen die Schritte nach: Nullstrich, Würfel, Strich, Zahl.\nLegen die Würfel ohne Lücke an und antworten: „Bis zur 3 sind es 3 Würfel.“\nVergleichen mit dem Nachbarkind und mit einem echten Lineal: Striche, Zahlen, die 0 am Anfang.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind: ein Papierstreifen (2 cm breit, 12 cm lang), zehn 1-cm-Würfel, Bleistift"
+      "name": "je Kind: 1 Papierstreifen (2 cm breit, 12 cm lang), zehn 1-cm-Würfel, Bleistift"
      },
      {
       "typ": "frei",
-      "name": "je Kind ein Lineal zum Vergleichen"
+      "name": "je Kind 1 Lineal zum Vergleichen"
      }
     ],
     "kommentar": "Beim Bauen entsteht die Skala aus aneinandergelegten Einheiten. So wird klar, dass die Zahl am Strich die Anzahl der Zentimeter seit der 0 angibt und nicht bloß ein Zeichen ist. Erwartete Schwierigkeit: Die 1 wird an den Anfang geschrieben.",
@@ -288,6 +293,16 @@
      "Fertig, wenn die Zahlen 0 bis 10 (Basis: 0 bis 5) an den Strichen stehen.",
      "Legt die Streifen aneinander: Sind die Striche gleich weit?",
      "Eigenes Würfel-Lineal"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kurzer Streifen mit vorgezeichnetem Nullstrich: Würfel einzeln anlegen, Striche und Zahlen 0 bis 5."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut den Streifen bis 10. Misst dann durch Weiterlegen ein Ding, das länger als 10 cm ist, und rechnet: 10 cm und noch der Rest."
+     }
     ]
    },
    {
@@ -306,8 +321,8 @@
      4,
      5
     ],
-    "lehrer": "Verteilt das Blatt „Messen mit dem Lineal“ und erinnert: „Der Nullstrich liegt genau am Anfang der Strecke.“\nZeigt an der Dokumentenkamera, wie man eine Strecke misst.\nStellt danach die Sternaufgabe mit dem roten Balken vor und fragt: „Wo fängt er an?“\nZum Schluss sagt sie: „Schätzt die Länge eures Stifts mit der Fingerbreite, messt dann nach.“",
-    "kinder": "Messen die Strecken, schreiben die Länge mit cm auf und lesen am Lineal ab.\nWählen Aufgaben mit zwei und drei Sternen.\nSchätzen mit Fingerbreite und Handbreite und messen nach.\nKontrollieren sich gegenseitig mit dem eigenen Lineal.",
+    "lehrer": "Verteilt das Blatt „Messen mit dem Lineal“ und erinnert: „Der Nullstrich liegt genau am Anfang der Strecke.“\nZeigt an der Dokumentenkamera, wie man eine Strecke misst.\nFragt Kinder an der Balkenaufgabe: „Wo fängt der Balken an? Zähle die Zentimeter mit dem Finger.“\nErinnert an die Stiftaufgabe: „Erst schätzen, mit der Fingerbreite im Kopf. Dann messen.“",
+    "kinder": "Messen die Strecken, schreiben die Länge auf und lesen am Lineal ab.\nWählen Aufgaben mit zwei und drei Sternen.\nZählen beim Balken die Zentimeter von 3 bis 9: „Es sind 6.“\nSchätzen ihren Stift, messen nach und kontrollieren sich gegenseitig.",
     "medien": [
      {
       "typ": "blatt",
@@ -325,10 +340,10 @@
     "kommentar": "Die Übung geht vom Anlegen an der 0 zum Ablesen und zu einem Balken, der nicht bei 0 beginnt. So zeigt sich, ob die Kinder die Einheiten zählen oder nur die Zahl am Ende ablesen. Die Schätzfrage prägt die Stützpunkte ein.",
     "auftrag": [
      "17 Minuten",
-     "Miss die Strecken, lies ab und löse die Sternaufgaben.",
+     "Miss die Strecken, lies ab und schätze deinen Stift.",
      "Zuerst allein, dann mit dem Nachbarkind",
-     "Würfel-Lineal und Lineal, der Nullstrich ist markiert",
-     "Fertig, wenn die Aufgaben mit einem Stern gelöst sind und eine Schätzung gemessen ist.",
+     "Würfel-Lineal und Lineal, Fingerbreite",
+     "Fertig, wenn die Aufgabe mit einem Stern und die Stiftaufgabe gelöst sind.",
      "Tauscht die Blätter und messt eine Strecke nach.",
      "Blatt „Messen mit dem Lineal“"
     ]
@@ -348,15 +363,20 @@
      2,
      5
     ],
-    "lehrer": "Legt ein Plakat „Unsere Stützpunkte“ an: 1 cm ist die Fingerbreite, 10 cm sind die Handbreite, 1 m ist ein großer Schritt.\nFragt: „Prüft an euch: Stimmt das bei dir ungefähr?“\nKommt auf den Tisch vom Anfang zurück und misst mit dem Metermaß.",
-    "kinder": "Halten den Finger an das Lineal und prüfen die Breite.\nNennen Gegenstände, die ungefähr 10 cm lang sind.\nLesen die Länge des Tisches in Zentimetern und erklären, warum alle jetzt dieselbe Zahl bekommen.",
+    "lehrer": "Legt das Plakat „Unsere Stützpunkte“ hin und trägt ein: 1 cm ist die Fingerbreite.\nFragt: „Wo an deiner Hand findest du 10 cm? Prüfe mit dem Lineal.“\nLässt einen großen Schritt am Metermaß prüfen: „Ist dein Schritt ungefähr 1 m?“\nMisst mit zwei Kindern den Tisch vom Anfang mit dem Metermaß.",
+    "kinder": "Halten den Finger an das Lineal und prüfen die Breite.\nFinden ihr 10-cm-Maß, oft zwischen gespreiztem Daumen und Zeigefinger.\nMachen den Schritt am Metermaß und sagen „etwas mehr“ oder „etwas weniger“.\nLesen die Länge des Tisches, zum Beispiel „1 m und 20 cm“, und erklären, warum jetzt alle dasselbe lesen.",
     "medien": [
      {
       "typ": "frei",
       "name": "Plakat für die Stützpunkte, Metermaß, der Tisch vom Anfang"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Plakat Stützpunkte"
      }
     ],
-    "kommentar": "Das Plakat kann im Klassenraum bleiben und wird in späteren Stunden für Schätzaufgaben genutzt. Die Rückkehr zum Tisch löst die Anfangsfrage mit einer Einheit, die für alle gleich ist."
+    "kommentar": "Die Kinder prüfen jeden Stützpunkt am eigenen Körper, statt ihn nur zu übernehmen. Die Rückkehr zum Tisch löst die Anfangsfrage mit einer Einheit, die für alle gleich ist."
    },
    {
     "phase": "Reflexion",
@@ -381,11 +401,11 @@
       "name": "Plakat mit den Stützpunkten"
      }
     ],
-    "kommentar": "Die Antwort auf die Anfangsfrage zeigt den Lernzuwachs. Die offene Frage zum Ende zwischen zwei Strichen führt in einer späteren Stunde zu Millimetern."
+    "kommentar": "Die Antwort auf die Anfangsfrage zeigt, ob der Grund für die gleiche Einheit angekommen ist. Offene Fragen zum Ende zwischen zwei Strichen werden für die Millimeter aufgehoben."
    }
   ],
-  "material": "Für die Klasse: langer Tisch, Metermaß, Plakat „Unsere Stützpunkte“, Dokumentenkamera oder Projektor\nJe Kind: ein Papierstreifen (2 cm breit, 12 cm lang), zehn 1-cm-Würfel aus dem Rechenmaterial, Lineal, Bleistift\nFür die Basis: einige Streifen auf 6 cm kürzen und den Nullstrich vorzeichnen\nJe Kind: Blatt „Unsere Maße“ und Blatt „Messen mit dem Lineal“ (beim Drucken 100 % einstellen, sonst stimmen die Strecken nicht)",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Einsicht, dass Messen ein Aneinanderlegen gleich großer Einheiten ist und dass alle dieselbe Einheit brauchen. Millimeter und Umwandeln folgen später.\n\nDifferenzierung\n– Basis: ein kurzer Streifen (6 cm) mit vorgezeichnetem Nullstrich für die Zahlen 0 bis 5, Strecken in ganzen Zentimetern, Finger auf dem Nullstrich.\n– Erweitert: Halbzentimeter markieren, Balken ohne Start bei 0, Schätzungen mit Begründung.\n– Sprache: messen, Zentimeter, länger als, kürzer als und gleich lang hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Sicherung wird gekürzt, das Plakat wird in der nächsten Stunde fertig. Die Sternaufgaben werden zur Hausaufgabe.",
+  "material": "Für die Klasse: 1 langer Tisch, 1 Metermaß, 1 Plakatpapier, Dokumentenkamera oder Projektor, 1 Radiergummi\nJe Kind: 1 Papierstreifen (2 cm mal 12 cm), zehn 1-cm-Würfel, 1 Lineal, 1 Bleistift",
+  "notizen": "Plan B\n– Zeit knapp: Das Plakat wird in der nächsten Stunde fertig. Die Sternaufgaben werden zur Hausaufgabe.\n– Keine 1-cm-Würfel: auf Karopapier mit 1-cm-Kästchen Streifen schneiden und die Kästchen als Einheit nehmen.\nErwartete Ergebnisse\n– Handspannen: je nach Hand verschieden, die Lehrkraft braucht am wenigsten.\n– Blatt: 6, 9 und 12 cm. Pfeile bei 5 und 11. Balken 6 cm.\nOrganisation\n– Die Würfel-Lineale mit Namen versehen und aufheben.",
   "sachanalyse": "Messen\n– Messen heißt festzustellen, wie oft eine festgelegte Einheit in der zu messenden Länge enthalten ist [[pkemila2]]\n– Die Einheit wird ohne Lücken und Überlappungen hintereinandergelegt, die Anzahl ist die Maßzahl [[pkemila2]]\n– Messen ist nicht mit Zählen gleichzusetzen [[pkemila2]]\n– Nicht genormte Einheiten wie Stifte oder Handspannen können einen Rest nicht durch systematisches Zerlegen erfassen [[pkemila2]]\n– Die größere Einheit benötigt man in der kleineren Anzahl [[pkemila2]]\n\nDie Skala verstehen\n– Zeichnungen und Gespräche über ein Lineal zeigen, welche Vorstellungen Kinder von Skala und Einheiten haben [[pkdbrieflin pkdbrieflin:1]]\n– Messen durch wiederholtes Anlegen und dieselbe Länge mit verschiedenen Einheiten ausmessen gehören zu den Aktivitäten [[pkdwmessen]]\n\nSchätzen und Stützpunkte\n– Fingerbreite, Handbreite oder Fingerspanne und ein großer Schritt dienen als Repräsentanten für 1 cm, 10 cm und 1 m [[pkemila4]]\n– Die Schrittlänge ist von Kind zu Kind verschieden und wächst mit, deshalb werden die Repräsentanten gemeinsam geprüft [[pkemila4]]\n– Schätzen ist ein gedankliches Vergleichen mit eingeprägten Stützpunkten und damit etwas anderes als Raten [[pkepkmk]]",
   "lernvoraussetzungen": "Die Kinder kennen die Wörter länger, kürzer und gleich lang und zählen sicher bis 100. Sie haben Gegenstände direkt nebeneinander verglichen. Ein Lineal haben viele schon benutzt, die Bedeutung der Striche und der 0 ist aber oft noch unklar.",
   "lv": {
@@ -435,7 +455,7 @@
      "art": "diff"
     },
     {
-     "t": "Sternaufgaben mit dem Balken ab 3 für schnelle Kinder",
+     "t": "Weiterlegen über 10 cm und Balken ab 3 für schnelle Kinder",
      "art": "diff"
     },
     {
@@ -455,7 +475,102 @@
    "Der Schüler kann am Vergleich der gemessenen Zahlen nachvollziehbar begründen, warum bei verschieden großen Händen verschiedene Zahlen herauskommen.",
    "Der Schüler kann mit 1-cm-Würfeln genau ein eigenes Lineal mit Strichen und Zahlen bauen.",
    "Der Schüler kann mit dem Lineal zentimetergenau Strecken vom Nullstrich aus messen.",
-   "Der Schüler kann mit den Stützpunkten Fingerbreite und Handbreite ungefähr die Länge eines Gegenstandes schätzen."
+   "Der Schüler kann mit den Stützpunkten Fingerbreite und 10-Zentimeter-Abstand an der Hand ungefähr die Länge eines Gegenstandes schätzen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "messen",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Zentimeter (cm)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "länger als",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "kürzer als",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gleich lang",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Plakat „Unsere Stützpunkte“",
+    "art": "text",
+    "text": "Unsere Stützpunkte\n1 cm: so breit wie mein kleiner Finger\n10 cm: an meiner Hand ist das …\n1 m: ungefähr ein großer Schritt"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Fängt Ben richtig an?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Legt unter der Dokumentenkamera einen Radiergummi von der 2 bis zur 7 an ein Lineal: „Ben liest die 7 ab und sagt: Er ist 7 cm lang. Stimmt das?“\nFragt: „Wie prüft ihr das mit euren Würfeln?“",
+   "kinder": "Überlegen zu zweit und legen Würfel unter die Strecke von der 2 bis zur 7.\nZählen 5 Würfel und erklären: „Ben hat nicht bei der 0 angefangen. Es sind nur 5 cm.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Radiergummi, Lineal, je Paar 7 Würfel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Übung früh fertig ist. Die Kinder begründen mit den Einheiten, warum die Zahl am Ende nicht immer die Länge ist."
+  },
+  "dida": {
+   "exemplar": "Der Tisch mit zwei Zahlen steht für jedes Messen: Eine Zahl sagt erst etwas, wenn klar ist, womit gezählt wurde. Was die Kinder hier beim Zentimeter erleben, gilt später für Gramm, Liter und Minute.",
+   "gegenwart": "Zweitklässler vergleichen, wer größer ist, wer weiter gesprungen ist und wessen Stift länger ist. Ein Lineal liegt in ihrer Federmappe, oft wird aber nur die Zahl abgelesen, an der etwas aufhört.",
+   "zukunft": "Das selbst gebaute Lineal ist die Grundlage für Millimeter, für das Umwandeln und für das Zeichnen von Strecken. Auch Maßband, Messbecher und Waage sind Skalen, die man mit demselben Gedanken liest.",
+   "struktur": "Länge, Einheit und Anzahl hängen zusammen: Die Länge bleibt, aber je größer die Einheit, desto kleiner die Zahl. Auf dem Lineal ist die Einheit der Abstand zwischen zwei Strichen, nicht der Strich. Die Zahl am Strich nennt die Abstände seit der 0.",
+   "zugang": "Die Lehrkraft braucht scheinbar wirklich ein Maß für eine Tischdecke. Zwei verschiedene Zahlen für denselben Tisch widersprechen dem, was Kinder von Zahlen erwarten, und machen die Frage nach dem gemeinsamen Maß dringlich.",
+   "reduktion": "Gearbeitet wird nur mit ganzen Zentimetern bis etwa 12. Millimeter, Umwandeln und Kommazahlen fehlen. Der Meter kommt nur als Stützpunkt vor, weil Zahlen über 100 cm vom Messprinzip ablenken würden.",
+   "methodik": "Erst Handspannen, dann Würfel, dann Lineal: Jede Stufe behält das Aneinanderlegen bei und macht die Einheit verlässlicher. Ein fertiges Lineal am Anfang würde genau den Gedanken verdecken, dass Striche aus Einheiten entstehen. Zu zweit messen lohnt sich, weil das zweite Kind die Lücken sieht.",
+   "diff": "Alle messen mit Händen, bauen ein Lineal und messen Strecken. Basis: kurzer Streifen mit Nullstrich bis 5, Strecken mit einem Stern. Erweitert: Weiterlegen über 10 cm und der Balken, der nicht bei 0 beginnt. Am zweiten Würfel sieht die Lehrkraft, wer Lücken lässt, und gibt dann den kurzen Streifen.",
+   "schwierig": "Die 1 wird an den Anfang geschrieben: einen Würfel zwischen 0 und 1 legen lassen und fragen, wie viele es bis hier sind. Die Spannen überlappen: Das Partnerkind hält die letzte Stelle mit dem Finger fest. Der Balken wird mit 9 cm angegeben: die Zentimeter einzeln abzählen lassen."
+  },
+  "vorher": [
+   {
+    "t": "30 Papierstreifen (2 cm mal 12 cm) zuschneiden, für die Basis auf 6 cm kürzen und den Nullstrich vorzeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Je Kind zehn 1-cm-Würfel in eine Tüte zählen",
+    "tage": 1
+   },
+   {
+    "t": "Beide Blätter mit 100 % drucken und eine Strecke nachmessen",
+    "tage": 1
+   },
+   {
+    "t": "Plakat und Wortkarten vorbereiten, langen Tisch in die Mitte stellen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -497,7 +612,7 @@
        ""
       ],
       [
-       "Tafelkante",
+       "Stuhlsitz",
        "",
        "",
        ""
@@ -561,16 +676,16 @@
     },
     {
      "anw": "Wie lang ist der rote Balken? Achte auf den Anfang.",
-     "loesung": "Der Balken beginnt bei 3 und endet bei 9. Er ist 6 cm lang.",
+     "loesung": "Von 3 bis 9: 6 cm.",
      "niveau": 3,
      "z": 0,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%2036%22%20width%3D%221000%22%20height%3D%22180%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Crect%20x%3D%226%22%20y%3D%2214%22%20width%3D%22188%22%20height%3D%2220%22%20fill%3D%22%23fff6d6%22%20stroke%3D%22%23c9a227%22%20stroke-width%3D%220.6%22/%3E%3Cline%20x1%3D%2210.0%22%20y1%3D%2214%22%20x2%3D%2210.0%22%20y2%3D%2222%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2210.0%22%20y%3D%2230%22%20font-size%3D%227%22%20text-anchor%3D%22middle%22%3E0%3C/text%3E%3Cline%20x1%3D%2211.5%22%20y1%3D%2214%22%20x2%3D%2211.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2213.0%22%20y1%3D%2214%22%20x2%3D%2213.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2214.5%22%20y1%3D%2214%22%20x2%3D%2214.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2216.0%22%20y1%3D%2214%22%20x2%3D%2216.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2217.5%22%20y1%3D%2214%22%20x2%3D%2217.5%22%20y2%3D%2219.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2219.0%22%20y1%3D%2214%22%20x2%3D%2219.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2220.5%22%20y1%3D%2214%22%20x2%3D%2220.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2222.0%22%20y1%3D%2214%22%20x2%3D%2222.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2223.5%22%20y1%3D%2214%22%20x2%3D%2223.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2225.0%22%20y1%3D%2214%22%20x2%3D%2225.0%22%20y2%3D%2222%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2225.0%22%20y%3D%2230%22%20font-size%3D%227%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Cline%20x1%3D%2226.5%22%20y1%3D%2214%22%20x2%3D%2226.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2228.0%22%20y1%3D%2214%22%20x2%3D%2228.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2229.5%22%20y1%3D%2214%22%20x2%3D%2229.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2231.0%22%20y1%3D%2214%22%20x2%3D%2231.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2232.5%22%20y1%3D%2214%22%20x2%3D%2232.5%22%20y2%3D%2219.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2234.0%22%20y1%3D%2214%22%20x2%3D%2234.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2235.5%22%20y1%3D%2214%22%20x2%3D%2235.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2237.0%22%20y1%3D%2214%22%20x2%3D%2237.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2238.5%22%20y1%3D%2214%22%20x2%3D%2238.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2240.0%22%20y1%3D%2214%22%20x2%3D%2240.0%22%20y2%3D%2222%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2240.0%22%20y%3D%2230%22%20font-size%3D%227%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Cline%20x1%3D%2241.5%22%20y1%3D%2214%22%20x2%3D%2241.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2243.0%22%20y1%3D%2214%22%20x2%3D%2243.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2244.5%22%20y1%3D%2214%22%20x2%3D%2244.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2246.0%22%20y1%3D%2214%22%20x2%3D%2246.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2247.5%22%20y1%3D%2214%22%20x2%3D%2247.5%22%20y2%3D%2219.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2249.0%22%20y1%3D%2214%22%20x2%3D%2249.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2250.5%22%20y1%3D%2214%22%20x2%3D%2250.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2252.0%22%20y1%3D%2214%22%20x2%3D%2252.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2253.5%22%20y1%3D%2214%22%20x2%3D%2253.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2255.0%22%20y1%3D%2214%22%20x2%3D%2255.0%22%20y2%3D%2222%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2255.0%22%20y%3D%2230%22%20font-size%3D%227%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Cline%20x1%3D%2256.5%22%20y1%3D%2214%22%20x2%3D%2256.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2258.0%22%20y1%3D%2214%22%20x2%3D%2258.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2259.5%22%20y1%3D%2214%22%20x2%3D%2259.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2261.0%22%20y1%3D%2214%22%20x2%3D%2261.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2262.5%22%20y1%3D%2214%22%20x2%3D%2262.5%22%20y2%3D%2219.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2264.0%22%20y1%3D%2214%22%20x2%3D%2264.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2265.5%22%20y1%3D%2214%22%20x2%3D%2265.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2267.0%22%20y1%3D%2214%22%20x2%3D%2267.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2268.5%22%20y1%3D%2214%22%20x2%3D%2268.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2270.0%22%20y1%3D%2214%22%20x2%3D%2270.0%22%20y2%3D%2222%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2270.0%22%20y%3D%2230%22%20font-size%3D%227%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Cline%20x1%3D%2271.5%22%20y1%3D%2214%22%20x2%3D%2271.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2273.0%22%20y1%3D%2214%22%20x2%3D%2273.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2274.5%22%20y1%3D%2214%22%20x2%3D%2274.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2276.0%22%20y1%3D%2214%22%20x2%3D%2276.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2277.5%22%20y1%3D%2214%22%20x2%3D%2277.5%22%20y2%3D%2219.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2279.0%22%20y1%3D%2214%22%20x2%3D%2279.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2280.5%22%20y1%3D%2214%22%20x2%3D%2280.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2282.0%22%20y1%3D%2214%22%20x2%3D%2282.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2283.5%22%20y1%3D%2214%22%20x2%3D%2283.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2285.0%22%20y1%3D%2214%22%20x2%3D%2285.0%22%20y2%3D%2222%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2285.0%22%20y%3D%2230%22%20font-size%3D%227%22%20text-anchor%3D%22middle%22%3E5%3C/text%3E%3Cline%20x1%3D%2286.5%22%20y1%3D%2214%22%20x2%3D%2286.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2288.0%22%20y1%3D%2214%22%20x2%3D%2288.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2289.5%22%20y1%3D%2214%22%20x2%3D%2289.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2291.0%22%20y1%3D%2214%22%20x2%3D%2291.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2292.5%22%20y1%3D%2214%22%20x2%3D%2292.5%22%20y2%3D%2219.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2294.0%22%20y1%3D%2214%22%20x2%3D%2294.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2295.5%22%20y1%3D%2214%22%20x2%3D%2295.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2297.0%22%20y1%3D%2214%22%20x2%3D%2297.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2298.5%22%20y1%3D%2214%22%20x2%3D%2298.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22100.0%22%20y1%3D%2214%22%20x2%3D%22100.0%22%20y2%3D%2222%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22100.0%22%20y%3D%2230%22%20font-size%3D%227%22%20text-anchor%3D%22middle%22%3E6%3C/text%3E%3Cline%20x1%3D%22101.5%22%20y1%3D%2214%22%20x2%3D%22101.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22103.0%22%20y1%3D%2214%22%20x2%3D%22103.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22104.5%22%20y1%3D%2214%22%20x2%3D%22104.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22106.0%22%20y1%3D%2214%22%20x2%3D%22106.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22107.5%22%20y1%3D%2214%22%20x2%3D%22107.5%22%20y2%3D%2219.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22109.0%22%20y1%3D%2214%22%20x2%3D%22109.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22110.5%22%20y1%3D%2214%22%20x2%3D%22110.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22112.0%22%20y1%3D%2214%22%20x2%3D%22112.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22113.5%22%20y1%3D%2214%22%20x2%3D%22113.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22115.0%22%20y1%3D%2214%22%20x2%3D%22115.0%22%20y2%3D%2222%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22115.0%22%20y%3D%2230%22%20font-size%3D%227%22%20text-anchor%3D%22middle%22%3E7%3C/text%3E%3Cline%20x1%3D%22116.5%22%20y1%3D%2214%22%20x2%3D%22116.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22118.0%22%20y1%3D%2214%22%20x2%3D%22118.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22119.5%22%20y1%3D%2214%22%20x2%3D%22119.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22121.0%22%20y1%3D%2214%22%20x2%3D%22121.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22122.5%22%20y1%3D%2214%22%20x2%3D%22122.5%22%20y2%3D%2219.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22124.0%22%20y1%3D%2214%22%20x2%3D%22124.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22125.5%22%20y1%3D%2214%22%20x2%3D%22125.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22127.0%22%20y1%3D%2214%22%20x2%3D%22127.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22128.5%22%20y1%3D%2214%22%20x2%3D%22128.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22130.0%22%20y1%3D%2214%22%20x2%3D%22130.0%22%20y2%3D%2222%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22130.0%22%20y%3D%2230%22%20font-size%3D%227%22%20text-anchor%3D%22middle%22%3E8%3C/text%3E%3Cline%20x1%3D%22131.5%22%20y1%3D%2214%22%20x2%3D%22131.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22133.0%22%20y1%3D%2214%22%20x2%3D%22133.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22134.5%22%20y1%3D%2214%22%20x2%3D%22134.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22136.0%22%20y1%3D%2214%22%20x2%3D%22136.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22137.5%22%20y1%3D%2214%22%20x2%3D%22137.5%22%20y2%3D%2219.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22139.0%22%20y1%3D%2214%22%20x2%3D%22139.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22140.5%22%20y1%3D%2214%22%20x2%3D%22140.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22142.0%22%20y1%3D%2214%22%20x2%3D%22142.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22143.5%22%20y1%3D%2214%22%20x2%3D%22143.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22145.0%22%20y1%3D%2214%22%20x2%3D%22145.0%22%20y2%3D%2222%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22145.0%22%20y%3D%2230%22%20font-size%3D%227%22%20text-anchor%3D%22middle%22%3E9%3C/text%3E%3Cline%20x1%3D%22146.5%22%20y1%3D%2214%22%20x2%3D%22146.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22148.0%22%20y1%3D%2214%22%20x2%3D%22148.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22149.5%22%20y1%3D%2214%22%20x2%3D%22149.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22151.0%22%20y1%3D%2214%22%20x2%3D%22151.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22152.5%22%20y1%3D%2214%22%20x2%3D%22152.5%22%20y2%3D%2219.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22154.0%22%20y1%3D%2214%22%20x2%3D%22154.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22155.5%22%20y1%3D%2214%22%20x2%3D%22155.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22157.0%22%20y1%3D%2214%22%20x2%3D%22157.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22158.5%22%20y1%3D%2214%22%20x2%3D%22158.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22160.0%22%20y1%3D%2214%22%20x2%3D%22160.0%22%20y2%3D%2222%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22160.0%22%20y%3D%2230%22%20font-size%3D%227%22%20text-anchor%3D%22middle%22%3E10%3C/text%3E%3Cline%20x1%3D%22161.5%22%20y1%3D%2214%22%20x2%3D%22161.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22163.0%22%20y1%3D%2214%22%20x2%3D%22163.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22164.5%22%20y1%3D%2214%22%20x2%3D%22164.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22166.0%22%20y1%3D%2214%22%20x2%3D%22166.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22167.5%22%20y1%3D%2214%22%20x2%3D%22167.5%22%20y2%3D%2219.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22169.0%22%20y1%3D%2214%22%20x2%3D%22169.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22170.5%22%20y1%3D%2214%22%20x2%3D%22170.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22172.0%22%20y1%3D%2214%22%20x2%3D%22172.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22173.5%22%20y1%3D%2214%22%20x2%3D%22173.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22175.0%22%20y1%3D%2214%22%20x2%3D%22175.0%22%20y2%3D%2222%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22175.0%22%20y%3D%2230%22%20font-size%3D%227%22%20text-anchor%3D%22middle%22%3E11%3C/text%3E%3Cline%20x1%3D%22176.5%22%20y1%3D%2214%22%20x2%3D%22176.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22178.0%22%20y1%3D%2214%22%20x2%3D%22178.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22179.5%22%20y1%3D%2214%22%20x2%3D%22179.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22181.0%22%20y1%3D%2214%22%20x2%3D%22181.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22182.5%22%20y1%3D%2214%22%20x2%3D%22182.5%22%20y2%3D%2219.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22184.0%22%20y1%3D%2214%22%20x2%3D%22184.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22185.5%22%20y1%3D%2214%22%20x2%3D%22185.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22187.0%22%20y1%3D%2214%22%20x2%3D%22187.0%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22188.5%22%20y1%3D%2214%22%20x2%3D%22188.5%22%20y2%3D%2217.5%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%22190.0%22%20y1%3D%2214%22%20x2%3D%22190.0%22%20y2%3D%2222%22%20stroke%3D%22%236b5a14%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22190.0%22%20y%3D%2230%22%20font-size%3D%227%22%20text-anchor%3D%22middle%22%3E12%3C/text%3E%3Crect%20x%3D%2255%22%20y%3D%224%22%20width%3D%2290%22%20height%3D%226%22%20fill%3D%22%23e5484d%22/%3E%3Cline%20x1%3D%2255%22%20y1%3D%224%22%20x2%3D%2255%22%20y2%3D%2214%22%20stroke%3D%22%23e5484d%22%20stroke-width%3D%220.6%22/%3E%3Cline%20x1%3D%22145%22%20y1%3D%224%22%20x2%3D%22145%22%20y2%3D%2214%22%20stroke%3D%22%23e5484d%22%20stroke-width%3D%220.6%22/%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 36' width='1000' height='180' font-family='Arial' font-size='7' text-anchor='middle'%3E%3Crect x='6' y='14' width='188' height='20' fill='%23fff6d6' stroke='%23c9a227' stroke-width='.6'/%3E%3Cpath d='M10 14v8M11.5 14v3.5M13 14v3.5M14.5 14v3.5M16 14v3.5M17.5 14v5.5M19 14v3.5M20.5 14v3.5M22 14v3.5M23.5 14v3.5M25 14v8M26.5 14v3.5M28 14v3.5M29.5 14v3.5M31 14v3.5M32.5 14v5.5M34 14v3.5M35.5 14v3.5M37 14v3.5M38.5 14v3.5M40 14v8M41.5 14v3.5M43 14v3.5M44.5 14v3.5M46 14v3.5M47.5 14v5.5M49 14v3.5M50.5 14v3.5M52 14v3.5M53.5 14v3.5M55 14v8M56.5 14v3.5M58 14v3.5M59.5 14v3.5M61 14v3.5M62.5 14v5.5M64 14v3.5M65.5 14v3.5M67 14v3.5M68.5 14v3.5M70 14v8M71.5 14v3.5M73 14v3.5M74.5 14v3.5M76 14v3.5M77.5 14v5.5M79 14v3.5M80.5 14v3.5M82 14v3.5M83.5 14v3.5M85 14v8M86.5 14v3.5M88 14v3.5M89.5 14v3.5M91 14v3.5M92.5 14v5.5M94 14v3.5M95.5 14v3.5M97 14v3.5M98.5 14v3.5M100 14v8M101.5 14v3.5M103 14v3.5M104.5 14v3.5M106 14v3.5M107.5 14v5.5M109 14v3.5M110.5 14v3.5M112 14v3.5M113.5 14v3.5M115 14v8M116.5 14v3.5M118 14v3.5M119.5 14v3.5M121 14v3.5M122.5 14v5.5M124 14v3.5M125.5 14v3.5M127 14v3.5M128.5 14v3.5M130 14v8M131.5 14v3.5M133 14v3.5M134.5 14v3.5M136 14v3.5M137.5 14v5.5M139 14v3.5M140.5 14v3.5M142 14v3.5M143.5 14v3.5M145 14v8M146.5 14v3.5M148 14v3.5M149.5 14v3.5M151 14v3.5M152.5 14v5.5M154 14v3.5M155.5 14v3.5M157 14v3.5M158.5 14v3.5M160 14v8M161.5 14v3.5M163 14v3.5M164.5 14v3.5M166 14v3.5M167.5 14v5.5M169 14v3.5M170.5 14v3.5M172 14v3.5M173.5 14v3.5M175 14v8M176.5 14v3.5M178 14v3.5M179.5 14v3.5M181 14v3.5M182.5 14v5.5M184 14v3.5M185.5 14v3.5M187 14v3.5M188.5 14v3.5M190 14v8' stroke='%236b5a14' stroke-width='.4'/%3E%3Cg fill='%231d2733'%3E%3Ctext x='10' y='30'%3E0%3C/text%3E%3Ctext x='25' y='30'%3E1%3C/text%3E%3Ctext x='40' y='30'%3E2%3C/text%3E%3Ctext x='55' y='30'%3E3%3C/text%3E%3Ctext x='70' y='30'%3E4%3C/text%3E%3Ctext x='85' y='30'%3E5%3C/text%3E%3Ctext x='100' y='30'%3E6%3C/text%3E%3Ctext x='115' y='30'%3E7%3C/text%3E%3Ctext x='130' y='30'%3E8%3C/text%3E%3Ctext x='145' y='30'%3E9%3C/text%3E%3Ctext x='160' y='30'%3E10%3C/text%3E%3Ctext x='175' y='30'%3E11%3C/text%3E%3Ctext x='190' y='30'%3E12%3C/text%3E%3C/g%3E%3Crect x='55' y='4' width='90' height='6' fill='%23e5484d'/%3E%3Cpath d='M55 4v10M145 4v10' stroke='%23e5484d' stroke-width='.6'/%3E%3C/svg%3E",
      "ratio": 0.18,
-     "breite": 100,
+     "breite": 80,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -578,6 +693,13 @@
     },
     {
      "text": "Der Balken ist ………… cm lang.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "Mein Stift: geschätzt ………… cm, gemessen ………… cm",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,

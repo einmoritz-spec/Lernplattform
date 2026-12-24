@@ -185,7 +185,7 @@
      3
     ],
     "lehrer": "Stellt jeder Vierergruppe Bank, drei Platten und zwei Würfel hin.\nGeht herum und fragt die Bank: „Stimmt der Tausch? Woher weißt du das?“\nStoppt nach 16 Minuten: „Wer hat den kleinsten Rest?“\nWechselt nach 8 Minuten per Gong das Bankkind.",
-    "kinder": "Würfeln, sagen den Tausch an, tauschen bei der Bank, geben die Summe ab und nennen den Rest.\nDie Bank prüft.\nWer mindestens so viel würfelt, wie noch da liegt, ist fertig.\nNach dem Gong wird ein anderes Kind zur Bank und übernimmt nichts von den Platten.",
+    "kinder": "Würfeln, sagen den Tausch an, tauschen bei der Bank, geben die Summe ab und nennen den Rest.\nDie Bank prüft.\nWer mindestens so viel würfelt, wie noch da liegt, ist fertig.\nNach dem Gong wird ein anderes Kind zur Bank. Das bisherige Bankkind spielt mit dessen Teilen weiter.",
     "medien": [
      {
       "typ": "frei",
@@ -239,7 +239,7 @@
      2,
      4
     ],
-    "lehrer": "Liest vor: „Tim hat 4 Zehner und 2 Einer. Für 1 Zehner bekommt er nur 9 Einer. Hat er einen Fehler gemacht?“\nLässt ein Kind vorher und nachher legen.\nFragt: „Wie viel hat er jetzt?“\nLässt danach den Wechsel als Bildstreifen ins Heft malen: Platte, 10 Stangen; Stange, 10 Einer.",
+    "lehrer": "Liest vor: „Tim hat 4 Zehner und 2 Einer. Für 1 Zehner bekommt er nur 9 Einer. Hat er einen Fehler gemacht?“\nLässt ein Kind vorher und nachher legen.\nFragt: „Wie viel hat er jetzt?“\nLässt danach den Wechsel als Bildstreifen malen: Platte wird 10 Stangen, Stange wird 10 Einer, dazu ein eigener Zug aus dem Spiel.",
     "kinder": "Vergleichen: vorher 42, nachher 41.\nSagen: „Ein Einer fehlt. Zehn Einer sind erst eine Stange.“\nMalen drei Bilder: Quadrat für die Platte, Striche für die Stangen, Punkte für die Einer, und schreiben „Ich tausche 1 gegen 10“.",
     "medien": [
      {
@@ -381,7 +381,7 @@
     "id": "k2",
     "name": "Spielregeln",
     "art": "text",
-    "text": "1. Drei Kinder bekommen je eine Platte. Ein Kind ist die Bank.\n2. Würfle mit zwei Würfeln und zähle zusammen.\n3. Sage zuerst deinen Tausch, dann tausche bei der Bank.\n4. Gib die gewürfelte Zahl ab. Ab 10 darfst du auch 1 Stange abgeben.\n5. Sage, wie viel du noch hast. Die Bank prüft.\n6. Würfelst du mindestens so viel, wie noch daliegt, bist du fertig."
+    "text": "1. Drei Kinder bekommen je eine Platte. Ein Kind ist die Bank.\n2. Würfle mit zwei Würfeln und zähle zusammen. Wer mit 5 Stangen beginnt, nimmt einen Würfel.\n3. Sage zuerst deinen Tausch, dann tausche bei der Bank.\n4. Gib die gewürfelte Zahl ab. Ab 10 darfst du auch 1 Stange abgeben.\n5. Sage, wie viel du noch hast. Die Bank prüft.\n6. Würfelst du mindestens so viel, wie noch daliegt, bist du fertig."
    },
    {
     "id": "k3",
@@ -407,7 +407,7 @@
     "id": "k4",
     "name": "Streitfall und Bildstreifen",
     "art": "text",
-    "text": "Tim hat 4 Zehner und 2 Einer. Er braucht mehr Einer. Er gibt 1 Zehner ab und bekommt nur 9 Einer. Hat er einen Fehler gemacht?\n\nAuflösung: Vorher 42. Nachher 3 Zehner und 11 Einer, also 41. Ein Einer fehlt.\n\nBildstreifen: Quadrat = Platte, Strich = Stange, Punkt = Einer.\nBild 1: 1 Quadrat wird zu 10 Strichen.\nBild 2: 1 Strich wird zu 10 Punkten.\nBild 3: ein eigener Zug."
+    "text": "Tim hat 4 Zehner und 2 Einer. Er braucht mehr Einer. Er gibt 1 Zehner ab und bekommt nur 9 Einer. Hat er einen Fehler gemacht?\n\nAuflösung: Vorher 42. Nachher 3 Zehner und 11 Einer, also 41. Ein Einer fehlt.\n\nBildstreifen: Quadrat = Platte, Strich = Stange, Punkt = Einer.\nBild 1: 1 Quadrat wird zu 10 Strichen.\nBild 2: 1 Strich wird zu 10 Punkten.\nBild 3: ein eigener Zug aus dem Spiel."
    }
   ],
   "reserve": {
@@ -436,7 +436,7 @@
   },
   "dida": {
    "exemplar": "Am Abbauen einer Hunderterplatte zeigt sich die Regel, die in allen Stellen gilt: Eine Einheit ist zehn der nächstkleineren wert. Wer sie hier versteht, kann sie bei Tausendern wieder benutzen.",
-   "gegenwart": "Zweitklässler wechseln im Kaufladen eine Münze in kleinere und wundern sich, dass es mehr Münzen, aber nicht mehr Geld werden. Im Spiel erleben sie dasselbe mit dem Würfelmaterial.",
+   "gegenwart": "Im Kaufladen oder beim Taschengeld wird eine Münze in kleinere gewechselt: Es sind dann mehr Münzen, aber nicht mehr Geld. Im Spiel erleben sie dasselbe mit dem Würfelmaterial.",
    "zukunft": "Das Entbündeln ist der Kern beim schriftlichen Subtrahieren mit Tauschen und beim halbschriftlichen Rechnen über den Zehner. Auch die Zahlen bis 1000 bauen auf dem Zehnertausch auf.",
    "struktur": "Der Wert einer Menge hängt nicht von der Zahl der Teile ab, sondern davon, wie viel jedes Teil zählt. Platte, Stange und Einer stehen im Verhältnis eins zu zehn. Beim Wegnehmen braucht man passende Teile, sonst muss man erst entbündeln.",
    "zugang": "Die leere Hand beim ersten Würfeln macht die Frage dringlich. Das Spiel gibt jedem Zug einen Grund, und die Bank macht das Prüfen zu einer Aufgabe, die ein Kind übernehmen kann.",

@@ -6,7 +6,7 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Durch das Befragen einer Fachperson die Arbeit vom Korn zum Brötchen erkunden, auswerten und dokumentieren",
+  "grobziel": "Berufliche Tätigkeiten auf dem Weg vom Korn zum Brötchen nach Anforderungen und Belastungen untersuchen und bewerten",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,8 +14,8 @@
     "sozial"
    ],
    "quelle": {
-    "id": "th15-s-6",
-    "t": "Erkundungen und Exkursionen zu außerschulischen Lernorten vorbereiten, durchführen, auswerten und dokumentieren"
+    "id": "th26-s-28",
+    "t": "ausgewählte berufliche Tätigkeiten anhand sozioökonomischer Kriterien und Maßstäbe (z. B. Anforderungen, Belastungen, Verdienst) untersuchen und bewerten"
    }
   },
   "kinderziel": "Heute frage ich nach, wer alles arbeitet, bis mein Brötchen fertig ist.",
@@ -335,7 +335,7 @@
     "tz": [
      5
     ],
-    "lehrer": "Stellt sechs Kinder, je eins pro Station, in der Reihenfolge auf und gibt ihnen einen Wollfaden in die Hand.\nSagt: „Die Mühle steht still.“ Das Kind lässt los.\nFragt: „Was passiert bei der Backstube, der Theke, am Frühstückstisch?“\nWiederholt mit einem anderen Ausfall.",
+    "lehrer": "Stellt sechs Kinder als Feld, Fahrt, Mühle, Backstube, Theke und Frühstückstisch in dieser Reihenfolge auf und gibt ihnen einen Wollfaden in die Hand.\nSagt: „Die Mühle steht still.“ Das Kind lässt los.\nFragt: „Was passiert bei der Backstube, der Theke, am Frühstückstisch?“\nWiederholt mit einem anderen Ausfall.",
     "kinder": "Halten den Faden und lassen ihn los, wenn die Station ausfällt.\nSagen: „Ohne Mehl kann nicht gebacken werden.“\nÜberlegen, ob es Ersatz gäbe: „Eine andere Mühle.“",
     "medien": [
      {
@@ -361,13 +361,17 @@
      1,
      4
     ],
-    "lehrer": "Legt die erste Kette neben die Wandzeitung: „Was fehlte? Was war anders?“\nFragt: „Welche Arbeit hat euch beeindruckt und warum?“\nDaumenprobe: „Ich kann erklären, warum ein Brötchen viele Menschen braucht.“",
-    "kinder": "Vergleichen und nennen: „Die Fahrten haben gefehlt.“\nBerichten von einer Arbeit mit „weil“.\nZeigen den Daumen.",
+    "lehrer": "Legt die erste Kette neben die Wandzeitung: „Was fehlte? Was war anders?“\nFragt: „Welche Arbeit hat euch beeindruckt und warum?“\nDaumenprobe: „Ich kann erklären, warum ein Brötchen viele Menschen braucht.“\nLässt die letzte Aufgabe auf dem Bogen ausfüllen.",
+    "kinder": "Vergleichen und nennen: „Die Fahrten haben gefehlt.“\nBerichten von einer Arbeit mit „weil“.\nZeigen den Daumen.\nSchreiben auf, was in der ersten Kette fehlte.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k1",
       "name": "Stationskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Der Vergleich mit der ersten Vermutung zeigt den eigenen Lernweg."
@@ -774,6 +778,14 @@
      "niveau": 3,
      "z": 6,
      "loesung": "Zum Beispiel: Die Bäckerin muss genau abwiegen und früh aufstehen. Anstrengend sind das Stehen und die Hitze.",
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vergleiche mit eurer ersten Kette: Was fehlte oder war anders?",
+     "niveau": 0,
+     "z": 4,
+     "loesung": "Zum Beispiel: Die Fahrten haben gefehlt.",
      "lin": ""
     }
    ]

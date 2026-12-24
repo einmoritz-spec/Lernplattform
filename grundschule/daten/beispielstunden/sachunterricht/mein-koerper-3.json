@@ -6,7 +6,7 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Das eigene Bedürfnis nach Schutz bei schlechten Geheimnissen erkennen und sich mit einem klaren Satz Hilfe holen",
+  "grobziel": "Bei Geheimnissen das eigene Bedürfnis nach Schutz wahrnehmen und klar aussprechen",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,8 +14,8 @@
     "sozial"
    ],
    "quelle": {
-    "id": "th26-s-1",
-    "t": "körperliche Unterschiede wahrnehmen und daraus resultierende Bedürfnisse im Alltagshandeln erkennen"
+    "id": "th26-s-21",
+    "t": "eigene Bedürfnisse im zwischenmenschlichen Umgang artikulieren und unerwünschtes Verhalten von anderen klar und angemessen benennen (DS)."
    }
   },
   "kinderziel": "Heute lerne ich, welche Geheimnisse ich weitersagen darf.",
@@ -194,8 +194,8 @@
      1,
      4
     ],
-    "lehrer": "Liest die beiden Wackelkarten vor: „Wo gehört diese hin?“\nLässt beide Seiten begründen.\nSagt: „Wenn du unsicher bist, frag eine Vertrauensperson. Dafür sind Erwachsene da.“",
-    "kinder": "Überlegen: „Das Bett ist peinlich, aber nicht gefährlich.“\nSagen: „Die Vase kann Paul selbst beichten.“\nMerken sich: „Fragen ist immer erlaubt.“",
+    "lehrer": "Liest die beiden Wackelkarten vor: „Sonne, Gewitter oder keins von beiden?“\nLässt beide Seiten begründen.\nSagt: „Wenn du unsicher bist, frag eine Vertrauensperson. Dafür sind Erwachsene da.“",
+    "kinder": "Überlegen: „Der Stoffhase ist peinlich, aber nicht gefährlich. Nora schweigt, damit niemand lacht.“\nSagen: „Die Vase kann Paul selbst beichten.“\nMerken sich: „Fragen ist immer erlaubt.“",
     "medien": [
      {
       "typ": "karten",
@@ -227,7 +227,7 @@
      3
     ],
     "lehrer": "Macht den Satz mit fester Stimme vor, mit Blick zum Gegenüber.\nLässt die Paare ihn dreimal üben: Ein Kind sagt, das andere antwortet: „Ich höre dir zu.“\nVerteilt die Geheimniskarte. Sagt: „Zeigt sie niemandem, wenn ihr nicht wollt.“\nSammelt die Blätter nicht ein.",
-    "kinder": "Üben den Satz und wechseln die Rollen.\nKreuzen an und schreiben oder malen zwei Menschen auf die Karte.\nStecken die Karte in die Mappe.",
+    "kinder": "Üben den Satz und wechseln die Rollen.\nKreuzen an und schreiben oder malen zwei Menschen auf die Karte.\nStecken die Karte in ihre Schultasche.",
     "medien": [
      {
       "typ": "blatt",
@@ -276,7 +276,7 @@
      2,
      4
     ],
-    "lehrer": "Legt je eine Sonnen- und eine Gewitterkarte in die Mitte: „Was darf raus?“\nFragt: „Ist Hilfe holen Petzen?“\nSchreibt die Nummer 116 111 groß an und sagt, wo Frau oder Herr aus der Schulsozialarbeit zu finden ist.\nDaumenprobe: „Ich weiß, was ich sagen kann.“",
+    "lehrer": "Legt je eine Sonnen- und eine Gewitterkarte in die Mitte: „Was darf raus?“\nFragt: „Ist Hilfe holen Petzen?“\nSchreibt die Nummer 116 111 groß an und sagt, nennt Name und Raum der Ansprechperson an der Schule.\nDaumenprobe: „Ich weiß, was ich sagen kann.“",
     "kinder": "Antworten: „Ein Gewitter-Geheimnis darf raus.“\nSagen: „Petzen will ärgern, Hilfe holen will schützen.“\nZeigen den Daumen.",
     "medien": [
      {
@@ -420,17 +420,17 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Sonnen-Geheimnis: Es macht Vorfreude. Es kommt bald von selbst heraus.",
+      "v": "Sonne: Vorfreude. Es kommt bald heraus.",
       "r": "",
       "bild": "zeichen:sonne"
      },
      {
-      "v": "Gewitter-Geheimnis: Es macht Angst oder Bauchweh. Du darfst es weitersagen, auch wenn du versprochen hast zu schweigen.",
+      "v": "Gewitter: Angst oder Bauchweh. Sag es weiter!",
       "r": "",
-      "bild": "zeichen:wind"
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 200%22 width=%22300%22 height=%22200%22 fill=%22none%22 stroke=%22%231e2633%22 stroke-width=%227%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M75 120c-45 0-45-55-5-58c5-45 75-55 95-18c40-20 85 10 65 45c25 8 15 31-10 31z%22/%3E%3Cpath d=%22M160 112l-30 45h30l-20 38%22 stroke=%22%23b7791f%22/%3E%3C/svg%3E"
      },
      {
-      "v": "Wackel: Du weißt es nicht genau. Dann frag eine Vertrauensperson.",
+      "v": "Wackel: Unsicher? Frag jemanden.",
       "r": "",
       "bild": "zeichen:fragen"
      }
@@ -445,7 +445,7 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Noras Freundin hat beim Übernachten ins Bett gemacht. Sie bittet: „Erzähl es nicht in der Schule.“",
+      "v": "Noras Freundin schläft noch mit Stoffhase. Sie bittet: „Erzähl es nicht in der Schule.“",
       "r": "",
       "bild": ""
      },
@@ -485,7 +485,7 @@
     "id": "k5",
     "name": "Geschichte zum Einstieg und Antworten",
     "art": "text",
-    "text": "Einstieg, leise gesprochen:\n„Pst. Ich habe ein Geheimnis. Morgen gibt es eine Überraschung für die Klasse.“\nDann: „Wie fühlt sich das an? Zeig es mit dem Körper.“\nZweites Geheimnis, ernst gesprochen: „Stell dir vor, jemand sagt: Verrate nichts, sonst passiert etwas.“\n\nErwartete Zuordnung:\nSonne: Geschenk, Bild, Kuchen.\nGewitter: Stifte, Küsschen, Süßigkeiten.\nWackel: Bett (peinlich, nicht gefährlich: das Kind schützen, bei Sorge eine Vertrauensperson fragen). Vase (ehrlich sein, Erwachsene dürfen es wissen, Paul kann es selbst sagen).\n\nSatz zum Üben: „Ich habe ein blödes Geheimnis, ich brauche dich.“"
+    "text": "Einstieg, leise gesprochen:\n„Pst. Ich habe ein Geheimnis. Morgen gibt es eine Überraschung für die Klasse.“\nDann: „Wie fühlt sich das an? Zeig es mit dem Körper.“\nZweites Geheimnis, ernst gesprochen: „Stell dir vor, jemand sagt: Verrate nichts, sonst passiert etwas.“\n\nErwartete Zuordnung:\nSonne: Geschenk, Bild, Kuchen.\nGewitter: Stifte, Küsschen, Süßigkeiten.\nWackelfälle: Stoffhase (privat, nicht gefährlich: Nora darf schweigen). Vase (kein Gewitter: Paul kann es selbst sagen, lügen muss die Schwester nicht).\n\nSatz zum Üben: „Ich habe ein blödes Geheimnis, ich brauche dich.“"
    },
    {
     "id": "k6",
@@ -495,29 +495,28 @@
    }
   ],
   "reserve": {
-   "phase": "Didaktische Reserve: Der zweite Versuch",
+   "phase": "Didaktische Reserve: Unser Sonnen-Geheimnis",
    "min": 5,
    "soz": [
     "pa"
    ],
    "ort": "am Platz",
    "methoden": [
-    "Rollenspiel"
+    "Unterrichtsgespräch"
    ],
    "tz": [
-    2,
-    4
+    1
    ],
-   "lehrer": "Sagt: „Du sagst den Satz, und die Person hat keine Zeit.“ Lässt die Paare überlegen, was das Kind dann tut und wen es als Nächstes fragt.",
-   "kinder": "Spielen den ersten Versuch mit „Jetzt nicht“ und dann den zweiten bei einer anderen Person.",
+   "lehrer": "Sagt: „Erfindet für zwei Kinder, die es nicht gibt, ein neues Sonnen-Geheimnis. Woran merkt man, dass es eines ist?“\nFragt: „Was müsste passieren, damit ein Gewitter daraus wird?“",
+   "kinder": "Erfinden zum Beispiel eine heimliche Bastelei und nennen: Vorfreude, es kommt heraus.\nÜberlegen: „Wenn einer droht, wird es ein Gewitter.“",
    "medien": [
     {
      "typ": "karten",
-     "ref": "k4",
-     "name": "Satzstreifen"
+     "ref": "k2",
+     "name": "Sonne, Gewitter, Wackel"
     }
    ],
-   "kommentar": "Lohnt sich, wenn die Karten früh fertig sind. Die Kinder üben, nicht nach dem ersten Nein aufzugeben. Das Stundenziel ist auch ohne sie erreicht."
+   "kommentar": "Lohnt sich, wenn die Karten früh fertig sind. Wer selbst ein Geheimnis erfindet und zum Gewitter umbaut, wendet das Merkmal an und ordnet nicht nur zu. Das Ziel ist auch ohne sie erreicht."
   },
   "dida": {
    "gegenwart": "Geburtstagsüberraschungen, Versprechen unter Freunden und Sätze wie „Sag das keinem“ kennen Zweitklässler gut. Schwierig wird es, wenn ein Versprechen Angst macht.",
@@ -529,8 +528,8 @@
    "reduktion": "Ausgewählt ist nur die Geheimnisfrage. Berührungsregeln, Täterstrategien und Gewaltformen bleiben weg. „Gewitter darf man weitersagen“ ist vereinfacht und richtig, weil kein Kind eine Belastung allein tragen muss.",
    "lernaufgabe": "„Welche Geheimnisse darf ich weitersagen? Sortiere sechs Kinder-Geschichten in Sonne und Gewitter und sage, woran du es merkst.“ Die Aufgabe verlangt ein begründetes Urteil und führt zur Frage, was man dann tut.",
    "methodik": "Zuerst Gefühl, dann Sortieren, dann der Sonderfall, zuletzt der eigene Satz. Fallkarten im Paar erlauben Austausch ohne Öffentlichkeit. Ein Stuhlkreis mit eigenen Erlebnissen wäre hier der falsche Weg, weil er Kinder bloßstellen könnte.",
-   "diff": "Alle sortieren und üben den Satz. Basis: drei Karten, Bilder, Satzstreifen, Menschen malen. Erweitert: sechs Karten begründen, Wackelfälle, Unterschied Petzen und Hilfe schreiben. Entschieden wird beim Legen: Wer mit drei Karten sicher ist, bekommt alle sechs.",
-   "schwierig": "Ein Kind sagt, alle Geheimnisse muss man halten: am Küsschen-Fall fragen, wie sich Lina fühlt. Lachen beim Bett-Fall: auf die Peinlichkeit eingehen und Respekt einfordern. Ein Kind wird still: nicht nachfragen, später leise anbieten.",
+   "diff": "Alle sortieren und üben den Satz. Basis: drei Karten, Bilder, Satzstreifen, Menschen malen. Erweitert: sechs Karten begründen, Wackelfälle, Unterschied zwischen Petzen und Hilfeholen schreiben. Entschieden wird beim Legen: Wer mit drei Karten sicher ist, bekommt alle sechs.",
+   "schwierig": "Ein Kind sagt, alle Geheimnisse muss man halten: am Küsschen-Fall fragen, wie sich Lina fühlt. Kinder lachen über den Stoffhasen: Genau davor will Noras Freundin sich schützen, das ansprechen. Ein Kind wird still: nicht nachfragen, später leise ein Gespräch anbieten.",
    "momente": "Beim Legen: Nennt das Kind das Gefühl oder die Drohung als Grund? Beim Üben: Spricht es fest genug, dass man es hört? Auf der Karte: Stehen zwei erreichbare Menschen da? In der Reflexion: Unterscheidet es Petzen und Schützen?"
   },
   "ziele": [

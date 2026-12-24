@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Eine Empfehlung für die Obstpause mit Umfrage, Saison und Gesundheit begründen",
+  "grobziel": "Eine Maßnahme für eine gesunde Obstpause planen und mit Umfrage, Saison und Gesundheit begründen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th15-s-2",
-    "t": "Maßnahmen zur gesunden Lebensweise ableiten und nennen"
+    "id": "th26-s-5",
+    "t": "Maßnahmen zur gesunden Lebensweise (Ernährung, Bewegung) im Schul- und Klassenkontext planen und umsetzen (BNE)."
    }
   },
   "kinderziel": "Heute finde ich heraus, was andere essen wollen, und mache einen begründeten Vorschlag.",
@@ -210,7 +210,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Bringt jede Gruppe zur zugeteilten Klasse oder zu Lehrkräften: je zwei Gruppen teilen sich eine Klasse.\nErinnert: leise klopfen, freundlich fragen, niemanden drängen.\nHat selbst alle im Blick und holt nach 14 Minuten zurück.",
+    "lehrer": "Bringt jede Gruppe zur zugeteilten Klasse oder zu Lehrkräften: je zwei Gruppen teilen sich eine Klasse.\nErinnert: leise klopfen, freundlich fragen, niemanden drängen.\nIn jedem Raum ist eine erwachsene Person. Holt nach 14 Minuten zurück.",
     "kinder": "Fragen je höchstens zwölf Personen, jede Person nur einmal.\nTragen Striche ein und prüfen die Summe: Anzahl der Befragten.",
     "medien": [
      {
@@ -272,7 +272,7 @@
      2,
      3
     ],
-    "lehrer": "Zeigt am Beispiel: fünf Striche sind eine Fünfergruppe, ein Kästchen im Diagramm steht für eine Person.\nLegt die Saisonkalender aus und sagt, in welchem Monat die Probewoche liegt.\nFragt: „Was tun, wenn alle Erdbeeren wollen, aber keine Saison ist?“",
+    "lehrer": "Zeigt am Beispiel: fünf Striche sind eine Fünfergruppe, ein Kästchen im Diagramm steht für eine Person.\nLegt die Saisonkalender aus und sagt, in welchem Monat die Probewoche liegt. Lagerware aus der Region zählt als „ja“.\nFragt: „Was tun, wenn alle Erdbeeren wollen, aber keine Saison ist?“",
     "kinder": "Übertragen die Strichliste der Gruppe auf ihr Blatt.\nZählen, malen Säulen und vergleichen: „Mehr als doppelt so viele.“\nPrüfen im Kalender jede Sorte und suchen Ersatz.",
     "medien": [
      {
@@ -325,7 +325,7 @@
    },
    {
     "phase": "Ratssitzung",
-    "min": 15,
+    "min": 13,
     "soz": [
      "kl",
      "ga"
@@ -357,7 +357,7 @@
    },
    {
     "phase": "Abstimmen und Antrag",
-    "min": 10,
+    "min": 12,
     "soz": [
      "kl",
      "ea"
@@ -390,7 +390,7 @@
     ],
     "kommentar": "Jedes Kind entscheidet mit und schreibt selbst. Ein echter Empfänger gibt dem Antrag Sinn.",
     "auftrag": [
-     "10 Minuten",
+     "12 Minuten",
      "Schreib den Antrag.",
      "Jedes Kind für sich",
      "Satzbaukasten, Tafelvorlage",
@@ -437,7 +437,7 @@
    }
   ],
   "material": "1 Teller mit liegen gebliebenen Obst- und Gemüsestücken (nur zum Ansehen), Saisonkalender Obst und Gemüse (6 Ausdrucke), 6 Klemmbretter, Bleistifte, Buntstifte, 72 Klebepunkte, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine gute Empfehlung stützt sich auf eine Umfrage und prüft, ob die Wünsche zur Jahreszeit und zur Gesundheit passen.\n– Die Umfrage ist klein. Sie zeigt Wünsche der Befragten, nicht die aller Kinder.\nDifferenzierung\n– Basis: vorbereitete Frage, Strichliste, Säulen färben, Satzanfänge.\n– Erweitert: eigene Frage, Säulen vergleichen, Ersatz für Sorten ohne Saison, Fairness prüfen.\n– Alle befragen mit, stimmen ab und schreiben.\nVielfalt\n– Familien essen verschieden. Wer etwas Unbekanntes nennt, darf es vorschlagen, ohne für ein Land zu sprechen.\nAllergien und Sicherheit\n– Es wird nichts probiert. Vor einer Probewoche Allergien abfragen und Hände waschen lassen.\n– Im Schulhaus gelten die abgesprochenen Wege. Die Kinder bleiben in ihrer Gruppe.\nWenn die Zeit knapp wird\n– Befragt wird nur die eigene Klasse. Die Fairnessfrage wird mündlich beantwortet.",
+  "notizen": "Plan B\n– Keine anderen Klassen erreichbar: Jede Gruppe befragt die übrigen Gruppen der eigenen Klasse, die Fairnessfrage wird dann besonders besprochen.\n– Zeit knapp: Die Fairnessfrage nur mündlich.\nErwartete Ergebnisse\n– Säulen passend zu den Zahlen. Im Januar aus der Region: Äpfel und Möhren als Lagerware ja, Erdbeeren nein, Birnen je nach Kalender.\nVielfalt\n– Familien essen verschieden. Wer etwas Unbekanntes nennt, darf es vorschlagen, ohne für ein Land zu sprechen.\nSicherheit\n– Es wird nichts probiert. Vor der Probewoche Allergien abfragen.\n– Im Schulhaus gelten die abgesprochenen Wege, die Gruppen bleiben zusammen.",
   "sachanalyse": "Was auf den Teller gehört\n– Zwei Portionen Obst am Tag nach der Ernährungspyramide liefern Vitamine, Mineralstoffe, sekundäre Pflanzenstoffe und Ballaststoffe [[mot 1]]\n– Mundgerechte Stücke verlocken zum Zugreifen und können Süßigkeiten ersetzen [[mot 1]]\n– Viele Vitamine sitzen in oder direkt unter der Schale, darum gewaschen und ungeschält essen [[laf 69]] [[lef 25]]\nSaison und Herkunft\n– Zitrusfrüchte und Exoten wachsen bei uns nicht [[oss 3]]\n– Eine Jahreszeitenuhr hilft, passend zur Saison zu planen [[mog 5]]\nUmfrage und Familien\n– Eine Umfrage mit Strichliste kann in eine Empfehlung an die Mensaleitung münden [[mog 7]]\n– Kinder aus anderen Herkunftsländern kennen vielleicht andere Gemüsearten und Rezepte, sie sollen dafür nicht als Experten für ihr Land herhalten [[sas 13]]\n– Vor Praxisphasen mit Essen werden Allergien und Unverträglichkeiten per Elternbrief abgefragt [[mfj 8]]",
   "lernvoraussetzungen": "Die Kinder haben schon Strichlisten geführt und einfache Säulendiagramme gelesen. Sie können höflich fragen und in Gruppen mit Rollen arbeiten.",
   "lv": {
@@ -503,7 +503,7 @@
   ],
   "vorher": [
    {
-    "t": "Drei Klassen oder Lehrkräfte um eine Befragungszeit von 16 Minuten bitten",
+    "t": "Drei Klassen oder Lehrkräfte um 16 Minuten Befragungszeit bitten",
     "tage": 14
    },
    {
@@ -511,11 +511,11 @@
     "tage": 14
    },
    {
-    "t": "Saisonkalender Obst und Gemüse ausdrucken und den Monat der Probewoche festlegen",
-    "tage": 2
+    "t": "Saisonkalender für die eigene Region drucken, zum Beispiel von einer Verbraucherzentrale, und den Monat der Probewoche festlegen",
+    "tage": 3
    },
    {
-    "t": "Fragekarten, Rollenkarten und Arbeitsblätter drucken",
+    "t": "Frage- und Rollenkarten und Arbeitsblätter drucken",
     "tage": 1
    },
    {
@@ -591,7 +591,45 @@
     "art": "text",
     "text": "Überschrift: Unser Vorschlag für die Obstpause\nDrei Spalten: Was wir wünschen  |  Passt es zur Jahreszeit?  |  Warum ist es gesund?\n\nAntrag an die Schulleitung (oder den Essensanbieter):\nLiebe …, wir haben … Personen befragt. Die meisten wählten … .\nWir wünschen uns für eine Probewoche … in Stücken (oder ganz).\nDas passt zur Jahreszeit, weil … .\nWir probieren eine Woche aus und fragen danach noch einmal.\nViele Grüße, Klasse 4"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Derselbe Antrag im Juni?",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Die Probewoche wird auf Juni verschoben. Prüft euren Antrag mit dem Kalender: Was bleibt, was ändert sich?“",
+   "kinder": "Lesen im Kalender den Juni ab, tauschen eine Sorte aus oder behalten sie und begründen beides.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Saisonkalender"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Anträge früh fertig sind. Die Kinder erleben, dass eine gute Empfehlung von der Jahreszeit abhängt und nicht nur von den Stimmen. Das Ziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Die Obstpause steht für Entscheidungen, die viele betreffen und mehr brauchen als den eigenen Geschmack. Befragen, darstellen, an Bedingungen prüfen und begründet vorschlagen lässt sich ebenso auf den Pausenhof oder eine Klassenfahrt anwenden.",
+   "gegenwart": "Viertklässler erleben in der Pause selbst, was gern gegessen wird und was liegen bleibt. Ihr Antrag betrifft etwas, das sie in einer Probewoche auf dem eigenen Teller wiederfinden.",
+   "zukunft": "Umfragen und Diagramme begegnen ihnen später in Medien und im Unterricht. Wer selbst gezählt und gemerkt hat, wen er nicht gefragt hat, kann fremde Zahlen eher hinterfragen.",
+   "struktur": "Drei Prüfungen greifen ineinander: Die Umfrage zeigt Wünsche, die Saison zeigt, was gerade aus der Region kommt, die Gesundheit zeigt, warum Obst und Gemüse auf den Teller gehören. Keine ersetzt die anderen, und die Aussagekraft der Zahlen hängt davon ab, wer gefragt wurde.",
+   "zugang": "Der liegen gebliebene Obstteller ist ein sichtbares Ärgernis ohne fertige Lösung. Dass die Meinungen in der Klasse auseinandergehen, macht es nötig, andere zu fragen.",
+   "bildung": "Die Kinder erfahren, dass man im eigenen Umfeld etwas verändern kann, wenn man Gründe sammelt und sie den Zuständigen vorlegt. Sie erleben auch, dass ihr Lieblingsobst nicht automatisch die beste Wahl für alle ist.",
+   "reduktion": "Befragt werden höchstens zwölf Personen je Gruppe zu vier Sorten. Preise, Lieferwege und Nährwerttabellen bleiben weg. „Aus der Region“ wird nur mit dem Saisonkalender geprüft. Das ist vereinfacht und trägt, solange die kleine Zahl der Befragten offen genannt wird.",
+   "lernaufgabe": "„Was soll in unsere Obstpause? Befragt andere, prüft die Wünsche mit dem Saisonkalender und stellt einen begründeten Antrag.“ Die Antwort steht in keinem Buch, die Kinder müssen sie aus eigenen Daten und Kriterien bilden.",
+   "methodik": "Die erste Frage ist für alle gleich, damit sich Ergebnisse vergleichen lassen, die zweite formuliert jede Gruppe selbst, um eindeutiges Fragen zu üben. Befragt wird außerhalb der Klasse, weil Banknachbarn die Antworten voneinander abschauen. Erst zählen, dann prüfen, dann streiten, so hat die Ratssitzung Belege. Abgestimmt wird erst nach den Gründen.",
+   "diff": "Alle befragen, zählen, zeichnen und schreiben den Antrag. Basis: vorbereitete Frage, Säulen färben, ja oder nein im Kalender, Satzanfänge. Erweitert: eigene Frage, Säulenvergleich, Ersatz für Sorten ohne Saison, Antrag frei mit Fairnessverbesserung. Die Lehrkraft entscheidet nach der Probefrage, wer eine Fragekarte braucht.",
+   "schwierig": "Alle wollen Erdbeeren, die gerade keine Saison haben: den Kalender zeigen und nach einem Ersatz oder einem späteren Termin fragen. Die Striche passen nicht zur Zahl der Befragten: gemeinsam nachzählen und die Differenz offen notieren. Eine Gruppe hält ihre zwölf Antworten für die Meinung der Schule: fragen, wer fehlt.",
+   "momente": "Beim Fragenbau: Merkt das Kind, dass zwei Antworten sich überschneiden? Beim Diagramm: Vergleicht es Säule und Zahl? In der Ratssitzung: Nennt es außer den Stimmen auch Saison und Gesundheit? In der Reflexion: Kann es sagen, wen die Umfrage nicht erreicht hat?"
+  }
  },
  "blaetter": [
   {

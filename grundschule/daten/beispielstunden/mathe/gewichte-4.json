@@ -130,8 +130,8 @@
     ],
     "diff": {
      "an": true,
-     "basis": "als Würfelholer oder Schreiber mit der Rollenkarte",
-     "erw": "als Prüfer, der das Gleichgewicht ansagt und begründet"
+     "basis": "mit der Rollenkarte „Auflegen“ oder „Schreiben“",
+     "erw": "mit der Rollenkarte „Ansagen“ und einer Begründung, wann die Waage gleich steht"
     }
    }
   ],
@@ -180,7 +180,7 @@
      1,
      5
     ],
-    "lehrer": "Zeigt sechs gleiche Päckchen: „In jedem ist gleich viel. Ich verrate nicht wie viel.“\nTeilt die Messstücke aus: Gruppe 1 und 2 Kastanien, 3 und 4 Steckwürfel, 5 und 6 Wäscheklammern.\nErklärt die Rollen an den Karten.\nFragt an den Waagen: „Steht die Waage gleich? Was macht ihr, wenn ein Stück zu viel ist?“\nLässt jede Gruppe ihre Zahl mit Einheit auf dem Protokoll notieren.",
+    "lehrer": "Zeigt sechs gleiche Päckchen: „In jedem ist gleich viel. Ich verrate nicht wie viel.“\nTeilt die Messstücke aus: Gruppe 1 und 2 Kastanien, 3 und 4 Steckwürfel, 5 und 6 Wäscheklammern.\nErklärt die Rollen an den Karten.\nFragt an den Waagen: „Steht die Waage gleich? Was macht ihr, wenn ein Stück zu viel ist?“\nLässt jede Gruppe ihre Zahl mit Einheit auf dem Protokoll notieren.\nSagt: „Steht die Waage nie ganz gleich, nehmt die Zahl, bei der sie am geradesten steht.“",
     "kinder": "Legen das Päckchen in eine Schale, füllen die andere Stück für Stück, bis die Schalen gleich hoch stehen.\nNehmen Stücke wieder weg, wenn die andere Seite sinkt.\nZählen zweimal und schreiben die Zahl mit Wort auf, zum Beispiel „25 Würfel“.",
     "medien": [
      {
@@ -241,8 +241,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Schreibt die sechs Ergebnisse mit Einheit an (Tafelbild Teil 1).\nHält eine große und eine kleine Kastanie, einen Würfel und eine Klammer hoch: „Warum braucht Gruppe 1 weniger Stücke als Gruppe 3?“\nVergleicht Gruppe 1 und 2: „Gleiche Sorte, andere Zahl. Wie kann das sein?“\nFragt: „Womit sollen ab jetzt alle wiegen, damit wir vergleichen können?“ Lässt abstimmen und notiert die Vereinbarung.",
-    "kinder": "Erklären: „Eine Kastanie ist schwerer als ein Würfel, darum braucht man weniger.“\nVermuten bei den Kastanien: „Manche sind dick, manche dünn.“\nBegründen die Wahl: „Die Würfel sind alle gleich.“",
+    "lehrer": "Schreibt die sechs Ergebnisse mit Einheit an (Tafelbild Teil 1).\nHält eine große und eine kleine Kastanie, einen Würfel und eine Klammer hoch: „Warum braucht Gruppe 1 weniger Stücke als Gruppe 3?“\nVergleicht Gruppe 1 und 2: „Gleiche Sorte, andere Zahl. Wie kann das sein?“\nFragt: „Womit sollen ab jetzt alle wiegen, damit wir vergleichen können?“ Sammelt: Würfel oder Klammern, weil alle gleich sind. Vereinbart die Würfel, weil man sie zu Zehnern stecken kann.",
+    "kinder": "Erklären: „Eine Kastanie ist schwerer als ein Würfel, darum braucht man weniger.“\nVermuten bei den Kastanien: „Manche sind dick, manche dünn.“\nBegründen: „Die Würfel und die Klammern sind alle gleich. Würfel kann man zu Zehnern stecken.“",
     "medien": [
      {
       "typ": "karten",
@@ -254,10 +254,10 @@
       "name": "je 1 große und kleine Kastanie, 1 Steckwürfel, 1 Wäscheklammer"
      }
     ],
-    "kommentar": "Die Einsicht kommt aus den eigenen Zahlen: Je schwerer ein Stück, desto kleiner die Zahl. Die Klasse entscheidet sich selbst für die Würfel und braucht die Einheit nicht zu glauben."
+    "kommentar": "Die Einsicht kommt aus den eigenen Zahlen: Je schwerer ein Stück, desto kleiner die Zahl. Die Klasse begründet, welche Stücke sich als Einheit eignen, statt sie vorgesetzt zu bekommen."
    },
    {
-    "phase": "Bewegungspause: Waagen mit Armen",
+    "phase": "Bewegungspause: Stangen stampfen, Würfel klatschen",
     "min": 4,
     "soz": [
      "kl"
@@ -269,15 +269,15 @@
     "tz": [
      1
     ],
-    "lehrer": "Sagt an: „Stellt euch zu zweit gegenüber und legt die Hände aneinander. Ich nenne zwei Dinge, das schwerere zieht euren Arm runter.“\nNennt nacheinander: Feder und Ranzen, Heft und Schere, Stuhl und Radiergummi.",
-    "kinder": "Stehen auf, senken jeweils den Arm auf der schweren Seite und heben den anderen.\nLachen und setzen sich nach der dritten Runde.",
+    "lehrer": "„Eine Stange sind zehn Würfel. Bei jeder Stange stampft ihr, bei jedem einzelnen Würfel klatscht ihr.“\nRuft nacheinander: 2 Stangen 3 Würfel, 4 Stangen 1 Würfel, 3 Stangen 6 Würfel.\nFragt nach jeder Runde: „Welche Zahl war das?“",
+    "kinder": "Stampfen die Zehner, klatschen die Einer.\nRufen die Zahl: 23, 41, 36.",
     "medien": [
      {
       "typ": "frei",
-      "name": "freie Fläche an den Plätzen"
+      "name": "freier Platz an den Tischen"
      }
     ],
-    "kommentar": "Kurzes Auflockern nach dem Gespräch. Die Armbewegung nimmt die Waage wieder auf."
+    "kommentar": "Die Kinder bewegen sich und üben genau das Zählen in Zehnern und Einern, das sie gleich an der Waage brauchen."
    },
    {
     "phase": "Die Klassentabelle: So schwer ist unser Alltag",
@@ -343,7 +343,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Holt ein Gewichtsstück mit 100 g und lässt es reihum in die Hand nehmen.\nWiegt ein Geheimpäckchen mit dem 100-g-Stück gegen: Die Waage steht gleich. „Das Päckchen wiegt 100 Gramm.“\nErzählt: „Erwachsene haben sich auf Gramm geeinigt, damit die Zahl überall dasselbe bedeutet.“\nStellt drei Dinge bereit (Tafel Schokolade, Apfel, Stein) und schickt Paare los, etwas mit ähnlichem Gewicht zu finden.",
+    "lehrer": "Holt ein Gewichtsstück mit 100 g und lässt es reihum in die Hand nehmen.\nStellt eins der Päckchen vom Anfang gegen das 100-g-Stück: Die Waage steht gleich. „Euer Päckchen wiegt 100 Gramm. Ihr habt dafür ganz verschiedene Zahlen gefunden.“\nErzählt: „Erwachsene haben sich auf Gramm geeinigt, damit die Zahl überall dasselbe bedeutet.“\nStellt drei Dinge bereit (Klebestift, Tafel Schokolade, großer Stein) und schickt Paare los, etwas mit ähnlichem Gewicht zu finden.",
     "kinder": "Halten das Stück und sagen: „Das ist schwerer, als ich dachte.“\nSchauen beim Gegenwiegen zu und vergleichen mit der eigenen Würfelzahl.\nSuchen zu zweit, fühlen mit beiden Händen, wiegen an der Waage nach und sagen „leichter“, „schwerer“ oder „gleich“.",
     "medien": [
      {
@@ -364,11 +364,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Wählt aus den drei bereitgelegten Dingen und prüft sie an der Waage."
+      "t": "Fühlt zuerst bei Klebestift, Tafel Schokolade und großem Stein, welches Ding dem 100-g-Stück am nächsten kommt, und prüft an der Waage."
      },
      {
       "n": "Erweitert",
-      "t": "Sucht frei im Raum und vergleicht zwei gefundene Dinge miteinander."
+      "t": "Sucht frei im Raum ein Ding mit ähnlichem Gewicht und vergleicht zwei gefundene Dinge miteinander."
      }
     ]
    },
@@ -403,8 +403,8 @@
     "kommentar": "Am Anfang stand der Streit, am Ende lösen ihn die Kinder selbst. Der Satz mit Zahl und Einheit zeigt, ob das Ziel erreicht ist."
    }
   ],
-  "material": "6 Balkenwaagen, 6 gleiche Päckchen mit je 100 g Reis (Gefrierbeutel, gut verschlossen), etwa 30 Kastanien je Kastaniengruppe, je Würfelgruppe 10 Zehnerstangen und 20 lose Steckwürfel, je Klammergruppe 30 Holzwäscheklammern\nFür die Klassentabelle je Gruppe (alle 6 Gruppen): 1 Klebestift, 1 Schere, 1 Apfel, 1 Kinderschuh, 10 Zehnerstangen, 20 lose Würfel\n6 Gewichtsstücke zu 100 g, 1 Tafel Schokolade, 1 Stein, 1 Plakat für die Klassentabelle, 24 kleine Zettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wiegen heißt ausgleichen mit lauter gleichen Stücken. Die Zahl sagt nur mit der Einheit etwas.\n– Kastanien sind absichtlich dabei. Ihre ungleiche Größe zeigt, warum die Stücke gleich sein müssen.\n– Gramm wird nur eingeführt, nicht gerechnet. Kilogramm und Umrechnen kommen nicht vor.\nDifferenzierung\n– Basis: leichte Dinge zuerst, Zehnerstangen als Zählhilfe, Wahl aus drei Dingen beim 100-g-Suchen.\n– Erweitert: Summe zweier Ergebnisse vorhersagen und prüfen, freie Suche, als Prüfer das Gleichgewicht ansagen.\n– Alle wiegen, schreiben Zahl und Einheit und kommen in eine Rolle.\nWenn die Zeit knapp wird\n– Beim Wiegen auf drei Dinge kürzen. Der Schuh entfällt.\nWenn Gruppen früher fertig sind\n– Sie wiegen ein Federmäppchen und schätzen vorher die Würfelzahl.\nSicherheit\n– Die Päckchen bleiben zu, Reis wird nicht geöffnet. Stein nur heben und ablegen. Äpfel nach der Stunde waschen, falls sie gegessen werden.",
+  "material": "6 Balkenwaagen, 6 Päckchen Reis zu je 100 g, etwa 30 Kastanien je Kastaniengruppe, je 30 Holzwäscheklammern, je Gruppe 10 Zehnerstangen und 20 lose Steckwürfel\nJe Gruppe: 1 Klebestift, 1 Schere, 1 Apfel, 1 Kinderschuh\n6 Gewichtsstücke zu 100 g, 1 Tafel Schokolade, 1 großer Stein, 1 Balkenwaage und 1 Apfel für den Einstieg, 2 Zettel (9 und 31), Plakat, 24 kleine Zettel",
+  "notizen": "Plan B\n– Weniger Waagen: Bügelwaagen mit zwei Bechern nutzen.\n– Zeit knapp: nur drei Dinge wiegen, der Schuh entfällt.\nErwartete Ergebnisse\n– Kastanien ergeben die kleinsten Zahlen, weil sie am schwersten sind. Die genauen Zahlen hängen vom Material ab.\n– Zwei Gruppen mit Kastanien erhalten meist verschiedene Zahlen.\nSicherheit\n– Päckchen bleiben zu. Kastanien nicht in den Mund nehmen. Stein nur heben und ablegen.\nOrganisation\n– Sechs Vierergruppen mit Rollenkarten. Früh Fertige wiegen ein Federmäppchen und schätzen vorher die Würfelzahl.",
   "sachanalyse": "Wiegen als Messen\n– An der Balkenwaage werden gleich schwere Wägestücke aufgelegt, bis ein Gleichgewicht herrscht [[pkepkmk]]\n– Kommt kein Gleichgewicht zustande, muss ein kleinerer Repräsentant gewählt werden [[pkepkmk]]\n– Auswiegen ist ein Massenvergleich mit standardisierten Gewichtsstücken [[pkepkgew 1]]\nMaßzahl und Einheit\n– Das Kind soll die Maßzahl zusammen mit der verwendeten Maßeinheit nennen und verstehen [[pkdwmessen]]\n– Das Kind soll eine zur Situation passende Maßeinheit zum Messen auswählen [[pkdwmessen]]\n– Durch zunehmend genaue Messungen werden Größen bestimmt und Schätzungen geprüft [[pkdwgm]]\nStützpunkte\n– Eine 100-Gramm-Tafel Schokolade ist ein Beispiel für 100 g [[pkepkgew 1]]\n– Stützpunkte entstehen, wenn Kinder Gegenstände selbst auswiegen und vergleichen [[pkepkgew 1]]\n– Vom Volumen lässt sich nicht allein auf das Gewicht schließen, deshalb zählen Erfahrungen mit den Händen [[pkepkgv]]",
   "lernvoraussetzungen": "Die Kinder zählen sicher bis 100 und kennen Zehnerstangen und Einer. Sie wissen, was schwer und leicht bedeutet, und schreiben kurze Sätze.",
   "lv": {
@@ -478,20 +478,24 @@
   ],
   "vorher": [
    {
-    "t": "Sechs Balkenwaagen ausleihen und prüfen: Leer müssen beide Schalen gleich hoch stehen.",
+    "t": "Kastanien sammeln, außerhalb des Herbstes ungleich große Kieselsteine nehmen; Wäscheklammern und Äpfel besorgen",
     "tage": 3
    },
    {
-    "t": "Sechs Päckchen mit je 100 g Reis mit der Küchenwaage abwiegen und verschließen.",
-    "tage": 2
-   },
-   {
-    "t": "Kastanien sammeln, Wäscheklammern und Äpfel besorgen, Eltern um Kinderschuhe zum Wiegen bitten.",
+    "t": "Sechs Balkenwaagen ausleihen und prüfen: Leer müssen beide Schalen gleich hoch stehen",
     "tage": 3
    },
    {
-    "t": "Probewiegen: Das Päckchen muss mit allen drei Messstücken gut unter 100 Stück bleiben, ebenso der Schuh mit Würfeln.",
+    "t": "Sechs Päckchen mit Reis so füllen, dass jedes samt Beutel 100 g wiegt, gut verschließen",
     "tage": 2
+   },
+   {
+    "t": "Probewiegen: Päckchen und Schuh müssen mit allen Messstücken unter 100 Stück bleiben",
+    "tage": 2
+   },
+   {
+    "t": "Würfel zu Zehnerstangen stecken, Karten drucken",
+    "tage": 1
    }
   ],
   "karten": [
@@ -567,7 +571,43 @@
     "art": "text",
     "text": "So viel wiegt unser Päckchen\n\nGruppe 1 und 2: ___ Kastanien\nGruppe 3 und 4: ___ Würfel\nGruppe 5 und 6: ___ Klammern\n\nMerke: Die Stücke müssen gleich sein.\nDie Zahl sagt nur mit der Einheit etwas."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Größer oder kleiner? Erst sagen, dann wiegen",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Fragt: „Die Schere wiegt bei euch so und so viele Würfel. Ihr wiegt sie jetzt mit Klammern. Wird die Zahl größer oder kleiner? Sagt es, bevor ihr wiegt.“\nGibt jeder Gruppe Klammern und fragt danach: „Warum?“",
+   "kinder": "Vermuten mit Daumen nach oben oder unten.\nWiegen die Schere mit Klammern und vergleichen mit ihrer Würfelzahl.\nErklären: „Eine Klammer ist schwerer als ein Würfel, darum braucht man weniger.“ Oder umgekehrt, je nach Ergebnis.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 30 Holzwäscheklammern, Waage, Schere"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Tabelle früh voll ist. Die Kinder wenden den Zusammenhang zwischen Stück und Zahl vorher an, statt ihn nur nachträglich zu erklären."
+  },
+  "dida": {
+   "gegenwart": "Kinder in Klasse 2 streiten darüber, wer mehr hat oder wessen Tasche schwerer ist. Beim Backen mit Erwachsenen sehen sie Zahlen auf der Waage. Dass zu jeder Zahl eine Einheit gehört, übersehen sie leicht, weil man im Alltag oft nur die Zahl nennt.",
+   "zukunft": "Das Messen durch Ausgleichen mit gleichen Stücken trägt die Einheiten Gramm und Kilogramm, die später umgerechnet werden. Die Regel „je größer die Einheit, desto kleiner die Zahl“ kommt bei Längen, Zeit und Hohlmaßen wieder.",
+   "struktur": "Eine Größenangabe besteht aus Zahl und Einheit. Die Zahl sagt, wie oft die Einheit im gemessenen Ding steckt. Darum hängt sie von der Einheit ab: Schwere Messstücke ergeben kleine Zahlen. Vergleichen kann man nur, was mit derselben Einheit gemessen wurde.",
+   "exemplar": "Der Apfelstreit steht für jedes Messergebnis ohne Einheit. An ihm erfahren die Kinder, warum Menschen sich auf Maße einigen, und dass eine Einheit gleichbleibend sein muss.",
+   "zugang": "Zwei Zettel mit 9 und 31 für denselben Apfel widersprechen sich scheinbar. Die Kinder wollen klären, wer recht hat. Die Antwort finden sie, indem sie selbst gleiche Päckchen mit verschiedenen Stücken wiegen.",
+   "reduktion": "Gramm wird nur als vereinbarte Einheit vorgestellt, gerechnet wird mit Würfeln. Kilogramm und Umrechnen bleiben weg. Kleine Abweichungen von ein oder zwei Würfeln werden zugelassen und als Messungenauigkeit benannt. Das ist sachlich richtig, denn Waage und Stücke lösen nicht beliebig fein auf.",
+   "methodik": "Alle sechs Gruppen wiegen gleich schwere Päckchen, damit nur die Messstücke den Unterschied erklären können. Die Einheit wird erst vereinbart, nachdem das Problem erlebt ist. Gramm kommt ganz am Schluss und am selben Päckchen, so ersetzt es sichtbar die eigenen Zahlen. Die Balkenwaage zeigt im Gegensatz zur Digitalwaage, dass Wiegen Vergleichen ist.",
+   "diff": "Alle wiegen, zählen und schreiben Zahl und Einheit. Basis beginnt mit leichten Dingen, zählt mit Zehnerstangen und wählt beim 100-g-Stück aus drei Dingen. Erweitert sagt die Summe zweier Gewichte voraus und sucht frei. Die Lehrkraft schaut beim Klebestift hin: Wer die Stangen als Einer zählt, legt sie in Stangen und lose Würfel getrennt ab.",
+   "schwierig": "Kinder legen nach dem Gleichstand weiter Stücke auf: die Hände auf den Tisch legen und erst die Schalen ansehen lassen. „31 ist schwerer als 9“: eine Kastanie und einen Würfel in beide Hände geben. Die Zahl steht ohne Wort da: fragen, wie die Nachbargruppe sie lesen soll."
+  }
  },
  "blaetter": [
   {

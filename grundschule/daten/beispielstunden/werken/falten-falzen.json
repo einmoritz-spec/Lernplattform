@@ -109,7 +109,7 @@
   "phasen": [
    {
     "phase": "Einstieg",
-    "min": 10,
+    "min": 8,
     "soz": [
      "kl"
     ],
@@ -119,7 +119,7 @@
      "Unterrichtsgespräch"
     ],
     "tz": [],
-    "lehrer": "Stellt zwei gefaltete Becher aus gleichem Papier in die Mitte: einen mit schiefen Ecken und weichen Knicken, einen sauber gefalzten. Wartet.\nFragt: „Was fällt dir auf? Woran kann das liegen?“ Sammelt die Vermutungen an der Tafel.\nLegt Muggelsteine in den sauberen Becher und nennt das Ziel: „Heute faltet jedes Kind einen Schatzbecher mit scharfen Knicken.“",
+    "lehrer": "Stellt zwei gefaltete Becher aus gleichem Papier in die Mitte: einen mit schiefen Ecken und weichen Knicken, einen sauber gefalzten. Wartet.\nLässt kurz zu zweit flüstern und fragt dann: „Was fällt dir auf? Woran kann das liegen?“ Sammelt die Vermutungen an der Tafel.\nLegt Muggelsteine in den sauberen Becher und nennt das Ziel: „Heute faltet jedes Kind einen Schatzbecher mit scharfen Knicken.“",
     "kinder": "Betrachten beide Becher und beschreiben Unterschiede, zum Beispiel „Der eine ist schief“ oder „Da stehen die Ecken über“.\nVermuten Gründe: „Nicht genau gefaltet“, „Nicht fest gedrückt“.\nWiederholen das Ziel mit eigenen Worten.",
     "medien": [
      {
@@ -149,16 +149,21 @@
      1,
      2
     ],
-    "lehrer": "Verteilt je Kind zwei gleiche Papierstreifen und ein Falzbein.\nImpuls: „Knicke einen Streifen nur mit der Hand. Lege beim zweiten die Kanten genau aufeinander und streiche mit dem Falzbein. Stelle beide nebeneinander. Was ist anders?“\nMacht danach langsam vor: Kanten genau aufeinander, mit einer Hand festhalten, Falzbein flach ansetzen und mehrmals kräftig über den Knick streichen.\nFührt die Wörter falten, falzen und Falzbein ein.",
+    "lehrer": "Verteilt je Kind zwei gleiche Papierstreifen und ein Falzbein.\nImpuls: „Knicke einen Streifen nur mit der Hand. Lege beim zweiten die Kanten genau aufeinander und streiche mit dem Falzbein. Stelle beide nebeneinander. Was ist anders?“\nMacht danach langsam vor: Kanten genau aufeinander, mit einer Hand festhalten, Falzbein flach ansetzen und mehrmals kräftig über den Knick streichen.\nHeftet die Wortkarten falten, falzen und Falzbein an und zeigt bei jedem Wort die Bewegung.",
     "kinder": "Knicken und falzen die beiden Streifen.\nVergleichen mit den Augen und den Fingern: „Der Knick mit dem Falzbein ist glatt und spitz. Der andere steht weiter auf.“\nSchreiben ihre Beobachtung in Aufgabe 1 der Prüfkarte.\nMachen die Bewegung mit dem Falzbein in der Luft und dann auf dem Tisch nach.",
     "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind zwei Papierstreifen (gleiches Papier, gleich geschnitten) und ein Falzbein"
+     },
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "je Kind zwei Papierstreifen (gleiches Papier, gleich geschnitten) und ein Falzbein"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fachwörter für die Tafel"
      }
     ],
     "kommentar": "Erst ausprobieren, dann vormachen: Die Kinder erleben den Unterschied selbst und verstehen, wozu das Werkzeug da ist. Das Vormachen beugt dem häufigen Fehler vor, mit dem Fingernagel zu falzen und dabei das Papier zu verschieben.",
@@ -186,28 +191,28 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt die Bildanleitung groß. Erklärt die Zeichen: gestrichelte Linie heißt Talfalte, der rote Pfeil zeigt, wohin die Ecke wandert.\nZeigt auf der Prüfkarte das Bild: „Die Talfalte von der anderen Seite ist eine Bergfalte.“\nFragt zu jedem Bild: „Welche Ecke bewegt sich? Wohin?“\nKlärt den Arbeitsplatz: „Was brauchst du? Was kommt weg?“",
-    "kinder": "Drehen einen gefalzten Streifen um und zeigen Tal und Berg.\nLesen die Bilder der Reihe nach und erklären je einen Schritt, zum Beispiel „Die untere Ecke geht nach oben“.\nRichten den Platz ein: freie, glatte Fläche, Quadrat, Falzbein. Stifte und Trinkflaschen kommen weg.",
+    "lehrer": "Zeigt die Bildanleitung groß. Erklärt zwei Zeichen: Die gestrichelte Linie zeigt, wo der Knick entsteht. Der rote Pfeil zeigt, wohin die Ecke wandert.\nFragt zu Bild 1 bis 5: „Welche Ecke bewegt sich? Wohin?“\nZeigt an Bild 4 und 5 ein vorgefaltetes Stück: „Oben liegen zwei Blätter. Zupft nur das vordere weg.“\nErklärt den Plan: „Erst faltet ihr einen Probebecher aus Kopierpapier. Dann den Schatzbecher aus buntem Papier.“\nKlärt den Arbeitsplatz: „Was brauchst du? Was kommt weg?“",
+    "kinder": "Lesen die Bilder der Reihe nach und erklären je einen Schritt, zum Beispiel „Die untere Ecke geht nach oben“.\nFahren die zwei Blätter oben mit dem Finger auseinander.\nWiederholen: erst Probebecher, dann Schatzbecher.\nRichten den Platz ein: freie, glatte Fläche, Quadrat, Falzbein. Stifte und Trinkflaschen kommen weg.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "blatt",
-      "ref": "b2"
-     },
-     {
       "typ": "werkz",
       "ref": "ablauf",
-      "name": "Ablauf der sechs Faltschritte"
+      "name": "ablauf"
+     },
+     {
+      "typ": "frei",
+      "name": "vorgefaltetes Quadrat bis Bild 4"
      }
     ],
-    "kommentar": "Die Kinder planen, bevor sie handeln. Wer die Zeichen einmal mit Worten erklärt hat, kann die Anleitung später selbst lesen und wartet nicht auf Ansagen."
+    "kommentar": "Die Kinder klären vor dem Falten, was die Zeichen sagen. Die Stelle mit den zwei Blättern ist die schwierigste und wird am echten Stück gezeigt, weil man sie im Bild leicht übersieht."
    },
    {
     "phase": "Arbeitsphase",
-    "min": 30,
+    "min": 32,
     "soz": [
      "ea",
      "pa"
@@ -220,8 +225,8 @@
      2,
      3
     ],
-    "lehrer": "Gibt jedem Kind ein Quadrat (21 cm). Kinder mit Unterstützungsbedarf bekommen ein Quadrat, auf dem der Zielpunkt für Schritt 2 schon markiert ist.\nGeht herum und fragt: „Liegen die Ecken genau aufeinander? Wo hältst du fest, bevor du falzt?“\nZeigt bei Bedarf den nächsten Schritt am eigenen Blatt, ohne in das Werkstück des Kindes zu greifen.\nSchnelle Kinder: zweiter Becher aus dem kleinen Quadrat (15 cm), nur mit den Bildern und ohne die Sätze.",
-    "kinder": "Falten den Becher Schritt für Schritt. Legen jede Ecke genau an, halten fest und falzen mit dem Falzbein.\nFragen zuerst das Nachbarkind: Ein Kind liest den Schritt vor, das andere faltet.\nÖffnen den Becher und prüfen, ob er Muggelsteine hält.",
+    "lehrer": "Gibt jedem Kind zuerst ein Quadrat aus Kopierpapier (21 cm) für den Probebecher.\nGeht herum und fragt: „Liegen die Ecken genau aufeinander? Wo hältst du fest, bevor du falzt?“\nZeigt bei Bedarf den nächsten Schritt am eigenen Blatt, ohne in das Werkstück des Kindes zu greifen.\nGibt nach dem Probebecher das bunte Quadrat: „Jetzt wird es dein Schatzbecher. Was machst du diesmal genauer?“\nWer fertig ist, faltet den kleinen Becher (15 cm).",
+    "kinder": "Falten den Probebecher Bild für Bild, legen jede Ecke genau an, halten fest und falzen mit dem Falzbein.\nFragen zuerst das Nachbarkind: Ein Kind zeigt im Bild, das andere faltet.\nNennen eine Stelle, die sie besser machen wollen, und falten den Schatzbecher aus buntem Papier.\nÖffnen den Becher und prüfen, ob er Muggelsteine hält.",
     "medien": [
      {
       "typ": "blatt",
@@ -229,28 +234,38 @@
      },
      {
       "typ": "frei",
-      "name": "Quadrate 21 cm und 15 cm aus Papier, je Kind ein Falzbein, Muggelsteine"
+      "name": "je Kind 2 Quadrate 21 cm (1 Kopierpapier, 1 bunt), Falzbein, Muggelsteine, Quadrate 15 cm"
      },
      {
       "typ": "thema",
       "ref": "werken/falten-falzen?abschnitt=spiele",
-      "name": "Origami-Partnerarbeit: lesen und falten"
+      "name": "Falten und Falzen: Partnerarbeit"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
-    "kommentar": "Das Falten ist der Kern der Stunde und bekommt die meiste Zeit. Alle Falten bauen aufeinander auf: Ein schiefer erster Knick macht alle folgenden Schritte schief. Deshalb lohnt sich das genaue Anlegen am Anfang.",
+    "kommentar": "Der Probebecher macht den ganzen Weg einmal bekannt, beim Schatzbecher kann die Aufmerksamkeit dann beim genauen Falzen liegen. So übt jedes Kind die Fertigkeit etwa zehnmal.",
     "auftrag": [
-     "28 Minuten",
-     "Faltet den Schatzbecher nach den Bildern 1 bis 6. Falzt jeden Knick mit dem Falzbein.",
+     "30 Minuten",
+     "Faltet erst den Probebecher, dann den Schatzbecher. Falzt jeden Knick mit dem Falzbein.",
      "Jedes Kind faltet selbst, das Nachbarkind hilft mit Worten.",
      "Bildanleitung, markierter Zielpunkt, Hilfe zuerst beim Nachbarkind",
-     "Fertig, wenn der Becher offen ist und die Steine darin bleiben.",
+     "Fertig, wenn der Schatzbecher offen ist und die Steine darin bleiben.",
      "Vergleiche deinen Becher mit Bild 6.",
-     "Schatzbecher aus dem Quadrat, danach vielleicht ein kleiner Becher"
+     "Probebecher und Schatzbecher, danach vielleicht ein kleiner Becher"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Faltet beide Becher aus 21 cm mit Falzbein. Beim Probebecher ist der Zielpunkt für Bild 2 schon markiert, das Partnerkind zeigt im Bild mit dem Finger mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Faltet beide Becher ohne Zielpunkt und danach den kleinen Becher aus 15 cm, ohne die Sätze unter den Bildern zu lesen."
+     }
     ]
    },
    {
@@ -267,8 +282,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Erklärt die drei Prüfpunkte: Ecken, Knicke, Halten. Gibt den Satzanfang „An meinem Becher ist gut …, weil …“.\nBittet darum, zuerst selbst zu prüfen und dann das Nachbarkind zu fragen.\nLässt Reste in die Papierkiste räumen und die Falzbeine einsammeln.",
-    "kinder": "Prüfen den eigenen Becher mit der Prüfkarte und lassen das Nachbarkind gegenprüfen.\nSchreiben einen Tipp für das nächste Falten auf.\nRäumen den Platz auf.",
+    "lehrer": "Erklärt die drei Prüfpunkte: Ecken, Knicke, Halten. Gibt den Satzanfang „Ich rate dir …“ für den Tipp.\nBittet darum, zuerst selbst zu prüfen und dann das Nachbarkind zu fragen.\nLässt Probebecher und Reste in die Papierkiste legen.",
+    "kinder": "Prüfen den Schatzbecher mit der Prüfkarte und lassen das Nachbarkind gegenprüfen.\nSchreiben einen Tipp für das nächste Falten auf. Wer den kleinen Becher hat, bearbeitet auch Aufgabe 3.\nRäumen den Platz auf, das Falzbein kommt zurück in die Kiste.",
     "medien": [
      {
       "typ": "blatt",
@@ -291,7 +306,7 @@
     ]
    },
    {
-    "phase": "Präsentation",
+    "phase": "Becherausstellung",
     "min": 10,
     "soz": [
      "kl"
@@ -328,7 +343,7 @@
      1,
      4
     ],
-    "lehrer": "Zeigt noch einmal die beiden Becher vom Anfang und fragt: „Was rätst du dem Kind, das den schiefen Becher gefaltet hat?“\nDaumenprobe: „Ich kann einen Knick mit dem Falzbein scharf machen.“\nGibt einen Ausblick: „Bei festem Karton geht es ohne Falzbein nicht. Das probieren wir beim nächsten Mal mit einer Klappkarte.“",
+    "lehrer": "Zeigt noch einmal die beiden Becher vom Anfang und fragt: „Was rätst du dem Kind, das den schiefen Becher gefaltet hat?“\nDaumenprobe: „Ich kann einen Knick mit dem Falzbein scharf machen.“\nGibt einen Ausblick: „Bei dickem Karton hilft das Falzbein noch mehr. Das probieren wir bei einer Klappkarte.“",
     "kinder": "Geben Tipps: „Ecke auf Ecke legen“, „festhalten“, „mit dem Falzbein flach und mehrmals streichen“.\nSchätzen sich mit dem Daumen ein und kreuzen die Sterne auf der Prüfkarte an.",
     "medien": [
      {
@@ -343,8 +358,8 @@
     "kommentar": "Der Rat an ein anderes Kind bündelt das Gelernte in eigenen Worten. Die Daumenprobe zeigt, wer beim nächsten Mal noch einmal eine Vorführung am Werkzeug braucht."
    }
   ],
-  "material": "Für jedes Kind: ein Quadrat aus dünnem, einseitig buntem Papier (21 cm × 21 cm), ein Falzbein, zwei gleiche Papierstreifen (etwa 5 cm × 20 cm, in derselben Richtung geschnitten), Bildanleitung und Prüfkarte, fünf Muggelsteine\nZusätzlich: Quadrate 15 cm × 15 cm für schnelle Kinder, einige Quadrate mit markiertem Zielpunkt, Ersatzpapier, Papierkiste, Tafel mit den Fachwörtern, rutschfeste Unterlagen\nFür die Lehrkraft: zwei Becher für den Einstieg (sauber und schief), großes Quadrat zum Vormachen, Bildanleitung groß\nVorher ausprobieren: Den Becher mit dem gewählten Papier selbst falten.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit steht im Mittelpunkt: genau anlegen, festhalten, mit dem Falzbein flach streichen. Der Becher ist der Anlass, sie sechsmal zu üben.\n– Gefaltet wird nur mit der Talfalte. Die Bergfalte wird nur als Rückseite gezeigt, Laufrichtung und Origami folgen in späteren Stunden.\n\nDifferenzierung\n– Basis: markierter Zielpunkt für Schritt 2, Partnerkind liest vor, Vormachen am großen Blatt, Ankreuzen statt Schreiben.\n– Erweitert: kleiner Becher nur nach den Bildern, Vergleich beider Größen, eigene Begründung auf der Prüfkarte.\n– Sprache: Falzbein, falten, falzen, Ecke, Kante und Knick mit Bild an die Tafel hängen.\n– Motorik: Wer schwer festhalten kann, arbeitet auf einer rutschfesten Unterlage.\n\nSicherheit\n– Das Falzbein liegt flach auf dem Tisch, wenn es nicht gebraucht wird, und wird nicht auf andere gerichtet.\n– Muggelsteine gehören nicht in den Mund.\n\nWenn die Zeit knapp wird\n– Den zweiten Becher weglassen und den Galeriegang auf eine Runde am eigenen Gruppentisch kürzen.",
+  "material": "Je Kind: 1 Quadrat 21 cm dünnes Papier, einseitig bunt; 1 Quadrat 21 cm Kopierpapier; 1 Falzbein; 2 gleiche Papierstreifen (5 cm × 20 cm); 5 Muggelsteine; Bildanleitung und Prüfkarte\nJe Tisch: 1 Schale mit 20 weiteren Muggelsteinen\nZusätzlich: 12 Quadrate 15 cm, 8 Ersatzquadrate, Papierkiste, je Paar 2 Stücke Fotokarton 15 cm × 10 cm (Reserve)\nLehrkraft: 2 Becher für den Einstieg, 1 großes Quadrat zum Vormachen, Bildanleitung groß",
+  "notizen": "Plan B\n– Kein dünnes buntes Papier: Geschenkpapier oder Kopierpapier in Farbe nehmen. Dicker Tonkarton lässt sich nicht zum Becher falten.\n– Zeit knapp: den kleinen Becher weglassen, die Ausstellung auf eine Runde am Gruppentisch kürzen.\nErwartete Ergebnisse\n– Knick mit Falzbein: liegt flacher, fühlt sich glatt und scharf an.\n– Beide Becher halten Muggelsteine. In den großen passen mehr.\nTypische Stellen\n– Bild 2: Die neue Kante oben ist schief. Aufklappen, Zielpunkt suchen, neu legen.\n– Bild 4: Beide Blätter wurden nach unten gefaltet. Das hintere wieder hochklappen.\nSicherheit\n– Das Falzbein liegt flach auf dem Tisch und wird nicht auf andere gerichtet.\n– Muggelsteine gehören nicht in den Mund.\nOrganisation\n– Falzbeine abgezählt austeilen und einsammeln.\n– Wer schwer festhalten kann, arbeitet auf einer rutschfesten Unterlage.",
   "sachanalyse": "Falten und Falzen\n– Beim Falten legt man Papier um, beim Falzen entsteht die Knickkante mit einem Werkzeug [[frfalz]]\n– Das Falzbein macht Kanten in Papier und Pappe scharf [[swk 41]]\n– In der Schuleingangsphase falten Kinder auf der Basis einfacher Grundfaltformen, später falten und falzen sie mit dem Falzbein [[lpwe10 10]]\nSo wird gefalzt\n– Die Kanten werden genau aufeinandergelegt, das Falzbein wird flach angesetzt und streicht mehrmals kräftig über die Faltlinie [[frfalz]]\n– Das Werkzeug stammt aus Druckerei und Buchbinderei, sein Name verweist auf Knochen („Gebein“) [[frfalz]]\n– Fester Karton würde ohne Falzen an der Faltlinie brechen [[frfalz]]\nFaltrichtung und Laufrichtung\n– Talfalte und Bergfalte sind dieselbe Falte, von verschiedenen Seiten betrachtet: Bei der Talfalte liegt der Knick unten, bei der Bergfalte oben [[bsm20]]\n– Faltpläne zeigen die Richtung durch verschiedene Linien, zum Beispiel gestrichelt für die Talfalte und durchgezogen für die Bergfalte [[spblech]]\n– Die Fasern im Papier liegen überwiegend in einer Richtung: Längs dazu lässt sich leicht falzen, quer dazu ist der Widerstand deutlich größer [[zhdklauf]]\n– Bei der Reißprobe reißt Papier in Laufrichtung glatt, quer dazu ausgefranst [[zhdklauf]]\nOrigami\n– Origami ist die japanische Kunst des Papierfaltens: Aus einem quadratischen Blatt entsteht alles durch Falten [[sporig]]\n– Traditionell kommt Origami ohne Schere und Klebstoff aus [[jntoorig]]",
   "lernvoraussetzungen": "Die Kinder haben schon Papier geknickt und kennen Wörter wie Ecke, Kante, oben, unten, links und rechts. Das Falzbein und das Lesen einer Faltanleitung mit Zeichen sind neu und werden in der Stunde angeleitet.",
   "lv": {
@@ -412,7 +427,107 @@
    "Die Schülerinnen und Schüler können mit dem Falzbein sachgerecht die Knicke eines Papierbechers falzen.",
    "Die Schülerinnen und Schüler können anhand der Bildanleitung Schritt für Schritt einen Becher aus einem Quadrat falten.",
    "Die Schülerinnen und Schüler können mit Hilfe der Prüfkarte nach festen Prüfpunkten den eigenen Becher einschätzen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Klappkarte aus dickem Karton",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Gibt jedem Paar zwei Stücke Fotokarton (15 cm mal 10 cm): „Faltet eine Karte nur mit der Hand und eine mit dem Falzbein. Was passiert an der Kante?“\nFragt: „Wo hat das Falzbein mehr geholfen, beim Papier oder beim Karton?“",
+   "kinder": "Falten je eine Karte in der Mitte, fahren mit dem Finger über beide Kanten und stellen die Karten auf.\nVergleichen: „Beim Karton merkt man es noch mehr. Ohne Falzbein ist die Kante krumm und dick.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 2 Stücke Fotokarton 15 cm × 10 cm"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Becher fertig sind. Die Kinder übertragen das Falzen auf festeres Material und erleben, wozu das Werkzeug gebraucht wird."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fachwörter für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "falten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "falzen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Falzbein",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Ecke",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Kante",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Knick",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Den Becher mit genau dem gewählten Papier selbst falten und prüfen, ob er Muggelsteine hält",
+    "tage": 5
+   },
+   {
+    "t": "Je Kind zwei Papierstreifen in derselben Richtung zuschneiden sowie bunte Quadrate, Kopierpapierquadrate und kleine Quadrate bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Becher für den Einstieg (sauber und schief) und ein Quadrat bis Bild 4 vorfalten",
+    "tage": 1
+   },
+   {
+    "t": "Einige Probequadrate mit dem Zielpunkt für Bild 2 markieren",
+    "tage": 1
+   },
+   {
+    "t": "Wortkarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Becher steht für alle Faltarbeiten, bei denen ein Schritt auf dem vorigen aufbaut. Was die Kinder an ihm üben, nämlich anlegen, festhalten und mit dem Falzbein streichen, brauchen sie bei jeder Karte, jedem Umschlag und jeder Schachtel. Weil der Becher etwas halten soll, zeigt er selbst, ob genau gearbeitet wurde.",
+   "gegenwart": "Zweitklässler falten Flieger, Schiffe und Himmel und Hölle und kennen den Ärger, wenn die Ecken nicht passen. Einen Behälter für ihre Sammelsteine können sie sofort brauchen. Das Falzbein haben viele noch nie in der Hand gehabt.",
+   "zukunft": "Sicheres Falzen wird bei Klappkarten, Faltschachteln und beim Beziehen und Binden in Klasse 3 und 4 vorausgesetzt. Das Lesen der Bildfolge bereitet auf methodische Reihen und Arbeitsablaufpläne vor. Die Talfalte kommt später als Zeichen in Faltplänen wieder.",
+   "struktur": "Die Genauigkeit am Anfang bestimmt alles Folgende: Liegt beim ersten Knick eine Ecke daneben, sind Rand und Öffnung schief. Druck und Werkzeug bestimmen, wie scharf die Kante wird und ob das Papier in der neuen Lage bleibt. Die Form entsteht allein durch die Reihenfolge der Falten, ohne Schere und Klebstoff.",
+   "zugang": "Zwei Becher aus gleichem Papier, einer schief und einer sauber, werfen die Frage nach dem Unterschied ohne Erklärung auf. An zwei Papierstreifen fühlt jedes Kind den Unterschied zwischen Hand und Falzbein selbst. Der Becher mit Steinen gibt dem genauen Arbeiten einen Zweck.",
+   "reduktion": "Gefaltet wird nur die Talfalte. Bergfalte, Laufrichtung und Faltzeichen bleiben weg, weil die Aufmerksamkeit ganz beim Anlegen und Streichen bleiben soll. Falten und Falzen werden schlicht getrennt: ohne oder mit Werkzeug. Das genügt, denn so erleben es die Kinder in dieser Stunde.",
+   "methodik": "Erst die Streifen, dann der Becher: Die Bewegung mit dem Falzbein wird am einfachsten Stück geübt, bevor sie sich in sechs Bildschritten verstecken kann. Der Probebecher aus billigem Papier nimmt die Angst vor Fehlern und lässt Zeit für einen zweiten, besseren Versuch. Gefaltet wird nach Bildern statt im Gleichschritt, damit niemand auf andere warten muss.",
+   "diff": "Alle falten einen Probebecher und einen Schatzbecher und prüfen ihn. Basis hat beim Probebecher den markierten Zielpunkt und ein Partnerkind, das im Bild mitzeigt. Erweitert faltet zusätzlich den kleinen Becher und vergleicht, was hineinpasst. Die Lehrkraft entscheidet am ersten Bild: Wer die Spitzen nicht zusammenbringt, bekommt Zielpunkt und Unterlage.",
+   "schwierig": "In Bild 2 und 3 treffen die Ecken oft nicht den Seitenrand: aufklappen lassen und zuerst den Punkt mit dem Finger suchen. In Bild 4 werden beide Blätter zugleich gefaltet: oben pusten lassen, damit sich die Blätter trennen. Manche drücken nur mit dem Fingernagel und verschieben dabei das Papier: eine Hand fest auf die Ecken legen, dann erst streichen."
+  }
  },
  "blaetter": [
   {
@@ -433,7 +548,7 @@
      "typ": "kasten"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpolygon%20points%3D%22150.0%2C10.0%20230.0%2C90.0%20150.0%2C170.0%2070.0%2C90.0%22%20fill%3D%22%23fde3a0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M70.0%2090.0L230.0%2090.0%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223.2%22%20stroke-dasharray%3D%229%206%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M150.0%20162.0Q212.0%2091.0%20155.3%2026.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%223.4%22%20fill%3D%22none%22/%3E%3Cpolygon%20points%3D%22150.0%2C20.0%20164.5%2C25.9%20153.9%2C35.1%22%20fill%3D%22%23d1492e%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2215%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%2227%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E1%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 180' width='300' height='180'%3E%3Cpolygon points='150.0,10.0 230.0,90.0 150.0,170.0 70.0,90.0' fill='%23fde3a0' stroke='%231e2633' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M70.0 90.0L230.0 90.0' stroke='%232d6cdf' stroke-width='3.2' stroke-dasharray='9 6' fill='none'/%3E%3Cpath d='M150.0 162.0Q212.0 91.0 155.3 26.0' stroke='%23d1492e' stroke-width='3.4' fill='none'/%3E%3Cpolygon points='150.0,20.0 164.5,25.9 153.9,35.1' fill='%23d1492e'/%3E%3Ccircle cx='20' cy='20' r='15' fill='%23f08a3c' stroke='%231e2633' stroke-width='2'/%3E%3Ctext x='20' y='27' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='bold' fill='%23fff'%3E1%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 82,
      "align": "mitte",
@@ -443,7 +558,7 @@
      "bf": 0.5
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpolygon%20points%3D%2225.0%2C155.0%20275.0%2C155.0%20150.0%2C30.0%22%20fill%3D%22%23fde3a0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M171.4%20155.0L201.8%2081.8%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223.2%22%20stroke-dasharray%3D%229%206%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M271.0%20151.0Q159.3%20181.3%20104.3%2088.7%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%223.4%22%20fill%3D%22none%22/%3E%3Cpolygon%20points%3D%22100.2%2C81.8%20113.4%2C90.2%20101.4%2C97.4%22%20fill%3D%22%23d1492e%22/%3E%3Ccircle%20cx%3D%2298.2%22%20cy%3D%2281.8%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2215%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%2227%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E2%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 180' width='300' height='180'%3E%3Cpolygon points='25.0,155.0 275.0,155.0 150.0,30.0' fill='%23fde3a0' stroke='%231e2633' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M171.4 155.0L201.8 81.8' stroke='%232d6cdf' stroke-width='3.2' stroke-dasharray='9 6' fill='none'/%3E%3Cpath d='M271.0 151.0Q159.3 181.3 104.3 88.7' stroke='%23d1492e' stroke-width='3.4' fill='none'/%3E%3Cpolygon points='100.2,81.8 113.4,90.2 101.4,97.4' fill='%23d1492e'/%3E%3Ccircle cx='98.2' cy='81.8' r='6' fill='%231e2633'/%3E%3Ccircle cx='20' cy='20' r='15' fill='%23f08a3c' stroke='%231e2633' stroke-width='2'/%3E%3Ctext x='20' y='27' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='bold' fill='%23fff'%3E2%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 82,
      "align": "mitte",
@@ -453,7 +568,7 @@
      "bf": 0.5
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpolygon%20points%3D%2225.0%2C155.0%20171.4%2C155.0%20201.8%2C81.8%20150.0%2C30.0%22%20fill%3D%22%23fde3a0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpolygon%20points%3D%22171.4%2C155.0%20201.8%2C81.8%2098.2%2C81.8%22%20fill%3D%22%23f6d77a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M128.6%20155.0L98.2%2081.8%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223.2%22%20stroke-dasharray%3D%229%206%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M29.0%20151.0Q140.7%20181.3%20195.7%2088.7%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%223.4%22%20fill%3D%22none%22/%3E%3Cpolygon%20points%3D%22199.8%2C81.8%20198.6%2C97.4%20186.6%2C90.2%22%20fill%3D%22%23d1492e%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2215%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%2227%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E3%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 180' width='300' height='180'%3E%3Cpolygon points='25.0,155.0 171.4,155.0 201.8,81.8 150.0,30.0' fill='%23fde3a0' stroke='%231e2633' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpolygon points='171.4,155.0 201.8,81.8 98.2,81.8' fill='%23f6d77a' stroke='%231e2633' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M128.6 155.0L98.2 81.8' stroke='%232d6cdf' stroke-width='3.2' stroke-dasharray='9 6' fill='none'/%3E%3Cpath d='M29.0 151.0Q140.7 181.3 195.7 88.7' stroke='%23d1492e' stroke-width='3.4' fill='none'/%3E%3Cpolygon points='199.8,81.8 198.6,97.4 186.6,90.2' fill='%23d1492e'/%3E%3Ccircle cx='20' cy='20' r='15' fill='%23f08a3c' stroke='%231e2633' stroke-width='2'/%3E%3Ctext x='20' y='27' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='bold' fill='%23fff'%3E3%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 82,
      "align": "mitte",
@@ -463,7 +578,7 @@
      "bf": 0.5
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpolygon%20points%3D%22128.6%2C155.0%20171.4%2C155.0%20201.8%2C81.8%20150.0%2C30.0%2098.2%2C81.8%22%20fill%3D%22%23fde3a0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpolygon%20points%3D%22171.4%2C155.0%20201.8%2C81.8%2098.2%2C81.8%22%20fill%3D%22%23f6d77a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpolygon%20points%3D%22128.6%2C155.0%2098.2%2C81.8%20201.8%2C81.8%22%20fill%3D%22%23f6d77a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M98.2%2081.8L201.8%2081.8%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223.2%22%20stroke-dasharray%3D%229%206%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M150.0%2035.0Q116.0%2078.8%20145.1%20116.2%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%223.4%22%20fill%3D%22none%22/%3E%3Cpolygon%20points%3D%22150.0%2C122.5%20135.9%2C115.7%20146.9%2C107.2%22%20fill%3D%22%23d1492e%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2215%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%2227%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E4%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 180' width='300' height='180'%3E%3Cpolygon points='128.6,155.0 171.4,155.0 201.8,81.8 150.0,30.0 98.2,81.8' fill='%23fde3a0' stroke='%231e2633' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpolygon points='171.4,155.0 201.8,81.8 98.2,81.8' fill='%23f6d77a' stroke='%231e2633' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpolygon points='128.6,155.0 98.2,81.8 201.8,81.8' fill='%23f6d77a' stroke='%231e2633' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M98.2 81.8L201.8 81.8' stroke='%232d6cdf' stroke-width='3.2' stroke-dasharray='9 6' fill='none'/%3E%3Cpath d='M150.0 35.0Q116.0 78.8 145.1 116.2' stroke='%23d1492e' stroke-width='3.4' fill='none'/%3E%3Cpolygon points='150.0,122.5 135.9,115.7 146.9,107.2' fill='%23d1492e'/%3E%3Ccircle cx='20' cy='20' r='15' fill='%23f08a3c' stroke='%231e2633' stroke-width='2'/%3E%3Ctext x='20' y='27' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='bold' fill='%23fff'%3E4%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 82,
      "align": "mitte",
@@ -473,7 +588,7 @@
      "bf": 0.5
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpolygon%20points%3D%22128.6%2C155.0%20171.4%2C155.0%20201.8%2C81.8%20150.0%2C30.0%2098.2%2C81.8%22%20fill%3D%22%23fde3a0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M98.2%2081.8L201.8%2081.8%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223.2%22%20stroke-dasharray%3D%229%206%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M150.0%2035.0Q116.0%2078.8%20145.1%20116.2%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%223.4%22%20fill%3D%22none%22/%3E%3Cpolygon%20points%3D%22150.0%2C122.5%20135.9%2C115.7%20146.9%2C107.2%22%20fill%3D%22%23d1492e%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2215%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%2227%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E5%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 180' width='300' height='180'%3E%3Cpolygon points='128.6,155.0 171.4,155.0 201.8,81.8 150.0,30.0 98.2,81.8' fill='%23fde3a0' stroke='%231e2633' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M98.2 81.8L201.8 81.8' stroke='%232d6cdf' stroke-width='3.2' stroke-dasharray='9 6' fill='none'/%3E%3Cpath d='M150.0 35.0Q116.0 78.8 145.1 116.2' stroke='%23d1492e' stroke-width='3.4' fill='none'/%3E%3Cpolygon points='150.0,122.5 135.9,115.7 146.9,107.2' fill='%23d1492e'/%3E%3Ccircle cx='20' cy='20' r='15' fill='%23f08a3c' stroke='%231e2633' stroke-width='2'/%3E%3Ctext x='20' y='27' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='bold' fill='%23fff'%3E5%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 82,
      "align": "mitte",
@@ -483,7 +598,7 @@
      "bf": 0.5
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpolygon%20points%3D%22128.6%2C155.0%20171.4%2C155.0%20201.8%2C81.8%2098.2%2C81.8%22%20fill%3D%22%23f6d77a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22/%3E%3Cellipse%20cx%3D%22150%22%20cy%3D%2281.8%22%20rx%3D%2251.8%22%20ry%3D%2214%22%20fill%3D%22%23c99a2e%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22/%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%2279.8%22%20r%3D%229%22%20fill%3D%22%234f8fe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22152%22%20cy%3D%2283.8%22%20r%3D%229%22%20fill%3D%22%234f8fe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22172%22%20cy%3D%2278.8%22%20r%3D%229%22%20fill%3D%22%234f8fe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2215%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%2227%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E6%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 180' width='300' height='180'%3E%3Cpolygon points='128.6,155.0 171.4,155.0 201.8,81.8 98.2,81.8' fill='%23f6d77a' stroke='%231e2633' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cellipse cx='150' cy='81.8' rx='51.8' ry='14' fill='%23c99a2e' stroke='%231e2633' stroke-width='2.4'/%3E%3Ccircle cx='130' cy='79.8' r='9' fill='%234f8fe0' stroke='%231e2633' stroke-width='2'/%3E%3Ccircle cx='152' cy='83.8' r='9' fill='%234f8fe0' stroke='%231e2633' stroke-width='2'/%3E%3Ccircle cx='172' cy='78.8' r='9' fill='%234f8fe0' stroke='%231e2633' stroke-width='2'/%3E%3Ccircle cx='20' cy='20' r='15' fill='%23f08a3c' stroke='%231e2633' stroke-width='2'/%3E%3Ctext x='20' y='27' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='bold' fill='%23fff'%3E6%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 82,
      "align": "mitte",
@@ -505,17 +620,8 @@
    },
    "bs": [
     {
-     "src": "bilder/werken/falten.svg",
-     "ratio": 0.6667,
-     "breite": 36,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "",
-     "typ": "bild"
-    },
-    {
      "anw": "Knick mit der Hand und Knick mit dem Falzbein: Was ist anders?",
-     "loesung": "Der Knick mit dem Falzbein ist scharf und glatt. Der Knick mit der Hand ist weicher und steht mehr auf.",
+     "loesung": "Der Knick mit dem Falzbein ist scharf und glatt. Der Handknick steht mehr auf.",
      "niveau": 1,
      "z": 2,
      "lin": "",
@@ -566,7 +672,7 @@
      "anw": "Falte einen kleinen Becher. In welchen passt mehr? Warum?",
      "loesung": "In den großen Becher, weil sein Quadrat größer war.",
      "niveau": 3,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },

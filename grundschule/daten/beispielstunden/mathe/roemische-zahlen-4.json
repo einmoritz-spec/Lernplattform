@@ -45,7 +45,7 @@
     "diff": {
      "an": true,
      "basis": "durch Tauschen jeder Stange gegen einen Bügel",
-     "erw": "ohne Material, auch mit einem Zeichen für 100"
+     "erw": "ohne Material, auch mit dem Zeichen für 100"
     }
    },
    {
@@ -169,10 +169,6 @@
     "kinder": "Ritzen abwechselnd Zahlen in Knete.\nLesen die Tafel des anderen Kindes, legen bei Bedarf nach und schreiben die Zahl auf einen Zettel.\nVergleichen mit der Zahlenkarte.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Kind Knete, 1 Holzstäbchen, 2 Zettel; je Paar Zehnerstangen und Würfel"
-     },
-     {
       "typ": "karten",
       "ref": "k3",
       "name": "Zahlenkarten (Basis)"
@@ -181,6 +177,15 @@
       "typ": "karten",
       "ref": "k4",
       "name": "Zahlenkarten (Erweitert)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Seil für 100 (Erweitert)"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind Knete, 1 Holzstäbchen, 2 Zettel; je Paar Zehnerstangen und Würfel"
      }
     ],
     "kommentar": "Schreiben und Lesen im Wechsel übt den Weg zwischen beiden Darstellungen in beide Richtungen.",
@@ -191,7 +196,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Karten bis 99 direkt ritzen. Für 100 ein Zeichen erfinden, 105 damit ritzen und erklären, wofür wir die 0 brauchen."
+      "t": "Karten bis 99 direkt ritzen. Für 105 die Karte mit dem Seil nehmen: So schrieb man in Ägypten 100. Dann erklären, wofür wir die 0 brauchen."
      }
     ],
     "auftrag": [
@@ -267,7 +272,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Fragt: „Wie viele Zeichen braucht man für 99 auf Ägyptisch? Wie viele bei uns? Schätzt erst.“\nLässt je zwei Paare 9 Bügel und 9 Striche zusammenlegen.\nFragt: „Was ist praktisch an den Bügeln, was an unseren Ziffern?“",
+    "lehrer": "Fragt: „Wie viele Zeichen braucht man für 99 auf Ägyptisch? Wie viele bei uns? Schätzt erst.“\nLässt jedes Paar 9 Bügel und 9 Striche legen.\nFragt: „Was ist praktisch an den Bügeln, was an unseren Ziffern?“",
     "kinder": "Schätzen, legen und zählen: 18 Zeichen gegen 2 Ziffern.\nSagen: „Die Zeichen kann man leicht lesen, aber sie dauern lange.“",
     "medien": [
      {
@@ -304,11 +309,11 @@
      {
       "typ": "karten",
       "ref": "k6",
-      "name": "Tafelbild"
+      "name": "Tafelbild und Lösungen"
      },
      {
       "typ": "frei",
-      "name": "Zettel"
+      "name": "je Kind 1 Zettel"
      }
     ],
     "kommentar": "Der Zettel zeigt, ob das Kind die Zahl trotz falscher Reihenfolge nach Werten liest."
@@ -316,6 +321,10 @@
   ],
   "material": "1 Paket, 1 Tontafel oder die Karte „Tontafel“, 3 Zehnerstangen und 4 Würfel für den Kreis\nje Kind Knete, Unterlage, 1 Holzstäbchen, 3 Zettel\nje Paar 9 Zehnerstangen, 9 Einerwürfel, 1 Becher",
   "vorher": [
+   {
+    "t": "Bei der Knete Allergien klären",
+    "tage": 3
+   },
    {
     "t": "Zahlenkarten, Zeichen- und Ziffernkärtchen drucken und in Umschläge je Paar legen",
     "tage": 2
@@ -330,7 +339,7 @@
     "id": "k1",
     "name": "Begleitbrief",
     "art": "text",
-    "text": "Liebe Klasse,\nvor mehr als tausend Jahren schrieben die Menschen in Ägypten Zahlen mit kleinen Bildern.\nHier ist so eine Tafel. Sie zeigt, wie viele Körbe mit Feigen im Lager stehen.\nKönnt ihr sie lesen?"
+    "text": "Liebe Klasse,\nvor vielen tausend Jahren schrieben die Menschen in Ägypten Zahlen mit kleinen Bildern.\nHier ist so eine Tafel. Sie zeigt, wie viele Körbe mit Feigen im Lager stehen.\nKönnt ihr sie lesen?"
    },
    {
     "id": "k2",
@@ -461,9 +470,24 @@
    },
    {
     "id": "k6",
-    "name": "Tafelbild",
+    "name": "Tafelbild und Lösungen",
     "art": "text",
-    "text": "34 = 3 Bügel und 4 Striche\nReihenfolge egal: Es wird gezählt.\n\n34 ist nicht 43.\nBei uns sagt der Platz, was die Ziffer wert ist.\n\n99: 18 Zeichen oder 2 Ziffern\n\nExit-Aufgabe: 7 Bügel und 2 Striche, Lösung 72."
+    "text": "34 = 3 Bügel und 4 Striche\nReihenfolge egal: Es wird gezählt.\n\n34 ist nicht 43.\nBei uns sagt der Platz, was die Ziffer wert ist.\n\n99: 18 Zeichen oder 2 Ziffern\n105: 1 Seil und 5 Striche, bei uns steht eine 0.\n\nZettel: 7 Bügel und 2 Striche sind 72.\nRätsel mit 10 Zeichen: die größte Zahl ist 91."
+   },
+   {
+    "id": "k7",
+    "name": "Seil für 100 (Erweitert)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cpath d='M62 88C30 88 22 50 45 36C68 22 90 42 78 58C68 72 46 62 52 50C56 42 68 44 66 52' fill='none' stroke='black' stroke-width='9' stroke-linecap='round'/%3E%3C/svg%3E",
+      "r": ""
+     }
+    ]
    }
   ],
   "sachanalyse": "Zeichen für Zahlen in Ägypten\n– Für 1, 10, 100 und 1000 gab es eigene Bildzeichen, für die Eins den Strich und für die Zehn den Bügel [[mactaeg]] [[maaaeg]]\n– Ein Zeichen wurde ein- bis neunmal wiederholt, geordnet nach fallendem Wert [[mactaeg]] [[maaaeg]]\n– Das ist ein Additionssystem ohne Stellenwert [[mactaeg]] [[maaaeg]]\n– Der Vergleich mit einem solchen System hilft, unser Stellenwertsystem besser zu verstehen [[maaaeg]]\nUnsere Ziffern\n– Die Position einer Ziffer bestimmt ihren Stellenwert, die Werte steigen von rechts nach links [[pkarsv 30]]\n– Die Ziffer selbst gibt an, wie viele Bündel einer Stelle es sind [[pkarsv 30]]\n– Als unsere Ziffern neu waren, fielen vor allem der Stellenwert und die Null schwer [[adfrz]]\n– Die Null steht für nichts, kann aber den Wert einer Ziffer verzehnfachen [[adfrz]]",
@@ -523,13 +547,57 @@
    "er": [],
    "erT": ""
   },
-  "notizen": "Didaktischer Schwerpunkt\n– Bei Bügel und Strich zählt, wie viele Zeichen da sind. Bei unseren Ziffern zählt auch der Platz.\n– Die ägyptischen Zeichen sind nur der Spiegel. Keine römischen Zahlen, keine weiteren Zeichen lernen.\nZur Ordnung\n– Die Ägypter schrieben geordnet, größere Zeichen zuerst. Zum Lesen braucht man die Ordnung aber nicht. Beides darf gesagt werden.\n– Der Brief ist eine erfundene Geschichte.\nLösungen\n– Tafel: 34. 99: 9 Bügel und 9 Striche. 105: das eigene Hunderterzeichen und 5 Striche, bei uns braucht die leere Zehnerstelle die 0.\nDifferenzierung\n– Basis: erst legen, dann ritzen, Stange gegen Bügel.\n– Erweitert: bis 99 und 105. Alle schütteln, schätzen und schreiben den Zettel.\nSicherheit\n– Nichts in den Mund, Stäbchen stumpf. Hände waschen.\nFrühe Paare\n– Ein Rätsel für ein anderes Paar ritzen: die Zahl mit genau 10 Zeichen, die am größten ist. Lösung 91.\nWenn die Zeit knapp wird\n– Die 99 nur an der Tafel zeigen.",
+  "notizen": "Plan B\n– Fehlen Zehnerstangen, zeichnen die Kinder Zehnerstriche und Einerpunkte.\n– Wird die Zeit knapp, zeigt die Lehrkraft die 99 nur an der Tafel.\nErwartete Ergebnisse\n– Tafel: 34. 99: 9 Bügel und 9 Striche. 105: 1 Seil und 5 Striche.\nSicherheit\n– Nichts in den Mund, Stäbchen stumpf, Hände waschen.\nOrganisation\n– Frühe Paare ritzen ein Rätsel: die größte Zahl mit genau 10 Zeichen. Lösung 91.\n– Die ägyptischen Zeichen sind nur der Spiegel, es werden keine weiteren gelernt.",
   "ziele": [
    "Der Schüler kann auf der Tontafel mit Hilfe von Zehnerstangen und Würfeln richtig Zahlen aus Bügeln und Strichen lesen.",
    "Der Schüler kann in Knete sorgfältig eine zweistellige Zahl mit Bügeln und Strichen darstellen.",
    "Der Schüler kann am Schüttelversuch mit eigenen Worten erklären, warum 34 und 43 bei unseren Ziffern verschiedene Zahlen sind.",
    "Der Schüler kann am Beispiel der Zahl 99 begründet die beiden Schreibweisen vergleichen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zu viele Striche",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Legt 3 Bügel und 14 Striche hin und sagt: „So hätte man in Ägypten nicht geschrieben. Ein Zeichen kommt höchstens neunmal vor. Was tut ihr?“\nFragt danach: „Welche Zahl ist es? Schreibt sie mit unseren Ziffern.“",
+   "kinder": "Legen mit Würfeln nach und tauschen 10 Würfel gegen eine Stange.\nTauschen 10 Striche gegen 1 Bügel und lesen 4 Bügel und 4 Striche.\nSchreiben 44.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar Zehnerstangen, 14 Einerwürfel"
+    },
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Zeichen- und Ziffernkärtchen"
+    },
+    {
+     "typ": "frei",
+     "name": "5 zusätzliche Strichkarten aus einem zweiten Satz"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Paare. Sie bündeln an einer fremden Schreibweise und sehen, dass auch dort zehn kleine Zeichen ein größeres werden."
+  },
+  "dida": {
+   "exemplar": "34 in Bügeln und Strichen steht für jede Schreibweise, bei der man nur Zeichen zusammenzählt. Im Gegensatz dazu zeigt sich am selben Zahlenwert, dass unsere Ziffern zweimal etwas sagen: durch ihr Aussehen die Anzahl und durch ihren Platz die Größe.",
+   "gegenwart": "Kinder der Klasse 2 vertauschen beim Schreiben oder Sprechen manchmal Zehner und Einer. Auf Preisschildern, Hausnummern und Trikots lesen sie täglich zweistellige Zahlen. Die Stunde fragt, warum dort die Reihenfolge nicht egal ist.",
+   "zukunft": "Der Stellenwert trägt alle Zahlen bis zur Million und jedes schriftliche Rechnen. Die Frage nach 105 öffnet die Rolle der Null, die in Klasse 3 an der Stellenwerttafel wiederkehrt.",
+   "struktur": "Ein Bügel ist immer zehn, ein Strich immer eins, gleich wo er liegt. Eine 3 ist drei Zehner oder drei Einer, je nach Platz. Darum ändert Durcheinanderwerfen bei den Zeichen nichts, bei den Ziffern die Zahl. Zehnerstangen und Würfel verbinden beide Schreibweisen.",
+   "zugang": "Ein Paket mit einer unlesbaren Tafel verlangt das Entschlüsseln. Zehnerstangen und Würfel geben die Prüfmöglichkeit. Der Becher, aus dem die Zeichen wild herausfallen, macht die Frage nach der Ordnung greifbar.",
+   "reduktion": "Gearbeitet wird mit Strich und Bügel, das Seil für 100 sehen nur schnelle Kinder. Ägypter ordneten die Zeichen meist nach der Größe, das wird gesagt, der Versuch zeigt nur, dass man sie auch ungeordnet lesen könnte. Der Brief ist eine erfundene Geschichte.",
+   "methodik": "Die Zeichen werden zuerst am Material gedeutet, dann selbst in Knete geschrieben, damit beide Richtungen geübt sind. Der Schüttelversuch kommt erst danach, weil man dafür die Zeichen sicher lesen muss. Dass beide Schreibweisen in denselben Becher kommen, macht den Vergleich fair. Die 99 zeigt zum Schluss, was der Stellenwert an Schreibarbeit spart.",
+   "diff": "Alle entziffern, ritzen, schütteln und schreiben den Zettel. Basis legt jede Zahl erst mit Stangen und Würfeln. Erweitert ritzt bis 99, nutzt das Seil für 105 und erklärt die Null. Die Zahlenkarten für Basis bekommt, wer beim Einstieg Bügel und Würfel nicht zuordnen konnte.",
+   "schwierig": "Bügel werden als Einer gezählt: eine Zehnerstange daneben legen und abzählen lassen. Nach dem Schütteln wird 43 aus den Zeichen gelesen: die Bügel nach links schieben und noch einmal zählen. Die Knete-Zeichen verschwimmen: die Knete flach drücken und größere Zeichen ritzen lassen."
+  }
  },
  "blaetter": []
 }

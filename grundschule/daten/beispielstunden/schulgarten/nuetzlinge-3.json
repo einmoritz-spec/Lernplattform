@@ -119,13 +119,13 @@
     "kinder": "Befühlen die Löcher und raten: „Eine Schnecke!“ „Eine Raupe.“\nNennen die Tiere auf den Karten.\nÜberlegen laut, wer am Salat knabbert und wer diese Tiere frisst.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "1 angeknabbertes Salatblatt, sonst ein Blatt mit ausgeschnittenen Löchern"
-     },
-     {
       "typ": "karten",
       "ref": "k1",
       "name": "Tierkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Salatblatt mit Löchern"
      }
     ],
     "kommentar": "Das Blatt mit Löchern ist eine Spur. Die Kinder lösen ein Rätsel, bevor die Geschichte beginnt."
@@ -152,6 +152,11 @@
       "typ": "karten",
       "ref": "k3",
       "name": "Erzähltext"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
      }
     ],
     "kommentar": "Die Geschichte gibt den Ablauf vor, den die Kinder später selbst spielen. Der wiederholte Vers prägt wer wen frisst."
@@ -170,8 +175,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Bildet 5 Gruppen: Raupen, Schnecken, Meisen, Igel, Kröten.\nGibt jeder Gruppe die Tierkarte und die Instrumente.\nZeigt drei Handzeichen: leise schleichen, fressen, satt sein.\nGeht herum und lässt jede Gruppe einmal vorspielen.\nGibt der Krötengruppe zusätzlich die Karten Spinne und Mücke.",
-    "kinder": "Probieren ihr Instrument aus.\nSpielen zu den drei Zeichen.\nDie Krötengruppe erfindet für Spinne und Mücke einen Vers, zum Beispiel: „Die Spinne fängt die Mücke, schnapp!“",
+    "lehrer": "Bildet 5 Gruppen: Raupen, Schnecken, Meisen, Igel, Kröten.\nGibt jeder Gruppe die Tierkarte und die Instrumente.\nZeigt vier Zeichen: leise schleichen, fressen, satt sein, still.\nLässt alle gleichzeitig ganz leise ausprobieren und hört dann jede Gruppe kurz einzeln an.\nGibt der Krötengruppe zusätzlich die Karten Spinne und Mücke.",
+    "kinder": "Probieren ihr Instrument aus.\nSpielen zu den Zeichen und hören bei „still“ sofort auf.\nDie anderen Gruppen hören beim Vorspiel zu und raten das Tier.\nDie Krötengruppe erfindet für Spinne und Mücke einen Vers, zum Beispiel: „Die Spinne fängt die Mücke, schnapp!“",
     "medien": [
      {
       "typ": "karten",
@@ -188,14 +193,14 @@
       "name": "Instrumente, siehe Material"
      }
     ],
-    "kommentar": "Drei klare Zeichen ersetzen lange Erklärungen. Jedes Kind hat ein eigenes Instrument und muss nicht warten.",
+    "kommentar": "Wenige klare Zeichen ersetzen lange Erklärungen, und das Zeichen „still“ macht das Üben mit 24 Instrumenten erträglich. Beim Raten hört jede Gruppe den anderen zu.",
     "auftrag": [
      "10 Minuten",
-     "Schaut auf die Zeichen: leise schleichen, fressen, satt sein.",
+     "Spielt zu den Zeichen: leise, fressen, satt, still.",
      "In fünf Tiergruppen",
      "Zeichenkarten, Vormachen",
      "Fertig, wenn eure Gruppe einmal gemeinsam gespielt hat.",
-     "Spielt für die Lehrkraft vor.",
+     "Spielt für alle vor.",
      "Unser Einsatz"
     ],
     "teile": [
@@ -228,13 +233,18 @@
     "kinder": "Spielen ihren Einsatz, wenn ihr Tier genannt wird.\nRufen nach jedem Helfer den Vers.\nHören die Aufnahme und erkennen ihre Tiere.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "grünes Tuch, Aufnahmegerät"
-     },
-     {
       "typ": "karten",
       "ref": "k3",
       "name": "Erzähltext"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "grünes Tuch, Aufnahmegerät"
      }
     ],
     "kommentar": "Die Aufführung bringt alle Teile zusammen. Beim Anhören werden die Kinder selbst zu Zuhörern, die wer wen frisst hören.",
@@ -275,8 +285,8 @@
     "kommentar": "Die Kinder lernen, dass ein Tier nicht einfach böse ist, und nehmen eine Schutzidee für den eigenen Garten mit."
    }
   ],
-  "material": "5 Instrumentengruppen für 24 Kinder: 5 Guiros oder Rillenhölzer (Raupen), 5 Klötzchen mit Schleifpapier (Schnecken), 5 Glockenspiele oder Triangeln (Meisen), 5 Rasseln (Igel), 4 Trommeln (Kröten)\n1 angeknabbertes Salatblatt, 1 grünes Tuch, 1 Aufnahmegerät",
-  "notizen": "Didaktischer Schwerpunkt\n– Manche Tiere helfen im Garten, weil sie die fressen, die am Gemüse knabbern.\n– Die knabbernden Tiere sind keine Bösewichte. Sie sind Futter für andere.\nDifferenzierung\n– Basis: auf Zeichen spielen und den Vers mitsprechen.\n– Erweitert: eigene Strophe mit Spinne und Mücke erfinden.\nSchonend erzählen\n– Fressen und Gefressenwerden gehört zum Beet. Kinder, die das traurig finden, dürfen das sagen. Raupen und Schnecken verstecken sich auch.\nSicherheit\n– Das Salatblatt wird nicht gegessen. Die Instrumente werden nicht geworfen.\nWenn die Zeit knapp wird\n– Die Aufnahme weglassen und nur einmal aufführen.",
+  "material": "Für 24 Kinder: 5 Guiros oder Rillenhölzer (Raupen), 5 Klötzchen mit Schleifpapier (Schnecken), 5 Triangeln (Meisen), 5 Rasseln (Igel), 4 Trommeln (Kröten)\n1 angeknabbertes Salatblatt, 1 grünes Tuch, 1 Aufnahmegerät\nReserve: 1 Tuch als Sichtschutz",
+  "notizen": "Erwartete Ergebnisse\n– Die meisten nennen am Ende: Meise frisst Raupe, Igel und Kröte fressen Schnecke.\nPlan B\n– Zeit knapp: nur eine Aufführung ohne Aufnahme.\n– Zu laut: eine Gruppe übt, die anderen spielen stumm mit den Händen.\n– Ohne Einverständnis wird nicht aufgenommen, ein Teil der Klasse hört dann zu.\nSicherheit\n– Das Salatblatt wird nicht gegessen. Instrumente werden nicht geworfen, nichts ins Ohr des Nachbarn spielen.\nSchonend erzählen\n– Fressen und Gefressenwerden gehört zum Beet. Wer das traurig findet, darf das sagen. Einige Raupen und Schnecken verstecken sich auch.",
   "sachanalyse": "Wer frisst wen\n– Ohne Raupen gibt es keine Meisen [[lkb 121]]\n– Nistkästen bieten insektenfressenden Singvögeln Nist- und Schlafplätze [[lkb 66–67]]\n– Laub- und Reisighaufen geben Spinnen und anderen Räubern Lebensraum [[lkb 66–67]]\n– Spinnen sind wichtige Räuber [[lkb 127]]\nKnabberer\n– Frisch gesetzter Salat kann schon am nächsten Tag weggefressen sein, darum wird von Anfang an auf Schnecken geachtet [[lkb 42]]\n– Abgesammelte Schnecken werden mindestens 100 Meter von den Beeten entfernt freigelassen [[lkb 42]]\nNicht nur gut oder böse\n– Tiere nur in Nützlinge und Schädlinge einzuteilen ist einseitig [[lkb 121]]\n– Im ökologischen Schulgarten ist biologischer Pflanzenschutz die erste Wahl [[lkb 66–67]]\nHelfer unterstützen\n– Ein Laubhaufen ist ein einfaches Winterquartier für den Igel [[gaf 70]]\n– Ein Nistkasten hilft Meisen bei der Wohnungssuche [[gaf 70]]",
   "lernvoraussetzungen": "Die Kinder kennen Schnecke und Igel. Sie hören gern Geschichten und kennen erste Regeln für Instrumente. Lesen ist nicht nötig.",
   "lv": {
@@ -345,19 +355,19 @@
   ],
   "vorher": [
    {
-    "t": "Für die Tonaufnahme das Einverständnis der Eltern klären, die Datei bleibt in der Klasse",
+    "t": "Das Einverständnis der Eltern für die Tonaufnahme klären. Die Datei bleibt in der Klasse.",
     "tage": 14
    },
    {
-    "t": "Instrumente zusammenstellen und nach Gruppen ordnen",
+    "t": "Instrumente nach den fünf Tiergruppen zusammenstellen.",
     "tage": 2
    },
    {
-    "t": "Ein Salatblatt mit Löchern besorgen oder Löcher ausschneiden",
+    "t": "Ein Salatblatt mit Löchern besorgen oder Löcher ausschneiden.",
     "tage": 1
    },
    {
-    "t": "Tierkarten und Zeichenkarten drucken und schneiden",
+    "t": "Tierkarten, Zeichenkarten und Erzähltext drucken.",
     "tage": 1
    }
   ],
@@ -373,12 +383,12 @@
      {
       "v": "Raupe",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 60'><g fill='%237cb342' stroke='%23222' stroke-width='2'><circle cx='20' cy='36' r='12'/><circle cx='38' cy='32' r='12'/><circle cx='56' cy='36' r='12'/><circle cx='74' cy='32' r='12'/><circle cx='94' cy='28' r='15'/></g><g stroke='%23222' stroke-width='2' fill='none'><path d='M18 48v7M38 44v10M56 48v7M74 44v10M92 43v11M90 15l-5-10M101 15l6-10'/></g><circle cx='99' cy='25' r='2.5' fill='%23222'/></svg>"
      },
      {
       "v": "Schnecke",
       "r": "",
-      "bild": ""
+      "bild": "bilder/schulgarten/fibel/schnecke.webp"
      },
      {
       "v": "Meise",
@@ -393,7 +403,7 @@
      {
       "v": "Kröte",
       "r": "",
-      "bild": ""
+      "bild": "bilder/sachunterricht/wald/erdkroete.webp"
      },
      {
       "v": "Spinne",
@@ -403,7 +413,7 @@
      {
       "v": "Mücke",
       "r": "",
-      "bild": ""
+      "bild": "bilder/sachunterricht/gewaesser/stechmuecke.webp"
      }
     ]
    },
@@ -416,19 +426,24 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "leise schleichen",
+      "v": "leise",
       "r": "",
       "bild": "zeichen:leise"
      },
      {
       "v": "fressen",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:essen"
      },
      {
-      "v": "satt sein",
+      "v": "satt",
       "r": "",
-      "bild": "zeichen:warten"
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "still",
+      "r": "",
+      "bild": "zeichen:nein"
      }
     ]
    },
@@ -436,9 +451,48 @@
     "id": "k3",
     "name": "Erzähltext",
     "art": "text",
-    "text": "Im Salatbeet\nEs ist Morgen. Der Salat steht frisch und grün im Beet.\nDa kommt ganz leise eine Raupe. Sie schleicht und schleicht. Schmatz! Schmatz!\nDann kommt die Schnecke. Langsam, langsam. Schrapp! Schrapp!\nOh, der Salat hat Löcher!\nDa singt jemand im Baum. Die Meise ist da. Sie pickt die Raupe auf.\nAlle rufen: Die Meise frisst die Raupe!\nIm Laub raschelt es. Der Igel wacht auf. Er schnuppert. Er findet die Schnecke.\nAlle rufen: Der Igel frisst die Schnecke!\nAm Teich sitzt die Kröte. Sie hüpft zum Beet. Schnapp!\nAlle rufen: Die Kröte frisst die Schnecke!\nJetzt sind Meise, Igel und Kröte satt. Der Salat kann weiterwachsen.\nUnd die Raupen und Schnecken, die sich versteckt haben? Die knabbern morgen wieder."
+    "text": "Im Salatbeet\nEs ist Morgen. Der Salat steht frisch und grün im Beet.\nDa kommt ganz leise eine Raupe. Sie schleicht und schleicht. Schmatz! Schmatz!\nOh, der Salat hat ein Loch!\nDa singt jemand im Baum. Die Meise ist da. Sie pickt die Raupe auf.\nAlle rufen: Die Meise frisst die Raupe!\nEs wird Abend. Da kommt die Schnecke. Langsam, langsam. Schrapp! Schrapp!\nOh, noch ein Loch!\nIm Laub raschelt es. Der Igel wacht auf. Er schnuppert. Er findet eine Schnecke.\nAlle rufen: Der Igel frisst die Schnecke!\nVom Teich kommt die Kröte. Sie kriecht zum Beet. Schnapp!\nAlle rufen: Die Kröte frisst die Schnecke!\nJetzt sind Meise, Igel und Kröte satt. Der Salat kann weiterwachsen.\nUnd die Raupen und Schnecken, die sich versteckt haben? Die knabbern morgen wieder."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Klang-Rätsel hinter dem Tuch",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Ein Kind sitzt mit einem Instrument hinter einem aufgespannten Tuch und spielt „sein“ Tier.\nFragt: „Wen hört ihr? Und wen frisst dieses Tier, oder wer frisst es?“\nLässt das geratene Kind das nächste Instrument spielen.",
+   "kinder": "Hören, nennen das Tier und sagen zum Beispiel: „Das ist der Igel. Der Igel frisst die Schnecke.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Tuch als Sichtschutz"
+    }
+   ],
+   "kommentar": "Ohne Bild und Karte müssen die Kinder Klang, Tier und Beute selbst verbinden. Lohnt sich, wenn die Aufführung zügig lief."
+  },
+  "dida": {
+   "exemplar": "Raupe und Schnecke am Salat mit Meise, Igel und Kröte zeigen an wenigen Tieren, was überall im Garten geschieht: Wer an Pflanzen frisst, ist selbst Futter. An dieser Kette lässt sich später jedes weitere Gartentier einordnen.",
+   "gegenwart": "Schnecke und Igel kennen die Kinder aus Büchern und vom Weg nach Hause, angeknabberte Blätter haben sie gesehen. Über die Schnecke hören sie oft, sie sei eklig oder schlimm. Genau dieses Urteil nimmt die Stunde auf.",
+   "zukunft": "Wer fressen und gefressen werden mit Klängen geordnet hat, kann später Nahrungsketten in Worten und Bildern darstellen. Auch die Frage, wie man Helfern im Garten Verstecke anbietet, baut darauf auf.",
+   "struktur": "Die Beziehungen haben eine Richtung: Raupe und Schnecke fressen den Salat, Meise, Igel und Kröte fressen diese. Die Helfer brauchen die Knabberer als Futter. Darum sind Knabberer nicht einfach böse.",
+   "zugang": "Das Blatt mit Löchern ist eine Spur, die nach dem Täter fragt. Jedes Tier bekommt einen eigenen Klang, so wird die Reihenfolge hörbar. Die Kinder müssen nichts lesen, alle Aufträge kommen mit Stimme und Zeichen.",
+   "bildung": "Die Kinder erfahren, dass Tiere im Beet zusammengehören und dass auch das unbeliebte Tier gebraucht wird. Sie erleben, dass sie nur zusammen eine Geschichte zum Klingen bringen, wenn jedes zuhört und zur richtigen Zeit spielt.",
+   "reduktion": "Die Kette ist kurz und eindeutig. In Wirklichkeit fressen Meise, Igel und Kröte vieles. Die Aussage „Die Meise frisst die Raupe“ ist richtig, nur unvollständig. Fachwörter wie Räuber und Beute werden nicht verlangt.",
+   "lernaufgabe": "„Macht hörbar, wer im Salatbeet wen frisst.“ Die Kinder müssen wissen, welches Tier sie sind, wann es dran ist und wem es nachläuft. Beim Anhören prüfen sie, ob man die Reihenfolge wirklich hört.",
+   "methodik": "Die Geschichte kommt zuerst als Ganzes, damit jede Gruppe weiß, wo ihr Einsatz liegt. Klänge statt Rollenspiel halten 24 Kinder am Platz und geben jedem gleichzeitig etwas zu tun. Erst nach dem Spielen folgt die Frage nach der bösen Schnecke, weil die Kinder dann wissen, wer von ihr lebt.",
+   "diff": "Alle spielen, rufen den Vers und antworten mit dem Daumen. Basis: auf das Zeichen der Lehrkraft spielen und auf die Karte zeigen. Erweitert: die Krötengruppe erfindet eine Strophe mit Spinne und Mücke. Die Lehrkraft gibt diese Karten einer Gruppe, die ihren Einsatz beim Probieren sofort trifft.",
+   "schwierig": "Kinder spielen durchgehend: das Still-Zeichen üben, bevor die Instrumente verteilt werden. Sie verwechseln, wer wen frisst: die beiden Tierkarten nebeneinander halten und mit der Hand die Richtung zeigen. Jemand findet das Fressen schlimm: das Gefühl gelten lassen und sagen, dass auch die Meise ihre Jungen füttern muss.",
+   "momente": "Beim Vers hört man, ob Kinder Räuber und Beute in der richtigen Reihenfolge nennen. Beim Üben zeigt sich, wer auf den eigenen Einsatz wartet. Beim Daumen zur Schnecke sieht man, ob ein Kind seine Meinung mit „Futter“ begründen kann."
+  }
  },
  "blaetter": []
 }

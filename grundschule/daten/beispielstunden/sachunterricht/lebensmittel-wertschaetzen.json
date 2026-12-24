@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Maßnahmen zur Vermeidung von Lebensmittelabfall am Beispiel abgelaufener Lebensmittel begründet benennen",
+  "grobziel": "Abgelaufene Lebensmittel prüfen und begründet entscheiden, um Abfall zu vermeiden und Ressourcen zu schonen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th15-s-12",
-    "t": "Maßnahmen der Müllvermeidung benennen"
+    "id": "th26-s-9",
+    "t": "verantwortungsbewusst zur Ressourcenschonung im Klassen- und Schulkontext beitragen."
    }
   },
   "kinderziel": "Heute finden wir heraus, ob etwas nach dem Datum noch gut ist.",
@@ -33,7 +33,7 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit Bildkarten und den beiden Sätzen „Mindestens haltbar bis“ und „Zu verbrauchen bis“",
+     "basis": "mit den Schildern zu „Mindestens haltbar bis“ und „Zu verbrauchen bis“",
      "erw": "mit einer eigenen Erklärung, warum Zucker kein Datum braucht"
     }
    },
@@ -77,7 +77,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "im Gespräch über den Alltag zu Hause",
+     "bed": "im Gespräch über den Alltag",
      "mass": "wertschätzend",
      "inhalt": "eine eigene Idee zur Rettung von Lebensmitteln",
      "op": "nennen"
@@ -115,11 +115,11 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "verschlossener Joghurt mit gerade abgelaufenem MHD"
+      "name": "1 verschlossener Joghurt mit gerade abgelaufenem MHD"
      },
      {
       "typ": "frei",
-      "name": "rote und grüne Karten, Tafel"
+      "name": "24 rote und 24 grüne Karten, Tafel"
      }
     ],
     "kommentar": "Der Joghurt ist der Fall aus dem Material „Ist das noch gut?“ und bringt die Vorstellung zum Vorschein, dass alles nach dem Datum weg muss. Die Abstimmung wird am Ende wiederholt."
@@ -147,8 +147,9 @@
       "name": "leere, saubere Packungen mit beiden Datumsarten"
      },
      {
-      "typ": "frei",
-      "name": "zwei Schilder"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Datumsschilder"
      }
     ],
     "kommentar": "Die beiden Wortlaute auf echten Packungen zu lesen, schützt vor der Verwechslung. Nur so ist die Regel „erst prüfen“ sicher anzuwenden [[zgt 8]]."
@@ -167,8 +168,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt jeder Gruppe leere Packungen und Karten.\nGeht herum und fragt: „Welches Wort steht darauf? Warum hat der Zucker keines?“\nGibt schnellen Gruppen die Sternfrage zum Zucker.\nLöst den Merksatz mit den Gruppen am Ende auf.",
-    "kinder": "Untersuchen die Packungen, sortieren sie in die drei Stapel und kreuzen auf dem Blatt an.\nSetzen den Merksatz zusammen und vergleichen ihn mit der Nachbargruppe.",
+    "lehrer": "Gibt jeder Gruppe fünf leere Packungen und drei Karten.\nGeht herum und fragt: „Welches Wort steht darauf? Warum hat der Zucker keines?“\nGibt schnellen Gruppen die Sternfrage zum Zucker.\nBespricht am Ende den Merksatz mit den Gruppen.",
+    "kinder": "Jedes Kind nimmt reihum eine Packung oder Karte, liest das Datum vor und legt sie auf den passenden Stapel. Die anderen prüfen.\nDann kreuzt jedes Kind auf seinem Blatt an und setzt den Merksatz zusammen.\nVergleichen mit der Nachbargruppe.",
     "medien": [
      {
       "typ": "blatt",
@@ -176,7 +177,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: leere Packungen (Joghurt, Schokolade, Saft, Milch, Zucker), Karten „Hackfleisch“, „frischer Fisch“, „lose Äpfel“"
+      "name": "je Gruppe leere Packungen (Joghurt, Schokolade, Orangensaft, Milch, Zucker)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Karten ohne Packung"
      },
      {
       "typ": "werkz",
@@ -193,6 +199,16 @@
      "Fertig, wenn jede Zeile ein Kreuz und der Merksatz alle Wörter hat.",
      "Vergleicht mit der Nachbargruppe.",
      "Blatt „Welches Datum steht drauf?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sortiert die Packungen nach dem Wortlaut und vergleicht ihn Wort für Wort mit den zwei Schildern. Bearbeitet Aufgabe 1 und 2."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest die Packungen ohne Schilder, bearbeitet zusätzlich Aufgabe 3 und erklärt der Gruppe, warum Zucker kein Datum braucht."
+     }
     ]
    },
    {
@@ -208,12 +224,13 @@
     "tz": [
      1
     ],
-    "lehrer": "Ruft Lebensmittel: „Joghurt nach dem Datum!“ (aufstehen: erst prüfen) oder „Hackfleisch nach dem Datum!“ (hinsetzen: nicht essen).",
+    "lehrer": "Liest die Rufliste: Bei „erst prüfen“ stehen alle auf, bei „nicht essen“ setzen sich alle.\nFragt nach zwei Rufen: „Warum?“",
     "kinder": "Stehen auf oder setzen sich und begründen kurz.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Liste mit Lebensmitteln"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rufliste für die Bewegungspause"
      }
     ],
     "kommentar": "Die Bewegung wiederholt die Regel und zeigt schnell, wer die beiden Daten noch verwechselt."
@@ -233,7 +250,7 @@
      2,
      3
     ],
-    "lehrer": "Prüft vorher selbst jede Probe. Erinnert an Händewaschen und eigene Löffel.\nZeigt das Material „Ist das noch gut?“ und führt Schritt 1 (Sehen), Schritt 2 (Riechen) und Schritt 3 (Schmecken) mit allen nacheinander durch.\nFragt nach jedem Schritt: „Was fällt euch auf?“",
+    "lehrer": "Prüft vorher selbst jede Probe und füllt für jedes Kind einen eigenen Becher und eine Scheibe Knäckebrot auf den Teller. Niemand isst aus der Packung.\nErinnert an Händewaschen.\nZeigt das Material „Ist das noch gut?“ und führt Sehen, Riechen und Schmecken mit allen nacheinander durch.\nFragt nach jedem Schritt: „Was fällt euch auf?“ Fällt etwas auf, wird nicht probiert.",
     "kinder": "Schauen, riechen und probieren kleine Portionen nacheinander und tragen nach jedem Schritt ein.\nEntscheiden in der Gruppe: essen oder wegwerfen, und begründen.\nSchnelle Gruppen lösen die Sternfälle.",
     "medien": [
      {
@@ -243,11 +260,16 @@
      {
       "typ": "thema",
       "ref": "sachunterricht/lebensmittel-wertschaetzen?abschnitt=versuche",
-      "name": "Infografik „Ist das noch gut?“ (Versuche im Thema)"
+      "name": "Ist das noch gut?"
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: kleine Portionen Joghurt und Knäckebrot, Teller, eigene Löffel"
+      "name": "je Kind 1 Becher Joghurt, 1 Stück Knäckebrot, 1 Löffel, je Gruppe 1 Teller"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüfschritte und Sinneswörter"
      }
     ],
     "kommentar": "Bei jedem Schritt gilt: Fällt etwas auf, wird weggeworfen [[mlr mlr:3]] [[mlr 5]]. So wird nichts Verdächtiges gekostet. Jedes Kind entscheidet freiwillig, ob es probiert.",
@@ -259,6 +281,16 @@
      "Fertig, wenn beide Spalten ausgefüllt sind und ihr euch entschieden habt.",
      "Vergleicht eure Entscheidung in der Gruppe.",
      "Prüfbogen „Ist das noch gut?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft mit der Wörterliste, kreist passende Wörter ein oder schreibt sie ab und begründet mit „Ich esse es, weil …“ (Aufgabe 1)."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beschreibt mit eigenen Wörtern und löst die Fälle Hackfleisch und Schokolade (Aufgaben 2 und 3)."
+     }
     ]
    },
    {
@@ -275,16 +307,18 @@
     "tz": [
      3
     ],
-    "lehrer": "Lässt zwei Gruppen Entscheidung und Gründe vorstellen.\nZeigt ein Bild eines verschimmelten Brotes: „Würdet ihr hier auch erst probieren?“\nHält an der Tafel fest: Sehen, Riechen, Schmecken. Verbrauchsdatum und Schimmel: nicht essen.",
+    "lehrer": "Lässt zwei Gruppen Entscheidung und Gründe vorstellen.\nZeigt die Karte mit dem verschimmelten Brot: „Würdet ihr hier auch erst probieren?“\nHält an der Tafel fest: Sehen, Riechen, Schmecken. Verbrauchsdatum und Schimmel: nicht essen.",
     "kinder": "Berichten ihre Prüfung und hören nach, ob andere Gruppen gleich entschieden haben.\nErklären, dass beim Schimmel schon das Sehen genügt.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Bild eines verschimmelten Brotes"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bild Schimmelbrot"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild mit den drei Prüfschritten"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüfschritte als Tafelbild"
      }
     ],
     "kommentar": "Der Schimmelfall grenzt ab: Nicht alles wird gekostet. Pilzgifte können sich im Lebensmittel verteilen [[zgt 8]] [[zgt 10]]."
@@ -305,19 +339,24 @@
      3,
      4
     ],
-    "lehrer": "Stellt noch einmal den Joghurt vom Anfang hin: „Müll oder Frühstück?“\nLässt neu abstimmen und eine Idee sammeln: „Was rettet bei euch Lebensmittel?“\nGibt den Auftrag, zu Hause mit den Eltern eine Packung zu suchen und das Datum zu lesen.",
+    "lehrer": "Stellt noch einmal den Joghurt vom Anfang hin: „Müll oder Frühstück?“\nLässt neu abstimmen und fragt: „Was müssen wir tun, bevor wir das entscheiden?“\nSammelt eine Idee: „Was kann Lebensmittel retten?“\nFür Zögernde liegen drei Bilderkarten bereit.\nGibt den Auftrag, zu Hause eine Packung zu suchen und das Datum zu lesen.",
     "kinder": "Stimmen neu ab und erklären, was sich geändert hat.\nNennen eine Idee, etwa Reste aufwärmen, erst prüfen oder Einkaufszettel schreiben, und schätzen sich mit dem Daumen ein.",
     "medien": [
      {
       "typ": "frei",
       "name": "der Joghurt vom Einstieg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Rettungsideen"
      }
     ],
     "kommentar": "Die gleiche Frage macht den Lernzuwachs sichtbar. Was einzelne Kinder wegwerfen, wird nicht vor der Klasse bewertet [[zgt 2]]."
    }
   ],
-  "material": "Für die Lehrkraft: ein verschlossener Joghurt mit gerade abgelaufenem Mindesthaltbarkeitsdatum, rote und grüne Karten, zwei Schilder, Bild eines verschimmelten Brotes, Liste mit Lebensmitteln für die Bewegungspause\nFür jede Gruppe: leere saubere Packungen, Karten „Hackfleisch“, „frischer Fisch“, „lose Äpfel“, kleine Portionen Joghurt und Knäckebrot mit gerade abgelaufenem Mindesthaltbarkeitsdatum, Teller, ein Löffel je Kind\nJe Kind: Blatt „Welches Datum steht drauf?“ und Prüfbogen\nInfografik „Ist das noch gut?“, Wörterliste an der Tafel, Timer, für die Basis drei Bilder (Resteessen, Einkaufszettel, erst prüfen)\nVorher: Proben selbst prüfen, nach Allergien und Unverträglichkeiten fragen, Elternbrief verschicken",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern ist eine Entscheidung: Nach dem Mindesthaltbarkeitsdatum erst prüfen, nach dem Verbrauchsdatum nicht essen.\n– Menge der Abfälle, Lagerorte und Resteküche sind eigene Stunden.\n\nDifferenzierung\n– Basis: Bildkarten, Infografik, Satzanfang „Ich esse es, weil …“, Wörter zum Ankreuzen.\n– Erweitert: eigene Sinneswörter, Sternfälle mit Hackfleisch und Schokolade, Begründung der Ressourcen.\n– Sprache: Die Wörter riecht, schmeckt, muffig, sauer, schimmelig stehen als Wörterliste an der Tafel.\n– Sternaufgaben auf dem Prüfbogen in drei Stufen.\n\nSicherheit\n– Nur Lebensmittel mit Mindesthaltbarkeitsdatum verkosten, nie mit Verbrauchsdatum, mit Schimmel oder Auffälligkeiten.\n– Die Lehrkraft prüft jede Probe vorher selbst.\n– Hände waschen, eigener Löffel, Allergien und Unverträglichkeiten (Milch, Gluten) vorher klären, Probieren ist freiwillig.\n– Rasch kühlen und Reste am Ende wegräumen.\n\nWenn die Zeit knapp wird\n– Die Bewegungspause bleibt, in der Probe wird nur der Joghurt geprüft.\n– Die Sternfälle werden Hausaufgabe.",
+  "material": "1 verschlossener Joghurt für den Einstieg, 24 rote und 24 grüne Karten\n6 Sätze leere Packungen (Joghurt, Schokolade, Orangensaft, Milch, Zucker)\nJe Kind 1 Becher mit etwas Joghurt, 1 Stück Knäckebrot, 1 Löffel; 6 Teller\nJe Kind: Blatt „Welches Datum steht drauf?“ und Prüfbogen\nTimer",
+  "notizen": "Plan B\n– Probieren nicht erlaubt oder Proben auffällig: nur sehen und riechen, das Schmecken beschreiben.\n– Zeit knapp: nur den Joghurt prüfen, die Aufgaben 2 und 3 auf dem Prüfbogen später.\nErwartete Ergebnisse\n– Die vorher geprüften Proben sehen aus, riechen und schmecken wie immer. Die Entscheidung heißt dann: essen.\nSicherheit\n– Probiert wird nur Ware mit Mindesthaltbarkeitsdatum, die die Lehrkraft vorher selbst geprüft hat. Nie mit Verbrauchsdatum, Schimmel oder Auffälligkeiten.\n– Hände waschen, eigener Becher und Löffel. Probieren ist freiwillig.\n– Kinder mit Milch- oder Glutenunverträglichkeit prüfen nur mit Augen und Nase oder erhalten eine passende Probe.\n– Packungen sind sauber und leer.",
   "sachanalyse": "Zwei Daten auf der Packung\n– „Mindestens haltbar bis“: Der Hersteller garantiert bis dahin Farbe, Konsistenz und Geschmack, wenn das Lebensmittel ungeöffnet und richtig gelagert ist; es ist kein Wegwerfdatum [[zgt 8]]\n– „Zu verbrauchen bis“ steht auf leicht Verderblichem wie frischem Fisch, Hähnchen oder Hackfleisch; danach nicht mehr essen, weil Keime wie Salmonellen darin sein können [[zgt 8]]\n– Zucker, Salz und lose Ware haben kein Mindesthaltbarkeitsdatum [[zgt 8]]\n\nMit den Sinnen prüfen\n– In drei Schritten: Sieht es aus wie immer, riecht es wie immer, schmeckt es wie immer? Sonst wegwerfen [[mlr mlr:3]] [[mlr 5]]\n– Viele Lebensmittel sind nach Ablauf des Mindesthaltbarkeitsdatums noch genießbar [[mlr 11]]\n\nAusnahmen\n– Pilzgifte können sich im ganzen Lebensmittel verteilen, Schimmeliges meist wegwerfen; bei Hartkäse lässt sich leichter Schimmel großzügig wegschneiden [[zgt 8]] [[zgt 10]]\n– Weißer Reif auf Schokolade kommt von zu warmer Lagerung und ist kein Verderb [[zgt 8]] [[zgt 10]]\n\nWarum das zählt\n– Deutschland: rund 11 Millionen Tonnen Lebensmittelabfälle im Jahr [[zgt 1]]\n– Private Haushalte verursachen 58 % davon [[zgt 1]]\n– Häufigster Grund im Haushalt ist, dass Lebensmittel verdorben sind; ein überschrittenes Mindesthaltbarkeitsdatum ist nur selten der Grund [[zgt 1]]\n– Helfen können zum Beispiel Vorräte prüfen, planvoll einkaufen und Reste weiterverwenden [[zgt 4]][[zgt 8]]",
   "lernvoraussetzungen": "Die Kinder kennen Verpackungen von zu Hause und haben die Datumsangaben vielleicht schon gesehen, aber selten gelesen. Probieren in der Klasse ist mit Hygieneregeln vertraut. Viele halten das Datum für ein Wegwerfdatum.",
   "lv": {
@@ -388,8 +427,213 @@
    "Der Schüler kann anhand von Verpackungen und Datumskarten richtig Mindesthaltbarkeitsdatum und Verbrauchsdatum unterscheiden.",
    "Der Schüler kann mit Hilfe der drei Prüfschritte sorgfältig ein Lebensmittel mit abgelaufenem Mindesthaltbarkeitsdatum prüfen.",
    "Der Schüler kann auf der Grundlage der Prüfergebnisse nachvollziehbar begründen, ob man ein Lebensmittel noch essen kann.",
-   "Der Schüler kann im Gespräch über den Alltag zu Hause wertschätzend eine eigene Idee zur Rettung von Lebensmitteln nennen."
-  ]
+   "Der Schüler kann im Gespräch über den Alltag wertschätzend eine eigene Idee zur Rettung von Lebensmitteln nennen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was kommt zuerst dran?",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Stellt euch vor, heute ist der 10. März. In eurem Kühlschrank steht das alles. Legt die Karten in die Reihenfolge, in der ihr sie braucht. Eine Karte gehört nicht mehr auf den Tisch.“\nFragt: „Warum liegt das vorn? Was ist mit der Karte vom 3. März?“",
+   "kinder": "Ordnen fünf Karten: Hähnchen (zu verbrauchen bis heute) zuerst, dann nach dem Datum, den Joghurt vom 3. März vorn und geprüft.\nLegen das Hackfleisch mit Verbrauchsdatum 9. März weg und begründen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k7",
+     "name": "Kühlschrankkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Prüfung früh abgeschlossen ist. Die Kinder wenden beide Daten an, um Abfall vorzubeugen, statt erst am Ende zu urteilen."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Datumsschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mindestens haltbar bis",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zu verbrauchen bis",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "kein Datum",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Karten ohne Packung",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Hackfleisch: zu verbrauchen bis",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "frischer Fisch: zu verbrauchen bis",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "lose Äpfel: kein Datum aufgedruckt",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Prüfschritte und Sinneswörter",
+    "art": "text",
+    "text": "Ist das noch gut?\n\n1  Sehen: Sieht es aus wie immer?\n2  Riechen: Riecht es wie immer?\n3  Schmecken: Schmeckt es wie immer?\nSonst wegwerfen.\nVerbrauchsdatum vorbei oder Schimmel: nicht essen.\n\nWörter: frisch, mild, knusprig, süß, säuerlich,\nsauer, muffig, ranzig, faulig, schimmelig, schmierig"
+   },
+   {
+    "id": "k4",
+    "name": "Schimmelbrot",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Schimmel auf dem Brot",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 115' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 62C10 45 25 20 75 20S140 45 130 62V100H20Z' fill='%23f3e3c3'/><g fill='%237fa58a' stroke='%233f6b50' stroke-width='2'><circle cx='55' cy='52' r='12'/><circle cx='68' cy='62' r='9'/><circle cx='47' cy='65' r='7'/><circle cx='102' cy='80' r='10'/></g><g fill='white' stroke='none'><circle cx='52' cy='50' r='3'/><circle cx='105' cy='78' r='3'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Rufliste für die Bewegungspause",
+    "art": "text",
+    "text": "Aufstehen heißt: erst prüfen. Hinsetzen heißt: nicht essen.\n\nJoghurt, mindestens haltbar bis gestern: aufstehen\nHackfleisch, zu verbrauchen bis gestern: hinsetzen\nNudeln, mindestens haltbar bis letzte Woche: aufstehen\nfrischer Fisch, zu verbrauchen bis gestern: hinsetzen\nweiches Brot mit Schimmelfleck: hinsetzen\nSchokolade mit weißem Reif: aufstehen"
+   },
+   {
+    "id": "k6",
+    "name": "Rettungsideen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Reste aufwärmen",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Einkaufszettel schreiben",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Erst prüfen",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Kühlschrankkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Hähnchen: zu verbrauchen bis 10. März",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hackfleisch: zu verbrauchen bis 9. März",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Joghurt: mindestens haltbar bis 3. März",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Saft: mindestens haltbar bis 18. März",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Käse: mindestens haltbar bis 25. März",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Mit der Schulleitung klären, ob Lebensmittel nach dem Mindesthaltbarkeitsdatum in der Schule probiert werden dürfen",
+    "tage": 14
+   },
+   {
+    "t": "Elternbrief: Allergien und Unverträglichkeiten (Milch, Gluten) erfragen und Einverständnis zum Probieren einholen",
+    "tage": 10
+   },
+   {
+    "t": "Leere, ausgespülte Packungen mit beiden Datumsarten sammeln",
+    "tage": 7
+   },
+   {
+    "t": "Joghurt und Knäckebrot mit gerade abgelaufenem Mindesthaltbarkeitsdatum besorgen und den Joghurt kühl lagern",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Jede Probe selbst prüfen und erst kurz vor der Stunde in Becher füllen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Der abgelaufene Joghurt steht für viele Lebensmittel, die nur wegen eines Datums im Eimer landen könnten. An ihm lernen die Kinder, erst den Wortlaut zu lesen, dann mit den Sinnen zu prüfen und dann zu entscheiden. Hackfleisch und Schimmel zeigen, wo diese Regel endet.",
+   "gegenwart": "Drittklässler holen sich selbst etwas aus dem Kühlschrank und sehen dabei Daten, ohne die zwei Wortlaute zu unterscheiden. Manche haben erlebt, dass etwas weggeworfen wurde, weil es abgelaufen war. Sie können nach dieser Stunde mitreden, ohne allein entscheiden zu müssen.",
+   "zukunft": "Aufdrucke auf Verpackungen genau zu lesen und eine Entscheidung aus Regel und Beobachtung zu begründen, brauchen die Kinder später beim Einkaufen und im Haushalt. Die Unterscheidung von Qualität und Gesundheitsschutz kommt bei Hygiene und Ernährung wieder.",
+   "struktur": "Das Datum, die Lagerung und der tatsächliche Zustand hängen zusammen. Das Mindesthaltbarkeitsdatum ist ein Versprechen für ungeöffnete, richtig gelagerte Ware und sagt nicht, wann sie verdirbt. Das Verbrauchsdatum schützt vor Keimen, die man nicht sehen oder riechen muss.",
+   "zugang": "Die Frage „Müll oder Frühstück?“ vor einem echten Joghurt teilt die Klasse und verlangt eine Entscheidung. Die Antwort lässt sich nicht durch Raten finden, sondern durch Lesen und Prüfen. Geruch und Geschmack machen die Prüfung für alle erfahrbar.",
+   "bildung": "Die Kinder erfahren, dass ein Aufdruck kein Urteil ersetzt und dass in weggeworfenem Essen Arbeit und Wasser verloren gehen. Sie erleben, dass Verantwortung zweierlei heißt: nichts Gutes wegwerfen und nichts Gefährliches essen.",
+   "reduktion": "Ausgewählt sind zwei Daten, drei Prüfschritte und zwei klare Ausnahmen. Lagerorte, Abfallzahlen und Resteküche bleiben weg. Die Regel „erst prüfen“ ist für ungeöffnete, richtig gelagerte Ware gemeint. Keimarten werden nur an einem Beispiel erwähnt, ohne Mikrobiologie.",
+   "lernaufgabe": "„Ist das noch gut? Lest, was auf der Packung steht, prüft mit Augen, Nase und Zunge und entscheidet mit einem Grund.“ Die Aufgabe führt von einer strittigen Frage zu eigenem Prüfen und zwingt zu einer Begründung. Sie lässt offen, was zu Hause anders läuft.",
+   "methodik": "Zuerst wird der Wortlaut geklärt, erst dann wird probiert, damit niemand etwas mit Verbrauchsdatum kostet. Das Prüfen geschieht Schritt für Schritt gemeinsam, weil ein auffälliger Befund sofort das Probieren beendet. Ein Film oder Arbeitsblatt allein könnte die Sinneserfahrung nicht liefern.",
+   "diff": "Alle sortieren Packungen, prüfen die Proben und entscheiden. Basis hat die Datumsschilder, die Wörterliste und den Satzanfang. Erweitert erklärt den Fall Zucker und löst Hackfleisch und Schokolade. Die Lehrkraft entscheidet beim Sortieren: Wer die Wortlaute sicher liest, bekommt die Sternfragen.",
+   "schwierig": "Kinder setzen die beiden Daten gleich: beide Schilder nebeneinanderlegen und das unterscheidende Wort markieren lassen. „Abgelaufen ist giftig“: nach dem Befund der drei Schritte fragen. Ein Kind ekelt sich oder will nicht kosten: Es prüft mit Augen und Nase und schreibt für die Gruppe.",
+   "momente": "Beim Sortieren: Liest das Kind den ganzen Wortlaut oder nur die Zahl? Beim Prüfen: Beschreibt es, was es sieht und riecht, oder urteilt es vom Datum her? In der Reflexion: Sagt es von sich aus, dass man vor der Entscheidung prüfen muss?"
+  }
  },
  "blaetter": [
   {

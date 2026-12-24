@@ -156,7 +156,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt jedem Paar leere Gitterkarten und das Blatt 1: „Findet alle Pluszahlpaare für die Zielzahl 20. Auf jede Karte kommt ein Gitter.“\nLegt Plättchen in zwei Farben für die Paare bereit, die sie brauchen.\nFragt nach 10 Minuten: „Wie geht ihr vor? Woher wisst ihr, ob eines fehlt?“\nLässt das Vorgehen auf dem Blatt notieren.",
+    "lehrer": "Gibt jedem Paar leere Gitterkarten und das Blatt 1: „Findet alle Pluszahlpaare für die Zielzahl 20. Auf jede Karte kommt ein Gitter.“\nLegt Plättchen in zwei Farben für die Paare bereit, die sie brauchen.\nFragt nach 10 Minuten: „Wie geht ihr vor? Woher wisst ihr, ob eines fehlt?“\nLässt das Vorgehen auf dem Blatt notieren.\nBittet: „Schreibt die beiden Pluszahlen dick mit Filzstift, damit man sie an der Leine lesen kann.“",
     "kinder": "Probieren, finden Tauschpaare wie 3 und 7, 7 und 3.\nMerken, dass eine Pluszahl um 1 größer und die andere um 1 kleiner werden kann.\nFüllen Gitterkarten aus und schreiben in einem Satz auf, wie sie gesucht haben.",
     "medien": [
      {
@@ -194,7 +194,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Begründen die Zahl der Paare und suchen alle für Zielzahl 22."
+      "t": "Begründen die Zahl der Paare und suchen alle für Zielzahl 22. Dafür streichen sie die 20 auf den Karten durch."
      }
     ]
    },
@@ -372,7 +372,7 @@
    }
   ],
   "material": "Je Gruppe: 9 weiße A4-Blätter als großes Gitter\nJe Basis-Paar 40 Plättchen in zwei Farben\nWäscheleine, 11 Klammern, farbige Kreide, Dokumentenkamera",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern ist der Schritt vom Muster an Beispielen zur Begründung für alle Zahlen. Die Tüte vertritt eine beliebige Zahl.\n– Die Begründung mit Buchstaben ist nicht verlangt.\nDifferenzierung\n– Basis: Plättchen, Tüten zuerst am Zahlenbeispiel, Zeichnung als Begründung.\n– Erweitert: Vollständigkeit begründen, Zielzahl 22, ungerade Zielzahlen und anderer Start.\n– Alle legen Tüten und begründen die Mitte.\nPlan B und frühe Kinder\n– Ohne rotes und blaues Papier genügen die Muster auf den Karten: Streifen und Punkte.\n– Wer früh fertig ist, gibt zwei Felder eines Gitters vor und lässt den Nachbarn den Rest finden.\nWenn die Zeit knapp wird\n– Die Vorhersage zur 100 wandert in die Reflexion, Aufgabe 4 entfällt.",
+  "notizen": "Plan B\n– Ohne rotes und blaues Papier genügen die Muster auf den Karten: Streifen und Punkte.\n– Zeit knapp: Die Vorhersage zur 100 wandert in die Reflexion, Aufgabe 4 entfällt.\nErwartete Ergebnisse\n– Elf Paare, Mittelzahl 10, jede Diagonale 30. Weitere Lösungen liegen beim Wortspeicher.\nOrganisation\n– Zwölf Paare, später sechs Vierergruppen. Wer früh fertig ist, gibt zwei Felder eines Gitters vor und lässt den Nachbarn den Rest finden.",
   "sachanalyse": "Aufbau und Auftrag\n– Im Zahlengitter steht links oben die Startzahl, nach rechts wird die obere, nach unten die linke Pluszahl addiert [[selter04 3]]\n– Gleiche Pluszahlen und die 0 sind erlaubt [[selter04 3]]\n– Ein Forscherauftrag verlangt möglichst viele Paare zur Zielzahl 20 samt Bericht über das Vorgehen [[selter04 4–5]]\nWas Kinder tun und finden\n– Manche probieren ungeordnet, andere nutzen Tauschpaare, zerlegen die Mittelzahl oder verändern die Pluszahlen gegensinnig [[selter04 4–5]]\n– Beim geordneten Aufhängen zeigt sich: Die Mittelzahl ist stets 10 und jede Diagonale ergibt 30 [[selter04 6]]\n– Rechts oben, links unten und rechts unten stehen immer gerade Zahlen [[selter04 6]]\nBegründung und Weiterführung\n– Mit den Pluszahlen a und b ergeben die Diagonalen 3a + 3b, die Eckzahlen 2a, 2b und 2a + 2b [[selter04 7]]\n– Weiterforschen lässt sich an anderen Zielzahlen und Startzahlen oder an größeren Gittern [[selter04 4, 8]]",
   "lernvoraussetzungen": "Die Kinder addieren sicher im Zahlenraum bis 100, kennen gerade und ungerade Zahlen und haben schon Muster in Aufgabenfolgen beschrieben. Das Zahlengitter ist neu.",
   "lv": {
@@ -505,7 +505,38 @@
     "art": "text",
     "text": "Startzahl (links oben), Pluszahl, Mittelzahl (Mitte), Zielzahl (rechts unten), Randzahlen, Diagonale\n\nBeispiel + 3 nach rechts, + 7 nach unten:\n0, 3, 6\n7, 10, 13\n14, 17, 20\n\nElf Paare (rechts, unten): 0 und 10, 1 und 9, 2 und 8, 3 und 7, 4 und 6, 5 und 5, 6 und 4, 7 und 3, 8 und 2, 9 und 1, 10 und 0.\n\nImmer gleich: Mittelzahl 10, jede Diagonale 30. Rechts oben, links unten und rechts unten stehen gerade Zahlen.\n\nTüten (r rot, b blau):\n0, r, r r\nb, r b, r r b\nb b, r b b, r r b b\nMitte r b, Ziel zweimal r b. Diagonalen: je 3 r und 3 b.\n\nZiel 100: Mittelzahl 50, Diagonale 150. Ziel 22: zwölf Paare, Mittelzahl 11."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Start 10, Ziel 30",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Zeichnet ein Gitter mit Startzahl 10 und Zielzahl 30: „Sagt die Mittelzahl voraus, bevor ihr rechnet.“\nFragt: „Wo liegt die Mitte zwischen Start und Ziel? Erklärt es mit einem Startsack und den Tüten.“",
+   "kinder": "Vermuten die Mittelzahl und prüfen mit eigenen Pluszahlen, zum Beispiel + 4 und + 6: 10, 14, 18 / 16, 20, 24 / 22, 26, 30.\nVergleichen mit den anderen Paaren: Immer 20.\nErklären: Vom Start bis zur Mitte kommen eine rote und eine blaue Tüte dazu, von der Mitte bis zum Ziel noch einmal.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Berichte früh fertig sind. Die Begründung wird auf eine andere Startzahl übertragen: Die Mitte liegt nicht bei der halben Zielzahl, sondern in der Mitte zwischen Start und Ziel."
+  },
+  "dida": {
+   "gegenwart": "Kinder in Klasse 4 kennen Aufgabenformate und suchen gern nach Tricks. Behauptungen wie „Das ist immer so“ stützen sie oft auf wenige Beispiele. Unbekannte Mengen in Tüten oder Dosen kennen sie aus Ratespielen.",
+   "zukunft": "In der weiterführenden Schule stehen Buchstaben für beliebige Zahlen. Die Tüte bereitet das vor. Auch das systematische Suchen aller Fälle wird in Kombinatorik und Sachaufgaben gebraucht.",
+   "struktur": "Nach rechts kommt immer dieselbe Pluszahl dazu, nach unten eine zweite. Zur Mitte führen je ein Schritt, zum Ziel je zwei Schritte. Darum ist der Zuwachs bis zum Ziel doppelt so groß wie bis zur Mitte, und gegensinniges Verändern der Pluszahlen lässt Ziel und Mitte gleich.",
+   "exemplar": "Das Zahlengitter steht für den Weg vom Beispiel zur allgemeinen Begründung. Viele Fälle zeigen, dass etwas vermutlich stimmt, die Tüten zeigen, warum es bei allen Zahlen stimmen muss.",
+   "zugang": "Die Kinder finden verschiedene Gitter und in allen steht 10 in der Mitte. Das wirkt wie ein Zufall oder Trick und verlangt nach einem Grund. An der Leine sieht jeder die eigenen Karten als Teil der Ordnung.",
+   "reduktion": "Start 0 und Ziel 20 halten das Rechnen leicht, die Gitter bleiben bei drei mal drei Feldern. Buchstaben bleiben weg. Die Tüte vertritt eine beliebige, aber in jeder gleichfarbigen Tüte gleiche Zahl, auch die 0. Damit ist die Begründung für natürliche Zahlen vollständig.",
+   "methodik": "Erst sammeln Paare Beispiele, dann wird geordnet, erst danach wird begründet. Ohne Ordnung wäre nicht zu sehen, ob alle Paare da sind. Die Tüten liegen als großes Gitter auf dem Tisch, damit die Gruppe die Wege nachlegen kann. Den Bericht schreibt jedes Kind allein, weil die Begründung in eigenen Worten das Ziel ist.",
+   "diff": "Alle finden Gitter, legen Tüten und schreiben einen Bericht. Basis nutzt Plättchen und prüft die Tüten zuerst mit 3 und 7, Erweitert begründet die Vollständigkeit und untersucht ungerade Ziele. Die Lehrkraft gibt das Zahlenbeispiel dazu, wenn eine Gruppe in eine Tüte verschiedene Zahlen denkt.",
+   "schwierig": "Gitter mit falscher Zielzahl: beide Wege zum Ziel nachrechnen lassen. „Es stimmt bei allen elf, also immer“: nach Ziel 100 fragen und nach dem Grund. Die Tüten werden je Schritt neu gelegt statt mitgenommen: den Weg vom Startfeld mit dem Finger abgehen und jede Tüte mitschleppen lassen."
+  }
  },
  "blaetter": [
   {
@@ -526,7 +557,7 @@
     },
     {
      "typ": "zahlengitter",
-     "anw": "Finde zu jedem Gitter andere Pluszahlen, sodass unten rechts 20 steht.",
+     "anw": "Trage in jedes Gitter andere Pluszahlen ein, sodass unten rechts 20 steht.",
      "aufbau": "ziel",
      "ziel": 20,
      "n": 4,

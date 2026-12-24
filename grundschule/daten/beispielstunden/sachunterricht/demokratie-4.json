@@ -309,7 +309,7 @@
    }
   ],
   "material": "4 Gymnastikreifen, Tafel\n1 großes Plakat (A1) mit vier Feldern und der Überschrift „Wer bestimmt?“\nBuntstifte, 24 Klebestifte oder 1 je Paar",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Manches entscheide ich allein, manches die Klasse, manches Erwachsene, manches gewählte Leute in der Gemeinde.\n– Die Felder sind kein Gesetzbuch. Wichtig ist das Warum: Wen betrifft es?\n– Familien regeln vieles verschieden. Keine Antwort über das Zuhause bewerten, niemand muss davon erzählen.\nDifferenzierung\n– Basis: sechs Bildkarten sortieren, eine einfache eigene Karte.\n– Erweitert: Streitkarte begründen und vortragen, Gemeindekarte.\n– Die Streitkarte beraten alle gemeinsam, die Rollen sind verschieden schwer.\nHäufige Stolperstelle\n– „Die Chefin der Schule bestimmt alles.“ Fragen: „Darf sie bestimmen, was dir schmeckt?“\nFrühe Kinder\n– Beim Sortieren: neue Beispiele erfinden. Beim Plakat: eine zweite Karte.\nWenn die Zeit knapp wird\n– Nur die Streitkarte Klassentier gemeinsam im Kreis beraten.",
+  "notizen": "Plan B\n– Zeit knapp: Nur die Streitkarte zum Klassentier gemeinsam im Kreis beraten.\n\nErwartetes Ergebnis\n– ich: Lieblingsfarbe, Malen. Klasse: Spiel, Gießdienst. Erwachsene: Bettzeit. Gemeinde: Rutsche im Park.\n\nOrganisation\n– Die Felder sind kein Gesetz. Wichtig ist das Warum: Wen betrifft es?\n– Familien regeln vieles verschieden. Nichts über das Zuhause bewerten, niemand muss erzählen.\n– Sagt ein Kind, die Schulleitung bestimme alles: fragen, ob sie bestimmen darf, was ihm schmeckt.",
   "sachanalyse": "Entscheiden in der Gemeinde\n– In der Gemeinde gibt es den Gemeinderat oder Stadtrat, im Landkreis den Kreistag [[bpbkw]]\n– Dazu gehört eine Bürgermeisterin oder ein Bürgermeister [[bpbep]]\n– Bei Kommunalwahlen dürfen in Thüringen schon 16-Jährige wählen (Stand 2021) [[bpbw16]]\nEntscheiden in der Schule\n– Klassensprecherinnen und Klassensprecher vertreten die Klassen im Schülerrat [[lpslsa26 28]]\n– An der Klassensprecherwahl lernen Kinder die Grundprinzipien einer demokratischen Wahl kennen [[lpslsa26 28]]\nGrößere Ebenen\n– Das Land ist zum Beispiel für Schulen und Polizei zuständig [[bpbbl]]\n– Den Bundestag wählt das Volk, er entscheidet über wichtige Fragen [[bpbep]]\nGrenzen\n– Die Meinung frei sagen dürfen alle, aber niemanden beleidigen [[hlmei]]\n– Bei Abstimmungen wird gemacht, was die Mehrheit entscheidet [[hldir]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Wörter und Sätze und arbeiten zu zweit. Klassensprecher oder Klassenämter sind aus dem Alltag bekannt.",
   "lv": {
@@ -534,7 +534,39 @@
     "art": "text",
     "text": "Sortierkarten\nich: Lieblingsfarbe, Malen in freier Zeit\nunsere Klasse: Spiel in der Klassenstunde, Gießdienst\nErwachsene: Bettzeit\nGemeinde: Rutsche im Park. Der Park gehört allen im Ort, darum entscheiden gewählte Leute.\n\nStreitkarten\nSitzplatz: Ich darf einen Wunsch sagen. Die Lehrkraft entscheidet, weil alle gut lernen sollen.\nHaarschnitt: Ich rede mit. Die Eltern haben ein Wort mit, auch das Alter zählt. Halb und halb ist richtig.\nKlassentier: Die Klasse kann es sich wünschen. Schulleitung und Eltern müssen zustimmen, auch wegen Allergien. Das Tier braucht Pflege in den Ferien."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mitreden, auch wenn andere entscheiden",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Gibt jedem Paar die Sortierkarte „Wann ich ins Bett gehe“ zurück und fragt: „Erwachsene entscheiden. Was könnt ihr trotzdem vorschlagen?“\nSagt, dass niemand von zu Hause erzählen muss; sie überlegen für ein erfundenes Kind Ben.\nSammelt zwei Vorschläge.",
+   "kinder": "Überlegen für Ben, zum Beispiel: „Er fragt, ob er am Wochenende länger lesen darf.“\nSagen, wer am Ende entscheidet.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die eigenen Karten früh kleben. Die Kinder üben die schwierigste Unterscheidung der Stunde an einem zweiten Fall."
+  },
+  "dida": {
+   "exemplar": "Die Frage, wer über eine Haarfarbe, einen Gießdienst oder eine Rutsche entscheidet, steht für die Ordnung jedes Zusammenlebens: Manches gehört der Person, manches der Gruppe, manches Verantwortlichen oder Gewählten. An wenigen Alltagsfällen lässt sich üben, nach den Betroffenen zu fragen, bevor man nach dem Bestimmer ruft.",
+   "gegenwart": "Zweitklässler hören oft „Das bestimmst nicht du“ und sagen selbst „Du hast mir gar nichts zu sagen“. In der Klasse erleben sie Dienste und Abstimmungen. Dass auch die neue Rutsche von jemandem beschlossen wird, haben viele noch nicht bedacht.",
+   "zukunft": "Später unterscheiden die Kinder Klassenrat, Gemeinderat, Landtag und Bundestag nach ihren Aufgaben. Die Unterscheidung von mitreden und entscheiden trägt auch beim Verstehen von Ämtern, deren Inhaber für andere beschließen.",
+   "struktur": "Je mehr Menschen eine Frage betrifft, desto mehr haben mitzureden. Entscheiden darf trotzdem oft nur, wer die Verantwortung trägt oder gewählt wurde. Die vier Felder ordnen nach der letzten Entscheidung, die Grenzfälle zeigen, dass das Mitreden quer dazu liegt.",
+   "zugang": "Die Frage, wer bestimmt, was man selbst malt, beginnt bei einem Fall ohne Zweifel. Die Reifen geben den vier Antworten einen Ort, an den man Karten legen kann. Der Haarschnitt passt in keinen Reifen allein und macht die Sache fragwürdig.",
+   "bildung": "Die Kinder erfahren, dass sie über manches selbst verfügen und bei vielem gehört werden können, ohne allein zu bestimmen. Sie lernen Stellen kennen, an die ein Wunsch gehen kann. So wird aus „Die bestimmen eben“ die Frage, wem man etwas sagen kann.",
+   "reduktion": "Vier Felder fassen sehr Verschiedenes zusammen: Schule, Eltern und Gesetze verschwinden hinter „Erwachsene“ oder „Gemeinde“. Land und Bund bleiben weg, weil die Beispiele der Kinder dort nicht liegen. Richtig bleibt, dass im Ort gewählte Leute entscheiden und dass Betroffene mitreden können.",
+   "lernaufgabe": "„Such etwas aus deinem Leben, über das jemand bestimmt. Male es, kleb es in das passende Feld und erkläre, warum es dorthin gehört.“ Die Aufgabe holt Beispiele, die kein Kartensatz vorgibt. Bei Zweifeln müssen die Kinder selbst fragen, wen es betrifft.",
+   "methodik": "Sortiert wird zu zweit, bevor beraten wird, damit jedes Kind die Felder schon benutzt hat. Die Streitkarten kommen erst danach, weil man Grenzfälle nur an klaren Fällen erkennt. Karten zum Legen sind einem Arbeitsblatt vorzuziehen, denn man kann sie auf die Linie schieben und wieder wegnehmen.",
+   "diff": "Alle sortieren sechs Karten, beraten eine Streitkarte und kleben eine eigene. Basis nutzt die Bilder und den Satz „Das bestimmt …“, Erweitert erfindet Beispiele, berichtet und wählt ein Gemeindebeispiel. Die Lehrkraft entscheidet beim Sortieren: Wer ohne Zögern begründet, bekommt den Auftrag mit eigenen Beispielen.",
+   "schwierig": "„Entweder ich oder die Erwachsenen“: an der Streitkarte beide nacheinander fragen, was sie sagen dürfen. „Die Bürgermeisterin bestimmt alles“: auf den Gemeinderat zeigen und auf Fragen, die nur eine Person betreffen. Ein Kind erzählt von Streit zu Hause: kurz würdigen und zum Kartenbeispiel zurückführen.",
+   "momente": "Beim Sortieren: Begründet das Kind mit den Betroffenen oder nur mit „weil das so ist“? Bei der Streitkarte: Trennt es zwischen etwas sagen und etwas entscheiden? Am Plakat: Passt sein eigenes Beispiel in das gewählte Feld und kann es den Weg dorthin nennen?"
+  }
  },
  "blaetter": []
 }

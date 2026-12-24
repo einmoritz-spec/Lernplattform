@@ -15,7 +15,7 @@
    "leitidee": "Zahl und Operation",
    "quelle": {
     "id": "th26-m-3",
-    "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden)"
+    "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden), Multiplikation (mit mehrstelligen Faktoren) und Division (durch einstellige und wichtige zweistellige Divisoren) verständig ausführen und geläufig rechnen"
    }
   },
   "amk": [
@@ -299,8 +299,8 @@
      2,
      4
     ],
-    "lehrer": "Sammelt die Regeln als Stichpunkte.\nNennt Wurffolge A Ziffer für Ziffer, jede Gruppe setzt nach ihrer Regel. Dann Wurffolge B.\nFragt: „Welche Regel kam beide Male nah heran? Warum?“\nZeigt für Folge A die beste Verteilung und lässt die Gruppen ihren Abstand vergleichen.",
-    "kinder": "Setzen nach der eigenen Regel, berechnen die Abstände und tragen sie an die Tafel.\nBegründen: „Unsere Tausender durften zusammen nur etwa 18 oder 19 sein.“\nSchreiben ihre drei Tipps ins Spielheft.",
+    "lehrer": "Sammelt die Regeln als Stichpunkte.\nNennt Wurffolge A Ziffer für Ziffer, jede Gruppe setzt nach ihrer Regel. Dann Wurffolge B. Basiskinder setzen nur die ersten neun Ziffern mit Ziel 2000.\nFragt: „Welche Regel kam beide Male nah heran? Warum?“\nZeigt für Folge A die beste Verteilung und lässt die Gruppen ihren Abstand vergleichen.",
+    "kinder": "Zeichnen auf Karopapier die leeren Felder, setzen nach der eigenen Regel, berechnen die Abstände und tragen sie an die Tafel.\nBegründen: „Unsere Tausender durften zusammen nur etwa 18 oder 19 sein.“\nSchreiben ihre drei Tipps ins Spielheft.",
     "medien": [
      {
       "typ": "blatt",
@@ -416,12 +416,12 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Runde jede Zahl auf Hunderter. 738 wird 700.",
+      "v": "Runde auf Hunderter: 738 wird 700.",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Große Ziffer: Überlege, ob sie zu den Hundertern passt.",
+      "v": "Hunderter zusammen: etwa 18 oder 19.",
       "r": "",
       "bild": ""
      }
@@ -431,10 +431,10 @@
     "id": "k4",
     "name": "Wurffolgen und beste Verteilungen",
     "art": "text",
-    "text": "Wurffolge A: 7 · 2 · 9 · 4 · 1 · 8 · 3 · 6 · 0 · 5 · 8 · 2\nBeste Verteilung: 5012 + 6238 + 8749 = 19 999 (Abstand 1)\nZum Vergleich: Wer die ersten drei Würfe in die Tausender setzt, dann die Hunderter, Zehner, Einer füllt, erhält 7435 + 2168 + 9802 = 19 405 (Abstand 595).\n\nWurffolge B: 9 · 9 · 8 · 3 · 1 · 7 · 2 · 4 · 6 · 1 · 5 · 3\nBeste Verteilung: 5211 + 6394 + 8397 = 20 002 (Abstand 2)\nZum Vergleich bei derselben Reihenfolge: 9321 + 9145 + 8763 = 27 229 (Abstand 7229). Die drei großen Ziffern am Anfang dürfen nicht alle in die Tausender.\n\nDie Tausender der besten Verteilungen: 5 + 6 + 8 = 19."
+    "text": "Wurffolge A: 7 · 2 · 9 · 4 · 1 · 8 · 3 · 6 · 0 · 5 · 8 · 2\nBeste Verteilung: 5012 + 6238 + 8749 = 19 999 (Abstand 1)\nZum Vergleich: Wer die ersten drei Würfe in die Tausender setzt, dann die Hunderter, Zehner, Einer füllt, erhält 7435 + 2168 + 9802 = 19 405 (Abstand 595).\n\nWurffolge B: 9 · 9 · 8 · 3 · 1 · 7 · 2 · 4 · 6 · 1 · 5 · 3\nBeste Verteilung: 5211 + 6394 + 8397 = 20 002 (Abstand 2)\nZum Vergleich bei derselben Reihenfolge: 9321 + 9145 + 8763 = 27 229 (Abstand 7229). Die drei großen Ziffern am Anfang dürfen nicht alle in die Tausender.\n\nDie Tausender der besten Verteilungen: 5 + 6 + 8 = 19.\n\nBasis (nur die ersten 9 Würfe, Ziel 2000):\nA: zum Beispiel 729 + 413 + 860 = 2002 (Abstand 2)\nB: zum Beispiel 998 + 743 + 261 = 2002 (Abstand 2)"
    }
   ],
-  "material": "6 Zehnerwürfel (0 bis 9) und 1 großer Zehnerwürfel für die Tafel\nJe Kind 1 Zettel für die Reflexion\nTafelkreide in zwei Farben\nFür die Reserve: je Gruppe 9 Ziffernkarten von 1 bis 9",
+  "material": "6 Zehnerwürfel (0 bis 9) und 1 großer Zehnerwürfel für die Tafel\nJe Kind 1 Zettel für die Reflexion, je Gruppe 2 Blatt Karopapier für die Wurffolgen\nTafelkreide in zwei Farben\nFür die Reserve: je Gruppe 9 Ziffernkarten von 1 bis 9",
   "vorher": [
    {
     "t": "Zehnerwürfel besorgen oder Ziffernkarten von 0 bis 9 als Ziehstapel vorbereiten",
@@ -539,7 +539,7 @@
   },
   "dida": {
    "exemplar": "Das Spiel macht sichtbar, was das Verfahren sonst verdeckt: Dieselbe Ziffer wiegt je nach Stelle tausendfach verschieden. Überschlagen, abschätzen und Entscheidungen prüfen braucht man bei jeder Rechnung mit großen Zahlen.",
-   "gegenwart": "Viertklässler spielen Würfel- und Kartenspiele und rechnen Punkte zusammen. Ein Spiel, in dem Überlegen den Sieg beeinflusst, motiviert zum Addieren vieler großer Zahlen, ohne dass es sich wie ein Päckchen anfühlt.",
+   "gegenwart": "Viertklässler spielen Würfel- und Kartenspiele und rechnen Punkte zusammen. Weil hier Überlegen den Sieg mitentscheidet, addieren sie viele große Zahlen, um die eigene Setzentscheidung zu prüfen.",
    "zukunft": "Klasse 5 rechnet mit großen Zahlen und Dezimalzahlen, das Setzen nach Stellenwert bleibt. Auch das Abwägen unter Unsicherheit, hier mit Würfel, ist eine erste Begegnung mit Fragen der Wahrscheinlichkeit.",
    "struktur": "Die Summe setzt sich aus Tausendern, Hundertern, Zehnern und Einern zusammen, die sehr verschieden stark wirken. Die Tausender entscheiden grob, ob man nahe am Ziel ist, die übrigen Stellen füllen nach.",
    "zugang": "Eine gespielte Proberunde schafft ein gemeinsames Ergebnis, das manche sofort besser machen wollen. Die Frage nach der 9 wird am eigenen Abstand zum Ziel dringlich.",

@@ -141,7 +141,7 @@
      },
      {
       "typ": "frei",
-      "name": "grünes Tuch, Kartondeckel, 7 Bausteine"
+      "name": "1 grünes Tuch, 1 Kartondeckel, 7 Bausteine"
      }
     ],
     "kommentar": "Ohne Zählwörter wird das Festhalten selbst zum Problem, das die Kinder lösen."
@@ -165,13 +165,13 @@
     "kinder": "Ein Kind lässt die Schafe laufen, das andere legt die Steine.\nDie Schafe kommen heim, je Schaf wandert ein Stein aus der Schale.\nRufen: „Ein Stein bleibt übrig, ein Schaf fehlt!“ Suchen das versteckte Schaf und tauschen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Paar: Weidepapier, Kartondeckel als Stall, 7 oder 14 Bausteine, Schale, 20 Steine"
-     },
-     {
       "typ": "karten",
       "ref": "k2",
       "name": "Auftragskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar Weidepapier, Kartondeckel als Stall, 7 oder 14 Bausteine, Schale, 20 Steine"
      }
     ],
     "kommentar": "Stein und Schaf werden eins zu eins zugeordnet. So lässt sich Fehlendes finden, ohne eine Zahl zu kennen.",
@@ -249,16 +249,16 @@
     "kinder": "Rollen Knete und drücken mit dem Stäbchen für jedes Schaf eine Kerbe, die fünfte quer.\nTauschen die Kerbhölzer und lesen: „Ein Päckchen und zwei.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Kind etwas Knete, 1 flaches Holzstäbchen, die eigene Herde"
-     },
-     {
       "typ": "karten",
       "ref": "k4",
       "name": "Regelkarte Kerbholz"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind etwas Knete, 1 flaches Holzstäbchen, die eigene Herde"
      }
     ],
-    "kommentar": "Jede Kerbe gehört zu einem Schaf, das Kind hält also eine wirkliche Anzahl fest.",
+    "kommentar": "Jede Kerbe gehört zu einem Schaf, das Kind hält also eine wirkliche Anzahl fest. Die Lücke nach jedem Päckchen macht die Fünf auch beim Ablesen durch ein anderes Kind sichtbar.",
     "teile": [
      {
       "n": "Basis",
@@ -301,6 +301,10 @@
       "typ": "karten",
       "ref": "k5",
       "name": "Uhr mit römischen Zeichen"
+     },
+     {
+      "typ": "frei",
+      "name": "die Kerbhölzer der Kinder"
      }
     ],
     "kommentar": "Der Ausblick zeigt, dass Menschen wirklich so dachten. Römische Schreibregeln werden nicht gelernt."
@@ -311,6 +315,10 @@
    {
     "t": "Steine sammeln und Herden zu 7 oder 14 Bausteinen in Beutel packen",
     "tage": 2
+   },
+   {
+    "t": "Bei der Knete Allergien klären, sonst glutenfreie Knete besorgen",
+    "tage": 3
    },
    {
     "t": "Ein Kerbholz aus Knete probeweise ritzen: Die Querkerbe muss gut zu sehen sein",
@@ -343,7 +351,7 @@
      },
      {
       "v": "Augen zu",
-      "bild": "zeichen:warten",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 130 80' width='130' height='80'%3E%3Cpath d='M10 40Q35 65 60 40M70 40Q95 65 120 40M20 50L15 62M35 53V67M50 50L55 62M80 50L75 62M95 53V67M110 50L115 62' fill='none' stroke='black' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E",
       "r": ""
      },
      {
@@ -462,13 +470,47 @@
    "er": [],
    "erT": ""
   },
-  "notizen": "Didaktischer Schwerpunkt\n– Erst eins zu eins festhalten, dann in Fünfern ordnen. Beides geht ohne Ziffern.\n– Römische Zeichen sind nur Ausblick. Die Kinder lernen keine.\nErwartetes beim Blitzblick\n– Beide Bilder zeigen 9 Kerben. Das geordnete ist eine Fünf (vier und quer) und vier.\nQuerkerbe\n– Sie zählt selbst als fünftes Schaf. Deshalb beim Ritzen „quer“ als fünftes Wort mitsprechen.\nDifferenzierung\n– Basis: 7 Schafe, Finger auf jedes Schaf. Erweitert: 14 Schafe, eigenes Zeichen für zwei Päckchen.\n– Alle sind Hirtin, legen Steine und ritzen ein Kerbholz.\nSicherheit\n– Steine bleiben auf dem Tisch, nichts in den Mund. Keine Messer, nur stumpfe Stäbchen. Hände nach dem Kneten waschen.\nFrühe Kinder\n– Noch eine Runde mit zwei fehlenden Schafen oder ein Kerbholz für die Herde des Nachbarkindes.\nWenn die Zeit knapp wird\n– Jedes Kind ritzt nur ein Päckchen und zwei. Das Uhrenbild nur kurz zeigen.",
+  "notizen": "Plan B\n– Ohne Knete ritzen die Kinder nicht, sondern legen Kerben mit Holzstäbchen.\n– Wird die Zeit knapp, ritzt jedes Kind nur ein Päckchen und zwei, die Uhr wird nur kurz gezeigt.\nErwartete Ergebnisse\n– Beide Kerbbilder zeigen 9 Kerben: ungeordnet und als eine Fünf mit vier.\nSicherheit\n– Steine bleiben auf dem Tisch, nichts in den Mund. Keine Messer. Hände nach dem Kneten waschen. Salzteig oder Knete mit Weizen bei Allergie ersetzen.\nOrganisation\n– Die Querkerbe zählt als fünftes Schaf, beim Ritzen als fünftes Wort „quer“ sprechen.\n– Frühe Paare spielen eine Runde mit zwei fehlenden Schafen.",
   "ziele": [
    "Der Schüler kann beim Hinauslaufen der Schafe genau für jedes Schaf einen Stein hinlegen.",
    "Der Schüler kann mit den Steinen am Abend handelnd prüfen, ob alle Schafe zurück sind.",
    "Der Schüler kann auf dem eigenen Kerbholz ordentlich eine Anzahl in Fünferbündeln darstellen.",
    "Der Schüler kann beim Blick auf zwei Kerbbilder mit eigenen Worten begründen, warum man Fünferbündel schneller sieht."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kerben für die Ohren",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Jetzt sind eure Augen zu. Ich klatsche für jedes Schaf einmal. Legt bei jedem Klatscher leise einen Stein hin. Danach macht ihr für jeden Stein eine Kerbe.“\nKlatscht zuerst 6-mal, dann 8-mal, sehr langsam und mit einer Pause nach dem fünften Klatscher.\nDann klatschen die Kinder einander etwas vor.",
+   "kinder": "Hören mit geschlossenen Augen, legen für jeden Klatscher leise einen Stein hin.\nKerben danach Stein für Stein, die fünfte quer.\nVergleichen: „Ein Päckchen und eins.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Kind die Knete, das Stäbchen und 10 Steine"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Kerbhölzer früh fertig sind. Klatscher kann man nicht liegen sehen, darum braucht jeder sofort ein Zeichen, das bleibt."
+  },
+  "dida": {
+   "exemplar": "Die Hirtin steht für die älteste Aufgabe einer Zahl: eine Menge festhalten, damit man sie später wiederfindet. Stein, Kerbe und Päckchen sind drei Stufen davon. Wer sie erlebt hat, weiß, wozu Zahlzeichen da sind, bevor er viele davon lernt.",
+   "gegenwart": "Erstklässler merken sich, ob alle Figuren in der Kiste sind oder ob beim Spiel jemand fehlt. Striche machen manche beim Punktezählen. Das Problem, etwas nicht mehr zu sehen und trotzdem prüfen zu wollen, ist ihnen vertraut.",
+   "zukunft": "Eins-zu-eins zuordnen trägt jedes Zählen. Die Fünferpäckchen bereiten das Rechnen mit der Fünf, die Strichliste und das Bündeln zu Zehnern vor. Am Ende der Schuleingangsphase lösen Ziffern diese Zeichen ab.",
+   "struktur": "Zu jedem Schaf gehört genau ein Stein oder eine Kerbe. Bleibt ein Stein übrig, fehlt ein Schaf. Fünf Kerben, von denen die letzte quer liegt, bilden ein Zeichen, das man auf einen Blick erfasst, der Rest steht einzeln daneben.",
+   "zugang": "Die Geschichte nimmt den Kindern Zahlwörter und Ziffern weg und lässt nur die Frage, ob alle zurück sind. Schafe aus Bausteinen verschwinden wirklich aus dem Blick, so wird das Festhalten nötig.",
+   "reduktion": "Festgehalten werden höchstens 14 Schafe, und nur die Fünf wird als Bündel eingeführt. Römische und andere Zahlzeichen werden nicht gelernt, die Uhr zeigt nur, dass auch früher Striche benutzt wurden. Ob Menschen genau so Schafe gezählt haben, bleibt offen: Lilo ist erfunden.",
+   "methodik": "Steine kommen vor Kerben, weil man sie zurücknehmen und so das Fehlende finden kann. Der kurze Blick auf zwei Bilder verhindert das Abzählen und macht den Vorteil der Fünf spürbar. Erst danach ritzt jedes Kind selbst, denn nun hat die Querkerbe einen Grund. Knete verzeiht Fehler und braucht kein Messer.",
+   "diff": "Alle hüten eine Herde, prüfen mit Steinen und machen ein Kerbholz. Basis hat 7 Schafe und zeigt beim Zuordnen auf jedes einzelne. Erweitert hat 14 Schafe, darf drei verlieren und erfindet ein Zeichen für zwei Päckchen. Die große Herde bekommt, wer beim Einstieg selbst eins-zu-eins vorgeschlagen hat.",
+   "schwierig": "Beim Heimkommen wandern zwei Steine für ein Schaf: die Schafe einzeln durch ein Tor aus zwei Fingern laufen lassen. Die Querkerbe wird nicht mitgerechnet: fünf Schafe neben die fünf Kerben stellen. Ein Kind ritzt Kerben ohne Schafe: bei jeder Kerbe ein Schaf vom Stall auf die Weide schieben."
+  }
  },
  "blaetter": []
 }

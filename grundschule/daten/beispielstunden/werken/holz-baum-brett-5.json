@@ -115,21 +115,21 @@
     ],
     "ort": "Halbkreis",
     "methoden": [
-     "Stummer Impuls",
+     "Vormachen",
      "Brainstorming"
     ],
     "tz": [
      2
     ],
-    "lehrer": "Zeigt ein Furnierblatt und legt eine Sperrholzplatte daneben. Setzt eine Schutzbrille auf, biegt das Furnier langsam quer zu den Fasern und dann längs, bis es reißt.\nFragt: „Wo ist es gerissen? Wohin laufen die Linien im Holz?“\nStellt die Frage: „Wie macht man aus dünnen, leicht reißenden Blättern eine feste Platte?“\nSammelt Ideen an der Tafel.",
-    "kinder": "Beschreiben: „Es reißt entlang der Linien.“\nSchlagen vor: „Zwei übereinander“, „dicker machen“, „quer legen“, „leimen“.",
+    "lehrer": "Zeigt zwei gleiche Furnierblätter und legt eine Sperrholzplatte daneben. Setzt eine Schutzbrille auf.\nKnickt das erste Blatt entlang der Linien im Holz: Es bricht sofort. Versucht das zweite quer zu den Linien zu knicken: Es biegt sich weit.\nFragt: „Wo ist es gebrochen? Wohin laufen die Linien im Holz?“\nStellt die Frage der Stunde: „Wie macht man aus dünnen Blättern, die leicht brechen, eine feste Platte?“\nSammelt Ideen an der Tafel.",
+    "kinder": "Beschreiben: „Es bricht entlang der Linien.“\nSchlagen vor: „Zwei übereinander“, „dicker machen“, „quer legen“, „leimen“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Furnierblatt, Sperrholzplatte, Schutzbrille"
+      "name": "2 Furnierblätter, 1 Sperrholzplatte, Schutzbrille"
      }
     ],
-    "kommentar": "Der Riss entlang der Fasern ist der Ausgangspunkt. Die Ideen der Kinder sind die Vermutungen, die gleich geprüft werden."
+    "kommentar": "Dasselbe Blatt ist in einer Richtung schwach und in der anderen nicht. Die Ideen der Kinder sind Vermutungen, die gleich geprüft werden."
    },
    {
     "phase": "Die Kante verrät es",
@@ -147,11 +147,11 @@
      4
     ],
     "lehrer": "Gibt je Paar ein Stück Sperrholz und eine Lupe: „Zählt die Schichten. Wohin laufen die Fasern in jeder Schicht?“\nLässt das Paar mit dem Nachbarpaar vergleichen.\nZeichnet die Antwort an die Tafel und führt „Furnier“ und „Sperrholz“ ein.",
-    "kinder": "Zählen drei oder fünf Schichten.\nBeschreiben: „In der Mitte sieht man Punkte, außen Striche.“\nErkennen, dass die Schichten sich abwechseln.",
+    "kinder": "Zählen drei oder fünf Schichten.\nBeschreiben: „Eine Schicht sieht gestreift aus, die nächste dunkel und gepunktet.“\nVergleichen mit dem Nachbarpaar und stellen fest: Die Schichten wechseln sich ab.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar Sperrholzstück und Lupe"
+      "name": "je Paar 1 Sperrholzstück und 1 Lupe"
      },
      {
       "typ": "karten",
@@ -159,7 +159,7 @@
       "name": "Tafelbild Sperrholz"
      }
     ],
-    "kommentar": "An der Kante sieht man das Hirnholz als Punkte. Das verrät die gedrehte Lage, ohne sie zu zerlegen."
+    "kommentar": "An der Kante sieht man quer geschnittene Fasern als Punkte. Das verrät die gedrehte Lage, ohne die Platte zu zerlegen."
    },
    {
     "phase": "Vermuten und messen",
@@ -176,8 +176,8 @@
      1,
      2
     ],
-    "lehrer": "Zeigt den Aufbau: zwei Bücher mit 15 cm Abstand, Streifen als Brücke, Lineal senkrecht dahinter, 200-g-Gewicht in die Mitte.\nLässt erst vermuten, dann messen.\nGeht herum: „Ist der Abstand bei allen Streifen gleich? Lest ihr an derselben Kante ab?“\nSammelt die Werte von B quer und A quer an der Tafel.",
-    "kinder": "Verteilen die Ämter: legen, ablesen, schreiben, Gewicht reichen.\nLesen die Höhe ohne und mit Gewicht ab und ziehen ab.\nVergleichen die vier Werte und begründen den Unterschied.",
+    "lehrer": "Zeigt den Aufbau: zwei Bücher mit 15 cm Abstand, Streifen als Brücke, Lineal senkrecht dahinter, 200-g-Gewicht in die Mitte.\nErklärt am Blatt die Namen A und B, längs und quer.\nLässt erst vermuten, dann messen.\nGeht herum: „Liegt jeder Streifen gleich weit auf? Lest ihr an derselben Kante ab?“\nSammelt die Werte von A quer und B quer an der Tafel.",
+    "kinder": "Vermuten und begründen.\nJedes Kind übernimmt einen der vier Streifen: auflegen, Höhe ohne und mit Gewicht ablesen. Die anderen halten die Bücher fest, prüfen die Ablesung und schreiben mit.\nZiehen die Höhen voneinander ab.\nVergleichen die vier Werte und begründen den Unterschied zwischen A quer und B quer.",
     "medien": [
      {
       "typ": "blatt",
@@ -224,15 +224,15 @@
     "tz": [
      3
     ],
-    "lehrer": "Macht vor: dünn Leim bis zum Rand auftragen, Stück auflegen, Faserrichtung prüfen, noch eine Schicht. Päckchen A: alle gleich. Päckchen B: Mitte quer.\nSagt: „Nur eine dünne Schicht Leim. Viel Leim macht das Holz wellig.“\nStapelt die Päckchen mit Backpapier dazwischen, legt oben und unten ein Brett an und spannt mit Zwingen.",
-    "kinder": "Legen jedes Stück erst trocken in die richtige Richtung.\nEin Kind hält, das andere leimt, beim zweiten Päckchen wird gewechselt.\nSchreiben A oder B und die Namen auf und bringen die Päckchen zum Pressplatz.",
+    "lehrer": "Macht vor: Leim dünn bis zum Rand auftragen, Stück auflegen, Richtung prüfen, noch eine Schicht. Päckchen A: alle gleich. Päckchen B: Mitte quer.\nSagt: „Nur eine dünne Schicht Leim. Viel Leim macht das Holz wellig.“\nStapelt die fertigen Päckchen mit Backpapier dazwischen, legt oben und unten ein Brett an und spannt mit Zwingen.\nLässt drei Minuten vor Schluss Spachtel abwischen und Tische säubern.",
+    "kinder": "Legen jedes Stück erst trocken in die richtige Richtung.\nEin Kind hält, das andere leimt, beim zweiten Päckchen wird gewechselt.\nSchreiben A oder B und die Namen auf das Backpapier und bringen die Päckchen zum Pressplatz.\nWischen Spachtel ab und waschen die Hände.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar 6 Furnierstücke 10 × 10 cm, Holzleim, Spachtel, Backpapier; Bretter und Zwingen"
+      "name": "je Paar 6 Furnierstücke 10 × 10 cm, Holzleim, Spachtel, Backpapier; Bretter und Zwingen am Pressplatz"
      }
     ],
-    "kommentar": "Erst trocken legen, dann leimen: So bleibt Zeit, die Richtung zu prüfen. Das eigene Sperrholz wird morgen mit dem Messen verglichen.",
+    "kommentar": "Erst trocken legen, dann leimen: So bleibt Zeit, die Richtung zu prüfen. Die Kinder setzen das Ergebnis ihrer Messung sofort in eine Bauentscheidung um.",
     "auftrag": [
      "18 Minuten",
      "Leimt Päckchen A und Päckchen B.",
@@ -249,7 +249,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Zusätzlich eine Probe mit fünf Schichten planen: erst auf dem Blattrand die Richtungen zeichnen, begründen, warum oben und unten gleich laufen, dann leimen."
+      "t": "Zusätzlich eine Probe mit fünf Schichten planen (Aufgabe 6): erst die Richtungen aufzeichnen, begründen, warum oben und unten gleich laufen, dann leimen."
      }
     ]
    },
@@ -268,20 +268,28 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt je Tisch die drei Vergleichsstücke mit Nummern 1 bis 3 aus.\nSagt: „Schaut auf die Kante. Wozu passt jedes Material? Regal, Spielzeug zum Aussägen, Möbelplatte?“",
-    "kinder": "Betrachten die Kanten, ordnen die Wörter in die Tabelle und zeichnen die Fasern in die drei Schichten.\nVergleichen im Paar und nennen eine Verwendung.",
+    "lehrer": "Legt je Tisch die drei Vergleichsstücke mit den Nummern 1 bis 3 aus.\nSagt: „Schaut auf Fläche und Kante. Schreibt zu jeder Nummer den Werkstoff und woran ihr ihn erkennt.“\nFragt dann: „Wozu passt jedes Material?“",
+    "kinder": "Betrachten Fläche und Kante, ordnen die drei Wörter den Nummern zu und schreiben ein Merkmal auf.\nVergleichen im Paar und nennen eine Verwendung.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1",
-      "name": "Forscherblatt Sperrholz"
+      "ref": "b1"
      },
      {
       "typ": "frei",
-      "name": "je Tisch 3 nummerierte Stücke: Vollholz, Sperrholz, Spanplatte"
+      "name": "je Tisch 3 nummerierte Stücke: Spanplatte, Vollholz, Sperrholz"
      }
     ],
-    "kommentar": "Das Sortieren überträgt das Kantenmerkmal auf drei Werkstoffe."
+    "kommentar": "Die Kinder entscheiden am echten Stück und müssen ihr Merkmal selbst benennen, statt Wörter in vorgegebene Beschreibungen einzusetzen.",
+    "auftrag": [
+     "10 Minuten",
+     "Bestimmt die drei Stücke und schreibt auf, woran ihr sie erkennt.",
+     "Erst allein, dann zu zweit",
+     "Wörter auf dem Blatt, Lupe",
+     "Fertig, wenn alle drei Zeilen ausgefüllt sind.",
+     "Vergleich mit dem Nachbarkind",
+     "Aufgaben 4 und 5 auf dem Forscherblatt"
+    ]
    },
    {
     "phase": "Reflexion: Warum über Kreuz?",
@@ -297,19 +305,19 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt ein zerrissenes Blatt Furnier und eine Sperrholzplatte.\nFragt: „Was passiert, wenn man nur gleich liegende Schichten leimt?“\nLässt je Kind einen Satz auf einen Zettel schreiben: „Sperrholz ist fest, weil …“\nSagt: „Morgen nehmen wir eure Päckchen aus der Presse und biegen sie.“",
-    "kinder": "Antworten: „Dann reißt es immer noch entlang der Linien.“\nSchreiben ihren Satz und legen den Zettel ab.",
+    "lehrer": "Zeigt das gebrochene Furnierblatt und die Sperrholzplatte: „Was antwortet ihr jetzt auf die Frage vom Anfang?“\nLässt jedes Kind einen Satz auf einen Zettel schreiben: „Sperrholz ist fest, weil …“\nLiest zwei Zettel vor und lässt prüfen, ob die Faserrichtung vorkommt.\nSagt: „Wenn der Leim trocken ist, biegen wir eure Päckchen.“",
+    "kinder": "Schreiben ihren Satz.\nPrüfen die vorgelesenen Sätze: „Da fehlt, dass die Mitte quer liegt.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Furnier, Sperrholzplatte, Zettel"
+      "name": "1 gebrochenes Furnierblatt, 1 Sperrholzplatte, 24 Zettel"
      }
     ],
-    "kommentar": "Der Satz zeigt, wer die Ursache mit den Richtungen verbindet. Die Päckchen liefern morgen die Probe."
+    "kommentar": "Der Satz zeigt, wer die Ursache mit den Richtungen verbindet. Die gepressten Päckchen liefern später die Probe."
    }
   ],
-  "material": "Je Gruppe (6): 4 Probestreifen 5 × 20 cm (A längs, A quer, B längs, B quer), 2 gleich hohe Bücher, Lineal, 200-g-Gewicht, 4 Schutzbrillen, Bleistift\nJe Paar: 6 Furnierstücke 10 × 10 cm (Erweitert 11), Holzleim, Spachtel, Backpapier, Lupe, Sperrholzstück\nJe Tisch: nummerierte Stücke 1 Spanplatte, 2 Vollholz, 3 Sperrholz\nLehrkraft: Furnierblätter, Sperrholzplatte, Schutzbrille, Bretter und Schraubzwingen, Zettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Über Kreuz liegende Schichten nehmen dem Holz seine schwache Richtung.\n– Längs zur Faser sind A und B ähnlich fest, A kann sogar etwas steifer sein. Entscheidend ist der Vergleich quer. Das offen ansprechen.\n– Bei fünf Schichten sind oben und unten gleich. Darum bleibt die Platte eher gerade.\nDifferenzierung\n– Basis: Faserpfeile auf den Stücken, Rechnung in der Gruppe.\n– Erweitert: Differenz selbst rechnen, zweite Messung, Fünf-Schichten-Probe.\n– Alle messen und leimen selbst.\nSicherheit\n– Furnier splittert: Beim Biegen bis zum Bruch Schutzbrille, nur langsam und vom Gesicht weg.\n– Zwingen setzt die Lehrkraft fest. Leim von der Haut sofort abwaschen.\nWenn die Zeit knapp wird\n– Sortieren als Hausaufgabe, die Reflexion bleibt.\nPlan B\n– Zeigt sich kaum ein Unterschied, ein zweites Gewicht auflegen oder die Spannweite auf 17 cm vergrößern.",
+  "material": "6 Gruppen, je: 4 Probestreifen 5 × 20 cm (A längs, A quer, B längs, B quer), 2 gleich hohe Bücher, 1 Lineal, 1 Gewicht 200 g, 4 Schutzbrillen\nJe Paar: 6 Furnierstücke 10 × 10 cm (Erweitert 11), Holzleim lösemittelfrei, 1 Spachtel, Backpapier, 1 Lupe, 1 Stück Sperrholz\nJe Tisch: 3 nummerierte Stücke (1 Spanplatte, 2 Vollholz, 3 Sperrholz)\nLehrkraft: 2 Furnierblätter, 1 Sperrholzplatte, Schutzbrille, Bretter und Schraubzwingen, 24 Zettel",
+  "notizen": "Sicherheit\n– Furnier splittert: beim Knicken und Messen Schutzbrille, langsam und vom Gesicht weg.\n– Die Zwingen setzt die Lehrkraft fest. Leim von der Haut sofort abwaschen.\nErwartete Ergebnisse\n– A quer biegt sich am weitesten, B quer deutlich weniger.\n– Längs biegen sich A und B fast gar nicht, A kann sogar etwas steifer sein. Offen ansprechen: Gekreuzt heißt nicht in jeder Richtung stärker, sondern in keiner Richtung schwach.\nOrganisation\n– Päckchen mindestens über Nacht gepresst lassen.\nPlan B\n– Kaum Unterschied: zweites Gewicht auflegen oder Abstand auf 17 cm vergrößern.\n– Zeit knapp: nur Päckchen B leimen, Päckchen A leimt die Lehrkraft als Vergleich.",
   "sachanalyse": "Sperrholz\n– Furniersperrholz besteht aus mehreren Schichten Schälfurnier, jede um 90° zur nächsten gedreht [[urwfho]]\n– Eine Schälfurnierschicht ist etwa 3 mm dick [[urwfho]]\n– Für den Werkunterricht zählen vor allem Schnittholz und Furniersperrholz [[urwfho]]\nAndere Holzwerkstoffe\n– Spanplatten bestehen aus kleinen, ungerichteten Spänen, OSB aus langen, ausgerichteten [[urwfho]]\n– Faserplatten wie MDF und HDF werden aus einzelnen Fasern hergestellt [[urwfho]]\n– Vollholz ist das aus dem Stamm gesägte Holz [[urwfho]]\n– Reste wie Rinde, Späne und Sägemehl landen zum Beispiel in Spanplatten [[wb 39]]\nSicherheit und Werkstoff\n– OSB eignet sich im Unterricht weniger, weil die Schnittkanten rau sind und Splitter drohen [[urwfho]]\n– Nässe lässt Holz quellen, Trocknen lässt es schrumpfen [[wb 20]]",
   "lernvoraussetzungen": "Die Kinder haben Holz angefasst und kennen Leim. Sie können mit dem Lineal in mm messen oder lernen es hier kurz. Faserrichtung ist für viele neu.",
   "lv": {
@@ -374,15 +382,15 @@
   ],
   "vorher": [
    {
-    "t": "Probestreifen aus 3 Lagen Furnier (etwa 0,6 mm je Lage) leimen: A alle gleich, B Mitte quer. Unter Gewicht trocknen, dann längs und quer zur Außenfaser zuschneiden.",
-    "tage": 4
+    "t": "Probestreifen aus je 3 Lagen Furnier (etwa 0,6 mm je Lage) leimen: A alle gleich, B Mitte quer. Unter Gewicht trocknen, dann längs und quer zur Außenfaser zuschneiden.",
+    "tage": 7
    },
    {
-    "t": "Messung selbst ausprobieren: A quer muss sich mit 200 g deutlich (mindestens 3 mm) weiter biegen als B quer. Sonst schwerer belasten.",
-    "tage": 2
+    "t": "Messung ausprobieren: A quer muss sich mindestens 3 mm weiter biegen als B quer und darf nicht brechen. Bricht er, für alle 100 g nehmen, sonst bei kleinem Unterschied schwerer belasten.",
+    "tage": 3
    },
    {
-    "t": "Furnierstücke zuschneiden, für die Basis Faserpfeile aufmalen",
+    "t": "Furnierstücke zuschneiden, für die Basis Faserpfeile aufmalen, Vergleichsstücke unten nummerieren",
     "tage": 1
    },
    {
@@ -396,8 +404,63 @@
     "name": "Tafelbild Sperrholz",
     "art": "text",
     "text": "Sperrholz\nSchicht 1: Fasern ↔\nSchicht 2: Fasern ↕\nSchicht 3: Fasern ↔\nJede Schicht ist um 90° gedreht."
+   },
+   {
+    "id": "k3",
+    "name": "Figurkarten Vollholz und Sperrholz",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Vollholz",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20130%22%20width%3D%22200%22%20height%3D%22130%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%3E%3Cdefs%3E%3CclipPath%20id%3D%22t%22%3E%3Cpath%20d%3D%22M58%20126V72L96%2018L92%206L98%204L104%2012L124%2024L118%2034L103%2028L78%2072H146L156%20100L150%20102L142%2086V126H134V94H66V126Z%22/%3E%3C/clipPath%3E%3C/defs%3E%3Cpath%20d%3D%22M58%20126V72L96%2018L92%206L98%204L104%2012L124%2024L118%2034L103%2028L78%2072H146L156%20100L150%20102L142%2086V126H134V94H66V126Z%22%20fill%3D%22%23f3d9a4%22/%3E%3Cg%20clip-path%3D%22url%28%23t%29%22%20stroke%3D%22%239c6b30%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M0%2010H200%22/%3E%3Cpath%20d%3D%22M0%2018H200%22/%3E%3Cpath%20d%3D%22M0%2026H200%22/%3E%3Cpath%20d%3D%22M0%2034H200%22/%3E%3Cpath%20d%3D%22M0%2042H200%22/%3E%3Cpath%20d%3D%22M0%2050H200%22/%3E%3Cpath%20d%3D%22M0%2058H200%22/%3E%3Cpath%20d%3D%22M0%2066H200%22/%3E%3Cpath%20d%3D%22M0%2074H200%22/%3E%3Cpath%20d%3D%22M0%2082H200%22/%3E%3Cpath%20d%3D%22M0%2090H200%22/%3E%3Cpath%20d%3D%22M0%2098H200%22/%3E%3Cpath%20d%3D%22M0%20106H200%22/%3E%3Cpath%20d%3D%22M0%20114H200%22/%3E%3Cpath%20d%3D%22M0%20122H200%22/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Sperrholz",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20130%22%20width%3D%22200%22%20height%3D%22130%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%3E%3Cdefs%3E%3CclipPath%20id%3D%22t%22%3E%3Cpath%20d%3D%22M58%20126V72L96%2018L92%206L98%204L104%2012L124%2024L118%2034L103%2028L78%2072H146L156%20100L150%20102L142%2086V126H134V94H66V126Z%22/%3E%3C/clipPath%3E%3C/defs%3E%3Cpath%20d%3D%22M58%20126V72L96%2018L92%206L98%204L104%2012L124%2024L118%2034L103%2028L78%2072H146L156%20100L150%20102L142%2086V126H134V94H66V126Z%22%20fill%3D%22%23f3d9a4%22/%3E%3Cg%20clip-path%3D%22url%28%23t%29%22%20stroke%3D%22%239c6b30%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M0%2010H200%22/%3E%3Cpath%20d%3D%22M0%2018H200%22/%3E%3Cpath%20d%3D%22M0%2026H200%22/%3E%3Cpath%20d%3D%22M0%2034H200%22/%3E%3Cpath%20d%3D%22M0%2042H200%22/%3E%3Cpath%20d%3D%22M0%2050H200%22/%3E%3Cpath%20d%3D%22M0%2058H200%22/%3E%3Cpath%20d%3D%22M0%2066H200%22/%3E%3Cpath%20d%3D%22M0%2074H200%22/%3E%3Cpath%20d%3D%22M0%2082H200%22/%3E%3Cpath%20d%3D%22M0%2090H200%22/%3E%3Cpath%20d%3D%22M0%2098H200%22/%3E%3Cpath%20d%3D%22M0%20106H200%22/%3E%3Cpath%20d%3D%22M0%20114H200%22/%3E%3Cpath%20d%3D%22M0%20122H200%22/%3E%3Cpath%20d%3D%22M34%200V130%22/%3E%3Cpath%20d%3D%22M42%200V130%22/%3E%3Cpath%20d%3D%22M50%200V130%22/%3E%3Cpath%20d%3D%22M58%200V130%22/%3E%3Cpath%20d%3D%22M66%200V130%22/%3E%3Cpath%20d%3D%22M74%200V130%22/%3E%3Cpath%20d%3D%22M82%200V130%22/%3E%3Cpath%20d%3D%22M90%200V130%22/%3E%3Cpath%20d%3D%22M98%200V130%22/%3E%3Cpath%20d%3D%22M106%200V130%22/%3E%3Cpath%20d%3D%22M114%200V130%22/%3E%3Cpath%20d%3D%22M122%200V130%22/%3E%3Cpath%20d%3D%22M130%200V130%22/%3E%3Cpath%20d%3D%22M138%200V130%22/%3E%3Cpath%20d%3D%22M146%200V130%22/%3E%3Cpath%20d%3D%22M154%200V130%22/%3E%3Cpath%20d%3D%22M162%200V130%22/%3E%3C/g%3E%3C/svg%3E"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo bricht die Giraffe?",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar die zwei Figurkarten: „Beide Figuren sollen ausgesägt werden. Die eine ist aus Vollholz, die andere aus Sperrholz. Kreuzt an, wo eine leicht brechen könnte.“\nFragt: „Warum gerade dort?“",
+   "kinder": "Zeigen auf Hals und Beine der Vollholzfigur: „Da laufen die Linien quer durch, dort bricht sie.“\nVergleichen mit der Sperrholzfigur: „Hier hält immer eine Schicht dagegen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Figurkarten Vollholz und Sperrholz"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Faserrichtung auf eine Form an, die sie selbst aussägen könnten, und begründen die Materialwahl. Sinnvoll, wenn die Leimpäckchen ohne Verzug im Pressplatz liegen."
+  },
+  "dida": {
+   "exemplar": "Sperrholz steht für Werkstoffe, die eine Schwäche des Ausgangsmaterials durch ihren Aufbau ausgleichen. An drei dünnen Schichten lässt sich das vollständig nachbauen und nachmessen.",
+   "gegenwart": "Schubladenböden, Laubsägefiguren, Kisten und viele Spielzeuge bestehen aus Sperrholz. Die Streifen an der Kante haben manche schon gesehen, aber selten als Schichten gedeutet.",
+   "zukunft": "Beim Sägen mit der Laubsäge arbeiten die Kinder mit Sperrholz und müssen wissen, warum schmale Teile daran weniger leicht brechen als an Vollholz. Die Frage, wie Anordnung ein Material fester macht, kehrt bei Wellpappe und beim Bauen mit Streben wieder.",
+   "struktur": "Holz hat eine Richtung: Entlang der Fasern trennt es sich leicht, quer zu ihnen hält es viel aus. Werden Schichten um 90 Grad gedreht verleimt, übernimmt immer eine die Last, bei der die andere nachgibt. Leim und Pressdruck sorgen dafür, dass die Schichten nicht einzeln arbeiten.",
+   "zugang": "Ein Blatt Furnier bricht in einer Richtung beim ersten Versuch, in der anderen biegt es sich weit. Das widerspricht dem, was die Kinder von einem Blatt Papier erwarten, und führt zur Frage nach der festen Platte.",
+   "reduktion": "Verglichen werden nur zwei Aufbauten mit drei Schichten. Biegesteifigkeit, Leimarten und die Herstellung im Werk bleiben weg. Gesagt wird „biegt sich weniger durch“, nicht „ist stärker“, weil längs zur Faser das ungekreuzte Päckchen durchaus gleich gut oder besser abschneiden kann.",
+   "methodik": "Nach Riss und Kante wird gemessen, bevor die Kinder selbst leimen: Die Zahlen begründen, warum die Mitte gedreht werden muss. Mit fertig gepressten Probestreifen ist der Befund in derselben Stunde möglich, die eigenen Päckchen brauchen erst die Nacht. Das Sortieren am Ende trägt das Kantenmerkmal auf Vollholz und Spanplatte.",
+   "diff": "Alle messen, leimen und bestimmen die drei Stücke. Basis hat Faserpfeile auf den Furnierstücken und rechnet die Differenz in der Gruppe. Erweitert rechnet allein, misst zur Kontrolle doppelt und plant fünf Schichten. Wer beim trockenen Legen die Mitte falsch dreht, bekommt die Stücke mit Pfeilen.",
+   "schwierig": "Die Streifen sind schon krumm: die Höhe ohne Gewicht trotzdem ablesen, gezählt wird nur der Unterschied. Längs und quer werden verwechselt: auf den Streifen zeigen und fragen, ob die Linien von Buch zu Buch laufen. „Fester, weil mehr Leim“: die beiden Päckchen vergleichen, die gleich viel Leim haben."
+  }
  },
  "blaetter": [
   {
@@ -489,38 +552,38 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Ordne die Wörter in die erste Spalte: Sperrholz, Spanplatte, Vollholz.",
-     "loesung": "Von oben: Spanplatte, Vollholz, Sperrholz.",
+     "anw": "Bestimme die Stücke 1, 2 und 3: Sperrholz, Spanplatte oder Vollholz? Woran erkennst du sie?",
+     "loesung": "1 Spanplatte, 2 Vollholz, 3 Sperrholz.",
      "z": 0
     },
     {
      "typ": "tabelle",
      "zellen": [
       [
+       "Stück",
        "Werkstoff",
-       "So sieht die Kante aus",
-       "Daraus wird er gemacht"
+       "Daran erkenne ich ihn"
       ],
       [
+       "1",
        "[Spanplatte]",
-       "viele kleine Stücke",
-       "Späne und Leim"
+       "[viele kleine Stücke]"
       ],
       [
+       "2",
        "[Vollholz]",
-       "durchgehend, mit Jahresringen",
-       "aus dem Stamm gesägt"
+       "[Jahresringe]"
       ],
       [
+       "3",
        "[Sperrholz]",
-       "mehrere Schichten",
-       "dünne Holzblätter, über Kreuz"
+       "[Schichten]"
       ]
      ],
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 9
+     "zh": 12
     },
     {
      "typ": "aufgabe",

@@ -156,8 +156,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Liest die Geschichte von Toni vor und macht nach jeder Station kurz Pause.\nFragt nur: „Wie viele Mal hat sich Tonis Stimmung geändert?“\nStellt die Gefühlswörter an die Tafel.",
-    "kinder": "Hören zu und zählen an den Fingern.\nAntworten: „Fünf Mal.“\nSchauen sich die Gefühlswörter an und sagen, welche sie kennen.",
+    "lehrer": "Liest die Geschichte von Toni vor und macht nach jeder Station kurz Pause.\nFragt: „Zählt an den Fingern: Wie viele verschiedene Stimmungen hat Toni heute?“\nStellt die Gefühlswörter an die Tafel.",
+    "kinder": "Hören zu und zählen an den Fingern.\nAntworten, zum Beispiel: „Fünf.“ oder „Sechs, am Ende weiß Toni es nicht.“\nSchauen sich die Gefühlswörter an und sagen, welche sie kennen.",
     "medien": [
      {
       "typ": "karten",
@@ -391,7 +391,7 @@
   ],
   "sachanalyse": "Gefühle in der Pubertät\n– Stimmungen können schwanken, plötzliche Ausbrüche der Gefühle gehören dazu [[iqpu]]\n– Gesteuert werden die Veränderungen von Botenstoffen und Hormonen [[gbpu]]\n– Manche Kinder fragen sich, ob bei ihnen alles normal ist [[bioel]]\n– Der Beginn liegt im Schnitt bei Mädchen etwa mit 9 und bei Jungen etwa mit 11 Jahren, einzelne sind früher oder später dran [[iqpu]]\n– Pickel bekommen fast alle irgendwann [[iqak]]\nHilfe und Rahmen\n– Unter 116 111 erreichen Kinder die Nummer gegen Kummer, anonym und ohne Kosten [[ngk]]\n– Vor persönlichen Gesprächen werden Regeln vereinbart: zuhören, nicht auslachen, nichts weitererzählen [[bzgm29 11]]\n– Fragen ohne Namen lassen sich in eine Box werfen [[bzgm29 12]]",
   "material": "Regelblatt, 1 Seil (etwa 3 m), 5 Wäscheklammern, Magnete oder Klebeband, Tafel, Kreide, Zielscheibe, 1 Box für Fragen, Stifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Gefühle dürfen schnell wechseln, nicht jedes Verhalten ist in Ordnung, und es gibt Hilfen. Körperliche Veränderungen sind nicht Thema.\n– Gespielt wird nur Toni. Kein Kind muss über eigene Erlebnisse sprechen oder eine Rolle übernehmen, die es nicht will.\n– Erzählt ein Kind von Gewalt, Angst oder Selbstverletzung: ruhig zuhören, nicht versprechen, alles geheim zu halten, nach dem Schutzplan der Schule handeln.\nDifferenzierung\n– Basis: Haltung zeigen, Gefühlswort wählen, Bremse ausprobieren.\n– Erweitert: zweite Sicht, Satz, der nicht verletzt, Unterschied Gefühl und Verhalten erklären.\n– Alle bauen, deuten und schreiben ihre Karte.\nWenn die Zeit knapp wird\n– Bremsen nur in drei Gruppen zeigen, die anderen sagen ihre Bremse.\nOffene Fragen\n– Ungeklärte Fragen kommen in die Box und werden in einer späteren Stunde beantwortet.",
+  "notizen": "Plan B\n– Ein Kind will nicht spielen: Es wird Spielleitung und zählt die zehn Zählzeiten oder hält die Karte.\n– Die Zeit wird knapp: Bremsen nur in drei Gruppen zeigen, die anderen nennen ihre Bremse.\nErwartete Ergebnisse\n– Mehrere Gefühle passen oft zu einer Szene. Gefühl und Verhalten werden getrennt: Wut ist erlaubt, Schreien und Türknallen verletzen.\nSicherheit und Schutz\n– Gespielt wird nur Toni. Kein Kind muss eigene Erlebnisse erzählen. Jeder darf Stopp sagen.\n– Erzählt ein Kind von Gewalt, Angst oder Selbstverletzung: ruhig zuhören, nicht versprechen, alles geheim zu halten, nach dem Schutzplan handeln.\nOrganisation\n– Stühle vor den Standbildern zur Seite räumen.\n– Offene Fragen aus der Box in einer späteren Stunde beantworten.",
   "lernvoraussetzungen": "Die Kinder kennen Gefühlswörter wie froh, wütend und traurig, können eine kurze Geschichte verfolgen und in Gruppen etwas planen. Standbilder kennen manche aus dem Deutschunterricht.",
   "lv": {
    "vw": [
@@ -609,7 +609,7 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Mir hilft vielleicht: ☐ allein sein ☐ bewegen ☐ reden ☐ atmen\nAnderes: ______\nNummer gegen Kummer 116 111 (kostenlos, ohne Namen)",
+      "v": "Mir hilft vielleicht:\n☐ allein sein\n☐ mich bewegen\n☐ mit jemandem reden\n☐ langsam atmen\n☐ ______\nKummer-Telefon: 116 111",
       "r": "",
       "bild": "",
       "n": 24
@@ -623,7 +623,40 @@
    "Der Schüler kann an der Achterbahn an der Tafel mit einem Beispiel erklären, dass schnell wechselnde Gefühle normal sind, aber nicht jedes Verhalten in Ordnung ist.",
    "Der Schüler kann mit einer Bremsenkarte passend eine Hilfe für Toni im zweiten Standbild darstellen.",
    "Der Schüler kann verdeckt auf dem eigenen Zettel ehrlich und nur für sich etwas, das beim Aufgewühltsein helfen könnte, notieren."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Toni hilft Nele",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Erzählt: „Am nächsten Tag ist Nele sehr gereizt und schimpft auf Toni. Toni kennt das Gefühl. Was tut Toni?“\nSagt: „Spielt zu zweit einen kurzen Dialog: ein Satz von Nele, ein Satz von Toni.“\nFragt danach: „Was lässt Nele die Wahl?“",
+   "kinder": "Spielen zu zweit den Dialog.\nProbieren Sätze wie „Willst du reden oder erst allein sein?“\nZwei Paare spielen vor.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Bremsen schnell gezeigt sind. Der Seitenwechsel zeigt, dass dasselbe Gefühl auch die anderen trifft und dass man Hilfe anbietet, ohne sie aufzuzwingen."
+  },
+  "dida": {
+   "exemplar": "Tonis Tag steht für das Auf und Ab, das viele beim Älterwerden erleben: Ein kleiner Anlass löst ein großes Gefühl aus. An fünf Szenen lässt sich untersuchen, was ein Gefühl zeigt, was es auslöst und was man damit tun kann.",
+   "gegenwart": "Drittklässler kennen Streit um Handy oder Spielzeit, Scham wegen des Aussehens und Lachanfälle mit Freunden. Sie werden oft gefragt, warum sie „so komisch“ sind, und wissen dann keine Antwort.",
+   "zukunft": "Wer Gefühl und Verhalten trennt, kann später Konflikte klären und Hilfe suchen, bevor etwas eskaliert. Die Trennung und die Idee der Bremse tragen in den Stunden zur Pubertät und zur seelischen Gesundheit weiter.",
+   "struktur": "Ein Anlass, ein Gedanke, ein Gefühl und ein Verhalten folgen aufeinander. Der Körper verändert sich und Gefühle schwanken stärker, aber das Verhalten bleibt beeinflussbar. Bremsen setzen zwischen Gefühl und Handlung an.",
+   "zugang": "Im Standbild müssen die Kinder sich auf eine Haltung einigen und nicht bloß ein Wort sagen. Dass niemand von sich spielt, sondern immer Toni, macht es möglich, auch peinliche oder wütende Momente zu zeigen.",
+   "bildung": "Die Kinder erfahren, dass starke Gefühle weder Schande noch Ausrede sind. Sie erleben, dass sie selbst etwas tun können und dass auch die Menschen um sie herum von ihrem Verhalten betroffen sind.",
+   "reduktion": "Ausgewählt sind fünf Alltagsszenen und vier Bremsen. Körperliche Veränderungen und die Wirkung von Hormonen werden nur erwähnt, weil die Kinder sie an Toni nicht beobachten können. Seelische Krisen bleiben ausdrücklich außen vor und gehören in ein Gespräch unter vier Augen.",
+   "lernaufgabe": "„Baut ein Standbild: Was fühlt Toni, was denkt Toni? Zeigt dann, wie eine Bremse hilft.“ Die erste Hälfte verlangt, ein Gefühl aus einer Situation zu erschließen, die zweite, eine Hilfe zu erproben und auf andere Menschen zu achten.",
+   "methodik": "Erst gestalten, dann deuten, dann ordnen: Die Zuschauer raten das Gefühl, bevor die Gruppe es verrät, sodass mehrere Deutungen stehen bleiben. Die Achterbahn an der Tafel sammelt die Szenen in einem Bild. Eine Gesprächsrunde über eigene Gefühle wäre kürzer, würde aber Kinder unter Druck setzen.",
+   "diff": "Alle bauen ein Standbild, deuten andere und füllen die Hilfekarte. Basis zeigt eine Haltung und wählt ein Gefühlswort. Erweitert spielt eine zweite Figur und erfindet den Satz, der nicht verletzt. Wer beim Proben nur zuschaut, bekommt die Rolle der Spielleitung mit den Zählzeiten.",
+   "schwierig": "Die Gruppe albert im Standbild: an die Regel erinnern und zehn Zählzeiten still halten lassen. Kinder sagen „Wut ist verboten“: nach Tonis Gefühl und dann nach dem Türknallen fragen. Ein Kind erkennt sich in einer Szene wieder und wird still: nicht ansprechen, nach der Stunde ein Gespräch anbieten.",
+   "momente": "Beim Deuten zeigt sich, ob ein Kind aus der Haltung auf ein Gefühl und einen Gedanken schließt. Am Merksatz wird sichtbar, ob es Gefühl und Verhalten trennt. Bei der Bremse zeigt der gewählte Satz, ob es die Wahl des anderen achtet."
+  }
  },
  "blaetter": []
 }

@@ -131,8 +131,18 @@
     "kinder": "Rechnen im Kopf nach: Alle Ergebnisse stimmen.\nEntdecken: „Bei der vierten ist die zweite Zahl 15, sonst immer 14.“\nReparieren: 53 + 14 = 67.\nBeschreiben: „Erste Zahl immer 10 mehr, zweite gleich, Ergebnis immer 10 mehr.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Streifen für die Tafel"
+     },
+     {
       "typ": "frei",
-      "name": "5 große Aufgabenstreifen mit Magneten"
+      "name": "Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Der Störenfried ist richtig gerechnet. So reicht Nachrechnen nicht, die Kinder müssen die Veränderung zwischen den Aufgaben ansehen."
@@ -151,16 +161,28 @@
     "tz": [
      2
     ],
-    "lehrer": "Gibt jedem Paar einen Umschlag mit acht Streifen: „Es sind zwei Päckchen durcheinandergeraten. Trennt und ordnet sie.“\nGibt Umschlag A an Paare, die mehr Halt brauchen, sonst B.\nFragt: „Was passiert von oben nach unten mit jeder Zahl?“ Legt bei A Pfeilkarten dazu.",
-    "kinder": "Sortieren die Streifen in zwei Päckchen und ordnen jedes.\nBeschreiben einander, zum Beispiel „Die eine Zahl wird 1 größer, die andere 1 kleiner, das Ergebnis bleibt.“\nVergleichen mit dem Nachbarpaar mit dem gleichen Umschlag.",
+    "lehrer": "Gibt jedem Paar einen Umschlag mit acht Streifen: „Es sind zwei Päckchen durcheinandergeraten. Trennt und ordnet sie.“\nFragt: „Was passiert von oben nach unten mit jeder Zahl?“",
+    "kinder": "Sortieren die Streifen in zwei Päckchen und ordnen jedes.\nBeschreiben einander, was sich ändert und was gleich bleibt.\nVergleichen mit einem Nachbarpaar mit dem gleichen Umschlag.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Umschläge A und B mit je 8 Streifen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Umschlag A"
      },
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Umschlag B"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
       "name": "Pfeilkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Beim Ordnen muss die Regel selbst gefunden werden, bevor sie beim Erfinden gebraucht wird. Die zwei Umschläge passen den Zahlenraum und die Schwierigkeit an.",
@@ -172,6 +194,16 @@
      "Fertig, wenn beide Päckchen untereinander liegen.",
      "Das Nachbarpaar mit demselben Umschlag vergleicht.",
      "Streifen aus Umschlag A oder B"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Umschlag A mit Plusaufgaben bis 100. Pfeilkarten werden neben die Zahlen gelegt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Umschlag B bis 1000 mit gleichbleibender Summe und mit Minusaufgaben, ohne Pfeilkarten."
+     }
     ]
    },
    {
@@ -197,7 +229,7 @@
      },
      {
       "typ": "frei",
-      "name": "Plättchen, Punktefeld"
+      "name": "Plättchen"
      },
      {
       "typ": "werkz",
@@ -230,7 +262,7 @@
      1,
      4
     ],
-    "lehrer": "Lässt Paar 1 mit Paar 2, Paar 3 mit Paar 4 und so weiter tauschen.\nSagt: „Erst finden und reparieren, dann dem Erfinderpaar die Regel erklären. Die Erfinder sagen erst danach, ob es stimmt.“\nSammelt Päckchen, bei denen die Paare zwei Lösungen sehen: „Geht auch eine andere Regel?“",
+    "lehrer": "Lässt Paar 1 mit Paar 2, Paar 3 mit Paar 4 und so weiter tauschen.\nSagt: „Erst finden und reparieren, dann dem Erfinderpaar die Regel erklären. Die Erfinder sagen erst danach, ob es stimmt.“\nSammelt Päckchen, bei denen die Paare zwei Lösungen sehen: „Geht auch eine andere Regel?“\nHilft Paaren, die festhängen: „Vergleicht nur die erste Zahl, von oben nach unten.“",
     "kinder": "Suchen den Störenfried, schreiben die passende Aufgabe und die Regel auf.\nErklären dem Erfinderpaar, woran sie es gesehen haben.\nKlappen die Lösung auf und vergleichen. Bei Unterschieden begründen beide.",
     "medien": [
      {
@@ -238,7 +270,16 @@
       "ref": "b1"
      }
     ],
-    "kommentar": "Der Erfinder hört, ob seine Regel erkennbar war. Widersprüche sind erwünscht: Sie zwingen beide Seiten zum Begründen."
+    "kommentar": "Der Erfinder hört, ob seine Regel erkennbar war. Widersprüche sind erwünscht: Sie zwingen beide Seiten zum Begründen.",
+    "auftrag": [
+     "8 Minuten",
+     "Findet den Störenfried, repariert ihn und erklärt die Regel.",
+     "Zwei Paare zusammen",
+     "Satzanfang „Die erste Zahl wird immer …“",
+     "Fertig, wenn beide Rätsel gelöst und verglichen sind.",
+     "Das Erfinderpaar klappt seine Lösung auf.",
+     "Die Rätselblätter des anderen Paares"
+    ]
    },
    {
     "phase": "Reflexion",
@@ -258,19 +299,20 @@
     "kinder": "Nennen 2 · 25, passend wäre 2 · 24 = 48.\nErklären: „Die eine Zahl wird halbiert, die andere verdoppelt.“\nAntworten: „Von oben nach unten schauen, was gleich bleibt.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "4 Streifen"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Streifen für die Tafel"
      },
      {
       "typ": "frei",
-      "name": "Punktefeld aus Plättchen 6 mal 8"
+      "name": "Punktefeld 6 mal 8 aus Plättchen"
      }
     ],
     "kommentar": "Die neue Rechenart zeigt, dass die Suchfrage dieselbe bleibt. Das Punktefeld begründet für alle, warum das Ergebnis gleich bleibt."
    }
   ],
-  "material": "5 große Aufgabenstreifen mit Magneten, 4 weitere für die Reflexion\n12 Umschläge mit je 8 Streifen (nach Bedarf A oder B, Wortlaut in den Notizen)\nPfeilkarten, Plättchen, Punktefeld 6 mal 8 für die Tafel\n12-mal Blatt „Wer stört im Päckchen?“ (eines je Paar) und einige zum Nachlegen, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ändern sich die Zahlen gleichmäßig, ändert sich das Ergebnis vorhersagbar. Darum fällt eine Aufgabe auf.\n– Gerechnet wird nur so viel, wie nötig. Gesprochen wird über die Veränderung.\n\nUmschlag A (je Paar, 8 Streifen, gemischt)\n– 25 + 31 = 56, 26 + 31 = 57, 27 + 31 = 58, 28 + 31 = 59\n– 45 + 20 = 65, 45 + 30 = 75, 45 + 40 = 85, 45 + 50 = 95\n\nUmschlag B\n– 346 + 229 = 575, 347 + 228 = 575, 348 + 227 = 575, 349 + 226 = 575\n– 682 − 135 = 547, 682 − 136 = 546, 682 − 137 = 545, 682 − 138 = 544\n\nPfeilkarten (je Paar mit Umschlag A)\n– „wird 1 größer“, „wird 10 größer“, „bleibt gleich“, je zweimal\n\nRegeln zum Erfinden\n– Eine Zahl wächst immer um 1 oder 10. Eine Zahl wächst, die andere schrumpft gleich viel. Bei Minus wächst die abgezogene Zahl.\n– Mal: eine Zahl halbieren, die andere verdoppeln.\n\nDifferenzierung\n– Basis: Umschlag A, Plättchen, Pfeilkarten, eigenes Plus-Päckchen, Satzanfang.\n– Erweitert: Umschlag B, gleiches Ergebnis oder Malaufgaben, allgemeine Begründung.\n– Früher fertig: Rückseite mit Mal-Päckchen. Beim Tauschen ein drittes Rätsel aus der Nachbargruppe lösen.\n\nNach der Stunde\n– Für eine Rätselkartei die Blätter ohne die Antworten der Finderpaare kopieren.\n\nWenn die Zeit knapp wird\n– Beim Ordnen nur ein Päckchen legen. In der Reflexion das Punktefeld nur zeigen.",
+  "material": "Magnete für die Tafelstreifen\nUmschläge: 8-mal A, 8-mal B (nach Bedarf ausgeben)\nPlättchen, Punktefeld 6 mal 8 für die Tafel\nJe Paar das Blatt „Wer stört im Päckchen?“ und einige zum Nachlegen, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Beim Ordnen nur ein Päckchen legen, in der Reflexion das Punktefeld nur zeigen.\n– Ungerade Zahl an Paaren: Eine Dreiergruppe tauscht reihum.\nErwartete Ergebnisse\n– Lösungen zu allen Streifen liegen bei den Karten.\nOrganisation\n– Früh Fertige erfinden auf der Rückseite ein Päckchen mit Malaufgaben (eine Zahl halbieren, die andere verdoppeln).\n– Für eine Rätselkartei die Blätter ohne die Einträge der Finderpaare kopieren.",
   "sachanalyse": "Entdecker-Päckchen\n– Es sind Aufgabenserien, die zum Entdecken, Erforschen und Erklären anregen [[pkbep 2]]\n– Die Summanden verändern sich in gleichbleibender Weise [[pkbep 2]]\n– Ändern sich beide Summanden gegensinnig um gleich viel, bleibt die Summe gleich [[pkbep 2]]\n– Man blickt von oben nach unten auf die Veränderung und von links nach rechts auf die Wirkung im Ergebnis [[pkbep 2]]\n– Nicht das Rechnen steht im Vordergrund, Kinder müssen dafür schon sicher rechnen [[pkbep 2]]\nPäckchen verändern\n– Bei „Was passt nicht?“ wird die störende Aufgabe ersetzt, auch mehrere Störungen sind möglich [[selter04 16–17]]\n– Aus acht ungeordneten Aufgaben zwei Päckchen zu bilden, ist die schwerere Form des Ordnens [[selter04 17]]\n– Erfinden Kinder etwas Unerwartetes, soll man ihre Regel verstehen wollen statt es auszusondern [[selter04 16]]\n– Mit anderem Zahlenmaterial eignen sich Päckchen auch für Klasse 3 und 4 [[pkbep 1]]",
   "lernvoraussetzungen": "Die Kinder addieren und subtrahieren sicher im Zahlenraum ihrer Klasse und kennen Aufgabenpäckchen. Veränderungen zwischen Aufgaben in Worten zu beschreiben, gelingt manchen erst mit Hilfen.",
   "lv": {
@@ -333,6 +375,186 @@
    "Der Schüler kann aus acht gemischten Streifen nach ihrem Muster zwei Päckchen ordnen.",
    "Der Schüler kann zu einer selbst gewählten Regel fehlerfrei gerechnet ein Päckchen mit einem versteckten Störenfried erfinden.",
    "Der Schüler kann dem Erfinderpaar mit den Wörtern „größer“, „kleiner“ oder „bleibt gleich“ die Regel eines fremden Päckchens erklären."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Streifen für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "23 + 14 = 37"
+     },
+     {
+      "v": "33 + 14 = 47"
+     },
+     {
+      "v": "43 + 14 = 57"
+     },
+     {
+      "v": "53 + 15 = 68"
+     },
+     {
+      "v": "63 + 14 = 77"
+     },
+     {
+      "v": "16 · 3 = 48"
+     },
+     {
+      "v": "8 · 6 = 48"
+     },
+     {
+      "v": "4 · 12 = 48"
+     },
+     {
+      "v": "2 · 25 = 50"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Umschlag A",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "25 + 31 = 56"
+     },
+     {
+      "v": "26 + 31 = 57"
+     },
+     {
+      "v": "27 + 31 = 58"
+     },
+     {
+      "v": "28 + 31 = 59"
+     },
+     {
+      "v": "45 + 20 = 65"
+     },
+     {
+      "v": "45 + 30 = 75"
+     },
+     {
+      "v": "45 + 40 = 85"
+     },
+     {
+      "v": "45 + 50 = 95"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Umschlag B",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "erw",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "346 + 229 = 575"
+     },
+     {
+      "v": "347 + 228 = 575"
+     },
+     {
+      "v": "348 + 227 = 575"
+     },
+     {
+      "v": "349 + 226 = 575"
+     },
+     {
+      "v": "682 − 135 = 547"
+     },
+     {
+      "v": "682 − 136 = 546"
+     },
+     {
+      "v": "682 − 137 = 545"
+     },
+     {
+      "v": "682 − 138 = 544"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Pfeilkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "wird 1 größer",
+      "n": 2
+     },
+     {
+      "v": "wird 10 größer",
+      "n": 2
+     },
+     {
+      "v": "bleibt gleich",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Von oben nach unten: Was wird größer, was kleiner, was bleibt gleich?\nSatzanfang: „Die erste Zahl wird immer …“\n\nEinstieg: 53 + 15 stört, passend ist 53 + 14 = 67.\nEin Päckchen aus Umschlag A: erste Zahl 1 größer, zweite gleich. Das andere: zweite Zahl 10 größer.\nUmschlag B: Plus: eine Zahl 1 größer, die andere 1 kleiner, Summe bleibt 575. Minus: abgezogene Zahl 1 größer, Ergebnis 1 kleiner.\nReflexion: 2 · 25 stört, passend ist 2 · 24 = 48."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Störenfriede auf einmal",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Schreibt an: 230 + 170 = 400, 240 + 160 = 400, 250 + 150 = 400, 260 + 145 = 405, 270 + 130 = 400, 280 + 110 = 390.\nSagt: „Diesmal stören zwei. Findet und repariert beide.“\nFragt: „Woran habt ihr gemerkt, dass etwas nicht stimmt, ohne neu zu rechnen?“",
+   "kinder": "Vergleichen die Ergebnisse und die Summanden.\nReparieren: 260 + 140 = 400 und 280 + 120 = 400.\nErklären: „Die erste Zahl wird 10 größer, dann muss die zweite 10 kleiner werden.“",
+   "medien": [],
+   "kommentar": "Lohnt sich nach dem Tauschen, wenn noch Zeit ist. Zwei Störungen verlangen, das Muster aus den übrigen Zeilen zu erschließen, statt nur eine Ausnahme zu suchen."
+  },
+  "dida": {
+   "gegenwart": "Aufgabenpäckchen kennen die Kinder aus Übungsstunden. Viele rechnen sie Zeile für Zeile, ohne die Nachbaraufgaben anzusehen. Dass etwas richtig sein und trotzdem nicht passen kann, kennen sie aus Suchbildern und Reihen beim Spielen.",
+   "zukunft": "Beim halbschriftlichen Rechnen und bei Malaufgaben hilft es, eine Aufgabe aus einer bekannten abzuleiten. Wer hier sagen kann, wie sich eine Änderung auf das Ergebnis auswirkt, hat dafür das Werkzeug.",
+   "struktur": "In einem schönen Päckchen verändern sich die Zahlen von Zeile zu Zeile gleichmäßig, darum verändert sich auch das Ergebnis vorhersagbar. Bei Plus kann ein Zuwachs der einen Zahl durch die andere ausgeglichen werden. Bei Minus macht eine größere abgezogene Zahl das Ergebnis kleiner.",
+   "exemplar": "Der Störenfried steht für das Prüfen am Zusammenhang statt am einzelnen Ergebnis. So prüfen Kinder später auch Tabellen oder Zahlenfolgen und merken, wenn ein Wert aus der Reihe fällt.",
+   "zugang": "Alle fünf Aufgaben sind richtig gerechnet, trotzdem stört eine. Nachrechnen hilft also nicht weiter, man muss die Aufgaben untereinander vergleichen. Die Streifen lassen sich anfassen und umlegen.",
+   "reduktion": "Ausgewählt sind Muster, bei denen sich Zahlen um 1 oder 10 ändern. Verschachtelte Regeln bleiben weg, damit die Regel in wenigen Zeilen erkennbar ist. „Störenfried“ heißt nur: passt nicht zur Regel, die die anderen bilden. Ließe sich auch eine andere Regel begründen, zählt die Begründung.",
+   "methodik": "Die Kinder ordnen erst fertige Päckchen und erfinden danach eigene, weil man eine Regel kennen muss, um sie gezielt zu brechen. Das Rätsel hat einen echten Adressaten, der die Regel zurückmeldet. Paararbeit sorgt dafür, dass jede Rechnung vor dem Tausch geprüft wird. Das Punktefeld am Schluss zeigt, dass gleiche Ergebnisse einen sichtbaren Grund haben.",
+   "diff": "Alle ordnen, erfinden und lösen ein fremdes Rätsel. Basis arbeitet mit Plusaufgaben bis 100 und Pfeilkarten, Erweitert mit Zahlen bis 1000, Minus oder Mal. Die Lehrkraft entscheidet beim Ordnen: Liegt nach drei Minuten noch kein Päckchen, tauscht sie B gegen A.",
+   "schwierig": "Nur waagerecht rechnen: eine Spalte mit dem Finger von oben nach unten verfolgen lassen. Ein Rechenfehler wird als Störenfried verkauft: das zweite Kind rechnet nach und verbessert. Die Regel ist zu wild: Frage, ob man sie an den ersten drei Zeilen erkennt, sonst vereinfachen."
+  },
+  "vorher": [
+   {
+    "t": "Streifen und Pfeilkarten drucken und schneiden, Umschläge A und B füllen",
+    "tage": 2
+   },
+   {
+    "t": "Blatt „Wer stört im Päckchen?“ 14-mal kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Punktefeld 6 mal 8 aus Plättchen oder Punkten vorbereiten",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [

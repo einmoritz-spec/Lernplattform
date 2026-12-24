@@ -6,15 +6,15 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Maßnahmen zur gesunden Ernährung beschreiben, indem das eigene Trinken über den Tag geprüft und geplant wird",
+  "grobziel": "Das eigene Trinken über den Tag untersuchen, festhalten und unter Anleitung überdenken",
   "grobMeta": {
    "th": [
     "sach",
     "selbst"
    ],
    "quelle": {
-    "id": "th15-s-2",
-    "t": "Maßnahmen zur gesunden Ernährung beschreiben"
+    "id": "th26-s-5",
+    "t": "ihr eigenes Verhalten in Bezug auf Maßnahmen zur gesunden Lebensweise analysieren, dokumentieren und unter Anleitung reflektieren (BNE)."
    }
   },
   "kinderziel": "Heute plane ich, wann ich meine sechs Becher trinke.",
@@ -251,7 +251,7 @@
       "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Klasse bestimmt selbst, was sie ändern will. Abmachungen mit Grund werden eher eingehalten."
+    "kommentar": "Die Klasse bestimmt selbst, was sie ändern will. Eine Abmachung mit Grund und fester Probezeit lässt sich nach einer Woche prüfen."
    },
    {
     "phase": "Reflexion: Was mache ich morgen?",
@@ -360,7 +360,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "basis",
-    "saetze": 24,
+    "saetze": 8,
     "liste": [
      {
       "v": "Becher",

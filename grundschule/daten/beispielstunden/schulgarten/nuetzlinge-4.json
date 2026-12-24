@@ -163,8 +163,8 @@
      1,
      2
     ],
-    "lehrer": "Führt die Teams an ihre vier Plätze und zeigt je einen Handgriff.\nStellt den Timer: 20 Minuten sammeln, 8 Minuten bestimmen.\nBeim Klopfschirm: nur einen Ast anklopfen, nicht abbrechen.\nSchaut bei den Becherfallen zuerst selbst hinein, dann bestimmt das Team.\nRuft vor dem Freilassen: „Zählt noch einmal, dann zurück an den Fundort.“",
-    "kinder": "Sammeln nach der Teamkarte.\nSetzen jedes Tier in die Becherlupe, zählen Beine, vergleichen mit den Bildkarten.\nTragen Tier oder Tiergruppe, Anzahl und Fundort ein.\nDer Tierwächter lässt die Tiere am Fundort frei.",
+    "lehrer": "Führt die Teams an ihre vier Plätze und zeigt je einen Handgriff.\nStellt den Timer: 20 Minuten sammeln, 8 Minuten bestimmen.\nBeim Klopfschirm: nur einen Ast anklopfen, nicht abbrechen.\nSchaut bei den Becherfallen und unter Brettern zuerst selbst nach (Wespennest, Scherben), dann beginnt das Team.\nRuft vor dem Freilassen: „Zählt noch einmal, dann zurück an den Fundort.“\nWer früh fertig ist, zeichnet ein Tier aus der Becherlupe mit allen Beinen auf die Blattrückseite.",
+    "kinder": "Sammeln nach der Teamkarte.\nSetzen jedes Tier in die Becherlupe, zählen Beine, vergleichen mit den Bildkarten.\nTragen Tier oder Tiergruppe, Anzahl und Fundort ein.\nDer Tierwächter lässt die Tiere am Fundort frei.\nZeichnen, wenn Zeit bleibt, ein Tier mit allen Beinen.",
     "medien": [
      {
       "typ": "karten",
@@ -230,7 +230,7 @@
      3,
      4
     ],
-    "lehrer": "Zeichnet die Vergleichstabelle groß an: Beine in den Zeilen, die vier Methoden in den Spalten.\nLässt jedes Team seine Spalte füllen.\nFragt: „Welche Tiere hat nur ein Team gefunden? Was hätten wir übersehen, wenn wir nur gekeschert hätten?“\nFragt: „Ist der Vergleich fair? Was war bei den Teams verschieden?“",
+    "lehrer": "Lässt zuerst alle Hände waschen.\nZeichnet die Vergleichstabelle groß an: Beine in den Zeilen, die vier Methoden in den Spalten.\nLässt jedes Team seine Spalte füllen.\nFragt: „Welche Tiere hat nur ein Team gefunden? Was hätten wir übersehen, wenn wir nur gekeschert hätten?“\nFragt: „Ist der Vergleich fair? Was war bei den Teams verschieden?“",
     "kinder": "Tragen die Zahlen ihres Teams ein und übertragen die Tabelle auf das Blatt.\nAntworten: „Asseln fand nur das Nachschauen-Team.“\nStellen fest: „Die Teams hatten verschieden viel Zeit und suchten an anderen Orten.“",
     "medien": [
      {
@@ -278,7 +278,7 @@
     "tz": [
      5
     ],
-    "lehrer": "Hängt den großen Gartenplan auf und markiert die vier Fundorte.\nSagt: „Jedes Team schreibt einen Vorschlag: Was soll an diesem Ort bleiben oder dazukommen, damit die Tiere weiter leben können?“\nGibt Denkhilfen: Nahrung, Versteck, Platz für den Winter.\nLässt die Teams vorstellen und die Klasse eine Nachfrage stellen.",
+    "lehrer": "Hängt den großen Gartenplan auf und markiert die vier Fundorte.\nSagt: „Jedes Team schreibt einen Vorschlag: Was soll an diesem Ort bleiben oder dazukommen, damit die Tiere weiter leben können?“\nGibt Denkhilfen: Nahrung, Versteck, Platz für den Winter.\nLässt die Teams vorstellen und die Klasse eine Nachfrage stellen.\nLegt die Prüffragen an die Tafel: Gibt es dort Nahrung? Ein Versteck? Einen Platz für den Winter?",
     "kinder": "Besprechen und schreiben den Vorschlag auf eine Karte und das Blatt, zum Beispiel: „Die Ecke mit den Töpfen bleibt, dort leben Asseln und Spinnen.“\nStellen vor und hängen die Karte an den Gartenplan.\nFragen: „Stört die Ecke jemanden?“",
     "medien": [
      {
@@ -299,6 +299,16 @@
      "Fertig, wenn die Karte am Plan hängt.",
      "Ein anderes Team stellt eine Frage.",
      "Unsere Gartenkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben den Vorschlag mit „Die Ecke bleibt, weil …“ und zeichnen das gefundene Tier dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüfen den Vorschlag an Nahrung, Versteck und Winterplatz und überlegen, wen die Ecke stören könnte."
+     }
     ]
    },
    {
@@ -327,8 +337,8 @@
     "kommentar": "Die Kinder bewerten das eigene Forschen. Offene Fragen sind ein gutes Ergebnis."
    }
   ],
-  "material": "2 Kescher, 1 helles Tuch und 1 Stock, 3 Becher mit Laub und je ein Brett als Dach, Bretter, Töpfe und Eimer am Fundort, 12 Becherlupen, 4 weiche Pinsel, 4 Klemmbretter\n24 Forscherblätter, großer Gartenplan, 4 Karteikarten, Klebestreifen, Stifte, Waschgelegenheit",
-  "notizen": "Didaktischer Schwerpunkt\n– Welche Tiere man findet, hängt davon ab, wo und womit man sucht. Wer sie schützen will, muss das wissen.\n– Es geht um eigene Befunde, nicht um eine vollständige Artenliste.\nDifferenzierung\n– Basis: Tiere mit Bildkarten ordnen und zählen.\n– Erweitert: faire zweite Messung planen, Schutzvorschlag begründen.\nSicherheit und Tierschutz\n– Allergien gegen Stiche vorher klären. Wespen und Bienen nicht fangen, sofort freilassen.\n– Becherfallen ohne Flüssigkeit, mit Laub und Dach, nur über eine Nacht und früh leeren. Danach ausbauen.\n– Nicht anfassen, mit Pinsel umsetzen, an den Fundort zurück. Nach dem Sammeln Hände waschen und auf Zecken achten.\nWenn die Zeit knapp wird\n– Nur eine Methode je Team ohne Bildkartenarbeit bestimmen, die Fairness im Gespräch klären.\nWenn wenig gefunden wird\n– Null ist ein Ergebnis. Gemeinsam überlegen, woran es liegen kann: Wetter, Jahreszeit, Ort.",
+  "material": "2 Kescher, 1 helles Tuch und 1 Stock, 3 Becher mit Laub und je ein Brett als Dach, Bretter, Töpfe und Eimer am Fundort, 12 Becherlupen, 4 weiche Pinsel, 4 Klemmbretter\n24 Forscherblätter, großer Gartenplan, 4 Karteikarten, Klebestreifen, Stifte, Waschgelegenheit\nLehrkraft: Timer, fertige Bildkarten der vier Geräte\nReserve: 4 Sätze Aussagekarten",
+  "notizen": "Erwartete Ergebnisse\n– Asseln und Spinnen meist beim Nachschauen, fliegende und krautbewohnende Tiere im Kescher. Die Tabelle zeigt, was wirklich gefunden wurde.\n– Wenig oder nichts gefunden ist ein Ergebnis: Wetter, Jahreszeit und Ort besprechen.\nSicherheit und Tierschutz\n– Wespen und Bienen nicht fangen, sofort freilassen. Allergien gegen Stiche vorher klären.\n– Becherfallen ohne Flüssigkeit, mit Laub und Dach, nur eine Nacht und früh leeren, danach ausbauen.\n– Nicht anfassen, mit dem Pinsel umsetzen, an den Fundort zurück. Danach Hände waschen und auf Zecken achten.\nPlan B\n– Zeit knapp: nur bis zur Beinzahl bestimmen, die Fairness im Gespräch klären.",
   "sachanalyse": "Fangen und Untersuchen\n– Viele Gartentiere leben versteckt und sind gut getarnt, darum braucht man Fanggeräte [[lkb 121]]\n– Barberfallen fangen Bodentiere, Kescher Fluginsekten und Tiere im Kraut, Klopfschirme Käfer und Wanzen auf Gehölzen [[lkb 121]]\n– Beim Keschern zieht man zügig im Zickzack, an blühenden Pflanzen gibt es besonders viele Tiere [[lkbm 3.4]]\n– Tiere fasst man nicht direkt an [[lkbm 3.4]]\nVerstecke\n– Unter Töpfen, Platten, Hölzern und Eimern leben etwa Asseln, Steinläufer, Spinnenläufer und Weberknechte [[lkb 127]]\n– Spinnen sind wichtige Räuber, Verstecke bieten Steinhaufen, Reisig, Totholz und Mulch [[lkb 127]]\nSchützen\n– Tiere brauchen Nahrung, Nist- und Rückzugsplätze, fehlt etwas davon, bleiben sie aus [[lkb 126]]\n– Strukturvielfalt, Totholz, Steinhaufen und ein wenig Unordnung helfen dem Artenschutz [[lkb 126–127]]",
   "lernvoraussetzungen": "Die Kinder kennen häufige Gartentiere vom Sehen, können Beine zählen und lesen kurze Tabellen. In Teams mit Rollen haben sie schon gearbeitet.",
   "lv": {
@@ -433,22 +443,22 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Team Kescher: Zügig im Zickzack durch das Kraut streifen, am besten an blühenden Pflanzen. Kescher sofort umschlagen. Tiere in die Becherlupe lassen, nicht anfassen.",
+      "v": "Team Kescher: Zügig im Zickzack durchs Kraut, besonders an Blüten. Kescher sofort umschlagen. Tiere in die Becherlupe, nicht anfassen.",
       "r": "",
       "bild": "bilder/schulgarten/nuetzlinge/kescher.webp"
      },
      {
-      "v": "Team Klopfschirm: Tuch unter den Strauch halten. Mit dem Stock kurz an einen Ast klopfen. Nichts abbrechen. Was auf dem Tuch liegt, vorsichtig mit dem Pinsel in die Becherlupe schieben.",
+      "v": "Team Klopfschirm: Tuch unter den Strauch. Mit dem Stock kurz an einen Ast klopfen, nichts abbrechen. Tiere mit dem Pinsel in die Becherlupe schieben.",
       "r": "",
       "bild": "bilder/schulgarten/nuetzlinge/klopfschirm.webp"
      },
      {
-      "v": "Team Becherfalle: Die Becher vom Vorabend hochnehmen. Das Laub darin vorsichtig durchsehen. Tiere in die Becherlupe setzen. Danach die Becher ausbauen und das Loch zuschütten.",
+      "v": "Team Becherfalle: Becher vom Vorabend hochnehmen und Laub vorsichtig durchsehen. Tiere in die Becherlupe. Becher erst am Ende ausbauen.",
       "r": "",
       "bild": "bilder/schulgarten/nuetzlinge/barberfalle.webp"
      },
      {
-      "v": "Team Nachschauen: Bretter, Töpfe und Eimer langsam hochheben. Schauen, zählen, sammeln. Alles wieder genau so hinlegen, wie es war.",
+      "v": "Team Nachschauen: Bretter, Töpfe, Eimer nach der Lehrkraft langsam anheben. Schauen, zählen, sammeln. Alles genau so zurücklegen.",
       "r": "",
       "bild": "bilder/schulgarten/nuetzlinge/lupe.webp"
      }
@@ -495,7 +505,7 @@
      {
       "v": "Schnecke",
       "r": "keine Beine",
-      "bild": ""
+      "bild": "bilder/schulgarten/fibel/schnecke.webp"
      },
      {
       "v": "Springschwanz",
@@ -509,8 +519,73 @@
     "name": "Tafelbild",
     "art": "text",
     "text": "Wen erwischt welche Methode?\n\n              Kescher  Klopfschirm  Falle  Nachschauen\n6 Beine\n8 Beine\nviele Beine\nkeine Beine\n\nNur ein Team fand: …\nFairer Vergleich: gleicher Ort, gleiche Zeit, gleiche Dauer"
+   },
+   {
+    "id": "k4",
+    "name": "Aussagen zum Prüfen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "„Im Kescher war keine Assel. Also gibt es im Garten keine Asseln.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "„Unter einem Topf waren 5 Asseln. Also leben im ganzen Garten 5.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "„Heute fanden wir keine Spinne. Also sind alle Spinnen weg.“",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stimmt das wirklich?",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Team die drei Aussagekarten: „Stimmt das? Begründet mit eurem Fang.“\nFragt: „Was müsste man tun, um sicherer zu sein?“",
+   "kinder": "Lesen, streiten kurz und antworten zum Beispiel: „Nein, mit dem Kescher fängt man keine Asseln.“\nSchlagen vor: öfter, an mehr Orten und mit mehreren Methoden suchen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Aussagen zum Prüfen"
+    }
+   ],
+   "kommentar": "Die Kinder lernen, was ein Fang belegt und was nicht. Lohnt sich, wenn die Vorschläge früh hängen, und schärft die Begründung aus der Vergleichsphase."
+  },
+  "dida": {
+   "exemplar": "Die vier Methoden stehen dafür, dass jedes Forschungswerkzeug nur einen Ausschnitt zeigt. Wer am Garten erlebt, dass der Kescher andere Tiere bringt als das Nachschauen, fragt auch bei anderen Untersuchungen: Womit wurde gesucht, und was konnte so nicht gefunden werden?",
+   "gegenwart": "Die Kinder kennen aus dem Garten vor allem Tiere, die man sofort sieht, wie Marienkäfer und Schmetterlinge. Unter Töpfe und Bretter schaut selten jemand. Viele haben schon Ecken aufgeräumt, ohne zu wissen, wer dort lebt.",
+   "zukunft": "Vermuten, sammeln, ordnen und vergleichen in einer Tabelle sind Arbeitsweisen, die in jedem späteren Forschen gebraucht werden. Die Überlegung zum fairen Vergleich bereitet geplante Versuche vor. Der Gartenplan bleibt für spätere Schutzmaßnahmen.",
+   "struktur": "Was man findet, hängt von Lebensort, Lebensweise und Fanggerät ab. Verschwindet ein Versteck, verschwinden seine Bewohner. Aus dem Fund an einem Ort folgt deshalb, was dort erhalten oder ergänzt werden sollte.",
+   "zugang": "Die Frage nach der Zahl der Tierarten ist offen und nicht durch Hinschauen zu beantworten. Jedes Team bekommt ein eigenes Gerät und dadurch ein eigenes Ergebnis. Dass die Ergebnisse auseinandergehen, erzeugt den Gesprächsanlass.",
+   "bildung": "Die Kinder erfahren, dass im Garten viel mehr Lebewesen wohnen, als man sieht, und dass das eigene Aufräumen sie treffen kann. Sie erleben sich als Forschende, deren Befund zu einem Vorschlag für den echten Schulgarten wird.",
+   "reduktion": "Geordnet wird nur nach der Beinzahl, Arten werden nicht bestimmt. Die Zahlen sind kein Maß für die Häufigkeit im Garten, weil Orte und Zeiten verschieden sind. Lichtfalle und Köder bleiben weg, weil sie in den Vormittag nicht passen.",
+   "lernaufgabe": "„Findet heraus, wen ihr mit eurer Methode erwischt, und macht einen Vorschlag, wie dieser Ort für die Tiere erhalten bleibt.“ Die Kinder müssen planvoll suchen, ihre Funde mit anderen vergleichen und daraus eine Folgerung ziehen, die jemand nachfragen kann.",
+   "methodik": "Die Kinder schlagen erst selbst Suchwege vor, dann bekommen sie die Geräte. Vier Teams mit verschiedenen Methoden sind sinnvoller als ein Rundlauf, weil die Zeit zum Fangen reicht und der Vergleich in der Klasse nötig wird. Feste Rollen verhindern Zuschauen und schützen die Tiere.",
+   "diff": "Alle sammeln, zählen Beine, tragen ein und machen einen Vorschlag. Basis: Bildkarten, Zeigen in der Tabelle, Satzanfang. Erweitert: fairen Vergleich planen und den Vorschlag an drei Fragen prüfen. Die Lehrkraft gibt den Planungsauftrag Teams, die ihre Tabelle richtig ausgefüllt haben.",
+   "schwierig": "Kinder wollen Tiere anfassen oder behalten: an den Tierwächter und die Freilassregel erinnern. Ein Team findet nichts: am Fundort gemeinsam fragen, was fehlen könnte, und das Ergebnis eintragen. Die Zahlen werden als Rangliste der Teams gelesen: auf die verschiedenen Orte und Geräte hinweisen.",
+   "momente": "Beim Vermuten sieht man, ob ein Kind Ort und Tier verbindet. An der Tabelle zeigt sich, ob es Unterschiede auf die Methode zurückführt. Beim Vorschlag wird deutlich, ob Nahrung, Versteck oder Winter als Grund genannt werden."
+  }
  },
  "blaetter": [
   {

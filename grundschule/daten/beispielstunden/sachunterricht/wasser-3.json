@@ -149,7 +149,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt jeder Gruppe das Tablett hin: vier Blöcke, vier Schalen, Bildkarte davor.\nSagt: „Jedes Kind legt seinen Stein auf den Weg, der am schnellsten ist.“\nMacht vor, wie man den Block in der Hand hält und reibt langsam bis 20 zählt und an das nächste Kind weitergibt.",
+    "lehrer": "Stellt jeder Gruppe das Tablett hin: vier Blöcke, ein Teller, drei Schalen, vor jedem Block eine Bildkarte.\nSagt: „Jedes Kind legt seinen Stein auf den Weg, der am schnellsten ist.“\nMacht vor, wie man den Block über der Schale in der Hand hält, reibt, langsam bis 20 zählt und an das nächste Kind weitergibt.",
     "kinder": "Legen ihren Stein auf ein Bild und sagen: „Ich vermute, das Wasser ist am schnellsten.“\nÜben das Weitergeben mit dem Handtuch.",
     "medien": [
      {
@@ -305,7 +305,7 @@
     "kommentar": "Der Vergleich mit der Vermutung zeigt, dass sich Irren lohnt. Der liegen gelassene Block hält die Neugier für später wach."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): Tablett mit 4 Eisblöcken, 1 Teller (Luft), 2 Schalen für je etwa 0,5 Liter (kalt, lauwarm), 2 Handtücher, 4 Steine\nLehrkraft: Thermoskanne mit handwarmem Wasser, kaltes Leitungswasser, Gong, 1 Vorführblock und 1 Ersatz, Becher für das Gefrierfach\nJe Kind: gefaltetes A4-Blatt mit drei Feldern, Buntstifte\nFür die Reserve: 24 Eiswürfel in der Kühltasche, 12 Teller",
+  "material": "Je Gruppe (6 Gruppen): Tablett mit 4 Eisblöcken, 1 Teller (Luft), 3 Schalen für je etwa 0,5 Liter (kalt, lauwarm, Auffangschale für den Hand-Block), 2 Handtücher, 4 Steine\nLehrkraft: Thermoskanne mit handwarmem Wasser, kaltes Leitungswasser, Gong, 1 Vorführblock und 1 Ersatz, Becher für das Gefrierfach\nJe Kind: gefaltetes A4-Blatt mit drei Feldern, Buntstifte\nFür die Reserve: 24 Eiswürfel in der Kühltasche, 12 Teller",
   "notizen": "Plan B\n– Zeit knapp: nur zwei Bilder zeichnen (vorher und nachher), das Gefrierfach mündlich.\n– Blöcke zu hart: 10 Minuten vor der Stunde aus dem Gefrierfach nehmen, damit sie außen antauen.\nErwartetes Ergebnis\n– Lauwarm zuerst, kaltes Wasser später, die Luft zuletzt. Wo die Hände landen, zeigt der Probelauf.\nSicherheit\n– Kein heißes Wasser. Nichts in den Mund, Figuren zählen.\n– Wer friert, gibt den Block sofort weiter. Verschüttetes Wasser sofort wischen.",
   "sachanalyse": "Eis und Wasser\n– Eis, Wasser und Wasserdampf sind Wasser in drei Zuständen: fest, flüssig, gasförmig [[tpw 8]]\n– Vom festen zum flüssigen Zustand heißt der Übergang Schmelzen, zurück Gefrieren [[spwag]]\n– Wasser gefriert bei 0 °C [[spwab]]\n– Gleich viel Wasser braucht als Eis mehr Platz als flüssig [[leiaw]]\n– Ein Stück Eis ist leichter als ein gleich großes Stück Wasser und schwimmt darum [[leiaw]]\nWas Kinder mitbringen\n– Manche Kinder meinen, Eis schwimme, weil es Luft enthält [[leiaw]]\n– Verschwindet Wasser, meinen manche, jemand habe es weggeholt, statt an eine Zustandsänderung zu denken [[langesch17 30]]\nWasser zum Staunen\n– Am dichtesten ist Wasser bei 4 °C, darum liegen im Winter kälteres Wasser und Eis oben im See [[tpw 8]]",
   "lernvoraussetzungen": "Die Kinder kennen Eiswürfel und Schnee und wissen, dass Eis kalt ist. Vermuten und Beobachten wird angeleitet. Lesen ist nicht nötig, Zeichnen gelingt.",
@@ -379,6 +379,10 @@
     "tage": 1
    },
    {
+    "t": "Für die Basisgruppe auf einigen Blättern die drei Rahmen mit je einem kleinen Bildzeichen (Block, halber Block, Schale) vorzeichnen",
+    "tage": 1
+   },
+   {
     "t": "Wegekarten drucken und schneiden, für jedes Kind ein A4-Blatt zu drei Feldern falten",
     "tage": 1
    },
@@ -397,24 +401,24 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Luft: auf dem Teller warten",
+      "v": "Luft",
       "r": "",
       "bild": "zeichen:warten"
      },
      {
-      "v": "Kaltes Wasser",
+      "v": "Kalt",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 14l4 44h24l4-44'/><path d='M19 30q6-5 13 0t13 0'/><path d='M32 36v16M25 40l14 8M39 40l-14 8'/></svg>"
      },
      {
-      "v": "Lauwarmes Wasser",
+      "v": "Lauwarm",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 24l4 36h24l4-36'/><path d='M19 36q6-5 13 0t13 0'/><path d='M24 18q-5-5 0-10M34 18q-5-5 0-10M44 18q-5-5 0-10'/></svg>"
      },
      {
-      "v": "Hände: reiben, bis 20 zählen, weitergeben",
+      "v": "Hände",
       "r": "",
-      "bild": "zeichen:tauschen"
+      "bild": "zeichen:fuehlen"
      }
     ]
    },
@@ -427,24 +431,24 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Luft: auf dem Teller warten",
+      "v": "Luft",
       "r": "",
       "bild": "zeichen:warten"
      },
      {
-      "v": "Kaltes Wasser",
+      "v": "Kalt",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 14l4 44h24l4-44'/><path d='M19 30q6-5 13 0t13 0'/><path d='M32 36v16M25 40l14 8M39 40l-14 8'/></svg>"
      },
      {
-      "v": "Lauwarmes Wasser",
+      "v": "Lauwarm",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 24l4 36h24l4-36'/><path d='M19 36q6-5 13 0t13 0'/><path d='M24 18q-5-5 0-10M34 18q-5-5 0-10M44 18q-5-5 0-10'/></svg>"
      },
      {
-      "v": "Hände: reiben, bis 20 zählen, weitergeben",
+      "v": "Hände",
       "r": "",
-      "bild": "zeichen:tauschen"
+      "bild": "zeichen:fuehlen"
      }
     ]
    },
@@ -459,17 +463,17 @@
      {
       "v": "hart",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:stein"
      },
      {
       "v": "kalt",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v52M10 19l44 26M54 19L10 45M26 10l6 6 6-6M26 54l6-6 6 6'/></svg>"
      },
      {
       "v": "nass",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:wasser"
      }
     ]
    },
@@ -503,7 +507,7 @@
     "id": "k6",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Wer ist zuerst frei?\n\nLuft          Platz __\nKaltes Wasser          Platz __\nLauwarmes Wasser          Platz __\nHände          Platz __\n\nEis  +  Wärme  =  Wasser"
+    "text": "Wer ist zuerst frei?\n\n(Neben jede Zeile eine Wegekarte heften)\nLuft          Platz __\nKalt          Platz __\nLauwarm          Platz __\nHände          Platz __\n\nEis  +  Wärme  =  Wasser"
    }
   ],
   "reserve": {

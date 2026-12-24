@@ -276,20 +276,24 @@
     ],
     "teile": [
      {
-      "n": "Station Hüpfer",
-      "t": "Aus dem Stand auf einem Bein nach vorn hüpfen. Gemessen wird bis zur Ferse. Nach 6 Minuten weiter zu Pusten."
+      "n": "Station Hüpfen",
+      "t": "Aus dem Stand auf einem Bein nach vorn hüpfen. Das Partnerkind legt den Streifen von der Startlinie bis zur Ferse. Danach weiter zum Pusten."
      },
      {
       "n": "Station Pusten",
-      "t": "Einen Wattebausch von der Startlinie mit einmal Pusten auf dem Boden vorwärts treiben. Weiter zu Schnipsen."
+      "t": "Einen Wattebausch mit einmal Pusten von der Startlinie über den Boden treiben und den Streifen anlegen. Danach weiter zum Schnipsen."
      },
      {
       "n": "Station Schnipsen",
-      "t": "Ein Radiergummi am Tisch von der Startlinie schnipsen. Weiter zu Werfen."
+      "t": "Einen Radiergummi am Tisch von der Startlinie schnipsen und den Streifen anlegen. Danach weiter zum Werfen."
      },
      {
       "n": "Station Werfen",
-      "t": "Einen Bierdeckel von der Startlinie so nah wie möglich an die Ziellinie bei ½ m werfen. Weiter zu Hüpfer."
+      "t": "Einen Bierdeckel von der Startlinie so nah wie möglich an die Ziellinie bei ½ m werfen. Danach weiter zum Hüpfen."
+     },
+     {
+      "n": "Basis und Erweitert",
+      "t": "An jeder Station: Basis sagt kürzer, etwa oder länger. Erweitert schätzt zusätzlich die Weite in Zentimetern oder Viertelmetern und prüft mit dem Maßband."
      }
     ]
    },
@@ -308,12 +312,17 @@
      3,
      4
     ],
-    "lehrer": "Stellt sich vor die Wand: „An welcher Station landeten die meisten in ‚länger‘?“\nFragt: „Wer hat ‚etwa ½ m‘ getroffen? Zeig mit dem Streifen, wie weit das war.“\nLässt zwei Kinder ihre Streifen aneinander auf den Boden legen: „Wer ist beim Hüpfen weiter als diese beiden Streifen gekommen?“\nLegt einen dritten Streifen an: „1 m und ein halber Meter. Wie viele Zentimeter?“",
-    "kinder": "Lesen die Spalten und vergleichen: „Bei Schnipsen sind viele kürzer.“\nZeigen ihr Ergebnis mit dem Streifen.\nAntworten: „Zwei halbe sind 1 m, also 100 cm.“\nRechnen: 50 + 50 + 50 = 150 cm.",
+    "lehrer": "Stellt sich vor die Wand: „An welcher Station landeten die meisten in ‚länger‘?“\nFragt: „Wer hat ‚etwa ½ m‘ getroffen? Zeig mit dem Streifen, wie weit das war.“\nLässt zwei Kinder ihre Streifen aneinander auf den Boden legen: „Wer ist beim Hüpfen weiter als diese beiden Streifen gekommen?“\nLegt einen dritten Streifen an: „Wie viele halbe Meter liegen jetzt? Wie viel ist das in Metern?“",
+    "kinder": "Lesen die Spalten und vergleichen: „Bei Schnipsen sind viele kürzer.“\nZeigen ihr Ergebnis mit dem Streifen.\nAntworten: „Zwei halbe sind 1 m, also 100 cm.“\nZählen: „Drei halbe Meter. Das sind 1 m und noch ein halber Meter.“",
     "medien": [
      {
       "typ": "frei",
       "name": "Rekordwand, 3 Halbmeterstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Die Wand bündelt die Messungen als Vergleich mit einem Maß. Aus zwei und drei Streifen entsteht die Beziehung zwischen halbem Meter, Meter und Zentimetern."
@@ -392,8 +401,8 @@
     "kommentar": "Der Vergleich mit den Händen vom Stundenanfang macht den Zuwachs sichtbar. Das zu kurze Brett prüft, ob die Zahl 50 verfügbar ist."
    }
   ],
-  "material": "30 Papierstreifen von genau 1 m (12 Paare, 8 für Erweitert, 10 Ersatz), 1 Band von 1 m\n12 Maßbänder bis mindestens 100 cm, 24 Scheren, dicke Stifte\nStationen: Kreppband für 12 Startlinien und 3 Ziellinien, 6 Wattebäusche, 6 Radiergummis, 12 Bierdeckel\nRekordwand: Plakat A1 und 100 Klebepunkte\n24 Hefte, Klebestifte, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein halber Meter ist eines von zwei gleich langen Stücken eines Meters, also 50 cm.\n– Gerechnet wird nur im Zahlenraum bis 150. Kommazahlen kommen nicht vor.\n– Der Streifen ist zuerst Ergebnis und dann Messwerkzeug.\nDifferenzierung\n– Basis: vergleicht durch Anlegen und sagt kürzer, etwa oder länger.\n– Erweitert: faltet Viertelmeter, gibt Weiten in Zentimetern und Vierteln an.\nSicherheit\n– Gehüpft wird nur in Turnschuhen oder barfuß auf rutschfestem Boden, nicht in Socken. Bahnen mit Abstand zu Tischen.\n– Bierdeckel nur in eine Richtung werfen, erst holen, wenn alle drei Bahnen geworfen haben.\n– Watte nicht in den Mund nehmen.\nWenn die Zeit knapp wird\n– Nur drei Stationen mit je 6 Minuten aufbauen, je acht Kinder auf vier Bahnen.\nFür frühe Kinder\n– An der Station einen zweiten Versuch machen und vorher ansagen, in welche Spalte er fallen wird.",
+  "material": "32 Papierstreifen von genau 1 m (12 Paare, 8 für Erweitert, 12 Ersatz), 1 Band von 1 m\n12 Maßbänder ab 100 cm, 24 Scheren, dicke Stifte\nKreppband, 6 Wattebäusche, 6 Radiergummis, 12 Bierdeckel\nRekordwand auf Plakat A1, 100 Klebepunkte\n24 Hefte, Klebestifte, Timer",
+  "notizen": "Plan B\n– Kein Platz: nur drei Stationen mit je vier Bahnen und acht Kindern.\n– Kein Platz zum Hüpfen: Standsprung auf zwei Beinen an der Markierung, sonst gleich.\nErwartete Ergebnisse\n– Ein Streifenstück ist 50 cm lang, ein Viertel 25 cm.\n– Beim Hüpfen und Pusten landen viele über ½ m, beim Schnipsen gibt es alle drei Fälle. Das ist nicht festgelegt, die Wand zeigt, was wirklich geschah.\nSicherheit\n– Gehüpft wird in Turnschuhen oder barfuß auf rutschfestem Boden, nicht in Socken. Bahnen mit Abstand zu Tischen und Wänden.\n– Bierdeckel nur in eine Richtung werfen und erst holen, wenn alle drei Bahnen geworfen haben.\n– Watte nicht in den Mund nehmen.\nOrganisation\n– Jedes Paar behält seine Bahnnummer an allen Stationen.",
   "sachanalyse": "Bruchzahlen als Maße\n– Steht ein Bruch mit einer Einheit wie ½ m, bezeichnet er eine Größe und ist eine Maßzahl [[pwb 18, 20]]\n– Alltagsbrüche nutzen und umwandeln gehört zu den Zielen beim Messen [[pkdwmessen]]\n– Brüche von Längen lassen sich in Zentimetern vergleichen, zum Beispiel ¾ m und ⅘ m als 75 cm und 80 cm [[pwb 61]]\nGleich große Teile\n– Wer in zwei Teile zerlegt, hat erst dann Halbe, wenn beide gleich groß sind [[pwb 25]]\n– Rechtecke und Strecken eignen sich gut, wenn Kinder die Teile selbst herstellen [[pwb 24–25]]\nStolperstellen\n– Die Zeitangabe verleitet dazu, ¾ m um 15 cm länger als ½ m zu halten [[pwb 56–57]]\n– Bruchsymbole zu lesen heißt noch nicht, eine Vorstellung zu haben, deshalb lange anschaulich arbeiten [[pwb 36]]",
   "lernvoraussetzungen": "Die Kinder können Längen in Zentimetern mit dem Maßband ablesen, rechnen im Zahlenraum bis 100 und kennen 1 m = 100 cm.",
   "lv": {
@@ -466,15 +475,15 @@
     "tage": 7
    },
    {
-    "t": "30 Papierstreifen von genau 1 m schneiden",
+    "t": "32 Papierstreifen von genau 1 m schneiden",
     "tage": 1
    },
    {
-    "t": "Rekordwand mit 4 Zeilen und 3 Spalten zeichnen, Stationskarten drucken",
+    "t": "Rekordwand mit 4 Zeilen und 3 Spalten zeichnen, Karten drucken",
     "tage": 1
    },
    {
-    "t": "12 Startlinien und die Ziellinien bei ½ m mit Kreppband kleben",
+    "t": "Je 3 Startlinien an 4 Stationen und die Ziellinien bei ½ m beim Werfen mit Kreppband kleben",
     "tage": 0
    }
   ],
@@ -494,24 +503,24 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Hüpfer: Auf einem Bein nach vorn. Miss bis zur Ferse.",
+      "v": "Hüpfen: ein Bein",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:bewegen"
      },
      {
-      "v": "Pusten: Einmal pusten. Miss bis zur Watte.",
+      "v": "Pusten: einmal",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:wind"
      },
      {
-      "v": "Schnipsen: Einmal schnipsen. Miss bis zum Gummi.",
+      "v": "Schnipsen: einmal",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:klopfen"
      },
      {
-      "v": "Werfen: Triff die Linie bei ½ m.",
+      "v": "Werfen: zur Linie",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:pfeil"
      }
     ]
    },
@@ -519,9 +528,44 @@
     "id": "k3",
     "name": "Tafelbild und Lösungen",
     "art": "text",
-    "text": "Rekordwand: 4 Zeilen (Hüpfer, Pusten, Schnipsen, Werfen), 3 Spalten:\nkürzer als ½ m   |   etwa ½ m   |   länger als ½ m\n„etwa“ heißt: höchstens eine Handbreit vor oder hinter dem Streifenende.\n\nTafel: ½ m sind 50 cm, weil 50 cm und 50 cm 1 m sind.\n\nLösungen: ¼ m = 25 cm, ¾ m = 75 cm, zwei Viertelmeter = 50 cm, drei Halbmeterstreifen = 150 cm."
+    "text": "Rekordwand: 4 Zeilen (Hüpfen, Pusten, Schnipsen, Werfen), 3 Spalten:\nkürzer als ½ m   |   etwa ½ m   |   länger als ½ m\n„etwa“ heißt: höchstens eine Handbreit vor oder hinter dem Streifenende.\n\nHeftsatz: ½ m sind 50 cm, weil 50 cm und 50 cm 1 m sind.\n\nLösungen: ¼ m = 25 cm, ¾ m = 75 cm, zwei Viertelmeter = 50 cm, drei halbe Meter = 1 m und ½ m."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Passt es durch?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Der Hausmeister will das Brett von ½ m durch eine Lücke schieben. Die Lücke ist 45 cm breit. Und die Lücke unter eurem Tisch?“\nLässt erst schätzen, dann mit dem Streifen prüfen.",
+   "kinder": "Vergleichen 50 cm und 45 cm: „Das Brett ist 5 cm zu lang.“\nSchätzen an Tisch, Stuhl und Fensterbrett, legen den Streifen an und sagen passt oder passt nicht.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Halbmeterstreifen"
+    }
+   ],
+   "kommentar": "Der halbe Meter wird zum Entscheiden benutzt, ohne abzulesen. Lohnt sich, wenn die Hefteinträge früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Der halbe Meter ist eine Stützgröße, mit der sich viele Längen im Klassenraum grob einordnen lassen. An ihm zeigt sich, dass ein Bruchwort mit einer Einheit eine feste Länge meint, die man herstellen, tragen und anlegen kann.",
+   "gegenwart": "Zweitklässler hören „ein halber Meter Geschenkband“ oder „halb so weit“ und messen beim Spielen, wer weiter gesprungen ist. Die Stationen greifen diese Wettkämpfe auf, ohne eine Rangliste zu führen.",
+   "zukunft": "Aus dem gefalteten Streifen werden später der Viertelmeter, die Schreibweise 0,50 m und das Schätzen größerer Strecken. Das Körpermaß hilft beim Sachrechnen zu prüfen, ob eine Länge sein kann.",
+   "struktur": "Zwei gleich lange Stücke ergeben einen Meter, jedes ist ein halber Meter. Weil ein Meter 100 Zentimeter hat, gehört zu jedem Stück die Zahl 50. Kürzer und länger beziehen sich immer auf diesen einen Vergleichsstreifen.",
+   "zugang": "Der Hausmeister braucht ein halbes Meter Brett, und die Hände der Kinder zeigen sehr Verschiedenes. Dieser sichtbare Widerspruch führt zum Falten. Danach wird der eigene Körper und die eigene Sprungweite verglichen.",
+   "reduktion": "Nur der halbe Meter, der Viertelmeter nur für Erweitert. Kommazahlen und Weiten über zwei Meter bleiben weg. Beim Vergleichen reichen kürzer, etwa und länger; „etwa“ wird als Handbreite festgelegt, damit nicht über jeden Zentimeter gestritten wird.",
+   "methodik": "Gefaltet wird vor dem Messen, damit die 50 aus den zwei gleichen Teilen folgt und nicht am Maßband gesucht wird. An den Stationen wird nur angelegt: Zahlen ablesen würde das Tempo bremsen und den Vergleich verdecken. Die gemeinsame Wand sammelt alle Ergebnisse, ohne Namen zu nennen.",
+   "diff": "Alle falten, suchen ein Körpermaß und vergleichen Weiten. Basis legt an und sagt kürzer, etwa oder länger. Erweitert faltet Viertel und gibt Weiten in Zentimetern an. Die Lehrkraft entscheidet beim Falten: Wer die zwei Stücke ohne Hilfe als gleich prüft und 50 abliest, bekommt den zweiten Streifen.",
+   "schwierig": "Der Streifen wird ungenau gefaltet: Enden aufeinanderlegen und erst dann den Knick streichen. Am Maßband wird bei 1 statt bei 0 angelegt: die Null mit dem Finger zeigen lassen. An den Stationen wird um die weiteste Weite gewetteifert: auf die Spalte an der Wand lenken, jeder Punkt zählt gleich."
+  }
  },
  "blaetter": []
 }

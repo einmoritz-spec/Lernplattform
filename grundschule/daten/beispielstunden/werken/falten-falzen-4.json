@@ -108,25 +108,26 @@
     "phase": "Einstieg: Gleiche Karte, anderer Knick",
     "min": 10,
     "soz": [
+     "pa",
      "kl"
     ],
-    "ort": "Kinositz",
+    "ort": "am Platz",
     "methoden": [
-     "Stummer Impuls",
+     "Erkunden",
      "Brainstorming"
     ],
     "tz": [
      2
     ],
-    "lehrer": "Hält zwei gleich aussehende Karten aus Fotokarton hoch. Faltet beide langsam mit den Fingern in der Mitte, ohne zu kommentieren.\nGibt beide herum: „Fahrt mit dem Finger über den Knick.“\nFragt: „Gleiches Material, gleicher Knick. Was könnte anders sein?“\nHält die Vermutungen an der Tafel fest und deckt noch nichts auf.",
-    "kinder": "Fühlen und beschreiben: „Die eine ist glatt, die andere sperrt sich.“\nVermuten, zum Beispiel: „Eine ist dicker.“ „Sie wurde anders gedrückt.“ „Im Karton ist etwas drin.“",
+    "lehrer": "Gibt jedem Paar zwei gleich aussehende Karten aus Fotokarton: „Jedes Kind faltet eine Karte in der Mitte, die kurzen Kanten aufeinander, nur mit den Fingern. Dann tauscht und fahrt über den Knick.“\nFragt: „Gleiches Material, gleicher Handgriff. Warum fühlen sich die Knicke verschieden an?“\nHält die Vermutungen an der Tafel fest und deckt noch nichts auf.",
+    "kinder": "Falten, tauschen und fühlen: „Meine ist glatt, deine sperrt sich und wird zackig.“\nVermuten, zum Beispiel: „Eine ist dicker.“ „Wir haben verschieden fest gedrückt.“ „Im Karton ist etwas drin.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "2 vorbereitete Karten DIN A6, eine längs, eine quer zur Laufrichtung"
+      "name": "je Paar 2 Karten DIN A6 aus Fotokarton, eine längs, eine quer zur Laufrichtung"
      }
     ],
-    "kommentar": "Der Widerspruch gleiches Material und anderes Ergebnis erzeugt eine echte Forschungsfrage."
+    "kommentar": "Jedes Kind spürt den Widerspruch in den eigenen Fingern, nicht nur an zwei Karten, die herumgehen. Das macht daraus eine Frage, die die Kinder klären wollen."
    },
    {
     "phase": "Reißprobe und Feuchtprobe",
@@ -204,7 +205,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Lässt drei Paare ihre Bögen an die Tafel halten: „Zeigt den glatten Riss und die Rolle.“\nZeichnet Fasern als viele kurze Striche in eine Richtung und nennt den Begriff Laufrichtung.\nErklärt: Beim Herstellen legen sich die Fasern meist in eine Richtung.\nHolt die zwei Karten vom Anfang zurück: „Was vermutet ihr jetzt?“",
+    "lehrer": "Lässt drei Paare ihre Bögen an die Tafel halten: „Zeigt den glatten Riss und die Rolle.“\nZeichnet Fasern als viele kurze Striche in eine Richtung und nennt den Begriff Laufrichtung.\nErklärt: Beim Herstellen legen sich die Fasern meist in eine Richtung.\nLässt die zwei Karten vom Anfang hochhalten: „Was vermutet ihr jetzt?“",
     "kinder": "Zeigen und sagen: „Entlang der Fasern reißt es glatt.“\nUnterscheiden: Riss quer zu den Fasern ist fransig.\nPrüfen die Vermutung vom Anfang: „Bei einer Karte liegt der Knick quer zu den Fasern.“",
     "medien": [
      {
@@ -214,7 +215,7 @@
      },
      {
       "typ": "frei",
-      "name": "2 Karten vom Einstieg"
+      "name": "die Karten vom Einstieg"
      },
      {
       "typ": "blatt",
@@ -237,8 +238,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt die Biegeprobe: Quadrat leicht wie eine Brücke biegen, dann um eine Vierteldrehung wenden. Wo es leichter nachgibt, läuft die Biegung mit den Fasern.\nMacht das Rillen vor: Stahlmaßstab anlegen, mit der Spitze des Falzbeins einmal fest entlangziehen.\nGibt die Lupen aus und fragt: „Welche Kante würdest du für etwas Schönes nehmen?“",
-    "kinder": "Bestimmen mit der Biegeprobe die Richtung und zeichnen Pfeile.\nFalzen ein Quadrat längs, eines quer, ohne Rille.\nFalzen zwei Quadrate quer, eines davon vorher gerillt.\nVergleichen mit der Lupe und notieren.",
+    "lehrer": "Zeigt die Biegeprobe: Quadrat leicht wie eine Brücke biegen, dann um eine Vierteldrehung wenden. Wo es leichter nachgibt, läuft die Biegung mit den Fasern.\nLässt auf jedes Quadrat den Pfeil zeichnen.\nMacht das Rillen vor: Stahlmaßstab anlegen, mit der Spitze des Falzbeins einmal fest entlangziehen.\nGibt die Lupen aus und fragt: „Welche Kante würdest du für etwas Schönes nehmen?“",
+    "kinder": "Bestimmen mit der Biegeprobe die Richtung und zeichnen Pfeile.\nFalzen ein Quadrat längs und eines quer, beide ohne Rille.\nRillen die beiden anderen und falzen wieder eines längs und eines quer.\nVergleichen mit der Lupe und notieren.",
     "medien": [
      {
       "typ": "frei",
@@ -253,7 +254,7 @@
       "ref": "b1"
      }
     ],
-    "kommentar": "Nur eine Sache wird jedes Mal verändert. So lässt sich sagen, was die Kante glatter macht.",
+    "kommentar": "Vier Quadrate, zwei Fragen: Richtung und Rille. In jedem Vergleich ändert sich nur eine Sache, deshalb lässt sich sagen, was die Kante glatter macht.",
     "auftrag": [
      "14 Minuten",
      "Falzt vier Quadrate und vergleicht die Kanten.",
@@ -266,11 +267,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Vergleicht zuerst nur längs und quer mit den Wörtern „glatt“ und „rau“."
+      "t": "Falzt zuerst nur die beiden Quadrate ohne Rille, längs und quer, und vergleicht mit den Wörtern „glatt“ und „rau“."
      },
      {
       "n": "Erweitert",
-      "t": "Vergleicht alle vier und sagt, ob die Richtung oder die Rille mehr ausmacht."
+      "t": "Falzt alle vier, legt sie nach der Glätte der Kante in eine Reihe und sagt, ob die Richtung oder die Rille mehr ausmacht."
      }
     ]
    },
@@ -289,7 +290,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt einen fertigen Aufsteller und die Maßzeichnung: 21 cm lang, 15 cm breit, Falte in der Mitte.\nSagt: „Erst die Richtung prüfen, dann anreißen. Die Falte läuft mit dem Pfeil.“\nGibt jedem Kind ein Quadrat Fotokarton 25 × 25 cm.\nKontrolliert vor dem Schneiden jede angerissene Linie: „Zeig mir deinen Pfeil.“",
+    "lehrer": "Zeigt einen fertigen Aufsteller und die Maßzeichnung: 21 cm lang, 15 cm breit, Falte in der Mitte längs, sodass zwei Flächen von 7,5 cm entstehen.\nSagt: „Erst die Richtung prüfen, dann anreißen. Die Falte läuft mit dem Pfeil.“\nGibt jedem Kind ein Quadrat Fotokarton 25 × 25 cm.\nKontrolliert vor dem Schneiden jede angerissene Linie: „Zeig mir deinen Pfeil.“",
     "kinder": "Machen die Biegeprobe am eigenen Quadrat und zeichnen den Pfeil.\nReißen 21 × 15 cm an, die lange Seite parallel zum Pfeil, und schneiden aus.\nSchreiben den Namen groß in die untere Hälfte.\nMarkieren an beiden kurzen Seiten 7,5 cm, rillen und falzen.",
     "medien": [
      {
@@ -364,8 +365,8 @@
     "kommentar": "Die Frage nach dem neuen Bogen prüft, ob die Kinder die Probe als Werkzeug verstanden haben."
    }
   ],
-  "material": "Je Paar: 2 Stücke Zeitung (etwa A4), 2 Bogen Kopierpapier A5, 2 Quadrate Kopierpapier 10 × 10 cm, 4 Quadrate Fotokarton 10 × 10 cm, 1 Teller mit feuchtem Schwamm, Falzbein, Stahlmaßstab, Winkel, Lupe\nJe Kind: 1 Quadrat Fotokarton 25 × 25 cm, Schere, Bleistift, Filzstift\nLehrkraft: 2 Karten DIN A6 aus Fotokarton, Musteraufsteller, 4 Pappschablonen 21 × 15 cm mit Pfeil, 6 Stücke Verpackungskarton, Lappen",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder lernen eine Materialeigenschaft durch faire Proben kennen und nutzen sie sofort.\n– Die Proben entscheiden, nicht die Lehrkraft. Unklare Ergebnisse dürfen stehen bleiben und werden wiederholt.\nDifferenzierung\n– Basis: weniger Risse, Pfeilkarte, Schablone.\n– Erweitert: zusätzlicher Riss, Maßzeichnung, unbekannter Karton.\nTypische Stellen\n– Pfeil nach dem Schneiden verloren: Pfeil auf das Stück zeichnen, das zum Aufsteller wird.\n– Zu viel Wasser: Das Papier liegt schlaff. Nur kurz auflegen.\n– Kante wird trotz allem rau: Rille nachziehen, nicht fester drücken.\nSicherheit\n– Falzbein ist kein Spielzeug und bleibt auf dem Tisch. Schere geschlossen weitergeben. Nasse Stellen sofort wischen.\nWenn die Zeit knapp wird\n– Falzprobe nur mit zwei Quadraten (längs und quer), Rille beim Aufsteller vormachen.",
+  "material": "Je Paar: 2 Karten DIN A6 aus Fotokarton (eine längs, eine quer), 2 Stücke Zeitung (etwa A4), 2 Bogen Kopierpapier A5, 2 Quadrate Kopierpapier 10 cm, 4 Quadrate Fotokarton 10 cm, 1 Teller mit feuchtem Schwamm, Falzbein, Stahlmaßstab, Winkel, Lupe, 1 quadratisches Stück Altpapier\nJe Kind: 1 Quadrat Fotokarton 25 cm, Schere, Bleistift, Filzstift\nLehrkraft: Musteraufsteller, 4 Pappschablonen 21 cm × 15 cm mit Pfeil, 6 Stücke Verpackungskarton, Lappen",
+  "notizen": "Plan B\n– Eine Probe zeigt nichts Deutliches: Das Ergebnis stehen lassen, die Probe wiederholen und eine zweite dazunehmen. Die Proben entscheiden, nicht die Lehrkraft.\n– Zeit knapp: Falzprobe nur ohne Rille, das Rillen beim Aufsteller vormachen.\nErwartete Ergebnisse\n– Längs zur Laufrichtung: glatter Riss, leichtes Falzen, glatte Kante. Quer: fransig und störrisch.\n– Die Rolle der Feuchtprobe liegt längs zur Laufrichtung.\nTypische Stellen\n– Pfeil nach dem Schneiden verloren: ihn auf das Stück zeichnen, das zum Aufsteller wird.\n– Zu viel Wasser: Das Papier liegt schlaff. Nur kurz auflegen.\n– Kante bleibt rau: Rille nachziehen, nicht fester drücken.\nSicherheit\n– Falzbein bleibt auf dem Tisch. Schere geschlossen weitergeben. Nasse Stellen sofort wischen.\nOrganisation\n– Zuschnitte je Paar in eine Schale legen. Schwämme stehen nur auf Tellern.",
   "sachanalyse": "Die Laufrichtung\n– Beim Herstellen ordnen sich die meisten Fasern in eine Richtung, die Laufrichtung genannt wird [[zhdklauf]]\n– Mit den Fasern lässt sich Papier leicht biegen und falzen, quer zu ihnen wehrt es sich deutlich [[zhdklauf]]\n– Auf den schnellen Sieben der Papiermaschine richten sich die Fasern mehr oder weniger stark aus [[guvpap]]\nSo wird sie gefunden\n– Ein Riss in Laufrichtung läuft glatt, ein Riss quer dazu franst aus [[zhdklauf]]\n– Angefeuchtetes Papier rollt sich ein, die Rolle liegt längs zur Laufrichtung [[zhdklauf]]\n– Einseitig befeuchtetes Papier dehnt sich vor allem quer zur Laufrichtung [[guvpap]]\nFalzen und Anwenden\n– Ohne Falzen würde fester Karton an der Faltlinie brechen [[frfalz]]\n– Das Falzbein wird flach angesetzt und mehrmals kräftig über die Linie gezogen [[frfalz]]\n– Bei Büchern soll die Laufrichtung parallel zum Rücken liegen, sonst wellt sich der Buchblock [[guvpap]]\n– Erzeugnisse bis etwa 150 g je Quadratmeter heißen Papier, bis etwa 600 g Karton [[guvpap]]",
   "lernvoraussetzungen": "Die Kinder können mit Lineal in Zentimetern messen und an einer Linie schneiden. Falzbein und Falzen sind aus früherem Arbeiten bekannt oder werden kurz vorgemacht. Vergleiche, bei denen nur eine Sache geändert wird, sind noch ungewohnt.",
   "lv": {
@@ -425,11 +426,15 @@
   },
   "vorher": [
    {
-    "t": "Alle Proben mit genau den Sorten ausprobieren: Zeitung muss in einer Richtung sichtbar glatter reißen, das Kopierpapierquadrat muss sich beim Anfeuchten einrollen, die beiden Einstiegskarten müssen sich fühlbar unterscheiden",
+    "t": "Alle Proben mit genau den Sorten ausprobieren: Zeitung reißt in einer Richtung sichtbar glatter, das Kopierpapierquadrat rollt sich beim Anfeuchten, die beiden Einstiegskarten fühlen sich verschieden an",
     "tage": 5
    },
    {
-    "t": "Die 10 × 10 und 25 × 25 cm Quadrate aus Fotokarton zuschneiden (etwa 4 Bogen 50 × 70 cm)",
+    "t": "Laufrichtung der Fotokartonbogen bestimmen und je Paar zwei A6-Karten längs und quer zuschneiden",
+    "tage": 3
+   },
+   {
+    "t": "Je Paar 4 Quadrate 10 cm und je Kind 1 Quadrat 25 cm aus Fotokarton zuschneiden",
     "tage": 2
    },
    {
@@ -481,7 +486,47 @@
    "Die Schülerinnen und Schüler können an vier Quadraten aus Fotokarton mit genauem Blick die Falzkanten längs und quer sowie mit und ohne Rille vergleichen.",
    "Die Schülerinnen und Schüler können mit Schablone oder Stahlmaßstab passend zur Laufrichtung einen Tischaufsteller anreißen.",
    "Die Schülerinnen und Schüler können am eigenen Aufsteller mit einem Satz mit „weil“ die Lage der Falte begründen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Erst vorhersagen, dann reißen",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar ein Blatt aus einem alten Heft, quadratisch geschnitten: „Prüft zuerst mit der Feuchtprobe oder der Biegeprobe. Zeichnet den Pfeil. Sagt dann voraus, welcher Riss glatt wird.“\nFragt: „Stimmt die Vorhersage? Was macht ihr, wenn zwei Proben verschiedenes zeigen?“",
+   "kinder": "Prüfen, zeichnen den Pfeil und sagen: „Von oben nach unten wird er glatt.“\nReißen beide Richtungen und vergleichen mit der Vorhersage.\nSagen: „Dann prüfen wir noch einmal.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 quadratisches Stück Altpapier"
+    },
+    {
+     "typ": "frei",
+     "name": "feuchter Schwamm auf Teller"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Aufsteller vor der Zeit stehen. Die Kinder nutzen die Proben, um etwas vorherzusagen, und prüfen ein Ergebnis mit einem zweiten Verfahren."
+  },
+  "dida": {
+   "exemplar": "Die Laufrichtung steht für Eigenschaften eines Werkstoffs, die man nicht sieht, aber mit einer Probe herausfinden kann. Wer so an Papier herangeht, prüft später auch bei Karton, Holz oder Stoff, bevor er anreißt. Der Tischaufsteller ist das kleinste Werkstück, an dem die Richtung der Falte über das Gelingen entscheidet.",
+   "gegenwart": "Drittklässler haben erlebt, dass sich eine Zeitung in eine Richtung sauber reißen lässt und in die andere zackig wird, oder dass Bastelbilder nach dem Kleben wellig werden. Erklärt hat es ihnen meist niemand. Namensschilder auf dem Tisch kennen sie aus Klasse und Familie.",
+   "zukunft": "Beim Buchbinden in Klasse 4 muss die Laufrichtung parallel zum Rücken liegen, sonst wellt sich der Buchblock. Beim Holz begegnet den Kindern wieder eine Faserrichtung. Das faire Vergleichen mit nur einer Änderung wird in jedem weiteren Versuch gebraucht.",
+   "struktur": "Beim Herstellen ordnen sich die meisten Fasern in eine Richtung. Davon hängt ab, wie ein Blatt reißt, sich rollt, biegt und falzt. Die Rille ist ein zweiter, unabhängiger Einfluss auf die Kante, deshalb werden Richtung und Rille getrennt geprüft.",
+   "zugang": "Zwei gleich aussehende Karten verhalten sich beim Falten verschieden, und jedes Kind spürt das selbst. Die Ursache ist unsichtbar und wird erst durch Reißen und Anfeuchten erschlossen. Am Aufsteller wird die gefundene Richtung sofort gebraucht.",
+   "reduktion": "Gesagt wird: Die meisten Fasern liegen in einer Richtung. Wie die Papiermaschine das bewirkt und warum feuchte Fasern sich quer stärker dehnen, bleibt bis auf einen Satz weg. Pappe und Flächengewicht kommen nicht vor, weil nur Papier und Karton in die Hand genommen werden.",
+   "methodik": "Die Proben beginnen an Papier, wo man den Unterschied am deutlichsten sieht, und wandern erst dann zum Karton. Der Fachbegriff kommt nach den zwei Proben, damit er etwas Erlebtes benennt. Die Kinder arbeiten zu zweit mit je eigenen Stücken, eine Vorführung am Pult würde das Fühlen an der Kante ersetzen.",
+   "diff": "Alle bestimmen eine Laufrichtung, vergleichen Kanten und bauen den Aufsteller. Basis hat Pfeilkarte, zwei Quadrate zum Falzen und die Schablone, Erweitert alle vier Quadrate, Stahlmaßstab, Winkel und Verpackungskarton. Die Lehrkraft entscheidet bei der Zwischensicherung: Wer den Pfeil noch nicht an den glatten Riss legen kann, bekommt die Schablone.",
+   "schwierig": "Kinder halten festeres Drücken für die Lösung: die quer gefalzte Karte kräftig nachstreichen und die Kante erneut vergleichen lassen. Beim Drehen des Bogens geht die Richtung verloren: vor jedem Reißen den Kreis oben malen. Anreißen quer zum Pfeil: vor dem Schneiden lässt sich die Lehrkraft Pfeil und Falte zeigen."
+  }
  },
  "blaetter": [
   {
@@ -551,15 +596,15 @@
        "So sieht die Kante aus"
       ],
       [
-       "längs zur Laufrichtung",
-       ""
-      ],
-      [
-       "quer zur Laufrichtung",
+       "längs, ohne Rille",
        ""
       ],
       [
        "quer, ohne Rille",
+       ""
+      ],
+      [
+       "längs, mit Rille",
        ""
       ],
       [
@@ -584,7 +629,7 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20520%20260%22%20width%3D%22520%22%20height%3D%22260%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%2260%22%20y%3D%2230%22%20width%3D%22420%22%20height%3D%22180%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cline%20x1%3D%2260%22%20y1%3D%22120%22%20x2%3D%22480%22%20y2%3D%22120%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%2212%208%22/%3E%3Ctext%20x%3D%22270%22%20y%3D%22112%22%20text-anchor%3D%22middle%22%20font-size%3D%2220%22%20fill%3D%22%231e2633%22%3EFalte%20in%20der%20Mitte%3C/text%3E%3Cline%20x1%3D%22160%22%20y1%3D%2270%22%20x2%3D%22380%22%20y2%3D%2270%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%224%22/%3E%3Cpolygon%20points%3D%22380%2C60%20405%2C70%20380%2C80%22%20fill%3D%22%232d6cdf%22/%3E%3Ctext%20x%3D%22270%22%20y%3D%2255%22%20text-anchor%3D%22middle%22%20font-size%3D%2220%22%20fill%3D%22%232d6cdf%22%3ELaufrichtung%3C/text%3E%3Ctext%20x%3D%22270%22%20y%3D%22180%22%20text-anchor%3D%22middle%22%20font-size%3D%2222%22%20fill%3D%22%231e2633%22%3EName%3C/text%3E%3Ctext%20x%3D%22270%22%20y%3D%22245%22%20text-anchor%3D%22middle%22%20font-size%3D%2224%22%20fill%3D%22%231e2633%22%3E21%20cm%3C/text%3E%3Ctext%20x%3D%2230%22%20y%3D%22125%22%20text-anchor%3D%22middle%22%20font-size%3D%2224%22%20fill%3D%22%231e2633%22%20transform%3D%22rotate%28-90%2030%20125%29%22%3E15%20cm%3C/text%3E%3Ctext%20x%3D%22505%22%20y%3D%2275%22%20text-anchor%3D%22middle%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%20transform%3D%22rotate%2890%20505%2075%29%22%3E7%2C5%20cm%3C/text%3E%3Ctext%20x%3D%22505%22%20y%3D%22165%22%20text-anchor%3D%22middle%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%20transform%3D%22rotate%2890%20505%20165%29%22%3E7%2C5%20cm%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 260' width='520' height='260' font-family='Arial,sans-serif'%3E%3Crect x='60' y='30' width='420' height='180' fill='%23fff' stroke='%231e2633' stroke-width='3'/%3E%3Cline x1='60' y1='120' x2='480' y2='120' stroke='%231e2633' stroke-width='2' stroke-dasharray='12 8'/%3E%3Ctext x='270' y='112' text-anchor='middle' font-size='20' fill='%231e2633'%3EFalte in der Mitte%3C/text%3E%3Cline x1='160' y1='70' x2='380' y2='70' stroke='%232d6cdf' stroke-width='4'/%3E%3Cpolygon points='380,60 405,70 380,80' fill='%232d6cdf'/%3E%3Ctext x='270' y='55' text-anchor='middle' font-size='20' fill='%232d6cdf'%3ELaufrichtung%3C/text%3E%3Ctext x='270' y='180' text-anchor='middle' font-size='22' fill='%231e2633'%3EName%3C/text%3E%3Ctext x='270' y='245' text-anchor='middle' font-size='24' fill='%231e2633'%3E21 cm%3C/text%3E%3Ctext x='30' y='125' text-anchor='middle' font-size='24' fill='%231e2633' transform='rotate(-90 30 125)'%3E15 cm%3C/text%3E%3Ctext x='505' y='75' text-anchor='middle' font-size='17' fill='%231e2633' transform='rotate(90 505 75)'%3E7,5 cm%3C/text%3E%3Ctext x='505' y='165' text-anchor='middle' font-size='17' fill='%231e2633' transform='rotate(90 505 165)'%3E7,5 cm%3C/text%3E%3C/svg%3E",
      "ratio": 0.5,
      "breite": 80,
      "unter": "So wird dein Tischaufsteller"

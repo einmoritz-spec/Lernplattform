@@ -113,7 +113,7 @@
     "diff": {
      "an": true,
      "basis": "mit den echten Türmen als Vorlage",
-     "erw": "mit allen Paaren bis 10 mit dem Unterschied 4"
+     "erw": "mit drei verschiedenen Turmpaaren mit dem Unterschied 4"
     }
    }
   ],
@@ -286,7 +286,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Sucht alle Turmpaare bis 10 Würfel, bei denen 4 überstehen, und malt sie: 5 und 1, 6 und 2 und so weiter."
+      "t": "Sucht Turmpaare mit 4 roten Kästchen, etwa 5 und 1, 6 und 2, 7 und 3, und malt so viele davon, wie auf das Blatt passen."
      }
     ]
    },
@@ -316,7 +316,7 @@
    }
   ],
   "material": "Je Paar (12): 20 Steckwürfel in zwei Farben und 6 rote, 2 Würfel (für Basis-Paare 2 Würfel mit 1, 2, 3, 1, 2, 3), 30 Muggelsteine\nJe Kind: 1 Karoblatt mit 2 cm Kästchen, Buntstifte\nLehrkraft: 2 Türme (8 blau, 5 gelb) und Würfel für die Paare 7 und 4, 5 und 2, 6 und 6",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Zwei Mengen bleiben liegen und werden verglichen. Das Überstehende ist der Unterschied.\n– Der Weg zum Ergänzen: Die fehlenden Würfel werden aufgesteckt und in eigener Farbe gezählt.\n– Keine Rechenzeichen und kein Fachwort. Die Kinder sprechen „um 3 höher“ und „3 fehlen“.\nDifferenzierung\n– Basis: Zahlen bis 3, Türme als Vorlage beim Malen.\n– Erweitert: vorhersagen, alle Paare mit Unterschied 4 (5 und 1 bis 10 und 6).\n– Alle würfeln, bauen, zählen und malen.\nPlan B\n– Ohne Steckwürfel werden Muggelsteine in zwei Reihen nebeneinandergelegt, Anfang an Anfang.\nBeobachten\n– Wer beide Türme ganz zählt statt nur das Überstehende, bekommt die Frage: „Wie viele haben beide?“\nWenn die Zeit knapp wird\n– Das zweite Bild entfällt, im Halbkreis reicht das Paar 7 und 4 neben 5 und 2.",
+  "notizen": "Plan B\n– Ohne Steckwürfel: Muggelsteine in zwei Reihen legen, Anfang an Anfang.\n– Zeit knapp: nur ein Bild malen, im Halbkreis reichen die Paare 7 und 4 sowie 5 und 2.\nErwartetes Ergebnis\n– Bei 7 und 4 sowie 5 und 2 stehen je 3 Würfel über, bei 6 und 6 keiner.\nSicherheit\n– Muggelsteine nicht in den Mund.\nBeobachten\n– Wer beide Türme ganz zählt, bekommt die Frage: „Wie viele haben beide?“",
   "sachanalyse": "Ergänzen und Abziehen\n– Abziehen und Ergänzen sollen möglichst ab Klasse 1 gleich viel Platz im Unterricht haben [[pkbbi2 5]]\n– Später wird beim Auffüllen aus einer Minusaufgabe eine Ergänzungsaufgabe [[pkbbi2 5]]\n– Manchmal ist Ergänzen der geschickte Weg, etwa von 698 bis 701 [[pkbsr 2]]\nUnterschiede bestimmen\n– Ein Unterschied kann in Bewegung (Ergänzen) oder ruhend (Vergleichen) bestimmt werden [[pkarsv 24]]\n– Anzahlen lassen sich durch Abzählen oder durch Eins-zu-eins-Zuordnung vergleichen [[pkazvh 1]]\n– Das Bestimmen des Unterschieds bereitet Ergänzungsaufgaben wie 5 + __ = 8 vor [[pkazvh 1]]\n– Manche zählen als Unterschied die Zahlen, die zwischen den beiden Zahlen liegen [[pkasvh 3]]\n– Darstellungen mit Material, Bild und Sprache werden immer wieder verbunden [[pkarsv 20]]",
   "lernvoraussetzungen": "Die Kinder zählen bis 10 sicher ab, können Steckwürfel zu Türmen zusammenstecken und Würfelbilder lesen. Lesen und Schreiben sind nicht nötig.",
   "lv": {
@@ -398,17 +398,17 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Beide würfeln",
+      "v": "würfeln",
       "r": "",
       "bild": "zeichen:zuzweit"
      },
      {
-      "v": "Turm bauen",
+      "v": "bauen",
       "r": "",
       "bild": "zeichen:bauen"
      },
      {
-      "v": "Daneben stellen und schauen",
+      "v": "vergleichen",
       "r": "",
       "bild": "zeichen:schauen"
      },
@@ -431,7 +431,42 @@
    "Der Schüler kann durch Aufstecken andersfarbiger Würfel richtig die fehlende Anzahl bis zur gleichen Höhe bestimmen.",
    "Der Schüler kann im Gespräch im Halbkreis mit eigenen Worten erklären, dass ganz verschiedene Türme gleich weit auseinander sein können.",
    "Der Schüler kann auf dem Karoblatt sorgfältig ein Turmpaar mit rot gefärbtem Überstand malen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Turm hinter dem Tuch",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Stellt einen Turm aus 4 gelben Würfeln hin und hält einen zweiten hinter einem Tuch: „Mein Turm ist um 2 höher. Baut ihn.“\nHebt das Tuch und lässt vergleichen. Dann: „Mein nächster Turm ist um 3 kleiner als ein Turm mit 8.“",
+   "kinder": "Bauen den 4er-Turm nach, stecken 2 Würfel auf und zeigen 6.\nVergleichen mit dem verdeckten Turm.\nNehmen beim zweiten Mal von 8 Würfeln 3 ab und zeigen 5.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Tuch, Steckwürfel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Bilder früh fertig sind. Jetzt ist der Unterschied bekannt und ein Turm gesucht, die Kinder benutzen die Beziehung also andersherum."
+  },
+  "dida": {
+   "exemplar": "Zwei Türme nebeneinander sind der durchsichtigste Fall eines Unterschieds. Was beide haben, steht Seite an Seite, was nur einer hat, guckt oben heraus. Daran lässt sich jeder Vergleich zweier Anzahlen erklären, auch bei Plättchenreihen oder Strichlisten.",
+   "gegenwart": "„Du hast mehr als ich“ ist in Klasse 1 ein täglicher Streit beim Bauen, Sammeln und Teilen. Die Frage, wie viel mehr, können viele noch nicht beantworten, weil sie nur den ganzen Turm zählen.",
+   "zukunft": "Später werden aus dem Aufstecken Aufgaben wie 5 + __ = 8, noch später das Auffüllen beim schriftlichen Subtrahieren. Der Unterschied kehrt auch beim Ablesen von Säulendiagrammen wieder.",
+   "struktur": "Zwei Anzahlen und ihr Unterschied hängen fest zusammen: Kleiner Turm und Überstand ergeben den großen. Deshalb können Türme ganz verschieden hoch sein und doch gleich weit auseinander. Bei gleicher Höhe gibt es keinen Unterschied.",
+   "zugang": "Die Türme werden wortlos hingestellt, und alle sehen sofort, welcher höher ist. Die Nachfrage „Wie viel höher?“ kann man nicht mehr durch Hinsehen allein beantworten. Steine als Gewinn machen den Überstand zu etwas, das man haben will.",
+   "reduktion": "Verglichen wird nur bis 10 und nur in der Höhe. Minuszeichen, Gleichung und das Wort Unterschied bleiben weg, die Kinder sagen „um 3 höher“ oder „3 fehlen“. Das ist fachlich richtig, weil Vergleichen und Ergänzen denselben Unterschied bestimmen.",
+   "methodik": "Zuerst wird nur gezeigt, dann gezählt, dann aufgesteckt, zuletzt gemalt. Wer sofort malt, malt zwei Türme und sieht den Überstand nicht als eigenes Stück. Das Spiel zu zweit kommt früh, weil jedes Kind viele Vergleiche braucht und im Kreis nur wenige drankämen.",
+   "diff": "Alle würfeln, bauen, ergänzen und malen. Basis würfelt mit den Zahlen 1 bis 3 und malt am Turm entlang. Erweitert sagt den Unterschied vor dem Bauen und sucht mehrere Paare mit Unterschied 4. Wer im Spiel den ganzen Turm zählt, bekommt den kleinen Würfel.",
+   "schwierig": "Ein Kind zählt den ganzen höheren Turm: den gleichen Teil mit der Hand abdecken. Türme stehen verschieden hoch, weil einer auf dem Mäppchen steht: beide auf den Tisch stellen lassen. Beim Malen beginnen die Türme nicht auf einer Linie: die untere Linie vorher mit dem Finger nachfahren."
+  }
  },
  "blaetter": []
 }

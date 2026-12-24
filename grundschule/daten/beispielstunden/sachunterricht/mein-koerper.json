@@ -13,8 +13,8 @@
     "selbst"
    ],
    "quelle": {
-    "id": "pr-ges",
-    "t": "Merkmale sexueller Selbstbestimmung beschreiben (z.B. über den eigenen Körper selbst bestimmen) sowie angenehme und unangenehme Berührungen unterscheiden und darauf bezogene Wünsche ausdrücken"
+    "id": "th26-s-21",
+    "t": "eigene Bedürfnisse im zwischenmenschlichen Umgang artikulieren und unerwünschtes Verhalten von anderen klar und angemessen benennen (DS)."
    }
   },
   "kinderziel": "Heute übe ich, auf mein Gefühl zu hören, Stopp zu sagen und mir Hilfe zu holen.",
@@ -120,8 +120,14 @@
       "name": "Handpuppe Mika"
      },
      {
-      "typ": "frei",
-      "name": "zwei große Gefühlsgesichter (froh, unwohl) und eine Karte mit Fragezeichen"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gefühlskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltexte"
      }
     ],
     "kommentar": "Die Puppe schafft Abstand: Die Kinder können über Gefühle sprechen, ohne Eigenes preiszugeben. Die Stunde stärkt und macht keine Angst."
@@ -140,16 +146,23 @@
     "tz": [
      1
     ],
-    "lehrer": "Liest Situationskarten vor: Oma will Mika zur Begrüßung küssen. Ein Freund nimmt Mika beim Spielen an die Hand. Ein Kind zieht Mika an den Haaren. Eine Freundin umarmt Mika, als Mika gerade allein sein will.\nLässt nach jeder Karte mit dem Daumen zeigen: hoch, runter oder zur Seite.\nFragt bei Oma: „Darf Mika Nein sagen, obwohl Mika Oma lieb hat?“\nHält den Satz fest: „Mein Körper gehört mir. Ich darf meinem Gefühl trauen.“",
+    "lehrer": "Zeigt die vier Bilder und erzählt dazu: Oma will Mika zur Begrüßung küssen. Ein Freund nimmt Mika beim Spielen an die Hand. Ein Kind zieht Mika an den Haaren. Eine Freundin umarmt Mika, als Mika gerade allein sein will.\nLässt nach jeder Karte mit dem Daumen zeigen: hoch, runter oder zur Seite.\nFragt bei Oma: „Darf Mika Nein sagen, obwohl Mika Oma lieb hat?“\nHält den Satz fest: „Mein Körper gehört mir. Ich darf meinem Gefühl trauen.“",
     "kinder": "Zeigen mit dem Daumen und begründen freiwillig.\nStellen fest, dass nicht alle gleich zeigen.\nAntworten: „Ja, Mika darf Nein sagen. Winken geht auch.“\nSprechen den Merksatz nach.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "vier Situationskarten mit einfachen Zeichnungen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Mika-Bilder"
      },
      {
-      "typ": "frei",
-      "name": "Merksatzstreifen „Mein Körper gehört mir.“"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Merksatz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltexte"
      }
     ],
     "kommentar": "Verschiedene Daumen sind hier richtig: Nicht die Handlung allein entscheidet, sondern wie es sich für das Kind anfühlt, auch bei Menschen, die es mag."
@@ -174,16 +187,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "freie Fläche mit zwei Reihen"
+      "name": "freie Fläche für zwei Reihen"
      },
      {
-      "typ": "frei",
-      "name": "Stopp-Hand als Bildkarte"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stopp-Karte"
      }
     ],
     "kommentar": "Das Stopp wird mit dem ganzen Körper geübt. Die Kinder erleben, dass jedes Kind seine eigene Grenze hat und dass ein Stopp sofort gilt. Das Spiel ist freiwillig und kommt ohne Berührung aus.",
     "auftrag": [
-     "5 Minuten",
+     "8 Minuten",
      "Geht langsam aufeinander zu und sagt Stopp, wenn es euch reicht.",
      "Zu zweit, dann tauschen",
      "Vormachen, Stopp-Hand an der Tafel",
@@ -229,6 +243,16 @@
      "Fertig, wenn mindestens in drei Kästen jemand ist.",
      "Du darfst es der Lehrkraft leise zeigen, du musst nicht.",
      "Blatt „Meine Helferhand“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt ein bis drei Menschen in die Kästen der Helferhand und zeigt, wer das ist, wenn er möchte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt fünf Kästen, auch mit Menschen außerhalb der Familie, und bearbeitet die Geheimnisfrage mündlich oder mit einem Satz."
+     }
     ]
    },
    {
@@ -261,8 +285,8 @@
     "kommentar": "Die Kinder geben den Weg in eigenen Worten an die Puppe weiter. Das Gesprächsangebot nach der Stunde ist wichtig, weil ein Kind sich erst später melden kann."
    }
   ],
-  "material": "Handpuppe Mika, zwei große Gefühlsgesichter und eine Karte mit Fragezeichen, Merksatzstreifen „Mein Körper gehört mir.“\nVier Situationskarten mit einfachen Zeichnungen (Oma will küssen, Freund nimmt die Hand, an den Haaren ziehen, Umarmung beim Alleinseinwollen)\nBildkarte Stopp-Hand, freie Fläche für zwei Reihen\nJe Kind: Blatt „Meine Helferhand“, Stifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht trägt die Stunde: Mein Gefühl zählt, ich darf Stopp sagen und mir Hilfe holen.\n– Gesprochen wird über die Figur Mika, nicht über eigene Erlebnisse.\n– Berührungen, die nötig sind, etwa beim Arzt oder an der Straße, können auf Nachfrage als eigener Fall besprochen werden: Auch dabei darf man sagen, dass es unangenehm ist.\n\nDifferenzierung\n– Basis: auf Gesichter zeigen, Stopp nur mit der Hand, Personen malen.\n– Erweitert: ganzen Stopp-Satz sprechen, Geheimnisaufgabe auf dem Blatt, Hilfe außerhalb der Familie nennen.\n\nSchutz und Vorbereitung\n– Vorher die Eltern informieren und klären, wer in der Schule bei Sorgen hilft und welche Beratungsstelle zuständig ist.\n– Niemand muss etwas Persönliches erzählen oder sein Blatt zeigen. Blätter nicht aushängen.\n– Erzählt ein Kind von sich, ruhig zuhören, nicht vor der Klasse vertiefen und nach dem Vorgehen bei Verdacht handeln.\n\nWenn die Zeit knapp wird\n– In der Erarbeitung nur zwei Situationskarten (Oma und Haare) verwenden.",
+  "material": "Handpuppe Mika (für die Reserve eine zweite)\nFreie Fläche für zwei Reihen\nJe Kind: Blatt „Mein Körper gehört mir“, Stifte",
+  "notizen": "Plan B\n– Zeit knapp: nur die Bilder „Oma“ und „An den Haaren“.\n– Stopp-Spiel wird zu wild: Die Lehrkraft geht auf einzelne Kinder zu, alle anderen schauen.\nErwartete Ergebnisse\n– Daumen dürfen verschieden sein. Bei „An den Haaren“ zeigen meist alle nach unten.\nSchutz\n– Niemand muss Persönliches erzählen oder das Blatt zeigen. Blätter nicht aushängen.\n– Erzählt ein Kind von sich: ruhig zuhören, nicht vor der Klasse vertiefen, nach dem Vorgehen bei Verdacht handeln (nicht drängen, aufschreiben, Fachberatung).\nOrganisation\n– Wer nicht mitspielt, ist Stopp-Wächter.",
   "sachanalyse": "Selbstbestimmung und Verantwortung\n– Kinder sollen über ihren eigenen Körper selbst bestimmen, ungewollte Handlungen abwehren und sich dagegen abgrenzen [[lpslsa26 23]]\n– Geschieht etwas Unangenehmes, liegt die Verantwortung allein beim Täter oder bei der Täterin, nie beim Kind [[nwheft2]]\n– Trotzdem geben sich viele Kinder selbst die Schuld [[nwheft2]]\nHilfe für Kinder\n– Die Nummer gegen Kummer 116 111 ist anonym und kostenlos [[ngk]]\nVerhalten der Lehrkraft bei einem Verdacht\n– Ruhe bewahren und die verdächtigte Person nicht zur Rede stellen [[nwheft2]]\n– Mit dem Kind behutsam und mit offenen Fragen sprechen, ohne zu drängen [[nwheft2]]\n– Die Gespräche aufschreiben und eine Fachberatungsstelle einbeziehen [[nwheft2]]\n– Bei akuter Gefahr die Polizei rufen [[nwheft2]]",
   "lernvoraussetzungen": "Die Kinder kennen Gefühle wie Freude, Ärger und Angst aus dem Alltag und können einfachen Erzählungen folgen. Gesprächsregeln im Sitzkreis sind angebahnt. Lesen ist für die Stunde nicht nötig, weil alle Texte vorgelesen werden.",
   "lv": {
@@ -334,6 +358,150 @@
    "Der Schüler kann im Stopp-Spiel ohne Berührung deutlich mit Stimme und Hand die eigene Grenze anzeigen.",
    "Der Schüler kann mit Hilfe der Helferhand für sich selbst Menschen, bei denen man sich Hilfe holen kann, benennen.",
    "Der Schüler kann am Beispiel der Figur Mika mit eigenen Worten erklären, warum Hilfe holen kein Petzen ist."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gefühlskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ja-Gefühl",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "Nein-Gefühl",
+      "r": "",
+      "bild": "zeichen:schlecht"
+     },
+     {
+      "v": "Komisch",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Mika-Bilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Oma will küssen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 200%22 width=%22300%22 height=%22200%22 fill=%22none%22 stroke=%22%231e2633%22 stroke-width=%227%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2290%22 cy=%2250%22 r=%2218%22/%3E%3Cpath d=%22M90 68v60M90 128l-22 40M90 128l22 40%22/%3E%3Cpath d=%22M90 80L160 85%22/%3E%3Ccircle cx=%22220%22 cy=%2270%22 r=%2213%22/%3E%3Cpath d=%22M220 83v45M220 128l-16 30M220 128l16 30%22/%3E%3Cpath d=%22M220 95L190 115%22/%3E%3Cpath d=%22M150 40c-12-18-36 2 0 26c36-24 12-44 0-26z%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Hand nehmen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 200%22 width=%22300%22 height=%22200%22 fill=%22none%22 stroke=%22%231e2633%22 stroke-width=%227%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%22100%22 cy=%2240%22 r=%2218%22/%3E%3Cpath d=%22M100 58v60M100 118l-22 40M100 118l22 40%22/%3E%3Ccircle cx=%22200%22 cy=%2240%22 r=%2218%22/%3E%3Cpath d=%22M200 58v60M200 118l-22 40M200 118l22 40%22/%3E%3Cpath d=%22M100 75L150 100%22/%3E%3Cpath d=%22M200 75L150 100%22/%3E%3Cpath d=%22M100 75L65 100%22/%3E%3Cpath d=%22M200 75L235 100%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "An den Haaren",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 200%22 width=%22300%22 height=%22200%22 fill=%22none%22 stroke=%22%231e2633%22 stroke-width=%227%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2290%22 cy=%2250%22 r=%2218%22/%3E%3Cpath d=%22M90 68v60M90 128l-22 40M90 128l22 40%22/%3E%3Ccircle cx=%22215%22 cy=%2250%22 r=%2218%22/%3E%3Cpath d=%22M215 68v60M215 128l-22 40M215 128l22 40%22/%3E%3Cpath d=%22M90 80L185 38%22/%3E%3Cpath d=%22M200 36c-6-18 30-26 34-4M186 38l12-4M182 24l14 6%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Umarmen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 200%22 width=%22300%22 height=%22200%22 fill=%22none%22 stroke=%22%231e2633%22 stroke-width=%227%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%22120%22 cy=%2245%22 r=%2218%22/%3E%3Cpath d=%22M120 63v60M120 123l-22 40M120 123l22 40%22/%3E%3Ccircle cx=%22175%22 cy=%2245%22 r=%2218%22/%3E%3Cpath d=%22M175 63v60M175 123l-22 40M175 123l22 40%22/%3E%3Cpath d=%22M120 75L190 95%22/%3E%3Cpath d=%22M175 75L105 95%22/%3E%3Cpath d=%22M240 40c0-20 30-20 30 0c0 12-15 12-15 26M255 82v2%22/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Stopp und Merksatz",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Stopp!",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 200%22 width=%22300%22 height=%22200%22 fill=%22none%22 stroke=%22%231e2633%22 stroke-width=%227%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M110 190c-20-30-50-60-55-80c8-12 22-6 45 22V40c0-16 24-16 24 0v70V22c0-16 24-16 24 0v88V30c0-16 24-16 24 0v85V55c0-16 24-16 24 0v80c0 30-16 45-26 55z%22 fill=%22%23f6d3b5%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Mein Körper gehört mir.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 200%22 width=%22300%22 height=%22200%22 fill=%22none%22 stroke=%22%231e2633%22 stroke-width=%227%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%22150%22 cy=%2230%22 r=%2218%22/%3E%3Cpath d=%22M150 48v60M150 108l-22 40M150 108l22 40%22/%3E%3Cpath d=%22M150 65L105 95%22/%3E%3Cpath d=%22M150 65L195 95%22/%3E%3Ccircle cx=%22150%22 cy=%2298%22 r=%2296%22/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Erzähltexte zu Mika",
+    "art": "text",
+    "text": "Regeln: Heute erzählt niemand etwas von sich, wenn er nicht möchte. Wir sprechen über Mika.\n\n1. Mika kuschelt mit Papa beim Vorlesen und lächelt.\n2. Jemand kitzelt Mika und hört nicht auf.\n\nOma will Mika zur Begrüßung küssen.\nEin Freund nimmt Mika beim Spielen an die Hand.\nEin Kind zieht Mika an den Haaren.\nEine Freundin umarmt Mika, als Mika gerade allein sein will.\n\nSicherung: Mika sagt Stopp, aber das Kitzeln geht weiter.\n\nMerksatz: Mein Körper gehört mir. Ich darf meinem Gefühl trauen.\nHilfe holen ist kein Petzen. Schuld hat nie das Kind."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Freundlich anders",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Fragt: „Mika mag Oma, will aber keinen Kuss. Wie kann Mika Oma trotzdem begrüßen?“\nSpielt mit der Puppe die Vorschläge durch: Mika sagt den Satz, die Puppe Oma antwortet: „Gut, dass du es sagst.“",
+   "kinder": "Schlagen vor: winken, abklatschen, ein Bild schenken, „Hallo Oma“ rufen.\nSprechen Mikas Satz: „Kein Kuss, ich winke dir.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "2 Handpuppen"
+    },
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Bild „Oma will küssen“"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Helferhände früh fertig sind. Die Kinder merken, dass ein Nein zu einer Berührung kein Nein zum Menschen ist. Das Ziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Mikas vier Erlebnisse stehen für Berührungen, die schön, unangenehm oder unklar sein können, auch bei Menschen, die man mag. Die Folge Gefühl spüren, Stopp zeigen, Hilfe holen ist auf neue Lagen übertragbar.",
+   "gegenwart": "Erstklässler werden beim Begrüßen gedrückt, beim Toben gekitzelt und in der Reihe geschubst. Zu merken, dass einem etwas nicht gefällt, und es auch zu sagen, sind zwei Schritte, und der zweite braucht Übung.",
+   "zukunft": "Wer früh erlebt, dass sein Stopp gilt und dass auch andere eines haben, kann später Grenzen aushandeln, im Sport, unter Freunden und in digitalen Gruppen. Die Helferhand lässt sich immer wieder neu füllen.",
+   "struktur": "Nicht die Handlung allein entscheidet, sondern das Gefühl des Kindes, das sie erlebt, und das kann sich ändern. Aus dem Nein-Gefühl folgt ein Zeichen, und wenn das Zeichen nicht reicht, folgt Hilfe. Verantwortlich ist nie das Kind, dem etwas geschieht.",
+   "zugang": "Die Handpuppe erlebt, was Kinder kennen, ohne dass ein Kind von sich sprechen muss. Daumen, Bilder und das Gehen aufeinander zu machen Gefühle und Grenzen sichtbar, ohne dass gelesen wird.",
+   "bildung": "Die Kinder erfahren, dass ihr Körper und ihr Gefühl ihnen gehören und dass andere Menschen anders empfinden. Sie erleben sich als jemanden, der etwas sagen darf, und als jemanden, der beim Stopp eines anderen stehen bleibt.",
+   "reduktion": "Ausgewählt sind Berührungen, Stopp und Hilfe holen. Formen von Gewalt, Täter und Körperteile bleiben weg. „Du darfst immer Stopp sagen“ ist richtig, auch wenn manche Berührung nötig ist, etwa beim Arzt oder an der Straße. Das wird auf Nachfrage so erklärt.",
+   "lernaufgabe": "„Wie fühlt sich das für Mika an, und was kann Mika tun?“ Die Frage hat bei derselben Handlung verschiedene richtige Antworten, deshalb müssen die Kinder auf das Gefühl achten und selbst einen nächsten Schritt wählen.",
+   "methodik": "Zuerst wird gefühlt und gezeigt, dann erst gehandelt, weil das Stopp einen Anlass braucht. Geübt wird ohne Anfassen, ein nachgespieltes Festhalten könnte Kinder erschrecken. Die Helferhand steht am Ende, weil ein Stopp nicht immer genügt. Sie wird nicht ausgehängt, damit die Namen beim Kind bleiben.",
+   "diff": "Alle zeigen Daumen, üben oder überwachen das Stopp und füllen die Helferhand. Basis: auf Gefühlskarten zeigen, Stopp nur mit der Hand, Personen malen. Erweitert: Stopp-Satz, Hilfe außerhalb der Familie, Geheimnisfrage. Die Lehrkraft entscheidet im Stopp-Spiel: Wer die Stimme nicht findet, übt mit ihr gemeinsam.",
+   "schwierig": "Ein Stopp wird als Spaß gerufen oder überhört: Spiel anhalten und die Regel klären, dass bei Stopp alle stehen. Ein Kind sagt, bei Oma müsse man stillhalten: am Bild fragen, was Mika fühlt, und das Winken anbieten. Ein Kind beginnt von sich zu erzählen: freundlich auf das Gespräch nach der Stunde verweisen und dieses Versprechen einhalten.",
+   "momente": "Beim Daumenzeigen: Bleibt das Kind bei seinem Zeichen, auch wenn andere anders zeigen? Im Stopp-Spiel: Hält es beim Stopp des Partners sofort an? Auf der Helferhand: Steht dort ein Mensch, den es tatsächlich erreichen kann?"
+  },
+  "vorher": [
+   {
+    "t": "Zuständige Ansprechperson, Meldeweg und Beratungsstelle klären",
+    "tage": 14
+   },
+   {
+    "t": "Eltern über die Stunde informieren",
+    "tage": 14
+   },
+   {
+    "t": "Karten drucken und schneiden, Arbeitsblatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Handpuppe bereitlegen und Geschichten einmal laut erzählen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [

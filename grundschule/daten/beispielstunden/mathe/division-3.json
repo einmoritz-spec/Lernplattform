@@ -158,8 +158,23 @@
     "kinder": "Schauen zu und sprechen mit: „Eins für dich, eins für dich, eins für dich.“\nDas Kind mit dem Tuch ist Tischdienst, die anderen sind Gäste. Wer Tischdienst war, gibt das Tuch nach rechts.\nDer Tischdienst verteilt, die Gäste bauen Türme oder legen Reihen und sagen: „Gleich!“ oder „Nicht gleich!“\nErklären etwa: „Immer reihum eins.“\nNehmen alles vom Teller zurück und verteilen noch einmal.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahlkarten A bis D"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zahlkarte Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zahlkarte Erweitert"
+     },
+     {
       "typ": "frei",
-      "name": "je Gruppe: 4 Pappteller, 16 gleiche Bauklötze, 16 Holzstäbchen als Löffel, 1 Tuch, 4 Zahlkarten"
+      "name": "je Gruppe 4 Pappteller, 16 gleiche Bauklötze, 16 Holzstäbchen als Löffel, 1 Tuch"
      },
      {
       "typ": "frei",
@@ -168,7 +183,7 @@
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
     "kommentar": "Jedes Kind ist einmal Tischdienst und führt die Handlung selbst aus. Die wechselnde Menge zeigt, dass die Regel nicht an eine Zahl gebunden ist. Türme und Reihen machen Gleichheit sichtbar, auch für Kinder, die noch unsicher zählen.",
@@ -180,6 +195,16 @@
      "Fertig, wenn jedes Kind einmal Tischdienst war.",
      "Gäste bauen Türme oder legen Reihen und vergleichen.",
      "Dinge gerecht verteilen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Karte mit 2 Tellern und 8 Klötzen. Zwei Kinder sind Gäste, das dritte prüft als Oberprüfer die Türme."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Karte mit 4 Tellern und 16 Klötzen. Der Tischdienst hat auch einen Teller und sagt vor dem Verteilen, wie viele jeder bekommt."
+     }
     ]
    },
    {
@@ -202,8 +227,13 @@
     "kinder": "Verteilen reihum, bis jeder vier Kekse hat.\nSagen etwa: „Dann hat einer weniger.“ „Die reichen nicht für alle.“\nSchlagen vor: in die Dose für morgen, der Küche geben, jeden Keks zerbrechen. Proben eine kurze Szene.\nSpielen vor. Die anderen prüfen die Teller und zeigen Daumen.\nZeigen auf die drei Teller und die zwei Kekse: „Einer bekäme nichts.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Kekse aus Pappe"
+     },
+     {
       "typ": "frei",
-      "name": "je Gruppe: 14 Kekse aus Pappe, 3 Teller, eine Dose"
+      "name": "je Gruppe 3 Teller und eine Dose"
      }
     ],
     "kommentar": "Erst hier steht die Regel auf dem Prüfstand: Weiterverteilen ist nur möglich, wenn es für eine ganze Runde reicht. Mehrere Lösungen dürfen stehen bleiben, solange alle gleich viel haben. Das Wort Rest wird nicht eingeführt.",
@@ -215,6 +245,16 @@
      "Fertig, wenn jeder Gast gleich viele Kekse hat und eure Szene steht.",
      "Die anderen Kinder prüfen die Teller.",
      "Kniffel mit 14 Keksen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt auf die drei Teller und die zwei Kekse und spielt vor, was passiert."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Macht einen Vorschlag für die zwei Kekse und sagt dazu einen Grund mit „weil“."
+     }
     ]
    },
    {
@@ -235,6 +275,11 @@
     "lehrer": "Zeichnet drei Felder an die Tafel und fragt: „Was macht ein guter Tischdienst zuerst?“\nMalt mit den Antworten: 1. eine Hand mit genau einem Ding, 2. drei Teller mit einem Kreispfeil, 3. ein Auge vor drei gleich hohen Türmen.\nLässt die Regel mit Gesten dreimal sprechen: „Immer eins. Reihum. Nachschauen.“\nZeigt, wie ein Blatt in drei Felder gefaltet wird, und lässt die drei Bilder abmalen.",
     "kinder": "Antworten: „Immer nur eins nehmen.“\nSagen die nächsten Schritte: „Alle der Reihe nach.“ „Dann gucken.“\nSprechen und bewegen: ein Finger, Kreis mit dem Arm, Hand über die Augen.\nFalten und malen. Wer fertig ist, erklärt dem Nachbarkind die Bilder.",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild (für die Lehrkraft)"
+     },
      {
       "typ": "frei",
       "name": "Tafel und Kreide, je Kind ein weißes Blatt A4 quer, Stifte"
@@ -267,19 +312,19 @@
      3,
      4
     ],
-    "lehrer": "Ist wieder der eilige Tischdienst: verteilt 10 Korken auf 3 Teller, erst 4, 3, 3. „Ist das gerecht? Daumen!“\nFragt: „Wie prüfen wir es?“ Lässt ein Kind Türme oder Reihen legen.\nFragt: „Einen Korken habe ich zu viel. Darf ich ihn jemandem geben?“\nFragt: „Wo verteilst du zu Hause oder in der Schule etwas?“ Wer nichts sagen möchte, gibt weiter.\nLässt zum Schluss alle die Regel sprechen und hängt ein Kinderbild an die Tafel.",
-    "kinder": "Zeigen Daumen.\nPrüfen und sagen: „Der hat einen mehr.“\nAntworten: „Nein, es sind nicht drei. Leg ihn weg.“\nNennen etwa: Karten beim Spiel, Stifte, Arbeitsblätter.\nSprechen mit Gesten: „Immer eins. Reihum. Nachschauen.“",
+    "lehrer": "Ist wieder der eilige Tischdienst und legt auf 3 Teller erst 4, 3 und 3 Korken: „Ist das gerecht? Daumen!“\nFragt: „Wie prüfen wir es?“ Lässt ein Kind drei Reihen legen.\nFragt: „Was kann der Tischdienst mit dem einen Korken mehr tun? Gib ihn einem anderen Teller. Ist es jetzt gerecht?“\nFragt: „Wo wird bei uns verteilt?“ Wer nichts sagen möchte, gibt weiter.\nLässt zum Schluss alle die Regel sprechen und hängt ein Kinderbild an die Tafel.",
+    "kinder": "Zeigen Daumen.\nLegen die Reihen und sagen: „Der hat einen mehr.“\nAntworten: „Dann hat der andere mehr. Leg ihn weg, für alle reicht er nicht.“\nNennen etwa: Karten beim Spiel, Stifte, Blätter.\nSprechen mit Gesten: „Immer eins. Reihum. Nachschauen.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "3 Teller, 10 Korken, die gemalten Regeln"
+      "name": "3 Pappteller, 10 Korken, die gemalten Regeln"
      }
     ],
     "kommentar": "Der fast gerechte Fall 4, 3, 3 verlangt genaues Prüfen und wendet beide Einsichten auf neue Zahlen an."
    }
   ],
-  "material": "Lehrkraft: 1 Tuch, 3 Pappteller, 12 Korken, Klangschale, Timer, Tafel\nJe Gruppe (6 Gruppen): 4 Pappteller, 16 gleiche Bauklötze, 16 Holzstäbchen (Löffel), 1 Tuch, 1 Dose, 14 Kekse aus Pappe (zusammen 84 Pappkreise, etwa 5 cm)\nZahlkarten, eine je Kind, mit gemalten Tellern, Punkten und dem Ding (Klotz oder Stäbchen): in jeder Gruppe A 3 Teller und 12 Klötze, B 3 Teller und 15 Stäbchen, C 3 Teller und 9 Klötze, D 3 Teller und 12 Stäbchen\nBasis (statt A oder C): Karte mit 2 Tellern und 8 Klötzen. Das dritte Kind ist Oberprüfer.\nErweitert (statt B oder D): Karte mit 4 Tellern und 16 Klötzen. Der Tischdienst bekommt selbst einen Teller.\nFür Schnelle: 3 zusätzliche Pappkekse je Gruppe (dann 17)\nJe Kind: 1 weißes Blatt A4, Stifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Gerecht verteilen ist eine Handlung mit drei Schritten: immer eins, reihum, nachschauen. Kein Geteiltzeichen, keine Rechnung.\n– Beim Kniffel heißt es nur: Es reicht nicht noch einmal für alle. Das Wort Rest kommt nicht vor.\nLösungen\n– 12 an 3: je 4. 15 an 3: je 5. 9 an 3: je 3. 8 an 2: je 4. 16 an 4: je 4.\n– 14 an 3: je 4, 2 bleiben. 17 an 3: je 5, 2 bleiben. 10 an 3: je 3, 1 bleibt.\nTafelbild\n– Drei Felder nebeneinander: Hand mit einem Ding, drei Teller mit Kreispfeil, Auge vor drei gleichen Türmen.\nTypisches auffangen\n– Wer jedem gleich zwei oder drei gibt, verteilt auch richtig. Fragen: „Reicht es am Schluss noch für alle?“\n– Wer die übrigen Kekse an zwei Gäste gibt: die Teller als Türme vergleichen lassen.\n– Zerbrechen wollen: ernst nehmen und an einem Keks zeigen, dass auch die Stücke an alle drei gehen müssten.\nDifferenzierung\n– Basis: 8 Klötze auf 2 Teller. Die Teller zeigen den Platz für jeden Gast.\n– Erweitert: 16 Klötze auf 4 Teller. Vor dem Verteilen sagt das Kind, wie viele jeder bekommt, und prüft danach.\nSicherheit\n– Kekse aus Pappe und keine Lebensmittel, so spielen Allergien keine Rolle.\nWenn die Zeit knapp wird\n– Beim Kniffel nur zwei Gruppen vorspielen lassen.\n– Die Bilder nur mit Bleistift malen lassen.",
+  "material": "Lehrkraft: 1 Tuch, 3 Pappteller, 12 Korken, Klangschale, Timer, Tafel\nJe Gruppe (6): 4 Pappteller, 16 gleiche Bauklötze, 16 Holzstäbchen, 3 Teller für die Kekse, 1 Tuch, 1 Dose\nJe Kind: 1 weißes Blatt A4, Stifte",
+  "notizen": "Plan B\n– Zu wenige Bauklötze: Steckwürfel oder Korken nehmen.\n– Wird die Zeit knapp, spielen beim Keks-Streit nur zwei Gruppen vor, die Bilder werden mit Bleistift gemalt.\nErwartete Ergebnisse\n– 14 Kekse an 3 Gäste: jeder 4, 2 bleiben.\n– Vorschläge: in die Dose für morgen, der Küche geben, jeden Keks in drei gleiche Teile brechen.\nSicherheit\n– Kekse nur aus Pappe, so spielen Allergien keine Rolle. Korken und kleine Klötze nicht in den Mund.\nOrganisation\n– Zahlkarten: A bis D je Gruppe, für Basiskinder E statt A oder C, für schnelle Kinder F statt B oder D.\n– Wer mit beiden Händen verteilt und jedem zwei gibt, verteilt auch gerecht. Fragen: „Reicht es am Schluss noch für alle?“",
   "sachanalyse": "Gerecht verteilen\n– Gerecht im mathematischen Sinn heißt, dass jedes Kind gleich viele Stücke bekommt; die Größe der Stücke entscheidet dabei nicht [[pkemhdvw]]\n– Plättchen und ähnliches Material eignen sich dafür, weil jedes Stück gleich viel gilt [[pkemhdvw]]\n– Beim Verteilen steht fest, an wie viele verteilt wird, und gesucht ist, wie viel jeder bekommt [[pkarsv 24]]\nHandeln vor dem Rechnen\n– Die Kinder führen das Verteilen selbst aus, in Alltagssituationen und mit gleichartigen Dingen [[pka1d1 1]]\n– Verteilsituationen lassen sich mit Dingen wie Bauklötzen oder Legosteinen nachspielen [[pkaw100dv]]\n– Erst nach viel Handeln löst man sich Schritt für Schritt vom Material [[pka1d1 2]]\nWenn etwas übrig bleibt\n– Aus dem Alltag kennen Kinder Mengen, die sich nicht vollständig gerecht verteilen lassen, etwa 14 Äpfel für 3 Kinder [[pkemhdvw]]\n– Verteilsituationen werden nachgespielt, gezeichnet und besprochen [[pkarsv 45]]",
   "lernvoraussetzungen": "Die Kinder zählen Mengen bis mindestens 16 mit Dingen ab, bauen Türme und arbeiten kurz in Vierergruppen. Das Teilen kennen sie aus dem Alltag, aber noch nicht als Rechenart.",
   "lv": {
@@ -346,6 +391,139 @@
    "Der Schüler kann mit Türmen oder Reihen nebeneinander sicher prüfen, ob alle Gäste gleich viel haben.",
    "Der Schüler kann beim Verteilen von 14 Keksen an drei Gäste mit eigenen Worten erklären, warum die letzten zwei Kekse nicht mehr für alle reichen.",
    "Der Schüler kann mit drei gemalten Bildern in der richtigen Reihenfolge die Tischdienst-Regel wiedergeben."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mehr Gäste kommen",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Legt 12 Klötze in jede Gruppe: „Erst kommen 2 Gäste. Verteilt!“\nDann: „Jetzt sind es 3 Gäste.“ Dann: „Jetzt 4.“\nFragt nach jeder Runde: „Wie hoch ist jeder Turm?“ und zum Schluss: „Was passiert, wenn mehr Gäste kommen?“",
+   "kinder": "Verteilen dieselben 12 Klötze neu und bauen Türme: 6, 4 und 3 hoch.\nStellen je einen Turm nebeneinander und sagen: „Mehr Gäste, kleinere Türme.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 12 Bauklötze und 4 Pappteller"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Bilder schnell gemalt sind. Die Kinder halten die Menge fest und ändern nur die Zahl der Gäste, so sehen sie, wovon der Anteil abhängt."
+  },
+  "dida": {
+   "exemplar": "Der Tischdienst steht für jede Lage, in der eine feste Zahl von Personen Dinge bekommt. Reihum immer eins ist das Verfahren, das ohne Zahlenwissen sicher zu gleichen Anteilen führt. Die zwei übrigen Kekse zeigen zugleich, wo das Verfahren endet.",
+   "gegenwart": "Sechsjährige achten genau darauf, ob jemand mehr bekommt, und streiten darüber beim Verteilen von Stiften, Karten oder Obst. Dienste wie Tischdienst oder Austeildienst kennen sie aus dem Schulalltag. Sie erhalten ein Mittel, den Streit selbst zu klären.",
+   "zukunft": "Aus dem Verteilen wird in Klasse 2 die Geteiltaufgabe. Das Prüfen durch Nebeneinanderstellen bereitet den Vergleich von Anzahlen und später die Probe vor. Dass etwas übrig bleiben kann, kehrt als Division mit Rest wieder.",
+   "struktur": "Drei Größen hängen zusammen: wie viele Dinge da sind, wie viele Gäste es gibt und wie viel jeder bekommt. Jede Runde gibt jedem genau eins, darum bleiben die Anteile gleich. Weiterverteilt wird nur, solange es für eine ganze Runde reicht.",
+   "zugang": "Der eilige Tischdienst verteilt sichtbar ungerecht. Die Kinder widersprechen sofort und müssen dann sagen, wie es richtig ginge. Alles geschieht mit Dingen, Gesten und Bildern, lesen oder rechnen muss niemand.",
+   "reduktion": "Ausgewählt ist nur das Verteilen an eine bekannte Zahl von Gästen. Das Aufteilen in Portionen, das Geteiltzeichen und das Wort Rest bleiben weg. Nur beim Zerbrechen von Keksen wird gesagt, dass auch Stücke an alle gehen müssten, Brüche werden nicht eingeführt.",
+   "methodik": "Die Handlung kommt vor der Regel: Erst verteilt jedes Kind selbst, dann wird an 14 Keksen die Grenze erprobt, zuletzt entstehen die drei Bilder. Bauklötze lassen sich zu Türmen stecken, so sieht man Gleichheit ohne Zählen. Das Tuch macht den Rollenwechsel sichtbar und gibt jedem Kind eine Runde.",
+   "diff": "Alle sind einmal Tischdienst, prüfen als Gast und malen die Regel. Basis verteilt 8 Klötze auf 2 Teller. Erweitert verteilt 16 Klötze auf 4 Teller und sagt den Anteil vorher an. Die Lehrkraft gibt die Basiskarte dem Kind, das beim Einstieg nicht zeigen konnte, welcher Teller mehr hat.",
+   "schwierig": "Ein Kind nimmt ganze Hände voll: seine Hand kurz führen und den Sprechvers mitsprechen. Die übrigen Kekse wandern zu zwei Gästen: die Teller nebeneinander stapeln und fragen, ob alle gleich sind. Ein Kind will sich selbst mehr geben: Die Gäste dürfen den Tischdienst prüfen."
+  },
+  "vorher": [
+   {
+    "t": "Pappkekse drucken und ausschneiden, 14 je Gruppe und einige in Reserve",
+    "tage": 2
+   },
+   {
+    "t": "Zahlkarten drucken, je Gruppe einen Satz A bis D mischen und Basis- oder Erweitert-Karte bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Je Gruppe 16 Bauklötze, 16 Holzstäbchen, 4 Teller, Tuch und Dose in eine Kiste packen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zahlkarten A bis D",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 310 148' width='310' height='148'%3E%3Ccircle cx='40' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='115' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='190' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Crect x='18' y='88' width='18' height='18' fill='black'/%3E%3Crect x='44' y='88' width='18' height='18' fill='black'/%3E%3Crect x='70' y='88' width='18' height='18' fill='black'/%3E%3Crect x='96' y='88' width='18' height='18' fill='black'/%3E%3Crect x='122' y='88' width='18' height='18' fill='black'/%3E%3Crect x='168' y='88' width='18' height='18' fill='black'/%3E%3Crect x='194' y='88' width='18' height='18' fill='black'/%3E%3Crect x='220' y='88' width='18' height='18' fill='black'/%3E%3Crect x='246' y='88' width='18' height='18' fill='black'/%3E%3Crect x='272' y='88' width='18' height='18' fill='black'/%3E%3Crect x='18' y='118' width='18' height='18' fill='black'/%3E%3Crect x='44' y='118' width='18' height='18' fill='black'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 310 148' width='310' height='148'%3E%3Ccircle cx='40' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='115' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='190' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Crect x='24' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='50' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='76' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='102' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='128' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='174' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='200' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='226' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='252' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='278' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='24' y='115' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='50' y='115' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='76' y='115' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='102' y='115' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='128' y='115' width='7' height='24' rx='3' fill='black'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "C",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 310 120' width='310' height='120'%3E%3Ccircle cx='40' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='115' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='190' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Crect x='18' y='88' width='18' height='18' fill='black'/%3E%3Crect x='44' y='88' width='18' height='18' fill='black'/%3E%3Crect x='70' y='88' width='18' height='18' fill='black'/%3E%3Crect x='96' y='88' width='18' height='18' fill='black'/%3E%3Crect x='122' y='88' width='18' height='18' fill='black'/%3E%3Crect x='168' y='88' width='18' height='18' fill='black'/%3E%3Crect x='194' y='88' width='18' height='18' fill='black'/%3E%3Crect x='220' y='88' width='18' height='18' fill='black'/%3E%3Crect x='246' y='88' width='18' height='18' fill='black'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "D",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 310 148' width='310' height='148'%3E%3Ccircle cx='40' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='115' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='190' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Crect x='24' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='50' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='76' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='102' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='128' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='174' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='200' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='226' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='252' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='278' y='85' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='24' y='115' width='7' height='24' rx='3' fill='black'/%3E%3Crect x='50' y='115' width='7' height='24' rx='3' fill='black'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zahlkarte Basis",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "E",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 310 120' width='310' height='120'%3E%3Ccircle cx='40' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='115' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Crect x='18' y='88' width='18' height='18' fill='black'/%3E%3Crect x='44' y='88' width='18' height='18' fill='black'/%3E%3Crect x='70' y='88' width='18' height='18' fill='black'/%3E%3Crect x='96' y='88' width='18' height='18' fill='black'/%3E%3Crect x='122' y='88' width='18' height='18' fill='black'/%3E%3Crect x='168' y='88' width='18' height='18' fill='black'/%3E%3Crect x='194' y='88' width='18' height='18' fill='black'/%3E%3Crect x='220' y='88' width='18' height='18' fill='black'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zahlkarte Erweitert",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "F",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 310 148' width='310' height='148'%3E%3Ccircle cx='40' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='115' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='190' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='265' cy='38' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Crect x='18' y='88' width='18' height='18' fill='black'/%3E%3Crect x='44' y='88' width='18' height='18' fill='black'/%3E%3Crect x='70' y='88' width='18' height='18' fill='black'/%3E%3Crect x='96' y='88' width='18' height='18' fill='black'/%3E%3Crect x='122' y='88' width='18' height='18' fill='black'/%3E%3Crect x='168' y='88' width='18' height='18' fill='black'/%3E%3Crect x='194' y='88' width='18' height='18' fill='black'/%3E%3Crect x='220' y='88' width='18' height='18' fill='black'/%3E%3Crect x='246' y='88' width='18' height='18' fill='black'/%3E%3Crect x='272' y='88' width='18' height='18' fill='black'/%3E%3Crect x='18' y='118' width='18' height='18' fill='black'/%3E%3Crect x='44' y='118' width='18' height='18' fill='black'/%3E%3Crect x='70' y='118' width='18' height='18' fill='black'/%3E%3Crect x='96' y='118' width='18' height='18' fill='black'/%3E%3Crect x='122' y='118' width='18' height='18' fill='black'/%3E%3Crect x='168' y='118' width='18' height='18' fill='black'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Kekse aus Pappe",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "n": 14,
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='46' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='34' cy='32' r='5' fill='black'/%3E%3Ccircle cx='66' cy='40' r='5' fill='black'/%3E%3Ccircle cx='46' cy='56' r='5' fill='black'/%3E%3Ccircle cx='30' cy='66' r='5' fill='black'/%3E%3Ccircle cx='64' cy='70' r='5' fill='black'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild (für die Lehrkraft)",
+    "art": "text",
+    "text": "Drei Felder nebeneinander:\n1. eine Hand mit genau einem Ding\n2. drei Teller mit einem Kreispfeil\n3. ein Auge vor drei gleich hohen Türmen\n\nSpruch mit Gesten: Immer eins. Reihum. Nachschauen.\n\nLösungen: 12 an 3 sind 4. 15 an 3 sind 5. 9 an 3 sind 3. 8 an 2 sind 4. 16 an 4 sind 4.\n14 an 3: je 4, 2 bleiben."
+   }
   ]
  },
  "blaetter": []

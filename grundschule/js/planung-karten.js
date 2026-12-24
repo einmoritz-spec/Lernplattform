@@ -68,7 +68,7 @@ window.PlanKarten = (() => {
   /* Zeigeruhr */
   const uhr = b => { const [, h, m] = /^uhr:(\d{1,2})(?::([0-5]\d))?$/.exec(b || "") || []; if (h == null || +h > 24) return ""; const min = +(m || 0), z = (w, r) => `${(32 + r * Math.sin(w * Math.PI / 180)).toFixed(1)} ${(32 - r * Math.cos(w * Math.PI / 180)).toFixed(1)}`;
     return `<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#fff" stroke="#1e2633" stroke-width="2.5"/>${Array.from({ length: 12 }, (_, i) => `<text x="${z((i + 1) * 30, 22.5).split(" ")[0]}" y="${(+z((i + 1) * 30, 22.5).split(" ")[1] + 2.7).toFixed(1)}" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1e2633">${i + 1}</text>`).join("")}<path d="M32 32L${z((+h % 12) * 30 + min / 2, 12)}" stroke="#1e2633" stroke-width="3.6" stroke-linecap="round"/><path d="M32 32L${z(min * 6, 18)}" stroke="#1e2633" stroke-width="2" stroke-linecap="round"/><circle cx="32" cy="32" r="2" fill="#1e2633"/></svg>`; };
-  const bildHtml = b => { if (/^uhr:/.test(b || "")) return uhr(b); if (b === "malen") return `<span class="pk-malen"></span>`; if (/^punkte:/.test(b || "")) return punkte(b); const z = zeichen(b); return z ? z[1] : b ? `<img src="${L().esc(b)}" alt="">` : ""; };
+  const bildHtml = b => { if (/^uhr:/.test(b || "")) return uhr(b); if (b === "malen") return `<span class="pk-malen"></span>`; if (/^punkte:/.test(b || "")) return punkte(b); const z = zeichen(b); return z ? z[1] : b ? `<img src="${L().esc(/^data:image\/svg/.test(b) ? b.replace(/#/g, "%23") : b)}" alt="">` : ""; }; // ein rohes „#“ beendet die Daten-Adresse
   const hatRueck = k => k.art !== "text" && (k.liste || []).some(x => x.r);
   const imSatz = k => k.liste.reduce((a, x) => a + Math.max(1, +x.n || 1), 0);
   const anzahl = k => k.art === "text" ? "Text" : `${imSatz(k)} ${imSatz(k) === 1 ? "Karte" : "Karten"}${k.saetze > 1 ? ` · ${k.saetze} Sätze` : ""}`;
@@ -81,7 +81,7 @@ window.PlanKarten = (() => {
 
   /* Schriftgröße in pt: die größte, mit der alle Karten eines Satzes auf ihre Karte passen; gleich für den ganzen Satz.
      GF: innere Breite und Höhe in mm, größte und kleinste Schrift. Passt ein Text auch klein nicht, ist passt = false. */
-  const GF = { streifen: [180, 28, 30, 14], klein: [57, 33, 24, 10], mittel: [86, 59, 36, 11], gross: [172, 120, 72, 16] };
+  const GF = { streifen: [180, 28, 36, 14], klein: [57, 33, 48, 10], mittel: [86, 59, 72, 11], gross: [172, 120, 150, 16] };
   let stift;
   function schrift(k, seite) {
     const gr = GF[k.gr] ? k.gr : "mittel", [W, H, max, min] = GF[gr], c = stift ||= document.createElement("canvas").getContext("2d"), pt = .3528;

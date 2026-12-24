@@ -138,19 +138,21 @@
     "kinder": "Lesen beide Angaben vor, zum Beispiel „drei Meter sieben Zentimeter“ und „drei Komma sieben Meter“.\nStimmen ab und begründen, etwa „Beide haben eine 3 und eine 7“ oder „Das Komma ist wie Meter und Zentimeter“.\nLesen die Forscherfrage.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafel mit den zwei Angaben"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Sprungweiten"
      }
     ],
     "kommentar": "Die Frage zielt auf die verbreitete Vorstellung, das Komma trenne nur zwei Einheiten [[pwb 175]]. Die Abstimmung legt die Vermutungen offen, ohne sie zu bewerten, und gibt jedem Kind eine eigene Position zum Überprüfen."
    },
    {
-    "phase": "Bearbeitungsphase",
+    "phase": "Bearbeitungsphase: Ablegen und eintragen",
     "min": 18,
     "soz": [
+     "ga",
      "pa"
     ],
-    "ort": "am Platz",
+    "ort": "im Schulhaus",
     "methoden": [
      "Erkunden",
      "Aufgaben bearbeiten"
@@ -160,8 +162,8 @@
      2,
      4
     ],
-    "lehrer": "Gibt den Auftrag am Forscherblatt. Legt fest: Ein Kind hält den Anfang des Maßbands, das andere liest ab und schreibt, bei der nächsten Länge wird getauscht.\nGeht herum und fragt: „Wie viele ganze Meter sind es? Was bleibt übrig?“ „Wo steht bei 1,05 m die Null, und was sagt sie?“\nGibt Paaren, die unsicher sind, den Meterstab mit markierten Dezimetern und zeigt die zehn Abschnitte.\nReicht schnellen Paaren das Blatt „Weiterdenken“.",
-    "kinder": "Messen auf dem Boden 3 m 7 cm und 3,7 m ab, markieren beide Enden mit Klebeband und sehen den Unterschied.\nTragen jede Länge in die Tafel mit m, dm und cm ein und rechnen in cm um.\nTragen ½ m und ¾ m ein und erklären: „½ m sind 50 cm, das sind 5 dm.“\nBeantworten die Fragen unter der Tafel.\nSchnelle Paare bearbeiten die Sternaufgaben.",
+    "lehrer": "Bildet sechs Vierergruppen und zeigt jeder eine Bahn im Flur oder an der Klassenwand mit einer Startlinie aus Kreppband.\nGibt den ersten Auftrag: „Legt von derselben Linie aus 3 m 7 cm und 3,7 m ab.“ Verteilt die Rollen: Anfang halten, ablesen, markieren, nachprüfen.\nRuft nach 7 Minuten an die Plätze: „Jetzt tragt ihr zu zweit jede Länge in die Tafel ein.“\nFragt beim Herumgehen: „Wie viele ganze Meter sind es? Was bleibt übrig?“ „Wo steht bei 1,05 m die Null, und was sagt sie?“\nGibt unsicheren Paaren den Meterstab mit markierten Dezimetern. Reicht schnellen Paaren das Blatt „Weiterdenken“.",
+    "kinder": "Gehen mit dem Maßband an ihre Bahn.\nLegen beide Längen nebeneinander ab, kleben an jedes Ende einen Streifen Kreppband und lesen die Zahl am Maßband vor. Das vierte Kind prüft, ob bei 0 angelegt wurde.\nSetzen sich und füllen das Forscherblatt aus, ein Kind sagt die Stellen, das andere schreibt, dann Wechsel.\nRechnen in cm um und tragen ½ m und ¾ m ein: „½ m sind 50 cm, das sind 5 dm.“\nBeantworten die Fragen unter der Tafel.",
     "medien": [
      {
       "typ": "blatt",
@@ -173,7 +175,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar: Maßband oder Meterstab (mindestens 4 m Platz), zwei Streifen Klebeband"
+      "name": "je Vierergruppe 1 Maßband (5 m) und Kreppband"
      },
      {
       "typ": "werkz",
@@ -181,15 +183,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die abgemessenen Strecken auf dem Boden machen aus zwei ähnlich aussehenden Zahlen zwei sichtbar verschiedene Längen. Die Stellenwerttafel mit Einheiten schlägt die Brücke zur Kommaschreibweise [[pwb 175]].",
+    "kommentar": "Erst liegen die beiden Längen nebeneinander, dann werden sie notiert. So hat jede Zeile der Tafel ein Vorbild am Boden. Die Spalten m, dm und cm schlagen die Brücke zur Kommaschreibweise.",
     "auftrag": [
-     "15 Minuten",
-     "Legt die Längen ab, messt und tragt sie in die Tafel ein.",
-     "Mit dem Nachbarkind, abwechselnd halten und ablesen",
-     "Meterstab mit markierten Dezimetern, Papierstreifen von 1 m",
-     "Fertig, wenn alle Zeilen der Tafel ausgefüllt sind.",
-     "Vergleicht eure Tafel mit einem zweiten Paar.",
+     "18 Minuten: 7 zum Ablegen, 11 zum Eintragen",
+     "Legt die zwei Längen ab und tragt dann alle Längen in die Tafel ein.",
+     "Zu viert ablegen, zu zweit eintragen",
+     "Meterstab mit markierten Dezimetern, Meterstreifen aus Papier",
+     "Fertig, wenn alle Zeilen der Tafel ausgefüllt und Frage 2 beantwortet sind.",
+     "Vergleicht eure Tafel mit dem zweiten Paar eurer Gruppe.",
      "Forscherblatt „Komma-Forscher“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Trägt zuerst 3 m 7 cm, 3,7 m, ½ m und 1,5 m ein. Er zählt dabei am Meterstab mit farbigen Dezimetern mit und faltet für ½ m den Meterstreifen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt die ganze Tafel aus, schätzt vorher den Abstand der zwei Bodenmarken und bearbeitet danach das Blatt „Weiterdenken“."
+     }
     ]
    },
    {
@@ -219,7 +231,7 @@
       "name": "die Markierungen am Boden"
      }
     ],
-    "kommentar": "Die Länge des Unterschieds ist sichtbar und überzeugt stärker als eine Regel. Die Sprechweise mit den Stellenwerten, etwa „3 Meter und 7 Dezimeter“, verhindert, dass die Stellen nach dem Komma wie eine neue ganze Zahl gelesen werden [[pwb 183–185]]."
+    "kommentar": "Der Abstand von 63 cm liegt sichtbar am Boden und widerlegt die Gleichsetzung ohne Regel. Wer die Stellen mitspricht, liest die 7 nicht als neue ganze Zahl."
    },
    {
     "phase": "Ergebnissicherung",
@@ -240,8 +252,9 @@
     "kinder": "Ergänzen den Satz und nennen Beispiele aus der Tafel.\nSchreiben 3,07 m und lesen „drei Meter, null Dezimeter, sieben Zentimeter“.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafelbild mit Stellenwerttafel m, dm, cm und Merksatz"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der Merksatz spricht von Stellenwerten und nicht davon, dass das Komma Meter und Zentimeter trennt. Dieser Satz führt bei 3 m 7 cm in die Irre [[pwb 175]]."
@@ -277,8 +290,8 @@
     "kommentar": "Das Ticket zeigt jedem einzelnen Kind, ob es eine neue Länge über die Stellenwerte vergleichen kann. Die Antworten helfen bei der Planung der nächsten Stunde."
    }
   ],
-  "material": "Je Paar: Forscherblatt, Maßband (mindestens 4 m) oder Meterstab, zwei Streifen Klebeband\nFür Paare mit Unterstützungsbedarf: Meterstab mit farbig markierten Dezimetern, Papierstreifen von 1 m zum Falten\nFür schnelle Paare: Blatt „Weiterdenken“\nJedes Kind: Ticket (Blatt 3, ausschneiden)\nFür die Tafel: Stellenwerttafel m, dm, cm, Merksatz\nVorher: Platz zum Messen im Flur oder zwischen den Tischen schaffen",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die Stellen nach dem Komma sind bei Metern Dezimeter und Zentimeter. Gemessen und erklärt wird an Längen.\n– Die Brüche ½ m und ¾ m erscheinen nur als Maßzahlen, die in der Tafel Platz finden.\n\nDifferenzierung\n– Basis: Meterstab mit markierten Dezimetern, ½ m als gefalteter Streifen, Satzanfang, Sternaufgaben mit einem Stern.\n– Erweitert: Längen mit Null, Behauptungen prüfen (Sternaufgaben mit drei Sternen), Unterschied schätzen.\n– Sprache: Die Wörter Meter, Dezimeter, Zentimeter und Komma hängen mit der Tafel an der Wand.\n\nWenn die Zeit knapp wird\n– Jedes Paar legt nur 3 m 7 cm und 3,7 m ab, die übrigen Zeilen werden im Kopf und in der Tafel bearbeitet.\n– Die Präsentation und die Sicherung werden zusammengelegt, das Ticket bleibt.",
+  "material": "6 Maßbänder (5 m), 1 Rolle Kreppband\n6 Meterstäbe mit farbig markierten Dezimetern, 12 Papierstreifen von genau 1 m",
+  "notizen": "Plan B\n– Kein Platz für sechs Bahnen: Zwei Gruppen legen ab, die anderen zählen am Meterstab mit und prüfen. Danach liegt ein Bahnenpaar für alle sichtbar.\n– Zeit knapp: Die Zeilen 1,05 m und 1,5 m im Plenum ausfüllen. Das Ticket bleibt.\nErwartete Ergebnisse\n– 3 m 7 cm = 307 cm, 3,7 m = 3,70 m = 370 cm, Abstand 63 cm. 1,05 m = 105 cm, 1,5 m = 150 cm, ½ m = 50 cm, ¾ m = 75 cm.\n– Ticket: 2,5 m sind länger, weil 250 cm mehr sind als 245 cm.\nOrganisation\n– Rollen in der Vierergruppe: Anfang halten, ablesen, markieren, nachprüfen.\n– Kreppband nach der Präsentation abziehen.",
   "sachanalyse": "Komma bei Größen\n– Gewichte, Längen, Geldbeträge und Hohlmaße werden im Alltag fast ausschließlich dezimal angegeben [[pwb 161]]\n– Gilt das Komma nur als Trennmarke zwischen Einheit und Untereinheit, begünstigt das die Komma-trennt-Fehlvorstellung [[pwb 175]]\n– Von 42 befragten Fünftklässlern setzten 95 % 3 m 7 cm und 3,7 m gleich [[pwb 175]]\n– Eine einheitenbasierte Stellenwerttafel mit m, dm, cm und mm kann eine Brücke bilden [[pwb 175]]\nStellenwerte nach dem Komma\n– Das Stellenwertsystem wird nach rechts fortgesetzt: Zehntel, Hundertstel, Tausendstel [[pwb 177–178]]\n– Zwischennullen zeigen leere Stellen an, angehängte Endnullen ändern die Größe nicht [[pwb 182]]\n– Die Zahl der Stellen erlaubt keinen Rückschluss auf die Größe der Zahl [[pwb 182]]\n– Sprechweisen, die die Stellenwerte mitsprechen, aktivieren eher Grundvorstellungen [[pwb 183–185]]\nBrüche als Maßzahlen\n– In Angaben wie ½ m oder ¾ Stunde sind Brüche Maßzahlen und bezeichnen mit der Einheit eine Größe [[pwb 18, 20]]\n– Brüche von Größen lassen sich durch Umwandeln in die kleinere Einheit vergleichen, etwa ¾ m < ⅘ m, da 75 cm < 80 cm [[pwb 61]]\n– Mehr als ein Drittel der Lernenden glaubt, ¾ m sei um 15 cm länger als ½ m, weil es bei Stunden so ist [[pwb 56–57]]",
   "lernvoraussetzungen": "Die Kinder kennen Meter und Zentimeter und wissen, dass 1 m 100 cm sind. Kommazahlen kennen sie von Preisen. Dezimeter wurden beim Messen schon einmal benutzt, die Bedeutung der Stellen nach dem Komma ist neu.",
   "lv": {
@@ -359,7 +372,88 @@
    "Der Schüler kann mit dem Maßband genau zwei Längen auf dem Boden ablegen und vergleichen.",
    "Der Schüler kann am Beispiel von 3 m 7 cm und 3,7 m mit eigenen Worten begründen, warum beide Längen nicht gleich sind.",
    "Der Schüler kann mit Hilfe der Stellenwerttafel und eines Meterstreifens richtig halbe und dreiviertel Meter in Zentimeter und Kommaschreibweise übertragen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer springt wo?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Schreibt vier Sprungweiten an: 3,4 m, 3 m 25 cm, 3,09 m, 3 m 90 cm.\nSagt: „Ordnet vom kürzesten zum weitesten Sprung. Schreibt jede Weite zuerst mit m, dm und cm.“\nFragt: „Welche Weite hat die Null in der Mitte? Warum ist sie so kurz?“",
+   "kinder": "Zerlegen jede Weite in Meter, Dezimeter und Zentimeter.\nOrdnen: 3,09 m, 3 m 25 cm, 3,4 m, 3 m 90 cm.\nErklären: „Bei 3,09 m sind es 0 Dezimeter, also nur 9 cm über 3 m.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 kleiner Zettel und Stift"
+    }
+   ],
+   "kommentar": "Die Einsicht wird auf das Ordnen von vier Angaben in gemischten Schreibweisen übertragen. Lohnt sich, wenn die Sicherung früh steht."
+  },
+  "vorher": [
+   {
+    "t": "Sechs Messbahnen im Flur oder Klassenraum planen und freiräumen lassen (je mindestens 4 m)",
+    "tage": 3
+   },
+   {
+    "t": "6 Maßbänder mit 5 m ausleihen, z. B. aus Sport oder Werkraum",
+    "tage": 3
+   },
+   {
+    "t": "Forscherblatt und Tickets kopieren, Tickets schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Startlinien mit Kreppband kleben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Sprungweiten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mia: 3 m 7 cm",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Paul: 3,7 m",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was bedeuten die Stellen nach dem Komma?\n\n          m     dm    cm\n3 m 7 cm  3     0     7     = 307 cm = 3,07 m\n3,7 m     3     7     0     = 370 cm = 3,70 m\n\nNach dem Komma stehen bei Metern zuerst die Dezimeter, dann die Zentimeter.\nEine Null zeigt eine leere Stelle."
+   }
+  ],
+  "dida": {
+   "exemplar": "An der Länge 3,7 m zeigt sich, was für jede Kommazahl gilt: Die Stelle entscheidet über den Wert der Ziffer. Die Länge eignet sich besser als der Preis, weil man den Unterschied zu 3 m 7 cm als 63 Zentimeter am Boden sehen kann.",
+   "gegenwart": "Viertklässler begegnen Meterangaben mit Komma beim Weitsprung im Sportunterricht, bei der Körpergröße und an Durchfahrtsschildern. Dort entscheidet die richtige Deutung, wer weiter gesprungen ist oder was unter eine Brücke passt.",
+   "zukunft": "Die Stellentafel mit m, dm und cm ist die Vorstufe der Zehntel und Hundertstel in Klasse 5 und 6. Wer die Null in 3,07 als leere Stelle liest, hat später eine Stütze beim Ordnen und Addieren von Dezimalzahlen.",
+   "struktur": "Ein Meter hat zehn Dezimeter, ein Dezimeter zehn Zentimeter. Darum bezeichnet die erste Stelle nach dem Komma Dezimeter und die zweite Zentimeter. Eine angehängte Null ändert die Länge nicht, eine Null zwischen Komma und Ziffer schiebt die Ziffer an eine kleinere Stelle.",
+   "zugang": "Zwei Sprungweiten mit denselben Ziffern laden zum Streit ein, ohne dass ein Kind aus der Klasse gemessen wird. Die eigene Vermutung wird per Fingerzeichen festgelegt und am Ende wieder hervorgeholt.",
+   "reduktion": "Ausgewählt sind Meter mit höchstens zwei Stellen nach dem Komma. Millimeter, Kilometer und das Rechnen mit Kommazahlen bleiben weg. ½ m und ¾ m kommen nur als Maßzahlen vor, die in die Tafel passen; das Bruchrechnen ist damit nicht angebahnt.",
+   "methodik": "Die strittigen Längen werden zuerst in Vierergruppen abgelegt, weil ein Maßband vier Hände braucht und zwölf Bahnen in keinem Raum Platz hätten. Eingetragen wird zu zweit am Tisch, damit jedes Kind die Stellen selbst spricht. Der Merksatz folgt erst nach dem Vergleich und redet von Stellen, nicht vom Komma als Trennstrich.",
+   "diff": "Alle legen die zwei Längen ab, füllen die Tafel und schreiben das Ticket. Basis hat den Meterstab mit farbigen Dezimetern und beginnt mit den vier einfachen Zeilen. Erweitert schätzt den Abstand, füllt alles aus und prüft fremde Behauptungen auf dem zweiten Blatt. Wer beim ersten Eintrag die 7 von 3 m 7 cm in die dm-Spalte schreibt, bekommt den Meterstab.",
+   "schwierig": "Kinder lesen 1,05 m als 1 m 5 dm: am Meterstab 5 Dezimeter und 5 Zentimeter nebeneinander zeigen lassen. Das Maßband wird nicht bei 0 angelegt: Das vierte Kind prüft vor dem Markieren. Bei ¾ m wird 45 cm geschrieben, weil die Uhr im Kopf ist: den Meterstreifen zweimal falten und drei Teile messen."
+  }
  },
  "blaetter": [
   {
@@ -434,7 +528,7 @@
      "zl": 8,
      "sp": 5,
      "kopf": true,
-     "zh": 10,
+     "zh": 12,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -447,7 +541,7 @@
      "anw": "Welche Längen in der Tafel sind gleich? Welche sehen ähnlich aus und sind verschieden?",
      "loesung": "Gleich sind 3,7 m und 3,70 m. Ähnlich, aber verschieden sind 3 m 7 cm und 3,7 m.",
      "niveau": 1,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -455,7 +549,7 @@
      "anw": "Warum sind 3 m 7 cm nicht 3,7 m? Erkläre mit der Tafel.",
      "loesung": "Bei 3,7 m steht die 7 bei den Dezimetern, das sind 70 cm. Bei 3 m 7 cm sind es nur 7 cm.",
      "niveau": 2,
-     "z": 3,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -566,6 +660,14 @@
      "z": 3,
      "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Jana ist 3,4 m gesprungen, Ben 3 m 25 cm. Wer ist weiter gesprungen, und um wie viele Zentimeter?",
+     "loesung": "Jana: 340 cm, Ben: 325 cm. Jana ist 15 cm weiter gesprungen.",
+     "niveau": 2,
+     "z": 3,
+     "lin": ""
     }
    ]
   },
@@ -591,7 +693,7 @@
      "woerter": "",
      "frage": "Was ist länger: 2,5 m oder 2 m 45 cm? Begründe mit m, dm und cm.",
      "sp": 2,
-     "n": 6,
+     "n": 8,
      "name": true,
      "typ": "ticket"
     }

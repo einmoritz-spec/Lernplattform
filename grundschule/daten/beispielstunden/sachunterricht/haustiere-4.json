@@ -212,8 +212,8 @@
      2,
      3
     ],
-    "lehrer": "Verteilt die Rollenkarten verdeckt und erklärt: Anrufer und Anbieter sitzen Rücken an Rücken.\n„Drei Anrufe zu je fünf Minuten: erst Internethandel, dann Züchterin, dann Tierheim. Nach jedem Anruf wechseln die Rollen.“\nMacht mit einem Kind kurz vor, wie man höflich fragt und nachfragt.\nKlingelt nach jeweils fünf Minuten.",
-    "kinder": "Die Anrufenden stellen Fragen und haken nach.\nDie Anbietenden antworten nur nach der Rollenkarte.\nDie Zählenden machen Striche für Warnzeichen, die Schreibenden halten die Antwort fest.",
+    "lehrer": "Verteilt die Rollenkarten verdeckt: Anrufer und Anbieter sitzen Rücken an Rücken.\n„Drei Anrufe: erst Internethandel, dann Züchterin, dann Tierheim. Vier Minuten telefonieren, zwei Minuten prüfen. Dann rücken alle eine Rolle weiter.“\nMacht mit einem Kind kurz vor, wie man höflich fragt und nachfragt.\nKlingelt nach vier Minuten und fragt nach dem Prüfen: „Würdet ihr dort hinfahren? Daumen!“",
+    "kinder": "Die Anrufenden stellen Fragen und haken nach.\nDie Anbietenden antworten nur nach der Rollenkarte.\nDie Zählenden machen Striche für Warnzeichen, die Schreibenden halten die Antworten fest.\nVergleichen in der Gruppe und zeigen den Daumen.",
     "medien": [
      {
       "typ": "karten",
@@ -251,7 +251,7 @@
      "In der Vierergruppe mit wechselnden Rollen",
      "Fragekarten, Rollenkarten",
      "Fertig nach dem dritten Anruf.",
-     "Gruppe zählt Warnzeichen je Anbieter",
+     "Nach jedem Anruf zählt die Gruppe die Warnzeichen.",
      "Telefonspiel"
     ],
     "teile": [
@@ -389,8 +389,8 @@
     "kommentar": "Die zweite Abstimmung macht den Zuwachs sichtbar. Der Satzanfang holt die eigene Haltung hervor."
    }
   ],
-  "material": "Lehrkraft: 1 Klingel oder Gong, Klebepunkte (3 je Kind), Tafel\nJe Kind: 1 Bleistift, 1 farbiger Stift zum Unterstreichen",
-  "notizen": "Didaktischer Schwerpunkt\n– Wer gut für Tiere sorgt, zeigt sie, fragt selbst nach und drängt nicht. Deshalb prüft man die Herkunft, bevor ein Tier einzieht.\n– Welches Tier zu welcher Familie passt, ist nicht Thema.\nSensibel\n– Niemand muss erzählen, ob es ein Tier hat oder woher es kommt. Die Rollen sind erfunden, keine echten Anbieter nennen.\n– Internet ist nicht grundsätzlich schlecht. Wichtig ist: vorher besuchen, Mutter sehen, nicht drängen lassen.\nDifferenzierung\n– Basis: Fragekarten, Daumen als Bewertung, zwei Stellen unterstreichen.\n– Erweitert: eigene Fragen und Nachfragen, Anzeige umschreiben.\nWenn die Zeit knapp wird\n– Nur zwei Anrufe: Internethandel und Züchterin. Die Sternaufgabe entfällt.\nWer früher fertig ist\n– Schreibt eine Antwort an den Internethandel, in der er höflich absagt.",
+  "material": "1 Klingel oder Gong, 72 Klebepunkte\nJe Kind: 1 Blatt „Anruf wegen der Anzeige“, 1 Bleistift, 1 farbiger Stift",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Anrufe (Internethandel und Züchterin), die Sternaufgabe entfällt.\n– Zu laut beim Telefonieren: eine Gruppe in den Flur setzen.\nErwartete Ergebnisse\n– Warnzeichen und Lösungen: Karte „Lösungen für die Lehrkraft“.\n– Die Züchterin besteht den Test, obwohl der Welpe erst 5 Wochen alt ist, weil sie ihn noch behält.\nSensibles\n– Niemand muss erzählen, ob es ein Tier hat oder woher es kommt. Die Rollen sind erfunden.\n– Das Internet ist nicht grundsätzlich schlecht: Wichtig ist, vorher zu besuchen, die Mutter zu sehen und sich nicht drängen zu lassen.\nOrganisation\n– Wer früher fertig ist, schreibt dem Internethandel höflich eine Absage.",
   "sachanalyse": "Woher ein Tier kommt\n– Im Tierheim kennen die Beschäftigten Geschichte und Charakter der Tiere und helfen bei der Wahl [[htf 30–31]]\n– Gute Züchter halten wenige Tiere mit Mutter, Geschwistern und Menschen und fragen nach der Familie [[htf 30–31]]\n– Ein Welpe darf erst mit über acht Wochen vom Muttertier getrennt werden [[tschhuv2]]\n– Händler kennen ihre Tiere weniger gut [[htf 30–31]]\nLockangebote\n– Hinter billigen Sofort-Angeboten im Netz stecken manchmal Kriminelle, die Welpen sind oft krank, darum besucht man den Anbieter zuerst [[htf 23]] [[htf 31]]\n– Ein Tier ist kein Überraschungsgeschenk, viele Geschenkte landen bald im Tierheim [[htf 30–31]]\n– Ein Mikrochip mit Eintrag in einer Datenbank hilft, ein weggelaufenes Tier zurückzubringen [[htf 21]]\nWas beim Hund auch zählt\n– Ungeimpfte Straßenhunde aus dem Ausland darf man wegen der Tollwut nicht mitbringen [[htf 27]]\n– Züchten, bis ein Tier leidet, etwa mit zu kurzer Schnauze, ist verboten [[htf 29]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Texte, schreiben einfache Fragesätze und sprechen in Gruppen nach Regeln. Werbeanzeigen kennen sie aus dem Alltag.",
   "lv": {
@@ -461,6 +461,10 @@
    },
    {
     "t": "Anzeige groß an die Tafel schreiben oder auf A3 drucken",
+    "tage": 1
+   },
+   {
+    "t": "Blatt „Anruf wegen der Anzeige“ 24-mal drucken",
     "tage": 1
    },
    {
@@ -544,13 +548,13 @@
     "id": "k4",
     "name": "Rollenkarte Internethandel",
     "art": "karten",
-    "gr": "mittel",
+    "gr": "gross",
     "stufe": "",
     "saetze": 6,
     "liste": [
      {
       "v": "Ihr bietet im Internet an.",
-      "r": "Mutter: „Die ist gerade nicht da.“ Alter: „6 Wochen.“ Besuch: „Kein Besuch, Parkplatz.“ Impfen und Chip: „Alles gut.“ Fragen an euch: keine. Sagt oft: „Schnell, sonst weg!“",
+      "r": "Mutter: „Die ist gerade nicht da.“ Alter: „6 Wochen.“ Treffen: „Parkplatz, kein Besuch.“ Impfen: „Alles gut.“ Ihr fragt nichts. Sagt oft: „Schnell, sonst weg!“",
       "bild": ""
      }
     ]
@@ -559,13 +563,13 @@
     "id": "k5",
     "name": "Rollenkarte Züchterin",
     "art": "karten",
-    "gr": "mittel",
+    "gr": "gross",
     "stufe": "",
     "saetze": 6,
     "liste": [
      {
       "v": "Ihr züchtet Hunde.",
-      "r": "Mutter: „Ja, sie liegt bei den Welpen.“ Alter: „5 Wochen, ihr bekommt ihn erst mit über 8 Wochen.“ Besuch: „Gern, oft!“ Chip: „Ja, mit Impfpass.“ Ihr fragt: „Wer ist tagsüber zu Hause?“",
+      "r": "Mutter: „Sie liegt bei den Welpen.“ Alter: „5 Wochen. Ihr bekommt ihn erst mit über 8 Wochen.“ Besuch: „Gern, oft, hier bei uns!“ Impfen: „Vor dem Auszug, mit Chip und Impfpass.“ Ihr fragt: „Wer ist tagsüber zu Hause?“",
       "bild": ""
      }
     ]
@@ -574,13 +578,13 @@
     "id": "k6",
     "name": "Rollenkarte Tierheim",
     "art": "karten",
-    "gr": "mittel",
+    "gr": "gross",
     "stufe": "",
     "saetze": 6,
     "liste": [
      {
       "v": "Ihr arbeitet im Tierheim.",
-      "r": "Mutter: „Die kennen wir nicht, der Hund wurde abgegeben.“ Alter: „Etwa 2 Jahre.“ Besuch: „Kommt mehrmals.“ Chip: „Ja, geimpft.“ Ihr fragt: „Habt ihr Zeit für Spaziergänge?“",
+      "r": "Mutter: „Die kennen wir nicht.“ Alter: „Kein Welpe, etwa 2 Jahre.“ Besuch: „Kommt mehrmals ins Tierheim.“ Impfen: „Geimpft, mit Chip.“ Ihr fragt: „Habt ihr Zeit für Spaziergänge?“",
       "bild": ""
      }
     ]
@@ -620,8 +624,57 @@
     "name": "Lösungen für die Lehrkraft",
     "art": "text",
     "text": "Warnzeichen in der Anzeige: 6 Wochen (erst über 8 Wochen darf ein Welpe von der Mutter weg), billiger Preis mit Drängeln, Übergabe auf dem Parkplatz, Überraschungsgeschenk.\nIm Telefonat beim Internethandel: keine Mutter, 6 Wochen, kein Besuch, keine Rückfragen, Zeitdruck.\nVorschlag für die bessere Anzeige: „Wir geben junge Hunde ab, sie sind über 8 Wochen alt. Besucht uns und lernt die Mutter kennen. Wir möchten euch vorher kennenlernen.“\nMögliche Prüffragen: Darf ich die Mutter sehen? Wie alt ist der Welpe? Darf ich vorher besuchen? Ist er geimpft und gechippt? Was wollt ihr über uns wissen?"
+   },
+   {
+    "id": "k9",
+    "name": "Nur noch heute!",
+    "art": "text",
+    "text": "Nur noch heute! Gleich kommt ein anderer und holt ihn ab!\n\nMöglicher Satz: „Ohne Besuch bei der Mutter kaufen wir nicht. Auf Wiederhören.“"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nur noch heute!",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    3,
+    5
+   ],
+   "lehrer": "Liest vor: „Ihr seid am Telefon. Der Anbieter drängt: Nur noch heute! Gleich kommt ein anderer und holt ihn ab!“\n„Wie sagt ihr höflich und klar Nein? Spielt es zweimal und tauscht.“\nFragt: „Was hat beim Neinsagen geholfen?“",
+   "kinder": "Ein Kind drängt, das andere antwortet, zum Beispiel: „Ohne Besuch bei der Mutter kaufen wir nicht. Auf Wiederhören.“\nTauschen die Rollen.\nSagen: „Unsere Prüffragen auf dem Blatt haben geholfen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k9",
+     "name": "Nur noch heute!"
+    },
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Prüffragen früh stehen. Zeitdruck ist das Warnzeichen, dem man nur mit einem vorbereiteten Satz widersteht, und die eigene Liste wird sofort gebraucht."
+  },
+  "dida": {
+   "exemplar": "Der Welpenkauf steht für Entscheidungen, bei denen ein Lockangebot Mitgefühl und Eile ausnutzt. Woher ein Tier stammt, entscheidet darüber, wie es aufgewachsen ist, und lässt sich mit wenigen gezielten Fragen prüfen.",
+   "gegenwart": "Drittklässler sehen Tierfotos und Verkaufsanzeigen auf Bildschirmen und wünschen sich vor Weihnachten oder zum Geburtstag ein Tier. Dass hinter einem niedlichen Bild eine schlechte Haltung stehen kann, ist vielen neu.",
+   "zukunft": "Angebote prüfen, nachfragen und sich nicht drängen lassen brauchen die Kinder später beim Einkaufen im Netz und bei Nachrichten von Fremden. Die Frage nach der Herkunft kehrt bei Lebensmitteln und Nutztieren wieder.",
+   "struktur": "Ein guter Anbieter zeigt die Mutter, lässt besuchen, hält das Alter ein und fragt selbst nach. Ein unsicherer weicht aus, verlegt die Übergabe und macht Zeitdruck. Erst mehrere Zeichen zusammen ergeben ein Urteil.",
+   "zugang": "Die fröhlich vorgelesene Anzeige lockt, und die erste Abstimmung zeigt, dass viele anrufen würden. Am Telefon bekommt der Verdacht eine Stimme: Die Antworten weichen aus oder drängen, und das lässt sich zählen.",
+   "bildung": "Die Kinder erfahren, dass Menschen am Leid von Tieren verdienen können und dass Käuferinnen und Käufer mitentscheiden, ob das gelingt. Sie erleben sich als jemand, der höflich nachfragen und auch bei einem süßen Tier Nein sagen kann.",
+   "reduktion": "Ausgewählt sind drei Wege zum Hund und wenige Warnzeichen. Kaufvertrag, Papiere und Kosten bleiben weg. Die Rollen sind zugespitzt: Es gibt auch seriöse Angebote im Netz und schlechte Züchter, darum zählen die Antworten und nicht die Art des Anbieters allein.",
+   "lernaufgabe": "„Ruft an und findet heraus, wo ihr einem Menschen ein Tier abnehmen würdet und wo nicht.“ Die Kinder schreiben ihre Fragen selbst, hören die Antworten ohne Blickkontakt und müssen ihr Urteil mit Warnzeichen belegen.",
+   "methodik": "Die Infokarten kommen vor dem Telefonieren, damit die Fragen ein Ziel haben. Das Telefonspiel Rücken an Rücken ersetzt ein Gespräch über die Anzeige, weil Ausweichen und Drängeln gehört werden müssen. Die Prüffragen entstehen erst danach, aus dem, was sich bewährt hat.",
+   "diff": "Alle lesen, telefonieren in wechselnden Rollen und prüfen die Anzeige. Basis fragt mit Fragekarten, bewertet mit dem Daumen und unterstreicht zwei Stellen. Erweitert formuliert eigene Nachfragen und schreibt die Anzeige um. Wer als Anrufer verstummt, bekommt die Fragekarten in die Hand.",
+   "schwierig": "Die Anbietenden erfinden Antworten dazu: an die Rollenkarte erinnern und sie beim Zuhören mitlesen lassen. Kinder halten die Züchterin wegen „5 Wochen“ für unsicher: nachfragen, ob sie den Welpen schon abgibt. Die süße Beschreibung überstimmt die Warnzeichen: die Striche nebeneinanderlegen.",
+   "momente": "Beim Fragenschreiben: Zielt die Frage auf etwas Prüfbares? Am Telefon: Fragt das Kind bei einer ausweichenden Antwort nach? An der Anzeige: Nennt es zur unterstrichenen Stelle einen Grund? Bei der zweiten Abstimmung: Kann es sagen, was seine Meinung geändert hat?"
+  }
  },
  "blaetter": [
   {
@@ -671,14 +724,14 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 30,
-     "breiten": "inhalt"
+     "zh": 32,
+     "breiten": "gleich"
     },
     {
      "typ": "aufgabe",
      "anw": "Unterstreiche in der Anzeige, was verdächtig ist. Schreibe das Warum dazu.",
      "loesung": "6 Wochen: zu jung. Parkplatz: kein Besuch, keine Mutter. Überraschung: niemand hat geplant. Schnell: Druck.",
-     "z": 4,
+     "z": 3,
      "lin": "3"
     },
     {
@@ -686,14 +739,14 @@
      "anw": "Schreibe die Anzeige so um, wie ein guter Anbieter sie schreiben würde.",
      "niveau": 3,
      "loesung": "Junge Hunde, über 8 Wochen alt. Besucht uns, lernt die Mutter kennen. Wir möchten euch kennenlernen.",
-     "z": 4,
+     "z": 7,
      "lin": "3"
     },
     {
      "typ": "aufgabe",
      "anw": "Unsere fünf Prüffragen:",
      "loesung": "Mutter sehen? Wie alt? Vorher besuchen? Geimpft und gechippt? Was wollt ihr über uns wissen?",
-     "z": 6,
+     "z": 10,
      "lin": "3"
     },
     {

@@ -219,7 +219,7 @@
       "name": "je Gruppe 2 gleiche Gläser, 1 Bauklotz, 1 Pappstreifen mit Linie, 1 Löffel"
      }
     ],
-    "kommentar": "Hier bleibt nicht die Höhe gleich, obwohl sie gleich aussah. Das trennt die Menge endgültig vom bloßen Höhenvergleich und bereitet den Satz für die Gäste vor.",
+    "kommentar": "Hier sieht der Stand gleich hoch aus und die Menge ist doch verschieden. Zusammen mit dem ersten Versuch zeigt das: Die Höhe allein sagt nichts über die Menge.",
     "auftrag": [
      "12 Minuten",
      "Füllt bis zur Linie. Vermutet. Stellt gerade.",
@@ -349,7 +349,7 @@
      3,
      4
     ],
-    "lehrer": "Fragt: „Was haben die Erstklässler vermutet? Womit habt ihr sie überzeugt?“\nLiest notierte Sätze vor.\nStellt noch einmal die Gläser vom Anfang hin: „Stellt euch wieder an einen Platz.“\nFragt: „Und das schräge Glas, was habt ihr daraus gelernt?“\nDaumenprobe: „Ich kann erklären, warum beim Umschütten nichts dazukommt.“",
+    "lehrer": "Fragt: „Was haben die Erstklässler vermutet? Womit habt ihr sie überzeugt?“\nLiest notierte Sätze vor.\nFüllt die Gläser wie am Anfang, schüttet Rot in die Schale und sagt: „Stellt euch wieder an einen Platz.“\nFragt: „Und das schräge Glas, was habt ihr daraus gelernt?“\nDaumenprobe: „Ich kann erklären, warum beim Umschütten nichts dazukommt.“",
     "kinder": "Berichten von Gästen: „Ein Kind hat gedacht, in der Schale ist mehr.“\nStellen sich meist zu „gleich viel“ und begründen mit Zurückschütten.\nSagen: „Gleich hoch ist nicht immer gleich viel.“\nZeigen den Daumen.",
     "medien": [
      {
@@ -390,7 +390,7 @@
    ],
    "kommentar": "Die Kinder wählen selbst das Zurückschütten als Beweis und nutzen dafür ein gemeinsames Glas. Lohnt sich, wenn die Gäste früh gehen."
   },
-  "material": "Je Gruppe (6): Forschertablett mit Wanne, 2 gleiche durchsichtige Gläser aus Kunststoff (Durchmesser etwa 7 cm) mit je 1 Gummiband, 1 breite flache Schale, 1 schmales hohes Gefäß, 1 Trichter, 1 Krug mit gefärbtem Wasser, 1 Bauklotz, 1 Pappstreifen mit dicker Linie 5 cm über dem Tisch, 1 Esslöffel, 1 Lappen\nJe Gruppe: Extrakiste mit 3 verschiedenen durchsichtigen Gefäßen\nLehrkraft: 2 gleiche Gläser, 1 breite Schale, blaue und rote Lebensmittelfarbe, Glöckchen",
+  "material": "Je Gruppe (6): Forschertablett mit Wanne, 2 gleiche durchsichtige Gläser aus Kunststoff (Durchmesser etwa 7 cm) mit je 1 Gummiband, 1 breite flache Schale, 1 schmales hohes Gefäß, 1 Trichter, 1 Krug mit gefärbtem Wasser, 1 Bauklotz, 1 Pappstreifen mit dicker Linie 5 cm über dem Tisch, 1 Esslöffel, 1 Lappen\nJe Gruppe: Extrakiste mit 3 verschiedenen durchsichtigen Gefäßen\nLehrkraft: 2 gleiche Gläser, 1 breite Schale, blaue und rote Lebensmittelfarbe, Glöckchen\nReserve: 3 verschieden geformte durchsichtige Gefäße, 1 Messglas",
   "notizen": "Plan B\n– Keine Klasse 1 möglich: Gruppen 1 bis 3 zeigen den Gruppen 4 bis 6, dann Wechsel.\n– Zeit knapp: nur eine Gästerunde, Reflexion bleibt.\nErwartetes Ergebnis\n– Nach dem Zurückschütten steht das Wasser wieder am Band. Ein fehlender Tropfen ist verschüttet, nicht verschwunden.\n– Schräges Glas: Gerade gestellt steht das Wasser tiefer als im anderen.\nSicherheit\n– Nur Kunststoffgefäße. Gefärbtes Wasser nicht trinken. Nasse Stellen sofort wischen.\nOrganisation\n– Gäste stehen oder sitzen nur auf einer Seite des Tisches.",
   "sachanalyse": "Der Umschüttversuch\n– Zwei gleiche Gefäße mit gleich viel Wasser werden in ein schmales und ein breites Gefäß umgefüllt, gefragt wird, wo mehr ist [[pkepkums 1]]\n– Erst äußern mehrere Kinder Vermutungen, dann prüfen Gruppen es selbst, so oft wie nötig [[pkepkums 1]]\n– Wer die Gefäße gegenüberstellt und den Vorgang umkehrt, hat ein Argument [[pkepkums 1]]\nDas gekippte Gefäß\n– Steht in einem gekippten und einem geraden gleichen Gefäß das Wasser gleich hoch, ist nach der Menge zu fragen, das Zurückkippen klärt es [[pkepkums 1]]\n– Manche Kinder richten sich dabei allein nach der Höhe [[pkepkums 1–2]]\nAnwenden\n– Danach lässt sich an gezeichneten Gefäßen gedanklich entscheiden, in welchen gleich viel Wasser ist [[pkepkums 1]]\n– Messungen mit Gefäßen sind nie ganz genau [[pkepkmk]]",
   "lernvoraussetzungen": "Die Kinder haben Flüssigkeiten umgefüllt und kennen voll, leer, mehr und weniger. Kurze Sätze können sie lesen. Gießen mit Trichter und eine Rolle in der Gruppe halten gelingt mit klaren Karten.",

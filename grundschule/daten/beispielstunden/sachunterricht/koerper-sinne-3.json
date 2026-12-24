@@ -101,9 +101,9 @@
     "phase": "Einstieg: Lesen ohne hinzusehen",
     "min": 10,
     "soz": [
-     "kl"
+     "ga"
     ],
-    "ort": "Sitzkreis",
+    "ort": "Tischgruppen",
     "methoden": [
      "Erkunden",
      "Unterrichtsgespräch"
@@ -111,12 +111,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt einen Stoffbeutel mit zwei Karten: auf beiden steht dasselbe Wort, eine mit Filzstift, eine mit Tastpunkten. Die Karten bleiben im Beutel.\nLässt drei Kinder nacheinander beide Karten im Beutel abtasten: „Welche kannst du lesen, ohne hinzusehen?“\nZieht die Punktkarte heraus: „Was könnte das sein?“\nErzählt: „Menschen, die nicht sehen, lesen mit den Fingerspitzen. Diese Schrift heißt Blindenschrift oder Braille.“\nStellt die Frage an die Tafel: „Wie machen wir unsere Schule für Fingerspitzen lesbar?“",
-    "kinder": "Tasten und beschreiben: „Die eine Karte ist glatt, auf der anderen sind Punkte.“\nVermuten: „Das ist eine Geheimschrift“, „Das gibt es auf Verpackungen“.\nSagen, dass die Filzstiftschrift mit den Fingern nicht zu lesen ist.",
+    "lehrer": "Stellt jeder Gruppe ein Tablett unter einem Tuch hin. Darunter liegen zwei Karten mit demselben Wort: eine mit Filzstift, eine mit Tastpunkten.\nSagt: „Nur die Hände dürfen unter das Tuch. Welche Karte könnt ihr lesen, ohne hinzusehen?“\nLässt danach das Tuch wegziehen: „Was könnte die Punktkarte sein?“\nErzählt: „Menschen, die nicht sehen, lesen mit den Fingerspitzen. Diese Schrift heißt Blindenschrift oder Braille.“\nStellt die Frage an die Tafel: „Wie machen wir unsere Schule für Fingerspitzen lesbar?“",
+    "kinder": "Tasten reihum und beschreiben: „Die eine Karte ist glatt, auf der anderen sind Punkte.“\nVermuten: „Das ist eine Geheimschrift.“ „Das gibt es auf Verpackungen.“\nStellen fest, dass die Filzstiftschrift mit den Fingern nicht zu lesen ist.",
     "medien": [
      {
       "typ": "frei",
-      "name": "1 Stoffbeutel, 2 Karten mit dem Wort HUT"
+      "name": "je Gruppe 1 Tablett, 1 Tuch, 2 Karten mit dem Wort HUT (Filzstift und Tastpunkte)"
      }
     ],
     "kommentar": "Die gedruckte Karte versagt für die Finger. Das Bedürfnis nach einer anderen Schrift wird so erlebt, bevor es erklärt wird."
@@ -136,7 +136,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt einen 6er-Eierkarton längs: „Sechs Plätze, zwei Spalten. Links 1, 2, 3, rechts 4, 5, 6.“ Legt Kugeln für B hinein.\nVerteilt das Blatt und die Muggelsteine.\nSagt: „Erst das Wort entschlüsseln, dann den Vornamen ausmalen. Bei mehr als sechs Buchstaben reichen die ersten sechs.“\nKontrolliert bei jedem Paar einen Buchstaben: „Welche Plätze sind besetzt?“",
+    "lehrer": "Zeigt einen 6er-Eierkarton längs: „Sechs Plätze, zwei Spalten. Links 1, 2, 3, rechts 4, 5, 6.“ Legt Kugeln für B hinein.\nVerteilt das Blatt und die Muggelsteine.\nSagt: „Erst das Wort entschlüsseln, dann den Vornamen ausmalen. Bei mehr als sechs Buchstaben reichen die ersten sechs. Ä, Ö und Ü schreibt ihr heute als AE, OE und UE.“\nKontrolliert bei jedem Paar einen Buchstaben: „Welche Plätze sind besetzt?“",
     "kinder": "Entschlüsseln BUS mit der Alphabetkarte.\nMalen die Punkte ihres Vornamens aus. Das Partnerkind liest mit der Alphabetkarte zurück.\nLegen den ersten Buchstaben mit Muggelsteinen auf den Tisch.\nSagen zum Beispiel: „Mein L sind drei Punkte untereinander.“",
     "medien": [
      {
@@ -169,7 +169,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Schreibt den ganzen Namen, legt dem Partnerkind ein geheimes Wort mit Muggelsteinen und lässt es raten."
+      "t": "Schreibt den ganzen Namen und legt dem Partnerkind mit Muggelsteinen nacheinander die Buchstaben eines kurzen geheimen Wortes."
      }
     ]
    },
@@ -389,8 +389,8 @@
     "kommentar": "Die Grenze des Schildes führt zurück zum Kern: Ein Hilfsmittel allein genügt nicht, die ganze Umgebung zählt."
    }
   ],
-  "material": "1 Stoffbeutel mit 2 Karten (HUT mit Filzstift, HUT in Tastpunkten)\n1 Eierkarton mit 6 Mulden und 6 Kugeln, je Paar 8 Muggelsteine\nJe Paar: 1 Tastkarte groß (L, A, B aus Tastpuffern), 1 Tastkarte klein (D, E, N, von hinten mit leerem Kugelschreiber durchgedrückt, Punktabstand etwa 3 mm)\nEtwa 150 selbstklebende Tastpuffer (8 bis 10 mm), 6 Pappstreifen (40 cm mal 8 cm), Klebestifte, Scheren, 6 Tücher, Kreppband\nEinige leere Arzneischachteln mit Punktschrift, ohne Inhalt und Beipackzettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Nicht das Spiel „blind sein“, sondern Gestalten für andere. Die Prüfung durch fremde Finger ist der Maßstab.\n– Wir schreiben Buchstabe für Buchstabe. Die volle deutsche Blindenschrift hat zusätzlich Zeichen für Lautgruppen wie „sch“ und „ei“, darauf nur bei Nachfrage hinweisen.\nDifferenzierung\n– Basis: einzelne Buchstaben nach Karte zuordnen und kleben.\n– Erweitert: fremdes Wort nur durch Tasten, Grenzen der Hilfen begründen.\n– Alle setzen, tasten und schlagen etwas vor.\nSensibel\n– Hat ein Kind eine Seh- oder Hörbeeinträchtigung, vorher mit ihm und den Eltern absprechen, ob es etwas zeigen möchte. Niemand muss.\n– Die Augen schließt nur, wer mag. Sonst reicht die Hand unter dem Tuch.\nWenn die Zeit knapp wird\n– Den Rundgang auf zwei Orte kürzen, die Tastprüfung bleibt.",
+  "material": "6 Tabletts, 12 Tücher, je Gruppe 2 Karten HUT (Filzstift und Tastpunkte)\n1 Eierkarton mit 6 Mulden und 6 Kugeln, je Paar 8 Muggelsteine\nJe Paar: 1 Tastkarte groß (L, A, B aus Tastpuffern), 1 Tastkarte klein (D, E, N, durchgedrückt, Punktabstand etwa 3 mm)\nEtwa 250 selbstklebende Tastpuffer (8 bis 10 mm), 6 Pappstreifen (40 cm mal 8 cm), Klebestifte, Scheren, Kreppband\nEinige leere Arzneischachteln mit Punktschrift, ohne Inhalt und Beipackzettel\nFür die Reserve: 12 Pfeifenputzer",
+  "notizen": "Plan B\n– Zeit knapp: den Rundgang auf zwei Orte kürzen, die Tastprüfung bleibt.\n– Kleine Punkte nicht spürbar: stärkeres Papier nehmen oder nur die große Karte tasten und über die kleinen sprechen.\nErwartete Ergebnisse\n– Große Punkte zählen fast alle richtig, kleine viel seltener. Die Lösungen der Wörter stehen auf der Lösungskarte.\nHinweis zur Sache\n– Geschrieben wird Buchstabe für Buchstabe. Die volle deutsche Blindenschrift hat zusätzlich Zeichen für Umlaute und Lautgruppen wie „sch“ und „ei“.\nSensibel\n– Hat ein Kind eine Seh- oder Hörbeeinträchtigung, vorher mit ihm und den Eltern absprechen, ob es etwas zeigen möchte. Niemand muss.\n– Die Augen schließt nur, wer mag. Sonst reicht die Hand unter dem Tuch.\nSicherheit\n– Auf der Treppe geht niemand mit geschlossenen Augen.",
   "sachanalyse": "Sinne und Hilfen\n– Blinde Menschen nutzen etwa Langstock, Führhund, Leitlinien im Boden, Ampeln mit Ton, Hörbücher und Bücher in Blindenschrift [[gvblind]]\n– Zum Tasten gehört als Sinnesorgan die Haut [[dgsoma]]\n– Sinneszellen leiten Reize über Nerven zum Gehirn, dort entsteht die Wahrnehmung [[iqohr]]\n– Sinne arbeiten oft zusammen [[gigleich]] [[ods 10]]\n– Sensoren in Muskeln und Gelenken melden Haltung und Bewegung, das heißt Körpersinn [[dgsechs]]\nWarum Gestaltung zählt\n– Menschen verlassen sich am stärksten auf das Sehen, das Hören steht an zweiter Stelle [[bzgm22 3]]\n– Nur ein kleiner Teil der Signale wird bewusst [[boeschl18 123]]\n– Mit Fühlkarten lässt sich Größe und Länge ohne Hinsehen ertasten [[bzgm22 11]]",
   "lernvoraussetzungen": "Die Kinder können Buchstaben sicher unterscheiden, kurze Texte lesen und in der Gruppe Schritte absprechen. Erfahrungen mit Blindenschrift werden nicht vorausgesetzt.",
   "lv": {
@@ -463,19 +463,23 @@
   ],
   "vorher": [
    {
-    "t": "Tastpuffer, Muggelsteine und leere Arzneischachteln mit Punktschrift besorgen",
+    "t": "Tastpuffer, Muggelsteine, Pfeifenputzer und leere Arzneischachteln mit Punktschrift besorgen",
     "tage": 14
    },
    {
-    "t": "12 Tastkarten groß und 12 klein herstellen und mit geschlossenen Augen ausprobieren: Die kleinen Punkte müssen spürbar sein",
+    "t": "12 Tastkarten groß und 12 klein herstellen. Beim Durchdrücken von hinten die Punkte spiegelverkehrt vorzeichnen und die Buchstaben in umgekehrter Reihenfolge setzen. Mit geschlossenen Augen prüfen, ob die kleinen Punkte spürbar sind",
     "tage": 3
+   },
+   {
+    "t": "6 Karten HUT mit Filzstift und 6 in Tastpuffern herstellen und mit je einem Tuch auf Tabletts legen",
+    "tage": 2
    },
    {
     "t": "Blatt doppelseitig kopieren, Wortkarten und 30 Setzkarten drucken und schneiden",
     "tage": 1
    },
    {
-    "t": "Wege und vier Orte für den Rundgang festlegen und Treppenaufsicht klären",
+    "t": "Wege und vier Orte für den Rundgang festlegen und die Treppenaufsicht klären",
     "tage": 1
    }
   ],
@@ -545,9 +549,48 @@
     "id": "k4",
     "name": "Lösungen für die Lehrkraft",
     "art": "text",
-    "text": "Wort auf dem Blatt: BUS (B: 1, 2. U: 1, 3, 6. S: 2, 3, 4)\nGruppenwörter:\nHOF  H 125, O 135, F 124\nKLO  K 13, L 123, O 135\nTOR  T 2345, O 135, R 1235\nMAL  M 134, A 1, L 123\nBALL  B 12, A 1, L 123, L 123\nOBST  O 135, B 12, S 234, T 2345\nDie Zahlen nennen die besetzten Plätze.\nTastkarte groß: L A B, 6 Punkte. Tastkarte klein: D E N, 9 Punkte.\nTasttest im Beutel: HUT (125, 136, 2345)."
+    "text": "Wort auf dem Blatt: BUS (B: 1, 2. U: 1, 3, 6. S: 2, 3, 4)\nGruppenwörter:\nHOF  H 125, O 135, F 124\nKLO  K 13, L 123, O 135\nTOR  T 2345, O 135, R 1235\nMAL  M 134, A 1, L 123\nBALL  B 12, A 1, L 123, L 123\nOBST  O 135, B 12, S 234, T 2345\nDie Zahlen nennen die besetzten Plätze.\nTastkarte groß: L A B, 6 Punkte. Tastkarte klein: D E N, 9 Punkte.\nTasttest unter dem Tuch: HUT (125, 136, 2345)."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Warum keine dicken Buchstaben?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Fragt: „Warum nimmt man nicht einfach unsere Buchstaben, nur erhaben?“\nSagt: „Ein Kind biegt aus einem Pfeifenputzer heimlich L, O oder V. Das andere tastet mit geschlossenen Augen. Dann legt ihr denselben Buchstaben als Punktzeichen aus Tastpuffern auf eine Setzkarte und tastet wieder.“\nFragt: „Was ging mit den Fingerspitzen leichter? Was braucht weniger Platz?“",
+   "kinder": "Vermuten zuerst, biegen, tasten und vergleichen.\nBerichten, was sie erlebt haben: „Den großen Buchstaben musste ich rundherum abfahren. Das Punktzeichen passt unter eine Fingerspitze.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Pfeifenputzer, 1 Setzkarte, 6 Tastpuffer"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Schilder und Rundgang früh fertig sind. Die Kinder prüfen, warum eine eigene Schrift für die Finger sinnvoll ist, statt das nur zu glauben. Das Ergebnis darf verschieden ausfallen."
+  },
+  "dida": {
+   "exemplar": "Das Tastschild steht für jede Hilfe, die eine Auskunft von einem Sinn auf einen anderen überträgt, wie die Ampel mit Ton. An ihm lässt sich die Frage stellen, für wen eine Umgebung gebaut ist. Die Prüfung durch fremde Finger zeigt, woran man eine gute Hilfe misst.",
+   "gegenwart": "Drittklässler sehen Punktschrift auf Arzneischachteln und an Handläufen oder Aufzugtasten, meist ohne sie zu beachten. Sie kennen auch das Gefühl, im Dunkeln den Schalter zu suchen. Vielleicht gibt es in der Familie jemanden, der schlecht sieht, darüber muss aber niemand sprechen.",
+   "zukunft": "Wer Bedürfnisse anderer mitdenkt, kann später Wege, Spielflächen und Texte beurteilen. Der Punktecode aus sechs Plätzen bereitet darauf vor, dass Information sich verschlüsseln lässt, was in Mathematik und beim Umgang mit Computern wiederkehrt.",
+   "struktur": "Die Aufgabe einer Schrift bleibt gleich, nur der Sinn, der sie liest, wechselt. Sechs Plätze ergeben durch besetzt oder frei verschiedene Zeichen. Ob ein Schild hilft, hängt von drei Dingen ab: ob man es findet, ob man es tasten kann und ob man die Schrift gelernt hat.",
+   "zugang": "Die Filzstiftkarte unter dem Tuch versagt, und das erzeugt die Frage nach einer anderen Schrift. Der eigene Vorname macht aus dem Code etwas Persönliches. Der Rundgang führt die Frage an wirkliche Türen und Treppen des Schulhauses.",
+   "bildung": "Die Kinder erfahren, dass Menschen die Welt auf verschiedenen Wegen wahrnehmen und dass es an der Gestaltung liegt, ob alle zurechtkommen. Sie erleben sich als Menschen, die daran etwas ändern können, und lernen, nicht aus Mitleid, sondern vom Bedürfnis her zu denken.",
+   "reduktion": "Geschrieben wird nur Buchstabe für Buchstabe, Zeichen für Umlaute und Lautgruppen bleiben weg. Die großen Tastpuffer vergrößern die Zeichen stark, damit Ungeübte etwas spüren. Das ist vertretbar, weil Anordnung und Code gleich bleiben und die Tastprobe den Unterschied zur echten Größe zeigt.",
+   "lernaufgabe": "„Baut ein Schild, das eine andere Gruppe nur mit den Fingern lesen kann.“ Die Aufgabe hat eine echte Prüfung: Entweder die anderen lesen das Wort oder nicht. Sie zwingt zu Fragen nach oben und unten, Abstand und Genauigkeit und führt weiter zu der Frage, wo so ein Schild hängen müsste.",
+   "methodik": "Erst sehen die Kinder den Code und schreiben ihn, dann tasten sie, dann bauen sie. So scheitert das Tasten nicht schon am unbekannten Alphabet. Jedes Kind setzt genau einen Buchstaben und ist damit verantwortlich. Ein Film über blinde Menschen könnte die Erfahrung der eigenen Finger nicht ersetzen.",
+   "diff": "Alle entschlüsseln, setzen ein Zeichen, tasten ein fremdes Schild und schlagen eine Hilfe vor. Basis hat vorgezeichnete Plätze, den Anfangsbuchstaben und Hilfebilder zur Auswahl. Erweitert liest ein ganzes Wort nur durch Tasten und nennt, wem der Vorschlag nicht hilft. Die Lehrkraft entscheidet nach der Partnerkontrolle beim Vornamen.",
+   "schwierig": "Die Puffer sitzen schief oder zu eng: vor dem Aufkleben die Plätze vorlesen lassen und neu kleben. Kinder lesen das Zeichen spiegelverkehrt oder von unten: auf die abgeschnittene Ecke oben rechts zeigen. Jemand sagt „Die Armen“: zurückfragen, was in der Schule fehlt, damit alle selbst zurechtkommen.",
+   "momente": "Beim Vornamen: Liest das Partnerkind zurück, ohne zu raten? Beim Kleben: Prüft ein Kind von sich aus, wo oben ist? Beim Rundgang: Begründet es den Ort des Schildes mit den Händen eines Menschen, der nicht sieht, oder nur mit dem eigenen Blick?"
+  }
  },
  "blaetter": [
   {

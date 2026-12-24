@@ -197,7 +197,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Baut eine Mauer: links ein Tuch über dem Deckel, rechts 5, oben 9. Wartet.\n„Was steckt darunter? Sag es erst deinem Nachbarn.“\nDeckt auf, sobald alle vermutet haben, und zählt nach.\nStellt ein zweites Rätsel: links 6, rechts zugedeckt, oben 10.",
+    "lehrer": "Baut eine Mauer: links ein Tuch über dem Deckel, rechts 5, oben 9. Wartet.\n„Was steckt darunter? Sag es erst deinem Nachbarn.“\nDeckt auf, sobald alle vermutet haben, und zählt nach.\nStellt ein zweites Rätsel: links 3, rechts zugedeckt, oben 10.",
     "kinder": "Überlegen still.\nFlüstern zu zweit und zeigen mit den Fingern.\nErklären zum Beispiel: „Von 5 bis 9 fehlen 4.“\nPrüfen nach dem Aufdecken: 4 und 5 sind 9.",
     "medien": [
      {
@@ -284,7 +284,7 @@
    }
   ],
   "material": "27 Schuhkartondeckel (8 Gruppen zu 3 und 3 für den Kreis), 6 davon mit Zehnerfeld (Basis)\nEtwa 200 Kastanien, ersatzweise Muggelsteine\n8 Würfel, 2 davon nur mit 1, 2, 3 beklebt\n1 Tuch, 24 Klebezettel, Buntstifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Der obere Stein enthält so viel wie beide unteren zusammen. Nur zwei Ebenen.\n– Die Wörter Deckstein und Grundreihe dürfen fallen, werden aber nicht verlangt.\nDifferenzierung\n– Basis: Zahlen bis 6, Zehnerfeld im Deckel.\n– Erweitert: alle Paare zur 8 finden und ordnen: 0 und 8 bis 8 und 0, das sind 9 Mauern.\n– Alle bauen, sprechen und stellen ein Rätsel.\nPlan B und frühe Kinder\n– Sind zu wenig Deckel da, genügen drei Quadrate aus Papier auf dem Tisch.\n– Wer früh fertig ist, malt ein zweites Rätsel oder deckt den oberen Stein zu.\nWenn die Zeit knapp wird\n– Nur ein Tuch-Rätsel. Das eigene Rätsel bleibt.\nSicherheit\n– Kastanien werden nicht geworfen oder in den Mund genommen. Angeschimmelte aussortieren.",
+  "notizen": "Plan B\n– Zu wenig Deckel: drei Quadrate aus Papier auf dem Tisch.\n– Zeit knapp: nur ein Tuch-Rätsel, das eigene Rätsel bleibt.\nErwartete Ergebnisse\n– Tuch-Rätsel: links 4 (rechts 5, oben 9), dann rechts 7 (links 3, oben 10).\n– Alle Mauern mit oben 8: unten 0 und 8 bis 8 und 0, das sind 9.\nSicherheit\n– Kastanien nicht werfen oder in den Mund nehmen, angeschimmelte aussortieren.\nOrganisation\n– Acht Dreiergruppen. Wer früh fertig ist, malt ein zweites Rätsel und deckt den oberen Stein zu.",
   "sachanalyse": "Teile und Ganzes\n– Zwei nebeneinanderliegende Steine ergeben als Teile zusammen den Stein darüber, das Ganze [[pkbzm 2]]\n– Von oben gelesen besteht eine Zahl aus denen darunter, etwa: In 7 stecken 3 und 4 [[pkbzm 2]]\n– Das Format kann das Verständnis der Addition vertiefen [[pkbzm 2]]\nEinführen\n– Vorausgesetzt werden ein Verständnis von Plus und Minus und von Teil und Ganzem [[pkbzmab pkbzmab:2]]\n– Zum Sichern des Aufgabenverständnisses wird die Mauer auf zwei Ebenen verkleinert [[pkbzm 1]]\n– Plättchen machen das Aufgabenformat verständlich [[pkbzm 3]]\nSprache\n– Wörter wie „nebeneinander“, „darüber“ und „ergeben zusammen“ helfen beim Beschreiben [[pkbzmab pkbzmab:1]]\n– Die Lehrkraft ist beim gemeinsam angelegten Sprachspeicher Vorbild [[pkbzm 4–5]]",
   "lernvoraussetzungen": "Die Kinder zählen bis 10, legen Mengen zu Zahlen und kennen den Würfel. Lesen und Schreiben sind nicht nötig.",
   "lv": {
@@ -370,9 +370,9 @@
     "id": "k1",
     "name": "Satzkarten",
     "art": "karten",
-    "gr": "gross",
+    "gr": "mittel",
     "stufe": "",
-    "saetze": 1,
+    "saetze": 9,
     "liste": [
      {
       "v": "… und … sind zusammen …",
@@ -417,7 +417,43 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine Kastanie mehr",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Zu einer liegenden Mauer: „Ich lege links unten eine Kastanie dazu. Was muss oben passieren? Zeigt es erst mit den Fingern.“\nLässt die Gruppen weitermachen: immer links eine mehr. Fragt: „Was merkt ihr oben?“",
+   "kinder": "Zeigen ihre Vermutung, legen unten und oben je eine Kastanie dazu und zählen.\nWiederholen das zwei- oder dreimal und sagen jedes Mal den Satz.\nBeschreiben: „Unten eine mehr, oben auch eine mehr.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe die 3 Deckel und Kastanien"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn nach den Rätseln noch Zeit ist. Die Kinder erleben, dass oben von unten abhängt, und wagen eine Vorhersage, ohne zu rechnen oder zu schreiben."
+  },
+  "dida": {
+   "gegenwart": "Kinder in Klasse 1 legen und zählen täglich kleine Mengen, etwa Würfelpunkte zusammen oder Bausteine aus zwei Häufchen. Das Format Zahlenmauer ist für viele neu. Rätsel mit etwas Verstecktem kennen sie aus Spielen.",
+   "zukunft": "Das Denken in Teilen und Ganzem trägt das Ergänzen, die Minusaufgabe als Umkehrung und die Zerlegungen bis 10. Die Mauer kommt später mit Ziffern und mehr Stufen wieder.",
+   "struktur": "Zwei Teile ergeben zusammen das Ganze. Sind beide Teile bekannt, findet man das Ganze durch Zusammenlegen, ist ein Teil verdeckt, fragt man, was bis zum Ganzen fehlt. Die unteren Steine und der obere hängen so voneinander ab, dass einer durch die beiden anderen festliegt.",
+   "exemplar": "Die kleine Mauer aus drei Deckeln steht für jede Situation, in der zwei Mengen ein Ganzes bilden. An ihr lässt sich Plus und Ergänzen an demselben Bild zeigen.",
+   "zugang": "Die Steine sind Deckel, die Zahlen sind Kastanien zum Anfassen. „Oben wohnen alle von unten“ gibt der Regel ein Bild. Das Tuch verwandelt die Mauer in ein Rätsel, das man lösen und prüfen kann.",
+   "reduktion": "Nur zwei Ebenen und Zahlen bis 10. Ziffern, Deckstein und Grundreihe als Pflichtwörter und das Rechnen ohne Material bleiben weg. Die oberen Kastanien werden neu dazugelegt: Sie sind nicht dieselben, sondern gleich viele wie unten zusammen, das wird mit Abzählen belegt.",
+   "methodik": "Die erste Mauer entsteht im Kreis, damit alle dieselbe Regel sehen. In Dreiergruppen mit wandernden Plätzen legt jedes Kind Teile und Ganzes. Das Rätsel mit dem Tuch kommt erst, wenn das Zusammenlegen sicher ist, weil dabei rückwärts gedacht wird. Malen und Zettel statt Schreiben, damit niemand an Ziffern scheitert.",
+   "diff": "Alle bauen, sprechen und stellen ein Rätsel. Basis würfelt bis 3 und hat das Zehnerfeld im Deckel, Erweitert sucht alle Mauern mit oben 8 und ordnet sie. Die Lehrkraft beobachtet die erste Mauer jeder Gruppe: Wer jede Kastanie mehrfach zählt, wechselt zum Deckel mit Zehnerfeld.",
+   "schwierig": "Die unteren Kastanien werden nach oben geschoben: beide unteren Deckel wieder füllen lassen und vergleichen. Beim verdeckten Stein werden die sichtbaren Zahlen addiert: mit dem Finger oben zeigen, „so viele sind es alle“, und vom sichtbaren Teil weiterlegen. Beim Malen stimmt oben nicht: Kastanien auf die Punkte legen und zählen."
+  }
  },
  "blaetter": []
 }

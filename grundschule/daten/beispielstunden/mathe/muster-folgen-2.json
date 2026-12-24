@@ -186,6 +186,16 @@
      "Fertig, wenn Figur 10 gebaut und nachgezählt ist.",
      "Zählt Figur 10 nach und vergleicht mit eurer Zahl.",
      "Blatt zum Stäbchenmuster"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "4 Paare: Blatt „Stäbchenkette aus Dreiecken“. Sie legen jedes Dreieck in neuer Farbe und dürfen Figur 10 in Zweierschritten weiterzählen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "8 Paare: Blatt „Stäbchenzaun aus Quadraten“. Sie rechnen Figur 10 mit einer Malaufgabe aus und begründen danach Figur 100."
+     }
     ]
    },
    {
@@ -204,12 +214,17 @@
      3,
      4
     ],
-    "lehrer": "Lässt eine Vierergruppe ihre zehnte Quadratfigur auf dem Boden zeigen und deckt die Wettzettel auf.\nFragt: „Wie habt ihr die 31 gesehen? Zeigt es an den Hölzern.“\nSchreibt jede Sichtweise als Rechnung an: 4 + 9 · 3, 1 + 10 · 3, vielleicht 10 oben + 10 unten + 11 stehende.\nFragt die Dreiecksgruppe: „Was ist bei euch gleich, was anders?“",
+    "lehrer": "Lässt eine Vierergruppe ihre zehnte Quadratfigur auf dem Boden zeigen und deckt die Wettzettel auf.\nFragt: „Wie habt ihr die 31 gesehen? Zeigt es an den Hölzern.“\nSchreibt jede Sichtweise als Rechnung an: 9 · 3 + 4, 10 · 3 + 1, vielleicht 10 oben + 10 unten + 11 stehende.\nFragt die Dreiecksgruppe: „Was ist bei euch gleich, was anders?“",
     "kinder": "Zeigen zum Beispiel: „Erst 1 Holz, dann immer 3 dazu.“ „Erst ein ganzes Quadrat, dann noch 9 mal 3.“\nVergleichen mit ihrer Wette und erklären, warum es nicht 40 sind: „Nachbarquadrate teilen sich ein Holz.“\nDreiecksgruppe: „Bei uns kommen immer 2 dazu. Figur 10 hat 21.“",
     "medien": [
      {
       "typ": "frei",
       "name": "gebaute Figuren, Tafel, Wettzettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild zur 31"
      }
     ],
     "kommentar": "Verschiedene Rechnungen zur selben Figur zeigen, dass sich eine Struktur unterschiedlich sehen lässt. Jede Rechnung muss am Material gezeigt werden, das ist die Begründung."
@@ -231,7 +246,7 @@
      4
     ],
     "lehrer": "Legt ohne Kommentar das erste Haus aus 5 Hölzern und zwei weitere Häuser mit je 4 neuen Hölzern (5, 9, 13).\nAuftrag auf den Zettel: „Wie viele Hölzer haben 6 Häuser? Schreibe deine Rechnung.“\nBespricht kurz und fragt: „Was musst du wissen, um nicht alles bauen zu müssen?“ Daumenprobe.",
-    "kinder": "Rechnen auf dem Zettel, zum Beispiel 5 + 5 · 4 = 25 oder 13 + 3 · 4 = 25.\nAntworten: „Wie es anfängt und was jedes Mal dazukommt.“\nZeigen den Daumen und geben den Zettel ab.",
+    "kinder": "Rechnen auf dem Zettel, zum Beispiel 5 · 4 + 5 = 25 oder 3 · 4 + 13 = 25.\nAntworten: „Wie es anfängt und was jedes Mal dazukommt.“\nZeigen den Daumen und geben den Zettel ab.",
     "medien": [
      {
       "typ": "frei",
@@ -241,8 +256,8 @@
     "kommentar": "Ein neues Muster mit anderem Zuwachs zeigt, wer die Idee überträgt und wer nur 3 dazurechnet."
    }
   ],
-  "material": "Für 24 Kinder: je Paar 10 blaue und 8 rote Zählstäbchen gleicher Länge (12 Paare, zusammen 216), dazu 31 Stäbchen und 13 Reserve für vorn\n8 mal Blatt „Stäbchenzaun aus Quadraten“, 4 mal Blatt „Stäbchenkette aus Dreiecken“ (eines je Paar), ein paar Reserveblätter\nJe Kind 2 kleine Zettel (Wette, Exit-Ticket), Stifte, zwei Buntstifte\nTimer",
-  "notizen": "Didaktischer Schwerpunkt\n– Wachsende Muster: Entscheidend ist, was am Anfang da ist und was bei jedem Schritt dazukommt.\n– Keine Formel verlangen. Rechnungen wie 1 + 10 · 3 entstehen aus dem, was die Kinder zeigen.\nZahlen zum Nachprüfen\n– Quadrate: 4, 7, 10, 13, 16; Figur 10: 31; Figur 100: 301.\n– Dreiecke: 3, 5, 7, 9, 11; Figur 10: 21; 13 Hölzer sind Figur 6.\n– Häuser: 5, 9, 13; 6 Häuser: 25.\nTypische Antworten auffangen\n– „40“: ein Quadrat neben das andere legen und das doppelte Holz wegnehmen lassen.\n– „Figur 10 ist doppelt so viel wie Figur 5“: 2 mal 16 ist 32, gebaut sind es 31. Woher kommt das eine Holz?\nDifferenzierung\n– Basis: Dreiecksblatt, immer 2 dazu, Figur 10 darf in Zweierschritten weitergezählt werden.\n– Erweitert: Quadratblatt, Figur 100 begründen, eigenes wachsendes Muster mit Rätselfrage.\n– Wer früher fertig ist, lässt das Nachbarpaar das eigene Muster fortsetzen.\nTafelbild\n– „Anfang“ und „jedes Mal dazu“, darunter die Rechnungen zur 31 mit Skizze.\nWenn die Zeit knapp wird\n– Figur 10 nur eine Gruppe je Blatt bauen lassen, die anderen prüfen am Bild in der Tabelle weiter.\n– Die dritte Sichtweise weglassen.",
+  "material": "Je Paar 10 blaue und 8 rote Zählstäbchen gleicher Länge (12 Beutel, 216 Stäbchen), dazu 44 Stäbchen für vorn\n8 mal Blatt „Stäbchenzaun aus Quadraten“, 4 mal Blatt „Stäbchenkette aus Dreiecken“, 2 Reserveblätter\nJe Kind 2 kleine Zettel, Stift, 2 Buntstifte\nTimer",
+  "notizen": "Plan B\n– Zeit knapp: Nur eine Gruppe je Blatt baut Figur 10, die anderen prüfen an der Tabelle. Die dritte Sichtweise entfällt.\n– Zu wenig Stäbchen: Streichhölzer ohne Kopf oder gezeichnete Striche auf Karopapier.\nErwartete Ergebnisse\n– Quadrate: 4, 7, 10, 13, 16; Figur 10: 31; Figur 100: 301.\n– Dreiecke: 3, 5, 7, 9, 11; Figur 10: 21; 13 Hölzer sind Figur 6.\n– Häuser: 5, 9, 13; 6 Häuser: 25.\nSicherheit\n– Stäbchen bleiben auf dem Tisch, heruntergefallene sofort aufheben.\nOrganisation\n– 8 Paare Quadrate, 4 Paare Dreiecke. Für Figur 10 gehen Paare mit gleichem Blatt zusammen.",
   "sachanalyse": "Muster und Gesetzmäßigkeiten\n– Muster meint Ordnungen, Strukturen und Regelmäßigkeiten, nicht nur sichtbare Muster [[selter04 12–13]]\n– Kinder sollen Gesetzmäßigkeiten in geometrischen Mustern erkennen, beschreiben und fortsetzen [[pkedform 4]]\n– Besondere Folgen wie figurierte Zahlen können fortgesetzt werden [[pkbmw 3]]\nBezug zu Zahlenfolgen\n– Zum Fortsetzen nimmt das Kind Bezug auf die Abstände der vorhandenen Zahlen [[pkemhzf 1–3]]\n– Zuerst entstehen die Abstände durch Addition, später auch durch andere Rechenarten [[pkemhzf 1–3]]\n– Lücken können am Anfang, am Ende oder mitten in einer Folge liegen [[pkemhzf 1–3]]\n– Pfeile oder Farben helfen als Forschermittel, Auffälligkeiten zu markieren [[pkemhzf pkemhzf:1]]\nMuster mit Material\n– Auch bei Einmaleinsreihen zeigt Legematerial ein Muster: Jedes Ergebnis der Neunerreihe bis 90 braucht 9 Teile [[pkbkzl 12]]",
   "lernvoraussetzungen": "Die Kinder haben sich wiederholende Muster und Zahlenfolgen schon fortgesetzt und rechnen Plusaufgaben bis 100 sowie erste Malaufgaben. Muster, die von Figur zu Figur wachsen, haben viele noch nicht untersucht.",
   "lv": {
@@ -315,7 +330,68 @@
    "Der Schüler kann an den gelegten Figuren in eigenen Worten beschreiben, was bei jedem Schritt dazukommt.",
    "Der Schüler kann mit Hilfe von Tabelle und Regel richtig die Anzahl der Hölzer für die zehnte Figur bestimmen.",
    "Der Schüler kann an der gebauten zehnten Figur nachvollziehbar begründen, warum seine Rechnung zum Muster passt."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild zur 31",
+    "art": "text",
+    "text": "Wie viele Hölzer für 10 Quadrate?\n\nAm Anfang: 4        Jedes Mal dazu: 3\n\n9 · 3 + 4 = 31     (ein ganzes Quadrat, dann 9 mal 3)\n10 · 3 + 1 = 31    (ein Holz, dann 10 mal 3)\n10 + 10 + 11 = 31  (oben, unten, stehende Hölzer)\n\nDreiecke: am Anfang 3, jedes Mal 2 dazu, Figur 10: 21"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Zählstäbchen in Blau und Rot sammeln, alle gleich lang",
+    "tage": 3
+   },
+   {
+    "t": "Je Paar 10 blaue und 8 rote Stäbchen in einen Beutel zählen",
+    "tage": 1
+   },
+   {
+    "t": "8 Quadratblätter und 4 Dreiecksblätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Bodenfläche für die großen Figuren freiräumen und 31 Stäbchen für den Einstieg bereitlegen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rückwärts vom Holz zur Figur",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Schreibt an: „Ein Zaun hat 40 Hölzer. Wie viele Quadrate sind es?“ Für die Dreiecke: „Eine Kette hat 25 Hölzer.“\nFragt: „Zeigt an eurer Figur, was ihr zuerst wegnehmt.“",
+   "kinder": "Nehmen das erste Holz weg und teilen den Rest in Dreierpäckchen: 39 sind 13 mal 3, also 13 Quadrate.\nDreiecke: 24 sind 12 mal 2, also 12 Dreiecke.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Stäbchen der Paare"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Sichtweisen früh besprochen sind. Die Kinder müssen die Regel umkehren und merken, dass das erste Holz nicht in ein Päckchen gehört."
+  },
+  "dida": {
+   "exemplar": "Der Stäbchenzaun steht für alle Folgen, die von einem Anfang aus in gleichen Schritten wachsen. Die beiden Größen, Anfang und Zuwachs, bestimmen jede Figur. Weil man sie anfassen kann, lässt sich eine Rechnung an Hölzern zeigen und nicht nur behaupten.",
+   "gegenwart": "Drittklässlerinnen und Drittklässler sehen Zäune, Gerüste und Tischreihen, bei denen Nachbarn sich eine Kante teilen. Dass zehn Fenster nebeneinander weniger Rahmen brauchen als zehn einzelne, haben die wenigsten überlegt. Die Wette macht daraus eine eigene Frage.",
+   "zukunft": "Aus „Anfang und jedes Mal dazu“ werden später Rechenausdrücke mit einer Variablen und lineare Zusammenhänge. Heute reicht, dass die Kinder eine weit entfernte Figur berechnen, ohne alle davor zu bauen.",
+   "struktur": "Figurnummer und Holzzahl hängen fest zusammen: Geht die Nummer um eins weiter, wächst die Holzzahl um den gleichen Betrag. Die Holzzahl ist aber nicht das Vielfache der Nummer, weil zum Anfang etwas gehört, das sich nicht wiederholt. Deshalb ist Figur 10 nicht das Doppelte von Figur 5.",
+   "zugang": "Vor jedem Erklären steht ein Tipp auf dem eigenen Zettel. Die Zahlen liegen weit auseinander, meist steht auch die 40 darunter. Wer gewettet hat, will wissen, was herauskommt, und baut mit diesem Interesse.",
+   "reduktion": "Untersucht werden zwei Muster mit festem Zuwachs, 3 bei Quadraten und 2 bei Dreiecken. Eine allgemeine Formel mit Buchstaben bleibt weg. Die Regel in Worten ist fachlich vollständig, denn sie nennt Anfang und Zuwachs.",
+   "methodik": "Die Vorhersage wird aufgeschrieben, bevor zu viert gebaut wird. So prüft das Bauen die Regel und ersetzt sie nicht. Bis Figur 5 legen Paare, damit beide Hände am Material sind. Für Figur 10 reicht ein Beutel nicht, deshalb schließen sich zwei Paare zusammen und müssen sich auf eine Regel einigen.",
+   "diff": "Alle legen, füllen die Tabelle und sagen Figur 10 voraus. Basis hat die Dreiecke mit Zuwachs 2 und darf schrittweise weiterzählen. Erweitert hat die Quadrate und rechnet mit Mal. Die Lehrkraft entscheidet vor dem Austeilen nach dem Zettel der Wette und der Sicherheit beim Einmaleins mit 3.",
+   "schwierig": "Kinder rechnen 10 mal 4: zwei Quadrate einzeln legen, zusammenschieben und das doppelte Holz entfernen lassen. Figuren werden schief, die Zählung stimmt nicht: jedes neue Quadrat in neuer Farbe nachzählen. In der Tabelle steht bei 10 das Doppelte von 5: nachbauen lassen und das fehlende Holz suchen."
+  }
  },
  "blaetter": [
   {
@@ -393,7 +469,7 @@
     },
     {
      "anw": "Figur 10: Sagt voraus, bevor ihr sie baut. Schreibt eure Rechnung auf. Tragt die Zahl in die Tabelle ein.",
-     "loesung": "4 + 9 · 3 = 31 oder 1 + 10 · 3 = 31",
+     "loesung": "9 · 3 + 4 = 31 oder 10 · 3 + 1 = 31",
      "niveau": 0,
      "z": 2,
      "lin": "4",
@@ -401,7 +477,7 @@
     },
     {
      "anw": "Für Schnelle: Wie viele Hölzer braucht Figur 100? Begründet. Erfindet dann auf der Rückseite ein eigenes wachsendes Muster mit einer Rätselfrage.",
-     "loesung": "1 + 100 · 3 = 301, weil zu dem ersten Holz für jedes Quadrat 3 Hölzer kommen.",
+     "loesung": "100 · 3 + 1 = 301, weil zu dem ersten Holz für jedes Quadrat 3 Hölzer kommen.",
      "niveau": 3,
      "z": 3,
      "lin": "4",
@@ -484,7 +560,7 @@
     },
     {
      "anw": "Figur 10: Sagt voraus, bevor ihr sie baut. Schreibt eure Rechnung auf. Tragt die Zahl in die Tabelle ein.",
-     "loesung": "3 + 9 · 2 = 21 oder 1 + 10 · 2 = 21",
+     "loesung": "9 · 2 + 3 = 21 oder 10 · 2 + 1 = 21",
      "niveau": 0,
      "z": 2,
      "lin": "4",

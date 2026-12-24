@@ -114,12 +114,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt drei Kinder auf denselben Kreidepunkt, jedes schaut in eine andere Richtung.\nLiest vor: „Geh zehn Schritte, dann links.“ Die drei gehen los, der Rest schaut zu.\nFragt, wenn sie stehen: „Alle haben richtig zugehört. Warum stehen sie an drei Stellen?“\nSagt: „Heute versteckt ihr eine Schachtel und schreibt einen Weg, der bei allen gleich ankommt. Ohne ‚links‘ und ohne ‚rechts‘.“",
+    "lehrer": "Stellt drei Kinder auf denselben Kreidepunkt, jedes schaut in eine andere Richtung.\nLiest vor: „Dreh dich nach links und geh zehn Schritte.“ Die drei gehen los, der Rest schaut zu.\nFragt, wenn sie stehen: „Alle haben richtig zugehört. Warum stehen sie an drei Stellen?“\nSagt: „Heute versteckt ihr eine Schachtel und schreibt einen Weg, der bei allen gleich ankommt. Ohne ‚links‘ und ohne ‚rechts‘.“",
     "kinder": "Gehen genau nach dem Zettel.\nVermuten: „Sie haben verschieden geschaut.“ „Links ist bei jedem woanders.“\nWiederholen die Regel: Kein links, kein rechts.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Kreide, 1 Zettel mit „Geh zehn Schritte, dann links.“"
+      "name": "Kreide, 1 Zettel mit „Dreh dich nach links und geh zehn Schritte.“"
      },
      {
       "typ": "karten",
@@ -541,7 +541,7 @@
     "id": "k4",
     "name": "Vorlesetexte und Regeln",
     "art": "text",
-    "text": "Zettel für den Einstieg: „Geh zehn Schritte, dann links.“\n\nRegel für die Schatzwege:\n1. Kein links, kein rechts.\n2. Nenne Zeichen, die bleiben.\n3. Die Schachtel liegt so, dass niemand klettern, graben oder auf die Straße muss.\n\nBeim Testen: Lesen, gehen, Punkt kleben. Die Schreibenden sagen nichts."
+    "text": "Zettel für den Einstieg: „Dreh dich nach links und geh zehn Schritte.“\n\nRegel für die Schatzwege:\n1. Kein links, kein rechts.\n2. Nenne Zeichen, die bleiben.\n3. Die Schachtel liegt so, dass niemand klettern, graben oder auf die Straße muss.\n\nBeim Testen: Lesen, gehen, Punkt kleben. Die Schreibenden sagen nichts."
    },
    {
     "id": "k5",
@@ -664,8 +664,8 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Feld 4: Die Schachtel ist …",
-     "loesung": "Beispiel: Die Schachtel ist hinter dem dicken Stamm.",
+     "anw": "Feld 4: Die Schachtel ist bei …",
+     "loesung": "Beispiel: Die Schachtel ist bei dem dicken Stamm.",
      "niveau": 0,
      "z": 1,
      "lin": "2",
@@ -708,15 +708,12 @@
      "zellen": [
       [
        ""
-      ],
-      [
-       ""
       ]
      ],
-     "zl": 2,
+     "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 40,
+     "zh": 120,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",

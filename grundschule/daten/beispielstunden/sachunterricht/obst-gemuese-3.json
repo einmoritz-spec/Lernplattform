@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Den Weg der Möhre vom Feld in den Laden in der richtigen Reihenfolge beschreiben",
+  "grobziel": "Am Weg der Möhre beschreiben, welche Arbeit von Menschen und Maschinen hinter einem Lebensmittel steckt",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th15-s-2",
-    "t": "Bedeutung eines nachhaltigen Lebensstils beschreiben"
+    "id": "th26-s-28",
+    "t": "an ausgewählten Beispielen des Nahraums positive Folgen von Wirtschaft sowie ökonomische Probleme (z.B. Erwerbslosigkeit, Armut, Obdachlosigkeit, sozioökonomische Ungleichheiten, Mangel) analysieren und beurteilen (DB, BNE)."
    }
   },
   "kinderziel": "Heute finde ich heraus, was alles passiert, bevor eine Möhre im Laden liegt.",
@@ -414,7 +414,7 @@
    }
   ],
   "material": "1 Bundmöhre mit Erde und Grün, 1 Tüte gewaschene Möhren, 1 krumme Möhre, 7 Geräuschkisten (Kamm und Wellpappe; Holzklötze und Kiste; trockene Erbsen und Dose; Schüssel mit etwas Wasser und Handtuch; Murmeln und Karton; große und kleine Klötze; Papiertüten), Tablet oder Aufnahmegerät mit Lautsprecher, 24 Zettel, Stifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Bis die Möhre im Laden liegt, wird sie geerntet, transportiert, gewaschen, sortiert und verpackt. Menschen und Maschinen arbeiten dabei.\n– Das Hörspiel zwingt dazu, jeden Schritt als Vorgang zu denken. Probieren und Schneiden kommen hier nicht vor.\nDifferenzierung\n– Basis: vier Schritte ordnen, Geräusch machen, Satz abschreiben.\n– Erweitert: alle sieben Schritte, Erzähler, Hofladenfrage.\n– Alle stehen im Hörspiel in einer Gruppe.\nRechte\n– Aufnahmen nur mit Einverständnis nach Schulregel und nur im Unterricht nutzen. Wer nicht aufgenommen werden möchte, macht ein Geräusch ohne Sprechen oder spielt live.\nSicherheit\n– Wasser sofort aufwischen. Erbsen und Murmeln nicht in den Mund, hinterher zählen.\nSchnelle Kinder\n– Sie malen ein Cover für das Hörspiel.\nWenn die Zeit knapp wird\n– Keine Aufnahme, die Gruppen spielen die Geräuschekette live. Der Exit-Zettel wird mündlich.",
+  "notizen": "Plan B\n– Zeit knapp oder keine Technik: Die Gruppen spielen die Geräuschekette live, der Exit-Zettel wird mündlich.\nErwartete Ergebnisse\n– Ernten, Anhänger, Fließband, Waschen, Förderband, Sortieren, Verpacken. Im Hofladen kann das Verpacken wegfallen.\nRechte\n– Aufnahmen nur mit Einverständnis nach Schulregel und nur im Unterricht nutzen. Wer nicht aufgenommen werden möchte, macht ein Geräusch ohne Sprechen oder spielt live.\nSicherheit\n– Wasser sofort aufwischen. Erbsen und Murmeln nicht in den Mund, hinterher zählen.\nOrganisation\n– Schnelle Kinder malen ein Titelbild für das Hörspiel.",
   "sachanalyse": "Der Weg der Möhre\n– Im Geschäft sieht man Lebensmitteln nicht mehr an, woher sie kommen und wie viel Arbeit darin steckt, die Möhre zeigt den Weg in sieben Schritten [[mot 1]]\n– Eine Erntemaschine holt die Möhren vom Feld und trennt gleich das Grün ab [[mot 13]]\n– In der Fabrik landen die Möhren vom Anhänger auf dem Fließband [[mot 13]]\n– Nach der Ernte werden sie gewaschen und poliert und nach Größe und Gewicht sortiert [[mot 3]]\nIm Laden\n– Im Geschäft gibt es Waschmöhren, Bundmöhren mit Grün, schlanke Snackmöhren und Babymöhren [[mot 3]]\n– Im Supermarkt sind Möhren meist schon verpackt, im Hofladen nicht [[mot 3]]\n– Möhren mit zwei Beinen oder Krümmung gelangen selten in den Verkauf, sondern werden zu Saft oder Tierfutter [[mot 3]]\nUnperfekt\n– Eine krumme Möhre ist so gut wie eine gerade, sie verdient denselben Wert [[oss 1]]",
   "lernvoraussetzungen": "Die Kinder kennen Möhren vom Essen und wissen, dass Gemüse auf dem Feld wächst. Kurze Sätze lesen und schreiben sie, das Arbeiten in Gruppen mit Zeichen ist eingeübt.",
   "lv": {
@@ -593,37 +593,37 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "1 Ernten: mit dem Kamm über Wellpappe streichen",
+      "v": "1 Ernten: Kamm auf Wellpappe",
       "r": "",
       "bild": ""
      },
      {
-      "v": "2 Anhänger: Holzklötze in eine Kiste fallen lassen",
+      "v": "2 Anhänger: Klötze in die Kiste",
       "r": "",
       "bild": ""
      },
      {
-      "v": "3 Fließband: trockene Erbsen in eine Dose rieseln lassen",
+      "v": "3 Fließband: Erbsen in die Dose",
       "r": "",
       "bild": ""
      },
      {
-      "v": "4 Waschen: mit der Hand in der Wasserschüssel plätschern",
+      "v": "4 Waschen: im Wasser plätschern",
       "r": "",
       "bild": ""
      },
      {
-      "v": "5 Förderband: Murmeln im Karton rollen lassen",
+      "v": "5 Förderband: Murmeln rollen",
       "r": "",
       "bild": ""
      },
      {
-      "v": "6 Sortieren: große und kleine Klötze klappern",
+      "v": "6 Sortieren: Klötze klappern",
       "r": "",
       "bild": ""
      },
      {
-      "v": "7 Verpacken: mit Papiertüten knistern",
+      "v": "7 Verpacken: Tüten knistern",
       "r": "",
       "bild": ""
      }
@@ -660,7 +660,46 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo ist der Fehler?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Hängt an der Tafel zwei Karten vertauscht auf, zum Beispiel „verpackt“ vor „gewaschen“.\nFragt: „Was stimmt nicht? Warum kann das so nicht gehen?“\nDanach vertauschen die Paare selbst zwei Karten und lassen die Nachbarn suchen.",
+   "kinder": "Finden den Fehler und begründen: „In der Tüte kann man sie nicht mehr gut waschen.“\nStellen der Nachbargruppe ein eigenes Fehlerrätsel.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Bildkarten zum Weg der Möhre"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Aufnahme früh fertig ist. Wer einen Fehler begründet, erklärt, warum die Schritte aufeinander angewiesen sind, und zählt sie nicht nur auf. Für das Ziel ist sie nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Die Möhre steht für Lebensmittel, die durch viele Hände und Maschinen gehen, bevor sie im Laden liegen. Wer ihren Weg kennt, kann auch beim Apfelsaft oder Brot fragen, was vorher passiert ist.",
+   "gegenwart": "Die Kinder sehen Möhren gewaschen und verpackt im Supermarkt oder in der Brotdose. Erde, Grün und Arbeit sind daran nicht mehr zu erkennen, deshalb überrascht die Bundmöhre neben der Tüte.",
+   "zukunft": "Aus einer Folge von Schritten wird später das Verständnis von Herstellung, Berufen und Transportwegen. Darauf bauen Fragen nach Verpackung, Herkunft und danach auf, was unterwegs aussortiert wird.",
+   "struktur": "Jeder Schritt braucht den vorigen: Ohne Ernte kein Transport, ohne Waschen und Sortieren keine gleichmäßige Packung. Menschen und Maschinen teilen sich die Arbeit, und beim Sortieren entscheidet sich, welche Möhre in den Laden kommt.",
+   "zugang": "Erdige und saubere Möhre nebeneinander machen die Lücke sichtbar, die die Kinder füllen wollen. Die Geräusche verlangen, sich jeden Schritt als Bewegung vorzustellen, auch wenn niemand eine Erntemaschine selbst gesehen hat.",
+   "bildung": "Die Kinder erfahren, dass in etwas Alltäglichem Arbeit von vielen steckt, die man ihm nicht ansieht. Sie erleben, dass ein gemeinsames Werk nur gelingt, wenn jeder Beitrag an seiner Stelle kommt, wie beim Weg selbst.",
+   "reduktion": "Gezeigt wird ein Weg mit Erntemaschine und Fabrik in sieben Schritten. Anbau, Kühlung, Händler und Preise bleiben weg. Das ist vereinfacht und bleibt richtig, weil die Reihenfolge stimmt und der Hofladen als kürzerer Weg dagegengehalten wird.",
+   "lernaufgabe": "„Macht den Weg der Möhre hörbar: in der richtigen Reihenfolge, mit einem Geräusch und einem Satz für jeden Schritt.“ Die Gruppen müssen dafür klären, was bei ihrem Schritt geschieht und wann sie an der Reihe sind.",
+   "methodik": "Erst werden die Karten gelegt, dann die Sätze gesichert, dann die Geräusche erfunden, sonst vertonen die Gruppen Schritte ohne Zusammenhang. Ein Hörspiel statt eines Films oder Arbeitsblatts allein, weil die Reihenfolge darin als Zeitfolge erlebt wird und jede Gruppe gebraucht wird. Die Aufnahme liefert den Anlass zum Gespräch.",
+   "diff": "Alle legen, schreiben und stehen im Hörspiel in einer Gruppe. Basis: vier Schritte, Satz abschreiben, Geräusch auf ein Zeichen. Erweitert: sieben Schritte, Erzählersatz mit „Zuerst“ oder „Danach“, Hofladenfrage. Die Lehrkraft entscheidet beim Legen: Wer die vier Karten ohne Hilfe begründet, bekommt die übrigen dazu.",
+   "schwierig": "Förderband und Fließband klingen gleich: an den Bildern zeigen, wo die Möhren abgeladen und wo sie weitertransportiert werden. Das Geräusch wird zum Lärmwettbewerb: Stoppzeichen und erst einzeln proben. Ein Kind will nicht aufgenommen werden: Es übernimmt das Geräusch ohne Sprechen.",
+   "momente": "Beim Legen: Begründet das Paar die Reihenfolge oder rät es nach den Bildern? Beim Proben: Passt das Geräusch zu dem, was die Maschine tut? Auf dem Exit-Zettel: Steht ein Grund für die krumme Möhre da oder nur ein Bild von ihr?"
+  }
  },
  "blaetter": [
   {
@@ -692,7 +731,7 @@
      "typ": "aufgabe",
      "anw": "Schreibe den Satz zu deinem Schritt.",
      "loesung": "Zum Beispiel: Dann werden die Möhren gewaschen.",
-     "z": 2,
+     "z": 1,
      "lin": "2"
     },
     {
@@ -719,7 +758,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 38
+     "zh": 24
     }
    ]
   }

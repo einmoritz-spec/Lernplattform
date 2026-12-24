@@ -110,13 +110,13 @@
     ],
     "ort": "Halbkreis",
     "methoden": [
-     "Stummer Impuls",
-     "Unterrichtsgespräch"
+     "Vormachen",
+     "Brainstorming"
     ],
     "tz": [
      1
     ],
-    "lehrer": "Stellt zwei völlig verschiedene Stützen auf den Tisch, beide nach dem Satz an der Tafel gebaut: „Macht ein Teil, das ein Buch hält.“\nWartet. Fragt: „Beide haben den Auftrag erfüllt. Was hat im Satz gefehlt?“\nSagt: „Heute schreibt ihr einen Plan, nach dem ein fremdes Team dasselbe baut.“",
+    "lehrer": "Stellt zwei völlig verschiedene Stützen auf den Tisch, beide nach dem Satz an der Tafel gebaut: „Macht ein Teil, das ein Buch hält.“\nStellt in jede ein Buch. Fragt: „Beide haben den Auftrag erfüllt. Was hat im Satz gefehlt?“\nSagt: „Heute schreibt ihr einen Plan, nach dem ein fremdes Team dasselbe baut.“",
     "kinder": "Vergleichen die Stützen.\nNennen: Größe, Form, Material, Teile, Reihenfolge.\nErkennen am Beispiel: Ein Satz reicht nicht.",
     "medien": [
      {
@@ -140,7 +140,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Bildet acht Büros zu dritt und gibt jedem Probestreifen und zwei Bogen Wellpappe.\nLässt am Buch testen: 30 Sekunden stehen.\nHilft, wenn die Stütze kippt: „Wo drückt das Buch? Was passiert, wenn der Fuß hinten länger ist?“\nSagt nach 14 Minuten: „Muster in die Kiste, Deckel zu.“",
+    "lehrer": "Bildet acht Büros zu dritt und hängt den Auftrag an: Ein Buch steht schräg darin, 30 Sekunden lang, Grundplatte höchstens 200 mm mal 150 mm, kein Kleber. Gibt jedem Büro Probestreifen und zwei Bogen Wellpappe.\nLässt am Buch testen: 30 Sekunden stehen.\nHilft, wenn die Stütze kippt: „Wo drückt das Buch? Was passiert, wenn der Fuß hinten länger ist?“\nSagt nach 14 Minuten: „Muster in die Kiste, Deckel zu.“",
     "kinder": "Probieren Schlitze, Falze und Stecken.\nTesten mit dem Buch.\nVerstecken das Muster in einer Kiste mit Büroschild.",
     "medien": [
      {
@@ -151,6 +151,11 @@
       "typ": "karten",
       "ref": "k1",
       "name": "Büroschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftrag und Tauschregeln"
      }
     ],
     "kommentar": "Erst bauen, dann schreiben: Wer selbst probiert hat, weiß, welche Angabe entscheidend ist.",
@@ -235,7 +240,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Tauscht die Planmappen zwischen je zwei Büros, die Muster bleiben versteckt.\nRegel: „Niemand fragt das andere Büro. Wo etwas unklar ist, setzt ihr ein Fragezeichen in die Mappe und entscheidet selbst.“\nBeobachtet, ohne zu helfen.",
+    "lehrer": "Tauscht die Planmappen zwischen je zwei Büros (A mit B, C mit D, E mit F, G mit H), die Muster bleiben versteckt.\nRegel: „Niemand fragt das andere Büro. Wo etwas unklar ist, setzt ihr ein Fragezeichen in die Mappe und entscheidet selbst.“\nBeobachtet, ohne zu helfen.",
     "kinder": "Lesen, messen, schneiden und stecken nach dem Plan. Rollen wechseln nach jedem Schritt: Vorlesen, Anreißen, Schneiden.\nNotieren Fragezeichen.",
     "medien": [
      {
@@ -250,6 +255,11 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftrag und Tauschregeln"
      }
     ],
     "kommentar": "Ohne Rückfrage wird jede Lücke im Plan sichtbar.",
@@ -356,8 +366,8 @@
     "kommentar": "Die Exit-Zettel zeigen, welche Angaben jedes Kind für unverzichtbar hält."
    }
   ],
-  "material": "Je Büro (8 Büros zu dritt): 3 Bogen Wellpappe A3 (dünn, mit der Schere schneidbar), Probestreifen, 3 Scheren, 3 Lineale, Bleistifte, 1 Buch (etwa A5, höchstens 300 g), 1 Kiste oder Karton zum Verstecken\nLehrkraft: 2 verschiedene Muster-Stützen, 1 Ersatzbogen je Büro\nJe Büro: eine Planmappe (2 Seiten)",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Plan ist gut, wenn ein fremdes Team danach bauen kann. Prüfstein sind Fragezeichen und Maße, nicht die Schönheit.\n– Stückliste nennt Teile, der Ablaufplan Schritte. Diese Trennung am Fehler besprechen.\nDifferenzierung\n– Basis: zwei Teile, Raster, Zeigen beim Vorlesen.\n– Erweitert: zwei Ansichten, Werkzeug je Schritt, Maße nachprüfen.\n– Alle bauen und verbessern.\nFrühe Büros\n– Nach dem Nachbau eine dritte Ansicht oder eine zweite Lösung skizzieren.\nSicherheit\n– Nur Scheren, kein Cutter. Schlitze mit zwei Schnitten von der Kante aus, die Haltehand hinter der Schneide.\nWenn die Zeit knapp wird\n– Version 2 nur mündlich beschreiben und das wichtigste Maß ergänzen.",
+  "material": "Je Büro (8 Büros zu dritt): 3 Bogen Wellpappe A3 (dünn, mit der Schere schneidbar), Reststücke, Probestreifen, 3 Scheren, 3 Lineale, Bleistifte, 1 Buch (etwa A5, höchstens 300 g), 1 Kiste oder Karton zum Verstecken\nLehrkraft: 2 verschiedene Muster-Stützen, 1 Ersatzbogen je Büro\nJe Büro: eine Planmappe (2 Seiten)",
+  "notizen": "Plan B\n– Eine Stütze hält nicht: Büro nimmt die Lösung aus zwei Teilen (Grundplatte und Rückwand mit Schlitzen). Der Plan ist wichtiger als die Form.\n– Zeit knapp: Version 2 mündlich beschreiben und nur das wichtigste Maß ergänzen.\n– Büro früh fertig: dritte Ansicht oder eine zweite Lösung skizzieren.\nErwartete Ergebnisse\n– Häufige Fragezeichen: Lage und Länge der Schlitze, Richtung der Rillen der Wellpappe, welches Teil wohin kommt.\n– Nicht jeder Nachbau gleicht dem Muster. Das ist der Gesprächsanlass.\nSicherheit\n– Nur Scheren, kein Cutter. Schlitze mit zwei Schnitten von der Kante aus, die Haltehand hinter der Schneide.\nOrganisation\n– Büros und Tauschpaare vorher festlegen. Muster bleiben bis Phase 5 in der Kiste.",
   "sachanalyse": "Planungsunterlagen\n– Die Stückliste führt Anzahl, Material, Benennung und Maße auf, der Arbeitsablaufplan die Schritte mit Arbeitsmitteln [[swk 22]]\n– In Klasse 4 planen Kinder die Arbeitsschritte, fertigen eine technische Skizze und eine Stückliste an und richten den Arbeitsplatz ein [[swk 27]]\n– Planen heißt auch, Schritte sachlogisch festzulegen und Werkzeuge zuzuordnen [[lpwe26 14]]\n– Skizzen, Pläne und Stücklisten dienen beim Arbeiten zum Nachsehen und zur Selbstkontrolle [[lpwe26 14]]\nStolperstellen\n– Stückliste und Ablaufplan werden leicht verwechselt [[swk 22]]\n– Sorgfältiges Arbeiten nach Plan und das Testen nach Kriterien gehören zur Fertigung [[swk 37]]",
   "lernvoraussetzungen": "Die Kinder haben Skizzen, Stücklisten und Ablaufpläne gelesen, messen in Millimetern und arbeiten in Gruppen mit Schere und Lineal.",
   "lv": {
@@ -437,6 +447,10 @@
    {
     "t": "Büroschilder drucken",
     "tage": 1
+   },
+   {
+    "t": "Auftrag und Tauschregeln drucken",
+    "tage": 1
    }
   ],
   "karten": [
@@ -489,8 +503,50 @@
       "bild": ""
      }
     ]
+   },
+   {
+    "id": "k2",
+    "name": "Auftrag und Tauschregeln",
+    "art": "text",
+    "text": "Unser Auftrag\nEine Stütze aus Wellpappe. Ein Buch steht schräg darin.\nEs bleibt 30 Sekunden stehen.\nGrundplatte höchstens 200 mm mal 150 mm.\nKein Kleber, nur stecken und falten.\n\nBeim Nachbauen\n1. Niemand fragt das Planbüro.\n2. Unklar? Fragezeichen an die Stelle, selbst entscheiden.\n3. Nach jedem Schritt Rollen wechseln:\n   vorlesen, anreißen, schneiden."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Besteht Version 2 den Test?",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Gruppentausch",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    4,
+    2
+   ],
+   "lehrer": "Lässt jedes Büro nur die verbesserte Stelle noch einmal an das Nachbaubüro geben: „Baut nur diesen Schritt auf einem Reststück. Ist jetzt alles klar?“",
+   "kinder": "Lesen die neue Angabe, reißen und schneiden den Schritt auf einem Reststück und vergleichen mit dem Muster.\nSagen: „Jetzt wussten wir, wo der Schlitz hinkommt“ oder ergänzen ein neues Fragezeichen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Büro 1 Reststück Wellpappe"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Mappen früh verbessert sind. Erst der zweite Versuch zeigt, ob die Änderung die Lücke wirklich schließt."
+  },
+  "dida": {
+   "exemplar": "Die Buchstütze steht für Werkstücke, die eine Aufgabe erfüllen müssen und auf verschiedene Weise gebaut werden können. An ihr zeigt sich, was ein Plan festlegen muss, wenn ein anderer genau diese Lösung nachbauen soll. So arbeiten auch Werkstätten, in denen nicht plant, wer fertigt.",
+   "gegenwart": "Viertklässler erklären Spielregeln und Bastelideen mündlich und ergänzen, sobald jemand nachfragt. Schriftlich und ohne Nachfrage mussten sie das selten leisten. Wackelnde Bücherstapel kennen sie vom eigenen Schreibtisch.",
+   "zukunft": "Skizze, Stückliste und Arbeitsablauf sind die Unterlagen, mit denen in der weiterführenden Schule und in Berufen geplant wird. Das Überarbeiten nach Rückfragen gleicht dem Überarbeiten eines Textes. Die Trennung von Plan und Ausführung hilft bei jeder Fehlersuche.",
+   "struktur": "Die Skizze legt Formen und Maße fest, die Stückliste die Teile, die Schritte die Reihenfolge. Fehlt eine Angabe, entscheidet der Nachbauende selbst, und das Werkstück weicht ab. Eine Abweichung kann aber auch beim Schneiden entstehen, obwohl der Plan eindeutig war.",
+   "zugang": "Zwei ganz verschiedene Stützen zum selben Satz machen die Lücke der Sprache sichtbar. Das eigene Muster in der Kiste und der fremde Nachbau erzeugen Spannung bis zum Aufdecken. Jedes Fragezeichen kommt von einem Kind, das den Plan wirklich gebraucht hat.",
+   "reduktion": "Gezeichnet wird in ein oder zwei Ansichten ohne Zeichennormen, gemessen in Millimetern auf wenige Millimeter genau. Kleber, Winkel und feste Werkstoffe bleiben weg, damit Bauen und Nachbauen in eine Doppelstunde passen. Die Stütze muss nur ein leichtes Buch kurz halten, auf Haltbarkeit wird nicht geprüft.",
+   "methodik": "Erst wird erprobt, dann geschrieben, weil man nur beschreiben kann, was man gelöst hat. Die Büros tauschen Mappen statt Muster, so trägt allein der Plan die Information. Verglichen wird nach dem Bauen mit dem Lineal, damit der Streit an Maßen hängt und nicht an Personen.",
+   "diff": "Alle entwickeln, planen, bauen nach und verbessern. Basis baut aus zwei Teilen und füllt Raster und Tabellen, Erweitert plant drei oder vier Teile, zwei Ansichten und das Werkzeug je Schritt. Die Lehrkraft entscheidet beim Erproben: Wer nach acht Minuten keine stehende Stütze hat, wechselt zum Zweiteiler.",
+   "schwierig": "Büros entwickeln sehr verwickelte Formen, die niemand zeichnen kann: nach den Teilen fragen und auf höchstens vier begrenzen. In der Skizze fehlen Abstände vom Rand: mit dem Finger auf einen Schlitz zeigen und fragen, wo er beginnt. Das Planbüro hilft beim Nachbau mit Blicken und Zurufen: an die andere Tischseite setzen."
+  }
  },
  "blaetter": [
   {

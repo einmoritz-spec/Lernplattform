@@ -114,7 +114,7 @@
      "Unterrichtsgespräch"
     ],
     "tz": [],
-    "lehrer": "Kündigt an: „Wir stimmen ab, welches Spiel wir in der Pause spielen.“\nSpielt die Abstimmung absichtlich unfair: Alle heben die Hand, die Namen werden an die Tafel geschrieben, ein Kind bekommt zwei Stimmen, ein anderes darf „nur zuschauen“.\nBricht ab, löst auf, dass das gespielt war, und fragt: „Was war nicht in Ordnung?“\nSchreibt die Forscherfrage auf: Wann ist eine Wahl fair?",
+    "lehrer": "Fragt vor der Stunde leise zwei Kinder, ob sie mitspielen: Eins bekommt zwei Stimmen, eins darf „nur zuschauen“.\nKündigt an: „Wir stimmen ab, welches Spiel wir in der Pause spielen.“\nSpielt die Abstimmung absichtlich unfair: Alle heben die Hand, die Namen kommen an die Tafel, die zwei Kinder bekommen ihre Sonderrollen.\nBricht ab, sagt, dass das gespielt war, und fragt: „Was war nicht in Ordnung?“\nSchreibt die Forscherfrage auf: Wann ist eine Wahl fair?",
     "kinder": "Stimmen mit und merken, dass etwas nicht stimmt, zum Beispiel „Der darf ja gar nicht wählen!“ oder „Jetzt sieht jeder, was ich will.“\nSammeln ihre Beobachtungen und lesen die Forscherfrage.",
     "medien": [
      {
@@ -126,7 +126,7 @@
       "name": "Forscherfrage auf Karton"
      }
     ],
-    "kommentar": "Die erlebte Ungerechtigkeit erzeugt den Bedarf nach Regeln, bevor die Begriffe fallen. Das sofortige Auflösen verhindert, dass ein Kind gekränkt zurückbleibt."
+    "kommentar": "Die erlebte Ungerechtigkeit erzeugt den Bedarf nach Regeln, bevor die Begriffe fallen. Weil die benachteiligten Rollen vorher abgesprochen sind, wird kein Kind vor der Klasse zurückgesetzt."
    },
    {
     "phase": "Erarbeitung",
@@ -153,13 +153,14 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "vier Regelkarten mit Symbolen"
-     },
-     {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten"
      }
     ],
     "kommentar": "Die Fälle übersetzen abstrakte Grundsätze in Situationen aus dem Schulalltag. Fall 5 zeigt eine faire Wahl, damit die Kinder nicht nur Fehler suchen.",
@@ -171,6 +172,16 @@
      "Fertig, wenn alle fünf Zeilen ausgefüllt sind.",
      "Vergleich im Plenum mit den Regelkarten",
      "Blatt „Ist die Wahl fair?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft die Fälle 1 bis 4 mit den Bildzeichen der Regelkarten und begründet einen mit „Das ist nicht fair, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft alle fünf Fälle, löst die Sternaufgaben 3 und 4 und erfindet einen Fall zur Regel „unmittelbar“."
+     }
     ]
    },
    {
@@ -191,12 +202,14 @@
     "kinder": "Laufen in die Ecke der verletzten Regel und nennen kurz ihren Grund.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "vier Regelkarten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten"
      },
      {
-      "typ": "frei",
-      "name": "drei Kurzfälle auf einem Zettel"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kurzfälle für die Ecken und Fall Fußball-AG"
      }
     ],
     "kommentar": "Das Vier-Ecken-Spiel aus den Spielen des Themas verbindet Bewegung mit Wiederholung und zeigt, welche Regeln noch verwechselt werden."
@@ -216,8 +229,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Richtet das Wahlbüro ein: Wahlleitung, zwei Kinder am Wahlverzeichnis, Kabine, Urne, zwei Kinder zum Auszählen.\nVerteilt die Rollen, lässt die Schritte vorlesen und fragt: „Welche Regel schützt ihr bei der Kabine?“\nAchtet auf die Reihenfolge und greift nur ein, wenn eine Regel verletzt wird.",
-    "kinder": "Melden sich am Verzeichnis, werden abgehakt, kreuzen allein in der Kabine an und werfen den Zettel in die Urne.\nWer wartet, bearbeitet die Sternaufgaben auf dem ersten Blatt.\nDie Auszähler machen Striche und lesen das Ergebnis vor, alle tragen es ins Protokoll ein.",
+    "lehrer": "Richtet das Wahlbüro ein und vergibt die Rollenkarten.\nLässt die Schritte vorlesen und fragt: „Welche Regel schützt ihr an der Kabine?“\nSagt vor der Wahl: „Haben zwei Spiele gleich viele Stimmen, gibt es eine Stichwahl nur zwischen diesen beiden.“\nRuft die Kinder reihenweise auf, zwei Kabinen sind offen.\nAchtet auf die Reihenfolge und greift nur ein, wenn eine Regel verletzt wird.",
+    "kinder": "Lesen ihre Rolle vor und nennen die Regel „geheim“.\nMelden sich am Verzeichnis, werden abgehakt, kreuzen allein in der Kabine an und werfen den Zettel gefaltet in die Urne.\nWer wartet, erfindet mit dem Nachbarkind einen neuen Wahlfall und prüft ihn mit den Regeln.\nDie Auszähler machen Striche und lesen das Ergebnis vor, alle tragen es ins Protokoll ein.",
     "medien": [
      {
       "typ": "blatt",
@@ -232,8 +245,26 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten Wahlbüro"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten"
+     },
+     {
       "typ": "frei",
-      "name": "Wahlkabine (Trennwand), Wahlurne (Schuhkarton mit Schlitz), Klassenliste"
+      "name": "2 Wahlkabinen (Trennwände)"
+     },
+     {
+      "typ": "frei",
+      "name": "Wahlurne (Schuhkarton mit Schlitz)"
+     },
+     {
+      "typ": "frei",
+      "name": "Klassenliste"
      }
     ],
     "kommentar": "Die Kinder führen das Verfahren selbst durch, die Ergebnisse haben eine echte Folge: Das gewählte Spiel wird in der nächsten Pause gespielt. So wird aus der Regel eine Handlung.",
@@ -244,7 +275,25 @@
      "Rollenkarten mit Schritten, Regelkarten",
      "Fertig, wenn alle gewählt haben und das Ergebnis im Protokoll steht.",
      "Zwei Auszähler zählen nach, die Zahl muss zur Zahl im Wahlverzeichnis passen.",
-     "Wahlzettel, Wahlprotokoll und Rollenkarten"
+     "Rollenkarten, Wahlzettel und Wahlprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Wahlleitung",
+      "t": "Sagt die Schritte an und entscheidet bei Fragen. Passt für ein Kind, das sicher vor anderen spricht."
+     },
+     {
+      "n": "Verzeichnis und Urne",
+      "t": "Zwei haken ab und geben die Zettel aus, eins steht an der Urne."
+     },
+     {
+      "n": "Auszählen (2 Kinder)",
+      "t": "Zählen nach der Wahl beide und vergleichen mit den Haken im Verzeichnis."
+     },
+     {
+      "n": "Alle anderen",
+      "t": "Wählen reihenweise an zwei Kabinen. Davor und danach erfinden sie zu zweit einen Wahlfall."
+     }
     ]
    },
    {
@@ -261,23 +310,24 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt das Ergebnis und fragt: „Was gilt jetzt?“\nFragt weiter: „Und wie geht es den Kindern, deren Spiel verloren hat?“\nErklärt das Wort Minderheit und sammelt Ideen für einen Kompromiss, zum Beispiel: Nächste Woche ist das zweite Spiel dran.",
-    "kinder": "Stellen fest: Das Spiel mit den meisten Stimmen wird gespielt.\nBerichten, wie es sich anfühlt zu verlieren, und schlagen Kompromisse vor.\nSchreiben ihren Vorschlag ins Protokoll.",
+    "lehrer": "Zeigt das Ergebnis und fragt: „Was gilt jetzt?“\nSagt: „Über eine Sache stimmen wir ab, Personen wählen wir. Fair müssen beide sein.“\nFragt weiter: „Und wie geht es den Kindern, deren Spiel verloren hat?“\nErklärt das Wort Minderheit und sammelt Ideen für einen Kompromiss. Legt die Vorschlagskarten dazu.",
+    "kinder": "Stellen fest: Das Spiel mit den meisten Stimmen wird gespielt.\nHören den Unterschied zwischen abstimmen und wählen.\nSagen, wie sich Verlieren anfühlt, wer mag.\nSchlagen Kompromisse vor oder wählen eine Karte und schreiben den Vorschlag ins Protokoll.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit den Wörtern Mehrheit, Minderheit, Kompromiss"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Vorschlagskarten für den Kompromiss"
      },
      {
       "typ": "frei",
-      "name": "zwei Vorschlagskarten"
+      "name": "Tafel mit den Wörtern Mehrheit, Minderheit, Kompromiss"
      }
     ],
-    "kommentar": "Erst die Frage nach den Verlierern macht aus dem Abstimmen Demokratie: Die Mehrheit entscheidet, die Minderheit wird nicht vergessen [[hldekl]]. Das entkräftet die Vorstellung, die Mehrheit habe immer recht."
+    "kommentar": "Erst die Frage nach den Verlierern führt über das Zählen hinaus: Die Mehrheit entscheidet, und die anderen werden trotzdem nicht vergessen."
    },
    {
     "phase": "Übung",
@@ -294,16 +344,18 @@
      1,
      2
     ],
-    "lehrer": "Liest einen neuen Fall vor: „In der 4b darf nur wählen, wer in der Fußball-AG ist.“\nFragt: „Prüft mit euren vier Regeln. Was muss die Klasse ändern?“",
-    "kinder": "Prüfen den neuen Fall zu zweit, nennen die verletzte Regel und einen Verbesserungsvorschlag.\nHören einem anderen Paar zu und ergänzen.",
+    "lehrer": "Liest den Fall „Fußball-AG“ vor.\nFragt: „Prüft mit euren vier Regeln. Was muss die Klasse ändern?“\nLässt danach zwei Paare ihren selbst erfundenen Fall aus der Wartezeit stellen.",
+    "kinder": "Prüfen den neuen Fall zu zweit, nennen die verletzte Regel und eine Verbesserung.\nLösen auch die Fälle anderer Paare und ergänzen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Fall auf einem Satzstreifen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kurzfälle für die Ecken und Fall Fußball-AG"
      },
      {
-      "typ": "frei",
-      "name": "vier Regelkarten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten"
      }
     ],
     "kommentar": "Ein unbekannter Fall zeigt, ob die Regeln wirklich angewendet werden oder nur am Blatt wiedererkannt wurden.",
@@ -313,7 +365,7 @@
      "Zu zweit",
      "Regelkarten",
      "Fertig, wenn ihr eine Regel und einen Vorschlag nennen könnt.",
-     "Zwei Paare stellen vor, die Klasse prüft mit den Karten.",
+     "Zwei Paare stellen vor, die Klasse prüft mit den Regelkarten.",
      "Neuer Fall „Fußball-AG“"
     ]
    },
@@ -343,8 +395,8 @@
     "kommentar": "Die Antwort auf die Ausgangsfrage sichert den Kern. Die Zielscheibe zeigt, wer die Regeln in der nächsten Stunde noch einmal üben sollte."
    }
   ],
-  "material": "Für jedes Kind: Blatt „Ist die Wahl fair?“, Wahlprotokoll und ein Wahlzettel (Wahlzettelblatt so oft kopieren, bis es für alle reicht)\nFür das Wahlbüro: Trennwand als Kabine, Schuhkarton als Urne, Klassenliste, Rollenkarten (Wahlleitung, Verzeichnis, Auszählen), zwei Vorschlagskarten für den Kompromiss\nFür die Lehrkraft: vier Regelkarten mit Symbolen, Kurzfälle, Satzstreifen „Fußball-AG“, Timer\nDie drei Spiele auf Wahlzettel und Tafel vorher an die Klasse anpassen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern ist die Prüfung: Eine Wahl ist fair, wenn alle wählen dürfen, niemand gedrängt wird, jede Stimme gleich zählt und niemand zusieht.\n– Gewählt wird über ein Pausenspiel, nicht über Personen, damit Beliebtheit keine Rolle spielt. Die Klassensprecherwahl kann später mit demselben Wahlbüro stattfinden.\n– Keine Parteien und keine Wahlempfehlungen.\n\nDifferenzierung\n– Basis: Fälle 1 bis 4, Bildsymbole an den Regelkarten, Satzanfang „Das ist nicht fair, weil …“, feste Rolle im Wahlbüro mit Bildschritten, Vorschlagskarten für den Kompromiss.\n– Erweitert: Sternaufgaben, die Regel „unmittelbar“, Wahlleitung.\n– Sprache: Die Wörter Mehrheit, Minderheit, Kompromiss und die vier Regeln hängen mit Beispiel an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Übung mit dem neuen Fall entfällt und wird zum Einstieg der nächsten Stunde.",
+  "material": "Je Kind: Blatt „Ist die Wahl fair?“, Wahlprotokoll, 1 Wahlzettel und 1 Ersatzzettel für eine Stichwahl\n2 Trennwände als Kabinen, 1 Schuhkarton als Urne, Klassenliste, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Die Übung mit dem neuen Fall wird zum Einstieg der nächsten Stunde.\n– Stichwahl bei Gleichstand: neue Zettel, nur die beiden Spiele.\n\nErwartetes Ergebnis\n– Fall 1 gleich, 2 allgemein, 3 geheim, 4 frei, 5 fair.\n– Zahl der Zettel passt zur Zahl der Haken.\n\nOrganisation\n– Gewählt wird über ein Spiel, nicht über Personen.\n– Keine Parteien und keine Wahlempfehlungen.\n– Das gewählte Spiel wird wirklich gespielt.",
   "sachanalyse": "Wahlgrundsätze\n– Wahlen müssen allgemein, unmittelbar, frei, gleich und geheim sein, das gilt für Bundestags-, Landtags- und Kommunalwahlen [[hlwg]]\n– Kindgerecht heißt das: alle dürfen wählen, direkt, ohne Druck, jede Stimme zählt gleich, niemand sieht die Wahl [[bpbep]]\n– Bei der Klassensprecherwahl (geheim, gleich, frei) lernen Kinder die Grundprinzipien einer demokratischen Wahl kennen [[lpslsa26 28]]\n\nMehrheit, Minderheit, Kompromiss\n– Bei Abstimmungen wird gemacht, was die Mehrheit entscheidet [[hldir]]\n– Minderheiten werden geschützt, wichtige Entscheidungen dürfen ihre berechtigten Interessen nicht übergehen [[hldekl]]\n– Ein Kompromiss bedeutet, dass alle ein Stück zurückstecken [[bpbkom]]\n– Ein Konsens ist eine Einigung trotz verschiedener Meinungen [[bpbkon]]\n\nDemokratie und ihre Gegenseite\n– Demokratie heißt „Herrschaft des Volkes“, das Volk bestimmt in Wahlen, wer regieren soll [[bpbvp]]\n– In einer Diktatur gibt es keine freien Wahlen und keine Meinungsfreiheit [[bpbep]]\n– Beispiel aus der Region: In der DDR gab es keine freien Wahlen, die Macht lag bei einer Partei [[hlddr]]\n\nKinder und Demokratie\n– Kinder gehen oft davon aus, dass es für alle eine einzige gute Lösung gibt, dabei gehört der Streit zum Aushandeln [[daengeli18 260–261]]",
   "lernvoraussetzungen": "Die Kinder haben in der Klasse schon einmal per Handzeichen abgestimmt und kennen Regeln im Schulalltag. Sie können kurze Fälle lesen und zu zweit besprechen. Die Fachwörter der Wahlgrundsätze sind für die meisten neu.",
   "lv": {
@@ -419,7 +471,150 @@
    "Der Schüler kann am Beispiel eines Wahlfalls nachvollziehbar begründen, warum die Wahl nicht fair war.",
    "Der Schüler kann in der Wahl zum Pausenspiel zuverlässig eine Aufgabe im Wahlbüro ausführen.",
    "Der Schüler kann nach der Auszählung rücksichtsvoll einen Vorschlag für die Kinder, deren Spiel nicht gewonnen hat, formulieren."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "allgemein: Alle dürfen wählen.",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "frei: Niemand wird gedrängt.",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "gleich: Jede Stimme zählt gleich.",
+      "r": "",
+      "bild": "zeichen:plus"
+     },
+     {
+      "v": "geheim: Niemand sieht meine Wahl.",
+      "r": "",
+      "bild": "zeichen:leise"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kurzfälle für die Ecken und Fall Fußball-AG",
+    "art": "text",
+    "text": "Ecken-Spiel (Lösung in Klammern)\nDie Lehrerin schaut beim Ankreuzen zu. (geheim)\nWer neu in der Klasse ist, darf noch nicht wählen. (allgemein)\n„Wenn du für mein Spiel stimmst, bekommst du einen Sticker.“ (frei)\nDie Stimme der Klassensprecherin zählt doppelt. (gleich)\n\nNeuer Fall für die Übung\nIn der 4b darf nur wählen, wer in der Fußball-AG ist.\n(Es fehlt: allgemein. Verbesserung: Alle Kinder der 4b wählen.)"
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten Wahlbüro",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wahlleitung: Sag die Schritte an. Entscheide bei Fragen.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Verzeichnis: Name suchen. Haken setzen. Einen Zettel geben.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Kabine: Nur ein Kind hinein. Niemand schaut zu.",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Urne: Zettel gefaltet einwerfen lassen.",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Auszählen: Zettel öffnen. Striche machen. Nachzählen.",
+      "r": "",
+      "bild": "zeichen:messen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Vorschlagskarten für den Kompromiss",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Nächste Woche spielen wir das zweite Spiel.",
+      "r": ""
+     },
+     {
+      "v": "Wir teilen die Pause: erst das eine, dann das andere.",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Unsere Wahl unter der Lupe",
+   "min": 7,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Fragt: „War unsere Wahl vorhin wirklich fair? Prüft jede Regel. Nennt eine Stelle, an der es knapp war.“\nSammelt Verbesserungen für das nächste Wahlbüro.",
+   "kinder": "Gehen zu zweit die vier Regeln an der eigenen Wahl durch, zum Beispiel: „Die Kabinen standen so nah, dass man schauen konnte.“\nSchlagen eine Änderung vor.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Wahl zügig lief. Die Regeln werden dann nicht an erfundenen Fällen, sondern am eigenen Tun geprüft."
+  },
+  "vorher": [
+   {
+    "t": "Die drei Pausenspiele an die Klasse anpassen und auf Wahlzettel und Protokoll ändern",
+    "tage": 3
+   },
+   {
+    "t": "Karten und Blätter drucken, Wahlzettel für alle Kinder ausschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Klassenliste, Schuhkarton mit Schlitz und zwei Trennwände bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Kinder fragen, ob sie beim unfairen Einstieg mitspielen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Abstimmung über ein Pausenspiel steht für jedes Verfahren, mit dem eine Gruppe verbindlich entscheidet. An ihr zeigen sich Fragen, die auch bei Klassensprecherwahl und Landtagswahl gelten: Wer darf teilnehmen, wer wird bedrängt, wessen Stimme zählt, wer sieht zu. Das Spiel als Gegenstand hält Beliebtheit von Personen heraus, so bleibt der Blick beim Verfahren.",
+   "gegenwart": "Viertklässler wählen Klassensprecherinnen und Klassensprecher und stimmen oft per Handzeichen ab. Dabei schauen viele zuerst, wie die Freunde stimmen. Wenn ein Kind zwei Zettel bekommt oder nur zuschauen darf, ist die Empörung sofort da und braucht nur noch Namen.",
+   "zukunft": "Die Wahlgrundsätze kehren in den weiterführenden Schulen bei Gemeinde, Land und Bund wieder. Wer selbst eine Kabine bewacht und Stimmen nachgezählt hat, kann später fragen, woran man eine faire Wahl erkennt, auch wenn das Wort Wahl darüberschreibt.",
+   "struktur": "Jede Regel schützt etwas Bestimmtes: allgemein den Zugang, frei die Entscheidung, gleich das Gewicht, geheim das Kind vor den Folgen seiner Wahl. Geheim und frei hängen eng zusammen, denn wer gesehen wird, lässt sich leichter drängen. Am Ende steht neben der Mehrheit die Minderheit, die weiter zur Klasse gehört.",
+   "zugang": "Eine sichtbar ungerechte Abstimmung macht die Frage dringlich, bevor ein Fachwort fällt. Die Fälle holen das Erlebte in Situationen aus dem Schulalltag. Im Wahlbüro werden die Regeln zu Gegenständen: Trennwand, Liste, Urne und Nachzählen.",
+   "bildung": "Die Kinder erfahren, dass eine Entscheidung nicht schon gerecht ist, weil viele die Hand heben. Sie erleben sich als Menschen, die ein Verfahren prüfen, selbst durchführen und ein Ergebnis gelten lassen können, das sie nicht wollten. Zugleich sollen sie fragen lernen, was mit den Unterlegenen geschieht.",
+   "reduktion": "Ausgewählt sind vier Grundsätze, „unmittelbar“ bleibt eine Zusatzaufgabe, weil es im Klassenraum kaum vorkommt. Über eine Sache wird abgestimmt, nicht gewählt; die Stunde sagt das einmal und prüft beides mit denselben Regeln. Bei drei Spielen gewinnt das mit den meisten Stimmen, auch wenn es nicht mehr als die Hälfte ist.",
+   "lernaufgabe": "„Richtet ein Wahlbüro ein, in dem niemand zusehen, drängen oder doppelt wählen kann, und wählt euer Pausenspiel.“ Die Aufgabe hat ein echtes Ergebnis, das in der Pause gilt. Deshalb fragen die Kinder selbst nach, wenn an der Kabine jemand schaut oder die Zahlen nicht stimmen.",
+   "methodik": "Erst das Unrecht, dann die Fälle, dann das eigene Verfahren: Wer die Regeln schon an Beispielen benutzt hat, kann sie im Wahlbüro durchsetzen. Ein Erklärvortrag über Wahlen ließe offen, ob die Kinder eine Verletzung überhaupt bemerken. Zwei Kabinen halten die Wartezeit kurz, und wer wartet, erfindet Fälle für die spätere Übung.",
+   "diff": "Alle prüfen Fälle, wählen und prüfen den neuen Fall. Basis hat die Regelkarten mit Zeichen, die Fälle 1 bis 4, eine Rolle mit Bildzeichen und die Vorschlagskarten. Erweitert bearbeitet die Sternaufgaben und leitet die Wahl. Die Lehrkraft entscheidet nach Fall 1: Wer die Regel nicht findet, legt erst die vier Karten neben die Fälle.",
+   "schwierig": "Frei und geheim werden verwechselt: fragen, ob jemand gedrängt wurde oder ob jemand zugesehen hat. Ein Kind rechnet sich die Stimmen der Freunde aus und ärgert sich: erinnern, dass niemand sagen muss, was er angekreuzt hat. Nach der Niederlage schimpft eine Gruppe: den Ärger gelten lassen und nach dem Kompromiss fragen.",
+   "momente": "Bei den Fällen: Nennt das Kind die Regel und dazu, wem sie hier fehlt? Im Wahlbüro: Schickt es selbst jemanden weg, der in die Kabine schaut? Beim Nachzählen: Merkt es, wenn Zettel und Haken nicht passen? In der Sicherung: Denkt sein Vorschlag an die Verlierer oder nur an das eigene Spiel?"
+  }
  },
  "blaetter": [
   {

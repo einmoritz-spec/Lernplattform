@@ -630,19 +630,19 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Die Prüfgruppe schreibt: Daran zweifeln wir oder das überzeugt uns.",
-     "loesung": "eigene Anmerkung mit einem Grund",
+     "anw": "Was hat die Prüfgruppe angemerkt? Was ändern wir, was bleibt?",
+     "loesung": "eigene Antwort mit einem Grund",
      "z": 5
     },
     {
      "typ": "aufgabe",
-     "anw": "Meine eigene „Kann das stimmen?“-Frage:",
+     "anw": "Entwurf für meine Fragenkarte: „Kann das stimmen?“",
      "loesung": "eigene Frage und Rechnung",
      "z": 4
     },
     {
      "typ": "aufgabe",
-     "anw": "Meine Lösung. Rechne Schritt für Schritt.",
+     "anw": "Meine Lösung zur eigenen Frage. Rechne Schritt für Schritt.",
      "loesung": "eigene Rechnung mit Urteil",
      "z": 10,
      "lin": "k5"

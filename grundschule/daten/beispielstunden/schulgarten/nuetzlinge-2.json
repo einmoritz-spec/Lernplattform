@@ -133,7 +133,7 @@
      "Blitzlicht"
     ],
     "tz": [],
-    "lehrer": "Erzählt die Geschichte „Kuchen im Garten“ (Wortlaut in den Notizen) und hängt das Wespenfoto an die Tafel.\nFragt: „Opa ruft: Weg damit! Was sagst du?“\nKlärt die zwei Wörter: „Nützling sagen Gärtner zu einem Tier, das im Garten hilft. Schädling heißt ein Tier, das den Pflanzen schadet.“\nSchreibt Wespe, Ameise, Blattlaus an die Tafel und sagt: „Diese drei stehen heute vor Gericht. Entscheide jetzt für dich: N oder S?“\nZählt die Meldungen und schreibt die Zahlen an. Kommentiert sie nicht.",
+    "lehrer": "Erzählt die Geschichte „Kuchen im Garten“ und hängt das Wespenfoto an die Tafel.\nFragt: „Opa ruft: Weg damit! Was sagst du?“\nKlärt die zwei Wörter: „Nützling sagen Gärtner zu einem Tier, das im Garten hilft. Schädling heißt ein Tier, das den Pflanzen schadet.“\nSchreibt Wespe, Ameise, Blattlaus an die Tafel und sagt: „Diese drei stehen heute vor Gericht. Entscheide jetzt für dich: N oder S?“\nZählt die Meldungen und schreibt die Zahlen an. Kommentiert sie nicht.",
     "kinder": "Hören zu.\nSagen reihum in einem Satz, was sie an Opas Stelle täten, zum Beispiel „Ich würde weglaufen“ oder „Die tut doch nichts“.\nWiederholen die zwei Wörter mit eigenen Beispielen.\nSchreiben auf dem Gerichtsbogen in die Spalte „Start“ N oder S.\nMelden sich bei der Abstimmung und sehen das erste Ergebnis.",
     "medien": [
      {
@@ -144,6 +144,11 @@
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Geschichte „Kuchen im Garten“"
      }
     ],
     "kommentar": "Die Wespe am Kuchentisch kennt fast jedes Kind, sie löst sofort eine Meinung aus. Die erzwungene Wahl zwischen N und S macht das grobe Schubladendenken sichtbar, das die Stunde dann in Frage stellt."
@@ -166,8 +171,29 @@
     "kinder": "Finden ihr Team und ihre Rolle.\nLesen ihre Karte, erklären sie den anderen im Team und üben ohne Ablesen.\nGegenredner überlegen, was die andere Seite sagen wird.\nGericht: liest die Richterkarten, übt die Eröffnung und die Frage, malt auf die 10 Netzkarten je ein kleines Bild.\nProben den Auftritt in der richtigen Reihenfolge.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "24 Rollenkarten, 3 Richterkarten, 10 Netzkarten, Stifte"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten Wespe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten Ameise"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten Blattlaus"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Richterkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Netzkarten"
      },
      {
       "typ": "werkz",
@@ -184,6 +210,24 @@
      "Fertig, wenn jedes Kind seinen Teil einmal ohne Ablesen gesagt hat.",
      "Das Team hört zu und sagt: verstanden oder noch einmal.",
      "Rollenkarten für Anklage, Verteidigung und Gericht"
+    ],
+    "teile": [
+     {
+      "n": "Anklage: 3 Teams zu 3",
+      "t": "Ein Kind spricht beide Argumente, eines die Zeugenkarte, eines die Gegenrede."
+     },
+     {
+      "n": "Verteidigung: 3 Teams",
+      "t": "Ebenso mit den Verteidigungskarten."
+     },
+     {
+      "n": "Gericht: 3 Paare",
+      "t": "Jedes Paar leitet einen Fall mit den Richterkarten. Danach malen alle sechs ein kleines Bild auf die 10 Netzkarten."
+     },
+     {
+      "n": "Basis und Erweitert",
+      "t": "Basis: Argumentkarten mit Satzanfang. Erweitert: Gegenrede oder Richteramt mit eigener Nachfrage."
+     }
     ]
    },
    {
@@ -217,8 +261,8 @@
      1,
      2
     ],
-    "lehrer": "Erklärt die drei Regeln: Nur wer dran ist, spricht. Wir reden über Tiere, nicht über Kinder. Nach jedem Fall ist 1 Minute Schreibzeit.\nGibt dem ersten Richterpaar das Wort und stellt den Timer: Fall 1 Wespe, Fall 2 Ameise, Fall 3 Blattlaus, je 7 Minuten.\nHält sich zurück. Hilft nur mit Fragen wie „Was stand auf deiner Karte?“\nStellt nach Fall 2 bei Bedarf nach: „Warum hilft die Ameise den Läusen?“\nErinnert in der Schreibzeit: „Ein Wort dagegen, ein Wort dafür.“",
-    "kinder": "Gericht eröffnet: „Verhandelt wird gegen die …“\nAnklage: Anwalt und Zeuge. Verteidigung: Anwalt und Zeuge. Dann Gegenrede der Anklage und der Verteidigung.\nGericht stellt seine Frage, ein Kind aus dem Team antwortet. Danach fragt es ein Zuschauerkind nach einem Argument.\nAlle Zuschauenden und das Gericht notieren auf dem Gerichtsbogen ein Stichwort dagegen und eines dafür.\nAntworten zum Beispiel: „Die Ameise holt sich Honigtau, darum passt sie auf die Läuse auf.“",
+    "lehrer": "Erklärt die drei Regeln: Nur wer dran ist, spricht. Wir reden über Tiere, nicht über Kinder. Nach jedem Fall ist 1 Minute Schreibzeit.\nGibt dem ersten Richterpaar das Wort und stellt den Timer: Fall 1 Wespe, Fall 2 Ameise, Fall 3 Blattlaus, je 7 Minuten.\nHält sich zurück. Hilft nur mit Fragen wie „Was stand auf deiner Karte?“\nStellt nach Fall 2 bei Bedarf nach: „Warum hilft die Ameise den Läusen?“\nErinnert in der Schreibzeit: „Ein Wort dagegen, ein Wort dafür.“\nStellt klar: „Du spielst eine Rolle. Deine eigene Meinung darf anders sein.“",
+    "kinder": "Gericht eröffnet: „Verhandelt wird gegen die …“\nAnklage: beide Argumente und Zeuge. Verteidigung: beide Argumente und Zeuge. Dann Gegenrede der Anklage und der Verteidigung.\nGericht stellt seine Frage, ein Kind aus dem Team antwortet. Danach fragt es ein Zuschauerkind nach einem Argument.\nZuschauende und Gericht notieren auf dem Gerichtsbogen ein Stichwort dagegen und eines dafür.\nAntworten zum Beispiel: „Die Ameise holt sich Honigtau, darum passt sie auf die Läuse auf.“",
     "medien": [
      {
       "typ": "blatt",
@@ -232,6 +276,11 @@
      {
       "typ": "frei",
       "name": "Holzklötzchen als Richterhammer, drei Tierschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Richterkarten"
      }
     ],
     "kommentar": "Jedes Tier wird von zwei Seiten beleuchtet, bevor entschieden wird. Der Schreibauftrag gibt auch den Zuschauenden eine Aufgabe, die sie brauchen: Ohne Stichworte können sie später nicht urteilen.",
@@ -242,7 +291,7 @@
      "Karte in der Hand, Wortspeicher auf dem Gerichtsbogen",
      "Fertig, wenn zu allen drei Tieren je ein Stichwort dagegen und dafür dasteht.",
      "Das Gericht fragt nach jedem Fall ein Zuschauerkind nach einem Argument.",
-     "Verhandlung mit Gerichtsbogen"
+     "Gerichtsbogen"
     ]
    },
    {
@@ -263,8 +312,18 @@
     "kinder": "Halten ihre Karte vor sich.\nLesen ihren Zettel vor, sagen den Satz und geben die Fadenenden an die beiden Kinder.\nLassen als Blattlaus los. Wer ein loses Ende hält, sagt: „Ich bin der Marienkäfer. Mir fehlt das Futter.“ Die Bohne sagt: „Mir geht es besser.“\nBei der Wespe: „Die Stechmücke wird nicht mehr gejagt. Aber am Kuchen stört keiner.“\nAntworten: „Wenn die Blattlaus fehlt, dann ist das für die Bohne gut und für den Marienkäfer schlecht.“\nWer weiterdenkt, sagt eine Kette: „Ohne Läuse hungert der Käfer, und die Ameise bekommt keinen Honigtau.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Netzkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Fadenzettel"
+     },
+     {
       "typ": "frei",
-      "name": "10 Netzkarten, 12 Wollfäden je 3 m, 12 Fadenzettel"
+      "name": "12 Wollfäden je 3 m"
      }
     ],
     "kommentar": "Hier wird der Zusammenhang sichtbar, den die drei Einzelfälle nicht zeigen: Wer ein Tier entfernt, verändert mehrere Fäden zugleich. Das Netz ist ein Modell und zeigt nur einige Beziehungen; das wird den Kindern gesagt."
@@ -285,16 +344,17 @@
      4,
      5
     ],
-    "lehrer": "Sagt: „Jetzt urteilt jeder. Du darfst N, S oder ein Fragezeichen für kommt darauf an wählen.“\nSchreibt drei Regelvorschläge an die Tafel (siehe Tafelbild). Wer mag, erfindet eine eigene Regel.\nGibt jedem Kind sein Tier: Die Teams nehmen das Tier, über das sie gestritten haben. Die Richterpaare schreiben den Urteilsspruch für ihren Fall.\nLässt nach 7 Minuten die Sprüche verlesen und ergänzt eigene Regeln der Kinder an der Tafel.\nZählt die zweite Abstimmung neben die erste und fragt: „Was ist anders? Warum?“",
+    "lehrer": "Sagt: „Jetzt urteilt jeder. Du darfst N, S oder ein Fragezeichen für kommt darauf an wählen.“\nSchreibt drei Regelvorschläge an die Tafel. Wer mag, erfindet eine eigene Regel.\nGibt jedem Kind sein Tier: Die Teams nehmen das Tier, über das sie gestritten haben. Die Richterpaare schreiben den Urteilsspruch für ihren Fall.\nLässt nach 7 Minuten die Sprüche verlesen und ergänzt eigene Regeln der Kinder an der Tafel.\nZählt die zweite Abstimmung neben die erste und fragt: „Was ist anders? Warum?“",
     "kinder": "Füllen die Spalte „Ende“ aus.\nSchreiben Urteil und Regel, tauschen sich mit dem Nachbarkind aus und bessern nach.\nDie Richterpaare verlesen ihren Spruch, zum Beispiel „Die Wespe darf bleiben. Beim Essen decken wir ab.“\nStimmen erneut ab und erklären den Unterschied, zum Beispiel „Weil es darauf ankommt, wo sie ist“.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Tafelbild"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild (siehe Notizen)"
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Erst nach der Verhandlung und dem Netz entscheidet jedes Kind selbst. Das Fragezeichen ist jetzt erlaubt, aber nur mit Begründung, damit es keine Ausrede wird. Die Regeln wenden die Einsicht auf das eigene Verhalten an.",
@@ -306,6 +366,16 @@
      "Fertig, wenn ein Weil-Satz und eine Regel dastehen.",
      "Das Nachbarkind prüft: Steht ein Grund dabei?",
      "Urteil und Regel auf dem Gerichtsbogen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben Urteil und Regel mit dem Satzmuster „Die … nützt, weil … Sie stört, weil …“ und wählen eine Regel von der Tafel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründen, für wen und an welcher Stelle das Tier nützt, und formulieren eine eigene Regel."
+     }
     ]
    },
    {
@@ -327,15 +397,16 @@
     "kinder": "Nennen ein Argument und von wem es kam.\nSagen, ob etwas gefehlt hat, zum Beispiel „Die Blattlaus konnte selbst nichts sagen“.\nSchätzen sich mit dem Daumen ein.\nMerken sich den Forscherauftrag.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafelbild mit beiden Abstimmungen"
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Kinder denken über den Inhalt und über die Form nach. Die Daumenprobe zeigt, wer den Gedanken noch an einem weiteren Tier üben muss."
    }
   ],
-  "material": "24 Rollenkarten (je Tier: 2 Argumentkarten Anklage, 2 Verteidigung, je 1 Zeugen- und 1 Gegenredekarte je Seite; Wortlaut in den Notizen)\n3 Richterkarten, 3 Tierschilder (Wespe, Ameise, Blattlaus), Holzklötzchen als Hammer\n10 Netzkarten (DIN A5, Wort groß), 12 Wollfäden je etwa 3 m, 12 Fadenzettel\n24 Gerichtsbogen (Arbeitsblatt) mit Schreibunterlagen, Foto einer Wespe aus den Steckbriefen der App, Timer\nFür das Gericht einen Tisch, Stühle im Halbkreis\nVorher: Karten ausdrucken oder abschreiben, Fäden schneiden, Allergien klären",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ein Tier ist nicht einfach Nützling oder Schädling. Es kommt darauf an, was es tut, wo es ist und wer mit ihm zusammenhängt.\n– Die Gerichtsform zwingt dazu, beide Seiten anzuhören. Verurteilt wird kein Tier zum Tod: Gift ist als Urteil ausgeschlossen.\n– Argumente, die die Kinder selbst finden, sind willkommen. Unbelegte Behauptungen mit „Das können wir nachschauen“ festhalten.\n\nText zum Vorlesen: Kuchen im Garten\n– „Am Sonntag deckt Familie Demir den Tisch im Garten. Jonna stellt den Pflaumenkuchen hin. Da summt es. Eine Wespe fliegt im Zickzack über die Teller. Jonna wedelt mit den Armen. Die Wespe kommt wieder. Opa steht auf und ruft: Weg damit! Ich hole das Spray!“\n\nTafelbild\n– Überschrift: Wer darf im Garten bleiben?\n– Tabelle: Wespe, Ameise, Blattlaus. Spalten „Start: N, S“ und „Ende: N, S, ?“ mit den gezählten Meldungen.\n– Merksatz: Ob ein Tier nützt oder schadet, kommt darauf an: was es tut, wo es ist und wer es braucht.\n– Gartenregeln (Vorschläge): Wir wedeln nicht nach Wespen und decken das Essen ab. Vom Wespennest halten wir Abstand und holen Erwachsene, Fachleute entscheiden. Wir spritzen kein Gift.\n\nDifferenzierung\n– Basis: Anwältin oder Anwalt mit zwei kurzen Argumentkarten samt Satzanfang. Auf dem Gerichtsbogen Stichworte aus dem Wortspeicher abschreiben, Urteil mit Satzmuster.\n– Mitte: Zeugin oder Zeuge in der Ich-Form.\n– Im Netz: Alle nutzen den Satzanfang „Wenn die … fehlt, dann …“ (an die Tafel). Erweitert: eine Kette über zwei Schritte sagen.\n– Erweitert: Gegenredner und Richterpaare. Sie wägen ab, stellen eine eigene Frage und erklären, warum die Ameise den Läusen hilft.\n– Sprache: Die Wörter Nützling, Schädling, Anklage, Verteidigung, Zeuge, Urteil und Honigtau hängen an der Tafel.\n– Andere Gruppengröße: Bei weniger Kindern entfällt zuerst die Gegenrede oder das Gericht hat nur 3 Kinder. Bei mehr Kindern bekommen Anwälte mit zwei Karten ein zweites Kind. Netz: Restliche Kinder halten die Fadenzettel zu zweit.\n– Früher fertig: Eine zweite Regel schreiben oder auf die Rückseite eine eigene Verteidigung für die Schnecke überlegen.\n\nKarten: Fall 1, die Wespe\n– Anklage, Argument 1: „Die Wespe stört beim Essen. Sie brummt im Zickzack über den Tisch.“ Satzanfang: „Ich klage an, weil …“\n– Anklage, Argument 2: „Sie will an unser Essen. Sie mag Süßes und Eiweiß.“\n– Anklage, Zeugin Mira: „Ich saß beim Kuchen. Immer wieder flog eine Wespe um meinen Teller. Ich habe sie verscheucht, aber sie kam wieder. Ich hatte Angst vor einem Stich.“\n– Anklage, Gegenrede: „Hör gut zu. Antworte so: Das stimmt, sie fängt Insekten. Aber beim Essen …“\n– Verteidigung, Argument 1: „Die Wespe jagt Insekten. Ein einziger Wespenstaat kann an einem Tag bis zu ein halbes Kilogramm fangen.“ Satzanfang: „Ich verteidige sie, weil …“\n– Verteidigung, Argument 2: „Ein Nest wird nur ein Jahr bewohnt. Dann ist Ruhe.“\n– Verteidigung, Zeuge Herr Kowalski: „An meinem Teich gibt es viele Stechmücken. Wespen jagen Insekten. Für mich sind sie Helferinnen.“\n– Verteidigung, Gegenrede: „Das stimmt, sie kann stören. Aber wir können das Essen abdecken, denn …“\n\nKarten: Fall 2, die Ameise\n– Anklage, Argument 1: „Die Ameise beschützt die Blattläuse. Sie vertreibt Tiere, die Läuse fressen wollen.“ Satzanfang: „Ich klage an, weil …“\n– Anklage, Argument 2: „Sie tut das für sich. Sie holt sich von den Läusen süßen Saft, den Honigtau.“\n– Anklage, Zeuge Marienkäfer: „Ich wollte Blattläuse fressen. Da haben mich Ameisen angegriffen und vertrieben. Ich blieb hungrig.“\n– Anklage, Gegenrede: „Das stimmt, sie trägt Samen weiter. Aber an unserer Bohne …“\n– Verteidigung, Argument 1: „Die Ameise gräbt und wälzt den Boden um.“ Satzanfang: „Ich verteidige sie, weil …“\n– Verteidigung, Argument 2: „Sie trägt Samen an neue Plätze.“\n– Verteidigung, Zeuge Samenkorn: „Eine Ameise hat mich aufgehoben und weitergetragen. Jetzt kann ich an einem neuen Platz wachsen.“\n– Verteidigung, Gegenrede: „Das stimmt, sie schützt die Läuse. Aber im Boden …“\n\nKarten: Fall 3, die Blattlaus\n– Anklage, Argument 1: „Die Blattlaus saugt den süßen Saft aus den Pflanzen.“ Satzanfang: „Ich klage an, weil …“\n– Anklage, Argument 2: „Sie macht klebrige Flecken auf Blättern und sogar auf Autos.“\n– Anklage, Zeugin Gärtnerin Frau Nguyen: „Ich ziehe Bohnen. Blattläuse gehören zu den lästigsten Schädlingen, die ich kenne.“\n– Anklage, Gegenrede: „Das stimmt, Marienkäfer brauchen sie. Aber meine Pflanze …“\n– Verteidigung, Argument 1: „Ohne Blattläuse gibt es keine Marienkäfer.“ Satzanfang: „Ich verteidige sie, weil …“\n– Verteidigung, Argument 2: „Blattläuse geben den Ameisen Futter, den süßen Honigtau.“\n– Verteidigung, Zeugin Florfliegenlarve: „Man nennt mich Blattlauslöwe. Ich fresse Blattläuse. Ohne sie fehlt mir mein Futter.“\n– Verteidigung, Gegenrede: „Das stimmt, sie saugt Saft. Aber ohne sie …“\n\nRichterkarten (je Paar eine, Kind A eröffnet und achtet auf die Zeit, Kind B fragt)\n– Alle: Eröffnung: „Ruhe im Gericht! Verhandelt wird gegen die … Zuerst spricht die Anklage.“ Reihenfolge: Anwalt, Zeuge, Anwalt, Zeuge, Gegenrede Anklage, Gegenrede Verteidigung, Frage.\n– Wespe: Frage: „Wann stört die Wespe und wann hilft sie?“ Darauf achtest du: Essen und Mücken.\n– Ameise: Frage: „Warum hilft die Ameise den Blattläusen?“ Darauf achtest du: Honigtau. Beide haben etwas davon.\n– Blattlaus: Frage: „Was passiert mit dem Marienkäfer, wenn alle Läuse weg sind?“ Darauf achtest du: Futter.\n– Alle: Zusatz: Denkt euch eine eigene zweite Frage aus. Schreibt auf dem Gerichtsbogen das stärkste Argument jeder Seite auf. Urteilsspruch: „Die … darf bleiben / darf bleiben, aber wir passen auf / muss an dieser Stelle weg, weil …“ Gift ist kein Urteil.\n\nNetzkarten (10): Bohnenpflanze, Blattlaus, Ameise, Marienkäfer, Florfliegenlarve, Schlupfwespe, Wespe, Stechmücke, Mensch, Boden\n\nFadenzettel (12)\n– 1 Blattlaus und Bohnenpflanze: Die Blattlaus saugt an der Bohne.\n– 2 Ameise und Blattlaus: Die Ameise holt Honigtau und schützt die Laus.\n– 3 Marienkäfer und Blattlaus: Der Käfer frisst die Laus.\n– 4 Florfliegenlarve und Blattlaus: Die Larve frisst die Laus.\n– 5 Schlupfwespe und Blattlaus: Die Schlupfwespe hilft gegen die Laus.\n– 6 Ameise und Marienkäfer: Die Ameise vertreibt den Käfer.\n– 7 Ameise und Boden: Die Ameise wälzt den Boden um.\n– 8 Bohnenpflanze und Boden: Die Bohne wächst im Boden.\n– 9 Mensch und Bohnenpflanze: Der Mensch erntet die Bohnen.\n– 10 Wespe und Stechmücke: Die Wespe jagt Insekten wie die Mücke.\n– 11 Stechmücke und Mensch: Die Mücke sticht den Menschen.\n– 12 Wespe und Mensch: Die Wespe stört am Kuchentisch.\n\nSicherheit\n– Keine lebenden Wespen, Ameisen oder Nester holen. Wespenfoto genügt.\n– Vor Gartengängen Allergien gegen Insektenstiche bei den Eltern und Kindern erfragen.\n– Ein Nest wird niemals von Kindern berührt oder entfernt. Erwachsene und Schulleitung werden informiert.\n– Beim Netz stehen die Kinder und ziehen nicht am Faden. Keine Fäden um Hals oder Finger wickeln.\n\nWenn die Zeit knapp wird\n– Gegenreden weglassen (spart etwa 3 Minuten).\n– Im Netz nur die Blattlaus gehen lassen.\n– Die Regel mündlich sammeln statt aufschreiben.",
+  "material": "24 Gerichtsbogen mit Schreibunterlagen, 3 Tierschilder, Holzklötzchen als Richterhammer, Foto einer Wespe (Steckbriefe der App)\n12 Wollfäden je etwa 3 m\nEin Tisch für das Gericht, Stühle im Halbkreis, Timer",
+  "notizen": "Erwartete Ergebnisse\n– Zweite Abstimmung: viele Fragezeichen oder veränderte Urteile, jedes mit Grund.\n– Netz ohne Blattlaus: Bohne besser, Marienkäfer und Ameise ohne Futter.\nAndere Gruppengröße\n– Weniger Kinder: zuerst Gegenreden streichen oder Gericht mit 3 Kindern. Mehr Kinder: Argumentkarten auf zwei Kinder verteilen.\nPlan B\n– Zeit knapp: Gegenreden weglassen, im Netz nur die Blattlaus gehen lassen, Regel nur mündlich.\n– Eigene Argumente der Kinder sind willkommen. Unbelegtes mit „Das können wir nachschauen“ festhalten.\nSicherheit\n– Keine lebenden Wespen, Ameisen oder Nester holen. Ein Wespennest berühren Kinder nie, Erwachsene und Schulleitung werden informiert.\n– Im Netz stehen die Kinder, ziehen nicht und wickeln keine Fäden um Hals oder Finger.",
   "sachanalyse": "Nützling oder Schädling\n– Wer Tiere nur in Nützlinge und Schädlinge sortiert, übersieht, wie sie ökologisch zusammenhängen [[lkb 121]]\n– Meisen sind auf Raupen angewiesen, Marienkäfer auf Blattläuse [[lkb 121]]\n– Ameisen lassen sich nicht einfach als Nützlinge einordnen, weil sie Blattlauskolonien wie eigene Nutztiere beschützen [[lkb 121]]\nBlattlaus und Ameise\n– Blattläuse zapfen die Leitbahnen an, die den Zuckersaft von den Blättern zu den Wurzeln bringen [[gaf 77]]\n– Den überschüssigen Zucker scheiden sie als Honigtau aus, der Blätter verklebt und Ameisen als Nahrung dient [[gaf 77]]\n– Ameisen greifen Tiere an, die sich der Kolonie nähern. Ein solches Zusammenleben zum beiderseitigen Vorteil heißt Symbiose [[gaf 77]]\n– Auch ohne Gift gehen viele Blattläuse im Lauf des Jahres zurück, etwa durch Parasiten, Krankheiten und bessere Abwehr der Pflanzen [[lkb 125]]\nWespe\n– Ein einzelner Wespenstaat erbeutet am Tag bis zu ein halbes Kilogramm Insekten [[gaf 69]]\n– Mit Wespen lässt sich in der Regel friedlich zusammenleben, Gift oder Ausräuchern sind nicht die beste Lösung [[gaf 69]]\n– Ein Wespennest ist nur eine Saison lang bewohnt [[gaf 69]]\n– Muss ein Nest doch weg, helfen Fachleute beim Umsiedeln [[gaf 69]]",
   "lernvoraussetzungen": "Die Kinder kennen Wespen, Ameisen und Blattläuse aus dem Alltag oder aus dem Garten und haben meist schon eine feste Meinung dazu. Kurze Sätze lesen sie selbstständig. Stichworte beim Zuhören zu notieren und vor anderen zu sprechen, ist geübt, aber für manche noch anstrengend.",
   "lv": {
@@ -388,7 +459,7 @@
    ],
    "kons": [
     {
-     "t": "Rollen nach Lese- und Sprechstärke vergeben: Argumentkarten, Zeugenkarte, Gegenrede, Gericht",
+     "t": "Rollen nach Lese- und Sprechstärke vergeben",
      "art": "diff"
     },
     {
@@ -402,10 +473,6 @@
     {
      "t": "Fachwörter an die Tafel hängen",
      "art": "sprache"
-    },
-    {
-     "t": "Karten, Fäden und Sitzordnung vorbereiten",
-     "art": "orga"
     }
    ],
    "er": [],
@@ -417,7 +484,388 @@
    "Die Schülerinnen und Schüler können am Beziehungsnetz aus Wollfäden an einem Beispiel richtig beschreiben, was sich für andere ändert, wenn ein Tier im Garten fehlt.",
    "Die Schülerinnen und Schüler können im eigenen Urteil mit einem Weil-Satz begründen, warum das Wort Nützling oder Schädling allein für ein Tier nicht ausreicht.",
    "Die Schülerinnen und Schüler können am Ende der Verhandlung sachgerecht eine Verhaltensregel für den Umgang mit Tieren im Garten formulieren."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten Wespe",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Anklage 1: Die Wespe stört beim Essen. Sie brummt im Zickzack über den Tisch. „Ich klage an, weil …“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anklage 2: Sie will an unser Essen. Sie mag Süßes und Eiweiß.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anklage, Zeuge Mira: Ich saß beim Kuchen. Immer wieder flog eine Wespe um meinen Teller. Ich habe sie verscheucht, aber sie kam wieder. Ich hatte Angst vor einem Stich.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anklage, Gegenrede: Das stimmt, sie fängt Insekten. Aber beim Essen …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verteidigung 1: Die Wespe jagt Insekten. Ein einziger Wespenstaat kann am Tag bis zu ein halbes Kilogramm fangen. „Ich verteidige, weil …“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verteidigung 2: Ein Nest wird nur ein Jahr bewohnt. Dann ist Ruhe.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verteidigung, Zeuge Herr Kowalski: An meinem Teich gibt es viele Stechmücken. Wespen jagen Insekten. Für mich sind sie Helferinnen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verteidigung, Gegenrede: Das stimmt, sie kann stören. Aber wir können das Essen abdecken, denn …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten Ameise",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Anklage 1: Die Ameise beschützt die Blattläuse. Sie vertreibt Tiere, die Läuse fressen wollen. „Ich klage an, weil …“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anklage 2: Sie tut das für sich. Sie holt sich von den Läusen süßen Saft, den Honigtau.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anklage, Zeuge Marienkäfer: Ich wollte Blattläuse fressen. Da haben mich Ameisen angegriffen und vertrieben. Ich blieb hungrig.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anklage, Gegenrede: Das stimmt, sie trägt Samen weiter. Aber an unserer Bohne …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verteidigung 1: Die Ameise gräbt und wälzt den Boden um. „Ich verteidige, weil …“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verteidigung 2: Sie trägt Samen an neue Plätze.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verteidigung, Zeuge Samenkorn: Eine Ameise hat mich aufgehoben und weitergetragen. Jetzt kann ich an einem neuen Platz wachsen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verteidigung, Gegenrede: Das stimmt, sie schützt die Läuse. Aber im Boden …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten Blattlaus",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Anklage 1: Die Blattlaus saugt den süßen Saft aus den Pflanzen. „Ich klage an, weil …“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anklage 2: Sie macht klebrige Flecken auf Blättern und sogar auf Autos.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anklage, Zeuge Gärtnerin Frau Nguyen: Ich ziehe Bohnen. Blattläuse gehören zu den lästigsten Schädlingen, die ich kenne.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anklage, Gegenrede: Das stimmt, Marienkäfer brauchen sie. Aber meine Pflanze …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verteidigung 1: Ohne Blattläuse gibt es keine Marienkäfer. „Ich verteidige, weil …“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verteidigung 2: Blattläuse geben den Ameisen Futter, den süßen Honigtau.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verteidigung, Zeuge Florfliegenlarve: Man nennt mich Blattlauslöwe. Ich fresse Blattläuse. Ohne sie fehlt mir mein Futter.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verteidigung, Gegenrede: Das stimmt, sie saugt Saft. Aber ohne sie …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Richterkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Alle Fälle. Sagt: „Ruhe im Gericht! Verhandelt wird gegen die …“ Ruft auf: Anklage 1, Zeuge, Anklage 2, Verteidigung 1, Zeuge, Verteidigung 2, Gegenrede Anklage, Gegenrede Verteidigung, eure Frage.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fall Wespe. Fragt: „Wann stört die Wespe und wann hilft sie?“ Achtet auf: Essen und Mücken.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fall Ameise. Fragt: „Warum hilft die Ameise den Blattläusen?“ Achtet auf: Honigtau.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fall Blattlaus. Fragt: „Was passiert mit dem Marienkäfer, wenn alle Läuse weg sind?“ Achtet auf: Futter.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Urteil: „Die … darf bleiben / darf bleiben, aber wir passen auf / muss an dieser Stelle weg, weil …“ Gift ist kein Urteil.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Netzkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Bohnenpflanze",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Blattlaus",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ameise",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Marienkäfer",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Florfliegenlarve",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schlupfwespe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wespe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stechmücke",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mensch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Boden",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Fadenzettel",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Die Blattlaus saugt an der Bohne.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Ameise holt Honigtau und schützt die Laus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Marienkäfer frisst die Blattlaus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Florfliegenlarve frisst die Laus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Schlupfwespe hilft gegen die Laus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Ameise vertreibt den Marienkäfer.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Ameise wälzt den Boden um.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Bohne wächst im Boden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Mensch erntet die Bohnen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Wespe jagt Insekten wie die Mücke.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Stechmücke sticht den Menschen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Wespe stört am Kuchentisch.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Geschichte „Kuchen im Garten“",
+    "art": "text",
+    "text": "Am Sonntag deckt Familie Demir den Tisch im Garten. Jonna stellt den Pflaumenkuchen hin. Da summt es. Eine Wespe fliegt im Zickzack über die Teller. Jonna wedelt mit den Armen. Die Wespe kommt wieder. Opa steht auf und ruft: Weg damit! Ich hole das Spray!"
+   },
+   {
+    "id": "k8",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wer darf im Garten bleiben?\n\n            Start: N   S        Ende: N   S   ?\nWespe\nAmeise\nBlattlaus\n\nOb ein Tier nützt oder schadet, kommt darauf an:\nwas es tut, wo es ist und wer es braucht.\n\nGartenregeln (Vorschläge)\nWir wedeln nicht nach Wespen und decken das Essen ab.\nVom Wespennest halten wir Abstand und holen Erwachsene.\nWir spritzen kein Gift.\n\nWörter: Nützling, Schädling, Anklage, Verteidigung, Zeuge, Urteil, Honigtau\nIm Netz: „Wenn die … fehlt, dann …“"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Allergien gegen Insektenstiche erfragen.",
+    "tage": 7
+   },
+   {
+    "t": "Rollen-, Richter-, Netzkarten und Fadenzettel drucken und schneiden.",
+    "tage": 2
+   },
+   {
+    "t": "12 Wollfäden je etwa 3 m zuschneiden.",
+    "tage": 1
+   },
+   {
+    "t": "Gerichtsbogen kopieren, 3 Tierschilder schreiben, Wespenfoto aus den Steckbriefen bereitlegen.",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Neue Anklage gegen die Schnecke",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Vor Gericht steht jetzt die Schnecke. Sie frisst den Salat.“ Schreibt darunter drei Stichworte: Igel und Kröten, Pflanzenreste, neue Erde.\nGibt den Paaren 3 Minuten: „Ein Kind klagt an, eines verteidigt. Dann fällt ihr gemeinsam ein Urteil ohne Gift.“\nHört zwei Urteile an.",
+   "kinder": "Klagen an und verteidigen, zum Beispiel: „Sie ist Futter für Igel.“\nUrteilen: „Sie darf bleiben, aber vom Salat sammeln wir sie ab und setzen sie weit weg.“",
+   "medien": [],
+   "kommentar": "Die Kinder übertragen die Einsicht auf ein Tier ohne vorbereitete Karten. Lohnt sich, wenn das Urteil früh fertig ist, und zeigt, wer selbst nach beiden Seiten fragt."
+  },
+  "dida": {
+   "exemplar": "Wespe, Ameise und Blattlaus stehen für Tiere, über die man schnell ein festes Urteil fällt. An ihnen lässt sich zeigen, dass Nutzen und Schaden vom Ort, vom Verhalten und von den Beziehungen abhängen. Dieselben Fragen passen auf Schnecke oder Maulwurf.",
+   "gegenwart": "Die Wespe am Kuchen kennt fast jedes Kind, oft verbunden mit Angst und mit Erwachsenen, die wedeln oder sprühen. Ameisen und Blattläuse begegnen ihnen auf Wegen und Pflanzen. Die Kinder haben dazu schon eine Meinung, bevor sie etwas darüber wissen.",
+   "zukunft": "Die Kinder üben, ein Urteil erst nach Anhören beider Seiten zu fällen. Das brauchen sie im Gartenjahr bei Entscheidungen zum Pflanzenschutz und später bei Streitfragen um Natur und Nutzung. Das Netz bereitet Nahrungsnetze vor.",
+   "struktur": "Nützling und Schädling sind Bezeichnungen aus der Sicht der Gärtner. Ein Tier steht zugleich in mehreren Beziehungen: Die Ameise schützt die Laus, die Laus füttert Ameise und Marienkäfer, die Laus schadet der Bohne. Nimmt man ein Glied heraus, ändert sich für verschiedene Beteiligte Verschiedenes.",
+   "zugang": "Die Geschichte mit Opas Spray und die erzwungene Wahl zwischen N und S bringen jedes Kind in eine Position. Die Gerichtsform gibt dem Widerspruch eine Ordnung. Durch Rollen kann ein Kind für ein Tier sprechen, das es selbst nicht mag.",
+   "bildung": "Die Kinder erfahren, dass ein Wort wie Schädling eine Sicht ausdrückt und nicht alles über ein Tier sagt. Sie erleben, dass ihre Meinung sich durch Gründe ändern darf. Daraus folgt Verantwortung: Wer eingreift, sollte wissen, wen er sonst noch trifft.",
+   "reduktion": "Drei Tiere und wenige Beziehungen sind ausgewählt, das Netz zeigt nur einen Ausschnitt, und das sagen wir den Kindern. Das Gericht spielt einen Streit, Tiere sind weder schuldig noch unschuldig. Fachbegriffe wie Symbiose bleiben freiwillig.",
+   "lernaufgabe": "„Verhandelt, ob Wespe, Ameise und Blattlaus im Garten bleiben dürfen, und begründet euer Urteil.“ Die Aufgabe zwingt, Argumente zu sammeln, gegen sie zu halten und selbst zu entscheiden. Die zweite Abstimmung macht sichtbar, was sich dabei bewegt hat.",
+   "methodik": "Die Argumente stehen auf Karten, weil Klasse 3 in einer Doppelstunde nicht zugleich recherchieren und verhandeln kann. Eine freie Diskussion würden wenige bestimmen, die Rollen geben allen eine Aufgabe. Erst die Einzelfälle, dann das Netz, dann das eigene Urteil: So wird nicht vorschnell entschieden.",
+   "diff": "Alle haben eine Rolle oder Schreibaufgabe, stehen im Netz oder halten Fäden und urteilen. Basis: Argumentkarte mit Satzanfang, Wörter zum Abschreiben. Erweitert: Gegenrede oder Richteramt mit eigener Frage und Abwägung. Wer beim Üben nur vorliest, dreht die Karte um und erzählt dem Team einen Satz.",
+   "schwierig": "Ein Kind verteidigt ein Tier nicht, weil es das Tier nicht mag: an die Rolle erinnern, die eigene Meinung kommt später. Der Saal wird laut und persönlich: Richterhammer und die Regel „Wir reden über Tiere“. Am Ende heißt es nur „kommt darauf an“: nachfragen, worauf.",
+   "momente": "Bei der ersten Abstimmung sieht man, wer sofort S wählt. In den Stichworten zeigt sich, ob beide Seiten gehört wurden. Im Netz wird hörbar, ob ein Kind Folgen für verschiedene Beteiligte nennt, und im Weil-Satz, ob es den Ort oder die Beziehung mitdenkt."
+  }
  },
  "blaetter": [
   {
