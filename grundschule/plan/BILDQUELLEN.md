@@ -28,5 +28,8 @@ Unter `offen` stehen Ordner, deren Quelle bei Moritz erfragt ist.
 - `python3 tools/bildquellen_pruefen.py`: Bilder ohne Quelle, Angaben ohne Bild, eingebettete Bilder ohne `bq` in fertigen Blättern.
 - `node grundschule/tools/test/bildquellen_test.js` (Server auf Port 8766).
 
+## Druckkarten der Stundenplanung (`plan.karten`)
+Beim Drucken steht die Quelle klein am unteren Rand jeder Karte mit App-Bild (`js/planung-karten.js`). Schalter „Quelle anzeigen“ im Kartenfenster, gespeichert als `quelleAus`. Bei einem hochgeladenen eigenen Bild fragt dasselbe Fenster „Woher ist das Bild?“; die Quelle steht als `bq` an der Karte (`liste[].bq`). Ohne Angabe zeigt die Karte „Quelle fehlt“, und vor dem Drucken wird erinnert.
+
 ## Nicht dabei
-Tafeltool und Planungskarten (`plan.karten`).
+Tafeltool.

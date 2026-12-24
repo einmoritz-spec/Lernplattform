@@ -116,7 +116,8 @@
   "praxis/m9[89].webp": "u2go",
   "praxis/m1??.webp": "u2go",
   "geld": "ezb",
-  "sachunterricht/schall": "kintsch 15"
+  "sachunterricht/schall": "kintsch 15",
+  "sachunterricht/bienen": "eigen"
  },
  "bilder": {
   "deutsch/duden/gsg/adjektive-beispiele.webp": "gsg 26",
@@ -650,7 +651,5 @@
   "werken/zopf-foto.webp": "wmchris",
   "werken/zopf-zeichnung.webp": "wmstil"
  },
- "offen": {
-  "sachunterricht/bienen": "13 Fotos von Bienen und Hummeln, vermutlich eigene Fotos von Moritz: nachgefragt"
- }
+ "offen": {}
 }
