@@ -571,7 +571,7 @@
    "name": "Revierplan",
    "s": {
     "titel": "Unser Revier",
-    "groesse": 14,
+    "groesse": 15,
     "format": "quer",
     "klasse": "3",
     "lin": "3"
@@ -627,7 +627,7 @@
    "name": "Revierbuch",
    "s": {
     "titel": "Mein Revierbuch",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },

@@ -509,7 +509,7 @@
    "name": "Die Jacke am Haken",
    "s": {
     "titel": "Die Jacke am Haken",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -552,7 +552,7 @@
    "name": "Rückblick",
    "s": {
     "titel": "Rückblick auf unser Gespräch",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

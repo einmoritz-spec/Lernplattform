@@ -639,7 +639,7 @@
    "name": "Fische lesen",
    "s": {
     "titel": "Fische lesen: Was verrät der Körper?",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },
@@ -709,7 +709,7 @@
    "name": "Forscherausweis und Bauteile",
    "s": {
     "titel": "Forscherausweis für unseren Fisch",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },

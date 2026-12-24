@@ -490,7 +490,7 @@
    "name": "Hörzettel A (Ankreuzen)",
    "s": {
     "titel": "Hörzettel A: Wandertag",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -524,7 +524,7 @@
    "name": "Hörzettel B (Stichwörter)",
    "s": {
     "titel": "Hörzettel B: Wandertag",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

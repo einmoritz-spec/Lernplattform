@@ -574,7 +574,7 @@
    "name": "Prüfbogen A",
    "s": {
     "titel": "Prüfbogen A: Wörter, Sätze, Zeilen",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },
@@ -641,7 +641,7 @@
    "name": "Prüfbogen B",
    "s": {
     "titel": "Prüfbogen B: Wiederholung, Bilder, Aufgaben",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "3"
    },
@@ -748,7 +748,7 @@
    "name": "Mustertexte A und B",
    "s": {
     "titel": "Zwei Texte über Bo",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },

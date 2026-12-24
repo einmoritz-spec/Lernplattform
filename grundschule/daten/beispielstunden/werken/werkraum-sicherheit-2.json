@@ -444,7 +444,7 @@
    "name": "Werkraumplan und Lösungswort",
    "s": {
     "titel": "Unser Sicherheitsplan",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "3"
    },
@@ -507,7 +507,7 @@
    "name": "Sechs Rätselkarten zum Zerschneiden",
    "s": {
     "titel": "Rätselkarten",
-    "groesse": 13,
+    "groesse": 15,
     "klasse": "3",
     "lin": "3"
    },

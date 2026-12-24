@@ -606,7 +606,7 @@
    "name": "Baumschul-Katalog",
    "s": {
     "titel": "Baumschul-Katalog",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -752,7 +752,7 @@
    "name": "Bestellzettel",
    "s": {
     "titel": "Unser Bestellzettel",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -851,7 +851,7 @@
    "name": "Auftragskarten",
    "s": {
     "titel": "Auftragskarten (zum Zerschneiden)",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

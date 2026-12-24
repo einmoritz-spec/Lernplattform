@@ -580,7 +580,7 @@
    "name": "Keine Lust",
    "s": {
     "titel": "Keine Lust",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },
@@ -623,7 +623,7 @@
    "name": "Was Ben denkt",
    "s": {
     "titel": "Was Ben denkt",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },
@@ -659,7 +659,7 @@
    "name": "Ben auf der Bank",
    "s": {
     "titel": "Ben auf der Bank",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "3"
    },

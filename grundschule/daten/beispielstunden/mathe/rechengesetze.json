@@ -496,7 +496,7 @@
    "name": "Forscherblatt: Tilo prüfen",
    "s": {
     "titel": "Hat Tilo recht?",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -549,7 +549,7 @@
    "name": "Geschickt tauschen",
    "s": {
     "titel": "Geschickt tauschen",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

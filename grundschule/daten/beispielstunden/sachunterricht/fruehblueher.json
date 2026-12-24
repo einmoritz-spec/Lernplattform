@@ -464,7 +464,7 @@
    "name": "Schau in die Zwiebel",
    "s": {
     "titel": "Schau in die Zwiebel",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
@@ -509,7 +509,7 @@
    "name": "Mein Zwiebel-Tagebuch",
    "s": {
     "titel": "Mein Zwiebel-Tagebuch",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },

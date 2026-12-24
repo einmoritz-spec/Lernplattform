@@ -567,7 +567,7 @@
    "name": "Meine Stichwortkarten",
    "s": {
     "titel": "Meine Stichwortkarten",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -601,7 +601,7 @@
    "name": "So war dein Vortrag",
    "s": {
     "titel": "So war dein Vortrag",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

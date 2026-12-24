@@ -582,7 +582,7 @@
    "name": "Montageplan Seilwinde",
    "s": {
     "titel": "Montageplan: Seilwinde mit Sperre",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -661,7 +661,7 @@
    "name": "Forscher- und Prüfblatt Sperrklinke",
    "s": {
     "titel": "Warum bleibt die Last oben?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

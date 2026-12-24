@@ -476,7 +476,7 @@
    "name": "Faltkatze A",
    "s": {
     "titel": "So faltest du die Katze",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -555,7 +555,7 @@
    "name": "Faltkatze B",
    "s": {
     "titel": "Die Katze: Bringe die Schritte in Ordnung",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

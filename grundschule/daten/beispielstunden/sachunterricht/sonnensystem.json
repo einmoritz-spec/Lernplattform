@@ -648,7 +648,7 @@
    "name": "Der Mond um die Erde",
    "s": {
     "titel": "Der Mond um die Erde",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -723,7 +723,7 @@
    "name": "Was sagen die Kinder?",
    "s": {
     "titel": "Was sagen die Kinder?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -756,7 +756,7 @@
    "name": "Mondtagebuch",
    "s": {
     "titel": "Mein Mondtagebuch",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

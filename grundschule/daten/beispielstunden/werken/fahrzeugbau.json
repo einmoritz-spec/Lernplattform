@@ -583,7 +583,7 @@
    "name": "Bauplan: Unser Flitzer",
    "s": {
     "titel": "Unser Flitzer",
-    "groesse": 15,
+    "groesse": 16,
     "klasse": "2",
     "lin": "2"
    },
@@ -657,7 +657,7 @@
    "name": "Prüfbericht zum Flitzer",
    "s": {
     "titel": "Flitzer-TÜV: Prüfbericht",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "2",
     "klasse": "2"
    },

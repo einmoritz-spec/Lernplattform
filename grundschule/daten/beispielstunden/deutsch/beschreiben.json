@@ -469,7 +469,7 @@
    "name": "Im Fundbüro",
    "s": {
     "titel": "Im Fundbüro",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },
@@ -506,7 +506,7 @@
    "name": "Meine Suchmeldung",
    "s": {
     "titel": "Meine Suchmeldung",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },

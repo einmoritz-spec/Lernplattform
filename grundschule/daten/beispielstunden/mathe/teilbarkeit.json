@@ -393,7 +393,7 @@
    "name": "Forscherblatt: Nur die letzte Ziffer?",
    "s": {
     "titel": "Nur die letzte Ziffer?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "k5",
     "klasse": "4"
    },
@@ -494,7 +494,7 @@
    "name": "Die Hundertertafel: Spalten und Muster",
    "s": {
     "titel": "Spalten auf der Hundertertafel",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "k5",
     "klasse": "4"
    },

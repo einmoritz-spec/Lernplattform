@@ -150,6 +150,15 @@ F(neuTh(pl.grobMeta?.quelle?.id) || fach === "deutsch" && neuTh(pl.grobMeta2?.qu
     const LIN = { 1: ["1"], 2: ["2"], 3: ["3", "4"], 4: ["4", "5"] }[b.klasse] || [], linOk = l => LIN.includes(String(l)) || ["k5", "k7", "0"].includes(String(l));
     for (const x of b.blaetter || []) { F(String(x.s?.klasse) === String(b.klasse), `Blatt ${x.id}: s.klasse muss „${b.klasse}“ sein`); F(linOk(x.s?.lin), `Blatt ${x.id}: s.lin „${x.s?.lin ?? "fehlt"}“ passt nicht zu Klasse ${b.klasse} (${LIN.join(" oder ")}; Karo oder „0“ gehen immer)`); if (+b.klasse > 1) F(x.s?.haus !== true && x.s?.haus !== "an" && !(x.bs || []).some(y => y.haus === "an"), `Blatt ${x.id}: Schreibhäuser nur in Klasse 1`);
       (x.bs || []).forEach((y, i) => { if (y.lin) F(linOk(y.lin), `Blatt ${x.id}, Baustein ${i + 1} (${y.typ}): lin „${y.lin}“ passt nicht zu Klasse ${b.klasse}`); }); }
+    /* Passt das Blatt zur Klasse? Schriftgröße, Satzlänge, Lese- und Schreibmenge (Richtwerte, eigene Setzung) */
+    const MASS = { 1: { gr: 16, satz: 8, wort: 45, zeil: 4 }, 2: { gr: 15, satz: 12, wort: 110, zeil: 9 }, 3: { gr: 14, satz: 16, wort: 190, zeil: 16 }, 4: { gr: 13, satz: 20, wort: 280, zeil: 22 } }[b.klasse];
+    if (MASS) for (const x of b.blaetter || []) {
+      const n = `Blatt ${x.id}`, S = [], rein = q => String(q || "").replace(/data:[^\s"]+/g, "").replace(/[*_\[\]]/g, " "); let zeilen = 0;
+      F(+(x.s?.groesse ?? 15) >= MASS.gr, `${n}: Schriftgröße ${x.s?.groesse ?? 15} ist für Klasse ${b.klasse} zu klein (mindestens ${MASS.gr})`);
+      for (const y of x.bs || []) { S.push(rein(y.anw), ...(["text", "kasten", "lesetext", "lueckentext"].includes(y.typ) ? [rein(y.titel), rein(y.text)] : [])); if (y.typ === "tabelle") for (const r of y.zellen || []) for (const q of r) S.push(rein(String(q || "").replace(/\[[^\]]*\]/g, ""))); if (["aufgabe", "linien"].includes(y.typ) && !/^(k5|k7|0)$/.test(y.lin || x.s?.lin)) zeilen += +y.z || 0; }
+      const woerter = q => q.split(/\s+/).filter(z => /\p{L}/u.test(z)).length, lang = S.flatMap(q => q.split(/[.!?:;•]+(?=\s|$)|\n/)).filter(q => woerter(q) > MASS.satz), summe = S.reduce((q, z) => q + woerter(z), 0);
+      W(!lang.length, `${n}: Satz mit mehr als ${MASS.satz} Wörtern für Klasse ${b.klasse}: ${lang.map(q => q.trim().slice(0, 60)).slice(0, 3).join(" | ")}`); W(summe <= MASS.wort, `${n}: ${summe} Wörter zu lesen, Richtwert für Klasse ${b.klasse} sind ${MASS.wort}`); W(zeilen <= MASS.zeil, `${n}: ${zeilen} Schreibzeilen, Richtwert für Klasse ${b.klasse} sind ${MASS.zeil}`);
+    }
     F(weitere || (b.blaetter || []).length >= 1, "kein Arbeitsblatt");
     /* Weitere Stunden: anderer Kern, anderer Weg als jede andere Stunde des Themas */
     if (weitere) for (const [aid, a] of Object.entries(andere || {})) {

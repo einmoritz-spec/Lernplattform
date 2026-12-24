@@ -560,7 +560,7 @@
    "name": "Formenkarten zum Ausschneiden",
    "s": {
     "titel": "Formenkarten",
-    "groesse": 16,
+    "groesse": 18,
     "kopf": {
      "name": false,
      "datum": false,
@@ -588,7 +588,7 @@
    "name": "Sortierblatt",
    "s": {
     "titel": "Wie viele Ecken?",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },
@@ -681,7 +681,7 @@
    "name": "Spannblatt Geobrett",
    "s": {
     "titel": "Spanne die Figuren",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },

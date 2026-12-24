@@ -565,8 +565,8 @@
    "name": "Die Spur am Haus",
    "s": {
     "titel": "Die Spur am Haus",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -618,7 +618,7 @@
    "name": "Spurenprotokoll",
    "s": {
     "titel": "Unser Spurenprotokoll",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -688,8 +688,8 @@
    "name": "Wer weiß Bescheid?",
    "s": {
     "titel": "Wer weiß Bescheid?",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

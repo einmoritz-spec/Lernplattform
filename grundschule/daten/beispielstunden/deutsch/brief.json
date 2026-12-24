@@ -562,7 +562,7 @@
    "name": "Wer bekommt den Brief?",
    "s": {
     "titel": "Wer bekommt den Brief?",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -646,7 +646,7 @@
    "name": "Der Umschlag",
    "s": {
     "titel": "Der Umschlag",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

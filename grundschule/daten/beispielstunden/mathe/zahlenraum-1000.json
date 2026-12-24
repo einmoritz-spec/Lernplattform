@@ -573,7 +573,7 @@
    "name": "Zahlenkärtchen zum Ausschneiden",
    "s": {
     "titel": "Zahlenkärtchen",
-    "groesse": 13,
+    "groesse": 15,
     "kopf": {
      "name": true,
      "datum": false,
@@ -608,7 +608,7 @@
    "name": "Forscherblatt: Genau 7 Teile",
    "s": {
     "titel": "Genau 7 Teile",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -695,7 +695,7 @@
    "name": "Boden: Überschriften 7 H bis 0 H",
    "s": {
     "titel": "Überschriften für die Treppe",
-    "groesse": 13,
+    "groesse": 15,
     "kopf": {
      "name": false,
      "datum": false,

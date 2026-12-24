@@ -444,7 +444,7 @@
    "name": "Wort-Detektive",
    "s": {
     "titel": "Wort-Detektive",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -493,7 +493,7 @@
    "name": "Profi-Detektive",
    "s": {
     "titel": "Profi-Detektive",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

@@ -615,8 +615,8 @@
    "name": "Was schleicht da heran?",
    "s": {
     "titel": "Was schleicht da heran?",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -625,7 +625,7 @@
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
@@ -652,7 +652,7 @@
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
@@ -682,7 +682,7 @@
      "loesung": "",
      "niveau": 0,
      "z": 1,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
@@ -690,7 +690,7 @@
      "loesung": "Lina tappte durch den dunklen Gang der alten Höhle. Irgendwo tropfte Wasser.",
      "niveau": 0,
      "z": 3,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
@@ -698,7 +698,7 @@
      "loesung": "Da! Schritte. Noch mehr Schritte. Lina lief los. Die Trolle liefen hinterher.",
      "niveau": 0,
      "z": 4,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
@@ -706,7 +706,7 @@
      "loesung": "Der Fels wackelte. Rumms! Die Tür fiel zu. Geschafft.",
      "niveau": 0,
      "z": 3,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     },
     {

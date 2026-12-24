@@ -493,7 +493,7 @@
    "name": "Zu viel bezahlt",
    "s": {
     "titel": "Zu viel bezahlt",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "k7",
     "klasse": "3"
    },
@@ -574,7 +574,7 @@
    "name": "Exit-Ticket: Welcher Weg?",
    "s": {
     "titel": "Exit-Ticket",
-    "groesse": 13,
+    "groesse": 15,
     "kopf": {
      "name": false,
      "datum": false,

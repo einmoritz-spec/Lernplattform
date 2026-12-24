@@ -675,7 +675,7 @@
    "name": "Meine Jahreskarten",
    "s": {
     "titel": "Meine Jahreskarten",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },
@@ -725,7 +725,7 @@
    "name": "Meine Zeitleiste",
    "s": {
     "titel": "Meine Zeitleiste",
-    "groesse": 15,
+    "groesse": 18,
     "format": "quer",
     "klasse": "1",
     "lin": "1"

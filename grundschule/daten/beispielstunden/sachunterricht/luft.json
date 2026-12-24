@@ -647,7 +647,8 @@
    "s": {
     "titel": "Luft braucht Platz",
     "klasse": "2",
-    "lin": "2"
+    "lin": "2",
+    "groesse": 16
    },
    "bs": [
     {

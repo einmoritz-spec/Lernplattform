@@ -531,7 +531,7 @@
    "name": "Sprünge auf der Tafel",
    "s": {
     "titel": "Sprünge auf der Tafel",
-    "groesse": 15,
+    "groesse": 16,
     "klasse": "2",
     "lin": "2"
    },
@@ -643,7 +643,7 @@
    "name": "Sprungrätsel",
    "s": {
     "titel": "Sprungrätsel",
-    "groesse": 15,
+    "groesse": 16,
     "klasse": "2",
     "lin": "2"
    },

@@ -606,7 +606,7 @@
    "name": "Forscherbogen: Welcher Schnabel passt?",
    "s": {
     "titel": "Welcher Schnabel passt?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "3"
    },
@@ -693,7 +693,7 @@
    "name": "Schnabel und Futter",
    "s": {
     "titel": "Schnabel und Futter",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },

@@ -554,7 +554,7 @@
    "name": "Im Getreidekorn",
    "s": {
     "titel": "Im Getreidekorn",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -610,7 +610,7 @@
    "name": "Testbogen: Drei Brote",
    "s": {
     "titel": "Ich teste drei Brote",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -690,7 +690,7 @@
    "name": "Vollkorn oder nur dunkel?",
    "s": {
     "titel": "Vollkorn oder nur dunkel?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

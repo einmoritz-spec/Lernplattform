@@ -555,7 +555,7 @@
    "name": "Humor",
    "s": {
     "titel": "Humor",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "3",
     "klasse": "3"
    },
@@ -605,7 +605,7 @@
    "name": "Er ist’s",
    "s": {
     "titel": "Er ist’s",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -639,7 +639,7 @@
    "name": "Rückmeldung zum Vortrag",
    "s": {
     "titel": "Rückmeldung zum Vortrag",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

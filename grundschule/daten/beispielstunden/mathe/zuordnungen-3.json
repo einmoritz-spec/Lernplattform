@@ -487,7 +487,7 @@
    "name": "Bildertabelle Hühner",
    "s": {
     "titel": "Hühner und Beine",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },
@@ -508,7 +508,7 @@
    "name": "Bildertabelle Schafe",
    "s": {
     "titel": "Schafe und Beine",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },

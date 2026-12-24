@@ -535,7 +535,7 @@
    "name": "Lesetheater: Der Apfel unter dem Baum",
    "s": {
     "titel": "Der Apfel unter dem Baum",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -617,7 +617,7 @@
    "name": "Übepass und Rückmeldung",
    "s": {
     "titel": "Mein Übepass",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

@@ -577,7 +577,7 @@
    "name": "Prüfbogen",
    "s": {
     "titel": "Prüfbogen: Drehen oder spiegeln?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "3"
    },
@@ -716,7 +716,7 @@
    "name": "Mein Windrad",
    "s": {
     "titel": "Mein Windrad",
-    "groesse": 13,
+    "groesse": 15,
     "klasse": "3",
     "lin": "3"
    },

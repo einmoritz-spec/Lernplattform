@@ -496,7 +496,7 @@
    "name": "Expertenblatt A: Tauschen (Entbündeln)",
    "s": {
     "titel": "Experten A: Tauschen",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -595,7 +595,7 @@
    "name": "Expertenblatt B: Auffüllen",
    "s": {
     "titel": "Experten B: Auffüllen",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -660,7 +660,7 @@
    "name": "Expertenblatt C: Erweitern",
    "s": {
     "titel": "Experten C: Erweitern",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

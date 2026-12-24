@@ -541,7 +541,7 @@
    "name": "Forscherblatt: Der Lineal-Hebel",
    "s": {
     "titel": "Der Lineal-Hebel",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },
@@ -658,7 +658,7 @@
    "name": "Hebel-Detektive",
    "s": {
     "titel": "Hebel-Detektive",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },

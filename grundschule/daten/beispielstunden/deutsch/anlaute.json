@@ -578,7 +578,7 @@
    "name": "Anlaut finden",
    "s": {
     "titel": "Womit fängt es an?",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
@@ -632,7 +632,7 @@
    "name": "Laute legen",
    "s": {
     "titel": "Laute legen",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },

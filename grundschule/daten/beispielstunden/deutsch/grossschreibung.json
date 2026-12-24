@@ -517,7 +517,7 @@
    "name": "Treppengedichte bauen",
    "s": {
     "titel": "Treppengedichte bauen",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -589,7 +589,7 @@
    "name": "Groß oder klein?",
    "s": {
     "titel": "Groß oder klein?",
-    "groesse": 14,
+    "groesse": 15,
     "klasse": "3",
     "lin": "3"
    },
@@ -621,7 +621,7 @@
    "name": "Testwort-Profis",
    "s": {
     "titel": "Testwort-Profis",
-    "groesse": 13,
+    "groesse": 14,
     "klasse": "3",
     "lin": "3"
    },

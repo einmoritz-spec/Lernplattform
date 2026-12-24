@@ -467,8 +467,8 @@
    "name": "Forscherbogen: Steht es oder fließt es?",
    "s": {
     "titel": "Steht es oder fließt es?",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -506,7 +506,7 @@
      "eigenSpalten": "stehend, fließend",
      "eigenItems": "Teich = 1\nBach = 2\nSee = 1\nFluss = 2\nTümpel = 1\nWeiher = 1",
      "typ": "gruppen",
-     "lin": "4"
+     "lin": "3"
     },
     {
      "anw": "Vermute: Was passiert mit dem Korken in der Rinne?",
@@ -565,8 +565,8 @@
    "name": "Leben in stehendem und fließendem Wasser",
    "s": {
     "titel": "Leben im Wasser",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

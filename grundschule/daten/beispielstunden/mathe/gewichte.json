@@ -637,7 +637,7 @@
    "name": "Unser Waagen-Forscherblatt",
    "s": {
     "titel": "Unser Waagen-Forscherblatt",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "k7",
     "klasse": "3"
    },
@@ -791,7 +791,7 @@
    "name": "Gramm und Kilogramm",
    "s": {
     "titel": "Gramm und Kilogramm",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "k7",
     "klasse": "3"
    },

@@ -521,7 +521,7 @@
    "name": "Forscherbogen: Kerze unter dem Glas",
    "s": {
     "titel": "Was braucht die Kerze zum Brennen?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -610,7 +610,7 @@
    "name": "Wie geht ein Feuer aus?",
    "s": {
     "titel": "Wie geht ein Feuer aus?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

@@ -576,7 +576,7 @@
    "name": "Von oben gesehen",
    "s": {
     "titel": "Von oben gesehen",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -596,7 +596,7 @@
    "name": "Unser Plan",
    "s": {
     "titel": "Unser Plan",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -658,7 +658,7 @@
    "name": "Welcher Plan passt?",
    "s": {
     "titel": "Welcher Plan passt?",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

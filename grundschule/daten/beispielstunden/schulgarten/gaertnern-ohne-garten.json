@@ -613,7 +613,7 @@
    "name": "Schnittbild: Meine Pflanztüte",
    "s": {
     "titel": "Meine Pflanztüte",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },
@@ -643,7 +643,7 @@
    "name": "Gießblatt: Meine Tüte",
    "s": {
     "titel": "Meine Tüte",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },

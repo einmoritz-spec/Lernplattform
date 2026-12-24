@@ -567,8 +567,8 @@
    "name": "Lichtflecken-Bogen",
    "s": {
     "titel": "Steiles und flaches Licht",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

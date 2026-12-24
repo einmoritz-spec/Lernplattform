@@ -467,7 +467,7 @@
    "name": "Rechenpost",
    "s": {
     "titel": "Rechenpost",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "k7",
     "klasse": "2"
    },
@@ -516,7 +516,7 @@
    "name": "Rechenpost mit Raster",
    "s": {
     "titel": "Rechenpost",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "k7",
     "klasse": "2"
    },

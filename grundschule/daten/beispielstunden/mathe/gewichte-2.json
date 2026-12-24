@@ -513,7 +513,7 @@
    "name": "Frachtzettel",
    "s": {
     "titel": "Frachtzettel der Tierspedition",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "k7",
     "klasse": "4"
    },
@@ -597,7 +597,7 @@
    "name": "Sonderfracht und Chefsache",
    "s": {
     "titel": "Sonderfracht und Chefsache",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "k7",
     "klasse": "4"
    },

@@ -634,7 +634,7 @@
    "name": "Gute oder schlechte Nachbarn?",
    "s": {
     "titel": "Wer darf neben die Tomate?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -804,7 +804,7 @@
    "name": "Pflanzkarten zum Ausschneiden",
    "s": {
     "titel": "Pflanzkarten",
-    "groesse": 13,
+    "groesse": 14,
     "klasse": "4",
     "lin": "4"
    },
@@ -831,7 +831,7 @@
    "name": "Unser Beetplan",
    "s": {
     "titel": "Unser Mischkulturbeet (1 m mal 1 m)",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

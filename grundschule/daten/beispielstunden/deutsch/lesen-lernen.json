@@ -584,7 +584,7 @@
    "name": "Silben lesen",
    "s": {
     "titel": "Silben lesen",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
@@ -615,7 +615,7 @@
    "name": "Sätze lesen",
    "s": {
     "titel": "Sätze lesen",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },

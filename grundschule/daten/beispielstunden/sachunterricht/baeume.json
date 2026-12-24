@@ -646,7 +646,7 @@
    "name": "Blatt-Detektive",
    "s": {
     "titel": "Blatt-Detektive",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -788,7 +788,7 @@
    "name": "Mein Baumblatt",
    "s": {
     "titel": "Mein Baumblatt",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

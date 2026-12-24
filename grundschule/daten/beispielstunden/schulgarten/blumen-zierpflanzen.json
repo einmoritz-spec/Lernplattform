@@ -668,7 +668,7 @@
    "name": "Planungsblatt: Beet und Blühkalender",
    "s": {
     "titel": "Unser Blumenbeet",
-    "groesse": 13,
+    "groesse": 14,
     "klasse": "4",
     "lin": "4"
    },
@@ -844,7 +844,7 @@
    "name": "Wer kommt wieder? Lebensdauer und Sternaufgaben",
    "s": {
     "titel": "Wer kommt wieder?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

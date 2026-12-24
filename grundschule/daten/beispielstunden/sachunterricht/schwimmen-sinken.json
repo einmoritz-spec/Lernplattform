@@ -545,8 +545,8 @@
    "name": "Warum schwimmt das Schiff?",
    "s": {
     "titel": "Warum schwimmt das Schiff?",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -570,8 +570,8 @@
    "name": "Unser Boot aus Knete",
    "s": {
     "titel": "Unser Boot aus Knete",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -591,8 +591,8 @@
    "name": "Warum schwimmt das Boot?",
    "s": {
     "titel": "Warum schwimmt das Boot?",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

@@ -550,7 +550,7 @@
    "name": "Anleitung: So filzt du eine Kugel",
    "s": {
     "titel": "Meine Filzkugel",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },
@@ -629,7 +629,7 @@
    "name": "Forscherblatt: trocken oder mit Seifenwasser",
    "s": {
     "titel": "Trocken oder nass?",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },

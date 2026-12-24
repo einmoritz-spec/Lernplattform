@@ -618,7 +618,7 @@
    "name": "Forscherblatt: Auffüllen",
    "s": {
     "titel": "Wie viele fehlen noch?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "3",
     "klasse": "3"
    },
@@ -693,7 +693,7 @@
    "name": "Übungsblatt: Auffüllen mit Sternen",
    "s": {
     "titel": "Auffüllen mit Sternen",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

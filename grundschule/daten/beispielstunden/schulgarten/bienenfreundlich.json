@@ -550,7 +550,7 @@
    "name": "Blühkalender",
    "s": {
     "titel": "Unser Blühkalender",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -718,7 +718,7 @@
    "name": "Bienen-Profis",
    "s": {
     "titel": "Bienen-Profis",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

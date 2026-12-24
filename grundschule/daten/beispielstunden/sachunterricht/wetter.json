@@ -581,7 +581,7 @@
    "name": "Wie warm ist es?",
    "s": {
     "titel": "Wie warm ist es?",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -627,7 +627,7 @@
    "name": "Sonne oder Schatten?",
    "s": {
     "titel": "Sonne oder Schatten?",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

@@ -486,8 +486,8 @@
    "name": "Waffelstand: Preistabelle",
    "s": {
     "titel": "Am Waffelstand",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -598,8 +598,8 @@
    "name": "Weiterrechnen",
    "s": {
     "titel": "Weiterrechnen",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

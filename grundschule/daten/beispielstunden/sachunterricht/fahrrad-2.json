@@ -586,7 +586,7 @@
    "name": "Prüfbericht",
    "s": {
     "titel": "Prüfbericht der Fahrrad-Prüfstelle",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },
@@ -687,7 +687,7 @@
    "name": "Mein Prüfurteil",
    "s": {
     "titel": "Mein Prüfurteil",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },

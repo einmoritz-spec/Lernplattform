@@ -549,7 +549,7 @@
    "name": "Streifenvorlage zum Ausfüllen",
    "s": {
     "titel": "Meine Malmaschine",
-    "groesse": 13,
+    "groesse": 14,
     "klasse": "4",
     "lin": "4"
    },
@@ -577,7 +577,7 @@
    "name": "Fertige Streifen (Hilfe und Lösung)",
    "s": {
     "titel": "Fertige Streifen",
-    "groesse": 13,
+    "groesse": 14,
     "kopf": {
      "name": false,
      "datum": false,
@@ -611,7 +611,7 @@
    "name": "Malmaschine: rechnen und erklären",
    "s": {
     "titel": "So rechnet die Malmaschine",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

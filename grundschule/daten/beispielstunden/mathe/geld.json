@@ -509,7 +509,7 @@
    "name": "Immer 7 Euro",
    "s": {
     "titel": "Immer 7 Euro",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
@@ -598,7 +598,7 @@
    "name": "Wie viel ist es?",
    "s": {
     "titel": "Wie viel ist es?",
-    "groesse": 16,
+    "groesse": 17,
     "lin": "1",
     "klasse": "1"
    },

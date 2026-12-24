@@ -655,7 +655,7 @@
    "name": "Zeitstrahl: hell mit und ohne Sommerzeit",
    "s": {
     "titel": "Wann ist es hell?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -692,7 +692,7 @@
    "name": "Meine Meinung zur Zeitumstellung",
    "s": {
     "titel": "Meine Meinung zur Zeitumstellung",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

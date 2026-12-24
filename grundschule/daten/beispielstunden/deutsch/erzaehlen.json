@@ -592,7 +592,7 @@
    "name": "Erzählkarten: Figuren, Orte, Dinge",
    "s": {
     "titel": "Erzählkarten zum Ausschneiden",
-    "groesse": 15,
+    "groesse": 16,
     "kopf": {
      "name": false,
      "datum": false,
@@ -693,7 +693,7 @@
    "name": "Zuhörerkarte",
    "s": {
     "titel": "Meine Zuhörerkarte",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

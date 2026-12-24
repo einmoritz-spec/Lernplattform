@@ -615,7 +615,7 @@
    "name": "Forscherbogen Basilikum",
    "s": {
     "titel": "Schneiden oder lassen?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -661,7 +661,7 @@
    "name": "Planen wie Forscher",
    "s": {
     "titel": "Planen wie Forscher",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -740,7 +740,7 @@
    "name": "Unser Versuchstagebuch",
    "s": {
     "titel": "Unser Versuchstagebuch",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

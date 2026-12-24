@@ -698,7 +698,7 @@
    "name": "Spurenkarte",
    "s": {
     "titel": "Welche Spur?",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },
@@ -727,7 +727,7 @@
    "name": "Mein Plan",
    "s": {
     "titel": "Mein Plan",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },

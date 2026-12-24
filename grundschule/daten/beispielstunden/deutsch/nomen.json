@@ -576,7 +576,7 @@
    "name": "Nomen-Detektive",
    "s": {
     "titel": "Nomen-Detektive",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -752,7 +752,7 @@
    "name": "Nomen-Profis",
    "s": {
     "titel": "Nomen-Profis",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

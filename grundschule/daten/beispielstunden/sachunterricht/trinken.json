@@ -531,7 +531,7 @@
    "name": "Forscherbogen: Zitronenglas",
    "s": {
     "titel": "Schmeckst du den Zucker?",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -562,7 +562,7 @@
    "name": "So viele Zuckerwürfel",
    "s": {
     "titel": "So viele Zuckerwürfel",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

@@ -556,7 +556,7 @@
    "name": "Forscherblatt: Lämpchen und Batterie",
    "s": {
     "titel": "Wie leuchtet das Lämpchen?",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -618,7 +618,7 @@
    "name": "Leuchtet die Lampe?",
    "s": {
     "titel": "Leuchtet die Lampe?",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

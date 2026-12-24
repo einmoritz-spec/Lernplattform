@@ -559,7 +559,7 @@
    "name": "Forscherblatt: Unsere Würfelnetze",
    "s": {
     "titel": "Unsere Würfelnetze",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "k7",
     "klasse": "3"
    },
@@ -601,7 +601,7 @@
    "name": "Würfelnetz oder nicht?",
    "s": {
     "titel": "Würfelnetz oder nicht?",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "k7",
     "klasse": "3"
    },

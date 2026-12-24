@@ -530,7 +530,7 @@
    "name": "Nagelprofi",
    "s": {
     "titel": "Nagelprofi: Welcher Nagel passt?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "3"
    },
@@ -586,7 +586,7 @@
    "name": "Mein Untersetzer",
    "s": {
     "titel": "Mein Untersetzer",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "3"
    },

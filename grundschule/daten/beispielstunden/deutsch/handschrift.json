@@ -439,7 +439,7 @@
    "name": "Wo hebst du den Stift?",
    "s": {
     "titel": "Wo hebst du den Stift?",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -468,7 +468,7 @@
    "name": "Schau auf deine Schrift",
    "s": {
     "titel": "Schau auf deine Schrift",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -488,7 +488,7 @@
      "loesung": "Zum Beispiel: Ja, nur das k ist undeutlich.",
      "niveau": 3,
      "z": 2,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     }
    ]

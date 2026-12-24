@@ -517,7 +517,7 @@
    "name": "Testblatt Brücken",
    "s": {
     "titel": "Welche Brücke trägt am meisten?",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -588,7 +588,7 @@
    "name": "Unsere beste Brücke",
    "s": {
     "titel": "Unsere beste Brücke",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

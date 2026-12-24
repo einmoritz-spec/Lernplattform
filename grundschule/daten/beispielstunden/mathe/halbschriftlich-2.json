@@ -464,7 +464,7 @@
    "name": "Befundbogen",
    "s": {
     "titel": "Befund: Patient Tarek",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -530,7 +530,7 @@
    "name": "Patientenfelder (Basis)",
    "s": {
     "titel": "Patientenfelder",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

@@ -548,7 +548,7 @@
    "name": "Planungsunterlagen: Namensaufsteller",
    "s": {
     "titel": "Mein Namensaufsteller: die Planungsunterlagen",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },
@@ -636,7 +636,7 @@
    "name": "Mein Arbeitsablaufplan",
    "s": {
     "titel": "Mein Arbeitsablaufplan",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },

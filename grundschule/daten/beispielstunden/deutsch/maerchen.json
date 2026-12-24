@@ -593,7 +593,7 @@
    "name": "Rumpelstilzchen: Was passiert wann?",
    "s": {
     "titel": "Rumpelstilzchen",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -628,7 +628,7 @@
    "name": "Märchenzeichen finden",
    "s": {
     "titel": "Märchenzeichen finden",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -687,7 +687,7 @@
    "name": "Märchen oder nicht?",
    "s": {
     "titel": "Märchen oder nicht?",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

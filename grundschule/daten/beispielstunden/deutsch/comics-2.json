@@ -628,7 +628,7 @@
    "name": "Comic A: Der Kuchen",
    "s": {
     "titel": "Comic A: Der Kuchen",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -699,7 +699,7 @@
    "name": "Comic B: Der Drachen",
    "s": {
     "titel": "Comic B: Der Drachen",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

@@ -497,7 +497,7 @@
    "name": "Forscherbogen: Wo wohnt welches s?",
    "s": {
     "titel": "Wo wohnt welches s?",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },
@@ -571,7 +571,7 @@
    "name": "Garten-Sätze",
    "s": {
     "titel": "Garten-Sätze",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "4",
     "klasse": "3"
    },

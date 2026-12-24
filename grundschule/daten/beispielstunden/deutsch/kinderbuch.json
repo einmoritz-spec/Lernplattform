@@ -543,7 +543,7 @@
    "name": "Buch-Steckbrief",
    "s": {
     "titel": "Mein Buch",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -575,7 +575,7 @@
    "name": "Meine Lesekiste",
    "s": {
     "titel": "Drei Dinge aus meinem Buch",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -644,7 +644,7 @@
    "name": "Vorstellen und zuhören",
    "s": {
     "titel": "Vorstellen und zuhören",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

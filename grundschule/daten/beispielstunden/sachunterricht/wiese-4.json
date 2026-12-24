@@ -744,7 +744,7 @@
    "name": "Pflegeplan",
    "s": {
     "titel": "Unser Pflegeplan für die Schulwiese",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -896,7 +896,7 @@
    "name": "Empfehlungsbrief",
    "s": {
     "titel": "Brief an die Schulleitung",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

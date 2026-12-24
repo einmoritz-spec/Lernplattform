@@ -515,7 +515,7 @@
    "name": "Faltanleitung mit drei Faltungen",
    "s": {
     "titel": "Unsere Faltanleitung (3 Faltungen)",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -553,7 +553,7 @@
    "name": "Faltanleitung mit bis zu fünf Faltungen",
    "s": {
     "titel": "Unsere Faltanleitung (bis 5 Faltungen)",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

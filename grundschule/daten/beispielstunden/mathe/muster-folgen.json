@@ -525,7 +525,7 @@
    "name": "Muster weitermalen",
    "s": {
     "titel": "Muster weitermalen",
-    "groesse": 16,
+    "groesse": 18,
     "kopf": {
      "name": true,
      "datum": false,
@@ -751,7 +751,7 @@
    "name": "Knobelleine: Streifen",
    "s": {
     "titel": "Meine Knobelleine",
-    "groesse": 16,
+    "groesse": 18,
     "kopf": {
      "name": false,
      "datum": false,
