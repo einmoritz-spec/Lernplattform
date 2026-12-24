@@ -47,6 +47,14 @@ Auf einem gesperrten Gerät brauchen „Ganze Lernplattform“ und das Ausschalt
 - **Neue Belegungen** (z. B. Mathe-Zeichen) in `tastatur-belegung.js`. Plan und Entscheidungen: `gemeinsam/plan/TASTATUR_PLAN.md`.
 - **Prüfen:** `python3 gemeinsam/tools/tastatur_pruefen.py` (Playwright mit Touch, Handy/Tablet hoch/quer, Bilder in `/tmp/tastatur`).
 
+## Zurück
+
+`gemeinsam/zurueck.js` (Zurück-Taste, Android-Geste, Browser-Pfeil, Esc): schließt erst, was offen ist. Danach
+- **Grundschule:** dorthin, wo man herkam (Planung → Arbeitsblatt → Planung), an die alte Stelle der Seite. Reiterwechsel, Weiterleitungen und der Wechsel von Blatt zu Blatt zählen nicht als Schritt. Nur nach einem Einstieg mitten in der App (Link, Lesezeichen) eine Ebene höher (`ebeneHoeher` in `grundschule/js/app.js`).
+- **Mathe, Englisch:** eine Ebene höher (`LP_ZURUECK.eltern`).
+
+Neue Reiterleisten außerhalb von `#reiter`, `#unterleiste` und `#leiste`: `Portal.zuReiter(adresse)`. Seiten, die beim Laden warten: `const da = nochDa()` davor, `if (!da()) return` danach. Prüfen: `node grundschule/tools/test/zurueck_test.js` (Server auf 8765).
+
 ## Als App installieren
 
 Jedes Fach hat ein eigenes Manifest (`englisch/manifest.webmanifest`, `mathe/…`, `grundschule/…`) mit eigenem Namen und Logo – wer Englisch installiert, bekommt das Englisch-Symbol. Der Bereich (`scope`) bleibt die ganze Lernplattform, damit der Fachwechsel in der App bleibt. Die Startseite behält das Lernplattform-Manifest. Symbole als PNG (192, 512, maskable 512, 180 für iPhone/iPad) erzeugt `python3 gemeinsam/tools/app_symbole.py`.

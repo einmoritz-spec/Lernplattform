@@ -429,13 +429,14 @@ function entferne(id) { const i = idx(id); if (i < 0) return; if (doc.bs[i].fest
 /* ---------- Grundgerüst ---------- */
 async function zeige(a, teil) {
   app = a;
+  const flaeche = app.haupt(), weggegangen = () => !flaeche.isConnected;   // lädt noch, während schon eine andere Seite offen ist
   await ABSpeicher.init();
-  await AB.schriftenLaden();
+  await AB.schriftenLaden(); if (weggegangen()) return;
   geteilt = false; dateiSeite = null;
   // direkt ein neues, leeres Blatt (von der Startseite)
   if (teil?.[0] === "neu" && teil[1]) {
     const n = ABSpeicher.leer("Arbeitsblatt " + (ABSpeicher.liste().length + 1)); klasseVorschlagen(n, true);
-    const d = await ABSpeicher.neu(n); wahl = null; history.replaceState(null, "", "#/arbeitsblatt/" + d.id); teil = [d.id];
+    const d = await ABSpeicher.neu(n); wahl = null; if (weggegangen()) return; history.replaceState(null, "", "#/arbeitsblatt/" + d.id); teil = [d.id];
   }
   /* von der Startseite: „#/arbeitsblatt/bausteine“ öffnet das aktuelle Blatt mit dem Baustein-Browser, „#/arbeitsblatt/<id>/drucken“ das Blatt mit „Drucken“ */
   let browserNach = false;
@@ -447,6 +448,7 @@ async function zeige(a, teil) {
   doc = ABSpeicher.aktuell();
   migrieren(doc);
   try { await AB.sprachenBereit(doc); } catch (err) { console.error(err); }
+  if (weggegangen()) return;
   if (!geteilt && !dateiSeite) { doc.geoeffnet = Date.now(); ABSpeicher.speichere(doc); }
   if (wahl && !doc.bs.find(b => b.id === wahl)) wahl = null;
   document.body.classList.toggle("ab-geteilt", geteilt);
@@ -5763,6 +5765,7 @@ function tasten(e) {
   if (strg && e.key.toLowerCase() === "p") { e.preventDefault(); e.stopImmediatePropagation(); drucken("blatt"); return; }
   if (geteilt) return;
   if (dateiSeite === "blaetter" && blaetterTaste?.(e)) { e.preventDefault(); e.stopImmediatePropagation(); return; }
+  if (dateiSeite && e.key === "Escape" && window.LP_ZURUECK?.aktiv && /^#\/arbeitsblatt\/(alle|neu)/.test(location.hash)) return; // Zurück auf „Meine Blätter“: die Übersicht ist die Seite, also dorthin, wo man herkam
   if (dateiSeite) { if (e.key === "Escape" && !imFeld) { e.preventDefault(); e.stopImmediatePropagation(); dateiZu(); } return; }
   if (strg && !imFeld && (e.key.toLowerCase() === "z" && !e.shiftKey)) { e.preventDefault(); e.stopImmediatePropagation(); rueck(); return; }
   if (strg && !imFeld && (e.key.toLowerCase() === "y" || (e.key.toLowerCase() === "z" && e.shiftKey))) { e.preventDefault(); e.stopImmediatePropagation(); vor(); return; }
