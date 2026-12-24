@@ -85,11 +85,13 @@ window.PlanKarten = (() => {
   let stift;
   function schrift(k, seite) {
     const gr = GF[k.gr] ? k.gr : "mittel", [W, H, max, min] = GF[gr], c = stift ||= document.createElement("canvas").getContext("2d"), pt = .3528;
-    const l = (k.liste || []).filter(x => x[seite]).map(x => { const bild = seite === "v" && x.bild; return { t: String(x[seite]).split("\n").map(z => z.split(/\s+/)), w: gr === "streifen" && bild ? W - 34 : W, h: bild && gr !== "streifen" ? H * .5 : H }; });
-    const geht = g => l.every(({ t, w, h }) => { c.font = `700 ${g}px Nunito, sans-serif`; const b = x => c.measureText(x).width * pt; let n = 0;
+    const l = (k.liste || []).filter(x => x[seite]).map(x => { const bild = seite === "v" && x.bild; return { t: String(x[seite]).split("\n").map(z => z.split(/\s+/)), w: gr === "streifen" && bild ? W - 34 : W, h: H, bild: bild && gr !== "streifen" }; });
+    const geht = (g, anteil) => l.every(({ t, w, h, bild }) => { c.font = `700 ${g}px Nunito, sans-serif`; const b = x => c.measureText(x).width * pt; let n = 0;
       for (const z of t) { n++; let akt = ""; for (const wo of z) { if (b(wo) > w) return false; const neu = akt ? akt + " " + wo : wo; if (b(neu) > w) { n++; akt = wo; } else akt = neu; } }
-      return n * g * pt * 1.3 <= h; });
-    for (let g = max; g >= min; g--) if (geht(g)) return { g, passt: true };
+      return n * g * pt * 1.3 <= (bild ? h * anteil : h); });
+    // Mit Bild: erst dem Bild knapp zwei Drittel lassen, solange die Schrift gut lesbar bleibt, sonst halb und halb
+    for (let g = max; g >= min * 1.6; g--) if (geht(g, .36)) return { g, passt: true };
+    for (let g = max; g >= min; g--) if (geht(g, .5)) return { g, passt: true };
     return { g: min, passt: false };
   }
 
