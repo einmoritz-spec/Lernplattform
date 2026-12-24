@@ -113,17 +113,17 @@
     "kinder": "Stehen auf und machen jede Bewegung mit.\nSchauen das Foto an und sprechen den Namen nach, zum Beispiel „Wasserkuppe“.\nNennen: „Berg“, „Bäume“, „Wasser“, „Häuser“.",
     "medien": [
      {
-      "typ": "karten",
-      "ref": "k1",
-      "name": "Pits Flug über Hessen"
-     },
-     {
       "typ": "frei",
       "name": "sechs Fotos A4"
      },
      {
       "typ": "frei",
       "name": "Vogelfigur"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pits Flug"
      }
     ],
     "kommentar": "Jeder Ort bekommt eine Bewegung und ein Bild. So merken sich Kinder Namen, die sie noch nicht lesen können."
@@ -184,16 +184,17 @@
     "tz": [
      3
     ],
-    "lehrer": "Hat vorher mit einem Seil Hessen groß auf den Boden gelegt und sechs Klebezettel 1 bis 6 hineingeklebt.\nZeigt die Zeichen: zu viert, holen, bauen.\nGibt jeder Gruppe eine Stationskarte, ein Foto und ihre Kiste.\nGeht herum und fragt: „Was baust du? Woran sieht man den Berg?“\nGibt das Ruhezeichen 2 Minuten vor Schluss.",
+    "lehrer": "Hat vorher mit einem Seil Hessen groß auf den Boden gelegt und sechs Klebezettel 1 bis 6 hineingeklebt.\nZeigt die Zeichen: zu viert, holen, bauen.\nGibt jeder Gruppe eine Stationskarte, ein Foto und ihre Kiste.\nSagt den Gruppen 3 und 6 gemeinsam: „Der Fluss fließt an der Stadt vorbei. Sprecht euch ab, wo er läuft.“\nGeht herum und fragt: „Was baust du? Woran sieht man den Berg?“\nGibt das Ruhezeichen 2 Minuten vor Schluss.",
     "kinder": "Gehen zu viert zu ihrer Nummer.\nLegen Tücher und bauen mit Klötzen nach dem Foto.\nSprechen dabei: „Ich baue den Berg höher“, „Hier fließt der Main durch die Stadt“.\nWer fertig ist, übt für die Gruppe die Bewegung und den Satz.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Seil"
+      "name": "Seil, sechs Gruppenkisten, sechs Fotos A4"
      },
      {
-      "typ": "frei",
-      "name": "sechs Gruppenkisten"
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
      },
      {
       "typ": "karten",
@@ -204,15 +205,6 @@
       "typ": "karten",
       "ref": "k3",
       "name": "Zeichenkarten zum Auftrag"
-     },
-     {
-      "typ": "frei",
-      "name": "sechs Fotos A4"
-     },
-     {
-      "typ": "werkz",
-      "ref": "timer",
-      "name": "Timer"
      }
     ],
     "kommentar": "Die Kinder machen aus sechs einzelnen Bildern ein gemeinsames Land. Feste Kisten verhindern Streit und langes Suchen.",
@@ -236,7 +228,7 @@
      },
      {
       "n": "Gruppe 3: Main",
-      "t": "Legt die blauen Bänder als langen Fluss quer durch den Platz der Stadt."
+      "t": "Legt die blauen Bänder als langen Fluss. Er fließt an der Stadt Frankfurt vorbei."
      },
      {
       "n": "Gruppe 4: Edersee",
@@ -306,24 +298,20 @@
      1,
      4
     ],
-    "lehrer": "Sagt: „Stell dich zu deinem Lieblingsplatz. Mach dort seine Bewegung.“\nFragt drei bis vier Kinder: „Warum dieser Platz?“\nLässt mit dem Daumen oder mit einem Smiley zeigen: „Ich kann sagen, was es in Hessen gibt.“",
-    "kinder": "Gehen leise zu einem Platz und machen die Bewegung.\nErzählen freiwillig: „Weil ich gern Äpfel esse.“\nZeigen mit dem Daumen.",
+    "lehrer": "Sagt: „Stell dich außen ans Seil, ganz nah an deinen Lieblingsplatz. Mach seine Bewegung.“\nFragt drei bis vier Kinder: „Warum dieser Platz?“\nLässt mit dem Daumen zeigen: „Ich kann sagen, was es in Hessen gibt.“",
+    "kinder": "Gehen leise an den Rand und machen die Bewegung.\nErzählen freiwillig: „Weil ich gern Äpfel esse.“\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
       "name": "Bodenbild"
-     },
-     {
-      "typ": "frei",
-      "name": "Smiley-Karten"
      }
     ],
     "kommentar": "Die eigene Wahl verknüpft Ort und Vorliebe. Niemand muss erzählen, ob es dort schon einmal war."
    }
   ],
-  "material": "Vogelfigur, 1 langes Seil (mindestens 10 m), 6 Klebezettel mit den Zahlen 1 bis 6, 6 Fotos A4 (Wasserkuppe, Wald, Main, Edersee, Apfelwiese, Frankfurt), Smiley-Karten, Timer\nKiste 1: 1 braunes Tuch, etwa 20 Bauklötze. Kiste 2: 1 grünes Tuch, 8 Papprollen. Kiste 3: 4 blaue Bänder oder Schals. Kiste 4: 1 blaues Tuch, 4 gefaltete Papierboote. Kiste 5: 1 grünes Tuch, 4 Papprollen, 20 rote Plättchen. Kiste 6: etwa 40 Bauklötze, 1 Papierflieger",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: In Hessen gibt es Berge, viel Wald, Flüsse, Seen, Obstwiesen und große Städte. Karte, Himmelsrichtungen und Zahlen bleiben weg.\n– Die Lage auf dem Boden ist nur grob: Wasserkuppe rechts (Osten), Edersee oben links, Wetterau in der Mitte, Frankfurt darunter, der Main läuft quer durch Frankfurt, der Wald links.\nDifferenzierung\n– Basis: Bewegung und Foto zuordnen, Satzanfang, Partnerkind als Vorbild.\n– Erweitert: Landschaftswort und Name nennen, eigene Zutat beim Bauen.\n– Kinder, die aus anderen Gegenden zugezogen sind, dürfen einen Ort von dort nennen und zeigen, ob es ein Berg, See oder eine Stadt ist.\nSchnelle Gruppen\n– Sie üben ihren Satz und bauen Pit einen Landeplatz.\nWenn die Zeit knapp wird\n– Im Rundflug spricht je Gruppe nur ein Kind, die Reflexion beginnt sofort im Stehen.",
-  "sachanalyse": "Berge und Wald\n– Die Rhön ist eines der Mittelgebirge Hessens, dort liegt mit der Wasserkuppe (950 m) sein höchster Gipfel [[tihe20]]\n– Hessen hat sehr viel Wald: 42 Prozent des Landes sind bewaldet [[hesist 46–47]]\n– Auch Taunus und Vogelsberg sind hessische Mittelgebirge [[tihe20]]\nWasser\n– Der Edersee zählt zu den Besonderheiten der hessischen Landschaft [[tihe20]]\n– Main, Rhein, Fulda und Lahn sind Flüsse in Hessen [[tihe20]]\nObstwiesen und Stadt\n– In der Wetterau wachsen auf großen Obstwiesen Äpfel, aus denen Saft und Mus werden [[khp26]]\n– Unter den Städten Hessens hat Frankfurt am Main die meisten Einwohner [[hlt24]]\n– Am Frankfurter Flughafen arbeiten rund 81 000 Menschen, mehr als an jeder anderen Arbeitsstätte in Deutschland [[hesist 16–17]]\nWas Kinder mitbringen\n– Viele Kinder kennen einzelne Ausflugsziele, ohne zu wissen, wie diese zueinander liegen [[adaerde18 224]]",
+  "material": "1 Vogelfigur, 1 Seil (mindestens 10 m), 6 Klebezettel mit 1 bis 6, 6 Fotos A4 (Wasserkuppe, Wald, Main, Edersee, Apfelwiese, Frankfurt), 2 Reifen, Timer\nKiste 1: 1 braunes Tuch, etwa 20 Bauklötze. Kiste 2: 1 grünes Tuch, 8 Papprollen. Kiste 3: 4 blaue Bänder. Kiste 4: 1 blaues Tuch, 4 gefaltete Papierboote. Kiste 5: 1 grünes Tuch, 4 Papprollen, 20 rote Plättchen. Kiste 6: etwa 40 Bauklötze, 1 Papierflieger",
+  "notizen": "Plan B\n– Ist kein freier Boden da, bauen die Gruppen auf Tischen, die zur Form von Hessen zusammengeschoben sind.\nErwartete Ergebnisse\n– Berg, Wald, Fluss, See, Apfelwiese und große Stadt stehen ungefähr an ihrem Platz: Wasserkuppe rechts (Osten), Edersee oben links, Wetterau in der Mitte, Frankfurt darunter, der Main läuft an Frankfurt vorbei, der Wald links.\nSicherheit\n– Seil flach legen, nur gehen, Bauklötze nicht werfen.\nOrganisation\n– Zugezogene Kinder dürfen einen Ort von früher nennen und zeigen, ob es ein Berg, See oder eine Stadt ist.\n– Schnelle Gruppen bauen Pit einen Landeplatz.\n– Wird die Zeit knapp, spricht im Rundflug je Gruppe nur ein Kind.",
+  "sachanalyse": "Berge und Wald\n– Höchster Berg Hessens ist die Wasserkuppe (950 m) im Mittelgebirge Rhön [[tihe20]]\n– Hessen hat sehr viel Wald: 42 Prozent des Landes sind bewaldet [[hesist 46–47]]\n– Auch Taunus und Vogelsberg sind hessische Mittelgebirge [[tihe20]]\nWasser\n– Der Edersee zählt zu den Besonderheiten der hessischen Landschaft [[tihe20]]\n– Main, Rhein, Fulda und Lahn sind Flüsse in Hessen [[tihe20]]\nObstwiesen und Stadt\n– In der Wetterau wachsen auf großen Obstwiesen Äpfel, aus denen Saft und Mus werden [[khp26]]\n– Unter den Städten Hessens hat Frankfurt am Main die meisten Einwohner [[hlt24]]\n– Am Frankfurter Flughafen arbeiten rund 81 000 Menschen, mehr als an jeder anderen Arbeitsstätte in Deutschland [[hesist 16–17]]\nWas Kinder mitbringen\n– Viele Kinder kennen einzelne Ausflugsziele, ohne zu wissen, wie diese zueinander liegen [[adaerde18 224]]",
   "lernvoraussetzungen": "Die Kinder kennen Wörter wie Berg, Wald, Wasser und Stadt aus dem Alltag. Lesen ist nicht nötig, Bewegungsspiele und das Bauen zu viert sind bekannt.",
   "lv": {
    "vw": [
@@ -412,7 +400,7 @@
     "id": "k1",
     "name": "Pits Flug über Hessen",
     "art": "text",
-    "text": "Text zum Vorlesen (nach jedem Abschnitt Bewegung vormachen und gemeinsam 5 Mal ausführen)\nDas ist Pit, ein kleiner Vogel. Heute fliegt Pit über unser Bundesland. Es heißt Hessen.\n1 Pit sieht einen hohen Berg. Er heißt Wasserkuppe. Er ist der höchste Berg in Hessen. Wir klettern hinauf.\n2 Pit sieht viele, viele Bäume. In Hessen gibt es viel Wald. Wir stehen still wie Bäume.\n3 Pit sieht einen Fluss. Er heißt Main. Er fließt und fließt. Unsere Arme machen Wellen.\n4 Pit sieht einen großen See. Er heißt Edersee. Wir paddeln.\n5 Pit sieht Wiesen mit Apfelbäumen. Hier ist die Wetterau. Wir pflücken Äpfel.\n6 Pit sieht eine sehr große Stadt mit hohen Häusern. Sie heißt Frankfurt. Hier starten viele Flugzeuge. Wir fliegen mit ausgestreckten Armen und werden dann groß auf den Zehenspitzen.\nJetzt ruht Pit sich aus."
+    "text": "Text zum Vorlesen (nach jedem Abschnitt Bewegung vormachen und gemeinsam 5 Mal ausführen)\nDas ist Pit, ein kleiner Vogel. Heute fliegt Pit über unser Bundesland. Es heißt Hessen.\n1 Pit sieht einen hohen Berg. Er heißt Wasserkuppe. Er ist der höchste Berg in Hessen. Wir klettern hinauf.\n2 Pit sieht viele, viele Bäume. In Hessen gibt es viel Wald. Wir stehen still wie Bäume.\n3 Pit sieht einen Fluss. Er heißt Main. Er fließt und fließt. Unsere Arme machen Wellen.\n4 Pit sieht einen großen See. Er heißt Edersee. Wir paddeln.\n5 Pit sieht Wiesen mit Apfelbäumen. Hier ist die Wetterau. Wir pflücken Äpfel.\n6 Pit sieht eine sehr große Stadt mit hohen Häusern. Sie heißt Frankfurt. Hier starten viele Flugzeuge. Wir fliegen mit ausgestreckten Armen und werden dann groß auf den Zehenspitzen.\nJetzt ruht Pit sich aus.\n\nDie Bewegungen: Berg klettern, Wald still als Baum stehen, Fluss Wellen mit den Armen, See paddeln, Wetterau Äpfel pflücken, Frankfurt wie ein Flugzeug fliegen und dann groß werden."
    },
    {
     "id": "k2",
@@ -423,34 +411,34 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "1 Wasserkuppe: klettern",
+      "v": "1 Berg",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 56L24 14l12 24 8-12 16 30z'/><path d='M18 27l6 5 6-5'/></svg>"
      },
      {
-      "v": "2 Wald: Baum sein",
+      "v": "2 Wald",
       "r": "",
       "bild": "bilder/sachunterricht/wald.svg"
      },
      {
-      "v": "3 Fluss Main: Wellen",
+      "v": "3 Fluss",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 20q9-9 18 0t18 0 16 0'/><path d='M6 34q9-9 18 0t18 0 16 0'/><path d='M6 48q9-9 18 0t18 0 16 0'/></svg>"
      },
      {
-      "v": "4 Edersee: paddeln",
+      "v": "4 See",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 34h24l-6 10H26z'/><path d='M32 34V10l14 18H32'/><path d='M4 50q7-7 14 0t14 0 14 0 14 0'/><path d='M4 59q7-7 14 0t14 0 14 0 14 0'/></svg>"
      },
      {
-      "v": "5 Wetterau: Äpfel pflücken",
+      "v": "5 Äpfel",
       "r": "",
       "bild": "bilder/sachunterricht/obst-gemuese/zeichnungen/apfel.webp"
      },
      {
-      "v": "6 Frankfurt: groß werden",
+      "v": "6 Stadt",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 58h56M8 58V24h14v34M26 58V8h14v50M44 58V30h12v28M13 32h4M13 42h4M31 18h4M31 28h4M31 38h4M48 40h4'/></svg>"
      }
     ]
    },
@@ -483,8 +471,71 @@
       "bild": "zeichen:aufraeumen"
      }
     ]
+   },
+   {
+    "id": "k4",
+    "name": "Zeichen für die Reifen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "gewachsen",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "gebaut",
+      "r": "",
+      "bild": "zeichen:haus"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gewachsen oder gebaut?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Legt zwei Reifen hin: in den einen ein Blatt, in den anderen ein Haus. Fragt zu jedem Foto: „War das schon von selbst da, oder haben Menschen es gemacht?“\nFragt beim Apfelfoto: „Wer hat die Bäume in die Reihe gepflanzt?“",
+   "kinder": "Legen die sechs Fotos nacheinander in einen Reifen und sagen einen Satz: „Den Berg hat niemand gebaut.“\nStreiten beim Apfelbaum: „Bäume wachsen, aber Menschen haben sie gepflanzt.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "sechs Fotos A4, 2 Reifen"
+    },
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Zeichen für die Reifen"
+    }
+   ],
+   "kommentar": "Die Kinder ordnen die sechs Orte nach einem neuen Merkmal und merken, dass es Mischfälle gibt. Lohnt sich, wenn die Gruppen schnell gebaut haben."
+  },
+  "dida": {
+   "exemplar": "Berg, Wald, Fluss, See, Obstwiese und große Stadt sind sechs Grundformen, die es in vielen Gegenden gibt. An den hessischen Beispielen lernen die Kinder, dass ein Land aus verschiedenartigen Orten besteht und jeder Ort einen Namen haben kann.",
+   "gegenwart": "Erstklässler kennen Wald, Wasser und Hochhäuser aus Spaziergängen, Fahrten und Bilderbüchern. Manche waren am Edersee oder haben in Frankfurt Flugzeuge gesehen. Dass diese Orte zu einem gemeinsamen Land gehören, ist den meisten neu.",
+   "zukunft": "Aus den sechs Bildern auf dem Boden wird später die Karte mit Zeichen für Berge, Flüsse und Städte. Das Wort Hessen und die Landschaftswörter sind die Grundlage, wenn in Klasse 3 und 4 Lage und Richtungen dazukommen.",
+   "struktur": "Die Landschaftsform bestimmt, was man dort tun und sehen kann: auf den Berg steigen, auf dem See fahren, in der Stadt zwischen Häusern gehen. Die Orte liegen nebeneinander in einem Land, der Umriss aus Seil fasst sie zusammen.",
+   "zugang": "Der Vogel Pit gibt dem Kennenlernen eine Reise, die man mitspielen kann. Bewegung und Foto halten jeden Namen fest, ohne dass ein Kind lesen muss.",
+   "reduktion": "Aus Hessen werden sechs Orte ausgewählt. Grenzen, Himmelsrichtungen, Zahlen und die übrigen Gebirge bleiben weg. Der Seilumriss und die Lage der Gruppen sind nur grob; wichtig ist, dass die Orte verschieden sind und zusammen ein Land bilden.",
+   "bildung": "Die Kinder erfahren, dass die Gegend, in der sie leben, aus unterschiedlichen Orten besteht, die man benennen und unterscheiden kann. Sie erleben, dass ihr Stück Bau für das gemeinsame Bild gebraucht wird.",
+   "lernaufgabe": "„Baut euren Ort so auf den Boden, dass die anderen ihn erkennen.“ Die Gruppe muss entscheiden, was den Berg zum Berg und die Stadt zur Stadt macht, und das mit Tuch und Klötzen zeigen.",
+   "methodik": "Zuerst hören und bewegen die Kinder, dann erkennen sie die Fotos wieder, erst danach bauen sie. So kennt jede Gruppe ihren Ort, bevor sie ihn herstellt. Ein Bodenbild im Raum ist für diese Altersstufe greifbarer als eine Karte an der Wand, und feste Kisten verhindern Suchen und Streit.",
+   "diff": "Alle bewegen sich, bauen und sagen am Ende etwas zu ihrem Ort. Basis macht die Bewegung zum Foto und nutzt den Satzanfang mit Zeigen. Erweitert nennt Landschaftswort und Namen und erfindet eine passende Zutat beim Bauen. Die Lehrkraft erkennt beim Ratespiel, wer schon benennt und wer noch mitschaut.",
+   "schwierig": "Kinder halten Edersee und Main beide nur für „Wasser“: nachfragen, ob das Wasser fließt oder liegt, und die Bewegung dazu machen. Beim Bauen wachsen die Türme bis zum Streit: auf die Figur Pit zeigen und fragen, ob er noch landen kann. Ein Kind findet seinen Ort nicht wieder: das Foto neben den Bau legen und vergleichen.",
+   "momente": "Beim Ratespiel zeigt die Bewegung ohne Vorbild, ob ein Kind das Foto erkennt. Beim Bauen hört man, welche Merkmale es benennt, etwa „hoch“ für den Berg. Beim Rundflug wird sichtbar, ob es den Ort in einem Satz mit „In Hessen gibt es“ sagen kann."
+  }
  },
  "blaetter": []
 }

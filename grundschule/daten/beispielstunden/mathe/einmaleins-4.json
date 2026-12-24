@@ -108,7 +108,7 @@
     "diff": {
      "an": true,
      "basis": "mit dem Beispiel 4 · 4 und Zahlen unter den Bildern",
-     "erw": "mit einem vierten Bild zu zwei Reihen"
+     "erw": "mit einem vierten Bild auf der Rückseite zu zwei Reihen"
     }
    },
    {
@@ -228,8 +228,8 @@
      "Bewegungspause"
     ],
     "tz": [],
-    "lehrer": "Ruft „4 Vierer“: 16 Kinder stellen sich in vier Reihen auf. Dann: „Die letzte Reihe zieht um!“\nDie anderen acht sagen vorher, wie viele übrig bleiben. Beim zweiten Mal („3 Dreier“) wird getauscht.",
-    "kinder": "Stellen sich als Quadrat auf. Die letzte Reihe stellt sich als Spalte an die Seite, ein Kind findet keinen Platz und winkt.\nDie Zuschauenden nennen die neue Aufgabe: „3 Fünfer und eins.“",
+    "lehrer": "Ruft „4 Vierer“: 16 Kinder stellen sich in vier Reihen auf. Dann: „Die letzte Reihe zieht um!“\nDie anderen Kinder sagen vorher, wie viele übrig bleiben. Beim zweiten Mal („3 Dreier“) stellen sich 9 andere Kinder auf.",
+    "kinder": "Stellen sich als Quadrat auf. Die letzte Reihe stellt sich als Spalte an die Seite, ein Kind findet keinen Platz und winkt.\nDie Zuschauenden nennen die neue Aufgabe, zum Beispiel „3 Fünfer und eins“.",
     "medien": [
      {
       "typ": "frei",
@@ -403,8 +403,8 @@
     "kommentar": "Der gemeinsame Satz löst sich von den Beispielen. Die Frage nach dem Ausrechnen macht deutlich, was eine Begründung leistet."
    }
   ],
-  "material": "Je Paar (12): 50 Wendeplättchen oder Knöpfe in zwei Farben, 1 Abdeckwinkel aus Pappe\nBuntstifte, Magnete für die Tafel\nTageslichtprojektor oder Dokumentenkamera",
-  "notizen": "Didaktischer Schwerpunkt\n– Das Einmaleins wird zum Forschungsgegenstand. Gerechnet wird wenig, begründet viel.\n– Der Beweis steckt in zwei Längen: Die umziehende Reihe ist so lang wie die Quadratseite, die neue Seite ist um eins kürzer.\n– Ein Beispiel mit 6 · 6 kann für alle stehen, wenn die Kinder nur auf Längen und nicht auf Zahlen zeigen.\nDifferenzierung\n– Basis: Quadrate 3 bis 6 umbauen, Satzanfang, Comic zu 4 · 4.\n– Erweitert: zwei Reihen, 20 · 20, viertes Comicbild.\nFrühe Kinder\n– Legen 6 · 6 noch einmal, nehmen drei Reihen weg und sagen den Unterschied vorher (9).\nPlan B\n– Die Zeile 9 · 9 wird nur gerechnet, so viele Plättchen braucht niemand.\n– Fehlen Plättchen, werden Quadrate aus Karopapier ausgeschnitten und der unterste Streifen abgeschnitten.\nWenn die Zeit knapp wird\n– Der Austausch im Paar entfällt zugunsten von zwei Comics in der Reflexion.",
+  "material": "Je Paar (12): 50 Wendeplättchen in zwei Farben, 1 Abdeckwinkel aus Pappe\nJe Kind: Forscherblatt, Buntstifte\nTageslichtprojektor oder Dokumentenkamera, Magnete, Timer",
+  "notizen": "Plan B\n– Zu wenige Plättchen: Quadrate aus Karopapier ausschneiden und den untersten Streifen abschneiden.\n– Zeit knapp: Der Austausch im Paar entfällt, zwei Comics werden in der Reflexion besprochen.\nErwartete Ergebnisse\n– 9, 16, 25, 36, 81, 49 und daneben 8, 15, 24, 35, 80, 48. Unterschied immer 1.\n– Zwei Reihen: 4 · 8 = 32, 4 bleiben übrig. Drei Reihen: 3 · 9 = 27, 9 bleiben übrig.\nOrganisation\n– Die Zeile 9 · 9 wird nur gerechnet. Frühe Kinder nehmen bei 6 · 6 drei Reihen weg und sagen den Unterschied vorher.",
   "sachanalyse": "Das Muster\n– Obwohl 5 + 7 und 6 + 6 gleich sind, ist 5 · 7 um eins kleiner als 6 · 6 [[gallin12 20]]\n– Solche Beziehungen fallen beim Lernen der Reihen kaum in den Blick [[gallin12 20]]\n– Wege in der Mal-Tabelle entlang der Quadratzahlen laden dazu ein, eine Regel zu suchen [[gallin12 20]]\nPunktefeld und Rechteck\n– Rechteckige Anordnungen machen die Struktur einer Malaufgabe besprechbar [[pkarsv 25]]\n– Eine Reihe dazulegen oder wegstreichen und nach der neuen Aufgabe fragen ist eine eigene Untersuchung [[pkarsv 45]]\n– Aufgaben wie 6 · 6 oder 9 · 9 merken sich Kinder meist leicht [[pkarsv 44]]\nBeziehungen nutzen\n– Zum Ableiten von Aufgaben braucht es die Einsicht in Tausch- und Verteilungsgesetz [[pka1x1 2]]\n– Beim Ableiten wird manchmal der falsche Faktor dazu- oder weggerechnet [[pkagmh 2]]",
   "lernvoraussetzungen": "Die Kinder kennen Malaufgaben als Reihen mit gleich vielen Plättchen, verfügen über die Quadratzahlaufgaben weitgehend auswendig und haben schon Plättchenfelder gelegt.",
   "lv": {
@@ -500,7 +500,42 @@
    "Der Schüler kann am umgebauten Punktefeld nachvollziehbar begründen, warum genau ein Plättchen übrig bleibt.",
    "Der Schüler kann in einem Comic mit drei Bildern verständlich die eigene Begründung darstellen.",
    "Der Schüler kann beim Austausch im Paar aufmerksam und freundlich den Comic eines anderen Kindes prüfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Und wenn es kein Quadrat ist?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Legt 5 Achter. Lasst die unterste Reihe an die Seite ziehen. Vermutet zuerst, wie viele Plättchen übrig bleiben.“\nFragt danach: „Woran liegt es, dass es nicht nur eins ist?“",
+   "kinder": "Vermuten, legen 40 Plättchen und bauen um: Es entsteht 4 · 9 = 36, vier Plättchen bleiben übrig.\nErklären: „Die Reihe hat 8 Plättchen. Die Seite ist nur 4 hoch.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Wendeplättchen der Paare"
+    }
+   ],
+   "kommentar": "Der Beweis vom Quadrat wird auf ein Rechteck übertragen: Es bleiben so viele übrig, wie die Reihe länger ist als die neue Seite. Lohnt sich, wenn der Austausch der Comics früh fertig ist."
+  },
+  "dida": {
+   "exemplar": "Die Frage, warum 5 · 7 um eins kleiner ist als 6 · 6, steht für eine Regel, die für jedes Quadrat gilt. Die Kinder erfahren, dass man eine Aussage über unendlich viele Zahlen an einem einzigen Umbau begründen kann.",
+   "gegenwart": "Drittklässler können viele Quadratzahlen auswendig und halten das Einmaleins für abgeschlossen. Dass darin noch etwas zu entdecken ist, das sie nicht gelernt haben, begegnet ihnen an zwei Aufgaben, die fast gleich aussehen.",
+   "zukunft": "Das Argumentieren am Bild statt an Beispielen führt zu Beweisen in der Sekundarstufe. Dort wird aus dem umgebauten Feld die Gleichung, dass Vorgänger mal Nachfolger eins weniger ist als die Zahl mal sich selbst.",
+   "struktur": "Beim Umbau verliert das Quadrat eine Reihe und gewinnt eine Spalte. Die Reihe ist so lang wie die alte Seite, die neue Spalte hat aber nur Platz für eine Reihe weniger. Daraus folgt der Unterschied von eins, unabhängig von der Größe des Quadrats.",
+   "zugang": "Eins weg und eins dazu sollte nach der Erwartung aus dem Plusrechnen nichts ändern. Die drei Aufgabenpaare widersprechen dem. Die zweite Plättchenfarbe macht danach verfolgbar, wohin jedes Plättchen gewandert ist.",
+   "reduktion": "Betrachtet werden nur Quadrate und ihre direkte Nachbaraufgabe, zwei Reihen sind Zusatz. Variablen und die allgemeine Formel bleiben weg. „Immer“ wird mit Längen am Bild begründet, was für jede Quadratgröße gilt, weil beim Zeigen keine bestimmte Zahl gebraucht wird.",
+   "methodik": "Das Rechnen kommt vor dem Legen, damit die Kinder eine Vermutung haben, die sie am Material klären wollen. Der Comic steht nach dem Gespräch, weil er eine gefundene Erklärung ordnen soll. Ein Merksatz von der Tafel würde die Begründung ersetzen, deshalb erzählt ein fremdes Kind den Comic zurück.",
+   "diff": "Alle bauen um und zeichnen den Beweis. Basis: Quadrate von 3 bis 6, Abdeckwinkel, Satzanfang, Comic zu 4 · 4. Erweitert: zwei Reihen, 20 · 20 und ein viertes Bild. Nach der Tabelle entscheidet die Lehrkraft: Wer den Unterschied nur ausrechnet und nicht am Feld zeigt, baut ein weiteres Quadrat mit ihr um.",
+   "schwierig": "Die Kinder legen ein neues Rechteck, statt die Reihe zu verschieben: die zweite Farbe nutzen und nur diese Plättchen bewegen lassen. Viele Beispiele gelten als Beweis: nach einem Quadrat fragen, das niemand legen kann. Reihe und Spalte werden verwechselt: beide vor dem Umbauen mit dem Arm zeigen."
+  }
  },
  "blaetter": [
   {
@@ -605,7 +640,7 @@
      "zl": 1,
      "sp": 3,
      "kopf": false,
-     "zh": 140
+     "zh": 240
     }
    ]
   }

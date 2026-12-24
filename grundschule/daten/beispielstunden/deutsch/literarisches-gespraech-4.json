@@ -206,8 +206,8 @@
      2,
      3
     ],
-    "lehrer": "Legt zwei Fragekarten in die Mitte: „Können Wurzeln reden?“ und „Warum strickt das Eichhorn?“ Fragt: „Was wundert euch noch?“ und schreibt neue Fragen auf leere Karten.\nDas Helferkind legt den Zapfen auf die Karte, über die gesprochen wird.\nFragt nach: „An welcher Zeile merkst du das?“ Lässt kurz mit dem Nachbarn flüstern, wenn es still wird.\nBittet in der Mitte: „Sagt knig und knag. Wie klingt die eine, wie die andere? Was könnten sie meinen?“",
-    "kinder": "Stellen Fragen: „Was sind Wipfel?“ „Stricken Eichhörnchen wirklich?“\nSprechen „knig“ hoch und spitz, „knag“ tief und knarrend.\nVermuten: „knig heißt Ja.“ „knag ist wie Knacken im Holz.“\nAntworten aufeinander: „Ich denke anders, weil …“",
+    "lehrer": "Legt zwei Fragekarten in die Mitte: „Können Wurzeln reden?“ und „Warum strickt das Eichhorn?“ Fragt: „Was wundert euch noch?“ und schreibt neue Fragen auf leere Karten.\nDas Helferkind legt den Zapfen auf die Karte, über die gesprochen wird.\nFragt nach: „An welcher Zeile merkst du das?“ Lässt kurz mit dem Nachbarn flüstern, wenn es still wird.\nLegt nach der halben Zeit die dritte Karte dazu und bittet alle aufzustehen: „Sagt knig und knag. Wie klingt die eine, wie die andere? Was könnten sie meinen?“",
+    "kinder": "Stellen Fragen: „Was sind Wipfel?“ „Stricken Eichhörnchen wirklich?“\nStehen auf, sprechen „knig“ hoch und spitz, „knag“ tief und knarrend und setzen sich wieder.\nVermuten: „knig heißt Ja.“ „knag ist wie Knacken im Holz.“\nAntworten aufeinander: „Ich denke anders, weil …“",
     "medien": [
      {
       "typ": "karten",
@@ -263,7 +263,7 @@
   ],
   "material": "Lehrkraft: Gong, 1 Tannenzapfen, 10 leere Karten, dicker Stift\nJe Kind: Textblatt mit dem Gedicht (Blatt „Gedicht zum Mitlesen“, zum Lesen, ohne Aufgabe)",
   "notizen": "Plan B\n– Niemand spricht: Die Lehrkraft fragt eine eigene Frage und lässt zu zweit flüstern.\n– Zu unruhig: Die Kinder lesen die Stelle noch einmal leise.\nErwartetes Ergebnis\n– Ein Fragenteppich mit mindestens vier Karten. Niemand legt eine richtige Lösung fest.\nHinweise\n– Fragt ein Kind nach „Wipfel“ oder „droben“, kurz erklären: Baumspitzen, oben. Vorab wird nichts erklärt.\n– Gesprächsstörungen mit dem Verweis auf die Regelkarten beenden.\nOrganisation\n– Das Gedichtblatt ist nur zum Lesen da, keine Aufgabe.",
-  "sachanalyse": "Sprechen über ein Gedicht\n– Das Heidelberger Modell ist ein erprobter Weg, Gespräche über Literatur zu planen, zu leiten und auszuwerten [[steinb10 2]]\n– Im Lyrikgespräch eröffnet ein Gong, dann trägt die Lehrkraft frei vor, und jedes Kind überlegt, was gefällt, stört oder unverständlich ist [[karst21 30]]\n– Die erste Runde geht reihum, die Stelle wird vorgelesen, in der Schlussrunde sagt jedes Kind noch etwas [[karst21 30]]\nWas Kinder dabei lernen\n– Sie üben, Irritation und Nicht-Verstehen auszusprechen und auszuhalten [[steinb10 4–6]]\n– Sie sprechen die Sprache des Textes nach und denken so über sie nach [[steinb10 4–6]]\n– Sichtweisen werden aufeinander bezogen, verschiedene dürfen nebeneinander stehen [[spin10 202]]\nRolle der Lehrkraft\n– Die Leitung moderiert, bindet Zurückhaltende ein und hält sich mit eigenen Beiträgen zurück [[spin10 203]]\n– Impulse knüpfen an das Gesagte an, zum Beispiel mit der Bitte um eine Begründung am Text [[zabka22 156–157]]",
+  "sachanalyse": "Sprechen über ein Gedicht\n– Das Heidelberger Modell ist ein erprobter Weg, Gespräche über Literatur zu planen, zu leiten und auszuwerten [[steinb10 2]]\n– Im Lyrikgespräch eröffnet ein Gong, dann trägt die Lehrkraft frei vor, und jedes Kind überlegt, was gefällt, stört oder unverständlich ist [[karst21 30]]\n– Die erste Runde geht reihum, die Stelle wird vorgelesen, in der Schlussrunde sagt jedes Kind noch etwas [[karst21 30]]\nWas Kinder dabei lernen\n– Sie üben, Irritation und Nicht-Verstehen auszusprechen und auszuhalten [[steinb10 4–6]]\n– Sie sprechen die Sprache des Textes nach und denken so über sie nach [[steinb10 4–6]]\n– Sichtweisen werden aufeinander bezogen, verschiedene dürfen nebeneinander stehen [[spin10 202]]\nRolle der Lehrkraft\n– Die Leitung moderiert, bindet Zurückhaltende ein und äußert sich selbst nur zurückhaltend [[spin10 203]]\n– Steuernde Impulse können zum Text lenken, etwa mit der Bitte um eine Begründung am Text [[zabka22 156–157]]",
   "lernvoraussetzungen": "Die Kinder können kurze Zeilen lesen, manche noch langsam. Sie kennen den Sitzkreis und melden sich. Fragen zu stellen, ohne die Antwort zu wissen, sind viele noch nicht gewohnt.",
   "lv": {
    "vw": [
@@ -406,9 +406,9 @@
   },
   "dida": {
    "exemplar": "Morgensterns Wurzelgespräch steht für Gedichte, die zum Wundern einladen: ein klarer Ort, klare Figuren und in der letzten Strophe zwei Wörter, die es nicht gibt. An ihm lernen die Kinder, dass Nichtverstehen kein Versagen ist, sondern ein Gesprächsanfang.",
-   "gegenwart": "Zweitklässler erfinden selbst Geheimsprachen, lachen über Quatschwörter und geben Tieren und Bäumen eine Stimme. Der Wald und das Eichhörnchen sind ihnen vertraut, die Sprache der Wurzeln ist es nicht.",
+   "gegenwart": "Zweitklässler kennen Quatschwörter, Geheimsprachen und Geschichten, in denen Tiere und Bäume eine Stimme haben. Der Wald und das Eichhörnchen sind ihnen vertraut. Dass zwei Wurzeln sich nur „knig“ und „knag“ zu sagen haben, ist es nicht.",
    "zukunft": "Am Gedicht üben die Kinder, eine Vermutung an einer Textstelle zu zeigen. Dieselbe Haltung brauchen sie später bei Fabeln und schwierigeren Gedichten und in jeder Diskussion, in der es nicht eine einzige Antwort gibt.",
-   "struktur": "Drei Strophenpaare bauen aufeinander auf: Wer redet, worüber, wer dabei sitzt. Das vierte überrascht mit dem Inhalt der Rede, die nur aus Klang besteht. Deutungen von „knig“ und „knag“ hängen daran, was vorher im Wald erzählt wurde.",
+   "struktur": "Drei Zeilenpaare bauen aufeinander auf: Wer redet, worüber, wer dabei sitzt. Das vierte Paar überrascht mit dem Inhalt der Rede, die nur aus Klang besteht. Deutungen von „knig“ und „knag“ hängen daran, was vorher im Wald erzählt wurde.",
    "zugang": "Die verstellten Stimmen machen die Wurzeln hörbar, die Fragekarten machen das Rätseln sichtbar. Das kurze Reimgedicht lässt sich nach zweimaligem Hören fast mitsprechen.",
    "reduktion": "Ausgewählt ist das Rätselwort als Kern. Reim, Vers und Strophe werden nicht benannt, Morgensterns Sprachspiele nicht erklärt. Worterklärungen folgen nur auf Nachfrage. Dass Gedichte auch eine Form haben, bleibt für eine spätere Stunde.",
    "methodik": "Vortrag vor Blatt: So hören alle zuerst den Klang und lesen erst dann. Die erste Runde ohne Begründung sichert jedem Kind einen Beitrag, bevor das offene Gespräch beginnt. Fragekarten statt Tafelanschrieb, weil sie in der Mitte bleiben und neu gelegt werden können. Das Helferkind zeigt den Gesprächsfaden, damit die Lehrkraft weniger lenken muss.",
@@ -434,8 +434,8 @@
    ],
    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "lsa-d12-erschliessen",
-    "t": "zu Texten in unterschiedlicher medialer Form eigene Gedanken im Gespräch formulieren"
+    "id": "th26-d-mediennutzen",
+    "t": "eigene Gedanken und Meinungen zu Texten und Medien entwickeln und äußern"
    }
   },
   "ziele": [

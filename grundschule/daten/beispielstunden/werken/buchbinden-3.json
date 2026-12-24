@@ -117,8 +117,14 @@
     "kinder": "Lachen oder rufen: „Falsch!“\nEin Kind legt die Bilder neu und erzählt dazu.\nSchlagen vor: „Zahlen draufschreiben“, „festkleben“, „zusammentackern“, „ein Buch machen“.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "3 große Bilder: Samen in der Erde, Keim, Blume"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Die drei Geschichtenbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext"
      }
     ],
     "kommentar": "Das Missgeschick schafft ein Problem, das die Kinder sofort verstehen. Ihre Ideen zeigen, was sie über Bücher schon wissen."
@@ -138,17 +144,21 @@
     "tz": [
      2
     ],
-    "lehrer": "Gibt je Gruppe zwei Bilderbücher: „Zeigt: vorn, hinten, und die Seite, an der es hält.“\nMacht langsam vor: ein Blatt Ecke auf Ecke falten, mit dem Finger über den Knick streichen.\nMacht am Locher vor: offene Seite bis zum Anschlag schieben, Finger weg, mit beiden Händen drücken.\nSagt: „Drei Blätter falten und lochen. Dann die zwei Deckel lochen.“",
+    "lehrer": "Gibt je Gruppe zwei Bilderbücher: „Zeigt: vorn, hinten, und die Seite, an der es hält.“\nMacht langsam vor: ein Blatt Ecke auf Ecke falten, mit dem Finger über den Knick streichen.\nMacht am Locher vor: offene Seite bis zum Anschlag schieben, Finger weg, mit beiden Händen drücken.\nSagt und zeigt die Karten: „Drei Blätter falten und lochen. Dann die zwei Deckel lochen.“",
     "kinder": "Zeigen am Buch: „Hier ist vorn“, „Hier ist es fest“, und fahren mit dem Finger den Rücken entlang.\nFalten drei Blätter.\nLochen nacheinander am Gruppenlocher die offene Seite der Blätter und die linke Seite der Deckel. Wer wartet, streicht die Knicke nach.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe 2 Bilderbücher und 1 Locher, je Kind 3 Blätter A4 und 2 Deckel A5"
+      "name": "je Gruppe 2 Bilderbücher und 1 Locher"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 3 Blätter A4 und 2 Deckel A5"
      },
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Auftragskarten falten und lochen"
+      "name": "Auftragskarten"
      }
     ],
     "kommentar": "Die Löcher liegen durch den Anschlag von selbst passend. Gefaltete Blätter sind doppelt, so drückt der Filzstift nicht durch.",
@@ -160,6 +170,16 @@
      "Fertig, wenn drei Blätter und zwei Deckel Löcher haben.",
      "Lege alles aufeinander: Siehst du durch die Löcher?",
      "Falten und lochen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Faltet mit dem Nachbarkind: eines hält Ecke auf Ecke, eines streicht. Beim Lochen hilft die Lehrkraft beim Anlegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Faltet und locht allein und prüft, ob man durch alle Löcher schauen kann."
+     }
     ]
    },
    {
@@ -220,6 +240,15 @@
      {
       "typ": "frei",
       "name": "je Kind 1 Kordel mit umwickelten Enden"
+     },
+     {
+      "typ": "frei",
+      "name": "Vorführbüchlein aus A3 mit Seil"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Auftragskarten"
      }
     ],
     "kommentar": "Das Durchziehen durch große Löcher bereitet das spätere Nähen vor. Zu zweit verrutscht nichts.",
@@ -264,15 +293,20 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "die eigenen Büchlein, die 3 Bilder vom Anfang"
+      "name": "die eigenen Büchlein"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Die drei Geschichtenbilder"
      }
     ],
     "kommentar": "Die Probe prüft das Ergebnis am eigenen Werkstück. Der Satz sichert den Zweck der Bindung."
    }
   ],
-  "material": "Lehrkraft: 3 große Bilder (A3): Samen in der Erde, Keim, Blume; großes Vorführbüchlein aus A3-Blättern mit Seil\nJe Kind: 3 Blätter A4 (80 g), 2 Deckel aus Tonkarton A5, 1 Kordel 50 cm (Erweitert 80 cm), Enden fest mit Klebestreifen umwickelt, Stifte\nJe Gruppe (6): 1 Locher mit auf A5 festgeklebtem Anschlag, 2 Bilderbücher",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Lose Blätter behalten ihre Reihenfolge nur, wenn sie an einer Seite verbunden sind.\n– Vorstufe: Es wird weder genäht noch geklebt, Fachwörter wie Lage oder Buchblock fallen nicht. „Vorn“, „hinten“ und „Rücken“ reichen.\n– Die offene Seite liegt an der Bindung, der Knick außen. Darum fällt ungenaues Falten kaum auf und nichts drückt durch.\nDifferenzierung\n– Basis: kurze Kordel, ein Durchgang, Knotenhilfe.\n– Erweitert: lange Kordel läuft zusätzlich außen um den Rücken. Danach erklären, was sich dadurch weniger verschieben kann.\n– Alle falten, lochen, malen und binden selbst. Frühe Kinder gestalten den Deckel.\nSicherheit\n– Nur eine Hand oder zwei flache Hände oben auf dem Locher, keine Finger unter den Stempel.\n– Die Kordel kommt nicht um Hals oder Finger.\nWenn die Zeit knapp wird\n– Nur zwei Bilder malen (morgens und abends). Das Binden nicht streichen.\nWenn es hakt\n– Löcher passen nicht: Blatt noch einmal bis zum Anschlag schieben und neu lochen, die alten Löcher stören nicht.",
-  "sachanalyse": "Vom losen Blatt zum Block\n– Die Anleitung beginnt damit, je zwei Blätter zusammenzulegen und in der Mitte zu falten [[upb 2]]\n– Löcher, die schon vor dem Nähen im Papier sind, erleichtern das Durchziehen des Fadens [[upb 3]]\n– Vorn und hinten liegt am Stapel je ein Umschlag aus Tonkarton [[upb 3]]\n– Verdrehte Lagen sind ein typischer Fehler, eine Markierung am Rücken hilft dagegen [[upb 3–5]]\n– Ein häufiger Fehler ist ein lockerer Faden, er wird nach jedem Stich angezogen [[upb 4]]\nWas die Kinder dabei lernen\n– Falten und Fädeln schulen die Hände und das Zusammenspiel von Auge und Hand [[upb 1]]\n– Wer mit Geduld genau arbeitet, hält am Ende etwas Brauchbares in der Hand, das stärkt das Selbstvertrauen [[upb 1]]\n– Ein selbst gebundenes Buch lässt sich verschenken oder zum Zeichnen nutzen [[upb 1]]\nArbeitsplatz und Sicherheit\n– Vor der Arbeit mit Werkzeug werden die Regeln zum sicheren Umgang besprochen [[upb 1]]\n– Die Kinder helfen mit, ihren Arbeitsplatz vorzubereiten [[upb 1]]",
+  "material": "Je Kind: 3 Blätter A4 (80 g), 2 Deckel aus Tonkarton A5, 1 Kordel 50 cm (Erweitert 80 cm), Stifte\nJe Gruppe (6): 1 Locher mit festgeklebtem Anschlag, 2 Bilderbücher\nLehrkraft: Vorführbüchlein aus A3-Blättern mit Seil\nReserve: je Paar 1 weiteres loses Blatt und Stifte",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Bilder malen (morgens und abends). Das Binden nicht streichen.\n– Löcher passen nicht: Blatt noch einmal bis zum Anschlag schieben und neu lochen.\nErwartetes Ergebnis\n– Büchlein A5 mit drei Bildern, Punkte 1 bis 3, Kordel durch zwei Löcher, doppelter Knoten.\nSicherheit\n– Flache Hände oben auf den Locher, keine Finger unter den Stempel.\n– Die Kordel kommt nicht um Hals oder Finger.\nOrganisation\n– Stapel: hinterer Deckel unten, dann Bild 3, Bild 2, Bild 1, vorderer Deckel oben.\n– Fachwörter wie Lage oder Buchblock fallen nicht. „Vorn“, „hinten“ und „Rücken“ reichen.",
+  "sachanalyse": "Vom losen Blatt zum Block\n– Zu Beginn eines selbst gebundenen Buches werden je zwei Blätter zusammengelegt und in der Mitte gefaltet [[upb 2]]\n– Löcher, die schon vor dem Nähen im Papier sind, erleichtern das Durchziehen des Fadens [[upb 3]]\n– Vorn und hinten liegt am Stapel je ein Umschlag aus Tonkarton [[upb 3]]\n– Verdrehte Lagen sind ein typischer Fehler, eine Markierung am Rücken hilft dagegen [[upb 3–5]]\n– Ein häufiger Fehler ist ein lockerer Faden, er wird nach jedem Stich angezogen [[upb 4]]\nWas die Kinder dabei lernen\n– Falten und Nähen üben beim Buchbinden die Feinmotorik und das Zusammenspiel von Auge und Hand [[upb 1]]\n– Wer mit Geduld genau arbeitet, hält am Ende etwas Brauchbares in der Hand, das stärkt das Selbstvertrauen [[upb 1]]\n– Ein selbst gebundenes Buch lässt sich verschenken oder zum Zeichnen nutzen [[upb 1]]\nArbeitsplatz und Sicherheit\n– Vor der Arbeit mit Werkzeug werden die Regeln zum sicheren Umgang besprochen [[upb 1]]\n– Die Kinder helfen mit, ihren Arbeitsplatz vorzubereiten [[upb 1]]",
   "lernvoraussetzungen": "Die Kinder haben schon Bilderbücher angeschaut und Papier gefaltet. Lesen und Schreiben sind nicht nötig. Mit einem Locher haben viele noch nicht gearbeitet.",
   "lv": {
    "vw": [
@@ -340,22 +374,22 @@
     "tage": 3
    },
    {
-    "t": "3 große Bilder malen (Samen, Keim, Blume)",
-    "tage": 2
-   },
-   {
-    "t": "Kordeln zuschneiden (16 Stück zu 50 cm, 8 zu 80 cm, dazu Ersatz) und Enden umwickeln",
+    "t": "3 Geschichtenbilder, Tageszeiten und Auftragskarten drucken und schneiden",
     "tage": 1
    },
    {
-    "t": "Anschlag der 6 Locher auf A5 stellen und festkleben, Auftragskarten schneiden",
+    "t": "Kordeln zuschneiden (16 Stück zu 50 cm, 8 zu 80 cm, dazu Ersatz) und Enden mit Klebestreifen umwickeln",
+    "tage": 1
+   },
+   {
+    "t": "Anschlag der 6 Locher auf A5 stellen und festkleben",
     "tage": 0
    }
   ],
   "karten": [
    {
     "id": "k1",
-    "name": "Auftragskarten falten und lochen",
+    "name": "Auftragskarten",
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
@@ -364,12 +398,17 @@
      {
       "v": "Falten",
       "r": "",
-      "bild": "zeichen:bauen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M14 14h36v46H14z'/><path d='M50 14l30 8v30l-30 8z' fill='#ddd'/><path d='M58 8q18-2 22 8M80 16l-7-2M80 16l2-7'/></svg>"
      },
      {
-      "v": "Lochen: offene Seite",
+      "v": "Lochen",
       "r": "",
-      "bild": "zeichen:warten"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M30 10h56v50H30z' fill='white'/><circle cx='38' cy='24' r='4' fill='black'/><circle cx='38' cy='46' r='4' fill='black'/><path d='M8 24h16M8 46h16M18 19l6 5-6 5M18 41l6 5-6 5'/></svg>"
+     },
+     {
+      "v": "Binden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M30 8h56v54H30z'/><circle cx='39' cy='22' r='3'/><circle cx='39' cy='48' r='3'/><path d='M39 22v26' stroke='#c00' stroke-width='4'/><path d='M39 35q-18-12-27-3M39 35q-18 14-25 8' stroke='#c00' stroke-width='3'/><circle cx='39' cy='35' r='4' fill='#c00' stroke='none'/></svg>"
      }
     ]
    },
@@ -382,23 +421,90 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "morgens •",
+      "v": "morgens",
       "r": "",
-      "bild": "zeichen:malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M10 48h80'/><path d='M38 48a12 12 0 0 1 24 0z' fill='#ffd83d'/><path d='M50 30v-6M34 36l-5-5M66 36l5-5M28 46h-6M72 46h6'/><circle cx='50' cy='62' r='3.5' fill='black'/></svg>"
      },
      {
-      "v": "mittags • •",
+      "v": "mittags",
       "r": "",
-      "bild": "zeichen:malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M10 48h80'/><circle cx='50' cy='20' r='9' fill='#ffd83d'/><path d='M50 7v-4M38 13l-4-3M62 13l4-3M36 20h-4M64 20h4'/><circle cx='45.5' cy='62' r='3.5' fill='black'/><circle cx='54.5' cy='62' r='3.5' fill='black'/></svg>"
      },
      {
-      "v": "abends • • •",
+      "v": "abends",
       "r": "",
-      "bild": "zeichen:malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M10 48h80'/><path d='M56 8a18 18 0 1 0 16 28a15 15 0 0 1-16-28z' fill='#cfd8ee'/><circle cx='41' cy='62' r='3.5' fill='black'/><circle cx='50' cy='62' r='3.5' fill='black'/><circle cx='59' cy='62' r='3.5' fill='black'/></svg>"
      }
     ]
+   },
+   {
+    "id": "k3",
+    "name": "Die drei Geschichtenbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Samen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M10 48h80'/><ellipse cx='50' cy='58' rx='9' ry='6' fill='#a0703c'/><circle cx='80' cy='14' r='8' fill='#ffd83d'/></svg>"
+     },
+     {
+      "v": "Keim",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M10 48h80'/><ellipse cx='50' cy='59' rx='8' ry='5' fill='#a0703c'/><path d='M50 54V30' stroke='#2a8a3a' stroke-width='3'/><path d='M50 36q-14-2-14-12 13-1 14 12q2-12 15-11 0 11-15 11' fill='#7cc46a'/></svg>"
+     },
+     {
+      "v": "Blume",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M10 48h80'/><path d='M50 48V26' stroke='#2a8a3a' stroke-width='3'/><path d='M50 40q-12 0-13-9 12-1 13 9' fill='#7cc46a'/><circle cx='50' cy='9' r='7' fill='#e8618c'/><circle cx='60' cy='17' r='7' fill='#e8618c'/><circle cx='56' cy='28' r='7' fill='#e8618c'/><circle cx='44' cy='28' r='7' fill='#e8618c'/><circle cx='40' cy='17' r='7' fill='#e8618c'/><circle cx='50' cy='19' r='6' fill='#ffd83d'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Erzähltext",
+    "art": "text",
+    "text": "Ein Samen liegt in der Erde.\nDann kommt ein Keim.\nDann blüht eine Blume.\n\n(Bilder fallen lassen, falsch aufheben)\nZuerst blüht die Blume. Dann liegt der Samen in der Erde …"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wohin gehört das neue Bild?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Erkunden"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar ein loses Blatt: „Malt ein Pausenbrot. Wohin gehört das Blatt in dein Büchlein? Und wie bleibt es dort?“\nLässt das Blatt an die passende Stelle legen: „Schüttle noch einmal vorsichtig über dem Tisch.“",
+   "kinder": "Malen ein kleines Bild und schieben es zwischen morgens und mittags.\nSchütteln, das Blatt fällt heraus, und sagen: „Es ist nicht an der Kordel. Ich muss es lochen und neu binden.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 loses Blatt, Stifte"
+    }
+   ],
+   "kommentar": "Das eingelegte Blatt trennt die richtige Stelle vom festen Halt. So zeigt sich, ob ein Kind die Kordel als Grund versteht. Sie lohnt sich, wenn ein Paar vor der Schüttelprobe fertig ist oder danach Zeit bleibt."
+  },
+  "dida": {
+   "exemplar": "Das Büchlein zeigt im Kleinsten, was jedes Buch leisten muss: Lose Blätter bleiben nur beisammen und in ihrer Reihenfolge, wenn sie an einer Seite verbunden sind. Diese Erfahrung gilt ebenso für Kalender, Hefte und Fotoalben.",
+   "gegenwart": "Erstklässler haben gerade eigene Hefte bekommen und sammeln Zeichnungen, die leicht durcheinandergeraten oder verloren gehen. Bilderbücher kennen sie, ohne je darauf geachtet zu haben, wo diese zusammenhalten.",
+   "zukunft": "Falten Ecke auf Ecke, mit dem Anschlag lochen und fädeln werden beim Heften mit Nadel und Faden in Klasse 3 wieder gebraucht. Auch das Nachprüfen des eigenen Werks vor dem Weggeben beginnt hier.",
+   "struktur": "Drei Dinge hängen zusammen: Die Blätter haben eine Reihenfolge, die Löcher liegen übereinander, und die Kordel läuft durch alle Löcher. Passt ein Loch nicht, bleibt das Blatt außen vor. Ohne Knoten rutscht die Kordel und mit ihr alles andere heraus.",
+   "zugang": "Die Geschichte vom Samen, die der Lehrkraft aus der Hand fällt und falsch wieder zusammenkommt, versteht jedes Kind ohne Lesen. Das Lachen über die Blume, die zuerst blüht, führt direkt zur Frage, wie man das verhindert.",
+   "reduktion": "Gebunden wird mit zwei Löchern und einer Kordel, ohne Nadel, Leim oder Lagen. Das ist keine vereinfachte Buchheftung, sondern eine eigene Bindeart, die denselben Zweck erfüllt. Die Reihenfolge wird mit Punkten markiert, weil Seitenzahlen noch nicht sicher geschrieben werden.",
+   "methodik": "Erst das Missgeschick, dann die Ideen der Kinder, danach erst das Verfahren. Gemalt wird vor dem Binden, weil sich auf ein gebundenes Büchlein schlecht malen lässt und die eigenen Bilder dem Binden einen Grund geben. Zu zweit wird gebunden, weil ein Kind allein den Stapel nicht halten und zugleich fädeln kann.",
+   "diff": "Alle falten, lochen, malen, binden und machen die Schüttelprobe. Basis faltet zu zweit und bindet mit kurzer Kordel, Erweitert locht allein und führt die lange Kordel zusätzlich um den Rücken. Wer beim ersten Blatt die Ecken nicht aufeinanderbringt, bekommt die Partnerhilfe.",
+   "schwierig": "Ein Kind locht an der Knickseite: die Löcher an ein Bilderbuch halten lassen und am freien Rand neu lochen. Die Blätter liegen beim Stapeln verkehrt: mit dem Finger die Punkte 1, 2, 3 nacheinander suchen lassen. Der Knoten geht auf: das Partnerkind hält den ersten Knoten mit dem Finger fest, während der zweite entsteht."
+  }
  },
  "blaetter": []
 }

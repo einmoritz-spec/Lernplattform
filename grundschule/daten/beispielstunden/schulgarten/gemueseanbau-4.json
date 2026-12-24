@@ -72,7 +72,7 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "mit dem Satzstreifen zum Aufkleben",
+     "basis": "mit dem vorbereiteten Satzstreifen zum Foto",
      "erw": "mit eigenem Satz und einer zweiten Regel zur Menge oder Tiefe"
     }
    },
@@ -137,12 +137,17 @@
      2,
      4
     ],
-    "lehrer": "Zeigt die Gießstation: Kanne mit Brause, zwischen die Pflanzen, die Blätter bleiben möglichst trocken.\nZeigt die Jätestation: neben jeder Gemüseart steht eine Musterpflanze mit Schild. „Jäte nur, was du sicher kennst. Sonst bleibt es stehen.“\nZeigt die Hackstation: flach ziehen, eine Handbreit Abstand zum Stängel.\nZeigt, wie man die Handgeräte trägt und ablegt: Zinken nach unten, nichts in der Luft schwingen. Klärt die Stationszeichen.",
+    "lehrer": "Zeigt die Gießstation: Kanne mit Brause, zwischen die Pflanzen, die Blätter bleiben möglichst trocken.\nZeigt die Jätestation: neben jeder Gemüseart steht eine Musterpflanze mit Schild. „Jäte nur, was du sicher kennst. Sonst bleibt es stehen.“\nZeigt die Hackstation: flach ziehen, eine Handbreit Abstand zum Stängel.\nZeigt, wie man die Handgeräte trägt und ablegt: Zinken nach unten, nichts in der Luft schwingen. Klärt die Stationszeichen.\nStellt an jeder Station das Schild mit Zeichen auf.",
     "kinder": "Schauen zu und zeigen nach: flache Hand hackt, Finger zupfen.\nNennen Pflanzen an den Schildern, zum Beispiel „Möhre“, „Salat“.\nWiederholen die Regeln in eigenen Worten.",
     "medien": [
      {
       "typ": "frei",
-      "name": "3 Stationen am Beet mit Musterschildern, Kanne, Handhacke, Musterkarten"
+      "name": "3 Stationen am Beet, Kanne mit Brause, Handhacke"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationsschilder"
      }
     ],
     "kommentar": "Jede Arbeit wird einmal langsam vorgemacht und mit einem Satz verbunden. Die Musterpflanzen verhindern, dass Kinder Gemüse für Unkraut halten."
@@ -167,7 +172,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Station: 4 Paarplätze; Gießen: 4 Kannen 2,5 Liter halb gefüllt, Wassertonne, 4 Stöckchen; Jäten: 4 Eimerchen; Hacken: 4 Handhacken; 12 Prüfkarten je Station"
+      "name": "je Station 4 Paarplätze: 4 Kannen 2,5 Liter halb gefüllt, 4 Stöckchen, 4 Eimerchen, 4 Handhacken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfkarten"
      },
      {
       "typ": "werkz",
@@ -184,6 +194,24 @@
      "Fertig, wenn du alle drei Arbeiten geübt hast.",
      "Das Partnerkind hakt auf der Karte ab.",
      "Stationen Gießen, Jäten, Hacken"
+    ],
+    "teile": [
+     {
+      "n": "Gießen",
+      "t": "Ein Kind gießt mit der Brause zwischen die Pflanzen. Das Partnerkind prüft mit der Prüfkarte. Nach 4 Minuten Tausch."
+     },
+     {
+      "n": "Jäten",
+      "t": "Ein Kind zieht nur die mit einem Stöckchen markierten Unkräuter samt Wurzel. Das Partnerkind vergleicht mit der Musterpflanze."
+     },
+     {
+      "n": "Hacken",
+      "t": "Ein Kind zieht die Hacke flach und eine Handbreit vom Stängel. Das Partnerkind hält die Hand als Maß daneben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schnelle Paare graben an der Gießstation mit dem Stöckchen ein kleines Loch und zeigen, wie tief die Erde nass ist."
+     }
     ]
    },
    {
@@ -200,12 +228,17 @@
     "tz": [
      3
     ],
-    "lehrer": "Teilt jedem Paar eine Arbeit zu (4 Paare je Arbeit) und gibt einen Satzstreifen.\nSagt: „Zwei Fotos: So geht es richtig. Und: So lieber nicht. Beim zweiten wird nichts kaputt gemacht.“\nZeigt ein Beispiel: Die Kanne wird hochgehalten, ohne zu gießen.\nHilft beim Satz: „Ich gieße unten, damit …“",
-    "kinder": "Überlegen, was auf die Fotos muss.\nStellen die Arbeit nach und fotografieren sich abwechselnd.\nSchreiben den Satz zu Ende, zum Beispiel „damit die Blätter trocken bleiben“, „damit ich kein Gemüse ausreiße“, „damit die Wurzeln heil bleiben“.\nLegen Foto und Satz zusammen.",
+    "lehrer": "Bildet 6 Vierergruppen aus zwei Paaren mit verschiedenen Arbeiten. Jede Gruppe bekommt ein Tablet, jedes Paar einen Satzstreifen zu seiner Arbeit.\nSagt: „Zwei Fotos: So geht es richtig. Und: So lieber nicht. Beim zweiten wird nichts kaputt gemacht.“\nZeigt ein Beispiel: Die Kanne wird hochgehalten, ohne zu gießen.\nSagt: „Ein Paar fotografiert, das andere schreibt schon seinen Satz. Dann tauscht ihr.“\nHilft beim Satz: „Ich gieße unten, damit …“\nSagt dazu: „Auf die Fotos kommen nur Hände, Geräte und Pflanzen.“",
+    "kinder": "Überlegen, was auf die Fotos muss.\nStellen die Arbeit nach und fotografieren abwechselnd die Hände des Partnerkindes.\nSchreiben den Satz zu Ende, zum Beispiel „damit die Blätter trocken bleiben“, „damit ich kein Gemüse ausreiße“, „damit die Wurzeln heil bleiben“.\nZeigen dem anderen Paar Foto und Satz.",
     "medien": [
      {
       "typ": "frei",
-      "name": "4 Tablets, 12 Satzstreifen (je 4 pro Arbeit), Stifte, Klemmbretter"
+      "name": "6 Tablets, 12 Satzstreifen, Stifte, Klemmbretter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzstreifen"
      }
     ],
     "kommentar": "Wer eine Anleitung für andere macht, muss die Regel genau verstanden haben. Das Foto mit dem Fehler zeigt, was die Regel verhindert.",
@@ -217,6 +250,16 @@
      "Fertig, wenn zwei Fotos und ein Satz da sind.",
      "Lest euch den Satz gegenseitig vor.",
      "Fotoanleitung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zum Foto den vorbereiteten Satzstreifen der eigenen Arbeit legen und den Satz mit einem Wort ergänzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Den Satz selbst zu Ende schreiben und eine zweite Regel zur Menge oder Tiefe ergänzen."
+     }
     ]
    },
    {
@@ -235,12 +278,12 @@
      2,
      3
     ],
-    "lehrer": "Bildet Vierergruppen aus zwei Paaren mit verschiedenen Arbeiten.\nSagt: „Macht genau das, was Bild und Satz sagen. Mehr nicht. Wo ihr fragen müsst, ist die Anleitung noch nicht fertig.“\nFragt nach 6 Minuten: „Welcher Satz war unklar?“",
-    "kinder": "Tauschen Anleitung und Gerät.\nFühren die Arbeit nach dem fremden Blatt aus und sagen, wo sie nicht weiterwissen.\nVerbessern den Satz, zum Beispiel „eine Handbreit weg vom Stängel“.",
+    "lehrer": "Sagt: „Tauscht in eurer Gruppe die Anleitungen. Macht genau das, was Bild und Satz sagen. Mehr nicht. Wo ihr fragen müsst, ist die Anleitung noch nicht fertig.“\nSchickt jede Gruppe an die passende Station.\nFragt nach 6 Minuten: „Welcher Satz war unklar?“",
+    "kinder": "Tauschen Anleitung und Gerät.\nFühren die Arbeit nach dem fremden Foto und Satz aus und sagen, wo sie nicht weiterwissen.\nVerbessern den Satz, zum Beispiel „eine Handbreit weg vom Stängel“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "die 12 Anleitungen, Geräte an den Stationen"
+      "name": "6 Tablets mit den Fotos, die Satzstreifen, Geräte an den Stationen"
      }
     ],
     "kommentar": "Erst ein fremdes Paar zeigt, ob der Satz eindeutig ist. Das Verbessern ist Teil des Lernens und kein Fehler."
@@ -266,6 +309,11 @@
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen für die Lehrkraft"
      }
     ],
     "kommentar": "Das Blatt sichert die drei Regeln für jedes Kind und zeigt der Lehrkraft, wer die Unterschiede sicher kennt.",
@@ -288,25 +336,25 @@
     "ort": "Halbkreis",
     "methoden": [
      "Kreisgespräch",
-     "Smileys"
+     "Daumenprobe"
     ],
     "tz": [
      3,
      4
     ],
-    "lehrer": "Legt drei Anleitungen in die Mitte. Fragt: „Was versteht ein Ferienhelfer hier sofort?“\nFragt: „Was passiert, wenn jemand abends und ohne Brause gießt?“\nSagt, dass die Anleitungen ausgedruckt, laminiert und am Beet aufgehängt werden. Lässt mit Smiley zeigen: „So sicher bin ich.“",
-    "kinder": "Zeigen auf Fotos und erklären.\nAntworten: „Die Erde wird matschig, und die Schnecken freuen sich.“\nZeigen ihren Smiley und räumen die Geräte zurück.",
+    "lehrer": "Legt drei Anleitungen in die Mitte. Fragt: „Was versteht ein Ferienhelfer hier sofort?“\nFragt: „Was passiert, wenn jemand abends und ohne Brause gießt?“\nSagt, dass die Anleitungen ausgedruckt, laminiert und am Beet aufgehängt werden. Lässt mit dem Daumen zeigen: „So sicher bin ich beim Pflegen.“",
+    "kinder": "Zeigen auf Fotos und erklären.\nAntworten: „Die Erde wird matschig, und die Schnecken freuen sich.“\nZeigen mit dem Daumen und räumen die Geräte zurück.",
     "medien": [
      {
       "typ": "frei",
-      "name": "3 ausgewählte Anleitungen, 3 Smiley-Karten"
+      "name": "3 ausgewählte Anleitungen auf den Tablets"
      }
     ],
     "kommentar": "Am Ende zählt, ob die Regel begründet werden kann und ob die Tafel für andere nützt."
    }
   ],
-  "material": "Für das Vormachen: 2 flache Schalen mit lockerer Erde, 1 Kanne mit und ohne Brause, 1 Handhacke, Schilder an Musterpflanzen\nStationen: 4 Kannen 2,5 Liter mit Brause, Wassertonne, 4 Stöckchen, 4 Handhacken, 4 Eimerchen für Unkraut\n36 Prüfkarten (je Station 12, pro Paar eine): Gießen „Brause dran, nah am Boden, zwischen die Pflanzen“; Jäten „sicher erkannt, Wurzel mit, Gemüse bleibt“; Hacken „flach, eine Handbreit Abstand, Gerät abgelegt“\n4 Tablets, 12 Satzstreifen: 4-mal „Ich gieße unten, damit …“, 4-mal „Ich jäte nur, was ich sicher kenne, damit …“, 4-mal „Ich hacke flach, damit …“\nArbeitsblatt „Mein Merkblatt zur Beetpflege“ (24 Stück), 3 Smiley-Karten, Gartenkleidung",
-  "notizen": "Didaktischer Schwerpunkt\n– Drei Pflegearbeiten richtig ausführen und für andere festhalten: unten mit Brause gießen, nur sicher Erkanntes jäten, flach und mit Abstand hacken.\n– Beet vorher ansehen: Es braucht junge, sicher erkennbare Gemüsepflanzen und gut markiertes Unkraut.\nVorher vorbereiten\n– Die Unkräuter, die gezogen werden dürfen, mit einem Stöckchen markieren. Ohne Stöckchen bleibt jede Pflanze stehen.\n– In der Gießschale muss der Unterschied zwischen mit und ohne Brause deutlich zu sehen sein: Vorher probieren.\nDifferenzierung\n– Basis: Arbeit ausführen, vorbereiteten Satzstreifen zum Foto legen.\n– Erweitert: mit dem Stöckchen nachsehen, wie tief das Wasser kam, und eine Regel zur Menge ergänzen.\n– Alle üben alle drei Arbeiten und prüfen beim Partnerkind.\nSicherheit\n– Handgeräte mit Zinken nach unten tragen und ablegen, Abstand zu anderen, nie in Kopfhöhe schwingen.\n– Nur benannte Pflanzen anfassen, nichts in den Mund. Nach der Arbeit Hände waschen. Wunden abdecken, Handschuhe anbieten.\n– Nasse Wege sind rutschig. Wassertonne abdecken.\nWenn die Zeit knapp wird\n– Stationen auf je 6 Minuten kürzen, den Test nur mit drei Anleitungen.",
+  "material": "Vormachen: 2 flache Schalen mit lockerer Erde, 1 Kanne mit und ohne Brause, 1 Handhacke, Schilder an Musterpflanzen\nStationen: 4 Kannen 2,5 Liter mit Brause, Wasserbehälter, 4 Stöckchen, 4 Handhacken, 4 Eimerchen für Unkraut\nFür die Gruppen: 6 Tablets, 6 Klemmbretter, 12 Stifte\nArbeitsblatt „Mein Merkblatt zur Beetpflege“ (24 Stück), Gartenkleidung",
+  "notizen": "Plan B\n– Bei Regen oder kaltem Wetter an Pflanzkübeln unter einem Dach üben.\n– Bei Zeitnot je Station 6 Minuten und den Test nur mit drei Anleitungen.\nErwartete Ergebnisse\n– Zwei Fotos und ein Satz je Paar. Lösungen zum Merkblatt stehen auf der Lösungskarte.\nSicherheit\n– Handgeräte mit Zinken nach unten tragen und ablegen, Abstand halten, nie in Kopfhöhe schwingen.\n– Nur benannte Pflanzen anfassen, nichts in den Mund. Hände waschen. Wunden abdecken, Handschuhe anbieten.\n– Nasse Wege sind rutschig. Eine Wassertonne bleibt abgedeckt, Wasser kommt aus Hahn oder Eimer.\nOrganisation\n– Die Anleitungen werden nach der Stunde gedruckt, laminiert und am Beet aufgehängt. Auf den Fotos sind nur Hände und Geräte zu sehen.",
   "sachanalyse": "Gießen\n– Gegossen wird mit der Brause zwischen die Pflanzen, ohne Brause verschlämmt der Boden [[lkb 46–47]]\n– Die Blätter sollen trocken bleiben, das beugt Pilzinfektionen vor [[lkb 46–47]]\n– Am besten gießt man früh am Morgen, abends bietet die Feuchtigkeit Schnecken beste Bedingungen [[lkb 46–47]]\n– Fünf Liter auf einem Quadratmeter trockenem Boden machen nur die obersten 2 cm feucht [[lkb 46–47]]\n– Ein Erdring oder eine Senke um die Pflanze hält das Wasser bei den Wurzeln [[gaf 19]]\nJäten und Hacken\n– Gejätet wird erst, wenn die Kulturpflanzen sicher zu erkennen sind, Musterschilder helfen dabei [[lkb 45]]\n– Beim Hacken dürfen Wurzeln und unterirdische Speicherorgane nicht beschädigt werden [[lkb 45]]\n– Hacken kappt feine Verbindungen im Boden, dann verdunstet weniger Wasser [[lkb 45]]\n– Ein Pflegeplan zum Abhaken macht Gießen, Jäten und Hacken zur Routine [[lkbm 1.12]]",
   "lernvoraussetzungen": "Die Kinder haben schon mit der Gießkanne gearbeitet und kennen einzelne Gemüsearten. Sie können zu zweit nach klaren Schritten arbeiten und kurze Sätze lesen und schreiben. Fotografieren mit dem Tablet wird angeleitet.",
   "lv": {
@@ -372,7 +420,148 @@
    "Die Schülerinnen und Schüler können an Jäte- und Hackstation vorsichtig und ohne Gemüse zu verletzen das Beet pflegen.",
    "Die Schülerinnen und Schüler können mit einem Foto und einem Satzanfang für ein anderes Paar verständlich eine Anleitung für die geübte Arbeit erstellen.",
    "Die Schülerinnen und Schüler können am Beispiel des Gießens ohne Brause mit eigenen Worten erklären, warum man Gemüse sanft und unten gießt."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Ring für das Wasser",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Vormachen",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Kanne mit Brause, etwas Erde"
+    }
+   ],
+   "lehrer": "Formt um eine Gemüsepflanze einen kleinen Erdring und macht es vor.\nGibt jedem Paar den Auftrag: „Baut einen Ring und gießt hinein. Wohin läuft das Wasser jetzt?“\nFragt: „Was ist anders als vorher?“",
+   "kinder": "Schieben mit den Händen oder der Hacke einen Ring aus Erde um eine Pflanze.\nGießen langsam hinein und beobachten.\nSagen: „Das Wasser bleibt bei der Pflanze und läuft nicht weg.“",
+   "kommentar": "Lohnt sich, wenn die Anleitungen früh stehen. Die Kinder sehen am Ring, dass es nicht nur auf die Kanne ankommt, sondern auch darauf, wohin das Wasser fließt."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stationsschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Gießen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Jäten",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Hacken",
+      "r": "",
+      "bild": "zeichen:bauen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Prüfkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Gießen: Brause dran, nah am Boden, zwischen die Pflanzen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Jäten: sicher erkannt, Wurzel mit, Gemüse bleibt",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Hacken: flach, eine Handbreit Abstand, Gerät ablegen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Ich gieße unten, damit …",
+      "r": ""
+     },
+     {
+      "v": "Ich jäte nur, was ich kenne, damit …",
+      "r": ""
+     },
+     {
+      "v": "Ich hacke flach, damit …",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Merkblatt, Aufgabe 1: Gießen = mit Brause zwischen die Pflanzen. Jäten = nur ziehen, was du sicher kennst. Hacken = flach und weg vom Stängel. Beste Gießzeit = früh am Morgen.\nAufgabe 2: falsch, richtig, falsch, richtig, richtig.\nRegel, zum Beispiel: Ich gieße unten, damit die Blätter trocken bleiben."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Beet ansehen: junge, sicher erkennbare Gemüsepflanzen und genug Unkraut. Sonst Stationen an Kübeln planen.",
+    "tage": 3
+   },
+   {
+    "t": "Ausprobieren, ob sich mit und ohne Brause in der Schale deutlich ein Unterschied zeigt",
+    "tage": 2
+   },
+   {
+    "t": "Prüfkarten, Satzstreifen, Schilder und Merkblätter drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "6 Tablets laden und Kameraprobe machen",
+    "tage": 1
+   },
+   {
+    "t": "Unkräuter, die gezogen werden dürfen, mit Stöckchen markieren, Wasser bereitstellen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Gießen, Jäten und Hacken stehen für Pflege, die nicht durch Kraft, sondern durch das Wissen um die Pflanze gelingt. An ihnen lernen die Kinder, dass jede Handgriffregel einen Grund unter der Erde oder auf den Blättern hat.",
+   "gegenwart": "Zweitklässler gießen gern, meist viel und von oben, und halten jedes unbekannte Grün für Unkraut. Im eigenen Schulgartenbeet entscheidet genau das darüber, ob im Sommer etwas geerntet werden kann.",
+   "zukunft": "Aus den drei Arbeiten wird später ein Pflegeplan, den die Kinder selbst führen, dazu Mulchen, Ausgeizen und Vereinzeln. Das Schreiben von Anleitungen für andere kehrt bei Versuchsprotokollen und Rezepten wieder.",
+   "struktur": "Wasser soll zu den Wurzeln, ohne den Boden zu verschlämmen. Jäten nimmt Konkurrenz weg, setzt aber voraus, die Kulturpflanze zu kennen. Hacken lockert die Oberfläche und spart Wasser, darf aber Wurzeln nicht treffen.",
+   "zugang": "Die Schale mit den Löchern vom Gießstrahl macht die Folge eines Fehlers sofort sichtbar. Die Anleitung für Ferienhelfer gibt dem genauen Arbeiten einen Adressaten, der nicht nachfragen kann.",
+   "bildung": "Die Kinder erfahren, dass Lebewesen im Beet von ihrer Sorgfalt abhängen und dass man Können an andere weitergeben kann. Ein unklarer Satz wird nicht als Versagen erlebt, sondern als etwas, das man verbessert.",
+   "reduktion": "Gezeigt werden drei Handgriffe mit je einer Regel. Gießmengen in Litern, Jungpflanzen ohne Brause angießen, Düngen und Schädlinge bleiben weg. „Zwischen die Pflanzen mit Brause“ gilt für angewachsene Pflanzen, deshalb wird bei Jungpflanzen die Lehrkraft gefragt.",
+   "lernaufgabe": "„Macht eine Fotoanleitung, mit der ein anderes Paar eure Arbeit richtig ausführen kann.“ Dafür muss das Paar die Handlung genau nachstellen und den Grund in einen Satz bringen. Der Test durch andere zeigt, ob das gelungen ist.",
+   "methodik": "Nach dem Vormachen übt jedes Kind an allen drei Stationen, damit die Anleitung aus eigener Erfahrung stammt. Fotos zeigen den Handgriff genauer als eine gemalte Skizze und halten ihn für das Testen fest. Das Merkblatt folgt danach als Einzelsicherung.",
+   "diff": "Alle üben, prüfen beim Partnerkind, fotografieren und füllen das Merkblatt aus. Basis nutzt den Satzstreifen und nur markierte Unkräuter. Erweitert prüft die Wassertiefe, begründet, was stehen bleibt, und ergänzt eine Regel. Wer an der Jätestation zwischen Möhre und Unkraut zögert, bleibt bei den markierten Pflanzen.",
+   "schwierig": "Die Kanne ist zu schwer: nur halb füllen und zu zweit ansetzen. Beim Jäten wird Gemüse mitgezogen: Hand stoppen, Pflanze mit dem Musterschild vergleichen, wieder einsetzen und angießen. Die Fotos zeigen nur Gesichter oder sind unscharf: ein Beispielfoto zeigen, auf dem nur Hand und Erde zu sehen sind.",
+   "momente": "An den Stationen: Sagt das prüfende Kind eine Regel oder nur „gut“? Beim Satzschreiben: Steht hinter „damit“ ein Grund für die Pflanze? Beim Test: Kann das fremde Paar den Handgriff ohne Rückfrage nachmachen?"
+  }
  },
  "blaetter": [
   {
@@ -405,13 +594,14 @@
      "typ": "aufgabe",
      "anw": "Meine Regel für das Beet: Ich …, damit …",
      "loesung": "Ich gieße unten, damit die Blätter trocken bleiben.",
-     "z": 3
+     "z": 2
     },
     {
      "typ": "aufgabe",
-     "anw": "★★★ Wie tief war die Erde nass? Schreibe eine Regel zur Menge.",
+     "anw": "Wie tief war die Erde nass? Schreibe eine Regel zur Menge.",
      "loesung": "Nur oben war die Erde nass. Ich gieße mehr, damit das Wasser zu den Wurzeln kommt.",
-     "z": 2
+     "z": 2,
+     "niveau": 3
     }
    ]
   }

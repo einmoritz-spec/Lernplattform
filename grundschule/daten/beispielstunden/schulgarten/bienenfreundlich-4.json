@@ -112,12 +112,12 @@
      1,
      4
     ],
-    "lehrer": "Zeigt ein Schilfstück, das vorn mit Lehm zugeklebt ist, und wartet.\nFragt: „Wer hat hier zugemacht? Und was ist dahinter?“\nErzählt die Geschichte der Mauerbiene mit dem großen Bild.\nSchneidet ein zweites, selbst gebautes Modell längs auf und zeigt Pollenpaket, Ei und Wand.\nSagt: „Viele Wildbienen leben allein. Jede Mutter baut selbst. Heute bauen wir ihnen Kinderzimmer.“",
+    "lehrer": "Zeigt ein Schilfstück, das vorn mit Lehm zugeklebt ist, und wartet.\nFragt: „Wer hat hier zugemacht? Und was ist dahinter?“\nErzählt die Geschichte der Mauerbiene mit dem großen Bild.\nSchneidet ein zweites, selbst gebautes Modell längs auf und zeigt Pollenpaket, Ei und Wand.\nSagt: „Viele Wildbienen leben allein. Jede Mutter baut selbst. Heute bauen wir ihnen Kinderzimmer.“\nNennt das Ziel: „Heute baut ihr für Wildbienen einen Platz zum Wohnen und sagt, warum sie ihn brauchen.“",
     "kinder": "Vermuten: „Eine Spinne“, „Eine Biene“, „Da ist etwas drin“.\nHören die Geschichte.\nBenennen am offenen Modell, was sie sehen.\nFragen nach, zum Beispiel: „Wie kommt die kleine Biene raus?“",
     "medien": [
      {
       "typ": "frei",
-      "name": "1 verschlossenes Schilfstück und 1 aufgeschnittenes Modell"
+      "name": "1 verschlossenes Schilfstück, 1 aufgeschnittenes Modell"
      },
      {
       "typ": "karten",
@@ -242,7 +242,7 @@
      4
     ],
     "lehrer": "Bildet 6 Gruppen zu 4. Gibt jeder Gruppe eine geprüfte Dose und eine Schale mit etwa 40 passenden Halmen.\nZeigt: Halme mit der offenen Seite nach vorn, so dicht, dass beim Umdrehen nichts fällt.\nHolt nacheinander jede Gruppe für 4 Minuten an den Sandkübel: Jedes Kind gibt eine Schaufel Sand-Lehm-Gemisch hinein und klopft mit dem Brett fest.\nFragt am Kübel: „Warum pflanzen wir hier nichts?“\nPrüft jede Dose mit der Umdrehprobe und auf scharfe Halmenden.",
-    "kinder": "Teilen die Rollen: zwei stopfen, eins reicht an, eins prüft. Nach halber Dose wird getauscht.\nFüllen die Dose dicht und drehen sie über der Schale um.\nGehen als Gruppe zum Kübel, schaufeln und klopfen.\nAntworten: „Damit die Biene graben kann.“, „Sie braucht freien Boden.“\nWer wartet, malt die Brutzelle in Aufgabe 5 oder schreibt das Schild in Aufgabe 3.",
+    "kinder": "Teilen die Rollen mit den Rollenkarten: zwei stopfen, eins reicht an, eins prüft. Nach halber Dose wird getauscht.\nFüllen die Dose dicht und drehen sie über der Schale um.\nGehen als Gruppe zum Kübel, schaufeln und klopfen.\nAntworten: „Damit die Biene graben kann.“, „Sie braucht freien Boden.“",
     "medien": [
      {
       "typ": "frei",
@@ -271,11 +271,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Halme einzeln einschieben, offene Seite nach vorn."
+      "t": "Halme einzeln einschieben, offene Seite nach vorn. Wer früher fertig ist, malt seine Brutzelle bei Aufgabe 5."
      },
      {
       "n": "Erweitert",
-      "t": "Umdrehprobe und Splitterkontrolle leiten, danach das Schild schreiben: warum hier nichts gepflanzt wird."
+      "t": "Umdrehprobe und Splitterkontrolle leiten, danach bei Aufgabe 3 das Schild schreiben: warum im Sandkübel nichts gepflanzt wird."
      }
     ]
    },
@@ -303,7 +303,7 @@
      },
      {
       "typ": "frei",
-      "name": "Draht oder Schnur zum Befestigen"
+      "name": "Draht oder Schnur, 6 Schildhölzer"
      },
      {
       "typ": "blatt",
@@ -340,7 +340,7 @@
    }
   ],
   "material": "Je Paar (12): 1 durchsichtiger Trinkhalm (10 cm), je 1 Stück gelbe und braune Knete, 3 Reiskörner, 1 Körbchen mit 6 Stängelstücken (3 hohle, 1 gesplittertes, 1 weicher grüner, 1 markhaltiges ohne Stacheln), 2 Teller\nJe Gruppe (6): 1 saubere Konservendose ohne scharfen Rand, etwa 40 abgesägte Schilf- oder Bambusstücke (10 cm lang, innen 2 bis 8 mm weit)\nFür alle: 1 Kübel mit Ablauflöchern (ab 40 cm breit), Sand mit etwas Lehm, 4 Schaufeln, 1 Brett zum Klopfen, Draht, 6 Schildhölzer\nLehrkraft: 1 verschlossenes Schilfstück, 1 längs aufgeschnittenes Modell",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Viele Wildbienen leben allein. Sie brauchen Blüten und auch einen Platz zum Nisten: Hohlräume oder freien Boden.\n– Blühpflanzen und Arten sind heute nur Randthema.\nDifferenzierung\n– Basis: nach Bildsätzen bauen, Halme durch Schauen und Fühlen prüfen, Halme einschieben.\n– Erweitert: zwei Zellen, das Markstück einordnen, Umdrehprobe leiten, Schild schreiben.\nWartezeiten\n– Wer mit der Dose fertig ist, schreibt das Schild (Aufgabe 3) oder sortiert übrige Halme für eine Ersatzdose.\nSicherheit\n– Halme sägt nur ein Erwachsener vor, Splitter und scharfe Dosenränder vorher entfernen.\n– Halme nie gegen ein Gesicht halten. Nicht hineinpusten.\n– Nach Sand und Lehm Hände waschen. Kinder mit Insektenstich-Allergie vorher bei den Eltern erfragen.\nWenn die Zeit knapp wird\n– Nur drei Dosen füllen (je 8 Kinder), den Kübel füllt eine Gruppe in der Hofpause mit.",
+  "notizen": "Plan B\n– Bei Zeitnot nur drei Dosen füllen (je 8 Kinder), den Kübel füllt eine Gruppe in der Hofpause mit.\n– Bei Regen werden die Dosen drinnen gefüllt und später aufgehängt.\nErwartete Ergebnisse\n– Reihenfolge auf dem Blatt: Ei 2, Wand 3, Pollen 1, neue Biene 4. Passend sind nur die hohlen, ganzen, festen Stücke.\n– Ob Bienen einziehen, ist offen. Es hängt von Jahreszeit, Platz und Umgebung ab.\nSicherheit\n– Halme sägt nur ein Erwachsener vor, Splitter und scharfe Dosenränder vorher entfernen.\n– Halme nie gegen ein Gesicht halten, nicht hineinpusten.\n– Nach Sand und Lehm Hände waschen. Bei den Eltern Allergien gegen Insektenstiche erfragen.\nOrganisation\n– Wer mit der Dose fertig ist, schreibt das Schild oder sortiert übrige Halme für eine Ersatzdose.\n– Die Schautage trägt die Klasse in den Klassenkalender ein.",
   "sachanalyse": "Wo Wildbienen nisten\n– Mauer- und Schneckenhausbienen nisten in Hohlräumen wie Käfergängen im Totholz, hohlen Stängeln oder Schneckenhäusern [[bfp 6]]\n– Ihre Brutzellen bauen sie aus Mörtel von Lehm, Sand oder Pflanzen [[bfp 6]]\n– Ungefähr drei von vier Wildbienenarten nisten im Boden, sie brauchen sonnige, kaum bewachsene Stellen mit Sand oder Lehm [[bfp 17]]\n– Andere nutzen Mauerfugen, Haufen aus Ästen und Steinen oder markhaltige Stängel, die senkrecht angebunden werden [[bfp 17]]\nIn der Brutzelle\n– Einzeln lebende Wildbienen legen in jede Zelle einen Pollenvorrat mit einem Ei und schließen sie [[bfp 19]]\n– Der Nachwuchs kommt meist erst im folgenden Jahr zur gleichen Jahreszeit heraus [[bfp 19]]\nHelfen im Garten\n– Eine Nisthilfe kann aus hohlen Stängeln wie Bambus oder Schilf bestehen [[bfp 17]]\n– Auch beim Mulchen sollen offene Bodenstellen für Wildbienen frei bleiben [[bfp 16]]",
   "lernvoraussetzungen": "Die Kinder kennen Bienen als Blütenbesucher. Sie können kurze Sätze lesen, nummerieren und zu zweit nach Schritten arbeiten.",
   "lv": {
@@ -482,8 +482,87 @@
     "name": "Platzregeln und Beobachtung",
     "art": "text",
     "text": "Platz für die Dose: sonnig, vor Regen geschützt, waagerecht und fest.\nDie Öffnungen zeigen vom Wetter weg.\nSandkübel: sonnig, nichts hineinpflanzen.\n\nSchauen: einmal in der Woche, nicht anfassen, nicht hineinstochern.\nWir zählen die zugemachten Halme und tragen sie auf dem Blatt ein."
+   },
+   {
+    "id": "k5",
+    "name": "Bienen und Wohnplätze",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Mauerbiene",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/gehoernte-mauerbiene.webp"
+     },
+     {
+      "v": "Sandbiene",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/graue-sandbiene.webp"
+     },
+     {
+      "v": "Honigbiene",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/honigbiene.webp"
+     },
+     {
+      "v": "hohler Halm",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 30h88M6 52h88'/><ellipse cx='6' cy='41' rx='4' ry='11' fill='#c9a066'/><path d='M34 30v22M62 30v22' stroke-width='4'/></svg>"
+     },
+     {
+      "v": "Sandboden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M4 30h92' stroke-width='3'/><path d='M46 30q-4 16 8 24q14 8 22 4'/><ellipse cx='80' cy='60' rx='8' ry='6' fill='#c9a066'/><path d='M16 46h4M28 62h4M66 40h4M20 68h4' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "Bienenkasten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='22' y='20' width='56' height='50' fill='#f2d58a'/><path d='M16 20l34-14 34 14z' fill='#c9a066'/><path d='M22 45h56'/><rect x='38' y='62' width='24' height='5' fill='black'/></svg>"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer zieht wo ein?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Bienen und Wohnplätze"
+    }
+   ],
+   "lehrer": "Gibt jedem Paar die sechs Karten: „Welche Biene gehört zu welchem Platz?“\nFragt: „Welche Biene zieht in unsere Dose nicht ein? Wie können wir ihr trotzdem helfen?“",
+   "kinder": "Legen Paare: Mauerbiene und hohler Halm, Sandbiene und Sandboden, Honigbiene und Bienenkasten der Imkerin.\nSagen: „Die Sandbiene braucht den Kübel, nicht die Dose.“",
+   "kommentar": "Lohnt sich, wenn alle Dosen früh hängen. Die Kinder ordnen beide gebauten Plätze verschiedenen Bienen zu und sehen, dass ein Angebot nicht für alle passt."
+  },
+  "dida": {
+   "exemplar": "Die Mauerbiene im Halm steht für die vielen Wildbienen, die allein leben und für ihren Nachwuchs selbst sorgen. An ihr wird sichtbar, was für jede Tierart gilt: Zum Leben gehört neben Nahrung auch ein Platz für die Jungen.",
+   "gegenwart": "Zweitklässler haben fertige Insektenhotels im Baumarkt oder im Garten gesehen und kleine Löcher in Mauern oder Sandwegen übersehen. Ihr Bild von „Biene“ ist meist der Honigbienenstock.",
+   "zukunft": "Wer weiß, was in einer Brutzelle liegt, versteht später, warum Totholz, offene Bodenstellen und ungestörte Ecken in einem Garten bleiben. Das sorgfältige Beobachten über Wochen bereitet das Gartentagebuch vor.",
+   "struktur": "Pollenpaket, Ei und Wand folgen aufeinander, Zelle reiht sich an Zelle. Ob eine Biene einziehen kann, hängt vom Material ab: hohl, ganz, fest, und von einem warmen, trockenen Platz. Andere Arten brauchen statt des Halms offenen Boden.",
+   "zugang": "Ein zugeklebtes Schilfstück wirft die Frage auf, wer da zugemacht hat. Der durchsichtige Trinkhalm öffnet den Blick in einen Raum, der in der Natur verborgen bleibt, und die Kinder füllen ihn mit eigenen Händen.",
+   "bildung": "Bildungsinhalt ist die Einsicht, dass man Tieren nur helfen kann, wenn man ihre Bedürfnisse kennt. Die Kinder erleben sich als Menschen, die einen Teil ihres Schulgartens so verändern, dass andere Lebewesen dort wohnen können, und die danach geduldig warten.",
+   "reduktion": "Die Entwicklung im Halm wird auf vier Schritte verkürzt, Larve und Puppe bleiben ungenannt. Gebaut werden nur zwei Wohnplätze, Halmdose und Sandkübel. „Die neue Biene kommt meist im nächsten Jahr“ bleibt richtig, ohne die Verwandlung zu erklären.",
+   "lernaufgabe": "„Baut für Wildbienen einen Platz zum Wohnen: Prüft jeden Halm, bevor er in die Dose darf.“ Die Kriterien zwingen zum Untersuchen und Entscheiden. Was die Kinder verwerfen, begründen sie aus dem, was eine Biene zum Nisten braucht.",
+   "methodik": "Die Zelle wird zuerst im Modell gebaut, weil nur dann verständlich ist, warum der Halm innen frei und fest sein muss. Das Prüfen liegt vor dem Füllen. Ein Bausatz mit fertigen Teilen wäre schneller, ließe aber nichts zu entscheiden.",
+   "diff": "Alle bauen eine Zelle, prüfen Halme, füllen mit und kommen an den Kübel. Basis folgt den nummerierten Sätzen und schiebt Halme ein. Erweitert baut zwei Zellen, ordnet das Markstück ein, leitet die Umdrehprobe und schreibt das Schild. Wer beim Nummerieren sicher ist, erhält die zweite Zelle.",
+   "schwierig": "Die Knete verstopft den Halm ungleich: kleinere Kugeln rollen und mit einem Stäbchen schieben. Kinder halten die Dose für ein Winterhaus erwachsener Bienen: auf Ei und Pollen im Modell zeigen und fragen, für wen das Essen ist. Halme rutschen: weitere dazwischenschieben, bis die Umdrehprobe gelingt.",
+   "momente": "Beim Bauen: Legt das Kind das Ei auf den Pollen und kann sagen, warum? Beim Prüfen: Nennt es beim gesplitterten Halm die Gefahr für die Biene oder nur das Aussehen? Am Aufhängeplatz: Wendet es Sonne und Regenschutz auf die konkrete Stelle an?"
+  }
  },
  "blaetter": [
   {

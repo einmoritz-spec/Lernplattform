@@ -141,12 +141,16 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt Dreier-Zopf, Vierer-Zopf und Kordel zum Anfassen.\nFragt: „Was wählt ihr und warum? Was schafft ihr in 20 Minuten?“\nLässt jedes Paar zwei Schweife festlegen: jedes Kind macht einen.",
-    "kinder": "Ziehen an den Mustern.\nEinigen sich und nennen einen Grund: „Zopf, weil er breit und fest ist.“",
+    "lehrer": "Zeigt Dreier-Zopf, Vierer-Zopf und Kordel zum Anfassen.\nFragt: „Was wählt ihr und warum? Was schafft ihr in 20 Minuten?“\nLässt jedes Paar zwei Schweife festlegen, jedes Kind macht einen, und die Wahl mit Grund auf die Werkstattkarte schreiben.",
+    "kinder": "Ziehen an den Mustern.\nEinigen sich und schreiben die Wahl mit Grund auf, zum Beispiel „Dreier-Zopf, weil wir ihn sicher können“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "3 Muster"
+      "name": "3 Schnurmuster: Dreier-Zopf, Vierer-Zopf, Kordel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Wer begründet wählt, prüft später selbst, ob die Wahl gut war."
@@ -165,17 +169,17 @@
     "tz": [
      2
     ],
-    "lehrer": "Teilt Streifen und Wolle aus und legt die Schrittkarten aus.\nErinnert: Jedes Kind macht einen Schweif, das andere hält das Anfangsende.\nHilft beim Vierer-Zopf und beim Zusammenführen der Kordel.\nZeigt nach 18 Minuten die Restzeit an.",
-    "kinder": "Flechten oder drehen ihren Schweif, etwa 40 cm lang, und knoten das Ende.\nTauschen beim Halten.\nSchnelle Paare machen einen dritten, kurzen Schweif.",
+    "lehrer": "Teilt Streifen und Wolle aus und legt die Schrittkarten aus.\nErinnert: Jedes Kind macht seinen eigenen Schweif am Klemmbrett. Nur beim Drehen der Kordel hält das Partnerkind.\nHilft beim Vierer-Zopf und beim Zusammenführen der Kordel.\nZeigt nach 18 Minuten die Restzeit an.",
+    "kinder": "Flechten ihren Schweif, etwa 40 bis 50 cm lang, und knoten das Ende.\nDrehen die Kordel zu zweit.\nSchnelle Paare machen einen dritten, kurzen Schweif aus Restwolle.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar 7 Stoffstreifen 70 cm, 4 Wollfäden 1,30 m, Bleistift, Klemmbrett"
+      "name": "je Paar 7 Stoffstreifen (70 cm), 4 Wollfäden (1,30 m), 1 Bleistift, 2 Klemmbretter"
      },
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Schrittkarten"
+      "name": "Schrittkarten für die Schweife"
      },
      {
       "typ": "werkz",
@@ -183,11 +187,11 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Alle arbeiten gleichzeitig, die Partnerrolle hält die Spannung und spart die Wartezeit.",
+    "kommentar": "Am Klemmbrett kann jedes Kind gleichzeitig flechten, niemand steht nur als Halter daneben. Der zuvor notierte Grund hält die Wahl fest, sodass man sie nach dem Spiel prüfen kann.",
     "auftrag": [
      "22 Minuten",
      "Macht zu zweit mindestens zwei Schweife.",
-     "Zu zweit, abwechselnd halten und arbeiten",
+     "Jedes Kind am eigenen Schweif, beim Drehen zu zweit",
      "Schrittkarten, Muster",
      "Fertig, wenn zwei Schweife von etwa 40 cm mit Knoten daliegen.",
      "Längen aneinanderhalten",
@@ -196,11 +200,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Beide Kinder flechten einen Dreier-Zopf aus Stoffstreifen."
+      "t": "Beide Kinder flechten je einen Dreier-Zopf aus Stoffstreifen."
      },
      {
       "n": "Erweitert",
-      "t": "Ein Kind flicht einen Vierer-Zopf, das andere dreht eine Kordel aus zwei Farben."
+      "t": "Ein Kind flicht einen runden Vierer-Zopf, das andere dreht mit Hilfe eine Kordel aus zwei Farben."
      }
     ]
    },
@@ -218,24 +222,24 @@
     "tz": [
      2
     ],
-    "lehrer": "Macht es vor: Die Schweife an einem Ende zusammen mit einem Überhandknoten verbinden. Knoten in die Mitte des Tuches, Ball darauf, Tuch hochlegen.\nDicht unter dem Ball mit Paketschnur dreimal umwickeln und zweimal fest knoten, sodass Knoten und Schweifanfang im Tuch bleiben.\nLässt dann die Zugprobe machen: ein Kind hält den Ball, das andere zieht jeden Schweif, zählt bis 10, nicht ruckartig.",
-    "kinder": "Bauen den Ball.\nZiehen an jedem Schweif und tragen ein.\nBinden bei Bedarf nach und prüfen erneut.",
+    "lehrer": "Macht es vor: Die Schweife an einem Ende zusammen mit einem Überhandknoten verbinden. Ball in die Mitte des Tuches, Knoten oben auf den Ball.\nTuchecken um Ball und Knoten hochnehmen, die Schweife schauen oben heraus. Dicht über dem Knoten dreimal Paketschnur wickeln und zweimal fest knoten.\nFragt: „Wo steckt jetzt der Schweifknoten? Warum kann er nicht durch?“\nLässt die Zugprobe machen: Ein Kind hält den Ball, das andere zieht jeden Schweif, zählt bis 10, nicht ruckartig.",
+    "kinder": "Bauen den Ball nach den Karten.\nErklären: „Der Knoten ist dicker als die enge Stelle.“\nZiehen an jedem Schweif und tragen ein.\nBinden bei Bedarf nach und prüfen erneut.\nWer warten muss, zeichnet den Ball auf die Werkstattkarte und beschriftet ihn.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar 1 alter Tennisball, Baumwolltuch 30 × 30 cm, Paketschnur 1 m, Schere"
+      "name": "je Paar 1 Tennisball, 1 Tuch (30 × 30 cm), 1 m Paketschnur, 1 Schere"
      },
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Abbindeanleitung"
+      "name": "Abbinden in vier Schritten"
      },
      {
       "typ": "blatt",
       "ref": "b1"
      }
     ],
-    "kommentar": "Die Zugprobe macht Haltbarkeit zum eigenen Prüfziel, bevor der Ball fliegt."
+    "kommentar": "Die Zugprobe macht Haltbarkeit zum eigenen Prüfziel, bevor der Ball fliegt. Die Frage nach dem versteckten Knoten klärt, was die Verbindung trägt."
    },
    {
     "phase": "Spiel erfinden",
@@ -256,7 +260,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Reifen, Seile, Hütchen"
+      "name": "6 Reifen, 6 Seile, Hütchen"
      },
      {
       "typ": "blatt",
@@ -304,6 +308,10 @@
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "die Schweifbälle beider Gruppen"
      }
     ],
     "kommentar": "Wenn andere nach der Karte spielen, zeigt sich, ob die Regeln verständlich sind.",
@@ -337,15 +345,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Schweifbälle"
+      "name": "alle Schweifbälle"
      }
     ],
     "kommentar": "Haltbarkeit und Regeln werden gleich ernst geprüft."
    }
   ],
-  "material": "Je Paar (12 Paare): 1 gebrauchter Tennisball, 1 Baumwolltuch 30 × 30 cm (alte weiße T-Shirts), 7 Stoffstreifen 70 × 1,5 cm, 4 Wollfäden je 1,30 m in zwei Farben, 1 Bleistift, 1 Klemmbrett, 1 m Paketschnur, Schere\nKlasse: 6 Reifen, 6 Seile, Hütchen, 1 Muster-Schweifball, 3 Schnurmuster\nJe Kind oder Paar: Werkstattkarte",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Werkstück ist erst gut, wenn es die Belastung beim Spiel aushält.\n– Der Knoten um alle Schweife liegt im Tuch. So kann er nicht durch die Abbindung rutschen.\nDifferenzierung\n– Basis: zwei Dreier-Zöpfe, Überhandknoten, Zielwurf.\n– Erweitert: Vierer-Zopf oder Kordel aus zwei Farben, Punkteregel nach Griffstelle.\n– Alle halten, knoten und spielen.\nFrühe Kinder\n– Dritter, kurzer Schweif aus Restwolle.\nSicherheit\n– Nicht auf Köpfe werfen, nicht über den Köpfen anderer schleudern, Abstand zwischen den Gruppen. Geworfen wird nur aus mindestens 3 Schritten Abstand.\nWenn die Zeit knapp wird\n– Nur zwei Schweife, Spielidee mit Zielwurf vorgeben, Verbesserung nur mündlich.",
-  "sachanalyse": "Vom Werkstück zum Spiel\n– Die österreichische Lernaufgabe „Wassergeist trifft Feuerball“ verbindet Werken mit Bewegung und Sport: Wurfbälle mit Schnüren entstehen, dann werden Spiele und Regeln erfunden [[oot 28]]\n– Dort werden gebrauchte Tennisbälle und ein Baumwollquadrat von etwa 30 × 30 cm verwendet [[oot 28]]\n– Die Enden des Tuchs werden um den Ball gelegt und mit festem Faden zusammengebunden [[oot 28]]\nTechniken\n– Ein Dreier-Zopf entsteht, indem außen links und außen rechts abwechselnd in die Mitte wandern [[webbri]]\n– Der Überhandknoten dient zum Festknoten [[lpwe10 14]]\n– Ein Endknoten gehört auch beim Nähen zur Vorbereitung des Fadens [[lpwe26 13]]\n– Geflochten werden zum Beispiel Körbe, Seile und Ledergürtel [[fhnwfl]]",
+  "material": "Je Paar (12): 1 gebrauchter Tennisball, 1 Baumwolltuch 30 × 30 cm (alte weiße T-Shirts), 7 Stoffstreifen 70 × 1,5 cm, 4 Wollfäden je 1,30 m in zwei Farben, 1 Bleistift, 2 Klemmbretter, 1 m Paketschnur, 1 Schere\nKlasse: 6 Reifen, 6 Seile, Hütchen, 1 Muster-Schweifball, 3 Schnurmuster",
+  "notizen": "Plan B\n– Ohne Halle oder Hof wird in der Vierergruppe nur ein Zielwurf in eine Kiste aus kurzem Abstand erfunden.\n– Wird die Zeit knapp, bleibt die Verbesserung mündlich.\nErwartete Ergebnisse\n– Je Paar ein Ball mit zwei Schweifen, die die Zugprobe bestehen, und je Gruppe eine Regelkarte.\nSicherheit\n– Nicht auf Köpfe werfen und nicht über den Köpfen anderer schleudern.\n– Nur werfen, wenn das Ziel frei ist oder das andere Kind schaut, mit mindestens 3 Schritten Abstand.\n– 4 Meter Abstand zwischen den Gruppen.\nOrganisation\n– Bälle und Karten mit Paarnamen markieren, damit beim Tausch nichts verloren geht.",
+  "sachanalyse": "Vom Werkstück zum Spiel\n– Die österreichische Lernaufgabe „Wassergeist trifft Feuerball“ verbindet Werken mit Bewegung und Sport: Wurfbälle mit Schnüren entstehen, dann werden Spiele und Regeln erfunden [[oot 28]]\n– Dort werden gebrauchte Tennisbälle und ein Baumwollquadrat von etwa 30 × 30 cm verwendet [[oot 28]]\n– Die Enden des Tuchs werden um den Ball gelegt und mit festem Faden zusammengebunden [[oot 28]]\nTechniken\n– Ein Dreier-Zopf entsteht, indem außen links und außen rechts abwechselnd in die Mitte wandern [[webbri]]\n– Der Überhandknoten dient zum Festknoten [[lpwe10 14]]\n– Die Schnüre für die Bälle werden dort selbst hergestellt, zum Beispiel durch Drehen oder Fingerstricken [[oot 28]]\n– Dort treten die Kinder anschließend in Mannschaftsspielen an und erfinden Spiele und Spielregeln [[oot 28]]\n– Geflochten werden zum Beispiel Körbe, Seile und Ledergürtel [[fhnwfl]]",
   "lernvoraussetzungen": "Die Kinder kennen Überhandknoten, Dreier-Zopf und Kordel. Sie arbeiten zu zweit und in Vierergruppen und kennen Ballspiele mit Regeln.",
   "lv": {
    "vw": [
@@ -409,7 +417,7 @@
   ],
   "vorher": [
    {
-    "t": "Alte T-Shirts und Tennisbälle sammeln, zum Beispiel bei Eltern oder im Tennisverein",
+    "t": "Alte T-Shirts und gebrauchte Tennisbälle sammeln, zum Beispiel bei Eltern oder im Tennisverein",
     "tage": 14
    },
    {
@@ -417,28 +425,107 @@
     "tage": 7
    },
    {
-    "t": "Einen Muster-Schweifball bauen und den Vierer-Zopf selbst ausprobieren",
-    "tage": 2
+    "t": "Einen Muster-Schweifball bauen und den Vierer-Zopf selbst ausprobieren. Den Schweifknoten fest ziehen und am Ball die Zugprobe machen.",
+    "tage": 3
    },
    {
-    "t": "Stoffstreifen und Tücher zuschneiden, Karten drucken",
+    "t": "Stoffstreifen, Wollfäden und Tücher zuschneiden, Karten und Werkstattkarte drucken",
     "tage": 1
    }
   ],
   "karten": [
    {
     "id": "k1",
-    "name": "Schrittkarten",
-    "art": "text",
-    "text": "Dreier-Zopf: 3 Streifen oben zusammenknoten und am Klemmbrett halten. Außen links in die Mitte, außen rechts in die Mitte, immer abwechselnd. Unten knoten.\nVierer-Zopf: 4 Streifen oben knoten. Immer den linken Außenstrang nehmen: über den ersten, unter den nächsten, über den letzten. Er liegt dann rechts außen. Wieder links anfangen.\nKordel: 2 Fäden jeder Farbe (je 1,30 m) zusammen an beiden Enden knoten. Ein Kind hält, das andere dreht mit dem Bleistift in eine Richtung, bis sich der Faden kringelt. Gespannt in der Mitte fassen, Enden zusammenführen, Mitte loslassen. Enden verknoten."
+    "name": "Schrittkarten für die Schweife",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Dreier-Zopf: 3 Streifen oben zusammenknoten, ans Klemmbrett. Außen links in die Mitte, außen rechts in die Mitte, immer abwechselnd. Unten knoten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vierer-Zopf: 4 Streifen oben knoten. Linken Außenstrang hinter zwei Strängen vorbei, vorn über einen zurück. Dann den rechten genauso. Immer abwechselnd. Unten knoten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kordel: 4 Fäden, je 1,30 m, an beiden Enden knoten. Eines hält, eines dreht mit dem Stift, bis sich der Faden kringelt. Mitte fassen, Enden zusammen, Mitte loslassen. Enden verknoten.",
+      "r": "",
+      "bild": ""
+     }
+    ]
    },
    {
     "id": "k2",
-    "name": "Abbindeanleitung",
-    "art": "text",
-    "text": "1. Alle Schweife an einem Ende nebeneinanderlegen und einen Überhandknoten um alle machen.\n2. Knoten in die Mitte des Tuches legen, Ball darauf.\n3. Tuch um den Ball hochnehmen. Die Schweife hängen unten aus dem Tuch heraus.\n4. Dicht unter dem Ball dreimal Paketschnur wickeln, zweimal fest knoten. Der Schweifknoten bleibt oberhalb der Schnur."
+    "name": "Abbinden in vier Schritten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Alle Schweife an einem Ende zusammen mit einem Überhandknoten verbinden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2. Ball in die Mitte des Tuches. Den Schweifknoten oben auf den Ball legen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3. Die Tuchecken um Ball und Knoten hochnehmen. Die Schweife schauen oben heraus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4. Dicht über dem Knoten dreimal Paketschnur wickeln und zweimal fest knoten.",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo greife ich den Schweif?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Werft fünfmal auf denselben Reifen und haltet den Schweif ganz am Ende. Dann fünfmal dicht am Ball. Vermutet zuerst, wo ihr besser trefft.“\nFragt: „Gehört euer Ergebnis in die Spielregel?“",
+   "kinder": "Vermuten, werfen abwechselnd, zählen die Treffer und vergleichen.\nEntscheiden: „Ein Treffer mit dem Griff am Ende zählt doppelt“ oder lassen die Regel, wie sie ist.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 2 Schweifbälle, 1 Reifen, 1 Seil als Wurflinie"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Änderungen früh notiert sind. Die Kinder untersuchen eine Eigenschaft ihres Werkstücks und begründen damit eine Regel. Das Ergebnis darf offen ausgehen."
+  },
+  "dida": {
+   "exemplar": "Der Schweifball steht für Gebrauchsgegenstände, deren Teile durch Knoten und Abbinden ohne Klebstoff halten. An ihm wird erfahrbar, dass sich die Güte eines Werkstücks erst im Gebrauch zeigt und dass eine Regel erst gut ist, wenn Fremde nach ihr spielen können.",
+   "gegenwart": "Viertklässler kennen Wurfspiele aus Pause und Sportunterricht und streiten dort häufig über Regeln. Ein selbst gebautes Gerät, mit dem sie in derselben Stunde spielen, hat für sie einen unmittelbaren Zweck.",
+   "zukunft": "Planen, herstellen, erproben und verbessern ist der Ablauf, der bei Werkstücken aus Holz und bei Modellen wiederkehrt. Eine Anleitung zu schreiben, die andere ohne Nachfragen verstehen, wird später für jede Bauanleitung gebraucht.",
+   "struktur": "Drei Verbindungen hängen voneinander ab: die Schnur selbst, der gemeinsame Knoten und die Abbindung des Tuches. Der Knoten hält nur, weil er dicker ist als die abgebundene Öffnung. Ball, Schweiflänge und Griffstelle wirken auf den Flug und damit auf die Spielregel.",
+   "zugang": "Der Muster-Schweifball zieht sichtbar seinen Schweif durch die Luft und wirft die Frage auf, was er aushalten muss. Die Schnurarten sind zum Ziehen da. So beginnt die Planung bei der Belastung und nicht bei der Farbe.",
+   "reduktion": "Zur Wahl stehen drei Schnurarten und ein Abbindeverfahren. Färben, Nähen und das Fingerstricken aus der Werkstatttradition des Wurfballs bleiben weg, damit Zeit zum Spielen und Verbessern bleibt. Haltbarkeit wird nur durch Ziehen von Hand geprüft, ohne Messung.",
+   "methodik": "Die Anforderungen werden vor dem Bauen am Muster gesammelt und dienen später als Prüfmaßstab. Jedes Kind flicht am eigenen Klemmbrett, gebaut wird zu zweit, gespielt zu viert, weil ein Spiel Gegenüber braucht. Der Kartentausch zwischen Gruppen ersetzt ein Urteil der Lehrkraft: Ob eine Regel verständlich ist, zeigt sich am Verhalten der anderen.",
+   "diff": "Alle bauen an einem Ball mit, bestehen die Zugprobe, spielen und verbessern. Basis flicht Dreier-Zöpfe und beginnt mit einem Zielwurf. Erweitert wagt den runden Vierer-Zopf oder die Kordel und bewertet Griffstellen verschieden. Entschieden wird bei der Wahl in Phase zwei: Wer den Dreier-Zopf nicht aus dem Kopf kann, bleibt bei ihm und arbeitet mit Karte.",
+   "schwierig": "Die Kordel dreht sich wieder auf: Das Paar hält sie gespannt, bis beide Enden verknotet sind. Der Schweif rutscht aus dem Tuch: Die Kinder prüfen, ob der Knoten alle Enden fasst und die Schnur dicht darüber sitzt. Die Gruppe streitet über Regeln, ohne zu spielen: Die Lehrkraft lässt einen Probedurchgang mit dem ersten Vorschlag machen und erst danach ändern."
+  }
  },
  "blaetter": [
   {
@@ -451,6 +538,13 @@
     "klasse": "4"
    },
    "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Unsere Wahl: Welche zwei Schweife macht ihr und warum?",
+     "z": 3,
+     "loesung": "Zum Beispiel: zwei Dreier-Zöpfe, weil wir sie sicher können und sie breit und fest sind.",
+     "id": "b1b0"
+    },
     {
      "typ": "ueberschrift",
      "text": "Zugprobe",
@@ -495,8 +589,17 @@
      "typ": "aufgabe",
      "anw": "Welcher Knoten hält die Schweife im Ball fest? Warum kann er nicht herausrutschen?",
      "z": 2,
-     "loesung": "Ein Überhandknoten um alle Schweife. Er sitzt im Tuch über der Abbindung und ist dicker als die enge Stelle.",
+     "loesung": "Ein Überhandknoten um alle Schweife. Er sitzt im Tuch unter der Schnur und ist dicker als die enge Stelle.",
      "id": "b1b3"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20330%22%20width=%22660%22%20height=%22330%22%20font-family=%22Arial,%20sans-serif%22%3E%3Crect%20x=%224%22%20y=%224%22%20width=%22652%22%20height=%22322%22%20rx=%228%22%20fill=%22%23fff%22%20stroke=%22%23888%22%20stroke-width=%222%22/%3E%3Ctext%20x=%2220%22%20y=%2232%22%20font-size=%2220%22%20text-anchor=%22start%22%20fill=%22%23222%22%20font-weight=%22bold%22%3EUnser%20Ball:%20Zeichnet%20und%20beschriftet%20Knoten,%20Tuch%20und%20Schn%C3%BCre.%3C/text%3E%3C/svg%3E",
+     "ratio": 0.5,
+     "breite": 85,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
     },
     {
      "typ": "umbruch",

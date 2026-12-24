@@ -226,12 +226,12 @@
      2,
      3
     ],
-    "lehrer": "Gibt je eine Gruppe die Schachtel C in die Hand: „Füllt sie.“ Wartet, bis die Würfel ausgehen.\nFragt: „Ihr habt 60 Würfel. Wie bekommt ihr es trotzdem heraus?“\nSammelt Vorschläge, lässt ein Kind den Trick an C vorführen: Boden legen, eine Säule bis zum Rand, rechnen.\nSchreibt an: Bodenschicht · Anzahl der Schichten = Würfel.",
+    "lehrer": "Gibt jeder Gruppe eine der Schachteln B, C oder D: „Füllt sie.“ Wartet, bis die Würfel ausgehen.\nFragt: „Ihr habt 60 Würfel. Wie bekommt ihr es trotzdem heraus?“\nSammelt Vorschläge, lässt ein Kind den Trick an C vorführen: Boden legen, eine Säule bis zum Rand, rechnen.\nSchreibt an: Bodenschicht · Anzahl der Schichten = Würfel.",
     "kinder": "Merken: „Es fehlen Würfel.“\nÜberlegen allein, dann zu zweit.\nSchlagen vor: „Nur den Boden legen und dann schauen, wie hoch.“\nRechnen 25 · 4 = 100 und erklären, was 25 und was 4 bedeutet.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe eine der Schachteln, 60 Würfel"
+      "name": "je Gruppe 60 Würfel und eine der Schachteln B, C oder D"
      },
      {
       "typ": "karten",
@@ -356,12 +356,12 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt Schachtel E: „Hier sind 36 Würfel drin. Baut zwei andere Quader aus genau 36 Würfeln.“\nFragt: „Woran seht ihr, dass zwei Quader wirklich verschieden sind und nicht nur gedreht?“\nSammelt die Funde an der Tafel.",
+    "lehrer": "Gibt jeder Gruppe 12 Würfel dazu, sodass jedes Paar 36 hat. Zeigt Schachtel E: „Hier sind 36 Würfel drin. Baut zwei andere Quader aus genau 36 Würfeln.“\nFragt: „Woran seht ihr, dass zwei Quader wirklich verschieden sind und nicht nur gedreht?“\nSammelt die Funde an der Tafel.",
     "kinder": "Bauen einen Quader, notieren Länge, Breite, Höhe, bauen ihn um.\nSagen: „2 lang, 3 breit, 6 hoch.“\nStreichen gedrehte Doppelgänger.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar 36 bis 40 Zentimeterwürfel, Karopapier"
+      "name": "je Paar 36 Zentimeterwürfel, Karopapier"
      },
      {
       "typ": "blatt",
@@ -415,13 +415,13 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "36 Würfel in zwei Formen"
+      "name": "zweimal 36 Würfel als Gebäude 6 · 6 · 1 und 3 · 3 · 4"
      }
     ],
     "kommentar": "Zwei sehr verschiedene Formen mit gleichem Inhalt prüfen, ob die Kinder rechnen statt nach dem Aussehen zu urteilen."
    }
   ],
-  "material": "6 Gruppen: je 1 Schale mit 60 Zentimeterwürfeln und 1 Schachtel E (innen 4 · 3 · 3 cm)\nSchachteln A (9 · 6 · 1), B (3 · 3 · 12), C (5 · 5 · 4), D (12 · 3 · 2) je zweimal, offen, innen 1 mm größer als angegeben, Maße in cm\nKaropapier, Regal oder freier Tisch, Tonkarton und Klebeband für die Schachteln",
+  "material": "6 Gruppen: je 1 Schale mit 60 Zentimeterwürfeln, 1 Beutel mit 12 weiteren, und 1 Schachtel E (innen 4 · 3 · 3 cm)\nSchachteln A (9 · 6 · 1), B (3 · 3 · 12), C (5 · 5 · 4), D (12 · 3 · 2) je zweimal, offen, innen 1 mm größer als angegeben, Maße in cm\nKaropapier, Regal oder freier Tisch, Tonkarton und Klebeband für die Schachteln",
   "notizen": "Plan B\n– Zu wenige Zentimeterwürfel: in Sechsergruppen arbeiten oder Schachtel C nur vorn zeigen.\n– Zeit knapp: bei den 36ern nur ein neuer Quader je Paar.\nErwartetes Ergebnis\n– A 54, B 108, C 100, D 72, E 36. Regal: B, C, D, A.\nOrganisation\n– Würfelschalen mit Rand verwenden, am Ende je Gruppe in Zehnerreihen nachzählen.",
   "sachanalyse": "Rauminhalt und Einheitswürfel\n– Kinder sollen Körper mit Einheitswürfeln ausmessen und ihre Rauminhalte auf dieser Grundlage vergleichen [[pkcwgk]]\n– Körper beschreiben Kinder mit passenden Ausdrücken wie Ecke, Kante und rechtwinklig [[pkcwgk]]\nQuader und Würfel\n– Ein Quader hat 8 Ecken, 12 Kanten und 6 rechteckige Flächen, gegenüberliegende sind gleich groß [[pkkoerp]]\n– Beim Würfel sind alle 6 Flächen Quadrate [[pkcwgws 2]]\n– Jeder Würfel ist ein Quader, solche Beziehungen sollen Kinder erklären können [[pkcwgk]]\nHandelnd lernen\n– Herstellen, Vergleichen und Bauen mit Körpern samt passenden Plänen erschließen ihre Eigenschaften [[pkcwko]]\n– Beim Bauen mit Körpern helfen Fragen, die nach dem Warum der Form fragen [[pkcwg1 2]]\n– Als Hilfe dienen echte Körper und das Zählen von Flächen am Modell [[pkcwgws pkcwgws:1]] [[pkcwg1 1–2]]",
   "lernvoraussetzungen": "Malnehmen mit zweistelligen und einstelligen Zahlen gelingt. Quader und Würfel sind bekannt. Zentimeter als Länge ist vertraut. In Vierergruppen mit Aufgaben zu arbeiten ist geübt.",
@@ -494,7 +494,7 @@
     "tage": 5
    },
    {
-    "t": "Zentimeterwürfel besorgen (mindestens 360) und in 6 Schalen zu je 60 abzählen",
+    "t": "Zentimeterwürfel besorgen (mindestens 432): 6 Schalen zu je 60 und 6 Beutel zu je 12 abzählen",
     "tage": 1
    }
   ],
@@ -571,7 +571,7 @@
    "gegenwart": "Viertklässler packen Schultaschen, stapeln Kisten und wählen beim Einkaufen zwischen hohen und flachen Packungen. Dass die größere Packung nicht mehr enthalten muss, ist eine Erfahrung, die sie nachprüfen können.",
    "zukunft": "Aus der Schichtenrechnung entsteht später die Formel Länge mal Breite mal Höhe und die Umrechnung in Kubikdezimeter und Liter. Die Frage nach dem wenigsten Karton führt zur Oberfläche.",
    "struktur": "Der Rauminhalt hängt von drei Längen zugleich ab. Eine Schicht ist selbst ein Feld aus Reihen, der Quader eine Wiederholung dieser Schicht. Gleiche Würfelzahlen lassen sehr verschiedene Formen zu, und verschiedene Formen brauchen verschieden viel Karton.",
-   "zugang": "Eine Wette, die jedes Kind schriftlich abgibt, und zwei Schalen Würfel, die nicht reichen. Das erzeugt die Frage nach einem klügeren Weg als dem Auslegen. Alle können mitmachen, auch wer nur zählt.",
+   "zugang": "Eine Wette, die jedes Kind schriftlich abgibt, und eine Schale mit 60 Würfeln, die für die großen Schachteln nicht reicht. Das erzeugt die Frage nach einem klügeren Weg als dem Auslegen. Alle können mitmachen, auch wer nur zählt.",
    "reduktion": "Gemessen wird nur in Würfeln mit 1 cm Kante, die Schachtelmaße sind ganze Zahlen. Kubikzentimeter als Schreibweise, Liter und Formeln mit Buchstaben bleiben weg. Die Kartonwand wird als dünn angenommen, deshalb wird innen gemessen.",
    "methodik": "Zuerst passt alles in eine Schachtel, damit die Schicht als Einheit erfahren ist. Erst dann kommt der Mangel. Eine vorgegebene Formel würde das Problem vorwegnehmen. Vierergruppen mit Aufgaben verteilen Legen und Prüfen, weil ein Kind allein mit 60 Würfeln und vier Schachteln nicht fertig würde.",
    "diff": "Alle füllen E und berechnen A bis D. Basis: ganze Bodenschichten legen, bei den 36ern mit Schichten zu 12 oder 18 beginnen. Erweitert: nur drei Reihen legen, alle Quader suchen und den Karton vergleichen. Die Lehrkraft entscheidet nach Zeile E: Wer die Schichtzahl noch einzeln zählt, legt weiter ganze Schichten.",

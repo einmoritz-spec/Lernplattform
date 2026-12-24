@@ -6,28 +6,28 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Mit Kurzszenen handlungs- und produktionsorientiert arbeiten und sie als Hörszene gestalten",
+  "grobziel": "Hörtexte mit passenden Geräuschen ausstatten und als Hörszene darstellen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
-   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "kb": "Zuhören",
    "quelle": {
-    "id": "th26-d-mediennutzen",
-    "t": "handlungs- und produktionsorientiert arbeiten"
+    "id": "th26-d-6",
+    "t": "den Hörtext passend illustrieren, mit passenden Geräuschen ausstatten, szenisch darstellen"
    }
   },
-  "grobziel2": "Die stimmliche Gestaltung und Geräusche einer Hörszene beim Zuhören deuten",
+  "grobziel2": "Mit Kurzszenen handlungs- und produktionsorientiert arbeiten",
   "grobMeta2": {
    "th": [
     "sach",
     "sozial"
    ],
-   "kb": "Zuhören",
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "th10-d-2",
-    "t": "Mimik, Gestik und stimmliche Gestaltung deuten"
+    "id": "th26-d-mediennutzen",
+    "t": "handlungs- und produktionsorientiert arbeiten"
    }
   },
   "kinderziel": "Heute machen wir eine Geschichte, die man nur mit den Ohren versteht.",
@@ -136,11 +136,11 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Tuch als Sichtschutz"
+      "name": "1 Tuch als Sichtschutz"
      },
      {
       "typ": "frei",
-      "name": "Backblech, Reis, Butterbrotpapier, 2 Holzklötze"
+      "name": "Backblech, 250 g Reis, Butterbrotpapier, 2 Holzklötze"
      }
     ],
     "kommentar": "Die Kinder erleben zuerst als Zuhörende, dass ein Geräusch ein Bild im Kopf erzeugt. Genau diese Wirkung sollen sie später selbst herstellen.",
@@ -161,20 +161,22 @@
      1,
      4
     ],
-    "lehrer": "Sagt den Satz „Da ist jemand.“ flüsternd, fröhlich und erschrocken: „Was ändert sich?“\nSpielt eine Mini-Szene zweimal: erst nur erzählt („Es klopft, Ali bekommt Angst.“), dann mit Klopfen, Pause und zittriger Stimme: „Wobei seht ihr mehr?“\nSchreibt an: Stimme, Geräusch, Pause.\nFüllt mit der Klasse eine Zeile des Geräuschplans an der Tafel aus und erklärt die vier Ämter.",
+    "lehrer": "Sagt den Satz „Da ist jemand.“ flüsternd, fröhlich und erschrocken: „Was ändert sich?“\nSpielt die Mini-Szene von der Karte zweimal: erst nur erzählt, dann mit Klopfen, Pause und zittriger Stimme: „Wobei seht ihr mehr?“\nSchreibt an: Stimme, Geräusch, Pause.\nFüllt mit der Klasse eine Zeile des Geräuschplans an der Tafel aus und erklärt mit den Amtskarten die vier Ämter.",
     "kinder": "Hören die Unterschiede: „leise“, „zittrig“, „lacht“.\nVergleichen: „Beim zweiten habe ich Angst gespürt.“\nNennen Beispiele für Geräusche und Pausen.\nDiktieren die Beispielzeile: Es klopft, „Wer ist da?“, Klötze, leise, danach Pause.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafel mit vergrößerter Plan-Zeile"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Vormachen: zwei Fassungen"
      },
      {
       "typ": "frei",
       "name": "2 Holzklötze"
-     },
-     {
-      "typ": "blatt",
-      "ref": "b1"
      }
     ],
     "kommentar": "Der Vergleich von erzählt und gespielt zeigt, dass Ton hier das Sichtbare ersetzt. Die gemeinsame Zeile entlastet das Ausfüllen in der Gruppe.",
@@ -195,12 +197,18 @@
      1,
      4
     ],
-    "lehrer": "Gibt jeder Vierergruppe eine Szenenkarte verdeckt: „Verratet sie niemandem.“\nVerteilt Ämter: Regie, Geräusch 1, Geräusch 2, Sprecher.\nStellt die Geräuschekiste auf jeden Tisch und legt je Gruppe einen Geräuschplan dazu: „Die Regie schreibt. Die Geräuschemacher zeichnen ihre Zeichen ein.“\nFragt an den Tischen: „Woran hört man, wo ihr seid? Wo braucht es eine Pause?“",
+    "lehrer": "Gibt jeder Vierergruppe eine Szenenkarte verdeckt: „Verratet sie niemandem.“\nVerteilt die Amtskarten: Regie, Geräusch 1, Geräusch 2, Sprecher.\nStellt die Geräuschekiste auf jeden Tisch und legt je Gruppe einen Geräuschplan dazu: „Die Regie schreibt. Die Geräuschemacher zeichnen ihre Zeichen ein.“\nFragt an den Tischen: „Woran hört man, wo ihr seid? Wo braucht es eine Pause?“",
     "kinder": "Lesen ihre Szenenkarte zweimal leise.\nProbieren kurz Geräusche aus und tragen jeden Moment in den gemeinsamen Plan ein: was passiert, wer spricht was, welches Geräusch, wie laut.\nErfinden eigene Sätze dazu. Jedes Kind bekommt mindestens einen Satz oder Ruf.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "6 Szenenkarten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Szenenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Amtskarten"
      },
      {
       "typ": "frei",
@@ -226,6 +234,16 @@
      "Fertig, wenn alle Momente im Plan stehen.",
      "Regie liest den Plan vor, jeder weiß seinen Einsatz.",
      "Geräuschplan, ein Blatt je Gruppe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Geräusch 1 und 2: probieren Dinge aus der Kiste aus, zeichnen ihre Zeichen (Tropfen, Fuß, Blitz) in die Geräuschspalte und sprechen je einen Ruf."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Regie und Sprecher: legen zu jedem Moment Lautstärke und Pause fest, erfinden die Sätze und entscheiden, ob eine Erzählstimme nötig ist."
+     }
     ]
    },
    {
@@ -265,11 +283,11 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Geräuschekisten"
+      "name": "6 Geräuschekisten"
      },
      {
-      "typ": "frei",
-      "name": "Geräuschpläne"
+      "typ": "blatt",
+      "ref": "b1"
      },
      {
       "typ": "werkz",
@@ -303,7 +321,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Bildet Hörpaare: Gruppe 1 und 2, 3 und 4, 5 und 6.\nLässt jede Gruppe hinter dem Tuch spielen, die anderen schließen die Augen.\nFragt zuerst die Partnergruppe: „Wo wart ihr? Was ist passiert? Woran habt ihr das gehört?“, dann eine weitere Stimme.\nSchreibt je Gruppe in zwei Wörtern an: erkannt und unklar.",
+    "lehrer": "Bildet Hörpaare: Gruppe 1 und 2, 3 und 4, 5 und 6.\nLässt jede Gruppe hinter dem Tuch spielen, alle anderen schließen die Augen und überlegen still: Wo ist das?\nFragt zuerst die Partnergruppe: „Wo wart ihr? Was ist passiert? Woran habt ihr das gehört?“, dann ein Kind aus einer weiteren Gruppe.\nSchreibt je Gruppe in zwei Wörtern an: erkannt und unklar.",
     "kinder": "Spielen ihre Szene, etwa eine Minute.\nDie Zuhörenden beschreiben: „Ihr wart draußen, erst Wind, dann Regen.“\nDie Spielenden hören die Vermutungen, ohne zu verbessern, und vergleichen mit ihrem Plan.\nDie Partnergruppe nennt eine Stelle, die unklar war.",
     "medien": [
      {
@@ -311,16 +329,27 @@
       "name": "Tuch über zwei Stühlen oder Kartenständer"
      },
      {
-      "typ": "frei",
-      "name": "Geräuschekisten"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfänge für Zuhörende"
      },
      {
       "typ": "frei",
-      "name": "Tafel"
+      "name": "6 Geräuschekisten"
      }
     ],
     "kommentar": "Erst das Raten der anderen zeigt, was wirklich zu hören war. Weil jede Gruppe eine eigene Szene hat, kann niemand den Inhalt vorher wissen.",
-    "kommentarAp": "Die Partnergruppe übernimmt Verantwortung fürs Zuhören. Rückmeldungen beziehen sich auf die Szene, nicht auf Personen."
+    "kommentarAp": "Die Partnergruppe übernimmt Verantwortung fürs Zuhören. Rückmeldungen beziehen sich auf die Szene, nicht auf Personen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Zuhörenden beginnen mit „Ich glaube, wir sind …“ und „Ich habe … gehört“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Zuhörenden sagen außerdem, woran sie eine Stimmung oder ein Gefühl gehört haben."
+     }
+    ]
    },
    {
     "phase": "Nachbessern und noch einmal hören",
@@ -337,7 +366,7 @@
      3,
      4
     ],
-    "lehrer": "Sagt: „Ändert genau eine Stelle: die, die unklar war.“ War alles klar, wird eine Stelle spannender gemacht.\nNach 7 Minuten spielen die Hörpaare sich leise in drei Ecken nur die neue Stelle vor.\nKann nur mit Einverständnis der Eltern und ohne Namen eine Gruppe mit dem Tablet aufnehmen.",
+    "lehrer": "Sagt: „Ändert genau eine Stelle: die, die unklar war.“ War alles klar, wird eine Stelle spannender gemacht.\nNach 7 Minuten spielen die Hörpaare sich leise in drei Ecken nur die neue Stelle vor und fragen: „Woran hörst du es jetzt?“\nNimmt nur dann mit dem Tablet auf, wenn die Schule das erlaubt und von allen Kindern der Gruppe eine Einwilligung der Eltern vorliegt, und ohne Namen.",
     "kinder": "Suchen die unklare Stelle im Plan, probieren zwei Möglichkeiten und wählen eine.\nSpielen die neue Fassung der Partnergruppe vor.\nDie Partnergruppe sagt: „Jetzt höre ich …“ oder „Noch nicht klar, weil …“.\nTragen die Änderung unten in den Plan ein.",
     "medien": [
      {
@@ -346,11 +375,11 @@
      },
      {
       "typ": "frei",
-      "name": "Geräuschekisten"
+      "name": "6 Geräuschekisten"
      },
      {
       "typ": "frei",
-      "name": "Tablet, falls Einverständnis vorliegt"
+      "name": "Tablet, nur mit Einwilligung"
      }
     ],
     "kommentar": "Eine einzige Änderung ist überschaubar und ihre Wirkung lässt sich direkt prüfen. So wird Überarbeiten zu einem Versuch mit Testpublikum.",
@@ -387,16 +416,17 @@
       "name": "Backblech und Reis"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit Stimme, Geräusch, Pause"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die drei Werkzeuge an der Tafel werden mit erlebten Stellen verbunden und so auf andere Hörspiele übertragbar.",
     "kommentarAp": "Jede Gruppe hört, dass etwas von ihr im Kopf der anderen geblieben ist."
    }
   ],
-  "material": "Zum Vormachen: Tuch, Backblech, 250 g Reis, 1 Bogen Butterbrotpapier, 2 Holzklötze\n6 Geräuschekisten, je: Becher mit Reis, flacher Karton oder Blech, 2 Holzklötze, 2 leere Joghurtbecher, 1 Bogen Butterbrotpapier, 1 Bogen Zeitungspapier, Löffel und Becher aus Metall\n6 Szenenkarten (Text in den Notizen)\nBlatt „Unser Geräuschplan“, 1 je Gruppe (6 Stück)\nTuch über zwei Stühlen oder Kartenständer, Tafel, Bleistifte\nWahlweise 1 Tablet zum Aufnehmen (nur mit Einverständnis)\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Stimme, Geräusch und Pause erzählen das, was man sonst sehen würde.\n– Ein Geräuschplan hält fest, wer wann klingt. Die Zuhörenden sind der Prüfstein.\n\nSzenenkarten (je drei Momente, Sätze erfinden die Kinder selbst dazu)\n– 1 Gewitter am Zeltplatz: Wind kommt auf. Tropfen fallen aufs Zelt. Es donnert, alle kriechen hinein.\n– 2 Nachts im Schulhaus: Eine Uhr tickt. Schritte auf der Treppe. Es ist der Hausmeister mit seinem Pausenbrot.\n– 3 Morgens in der Küche: Ein Wecker klingelt. Etwas brutzelt in der Pfanne. Das Müsli läuft in der Schüssel über.\n– 4 Im Wald: Schritte im Laub. Ein Specht klopft. Plötzlich Regen.\n– 5 Am Lagerfeuer: Das Feuer knistert. Eine Eule ruft. Jemand erschrickt und lacht dann.\n– 6 Auf dem Reiterhof: Ein Pferd trabt heran. Ein Tor quietscht. Das Pferd schnaubt und wird gelobt.\n\nVorher ausprobieren\n– Reis langsam auf das Blech rieseln: Es muss wie Regen klingen. Butterbrotpapier sanft knittern: wie Feuer. Joghurtbecher im Wechsel aufsetzen: wie Hufe. Blech oder Karton schütteln: wie Donner. Klingt etwas nicht, ein anderes Material nehmen.\n\nDifferenzierung\n– Basis: Geräuschemacher, zeichnet Zeichen in die Spalte „Geräusch“ (Tropfen, Fuß, Blitz), ein kurzer Ruf genügt.\n– Erweitert: Regie, legt Lautstärke und Pausen fest und sagt, ob eine Erzählstimme nötig ist.\n– Ämter: Geräusch 1 und 2 sprechen auch je einen Satz oder Ruf, die Regie ebenfalls.\n– Sprache: Sätze in Familiensprachen sind möglich, die Stimme verrät das Gefühl.\n\nWenn die Zeit knapp wird\n– Nur zwei Momente je Szene. Beim Nachbessern entfällt das Vorspielen, die Regie prüft allein.\n\nSicherheit\n– Reis bleibt im Becher oder auf dem Blech und kommt nicht in Mund oder Ohren. Verschütteten Reis sofort aufkehren, Rutschgefahr.\n– Nichts direkt am Ohr anderer Kinder schlagen oder rufen.",
+  "material": "Zum Vormachen: 1 Tuch, 1 Backblech, 250 g Reis, 1 Bogen Butterbrotpapier, 2 Holzklötze\n6 Geräuschekisten, je: Becher mit Reis und Deckel, flacher Karton oder Blech, 2 Holzklötze, 2 leere Joghurtbecher, 1 Bogen Butterbrotpapier, 1 Bogen Zeitungspapier, Metalllöffel und Metallbecher\n1 Tuch über zwei Stühlen oder Kartenständer\nBleistifte, Handfeger und Schaufel\nWahlweise 1 Tablet",
+  "notizen": "Plan B\n– Wird die Zeit knapp, spielt jede Gruppe nur zwei Momente. Beim Nachbessern entfällt das Vorspielen, die Regie prüft mit geschlossenen Augen.\n– Klingt ein Geräusch nicht, darf der Mund es machen.\n– Fehlt ein Kind, übernimmt die Regie das Geräusch 2.\n\nErwartete Ergebnisse\n– Ein Plan mit drei Momenten, Sätzen, Geräuschzeichen und mindestens einer Pause.\n– Eine geänderte Stelle, unten im Plan notiert.\n\nSicherheit\n– Reis kommt nicht in Mund oder Ohren. Verschütteten Reis sofort aufkehren, Rutschgefahr.\n– Nichts direkt am Ohr anderer Kinder schlagen oder rufen.\n\nOrganisation\n– Sätze in Familiensprachen sind möglich, die Stimme verrät das Gefühl.\n– Zum Proben verteilen sich die Gruppen möglichst weit, ein Flur entlastet.",
   "sachanalyse": "Hören als Teil des Deutschunterrichts\n– Hörspiele, Hörbücher und Podcasts zählen zu den Texten, mit denen sich der Deutschunterricht befasst [[kmkdp22 18]]\n– Hörspiele gehören zu den Medienerfahrungen, die viele Kinder schon mitbringen [[lpdth26 26]]\n– Kinder vergleichen dieselbe Geschichte in verschiedenen Medien, etwa ein Märchen als Buch und als Film [[kmkdp22 19]]\nGestalten und veröffentlichen\n– Ton gehört neben Bild, Wort und Abbildung zu den Gestaltungsmitteln [[lpdlsa26 30]]\n– Zu den eigenen Produkten der Kinder gehören Podcasts und szenische Lesungen [[lpdlsa26 30]]\n– Wer eigene Produkte veröffentlicht, muss auf Datenschutz achten [[lpdth26 22]]\n– Auch das Urheberrecht ist beim Veröffentlichen zu beachten [[lpdth26 22]]\nNachdenken über Medien\n– Kinder beschreiben ihre Erfahrungen mit digitalen Formaten und setzen sich kritisch damit auseinander [[kmkdp22 19]]",
   "lernvoraussetzungen": "Die Kinder kennen Hörspiele aus ihrem Alltag, lesen kurze Szenenkarten und notieren Stichwörter. Gruppenarbeit mit Ämtern ist ihnen bekannt oder wird an der Tafel erklärt.",
   "lv": {
@@ -471,7 +501,173 @@
    "Die Schülerinnen und Schüler können beim Hören einer fremden Szene ohne Bild treffend Ort und Ereignisse beschreiben.",
    "Die Schülerinnen und Schüler können nach der Rückmeldung der Zuhörenden gezielt eine Stelle der eigenen Hörszene verbessern.",
    "Die Schülerinnen und Schüler können an einer Stelle der Hörszene verständlich die Wahl eines Geräuschs oder einer Sprechweise begründen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Satz, vier Stimmen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Legt je Paar vier Gefühlskarten verdeckt hin.\nSagt: „Zieh eine Karte und sag nur: Die Tür ist offen. Zeig nichts mit dem Gesicht, dein Partner hat die Augen zu.“\nFragt danach: „Woran hast du das Gefühl gehört?“",
+   "kinder": "Sprechen den Satz ängstlich, fröhlich, wütend oder geheimnisvoll.\nRaten mit geschlossenen Augen und nennen den Grund: „Du hast leise und zittrig gesprochen.“\nTauschen die Rollen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Gefühlskarten"
+    }
+   ],
+   "kommentar": "Die Stimme wird allein, ohne Geräusche, als Werkzeug geprüft. Die Reserve lohnt sich, wenn das Nachbessern schnell gelingt."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Szenenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Gewitter am Zelt\nWind kommt auf. Tropfen fallen aufs Zelt. Es donnert, alle kriechen hinein."
+     },
+     {
+      "v": "2 Nachts im Schulhaus\nEine Uhr tickt. Schritte auf der Treppe. Der Hausmeister packt sein Brot aus."
+     },
+     {
+      "v": "3 Morgens in der Küche\nEin Wecker klingelt. Etwas brutzelt in der Pfanne. Ein Glas kippt um."
+     },
+     {
+      "v": "4 Im Wald\nSchritte im Laub. Ein Specht klopft. Plötzlich Regen."
+     },
+     {
+      "v": "5 Am Lagerfeuer\nDas Feuer knistert. Eine Eule ruft. Jemand erschrickt und lacht dann."
+     },
+     {
+      "v": "6 Auf dem Reiterhof\nEin Pferd trabt heran. Ein Tor quietscht. Das Pferd schnaubt und wird gelobt."
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Amtskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Regie: schreibt den Plan und gibt Handzeichen",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Geräusch 1: macht Geräusche und ruft einmal",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "Geräusch 2: macht Geräusche und ruft einmal",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "Sprecher: spricht die meisten Sätze",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfänge für Zuhörende",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich glaube, wir sind …"
+     },
+     {
+      "v": "Ich habe … gehört."
+     },
+     {
+      "v": "Unklar war für mich …"
+     },
+     {
+      "v": "Jetzt höre ich …"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Eine Geschichte für die Ohren\n\nStimme      Wer spricht? Wie fühlt er sich?\nGeräusch    Was passiert? Wo sind wir?\nPause       Jetzt wird es spannend.\n\nHandzeichen der Regie\nHand flach nach unten = leiser\nHand hoch = lauter\nFaust = Pause\n\nHörtest\nGruppe   erkannt   unklar"
+   },
+   {
+    "id": "k5",
+    "name": "Vormachen: zwei Fassungen",
+    "art": "text",
+    "text": "Erzählt:\n„Es klopft an der Tür. Ali bekommt Angst.“\n\nGespielt:\n(dreimal mit dem Holzklotz klopfen)\n(Pause, bis drei zählen)\nZittrig: „Wer ist da?“\n(noch einmal klopfen, lauter)\nFlüsternd: „Da ist jemand.“"
+   },
+   {
+    "id": "k6",
+    "name": "Gefühlskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "ängstlich"
+     },
+     {
+      "v": "fröhlich"
+     },
+     {
+      "v": "wütend"
+     },
+     {
+      "v": "geheimnisvoll"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "6 Geräuschekisten packen, jede mit denselben Dingen",
+    "tage": 2
+   },
+   {
+    "t": "Jedes Geräusch ausprobieren: Reis rieseln als Regen, Butterbrotpapier als Feuer, Becher als Hufe, Karton schütteln als Donner. Was nicht klingt, austauschen.",
+    "tage": 2
+   },
+   {
+    "t": "Falls aufgenommen werden soll: Regeln der Schule klären und Einwilligungen der Eltern einholen",
+    "tage": 14
+   },
+   {
+    "t": "Karten drucken und schneiden, je Gruppe einen Geräuschplan kopieren",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Eine Szene aus drei Momenten zeigt im Kleinen, wie jedes Hörspiel arbeitet: Was man nicht sehen kann, muss hörbar werden. Die Entscheidung zwischen Stimme, Geräusch und Pause stellt sich bei jedem gehörten Text wieder.",
+   "gegenwart": "Viele Drittklässler hören Hörspiele zum Einschlafen oder im Auto, ohne darauf zu achten, wie sie gemacht sind. Hier stehen sie selbst auf der anderen Seite und merken, warum man beim Hören weiß, dass es regnet oder jemand Angst hat.",
+   "zukunft": "Wer Wirkungen von Ton gezielt herstellt, kann später Filme, Podcasts und Lesungen auf ihre Mittel hin untersuchen. Das Ändern nach einer Hörprobe ist dasselbe Vorgehen wie das Überarbeiten eines eigenen Textes nach einer Rückmeldung.",
+   "struktur": "Ein Geschehen wird in eine Abfolge hörbarer Zeichen übersetzt. Geräusche sagen, wo und was, Stimmen sagen, wer und wie es ihm geht, Pausen lenken die Erwartung. Ob das gelingt, entscheidet sich erst bei denen, die die Szene nicht kennen.",
+   "zugang": "Reis auf einem Blech wird hinter einem Tuch zu Regen. Diese Täuschung erlebt jedes Kind an sich selbst und fragt von allein, wie sie zustande kommt. Die geheime Szenenkarte gibt der eigenen Arbeit ein Rätsel als Ziel.",
+   "reduktion": "Die Szenen haben nur drei Momente und entstehen ohne Schnitt, Musik und Aufnahmetechnik. So bleibt die Aufmerksamkeit bei Stimme, Geräusch und Pause. Dass ein Geräusch nur ähnlich klingen und nicht vom echten Ding stammen muss, ist die fachliche Kernaussage und keine Vereinfachung.",
+   "methodik": "Erst hören, dann benennen, dann selbst planen: Die Wirkung ist erlebt, bevor die Wörter dafür angeschrieben werden. Der schriftliche Plan steht vor dem Proben, damit nicht die lauteste Idee gewinnt. Gespielt wird live hinter einem Tuch statt aufgenommen, weil sich eine Stelle so sofort ändern und erneut prüfen lässt.",
+   "diff": "Alle proben, spielen mit und sprechen mindestens einen Satz oder Ruf. Basis übernimmt ein Geräuschamt, zeichnet Zeichen und begründet mit „weil es klingt wie …“. Erweitert führt Regie oder spricht, legt Pausen und Lautstärke fest und urteilt über die Erzählstimme. Sitzt eine Gruppe nach fünf Minuten ohne Eintrag, liest die Lehrkraft die Szenenkarte mit ihr Moment für Moment.",
+   "schwierig": "Alle Geräusche klingen gleichzeitig: Die Regie zeigt jeden Einsatz einzeln an. Die Gruppe glaubt, ihre Szene sei klar, weil sie sie selbst kennt: Die Vermutungen der Zuhörenden abwarten und nicht erklären lassen. Beim zweiten Hören kennen die Zuhörenden den Inhalt schon: Darum sollen sie das Geräusch nennen, an dem sie es jetzt hören."
+  }
  },
  "blaetter": [
   {

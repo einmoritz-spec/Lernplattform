@@ -127,8 +127,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt zwei Fühlsäcke in verschiedene Richtungen in den Kreis. Legt den Finger auf den Mund: Erst fühlen, nicht gucken.\nFragt jedes Kind beim Weitergeben nur: „Wie fühlt es sich an?“\nZieht Schwamm und Stein heraus: „Der Schwamm ist …? Der Stein ist …?“\nLegt nacheinander die sechs großen Wortkarten aus, liest jede vor, zeigt das Zeichen darauf und macht eine Bewegung dazu.",
-    "kinder": "Greifen in den Sack, ohne hineinzusehen, und sagen ein Wort, zum Beispiel „weich“, „hart“, „löchrig“.\nAntworten: „Der Schwamm ist weich.“ „Der Stein ist hart.“\nSprechen die sechs Wörter nach und machen die Bewegung mit.",
+    "lehrer": "Gibt zwei Fühlsäcke in verschiedene Richtungen in den Kreis. Legt den Finger auf den Mund: Erst fühlen, nicht gucken.\nFragt jedes Kind beim Weitergeben nur: „Wie fühlt es sich an?“\nZieht Schwamm und Stein heraus: „Der Schwamm ist …? Der Stein ist …?“\nLegt nacheinander die sechs Bildkarten aus, spricht jedes Wort vor und macht eine Bewegung dazu.\nSagt: „Gleich suchen unsere Füße Wörter.“ Lässt Schuhe und Socken ausziehen, wer mag.",
+    "kinder": "Greifen in den Sack, ohne hineinzusehen, und sagen ein Wort, zum Beispiel „weich“, „hart“, „löchrig“.\nAntworten: „Der Schwamm ist weich.“ „Der Stein ist hart.“\nSprechen die sechs Wörter nach und machen die Bewegung mit.\nStellen Schuhe und Socken an ihren Platz.",
     "medien": [
      {
       "typ": "frei",
@@ -137,7 +137,7 @@
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Große Wortkarten"
+      "name": "Große Wortkarten mit Bild"
      }
     ],
     "kommentar": "Das Wort kommt erst aus der Hand, dann aus dem Mund. So hängt jedes Wort an einem Gefühl und nicht an einem Schriftbild.",
@@ -158,8 +158,8 @@
      1,
      4
     ],
-    "lehrer": "Zeigt an einer Gruppe: Ein Kind führt, eines fühlt, eines hält die Zeichenkarten. Dann wird getauscht.\nSchickt je vier Gruppen auf einen der zwei Wege, jede auf ein anderes Feld. Schlägt etwa alle 90 Sekunden die Klangschale: ein Feld weiter.\nGeht mit und fragt: „Wie ist die Matte? Sag den ganzen Satz.“\nLässt verschiedene Wörter stehen, wenn das Kind zeigen kann, was es meint.",
-    "kinder": "Führen ein Kind an der Hand auf das Feld, warten und fragen: „Wie ist es?“\nDas fühlende Kind sagt zum Beispiel: „Die Matte ist kratzig.“\nAlle drei fühlen nacheinander. Dann wählt die Gruppe eine Zeichenkarte und legt sie neben das Feld.\nGehen beim Klang ein Feld weiter, bis alle sechs Felder besucht sind.",
+    "lehrer": "Zeigt an einer Gruppe: Ein Kind führt, eines steht mit den Füßen auf dem Feld, eines hält die Karten. Wer führt und wer die Karten hält, fühlt gleichzeitig mit der Hand.\nSchickt je vier Gruppen auf einen der zwei Wege, jede auf ein anderes Feld. Schlägt etwa alle 90 Sekunden die Klangschale: ein Feld weiter, und die Rollen wandern.\nGeht mit und fragt: „Wie ist die Matte? Sag den ganzen Satz.“\nLässt verschiedene Wörter stehen, wenn das Kind zeigen kann, was es meint.\nLässt am Ende die Socken wieder anziehen.",
+    "kinder": "Führen ein Kind an der Hand auf das Feld und fragen: „Wie ist es?“\nFühlen zu dritt: ein Kind mit den Füßen, zwei mit den Händen.\nSagen zum Beispiel: „Die Matte ist kratzig.“\nWählen gemeinsam eine Zeichenkarte und legen sie neben das Feld.\nGehen beim Klang ein Feld weiter und tauschen die Rollen.",
     "medien": [
      {
       "typ": "frei",
@@ -171,13 +171,13 @@
       "name": "Zeichenkarten für die Gruppen"
      }
     ],
-    "kommentar": "Die Füße fühlen ungewohnt deutlich. Weil die Gruppe sich auf eine Karte einigen muss, sprechen die Kinder über ihr Wort.",
-    "kommentarAp": "Die festen Rollen Führen, Fühlen, Karten halten geben jedem Kind sofort etwas zu tun. Wer die Socken anlassen möchte oder lieber mit den Händen fühlt, darf das ohne Erklärung.",
+    "kommentar": "Füße und Hände fühlen dasselbe Feld zur gleichen Zeit, die Kinder können ihre Eindrücke sofort vergleichen. Weil die Gruppe sich auf eine Karte einigen muss, sprechen sie über ihr Wort.",
+    "kommentarAp": "Die Rollen Führen, Stehen und Karten halten geben jedem Kind etwas zu tun. Wer die Socken anlassen möchte oder lieber nur mit den Händen fühlt, darf das ohne Erklärung.",
     "auftrag": [
      "10 Minuten",
      "Führt ein Kind auf das Feld. Fühlt, sagt ein Wort und legt eine Karte dazu.",
-     "Zu dritt, bei jedem Kind wechseln die Rollen",
-     "Zeichen auf den Karten, Lehrkraft",
+     "Zu dritt, an jedem Feld wechseln die Rollen",
+     "Bilder auf den Karten, Lehrkraft",
      "Fertig, wenn ihr auf allen sechs Feldern wart.",
      "Eure Karte liegt neben jedem Feld",
      "Fühlweg und Zeichenkarten"
@@ -207,17 +207,17 @@
     "tz": [
      2
     ],
-    "lehrer": "Ruft ein Wort und hält die Karte hoch: „Ich sage weich. Ihr zeigt und ruft das Gegenteil!“\nSpielt alle drei Paare mehrmals: weich und hart, kratzig und glatt, warm und kalt.\nLegt die Gegenstände in die Mitte: „Holt etwas, das das Gegenteil vom Schwamm ist.“\nLegt mit den Kindern die großen Karten paarweise nebeneinander.",
-    "kinder": "Machen sich steif wie ein Brett und rufen „hart!“ oder lassen die Arme baumeln und rufen „weich!“\nHolen einen passenden Gegenstand und sagen: „Der Stein ist hart, der Schwamm ist weich.“\nEntscheiden, welche Karten zusammengehören.",
+    "lehrer": "Ruft ein Wort und hält die Karte hoch: „Ich sage weich. Ihr zeigt und ruft das Gegenteil!“\nVereinbart Bewegungen: hart steif wie ein Brett, weich Arme baumeln, kratzig Finger kratzen in der Luft, glatt die Hand streicht flach, warm sich sonnen, kalt zittern.\nSpielt alle drei Paare mehrmals.\nLegt die Gegenstände in die Mitte: „Holt etwas, das das Gegenteil vom Schwamm ist.“\nLegt mit den Kindern die großen Karten paarweise nebeneinander.",
+    "kinder": "Rufen das Gegenwort und zeigen die Bewegung dazu.\nHolen abwechselnd einen passenden Gegenstand und sagen: „Der Stein ist hart, der Schwamm ist weich.“\nEntscheiden, welche Karten zusammengehören.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Große Wortkarten"
+      "name": "Große Wortkarten mit Bild"
      },
      {
       "typ": "frei",
-      "name": "Gegenstände zum Fühlen: Stein, Schwamm, Löffel, Wolle, Schleifpapier, Watte"
+      "name": "Stein, Schwamm, Löffel, Wollknäuel, Schleifpapier, Watte"
      }
     ],
     "kommentar": "Gegensätze werden mit dem Körper gezeigt. Die Paare ordnen den Wortschatz und helfen, ein Wort über sein Gegenteil abzurufen.",
@@ -247,17 +247,17 @@
     "tz": [
      3
     ],
-    "lehrer": "Macht es vor: Fühlt in ein Säckchen und sagt: „Mein Ding ist glatt und kalt. Was könnte es sein?“\nGibt jedem Paar ein Säckchen. Nach jedem Raten wird nachgesehen, dann tauscht das Paar sein Säckchen mit den Nachbarn.\nHört zu und hilft mit den großen Karten, wenn ein Wort fehlt.",
-    "kinder": "Ein Kind fühlt ohne hinzusehen und sagt: „Mein Ding ist weich und warm.“\nDas andere rät: „Ist es die Wolle?“ Beide sehen nach.\nTauschen die Rollen und dann das Säckchen.",
+    "lehrer": "Zeigt alle zwölf Dinge auf einem Tuch und benennt sie. Deckt sie zu und steckt sie unter dem Tuch in die Säckchen.\nMacht es vor: fühlt in ein Säckchen und sagt: „Mein Ding ist glatt und kalt. Was könnte es sein?“\nGibt jedem Paar ein Säckchen. Nach dem Raten wird nachgesehen, dann tauscht das Paar sein Säckchen mit den Nachbarn.\nHört zu und hilft mit den Bildkarten, wenn ein Wort fehlt.",
+    "kinder": "Sehen die Dinge an und sprechen die Namen nach.\nEin Kind fühlt, ohne hinzusehen, und sagt: „Mein Ding ist weich und warm.“\nDas andere rät: „Ist es die Wolle?“ Beide sehen nach.\nTauschen die Rollen und dann das Säckchen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "12 Tastsäckchen mit je einem Gegenstand"
+      "name": "12 Tastsäckchen mit je einem Gegenstand, 1 Tuch"
      },
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Große Wortkarten als Wörterhilfe an der Tafel"
+      "name": "Große Wortkarten mit Bild"
      }
     ],
     "kommentar": "Das Rätsel verlangt, dass die Wörter ein Ding wirklich kenntlich machen. Am Raten merkt das Kind selbst, ob ein Wort genügt.",
@@ -297,25 +297,25 @@
      1,
      2
     ],
-    "lehrer": "Legt das Plakat mit den sechs aufgeklebten Stoffproben in die Mitte.\nZeigt ein Feld: „Welche Karten lagen dort? Waren alle gleich?“\nLässt zu jeder Probe die große Karte legen, Gegenteile nebeneinander.\nDaumenprobe: „Ich kann sagen, wie sich etwas anfühlt.“ Fragt: „Was ist zu Hause kratzig?“",
+    "lehrer": "Legt das Plakat mit den sechs aufgeklebten Proben in die Mitte.\nZeigt ein Feld: „Welche Karten lagen dort? Waren alle gleich?“\nLässt zu jeder Probe die große Karte legen, Gegenteile nebeneinander.\nDaumenprobe: „Ich kann sagen, wie sich etwas anfühlt.“ Fragt: „Was ist zu Hause kratzig?“",
     "kinder": "Nennen die Wörter zu den Feldern und sehen, dass manchmal zwei Wörter passen: „Die Fliese ist kalt und auch glatt.“\nLegen die Karten zu den Proben und sagen den Satz.\nZeigen mit dem Daumen und nennen Beispiele von zu Hause.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Plakat mit 6 Stoffproben, Klebestift"
+      "name": "Plakat mit 6 aufgeklebten Proben"
      },
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Große Wortkarten"
+      "name": "Große Wortkarten mit Bild"
      }
     ],
     "kommentar": "Das Plakat hält die drei Gegensatzpaare sichtbar fest. Verschiedene Karten an einem Feld zeigen, dass ein Ding mehrere Eigenschaften hat.",
     "kommentarAp": "Jede Gruppe findet ihre Wahl wieder. Der Blick nach Hause lässt jedes Kind etwas Eigenes beitragen, ohne Privates erzählen zu müssen."
    }
   ],
-  "material": "2 Fühlwege mit je 6 Feldern: Kissen, Holzbrett, Kokos-Fußmatte, Kunststoff-Tischset, Fliese, gefaltete Wolldecke (je 2 Stück), Antirutschmatten und Kreppband\n2 Fühlsäcke (Stoffbeutel) mit je 1 Schwamm und 1 Stein\n12 Tastsäckchen mit je 1 Gegenstand: Stein, Schwamm, Löffel, Wollknäuel, Watte, Korken, Feder, Murmel, Bürste, Filzrest, Holzklotz, Schleifpapier\n1 Plakat mit je einer kleinen Probe der 6 Felder, Klebestift\nKlangschale",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Es gibt Wörter, die sagen, wie sich etwas anfühlt, und oft ein Gegenwort dazu.\n– Alles bleibt mündlich. Der Fachbegriff Adjektiv fällt nicht, verglichen oder geschrieben wird nicht.\n– Die Kinder dürfen verschiedener Meinung sein. Entscheidend ist, dass das Wort zum Gefühl passt.\nDifferenzierung\n– Basis: zwischen zwei Wörtern wählen, Gegenstand in der Hand.\n– Erweitert: zwei Wörter nennen, eigene Wörter rufen, Rätsel ohne Namen stellen.\n– Alle führen, fühlen und raten.\nSicherheit\n– Alle Felder festkleben. Auf dem Weg wird gegangen, nicht gerannt und nicht gesprungen.\n– Niemand muss die Socken ausziehen. Bei Fußverletzungen oder Warzen Socken anlassen.\n– Keine spitzen Dinge in die Säckchen.\nWenn die Zeit knapp wird\n– Nur vier Felder je Weg besuchen, beim Gegenwort-Spiel die Gegenstände weglassen.",
+  "material": "2 Fühlwege mit je 6 Feldern: je 2 Kissen, Holzbretter, Kokosmatten, Kunststoff-Tischsets, Fliesen, gefaltete Wolldecken; Antirutschmatten und Kreppband\n2 Fühlsäcke (Stoffbeutel) mit je 1 Schwamm und 1 Stein\n12 Tastsäckchen mit je 1 Gegenstand: Stein, Schwamm, Löffel, Wollknäuel, Watte, Korken, Feder, Murmel, Bürste, Filzrest, Holzklotz, Schleifpapier; 1 Tuch\n1 Plakat mit 6 kleinen Proben\nKlangschale",
+  "notizen": "Plan B\n– Zeit knapp: je Weg nur vier Felder, beim Gegenwort-Spiel die Gegenstände weglassen.\n– Zu unruhig auf dem Weg: nur ein Kind je Gruppe steht auf, die anderen warten sitzend am Feld.\nErwartete Ergebnisse\n– Kissen weich, Brett hart oder glatt, Kokosmatte kratzig, Tischset glatt, Fliese kalt und glatt, Wolldecke warm oder weich. Andere begründete Wörter gelten.\nSicherheit\n– Alle Felder festkleben. Gehen, nicht rennen oder springen.\n– Niemand muss die Socken ausziehen. Keine spitzen Dinge in die Säckchen.\n– In den Säckchen keine Teile, die kleiner als eine Murmel sind.\nOrganisation\n– Dreiergruppen vorher festlegen. Schuhe und Socken am eigenen Platz.",
   "sachanalyse": "Wörter, die sagen, wie etwas ist\n– Wiewörter, auch Eigenschaftswörter genannt, benennen Merkmale von Lebewesen, Gegenständen und Gefühlen [[gsg 26]]\n– Mit ihnen macht man etwas deutlicher, hält Dinge auseinander oder bewertet sie [[gsg 26]]\nDie Form im gesprochenen Satz\n– Nach „ist“ behält das Adjektiv seine Grundform, wie in „Die Suppe ist salzig“ [[gsg 29]]\n– Das gilt auch bei „werden“ und „bleiben“: Die Gäste werden wütend, der Koch bleibt ruhig [[gsg 29]]\n– Vor dem Nomen verändert es sich dagegen, etwa in „der alte Esel“ und „dem alten Esel“ [[gsg 27]]\nDas treffende Wort\n– Wörterbücher bieten unter „Sag es besser!“ treffendere Wörter an, für kalt zum Beispiel eisig, frostig oder kühl [[gwb 208, 211]]",
   "lernvoraussetzungen": "Die Kinder benennen Alltagsgegenstände und kennen Wörter wie weich, hart, kalt und warm aus dem Alltag. Sie können zu dritt zusammenarbeiten, wenn die Aufgabe vorgemacht wird. Lesen und Schreiben sind nicht nötig.",
   "lv": {
@@ -378,26 +378,30 @@
   },
   "vorher": [
    {
-    "t": "Material für zwei Fühlwege zusammensuchen und Stoffproben auf das Plakat kleben",
-    "tage": 2
+    "t": "Material für zwei Fühlwege sammeln, dazu kleine Proben für das Plakat: Stoff mit Watte, Holzstäbchen, Kokosfasern, Stück Tischset, Mosaikstein, Filz",
+    "tage": 7
    },
    {
     "t": "Die Felder barfuß ausprobieren: Die Fliese muss sich spürbar kühl anfühlen, die Wolldecke warm. Nichts darf rutschen.",
+    "tage": 2
+   },
+   {
+    "t": "Eltern fragen, ob ein Kind wegen Verletzungen, Warzen oder Allergie nicht barfuß gehen soll",
+    "tage": 7
+   },
+   {
+    "t": "Proben auf das Plakat kleben, Wortkarten drucken und schneiden",
     "tage": 1
    },
    {
-    "t": "Wortkarten drucken und auf jede Karte das Zeichen malen: weich Wolke, hart Stein, kratzig Zickzack, glatt gerader Strich, warm Sonne, kalt Schneeflocke",
-    "tage": 1
-   },
-   {
-    "t": "Säckchen füllen und beide Fühlwege mit Kreppband festkleben",
+    "t": "Fühlsäcke füllen, die zwölf Dinge und leeren Säckchen bereitlegen, beide Fühlwege mit Antirutschmatten und Kreppband festlegen",
     "tage": 0
    }
   ],
   "karten": [
    {
     "id": "k1",
-    "name": "Große Wortkarten",
+    "name": "Große Wortkarten mit Bild",
     "art": "karten",
     "gr": "gross",
     "stufe": "",
@@ -406,32 +410,32 @@
      {
       "v": "weich",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 46a11 11 0 0 1 0-22 15 15 0 0 1 28-4 13 13 0 0 1 6 26z'/></svg>"
      },
      {
       "v": "hart",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 16h52v32H6zM6 32h52M32 16v16M20 32v16M44 32v16'/></svg>"
      },
      {
       "v": "kratzig",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 44l8-24 8 24 8-24 8 24 8-24 8 24 8-24'/></svg>"
      },
      {
       "v": "glatt",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 40h56'/><path d='M14 26h36'/></svg>"
      },
      {
       "v": "warm",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:sonne"
      },
      {
       "v": "kalt",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v52M10 19l44 26M54 19L10 45M26 10l6 6 6-6M26 54l6-6 6 6'/></svg>"
      }
     ]
    },
@@ -439,39 +443,39 @@
     "id": "k2",
     "name": "Zeichenkarten für die Gruppen",
     "art": "karten",
-    "gr": "klein",
+    "gr": "mittel",
     "stufe": "",
     "saetze": 8,
     "liste": [
      {
       "v": "weich",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 46a11 11 0 0 1 0-22 15 15 0 0 1 28-4 13 13 0 0 1 6 26z'/></svg>"
      },
      {
       "v": "hart",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 16h52v32H6zM6 32h52M32 16v16M20 32v16M44 32v16'/></svg>"
      },
      {
       "v": "kratzig",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 44l8-24 8 24 8-24 8 24 8-24 8 24 8-24'/></svg>"
      },
      {
       "v": "glatt",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 40h56'/><path d='M14 26h36'/></svg>"
      },
      {
       "v": "warm",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:sonne"
      },
      {
       "v": "kalt",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v52M10 19l44 26M54 19L10 45M26 10l6 6 6-6M26 54l6-6 6 6'/></svg>"
      }
     ]
    }
@@ -481,7 +485,42 @@
    "Die Schülerinnen und Schüler können beim Gegenwort-Spiel richtig zu einem Wort das Gegenwort zuordnen.",
    "Die Schülerinnen und Schüler können beim Rätsel mit dem Tastsäckchen in einem ganzen Satz einen versteckten Gegenstand beschreiben.",
    "Die Schülerinnen und Schüler können in der Dreiergruppe behutsam ein Kind über die Fühlfelder führen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Finde das Gegenteil im Raum",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Ein Kind berührt etwas und sagt, wie es ist. Das andere sucht etwas mit dem Gegenteil.“\nMacht es mit Tisch und Pulli vor. Ruft nach vier Minuten mit der Klangschale zurück.",
+   "kinder": "Berühren zum Beispiel die Fensterscheibe: „Die Scheibe ist kalt.“\nSuchen etwas Warmes und sagen: „Mein Pulli ist warm.“\nTauschen die Rollen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Dinge im Klassenraum, Klangschale"
+    }
+   ],
+   "kommentar": "Die Wörter werden auf neue Dinge angewandt, die niemand vorbereitet hat. Die Reserve lohnt sich, wenn das Rätsel schnell geht; heiße oder scharfe Dinge werden vorher als tabu benannt."
+  },
+  "dida": {
+   "exemplar": "Die drei Paare weich und hart, kratzig und glatt, warm und kalt stehen für Wörter, die sagen, wie etwas ist. An ihnen erfahren die Kinder, dass man eine Eigenschaft vom Ding trennen kann: Kissen und Watte sind verschieden und beide weich.",
+   "gegenwart": "Kinder fühlen den ganzen Tag, den kratzigen Pulli, den kalten Türgriff, das weiche Kuscheltier. Oft sagen sie nur „aua“, „schön“ oder „so komisch“. Ein genaues Wort hilft ihnen mitzuteilen, was stört oder gefällt.",
+   "zukunft": "Aus diesem mündlichen Wortschatz wird später die Wortart Adjektiv. Wer Eigenschaften und Gegenteile sicher nennt, kann in Klasse 2 Dinge beschreiben, Wörter nach Arten ordnen und im Sachunterricht Materialien vergleichen.",
+   "struktur": "Ein Ding hat eine Eigenschaft, die Eigenschaft hat ein Wort, und viele Wörter haben ein Gegenwort. Dasselbe Ding kann zugleich mehrere Eigenschaften haben, etwa kalt und glatt. Das Wort hängt also am Gefühl und nicht am Namen des Gegenstands.",
+   "zugang": "Die Augen bleiben aus dem Spiel: Im Sack, auf dem Fühlweg und im Säckchen müssen die Hände und Füße urteilen. Dadurch wird ein Wort gebraucht, um etwas mitzuteilen, das die anderen nicht sehen. Lesen braucht niemand, jede Karte trägt ein Bild.",
+   "reduktion": "Ausgewählt sind sechs Wörter für den Tastsinn. Farben, Größen, Gerüche und Gefühle bleiben weg, ebenso der Fachbegriff, Steigerung und Schreibung. Vor dem Nomen ändert sich die Form; die Kinder sprechen heute nur nach „ist“, wo sie gleich bleibt.",
+   "methodik": "Erst Sack, dann Fühlweg, dann Spiel und Rätsel: Die Wörter werden zuerst angeboten, dann an fremden Flächen erprobt, dann ohne Karten aus dem Kopf gebraucht. Das Rätsel steht am Ende der Arbeit, weil ein Partnerkind hier sofort merkt, ob die Beschreibung trägt.",
+   "diff": "Alle führen, fühlen und raten. Basis: Wahl zwischen zwei vorgesprochenen Wörtern, beim Gegenwort den Gegenstand in der Hand. Erweitert: zwei Wörter je Ding, eigene Wörter zum Rufen, Rätsel ohne den Namen. Entschieden wird am ersten Feld: Wer sofort einen ganzen Satz sagt, bekommt die Frage nach einem zweiten Wort.",
+   "schwierig": "Ein Kind nennt den Namen statt der Eigenschaft („eine Matte“): „Ja, und wie ist sie?“ Als Gegenteil kommt „nicht weich“: nach dem Gegenstand greifen lassen, der anders ist. „Warm“ und „weich“ werden verwechselt: Wolle und Fliese nacheinander an die Wange halten."
+  }
  },
  "blaetter": []
 }

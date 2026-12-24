@@ -46,7 +46,7 @@
     },
     "diff": {
      "an": true,
-     "basis": "mit Klebepunkten auf jeder gezählten Ecke und Fläche",
+     "basis": "mit Klebepunkten auf jeder gezählten Ecke, Kante und Fläche",
      "erw": "mit der Pyramide als drittem Körper"
     }
    },
@@ -71,7 +71,7 @@
     },
     "diff": {
      "an": true,
-     "basis": "durch Aufeinanderlegen der umfahrenen Flächen",
+     "basis": "durch Zurückstellen des Körpers auf die umfahrenen Flächen",
      "erw": "mit der Begründung, warum man den Würfel einen besonderen Quader nennen kann"
     }
    },
@@ -111,21 +111,20 @@
      "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
+    "tz": [
+     2
+    ],
     "lehrer": "Legt Verpackungen, Bälle und Würfel in die Mitte und wartet.\nLässt ordnen: „Was gehört zusammen?“ Sammelt die Namen Würfel, Quader, Kugel.\nZeigt an einer großen Schachtel Ecke, Kante und Fläche und hängt die Wortkarten an.\nVersteckt einen Körper im Beutel: „Er hat 8 Ecken. Welcher ist es?“ Lässt die Vermutungen stehen.",
     "kinder": "Ordnen die Dinge und benennen sie.\nZeigen Ecke (Spitze), Kante (Strich) und Fläche (glatte Seite) an einem Gegenstand.\nVermuten: „Ein Würfel!“ oder „Eine Schachtel!“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Verpackungen, Bälle, Spielwürfel"
+      "name": "Verpackungen, Bälle, Spielwürfel, große Schachtel, Fühlbeutel mit Quader"
      },
      {
-      "typ": "frei",
-      "name": "Wortkarten Ecke, Kante, Fläche"
-     },
-     {
-      "typ": "frei",
-      "name": "Fühlbeutel mit einem Quader"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten"
      }
     ],
     "kommentar": "Das Vorwissen wird am Gegenstand sichtbar. Die offene Frage im Beutel weckt das Problem der Stunde: Reicht eine Zahl, um einen Körper zu erkennen?"
@@ -145,16 +144,16 @@
      1,
      2
     ],
-    "lehrer": "Gibt jedem Paar einen Würfel, einen Quader, Klebepunkte und Papier.\nMacht vor: Jede gezählte Ecke bekommt einen Punkt, beim Zählen der Kanten fährt der Finger entlang.\nFragt beim Herumgehen: „Wie merkst du dir, was du schon gezählt hast?“ und „Sehen alle Flächen gleich aus?“\nGibt schnellen Paaren eine Pyramide.",
+    "lehrer": "Gibt jedem Paar einen Würfel, einen Quader, Klebepunkte und Papier.\nMacht vor: Jede gezählte Ecke, Kante und Fläche bekommt einen Klebepunkt, je eine Farbe.\nFragt beim Herumgehen: „Wie merkst du dir, was du schon gezählt hast?“ und „Sehen alle Flächen gleich aus?“\nGibt schnellen Paaren eine Pyramide.",
     "kinder": "Zählen abwechselnd Ecken, Kanten und Flächen und tragen die Zahlen ein.\nStellen jede Fläche auf Papier und umfahren sie.\nVergleichen die Umrisse: beim Würfel lauter gleiche Quadrate, beim Quader Rechtecke in verschiedenen Größen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Paar: ein Holzwürfel und ein Quader mit drei verschieden großen Seiten (zum Beispiel Holzklotz oder Teeschachtel), Klebepunkte, Blankopapier"
-     },
-     {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Holzwürfel, 1 Quader, Klebepunkte in drei Farben, Blankopapier"
      },
      {
       "typ": "werkz",
@@ -171,6 +170,16 @@
      "Fertig, wenn die Tabelle ausgefüllt und die Frage zu gleich und anders beantwortet ist.",
      "Zählt noch einmal, wenn eure Zahlen nicht übereinstimmen.",
      "Blatt „Würfel oder Quader?“ und Blankopapier"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kleben auf jede gezählte Ecke, Kante und Fläche einen Punkt und zählen dann die Punkte. Die umfahrenen Flächen schneiden sie nicht aus, sondern legen den Körper zum Vergleich noch einmal darauf."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zählen ohne Punkte, untersuchen zusätzlich die Pyramide und überlegen, warum man den Würfel einen besonderen Quader nennen kann."
+     }
     ]
    },
    {
@@ -197,6 +206,11 @@
      {
       "typ": "frei",
       "name": "Tafeltabelle, umfahrene Flächen der Kinder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Die gleichen Zahlen überraschen. Erst dadurch wird die Form der Flächen als Merkmal wichtig."
@@ -226,14 +240,19 @@
      {
       "typ": "frei",
       "name": "Körper von den Tischen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen"
      }
     ],
     "kommentar": "Die Frage vom Anfang wird jetzt gelöst. Beim eigenen Rätsel müssen die Kinder Merkmale auswählen, die einen Körper wirklich festlegen."
    }
   ],
-  "material": "Für den Sitzkreis: Verpackungen, Bälle, Spielwürfel, eine große Schachtel, Fühlbeutel mit einem Quader, Wortkarten Ecke, Kante, Fläche mit Bild\nJe Paar: ein Holzwürfel, ein Quader mit drei verschieden großen Seiten (ohne quadratische Seite), Klebepunkte, Blankopapier, Blatt „Würfel oder Quader?“\nFür schnelle Paare: eine Pyramide mit quadratischer Grundfläche",
-  "notizen": "Didaktischer Schwerpunkt\n– Würfel und Quader haben gleich viele Ecken, Kanten und Flächen. Erst die Form der Flächen trennt sie.\n– Der Würfel ist ein besonderer Quader. Das wird nur mit schnellen Kindern besprochen; „kein Würfel“ im Titel meint den Quader aus dem Beutel.\n\nDifferenzierung\n– Basis: Klebepunkte, Wortkarten mit Bild, Flächen aufeinanderlegen.\n– Erweitert: Pyramide untersuchen, Rätsel mit möglichst wenigen Hinweisen erfinden.\n– Motorik: Das Partnerkind hält den Körper beim Umfahren fest.\n\nWenn die Zeit knapp wird\n– Beim Umfahren reichen drei Flächen, die verschieden liegen (oben, vorn, an der Seite).",
-  "sachanalyse": "Würfel und Quader\n– Der Würfel hat 8 Ecken, 12 Kanten und 6 gleich große quadratische Flächen [[pkcwgws 2]]\n– Auch der Quader hat 8 Ecken, 12 Kanten und 6 Flächen; sie sind Rechtecke [[pkkoerp]]\n– Beim Quader sind die gegenüberliegenden Flächen gleich groß [[pkkoerp]]\n– Dass jeder Würfel ein Quader ist, gehört zu den Beziehungen zwischen Körpern, die Kinder erklären sollen [[pkcwgk]]\nWeitere Körper\n– Die Pyramide mit viereckiger Grundfläche hat 5 Ecken, 8 Kanten und 5 Flächen, ein Viereck und vier Dreiecke [[bbmb5]]\n– Die Kugel hat nur eine gekrümmte Fläche [[mokoerp]]\n– Der Zylinder hat zwei gleiche Kreisflächen, eine gekrümmte Mantelfläche, zwei gekrümmte Kanten und keine Ecken [[pkkoerp]]\n– Der Kegel hat eine ebene und eine gekrümmte Fläche [[mokoerp]]\nHandelnd lernen\n– Kinder erschließen sich die Eigenschaften durch Herstellen, Vergleichen und Bauen; die Handlungserfahrung ist dabei zentral [[pkcwko]]\n– Würfel werden abgetastet und nachgeformt, die Begriffe Ecke, Fläche und Kante kommen in den Wortspeicher [[pkcwgws pkcwgws:1]]\n– Beim Körperrätsel werden Körper beschrieben und begründet eingeordnet [[pkcwgk]]\n– Verpackungen, Bälle und Würfel im Kreis aktivieren das Vorwissen und füllen den ersten Wortspeicher [[pkcwg1 1]]",
+  "material": "Sitzkreis: Verpackungen, Bälle, Spielwürfel, 1 große Schachtel, 1 Fühlbeutel mit Quader\nJe Paar (12): 1 Holzwürfel, 1 Quader mit drei verschieden großen Seiten (z. B. Teeschachtel), etwa 60 Klebepunkte in drei Farben, Blankopapier\nJe Kind: Blatt „Würfel oder Quader?“\nFür schnelle Paare: 3 Pyramiden mit quadratischer Grundfläche, Timer",
+  "notizen": "Plan B\n– Keine Klebepunkte: mit Kreide auf den Körper tupfen oder mit dem Finger mitzählen.\n– Zeit knapp: Beim Umfahren reichen drei Flächen, die verschieden liegen (oben, vorn, seitlich).\nErwartete Ergebnisse\n– Würfel und Quader: 8 Ecken, 12 Kanten, 6 Flächen.\n– Beim Würfel 6 gleiche Quadrate, beim Quader 3 Paare gleich großer Rechtecke.\nOrganisation\n– Das Partnerkind hält den Körper beim Umfahren fest.\n– „Kein Würfel“ im Titel meint den Quader aus dem Beutel. Dass der Würfel ein besonderer Quader ist, wird nur mit sicheren Kindern besprochen.",
+  "sachanalyse": "Würfel und Quader\n– Der Würfel hat 8 Ecken, 12 Kanten und 6 gleich große quadratische Flächen [[pkcwgws 2]]\n– Auch der Quader hat 8 Ecken, 12 Kanten und 6 Flächen; sie sind Rechtecke [[pkkoerp]]\n– Beim Quader sind die gegenüberliegenden Flächen gleich groß [[pkkoerp]]\n– Dass jeder Würfel ein Quader ist, gehört zu den Beziehungen zwischen Körpern, die Kinder erklären sollen [[pkcwgk]]\nWeitere Körper\n– Die Pyramide mit viereckiger Grundfläche hat 5 Ecken, 8 Kanten und 5 Flächen, ein Viereck und vier Dreiecke [[bbmb5]]\n– Die Kugel hat nur eine gekrümmte Fläche [[mokoerp]]\nHandelnd lernen\n– Kinder erschließen sich die Eigenschaften durch Herstellen, Vergleichen und Bauen; die Handlungserfahrung ist dabei zentral [[pkcwko]]\n– Würfel werden abgetastet und nachgeformt, die Begriffe Ecke, Fläche und Kante kommen in den Wortspeicher [[pkcwgws pkcwgws:1]]\n– Beim Körperrätsel werden Körper beschrieben und begründet eingeordnet [[pkcwgk]]\n– Verpackungen, Bälle und Würfel im Kreis aktivieren das Vorwissen und füllen den ersten Wortspeicher [[pkcwg1 1]]",
   "lernvoraussetzungen": "Die Kinder kennen Würfel und Schachteln aus dem Alltag, können bis 12 sicher zählen und unterscheiden Quadrat und Rechteck in Grundzügen.",
   "lv": {
    "vw": [
@@ -296,7 +315,120 @@
    "Der Schüler kann durch Abzählen am echten Würfel und Quader vollständig die Ecken, Kanten und Flächen bestimmen.",
    "Der Schüler kann durch Umfahren der Flächen auf Papier mit den Wörtern Quadrat und Rechteck den Würfel mit dem Quader vergleichen.",
    "Der Schüler kann beim Körperrätsel mit passenden Fachwörtern einen Körper so beschreiben, dass das Partnerkind ihn erraten kann."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ecke",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 20h36v36H8zM8 20l12-12h36l-12 12M56 8v36L44 56'/><circle cx='44' cy='20' r='6' fill='black'/></svg>"
+     },
+     {
+      "v": "Kante",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 20h36v36H8zM8 20l12-12h36l-12 12M56 8v36L44 56'/><path d='M44 20v36' stroke-width='8'/></svg>"
+     },
+     {
+      "v": "Fläche",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 20h36v36H8zM8 20l12-12h36l-12 12M56 8v36L44 56'/><path d='M10 22h32v32H10z' fill='black' fill-opacity='0.35'/></svg>"
+     },
+     {
+      "v": "Quadrat",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='12' y='12' width='40' height='40'/></svg>"
+     },
+     {
+      "v": "Rechteck",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='18' width='56' height='28'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzstreifen Körperrätsel",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich habe … Ecken.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Meine Flächen sind …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "            Würfel      Quader\nEcken          8           8\nKanten        12          12\nFlächen        6           6\nForm      Quadrate    Rechtecke\n\nMerksatz\nWürfel und Quader haben 8 Ecken, 12 Kanten und 6 Flächen.\nBeim Würfel sind alle Flächen gleich große Quadrate.\n\nPyramide mit quadratischer Grundfläche\n5 Ecken, 8 Kanten, 5 Flächen: 1 Viereck und 4 Dreiecke"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Würfel werden ein Quader",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Lässt zwei Paare ihre Würfel fest nebeneinanderlegen: „Was für ein Körper ist das jetzt? Vermutet: Wie viele Ecken hat er?“\nFragt: „Warum sind es nicht 16 Ecken?“",
+   "kinder": "Vermuten, zählen am neuen Körper 8 Ecken und 6 Flächen.\nSagen: „Die Ecken in der Mitte sind keine Ecken mehr.“ und „Jetzt sind 4 Flächen Rechtecke und 2 sind Quadrate.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Tischgruppe 2 gleich große Holzwürfel von den Paaren"
+    }
+   ],
+   "kommentar": "Die Zahl 8 bleibt, obwohl der Körper ein anderer ist, und die Flächen ändern sich. Lohnt sich, wenn das Umfahren früh fertig ist."
+  },
+  "vorher": [
+   {
+    "t": "12 Körbchen mit je 1 Holzwürfel und 1 Quader ohne quadratische Seite packen",
+    "tage": 2
+   },
+   {
+    "t": "Pyramiden für schnelle Paare bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Wortkarten und Satzstreifen drucken, Fühlbeutel mit Quader füllen",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Würfel und Quader zeigen, dass Zählen allein eine Form nicht festlegt: Beide haben dieselben Zahlen und sehen doch verschieden aus. Dass man neben der Anzahl auch die Form der Teile prüfen muss, gilt später für jedes Ordnen von Figuren und Körpern.",
+   "gegenwart": "Die Kinder würfeln bei Brettspielen und halten täglich Schachteln in der Hand, etwa die Teepackung oder den Schuhkarton. Beides nennen viele schlicht „Kasten“ oder „Würfel“, ohne den Unterschied begründen zu können.",
+   "zukunft": "Wer Flächen als Teile eines Körpers abgelöst hat, kann in Klasse 3 und 4 Kantenmodelle planen und Netze von Würfel und Quader verstehen. Die Beziehung, dass der Würfel ein besonderer Quader ist, bereitet das Ordnen der Vierecke vor.",
+   "struktur": "Ein Körper wird von Flächen begrenzt, wo zwei Flächen zusammenstoßen, liegt eine Kante, wo Kanten zusammentreffen, eine Ecke. Die Zahlen 8, 12 und 6 sind bei Würfel und Quader gleich. Der Unterschied liegt allein in der Form und Größe der Flächen.",
+   "zugang": "Der Körper im Fühlbeutel mit der Auskunft „8 Ecken“ lässt zwei Antworten zu und bleibt darum offen. Die gleichen Zahlen in der Tabelle verschärfen die Frage. Die auf Papier umfahrenen Umrisse machen den Unterschied zu etwas, das man nebeneinanderlegen kann.",
+   "reduktion": "Es geht um Würfel und Quader, die Pyramide ist Zusatz. Der Quader hat bewusst keine quadratische Seite, damit die Unterscheidung eindeutig bleibt. Rechtwinkligkeit wird nicht geprüft, und für Kinder heißt Ecke die Spitze, Kante der Strich und Fläche die glatte Seite.",
+   "methodik": "Gezählt wird am echten Körper und nicht an einem Schrägbild, auf dem hintere Ecken verdeckt oder ungewohnt sind. Zu zweit hat ein Kind die Aufgabe zu zählen, das andere zu prüfen. Das Umfahren folgt dem Zählen, weil die Frage nach dem Unterschied erst entsteht, wenn die Zahlen gleich sind.",
+   "diff": "Alle zählen, umfahren und stellen ein Rätsel. Basis: Klebepunkte auf jedem gezählten Teil und Satzstreifen für das Rätsel. Erweitert: Zählen ohne Punkte, Pyramide und die Frage nach dem besonderen Quader. Stimmen beim ersten Körper zwei Zahlen nicht, gibt die Lehrkraft Punkte, auch wenn das Kind zunächst ohne arbeiten wollte.",
+   "schwierig": "Ecke und Kante werden verwechselt: beide Wörter mit Geste an der großen Schachtel zeigen lassen. Verdeckte Flächen fehlen beim Zählen: den Körper auf den Tisch stellen und oben, unten und rundherum abzählen. Beim Umfahren wird dieselbe Fläche zweimal gezeichnet: jede umfahrene Fläche mit einem Punkt markieren."
+  }
  },
  "blaetter": [
   {

@@ -132,20 +132,19 @@
      2,
      4
     ],
-    "lehrer": "Schreibt groß an die Tafel: 1657, darunter: Ein Garten neben jeder Schule. Wartet.\nSagt: „Diesen Rat hat der Gelehrte Comenius gegeben. Wofür sollte so ein Garten sein?“\nVerteilt die Blätter: „Schreibt eure Vermutung in Aufgabe 1.“\nSammelt Vermutungen, lässt alle stehen.\nSagt: „Am Ende prüfen wir, wer recht hat, und fragen jemanden, der selbst im Schulgarten war.“",
+    "lehrer": "Schreibt groß an die Tafel: 1657, darunter: Ein Garten neben jeder Schule. Wartet.\nSagt: „Diesen Rat hat der Gelehrte Comenius gegeben. Wofür sollte so ein Garten wohl sein?“\nVerteilt die Blätter: „Schreibt eure Vermutung in Aufgabe 1.“\nSammelt Vermutungen und lässt alle stehen.\nSagt: „Am Ende prüfen wir, wer recht hat. Und wir fragen jemanden, der selbst im Schulgarten war.“",
     "kinder": "Rechnen: „Das ist über 300 Jahre her.“\nVermuten allein, dann zu zweit: „Zum Essen“, „Zum Lernen“, „Zum Ausruhen.“\nSchreiben ihre Vermutung auf.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1",
-      "name": "Zeitenblatt"
+      "ref": "b1"
      },
      {
       "typ": "frei",
       "name": "Tafel"
      }
     ],
-    "kommentar": "Ein fester Zeitpunkt aus der Geschichte weckt Neugier und zeigt, dass der Zweck von Schulgärten nicht selbstverständlich ist."
+    "kommentar": "Eine sehr alte Forderung lässt sich nicht aus eigener Erfahrung beantworten, also braucht es eine Vermutung. Sie bleibt stehen und gibt dem Ende der Stunde etwas zu prüfen."
    },
    {
     "phase": "Fragen vorbereiten",
@@ -162,13 +161,12 @@
      1,
      5
     ],
-    "lehrer": "Kündigt den Gast an und erklärt: „Jede Gruppe stellt ihre Fragen selbst.“\nZeigt an zwei Beispielen den Unterschied: „Hattet ihr einen Garten?“ gegenüber „Was habt ihr dort gemacht?“\nVerteilt Rollenkarten: zwei fragen und haken nach, zwei schreiben mit.\nPrüft die Fragen, bringt doppelte zusammen und verteilt die Themen: Anbau, Ernte, Regeln, Noten, Geräte, Freude und Ärger.",
-    "kinder": "Sammeln Fragen mit „Was“, „Wie“, „Warum“.\nWählen zwei aus und schreiben sie in die erste Tabelle.\nÜben einmal Fragen und Nachhaken: „Kannst du ein Beispiel erzählen?“\nTragen die Rollen ein.",
+    "lehrer": "Kündigt den Gast an und erklärt: „Jede Gruppe stellt ihre Fragen selbst.“\nVergleicht zwei Fragen: „Hattet ihr einen Garten?“ und „Was habt ihr dort gemacht?“\nVerteilt Rollenkarten und gibt jeder der 6 Gruppen ein Thema: Anbau, Ernte, Regeln, Noten, Geräte, Freude und Ärger.\nPrüft die Fragen und streicht Doppeltes.",
+    "kinder": "Sammeln zum Thema Fragen mit „Was“, „Wie“, „Warum“.\nWählen zwei aus und schreiben sie in die erste Tabelle.\nÜben einmal Fragen und Nachhaken: „Kannst du ein Beispiel erzählen?“\nVerteilen die Rollen.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1",
-      "name": "Zeitenblatt"
+      "ref": "b1"
      },
      {
       "typ": "karten",
@@ -178,10 +176,10 @@
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Fragehilfen"
+      "name": "Fragehilfen je Thema"
      }
     ],
-    "kommentar": "Gut vorbereitete offene Fragen bringen Erzählungen statt Ja und Nein. Die Themenverteilung verhindert, dass sich Gruppen wiederholen.",
+    "kommentar": "Der Vergleich beider Fragen zeigt an der Wirkung, was eine offene Frage ist. Feste Themen sorgen dafür, dass der Gast nicht sechsmal dasselbe erzählt.",
     "auftrag": [
      "12 Minuten",
      "Überlegt zwei offene Fragen zu eurem Thema.",
@@ -194,7 +192,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Eine Frage aus den Fragehilfen wählen und vorlesen üben."
+      "t": "Die Frage der Fragehilfe in die Tabelle abschreiben und das Vorlesen üben."
      },
      {
       "n": "Erweitert",
@@ -216,20 +214,19 @@
      1,
      5
     ],
-    "lehrer": "Begrüßt den Gast, stellt die Regeln vor: eine Frage nach der anderen, ausreden lassen, Privates muss niemand erzählen.\nRuft die Gruppen nacheinander auf, etwa 4 Minuten je Gruppe.\nHilft bei Nachfragen, wenn ein Gedanke offen bleibt.\nHält die Zeit und fasst nach jeder zweiten Gruppe in einem Satz zusammen.",
-    "kinder": "Stellen ihre Fragen, haken nach und schreiben Stichwörter in die erste Tabelle.\nDie anderen Gruppen hören zu und notieren eine Antwort, die sie überrascht hat.\nBedanken sich am Ende beim Gast.",
+    "lehrer": "Begrüßt den Gast und nennt die Regeln: eine Frage nach der anderen, ausreden lassen, Privates muss niemand erzählen.\nRuft die Gruppen nacheinander auf, etwa 4 Minuten je Gruppe.\nHilft beim Nachhaken, wenn ein Gedanke offen bleibt.\nFasst nach jeder zweiten Gruppe in einem Satz zusammen.",
+    "kinder": "Stellen ihre Fragen, haken nach und schreiben Stichwörter in die erste Tabelle.\nDie zuhörenden Gruppen notieren in der letzten Zeile eine Antwort, die sie überrascht hat.\nBedanken sich am Ende beim Gast.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1",
-      "name": "Zeitenblatt"
+      "ref": "b1"
      },
      {
       "typ": "frei",
-      "name": "Stühle für Gast und Fragende, Wasser für den Gast"
+      "name": "Stuhl und Glas Wasser für den Gast"
      }
     ],
-    "kommentar": "Jede Gruppe hat eine eigene Aufgabe, die anderen notieren mit. So hört niemand nur zu.",
+    "kommentar": "Ein Mensch, der dabei war, erzählt, was in keinem Text steht: Gerüche, Ärger, Stolz. Der Notizauftrag für die Zuhörenden hält auch die fünf Gruppen beschäftigt, die gerade nicht fragen.",
     "auftrag": [
      "25 Minuten",
      "Fragt den Gast und schreibt Stichwörter mit.",
@@ -242,11 +239,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Die vorbereitete Frage stellen oder ein Stichwort mitschreiben."
+      "t": "Die Frage von der Fragehilfe stellen oder ein Stichwort mitschreiben."
      },
      {
       "n": "Erweitert",
-      "t": "Nachfragen stellen und eine Antwort mit eigenen Worten wiederholen."
+      "t": "Nachfragen stellen und eine Antwort in eigenen Worten wiederholen, damit der Gast sie bestätigen kann."
      }
     ]
    },
@@ -264,7 +261,7 @@
     "lehrer": "Nennt Tätigkeiten aus dem Gespräch: umgraben, gießen, jäten, ernten, tragen.\nMacht sie mit, erst langsam, dann schneller.",
     "kinder": "Machen die Bewegungen mit: graben, gießen, ziehen, pflücken, einen Korb tragen.",
     "medien": [],
-    "kommentar": "Nach 25 Minuten Zuhören brauchen die Kinder Bewegung, die Erinnerung an das Gehörte bleibt dabei erhalten."
+    "kommentar": "Nach 25 Minuten Sitzen und Zuhören braucht der Körper einen Wechsel. Die Bewegungen greifen Tätigkeiten aus dem Gespräch auf, sodass das Thema nicht abreißt."
    },
    {
     "phase": "Zeitkarten auf die Leiste",
@@ -281,8 +278,8 @@
      2,
      3
     ],
-    "lehrer": "Gibt jeder Gruppe einen Satz Zeitkarten und einen langen Papierstreifen.\nSagt: „Ordnet die Karten nach der Zeit. Schreibt unter jede in einem Wort, wozu der Garten da war.“\nFragt bei der Karte ohne Jahreszahl: „Wohin legt ihr die? Warum?“\nLässt danach zwei Gruppen eine Veränderung erklären: „Warum wollte man damals etwas anderes als heute?“\nVergleicht mit der Erzählung des Gastes.",
-    "kinder": "Lesen die Karten reihum vor, legen sie ins Raster 1657, um 1900, DDR, ab 1980 und heute.\nSchreiben die Stichwörter in die zweite Tabelle.\nErklären: „In Notzeiten brauchte man Essen, ab 1980 wollte man die Natur retten, weil sie bedroht war.“",
+    "lehrer": "Gibt jeder Gruppe einen Satz Zeitkarten und einen langen Papierstreifen.\nSagt: „Ordnet nach der Zeit und schreibt auf dem Blatt zu jeder Zeit ein Wort: Wozu war der Garten da?“\nFragt bei der Karte ohne Jahreszahl: „Wohin legt ihr sie, und warum?“\nErklärt, wenn die Gruppen bei DDR und 1980 ankommen: „Damals gab es zwei deutsche Staaten. Beides geschah zur selben Zeit.“ Lässt die Karten übereinander legen.\nLässt zwei Gruppen eine Veränderung erklären: „Warum wollte man damals etwas anderes als heute?“",
+    "kinder": "Lesen die Karten reihum vor und ordnen 1657, um 1900, DDR und ab 1980, dann heute.\nLegen DDR und ab 1980 teilweise übereinander.\nSchreiben die Wörter in die zweite Tabelle.\nErklären: „In Notzeiten brauchte man Essen. Ab 1980 wollte man die bedrohte Natur schützen.“",
     "medien": [
      {
       "typ": "karten",
@@ -295,16 +292,15 @@
      },
      {
       "typ": "blatt",
-      "ref": "b1",
-      "name": "Zeitenblatt"
+      "ref": "b1"
      }
     ],
-    "kommentar": "Die Karten liefern geprüfte Fakten neben den persönlichen Erinnerungen. Die Karte ohne Jahr zwingt zum Überlegen, was zu jeder Zeit passieren kann.",
+    "kommentar": "Die Karten stellen nachlesbare Angaben neben die Erinnerung. Die Karte ohne Jahr und die zwei gleichzeitigen Staaten verhindern, dass die Leiste als gerade Linie des Fortschritts gelesen wird.",
     "auftrag": [
      "15 Minuten",
      "Ordnet die Zeiten und schreibt je ein Zweckwort darunter.",
      "Vierergruppe, jedes Kind liest mindestens eine Karte",
-     "Zeitkarten, Zweckwörter auf der Rückwand",
+     "Zeitkarten, Hilfe der Lehrkraft",
      "Fertig, wenn die Leiste liegt und die Tabelle ausgefüllt ist.",
      "Vergleich mit der Nachbargruppe",
      "Zeitleiste"
@@ -336,20 +332,19 @@
      4,
      3
     ],
-    "lehrer": "Legt jeder Gruppe ein Blatt mit dem Feld „Morgen“ ans Ende der Leiste.\nSagt: „Was behalten wir von früher, was brauchen wir neu? Schreibt einen Vorschlag mit weil.“\nBittet jede Gruppe in einer Minute vorzustellen und sammelt an der Tafel.\nFragt: „Welche Vorschläge widersprechen sich? Ginge beides?“",
+    "lehrer": "Legt jeder Gruppe ein Blatt mit dem Feld „Morgen“ ans Ende der Leiste.\nSagt: „Was behalten wir von früher, was brauchen wir neu? Schreibt einen Vorschlag mit weil.“\nBittet jede Gruppe, in einer Minute vorzustellen, und sammelt Stichwörter an der Tafel.\nFragt: „Welche Vorschläge widersprechen sich? Ginge beides auf unserer Fläche?“",
     "kinder": "Überlegen still in ihrer Ecke des Blatts, dann gemeinsam in die Mitte.\nSchreiben zum Beispiel: „Wir wollen Gemüse ernten wie früher, weil es Essen gibt, und eine wilde Ecke, weil Tiere Platz brauchen.“\nTragen ihren Vorschlag vor.\nSchreiben ihn in Aufgabe 2.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe 1 großes Blatt, in vier Ecken und Mitte geteilt"
+      "name": "je Gruppe 1 großes Blatt mit vier Ecken und Mitte"
      },
      {
       "typ": "blatt",
-      "ref": "b1",
-      "name": "Zeitenblatt"
+      "ref": "b1"
      }
     ],
-    "kommentar": "Die Kinder urteilen auf der Grundlage der Zeiten und übernehmen die Frage für ihren eigenen Garten.",
+    "kommentar": "Erst die eigene Ecke, dann die Mitte: So steht jede Idee einmal da, bevor die lauteste gewinnt. Die Frage nach Widersprüchen verlangt ein Abwägen statt einer Wunschliste.",
     "auftrag": [
      "15 Minuten",
      "Schreibt euren Vorschlag für morgen mit „weil“ auf.",
@@ -385,20 +380,24 @@
      2,
      3
     ],
-    "lehrer": "Zeigt wieder das Tafelbild von 1657: „Was war eure Vermutung? Was meinte Comenius wirklich?“\nErklärt: „Comenius wollte einen Garten zur Erholung neben der Schule.“\nFragt: „Was weiß unser Gast, was auf keiner Karte steht?“\nDaumenprobe: „Ich kann erklären, warum sich der Zweck von Schulgärten verändert hat.“",
-    "kinder": "Vergleichen mit ihrer Vermutung.\nNennen: „Er erzählte, wie es sich angefühlt hat“, „Das stand nirgends.“\nZeigen mit dem Daumen und erklären bei Bedarf.",
+    "lehrer": "Zeigt wieder das Tafelbild von 1657: „Was habt ihr vermutet? Was wollte Comenius?“\nErklärt: „Er forderte neben der Schule einen Garten zur Erholung.“\nFragt: „Was wissen wir nur von unserem Gast?“\nFragt: „Warum wollte man nicht zu jeder Zeit dasselbe?“\nDaumenprobe: „Ich kann erklären, warum sich der Zweck von Schulgärten verändert hat.“",
+    "kinder": "Vergleichen mit ihrer Vermutung.\nNennen zum Beispiel: „Wie es sich angefühlt hat.“\nAntworten: „Weil die Menschen andere Sorgen hatten.“\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1",
-      "name": "Zeitenblatt"
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Lösungen"
      }
     ],
-    "kommentar": "Der Vergleich von Erinnerung und Karte macht sichtbar, dass Quellen Verschiedenes zeigen."
+    "kommentar": "Die Rückkehr zur Vermutung macht den Zuwachs sichtbar. Die Trennung zwischen Gast und Karte festigt, dass jede Quelle etwas Eigenes beiträgt."
    }
   ],
-  "material": "Gast mit Schulgartenerfahrung (ohne Gast: Antworten aus den Befragungen zu Hause)\nJe Gruppe: 1 Papierstreifen für die Zeitleiste, 1 großes Blatt, Klebeband, Stifte\nStühle für Gast und Fragende, ein Glas Wasser",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wozu ein Schulgarten da ist, hat sich mit den Sorgen und Wünschen der Zeit verändert.\n– Der Gast liefert Erinnerungen, die Zeitkarten geprüfte Fakten. Beides steht nebeneinander.\nDifferenzierung\n– Basis: vorbereitete Frage, vier Karten mit Jahr, Satzanfang.\n– Erweitert: Nachfragen, Karte ohne Jahreszahl, Vergleich mit der Erzählung.\nZeitzeugen und Takt\n– Geeignet sind Großeltern oder ehemalige Lehrkräfte, auch aus der DDR-Zeit. Vorab klären, was erzählt werden soll. Niemand muss Privates berichten.\n– Erinnerungen an die DDR-Zeit können verschieden bewertet werden. Unterschiedliche Sichtweisen stehen nebeneinander, die Lehrkraft urteilt nicht für die Person.\nOhne Gast (Plan B)\n– Eine Woche vorher fragen die Kinder zu Hause oder in der Nachbarschaft. Im Gespräch berichtet je Gruppe, was sie erfahren hat.\nWer früher fertig ist\n– Zeichnet einen Garten aus einer Zeit und beschriftet, was darin wächst.\nWenn die Zeit knapp wird\n– Die Bewegungspause auf 2 Minuten kürzen und nur drei Gruppen vorstellen lassen.",
+  "material": "1 Gast mit Schulgartenerfahrung, Stuhl und Glas Wasser\nJe Kind: Blatt „Wozu ein Schulgarten?“\nJe Gruppe: 1 Papierstreifen, 1 großes Blatt, Klebeband, Stifte",
+  "notizen": "Plan B (ohne Gast)\n– Eine Woche vorher fragen die Kinder zu Hause oder in der Nachbarschaft. In Phase 3 berichtet jede Gruppe, was sie erfahren hat.\nZeit knapp\n– Bewegungspause auf 2 Minuten kürzen, nur drei Gruppen stellen vor.\nSchnelle Kinder\n– Zeichnen einen Garten aus einer Zeit und beschriften, was darin wächst.\nErwartete Ergebnisse\n– Lösungen zur Zeitleiste stehen beim Tafelbild. Die Karte ohne Jahr passt an mehrere Stellen, zum Beispiel nach einem Krieg. Gültig ist eine begründete Lage.\nOrganisation\n– Geeignet sind Großeltern oder ehemalige Lehrkräfte. Aufnahmen oder Fotos nur mit Einverständnis.\n– Erinnerungen an die DDR-Zeit werden verschieden bewertet. Sichtweisen bleiben nebeneinander stehen.\n– Niemand muss Privates berichten.",
   "sachanalyse": "Zeiten und Zwecke\n– Comenius forderte 1657 einen Garten zur Erholung neben der Schule [[lkb 14]]\n– Vom letzten Viertel des 19. Jahrhunderts bis zum Ersten Weltkrieg sollte der Schulgarten vor allem Pflanzen für den Unterricht liefern [[lkb 14]]\n– Ertragsgärten gab es vor allem in Notzeiten, um Essen zu erzeugen und Selbstversorgung zu lehren [[lkb 16–17]]\n– In der DDR war Schulgarten in den Klassen 1 bis 4 Unterrichtsfach, mit gemeinsamer Arbeit und reicher Ernte als Ziel [[lkb 16–17]]\n– Anfang der 1980er Jahre entstanden in der Bundesrepublik Schulbiotope, um der bedrohten Natur etwas entgegenzusetzen [[lkb 17]]\n– Obstgärten gehörten zu den ersten Teilen von Schulgärten, um das Wissen über Obstbau zu verbreiten [[lkb 16–17]]\nHeute\n– Viele Schulgartentypen sind „Kinder“ ihrer Zeit [[lkb 11]]\n– Heute soll naturnahes Gelände Kindern echte Naturerfahrungen ermöglichen [[lkb 14]]\n– Gemeinschaftsgärten und Urban Gardening gehören heute zu den Gartentypen [[gaf 6–8]]",
   "lernvoraussetzungen": "Die Kinder kennen den Schulgarten und eigene Erfahrungen mit Pflanzen. Sie können Stichwörter notieren, kurze Texte lesen und in Rollen zusammenarbeiten.",
   "lv": {
@@ -457,11 +456,11 @@
   },
   "vorher": [
    {
-    "t": "Gast mit Schulgartenerfahrung einladen und Thema, Dauer und Fragen besprechen",
+    "t": "Gast mit Schulgartenerfahrung einladen, Thema, Dauer und Fragen besprechen",
     "tage": 21
    },
    {
-    "t": "Ohne Zusage: Kinder befragen zu Hause oder in der Nachbarschaft, wozu der Schulgarten früher da war",
+    "t": "Ohne Zusage: Die Kinder befragen zu Hause oder in der Nachbarschaft jemanden zum Schulgarten von früher",
     "tage": 7
    },
    {
@@ -469,7 +468,7 @@
     "tage": 1
    },
    {
-    "t": "Papierstreifen und Blätter mit Ecken vorbereiten",
+    "t": "6 Papierstreifen und 6 große Blätter mit Ecken und Mitte vorbereiten",
     "tage": 1
    }
   ],
@@ -506,39 +505,39 @@
    },
    {
     "id": "k2",
-    "name": "Fragehilfen",
+    "name": "Fragehilfen je Thema",
     "art": "karten",
-    "gr": "streifen",
+    "gr": "mittel",
     "stufe": "basis",
     "saetze": 1,
     "liste": [
      {
-      "v": "Was habt ihr im Schulgarten angebaut?",
+      "v": "Anbau:\nWas habt ihr angebaut?",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Wohin kam die Ernte?",
+      "v": "Ernte:\nWohin kam die Ernte?",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Gab es dafür Noten?",
+      "v": "Regeln:\nWas durftet ihr nicht?",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Welche Arbeit war am schwersten?",
+      "v": "Noten:\nWofür gab es Noten?",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Wie sah euer Garten aus?",
+      "v": "Geräte:\nWomit habt ihr gearbeitet?",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Kannst du ein Beispiel erzählen?",
+      "v": "Freude und Ärger:\nWas hat euch geärgert?",
       "r": "",
       "bild": ""
      }
@@ -578,11 +577,17 @@
       "bild": ""
      },
      {
-      "v": "Heute: Kinder sollen im Garten echte Natur erleben. Jeder Schulgarten sieht anders aus.",
+      "v": "Heute: Kinder sollen im Garten echte Natur erleben. In Thüringen ist Schulgarten ein Fach.",
       "r": "",
       "bild": ""
      }
     ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "1657\nEin Garten neben jeder Schule. Wozu?\n\nZeitleiste (Lösung)\n1657: Erholung\num 1900: Unterricht\nDDR (1949 bis 1990): Ernte, gemeinsame Arbeit\nab 1980 (Bundesrepublik): Naturschutz\nNotzeiten (mehrmals möglich): Essen\nheute: Natur erleben, lernen\n\nSatzanfänge\nDamals wollte man …, weil …\nUnser Garten soll morgen …, weil …"
    }
   ],
   "ziele": [
@@ -591,7 +596,45 @@
    "Die Schülerinnen und Schüler können am Beispiel zweier Zeiten in einem Satz mit „weil“ erklären, warum sich der Zweck des Schulgartens verändert hat.",
    "Die Schülerinnen und Schüler können für das Feld „Morgen“ mit einer Begründung einen Vorschlag für den Zweck unseres Schulgartens entwickeln.",
    "Die Schülerinnen und Schüler können in der Interviewgruppe zuverlässig die vereinbarte Rolle übernehmen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Erzählt oder nachgelesen?",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Wählt aus euren Stichwörtern zwei Aussagen. Kann man das nachlesen, oder weiß es nur unser Gast? Wie könnte man es prüfen?“\nSammelt zwei Beispiele und fragt: „Kann sich jemand falsch erinnern? Ist die Erinnerung dann wertlos?“",
+   "kinder": "Sortieren die Aussagen: „Dass Schulgarten ein Fach war, steht auf der Karte. Dass die Beete am Hang lagen, weiß nur unser Gast.“\nSchlagen vor, alte Fotos, Zeugnisse oder eine zweite Person zu fragen.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Vorschläge für morgen früh fertig sind. Die Kinder prüfen die Verlässlichkeit ihrer beiden Quellen und lernen, dass Erinnern und Nachlesen sich ergänzen."
+  },
+  "dida": {
+   "exemplar": "Der Schulgarten zeigt an einem kleinen, bekannten Ort, dass Einrichtungen auf die Sorgen ihrer Zeit antworten: Hunger, Unterricht in der Großstadt, bedrohte Natur. Dieselbe Frage lässt sich an Schulhöfe, Parks oder Kleingärten stellen. Auch das Nebeneinander von Erzählung und Nachschlagewissen gilt für jedes Thema aus der Vergangenheit.",
+   "gegenwart": "In Thüringen haben die Kinder Schulgarten als eigenes Fach und kennen Beete, Gießen und Ernten. Großeltern oder Nachbarn haben oft selbst im Schulgarten gearbeitet. Dass ihr eigener Garten einen anderen Zweck haben könnte als deren Garten, fragen die Kinder von sich aus selten.",
+   "zukunft": "Wer versteht, dass Zwecke sich ändern, kann auch über die Zukunft mitreden, hier beim eigenen Garten. Die Kinder üben das Befragen, Mitschreiben und Ordnen nach Zeit, das sie im Sachunterricht und in weiterführenden Schulen beim Umgang mit Quellen brauchen.",
+   "struktur": "Die Lebensumstände einer Zeit bestimmen, was Menschen vom Garten erwarten, und die Erwartung bestimmt, was angebaut und angelegt wird. Alte Zwecke verschwinden dabei nicht einfach, sondern kommen wieder oder laufen nebeneinander. Gleichzeitig kann es in zwei Staaten verschiedene Schwerpunkte geben.",
+   "zugang": "Das Jahr 1657 an der Tafel irritiert, weil ein Schulgarten den Kindern wie etwas Heutiges vorkommt. Der Gast macht Vergangenheit zu etwas, das man fragen kann. Die Zeitkarten lassen sich anfassen, verschieben und vergleichen.",
+   "reduktion": "Aus der Geschichte sind wenige Stationen mit je einem Hauptzweck ausgewählt. Waldorfgärten, Imkerei, Schülerfirmen und die Bewegungen zwischen den Stationen bleiben weg. Ein Wort je Zeit ist eine Verkürzung, denn jeder Garten hatte mehrere Zwecke. Sie ist vertretbar, weil die Karte den Schwerpunkt benennt und der Gast Weiteres erzählt.",
+   "methodik": "Erst vermuten, dann fragen, dann ordnen: Das Gespräch liegt vor den Karten, damit die Kinder den Gast nicht nur nach dem abfragen, was auf Karten steht. Die Gruppen fragen nacheinander vor der ganzen Klasse, so hört jedes alle Antworten und der Gast erzählt nichts doppelt. Ein Film könnte nicht nachgefragt werden. Das Placemat kommt zuletzt, weil ein begründeter Vorschlag Wissen über frühere Zwecke voraussetzt.",
+   "diff": "Alle übernehmen eine Rolle im Gespräch, ordnen die Zeitkarten und begründen einen Vorschlag. Die Basis hat Fragehilfe, vier Karten mit Jahreszahl und Satzanfang. Erweitert hakt nach, ordnet die Karte ohne Jahr ein und vergleicht Erzählung und Karte in Aufgabe 3. Die Rollen verteilt die Gruppe, die Lehrkraft lenkt unsichere Kinder zum Mitschreiben mit Stichwörtern.",
+   "schwierig": "„Schulgärten waren immer zum Essen da“: die Karten 1657 und 1980 nebeneinanderlegen und das Zweckwort vergleichen lassen. DDR und „ab 1980“ werden als Nacheinander gelegt: an zwei Landesteile auf der Karte erinnern. Der Gast erzählt sehr lang: freundlich die nächste Gruppe ankündigen und offene Fragen auf einem Zettel sammeln.",
+   "bildung": "Bildungsinhalt ist, dass das Selbstverständliche eine Geschichte hat und darum auch anders werden kann. Die Kinder erfahren, was Menschen in anderen Zeiten brauchten, und sehen die eigenen Wünsche als eine Antwort unter mehreren. Sie erleben, dass Ältere Wissen haben, nach dem man fragen kann.",
+   "lernaufgabe": "„Findet heraus, wozu Schulgärten früher da waren, und schlagt vor, wozu unser Garten morgen da sein soll. Begründet mit weil.“ Die Kinder müssen Fragen stellen, Antworten mit den Karten vergleichen und auswählen, was für heute noch trägt. Der Vorschlag gehört ihnen und muss Nachfragen aushalten.",
+   "momente": "Im Gespräch: Greift ein Kind eine Antwort auf und fragt weiter? Beim Ordnen: Begründet es die Lage der Karte ohne Jahr mit einem Ereignis oder legt es sie irgendwohin? Beim Feld „Morgen“: Verbindet der Weil-Satz den Zweck mit etwas, das die Menschen heute brauchen?"
+  }
  },
  "blaetter": [
   {
@@ -624,12 +667,16 @@
       [
        "",
        ""
+      ],
+      [
+       "Das hat mich überrascht:",
+       ""
       ]
      ],
-     "zl": 3,
+     "zl": 4,
      "sp": 2,
      "kopf": true,
-     "zh": 17
+     "zh": 14
     },
     {
      "typ": "tabelle",
@@ -671,7 +718,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Was soll unser Schulgarten morgen bieten? Schreibe euren Vorschlag mit „weil“.",
+     "anw": "Was soll unser Schulgarten morgen bieten? Schreibe mit „weil“.",
      "niveau": 1,
      "loesung": "Beispiel: Unser Garten soll Gemüse liefern und eine wilde Ecke haben, weil wir ernten und Tiere schützen wollen.",
      "z": 2

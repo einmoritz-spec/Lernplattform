@@ -14,8 +14,8 @@
     "sozial"
    ],
    "quelle": {
-    "id": "th26-we-5",
-    "t": "den Aufbau eines Fadens erforschen"
+    "id": "th26-we-g4",
+    "t": "technische Probleme analysieren und lösen,"
    }
   },
   "kinderziel": "Heute teste ich, welche Schnur am meisten trägt.",
@@ -120,10 +120,10 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Becher, 1 Streifen, Scheiben, Handtuch"
+      "name": "1 Becher mit Henkel, 1 Krepppapierstreifen, Unterlegscheiben, Handtuch"
      }
     ],
-    "kommentar": "Der Riss stellt ein Problem, das die Kinder selbst lösen wollen."
+    "kommentar": "Der Streifen reißt vor aller Augen. Daraus entsteht eine Aufgabe mit klarer Bedingung: nur dieses Papier, aber mehr Last. Die Vorschläge der Kinder liefern die vier Prüfstücke."
    },
    {
     "phase": "Vermuten und Versuch planen",
@@ -141,7 +141,7 @@
      3
     ],
     "lehrer": "Zeigt die vier Prüfstücke als Muster: 1 Streifen, 3 lose, 3 gedreht, 3 geflochten.\nFragt: „Wie muss der Test sein, damit er gerecht ist?“ Hält fest: nur die Art der Schnur darf sich ändern.\nLässt die Gruppen Plätze 1 bis 4 vermuten.\nZeigt den Überhandknoten zur Schlaufe an beiden Enden.",
-    "kinder": "Fühlen die Muster.\nNennen: gleiche Länge, gleiche Breite, gleiches Papier, gleich schwere Stücke.\nTragen Vermutungen ein und begründen.\nKnoten zur Probe eine Schlaufe.",
+    "kinder": "Fühlen die Muster.\nNennen: gleiche Länge, gleiche Breite, gleiches Papier, gleich schwere Stücke.\nTragen die Vermutung ein und sagen den Grund dazu.\nKnoten zur Probe eine Schlaufe.",
     "medien": [
      {
       "typ": "frei",
@@ -154,18 +154,18 @@
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Versuchsregeln"
+      "name": "Tafelbild: Unsere Versuchsregeln"
      }
     ],
     "kommentar": "Die Regel für den fairen Versuch kommt von den Kindern, bevor sie bauen.",
     "teile": [
      {
       "n": "Basis",
-      "t": "Die Gruppe vergleicht nur Einzelstreifen und Zopf und vermutet Platz 1 und 2."
+      "t": "Die Gruppe vergleicht nur Einzelstreifen und Zopf und vermutet, welcher mehr trägt."
      },
      {
       "n": "Erweitert",
-      "t": "Die Gruppe schreibt am Ende der Phase ihren eigenen Versuchsplan zum festen und lockeren Zopf (Sternaufgabe)."
+      "t": "Die Gruppe vermutet alle vier Plätze mit Grund und überlegt schon, wie man festes und lockeres Flechten fair vergleichen könnte."
      }
     ]
    },
@@ -183,25 +183,25 @@
     "tz": [
      2
     ],
-    "lehrer": "Verteilt je Gruppe gleich geschnittene Streifen und die Herstellkarte.\nMacht Zopf und Drehen einmal groß vor: Beim Drehen hält das Partnerkind das Knotenende fest.\nGeht herum, prüft Schlaufen und Länge der Muster mit dem Lineal.\nSorgt dafür, dass fertige Stücke in eine Schale mit Gruppennummer kommen.",
+    "lehrer": "Verteilt je Gruppe gleich geschnittene Streifen und die Herstellkarten.\nMacht Zopf und Drehen einmal groß vor: Beim Drehen hält das Partnerkind das Knotenende fest.\nGeht herum, prüft die Schlaufen und vergleicht mit dem Lineal, ob alle Streifen gleich breit sind.\nLässt fertige Stücke in die Schale mit der Gruppennummer legen.",
     "kinder": "Zwei Kinder knüpfen und flechten, die Partner halten fest, dann tauschen sie.\nStellen je Schnurart zwei Stücke her.\nLegen die Stücke in die Gruppenschale.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe 30 Krepppapierstreifen, Lineal, Schale"
+      "name": "je Gruppe 30 Krepppapierstreifen, 1 Lineal, 1 Schale"
      },
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Herstellkarte"
+      "name": "Herstellkarten"
      }
     ],
-    "kommentar": "Flechten und Drehen werden hier als Technik mit Zweck geübt, nicht als Schmuck.",
+    "kommentar": "Flechten und Drehen werden hier mit Zweck geübt. Wer zwei gleiche Stücke jeder Art herstellt, merkt schon beim Arbeiten, dass gleiche Herstellung Teil des fairen Versuchs ist.",
     "auftrag": [
      "20 Minuten",
      "Stellt von jeder Schnur zwei Stücke her.",
      "Zu zweit in der Vierergruppe",
-     "Herstellkarte, Vormachen",
+     "Herstellkarten, Vormachen",
      "Fertig, wenn alle Stücke mit zwei Schlaufen in der Schale liegen.",
      "Längenvergleich nebeneinander",
      "Acht Prüfstücke"
@@ -231,12 +231,12 @@
     "tz": [
      3
     ],
-    "lehrer": "Baut je Gruppe eine Prüfstelle: Besenstiel über zwei Stuhllehnen, darunter Kiste mit Handtuch.\nVerteilt Rollenkarten. Sagt: „Füße weg. Nach jedem Test rücken alle Rollen weiter.“\nLässt die Scheiben einzeln und ohne Werfen einlegen.\nFragt: „Wo ist es gerissen? Am Knoten oder in der Mitte?“",
-    "kinder": "Hängen das Prüfstück ein, legen Scheiben einzeln in den Becher, zählen laut in Zehnern, bis es reißt.\nTragen die Zahl ein.\nSchauen sich die Rissstelle an.",
+    "lehrer": "Baut je Gruppe eine Prüfstelle: Besenstiel über zwei Stuhllehnen, darunter die Kiste mit Handtuch.\nVerteilt die Rollenkarten. Sagt: „Füße weg. Nach jedem Test rücken alle Rollen weiter.“\nLässt die Scheiben einzeln und ohne Werfen einlegen.\nFragt: „Wo ist es gerissen? Am Knoten oder in der Mitte?“",
+    "kinder": "Hängen das Prüfstück ein, legen Scheiben einzeln in den Becher und zählen laut mit, bis es reißt.\nTragen die Zahl ein.\nSchauen sich die Rissstelle an.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe Besenstiel, 2 Stühle, Becher mit Henkel, 1 Haken, Scheiben, Kiste, Handtuch"
+      "name": "je Gruppe 1 Besenstiel, 2 Stühle, 1 Becher mit Henkel, 1 S-Haken, etwa 150 Scheiben, 1 Kiste, 1 Handtuch"
      },
      {
       "typ": "karten",
@@ -253,7 +253,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Das Zählen in Zehnern hält die Gruppe bei der Sache. Die Rissstelle liefert Ideen für Abweichungen.",
+    "kommentar": "Feste Rollen geben allen vier Kindern eine Aufgabe, obwohl nur ein Stück geprüft wird. Die Rissstelle zeigt, ob der Knoten oder die Schnur nachgegeben hat, und liefert Gründe für Abweichungen.",
     "auftrag": [
      "24 Minuten",
      "Prüft alle Stücke, bis sie reißen.",
@@ -290,8 +290,8 @@
      3,
      4
     ],
-    "lehrer": "Lässt die Gruppen zuerst Fragen 2 bis 4 beantworten (8 Minuten).\nLegt an der Tafel eine Tabelle mit den Zahlen aller Gruppen an, die Kinder tragen sie ins Blatt ein.\nFragt: „Warum haben Gruppen bei derselben Schnur andere Zahlen?“\nBittet je eine Gruppe, ihre Empfehlung zu zeigen.\nZeigt Seil, geflochtenen Gürtel und Korb: „Wo steckt euer Versuch darin?“",
-    "kinder": "Schreiben Vergleich und Empfehlung.\nLesen Zahlen vor und vergleichen.\nNennen Gründe: Knoten, ungleiche Streifen, ruckartiges Einlegen.\nErkennen Stränge in Seil, Gürtel und Korb.",
+    "lehrer": "Lässt die Gruppen zuerst die Fragen 2 bis 4 beantworten (8 Minuten).\nLegt an der Tafel die Tabelle mit den Zahlen aller Gruppen an, die Kinder tragen sie ins Blatt ein.\nFragt: „Warum haben Gruppen bei derselben Schnur andere Zahlen?“\nBittet je eine Gruppe, ihre Empfehlung mit „weil“ zu zeigen.\nZeigt Seil, geflochtenen Gürtel und Korb: „Wo steckt euer Versuch darin?“",
+    "kinder": "Schreiben Vergleich und Empfehlung. Schnelle Gruppen bearbeiten die letzte Frage zum Rucksackgurt.\nLesen Zahlen vor und vergleichen.\nNennen Gründe: Knoten, ungleiche Streifen, ruckartiges Einlegen.\nZeigen die Stränge in Seil, Gürtel und Korb.",
     "medien": [
      {
       "typ": "blatt",
@@ -299,7 +299,7 @@
      },
      {
       "typ": "frei",
-      "name": "Seil, geflochtener Gürtel, Korb"
+      "name": "1 Seil, 1 geflochtener Gürtel, 1 Korb"
      }
     ],
     "kommentar": "Unterschiede zwischen Gruppen sind kein Fehler, sondern Anlass, Fairness zu prüfen.",
@@ -310,7 +310,7 @@
      "Tafeltabelle, Satzanfang „Wir nehmen …“",
      "Fertig, wenn eure Empfehlung mit „weil“ steht.",
      "Konferenz im Halbkreis",
-     "Fragen 2 bis 4"
+     "Fragen 2 bis 4 und die Konferenztabelle"
     ]
    },
    {
@@ -327,20 +327,20 @@
     "tz": [
      4
     ],
-    "lehrer": "Fragt: „Würdest du den Zopf auch für einen Rucksackgurt wählen? Was müsstest du noch prüfen?“\nDaumenprobe: „Ich weiß, wie ein fairer Versuch geht.“\nLässt ein Kind den ersten Streifen des Morgens neben den stärksten legen.",
-    "kinder": "Antworten: „Nur mit Stoff, Papier wird nass kaputt.“\nZeigen mit dem Daumen.\nVergleichen die Zahlen.",
+    "lehrer": "Fragt: „Würdest du eure stärkste Schnur für einen Rucksackgurt wählen? Was müsstest du noch prüfen?“\nDaumenprobe: „Ich weiß, wie ein fairer Versuch geht.“\nLässt ein Kind den ersten Streifen des Morgens neben den stärksten legen.",
+    "kinder": "Antworten: „Nein, Papier wird nass kaputt. Aus Stoff vielleicht, das müssten wir prüfen.“\nZeigen mit dem Daumen.\nVergleichen die Zahlen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "1 Streifen, 1 stärkstes Stück"
+      "name": "1 Krepppapierstreifen und das stärkste Prüfstück der Klasse"
      }
     ],
     "kommentar": "Der Blick auf den Rucksack überträgt das Ergebnis und zeigt seine Grenzen."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 30 Streifen aus Krepppapier (alle gleich breit, 60 cm lang), 1 Lineal, 1 Schale, 1 Besenstiel, 2 Stühle, 1 kleiner Eimer oder Becher mit Henkel, 1 S-Haken, etwa 150 gleiche Unterlegscheiben in Häufchen zu 10, 1 Kiste, 1 Handtuch\nLehrkraft: 4 Musterstücke, Vorführbecher, Seil, geflochtener Gürtel, Korb\nJe Kind oder Gruppe: Protokollblatt",
-  "notizen": "Didaktischer Schwerpunkt\n– Drehen und Flechten sind hier Verfahren, die Stränge zusammenhalten. Geprüft wird, nicht geschmückt.\n– Sicher ist: Drei Streifen tragen mehr als einer. Welche der drei Dreier-Varianten vorn liegt, hängt vom Papier ab und wird nicht vorweggenommen. Beide Ausgänge sind richtig.\nDifferenzierung\n– Basis: Einzelstreifen und Zopf, Satzanfang für die Empfehlung.\n– Erweitert: alle vier Varianten, fest gegen locker, eigener Versuchsplan.\n– Alle knoten, flechten oder halten und zählen.\nSicherheit\n– Prüfstücke tief über der Kiste, Füße außerhalb. Scheiben nicht werfen und nicht in den Mund nehmen.\n– Besenstiel so legen, dass er nicht abrollt. Stühle nicht besteigen.\nWenn die Zeit knapp wird\n– Jede Variante nur einmal prüfen und die Zahlen aller Gruppen gemeinsam nehmen.",
-  "sachanalyse": "Stränge verbinden\n– Flechten heißt, biegsame Stränge ineinanderzuschlingen, ohne rechtwinklige Fadenkreuzungen wie beim Weben [[fhnwfl]]\n– Beim Dreier-Zopf wandern abwechselnd linker und rechter Außenstrang in die Mitte, oben und unten wird geknotet [[webbri]]\n– Zu zweit gelingt das Flechten leichter, weil ein Kind oberhalb des Knotens festhält [[webbri]]\n– Der Überhandknoten eignet sich zum Anbinden oder Festknoten [[lpwe10 14]]\nWo Geflochtenes vorkommt\n– Seile, Schnüre, Körbe, Matten und Ledergürtel sind oft geflochten [[fhnwfl]]\n– Flechten gehört zu den ältesten Handwerken, auch Kleidung und Schuhe von Ötzi waren zum Teil geflochten [[fhnwfl]]\nIm Unterricht\n– Die österreichische Handreichung nennt für die 3. Schulstufe zum Beispiel Filzen, Knüpfen, Flechten und Maschenbilden [[oot 21]]\n– Beim Erkunden von Fäden messen, schneiden und knoten Kinder und vergleichen über Körpermaße [[oot 28]]",
+  "material": "Je Gruppe (6): 30 Streifen Krepppapier (1,5 cm × 60 cm), 1 Lineal, 1 Schale, 1 Besenstiel, 2 Stühle, 1 Becher mit Henkel, 1 S-Haken, etwa 150 gleiche Unterlegscheiben in Häufchen zu 10, 1 Kiste, 1 Handtuch, 1 Schwamm\nLehrkraft: 4 Musterstücke, 1 Vorführbecher, Seil, geflochtener Gürtel, Korb",
+  "notizen": "Plan B\n– Wird die Zeit knapp, prüft jede Gruppe jede Variante nur einmal, und die Zahlen aller Gruppen zählen gemeinsam.\n– Reißt nichts vor dem vollen Becher, werden die Streifen der Länge nach halbiert und neu geprüft.\nErwartete Ergebnisse\n– Drei Streifen tragen mehr als einer. Welche der drei Dreier-Varianten vorn liegt, hängt vom Papier ab. Jeder Ausgang ist richtig, wenn er zu den Zahlen passt.\nSicherheit\n– Prüfstücke tief über der Kiste, Füße außerhalb.\n– Scheiben nicht werfen und nicht in den Mund nehmen.\n– Besenstiel so legen, dass er nicht abrollt. Stühle nicht besteigen.\nOrganisation\n– Die Prüfstellen stehen schon vor der Stunde an den Rändern, gearbeitet wird zuerst an den Tischen.",
+  "sachanalyse": "Stränge verbinden\n– Flechten heißt, biegsame Stränge ineinanderzuschlingen, ohne rechtwinklige Fadenkreuzungen wie beim Weben [[fhnwfl]]\n– Beim Dreier-Zopf wandern abwechselnd linker und rechter Außenstrang in die Mitte, oben und unten wird geknotet [[webbri]]\n– Zu zweit gelingt das Flechten leichter, weil ein Kind oberhalb des Knotens festhält [[webbri]]\n– Der Überhandknoten eignet sich zum Anbinden oder Festknoten [[lpwe10 14]]\nWo Geflochtenes vorkommt\n– Geflochten werden zum Beispiel Seile, Schnüre, Körbe, Matten und Ledergürtel [[fhnwfl]]\n– Flechten gehört zu den ältesten Handwerken, auch Umhang und Schuhe von „Ötzi“ waren teilweise geflochten [[fhnwfl]]\nIm Unterricht\n– Die österreichische Handreichung nennt für die 3. Schulstufe zum Beispiel Filzen, Knüpfen, Flechten und Maschenbilden [[oot 21]]\n– Beim Erkunden von Fäden messen, schneiden und knoten Kinder und vergleichen über Körpermaße [[oot 28]]",
   "lernvoraussetzungen": "Die Kinder können einen Überhandknoten binden, viele kennen den Dreier-Zopf von Haaren. Sie führen einfache Versuche in Gruppen durch und lesen kurze Tabellen.",
   "lv": {
    "vw": [
@@ -405,38 +405,62 @@
   ],
   "vorher": [
    {
-    "t": "Probelauf: Ein einzelner Streifen muss bei 15 bis 40 Scheiben reißen, sonst Streifen breiter oder schmaler schneiden. Auch der Zopf muss vor dem vollen Becher reißen.",
+    "t": "Probelauf mit dem gewählten Krepppapier: Ein 1,5 cm breiter Streifen soll bei etwa 15 bis 40 Scheiben reißen, sonst breiter oder schmaler schneiden. Auch der Zopf muss vor dem vollen Becher reißen.",
     "tage": 5
    },
    {
-    "t": "Krepppapier zu 180 gleichen Streifen schneiden und je 30 bündeln (Scheiben von der Rolle abschneiden geht schnell)",
+    "t": "Krepppapier zu 180 gleich breiten Streifen (60 cm) schneiden und je 30 bündeln",
     "tage": 2
    },
    {
-    "t": "Unterlegscheiben in Häufchen zu 10 abzählen",
+    "t": "Unterlegscheiben je Gruppe (etwa 150) in Häufchen zu 10 abzählen",
     "tage": 1
    },
    {
-    "t": "Karten drucken und schneiden",
+    "t": "Rollenkarten und Herstellkarten drucken und schneiden, 4 Musterstücke herstellen",
     "tage": 1
    },
    {
-    "t": "Sechs Prüfstellen aufbauen",
+    "t": "Sechs Prüfstellen mit Stühlen, Besenstiel, Kiste und Handtuch aufbauen",
     "tage": 0
    }
   ],
   "karten": [
    {
     "id": "k1",
-    "name": "Versuchsregeln",
+    "name": "Tafelbild: Unsere Versuchsregeln",
     "art": "text",
-    "text": "Wir ändern nur eine Sache: wie die Streifen zusammen sind.\nGleiches Papier, gleiche Breite, gleiche Länge.\nAn beiden Enden eine Schlaufe mit Überhandknoten.\nScheiben einzeln und sanft einlegen.\nDas Stück, bei dem es reißt, zählt mit."
+    "text": "Problem: Aus dünnem Papier soll ein Henkel werden.\n\nFairer Versuch:\nWir ändern nur eine Sache: wie die Streifen zusammen sind.\nGleiches Papier, gleiche Breite, gleiche Länge.\nAn beiden Enden eine Schlaufe mit Überhandknoten.\nScheiben einzeln und sanft einlegen.\nDie Scheibe, bei der es reißt, zählt mit.\n\nVermutung, Zahl, Empfehlung mit „weil“"
    },
    {
     "id": "k2",
-    "name": "Herstellkarte",
-    "art": "text",
-    "text": "Ein Streifen: an beiden Enden eine Schlaufe knoten.\nDrei lose: drei Streifen nebeneinander, gemeinsam an beiden Enden eine Schlaufe.\nDrei gedreht: oben Schlaufe knoten. Ein Kind hält sie, das andere dreht alle drei zusammen in eine Richtung, bis sie fest aneinanderliegen. Gespannt halten, unten Schlaufe.\nDrei geflochten: oben Schlaufe. Außen links in die Mitte, außen rechts in die Mitte, immer abwechselnd. Unten Schlaufe."
+    "name": "Herstellkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Streifen: An beiden Enden eine Schlaufe mit Überhandknoten binden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 lose: Drei Streifen nebeneinanderlegen. Oben gemeinsam eine Schlaufe knoten, unten auch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 gedreht: Oben Schlaufe. Ein Kind hält, eines dreht alle drei in eine Richtung, bis sie fest anliegen. Gespannt halten, unten Schlaufe.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 geflochten: Oben Schlaufe. Außen links in die Mitte, außen rechts in die Mitte, immer abwechselnd. Unten Schlaufe.",
+      "r": "",
+      "bild": ""
+     }
+    ]
    },
    {
     "id": "k3",
@@ -457,7 +481,7 @@
       "bild": ""
      },
      {
-      "v": "Zählen: laut in Zehnern",
+      "v": "Zählen: zählt jede Scheibe laut",
       "r": "",
       "bild": ""
      },
@@ -468,7 +492,43 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Hält der Henkel im Regen?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "an Stationen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe einen übrigen Streifen und einen feuchten Schwamm: „Knotet die Schlaufen. Tupft den Streifen in der Mitte feucht. Vermutet: Wie viele Scheiben trägt er jetzt?“\nFragt danach: „Was heißt das für eure Empfehlung?“",
+   "kinder": "Vermuten, befeuchten, prüfen mit Scheiben und vergleichen mit dem trockenen Streifen.\nErgänzen die Empfehlung: „Aber nur, wenn es trocken bleibt.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Streifen aus dem Rest, 1 feuchter Schwamm, die Prüfstelle"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Empfehlungen früh stehen. Wieder ändert sich nur eine Sache, und die Kinder erleben, dass eine Empfehlung Bedingungen hat."
+  },
+  "dida": {
+   "exemplar": "Der Zugversuch mit Krepppapier steht für die technische Frage, wie man aus einem schwachen Werkstoff ein belastbareres Bauteil macht, ohne ihn auszutauschen. Er zeigt zugleich das Grundmuster jeder Materialprüfung: eine Sache ändern, belasten, zählen, vergleichen.",
+   "gegenwart": "Drittklässler verlassen sich täglich auf Schnüre und Gurte: am Ranzen, am Turnbeutel, an der Schaukel. Dass ein Henkel reißen kann, haben viele bei einer Papiertüte erlebt. Warum ein Seil aus mehreren Strängen besteht, hat sie selten jemand gefragt.",
+   "zukunft": "Den fairen Versuch brauchen die Kinder später in Sachunterricht und Technik immer wieder. Die Erfahrung, dass Anordnung und Verbindung die Belastbarkeit beeinflussen, bereitet Fragen zu Geweben, Seilen und stabilen Konstruktionen vor.",
+   "struktur": "Die Last verteilt sich auf die Stränge: Drei teilen sie sich, einer trägt allein. Drehen und Flechten halten die Stränge beisammen, verkürzen sie aber auch und knicken das Papier. Wo der Knoten sitzt, entsteht oft die schwächste Stelle. Ob Drehen oder Flechten gegenüber losen Streifen gewinnt, lässt sich nur messen.",
+   "zugang": "Der reißende Henkel und der fallende Becher stellen das Problem hörbar und sichtbar. Krepppapier reißt bei kleinen Lasten, deshalb können die Kinder die Grenze selbst erreichen. Unterlegscheiben machen aus „stark“ eine Zahl.",
+   "reduktion": "Verglichen werden vier Anordnungen desselben Papiers. Kräfte in Newton, Dehnung und andere Fasern bleiben weg. Die Zahl der Scheiben ersetzt die Kraftangabe, was richtig bleibt, solange alle Scheiben gleich sind. Zwei Durchgänge sind wenig, reichen aber, um die Streuung zu bemerken.",
+   "methodik": "Erst wird vermutet, dann die Fairnessregel aufgestellt und erst danach gebaut, damit die Kinder beim Herstellen schon wissen, worauf es ankommt. Gearbeitet wird in Vierergruppen mit wechselnden Rollen, weil ein Prüfstück gehalten, belastet, gezählt und notiert werden muss. Die Tafeltabelle legt die Zahlen aller Gruppen nebeneinander, sodass ein einzelner Ausreißer nicht allein entscheidet.",
+   "diff": "Alle stellen Prüfstücke her, belasten sie und geben eine Empfehlung. Basis vergleicht Einzelstreifen und Zopf mit Satzanfang. Erweitert prüft alle vier Anordnungen und dazu lockeres gegen festes Flechten nach eigenem Plan. Entschieden wird beim Probeknoten in der Planungsphase: Gruppen, die dafür lange brauchen, nehmen zwei Varianten.",
+   "schwierig": "Die Gruppe ändert zwei Dinge zugleich, etwa die Länge und die Flechtart: Die Lehrkraft legt die Stücke nebeneinander und fragt, was verschieden ist. Eine falsche Vermutung wird radiert: Die Kinder lassen sie stehen und schreiben das Ergebnis daneben. Scheiben werden hineingeworfen: Das Zählkind gibt erst das Zeichen für die nächste, wenn der Becher ruhig hängt."
+  }
  },
  "blaetter": [
   {
@@ -494,8 +554,8 @@
       [
        "Schnur",
        "Platz (vermutet)",
-       "1. Durchgang: Stücke",
-       "2. Durchgang: Stücke"
+       "1. Mal: Scheiben",
+       "2. Mal: Scheiben"
       ],
       [
        "1 Streifen",
@@ -531,7 +591,7 @@
     {
      "typ": "kasten",
      "titel": "Fairer Versuch",
-     "text": "Gleiches Papier, gleiche Breite, gleiche Länge, gleicher Knoten an beiden Enden. Ein Stück nach dem anderen einlegen, bis es reißt. Das Stück, bei dem es reißt, zählt mit.",
+     "text": "Gleiches Papier, gleiche Breite, gleiche Länge, gleicher Knoten an beiden Enden. Eine Scheibe nach der anderen einlegen, bis es reißt. Die Scheibe, bei der es reißt, zählt mit.",
      "stil": "tipp",
      "id": "b1b3"
     },
@@ -629,6 +689,13 @@
      "kopf": true,
      "zh": 10,
      "id": "b1b9"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Weiterdenken: Würdet ihr eure stärkste Schnur als Rucksackgurt nehmen? Was müsstet ihr vorher noch prüfen?",
+     "z": 4,
+     "loesung": "Zum Beispiel: Nein, Papier ist dafür zu schwach und reißt nass. Prüfen müsste man ein anderes Material, Nässe, Reiben und oftes Ziehen.",
+     "id": "b1b10"
     }
    ]
   }

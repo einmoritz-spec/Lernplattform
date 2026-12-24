@@ -138,7 +138,7 @@
      1,
      2
     ],
-    "lehrer": "Macht an jeder Station kurz vor: Tomate halbieren und auslöffeln (Lehrkraft schneidet), Hülse aufbrechen, Tüte falten.\nTeilt 6 Gruppen ein: Je 2 Gruppen starten an Nass, Trocken, Tüte. Nach 13 Minuten Wechsel.\nErinnert an Nass: „Samen auf Küchensieb reiben, bis der Schleim weg ist, dann auf den Teller.“\nFragt an Trocken: „Was ist reif und trocken? Woran merkst du das?“\nAn der Tütenstation: „Erst beschriften, dann füllen.“",
+    "lehrer": "Zeigt an jeder Station kurz vor: Tomate halbieren und auslöffeln (nur die Lehrkraft schneidet), Hülse aufbrechen, Tüte falten.\nTeilt 6 Gruppen ein: Je 2 Gruppen starten an Nass, Trocken und Tüte. Nach 13 Minuten Wechsel.\nErinnert an Nass: „Samen im Sieb reiben, bis der Schleim weg ist, dann auf den Teller.“\nFragt an Trocken: „Was ist reif und trocken? Woran merkst du das?“\nAn der Tütenstation: „Erst beschriften, dann füllen.“",
     "kinder": "Sehen das Vormachen und gehen in ihre Gruppe.\nNass: Kratzen die Samen ins Sieb, waschen, reiben, streichen sie auf einen beschrifteten Teller.\nTrocken: Brechen Hülsen auf, lösen Samen aus Sonnenblumen- und Tagetesköpfen und sortieren sie in Schälchen.\nTüte: Falten nach Bild, schreiben Art, Sorte, Erntejahr, füllen getrocknete Samen aus der Vorbereitung ein.\nWechseln im Uhrzeigersinn, helfen beim Aufräumen der Station.",
     "medien": [
      {
@@ -146,8 +146,18 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationsschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Faltkarten"
+     },
+     {
       "typ": "frei",
-      "name": "Stationen Nass, Trocken, Tüte je zweimal"
+      "name": "je Station Werkzeug und Material wie in der Materialliste"
      },
      {
       "typ": "werkz",
@@ -160,10 +170,20 @@
      "13 Minuten je Station",
      "Arbeitet an der Station nach den Schritten auf dem Blatt.",
      "Gruppe zu viert, jedes Kind arbeitet selbst",
-     "Bildfolge auf dem Stationsschild, Vormachen",
+     "Faltkarten und Vormachen",
      "Fertig, wenn eure Samen beschriftet liegen und die Tüte Art, Sorte und Jahr trägt.",
-     "Ein Partnerkind liest das Schild oder die Tüte und prüft alle drei Angaben.",
+     "Ein Partnerkind liest Schild oder Tüte und prüft alle drei Angaben.",
      "Saatgut gewinnen und Tüte herstellen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Falten mit den Bildkarten und übernehmen Art, Sorte und Jahr von der Vorlage am Tisch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sortieren die Samen nach Größe, zählen zehn ab und schreiben einen Aufbewahrungshinweis auf die Tüte."
+     }
     ]
    },
    {
@@ -203,16 +223,22 @@
      3,
      4
     ],
-    "lehrer": "Liest die Börsenregeln vor: „Nur samenfeste Sorten, ganz trocken, mit Sorte und Erntejahr.“\nLegt je Gruppe die sechs Prüftüten hin (Wortlaut in den Notizen).\nGibt Rollen: Vorleser, Anwalt für „Ja“, Anwalt für „Nein“, Richterin, die entscheidet.\nErklärt „samenfest“: „Aus den Samen wächst wieder dieselbe Sorte.“\nErklärt F1: „Das ist eine Kreuzung zweier Elternsorten. Ihre Kinder sehen oft ganz anders aus.“\nSammelt Urteile an der Tafel und fragt bei Tüte B: „Könnte sie doch noch auf den Tisch?“\nLässt danach jedes Kind Aufgabe 3 beantworten, wer schneller ist auch 4 und 5.",
+    "lehrer": "Liest die Börsenregeln vor: „Nur samenfeste Sorten, ganz trocken, mit Sorte und Erntejahr.“\nLegt je Gruppe die sechs Prüftüten hin.\nGibt Rollen: Vorleser, Anwalt für „Ja“, Anwalt für „Nein“, Richterin oder Richter.\nErklärt „samenfest“: „Aus den Samen wächst wieder dieselbe Sorte.“\nErklärt F1: „Das ist eine Kreuzung zweier Elternsorten. Ihre Nachkommen sehen oft anders aus.“\nSammelt Urteile an der Tafel und fragt bei Tüte B: „Könnte sie später noch auf den Tisch?“\nLässt danach jedes Kind die Aufgaben 3 bis 5 lösen.",
     "kinder": "Hören die Regeln.\nLesen die Tüten, streiten kurz mit Gründen und entscheiden.\nSchreiben Ja oder Nein und den Grund auf das Blatt.\nÜberlegen, was mit F1-Kernen passiert: „Die neue Pflanze hat andere Eigenschaften.“\nErgänzen: „Wenn die Samen erst trocken sind, darf sie.“\nBeantworten Aufgabe 3, manche auch 4 und 5.",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüftüten"
+     },
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "6 Sätze Prüftüten A bis F, Tafel"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Jede Tüte verletzt höchstens eine Regel, so üben die Kinder das Prüfen an klaren Fällen. F1 wird erst hier erklärt, wo es eine Entscheidung braucht.",
@@ -252,8 +278,8 @@
     "kommentar": "Die Kinder wenden die Börsenregeln auf ihr eigenes Produkt an und planen den nächsten Schritt."
    }
   ],
-  "material": "Nass (2 Stationen, je 4 Kinder): je 6 reife Tomaten einer samenfesten Sorte (Lehrkraft halbiert, je Kind eine Hälfte), 4 Teelöffel, 4 Teesiebe, 2 Schüsseln Wasser, 3 Teller (je Gruppe einer), Klebeschilder, Stifte\nTrocken (2 Stationen): je 12 trockene Bohnenhülsen, 3 trockene Sonnenblumenköpfe, 12 trockene Tagetesköpfe, 4 Schälchen, Tablett\nTüte (2 Stationen): 12 Quadrate Papier 15 cm (plus Ersatz), Klebestreifen, je ein Schälchen getrocknete Samen mit Schild (Art, Sorte, Jahr) aus der Vorbereitung\nFür jedes Kind: Blatt. Je Gruppe: Prüftüten A bis F (beschriftete Umschläge)\nVorher: etwa eine Woche vorher Tomatensamen waschen und trocknen, Hülsen und Köpfe ausreifen und trocknen lassen; nur eine Sorte je Art verwenden",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit: Samen aus reifen Früchten gewinnen und so verpacken, dass man weiß, was drin ist.\n– Frisch ausgewaschene Samen werden nicht eingetütet. Eingefüllt werden die vorbereiteten trockenen Samen.\n\nPrüftüten (Aufschrift auf dem Umschlag, Ergebnis)\n– A: „Tomate, ‚Rote Kugel‘, F1, dieses Jahr, trocken“: Nein, F1.\n– B: „Gartenbohne ‚Saxa‘, Samen noch feucht, dieses Jahr“: Nein, nicht trocken.\n– C: „Kürbis ‚Hokkaido‘, dieses Jahr, trocken“: Ja.\n– D: unbeschrifteter Umschlag: Nein, ohne Angaben.\n– E: „Sonnenblume ‚Teddybär‘, trocken“ (ohne Jahr): Nein, Erntejahr fehlt.\n– F: „Erbse ‚Kleine Rheinländerin‘, dieses Jahr, trocken“: Ja.\n– Basis prüft A, C, D, F. Erweitert auch B und E.\n\nTüte falten (Quadrat)\n– 1 Ecke auf Ecke zum Dreieck falten, lange Seite unten.\n– 2 Rechte untere Ecke auf die Mitte der linken Kante legen.\n– 3 Linke untere Ecke auf die Mitte der rechten Kante legen.\n– 4 Oben stehen zwei Spitzen. Vordere nach vorn in die Tasche stecken. Samen einfüllen, hintere darüber falten und mit Klebestreifen schließen.\n\nDifferenzierung\n– Basis: Bildfolge, Wörter zum Abschreiben, vier Prüftüten.\n– Erweitert: Samen zählen und sortieren, Aufbewahrungshinweis, sechs Prüftüten, Sorten-Frage auf dem Blatt.\n– Früher fertig: Zweite Tüte falten oder Sonnenblumenkerne zu Zehnern legen.\n\nSicherheit\n– Nur die Lehrkraft schneidet. Sonnenblumenköpfe können kratzen. Samen nicht probieren, rohe Bohnen sind giftig.\n– Keine giftigen Samenstände wie Akelei oder Rittersporn verwenden. Nach der Arbeit Hände waschen.\n\nAufbewahren\n– Trockene Tüten kühl, trocken und sicher vor Tieren lagern.\n\nWenn die Zeit knapp wird\n– Station Trocken auf eine Pflanzenart begrenzen, im Gericht nur vier Tüten prüfen.",
+  "material": "Nass (2 Stationen): je 6 reife Tomaten einer samenfesten Sorte, 4 Teelöffel, 4 Teesiebe, 2 Schüsseln Wasser, 3 Teller, Klebeschilder, Stifte\nTrocken (2 Stationen): je 12 Bohnenhülsen, 3 Sonnenblumenköpfe, 12 Tagetesköpfe, 4 Schälchen, Tablett\nTüte (2 Stationen): 12 Papierquadrate 15 cm (plus Ersatz), Klebestreifen, je ein Schälchen getrocknete Samen mit Schild\nLehrkraft: Messer, gekaufte Samentüte, Tomate, Bohnenhülse, Tuch\nMusterbogen: fertig gefaltete Tüte je Tütenstation",
+  "notizen": "Plan B\n– Zeit knapp: Station Trocken nur mit einer Pflanzenart, im Gericht vier Tüten.\n– Keine reifen Tomaten: Gurke oder Paprika mit reifen Kernen nehmen.\nErwartete Ergebnisse\n– Die Tütenschrift nennt Art, Sorte und Jahr. Die gewaschenen Tomatensamen trocknen etwa eine Woche und werden dann eingetütet.\nSicherheit\n– Nur die Lehrkraft schneidet. Sonnenblumenköpfe können kratzen. Nichts probieren, rohe Bohnen sind giftig.\n– Keine giftigen Samenstände wie Akelei oder Rittersporn verwenden. Hände waschen.\n– Kürbissamen nur aus sortenreinem Anbau, nie neben Zierkürbis gewonnen. Bittere Früchte nicht essen.\nOrganisation\n– Frisch gewaschene Samen nicht eintüten. Zum Füllen dienen die vorbereiteten trockenen Samen.",
   "sachanalyse": "Selbst Saatgut gewinnen\n– Aus saftigen Früchten wie Tomate oder Gurke wäscht man die Samen im Sieb und trocknet sie [[lkb 52]]\n– Fast trockene Schoten, Hülsen und Fruchtstände werden luftig auf einer flachen Schale ausgebreitet [[lkb 52]]\n– Trockene Samen kommen in Tüten, mindestens mit Erntejahr und Sorte beschriftet, und werden kühl, trocken und tiersicher aufbewahrt [[lkb 52]]\n– Erbsen, Gartenbohnen, Hokkaido-Kürbis, Sonnenblume und Tagetes haben sich bewährt [[lkb 52]]\nSorte und F1\n– Vermehrt man eine samenfeste Sorte untereinander, entstehen wieder Pflanzen mit den Sorteneigenschaften [[lkb 51–52]]\n– Von jeder Art baut man nur eine Sorte an, sonst entstehen nicht definierte Kreuzungen [[lkb 52]]\n– F1-Sorten sind Kreuzungen zweier Elternsorten, aus ihren Früchten lässt sich kein brauchbares Saatgut gewinnen [[lkb 52]]\n– Verpacken in selbst gemachte Tüten fördert Sorgfalt und schließt den Kreis der Pflanzenentwicklung im Kopf [[lkb 52]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass viele Pflanzen Früchte mit Samen haben, können nach Bildern eine Anleitung ausführen, kurze Wörter schreiben und in Gruppen Aufgaben teilen.",
   "lv": {
@@ -323,7 +349,171 @@
    "Die Schülerinnen und Schüler können für die eigene Samentüte vollständig Art, Sorte und Erntejahr notieren.",
    "Die Schülerinnen und Schüler können beim Börsengericht mit einem Grund Samentüten als geeignet oder ungeeignet beurteilen.",
    "Die Schülerinnen und Schüler können am Beispiel einer F1-Tomate mit eigenen Worten erklären, warum man aus ihren Samen nicht dieselbe Sorte bekommt."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stationsschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Nass: Tomate",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Trocken: Hülse und Kopf",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Tüte: falten und schreiben",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Falten in vier Schritten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "1 Ecke auf Ecke",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 32 L32 10 L54 32 L32 54 Z'/><path d='M10 32 H54' stroke-dasharray='4 4'/><path d='M32 50 V38 M27 43 L32 37 L37 43'/></svg>"
+     },
+     {
+      "v": "2 Rechts zur Kante",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 52 H58 L32 14 Z'/><path d='M58 52 L20 34'/><path d='M50 40 Q40 28 28 34'/><path d='M28 34 l8-2 M28 34 l5 6'/></svg>"
+     },
+     {
+      "v": "3 Links zur Kante",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 52 H58 L32 14 Z'/><path d='M58 52 L20 34 M6 52 L44 34'/><path d='M14 40 Q24 28 36 34'/><path d='M36 34 l-8-2 M36 34 l-5 6'/></svg>"
+     },
+     {
+      "v": "4 Spitze hinein",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 24 L44 24 L52 56 L12 56 Z' fill='#f3e2b8'/><path d='M20 24 L32 4 L44 24'/><path d='M14 44 L50 44'/><path d='M32 8 V24 M28 18 l4 6 l4-6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Prüftüten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "A Tomate Rote Kugel, F1, dieses Jahr, trocken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B Gartenbohne Saxa, noch feucht, dieses Jahr",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C Kürbis Hokkaido, dieses Jahr, trocken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E Sonnenblume Teddybär, trocken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F Erbse Kleine Rheinländerin, dieses Jahr, trocken",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "A: Nein, F1.\nB: Nein, nicht trocken. Nach dem Trocknen darf sie.\nC: Ja.\nD: Nein, ohne Angaben.\nE: Nein, das Erntejahr fehlt.\nF: Ja.\nBasis prüft A, C, D, F. Erweitert auch B und E.\n\nF1: Die Nachkommen haben andere Eigenschaften.\nEine Sorte je Art: sonst entstehen Kreuzungen.\nAufbewahren: kühl, trocken, sicher vor Tieren.\n\nHinweis Kürbis: Nur Samen aus sortenreinem Anbau ohne Zierkürbis in der Nähe aussäen. Schmeckt eine Frucht bitter, sofort ausspucken und nichts davon essen."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Tomaten einer samenfesten Sorte, trockene Bohnenhülsen, Sonnenblumen- und Tagetesköpfe aus sortenreinem Anbau sammeln oder besorgen",
+    "tage": 21
+   },
+   {
+    "t": "Tomatensamen waschen und trocknen, Hülsen und Köpfe ausreifen und trocknen lassen",
+    "tage": 8
+   },
+   {
+    "t": "Allergien erfragen, besonders gegen Korbblütler",
+    "tage": 7
+   },
+   {
+    "t": "Schilder, Faltkarten, Prüftüten und Blätter drucken, Prüftüten auf Umschläge kleben",
+    "tage": 2
+   },
+   {
+    "t": "Tomaten halbieren erst kurz vor der Station, Stationen aufbauen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Tüte für die Börse",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Schreiben",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Ein anderes Kind bekommt deine Tüte. Was muss es wissen, damit es im Frühjahr säen kann?“\nSchreibt drei Fragen an die Tafel: Was ist drin? Wann geerntet? Wie aufbewahrt?\nLässt die Paare ihre Tüten tauschen.",
+   "kinder": "Ergänzen auf der Tüte oder einem Zettel, was noch fehlt, zum Beispiel „kühl und trocken“.\nTauschen mit dem Nachbarpaar und fragen nach, was unklar ist.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "fertige Samentüten, Stifte, kleine Zettel"
+    }
+   ],
+   "kommentar": "Sie lohnt sich, wenn das Börsengericht früh fertig ist. Die Tüte wird zur Nachricht an jemanden, der bei der Ernte nicht dabei war."
+  },
+  "dida": {
+   "exemplar": "Tomate und Bohnenhülse stehen für die zwei Arten, an Saatgut zu kommen: aus saftigen Früchten durch Waschen und aus trockenen Fruchtständen durch Auslesen. Wer beide kennt und die Tüte richtig beschriftet, kann sich auf andere Gartenpflanzen verlassen.",
+   "gegenwart": "Drittklässler finden in Tomaten und Äpfeln täglich Kerne und werfen sie weg. Samentüten aus dem Laden kennen sie, aber nicht, wer sie gefüllt hat. Ein Tauschtag mit eigenen Tüten ist für sie ein Spiel mit echtem Ergebnis.",
+   "zukunft": "Das Gewinnen und Aufbewahren bildet die Grundlage, um Sortenvielfalt und Züchtung später zu verstehen. Die Unterscheidung samenfest gegen F1 hilft, beim Einkauf und im Garten bewusst zu wählen. Sorgfältiges Beschriften ist auch für Versuche über Jahre nötig.",
+   "struktur": "Frucht, Same, Trocknen, Beschriftung und Aussaat hängen zusammen. Der Same entsteht in der Frucht, wird gereinigt, getrocknet und mit Herkunft versehen, damit er später die erwartete Pflanze gibt. Feuchtigkeit und unklare Herkunft unterbrechen die Kette, und bei F1 wachsen Pflanzen mit anderen Eigenschaften.",
+   "zugang": "Die Frage, woher die Samen in der Ladentüte kommen, legt eine Lücke frei. An den Stationen holen die Kinder Samen selbst aus den Früchten. Das Börsengericht mit verdächtigen Tüten macht die Regeln zum Streitfall statt zur Liste.",
+   "bildung": "Die Kinder erfahren, dass Saatgut nicht einfach gekauft werden muss und dass Gärtnern eine Verantwortung gegenüber anderen ist, die die Tüte bekommen. Sie erleben, dass Angaben wahr sein müssen, weil andere darauf bauen.",
+   "reduktion": "Vom Weg zur Zucht bleiben nur samenfest und F1 in einem Satz. Die Genetik und das Sortenrecht fallen weg. Dass F1 nicht dieselbe Sorte ergibt, ist für die Stufe richtig, weil die Nachkommen uneinheitlich werden. Das Gären der Tomatensamen wird weggelassen.",
+   "lernaufgabe": "„Holt Samen aus Früchten, macht sie tauschfertig und entscheidet, welche Tüte auf die Börse darf.“ Die Aufgabe verbindet ein Handwerk mit einem Urteil nach Regeln, die die Kinder anwenden und begründen müssen.",
+   "methodik": "Stationen ermöglichen echtes Handeln mit wenig Material, und jedes Kind arbeitet an beiden Gewinnungsarten. Die Prüftüten kommen erst danach, wenn die Kinder wissen, was trocken und beschriftet heißt. Ein Merkblatt mit Regeln wäre schneller, würde aber keinen Fall zum Entscheiden bieten.",
+   "diff": "Alle gewinnen Samen, falten eine Tüte und urteilen über Prüftüten. Die Basis hat die Faltkarten und Wörter zum Abschreiben und prüft vier Tüten. Die Erweiterung sortiert Samen, ergänzt einen Aufbewahrungshinweis und prüft sechs Tüten. Die Lehrkraft entscheidet an der Tütenstation, wer selbstständig schreiben kann.",
+   "schwierig": "Manche Kinder stecken feuchte Samen in die Tüte. Die Frage nach der Probe mit dem Finger führt zum Trocknen. Das Falten gelingt nicht auf Anhieb, deshalb liegt je Station ein fertig gefalteter Musterbogen aus. F1 klingt wie eine Note, die Lehrkraft erklärt es als Kreuzung zweier Sorten.",
+   "momente": "An der Nassstation zeigt sich, ob ein Kind den Schleim als Störung erkennt und ihn entfernt. An den Prüftüten wird sichtbar, ob es die Regel zum Fall findet oder rät. Beim Begründen für F1 zeigt sich, ob es an die Nachkommen denkt."
+  }
  },
  "blaetter": [
   {
@@ -376,8 +566,8 @@
      "anw": "Zeichne einen Samen, den du gewonnen hast, und schreibe den Namen der Pflanze dazu.",
      "loesung": "Zum Beispiel ein Bohnensamen mit dem Wort Bohne",
      "niveau": 0,
-     "z": 4,
-     "lin": "",
+     "z": 3,
+     "lin": "0",
      "typ": "aufgabe"
     },
     {

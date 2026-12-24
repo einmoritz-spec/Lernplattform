@@ -41,7 +41,7 @@
     ],
     "diff": {
      "an": true,
-     "basis": "mit einem Bild am Platz, das zeigt, wie die Nulllinie auf der Linie liegt",
+     "basis": "mit der Anlegekarte am Platz, die zeigt, wie die Nulllinie auf der Geraden liegt",
      "erw": "mit selbst gezeichneten Paaren, die fast senkrecht sind, als Rätsel für das Nachbarkind"
     },
     "quelle": {
@@ -112,19 +112,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt ein großes Geodreieck in die Mitte und wartet. Fragt: „Was wisst ihr darüber? Wie heißt es und wofür braucht man es?“\nZeichnet an die Tafel zwei Kreuze: eines genau senkrecht, eines nur fast. Fragt: „Welches Kreuz hat rechte Winkel?“\nHält die Vermutungen fest und schreibt die Forscherfrage an: Wie prüfen wir, ob zwei Linien senkrecht sind?",
-    "kinder": "Benennen das Geodreieck und erzählen, wofür sie es kennen.\nSchätzen mit den Augen und streiten, ob das zweite Kreuz senkrecht ist.\nSchlagen Prüfideen vor, zum Beispiel: mit der Ecke eines Heftes.",
+    "lehrer": "Legt ein großes Geodreieck in die Mitte und wartet. Fragt: „Was wisst ihr darüber? Wie heißt es und wofür braucht man es?“\nZeichnet an die Tafel zwei schräge Kreuze: eines mit rechten Winkeln, eines nur fast. Fragt: „Welches Kreuz hat rechte Winkel?“\nHält die Vermutungen mit Strichen fest und schreibt die Forscherfrage an: Wie prüfen wir, ob zwei Linien senkrecht sind?\nSagt das Ziel: „Am Ende kannst du es selbst prüfen und genau zeichnen.“",
+    "kinder": "Benennen das Geodreieck und erzählen, wofür sie es kennen.\nSchätzen mit den Augen und zeigen per Handzeichen auf Kreuz 1 oder 2.\nSchlagen Prüfideen vor, zum Beispiel die Ecke eines Heftes.",
     "medien": [
      {
       "typ": "frei",
       "name": "großes Tafelgeodreieck"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit zwei gezeichneten Kreuzen und Wörterkoffer: Geodreieck, Nulllinie, rechter Winkel, senkrecht"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Das Fast-senkrecht-Kreuz macht erlebbar, dass Schätzen nicht reicht. So wollen die Kinder das Werkzeug benutzen und erfahren, wozu die Nulllinie dient."
+    "kommentar": "Beide Kreuze liegen schräg, das Auge kann sie kaum unterscheiden. So entsteht ein echter Bedarf für ein Prüfwerkzeug, und senkrecht wird nicht mit „von oben nach unten“ verwechselt."
    },
    {
     "phase": "Erarbeitung",
@@ -136,25 +137,35 @@
     "ort": "am Platz",
     "methoden": [
      "Vormachen",
-     "Think-Pair-Share"
+     "Partnerkontrolle"
     ],
     "tz": [
      1,
      2
     ],
-    "lehrer": "Zeigt am Dokumentenbild oder an der Tafel: „Die Nulllinie liegt genau auf der ersten Linie.“\nFragt: „Wo seht ihr jetzt den rechten Winkel?“\nZeichnet eine Senkrechte und macht die Haltung vor: „Die eine Hand hält fest, die andere zeichnet.“\nLässt jedes Paar ein Anlegen nachmachen und vom anderen Kind prüfen.",
-    "kinder": "Suchen die Nulllinie auf ihrem Geodreieck und fahren sie mit dem Finger nach.\nLegen an, halten fest und zeigen den rechten Winkel.\nErklären sich die Schritte: „Erst die Nulllinie auf die Linie, dann an der Kante zeichnen.“",
+    "lehrer": "Prüft zuerst eine Idee der Kinder mit der Heftecke: „Die Ecke zeigt uns einen rechten Winkel.“\nZeigt am Dokumentenbild oder an der Tafel: „Die Nulllinie liegt genau auf der ersten Linie.“\nFragt: „Wo siehst du jetzt den rechten Winkel?“\nZeichnet eine Senkrechte und spricht mit: „Nulllinie drauf, festhalten, an der langen Kante zeichnen.“\nLässt jedes Paar einmal anlegen. Ein Kind legt an, das andere prüft, dann wird getauscht.",
+    "kinder": "Vergleichen die Heftecke mit den beiden Kreuzen.\nSuchen die Nulllinie auf ihrem Geodreieck und fahren sie mit dem Finger nach.\nLegen an, halten fest und zeigen den rechten Winkel.\nSagen sich die Schritte: „Erst die Nulllinie auf die Linie, dann an der Kante zeichnen.“",
     "medien": [
      {
       "typ": "frei",
       "name": "Tafelgeodreieck, Dokumentenkamera wenn vorhanden"
      },
      {
-      "typ": "frei",
-      "name": "je Kind: Geodreieck, spitzer Bleistift, Radiergummi"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Das Vormachen mit sprachlicher Begleitung zeigt die kritischen Handgriffe: Nulllinie genau anlegen und nicht verrutschen [[mrdk 273, 275]]. Das Nachmachen zu zweit entlastet unsichere Kinder, bevor sie allein zeichnen."
+    "kommentar": "Die Heftecke würdigt das Vorwissen und zeigt, was das Geodreieck darüber hinaus kann: anlegen und in einem Zug zeichnen. Das sprachliche Begleiten macht die zwei kritischen Handgriffe hörbar.",
+    "auftrag": [
+     "10 Minuten",
+     "Legt die Nulllinie auf eine Linie und zeigt euch den rechten Winkel.",
+     "Zu zweit",
+     "Vormachen an der Tafel",
+     "Fertig, wenn beide Kinder einmal richtig angelegt haben.",
+     "Das Partnerkind prüft die Nulllinie.",
+     "Anlegen üben an einer Linie im Heft"
+    ]
    },
    {
     "phase": "Bearbeitungsphase",
@@ -173,8 +184,8 @@
      2,
      3
     ],
-    "lehrer": "Teilt das Blatt aus und sagt: „Erst prüfen, dann zeichnen. Danach prüft das Nachbarkind eure Zeichnung.“\nSitzt mit unsicheren Kindern in einem Beraterkreis am Tisch und führt das Anlegen gemeinsam.\nFragt beim Herumgehen: „Woran siehst du, dass es senkrecht ist?“\nGibt schnellen Kindern das Blatt „Parallelen und Rechteck“.",
-    "kinder": "Prüfen die vier Kreuze A bis D mit der Nulllinie und notieren, welche senkrecht sind.\nZeichnen durch die roten Punkte Senkrechte und markieren jeweils einen rechten Winkel.\nTauschen die Blätter, prüfen und sagen: „Die Linien sind senkrecht, weil die Nulllinie genau passt.“\nSchnelle Kinder zeichnen Parallelen und ein Rechteck.",
+    "lehrer": "Teilt das Blatt aus und sagt: „Erst prüfen, dann zeichnen. Danach prüft das Nachbarkind eure Zeichnung.“\nHolt unsichere Kinder in einen Beraterkreis und lässt sie Schritt für Schritt anlegen.\nFragt beim Herumgehen: „Woran siehst du, dass es senkrecht ist?“\nGibt Kindern, deren Zeichnungen geprüft sind, das Blatt „Parallelen und Rechteck“.",
+    "kinder": "Prüfen die vier Kreuze A bis D mit der Nulllinie und schreiben auf, welche senkrecht sind.\nZeichnen durch die roten Punkte Senkrechte und markieren je einen rechten Winkel.\nTauschen die Blätter, prüfen und sagen: „Die Linien sind senkrecht, weil die Nulllinie genau passt.“",
     "medien": [
      {
       "typ": "blatt",
@@ -185,16 +196,22 @@
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "je Kind: Geodreieck"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Anlegekarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
-    "kommentar": "Zuerst prüfen, dann selbst zeichnen: Die Kinder kennen dadurch das Ergebnis, das sie anstreben. Schräge Geraden verhindern, dass senkrecht mit senkrecht nach oben verwechselt wird.",
+    "kommentar": "Zuerst prüfen, dann selbst zeichnen: So wissen die Kinder, welches Ergebnis sie anstreben. Die schrägen Geraden e und f zeigen, ob die Nulllinie wirklich auf der Geraden liegt oder nur „nach oben“ gezeichnet wird.",
     "auftrag": [
      "17 Minuten",
      "Prüfe die Kreuze, zeichne Senkrechte und kontrolliere beim Nachbarkind.",
@@ -203,6 +220,16 @@
      "Fertig, wenn A bis D geprüft und drei Senkrechte gezeichnet sind.",
      "Das Nachbarkind legt die Nulllinie an und prüft.",
      "Blatt „Senkrecht oder nur fast?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit der Anlegekarte am Platz und im Beraterkreis: erst die waagerechte Gerade d, Schritt für Schritt, dann e und f."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ohne Hilfe mit dem Blatt „Senkrecht oder nur fast?“, danach „Parallelen und Rechteck“ mit Parallele, Rechteck und eigenem Kreuzrätsel."
+     }
     ]
    },
    {
@@ -219,19 +246,24 @@
     "tz": [
      3
     ],
-    "lehrer": "Legt ein Schülerblatt unter die Kamera und fragt: „Wie prüft ihr diese Senkrechte? Wer zeigt es?“\nKehrt zum Kreuz vom Anfang zurück und lässt es mit dem Geodreieck prüfen.\nFragt mit Daumenprobe: „Ich kann prüfen, ob zwei Linien senkrecht sind.“ Gibt den Ausblick: Parallelen finden.",
-    "kinder": "Ein Kind prüft vor allen mit der Nulllinie und erklärt jeden Schritt.\nStellen fest, welches Kreuz vom Anfang senkrecht ist, und vergleichen mit ihrer Vermutung.\nSchätzen sich mit dem Daumen ein.",
+    "lehrer": "Legt ein Kinderblatt unter die Kamera und fragt: „Wie prüft ihr diese Senkrechte? Wer zeigt es?“\nKehrt zu den zwei Kreuzen zurück und lässt ein Kind beide mit dem Tafelgeodreieck prüfen.\nLässt den Merksatz gemeinsam lesen.\nDaumenprobe: „Ich kann prüfen, ob zwei Linien senkrecht sind.“",
+    "kinder": "Ein Kind prüft vor allen und erklärt jeden Schritt.\nStellen fest, welches Kreuz senkrecht ist, und vergleichen mit ihrer Vermutung.\nLesen den Merksatz und schätzen sich mit dem Daumen ein.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Schülerblatt, Tafelbild vom Einstieg"
+      "name": "ein Kinderblatt, Tafelgeodreieck"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Rückkehr zum Kreuz beantwortet die Forscherfrage mit dem neu gelernten Werkzeug. Die Daumenprobe zeigt, wer beim Anlegen noch Hilfe braucht."
    }
   ],
-  "material": "Für jedes Kind: Geodreieck, spitzer Bleistift, Radiergummi, Unterlage\nFür die Lehrkraft: großes Tafelgeodreieck, wenn möglich Dokumentenkamera\nFür die Basis: je Platz eine Skizze oder ein Foto, auf dem die Nulllinie genau auf einer Geraden liegt\nArbeitsblätter: „Senkrecht oder nur fast?“ für alle, „Parallelen und Rechteck“ für schnelle Kinder\nTafel: zwei Kreuze (eines genau senkrecht, eines nur fast) und Wörterkoffer",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Nulllinie als Prüfwerkzeug für den rechten Winkel. Parallelen folgen in der nächsten Stunde, der Zirkel erst später.\n– Freihand und Augenmaß werden nicht abgewertet, aber für genaue Zeichnungen reicht das Werkzeug.\n\nDifferenzierung\n– Basis: waagerechte Gerade zuerst, Beraterkreis, Anlegen Schritt für Schritt.\n– Erweitert: schräge Geraden, Parallele mit 2 cm Abstand, Rechteck, eigenes Rätsel mit fast senkrechten Linien.\n– Sprache: Wörterkoffer mit Bildern.\n\nWenn die Zeit knapp wird\n– Gerade f entfällt, die Reflexion nutzt nur das Kreuz vom Anfang.\n\nSicherheit\n– Geodreiecke haben spitze Ecken: nicht zeigen oder werfen, nach dem Zeichnen flach ablegen.",
+  "material": "Je Kind: Geodreieck, spitzer Bleistift, Radiergummi, Unterlage\n1 großes Tafelgeodreieck, wenn möglich 1 Dokumentenkamera",
+  "notizen": "Plan B\n– Fehlt die Kamera, liegt das Blatt eines Kindes groß nachgezeichnet an der Tafel, das Tafelgeodreieck wird dort angelegt.\n– Wird die Zeit knapp, entfällt die Gerade f. In der Reflexion reicht das Kreuz vom Anfang.\nErwartete Ergebnisse\n– Am Anfang sind die Kinder beim zweiten Kreuz uneins.\n– Am Ende prüfen die meisten mit angelegter Nulllinie und zeichnen Senkrechte auch zu schrägen Geraden.\n– Häufig liegt zuerst die lange Kante statt der Nulllinie auf der Geraden. Dann entsteht keine Senkrechte.\nSicherheit\n– Geodreiecke haben spitze Ecken: nicht damit zeigen oder werfen, flach ablegen.\nOrganisation\n– Der Beraterkreis steht an einem Tisch mit Blick in die Klasse.",
   "sachanalyse": "Werkzeug und Fachbegriffe\n– Mit dem Geodreieck misst und zeichnet man rechte Winkel, kontrolliert und zeichnet Parallelen und misst Längen [[mrdk 273, 275]]\n– Kinder sollen Zeichengeräte korrekt verwenden und Wörter wie Parallele, Gerade und rechter Winkel fachgerecht gebrauchen [[pkcwzg]]\n\nSenkrechte zeichnen\n– Zuerst entsteht eine Gerade, dann liegt die Nulllinie genau darauf und die zweite Gerade wird gezeichnet [[mrdk 273, 275]]\n– Die beiden Geraden schneiden sich im rechten Winkel, einer der rechten Winkel wird markiert [[mrdk 273, 275]]\n– Das Geodreieck darf beim Zeichnen nicht verrutschen [[mrdk 273, 275]]\n– Die Nichtschreibhand hält das Gerät fest, die Schreibhand zeichnet [[pkepkze]]\n\nParallelen als Ausblick\n– Für Parallelen liegt eine Abstandslinie auf der Geraden, für einen bestimmten Abstand die Linie mit diesem Maß [[mrdk 273, 275]]\n– Die Lage ist egal: Parallelen können waagerecht, senkrecht oder schräg verlaufen [[mrdk 273, 275]]\n\nLernweg\n– Anfänglicher Frust beim Zeichnen mit Geodreieck und Lineal ist normal [[pkepkze]]\n– Freihandzeichnungen reichen als Skizze, für genaue Zeichnungen braucht man Zeichengeräte [[pkepkze]]\n– Papier mit Orientierungslinien hilft beim Erwerb der Sicherheit, das weiße Blatt folgt danach [[pkepkze]]",
   "lernvoraussetzungen": "Die Kinder können Geraden mit dem Lineal zeichnen und kennen den rechten Winkel von Heftecke oder Faltpapier. Das Geodreieck haben sie vielleicht schon gesehen, das sichere Anlegen der Nulllinie ist neu.",
   "lv": {
@@ -294,7 +326,89 @@
    "Der Schüler kann mit Hilfe der Nulllinie des Geodreiecks sicher gezeichnete Linienpaare auf rechte Winkel prüfen.",
    "Der Schüler kann durch das Anlegen der Nulllinie an eine Gerade genau eine Senkrechte durch einen Punkt zeichnen.",
    "Der Schüler kann bei der Partnerkontrolle mit den Wörtern Nulllinie, rechter Winkel und senkrecht die Prüfung einer Zeichnung beschreiben."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Anlegekarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Rot: Nulllinie genau auf die Gerade. Blau: an der langen Kante zeichnen. Festhalten!",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><line x1='4' y1='60' x2='116' y2='60' stroke='black' stroke-width='2.5'/><path d='M40 8L92 60L40 112Z' fill='none' stroke='black' stroke-width='2'/><line x1='40' y1='60' x2='92' y2='60' stroke='red' stroke-width='3' stroke-dasharray='6 3'/><line x1='37' y1='2' x2='37' y2='118' stroke='blue' stroke-width='2'/><circle cx='37' cy='60' r='4' fill='red'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie prüfen wir, ob zwei Linien senkrecht sind?\n\nKreuz 1: schräg gezeichnet, genau 90°\nKreuz 2: ebenso schräg, nur fast (etwa 84°)\n\nWörterkoffer: das Geodreieck, die Nulllinie, der rechte Winkel, senkrecht\n\nMerksatz: Liegt die Nulllinie auf der einen Linie und passt die lange Kante an die andere, sind beide senkrecht."
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Aufgabe 1 und 2: Senkrecht sind A und C. B und D sind nicht senkrecht.\nAufgabe 3: Jede neue Linie geht durch den roten Punkt. Die Nulllinie liegt dabei genau auf der Geraden. Bei e und f liegt die neue Linie schräg.\nBlatt für Schnelle: Die Parallele hat überall 2 cm Abstand zu g. Das Rechteck hat vier rechte Winkel, zwei Seiten sind 6 cm und zwei 4 cm lang.\nReserve: Die beiden Senkrechten sind parallel."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Beide Kreuze für die Tafel ausprobieren: schräg zeichnen, eines mit 90°, eines mit etwa 84°",
+    "tage": 1
+   },
+   {
+    "t": "Blätter „Senkrecht oder nur fast?“ für alle und „Parallelen und Rechteck“ für schnelle Kinder kopieren. In Originalgröße drucken, sonst stimmen die Maße nicht.",
+    "tage": 1
+   },
+   {
+    "t": "Anlegekarten 6-mal drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Geodreiecke der Kinder auf abgebrochene Ecken und lesbare Linien prüfen",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Senkrechte, eine Überraschung",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Zeichnet eine schräge Gerade auf die Rückseite. Zeichnet zwei Senkrechte dazu, ein paar Zentimeter voneinander entfernt.“\nFragt: „Treffen sich die beiden Senkrechten, wenn ihr sie lang verlängert? Vermutet und prüft.“",
+   "kinder": "Zeichnen die Gerade und zwei Senkrechte, ein Kind hält, eines zeichnet.\nVerlängern beide Linien und messen den Abstand an zwei Stellen.\nStellen fest: „Sie bleiben gleich weit auseinander. Sie treffen sich nie.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rückseite des Blattes, Geodreieck"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn ein Paar mit beiden Blättern früh fertig ist oder alle vor der Reflexion noch Zeit haben. Die Senkrechte wird zum Werkzeug für eine neue Entdeckung und bereitet die Parallelen vor."
+  },
+  "dida": {
+   "exemplar": "Die Frage „genau senkrecht oder nur fast?“ steht für jede geometrische Eigenschaft, die das Auge nur ungefähr beurteilt. Hier erfahren die Kinder, dass ein Werkzeug die Entscheidung prüfbar macht und dass andere sie nachprüfen können. Dieselbe Haltung brauchen sie später bei Parallelen und beim Messen.",
+   "gegenwart": "Rechte Winkel umgeben die Kinder an Heft, Tisch, Tür und Fenster. Viele nennen eine Linie gerade oder senkrecht, wenn sie nach oben zeigt. Die schrägen Kreuze zeigen, dass es auf den Winkel zwischen zwei Linien ankommt und nicht auf die Richtung im Raum.",
+   "zukunft": "Die Nulllinie auf eine Gerade zu legen ist die Grundbewegung für Rechtecke, Quadrate, Netze und Schrägbilder. In Klasse 4 kommen Parallelen mit festem Abstand und Vierecke dazu. Wer heute sicher anlegt, kann sich dann auf die Figur konzentrieren.",
+   "struktur": "Senkrecht ist eine Beziehung zwischen zwei Geraden: Sie schneiden sich so, dass rechte Winkel entstehen. Prüfen und Zeichnen sind dieselbe Lage des Geodreiecks, einmal an einer fertigen Linie und einmal als Anfang einer neuen. Die Lage auf dem Blatt ändert nichts an der Beziehung.",
+   "zugang": "Zwei fast gleiche Kreuze lösen Streit aus, den Schätzen nicht klärt. Damit wird das Geodreieck zur Antwort auf eine eigene Frage. Die Heftecke schließt an Bekanntes an, sodass auch Kinder ohne Erfahrung mit dem Gerät eine Prüfidee beitragen können.",
+   "reduktion": "Behandelt werden nur Prüfen und Zeichnen von Senkrechten. Winkelgrade, das Messen mit der Winkelskala und Parallelen bleiben weg. Statt „orthogonal“ heißt es „senkrecht“, und statt Geraden sehen die Kinder gezeichnete Linienstücke. Das ist zulässig, weil man sie sich beliebig verlängert denken kann.",
+   "methodik": "Vor dem Arbeitsblatt steht ein kurzes Anlegen zu zweit, damit sich kein falscher Griff über vier Kreuze einschleift. Auf dem Blatt kommt das Prüfen vor dem Zeichnen, weil beim Prüfen nur das Anlegen zu leisten ist und kein Stift dazukommt. Ein Erklärfilm oder reines Vormachen würde das Verrutschen nicht spürbar machen.",
+   "diff": "Alle prüfen die vier Kreuze und zeichnen Senkrechte durch Punkte. Basis hat die Anlegekarte und beginnt mit der waagerechten Geraden im Beraterkreis. Erweitert erhält das zweite Blatt mit Parallele, Rechteck und eigenem Rätsel. Die Lehrkraft entscheidet beim Anlegeversuch in der Erarbeitung: Wer die lange Kante statt der Nulllinie auf die Linie legt, kommt in den Beraterkreis.",
+   "schwierig": "Kinder legen die lange Kante statt der Nulllinie auf die Gerade: Die Lehrkraft lässt die Mittellinie mit dem Finger nachfahren und erneut anlegen. Das Gerät verrutscht beim Zeichnen: Die freie Hand drückt in der Mitte, das Partnerkind zieht sacht am Geodreieck. Bei schrägen Geraden zeichnen Kinder senkrecht zum Blattrand: Sie drehen das Blatt, bis die Gerade vor ihnen waagerecht liegt, und prüfen nach."
+  }
  },
  "blaetter": [
   {
@@ -387,7 +501,7 @@
      "typ": "aufgabe"
     },
     {
-     "h": 75,
+     "h": 74,
      "typ": "abstand"
     },
     {
@@ -399,7 +513,7 @@
      "typ": "aufgabe"
     },
     {
-     "h": 35,
+     "h": 40,
      "typ": "abstand"
     }
    ]

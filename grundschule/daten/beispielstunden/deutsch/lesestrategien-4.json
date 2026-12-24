@@ -26,8 +26,8 @@
    ],
    "kb": "Sprechen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "sich mit anderen über Texte verständigen"
+    "id": "th26-d-3",
+    "t": "auf Gehörtes/Gesehenes reagieren und Verstehen bzw. Nichtverstehen zum Ausdruck bringen (verbal oder gestischmimisch)"
    }
   },
   "kinderziel": "Ich merke, wenn ich etwas nicht verstehe, und ich weiß, was ich dann tun kann.",
@@ -130,7 +130,7 @@
      1,
      2
     ],
-    "lehrer": "Liest den Eulentext laut vor und denkt dabei laut (Text „Lautes Denken“).\nStoppt bei jedem Stolperwort mit der Hand in der Luft: „Halt! Das verstehe ich noch nicht.“\nProbiert sichtbar je eine Hilfe aus: zerlegen, noch einmal lesen, fragen.\nMalt für jede Hilfe ein Zeichen an die Tafel.\nFragt: „Was habe ich gemacht, statt einfach weiterzulesen?“",
+    "lehrer": "Liest den Eulentext laut vor und denkt dabei laut (Text „Lautes Denken“).\nStoppt bei jedem Stolperwort mit der Hand in der Luft: „Halt! Das verstehe ich noch nicht.“\nProbiert sichtbar je eine Hilfe aus: noch einmal lesen, zerlegen, fragen.\nMalt für jede Hilfe ein Zeichen an die Tafel.\nFragt: „Was habe ich gemacht, statt einfach weiterzulesen?“",
     "kinder": "Hören und schauen zu.\nHeben die Hand, wenn die Lehrkraft stolpert.\nSagen: „Du hast das Wort geteilt.“, „Du hast nochmal gelesen.“, „Du hast uns gefragt.“",
     "medien": [
      {
@@ -347,8 +347,8 @@
    }
   ],
   "material": "Je Kind 6 Muggelsteine, Buntstifte, 1 Bleistift\n6 Wörterbücher für die Grundschule\nBasis: Blatt mit Silbenpunkten und 1 Bildkarte Kobel. Erweitert: Blatt ohne Punkte und Wörterbuch",
-  "notizen": "Didaktischer Schwerpunkt\n– Verstehen überwachen: Erst merken, dass etwas unklar ist, dann eine von drei Hilfen wählen.\n– Lies noch einmal (auch den nächsten Satz), zerlege das Wort, frag jemanden.\nDifferenzierung\n– Basis: Silbenpunkte, Bildkarte zum schwersten Wort, zwei Hilfen zuerst.\n– Erweitert: Bedeutung aus Nachbarsätzen, Prüfung im Wörterbuch, Begründung der Wahl.\n– Kinder, die noch stockend erlesen, lesen den Text mit einem Lesepartner abwechselnd satzweise.\nSchnelle Kinder\n– Sie suchen im neuen Absatz ein Wort, das ein anderes Kind nicht kennen könnte, und erklären es.\nWenn die Zeit knapp wird\n– Nur ein Stolperwort in die Tabelle. Den neuen Absatz als Leseaufgabe in die nächste Stunde legen.",
-  "sachanalyse": "Verstehen überwachen\n– Fragen an den Text helfen auch dabei, das eigene Verstehen zu überwachen [[lsb 44, 45]]\n– Beim Klären werden unbekannte Wörter und unverstandene Stellen gegenseitig erklärt, notfalls nachgeschlagen [[lsb 44, 45]]\n– Unsichere Leserinnen und Leser brauchen für die Strategien viel Zeit [[lsb 44, 45]]\n– Der Nutzen einer Strategie soll mit den Kindern besprochen werden [[lsb 11]]\nWörter erschließen\n– Die Frage, ob man das Wort oder Teile davon kennt, führt zur Bedeutung [[hellm12 28–29]]\n– Auch „Was könnte das Wort bedeuten?“ gehört zu den Strategien vor, beim und nach dem Lesen [[hellm12 28–29]]\n– Ist ein Wortschatz klein, leiden Worterkennung und Textverständnis [[hellm12 28–29]]\n– Ein Text mit zu vielen unbekannten Wörtern bleibt unverstanden [[lsb 6]]\nVoraussetzung Leseflüssigkeit\n– Wer noch nicht flüssig liest, braucht zuerst Förderung der Leseflüssigkeit [[lsb 5]]",
+  "notizen": "Plan B\n– Wird die Zeit knapp: nur ein Stolperwort in die Tabelle, den neuen Absatz in der nächsten Stunde lesen.\n– Kein Wörterbuch enthält „Kobel“: die Bildkarte zeigen.\nErwartetes Ergebnis\n– Je Kind zwei Stolperwörter mit eingekreister Hilfe, zum Beispiel „Tasthaare“ und „zerlegen“.\nOrganisation\n– Kinder, die noch stockend erlesen, lesen satzweise abwechselnd mit einem Lesepartner.\n– Ungeklärte Wörter auf einem Zettel sammeln und am nächsten Tag klären.\n– Schnelle Kinder suchen im neuen Absatz ein Wort, das ein anderes Kind nicht kennen könnte, und erklären es.",
+  "sachanalyse": "Verstehen überwachen\n– Fragen an den Text helfen auch dabei, das eigene Verstehen zu überwachen [[lsb 44, 45]]\n– Beim Klären werden unbekannte Wörter und unverstandene Stellen gegenseitig erklärt, notfalls nachgeschlagen [[lsb 44, 45]]\n– Unsichere Leserinnen und Leser brauchen für die Strategien viel Zeit [[lsb 44, 45]]\n– Der Nutzen einer Strategie soll mit den Kindern besprochen werden [[lsb 11]]\nWörter erschließen\n– Zu den Strategien mit Wortschatz gehört die Frage, ob man das Wort oder Teile davon kennt [[hellm12 28–29]]\n– Auch „Was könnte das Wort bedeuten?“ gehört zu den Strategien vor, beim und nach dem Lesen [[hellm12 28–29]]\n– Ist ein Wortschatz klein, leiden Worterkennung und Textverständnis [[hellm12 28–29]]\n– Sind zu viele Wörter unbekannt, wird ein Text nicht oder nur eingeschränkt verstanden [[lsb 6]]\nVoraussetzung Leseflüssigkeit\n– Wer noch nicht flüssig liest, braucht zuerst Förderung der Leseflüssigkeit [[lsb 5]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sätze selbstständig, kennen zusammengesetzte Wörter und arbeiten mit einem Partnerkind. Ein Wörterbuch ist angebahnt.",
   "lv": {
    "vw": [
@@ -471,7 +471,47 @@
    "Die Schülerinnen und Schüler können zu zweit passend zur Stolperstelle eine der drei Hilfen ausprobieren.",
    "Die Schülerinnen und Schüler können im Austausch mit dem Partnerkind an einem eigenen Stolperwort erklären, welche Hilfe geklappt hat und welche nicht.",
    "Die Schülerinnen und Schüler können beim neuen Absatz selbstständig und mit dem Lesezeichen eine passende Hilfe anwenden."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stolperwort-Rätsel",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Such in den Sätzen ein Wort, das du jetzt erklären kannst. Sag nur die Erklärung. Dein Partnerkind findet das Wort mit dem Finger.“\nMacht einmal vor: „Damit spürt das Tier, was ganz nah ist.“",
+   "kinder": "Erklären abwechselnd ein Wort, zum Beispiel: „Das ist das Nest vom Eichhörnchen.“\nDas Partnerkind zeigt auf „Kobel“ und liest den Satz dazu vor.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "blatt",
+     "ref": "b2"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn ein Paar den neuen Absatz früh gelesen hat. Wer ein Wort mit eigenen Worten erklärt, zeigt, dass es geklärt ist und nicht nur vorgelesen wurde. Das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "Die Stolperstelle im Eichhörnchentext steht für jeden Moment, in dem ein Kind zwar alle Wörter vorlesen kann, aber nicht weiß, was gemeint ist. Wer das bemerkt und eine Hilfe wählt, kann dieselben drei Schritte bei einer Rechenaufgabe, einer Bastelanleitung oder einer Einladung nutzen.",
+   "gegenwart": "Kinder der zweiten Klasse lesen erste kurze Texte allein und sind froh, wenn sie am Ende angekommen sind. Nachfragen wirkt auf manche wie ein Eingeständnis, nicht gut lesen zu können. Die Stunde macht das Stolpern zur erwünschten Entdeckung.",
+   "zukunft": "Die Überwachung des eigenen Verstehens ist die Grundlage für das Klären beim gemeinsamen Lesen in Klasse 3 und 4. Aus den drei Hilfen des Lesezeichens werden später das Nachschlagen, das Erschließen aus dem Zusammenhang und das Markieren offener Fragen.",
+   "struktur": "Zuerst muss die Unklarheit auffallen, dann wird eine Hilfe gewählt, dann wird geprüft, ob sie genützt hat. Welche Hilfe passt, hängt vom Wort ab: Zusammensetzungen wie „Wintervorrat“ lassen sich zerlegen, „Kobel“ erschließt sich aus den Sätzen oder durch Fragen.",
+   "zugang": "Die Lehrkraft stolpert selbst an einem Eulentext und zeigt damit, dass Nichtverstehen auch Erwachsenen passiert. Das Steinchen auf dem Satz macht den unsichtbaren Moment greifbar und verlangt kein Sprechen. Das Eichhörnchen kennen die Kinder, die Wörter über sein Leben nur zum Teil.",
+   "reduktion": "Ausgewählt sind drei Hilfen: noch einmal lesen, zerlegen, fragen oder nachschlagen. Vorwissen, Bilder und Überschriften als Hilfen bleiben weg, damit die Wahl überschaubar bleibt. Die sechs Sätze enthalten wenige schwere Wörter, alles andere ist so einfach, dass die Stolperstellen auffallen.",
+   "methodik": "Markieren und Klären sind getrennt, weil Kinder sonst beim ersten fremden Wort sofort rufen und den Rest nicht mehr prüfen. Erst danach arbeiten zwei zusammen, denn eine Hilfe zu benennen gelingt im Gespräch leichter als allein. Der neue Absatz am Ende ist unbekannt, damit sich zeigt, ob das Lesezeichen ohne Vorbild benutzt wird.",
+   "diff": "Alle legen Steine, probieren Hilfen und lesen den neuen Absatz. Basis hat Silbenpunkte und bei Bedarf die Bildkarte zum Kobel. Erweitert liest ohne Punkte, erschließt aus Nachbarsätzen und prüft im Wörterbuch. Die Lehrkraft entscheidet vorab nach der Lesesicherheit und tauscht in der ersten Lesephase das Blatt, wenn ein Kind nach dem zweiten Satz noch silbenweise stockt.",
+   "schwierig": "Ein Kind legt keinen Stein, weil es nichts zugeben will: leise ein Wort erfragen und das Stolpern loben. Ein Kind legt auf jeden Satz einen Stein: mit ihm den ersten Satz gemeinsam lesen und nur ein Wort auswählen. Paare holen sofort die Lehrkraft: nach der schon probierten Hilfe fragen."
+  }
  },
  "blaetter": [
   {
@@ -530,7 +570,7 @@
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "zh": 11
+     "zh": 13
     },
     {
      "typ": "text",
@@ -562,7 +602,7 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "zh": 10
+     "zh": 14
     },
     {
      "typ": "kasten",
@@ -661,7 +701,7 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "zh": 10
+     "zh": 12
     },
     {
      "typ": "aufgabe",

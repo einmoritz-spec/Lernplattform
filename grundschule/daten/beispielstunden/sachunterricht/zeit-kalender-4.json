@@ -252,7 +252,9 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
+    "tz": [
+     1
+    ],
     "lehrer": "Sagt an: „Stellt euch als Uhr auf: Arme sind Zeiger. Zeigt 8 Uhr, dann eine Stunde vor, dann eine Stunde zurück.“",
     "kinder": "Stehen auf und zeigen die Uhrzeiten mit den Armen.",
     "medien": [],
@@ -384,8 +386,8 @@
     "kommentar": "Ein Wechsel der Meinung wird als Gewinn besprochen. Der Schluss führt zum Kern zurück: Uhrzeiten sind Vereinbarungen."
    }
   ],
-  "material": "1 große Lernuhr, 1 Sanduhr (1 Minute), 5 Stühle für die Mitte\nJe Paar: Schere, gelber Stift\nFür die Klasse: 1 Plakat mit drei Spalten, Klebepunkte in zwei Farben, Zielscheibe, Faktenblatt 8-mal kopiert",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Uhrzeiten sind Vereinbarungen, die man begründet ändern kann. Tag und Jahr sind von der Natur vorgegeben.\n– Die Lehrkraft vertritt keine eigene Meinung. Alle drei Lösungen werden gleich ernst genommen.\n– Die Uhrzeiten im Modell sind gerundet und vom Ort abhängig. Sie dienen nur zum Vergleichen.\nDifferenzierung\n– Basis: Streifen für den Dezember, Gründe aus Karten, Satzanfang.\n– Erweitert: alle Zeilen, Gegenargument oder Moderation, Verluste abwägen.\nWenn die Zeit knapp wird\n– Nur eine Gesprächsrunde, die übrigen Sprecher ergänzen danach in einem Satz.\nFrüh fertig\n– Am Zeitstrahl überlegen, was bei immer Winterzeit im Juni um 4 Uhr wäre.",
+  "material": "1 große Lernuhr, 1 Sanduhr (1 Minute), 5 Stühle für die Mitte\nJe Paar: 1 Schere, 1 gelber Stift\nFür die Klasse: 1 Plakat mit drei Spalten, Klebepunkte in zwei Farben, 1 Zielscheibe",
+  "notizen": "Plan B\n– Kommt kein Streitgespräch in Gang, liest die Moderation je Rolle den ersten Satz der Rollenkarte vor und die Klasse antwortet darauf.\nErwartete Ergebnisse\n– Zeitstrahl: Dezember 8 bis 16 Uhr (Winterzeit) und 9 bis 17 Uhr (Sommerzeit), Juni 4 bis 20 Uhr und 5 bis 21 Uhr. Die Länge bleibt 8 oder 16 Stunden.\n– Die Uhrzeiten sind gerundet und vom Ort abhängig.\nOrganisation\n– Die Lehrkraft vertritt keine eigene Meinung. Alle drei Lösungen werden gleich ernst genommen.\n– Wird die Zeit knapp, nur eine Gesprächsrunde; die übrigen Sprecher ergänzen je einen Satz.\n– Früh Fertige überlegen am Zeitstrahl, was bei immer Winterzeit im Juni um 4 Uhr wäre.",
   "sachanalyse": "Die Regel\n– Am letzten Sonntag im März stellt man die Uhr eine Stunde vor, am letzten Sonntag im Oktober wieder zurück [[ptbsom]]\n– Das EU-Parlament stimmte 2019 für die Abschaffung der Umstellung, umgesetzt ist sie noch nicht (Stand 2025) [[epzeit]]\nVereinbarte und natürliche Zeit\n– Vereinbarte Zeit ist die, nach der sich alle richten, etwa beim Schulbeginn oder bei Fahrplänen [[taenzer14 44, 48]]\n– Kinder sollen Pünktlichkeit schätzen lernen und dürfen auch fragen, ob eine Zeitregel wirklich nötig ist [[taenzer14 14]]\n– Sekunde, Minute, Stunde und Woche haben Menschen festgelegt [[taenzer14 164]]\n– Die Erde dreht sich und dadurch entstehen Tag und Nacht [[taenzer14 164]]\n– Zu Sommeranfang scheint die Sonne bei uns rund 16 Stunden, zu Winteranfang nur rund 8 [[taenzer14 165]]\n– Auf der Erde ist nicht überall gleichzeitig Mittag [[wissonn]]\nMenschen und ihre Uhr\n– Manche Menschen sind früh munter, andere erst abends [[taenzer14 52]]\n– Wie wichtig Pünktlichkeit genommen wird, ist nicht überall auf der Welt gleich [[taenzer14 49]]",
   "lernvoraussetzungen": "Die Kinder lesen die Uhr sicher, haben die Zeitumstellung zu Hause erlebt und können Zeitspannen in vollen Stunden berechnen. Gesprächsregeln wie ausreden lassen sind vertraut, das Streiten in Rollen ist für manche neu.",
   "lv": {
@@ -453,8 +455,12 @@
   ],
   "vorher": [
    {
-    "t": "Karten, Blätter und Faktenblatt drucken, Rollen- und Argumentkarten je Gruppe in Umschläge legen",
+    "t": "Karten, Blätter und Faktenblatt (8-mal) drucken, Rollen- und Argumentkarten je Gruppe in Umschläge legen",
     "tage": 2
+   },
+   {
+    "t": "Nachsehen, ob sich am Stand der EU zur Zeitumstellung etwas geändert hat, und das Faktenblatt anpassen",
+    "tage": 3
    },
    {
     "t": "Plakat mit drei Spalten zeichnen, Lernuhr und Sanduhr bereitlegen",
@@ -603,7 +609,45 @@
     "art": "text",
     "text": "Plakat: Soll die Zeitumstellung bleiben?\nDrei Spalten: Umstellung behalten / immer Sommerzeit / immer Winterzeit\nIn jeder Spalte: stärkstes Argument dafür, stärkstes Argument dagegen.\nUnten: Abstimmung 1 und Abstimmung 2 mit Klebepunkten.\n\nZeitstrahl: Dezember Winterzeit 8 bis 16 Uhr, Sommerzeit 9 bis 17 Uhr. Juni Winterzeit 4 bis 20 Uhr, Sommerzeit 5 bis 21 Uhr. Die Länge bleibt 8 oder 16 Stunden.\nTatsache oder Meinung: 1 T, 2 M, 3 T, 4 M, 5 T, 6 M."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nur unser Ort stellt nicht um",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Stellt euch vor, alle stellen Ende März die Uhr vor, nur unser Ort nicht. Der Bus aus der Nachbarstadt kommt dort um 8 Uhr los und braucht 10 Minuten. Wie spät ist es bei uns, wenn er ankommt?“\nFragt: „Was müsste man dann verabreden?“",
+   "kinder": "Rechnen: Um 8 Uhr in der Nachbarstadt ist es bei uns erst 7 Uhr, der Bus kommt um 7:10 Uhr unserer Zeit.\nNennen Folgen, zum Beispiel „Alle müssten zwei Uhrzeiten merken“, und folgern: Es braucht eine gemeinsame Regel.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Lernuhr"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen die Verschiebung auf eine neue Lage und merken, dass eine Zeitregel nur gemeinsam funktioniert. Lohnt sich, wenn die zweite Wahl schnell getroffen ist."
+  },
+  "dida": {
+   "exemplar": "Die Zeitumstellung zeigt an einem Fall, den alle erleben, dass Uhrzeiten von Menschen festgesetzt und änderbar sind. Dieselbe Prüfung passt auf andere Regeln: Wer hat sie gemacht, was bewirkt sie, wen trifft eine Änderung?",
+   "gegenwart": "Viertklässler merken zweimal im Jahr, dass sie plötzlich müde sind oder es abends anders hell ist, und hören Erwachsene darüber schimpfen. Häufig übernehmen sie deren Meinung, ohne zu wissen, was sich überhaupt verschiebt.",
+   "zukunft": "Zeitzonen, Fahrpläne über Ländergrenzen und politische Entscheidungen werden später verständlicher, wenn Uhrzeit und Sonnenstand unterschieden sind. Tatsache und Meinung zu trennen, wird bei jeder strittigen Frage gebraucht.",
+   "struktur": "Die Drehung der Erde bestimmt, wann es hell ist; Menschen bestimmen, welche Zahl die Uhr dann zeigt. Eine Umstellung ändert nur die Zuordnung. Welche Zuordnung besser ist, hängt davon ab, was jemand morgens und abends tut.",
+   "zugang": "Der stumm vorgestellte Zeiger und die Frage, ob die Sonne dadurch länger scheint, führen auf einen verbreiteten Irrtum. Die Streifen zum Schieben machen ihn prüfbar, bevor gestritten wird.",
+   "reduktion": "Gerechnet wird mit zwei Tagen und gerundeten, ganzen Stunden. Energie, Gesundheitsforschung und Gesetzgebung bleiben weg, weil sich dazu in der Stunde nichts Belastbares prüfen lässt. Von der Entscheidung der EU wird nur der Stand genannt.",
+   "bildung": "Die Kinder erfahren, dass man über Regeln des Zusammenlebens streiten darf, wenn man Gründe nennt und zuhört. Sie erleben, dass ihre Meinung sich ändern kann, ohne dass jemand verliert.",
+   "lernaufgabe": "„Soll die Zeitumstellung bleiben? Prüft erst, was sie verschiebt, und entscheidet dann mit Gründen.“ Die Frage ist offen und auch unter Erwachsenen strittig, deshalb kann kein Kind die richtige Antwort erraten.",
+   "methodik": "Die erste Wahl steht vor allen Fakten, damit eine Veränderung sichtbar werden kann. Der Zeitstrahl kommt vor den Rollen, sonst streitet die Klasse über falsche Voraussetzungen. Zwei Runden mit vier Sprechern sind geordneter als eine freie Diskussion mit 24 Kindern, die Karten halten die Zuhörenden beteiligt.",
+   "diff": "Alle arbeiten am Zeitstrahl, gehören zu einer Rolle und wählen zweimal. Basis legt zuerst nur den Dezemberstreifen, nutzt Argumentkarten und den Satzanfang. Erweitert bearbeitet alle vier Zeilen, bereitet ein Gegenargument vor oder moderiert. Zur Moderation werden Kinder gewählt, die bei anderen nachfragen und warten können.",
+   "schwierig": "Kinder sagen, mit Sommerzeit scheine die Sonne länger: beide Streifen übereinanderlegen. Sprecher verteidigen die eigene Familie: an die ausgedachte Person erinnern und deren Satz vorlesen lassen. Tatsache und Meinung verschwimmen: fragen, ob man es nachprüfen kann oder ob jemand es schön findet.",
+   "momente": "Am Zeitstrahl zeigt sich, ob ein Kind Verschieben und Verlängern unterscheidet. In den Rollen wird sichtbar, ob es einen Grund aus der Sicht der Person wählt. In der zweiten Wahl erkennt man, ob der Grund zur Entscheidung passt und ob ein Nachteil mitgedacht wird."
+  }
  },
  "blaetter": [
   {
@@ -618,7 +662,7 @@
    "bs": [
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 780' width='1000' height='780' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 60V74' stroke-width='3'/%3E%3Ctext x='20' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E0%3C/text%3E%3Cpath d='M60 60V74' stroke-width='3'/%3E%3Cpath d='M100 60V74' stroke-width='3'/%3E%3Ctext x='100' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E2%3C/text%3E%3Cpath d='M140 60V74' stroke-width='3'/%3E%3Cpath d='M180 60V74' stroke-width='3'/%3E%3Ctext x='180' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E4%3C/text%3E%3Cpath d='M220 60V74' stroke-width='3'/%3E%3Cpath d='M260 60V74' stroke-width='3'/%3E%3Ctext x='260' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E6%3C/text%3E%3Cpath d='M300 60V74' stroke-width='3'/%3E%3Cpath d='M340 60V74' stroke-width='3'/%3E%3Ctext x='340' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E8%3C/text%3E%3Cpath d='M380 60V74' stroke-width='3'/%3E%3Cpath d='M420 60V74' stroke-width='3'/%3E%3Ctext x='420' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E10%3C/text%3E%3Cpath d='M460 60V74' stroke-width='3'/%3E%3Cpath d='M500 60V74' stroke-width='3'/%3E%3Ctext x='500' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E12%3C/text%3E%3Cpath d='M540 60V74' stroke-width='3'/%3E%3Cpath d='M580 60V74' stroke-width='3'/%3E%3Ctext x='580' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E14%3C/text%3E%3Cpath d='M620 60V74' stroke-width='3'/%3E%3Cpath d='M660 60V74' stroke-width='3'/%3E%3Ctext x='660' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E16%3C/text%3E%3Cpath d='M700 60V74' stroke-width='3'/%3E%3Cpath d='M740 60V74' stroke-width='3'/%3E%3Ctext x='740' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E18%3C/text%3E%3Cpath d='M780 60V74' stroke-width='3'/%3E%3Cpath d='M820 60V74' stroke-width='3'/%3E%3Ctext x='820' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E20%3C/text%3E%3Cpath d='M860 60V74' stroke-width='3'/%3E%3Cpath d='M900 60V74' stroke-width='3'/%3E%3Ctext x='900' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E22%3C/text%3E%3Cpath d='M940 60V74' stroke-width='3'/%3E%3Cpath d='M980 60V74' stroke-width='3'/%3E%3Ctext x='980' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E24%3C/text%3E%3Cpath d='M20 74H980'/%3E%3Cpath d='M340 74V540' stroke-dasharray='10 10' stroke-width='3'/%3E%3Ctext x='348' y='100' font-size='22' fill='%23222' stroke='none'%3ESchulbeginn 8 Uhr%3C/text%3E%3Ctext x='20' y='136' font-size='26' fill='%23222' stroke='none'%3EDezember, Winterzeit%3C/text%3E%3Crect x='20' y='150' width='960' height='60'/%3E%3Ctext x='20' y='246' font-size='26' fill='%23222' stroke='none'%3EDezember, Sommerzeit%3C/text%3E%3Crect x='20' y='260' width='960' height='60'/%3E%3Ctext x='20' y='356' font-size='26' fill='%23222' stroke='none'%3EJuni, Winterzeit%3C/text%3E%3Crect x='20' y='370' width='960' height='60'/%3E%3Ctext x='20' y='466' font-size='26' fill='%23222' stroke='none'%3EJuni, Sommerzeit%3C/text%3E%3Crect x='20' y='480' width='960' height='60'/%3E%3Cpath d='M20 575H980' stroke-dasharray='16 12' stroke-width='3'/%3E%3Ctext x='20' y='610' font-size='24' fill='%23222' stroke='none'%3EZum Ausschneiden und Verschieben:%3C/text%3E%3Crect x='20' y='630' width='320' height='56' fill='%23f9e79f'/%3E%3Ctext x='180' y='667' font-size='26' fill='%23222' stroke='none' text-anchor='middle'%3Ehell im Dezember: 8 Stunden%3C/text%3E%3Crect x='20' y='705' width='640' height='56' fill='%23f9e79f'/%3E%3Ctext x='340' y='742' font-size='26' fill='%23222' stroke='none' text-anchor='middle'%3Ehell im Juni: 16 Stunden%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 780' width='1000' height='780' font-family='sans-serif' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 60V74' stroke-width='3'/%3E%3Ctext x='20' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E0%3C/text%3E%3Cpath d='M60 60V74' stroke-width='3'/%3E%3Cpath d='M100 60V74' stroke-width='3'/%3E%3Ctext x='100' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E2%3C/text%3E%3Cpath d='M140 60V74' stroke-width='3'/%3E%3Cpath d='M180 60V74' stroke-width='3'/%3E%3Ctext x='180' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E4%3C/text%3E%3Cpath d='M220 60V74' stroke-width='3'/%3E%3Cpath d='M260 60V74' stroke-width='3'/%3E%3Ctext x='260' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E6%3C/text%3E%3Cpath d='M300 60V74' stroke-width='3'/%3E%3Cpath d='M340 60V74' stroke-width='3'/%3E%3Ctext x='340' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E8%3C/text%3E%3Cpath d='M380 60V74' stroke-width='3'/%3E%3Cpath d='M420 60V74' stroke-width='3'/%3E%3Ctext x='420' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E10%3C/text%3E%3Cpath d='M460 60V74' stroke-width='3'/%3E%3Cpath d='M500 60V74' stroke-width='3'/%3E%3Ctext x='500' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E12%3C/text%3E%3Cpath d='M540 60V74' stroke-width='3'/%3E%3Cpath d='M580 60V74' stroke-width='3'/%3E%3Ctext x='580' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E14%3C/text%3E%3Cpath d='M620 60V74' stroke-width='3'/%3E%3Cpath d='M660 60V74' stroke-width='3'/%3E%3Ctext x='660' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E16%3C/text%3E%3Cpath d='M700 60V74' stroke-width='3'/%3E%3Cpath d='M740 60V74' stroke-width='3'/%3E%3Ctext x='740' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E18%3C/text%3E%3Cpath d='M780 60V74' stroke-width='3'/%3E%3Cpath d='M820 60V74' stroke-width='3'/%3E%3Ctext x='820' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E20%3C/text%3E%3Cpath d='M860 60V74' stroke-width='3'/%3E%3Cpath d='M900 60V74' stroke-width='3'/%3E%3Ctext x='900' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E22%3C/text%3E%3Cpath d='M940 60V74' stroke-width='3'/%3E%3Cpath d='M980 60V74' stroke-width='3'/%3E%3Ctext x='980' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E24%3C/text%3E%3Cpath d='M20 74H980'/%3E%3Cpath d='M340 74V540' stroke-dasharray='10 10' stroke-width='3'/%3E%3Ctext x='348' y='100' font-size='22' fill='%23222' stroke='none'%3ESchulbeginn 8 Uhr%3C/text%3E%3Ctext x='20' y='136' font-size='26' fill='%23222' stroke='none'%3EDezember, Winterzeit%3C/text%3E%3Crect x='20' y='150' width='960' height='60'/%3E%3Ctext x='20' y='246' font-size='26' fill='%23222' stroke='none'%3EDezember, Sommerzeit%3C/text%3E%3Crect x='20' y='260' width='960' height='60'/%3E%3Ctext x='20' y='356' font-size='26' fill='%23222' stroke='none'%3EJuni, Winterzeit%3C/text%3E%3Crect x='20' y='370' width='960' height='60'/%3E%3Ctext x='20' y='466' font-size='26' fill='%23222' stroke='none'%3EJuni, Sommerzeit%3C/text%3E%3Crect x='20' y='480' width='960' height='60'/%3E%3Cpath d='M20 575H980' stroke-dasharray='16 12' stroke-width='3'/%3E%3Ctext x='20' y='610' font-size='24' fill='%23222' stroke='none'%3EZum Ausschneiden und Verschieben:%3C/text%3E%3Crect x='20' y='630' width='320' height='56' fill='%23f9e79f'/%3E%3Ctext x='180' y='667' font-size='26' fill='%23222' stroke='none' text-anchor='middle'%3EDezember: 8 Stunden%3C/text%3E%3Crect x='20' y='705' width='640' height='56' fill='%23f9e79f'/%3E%3Ctext x='340' y='742' font-size='26' fill='%23222' stroke='none' text-anchor='middle'%3EJuni: 16 Stunden hell%3C/text%3E%3C/svg%3E",
      "ratio": 0.78,
      "breite": 100,
      "align": "mitte",

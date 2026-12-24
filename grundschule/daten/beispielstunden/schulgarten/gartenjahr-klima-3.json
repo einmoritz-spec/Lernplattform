@@ -117,6 +117,11 @@
       "typ": "karten",
       "ref": "k1",
       "name": "Wetterkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geräusche und Ansagen"
      }
     ],
     "kommentar": "Das Spiel weckt die Wetterwörter. Die stille Sonne zeigt, dass Ohren allein nicht reichen und man auch sehen und fühlen muss."
@@ -174,7 +179,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "markierte Stelle im Beet für 12 Paare, Eimer mit Wasser und Handtuch"
+      "name": "12 markierte Stellen im Beet, Eimer mit Wasser und Handtuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geräusche und Ansagen"
      }
     ],
     "kommentar": "Der Finger zeigt, was man oben nicht sieht: Unter einer trockenen Kruste kann die Erde noch feucht sein."
@@ -198,15 +208,15 @@
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Wetterkarten"
+      "name": "Wetterkarten als Vorlage"
      },
      {
       "typ": "frei",
-      "name": "5 Tortenstücke (Fünftel eines Kreises, 70 cm Durchmesser), 1 Pappscheibe, Zeiger, 1 Musterbeutelklammer"
+      "name": "5 Tortenstücke aus Pappe, Pappscheibe, Zeiger, Musterbeutelklammer"
      },
      {
       "typ": "frei",
-      "name": "je Kind 1 Zettel etwa 7 x 7 cm, Stifte, Kleber"
+      "name": "je Kind 1 Zettel, Stifte, Kleber"
      }
     ],
     "kommentar": "Jedes Kind trägt ein eigenes Zeichen bei. Die Uhr gehört damit allen und wird eher weitergeführt.",
@@ -242,20 +252,20 @@
      "Daumenprobe"
     ],
     "tz": [
-     2,
-     4
+     4,
+     2
     ],
     "lehrer": "Ein Kind stellt den Zeiger auf das Wetter von heute und sagt es.\nFragt: „Unsere Erde war … Brauchen die Pflanzen heute Wasser?“ Entscheidet mit Daumen. Ein Kind klammert die Kannen-Karte an oder legt sie weg.\nErzählt: „Stellt euch vor, gestern hat es den ganzen Tag geregnet, heute scheint die Sonne.“\nBestimmt den Wetterdienst für morgen (zwei Kinder).",
     "kinder": "Stellen den Zeiger und sagen das Wetter.\nZeigen mit dem Daumen: gießen oder nicht.\nBegründen: „Nicht gießen, weil die Erde noch nass ist.“\nMerken sich den Wetterdienst.",
     "medien": [
      {
+      "typ": "frei",
+      "name": "Wetteruhr, 1 Wäscheklammer, 1 Gießkanne"
+     },
+     {
       "typ": "karten",
       "ref": "k2",
       "name": "Gießzeichen"
-     },
-     {
-      "typ": "frei",
-      "name": "Wetteruhr, 1 Wäscheklammer, 1 Gießkanne"
      }
     ],
     "kommentar": "Die Entscheidung macht aus dem Beschreiben eine Gartenhandlung. Das erzählte Gestern zeigt, dass die Sonne allein nicht entscheidet.",
@@ -271,8 +281,8 @@
     ]
    }
   ],
-  "material": "5 Tortenstücke aus Pappe (Fünftel eines Kreises mit 70 cm Durchmesser), 1 Pappscheibe, 1 Zeiger aus Pappe, 1 Musterbeutelklammer, 1 Wäscheklammer\nJe Kind: 1 Zettel 7 x 7 cm, Stifte, Kleber, 1 Streifen Kreppband (30 cm)\nDraußen: markierte Stelle am Beet, Eimer mit Wasser, Handtuch, 1 Gießkanne",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wetter nimmt man mit Augen, Ohren und Haut wahr. Es entscheidet mit, ob die Pflanzen heute Wasser brauchen.\n– Keine Jahreszeiten, keine Messwerte, keine Zahlen.\nDifferenzierung\n– Basis: Karte zeigen und ein Wort sagen, Feuchte mit „nass“ oder „trocken“.\n– Erweitert: eigenes Geräusch, ganze Sätze, Begründung mit „weil“.\n– Alle gehen hinaus, prüfen die Erde und bauen mit.\nSicherheit\n– Nie direkt in die Sonne schauen. Bei Gewitter bleibt die Klasse drinnen.\n– Nur an der markierten Stelle in die Erde greifen. Kleine Wunden vorher abkleben, danach Hände waschen.\nWenn die Zeit knapp wird\n– Die Lehrkraft klebt die Zeichen in einer späteren Freiarbeit mit den Kindern auf, die Uhr wird mit den fünf Karten gelegt.\nPlan B\n– Bei Dauerregen am offenen Fenster beobachten und die Fingerprobe in zwei Schalen (gegossen, trocken) machen.\nWeiterführen\n– Jeden Morgen stellt der Wetterdienst den Zeiger. Gegossen wird am Morgen, wenn die Erde trocken ist.",
+  "material": "5 Tortenstücke aus Pappe (Fünftel eines Kreises mit 70 cm Durchmesser), 1 Pappscheibe, 1 Zeiger aus Pappe, 1 Musterbeutelklammer, 1 Wäscheklammer\nJe Kind: 1 Zettel 7 x 7 cm, Stifte, Kleber, 1 Streifen Kreppband (30 cm)\nDraußen: 12 markierte Stellen am Beet, Eimer mit Wasser, Handtuch, 1 Gießkanne, Timer",
+  "notizen": "Plan B\n– Dauerregen: am offenen Fenster beobachten, Fingerprobe in zwei Schalen (gegossen und trocken).\n– Zeit knapp: Die Wetteruhr nur mit den fünf Wetterkarten legen und die Zeichen später aufkleben.\nErwartete Ergebnisse\n– Ein Wetterwort je Kind, „feucht“ oder „trocken“, eine Entscheidung mit Daumen.\nSicherheit\n– Nie direkt in die Sonne schauen. Bei Gewitter bleibt die Klasse drinnen.\n– Nur an der markierten Stelle in die Erde greifen. Wunden vorher abkleben, danach Hände waschen.\nOrganisation\n– Keine Jahreszeiten, Messwerte oder Zahlen.\n– Jeden Morgen stellt der Wetterdienst den Zeiger. Gegossen wird am Morgen, wenn die Erde trocken ist.",
   "sachanalyse": "Wetter und Pflanzen\n– Wetter und Klima wirken direkt auf Licht, Wasser und Wärme und damit auf Blüte und Entwicklung der Pflanzen [[lanuvns]] [[lkb 147]]\n– Wasser verdunstet über offenem Wasser und feuchtem Boden [[lkb 161]]\n– Kühlt feuchte Luft ab, entstehen Wolken und Niederschlag [[lkb 161]]\nGießen und sparen\n– Gegossen wird am besten am Morgen und nicht in der prallen Sonne [[lkb 161]]\n– Ein Mulch aus Rasenschnitt hält das Wasser länger im Boden [[gaf 48]]\n– Wann im Garten was zu tun ist, richtet sich auch nach dem Wetter [[lkb 185]]\nGarten im Wandel\n– Im Garten zeigt sich der Klimawandel an heißen trockenen oder sehr nassen Sommern, milden Wintern und Stürmen [[nabkg]]\n– Der Schulgarten eignet sich gut, um Abläufe in der Zeit bewusst wahrzunehmen [[lkb 159]]",
   "lernvoraussetzungen": "Die Kinder kennen die Wörter Sonne, Regen und Wind und haben draußen schon Wetter erlebt. Lesen und Schreiben sind nicht nötig.",
   "lv": {
@@ -356,6 +366,10 @@
    {
     "t": "Stelle am Beet markieren, Wettervorhersage ansehen, Eimer mit Wasser und Handtuch bereitstellen",
     "tage": 0
+   },
+   {
+    "t": "Geräusche und Wettergeschichten einmal durchlesen",
+    "tage": 1
    }
   ],
   "karten": [
@@ -408,8 +422,54 @@
       "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M28 42h38v40H28zM66 52l24-18M84 30l12 9M28 50C8 50 8 74 28 72M36 42c2-16 22-16 24 0'/%3E%3C/svg%3E"
      }
     ]
+   },
+   {
+    "id": "k3",
+    "name": "Geräusche, Ansagen und Wettergeschichten",
+    "art": "text",
+    "text": "Regen: mit den Fingerspitzen auf den Tisch trommeln\nWind: lang und leise pusten\nSonne oder Schnee: gar nichts, still sein\n\nFingerprobe: „Klebt Erde dran und sie ist dunkel, ist sie feucht. Rieselt sie hell ab, ist sie trocken.“\n\nGeschichten für die Reserve:\n1. Gestern hat es geregnet. Heute scheint die Sonne. Die Erde ist dunkel.\n2. Eine ganze Woche Sonne. Die Erde rieselt.\n3. Heute Morgen hat es lange geregnet.\n4. Drei Tage Wind und Sonne. Oben ist die Erde hell."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gießen oder nicht? Wettergeschichten",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Erzählen",
+    "Daumenprobe"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Erzählt nacheinander die vier Wettergeschichten.\nSagt: „Arme kreuzen heißt nicht gießen. Kanne kippen heißt gießen. Finger in die Luft heißt: erst fühlen.“\nFragt bei jeder Geschichte: „Warum?“",
+   "kinder": "Zeigen ihre Bewegung.\nBegründen, zum Beispiel: „Die Erde ist noch dunkel.“\nMerken bei der vierten Geschichte: Oben hell heißt nicht überall trocken, erst fühlen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Wettergeschichten"
+    }
+   ],
+   "kommentar": "Die Entscheidung wird an Fällen geübt, die heute nicht vorkommen, und die Fingerprobe bekommt einen Grund. Lohnt sich, wenn die Wetteruhr früh fertig ist."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder ziehen sich jeden Morgen nach dem Wetter an und spielen in Pfützen. Dass auch Pflanzen je nach Wetter etwas brauchen oder eben nichts, erleben sie erst, wenn sie selbst ein Beet oder einen Topf versorgen.",
+   "zukunft": "Aus dem Zeigerstellen wird später eine Wettertabelle mit Messwerten, aus der Fingerprobe die begründete Gießmenge. Auch das Beobachten an festen Tagen und der Wetterdienst sind Vorformen des Gartentagebuchs.",
+   "struktur": "Das Wetter wirkt auf die Erde, die Feuchte der Erde entscheidet über das Gießen. Sonne und Wind trocknen, Regen füllt auf. Der Blick zum Himmel allein reicht deshalb nicht, weil die Erde noch Wasser vom Vortag halten kann.",
+   "exemplar": "Die Gießfrage steht für alle Entscheidungen im Garten, die man nach Beobachtung trifft und nicht nach Gewohnheit. An einem einzigen Beet erleben die Kinder, wie Wahrnehmen und Handeln zusammengehören.",
+   "zugang": "Mit geschlossenen Augen Wetter zu erraten, weckt die Wörter ohne ein Bild vorwegzunehmen. Draußen spüren die Kinder Band, Haut und Erde selbst. Keine Aufgabe verlangt Lesen, die Karten tragen Zeichen.",
+   "bildung": "Die Kinder erfahren, dass man das Wetter nicht machen kann, aber auf es antworten muss. Sie erleben, dass ihre eigene Beobachtung an Finger und Himmel eine Entscheidung begründet, die der Pflanze hilft.",
+   "reduktion": "Ausgewählt sind fünf Wettererscheinungen und zwei Zustände der Erde, feucht und trocken. Temperatur, Regenmenge und Jahreszeiten bleiben weg. Dass Pflanzen verschieden viel Wasser brauchen, wird nicht besprochen, die Entscheidung gilt für das gemeinsame Beet.",
+   "lernaufgabe": "„Finde heraus, wie das Wetter heute ist, fühle in der Erde nach und entscheide, ob wir gießen.“ Die Aufgabe braucht die Sinne draußen und führt zu einer Handlung, die sofort ausgeführt oder begründet unterlassen wird.",
+   "methodik": "Vom Hören drinnen geht es zum Fühlen draußen und zur Uhr zurück in den Raum. Die Entscheidung steht am Schluss, weil Wetter und Fingerprobe vorliegen müssen. Die gebaute Wetteruhr statt eines Blatts bleibt im Raum und wird an den folgenden Tagen wirklich gestellt.",
+   "diff": "Alle gehen hinaus, fühlen die Erde und gestalten ein Zeichen. Basis zeigt eine Karte, sagt ein Wort und zeigt den Daumen. Erweitert bildet Sätze, vergleicht zwei Stellen und begründet mit „weil“. Wer bei der Fingerprobe nichts sagt, bekommt die zwei Wörter zur Wahl.",
+   "schwierig": "Die Kinder werden draußen laut: erst nach dem Klatschen reden lassen und kurz warten. Sie entscheiden nach der Sonne allein: an die dunkle Erde am Finger erinnern. Sie streiten um Zeichen auf den Tortenstücken: jedes Kind malt seinen eigenen Zettel.",
+   "momente": "Beim Wettersagen: Findet das Kind ein eigenes Wort oder wiederholt es das letzte? Bei der Fingerprobe: Fühlt es wirklich hinein? Beim Gießen: Nennt es als Grund die Erde, das Wetter oder gar nichts?"
+  }
  },
  "blaetter": []
 }

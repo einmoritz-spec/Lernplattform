@@ -9,7 +9,7 @@
   "schulgarten/schulgarten-gestalten"
  ],
  "plan": {
-  "grobziel": "Ein Hochbeet als gemeinschaftliche Fläche so planen, dass Menschen mit verschiedenen Bedürfnissen daran gärtnern können",
+  "grobziel": "Bei der Planung eines gemeinsamen Beets Bedürfnisse abwägen und Kompromisse für gemeinschaftliche Entscheidungen finden",
   "grobMeta": {
    "th": [
     "sach",
@@ -17,7 +17,7 @@
    ],
    "quelle": {
     "id": "th26-sg-2",
-    "t": "gemeinschaftliche Flächen des Schulgeländes (z. B. Vorgarten, Kübelbeete) unter ästhetischen und ökologischen Gesichtspunkten gestalten"
+    "t": "Kompromisse für gemeinschaftliche Entscheidungen finden"
    }
   },
   "kinderziel": "Heute plane ich ein Beet, an dem möglichst alle säen und ernten können.",
@@ -75,7 +75,7 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "zwischen Tischbeet und Rollibeet mit einem Grund",
+     "basis": "mit der Wahl zwischen Tischbeet und Rollibeet und einem Grund",
      "erw": "mit einem eigenen Querschnitt, der unterfahrbar ist und trotzdem für Möhren tief genug"
     }
    },
@@ -160,8 +160,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Baut vorher sechs Teststellen auf: zweimal A Blumenkasten am Boden, zweimal B Tisch mit zugehängten Seiten (nur seitlich), zweimal C Tisch zum Unterfahren. Darauf je eine Schale mit Bohnen und hinten eine Wäscheklammer.\nBildet 6 Gruppen zu 4. Ruft alle 5 Minuten zum Wechsel.\nAchtet darauf, dass niemand kippelt.\nFragt: „Wo waren deine Knie?“",
-    "kinder": "Testen nacheinander auf dem Stuhl: eine Bohne in die Schale legen und die Klammer „ernten“.\nDie anderen halten den Stuhl ruhig und schauen.\nKreuzen auf dem Blatt an: geht, geht schwer, geht nicht.\nNotieren ein Wort dazu.",
+    "lehrer": "Baut vorher sechs Teststellen auf: zweimal A Blumenkasten am Boden, zweimal B Tisch mit zugehängten Seiten (nur seitlich), zweimal C Tisch zum Unterfahren. Darauf je eine Schale mit Holzperlen, hinten eine Wäscheklammer.\nBildet 6 Gruppen zu 4. Ruft alle 5 Minuten zum Wechsel.\nAchtet darauf, dass niemand kippelt.\nFragt: „Wo waren deine Knie?“",
+    "kinder": "Testen nacheinander auf dem Stuhl: eine Perle in die Schale legen und die Klammer „ernten“.\nEin Kind hält den Stuhl ruhig, die anderen schauen.\nKreuzen auf dem Blatt an: geht, geht schwer, geht nicht.\nNotieren ein Wort dazu.",
     "medien": [
      {
       "typ": "karten",
@@ -170,7 +170,7 @@
      },
      {
       "typ": "frei",
-      "name": "6 Teststellen, Stühle, Bohnen, Wäscheklammern"
+      "name": "6 Teststellen, Stühle, Holzperlen, Wäscheklammern"
      },
      {
       "typ": "blatt",
@@ -212,7 +212,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt am Kind, wo gemessen wird: vom Boden bis zur Oberseite der Oberschenkel und vom Rücken bis zu den Fingerspitzen.\nSagt: „Die Tischunterseite muss höher sein als eure Knie. Darauf kommt die Erde.“\nErklärt am Tafelbild: „Kommt man von zwei Seiten heran, darf das Beet höchstens doppelt so breit sein wie die Reichweite.“\nNennt: „An vielen Schulen haben sich 80 cm bewährt.“",
+    "lehrer": "Zeigt an einem Kind, wo gemessen wird: vom Boden bis zur Oberseite der Oberschenkel und vom Bauch bis zu den Fingerspitzen bei ausgestrecktem Arm.\nSagt: „Die Unterseite muss höher sein als eure Knie. Darauf kommt die Erde.“\nErklärt am Tafelbild: „Kommt man von zwei Seiten heran, darf das Beet höchstens doppelt so breit sein wie die Reichweite.“\nNennt: „An vielen Schulen haben sich 80 cm bewährt.“",
     "kinder": "Messen sich gegenseitig im Sitzen.\nTragen Kniehöhe und Reichweite ein.\nBestimmen Mindesthöhe der Unterseite und größte Breite.\nVergleichen in der Gruppe: Wessen Maß zählt, wenn alle an dasselbe Beet sollen?",
     "medien": [
      {
@@ -264,7 +264,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Lässt die beiden Beete im Kasten auf dem Blatt lesen.\nFragt: „Was wächst in wenig Erde, was nicht? Wer muss öfter gießen?“\nSagt: „Entscheidet für unseren Garten und nennt einen Grund.“\nZeigt Schnellen das Profil eines Rollibeets als Querschnitt.",
+    "lehrer": "Hängt die beiden Querschnittkarten auf und lässt den Kasten auf dem Blatt lesen.\nFragt: „Was wächst in wenig Erde, was nicht? Wer muss öfter gießen?“\nSagt: „Entscheidet für unseren Garten und nennt einen Grund und einen Nachteil.“",
     "kinder": "Lesen und markieren: Flachwurzler, tiefe Erde, trocknet schneller aus.\nBesprechen zu zweit und dann in der Gruppe: Tischbeet oder Rollibeet.\nSchreiben ihre Wahl mit Grund.",
     "medien": [
      {
@@ -273,8 +273,13 @@
      },
      {
       "typ": "karten",
+      "ref": "k5",
+      "name": "Beete im Querschnitt"
+     },
+     {
+      "typ": "karten",
       "ref": "k4",
-      "name": "Antworten und Lösungen"
+      "name": "Antworten"
      }
     ],
     "kommentar": "Kein Beet ist für alles das beste. Die Kinder müssen Zugang, Wurzeltiefe und Pflege gegeneinander abwägen."
@@ -303,7 +308,7 @@
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Antworten und Lösungen"
+      "name": "Antworten"
      }
     ],
     "kommentar": "Der Plan bringt die Pflanzen zurück ins Spiel: Das Beet muss für Menschen und für Wurzeln passen.",
@@ -328,12 +333,13 @@
     ]
    },
    {
-    "phase": "Empfehlung vorstellen",
+    "phase": "Zwei Gruppen beraten sich",
     "min": 12,
     "soz": [
+     "ga",
      "kl"
     ],
-    "ort": "Halbkreis",
+    "ort": "Tischgruppen",
     "methoden": [
      "Präsentation",
      "Unterrichtsgespräch"
@@ -342,8 +348,8 @@
      5,
      3
     ],
-    "lehrer": "Lässt drei Gruppen je 2 Minuten vorstellen: Höhe, Breite, Form, Pflanzen. Die anderen antworten.\nSammelt die Maße an der Tafel und fragt: „Welche Höhe soll der Hausmeister bauen?“\nFragt: „Reicht ein gutes Beet? Kommt man auf dem Weg auch hin?“\nNennt die Richtwerte: Hauptwege 1,50 m, Nebenwege mindestens 90 cm.",
-    "kinder": "Stellen kurz vor.\nGeben eine Rückmeldung zu Höhe, Breite, Tiefe oder Weg.\nEinigen sich auf ein Maß, das für möglichst alle passt.\nMessen 90 cm mit dem Maßband am Boden aus.",
+    "lehrer": "Setzt je zwei Gruppen zusammen. Jede stellt 2 Minuten vor: Höhe, Breite, Form, Pflanzen. Die andere antwortet mit „Gut ist …, noch offen ist …“.\nSammelt dann von allen sechs Gruppen die Höhe an der Tafel: „Welche Höhe soll der Hausmeister bauen? Wer muss dabei etwas aufgeben?“\nFragt: „Reicht ein gutes Beet? Kommt man auf dem Weg auch hin?“\nNennt die Richtwerte: Hauptwege 1,50 m, Nebenwege mindestens 90 cm.",
+    "kinder": "Stellen der Partnergruppe ihre Empfehlung vor und geben Rückmeldung zu Höhe, Breite, Tiefe oder Weg.\nEinigen sich im Plenum auf ein Maß, das für möglichst alle passt, und sagen, worauf sie dafür verzichten.\nMessen 90 cm mit dem Maßband am Boden aus.",
     "medien": [
      {
       "typ": "blatt",
@@ -354,7 +360,7 @@
       "name": "Maßband, Kreppband"
      }
     ],
-    "kommentar": "Der Vergleich der Vorschläge führt zu einer gemeinsamen Entscheidung. Der Weg erweitert den Blick vom Beet auf den ganzen Garten."
+    "kommentar": "So spricht jede Gruppe und bekommt eine Antwort, statt dass nur drei vortragen. Die gemeinsame Höhe zwingt zum Kompromiss, weil ein Maß nicht für alle gleich gut ist."
    },
    {
     "phase": "Reflexion: Passt es für alle?",
@@ -382,9 +388,9 @@
     "kommentar": "Der Rückblick auf die Skizze zeigt den Lernzuwachs. Die Frage nach Betroffenen verhindert, dass Gesunde allein entscheiden."
    }
   ],
-  "material": "6 Teststellen: 2 Blumenkästen am Boden, 2 Tische mit zugehängten Seiten, 2 Tische zum Unterfahren (Unterseite hoch genug für die Knie, vorher prüfen)\n12 Stühle, 6 Schalen mit Bohnen, 6 Wäscheklammern\n12 Maßbänder, Kreppband\nFür die Lehrkraft: Bild eines Rollibeet-Querschnitts an die Tafel gezeichnet",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein gutes Beet richtet sich nach Menschen und Pflanzen. Höhe, Beinfreiheit, Reichweite und Erdtiefe müssen zusammenpassen.\n– Gefäßgrößen und Gießen nach Litern kommen nicht vor.\nMaße\n– Die Arbeitshöhe für Grundschulkinder liegt bei etwa 0,6 m. Zum Unterfahren liegt die Fläche oft höher, deshalb zählen die eigenen Messwerte.\nDifferenzierung\n– Basis: testen mit Kreuz, messen mit Hilfe, vier Felder planen.\n– Erweitert: Ursache nennen, Breite berechnen, zwölf Felder, Querschnitt entwerfen.\nSensibel\n– Ein Kind, das selbst einen Rollstuhl nutzt, darf berichten, muss aber nicht. Niemand spielt Behinderte.\nSicherheit\n– Nicht kippeln, Tische standfest, Bohnen nicht in den Mund.\nWenn die Zeit knapp wird\n– Jede Gruppe testet nur B und C. Die Vorstellung hören zwei Gruppen.",
-  "sachanalyse": "Zugang zum Beet\n– Ein gewöhnliches Hochbeet erreicht man im Rollstuhl nur seitlich, unterfahrbare Beete sind bequemer [[fuchs22 12]]\n– Ein Tischbeet ist von allen Seiten unterfahrbar, hat aber wenig Erde und passt für Salat, Kresse, Spinat und Radieschen [[fuchs22 12]]\n– Ein Rollibeet in T- oder Trichterform ist unterfahrbar und hat in der Mitte tiefe Erde für Möhren und Tomaten [[fuchs22 12]]\n– Grundschulkinder arbeiten gut in etwa 0,6 m Höhe [[lkb 70]]\n– Beete sollen nicht breiter als die doppelte Armlänge sein, 80 cm haben sich bewährt [[koelnhb]]\nPflanzen und Planen\n– Hochbeete trocknen je nach Bauart schneller aus [[fuchs22 10–11]]\n– Bei Feldern zu 25 cm passen 16 Radieschen, 9 Spinatpflanzen, 4 Salate oder 1 Tomate in ein Feld [[lkbm 2.4]] [[lkbm 2.5]]\n– Zum Planen zeichnet man ein, was in jedem Feld wächst, und rechnet die nötigen Pflanzen aus [[lkbm 2.5]]\nBarrierefrei denken\n– Barrierefrei heißt, dass man den Garten findet, hineinkommt und ihn möglichst ohne Hilfe nutzt [[bgg4]]\n– Hauptwege sollen 1,50 m, Nebenwege mindestens 90 cm breit sein [[fuchs22 11]]",
+  "material": "6 Teststellen: 2 Blumenkästen am Boden, 2 Tische mit zugehängten Seiten, 2 Tische zum Unterfahren (Höhe vorher prüfen)\n12 Stühle, 6 Schalen mit Holzperlen, 6 Wäscheklammern\n12 Maßbänder, Kreppband, Papier zum Skizzieren",
+  "notizen": "Plan B\n– Zeit knapp: Jede Gruppe testet nur B und C.\n– Zu wenige Tische: eine Teststelle je Art, die Gruppen messen in der Wartezeit.\nErwartete Ergebnisse\n– A geht schwer oder nicht, B nur von der Seite, C am bequemsten. Die Werte hängen von der Gruppe ab.\nSicherheit\n– Nicht kippeln, Tische standfest, keine Kante an den Schienbeinen.\nSensibel\n– Ein Kind, das selbst einen Rollstuhl nutzt, darf berichten, muss aber nicht. Niemand spielt Behinderte.\nOrganisation\n– Die Arbeitshöhe von 0,6 m gilt für Grundschulkinder. Zum Unterfahren liegt die Fläche oft höher, darum zählen die eigenen Messwerte.",
+  "sachanalyse": "Zugang zum Beet\n– Ein gewöhnliches Hochbeet erreicht man im Rollstuhl nur seitlich, unterfahrbare Beete sind bequemer [[fuchs22 12]]\n– Ein Tischbeet ist von allen Seiten unterfahrbar, hat aber wenig Erde und passt für Salat, Kresse, Spinat und Radieschen [[fuchs22 12]]\n– Ein Rollibeet in T- oder Trichterform ist unterfahrbar und hat in der Mitte tiefe Erde für Möhren und Tomaten [[fuchs22 12]]\n– Die Arbeitshöhe liegt für Erwachsene bei 0,8 bis 1 m, für Grundschulkinder bei etwa 0,6 m, für Kindergartenkinder bei etwa 0,5 m [[lkb 70–72]]\n– Beete sollen nicht breiter als die doppelte Armlänge sein, 80 cm haben sich bewährt [[koelnhb]]\nPflanzen und Planen\n– Hochbeete trocknen je nach Bauart schneller aus [[fuchs22 10–11]]\n– Bei Feldern zu 25 cm passen 16 Radieschen, 9 Spinatpflanzen, 4 Salate oder 1 Tomate in ein Feld [[lkbm 2.4]] [[lkbm 2.5]]\n– Zum Planen zeichnet man ein, was in jedem Feld wächst, und rechnet die nötigen Pflanzen aus [[lkbm 2.5]]\nBarrierefrei denken\n– Barrierefrei heißt, dass man den Garten findet, hineinkommt und ihn möglichst ohne Hilfe nutzt [[bgg4]]\n– Hauptwege sollen 1,50 m, Nebenwege mindestens 90 cm breit sein [[fuchs22 11]]",
   "lernvoraussetzungen": "Die Kinder kennen Beete aus dem Schulgarten. Sie können mit dem Maßband messen, kleine Multiplikationen rechnen und Sachtexte mit wenigen Sätzen lesen.",
   "lv": {
    "vw": [
@@ -449,15 +455,19 @@
   ],
   "vorher": [
    {
-    "t": "Tische und Kästen für die sechs Teststellen besorgen und die Unterfahrhöhe mit dem größten Kind prüfen",
+    "t": "Tische und Kästen für sechs Teststellen besorgen und die Unterfahrhöhe mit dem größten Kind prüfen",
     "tage": 5
    },
    {
-    "t": "Regeln, Stationsschilder und Blätter drucken",
+    "t": "Ein Kind oder eine Person, die einen Rollstuhl nutzt, nur auf freiwilliger Basis und mit den Eltern um Rat fragen",
+    "tage": 10
+   },
+   {
+    "t": "Regeln, Stationsschilder, Querschnittkarten und Blätter drucken",
     "tage": 1
    },
    {
-    "t": "Teststellen aufbauen, Bohnenschalen füllen",
+    "t": "Teststellen aufbauen, Schalen mit Holzperlen und Klammern bereitlegen",
     "tage": 0
    }
   ],
@@ -466,7 +476,7 @@
     "id": "k1",
     "name": "Regeln beim Testen",
     "art": "text",
-    "text": "Sitzen bleiben. Beide Füße am Boden.\nNicht kippeln.\nDer Stuhl ist nur ein Ersatz. Ein Rollstuhl fährt und wendet anders.\nWir lachen nicht über Versuche."
+    "text": "Sitzen bleiben. Beide Füße auf den Boden.\nNicht kippeln. Ein Kind hält die Lehne.\nDer Stuhl ist nur ein Ersatz. Ein Rollstuhl fährt und wendet anders.\nWir machen kein Spiel aus einer Behinderung. Niemand muss etwas Privates erzählen."
    },
    {
     "id": "k2",
@@ -494,18 +504,82 @@
     ]
    },
    {
+    "id": "k5",
+    "name": "Beete im Querschnitt",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Tischbeet",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round'><path d='M8 16 H92 V30 H8 Z' fill='#d9b38c'/><path d='M14 30 V56 M86 30 V56 M2 56 H98'/></svg>"
+     },
+     {
+      "v": "Rollibeet, T-Form",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round'><path d='M6 14 H94 V26 H60 V56 H40 V26 H6 Z' fill='#d9b38c'/><path d='M2 56 H98'/></svg>"
+     }
+    ]
+   },
+   {
     "id": "k3",
     "name": "Tafelbild Maße",
     "art": "text",
-    "text": "Kniehöhe (Boden bis Oberkante Oberschenkel)\nUnterseite Beet: höher als die höchste Kniehöhe\nBreite bei zwei Zugängen: höchstens 2 mal Reichweite (bewährt: 80 cm)\nTiefe der Erde: kommt auf die Pflanzen an"
+    "text": "Kniehöhe: Boden bis Oberkante Oberschenkel\nUnterseite Beet: höher als die höchste Kniehöhe\nReichweite: Bauch bis Fingerspitzen\nBreite bei zwei Zugängen: höchstens 2 mal Reichweite (bewährt: 80 cm)\nTiefe der Erde: kommt auf die Pflanzen an"
    },
    {
     "id": "k4",
     "name": "Antworten und Lösungen",
     "art": "text",
-    "text": "Wahl der Form: Tischbeet: Knie passen überall darunter, wenig Erde, nur Flachwurzler. Rollibeet (T- oder Trichterform): unterfahrbar, in der Mitte tiefe Erde für Möhren und Tomaten.\nHochbeete trocknen je nach Bauart schneller aus, also öfter gießen.\n\nBeispiel Messen: Kniehöhe 48 cm, Reichweite 40 cm. Unterseite über 48 cm, z. B. 52 cm. Breite höchstens 80 cm.\n\nBeispiel 12 Felder: 6 Felder Radieschen = 96, 4 Felder Salat = 16, 2 Felder Spinat = 18, zusammen 130 Pflanzen.\nBeispiel 4 Felder: 2 Radieschen (32) und 2 Salat (8), zusammen 40."
+    "text": "Tischbeet: Knie passen überall darunter, wenig Erde, nur Flachwurzler.\nRollibeet (T- oder Trichterform): unterfahrbar, in der Mitte tiefe Erde für Möhren und Tomaten.\nHochbeete trocknen je nach Bauart schneller aus, also öfter gießen.\n\nBeispiel Messen: Kniehöhe 48 cm, Reichweite 40 cm. Unterseite über 48 cm, z. B. 52 cm. Breite höchstens 80 cm.\n\nBeispiel 12 Felder: 6 Felder Radieschen = 96, 4 Felder Salat = 16, 2 Felder Spinat = 18, zusammen 130 Pflanzen.\nBeispiel 4 Felder: 2 Radieschen (32) und 2 Salat (8), zusammen 40.\n\nReserve: Kindergartenkinder etwa 0,5 m, Grundschulkinder etwa 0,6 m, Erwachsene 0,8 bis 1 m."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Beet für Klein und Groß",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt an die Tafel: „Kindergartenkinder arbeiten gut in etwa 0,5 m Höhe, ihr in 0,6 m, Erwachsene in 0,8 bis 1 m.“\nFragt: „Wie baut ihr, damit alle drei mitgärtnern?“\nGibt Zeit zum Skizzieren.",
+   "kinder": "Vergleichen die drei Höhen mit ihren eigenen Messwerten.\nSchlagen vor: zwei Beete, ein gestuftes Beet oder eine Fußbank für die Kleinen.\nSkizzieren eine Lösung und nennen einen Haken daran.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Antworten"
+    },
+    {
+     "typ": "frei",
+     "name": "Papier zum Skizzieren"
+    }
+   ],
+   "kommentar": "Sie lohnt sich, wenn die Empfehlung früh steht. Sie zeigt, dass ein Maß für alle selten passt und dass man dann mehrere Lösungen statt eines Mittelwerts braucht."
+  },
+  "dida": {
+   "exemplar": "An einem Beet, das auch im Sitzen erreichbar sein soll, wird sichtbar, dass jede Gestaltung im Garten Menschen mit verschiedenen Körpern betrifft. Dieselbe Frage nach Höhe, Beinfreiheit und Weg stellt sich bei Sitzbänken, Wasserstellen und Wegen. Die Kinder lernen ein Vorgehen: testen, messen, abwägen.",
+   "gegenwart": "Viertklässler kennen Großeltern, die sich schwer bücken, und sehen Rampen oder Aufzüge im Alltag. Sie erleben selbst, dass manche Dinge für sie zu hoch oder zu niedrig sind. Ein Beet, an das man im Sitzen nicht heranreicht, ist für sie unmittelbar prüfbar.",
+   "zukunft": "Wer Höhe, Reichweite und Wurzeltiefe zusammen denkt, plant später Gemeinschaftsflächen nach Bedürfnissen statt nach Gewohnheit. Die Erfahrung, dass Betroffene gefragt werden sollten, gehört zu demokratischen Entscheidungen weit über den Garten hinaus.",
+   "struktur": "Menschliche Maße bestimmen die Höhe und die Breite, die Pflanzen bestimmen die Erdtiefe, und beides bestimmt die Form. Ein Tischbeet bietet Beinfreiheit, aber wenig Erde. Ein Rollibeet verbindet beides, ist aber aufwendiger zu bauen. Wege entscheiden, ob man das Beet überhaupt erreicht.",
+   "zugang": "Die Kinder sitzen auf Stühlen vor Kasten, Seitentisch und Unterfahrtisch und spüren die Unterschiede sofort. Fragwürdig wird die Sache, weil ein Vorschlag, der an der Tafel gut aussah, sich am Stuhl als unbrauchbar erweisen kann. Danach werden Zahlen gebraucht.",
+   "bildung": "Die Kinder erfahren, dass die Welt für manche Körper gebaut ist und für andere nicht, und dass man das ändern kann. Sie erleben sich als Planende, die Verantwortung dafür tragen, wen ihr Entwurf ausschließt, und dass gemeinsame Lösungen Verzicht verlangen.",
+   "reduktion": "Der Stuhl ersetzt den Rollstuhl nur in der Haltung, nicht im Fahren und Wenden, und das wird gesagt. Gemessen werden nur Kniehöhe und Reichweite, keine Tragfähigkeit und kein Material. Die Breitenregel mit doppelter Reichweite ist ein Richtwert, der für diese Planung genügt. Kosten und Bau bleiben weg.",
+   "lernaufgabe": "„Plant ein Beet, an dem man im Sitzen säen und ernten kann, und begründet Höhe, Breite, Form und Pflanzen.“ Die Aufgabe hat mehrere richtige Wege, verlangt Entscheidungen mit Gründen und lässt am Ende einen Kompromiss zu, den die Kinder vertreten müssen.",
+   "methodik": "Die erste Skizze vor dem Test macht sichtbar, was die Kinder vorher nicht bedacht haben. Stationen lassen jedes Kind selbst sitzen und greifen. Erst danach kommen Maße und Beetformen, damit Zahlen eine Funktion haben. Ein Bild eines fertigen Beets hätte die Lösung vorweggenommen.",
+   "diff": "Alle testen die drei Stationen, messen und geben eine Empfehlung. Die Basis misst mit Hilfe, wählt zwischen zwei Beetformen und plant vier Felder. Die Erweiterung nennt die Ursache des Hakens, berechnet die Breite, plant zwölf Felder und zeichnet einen Querschnitt. Entschieden wird nach den Stationen, wer selbstständig messen kann.",
+   "schwierig": "Manche Kinder machen aus dem Sitzen ein Spiel und stehen heimlich auf. Die Lehrkraft erinnert an die Regel und lässt den Versuch wiederholen. Beim Messen wird oft von der Stuhlfläche statt vom Boden gemessen, dann zeigt das Zeigebild die Messstrecke erneut. Die Breite wird leicht mit der Länge verwechselt, ein Band auf dem Boden macht sie sichtbar.",
+   "momente": "An den Stationen zeigt sich, ob ein Kind nur „geht nicht“ sagt oder Knie, Arme oder Höhe als Ursache nennt. Beim Messen wird sichtbar, ob es das größte Kniemaß als Grenze für alle versteht. In der Partnergruppe zeigt die Rückfrage, ob das Kind auf Menschen oder nur auf Holz blickt."
+  }
  },
  "blaetter": [
   {
@@ -623,7 +697,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Beet 75 cm mal 100 cm. Jedes Feld ist 25 cm groß. Plane. Pro Feld: Radieschen 16, Spinat 9, Salat 4, Tomate 1 (nur tiefe Erde).",
+     "anw": "Beet 75 cm mal 100 cm. Jedes Feld ist 25 cm groß. Plane. Pro Feld: Radieschen oder Möhren 16, Spinat 9, Salat 4, Tomate 1. Möhren und Tomate brauchen tiefe Erde.",
      "z": 0
     },
     {

@@ -116,16 +116,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Wandkarte Hessen"
-     },
-     {
-      "typ": "frei",
-      "name": "rote Stecknadel"
+      "name": "Wandkarte Hessen, rote Stecknadel"
      },
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Ortsschilder für die Punktesäulen"
+      "name": "Ortsschilder"
      }
     ],
     "kommentar": "Die Vermutung bleibt stehen. Die Kinder prüfen sie später selbst mit den Fäden."
@@ -143,27 +139,27 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt jedem Paar die sechs Ortskarten aus und macht Frage und Antworten vor.\nSagt: „Für jeden Ort, den du kennst, legst du die Karte zu dir. Danach klebst du dort einen Punkt.“\nRuft die Tischgruppen nacheinander an die Tafel.",
-    "kinder": "Ziehen abwechselnd eine Karte, fragen und antworten.\nLegen bekannte Orte vor sich und kleben nacheinander für jeden davon einen Punkt in die Säule.",
+    "lehrer": "Teilt jedem Paar die sechs Ortskarten und die Satzstreifen aus und macht Frage und Antworten vor.\nSagt: „Kennst du den Ort, legst du die Karte zu dir. Danach klebst du dort einen Punkt.“\nRuft die Tischgruppen nacheinander an die Tafel, während die anderen weiterfragen.",
+    "kinder": "Ziehen abwechselnd eine Karte, fragen und antworten.\nLegen bekannte Orte vor sich und kleben für jeden davon einen Punkt in die Säule.",
     "medien": [
      {
-      "typ": "karten",
-      "ref": "k1",
-      "name": "Ortskarten für das Interview"
+      "typ": "frei",
+      "name": "Klebepunkte"
      },
      {
       "typ": "karten",
-      "ref": "k2",
-      "name": "Ortsschilder für die Punktesäulen"
+      "ref": "k1",
+      "name": "Ortskarten"
      },
      {
       "typ": "karten",
       "ref": "k3",
-      "name": "Fragen und Antwortsätze"
+      "name": "Satzstreifen Frage und Antworten"
      },
      {
-      "typ": "frei",
-      "name": "Klebepunkte"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ortsschilder"
      }
     ],
     "kommentar": "Jedes Kind bringt eigene Erfahrung ein. „Noch nicht“ ist eine gültige Antwort, niemand muss erzählen, bei wem er war.",
@@ -171,7 +167,7 @@
      "9 Minuten",
      "Fragt euch nach den sechs Orten.",
      "Zu zweit",
-     "Bildkarten und Satzkarten",
+     "Ortskarten mit Bild und Satzstreifen",
      "Fertig, wenn alle sechs Karten dran waren und eure Punkte kleben.",
      "Säulen an der Tafel",
      "Interview und Klebepunkte"
@@ -204,13 +200,18 @@
     "kinder": "Zählen in Fünfern und vergleichen.\nSagen zum Beispiel: „Frankfurt hat mehr Punkte als Marburg.“",
     "medien": [
      {
-      "typ": "karten",
-      "ref": "k2",
-      "name": "Ortsschilder für die Punktesäulen"
+      "typ": "frei",
+      "name": "Kreide"
      },
      {
-      "typ": "frei",
-      "name": "Tafelkreide"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ortsschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Punkte zeigen, dass jedes Kind andere Orte kennt. Die Zahlen führen zur Frage, wie weit die unbekannten Orte liegen."
@@ -229,21 +230,12 @@
      3,
      4
     ],
-    "lehrer": "Gibt jeder Gruppe eine A3-Karte mit Punkten für Schule und sechs Orte, Wolle, Klebeband und einen Papierstreifen.\nMacht an der Wandkarte einen Faden vor: am Schulpunkt festhalten, gerade ziehen, am Ortspunkt abschneiden.\nFragt an den Tischen: „Was meint ihr: Welcher Faden wird der längste?“",
-    "kinder": "Halten, spannen und schneiden in festen Rollen und wechseln nach jedem Faden.\nKleben jeden Faden links am Rand gleich an und schreiben den Ortsnamen darunter.\nVergleichen: „Der nach Kassel ist viel länger.“",
+    "lehrer": "Gibt jeder Gruppe eine A3-Karte mit Punkten für Schule und sechs Orte, Wolle, Klebeband und einen Papierstreifen mit einer Startlinie.\nMacht an der Wandkarte einen Faden vor: am Schulpunkt festhalten, gerade ziehen, am Ortspunkt abschneiden.\nFragt an den Tischen: „Was meint ihr: Welcher Faden wird der längste?“",
+    "kinder": "Halten, spannen und schneiden in festen Rollen und wechseln nach jedem Faden.\nKleben jeden Faden sofort mit dem Anfang an die Startlinie und schreiben den Ortsnamen daneben.\nVergleichen: „Der nach Kassel ist viel länger.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Gruppenkarten"
-     },
-     {
-      "typ": "frei",
-      "name": "Wolle, Klebeband, Scheren, Papierstreifen"
-     },
-     {
-      "typ": "karten",
-      "ref": "k4",
-      "name": "Tafelbild und Hinweise"
+      "name": "6 A3-Karten, Wolle, Klebeband, Scheren, Papierstreifen"
      }
     ],
     "kommentar": "Der Faden macht die Entfernung greifbar, ohne dass Maßstab gebraucht wird. Erst das Nebeneinanderlegen mit gleichem Anfang macht den Vergleich fair.",
@@ -263,7 +255,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Spannt die anderen Fäden und prüft auf der Karte, ob ein Ort zwischen zwei anderen liegt."
+      "t": "Spannt die anderen Fäden und prüft auf der Karte, ob ein Ort auf dem Weg zu einem anderen liegt."
      }
     ]
    },
@@ -282,7 +274,7 @@
      2,
      4
     ],
-    "lehrer": "Verteilt das Blatt und liest die Aufträge vor.\nZeigt, wie man den Satz mit der Wortkarte bildet.\nLässt Partner mit den Fäden prüfen.",
+    "lehrer": "Verteilt das Blatt und liest die Aufträge vor.\nZeigt an der Tafel, wie aus zwei Ortsnamen der Vergleichssatz wird.\nLässt die Partner mit den Fäden prüfen.",
     "kinder": "Kreuzen den nächsten und den fernsten Ort an.\nSchreiben den Vergleichssatz und prüfen ihn am Fadenstreifen.\nWer fertig ist, ordnet alle sechs Orte.",
     "medien": [
      {
@@ -292,7 +284,7 @@
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Tafelbild und Hinweise"
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Jedes Kind hält sein Ergebnis selbst fest. Die Fäden liegen als Nachweis auf dem Tisch.",
@@ -300,7 +292,7 @@
      "7 Minuten",
      "Halte fest, was nah und was fern ist.",
      "Jedes Kind für sich, dann mit dem Partner prüfen",
-     "Wortkarten und Fadenstreifen",
+     "Wörter an der Tafel und Fadenstreifen",
      "Fertig, wenn die Kreuze und ein Satz stehen.",
      "Partnerkind vergleicht mit den Fäden.",
      "Blatt „Nah oder fern?“"
@@ -335,19 +327,19 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Fadenstreifen"
+      "name": "Fadenstreifen der Gruppen"
      },
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Tafelbild und Hinweise"
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der Rückblick schließt die Vermutung. Die Frage nach der Straße öffnet, dass ein Faden nur die Luftlinie zeigt."
    }
   ],
-  "material": "1 Wandkarte Hessen, 1 rote Stecknadel, 24 mal 6 Klebepunkte in einer Farbe, 6 A3-Karten von Hessen mit markierten Punkten, 6 Knäuel Wolle, 6 Rollen Klebeband, 6 Scheren, 6 Papierstreifen (etwa 20 mal 50 cm), Kreide, Buntstifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Von unserer Schule aus liegen Orte verschieden weit und in verschiedenen Richtungen. Der Faden ersetzt das Messen mit Maßstab.\n– Die Schule muss in Hessen liegen. Liegt sie in einem der sechs Orte, bekommt dieser keinen Faden; dafür kommt Fulda dazu und ersetzt die Zeile im Blatt.\nDifferenzierung\n– Basis: zwei Fäden und ein Vergleichssatz, Antwortsätze zum Zeigen.\n– Erweitert: alle Fäden ordnen, „zwischen“ prüfen, Luftlinie und Straße vergleichen.\n– Alle befragen, kleben, spannen und kreuzen an.\nSchnelle Gruppen\n– Sie suchen einen Ort auf der Karte, der näher ist als der nächste Faden, und zeigen ihn der Lehrkraft.\nWenn die Zeit knapp wird\n– Die Säulen zählt die Lehrkraft vor. Die Sternaufgabe entfällt.",
+  "material": "1 Wandkarte Hessen, 1 rote Stecknadel, 144 Klebepunkte in einer Farbe\n6 A3-Karten von Hessen mit markierten Punkten, 6 Knäuel Wolle, 6 Rollen Klebeband, 6 Scheren, 6 Papierstreifen (etwa 20 mal 50 cm)\nKreide, Buntstifte",
+  "notizen": "Plan B\n– Reißt die Wolle oder fehlt Zeit, misst jede Gruppe mit einem Streifen Papier und markiert die Länge mit dem Stift.\nErwartete Ergebnisse\n– Nächster und fernster Ort hängen vom Schulort ab; die Fäden der sechs Gruppen müssen dieselbe Reihenfolge zeigen.\nSicherheit\n– Wolle nicht um Hals oder Finger wickeln, Scheren nur sitzend benutzen.\nOrganisation\n– Die Schule muss in Hessen liegen. Liegt sie in einem der sechs Orte, ersetzt Fulda diesen Ort auf Karten und Blatt.\n– Niemand muss erzählen, bei wem er war; „noch nicht“ ist eine gültige Antwort.",
   "sachanalyse": "Orte und Lage\n– Hessen liegt in der Mitte Deutschlands [[khp26]]\n– Thüringen ist eines von sechs Ländern, die an Hessen grenzen [[khp26]]\n– Wiesbaden ist die Landeshauptstadt, Frankfurt am Main die größte Stadt [[hlt24]]\n– Kassel und Wiesbaden gehören nach Frankfurt zu den größten Städten Hessens [[hlt24]]\n– Marburg wurde 1228 Sitz von Elisabeth von Thüringen, das gilt als Geburtsstunde Hessens [[hesist 70–71]]\n– Edersee und Wasserkuppe stehen für Landschaften: ein See und der höchste Berg Hessens [[tihe20]]\nWas Kinder mitbringen\n– Kinder nennen oft Orte, die sie von Ausflügen oder Verwandten kennen, aber nicht deren Lage zueinander [[adaerde18 224]]\n– Orte auf einer Umrisskarte zu markieren und später erneut zu markieren, lässt einzelne Ortsinseln zusammenwachsen [[adaerde18 224–225]]",
   "lernvoraussetzungen": "Die Kinder kennen ihren Schulort und einzelne andere Orte vom Hörensagen. Kurze Sätze lesen und schreiben sie, Klebepunkte setzen und zu zweit fragen sind bekannt.",
   "lv": {
@@ -415,15 +407,19 @@
   ],
   "vorher": [
    {
-    "t": "Karte von Hessen besorgen und sechs A3-Kopien machen, darauf Schulort und die sechs Orte mit dicken Punkten und Namen markieren",
+    "t": "Karte von Hessen besorgen und sechs A3-Kopien machen, darauf Schulort und sechs Orte mit dicken Punkten und Namen markieren",
     "tage": 5
    },
    {
-    "t": "Die sechs Orte auf der Wandkarte mit Punkten markieren und Ortsschilder sowie Ortskarten schneiden",
+    "t": "Probefaden spannen und prüfen, dass die Wolle und der 50 cm lange Streifen für den fernsten Ort reichen",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden, sechs Orte auf der Wandkarte markieren",
     "tage": 1
    },
    {
-    "t": "Probefaden spannen: Prüfen, dass die Wolle zwischen Schule und dem fernsten Ort auf den A3-Kopien reicht",
+    "t": "Auf jeden Papierstreifen links eine Startlinie ziehen",
     "tage": 1
    }
   ],
@@ -432,39 +428,39 @@
     "id": "k1",
     "name": "Ortskarten für das Interview",
     "art": "karten",
-    "gr": "klein",
+    "gr": "mittel",
     "stufe": "",
     "saetze": 12,
     "liste": [
      {
       "v": "Frankfurt",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 58h56M10 58V24h12v34M26 58V8h14v50M44 58V30h10v28M31 18h4M31 28h4M31 38h4'/></svg>"
      },
      {
       "v": "Wiesbaden",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 58h48M10 26l22-16 22 16zM14 26v26M26 26v26M38 26v26M50 26v26M10 52h44'/></svg>"
      },
      {
       "v": "Kassel",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 58h44M18 58V42h28v16M24 42V30h16v12'/><circle cx='32' cy='11' r='5'/><path d='M32 16v14M24 22h16'/></svg>"
      },
      {
       "v": "Edersee",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 34h24l-6 10H26z'/><path d='M32 34V10l14 18H32'/><path d='M4 50q7-7 14 0t14 0 14 0 14 0'/></svg>"
      },
      {
       "v": "Wasserkuppe",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 56L24 14l12 24 8-12 16 30z'/><path d='M18 27l6 5 6-5'/></svg>"
      },
      {
       "v": "Marburg",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 58V20h6v6h5v-6h6v6h10v-6h6v6h5v-6h6v38zM26 58V44a6 6 0 0 1 12 0v14'/></svg>"
      }
     ]
    },
@@ -479,48 +475,114 @@
      {
       "v": "Frankfurt",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 58h56M10 58V24h12v34M26 58V8h14v50M44 58V30h10v28M31 18h4M31 28h4M31 38h4'/></svg>"
      },
      {
       "v": "Wiesbaden",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 58h48M10 26l22-16 22 16zM14 26v26M26 26v26M38 26v26M50 26v26M10 52h44'/></svg>"
      },
      {
       "v": "Kassel",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 58h44M18 58V42h28v16M24 42V30h16v12'/><circle cx='32' cy='11' r='5'/><path d='M32 16v14M24 22h16'/></svg>"
      },
      {
       "v": "Edersee",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 34h24l-6 10H26z'/><path d='M32 34V10l14 18H32'/><path d='M4 50q7-7 14 0t14 0 14 0 14 0'/></svg>"
      },
      {
       "v": "Wasserkuppe",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 56L24 14l12 24 8-12 16 30z'/><path d='M18 27l6 5 6-5'/></svg>"
      },
      {
       "v": "Marburg",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 58V20h6v6h5v-6h6v6h10v-6h6v6h5v-6h6v38zM26 58V44a6 6 0 0 1 12 0v14'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzstreifen Frage und Antworten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Kennst du diesen Ort?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich war schon dort.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dort wohnt jemand, den ich kenne.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich kenne ihn von einem Bild.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Den kenne ich noch nicht.",
       "r": "",
       "bild": ""
      }
     ]
    },
    {
-    "id": "k3",
-    "name": "Fragen und Antwortsätze",
-    "art": "text",
-    "text": "Frage: „Kennst du diesen Ort?“\nIch war schon dort.\nDort wohnt jemand, den ich kenne.\nIch kenne ihn von einem Bild.\nDen kenne ich noch nicht."
-   },
-   {
     "id": "k4",
     "name": "Tafelbild und Hinweise",
     "art": "text",
-    "text": "Überschrift: Wie weit ist es von unserer Schule?\nSechs Fäden nebeneinander, unter jedem der Ortsname\nSatz an der Tafel: … ist näher an unserer Schule als … .\nWortkarten: nah, fern, näher, weiter, oben, unten, links, rechts\nHinweis: Ein Faden zeigt die Luftlinie. Auf der Straße ist der Weg meist länger."
+    "text": "Wie weit ist es von unserer Schule?\n\nSechs Fäden nebeneinander an einer Startlinie, unter jedem der Ortsname\n\nSatz: … ist näher an unserer Schule als … .\n\nWörter: nah, fern, näher, weiter, oben, unten, links, rechts\n\nEin Faden zeigt den geraden Weg. Auf der Straße ist der Weg meist länger."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welcher Ort ist es?",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind nimmt heimlich einen Ort und sagt nur: Mein Faden ist länger als der nach … und kürzer als der nach … .“\nDie Gruppe rät mit dem Fadenstreifen.",
+   "kinder": "Vergleichen zwei Fäden mit dem gesuchten und raten den Ort.\nPrüfen die Lösung auf der A3-Karte.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Fadenstreifen und A3-Karte der Gruppe"
+    }
+   ],
+   "kommentar": "Die Kinder ordnen drei Entfernungen zueinander, statt nur zwei zu vergleichen. Lohnt sich, wenn das Blatt früh ausgefüllt ist."
+  },
+  "dida": {
+   "exemplar": "Die sechs Orte stehen für eine allgemeine Erfahrung: Entfernungen lassen sich vergleichen, auch ohne Zahlen, wenn man sie mit demselben Mittel vom selben Punkt aus abnimmt. Das gilt für jeden Schulort und jede Karte.",
+   "gegenwart": "Zweitklässler sagen oft, etwas sei weit, weil die Fahrt lang war, oder nah, weil sie oft dort sind. Einige haben Verwandte in Kassel oder waren am Edersee, andere kennen die Namen nur vom Hören.",
+   "zukunft": "Der Faden ist eine Vorform des Maßstabs: Gleiche Fadenlänge bedeutet gleiche Entfernung auf derselben Karte. Später wird die Länge an einer Maßstabsleiste abgelesen und in Kilometer übersetzt.",
+   "struktur": "Entfernung ist eine Beziehung zwischen zwei Orten und hängt vom Ausgangspunkt ab. Auf derselben Karte gilt: längerer Faden, weiterer Ort. Der Straßenweg kann davon abweichen, weil er Kurven macht.",
+   "zugang": "Die eigene Schule ist der Nullpunkt, die eigenen Klebepunkte zeigen, welche Orte unbekannt sind. Die Frage „Ist das weit?“ lässt sich mit einem Faden in der Hand beantworten.",
+   "reduktion": "Verglichen werden nur sechs Entfernungen als Fadenlängen. Kilometer, Maßstab, Fahrzeiten und Himmelsrichtungen bleiben weg. Die Luftlinie ersetzt den Weg; das ist für den Vergleich richtig genug und wird am Ende benannt.",
+   "bildung": "Die Kinder lernen, dass ein Gefühl von nah und fern geprüft werden kann. Sie erfahren, dass Kinder einer Klasse verschiedene Orte kennen und jede Erfahrung zählt, auch die, etwas noch nicht zu kennen.",
+   "lernaufgabe": "„Welche Orte sind nah und welche fern von unserer Schule? Findet es mit den Fäden heraus.“ Die Frage beginnt als Vermutung an der Wandkarte, und die Gruppe muss selbst sorgen, dass alle Fäden am gleichen Punkt beginnen.",
+   "methodik": "Das Interview steht vor dem Messen, damit jedes Kind weiß, über welche Orte es vermutet. Die Gruppenkarte liegt flach, sodass vier Kinder gleichzeitig halten, ziehen und schneiden können. Das Aufkleben an einer Startlinie macht den Vergleich ohne Rechnen möglich.",
+   "diff": "Alle befragen, kleben Punkte, spannen und kreuzen an. Basis spannt zwei Fäden mit Partnerhilfe und vergleicht zwei Orte in einem Satz. Erweitert ordnet alle sechs und prüft, was zwischen zwei Orten liegt. Wer beim ersten Faden den Schulpunkt loslässt, bekommt ein Partnerkind, das nur festhält.",
+   "schwierig": "Kinder halten bekannte Orte für nah: den Faden neben die Vermutung legen und fragen, was länger ist. Fäden beginnen nicht an derselben Linie: vor dem Aufkleben den Anfang an die Linie legen lassen. Der Faden hängt durch: straff ziehen und erst dann abschneiden.",
+   "momente": "Beim Interview zeigt sich, ob ein Kind in ganzen Sätzen antwortet. Beim Aufkleben wird sichtbar, ob es den gemeinsamen Anfang für wichtig hält. Im Vergleichssatz erkennt man, ob näher und ferner zum längeren oder kürzeren Faden passen."
+  }
  },
  "blaetter": [
   {
@@ -597,13 +659,6 @@
      "z": 3,
      "lin": "2",
      "niveau": 3
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Wohin möchtest du fahren? Schreibe: Ich fahre gern nach … .",
-     "loesung": "Freie Wahl.",
-     "z": 2,
-     "lin": "2"
     }
    ]
   }

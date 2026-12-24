@@ -1,12 +1,12 @@
 {
  "thema": "schulgarten/saatgut-vermehrung",
  "titel": "Ohne Samen, ganz genau gleich: Wir setzen Stecklinge",
- "kurz": "Die Kinder setzen Salbeistecklinge, vergleichen Wasser und Sand und erklären, warum aus einem Pflanzenstück eine gleiche Pflanze wird.",
+ "kurz": "Die Kinder setzen Stecklinge der Duftpelargonie, vergleichen Wasser und Sand und erklären, warum aus einem Pflanzenstück eine gleiche Pflanze wird.",
  "klasse": "4",
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Vegetative Pflanzenvermehrung ausführen und unter Beachtung der Nachhaltigkeit pflegen",
+  "grobziel": "Eine Zimmerpflanze vegetativ vermehren und die Jungpflanzen nachhaltig pflegen",
   "grobMeta": {
    "th": [
     "sach",
@@ -42,7 +42,7 @@
      "subj": "Die Schülerinnen und Schüler",
      "bed": "mit Hilfe der geordneten Schritte",
      "mass": "sorgfältig",
-     "inhalt": "einen Kopfsteckling von Salbei",
+     "inhalt": "einen Kopfsteckling der Duftpelargonie",
      "op": "setzen"
     },
     "th": [
@@ -78,7 +78,7 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "am Beispiel des Salbeis",
+     "bed": "am Beispiel der Duftpelargonie",
      "mass": "fachlich richtig",
      "inhalt": "",
      "op": "erklären",
@@ -128,16 +128,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt eine kräftige Salbeipflanze in die Mitte und lässt an einem Blatt reiben und riechen.\nErzählt: „Frau Grün möchte zehn solche Pflanzen für das Schulfest, aber sie hat keine Samen.“\nFragt: „Wie könnte sie trotzdem neue Pflanzen bekommen?“\nSammelt die Ideen an der Tafel, auch „Man muss sie kaufen“.\nSchreibt die Forscherfrage an: Kann aus einem Stück eine ganze Pflanze werden?",
+    "lehrer": "Stellt eine kräftige Duftpelargonie in die Mitte und lässt an einem Blatt reiben und riechen.\nLiest die Geschichte von Frau Grün vor.\nFragt: „Wie könnte sie trotzdem neue Pflanzen bekommen?“\nSammelt die Ideen an der Tafel, auch „Man muss sie kaufen“.\nSchreibt die Forscherfrage an: Kann aus einem Stück eine ganze Pflanze werden?",
     "kinder": "Riechen am Blatt und beschreiben die Pflanze.\nNennen Ideen, zum Beispiel „Samen sammeln“, „ein Stück abschneiden“ oder „kaufen“.\nLesen die Forscherfrage gemeinsam.",
     "medien": [
      {
       "typ": "frei",
-      "name": "kräftige Salbeipflanze im Topf"
+      "name": "kräftige Duftpelargonie im Topf, Tafel"
      },
      {
-      "typ": "frei",
-      "name": "Tafel"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Frau Grün sucht Pflanzen"
      }
     ],
     "kommentar": "Viele Kinder denken bei neuen Pflanzen nur an Samen oder an den Kauf. Die Geschichte mit dem Auftrag öffnet den Blick für andere Wege und gibt der Arbeit ein echtes Ziel."
@@ -156,20 +157,21 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt einen vor etwa fünf Wochen gesetzten Steckling und spült die Wurzeln vorsichtig frei.\nFragt: „Dieses Pflänzchen war vor ein paar Wochen ein Stück dieser Pflanze. Was ist in der Zwischenzeit passiert?“\nZeigt am Salbei Triebspitze, Blattpaar und Blattknoten und lässt die Kinder die Stellen suchen.",
-    "kinder": "Betrachten die Wurzeln mit der Lupe und beschreiben, wo sie herauskommen.\nSuchen an der Mutterpflanze Triebspitze, Blattpaar und Blattknoten.\nSchreiben ihre Vermutung auf und tauschen sich mit dem Nachbarkind aus.",
+    "lehrer": "Zeigt einen vor etwa fünf Wochen gesetzten Steckling und spült die Wurzeln vorsichtig frei.\nFragt: „Dieses Pflänzchen war vor ein paar Wochen ein Stück dieser Pflanze. Was ist in der Zwischenzeit passiert?“\nZeigt an der Duftpelargonie Triebspitze, Blatt und Blattknoten und lässt die Kinder die Stellen suchen.",
+    "kinder": "Betrachten die Wurzeln mit der Lupe und beschreiben, wo sie herauskommen.\nSuchen an der Mutterpflanze Triebspitze, Blatt und Blattknoten.\nSchreiben ihre Vermutung auf und tauschen sich mit dem Nachbarkind aus.",
     "medien": [
      {
       "typ": "frei",
-      "name": "vor etwa fünf Wochen gesetzter, bewurzelter Steckling"
-     },
-     {
-      "typ": "frei",
-      "name": "Salbeipflanzen, Lupen"
+      "name": "vor etwa fünf Wochen gesetzter, bewurzelter Steckling, Duftpelargonien, Lupen"
      },
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten zum Steckling"
      }
     ],
     "kommentar": "Das bewurzelte Beispiel zeigt das Ergebnis, das die eigenen Stecklinge erst in Wochen haben. Die Wörter Triebspitze und Blattknoten werden an der echten Pflanze geklärt, weil die Kinder sie beim Schneiden brauchen.",
@@ -177,7 +179,7 @@
      "7 Minuten",
      "Betrachtet den Steckling und schreibt eure Vermutung auf.",
      "Zu zweit",
-     "Wörter Triebspitze, Blattpaar, Blattknoten an der Tafel",
+     "Wörter Triebspitze, Blatt, Blattknoten an der Tafel",
      "Fertig, wenn eine Vermutung auf dem Blatt steht.",
      "Vergleicht mit dem Nachbarpaar.",
      "Forschertagebuch, Aufgabe 1"
@@ -204,6 +206,11 @@
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Wer die Reihenfolge und den Sinn der Schritte kennt, arbeitet beim Setzen sicher. Die Frage nach den Blattknoten verbindet Handgriff und Erklärung.",
@@ -232,8 +239,8 @@
      2,
      3
     ],
-    "lehrer": "Richtet Arbeitsplätze ein: Salbeitriebe, Töpfchen mit feuchtem Sand, Gläser mit Wasser, Schilder.\nSchneidet selbst mit dem scharfen Messer unter dem Blattknoten nach.\nFragt: „Woran erkennst du, dass dein Trieb nicht blüht? Wo steckt der Knoten?“\nStellt die Töpfchen unter eine Haube, hell, aber nicht sonnig.",
-    "kinder": "Wählen nicht blühende Triebe mit vier Blättern oder Blattpaaren.\nLassen nachschneiden, entfernen die beiden unteren Blätter, bohren mit dem Bleistift ein Loch, stecken ein und drücken an.\nStellen je Gruppe einen Vergleichstrieb in ein Glas Wasser und beschriften Töpfchen und Glas.",
+    "lehrer": "Richtet Arbeitsplätze ein: Triebe der Duftpelargonie, Töpfchen mit feuchtem Sand, Gläser mit Wasser, Schilder.\nSagt: „Während ich bei einer Gruppe nachschneide, bereiten die anderen Löcher und Schilder vor.“\nSchneidet selbst mit dem scharfen Messer unter dem Blattknoten nach.\nFragt: „Woran erkennst du, dass dein Trieb nicht blüht? Wo liegt der Knoten?“\nStellt die Töpfchen unter eine Haube mit Lüftungsspalt, hell, aber nicht sonnig.",
+    "kinder": "Wählen nicht blühende Triebe mit vier Blättern.\nLassen nachschneiden, entfernen die beiden unteren Blätter, bohren mit dem Bleistift ein Loch, stecken ein und drücken an.\nStellen je Gruppe einen Vergleichstrieb in ein Glas Wasser und beschriften Töpfchen und Glas.",
     "medien": [
      {
       "typ": "blatt",
@@ -245,7 +252,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: Salbeitriebe, Töpfchen mit feuchtem Spielsand, Glas mit Wasser, Bleistift, Schere, Klebeschilder"
+      "name": "je Gruppe: Triebe der Duftpelargonie, Töpfchen mit feuchtem Spielsand, Glas mit Wasser, Bleistift, Schere, Klebeschilder"
      },
      {
       "typ": "frei",
@@ -254,7 +261,7 @@
      {
       "typ": "thema",
       "ref": "schulgarten/saatgut-vermehrung?abschnitt=versuche",
-      "name": "Versuche „Kopfstecklinge“ und „Stecklinge im Wasserglas“"
+      "name": "Versuche zum Vermehren"
      },
      {
       "typ": "werkz",
@@ -271,6 +278,16 @@
      "Fertig, wenn Töpfchen und Glas beschriftet sind und der Tisch sauber ist.",
      "Vergleicht mit dem Schrittblatt.",
      "Kopfsteckling und Vergleich im Wasserglas"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Setzen den Steckling in ein vorgebohrtes Loch, der Knoten ist mit einem Punkt markiert."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählen den Trieb selbst aus, begründen die Wahl und erklären der Gruppe, warum die unteren Blätter wegmüssen."
+     }
     ]
    },
    {
@@ -288,7 +305,7 @@
      4,
      5
     ],
-    "lehrer": "Fragt: „Ist die neue Pflanze eine Schwester oder eine Kopie der alten?“\nZeigt die Mutterpflanze und das bewurzelte Beispiel nebeneinander.\nErklärt: Aus Pflanzenteilen wachsen durch Zellteilung neue Pflanzen mit denselben Erbanlagen, man nennt sie Klone. Bei Samen mischen sich die Anlagen von Vater und Mutter neu.\nEntwickelt die Tafel mit zwei Spalten: „aus Samen“ und „aus Pflanzenteilen“.",
+    "lehrer": "Fragt: „Ist die neue Pflanze eine Schwester oder eine Kopie der alten?“\nZeigt die Mutterpflanze und das bewurzelte Beispiel nebeneinander.\nErklärt: Aus Pflanzenteilen wachsen durch Zellteilung neue Pflanzen mit denselben Erbanlagen, man nennt sie Klone. Bei Samen mischen sich die Anlagen zweier Elternpflanzen neu.\nEntwickelt die Tafel mit zwei Spalten: „aus Samen“ und „aus Pflanzenteilen“.",
     "kinder": "Vergleichen Blätter und Duft beider Pflanzen.\nErklären: „Sie ist aus einem Stück gewachsen, deshalb ist sie gleich.“\nOrdnen Beispiele wie Sonnenblumenkerne, Kartoffelknollen und Erdbeer-Ausläufer den zwei Spalten zu.",
     "medien": [
      {
@@ -296,8 +313,9 @@
       "name": "Mutterpflanze und bewurzelter Steckling"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild mit zwei Spalten"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Der Vergleich der beiden Pflanzen macht den Gedanken „gleiche Erbanlagen“ anschaulich. Erst die Gegenüberstellung mit den Samen zeigt, dass es zwei verschiedene Wege gibt."
@@ -323,9 +341,14 @@
      {
       "typ": "blatt",
       "ref": "b3"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
      }
     ],
-    "kommentar": "Die Aufgaben übertragen die zwei Wege auf andere Gartenpflanzen und auf den Apfelkern. So zeigt sich, ob die Kinder das Prinzip verstanden haben oder nur den Salbei kennen.",
+    "kommentar": "Die Aufgaben übertragen die zwei Wege auf andere Gartenpflanzen und auf den Apfelkern. So zeigt sich, ob die Kinder das Prinzip verstanden haben oder nur die Duftpelargonie kennen.",
     "auftrag": [
      "7 Minuten",
      "Kreuze an, fülle den Text aus und löse eine Sternaufgabe.",
@@ -357,14 +380,19 @@
      {
       "typ": "frei",
       "name": "bewurzelter Steckling"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Pflegeplan für vier Wochen"
      }
     ],
     "kommentar": "Die Kinder geben ein Rezept weiter und müssen dabei die wichtigen Schritte auswählen. Der Pflegedienst sichert, dass der Versuch zu Ende geführt wird."
    }
   ],
-  "material": "Je Gruppe: nicht blühende Salbeitriebe mit vier Blättern oder Blattpaaren, ein Töpfchen je Kind mit feuchtem Spielsand, ein Glas mit Wasser, Bleistift, Schere, Klebeschilder, Lupen\nFür die Lehrkraft: kräftige Salbeipflanze, etwa fünf Wochen vorher gesetzter Steckling, scharfes Messer, Kleingewächshaus oder durchsichtige Haube, Sprühflasche, Timer\nArbeitsblätter: Schrittblatt, Forschertagebuch, „Gleich oder neu gemischt?“\nBeste Zeit: Frühsommer. Den Beispielsteckling etwa fünf Wochen vorher setzen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Aus einem Pflanzenteil wächst eine neue Pflanze mit denselben Erbanlagen wie die Mutterpflanze.\n– Saatgutgewinnung, Veredeln und andere Verfahren werden nur als Beispiele genannt und eigenen Stunden überlassen.\n– Die Wurzeln sind erst nach etwa vier Wochen zu sehen. Deshalb braucht die Stunde ein vorbereitetes Beispiel.\n\nDifferenzierung\n– Basis: erster Schritt vorgegeben, vorgebohrtes Loch, Hilfe beim Nachschneiden, Ankreuzen statt Zeichnen.\n– Erweitert: Trieb selbst auswählen und begründen, Wurzeln zeichnen, Sternaufgaben zum Apfelkern.\n– Sprache: Triebspitze, Blattknoten, Blattpaar, Mutterpflanze, Klon, Samen und Steckling hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Der Vergleich im Wasserglas wird nur einmal pro Gruppe angesetzt, die Übung wird zur Aufgabe in der nächsten Stunde.\n\nSicherheit\n– Das scharfe Messer führt nur die Lehrkraft, Scheren werden geschlossen weitergegeben.\n– Kinder mit Allergien vorher abfragen, nach der Arbeit mit Sand Hände waschen.\n– Verschüttetes Wasser sofort aufwischen.",
-  "sachanalyse": "Zwei Wege zu neuen Pflanzen\n– Vegetativ, also ohne Samen, wachsen aus Ausläufern, Ablegern, Stecklingen oder anderen Teilen durch Zellteilung und Wachstum genetisch identische Klone [[lkb 50]]\n– Generativ, also durch Samen, entstehen neue Pflanzen mit neu gemischten Erbanlagen [[lkb 50]]\n– Viele Pflanzen lassen sich klonen, weil aus einer lebenden Pflanzenzelle wieder jede andere Zelle werden kann [[lkb 53]]\n– Bei einer Verletzung bildet die Pflanze zuerst Wundgewebe, den Kallus, aus dem Wurzel- und Stängelzellen entstehen [[lkb 53]]\nDer Kopfsteckling\n– Viele Kräuter, Garten- und Zimmerpflanzen lassen sich über unverholzte Sprossspitzen vermehren, günstig ist der Frühsommer [[lkb 55–56]]\n– Man nimmt nicht blühende Triebe mit intakter Spitze und vier voll entwickelten Blättern oder Blattpaaren und entfernt die beiden unteren [[lkb 55–56]]\n– Die unteren Blattknoten liegen im feuchten Substrat und bilden in etwa vier Wochen aus Wundgewebe Wurzeln [[lkb 55–56]]\n– Das Töpfchen steht in einem Kleingewächshaus hell, aber nicht sonnig, neue Blätter an der Spitze zeigen die Bewurzelung an [[lkb 55–56]]\n– Empfohlen ist der Kopfsteckling unter anderem bei Thymian, Lavendel, Rosmarin und Salbei [[lkb 55–56]]\nWeitere Beispiele zur Einordnung\n– Erdbeeren bilden etwa ab Juni Ausläufer, die neben der Mutterpflanze schnell wurzeln [[lkb 55]]\n– Wer Apfelkerne sät, erhält einen Zufallssämling, die meisten Apfelsorten werden vegetativ vermehrt [[lkb 57]]\n– Ob Stecklinge im Wasser oder im feuchten Sand besser wurzeln, lässt sich mit gleichen Trieben vergleichen [[lkb 149]]",
+  "material": "Je Gruppe: 4 bis 5 nicht blühende Triebe der Duftpelargonie mit vier Blättern, je Kind 1 Töpfchen mit feuchtem Spielsand, 1 Glas mit Wasser, Bleistift, Schere, Klebeschilder, Lupen\nLehrkraft: 4 Mutterpflanzen, bewurzeltes Beispiel, scharfes Messer, Haube oder Kleingewächshaus, Sprühflasche, Timer",
+  "notizen": "Plan B\n– Zeit knapp: nur ein Vergleichsglas für die Klasse, die Übung in der nächsten Stunde.\n– Kein bewurzeltes Beispiel: ein Foto oder eine Minze aus dem Wasserglas zeigen.\nErwartete Ergebnisse\n– Nach etwa vier Wochen zeigen neue Blätter die Bewurzelung. Wasser oder Sand: Beides kann gelingen, manche Triebe faulen. Auch das ist ein Ergebnis, das ins Protokoll kommt.\nSicherheit\n– Das scharfe Messer führt nur die Lehrkraft. Scheren geschlossen weitergeben.\n– Nichts in den Mund, Hände waschen. Verschüttetes Wasser sofort wischen.\nOrganisation\n– Beste Zeit: Frühsommer, so dass die Beobachtung vor den Ferien endet.",
+  "sachanalyse": "Zwei Wege zu neuen Pflanzen\n– Vegetativ, also ohne Samen, wachsen aus Ausläufern, Ablegern, Stecklingen oder anderen Teilen durch Zellteilung und Wachstum genetisch identische Klone [[lkb 50]]\n– Generativ, also durch Samen, entstehen neue Pflanzen mit neu gemischten Erbanlagen [[lkb 50]]\n– Viele Pflanzen lassen sich klonen, weil aus einer lebenden Pflanzenzelle wieder jede andere Zelle werden kann [[lkb 53]]\n– Bei einer Verletzung bildet die Pflanze zuerst Wundgewebe, den Kallus, aus dem Wurzel- und Stängelzellen entstehen [[lkb 53]]\nDer Kopfsteckling\n– Viele Kräuter, Garten- und Zimmerpflanzen lassen sich über unverholzte Sprossspitzen vermehren, günstig ist der Frühsommer [[lkb 55–56]]\n– Man nimmt nicht blühende Triebe mit intakter Spitze und vier voll entwickelten Blättern oder Blattpaaren und entfernt die beiden unteren [[lkb 55–56]]\n– Die unteren Blattknoten liegen im feuchten Substrat und bilden in etwa vier Wochen aus Wundgewebe Wurzeln [[lkb 55–56]]\n– Das Töpfchen steht in einem Kleingewächshaus hell, aber nicht sonnig, neue Blätter an der Spitze zeigen die Bewurzelung an [[lkb 55–56]]\n– Empfohlen ist der Kopfsteckling unter anderem bei Thymian, Lavendel, Salbei, Duftpelargonien und Ficus-Arten [[lkb 55–56]]\nWeitere Beispiele zur Einordnung\n– Erdbeeren bilden etwa ab Juni Ausläufer, die neben der Mutterpflanze schnell wurzeln [[lkb 55]]\n– Wer Apfelkerne sät, erhält einen Zufallssämling, die meisten Apfelsorten werden vegetativ vermehrt [[lkb 57]]\n– Ob Stecklinge im Wasser oder im feuchten Sand besser wurzeln, lässt sich mit gleichen Trieben vergleichen [[lkb 149]]",
   "lernvoraussetzungen": "Die Kinder wissen aus dem Schulgarten, dass Pflanzen aus Samen wachsen, und kennen Pflanzenteile wie Wurzel, Stängel und Blatt. Dass aus einem abgeschnittenen Stück eine ganze Pflanze werden kann, ist für viele neu. Mit Schere und Töpfchen haben sie im Garten schon gearbeitet.",
   "lv": {
    "vw": [
@@ -437,11 +465,137 @@
   },
   "ziele": [
    "Die Schülerinnen und Schüler können beim Betrachten von Mutterpflanze und bewurzeltem Steckling in einem ganzen Satz eine Vermutung zur Entstehung neuer Pflanzen ohne Samen formulieren.",
-   "Die Schülerinnen und Schüler können mit Hilfe der geordneten Schritte sorgfältig einen Kopfsteckling von Salbei setzen.",
+   "Die Schülerinnen und Schüler können mit Hilfe der geordneten Schritte sorgfältig einen Kopfsteckling der Duftpelargonie setzen.",
    "Die Schülerinnen und Schüler können in einem Vergleichsversuch mit Wasserglas und feuchtem Sand genau die Beobachtungen zur Bewurzelung protokollieren.",
-   "Die Schülerinnen und Schüler können am Beispiel des Salbeis fachlich richtig erklären, warum eine Pflanze aus einem Steckling der Mutterpflanze gleicht.",
+   "Die Schülerinnen und Schüler können am Beispiel der Duftpelargonie fachlich richtig erklären, warum eine Pflanze aus einem Steckling der Mutterpflanze gleicht.",
    "Die Schülerinnen und Schüler können an Beispielen aus dem Garten richtig die Vermehrung aus Samen und aus Pflanzenteilen unterscheiden."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten zum Steckling",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Triebspitze",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Blattknoten",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Mutterpflanze",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Steckling",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     },
+     {
+      "v": "Klon",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Samen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='18' cy='40' rx='9' ry='13' transform='rotate(-30 18 40)'/><ellipse cx='42' cy='22' rx='9' ry='13' transform='rotate(25 42 22)'/><ellipse cx='46' cy='48' rx='9' ry='13' transform='rotate(60 46 48)'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Frau Grün sucht Pflanzen",
+    "art": "text",
+    "text": "Frau Grün hat eine wunderbare Duftpelargonie. Sie riecht nach Zitrone, wenn man an den Blättern reibt.\nFür das Schulfest möchte sie zehn solche Pflanzen. Samen hat sie keine.\nWie kann sie trotzdem neue Pflanzen bekommen?"
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "aus Samen                      aus Pflanzenteilen\nAnlagen neu gemischt           Anlagen wie die Mutterpflanze (Klon)\nSonnenblumenkerne, Erbsen      Steckling, Erdbeer-Ausläufer, Kartoffelknolle\n\nSchritte: 1 Löcher vorbohren. 2 Trieb abschneiden. 3 Unter dem Knoten nachschneiden. 4 Untere Blätter entfernen. 5 Stecken und andrücken. 6 Hell, nicht sonnig stellen. 7 Bei neuen Blättern eintopfen.\n\nBlatt 1, Frage 2: Unten aus den Knoten wachsen die Wurzeln.\nApfelkern: Es wird ein Zufallssämling, kein gleicher Apfel."
+   },
+   {
+    "id": "k4",
+    "name": "Pflegeplan für vier Wochen",
+    "art": "text",
+    "text": "Wer schaut wann? Ziel: Sand feucht, Haube mit Spalt, kein Sonnenfleck, Wasserglas nachfüllen.\nWoche 1: __________   Woche 2: __________\nWoche 3: __________   Woche 4: __________\nNeue Blätter an der Spitze? Dann einzeln in torffreie Erde eintopfen."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Ein Kind, das allergisch auf Duftpflanzen reagiert, über die Eltern erfragen",
+    "tage": 14
+   },
+   {
+    "t": "Vier kräftige Duftpelargonien besorgen (mindestens 30 nicht blühende Triebe mit vier Blättern)",
+    "tage": 10
+   },
+   {
+    "t": "Beispielstecklinge vier bis fünf Wochen vorher setzen, drei als Reserve",
+    "tage": 35
+   },
+   {
+    "t": "Spielsand, 30 Töpfchen, 6 Gläser, Kleingewächshaus oder Hauben, torffreie Erde bereitstellen",
+    "tage": 3
+   },
+   {
+    "t": "Blätter und Karten drucken, scharfes Messer nur für die Lehrkraft bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Sand anfeuchten, Gläser mit Wasser füllen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mutterpflanze teilen oder säen?",
+   "min": 7,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4,
+    5
+   ],
+   "lehrer": "Stellt die Fälle: „Ein Gärtner will 20 Erdbeerpflanzen wie seine beste. Eine Gärtnerin will neue Sonnenblumen mit verschiedenen Farben.“\nFragt: „Welchen Weg nimmt wer und warum?“\nLässt ein Gegenargument nennen: Was ist, wenn die Mutterpflanze krank ist?",
+   "kinder": "Überlegen zu zweit und entscheiden: Ausläufer oder Steckling für die Erdbeeren, Samen für die Blumen.\nBegründen mit „gleich“ und „neu gemischt“.\nSagen zum kranken Fall: „Die Kopien können dieselbe Krankheit bekommen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Tafelbild und Lösungen"
+    }
+   ],
+   "kommentar": "Sie lohnt sich, wenn die Übung früh fertig ist. Die Kinder wählen den Weg nach dem Ziel und denken auch an den Nachteil von Klonen."
+  },
+  "dida": {
+   "exemplar": "Der Steckling steht für alle Wege, bei denen aus einem Pflanzenteil eine ganze Pflanze wird, vom Ausläufer bis zur Kartoffelknolle. Am eigenen Trieb lässt sich die Grundfrage klären, warum manche Nachkommen der Mutter gleichen und andere nicht.",
+   "gegenwart": "Viertklässler kennen Zimmerpflanzen von zu Hause und haben gesehen, wie jemand einen Zweig ins Wasserglas stellt. Viele glauben trotzdem, neue Pflanzen gebe es nur aus Samen oder aus dem Laden. Eine nach Zitrone riechende Pflanze, die man verschenken kann, ist ein Anlass mit Wert.",
+   "zukunft": "Die Unterscheidung von gleich und neu gemischt ist die Vorstufe zum Verständnis von Erbanlagen und Klonen in der weiterführenden Schule. Sie erklärt später, warum Obstsorten veredelt werden und warum Sortenvielfalt wichtig ist. Praktisch können die Kinder Pflanzen selbst vermehren statt neu zu kaufen.",
+   "struktur": "Mutterpflanze, Steckling, Wurzelbildung und Erbanlagen hängen zusammen. Am verletzten Trieb bildet sich Wundgewebe, daraus entstehen Wurzeln. Weil alle Zellen aus derselben Pflanze stammen, sind die Anlagen gleich. Bei Samen verschmelzen Zellen zweier Eltern, die Anlagen werden neu gemischt.",
+   "zugang": "Die Geschichte von Frau Grün stellt ein Problem, das sich mit Samen nicht lösen lässt. Der schon bewurzelte Steckling macht sichtbar, was die eigenen Triebe erst in Wochen zeigen. Der Vergleich von Wasser und Sand gibt der langen Wartezeit eine offene Frage.",
+   "bildung": "Die Kinder erfahren, dass Pflanzen sich anders fortpflanzen können als Tiere und Menschen, und dass ein abgeschnittenes Stück weiterleben kann. Sie erleben, dass eine lebende Kopie Pflege braucht und dass Vermehren ein Weg ist, mit Dingen sorgsam und sparsam umzugehen.",
+   "reduktion": "Von Zellteilung und Totipotenz bleibt: Aus dem Trieb wachsen neue Teile mit denselben Anlagen. Pflanzenhormone, Kallus im Detail und Veredeln bleiben weg. Dass Klone genetisch gleich sind, gilt, auch wenn Licht und Wasser ihr Aussehen verändern können.",
+   "lernaufgabe": "„Lass aus einem Stück Duftpelargonie eine neue Pflanze wachsen und erkläre Frau Grün, warum sie wie die alte riechen wird.“ Die Aufgabe führt vom Handgriff zur Begründung und zwingt, den Weg über Samen vom Weg über Pflanzenteile zu unterscheiden.",
+   "methodik": "Das Ordnen der Schritte vor dem Setzen entlastet die Arbeit mit Messer und Sand. Jedes Kind setzt einen eigenen Steckling, den Wasser-Sand-Vergleich teilt die Gruppe. Ein reines Vorführen durch die Lehrkraft wäre sicherer, aber ohne eigenen Trieb bliebe die Wartezeit ohne Interesse.",
+   "diff": "Alle setzen einen Steckling, protokollieren den Vergleich und füllen die Übung aus. Die Basis hat vorgebohrte Löcher, markierten Knoten und den Satzanfang. Die Erweiterung wählt den Trieb aus, zeichnet die Wurzeln und bearbeitet die Apfelfrage. Ob ein Kind allein schneiden darf, entscheidet sich beim ersten Schnitt.",
+   "schwierig": "Kinder stecken den Trieb so, dass die Knoten über dem Sand liegen, dann wurzelt er nicht. Die Frage „Wo sollen die Wurzeln herauskommen?“ führt zur Korrektur. Manche halten den Steckling für Kind und Mutter wie bei Menschen. Die Gegenüberstellung mit den Samen klärt es. Faulende Triebe werden nicht als Fehler gewertet, sondern notiert.",
+   "momente": "Beim Ordnen zeigt sich, ob ein Kind versteht, warum die unteren Blätter wegmüssen. Beim Setzen wird sichtbar, ob der Knoten im Sand liegt. Der Rat an Frau Grün zeigt, ob das Kind Gleichheit auf die Herkunft aus derselben Pflanze zurückführt."
+  }
  },
  "blaetter": [
   {
@@ -538,6 +692,24 @@
      "z": 2,
      "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne deinen Steckling im Töpfchen. Beschrifte den Blattknoten.",
+     "z": 0,
+     "loesung": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 38
     }
    ]
   },
@@ -545,14 +717,14 @@
    "id": "b2",
    "name": "Forschertagebuch: Wasser oder Sand?",
    "s": {
-    "titel": "Wo wurzelt der Salbei?",
+    "titel": "Wo wurzelt die Duftpelargonie?",
     "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
    "bs": [
     {
-     "anw": "Wie bekommt man aus Salbei neue Pflanzen ohne Samen? Vermute.",
+     "anw": "Wie bekommt man aus der Duftpelargonie neue Pflanzen ohne Samen? Vermute.",
      "loesung": "Ich vermute, dass man eine Triebspitze abschneiden und in feuchten Sand stecken kann.",
      "niveau": 0,
      "z": 2,
@@ -579,9 +751,21 @@
      "anw": "Nach vier Wochen: Was zeigt dein Versuch? Zeichne eine Wurzel.",
      "loesung": "Eigene Beobachtung mit Zeichnung der Wurzeln am Blattknoten",
      "niveau": 2,
-     "z": 6,
+     "z": 0,
      "lin": "0",
      "typ": "aufgabe"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40
     }
    ]
   },

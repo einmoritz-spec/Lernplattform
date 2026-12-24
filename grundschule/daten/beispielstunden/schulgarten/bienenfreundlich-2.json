@@ -134,8 +134,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt das Blatt „Wer summt da?“ groß: sechs Tiere mit Nummern, ohne Namen.\nWartet, dann: „Welche davon sind Bienen? Schreibe dir die Nummern leise auf.“\nFragt nach Zahlen: „Wer hat drei Bienen? Wer fünf?“ und schreibt an, wie oft jede Nummer genannt wird. Löst nicht auf.\nSchreibt die Forscherfrage an: Wer summt da wirklich?",
-    "kinder": "Betrachten die Bilder still.\nNotieren Nummern auf einen Zettel und vergleichen mit dem Nachbarkind.\nMelden sich je Nummer. Erwartet: „Die Wespe ist auch eine Biene“, „Die Hummel ist keine Biene“.\nLesen die Forscherfrage.",
+    "lehrer": "Zeigt das Blatt „Wer summt da?“ groß: sechs Tiere mit Nummern, ohne Namen.\nWartet, dann: „Welche davon sind Bienen? Schreibe dir die Nummern leise auf.“\nFragt nach Zahlen: „Wer hat drei Bienen? Wer fünf?“ und schreibt an, wie oft jede Nummer genannt wird. Löst nicht auf.\nSchreibt die Forscherfrage an: Wer summt da wirklich?\nNennt das Ziel: „Heute findet ihr heraus, wer eine Biene ist und wer nur so aussieht.“",
+    "kinder": "Betrachten die Bilder still.\nNotieren Nummern auf einen Zettel und vergleichen mit dem Nachbarkind.\nMelden sich je Nummer. Erwartet: „Die Wespe ist auch eine Biene“, „Die Hummel ist keine Biene“.\nLesen die Forscherfrage.\nWiederholen das Ziel.",
     "medien": [
      {
       "typ": "blatt",
@@ -143,7 +143,11 @@
      },
      {
       "typ": "frei",
-      "name": "Zettel"
+      "name": "je Kind 1 Zettel"
+     },
+     {
+      "typ": "frei",
+      "name": "Gerät zum Großzeigen des Blatts"
      }
     ],
     "kommentar": "Die Abstimmung legt die eigenen Vorstellungen offen. Weil nicht aufgelöst wird, haben die Kinder einen Grund, die Expertenkarten genau zu lesen."
@@ -184,6 +188,16 @@
      "Fertig, wenn jedes Kind seine drei Zeichen ohne Ablesen sagen kann.",
      "Die zwei anderen zeigen die Zeichen auf der Karte mit.",
      "Expertenkarten A bis D"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Karte B (Sandbiene) oder C (Mauerbiene) lesen: ein Tier, vier kurze Sätze. Drei Zeichen unterstreichen und am Bild zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Karte A (Honigbiene und Erdhummel) oder D (Wespe und Schwebfliege) lesen. Zusätzlich sagen, worin sich die beiden Tiere am deutlichsten unterscheiden."
+     }
     ]
    },
    {
@@ -196,7 +210,9 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
+    "tz": [
+     4
+    ],
     "lehrer": "Spielt „Flugschule“: „Biene: brummend die Arme schwingen. Schwebfliege: mitten in der Bewegung in der Luft stehen. Stopp: zurück zur Stammgruppe.“\nRuft die beiden Wörter dreimal im Wechsel.",
     "kinder": "Bewegen sich am Platz und erstarren bei „Schwebfliege“.\nGehen mit ihrer Karte leise in die Stammgruppe.",
     "medien": [],
@@ -217,7 +233,7 @@
      2,
      5
     ],
-    "lehrer": "Verteilt je Kind das Blatt „Wer summt da?“ und je Gruppe eine große Tabelle (siehe Notizen, Tafelbild).\nSagt: „A beginnt. Du zeigst dein Bild und erzählst. Die anderen dürfen zwei Fragen stellen. Dann tragt ihr gemeinsam Stichworte ein.“\nStellt je Buchstabe 4 Minuten ein.\nFragt an den Tischen: „Wer lebt ähnlich wie die Honigbiene, wer ganz anders?“",
+    "lehrer": "Verteilt je Gruppe eine große Tabelle. Das Blatt „Wer summt da?“ liegt vom Einstieg schon da.\nSagt: „A beginnt. Du zeigst dein Bild und erzählst. Die anderen dürfen zwei Fragen stellen. Dann tragt ihr gemeinsam Stichworte ein.“\nStellt je Buchstabe 5 Minuten ein.\nFragt an den Tischen: „Wer lebt ähnlich wie die Honigbiene, wer ganz anders?“",
     "kinder": "Legen die Karten erst verdeckt, dann beim Erzählen nur das Bild offen.\nErzählen der Reihe nach, fragen nach.\nTragen zu allen sechs Tieren ein: Biene ja oder nein, so lebt es, daran erkenne ich es. Wer nicht erzählt, schreibt; der Stift wandert.\nVergleichen: „Die Hummel hat auch einen Staat, aber nur für ein Jahr.“",
     "medien": [
      {
@@ -230,7 +246,12 @@
      },
      {
       "typ": "frei",
-      "name": "6 Tabellenblätter DIN A3"
+      "name": "6 Tabellen auf DIN A3"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tabellenvorlage"
      },
      {
       "typ": "werkz",
@@ -240,7 +261,7 @@
     ],
     "kommentar": "Jedes Kind wird gebraucht, weil nur es sein Tier kennt. Die gemeinsame Tabelle macht die Lebensweisen nebeneinander sichtbar.",
     "auftrag": [
-     "20 Minuten",
+     "20 Minuten, je Buchstabe 5",
      "Erzähle dein Tier, fragt nach und füllt die Tabelle.",
      "Stammgruppe zu viert",
      "Expertenkarte mit Bild",
@@ -315,6 +336,11 @@
      {
       "typ": "frei",
       "name": "Zettel aus dem Einstieg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lösungen für die Lehrkraft"
      }
     ],
     "kommentar": "Die fremde Gruppe ist eine echte Prüfung für die Hinweise. Am selben Bild wie im Einstieg sieht jedes Kind, was sich an seinem Urteil geändert hat.",
@@ -343,7 +369,7 @@
      4,
      5
     ],
-    "lehrer": "Fragt: „Was stand am Anfang auf deinem Zettel, was weißt du jetzt anders?“\nFragt: „Imkerinnen kümmern sich um Honigbienen. Reicht das, um Bienen zu helfen?“\nLässt Punkte auf die Zielscheibe kleben: „Ich kann an einem Merkmal erklären, ob ein Tier eine Biene ist.“",
+    "lehrer": "Fragt: „Was stand am Anfang auf deinem Zettel, was weißt du jetzt anders?“\nFragt: „Imkerinnen und Imker kümmern sich um Honigbienen. Reicht das, um Bienen zu helfen?“\nErgänzt: „Alle heimischen Wildbienen stehen unter besonderem Schutz. Man darf sie nicht fangen oder ihre Nester zerstören.“\nLässt Punkte auf die Zielscheibe kleben: „Ich kann an einem Merkmal erklären, ob ein Tier eine Biene ist.“",
     "kinder": "Vergleichen ihren Zettel, zum Beispiel „Ich dachte, die Hummel ist keine Biene.“\nAntworten: „Nein, die Sandbiene wohnt nicht im Bienenstock, sie braucht offenen Boden.“\nKleben einen Punkt.",
     "medien": [
      {
@@ -354,8 +380,8 @@
     "kommentar": "Die zweite Frage überträgt die Einsicht: Wer Bienen helfen will, muss an sehr verschiedene Lebensweisen denken."
    }
   ],
-  "material": "6 mal das Blatt „Expertenkarten“, zerschnitten: je 6 Karten A (Honigbiene und Erdhummel), B (Graue Sandbiene), C (Mauerbiene), D (Wespe und Schwebfliege); möglichst farbig\nJe Kind: Blatt „Wer summt da?“, Blatt „Wer bin ich?“, ein kleiner Zettel, Bleistift\nJe Stammgruppe: eine Tabelle auf DIN A3 (Vorlage im Tafelbild)\nBasis: Karte B oder C (ein Tier, kurze Sätze), ein Rätsel mit Satzanfängen\nErweitert: Karte A oder D (zwei Tiere), zwei Rätsel und Profi-Frage\nZielscheibe an der Tafel, 24 Klebepunkte, Timer, Gerät zum Großzeigen des Blatts\nVorher: Karten schneiden, Stammgruppen und Buchstaben festlegen",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Nicht alles Schwarz-Gelbe ist eine Biene, und Bienen leben sehr verschieden. Unterschieden wird an Körper und Lebensweise, nicht nur an der Farbe.\n– Die Bilder zeigen je eine Art. Andere Arten derselben Gruppe sehen anders aus, das bei Nachfragen offen sagen.\n\nTafelbild und Gruppentabelle\n– Überschrift: Wer summt da wirklich?\n– Spalten: Tier | Biene? | So lebt es | Daran erkenne ich es\n– Zeilen: Honigbiene, Erdhummel, Sandbiene, Mauerbiene, Wespe, Schwebfliege\n\nLösung der Tabelle\n– Honigbiene: ja | Staat über mehrere Jahre, Honig | braungrauer Pelz, geringelter Hinterleib\n– Erdhummel: ja | Staat für ein Jahr | pelzig, gelbe Streifen, helles Hinterende (Bild)\n– Sandbiene: ja | Nest im Boden | Pollen in Haarbürsten an den Hinterbeinen, grau (Bild)\n– Mauerbiene: ja | Nest in Ritzen und Stängeln, Mörtel | orangebrauner Hinterleib (Bild)\n– Wespe: nein | Staat, jagt Insekten | gelb-schwarz, vier Flügel\n– Schwebfliege: nein | frisst Pollen und Nektar | zwei Flügel, schwebt auf der Stelle\n– Einstiegsbild: 1 Wespe, 2 Erdhummel, 3 Schwebfliege, 4 Sandbiene, 5 Honigbiene, 6 Mauerbiene\n\nDifferenzierung\n– Basis: Karte B oder C, ein Tier, ein Rätsel mit Satzanfängen. In der Stammgruppe mit dem Finger am Bild erzählen.\n– Erweitert: Karte A oder D, zwei Tiere vergleichen, zwei Rätsel, Profi-Frage.\n– Sprache: Pollen, Nektar, Nest, Staat, Hinterleib und Flügel mit Skizze an die Tafel.\n– Mehr oder weniger Kinder: Überzählige arbeiten als Tandem mit einem Buchstaben. Bei 3er-Gruppen übernimmt ein Kind B und C.\n– Früher fertig beim Raten: ein drittes Rätsel zu einem Tier einer anderen Karte.\n\nSicherheit\n– Keine lebenden Bienen, Hummeln oder Wespen fangen oder mitbringen. Bilder genügen.\n– Vor Beobachtungen im Garten Allergien gegen Insektenstiche erfragen, Abstand halten.\n\nWenn die Zeit knapp wird\n– Nur einen Rätseltausch, jede Gruppe rät drei Rätsel.\n– Profi-Frage mündlich in der Auflösung stellen.",
+  "material": "Expertenkarten aus 6 Ausdrucken, zerschnitten: je 6 Karten A, B, C und D\nJe Kind: Blatt „Wer summt da?“, Blatt „Wer bin ich?“, 1 Zettel, Bleistift\nJe Stammgruppe: 1 Tabelle auf DIN A3\n24 Klebepunkte, Timer, Gerät zum Großzeigen des Blatts",
+  "notizen": "Plan B\n– Fehlen Kinder, arbeiten zwei Kinder als Tandem mit einem Buchstaben. In Dreiergruppen übernimmt ein Kind B und C.\n– Bei Zeitnot nur ein Rätseltausch mit drei Rätseln, die Profi-Frage mündlich.\nErwartete Ergebnisse\n– Bienen sind die Bilder 2, 4, 5 und 6. Die Tabelle steht auf der Lösungskarte.\n– Die Bilder zeigen je eine Art. Andere Arten derselben Gruppe sehen anders aus. Das bei Nachfragen offen sagen.\nSicherheit\n– Keine lebenden Bienen, Hummeln oder Wespen fangen oder mitbringen.\n– Vor Beobachtungen im Garten Allergien gegen Insektenstiche erfragen, Abstand halten.\nOrganisation\n– Früher fertig beim Raten: ein weiteres Rätsel zu einem Tier einer anderen Karte.\n– Vor der Bewegungspause die Karten liegen lassen, danach in die Stammgruppe mitnehmen.",
   "sachanalyse": "Bienen und ihre Lebensweise\n– In Deutschland kommen fast 600 Wildbienenarten vor. Sie unterscheiden sich im Aussehen, in der Vorliebe für Pflanzen und im Nistverhalten [[bfp 4]]\n– Honigbienen haben einen braungrauen Pelz und einen hell-dunkel geringelten Hinterleib und leben anders als die meisten Wildbienen in mehrjährigen Staaten [[bfp 4]]\n– Sandbienen graben ihre Nester in den Boden und tragen den Pollen in Haarbürsten an den Hinterbeinen [[bfp 4]]\n– Mauerbienen und Schneckenhausbienen nisten in vorhandenen Hohlräumen und bauen Brutzellen aus Lehm-, Sand- oder Pflanzenmörtel [[bfp 6]]\n– Hummeln gehören zu den Wildbienen, ihre Königinnen gründen einjährige Staaten [[bfp 7]]\n– Die Dunkle Erdhummel ist die häufigste Hummelart und auf keine Blüte spezialisiert [[bfp 7]]\nDoppelgänger\n– Gemeine und Deutsche Wespe leben in Staaten, ihr Stachel hat keinen Widerhaken [[bfp 8]]\n– Schwebfliegen haben als Zweiflügler nur zwei Flügel, Bienen und Wespen vier [[bfp 8]]\n– Einige Schwebfliegen ahmen Honigbienen, Hummeln oder Wespen nach und können im Flug auf der Stelle verharren [[bfp 8]]\nNest und Nachwuchs\n– Etwa drei Viertel der Wildbienenarten nisten im Boden und brauchen sonnige, wenig bewachsene Stellen [[bfp 17]]\n– Einzeln lebende Wildbienen legen in jede Brutzelle ein Pollenpaket und ein Ei und verschließen sie [[bfp 19]]",
   "lernvoraussetzungen": "Die Kinder haben Bienen, Hummeln und Wespen schon gesehen und benennen sie oft nach der Farbe. Sie lesen kurze Sachtexte selbstständig und kennen das Arbeiten in Gruppen; das Weitergeben des Gelesenen in eigenen Worten fällt einigen noch schwer.",
   "lv": {
@@ -421,7 +447,93 @@
    "Die Schülerinnen und Schüler können mit den Angaben aus der Expertenrunde mit drei zutreffenden Hinweisen ein „Wer bin ich?“-Rätsel schreiben.",
    "Die Schülerinnen und Schüler können an sechs Bildern mit einem Merkmal als Grund Bienen von Wespe und Schwebfliege unterscheiden.",
    "Die Schülerinnen und Schüler können am Vergleich der Gruppentabelle an zwei Beispielen beschreiben, dass viele Wildbienen ganz anders leben als die Honigbiene."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gartenberatung für drei Bienen",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    5
+   ],
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Beratungsauftrag"
+    },
+    {
+     "typ": "frei",
+     "name": "die ausgefüllten Gruppentabellen"
+    }
+   ],
+   "lehrer": "Liest den Auftrag vor: „In einem Garten gibt es viele Blumen, kurzen dichten Rasen und glatte neue Mauern. Was fehlt der Sandbiene, was der Mauerbiene, was der Erdhummel?“\nSammelt je Tier einen Vorschlag und fragt: „Woher aus eurer Tabelle wisst ihr das?“",
+   "kinder": "Suchen in der Spalte „So lebt es“ die Wohnplätze.\nSchlagen vor: „Eine offene Stelle mit Sand für die Sandbiene, hohle Stängel für die Mauerbiene, eine ungestörte Ecke für die Hummel.“",
+   "kommentar": "Lohnt sich, wenn die Rätselrunde früh endet. Die Kinder wenden die Lebensweisen an und merken, dass Blumen allein nicht für jede Biene reichen."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tabellenvorlage",
+    "art": "text",
+    "text": "Wer summt da wirklich?\n\nTier          Biene?    So lebt es          Daran erkenne ich es\nHonigbiene\nErdhummel\nSandbiene\nMauerbiene\nWespe\nSchwebfliege"
+   },
+   {
+    "id": "k2",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Honigbiene: ja. Staat über mehrere Jahre, macht Honig. Braungrauer Pelz, geringelter Hinterleib.\nErdhummel: ja. Staat für ein Jahr. Pelzig, gelbe Streifen, helles Hinterende.\nSandbiene: ja. Nest im Boden. Haarbürsten an den Hinterbeinen, grau.\nMauerbiene: ja. Nest in Ritzen und Stängeln, Wände aus Mörtel. Orangebrauner Hinterleib.\nWespe: nein. Staat, jagt auch Insekten. Gelb und schwarz, vier Flügel.\nSchwebfliege: nein. Eine Fliege, frisst Pollen und Nektar. Nur zwei Flügel, schwebt auf der Stelle.\n\nEinstiegsbild: 1 Wespe, 2 Erdhummel, 3 Schwebfliege, 4 Sandbiene, 5 Honigbiene, 6 Mauerbiene.\nBienen sind 2, 4, 5 und 6."
+   },
+   {
+    "id": "k3",
+    "name": "Beratungsauftrag",
+    "art": "text",
+    "text": "In einem Garten gibt es viele Blumen, kurzen dichten Rasen und glatte neue Mauern.\nWas fehlt der Sandbiene?\nWas fehlt der Mauerbiene?\nWas braucht die Erdhummel?"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Expertenkarten 6-mal möglichst farbig drucken und in die Karten A, B, C und D schneiden",
+    "tage": 2
+   },
+   {
+    "t": "6 Stammgruppen und je Kind einen Buchstaben festlegen, Plätze für die Expertengruppen planen",
+    "tage": 1
+   },
+   {
+    "t": "6 Tabellen auf DIN A3 nach der Vorlage zeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Blätter „Wer summt da?“ und „Wer bin ich?“ für 24 Kinder drucken",
+    "tage": 1
+   },
+   {
+    "t": "Zielscheibe an die Tafel zeichnen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Sechs Blütengäste stehen für eine Ordnung, die für viele Tiergruppen gilt: Das auffällige Merkmal Farbe täuscht, erst Körperbau und Lebensweise entscheiden. Wer Schwebfliege und Wespe trennen kann, hat gelernt, ein Tier nicht nach dem ersten Eindruck zu benennen.",
+   "gegenwart": "Viertklässler erleben Wespen am Pausenbrot und Hummeln auf dem Schulweg. Oft heißt alles Gestreifte „Biene“ oder „Wespe“, und die Reaktion reicht von Wegschlagen bis Weglaufen. Die Unterscheidung verändert, wie ruhig man diesen Tieren begegnet.",
+   "zukunft": "Merkmale sammeln, vergleichen und zum Bestimmen nutzen ist die Grundlage für Bestimmungsschlüssel und für den Biologieunterricht. Die Einsicht in verschiedene Lebensweisen trägt später Entscheidungen über Nisthilfen und Gartenpflege.",
+   "struktur": "Körperbau, Nahrung und Wohnweise gehören bei jedem Tier zusammen. Bienen leben von Pollen und Nektar, aber im mehrjährigen Staat, im einjährigen Staat oder in einzeln gebauten Nestern. Doppelgänger teilen die Farbe, nicht den Bau.",
+   "zugang": "Die Abstimmung über sechs namenlose Bilder bringt Kinder dazu, sich festzulegen. Dass die Klasse sich uneinig ist, macht die Frage „Wer summt da wirklich?“ zu ihrer eigenen. Die Bilder bleiben bis zum Ende dieselben.",
+   "bildung": "Bildungsinhalt ist die Vielfalt hinter einem Alltagsnamen. Die Kinder erfahren, dass „die Biene“ aus sehr verschiedenen Tieren besteht, die Unterschiedliches brauchen, und dass man sich selbst beim genauen Hinsehen korrigieren kann.",
+   "reduktion": "Von fast 600 Wildbienenarten in Deutschland werden drei gezeigt, dazu Honigbiene, Wespe und Schwebfliege. Kuckucksbienen, Körpergliederung und Artnamen anderer Gruppen bleiben weg. „Die Wespe“ und „die Schwebfliege“ stehen vereinfachend für je eine Art; das wird auf Nachfrage gesagt, weil viele Wespen allein leben und nicht gelb-schwarz sind.",
+   "lernaufgabe": "„Schreibe zu deinem Tier drei Hinweise, mit denen die Nachbargruppe es erraten kann.“ Dafür muss das Kind entscheiden, welches Merkmal nur auf sein Tier passt. Die fremde Gruppe prüft diese Entscheidung sofort.",
+   "methodik": "Das Gruppenpuzzle gibt jedem Kind ein Tier, das nur es erklären kann, deshalb wird zugehört. Ein Lehrervortrag über sechs Tiere hätte keine solche Abhängigkeit. Die gemeinsame Tabelle legt die Lebensweisen nebeneinander, und die Rätsel folgen erst danach, weil gute Hinweise den Vergleich voraussetzen.",
+   "diff": "Alle werden Fachleute, erzählen und schreiben ein Rätsel. Basis hat Karte B oder C mit einem Tier und vier Sätzen. Erweitert hat Karte A oder D mit zwei Tieren, schreibt zwei Rätsel und bekommt die Profi-Frage. Die Buchstaben verteilt die Lehrkraft vorab nach der Lesestärke.",
+   "schwierig": "Expertinnen lesen ihre Karte vor, statt zu erzählen: Die Karte umdrehen, nur das Bild bleibt offen. Die Hummel wird nicht als Biene angenommen: auf die Karte A und das Wort Wildbiene verweisen. Rätselhinweise wie „Ich habe Flügel“ passen auf alle: Die Gruppe fragt, auf wie viele Tiere der Satz zutrifft.",
+   "momente": "In der Expertengruppe zeigt das Kind am Bild, was es liest, oder spricht nur Sätze nach. Beim Eintragen der Tabelle fällt auf, ob es Unterschiede im Wohnen selbst anspricht. Am Einstiegsbild zeigt die Begründung bei Nummer 1 und 3, ob es über die Farbe hinausgeht."
+  }
  },
  "blaetter": [
   {
@@ -477,7 +589,7 @@
     },
     {
      "titel": "Karte B: Graue Sandbiene (★)",
-     "text": "– Ich bin eine Wildbiene.\n– Ich grabe mein Nest in den Boden.\n– Ich wohne allein. Oft liegen viele Nester nah beieinander.\n– Sandbienen tragen den Pollen in Haarbürsten an den Hinterbeinen.",
+     "text": "– Ich bin eine Wildbiene.\n– Ich grabe mein Nest in den Boden.\n– Ich baue mein Nest allein. Manchmal liegen Nester nah beieinander.\n– Ich trage den Pollen in Haarbürsten an den Hinterbeinen.",
      "stil": "rahmen",
      "align": "links",
      "typ": "kasten"
@@ -546,68 +658,47 @@
    },
    "bs": [
     {
-     "text": "**Welche sind Bienen?** Trage am Ende Namen und ja oder nein ein.",
+     "typ": "bildergeschichte",
+     "anw": "Welche sind Bienen? Schau dir die sechs Tiere an.",
+     "modus": "schreiben",
+     "anzahl": 6,
+     "sp": 3,
+     "zl": 0,
+     "ueber": false,
+     "bilder": [
+      {
+       "src": "bilder/schulgarten/fibel/wespe.webp",
+       "ratio": 0.72
+      },
+      {
+       "src": "bilder/schulgarten/fibel/erdhummel.webp",
+       "ratio": 0.72
+      },
+      {
+       "src": "bilder/schulgarten/fibel/schwebfliege.webp",
+       "ratio": 0.72
+      },
+      {
+       "src": "bilder/schulgarten/fibel/graue-sandbiene.webp",
+       "ratio": 0.72
+      },
+      {
+       "src": "bilder/sachunterricht/landwirtschaft/honigbiene.webp",
+       "ratio": 0.72
+      },
+      {
+       "src": "bilder/schulgarten/fibel/gehoernte-mauerbiene.webp",
+       "ratio": 0.72
+      }
+     ],
+     "wortspeicher": ""
+    },
+    {
+     "typ": "text",
+     "text": "Trage am Ende zu jeder Bildnummer den Namen und **ja** oder **nein** ein.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
-    },
-    {
-     "src": "bilder/schulgarten/fibel/wespe.webp",
-     "ratio": 0.72,
-     "breite": 28,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "Bild 1",
-     "typ": "bild"
-    },
-    {
-     "src": "bilder/schulgarten/fibel/erdhummel.webp",
-     "ratio": 0.72,
-     "breite": 28,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "Bild 2",
-     "typ": "bild"
-    },
-    {
-     "src": "bilder/schulgarten/fibel/schwebfliege.webp",
-     "ratio": 0.72,
-     "breite": 28,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "Bild 3",
-     "typ": "bild"
-    },
-    {
-     "typ": "umbruch"
-    },
-    {
-     "src": "bilder/schulgarten/fibel/graue-sandbiene.webp",
-     "ratio": 0.72,
-     "breite": 28,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "Bild 4",
-     "typ": "bild"
-    },
-    {
-     "src": "bilder/sachunterricht/landwirtschaft/honigbiene.webp",
-     "ratio": 0.72,
-     "breite": 28,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "Bild 5",
-     "typ": "bild"
-    },
-    {
-     "src": "bilder/schulgarten/fibel/gehoernte-mauerbiene.webp",
-     "ratio": 0.72,
-     "breite": 28,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "Bild 6",
-     "typ": "bild"
+     "zeilenNr": false
     },
     {
      "zellen": [
@@ -650,7 +741,7 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "zh": 9,
+     "zh": 10,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",

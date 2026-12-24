@@ -132,7 +132,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "ohne Material"
+      "name": "ohne Material, nur Stimme und Hände"
      }
     ],
     "kommentar": "Das Spüren am Kehlkopf gibt den Lauten etwas Greifbares, bevor sie in Wörtern stecken.",
@@ -194,7 +194,7 @@
      {
       "typ": "karten",
       "ref": "k3",
-      "name": "Schilder für die Wäscheleinen"
+      "name": "Lok und Wagen"
      },
      {
       "typ": "karten",
@@ -251,15 +251,11 @@
      {
       "typ": "karten",
       "ref": "k3",
-      "name": "Schilder für die Wäscheleinen"
+      "name": "Schilder"
      },
      {
       "typ": "frei",
       "name": "3 Leinen, Wäscheklammern, 1 Korb"
-     },
-     {
-      "typ": "frei",
-      "name": "gelbe und grüne Klammern (Erweitert)"
      }
     ],
     "kommentar": "Das Vorsprechen für ein anderes Paar ist die Kontrolle: Wer das Wort hört, prüft die Stelle mit.",
@@ -304,15 +300,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "ohne Material"
+      "name": "ohne Material, nur Stimme und Hände"
      }
     ],
     "kommentar": "Die verschiedene Aussprache wird benannt, damit niemand sein Sprechen für falsch hält. Die drei Wörter zeigen, was jedes Kind mitnimmt.",
     "kommentarAp": "Die Stunde endet bei etwas, das alle können: hinhören."
    }
   ],
-  "material": "3 Leinen oder Schnüre, etwa 40 Wäscheklammern, davon je 8 gelbe und grüne\n1 Korb für die Karten ohne s",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ich höre, ob ein s vorn, in der Mitte oder hinten steckt. Summen und Zischen ist die Zugabe.\n– Buchstaben s, ss, ß und Rechtschreibregeln kommen nicht vor.\nAussprache\n– Sprich selbst deutlich: summend am Anfang und in der Mitte, zischend am Ende.\n– Manche Kinder summen nie. Sie machen bei der Stelle mit, nicht beim Unterschied.\nDifferenzierung\n– Basis: Ob und wo vorn oder hinten.\n– Erweitert: Mitte, Summen oder Zischen mit Klammer, eigene Wörter.\nHinweise\n– „Nest“ und „Kiste“ haben das s in der Mitte und zischen. Das ist eine gute Entdeckung.\n– Nimm keine Wörter mit sp, st am Anfang oder mit z: Dort klingt es anders.\nPlan B\n– Ist kein Platz für drei Leinen, liegen drei Tücher mit den Schildern auf dem Boden.\nFrühe Paare\n– Holen zwei neue Karten oder suchen Dinge im Raum mit s.\nWenn die Zeit knapp wird\n– Jedes Paar hängt nur eine Karte, das Vorsprechen bleibt.",
+  "material": "3 Leinen oder Schnüre, 1 Korb für die Karten ohne s\netwa 40 Wäscheklammern, davon je 8 gelbe und 8 grüne",
+  "notizen": "Kern ist die Stelle des s. Summen und Zischen ist die Zugabe. Buchstaben und Rechtschreibung kommen nicht vor.\n\nErwartete Ergebnisse\n– Vorn: Salat, Sofa, Sonne. Hinten: Haus, Maus, Glas. Mitte: Dose, Vase, Mäuse, Nest, Kiste. Kein s: Ball, Baum.\n– Nest und Kiste: s in der Mitte, es zischt.\n\nAussprache\n– Sprich selbst deutlich: summend am Anfang und zwischen Selbstlauten, zischend am Ende und in Nest und Kiste.\n– Manche Kinder summen nie. Sie machen bei der Stelle mit, nicht beim Unterschied.\n– Keine Wörter mit sp oder st am Anfang, mit sch oder z.\n\nPlan B\n– Kein Platz für Leinen: drei Tücher mit den Schildern auf den Boden legen.\n\nWenn die Zeit knapp wird\n– Jedes Paar hängt nur eine Karte, das Vorsprechen bleibt.",
   "sachanalyse": "Summen und Zischen\n– Stimmhafte Laute spürt man als Vibration am Kehlkopf [[hgr 54]]\n– Beim Flüstern verschwindet die Stimmhaftigkeit bei allen Mitlauten [[hgr 54]]\n– Kinder prüfen spielerisch mit Bienen-s und Schlangen-s, ob sie den Unterschied hören [[betzdroll20 70]]\n– Hörbeispiele machen auf die beiden s-Laute aufmerksam [[betzdroll20 70–71]]\nNicht überall gleich\n– Nicht alle Sprechenden kennen ein stimmhaftes s [[betzdroll20 67, 70]]\n– Am Wortanfang ist das s in der Mitte und im Norden fast immer stimmhaft oder weich, südlich überwiegt stimmlos [[aadgsanl]]\n– Am Ende eines Wortes wird das s stimmlos gesprochen, auch wenn es in der Mehrzahl summt [[hgr 53]]\n– Ob ein einzelnes Kind die beiden Laute unterscheidet, muss man prüfen [[bwrsr]] [[betzdroll20 70]]",
   "lernvoraussetzungen": "Die Kinder kennen erste Laute und Anlaute und können ein Wort gedehnt nachsprechen. Lesen und Schreiben sind nicht nötig. Arbeit zu zweit und ein Lauf zu Ecken sind eingeübt.",
   "lv": {
@@ -513,7 +509,47 @@
     "art": "text",
     "text": "Wo steckt das s?\n\n(Lok)          (Wagen)          (letzter Wagen)\nvorn          mitten          hinten\nSonne          Dose          Maus\n\nBiene: summt          Schlange: zischt"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rätselzug rückwärts",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Macht vor: fasst sich an die Füße und sagt: „Ich denke an ein Tier. Das s ist hinten.“ (Maus)\nLegt die Bildkarten offen in die Mitte: „Jetzt ihr: Eins zeigt Kopf, Bauch oder Füße, das andere sucht eine passende Karte.“\nHört zu und lässt das Wort noch einmal gedehnt sprechen.",
+   "kinder": "Ein Kind zeigt einen Körperort, das Partnerkind sucht eine Karte und spricht das Wort.\nPrüfen gemeinsam: „Haus, das s ist bei den Füßen.“\nTauschen nach jeder Karte.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Bildkarten Basis"
+    },
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Bildkarten Erweitert"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Leinen früh voll sind. Hier muss das Kind zu einer Stelle ein Wort finden, also mehrere Wörter innerlich abhören, statt nur eines zu prüfen."
+  },
+  "dida": {
+   "exemplar": "Am s lässt sich üben, was für jeden Laut gilt: Er steckt an einer bestimmten Stelle im Wort, und man findet sie durch genaues Sprechen und Hören. Weil das s zudem auf zwei Arten klingen kann, lohnt das Hinhören hier doppelt.",
+   "gegenwart": "Die Kinder sprechen Wörter mit s den ganzen Tag, ohne auf die Stelle zu achten. Beim ersten lautierenden Schreiben stehen sie genau vor dieser Frage. Manche hören zu Hause ein anderes s als in der Schule.",
+   "zukunft": "Wer Laute im Wort orten kann, schreibt lauttreu vollständiger. Auf das Unterscheiden von Summen und Zischen greifen die Kinder in Klasse 3 zurück, wenn s, ss und ß dazukommen.",
+   "struktur": "Ein Wort ist eine Folge von Lauten mit Anfang, Mitte und Ende. Dasselbe s kann an jeder dieser Stellen stehen. Am Ende zischt es immer, am Anfang und in der Mitte kann es je nach Wort und Sprecher summen. Die Stelle ist fest, der Klang nicht überall.",
+   "zugang": "Biene und Schlange geben den zwei Klängen Namen, die ein Erstklässler sofort nachmachen kann. Die Hand am Hals macht den Unterschied fühlbar. Kopf, Bauch und Füße machen aus vorn, Mitte und hinten Orte am eigenen Körper.",
+   "reduktion": "Buchstaben, stimmhaft als Begriff und jede Regel bleiben weg. Die Stelle wird auf drei Orte vereinfacht, auch wenn ein Wort mehr Laute hat. Das ist richtig, weil jeder Laut entweder am Anfang, am Ende oder dazwischen steht.",
+   "methodik": "Erst wird das s allein erlebt, dann im Wort gehört, dann seine Stelle gesucht. So muss kein Kind zwei neue Dinge zugleich leisten. Antworten mit dem Körper zeigen allen gleichzeitig, wer hört und wer abschaut. An den Leinen ersetzt das Vorsprechen vor einem zweiten Paar das Lesen einer Lösung.",
+   "diff": "Alle spüren, hören und hängen Karten auf. Basis zeigt nur, ob ein s da ist und ob es vorn oder hinten steckt. Erweitert bestimmt die Mitte, unterscheidet Summen und Zischen mit den Klammern und nennt eigene Wörter. Die Lehrkraft teilt nach dem Körperzug ein: Wer dort bei Maus und Sonne sicher war, bekommt Karten mit der Mitte.",
+   "schwierig": "Kinder zeigen nach den anderen: die Augen schließen lassen und das Wort noch einmal sprechen. Beim Zerdehnen wandert das s: das Wort erst normal, dann gedehnt sprechen. Ein Kind sagt, ein anderes spreche das Wort falsch: klarstellen, dass beide Klänge vorkommen."
+  }
  },
  "blaetter": []
 }

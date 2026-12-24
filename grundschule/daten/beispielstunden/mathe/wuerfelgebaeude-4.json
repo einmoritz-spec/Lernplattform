@@ -133,21 +133,22 @@
     "tz": [
      1
     ],
-    "lehrer": "Das große Gebäude steht in der Mitte, um es herum sitzen vier Stofftiere: Katze vorne, Hund gegenüber, Bär rechts, Hase links.\nWartet. Sagt dann: „Ein Tier erzählt: Ich sehe links einen Turm aus zwei Würfeln und rechts einen aus drei.“\nFragt: „Wer war das? Geh hin und schau wie das Tier.“\nLegt ein zweites Rätsel nach: „Ich sehe drei Türme: 3, 2, 1 von links.“",
+    "lehrer": "Das große Gebäude steht in der Mitte, um es herum sitzen vier Stofftiere: Katze vorne, Hund gegenüber, Bär rechts, Hase links.\nWartet. Sagt dann: „Ein Tier erzählt: Ich sehe links einen Turm aus zwei Würfeln und rechts einen aus drei.“\nFragt: „Wer war das? Geh hin und schau wie das Tier.“\nLegt ein zweites Rätsel nach: „Ich sehe drei Türme: 3, 2, 1 von links.“\nSagt das Ziel: „Heute findet ihr heraus, wie ein Haus von jeder Seite aussieht.“",
     "kinder": "Betrachten das Gebäude.\nRaten erst vom Platz aus, dann geht ein Kind in die Hocke hinter das Tier und prüft.\nSagen: „Das war der Hund.“ Beim zweiten: „Der Hase.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "7 große Würfel zum Gebäude"
-     },
-     {
-      "typ": "frei",
-      "name": "4 Stofftiere"
+      "name": "7 große Würfel, 4 Stofftiere"
      },
      {
       "typ": "karten",
       "ref": "k1",
       "name": "Bauanleitung für die Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen der Ansichtskarten"
      }
     ],
     "kommentar": "Das falsche Raten vom eigenen Platz aus zeigt, dass der Standort das Bild bestimmt. Erst in der Hocke wird es überprüfbar."
@@ -167,20 +168,21 @@
      1,
      4
     ],
-    "lehrer": "Baut das große Gebäude auf einem mittleren Tisch auf. Gibt jeder Gruppe ein kleines Gebäude auf einem drehbaren Pappteller und die vier kleinen Karten E bis H.\nZeigt: „Kinn auf Tischhöhe. So sieht man nur eine Seite.“\nSchickt die Gruppen nacheinander für zwei Minuten an das große Gebäude mit den Karten A bis D.\nFragt: „Welche zwei Karten sehen sich ähnlich? Was ist anders?“",
-    "kinder": "Stellen jede Karte aufrecht an die passende Seite.\nPrüfen in der Hocke und tauschen falsche Karten.\nVergleichen vorn und hinten und sagen: „Der hohe Turm ist einmal links und einmal rechts.“",
+    "lehrer": "Gibt jeder Gruppe das kleine Gebäude auf einem drehbaren Pappteller und die Karten E bis H.\nZeigt: „Kinn auf Tischhöhe. So sieht man nur eine Seite.“\nRuft fertige Gruppen nacheinander an das große Gebäude mit den Karten A bis D.\nFragt: „Welche zwei Karten sehen sich ähnlich? Was ist anders?“",
+    "kinder": "Stellen jede Karte aufrecht an die passende Seite.\nPrüfen in der Hocke und tauschen falsche Karten.\nVergleichen vorne und hinten: „Der hohe Turm ist einmal links und einmal rechts.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "je Gruppe 5 Würfel, 1 Pappteller, 4 Büroklammern als Kartenhalter"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen der Ansichtskarten"
      },
      {
       "typ": "frei",
-      "name": "das große Gebäude"
+      "name": "je Gruppe 5 Würfel, 1 Pappteller, 4 Büroklammern; das große Gebäude"
      }
     ],
     "kommentar": "Aufrecht gestellte Karten müssen nicht im Kopf aufgerichtet werden [[pkcksei 3]]. Das kleine Gebäude lässt sich drehen, das große verlangt den Standortwechsel.",
@@ -196,11 +198,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Ordnet die Karten E bis H dem kleinen Gebäude auf dem Pappteller zu und dreht es dabei."
+      "t": "Ordnen die Karten E bis H dem kleinen Gebäude auf dem Pappteller zu und drehen es dabei."
      },
      {
       "n": "Erweitert",
-      "t": "Legt an das große Gebäude zuerst A bis D und sagt die Ansicht von hinten voraus, ohne aufzustehen."
+      "t": "Nach E bis H an das große Gebäude: Jedes Kind sagt vor dem Hinsehen voraus, wie seine Seite aussieht, und stellt dann A bis D an."
      }
     ]
    },
@@ -217,7 +219,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Sagt: „Baue aus 5 Würfeln dein Haus, mindestens ein Turm ist höher als 1. Male, wie es von zwei Seiten aussieht.“\nZeigt am Beispiel: Die dicke Linie ist der Tisch, gemalt wird von unten nach oben.\nGeht herum und lässt in die Hocke gehen: „Zähle: Wie hoch ist der linke Turm?“\nLässt die Kinder auf die Rückseite schreiben, von wo sie gemalt haben.",
+    "lehrer": "Sagt: „Baue aus 5 Würfeln dein Haus, mindestens ein Turm ist höher als 1, höchstens 4 Würfel hoch und 4 breit. Male, wie es von zwei Seiten aussieht.“\nZeigt am Beispiel: Die dicke Linie ist der Tisch, gemalt wird von unten nach oben.\nGeht herum und lässt in die Hocke gehen: „Zähle: Wie hoch ist der linke Turm?“\nLässt die Kinder auf die Rückseite schreiben, von wo sie gemalt haben.",
     "kinder": "Bauen ein Gebäude und lassen es stehen.\nGehen in die Hocke, malen zwei Ansichten aus und schneiden die zwei Raster auseinander.\nNotieren hinten einen Buchstaben: V (vorne), H (hinten), L (links), R (rechts).",
     "medien": [
      {
@@ -325,8 +327,8 @@
     "kommentar": "Die Handzeichen zeigen in Sekunden, wer das Vertauschen übertragen kann."
    }
   ],
-  "material": "7 große Würfel (Kante etwa 10 cm) für das große Gebäude, sonst 7 Kartons gleicher Größe\nKatze, Hund, Bär, Hase als Stofftiere oder Bildkarten\nJe Gruppe (6 Gruppen): 25 Würfel (5 für das kleine Gebäude, 20 für die eigenen Häuser), 1 Pappteller, 8 Büroklammern, Schere, blaue Stifte\n1 Handspiegel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Dasselbe Gebäude sieht von jeder Seite anders aus. Von gegenüber ist links und rechts vertauscht.\n– Kein Bauplan mit Zahlen und keine Ansicht von oben.\nLösungen der Karten\n– Großes Gebäude: C vorne (Katze), A hinten (Hund), B rechts (Bär), D links (Hase).\n– Kleines Gebäude: F vorne, H hinten, G rechts, E links.\nDifferenzierung\n– Basis: kleines Gebäude, drehbare Unterlage, vorne und eine Seite malen.\n– Erweitert: Rückansicht vorhersagen und vorne und hinten malen.\nSchnelle Kinder\n– Malen die dritte Seite auf die Rückseite eines Rasters und lassen raten.\nWenn die Zeit knapp wird\n– Rätseltisch entfällt, die eigenen Bilder werden in der Reflexion an zwei Häusern zugeordnet.",
+  "material": "7 große Würfel (Kante etwa 10 cm) oder 7 gleiche Kartons\nKatze, Hund, Bär, Hase als Stofftiere oder Bildkarten\nJe Gruppe (6 Gruppen): 25 Würfel (5 für das kleine Gebäude, 20 für die eigenen Häuser), 1 Pappteller, 8 Büroklammern, 4 Scheren, blaue Stifte\n1 Handspiegel",
+  "notizen": "Plan B\n– Kein großes Gebäude: Alle Gruppen arbeiten mit dem kleinen und wechseln die Plätze um den Tisch.\n– Zeitnot: Der Rätseltisch entfällt, zwei Häuser werden in der Reflexion zugeordnet.\n– Wer früh fertig ist, malt die dritte Seite auf die Rückseite eines Rasters und lässt raten.\nErwartete Ergebnisse\n– Vorne und hinten werden anfangs oft für gleich gehalten.\n– Bei den eigenen Häusern werden hintere Würfel manchmal mitgemalt, obwohl sie verdeckt sind.\n– Am Ende zeigen die meisten das Vertauschen mit den Händen.\nSicherheit\n– Scheren geschlossen weitergeben. Beim Hocken niemanden anstoßen.\nOrganisation\n– Die Tiere stehen fest, die Kinder wandern.",
   "sachanalyse": "Seitenansichten\n– Gegenüberliegende Seitenansichten sind spiegelverkehrt [[pkcksei 2]]\n– Liegt eine Ansichtskarte flach, muss sie in Gedanken erst aufgerichtet werden, deshalb stellt man sie auf [[pkcksei 3]]\n– Je nach Gebäude verraten die Seitenansichten den Aufbau nicht eindeutig [[pkcksei 6]]\nZugänge für Kinder\n– Kinder können vier Seiten erkunden, indem sie an je einer Tischseite das Kinn auf den Tisch legen [[pkcksei 3–4]]\n– Ein drehbarer Untergrund und der Vergleich gegenüberliegender Ansichten helfen beim Zuordnen [[pkcksei 3–4]]\n– Einfachere Gebäude und bloßes Zuordnen am fertigen Bau erleichtern den Einstieg [[pkcksei 2–3]]\nRaum und Standort\n– Durch Handeln und gedankliches Handeln setzen Kinder verschiedene Darstellungen wie Ansichten und Objekte in Beziehung [[pkcwro]]",
   "lernvoraussetzungen": "Die Kinder können mit Würfeln nach eigener Idee bauen, links und rechts am eigenen Körper zeigen und Kästchen ausmalen.",
   "lv": {
@@ -414,6 +416,12 @@
     "name": "Satzanfänge und Tafelbild",
     "art": "text",
     "text": "Das Bild gehört nach …, weil …\nVon gegenüber ist … links und … rechts.\nTafelbild: Katze (vorne) 3 2     Hund (gegenüber) 2 3     wie im Spiegel"
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen der Ansichtskarten",
+    "art": "text",
+    "text": "Großes Gebäude: C vorne (Katze), A hinten (Hund), B rechts (Bär), D links (Hase).\nKleines Gebäude: F vorne, H hinten, G rechts, E links.\nExit-Frage: Von vorne 1, 3 heißt von gegenüber 3, 1.\nReserve: Nach einer Vierteldrehung sieht jedes Kind das Bild, das vorher sein Nachbar gesehen hat. Nach einer halben Drehung das Bild von gegenüber."
    }
   ],
   "ziele": [
@@ -421,7 +429,41 @@
    "Der Schüler kann zum eigenen Gebäude aus fünf Würfeln Kästchen für Kästchen zwei Ansichten malen.",
    "Der Schüler kann beim Rätsel des Nachbarpaars mit „links“, „rechts“, „hoch“ begründen, von welcher Seite eine Ansicht gemalt wurde.",
    "Der Schüler kann beim Vergleich von zwei gegenüberliegenden Ansichten an einem Beispiel beschreiben, dass links und rechts vertauscht sind."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Teller dreht sich",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Sagt: „Gleich dreht ein Kind den Teller um eine Ecke weiter. Alle anderen machen die Augen zu.“\nFragt nach dem Drehen: „Welche Karte passt jetzt zu deinem Platz? Zeig sie, bevor du in die Hocke gehst.“",
+   "kinder": "Drehen reihum, zeigen vom Platz aus auf eine Karte und prüfen dann in der Hocke.\nSagen: „Jetzt sehe ich, was vorher mein Nachbar gesehen hat.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe das kleine Gebäude auf dem Pappteller, Karten E bis H"
+    }
+   ],
+   "kommentar": "Lohnt sich für Gruppen, die alle Karten richtig stehen haben. Nun bewegt sich das Haus statt der Betrachter, und die Kinder müssen die neue Ansicht vor dem Hinsehen bestimmen."
+  },
+  "dida": {
+   "exemplar": "Dasselbe Haus und vier verschiedene Bilder: Daran lernen die Kinder, dass ein Bild immer von einem Standort aus entsteht. Das gilt für Fotos, Zeichnungen und Beschreibungen. Wer das weiß, fragt nach dem Standort, bevor er widerspricht.",
+   "gegenwart": "Zweitklässler streiten darum, wo links ist, wenn sie sich gegenübersitzen, und sehen Spielsachen auf Fotos oft nur von einer Seite. Beim Verstecken erleben sie, dass man hinter etwas Höherem nicht zu sehen ist.",
+   "zukunft": "Ansichten von vorne und von der Seite sind die Vorstufe von Bauplänen, technischen Zeichnungen und dem Lesen von Plänen. Das Vertauschen beim Gegenüber kehrt in der Spiegelsymmetrie wieder.",
+   "struktur": "Von jeder Seite sieht man je Säulenreihe nur den höchsten Turm. Gegenüberliegende Ansichten zeigen dieselben Höhen in umgekehrter Reihenfolge. Die Lage des Betrachters bestimmt, was links und rechts ist.",
+   "zugang": "Die Stofftiere geben dem Standort ein Gesicht: Was sieht der Hund? Das falsche Raten vom eigenen Platz aus macht neugierig auf die Hocke. Die Kinder prüfen mit den eigenen Augen und brauchen dafür kein Urteil der Lehrkraft.",
+   "reduktion": "Betrachtet werden nur die vier Seitenansichten, nicht die Ansicht von oben. Zahlenbaupläne und Schrägbilder bleiben weg. „Spiegelverkehrt“ wird als „vertauscht“ gesagt; das trifft zu, solange man genau gegenüber steht.",
+   "methodik": "Zuerst wird nur zugeordnet, dann selbst gemalt: Beim Zuordnen ist die Vorgabe da, beim Malen muss das Kind die Ansicht erzeugen. Die Karten stehen aufrecht, weil eine liegende Karte zusätzlich in Gedanken aufgerichtet werden müsste. Die eigenen Bilder werden zum Rätsel für andere, so entsteht ein Grund zum Begründen.",
+   "diff": "Alle ordnen Ansichten zu und malen zwei eigene. Basis bleibt beim kleinen Gebäude, das gedreht werden darf, und malt vorne und eine Seite. Erweitert sagt Ansichten voraus und malt vorne und hinten. Die Lehrkraft entscheidet beim Zuordnen: Wer Karten nur nach der Höhe des höchsten Turms hinstellt, bleibt beim drehbaren Gebäude.",
+   "schwierig": "Kinder schauen von oben statt aus der Hocke: Das Kinn auf den Tischrand legen lassen. Verdeckte Würfel werden mitgemalt: Nur malen, was man sieht, und von der Seite zählen. Beim Gegenüber bleibt links gleich links: Zwei Kinder setzen sich gegenüber und zeigen den hohen Turm mit dem Arm."
+  }
  },
  "blaetter": [
   {
@@ -440,16 +482,12 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='184' viewBox='0 0 180 46' font-family='Arial, sans-serif'%3E%3Cpath d='M0 1h44v44h-44zM45.3 1h44v44h-44zM90.6 1h44v44h-44zM135.9 1h44v44h-44z' fill='none' stroke='%23888' stroke-width='.35' stroke-dasharray='2'/%3E%3Cpath d='M13 30h9v9h-9zM13 21h9v9h-9zM22 30h9v9h-9zM22 21h9v9h-9zM22 12h9v9h-9zM53.8 30h9v9h-9zM62.8 30h9v9h-9zM62.8 21h9v9h-9zM71.8 30h9v9h-9zM71.8 21h9v9h-9zM71.8 12h9v9h-9zM103.6 30h9v9h-9zM103.6 21h9v9h-9zM103.6 12h9v9h-9zM112.6 30h9v9h-9zM112.6 21h9v9h-9zM144.4 30h9v9h-9zM144.4 21h9v9h-9zM144.4 12h9v9h-9zM153.4 30h9v9h-9zM153.4 21h9v9h-9zM162.4 30h9v9h-9z' fill='%239ec1ea' stroke='%23222' stroke-width='.45'/%3E%3Cpath d='M5 39h34M50.3 39h34M95.6 39h34M140.9 39h34' stroke='%23222'/%3E%3Ctext x='3' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EA%3C/text%3E%3Ctext x='48.3' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EB%3C/text%3E%3Ctext x='93.6' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EC%3C/text%3E%3Ctext x='138.9' y='8' font-size='6' text-anchor='start' font-weight='bold'%3ED%3C/text%3E%3C/svg%3E",
-     "ratio": 0.2556,
-     "breite": 100,
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 280'><rect x='4' y='4' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='14' y='30' font-family='sans-serif' font-size='20' font-weight='bold'>A</text><rect x='68' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='68' y='60' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='98' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='98' y='60' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='98' y='30' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M24 120H172' stroke='black' stroke-width='4'/><rect x='204' y='4' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='214' y='30' font-family='sans-serif' font-size='20' font-weight='bold'>B</text><rect x='253' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='283' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='283' y='60' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='313' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='313' y='60' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='313' y='30' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M224 120H372' stroke='black' stroke-width='4'/><rect x='4' y='144' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='14' y='170' font-family='sans-serif' font-size='20' font-weight='bold'>C</text><rect x='68' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='68' y='200' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='68' y='170' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='98' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='98' y='200' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M24 260H172' stroke='black' stroke-width='4'/><rect x='204' y='144' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='214' y='170' font-family='sans-serif' font-size='20' font-weight='bold'>D</text><rect x='253' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='253' y='200' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='253' y='170' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='283' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='283' y='200' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='313' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M224 260H372' stroke='black' stroke-width='4'/></svg>",
+     "ratio": 0.7,
+     "breite": 75,
      "align": "mitte",
      "rahmen": false,
      "unter": ""
-    },
-    {
-     "typ": "abstand",
-     "h": 14
     },
     {
      "typ": "text",
@@ -457,9 +495,9 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='184' viewBox='0 0 180 46' font-family='Arial, sans-serif'%3E%3Cpath d='M0 1h44v44h-44zM45.3 1h44v44h-44zM90.6 1h44v44h-44zM135.9 1h44v44h-44z' fill='none' stroke='%23888' stroke-width='.35' stroke-dasharray='2'/%3E%3Cpath d='M8.5 30h9v9h-9zM8.5 21h9v9h-9zM17.5 30h9v9h-9zM26.5 30h9v9h-9zM58.3 30h9v9h-9zM58.3 21h9v9h-9zM67.3 30h9v9h-9zM99.1 30h9v9h-9zM108.1 30h9v9h-9zM117.1 30h9v9h-9zM117.1 21h9v9h-9zM148.9 30h9v9h-9zM157.9 30h9v9h-9zM157.9 21h9v9h-9z' fill='%239ec1ea' stroke='%23222' stroke-width='.45'/%3E%3Cpath d='M5 39h34M50.3 39h34M95.6 39h34M140.9 39h34' stroke='%23222'/%3E%3Ctext x='3' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EE%3C/text%3E%3Ctext x='48.3' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EF%3C/text%3E%3Ctext x='93.6' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EG%3C/text%3E%3Ctext x='138.9' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EH%3C/text%3E%3C/svg%3E",
-     "ratio": 0.2556,
-     "breite": 100,
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 280'><rect x='4' y='4' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='14' y='30' font-family='sans-serif' font-size='20' font-weight='bold'>E</text><rect x='53' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='53' y='60' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='83' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='113' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M24 120H172' stroke='black' stroke-width='4'/><rect x='204' y='4' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='214' y='30' font-family='sans-serif' font-size='20' font-weight='bold'>F</text><rect x='268' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='268' y='60' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='298' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M224 120H372' stroke='black' stroke-width='4'/><rect x='4' y='144' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='14' y='170' font-family='sans-serif' font-size='20' font-weight='bold'>G</text><rect x='53' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='83' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='113' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='113' y='200' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M24 260H172' stroke='black' stroke-width='4'/><rect x='204' y='144' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='214' y='170' font-family='sans-serif' font-size='20' font-weight='bold'>H</text><rect x='268' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='298' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='298' y='200' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M224 260H372' stroke='black' stroke-width='4'/></svg>",
+     "ratio": 0.7,
+     "breite": 75,
      "align": "mitte",
      "rahmen": false,
      "unter": ""
@@ -478,7 +516,7 @@
    "bs": [
     {
      "typ": "text",
-     "text": "Male dein Haus. Die dicke Linie ist der Tisch.\nSchneide die Bilder aus. Schreibe hinten: V, H, L oder R."
+     "text": "Male dein Haus. Höchstens 4 hoch und 4 breit.\nDie dicke Linie ist der Tisch.\nSchneide die Bilder aus. Schreibe hinten: V, H, L oder R."
     },
     {
      "typ": "bild",

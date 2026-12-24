@@ -168,12 +168,12 @@
      1,
      2
     ],
-    "lehrer": "Teilt 12 Paare auf drei Stationen mit je 4 Kisten.\nStellt den Timer: 9 Minuten je Station und 1 Minute Wechsel.\nGeht herum und fragt: „Was merkst du mit den Zacken? Und mit dem Blatt?“\nAchtet, dass nur wenig Erde bewegt wird und niemand mit dem Gerät hebelt.",
-    "kinder": "Station A, festgetretene Erde lockern: Handgrubber und Pflanzschaufel.\nStation B, Loch für eine Steckzwiebel: Pflanzholz und Handgrubber.\nStation C, krümelige Fläche glatt ziehen: Handrechen und Pflanzschaufel.\nProbieren nacheinander, kleben beim besseren Gerät ein Kreuz auf das Blatt.",
+    "lehrer": "Teilt 12 Paare auf drei Stationen mit je 4 Kisten.\nZeigt vor dem Start, wie jede Kiste für das nächste Paar hergerichtet wird: A mit dem Brett wieder festdrücken, B das Loch zuschieben, C mit der Hand kleine Hügel machen.\nStellt den Timer: 9 Minuten je Station und 1 Minute Wechsel.\nGeht herum und fragt: „Was merkst du mit den Zacken? Und mit dem Blatt?“\nAchtet darauf, dass nur wenig Erde bewegt wird und niemand hebelt.",
+    "kinder": "Probieren an der Kiste nacheinander beide Geräte.\nSetzen auf dem Blatt ein Kreuz beim Gerät, das besser ging.\nRichten die Kiste wieder her und legen beide Geräte mit den Zacken zum Boden hin.\nWechseln auf das Zeichen zur nächsten Station.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Station 4 Erdkisten, dazu Geräte wie unter Material"
+      "name": "je Station 4 Erdkisten, dazu die Geräte wie unter Material, 4 Brettchen"
      },
      {
       "typ": "karten",
@@ -187,15 +187,15 @@
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
     "kommentar": "Jedes Paar vergleicht selbst. So stützt sich die Entscheidung auf eigenes Erleben und nicht auf eine Regel zum Auswendiglernen.",
     "auftrag": [
      "30 Minuten",
-     "Probiert an jeder Station beide Geräte und kreuzt an, welches besser ging.",
+     "Probiert beide Geräte und kreuzt an, welches besser ging.",
      "Zu zweit, Wechsel nach Uhr",
-     "Stationskarten mit Arbeit und Geräten",
+     "Stationskarte mit Arbeit und Geräten",
      "Fertig, wenn drei Kreuze auf dem Blatt sind.",
      "Zeigt an der Kiste, warum ihr so entschieden habt.",
      "Probierstationen"
@@ -203,15 +203,15 @@
     "teile": [
      {
       "n": "Station A",
-      "t": "Lockern: Handgrubber gegen Pflanzschaufel."
+      "t": "Festgetretene Erde lockern: Handgrubber und Pflanzschaufel. Danach mit dem Brett wieder festdrücken."
      },
      {
       "n": "Station B",
-      "t": "Loch für die Steckzwiebel: Pflanzholz gegen Handgrubber."
+      "t": "Loch für eine Steckzwiebel: Pflanzholz und Handgrubber. Danach Zwiebel herausnehmen und Loch zuschieben."
      },
      {
       "n": "Station C",
-      "t": "Glatt ziehen: Handrechen gegen Pflanzschaufel."
+      "t": "Krümelige Erde glatt ziehen: Handrechen und Pflanzschaufel. Danach mit der Hand wieder Hügel machen."
      }
     ]
    },
@@ -229,7 +229,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Verteilt je Paar einen Satzstreifen und ein Gerät aus der Station, an der es zuerst war.\nSchreibt den Satzanfang an: „Zum … nehme ich …, weil er oder sie … hat.“\nHilft beim Schreiben und fragt: „Welche Form hat das Ende?“\nHängt drei Plakate auf: Lockern, Loch, Glatt ziehen.\nLässt drei Paare vorlesen und prüfen: Steht ein Grund dabei?",
+    "lehrer": "Verteilt je Paar einen Satzstreifen und legt an jeden Tisch die Geräte der Station, an der das Paar zuerst war.\nSchreibt den Satzanfang an: „Zum … nehme ich …, weil …“\nHilft beim Schreiben und fragt: „Welche Form hat das Ende? Was macht diese Form mit der Erde?“\nHängt drei Plakate auf: Lockern, Loch, Glätten.\nLässt je Plakat ein Paar vorlesen und die Klasse prüfen: „Steht ein Grund dabei?“",
     "kinder": "Sprechen den Satz erst, schreiben ihn dann auf den Streifen.\nBeispiel: „Zum Lockern nehme ich den Handgrubber, weil er Zacken hat.“\nKleben den Streifen auf das passende Plakat und lesen vor.\nStimmen zu oder fragen nach.",
     "medien": [
      {
@@ -240,6 +240,10 @@
       "typ": "karten",
       "ref": "k2",
       "name": "Satzanfänge"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Die Begründung verbindet die Form mit der Wirkung. Zwölf Sätze zeigen, dass Paare auch verschieden entscheiden können.",
@@ -255,11 +259,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Wählen das Wort aus dem Wortspeicher und ergänzen den vorgegebenen Satzanfang."
+      "t": "Ergänzen den Satzanfang auf der Karte mit einem Gerät und einem Wort aus dem Wortspeicher."
      },
      {
       "n": "Erweitert",
-      "t": "Schreiben einen zweiten Satz: Warum geht es mit dem anderen Gerät schlechter?"
+      "t": "Schreiben zusätzlich auf dem Blatt, warum es mit dem anderen Gerät schlechter ging."
      }
     ]
    },
@@ -278,8 +282,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Hängt die acht Gerätefotos verteilt im Raum auf.\nRuft eine Arbeit: „Laub zusammenfegen!“ oder „Eine gerade Beetreihe anlegen!“\nGibt 10 Sekunden. Fragt ein Paar: „Warum dieses?“\nWenn alle Aufträge durch sind, ruft die Erweitert-Paare zur Kartenrunde mit Grabegabel, Sauzahn und Bügelhacke.",
-    "kinder": "Laufen zum passenden Foto und zeigen darauf.\nBegründen in einem Satz.\nDie Erweitert-Paare vermuten aus der Form, was das Gerät tut, drehen die Karte um und prüfen ihre Vermutung.",
+    "lehrer": "Hängt die acht Gerätefotos verteilt im Raum auf und geht sie mit der Klasse einmal ab: Name lesen, Form anschauen, vermuten, was man damit tut.\nRuft eine Arbeit, zum Beispiel: „Laub zusammenfegen!“\nGibt 10 Sekunden. Fragt ein Paar: „Warum dieses?“\nWenn alle Aufträge durch sind, gibt sie den sicheren Paaren die Profikarten.",
+    "kinder": "Gehen die Fotos ab und vermuten.\nGehen zum passenden Foto und zeigen darauf.\nBegründen in einem Satz.\nSichere Paare vermuten aus der Form, was Grabegabel, Sauzahn und Bügelhacke tun, drehen die Karte um und prüfen.",
     "medien": [
      {
       "typ": "karten",
@@ -294,13 +298,13 @@
      {
       "typ": "karten",
       "ref": "k5",
-      "name": "Blitzaufträge"
+      "name": "Blitzaufträge mit Lösung"
      }
     ],
-    "kommentar": "Die neuen Arbeiten zeigen, ob die Kinder die Auswahl übertragen können. Die Bewegung lockert nach dem Schreiben.",
+    "kommentar": "Die neuen Arbeiten zeigen, ob die Kinder von der Form auf die Arbeit schließen können. Das erste Abgehen sorgt dafür, dass niemand an unbekannten Namen scheitert.",
     "auftrag": [
      "14 Minuten",
-     "Lauft zu dem Gerät, das zur Arbeit passt.",
+     "Geht zu dem Gerät, das zur Arbeit passt.",
      "Zu zweit",
      "Fotos mit Namen",
      "Fertig, wenn alle Aufträge gespielt sind.",
@@ -333,19 +337,23 @@
      1,
      3
     ],
-    "lehrer": "Legt nochmals die vier Geräte mit dem Ende zu den Kindern hin.\nFragt: „Was hat euch die Form verraten? Wo habt ihr euch getäuscht?“\nLässt mit dem Daumen einschätzen: „Ich kann zu einer Arbeit ein Gerät aussuchen und sagen warum.“\nSäubert mit zwei Kindern die Geräte und hängt sie an ihren Platz.",
-    "kinder": "Nennen Form und Arbeit, zum Beispiel „Die Zacken lockern“.\nBeschreiben eine falsche Vermutung vom Anfang.\nZeigen mit dem Daumen.",
+    "lehrer": "Legt nochmals die vier Geräte mit dem Ende zu den Kindern hin.\nFragt: „Was hat euch die Form verraten? Wo habt ihr euch am Anfang getäuscht?“\nLässt auf dem Blatt das Gerät malen, das am besten lockert.\nLässt mit dem Daumen einschätzen: „Ich kann zu einer Arbeit ein Gerät aussuchen und sagen, warum.“\nSäubert mit zwei Kindern die Geräte und hängt sie an ihren Platz.",
+    "kinder": "Nennen Form und Arbeit, zum Beispiel „Die Zacken lockern“.\nBeschreiben eine falsche Vermutung vom Anfang.\nMalen auf dem Blatt das Gerät, das am besten lockert.\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
       "name": "die vier Geräte, Bürste"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Die Kinder kommen zum Anfangsrätsel zurück und sehen, wie viel genauer sie jetzt die Form lesen."
    }
   ],
-  "material": "Geräte für 12 Paare: 8 Handgrubber, 8 Pflanzschaufeln, 4 Pflanzhölzer, 4 Handrechen; dazu je 1 Gerät für den Einstieg und 1 Tuch\n12 Erdkisten oder Beetstücke: 4 mit festgetretener Erde, 4 mit lockerer Erde für das Loch, 4 mit krümeliger, unebener Erde\n4 Steckzwiebeln zum Probieren des Lochs\n24 Arbeitsblätter mit Klemmbrettern, 3 Plakate, 12 Satzstreifen, Kleber, Stifte, Bürste und Handfeger",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Form des Arbeitsendes verrät, für welche Arbeit ein Gerät taugt.\n– Die Kinder dürfen verschieden urteilen. Zählt ein Gerät für ein Paar besser, soll es sagen, woran es das merkt.\nDifferenzierung\n– Basis: Kreuze setzen und den Satz mit Wortspeicher ergänzen.\n– Erweitert: zweiter Satz zum schlechteren Gerät und die Profikarten.\nSicherheit\n– Geräte bleiben unter Kniehöhe, liegen mit den Zinken zum Boden und werden nie geworfen. Feste Schuhe.\n– Nicht hebeln, nur wenig Erde bewegen. Hände am Ende waschen.\nWenn die Zeit knapp wird\n– Nur zwei Stationen besuchen, die dritte wird gemeinsam vorgemacht. Der Blitzauftrag wird auf vier Arbeiten gekürzt.\nWenn Geräte fehlen\n– Statt Paaren arbeiten Vierergruppen an 2 Kisten je Station, zwei Kinder probieren, zwei beobachten, dann wird getauscht.",
+  "material": "Geräte für 12 Paare: 8 Handgrubber, 8 Pflanzschaufeln, 4 Pflanzhölzer, 4 Handrechen; für den Einstieg je 1 davon und 1 Tuch\n12 Erdkisten oder Beetstücke, 4 Brettchen zum Festdrücken, 4 Steckzwiebeln\n24 Klemmbretter, 3 Plakate, 12 Satzstreifen, Kleber, Stifte, Bürste, Handfeger, Timer\nFür die Reserve: Kisten mit lockerer Erde",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Stationen besuchen, die dritte wird gemeinsam vorgemacht. Der Blitzauftrag hat dann vier Arbeiten.\n– Zu wenige Geräte: Vierergruppen an 2 Kisten je Station, zwei probieren, zwei beobachten, dann Tausch.\nErwartetes Ergebnis\n– Lockern: Handgrubber. Loch: Pflanzholz. Glätten: Handrechen. Andere Ergebnisse sind möglich und werden an der Kiste geklärt.\nSicherheit\n– Geräte bleiben unter Kniehöhe, liegen mit den Zinken zum Boden und werden nie geworfen.\n– Nicht hebeln, nur wenig Erde bewegen. Feste Schuhe, Hände waschen.\n– Die Gartenschere wird nur als Foto gezeigt.",
   "sachanalyse": "Auswählen\n– Unterschiedliche Arbeiten brauchen das passende Werkzeug [[lkb 29–31]]\n– Der Handgrubber dient zum kleinräumigen Lockern und Jäten [[lkb 30]]\n– Das Pflanzholz dient zum Pflanzen, besonders von Zwiebeln [[lkb 30]]\n– Mit dem Rechen wird das Beet vorbereitet und der Boden fein gekrümelt [[lkb 30]]\n– Die Pflanzschaufel setzt man nur in gut gelockertem Boden ein [[lkb 30]]\nWeitere Geräte\n– Die Grabegabel lockert den Boden und schont Regenwürmer [[lkb 30]]\n– Der Sauzahn lockert tief, ohne die Erde umzuschichten [[lkb 30]]\n– Die Bügelhacke dient zum Jäten und zur Wegepflege [[lkb 30]]\nRichtig arbeiten\n– Der Gebrauch der Geräte wird mit den Kindern erarbeitet und geübt [[lkb 31]]\n– Werkzeuge werden so benutzt und abgelegt, dass sie niemanden verletzen [[lkb 22]]",
   "lernvoraussetzungen": "Die Kinder kennen einzelne Gartengeräte vom Sehen und schreiben kurze Sätze mit Satzanfang. Sie haben die Grundregeln zum Tragen und Ablegen schon einmal gehört.",
   "lv": {
@@ -387,7 +395,7 @@
    ],
    "kons": [
     {
-     "t": "Ankreuzen, Wortspeicher und zwei Auswahlgeräte für Kinder, die Hilfe brauchen",
+     "t": "Satzanfang auf der Karte, Wortspeicher und zwei Auswahlgeräte für Kinder, die Hilfe brauchen",
      "art": "diff"
     },
     {
@@ -414,19 +422,19 @@
   ],
   "vorher": [
    {
-    "t": "Erdkisten herrichten: vier festtreten, vier locker, vier krümelig und uneben, jede Station am Vortag selbst ausprobieren: beim Lockern muss der Handgrubber deutlich leichter gehen als die Pflanzschaufel",
-    "tage": 2
-   },
-   {
     "t": "Geräte zählen und auf scharfe Kanten prüfen",
+    "tage": 3
+   },
+   {
+    "t": "12 Erdkisten herrichten (4 festgetreten, 4 locker, 4 krümelig und uneben) und jede Station selbst ausprobieren: Beim Lockern soll der Handgrubber deutlich leichter gehen als die Pflanzschaufel, sonst die Erde fester drücken",
     "tage": 2
    },
    {
-    "t": "Karten und Satzanfänge drucken und schneiden",
+    "t": "Karten drucken und schneiden, Arbeitsblätter drucken",
     "tage": 1
    },
    {
-    "t": "Stationen aufbauen, Gerätefotos aufhängen und die vier Geräte unter dem Tuch bereitlegen",
+    "t": "Stationen aufbauen, Gerätefotos aufhängen, vier Geräte unter das Tuch legen",
     "tage": 0
    }
   ],
@@ -435,14 +443,14 @@
     "id": "k1",
     "name": "Gerätekarten",
     "art": "karten",
-    "gr": "mittel",
+    "gr": "gross",
     "stufe": "",
     "saetze": 1,
     "liste": [
      {
       "v": "der Handgrubber",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='16 2 68 96' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'><path d='M42 6h16v34H42z'/><path d='M50 40v18M50 58c-20 2-30 12-28 22s10 12 14 6M50 58c0 16-2 26 0 32 2 4 8 4 10-1M50 58c20 2 30 12 28 22s-8 12-13 7'/></svg>"
      },
      {
       "v": "die Pflanzschaufel",
@@ -452,12 +460,37 @@
      {
       "v": "das Pflanzholz",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='24 2 52 98' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'><path d='M28 6h44v14H28z'/><path d='M42 20v22h16V20'/><path d='M36 42h28L50 96z'/></svg>"
      },
      {
       "v": "der Handrechen",
       "r": "",
       "bild": "bilder/schulgarten/geraete/handrechen.webp"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A: Erde lockern. Handgrubber oder Pflanzschaufel?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='2 14 96 66' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 74h84'/><circle cx='24' cy='62' r='9'/><circle cx='50' cy='58' r='12'/><circle cx='76' cy='63' r='8'/><path d='M22 36l-6-10M40 34V20M62 34V20M80 38l6-10'/></svg>"
+     },
+     {
+      "v": "B: Loch für die Zwiebel. Pflanzholz oder Handgrubber?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='2 4 96 82' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 40h24c2 58 36 58 40 0h28'/><path d='M48 8v44M40 44l8 10 8-10'/></svg>"
+     },
+     {
+      "v": "C: Erde glätten. Handrechen oder Pflanzschaufel?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='2 14 96 80' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 34l10-12 9 10 12-14 10 14 11-8'/><path d='M50 44v20M40 54l10 12 10-12'/><path d='M6 80h88M14 90h10M36 90h10M58 90h10M80 90h10'/></svg>"
      }
     ]
    },
@@ -480,12 +513,12 @@
       "bild": ""
      },
      {
-      "v": "Zum Glattziehen nehme ich …, weil …",
+      "v": "Zum Glätten nehme ich …, weil …",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Mit dem anderen Gerät ging es schlechter, weil …",
+      "v": "Das andere Gerät ging schlechter, weil …",
       "r": "",
       "bild": ""
      }
@@ -567,37 +600,51 @@
     ]
    },
    {
-    "id": "k6",
-    "name": "Stationskarten",
-    "art": "karten",
-    "gr": "gross",
-    "stufe": "",
-    "saetze": 1,
-    "liste": [
-     {
-      "v": "Station A: Lockert die festgetretene Erde. Probiert den Handgrubber und die Pflanzschaufel.",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "Station B: Macht ein Loch für eine Steckzwiebel. Probiert das Pflanzholz und den Handgrubber.",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "Station C: Zieht die krümelige Erde glatt. Probiert den Handrechen und die Pflanzschaufel.",
-      "r": "",
-      "bild": ""
-     }
-    ]
-   },
-   {
     "id": "k5",
     "name": "Blitzaufträge mit Lösung",
     "art": "text",
-    "text": "Laub zusammenfegen: Laubbesen\nEine gerade Beetreihe anlegen: Pflanzschnur\nDie jungen Pflanzen gießen: Gießkanne\nEin großes Loch für einen Strauch graben: Spaten\nKompost auf das Beet bringen: Schaufel\nEinen dünnen Zweig sauber abschneiden: Gartenschere\nDie Erde nach dem Lockern fein krümeln: Handrechen\nEine Jungpflanze in lockere Erde setzen: Pflanzschaufel"
+    "text": "Laub zusammenfegen: Laubbesen\nEine gerade Beetreihe anlegen: Pflanzschnur\nDie jungen Pflanzen gießen: Gießkanne\nEin großes Loch für einen Strauch graben: Spaten\nKompost auf das Beet bringen: Schaufel\nEinen dünnen Zweig sauber abschneiden: Gartenschere (nur das Foto zeigen)\nDie Erde nach dem Lockern fein krümeln: Handrechen\nEine Jungpflanze in lockere Erde setzen: Pflanzschaufel"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine Rille für die Saat",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "an Stationen",
+   "methoden": [
+    "Erkunden",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar eine Kiste mit lockerer Erde, Pflanzholz, Handrechen, Pflanzschaufel"
+    }
+   ],
+   "lehrer": "Stellt eine neue Arbeit: „Zieht eine schmale, gerade Rille, in die man Samen legen kann. Welches Gerät nehmt ihr?“\nLässt erst vermuten, dann probieren.\nFragt: „Mit welchem Teil des Geräts habt ihr gezogen? Warum ging das so?“",
+   "kinder": "Einigen sich auf ein Gerät und nennen den Grund.\nZiehen die Rille, das Gerät bleibt unter Kniehöhe.\nSagen zum Beispiel: „Die Spitze macht eine schmale Spur, die Zinken machen viele.“",
+   "kommentar": "Lohnt sich, wenn Paare früher fertig sind. Die Arbeit kam an keiner Station vor, hier muss die Form ohne Vorgabe von zwei Geräten gelesen werden."
+  },
+  "dida": {
+   "exemplar": "Handgrubber, Pflanzschaufel, Pflanzholz und Handrechen haben vier deutlich verschiedene Enden. An ihnen lernen die Kinder, was für jedes Werkzeug gilt, auch für Löffel, Kamm oder Säge: Die Form des arbeitenden Teils passt zu einer bestimmten Arbeit.",
+   "gegenwart": "Kinder dieser Klasse greifen im Garten oft zu dem Gerät, das gerade am nächsten liegt oder das sie vom Sandkasten kennen. Dann geht die Arbeit schwer. An den Kisten erleben sie das selbst und haben danach einen Grund, vor dem Zugreifen hinzuschauen.",
+   "zukunft": "Wer die Form lesen kann, kann sich später auch unbekannte Geräte erschließen. In Klasse 3 und 4 folgt daraus, Geräte für eine geplante Gartenarbeit selbstständig auszuwählen und Stielgeräte für größere Beete zu nehmen.",
+   "struktur": "Arbeit, Form und Wirkung bilden eine Kette: Zum Lockern braucht es etwas, das in die Erde greift, für ein Loch etwas, das sticht, zum Glätten etwas, das viele kleine Hügel mitnimmt. Die Auswahl ist gut, wenn die Wirkung der Form zur Absicht passt.",
+   "zugang": "Unter dem Tuch ist nur das Arbeitsende zu sehen. Das macht neugierig und zwingt, von der Form auf die Arbeit zu schließen. Die Vermutung wird an den Kisten mit den eigenen Händen geprüft.",
+   "bildung": "Die Kinder erfahren, dass sie ein Urteil über Dinge nicht von anderen übernehmen müssen, sondern durch Ausprobieren gewinnen können. Sie lernen, ihre Wahl zu begründen und gelten zu lassen, dass ein anderes Paar aus gutem Grund anders entscheidet.",
+   "reduktion": "Ausgewählt sind vier Handgeräte und drei Arbeiten, immer als Zweiervergleich. Stielgeräte und Scheren werden nicht benutzt, weitere Geräte erscheinen nur als Foto. Dass in echtem Boden auch Nässe und Schwere zählen, bleibt weg, weil die Kisten nur die Form vergleichbar machen sollen.",
+   "lernaufgabe": "„Probiert an jeder Kiste beide Geräte: Welches geht besser, und was an seinem Ende macht das?“ Die Aufgabe lässt das Ergebnis offen und verlangt trotzdem eine Entscheidung. Der zweite Teil führt vom bloßen Ankreuzen zum Nachdenken über die Form.",
+   "methodik": "Die Kinder probieren erst und schreiben dann, damit der Satz auf eigener Erfahrung ruht. Paare statt Vierergruppen sorgen dafür, dass beide beide Geräte in der Hand haben. Ein Vorführen durch die Lehrkraft wäre schneller, ließe aber nicht spüren, wie schwer die Pflanzschaufel durch feste Erde geht.",
+   "diff": "Alle probieren, kreuzen an und kleben einen Satz auf das Plakat. Die Basis hat den Satzanfang auf der Karte und den Wortspeicher. Erweitert begründet zusätzlich, warum das andere Gerät schlechter ging, und erschließt die Profikarten. Wer an der dritten Station von selbst eine Form nennt, bekommt die Zusatzfrage.",
+   "schwierig": "Ein Paar kreuzt das Gerät an, das es lieber mag: An der Kiste beides noch einmal vormachen und das Ergebnis vergleichen lassen. Die Kiste ist nach dem ersten Paar nicht mehr fest: Vor dem Wechsel wird sie hergerichtet und von der Lehrkraft kurz geprüft. Der Satz nennt nur „weil es gut geht“: nachfragen, was am Ende des Geräts anders ist.",
+   "momente": "An der Kiste: Probiert das Paar wirklich beide Geräte, bevor es ankreuzt? Beim Satz: Nennt das Kind ein Merkmal der Form oder nur den Namen? Beim Blitzauftrag: Geht es zum Foto, weil andere dorthin gehen, oder begründet es seine Wahl mit dem Ende des Geräts?"
+  }
  },
  "blaetter": [
   {
@@ -611,20 +658,6 @@
    },
    "bs": [
     {
-     "typ": "bildwort",
-     "anw": "Wie heißt das Gerät? Schreibe das Wort unter das Bild.",
-     "sym": [
-      "schreiben"
-     ],
-     "modus": "beschriften",
-     "items": [
-      "pflanzschaufel",
-      "handrechen"
-     ],
-     "gr": 30,
-     "lin": ""
-    },
-    {
      "typ": "auswahl",
      "anw": "Kreuze an, was bei euch besser ging.",
      "text": "Erde lockern\n+ Handgrubber\n- Pflanzschaufel\nLoch für die Zwiebel\n+ Pflanzholz\n- Handgrubber\nErde glatt ziehen\n+ Handrechen\n- Pflanzschaufel",
@@ -632,19 +665,28 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Schreibe einen Satz: Zum … nehme ich …, weil …",
-     "loesung": "Zum Lockern nehme ich den Handgrubber, weil er Zacken hat.",
-     "niveau": 1,
-     "z": 2,
-     "lin": ""
-    },
-    {
-     "typ": "aufgabe",
      "anw": "Für Profis: Warum ging das andere Gerät schlechter?",
      "loesung": "Beispiel: Die Pflanzschaufel hat ein glattes Blatt, sie zerkrümelt die feste Erde schlecht.",
      "niveau": 3,
-     "z": 2,
+     "z": 3,
      "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "anw": "Male das Gerät, das am besten lockert.",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 55,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
     }
    ]
   }

@@ -144,13 +144,13 @@
     "kinder": "Schauen zu und sprechen mit.\nStecken die Spitze von hinten durch das Loch beim Wort „Start“, sagen „rauf“ und ziehen, bis der Knoten anstößt.\nFädeln weiter bis zum achten Loch und flüstern dabei „rauf, runter“.\nWer fertig ist, fädelt rückwärts wieder aus und noch einmal.",
     "medien": [
      {
+      "typ": "frei",
+      "name": "24 Schnürsenkel mit dickem Knoten"
+     },
+     {
       "typ": "karten",
       "ref": "k1",
       "name": "Lochstreifen"
-     },
-     {
-      "typ": "frei",
-      "name": "24 Schnürsenkel mit dickem Knoten"
      }
     ],
     "kommentar": "Der gerade Streifen lässt nur eine Entscheidung offen: von welcher Seite kommt die Spitze. Die Farbringe helfen beim Takt.",
@@ -207,13 +207,13 @@
     "kinder": "Ziehen die Raupe aus dem Streifen heraus, wählen eine Karte und fädeln von hinten los.\nPrüfen nach einigen Löchern selbst, ob die Schnur irgendwo über den Rand läuft.\nZeigen dem Nachbarkind beide Seiten.",
     "medien": [
      {
+      "typ": "frei",
+      "name": "Schnürsenkel, dünne Wolle in zweiter Farbe"
+     },
+     {
       "typ": "karten",
       "ref": "k2",
       "name": "Fädelformen"
-     },
-     {
-      "typ": "frei",
-      "name": "Schnürsenkel, dünne Wolle in zweiter Farbe mit Klebestreifen-Spitze"
      }
     ],
     "kommentar": "Die eigene Form überträgt die Regel auf Kurven und Ecken. Geschlossene Formen mit zwölf Löchern lassen sich in einer zweiten Runde ganz umranden.",
@@ -268,8 +268,8 @@
     "kommentar": "Die Rückseite macht den unsichtbaren Teil des Weges sichtbar. Darauf baut später jeder Stich auf."
    }
   ],
-  "material": "6 Reifen, 1 Seil (etwa 8 m), 1 große Fehlerkarte aus Karton (A4, acht Löcher, dicke Schnur), 24 Schnürsenkel (etwa 90 cm) mit dickem Knoten an einem Ende und 4 Ersatz, dünne Wolle in zweiter Farbe mit Klebestreifen-Spitze, Revolverlochzange",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Der Faden geht abwechselnd von unten nach oben und von oben nach unten durch das nächste Loch, nie um den Rand.\n– Keine Nadel und keine Stichnamen. Die Senkelspitze führt wie eine Nadel.\n– Immer mit „rauf“ beginnen, damit der Knoten hinten liegt.\nDifferenzierung\n– Basis: Streifen und Berg mit Farbringen, eine Farbe.\n– Erweitert: Haus oder Herz ohne Farbringe, zweite Runde in anderer Farbe.\n– Alle Kinder fädeln, prüfen und zeigen.\nSicherheit\n– Das Seil und die Senkel kommen nicht um den Hals. Die Reifen bleiben in Hüfthöhe.\nFrühe Kinder\n– Sie helfen mit Worten, nicht mit den Händen, oder fädeln den Streifen rückwärts aus und neu ein.\nWenn die Zeit knapp wird\n– Nur zwei Reifenrunden. Die Fädelform wird später beendet.",
+  "material": "6 Reifen, 1 Seil (etwa 8 m), 1 große Fehlerkarte mit dicker Schnur\nJe Kind: 1 Schnürsenkel (etwa 90 cm) mit dickem Knoten, dazu 4 Ersatz\nDünne Wolle in zweiter Farbe mit Klebestreifen-Spitze\nZum Vorbereiten: Lochzange, Locheisen mit Hammer und Holzbrett (nur Lehrkraft)\nReserve: je Paar 1 Pappstück mit 6 Löchern in zwei Reihen und 1 Senkel",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Reifenrunden. Die Fädelform wird später beendet.\n– Senkelspitze franst aus: mit Klebestreifen fest umwickeln.\n– Ein Kind kommt nicht weiter: ein Finger der Lehrkraft zeigt das nächste Loch, das Kind fädelt selbst.\nErwartetes Ergebnis\n– Vorne Faden und Lücke im Wechsel, nirgends läuft er über den Rand.\nSicherheit\n– Seil und Senkel kommen nicht um den Hals. Die Reifen bleiben in Hüfthöhe.\nOrganisation\n– Immer mit „rauf“ beginnen, damit der Knoten hinten liegt.\n– Keine Nadel und keine Stichnamen.\n– Frühe Kinder helfen mit Worten, nicht mit den Händen.",
   "sachanalyse": "Fädeln als Vorstufe des Nähens\n– Zum Verbinden durch Nähen eignet sich ein einfacher Handstich, etwa der Vorstich [[lpwe26 13]]\n– Beim Fädeln, Einfädeln und Sticken steuern und kontrollieren die Kinder ihre feinen Handbewegungen [[oot 12]]\n– Eine Lernaufgabe für die 1. Klasse verbindet Fäden erkunden, einfädeln, sticken, knoten und formen [[oot 12]]\n– Fädelspiele in der 1. Klasse nutzen Filz, Woll- und Garnreste und Holzperlen [[oot 11]]\n– Für die 2. Schulstufe ist der Umgang mit Nadel und Faden unter Anleitung genannt [[oot 18, 19]]\nWie es beim Nähen weitergeht\n– Vor dem Nähen wird der Faden zugeschnitten, eingefädelt und mit einem Endknoten versehen [[lpwe26 13]]\n– Anfang und Ende des Fadens werden beim Nähen vernäht oder verstochen [[lpwe26 13]]",
   "lernvoraussetzungen": "Die Kinder können einen Reifen ruhig halten, die Wörter oben, unten, vorne und hinten verstehen und einen Gegenstand mit zwei Händen führen. Lesen ist nicht nötig, das Startwort wird gezeigt und gesprochen.",
   "lv": {
@@ -332,11 +332,15 @@
     "tage": 4
    },
    {
-    "t": "Alle Ringe lochen (rund 500 Löcher, am besten mit Helfern). Vorher prüfen: Der Senkel muss zweimal durch ein Loch passen.",
+    "t": "Vorher an einem Stück prüfen: Der Senkel muss zweimal durch ein Loch passen.",
+    "tage": 4
+   },
+   {
+    "t": "Alle Ringe lochen, rund 500 Löcher, am besten mit Helfern. Löcher in der Kartenmitte mit dem Locheisen auf einem Holzbrett schlagen.",
     "tage": 3
    },
    {
-    "t": "Große Fehlerkarte vorbereiten",
+    "t": "Fehlerkarte bauen: A4-Karton mit 8 Löchern in einer Reihe, dicke Schnur durch 1 bis 4 richtig, dann hinten um die Kante und von vorn in Loch 5",
     "tage": 2
    },
    {
@@ -358,7 +362,7 @@
     "saetze": 24,
     "liste": [
      {
-      "v": "Raupenstreifen: rauf, runter",
+      "v": "rauf, runter",
       "r": "",
       "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' width='200' height='60'%3E%3Crect x='2' y='2' width='196' height='56' fill='none' stroke='black'/%3E%3Ccircle cx='16' cy='38' r='9' fill='white' stroke='%231f5fbf' stroke-width='5'/%3E%3Ccircle cx='40' cy='38' r='9' fill='white' stroke='%23c8281e' stroke-width='5' stroke-dasharray='6 4'/%3E%3Ccircle cx='64' cy='38' r='9' fill='white' stroke='%231f5fbf' stroke-width='5'/%3E%3Ccircle cx='88' cy='38' r='9' fill='white' stroke='%23c8281e' stroke-width='5' stroke-dasharray='6 4'/%3E%3Ccircle cx='112' cy='38' r='9' fill='white' stroke='%231f5fbf' stroke-width='5'/%3E%3Ccircle cx='136' cy='38' r='9' fill='white' stroke='%23c8281e' stroke-width='5' stroke-dasharray='6 4'/%3E%3Ccircle cx='160' cy='38' r='9' fill='white' stroke='%231f5fbf' stroke-width='5'/%3E%3Ccircle cx='184' cy='38' r='9' fill='white' stroke='%23c8281e' stroke-width='5' stroke-dasharray='6 4'/%3E%3Ctext x='16' y='22' font-size='13' text-anchor='middle' font-family='sans-serif'%3EStart%3C/text%3E%3C/svg%3E"
      }
@@ -401,7 +405,42 @@
    "Die Schülerinnen und Schüler können auf dem Lochstreifen Loch für Loch ohne Auslassen den Schnürsenkel abwechselnd durch acht Löcher fädeln.",
    "Die Schülerinnen und Schüler können an der großen Fehlerkarte genau den falschen Weg der Schnur um den Rand korrigieren.",
    "Die Schülerinnen und Schüler können an der eigenen Fädelkarte mit Zeigen auf Vorderseite und Rückseite erklären, dass hinter jeder Lücke der Faden läuft."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Raupe blind geraten",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Beobachten"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind hält sein Fädelbild so, dass nur die Vorderseite zu sehen ist. Das andere legt den Finger auf eine Lücke und sagt: Faden hinten oder kein Faden? Dann dreht ihr um und prüft.“\nTauscht nach drei Lücken die Rollen an.",
+   "kinder": "Tippen auf eine Lücke, sagen „hinten ist Faden“, drehen die Karte um und prüfen. Dann wechseln sie.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Fädelbilder"
+    }
+   ],
+   "kommentar": "Die Kinder sagen die verdeckte Seite voraus und prüfen sie gleich. Das geht über das bloße Sehen der Rückseite hinaus und lohnt sich, wenn viele Formen fertig sind."
+  },
+  "dida": {
+   "exemplar": "Der Wechsel von unten und oben ist die Grundbewegung, mit der ein Faden eine Fläche durchdringt. Er steckt im Vorstich, beim Sticken und im Weben. An ihm lässt sich auch erfahren, dass ein Werkstück eine Rückseite hat, auf der ebenfalls etwas geschieht.",
+   "gegenwart": "Schuhe mit Schnürsenkeln, Fädelspiele und Perlenketten kennen viele aus Kindergarten und Zuhause. Manche können noch keinen Senkel durch ein Loch ziehen, andere binden schon Schleifen.",
+   "zukunft": "Wer sicher rauf und runter fädelt, hat für den Vorstich mit der Nadel nur noch den Umgang mit Spitze und Öhr zu lernen. Die Regel vom Rand hilft später beim Sticken auf Stoff.",
+   "struktur": "Jedes Loch wird von der Seite betreten, auf der der Faden gerade liegt, und auf der anderen verlassen. Darum liegt vorne abwechselnd Faden und Lücke, und hinten genau umgekehrt. Wer außen um den Rand geht, wechselt die Seite ohne Loch und bringt die Folge durcheinander.",
+   "zugang": "Zuerst kriecht ein dickes Seil als Raupe durch Reifen, die Kinder sehen oben und unten mit dem ganzen Körper. Dasselbe Bild trägt dann die kleine Senkelraupe und gibt der Bewegung eine Sprache: rauf, runter.",
+   "reduktion": "Weggelassen sind Nadel, Einfädeln, Knoten und Stichnamen. Die Löcher sind vorgegeben und groß. Damit bleibt allein der Fadenweg, und der entspricht genau dem eines Vorstichs.",
+   "methodik": "Die Folge führt vom großen Körperraum zum geraden Streifen und erst dann zur Form, damit jedes Mal nur eine Schwierigkeit dazukommt. Der Fehler wird an einer fremden Karte gezeigt, bevor die Formen beginnen, weil Kinder ihn dort ohne Verlegenheit benennen. Das Mitsprechen ersetzt eine geschriebene Anleitung.",
+   "diff": "Alle spielen mit, fädeln den Streifen, prüfen und zeigen beide Seiten. Basis fädelt den Berg mit Farbringen, Erweitert Haus oder Herz und eine zweite Farbe. Wer am Streifen ein Loch auslässt oder außen herumgeht, bekommt den Berg.",
+   "schwierig": "Die Senkelspitze kommt wieder von derselben Seite: auf den Knoten hinten zeigen und fragen, wo die Raupe gerade sitzt. Ein Loch wird ausgelassen: zurückfädeln und die Ringe mit dem Finger abzählen. Ein Kind dreht die Karte ständig um und verliert die Richtung: die Karte mit einer Hand flach vor dem Bauch halten lassen."
+  }
  },
  "blaetter": []
 }

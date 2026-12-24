@@ -6,18 +6,18 @@
  "dauer": 45,
  "funktion": "Einführung",
  "plan": {
-  "grobziel": "Mit sauberen Händen und nach Bildern eine gesunde Speise zubereiten",
+  "grobziel": "Die Bedeutung sauberer Hände beim Zubereiten für die Gesundheit erklären und nach Bildern eine Speise zubereiten",
   "grobMeta": {
    "th": [
     "methode",
     "selbst"
    ],
    "quelle": {
-    "id": "th15-s-2",
-    "t": "Maßnahmen zur gesunden Ernährung beschreiben"
+    "id": "th26-s-5",
+    "t": "die Bedeutung der Körperhygiene für die Gesunderhaltung erklären."
    }
   },
-  "kinderziel": "Heute koche ich sauber und in der richtigen Reihenfolge.",
+  "kinderziel": "Heute weiß ich, warum Köche zuerst die Hände waschen, und koche in der richtigen Reihenfolge.",
   "zieleMeta": [
    {
     "teile": {
@@ -51,8 +51,8 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "nach jedem Schritt, den die Lehrkraft vormacht",
-     "erw": "selbst in der Reihenfolge des Verses, mit Nägeln und Unterarmen"
+     "basis": "Schritt für Schritt nach dem Vormachen der Lehrkraft",
+     "erw": "allein in der Reihenfolge des Verses, auch an Daumen, Nägeln und Unterarmen"
     },
     "quelle": {
      "id": "th15-s-2",
@@ -81,11 +81,11 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "beim Probieren mit zwei Löffeln",
+     "bed": "an den Kakaoabdrücken auf dem weißen Blatt",
      "mass": "mit eigenen Worten",
      "inhalt": "",
      "op": "erklären",
-     "nach": "warum der große Löffel nicht in den Mund darf"
+     "nach": "warum man vor dem Zubereiten die Hände wäscht"
     },
     "th": [
      "sach"
@@ -93,8 +93,8 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "durch Vormachen und den Satz „Nur der kleine Löffel darf in den Mund.“",
-     "erw": "mit der Begründung, dass keine Spucke ins Essen kommen soll"
+     "basis": "durch Zeigen auf den Abdruck und den Satz „Schmutz kommt sonst ins Essen.“",
+     "erw": "mit dem Zusatz, dass man Schmutz und Keime nicht immer sehen kann"
     }
    }
   ],
@@ -130,7 +130,7 @@
     "kommentar": "Ohne Lesen wird sofort sichtbar, dass es auf die Reihenfolge ankommt. Die Bewegungen zu den fünf Wörtern helfen beim Behalten."
    },
    {
-    "phase": "Startklar und Hände waschen",
+    "phase": "Spuren an den Händen",
     "min": 9,
     "soz": [
      "kl",
@@ -142,15 +142,20 @@
      "Aufgaben bearbeiten"
     ],
     "tz": [
-     2
+     2,
+     4
     ],
-    "lehrer": "Zeigt die Startklar-Zeichen und macht jedes vor: Haare, Ärmel, Schmuck.\nSpricht den Händewasch-Vers und macht dazu die Bewegungen trocken vor.\nSchickt die Gruppen nacheinander ans Becken; die anderen helfen sich beim Ärmelhochschieben.\nSchaut bei jedem Kind auf Daumen und Fingerzwischenräume.",
-    "kinder": "Binden Haare, schieben Ärmel hoch, legen Schmuck ab und zeigen mit dem Daumen „startklar“.\nMachen den Vers trocken mit.\nWaschen die Hände mit Seife und trocknen sie ab.",
+    "lehrer": "Reibt die eigenen Fingerspitzen mit etwas Kakaopulver ein, drückt sie auf ein weißes Blatt und fragt: „Was seht ihr? Wo wäre der Kakao, wenn ich jetzt Bananen anfasse?“\nSagt: „Schmutz sieht man nicht immer. Er kann trotzdem an den Händen sein.“\nZeigt die Startklar-Bilder und macht jedes vor: Haare, Ärmel, Schmuck.\nSpricht den Händewasch-Vers mit Bewegungen trocken vor.\nSchickt die Gruppen nacheinander an zwei Waschplätze und schaut auf Daumen und Fingerzwischenräume.",
+    "kinder": "Sehen die Abdrücke und sagen: „Dann ist der Kakao im Essen und man isst ihn mit.“\nBinden Haare, schieben Ärmel hoch, legen Schmuck ab.\nMachen den Vers trocken mit.\nWaschen die Hände mit Seife und trocknen sie ab.",
     "medien": [
+     {
+      "typ": "frei",
+      "name": "1 weißes Blatt, 1 Teelöffel Kakaopulver"
+     },
      {
       "typ": "karten",
       "ref": "k3",
-      "name": "Startklar-Zeichen"
+      "name": "Startklar-Bilder"
      },
      {
       "typ": "karten",
@@ -159,15 +164,15 @@
      },
      {
       "typ": "frei",
-      "name": "Waschbecken, Seife, Papierhandtücher, Haargummis, Nagelbürsten"
+      "name": "2 Waschplätze mit Seife, Papierhandtüchern, Nagelbürsten; Haargummis"
      }
     ],
-    "kommentar": "Die Trockenübung trennt das Lernen der Bewegungen vom Gedränge am Becken. Der Vers gibt die Reihenfolge vor und sorgt dafür, dass lange genug gewaschen wird.",
+    "kommentar": "Der Kakao macht sichtbar, was Hände weitertragen, so bekommt das Waschen vor dem Vers einen Grund. Wer die Bewegungen vorher ohne Wasser gemacht hat, braucht am Becken nur noch dem Vers zu folgen.",
     "auftrag": [
-     "7 Minuten",
+     "8 Minuten",
      "Macht euch startklar und wascht gründlich die Hände.",
-     "Gruppe für Gruppe am Waschbecken",
-     "Vers und Startklar-Zeichen",
+     "Gruppe für Gruppe an zwei Waschplätzen",
+     "Vers und Startklar-Bilder",
      "Fertig, wenn die Haare fest und die Hände sauber und trocken sind.",
      "Dein Partnerkind schaut auf Daumen und Fingernägel.",
      "Händewaschen"
@@ -188,7 +193,7 @@
      1,
      3
     ],
-    "lehrer": "Hängt die Rezeptbilder in der richtigen Reihenfolge an die Tafel und zeigt auf „holen“: Ein Kind je Gruppe holt das Tablett.\nMacht vor: 3 Löffel Joghurt in die Schüssel, Bananenviertel auf dem Teller mit der Gabel zerdrücken, dazugeben, Obst dazu, rühren.\nSagt: „Jeder Löffel bleibt aus dem Mund.“\nZählt mit beim Rühren: „Jedes Kind rührt zehnmal.“",
+    "lehrer": "Hängt die Rezeptbilder in der richtigen Reihenfolge an die Tafel, darunter die vier Zutatenbilder. Die drei Punkte heißen: drei Löffel.\nZeigt auf „holen“: Ein Kind je Gruppe holt das Tablett.\nMacht vor: 3 Löffel Joghurt, Bananenviertel mit der Gabel zerdrücken und dazugeben, Obst dazu, rühren.\nSagt: „Jeder Löffel bleibt aus dem Mund.“",
     "kinder": "Stellen Schüssel, Teller und Besteck bereit.\nJedes Kind löffelt 3 Löffel Joghurt und zerdrückt sein Stück Banane.\nGeben ihr Obst dazu.\nRühren reihum und zählen bis zehn.",
     "medien": [
      {
@@ -198,16 +203,17 @@
      },
      {
       "typ": "karten",
+      "ref": "k5",
+      "name": "Zutatenbilder"
+     },
+     {
+      "typ": "karten",
       "ref": "k4",
-      "name": "Erzähltext und Zutaten"
+      "name": "Zutaten und Lösungen"
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: Schüssel, Esslöffel, Teller, Gabeln"
-     },
-     {
-      "typ": "frei",
-      "name": "Joghurt, Bananen, Obst"
+      "name": "je Gruppe: Schüssel, Esslöffel, Teller, Gabeln; Joghurt, Bananen, Obst"
      }
     ],
     "kommentar": "Jedes Kind hat dieselben Handgriffe, niemand schaut nur zu. Weiche Zutaten brauchen kein scharfes Messer, so bleibt die Aufmerksamkeit bei Reihenfolge und Sauberkeit.",
@@ -223,11 +229,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Nach den Bildern an der Tafel arbeiten. Ein Helferkind oder die Lehrkraft zeigt auf das nächste Bild."
+      "t": "Arbeiten nach den Bildern an der Tafel. Ein Helferkind zeigt vor jedem Schritt auf das nächste Zutatenbild."
      },
      {
       "n": "Erweitert",
-      "t": "Die Rolle Ansager: vor jedem Schritt laut sagen, was jetzt kommt, ohne hinzuschauen, und das Rühren reihum verteilen. Kocht selbst genauso mit."
+      "t": "Sind Ansager: Sie sagen vor jedem Schritt laut an, was kommt (Joghurt, Banane, Obst, rühren), und geben das Rühren reihum weiter. Sie kochen selbst genauso mit."
      }
     ]
    },
@@ -243,7 +249,7 @@
      "Unterrichtsgespräch"
     ],
     "tz": [
-     4
+     3
     ],
     "lehrer": "Nimmt mit dem großen Löffel aus einer Schüssel und führt ihn langsam Richtung Mund: „So?“ Wartet auf den Protest.\nMacht vor: mit dem großen Löffel nehmen, auf den kleinen geben, ohne dass sie sich berühren.\nSagt: „Deine Spucke darf nicht ins Essen kommen.“\nFragt nach dem Probieren: „Fehlt noch Obst?“\nTeilt aus: Jetzt wird gegessen.",
     "kinder": "Rufen „Nein!“ und erklären, warum.\nProbieren nacheinander mit ihrem eigenen kleinen Löffel.\nEntscheiden in der Gruppe, ob noch Obst dazu soll.\nEssen ihren Joghurt.",
@@ -315,7 +321,7 @@
     ]
    },
    {
-    "phase": "Reflexion: Koch-Regeln weitersagen",
+    "phase": "Reflexion: Der Handpuppe erklären",
     "min": 5,
     "soz": [
      "kl"
@@ -326,25 +332,22 @@
      "Daumenprobe"
     ],
     "tz": [
-     4
+     4,
+     1
     ],
-    "lehrer": "Hält einen großen und einen kleinen Löffel hoch: „Wer erklärt es der Handpuppe?“\nLässt drei Kinder vormachen und sprechen.\nDaumenprobe: „Ich kann meiner Familie zeigen, wie man sauber probiert.“\nSagt: „Nehmt euer Rezept mit und erzählt die fünf Schritte zu Hause.“",
-    "kinder": "Erklären der Puppe: „Nur der kleine Löffel in den Mund, sonst kommt Spucke in die Schüssel.“\nZeigen mit dem Daumen.",
+    "lehrer": "Die Handpuppe will mit Kakaofingern Joghurt rühren. „Wer erklärt ihr, warum das keine gute Idee ist, und was sie zuerst tut?“\nZeigt noch einmal das Blatt mit den Abdrücken.\nDaumenprobe: „Ich kann zu Hause die fünf Schritte erzählen.“",
+    "kinder": "Erklären der Puppe: „Erst waschen, sonst kommt Schmutz ins Essen.“\nSprechen die fünf Schritte mit Bewegungen.\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Handpuppe"
-     },
-     {
-      "typ": "frei",
-      "name": "1 großer und 1 kleiner Löffel"
+      "name": "Handpuppe, das Blatt mit den Abdrücken"
      }
     ],
-    "kommentar": "Wer einer Puppe etwas erklärt, spricht freier als beim Antworten an die Lehrkraft. Die Regel wird zum Schluss noch einmal in Worte gefasst."
+    "kommentar": "Wer einer Puppe etwas erklärt, spricht freier als beim Antworten an die Lehrkraft. Die Abdrücke vom Anfang dienen als Beleg."
    }
   ],
-  "material": "Je Vierergruppe: 1 Tablett, 1 Schüssel, 1 großer Probierlöffel, 1 Esslöffel zum Schöpfen, 4 Teller, 4 Gabeln, 4 Becher, 4 kleine Löffel\nFür die Klasse: 2 kg Naturjoghurt (gekühlt), 6 reife Bananen, etwa 600 g Beeren der Jahreszeit oder Mandarinen\nSeife, Papierhandtücher, Nagelbürsten, Haargummis, saubere Tücher, Klebestifte, Handpuppe, Gong",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein Rezept hat eine Reihenfolge. Gekocht wird mit sauberen Händen und ohne Spucke im Essen.\n– Die fünf Bilder tragen die ganze Stunde: ordnen, danach handeln, am Ende kleben.\nDifferenzierung\n– Basis: nach dem nächsten Bild arbeiten, Vorlage an der Tafel.\n– Erweitert: Ansager-Rolle und Ordnen aus dem Kopf. Beide kochen vollständig mit.\nSicherheit\n– Allergien und Unverträglichkeiten vorher bei den Familien erfragen, besonders Milch. Betroffene Kinder bekommen einen passenden Ersatz und eine eigene Schüssel.\n– Joghurt bis zum Kochen kühlen. Obst vorher waschen und getrennt vom ungewaschenen lagern.\n– Kinder mit Magen-Darm-Beschwerden fassen keine Lebensmittel an, sie sagen die Schritte an.\nWenn die Zeit knapp wird\n– Das Kleben in die nächste Stunde verschieben, die Bilder in einem Umschlag sammeln.\nFrüh fertig\n– Die fünf Schritte dem Nachbarkind noch einmal ohne Bilder erzählen.",
+  "material": "Je Vierergruppe: 1 Tablett, 1 Schüssel, 1 großer Probierlöffel, 1 Esslöffel zum Schöpfen, 4 Teller, 4 Gabeln, 4 Becher, 4 kleine Löffel\nFür die Klasse: 2 kg Naturjoghurt (gekühlt), 6 reife Bananen, etwa 600 g Beeren der Jahreszeit oder Mandarinen\nSeife, Papierhandtücher, Nagelbürsten, Haargummis, 2 weiße Blätter, 2 Teelöffel Kakaopulver, Klebestifte, Handpuppe, Gong\nReserve: 1 Schüssel Wasser, etwas Speiseöl",
+  "notizen": "Plan B\n– Zeit knapp: Das Kleben in die nächste Stunde verschieben, die Bilder im Umschlag sammeln.\n– Kein Kakao möglich (Allergie): Fingerfarbe benutzen, nur weit weg von den Lebensmitteln.\nFrüh fertig\n– Die fünf Schritte dem Nachbarkind ohne Bilder erzählen.\nSicherheit\n– Betroffene Kinder bekommen einen passenden Ersatz und eine eigene Schüssel.\n– Joghurt bis zum Kochen kühlen. Keine frische Kiwi, Ananas oder Papaya, keine rohen Tiefkühlbeeren.\n– Kinder mit Magen-Darm-Beschwerden fassen keine Lebensmittel an, sie sagen die Schritte an.\nOrganisation\n– Kakao nach dem Einstieg sofort von den Händen waschen.",
   "sachanalyse": "Sauber anfangen\n– Vor dem Zubereiten prüft man: gesund, Schmuck ab, Haare zusammen, Ärmel hoch, Hände und Schürze sauber, Tuch bereit [[fdk 9]]\n– Zum Händewaschen gehören Seife, Handflächen, Handrücken, Fingernägel, Zwischenräume, Unterarme, Abspülen und Abtrocknen [[fdk 10]]\n– Die Waschschritte werden zuerst trocken nachgemacht und dann mit Wasser und Seife ausgeführt [[mot 3]]\nRezept und Reihenfolge\n– Ein Rezept lässt sich in fünf Teile schneiden und ordnen: Hände waschen, Geräte und Zutaten, Anleitung, gemeinsam essen, aufräumen [[mfj 13]]\n– Fast alle Milchrezepte werden kalt zubereitet und gelingen ohne Herd [[mfj 35]]\n– Frische Kiwi, Ananas und Papaya machen Milchspeisen bitter [[mfj 35]]\nProbieren und Aufräumen\n– Bei der Chefkochprobe kommt nur der kleine Löffel in den Mund, der große berührt ihn nicht [[mfj 13, 46]]\n– Zum Schluss wird Abfall entsorgt, der Platz gesäubert, das Geschirr gespült und der Lappen ausgewaschen [[fdk fdk:3]]\n– Reine Bildrezepte eignen sich zum Differenzieren [[mfj 34]]",
   "lernvoraussetzungen": "Die Kinder haben zu Hause schon beim Essenmachen zugesehen oder geholfen und können mit Löffel und Gabel umgehen. Lesen ist nicht nötig. Händewaschen ist bekannt, die gründliche Form wird neu geübt.",
   "lv": {
@@ -376,7 +379,7 @@
      "t": "Hände kurz unter Wasser halten reicht."
     },
     {
-     "t": "Mit dem Löffel aus der Schüssel probieren ist nicht schlimm, wenn man ihn ableckt und weiterrührt."
+     "t": "Was man nicht sieht, ist auch nicht an den Händen."
     }
    ],
    "kons": [
@@ -404,23 +407,27 @@
    "Der Schüler kann mit den fünf Rezeptbildern in der richtigen Reihenfolge den Ablauf beim Zubereiten ordnen.",
    "Der Schüler kann vor dem Zubereiten gründlich die Hände waschen.",
    "Der Schüler kann in der Vierergruppe mit sauberen Geräten einen Fruchtjoghurt zubereiten.",
-   "Der Schüler kann beim Probieren mit zwei Löffeln mit eigenen Worten erklären, warum der große Löffel nicht in den Mund darf."
+   "Der Schüler kann an den Kakaoabdrücken auf dem weißen Blatt mit eigenen Worten erklären, warum man vor dem Zubereiten die Hände wäscht."
   ],
   "vorher": [
    {
-    "t": "Familien nach Allergien und Unverträglichkeiten fragen",
+    "t": "Familien nach Allergien und Unverträglichkeiten fragen, besonders Milch",
     "tage": 7
+   },
+   {
+    "t": "Reserve mit Öl, Kakao und Seife einmal an der eigenen Hand ausprobieren",
+    "tage": 3
    },
    {
     "t": "Joghurt, Bananen und Obst einkaufen und kühlen",
     "tage": 1
    },
    {
-    "t": "Große Rezeptbilder drucken. Bei jedem Blatt den unteren Teil an der gestrichelten Linie abschneiden und in die fünf Bilder zerschneiden, je Kind in einen Umschlag",
+    "t": "Bilder und Karten drucken. Bei jedem Blatt den unteren Teil an der gestrichelten Linie abschneiden und zerschneiden, je Kind in einen Umschlag",
     "tage": 1
    },
    {
-    "t": "Obst waschen, Tabletts je Gruppe packen, Waschplätze mit Seife und Tüchern bestücken",
+    "t": "Obst waschen, Tabletts je Gruppe packen, 2 Waschplätze bestücken",
     "tage": 0
    }
   ],
@@ -468,29 +475,29 @@
    },
    {
     "id": "k3",
-    "name": "Startklar-Zeichen",
+    "name": "Startklar-Bilder",
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
     "saetze": 1,
     "liste": [
      {
-      "v": "Haare zusammen",
+      "v": "Haare fest",
       "r": "",
-      "bild": "zeichen:ja"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='30' cy='34' r='18'/><path d='M12 34q0-24 20-24 14 0 16 16'/><path d='M46 18q18 4 8 30'/><circle cx='23' cy='34' r='2' fill='black'/><circle cx='36' cy='34' r='2' fill='black'/><path d='M24 43q6 5 12 0'/></svg>"
      },
      {
       "v": "Ärmel hoch",
       "r": "",
-      "bild": "zeichen:ja"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 24h26v24H4zM30 24q8 12 0 24M24 26v20'/><path d='M34 30h12l8-6q6-3 6 3l-8 13q-3 6-10 6h-8'/></svg>"
      },
      {
-      "v": "Ringe und Armbänder ab",
+      "v": "Schmuck ab",
       "r": "",
-      "bild": "zeichen:ja"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='22' cy='38' r='14'/><path d='M16 24l6-10 6 10'/><rect x='42' y='22' width='16' height='20' rx='5'/><path d='M46 22V10h8v12M46 42v12h8V42'/></svg>"
      },
      {
-      "v": "Hände gewaschen",
+      "v": "Hände waschen",
       "r": "",
       "bild": "zeichen:waschen"
      }
@@ -498,11 +505,80 @@
    },
    {
     "id": "k4",
-    "name": "Erzähltext und Zutaten",
+    "name": "Erzähltext, Zutaten und Reihenfolge",
     "art": "text",
     "text": "Zum Einstieg: „Ich wollte heute Fruchtjoghurt machen. Ich habe alle Bilder aus meinem Rezeptbuch fallen lassen. Jetzt liegen sie durcheinander. Was mache ich zuerst?“\n\nJe Vierergruppe in die Gruppenschüssel:\n12 Esslöffel Naturjoghurt (jedes Kind 3)\n1 reife Banane (jedes Kind zerdrückt ein Viertel)\n1 Schälchen Beeren der Jahreszeit oder Mandarinenstücke (jedes Kind gibt ein paar dazu)\nKeine frische Kiwi, Ananas oder Papaya, keine rohen Tiefkühlbeeren.\nRichtige Reihenfolge: Hände waschen, Sachen holen, zubereiten, essen, aufräumen."
+   },
+   {
+    "id": "k5",
+    "name": "Zutatenbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Joghurt",
+      "r": "",
+      "bild": "punkte:3"
+     },
+     {
+      "v": "Banane",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 18q6 34 46 30 4-6-2-8-26 4-36-24z'/><path d='M10 18l2-8 8 2-2 6'/></svg>"
+     },
+     {
+      "v": "Obst",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='20' cy='40' r='13'/><circle cx='44' cy='42' r='12'/><circle cx='34' cy='22' r='11'/><path d='M34 11V4'/></svg>"
+     },
+     {
+      "v": "Rühren",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 34h44q-4 22-22 22T10 34z'/><path d='M34 40L50 8'/><ellipse cx='52' cy='6' rx='4' ry='5'/></svg>"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Seife oder nur Wasser?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Vormachen",
+    "Beobachten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Gibt sich auf beide Handflächen ein paar Tropfen Speiseöl und etwas Kakao. Wäscht eine Hand nur mit Wasser, die andere mit Seife.\nHält beide Hände nebeneinander: „Was ist anders? Was nehmt ihr beim Waschen mit?“",
+   "kinder": "Schauen genau hin und vergleichen die beiden Hände.\nSagen: „Die Hand ohne Seife ist noch braun und glitschig. Wir brauchen Seife.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Schüssel mit Wasser, Seife, 1 Teelöffel Speiseöl, 1 Teelöffel Kakao, Handtuch"
+    }
+   ],
+   "kommentar": "Die Kinder sehen am selben Schmutz, was die Seife leistet, und haben damit einen Grund für sie. Vorher ausprobieren. Lohnt sich, wenn die Gruppen früh aufgeräumt haben; das Ziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Der Fruchtjoghurt ist ein Rezept, das Erstklässler ganz selbst ausführen können und an dem sich zeigt, was für jedes Zubereiten gilt: erst sauber werden, dann in einer Reihenfolge handeln, am Ende Ordnung machen. Die fünf Bilder passen ebenso auf Obstsalat oder ein Frühstücksbrot.",
+   "gegenwart": "Sechsjährige hören vor dem Essen oft „Wasch dir die Hände“ und tun es kurz unter dem Hahn. Sie helfen beim Rühren und Tischdecken, haben aber selten ein Rezept vom Anfang bis zum Ende begleitet.",
+   "zukunft": "Auf die gründliche Handwäsche und das Kochen nach Bildern bauen alle späteren Küchenstunden. Die Folge „zuerst, dann, zuletzt“ kehrt beim Lesen von Anleitungen und beim Planen eines Versuchs wieder.",
+   "struktur": "Zwei Beziehungen tragen die Stunde. Was an den Händen ist, gelangt ins Essen und mit dem Essen in den Körper. Und die Schritte hängen voneinander ab: Ohne die geholten Sachen kann niemand rühren, nach dem Essen erst wird aufgeräumt.",
+   "zugang": "Kakaoabdrücke auf weißem Papier zeigen ohne ein Wort, dass Hände etwas weitertragen. Die durcheinander liegenden Bilder werfen die Frage nach der Reihenfolge auf, die jedes Kind durch Legen beantworten kann.",
+   "bildung": "Die Kinder erfahren, dass sie mit ihren Händen auf die Gesundheit anderer Einfluss haben und dass sie selbst etwas Gutes zubereiten können. Bildungsziel ist, Sauberkeit als Rücksicht zu verstehen, die man begründen kann.",
+   "reduktion": "Von der Hygiene bleiben Waschen, Startklar-Bilder und der eigene Löffel. Keime werden nicht erklärt, es heißt „Schmutz, den man nicht immer sieht“; das lässt sich später zu Bakterien und Viren ausbauen. Das Rezept hat keine Messangaben außer Löffeln.",
+   "lernaufgabe": "„Ordnet die fünf Bilder und kocht danach so, dass kein Schmutz von euren Händen ins Essen kommt.“ Die Kinder müssen die Reihenfolge selbst herstellen und sie beim Handeln benutzen. Ob sie stimmt, merken sie beim Kochen.",
+   "methodik": "Erst der sichtbare Schmutz, dann der Vers, dann das Becken: So wissen die Kinder beim Waschen, wozu es dient. Gekocht wird an einer Gruppenschüssel mit gleichen Handgriffen für alle, weil bei Einzelschüsseln das Warten auf Material den Ablauf sprengt. Geklebt wird nach dem Tun, als Erinnerung an Erlebtes.",
+   "diff": "Alle ordnen, waschen, kochen, probieren und kleben. Basis: Vorlage an der Tafel, Helferkind, Schritt nach dem Vormachen. Erweitert: Ansager-Rolle, Waschen allein nach dem Vers, Legen der Bilder aus dem Kopf. Die Lehrkraft entscheidet beim Einstieg: Wer ein Bild sicher an seinen Platz legt und begründet, bekommt die Ansager-Rolle.",
+   "schwierig": "Ein Kind wäscht nur die Handflächen: auf Daumen und Nägel zeigen und den Vers mit ihm sprechen. Jemand leckt den Löffel ab: ruhig tauschen und fragen, warum. Kinder finden die Reihenfolge „essen vor zubereiten“ lustig: den Fehler kurz spielen lassen und fragen, was dann in der Schüssel ist.",
+   "momente": "Beim Abdruck: Sagt das Kind, wohin der Kakao als Nächstes käme? Am Becken: Wäscht es Daumen und Nägel, ohne dass jemand hinzeigt? Beim Kleben: Legt es erst und prüft, oder klebt es nach Gefallen?"
+  }
  },
  "blaetter": [
   {

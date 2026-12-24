@@ -133,7 +133,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Liest die Geschichte langsam, mit Pausen nach „Nur einer“ und „keine einzige Spur“.\nSagt nur: „Ich lese noch einmal. Macht die Augen zu, wenn ihr möchtet, und seht, was passiert.“\nLiest ein zweites Mal und erklärt kein Wort vorab. Fragt ein Kind nach, erklärt sie kurz.",
+    "lehrer": "Liest die Geschichte langsam, mit Pausen nach „Nur einer“ und „keine einzige Spur“.\nSagt nur: „Ich lese noch einmal. Macht die Augen zu, wenn ihr möchtet, und seht, was passiert.“\nLiest ein zweites Mal und erklärt kein Wort vorab. Fragt ein Kind nach einem Wort, erklärt sie es kurz.",
     "kinder": "Hören zu, manche mit geschlossenen Augen.\nZeigen beim zweiten Hören mit der Hand, wenn sie etwas seltsam finden.",
     "medien": [
      {
@@ -451,7 +451,7 @@
   },
   "dida": {
    "exemplar": "Der rote Stiefel steht für alle Texte mit Leerstellen: Etwas ist da, und niemand sagt, warum. An ihm erfahren die Kinder, dass eine Geschichte Platz für eigene Gedanken lässt, so wie später Märchen, Gedichte und Bilderbücher.",
-   "gegenwart": "Verlorene Handschuhe und einzelne Stiefel sehen Erstklässler im Winter am Zaun und an der Garderobe. Sie stellen dazu ohne Aufforderung Vermutungen an. Die Geschichte nimmt diese Lust am Rätseln auf.",
+   "gegenwart": "Verlorene Handschuhe und einzelne Stiefel kennen Erstklässler im Winter vom Zaun und von der Garderobe. Wem so ein Fundstück gehört und wie es dorthin kam, lädt zum Vermuten ein. Die Geschichte nimmt diese Lust am Rätseln auf.",
    "zukunft": "Wer früh erlebt, dass zwei Deutungen gleichzeitig gelten dürfen, liest später genauer und hält offene Schlüsse aus. Auch das Anschließen an andere Beiträge wird im Klassenrat und in jedem Unterrichtsgespräch gebraucht.",
    "struktur": "Die Geschichte gibt Hinweise, die einander zu widersprechen scheinen: warm, aber keine Spur, abgestellt, aber gedreht. Aus diesen Brüchen entstehen die Deutungen, und jede lässt sich an einem Hinweis prüfen, ohne dass sie alle erklären muss.",
    "zugang": "Der echte Stiefel macht die Geschichte greifbar, und die glatte Schneefläche lässt sich leicht vorstellen. Das stumme Malen holt auch Kinder ab, deren Wörter langsamer sind als ihre Bilder.",
@@ -479,8 +479,8 @@
    ],
    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "lsa-d12-erschliessen",
-    "t": "zu Texten in unterschiedlicher medialer Form eigene Gedanken im Gespräch formulieren"
+    "id": "th26-d-mediennutzen",
+    "t": "eigene Gedanken und Meinungen zu Texten und Medien entwickeln und äußern"
    }
   },
   "ziele": [

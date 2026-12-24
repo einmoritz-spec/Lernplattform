@@ -6,7 +6,7 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Ausgaben eines Märchens nach festgelegten Aspekten vergleichen und Deutungen am Bild belegen",
+  "grobziel": "Deutungen des Wolfs in verschiedenen Ausgaben eines Märchens vergleichen und am Bild belegen",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,8 +14,8 @@
    ],
    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "Texte nach festgelegten Aspekten vergleichen,"
+    "id": "th26-d-mediennutzen",
+    "t": "sich mit anderen über Wahrnehmung, Deutung und Bewertung austauschen und dabei Fachbegriffe nutzen (z. B. Handlung, Figur, Erzähler/Erzählerin)"
    }
   },
   "grobziel2": "Bücher für ein Publikum begründet auswählen und weiterempfehlen",
@@ -26,8 +26,8 @@
    ],
    "kb": "Sprechen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "Kinderbücher und Zeitschriften aus vielfältigen Medienangeboten begründet auswählen und weiter empfehlen,"
+    "id": "th26-d-praesentieren",
+    "t": "ein Kinder- oder Sachbuch auswählen und unter Verwendung geeigneter analoger oder digitaler Präsentationsformen adressatengerecht vorstellen"
    }
   },
   "kinderziel": "Heute finden wir heraus, wie Bilder aus demselben Wolf drei verschiedene Wölfe machen.",
@@ -128,16 +128,22 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt kein Buch. Sagt: „Hört, wie sich zwei im Wald treffen. Achtet auf den Wolf.“\nLiest die Begegnung vor (Text auf dem Blatt und in den Notizen).\nFragt: „Was wisst ihr jetzt über das Aussehen des Wolfs?“ Lässt die Kinder merken: Der Text sagt dazu nichts.\nTeilt das Blatt aus: „Zwei Minuten: Zeichne auf der zweiten Seite in den Kasten deinen Wolf.“\nLässt die Blätter hochhalten: „Wer hat recht?“ und hält die Frage an der Tafel fest: „Was machen die Bilder mit dem Text?“",
+    "lehrer": "Zeigt kein Buch. Sagt: „Hört, wie sich zwei im Wald treffen. Achtet auf den Wolf.“\nLiest die Begegnung vor.\nFragt: „Was wisst ihr jetzt über das Aussehen des Wolfs?“ Lässt die Kinder merken: Der Text sagt dazu nichts.\nTeilt das Blatt aus: „Zwei Minuten: Zeichne auf der zweiten Seite in den Kasten deinen Wolf.“\nLässt die Blätter hochhalten: „Wer hat recht?“ und hält die Frage an der Tafel fest: „Was machen die Bilder mit dem Text?“",
     "kinder": "Hören zu.\nStellen fest: „Er sagt Guten Tag.“, „Man weiß nicht, wie er aussieht.“\nZeichnen ihren Wolf.\nVergleichen: groß oder klein, grinsend, mit Mantel.\nVermuten: „Jeder hat einen anderen Wolf, keiner ist falsch.“",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Text zum Vorlesen"
+     },
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafel"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der Text lässt das Aussehen offen. Die eigenen Skizzen zeigen, dass jedes Bild eine Entscheidung ist, bevor die Kinder fremde Bilder untersuchen.",
@@ -166,6 +172,11 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gruppenkärtchen"
+     },
+     {
       "typ": "frei",
       "name": "drei Ausgaben als Buch und je eine Farbkopie der Seite"
      },
@@ -185,6 +196,16 @@
      "Fertig, wenn alle vier eine gefüllte Spalte haben.",
      "Vergleicht zu viert eure Stichwörter am Bild.",
      "Spalte A, B oder C auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllt die Zeilen „Größe“ und „Farbe“ und zeigt dabei auf die Stelle im Bild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt alle Zeilen und bearbeitet die Frage mit drei Sternen: Was zeigt das Bild, das nicht im Text steht, oder was widerspricht ihm?"
+     }
     ]
    },
    {
@@ -229,6 +250,11 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stammgruppennummern"
+     },
+     {
       "typ": "frei",
       "name": "drei Farbkopien an der Tafel"
      }
@@ -267,8 +293,13 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortspeicher"
+     },
+     {
       "typ": "frei",
-      "name": "je Gruppe zwei Kärtchen"
+      "name": "je Gruppe 2 leere Kärtchen DIN A6"
      }
     ],
     "kommentar": "Die beiden sehr verschiedenen Lesenden machen deutlich, dass ein Urteil vom Zweck abhängt. Gründe müssen am Bild zu zeigen sein.",
@@ -281,6 +312,16 @@
      "Fertig, wenn zwei Kärtchen mit Weil-Satz geschrieben sind.",
      "Zeigt zu jedem Grund die Stelle im Bild.",
      "Zwei Empfehlungskärtchen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nennt für jede Empfehlung einen Grund, den man im Bild zeigen kann."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennt zwei Gründe und sagt dazu, warum eine andere Ausgabe weniger passt."
+     }
     ]
    },
    {
@@ -307,7 +348,7 @@
      },
      {
       "typ": "frei",
-      "name": "die 16 Kärtchen"
+      "name": "die 16 beschriebenen Kärtchen"
      }
     ],
     "kommentar": "Die Empfehlungen werden echt ausgestellt. Widersprüche führen zurück zu den Bildern und nicht zu bloßen Vorlieben.",
@@ -337,16 +378,17 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafel"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der Rückblick auf die eigene Skizze zeigt, was sich im Blick auf Bilder verändert hat. Der geschriebene Satz prüft die Einsicht bei jedem Kind.",
     "kommentarAp": "Der Satz gibt auch stillen Kindern eine Stimme und wird nicht benotet."
    }
   ],
-  "material": "Drei verschiedene illustrierte Rotkäppchen-Ausgaben (A, B, C) und je eine Farbkopie der Begegnungsseite\nJe Kind das Blatt „Ein Märchen, drei Wölfe“ (mit Skizzenkasten und Schlusssatz)\n16 Kärtchen für die Empfehlungen, Gruppenkärtchen A1 bis C2, Stammgruppennummern 1 bis 8, Magnete\nBüchertisch, Tafel mit Wortspeicher; Werkzeug der App: Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Verschiedene Bilder zum selben Märchen sind verschiedene Deutungen. Jede Deutung muss man am Bild zeigen können.\nVorbereitung\n– Drei illustrierte Ausgaben von Rotkäppchen aus der Bücherei. Sie müssen die Begegnung im Wald zeigen und den Wolf sichtbar verschieden. Als A, B und C beschriften.\n– Von jeder Begegnungsseite eine Farbkopie für die Klasse, im Rahmen der Regeln für Kopien an Schulen.\nText zum Vorlesen (Grimm, gemeinfrei)\n– „Wie nun Rotkäppchen in den Wald kam, begegnete ihm der Wolf. Rotkäppchen aber wusste nicht, was das für ein böses Tier war, und fürchtete sich nicht vor ihm. ‚Guten Tag, Rotkäppchen‘, sprach er. ‚Schönen Dank, Wolf.‘ ‚Wo hinaus so früh, Rotkäppchen?‘ ‚Zur Großmutter.‘“\nGruppen\n– Erst sechs Expertengruppen zu viert (je zwei für A, B, C), dann acht Stammgruppen zu dritt. Vorher die Kärtchen „A1“ bis „C2“ und eine Stammgruppennummer 1 bis 8 austeilen.\nWortspeicher\n– riesig, winzig, schaut an, schaut weg, ganz nah, weit weg, dunkel, hell, gefährlich, freundlich, lächerlich\nLösungen\n– Die Einträge hängen von den gewählten Büchern ab. Richtig ist, was man am Bild zeigen kann.\nDifferenzierung\n– Basis: nur die Zeilen mit einem Stern (Größe, Farbe), am Bild zeigen. Beim Empfehlen reicht ein Grund.\n– Erweitert: alle Zeilen und die Frage mit drei Sternen. Beim Vergleich benennen, ob das Bild etwas hinzufügt oder widerspricht.\nWenn die Zeit knapp wird\n– Die Zeile „Ganz nah oder weit weg“ streichen und nur eine Empfehlung schreiben (für das kleine Kind).",
+  "material": "Drei verschiedene illustrierte Rotkäppchen-Ausgaben (A, B, C) und je eine Farbkopie der Begegnungsseite\nJe Kind das Blatt „Ein Märchen, drei Wölfe“\n16 leere Kärtchen DIN A6 für die Empfehlungen, Büchertisch, Magnete, Tafel\nFür die Reserve 24 Klebezettel",
+  "notizen": "Erwartete Ergebnisse\n– Die Einträge hängen von den gewählten Büchern ab. Richtig ist, was man am Bild zeigen kann.\n– Zum Text: Er nennt den Wolf „böse“, sagt aber nichts über sein Aussehen. Zeigt ein Bild ihn freundlich, ist das ein Gegensatz.\n\nGruppen\n– Erst sechs Expertengruppen zu viert (je zwei für A, B, C). A1 nutzt das Buch, A2 die Kopie. Dann acht Stammgruppen zu dritt.\n– Jedes Kind bekommt ein Kärtchen „A1“ bis „C2“ und eine Gruppennummer.\n\nPlan B\n– Nur zwei passende Ausgaben: als dritte die eigene Skizze eines Kindes vergleichen.\n– Ein Expertenkind fehlt: Das Gruppenpaar bildet eine Dreiergruppe.\n\nWenn die Zeit knapp wird\n– Die Zeile „Ganz nah oder weit weg“ streichen und nur eine Empfehlung schreiben.",
   "sachanalyse": "Verschiedene Bilder zum gleichen Text\n– Besonders bei Märchen ist der Vergleich mehrerer Bilderbücher zum selben Text ergiebig [[spin10 219–220]]\n– Zur Analyse gehören auch Bezüge zu anderen Texten, etwa Märchen, und zu Werk und Leben der Künstlerinnen und Künstler [[staiger22 6–11]]\n– In den 1970er-Jahren stellten Parodien und Grimm-Bearbeitungen, etwa von Janosch oder Ungerer, alte Werte infrage [[thi 218–222]]\nWie Bild und Text sich verhalten\n– Bei der Anreicherung leisten Bild und Text eigene Beiträge, zusammen entsteht mehr als aus jedem allein [[staiger22 16–17]]\n– Ein Widerspruch, bei dem sich beide ausschließen, kommt sehr selten vor [[staiger22 16–17]]\n– Auch paralleles Erzählen ist keine bloße Doppelung: In „Wo die wilden Kerle wohnen“ wachsen mit dem Wald im Text die Bilder [[thi 224–226]]\nGenau hinsehen\n– Die Seite lenkt den Blick, schreibt den Weg der Augen aber nicht vor [[staiger22 5–6]]\n– Orte wie der Wald können im Bild für Gefahr stehen [[staiger22 18–22]]\n– Bilderbücher sollen neugierig und kritisch betrachtet werden [[thi 227–228]]",
   "lernvoraussetzungen": "Die Kinder kennen das Märchen von Rotkäppchen in einer Fassung und lesen kurze Texte sicher. Sie haben Figuren schon beschrieben und wissen, dass Bücher Bilder und Text verbinden. Die Arbeit in wechselnden Gruppen ist ihnen bekannt oder wird kurz erklärt.",
   "lv": {
@@ -416,7 +458,169 @@
    "Die Schülerinnen und Schüler können in der Stammgruppe mit Belegen aus dem Bild die Deutungen des Wolfs in drei Ausgaben vergleichen.",
    "Die Schülerinnen und Schüler können beim Vergleich von vorgelesenem Text und Bild genau eine Angabe, die nur das Bild macht, benennen.",
    "Die Schülerinnen und Schüler können für ein bestimmtes Publikum mit zwei Gründen aus den Bildern eine der drei Ausgaben empfehlen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was denkt dieser Wolf?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Schreiben"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Verteilt Klebezettel: „Wählt eine Ausgabe. Was denkt der Wolf genau auf diesem Bild? Schreibt eine Denkblase.“\nKlebt drei Denkblasen zu verschiedenen Ausgaben nebeneinander und fragt: „Warum denken die Wölfe Verschiedenes, obwohl der Text gleich ist?“",
+   "kinder": "Schauen auf Haltung und Blick und schreiben einen Gedanken, zum Beispiel „Die sieht lecker aus.“ oder „Wie höflich sie ist.“\nBegründen ihre Denkblase mit einer Einzelheit im Bild.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 2 Klebezettel, die drei Farbkopien"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Empfehlungen früh stehen. Um dem Wolf einen Gedanken zu geben, muss das Paar Blick und Haltung deuten und merkt, dass dieser Gedanke vom Bild abhängt."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Text zum Vorlesen (Grimm)",
+    "art": "text",
+    "text": "Wie nun Rotkäppchen in den Wald kam, begegnete ihm der Wolf. Rotkäppchen aber wusste nicht, was das für ein böses Tier war, und fürchtete sich nicht vor ihm. „Guten Tag, Rotkäppchen“, sprach er. „Schönen Dank, Wolf.“ „Wo hinaus so früh, Rotkäppchen?“ „Zur Großmutter.“"
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild und Wortspeicher",
+    "art": "text",
+    "text": "Was machen die Bilder mit dem Text?\n\nWortspeicher: riesig, winzig, schaut an, schaut weg, ganz nah, weit weg, dunkel, hell, gefährlich, freundlich, lächerlich\n\nFür ... empfehlen wir Ausgabe ..., weil ...\n\nJedes Bild ist eine Deutung. Man kann sie am Bild belegen."
+   },
+   {
+    "id": "k3",
+    "name": "Gruppenkärtchen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A1",
+      "r": "",
+      "bild": "",
+      "n": 4
+     },
+     {
+      "v": "A2",
+      "r": "",
+      "bild": "",
+      "n": 4
+     },
+     {
+      "v": "B1",
+      "r": "",
+      "bild": "",
+      "n": 4
+     },
+     {
+      "v": "B2",
+      "r": "",
+      "bild": "",
+      "n": 4
+     },
+     {
+      "v": "C1",
+      "r": "",
+      "bild": "",
+      "n": 4
+     },
+     {
+      "v": "C2",
+      "r": "",
+      "bild": "",
+      "n": 4
+     },
+     {
+      "v": "Gruppe 1",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "Gruppe 2",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "Gruppe 3",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "Gruppe 4",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "Gruppe 5",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "Gruppe 6",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "Gruppe 7",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "Gruppe 8",
+      "r": "",
+      "bild": "",
+      "n": 3
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Drei illustrierte Rotkäppchen-Ausgaben ausleihen, die den Wolf bei der Begegnung sichtbar verschieden zeigen, und als A, B, C beschriften",
+    "tage": 7
+   },
+   {
+    "t": "Von jeder Begegnungsseite eine Farbkopie machen, im Rahmen der Regeln für Kopien an Schulen",
+    "tage": 3
+   },
+   {
+    "t": "Blätter kopieren, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Die drei Farbkopien für die Tafel bereitlegen und Büchertisch aufbauen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Begegnung mit dem Wolf steht in jeder Ausgabe fast gleich im Text und sieht doch jedes Mal anders aus. An dieser einen Stelle lässt sich zeigen, dass Illustrieren Deuten ist. Das gilt für jede Geschichte, die verschiedene Menschen bebildert haben.",
+   "gegenwart": "Rotkäppchen kennen die Kinder meist aus einer bestimmten Fassung und halten deren Wolf leicht für den richtigen. In vierter Klasse wählen sie selbst Bücher aus und geben Jüngeren Tipps. Dafür brauchen sie mehr als „gefällt mir“.",
+   "zukunft": "Fassungen nach festen Aspekten zu vergleichen und Urteile zu belegen, braucht später jede Textanalyse, auch beim Vergleich von Buch und Film. Die Empfehlung mit Weil-Satz ist eine erste schriftliche Stellungnahme.",
+   "struktur": "Der Text legt fest, dass der Wolf böse ist und höflich spricht, lässt sein Aussehen aber offen. Das Bild entscheidet über Größe, Farbe, Blick und Nähe und damit darüber, wie gefährlich er wirkt. Welche Ausgabe passt, hängt außerdem davon ab, für wen sie gedacht ist.",
+   "zugang": "Die eigene Skizze zeigt jedem Kind, dass es selbst eine Entscheidung über den Wolf getroffen hat. Die Verschiedenheit der Skizzen wirft die Frage auf, was Bilder mit dem Text machen. Danach wird an drei gedruckten Büchern geprüft.",
+   "reduktion": "Verglichen wird nur eine Szene mit fünf Fragen. Handlung, Schluss und Entstehungszeit der Ausgaben bleiben weg. Die Einordnung in Arten von Text-Bild-Verhältnissen wird auf „hinzufügen“ und „widersprechen“ gekürzt. Das genügt, weil die Kinder damit jede Beobachtung am Bild benennen können.",
+   "methodik": "Im Gruppenpuzzle ist jedes Kind für eine Ausgabe allein zuständig, so kann keines nur zuhören. Die gemeinsame Tabelle zwingt, dieselbe Frage an drei Bilder zu stellen. Geurteilt wird erst nach dem Vergleich, und für zwei sehr verschiedene Lesende, damit ein Geschmacksurteil nicht reicht.",
+   "diff": "Alle untersuchen eine Ausgabe, berichten und empfehlen. Basis füllt die Zeilen Größe und Farbe und nennt einen Grund. Erweitert füllt alle Zeilen, sucht einen Gegensatz zum Text und begründet auch die Ablehnung. Die Lehrkraft entscheidet nach fünf Minuten Expertenarbeit: Wer noch keine Stichwörter hat, beginnt nur mit der Größe.",
+   "schwierig": "In der Stammgruppe wird nur abgeschrieben: fordern, dass an der Farbkopie gezeigt wird. Kinder streiten, welcher Wolf der richtige ist: auf den Text verweisen, der das Aussehen offenlässt. Begründungen wie „weil es schön ist“: nachfragen, was man im Bild sieht und für wen das passt."
+  }
  },
  "blaetter": [
   {
@@ -515,7 +719,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 40
+     "zh": 56
     },
     {
      "typ": "ueberschrift",

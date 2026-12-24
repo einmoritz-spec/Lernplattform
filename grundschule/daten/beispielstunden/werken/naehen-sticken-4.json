@@ -178,13 +178,13 @@
     "kinder": "Schauen auf die großen Schritte.\nEin Kind hält die Nadel mit dem Öhr nach oben, das andere schiebt die Falte durch und zieht ein kurzes Ende heraus.\nTauschen die Rollen, bis beide Nadeln eingefädelt sind.",
     "medien": [
      {
+      "typ": "frei",
+      "name": "24 stumpfe Stopfnadeln mit Korken, Pappnadel mit Schnur"
+     },
+     {
       "typ": "karten",
       "ref": "k1",
       "name": "Einfädel-Schritte"
-     },
-     {
-      "typ": "frei",
-      "name": "24 stumpfe Stopfnadeln mit Korken, Pappnadel mit Schnur"
      }
     ],
     "kommentar": "Das Einfädeln ist die häufigste Hürde beim Nähen. Zu zweit hat das Kind beide Hände für die Falte frei.",
@@ -227,13 +227,13 @@
     "kinder": "Knoten am langen Ende des eigenen Fadens.\nZiehen die Nadel durch das Lochbrettchen und prüfen.\nRutscht der Knoten durch, knoten sie ein zweites Mal genau auf den ersten.\nSagen: „Er ist jetzt dicker als das Loch.“",
     "medien": [
      {
+      "typ": "frei",
+      "name": "je Paar 1 Lochbrettchen aus Karton"
+     },
+     {
       "typ": "karten",
       "ref": "k2",
       "name": "Knotenkarte"
-     },
-     {
-      "typ": "frei",
-      "name": "je Paar 1 Lochbrettchen aus Karton mit kleinem Loch"
      }
     ],
     "kommentar": "Die Probe macht Kriterium und Ergebnis sichtbar, ohne dass die Lehrkraft urteilen muss.",
@@ -276,13 +276,13 @@
     "kinder": "Fädeln nach dem Muster, zuerst ein Filzstück an den Anfangsknoten.\nPrüfen mit dem Partnerkind das Muster.\nNehmen die Nadel ab, knoten am letzten Filz und binden die Schlaufe.",
     "medien": [
      {
+      "typ": "frei",
+      "name": "je Kind 5 Filzquadrate und 8 Halmstücke in einer Schale"
+     },
+     {
       "typ": "karten",
       "ref": "k3",
       "name": "Musterstreifen"
-     },
-     {
-      "typ": "frei",
-      "name": "je Kind 5 Filzquadrate mit kleinem Loch und 8 Halmstücke in einer Schale"
      }
     ],
     "kommentar": "Die Kette zeigt sofort, ob Anfangs- und Endknoten halten. Filz zuerst, weil der Knoten in einem Halm verschwinden würde.",
@@ -327,7 +327,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Leine mit Klammern"
+      "name": "Wäscheleine mit Klammern"
      },
      {
       "typ": "karten",
@@ -338,8 +338,8 @@
     "kommentar": "Die drei Wörter an der Tafel werden zur Checkliste für das erste Nähen."
    }
   ],
-  "material": "Je Kind: 1 stumpfe Stopfnadel mit großem Öhr und Korken, 5 Filzquadrate (3 cm) mit kleinem Loch, 8 Papierhalmstücke (3 cm)\nJe Paar: 1 Knäuel Baumwollgarn, 1 Stoffschere, 1 Lochbrettchen aus Karton\nFür Basis: dicke Wolle, schmales Klebeband, 6 Nadeln mit sehr großem Öhr\nAußerdem: Pappnadel mit Schnur, Wäscheleine und Klammern, 1 fertige Kette",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Vor dem Nähen braucht der Faden die richtige Länge, muss durchs Öhr und bekommt einen Knoten, der nicht durchrutscht.\n– Kein Stich, keine Naht. Gefädelt wird nur durch vorbereitete Löcher und Halme.\nDifferenzierung\n– Basis: dicke Wolle, sehr großes Öhr, Muster erst legen. Für die dicke Wolle sind die Filzlöcher etwas größer.\n– Erweitert: eigenes Muster, Fäden verbinden, anderen mit Worten helfen.\n– Jedes Kind misst, fädelt ein, knotet und prüft selbst.\nSicherheit\n– Nadeln abzählen, im Korken ablegen, am Platz bleiben. Am Ende wieder zählen.\n– Schere geschlossen weitergeben. Die Kette kommt nicht um den Hals.\nFrühe Kinder\n– Sie fädeln eine zweite kurze Kette aus Resten oder helfen beim Aufhängen.\nWenn die Zeit knapp wird\n– Kette mit drei Filzstücken: Filz, Halm, Halm, Filz, Halm, Halm, Filz.",
+  "material": "Je Kind: 1 stumpfe Stopfnadel mit großem Öhr und Korken, 5 Filzquadrate (3 cm) mit kleinem Loch, 8 Papierhalmstücke (3 cm)\nJe Paar: 1 Knäuel Baumwollgarn, 1 Stoffschere, 1 Lochbrettchen aus Karton\nFür Basis: dicke Wolle, schmales Klebeband, 6 Nadeln mit sehr großem Öhr\nLehrkraft: Pappnadel mit dicker Schnur, Wäscheleine und Klammern, 1 fertige Kette\nReserve: je Paar 2 Fadenreste (etwa 20 cm)",
+  "notizen": "Plan B\n– Zeit knapp: Kette mit drei Filzstücken: Filz, Halm, Halm, Filz, Halm, Halm, Filz.\n– Faden verknotet sich beim Fädeln: Nadel hängen lassen, bis er sich ausgedreht hat.\nErwartetes Ergebnis\n– Kette aus 5 Filzstücken und 8 Halmen mit Anfangsknoten, Endknoten und Schlaufe.\nSicherheit\n– Nadeln abzählen, im Korken ablegen, am Platz bleiben. Am Ende wieder zählen.\n– Schere mit dem Griff voran weitergeben. Die Kette kommt nicht um den Hals.\nOrganisation\n– Für dicke Wolle die Filzlöcher etwas größer schneiden.\n– Frühe Kinder fädeln eine zweite kurze Kette aus Resten oder helfen beim Aufhängen.",
   "sachanalyse": "Den Faden vorbereiten\n– Zuschneiden auf passende Länge, Einfädeln und Endknoten gehören zur Vorbereitung beim Nähen [[lpwe26 13]]\n– Der Überhandknoten dient zum Anbinden oder Festknoten [[lpwe10 14]]\n– Mit zwei Fäden verlängert derselbe Knoten einen Faden [[lpwe10 14]]\n– Auch das Fadenende wird später sachgemäß gesichert [[lpwe26 13]]\nWerkzeug und Übung\n– Stopfnadeln, Nähnadeln und Sticknadeln gibt es in verschiedenen Stärken [[oot 48]]\n– Fädelspiele arbeiten mit Filz, Garnresten, Schere, Nadel und Lochzange [[oot 11]]\n– Beim Einfädeln und Fädeln wird die Kleinmotorik kontrolliert und gesteuert [[oot 12]]\n– In der 2. Schulstufe üben Kinder unter Anleitung den Umgang mit Nadel und Faden sowie mit der Schere auf Papier und Stoff [[oot 18, 19]]",
   "lernvoraussetzungen": "Die Kinder können mit der Schere einen Faden durchschneiden, zu zweit abwechselnd arbeiten und ein einfaches Muster fortsetzen. Kurze Arbeitsaufträge können sie lesen.",
   "lv": {
@@ -409,7 +409,7 @@
     "tage": 2
    },
    {
-    "t": "12 Lochbrettchen aus Karton mit Loch und die Karten vorbereiten",
+    "t": "12 Lochbrettchen aus Karton mit kleinem Loch schneiden, Karten drucken und schneiden, 1 Kette vorfädeln",
     "tage": 1
    },
    {
@@ -427,19 +427,19 @@
     "saetze": 12,
     "liste": [
      {
-      "v": "1. Lege das Fadenende um die Nadel.",
+      "v": "1. Um die Nadel falten",
       "r": "",
-      "bild": "zeichen:pfeil"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 36h70'/><ellipse cx='84' cy='36' rx='8' ry='5'/><path d='M8 58H40Q50 58 50 36T40 16H16' stroke='#c00' stroke-width='3'/></svg>"
      },
      {
-      "v": "2. Drücke die Falte ganz platt und ziehe die Nadel heraus.",
+      "v": "2. Falte platt drücken",
       "r": "",
-      "bild": "zeichen:fuehlen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M20 40h40q8 0 8 -6t-8-6H20' stroke='#c00' stroke-width='4'/><path d='M50 6v14M45 15l5 6 5-6M50 62V48M45 53l5-6 5 6'/></svg>"
      },
      {
-      "v": "3. Schiebe die Falte durch das Öhr und ziehe das Ende durch.",
+      "v": "3. Falte durchs Öhr",
       "r": "",
-      "bild": "zeichen:zuzweit"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='56' cy='35' rx='10' ry='28'/><path d='M10 31h62q10 4 0 8H10' stroke='#c00' stroke-width='3'/><path d='M78 35h16M88 29l6 6-6 6'/></svg>"
      }
     ]
    },
@@ -452,7 +452,7 @@
     "saetze": 12,
     "liste": [
      {
-      "v": "Schlaufe legen, Ende durchstecken, zuziehen.",
+      "v": "Schlaufe, Ende durch, ziehen",
       "r": "",
       "bild": "bilder/werken/ueberhandknoten-zeichnung.webp"
      }
@@ -467,7 +467,7 @@
     "saetze": 12,
     "liste": [
      {
-      "v": "Knoten, Filz, Halm, Halm, Filz, Halm, Halm, Filz und so weiter",
+      "v": "Filz, Halm, Halm, Filz",
       "r": "",
       "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 60' width='300' height='60'%3E%3Cline x1='0' y1='30' x2='300' y2='30' stroke='black' stroke-width='2'/%3E%3Ccircle cx='6' cy='30' r='5' fill='black'/%3E%3Crect x='18' y='12' width='30' height='36' fill='%239bb7d9' stroke='black' stroke-width='2'/%3E%3Crect x='52' y='23' width='36' height='14' rx='3' fill='white' stroke='black' stroke-width='2'/%3E%3Crect x='92' y='23' width='36' height='14' rx='3' fill='white' stroke='black' stroke-width='2'/%3E%3Crect x='132' y='12' width='30' height='36' fill='%239bb7d9' stroke='black' stroke-width='2'/%3E%3Crect x='166' y='23' width='36' height='14' rx='3' fill='white' stroke='black' stroke-width='2'/%3E%3Crect x='206' y='23' width='36' height='14' rx='3' fill='white' stroke='black' stroke-width='2'/%3E%3Crect x='246' y='12' width='30' height='36' fill='%239bb7d9' stroke='black' stroke-width='2'/%3E%3C/svg%3E"
      }
@@ -485,7 +485,43 @@
    "Die Schülerinnen und Schüler können zu zweit mit dem Falttrick sicher die Stopfnadel einfädeln.",
    "Die Schülerinnen und Schüler können am Ende des eigenen Fadens fest einen Überhandknoten knüpfen.",
    "Die Schülerinnen und Schüler können am Lochbrettchen ehrlich und genau den eigenen Knoten prüfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Aus zwei mach eins",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar zwei kurze Fadenreste: „Euer Faden ist zu kurz. Macht mit dem gleichen Knoten aus zwei Fäden einen langen.“\nLässt prüfen: „Zieht vorsichtig an beiden Enden. Hält es?“",
+   "kinder": "Legen die beiden Enden nebeneinander, schlingen mit beiden zusammen einen Überhandknoten und ziehen. Sagen: „Jetzt ist er lang genug.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 2 Fadenreste"
+    }
+   ],
+   "kommentar": "Derselbe Knoten bekommt eine zweite Aufgabe, und Reste werden nutzbar. Sie lohnt sich, wenn die Ketten früh hängen."
+  },
+  "dida": {
+   "exemplar": "Zuschneiden, Einfädeln und Sichern stehen vor jeder Näharbeit, gleich welcher Stich folgt. An der Kette zeigt sich, dass ein Werkstück schon an der Vorbereitung scheitern kann.",
+   "gegenwart": "Ketten aus Perlen oder Nudeln haben viele schon gefädelt und dabei erlebt, dass alles wieder herunterrutscht. Einen Faden selbst für eine Nadel vorzubereiten, hat meist ein Erwachsener übernommen.",
+   "zukunft": "Die drei Schritte werden beim Annähen eines Knopfes in Klasse 3 und beim Nähen in Klasse 4 vorausgesetzt. Den Faden am eigenen Arm abzumessen, bleibt auch ohne Lineal nützlich.",
+   "struktur": "Die Länge hängt von der Armlänge ab, denn ein zu langer Faden verheddert sich und ein zu kurzer reicht nicht. Die Falte macht das Fadenende steif genug für das Öhr. Ob der Knoten hält, entscheidet das Verhältnis von Knotendicke und Lochgröße.",
+   "zugang": "Alles purzelt vom Faden, ohne dass jemand etwas erklärt. Die Kinder sehen sofort, was fehlt, und die fertige Kette zeigt, wofür sich die Mühe lohnt.",
+   "reduktion": "Es wird nicht genäht: Gefädelt wird durch vorbereitete Löcher und Halme, mit stumpfer Nadel. Nur ein Knoten kommt vor. Dass man beim Nähen Anfang und Ende auch vernähen kann, bleibt weg.",
+   "methodik": "Jeder Schritt wird einzeln geübt und sofort gebraucht, statt alles vorzumachen und dann arbeiten zu lassen. Messen und Einfädeln geschehen zu zweit, weil dafür mehr als zwei Hände helfen. Den Knoten macht jedes Kind allein und prüft ihn am Lochbrettchen, bevor die Kette davon abhängt.",
+   "diff": "Alle messen, fädeln ein, knoten, prüfen und fädeln eine Kette. Basis nimmt dicke Wolle mit umwickelter Spitze und legt das Muster erst auf den Tisch, Erweitert plant ein eigenes Muster und verlängert den Faden. Wer beim Falttrick dreimal am Öhr vorbeikommt, wechselt zur Nadel mit dem sehr großen Öhr.",
+   "schwierig": "Die Falte ist nicht platt und geht nicht durchs Öhr: noch einmal fest zwischen Daumen und Zeigefinger drücken. Der Knoten sitzt mitten im Faden: locker lassen und mit dem Finger ans Ende schieben, bevor er festgezogen wird. Die Nadel rutscht beim Fädeln ab: den Faden kurz hinter dem Öhr mit festhalten."
+  }
  },
  "blaetter": []
 }

@@ -121,7 +121,7 @@
       "name": "Zahnradspiel zum Zeigen"
      }
     ],
-    "kommentar": "Am eigenen Körper wird der Kontakt an den Fingern spürbar. Das erklärt später, warum die Räder gegeneinander drehen."
+    "kommentar": "Am eigenen Körper wird der Kontakt an den Fingern spürbar. Das hilft später zu verstehen, warum das zweite Rad andersherum läuft."
    },
    {
     "phase": "Zwei Räder mit Gesichtern",
@@ -139,11 +139,11 @@
      2
     ],
     "lehrer": "Gibt je Paar Platte, zwei Räder, eine Kurbel und zwei runde Etiketten.\nSagt: „Klebt auf jedes Rad ein Gesicht. Steckt die Räder so, dass sich die Zähne berühren. Eine Hand hält die Platte, eine dreht.“\nGibt jedem Paar eine rote Pfeilkarte: „Legt sie neben das Kurbelrad. Dreht immer so herum, wie der rote Pfeil zeigt.“\nFragt an den Tischen: „Lachen beide Gesichter gleich herum?“\nNennt dabei die Wörter Zahnrad, Zähne, Kurbel, Platte und lässt zeigen.",
-    "kinder": "Malen Gesichter auf die Etiketten und kleben sie auf.\nStecken die Räder, legen die rote Karte an und kurbeln langsam in Pfeilrichtung.\nKreisen mit dem Finger so wie jedes Rad.",
+    "kinder": "Malen Gesichter auf die Etiketten und kleben sie auf.\nStecken die Räder, legen die rote Karte an das Kurbelrad und kurbeln langsam in Pfeilrichtung.\nKreisen mit dem Finger so wie jedes Rad.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar Zahnradspiel mit Grundplatte, 2 Räder, Kurbelknopf, 2 runde Etiketten, Stifte"
+      "name": "je Paar Zahnradspiel, 2 Räder, Kurbelknopf, 2 Etiketten, Stifte"
      },
      {
       "typ": "karten",
@@ -156,7 +156,7 @@
       "name": "Pfeilkarten"
      }
     ],
-    "kommentar": "Die Gesichter machen die Drehrichtung sichtbar, weil man sieht, wohin Kinn und Haare wandern. Beide Kinder wechseln das Kurbeln.",
+    "kommentar": "Die Gesichter machen die Drehrichtung sichtbar, weil man sieht, wohin Kinn und Haare wandern. Weil beide kurbeln, spürt jedes Kind den Widerstand der Räder.",
     "auftrag": [
      "8 Minuten",
      "Steckt zwei Räder mit Gesicht und kurbelt.",
@@ -164,7 +164,7 @@
      "Auftragskarten, Zeigen",
      "Fertig, wenn beide Kinder einmal gekurbelt haben.",
      "Zeigt eure Drehung mit dem Finger",
-     "Auftragskarten 1 bis 3"
+     "Auftragskarten Gesicht malen, Räder stecken, Kurbeln"
     ]
    },
    {
@@ -194,7 +194,7 @@
       "name": "Pfeilkarten"
      }
     ],
-    "kommentar": "Vor dem Kurbeln festlegen heißt, das Ergebnis mit der Vermutung zu vergleichen. Die Farbe ersetzt links und rechts, die viele Kinder noch nicht sicher unterscheiden.",
+    "kommentar": "Wer vor dem Kurbeln zeigt, hat etwas zu vergleichen. Die Farbe ersetzt links und rechts, die viele noch nicht sicher unterscheiden.",
     "auftrag": [
      "8 Minuten",
      "Vermute und probiere: Wie dreht das dritte Rad?",
@@ -202,7 +202,7 @@
      "Pfeilkarten, Finger zum Zeigen",
      "Fertig, wenn neben jedem Rad eine Pfeilkarte liegt.",
      "Ein Nachbarpaar schaut mit",
-     "Auftragskarten 4 und 5"
+     "Auftragskarten Vermuten und Pfeil legen"
     ],
     "teile": [
      {
@@ -230,7 +230,7 @@
      4
     ],
     "lehrer": "Baut vorne eine Kette mit drei Rädern und rückt das mittlere ein Stück weg.\nKurbelt wortlos und zeigt auf das stehende Gesicht.\nFragt: „Warum lacht dieses Gesicht nicht mehr mit?“\nLässt ein Kind die Lücke schließen.\nZeigt einen Handquirl und dreht ihn langsam: „Wo sind die Zahnräder? Wie drehen die beiden Besen?“",
-    "kinder": "Sehen genau hin und melden sich.\nSagen: „Die Zähne fassen nicht“, „Da ist ein Loch.“\nSchieben das Rad wieder heran.\nSehen, dass die Besen des Quirls gegeneinander drehen.",
+    "kinder": "Sehen genau hin und melden sich.\nSagen: „Die Zähne fassen nicht“, „Da ist ein Loch.“\nSchieben das Rad wieder heran.\nSehen, dass die Besen des Quirls gegeneinander drehen. Zwei Kinder kreisen es mit den Armen nach.",
     "medien": [
      {
       "typ": "frei",
@@ -267,12 +267,12 @@
       "name": "Kisten für die Teile"
      }
     ],
-    "kommentar": "Das Vorführen mit festem Satzanfang lässt auch stille Kinder sprechen. Das gemeinsame Zählen sichert das Material."
+    "kommentar": "Der feste Satzanfang lässt auch stille Kinder sprechen. Das gemeinsame Zählen sichert das Material."
    }
   ],
-  "material": "Je Paar (12 Paare): 1 Zahnrad-Steckspiel mit Grundplatte, 4 Räder (mindestens 2 gleich groß), 1 Kurbelknopf, 2 runde Etiketten, Filzstifte\nVorführung: 1 Platte mit 3 Rädern, 1 Handquirl mit Kurbel\n24 Pfeilkarten rot und 24 blau (je Paar 2 rot, 2 blau), 1 Kiste je Paar",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Greifen zwei Räder ineinander, dreht das eine das andere mit, und zwar andersherum.\n– Kein Motor, keine Zahlen zur Geschwindigkeit.\nDifferenzierung\n– Basis: zwei Räder, Drehrichtung mit dem Arm zeigen.\n– Erweitert: vier Räder mit Voraussage, danach die Dreierknobelei.\n– Alle kurbeln selbst.\nWenn die Räder klemmen\n– Drei Räder, die sich alle gegenseitig berühren, lassen sich nicht drehen. Nicht mit Gewalt kurbeln, sondern fragen, warum.\nSicherheit\n– Kleine Teile nicht in den Mund. Lange Haare zurückbinden, Räder nicht an Haare und Kleidung halten.\nFrühe Kinder\n– Eine eigene lange Kette bauen und die Farben der letzten Räder voraussagen.\nWenn die Zeit knapp wird\n– Nur eine Pfeilfarbe je Rad zeigen lassen, die Vorführung auf ein Paar kürzen.",
-  "sachanalyse": "Getriebe und Drehrichtung\n– Ein Getriebe zwischen Antrieb und Arbeitsteil kann die Drehrichtung ändern [[lpwe10 25]]\n– Zahnräder gehören wie Riemen und Kette zu den Getrieben [[lpwe10 25]]\n– Bei Zahnrädern dreht sich das größere langsamer [[leizahn]]\nZahnräder in Geräten\n– Im Handbohrer mit Kurbel stecken nur passend aufeinander abgestimmte Zahnräder, eine Kette fand sich beim Öffnen nicht [[moeller18 170]]\n– Am Handbohrer ändert das Getriebe zugleich Drehzahl und Ebene der Drehung [[moeller18 163–164]]\nWie Kinder denken\n– Zweitklässler vermuteten bei einem Quirl mit verstecktem Getriebe alle Zahnräder, erklären konnten die Drehzahl erst Viertklässler [[moeller18 165]]\n– Manche stellen Bauteile nur nebeneinander und denken die Weitergabe der Bewegung nicht mit [[moeller18 162]]\n– Vorstellungen zur Technik entstehen oft erst beim Reden, Gesten helfen dabei [[moeller18 159]]",
+  "material": "Je Paar (12): 1 Zahnrad-Steckspiel mit Grundplatte, 4 Räder (mindestens 2 gleich groß), 1 Kurbelknopf, 2 runde Etiketten, Filzstifte, 1 Kiste\nPfeilkarten: je Paar 2 rot und 2 blau\nLehrkraft: Platte mit 3 Rädern, Handquirl mit Kurbel",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Räder mit Pfeilen belegen, nur ein Paar führt vor.\n– Zu wenige Spiele: Vierergruppen, jedes Kind kurbelt reihum.\nErwartete Ergebnisse\n– Zwei Räder drehen gegeneinander. In der Reihe wechselt die Farbe: rot, blau, rot, blau. Drei Räder im Dreieck lassen sich nicht drehen.\nSicherheit\n– Kleine Teile nicht in den Mund. Lange Haare zurückbinden, Räder nicht an Haare oder Kleidung halten.\n– Klemmende Räder nicht mit Gewalt drehen.\nOrganisation\n– Auftragskarten einzeln zeigen und vorsprechen, die Kinder müssen nichts lesen.",
+  "sachanalyse": "Getriebe und Drehrichtung\n– Ein Getriebe zwischen Antrieb und Arbeitsteil kann die Drehrichtung ändern [[lpwe10 25]]\n– Zahnräder gehören wie Riemen und Kette zu den Getrieben [[lpwe10 25]]\n– Bei Zahnrädern dreht sich das größere langsamer [[leizahn]]\nZahnräder in Geräten\n– Im Handbohrer mit Kurbel stecken nur passend aufeinander abgestimmte Zahnräder, eine Kette fand sich beim Öffnen nicht [[moeller18 170]]\n– Am Handbohrer ändert das Getriebe zugleich Drehzahl und Ebene der Drehung [[moeller18 163–164]]\nWie Kinder denken\n– Zweitklässler vermuteten bei einem Quirl mit verstecktem Getriebe alle Zahnräder, die Viertklässler konnten auch die Änderung der Drehzahl erklären [[moeller18 165]]\n– Manche stellen Bauteile nur nebeneinander und denken die Weitergabe der Bewegung nicht mit [[moeller18 162]]\n– Vorstellungen zur Technik entstehen oft erst beim Reden, Gesten helfen dabei [[moeller18 159]]",
   "lernvoraussetzungen": "Die Kinder kennen Räder am Fahrrad oder Spielzeug. Sie können einen Finger im Kreis bewegen und zu zweit mit einem Spiel arbeiten. Lesen ist nicht nötig.",
   "lv": {
    "vw": [
@@ -334,19 +334,19 @@
   },
   "vorher": [
    {
-    "t": "12 Zahnrad-Steckspiele besorgen, ausleihen oder sammeln und auf vollständige Räder und Kurbeln prüfen",
+    "t": "12 Zahnrad-Steckspiele besorgen oder ausleihen und auf vollständige Räder und Kurbeln prüfen",
     "tage": 14
    },
    {
-    "t": "Selbst probieren: Zwei, drei und vier Räder müssen leicht laufen. Kurbelrad und Platte so wählen, dass nichts kippt.",
+    "t": "Selbst probieren: zwei, drei und vier Räder müssen leicht laufen, Kurbelrad und Platte dürfen nicht kippen. Prüfen, ob sich drei Räder im Dreieck stecken lassen, sonst diesen Auftrag weglassen",
     "tage": 3
    },
    {
-    "t": "Einen Handquirl mit Kurbel mitbringen, der zwei gegenläufige Besen hat",
+    "t": "Einen Handquirl mit Kurbel und zwei gegenläufigen Besen mitbringen",
     "tage": 3
    },
    {
-    "t": "Karten drucken und schneiden, Pfeilkarten nach Farben in Kisten legen",
+    "t": "Karten drucken und schneiden, Pfeilkarten nach Farben in Kisten legen, runde Etiketten bereitlegen",
     "tage": 1
    }
   ],
@@ -360,27 +360,27 @@
     "saetze": 12,
     "liste": [
      {
-      "v": "1 Malt ein Gesicht und klebt es auf",
+      "v": "Gesicht malen",
       "r": "",
       "bild": "zeichen:malen"
      },
      {
-      "v": "2 Räder stecken, Zähne berühren sich",
+      "v": "Räder stecken",
       "r": "",
       "bild": "zeichen:bauen"
      },
      {
-      "v": "3 Kurbeln wie der rote Pfeil und schauen",
+      "v": "Kurbeln",
       "r": "",
       "bild": "zeichen:schauen"
      },
      {
-      "v": "4 Erst vermuten, mit dem Finger zeigen",
+      "v": "Vermuten",
       "r": "",
       "bild": "zeichen:fragen"
      },
      {
-      "v": "5 Kurbeln, Pfeilkarte dazulegen",
+      "v": "Pfeil legen",
       "r": "",
       "bild": "zeichen:pfeil"
      }
@@ -395,13 +395,13 @@
     "saetze": 12,
     "liste": [
      {
-      "v": "rot: wie das Kurbelrad",
+      "v": "rot",
       "r": "",
       "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cpath d='M50 15a35 35 0 1 1-33 24' fill='none' stroke='%23c0392b' stroke-width='11'/%3E%3Cpath d='M4 46L17 18L36 41Z' fill='%23c0392b'/%3E%3C/svg%3E",
       "n": 2
      },
      {
-      "v": "blau: andersherum",
+      "v": "blau",
       "r": "",
       "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cg transform='translate(100 0) scale(-1 1)'%3E%3Cpath d='M50 15a35 35 0 1 1-33 24' fill='none' stroke='%231f5fbf' stroke-width='11'/%3E%3Cpath d='M4 46L17 18L36 41Z' fill='%231f5fbf'/%3E%3C/g%3E%3C/svg%3E",
       "n": 2
@@ -412,7 +412,7 @@
     "id": "k3",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Zahnräder\nDie Zähne greifen ineinander.\nDas erste Rad dreht das zweite mit.\nDas zweite dreht andersherum.\nrot   blau   rot   blau"
+    "text": "Zahnräder\nDie Zähne greifen ineinander.\nDas erste Rad dreht das zweite mit.\nDas zweite dreht andersherum.\nrot   blau   rot   blau\n\n(Vorne mit Pfeilkarten legen, die Kinder müssen nichts lesen.)"
    }
   ],
   "ziele": [
@@ -420,7 +420,42 @@
    "Die Schülerinnen und Schüler können mit zwei Zahnrädern und der Kurbel durch genaues Hinschauen die Drehrichtung des zweiten Rades herausfinden.",
    "Die Schülerinnen und Schüler können vor dem Kurbeln mit einer Armbewegung die Drehrichtung eines weiteren Rades voraussagen.",
    "Die Schülerinnen und Schüler können an einer Kette mit Lücke mit eigenen Worten erklären, warum das weggerückte Rad stehen bleibt."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wir sind eine Räderkette",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Stellt sechs Kinder in eine Reihe, die Arme als Räder, die Finger berühren sich. „Das erste Kind dreht sich wie der rote Pfeil. Wie dreht das letzte? Zeigt erst mit der Karte.“\nLässt dann nacheinander die Arme kreisen und prüft.",
+   "kinder": "Halten die rote oder blaue Pfeilkarte hoch.\nKreisen nacheinander die Arme, immer abwechselnd.\nRufen: „rot, blau, rot, blau, rot, blau.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Pfeilkarten"
+    }
+   ],
+   "kommentar": "Die Kinder setzen die Regel über mehr Räder fort, als sie stecken konnten. Lohnt sich, wenn die Paare früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Zwei Zahnräder, die ineinandergreifen, sind das kleinste Getriebe. Daran erleben die Kinder, dass ein Teil ein anderes bewegt und dabei die Richtung umkehrt, so wie in Quirl und Uhr.",
+   "gegenwart": "Steckzahnräder kennen manche aus dem Kindergarten, Räder vom Fahrrad und Spielzeug alle. Gedreht haben sie schon oft, ohne darauf zu achten, in welche Richtung das nächste Rad läuft.",
+   "zukunft": "Die Richtungsumkehr ist die erste Regel über Getriebe. Später kommen Größe und Drehzahl, Riemen und Kette hinzu, und die Gewohnheit, vor dem Probieren zu vermuten.",
+   "struktur": "Entscheidend ist die Berührung der Zähne. Wo sie greifen, schiebt ein Rad das andere in die Gegenrichtung, sodass sich in einer Reihe die Richtung von Rad zu Rad abwechselt. Ohne Berührung bleibt das Rad stehen.",
+   "zugang": "Die Kinder sind zuerst selbst Räder und spüren die Finger ineinander. Gesichter auf den Rädern machen die Richtung auch ohne Wörter sichtbar.",
+   "reduktion": "Ausgewählt ist nur die Drehrichtung in einer Reihe. Größe, Geschwindigkeit, Motor und das Wort „Getriebe“ bleiben weg. Rot und blau stehen für „wie das Kurbelrad“ und „andersherum“, das genügt, solange das Kurbelrad immer gleich gedreht wird.",
+   "methodik": "Erst der Körper, dann das Material, dann die Störung mit der Lücke. Gearbeitet wird zu zweit, damit jedes Kind oft kurbelt. Die Vermutung wird mit dem Finger gezeigt, weil Schreiben oder lange Sätze hier im Weg wären.",
+   "diff": "Alle stecken, vermuten und kurbeln. Die Basis arbeitet mit zwei, höchstens drei Rädern und zeigt mit dem Arm. Die Erweiterung baut vier Räder und probiert das Dreieck. Entschieden wird am Tisch: Wer beim zweiten Rad die Richtung ohne Kurbeln richtig zeigt, bekommt das vierte.",
+   "schwierig": "Die Räder sitzen zu weit auseinander: nachfragen, ob sich die Zähne anfassen. Ein Kind dreht das Kurbelrad in beide Richtungen und die Farben passen nicht: rote Karte zeigen und nur so herum drehen. Drei Räder klemmen im Dreieck: nicht drücken, sondern fragen, wer wohin will."
+  }
  },
  "blaetter": []
 }

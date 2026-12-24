@@ -171,7 +171,12 @@
      },
      {
       "typ": "frei",
-      "name": "Kreisschablone 8 cm"
+      "name": "je Tischgruppe 1 Kreisschablone (8 cm), 1 fertiger Becher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Skizze zwingt zur Entscheidung vor dem Formen. Die Frage nach der Schwachstelle lenkt den Blick auf die Fugen.",
@@ -205,7 +210,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Vorführplatz, Ton, Schablone, Modellierholz, Wasserschälchen"
+      "name": "Vorführton, 1 Schablone, 1 Modellierholz, 1 Wasserschälchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bauschritte"
      }
     ],
     "kommentar": "Die Bewegung des Verstreichens ist schwer zu erklären, aber leicht zu zeigen. Ein kurzes Vormachen spart lange Korrekturen."
@@ -231,7 +241,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind Ton, Unterlage, Modellierholz, Schablone, Wasserschälchen"
+      "name": "je Kind Ton, 1 Unterlage, 1 Modellierholz, 1 Schablone; je Paar 1 Wasserschälchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bauschritte"
      }
     ],
     "kommentar": "Die Aufgabe ist groß genug zum Üben vieler Lagen. Nach jeder Lage zu prüfen verhindert, dass Fehler unsichtbar eingebaut werden.",
@@ -243,6 +258,16 @@
      "Fertig, wenn keine Fuge mehr sichtbar ist und der Becher steht.",
      "Fahre innen und außen mit dem Finger über die Wand.",
      "Stiftebecher"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut einen geraden Becher mit vier etwas dickeren Würsten und nutzt die Schablone für den Boden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut sechs Lagen und setzt die Ringe nach außen und wieder nach innen, sodass der Becher bauchig wird."
+     }
     ]
    },
    {
@@ -294,17 +319,17 @@
      "Aufgaben bearbeiten"
     ],
     "tz": [
-     5
+     3
     ],
     "lehrer": "Stellt ein Trockenbrett an einen zugfreien Platz.\nVerteilt Dienste: Ton in die Kiste, Werkzeug wässern, Tische nass wischen.\nSagt: „Die Becher bleiben auf ihrer Unterlage.“",
     "kinder": "Tragen Becher und Streifen auf das Brett, mit Namen.\nErledigen den Dienst, waschen und eincremen die Hände.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Trockenbrett, Eimer, Lappen, luftdichte Kiste, Hautcreme"
+      "name": "1 Trockenbrett, 1 Eimer, Lappen, 1 luftdichte Kiste, Hautcreme"
      }
     ],
-    "kommentar": "Das Aufräumen mit festen Diensten hält den Raum sicher. Der zugfreie Platz schützt die Becher vor Rissen."
+    "kommentar": "Feste Dienste halten den Boden sauber. Der zugfreie Platz schützt die Fugen, die in den ersten Tagen am stärksten belastet sind, weil der Becher ungleich trocknen kann."
    },
    {
     "phase": "Reflexion",
@@ -322,11 +347,12 @@
      5
     ],
     "lehrer": "Fragt: „Prüft euren Becher mit dem Partnerkind: Hält die Wand? Steht er? Ist der Rand gleich hoch?“\nFragt: „Was würdest du beim nächsten Becher anders machen?“\nKündigt an: In einer Woche messen wir nach und lösen Aufgabe 3.",
-    "kinder": "Prüfen und nennen eine Stelle, die sie verbessern würden.\nAntworten: „Ich verstreiche früher.“\nLegen das Blatt in die Mappe.",
+    "kinder": "Prüfen und nennen eine Stelle, die sie verbessern würden.\nAntworten: „Ich verstreiche früher.“\nLegen das Blatt in ihren Hefter.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Prüffragen an der Tafel"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      },
      {
       "typ": "blatt",
@@ -336,9 +362,9 @@
     "kommentar": "Die drei Prüffragen beziehen sich auf die Funktion. Das Nachmessen gibt der Stunde eine Fortsetzung."
    }
   ],
-  "material": "Je Kind: etwa 900 g Ton (insgesamt drei Stränge zu je 10 kg), Unterlage, Modellierholz oder Stäbchen, Blatt, Lineal mit mm-Einteilung, Tonstreifen (etwa 100 g zusätzlich)\nJe Paar: Wasserschälchen, Schwämmchen\nJe Tischgruppe: Kreisschablone 8 cm Durchmesser (Basis: Schablone zum Anlegen beim Boden)\nLehrkraft: 2 Probetürme A (nur gestapelt) und B (verstrichen) aus je drei Ringen, Vorführton, ein fertiger Becher\nAufräumen: Trockenbrett, Eimer, Lappen, luftdichte Kiste, feuchte Tücher, Hautcreme\nVorher ausprobieren: Probetürme bauen und prüfen, dass der obere Ring bei A abgeht und bei B nicht. Einen Teststreifen eine Woche vorher anlegen: Die Linie muss messbar kürzer geworden sein.",
-  "notizen": "Didaktischer Schwerpunkt\n– Aufbauen aus Würsten: Jede Lage wird innen und außen mit der darunter verstrichen.\n– Ton wird beim Trocknen kleiner. Die Messung macht das sichtbar.\nAblauf\n– Die Türme unmittelbar vor der Stunde bauen und abdecken.\n– Nach etwa einer Woche 5 Minuten nachmessen: Linie messen, Unterschied ausrechnen, Aufgabe 3 beantworten.\n– Becher sind ungebrannt nur für Stifte, nicht für Wasser.\nDifferenzierung\n– Basis: gerader Becher mit vier dickeren Würsten, Schablone für den Boden.\n– Erweitert: bauchige Form mit versetzten Ringen, vorher als Skizze geplant.\n– Sprache: Wörter Wurst, Bodenscheibe, verstreichen, Fuge, schrumpfen an der Tafel.\nSicherheit\n– Modellierhölzer beim Weitergeben mit dem stumpfen Ende zuerst.\n– Heruntergefallenen Ton aufheben und feucht wischen, nicht trocken kehren.\n– Offene Stellen an den Händen mit Handschuhen schützen. Nach der Arbeit waschen und eincremen.\nWenn die Zeit knapp wird\n– Becher mit nur vier Lagen abschließen.\n– Die Prüffragen nur am eigenen Becher beantworten.",
-  "sachanalyse": "Aufbaumethode\n– Für das Aufbauen rollt man den Ton zu etwa daumendicken Würsten [[dgk 11]]\n– Die erste Wurst wird mit der Bodenscheibe fest verstrichen, jede weitere mit der darunter [[dgk 11]]\n– Vor dem Trocknen glätten nasse Hände die Wand, danach ein trockener Schwamm oder feines Schleifpapier [[dgk 11]]\n– Das Wasser um die Tonplättchen macht sie verschiebbar und hält die Masse zusammen [[dgk 7]]\nTrocknen und Schrumpfen\n– Beim Trocknen schrumpft der Ton spürbar in seinen Maßen [[dgk 8]]\n– Sand oder Schamotte verringern das Schrumpfen, machen den Ton aber weniger formbar [[dgk 8]]\n– Zum Trocknen kommen die Stücke in einen warmen Raum, der zugfrei gelüftet wird [[dgk 16]]\n– Einseitige Zugluft trocknet ungleich und führt zu Rissen [[dgk 16]]\n– Getrocknete Stücke lassen sich noch mit Schleifpapier nachbearbeiten oder gravieren [[dgk 16]]",
+  "material": "Je Kind: etwa 900 g Ton und 100 g für den Streifen, 1 Unterlage, 1 Modellierholz, 1 Lineal mit Millimetern\nJe Paar: 1 Wasserschälchen, 1 Schwämmchen\nJe Tischgruppe: 1 Kreisschablone (8 cm)\nLehrkraft: 2 Probetürme A und B, Vorführton, 1 fertiger Becher\nTrockenbrett, Eimer, Lappen, luftdichte Kiste, feuchte Tücher, Hautcreme",
+  "notizen": "Plan B\n– Hängen auch die Ringe von A zusammen, lässt die Lehrkraft die Fuge ansehen: Bei A ist sie noch offen, bei B nicht.\n– Wird die Zeit knapp, werden nur vier Lagen gebaut.\nErwartete Ergebnisse\n– Ein Becher mit vier bis sechs Lagen. Die Linie ist nach einer Woche kürzer als 100 mm, um wie viel, hängt vom Ton ab.\nSicherheit\n– Modellierhölzer mit dem stumpfen Ende voran weitergeben.\n– Heruntergefallenen Ton aufheben und feucht wischen, nicht trocken kehren.\n– Offene Stellen an den Händen mit Handschuhen schützen. Nach der Arbeit waschen und eincremen.\nOrganisation\n– Nach etwa einer Woche 5 Minuten nachmessen, Unterschied ausrechnen, Aufgabe 3 beantworten.",
+  "sachanalyse": "Aufbaumethode\n– Für das Aufbauen rollt man den Ton zu etwa daumendicken Würsten [[dgk 11]]\n– Die erste Wurst wird mit der Bodenscheibe fest verstrichen, jede weitere mit der darunter [[dgk 11]]\n– Vor dem Trocknen glätten nasse Hände die Wand, nach dem Trocknen geht das noch mit trockenem Schwamm oder feinem Schleifpapier [[dgk 11]]\n– Das Wasser um die Tonplättchen macht sie verschiebbar und hält die Masse zusammen [[dgk 7]]\nTrocknen und Schrumpfen\n– Beim Trocknen schrumpft der Ton spürbar in seinen Maßen [[dgk 8]]\n– Sand oder Schamotte verringern das Schrumpfen, machen den Ton aber weniger formbar [[dgk 8]]\n– Zum Trocknen kommen die Stücke in einen warmen Raum, der zugfrei gelüftet wird [[dgk 16]]\n– Einseitige Zugluft trocknet ungleich und führt zu Rissen [[dgk 16]]\n– Getrocknete Stücke lassen sich noch mit Schleifpapier nachbearbeiten oder gravieren [[dgk 16]]",
   "lernvoraussetzungen": "Die Kinder haben Ton schon gerollt oder gedrückt, das Aufbauen aus Würsten ist neu. Sie können mit dem Lineal in cm messen, das Messen in mm üben sie erst.",
   "lv": {
    "vw": [
@@ -413,7 +439,102 @@
    "Die Schülerinnen und Schüler können aus Bodenscheibe und daumendicken Würsten mit innen und außen verstrichenen Lagen einen Stiftebecher aufbauen.",
    "Die Schülerinnen und Schüler können am Schwundstreifen mit dem Lineal auf den Millimeter genau die Länge der Ritzlinie messen.",
    "Die Schülerinnen und Schüler können nach dem Bauen mit Hilfe der drei Prüffragen den eigenen Becher und den eines Partnerkindes beurteilen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bauschritte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Boden drücken, 1 cm dick, nach der Schablone ausschneiden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2. Daumendicke Wurst rollen und auf den Rand legen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3. Innen und außen nach unten streichen, bis die Fuge weg ist.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4. Mit dem Finger prüfen. Dann die nächste Wurst.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wurst auf Wurst\n\nBoden     Wurst     innen     außen     prüfen\n\nDie Wurst, die Bodenscheibe, die Fuge, verstreichen, schrumpfen\n\nMein Becher: Hält die Wand? Steht er? Ist der Rand gleich hoch?\nNächstes Mal will ich …"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Ton besorgen (etwa 30 kg, drei Stränge) und Brennmöglichkeit klären",
+    "tage": 28
+   },
+   {
+    "t": "Einen Teststreifen mit 100 mm Ritzlinie anlegen und trocknen lassen: Ist die Linie messbar kürzer geworden?",
+    "tage": 7
+   },
+   {
+    "t": "Kreisschablonen (8 cm) ausschneiden, Portionen abschneiden und feucht verpacken, Karten und Protokolle drucken",
+    "tage": 1
+   },
+   {
+    "t": "Kurz vor der Stunde Turm A (drei Ringe nur gestapelt) und Turm B (innen und außen verstrichen) bauen, abdecken und prüfen: Bei A geht der obere Ring ab, bei B nicht.",
+    "tage": 0
+   },
+   {
+    "t": "Nachmesstermin in etwa einer Woche eintragen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie groß muss ich bauen?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Schreibt an: „Angenommen, aus 100 mm werden beim Trocknen 90 mm.“ Fragt: „Was wird aus 50 mm? Was aus 200 mm?“\nFragt dann: „Ein Stift soll nach dem Trocknen in eine 45 mm weite Öffnung passen. Wie weit formst du sie heute?“",
+   "kinder": "Rechnen zu zweit: aus 50 mm werden 45 mm, aus 200 mm werden 180 mm.\nBegründen: „Ich forme 50 mm, weil der Ton kleiner wird.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Tafel, die Schwundstreifen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Becher früh fertig sind. Die angenommene Zahl wird beim Nachmessen mit dem eigenen Streifen verglichen. So wird aus dem Messwert eine Planungsgröße."
+  },
+  "dida": {
+   "exemplar": "Der Becher aus Würsten steht für das Aufbauen eines hohlen Körpers aus gleichen Teilen, die zu einem Stück werden. Der Schwundstreifen zeigt eine Eigenschaft, die jedes keramische Werkstück betrifft: Es ist nach dem Trocknen kleiner als beim Formen.",
+   "gegenwart": "Stiftebecher stehen auf jedem Schreibtisch der Kinder, Tassen und Töpfe in der Küche. Dass etwas beim Trocknen kleiner wird, kennen sie von Obst oder Lehmboden, haben es aber selten gemessen.",
+   "zukunft": "Größere Gefäße und Figuren lassen sich nur aufbauen. Das Messen in Millimetern und das Vergleichen vorher und nachher wird in Mathematik, Sachunterricht und beim Arbeiten mit Holz weitergeführt.",
+   "struktur": "Jede Lage trägt die nächste. Die Wand ist nur so fest wie ihre schwächste Fuge, deshalb wird nach jeder Lage geprüft. Wer die Ringe nach außen setzt, macht den Körper weiter und muss die Fuge breiter verstreichen. Das verdunstende Wasser lässt die Wand schrumpfen.",
+   "zugang": "Zwei gleich aussehende Türme, von denen nur einer zusammenbleibt, führen auf die Fuge. Die Vermutung zur Länge der Linie schafft eine offene Frage, die erst eine Woche später beantwortet wird.",
+   "reduktion": "Gebaut wird ein kleiner Becher für Stifte, nicht für Wasser. Schlicker, Engobe und Brand bleiben weg. Der Schwund wird als Längenänderung an einer Linie gemessen, ohne Prozentrechnung. Das ist richtig, weil es für das Planen genügt, dass der Ton in alle Richtungen kleiner wird.",
+   "methodik": "Die Kinder planen vor dem Vormachen, damit sie beim Zuschauen wissen, was sie selbst brauchen. Jedes Kind baut allein, das Partnerkind prüft die Innenfuge, die man selbst schlecht sieht. Der Messstreifen wird aus demselben Ton angelegt, sonst sagt er nichts über den Becher.",
+   "diff": "Alle bauen aus Würsten, legen den Messstreifen an und prüfen nach drei Fragen. Basis baut gerade mit vier dickeren Würsten. Erweitert plant eine bauchige Form und rechnet in der Reserve mit dem Schwund. Entschieden wird an der Skizze: Wer die Lagen nicht zählen oder zeichnen kann, erhält die gerade Form mit Schablone.",
+   "schwierig": "Die Wurst wird beim Rollen flach oder reißt: Das Kind rollt mit ausgestreckten Fingern und befeuchtet die Hände. Die Fuge wird nur außen verstrichen: Das Partnerkind fährt innen mit dem Finger entlang. Die Linie auf dem Streifen verbiegt sich beim Tragen: Der Streifen bleibt auf seiner Unterlage liegen und wird nur mit ihr bewegt."
+  }
  },
  "blaetter": [
   {

@@ -83,9 +83,9 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "bei der Sockensaat in der Schale",
+     "bed": "beim Sockenbeet in der Schale",
      "mass": "sorgfältig",
-     "inhalt": "die Erde",
+     "inhalt": "die Erde mit der Sprühflasche",
      "op": "befeuchten"
     },
     "th": [
@@ -139,15 +139,40 @@
     "tz": [
      2
     ],
-    "lehrer": "Zieht jedem Kind eine alte große Socke über einen Schuh (vorher geholfen, mit Paten oder Eltern).\nErklärt die Regeln: Auf dem abgesteckten Stück bleiben, langsam gehen, nichts essen, Hände weg von unbekannten Früchten.\nGeht voran durch die hohe Wiese. Ruft zwischendurch: „Stopp! Schau auf deine Socke.“\nSammelt am Ende die Socken in einer Kiste ein. Schaut in Kniekehlen und an den Socken nach Zecken.",
-    "kinder": "Ziehen die Socke an.\nHören zu und wiederholen die Regeln.\nGehen langsam, bleiben bei Stopp stehen und zeigen, was hängt.\nZiehen die Socke aus und legen sie in die Kiste.",
+    "lehrer": "Zeigt die Regelkarten und spricht sie mit den Kindern.\nZieht mit der Helferin jedem Kind eine alte große Socke über einen Schuh.\nGeht voran durch die hohe Wiese. Ruft zwischendurch: „Stopp! Schau auf deine Socke.“\nSammelt am Ende die Socken in einer Kiste. Lässt die Kinder die Hosenbeine anschauen und erinnert an die Zecken am Abend.",
+    "kinder": "Sprechen die Regeln nach und zeigen die Zeichen.\nZiehen die Socke an.\nGehen langsam, bleiben bei Stopp stehen und zeigen, was hängt.\nZiehen die Socke aus, legen sie in die Kiste und schauen auf ihre Hosenbeine.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regeln für die Wiese"
+     },
+     {
       "typ": "frei",
-      "name": "24 alte große Socken, Flatterband, Kiste, Zeckenkarte"
+      "name": "24 alte große Socken, Flatterband, Kiste"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Zeckenkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Elternbrief (eine Woche vorher austeilen)"
      }
     ],
-    "kommentar": "Die Socke zeigt, was sonst unsichtbar bleibt: Manche Samen reisen an Fell und Kleidung. Das Stück Wiese ist abgesteckt, damit die Gruppe zusammenbleibt."
+    "kommentar": "Die Socke zeigt, was sonst unsichtbar bleibt: Manche Samen reisen an Fell und Kleidung. Das Stück Wiese ist abgesteckt, damit die Gruppe zusammenbleibt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Gehen an der Hand eines Partnerkindes auf dem markierten Weg."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Achten unterwegs darauf, ob eine neue Sorte von Samen an der Socke hängt."
+     }
+    ]
    },
    {
     "phase": "Sockenschau mit der Lupe",
@@ -170,7 +195,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe: weißes Papier, 4 Lupen, 1 Klette, 1 Ahornflügel, 1 Schirmchen, 3 Schälchen mit Bildkarte; 1 trockene Hülse im Glas"
+      "name": "je Gruppe: weißes Papier, 4 Lupen, 1 Klette, 1 Ahornflügel, 1 Schirmchen, 3 Schälchen, 1 trockene Hülse im Glas"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schälchenkarten"
      }
     ],
     "kommentar": "Die Kinder begreifen den Zusammenhang zwischen Form und Reise mit den Fingern. Das Sortieren zeigt, wer die Merkmale schon sicher sieht.",
@@ -182,6 +212,16 @@
      "Fertig, wenn jedes Kind einen Samen gezeigt hat.",
      "Zeigt eurem Tisch, wie euer Samen reist.",
      "Sockenschau"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigen einen Samen und machen die passende Bewegung vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legen ihre Funde in die drei Schälchen und sagen dazu „weil er … hat“."
+     }
     ]
    },
    {
@@ -202,8 +242,9 @@
     "kinder": "Drehen sich wie Flügel, haken sich leicht beim Nachbarn ein oder springen wie aus der Hülse.\nErkennen den Samen und machen die Bewegung.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "3 Bildkarten: Ahornflügel, Klette, Hülse"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Reisekarten"
      }
     ],
     "kommentar": "Die Bewegung festigt die drei Wege und gibt nach dem Stillsitzen Raum. Die stumme Karte prüft nebenbei, ob die Wege verbunden sind."
@@ -227,7 +268,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "6 flache Schalen mit Erde, 6 Socken, 6 Sprühflaschen, Schilder"
+      "name": "6 flache Schalen mit Erde, 6 Socken, 6 Sprühflaschen, Schilder, 6 Tüten zum Abdecken"
      }
     ],
     "kommentar": "Die Kinder sehen später, ob aus den Mitreisenden Pflanzen werden. Jede Gruppe hat dafür eine eigene Schale."
@@ -253,13 +294,18 @@
      {
       "typ": "frei",
       "name": "Samen, Malblätter, Wachsstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Zeckenkarte und Lösungen"
      }
     ],
     "kommentar": "Die offene Frage hält das Sockenbeet lebendig. Das Reisebild zeigt, ob ein Kind Weg und Form verbindet."
    }
   ],
-  "material": "24 alte große Socken (je Kind eine, vorher von Eltern sammeln; 6 davon kommen später in die Schalen), Kiste, Flatterband für ein Stück hohe Wiese (vorher prüfen: kein Müll, keine Scherben, kein Hundekot)\nVorrat für die Lehrkraft: Glas mit Löwenzahn-Schirmchen oder Distelflaum, 6 Kletten, 6 Ahornflügel, 6 Schirmchen, 1 trockene noch geschlossene Hülse im Glas\nJe Gruppe: weißes Papier, 4 Lupen, 3 Schälchen mit Bildkarte Flügel, Haken, Hülse\n6 flache Schalen mit Erde, 6 volle Sprühflaschen, 6 Schilder, 6 Tüten zum Abdecken\n3 große Bildkarten (Ahornflügel, Klette, Hülse), 24 Malblätter, Wachsstifte, Zeckenkarte für die Lehrkraft, Elternbrief zur Zeckenkontrolle",
-  "notizen": "Didaktischer Schwerpunkt\n– Samen reisen auf verschiedenen Wegen: mit dem Wind, mit Tieren, durch Wegschleudern. Die Form zeigt, wie.\n– Jahreszeit: Spätsommer oder früher Herbst an einem trockenen Tag.\nVorbereiten\n– Elternbrief: alte Socke mitgeben, lange Hose und feste Schuhe, abends nach Zecken schauen.\n– Probegang: Hängen wirklich Samen an einer Socke? Sonst eine andere Wiese wählen.\n– Die Hülse vorher testen: Springt sie beim Drücken auf? Sonst nur zeigen, was Samen herausschleudert, zum Beispiel an reifem Springkraut.\nDifferenzierung\n– Basis: an der Hand eines Partnerkindes gehen, einen Samen zeigen und seine Reise vormachen.\n– Erweitert: Funde in die drei Schälchen sortieren und mit „weil“ begründen.\n– Alle sammeln, malen und sprühen.\nSicherheit\n– Lange Hose, festes Schuhwerk, Socke über den Schuh ziehen, nur gehen, nicht rennen.\n– Nichts in den Mund stecken, unbekannte Früchte nicht anfassen. Auf Allergien (Gräser) und Bienen achten.\n– Zecken nach dem Gang kontrollieren, Eltern informieren. Danach Hände waschen.\nWenn die Zeit knapp wird\n– Das Malen auf die nächste Stunde verschieben, das Sockenbeet mit nur 3 Schalen anlegen.",
+  "material": "24 alte große Socken, Kiste, Flatterband, 1 Glas mit Löwenzahn-Schirmchen oder Distelflaum\nJe Gruppe (6): weißes Papier, 4 Lupen, 1 Klette, 1 Ahornflügel, 1 Schirmchen, 3 Schälchen; 1 trockene Hülse im Glas\n6 flache Schalen mit Erde, 6 Sprühflaschen, 6 Schilder, 6 Tüten\n24 Malblätter, Wachsstifte; Helferin oder Helfer",
+  "notizen": "Plan B\n– Regen: Die Socken vorher von der Lehrkraft allein sammeln und im Klassenraum untersuchen.\n– Zeit knapp: Das Malen in die nächste Stunde verschieben, nur 3 Schalen anlegen.\nErwartete Ergebnisse\n– Es hängen vor allem Grassamen und einzelne Haken. Aus den Socken kann lange nichts wachsen, manche Samen brauchen erst Winter.\nSicherheit\n– Nur gehen, nicht rennen. Nichts in den Mund, unbekannte Früchte nicht anfassen.\n– Auf Allergien und Insekten achten. Zecken am Abend kontrollieren. Hände waschen.\nOrganisation\n– Jahreszeit Spätsommer oder früher Herbst an einem trockenen Tag.",
   "sachanalyse": "Wie Samen fortkommen\n– Manche Pflanzen schleudern ihre Samen weg, andere haben Flugorgane, andere nutzen Tiere [[lkb 51]]\n– Samen und Früchte verbreiten sich mit Wind, Tieren und Wasser [[lkb 141]]\n– Viele ein- und zweijährige Pflanzen wandern durch den Garten, wenn ihre Samenstände ausreifen dürfen [[gaf 13]]\n– Welche Wildpflanzensamen im Boden stecken, zeigt eine Bodenprobe in Töpfen, die Samen keimen nach und nach [[lkb 118–119]]\nVom Samen zur Pflanze\n– Kinder sagen oft, eine neue Pflanze müsse man kaufen. Dass auch Samen aus der Tüte von Pflanzen stammen, erfahren sie erst im Garten [[lkb 50]]\n– In der Frucht entstehen ein oder viele Samen mit Embryo, Nährstoffvorrat und Samenschale [[lkb 51]]\n– Am Senf sieht man den Kreislauf von Samen, Keimung, Pflanze, Blüte und Frucht mit neuen Samen [[lkb 51]]",
   "lernvoraussetzungen": "Die Kinder kennen Samen vom Säen oder von Pusteblumen. Dass Samen selbst fortkommen, haben viele noch nicht bemerkt. Kurze Gänge in der Gruppe und das Sprechen im Kreis sind bekannt. Lesen ist nicht nötig.",
   "lv": {
@@ -324,8 +370,173 @@
    "Die Schülerinnen und Schüler können an den gefundenen Samen mit Zeigen und einem Wort die Reise mit dem Wind, mit Tieren und durch Wegschleudern unterscheiden.",
    "Die Schülerinnen und Schüler können beim Wiesengang mit der Socke achtsam Samen aus der Wiese sammeln.",
    "Die Schülerinnen und Schüler können an Klettfrucht, Ahornflügel und Schirmchen mit eigenen Worten begründen, warum ein Samen so reisen kann.",
-   "Die Schülerinnen und Schüler können bei der Sockensaat in der Schale sorgfältig die Erde befeuchten."
-  ]
+   "Die Schülerinnen und Schüler können beim Sockenbeet in der Schale sorgfältig die Erde mit der Sprühflasche befeuchten."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schälchenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wind",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='16' cy='42' r='9'/><path d='M22 36 Q40 4 60 10 Q52 36 24 46 M22 40 L54 14'/></svg>"
+     },
+     {
+      "v": "Tier",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='14'/><path d='M32 18 V6 q6 0 4 5 M45 24 l10-7 q4 5-2 6 M46 39 l11 5 q-3 5-6 0 M32 46 V58 q-6 0-4-5 M19 40 l-11 6 q-3-5 3-6 M18 25 L8 19 q3-5 6 0'/></svg>"
+     },
+     {
+      "v": "Schleudern",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 44 Q22 18 58 14 Q42 40 6 44 Z'/><path d='M10 52 Q34 52 56 34'/><circle cx='20' cy='10' r='4'/><circle cx='40' cy='54' r='4'/><circle cx='58' cy='48' r='4'/><path d='M22 22 L20 16 M44 44 L42 48'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Reisekarten für das Bewegungsspiel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ahorn",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='16' cy='42' r='9'/><path d='M22 36 Q40 4 60 10 Q52 36 24 46 M22 40 L54 14'/></svg>"
+     },
+     {
+      "v": "Schirm",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='54' r='4'/><path d='M32 50 V28 M32 28 L12 12 M32 28 L24 6 M32 28 L32 4 M32 28 L40 6 M32 28 L52 12 M32 28 L8 24 M32 28 L56 24'/></svg>"
+     },
+     {
+      "v": "Klette",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='14'/><path d='M32 18 V6 q6 0 4 5 M45 24 l10-7 q4 5-2 6 M46 39 l11 5 q-3 5-6 0 M32 46 V58 q-6 0-4-5 M19 40 l-11 6 q-3-5 3-6 M18 25 L8 19 q3-5 6 0'/></svg>"
+     },
+     {
+      "v": "Hülse",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 44 Q22 18 58 14 Q42 40 6 44 Z'/><path d='M10 52 Q34 52 56 34'/><circle cx='20' cy='10' r='4'/><circle cx='40' cy='54' r='4'/><circle cx='58' cy='48' r='4'/><path d='M22 22 L20 16 M44 44 L42 48'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Regeln für die Wiese",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zusammen",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "Langsam gehen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Nichts essen",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Hände waschen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Elternbrief Sockengang",
+    "art": "text",
+    "text": "Liebe Eltern,\nam ______ sammeln wir auf einer Wiese Samen. Bitte geben Sie Ihrem Kind eine alte, große Socke mit, lange Hose und feste Schuhe.\nBitte schauen Sie abends nach Zecken.\nSagen Sie mir vorher, wenn Ihr Kind auf Gräser oder Insektenstiche reagiert.\nHerzlichen Dank"
+   },
+   {
+    "id": "k5",
+    "name": "Zeckenkarte und Lösungen",
+    "art": "text",
+    "text": "Zecken: Abends Kniekehlen, Leisten, Bauch und Haaransatz prüfen. Zecke mit Zeckenkarte oder Pinzette gerade herausziehen. Stelle beobachten und bei Rötung oder Fieber zum Arzt.\n\nReisen:\nWind: Ahorn (Flügel), Schirmchen.\nTier: Klette (Haken).\nSchleudern: Hülse.\n\nReserve: Das Schirmchen fällt am langsamsten, die Klette am schnellsten. Der Ahorn dreht sich."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Elternbrief austeilen: alte Socke, lange Hose, feste Schuhe, Zecken, Allergien",
+    "tage": 7
+   },
+   {
+    "t": "Probegang: Hängen wirklich Samen an einer Socke? Wiese auf Müll, Scherben, Hundekot und giftige Pflanzen prüfen",
+    "tage": 5
+   },
+   {
+    "t": "Kletten, Ahornflügel, Schirmchen und eine trockene Hülse sammeln. Hülse vorher testen, ob sie beim Drücken aufspringt",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden, 6 Schalen mit Erde füllen, Sprühflaschen füllen",
+    "tage": 1
+   },
+   {
+    "t": "Stück Wiese mit Flatterband abstecken, Helferin oder Helfer begrüßen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer fällt am langsamsten?",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Gibt jeder Gruppe ein Schirmchen, einen Ahornflügel und eine Klette.\nFragt: „Wer bleibt am längsten in der Luft? Vermutet mit dem Finger.“\nLässt die Dinge aus gleicher Höhe fallen und dreimal wiederholen.",
+   "kinder": "Zeigen auf ihre Vermutung.\nEin Kind lässt fallen, die anderen schauen.\nSagen: „Das Schirmchen schwebt, die Klette plumpst. Die Klette reist lieber am Fell.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Schirmchen, 1 Ahornflügel, 1 Klette"
+    },
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Lösungen"
+    }
+   ],
+   "kommentar": "Sie lohnt sich, wenn die Sockenschau früh fertig ist. Der Fall verbindet die Form mit der Art der Reise: Wer schweben kann, braucht den Wind, wer fällt, braucht ein Tier."
+  },
+  "dida": {
+   "exemplar": "An Samen an der Socke wird sichtbar, dass Pflanzen ihre Nachkommen auf fremden Wegen verteilen. Klette, Flügel und Hülse stehen für drei Wege, die sich an vielen anderen Früchten wiederfinden: Haken für Tiere, Flügel für Wind, Spannung für das Wegschleudern.",
+   "gegenwart": "Schulanfänger pusten Löwenzahn und zupfen Kletten von der Jacke. Dass dabei Pflanzen reisen, haben die meisten nicht bemerkt. Die eigene Socke, an der etwas hängt, gehört ihnen.",
+   "zukunft": "Das Verbinden von Form und Aufgabe kehrt bei Blüten, Schnäbeln und Füßen wieder. Später fügt sich die Samenreise in den Kreislauf von Samen, Pflanze, Blüte und Frucht ein. Wer Samen als lebende Reisende kennt, geht achtsamer mit Wiesen um.",
+   "struktur": "Die Form eines Samens hängt mit der Art seiner Reise zusammen: Leicht und geflügelt treibt ihn der Wind, mit Haken hält er am Fell, in einer gespannten Hülse wird er fortgeschleudert. Die Reise bringt ihn von der Mutterpflanze weg, wo er Platz und Licht findet.",
+   "zugang": "Das Schirmchen, das beim Pusten davonfliegt, stellt die Frage ohne Worte. Der Sockengang lässt die Kinder selbst zum Transportmittel werden. Lupe und Finger machen Haken und Flügel begreifbar, und das Bewegungsspiel gibt jedem Weg eine Geste.",
+   "bildung": "Die Kinder erfahren, dass Pflanzen zwar stehen, ihre Samen aber reisen, und dass auch Menschen daran beteiligt sind, ohne es zu merken. Sie erleben, dass genaues Hinsehen an einem Krümel etwas über das Ganze verrät.",
+   "reduktion": "Behandelt werden drei Reisewege, ohne Wasser und ohne Fachbegriffe wie Verbreitung oder Ausbreitung. Auch die Frage, wie Tiere Samen mit dem Kot weitertragen, bleibt weg. Dass eine Klette mit Haken am Fell hängt, ist richtig und prüfbar.",
+   "lernaufgabe": "„Findet heraus, wer an eurer Socke mitgereist ist, und zeigt, wie er das gemacht hat.“ Die Aufgabe lenkt das Suchen auf Form und Weg und lässt jedes Kind mit Zeigen antworten, ohne zu lesen.",
+   "methodik": "Erst fliegt ein Samen im Kreis, dann suchen die Kinder selbst, dann vergleichen sie mit Vorzeigeobjekten. So haben sie eigene Funde vor den Fachbildern. Ein Bilderbuch hätte die Wege schneller erklärt, aber niemand hätte die Haken gespürt.",
+   "diff": "Alle gehen mit Socke, fühlen Funde und legen das Sockenbeet an. Die Basis geht an der Hand eines Partnerkindes und zeigt einen Samen mit Geste. Die Erweiterung sortiert in die Schälchen und begründet mit „weil“. Die Lehrkraft sieht beim Sortieren, wer Form und Reise schon verbindet.",
+   "schwierig": "Manche Kinder halten die Funde für Schmutz. Dann hilft die Lupe und die Frage, ob daraus etwas wachsen kann. Manche Kinder wollen die Socke nicht tragen, sie bekommen eine Socke in die Hand und streifen damit über die Halme. Beim Spiel wird gerannt, deshalb bleibt jeder Schritt am Platz.",
+   "momente": "Bei der Sockenschau zeigt sich, ob ein Kind Form nennt oder nur sagt, da hänge etwas. Die stumme Karte im Spiel zeigt, ob es Samen und Bewegung verbindet. Beim Reisebild wird sichtbar, ob Weg und Form zusammengehören."
+  }
  },
  "blaetter": []
 }

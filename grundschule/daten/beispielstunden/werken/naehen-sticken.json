@@ -119,13 +119,15 @@
      "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
-    "lehrer": "Zeigt ein Säckchen mit Linsen, das an einer Seite nur mit weiten Vorstichen und ohne gesicherten Faden zugenäht ist.\nSchiebt den Stoff langsam am Faden zusammen, bis eine Lücke aufgeht und Linsen in eine Schale fallen.\nFragt: „Der Faden ist nicht gerissen. Was ist passiert?“\nSchreibt die Frage der Stunde an: Welcher Stich hält, und welcher darf rutschen?",
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt ein Säckchen mit Linsen, das an einer Seite nur mit weiten Vorstichen und ohne gesicherten Faden zugenäht ist.\nRafft den Stoff am Faden zusammen und schüttelt, bis Linsen durch die Lücken in eine Schale fallen.\nFragt: „Der Faden ist nicht gerissen. Was ist passiert?“\nSchreibt die Frage der Stunde an: Welcher Stich hält, und welcher darf rutschen?",
     "kinder": "Beobachten und beschreiben: „Der Stoff rutscht auf dem Faden.“\nVermuten: „Die Stiche sind zu groß“, „Am Ende fehlt ein Knoten“.\nErzählen, was zu Hause oder in der Schule schon genäht wurde.",
     "medien": [
      {
       "typ": "frei",
-      "name": "vorbereitetes Säckchen mit Linsen, Schale"
+      "name": "Säckchen mit Linsen und Schale"
      }
     ],
     "kommentar": "Das rutschende Säckchen ist ein echtes Problem, das der Vorstich nicht löst. Die Kinder haben damit einen Grund, zwei Stiche zu vergleichen, statt nur einen nachzumachen."
@@ -146,7 +148,7 @@
      1,
      2
     ],
-    "lehrer": "Näht an einer großen Pappe mit Löchern und dicker Schnur erst drei Vorstiche, dann drei Steppstiche.\nFragt nach jedem Stich: „Geht die Nadel vorwärts oder zurück?“\nMacht vor: Faden etwa eine Armlänge abschneiden, einfädeln, Endknoten am langen Ende.\nLässt an der Zeichnung der Nähkarte beide Wege mit dem Finger nachfahren.",
+    "lehrer": "Näht an einer großen Pappe mit Löchern und dicker Schnur erst drei Vorstiche, dann drei Steppstiche.\nFragt nach jedem Stich: „Geht die Nadel vorwärts oder zurück?“\nMacht vor: für jede Naht einen eigenen Faden etwa eine Armlänge abschneiden, einfädeln, Endknoten am langen Ende.\nLässt an der Zeichnung der Nähkarte beide Wege mit dem Finger nachfahren.",
     "kinder": "Sagen den Weg an: „Hoch bei 2, zurück und runter bei 1.“\nVergleichen: Vorne zeigt der Steppstich eine durchgehende Linie, der Vorstich hat Lücken.\nFahren die Wege mit dem Finger nach und vermuten, welche Naht rutscht.\nWiederholen die drei Schritte zum Vorbereiten des Fadens.",
     "medien": [
      {
@@ -156,6 +158,11 @@
      {
       "typ": "frei",
       "name": "große Pappe mit Löchern, dicke Schnur, stumpfe große Nadel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild Wortspeicher"
      }
     ],
     "kommentar": "Am großen Modell sind Vorder- und Rückseite sichtbar. Der Steppstich wird als Weg mit Rückschritt gesprochen, weil genau dieser Rückschritt beim Nähen oft vergessen wird.",
@@ -185,21 +192,25 @@
      2,
      3
     ],
-    "lehrer": "Gibt Nadeln abgezählt aus und erinnert an das Nadelkissen.\nHilft beim Einfädeln und beim Knoten und zeigt bei Bedarf noch einmal am Modell.\nFragt: „Wo kommt deine Nadel als Nächstes heraus?“\nSagt an: Das Fadenende bleibt vorerst lose hängen, erst kommt die Probe.",
-    "kinder": "Schneiden den Faden zu, fädeln ein und machen den Endknoten.\nNähen Naht A im Vorstich und Naht B im Steppstich durch beide Lagen.\nLassen am Ende jeder Naht ein Stück Faden hängen.\nLassen das Nachbarkind die Stichfolge prüfen und bessern aus.",
+    "lehrer": "Gibt Nadeln abgezählt aus und erinnert an das Nadelkissen.\nHilft beim Einfädeln und beim Knoten und zeigt bei Bedarf noch einmal am Modell.\nFragt: „Wo kommt deine Nadel als Nächstes heraus?“\nSagt an: „Nach Punkt 8 zieht ihr die Nadel ab und lasst eine Handbreit Faden hängen. Erst kommt die Probe.“\nSagt an: „Naht B bekommt einen neuen Faden.“",
+    "kinder": "Schneiden den Faden zu, fädeln ein und machen den Endknoten.\nNähen Naht A im Vorstich und Naht B im Steppstich durch beide Lagen.\nZiehen am Ende jeder Naht die Nadel ab und lassen eine Handbreit Faden hängen.\nLassen das Nachbarkind die Stichfolge prüfen und bessern aus.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "je Kind: zwei Lagen Baumwollstoff mit zwei Punktreihen, Stickgarn, Nadel mit großem Öhr, Stecknadeln; je Tischgruppe: Schere, Nadelkissen"
-     },
-     {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind Stoff, Stickgarn, Nadel, Stecknadeln"
+     },
+     {
+      "typ": "frei",
+      "name": "je Tischgruppe Schere, Nadelkissen, Einfädler"
      }
     ],
     "kommentar": "Beide Nähte liegen nebeneinander auf demselben Stoff, so bleibt außer dem Stich alles gleich. Die Punkte entlasten beim Abschätzen der Stichlänge, damit die Aufmerksamkeit dem Weg des Fadens gilt.",
@@ -211,6 +222,16 @@
      "Fertig, wenn beide Nähte bis Punkt 8 reichen.",
      "Zeige dem Nachbarkind Vorder- und Rückseite.",
      "Nahtprobe mit zwei Stichen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Näht zuerst Naht A auf Stickkarton mit dicker Wolle, danach Naht B. Ein Einfädler und ein fertiger Knoten helfen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Näht auf Stoff beide Nähte, eine dritte Reihe ohne Punkte mit gleich langen Stichen und hilft dann mit Worten am Tisch."
+     }
     ]
    },
    {
@@ -228,7 +249,7 @@
      1,
      4
     ],
-    "lehrer": "Macht die Raffprobe vor: Fadenende festhalten und den Stoff sanft in Richtung Knoten schieben.\nFragt: „Welcher Stoff lässt sich zusammenschieben? Warum?“\nZeigt danach das Verstechen: zwei kleine Stiche auf der Rückseite an derselben Stelle, Faden durch die Schlinge ziehen, abschneiden.",
+    "lehrer": "Macht die Raffprobe vor: Fadenende festhalten und den Stoff sanft in Richtung Knoten schieben.\nFragt: „Welcher Stoff lässt sich zusammenschieben? Warum?“\nLässt den Stoff danach wieder glatt ziehen und zeigt das Verstechen mit neu eingefädeltem Ende: zwei kleine Stiche auf der Rückseite an derselben Stelle, Faden durch die Schlinge ziehen, abschneiden.",
     "kinder": "Schieben beide Nähte und tragen ins Protokoll ein.\nErklären: „Beim Steppstich liegt der Faden auch zurück, der Stoff kann schlecht rutschen.“\nVerstechen beide Fadenenden auf der Rückseite.",
     "medien": [
      {
@@ -237,7 +258,7 @@
      },
      {
       "typ": "frei",
-      "name": "die eigenen Nahtproben"
+      "name": "die eigenen Nahtproben, 1 vorbereitete Stoffprobe"
      }
     ],
     "kommentar": "Die Probe macht den Unterschied mit den Händen spürbar. Erst danach wird verstochen, denn ein gesichertes Ende ließe den Vorstich nicht mehr gut rutschen.",
@@ -248,7 +269,17 @@
      "Vorgemachte Probe, Nähkarte",
      "Fertig, wenn das Protokoll ausgefüllt ist und beide Enden fest sind.",
      "Das Nachbarkind zieht leicht am Ende.",
-     "Protokoll Raffprobe"
+     "Protokoll Raffprobe und Verstechen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Macht die Raffprobe an der vorbereiteten Stoffprobe oder an der Naht eines Kindes, das auf Stoff genäht hat, weil sich Karton nicht raffen lässt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Macht die Raffprobe an beiden eigenen Nähten und sagt vorher, was passieren wird."
+     }
     ]
    },
    {
@@ -275,7 +306,12 @@
      },
      {
       "typ": "frei",
-      "name": "Säckchen vom Einstieg, zwei mit Stecknadeln zusammengesteckte Stoffteile"
+      "name": "Säckchen vom Einstieg, 2 zusammengesteckte Stoffteile"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Aufgabenkarten Basis"
      }
     ],
     "kommentar": "Die Übertragung zeigt, dass es keinen besten Stich gibt, sondern einen passenden. Auch das leichte Herausziehen kann ein Vorteil sein, nämlich beim Heften.",
@@ -310,14 +346,19 @@
      {
       "typ": "frei",
       "name": "Säckchen vom Einstieg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Antwort führt Stichwahl und Verstechen zusammen. Die Tipps der Kinder und die Daumenprobe zeigen, wer beim nächsten Nähen noch Begleitung braucht."
    }
   ],
-  "material": "Für jedes Kind: zwei Lagen fester Baumwollstoff (etwa 12 × 8 cm) mit zwei Reihen aus je acht Punkten im Abstand von 1 cm, Stickgarn, Nadel mit großem Öhr, Stecknadeln mit Glaskopf, Nähkarte und Protokoll\nFür jede Tischgruppe: Stoffscheren, Nadelkissen, Einfädler\nAls Hilfe: Stickkarton mit vorgestochenen Löchern, dicke Wolle, eine vorbereitete Stoffprobe für die Raffprobe, zwei Bildkarten (heften, Reissäckchen)\nFür die Lehrkraft: Säckchen mit Linsen (eine Seite weit mit Vorstich und ohne gesicherten Faden genäht), Schale, große Pappe mit Löchern, dicke Schnur, stumpfe große Nadel, zwei zusammengesteckte Stoffteile\nVorher ausprobieren: Rutscht der gewählte Stoff auf dem Vorstich deutlich und auf dem Steppstich kaum?",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht der Rückschritt beim Steppstich: Er schließt die Lücken und bremst das Rutschen. Der Stich wird nach dem Zweck gewählt.\n– Sticken, Knopf und Applikation folgen in eigenen Stunden.\n\nDifferenzierung\n– Basis: Stickkarton mit vorgestochenen Löchern, dicke Wolle, Einfädler, vorbereiteter Knoten, bei Bedarf zuerst nur Vorstich. Karton lässt sich nicht raffen: Dann die Raffprobe an der Naht des Nachbarkindes oder an der vorbereiteten Stoffprobe machen.\n– Erweitert: gleich lange Stiche ohne Punkte, beide Stiche auf einem eigenen kleinen Motiv kombinieren.\n– Sprache: Die Wörter vorne, hinten, vorwärts, zurück und verstechen hängen mit Zeichnung an der Tafel.\n\nSicherheit\n– Nadeln abgezählt ausgeben, nur im Stoff oder im Nadelkissen ablegen und am Ende nachzählen.\n– Beim Nähen sitzen bleiben, Faden nicht zum Nachbarkind hin ausziehen. Scheren geschlossen weiterreichen.\n\nWenn die Zeit knapp wird\n– Jede Naht nur bis Punkt 6 nähen und die eigene Nähaufgabe weglassen.",
-  "sachanalyse": "Faden vorbereiten und sichern\n– Vor dem Nähen wird der Faden auf passende Länge zugeschnitten, eingefädelt und mit einem Endknoten versehen [[lpwe26 13]]\n– Fadenanfang und Fadenende werden sachgemäß vernäht oder verstochen [[lpwe26 13]]\nStiche und ihr Zweck\n– Zum Verbinden durch Nähen eignet sich ein einfacher Handstich wie Vorstich, Überwendlichstich, Steppstich oder Langettenstich [[lpwe26 13]]\n– Dazu kommen einfache Stickstiche und das Annähen eines Knopfes [[lpwe26 13]]\n– Die österreichische Handreichung nennt für die 3. Schulstufe, Zierstiche und Nutzstiche anzuwenden und Stoffteile durch Nähen zu verbinden [[oot 20, 21]]\n– Für die 4. Schulstufe nennt sie, Handnähte und Nähmaschinennähte zu unterscheiden [[oot 22]]\nWerkzeug\n– Zur Grundausstattung gehören Nähnadeln, Sticknadeln und Stopfnadeln in verschiedenen Stärken [[oot 48]]\n– Auch Stecknadeln mit Glaskopf gehören dazu [[oot 48]]",
+  "material": "Je Kind: 2 Lagen Baumwollstoff 12 × 8 cm mit Punktreihen, Stickgarn, 1 spitze Nadel mit großem Öhr, 3 Stecknadeln\nJe Tischgruppe: Stoffschere, Nadelkissen, Einfädler\nBasis: Stickkarton mit Löchern, dicke Wolle, stumpfe Nadel, 1 fertige Stoffprobe\nLehrkraft: Säckchen mit Linsen, Schale, große Pappe mit Löchern, dicke Schnur, stumpfe große Nadel, 2 zusammengesteckte Stoffteile\nReserve: je Paar 1 Kleidungsstück oder Stoffrest mit Nähten, 1 Lupe",
+  "notizen": "Plan B\n– Zeit knapp: jede Naht nur bis Punkt 6 nähen, die eigene Nähaufgabe auf dem Blatt weglassen.\n– Vorstich lässt sich schlecht raffen: An der vorbereiteten Probe zeigen, dort weitere Stiche.\n– Knäuel im Faden: Nadel abziehen, Knäuel mit der Nadelspitze lösen, neu einfädeln.\nErwartete Ergebnisse\n– Vorstich: Lücken vorne, lässt sich raffen. Steppstich: durchgehende Linie, rutscht kaum, braucht mehr Faden.\nSicherheit\n– Nadeln abgezählt ausgeben, nur im Stoff oder Nadelkissen ablegen, am Ende nachzählen.\n– Beim Nähen sitzen bleiben, Faden nicht zum Nachbarkind hin ziehen. Scheren geschlossen weitergeben.",
+  "sachanalyse": "Stiche und ihr Zweck\n– Zum Verbinden durch Nähen eignet sich ein einfacher Handstich wie Vorstich, Überwendlichstich, Steppstich oder Langettenstich [[lpwe26 13]]\n– Dazu kommen einfache Stickstiche und das Annähen eines Knopfes [[lpwe26 13]]\n– Die österreichische Handreichung nennt für die 3. Schulstufe, Zierstiche und Nutzstiche anzuwenden und Stoffteile durch Nähen zu verbinden [[oot 20, 21]]\n– Für die 4. Schulstufe nennt sie, Handnähte und Nähmaschinennähte zu unterscheiden [[oot 22]]\nFaden vorbereiten und sichern\n– Vor dem Nähen wird der Faden auf passende Länge zugeschnitten, eingefädelt und mit einem Endknoten versehen [[lpwe26 13]]\n– Fadenanfang und Fadenende werden sachgemäß vernäht oder verstochen [[lpwe26 13]]\nWerkzeug\n– Zur Grundausstattung gehören Nähnadeln, Sticknadeln und Stopfnadeln in verschiedenen Stärken [[oot 48]]\n– Auch Stecknadeln mit Glaskopf gehören dazu [[oot 48]]",
   "lernvoraussetzungen": "Die Kinder können Knoten binden und mit der Schere Stoff oder Faden schneiden. Das Nähen mit spitzer Nadel und der Rückschritt beim Steppstich sind für die meisten neu.",
   "lv": {
    "vw": [
@@ -389,7 +430,93 @@
    "Die Schülerinnen und Schüler können mit Hilfe der Nähkarte sachgerecht den Faden zuschneiden, einfädeln und mit einem Endknoten vorbereiten.",
    "Die Schülerinnen und Schüler können auf zwei Lagen Baumwollstoff an den markierten Punkten eine Naht im Vorstich und eine im Steppstich nähen.",
    "Die Schülerinnen und Schüler können mit dem Ergebnis der Raffprobe begründet für zwei Nähaufgaben den passenden Stich auswählen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild: Welcher Stich passt?",
+    "art": "text",
+    "text": "Welcher Stich hält, und welcher darf rutschen?\n\nvorne · hinten · vorwärts · zurück · verstechen\n\nVorstich: immer vorwärts, lässt sich raffen, gut zum Heften.\nSteppstich: bei jedem Stich zurück, rutscht kaum, gut zum Zunähen."
+   },
+   {
+    "id": "k2",
+    "name": "Aufgabenkarten zur Stichwahl",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Stoff nur kurz heften",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M14 18h60v40H14z' fill='#cfd8ee'/><path d='M24 12h60v40H24z' fill='none'/><path d='M30 44h8M46 44h8M62 44h8' stroke='#c00' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "Reissäckchen zunähen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M34 18q-14 14-14 30q0 14 30 14t30-14q0-16-14-30z' fill='#e8d3a8'/><path d='M34 18h32M38 18l-4-10h32l-4 10'/><path d='M36 24h6M48 24h6M60 24h6' stroke='#c00' stroke-width='3'/></svg>"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Mit genau diesem Stoff und Garn beide Stiche nähen und die Raffprobe prüfen: Der Vorstich muss sich deutlich raffen lassen, der Steppstich kaum.",
+    "tage": 5
+   },
+   {
+    "t": "Je Kind 2 Lagen Baumwollstoff 12 × 8 cm schneiden und 2 Reihen mit je 8 Punkten im Abstand 1 cm aufzeichnen",
+    "tage": 2
+   },
+   {
+    "t": "Säckchen mit Linsen an einer Seite mit 2 cm weiten Vorstichen ohne Endsicherung zunähen und prüfen, ob Linsen herausfallen",
+    "tage": 1
+   },
+   {
+    "t": "Für die Basis Stickkarton vorstechen und eine fertige Stoffprobe mit Vorstich und Steppstich nähen",
+    "tage": 1
+   },
+   {
+    "t": "Nadeln je Tisch abzählen und in Nadelkissen stecken",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nähte auf der Spur",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar ein altes Kleidungsstück oder einen Stoffrest mit Naht und eine Lupe: „Sucht vorne und hinten. Sieht die Naht eher aus wie Vorstich, wie Steppstich oder ganz anders? Nichts auftrennen.“\nFragt: „Woran erkennt ihr, ob eine Maschine genäht hat?“",
+   "kinder": "Vergleichen die Naht mit ihrer Probe und beschreiben, zum Beispiel: „Vorne ist sie durchgehend wie beim Steppstich, aber ganz gleichmäßig und hinten anders.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Stoffrest oder Kleidungsstück mit Naht, 1 Lupe"
+    }
+   ],
+   "kommentar": "Die Kinder suchen den Fadenverlauf an fremden Nähten und stoßen auf den Unterschied zur Maschinennaht. Sie lohnt sich, wenn beide Begründungen früh stehen."
+  },
+  "dida": {
+   "exemplar": "Zwei Stiche mit gleichem Faden auf gleichem Stoff zeigen, dass nicht das Material allein, sondern der Weg des Fadens über die Festigkeit entscheidet. Die Wahl eines Verfahrens nach seinem Zweck wiederholt sich beim Kleben, Knoten und Verbinden von Holz.",
+   "gegenwart": "Aufgegangene Nähte an Kuscheltieren, Turnbeuteln oder Hosen haben die meisten schon gesehen. Ob jemand zu Hause näht, ist sehr verschieden, deshalb setzt die Stunde nichts davon voraus.",
+   "zukunft": "Vorstich und Steppstich tragen spätere Werkstücke wie Beutel oder Kissen, der Vorstich auch das Heften. Das Prüfen einer Verbindung vor dem Gebrauch ist ein Schritt jeder technischen Arbeit.",
+   "struktur": "Beim Vorstich läuft der Faden nur vorwärts und liegt abwechselnd vorne und hinten, darum kann der Stoff auf ihm gleiten. Beim Steppstich geht die Nadel bei jedem Stich zurück, der Faden schließt die Lücke und liegt hinten doppelt. Das kostet mehr Faden und Zeit und bringt mehr Halt.",
+   "zugang": "Linsen, die aus einem scheinbar zugenähten Säckchen rieseln, machen die Frage nach dem richtigen Stich dringlich. Die Raffprobe übersetzt „hält besser“ in eine Bewegung, die jedes Kind mit zwei Fingern prüfen kann.",
+   "reduktion": "Verglichen werden nur zwei Stiche auf vorgezeichneten Punkten. Überwendlich- und Langettenstich bleiben weg, ebenso das Säubern von Kanten. Der Satz „Der Steppstich hält“ gilt für das Raffen entlang der Naht, nicht als Aussage über jede Belastung.",
+   "methodik": "Beide Nähte werden erst genäht und dann gemeinsam geprüft, weil ein Urteil am eigenen Stoff mehr trägt als eine Ansage. Die Wege werden vorher an der großen Pappe gesprochen, denn am kleinen Stoff ist der Rückschritt kaum zu sehen. Gesichert wird mit dem Verstechen erst nach der Probe.",
+   "diff": "Alle nähen beide Stiche, prüfen, tragen ein und wählen für zwei Aufgaben. Basis näht auf Karton mit Löchern und prüft an einer Stoffprobe, Erweitert näht zusätzlich eine Reihe ohne Punkte. Wer nach dem zweiten Steppstich wieder vorwärts sticht, bekommt den Weg noch einmal an der Pappe gezeigt.",
+   "schwierig": "Der Steppstich wird als enger Vorstich genäht: an der Vorderseite nach Lücken suchen und den letzten Stich zurückziehen lassen. Der Faden rutscht beim Weiternähen aus dem Öhr: eine längere Schlaufe stehen lassen. Die Nadel kommt nur durch eine Stofflage: Stoff wenden und prüfen, neu stecken."
+  }
  },
  "blaetter": [
   {

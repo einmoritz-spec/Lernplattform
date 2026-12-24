@@ -121,7 +121,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Jacke oder Hemd mit fehlendem Knopf, der Knopf in der Hand"
+      "name": "Jacke oder Hemd mit fehlendem Knopf und der Knopf"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Ein echter Schaden und eine Kundschaft geben der Näharbeit einen Zweck. Die Merkmale aus der Klasse werden später die Prüfkriterien."
@@ -141,12 +146,22 @@
     "tz": [
      1
     ],
-    "lehrer": "Näht den Pappknopf mit Kordel auf eine Pappe mit zwei Löchern und spricht mit: Knoten, hinten hoch, durch Loch 1, durch Loch 2 nach hinten, mehrmals, hinten vernähen, abschneiden.\nZeigt den Kniff: Ein Zahnstocher zwischen Knopf und Stoff lässt dem Knopf etwas Platz zum Knöpfen. Vor dem Vernähen wird er herausgezogen.\nVerteilt je Paar die sechs Bildkarten gemischt: „Legt sie in der richtigen Reihenfolge.“\nFragt: „Wo sitzt der Knoten, und warum hinten?“ Lässt ein Paar die Reihenfolge an der Tafel legen.\nMacht Einfädeln, doppelt legen und Knoten noch einmal dicht vor den Augen.",
+    "lehrer": "Näht den Pappknopf mit Kordel auf eine Pappe mit zwei Löchern und spricht mit: Knoten, hinten hoch, durch Loch 1, durch Loch 2 nach hinten, mehrmals, hinten vernähen, abschneiden.\nZeigt den Kniff: Ein Zahnstocher zwischen Knopf und Stoff lässt dem Knopf etwas Platz zum Knöpfen. Vor dem Vernähen wird er herausgezogen.\nVerteilt je Paar die sechs Bildkarten gemischt: „Legt sie in der richtigen Reihenfolge.“\nFragt: „Wo sitzt der Knoten, und warum hinten?“ Lässt ein Paar die Reihenfolge an der Tafel legen.\nMacht Einfädeln, doppelt legen und Knoten noch einmal ganz nah für alle sichtbar vor.",
     "kinder": "Schauen genau zu und sagen „hoch“ oder „runter“ mit.\nLegen erst allein, dann zu zweit die Karten.\nAntworten: „Damit man ihn nicht sieht und der Faden nicht durchrutscht.“\nErklären die Reihenfolge an der Tafel und prüfen mit den anderen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Pappknopf (Scheibe, etwa 20 cm) mit zwei Löchern, Kordel, Pappe mit Löchern, Bildkarten"
+      "name": "Pappknopf, Pappe mit zwei Löchern, Kordel, 1 Zahnstocher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten Handgriffe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösung Reihenfolge"
      }
     ],
     "kommentar": "Am Großmodell sieht jedes Kind den Fadenweg durch beide Seiten. Das Ordnen verlangt, ihn sich selbst vorzustellen, bevor die kleine Nadel die Aufmerksamkeit beansprucht.",
@@ -175,17 +190,26 @@
     "tz": [
      2
     ],
-    "lehrer": "Zählt je Tisch die Nadeln aus und gibt jedem Kind sein Kundenstück.\nSteht beim Einfädeln bereit: „Faden doppelt legen, die Enden zusammen knoten.“\nFragt während des Nähens: „Von wo kommt die Nadel? Wo muss sie jetzt hin?“ und „Wie oft warst du schon durch?“\nHilft beim Vernähen und erinnert an das Nadelkissen.\nSagt nach 20 und 30 Minuten die Zeit an.",
-    "kinder": "Schneiden 60 cm Faden ab, fädeln ein, legen ihn doppelt und knoten.\nStechen von hinten durch den Stoff und Loch 1, durch Loch 2 wieder nach hinten, fünfmal, mit dem Zahnstocher unter dem Knopf.\nZählen leise mit und antworten: „Dreimal, noch zweimal.“\nZiehen den Zahnstocher heraus, vernähen hinten mit zwei kleinen Stichen durch den Stoff und durch die Schlaufe, schneiden kurz ab.\nSichere Kinder nähen den Vierlochknopf im Kreuz und schneiden den Knopfschlitz. Wer früher fertig ist, zeigt am Tisch das Einfädeln, ohne selbst zu nähen.",
+    "lehrer": "Zählt je Tisch die Nadeln aus und gibt jedem Kind sein Kundenstück.\nSteht beim Einfädeln bereit: „Faden doppelt legen, die Enden zusammen knoten.“\nFragt während des Nähens: „Von wo kommt die Nadel? Wo muss sie jetzt hin?“ und „Wie oft warst du schon durch?“\nHilft beim Vernähen und erinnert an das Nadelkissen.\nZeigt fertigen Kindern den zweiten Auftrag.\nSagt nach 20 und 30 Minuten die Zeit an.",
+    "kinder": "Schneiden 60 cm Faden ab, fädeln ein, legen ihn doppelt und knoten.\nStechen von hinten durch den Stoff und Loch 1, durch Loch 2 wieder nach hinten, fünfmal, mit dem Zahnstocher unter dem Knopf.\nZählen leise mit und antworten: „Dreimal, noch zweimal.“\nZiehen den Zahnstocher heraus, vernähen hinten mit zwei kleinen Stichen durch den Stoff und durch die Schlaufe, schneiden kurz ab.\nBeginnen danach den zweiten Auftrag.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind Kundenstück, Knopf, Faden, Nadel; je Tisch Stoffschere, Nadelkissen, Einfädler; Bildkarten an der Tafel"
+      "name": "je Kind Kundenstück, Knopf, Faden, Nadel"
+     },
+     {
+      "typ": "frei",
+      "name": "je Tisch Schere, Nadelkissen, Einfädler"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten an der Tafel"
      }
     ],
     "kommentar": "Lange, ungeteilte Zeit lässt auch langsame Kinder fertig werden. Die Fragen nach dem Fadenweg halten beim Üben die Einsicht wach, und jedes Kind hat ein eigenes Ergebnis.",
@@ -197,6 +221,16 @@
      "Fertig, wenn der Faden vernäht und abgeschnitten ist und die Nadel im Kissen steckt.",
      "Rückseite ansehen: Knoten und Endstiche zeigen.",
      "Kundenstück mit Knopf"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Näht den großen Zweilochknopf auf Filz. Zweiter Auftrag: einen zweiten Knopf daneben, ohne dass die Lehrkraft hilft."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Näht den Vierlochknopf im Kreuz an die zwei zusätzlich markierten Punkte. Zweiter Auftrag: in einen Filzstreifen selbst einen Knopfschlitz schneiden und am Knopf prüfen."
+     }
     ]
    },
    {
@@ -218,7 +252,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind ein Abholschein, je Tisch eine Prüflasche, Bleistift"
+      "name": "je Tisch 1 Prüflasche, Bleistifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Abholschein"
      }
     ],
     "kommentar": "Die Prüfung durch ein anderes Kind an zwei festen Merkmalen macht Qualität sichtbar. Eine Reklamation mit Grund ist eine Hilfe zum Nachbessern, kein Urteil über das Kind.",
@@ -275,15 +314,19 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Jacke vom Anfang, drei Smiley-Karten"
+      "name": "Jacke vom Anfang"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Smiley-Karten"
      }
     ],
     "kommentar": "Der Rückgriff auf die Jacke schließt den Auftrag. Die Kinder übertragen das Gelernte auf eigene Sachen und erleben Reparieren als Alternative zum Wegwerfen."
    }
   ],
-  "material": "Je Kind: 1 Kundenstück (fester Filz oder fester Stoff, 12 × 12 cm, mit zwei Bleistiftpunkten in der Mitte), 1 Zweilochknopf (etwa 2,5 cm), 60 cm Stickgarn, 1 Zahnstocher, 1 Nadel mit großem Öhr, die durch die Knopflöcher passt, 1 Abholschein\nJe Tisch: 2 Stoffscheren, 1 Nadelkissen, Einfädler, 1 Prüflasche (dünner Filzstreifen, 10 × 5 cm, mit Schlitz in Knopfbreite plus 2 mm, hier 27 mm)\nErweitert: Vierlochknopf (etwa 2,5 cm), zweiter Filzstreifen (12 × 5 cm), Lineal\nBildkarten je Paar (6, gezeichnet und beschriftet): „Faden einfädeln“, „Knoten machen“, „von hinten hoch durch Loch 1“, „durch Loch 2 nach hinten“, „fünfmal wiederholen“, „hinten vernähen und abschneiden“\nAbholschein (A6): „Auftrag: Knopf annähen. Werkstattkind: … Kundschaft: … Zugprobe: hält / Faden rutscht nach. Knöpfprobe: passt / passt nicht. Angenommen / bitte nachbessern, weil …“, neben jeder Probe ein kleines Bild\nLehrkraft: Jacke oder Hemd mit fehlendem Knopf, Pappknopf mit zwei Löchern (etwa 20 cm), Pappe mit zwei Löchern, Kordel, 3 Smiley-Karten, Abholkorb, Restekiste\nVorher: Nadel durch alle Knöpfe ziehen, die Prüflasche mit den Knöpfen ausprobieren, für jedes Kind ein Stück vorbereiten",
-  "notizen": "Didaktischer Schwerpunkt\n– Der Knopf hält durch drei Dinge: Knoten, mehrmals durch die Löcher, Vernähen auf der Rückseite.\n– Repariert wird für eine Kundschaft. Die Jacke selbst wird nicht in der Stunde genäht.\n\nSchritte für die Bildkarten\n– 1 Faden einfädeln, doppelt legen.\n– 2 Enden zusammen zu einem dicken Knoten binden.\n– 3 Von hinten durch Stoff und Loch 1 stechen.\n– 4 Durch Loch 2 und Stoff nach hinten.\n– 5 Fünfmal wiederholen, nicht zu lose.\n– 6 Hinten zwei kleine Stiche, durch die Schlaufe ziehen, abschneiden.\n\nKnopfschlitz (Erweitert)\n– Filzstreifen in der Mitte quer falten, vom Falz aus den halben Schlitz einschneiden (Knopfbreite plus 2 mm, halbiert), aufklappen. Bei 2,5 cm Knopfbreite sind das etwa 14 mm vom Falz.\n– Geht der Knopf nicht durch, den Schlitz 1 mm länger schneiden.\n\nVierlochknopf\n– Zwei gegenüberliegende Löcher dreimal, dann die anderen zwei dreimal: So entsteht ein Kreuz.\n\nDifferenzierung\n– Basis: Zweilochknopf, fester Filz, Einfädelhilfe, vier statt sechs Bildkarten (Knoten, hoch, runter, vernähen), Abholschein mit Kreuzen.\n– Erweitert: Vierlochknopf mit Kreuz, eigener Knopfschlitz, schriftlicher Grund.\n– Alle nähen selbst einen Knopf an und prüfen als Kundschaft.\n\nSicherheit\n– Nadeln ausgezählt ausgeben und zurückzählen, außerhalb des Nähens stecken sie im Nadelkissen.\n– Am Tisch bleiben, solange die Nadel in der Hand ist. Faden nach oben ziehen, nicht zum Gesicht des Nachbarkindes.\n– Scheren geschlossen weitergeben.\n\nWenn die Zeit knapp wird\n– Fäden vorher zuschneiden und Knoten bei Bedarf vorbereiten.\n– Die Nachbesserung in eine spätere Freiarbeit legen.",
-  "sachanalyse": "Reparieren mit Nadel und Faden\n– Zu den Näharbeiten gehört das Annähen eines Knopfes [[lpwe26 13]]\n– Fadenanfang und Fadenende werden sachgemäß vernäht oder verstochen [[lpwe26 13]]\nWerkzeug\n– Das Basispaket der österreichischen Handreichung enthält je fünf Näh-, Stick- und Stopfnadeln je Kind in verschiedenen Stärken [[oot 48]]\n– Dazu kommen dort Scheren für Stoff und eine Schere für Stoff und Papier je Kind [[oot 48]]\nKönnen, das dabei wächst\n– Die österreichische Handreichung nennt für die 2. Schulstufe das Handnähen mit passenden Materialien [[oot 18, 19]]\n– Dort üben die Kinder unter Anleitung den Umgang mit Nadel und Faden und das Hantieren mit der Schere auf Stoff [[oot 18, 19]]\n– Beim Fädeln, Einfädeln und Sticken wird die Kleinmotorik kontrolliert und gesteuert [[oot 12]]\n– Beispiele für Bewertungskriterien der 3. und 4. Schulstufe nennen Sticken und Nähen [[oot 42, 44]]",
+  "material": "Je Kind: Kundenstück (Filz 12 × 12 cm), 1 Zweilochknopf etwa 2,5 cm, 60 cm Stickgarn (und 60 cm für den zweiten Auftrag), 1 Zahnstocher, 1 Nadel mit großem Öhr\nJe Tisch: 2 Stoffscheren, 1 Nadelkissen, Einfädler, 1 Prüflasche\nErweitert: Vierlochknopf, Filzstreifen 12 × 5 cm, Lineal\nBasis: je 1 zweiter Zweilochknopf\nLehrkraft: Jacke mit fehlendem Knopf, Pappknopf, Pappe mit 2 Löchern, Kordel, 3 Smiley-Karten, Abholkorb, Restekiste\nReserve: je Tisch 1 Kleidungsstück oder Tasche mit Knöpfen",
+  "notizen": "Plan B\n– Zeit knapp: Fäden vorher zuschneiden und Knoten bei Bedarf vorbereiten. Die Nachbesserung in eine Freiarbeit legen.\n– Knopf geht nicht durch den Schlitz: Schlitz 1 mm länger schneiden.\nErwartetes Ergebnis\n– Knopf sitzt, fünf Durchgänge, hinten Knoten und zwei Endstiche.\nSicherheit\n– Nadeln abgezählt ausgeben und zurückzählen, außerhalb des Nähens stecken sie im Nadelkissen.\n– Am Tisch bleiben, solange die Nadel in der Hand ist. Faden nach oben ziehen, nicht zum Nachbarkind hin. Scheren geschlossen weitergeben.\nOrganisation\n– Knopfschlitz: Streifen quer falten, vom Falz 14 mm einschneiden.\n– Vierlochknopf: erst zwei gegenüberliegende Löcher dreimal, dann die anderen zwei.\n– Die Jacke wird in der Stunde nicht genäht.",
+  "sachanalyse": "Reparieren mit Nadel und Faden\n– Zu den Näharbeiten gehört das Annähen eines Knopfes [[lpwe26 13]]\n– Fadenanfang und Fadenende werden sachgemäß vernäht oder verstochen [[lpwe26 13]]\nWerkzeug\n– Das Basispaket der österreichischen Handreichung enthält je fünf Näh-, Stick- und Stopfnadeln je Kind in verschiedenen Stärken [[oot 48]]\n– Dazu enthält es zehn Scheren für Stoff und je Kind eine Schere für Stoff und Papier [[oot 48]]\nKönnen, das dabei wächst\n– Die österreichische Handreichung nennt für die 2. Schulstufe das Handnähen mit passenden Materialien [[oot 18, 19]]\n– Dort üben die Kinder unter Anleitung den Umgang mit Nadel und Faden und das Hantieren mit der Schere auf Stoff [[oot 18, 19]]\n– Beim Fädeln, Einfädeln und Sticken wird die Kleinmotorik kontrolliert und gesteuert [[oot 12]]\n– Beispiele für Bewertungskriterien der 3. und 4. Schulstufe nennen Sticken und Nähen [[oot 42, 44]]",
   "lernvoraussetzungen": "Die Kinder schneiden sicher mit der Schere und haben schon einen Knoten gebunden. Mit Nadel und Faden haben sie unterschiedlich viel Erfahrung.",
   "lv": {
    "vw": [
@@ -350,7 +393,128 @@
    "Die Schülerinnen und Schüler können mit Nadel und doppeltem Faden haltbar und mit vernähtem Faden einen Knopf auf das Kundenstück nähen.",
    "Die Schülerinnen und Schüler können mit der Zug- und der Knöpfprobe nach beiden Prüfpunkten die Reparatur eines Werkstattkindes prüfen.",
    "Die Schülerinnen und Schüler können am eigenen Kundenstück mit den Wörtern Knoten, Löcher und vernähen begründen, warum der Knopf hält."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten Handgriffe",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Faden einfädeln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M20 60L70 12'/><ellipse cx='74' cy='9' rx='7' ry='3' transform='rotate(-43 74 9)'/><path d='M92 30Q84 4 74 9Q62 16 80 44' stroke='#c00'/></svg>"
+     },
+     {
+      "v": "Knoten machen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M10 40C40 40 66 14 50 14S30 48 58 48q18 0 32-8' stroke='#c00' stroke-width='3'/><circle cx='49' cy='37' r='4' fill='#c00' stroke='none'/></svg>"
+     },
+     {
+      "v": "Von hinten hoch: Loch 1",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 46h88' stroke-width='4'/><ellipse cx='50' cy='34' rx='24' ry='7' fill='#cfd8ee'/><circle cx='42' cy='34' r='2.5'/><circle cx='58' cy='34' r='2.5'/><path d='M42 66V10M37 16L42 10l5 6' stroke='#c00' stroke-width='3'/><text x='30' y='20' font-size='12' font-family='Arial' text-anchor='middle' fill='black' stroke='none'>1</text></svg>"
+     },
+     {
+      "v": "Loch 2 nach hinten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 46h88' stroke-width='4'/><ellipse cx='50' cy='34' rx='24' ry='7' fill='#cfd8ee'/><circle cx='42' cy='34' r='2.5'/><circle cx='58' cy='34' r='2.5'/><path d='M42 33Q50 8 58 33' stroke='#c00' stroke-width='3'/><path d='M58 34V66M53 60L58 66l5 -6' stroke='#c00' stroke-width='3'/><text x='72' y='20' font-size='12' font-family='Arial' text-anchor='middle' fill='black' stroke='none'>2</text></svg>"
+     },
+     {
+      "v": "Fünfmal",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='50' cy='34' rx='30' ry='28' fill='#cfd8ee'/><circle cx='40' cy='34' r='4'/><circle cx='60' cy='34' r='4'/><path d='M40 34h20' stroke='#c00' stroke-width='7'/><text x='50' y='22' font-size='14' font-family='Arial' text-anchor='middle' fill='black' stroke='none'>5 ×</text></svg>"
+     },
+     {
+      "v": "Hinten vernähen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 10h84v52H8z' fill='#eee'/><path d='M38 34h24' stroke='#c00' stroke-width='5'/><path d='M62 34l8-6M62 34l8 6M58 28l12 12' stroke='#c00'/><circle cx='38' cy='34' r='4' fill='#c00' stroke='none'/><circle cx='72' cy='55' r='4'/><circle cx='84' cy='55' r='4'/><path d='M75 52l8-14M81 52l-8-14'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Abholschein",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Auftrag: Knopf annähen. Prüfe zweimal und kreuze an.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 198 150' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><text x='6' y='14' font-size='9' font-family='Arial' text-anchor='start' fill='black' stroke='none'>Werkstattkind:</text><path d='M80 15h112'/><text x='6' y='32' font-size='9' font-family='Arial' text-anchor='start' fill='black' stroke='none'>Kundschaft:</text><path d='M66 33h126'/><circle cx='20' cy='56' r='10'/><path d='M20 46V34' opacity='0'/><path d='M30 56h18M42 51l6 5-6 5'/><text x='56' y='59' font-size='9' font-family='Arial' text-anchor='start' fill='black' stroke='none'>Zugprobe:</text><path d='M106 51h9v9h-9z'/><text x='120' y='59' font-size='9' font-family='Arial' text-anchor='start' fill='black' stroke='none'>hält</text><path d='M148 51h9v9h-9z'/><text x='161' y='59' font-size='9' font-family='Arial' text-anchor='start' fill='black' stroke='none'>rutscht</text><path d='M8 74h26v18H8zM15 83h12'/><circle cx='42' cy='83' r='6'/><text x='56' y='86' font-size='9' font-family='Arial' text-anchor='start' fill='black' stroke='none'>Knöpfen:</text><path d='M106 78h9v9h-9z'/><text x='120' y='86' font-size='9' font-family='Arial' text-anchor='start' fill='black' stroke='none'>passt</text><path d='M148 78h9v9h-9z'/><text x='161' y='86' font-size='9' font-family='Arial' text-anchor='start' fill='black' stroke='none'>klemmt</text><path d='M6 100h9v9h-9z'/><text x='20' y='108' font-size='9' font-family='Arial' text-anchor='start' fill='black' stroke='none'>angenommen</text><path d='M92 100h9v9h-9z'/><text x='106' y='108' font-size='9' font-family='Arial' text-anchor='start' fill='black' stroke='none'>bitte nachbessern</text><text x='6' y='126' font-size='9' font-family='Arial' text-anchor='start' fill='black' stroke='none'>weil</text><path d='M28 127h164M6 144h186'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösung",
+    "art": "text",
+    "text": "Wann ist die Reparatur gut?\n1 Der Knopf fällt nicht ab (Zugprobe).\n2 Der Knopf passt durch den Schlitz (Knöpfprobe).\n\nReihenfolge der Karten: einfädeln, Knoten, von hinten hoch durch Loch 1, durch Loch 2 nach hinten, fünfmal, hinten vernähen und abschneiden.\n\nBasis legt vier Karten: Knoten, Loch 1, Loch 2, vernähen."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Jacke mit fehlendem Knopf, Knöpfe (etwa 2,5 cm) und festen Filz besorgen",
+    "tage": 10
+   },
+   {
+    "t": "Prüfen: Die Nadel mit doppeltem Faden geht durch alle Knopflöcher, der Knopf passt durch den 27-mm-Schlitz der Prüflasche.",
+    "tage": 3
+   },
+   {
+    "t": "Je Kind ein Kundenstück 12 × 12 cm mit 2 Punkten markieren (Vierlochknopf: 4 Punkte), 6 Prüflaschen 10 × 5 cm mit 27 mm Schlitz schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Pappknopf (20 cm) mit 2 Löchern und Pappe zum Vormachen vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Bildkarten und Abholscheine drucken und schneiden, Nadeln je Tisch abzählen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welcher Knopf ist in Gefahr?",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Legt jedem Tisch ein Kleidungsstück oder eine Tasche mit Knöpfen hin: „Welcher Knopf hält noch gut, welcher fällt bald ab? Prüft nur mit zwei Fingern.“\nFragt: „Was würde eure Schneiderei hier tun?“",
+   "kinder": "Bewegen die Knöpfe vorsichtig, schauen auf die Rückseite und begründen, zum Beispiel: „Der wackelt und ein Faden hängt heraus. Den nähen wir neu an.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Tisch 1 Kleidungsstück oder Tasche mit Knöpfen"
+    }
+   ],
+   "kommentar": "Die Kinder wenden ihre Merkmale auf fremde, fertige Nähte an und entscheiden vor dem Schaden. Sie lohnt sich, wenn die Abnahme schnell abgeschlossen ist."
+  },
+  "dida": {
+   "exemplar": "Der abgerissene Knopf steht für kleine Schäden, bei denen ein Gegenstand weitergenutzt werden kann, wenn jemand weiß, was ihn zusammenhält. Am Annähen wird sichtbar, dass Halt aus Wiederholung und gesicherten Enden entsteht.",
+   "gegenwart": "Jacken, Hosen und Taschen mit Knöpfen tragen die Kinder selbst. Fällt ein Knopf ab, erledigt das meist ein Erwachsener, oder das Stück bleibt liegen.",
+   "zukunft": "Knoten, Durchstich und Vernähen braucht jede weitere Näharbeit. Die Abnahme nach festen Merkmalen bereitet darauf vor, eigene Werkstücke in Klasse 4 nach vereinbarten Kriterien zu beurteilen.",
+   "struktur": "Der Knoten verhindert, dass der Faden durch den Stoff rutscht. Die Durchgänge verteilen den Zug auf viele Fadenstücke, die Endstiche halten das andere Ende. Der kleine Abstand unter dem Knopf lässt Platz für den zweiten Stoff beim Knöpfen.",
+   "zugang": "Eine Kundin mit ihrer kaputten Jacke gibt der Näharbeit einen Auftraggeber und ein Ziel. Am großen Pappknopf wird der sonst winzige Fadenweg für alle sichtbar.",
+   "reduktion": "Angenäht wird auf festem Filz, der nicht ausfranst und sich leicht durchstechen lässt. Ösenknöpfe, umwickelte Fadenstiele und das Nähen auf dünnem Stoff bleiben weg. Der Zahnstocher ersetzt den Stiel und zeigt den Grund für den Abstand trotzdem.",
+   "methodik": "Die Kinder ordnen die Handgriffe, bevor sie eine Nadel in die Hand bekommen, damit sie beim Nähen die Folge im Kopf haben. Die lange Werkstattzeit ohne Unterbrechung lässt jedes Tempo zu; wer fertig ist, hat einen zweiten Auftrag. Geprüft wird durch ein anderes Kind, weil die eigene Arbeit leicht für fest genug gehalten wird.",
+   "diff": "Alle nähen einen Knopf an, vernähen und prüfen als Kundschaft. Basis hat einen großen Zweilochknopf und vier Bildkarten, Erweitert einen Vierlochknopf und den Knopfschlitz. Wer beim Einfädeln nach zwei Versuchen scheitert, bekommt den Einfädler, ohne dass ein anderes Kind die Nadel übernimmt.",
+   "schwierig": "Der Faden wickelt sich um den Rand des Stoffes: Stück umdrehen und die Schlinge zurückführen. Der Knoten rutscht durch den Filz: einen zweiten Knoten auf den ersten setzen. Der doppelte Faden verdreht sich: die Nadel hängen lassen, bis er sich ausgedreht hat."
+  }
  },
  "blaetter": []
 }

@@ -137,7 +137,7 @@
       "name": "fertiger Untersetzer als Muster"
      }
     ],
-    "kommentar": "Die Fehlerstücke liefern die Gütekriterien aus der Sache selbst: Kinder sehen, warum Länge und Platz des Nagels nicht gleichgültig sind."
+    "kommentar": "Die Fehlerstücke liefern die Gütekriterien aus der Sache selbst. Wer die gespaltene Leiste in der Hand gesehen hat, hat einen Grund, auf Länge und Platz des Nagels zu achten."
    },
    {
     "phase": "Erarbeitung der Nagelregeln",
@@ -155,7 +155,7 @@
      1,
      2
     ],
-    "lehrer": "Verteilt Blatt „Nagelprofi“ und je Paar eine Deckleiste, eine Unterleiste und Nägel in 16, 30 und 50 mm.\nFragt: „Welcher Nagel hält beide Leisten fest und piekt nicht?“\nSichert: Ein Drittel oben, zwei Drittel unten, Kopf bündig.\nMacht langsam vor und spricht mit: Hammer weit hinten halten, Nagel unten festhalten, erst leicht klopfen, dann die Hand weg und kräftiger schlagen.",
+    "lehrer": "Verteilt Blatt „Nagelprofi“ und je Paar eine Deckleiste, eine Unterleiste und Nägel in 16, 30 und 50 mm.\nFragt: „Welcher Nagel hält beide Leisten fest und piekt nicht?“\nSichert am Tafelbild: etwa ein Drittel oben, zwei Drittel unten, Kopf bündig.\nMacht langsam vor und spricht mit: Hammer weit hinten halten, Nagel unten festhalten, erst leicht klopfen, dann die Hand weg und kräftiger schlagen.",
     "kinder": "Halten die Nägel außen an die aufeinandergelegten Leisten und vergleichen.\nKreuzen auf dem Blatt an und begründen: „Nagel B passt, weil er beide Leisten hält und unten nicht herausschaut.“\nSehen beim Vormachen zu und sprechen die Schritte mit.\nBringen die Schritte auf dem Blatt in die richtige Reihenfolge.",
     "medien": [
      {
@@ -169,9 +169,14 @@
      {
       "typ": "frei",
       "name": "Hammer, Nagel und Probeholz zum Vormachen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild Nagelregeln"
      }
     ],
-    "kommentar": "Erst am echten Material entscheiden, dann die Regel nennen. Das Mitsprechen beim Vormachen gibt den Kindern eine innere Anleitung für die eigenen Schläge.",
+    "kommentar": "Die Kinder entscheiden erst am echten Material und hören dann die Regel. Das Mitsprechen beim Vormachen gibt ihnen eine innere Anleitung für die eigenen Schläge.",
     "auftrag": [
      "6 Minuten",
      "Haltet die drei Nägel an die Leisten, kreuzt an und nummeriert die Schritte.",
@@ -197,7 +202,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Teilt Werkzeug aus und wiederholt die Regeln: Hammer nur am Platz heben, Abstand zum Nachbarn, Werkstück auf der Unterlage.\nBeobachtet die Handhaltung und hilft gezielt: „Schau auf den Nagelkopf, nicht auf den Hammer.“\nZeigt bei Bedarf den Nagelhalter aus Pappe und das Herausziehen mit der Kneifzange.",
+    "lehrer": "Teilt Werkzeug und die dicken Probehölzer aus und wiederholt die Regeln: Hammer nur am Platz heben, Abstand zum Nachbarn, Werkstück auf der Unterlage.\nBeobachtet die Handhaltung und hilft gezielt: „Schau auf den Nagelkopf, nicht auf den Hammer.“\nZeigt bei Bedarf den Nagelhalter aus Pappe und das Herausziehen mit der Kneifzange.",
     "kinder": "Schlagen zwei Nägel in ihr Probeholz, mindestens eine Armlänge vom Nachbarn entfernt.\nPrüfen zu zweit: Sitzt der Nagel gerade? Ist der Kopf bündig? Ist das Holz ganz?\nHolen die Lehrkraft, bevor sie mit dem Untersetzer beginnen.",
     "medien": [
      {
@@ -209,7 +214,7 @@
       "name": "Kneifzange, eingeschnittene Pappstreifen, Vorstecher bei der Lehrkraft"
      }
     ],
-    "kommentar": "Die ersten Schläge gelingen selten gerade. Am Probeholz kostet ein Fehler nichts, und jedes Kind erreicht eine sichere Haltung, bevor das Werkstück beginnt.",
+    "kommentar": "Am Probeholz kostet ein krummer Nagel nichts. Die Partnerkontrolle mit drei Fragen sorgt dafür, dass niemand mit unsicherem Griff an das Werkstück geht.",
     "auftrag": [
      "10 Minuten",
      "Schlage zwei Nägel gerade ein.",
@@ -245,9 +250,14 @@
       "typ": "werkz",
       "ref": "ablauf",
       "name": "Arbeitsablauf an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Ablauf"
      }
     ],
-    "kommentar": "Skizze und Stückliste verlagern das Nachdenken vor das Werkzeug. Danach können die Kinder selbstständig arbeiten und sich selbst kontrollieren."
+    "kommentar": "Skizze und Stückliste verlagern das Nachdenken vor das Werkzeug. Danach können die Paare selbstständig arbeiten und am Bild nachsehen, statt zu fragen."
    },
    {
     "phase": "Fertigung",
@@ -262,8 +272,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Gibt Material nach Stückliste aus.\nBegleitet die Paare: erst alles trocken auflegen lassen, dann wenig Leim auf die Unterleisten, Deckleisten ausrichten, die beiden äußeren Leisten zuerst nageln.\nSticht für Basis-Paare die Löcher vor und prüft vor dem ersten Nagel die Lage.\nRuft fünf Minuten vor Schluss zum Aufräumen auf.",
-    "kinder": "Holen ihre Teile, legen den Untersetzer trocken auf und zeichnen die acht Nagelpunkte an.\nTragen Holzleim auf, legen die Deckleisten mit 2 cm Abstand auf und nageln; ein Kind hält und prüft, das andere schlägt, beim nächsten Untersetzer wird getauscht.\nRäumen Werkzeug an seinen Platz und fegen den Tisch ab.",
+    "lehrer": "Gibt Material nach Stückliste aus.\nBegleitet die Paare: erst alles trocken auflegen lassen, dann wenig Leim auf die Unterleisten, Deckleisten ausrichten, die beiden äußeren Leisten zuerst nageln. „Die helfende Hand liegt am anderen Ende, weit weg vom Hammer.“\nSticht für Basis-Paare die Löcher vor und prüft vor dem ersten Nagel die Lage.\nRuft fünf Minuten vor Schluss zum Aufräumen auf.",
+    "kinder": "Holen ihre Teile, legen den Untersetzer trocken auf und zeichnen die acht Nagelpunkte an.\nTragen Holzleim auf, legen die Deckleisten mit 2 cm Abstand auf und nageln; ein Kind schlägt und hält dabei seinen Nagel selbst, das andere hält die Leiste am freien Ende und prüft die Lage. Beim zweiten Untersetzer wird getauscht.\nRäumen Werkzeug an seinen Platz und fegen den Tisch ab.",
     "medien": [
      {
       "typ": "blatt",
@@ -287,7 +297,7 @@
       "name": "Vorstecher und Nagelbohrer bei der Lehrkraft"
      }
     ],
-    "kommentar": "Der Leim verhindert, dass sich die Leisten um den einzelnen Nagel drehen, der Nagel hält sofort und ersetzt die Zwinge. Nur ein Kind des Paares hämmert, so bleibt es ruhig und sicher.",
+    "kommentar": "Der Leim verhindert, dass sich die Leiste um den einzelnen Nagel dreht. Weil jedes Kind den eigenen Nagel selbst hält, gerät keine fremde Hand unter den Hammer.",
     "auftrag": [
      "25 Minuten",
      "Baut nacheinander beide Untersetzer nach der Skizze.",
@@ -296,6 +306,16 @@
      "Fertig, wenn bei jedem Untersetzer acht Nägel bündig sitzen und nichts wackelt.",
      "Prüftabelle auf dem Blatt „Mein Untersetzer“",
      "Untersetzer aus sechs Leisten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die acht Punkte sind vorgezeichnet und vorgestochen. Wer mag, hält den Nagel zuerst mit dem Pappstreifen. Die Lehrkraft prüft die Lage vor dem ersten Schlag."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet die Punkte selbst nach der Skizze an, bohrt an zwei Punkten mit dem Nagelbohrer vor und vergleicht, ob dort das Holz sicherer ganz bleibt."
+     }
     ]
    },
    {
@@ -313,7 +333,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Bittet, die Prüfkarte auszufüllen, und fragt: „Wo hat es gut geklappt, wo nicht? Woran lag es?“\nHilft, Fehler zu reparieren: krummen Nagel ziehen und neu setzen.",
+    "lehrer": "Bittet, die Prüftabelle auf dem Blatt anzukreuzen, und fragt an den Tischen: „Wo hat es gut geklappt, wo nicht? Woran lag es?“\nHilft beim Reparieren: krummen Nagel mit der Kneifzange ziehen und daneben neu setzen.",
     "kinder": "Prüfen ihren Untersetzer an den Prüfpunkten, kreuzen an und zeigen dem Partnerkind eine gelungene Stelle.\nSchreiben oder sagen einen Tipp für das nächste Nageln.",
     "medien": [
      {
@@ -325,7 +345,7 @@
       "name": "Kneifzange"
      }
     ],
-    "kommentar": "Die Prüfpunkte machen die Qualität sichtbar, ohne die Kinder untereinander zu vergleichen. Fehler werden als behebbar erlebt."
+    "kommentar": "Die Prüfpunkte machen Qualität am Stück sichtbar, ohne Kinder zu vergleichen. Die Reparatur zeigt, dass ein Fehler nicht das Ende der Arbeit ist."
    },
    {
     "phase": "Reflexion",
@@ -354,12 +374,12 @@
       "name": "Fehlerstücke vom Einstieg"
      }
     ],
-    "kommentar": "Der Rückgriff auf die Fehlerstücke zeigt, dass die Kinder deren Ursachen jetzt benennen können. Die Daumenprobe zeigt, wer noch einmal am Probeholz üben sollte."
+    "kommentar": "Der Rückgriff auf die Fehlerstücke zeigt, ob die Kinder deren Ursachen jetzt benennen. Die Daumenprobe zeigt, wer noch einmal ans Probeholz sollte."
    }
   ],
-  "material": "Für jedes Kind: 4 Deckleisten aus Fichte oder Kiefer (18 cm × 3 cm × 1 cm), 2 Unterleisten (18 cm × 4,8 cm × 2,4 cm), 8 Nägel 30 mm und 4 Nägel für das Probeholz, ein Probeholz, Blätter „Nagelprofi“ und „Mein Untersetzer“\nFür jedes Paar: Hammer, Unterlage, Lineal, Bleistift, Holzleim, feuchter Lappen, zum Entscheiden Deckleiste, Unterleiste und Nägel in 16, 30 und 50 mm\nFür die Lehrkraft: Muster, drei Probestücke für den Einstieg, Kneifzange, Vorstecher, Nagelbohrer, eingeschnittene Pappstreifen, Timer\nVorher ausprobieren: Einen Untersetzer mit genau diesem Holz und diesen Nägeln bauen und prüfen, dass keine Spitze heraussteht.",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Fertigkeit: einen Nagel passend wählen, an die richtige Stelle setzen und gerade einschlagen. Der Holzleim unterstützt die Verbindung, Bohren und Schrauben folgen in eigenen Stunden.\n– Zwei Untersetzer je Paar sind vorgesehen, damit jedes Kind einmal hämmert und einmal hält.\n\nDifferenzierung\n– Basis: Nagelhalter aus Pappe, vorgestochene Löcher, angezeichnete Punkte, nur die beiden äußeren Deckleisten selbst nageln.\n– Erweitert: Nagelpunkte selbst anreißen, Löcher mit dem Nagelbohrer vorbereiten und vergleichen, ob das Holz weniger spaltet.\n– Sprache: Hammer, Nagel, Kopf, Spitze, bündig, spalten und Unterlage mit Gegenstand oder Bild zeigen.\n\nSicherheit\n– Vor der Stunde Werkraumregeln wiederholen; Abstand zum Nachbarkind, der Hammer bleibt am Arbeitsplatz.\n– Den Hammer weit hinten halten, den Nagel unten festhalten, erst leicht schlagen.\n– Vorstecher nur unter Aufsicht und nach eigener Belehrung; nie mit dem Hammer auf den Vorstecher schlagen.\n– Nägel in einer Schale ausgeben, nie in den Mund nehmen; lange Haare zusammenbinden.\n– Holzleim nach Herstellerangaben verwenden.\n\nWenn die Zeit knapp wird\n– Jedes Paar baut nur einen Untersetzer und wechselt nach jedem zweiten Nagel; der zweite folgt in der nächsten Stunde.",
-  "sachanalyse": "Nageln\n– Die Nagellänge richtet sich nach der Materialstärke: etwa ein Drittel des Nagels sitzt im oberen und zwei Drittel im unteren Werkstück, der Kopf schließt bündig ab [[urwfha]]\n– Zum Rand des Werkstücks hält man etwa fünfmal den Nageldurchmesser Abstand [[urwfha]]\n– Der Hammer wird weit am Stielende gehalten, der Nagel unten festgehalten und zuerst nur leicht geschlagen [[hhholz]]\n– Kleine Nägel lassen sich mit einem eingeschnittenen Pappstreifen halten [[hhholz]]\nLeimen und Spannen\n– Geleimte kleine Teile werden mit Leim- oder Klemmzwingen gespannt, bis der Kleber abgebunden hat [[lihhwz]]\nVorbohren und andere Verbindungen\n– Der Vorstecher wird zuerst flach angesetzt, dann senkrecht gestellt und kräftig gedrückt, ohne Hammerschläge [[lihhwz]]\n– Beim Nagelbohrer liegt das Werkstück auf einer Unterlage, die das Ausreißen verringert, und wird nie mit der anderen Hand gehalten [[lihhwz]]\n– Beim Schrauben muss der Schraubendreher zur Schraube passen, beim Eindrehen wird nicht zusätzlich gedrückt [[lihhwz]]\n– Der Vorstecher bereitet größere Bohrungen vor und verlangt Aufsicht und eine eigene Belehrung [[swk 39–43]]\n– Die Tischbohrmaschine ist in der Handreichung ein Arbeitsmittel für Lehrende [[swk 28, 43]]",
+  "material": "Je Kind: 4 Deckleisten Fichte oder Kiefer (18 cm × 3 cm × 1 cm), 2 Unterleisten (18 cm × 4,8 cm × 2,4 cm), 8 Nägel 30 mm, 4 Nägel für das Probeholz, 1 Probeholz (mindestens 4 cm dick)\nJe Paar: 1 Hammer, 1 Unterlage, Lineal, Bleistift, Holzleim, feuchter Lappen; 1 Deckleiste, 1 Unterleiste und Nägel 16, 30 und 50 mm zum Entscheiden\nLehrkraft: 1 Muster, 3 Probestücke, 1 Hammer zum Vormachen, Kneifzange, Vorstecher, Nagelbohrer, Pappstreifen",
+  "notizen": "Plan B\n– Zeit knapp: Jedes Paar baut nur einen Untersetzer und wechselt nach jedem zweiten Nagel. Der zweite folgt in der nächsten Stunde.\n– Holz spaltet trotz Abstand: alle Punkte mit dem Nagelbohrer vorbohren.\nErwartete Ergebnisse\n– Nagel B (30 mm) passt. 16 mm hält unten kaum, 50 mm schaut heraus.\n– Stückliste: 4 Deckleisten, 2 Unterleisten, 8 Nägel.\nSicherheit\n– Hammer nur am eigenen Platz heben, eine Armlänge Abstand.\n– Die helfende Hand bleibt am freien Ende der Leiste.\n– Vorstecher nur unter Aufsicht und nach eigener Belehrung, nie mit dem Hammer darauf schlagen.\n– Nägel in Schalen, nie in den Mund. Lange Haare zusammenbinden.\n– Holzleim nach Herstellerangaben verwenden.",
+  "sachanalyse": "Nageln\n– Die Nagellänge richtet sich nach der Materialstärke: etwa ein Drittel des Nagels sitzt im oberen und zwei Drittel im unteren Werkstück, der Kopf schließt bündig ab [[urwfha]]\n– Zum Rand des Werkstücks hält man etwa fünfmal den Nageldurchmesser Abstand [[urwfha]]\n– Der Hammer wird weit am Stielende gehalten, der Nagel unten festgehalten und zuerst nur leicht geschlagen [[hhholz]]\n– Kleine Nägel lassen sich mit einem eingeschnittenen Pappstreifen halten [[hhholz]]\nLeimen\n– Geleimte kleine Teile werden mit Leim- oder Klemmzwingen gespannt, bis der Kleber abgebunden hat [[lihhwz]]\nLöcher vorbereiten\n– Der Vorstecher wird zuerst flach angesetzt, dann senkrecht gestellt und kräftig gedrückt, ohne Hammerschläge [[lihhwz]]\n– Beim Nagelbohrer liegt das Werkstück auf einer Unterlage, die das Ausreißen verringert, und wird nie mit der anderen Hand gehalten [[lihhwz]]\n– Der Vorstecher verlangt Aufsicht und eine eigene Belehrung [[swk 39–43]]",
   "lernvoraussetzungen": "Die Kinder kennen Hammer und Nagel aus dem Alltag und haben mit dem Lineal gemessen. Die Werkraumregeln sind besprochen. Das gezielte Nageln, das Lesen einer einfachen Skizze und eine Stückliste sind für viele neu und werden in der Stunde angeleitet.",
   "lv": {
    "vw": [
@@ -431,6 +451,77 @@
    "Die Schülerinnen und Schüler können am Probeholz sachgerecht und sicher zwei Nägel gerade einschlagen.",
    "Die Schülerinnen und Schüler können mit Skizze und Stückliste weitgehend selbstständig die Teile eines Untersetzers mit Holzleim und Nägeln fügen.",
    "Die Schülerinnen und Schüler können mit Hilfe der Prüfkarte nach festen Prüfpunkten den eigenen Untersetzer beurteilen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Warum liegt die dünne Leiste oben?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Gibt jedem Paar wieder eine Deckleiste, eine Unterleiste und die drei Nägel: „Legt die dicke Leiste nach oben und die dünne nach unten. Welcher Nagel passt jetzt?“\nFragt nach zwei Minuten: „Wie weit steckt Nagel B nun in der unteren Leiste?“",
+   "kinder": "Halten die Nägel außen an und vergleichen.\nStellen fest: „Nagel B geht fast nur durch die dicke Leiste. Unten sind nur 6 Millimeter. Nagel C ist immer noch zu lang.“\nFolgern: „Die dünne Leiste gehört nach oben, dann hält der Nagel unten gut.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar Deckleiste, Unterleiste, Nägel 16, 30 und 50 mm"
+    }
+   ],
+   "kommentar": "Die vertauschten Leisten zeigen, dass nicht nur die Nagellänge zählt, sondern auch, welches Teil oben liegt. Die Reserve lohnt sich, wenn die Paare früh fertig geprüft haben."
+  },
+  "dida": {
+   "exemplar": "Der Untersetzer steht für jede Verbindung, bei der ein dünnes Teil auf ein dickeres genagelt wird, etwa beim Boden eines Futterhauses oder bei einer Kiste. An ihm lassen sich Nagellänge, Platz des Nagels und die Arbeit nach Skizze und Stückliste an acht gleichartigen Stellen üben.",
+   "gegenwart": "Viele Kinder haben schon gesehen, wie jemand zu Hause etwas genagelt hat, und manche haben selbst auf einen Nagel geschlagen. Kisten, Zäune und Nistkästen aus ihrer Umgebung werden so zusammengehalten. Den Untersetzer können sie sofort auf dem eigenen Tisch benutzen.",
+   "zukunft": "Die Regel zur Nagellänge und der Blick auf den Rand kehren bei jeder späteren Holzarbeit wieder. Wer hier eine Stückliste gelesen hat, kann beim nächsten Werkstück selbst planen, welche Teile er braucht. Schleifen und Oberflächenschutz können am selben Untersetzer anschließen.",
+   "struktur": "Ob die Verbindung hält, hängt an drei Größen, die zusammenwirken: an der Dicke der Teile, an der Länge des Nagels und an seinem Platz. Der Nagel muss tief genug ins untere Teil reichen, darf aber nicht herausschauen. Zu nah am Ende spaltet er das Holz. Der Leim verhindert zusätzlich, dass sich die Leiste dreht.",
+   "zugang": "Am Anfang liegen drei Stücke, von denen zwei sichtbar misslungen sind. Die Kinder sehen den Riss und die herausstehende Spitze und fragen von selbst nach der Ursache. Die Nägel halten sie dann von außen an die Leisten, so wird die Länge ohne Rechnen vergleichbar.",
+   "reduktion": "Ausgewählt ist nur das Nageln in Weichholz mit unterstützendem Leim. Bohren und Schrauben bleiben weg, ebenso Nagelsorten und Nageldurchmesser. Die Regel heißt „etwa ein Drittel oben, zwei Drittel unten“ und ist als Faustregel für diese Leisten genau passend.",
+   "methodik": "Erst wird entschieden, dann am Probeholz geübt, erst danach am Werkstück gearbeitet. So treffen die unsicheren ersten Schläge kein Teil, das am Ende zählt. Gearbeitet wird zu zweit mit zwei Untersetzern, damit ein Hammer je Paar reicht und doch jedes Kind acht Nägel selbst einschlägt.",
+   "diff": "Alle üben am Probeholz, fügen einen Untersetzer und prüfen ihn mit denselben vier Punkten. Die Basis hat vorgestochene Punkte und den Pappstreifen in der Hand. Die Erweiterung reißt selbst an und vergleicht das Vorbohren mit dem Nagelbohrer. Entschieden wird am Probeholz: Wer beide Nägel krumm hat, arbeitet mit Nagelhalter und Loch weiter.",
+   "schwierig": "Kinder fassen den Hammer vorn am Kopf und klopfen nur zaghaft: Hand zeigen lassen und nach hinten schieben. Der Nagel kippt beim ersten Schlag: mit zwei Fingern unten halten, nur tippen, bei Bedarf Pappstreifen. Die Deckleiste verrutscht im Leim: vor dem ersten Nagel noch einmal an die Skizze halten."
+  },
+  "vorher": [
+   {
+    "t": "Einen Untersetzer mit genau diesem Holz und diesen Nägeln bauen und prüfen, dass keine Spitze heraussteht und nichts spaltet",
+    "tage": 7
+   },
+   {
+    "t": "Je Kind 4 Deckleisten und 2 Unterleisten zuschneiden, Splitter abschleifen und je Paar in eine Kiste legen",
+    "tage": 3
+   },
+   {
+    "t": "Probehölzer aus mindestens 4 cm dickem Weichholz zuschneiden, damit kein Nagel unten herauskommt",
+    "tage": 3
+   },
+   {
+    "t": "Drei Probestücke für den Einstieg herstellen: eine gespaltene Leiste, eine Verbindung mit herausstehender Spitze (Nagel 50 mm), eine saubere Verbindung",
+    "tage": 1
+   },
+   {
+    "t": "Für die Basispaare die acht Punkte anzeichnen und vorstechen, Pappstreifen als Nagelhalter einschneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild Nagelregeln",
+    "art": "text",
+    "text": "So sitzt der Nagel richtig\netwa 1 Drittel im oberen Teil\netwa 2 Drittel im unteren Teil\nKopf bündig, keine Spitze unten\n\nHammer weit hinten halten\nNagel unten festhalten\nzuerst leicht klopfen, dann Hand weg\n\nSatzanfang: Nagel … passt, weil …"
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild Ablauf",
+    "art": "text",
+    "text": "Unser Ablauf\n1 Teile trocken auflegen\n2 Nagelpunkte anzeichnen\n3 wenig Leim auf die Unterleisten\n4 Deckleisten ausrichten, die äußeren zuerst nageln\n5 alle vier nageln\n6 prüfen und aufräumen"
+   }
   ]
  },
  "blaetter": [

@@ -114,14 +114,10 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Babyschuh oder Babykleidung"
-     },
-     {
-      "typ": "frei",
-      "name": "eigenes Kinderfoto der Lehrperson"
+      "name": "Babyschuh oder Babykleidung, eigenes Kinderfoto der Lehrperson"
      }
     ],
-    "kommentar": "Ein Gegenstand macht frühere Zeit anfassbar. Schulanfänger finden über eigene Erinnerungen einen Zugang zur Vergangenheit [[taenzer14 114]]."
+    "kommentar": "Ein Gegenstand macht frühere Zeit anfassbar. An der eigenen Lehrkraft als Baby erfahren die Kinder, dass jeder Erwachsene eine Geschichte hat, ohne gleich von sich erzählen zu müssen."
    },
    {
     "phase": "Hinführung",
@@ -138,42 +134,42 @@
      1,
      3
     ],
-    "lehrer": "Spannt eine Schnur mit gleichmäßig geknoteten Stellen und hängt die Jahreskarten eines erfundenen Kindes an.\nErklärt: „Jeder Knoten ist ein Geburtstag. Zwischen zwei Knoten ist immer gleich viel Platz.“\nHängt am Ende ein leeres Stück Schnur an und fragt: „Was kommt da noch?“\nZeigt zwei Klammern: „Die blaue heißt: Daran erinnere ich mich selbst. Die gelbe: Jemand hat es mir erzählt.“",
-    "kinder": "Ordnen mit, wohin „laufen gelernt“ und „in die Schule gekommen“ gehören.\nÜberlegen: „Das leere Stück ist die Zukunft.“\nWählen bei Beispielen die richtige Klammer: „Die Geburt kenne ich nur aus Erzählungen.“",
+    "lehrer": "Spannt eine Schnur mit Knoten im gleichen Abstand und hängt die Karten eines erfundenen Kindes, Mia, an.\nErklärt: „Der erste Knoten ist die Geburt, jeder weitere ein Geburtstag. Zwischen zwei Knoten ist immer gleich viel Platz.“\nLässt am Ende ein Stück Schnur frei und fragt: „Was kommt da noch?“\nZeigt die zwei Punktkarten: „Blau heißt: Daran erinnere ich mich selbst. Gelb heißt: Jemand hat es mir erzählt.“",
+    "kinder": "Ordnen mit, wohin „laufen gelernt“ und „in die Schule gekommen“ gehören.\nÜberlegen: „Das freie Stück ist die Zukunft.“\nZeigen bei Beispielen auf Blau oder Gelb: „Die Geburt kenne ich nur aus Erzählungen.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Schnur mit Knoten im gleichen Abstand"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Beispielkarten von Mia"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Punktkarten"
      },
      {
       "typ": "frei",
-      "name": "Jahreskarten eines erfundenen Kindes"
-     },
-     {
-      "typ": "frei",
-      "name": "blaue und gelbe Wäscheklammern"
+      "name": "1 Klassenschnur mit 8 Knoten, 8 Klammern"
      }
     ],
-    "kommentar": "Kinder stellen sich Räumliches leichter vor als Zeitliches, darum wird Zeit als Strecke gezeigt [[taenzer14 124]]. Die zwei Klammern machen den Unterschied zwischen Erinnerung und Erzählung sichtbar."
+    "kommentar": "Zeit wird als Strecke gezeigt, die man anfassen kann. Die Regeln werden an Mia geklärt, bevor es um das eigene Leben geht."
    },
    {
-    "phase": "Erarbeitung",
-    "min": 30,
+    "phase": "Meine Jahreskarten",
+    "min": 12,
     "soz": [
-     "ea",
-     "pa"
+     "ea"
     ],
-    "ort": "Tischgruppen",
+    "ort": "am Platz",
     "methoden": [
-     "Aufgaben bearbeiten",
-     "Partnerinterview"
+     "Vormachen",
+     "Aufgaben bearbeiten"
     ],
     "tz": [
-     1,
-     3
+     1
     ],
-    "lehrer": "Teilt die Jahreskarten und mitgebrachte Fotos aus. Wer keines hat, malt.\nGeht herum und fragt: „Woher weißt du das? Erinnerst du dich oder hat jemand es erzählt?“\nBietet die Zeitleiste für Kinder an, die schon schreiben.\nSagt: „Wer noch keine 7 Jahre alt ist, legt die Karte 7 zur Seite.“",
-    "kinder": "Schneiden die Karten aus, malen oder kleben für jedes Jahr ein Ereignis, soweit sie eines wissen.\nWer noch keine 7 Jahre alt ist, legt die Karte 7 zur Seite.\nBefragen ein Partnerkind: „Wann hast du laufen gelernt?“\nStecken an jede Karte eine blaue oder gelbe Klammer.",
+    "lehrer": "Teilt das Blatt mit den Jahreskarten aus und liest die Zahlen vor: „Die Punkte sagen, wie alt du warst.“\nMacht an einer Karte vor: eine Linie schneiden, etwas malen, nicht schön, aber erkennbar.\nSagt: „Du malst nur, was du weißt. Eine leere Karte ist erlaubt. Wer noch keine 7 ist, legt die Karte mit 7 Punkten zur Seite.“\nHängt die vier Bildkarten sichtbar auf.",
+    "kinder": "Zählen die Punkte und schneiden die Karten aus.\nMalen zuerst Geburt, Kindergarten und Schule, dann weitere Jahre.\nLegen ihre Karten von 0 an in eine Reihe.",
     "medien": [
      {
       "typ": "blatt",
@@ -184,28 +180,38 @@
       "ref": "b2"
      },
      {
-      "typ": "werkz",
-      "ref": "timer",
-      "name": "Timer"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten zu den Stationen"
      },
      {
       "typ": "frei",
-      "name": "mitgebrachte Fotos, Scheren, Stifte, Klammern"
+      "name": "Scheren, Buntstifte"
      }
     ],
-    "kommentar": "Jedes Kind arbeitet in seinem Tempo. Leere Karten sind erlaubt: Kinder wissen nicht von jedem Jahr etwas, und das Bild der Vergangenheit bleibt lückenhaft [[taenzer14 124]].",
+    "kommentar": "Jedes Kind arbeitet an seinem eigenen Leben in seinem Tempo. Erst die bekannten Stationen zu malen gibt ein Gerüst, in das die anderen Jahre passen.",
     "auftrag": [
-     "30 Minuten",
-     "Male für jedes Jahr, was du weißt, und gib jeder Karte eine Klammer.",
-     "Allein, dann mit dem Partnerkind fragen",
-     "Beispielkette an der Wand, Satzstreifen, Bildkarten Baby, Kindergarten, Schule",
-     "Fertig, wenn mindestens drei Karten mit Klammer bereitliegen.",
-     "Zeige deinem Partnerkind die Karten und prüft die Reihenfolge von 0 bis heute.",
-     "Jahreskarten und für Schnelle die Zeitleiste"
+     "12 Minuten",
+     "Schneide die Karten aus, male, was du weißt, und lege sie in die Reihe.",
+     "Allein",
+     "Bildkarten Baby, Kindergarten, Schule",
+     "Fertig, wenn mindestens drei Karten bemalt in der richtigen Reihe liegen.",
+     "Das Nachbarkind zählt mit dir die Punkte von links nach rechts.",
+     "Meine Jahreskarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt die drei Stationen Geburt, Kindergarten und Schule. Die anderen Karten bleiben leer in der Reihe liegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt alle Jahre, an die es etwas weiß, und trägt danach in die Zeitleiste zu jedem Alter ein Wort ein."
+     }
     ]
    },
    {
-    "phase": "Bewegungspause",
+    "phase": "Bewegungspause: Baby und heute",
     "min": 5,
     "soz": [
      "kl"
@@ -217,21 +223,96 @@
     "tz": [
      2
     ],
-    "lehrer": "Ruft an: „Zeigt, wie ihr mit einem Jahr gelaufen seid! Wie ihr heute hüpfen könnt!“",
-    "kinder": "Bewegen sich wie ein Baby und dann wie heute.",
+    "lehrer": "Ruft: „Bewegt euch wie mit einem Jahr! Und jetzt so, wie ihr heute hüpfen könnt!“\nFragt leise: „Was war der Unterschied?“",
+    "kinder": "Krabbeln und wackeln, dann hüpfen oder auf einem Bein stehen.\nSagen: „Früher bin ich gewackelt, heute kann ich hüpfen.“",
     "medien": [
      {
       "typ": "frei",
       "name": "freie Fläche"
      }
     ],
-    "kommentar": "Die Pantomime zeigt am eigenen Körper, wie sich die Kinder verändert haben, und bringt Bewegung nach der Schneidearbeit."
+    "kommentar": "Die Kinder spüren am eigenen Körper, was sich verändert hat, und sprechen dabei früher und heute. Nach dem Schneiden tut die Bewegung gut."
    },
    {
-    "phase": "Präsentation",
-    "min": 15,
+    "phase": "Woher weiß ich das?",
+    "min": 10,
     "soz": [
-     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerinterview",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt noch einmal die zwei Punktkarten: blau „Das weiß ich selbst“, gelb „Das hat mir jemand erzählt“.\nMacht mit einem Kind vor: „Woher weißt du das? Siehst du es noch vor dir?“\nGeht herum und hilft, wenn ein Kind unsicher ist: „Dann nimm gelb, oder frag zu Hause nach.“",
+    "kinder": "Zeigen dem Partnerkind eine Karte nach der anderen und fragen: „Woher weißt du das?“\nMalen auf jede Karte einen blauen oder gelben Punkt.\nBesprechen Zweifel: „Das Foto habe ich gesehen, erinnern kann ich mich nicht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Punktkarten: selbst oder erzählt"
+     },
+     {
+      "typ": "frei",
+      "name": "blaue und gelbe Stifte"
+     }
+    ],
+    "kommentar": "Erst beim Nachfragen merken die Kinder, dass sie vieles von sich nur aus Erzählungen kennen. Der Farbpunkt hält das an jeder Karte fest.",
+    "auftrag": [
+     "10 Minuten",
+     "Fragt euch: „Woher weißt du das?“ und malt einen Punkt.",
+     "Zu zweit, abwechselnd",
+     "Punktkarten",
+     "Fertig, wenn jede bemalte Karte einen Punkt hat.",
+     "Zeige deinem Partnerkind eine blaue und eine gelbe Karte.",
+     "Punkte auf den Jahreskarten"
+    ]
+   },
+   {
+    "phase": "Meine Lebenskette knüpfen",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Kind eine Schnur mit Knoten und Klammern.\nHängt an der Beispielschnur die ersten zwei Karten auf: „Die Geburt kommt an den ersten Knoten, links. Jeder Knoten hat eine Karte. Am Ende bleibt Schnur frei.“\nHilft beim Klammern.",
+    "kinder": "Legen die Schnur vor sich auf den Tisch.\nKlammern die Karten der Reihe nach an die Knoten, auch leere.\nLassen das Ende rechts frei.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Beispielkarten von Mia"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind eine Schnur mit 8 Knoten und 8 Klammern"
+     }
+    ],
+    "kommentar": "Beim Klammern muss jedes Jahr seinen Platz bekommen, auch das leere. So entsteht der gleiche Abstand durch das Material und nicht durch Erklären.",
+    "auftrag": [
+     "10 Minuten",
+     "Hänge deine Karten der Reihe nach an deine Schnur.",
+     "Allein",
+     "Beispielschnur mit Mias Karten",
+     "Fertig, wenn alle Knoten besetzt sind und das Ende frei ist.",
+     "Fahre mit dem Finger von der Geburt bis heute und sprich die Zahlen.",
+     "Lebenskette"
+    ]
+   },
+   {
+    "phase": "Ketten anschauen",
+    "min": 12,
+    "soz": [
      "pa"
     ],
     "ort": "an Stationen",
@@ -242,23 +323,33 @@
      2,
      4
     ],
-    "lehrer": "Lässt die Kinder ihre Karten an die eigene Schnur klammern, in gleichem Abstand, mit einem leeren Ende.\nErklärt die Gesprächsregel: „Wir hören zu und fragen freundlich. Niemand muss alles erzählen.“\nBegleitet die Paare.",
-    "kinder": "Knüpfen ihre Kette und hängen sie auf.\nBetrachten zwei Ketten und sagen: „Früher konnte ich … Heute kann ich …“ und „Bei uns beiden …“",
+    "lehrer": "Lässt die Ketten auf den Tischen liegen und erklärt die Regel: „Wir schauen, hören zu und fragen freundlich. Niemand muss alles erzählen.“\nSchickt die Paare zu zwei anderen Ketten und schlägt zwischendurch den Gong zum Weitergehen.\nBegleitet und hilft beim Satz „Früher …, heute …“.",
+    "kinder": "Gehen zu zweit zu zwei Ketten. Das Kind, dem die Kette gehört, darf erzählen.\nSagen: „Bei uns beiden …“ und „Früher konnte ich … Heute kann ich …“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Kind eine Schnur mit Knoten und Klammern"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzstreifen"
      },
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "frei",
+      "name": "Gong"
      }
     ],
-    "kommentar": "Die Kette zeigt Reihenfolge und Abstände ohne Jahreszahlen [[taenzer14 125]]. Beim Vergleich wird sichtbar, dass Lebensgeschichten ähnlich und doch verschieden sind."
+    "kommentar": "Beim Vergleichen wird sichtbar, dass Lebensgeschichten ähnlich und doch verschieden sind. Ohne Vortrag vor allen kann jedes Kind wählen, was es erzählt.",
+    "auftrag": [
+     "12 Minuten",
+     "Schaut euch zwei Ketten an und findet, was gleich ist.",
+     "Zu zweit",
+     "Satzstreifen",
+     "Fertig, wenn ihr zwei Ketten gesehen und je etwas Gleiches gesagt habt.",
+     "Daumen hoch, wenn ihr etwas Gleiches gefunden habt.",
+     "Lebensketten vergleichen"
+    ]
    },
    {
-    "phase": "Sicherung",
-    "min": 10,
+    "phase": "Sicherung: Unsere Klassenkette",
+    "min": 12,
     "soz": [
      "kl"
     ],
@@ -271,19 +362,29 @@
      1,
      2
     ],
-    "lehrer": "Hängt eine Klassenkette auf und fragt: „Was passiert bei vielen mit ungefähr 1 Jahr, was mit ungefähr 6 Jahren?“\nFragt: „Was kommt jedes Jahr wieder und was gibt es nur einmal?“ Sammelt mit zwei Bildern: Geburtstag kommt wieder, der erste Schultag nur einmal.",
-    "kinder": "Ordnen Beispiele an der Klassenkette ein: „Laufen kommt vor der Schule.“\nSortieren mündlich: Geburtstag und Jahreszeiten kehren wieder, die Geburt und der erste Zahn geschehen einmal.",
+    "lehrer": "Spannt eine leere Kette und lässt Kinder die vier Bildkarten an die passenden Knoten hängen.\nFragt: „Was passiert bei vielen mit ungefähr 1 Jahr, was mit ungefähr 6 Jahren?“\nLegt die zwei Schilder „kommt wieder“ und „nur einmal“ hin: „Wohin gehört der Geburtstag? Wohin der erste Schultag? Wohin der erste Zahn?“\nTippt auf das leere Ende: „Was steht hier noch nicht?“",
+    "kinder": "Hängen die Karten auf und begründen: „Laufen kommt vor der Schule.“\nOrdnen zu: Geburtstag und Jahreszeiten kommen wieder, Geburt und erster Schultag nur einmal.\nSagen: „Das ist die Zukunft.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten zu den Stationen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Schilder: kommt wieder, nur einmal"
+     },
+     {
       "typ": "frei",
-      "name": "Klassenkette mit Bildkarten Baby, Geburtstag, Kindergarten, Schule"
+      "name": "1 Klassenschnur mit 8 Knoten"
      }
     ],
-    "kommentar": "Die Kette der Klasse sichert die Reihenfolge für alle. Die Unterscheidung von wiederkehrend und einmalig [[taenzer14 109, 122]] bereitet das Verständnis von Zeit als Richtung vor."
+    "kommentar": "Die Klassenkette sichert die Reihenfolge für alle an Ereignissen, die niemand preisgeben muss. Die zwei Schilder trennen, was sich wiederholt, von dem, was nur einmal geschieht."
    },
    {
-    "phase": "Reflexion",
-    "min": 10,
+    "phase": "Reflexion: Anders und gleich",
+    "min": 9,
     "soz": [
      "kl"
     ],
@@ -296,19 +397,19 @@
      2,
      3
     ],
-    "lehrer": "Fragt: „Was ist heute anders an dir als früher, und was ist gleich geblieben?“\nZeigt auf eine gelbe Klammer: „Wie könntest du prüfen, ob es stimmt?“\nSchließt mit dem leeren Ende: „Was wünschst du dir für später?“",
-    "kinder": "Nennen Veränderungen und etwas, das gleich geblieben ist, zum Beispiel den Namen oder die Lieblingsdecke.\nSchlagen vor, jemanden zu fragen oder ein Foto zu suchen, und nennen einen Wunsch.",
+    "lehrer": "Fragt: „Was ist heute anders an dir als früher, und was ist gleich geblieben?“\nZeigt auf einen gelben Punkt: „Wie könntest du prüfen, ob das stimmt?“\nSchließt mit dem leeren Ende: „Was wünschst du dir für später?“",
+    "kinder": "Nennen Veränderungen und etwas Gleiches, zum Beispiel den Namen oder die Lieblingsdecke.\nSchlagen vor, jemanden zu fragen oder ein Foto zu suchen, und nennen einen Wunsch.",
     "medien": [
      {
       "typ": "frei",
       "name": "eine Kette aus der Klasse, freiwillig"
      }
     ],
-    "kommentar": "Die Frage „Was verändert sich und was bleibt gleich?“ [[taenzer14 107]] rückt die eigene Person in den Blick. Erinnerungen können täuschen, Quellen helfen beim Prüfen."
+    "kommentar": "Die Kinder sehen sich als dieselbe Person, die sich verändert hat. Die Frage nach dem Prüfen verbindet den Punkt mit dem Nachforschen."
    }
   ],
-  "material": "Babyschuh oder Babykleidung, eigenes Kinderfoto der Lehrperson\nSchnur mit Knoten im gleichen Abstand: eine für die Klasse, eine für jedes Kind\nBlaue und gelbe Wäscheklammern, Scheren, Stifte, Kleber, Bildkarten Baby, Kindergarten, Schule, Satzstreifen, Beispielkette an der Wand\nBlatt „Meine Jahreskarten“ für jedes Kind, Blatt „Meine Zeitleiste“ für schnelle Kinder\nJahreskarten eines erfundenen Kindes, Bildkarte Geburtstag, Timer, freie Fläche für die Bewegungspause\nFotos nur freiwillig und als Kopie, Originale bleiben zu Hause",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern sind Reihenfolge und gleicher Abstand der Jahre sowie die Frage: Woher weiß ich das?\n– Rücksicht auf Adoption, Pflegefamilie und Flucht: Kein Kind muss Fotos mitbringen oder etwas erzählen; Ereignisse dürfen auch erst ab Kindergarten beginnen. Wer nicht weiß, wie alt es war, legt die Karte dazwischen.\n\nDifferenzierung\n– Basis: drei Stationen Baby, Kindergarten, Schule mit Bildkarten, Malen statt Schreiben, Satzanfänge.\n– Erweitert: alle Jahre, Zeitleiste mit eigenen Wörtern, Quellen Foto oder Gegenstand benennen.\n– Sprache: Wörter früher, heute, später mit Bild an der Tafel.\n– Eltern vorher über das Thema informieren.\n\nWenn die Zeit knapp wird\n– Die Zeitleiste entfällt, der Galeriegang wird zum Gespräch mit einem Partnerkind.",
+  "material": "1 Babyschuh oder Babykleidung, 1 Kinderfoto der Lehrperson\n25 Schnüre mit 8 Knoten (1 für die Klasse), 200 Wäscheklammern\nScheren, Buntstifte, je Kind 1 blauer und 1 gelber Stift\nGong, freie Fläche für die Bewegungspause",
+  "notizen": "Plan B\n– Zeit knapp: Die Zeitleiste entfällt, der Galeriegang wird zum Gespräch mit dem Nachbarkind.\n– Keine Schnüre: Die Karten in einer Reihe auf den Tisch legen.\nErwartete Ergebnisse\n– Die ersten Jahre haben oft gelbe Punkte oder leere Karten, Kindergarten und Schule mehr blaue. Einzelne blaue Punkte bei der Geburt werden freundlich nachgefragt.\nRücksicht\n– Adoption, Pflegefamilie, Flucht: Kein Kind muss Fotos mitbringen oder erzählen, die Kette darf erst beim Kindergarten beginnen.\n– Wer nicht weiß, wie alt es war, legt die Karte dazwischen.\nOrganisation\n– Ketten liegen auf den Tischen, die Stühle bleiben eingeschoben.",
   "sachanalyse": "Die eigene Lebensgeschichte\n– Jeder Mensch hat eine eigene Lebensgeschichte mit Geburt, Kindergarten, Schule, Familie, Freunden und Erlebnissen [[taenzer14 110, 125]]\n– Wer sich damit beschäftigt, lernt sich kennen und merkt, dass Zeit nur in eine Richtung läuft [[taenzer14 110]]\n– Alle Lebewesen wachsen und verändern sich [[taenzer14 109]]\n– Kinder sehen das an Größe, Gewicht, Haaren und Zähnen und daran, was sie als Baby noch nicht konnten [[taenzer14 108, 120–121]]\n– Trotz Veränderungen bleiben wir dieselbe Person: Was verändert sich und was bleibt gleich? [[taenzer14 107]]\nZeit darstellen\n– Ein Zeitstrahl ordnet Ereignisse von der Vergangenheit zur Zukunft, jedes Jahr hat gleich viel Platz, der eigene beginnt mit dem Geburtsjahr [[taenzer14 130]]\n– Die Lebenskette ist eine Schnur mit einer Karte je Lebensjahr, Bildern dazwischen und ohne Jahreszahlen, ein Stück bleibt leer für die Zukunft [[taenzer14 125]]\n– Zeit als Strecke zu zeigen hilft, weil Kinder sich Räumliches früher vorstellen als Zeitliches [[taenzer14 124]]\nQuellen und Vorwissen\n– Fotos, Erzählungen, Urkunden, Zeichnungen und Gegenstände sind Quellen, also Zeugnisse der Vergangenheit [[lpslsa26 20]]\n– Was früher war, lässt sich nur aus Spuren erschließen, das Bild bleibt lückenhaft [[taenzer14 124]]\n– Schon Schulanfänger finden über eigene Erinnerungen einen Zugang; entscheidend ist, was ein Kind weiß und erlebt hat [[taenzer14 114]]\n– Ein Gefühl für große zeitliche Abstände entwickelt sich bis zur 4. Klasse kaum, Vergangenes ist oft einfach „früher“ [[kuebler18 242]]",
   "lernvoraussetzungen": "Die Kinder kennen ihr Alter und wissen, dass Menschen einmal Babys waren. Sie können schneiden, malen und kurz erzählen. Die Wörter früher und heute verwenden sie im Alltag, oft noch ungenau.",
   "lv": {
@@ -372,7 +473,7 @@
      "art": "methode"
     },
     {
-     "t": "Schnüre mit Knoten vorbereiten und Eltern informieren",
+     "t": "Schnüre mit Knoten vorbereiten und Familien informieren",
      "art": "orga"
     }
    ],
@@ -384,6 +485,188 @@
    "Der Schüler kann an der geknüpften Lebenskette mit den Wörtern früher und heute Unterschiede zu sich als Baby benennen.",
    "Der Schüler kann bei jeder Karte ehrlich zwischen eigener Erinnerung und Erzählung unterscheiden.",
    "Der Schüler kann beim Galeriegang rücksichtsvoll die Ketten von zwei anderen Kindern vergleichen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Beispielkarten von Mia",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Geburt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='20' r='14'/><path d='M32 6q6-6 8 2'/><circle cx='27' cy='19' r='1.5' fill='black'/><circle cx='37' cy='19' r='1.5' fill='black'/><path d='M28 26q4 3 8 0'/><path d='M18 36q14 8 28 0l4 18q-18 12-36 0z'/></svg>"
+     },
+     {
+      "v": "laufen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='30' cy='12' r='9'/><path d='M30 22v20M30 28L14 34M30 28l18-4M30 42L18 60M30 42l16 16'/></svg>"
+     },
+     {
+      "v": "Kindergarten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 28L32 8l26 20M10 26v32h44V26'/><rect x='18' y='38' width='10' height='10'/><rect x='38' y='38' width='10' height='20'/><circle cx='32' cy='24' r='4'/></svg>"
+     },
+     {
+      "v": "Fahrrad",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='14' cy='46' r='11'/><circle cx='50' cy='46' r='11'/><path d='M14 46l12-22h18l6 22M26 24l12 22H14M22 18h10M44 24V14h8'/></svg>"
+     },
+     {
+      "v": "Schule",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 22q18-16 36 0v34H14z'/><path d='M22 14q10-10 20 0M14 34h36M22 34v10h20V34'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten zu den Stationen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Baby",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='20' r='14'/><path d='M32 6q6-6 8 2'/><circle cx='27' cy='19' r='1.5' fill='black'/><circle cx='37' cy='19' r='1.5' fill='black'/><path d='M28 26q4 3 8 0'/><path d='M18 36q14 8 28 0l4 18q-18 12-36 0z'/></svg>"
+     },
+     {
+      "v": "Kindergarten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 28L32 8l26 20M10 26v32h44V26'/><rect x='18' y='38' width='10' height='10'/><rect x='38' y='38' width='10' height='20'/><circle cx='32' cy='24' r='4'/></svg>"
+     },
+     {
+      "v": "Schule",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 22q18-16 36 0v34H14z'/><path d='M22 14q10-10 20 0M14 34h36M22 34v10h20V34'/></svg>"
+     },
+     {
+      "v": "Geburtstag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 34h44v24H10z'/><path d='M10 44q11 8 22 0t22 0M32 34V20'/><path d='M32 8q-6 8 0 10q6-2 0-10'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Punktkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "blau: selbst",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "gelb: erzählt",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Bei uns beiden …",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Früher …, heute …",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Schilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "kommt wieder",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 24a20 20 0 1 0 2 14'/><path d='M52 10v16H36'/></svg>"
+     },
+     {
+      "v": "nur einmal",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 32h44M38 18l16 14-16 14'/><path d='M8 20v24'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was verrät der Babyschuh?",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Legt den Babyschuh vom Anfang in die Mitte: „Er kann nicht sprechen. Was verrät er trotzdem? Und was verrät er nicht?“\nFragt: „Wen müsste man noch fragen?“",
+   "kinder": "Vergleichen den Schuh mit ihrem eigenen: „Der Fuß war ganz klein.“ „Man weiß nicht, wann das Kind laufen konnte.“\nSchlagen vor, die Eltern oder Großeltern zu fragen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Babyschuh vom Einstieg"
+    }
+   ],
+   "kommentar": "Die Kinder erfahren, dass ein Gegenstand manches sicher zeigt und anderes offen lässt. Lohnt sich, wenn die Ketten früh hängen; das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "Die eigene Lebenskette ist der erste und nächste Fall einer Zeitdarstellung: Ereignisse stehen in einer Reihenfolge, jedes Jahr hat seinen Platz, und nicht alles weiß man selbst. Dasselbe gilt später für die Geschichte einer Familie oder eines Ortes.",
+   "gegenwart": "Schulanfänger erzählen gern, was sie als Baby gemacht haben, und sagen „früher“ für gestern wie für die Kindergartenzeit. Der erste Schultag liegt wenige Monate zurück und ist ihnen gut im Gedächtnis.",
+   "zukunft": "Aus der Kette wird in Klasse 2 und 3 die Zeitleiste mit Jahreszahlen, später der Blick ins Leben der Großeltern. Die Frage „Woher weiß ich das?“ ist der Anfang jeder Arbeit mit Quellen.",
+   "struktur": "Die Kette ordnet drei Dinge: die Reihenfolge der Ereignisse, den gleichen Abstand der Jahre und die Herkunft des Wissens. Die Reihenfolge ist fest, weil Zeit nur in eine Richtung läuft, während das Wissen über die frühen Jahre von anderen Menschen abhängt.",
+   "zugang": "Ein winziger Schuh neben dem Foto der Lehrkraft macht fragwürdig, dass auch Große klein waren. Danach wird Zeit als Schnur sichtbar, die man anfassen, mit dem Finger abfahren und am freien Ende weiterdenken kann.",
+   "bildung": "Die Kinder erfahren, dass sie eine Geschichte haben, die weitergeht, und dass andere Menschen ein Stück davon bewahren. Bildungsziel ist, sich als dieselbe Person zu sehen, die gewachsen ist, und ehrlich zu sagen, was man selbst weiß.",
+   "reduktion": "Gearbeitet wird mit Alter statt Jahreszahlen, mit höchstens acht Karten und zwei Farben für die Herkunft des Wissens. Dass Erinnerungen täuschen können und Quellen sich widersprechen, bleibt weg. Ein Ereignis je Jahr genügt, obwohl viel mehr geschieht.",
+   "lernaufgabe": "„Baue deine Lebenskette so, dass man sieht, was zuerst war und was du nur vom Erzählen kennst.“ Die Aufgabe verlangt Entscheidungen: an welchen Knoten ein Bild gehört und welche Farbe ehrlich ist. Offene Stellen führen zum Nachfragen zu Hause.",
+   "methodik": "Die Regeln der Kette werden an einer erfundenen Mia geklärt, damit niemand als Beispiel herhalten muss. Gemalt wird vor dem Klammern, weil sich Karten auf dem Tisch leichter verschieben lassen als an der Schnur. Der Punkt kommt in einem eigenen Schritt, sonst wird er ohne Überlegen gesetzt.",
+   "diff": "Alle malen, ordnen, setzen Punkte und vergleichen. Basis: drei Stationen mit Bildkarten als Vorlage, Zeigen statt Sprechen. Erweitert: alle Jahre, Zeitleiste mit eigenen Wörtern und die Frage, wen man noch fragen kann. Die Lehrkraft entscheidet nach drei Minuten Malen: Wer noch keine Karte begonnen hat, bekommt die Bildkarte vor sich.",
+   "schwierig": "Ein Kind rückt Karten zusammen, weil zwischen ihnen nichts passiert ist: auf die Knoten zeigen und fragen, ob es dieses Jahr nicht gab. Jemand weiß nichts aus den ersten Jahren: leere Karte ausdrücklich loben. Ein Kind wird traurig, etwa wegen einer Trennung: leise anbieten, mit Mias Karten weiterzuarbeiten.",
+   "momente": "Beim Legen: Ordnet das Kind nach den Punkten oder nach der Wichtigkeit? Beim Partnergespräch: Wählt es von sich aus Gelb für die Geburt? Am leeren Ende: Sagt es, dass dort noch etwas kommt, das niemand kennt?"
+  },
+  "vorher": [
+   {
+    "t": "Familien über das Thema informieren, Fotos nur freiwillig und als Kopie mitgeben lassen",
+    "tage": 7
+   },
+   {
+    "t": "25 Schnüre zu je 1,3 m mit 8 Knoten im Abstand von 14 cm vorbereiten",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken, Blätter kopieren, bei den Punktkarten je einen blauen und gelben Punkt ausmalen",
+    "tage": 1
+   },
+   {
+    "t": "Babyschuh und eigenes Kinderfoto bereitlegen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -408,20 +691,20 @@
     {
      "zellen": [
       [
-       "**0** Ich werde geboren.",
-       "**1** Ich bin 1."
+       "**0** Geburt",
+       "**1** ●"
       ],
       [
-       "**2** Ich bin 2.",
-       "**3** Ich bin 3."
+       "**2** ●●",
+       "**3** ●●●"
       ],
       [
-       "**4** Ich bin 4.",
-       "**5** Ich bin 5."
+       "**4** ●●●●",
+       "**5** ●●●●●"
       ],
       [
-       "**6** Ich bin 6.",
-       "**7** Ich bin 7."
+       "**6** ●●●●● ●",
+       "**7** ●●●●● ●●"
       ]
      ],
      "zl": 4,
@@ -482,7 +765,7 @@
      "zl": 2,
      "sp": 8,
      "kopf": true,
-     "zh": 40,
+     "zh": 44,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",

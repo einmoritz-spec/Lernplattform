@@ -131,18 +131,19 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Rutschbahn: Aktenordner mit Tuch darüber"
+      "name": "Rutschbahn (Aktenordner mit Tuch), Ball, Schachtel, geschlossene Dose, Lineal"
      },
      {
-      "typ": "frei",
-      "name": "Ball, Schachtel, geschlossene Dose, Lineal"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Namensschilder"
      }
     ],
     "kommentar": "Die aufrechte Dose überrascht: Derselbe Körper kann liegen oder rollen. Damit ist von Anfang an klar, dass es auf die Fläche ankommt, auf der er liegt."
    },
    {
     "phase": "Vermutung: Ich tippe",
-    "min": 5,
+    "min": 6,
     "soz": [
      "ea"
     ],
@@ -153,8 +154,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Erklärt die zwei Zeichen auf dem Blatt: „Ball mit Strichen heißt rollt. Kasten heißt bleibt liegen.“\nSagt: „Kreuze bei Ich tippe an. Noch nicht ausprobieren.“\nLässt je Gruppe einen Satz Körper zum Anfassen herumgehen.",
-    "kinder": "Fühlen die Körper.\nKreuzen für jeden Körper an, wer mag, auch beide Zeichen.\nSterngruppe zieht eine Rätselkarte und tippt nach der Beschreibung.",
+    "lehrer": "Erklärt die zwei Zeichen auf dem Blatt: „Ball mit Strichen heißt rollt. Kasten heißt bleibt liegen.“\nSagt: „Kreuze bei Ich tippe an. Noch nicht ausprobieren.“\nLässt je Gruppe einen Satz Körper zum Anfassen herumgehen.\nLiest der Sterngruppe die Rätsel vor.",
+    "kinder": "Fühlen die Körper.\nKreuzen für jeden Körper an, wer mag, auch beide Zeichen.\nDie Sterngruppe hört ein Rätsel und tippt mit dem Daumen nach der Beschreibung.",
     "medien": [
      {
       "typ": "blatt",
@@ -165,15 +166,26 @@
       "name": "6 Sätze mit je 5 Körpern"
      },
      {
-      "typ": "frei",
-      "name": "Rätselkarten"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rätsel zum Vorlesen"
      }
     ],
-    "kommentar": "Wer vorher tippt, schaut beim Versuch genauer hin. Ein falscher Tipp ist erlaubt und wird nicht weggewischt."
+    "kommentar": "Wer vorher tippt, schaut beim Versuch genauer hin. Ein falscher Tipp ist erlaubt und wird nicht weggewischt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nehmen jeden Körper selbst in die Hand und zeigen das passende Zeichen, bevor sie kreuzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Sterngruppe hört die Rätsel und tippt, ohne den Körper zu sehen, und kreuzt dann an."
+     }
+    ]
    },
    {
     "phase": "Forschen an der Rutschbahn",
-    "min": 15,
+    "min": 12,
     "soz": [
      "ga"
     ],
@@ -195,7 +207,17 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: Rutschbahn, 5 Körper, Buch als Stopper, 3 Platzblätter"
+      "name": "je Gruppe Rutschbahn, 5 Körper, Buch als Stopper"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Platzkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Aufgabenkarten"
      },
      {
       "typ": "werkz",
@@ -205,18 +227,28 @@
     ],
     "kommentar": "Alle handeln selbst, der Aufgabenwechsel verhindert Zuschauen. Die drei Plätze zwingen dazu, mehr als eine Lage zu probieren, sonst käme „manchmal“ nicht vor.",
     "auftrag": [
-     "14 Minuten",
-     "Tippt, probiert jeden Körper stehend und liegend und legt ihn auf seinen Platz.",
+     "12 Minuten",
+     "Probiert jeden Körper stehend und liegend und legt ihn auf seinen Platz.",
      "Zu viert, jedes Kind mit einer Aufgabe",
-     "Zeichen auf den Platzblättern, Namensschilder an der Tafel",
+     "Zeichen auf den Platzkarten, Namensschilder an der Tafel",
      "Fertig, wenn alle fünf Körper auf einem Platz liegen und bei Probe Kreuze stehen.",
      "Die Nachbargruppe schaut auf die Plätze. Bei Unterschieden noch einmal probieren.",
      "Rutschbahn-Versuch und Blatt „Rollt es?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Probieren jeden Körper und zeigen nach jedem Versuch mit der Hand flach oder gebogen, bevor sie ihn auf den Platz legen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Früher fertige Gruppen suchen im Klassenzimmer je ein Ding zu Kugel, Zylinder und Quader, probieren es und legen es auf den Platz."
+     }
     ]
    },
    {
     "phase": "Warum? Fühlen und stapeln",
-    "min": 9,
+    "min": 11,
     "soz": [
      "kl"
     ],
@@ -237,8 +269,14 @@
       "name": "Körper, Rutschbahn"
      },
      {
-      "typ": "frei",
-      "name": "Namensschilder mit Bild"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Namensschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösung und Tafelbild"
      }
     ],
     "kommentar": "Die Erklärung entsteht aus dem Fühlen, nicht aus Worten allein. Die Stapelprobe nutzt dieselbe Einsicht noch einmal an einer neuen Frage."
@@ -269,8 +307,8 @@
     "kommentar": "Die Übertragung auf neue Dinge zeigt, ob die Regel verstanden ist. Die Spielwürfelfrage gibt der flachen Fläche einen Zweck."
    }
   ],
-  "material": "6 Sätze mit je: Würfel (Schaumstoff oder Holz), kleine Schachtel als Quader, Tischtennisball als Kugel, kleine geschlossene Dose als Zylinder, Kegel aus dem Körperkasten\n7 Rutschbahnen (Aktenordner mit Tuch), 6 Bücher als Stopper, 18 Platzblätter\nVorne: Ball, Schachtel, Dose, Lineal, Orange, Buch, Murmel, Teelicht\n24-mal Blatt „Rollt es?“, 4 Rätselkarten je zweimal, Namensschilder mit Bild, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Auf gebogenen Flächen rollt ein Körper, auf flachen bleibt er liegen.\n– Ecken und Kanten werden nicht gezählt.\n\nVorher ausprobieren\n– Rutschbahn: Aktenordner mit straffem Tuch oder Filz. Würfel und Schachtel dürfen nicht rutschen, Ball und liegende Dose müssen rollen.\n– Kegel quer hinlegen: Er soll sich im Bogen um die Spitze drehen und dann liegen bleiben. Leichte Papierkegel vorher testen.\n\nPlatzblätter\n– 1: „rollt immer“ mit Ball und Strichen. 2: „rollt manchmal“ mit Ball und Kasten. 3: „rollt nie“ mit Kasten.\n\nRätselkarten (Erweitert, ohne den Körper zu sehen)\n– „Ich habe 6 flache Flächen. Rolle ich?“ (Würfel oder Quader, nein)\n– „Ich habe nur eine gebogene Fläche. Was mache ich?“ (Kugel, rollt immer)\n– „Ich habe 2 flache Kreise und eine gebogene Fläche.“ (Zylinder, manchmal)\n– „Ich habe 1 flachen Kreis, eine gebogene Fläche und eine Spitze.“ (Kegel, manchmal, im Bogen)\n\nLösung\n– Immer: Kugel. Manchmal: Zylinder, Kegel. Nie: Würfel, Quader.\n– Turm unten: Würfel, Quader, stehender Zylinder. Kegel nur ganz oben oder unten ohne Körper darauf.\n\nDifferenzierung\n– Basis: Körper in der Hand, Handzeichen flach und gebogen, Zeichen statt Wörter, Satzanfang.\n– Erweitert (Sterngruppe): Rätselkarten vor dem Versuch, Turm-Frage, Wenn-dann-Regel.\n– Früher fertig: Im Klassenzimmer je ein Ding zu Kugel, Zylinder und Quader suchen und auf den Platz legen.\n\nSicherheit\n– Keine Glasmurmeln in den Gruppen, Murmel nur vorne. Heruntergerollte Körper sofort aufheben.\n\nWenn die Zeit knapp wird\n– Stapelprobe nur vormachen, in der Reflexion zwei Dinge statt vier.",
+  "material": "Je Gruppe (6): 1 Würfel (Schaumstoff oder Holz), 1 kleine Schachtel, 1 Tischtennisball, 1 kleine geschlossene Dose, 1 Kegel aus dem Körperkasten, 1 Aktenordner mit Tuch, 1 Buch als Stopper, 1 Stoffbeutel\nVorne: 1 Rutschbahn, Ball, Schachtel, Dose, Lineal, Orange, Buch, Murmel, Teelicht\nJe Kind: Blatt „Rollt es?“, Timer",
+  "notizen": "Plan B\n– Ein Kegel aus Papier rollt schlecht: mit etwas Knete innen beschweren.\n– Zeit knapp: Die Stapelprobe nur vormachen, in der Reflexion zwei Dinge statt vier.\nErwartete Ergebnisse\n– Immer: Kugel. Manchmal: Zylinder, Kegel. Nie: Würfel, Quader.\nOrganisation\n– Die Rutschbahn flach halten, Ecken und Kanten werden nicht gezählt.\nSicherheit\n– Keine Glasmurmeln in den Gruppen, die Murmel bleibt vorne.\n– Heruntergerollte Körper sofort aufheben. Niemand kriecht unter Tischen, während andere loslassen.",
   "sachanalyse": "Flächen der Körper\n– Die Kugel besteht aus einer einzigen Fläche, und die ist gekrümmt [[mokoerp]]\n– Beim Zylinder gibt es zwei gleich große Kreise und dazwischen einen gebogenen Mantel, Ecken fehlen [[pkkoerp]]\n– Am Kegel findet man eine ebene und eine gekrümmte Fläche [[mokoerp]]\n– Die sechs Flächen des Würfels sind Quadrate [[pkcwgws 2]]\n– Der Quader wird von sechs Rechtecken begrenzt [[pkkoerp]]\nKörper untersuchen\n– Handlungserfahrungen mit Körpern sind für das Erschließen ihrer Eigenschaften zentral [[pkcwko]]\n– Kinder sollen Körper nach geometrischen Eigenschaften sortieren [[pkcwgk]]\n– Zum Können gehört, Körper in der Umwelt wiederzufinden [[pkcwgk]]\n– Beim Bauen mit Körpern eignen sich Impulsfragen wie „Warum stehen nicht zwei Kugeln übereinander?“ [[pkcwg1 2]]",
   "lernvoraussetzungen": "Die Kinder kennen Bälle, Dosen und Schachteln aus dem Alltag und haben erlebt, dass manche Dinge wegrollen. Die Körpernamen sind vielen noch neu. In kleinen Gruppen mit festen Aufgaben zu arbeiten, wird begleitet.",
   "lv": {
@@ -332,7 +370,160 @@
    "Der Schüler kann nach der Probe auf der Rutschbahn richtig Würfel, Quader, Kugel, Zylinder und Kegel auf die drei Plätze „rollt immer“, „manchmal“, „nie“ legen.",
    "Der Schüler kann beim Zeigen am echten Körper mit dem richtigen Namen die Körper benennen.",
    "Der Schüler kann an den ertasteten Flächen mit den Wörtern flach und gebogen begründen, warum ein Körper rollt oder liegen bleibt."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Platzkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "rollt immer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='38' cy='32' r='16'/><path d='M4 24h12M2 32h16M4 40h12'/></svg>"
+     },
+     {
+      "v": "rollt manchmal",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='19' cy='30' r='11'/><path d='M2 24h4M1 30h5M2 36h4M38 20h20v20H38zM34 46h28'/></svg>"
+     },
+     {
+      "v": "rollt nie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 16h28v28H18zM8 50h48'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Namensschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Würfel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 20h36v36H6zM6 20l14-14h36L42 20M56 6v36L42 56'/></svg>"
+     },
+     {
+      "v": "Quader",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M2 28h46v24H2zM2 28l14-12h46L48 28M62 16v24L48 52'/></svg>"
+     },
+     {
+      "v": "Kugel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><path d='M4 32q28 18 56 0'/></svg>"
+     },
+     {
+      "v": "Zylinder",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='12' rx='20' ry='8'/><path d='M12 12v40c0 11 40 11 40 0V12'/></svg>"
+     },
+     {
+      "v": "Kegel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 50L32 4l22 46c-6 12-38 12-44 0z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Aufgabenkarten für die Gruppen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Loslassen",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Auffangen",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Fühlen",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Weglegen",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rätsel zum Vorlesen für die Sterngruppe",
+    "art": "text",
+    "text": "Die Lehrkraft liest vor, die Kinder tippen mit dem Daumen.\n\n„Ich habe 6 flache Flächen. Rolle ich?“ (Würfel oder Quader, nie)\n„Ich habe nur eine gebogene Fläche. Was mache ich?“ (Kugel, immer)\n„Ich habe 2 flache Kreise und eine gebogene Fläche.“ (Zylinder, manchmal)\n„Ich habe 1 flachen Kreis, eine gebogene Fläche und eine Spitze.“ (Kegel, manchmal, im Bogen)"
+   },
+   {
+    "id": "k5",
+    "name": "Lösung und Tafelbild",
+    "art": "text",
+    "text": "rollt immer: Kugel\nrollt manchmal: Zylinder, Kegel\nrollt nie: Würfel, Quader\n\nMerksatz\nAuf einer gebogenen Fläche rollt ein Körper.\nAuf einer flachen Fläche bleibt er liegen.\n\nTurm unten: Würfel, Quader, stehender Zylinder.\nKegel nur ganz oben."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rollt es? Nur gefühlt",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe einen Stoffbeutel mit den Körpern: „Greif hinein und schau nicht. Fühle, sage flach oder gebogen und tippe mit dem Daumen. Dann hol ihn heraus und prüfe.“",
+   "kinder": "Fühlen reihum einen Körper, zeigen das Handzeichen und den Daumen, nennen den Namen und prüfen an der Rutschbahn.\nSagen zum Beispiel: „Ich fühle einen Kreis und eine runde Seite. Das ist der Zylinder.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Stoffbeutel, dazu Körper und Rutschbahn"
+    }
+   ],
+   "kommentar": "Ohne Sehen müssen die Flächen mit den Händen bestimmt werden, also genau das Merkmal, das über das Rollen entscheidet. Lohnt sich, wenn alle Plätze früh belegt sind."
+  },
+  "vorher": [
+   {
+    "t": "Rutschbahn ausprobieren: Würfel und Schachtel dürfen auf Tuch oder Filz nicht rutschen, Ball und liegende Dose müssen rollen. Kegel quer: Er dreht sich im Bogen.",
+    "tage": 3
+   },
+   {
+    "t": "6 Sätze Körper und 7 Rutschbahnen zusammenstellen",
+    "tage": 1
+   },
+   {
+    "t": "Platzkarten, Namensschilder und Aufgabenkarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Am Rollen zeigt sich, dass das Verhalten eines Körpers von seinen Flächen abhängt. Dose und Kegel belegen, dass es dabei auf die Fläche ankommt, auf der er gerade liegt. So wird eine Eigenschaft durch Handeln prüfbar.",
+   "gegenwart": "Sechsjährige jagen Bällen nach, sehen Flaschen vom Tisch rollen und stapeln Bausteine. Sie wissen, was wegrollt, haben aber selten gefragt, woran das liegt.",
+   "zukunft": "Die Wörter flach und gebogen führen in Klasse 2 zum Zählen und Beschreiben von Flächen, Kanten und Ecken. Das Vermuten und Prüfen wird bei jedem weiteren Versuch gebraucht.",
+   "struktur": "Liegt ein Körper auf einer flachen Fläche, rutscht oder bleibt er. Liegt er auf einer gebogenen, rollt er. Die Kugel hat nur Gebogenes, Würfel und Quader nur Flaches, Zylinder und Kegel beides, darum wechselt ihr Verhalten mit der Lage.",
+   "zugang": "Die aufrechte Dose, die stehen bleibt und liegend doch rollt, lässt die schnelle Regel „rund rollt“ nicht gelten. Die Kinder können jede Vermutung mit den eigenen Händen prüfen, ohne ein Wort lesen zu müssen.",
+   "reduktion": "Ecken, Kanten und Flächenzahlen bleiben weg, auch Reibung und Neigung der Bahn werden nicht besprochen. „Flach“ und „gebogen“ ersetzen „eben“ und „gekrümmt“. Dass der Kegel im Bogen rollt, wird gezeigt, aber nur mit der spitzen und der dicken Seite erklärt.",
+   "methodik": "Erst tippen, dann probieren: Das Kreuz vorher macht den Versuch zu einer Prüfung. Jede Gruppe hat eigene Körper und vier Aufgaben, die wandern, weil ein Lehrerversuch nur Zuschauen ließe. Erklärt wird nach dem Versuch mit geschlossenen Augen, damit die Hände die Flächen wahrnehmen.",
+   "diff": "Alle tippen, probieren und begründen mit dem Handzeichen. Basis: Körper in der Hand, Zeichen statt Wörter, Satzanfang. Erweitert: Rätsel zum Hören, Suche im Raum, Turmfrage und Wenn-dann-Satz. Kreuzt ein Kind bei der Dose nur ein Kästchen an, lässt die Lehrkraft es die zweite Lage ausprobieren.",
+   "schwierig": "Körper werden angestoßen: nur das Lineal heben oder die Hand öffnen lassen. „Alles Runde rollt“: die stehende Dose auf die Bahn stellen und auf die Fläche unten zeigen. Die Namen Kugel, Kreis und Würfel werden vertauscht: Namensschild und Körper immer zusammen hochhalten."
+  }
  },
  "blaetter": [
   {
@@ -355,7 +546,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 680' font-family='Arial, sans-serif'%3E%3Cpath d='M10 56H650' stroke='%23222' stroke-width='2' fill='none'/%3E%3Ctext x='90' y='36' font-size='22' text-anchor='middle' font-weight='bold'%3EK%C3%B6rper%3C/text%3E%3Ctext x='300' y='36' font-size='22' text-anchor='middle' font-weight='bold'%3EIch tippe%3C/text%3E%3Ctext x='530' y='36' font-size='22' text-anchor='middle' font-weight='bold'%3EProbe%3C/text%3E%3Cg transform='translate(0 -8)'%3E%3Cpath d='M45 100h58v58h-58z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M45 100l22-20h58l-22 20z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M103 100l22-20v58l-22 20z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3C/g%3E%3Ctext x='90' y='178' font-size='20' text-anchor='middle'%3EW%C3%BCrfel%3C/text%3E%3Cpath d='M10 186H650' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ccircle cx='260' cy='120' r='20' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M212 110h18M208 122h22M212 134h18' stroke='%23222' stroke-width='3' fill='none'/%3E%3Cpath d='M342 102h36v36h-36z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M330 139h60' stroke='%23222' stroke-width='4' fill='none'/%3E%3Ccircle cx='490' cy='120' r='20' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M442 110h18M438 122h22M442 134h18' stroke='%23222' stroke-width='3' fill='none'/%3E%3Cpath d='M572 102h36v36h-36z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M560 139h60' stroke='%23222' stroke-width='4' fill='none'/%3E%3Cg transform='translate(0 114)'%3E%3Cpath d='M25 110h100v46H25z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M25 110l20-18h100l-20 18z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M125 110l20-18v46l-20 18z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3C/g%3E%3Ctext x='90' y='300' font-size='20' text-anchor='middle'%3EQuader%3C/text%3E%3Cpath d='M10 308H650' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ccircle cx='260' cy='242' r='20' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M212 232h18M208 244h22M212 256h18' stroke='%23222' stroke-width='3' fill='none'/%3E%3Cpath d='M342 224h36v36h-36z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M330 261h60' stroke='%23222' stroke-width='4' fill='none'/%3E%3Ccircle cx='490' cy='242' r='20' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M442 232h18M438 244h22M442 256h18' stroke='%23222' stroke-width='3' fill='none'/%3E%3Cpath d='M572 224h36v36h-36z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M560 261h60' stroke='%23222' stroke-width='4' fill='none'/%3E%3Cg transform='translate(0 236)'%3E%3Ccircle cx='88' cy='125' r='40' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M48 125q40 24 80 0' stroke='%23999' stroke-width='1' fill='none'/%3E%3C/g%3E%3Ctext x='90' y='422' font-size='20' text-anchor='middle'%3EKugel%3C/text%3E%3Cpath d='M10 430H650' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ccircle cx='260' cy='364' r='20' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M212 354h18M208 366h22M212 378h18' stroke='%23222' stroke-width='3' fill='none'/%3E%3Cpath d='M342 346h36v36h-36z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M330 383h60' stroke='%23222' stroke-width='4' fill='none'/%3E%3Ccircle cx='490' cy='364' r='20' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M442 354h18M438 366h22M442 378h18' stroke='%23222' stroke-width='3' fill='none'/%3E%3Cpath d='M572 346h36v36h-36z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M560 383h60' stroke='%23222' stroke-width='4' fill='none'/%3E%3Cg transform='translate(0 358)'%3E%3Cpath d='M55 90v68a33 11 0 0 0 66 0V90' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cellipse cx='88' cy='90' rx='33' ry='11' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3C/g%3E%3Ctext x='90' y='544' font-size='20' text-anchor='middle'%3EZylinder%3C/text%3E%3Cpath d='M10 552H650' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ccircle cx='260' cy='486' r='20' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M212 476h18M208 488h22M212 500h18' stroke='%23222' stroke-width='3' fill='none'/%3E%3Cpath d='M342 468h36v36h-36z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M330 505h60' stroke='%23222' stroke-width='4' fill='none'/%3E%3Ccircle cx='490' cy='486' r='20' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M442 476h18M438 488h22M442 500h18' stroke='%23222' stroke-width='3' fill='none'/%3E%3Cpath d='M572 468h36v36h-36z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M560 505h60' stroke='%23222' stroke-width='4' fill='none'/%3E%3Cg transform='translate(0 480)'%3E%3Cpath d='M50 155L88 80L126 155a38 12 0 0 1 -76 0z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3C/g%3E%3Ctext x='90' y='666' font-size='20' text-anchor='middle'%3EKegel%3C/text%3E%3Cpath d='M10 674H650' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ccircle cx='260' cy='608' r='20' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M212 598h18M208 610h22M212 622h18' stroke='%23222' stroke-width='3' fill='none'/%3E%3Cpath d='M342 590h36v36h-36z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M330 627h60' stroke='%23222' stroke-width='4' fill='none'/%3E%3Ccircle cx='490' cy='608' r='20' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M442 598h18M438 610h22M442 622h18' stroke='%23222' stroke-width='3' fill='none'/%3E%3Cpath d='M572 590h36v36h-36z' stroke='%23222' stroke-width='2.5' fill='%23fff' stroke-linejoin='round'/%3E%3Cpath d='M560 627h60' stroke='%23222' stroke-width='4' fill='none'/%3E%3Cpath d='M180 10V674M420 10V674' stroke='%23999' stroke-width='1' fill='none'/%3E%3C/svg%3E",
      "ratio": 1.0303,
-     "breite": 86,
+     "breite": 80,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -363,9 +554,9 @@
     },
     {
      "anw": "Male oder schreibe ein Ding, das rollen kann.",
-     "loesung": "Zum Beispiel Ball, Dose oder Murmel. Probe: Die Kugel rollt. Würfel und Quader bleiben liegen. Zylinder und Kegel: beide Kreuze.",
+     "loesung": "Zum Beispiel Ball oder Dose.",
      "niveau": 0,
-     "z": 3,
+     "z": 1,
      "lin": "1",
      "typ": "aufgabe"
     }

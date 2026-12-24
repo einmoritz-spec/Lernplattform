@@ -1,12 +1,12 @@
 {
  "thema": "deutsch/bilderbuch",
  "titel": "Der Text sagt brav, das Bild verrät mehr",
- "kurz": "Die Kinder vergleichen an der Geschichte „Tom räumt auf“ Text und Bild und erfinden danach selbst ein Bild, das mehr erzählt als der Satz.",
+ "kurz": "Die Kinder vergleichen an der Geschichte „Tom räumt auf“ Satz und Bild und gestalten danach selbst ein Bild, das mehr erzählt als der Satz.",
  "klasse": "2",
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Text-Bild-Bezüge für das Verständnis und die Deutung eines Textes auswerten",
+  "grobziel": "Sich über die Wahrnehmung und Deutung von Text und Bild austauschen",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,8 +14,8 @@
    ],
    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "kmk-d-tm3",
-    "t": "werten Text-Bild-Bezüge für Textverständnis und Deutung aus"
+    "id": "th26-d-mediennutzen",
+    "t": "sich mit anderen über Wahrnehmung, Deutung und Bewertung austauschen und dabei Fachbegriffe nutzen (z. B. Handlung, Figur, Erzähler/Erzählerin)"
    }
   },
   "grobziel2": "Gedanken und Gefühle zu Texten mitteilen",
@@ -92,14 +92,14 @@
     "kb": "Schreiben",
     "diff": {
      "an": true,
-     "basis": "zum Satz vom Hund mit den Ideenkarten an der Tafel",
+     "basis": "zum Satz vom Hund mit den Ideen an der Tafel",
      "erw": "mit einem eigenen Satz und eigenem Gegenbild"
     }
    },
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "in der Ratepräsentation",
+     "bed": "in der Vierergruppe",
      "mass": "aufmerksam und begründet",
      "inhalt": "das Bild eines anderen Kindes",
      "op": "beschreiben"
@@ -131,24 +131,29 @@
     "tz": [
      1
     ],
-    "lehrer": "Liest nur den Satz vor, das Bild bleibt verdeckt: „Tom räumt sein Zimmer auf.“\nBittet: „Schließ die Augen. Wie sieht Tom dabei aus?“ und sammelt zwei oder drei Vorstellungen.\nDeckt dann das Bild der Seite 1 auf und wartet still.",
-    "kinder": "Stellen sich die Szene vor und beschreiben sie, zum Beispiel „Er legt die Bausteine in die Kiste.“\nStaunen beim Aufdecken: „Der schiebt alles unters Bett!“\nSagen, was anders ist als gedacht.",
+    "lehrer": "Liest nur den Satz vor, das Bild bleibt verdeckt: „Tom räumt sein Zimmer auf.“\nBittet: „Schließ die Augen. Wie sieht es bei Tom aus?“ und sammelt zwei oder drei Vorstellungen.\nDeckt dann das Bild der Seite 1 auf und wartet still.\nHeftet die Stundenfrage an: „Erzählen Satz und Bild dasselbe?“",
+    "kinder": "Stellen sich die Szene vor und beschreiben sie, zum Beispiel „Er legt die Bausteine in die Kiste.“\nSehen das Bild und reagieren: „Da liegt ja noch alles unter dem Bett!“\nSagen, was anders ist als gedacht.\nLesen oder hören die Frage und vermuten.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Seite 1 von Blatt „Tom räumt auf“ an der Dokumentenkamera, Bild abgedeckt"
+      "name": "Seite 1 von „Tom räumt auf“ an der Dokumentenkamera, Bild abgedeckt"
      },
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Zuerst nur der Text, dann das Bild: So wird sichtbar, dass beide nicht dasselbe erzählen müssen. Der Überraschungsmoment trägt die Frage der Stunde.",
+    "kommentar": "Erst nur der Satz, dann das Bild: Weil jedes Kind vorher ein eigenes Bild im Kopf hat, fällt der Unterschied sofort auf. Daraus entsteht die Frage, der die Stunde nachgeht.",
     "kommentarAp": "Die Kinder dürfen lachen und staunen. Alle Vorstellungen werden ohne Wertung aufgenommen, niemand kann etwas falsch machen."
    },
    {
     "phase": "Verstehensphase",
-    "min": 20,
+    "min": 18,
     "soz": [
      "pa"
     ],
@@ -161,8 +166,8 @@
      1,
      2
     ],
-    "lehrer": "Teilt das Blatt aus und schreibt die Forscherfrage an die Tafel: „Erzählen Text und Bild dasselbe?“\nStellt den Ablauf vor: Text lesen, Bild lange ansehen, erzählen, erst dann schreiben.\nGeht herum und fragt: „Zeig mit dem Finger, woran du das siehst.“ Hört den Kindern mit Hilfebedarf die Sätze an und schreibt auf Wunsch ein Wort vor.",
-    "kinder": "Lesen zu zweit Seite für Seite: Ein Kind liest den Satz, das andere zeigt im Bild.\nSuchen Einzelheiten wie die Socke, die Beule im Bett oder die herausfallenden Sachen.\nSchreiben oder malen zu jeder Seite, was das Bild zeigt.\nWer fertig ist, begründet bei Seite 3, ob Text und Bild dasselbe erzählen.",
+    "lehrer": "Teilt das Blatt aus und zeigt den Ablauf: Satz lesen, Bild lange ansehen, erzählen, dann erst schreiben.\nGeht herum und fragt: „Zeig mit dem Finger, woran du das siehst.“\nHilft mit den Wörtern an der Tafel und schreibt auf Wunsch ein Wort vor.",
+    "kinder": "Lesen zu zweit Seite für Seite: Ein Kind liest den Satz, das andere zeigt im Bild.\nSuchen Einzelheiten wie die Socke, die Beule unter der Decke oder die herausfallenden Sachen.\nSchreiben zu jeder Seite, was das Bild zeigt.\nVergleichen bei Seite 3, ob Satz und Bild dasselbe erzählen.",
     "medien": [
      {
       "typ": "blatt",
@@ -174,21 +179,62 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Das Pendeln zwischen Bild und Schrift gehört zum Lesen eines Bilderbuchs [[staiger22 5–6]]. Die Fingerprobe zwingt zum genauen Hinsehen und verhindert Raten.",
+    "kommentar": "Beim Zeigen muss jede Aussage eine Stelle im Bild haben, das bremst das Raten. Zu zweit hört jedes Kind den Satz, auch wenn es noch langsam liest.",
     "kommentarAp": "Die Partnerarbeit gibt jedem Kind Sprechzeit, das Schreiben bleibt kurz, damit die Freude am Entdecken erhalten bleibt.",
     "auftrag": [
-     "18 Minuten",
-     "Lest die Sätze, schaut die Bilder genau an und schreibt, was sie zeigen.",
+     "16 Minuten",
+     "Lest den Satz, seht das Bild genau an und schreibt, was es zeigt.",
      "Zu zweit, abwechselnd lesen und zeigen",
      "Frage „Woran siehst du das?“, Wörter Zimmer, Bett, Schrank, Spielsachen, ordentlich an der Tafel",
-     "Fertig, wenn zu allen drei Seiten etwas steht.",
-     "Vergleicht mit einem anderen Paar und zeigt die Stellen im Bild.",
+     "Fertig, wenn zu allen drei Bildern etwas steht.",
+     "Vergleicht mit dem Paar nebenan und zeigt die Stellen im Bild.",
      "Blatt „Tom räumt auf“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest sich mit dem Partnerkind die Sätze vor, zeigt die Einzelheiten und schreibt zu den drei Bildern je ein Wort oder einen kurzen Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt ganze Sätze, begründet bei Seite 3 mit „weil“ und erfindet in Aufgabe 5 einen Satz, der zum Bild passt."
+     }
     ]
    },
    {
+    "phase": "Sicherungsphase",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt Seite 2 unter die Dokumentenkamera: „Was sagt der Satz? Was zeigt das Bild?“\nSchreibt in zwei Spalten „Der Satz sagt“ und „Das Bild zeigt“.\nZeigt kurz Seite 3: „Passt das noch zusammen?“\nHeftet den Merksatz darunter: „Das Bild kann mehr oder etwas anderes erzählen als der Satz.“",
+    "kinder": "Nennen den Satz und die Funde: „Der Satz sagt ordentlich. Das Bild zeigt die Beule unter der Decke und die Socke.“\nKommen nach vorn und zeigen die Stelle.\nStellen fest: „Mama freut sich gar nicht, sie erschrickt.“\nSprechen den Merksatz mit.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die zwei Spalten halten den Unterschied sichtbar fest, bevor die Kinder selbst gestalten. So wissen auch Paare, die nicht fertig geworden sind, worum es geht.",
+    "kommentarAp": "Kinder, die bei der Partnerarbeit wenig gesagt haben, dürfen vorn einfach zeigen. Jede richtige Stelle zählt."
+   },
+   {
     "phase": "Bewegungspause",
-    "min": 5,
+    "min": 4,
     "soz": [
      "kl"
     ],
@@ -197,15 +243,15 @@
      "Bewegungspause"
     ],
     "tz": [],
-    "lehrer": "Sagt Sätze an und macht dazu die verkehrte Bewegung: sagt „Ich sitze ganz still“ und hüpft dabei. Fordert die Kinder auf, den Satz zu sagen und das Gegenteil zu tun.",
-    "kinder": "Sprechen den Satz nach und bewegen sich dabei anders, zum Beispiel „Ich schlafe“ und dabei winken.",
+    "lehrer": "Sagt Sätze an und macht dazu etwas anderes: „Ich sitze ganz still“ und hüpft dabei.\nFordert auf: „Sag den Satz und tu etwas anderes.“",
+    "kinder": "Sprechen den Satz nach und bewegen sich dabei anders, zum Beispiel „Ich schlafe“ und winken dabei.",
     "medien": [],
     "kommentar": "Die Pause spielt den Kern mit dem Körper: Gesagtes und Gezeigtes können auseinandergehen.",
-    "kommentarAp": "Bewegung nach langem Sitzen, mit Spaß und ohne Wettbewerb."
+    "kommentarAp": "Kurze Bewegung nach der Arbeit am Blatt. Lachen über die verkehrte Bewegung ist erwünscht."
    },
    {
     "phase": "Anschlussphase",
-    "min": 30,
+    "min": 28,
     "soz": [
      "ea",
      "pa"
@@ -219,8 +265,8 @@
      2,
      3
     ],
-    "lehrer": "Stellt Blatt 2 vor: „Jetzt bist du Illustratorin oder Illustrator. Der Text sagt brav. Dein Bild darf etwas anderes verraten.“\nSammelt zuerst zwei Ideen an der Tafel, zum Beispiel ein leerer Korb oder ein zerkauter Schuh.\nBerät einzeln und fragt: „Was weiß jemand, der nur den Text hört? Was weiß jemand, der dein Bild sieht?“",
-    "kinder": "Zeichnen zum Satz vom Hund ein Gegenbild und schreiben zwei Sätze dazu.\nZeigen es dem Nachbarkind, das erzählt, was es im Bild erkennt.\nSchnelle Kinder erfinden auf der Rückseite eine zweite Seite mit eigenem Satz und Bild.",
+    "lehrer": "Stellt Blatt 2 vor: „Jetzt zeichnest du das Bild zum Buch. Der Satz sagt brav. Dein Bild darf etwas anderes verraten.“\nSammelt zwei Ideen an der Tafel, zum Beispiel ein leerer Korb oder ein zerkauter Schuh.\nBerät einzeln und fragt: „Was weiß jemand, der nur den Satz hört? Was weiß jemand, der dein Bild sieht?“",
+    "kinder": "Hören den Satz vom Hund und nennen Ideen.\nZeichnen ein Gegenbild und schreiben zwei Sätze dazu, was das Bild verrät.\nZeigen es dem Nachbarkind, das erzählt, was es im Bild erkennt.\nSchnelle Kinder erfinden auf der Rückseite eine zweite Seite.",
     "medien": [
      {
       "typ": "blatt",
@@ -234,28 +280,39 @@
      {
       "typ": "werkz",
       "ref": "laut",
-      "name": "Lautstärke-Ampel"
+      "name": "Lautstärke"
      }
     ],
     "kommentar": "Beim eigenen Gestalten müssen die Kinder Text und Bild bewusst auseinanderlegen. Sie benutzen dabei selbst die Mittel, die sie vorher bei Tom entdeckt haben.",
     "kommentarAp": "Malen ist auch für Kinder mit wenig Schreibroutine ein starker Zugang. Das Partnergespräch zeigt jedem sofort, ob das Bild verstanden wird.",
     "auftrag": [
-     "25 Minuten",
-     "Male ein Gegenbild zum Satz und schreibe zwei Sätze dazu.",
+     "24 Minuten",
+     "Male ein Bild zum Satz, das etwas anderes verrät, und schreibe zwei Sätze dazu.",
      "Zuerst allein, dann mit dem Nachbarkind",
      "Ideen an der Tafel, Frage „Was verrät dein Bild?“",
      "Fertig, wenn Bild und zwei Sätze auf dem Blatt stehen.",
      "Das Nachbarkind sagt, was dein Bild erzählt.",
      "Blatt „Mein Bild weiß mehr“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet zum Satz vom Hund mit einer Idee von der Tafel. Von den zwei Sätzen darf der zweite diktiert oder als Wort geschrieben werden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet zuerst zum Hund und erfindet dann auf der Rückseite einen eigenen Satz mit eigenem Gegenbild."
+     }
     ]
    },
    {
     "phase": "Präsentationsphase",
-    "min": 17,
+    "min": 16,
     "soz": [
+     "ga",
      "kl"
     ],
-    "ort": "Sitzkreis",
+    "ort": "Tischgruppen",
     "methoden": [
      "Präsentation",
      "Unterrichtsgespräch"
@@ -263,20 +320,34 @@
     "tz": [
      4
     ],
-    "lehrer": "Deckt bei jeder Vorstellung zuerst nur den Satz auf, die anderen Kinder vermuten das Bild. Dann wird das Bild gezeigt.\nFragt: „Was erzählt das Bild, was der Satz nicht sagt?“\nStellt am Ende die Seite 3 von Tom daneben und fragt: „Warum macht so ein Buch beim Vorlesen Spaß?“",
-    "kinder": "Lesen ihren Satz vor, die anderen raten.\nBeschreiben das gezeigte Bild: „Der Text sagt, der Hund schläft, aber das Bild zeigt, dass der Korb leer ist.“\nNennen, warum der Gegensatz lustig oder spannend ist.",
+    "lehrer": "Bildet Vierergruppen: „Zeig zuerst nur dein Bild. Die anderen sagen, was es verrät. Dann liest du deine Sätze vor.“\nHängt den Satzstreifen mit dem Satzanfang an.\nHolt nach 9 Minuten drei Freiwillige an die Dokumentenkamera und lässt dieselbe Frage stellen.\nLegt Seite 3 von Tom daneben: „Warum macht so eine Seite beim Vorlesen Spaß?“",
+    "kinder": "Zeigen reihum ihr Bild, die anderen beschreiben: „Der Satz sagt, der Hund schläft brav, aber das Bild zeigt, dass der Korb leer ist.“\nLesen die eigenen Sätze vor und vergleichen mit dem, was die anderen gesehen haben.\nHören den drei Freiwilligen zu.\nNennen, warum der Gegensatz lustig oder spannend ist.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen"
+     },
+     {
       "typ": "frei",
-      "name": "Dokumentenkamera oder Tafel zum Aufhängen"
+      "name": "Dokumentenkamera"
      }
     ],
-    "kommentar": "Das Raten macht den Gegensatz beim Zuschauen erlebbar. Jedes Vorstellen übt noch einmal den Vergleich von Text und Bild.",
-    "kommentarAp": "Freiwilligkeit beim Vorstellen und eine feste Frage schützen vor Bewertung der Zeichnung. Bewertet wird nur, was das Bild erzählt."
+    "kommentar": "Wird erst das Bild gezeigt und dann gelesen, merkt das Kind selbst, ob seine Idee ohne Worte verständlich ist. In der Vierergruppe bekommt jedes Kind eine Rückmeldung, im Plenum wären es nur wenige.",
+    "kommentarAp": "Vor der ganzen Klasse zeigt nur, wer möchte. Über das Zeichnen wird nicht geurteilt, nur darüber, was das Bild erzählt.",
+    "auftrag": [
+     "9 Minuten",
+     "Zeig dein Bild. Die anderen sagen, was es verrät. Dann liest du deine Sätze.",
+     "In der Vierergruppe, reihum",
+     "Satzstreifen „Der Satz sagt …, aber das Bild zeigt …“",
+     "Fertig, wenn alle vier Bilder besprochen sind.",
+     "Du sagst, ob die anderen deine Idee gefunden haben.",
+     "Dein Blatt „Mein Bild weiß mehr“"
+    ]
    },
    {
     "phase": "Reflexion",
@@ -292,25 +363,21 @@
     "tz": [
      1
     ],
-    "lehrer": "Fragt: „Worauf achtest du ab heute, wenn du ein Bilderbuch ansiehst?“\nHält zwei Sätze an der Tafel fest: „Lies den Text. Schau das Bild an. Vergleiche.“\nLädt ein, ein Bilderbuch von zu Hause oder aus der Klassenbücherei mitzubringen.",
-    "kinder": "Antworten in einem Satz, zum Beispiel „Ich schaue, ob das Bild noch mehr erzählt.“\nSchätzen mit dem Daumen ein: „Ich kann erklären, was das Bild anders erzählt.“",
+    "lehrer": "Fragt: „Worauf achtest du ab heute, wenn du ein Bilderbuch ansiehst?“\nHält drei Schritte an der Tafel fest: „Lies den Satz. Schau das Bild an. Vergleiche.“\nLädt ein, in der Klassenbücherei nach einer Seite zu suchen, auf der das Bild mehr weiß als der Satz.",
+    "kinder": "Antworten in einem Satz, zum Beispiel „Ich schaue, ob das Bild noch mehr erzählt.“\nSchätzen mit dem Daumen ein: „Ich kann erklären, was das Bild anders erzählt als der Satz.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafelbild mit den drei Schritten"
-     },
-     {
-      "typ": "thema",
-      "ref": "deutsch/bilderbuch?abschnitt=ideen",
-      "name": "Ideen zum Weiterarbeiten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die drei Schritte sind auf jedes Bilderbuch übertragbar. Die Daumenprobe zeigt, wer beim nächsten Buch noch Hilfe braucht.",
+    "kommentar": "Die drei Schritte lassen sich an jedem Bilderbuch wiederholen. Die Daumenprobe zeigt, bei wem beim nächsten Vorlesen noch nachgefragt werden sollte.",
     "kommentarAp": "Jedes Kind kommt zu Wort oder zeigt ein Daumenzeichen. Der Ausblick auf eigene Bücher weckt Neugier."
    }
   ],
-  "material": "Blatt „Tom räumt auf“ für jedes Kind, dazu eine Kopie von Seite 1 für die Dokumentenkamera mit einem Blatt zum Abdecken\nBlatt „Mein Bild weiß mehr“, Buntstifte und Bleistift\nTafel mit den Ideen „leerer Korb“ und „zerkauter Schuh“\nAls Zugabe: ein Bilderbuch aus der Klassenbücherei, an dem sich dieselbe Frage stellen lässt",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht steht im Mittelpunkt: Bild und Text erzählen nicht immer dasselbe, erst zusammen entsteht die Geschichte.\n– Die Geschichte „Tom räumt auf“ ist eigens für diese Stunde geschrieben und gezeichnet. Sie ersetzt kein Bilderbuch, sondern bereitet das gemeinsame Betrachten eines echten Buches vor.\n\nDifferenzierung\n– Basis: Sätze werden vorgelesen, Antworten dürfen gemalt, gezeigt oder diktiert werden, Ideen stehen an der Tafel.\n– Erweitert: Seite 3 mit „weil“ begründen und eine zweite Seite mit eigenem Text und Gegenbild erfinden.\n– Sprache: Die Wörter Zimmer, Bett, Schrank, Spielsachen, ordentlich stehen mit Skizze an der Tafel.\n– Kinder mit wenig Deutsch zeigen Einzelheiten im Bild und benennen sie auch in ihrer Familiensprache.\n\nWenn die Zeit knapp wird\n– Die Präsentationsphase auf drei Kinder kürzen, die übrigen Bilder hängen für einen Galeriegang aus.",
+  "material": "Blatt „Tom räumt auf“ und Blatt „Mein Bild weiß mehr“ je Kind\n1 Kopie von Seite 1 für die Dokumentenkamera, 1 Blatt zum Abdecken\nBuntstifte und Bleistift je Kind, Tafel\nEin Bilderbuch aus der Klassenbücherei als Zugabe",
+  "notizen": "Die Geschichte „Tom räumt auf“ ist eine Übungsgeschichte, kein gedrucktes Buch.\n\nErwartete Ergebnisse\n– Seite 1: Tom schiebt die Sachen unter das Bett.\n– Seite 2: Unter der Decke ist eine Beule, aus dem Schrank hängen Socken.\n– Seite 3: Die Sachen fallen aus dem Schrank, Mama erschrickt. Der Satz „Mama freut sich“ passt nicht.\n\nPlan B\n– Ohne Dokumentenkamera: Satz an die Tafel schreiben, das Bild auf dem Blatt erst danach aufschlagen lassen.\n\nWenn die Zeit knapp wird\n– Nur die Vierergruppen, keine Freiwilligen im Plenum.\n\nOrganisation\n– Vierergruppen aus zwei Nachbarpaaren bilden.",
   "sachanalyse": "Bild und Text als Einheit\n– Im Bilderbuch wirken Bild, Sprache und Gestaltung zusammen; eine Seite ist eine Sehfläche, auf der beides gemeinsam Bedeutung bildet [[staiger22 3–4]]\n– Das besondere Kennzeichen gegenüber dem erzählenden Kinderbuch ist die Wechselbeziehung von Bild und Text [[thi 217–218]]\n– Meist trägt der kurze Text die Handlung, während das Bild Stimmungen setzt, Figuren zeigt und die Handlung vertieft oder erweitert [[thi 217–218]]\n\nVerhältnisse zwischen Bild und Text\n– Nikolajeva und Scott unterscheiden symmetrisch, komplementär, Anreicherung, kontrapunktisch und Widerspruch [[staiger22 16–17]]\n– Kontrapunktisch heißt: Bild und Text erzählen Verschiedenes oder Gegenläufiges, daraus entsteht eine neue Deutung [[staiger22 16–17]]\n– Die Kategorien beschreiben vor allem einzelne Doppelseiten, ein ganzes Buch mischt sie meist [[staiger22 16–17]]\n– Thiele nennt drei Grundformen: parallel, geflochtener Zopf und kontrapunktisch [[thi 224–226]]\n\nEin Bilderbuch lesen\n– Ein Bilderbuch verlangt ein ständiges Hin und Her zwischen Bild und Schrift [[staiger22 5–6]]\n– Viel Bild heißt nicht automatisch leicht verständlich [[staiger22 5–6]]\n– Der Seitenwechsel kann Spannung erzeugen [[staiger22 18–22]]\n– Im Unterricht lässt sich fragen, was vom Text im Bild steht und was vom Bild im Text [[spin10 219–220]]",
   "lernvoraussetzungen": "Die Kinder kennen das gemeinsame Ansehen von Bilderbüchern und lesen kurze Sätze selbst oder mit Unterstützung. Text und Bild bewusst zu vergleichen, ist für sie neu und wird in der Stunde Schritt für Schritt angeleitet.",
   "lv": {
@@ -382,8 +449,90 @@
    "Die Schülerinnen und Schüler können anhand der drei Buchseiten „Tom räumt auf“ in eigenen Worten die Aussagen von Text und Bild vergleichen.",
    "Die Schülerinnen und Schüler können mit Hilfe des Bildes genau Einzelheiten, die der Text nicht erzählt, benennen.",
    "Die Schülerinnen und Schüler können zu einem vorgegebenen Satz eigenständig ein Bild gestalten, das mehr erzählt als der Satz.",
-   "Die Schülerinnen und Schüler können in der Ratepräsentation aufmerksam und begründet das Bild eines anderen Kindes beschreiben."
-  ]
+   "Die Schülerinnen und Schüler können in der Vierergruppe aufmerksam und begründet das Bild eines anderen Kindes beschreiben."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Seite 4 von Tom",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Schreiben"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Fragt: „Wie könnte Seite 4 gehen?“\nGibt den Auftrag: „Ein Kind erfindet den Satz. Das andere malt ein Bild, das mehr erzählt. Nutzt die Rückseite von Blatt 2.“\nBittet ein Paar, Satz und Bild zu zeigen.",
+   "kinder": "Erfinden zu zweit einen Satz, zum Beispiel „Jetzt räumt Tom richtig auf.“\nMalen dazu ein Bild mit einer verräterischen Einzelheit, zum Beispiel eine Socke, die aus der Schublade hängt.\nZeigen und erklären die Einzelheit.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b2"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Vierergruppen früh fertig sind. Die Kinder wenden den Trick auf die Geschichte an, die sie kennen, und müssen Satz und Bild gemeinsam planen."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Erzählen Satz und Bild dasselbe?\n\nDer Satz sagt             Das Bild zeigt\nAlles ist ordentlich.     Beule unter der Decke,\n                          Socke aus dem Schrank\nMama freut sich.          Mama erschrickt\n\nDas Bild kann mehr oder etwas anderes erzählen als der Satz.\n\n1. Lies den Satz.   2. Schau das Bild an.   3. Vergleiche.\n\nWörter: Zimmer, Bett, Schrank, Spielsachen, ordentlich\nIdeen zum Hund: leerer Korb, zerkauter Schuh, Pfotenspuren"
+   },
+   {
+    "id": "k2",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Der Satz sagt …, aber das Bild zeigt …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich sehe …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Blätter für alle Kinder kopieren, Seite 1 zusätzlich einmal für die Dokumentenkamera",
+    "tage": 1
+   },
+   {
+    "t": "Satzstreifen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "In der Klassenbücherei ein Bilderbuch suchen, in dem das Bild mehr zeigt als der Text",
+    "tage": 3
+   },
+   {
+    "t": "Auf der Kopie von Seite 1 das Bild so abdecken, dass nur der Satz zu sehen ist",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "An drei selbst gezeichneten Seiten zeigt sich, was für viele Bilderbücher gilt: Satz und Bild können Verschiedenes erzählen. Toms Zimmer steht für jede Seite, auf der das Bild eine Einzelheit verrät, die der Satz verschweigt. Wer das einmal entdeckt hat, hat eine Frage, die er an neue Bücher stellen kann.",
+   "gegenwart": "Aufräumen, bei dem die Sachen nur verschwinden, kennen Kinder dieser Klasse aus dem eigenen Zimmer oder aus Geschichten. Sie lesen noch langsam und schauen beim Vorlesen oft auf die Bilder. Genau dieses Schauen bekommt hier einen Auftrag.",
+   "zukunft": "Zu vergleichen, was gesagt und was gezeigt wird, brauchen die Kinder später bei Comics, bei Sachbüchern mit Abbildungen und bei Werbung. Auch das Belegen mit einer Stelle beginnt hier: Wer etwas behauptet, zeigt, wo er es sieht.",
+   "struktur": "Der Satz gibt vor, was geschehen soll. Das Bild zeigt, was wirklich geschieht. Auf Seite 1 sind beide noch ungefähr verträglich, auf Seite 2 verrät das Bild mehr, auf Seite 3 widerspricht es. Erst aus dem Abstand zwischen beiden entsteht der Witz der Geschichte.",
+   "zugang": "Die Kinder machen sich zum ersten Satz zuerst ein eigenes Bild und sehen dann ein anderes. Diese enttäuschte Erwartung macht die Frage auf, ohne dass ein Fachwort nötig ist. Socke und Beule lassen sich mit dem Finger zeigen.",
+   "reduktion": "Ausgewählt sind drei Seiten mit je einem Satz und einer Figur, die man leicht wiederfindet. Die Fachwörter für die Verhältnisse von Text und Bild bleiben weg. „Mehr“ und „etwas anderes“ genügen und sind sachlich richtig, weil sie die beiden Fälle unterscheiden, die hier vorkommen. Farbe, Blickwinkel und Seitengestaltung sind nicht Thema.",
+   "methodik": "Das Vergleichen kommt vor dem Gestalten, damit die Kinder ein Mittel haben, das sie nachahmen können. Dazwischen steht eine Sicherung an der Tafel, sonst zeichnen manche nur ein schönes Hundebild. Gezeigt wird am Ende in Vierergruppen, weil dort jedes Bild besprochen wird. Ein gemeinsamer Satz für alle beim Malen macht die Ideen vergleichbar.",
+   "diff": "Alle vergleichen Satz und Bild und zeichnen ein Gegenbild. Basis zeigt und schreibt einzelne Wörter oder kurze Sätze und nutzt eine Idee von der Tafel. Erweitert begründet mit „weil“, schreibt einen passenden Satz zu Seite 3 und erfindet eine eigene Seite. Wer beim Blatt 1 nach fünf Minuten noch bei Seite 1 ist, sagt die Funde zu Seite 2 und 3 mündlich.",
+   "schwierig": "Manche Kinder schreiben den gedruckten Satz ab statt das Bild zu beschreiben: Dann den Satz mit dem Finger verdecken und fragen „Was siehst du?“. Beim Hund entsteht ein Bild, das nur schläft: Fragen „Was weiß dein Bild, was der Satz nicht sagt?“. Wer sich beim Zeichnen nicht traut, darf Strichfiguren malen und ein Wort dazuschreiben."
+  }
  },
  "blaetter": [
   {
@@ -404,7 +553,7 @@
      "typ": "text"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20310%22%20width%3D%221200%22%20height%3D%22620%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%20300%20H590%20M10%2020%20V300%20M590%2020%20V300%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22250%22%20y%3D%2245%22%20width%3D%2290%22%20height%3D%2280%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M295%2045%20v80%20M250%2085%20h90%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2230%22%20y%3D%22145%22%20width%3D%2214%22%20height%3D%22130%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2244%22%20y%3D%22215%22%20width%3D%22200%22%20height%3D%2230%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22244%22%20y%3D%22185%22%20width%3D%2214%22%20height%3D%2290%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2250%22%20y%3D%22193%22%20width%3D%2250%22%20height%3D%2222%22%20rx%3D%2210%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M100%20215%20C120%20197%20180%20197%20244%20209%20V215%20Z%22%20fill%3D%22%23eee%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M52%20245%20v30%20M236%20245%20v30%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22283%22%20r%3D%2216%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M84%20283%20Q100%20272.3333333333333%20116%20283%20M84%20283%20Q100%20293.6666666666667%20116%20283%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M130%20296%20v-12%20h10%20l8%20-12%20h22%20l8%2012%20h10%20v12%20z%22%20fill%3D%22%23fff%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22143%22%20cy%3D%22298%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22175%22%20cy%3D%22298%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22196%22%20y%3D%22276%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22360%22%20cy%3D%22200%22%20r%3D%2227%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M333%20196%20C336%20162%20384%20162%20387%20196%20C366%20182%20352%20190%20333%20196%20Z%22%20fill%3D%22%23777%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22348%22%20cy%3D%22200%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22364%22%20cy%3D%22200%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M348%20211%20q8%208%2016%200%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M348%20227%20L384%20226%20L394%20266%20L356%20270%20Z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M386%20268%20L410%20298%20L446%20298%20M366%20270%20L362%20298%20L400%20298%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M354%20238%20L300%20270%20L264%20280%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22238%22%20cy%3D%22265%22%20r%3D%228%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22262%22%20cy%3D%22265%22%20r%3D%228%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22250%22%20cy%3D%22279%22%20r%3D%2218%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22244%22%20cy%3D%22275%22%20r%3D%222.5%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22275%22%20r%3D%222.5%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M246%20285%20q4%204%208%200%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M300%20252%20h16%20v30%20q0%2016%20-16%2016%20h-12%20q-10%20-10%202%20-14%20l10%20-4%20z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M300%20261%20h16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22470%22%20y%3D%22289%22%20width%3D%2236%22%20height%3D%2210%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M474%20294%20h28%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22530%22%20y%3D%22278%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22470%22%20y%3D%22150%22%20width%3D%22100%22%20height%3D%2290%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M470%20180%20h100%20M470%20210%20h100%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22165%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22195%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22225%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 310' width='1200' height='620' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 300 H590 M10 20 V300 M590 20 V300' fill='none'/><rect x='250' y='45' width='90' height='80' rx='3' fill='%23fff'/><path d='M295 45 v80 M250 85 h90' fill='none'/><rect x='30' y='145' width='14' height='130' rx='3' fill='%23fff'/><rect x='44' y='215' width='200' height='30' rx='3' fill='%23fff'/><rect x='244' y='185' width='14' height='90' rx='3' fill='%23fff'/><rect x='50' y='193' width='50' height='22' rx='10' fill='%23fff'/><path d='M100 215 C120 197 180 197 244 209 V215 Z' fill='%23eee'/><path d='M52 245 v30 M236 245 v30' fill='none'/><circle cx='100' cy='283' r='16' fill='%23fff'/><path d='M84 283 Q100 272.3 116 283 M84 283 Q100 293.6 116 283' fill='none'/><path d='M130 296 v-12 h10 l8 -12 h22 l8 12 h10 v12 z' fill='%23fff'/><circle cx='143' cy='298' r='6' fill='%23fff'/><circle cx='175' cy='298' r='6' fill='%23fff'/><rect x='196' y='276' width='22' height='22' rx='3' fill='%23fff'/><circle cx='360' cy='200' r='27' fill='%23fff'/><path d='M333 196 C336 162 384 162 387 196 C366 182 352 190 333 196 Z' fill='%23777'/><circle cx='348' cy='200' r='3' fill='%23222' stroke='none'/><circle cx='364' cy='200' r='3' fill='%23222' stroke='none'/><path d='M348 211 q8 8 16 0' fill='none'/><path d='M348 227 L384 226 L394 266 L356 270 Z' fill='%23ddd'/><path d='M386 268 L410 298 L446 298 M366 270 L362 298 L400 298' fill='none'/><path d='M354 238 L300 270 L264 280' fill='none'/><circle cx='238' cy='265' r='8' fill='%23fff'/><circle cx='262' cy='265' r='8' fill='%23fff'/><circle cx='250' cy='279' r='18' fill='%23fff'/><circle cx='244' cy='275' r='2.5' fill='%23222' stroke='none'/><circle cx='256' cy='275' r='2.5' fill='%23222' stroke='none'/><path d='M246 285 q4 4 8 0' fill='none'/><path d='M300 252 h16 v30 q0 16 -16 16 h-12 q-10 -10 2 -14 l10 -4 z' fill='%23ddd'/><path d='M300 261 h16' fill='none'/><rect x='470' y='289' width='36' height='10' rx='3' fill='%23fff'/><path d='M474 294 h28' fill='none'/><rect x='530' y='278' width='22' height='22' rx='3' fill='%23fff'/><rect x='470' y='150' width='100' height='90' rx='3' fill='%23fff'/><path d='M470 180 h100 M470 210 h100' fill='none'/><circle cx='520' cy='165' r='4' fill='%23222' stroke='none'/><circle cx='520' cy='195' r='4' fill='%23222' stroke='none'/><circle cx='520' cy='225' r='4' fill='%23222' stroke='none'/></svg>",
      "ratio": 0.5166666666666667,
      "breite": 68,
      "align": "mitte",
@@ -414,7 +563,7 @@
     },
     {
      "anw": "Was zeigt das Bild? Schreibe.",
-     "loesung": "Tom schiebt die Spielsachen unter das Bett. Er versteckt sie.",
+     "loesung": "Er schiebt die Sachen unter das Bett.",
      "niveau": 1,
      "z": 1,
      "lin": "",
@@ -428,7 +577,7 @@
      "typ": "text"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20310%22%20width%3D%221200%22%20height%3D%22620%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%20300%20H590%20M10%2020%20V300%20M590%2020%20V300%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22250%22%20y%3D%2245%22%20width%3D%2290%22%20height%3D%2280%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M295%2045%20v80%20M250%2085%20h90%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2230%22%20y%3D%22145%22%20width%3D%2214%22%20height%3D%22130%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2244%22%20y%3D%22215%22%20width%3D%22200%22%20height%3D%2230%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22244%22%20y%3D%22185%22%20width%3D%2214%22%20height%3D%2290%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2250%22%20y%3D%22193%22%20width%3D%2250%22%20height%3D%2222%22%20rx%3D%2210%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M100%20215%20C120%20160%20180%20145%20244%20209%20V215%20Z%22%20fill%3D%22%23eee%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M52%20245%20v30%20M236%20245%20v30%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22285%22%20r%3D%2216%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M79%20285%20Q95%20274.3333333333333%20111%20285%20M79%20285%20Q95%20295.6666666666667%20111%20285%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M150%20296%20v-12%20h10%20l8%20-12%20h22%20l8%2012%20h10%20v12%20z%22%20fill%3D%22%23fff%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22163%22%20cy%3D%22298%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22195%22%20cy%3D%22298%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M215%20262%20h16%20v30%20q0%2016%20-16%2016%20h-12%20q-10%20-10%202%20-14%20l10%20-4%20z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M215%20271%20h16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22148.0%22%20r%3D%2226.0%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M304.0%20144.0%20C306.0%20112.0%20354.0%20112.0%20356.0%20144.0%20C338.0%20130.0%20322.0%20138.0%20304.0%20144.0%20Z%22%20fill%3D%22%23777%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22321.0%22%20cy%3D%22147.0%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22339.0%22%20cy%3D%22147.0%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M320.0%20157.0%20Q330%20168.0%20340.0%20157.0%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M312.0%20174.0%20H348.0%20V243.0%20H312.0%20Z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M320.0%20243.0%20L314.0%20298%20M340.0%20243.0%20L346.0%20298%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M314.0%20184.0%20L294.0%20226.0%20M346.0%20184.0%20L374.0%20194.0%20L380.0%20180.0%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M380.0%20180.0%20v-16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22445%22%20y%3D%2275%22%20width%3D%22120%22%20height%3D%22220%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M505%2075%20C515%20145%20515%20225%20505%20295%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22495%22%20cy%3D%22185%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22525%22%20cy%3D%22185%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M455%20295%20v10%20M555%20295%20v10%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M448%20250%20q-22%206%20-18%2022%20q4%2014%2022%206%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M563%20190%20q20%20-4%2024%2012%20l-24%208%22%20fill%3D%22%23bbb%22%20stroke-width%3D%223%22/%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 310' width='1200' height='620' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 300 H590 M10 20 V300 M590 20 V300' fill='none'/><rect x='250' y='45' width='90' height='80' rx='3' fill='%23fff'/><path d='M295 45 v80 M250 85 h90' fill='none'/><rect x='30' y='145' width='14' height='130' rx='3' fill='%23fff'/><rect x='44' y='215' width='200' height='30' rx='3' fill='%23fff'/><rect x='244' y='185' width='14' height='90' rx='3' fill='%23fff'/><rect x='50' y='193' width='50' height='22' rx='10' fill='%23fff'/><path d='M100 215 C120 160 180 145 244 209 V215 Z' fill='%23eee'/><path d='M52 245 v30 M236 245 v30' fill='none'/><circle cx='95' cy='285' r='16' fill='%23fff'/><path d='M79 285 Q95 274.3 111 285 M79 285 Q95 295.6 111 285' fill='none'/><path d='M150 296 v-12 h10 l8 -12 h22 l8 12 h10 v12 z' fill='%23fff'/><circle cx='163' cy='298' r='6' fill='%23fff'/><circle cx='195' cy='298' r='6' fill='%23fff'/><path d='M215 262 h16 v30 q0 16 -16 16 h-12 q-10 -10 2 -14 l10 -4 z' fill='%23ddd'/><path d='M215 271 h16' fill='none'/><circle cx='330' cy='148.0' r='26.0' fill='%23fff'/><path d='M304.0 144.0 C306.0 112.0 354.0 112.0 356.0 144.0 C338.0 130.0 322.0 138.0 304.0 144.0 Z' fill='%23777'/><circle cx='321.0' cy='147.0' r='3' fill='%23222' stroke='none'/><circle cx='339.0' cy='147.0' r='3' fill='%23222' stroke='none'/><path d='M320.0 157.0 Q330 168.0 340.0 157.0' fill='none'/><path d='M312.0 174.0 H348.0 V243.0 H312.0 Z' fill='%23ddd'/><path d='M320.0 243.0 L314.0 298 M340.0 243.0 L346.0 298' fill='none'/><path d='M314.0 184.0 L294.0 226.0 M346.0 184.0 L374.0 194.0 L380.0 180.0' fill='none'/><path d='M380.0 180.0 v-16' fill='none'/><rect x='445' y='75' width='120' height='220' rx='3' fill='%23fff'/><path d='M505 75 C515 145 515 225 505 295' fill='none'/><circle cx='495' cy='185' r='4' fill='%23222' stroke='none'/><circle cx='525' cy='185' r='4' fill='%23222' stroke='none'/><path d='M455 295 v10 M555 295 v10' fill='none'/><path d='M448 250 q-22 6 -18 22 q4 14 22 6' fill='%23ddd'/><path d='M563 190 q20 -4 24 12 l-24 8' fill='%23bbb'/></svg>",
      "ratio": 0.5166666666666667,
      "breite": 68,
      "align": "mitte",
@@ -438,7 +587,7 @@
     },
     {
      "anw": "Was zeigt das Bild? Schreibe.",
-     "loesung": "Die Sachen sind nur versteckt, unter dem Bett und im Schrank.",
+     "loesung": "Die Sachen sind nur versteckt.",
      "niveau": 1,
      "z": 1,
      "lin": "",
@@ -452,7 +601,7 @@
      "typ": "text"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20310%22%20width%3D%221200%22%20height%3D%22620%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%20300%20H590%20M10%2020%20V300%20M590%2020%20V300%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22430%22%20y%3D%2270%22%20width%3D%22120%22%20height%3D%22220%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22438%22%20y%3D%2278%22%20width%3D%22104%22%20height%3D%22204%22%20rx%3D%223%22%20fill%3D%22%23ccc%22/%3E%3Cpath%20d%3D%22M430%2070%20L396%2088%20V308%20L430%20290%22%20fill%3D%22%23fff%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M440%20290%20v10%20M540%20290%20v10%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M266.4%20156.4%20C252.0%2065.2%20348.0%2065.2%20333.6%20156.4%20Z%22%20fill%3D%22%23999%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22118.0%22%20r%3D%2231.2%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22289.2%22%20cy%3D%22116.8%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22310.8%22%20cy%3D%22116.8%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22133.6%22%20r%3D%228.4%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M300%20149.2%20L264.0%20244.0%20H336.0%20Z%22%20fill%3D%22%23bbb%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M288.0%20244.0%20V298%20M312.0%20244.0%20V298%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M280.8%20161.2%20L242.4%20108.39999999999999%20M319.2%20161.2%20L357.6%20108.39999999999999%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22110%22%20r%3D%2218%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M372%20110%20Q390%2098.0%20408%20110%20M372%20110%20Q390%20122.0%20408%20110%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22393%22%20cy%3D%22176%22%20r%3D%228%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22417%22%20cy%3D%22176%22%20r%3D%228%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22405%22%20cy%3D%22190%22%20r%3D%2218%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22399%22%20cy%3D%22186%22%20r%3D%222.5%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22411%22%20cy%3D%22186%22%20r%3D%222.5%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M401%20196%20q4%204%208%200%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M365%20218%20h16%20v30%20q0%2016%20-16%2016%20h-12%20q-10%20-10%202%20-14%20l10%20-4%20z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M365%20227%20h16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22455%22%20y%3D%22262%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22486%22%20y%3D%22276%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M375%20290%20v-12%20h10%20l8%20-12%20h22%20l8%2012%20h10%20v12%20z%22%20fill%3D%22%23fff%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22388%22%20cy%3D%22292%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22420%22%20cy%3D%22292%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22520%22%20y%3D%22292%22%20width%3D%2236%22%20height%3D%2210%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M524%20297%20h28%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22505%22%20cy%3D%22240%22%20r%3D%2215%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M490%20240%20Q505%20230.0%20520%20240%20M490%20240%20Q505%20250.0%20520%20240%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22232%22%20y%3D%2270%22%20width%3D%2236%22%20height%3D%2210%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M236%2075%20h28%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M245%20120%20h16%20v30%20q0%2016%20-16%2016%20h-12%20q-10%20-10%202%20-14%20l10%20-4%20z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M245%20129%20h16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22178.0%22%20r%3D%2220.8%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M74.2%20174.8%20C75.8%20149.2%20114.2%20149.2%20115.8%20174.8%20C101.4%20163.6%2088.6%20170.0%2074.2%20174.8%20Z%22%20fill%3D%22%23777%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2287.8%22%20cy%3D%22177.2%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22102.2%22%20cy%3D%22177.2%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M88.6%20189.2%20h12.8%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M80.6%20198.8%20H109.4%20V254.0%20H80.6%20Z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M87.0%20254.0%20L82.2%20298%20M103.0%20254.0%20L107.8%20298%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M82.2%20206.8%20L66.2%20240.4%20M107.8%20206.8%20L123.8%20240.4%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M360%2070%20l18%20-16%20M380%2092%20l26%20-10%20M228%2040%20l-14%20-12%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 310' width='1200' height='620' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 300 H590 M10 20 V300 M590 20 V300' fill='none'/><rect x='430' y='70' width='120' height='220' rx='3' fill='%23fff'/><rect x='438' y='78' width='104' height='204' rx='3' fill='%23ccc'/><path d='M430 70 L396 88 V308 L430 290' fill='%23fff'/><path d='M440 290 v10 M540 290 v10' fill='none'/><path d='M266.4 156.4 C252.0 65.2 348.0 65.2 333.6 156.4 Z' fill='%23999'/><circle cx='300' cy='118.0' r='31.2' fill='%23fff'/><circle cx='289.2' cy='116.8' r='3' fill='%23222' stroke='none'/><circle cx='310.8' cy='116.8' r='3' fill='%23222' stroke='none'/><circle cx='300' cy='133.6' r='8.4' fill='%23fff'/><path d='M300 149.2 L264.0 244.0 H336.0 Z' fill='%23bbb'/><path d='M288.0 244.0 V298 M312.0 244.0 V298' fill='none'/><path d='M280.8 161.2 L242.4 108.3 M319.2 161.2 L357.6 108.3' fill='none'/><circle cx='390' cy='110' r='18' fill='%23fff'/><path d='M372 110 Q390 98.0 408 110 M372 110 Q390 122.0 408 110' fill='none'/><circle cx='393' cy='176' r='8' fill='%23fff'/><circle cx='417' cy='176' r='8' fill='%23fff'/><circle cx='405' cy='190' r='18' fill='%23fff'/><circle cx='399' cy='186' r='2.5' fill='%23222' stroke='none'/><circle cx='411' cy='186' r='2.5' fill='%23222' stroke='none'/><path d='M401 196 q4 4 8 0' fill='none'/><path d='M365 218 h16 v30 q0 16 -16 16 h-12 q-10 -10 2 -14 l10 -4 z' fill='%23ddd'/><path d='M365 227 h16' fill='none'/><rect x='455' y='262' width='22' height='22' rx='3' fill='%23fff'/><rect x='486' y='276' width='22' height='22' rx='3' fill='%23fff'/><path d='M375 290 v-12 h10 l8 -12 h22 l8 12 h10 v12 z' fill='%23fff'/><circle cx='388' cy='292' r='6' fill='%23fff'/><circle cx='420' cy='292' r='6' fill='%23fff'/><rect x='520' y='292' width='36' height='10' rx='3' fill='%23fff'/><path d='M524 297 h28' fill='none'/><circle cx='505' cy='240' r='15' fill='%23fff'/><path d='M490 240 Q505 230.0 520 240 M490 240 Q505 250.0 520 240' fill='none'/><rect x='232' y='70' width='36' height='10' rx='3' fill='%23fff'/><path d='M236 75 h28' fill='none'/><path d='M245 120 h16 v30 q0 16 -16 16 h-12 q-10 -10 2 -14 l10 -4 z' fill='%23ddd'/><path d='M245 129 h16' fill='none'/><circle cx='95' cy='178.0' r='20.8' fill='%23fff'/><path d='M74.2 174.8 C75.8 149.2 114.2 149.2 115.8 174.8 C101.4 163.6 88.6 170.0 74.2 174.8 Z' fill='%23777'/><circle cx='87.8' cy='177.2' r='3' fill='%23222' stroke='none'/><circle cx='102.2' cy='177.2' r='3' fill='%23222' stroke='none'/><path d='M88.6 189.2 h12.8' fill='none'/><path d='M80.6 198.8 H109.4 V254.0 H80.6 Z' fill='%23ddd'/><path d='M87.0 254.0 L82.2 298 M103.0 254.0 L107.8 298' fill='none'/><path d='M82.2 206.8 L66.2 240.4 M107.8 206.8 L123.8 240.4' fill='none'/><path d='M360 70 l18 -16 M380 92 l26 -10 M228 40 l-14 -12' fill='none'/></svg>",
      "ratio": 0.5166666666666667,
      "breite": 68,
      "align": "mitte",
@@ -462,19 +611,27 @@
     },
     {
      "anw": "Was zeigt das Bild? Schreibe.",
-     "loesung": "Mama öffnet den Schrank und alles fällt heraus. Sie erschrickt.",
+     "loesung": "Alles fällt heraus. Mama erschrickt.",
      "niveau": 1,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Vergleiche Text und Bild auf Seite 3. Erzählen beide dasselbe? Begründe mit „weil“.",
-     "loesung": "Nein, weil der Text sagt, dass Mama sich freut. Im Bild erschrickt sie, weil alles aus dem Schrank fällt.",
+     "anw": "Vergleiche Satz und Bild auf Seite 3. Erzählen beide dasselbe? Begründe mit „weil“.",
+     "loesung": "Nein, weil Mama im Bild erschrickt und sich nicht freut.",
      "niveau": 3,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Erfinde für Seite 3 einen neuen Satz, der zum Bild passt.",
+     "loesung": "Mama bekommt einen Schreck.",
+     "niveau": 2,
+     "z": 1,
+     "lin": ""
     }
    ]
   },
@@ -489,23 +646,23 @@
    },
    "bs": [
     {
-     "text": "**Der Text sagt:** „Der Hund schläft brav in seinem Korb.“",
+     "text": "**Der Satz sagt:** „Der Hund schläft brav in seinem Korb.“",
      "align": "links",
      "gr": "gross",
      "zeilenNr": false,
      "typ": "text"
     },
     {
-     "anw": "Male ein Bild, das etwas anderes erzählt als der Text.",
-     "loesung": "Zum Beispiel: Der Korb ist leer. Der Hund sitzt in der Küche und frisst die Wurst.",
+     "anw": "Male ein Bild, das etwas anderes erzählt als der Satz.",
+     "loesung": "Zum Beispiel: Der Korb ist leer.",
      "niveau": 1,
      "z": 0,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20250%22%20width%3D%221200%22%20height%3D%22500%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22594%22%20height%3D%22244%22%20rx%3D%2210%22%20stroke-dasharray%3D%2214%209%22/%3E%3C/svg%3E",
-     "ratio": 0.4166666666666667,
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 320' width='1200' height='640' fill='none' stroke='%23222' stroke-width='3'><rect x='3' y='3' width='594' height='314' rx='10' stroke-dasharray='14 9'/></svg>",
+     "ratio": 0.5333333333333333,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
@@ -513,8 +670,8 @@
      "typ": "bild"
     },
     {
-     "anw": "Schreibe in zwei Sätzen, was dein Bild verrät, das der Text nicht sagt.",
-     "loesung": "Zum Beispiel: Der Hund schläft gar nicht. Er nascht in der Küche.",
+     "anw": "Schreibe in zwei Sätzen, was dein Bild verrät, das der Satz nicht sagt.",
+     "loesung": "Der Hund schläft gar nicht. Er nascht.",
      "niveau": 2,
      "z": 2,
      "lin": "",
@@ -522,7 +679,7 @@
     },
     {
      "anw": "Erfinde eine zweite Seite auf der Rückseite: ein Satz und ein Bild, das ihm widerspricht.",
-     "loesung": "Zum Beispiel: „Oma findet den Kuchen lecker.“ Im Bild versteckt sie ihr Stück in der Serviette.",
+     "loesung": "Zum Beispiel: Im Bild versteckt Oma den Kuchen.",
      "niveau": 3,
      "z": 0,
      "lin": "",

@@ -6,7 +6,7 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Aus den Bildern eines textfreien Buches einfache Schlussfolgerungen ziehen",
+  "grobziel": "Die Handlung einer Figur in einem textfreien Buch nachvollziehen und am Bild belegen",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,8 +14,8 @@
    ],
    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "einfache Schlussfolgerungen ziehen"
+    "id": "th26-d-mediennutzen",
+    "t": "Inhalte und Handlungen nachvollziehen sowie mit Textstellen belegen"
    }
   },
   "grobziel2": "Zu den Bildern eines Buches Vermutungen äußern und davon erzählen",
@@ -133,7 +133,7 @@
      1,
      2
     ],
-    "lehrer": "Legt eine Doppelseite eines Wimmelbuchs unter die Dokumentenkamera und wartet schweigend etwa 20 Sekunden.\nLädt ein: „Such dir mit den Augen einen Menschen oder ein Tier aus. Wen verfolgen wir?“ Nimmt einen Vorschlag mit gut sichtbarem Merkmal und zeigt durch die Papplupe darauf.\nFragt: „Woran erkennen wir die Figur?“ und malt zwei Merkmale auf eine Suchkarte an der Tafel.\nBlättert um: „Ist sie wieder da? Und was hat sie wohl vor?“",
+    "lehrer": "Legt eine Doppelseite eines Wimmelbuchs unter die Dokumentenkamera und wartet schweigend etwa 20 Sekunden.\nLädt ein: „Such dir mit den Augen einen Menschen oder ein Tier aus. Wen verfolgen wir?“ Nimmt einen Vorschlag mit gut sichtbarem Merkmal und zeigt durch die Papplupe darauf.\nFragt: „Woran erkennen wir die Figur?“ und malt das Merkmal auf die Suchkarte an der Tafel.\nBlättert um: „Ist sie wieder da? Und was hat sie wohl vor?“",
     "kinder": "Schauen still, dann zeigen einzelne: „Da ist ein Hund!“\nWählen eine Figur und nennen Merkmale, zum Beispiel „gelbe Jacke“ oder „Koffer“.\nSuchen auf der neuen Seite, ein Kind zeigt die Stelle.\nVermuten: „Vielleicht muss er zum Zug.“, „Ich glaub, er sucht wen.“",
     "medien": [
      {
@@ -145,8 +145,9 @@
       "name": "1 Papplupe"
      },
      {
-      "typ": "frei",
-      "name": "Suchkarte (DIN A5) an der Tafel"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Suchkarte an der Tafel"
      }
     ],
     "kommentar": "Am gemeinsamen Beispiel sehen alle, was eine Spur ist: Die Figur bleibt gleich, Ort und Tun ändern sich. Die Merkmale auf der Karte verhindern, dass später zwei Figuren verwechselt werden.",
@@ -166,23 +167,26 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt jeder Vierergruppe ein Wimmelbuch, eine Papplupe, eine leere Suchkarte und 10 Haftstreifen aus.\nZeigt die Ämter: „Eins blättert, eins klebt, zwei suchen mit Lupe und Finger. Nach jeder Doppelseite wandern die Ämter weiter.“\nGeht herum und fragt: „Woran erkennst du, dass das dieselbe Figur ist?“\nGibt Gruppen, die fertig sind, die Begegnungskarte.",
-    "kinder": "Einigen sich auf eine Figur und malen ihr Merkmal auf die Suchkarte.\nSuchen Seite für Seite und kleben neben jede Fundstelle einen Haftstreifen, nummeriert 1, 2, 3 und so weiter.\nPrüfen mit der Suchkarte, ob es wirklich dieselbe Figur ist.\nSchnelle Gruppen und Erweitert suchen eine zweite Figur, die der ersten begegnet.",
+    "lehrer": "Teilt jeder Vierergruppe ein Wimmelbuch, eine Papplupe, eine Suchkarte, die vier Ämterkarten und 10 Haftstreifen aus.\nZeigt die Ämter an den Bildzeichen: blättern, kleben, mit der Lupe suchen, mit dem Finger suchen. „Nach jeder Doppelseite gebt ihr eure Karte nach links weiter.“\nGeht herum und fragt: „Woran erkennst du, dass das dieselbe Figur ist?“\nGibt Gruppen, die fertig sind, die Begegnungskarte.",
+    "kinder": "Einigen sich auf eine Figur und malen ihr Merkmal auf die Suchkarte.\nSuchen Seite für Seite und kleben neben jede Fundstelle einen Haftstreifen, nummeriert 1, 2, 3 und so weiter.\nPrüfen mit der Suchkarte, ob es wirklich dieselbe Figur ist.\nGeben nach jeder Doppelseite die Ämterkarte weiter.",
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Wimmelbücher"
+      "name": "6 Wimmelbücher, 6 Papplupen, 60 Haftstreifen"
      },
      {
-      "typ": "frei",
-      "name": "6 Papplupen"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Suchkarten"
      },
      {
-      "typ": "frei",
-      "name": "6 Suchkarten, 60 Haftstreifen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ämterkarten"
      },
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k3",
       "name": "Begegnungskarten"
      },
      {
@@ -201,6 +205,16 @@
      "Fertig, wenn ihr das Buch bis hinten durchsucht habt.",
      "Jede Fundstelle mit der Suchkarte vergleichen.",
      "Ein Wimmelbuch, Haftstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält die Suchkarte und vergleicht an jeder Stelle das gemalte Merkmal."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht nach dem ersten Durchgang eine zweite Figur, die der ersten begegnet, und legt die Begegnungskarte an die Stelle."
+     }
     ]
    },
    {
@@ -235,6 +249,16 @@
      "Fertig, wenn ihr beim letzten Streifen angekommen seid.",
      "Die anderen zeigen die passende Stelle im Bild.",
      "Wimmelbuch mit eurer Zettelspur"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt an jedem Streifen ein Wort, macht ein Geräusch oder eine Geste, gern auch in der Familiensprache."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt einen Satz mit „Vielleicht …, weil …“ und zeigt das Bilddetail, das dafür spricht."
+     }
     ]
    },
    {
@@ -252,8 +276,8 @@
      3,
      4
     ],
-    "lehrer": "Teilt jede Gruppe: „Zwei erzählen, zwei besuchen den Nachbartisch.“ Die Besuchskinder gehen im Uhrzeigersinn weiter.\nSagt: „Die Erzählenden teilen sich die Streifen. Die Besuchskinder sagen: Zeig mir, wo!“\nLäutet nach 4 Minuten zum Wechsel: Jetzt erzählt das andere Paar.",
-    "kinder": "Das erste Paar erzählt am eigenen Buch die Geschichte Streifen für Streifen: „Zuerst … dann … am Ende …“\nDie Besuchskinder schauen ins Buch, fragen nach und sagen, was sie auch sehen.\nNach dem Wechsel erzählt das zweite Paar, neue Gäste kommen an den Tisch.",
+    "lehrer": "Teilt jede Gruppe: „Zwei erzählen, zwei besuchen den Nachbartisch.“ Die Besuchskinder gehen im Uhrzeigersinn einen Tisch weiter.\nSagt: „Die Erzählenden teilen sich die Streifen. Die Besuchskinder sagen: Zeig mir, wo!“\nKlingelt nach 4 Minuten: Die Besuchskinder gehen zurück, jetzt erzählt ihr Paar und die anderen gehen.",
+    "kinder": "Das erste Paar erzählt am eigenen Buch die Geschichte Streifen für Streifen: „Zuerst … dann … am Ende …“\nDie Besuchskinder schauen ins Buch, fragen nach und zeigen, was sie auch sehen.\nNach dem Wechsel erzählt das zweite Paar, neue Gäste kommen an den Tisch.",
     "medien": [
      {
       "typ": "frei",
@@ -266,7 +290,7 @@
      {
       "typ": "werkz",
       "ref": "laut",
-      "name": "Lautstärke-Anzeige"
+      "name": "Lautstärke"
      }
     ],
     "kommentar": "Beim Erzählen vor neuen Zuhörenden muss die Geschichte ohne Gruppenwissen verständlich werden. Das Nachfragen bindet sie an das Bild.",
@@ -275,7 +299,7 @@
      "9 Minuten",
      "Erzählt die Geschichte eurer Figur oder besucht einen Tisch und fragt nach.",
      "Zu zweit",
-     "Zettelspur 1, 2, 3; „Zuerst … dann …“",
+     "Zettelspur 1, 2, 3 und „Zuerst … dann …“",
      "Fertig, wenn jedes Paar einmal erzählt hat.",
      "Die Gäste finden jede Stelle im Bild.",
      "Euer Buch und das Buch am Nachbartisch"
@@ -297,24 +321,25 @@
      1,
      3
     ],
-    "lehrer": "Legt zwei Blätter in die Mitte, eines mit einem Gleichheitszeichen, eines mit zwei verschiedenen Kreisen.\nFragt: „Was ist an eurer Figur gleich geblieben? Was hat sich geändert?“ und malt die Antworten als kleine Zeichen auf die Blätter.\nSagt: „Sag deinem Nachbarkind: Gleich bleibt …, anders ist …“\nSchließt: „Wer kann jetzt eine Figur durch ein Buch verfolgen? Zeig es mit dem Daumen.“",
+    "lehrer": "Heftet die Karten „gleich“ und „anders“ auf zwei große Blätter in die Kreismitte.\nFragt: „Was ist an eurer Figur gleich geblieben? Was hat sich geändert?“ und malt die Antworten als kleine Zeichen auf die Blätter.\nSagt: „Sag deinem Nachbarkind: Gleich bleibt …, anders ist …“\nSchließt: „Wer kann jetzt eine Figur durch ein Buch verfolgen? Zeig es mit dem Daumen.“",
     "kinder": "Antworten: „Die Jacke ist gleich.“, „Er ist woanders.“, „Erst war er allein, dann mit dem Hund.“\nSprechen den Satz zu zweit.\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "2 Blätter (DIN A3) mit Zeichen für „gleich“ und „anders“"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichen „gleich“ und „anders“"
      },
      {
       "typ": "frei",
-      "name": "dicker Stift"
+      "name": "2 Blätter DIN A3, dicker Stift"
      }
     ],
     "kommentar": "Gleich und anders benennen das, was aus einzelnen Bildern eine Geschichte macht. Die Kinder nehmen damit eine Suchfrage für jedes weitere Buch mit.",
     "kommentarAp": "Der Kreis schließt die Gruppenarbeit gemeinsam ab. Die Partnerrunde gibt allen 24 Kindern Sprechzeit."
    }
   ],
-  "material": "6 textfreie Wimmelbücher, in denen dieselben Figuren auf mehreren Doppelseiten auftauchen (Bibliothek; zum Beispiel aus den Jahreszeiten-Wimmelbüchern von Rotraut Susanne Berner, auch gemischt)\nDokumentenkamera\n7 Papplupen: Pappring mit etwa 6 cm Öffnung und Griff\n7 Suchkarten DIN A5: oben „Unsere Figur“, darunter ein leeres Feld (Basis-Kinder halten sie beim Suchen)\n4 bis 6 Begegnungskarten DIN A5: zwei Strichfiguren, die sich die Hand geben (für Erweitert und schnelle Gruppen)\n80 schmale, ablösbare Haftstreifen, 6 Bleistifte, Buntstifte\n2 Blätter DIN A3 („gleich“: Zeichen =, „anders“: zwei verschiedene Kreise), 1 dicker Stift, Klingel\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Wer eine Figur verfolgt, sieht, was gleich bleibt und was sich ändert, und kann daraus ihre Geschichte erzählen.\n– Es gibt keine richtige Geschichte. Jede Idee zählt, wenn man im Bild zeigen kann, was zu ihr passt.\n\nVorher prüfen\n– Jedes Buch einmal durchblättern und zwei bis drei Figuren merken, die auf mindestens vier Doppelseiten vorkommen. Gruppen, die lange suchen, bekommen eine davon gezeigt.\n– Gibt es nur 3 Bücher: Zwei Vierergruppen teilen sich ein Buch. Erst sucht die eine 6 Minuten, dann die andere. Jede Gruppe hat ihre eigene Streifenfarbe. Die wartende Gruppe malt ihre Suchkarte.\n– Bibliotheksbücher: nur leicht ablösbare Streifen, vor dem Zurückgeben entfernen.\n\nKarten und Sätze\n– Ämter: blättern, kleben, suchen mit Lupe, suchen mit dem Finger.\n– Satzanfänge (mündlich): „Vielleicht …“, „Ich glaub …“, „Das sieht aus, als ob …“, „Zuerst …, dann …, am Ende …“\n– Frage der Gäste: „Zeig mir, wo!“ Zusatzfrage: „Woran siehst du das?“\n\nDifferenzierung\n– Basis: hält die Suchkarte mit dem gemalten Merkmal, verfolgt eine auffällige Figur, erzählt an zwei Fundstellen mit Wort, Geste oder in der Familiensprache.\n– Erweitert: hält die Begegnungskarte, verfolgt zwei Figuren, markiert das Treffen mit zwei Streifen und erzählt auch rückwärts: „Am Ende ist sie hier. Davor …“\n– Fertige Gruppen: die Geschichte aus der Sicht der zweiten Figur erzählen.\n\nWenn die Zeit knapp wird\n– Stimmen nur an drei Streifen geben.\n– Beim Besuch erzählt nur ein Paar, das andere beim nächsten Buchbesuch in der freien Lesezeit.",
+  "material": "6 textfreie Wimmelbücher, in denen dieselben Figuren auf mehreren Doppelseiten auftauchen (zum Beispiel aus den Jahreszeiten-Wimmelbüchern von Rotraut Susanne Berner, auch gemischt)\nDokumentenkamera, Klingel\n7 Papplupen (Pappring mit etwa 6 cm Öffnung und Griff)\n80 schmale, ablösbare Haftstreifen, 6 Bleistifte, Buntstifte\n2 Blätter DIN A3, 1 dicker Stift",
+  "notizen": "Es gibt keine richtige Geschichte. Jede Idee zählt, wenn man im Bild zeigen kann, was zu ihr passt.\n\nErwartete Ergebnisse\n– Je Gruppe 3 bis 10 Fundstellen. Gleich bleiben meist Kleidung oder Gepäck, anders sind Ort, Tätigkeit und Begleitung.\n\nPlan B\n– Nur 3 Bücher: Zwei Gruppen teilen sich ein Buch. Die eine sucht 6 Minuten, die andere malt ihre Suchkarte, dann Tausch. Jede Gruppe hat eine eigene Streifenfarbe.\n– Eine Gruppe findet nichts: eine vorher gemerkte Figur zeigen.\n\nWenn die Zeit knapp wird\n– Stimmen nur an drei Streifen. Beim Besuch erzählt nur ein Paar.\n\nOrganisation\n– Bibliotheksbücher: nur leicht ablösbare Streifen, vor der Rückgabe entfernen.",
   "sachanalyse": "Bilder, die eine Geschichte werden\n– Damit aus Bildern eine Geschichte wird, muss sich von Bild zu Bild etwas verändern und etwas gleich bleiben, zum Beispiel eine Figur [[eder17 11–12]]\n– Was zwischen den Bildern geschieht, ergänzen die Betrachtenden aus dem Gesehenen und ihrem Weltwissen [[eder17 11–12]]\n– Im Wimmelbuch füllen viele gleich wichtige Szenen das Bild, in manchen Büchern lassen sich Figuren über mehrere Seiten verfolgen [[eder17 12]]\n– Der zweite Blick auf ein Bild ist langsamer und fragt genauer nach, auf ihn zielen textfreie Bilderbücher [[eder17 10]]\nGemeinsam erzählen\n– Ohne Text wissen Erwachsene nicht mehr als die Kinder, jede Deutung lässt sich am Bild prüfen [[eder17 17]]\n– Beliebig wird das Erzählen nicht, denn die Bilder geben Hinweise vor [[eder17 20]]\n– Jedes Kind kann mit seinen Mitteln mitreden, auch mit einem Wort, einem Geräusch oder in der Familiensprache [[eder17 16, 18]]\n– Sätze mit „Vielleicht“ oder „Ich glaub“ passen zum ersten Blick, ausformuliert wird später [[eder17 19]]\nIm Unterricht\n– Beim Begleiten einer Figur wählt jedes Kind eine aus, verfolgt sie von Seite zu Seite und gibt ihr eine Stimme [[eder17 25, 29–30]]\n– Bücher mit enger Bildfolge und klarer Hauptfigur erleichtern, Wimmelbücher mit mehreren Strängen und Vor- und Zurückblättern fordern mehr [[eder17 12, 26]]",
   "lernvoraussetzungen": "Die Kinder kennen Bilderbücher vom gemeinsamen Anschauen und können sagen, was auf einem Bild zu sehen ist. Lesen müssen sie in dieser Stunde nicht. Gruppenarbeit mit wechselnden Ämtern wird kurz erklärt.",
   "lv": {
@@ -386,7 +411,139 @@
    "Die Schülerinnen und Schüler können an den markierten Fundstellen passend zum Bild Vermutungen dazu, was die Figur tut, denkt oder ruft, äußern.",
    "Die Schülerinnen und Schüler können mithilfe der Zettelspur nachvollziehbar die Geschichte der Figur vom ersten bis zum letzten Fund erzählen.",
    "Die Schülerinnen und Schüler können als Besuchskind aufmerksam die erzählte Geschichte am Bild prüfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Standbild zur Fundstelle",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Standbild",
+    "Beobachten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Sucht euch leise eine Fundstelle aus. Stellt sie mit eurem Körper nach und haltet still.“\nLässt eine Gruppe ihr Standbild zeigen: „Wer findet den Streifen, zu dem das passt?“\nFragt: „Woran habt ihr es erkannt?“",
+   "kinder": "Wählen heimlich eine Fundstelle und stellen Haltung und Gesicht der Figur nach.\nDie Nachbargruppe blättert in deren Buch und tippt auf einen Streifen.\nNennen das Merkmal, an dem sie die Stelle erkannt haben.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Wimmelbücher mit den Haftstreifen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Erzählen früh fertig ist. Beim Nachstellen achten die Kinder auf Haltung und Gesicht, also auf Einzelheiten, die beim Suchen oft übersehen werden."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Suchkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "Unsere Figur",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ämterkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "blättern",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "kleben",
+      "r": "",
+      "bild": "zeichen:kleben"
+     },
+     {
+      "v": "Lupe",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Finger",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Begegnungskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Treffen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='18' cy='14' r='8'/><path d='M18 22v20M18 42l-8 16M18 42l8 16M18 28l14 8M18 28l-10 10'/><circle cx='46' cy='14' r='8'/><path d='M46 22v20M46 42l-8 16M46 42l8 16M46 28l-14 8M46 28l10 10'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Gleich und anders",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "gleich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'><path d='M14 24h36M14 40h36'/></svg>"
+     },
+     {
+      "v": "anders",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='18' cy='32' r='13'/><path d='M46 18l14 28H32z'/></svg>"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Wimmelbücher aus der Bücherei ausleihen",
+    "tage": 7
+   },
+   {
+    "t": "Jedes Buch durchblättern und zwei bis drei Figuren merken, die auf mindestens vier Doppelseiten vorkommen",
+    "tage": 3
+   },
+   {
+    "t": "7 Papplupen ausschneiden, Karten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Eine einzige Figur durch ein Wimmelbuch zu verfolgen, zeigt im Kleinen, wie Erzählen in Bildern funktioniert: Etwas bleibt gleich, etwas ändert sich, und dazwischen muss man ergänzen. Dieselbe Suchfrage trägt für jede Bildgeschichte und jeden Comic.",
+   "gegenwart": "Die Kinder lesen in dieser Stunde noch kaum, Bilder lesen sie aber sofort. Wimmelbücher kennen viele aus Kita oder Bücherei und zeigen dort gern auf einzelne Figuren. Hier wird aus diesem Zeigen ein Verfolgen und Erzählen.",
+   "zukunft": "Figuren an Merkmalen wiedererkennen und eine Reihenfolge erzählen sind Vorstufen dafür, später in geschriebenen Geschichten Figuren und Handlung zusammenzuhalten. Vermutungen am Bild zu belegen bereitet das Belegen mit Textstellen vor.",
+   "struktur": "Die Geschichte hängt an der Wiedererkennbarkeit der Figur. Erst wenn sie sicher dieselbe ist, haben zwei Bilder einen Zusammenhang, und erst dann lässt sich fragen, was dazwischen passiert ist. Die Reihenfolge der Seiten ordnet die Vermutungen zu einem Verlauf.",
+   "zugang": "Das Suchen ist ein Spiel, das jedes Kind ohne Erklärung versteht. Die Frage, was die Figur vorhat, entsteht beim Umblättern von selbst, weil sie plötzlich woanders ist. Die Lupe macht das genaue Hinsehen zu einer Handlung.",
+   "reduktion": "Ausgewählt ist eine Figur je Gruppe, alle anderen Geschichten im Buch bleiben liegen. Fachwörter zur Bilderfolge kommen nicht vor. Geschrieben werden nur Zahlen auf den Streifen. Dass eine Deutung am Bild prüfbar ist, wird als „Zeig mir, wo!“ gefasst und bleibt damit fachlich richtig.",
+   "methodik": "Das gemeinsame Beispiel im Halbkreis klärt, was eine Spur ist, bevor Gruppen allein suchen. Erst werden alle Fundstellen geklebt, dann werden Stimmen gegeben. So wird nicht an der ersten Seite hängen geblieben. Vor Gästen zu erzählen ersetzt eine Vorstellrunde, die 24 Erstklässler zu lange warten ließe.",
+   "diff": "Alle suchen, kleben und geben der Figur eine Stimme. Basis hält die Suchkarte, erzählt an zwei Stellen und darf zeigen, ein Geräusch machen oder die Familiensprache nutzen. Erweitert nimmt die Begegnungskarte, verfolgt eine zweite Figur und erzählt auch rückwärts. Wer beim Suchen nach zwei Doppelseiten noch nichts gefunden hat, bekommt eine auffällige Figur gezeigt.",
+   "schwierig": "Zwei Figuren mit ähnlicher Kleidung werden verwechselt: die Suchkarte danebenlegen und zwei Merkmale vergleichen lassen. Kinder benennen nur Dinge statt zu erzählen: Fragen „Was hat sie vor?“. Ein Kind will das ganze Buch allein blättern: Die Ämterkarte zeigt, wer dran ist."
+  }
  },
  "blaetter": []
 }

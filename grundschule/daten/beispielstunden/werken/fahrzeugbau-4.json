@@ -142,7 +142,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar Grundplatte, langer Radstreifen mit 2 Rädern, 1 Musterklammer, Lineal"
+      "name": "je Paar Grundplatte 1, langer Radstreifen mit 2 Rädern, 1 Musterklammer, Lineal, Stifte"
      }
     ],
     "kommentar": "Die gezeichnete Spur macht das Platzproblem messbar und bleibt als Vergleich liegen.",
@@ -171,12 +171,12 @@
      2,
      3
     ],
-    "lehrer": "Gibt jedem Paar Grundplatte 2 mit zwei markierten Drehpunkten, zwei kurze Radstreifen, den Stangenstreifen und Klammern.\nSagt: „Beide Räder sollen sich gemeinsam einschlagen. Keine Achse darf schwenken.“ Lässt probieren.\nLegt nach 10 Minuten Tippkarte 1 aus, nach 20 Minuten Tippkarte 2.\nFragt: „Was passiert, wenn du nur ein Rad bewegst?“\nPrüft mit dem Paar: Bleiben beide Räder nebeneinander parallel?",
+    "lehrer": "Gibt jedem Paar Grundplatte 2 mit zwei vorgestochenen Drehpunkten, zwei kurze Radstreifen, den Stangenstreifen und Klammern.\nSagt: „Beide Räder sollen sich gemeinsam einschlagen. Keine Achse darf schwenken.“ Lässt probieren.\nLegt nach 10 Minuten Tippkarte 1 aus, nach 20 Minuten Tippkarte 2.\nFragt: „Was passiert, wenn du nur ein Rad bewegst?“\nPrüft mit dem Paar: Bleiben beide Räder nebeneinander gleich gerichtet?",
     "kinder": "Stecken jedes Rad an seinen Drehpunkt und merken: So dreht jedes allein.\nProbieren die Stange aus, verschieben die Löcher und prüfen wieder.\nHolen bei Bedarf eine Tippkarte.\nFertige Paare bauen den Lenkhebel an.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar Grundplatte 2, 2 kurze Radstreifen, Stangenstreifen, 8 Musterklammern, Lochzange"
+      "name": "je Paar Grundplatte 2, 2 kurze Radstreifen, Stangenstreifen, 8 Musterklammern"
      },
      {
       "typ": "karten",
@@ -189,7 +189,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Erst das Scheitern mit zwei einzelnen Rädern zeigt, wozu die Verbindungsstange da ist.",
+    "kommentar": "Erst das Scheitern mit zwei einzeln drehenden Rädern zeigt, wozu die Verbindungsstange da ist. Die Tippkarten geben die Idee in zwei Stufen frei, sodass jedes Paar so viel wie möglich selbst findet.",
     "auftrag": [
      "30 Minuten",
      "Baut eine Lenkung, bei der beide Räder sich gemeinsam drehen.",
@@ -202,7 +202,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Löcher in Grundplatte, Radstreifen und Stange sind vorgestochen. Tippkarten liegen von Anfang an verdeckt bereit."
+      "t": "Alle Löcher sind vorgestochen, auch in der Stange. Die Tippkarten liegen von Anfang an verdeckt auf dem Tisch."
      },
      {
       "n": "Erweitert",
@@ -235,7 +235,7 @@
      },
      {
       "typ": "frei",
-      "name": "Modelle, Buntstifte"
+      "name": "die Modelle, Buntstifte"
      }
     ],
     "kommentar": "Zwei Spuren nebeneinander sind ein Beleg, den alle sehen können.",
@@ -320,11 +320,11 @@
       "name": "Vorführauto, ein Kindermodell, Zielscheibe an der Tafel"
      }
     ],
-    "kommentar": "Der Rückbezug auf das Anfangsproblem schließt den Bogen."
+    "kommentar": "Am Anfangsproblem wird geprüft, ob die neue Lösung es wirklich behebt. Die Frage nach dem hilfreichen Moment macht sichtbar, dass Fehlversuche zum Erfinden gehören."
    }
   ],
-  "material": "Je Paar (12 Paare und 2 in Reserve): 2 Grundplatten aus Wellpappe 22 × 20 cm mit weißem Papier, 1 langer Radstreifen (18 cm) mit 2 Papprädern (6 × 2 cm) quer an den Enden, 2 kurze Radstreifen (9 × 1,5 cm) mit je 1 Papprad, 1 Stangenstreifen (16 cm, für den Lenkhebel mit drittem Loch in der Mitte), 1 Hebelstreifen (11 cm), 8 Musterklammern, Lineal, Bleistift\nKlasse: 4 Lochzangen oder Prickelnadeln mit Unterlage\nLehrkraft: Vorführauto aus Schuhkarton mit Drehschemel, lenkbares Spielzeugauto, Handwagen oder Bollerwagen\nJe Kind: Arbeitsblatt",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Drehpunkt für die ganze Achse oder einer je Rad: Aus diesem Unterschied folgt der Platzbedarf.\n– Das Modell vereinfacht: Beide Räder schlagen gleich stark ein. Beim echten Auto ist der Einschlag innen und außen etwas verschieden. Das muss nicht besprochen werden.\nLösung der Bauaufgabe\n– Drehpunkte 14 cm auseinander, 4 cm hinter der Vorderkante. Kurzer Radstreifen: Drehloch 3 cm vom vorderen Ende, Stangenloch 5 cm dahinter. Stange: Lochabstand 14 cm, für den Hebel ein Loch in der Mitte. Lenkhebel: Drehloch in der Grundplatte mittig zwischen den Drehpunkten, im Streifen 1 cm vom vorderen Ende, Stangenloch 5 cm dahinter, der Rest ist Griff.\nDifferenzierung\n– Basis: vorgestochene Löcher, Tippkarten, ein Urteil.\n– Erweitert: selbst messen und lochen, Lenkhebel, zwei Urteile mit Nachteil.\nSicherheit\n– Musterklammern haben spitze Enden: flach umbiegen. Lochzange und Prickelnadel nur mit Unterlage, Nadel nicht herumtragen.\nWenn die Zeit knapp wird\n– Lenkhebel weglassen, Urteil mündlich zum Handwagen.",
+  "material": "Je Paar (12 und 2 in Reserve): 2 Grundplatten aus Wellpappe 22 × 20 cm mit weißem Papier, 1 Radstreifen 18 cm mit 2 Papprädern (6 × 2 cm), 2 Radstreifen 9 × 1,5 cm mit je 1 Papprad, 1 Stangenstreifen 16 cm, 1 Hebelstreifen 11 cm, 8 Musterklammern, Lineal, Bleistift, Buntstifte\n4 Lochzangen oder Prickelnadeln mit Unterlage\nLehrkraft: Vorführauto aus Schuhkarton mit Drehschemel, lenkbares Spielzeugauto, Handwagen",
+  "notizen": "Maße\n– Drehpunkte 14 cm auseinander, 4 cm hinter der Vorderkante.\n– Kurzer Radstreifen: Drehloch 3 cm vom vorderen Ende, Stangenloch 5 cm dahinter.\n– Stange: Lochabstand 14 cm, für den Hebel ein Loch in der Mitte.\n– Lenkhebel: Drehloch in der Platte mittig zwischen den Drehpunkten, im Streifen 1 cm vom vorderen Ende, Stangenloch 5 cm dahinter.\n\nErwartete Ergebnisse\n– Ein Drehpunkt gegen zwei; Achse mit Rädern schwenkt gegen nur die Räder; viel gegen wenig Platz.\n– Auto: Achsschenkel wegen des Platzes. Handwagen: Drehschemel, weil er einfach gebaut ist und an der Deichsel gelenkt wird.\n\nSicherheit\n– Klammerbeine flach umbiegen. Lochzange und Prickelnadel nur mit Unterlage, Nadel nicht herumtragen.\n\nPlan B\n– Klappt die Verbindung nach 20 Minuten nicht: am Vormachmodell die Stange nur kurz zeigen und wieder abnehmen.\n– Zeit knapp: Lenkhebel weglassen, Urteil zum Handwagen mündlich.",
   "sachanalyse": "Zwei Lenkungen\n– Die Drehschemellenkung schwenkt Achse und Räder gemeinsam um einen Zapfen in der Mitte, wie früher an Kutschen [[mbdreh]]\n– Autos haben einzeln drehbar gelagerte Vorderräder, die Achsschenkellenkung [[dmacks]]\n– Schon 1818 wurde ein Patent für die Achsschenkellenkung vergeben [[dmacks]]\n– Dass Vorderräder und Deichsel drehbar waren, kannten vermutlich schon die Römer [[wdwagen]]\nFahrzeug und Modell\n– Die Lenkung ist die Baugruppe, die die Fahrtrichtung ändert [[lpwe10 21]]\n– Ein Handwagen hat ein einfach gelagertes Drehgelenk [[lpwe10 21]]\n– Fahrgestell und Aufbau bilden zusammen ein Auto [[dwdscha]]\n– Gelenkverbindungen am Schraubmodell werden durch Kontern der Muttern gesichert [[lpwe10 22]]",
   "lernvoraussetzungen": "Die Kinder kennen Rad, Achse und Fahrgestell, messen in Zentimetern und haben mit Musterklammern schon bewegliche Verbindungen gebaut.",
   "lv": {
@@ -390,23 +390,23 @@
   ],
   "vorher": [
    {
-    "t": "Grundplatten und Streifen zuschneiden, für die Basis Löcher stechen, Pappräder aufkleben",
+    "t": "Beide Lenkmodelle selbst bauen und prüfen: Die Räder gehen gemeinsam und stoßen nirgends an.",
     "tage": 5
    },
    {
-    "t": "Beide Lenkmodelle selbst bauen und prüfen: Räder gehen gemeinsam und stoßen nirgends an",
-    "tage": 3
-   },
-   {
-    "t": "Vorführauto bauen: Das eingeschlagene Rad muss an die Kartonwand stoßen",
-    "tage": 3
-   },
-   {
-    "t": "Tippkarten drucken",
-    "tage": 1
-   },
-   {
     "t": "Handwagen ausleihen",
+    "tage": 5
+   },
+   {
+    "t": "Vorführauto bauen: Schuhkarton mit tiefen Radausschnitten und Drehschemel, das eingeschlagene Rad muss an den Karton stoßen.",
+    "tage": 3
+   },
+   {
+    "t": "Grundplatten und Streifen zuschneiden, Löcher stechen, Pappräder aufkleben",
+    "tage": 3
+   },
+   {
+    "t": "Tippkarten und Blätter drucken",
     "tage": 1
    }
   ],
@@ -431,7 +431,42 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die falsche Stange",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Fragt: „Was passiert, wenn die Löcher der Stange nur 12 cm Abstand haben statt 14? Vermutet erst und zeigt es mit den Händen.“\nLässt ein zweites Loch in die Stange stechen und eine Klammer umsetzen.",
+   "kinder": "Vermuten, setzen die Klammer um und lenken.\nSehen: Die Räder stehen nicht mehr gleich gerichtet, sie zeigen schräg zueinander.\nSetzen die Klammer zurück und erklären: „Die Stange muss so lang sein wie der Abstand der Drehpunkte.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar das eigene Modell, Lochzange oder Prickelnadel mit Unterlage"
+    }
+   ],
+   "kommentar": "Die Paare ändern gezielt eine Größe und sagen die Folge vorher. Das begründet die Länge der Stange am Fehler statt am Merksatz. Lohnt sich, wenn die Urteile früh stehen; das Stundenziel braucht diesen Versuch nicht."
+  },
+  "dida": {
+   "exemplar": "Drehschemel und Achsschenkel sind zwei Antworten auf dasselbe Problem. An ihnen lässt sich lernen, dass man eine technische Lösung nach ihrem Zweck beurteilt: Was braucht sie an Platz, an Teilen und an Genauigkeit beim Bauen, und was leistet sie dafür? Diese Fragen passen auch auf andere Konstruktionen.",
+   "gegenwart": "Die Kinder sitzen täglich in Autos oder sehen sie beim Einparken und haben Bollerwagen gezogen. Dass beide verschieden lenken, fällt kaum jemandem auf, obwohl man es an den Vorderrädern eines geparkten Autos mit eingeschlagenem Lenkrad sehen kann.",
+   "zukunft": "Gelenkige Verbindungen, bei denen ein Teil ein anderes mitführt, kommen bei Hebeln, Getrieben und Maschinen wieder vor. Das Vorgehen aus Problem, Versuch, Verbesserung und begründetem Urteil brauchen die Kinder bei jeder Konstruktionsaufgabe der weiterführenden Schule.",
+   "struktur": "Beim Drehschemel drehen Achse und Räder um einen gemeinsamen Punkt, deshalb wandern die Räder weit nach vorn und hinten. Beim Achsschenkel dreht jedes Rad um seinen eigenen Punkt und braucht wenig Platz. Dann müssen die Räder aber verbunden werden, und die Stange muss zum Abstand der Drehpunkte passen, damit beide gleich gerichtet bleiben.",
+   "zugang": "Das Rad, das an die Kartonwand stößt, ist ein Problem, das man sieht und hört. Die umfahrenen Spuren machen den Platzbedarf vergleichbar. Das Tüfteln mit zwei losen Rädern lässt die Kinder selbst merken, dass etwas sie verbinden muss.",
+   "reduktion": "Das Modell ist flach, ohne Federung, Lenkrad und Getriebe. Beide Räder schlagen gleich stark ein; beim echten Auto steht das innere Rad in der Kurve etwas stärker eingeschlagen. Für die Frage nach Drehpunkt, Verbindung und Platz spielt das keine Rolle. Gelenke entstehen mit Musterklammern statt mit gekonterten Schrauben, weil sie in Sekunden umgesteckt sind.",
+   "methodik": "Erst wird die bekannte Lösung untersucht und gezeichnet, damit die neue einen Maßstab hat. Die Achsschenkellenkung wird nicht vorgemacht, weil ein Nachbau die Frage nach der Stange vorwegnähme. Partnerarbeit passt zum Modell, das eines halten und eines bewegen muss. Das Urteil beginnt allein, damit in der Vierergruppe verschiedene Gründe aufeinandertreffen.",
+   "diff": "Alle zeichnen die Spur, bauen die Verbindung und urteilen. Basis hat eine vorgestochene Stange und die Tippkarten am Platz und urteilt für das Auto. Erweitert misst und locht selbst, baut den Lenkhebel an und urteilt für beide Fahrzeuge. Die ungelochte Stange bekommt ein Paar, das beim Drehschemel sicher gesteckt und gemessen hat.",
+   "schwierig": "Die Räder drehen nicht oder schwer: Klammerbeine zu fest, etwas lockern. Ein Paar verbindet die Stange mit den Drehpunkten: an einem Rad zeigen lassen, welche Stelle sich beim Drehen bewegt. Die Räder stehen schief zueinander: Lochabstand der Stange und Abstand der Drehpunkte mit dem Lineal vergleichen lassen."
+  }
  },
  "blaetter": [
   {

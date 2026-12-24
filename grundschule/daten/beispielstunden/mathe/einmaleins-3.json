@@ -275,6 +275,10 @@
      {
       "n": "Erweitert",
       "t": "Vier Gruppen erhalten Dreier oder Vierer. Vor dem ersten Klopfen sagen sie, wie viele Schläge das Stück hat."
+     },
+     {
+      "n": "Früh fertig",
+      "t": "Legen ihre Kastanien so um, dass zwei gleich große Päckchen entstehen, zum Beispiel aus vier Dreiern zwei Sechser, und klopfen auch das."
      }
     ]
    },
@@ -309,8 +313,8 @@
     "kommentar": "Das Nachspielen durch eine fremde Gruppe ist die Kontrolle. Die Hände als Fünferpäckchen haben alle Kinder dabei."
    }
   ],
-  "material": "Je Paar (12): 16 Kastanien auf einem Tuch\nJe Gruppe (6): 16 Kastanien, 1 Notenblatt (A3 quer, mit vier großen Feldern), Buntstifte\n4 Paar Klanghölzer für die Aufführung, 15 Magnete für die Tafel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Manche Mengen bestehen aus lauter gleich großen Päckchen. Man kann sie hören, legen und in Schritten zählen.\n– Kein Malzeichen, keine Malaufgabe, kein Fachwort. Das Wort „Päckchen“ genügt.\n– Das Zählen in Päckchenschritten ist ein Angebot. Wer einzeln zählt, liegt nicht falsch.\nDifferenzierung\n– Basis: Zweierpäckchen, langsames zweites Vorklatschen, Mitlegen.\n– Erweitert: Dreier und Vierer, Gesamtzahl vorher sagen.\n– Alle klatschen, legen, malen und spielen.\nFrühe Gruppen\n– Legen ihre Kastanien so um, dass es zwei gleich große Päckchen werden (aus vier Dreiern werden zwei Sechser) und klopfen auch das.\nPlan B\n– Wird es zu laut, wird nur mit zwei Fingern auf den Handrücken geklopft.\nWenn die Zeit knapp wird\n– Die Gruppen tauschen die Notenblätter nicht, sondern spielen ihr eigenes Stück vor.",
+  "material": "Je Paar (12): 16 Kastanien auf einem Tuch\nJe Gruppe (6): 16 Kastanien, 1 Notenblatt (A3 quer, vier große Felder), Buntstifte\n4 Paar Klanghölzer, 15 Magnete für die Tafel, Timer",
+  "notizen": "Plan B\n– Wird es zu laut, wird nur mit zwei Fingern auf den Handrücken geklopft.\n– Zeit knapp: Die Gruppen tauschen die Notenblätter nicht, sondern spielen ihr eigenes Stück vor.\nErwartete Ergebnisse\n– Hören und legen: 8, 6, 12 und 12 Kastanien.\n– Gleich sind 2, 2, 2 und 3, 3, 3. Ungleich sind 2, 3, 1 und 4, 4, 3.\nOrganisation\n– Kein Malzeichen und kein Fachwort, „Päckchen“ genügt. Wer einzeln zählt, liegt nicht falsch.\nSicherheit\n– Kastanien nicht werfen und nicht in den Mund.",
   "sachanalyse": "Gleich große Gruppen\n– Beim Wiederholen werden gleich große Gruppen zusammengefasst, auch eine nach der anderen in der Zeit [[pkarsv 24]]\n– Beim Zusammenfassen lassen sich gleich große Anzahlen auch nebeneinander auf einen Blick gruppieren [[pkarsv 24]]\n– Ein Ziel ist, in gleich großen Gruppen zu denken und so zu sprechen, etwa „drei Vierer“ [[pkaw100mv]]\n– Vor dem Erarbeiten der Reihen braucht es eine Grundlage für das Verstehen der Rechenart [[pka1x1 1]]\nDarstellen und Entdecken\n– Handeln, Bild, Sprache und Zeichen der Mathematik werden immer wieder miteinander verbunden [[pkaw100mv]]\n– Dinge in gleich großen Paketen können Kinder schon ab Klasse 1 entdecken, lange vor dem Einmaleins [[gallin12 17]]\nWorauf zu achten ist\n– Manche Kinder halten jede Darstellung mit zwölf Dingen für dieselbe, gleich wie sie geordnet sind [[pkarsv 26]]\n– Manche blicken nur auf einzelne Teile, etwa darauf, dass eine Zahl mehrmals vorkommt [[pkarsv 26]]",
   "lernvoraussetzungen": "Die Kinder zählen sicher bis 20, ordnen beim Abzählen jedem Ding ein Zahlwort zu und können kurz zuhören, bevor sie handeln. Lesen und Schreiben sind nicht nötig.",
   "lv": {
@@ -454,7 +458,43 @@
    "Der Schüler kann mit Kastanien passend zum Gehörten die geklatschten Päckchen mit Lücken dazwischen legen.",
    "Der Schüler kann beim Vergleich von Klatschfolgen sicher durch Zeigen oder mit einem Satz gleich große und ungleich große Päckchen unterscheiden.",
    "Der Schüler kann in der Vierergruppe der Reihe nach und rücksichtsvoll ein eigenes Stück aus vier gleich großen Päckchen vorspielen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Päckchen auf der Hand",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Macht es vor: „Ein Kind hält die Hand hin und schaut weg. Das andere tippt Päckchen auf die Hand. Dann legst du, was du gespürt hast.“\nSagt: „Tippt nur sanft und nur auf die Hand.“\nNach zwei Runden fragt sie: „Waren die Päckchen gleich groß?“",
+   "kinder": "Tippen zum Beispiel dreimal zwei auf die Hand des Partnerkindes.\nDas andere Kind legt die Kastanien mit Lücken und zeigt „gleich“ oder „ungleich“. Dann wird getauscht.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Kastanien der Paare"
+    }
+   ],
+   "kommentar": "Dieselbe Struktur kommt jetzt über die Haut statt über das Ohr. Wer nicht berührt werden möchte, lässt auf den Tisch tippen. Lohnt sich, wenn die Aufführung wenig Zeit braucht."
+  },
+  "dida": {
+   "exemplar": "Am Klatschrhythmus erleben die Kinder, dass eine Menge aus lauter gleichen Teilen bestehen kann. Klatschen, Kastanien und gemalte Punkte zeigen dieselbe Ordnung. Diese Erfahrung ist die Vorstufe des Malnehmens, ohne dass ein Zeichen dafür nötig wäre.",
+   "gegenwart": "Erstklässler klatschen Silben, hüpfen in Zweierschritten und kennen Lieder, in denen sich ein Takt wiederholt. Auch zwei Schuhe, fünf Finger an jeder Hand oder Eier in der Schachtel sind Päckchen, die ihnen täglich begegnen.",
+   "zukunft": "Wer gleich große Päckchen hört und legt, kann in Klasse 2 „drei Vierer“ als Gruppen verstehen und nicht nur als Wortfolge. Auch das Zählen in Schritten zu 2 und 5 wird hier vorbereitet.",
+   "struktur": "Zwei Zahlen beschreiben das Stück: wie viele Schläge ein Päckchen hat und wie viele Päckchen kommen. Die Pause trennt die Päckchen. Erst wenn jedes gleich viele Schläge hat, lässt sich in Schritten zählen.",
+   "zugang": "Ein Echoklatschen ohne ein Wort lädt alle ein, auch Kinder mit wenig Deutsch. Die Hände auf den Knien machen die Pause sichtbar. Dass ein Stück nachher von einer anderen Gruppe nach den Punkten gespielt werden kann, gibt dem Legen und Malen einen Zweck.",
+   "reduktion": "Es geht nur um gleich oder ungleich und um Päckchen aus zwei bis fünf Schlägen. Malzeichen, Ergebnisaufgaben und das Wort Multiplikation bleiben weg. Die Gesamtzahl ist ein Angebot für sichere Kinder.",
+   "methodik": "Erst klatschen alle gemeinsam, dann legen Paare, dann baut die Vierergruppe ein Stück, sodass jedes Kind am Ende ein eigenes Feld verantwortet. Ein Arbeitsblatt mit Bildern zum Einkreisen hätte den Klang und die Zeit nicht. Die ungleichen Folgen stehen mitten in der Stunde, weil die Regel am Gegenbeispiel sichtbar wird.",
+   "diff": "Alle klatschen, legen, vergleichen und spielen. Basis: Zweierpäckchen, langsames zweites Vorklatschen und Mitlegen. Erweitert: Dreier oder Vierer und vorher die Schlagzahl nennen. Wer beim Legen nach der ersten Folge eine Reihe ohne Lücken baut, hört beim nächsten Mal mit der Lehrkraft gemeinsam zu und legt mit.",
+   "schwierig": "Die Kastanien liegen in einer langen Reihe: beim Nachklatschen bei jeder Pause mit der Hand eine Lücke schieben. Viele Schläge gelten schon als Päckchen, auch ungleiche: die Magnetbilder untereinanderlegen und vergleichen. Die Klasse wird schneller: mit einem Stillezeichen stoppen und von der Lehrkraft den Takt vorgeben lassen."
+  }
  },
  "blaetter": []
 }

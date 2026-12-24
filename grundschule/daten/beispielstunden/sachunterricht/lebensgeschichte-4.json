@@ -144,8 +144,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeichnet zwei Spalten an die Tafel: „anders“ und „geblieben“.\nSagt: „Denk an dich als Baby. Du musst dich nicht erinnern, du darfst überlegen. Schreib nur, was du zeigen magst.“\nImpulse: „Körper? Können? Was du magst? Wie du denkst?“\nFragt am Ende: „Welches Anders kann man zurückdrehen wie das Haus? Welches nie?“",
-    "kinder": "Schreiben ins Heft, mindestens drei Dinge je Spalte.\nBeispiele: anders: Größe, Zähne, ich kann lesen; geblieben: Augenfarbe, Name.\nUnterstreichen, was sich nicht zurückdrehen lässt, etwa das Alter.\nWer fertig ist, ergänzt, was sich jedes Jahr wiederholt, etwa den Geburtstag.",
+    "lehrer": "Zeichnet drei Spalten an die Tafel: „anders“, „geblieben“ und „kommt wieder“.\nSagt: „Denk an dich als Baby. Du musst dich nicht erinnern, du darfst überlegen. Schreib nur, was du zeigen magst.“\nImpulse: „Körper? Können? Was du magst? Und was gibt es jedes Jahr von Neuem?“\nFragt am Ende: „Welches Anders kann man zurückdrehen wie beim Haus? Welches nie?“",
+    "kinder": "Schreiben ins Heft, mindestens drei Dinge bei anders und bei geblieben und eines bei kommt wieder.\nBeispiele: anders: Größe, Zähne, ich kann lesen; geblieben: Augenfarbe, Name; kommt wieder: Geburtstag, Sommer.\nUnterstreichen, was sich nicht zurückdrehen lässt, etwa das Alter.\nSagen: „Der Geburtstag kommt wieder, aber ich werde nie wieder fünf.“",
     "medien": [
      {
       "typ": "karten",
@@ -157,24 +157,24 @@
       "name": "Hefte"
      }
     ],
-    "kommentar": "Die Liste liefert das Material für die Prüfung. Der Vergleich mit dem umbaubaren Haus macht deutlich, dass die eigene Zeit nur in eine Richtung läuft.",
+    "kommentar": "Die Liste liefert das Material für die Prüfung. Neben dem wiederkehrenden Geburtstag wird deutlich, dass das eigene Leben trotzdem nur in eine Richtung läuft.",
     "auftrag": [
      "12 Minuten",
-     "Schreib auf, was anders ist und was geblieben ist.",
+     "Schreib auf, was anders ist, was geblieben ist und was wiederkommt.",
      "Jedes Kind für sich",
      "Impulswörter an der Tafel",
-     "Fertig, wenn in jeder Spalte drei Dinge stehen.",
+     "Fertig, wenn bei anders und geblieben drei Dinge stehen und bei kommt wieder eines.",
      "Unterstreichen, was nicht zurückgeht",
-     "Zwei-Spalten-Seite"
+     "Drei-Spalten-Seite"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt die Bildkarten „wächst“ und „bleibt“ aus, ordnet sechs Beispielkarten zu und schreibt zu jeder Seite ein eigenes Wort."
+      "t": "Legt die Bildkarten „wächst“ und „bleibt“ aus, ordnet die sechs Beispielkarten zu und schreibt zu jeder Seite ein eigenes Wort. „Kommt wieder“ sagt es mündlich."
      },
      {
       "n": "Erweitert",
-      "t": "Schreibt frei und ergänzt eine dritte Spalte „ist wiedergekommen“ mit Beispielen, die sich wiederholen."
+      "t": "Schreibt frei und erklärt an einem Beispiel, warum etwas wiederkommen kann, obwohl man selbst älter geworden ist."
      }
     ]
    },
@@ -247,7 +247,7 @@
     "soz": [
      "kl"
     ],
-    "ort": "im Schulhaus",
+    "ort": "an Stationen",
     "methoden": [
      "Vier Ecken"
     ],
@@ -279,8 +279,8 @@
      2,
      3
     ],
-    "lehrer": "Gibt den Stein an ein Kind: „Wer ihn hat, spricht. Danach antwortest du zuerst auf das Gehörte.“\nImpulse nur bei Stocken: „Was wäre, wenn sich alles an dir veränderte, aber jeden Tag ein bisschen?“ „Ändern sich auch deine Gedanken und Gefühle?“\nSchreibt Argumente und offene Fragen auf das Denkplakat, ohne eine Antwort zu küren.",
-    "kinder": "Beginnen mit „Ich stimme zu, weil …“ oder „Ich widerspreche, weil …“.\nNennen Gegenbeispiele aus der Gruppe.\nMelden sich auch für: „Ich bin noch unsicher, weil …“\nSehen, wie ihr Argument aufs Plakat kommt.",
+    "lehrer": "Gibt jedem Paar eine Minute: „Sagt euch leise euren stärksten Grund.“\nGibt den Stein an ein Kind: „Wer ihn hat, spricht. Danach antwortest du zuerst auf das Gehörte.“\nImpulse nur bei Stocken: „Was wäre, wenn sich alles an dir veränderte, aber jeden Tag ein bisschen?“ „Ändern sich auch deine Gedanken und Gefühle?“\nSchreibt Argumente und offene Fragen auf das Denkplakat, ohne eine Antwort zu küren.",
+    "kinder": "Flüstern dem Partnerkind ihren Grund zu.\nBeginnen mit „Ich stimme zu, weil …“ oder „Ich widerspreche, weil …“.\nNennen Gegenbeispiele aus der Gruppe.\nMelden sich auch für: „Ich bin noch unsicher, weil …“\nSehen, wie ihr Argument aufs Plakat kommt.",
     "medien": [
      {
       "typ": "frei",
@@ -371,7 +371,7 @@
    }
   ],
   "material": "24 Klemmbausteine gleicher Form (12 gelb, 12 rot), 1 Schachtel\n6 A3-Prüfblätter, 6 Sätze der Karten, 1 Redestein, 1 Plakat mit drei Feldern, 4 Ecken-Schilder\nHefte, Stifte",
-  "notizen": "Plan B\n– Gespräch stockt: eine Gegenbeispielkarte in die Mitte legen und fragen, ob sie zum Vorschlag passt.\n– Zeit knapp: Vier Ecken kürzen, gleich in den Kreis.\nErwartetes Ergebnis\n– Keine richtige Lösung. Gut ist: Jeder Vorschlag hat einen Fall, der ihn anzweifelt. Viele Kinder nennen den zusammenhängenden Lebenslauf.\n– Kein Körperteil wird als „ausgetauscht“ behauptet; Haare, Nägel und Milchzähne wachsen nach oder werden ersetzt.\nSensibel\n– Demenz, Unfall, Adoption und Namenswechsel können Kinder persönlich betreffen. Niemand muss von sich erzählen. Der Verlust von Erinnerungen wird sachlich und kurz besprochen; bei Trauer anschließend das Gespräch anbieten.",
+  "notizen": "Plan B\n– Gespräch stockt: eine Gegenbeispielkarte in die Mitte legen und fragen, ob sie zum Vorschlag passt.\n– Zeit knapp: Vier Ecken kürzen, gleich in den Kreis.\n– Nicht alle sprechen im Kreis: Das Flüstern zu Beginn gibt jedem Kind eine Stimme.\nErwartetes Ergebnis\n– Keine richtige Lösung. Gut ist: Jeder Vorschlag hat einen Fall, der ihn anzweifelt. Viele Kinder nennen den zusammenhängenden Lebenslauf.\n– Kein Körperteil wird als „ausgetauscht“ behauptet; Haare, Nägel und Milchzähne wachsen nach oder werden ersetzt.\nSensibel\n– Demenz, Unfall, Adoption und Namenswechsel können Kinder persönlich betreffen. Niemand muss von sich erzählen. Der Verlust von Erinnerungen wird sachlich und kurz besprochen; bei Trauer anschließend das Gespräch anbieten.",
   "sachanalyse": "Veränderung und Person\n– Obwohl wir uns verändern, bleiben wir dieselbe Person, und man kann fragen, was anders wird und was bleibt [[taenzer14 107]]\n– Manches wiederholt sich wie Tag, Nacht und Jahreszeiten, das Älterwerden dagegen nicht [[taenzer14 109, 122]]\n– Die Lebensgeschichte zeigt, dass Zeit nur vorwärts läuft [[taenzer14 110]]\n– Wachstum ist ein Merkmal aller Lebewesen [[taenzer14 109]]\nGemeinsam nachdenken\n– Woran man merkt, dass man noch man selbst ist, ist eine Frage zum gemeinsamen Nachdenken [[taenzer14 121, 126]]\n– Dazu passt die Frage, ob neben dem Körper auch Denken und Fühlen wachsen [[taenzer14 121, 126]]\nErinnern und Wissen\n– Vergangenes erschließt sich nur aus Spuren, das Bild bleibt unvollständig [[taenzer14 124]]\n– Was ein Kind versteht, hängt vor allem von Wissen und Erlebtem ab [[taenzer14 114]]",
   "lernvoraussetzungen": "Die Kinder schreiben Sätze mit Begründung, hören anderen zu und kennen Gesprächsregeln. Sie wissen, dass Menschen wachsen und älter werden. Philosophische Gespräche müssen nicht geübt sein.",
   "lv": {

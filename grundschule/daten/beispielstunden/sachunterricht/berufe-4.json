@@ -55,7 +55,7 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit drei Kästen und dem Anfang „Ohne …“",
+     "basis": "mit den drei Kästen und dem Anfang „Ohne …“",
      "erw": "mit einer Folge, die noch Menschen außerhalb des Ereignisses trifft"
     }
    },
@@ -115,7 +115,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Hängt den Wochenendplan an die Tafel und erzählt: „Amselbach ist ein ausgedachter Ort. Am Samstag ist viel los.“\nLiest die sechs Ereignisse vor.\nDann das Gedankenexperiment: „Ab heute arbeitet in Amselbach niemand mehr ohne Lohn. Was passiert am Wochenende?“\nSammelt Vermutungen an der Tafel und lässt sie stehen.\nKlärt die drei Wörter: Erwerbsarbeit (für Geld), Hausarbeit (für die eigene Familie, ohne Lohn), Ehrenamt (freiwillig für andere, ohne Lohn).",
+    "lehrer": "Hängt den Wochenendplan an die Tafel und erzählt: „Amselbach ist ein ausgedachter Ort. Am Samstag ist viel los.“\nLiest die sechs Ereignisse vor.\nDann das Gedankenexperiment: „Ab heute hilft in Amselbach niemand mehr freiwillig ohne Lohn. Was passiert am Wochenende?“\nSammelt Vermutungen an der Tafel und lässt sie stehen.\nKlärt die drei Wörter: Erwerbsarbeit (für Geld), Hausarbeit (für die eigene Familie, ohne Lohn), Ehrenamt (freiwillig für andere, ohne Lohn).",
     "kinder": "Lesen den Plan mit.\nVermuten: „Dann gibt es kein Training.“ „Die Feuerwehr kommt trotzdem, die ist doch bezahlt.“\nNennen zu jedem der drei Wörter ein eigenes Beispiel. Wer nichts von zu Hause erzählen mag, nimmt ein erfundenes.",
     "medien": [
      {
@@ -211,8 +211,8 @@
      2,
      3
     ],
-    "lehrer": "Verteilt das Blatt. Zeigt an der Tafel eine Kette mit drei Pfeilen am Beispiel „Ohne die Büchertausch-Helferin …“.\nHängt die Zahlenkarte dazu: 2022 hatten die freiwilligen Feuerwehren gut eine Million Mitglieder, die Berufsfeuerwehren knapp 36 000.\nHilft bei den großen Zahlen mit der Frage: „Wie viel ist 36 000 mal 10?“\nLässt die Paare vergleichen, bevor sie abschließen.",
-    "kinder": "Schreiben eine Folgenkette mit drei Schritten.\nRechnen den Unterschied: 1 000 000 minus 36 000 ist 964 000.\nÜberschlagen: 36 000 mal 10 ist 360 000, mal 28 ist etwa eine Million. Also ungefähr 28-mal so viele.\nVergleichen mit dem Partnerkind.",
+    "lehrer": "Verteilt das Blatt. Zeigt an der Tafel eine Kette mit drei Kästen am Beispiel „Ohne die Büchertausch-Helferin …“.\nHängt die Zahlenkarte dazu: 2022 hatten die freiwilligen Feuerwehren gut eine Million Mitglieder, die Berufsfeuerwehren knapp 36 000.\nHilft bei den großen Zahlen mit der Frage: „Wie viel ist 36 000 mal 10?“\nLässt die Paare vergleichen, bevor sie abschließen.",
+    "kinder": "Schreiben in die drei Kästen, was zuerst, dann und schließlich passiert.\nRechnen den Unterschied: 1 000 000 minus 36 000 ist 964 000.\nÜberschlagen: 36 000 mal 10 ist 360 000, mal 28 ist etwa eine Million. Also ungefähr 28-mal so viele.\nVergleichen mit dem Partnerkind.",
     "medien": [
      {
       "typ": "blatt",
@@ -263,8 +263,9 @@
     "kinder": "Gehen in eine Ecke und sagen sich dort leise einen Grund.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "4 Eckenschilder (A4)"
+      "typ": "karten",
+      "ref": "k9",
+      "name": "Eckenschilder"
      }
     ],
     "kommentar": "Die erste Meinung bekommt einen Ort und kann sich im Gespräch ändern."
@@ -383,9 +384,9 @@
     "kommentar": "Der Rückgriff auf die Vermutungen macht den Zuwachs sichtbar."
    }
   ],
-  "material": "4 Eckenschilder, 1 Redeball\n24 Karten A6, Buntstifte, Klebeband für die Wand\nListe von 2 bis 3 Gruppen aus dem eigenen Ort, die ohne Lohn arbeiten",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Vieles, worauf alle zählen, tun Menschen ohne Lohn.\n– Amselbach ist erfunden. So kann die Klasse Arbeit streichen und Folgen durchspielen, ohne über Familien zu urteilen.\n– Die Geldfrage bleibt offen. Die Lehrkraft gibt keine eigene Meinung vor.\nDifferenzierung\n– Basis: Merkfrage „Gibt es Lohn? Für wen?“, drei Schritte, Muster für die Karte.\n– Erweitert: Zweifelskarte Feuerwehr, vierte Folge, Mal-Vergleich, Antwort auf ein Gegenargument.\n– Alle sortieren, sprechen und schreiben eine Karte.\nSensibel\n– Niemand muss erzählen, wer zu Hause arbeitet oder Geld verdient. Hausarbeit gilt als richtige Arbeit.\nWenn die Zeit knapp wird\n– Vier Ecken entfallen. Die Dankeskarte wird in der nächsten Deutschstunde fertig.\nWer früher fertig ist\n– zeichnet für ein zweites Ereignis eine Folgenkette auf die Rückseite.",
-  "sachanalyse": "Ehrenamt\n– Ein Ehrenamt heißt, sich für eine Sache oder für andere Menschen einzusetzen, etwa im Verein, in sozialen Diensten oder in der Kirche [[hlehr]] [[lpslsa26 20]]\n– Lohn gibt es dafür nicht, manchmal werden aber Kosten erstattet [[hlehr]] [[lpslsa26 20]]\n– Meist ist es freiwillig, zur Wahlhilfe kann man aber auch verpflichtet werden [[hlehr]] [[lpslsa26 20]]\nAm Beispiel Feuerwehr\n– In freiwilligen Feuerwehren helfen Menschen, die eigentlich andere Berufe haben, meist unentgeltlich [[mffw]]\n– 2022 standen gut einer Million Mitgliedern freiwilliger Feuerwehren knapp 36 000 bei Berufsfeuerwehren gegenüber [[dfvst]]\n– Die Gemeinde stellt eine Feuerwehr und bezahlt das vor allem aus Steuern [[hlgem]]\nArbeit unterscheiden\n– Neben der Arbeit für Geld gibt es notwendige unbezahlte Arbeit in Haus und Familie und das Ehrenamt [[prsu13 36]]\n– Ob Arbeit bezahlt wird, ist nur ein Merkmal, auch Anforderungen und Belastung lassen sich vergleichen [[lpsth26 33]]\n– In Studien aus drei Ländern begründeten Kinder höhere Löhne eher mit Verantwortung und Erfahrung als mit Gerechtigkeit [[gafner18 181]]\n– Auch Arbeit ohne Lohn zählt und lässt sich nach Gerechtigkeit befragen [[lpsth26 33]] [[prsu13 36]]",
+  "material": "1 Redeball, Magnete\n24 Karten A6, Buntstifte, Klebeband für die Wand\nListe von 2 bis 3 Gruppen aus dem eigenen Ort, die ohne Lohn arbeiten",
+  "notizen": "Plan B\n– Zeit knapp: Vier Ecken weglassen. Die Dankeskarte wird in der nächsten Deutschstunde fertig.\n– Gibt es keine Gruppe aus dem Ort, schreiben die Kinder an Helfende der Schule.\nErwartete Ergebnisse\n– Ohne Freiwillige fallen Training, Café, Büchertausch und Aufsicht am See aus. Beim Brand fehlen Leute zum Löschen.\n– Aufgabe 2: ungefähr 964 000 mehr, ungefähr 28-mal so viele.\nOrganisation\n– Je Ereignis ein Umschlag mit fünf Karten.\n– Wer früher fertig ist, zeichnet für ein zweites Ereignis eine Folgenkette auf die Rückseite.\nSensibles\n– Niemand muss erzählen, wer zu Hause arbeitet oder Geld verdient. Hausarbeit gilt als richtige Arbeit.\n– Die Geldfrage bleibt offen, die Lehrkraft gibt keine eigene Meinung vor.",
+  "sachanalyse": "Ehrenamt\n– Ein Ehrenamt heißt, sich für eine Sache oder für andere Menschen einzusetzen, etwa im Verein, in sozialen Diensten oder in der Kirche [[hlehr]] [[lpslsa26 20]]\n– Lohn gibt es dafür nicht, manchmal werden aber Kosten erstattet [[hlehr]] [[lpslsa26 20]]\n– Meist ist es freiwillig, zur Wahlhilfe kann man aber auch verpflichtet werden [[hlehr]] [[lpslsa26 20]]\nAm Beispiel Feuerwehr\n– In freiwilligen Feuerwehren helfen Menschen, die eigentlich andere Berufe haben, meist unentgeltlich [[mffw]]\n– 2022 standen gut einer Million Mitgliedern freiwilliger Feuerwehren knapp 36 000 bei Berufsfeuerwehren gegenüber [[dfvst]]\n– Die Gemeinde stellt eine Feuerwehr und bezahlt das vor allem aus Steuern [[hlgem]]\nArbeit unterscheiden\n– Neben der Arbeit für Geld gibt es notwendige unbezahlte Arbeit in Haus und Familie und das Ehrenamt [[prsu13 36]]\n– Ob Arbeit bezahlt wird, ist nur ein Merkmal, auch Anforderungen und Belastung lassen sich vergleichen [[lpsth26 33]]\n– In Studien aus drei Ländern begründeten Kinder höhere Löhne eher mit Verantwortung und Erfahrung als mit Gerechtigkeit [[gafner18 181]]\n– Kinder unterscheiden Erwerbsarbeit für Geld von unbezahlter, aber notwendiger Haus- und Familienarbeit [[prsu13 36]]",
   "lernvoraussetzungen": "Die Kinder kennen bezahlte Berufe und Arbeit zu Hause. Sie können in Gruppen kurze Karten lesen, Zahlen bis zur Million lesen und eine Meinung mit „weil“ begründen.",
   "lv": {
    "vw": [
@@ -459,7 +460,7 @@
     "tage": 1
    },
    {
-    "t": "Eckenschilder schreiben und Platz für die Wand vorbereiten",
+    "t": "Eckenschilder drucken und Platz für die Wand vorbereiten",
     "tage": 0
    }
   ],
@@ -693,8 +694,92 @@
       "bild": ""
      }
     ]
+   },
+   {
+    "id": "k9",
+    "name": "Eckenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Geld dafür",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Kein Geld",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Kommt darauf an",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "Weiß noch nicht",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k10",
+    "name": "Reservekarte Gemeinde",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Die Gemeinde beschließt: Alle Helfer bekommen Lohn. Woher kommt das Geld? Was könnte dafür fehlen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wenn die Gemeinde zahlt",
+   "min": 8,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe die Reservekarte.\nErgänzt: „Die Gemeinde bezahlt ihre Aufgaben vor allem mit Geld aus Steuern, zum Beispiel Feuerwehr, Schulen und Straßen.“\nFragt: „Ändert das eure Meinung vom Sitzkreis? Warum oder warum nicht?“",
+   "kinder": "Überlegen in der Gruppe, zum Beispiel: „Dann braucht die Gemeinde mehr Geld.“ „Vielleicht bleibt ein Spielplatz alt.“ „Oder es helfen weniger Leute, weil kein Geld da ist.“\nSagen, ob sie bei ihrer Meinung bleiben, mit einem Grund.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k10",
+     "name": "Reservekarte Gemeinde"
+    }
+   ],
+   "kommentar": "Die Frage nach dem Geld bekommt eine zweite Seite: Jede Bezahlung muss jemand aufbringen. Lohnt sich, wenn das Gespräch sich im Ja und Nein festgefahren hat. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Die sechs Ereignisse eines Wochenendes stehen für viele Bereiche, in denen das Zusammenleben auf freiwilliger Arbeit ruht: Sport, Hilfe in Not, Geselligkeit, Kultur, Wahlen und Sicherheit am Wasser. Wer hier gelernt hat, hinter einem Angebot nach den Menschen zu fragen, kann das im eigenen Ort wiederholen.",
+   "gegenwart": "Viele Viertklässler sind in einem Verein oder kennen die Feuerwehr vom Fest im Ort. Dass Trainerin oder Gruppenleiter dafür oft keinen Lohn bekommen, ist ihnen dabei häufig nicht bewusst.",
+   "zukunft": "In wenigen Jahren können die Kinder selbst ein Ehrenamt übernehmen, etwa in der Jugendfeuerwehr oder als Helfer im Sport. Folgen über mehrere Schritte zu verfolgen und eine Streitfrage mit Gegenargument zu behandeln, wird in Geschichte, Politik und Ethik weiter gebraucht.",
+   "struktur": "Drei Arten von Arbeit unterscheiden sich nach zwei Fragen: Gibt es Lohn, und für wen wird gearbeitet? Freiwillige Arbeit trägt Angebote, auf die auch Menschen angewiesen sind, die sie nicht leisten. Lohn kostet wiederum Geld, das jemand aufbringen muss, und darin liegt der Streit um die Bezahlung.",
+   "zugang": "Ein erfundener Ort mit festem Wochenendplan erlaubt, etwas zu tun, was in Wirklichkeit nicht geht: eine ganze Art von Arbeit wegzunehmen. Das Umdrehen der Karten macht den Verlust sichtbar. Die Frage nach dem Geld trifft das Gerechtigkeitsempfinden der Kinder.",
+   "bildung": "Die Kinder erfahren, dass Gemeinschaft nicht von selbst funktioniert, sondern davon lebt, dass Menschen Zeit geben. Sie erfahren sich als jemanden, der darüber urteilen und selbst einmal etwas beitragen kann, ohne dass Helfen zur Pflicht erklärt wird.",
+   "reduktion": "Jede Tätigkeit auf den Karten ist eindeutig einer Art zugeordnet, nur die Feuerwehr wird als Zweifelsfall geöffnet. Aufwandsentschädigungen, Freiwilligendienste und Minijobs bleiben weg. Die Zahlen zur Feuerwehr sind gerundet, für den Vergleich der Größenordnung genügt das.",
+   "lernaufgabe": "„Streicht in Amselbach alle freiwillige Arbeit ohne Lohn und findet heraus, was stillsteht. Entscheidet dann: Sollte man fürs Helfen Geld bekommen?“ Der erste Teil liefert Befunde, auf die sich der zweite stützen muss.",
+   "methodik": "Erst sortieren die Gruppen, dann drehen sie um: Die Unterscheidung muss sitzen, bevor das Gedankenexperiment etwas zeigt. Die Streitfrage kommt nach den Folgen, weil ein Urteil ohne sie bloß Geschmack wäre. Ein Vortrag einer Ehrenamtlichen wäre lebendig, ließe aber nichts wegnehmen und vergleichen.",
+   "diff": "Alle sortieren, schreiben eine Folgenkette, sprechen oder hören im Kreis und schreiben eine Dankeskarte. Basis arbeitet mit der Merkfrage, den drei Kästen, dem Unterschied der Zahlen und dem Kartenmuster. Erweitert klärt den Zweifelsfall, rechnet das Vielfache und antwortet auf ein Gegenargument. Wer beim Sortieren jede Karte mit Geld oder ohne Geld sicher begründet, bekommt die Zweifelskarte.",
+   "schwierig": "Hausarbeit wird zum Ehrenamt, weil beide keinen Lohn bringen: fragen, für wen gearbeitet wird. Erstattetes Benzin gilt als Lohn: erklären, dass nur zurückkommt, was man ausgegeben hat. Im Gespräch stehen sich Ja und Nein gegenüber: nach Fällen fragen, in denen es darauf ankommt.",
+   "momente": "Beim Sortieren: Begründet das Kind mit Lohn und Empfänger oder mit „macht man gern“? Bei der Folgenkette: Ist der dritte Schritt eine Folge des zweiten? Im Gespräch: Greift es ein Argument eines anderen auf? Die Dankeskarte zeigt, ob es eine konkrete Folge für den eigenen Ort nennen kann."
+  }
  },
  "blaetter": [
   {
@@ -709,11 +794,36 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Folgenkette: Streiche einen Menschen ohne Lohn. „Ohne … passiert zuerst … Dann … Und schließlich …“",
-     "loesung": "Ohne die Trainerin gibt es kein Training. Dann kann die Mannschaft nicht spielen. Schließlich treffen sich die Kinder seltener.",
+     "anw": "Folgenkette: Streiche einen Menschen ohne Lohn. Was passiert dann?",
+     "loesung": "Zum Beispiel: Ohne Trainerin kein Training, dann kein Spiel, schließlich weniger Treffen.",
      "niveau": 0,
-     "z": 6,
+     "z": 0,
      "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Ohne …",
+       "Zuerst",
+       "Dann",
+       "Schließlich"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 30,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
     },
     {
      "typ": "aufgabe",
@@ -728,7 +838,7 @@
      "anw": "Sollte man fürs Helfen Geld bekommen? Ich meine …, weil … Jemand könnte dagegen sagen … Darauf antworte ich …",
      "loesung": "Beispiel: Ich meine, nur die Kosten sollte man zurückbekommen, weil man freiwillig hilft. Dagegen spricht, dass es viel Zeit kostet. Darauf antworte ich, dass Lohn daraus einen Beruf machen würde.",
      "niveau": 0,
-     "z": 7,
+     "z": 6,
      "lin": ""
     }
    ]

@@ -186,12 +186,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "8 Kisten oder Umschläge, je Klasse 1 Handspiegel"
+      "name": "8 Kisten oder Umschläge, je Gruppe 1 Handspiegel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fragezettel"
      },
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Ersatzdaten für den Notfall"
+      "name": "Ersatzdaten, falls nicht befragt werden kann"
      }
     ],
     "kommentar": "Echte Daten von anderen Kindern machen das Auswerten wichtig. Die Klassenzugehörigkeit steht auf der Kiste, nicht auf dem Zettel.",
@@ -231,8 +236,8 @@
      2,
      3
     ],
-    "lehrer": "Setzt die zwei Gruppen eines Jahrgangs zusammen, also 4 Teams zu je 6 Kindern.\nMacht an der Tafel einen Strich für einen Zettel vor.\nSagt: „Einer liest vor, alle stricheln. Dann malt jedes Kind das Diagramm.“\nTrägt nach 12 Minuten von jedem Team die häufigste Spalte und den kleinsten und größten Wert in eine Tafeltabelle ein.\nFragt: „Warum haben nicht alle in einer Klasse gleich viele verloren?“",
-    "kinder": "Lesen vor, stricheln, zählen und prüfen die Summe mit der Zahl der Zettel.\nMalen das Säulendiagramm.\nNennen häufigste Spalte, kleinsten und größten Wert.\nVergleichen die vier Jahrgänge: „Bei Klasse 3 mehr als bei Klasse 1.“",
+    "lehrer": "Setzt die zwei Gruppen eines Jahrgangs zusammen, also 4 Teams zu je 6 Kindern.\nLässt zuerst jedes Kind in Aufgabe 1 vermuten. Macht dann an der Tafel einen Strich für einen Zettel vor.\nSagt: „Einer liest vor, alle stricheln. Dann malt jedes Kind das Diagramm.“\nTrägt nach 12 Minuten von jedem Team die häufigste Spalte und den kleinsten und größten Wert in eine Tafeltabelle ein.\nFragt: „Warum haben nicht alle in einer Klasse gleich viele verloren?“",
+    "kinder": "Schreiben ihre Vermutung auf.\nLesen vor, stricheln, zählen und prüfen die Summe mit der Zahl der Zettel.\nMalen das Säulendiagramm.\nNennen häufigste Spalte, kleinsten und größten Wert.\nVergleichen die vier Jahrgänge: „Bei Klasse 3 mehr als bei Klasse 1.“",
     "medien": [
      {
       "typ": "blatt",
@@ -260,7 +265,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Rechnet die Summe nach und bearbeitet Aufgabe 4 mit drei Sternen."
+      "t": "Rechnet die Summe nach und bearbeitet die Aufgabe mit drei Sternen."
      }
     ]
    },
@@ -362,8 +367,8 @@
     "kommentar": "Die Grenzen der Daten gehören zum Ergebnis."
    }
   ],
-  "material": "8 Kisten oder Umschläge, beschriftet mit der Klasse\n4 Handspiegel, Buntstifte, Haftzettel\nTafel mit Tabelle: Klasse, häufigste Spalte, kleinster Wert, größter Wert",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Zähne wachsen nicht mit. Darum ersetzt ab etwa 6 Jahren nach und nach ein größeres Gebiss das Milchgebiss.\n– Die Umfrage ist Anlass zum Vergleichen, kein Beweis. Ein Diagramm zeigt Unterschiede, die Erklärung kommt aus Quellenwissen.\nSchutz der Kinder\n– Freiwillig, ohne Namen, niemand schaut anderen in den Mund. Auch in der eigenen Klasse wird nur ausgewertet, nicht verglichen.\nBeim Zählen\n– Nur ausgefallene Zähne zählen. Neue Backenzähne ganz hinten kommen dazu, ohne dass ein Milchzahn ausfällt.\nDifferenzierung\n– Basis: stricheln, ausmalen, Bild beschriften.\n– Erweitert: Vergleich der Jahrgänge, Grenzen der Umfrage, Platzhalter.\nMehr als 14 Kinder in einer Spalte\n– Am Rand ein zweites Kästchenband ergänzen. Das Raster reicht bis 14.\nFrühe Kinder\n– Die Erklärseite ausgestalten oder sie einem Partnerkind vorlesen und kürzen.\nWenn die Zeit knapp wird\n– Jedes Team wertet aus, das Diagramm zeichnet nur ein Kind groß. Erklärseite zu Hause beenden.",
+  "material": "8 Kisten oder Umschläge, beschriftet mit der Klasse\nJe Gruppe 1 Handspiegel (8 Stück), Buntstifte, Haftzettel\nTafel mit Tabelle: Klasse, häufigste Spalte, kleinster Wert, größter Wert\nDokumentenkamera",
+  "notizen": "Plan B\n– Kann nicht befragt werden, mit den Ersatzdaten arbeiten und sagen, dass sie erfunden sind.\n– Zeit knapp: je Team zeichnet nur ein Kind das Diagramm groß. Die Erklärseite wird zu Hause fertig.\n– Mehr als 16 Kinder in einer Spalte: ein zweites Kästchenband am Rand ergänzen.\nErwartetes Ergebnis\n– In höheren Klassen sind meist mehr Zähne ausgefallen, aber nicht bei allen gleich viele.\nSchutz der Kinder\n– Freiwillig, ohne Namen. Niemand schaut anderen in den Mund.\n– In der eigenen Klasse wird nur ausgezählt, niemand wird verglichen.\nBeim Zählen\n– Nur ausgefallene Milchzähne zählen. Neue Backenzähne ganz hinten kommen dazu, ohne dass ein Milchzahn ausfällt.",
   "sachanalyse": "Zahnwechsel\n– Ab etwa 6 Jahren beginnt der Zahnwechsel, weil Zähne nicht mitwachsen [[iqgeb]]\n– Die Wurzeln der Milchzähne lösen sich allmählich auf, sie fallen aus und die bleibenden Zähne rücken nach [[kzgeb]]\n– Milchzähne halten den bleibenden Zähnen den Platz frei [[kgmil]]\nZwei Gebisse\n– Das Milchgebiss besteht aus 20 Zähnen [[kzgeb]]\n– Zum bleibenden Gebiss gehören 32 Zähne mit den vier Weisheitszähnen, ohne sie 28 [[iqgeb]]\nTeile eines Zahns\n– Sichtbar ist die Krone, die Wurzel steckt im Kieferknochen [[iqzah]]\n– Zwischen Krone und Wurzel liegt der Zahnhals [[pdmil]]\nForschen am Gebiss\n– Zähne zählen mit dem Taschenspiegel und Milchzähne und bleibende Zähne in eine Tabelle eintragen, am besten zu zweit [[bzgm18 7]]",
   "lernvoraussetzungen": "Die Kinder kennen den Zahnwechsel aus eigener Erfahrung, führen Strichlisten, lesen einfache Säulendiagramme und schreiben zusammenhängende Sätze.",
   "lv": {
@@ -490,8 +495,63 @@
     "name": "Ersatzdaten, wenn nicht befragt werden kann",
     "art": "text",
     "text": "Diese Zahlen sind erfunden und dienen nur zum Üben. Den Kindern so sagen.\nVerlorene Milchzähne je Kind:\nKlasse 1: 0, 0, 0, 1, 2, 2, 3, 4, 4, 5, 6, 0\nKlasse 2: 3, 4, 5, 6, 6, 7, 8, 8, 8, 9, 2, 10\nKlasse 3: 6, 7, 8, 8, 9, 10, 10, 11, 11, 12, 5, 13\nKlasse 4: 8, 9, 10, 11, 12, 12, 12, 13, 14, 16, 7, 18"
+   },
+   {
+    "id": "k5",
+    "name": "Gebisskarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Welche Zähne sind neu?",
+      "r": "",
+      "bild": "bilder/sachunterricht/gebiss.svg"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welche Zähne sind neu?",
+   "min": 8,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe die Gebisskarte: „Links sind 20 Zähne, rechts 32. Zählt je Zahnart. Welche kommen neu dazu, und wo?“\nFragt: „Warum passen diese Zähne erst später in den Mund?“",
+   "kinder": "Zählen mit dem Finger: Schneidezähne 8 und 8, Eckzähne 4 und 4, Backenzähne 8 und 20.\nStellen fest: Neu sind 12 Backenzähne, vier davon sind Weisheitszähne.\nVermuten: „Der Kiefer muss erst wachsen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Gebisskarte"
+    }
+   ],
+   "kommentar": "Die Zahlen 20 und 32 vom Anfang werden nach Zahnarten zerlegt. Die Kinder sehen, dass nicht nur ausgetauscht wird, sondern Zähne hinzukommen. Lohnt sich, wenn die Erklärseiten früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Der Zahnwechsel ist eine der Veränderungen des Wachsens, die Kinder an sich selbst verfolgen können. An ihm lässt sich zeigen, dass Entwicklung einer Reihenfolge folgt und bei jedem in eigenem Tempo verläuft, was für das Wachsen und die Pubertät ebenso gilt.",
+   "gegenwart": "Viertklässler stecken mitten im Zahnwechsel: Manche haben gerade eine Lücke, andere warten lange oder sind fast fertig. Die Frage, ob das normal ist, beschäftigt sie, auch wenn sie selten gestellt wird.",
+   "zukunft": "Eine Erhebung zu planen, auszuzählen, darzustellen und ihre Grenzen zu nennen, wird in Mathematik und Sachunterricht weiter gebraucht. Die Unterschiede zwischen Gleichaltrigen bereiten auf das Thema Pubertät vor.",
+   "struktur": "Zähne wachsen nicht mit, der Körper aber wächst. Deshalb lösen sich die Wurzeln der Milchzähne auf und größere bleibende Zähne rücken nach, wobei die Milchzähne bis dahin den Platz halten. Die Daten zeigen das Wann, die Erklärung liefert das Warum.",
+   "zugang": "Die Zahlen 20 und 32 für denselben Menschen wirken wie ein Widerspruch. Die Befragung jüngerer und gleichaltriger Kinder macht daraus Daten aus der eigenen Schule, und die Erklärseite gibt ihnen einen Leser.",
+   "bildung": "Die Kinder erfahren, dass ihr Körper sich nach einer Ordnung verändert und dass Unterschiede im Tempo dazugehören. Sie erleben sich als Forschende, deren Ergebnis Jüngeren helfen kann, und lernen, mit Angaben anderer rücksichtsvoll umzugehen.",
+   "reduktion": "Gezählt wird nur, wie viele Milchzähne ausgefallen sind, in fünf Gruppen. Die Reihenfolge der einzelnen Zähne und ihr Alter beim Ausfall bleiben weg. Jahrgänge nebeneinander zu befragen ersetzt nicht, dieselben Kinder über Jahre zu beobachten, und das wird als Grenze benannt.",
+   "lernaufgabe": "„Findet an unserer Schule heraus, wie weit der Zahnwechsel in jedem Jahrgang ist, und erklärt den neuen Erstklässlern, warum Milchzähne ausfallen.“ Die Daten allein beantworten das Warum nicht, sodass nach dem Zählen eine Erklärung gebraucht wird.",
+   "methodik": "Vor dem Auszählen wird vermutet, damit das Diagramm etwas beantworten kann. Die Erklärung folgt nach den Daten und nicht davor, weil sonst nur Gewusstes bestätigt würde. Eine fertige Statistik aus dem Buch wäre genauer, die Kinder wüssten aber nicht, wo sie unsicher ist.",
+   "diff": "Alle befragen, stricheln, malen ein Diagramm und schreiben für die Erstklässler. Basis verteilt Zettel, füllt Kästchen und beschriftet das Bild. Erweitert prüft die Fragen, rechnet die Summe nach, vergleicht Jahrgänge und erklärt den Platzhalter. Stimmt bei einem Kind die Summe nicht mit den Zetteln, zählt ein Partnerkind mit.",
+   "schwierig": "Kinder wissen die Zahl ihrer ausgefallenen Zähne nicht: Schätzen erlauben und es als Grenze festhalten. Ein Kind vergleicht und spottet: sofort auf das eigene Tempo jedes Körpers verweisen. „Mehr Zähne verloren heißt besser“: fragen, ob das etwas ist, das man üben kann.",
+   "momente": "Beim Planen: Bemerkt das Kind, dass ein Name unnötig ist oder eine Frage unklar? Beim Diagramm: Stimmt die Kästchenzahl mit der Strichliste überein? Beim Prüfen der Aussage: Sagt es auch, was die Daten nicht zeigen? Die Erklärseite zeigt, ob es Ausfallen und Nachrücken verbindet."
+  }
  },
  "blaetter": [
   {
@@ -506,7 +566,15 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Unser Jahrgang ist Klasse … . Zählt aus: Wie viele Milchzähne haben die Kinder schon verloren?",
+     "anw": "Vor dem Zählen: Welche Spalte wird bei eurer Klasse am höchsten? Warum glaubt ihr das?",
+     "loesung": "Offene Vermutung mit Grund.",
+     "niveau": 1,
+     "z": 3,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Jahrgang ist Klasse … . Zählt aus. Prüft: Sind alle Anzahlen zusammen so viele wie die Zettel?",
      "loesung": "Die Anzahlen ergeben zusammen die Zahl der Zettel.",
      "niveau": 1,
      "z": 0,
@@ -551,6 +619,14 @@
      "kopfSp": true
     },
     {
+     "typ": "aufgabe",
+     "anw": "Schaut auf die Anzahlen: Welche Spalte ist am höchsten? Was ist der kleinste und der größte Wert?",
+     "loesung": "Hängt von euren Zetteln ab.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4"
+    },
+    {
      "typ": "umbruch"
     },
     {
@@ -571,6 +647,22 @@
        "5 bis 8",
        "9 bis 12",
        "13 bis 20"
+      ],
+      [
+       "16",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "15",
+       "",
+       "",
+       "",
+       "",
+       ""
       ],
       [
        "14",
@@ -685,23 +777,15 @@
        ""
       ]
      ],
-     "zl": 15,
+     "zl": 17,
      "sp": 6,
      "kopf": true,
-     "zh": 6,
+     "zh": 5,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "kopfSp": true
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Welche Spalte ist am höchsten? Was ist der kleinste und der größte Wert?",
-     "loesung": "Hängt von euren Zetteln ab.",
-     "niveau": 2,
-     "z": 2,
-     "lin": "4"
     },
     {
      "typ": "aufgabe",

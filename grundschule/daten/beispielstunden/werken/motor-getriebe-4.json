@@ -114,7 +114,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt den Karton so auf, dass die Kinder nur die Vorderseite mit dem Turner sehen. Die Kurbel hinten ist mit einem Tuch verdeckt.\nKurbelt wortlos, der Turner schlägt Purzelbäume. Dann halb so weit, dann zurück.\nFragt: „Was ist hinter der Figur? Zeigt es mit euren Händen.“\nDreht den Karton um und hebt das Tuch ab.",
+    "lehrer": "Stellt den Karton hochkant so auf, dass die Kinder nur die Vorderseite mit dem Turner sehen. Die Kurbel hinten ist mit einem Tuch verdeckt.\nKurbelt wortlos, der Turner schlägt Purzelbäume. Dann halb so weit, dann zurück.\nFragt: „Was ist hinter der Figur? Zeigt es mit euren Händen.“\nDreht den Karton um und hebt das Tuch ab.",
     "kinder": "Schauen, lachen und staunen.\nZeigen mit den Händen eine Drehbewegung, ein Rad oder eine Stange.\nSehen die Kurbel und rufen: „Die dreht an einem Stab!“",
     "medien": [
      {
@@ -122,7 +122,7 @@
       "name": "Vorführtheater mit Turner, 1 Tuch"
      }
     ],
-    "kommentar": "Die verdeckte Kurbel macht neugierig auf das Innenleben. Die Handbewegung zeigt Vorstellungen, für die noch die Wörter fehlen."
+    "kommentar": "Die verdeckte Kurbel macht neugierig auf das Innenleben. Die Handbewegung zeigt Vorstellungen, für die noch Wörter fehlen."
    },
    {
     "phase": "Wie ist es gebaut?",
@@ -156,7 +156,7 @@
       "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Fragen nach dem Weglassen begründen Lager und Sicherung. So hat jedes Bauteil eine Aufgabe."
+    "kommentar": "Die Fragen nach dem Weglassen begründen Lager und Sicherung. So bekommt jedes Bauteil eine Aufgabe, bevor gebaut wird."
    },
    {
     "phase": "Bauen: Stange und Kurbel",
@@ -171,7 +171,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Gibt je Team eine Kiste mit Karton, Rundholz, Korken, Griffstück und zwei Gummiringen.\nSagt: „Erst die Stange durch beide Löcher, dann je einen Gummiring von außen daneben, dann hinten den Korken mit Griff.“\nDrückt selbst die vorgebohrten Korken an, wenn die Kraft nicht reicht.\nFragt: „Bleibt die Stange an ihrem Platz, wenn du ziehst?“",
+    "lehrer": "Gibt je Team eine Kiste mit dem vorbereiteten Karton (hochkant, Löcher vorn und hinten), Rundholz, Korken, Griffstück und zwei Gummiringen.\nSagt: „Erst die Stange durch beide Löcher, dann je einen Gummiring von außen daneben, dann hinten den Korken mit Griff.“\nDrückt selbst die vorgebohrten Korken an, wenn die Kraft nicht reicht.\nFragt: „Bleibt die Stange an ihrem Platz, wenn du ziehst?“",
     "kinder": "Schieben die Stange durch die Löcher und rollen die Gummiringe auf.\nStecken den Korken auf die Stange und das Griffstück in das zweite Loch im Korken.\nDrehen leer und prüfen das Ziehen.",
     "medien": [
      {
@@ -218,7 +218,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Sagt: „Nehmt eine Vorlage oder malt eine eigene Figur auf Tonkarton, höchstens so groß wie eure Hand. Schneidet sie aus und klebt sie fest um die Stange.“\nZeigt: Figur aufrecht, wenn der Griff oben steht. Zwei Klebestreifen von hinten.\nSchnelle Teams malen ein Bühnenbild auf den Karton.",
+    "lehrer": "Sagt: „Nehmt eine Vorlage oder malt eine eigene Figur auf Tonkarton, höchstens so groß wie eure Hand. Schneidet sie aus und klebt sie fest um die Stange, nah am Karton. Ganz vorn bleibt ein kurzes Stück Stange frei.“\nZeigt: Figur aufrecht, wenn der Griff oben steht. Zwei Klebestreifen von hinten.\nSchnelle Teams malen ein Bühnenbild auf den Karton.",
     "kinder": "Malen und schneiden Turner, Fisch oder Eule aus.\nKleben die Figur vorne an die Stange, während das Partnerkind den Griff oben hält.\nMalen Himmel, Wiese oder Zirkuszelt.",
     "medien": [
      {
@@ -231,7 +231,7 @@
       "name": "Tonkarton, Scheren, Klebeband, Stifte"
      }
     ],
-    "kommentar": "Die Ausgangsstellung „Griff oben, Figur aufrecht“ verbindet später Hand und Figur.",
+    "kommentar": "Die Ausgangsstellung „Griff oben, Figur aufrecht“ verbindet später die Hand mit der Figur.",
     "auftrag": [
      "18 Minuten",
      "Gestaltet eure Figur und klebt sie fest.",
@@ -244,7 +244,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Schneidet eine Figur aus der Vorlage aus, klebt sie zum Versteifen auf Tonkarton und dann vorne an die Stange."
+      "t": "Schneidet eine Figur aus der Vorlage aus, klebt sie zum Versteifen auf Tonkarton und dann vorne an die Stange, nah am Karton."
      },
      {
       "n": "Erweitert",
@@ -321,7 +321,7 @@
       "name": "alle Theater"
      }
     ],
-    "kommentar": "Gruppen von vier lassen jedes Team reden, ohne lange zu warten.",
+    "kommentar": "In Vierergruppen redet jedes Team, ohne lange zu warten.",
     "auftrag": [
      "10 Minuten",
      "Führt euer Theater vor und sagt den Satz.",
@@ -373,8 +373,8 @@
     "kommentar": "Fehler werden als Teil des Bauens besprochen. Die Stange mit nur einem Loch sichert den Lagergedanken."
    }
   ],
-  "material": "Je Team (12 Teams): 1 Schuhkarton mit Deckel, 1 Rundholz 6 mm etwa 25 cm lang (für zwei Figuren 30 cm), 1 Korken mit zwei Bohrungen (Mitte und am Rand), 1 Stück Rundholz 5 cm als Griff, 2 Gummiringe, Tonkarton, Klebeband, Schere, Stifte\nLehrkraft: 1 fertiges Vorführtheater, 1 Tuch, Ersatzteile, Vorstecher (nur für die Lehrkraft)",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine Stange in zwei Löchern gibt die Drehung der Hand an die Figur weiter. Zwischen Hand und Figur gibt es keine Scheiben oder Zahnräder.\n– Beobachtungsanker: Griff oben bedeutet Figur aufrecht, Griff unten Figur auf dem Kopf.\nDifferenzierung\n– Basis: vorgestochener Karton, Figurenvorlage, Satzstreifen.\n– Erweitert: zwei Figuren, Begründung zum gleichzeitigen Turnen.\n– Alle bauen und führen vor.\nSicherheit\n– Löcher sticht nur die Lehrkraft vor der Stunde. Die Stange hat keine Spitze.\n– Nicht mit der Stange zeigen oder fechten.\nFrühe Kinder\n– Ein Bühnenbild gestalten oder einem anderen Team beim Festhalten helfen.\nWenn die Zeit knapp wird\n– Bühnenbild weglassen, in der Vorführung nur ein Satz pro Team.",
+  "material": "Je Team (12): 1 Schuhkarton, 1 Rundholz 6 mm (25 cm, für zwei Figuren 30 cm), 1 Korken mit Loch in der Mitte und am Rand, 1 Griffstück (Rundholz 5 cm), 2 Gummiringe, Tonkarton, Klebeband, Schere, Stifte; für die Reserve 1 zweiter Korken mit Loch am Rand, 1 Pappstreifen mit Fisch\nLehrkraft: Vorführtheater, Tuch, Ersatzteile, Vorstecher",
+  "notizen": "Plan B\n– Zeit knapp: Bühnenbild weglassen, in der Vorführung ein Satz je Team.\n– Korken sitzt locker: Klebeband um das Stangenende wickeln.\nErwartete Ergebnisse\n– Die Figur dreht sich so oft wie die Kurbel. Griff oben: Figur steht. Griff unten: Figur auf dem Kopf.\nSicherheit\n– Löcher und Korken bereitet nur die Lehrkraft vor. Die Stangenenden sind stumpf geschliffen.\n– Nicht mit der Stange zeigen oder fechten.\nOrganisation\n– Erweitert: erste Figur dicht am Karton, zweite ganz vorn und auf dem Kopf.",
   "sachanalyse": "Wie eine Drehung weitergegeben wird\n– Beim direkten Antrieb sitzt das Arbeitsteil direkt auf der antreibenden Welle und dreht sich genauso schnell [[lpwe10 25]]\n– Zum Modell einer Arbeitsmaschine gehört ein stabiles Gestell [[lpwe10 25]]\n– Eine Abtriebswelle muss gelagert werden, sie braucht also einen Platz, in dem sie sich drehen kann [[lpwe10 25]]\n– Am Schluss stehen Funktionsprobe und Verbesserungen [[lpwe10 25]]\n– Mit dem Baukasten lässt sich entdecken, wie aus Drehen ein Auf und Ab werden kann [[moeller18 168, 170]]\nWas Kinder mitbringen\n– Gesten und Zeichnungen helfen, wenn die Namen der Bauteile noch fehlen [[moeller18 159]]\n– Manche Kinder stellen Teile nur nebeneinander und überlegen nicht, wie die Bewegung weiterläuft [[moeller18 162]]\n– Beim Erklären mit den Händen fallen Lücken auf, die andere Kinder ergänzen können [[moeller18 169–170]]",
   "lernvoraussetzungen": "Die Kinder können mit der Schere schneiden und mit Klebeband kleben. Sie kennen Räder und Kurbeln von zu Hause, zum Beispiel vom Spielzeug. Kurze Sätze lesen sie.",
   "lv": {
@@ -438,15 +438,15 @@
     "tage": 14
    },
    {
-    "t": "Ein Vorführtheater bauen: Die Stange muss sich leicht drehen, der Korken fest auf der Stange sitzen und die Figur darf den Tisch nicht streifen.",
+    "t": "Ein Vorführtheater bauen: Die Stange dreht leicht, der Korken sitzt fest, die Figur streift den Tisch nicht",
     "tage": 7
    },
    {
-    "t": "Kartons mit zwei Löchern in etwa 12 cm Höhe gegenüber vorstechen, Deckel mit Klebeband schließen, Löcher etwas größer als das Rundholz",
+    "t": "Kartons hochkant auf eine lange schmale Seite stellen, in die beiden großen Flächen etwa 12 cm über dem Tisch gegenüber je ein Loch stechen, etwas größer als das Rundholz; Deckel festkleben",
     "tage": 3
    },
    {
-    "t": "Korken mit zwei Löchern bohren (Mitte eng für die Stange, am Rand für den Griff), Rundhölzer und Griffstücke ablängen, Enden schleifen",
+    "t": "Je Team 2 Korken bohren (einer mit Loch in der Mitte und am Rand, einer nur am Rand), Rundhölzer und Griffstücke ablängen, Enden schleifen",
     "tage": 2
    },
    {
@@ -567,7 +567,43 @@
    "Die Schülerinnen und Schüler können aus Karton, Rundholz und Korken so, dass die Stange nicht herausrutscht, ein Kurbeltheater bauen.",
    "Die Schülerinnen und Schüler können an der Funktionsprobe mit passender Änderung einen Fehler am Modell beheben.",
    "Die Schülerinnen und Schüler können bei der Vorführung in einer Satzkette beschreiben, wie sich die Figur mit der Kurbel bewegt."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Fisch springt",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden",
+    "Vormachen"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt jedem Team einen zweiten Korken mit Loch nah am Rand: „Steckt ihn vorn auf das freie Ende der Stange. Ein Kind hält einen Pappstreifen mit Fisch locker von oben darauf, das andere kurbelt. Was macht der Fisch?“\nFragt: „Die Stange dreht sich im Kreis. Warum geht der Fisch auf und ab?“",
+   "kinder": "Stecken den Korken auf, kurbeln langsam und halten den Streifen.\nSagen: „Der Fisch geht hoch und runter, weil der Korken nicht in der Mitte sitzt.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Team 1 Korken mit Loch am Rand, 1 Pappstreifen mit Fisch"
+    }
+   ],
+   "kommentar": "Aus derselben Drehung wird eine andere Bewegung. Lohnt sich für Teams, deren Theater schon läuft."
+  },
+  "dida": {
+   "exemplar": "Die Stange in zwei Löchern ist die einfachste Welle mit Lager. An ihr erleben die Kinder, dass eine Bewegung durch ein festes Teil an eine andere Stelle wandert, wie bei Drehorgel, Angelrolle oder Kurbelradio.",
+   "gegenwart": "Kurbeln kennen die Kinder von Spieluhr, Salatschleuder oder Sandspielzeug. Figurentheater und Puppenspiel mögen viele, und hier bauen sie das Innenleben selbst.",
+   "zukunft": "Lager, Welle und Funktionsprobe sind die Bauteile und Schritte, die bei Riemen und Zahnrädern wiederkommen. Wer hier nach einem Fehler gesucht und etwas geändert hat, kennt den Weg vom Versuch zur Verbesserung.",
+   "struktur": "Kurbel, Stange und Figur sind fest verbunden und drehen sich darum gemeinsam und gleich oft. Die Löcher halten die Stange an ihrem Ort und lassen sie drehen. Rutscht eine Verbindung, dreht sich die Hand, aber nicht die Figur.",
+   "zugang": "Der Turner bewegt sich, ohne dass man sieht warum. Die Kinder zeigen ihre Ideen mit den Händen, dann wird der Karton umgedreht. Der Wunsch, so etwas selbst zu haben, trägt das Bauen.",
+   "reduktion": "Ausgewählt ist die direkte Weitergabe ohne Zahnräder und Riemen. Reibung, Drehzahl und Übersetzung bleiben weg. Die Löcher heißen „Lager“, das ist auch in der Technik der Name für die Stelle, in der sich eine Welle dreht.",
+   "methodik": "Erst wird ein fertiges Modell untersucht, dann gebaut. Ohne Muster wüssten die meisten nicht, wozu die Ringe und das zweite Loch dienen. Gearbeitet wird zu zweit, weil eine Hand halten und eine stecken muss.",
+   "diff": "Alle bauen, prüfen und führen vor. Die Basis hat vorgestochenen Karton, Figurenvorlage und Satzstreifen. Die Erweiterung setzt zwei Figuren auf eine längere Stange und begründet ihr gemeinsames Turnen. Entschieden wird nach der Kurbel: Wer sie allein fertig hat, darf die zweite Figur.",
+   "schwierig": "Die Figur bleibt stehen, während die Stange dreht: Klebeband fest um die Stange wickeln. Die Stange rutscht heraus: Gummiring näher ans Loch rollen. Der Korken dreht leer: Loch war zu weit, Band um das Stangenende kleben."
+  }
  },
  "blaetter": []
 }

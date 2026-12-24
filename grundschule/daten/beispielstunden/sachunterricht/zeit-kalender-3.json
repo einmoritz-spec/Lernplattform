@@ -399,7 +399,7 @@
    }
   ],
   "material": "Je Vierergruppe: 1 Stab (etwa 30 cm, Korken auf der Spitze) in einer mit Sand gefüllten Flasche, 1 Maßband (3 m), 1 Taschenlampe, 1 Teller, 1 Holzstäbchen mit Knete, 1 Stein, Kreide\nJe Paar: 1 Pappteller, Knete, 1 Trinkhalm, 1 Beschwerstein\nFür die Lehrkraft: helle Lampe, Uhr",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Der Schatten wandert, weil sich die Erde dreht. Weil das regelmäßig geschieht, kann man daraus eine Uhr machen.\n– Um 8, 9 und 10 Uhr wird vor der Stunde in kurzen Gängen markiert, die 11-Uhr-Markierung liegt in der Stunde.\n– Der Schatten ist mittags am kürzesten. Mittag nach der Sonne liegt nicht genau bei 12 Uhr, bei Sommerzeit erst nach 13 Uhr.\nDifferenzierung\n– Basis: Spitze markieren, Uhrzeitkarten ordnen, zeigen statt begründen.\n– Erweitert: messen, Unterschiede ausrechnen, Schatten voraussagen und begründen.\nSicherheit\n– Nie direkt in die Sonne schauen, auch nicht mit Sonnenbrille. Stäbe mit Korken versehen, niemand läuft mit dem Stab.\nPlan B bei Wolken\n– Die Messung auf einen sonnigen Tag verschieben und in der Stunde nur das Lampenmodell und den Bau machen.\nAm nächsten Tag\n– Teller an dieselbe Stelle legen, Pfeil gleich ausrichten, und die Uhrzeit nur am Schatten ablesen.\nWenn die Zeit knapp wird\n– Die Karten zu alten Uhren nur zeigen.",
+  "notizen": "Plan B\n– Bei Wolken die Messung auf einen sonnigen Tag verschieben und in der Stunde Lampenmodell, Bau und Uhrenkarten machen.\n– Im Winterhalbjahr steht die Sonne um 8 Uhr sehr tief oder ist noch nicht da; dann erst ab 9 Uhr messen.\nErwartete Ergebnisse\n– Bis Mittag wird der Schatten kürzer und dreht sich. Am kürzesten ist er mittags, bei Sommerzeit erst gegen 13 Uhr.\nSicherheit\n– Nie direkt in die Sonne schauen, auch nicht mit Sonnenbrille. Stäbe mit Korken versehen, niemand läuft mit dem Stab.\nOrganisation\n– Am nächsten Tag die Teller an dieselbe Stelle legen, Pfeil gleich ausrichten, die Zeit nur am Schatten ablesen.\n– Wird die Zeit knapp, die Karten zu alten Uhren nur zeigen.",
   "sachanalyse": "Der Schatten als Zeiger\n– Bei der Sonnenuhr wandert der Schatten eines Stabes im Lauf des Tages weiter [[taenzer14 139]]\n– Beim Beobachten stellt man einen Stab senkrecht auf und markiert jede Stunde die Spitze des Schattens [[taenzer14 148]]\n– Nie direkt in die Sonne schauen, auch nicht mit Sonnenbrille oder Fernglas [[taenzer14 148]]\n– Die Erde dreht sich um sich selbst, wir spüren das nicht, darum scheint die Sonne zu wandern [[taenzer14 164]]\nEine Uhr mit Grenzen\n– Die ersten Uhren waren Sonnenuhren, Wasseruhren gingen auch ohne Sonnenschein [[ptbsek]]\n– Im alten Rom waren die Stunden im Sommer länger als im Winter [[taenzer14 139]]\n– Erst als der Stab parallel zur Erdachse stand, zeigte der Schatten das ganze Jahr gleich an [[taenzer14 139]]\n– Zu Sommeranfang scheint die Sonne bei uns rund 16 Stunden, zu Winteranfang nur rund 8 [[taenzer14 165]]\n– Sand verdunstet nicht und läuft nicht über, man dreht die Sanduhr einfach um [[taenzer14 140]]",
   "lernvoraussetzungen": "Die Kinder kennen die Uhr und die vollen Stunden, haben Schatten beobachtet und können mit dem Maßband in Zentimetern messen. Die Drehung der Erde ist für viele neu oder nur gehört.",
   "lv": {
@@ -466,7 +466,7 @@
   ],
   "vorher": [
    {
-    "t": "Wetterbericht ansehen und Ausweichtag festlegen",
+    "t": "Termin zwischen März und September wählen und Wetterbericht ansehen; Ausweichtag festlegen",
     "tage": 3
    },
    {
@@ -578,7 +578,46 @@
     "art": "text",
     "text": "Der Schatten zeigt die Zeit\n\nMorgen: Schatten lang, zeigt nach Westen.\nBis Mittag: Der Schatten wird kürzer und dreht sich.\nMittag: am kürzesten, zeigt nach Norden.\nAm Nachmittag: wird wieder länger, zeigt nach Osten.\n\nWarum? Die Erde dreht sich. Deshalb sieht es so aus, als wandere die Sonne.\n\nDie Sonnenuhr versagt: bei Wolken, in der Nacht, wenn man sie verschiebt oder dreht. Unsere Striche passen nach einigen Wochen nicht mehr genau."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Lampe steht still",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Bisher ist die Lampe gewandert. In Wirklichkeit steht die Sonne still und die Erde dreht sich. Lasst die Lampe liegen und dreht nur den Teller mit dem Stab langsam im Kreis.“\nFragt: „Was macht der Schatten auf dem Teller? Was ist der Teller in unserem Modell?“",
+   "kinder": "Halten die Lampe fest und drehen den Teller.\nSehen, dass der Schatten auf dem Teller wandert, und erklären: „Der Teller ist die Erde. Sie dreht sich, darum wandert der Schatten.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe Taschenlampe, Teller mit Stab"
+    }
+   ],
+   "kommentar": "Die Kinder erzeugen dasselbe Schattenbild mit umgekehrter Bewegung und kommen so vom Augenschein zur Erklärung. Lohnt sich, wenn die Gruppen die Karten zu alten Uhren schnell bearbeiten."
+  },
+  "dida": {
+   "exemplar": "Der Schattenstab steht für alle Zeitmessgeräte: Ein gleichmäßiger Vorgang wird sichtbar gemacht und in Abschnitte geteilt. Was die Kinder hier selbst bauen, erklärt auch, wozu Wasser, Sand oder ein Pendel in anderen Uhren dienen.",
+   "gegenwart": "Drittklässler sehen ihren Schatten auf dem Schulhof morgens lang und mittags kurz, ohne es zu deuten. Uhren lesen sie auf Handy und Armbanduhr ab und fragen selten, woher die Stunde kommt.",
+   "zukunft": "Das Modell mit Lampe und Drehung trägt später Tag und Nacht, Jahreszeiten und Himmelsrichtungen. Die Messreihe ist ein erstes Vorbild dafür, aus eigenen Daten eine Regel zu gewinnen.",
+   "struktur": "Die Erde dreht sich gleichmäßig, dadurch ändert sich der Stand der Sonne am Himmel, und davon hängen Richtung und Länge des Schattens ab. Weil sich diese Kette täglich wiederholt, lässt sich aus dem Schatten auf die Zeit schließen. Eine Uhr ist also eine Verabredung über diese Ablesung.",
+   "zugang": "Die am Morgen gezogenen Striche zeigen eine Veränderung, die niemand gemacht hat. Die Kinder legen einen Stein dorthin, wo sie die nächste Spitze erwarten, und warten gespannt auf die Prüfung.",
+   "reduktion": "Betrachtet werden nur einige Stunden an einem Tag. Die schräge Erdachse, die Jahreszeiten und die Abweichung zwischen Sonnenzeit und Uhr werden nur als Grenze benannt. Dass die Sonne „wandert“, darf gesagt werden, solange am Ende die Drehung der Erde als Grund steht.",
+   "bildung": "Die Kinder erfahren, dass hinter der Uhrzeit ein Vorgang der Natur steht und dass Menschen daraus ein Gerät erfunden haben. Sie erleben, dass sie selbst eine Voraussage machen und mit Messen prüfen können.",
+   "lernaufgabe": "„Baut eine Uhr ohne Zeiger und findet heraus, warum sie die Zeit zeigt und wann nicht.“ Die Aufgabe verbindet Bauen, Voraussagen und Erklären; ohne die Messwerte bleibt die Uhr ein Teller mit Halm.",
+   "methodik": "Draußen zuerst zu schauen gibt dem Lampenmodell eine echte Frage. Das Modell folgt, weil man an ihm in Minuten sieht, was draußen Stunden dauert. Der Bau steht vor der 11-Uhr-Messung, damit die eigene Uhr sofort an der Sonne erprobt wird; eine fertige Uhr zum Anschauen würde das nicht leisten.",
+   "diff": "Alle bauen, messen und erklären. Basis markiert die Spitze, ordnet Uhrzeitkarten und zeigt am Modell, wohin der Schatten fällt. Erweitert berechnet Unterschiede zwischen den Längen und begründet jede Voraussage. Die Lehrkraft entscheidet beim Lampenmodell: Wer nur beschreibt, was schon da ist, bekommt die Frage nach dem nächsten Schritt.",
+   "schwierig": "Kinder meinen, die Sonne fliege um die Erde: beim Selbstdrehen vor der Lampe fragen, wer sich bewegt hat. Der Teller wird verschoben und die Striche passen nicht: Pfeil und Stein zeigen lassen und den Teller zurücklegen. Beim Messen beginnt das Maßband nicht am Stabfuß: Nullstrich gemeinsam anlegen.",
+   "momente": "Beim Stein zeigt sich, ob die Voraussage die Drehrichtung und die Länge berücksichtigt. Am Lampenmodell wird sichtbar, ob ein Kind Höhe der Lampe und Schattenlänge verbindet. In der Schreibphase erkennt man, ob es die Erde oder die Sonne als Ursache nennt."
+  }
  },
  "blaetter": [
   {
@@ -587,7 +626,7 @@
    "s": {
     "titel": "Mein Schattentagebuch",
     "groesse": 13,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -635,26 +674,30 @@
      "typ": "aufgabe",
      "anw": "Was hat der Schatten von 8 bis 11 Uhr gemacht?",
      "loesung": "Er ist kürzer geworden und hat sich gedreht.",
-     "z": 2
+     "z": 2,
+     "lin": "3"
     },
     {
      "typ": "aufgabe",
      "anw": "Wo liegt die Schattenspitze um 12 Uhr? Sage es voraus.",
      "loesung": "Weiter in dieselbe Richtung gedreht und noch etwas kürzer als um 11 Uhr.",
-     "z": 2
+     "z": 2,
+     "lin": "3"
     },
     {
      "typ": "aufgabe",
      "anw": "Warum wandert der Schatten?",
      "loesung": "Die Erde dreht sich. Deshalb sieht es so aus, als wandere die Sonne, und der Schatten wandert mit.",
      "niveau": 3,
-     "z": 3
+     "z": 3,
+     "lin": "3"
     },
     {
      "typ": "aufgabe",
      "anw": "Wann zeigt deine Sonnenuhr nichts an?",
      "loesung": "Bei Wolken und in der Nacht.",
-     "z": 2
+     "z": 2,
+     "lin": "3"
     }
    ]
   }

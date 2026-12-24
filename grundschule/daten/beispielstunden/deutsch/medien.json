@@ -18,18 +18,18 @@
     "t": "relevante Metadaten (Autor/Autorin, Entstehungszeitraum) identifizieren"
    }
   },
-  "grobziel2": "Aussagen mit Textstellen belegen",
+  "grobziel2": "Informationen in Treffertexten finden und mit Textstellen belegen",
   "grobMeta2": {
    "th": [
     "methode"
    ],
    "kb": "Lesen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "Aussagen mit Textstellen belegen"
+    "id": "th26-d-15",
+    "t": "Informationen finden und diese mit Textstellen belegen"
    }
   },
-  "kinderziel": "Heute finden wir heraus, welchem Treffer aus dem Internet wir glauben können.",
+  "kinderziel": "Heute prüfen wir, welchem Treffer aus dem Internet wir glauben können.",
   "zieleMeta": [
    {
     "teile": {
@@ -122,7 +122,7 @@
   "phasen": [
    {
     "phase": "Einstieg",
-    "min": 12,
+    "min": 10,
     "soz": [
      "kl"
     ],
@@ -134,16 +134,22 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt nur Treffer C groß und wartet.\nFragt: „Was machst du, wenn so eine Nachricht ankommt?“\nFragt nach: „Woher weißt du, ob das stimmt?“ und sammelt die Ideen an der Tafel.\nStellt die Frage der Stunde: Welchem Treffer können wir glauben?",
-    "kinder": "Lesen die Nachricht.\nReagieren, zum Beispiel: „Ich erzähle es meiner Freundin“ oder „Das glaube ich nicht.“\nNennen Ideen zum Prüfen: nachsehen, jemanden fragen.\nBerichten, wie sie selbst schon etwas gesucht haben.",
+    "lehrer": "Zeigt nur die große Karte mit Treffer C und wartet.\nFragt: „Was machst du, wenn so eine Nachricht ankommt?“\nFragt nach: „Woher weißt du, ob das stimmt?“ und sammelt die Ideen an der Tafel.\nNennt die Frage der Stunde: „Wann öffnet das Freibad wirklich, und welchem Treffer glauben wir?“",
+    "kinder": "Lesen die Nachricht still.\nReagieren, zum Beispiel: „Ich sage es meiner Freundin“ oder „Das glaube ich nicht.“\nNennen Ideen zum Prüfen: nachsehen, wer es geschrieben hat, jemanden fragen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Treffer C vergrößert an der Dokumentenkamera"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Treffer C groß"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      },
      {
       "typ": "frei",
-      "name": "Tafel"
+      "name": "Dokumentenkamera oder Magnete"
      }
     ],
     "kommentar": "Die aufgeregte Nachricht fordert zu einer Reaktion heraus. An den spontanen Antworten wird sichtbar, ob schon geprüft wird, bevor etwas weitergegeben wird.",
@@ -151,7 +157,7 @@
    },
    {
     "phase": "Erarbeitung",
-    "min": 28,
+    "min": 30,
     "soz": [
      "pa",
      "kl"
@@ -166,8 +172,8 @@
      2,
      3
     ],
-    "lehrer": "Teilt die vier Treffer und den Treffer-Check aus. Erklärt, dass alle Treffer erfunden sind.\nKlärt die drei Prüffragen: „Wer hat es gemacht? Ist es neu genug? Ist es Werbung?“\nGeht herum und fragt: „Wo im Treffer steht das?“\nFragt Paare, die A wählen, weil er oben steht: „Beantwortet A eure Frage überhaupt?“\nBespricht zum Schluss die Tabelle und lässt jede Zeile am Treffer zeigen.",
-    "kinder": "Lesen die Treffer und markieren „Von“ und „Stand“.\nFüllen die Tabelle zu zweit aus.\nWählen einen Treffer und begründen schriftlich, meist D.\nErklären, warum B und D verschiedene Tage nennen.\nZeigen beim Besprechen die Belegstellen.",
+    "lehrer": "Teilt Blatt „Wann öffnet das Freibad?“ aus und sagt: „Alle Treffer sind erfunden, damit wir üben können.“\nLässt erst jedes Kind allein lesen und den Buchstaben seiner ersten Wahl klein auf den Blattrand schreiben.\nHängt die drei Prüffragen an und teilt den Treffer-Check aus: „Prüft jetzt zu zweit. Zu jeder Antwort zeigt ihr die Stelle im Treffer.“\nGeht herum und fragt: „Wo steht das?“ Fragt Paare, die A wählen: „Beantwortet A eure Frage überhaupt?“\nBespricht zum Schluss die Tabelle. Jede Zeile wird am Treffer gezeigt.",
+    "kinder": "Lesen allein und legen sich auf einen ersten Treffer fest.\nMarkieren zu zweit „Von“ und „Stand“ und füllen die Tabelle aus.\nBegründen schriftlich, welchem Treffer sie jetzt glauben.\nPrüfen, ob sich ihre erste Wahl geändert hat, und sagen warum.\nZeigen beim Besprechen die Belegstellen.",
     "medien": [
      {
       "typ": "blatt",
@@ -178,21 +184,41 @@
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüffragen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wörter zum Nachschauen"
+     },
+     {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
      }
     ],
-    "kommentar": "Jeder Treffer hat eine andere Eigenschaft: Werbung, veraltet, ohne Absender, verlässlich. Weil A ganz oben steht, wird der typische Fehler besprechbar, den ersten Treffer ungeprüft zu übernehmen.",
+    "kommentar": "Die erste Wahl allein macht jedem Kind sichtbar, wovon es sich zuerst leiten lässt. Jeder Treffer hat eine andere Schwäche, sodass Werbung, Alter und fehlender Absender einzeln besprochen werden können.",
     "kommentarAp": "Zu zweit muss niemand allein entscheiden. Schnelle Paare haben mit den Sternaufgaben eine echte Denkaufgabe.",
     "auftrag": [
-     "22 Minuten",
+     "24 Minuten",
      "Prüft die vier Treffer und entscheidet euch.",
-     "Zu zweit",
+     "Erst allein, dann zu zweit",
      "Die drei Prüffragen an der Tafel, Satzmuster „Ich glaube Treffer …, weil …“",
      "Fertig, wenn die Tabelle voll ist und eure Begründung steht.",
      "Vergleicht mit dem Paar hinter euch und zeigt die Stellen.",
      "Blätter „Wann öffnet das Freibad?“ und „Der Treffer-Check“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vergleicht zuerst nur B und D, markiert „Von“ und „Stand“ und bearbeitet Aufgabe 1 und 2 mit dem Satzmuster „Ich glaube Treffer …, weil er von … ist und …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft alle vier Treffer, erklärt in Aufgabe 3 den Widerspruch zwischen B und D und begründet in Aufgabe 4 den Umgang mit der weitergeleiteten Nachricht."
+     }
     ]
    },
    {
@@ -206,10 +232,16 @@
      "Bewegungspause"
     ],
     "tz": [],
-    "lehrer": "Liest Merkmale vor: „Von unbekannt“, „Stand von gestern“, „Jetzt kaufen“.\nSagt: „Daumen hoch und aufstehen, wenn du vertraust. In die Hocke, wenn du erst prüfst.“",
-    "kinder": "Stehen auf oder gehen in die Hocke.\nNennen kurz, warum.",
-    "medien": [],
-    "kommentar": "Die Pause wiederholt die Prüfmerkmale in Bewegung.",
+    "lehrer": "Liest die Merkmale von der Karte „Merkmale für die Pause“ einzeln vor.\nSagt: „Gutes Zeichen: aufstehen und strecken. Erst prüfen: in die Hocke.“\nFragt nach jedem Satz ein Kind: „Warum?“",
+    "kinder": "Stehen auf oder gehen in die Hocke.\nBegründen kurz, zum Beispiel: „Neu ist es, aber der Laden will verkaufen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Merkmale für die Pause"
+     }
+    ],
+    "kommentar": "Die Merkmale kommen einzeln und in neuer Mischung. Am letzten Beispiel zeigt sich, dass ein neues Datum allein nicht reicht.",
     "kommentarAp": "Kurzer Wechsel nach langem Lesen, ohne Ausscheiden."
    },
    {
@@ -227,17 +259,22 @@
      3,
      4
     ],
-    "lehrer": "Erklärt: „Jetzt stellt ihr ein anderes Paar auf die Probe.“ Betont das Wort ÜBUNG und dass nichts verschickt wird.\nZeigt ein Beispiel für eine Schwachstelle: ein Stand von vor drei Jahren.\nSammelt nach zwölf Minuten die Blätter ein und gibt sie an ein anderes Paar.\nHört bei den Prüfgesprächen zu und fragt: „Woran habt ihr das gemerkt?“",
-    "kinder": "Erfinden zu zweit einen Treffer zum Schulfest mit genau einer Schwachstelle.\nPrüfen den Treffer eines anderen Paares mit den drei Fragen.\nSchreiben die Schwachstelle und einen Weg zum Nachprüfen auf.\nGeben Rückmeldung: „Die Schwachstelle in eurem Treffer ist … Gemerkt haben wir es an …“",
+    "lehrer": "Erklärt: „Jetzt stellt ihr ein anderes Paar auf die Probe.“ Zeigt auf das Wort ÜBUNG und sagt, dass nichts verschickt wird.\nSchreibt an: „Heute ist der 2. Mai 2027.“\nZeigt ein Beispiel für eine Schwachstelle: „Stand: Mai 2023“.\nSagt: „Alles andere an eurem Treffer soll in Ordnung sein.“\nSammelt nach zwölf Minuten die Blätter ein und gibt sie an ein anderes Paar.\nHört bei den Prüfgesprächen zu und fragt: „Woran habt ihr das gemerkt?“",
+    "kinder": "Erfinden zu zweit einen Treffer zum Schulfest mit genau einer Schwachstelle.\nPrüfen den Treffer eines anderen Paares mit den drei Fragen.\nSchreiben die Schwachstelle und, wer Sternaufgaben schafft, einen Weg zum Nachprüfen auf.\nSagen dem ersten Paar: „Die Schwachstelle ist … Gemerkt haben wir es an …“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b3"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüffragen"
+     },
+     {
       "typ": "werkz",
       "ref": "laut",
-      "name": "Lautstärke-Ampel"
+      "name": "Lautstärke-Anzeige"
      }
     ],
     "kommentar": "Wer selbst eine Schwachstelle einbaut, muss wissen, woran man sie bemerkt. Die Regel „genau eine“ hält die Aufgabe prüfbar. Die Kennzeichnung als Übung sorgt dafür, dass keine falsche Meldung in Umlauf kommt.",
@@ -250,6 +287,16 @@
      "Fertig, wenn die Schwachstelle gefunden und begründet ist.",
      "Das erste Paar sagt, ob ihr richtig liegt.",
      "Blatt „Unser Übungs-Treffer“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt die Schwachstelle von einem der drei Prüfstreifen aus und füllt die vier Felder in kurzen Sätzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Versteckt die Schwachstelle so, dass man den Text genau lesen muss, und schlagt zum geprüften Treffer eine sichere zweite Quelle vor."
+     }
     ]
    },
    {
@@ -267,16 +314,22 @@
      2,
      4
     ],
-    "lehrer": "Lässt drei Paare ihren Treffer zeigen, die anderen nennen die Schwachstelle.\nFragt: „Welche Fragen stellst du ab heute, bevor du etwas glaubst?“\nEntwickelt daraus die Prüfkarte der Klasse: Wer? Wann? Werbung? Gibt es eine zweite Quelle?\nSagt klar: Keine Namen, Adressen oder Fotos von dir auf unbekannten Seiten eintragen.",
-    "kinder": "Stellen ihre Treffer vor.\nNennen die Schwachstelle und die Belegstelle.\nFormulieren die Prüffragen in eigenen Worten.\nSchreiben die Prüfkarte ins Heft.",
+    "lehrer": "Lässt drei Paare ihren Treffer vorlesen, die anderen nennen die Schwachstelle und die Stelle.\nFragt: „Welche Fragen stellst du ab heute, bevor du etwas glaubst?“\nHängt die vier Prüfstreifen zur Prüfkarte zusammen und fragt: „Wozu brauchen wir die zweite Quelle noch, wenn alles in Ordnung aussieht?“\nSagt klar: „Tragt auf unbekannten Seiten keinen Namen, keine Adresse und kein Foto von euch ein.“",
+    "kinder": "Lesen ihre Treffer vor.\nNennen die Schwachstelle und die Belegstelle.\nSagen die Prüffragen in eigenen Worten und vermuten: „Auch das Rathaus kann sich vertippen.“\nSchreiben die vier Fragen als Prüfkarte ins Heft.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b3"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild Prüfkarte"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfstreifen für die Prüfkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Aus den Beispielen wird eine übertragbare Frageliste. Die zweite Quelle ergänzt die drei Fragen, denn auch ein neuer Treffer ohne Werbung kann sich irren.",
@@ -296,26 +349,22 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt noch einmal Treffer C und fragt: „Was machst du jetzt?“\nLässt mit dem Daumen einschätzen: „Ich kann begründen, welchem Treffer ich glaube.“\nFragt: „Wo kannst du das zu Hause brauchen?“",
-    "kinder": "Antworten in einem Satz, zum Beispiel: „Ich schicke es nicht weiter und prüfe erst.“\nSchätzen sich mit dem Daumen ein.\nNennen Beispiele aus ihrem Alltag.",
+    "lehrer": "Zeigt noch einmal Treffer C und fragt: „Was machst du jetzt?“\nFragt: „Wer hat heute seine erste Wahl geändert? Was hat dich umgestimmt?“\nLässt mit dem Daumen einschätzen: „Ich kann begründen, welchem Treffer ich glaube.“\nFragt: „Wo kannst du das zu Hause brauchen?“",
+    "kinder": "Antworten in einem Satz, zum Beispiel: „Ich schicke es nicht weiter und prüfe erst.“\nWer mag, erzählt von der ersten Wahl am Blattrand.\nSchätzen sich mit dem Daumen ein und nennen Beispiele aus ihrem Alltag.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Treffer C"
-     },
-     {
-      "typ": "thema",
-      "ref": "deutsch/medien?abschnitt=spiele",
-      "name": "Spiele zum Weiterüben"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Treffer C groß"
      }
     ],
-    "kommentar": "Dieselbe Nachricht wie am Anfang zeigt, was sich im Umgang verändert hat.",
+    "kommentar": "Dieselbe Nachricht wie am Anfang und die erste Wahl am Blattrand zeigen jedem Kind, was es jetzt anders macht.",
     "kommentarAp": "Jedes Kind kommt zu Wort oder gibt ein Zeichen."
    }
   ],
-  "material": "Blätter „Wann öffnet das Freibad?“, „Der Treffer-Check“ und „Unser Übungs-Treffer“ für jedes Kind oder Paar\nTreffer C vergrößert für die Dokumentenkamera\nTafel für die Prüffragen und die Prüfkarte\nStifte zum Markieren",
-  "notizen": "Didaktischer Schwerpunkt\n– Vor dem Glauben wird geprüft: Wer hat die Seite gemacht, wie neu ist sie, will sie etwas verkaufen.\n– Die Treffer und der Ort sind erfunden. So lässt sich ohne Internetzugang üben, und niemand muss echte Seiten bewerten.\n– Das Rathaus ist hier verlässlich, weil es für das Freibad zuständig und die Angabe aktuell ist. Auch gute Quellen können sich irren, darum folgt die Frage nach einer zweiten Quelle.\n\nDifferenzierung\n– Basis: Treffer werden zu zweit laut gelesen, „Von“ und „Stand“ markiert, zuerst nur B und D verglichen.\n– Erweitert: Widerspruch erklären, Umgang mit der Kettennachricht begründen, einen Weg zum Nachprüfen nennen.\n– Sprache: Die Wörter Absender, Stand, Anzeige und Quelle stehen mit Erklärung an der Tafel.\n\nWenn die Zeit knapp wird\n– Beim Übungs-Treffer genügt ein Treffer je Tischgruppe, die Sicherung nutzt zwei Beispiele.",
-  "sachanalyse": "Medien im Alltag\n– Kinder bringen viele Medienerfahrungen mit, etwa Vorlesen, Hörspiele, Fernsehen, Tablet und Smartphone [[lpdth26 26]]\n– Sie beschreiben ihre Erfahrungen mit digitalen Formaten und setzen sich kritisch damit auseinander [[kmkdp22 19]]\nInformationen prüfen\n– Zum Internetwissen in Klasse 3 und 4 gehört das Thema Fake News [[lpdlsa26 29]]\n– Kinder schätzen Informationen nach Aussagekraft und Verlässlichkeit ein [[lpdlsa26 29]]\nMedien als Texte und eigene Produkte\n– Zu den Texten im Deutschunterricht gehören auch Hörspiele, Hörbücher, Podcasts und Erklärvideos [[kmkdp22 18]]\n– Gestaltungsmittel sind Bild, Wort, Ton und Abbildung [[lpdlsa26 30]]\n– Beim Veröffentlichen eigener Produkte beachten Kinder Datenschutz und Urheberrecht [[lpdth26 22]]",
+  "material": "12 Notizzettel für die Reserve\nTextmarker oder Buntstifte zum Markieren, je Kind 1\nHefte\nDokumentenkamera oder Magnete",
+  "notizen": "Plan B\n– Wird die Zeit knapp, genügt je Tischgruppe ein Übungs-Treffer. In der Sicherung werden zwei Beispiele gezeigt.\n– Findet ein Paar keine eigene Schwachstelle, zieht es einen der ersten drei Prüfstreifen.\n\nErwartete Ergebnisse\n– A: Laden, neu, Werbung, beantwortet die Frage nicht. B: Familie Kunz, veraltet, keine Werbung. C: unbekannt, ohne Stand, keine Werbung. D: Rathaus, neu, keine Werbung.\n– Verlässlich ist D, weil die Stadt für das Bad zuständig und die Angabe aktuell ist.\n– B und D widersprechen sich, weil B von 2024 ist.\n\nSicherheit\n– Es wird nichts verschickt und nichts ins Internet gestellt. Jeder Übungs-Treffer trägt oben das Wort ÜBUNG und wird am Ende eingesammelt.\n– Keine echten Namen, Adressen oder Fotos.\n\nOrganisation\n– Ohne Internetzugang durchführbar. Ort, Laden und Familie sind erfunden.",
+  "sachanalyse": "Informationen prüfen\n– Zum Internetwissen in Klasse 3 und 4 gehört das Thema Fake News [[lpdlsa26 29]]\n– Kinder schätzen Informationen nach Aussagekraft und Verlässlichkeit ein [[lpdlsa26 29]]\n– Sie beschreiben ihre Erfahrungen mit digitalen Formaten und setzen sich kritisch damit auseinander [[kmkdp22 19]]\nMedien im Alltag\n– Kinder bringen viele Medienerfahrungen mit, etwa Vorlesen, Hörspiele, Fernsehen, Tablet und Smartphone [[lpdth26 26]]\nMedien als Texte und eigene Produkte\n– Gestaltungsmittel sind Bild, Wort, Ton und Abbildung [[lpdlsa26 30]]\n– Kinder gestalten auch eigene Produkte wie Präsentationen, Filme oder Podcasts [[lpdlsa26 30]]\n– Beim Veröffentlichen eigener Produkte beachten Kinder Datenschutz und Urheberrecht [[lpdth26 22]]\n– Zu den Texten im Deutschunterricht gehören auch Hörspiele, Hörbücher, Podcasts und Erklärvideos [[kmkdp22 18]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sachtexte selbstständig und haben Erfahrungen mit digitalen Medien. Das planvolle Prüfen von Angaben wird in der Stunde angeleitet. Ein Internetzugang ist nicht nötig.",
   "lv": {
    "vw": [
@@ -364,16 +413,24 @@
    ],
    "kons": [
     {
-     "t": "Zuerst nur zwei Treffer vergleichen lassen",
+     "t": "Zuerst nur B und D vergleichen und das Satzmuster nutzen",
      "art": "diff"
     },
     {
-     "t": "Sternaufgaben zu Widerspruch und Kettennachricht anbieten",
+     "t": "Widerspruch, Kettennachricht und versteckte Schwachstelle für schnelle Paare",
      "art": "diff"
     },
     {
-     "t": "Wortkarten Absender, Stand, Anzeige, Quelle aufhängen",
+     "t": "Wortkarten Absender, Stand, Anzeige und Quelle aushängen",
      "art": "sprache"
+    },
+    {
+     "t": "Treffer zum Zeigen groß, die Arbeitsfassung für jedes Kind auf Papier",
+     "art": "material"
+    },
+    {
+     "t": "Erst allein wählen, dann zu zweit prüfen, dann ein anderes Paar testen",
+     "art": "methode"
     },
     {
      "t": "Übungs-Treffer deutlich kennzeichnen und am Ende einsammeln",
@@ -388,7 +445,126 @@
    "Die Schülerinnen und Schüler können mit Hilfe der drei Prüffragen begründet den verlässlichsten Treffer auswählen.",
    "Die Schülerinnen und Schüler können mit zwei Angaben aus dem Treffer nachvollziehbar die eigene Entscheidung belegen.",
    "Die Schülerinnen und Schüler können an einem Übungs-Treffer eines anderen Paares gezielt die Schwachstelle benennen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Schlagwörter für die Suche",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Schreibt an: „Ich möchte wissen, ob unser Freibad in Sonnenbach dieses Jahr schon offen ist.“\nSagt: „In das Suchfeld passen keine langen Sätze. Schreibt auf eure Zettel drei Schlagwörter.“\nSammelt Vorschläge und fragt: „Mit welchen Wörtern findet man eher die Seite der Stadt als eine Anzeige?“",
+   "kinder": "Wählen zu zweit drei Wörter, zum Beispiel „Freibad Sonnenbach Öffnung“.\nVergleichen mit dem Nachbarpaar und begründen, warum der Ortsname dazugehört.\nVermuten: „Mit dem Wort Stadt findet man eher das Rathaus.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Notizzettel"
+    }
+   ],
+   "kommentar": "Die Kinder sehen, dass das Prüfen schon beim Suchen beginnt. Die Reserve lohnt sich, wenn die Übungs-Treffer früh besprochen sind."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Treffer C groß",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "ACHTUNG!!! Das Freibad bleibt für IMMER zu!!! Schickt das sofort an alle weiter!!!\nVon: unbekannt\nStand: keine Angabe"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Prüfstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wer hat es gemacht?"
+     },
+     {
+      "v": "Ist es neu genug?"
+     },
+     {
+      "v": "Will es etwas verkaufen?"
+     },
+     {
+      "v": "Gibt es eine zweite Quelle?"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wörter zum Nachschauen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Absender:\nWer das geschrieben hat"
+     },
+     {
+      "v": "Stand:\nWann es geschrieben wurde"
+     },
+     {
+      "v": "Anzeige:\nWerbung, die etwas verkaufen will"
+     },
+     {
+      "v": "Quelle:\nWoher eine Information kommt"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Merkmale für die Pause (Lehrkraft)",
+    "art": "text",
+    "text": "1. Von: unbekannt. (erst prüfen)\n2. „Jetzt kaufen!“ (erst prüfen)\n3. Von der Stadt, die für das Bad zuständig ist. Stand: letzte Woche. (gutes Zeichen)\n4. Stand: vor drei Jahren. (erst prüfen)\n5. „Schickt das an alle weiter!“ (erst prüfen)\n6. Stand: gestern. Von: ein Laden. Er will etwas verkaufen. (erst prüfen: neu allein reicht nicht)"
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Welchem Treffer glauben wir?\n\nUnsere Prüfkarte\nWer?        Ist er dafür zuständig?\nWann?       Ist es neu genug?\nWerbung?    Will jemand verkaufen?\nZweite Quelle?  Sagt sie dasselbe?"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Die drei Blätter drucken: Treffer und Treffer-Check je Kind, Übungs-Treffer je Paar",
+    "tage": 1
+   },
+   {
+    "t": "Treffer C, Prüfstreifen und Wortkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Tafel für Prüffragen, Ideensammlung und Prüfkarte frei machen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Frage nach dem Freibad steht für jede Suche, bei der mehrere Seiten Verschiedenes behaupten. An vier kurzen Treffern lassen sich die Prüfpunkte Absender, Stand und Werbeabsicht einzeln sehen, die in echten Suchergebnissen vermischt und versteckt auftreten.",
+   "gegenwart": "Kinder in Klasse 4 suchen selbst nach Terminen, Spielen oder Tieren und bekommen weitergeleitete Nachrichten in Familien- oder Klassengruppen mit. Treffer C greift genau diesen Druck auf, etwas sofort weiterzuschicken.",
+   "zukunft": "In den weiterführenden Schulen recherchieren sie für Referate und müssen Quellen angeben. Wer heute zwei Angaben nennt, um eine Wahl zu belegen, übt die Vorform einer Quellenangabe und des Belegens am Text.",
+   "struktur": "Verlässlichkeit ergibt sich aus dem Zusammenspiel mehrerer Angaben: Wer schreibt, ob er zuständig ist, wie alt der Stand ist und was er erreichen will. Keine Angabe entscheidet allein. A ist neu und doch Werbung, B stammt von echten Besuchern und ist doch veraltet.",
+   "zugang": "Die schrille Nachricht wirft sofort die Frage auf, ob man sie glauben soll. Das Freibad ist ein Ort, dessen Öffnung Kinder selbst interessiert. So wird Prüfen zu etwas, das eine eigene Frage beantwortet.",
+   "reduktion": "Ausgewählt sind vier kurze Papiertreffer mit sichtbaren Zeilen „Von“ und „Stand“. Impressum, Webadressen und gefälschte Bilder bleiben weg, weil sie ohne Internet nicht prüfbar sind. „Vom Rathaus und neu ist verlässlich“ vereinfacht: Auch gute Quellen irren, deshalb kommt die zweite Quelle hinzu.",
+   "methodik": "Die Kinder legen sich vor dem Prüfen allein auf einen Treffer fest, damit der Vergleich später etwas zu zeigen hat. Gedruckte Treffer statt einer Suche am Gerät sorgen dafür, dass alle dieselben vier Fälle vor sich haben. Das Erfinden eines Übungs-Treffers folgt erst nach dem Prüfen, weil eine Schwachstelle nur einbauen kann, wer weiß, woran man sie merkt.",
+   "diff": "Alle wählen zuerst, füllen die Tabelle und begründen ihre Wahl. Basis vergleicht zuerst B und D und nutzt das Satzmuster. Erweitert erklärt den Widerspruch, begründet den Umgang mit der Kettennachricht und versteckt die eigene Schwachstelle im Text. Wer nach fünf Minuten zu zweit noch keine Tabellenzeile hat, beginnt mit D und B.",
+   "schwierig": "Kinder wählen A, weil es oben steht: Fragen, ob A sagt, wann das Bad öffnet. Kinder halten B für richtig, weil jemand dort war: gemeinsam das Jahr beim Stand mit dem heutigen Datum vergleichen. Beim Übungs-Treffer werden drei Fehler auf einmal eingebaut: auf „genau eine“ zeigen und zwei reparieren lassen."
+  }
  },
  "blaetter": [
   {
@@ -496,7 +672,7 @@
      "anw": "Welchem Treffer glaubst du? Begründe mit zwei Angaben und nenne so deine Quelle.",
      "loesung": "Ich glaube Treffer D. Er kommt vom Rathaus und ist vom 28. April 2027, also ganz neu.",
      "niveau": 1,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -504,7 +680,7 @@
      "anw": "B und D nennen verschiedene Tage. Erkläre, wie das sein kann.",
      "loesung": "B ist von 2024 und deshalb veraltet. In diesem Jahr gilt der neue Termin.",
      "niveau": 2,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -512,7 +688,7 @@
      "anw": "Treffer C sollst du weiterschicken. Was tust du? Warum?",
      "loesung": "Ich schicke ihn nicht weiter. Niemand weiß, wer das geschrieben hat. Ich prüfe beim Rathaus nach.",
      "niveau": 3,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -529,7 +705,7 @@
    },
    "bs": [
     {
-     "text": "Erfindet einen Treffer zur Frage: **Wann ist das Schulfest der Sonnenschule?** Baut **genau eine** Schwachstelle ein: alt, Werbung oder unbekannter Absender. Schreibt oben drüber das Wort ÜBUNG. Schickt nichts weiter und nehmt keine echten Namen.",
+     "text": "Heute ist der 2. Mai 2027. Erfindet einen Treffer zur Frage: **Wann ist das Schulfest der Sonnenschule?** Baut **genau eine** Schwachstelle ein: alt, Werbung oder unbekannter Absender. Schreibt oben drüber das Wort ÜBUNG. Schickt nichts weiter und nehmt keine echten Namen.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,

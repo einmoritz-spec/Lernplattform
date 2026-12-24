@@ -180,20 +180,25 @@
     "tz": [
      3
     ],
-    "lehrer": "Gibt jedem Paar einen Umschlag mit fünf Bildern.\nSagt: „Legt sie in die Reihe, wie ihr sie gespielt habt. Erzählt: zuerst, dann, zuletzt.“\nLegt für die ersten Minuten eine Schale mit Holzschnitzeln, ein Glas Papierbrei und ein Sieb dazu.\nHört zu und fragt: „Was passiert mit dem Wasser?“",
-    "kinder": "Legen die Bilder von links nach rechts.\nErzählen abwechselnd einen Satz.\nVergleichen mit dem Nachbarpaar.\nFühlen die Holzschnitzel und schauen in das Glas.",
+    "lehrer": "Gibt jedem Paar die fünf Bildkarten.\nSagt: „Legt sie in die Reihe, wie ihr sie gespielt habt. Erzählt: zuerst, dann, zuletzt.“\nStellt eine Schale mit Holzschnitzeln, ein Glas Papierbrei und ein Sieb auf den Materialtisch.\nHört zu und fragt: „Was passiert mit dem Wasser?“",
+    "kinder": "Legen die Bilder von links nach rechts.\nErzählen abwechselnd einen Satz.\nSchauen beim Nachbarpaar und vergleichen.\nHolen sich nacheinander die Schale, fühlen die Holzschnitzel und schauen in das Glas.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "12 Umschläge mit Bildern, Holzschnitzel, Glas mit Papierbrei, Küchensieb"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bildkarten vom Baum zum Papier"
      },
      {
       "typ": "karten",
       "ref": "k2",
       "name": "Satzanfänge"
+     },
+     {
+      "typ": "frei",
+      "name": "Holzschnitzel, Glas mit Papierbrei, Küchensieb"
      }
     ],
-    "kommentar": "Aus dem Spiel wird eine Reihe, die man sehen und erzählen kann.",
+    "kommentar": "Aus dem Spiel wird eine Reihe, die man sehen, umlegen und erzählen kann. So zeigt jedes Kind, ob es die Reihenfolge ohne die Stimme der Lehrkraft findet.",
     "auftrag": [
      "10 Minuten",
      "Lege die Bilder in die richtige Reihe und erzähle.",
@@ -206,11 +211,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Nur die Bilder Baum, Brei und Papierrolle legen und drei Sätze sprechen."
+      "t": "Das Paar legt nur die Bilder Baum, Brei und Papierrolle und spricht drei Sätze."
      },
      {
       "n": "Erweitert",
-      "t": "Alle fünf Bilder legen: Baum, Holzschnitzel, Brei, Sieb, Rolle. Beim Sieb erklären, wohin das Wasser geht."
+      "t": "Das Paar legt alle fünf Bilder, erklärt beim Sieb, wohin das Wasser geht, und erzählt die Reihe auch rückwärts."
      }
     ]
    },
@@ -253,20 +258,25 @@
      3,
      4
     ],
-    "lehrer": "Gibt ein Blatt Papier herum: Wer es hält, sagt einen Schritt.\nFragt: „Was steckt in diesem Blatt, was man kaum sieht?“\nDaumenprobe: „Ich kann erzählen, wie aus einem Baum Papier wird.“\nKlebt ein Bild-Beispiel mit einem Rissstück an die Tafel.",
-    "kinder": "Nennen nacheinander: „Baum“, „kleine Stücke“, „Brei“, „Sieb“, „Rolle“.\nAntworten: „Fasern.“\nZeigen mit dem Daumen.\nKleben ihr Rissstück neben die eigenen Bilder oder legen es dazu.",
+    "lehrer": "Gibt ein Blatt Papier herum: Wer es hält, sagt einen Schritt.\nFragt: „Was steckt in diesem Blatt, was man kaum sieht?“\nGibt jedem Kind die Karte „Ich bin eine Faser“: „Klebt euer Rissstück darauf, die Härchen sollen überstehen.“\nDaumenprobe: „Ich kann erzählen, wie aus einem Baum Papier wird.“",
+    "kinder": "Nennen nacheinander: „Baum“, „kleine Stücke“, „Brei“, „Sieb“, „Rolle“.\nAntworten: „Fasern.“\nKleben ihr Rissstück auf die Karte und zeigen dem Nachbarkind die Härchen.\nZeigen mit dem Daumen.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ich bin eine Faser"
+     },
+     {
       "typ": "frei",
-      "name": "1 Blatt, 1 Bildreihe an der Tafel, Klebestifte"
+      "name": "24 Klebestifte, die Rissstücke aus Phase 1, 1 Blatt Papier"
      }
     ],
-    "kommentar": "Jeder Satz knüpft an den vorigen an. Das Rissstück erinnert daran, dass die Fasern echt sind."
+    "kommentar": "Beim Weitergeben knüpft jeder Satz an den vorigen an. Die Karte mit dem eigenen Rissstück nimmt jedes Kind mit und erinnert es daran, dass die Fasern echt sind."
    }
   ],
-  "material": "Je Paar (12 Paare): 2 Stücke Packpapier, 2 Blatt Küchenpapier, 2 Lupen, 1 Umschlag mit 5 Bildern, 1 Klebestift\nLehrkraft: blaues Tuch, Decke, altes Heft, Holzschnitzel in einer Schale, Glas mit Papierbrei, Küchensieb, weiches Blatt für die Tafel",
-  "notizen": "Didaktischer Schwerpunkt\n– Papier besteht aus vielen kleinen Fasern. Sie kommen aus Holz oder aus altem Papier.\n– Die Schritte Holzschliff und Zellstoff bleiben ungenannt.\nDifferenzierung\n– Basis: drei Bilder. Erweitert: fünf Bilder und die Erklärung zum Wasser. Alle spielen mit.\nSicherheit\n– Freie Fläche für die Geschichte. Langsam gehen, nicht schubsen. Niemand muss sich anfassen lassen, wer nicht will, ist Walze oder Erzählkind.\nWenn die Zeit knapp wird\n– Das alte Heft nur im Gespräch klären.\nFrühe Paare\n– Erzählen ihre Reihe rückwärts und finden heraus, wo sie anfängt.",
-  "sachanalyse": "Fasern und Rohstoff\n– Papier wird vor allem aus Holz gemacht, seltener aus Stroh [[guvpap]]\n– Auch altes Papier wird als Rohstoff verwendet [[guvpap]]\n– Beim Wiederverwerten werden die Fasern jedes Mal kürzer, deshalb braucht man auch frische [[lwfpap]]\nVom Brei zum Blatt\n– In der Papiermaschine liegt der Brei auf schnell laufenden Sieben, die Fasern ordnen sich dabei in eine Richtung [[guvpap]]\n– Schöpft man von Hand, fließt das Wasser durch das Sieb und die Fasern bleiben als Blatt liegen [[dmpapier]]\nErkunden im Unterricht\n– Kinder reißen, knüllen und schneiden verschiedene Papiere und beschreiben, was sie merken [[oot 30–31]]\n– In der ersten Schulstufe gehört „Vom Baum zum Papier“ mit einfachen Experimenten dazu [[oot 16]]\n– Als Kriterien eignen sich dort einfache Arbeiten wie Falten, Schneiden und Kleben [[oot 38]]",
+  "material": "Je Paar (12): 2 Stücke Packpapier, 2 Blatt Küchenpapier, 2 Lupen\nJe Kind: Klebestift\nLehrkraft: blaues Tuch, Decke, altes Heft, Holzschnitzel in einer Schale, Glas mit Papierbrei, Küchensieb, Schüssel, Geschirrtuch, Brett, 1 Blatt Papier",
+  "notizen": "Erwartete Ergebnisse\n– An der Risskante stehen feine Härchen über, an Küchenpapier und Packpapier gut zu sehen.\n– Reihe: Baum, Schnitzel, Brei, Sieb, Rolle.\n\nSicherheit\n– Freie Fläche für die Geschichte, langsam gehen, nicht schubsen.\n– Niemand muss sich anfassen lassen.\n– Lupen nicht gegen die Sonne halten.\n– Papierbrei wird nur angeschaut.\n\nOrganisation\n– Rissstücke bis zur Reflexion unter das Federmäppchen legen.\n\nPlan B\n– Keine freie Fläche: Die Geschichte wird am Platz mit Händen und Armen gespielt.\n– Härchen schlecht zu sehen: vor dunklem Papier anschauen.\n– Zeit knapp: das alte Heft nur im Gespräch klären.",
+  "sachanalyse": "Fasern und Rohstoff\n– Papier wird vor allem aus Holz gemacht, seltener aus Stroh [[guvpap]]\n– Auch altes Papier wird als Rohstoff verwendet [[guvpap]]\n– Beim Wiederverwerten werden die Fasern jedes Mal kürzer, deshalb braucht man auch frische [[lwfpap]]\nVom Brei zum Blatt\n– In der Papiermaschine ordnen sich die Fasern auf den schnell laufenden Sieben in eine Richtung [[guvpap]]\n– Schöpft man von Hand, fließt das Wasser durch das Sieb und die Fasern bleiben als Blatt liegen [[dmpapier]]\nErkunden im Unterricht\n– Kinder reißen, knüllen und schneiden verschiedene Papiere und beschreiben, was sie merken [[oot 30–31]]\n– In der ersten Schulstufe gehört „Vom Baum zum Papier“ mit einfachen Experimenten dazu [[oot 16]]\n– Schneiden und Kleben werden dort für die erste Schulstufe als Bewertungskriterien genannt [[oot 38]]",
   "lernvoraussetzungen": "Die Kinder kennen Papier und Bäume aus dem Alltag. Lesen ist nicht nötig. Einer kurzen Geschichte mit Bewegungen können sie folgen.",
   "lv": {
    "vw": [
@@ -314,7 +324,7 @@
      "art": "sprache"
     },
     {
-     "t": "Fläche freiräumen und Umschläge vorbereiten",
+     "t": "Fläche freiräumen und Bildkarten vorbereiten",
      "art": "orga"
     }
    ],
@@ -329,7 +339,7 @@
   ],
   "vorher": [
    {
-    "t": "Auf ein A4-Blatt fünf Bilder nebeneinander zeichnen (Baum, Holzschnitzel, Brei, Sieb, Papierrolle), 12-mal kopieren, auseinanderschneiden und in Umschläge stecken",
+    "t": "Die Bildkarten drucken (12 Sätze) und schneiden, die Karten „Ich bin eine Faser“ drucken",
     "tage": 2
    },
    {
@@ -337,7 +347,11 @@
     "tage": 1
    },
    {
-    "t": "Eine Stelle mit freier Fläche klären, Decke und blaues Tuch bereitlegen",
+    "t": "Holzschnitzel besorgen und mit den Lupen an beiden Papieren die Fasern selbst ansehen",
+    "tage": 1
+   },
+   {
+    "t": "Eine freie Fläche klären, Decke und blaues Tuch bereitlegen",
     "tage": 0
    }
   ],
@@ -357,23 +371,108 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Zuerst …",
+      "v": "Zuerst",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Dann …",
+      "v": "Dann",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Zuletzt …",
+      "v": "Zuletzt",
       "r": "",
       "bild": ""
      }
     ]
+   },
+   {
+    "id": "k3",
+    "name": "Bildkarten vom Baum zum Papier",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Baum",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M29 58V40h6v18'/><circle cx='32' cy='24' r='18'/><path d='M16 58h32'/></svg>"
+     },
+     {
+      "v": "Schnitzel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 40l10-10 10 8-8 10zM30 22l12-6 6 10-12 6zM36 44l14-4 4 10-14 4z'/><path d='M10 18l8-6 6 6'/></svg>"
+     },
+     {
+      "v": "Brei",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 20l6 38h32l6-38'/><path d='M13 30q6-5 12 0t12 0 14 0'/><path d='M22 40l8 3M36 46l8-3M24 50l7-2'/></svg>"
+     },
+     {
+      "v": "Sieb",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 24h52l-8 14H14z'/><path d='M16 28l20 10M28 26l18 10M48 28L28 38M36 26L18 36'/><path d='M20 46v6M32 46v10M44 46v6'/></svg>"
+     },
+     {
+      "v": "Rolle",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='12' cy='22' rx='7' ry='14'/><ellipse cx='12' cy='22' rx='2' ry='4'/><path d='M12 8h40c4 0 7 6 7 14s-3 14-7 14H12'/><path d='M22 36v22h30V36M28 44h18M28 51h18'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ich bin eine Faser",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Meine Fasern",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das echte Sieb",
+   "min": 8,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Vormachen",
+    "Beobachten"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Hält das Küchensieb über eine Schüssel und gießt den Papierbrei hinein: „Was war das in unserem Spiel? Was wird im Sieb bleiben?“\nDrückt den Rest mit einem Tuch aus und legt ihn auf ein Brett: „Was ist daraus geworden?“",
+   "kinder": "Vermuten: „Das Wasser läuft weg.“\nSehen, dass die Fasern liegen bleiben, und nennen das Spielbild: „Das ist die Decke.“\nFühlen nacheinander den feuchten Fladen und zeigen ihr passendes Bild.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Glas mit Papierbrei, Küchensieb, Schüssel, altes Geschirrtuch, Brett"
+    }
+   ],
+   "kommentar": "Am echten Sieb sehen die Kinder, was ihr Spiel nur dargestellt hat. Lohnt sich, wenn die Bildreihen zügig liegen. Ohne die Reserve ist das Ziel trotzdem erreicht."
+  },
+  "dida": {
+   "exemplar": "Am Papier erfahren die Kinder zum ersten Mal, dass ein Alltagsding aus einem Naturstoff durch mehrere Schritte entsteht und dass man die Teile, aus denen es besteht, noch finden kann. Diese Fragen „Woraus ist das und was ist damit passiert?“ lassen sich auf Wolle, Brot oder Ton übertragen.",
+   "gegenwart": "Erstklässler malen, falten und zerreißen jeden Tag Papier und werfen es in eine eigene Tonne. Woher es kommt und warum es gesammelt wird, ist für sie meist noch offen. Bäume kennen sie, die Verbindung zum Blatt Papier sehen sie nicht von selbst.",
+   "zukunft": "Das Wort Faser und die Reihe vom Rohstoff zum Werkstoff werden beim Papierschöpfen, beim Erkunden von Papiereigenschaften und später bei Textilien wieder gebraucht. Auch das Wiederverwerten von Altpapier baut auf dieser Vorstellung auf.",
+   "struktur": "Holz besteht aus Fasern. Werden sie voneinander gelöst, in Wasser verteilt und auf einem Sieb gefangen, läuft das Wasser ab und sie bilden eine Fläche, die gepresst und getrocknet zum Blatt wird. Beim Altpapier entfällt der Baum, weil die Fasern schon da sind.",
+   "zugang": "Die Härchen an der Risskante sind der Beweis, den jedes Kind selbst findet. Im Spiel wird es dann selbst zur Faser und durchläuft den Weg mit dem Körper. Holzschnitzel, Brei und Sieb zum Anfassen verbinden das Spiel mit wirklichen Dingen.",
+   "reduktion": "Der Weg hat fünf Stationen: Baum, Schnitzel, Brei, Sieb, Rolle. Holzschliff und Zellstoff, Chemikalien und Füllstoffe bleiben ungenannt. „Aus Fasern besteht das Papier“ lässt Zusatzstoffe weg und bleibt für das Verstehen richtig. Dass alte Fasern kürzer werden, wird in einem Satz gesagt, damit niemand denkt, Papier ließe sich endlos wiederverwerten.",
+   "methodik": "Erst suchen die Kinder die Fasern, dann spielen sie, dann ordnen sie Bilder: vom Ding über die Handlung zum Zeichen. Das Spiel läuft mit der ganzen Klasse, weil erst viele Fasern zusammen eine Fläche ergeben. Die Bilder werden zu zweit gelegt, damit jedes Kind erzählt. Lesen muss niemand, die Geschichte wird erzählt.",
+   "diff": "Alle reißen, spielen und erzählen. Basis legt drei Bilder und sagt drei Sätze. Erweitert legt fünf, erklärt das Wasser am Sieb und erzählt rückwärts. Die Lehrkraft entscheidet beim Legen: Zögert ein Paar länger als eine Minute, nimmt sie Schnitzel- und Siebkarte weg und gibt sie zurück, wenn die drei Bilder sicher liegen.",
+   "schwierig": "Ein Kind sagt, Papier werde aus dem Baum herausgeschnitten: an die Schnitzel und den Brei im Glas erinnern und die Härchen noch einmal zeigen. Im Brei-Spiel wird gerannt: stoppen und das Bild vom dicken Brei nennen, der sich nur langsam bewegt. Kinder möchten sich nicht anfassen: Sie spielen die Walze oder erzählen mit."
+  }
  },
  "blaetter": []
 }

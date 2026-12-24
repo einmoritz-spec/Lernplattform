@@ -130,6 +130,11 @@
      {
       "typ": "frei",
       "name": "zwei vorbereitete Mappen (ohne Gelenk, mit Gelenk), Stapel A5-Blätter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vergleichsfrage und Tafelbild"
      }
     ],
     "kommentar": "Das sichtbare Scheitern macht aus der Technik eine Frage. Die Kinder wissen, dass ihre Arbeit eine Funktion erfüllen muss."
@@ -188,7 +193,7 @@
      3
     ],
     "lehrer": "Zeigt den Bauplan groß und fragt: „Welche Linie ist die erste? Warum sind zwischen Deckel und Rücken 5 mm?“\nLässt die Arbeitsschritte nummerieren und klärt sie gemeinsam.\nVerweist auf die Sicherheits- und Ordnungsregeln: Zeitung unterlegen, Schere geschlossen weglegen, Pinsel im Glas.",
-    "kinder": "Lesen die Maße und rechnen nach: 20 und 5 und 15 und 5 und 20 sind 65 Millimeter.\nNummerieren die sieben Schritte zuerst allein, vergleichen und berichtigen.\nRichten den Arbeitsplatz ein.",
+    "kinder": "Lesen die Maße und rechnen auf Seite 1 nach: 65 Millimeter breit, 270 Millimeter hoch.\nNummerieren die sieben Schritte zuerst allein, vergleichen und berichtigen.\nRichten den Arbeitsplatz ein.",
     "medien": [
      {
       "typ": "blatt",
@@ -198,6 +203,11 @@
       "typ": "werkz",
       "ref": "ablauf",
       "name": "Sieben Arbeitsschritte zur Gelenkmappe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Maße"
      }
     ],
     "kommentar": "Wer die Schritte vor dem Leimen kennt, muss nicht mitten im nassen Arbeitsgang suchen. Die Rechnung zum Maß verbindet Zeichnung und Werkstück.",
@@ -225,8 +235,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Macht das Anreißen am großen Leinen vor: Maßstab bei null anlegen, Punkte oben und unten setzen, Punkte verbinden.\nImpuls: „Miss immer von der gleichen Kante aus.“\nPrüft bei jedem Kind den Umriss mit dem Geodreieck auf rechte Winkel, bevor es schneidet.",
-    "kinder": "Reißen auf der Rückseite des Leinens die Linien bei 20, 25, 40 und 45 mm sowie 20 mm von oben und unten an.\nPrüfen die rechten Winkel und schneiden den Streifen 65 mm × 270 mm und den Innenstreifen 60 mm × 220 mm aus.",
+    "lehrer": "Macht an der Seite 2 und an einem Leinenrest das Anreißen vor: Maßstab bei null anlegen, Punkte oben und unten setzen, Punkte verbinden.\nImpuls: „Miss immer von der gleichen Kante aus.“\nPrüft bei jedem Kind den Umriss mit dem Geodreieck auf rechte Winkel, bevor es schneidet.",
+    "kinder": "Messen von der linken Kante Linien bei 20, 25, 40, 45 und 65 mm an, von oben bei 20, 250 und 270 mm.\nReißen daneben den Innenstreifen mit 60 × 220 mm an.\nPrüfen die rechten Winkel und schneiden den Streifen 65 mm × 270 mm und den Innenstreifen 60 mm × 220 mm aus.",
     "medien": [
      {
       "typ": "blatt",
@@ -246,6 +256,16 @@
      "Fertig, wenn alle Linien da sind und beide Streifen ausgeschnitten sind.",
      "Messt gegenseitig die 65 mm und 270 mm nach.",
      "Anreißplan auf Blatt 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht die Linien an der Schablone aus Karton nach und schneidet. Das Nachbarkind hält die Schablone fest."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Reißt ohne Schablone an und berechnet vorher, wie breit das Leinen für einen 20 mm breiten Rücken würde (70 mm)."
+     }
     ]
    },
    {
@@ -263,7 +283,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Stellt den Leim (3 Teile Holzleim, 2 Teile Wasser) in verschlossenen Gläsern bereit und zeigt: von der Mitte zu den Rändern streichen, bis zu den Kanten.\nGeht herum und fragt: „Liegen die Deckel an den Linien? Wie breit ist dein Spalt?“\nHilft beim Einschlagen und lässt Luftblasen mit dem Falzbein ausstreichen.",
+    "lehrer": "Stellt den Leim (3 Teile Holzleim, 2 Teile Wasser) in verschlossenen Gläsern bereit und zeigt: von der Mitte zu den Rändern streichen, bis zu den Kanten.\nSagt an: „Einschlagen heißt: das überstehende Leinen nach innen auf die Pappen klappen.“\nGeht herum und fragt: „Liegen die Deckel an den Linien? Wie breit ist dein Spalt?“\nHilft beim Einschlagen und lässt Luftblasen mit dem Falzbein ausstreichen.",
     "kinder": "Streichen das Leinen auf der Zeitung ein, legen Deckel, Rücken und Deckel an die Linien und drücken fest.\nSchlagen oben und unten ein, kleben den Innenstreifen auf und reiben ihn mit dem Falzbein in die Spalte.\nDas Nachbarkind hält die Teile, während ausgerichtet wird.",
     "medien": [
      {
@@ -289,6 +309,16 @@
      "Fertig, wenn der Innenstreifen klebt und keine Blasen zu sehen sind.",
      "Legt das Lineal an die Spalte: Sind es 5 mm?",
      "Mappe nach Arbeitsschritten 3 bis 6"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zwei Abstandsstreifen aus Karton (5 mm) zwischen Deckel und Rücken, drückt an und zieht die Streifen sofort heraus. Das Nachbarkind hält die Deckel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Richtet die Spalte mit dem Lineal aus. Klebt danach auf die Außenecken der Deckel zwei Leinenecken: Leinenquadrat 4 cm schräg über die Ecke kleben, Spitze bis etwa 3 mm vor der Ecke kürzen, Seiten nach innen einschlagen."
+     }
     ]
    },
    {
@@ -306,7 +336,7 @@
      4
     ],
     "lehrer": "Impuls: „Klappe die Mappe einmal vorsichtig zu. Was siehst du an den Kanten?“\nBittet, die Mappe danach offen zwischen Zeitungspapier unter einen Bücherstapel zu legen.",
-    "kinder": "Messen die Spalte, klappen die Mappe vorsichtig zu, kreuzen die Prüfliste an und lassen das Nachbarkind gegenprüfen.\nLegen die Mappe zum Trocknen ab und räumen auf.",
+    "kinder": "Messen die Spalte, klappen die Mappe vorsichtig zu, kreuzen die Prüfliste an und lassen das Nachbarkind gegenprüfen.\nStehen nicht alle Kreuze bei „ja“, bessern sie nach, solange der Leim feucht ist.\nLegen die Mappe offen zwischen Zeitung unter Bücher und räumen auf.",
     "medien": [
      {
       "typ": "blatt",
@@ -353,13 +383,23 @@
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Der Ratschlag verlangt die Begründung in eigenen Worten. Die Frage nach der Schwierigkeit zeigt, dass auch der Arbeitsweg zählt."
    }
   ],
-  "material": "Je Kind: zwei Pappdeckel (160 mm × 230 mm, etwa 2 mm) und ein Rückenstreifen (15 mm × 230 mm), mit der Handhebelschere vorgeschnitten, Buchbinderleinen (etwa 15 cm × 28 cm), Stahlmaßstab, Geodreieck, Bleistift, Schere, Pinsel, Falzbein, alte Zeitung, Blätter 1 und 2, für Schnelle Leinenreste für die Leinenecken\nJe Paar: zwei Pappstücke (5 cm × 8 cm), Rückenstreifen (15 mm × 8 cm), Malerkrepp, Blätterstapel etwa 1 cm, Lappen, Abstandsstreifen 5 mm\nZum Leimen: Holzleim und Wasser im Verhältnis 3:2 in verschließbaren Gläsern, schwere Bücher zum Beschweren\nFür die Lehrkraft: zwei Mappen für den Einstieg, A5-Blätter, großes Leinen zum Vormachen, Schablonen\nVorher: die Modelle A, B und C und eine Mappe selbst bauen. Die Laufrichtung der Pappen soll parallel zum Rücken liegen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Einsicht: Ein Spalt zwischen den steifen Teilen macht das Leinen zum Gelenk.\n– Das Beziehen der Deckel und die Fadenheftung folgen in weiteren Stunden. Ein ganzes Buch braucht viel mehr Zeit.\n\nDifferenzierung\n– Basis: Schablone zum Nachziehen, Abstandsstreifen für die 5 mm, Partnerkind hält fest.\n– Erweitert: Leinenecken (Leinenquadrat schräg über die Ecke kleben, Spitze abschneiden, Seiten einschlagen) oder eine Mappe mit 20 mm breitem Rücken planen.\n– Sprache: Deckel, Rücken, Gelenk, anreißen und einschlagen am Modell zeigen.\n\nSicherheit\n– Die Schere liegt geschlossen am Platz. Die Handhebelschere benutzt nur die Lehrkraft, sie bleibt gesichert.\n– Zeitung unterlegen, Leimgläser nach Gebrauch verschließen, Hände nach dem Leimen waschen.\n\nWenn die Zeit knapp wird\n– Die Leinenstreifen vorschneiden lassen, dann entfällt das Zuschneiden. Der Innenstreifen kann in der nächsten Stunde geklebt werden, solange der Außenstreifen beschwert trocknet.",
+  "material": "Je Kind: 2 Pappdeckel 160 × 230 mm, 1 Rücken 15 × 230 mm, Buchbinderleinen 15 × 28 cm, Stahlmaßstab, Geodreieck, Bleistift, Schere, Pinsel, Falzbein, Zeitung\nJe Paar: 2 Pappstücke 5 × 8 cm, 1 Streifen 15 mm × 8 cm, Malerkrepp, Blätterstapel 1 cm, 2 Abstandsstreifen 5 mm, Lappen\nJe Tischgruppe: 1 Glas verdünnter Holzleim, 1 Schablone\nErweitert: 2 Leinenquadrate 4 × 4 cm\nLehrkraft: 2 Vorführmappen, A5-Blätter, Leinenrest, schwere Bücher\nReserve: je Paar 1 dicker Ordnerinhalt oder Buch (etwa 3 cm), 1 Lineal",
+  "notizen": "Plan B\n– Zeit knapp: Leinenstreifen fertig zugeschnitten ausgeben. Den Innenstreifen erst in der nächsten Stunde kleben, die Mappe trotzdem beschwert trocknen lassen.\n– Modell B schließt mit Blättern: Stapel dicker nehmen.\n– Leim trocknet an: wenig Wasser auf den Pinsel, nicht auf die Pappe.\nErwartete Ergebnisse\n– Mappe 345 × 230 mm (ausgeklappt) mit zwei Gelenken von je 5 mm.\nSicherheit\n– Die Handhebelschere benutzt nur die Lehrkraft, sie bleibt gesichert.\n– Schere geschlossen ablegen. Leimgläser verschließen, Hände waschen.\nOrganisation\n– Mappen mit Namen über Nacht zwischen Zeitung pressen. Das Beziehen der Deckel folgt später.",
   "sachanalyse": "Die Gelenkverbindung\n– Eine Gelenkverbindung lässt sich mit Buchbinderleinen herstellen [[lpwe26 11]]\n– Buchrücken und beide Buchdeckel werden mit etwa 3–5 mm Abstand zueinander auf das Leinen gelegt [[upb 6]]\n– Die drei Teile werden mit einem Stift umrandet, damit sie beim Leimen genau platziert werden [[upb 7]]\n\nLeimen und Einschlagen\n– Der Leim wird aus Holzleim und Wasser im Verhältnis 3:2 angemischt [[upb 7]]\n– Das Leinen wird bis zu den Kanten gleichmäßig eingeleimt, die Teile werden aufgelegt, oben und unten wird umgeschlagen und angedrückt [[upb 7]]\n– Zwischen Gewebe und Pappe dürfen keine Luftblasen bleiben [[upb 7]]\n\nGenauigkeit\n– Vor dem Ausschneiden wird geprüft, ob der Umriss rechte Winkel hat [[upb 6]]\n– Die Laufrichtung muss bei Büchern parallel zum Buchrücken liegen, sonst wird der Buchblock durch die Leimfeuchte wellig [[guvpap]]\n\nArbeitsmittel und Bildung\n– Werkzeuge der Papierverarbeitung sind Stahlmaßstab, Falzbein, Schere und Handhebelschere [[lpwe26 10]]\n– Vorab werden die Sicherheitshinweise vermittelt [[upb 1]]\n– Beim Buchbinden üben die Kinder Feinmotorik und Hand-Augen-Koordination [[upb 1]]",
   "lernvoraussetzungen": "Die Kinder messen mit dem Lineal in Millimetern und haben schon Papier und Karton geklebt. Das Buchbinderleinen und das Arbeiten mit verdünntem Holzleim sind für viele neu. Eine Zeichnung mit Maßangaben wird gemeinsam gelesen.",
   "lv": {
@@ -432,7 +472,83 @@
    "Die Schülerinnen und Schüler können mit Stahlmaßstab und Bleistift millimetergenau die Hilfslinien nach dem Anreißplan auf dem Leinen anreißen.",
    "Die Schülerinnen und Schüler können mit verdünntem Holzleim sachgerecht und ohne Luftblasen eine Gelenkverbindung aus Leinen, zwei Deckeln und Rücken herstellen.",
    "Die Schülerinnen und Schüler können anhand der Prüfliste ehrlich die eigene Mappe einschätzen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild: Warum schließt die Mappe?",
+    "art": "text",
+    "text": "Warum schließt nur eine Mappe?\n\nDeckel | Gelenk | Rücken | Gelenk | Deckel\n\nOhne Spalt: Die Pappen stoßen aneinander.\nSpalt: Hier kann sich das Leinen biegen.\nRücken: Er macht Platz für die Blätter."
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild: Maße des Leinenstreifens",
+    "art": "text",
+    "text": "Breite:  20 + 5 + 15 + 5 + 20 = 65 mm\nHöhe:    20 + 230 + 20 = 270 mm\nInnenstreifen: 60 mm × 220 mm\n\nLeim: 3 Teile Holzleim, 2 Teile Wasser"
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Modelle: A leer nein, mit Blättern nein. B leer ja, mit Blättern nein. C beides ja.\nReihenfolge: anreißen, ausschneiden, Leim, auflegen, einschlagen, Innenstreifen, zuklappen und beschweren.\nRücken 20 mm: 20 + 5 + 20 + 5 + 20 = 70 mm.\nReserve Ordner: Rücken mindestens 30 mm, hier 35 mm. Leinen 20 + 8 + 35 + 8 + 20 = 91 mm. Ein Gelenk von 8 mm passt, weil die Pappe 3 mm dick ist."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Die Modelle A, B und C und eine ganze Mappe mit genau dieser Pappe, diesem Leinen und Leim selbst bauen. Prüfen, ob Modell B die Blätter nicht fasst und die Mappe schließt.",
+    "tage": 5
+   },
+   {
+    "t": "Je Kind 2 Deckel (160 × 230 mm) und 1 Rücken (15 × 230 mm) aus 2 mm Pappe mit der Handhebelschere schneiden, Laufrichtung parallel zur 230-mm-Kante, dazu 4 Ersatzsätze",
+    "tage": 2
+   },
+   {
+    "t": "Pappstücke und Rückenstreifen für die Modelle, Abstandsstreifen 5 mm und 6 Schablonen (65 × 270 mm mit Schlitzen an den Linien) zuschneiden",
+    "tage": 2
+   },
+   {
+    "t": "Zwei Vorführmappen bauen: eine mit aneinanderstoßenden Deckeln, eine mit Leinengelenk",
+    "tage": 1
+   },
+   {
+    "t": "Holzleim und Wasser im Verhältnis 3:2 in verschließbaren Gläsern anmischen, Tische mit Zeitung abdecken, Bücherstapel bereitlegen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Rücken für dicke Blätter",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Legt jedem Paar einen etwa 3 cm dicken Blätterstapel oder ein Buch hin: „Dafür soll eine Mappe her. Die Pappe ist jetzt 3 mm dick. Plant Rücken, Gelenke und Leinenbreite.“\nFragt: „Was passiert, wenn ihr den 15-mm-Rücken nehmt?“",
+   "kinder": "Messen die Dicke, legen Rücken und Gelenkbreite fest und rechnen die Leinenbreite aus, zum Beispiel 20 + 8 + 35 + 8 + 20 = 91 mm.\nBegründen: „Mit 15 mm geht der Deckel nicht zu, er steht schräg.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 dickes Buch oder Stapel, 1 Lineal"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen die Regel auf ein neues Maß und müssen Rücken und Gelenk getrennt bedenken. Sie lohnt sich, wenn die Mappen schon beschwert liegen."
+  },
+  "dida": {
+   "exemplar": "Die Mappe zeigt, wie man zwei steife Teile beweglich verbindet: Starr ist die Pappe, beweglich nur das Gewebe im Spalt. Dasselbe Prinzip steckt in Buchdecken und Ordnern. Wer die Maße hier begründen kann, kann auch ein anderes Format planen.",
+   "gegenwart": "Ordner, gebundene Bücher und Sammelmappen klappen die Kinder täglich auf und zu. Die schmale Rille neben dem Buchrücken haben sie oft berührt, ohne zu fragen, wozu sie da ist.",
+   "zukunft": "Die Gelenkverbindung ist im Lehrplan Teil der komplexen Buchbindearbeit, zu der später das Beziehen der Deckel und die Leinenecken kommen. Vom Anreißplan in Millimetern zum passenden Werkstück führt auch der Weg zu jeder weiteren technischen Skizze.",
+   "struktur": "Vier Größen hängen zusammen: die Pappendicke, die Dicke des Inhalts, die Rückenbreite und die Gelenkbreite. Die Leinenbreite ergibt sich aus Rücken, zwei Gelenken und zweimal 20 mm Auflage auf den Deckeln. Fehlt der Spalt, kann sich nichts biegen; fehlt der Rücken, passt der Inhalt nicht hinein.",
+   "zugang": "Zwei fast gleiche Mappen, von denen nur eine schließt, werfen die Frage ohne Erklärung auf. An den kleinen Klebebandmodellen kann jedes Paar den Grund in wenigen Minuten selbst ertasten.",
+   "reduktion": "Ausgewählt ist allein die Gelenkverbindung mit festen Maßen für alle. Bezugspapier, Spiegel und Verschluss bleiben weg. Dass der Spalt 5 mm beträgt, ist eine Festlegung für 2 mm Pappe; die Kinder halten nur fest, dass er breiter sein muss, je dicker die Pappe ist.",
+   "methodik": "Erst wird am billigen Modell erprobt, dann nach Plan gebaut, damit die Maße schon einen Sinn haben, bevor gemessen wird. Ein bloßes Vormachen der fertigen Mappe würde den Spalt zur Vorschrift machen. Jedes Kind baut eine eigene Mappe, das Nachbarkind hält nur, weil beim Auflegen auf das nasse Leinen zwei Hände nicht reichen.",
+   "diff": "Alle erproben die Modelle, reißen an, leimen und prüfen. Basis hat Schablone und zwei Abstandsstreifen, Erweitert reißt frei an, rechnet für einen breiteren Rücken und klebt Leinenecken. Wer beim Anreißen nach dem ersten Strich nicht von derselben Kante weitermisst, bekommt die Schablone.",
+   "schwierig": "Kinder messen jede Linie von der vorherigen aus: auf die linke Kante als gemeinsamen Nullpunkt zeigen und nachmessen lassen. Manche halten enge Deckel für stabiler: Modell A noch einmal zuklappen lassen. Liegt ein Deckel schief auf dem nassen Leinen, wird er sofort abgehoben und an der Linie neu angelegt."
+  }
  },
  "blaetter": [
   {
@@ -453,13 +569,21 @@
      "typ": "text"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20940%20740%22%20width%3D%22940%22%20height%3D%22740%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%22392.0%22%20y%3D%2270%22%20width%3D%22149.5%22%20height%3D%22621.0%22%20fill%3D%22%232f4f86%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%2270%22%20y%3D%22116.0%22%20width%3D%22368.0%22%20height%3D%22529.0%22%20fill%3D%22%23cdb592%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20fill-opacity%3D%220.94%22/%3E%3Crect%20x%3D%22449.5%22%20y%3D%22116.0%22%20width%3D%2234.5%22%20height%3D%22529.0%22%20fill%3D%22%23cdb592%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22495.49999999999994%22%20y%3D%22116.0%22%20width%3D%22368.0%22%20height%3D%22529.0%22%20fill%3D%22%23cdb592%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20fill-opacity%3D%220.94%22/%3E%3Ctext%20x%3D%22231.0%22%20y%3D%22369.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2230%22%20fill%3D%22%231e2633%22%3EDeckel%3C/text%3E%3Ctext%20x%3D%22691.0%22%20y%3D%22369.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2230%22%20fill%3D%22%231e2633%22%3EDeckel%3C/text%3E%3Ctext%20x%3D%22466.74999999999994%22%20y%3D%22369.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20transform%3D%22rotate%28-90%20466.74999999999994%20369.0%29%22%3ER%C3%BCcken%3C/text%3E%3Cpath%20d%3D%22M70%20721.0L438.0%20721.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M62%20729.0L78%20713.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M430.0%20729.0L446.0%20713.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22254.0%22%20y%3D%22713.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2222%22%20fill%3D%22%23d1492e%22%3E160%20mm%3C/text%3E%3Cpath%20d%3D%22M495.49999999999994%20721.0L863.4999999999999%20721.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M487.49999999999994%20729.0L503.49999999999994%20713.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M855.4999999999999%20729.0L871.4999999999999%20713.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22679.4999999999999%22%20y%3D%22713.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2222%22%20fill%3D%22%23d1492e%22%3E160%20mm%3C/text%3E%3Cpath%20d%3D%22M392.0%2045L541.5%2045%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M384.0%2053L400.0%2037%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M533.5%2053L549.5%2037%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22466.75%22%20y%3D%2237.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2222%22%20fill%3D%22%23d1492e%22%3ELeinen%2065%20mm%3C/text%3E%3Cpath%20d%3D%22M45%20116.0L45%20645.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M37%20116.0L53%20116.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M37%20645.0L53%20645.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2235.0%22%20y%3D%22380.5%22%20text-anchor%3D%22middle%22%20font-size%3D%2222%22%20fill%3D%22%23d1492e%22%20transform%3D%22rotate%28-90%2035.0%20380.5%29%22%3E230%20mm%3C/text%3E%3Cpath%20d%3D%22M903.4999999999999%2070L903.4999999999999%20691.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M895.4999999999999%2070L911.4999999999999%2070%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M895.4999999999999%20691.0L911.4999999999999%20691.0%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22893.4999999999999%22%20y%3D%22380.5%22%20text-anchor%3D%22middle%22%20font-size%3D%2222%22%20fill%3D%22%23d1492e%22%20transform%3D%22rotate%28-90%20893.4999999999999%20380.5%29%22%3E270%20mm%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 940 740' width='940' height='740' font-family='Arial,sans-serif'><rect x='392.0' y='70' width='149.5' height='621.0' fill='%232f4f86' stroke='%231e2633' stroke-width='2.5' /><rect x='70' y='116.0' width='368.0' height='529.0' fill='%23cdb592' stroke='%231e2633' stroke-width='2.5' fill-opacity='0.94'/><rect x='449.5' y='116.0' width='34.5' height='529.0' fill='%23cdb592' stroke='%231e2633' stroke-width='2.5' /><rect x='495.5' y='116.0' width='368.0' height='529.0' fill='%23cdb592' stroke='%231e2633' stroke-width='2.5' fill-opacity='0.94'/><text x='231.0' y='369.0' text-anchor='middle' font-size='30' fill='%231e2633'>Deckel</text><text x='691.0' y='369.0' text-anchor='middle' font-size='30' fill='%231e2633'>Deckel</text><text x='466.75' y='369.0' text-anchor='middle' font-size='18' fill='%231e2633' transform='rotate(-90 466.75 369.0)'>Rücken</text><path d='M70 721.0L438.0 721.0' stroke='%23d1492e' stroke-width='2'/><path d='M62 729.0L78 713.0' stroke='%23d1492e' stroke-width='2.5'/><path d='M430.0 729.0L446.0 713.0' stroke='%23d1492e' stroke-width='2.5'/><text x='254.0' y='713.0' text-anchor='middle' font-size='22' fill='%23d1492e'>160 mm</text><path d='M495.5 721.0L863.5 721.0' stroke='%23d1492e' stroke-width='2'/><path d='M487.5 729.0L503.5 713.0' stroke='%23d1492e' stroke-width='2.5'/><path d='M855.5 729.0L871.5 713.0' stroke='%23d1492e' stroke-width='2.5'/><text x='679.5' y='713.0' text-anchor='middle' font-size='22' fill='%23d1492e'>160 mm</text><path d='M392.0 45L541.5 45' stroke='%23d1492e' stroke-width='2'/><path d='M384.0 53L400.0 37' stroke='%23d1492e' stroke-width='2.5'/><path d='M533.5 53L549.5 37' stroke='%23d1492e' stroke-width='2.5'/><text x='466.75' y='37.0' text-anchor='middle' font-size='22' fill='%23d1492e'>Leinen 65 mm</text><path d='M45 116.0L45 645.0' stroke='%23d1492e' stroke-width='2'/><path d='M37 116.0L53 116.0' stroke='%23d1492e' stroke-width='2.5'/><path d='M37 645.0L53 645.0' stroke='%23d1492e' stroke-width='2.5'/><text x='35.0' y='380.5' text-anchor='middle' font-size='22' fill='%23d1492e' transform='rotate(-90 35.0 380.5)'>230 mm</text><path d='M903.5 70L903.5 691.0' stroke='%23d1492e' stroke-width='2'/><path d='M895.5 70L911.5 70' stroke='%23d1492e' stroke-width='2.5'/><path d='M895.5 691.0L911.5 691.0' stroke='%23d1492e' stroke-width='2.5'/><text x='893.5' y='380.5' text-anchor='middle' font-size='22' fill='%23d1492e' transform='rotate(-90 893.5 380.5)'>270 mm</text></svg>",
      "ratio": 0.787,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
      "typ": "bild"
+    },
+    {
+     "anw": "Rechne nach: Wie breit und wie hoch wird der Leinenstreifen? Schreibe beide Rechnungen auf.",
+     "loesung": "Breite: 20 + 5 + 15 + 5 + 20 = 65 mm. Höhe: 20 + 230 + 20 = 270 mm.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
@@ -472,7 +596,7 @@
      "typ": "text"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20900%20620%22%20width%3D%22900%22%20height%3D%22620%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%22130%22%20y%3D%2290%22%20width%3D%22650%22%20height%3D%22470%22%20fill%3D%22%23dfe6f5%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20/%3E%3Cpath%20d%3D%22M330%2090v470%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2210%207%22/%3E%3Cpath%20d%3D%22M380%2090v470%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2210%207%22/%3E%3Cpath%20d%3D%22M530%2090v470%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2210%207%22/%3E%3Cpath%20d%3D%22M580%2090v470%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2210%207%22/%3E%3Cpath%20d%3D%22M130%20200h650%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2210%207%22/%3E%3Cpath%20d%3D%22M130%20450h650%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-dasharray%3D%2210%207%22/%3E%3Cpath%20d%3D%22M130%2070L330%2070%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M122%2078L138%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M322%2078L338%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22230.0%22%20y%3D%2262.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%23d1492e%22%3E20%3C/text%3E%3Cpath%20d%3D%22M330%2070L380%2070%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M322%2078L338%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M372%2078L388%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22355.0%22%20y%3D%2262.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%23d1492e%22%3E5%3C/text%3E%3Cpath%20d%3D%22M380%2070L530%2070%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M372%2078L388%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M522%2078L538%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22455.0%22%20y%3D%2262.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%23d1492e%22%3E15%3C/text%3E%3Cpath%20d%3D%22M530%2070L580%2070%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M522%2078L538%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M572%2078L588%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22555.0%22%20y%3D%2262.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%23d1492e%22%3E5%3C/text%3E%3Cpath%20d%3D%22M580%2070L780%2070%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M572%2078L588%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M772%2078L788%2062%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22680.0%22%20y%3D%2262.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%23d1492e%22%3E20%3C/text%3E%3Cpath%20d%3D%22M100%2090L100%20200%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M92%2090L108%2090%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M92%20200L108%20200%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2290.0%22%20y%3D%22145.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%23d1492e%22%20transform%3D%22rotate%28-90%2090.0%20145.0%29%22%3E20%3C/text%3E%3Cpath%20d%3D%22M100%20450L100%20560%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M92%20450L108%20450%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M92%20560L108%20560%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2290.0%22%20y%3D%22505.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%23d1492e%22%20transform%3D%22rotate%28-90%2090.0%20505.0%29%22%3E20%3C/text%3E%3Cpath%20d%3D%22M830%2090L830%20560%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M822%2090L838%2090%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M822%20560L838%20560%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22820.0%22%20y%3D%22325.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2226%22%20fill%3D%22%23d1492e%22%20transform%3D%22rotate%28-90%20820.0%20325.0%29%22%3E270%20%28verk%C3%BCrzt%20gezeichnet%29%3C/text%3E%3Ctext%20x%3D%22230%22%20y%3D%22325.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%231e2633%22%3EDeckel%3C/text%3E%3Ctext%20x%3D%22455.0%22%20y%3D%22325.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%231e2633%22%3ER%C3%BCcken%3C/text%3E%3Ctext%20x%3D%22680%22%20y%3D%22325.0%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20fill%3D%22%231e2633%22%3EDeckel%3C/text%3E%3Ctext%20x%3D%22455.0%22%20y%3D%22605%22%20text-anchor%3D%22middle%22%20font-size%3D%2226%22%20fill%3D%22%231e2633%22%3EAlle%20Ma%C3%9Fe%20in%20Millimetern.%20Leinen%2065%20mm%20breit.%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 620' width='900' height='620' font-family='Arial,sans-serif'><rect x='130' y='90' width='650' height='470' fill='%23dfe6f5' stroke='%231e2633' stroke-width='2.5' /><path d='M330 90v470' stroke='%231e2633' stroke-width='2.5' stroke-dasharray='10 7'/><path d='M380 90v470' stroke='%231e2633' stroke-width='2.5' stroke-dasharray='10 7'/><path d='M530 90v470' stroke='%231e2633' stroke-width='2.5' stroke-dasharray='10 7'/><path d='M580 90v470' stroke='%231e2633' stroke-width='2.5' stroke-dasharray='10 7'/><path d='M130 200h650' stroke='%231e2633' stroke-width='2.5' stroke-dasharray='10 7'/><path d='M130 450h650' stroke='%231e2633' stroke-width='2.5' stroke-dasharray='10 7'/><path d='M130 70L330 70' stroke='%23d1492e' stroke-width='2'/><path d='M122 78L138 62' stroke='%23d1492e' stroke-width='2.5'/><path d='M322 78L338 62' stroke='%23d1492e' stroke-width='2.5'/><text x='230.0' y='62.0' text-anchor='middle' font-size='28' fill='%23d1492e'>20</text><path d='M330 70L380 70' stroke='%23d1492e' stroke-width='2'/><path d='M322 78L338 62' stroke='%23d1492e' stroke-width='2.5'/><path d='M372 78L388 62' stroke='%23d1492e' stroke-width='2.5'/><text x='355.0' y='62.0' text-anchor='middle' font-size='28' fill='%23d1492e'>5</text><path d='M380 70L530 70' stroke='%23d1492e' stroke-width='2'/><path d='M372 78L388 62' stroke='%23d1492e' stroke-width='2.5'/><path d='M522 78L538 62' stroke='%23d1492e' stroke-width='2.5'/><text x='455.0' y='62.0' text-anchor='middle' font-size='28' fill='%23d1492e'>15</text><path d='M530 70L580 70' stroke='%23d1492e' stroke-width='2'/><path d='M522 78L538 62' stroke='%23d1492e' stroke-width='2.5'/><path d='M572 78L588 62' stroke='%23d1492e' stroke-width='2.5'/><text x='555.0' y='62.0' text-anchor='middle' font-size='28' fill='%23d1492e'>5</text><path d='M580 70L780 70' stroke='%23d1492e' stroke-width='2'/><path d='M572 78L588 62' stroke='%23d1492e' stroke-width='2.5'/><path d='M772 78L788 62' stroke='%23d1492e' stroke-width='2.5'/><text x='680.0' y='62.0' text-anchor='middle' font-size='28' fill='%23d1492e'>20</text><path d='M100 90L100 200' stroke='%23d1492e' stroke-width='2'/><path d='M92 90L108 90' stroke='%23d1492e' stroke-width='2.5'/><path d='M92 200L108 200' stroke='%23d1492e' stroke-width='2.5'/><text x='90.0' y='145.0' text-anchor='middle' font-size='28' fill='%23d1492e' transform='rotate(-90 90.0 145.0)'>20</text><path d='M100 450L100 560' stroke='%23d1492e' stroke-width='2'/><path d='M92 450L108 450' stroke='%23d1492e' stroke-width='2.5'/><path d='M92 560L108 560' stroke='%23d1492e' stroke-width='2.5'/><text x='90.0' y='505.0' text-anchor='middle' font-size='28' fill='%23d1492e' transform='rotate(-90 90.0 505.0)'>20</text><path d='M830 90L830 560' stroke='%23d1492e' stroke-width='2'/><path d='M822 90L838 90' stroke='%23d1492e' stroke-width='2.5'/><path d='M822 560L838 560' stroke='%23d1492e' stroke-width='2.5'/><text x='820.0' y='325.0' text-anchor='middle' font-size='26' fill='%23d1492e' transform='rotate(-90 820.0 325.0)'>270 (verkürzt gezeichnet)</text><text x='230' y='325.0' text-anchor='middle' font-size='28' fill='%231e2633'>Deckel</text><text x='455.0' y='325.0' text-anchor='middle' font-size='28' fill='%231e2633'>Rücken</text><text x='680' y='325.0' text-anchor='middle' font-size='28' fill='%231e2633'>Deckel</text><text x='455.0' y='605' text-anchor='middle' font-size='26' fill='%231e2633'>Alle Maße in Millimetern. Leinen 65 mm breit.</text></svg>",
      "ratio": 0.689,
      "breite": 85,
      "align": "mitte",

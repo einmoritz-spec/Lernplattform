@@ -138,7 +138,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Setzt eine runde Pappscheibe direkt auf die Motorwelle, stellt kleine Figuren darauf und schaltet den Motor ein. Die Figuren fliegen weg.\nFragt: „Was passiert? Was müsste anders sein?“\nSammelt: Das Karussell dreht zu schnell. Schreibt die Forscherfrage an: Wie wird unser Karussell langsam?\nFührt die Wörter Motorwelle, Arbeitsorgan und direkter Antrieb am Modell ein.",
+    "lehrer": "Setzt eine runde Pappscheibe direkt auf die Motorwelle, stellt kleine Figuren etwa 4 cm von der Mitte darauf und schaltet den Motor ein. Die Figuren rutschen herunter.\nFragt: „Was passiert? Was müsste anders sein?“\nSammelt: Das Karussell dreht zu schnell. Schreibt die Forscherfrage an: Wie wird unser Karussell langsam?\nFührt die Wörter Motorwelle, Arbeitsorgan und direkter Antrieb am Modell ein.",
     "kinder": "Beobachten und beschreiben: „Viel zu schnell“, „Die Figuren fallen runter“.\nSchlagen Ideen vor: schwächere Batterie, größere Scheibe, Bremse, Rad dazwischen.\nZeigen mit Gesten, wie die Bewegung weitergeht.",
     "medien": [
      {
@@ -146,7 +146,7 @@
       "name": "Motor mit Batterie, Pappscheibe mit Figuren"
      }
     ],
-    "kommentar": "Das zu schnelle Karussell schafft ein echtes Problem. Die Gesten helfen Kindern, räumliche Ideen zu zeigen, für die ihnen noch die Wörter fehlen [[moeller18 159]]."
+    "kommentar": "Das zu schnelle Karussell schafft ein Problem, das die Kinder lösen wollen. Gesten lassen sie Ideen zeigen, für die ihnen noch Wörter fehlen."
    },
    {
     "phase": "Planung",
@@ -163,7 +163,7 @@
      1,
      2
     ],
-    "lehrer": "Zeigt zwei Scheiben auf einem Brett, verbunden mit einem Gummiring. Benennt Antriebsscheibe, Abtriebsscheibe und Treibriemen. Sagt: „Das ist ein indirekter Antrieb.“\nFragt: „Wenn ich die gelbe Scheibe einmal drehe, was macht die blaue?“\nLässt zu den Aufbauten A, B und C vermuten und hält die Vermutungen fest.\nKlärt Rollen: Dreher, Zähler, Schreiber. Zeigt den Klebepunkt als Zählmarke.",
+    "lehrer": "Zeigt zwei Scheiben auf einem Brett, verbunden mit einem Gummiring. Benennt Antriebsscheibe, Abtriebsscheibe und Treibriemen. Sagt: „Das ist ein indirekter Antrieb.“\nFragt: „Wenn ich die gelbe Scheibe einmal drehe, was macht die blaue?“\nLässt zu den Aufbauten A, B und C vermuten und hält die Vermutungen fest.\nKlärt vier Rollen mit den Rollenkarten: Dreher, Zähler, Schreiber, Prüfer. Zeigt den Klebepunkt als Zählmarke.",
     "kinder": "Benennen die Teile am Modell.\nVermuten, zum Beispiel „Die große dreht langsamer“ oder „Die große dreht schneller, weil sie größer ist“.\nWählen eine Rolle und wiederholen die Aufgabe.",
     "medien": [
      {
@@ -173,9 +173,14 @@
      {
       "typ": "frei",
       "name": "Modell mit zwei Scheiben, Gummiring und Klebepunkt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
      }
     ],
-    "kommentar": "Die Vermutung „Das große Rad ist schneller“ ist typisch. Sie bleibt an der Tafel stehen, damit die Kinder sie am Modell selbst prüfen."
+    "kommentar": "Die Vermutung „Die große Scheibe ist schneller“ bleibt an der Tafel stehen, damit die Kinder sie am Modell selbst prüfen. Vier Rollen geben jedem Kind eine Aufgabe."
    },
    {
     "phase": "Arbeitsphase Versuch",
@@ -193,7 +198,7 @@
      5
     ],
     "lehrer": "Gibt jeder Gruppe ein Brett mit zwei Achsen, Scheiben (4 cm und 8 cm), Gummiring und Klebepunkten.\nGeht herum und fragt: „Wie oft habt ihr gedreht? Wo steht der Klebepunkt, wenn eine Runde vorbei ist?“\nPrüft die Riemenspannung: „Rutscht der Gummiring?“\nSchnelle Gruppen bauen den Riemen gekreuzt und beschreiben, was sich an der Drehrichtung ändert.",
-    "kinder": "Bauen A, B und C nacheinander auf.\nEin Kind dreht langsam und gleichmäßig, eines zählt die blauen Runden, eines trägt ein.\nFüllen Tabelle und Lückentext aus und wechseln die Rollen.",
+    "kinder": "Bauen A, B und C nacheinander auf.\nEin Kind dreht langsam und gleichmäßig am Griffstift, eines zählt die blauen Runden, eines trägt ein, eines prüft, ob der Riemen rutscht, und zählt leise mit.\nFüllen Tabelle und Lückentext aus und wechseln die Rollen.",
     "medien": [
      {
       "typ": "blatt",
@@ -212,17 +217,32 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
      }
     ],
-    "kommentar": "Gedreht wird mit der Hand, weil die Kinder so Runden zählen können. Mit Motor ginge das zu schnell. Die festen Zahlen 10, 5 und 10 machen das Verhältnis ablesbar, ohne zu rechnen.",
+    "kommentar": "Gedreht wird mit der Hand, weil man so Runden zählen kann. Die Zahlen 10 und 5 machen das Verhältnis ablesbar, ohne zu rechnen.",
     "auftrag": [
      "25 Minuten",
      "Baut A, B und C, dreht an der gelben Scheibe und zählt die Runden der blauen.",
-     "In der Gruppe mit Dreher, Zähler und Schreiber",
+     "In der Vierergruppe mit Dreher, Zähler, Schreiber und Prüfer",
      "Bild auf dem Blatt, Klebepunkt als Marke, fertiger Aufbau am Lehrertisch",
      "Fertig, wenn Tabelle und Lückentext ausgefüllt sind.",
      "Vergleicht eure Werte mit der Nachbargruppe.",
      "Forscherblatt „Wer dreht schneller?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Lehrkraft stellt die Achsen in festem Abstand bereit. Die Gruppe baut A und B nach dem Bild und zählt mit dem Klebepunkt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor jedem Aufbau die Zahl vorher, baut auch C und danach den gekreuzten Riemen und beschreibt die Drehrichtung."
+     }
     ]
    },
    {
@@ -250,9 +270,14 @@
      {
       "typ": "frei",
       "name": "Bild „Riemengetriebe: offen und gekreuzt“ von der Themenseite der App"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die gemeinsame Tabelle macht Messfehler sichtbar und sichert die Regel an drei Fällen. Erst jetzt wird der Merksatz formuliert."
+    "kommentar": "Die gemeinsame Tabelle macht Messfehler sichtbar. Der Merksatz wird erst formuliert, wenn drei Fälle nebeneinanderstehen."
    },
    {
     "phase": "Anwendung",
@@ -270,7 +295,7 @@
      5
     ],
     "lehrer": "Gibt jeder Gruppe zusätzlich einen Motor mit Batterie und eine Pappscheibe für das Karussell.\nAuftrag: „Plant zuerst auf dem Blatt, dann baut ihr euer langsames Karussell.“\nFragt: „Welche Scheibe sitzt auf der Motorwelle? Wo braucht ihr eine Abdeckung?“\nLässt den Motor erst nach der Kontrolle von Riemen und Abdeckung einschalten.\nSchnelle Gruppen überlegen eine zweite Übersetzung.",
-    "kinder": "Kreuzen und schreiben die Planung auf das Blatt.\nMontieren: kleine Scheibe auf die Motorwelle, große an die Karussellachse, Gummiring spannen.\nBauen eine Abdeckung aus Karton um Riemen und Scheiben.\nTesten und setzen die Figuren auf. Passt es nicht, ändern sie etwas und testen erneut.",
+    "kinder": "Kreuzen und schreiben die Planung auf das Blatt.\nMontieren: kleine Scheibe auf die Motorwelle, große an die Karussellachse, Gummiring spannen.\nBauen eine Abdeckung aus Karton um Riemen und Scheiben.\nTesten und setzen die Figuren etwa 4 cm von der Mitte auf. Passt es nicht, ändern sie etwas und testen erneut.",
     "medien": [
      {
       "typ": "blatt",
@@ -286,13 +311,13 @@
       "name": "Ideen: Karussell mit Riemengetriebe"
      }
     ],
-    "kommentar": "Jetzt wenden die Kinder die Regel an, um ein Problem zu lösen. Die Abdeckung gehört zum Modell, weil drehende Teile Haare und Finger erfassen können.",
+    "kommentar": "Die Regel wird zum Lösen des Anfangsproblems gebraucht. Die Abdeckung gehört zum Modell, weil drehende Teile Haare und Finger erfassen können.",
     "auftrag": [
      "22 Minuten",
      "Plant auf dem Blatt, baut das Karussell, testet und verbessert.",
      "In der Gruppe mit neuen Rollen",
      "Werte vom Forscherblatt, Bild mit den zwei Antrieben",
-     "Fertig, wenn die Figuren beim Drehen stehen bleiben und eine Abdeckung sitzt.",
+     "Fertig, wenn die Figuren beim Drehen oben bleiben und eine Abdeckung sitzt.",
      "Lehrkraft prüft Riemen und Abdeckung vor dem Einschalten.",
      "Blatt „Unser Karussell soll langsam fahren“"
     ]
@@ -317,13 +342,18 @@
      {
       "typ": "frei",
       "name": "ein fertiges Karussell einer Gruppe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfang"
      }
     ],
-    "kommentar": "Die Umkehrfrage prüft, ob die Regel verstanden ist und nicht nur auswendig gelernt wurde. Die Daumenprobe zeigt, wer den Zusammenhang noch einmal am Modell braucht."
+    "kommentar": "Die Umkehrfrage prüft, ob die Regel verstanden ist. Die Daumenprobe zeigt, wer den Zusammenhang noch einmal am Modell braucht."
    }
   ],
-  "material": "Für die Lehrkraft: langsam laufender Motor (Getriebemotor) mit Batterie, Pappscheibe mit Figuren, großes Modell mit zwei Scheiben, Gummiring und Klebepunkt, Tafeltabelle, Bild „Riemengetriebe“ von der Themenseite der App\nFür jede Gruppe (Versuch): Brett mit zwei Achsen, Pappscheiben 4 cm und 8 cm (je zwei), Gummiringe, Klebepunkte, Forscherblatt\nFür jede Gruppe (Karussell): langsam laufender Motor (Getriebemotor), Batterie 4,5 V, Brett mit Lager für die Karussellachse, kleine und große Scheibe, Karton für die Abdeckung, Schere, Klebeband, Figuren, Planungsblatt\nVorher ausprobieren: Scheiben mit Loch passend zur Achse, Gummiring nicht zu locker, Zählung A, B und C selbst durchführen.\nEin einfacher Spielzeugmotor dreht viele tausend Mal in der Minute, dann reicht die Übersetzung von 4 cm auf 8 cm nicht. Einen langsam laufenden Motor wählen (etwa 150 Umdrehungen in der Minute) und testen: Beim direkten Antrieb rutschen die Figuren herunter, mit dem Riemengetriebe bleiben sie stehen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Regel steht im Mittelpunkt: Die größere Abtriebsscheibe dreht sich langsamer. Zahnräder, Kette und Umpolen folgen in späteren Stunden.\n– Erst mit der Hand messen, dann mit dem Motor anwenden.\n\nDifferenzierung\n– Basis: fertige Aufbauten mit Klebepunkt, Musteraufbau am Lehrertisch, nur A und B messen, Karussell nach Bild montieren.\n– Erweitert: Riemen kreuzen und Drehrichtung beschreiben, zweite Übersetzung entwerfen, Vorhersage vor jeder Messung.\n– Sprache: Antriebsscheibe, Abtriebsscheibe, Riemen und Drehzahl mit Bild an die Tafel hängen.\n– Rollen: Dreher, Zähler und Schreiber wechseln, so findet jedes Kind eine passende Aufgabe.\n\nSicherheit\n– Finger, lange Haare und Schmuck fern von drehenden Teilen halten. Vor dem Einschalten Abdeckung prüfen.\n– Nur Batterien verwenden, nie Netzstrom. Den Motor zum Ändern ausschalten.\n– Gummiringe nicht auf Personen spannen.\n\nWenn die Zeit knapp wird\n– Aufbau C weglassen und den Motor mit fertigen Scheiben als Lehrerversuch zeigen.",
+  "material": "Lehrkraft: 1 Getriebemotor mit 4,5-V-Batterie, Pappscheibe mit Figuren, großes Modell mit zwei Scheiben, Gummiring und Klebepunkt\nJe Gruppe (6): Brett mit zwei Achsen, je 2 Scheiben mit 4 cm und 8 cm, Gummiringe, Klebepunkte; 1 Getriebemotor, 1 Batterie 4,5 V mit 2 Kabeln, Brett mit Lager für die Karussellachse, 1 Karussellscheibe aus Pappe (etwa 12 cm), Figuren, Karton, Schere, Klebeband\nJe Kind: beide Blätter",
+  "notizen": "Plan B\n– Zeit knapp: Aufbau C weglassen oder das Karussell einer Gruppe als Lehrerversuch fertig bauen.\n– Motor zieht den Riemen nicht: Riemen etwas lockern oder Batterie wechseln.\nErwartete Ergebnisse\n– A: Blau 5-mal. B: Blau 10-mal. C: Blau 10-mal. Kleine Scheibe an den Motor, große an die Karussellachse.\nSicherheit\n– Finger, lange Haare und Schmuck fern von drehenden Teilen. Vor dem Einschalten Abdeckung und Riemen prüfen lassen.\n– Nur Batterien, nie Netzstrom. Zum Ändern Motor ausschalten. Batteriepole nie direkt verbinden.\n– Gummiringe nicht auf Personen spannen.",
   "sachanalyse": "Riemengetriebe\n– Auf der Antriebswelle am Motor und auf der Abtriebswelle sitzt je eine Riemenscheibe [[lpwe10 25]]\n– Je kleiner der Durchmesser eines Rades, desto größer seine Drehzahl, ein doppelt so großes Rad dreht sich nur halb so oft [[leizahn]]\n– In einem Versuch ermitteln die Kinder, wie die Drehzahl vom Scheibendurchmesser abhängt [[lpwe10 26]]\nDirekter und indirekter Antrieb\n– Beim direkten Antrieb sitzt das Arbeitsorgan auf der Motorwelle und dreht so schnell wie der Motor [[lpwe10 25]]\n– Beim indirekten Antrieb liegt ein Getriebe dazwischen, das Drehzahl, Kraft und Drehrichtung ändern kann [[lpwe10 25]]\n– Ein Elektromotor wandelt elektrische Energie in Bewegung um [[leies]]\nDas Modell\n– Zum Modell gehören ein stabiles Gestell, ein funktionsgerecht befestigter Motor und eine Schutzvorrichtung um drehende Teile [[lpwe10 25]]\nVorstellungen der Kinder\n– Zeichnungen und Gesten helfen Kindern, räumliche Anordnungen auszudrücken, weil Namen der Bauteile fehlen [[moeller18 159]]",
   "lernvoraussetzungen": "Die Kinder kennen Batterie, Motor und das Prinzip des geschlossenen Stromkreises. Sie zählen sicher und arbeiten in Gruppen. Getriebe sind ihnen vom Fahrrad bekannt, die Begriffe sind neu.",
   "lv": {
@@ -386,6 +416,123 @@
    "Die Schülerinnen und Schüler können mit den gemessenen Werten passend zum Auftrag „langsam“ die Scheiben für ein Karussell auswählen.",
    "Die Schülerinnen und Schüler können am eigenen Karussell-Modell nachvollziehbar begründen, warum ihre Wahl der Scheiben das Karussell langsam macht.",
    "Die Schülerinnen und Schüler können in der Gruppe mit festen Rollen verlässlich das Drehen, Zählen und Aufschreiben übernehmen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zweimal langsamer",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Zeichnet an die Tafel: kleine Scheibe am Motor, Riemen zur großen Scheibe. Auf derselben Achse sitzt noch eine kleine Scheibe, die eine zweite große antreibt.\nFragt: „Der Motor dreht 20-mal. Wie oft dreht die letzte Scheibe?“\nBei Bedarf: „Wie oft dreht sich die erste große? Was macht die kleine auf derselben Achse?“",
+   "kinder": "Überlegen still, dann zu viert, und zeigen die Schritte mit dem Finger.\nAntworten: „Die erste große dreht 10-mal. Die kleine auf derselben Achse auch. Die letzte dreht nur 5-mal.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Zeichnung Zweimal langsamer"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Halbierung zweimal nacheinander an und müssen mitdenken, dass Scheiben auf einer Achse gleich oft drehen. Lohnt sich für schnelle Gruppen oder wenn die Karussells früh laufen."
+  },
+  "dida": {
+   "exemplar": "Zwei Scheiben mit einem Riemen stehen für jedes Getriebe, das eine Drehung schneller oder langsamer macht. An ihnen sieht man die Beziehung zwischen Größe und Drehzahl, weil nichts verdeckt ist und sich die Runden zählen lassen.",
+   "gegenwart": "Karussells, Fahrräder und Küchengeräte drehen sich in der Umgebung der Kinder, und am Fahrrad haben viele beim Schalten gemerkt, dass sich etwas ändert. Warum ein Motor nicht alles mit seiner Geschwindigkeit antreibt, haben sie selten gefragt.",
+   "zukunft": "Die Messreihe bereitet den Vergleich von Zahnrädern und Kettenschaltung vor. Vermuten, zählen, in eine Tabelle schreiben und daraus eine Regel ziehen, braucht man auch in Sachunterricht und Mathematik.",
+   "struktur": "Der Riemen läuft an beiden Scheiben gleich weit, solange er nicht rutscht. Eine große Scheibe hat mehr Rand und braucht dafür weniger Runden. Darum hängt die Drehzahl am Abtrieb vom Verhältnis der Durchmesser ab und nicht von der Größe allein.",
+   "zugang": "Figuren, die vom Karussell rutschen, sind komisch und ärgerlich zugleich. Die Forscherfrage entsteht aus diesem Missgeschick. Am Ende fährt dasselbe Karussell mit dem eigenen Getriebe.",
+   "reduktion": "Ausgewählt sind zwei Scheibengrößen im Verhältnis eins zu zwei und der Riemen. Kraft, Kette, Zahnräder und das Umpolen bleiben weg. „Halb so oft“ gilt genau für diese Scheiben ohne Rutschen; kleine Abweichungen beim Zählen werden als Rutschen oder Messfehler besprochen.",
+   "methodik": "Erst wird mit der Hand gemessen und dann mit dem Motor gebaut, weil der Motor zum Zählen zu schnell ist. Die Regel steht so vor dem Karussell fest und die Kinder wählen ihre Scheiben mit Grund, statt zu probieren, bis es zufällig passt.",
+   "diff": "Alle messen, begründen und bauen ein Karussell. Die Basis hat vorbereitete Achsen, die Aufbauten A und B und das Bild in der Hand. Die Erweiterung sagt vorher, baut C und den gekreuzten Riemen. Entschieden wird nach Aufbau A: Wer sicher gezählt hat, darf vorhersagen.",
+   "schwierig": "Der Riemen rutscht oder springt ab: Achsabstand vergrößern oder engeren Gummiring nehmen. Die Kinder zählen die gelbe statt der blauen Scheibe: Klebepunkt nur auf Blau lassen. „Größer ist schneller“ bleibt: beide Scheiben nebeneinander abrollen und die Wege vergleichen."
+  },
+  "vorher": [
+   {
+    "t": "Langsam laufende Getriebemotoren (etwa 150 Umdrehungen in der Minute) und 4,5-V-Batterien mit Kabeln für 6 Gruppen beschaffen",
+    "tage": 14
+   },
+   {
+    "t": "Selbst testen: Beim direkten Antrieb rutschen die Figuren in 4 cm Abstand herunter, mit dem Riemengetriebe bleiben sie oben. Die Zählungen A, B und C durchführen",
+    "tage": 7
+   },
+   {
+    "t": "Scheiben mit 4 und 8 cm Durchmesser herstellen: je drei Lagen Pappe, die mittlere etwas kleiner, damit der Riemen in einer Rille läuft. Loch passend zur Achse, Griffstift außen ankleben",
+    "tage": 3
+   },
+   {
+    "t": "Bretter mit zwei Achsen und je ein Lager für die Karussellachse vorbereiten",
+    "tage": 3
+   },
+   {
+    "t": "Blätter kopieren, Karten drucken, je Gruppe eine Materialkiste packen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Dreher: langsam drehen",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Zähler: blaue Runden zählen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Schreiber: Werte eintragen",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Prüfer: Riemen ansehen",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie wird unser Karussell langsam?\n\nMotorwelle, Scheibe, Riemen\ndirekter Antrieb: Arbeitsorgan auf der Motorwelle\nindirekter Antrieb: ein Getriebe dazwischen\n\nAufbau     Gelb      Blau\nA          10-mal    __\nB          5-mal     __\nC          10-mal    __\n\nMerksatz: Ist die Abtriebsscheibe doppelt so groß, dreht sie sich nur halb so oft."
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfang",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wir nehmen die … Scheibe am Karussell, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zweimal langsamer",
+    "art": "text",
+    "text": "Zeichnung für die Tafel\n\nMotor: kleine Scheibe ── Riemen ── große Scheibe (Achse 2)\nAchse 2: kleine Scheibe ── Riemen ── große Scheibe (Achse 3)\n\nMotor 20-mal. Achse 2: 10-mal. Achse 3: 5-mal."
+   }
   ]
  },
  "blaetter": [

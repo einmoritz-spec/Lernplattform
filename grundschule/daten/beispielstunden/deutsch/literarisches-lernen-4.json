@@ -6,7 +6,7 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "In einer Geschichte Reden und Handeln einer Figur von ihren Gedanken und Gefühlen unterscheiden und die Deutung mit Textstellen begründen",
+  "grobziel": "Die Perspektive einer Figur übernehmen und ihr Reden von ihren Gedanken und Gefühlen unterscheiden",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,19 +14,19 @@
    ],
    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "th26-d-textwissen",
-    "t": "Fachbegriffe in der Auseinandersetzung mit Texten und Medien verwenden"
+    "id": "th26-d-mediennutzen",
+    "t": "die Perspektiven der handelnden Figuren übernehmen"
    }
   },
-  "grobziel2": "Textaussagen beim Lesen mit Stellen belegen",
+  "grobziel2": "Deutungen mit Stellen aus dem Text belegen",
   "grobMeta2": {
    "th": [
     "methode"
    ],
    "kb": "Lesen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "Aussagen mit Textstellen belegen,"
+    "id": "th26-d-15",
+    "t": "Informationen finden und diese mit Textstellen belegen"
    }
   },
   "kinderziel": "Heute finden wir heraus, was Ida sagt und was sie in Wirklichkeit fühlt.",
@@ -118,38 +118,34 @@
     "tage": 2
    },
    {
-    "t": "Die Geschichte einmal laut lesen und die Pausen nach „Babys“ und nach „geht“ einüben",
-    "tage": 1
-   },
-   {
-    "t": "Ein geknüpftes oder gedrehtes Armband aus Garn bereitlegen",
+    "t": "Die Geschichte einmal laut lesen und die Pausen nach „Babys“ und nach „Sie dreht sich nicht um“ einüben",
     "tage": 1
    }
   ],
   "phasen": [
    {
-    "phase": "Hinführung: Ein Armband",
+    "phase": "Hinführung: Glaubt ihr mir das?",
     "min": 5,
     "soz": [
      "kl"
     ],
     "ort": "Halbkreis",
     "methoden": [
-     "Stummer Impuls",
-     "Brainstorming"
+     "Vormachen",
+     "Unterrichtsgespräch"
     ],
     "tz": [
      4
     ],
-    "lehrer": "Legt ein geknüpftes Armband auf ein Tuch und wartet.\nFragt: „Wofür könnte jemand so etwas knüpfen?“\nSagt: „Heute hört ihr von Ida und Lena. Achtet darauf, was die beiden sagen und was sie tun.“",
-    "kinder": "Vermuten: „Für eine Freundin.“, „Zum Geburtstag.“, „Zum Abschied.“\nNennen, woran man merkt, dass ein Geschenk wichtig ist.",
+    "lehrer": "Verschränkt die Arme, schaut zur Seite und sagt leise: „Ist mir doch egal.“\nSagt den Satz noch einmal, diesmal gelangweilt und mit Gähnen.\nFragt: „Zweimal derselbe Satz. Wann glaubt ihr ihn, wann nicht? Woran seht ihr das?“\nSagt: „Heute hört ihr von Ida und Lena. Achtet darauf, was die beiden sagen und was sie tun.“",
+    "kinder": "Vergleichen: „Beim ersten Mal klang es traurig.“, „Du hast weggeschaut.“\nVermuten: „Vielleicht ist es doch nicht egal.“\nMerken sich die Hörfrage.",
     "medien": [
      {
       "typ": "frei",
-      "name": "1 Armband aus Garn"
+      "name": "Körper und Stimme der Lehrkraft"
      }
     ],
-    "kommentar": "Ein echter Gegenstand weckt Vermutungen und gibt dem Text einen Anker. Die Hörfrage lenkt von Beginn an auf den Unterschied von Sagen und Tun.",
+    "kommentar": "Derselbe Satz wirkt je nach Stimme und Haltung verschieden. So ist von Beginn an die Frage da, ob Worte und Inneres zusammenpassen, und die Körperhaltung wird als Hinweis eingeführt.",
     "kommentarAp": "Der stille Anfang lädt alle zum Vermuten ein. Jede Idee wird ohne Bewertung gehört."
    },
    {
@@ -413,7 +409,7 @@
    }
   ],
   "sachanalyse": "Innen und außen\n– Wer eine Figur nachvollzieht, muss vor allem ihr Inneres mit ihrem äußeren Handeln zusammenbringen [[spin06ll 9–10]]\n– Anfangs verstehen Kinder Texte meist aus der Sicht nur einer Figur, später setzen sie Figuren zueinander in Beziehung [[spin06ll 9–10]]\n– Beim Nachvollziehen wechseln Nähe und Abstand: Man findet Eigenes wieder und erlebt die Figur zugleich als fremd [[spin06ll 9–10]]\nZusammenhänge im Text\n– Manches versteht man erst, wenn man mehrere Textstellen verbindet [[spin06ll 10]]\n– Was im Alltag zufällig wäre, gewinnt im Text Bedeutung [[spin06ll 10]]\nDarstellen und Deuten\n– Gestik, Bild und Szene sind Wege, Eindrücke zu verarbeiten [[duncker99 12–15]]\n– Zu den Fähigkeiten im Literaturunterricht gehören das szenische Gestalten und das Aushalten von Mehrdeutigkeit [[zabka24 1–3]]\n– Literatur gibt heute Anlass, über sich und andere nachzudenken, statt Vorbilder zu liefern [[zabka24 3–4]]\n– Methoden brauchen ein klares Ziel, sonst wird aus dem Spielen bloßes Tun [[spin06ll 15–16]]",
-  "material": "1 Armband aus Garn, Tafel, je Kind Bleistift, Platz für sechs Standbilder",
+  "material": "Tafel, je Kind Bleistift, Platz für sechs Standbilder",
   "notizen": "Plan B\n– Standbilder sind zu unruhig: Nur drei Gruppen bauen vorn, die anderen beschreiben die Haltung am Platz.\n– Zeit knapp: Nur Stelle A und C, die Tabellenzeile B zu Hause oder am nächsten Tag.\nErwartete Ergebnisse\n– A: Ida will nicht zeigen, wie sehr sie sich freut oder wie traurig sie ist.\n– B: Der Stein steht für Wut oder Kummer, sie dreht sich nicht um, damit Lena keine Tränen sieht.\n– C: Die Faust zeigt, dass ihr das Band wichtig ist, obwohl sie „egal“ sagt.\nSicherheit\n– Beim Stein kickt niemand wirklich; nur die Bewegung zeigen.\n– Berühren nur an der Schulter und nur mit Einverständnis.",
   "lernvoraussetzungen": "Die Kinder lesen kurze erzählende Texte selbstständig, können in Gruppen Rollen verteilen und eine Meinung mit einem Satz begründen.",
   "lv": {
@@ -514,7 +510,7 @@
      "niveaus": [
       "1"
      ],
-     "zeilen": 2,
+     "zeilen": 4,
      "lin": "3"
     },
     {
@@ -552,21 +548,21 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 18,
+     "zh": 26,
      "breiten": "inhalt",
      "senk": "mitte"
     },
     {
      "typ": "aufgabe",
      "anw": "Was denkt Lena, als Ida geht? Schreibe einen Satz in der Ich-Form.",
-     "z": 2,
+     "z": 4,
      "niveau": 2,
      "loesung": "Zum Beispiel: Ich glaube, ich bin ihr ganz egal."
     },
     {
      "typ": "aufgabe",
      "anw": "Stell dir vor, Lena sieht im Auto Idas Faust. Was denkt sie jetzt? Was ist anders als vorher?",
-     "z": 3,
+     "z": 5,
      "niveau": 3,
      "loesung": "Zum Beispiel: Vorher dachte ich, ich bin ihr egal. Jetzt weiß ich, dass sie traurig ist."
     }

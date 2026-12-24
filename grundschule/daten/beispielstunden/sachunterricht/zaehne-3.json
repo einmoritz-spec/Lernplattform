@@ -429,14 +429,19 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Ei, Tafelbild"
+      "name": "1 Ei, Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen und Tafelbild"
      }
     ],
     "kommentar": "Die Eingangsfrage wird mit eigenen Worten beantwortet."
    }
   ],
   "material": "8 hart gekochte weiße Eier (6 und 2 Ersatz), abgekühlt\nJe Gruppe: 1 Tube oder Klecks Fluorid-Zahnpasta ohne Calciumcarbonat, Schale, Glas mit etwa 250 ml Speiseessig (5 Prozent), Löffel, Küchenpapier, Lupe, Bleistift\nZahnbild, Timer, Waschbecken",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Säure greift harte Stoffe an, Putzen mit Fluorid-Zahnpasta schützt. Der Versuch zeigt das an einem Modell und hat Grenzen.\n– Fluorid als Schutz ist Wissen aus Quellen, nicht Ergebnis dieses Versuchs.\nDifferenzierung\n– Basis: Vermutung ankreuzen, Karten ordnen, beide Hälften zeichnen.\n– Erweitert: Beschreibung mit Zeit, Grenzen des Versuchs, neue Forschungsfrage.\nSicherheit\n– Keine Essigessenz, nur Speiseessig. Nichts vom Versuch essen. Essig nicht ins Gesicht, bei Spritzern im Auge sofort mit Wasser spülen.\n– Kinder mit Ei-Allergie fassen das Ei nicht an und übernehmen Uhr und Protokoll.\nWenn das Ergebnis nicht eindeutig ist\n– Nicht umdeuten. Fragen: War die Paste dick genug? Wurde sie ganz abgespült? Wurde die freie Hälfte berührt?\n– Vergleich mit dem Vorführei aus dem Probelauf, als Foto.\nFrühe Kinder\n– Mit der Lupe die Schale vor und nach dem Essig vergleichen und beschreiben.\nWenn die Zeit knapp wird\n– Zahnregel mündlich, Aufgabe 6 weglassen.",
+  "notizen": "Plan B\n– Ergebnis nicht eindeutig: nicht umdeuten. Fragen: War die Paste dick genug? Wurde sie ganz abgespült? Wurde die freie Hälfte berührt?\n– Dann das Foto vom eigenen Probelauf daneben zeigen und beides vergleichen.\n– Zeit knapp: Zahnregel mündlich, Aufgabe 6 weglassen.\nErwartetes Ergebnis\n– An der freien Hälfte steigen mehr Bläschen auf als an der bestrichenen.\nSicherheit\n– Nur Speiseessig, keine Essigessenz. Nichts vom Versuch essen.\n– Essig nicht ins Gesicht. Bei Spritzern im Auge sofort mit Wasser spülen.\n– Kinder mit Ei-Allergie fassen das Ei nicht an und übernehmen Uhr und Protokoll.\nOrganisation\n– Wer früher fertig ist, vergleicht die Schale mit der Lupe an beiden Hälften.\n– Fluorid als Schutz ist Wissen aus Quellen, nicht Ergebnis dieses Versuchs.",
   "sachanalyse": "Wie ein Loch entsteht\n– Bakterien im Zahnbelag machen aus Zucker Säure, die den Zahn angreift [[iqkar]]\n– Entscheidend für Karies sind bakterienreiche Beläge, die Säure entkalkt den Zahn [[skkar]]\n– Der Zahnschmelz ist der härteste Stoff im Körper und wächst nicht nach [[kzbau]]\n– Unter dem Schmelz liegt das knochenähnliche Zahnbein, innen das Zahnmark mit Nerven [[iqzah]]\nVersuch mit dem Ei\n– Eine mit Fluorid-Zahnpasta eingeriebene Eihälfte wartet 15 Minuten, wird abgewaschen und kommt 5 Minuten in Essig, vorher wird vermutet [[mes 18]]\nSchutz\n– Mindestens zweimal täglich mit Fluorid-Zahnpasta putzen und wenig Süßes essen [[iqkar]]\n– Mit den ersten bleibenden Zähnen passt Junior- oder Erwachsenenzahnpasta [[bzflu]]\n– Nach sauren Lebensmitteln wartet man 30 Minuten mit dem Putzen [[bzgm18 4]]",
   "lernvoraussetzungen": "Die Kinder putzen ihre Zähne und kennen das Wort Karies teilweise. Sie können Vermutungen ankreuzen, in Gruppen arbeiten und kurze Beobachtungen aufschreiben.",
   "lv": {
@@ -590,9 +595,63 @@
     "id": "k3",
     "name": "Lösungen und Tafelbild",
     "art": "text",
-    "text": "Tafelbild: Belag + Bakterien + Zucker → Säure → Zahnschmelz wird entkalkt\nDagegen: mit Fluorid-Zahnpasta putzen, wenig Süßes\n\ngleich: hart und hell, Säure greift an\nanders: Eierschale ist kein Zahnschmelz, auf dem Ei leben keine Bakterien im Belag, Essig wirkt nicht wie Essen im Mund, das Ei liegt 5 Minuten ganz in der Säure\n\nOb es genau das Fluorid war, zeigt der Versuch nicht. Die Paste kann auch als Schicht abhalten."
+    "text": "Tafelbild: Belag, Bakterien und Zucker: Daraus wird Säure. Die Säure entkalkt den Zahnschmelz.\nDagegen: mit Fluorid-Zahnpasta putzen, wenig Süßes\n\ngleich: hart und hell, Säure greift an\nanders: Eierschale ist kein Zahnschmelz, auf dem Ei leben keine Bakterien im Belag, Essig wirkt nicht wie Essen im Mund, das Ei liegt 5 Minuten ganz in der Säure\n\nOb es genau das Fluorid war, zeigt der Versuch nicht. Die Paste kann auch als Schicht abhalten."
+   },
+   {
+    "id": "k4",
+    "name": "Planungskarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "War es das Fluorid?\nLinks: …\nRechts: …\nGleich bleibt: …\nWir müssten sehen: …",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: War es das Fluorid?",
+   "min": 8,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe die Planungskarte: „Plant einen Versuch, der zeigt, ob es am Fluorid liegt.“\nFragt: „Was muss bei beiden Hälften gleich sein? Was darf als Einziges verschieden sein?“\nLässt eine Gruppe ihren Plan vorstellen. Der Versuch wird nicht durchgeführt.",
+   "kinder": "Planen zum Beispiel: „Links Zahnpasta mit Fluorid, rechts Zahnpasta ohne Fluorid. Gleiches Ei, gleich dick, gleich lange, derselbe Essig.“\nSagen, was sie sehen müssten, wenn das Fluorid hilft.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Planungskarte"
+    }
+   ],
+   "kommentar": "Die Kinder bauen aus der erkannten Grenze eine neue, faire Frage. Lohnt sich, wenn die Grenzen im Gespräch schnell benannt sind. Für das Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Der Versuch steht für die Art, wie man eine Schutzbehauptung prüft: eine Sache mit und ohne Schutz derselben Belastung aussetzen und vergleichen. Zugleich zeigt er am sichtbaren Kalk, was am Zahn unsichtbar und langsam geschieht.",
+   "gegenwart": "Drittklässler haben die Ansage „Putz die Zähne, sonst gibt es Löcher“ oft gehört und kennen Werbung für Zahnpasta, die schützen soll. Ob das stimmt und wodurch, haben sie selten gefragt.",
+   "zukunft": "Das Vergleichen mit einer unbehandelten Probe und das Benennen von Modellgrenzen tragen alle weiteren Versuche. Säure und Kalk begegnen wieder beim Entkalken im Haushalt und später in der Chemie.",
+   "struktur": "Belag mit Bakterien, Zucker und Zeit bringen die Säure hervor, die Säure löst Kalk aus dem Schmelz, der nicht nachwächst. Jeder Schutz setzt an einem Glied an: Belag entfernen, Zucker selten halten, den Schmelz widerstandsfähiger machen. Das Ei bildet nur das Glied Säure gegen harten Stoff ab.",
+   "zugang": "Dass das Härteste im Körper ein Loch bekommen kann, widerspricht dem, was „hart“ erwarten lässt. Die aufsteigenden Bläschen machen den Angriff der Säure in Minuten sichtbar.",
+   "bildung": "Die Kinder erfahren, dass man Ratschläge zur Gesundheit prüfen und begründen kann und dass ein Versuch nur einen Teil der Antwort gibt. Sie erleben sich als Menschen, die für ihre Zähne eine eigene Regel mit Grund aufstellen.",
+   "reduktion": "Eierschale ersetzt den Schmelz, Essig die Säure der Bakterien. Wie Fluorid im Schmelz wirkt, bleibt weg, ebenso Speichel und die Erholung des Schmelzes. Die Vereinfachung trägt, weil in beiden Fällen Säure einen kalkhaltigen harten Stoff angreift, und die Unterschiede werden ausdrücklich gesucht.",
+   "lernaufgabe": "„Prüft, ob Zahnpasta die Eierschale vor Essig schützt, und entscheidet, was das für eure Zähne heißt und was nicht.“ Der zweite Teil zwingt dazu, Beobachtung und Wissen aus anderen Quellen auseinanderzuhalten.",
+   "methodik": "Vermutet und bestrichen wird zuerst, die Wartezeit füllt die Ursachenkette, sodass beim Hineinlegen klar ist, wofür der Essig steht. Beide Hälften am selben Ei sparen die Frage, ob zwei Eier verschieden sind. Ein Vorführversuch ließe nur wenige Kinder die Bläschen aus der Nähe sehen.",
+   "diff": "Alle vermuten, bestreichen, ordnen die Kette, beobachten und schreiben eine Regel. Basis kreuzt an, legt Karten, zeichnet und nutzt den Satzanfang. Erweitert notiert Zeiten, erklärt ohne Karten, begründet die freie Hälfte und plant weiter. Wer beim Zeichnen nur Umrisse malt, soll auf eine Stelle mit Bläschen zeigen und sie mit der Lupe ansehen.",
+   "schwierig": "Die freie Hälfte wird mitbestrichen: das Ei mit Küchenpapier säubern oder ein Ersatzei nehmen. „Zucker macht das Loch“ ohne Bakterien: auf die Karte Belag zeigen und fragen, wer die Säure macht. Kinder halten das Ei für einen Zahn: nach dem Unterschied fragen, den man anfassen kann.",
+   "momente": "Beim Vermuten: Nennt das Kind einen Grund, der Säure oder Schutz enthält? Beim Beobachten: Zeichnet es, was es sieht, auch gegen die eigene Vermutung? Bei der Frage „Ist das Ei ein Zahn?“: Trennt es, was der Versuch gezeigt hat, von dem, was es nur weiß?"
+  }
  },
  "blaetter": [
   {
@@ -655,7 +714,7 @@
      "anw": "Was ist beim Ei anders als beim Zahn?",
      "loesung": "Beispiel: Die Eierschale ist kein Zahnschmelz und auf ihr sitzt kein Belag mit Bakterien.",
      "niveau": 2,
-     "z": 4,
+     "z": 7,
      "lin": "4"
     },
     {
@@ -663,7 +722,7 @@
      "anw": "Warum braucht der Versuch eine Hälfte ohne Zahnpasta? Was möchtest du als Nächstes prüfen?",
      "loesung": "Nur so sieht man den Unterschied. Nächste Frage zum Beispiel: Schützt auch eine andere Creme?",
      "niveau": 3,
-     "z": 5,
+     "z": 8,
      "lin": "4"
     },
     {
@@ -671,7 +730,7 @@
      "anw": "Meine Zahnregel mit „weil“:",
      "loesung": "Beispiel: Ich putze abends, weil Bakterien im Belag aus Zucker Säure machen.",
      "niveau": 0,
-     "z": 4,
+     "z": 7,
      "lin": "4"
     }
    ]

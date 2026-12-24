@@ -272,7 +272,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Lässt die Bänder einer Gruppe untereinander legen, Geburtsjahr an Geburtsjahr.\nImpuls: „Zählt grüne und gelbe Punkte in den ersten drei Feldern und in den letzten drei.“\nSammelt die Zahlen an der Tafel und fragt: „Warum ist das so? Wer könnte etwas über die leeren Jahre wissen?“\nLegt eine Zahnspange oder einen Babyschuh dazu: „Was verrät dieses Ding und was nicht?“",
+    "lehrer": "Lässt die Bänder einer Gruppe untereinander legen, Geburtsjahr an Geburtsjahr.\nImpuls: „Zählt grüne und gelbe Punkte in den ersten drei Feldern und in den letzten drei.“\nSammelt die Zahlen an der Tafel und fragt: „Warum ist das so? Wer könnte etwas über die leeren Jahre wissen?“\nLegt einen Babyschuh dazu: „Was verrät dieses Ding und was nicht?“",
     "kinder": "Zählen und tragen die Zahlen in die Gruppentabelle ein.\nSchreiben zuerst jedes in sein Randfeld, warum der Anfang anders aussieht, dann einigen sie sich in der Mitte.\nAntworten: „An die Babyzeit erinnere ich mich nicht.“ „Oma, Papa oder ein Foto wissen es.“ „Der Schuh zeigt die Größe, aber nicht, wann ich gelaufen bin.“",
     "medien": [
      {
@@ -353,7 +353,7 @@
    }
   ],
   "material": "je Kind 1 Papierstreifen von 120 cm (Kassenrolle oder aneinandergeklebt), Lineal, Bleistift, je 4 grüne und 4 gelbe Klebepunkte und einige Reservepunkte\n2 Leinen zu je 2 m, 8 Klammern, 2 Zentimetermaße, Klebestreifen\nfür die Basis 6 vorgezeichnete Bänder, für Erweiterte 2 Rollen Kassenpapier\n6 A3-Blätter für die Placemats, 1 Babyschuh\nReserve: je Gruppe 1 Bandmaß",
-  "notizen": "Plan B\n– Zeit knapp: Bänder für alle vorzeichnen, die Messzeit geht in die Forscherphase.\n– Geburtsjahr unbekannt: Toni-Band verwenden.\nErwartetes Ergebnis\n– Born 2018: 9 Felder, 90 cm bis 2026; born 2017: 10 Felder, 100 cm. Im jeweils laufenden Jahr ein Feld mehr, wenn später unterrichtet wird.\n– Die ersten drei Felder haben meist wenige und gelbe Punkte, die letzten mehr und grüne. Weicht eine Gruppe ab, wird gefragt, woher die frühen grünen Punkte stammen.\nSensibel\n– Pflege, Adoption, Flucht, Trennung oder ein verstorbener Mensch können berührt sein. Jedes Kind wählt, was auf das Band kommt, und darf für Toni arbeiten.\n– Bänder werden nur mit Einverständnis gezeigt.",
+  "notizen": "Plan B\n– Zeit knapp: Bänder für alle vorzeichnen, die Messzeit geht in die Forscherphase.\n– Geburtsjahr unbekannt: Toni-Band verwenden.\nErwartetes Ergebnis\n– Geboren 2018: 9 Felder, 90 cm bis 2026; geboren 2017: 10 Felder, 100 cm. Im jeweils laufenden Jahr ein Feld mehr, wenn später unterrichtet wird.\n– Die ersten drei Felder haben meist wenige und gelbe Punkte, die letzten mehr und grüne. Weicht eine Gruppe ab, wird gefragt, woher die frühen grünen Punkte stammen.\nSensibel\n– Pflege, Adoption, Flucht, Trennung oder ein verstorbener Mensch können berührt sein. Jedes Kind wählt, was auf das Band kommt, und darf für Toni arbeiten.\n– Bänder werden nur mit Einverständnis gezeigt.",
   "sachanalyse": "Zeit als Strecke\n– Auf einem Zeitstrahl stehen die Ereignisse in ihrer Reihenfolge, links liegt die Vergangenheit, und alle Jahre sind gleich lang [[taenzer14 130]]\n– Beim eigenen Zeitstrahl steht am Anfang das Jahr der Geburt [[taenzer14 130]]\n– Räumliche Vorstellungen gelingen Kindern früher als zeitliche, deshalb hilft das Darstellen von Zeit als Strecke [[taenzer14 124]]\n– Nach Lebenskette und Zeitleiste mit Jahreszahlen folgt das Verlängern nach links in das Leben der Eltern und Großeltern [[taenzer14 125]]\nQuellen\n– Zu den Quellen über das eigene Leben gehören Fotos, Erzählungen, Urkunden und erste Schuhe [[lpslsa26 20]]\n– Über Vergangenes weiß man nur aus Spuren, das Bild hat Lücken und hängt vom Erzählenden ab [[taenzer14 124]]\nWas Kinder mitbringen\n– Große zeitliche Abstände erfassen Kinder bis zur 4. Klasse kaum, vieles ist schlicht „früher“ [[kuebler18 242]]\n– Kinder können vor dem Beherrschen von Uhr und Kalender über eigene Erinnerungen in Geschichte einsteigen [[taenzer14 114]]",
   "lernvoraussetzungen": "Die Kinder messen mit dem Lineal in Zentimetern, lesen Jahreszahlen und schreiben kurze Sätze. Sie kennen ihr Alter, das Geburtsjahr wird vorab geklärt. Fragen an andere zu richten ist geübt.",
   "lv": {
@@ -383,11 +383,7 @@
    ],
    "vst": [
     {
-     "t": "Alles, was vor meiner Schulzeit war, ist gleich lange her.",
-     "b": [
-      "kuebler18",
-      "242"
-     ]
+     "t": "Alles, was vor meiner Schulzeit war, ist gleich lange her."
     },
     {
      "t": "Was mir erzählt wurde, weiß ich genauso sicher wie das, woran ich mich erinnere."
@@ -453,22 +449,22 @@
      {
       "v": "Toni ist geboren\n2018",
       "r": "",
-      "bild": "malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='20' r='14'/><circle cx='27' cy='19' r='1.5' fill='black'/><circle cx='37' cy='19' r='1.5' fill='black'/><path d='M28 26q4 3 8 0M18 36q14 8 28 0l4 18q-18 12-36 0z'/></svg>"
      },
      {
       "v": "Toni läuft\n2019",
       "r": "",
-      "bild": "malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='30' cy='12' r='9'/><path d='M30 22v20M30 28L14 34M30 28l18-4M30 42L18 60M30 42l16 16'/></svg>"
      },
      {
       "v": "Toni kommt in die Schule\n2024",
       "r": "",
-      "bild": "malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 22q18-16 36 0v34H14zM22 14q10-10 20 0M14 34h36M22 34v10h20V34'/></svg>"
      },
      {
       "v": "Toni schafft das Seepferdchen\n2025",
       "r": "",
-      "bild": "malen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M36 8q14 4 8 16l-8 2q14 8 6 22-6 12-20 6-8-6-2-12 8 8 12 0t-6-14q-8-12 2-18z'/><circle cx='36' cy='15' r='1.5' fill='black'/></svg>"
      }
     ]
    },
@@ -531,7 +527,7 @@
     "id": "k4",
     "name": "Toni erzählen",
     "art": "text",
-    "text": "Toni ist ein erfundenes Kind.\nToni ist 2018 geboren.\nMit einem Jahr lief Toni die ersten Schritte. Das hat der Opa erzählt.\nAn den ersten Schultag 2024 erinnert sich Toni selbst.\n2025 schaffte Toni das Seepferdchen. Davon gibt es ein Abzeichen.\nBis heute sind es neun Jahresfelder, wenn wir im Jahr 2026 sind."
+    "text": "Toni ist ein erfundenes Kind.\nToni ist 2018 geboren.\nMit einem Jahr lief Toni die ersten Schritte. Das hat der Opa erzählt.\nAn den ersten Schultag 2024 erinnert sich Toni selbst.\n2025 schaffte Toni das Seepferdchen. Davon gibt es ein Abzeichen.\nIm Jahr 2026 sind es neun Jahresfelder, 2027 sind es zehn."
    },
    {
     "id": "k5",
@@ -656,7 +652,8 @@
      "zl": 9,
      "sp": 4,
      "kopfSp": false,
-     "breiten": "inhalt"
+     "breiten": "inhalt",
+     "zh": 11
     },
     {
      "typ": "aufgabe",

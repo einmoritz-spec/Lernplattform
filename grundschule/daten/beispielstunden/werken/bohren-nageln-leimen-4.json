@@ -6,7 +6,7 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Holzteile nach einer Arbeitsfolge mit Holzleim verbinden und die Verbindung prüfen",
+  "grobziel": "Die Leimschritte mit Bildsymbolen ordnen und danach Holzteile verbinden",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,7 +14,7 @@
    ],
    "quelle": {
     "id": "th26-we-2",
-    "t": "ausgeführte Arbeitsschritte kontrollieren und Fehler korrigieren."
+    "t": "Arbeitsschritte in Schriftform oder durch Bildsymbole ordnen/festlegen,"
    }
   },
   "kinderziel": "Ich leime ein Tier so, dass es zusammenbleibt.",
@@ -138,15 +138,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt drei am Vortag geleimte Klotzpaare hin: A dicker Leimklecks, nur aufgelegt. B ein winziger Punkt, nur aufgelegt. C dünn auf der ganzen Fläche, mit Zwinge gespannt. Sagt noch nichts dazu.\nFragt: „Alle wurden gestern geleimt. Welche hält? Vermutet.“\nLässt für jede Probe zwei Kinder vorsichtig ziehen. Fragt: „Was seht und spürt ihr?“\nVerrät erst jetzt, wie jede Probe gemacht wurde.\nFragt: „Was hat C bekommen, was die anderen nicht hatten?“",
-    "kinder": "Betrachten und vermuten, zum Beispiel „Die mit viel Leim“.\nZiehen und berichten: „A ist verrutscht, da klebt Leim an der Seite.“ „B geht ab.“ „C bleibt fest und gerade.“\nVergleichen Vermutung und Ergebnis.\nAntworten: „Wenig Leim überall und die Zwinge.“",
+    "lehrer": "Legt drei vorbereitete Klotzpaare mit den Buchstaben A, B, C hin. Sagt noch nichts dazu.\nFragt: „Alle drei sind geleimt. Welches hält? Vermutet.“\nLässt für jede Probe zwei Kinder vorsichtig ziehen. Fragt: „Was seht und spürt ihr?“\nVerrät erst jetzt: A hat ganz viel Leim und wurde eben erst zusammengesetzt. B berührt sich nur an einer schmalen Kante. C liegt flach auf flach, mit dünnem Leim, und war über Nacht in der Zwinge.\nFragt: „Was hat C bekommen, was die anderen nicht hatten?“",
+    "kinder": "Betrachten und vermuten, zum Beispiel „Die mit viel Leim“.\nZiehen und berichten: „A verrutscht und der Leim ist nass.“ „B geht ab.“ „C bleibt fest und gerade.“\nVergleichen Vermutung und Ergebnis.\nAntworten: „Flach aufeinander, wenig Leim überall, die Zwinge und Zeit.“",
     "medien": [
      {
       "typ": "frei",
       "name": "3 Klotzpaare A, B, C mit Buchstaben"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wörter fest, lose, schief"
      }
     ],
-    "kommentar": "Die verbreitete Vermutung „viel hilft viel“ trifft auf einen Gegenstand, den die Kinder anfassen können. Aus dem Vergleich entstehen die Regeln, sie werden nicht vorgegeben."
+    "kommentar": "Die Vermutung „viel Leim hält am besten“ trifft auf einen Gegenstand, den die Kinder anfassen können. Aus dem Vergleich entstehen die Leimregeln."
    },
    {
     "phase": "Leimregel als Bildfolge",
@@ -163,7 +168,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Verteilt das Blatt und liest die vier Wörter mit den Kindern: streichen, drücken, spannen, warten.\nFragt: „Was macht ihr zuerst?“ und lässt nummerieren.\nMacht die vier Schritte an einem Klotzpaar vor: Leim dünn mit dem Finger oder Pinsel verstreichen, Teile andrücken, Zwinge anlegen, nicht mehr bewegen.\nZeigt die Zwinge: „Die Schiene liegt unten auf dem Tisch. Ein Kind hält, eins dreht.“\nLässt jedes Paar die Zwinge einmal trocken an zwei Klötzen üben.",
+    "lehrer": "Verteilt das Blatt und liest die vier Wörter mit den Kindern: spannen, streichen, drücken, warten.\nFragt: „Was macht ihr zuerst?“ und lässt nummerieren.\nMacht die vier Schritte an einem Klotzpaar vor: Leim dünn mit dem Finger oder Pinsel verstreichen, Teile andrücken, Zwinge anlegen, nicht mehr bewegen.\nZeigt die Zwinge: „Die Schiene liegt unten auf dem Tisch. Ein Kind hält, eins dreht.“\nLässt jedes Paar die Zwinge einmal trocken an zwei Klötzen üben.",
     "kinder": "Lesen die Wörter mit.\nNummerieren die Bilder und vergleichen mit dem Partnerkind.\nSchauen zu und sagen die Schritte mit.\nSpannen zu zweit zwei Klötze ohne Leim und lösen sie wieder.",
     "medien": [
      {
@@ -173,9 +178,14 @@
      {
       "typ": "frei",
       "name": "je Paar 1 Zwinge und 2 Klötze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Reihenfolge wird vor dem Leimen gesichert, denn danach lässt sich nichts mehr in Ruhe nachfragen. Das Spannen ohne Leim nimmt der schwierigsten Bewegung den Zeitdruck.",
+    "kommentar": "Die Reihenfolge wird vor dem Leimen gesichert, denn danach bleibt wenig Zeit zum Nachfragen. Das Spannen ohne Leim nimmt der schwierigsten Bewegung den Druck.",
     "auftrag": [
      "10 Minuten",
      "Nummeriere die vier Leimschritte.",
@@ -226,6 +236,16 @@
      "Fertig, wenn das Tier steht und die Leimstellen rot sind.",
      "Das Partnerkind tippt dein Tier vorsichtig an.",
      "Trockenmodell und Zeichnung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Drei große Teile: Fußplatte, Rumpf, Kopf. Alle Berührflächen flach und breit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fünf Teile mit Flügeln oder Ohren an den Seiten. Vor dem Leimen die Spannreihenfolge mit 1 und 2 auf das Blatt schreiben."
+     }
     ]
    },
    {
@@ -242,7 +262,7 @@
     "lehrer": "Sagt an: „Legt die Handflächen aneinander. Lose: Sie wackeln. Drücken: Sie liegen fest. Spannen: Finger verschränken. Warten: ganz still, bis ich bis zehn gezählt habe.“\nRuft die vier Wörter durcheinander.",
     "kinder": "Machen die Bewegungen zu zweit oder allein und halten beim Warten still.",
     "medien": [],
-    "kommentar": "Lockerung nach dem Sitzen, die vier Schritte werden dabei noch einmal in Bewegung wiederholt."
+    "kommentar": "Nach dem Sitzen kommt Bewegung, und die vier Schritte werden noch einmal mit dem Körper wiederholt."
    },
    {
     "phase": "Leimen und Spannen",
@@ -258,7 +278,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Gibt je Tisch Backpapier, Leimflaschen und Zwingen mit zwei Pappstücken als Schutz aus.\nSagt: „Nacheinander. Erst dein Tier mit zwei Kindern, dann das andere.“\nAchtet darauf: Leim nur auf die roten Stellen, dünn verstreichen, Teile liegend in die Zwinge, Schiene unten, Pappe zwischen Backe und Holz.\nFragt: „Ist etwas verrutscht? Wie weit drehst du noch?“ Fest, aber nicht mit ganzer Kraft.\nZeigt Basisgruppen das Spannen in einer Reihe, hilft Erweitert bei der zweiten Zwinge.",
+    "lehrer": "Gibt je Tisch Backpapier, Leimflaschen und Zwingen mit zwei Pappstücken als Schutz aus.\nSagt: „Nacheinander. Erst dein Tier mit zwei Kindern, dann das andere.“\nAchtet darauf: Leim nur auf die roten Stellen, dünn verstreichen, das Tier auf die Seite legen und so in die Zwinge, Schiene unten, Pappe zwischen Backe und Holz.\nFragt: „Ist etwas verrutscht? Wie weit drehst du noch?“ Fest, aber nicht mit ganzer Kraft.\nZeigt Basisgruppen das Spannen in einer Reihe, hilft Erweitert bei der zweiten Zwinge.",
     "kinder": "Legen die Teile in der Reihenfolge bereit.\nStreichen dünn Leim auf, drücken die Teile zusammen und zählen bis zehn.\nEin Kind hält Tier und Pappen, das andere dreht. Dann wird getauscht.\nWischen herausgequollenen Leim mit dem feuchten Lappen ab.",
     "medien": [
      {
@@ -266,7 +286,7 @@
       "name": "je Kind 1 Zwinge (Erweitert 2), 2 Pappstücke, Backpapier, Holzleim, feuchter Lappen"
      }
     ],
-    "kommentar": "Jedes Kind leimt sein eigenes Tier, braucht aber zwei Hände mehr. So hat jedes Kind beide Rollen. Die liegende Reihe verhindert, dass ein Turm beim Spannen umkippt.",
+    "kommentar": "Jedes Kind leimt sein eigenes Tier und braucht dazu zwei weitere Hände. So übt jedes beide Rollen, und das Partnerkind sieht Verrutschtes zuerst.",
     "auftrag": [
      "25 Minuten",
      "Leime dein Tier in vier Schritten und spanne es ein.",
@@ -290,15 +310,20 @@
     "tz": [
      5
     ],
-    "lehrer": "Zeigt das Regal: „Hier schlafen die Tiere bis morgen.“\nTeilt Schlafschilder aus: Name und „Bitte nicht anfassen“ steht schon halb da, der Name wird ergänzt.\nVerteilt Dienste: Leim zudrehen, Lappen auswaschen, Reste sortieren, Tisch wischen.\nTrägt mit den Kindern die Tiere samt Backpapier und Zwinge hin.",
+    "lehrer": "Zeigt das Regal: „Hier schlafen die Tiere bis morgen.“\nTeilt die Schlafschilder aus: „Bitte nicht anfassen“ steht schon darauf, der Name wird ergänzt.\nVerteilt Dienste: Leim zudrehen, Lappen auswaschen, Reste sortieren, Tisch wischen.\nTrägt mit den Kindern die Tiere samt Backpapier und Zwinge hin.",
     "kinder": "Schreiben ihren Namen aufs Schild.\nTragen ihr Tier mit zwei Händen, ohne die Zwinge zu lösen.\nErledigen den Dienst und waschen die Hände.",
     "medien": [
      {
       "typ": "frei",
-      "name": "24 Schlafschilder, Regalfläche, Eimer, Lappen"
+      "name": "Regalfläche, Eimer, Lappen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schlafschilder"
      }
     ],
-    "kommentar": "Das Ruhen ist ein Arbeitsschritt und bekommt einen sichtbaren Ort. So wird Warten nicht als Ende der Arbeit erlebt."
+    "kommentar": "Das Ruhen ist ein Arbeitsschritt und bekommt einen sichtbaren Ort. So erleben die Kinder das Warten nicht als Ende der Arbeit."
    },
    {
     "phase": "Reflexion: Warum warten?",
@@ -325,14 +350,19 @@
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzanfang"
      }
     ],
-    "kommentar": "Die Begründung verbindet die Proben vom Anfang mit dem eigenen Werkstück. Die Wackelprobe am Folgetag gibt jedem Kind eine ehrliche Rückmeldung."
+    "kommentar": "Die Begründung verbindet die Proben vom Anfang mit dem eigenen Werkstück. Die Wackelprobe am nächsten Tag gibt jedem Kind eine ehrliche Rückmeldung."
    }
   ],
-  "material": "Leimproben (am Vortag): 3 Klotzpaare mit glatten Flächen, beschriftet A, B, C, dazu je ein Ersatzpaar\nFür jedes Kind: Blatt „Mein Holztier“, rote Stifte, Bleistift, Schlafschild (Karte mit „Bitte nicht anfassen“ und Namenszeile), 1 Leim- oder Klemmzwinge (Erweitert: 2), 2 Pappstücke als Zulage, 1 Stück Backpapier\nJe Tischgruppe: Kiste mit Holzresten mit glatten, rechtwinkligen Flächen (Fußplatten etwa 10 × 4 × 2 cm, Rumpfklötze 8 × 4 × 4 cm, Kopfklötze 4 × 4 × 3 cm, Seitenteile 5 × 3 × 1 cm), 2 Flaschen Holzleim (lösemittelfrei), feuchter Lappen, Übungsklötze je Paar\nGesamt: etwa 32 Zwingen, Holzreste für 24 Tiere und Ersatz\nVorher ausprobieren: Probe B muss sich von Hand lösen lassen, C darf sich nicht lösen, A soll verrutscht sein und herausgequollenen Leim zeigen. Reihe aus drei Teilen und die Seitenteile einmal selbst spannen. Reichen die Zwingen nicht, baut je ein Paar gemeinsam ein Tier.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Leimverbindung braucht passende Flächen, dünnen Leim, Druck und Ruhe. Hämmern, Schrauben und Bohren kommen nicht vor.\n– Das Tier ist frei gestaltet. Bewertet wird, ob es hält, nicht, wie es aussieht.\nDie Leimproben\n– A: dicker Klecks, Teile nur aufgelegt. B: kleiner Punkt, nur aufgelegt. C: dünn auf der ganzen Fläche, in der Zwinge.\n– Hält A wider Erwarten, gilt trotzdem der Vergleich: schief, Leim an den Seiten, lange feucht.\nSpannen\n– Teile liegen als Reihe: Fußplatte, Rumpf, Kopf. Die Schiene liegt unten.\n– Erweitert: Vorschlag „erst Seitenteile und Rumpf spannen, dann Fußplatte und Kopf quer dazu“. Andere Wege, die vorher trocken klappen, sind richtig.\nDifferenzierung\n– Basis: drei große Teile, eine Zwinge, Satzanfang zum Begründen.\n– Erweitert: fünf Teile, zwei Zwingen, eigene Reihenfolge des Spannens.\n– Sprache: Die vier Wörter hängen mit den Bildern an der Tafel.\nSicherheit\n– Finger nicht zwischen die Backen der Zwinge. Zwinge mit zwei Händen tragen.\n– Nur Holzleim auf Wasserbasis, nicht in den Mund oder die Augen, nach der Arbeit Hände waschen.\n– Holzreste ohne Splitter und ohne Nägel aussuchen.\nWenn die Zeit knapp wird\n– Die Zeichnung auf drei Striche und rote Leimstellen kürzen.\n– Die Regalwege bündeln: Ein Kind je Tisch trägt die Schilder, die Tiere bleiben bis zum Schluss am Platz.",
-  "sachanalyse": "Spannen beim Leimen\n– Kleine geleimte Teile bleiben in der Zwinge, bis der Kleber abgebunden hat [[lihhwz]] [[swk 40]]\n– Die Metallschiene der Zwinge soll beim Spannen nach unten zeigen [[lihhwz]] [[swk 40]]\n– Zu zweit gelingt es besser: Backen weit zusammenschieben, dann festdrehen oder den Hebel umlegen [[lihhwz]] [[swk 40]]\n– Zwingen aus Holz drücken schwächer. Die Metallschienen sollen sauber und ohne Fett sein [[lihhwz]] [[swk 40]]\n– Leim- oder Klemmzwingen eignen sich für kleine Teile, Schraubzwingen für einzelne Werkstückteile [[swk 39–43]]\nLeimen in Werkaufgaben\n– Beim Wasserrad der Handreichung werden Teile mit Unterlage, Holzleim, Pinsel und Schraubzwingen verbunden [[swk 22]]\n– Vor dem Verbinden stehen dort beim Kraftwerksbau das Prüfen des Materials und das Schleifen der Kanten [[swk 26]]\n– An der Station zur Fügbarkeit liegen neben Holzleim und Zwingen auch Alleskleber und Heißklebepistole, bei Klebstoffen ist die Gefahrstoffverordnung zu beachten [[swk 28]]",
+  "material": "Proben: 3 Klotzpaare A, B, C (bei B ein Rundholzstück), dazu Ersatz\nJe Kind: Blatt, roter Stift, Bleistift, 1 Leim- oder Klemmzwinge (Erweitert 2), 2 Pappstücke als Zulage, 1 Stück Backpapier\nJe Tischgruppe: Kiste mit Holzresten (Fußplatten etwa 10 × 4 × 2 cm, Rumpf 8 × 4 × 4 cm, Kopf 4 × 4 × 3 cm, Seitenteile 5 × 3 × 1 cm), 2 Flaschen Holzleim auf Wasserbasis, feuchter Lappen\nJe Paar: 2 Übungsklötze, 1 Zwinge zum Üben\nLehrkraft: Beispieltier, Eimer",
+  "notizen": "Plan B\n– Zeit knapp: Zeichnung auf drei Umrisse kürzen. Die Tiere bleiben bis zum Schluss am Platz, ein Kind je Tisch bringt die Schilder.\n– Probe A oder B hält wider Erwarten: trotzdem vergleichen (schief, Leim nass, kleine Fläche).\nErwartete Ergebnisse\n– Fast alle Tiere halten am nächsten Tag. Wackelt eines, waren die Flächen klein oder schief.\nSpannen\n– Tier auf die Seite legen: Fußplatte, Rumpf, Kopf liegen dann in einer Reihe. Schiene unten.\n– Erweitert: erst Seitenteile und Rumpf, dann Fußplatte und Kopf.\nSicherheit\n– Finger nicht zwischen die Backen. Zwinge mit zwei Händen tragen.\n– Nur Holzleim auf Wasserbasis, nicht in Mund oder Augen, danach Hände waschen.\n– Holzreste ohne Splitter und Nägel.",
+  "sachanalyse": "Spannen beim Leimen\n– Kleine geleimte Teile bleiben in der Zwinge, bis der Kleber abgebunden hat [[lihhwz]] [[swk 40]]\n– Die Metallschiene der Zwinge soll beim Spannen nach unten zeigen [[lihhwz]] [[swk 40]]\n– Möglichst spannt man zu zweit, führt die Backen weit zusammen und dreht dann fest oder legt den Hebel um [[lihhwz]] [[swk 40]]\n– Zwingen aus Holz drücken schwächer. Die Metallschienen sollen sauber und ohne Fett sein [[lihhwz]] [[swk 40]]\n– Leim- oder Klemmzwingen eignen sich für kleine Teile, Schraubzwingen für einzelne Werkstückteile [[swk 39–43]]\nLeimen in Werkaufgaben\n– Beim Wasserrad der Handreichung werden Teile mit Unterlage, Holzleim, Pinsel und Schraubzwingen verbunden [[swk 22]]\n– Vor dem Verbinden stehen dort beim Kraftwerksbau das Prüfen des Materials und das Schleifen der Kanten [[swk 26]]\n– An der Station zur Fügbarkeit liegen neben Holzleim und Zwingen auch Alleskleber und Heißklebepistole, bei Klebstoffen ist die Gefahrstoffverordnung zu beachten [[swk 28]]",
   "lernvoraussetzungen": "Die Kinder haben mit Klebestift Papier geklebt und erwarten, dass Klebstoff sofort hält. Sie arbeiten zu zweit nach wenigen klaren Schritten.",
   "lv": {
    "vw": [
@@ -408,6 +438,161 @@
    "Die Schülerinnen und Schüler können beim Trockenbau aus Holzresten standfest ein Tier mit sichtbar markierten Leimstellen entwerfen.",
    "Die Schülerinnen und Schüler können zu zweit mit Holzleim und Zwinge sachgerecht und sparsam die Teile des eigenen Tieres verbinden.",
    "Die Schülerinnen und Schüler können am eigenen eingespannten Tier und an den Leimproben in einem Satz mit „weil“ begründen, warum eine Leimverbindung Druck und Ruhe braucht."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Leimdoktorin und der Leimdoktor",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Partnerinterview"
+   ],
+   "tz": [
+    2,
+    5
+   ],
+   "lehrer": "Gibt jedem Paar die vier Fallkarten: „Ein Kind liest einen Fall. Das andere ist Leimdoktor und sagt, was schiefgeht und was hilft.“\nFragt danach: „Welcher Fall ist euch selbst fast passiert?“",
+   "kinder": "Lesen abwechselnd einen Fall.\nAntworten zum Beispiel: „Mia muss warten.“ „Ben braucht weniger Leim.“ „Ali legt die flachen Seiten aufeinander.“ „Lea muss spannen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Fallkarten"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Regeln auf fremde Fehler an, die sie ohne Sorge benennen können. Die Reserve lohnt sich, wenn alle Tiere früh in der Zwinge liegen."
+  },
+  "dida": {
+   "exemplar": "Am Holztier steht das Leimen für jede Verbindung, die nicht sofort hält und deshalb Vorbereitung und Ruhe braucht. Passende Flächen, wenig Klebstoff, Andrücken und Warten gelten auch beim Kleben von Papier oder beim Reparieren zu Hause.",
+   "gegenwart": "Die Kinder kleben täglich mit dem Klebestift und erwarten, dass es gleich hält. Manche haben zu Hause gesehen, wie ein Stuhlbein geleimt und eingespannt wurde. Am eigenen Tier erleben sie, dass Holzleim anders arbeitet.",
+   "zukunft": "In Klasse 3 und 4 verbinden die Kinder Werkstücke mit Leim und Nägeln. Wer die Leimschritte und die Zwinge kennt, kann dort eine Arbeitsfolge selbst planen. Auch das Ordnen von Bildschritten wird bei jeder Anleitung gebraucht.",
+   "struktur": "Die Haltbarkeit hängt an vier Bedingungen: Die Flächen müssen sich berühren, der Leim muss sie ganz und dünn bedecken, sie müssen zusammengedrückt werden und ruhen. Fehlt eine davon, bleibt die Verbindung schwach, so viel Leim auch daran ist.",
+   "zugang": "Die drei Klotzpaare sehen ähnlich aus und verhalten sich beim Ziehen verschieden. Diesen Widerspruch erklären die Kinder mit den Händen, ehe ein Wort wie „abbinden“ fällt.",
+   "reduktion": "Ausgewählt ist Holzleim auf Wasserbasis. Andere Klebstoffe, Trockenzeiten in Stunden und der Vorgang im Leim bleiben weg. Gesagt wird „Der Leim muss fest werden“, das stimmt für diese Stunde und lässt sich an der Wackelprobe prüfen.",
+   "methodik": "Vor dem Leim wird trocken gebaut, weil sich Teile dann noch ohne Folgen tauschen lassen. Die Zwinge wird vorher leer geübt, denn mit nassem Leim bleibt dafür keine Ruhe. Zu zweit wird nacheinander gearbeitet, damit für jedes Tier vier Hände da sind.",
+   "diff": "Alle ordnen die Schritte, bauen ein Tier und spannen es ein. Die Basis nimmt drei breite Teile und eine Zwinge, die Erweiterung fünf Teile und zwei Zwingen nacheinander. Entschieden wird am Trockenmodell: Steht es sicher und kann das Kind die Reihenfolge zeigen, darf es Seitenteile ergänzen.",
+   "schwierig": "Die Teile rutschen beim Zudrehen auseinander: ein wenig lösen, gerade rücken, dann langsam drehen und das Partnerkind halten lassen. Zu viel Leim quillt heraus: mit feuchtem Lappen abwischen. Ein Kind will sein Tier sofort mitnehmen: auf Probe A vom Anfang zeigen."
+  },
+  "vorher": [
+   {
+    "t": "Die drei Proben zur Probe bauen: A frisch mit viel Leim muss rutschen, B (Klotz auf Rundholz, nur eine Kante berührt) muss sich abziehen lassen, C darf sich nicht lösen",
+    "tage": 7
+   },
+   {
+    "t": "Eine Reihe aus Fußplatte, Rumpf und Kopf und die Seitenteile selbst spannen. Zwingen mit mindestens 12 cm Spannweite, etwa 32 Stück; sonst baut jedes Paar gemeinsam ein Tier",
+    "tage": 7
+   },
+   {
+    "t": "Holzreste mit glatten, rechtwinkligen Flächen ohne Splitter und Nägel in Kisten sortieren",
+    "tage": 3
+   },
+   {
+    "t": "Proben B und C leimen, C in die Zwinge spannen, je ein Ersatzpaar mitmachen",
+    "tage": 1
+   },
+   {
+    "t": "Blatt kopieren, Karten drucken und schneiden, Regal für die Tiere frei räumen",
+    "tage": 1
+   },
+   {
+    "t": "Kurz vor der Stunde Probe A mit viel Leim zusammensetzen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wörter fest, lose, schief",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "fest",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "lose",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schief",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "So leimst du\n1 streichen: dünn auf die ganze Fläche\n2 drücken: flach auf flach\n3 spannen: Zwinge, Schiene unten\n4 warten: über Nacht nicht anfassen"
+   },
+   {
+    "id": "k3",
+    "name": "Schlafschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Bitte nicht anfassen. Name:",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzanfang",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mein Tier muss warten, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Fallkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Mia wackelt gleich an ihrem Tier.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Ben gibt ganz viel Leim drauf.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Ali klebt Kante an Kante.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Lea legt ihr Tier nur hin.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   }
   ]
  },
  "blaetter": [
@@ -424,7 +609,7 @@
     {
      "typ": "aufgabe",
      "anw": "Was kommt zuerst? Schreibe 1, 2, 3, 4 in die Kästen.",
-     "loesung": "streichen 1, drücken 2, spannen 3, warten 4",
+     "loesung": "spannen 3, streichen 1, drücken 2, warten 4",
      "niveau": 0,
      "z": 0,
      "lin": ""
@@ -440,8 +625,8 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20420%22%20width=%22660%22%20height=%22420%22%20font-family=%22Arial,%20sans-serif%22%3E%3Crect%20x=%224%22%20y=%224%22%20width=%22652%22%20height=%22412%22%20rx=%228%22%20fill=%22%23fff%22%20stroke=%22%23888%22%20stroke-width=%222%22/%3E%3Ctext%20x=%2220%22%20y=%2232%22%20font-size=%2220%22%20text-anchor=%22start%22%20fill=%22%23222%22%3EZeichne%20dein%20Tier.%20Male%20die%20Leimstellen%20rot.%3C/text%3E%3C/svg%3E",
-     "ratio": 0.636,
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20380%22%20width=%22660%22%20height=%22380%22%20font-family=%22Arial,%20sans-serif%22%3E%3Crect%20x=%224%22%20y=%224%22%20width=%22652%22%20height=%22372%22%20rx=%228%22%20fill=%22%23fff%22%20stroke=%22%23888%22%20stroke-width=%222%22/%3E%3Ctext%20x=%2220%22%20y=%2232%22%20font-size=%2220%22%20text-anchor=%22start%22%20fill=%22%23222%22%3EZeichne%20dein%20Tier.%20Male%20die%20Leimstellen%20rot.%3C/text%3E%3C/svg%3E",
+     "ratio": 0.576,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
