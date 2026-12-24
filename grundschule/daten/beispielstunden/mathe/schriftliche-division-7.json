@@ -1,0 +1,666 @@
+{
+ "thema": "mathe/schriftliche-division",
+ "titel": "240 : 30 ganz ohne schriftlich: Warum reicht 24 : 3?",
+ "kurz": "Mit Würfeln, Zehnerstangen und Rechenstrich begründen die Kinder, warum 240 : 30 und 24 : 3 gleich sind, und entlarven einen Nullentrick.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Divisionen durch Zehnerzahlen über analoge Grundaufgaben lösen und die Gleichheit der Ergebnisse begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "die beherrschten Grundaufgaben aller Rechenoperationen sicher auf analoge Aufgaben im entsprechenden Zahlenraum übertragen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finde ich heraus, warum ich 240 : 30 wie 24 : 3 rechnen darf.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Einerwürfeln und Zehnerstangen",
+     "mass": "richtig",
+     "inhalt": "die Aufgaben 24 : 3 und 240 : 30 als Aufteilen",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "Portionen nacheinander abzählen und laut „ein Dreier, zwei Dreier“ mitsprechen",
+     "erw": "vor dem Legen vorhersagen und auch die Sprünge am Rechenstrich zeichnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den gelegten Portionen und am Rechenstrich",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum 240 : 30 und 24 : 3 dasselbe Ergebnis haben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Menge und Portion sind beide zehnmal so groß.“",
+     "erw": "auch mit dem Gegenbeispiel 240 : 3"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei Aufgaben mit Zehner- und Hunderterzahlen",
+     "mass": "sicher",
+     "inhalt": "das Ergebnis über eine leichtere Aufgabe",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei Aufgaben wie 150 : 30, Dividend und Divisor durch 10",
+     "erw": "auch durch 100 und bei Aufgaben wie 3 600 : 120"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Rechnung 9 000 : 30 = 30 000",
+     "mass": "mit einer Probe durch Malnehmen",
+     "inhalt": "den Fehler",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Überschlag, wie viele Portionen höchstens möglich sind",
+     "erw": "mit der Probe und einem Tipp für das Kind, das den Fehler gemacht hat"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Aufgaben, ein Verdacht",
+    "min": 7,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schreibt 24 : 3 und darunter 240 : 30 an. Wartet.\n„Haben die zwei etwas miteinander zu tun? Schreibt eure Vermutung in einem Satz auf.“\nErzählt zu 240 : 30: „240 Sticker kommen in Tütchen zu je 30. Wie viele Tütchen werden es?“\nSammelt Vermutungen, auch 8 und 80, ohne zu entscheiden.",
+    "kinder": "Schreiben eine Vermutung.\nSagen zum Beispiel: „Bei beiden kommt 8 raus.“ „Bei 240 muss mehr rauskommen, die Zahl ist größer.“\nLegen sich fest.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Widerspruch zwischen „größere Zahl, größeres Ergebnis“ und „gleiche Ziffern“ gibt dem Legen ein Ziel."
+   },
+   {
+    "phase": "Portionen legen und vergleichen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt je Vierergruppe 24 Einerwürfel und 24 Zehnerstangen.\nGibt den Auftrag: links 24 : 3 mit Würfeln, rechts 240 : 30 mit Stangen, beides als Portionen.\nZeigt vorher mit 3 Stangen: „Das ist eine Portion von 30.“\nFragt an den Tischen: „Wo seht ihr links und rechts dasselbe? Was ist anders?“\nVerteilt das Blatt mit den zwei Rechenstrichen.",
+    "kinder": "Legen 8 Dreiergruppen und 8 Portionen aus je 3 Stangen.\nStellen fest: „Gleich viele Portionen, nur jede ist zehnmal so groß.“\nZeichnen an beiden Strichen 8 Sprünge und schreiben die Zahlen an.\nFormulieren einen Satz: „Weil …“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zwei Rechenstriche"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 24 Einerwürfel und 24 Zehnerstangen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zehnerstangen aus Papier (Ersatz)"
+     }
+    ],
+    "kommentar": "Beide Aufgaben liegen nebeneinander. So wird sichtbar, dass sich nur die Größe der Dinge ändert und nicht die Anzahl der Portionen.",
+    "auftrag": [
+     "14 Minuten",
+     "Legt beide Aufgaben als Portionen, zeichnet die Sprünge und schreibt einen Weil-Satz.",
+     "Vierergruppe: zwei legen links, zwei rechts, dann wird verglichen.",
+     "Würfel, Stangen, Tafelbild",
+     "Fertig, wenn acht Portionen links und rechts liegen und euer Satz steht.",
+     "Ein Kind erklärt am Material, ein anderes prüft mit Mal.",
+     "Blatt „Zwei Rechenstriche“ und Material"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen jede Portion einzeln, zählen mit „ein Dreier, zwei Dreier“ und zeichnen die Sprünge an den Strichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen die Anzahl vorher voraus, prüfen mit dem Material und suchen eine dritte Aufgabe mit dem Ergebnis 8, etwa 2 400 : 300."
+     }
+    ]
+   },
+   {
+    "phase": "Was darf sich ändern?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt eine Gruppe links und rechts zeigen und hält den Satz fest.\nFragt: „Und wenn ich nur die 240 lasse und die Portion 3 nehme?“ Schreibt 240 : 3 = 80 an.\n„Und wenn ich bei 8 : 2 einfach bei beiden 1 dazuzähle?“ Lässt 9 : 3 rechnen.\nHält fest: Beide Zahlen mal oder geteilt durch dieselbe Zahl, dann bleibt das Ergebnis.",
+    "kinder": "Erklären: „Die Menge und die Portion sind beide zehnmal so groß.“\nRechnen: 240 : 3 = 80, das ist zehnmal so viel wie 8.\nStellen fest: 8 : 2 = 4, aber 9 : 3 = 3.\nSagen: „Plus 1 geht nicht, mal 10 geht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst die Gegenbeispiele grenzen die Regel ein. Sonst glauben Kinder, jede gleiche Änderung an beiden Zahlen sei erlaubt."
+   },
+   {
+    "phase": "Kims Rechnung und eigene Aufgaben",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt: „Kim rechnet 9 000 : 30 und bekommt 30 000. Sie hat die Nullen weggestrichen und wieder angehängt.“\n„Prüft zuerst: Wie viele Dreißiger passen in 9 000, kann das so eine große Zahl sein?“\nVerteilt die Aufgabenblätter.\nHilft mit der Frage: „Durch was hast du beide Zahlen geteilt?“",
+    "kinder": "Erklären: „30 000 mal 30 ist viel mehr als 9 000. Richtig ist 900 : 3 = 300.“\nSchreiben die leichtere Aufgabe hin, zum Beispiel 150 : 30 = 15 : 3 = 5.\nVergleichen und prüfen mit Mal.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Kim und die Nullen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3",
+      "name": "Forscherblatt"
+     }
+    ],
+    "kommentar": "Die Probe entlarvt den Fehler, ohne dass jemand die Regel zitieren muss. Jede Aufgabe verlangt, die leichtere Aufgabe aufzuschreiben, damit nicht blind gestrichen wird.",
+    "auftrag": [
+     "10 Minuten",
+     "Erkläre Kims Fehler und löse dann die Aufgaben über eine leichtere.",
+     "Erst allein, dann vergleichst du mit dem Partnerkind.",
+     "Tafelbild, Rechenstrich, Partnerkind",
+     "Fertig, wenn Kims Fehler erklärt ist und die Aufgaben 1 bis 3 deines Blatts gelöst sind.",
+     "Probe mit Mal bei zwei Aufgaben deiner Wahl.",
+     "Blatt „Kim und die Nullen“, für Forscher das Forscherblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Blatt „Kim und die Nullen“: Bei jeder Aufgabe zuerst beide Zahlen als leichtere Aufgabe schreiben, bei Bedarf als Rechenstrich zeichnen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Forscherblatt: Teilen durch 100, Divisoren wie 120 und 240 und eigene Aufgaben mit dem Ergebnis 40."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wann darf ich vereinfachen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Holt die Vermutungen vom Anfang zurück: „Wer sieht es jetzt anders?“\nFragt: „Jemand sagt: Ich streiche einfach die Nullen. Was fehlt in diesem Satz?“\nGibt jedem Kind einen Zettel: „360 : 60. Schreibe die leichtere Aufgabe und einen Satz, warum sie passt.“",
+    "kinder": "Vergleichen mit ihrem Zettel.\nSagen: „Man muss bei beiden gleich viele Nullen streichen, und hinten hängt man nichts mehr an.“\nSchreiben 36 : 6 = 6 und begründen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Trick wird in einen begründeten Satz verwandelt. Die Zettel zeigen, ob ein Kind nur das Ergebnis oder auch den Grund nennen kann."
+   }
+  ],
+  "material": "Je Vierergruppe (6 Gruppen): 24 Einerwürfel und 24 Zehnerstangen (sonst Papierstangen k1)\nJe Kind: Blatt „Zwei Rechenstriche“ (b1), Blatt „Kim und die Nullen“ (b2) oder Forscherblatt (b3), 2 Zettel, Bleistift\nTafel für das Tafelbild (k2), Karopapier für die Reserve",
+  "notizen": "Plan B\n– Zu wenig Zehnerstangen: Papierstangen k1 verwenden oder je Gruppe nur 240 : 30 legen und 24 : 3 zeichnen.\n– Wenig Zeit: Sicherung nur mit dem Gegenbeispiel 240 : 3.\nErwartete Ergebnisse\n– 240 : 30 = 8, 24 : 3 = 8, 240 : 3 = 80, 9 000 : 30 = 300.\n– b2: 5, 8, 8, 30, 50, 7. b3: 7, 7, 30, 30.\nOrganisation\n– Material je Gruppe vorher in eine Kiste zählen. Würfel und Stangen am Ende wieder auf 24 prüfen.",
+  "sachanalyse": "Warum beide Aufgaben gleich enden\n– Der Quotient ändert sich nicht, wenn Dividend und Divisor mit derselben Zahl multipliziert oder dividiert werden [[pwb 254]]\n– Gleichsinnig verändern heißt beim Teilen nicht addieren: 8 : 2 ist nicht dasselbe wie 9 : 3 [[pwb 254]]\n– Es empfiehlt sich, diese Strategie in einer Aufteil-Situation anschaulich zu begründen [[pwb 254]]\n– Am Rechenstrich gilt: Bei 80 : 40 sind Dividend und Divisor verzehnfacht, das Ergebnis lässt sich aus 8 : 4 ableiten [[mhzehner]]\n– Dass 72 : 4 dasselbe ergibt wie 36 : 2, ist das Konstanzgesetz der Division [[pkarsv 28]]\nVorsicht mit dem Nullentrick\n– Beim Übertragen auf die Division entsteht aus 9 000 : 30 das falsche Ergebnis 30 000 [[pklangfr 4]]\n– Merksätze wie „Null hinzufügen oder wegstreichen“ führen langfristig zu keiner tragfähigen Strategie [[mhzehner]]\n– Den Divisor darf man beim Teilen in der Regel nicht in Summanden zerlegen [[pkarsv 28]]\nSprechen beim Aufteilen\n– Kinder sollen beim Aufteilen die Gruppensprache verwenden, etwa „Drei Fünfer passen in die 15“ [[pkaw100dv]]",
+  "lernvoraussetzungen": "Die Kinder kennen Teilen als Aufteilen, rechnen das Einsdurcheins sicher, lesen Zahlen bis 10 000 und können mit Mal nachprüfen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "das Einsdurcheins sicher abrufen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Zehnerstangen und Einerwürfel als Zehner und Einer deuten",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "mit der Umkehraufgabe prüfen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine größere Zahl gibt beim Teilen immer ein größeres Ergebnis."
+    },
+    {
+     "t": "Man streicht die Nullen und hängt sie am Ende wieder an.",
+     "b": [
+      "pklangfr",
+      "4"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Portionen einzeln legen und mitzählen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Forscherblatt mit Hunderterzahlen und eigenen Aufgaben für Sichere",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Menge, Portion, Anzahl sichtbar an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfel und Stangen je Gruppe abzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Zehnerstangen zählen: Reichen 144 für 6 Gruppen? Sonst Papierstangen (k1) drucken und schneiden.",
+    "tage": 3
+   },
+   {
+    "t": "Blätter kopieren: b1 für alle, b2 für etwa 16 Kinder, b3 für etwa 8",
+    "tage": 1
+   },
+   {
+    "t": "Je Gruppe 24 Würfel und 24 Stangen in eine Kiste legen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zehnerstangen aus Papier",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "10",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 62 14' width='620' height='140' fill='white' stroke='black' stroke-width='1'><rect x='1' y='1' width='6' height='12'/><rect x='7' y='1' width='6' height='12'/><rect x='13' y='1' width='6' height='12'/><rect x='19' y='1' width='6' height='12'/><rect x='25' y='1' width='6' height='12'/><rect x='31' y='1' width='6' height='12'/><rect x='37' y='1' width='6' height='12'/><rect x='43' y='1' width='6' height='12'/><rect x='49' y='1' width='6' height='12'/><rect x='55' y='1' width='6' height='12'/></svg>",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "24 : 3 = 8          240 : 30 = 8\nMenge und Portion zehnmal so groß,\ndie Anzahl der Portionen bleibt gleich.\n\n240 : 3 = 80      nur die Portion anders: nicht dasselbe\n8 : 2 = 4      9 : 3 = 3      plus 1 geht nicht\n\nKim: 9 000 : 30 = 900 : 3 = 300\nProbe: 300 · 30 = 9 000\n30 000 · 30 = 900 000, also falsch"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Schriftlich-Abkürzung",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "„Rechnet 4 860 : 30 mit der leichteren Aufgabe 486 : 3, jetzt schriftlich. Prüft mit Mal.“",
+   "kinder": "Rechnen schriftlich 486 : 3 = 162.\nPrüfen: 162 · 30 = 4 860.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Karopapier"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Blätter schnell fertig sind. Sie zeigt, dass die Idee auch dem schriftlichen Verfahren hilft, weil durch 3 statt durch 30 geteilt wird. Für das Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "exemplar": "240 : 30 steht für alle Divisionen durch Zehner- und Hunderterzahlen. Die Einsicht, dass sich das Verhältnis nicht ändert, wenn beide Zahlen gleich vervielfacht werden, trägt weit über diese Aufgabe hinaus.",
+   "gegenwart": "In Klasse 4 kommen Aufgaben mit Zehnerzahlen beim Rechnen mit Geld, beim Verpacken und beim schriftlichen Teilen vor. Viele Kinder haben schon einmal gehört, man dürfe Nullen streichen, ohne zu wissen, warum.",
+   "zukunft": "Gleichsinniges Verändern wird später beim Teilen durch Kommazahlen und beim Kürzen von Brüchen gebraucht. Wer hier mit Portionen argumentiert, hat für diese Regeln ein Bild.",
+   "struktur": "Gesucht ist, wie oft die Portion in die Menge passt. Werden Menge und Portion um denselben Faktor größer oder kleiner, bleibt diese Anzahl gleich. Ändert sich nur eine der beiden Zahlen, ändert sich das Ergebnis.",
+   "zugang": "Zwei Aufgaben mit denselben Ziffern lassen Kinder vermuten. Stangen und Würfel machen zehnmal so große Portionen sichtbar, der Rechenstrich zeigt, dass die Sprünge gleich aussehen.",
+   "reduktion": "Alle Aufgaben gehen ohne Rest auf. Divisoren sind vor allem Zehnerzahlen, für Erweiterte auch Hunderterzahlen und 120 oder 240. Reste und Kommazahlen bleiben weg, weil beim Kürzen mit Rest der Rest nicht gleich bliebe und das erst später sinnvoll ist.",
+   "methodik": "Erst wird vermutet, dann gelegt, dann gezeichnet, dann allein gerechnet. Die Gegenbeispiele kommen nach dem Material, weil die Kinder dann wissen, was gleich bleiben soll. Kims Fehler steht vor den Übungen, damit niemand die Nullen mechanisch behandelt.",
+   "diff": "Alle legen, erklären Kims Fehler und lösen Aufgaben über eine leichtere. Basis hat das Blatt „Kim und die Nullen“ und zeichnet bei Bedarf einen Rechenstrich. Erweitert sagt voraus, bekommt das Forscherblatt und erfindet Aufgaben. Entschieden wird nach dem Legen: Wer den Weil-Satz ohne Hilfe sagt, bekommt das Forscherblatt.",
+   "schwierig": "Ein Kind rechnet 240 : 30 = 80: an den Stangen fragen, wie viele Portionen wirklich liegen. Ein Kind streicht nur bei einer Zahl eine Null: beide Zahlen als Menge und Portion benennen lassen. Ein Kind hängt die Null an: Probe mit Mal rechnen lassen."
+  },
+  "ziele": [
+   "Der Schüler kann mit Einerwürfeln und Zehnerstangen richtig die Aufgaben 24 : 3 und 240 : 30 als Aufteilen legen.",
+   "Der Schüler kann an den gelegten Portionen und am Rechenstrich in eigenen Worten begründen, warum 240 : 30 und 24 : 3 dasselbe Ergebnis haben.",
+   "Der Schüler kann bei Aufgaben mit Zehner- und Hunderterzahlen sicher das Ergebnis über eine leichtere Aufgabe bestimmen.",
+   "Der Schüler kann an der Rechnung 9 000 : 30 = 30 000 mit einer Probe durch Malnehmen den Fehler erklären."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zwei Rechenstriche",
+   "s": {
+    "titel": "Zwei Rechenstriche",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 580 290' width='580' height='290'><text x='40' y='35' font-family='sans-serif' font-size='26' font-weight='bold' text-anchor='start'>24 : 3</text><line x1='50' y1='90' x2='530' y2='90' stroke='black' stroke-width='3' /><line x1='50' y1='84' x2='50' y2='96' stroke='black' stroke-width='1.5' /><line x1='70' y1='84' x2='70' y2='96' stroke='black' stroke-width='1.5' /><line x1='90' y1='84' x2='90' y2='96' stroke='black' stroke-width='1.5' /><line x1='110' y1='84' x2='110' y2='96' stroke='black' stroke-width='1.5' /><line x1='130' y1='84' x2='130' y2='96' stroke='black' stroke-width='1.5' /><line x1='150' y1='84' x2='150' y2='96' stroke='black' stroke-width='1.5' /><line x1='170' y1='84' x2='170' y2='96' stroke='black' stroke-width='1.5' /><line x1='190' y1='84' x2='190' y2='96' stroke='black' stroke-width='1.5' /><line x1='210' y1='84' x2='210' y2='96' stroke='black' stroke-width='1.5' /><line x1='230' y1='84' x2='230' y2='96' stroke='black' stroke-width='1.5' /><line x1='250' y1='84' x2='250' y2='96' stroke='black' stroke-width='1.5' /><line x1='270' y1='84' x2='270' y2='96' stroke='black' stroke-width='1.5' /><line x1='290' y1='84' x2='290' y2='96' stroke='black' stroke-width='1.5' /><line x1='310' y1='84' x2='310' y2='96' stroke='black' stroke-width='1.5' /><line x1='330' y1='84' x2='330' y2='96' stroke='black' stroke-width='1.5' /><line x1='350' y1='84' x2='350' y2='96' stroke='black' stroke-width='1.5' /><line x1='370' y1='84' x2='370' y2='96' stroke='black' stroke-width='1.5' /><line x1='390' y1='84' x2='390' y2='96' stroke='black' stroke-width='1.5' /><line x1='410' y1='84' x2='410' y2='96' stroke='black' stroke-width='1.5' /><line x1='430' y1='84' x2='430' y2='96' stroke='black' stroke-width='1.5' /><line x1='450' y1='84' x2='450' y2='96' stroke='black' stroke-width='1.5' /><line x1='470' y1='84' x2='470' y2='96' stroke='black' stroke-width='1.5' /><line x1='490' y1='84' x2='490' y2='96' stroke='black' stroke-width='1.5' /><line x1='510' y1='84' x2='510' y2='96' stroke='black' stroke-width='1.5' /><line x1='530' y1='84' x2='530' y2='96' stroke='black' stroke-width='1.5' /><line x1='50' y1='78' x2='50' y2='102' stroke='black' stroke-width='3' /><line x1='530' y1='78' x2='530' y2='102' stroke='black' stroke-width='3' /><text x='50' y='126' font-family='sans-serif' font-size='22' font-weight='normal' text-anchor='middle'>0</text><text x='530' y='126' font-family='sans-serif' font-size='22' font-weight='normal' text-anchor='middle'>24</text><text x='40' y='185' font-family='sans-serif' font-size='26' font-weight='bold' text-anchor='start'>240 : 30</text><line x1='50' y1='240' x2='530' y2='240' stroke='black' stroke-width='3' /><line x1='50' y1='234' x2='50' y2='246' stroke='black' stroke-width='1.5' /><line x1='70' y1='234' x2='70' y2='246' stroke='black' stroke-width='1.5' /><line x1='90' y1='234' x2='90' y2='246' stroke='black' stroke-width='1.5' /><line x1='110' y1='234' x2='110' y2='246' stroke='black' stroke-width='1.5' /><line x1='130' y1='234' x2='130' y2='246' stroke='black' stroke-width='1.5' /><line x1='150' y1='234' x2='150' y2='246' stroke='black' stroke-width='1.5' /><line x1='170' y1='234' x2='170' y2='246' stroke='black' stroke-width='1.5' /><line x1='190' y1='234' x2='190' y2='246' stroke='black' stroke-width='1.5' /><line x1='210' y1='234' x2='210' y2='246' stroke='black' stroke-width='1.5' /><line x1='230' y1='234' x2='230' y2='246' stroke='black' stroke-width='1.5' /><line x1='250' y1='234' x2='250' y2='246' stroke='black' stroke-width='1.5' /><line x1='270' y1='234' x2='270' y2='246' stroke='black' stroke-width='1.5' /><line x1='290' y1='234' x2='290' y2='246' stroke='black' stroke-width='1.5' /><line x1='310' y1='234' x2='310' y2='246' stroke='black' stroke-width='1.5' /><line x1='330' y1='234' x2='330' y2='246' stroke='black' stroke-width='1.5' /><line x1='350' y1='234' x2='350' y2='246' stroke='black' stroke-width='1.5' /><line x1='370' y1='234' x2='370' y2='246' stroke='black' stroke-width='1.5' /><line x1='390' y1='234' x2='390' y2='246' stroke='black' stroke-width='1.5' /><line x1='410' y1='234' x2='410' y2='246' stroke='black' stroke-width='1.5' /><line x1='430' y1='234' x2='430' y2='246' stroke='black' stroke-width='1.5' /><line x1='450' y1='234' x2='450' y2='246' stroke='black' stroke-width='1.5' /><line x1='470' y1='234' x2='470' y2='246' stroke='black' stroke-width='1.5' /><line x1='490' y1='234' x2='490' y2='246' stroke='black' stroke-width='1.5' /><line x1='510' y1='234' x2='510' y2='246' stroke='black' stroke-width='1.5' /><line x1='530' y1='234' x2='530' y2='246' stroke='black' stroke-width='1.5' /><line x1='50' y1='228' x2='50' y2='252' stroke='black' stroke-width='3' /><line x1='530' y1='228' x2='530' y2='252' stroke='black' stroke-width='3' /><text x='50' y='276' font-family='sans-serif' font-size='22' font-weight='normal' text-anchor='middle'>0</text><text x='530' y='276' font-family='sans-serif' font-size='22' font-weight='normal' text-anchor='middle'>240</text></svg>",
+     "ratio": 0.5,
+     "breite": 90,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne in beide Striche Sprünge ein: oben immer 3 weit, unten immer 30 weit. Ein kleiner Strich weiter heißt oben 1 und unten 10. Zähle die Sprünge.",
+     "loesung": "8 Sprünge oben und 8 Sprünge unten: 24 : 3 = 8 und 240 : 30 = 8.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "k5"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe, warum beide Aufgaben dasselbe Ergebnis haben. Benutze die Wörter Menge und Portion.",
+     "loesung": "Die Menge und die Portion sind beide zehnmal so groß. Darum passen gleich viele Portionen hinein.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe eine dritte Aufgabe mit dem Ergebnis 8, bei der du wieder so denken kannst.",
+     "loesung": "Zum Beispiel 2 400 : 300 = 8.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "k5"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Kim und die Nullen",
+   "s": {
+    "titel": "Kim und die Nullen",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Kim rechnet",
+     "stil": "rahmen",
+     "text": "9 000 : 30 = 30 000\n„Ich streiche die Nullen und hänge sie wieder an.“"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ist 30 000 richtig? Prüfe mit Mal und erkläre den Fehler.",
+     "loesung": "Nein. 30 000 · 30 = 900 000, das ist nicht 9 000. Richtig ist 9 000 : 30 = 900 : 3 = 300. Die gestrichenen Nullen werden nicht wieder angehängt.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "4"
+    },
+    {
+     "typ": "paeckchen",
+     "anw": "Schreibe die leichtere Aufgabe und das Ergebnis.",
+     "aufbau": "zufall",
+     "sp": 2,
+     "form": "linie",
+     "n": 6,
+     "items": [
+      {
+       "t": "150 : 30 = {} : {} = {}",
+       "l": [
+        "15",
+        "3",
+        "5"
+       ]
+      },
+      {
+       "t": "320 : 40 = {} : {} = {}",
+       "l": [
+        "32",
+        "4",
+        "8"
+       ]
+      },
+      {
+       "t": "560 : 70 = {} : {} = {}",
+       "l": [
+        "56",
+        "7",
+        "8"
+       ]
+      },
+      {
+       "t": "1 200 : 40 = {} : {} = {}",
+       "l": [
+        "120",
+        "4",
+        "30"
+       ]
+      },
+      {
+       "t": "4 500 : 90 = {} : {} = {}",
+       "l": [
+        "450",
+        "9",
+        "50"
+       ]
+      },
+      {
+       "t": "630 : 90 = {} : {} = {}",
+       "l": [
+        "63",
+        "9",
+        "7"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Rechne eine Probe mit Mal zu zwei Aufgaben deiner Wahl.",
+     "loesung": "Zum Beispiel 5 · 30 = 150 und 8 · 40 = 320.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "k5"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Forscherblatt",
+   "s": {
+    "titel": "Teilen-Forscher",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Kim rechnet 9 000 : 30 = 30 000. Erkläre den Fehler mit der Probe und gib Kim einen Tipp.",
+     "loesung": "30 000 · 30 = 900 000 und nicht 9 000. Tipp: Beide Zahlen durch 10, 900 : 3 = 300, nichts anhängen.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4"
+    },
+    {
+     "typ": "paeckchen",
+     "anw": "Schreibe die leichtere Aufgabe und das Ergebnis.",
+     "aufbau": "zufall",
+     "sp": 2,
+     "form": "linie",
+     "n": 4,
+     "items": [
+      {
+       "t": "2 100 : 300 = {} : {} = {}",
+       "l": [
+        "21",
+        "3",
+        "7"
+       ]
+      },
+      {
+       "t": "5 600 : 800 = {} : {} = {}",
+       "l": [
+        "56",
+        "8",
+        "7"
+       ]
+      },
+      {
+       "t": "3 600 : 120 = {} : {} = {}",
+       "l": [
+        "360",
+        "12",
+        "30"
+       ]
+      },
+      {
+       "t": "7 200 : 240 = {} : {} = {}",
+       "l": [
+        "720",
+        "24",
+        "30"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Erfinde drei Aufgaben mit dem Ergebnis 40. Jede soll eine Zehner- oder Hunderterzahl als Teiler haben.",
+     "loesung": "Zum Beispiel 1 200 : 30 = 40, 2 400 : 60 = 40, 8 000 : 200 = 40.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "k5"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stimmt 250 : 50 = 25 : 5? Darf man auch von beiden Zahlen 10 abziehen und 240 : 40 rechnen? Prüfe beides.",
+     "loesung": "25 : 5 = 5 stimmt, denn beide Zahlen wurden durch 10 geteilt. 240 : 40 = 6 und nicht 5. Von beiden abziehen ändert das Ergebnis.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "4"
+    }
+   ]
+  }
+ ]
+}

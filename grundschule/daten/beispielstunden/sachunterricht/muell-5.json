@@ -1,0 +1,787 @@
+{
+ "thema": "sachunterricht/muell",
+ "titel": "Die blinkenden Schuhe sind kaputt: In welche Tonne?",
+ "kurz": "Die Kinder sortieren Zwillingsdinge, finden die Regel Stecker, Batterie, Kabel und geben sie in einem Aushang an ihre Familie weiter.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am Beispiel alter Elektrogeräte den Weg von Wertstoffen zur Sammlung und Wiederverwendung nachvollziehen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-9",
+    "t": "Aufbereitung und Wiederverwendung von Wertstoffen durch ausgewählte Recyclingmaßnahmen erkennen."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welche Dinge nie in eine Haustonne gehören und wohin sie kommen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Zwillingskarten in der Gruppe",
+     "mass": "richtig",
+     "inhalt": "Elektrogeräte von Dingen ohne Strom",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Merkbild Stecker, Batterie, Kabel",
+     "erw": "und eine eigene Regel dafür in einem Satz sagen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Streifenkarten",
+     "mass": "in einer sinnvollen Reihenfolge",
+     "inhalt": "den Weg eines alten Geräts",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den ersten beiden Streifen als Vorgabe",
+     "erw": "und erklären, warum zuerst an Weitergeben und Reparieren gedacht wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Karten „Schatz oder Gift“",
+     "mass": "mit je einem Beispiel",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum Elektrogeräte nicht in eine Haustonne gehören"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Darin steckt …“",
+     "erw": "mit einem Schatz und einem Gift in zwei Sätzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem eigenen Aushang",
+     "mass": "für die Familie verständlich",
+     "inhalt": "die Regel und eine Abgabestelle",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "selbst",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Lückentext und zwei Zeichnungen",
+     "erw": "mit eigenen Sätzen und einem nachgefragten Ort"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wohin mit Jules Schuh?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die große Karte mit dem Blinkschuh in die Mitte und wartet.\nLiest die Geschichte von Jule vor (Karte „Jules Frage“).\nHängt die vier Antworten an die Tafel und sagt: „Schreib die Zahl deiner Antwort auf den Zettel. Dreh ihn um.“\nFragt drei Kinder nach einem Grund, ohne zu bewerten.\nSagt das Ziel: „Heute findet ihr eine Regel, mit der ihr das für viele Dinge wisst.“",
+    "kinder": "Schauen den Schuh an und erzählen von eigenen Erfahrungen, zum Beispiel „Der blinkt beim Laufen.“\nSchreiben eine Zahl von 1 bis 4 auf.\nBegründen: „In den Restmüll, der ist kaputt.“ oder „Altkleider, das ist ein Schuh.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Jules Blinkschuh"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Vorlesetext"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Notizzettel"
+     }
+    ],
+    "kommentar": "Der Schuh sieht wie Kleidung aus und ist doch ein Elektrogerät. Die geschriebene Vermutung lässt sich am Ende ehrlich prüfen."
+   },
+   {
+    "phase": "Zwillinge sortieren: Wer braucht Strom?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Vierergruppe einen Satz Zwillingskarten.\nSagt: „Immer zwei Dinge sehen sich ähnlich. Legt Paare. Dann trennt: Was braucht Strom, was nicht?“\nSagt: „Findet ein Zeichen, an dem man es erkennt.“\nGeht herum und fragt: „Woran habt ihr das beim Teddy gemerkt?“\nSammelt nach 8 Minuten die Regeln und schreibt: Stecker, Batterie, Kabel.\nErgänzt: „Auch Schränke oder Sessel mit eingebautem Licht zählen dazu.“",
+    "kinder": "Legen sechs Paare und trennen in zwei Reihen.\nSuchen die Regel, zum Beispiel: „Alles mit Batterie oder Kabel.“\nZeigen beim Besprechen ein Beispiel: „Die singende Karte hat eine Batterie, die Postkarte nicht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zwillingskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen und Tafelbild"
+     }
+    ],
+    "kommentar": "Die Paare unterscheiden sich nur im Strom. So finden die Kinder das Merkmal selbst, statt eine Liste zu lernen.",
+    "auftrag": [
+     "9 Minuten",
+     "Legt Paare, trennt mit und ohne Strom und findet die Regel.",
+     "In der Vierergruppe, jedes Kind legt reihum ein Paar.",
+     "Die Lehrkraft, die Bilder auf den Karten",
+     "Fertig, wenn zwei Reihen liegen und ein Kind die Regel sagen kann.",
+     "Vergleich mit der Nachbargruppe",
+     "Zwillingskarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt das Merkbild Stecker, Batterie, Kabel an der Tafel gezeigt und sortiert zuerst nur die sechs Dinge mit Strom heraus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht danach im Raum oder im Kopf drei weitere Dinge, die die Regel prüfen."
+     }
+    ]
+   },
+   {
+    "phase": "Warum nicht in die Tonne? Weg und Schätze",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hält ein altes Ladekabel hoch: „Warum nicht einfach in den Restmüll?“\nVerteilt je Gruppe die Wegstreifen und die Karten „Schatz oder Gift“.\nSagt: „Ordnet den Weg. Dann legt jede Schatz- und Giftkarte in Schatz oder Gift.“\nFragt: „Wann nimmt man die Batterie heraus? Darf man das Gerät aufbrechen?“\nErklärt: „Nie aufbrechen. Ein beschädigter Akku kann brennen. Das macht ein Erwachsener oder die Sammelstelle.“",
+    "kinder": "Legen sechs Streifen in eine Reihe und sortieren die Karten in zwei Häufchen.\nAntworten: „Im Kabel ist Kupfer, das braucht man wieder.“ „In manchen Lampen ist Gift.“\nSagen: „Erst schauen, ob es noch geht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wegstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Schatz oder Gift"
+     },
+     {
+      "typ": "frei",
+      "name": "1 altes, unbeschädigtes Ladekabel ohne Netzstecker zum Zeigen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösung"
+     }
+    ],
+    "kommentar": "Der Weg zeigt, was nach dem Abgeben geschieht. Schatz und Gift geben der Regel einen Grund.",
+    "auftrag": [
+     "7 Minuten",
+     "Ordnet den Weg und trennt Schatz und Gift.",
+     "In der Vierergruppe, zwei legen den Weg, zwei die Karten.",
+     "Die ersten beiden Streifen, die Lehrkraft",
+     "Fertig, wenn der Weg liegt und zwei Häufchen da sind.",
+     "Eine Gruppe liest vor, die anderen vergleichen.",
+     "Wegstreifen und Schatzkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Kinder legen den Weg. Die ersten beiden Streifen liegen schon."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Kinder sortieren Schatz und Gift und bereiten einen Weil-Satz vor."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Aushang: Nicht in die Tonne",
+    "min": 9,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt die Aushang-Blätter in zwei Fassungen und nennt den Ort für Altgeräte bei euch.\nSagt: „Der Aushang geht mit nach Hause. Jemand, der heute nicht dabei war, soll ihn verstehen.“\nLässt danach zu zweit tauschen: „Kann dein Partnerkind die Regel laut vorlesen?“",
+    "kinder": "Füllen den Aushang aus und zeichnen Geräte.\nTauschen die Blätter, lesen die Regel vor und bessern aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Aushang Basis"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Aushang Erweitert"
+     }
+    ],
+    "kommentar": "Eine Leserin von außen zwingt dazu, die Regel klar und vollständig zu schreiben.",
+    "auftrag": [
+     "9 Minuten",
+     "Schreibe und zeichne einen Aushang für zu Hause.",
+     "Allein, dann zu zweit prüfen",
+     "Wortspeicher auf dem Blatt, das Tafelbild",
+     "Fertig, wenn Regel und Zeichnung da sind.",
+     "Das Partnerkind liest die Regel vor.",
+     "Aushang „Nicht in die Tonne“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Blatt mit Lückentext, Wortspeicher und zwei Zeichenfeldern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Blatt mit Schreibaufgaben zur Regel, zum Grund und zum Ort."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Und Jules Schuh?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Legt den Blinkschuh wieder in die Mitte: „Dreht eure Zettel um. Bleibt eure Zahl?“\nFragt: „Was hat euch überzeugt?“\nFragt: „Wohin bringt Jules Familie den Schuh?“\nDaumenprobe: „Ich kann zu Hause ein Gerät erkennen, das nie in die Tonne darf.“",
+    "kinder": "Vergleichen und sagen: „Ich ändere auf woanders, wegen der Batterie.“\nAntworten: „Zum Wertstoffhof oder in einen großen Laden.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Jules Blinkschuh"
+     }
+    ],
+    "kommentar": "Die eigene Vermutung wird mit dem neuen Merkmal geprüft. Ändern ist erwünscht und wird so auch benannt."
+   }
+  ],
+  "material": "6 Sätze Zwillingskarten, 6 Sätze Wegstreifen, 6 Sätze „Schatz oder Gift“, 6 Sätze knifflige Fälle (Reserve)\n1 große Karte Blinkschuh\n24 Notizzettel\n1 altes, unbeschädigtes Ladekabel ohne Netzstecker zum Zeigen\nAushang-Blätter: etwa 10 Basis, 14 Erweitert (ein Vorrat mehr)\nScheren sind nicht nötig, Karten sind vorher geschnitten",
+  "notizen": "Plan B\n– Zeit knapp: nur vier Paare sortieren (Schuh, Karte, Zahnbürste, Kabel) und die Schatzkarten weglassen. Die Lehrkraft nennt Schatz und Gift dann mündlich.\n– Kein Ort bekannt: „Wertstoffhof oder großer Laden“ reicht, die Erweiterten fragen zu Hause nach.\nSicherheit\n– Keine Geräte öffnen. Keine Batterien, Akkus, Netzstecker oder Lampen in Kinderhand.\n– Beschädigte oder aufgeblähte Akkus nie anfassen.\nErwartetes Ergebnis\n– Sechs Dinge mit Strom, sechs ohne. Regel: Stecker, Batterie oder Kabel.\nOrganisation\n– Wer zu Hause ein Gerät entsorgen will, tut das mit Erwachsenen. Niemand muss erzählen, was bei ihm zu Hause liegt.",
+  "sachanalyse": "Was zum Elektroschrott zählt\n– Dinge mit Stecker, Batterie oder Kabel sind in der Regel Elektrogeräte [[ubaeag]]\n– Auch blinkende Schuhe, singende Grußkarten und Möbel mit fest eingebautem Licht zählen dazu [[ubaeag]]\n– Elektrogeräte gehören nie in Hausmüll, Verpackungsmüll, Sperrmüll oder Metallschrott [[ubaeag]]\nWarum gesondert gesammelt wird\n– Darin stecken wertvolle und teils seltene Rohstoffe wie Kupfer, Aluminium, Gold oder Neodym [[ubaeag]]\n– Manche enthalten Schadstoffe, etwa Quecksilber in Energiesparlampen oder FCKW-haltige Kältemittel in Kühlgeräten [[ubaeag]]\n– Mechanische Schäden oder Hitze können in Lithium-Akkus einen Kurzschluss auslösen, der zu Brand oder Explosion führen kann [[ubabatt]]\nAbgabe und weiterer Weg\n– Abgeben kann man Altgeräte kostenlos auf dem Wertstoffhof oder im Handel [[ubaeag]]\n– Bestimmte große Läden müssen kleine Geräte bis 25 cm Kantenlänge auch ohne Neukauf annehmen [[ubaeag]]\n– Batterien, Akkus und Lampen nimmt man vor der Abgabe heraus, soweit das ohne Zerstören geht [[ubaeag]]\n– Fachbetriebe prüfen, ob ein Gerät wiederverwendet werden kann, sonst entfernen sie Schadstoffe und zerlegen es [[ubaeag]]\n– 2024 wurden nur 28,7 Prozent gesammelt, vorgeschrieben sind mindestens 65 Prozent [[ubaeadat]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Haustonnen aus dem Alltag und wissen, dass manche Dinge mit Batterie oder Strom laufen. Sie können zu viert Karten sortieren und kurze Sätze lesen und schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die üblichen Mülltonnen benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Karten nach einem Merkmal sortieren",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander sprechen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Schuh ist Kleidung und gehört zu den Altkleidern oder in den Restmüll."
+    },
+    {
+     "t": "Nur große Geräte wie Fernseher sind Elektroschrott."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwillingskarten mit Bildern, Merkbild an der Tafel",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Fassungen des Aushangs, Ortsfrage für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Stecker, Batterie, Kabel, Akku gemeinsam klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten vorher schneiden, Wertstoffhof in der Gegend nachschlagen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Karten drucken und schneiden: 6 Sätze Zwillinge, Wegstreifen, Schatz oder Gift, knifflige Fälle, 1 große Schuhkarte",
+    "tage": 2
+   },
+   {
+    "t": "Adresse und Öffnungszeiten des Wertstoffhofs am Schulort nachschlagen",
+    "tage": 2
+   },
+   {
+    "t": "Ein altes, unbeschädigtes Ladekabel ohne Netzstecker besorgen",
+    "tage": 2
+   },
+   {
+    "t": "Aushang-Blätter in beiden Fassungen kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Jules Schuh für den Kreis",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Jules Blinkschuh",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 44V30l12-2 8-10 8 6 10 8c8 2 14 4 14 10v4H6z'/><path d='M6 50h52M27 24l-5 4M32 28l-5 4'/><path d='M12 55v6M24 55v6M36 55v6M48 55v6M7 54l-4 5M55 54l4 5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zwillingskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Blinkschuh",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 44V30l12-2 8-10 8 6 10 8c8 2 14 4 14 10v4H6z'/><path d='M6 50h52M27 24l-5 4M32 28l-5 4'/><path d='M12 55v6M24 55v6M36 55v6M48 55v6M7 54l-4 5M55 54l4 5'/></svg>"
+     },
+     {
+      "v": "Turnschuh",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 44V30l12-2 8-10 8 6 10 8c8 2 14 4 14 10v4H6z'/><path d='M6 50h52M27 24l-5 4M32 28l-5 4'/></svg>"
+     },
+     {
+      "v": "Karte, die singt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 22h44v34H10z'/><path d='M32 22v34M38 34h10M38 41h10'/><path d='M20 46V30l9-3'/><circle cx='17' cy='46' r='3'/><path d='M40 16V4l10-2v10'/><circle cx='37' cy='16' r='3'/><circle cx='47' cy='12' r='3'/></svg>"
+     },
+     {
+      "v": "Postkarte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 14h44v36H10z'/><path d='M32 14v36M38 24h10M38 30h10M38 36h7'/><circle cx='21' cy='30' r='6'/></svg>"
+     },
+     {
+      "v": "Zahnbürste mit Akku",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M26 8h14v10H26zM29 8v-4M33 8v-4M37 8v-4M30 18v6h6v-6'/><path d='M24 24h18v32a4 4 0 0 1-4 4H28a4 4 0 0 1-4-4z'/><circle cx='33' cy='33' r='3'/><path d='M35 42l-6 8h5l-3 7'/></svg>"
+     },
+     {
+      "v": "Zahnbürste",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M26 8h14v12H26zM29 8v-4M33 8v-4M37 8v-4'/><path d='M29 20v34a4 4 0 0 0 8 0V20'/></svg>"
+     },
+     {
+      "v": "Teddy, der spricht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='20' r='11'/><circle cx='21' cy='10' r='5'/><circle cx='43' cy='10' r='5'/><circle cx='28' cy='18' r='1'/><circle cx='36' cy='18' r='1'/><path d='M29 25q3 2 6 0'/><ellipse cx='32' cy='45' rx='14' ry='13'/><path d='M19 39l-9 6M45 39l9 6M24 57l-6 5M40 57l6 5'/><path d='M48 16q5 4 0 10M53 12q9 8 0 18'/><path d='M27 42h10v7H27zM37 44h2v3h-2'/></svg>"
+     },
+     {
+      "v": "Stoffteddy",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='20' r='11'/><circle cx='21' cy='10' r='5'/><circle cx='43' cy='10' r='5'/><circle cx='28' cy='18' r='1'/><circle cx='36' cy='18' r='1'/><path d='M29 25q3 2 6 0'/><ellipse cx='32' cy='45' rx='14' ry='13'/><path d='M19 39l-9 6M45 39l9 6M24 57l-6 5M40 57l6 5'/></svg>"
+     },
+     {
+      "v": "Uhr mit Batterie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='26'/><path d='M32 14v18l12 8'/><path d='M22 46h16v8H22zM38 48h3v4h-3'/></svg>"
+     },
+     {
+      "v": "Sanduhr",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M16 6h32M16 58h32M20 6c0 16 10 18 10 26S20 42 20 58M44 6c0 16-10 18-10 26s10 10 10 26'/><path d='M27 52h10M32 34v10'/></svg>"
+     },
+     {
+      "v": "Ladekabel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 10h16v14a8 8 0 0 1-16 0zM12 10V3M20 10V3'/><path d='M16 32c0 20 18 4 24 14s8 12 16 6'/><path d='M52 46l8 6-4 6-8-6'/></svg>"
+     },
+     {
+      "v": "Springseil",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 6h8v18H8zM48 6h8v18h-8z'/><path d='M12 24c0 50 40 50 40 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Der Weg eines alten Geräts",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Geht es noch? Dann weitergeben.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kaputt? Kann man es reparieren?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wenn nein: Batterie und Akku heraus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zum Wertstoffhof oder in den Laden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Fachbetrieb holt Gift heraus und zerlegt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Metalle werden wieder gebraucht.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Schatz oder Gift",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Kupfer: in Kabeln",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gold: wertvoll",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Aluminium: Metall",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Neodym: selten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Quecksilber: in Sparlampen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kühlmittel FCKW: in alten Kühlschränken",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Knifflige Fälle",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Rauchmelder an der Decke",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Leere Batterie ohne Gerät",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schrank mit eingebautem Licht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E-Roller, der nicht mehr fährt",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Jules Frage, Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Vorlesen:\nJules Schuhe haben bei jedem Schritt geblinkt. Jetzt sind sie zu klein. Einer blinkt nicht mehr. Die Sohle ist gerissen.\nJule steht vor den Tonnen und fragt: Wo kommt der hinein?\n\nVier Antworten an der Tafel:\n1 Restmüll     2 Gelbe Tonne     3 Altkleider     4 woanders\n\nTafelbild:\nStecker, Batterie oder Kabel?\nJA: meistens ein Elektrogerät. NIE in eine Haustonne.\nSchätze + Gifte\nWertstoffhof oder Laden\n\nLösung Zwillingskarten:\nMit Strom: Blinkschuh, singende Karte, Zahnbürste mit Akku, sprechender Teddy, Uhr mit Batterie, Ladekabel.\nOhne Strom: Turnschuh, Postkarte, Zahnbürste, Stoffteddy, Sanduhr, Springseil.\n\nLösung Weg: in der Reihenfolge der Streifen wie gedruckt.\nLösung Schatz oder Gift: Schatz = Kupfer, Gold, Aluminium, Neodym. Gift oder Schadstoff = Quecksilber, FCKW.\n\nKnifflige Fälle:\nRauchmelder: Elektrogerät. Leere Batterie: kein Gerät, aber auch nie in die Tonne, sondern in die Sammelbox. Schrank mit Licht: zählt als Elektrogerät, der Wertstoffhof hilft. E-Roller: Elektrogerät."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Knifflige Fälle",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Gibt jeder Gruppe die vier kniffligen Fälle: „Passt unsere Regel? Überlegt erst allein, dann in der Gruppe.“\nFragt: „Wo hilft die Regel nicht ganz?“",
+   "kinder": "Prüfen jeden Fall an Stecker, Batterie, Kabel.\nStreiten über die leere Batterie: „Die ist kein Gerät, aber in die Tonne darf sie auch nicht.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Knifflige Fälle"
+    },
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Lösungen"
+    }
+   ],
+   "kommentar": "Die Batterie ohne Gerät zeigt die Grenze der Regel: Sie ist kein Gerät und gehört trotzdem gesondert in die Sammelbox. Lohnt sich, wenn die Gruppen die Zwillinge früh sortiert haben."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder besitzen oder kennen Dinge mit Batterien: Spielzeug, blinkende Schuhe, Zahnbürsten, Grußkarten. Was davon kaputtgeht, landet schnell im nächsten Mülleimer, weil niemand es für ein Elektrogerät hält.",
+   "zukunft": "Das Merkmal Stecker, Batterie, Kabel trägt später das Nachdenken über Rohstoffe, Reparieren und den eigenen Konsum. Die Erfahrung, dass in einem Ding Stoffe stecken, die wiederkehren, bereitet Recyclingkreisläufe in Klasse 4 vor.",
+   "struktur": "Ein Merkmal entscheidet über den Weg eines Dings, nicht sein Aussehen. Aus dem Merkmal folgen zwei Gründe: In Geräten stecken Schätze, die man zurückholen will, und Stoffe, die nicht in die Umwelt geraten sollen. Darum braucht es eine eigene Sammlung.",
+   "exemplar": "Der Blinkschuh steht für alle Dinge, die unauffällig Strom brauchen. Wer an ihm das Merkmal findet, kann es auf Karten, Möbel oder Spielzeug übertragen, ohne eine Liste auswendig zu kennen.",
+   "zugang": "Der Schuh, der wie Kleidung aussieht, erzeugt Widerspruch zur Alltagsvorstellung. Die Zwillingspaare machen den Unterschied anschaulich, denn jedes Paar ist bis auf den Strom gleich.",
+   "bildung": "Die Kinder erfahren, dass hinter einem weggeworfenen Ding Rohstoffe, Gefahren und Arbeit von Menschen stehen. Sie erleben, dass sie mit einer einfachen Regel zu Hause selbst richtig handeln und anderen erklären können, warum.",
+   "reduktion": "Ausgewählt sind Merkmal, zwei Gründe und der Weg bis zur Wiederverwertung. Gesetz, Verkaufsflächen und Sammelquoten bleiben weg. Gesagt wird „meistens“, weil es Grenzfälle gibt, etwa eine lose Batterie, die kein Gerät ist.",
+   "lernaufgabe": "„Jules Schuh: Wo kommt er hinein? Findet eine Regel, mit der ihr es für viele Dinge wisst.“ Die Kinder vermuten, prüfen an Paaren, begründen mit Schätzen und Giften und geben die Regel an ihre Familie weiter.",
+   "methodik": "Erst wird mit dem Schuh gestritten, dann mit Paaren die Regel gesucht, erst danach kommt der Weg. So bekommt das Sortieren einen Anlass. Echte Geräte bleiben wegen Akkus weg, gezeigt wird nur ein Kabel ohne Stecker. Der Aushang hat eine Leserschaft zu Hause.",
+   "diff": "Alle sortieren und legen den Weg. Basis: nur die Strom-Dinge heraussuchen, Lückentext mit Wortspeicher. Erweitert: eigene Prüfbeispiele, Sätze zu Grund und Ort. Entschieden wird bei der ersten Paarrunde: Wer die Regel nach drei Minuten nicht findet, bekommt das Merkbild.",
+   "schwierig": "Ein Kind legt den Teddy zu den Sachen ohne Strom: auf das Batteriefach am Bild zeigen. Ein Kind will ein Gerät aufschrauben: erklären, warum nur Erwachsene Batterien herausnehmen. Ein Kind sagt „Elektrisch ist nur, was eine Steckdose braucht“: auf Uhr und Karte mit Batterie verweisen.",
+   "momente": "Beim Legen der Paare: Sucht das Kind nach dem Merkmal oder nach der Form? Beim Ordnen des Wegs: Denkt es zuerst an Weitergeben oder gleich an Wegwerfen? Am Aushang: Kann ein anderes Kind die Regel verstehen?"
+  },
+  "ziele": [
+   "Der Schüler kann mit den Zwillingskarten in der Gruppe richtig Elektrogeräte von Dingen ohne Strom unterscheiden.",
+   "Der Schüler kann mit den Streifenkarten in einer sinnvollen Reihenfolge den Weg eines alten Geräts darstellen.",
+   "Der Schüler kann mit den Karten „Schatz oder Gift“ mit je einem Beispiel begründen, warum Elektrogeräte nicht in eine Haustonne gehören.",
+   "Der Schüler kann auf dem eigenen Aushang für die Familie verständlich die Regel und eine Abgabestelle aufschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Aushang Basis",
+   "s": {
+    "titel": "Nicht in die Tonne!",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Jule hat gelernt: Manche Dinge dürfen **nie** in eine Haustonne.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 122 40' width='610' height='200' fill='none' stroke='black' stroke-width='0.7' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(2,0)'><path d='M8 10h12v10a6 6 0 0 1-12 0zM11 10V4M17 10V4M14 26v4'/><text x='14' y='36' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Stecker</text></g><g transform='translate(46,0)'><path d='M6 10h16v18H6zM11 10V7h6v3M11 17h6M14 14v6M11 24h6'/><text x='14' y='36' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Batterie</text></g><g transform='translate(90,0)'><path d='M4 8c14 0 2 16 14 16s2-12 10-12'/><text x='14' y='36' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Kabel</text></g></svg>",
+     "ratio": 0.32786885245901637,
+     "breite": 80,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": ""
+    },
+    {
+     "typ": "lueckentext",
+     "anw": "Setze die Wörter ein.",
+     "text": "Hat ein Ding einen [Stecker], eine [Batterie] oder ein [Kabel], ist es meistens ein Elektrogerät.\nDarin stecken [Schätze] und auch Gifte.\nIch bringe es zum [Wertstoffhof] oder in einen Laden.",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      3,
+      0,
+      4,
+      1,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 5
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male zwei Geräte von zu Hause, die nie in die Tonne dürfen.",
+     "loesung": "Z. B. Wecker.",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "zeichnen",
+     "n": 2,
+     "h": 46,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "kasten",
+     "titel": "Achtung",
+     "text": "Ein Akku ist dick, kaputt oder heiß? **Nicht anfassen.** Hol einen Erwachsenen.",
+     "stil": "tipp",
+     "align": "links"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Aushang Erweitert",
+   "s": {
+    "titel": "Nicht in die Tonne! (Forscherblatt)",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Dein Aushang soll deiner Familie zeigen, wie es richtig geht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 122 40' width='610' height='200' fill='none' stroke='black' stroke-width='0.7' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(2,0)'><path d='M8 10h12v10a6 6 0 0 1-12 0zM11 10V4M17 10V4M14 26v4'/><text x='14' y='36' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Stecker</text></g><g transform='translate(46,0)'><path d='M6 10h16v18H6zM11 10V7h6v3M11 17h6M14 14v6M11 24h6'/><text x='14' y='36' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Batterie</text></g><g transform='translate(90,0)'><path d='M4 8c14 0 2 16 14 16s2-12 10-12'/><text x='14' y='36' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Kabel</text></g></svg>",
+     "ratio": 0.32786885245901637,
+     "breite": 52,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe die Regel: Was darf nie in eine Haustonne?",
+     "loesung": "Zum Beispiel: Alles mit Stecker, Batterie oder Kabel darf nie in eine Haustonne.",
+     "niveau": 2,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum? Nenne einen Schatz und ein Gift.",
+     "loesung": "Zum Beispiel: Schatz: Kupfer. Gift: Quecksilber.",
+     "niveau": 3,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wohin bringt man die Geräte bei uns? Frage nach und schreibe.",
+     "loesung": "Zum Beispiel: zum Wertstoffhof.",
+     "niveau": 2,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "kasten",
+     "titel": "Achtung",
+     "text": "Ein Akku ist dick, kaputt oder heiß? **Nicht anfassen.** Hol einen Erwachsenen.",
+     "stil": "tipp",
+     "align": "links"
+    }
+   ]
+  }
+ ]
+}

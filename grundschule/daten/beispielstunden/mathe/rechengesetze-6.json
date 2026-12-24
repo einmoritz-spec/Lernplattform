@@ -1,0 +1,663 @@
+{
+ "thema": "mathe/rechengesetze",
+ "titel": "Ist gleich heißt gleich viel: Die Waage im Rechenheft",
+ "kurz": "Ist 8 = 5 + 3 erlaubt? Die Kinder prüfen Gleichungen mit Waage und Würfeltürmen und füllen Lücken mitten in der Rechnung.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "mathe/schriftliche-division"
+ ],
+ "plan": {
+  "grobziel": "Die Gleichheit von zwei Rechenausdrücken darstellen, prüfen und beim Ergänzen von Gleichungen nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-7",
+    "t": "die Gleichheit von mathematischen Ausdrücken darstellen und nutzen (z. B. Zahlen durch verschiedene Terme ausdrücken, Terme vergleichen)"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finde ich heraus, was das Zeichen = sagt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit zwei Türmen aus Steckwürfeln",
+     "mass": "richtig",
+     "inhalt": "bei Gleichungen",
+     "op": "prüfen",
+     "nach": "ob sie wahr oder falsch sind"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei Gleichungen mit Zahlen bis 10 und gelegten Türmen",
+     "erw": "bei Gleichungen mit Minus, erst ohne Türme"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Waage und am Beispiel 8 = 5 + 3",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die Bedeutung des Gleichheitszeichens",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Links und rechts ist gleich viel.“",
+     "erw": "mit dem Grund, warum auf einer Seite auch nur eine Zahl stehen darf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei Aufgaben wie 3 + 4 = □ + 2",
+     "mass": "passend",
+     "inhalt": "die fehlende Zahl",
+     "op": "ergänzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Steckwürfeln, bis beide Türme gleich hoch sind",
+     "erw": "mit drei Zahlen oder Minus auf einer Seite, ohne Würfel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für das Partnerkind",
+     "mass": "selbstständig",
+     "inhalt": "eigene Gleichungen mit Rechnungen auf beiden Seiten",
+     "op": "erfinden"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Würfeln nach einer gelegten Vorlage",
+     "erw": "auch eine falsche Gleichung, die das Partnerkind entlarvt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Darf das so stehen?",
+    "min": 7,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schreibt ohne Worte an die Tafel: 8 = 5 + 3. Wartet.\nFragt dann: „Darf man das so schreiben? Zeigt mit dem Daumen: ja, nein oder weiß nicht.“\nLässt kurz zu zweit flüstern und sammelt Gründe, ohne zu entscheiden.\nSagt: „Heute finden wir heraus, was das Zeichen in der Mitte sagt.“",
+    "kinder": "Schauen still und zeigen ihren Daumen.\nSagen zum Beispiel: „Das ist falsch herum.“ „Die Aufgabe muss vorne stehen.“ „8 ist doch 5 und 3.“\nHören die Frage, die heute geklärt wird.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die ungewohnte Schreibweise weckt Widerspruch. Die Daumen zeigen, wer das Zeichen noch als „jetzt kommt das Ergebnis“ liest."
+   },
+   {
+    "phase": "Die Waage entscheidet",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt die Waage in die Mitte. Lässt ein Kind 5 rote und 3 blaue Würfel in den linken Becher legen, ein anderes 8 gelbe in den rechten.\nFragt vor dem Loslassen: „Was wird die Waage tun?“\nBaut aus jeder Seite einen Turm und stellt beide nebeneinander: „Gleich hoch?“\nSchreibt 8 = 5 + 3 darunter und spricht: „8 ist gleich viel wie 5 und 3.“\nPrüft ebenso 7 = 7 und 4 = 2 + 1.",
+    "kinder": "Vermuten und begründen.\nSehen: Die Waage bleibt gerade, die Türme sind gleich hoch.\nSagen: „Links sind 8 und rechts auch.“\nStellen fest: „4 = 2 + 1 stimmt nicht, rechts sind nur 3.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Balkenwaage oder Kleiderbügel mit zwei gleichen Bechern"
+     },
+     {
+      "typ": "frei",
+      "name": "Steckwürfel in 3 Farben"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Waage gibt dem Zeichen eine Handlung: zwei Seiten werden verglichen, nichts wird „ausgerechnet und hingeschrieben“. Die Türme machen denselben Vergleich für jedes Paar nachstellbar."
+   },
+   {
+    "phase": "Prüfstand zu zweit: wahr oder falsch?",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt eine Prüfkarte und macht vor: erst vermuten, dann für jede Seite einen Turm bauen, Türme nebeneinander stellen, Karte zu „wahr“ oder „falsch“ legen.\nGeht herum und fragt: „Welcher Turm gehört zu welcher Seite?“ „Wie könntest du die falsche Karte wahr machen?“\nHeftet am Ende 3 + 4 = 7 + 2 groß an.",
+    "kinder": "Ziehen reihum eine Karte, vermuten, bauen und entscheiden.\nSagen zum Beispiel: „Links 7, rechts 9. Falsch.“\nSchnelle Paare machen eine falsche Karte wahr, indem sie eine Zahl ändern.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Prüfkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Karten wahr und falsch"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 24 Steckwürfel in 2 Farben"
+     }
+    ],
+    "kommentar": "Gemischt stehen Rechnungen links, rechts und auf beiden Seiten. So reicht die Gewohnheit „vorne rechnen, hinten Ergebnis“ nicht mehr aus.",
+    "auftrag": [
+     "12 Minuten",
+     "Prüft jede Karte: Ist sie wahr oder falsch?",
+     "Zu zweit: Ein Kind baut den linken Turm, das andere den rechten.",
+     "Steckwürfel, Waage am Lehrertisch",
+     "Fertig, wenn alle Karten liegen.",
+     "Partnerkind zeigt auf beide Türme und sagt die Zahlen.",
+     "Prüfkarten und Karten wahr und falsch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit den Karten 1 bis 5, baut jede Seite als Turm und zählt beide Türme laut."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Entscheidet erst ohne Würfel, prüft dann nach und macht jede falsche Karte durch Ändern einer Zahl wahr."
+     }
+    ]
+   },
+   {
+    "phase": "Die Waage braucht noch etwas",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt das Blatt mit der Waage: „Links 3 und 4. Rechts fehlt ein Turm. Wie hoch muss er sein?“\nSagt: „Rechne beide Seiten und prüfe. Bei Zweifel baue.“\nBeobachtet, wer eine 7 in die Lücke schreibt, und lässt dort beide Türme bauen.\nGibt den Forschern das zweite Blatt.",
+    "kinder": "Tragen ein, zum Beispiel 3 + 4 = 5 + 2.\nBauen bei Unsicherheit nach und berichtigen.\nVergleichen mit dem Partnerkind: „Rechts sind jetzt auch 7.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Waageblatt"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Forscherblatt"
+     },
+     {
+      "typ": "frei",
+      "name": "Steckwürfel"
+     }
+    ],
+    "kommentar": "Erst in der Lücke mitten in der Gleichung zeigt sich, ob das Zeichen als „gleich viel“ gelesen wird. Wer addiert und das Ergebnis direkt hinter das Zeichen schreibt, merkt es am Turm selbst.",
+    "auftrag": [
+     "10 Minuten",
+     "Füll die Lücken so, dass beide Seiten gleich viel sind.",
+     "Erst allein, dann vergleichst du zu zweit.",
+     "Steckwürfel, Partnerkind",
+     "Fertig, wenn alle Lücken gefüllt sind.",
+     "Partnerkind rechnet beide Seiten nach.",
+     "Waageblatt, für Forscher das Forscherblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Waageblatt: Jede Aufgabe zuerst mit zwei Türmen bauen, dann die Zahl eintragen. Wer fertig ist, baut wie beim Waagebild je zwei Türme auf beiden Seiten und schreibt die Gleichung auf den Zettel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Forscherblatt: Lücken mit Minus und drei Zahlen, danach eigene wahre und eine falsche Gleichung für das Partnerkind."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was sagt das Zeichen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Schreibt 7 + 5 = □ + 6 an: „Mara sagt: In die Lücke gehört 12. Was meint ihr?“\nLässt mit Türmen oder im Kopf prüfen.\nHolt 8 = 5 + 3 vom Anfang zurück: „Darf man das jetzt so schreiben?“\nGibt jedem Kind einen Zettel: „5 + 2 = □ + 4. Schreib die Zahl und zeig mir mit dem Daumen, wie sicher du bist.“",
+    "kinder": "Erklären: „12 plus 6 sind 18, links sind aber nur 12. Es muss 6 sein.“\nBegründen: „Ja, weil auf beiden Seiten 8 sind.“\nSchreiben die 3 und zeigen ihren Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Maras Antwort ist der typische Fehler, an einer erfundenen Person ist er leicht zu besprechen. Die Zettel zeigen, wer in der nächsten Stunde noch Türme braucht."
+   }
+  ],
+  "material": "Balkenwaage oder Kleiderbügel mit zwei gleichen Bechern, 30 gleiche Steckwürfel in 3 Farben dafür\nJe Paar (12 Paare): 24 Steckwürfel in 2 Farben, 1 Satz Prüfkarten (k1), Karten wahr und falsch (k2)\nJe Kind: Waageblatt (b1) oder dazu das Forscherblatt (b2), 1 Zettel, Bleistift\nTafel oder Plakat für das Tafelbild (k3)",
+  "notizen": "Plan B\n– Keine Waage oder sie ist zu träge: nur mit zwei Türmen nebeneinander entscheiden. Das Ziel bleibt gleich.\n– Wenig Zeit: Prüfkarten 1, 2, 5, 6 und 7 genügen.\nErwartete Ergebnisse\n– Prüfkarten: wahr 1, 2, 3, 6, 8, 9. Falsch 4, 5, 7.\n– Waageblatt: 5; 4, 4, 8, 6, 3, 4.\n– Forscherblatt: 4, 4, 5, 8, 30, 4.\nOrganisation\n– Würfel vorher in 12 Schalen zählen. Karten je Paar in einen Umschlag.\n– Beim Bauen steht jeder Turm vor seiner Seite der Karte.",
+  "sachanalyse": "Das Zeichen in der Mitte\n– Eine Gleichung verbindet zwei Terme, also Rechenausdrücke, durch ein Gleichheitszeichen [[splgleich]]\n– Ohne Platzhalter ist eine Gleichung eine Aussage, die wahr wie 2 + 3 = 1 + 4 oder falsch wie 1 = 0 sein kann [[splgleich]]\n– Robert Recorde verwendete das Zeichen 1557 in seinem Buch „The Whetstone of Witte“ [[mtrecorde]]\n– Er begründete die zwei parallelen Strecken damit, dass keine zwei Dinge gleicher sein könnten [[mtrecorde]]\nWas Kinder daraus machen können\n– Die Aussage „Hinter dem Gleichheitszeichen steht immer das Ergebnis“ führt zur Fehlvorstellung, links müsse man rechnen und rechts das Ergebnis hinschreiben [[pklangfr 6]]\n– Ein Beispiel für die Fehllösung: Bei 7 + 5 = __ + 6 wird 12 eingetragen [[pklangfr 6]]\nGleich viel auf zwei Wegen\n– Eine Plusaufgabe behält ihr Ergebnis, wenn eine Zahl größer und die andere entsprechend kleiner wird, etwa 9 + 5 = 10 + 4 [[pkarsv 28]]\n– Die Summanden dürfen vertauscht werden, ohne dass sich das Ergebnis ändert, etwa 9 + 2 = 2 + 9 [[pkarsv 28]]\n– Kinder können solche Gesetze verwenden, ohne die allgemeine Formulierung kennen zu müssen [[pkarsv 28]]",
+  "lernvoraussetzungen": "Die Kinder addieren und subtrahieren im Zahlenraum bis 20 sicher oder mit Material, können Steckwürfel zu Türmen bauen und kurze Sätze lesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "im Zahlenraum bis 20 addieren und subtrahieren",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Anzahlen mit Steckwürfeln legen und Türme vergleichen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit nacheinander arbeiten und prüfen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Hinter dem Zeichen = steht immer das Ergebnis.",
+     "b": [
+      "pklangfr",
+      "6"
+     ]
+    },
+    {
+     "t": "Eine Zahl allein darf nicht vor dem Zeichen stehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Türme bei jeder Aufgabe für Kinder, die noch zählend rechnen",
+     "art": "diff"
+    },
+    {
+     "t": "Forscherblatt mit Minus und eigenen Gleichungen für Sichere",
+     "art": "diff"
+    },
+    {
+     "t": "Den Satz „Links und rechts ist gleich viel“ immer wieder mit Zeigegeste sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfel und Karten vor der Stunde paarweise bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Waage ausprobieren: Zeigt sie den Unterschied von einem Würfel deutlich? Wenn nicht, schwerere gleiche Teile nehmen oder nur mit Türmen arbeiten.",
+    "tage": 3
+   },
+   {
+    "t": "Waageblatt für alle und Forscherblatt für etwa 8 Kinder kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Prüfkarten und Karten wahr und falsch drucken, schneiden und in 12 Umschläge legen",
+    "tage": 1
+   },
+   {
+    "t": "Je Paar 24 Steckwürfel in eine Schale zählen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Prüfkarten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "1) 6 = 6"
+     },
+     {
+      "v": "2) 9 = 4 + 5"
+     },
+     {
+      "v": "3) 4 + 2 = 6"
+     },
+     {
+      "v": "4) 10 = 6 + 3"
+     },
+     {
+      "v": "5) 3 + 4 = 7 + 2"
+     },
+     {
+      "v": "6) 5 + 3 = 4 + 4"
+     },
+     {
+      "v": "7) 2 + 6 = 8 + 2"
+     },
+     {
+      "v": "8) 7 + 1 = 5 + 3"
+     },
+     {
+      "v": "9) 10 − 3 = 7"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Karten wahr und falsch",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "wahr",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "falsch",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "=  heißt:  links und rechts gleich viel\n\n8      =   5 + 3          wahr\n7      =   7              wahr\n4      =   2 + 1          falsch\n3 + 4  =   7 + 2          falsch\n3 + 4  =   5 + 2          wahr\n7 + 5  =   □ + 6          □ = 6\n\nLösungen der Prüfkarten:\nwahr: 1, 2, 3, 6, 8, 9     falsch: 4, 5, 7"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Viele Namen für die 10",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "„Schreibt Gleichungen, bei denen links und rechts 10 sind, zum Beispiel 6 + 4 = 13 − 3. Links und rechts muss gerechnet werden.“\nErzählt danach: „Vor fast 500 Jahren hat Robert Recorde das Zeichen mit zwei gleich langen Strichen in ein Buch gedruckt. Er fand: Nichts kann gleicher sein als zwei solche Striche.“",
+   "kinder": "Finden zum Beispiel 9 + 1 = 5 + 5 oder 20 − 10 = 7 + 3.\nPrüfen die Gleichungen des Nachbarpaars und hören die kurze Geschichte.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zettel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Lücken schnell gefüllt sind. Die Kinder drehen die Aufgabe um: Aus einer Zahl werden zwei Terme. Die Geschichte gibt dem Zeichen ein Bild, für das Ziel wird sie nicht gebraucht."
+  },
+  "dida": {
+   "exemplar": "An 8 = 5 + 3 und 3 + 4 = □ + 2 erfahren die Kinder, dass ein Zeichen in der Mathematik eine Beziehung beschreibt. Was sie an der Waage klären, gilt für jede Gleichung, auch mit Minus, Mal oder Geld.",
+   "gegenwart": "In Klasse 2 stehen fast alle Aufgaben in der Form „Rechnung, Zeichen, Ergebnis“. Zerlegungen wie 10 = 7 + 3 oder Tauschaufgaben auf einer Zeile begegnen den Kindern aber schon, etwa bei Zahlenhäusern und Rechenpäckchen.",
+   "zukunft": "Wer das Zeichen als „gleich viel“ liest, kann später Rechenwege korrekt notieren, Aufgaben geschickt verändern wie 9 + 5 = 10 + 4 und in der Sekundarstufe Gleichungen lösen.",
+   "struktur": "Eine Gleichung hat zwei Seiten, die denselben Wert haben müssen. Welche Seite eine Rechnung trägt, spielt keine Rolle. Ändert sich eine Seite, muss sich die andere mitändern, sonst ist die Aussage falsch.",
+   "zugang": "Waage und Türme lassen den Vergleich sehen und anfassen. Die Frage, ob 8 = 5 + 3 überhaupt erlaubt ist, macht eine stille Gewohnheit fragwürdig. Auch Kinder, die wenig sprechen, können durch Danebenstellen der Türme zeigen, was sie meinen.",
+   "reduktion": "Behandelt werden Plus und im Forscherblatt Minus im Zahlenraum bis 40, keine Zeichen für größer und kleiner. Die Waage vergleicht eigentlich Gewichte. Weil alle Würfel gleich schwer sind, steht gleiches Gewicht hier für gleiche Anzahl. Die Wörter Term und Aussage fallen nicht.",
+   "methodik": "Erst streiten die Kinder über eine Schreibweise, dann klärt die Handlung, dann prüfen Paare fertige Gleichungen, erst danach füllen sie Lücken. Prüfen ist leichter als Ergänzen und baut das Bild auf, das die Lücke braucht. Türme statt nur Waage, weil jedes Paar selbst handeln kann und ein Unterschied von einem Würfel sicher sichtbar ist.",
+   "diff": "Alle prüfen Karten und füllen Lücken. Basis hat die Türme bei jeder Aufgabe und das Waageblatt. Erweitert entscheidet erst im Kopf, macht falsche Karten wahr und hat das Forscherblatt mit Minus und drei Zahlen. Entschieden wird am Prüfstand: Wer zwei Karten ohne Würfel richtig begründet, bekommt das Forscherblatt.",
+   "schwierig": "Ein Kind schreibt bei 3 + 4 = □ + 2 eine 7: beide Türme bauen lassen, „Sind sie gleich hoch?“. Ein Kind liest 8 = 5 + 3 als „8 plus 5“: mit dem Finger erst links, dann rechts abdecken. Die Waage pendelt lange: Türme nebeneinander stellen und daran entscheiden."
+  },
+  "ziele": [
+   "Der Schüler kann mit zwei Türmen aus Steckwürfeln richtig bei Gleichungen prüfen, ob sie wahr oder falsch sind.",
+   "Der Schüler kann an der Waage und am Beispiel 8 = 5 + 3 mit eigenen Worten die Bedeutung des Gleichheitszeichens erklären.",
+   "Der Schüler kann bei Aufgaben wie 3 + 4 = □ + 2 passend die fehlende Zahl ergänzen.",
+   "Der Schüler kann für das Partnerkind selbstständig eigene Gleichungen mit Rechnungen auf beiden Seiten erfinden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Waageblatt",
+   "s": {
+    "titel": "Beide Seiten gleich viel",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 300' width='600' height='300'><rect x='70' y='154' width='180' height='10' fill='dimgray' stroke='black' stroke-width='2' /><rect x='350' y='154' width='180' height='10' fill='dimgray' stroke='black' stroke-width='2' /><line x1='160' y1='164' x2='160' y2='185' stroke='black' stroke-width='4' /><line x1='440' y1='164' x2='440' y2='185' stroke='black' stroke-width='4' /><line x1='160' y1='185' x2='440' y2='185' stroke='black' stroke-width='6' /><line x1='300' y1='185' x2='300' y2='250' stroke='black' stroke-width='6' /><path d='M260 262 L340 262 L300 220 Z' fill='lightgray' stroke='black' stroke-width='3'/><rect x='110' y='132' width='22' height='22' fill='silver' stroke='black' stroke-width='2' /><rect x='110' y='110' width='22' height='22' fill='silver' stroke='black' stroke-width='2' /><rect x='110' y='88' width='22' height='22' fill='silver' stroke='black' stroke-width='2' /><rect x='145' y='132' width='22' height='22' fill='white' stroke='black' stroke-width='2' /><rect x='145' y='110' width='22' height='22' fill='white' stroke='black' stroke-width='2' /><rect x='145' y='88' width='22' height='22' fill='white' stroke='black' stroke-width='2' /><rect x='145' y='66' width='22' height='22' fill='white' stroke='black' stroke-width='2' /><rect x='385' y='66' width='50' height='88' fill='white' stroke='black' stroke-width='3' stroke-dasharray='6 5'/><text x='410' y='120' font-family='sans-serif' font-size='36' font-weight='normal' text-anchor='middle'>?</text><rect x='450' y='132' width='22' height='22' fill='silver' stroke='black' stroke-width='2' /><rect x='450' y='110' width='22' height='22' fill='silver' stroke='black' stroke-width='2' /><text x='160' y='288' font-family='sans-serif' font-size='30' font-weight='normal' text-anchor='middle'>3 + 4</text><text x='300' y='288' font-family='sans-serif' font-size='34' font-weight='bold' text-anchor='middle'>=</text><text x='440' y='288' font-family='sans-serif' font-size='30' font-weight='normal' text-anchor='middle'>□ + 2</text></svg>",
+     "ratio": 0.5,
+     "breite": 75,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Die Waage soll gerade sein. Welche Zahl fehlt?",
+     "loesung": "3 + 4 = 5 + 2",
+     "niveau": 1,
+     "z": 1,
+     "lin": "k7"
+    },
+    {
+     "typ": "paeckchen",
+     "anw": "Fülle die Lücken.",
+     "aufbau": "zufall",
+     "sp": 2,
+     "form": "kasten",
+     "n": 6,
+     "items": [
+      {
+       "t": "6 + 2 = {} + 4",
+       "l": [
+        "4"
+       ]
+      },
+      {
+       "t": "9 = 5 + {}",
+       "l": [
+        "4"
+       ]
+      },
+      {
+       "t": "{} = 3 + 5",
+       "l": [
+        "8"
+       ]
+      },
+      {
+       "t": "4 + 4 = 2 + {}",
+       "l": [
+        "6"
+       ]
+      },
+      {
+       "t": "5 + {} = 7 + 1",
+       "l": [
+        "3"
+       ]
+      },
+      {
+       "t": "10 = {} + 6",
+       "l": [
+        "4"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stimmt das: 3 + 4 = 7 + 2? Schreibe, warum.",
+     "loesung": "Nein. Links sind 7, rechts sind 9.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "2"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Forscherblatt",
+   "s": {
+    "titel": "Gleich-Forscher",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "paeckchen",
+     "anw": "Fülle die Lücken. Beide Seiten sind gleich viel.",
+     "aufbau": "zufall",
+     "sp": 2,
+     "form": "kasten",
+     "n": 6,
+     "items": [
+      {
+       "t": "3 + 4 + 2 = {} + 5",
+       "l": [
+        "4"
+       ]
+      },
+      {
+       "t": "12 − 2 = {} + 6",
+       "l": [
+        "4"
+       ]
+      },
+      {
+       "t": "20 − 5 = 10 + {}",
+       "l": [
+        "5"
+       ]
+      },
+      {
+       "t": "8 + {} = 20 − 4",
+       "l": [
+        "8"
+       ]
+      },
+      {
+       "t": "35 + 5 = {} + 10",
+       "l": [
+        "30"
+       ]
+      },
+      {
+       "t": "16 − {} = 6 + 6",
+       "l": [
+        "4"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Erfinde 2 wahre Gleichungen. Rechne links und rechts.",
+     "loesung": "Zum Beispiel 9 + 3 = 6 + 6 und 15 − 5 = 4 + 6.",
+     "niveau": 3,
+     "z": 6,
+     "lin": "k7"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe eine falsche Gleichung. Dein Partnerkind findet den Fehler.",
+     "loesung": "Zum Beispiel 5 + 5 = 8 + 3, links 10, rechts 11.",
+     "niveau": 3,
+     "z": 5,
+     "lin": "k7"
+    }
+   ]
+  }
+ ]
+}

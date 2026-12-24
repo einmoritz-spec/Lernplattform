@@ -1,0 +1,738 @@
+{
+ "thema": "sachunterricht/erste-hilfe",
+ "titel": "Nase vor, nicht in den Nacken: Was hilft bei Blut und Schramme?",
+ "kurz": "Die Kinder prüfen am Modell, wohin Blut läuft, üben Hilfe bei Nasenbluten und kleben ein Pflaster, ohne die Mitte zu berühren.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Bei Nasenbluten und kleinen Wunden einfache Maßnahmen der Ersten Hilfe richtig anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-6",
+    "t": "einfache Maßnahmen der Ersten Hilfe anwenden."
+   }
+  },
+  "kinderziel": "Heute lernst du, was du bei Nasenbluten und einer kleinen Wunde tust.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Kopfmodell mit der Perle",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum man den Kopf bei Nasenbluten nach vorn beugt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und den Satz „Kopf nach vorn, sonst läuft es in den Hals“",
+     "erw": "und zusätzlich, wann ein Großer die 112 ruft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Dreierspiel",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Hilfe bei Nasenbluten",
+     "op": "vormachen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Bildkarten zum Ablegen",
+     "erw": "ohne Bildkarten und mit den Sätzen zum Trösten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem roten Punkt auf der Hand",
+     "mass": "ohne die Wundauflage zu berühren",
+     "inhalt": "ein Pflaster",
+     "op": "aufkleben"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem fertigen Pflaster und der Bildfolge",
+     "erw": "mit einem selbst zugeschnittenen Streifen, der größer ist als die Wunde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Bildern auf dem Blatt",
+     "mass": "richtig",
+     "inhalt": "die passende Hilfe",
+     "op": "ankreuzen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgelesenen Fragen",
+     "erw": "und mit einem eigenen Satz, wen man holt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Lottes Nase blutet",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt eine Handpuppe in die Mitte und hält ihr ein rotes Papierstückchen an die Nase. Erzählt: „Das ist Lotte, sie ist erfunden. Beim Basteln tropft es plötzlich rot aus ihrer Nase.“\nHeftet drei Karten an: Ben ruft „Kopf in den Nacken!“, Ida ruft „Kopf nach vorn!“, Tom ruft „Leg dich hin!“\nSagt: „Zeigt mit eurem Kopf, wem ihr folgt. Nur zeigen.“ Zählt laut und macht einen Strich je Karte.\nFragt: „Wohin läuft das Blut bei jedem?“ und sagt: „Das prüfen wir heute. Und ihr lernt, wie ihr helft.“",
+    "kinder": "Hören zu. Manche sagen, dass sie das schon erlebt oder gesehen haben. Niemand muss erzählen.\nSchauen auf die drei Karten.\nZeigen mit dem Kopf: nach hinten, nach vorn oder liegen.\nVermuten: „Nach hinten läuft es in den Hals.“ „Nach vorn tropft es raus.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handpuppe, kleines rotes Papier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Drei Ratschläge"
+     }
+    ],
+    "kommentar": "Die drei Ratschläge legen die bekannte Vorstellung „Kopf zurück“ offen, ohne ein Kind vorzuführen. Die Frage nach dem Weg des Blutes wird gleich am Modell geprüft."
+   },
+   {
+    "phase": "Wohin läuft es? Das Schlauchkopf-Modell",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt den Pappkopf im Profil mit dem durchsichtigen Schlauch: vorn das Nasenloch, hinten geht es in den Hals. Legt die rote Perle in die Nase: „Das ist ein Tropfen.“\nLässt ein Kind den Kopf wie Ben nach hinten kippen: „Wo landet der Tropfen?“\nLässt ein Kind den Kopf wie Ida nach vorn kippen: „Und jetzt?“\nSagt: „Im Hals kann das Blut in den Bauch oder in die Atemwege kommen. Darum: nach vorn.“\nZeigt an der eigenen Nase den weichen Teil unten: „Hier drückst du. Leicht üben. Durch den Mund atmen.“",
+    "kinder": "Schauen auf das Modell und sagen, was ein Nasenloch ist.\nSehen die Perle nach hinten in den Hals rollen.\nSehen die Perle vorn herausrollen.\nSagen den Satz: „Kopf nach vorn, nicht in den Nacken.“\nFassen an die eigene Nase, finden den harten und den weichen Teil und drücken ganz leicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pappkopf mit durchsichtigem Schlauch, rote Holzperle, Schale"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Am Modell wird sichtbar, was im Körper verborgen ist. Weil die Kinder selbst kippen, gehört die Erkenntnis ihnen und wird nicht nur behauptet."
+   },
+   {
+    "phase": "Üben zu dritt: Lotte blutet aus der Nase",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht mit zwei Kindern eine Runde vor, mit diesen Sätzen: „Setz dich. Kopf leicht nach vorn. Drück hier. Atme durch den Mund.“\nVerteilt je Gruppe Rollenkarten und Prüfkarte: „Echt ist nichts. Niemand drückt fest.“\nStellt den Timer sichtbar auf 10 Minuten: „Er läuft mit. So lange drückst du im Ernstfall.“\nSagt: „Ein Großer kann dann noch ein kühles Tuch in den Nacken legen.“\nRuft alle 3 Minuten „Wechsel!“. Steht an der Seite: Wer als Helfer dran ist, kommt und sagt, was los ist.\nWenn der Timer klingelt: „Jetzt sind 10 Minuten um. Ununterbrochen, ohne nachzuschauen.“",
+    "kinder": "Sehen zu und sprechen die Sätze nach.\nNehmen ihre Karte: blutendes Kind, Helfer oder Prüfer.\nDas blutende Kind setzt sich, beugt sich leicht vor, hält mit Daumen und Zeigefinger den weichen Teil. Der Helfer sagt die Sätze und geht zum Erwachsenen: „Lotte hat Nasenbluten an unserem Tisch.“\nDer Prüfer liest die drei Fragen der Prüfkarte und zeigt jedes Mal mit dem Daumen: ja oder nein.\nStaunen beim Klingeln, wie lang zehn Minuten sind.",
+    "medien": [
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüfkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Schritte bei Nasenbluten"
+     }
+    ],
+    "kommentar": "Drei Rollen geben jedem Kind eine Aufgabe. Der mitlaufende Timer macht die Dauer spürbar, ohne dass ein Kind zehn Minuten drücken muss.",
+    "auftrag": [
+     "10 Minuten",
+     "Spielt Hilfe bei Nasenbluten. Nach 3 Minuten wechselt ihr die Rollen.",
+     "Zu dritt",
+     "Schrittkarten, Lehrkraft",
+     "Fertig, wenn jedes Kind einmal Helfer war.",
+     "Prüfkarte: dreimal Daumen hoch",
+     "Rollenspiel „Lotte hat Nasenbluten“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt beim Spielen die vier Schrittkarten in die richtige Reihe und spricht nur die kurzen Befehle."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielt ohne Karten, tröstet das Kind („Ich bin da“) und erklärt, wann ein Großer die 112 ruft."
+     }
+    ]
+   },
+   {
+    "phase": "Kleine Wunde: Pflaster drauf",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt Handschuhe: „Ein Großer zieht sie an. Fremdes Blut fasst du nicht an.“\nMalt an die Tafel: Wunde nicht auswaschen, keine Salbe. In der Schule entscheidet darüber ein Arzt oder eine Ärztin.\nKlebt einen roten Punkt auf den eigenen Handrücken und macht vor: „Darf ich?“, Folie ab, Mitte nicht anfassen, Mitte auf den Punkt, glatt streichen.\nTeilt je Paar 2 Punkte und 2 Pflaster aus. Geht herum und fragt: „Hast du die Mitte angefasst?“",
+    "kinder": "Schauen auf die Handschuhe und wiederholen: „Ein Großer hilft bei Blut.“\nMerken sich: nicht waschen, nichts draufschmieren.\nSchauen genau zu und zählen die vier Schritte mit.\nFragen „Darf ich?“, kleben beim Partnerkind das Pflaster auf den Punkt und tauschen. Wer die Mitte berührt hat, sagt es und nimmt ein neues Pflaster.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 roter Klebepunkt und 1 Pflaster, 6 Ersatzpflaster"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Paar Einmalhandschuhe zum Zeigen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Pflasterschritte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Wundkarten zum Zuschneiden"
+     }
+    ],
+    "kommentar": "Die Kinder üben eine echte Handfertigkeit mit einer sauberen Kontrolle: Berührte Mitte heißt neues Pflaster. Der Punkt ersetzt die Wunde, niemand muss von Verletzungen erzählen.",
+    "auftrag": [
+     "10 Minuten",
+     "Klebe beim Partnerkind ein Pflaster auf den roten Punkt.",
+     "Zu zweit",
+     "Bildkarten an der Tafel, Partnerkind",
+     "Fertig, wenn beide ein Pflaster tragen.",
+     "Mitte nicht berührt, Punkt bedeckt, glatt",
+     "Pflaster auf den Punkt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt ein fertiges Pflaster und folgt den vier Bildkarten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zieht eine Wundkarte, schneidet vom Pflasterstreifen ein passendes Stück ab und begründet: Die Mitte ist größer als die Wunde."
+     }
+    ]
+   },
+   {
+    "phase": "Sichern: Mein Helfer-Blatt",
+    "min": 4,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Teilt das Blatt aus und liest die Fragen vor.\nHilft beim Schreiben der Zahl und des Namens.",
+    "kinder": "Kreuzen Bilder an.\nSchreiben 10 und den Namen eines Erwachsenen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "So helfe ich"
+     }
+    ],
+    "kommentar": "Das Blatt hält die beiden Hilfen fest und zeigt, wer noch „Kopf zurück“ ankreuzt.",
+    "auftrag": [
+     "4 Minuten",
+     "Kreuze an, was richtig ist, und schreibe deinen Helfer auf.",
+     "Jedes Kind für sich",
+     "Vorlesen der Lehrkraft",
+     "Fertig, wenn beide Kreuze und die Zahl da sind.",
+     "Zeig es deinem Nachbarkind",
+     "Blatt „So helfe ich“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was rätst du Ben?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Holt Lotte wieder. Heftet Bens Karte an: „Kopf in den Nacken!“ Fragt: „Was sagst du Ben?“\nFragt: „Wie lange wird gedrückt? Und was passiert, wenn es nicht aufhört?“\nSagt: „Blutet es sehr stark, hört es nicht auf, wird jemandem schwindlig oder bekommt er schlecht Luft, dann ruft ein Großer die 112. Ist keiner da, rufst du.“\nDaumenprobe: „Ich kann helfen, ohne Angst zu bekommen.“ Ermutigt, wer unsicher ist: „Holen ist auch helfen.“",
+    "kinder": "Antworten: „Nach vorn, sonst läuft das Blut in den Hals.“\nSagen: „10 Minuten.“ „Ein Großer holt Hilfe.“\nWiederholen die Zeichen: viel Blut, hört nicht auf, schwindelig, schlecht Luft.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Drei Ratschläge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Ben, der am Anfang laut war, wird jetzt von den Kindern verbessert. So wird die alte Vorstellung ausdrücklich ersetzt, und Hilfeholen bleibt ein gleichwertiger Beitrag."
+   }
+  ],
+  "material": "Lehrkraft: Handpuppe, rotes Papierstückchen, Pappkopf im Profil mit durchsichtigem Schlauch (innen 12 mm, etwa 30 cm), 1 rote Holzperle (8 mm), 1 Schale, 1 Paar Einmalhandschuhe\nJe Paar: 2 rote Klebepunkte, 2 einzeln verpackte Pflaster (hautfreundlich, latexfrei)\nReserve: 6 Pflaster, 1 Rolle Pflasterstreifen, 8 Scheren für Erweitert\nJe Gruppe: 3 Rollenkarten, 1 Prüfkarte, 4 Schrittkarten\nJe Kind: 1 Blatt „So helfe ich“",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Spielrunden, Blatt in der nächsten Stunde.\n– Modell klemmt: die Perle mit dem Finger an die Stelle rollen und den Weg zeigen.\nErwartetes Ergebnis\n– Kopf nach vorn, weiche Nasenflügel zu, Mund atmet, 10 Minuten, Großen holen. Pflaster: Mitte nicht anfassen, größer als die Wunde.\nSicherheit und Organisation\n– Kein Blut, kein Wasser im Modell. Niemand drückt fest, niemand hält länger als eine Minute.\n– Pflasterallergie vorher abfragen. Wer betroffen ist, klebt auf eine gemalte Hand aus Papier.\n– Hat ein Kind wirklich Nasenbluten: Spiel stoppen und selbst versorgen.\n– Zu Hause reinigen manche Eltern Wunden mit Leitungswasser. In der Schule gilt: nicht auswaschen.",
+  "sachanalyse": "Nasenbluten\n– Vorne in der Nase liegen sehr viele feine Blutgefäße direkt unter der Schleimhaut, sie können leicht verletzt werden [[iqnase]]\n– Ein häufiger Grund ist Nasebohren, auch Erkältung, Allergie oder Heizungsluft können die Schleimhaut schädigen [[iqnase]]\n– Man setzt sich gerade hin und beugt sich leicht vor, damit das Blut nicht in den Rachen oder die Atemwege gelangt [[iqnase]]\n– Das untere Drittel der Nase wird bei Kindern 10 Minuten ununterbrochen zugehalten, geatmet wird durch den Mund [[iqnase]]\n– Der Nacken wird möglichst gekühlt [[iqnase]]\n– Die 112 ruft man, wenn die Blutung sehr stark ist, trotz Vorbeugen in den Rachen läuft oder Luftnot, Schwindel oder Bewusstlosigkeit auftreten [[iqnase]]\nKleine Wunden\n– Für kleine Verletzungen mit geringer Blutung passt ein Pflaster, seine Wundauflage ist größer als die Wunde und wird nicht berührt [[dguveh 73]]\n– In der Bildungseinrichtung werden Wunden nicht ausgewaschen und ohne ärztliche Anweisung nicht mit Salben oder Sprays behandelt, Ausnahmen beim Wasser sind etwa Verbrennungen und Bisswunden [[dguveh 71]]\n– Wer Wunden versorgt, trägt Einmalhandschuhe und berührt die Wunde nicht mit den Händen [[dguveh 71]]\n– Durch eine Wunde verliert die Haut ihren Schutz, Krankheitserreger können eindringen [[dguveh 71]]",
+  "lernvoraussetzungen": "Die Kinder kennen Pflaster und wissen, dass Blut aus einer Wunde kommt. Sie folgen kurzen Schrittfolgen mit Bildern und arbeiten zu dritt. Lesen wird kaum verlangt, Vorlesen hilft.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Körperteile wie Nase, Mund und Hand benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit und zu dritt in Rollen spielen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Folie von einem Aufkleber abziehen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bei Nasenbluten legt man den Kopf in den Nacken.",
+     "b": [
+      "dguveh",
+      "83"
+     ]
+    },
+    {
+     "t": "Eine Wunde muss man erst mit Wasser auswaschen.",
+     "b": [
+      "dguveh",
+      "71"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vier Schrittkarten mit Bildern für Kinder, die sich die Reihenfolge schlecht merken",
+     "art": "diff"
+    },
+    {
+     "t": "Wundkarten und Zuschneiden für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die kurzen Helfersätze gemeinsam vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Modell vorher bauen und ausprobieren, Pflaster abzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern kurz informieren und Pflaster- oder Klebstoffallergien erfragen",
+    "tage": 7
+   },
+   {
+    "t": "Pappkopf im Profil bauen: Schlauch mit innen 12 mm vom Nasenloch nach hinten und dann nach unten kleben. Vorher ausprobieren: Perle rollt beim Kippen nach vorn heraus, beim Kippen nach hinten in den Hals.",
+    "tage": 3
+   },
+   {
+    "t": "24 Pflaster und 6 Ersatz besorgen, hautfreundlich und latexfrei, dazu 1 Rolle Pflasterstreifen",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Eine freie Ecke als „Ort der Lehrkraft“ festlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Drei Ratschläge",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ben: Kopf zurück!",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><g transform='rotate(-30 47 66)'><path d='M38 66v-8C24 52 20 38 26 28C34 12 62 10 70 30L71 36L84 48Q86 52 80 53L72 53C74 58 71 60 68 60C71 64 66 72 56 68V66' fill='white'/><circle cx='60' cy='36' r='2.5' fill='black'/><path d='M64 62h6'/><path d='M38 36q8-4 8 6'/></g><path d='M40 66Q38 84 18 92M56 68Q56 84 80 92'/><path d='M40 70q6 8 0 11q-6-3 0-11z' fill='#d11' stroke='#900' stroke-width='1.5'/></svg>"
+     },
+     {
+      "v": "Ida: Kopf vor!",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><g transform='rotate(25 47 66)'><path d='M38 66v-8C24 52 20 38 26 28C34 12 62 10 70 30L71 36L84 48Q86 52 80 53L72 53C74 58 71 60 68 60C71 64 66 72 56 68V66' fill='white'/><circle cx='60' cy='36' r='2.5' fill='black'/><path d='M64 62h6'/><path d='M38 36q8-4 8 6'/></g><path d='M40 66Q38 84 18 92M56 68Q56 84 80 92'/><path d='M72 82q6 8 0 11q-6-3 0-11z' fill='#d11' stroke='#900' stroke-width='1.5'/></svg>"
+     },
+     {
+      "v": "Tom: Hinlegen!",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='24' cy='62' r='17' fill='white'/><path d='M24 45q9-12 11 3' fill='white'/><circle cx='28' cy='55' r='2.5' fill='black'/><path d='M36 56q-4 4 1 6'/><path d='M41 66h28l24 8M50 66l14 10M6 80h88'/><path d='M38 30q6 8 0 11q-6-3 0-11z' fill='#d11' stroke='#900' stroke-width='1.5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Nasenbluten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><g transform='rotate(25 47 66)'><path d='M38 66v-8C24 52 20 38 26 28C34 12 62 10 70 30L71 36L84 48Q86 52 80 53L72 53C74 58 71 60 68 60C71 64 66 72 56 68V66' fill='white'/><circle cx='60' cy='36' r='2.5' fill='black'/><path d='M64 62h6'/><path d='M38 36q8-4 8 6'/></g><path d='M40 66Q38 84 18 92M56 68Q56 84 80 92'/><path d='M72 82q6 8 0 11q-6-3 0-11z' fill='#d11' stroke='#900' stroke-width='1.5'/></svg>"
+     },
+     {
+      "v": "Helfer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='34' cy='20' r='11'/><path d='M34 31v32M34 63l-12 30M34 63l12 30M34 42l24 10M34 42l-16 16'/><circle cx='72' cy='46' r='9'/><path d='M72 55v22M72 77l-8 16M72 77l8 16M72 62l-14-10'/></svg>"
+     },
+     {
+      "v": "Prüfer",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Prüfkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Kopf vorn? Nase zu? Mund atmet?",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Schritte bei Nasenbluten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Hinsetzen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='42' cy='22' r='11'/><path d='M42 33v32h26v28M42 45l22 8M26 40v55M26 65h36'/></svg>"
+     },
+     {
+      "v": "Kopf vor",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><g transform='rotate(25 47 66)'><path d='M38 66v-8C24 52 20 38 26 28C34 12 62 10 70 30L71 36L84 48Q86 52 80 53L72 53C74 58 71 60 68 60C71 64 66 72 56 68V66' fill='white'/><circle cx='60' cy='36' r='2.5' fill='black'/><path d='M64 62h6'/><path d='M38 36q8-4 8 6'/></g><path d='M40 66Q38 84 18 92M56 68Q56 84 80 92'/><path d='M72 82q6 8 0 11q-6-3 0-11z' fill='#d11' stroke='#900' stroke-width='1.5'/></svg>"
+     },
+     {
+      "v": "Nase zu",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><g transform='rotate(25 47 66)'><path d='M38 66v-8C24 52 20 38 26 28C34 12 62 10 70 30L71 36L84 48Q86 52 80 53L72 53C74 58 71 60 68 60C71 64 66 72 56 68V66' fill='white'/><circle cx='60' cy='36' r='2.5' fill='black'/><path d='M64 62h6'/><path d='M38 36q8-4 8 6'/><path d='M98 58Q82 60 76 52' stroke-width='9'/><path d='M98 58Q82 60 76 52' stroke='white' stroke-width='5'/><circle cx='77' cy='49' r='5' fill='white'/></g><path d='M40 66Q38 84 18 92M56 68Q56 84 80 92'/><path d='M72 82q6 8 0 11q-6-3 0-11z' fill='#d11' stroke='#900' stroke-width='1.5'/></svg>"
+     },
+     {
+      "v": "10 Minuten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='52' r='36'/><path d='M50 52V24M50 52l16 12M44 8h12M50 8v8'/><text x='50' y='86' font-family='sans-serif' font-size='18' text-anchor='middle' fill='black' stroke='none'>10</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Nasenbluten\nKopf nach vorn,   nicht in den Nacken\nNase unten weich zudrücken,   Mund atmet\n10 Minuten,   dann erst loslassen\nGroßen holen\n\nViel Blut, hört nicht auf, Schwindel, schlecht Luft:   112\n\nKleine Wunde\nnicht waschen,   nichts draufschmieren\nPflaster: Mitte nicht anfassen"
+   },
+   {
+    "id": "k6",
+    "name": "Pflasterschritte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Darf ich?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M30 92V56l-10-14c-4-6 4-11 9-5l9 10V18c0-7 10-7 10 0v24-30c0-7 10-7 10 0v30-24c0-7 10-7 10 0v28l1-14c1-7 10-6 9 1l-2 34c-1 10-6 16-12 20v5z'/><circle cx='53' cy='60' r='6' fill='#d11'/><text x='84' y='32' font-family='sans-serif' font-size='30' fill='black' stroke='none'>?</text></svg>"
+     },
+     {
+      "v": "2 Folie ab",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='38' width='56' height='26' rx='8' fill='#e7c08f'/><rect x='27' y='41' width='22' height='20' fill='white'/><path d='M66 38q22-4 24-24M66 64q18 4 26 18'/><path d='M78 12l16 2-6 14'/></svg>"
+     },
+     {
+      "v": "3 Auf den Punkt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M30 92V56l-10-14c-4-6 4-11 9-5l9 10V18c0-7 10-7 10 0v24-30c0-7 10-7 10 0v30-24c0-7 10-7 10 0v28l1-14c1-7 10-6 9 1l-2 34c-1 10-6 16-12 20v5z'/><rect x='36' y='52' width='38' height='16' rx='6' fill='#e7c08f'/><rect x='48' y='54' width='14' height='12' fill='white'/><path d='M55 30v14M49 38l6 7 6-7'/></svg>"
+     },
+     {
+      "v": "4 Glatt streichen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M30 92V56l-10-14c-4-6 4-11 9-5l9 10V18c0-7 10-7 10 0v24-30c0-7 10-7 10 0v30-24c0-7 10-7 10 0v28l1-14c1-7 10-6 9 1l-2 34c-1 10-6 16-12 20v5z'/><rect x='36' y='52' width='38' height='16' rx='6' fill='#e7c08f'/><path d='M34 80h42M68 74l9 6-9 6M42 74l-9 6 9 6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Wundkarten zum Zuschneiden",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Kleiner Punkt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='20' width='80' height='60' rx='26' fill='#fbe3c9'/><circle cx='50' cy='50' r='6' fill='#d11' stroke='none'/></svg>"
+     },
+     {
+      "v": "Längerer Kratzer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='20' width='80' height='60' rx='26' fill='#fbe3c9'/><path d='M28 60q20-22 44-18' stroke='#d11' stroke-width='7'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Fälle für die Reserve",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Kleiner Kratzer am Knie",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schnitt, der nicht aufhört zu bluten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wunde klafft weit auseinander",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kleiner Schnitt am Finger vom Papier",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wunde ist voller Schmutz",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stelle ist rot, dick und eitert",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Pflaster oder Arzt?",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe sechs Fallkarten und zwei Plätze: „Pflaster reicht“ und „Arzt anschauen“. Liest jede Karte vor. Sagt: „Ein Großer hört immer mit.“\nPrüft am Ende: Pflaster bei Kratzer und Papierschnitt. Zum Arzt bei allen anderen vier Fällen.",
+   "kinder": "Legen die Karten auf einen der zwei Plätze und sagen: „Hier hört es nicht auf, das muss ein Arzt sehen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k8",
+     "name": "Fälle"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen das Pflaster auf die Grenze: Nicht jede Wunde gehört unter ein Pflaster. Lohnt sich, wenn das Kleben schnell geht."
+  },
+  "dida": {
+   "gegenwart": "Schrammen und Stöße an der Nase kennen die Kinder vom Schulhof. Wer den Rat „Kopf in den Nacken“ schon gehört hat, würde ihn vielleicht weitergeben. Pflaster kennen alle, aber meist klebt sie ein Erwachsener.",
+   "zukunft": "Die Kinder lernen hier zum ersten Mal, dass man eine Hilfe mit einem Grund auswählt. Darauf bauen später Verbände, Druck auf stark blutende Wunden und die stabile Seitenlage auf. Auch Handschuhe und Hygiene begegnen ihnen wieder.",
+   "struktur": "Entscheidend ist der Zusammenhang von Haltung und Weg des Blutes: Nach vorn fließt es heraus, nach hinten in den Hals. Beim Pflaster hängt alles an der Mitte: Sie berührt die Wunde und bleibt deshalb unberührt. In beiden Fällen kommt danach ein Erwachsener.",
+   "exemplar": "Nasenbluten und Schramme stehen für die vielen kleinen Notfälle des Schulalltags. An ihnen zeigt sich, was Erste Hilfe ausmacht: ruhig bleiben, die richtige Handlung tun, Grenzen kennen und Hilfe holen.",
+   "zugang": "Die drei lauten Ratschläge machen neugierig und zeigen, dass nicht alle Ratschläge stimmen. Der Kopf aus Pappe mit der roten Perle zeigt, was man sonst nicht sehen kann. Echtes Blut kommt nicht vor.",
+   "bildung": "Bildungsinhalt ist, dass Helfen Wissen braucht und dass auch ein Kind etwas tun kann. Die Kinder erleben, dass Ruhe und ein Grund wichtiger sind als laute Ratschläge. Zugleich erfahren sie ihre Grenze: Bei Blut gehört ein Erwachsener dazu.",
+   "reduktion": "Ausgewählt sind Nasenbluten und die kleine Wunde. Druckverband, Schock und Verbrennungen bleiben weg. Die Atemwege heißen für die Kinder „Hals“, weil sie dafür keine Anatomie brauchen. Das Modell zeigt nur die Richtung, nicht den Bau der Nase.",
+   "lernaufgabe": "„Lotte blutet aus der Nase. Was tust du, und warum so?“ Die Frage kommt aus den drei widersprüchlichen Ratschlägen. Sie führt zum Prüfen am Modell, zum eigenen Handeln im Spiel und zum Begründen, warum Ben sich irrt.",
+   "methodik": "Erst das Modell, dann das Spiel: So wissen die Kinder, wozu der Kopf nach vorn geht. Das Pflaster kommt danach, weil es eine andere Handfertigkeit ist und Ruhe braucht. Der Timer läuft während des Spiels mit und kostet keine eigene Zeit.",
+   "diff": "Alle prüfen am Modell, spielen und kleben. Basis hat vier Schrittkarten und ein fertiges Pflaster. Erweitert spielt ohne Karten, tröstet, erklärt die Grenze und schneidet ein Pflaster passend zu. Wer beim ersten Spiel die Reihenfolge vertauscht, bekommt die Karten.",
+   "schwierig": "Ein Kind sagt beharrlich „Kopf zurück, sonst blutet alles raus“: noch einmal die Perle in den Hals rollen lassen. Kinder pressen zu fest oder spielen Ohnmacht: an die Regel erinnern und die Rollen wechseln. Die Mitte wird angefasst: ruhig ein neues Pflaster geben, das ist Üben.",
+   "momente": "Beim Ratschlag: Wohin zeigt das Kind den Kopf? Am Modell: Verbindet es die Bewegung der Perle mit dem Hals? Im Spiel: Sagt der Helfer die Schritte in richtiger Reihenfolge und holt er einen Erwachsenen? Beim Kleben: Bleibt die Mitte unberührt?"
+  },
+  "ziele": [
+   "Der Schüler kann am Kopfmodell mit der Perle mit eigenen Worten erklären, warum man den Kopf bei Nasenbluten nach vorn beugt.",
+   "Der Schüler kann im Dreierspiel in der richtigen Reihenfolge die Hilfe bei Nasenbluten vormachen.",
+   "Der Schüler kann an einem roten Punkt auf der Hand ohne die Wundauflage zu berühren ein Pflaster aufkleben.",
+   "Der Schüler kann an den Bildern auf dem Blatt richtig die passende Hilfe ankreuzen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "So helfe ich: Nase und Pflaster",
+   "s": {
+    "titel": "So helfe ich",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "auswahl",
+     "anw": "Die Nase blutet. Was ist richtig? Kreuze an.",
+     "text": "Nasenbluten\n- [Bild 1]\n+ [Bild 2]\n- [Bild 3]",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgMTAwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48ZyB0cmFuc2Zvcm09J3JvdGF0ZSgtMzAgNDcgNjYpJz48cGF0aCBkPSdNMzggNjZ2LThDMjQgNTIgMjAgMzggMjYgMjhDMzQgMTIgNjIgMTAgNzAgMzBMNzEgMzZMODQgNDhRODYgNTIgODAgNTNMNzIgNTNDNzQgNTggNzEgNjAgNjggNjBDNzEgNjQgNjYgNzIgNTYgNjhWNjYnIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nNjAnIGN5PSczNicgcj0nMi41JyBmaWxsPSdibGFjaycvPjxwYXRoIGQ9J002NCA2Mmg2Jy8+PHBhdGggZD0nTTM4IDM2cTgtNCA4IDYnLz48cGF0aCBkPSdNOTggNThRODIgNjAgNzYgNTInIHN0cm9rZS13aWR0aD0nOScvPjxwYXRoIGQ9J005OCA1OFE4MiA2MCA3NiA1Micgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPSc1Jy8+PGNpcmNsZSBjeD0nNzcnIGN5PSc0OScgcj0nNScgZmlsbD0nd2hpdGUnLz48L2c+PHBhdGggZD0nTTQwIDY2UTM4IDg0IDE4IDkyTTU2IDY4UTU2IDg0IDgwIDkyJy8+PHBhdGggZD0nTTQwIDcwcTYgOCAwIDExcS02LTMgMC0xMXonIGZpbGw9JyNkMTEnIHN0cm9rZT0nIzkwMCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48L3N2Zz4=",
+       "ratio": 1.0
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgMTAwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48ZyB0cmFuc2Zvcm09J3JvdGF0ZSgyNSA0NyA2NiknPjxwYXRoIGQ9J00zOCA2NnYtOEMyNCA1MiAyMCAzOCAyNiAyOEMzNCAxMiA2MiAxMCA3MCAzMEw3MSAzNkw4NCA0OFE4NiA1MiA4MCA1M0w3MiA1M0M3NCA1OCA3MSA2MCA2OCA2MEM3MSA2NCA2NiA3MiA1NiA2OFY2NicgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSc2MCcgY3k9JzM2JyByPScyLjUnIGZpbGw9J2JsYWNrJy8+PHBhdGggZD0nTTY0IDYyaDYnLz48cGF0aCBkPSdNMzggMzZxOC00IDggNicvPjxwYXRoIGQ9J005OCA1OFE4MiA2MCA3NiA1Micgc3Ryb2tlLXdpZHRoPSc5Jy8+PHBhdGggZD0nTTk4IDU4UTgyIDYwIDc2IDUyJyBzdHJva2U9J3doaXRlJyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PSc3NycgY3k9JzQ5JyByPSc1JyBmaWxsPSd3aGl0ZScvPjwvZz48cGF0aCBkPSdNNDAgNjZRMzggODQgMTggOTJNNTYgNjhRNTYgODQgODAgOTInLz48cGF0aCBkPSdNNzIgODJxNiA4IDAgMTFxLTYtMyAwLTExeicgZmlsbD0nI2QxMScgc3Ryb2tlPScjOTAwJyBzdHJva2Utd2lkdGg9JzEuNScvPjwvc3ZnPg==",
+       "ratio": 1.0
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgMTAwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48Y2lyY2xlIGN4PScyNCcgY3k9JzYyJyByPScxNycgZmlsbD0nd2hpdGUnLz48cGF0aCBkPSdNMjQgNDVxOS0xMiAxMSAzJyBmaWxsPSd3aGl0ZScvPjxjaXJjbGUgY3g9JzI4JyBjeT0nNTUnIHI9JzIuNScgZmlsbD0nYmxhY2snLz48cGF0aCBkPSdNMzYgNTZxLTQgNCAxIDYnLz48cGF0aCBkPSdNNDEgNjZoMjhsMjQgOE01MCA2NmwxNCAxME02IDgwaDg4Jy8+PHBhdGggZD0nTTM4IDMwcTYgOCAwIDExcS02LTMgMC0xMXonIGZpbGw9JyNkMTEnIHN0cm9rZT0nIzkwMCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48cGF0aCBkPSdNNjIgMTRRNTIgMjYgMzcgNDQnIHN0cm9rZS13aWR0aD0nOScvPjxwYXRoIGQ9J002MiAxNFE1MiAyNiAzNyA0NCcgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPSc1Jy8+PC9zdmc+",
+       "ratio": 1.0
+      }
+     ],
+     "bh": 38
+    },
+    {
+     "typ": "auswahl",
+     "anw": "Welches Pflaster klebt richtig? Kreuze an.",
+     "text": "Pflaster\n- [Bild 1]\n+ [Bild 2]\n- [Bild 3]",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgMTAwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cmVjdCB4PSc2JyB5PSczMCcgd2lkdGg9Jzg4JyBoZWlnaHQ9JzQwJyByeD0nMTknIGZpbGw9JyNmYmUzYzknLz48ZWxsaXBzZSBjeD0nNTAnIGN5PSc1MCcgcng9JzI4JyByeT0nMTcnIGZpbGw9JyNkMTEnIHN0cm9rZT0nbm9uZScvPjxyZWN0IHg9JzM2JyB5PSc0Micgd2lkdGg9JzI4JyBoZWlnaHQ9JzE2JyByeD0nNicgZmlsbD0nI2U3YzA4ZicvPjxyZWN0IHg9JzQ1JyB5PSc0NCcgd2lkdGg9JzEwJyBoZWlnaHQ9JzEyJyBmaWxsPSd3aGl0ZScvPjwvc3ZnPg==",
+       "ratio": 1.0
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgMTAwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cmVjdCB4PSc2JyB5PSczMCcgd2lkdGg9Jzg4JyBoZWlnaHQ9JzQwJyByeD0nMTknIGZpbGw9JyNmYmUzYzknLz48cmVjdCB4PScyMCcgeT0nMzYnIHdpZHRoPSc2MCcgaGVpZ2h0PScyOCcgcng9JzknIGZpbGw9JyNlN2MwOGYnLz48cmVjdCB4PSczNycgeT0nMzknIHdpZHRoPScyNicgaGVpZ2h0PScyMicgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSc1MCcgY3k9JzUwJyByPSc0JyBmaWxsPScjZDExJyBzdHJva2U9J25vbmUnIG9wYWNpdHk9Jy4wJy8+PC9zdmc+",
+       "ratio": 1.0
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgMTAwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cmVjdCB4PSc2JyB5PSczMCcgd2lkdGg9Jzg4JyBoZWlnaHQ9JzQwJyByeD0nMTknIGZpbGw9JyNmYmUzYzknLz48cmVjdCB4PScyMCcgeT0nMzYnIHdpZHRoPSc2MCcgaGVpZ2h0PScyOCcgcng9JzknIGZpbGw9JyNlN2MwOGYnLz48cmVjdCB4PSczNycgeT0nMzknIHdpZHRoPScyNicgaGVpZ2h0PScyMicgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSc1MCcgY3k9JzUwJyByPSc0JyBmaWxsPScjZDExJyBzdHJva2U9J25vbmUnIG9wYWNpdHk9Jy4wJy8+PHBhdGggZD0nTTg2IDRRNjYgMjAgNTQgNDYnIHN0cm9rZS13aWR0aD0nMTQnLz48cGF0aCBkPSdNODYgNFE2NiAyMCA1NCA0Nicgc3Ryb2tlPScjZmJlM2M5JyBzdHJva2Utd2lkdGg9JzknLz48L3N2Zz4=",
+       "ratio": 1.0
+      }
+     ],
+     "bh": 38
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie lange drückst du? Schreibe den Satz: Ich drücke … Minuten.",
+     "loesung": "Ich drücke 10 Minuten.",
+     "z": 1,
+     "lin": "2"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wen holst du? Schreibe den Namen auf.",
+     "loesung": "zum Beispiel: Ich hole Frau … (eine erwachsene Person).",
+     "z": 2,
+     "lin": "2"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,967 @@
+{
+ "thema": "schulgarten/gaertnern-ohne-garten",
+ "titel": "Welcher Platz passt zu mir? Wir ziehen mit Zimmerpflanzen um",
+ "kurz": "Die Kinder messen Licht, prüfen die Erde, wählen für drei Pflanzen aus verschiedener Heimat begründet Plätze und planen den Gießdienst.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zimmerpflanzen nach ihren Ansprüchen an Licht und Wasser nachhaltig pflegen und einen passenden Standort begründet wählen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "vegetative Zimmerpflanzenvermehrung ausführen und Zimmerpflanzen unter Beachtung der Nachhaltigkeitsaspekte pflegen (torffreie Erde, organischer Dünger, keine Verwendung von Herbiziden und Pestiziden)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welcher Platz zu meiner Pflanze passt und wie ich sie versorge.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Steckbriefkarten",
+     "mass": "richtig",
+     "inhalt": "den Bedarf ihrer Pflanze an Licht und Wasser",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern und dem Satzanfang",
+     "erw": "und den Bedarf mit der Herkunft verbinden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Luxmeter oder Schattenprobe",
+     "mass": "sorgfältig",
+     "inhalt": "die Helligkeit an sechs Plätzen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ordnen in „heller“ und „dunkler“",
+     "erw": "mit den Messzahlen und einer Reihenfolge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Messwerten und Steckbrief",
+     "mass": "nachvollziehbar",
+     "inhalt": "die Wahl eines Platzes für die eigene Pflanze",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen auf den Streifen",
+     "erw": "und einen Gegenvorschlag prüfen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Fingerprobe",
+     "mass": "richtig",
+     "inhalt": "",
+     "op": "entscheiden",
+     "nach": "ob eine Pflanze Wasser braucht"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an drei Beispieltöpfen mit den Fühlkarten",
+     "erw": "und die Entscheidung für jede der drei Pflanzen erklären"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Umtopfen und im Gießdienst",
+     "mass": "verantwortungsvoll",
+     "inhalt": "eine Aufgabe für die Pflanzen",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Karte zu einem einzelnen Schritt",
+     "erw": "und den Gießplan für die Ferien mitplanen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Drei Pflanzen packen die Koffer",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt drei Pflanzen in kleinen Kisten auf den Boden, daneben ein Bild vom Koffer.\nLiest den Erzähltext vor.\nFragt: „Wo würde jede von ihnen wohl gern wohnen? Zeigt auf einen Platz im Raum.“\nSchreibt Vermutungen auf, ohne zu bewerten.\nSagt die Regel: „Nichts von Pflanzen kommt in den Mund. Nach der Arbeit Hände waschen.“\nSagt das Ziel: „Heute findet ihr heraus, welcher Platz zu welcher Pflanze passt, und übernehmt ihre Pflege.“",
+    "kinder": "Schauen die Pflanzen an und beschreiben die Blätter.\nVermuten: „Die Dicke braucht Sonne.“ „Die Palme mag Schatten.“\nZeigen auf Plätze im Raum.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Pflanzen: Grünlilie, Bergpalme, Echeverie"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Erzähltext"
+     }
+    ],
+    "kommentar": "Die Pflanzen werden zu Gästen, die einen Platz suchen. Die Vermutung schafft einen Grund zum Messen."
+   },
+   {
+    "phase": "Steckbriefe: Wer braucht was?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet sechs Gruppen. Je zwei Gruppen bekommen dieselbe Pflanze.\nVerteilt Steckbrief und Pflanze.\nSagt: „Lest den Steckbrief. Schaut eure Pflanze an. Was verraten Blätter und Heimat?“\nFragt die Gruppen: „Warum braucht die Echeverie wohl so wenig Wasser?“\nSammelt an der Tafel: Licht und Wasser je Pflanze.",
+    "kinder": "Lesen abwechselnd den Steckbrief und betrachten Blätter.\nSagen: „Dicke Blätter speichern Wasser.“ „Die Palme stammt aus dem Wald und kennt Schatten.“\nMerken sich Licht und Wasser ihrer Pflanze.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Steckbriefe"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Pflanze im Topf"
+     }
+    ],
+    "kommentar": "Zwei Gruppen mit derselben Pflanze können sich später vergleichen. Die Heimat macht den Bedarf verständlich statt auswendig.",
+    "auftrag": [
+     "12 Minuten",
+     "Lest den Steckbrief und schaut eure Pflanze an.",
+     "In der Vierergruppe, abwechselnd lesen",
+     "Die Lehrkraft, die Bilder",
+     "Fertig, wenn ihr Licht und Wasser eurer Pflanze sagen könnt.",
+     "Jede Gruppe sagt einen Satz",
+     "Steckbrief und Pflanze"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Wörter Licht und Wasser mit Hilfe und zeigt an der Pflanze die Blätter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt, wie Heimat und Blattform zum Bedarf passen."
+     }
+    ]
+   },
+   {
+    "phase": "Licht messen und Erde fühlen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt die drei Stationen vor, Wechsel nach 6 Minuten auf ein Signal.\nStation 1 (Lehrkraft): Mit dem Luxmeter an den Plätzen A bis F messen, Sensor in Höhe der Blätter nach oben. Kinder tragen ein.\nStation 2: Schattenprobe mit weißem Papier und Hand an jedem Platz.\nStation 3: Fingerprobe an drei Töpfen mit Fühlkarten.\nFragt an der Messstation: „Hättet ihr diesen Unterschied mit den Augen geschätzt?“",
+    "kinder": "Messen und lesen die Zahlen ab, machen die Schattenprobe und stecken den Finger bis zum ersten Glied in die Erde.\nSagen: „Am Fenster viel mehr als am Regal.“\n„Der Topf ist trocken, der braucht Wasser, aber nicht jede Pflanze.“\nWaschen die Hände nach der Erde.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Luxmeter oder Lichtsensor-App auf dem Gerät der Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "6 weiße Blätter, 3 Töpfe mit trockener, feuchter und nasser Erde, Lappen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Platzschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fühlkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Umzugsprotokoll"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Messzahl korrigiert das Auge, die Fingerprobe ersetzt das Raten beim Gießen. Kleine Gruppen haben an jeder Station etwas zu tun.",
+    "auftrag": [
+     "18 Minuten",
+     "Messt an den Stationen Licht und prüft die Erde.",
+     "In zwei Gruppen je Station (8 Kinder), Wechsel nach 6 Minuten",
+     "Fühlkarten, die Lehrkraft an Station 1",
+     "Fertig, wenn alle Plätze im Blatt stehen und jede Gruppe die Erde geprüft hat.",
+     "Zahlen an der Tafel vergleichen",
+     "Umzugsprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet die Plätze als „heller“ oder „dunkler“ und fühlt die drei Töpfe mit den Fühlkarten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt Lux dazu, ordnet die Plätze vom hellsten zum dunkelsten und erklärt die Unterschiede."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Zum Licht",
+    "min": 3,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft „Echeverie“ (groß und zum Fenster strecken), „Grünlilie“ (mittel, Arme zur Seite), „Bergpalme“ (klein im Schatten).",
+    "kinder": "Bewegen sich wie die Pflanzen und halten kurz still.",
+    "medien": [],
+    "kommentar": "Die Bewegung wiederholt den Lichtbedarf ohne Sitzen."
+   },
+   {
+    "phase": "Umzug entscheiden",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schreibt alle Lux-Werte in die Tafeltabelle.\nSagt: „Jede Gruppe wählt einen Platz und begründet mit Zahl und Steckbrief.“\nFragt bei Streit um einen Platz: „Wer braucht mehr Licht?“\nSagt, wenn kein Platz reicht: „Dann nehmen wir den hellsten und messen im Frühling noch einmal.“",
+    "kinder": "Vergleichen Zahlen und Steckbrief und wählen einen Platz.\nSagen: „Platz B hat 1400 Lux. Das reicht für die Grünlilie.“\nSchreiben Platz und Grund auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Umzugsprotokoll"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzanfänge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Richtwerte"
+     }
+    ],
+    "kommentar": "Die Entscheidung verlangt, Messwert und Bedarf zusammenzubringen. Gleiche Pflanzen an verschiedenen Plätzen laden zum Vergleichen ein.",
+    "auftrag": [
+     "10 Minuten",
+     "Wählt den Platz für eure Pflanze und schreibt den Grund.",
+     "In der Vierergruppe",
+     "Satzanfänge, Steckbrief, Richtwerte an der Tafel",
+     "Fertig, wenn Platz und Grund auf dem Blatt stehen.",
+     "Zwei Gruppen mit derselben Pflanze vergleichen",
+     "Umzugsprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt mit den Satzanfangsstreifen Platz und ein Wort als Grund."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet mit Lux und Heimat und nennt einen Platz, der nicht geht."
+     }
+    ]
+   },
+   {
+    "phase": "Umtopfen: Die Grünlilie braucht Platz",
+    "min": 15,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Zeigt die Grünlilie mit Wurzeln, die aus den Löchern wachsen: „Was sehen wir?“\nLegt Unterlage und Werkzeug hin und gibt jeder Gruppe eine Schrittkarte.\nHolt die Pflanze selbst vorsichtig aus dem alten Topf.\nLässt die Gruppen nacheinander ihren Schritt ausführen und vorher ansagen.\nFragt: „Warum ist der neue Topf nur etwas größer? Warum kein Teller voll Wasser darunter?“",
+    "kinder": "Beschreiben: „Die Wurzeln kommen unten heraus.“\nFühren je einen Schritt aus: Topf wählen, Scherbe, Erde, Wurzeln lockern, auffüllen, gießen.\nBeobachten das Wasser, das unten abläuft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Grünlilie mit Wurzeln aus den Abzugslöchern, neuer Topf, Tonscherbe, torffreie Erde, Schale, Schaufel, Unterlage"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Aufgaben beim Umtopfen"
+     }
+    ],
+    "kommentar": "Jede Gruppe führt genau einen Schritt aus und übernimmt damit Verantwortung. Das Vormachen schützt die Wurzeln.",
+    "auftrag": [
+     "15 Minuten",
+     "Führt euren Schritt beim Umtopfen aus und sagt ihn vorher an.",
+     "Jede Gruppe nacheinander, die anderen schauen zu",
+     "Schrittkarte, die Lehrkraft",
+     "Fertig, wenn die Pflanze im neuen Topf steht und das Wasser abgelaufen ist.",
+     "Die Klasse schaut: steht die Pflanze gerade und fest?",
+     "Schrittkarte 1 bis 6"
+    ]
+   },
+   {
+    "phase": "Umzug und Gießplan",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Lässt die Gruppen ihre Töpfe mit Untersetzer an ihren Platz tragen (Grünlilien: Untersetzer nach dem Angießen leeren).\nVerteilt je Gruppe den Gießplan.\nSagt: „Plant, wer wann die Erde prüft. Denkt an die Ferien.“\nPrüft, dass kein Topf über der Heizung, vor Türen oder Fluchtwegen steht.",
+    "kinder": "Tragen mit beiden Händen und stellen die Töpfe ab.\nPrüfen die Erde, gießen nur bei Bedarf.\nTragen Tag, Name und Ferienlösung ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Gießplan"
+     },
+     {
+      "typ": "frei",
+      "name": "Gießkanne mit Wasser, 6 Untersetzer, Lappen"
+     }
+    ],
+    "kommentar": "Der Plan macht aus der Entscheidung eine Aufgabe, die über die Stunde hinaus weiterläuft.",
+    "auftrag": [
+     "12 Minuten",
+     "Bringt eure Pflanze an ihren Platz und macht den Gießplan.",
+     "In der Vierergruppe",
+     "Der Kasten mit den Gieß-Regeln auf dem Blatt",
+     "Fertig, wenn Pflanze steht und jeder Tag einen Namen hat.",
+     "Die Lehrkraft schaut den Plan an",
+     "Gießplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Trägt die Pflanze mit, setzt ein Häkchen in der Tabelle und zeigt die Fingerprobe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt den Ferienplan und erklärt, warum die drei Pflanzen verschieden oft Wasser brauchen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Passt der Platz?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Geht mit der Klasse kurz an die Plätze: „Passt der Platz? Woran erkennt ihr das?“\nFragt: „Was hat euch die Zahl gezeigt, was die Augen nicht gesehen haben?“\nZeichnet eine Zielscheibe: „Ich weiß, wie ich prüfe, ob meine Pflanze Wasser braucht.“\nVereinbart: „In zwei Wochen messen wir nach und schauen auf die Blätter.“",
+    "kinder": "Sagen zu ihrer Pflanze einen Satz mit „weil“.\nAntworten: „Ich dachte, das Regal ist hell, aber es waren nur 300 Lux.“\nSetzen einen Punkt in die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Rückblick an den Plätzen verbindet Entscheidung und Beobachtung und kündigt die Kontrolle an."
+   }
+  ],
+  "material": "3 Arten, je 2 Töpfe: 2 Grünlilien (eine mit Wurzeln aus den Löchern), 2 Bergpalmen (Chamaedorea elegans), 2 Echeverien; 6 Untersetzer\n1 Luxmeter oder Gerät der Lehrkraft mit Lichtsensor-App\n6 Platzschilder, 6 weiße Blätter\n3 Töpfe mit trockener, feuchter und nasser torffreier Erde, 2 Lappen\nUmtopfen: 1 Topf 1 bis 2 Nummern größer mit Loch, Tonscherbe, torffreie Erde, Schaufel, Schale, Unterlage\nGießkanne mit Wasser, Waschbecken mit Seife\n24 Umzugsprotokolle, 6 Gießpläne",
+  "notizen": "Plan B\n– Kein Luxmeter und keine App: nur Schattenprobe, Plätze in „deutlich“, „weich“, „kaum“ ordnen. Die Richtwerte entfallen.\n– Trüber Wintertag mit überall wenig Licht: Echeverie an den hellsten Platz, Nachmessen im Frühling vereinbaren.\n– Zeit knapp: Umtopfen als Vorführung ohne Schrittkarten.\nSicherheit\n– Nichts in den Mund, Hände nach der Erde waschen. Offene Wunden abkleben.\n– Vor der Stunde nach Allergien fragen; wer Erde nicht anfassen soll, misst und schreibt.\n– Keine Pflanze über die Heizung, in Fluchtwege oder an die Fensterkante.\nErwartete Ergebnisse\n– Fensterplätze deutlich heller als Regal und Ecke. Echeverie am hellsten Platz.",
+  "sachanalyse": "Herkunft und Standort\n– Zimmerpflanzen stammen aus den Tropen und Subtropen [[rlpzim]]\n– Die geografische Herkunft bestimmt, welchen Standort eine Art braucht [[rlpstand]]\n– Die Grünlilie stammt aus Südafrika und ist in allen Teilen ungiftig [[dguvpfl 77]]\nLicht\n– Im Wohnraum ist Licht meist der knappste Faktor [[rlpstand]]\n– Das Auge schätzt Helligkeit schlecht ein, darum misst man sie in Lux [[rlpzim]]\n– Als grobe Stufen gelten 500 bis 1000 Lux für geringen, 1000 bis 2000 für mittleren und 2000 bis 3000 für großen Lichtbedarf [[rlpstand]]\n– Pflanzen mit sehr hohem Bedarf wie Kakteen brauchen über 4300 Lux [[rlpzim]]\nWasser und Topf\n– Wie viel Wasser nötig ist, hängt von der Blattmasse und vom Wasserspeicher im Topf ab [[rlpzim]]\n– Eine Fingerprobe zeigt, wie feucht die Erde ist [[rlpzim]]\n– Wasser soll nie im Untersetzer oder Übertopf stehen bleiben [[rlpzim]]\n– Wachsen Wurzeln aus den Abzugslöchern, ist der Topf zu klein [[rlptopf]]\n– Günstig zum Umtopfen sind Frühjahr und Herbst, nicht die Blüte- oder Ruhezeit [[rlptopf]]\n– Meist genügt ein Topf, der ein bis zwei Nummern größer ist [[rlptopf]]\nVorsicht\n– Viele Zimmerpflanzen enthalten Wirkstoffe, die für Menschen giftig sein können [[dguvpfl 74]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass Pflanzen Wasser und Licht brauchen. Sie können kurze Steckbriefe lesen, Zahlen bis 10 000 ablesen und in der Gruppe nacheinander eine Aufgabe übernehmen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "wissen, dass Pflanzen Wasser und Licht brauchen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Zahlen ablesen und vergleichen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "vorsichtig mit Pflanzen umgehen",
+     "kb": "selbst",
+     "tz": [
+      4,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Pflanzen brauchen gleich viel Wasser."
+    },
+    {
+     "t": "Wo man selbst gut lesen kann, ist es für jede Pflanze hell genug."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfänge und Fühlkarten für Kinder mit Lese- oder Schreibhilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Heimatvergleich und Ferienplan für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Lux, Untersetzer, Fingerprobe klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Pflanzen und Töpfe vorher besorgen, Messgerät testen, Allergien abfragen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Pflanzen besorgen: je 2 Grünlilien, Bergpalmen und Echeverien. Nach dem botanischen Namen fragen und prüfen, dass sie unbedenklich sind.",
+    "tage": 14
+   },
+   {
+    "t": "Eltern nach Allergien gegen Pflanzen oder Erde fragen",
+    "tage": 14
+   },
+   {
+    "t": "Luxmeter oder Lichtsensor-App auf dem eigenen Gerät testen und an den sechs Plätzen probeweise messen",
+    "tage": 3
+   },
+   {
+    "t": "Grünlilie mit Wurzeln aus den Abzugslöchern und passenden größeren Topf bereitstellen. Am besten im März, April, September oder Oktober umtopfen; sonst nur den Befund zeigen und das Umtopfen auf das Frühjahr legen.",
+    "tage": 3
+   },
+   {
+    "t": "Plätze A bis F mit Schildern markieren, Erde in drei Töpfen trocken, feucht und nass vorbereiten",
+    "tage": 0
+   },
+   {
+    "t": "Karten drucken und schneiden, Blätter kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Steckbriefe der drei Pflanzen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "GRÜNLILIE. Heimat: Südafrika. Licht: mittel, ab etwa 1000 Lux. Wasser: gießen, wenn die Erde oben trocken ist. Sie bildet kleine Ableger.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M20 46h24l-4 14H24zM32 46C30 30 18 22 8 24M32 46C32 28 24 12 16 8M32 46c2-20 8-34 18-38M32 46c4-14 14-22 24-20M32 46c0-16 2-28 6-36M32 46C26 38 16 36 10 42'/></svg>"
+     },
+     {
+      "v": "BERGPALME. Heimat: Wälder in Mexiko, unter großen Bäumen. Licht: wenig reicht, ab etwa 500 Lux. Wasser: Erde leicht feucht halten, nie nass.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M22 46h20l-3 14H25zM32 46V14M32 14c-4-8-14-10-22-6M32 14c4-8 14-10 22-6M32 24c-8-4-18-2-24 6M32 24c8-4 18-2 24 6M32 32c-6-2-14 2-16 8M32 32c6-2 14 2 16 8'/><path d='M14 8l-2 5M20 6l-1 6M44 6l2 6M50 8l3 5M12 27l1 5M52 27l-1 5' /></svg>"
+     },
+     {
+      "v": "ECHEVERIE. Heimat: trockene Gegenden in Mexiko. Licht: viel, ab etwa 2000 Lux. Wasser: dicke Blätter speichern. Erst gießen, wenn die Erde ganz trocken ist.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M18 46h28l-4 14H22z'/><path d='M32 46c-8-4-10-16 0-26 10 10 8 22 0 26zM32 46C20 46 10 38 8 26c12 0 22 8 24 20zM32 46c12 0 22-8 24-20-12 0-22 8-24 20zM32 46c-10-6-18-18-12-30 8 8 14 18 12 30zM32 46c10-6 18-18 12-30-8 8-14 18-12 30z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Platzschilder A bis F",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Platz A",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Platz B",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Platz C",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Platz D",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Platz E",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Platz F",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fühlkarten für die Fingerprobe",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Krümel trocken und hell: Die Erde ist trocken.",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Kühl und dunkel, klebt etwas: Die Erde ist feucht.",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "Wasser am Finger, matschig: Die Erde ist nass. Nicht gießen!",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzanfänge zum Umzug",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Unsere Pflanze braucht … Licht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Am Platz … haben wir … Lux gemessen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sie zieht dorthin, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "In ihrer Heimat ist es …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Aufgaben beim Umtopfen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1: Neuen Topf wählen, 1 bis 2 Nummern größer, mit Loch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2: Tonscherbe über das Loch legen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3: Eine Schicht torffreie Erde einfüllen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4: Alte Erde an den Wurzeln vorsichtig lösen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5: Pflanze gerade halten und Erde auffüllen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6: Erde andrücken, gießen, Wasser ablaufen lassen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Knifflige Plätze",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Der Flur hat nur 150 Lux. Was tun wir?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Fenster über der Heizung ist sehr hell. Gut oder schlecht?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "In den Ferien ist der Raum kalt und dunkel. Was nun?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Erzähltext, Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Vorlesen:\nIn den Koffern stecken drei Pflanzen, die neu in unserer Klasse sind. Eine möchte es hell wie in einer trockenen Gegend. Eine mag den Schatten großer Bäume. Eine liegt dazwischen. Aber wo bei uns ist welcher Platz?\n\nTafelbild:\nHerkunft bestimmt, was die Pflanze braucht.\nLicht messen: Lux\nWasser prüfen: Fingerprobe\nNie Wasser im Untersetzer stehen lassen.\n\nTabelle an der Tafel: Platz | Lux | Schatten\n\nRichtwerte: Bergpalme ab 500, Grünlilie ab 1000, Echeverie ab 2000 Lux.\nReicht kein Platz für die Echeverie, kommt sie an den hellsten Platz und wir messen im Frühling noch einmal.\n\nKnifflige Plätze:\nFlur: Keine der drei. Anderer Platz oder später nachmessen.\nHeizung: hell, aber die Luft ist trocken und warm; lieber etwas daneben.\nFerien: Gießdienst absprechen oder die Pflanzen mitnehmen dürfen nur Erwachsene entscheiden."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Knifflige Plätze",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Gibt die drei Fälle aus: „Was würdet ihr tun? Jede Gruppe wählt einen Fall und begründet.“\nFragt nach Nachteilen jeder Lösung.",
+   "kinder": "Lesen einen Fall, überlegen allein, dann zu viert.\nSagen: „Die Heizung ist warm, die Luft trocken. Lieber daneben.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Knifflige Plätze"
+    },
+    {
+     "typ": "karten",
+     "ref": "k7",
+     "name": "Lösungen"
+    }
+   ],
+   "kommentar": "Die Fälle zeigen, dass ein Platz auch Nachteile haben kann. Lohnt sich, wenn das Umräumen schnell geht."
+  },
+  "dida": {
+   "gegenwart": "Viele Kinder kennen Zimmerpflanzen von der Fensterbank zu Hause oder aus der Klasse, oft mit braunen Blättern oder Wasser im Untersetzer. Dass eine Pflanze an einem Platz schlecht gedeiht, obwohl er hell wirkt, haben die wenigsten bemerkt.",
+   "zukunft": "Die Kinder lernen, Bedürfnisse eines Lebewesens aus seiner Herkunft abzuleiten. Das trägt später die Standortwahl im Beet, das Messen beim Forschen und die Verantwortung für Pflanzdienste.",
+   "struktur": "Herkunft, Blätter und Bedarf gehören zusammen. Auf der anderen Seite stehen die Bedingungen am Platz, vor allem das Licht. Pflege gelingt, wenn man beides vergleicht und das Gießen an die Erde anpasst, nicht an den Kalender.",
+   "exemplar": "Drei Pflanzen mit deutlich verschiedenem Bedarf zeigen, dass es nicht die eine Pflege gibt. Wer Herkunft und Platz vergleicht, kann auch eine unbekannte Pflanze befragen.",
+   "zugang": "Der Umzug ist eine echte Entscheidung mit Folgen für die Pflanzen im eigenen Raum. Das Messgerät macht Licht als Zahl sichtbar und widerspricht oft dem Augenschein.",
+   "bildung": "Die Kinder erfahren, dass Lebewesen Ansprüche haben, die man herausfinden muss, bevor man handelt. Sie erleben sich als verantwortlich: Ihre Entscheidung und ihr Gießdienst wirken sich sichtbar aus.",
+   "reduktion": "Ausgewählt sind Licht und Wasser. Dünger, Luftfeuchte und Temperatur bleiben weg, außer im Gespräch über die Heizung. Die Lichtstufen sind Richtwerte, die vereinfacht in drei Gruppen geordnet sind, und gelten nur für den Vergleich.",
+   "lernaufgabe": "„Findet für eure Pflanze einen Platz und begründet ihn mit Steckbrief und Messwert. Plant, wer sie versorgt.“ Die Aufgabe verbindet Lesen, Messen, Entscheiden und Handeln und hat ein Ergebnis, das im Raum stehen bleibt.",
+   "methodik": "Erst der Steckbrief, dann die Messung: So wissen die Kinder, wonach sie suchen. Drei Stationen halten das Messgerät in Lehrkraftnähe und beschäftigen alle. Das Umtopfen kommt nach der Entscheidung, weil es dann der Einzug in den neuen Platz ist.",
+   "diff": "Alle wählen einen Platz und versorgen ihre Pflanze. Basis: heller oder dunkler, Fühlkarten, Satzanfänge. Erweitert: Lux ordnen, Heimat einbeziehen, Ferienplan. Entschieden wird an der ersten Station: Wer mit Zahlen nicht zurechtkommt, ordnet die Plätze mit den Schattenblättern.",
+   "schwierig": "Kinder gießen aus Gewohnheit: erst die Fingerprobe verlangen. Zwei Gruppen wollen denselben Platz: nach dem Bedarf entscheiden. Das Gerät zeigt schwankende Zahlen: ruhig halten und in derselben Höhe messen.",
+   "momente": "Beim Messen: Liest das Kind nur ab oder vergleicht es? Beim Entscheiden: Kommt Steckbrief und Zahl vor? Beim Gießen: Prüft das Kind erst die Erde und wählt dann?"
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den Steckbriefkarten richtig den Bedarf ihrer Pflanze an Licht und Wasser nennen.",
+   "Die Schülerinnen und Schüler können mit Luxmeter oder Schattenprobe sorgfältig die Helligkeit an sechs Plätzen vergleichen.",
+   "Die Schülerinnen und Schüler können mit Messwerten und Steckbrief nachvollziehbar die Wahl eines Platzes für die eigene Pflanze begründen.",
+   "Die Schülerinnen und Schüler können mit der Fingerprobe richtig entscheiden, ob eine Pflanze Wasser braucht.",
+   "Die Schülerinnen und Schüler können beim Umtopfen und im Gießdienst verantwortungsvoll eine Aufgabe für die Pflanzen übernehmen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Umzugsprotokoll",
+   "s": {
+    "titel": "Welcher Platz passt zu mir?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Trage für jeden Platz ein: Lux und Schatten (deutlich, weich oder kaum).",
+     "loesung": "Zum Beispiel: A 2500 Lux, deutlich. E 300 Lux, kaum.",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Platz",
+       "Lux",
+       "Schatten"
+      ],
+      [
+       "A",
+       "",
+       ""
+      ],
+      [
+       "B",
+       "",
+       ""
+      ],
+      [
+       "C",
+       "",
+       ""
+      ],
+      [
+       "D",
+       "",
+       ""
+      ],
+      [
+       "E",
+       "",
+       ""
+      ],
+      [
+       "F",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "24,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unsere Pflanze ist die … und braucht … Licht.",
+     "loesung": "Zum Beispiel: Die Grünlilie braucht mittleres Licht.",
+     "niveau": 1,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Sie zieht zu Platz …, weil …",
+     "loesung": "Zum Beispiel: Platz B, weil dort 1400 Lux sind. Das ist genug für die Grünlilie.",
+     "niveau": 2,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was weißt du über ihre Heimat? Warum passt das?",
+     "loesung": "Zum Beispiel: Die Echeverie kommt aus trockenen Gegenden. Darum speichert sie Wasser in dicken Blättern.",
+     "niveau": 3,
+     "z": 2,
+     "lin": ""
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Gießplan",
+   "s": {
+    "titel": "Unser Gießplan",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Gieß-Regeln",
+     "text": "Erst **Fingerprobe**, dann gießen. Nie Wasser im Untersetzer stehen lassen.",
+     "stil": "tipp",
+     "align": "links"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe: Unsere Pflanze, ihr Platz und wann sie Wasser braucht.",
+     "loesung": "Zum Beispiel: Echeverie, Platz A, nur wenn die Erde ganz trocken ist.",
+     "niveau": 1,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Tag",
+       "Erde: trocken, feucht, nass",
+       "Gegossen?",
+       "Wer?"
+      ],
+      [
+       "Montag",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Dienstag",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Mittwoch",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Donnerstag",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Freitag",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "32,0,30,32",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ferienplan: Wer schaut in den Ferien nach? Was braucht die Pflanze?",
+     "loesung": "Zum Beispiel: Wir fragen die Lehrkraft. Die Echeverie braucht fast kein Wasser.",
+     "niveau": 3,
+     "z": 3,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}
