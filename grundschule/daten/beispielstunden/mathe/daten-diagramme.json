@@ -551,7 +551,7 @@
    },
    "bs": [
     {
-     "anw": "Was spielst du in der Pause am liebsten? Mache für jeden Zettel einen Strich.",
+     "anw": "Mache für jeden Zettel einen Strich. Bündle immer 5.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -598,7 +598,7 @@
      "kopfSp": true
     },
     {
-     "anw": "Male im Säulendiagramm für jedes Kind ein Kästchen an. Beginne unten.",
+     "anw": "Male für jedes Kind ein Kästchen an. Beginne unten.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
@@ -615,7 +615,7 @@
      "typ": "bild"
     },
     {
-     "anw": "Prüfe die Säulen. Schreibe zwei Sätze mit „mehr“ oder „weniger“.",
+     "anw": "Prüfe: Beginnen alle Säulen unten? Ist ein Kind ein Kästchen? Schreibe zwei Sätze mit „mehr“ oder „weniger“.",
      "loesung": "Zum Beispiel: Für Fangen sind es 3 Kinder mehr als für Klettern. Für Seilspringen sind es weniger Kinder als für Ball spielen.",
      "niveau": 2,
      "z": 2,

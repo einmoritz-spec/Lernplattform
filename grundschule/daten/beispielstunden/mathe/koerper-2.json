@@ -554,7 +554,7 @@
     },
     {
      "anw": "Male ein Ding, das rollen kann.",
-     "loesung": "Kugel: immer. Zylinder, Kegel: liegend. Würfel, Quader: nie.",
+     "loesung": "Ball. Kugel: rollt. Zylinder, Kegel: beides. Rest: bleibt.",
      "niveau": 0,
      "z": 0,
      "lin": "",

@@ -451,7 +451,7 @@
      "zellen": [
       [
        "Ding",
-       "gerade oder schief?",
+       "Ich schätze: schief?",
        "Spalt?",
        "Punkt"
       ],
@@ -486,7 +486,7 @@
        ""
       ],
       [
-       "Fensterbrett",
+       "Fensterbrett oder Tür",
        "",
        "",
        ""
@@ -519,15 +519,15 @@
     },
     {
      "anw": "Was hat dich überrascht? Warum reicht Schätzen nicht?",
-     "loesung": "Zum Beispiel das Buch. Kleine Fehler sieht man nicht.",
+     "loesung": "Zum Beispiel beim Pappstück: Kleine Fehler sieht man mit den Augen nicht.",
      "niveau": 2,
      "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Warum reißt man beim Sägen die Linie an zwei Kanten an?",
-     "loesung": "Damit man beim Sägen auf zwei Seiten eine Linie sieht.",
+     "anw": "Warum zeichnet man vor dem Sägen die Linie an zwei Kanten an?",
+     "loesung": "Damit man beim Sägen auf zwei Seiten eine Linie sieht und der Schnitt gerade wird.",
      "niveau": 3,
      "z": 1,
      "lin": "",

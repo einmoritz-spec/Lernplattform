@@ -755,7 +755,7 @@
        "[Buch]"
       ],
       [
-       "Flasche und Apfel",
+       "Leere Flasche und Apfel",
        "[Flasche]",
        "[Apfel]"
       ],
@@ -778,7 +778,7 @@
     },
     {
      "anw": "Muss das Große immer schwerer sein? Erkläre mit einem Paar.",
-     "loesung": "Nein. Der Apfel ist kleiner, aber schwerer als die Flasche.",
+     "loesung": "Nein. Die leere Flasche ist größer als der Apfel, aber der Apfel ist schwerer.",
      "niveau": 3,
      "z": 1,
      "lin": "3",

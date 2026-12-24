@@ -538,7 +538,7 @@
    "bs": [
     {
      "anw": "Kreise ein, was sich wiederholt. Male weiter.",
-     "loesung": "",
+     "loesung": "■●■●■ / ▲●●▲ / ★■●★",
      "niveau": 1,
      "z": 0,
      "lin": "",
@@ -588,7 +588,7 @@
      "zl": 3,
      "sp": 5,
      "kopf": false,
-     "zh": 19,
+     "zh": 11,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -598,7 +598,7 @@
     },
     {
      "anw": "Schwerer: Kreise ein und male weiter.",
-     "loesung": "4: blau, blau, rot, rot. 5: Kreis, Stern, Dreieck, Stern.",
+     "loesung": "rot, rot, blau, blau / Stern, Kreis, Stern",
      "niveau": 2,
      "z": 0,
      "lin": "",

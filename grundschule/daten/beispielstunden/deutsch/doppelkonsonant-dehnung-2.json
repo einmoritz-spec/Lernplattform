@@ -128,8 +128,8 @@
      1,
      3
     ],
-    "lehrer": "Legt drei Wortkarten mit Lücke in die Mitte: „Br_f“, „T_ger“, „_m“, daneben die Kärtchen ie, i und ih.\nLiest vor: „Brief, Tiger, ihm.“ Fragt: „Was ist in allen drei Wörtern gleich zu hören?“\nLässt die Lücken füllen und fragt: „Ein Laut, drei Schreibungen. Welche kommt wohl am häufigsten vor?“\nTeilt das Forscherblatt aus: „Kreuzt heimlich an, was ihr vermutet. Am Ende prüfen wir das an unseren Büchern.“",
-    "kinder": "Lauschen und sagen: „Überall ein langes i.“\nLegen die Kärtchen in die Lücken und lesen die Wörter.\nVermuten: „ie, weil ich das oft sehe.“\nKreuzen auf dem Blatt ihre Vermutung an.",
+    "lehrer": "Legt drei Wortkarten mit Lücke in die Mitte: „Br_f“, „T_ger“, „_m“, daneben die Kärtchen ie, i und ih.\nLiest vor: „Brief, Tiger, ihm.“ Fragt: „Was ist in allen drei Wörtern gleich zu hören?“\nLässt die Lücken füllen und fragt: „Ein Laut, drei Schreibungen. Welche kommt wohl am häufigsten vor?“\nTeilt das Forscherblatt aus: „Schreibt heimlich auf, was ihr vermutet. Am Ende prüfen wir das an unseren Büchern.“",
+    "kinder": "Lauschen und sagen: „Überall ein langes i.“\nLegen die Kärtchen in die Lücken und lesen die Wörter.\nVermuten: „ie, weil ich das oft sehe.“\nSchreiben ihre Vermutung auf das Blatt.",
     "medien": [
      {
       "typ": "blatt",

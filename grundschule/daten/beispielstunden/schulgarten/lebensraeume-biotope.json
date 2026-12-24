@@ -689,7 +689,7 @@
    "bs": [
     {
      "titel": "So bauen wir",
-     "text": "Der Haufen steht am Rand des Gartens. Unten dicke Äste, oben Reisig.\nNichts darf rollen. Höchstens 1 Meter hoch. Nur Erwachsene sägen.",
+     "text": "Der Haufen steht am Rand des Gartens. Unten dicke Äste, oben Reisig.\nNichts darf rollen. Höchstens 1 Meter hoch. Nur Erwachsene sägen und schneiden.",
      "stil": "merk",
      "align": "links",
      "typ": "kasten"
@@ -708,7 +708,7 @@
      ],
      "fest": false,
      "artikel": false,
-     "speicher": false,
+     "speicher": true,
      "luecken": "vokale",
      "kart": "paare",
      "gr": 18,

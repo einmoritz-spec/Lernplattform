@@ -85,7 +85,7 @@
     "kb": "Sprache und Sprachgebrauch untersuchen",
     "diff": {
      "an": true,
-     "basis": "im Lückentext mit Wortspeicher",
+     "basis": "im Lückentext mit den vorgegebenen Wörtern im Auftrag",
      "erw": "auch in zwei Sätzen mit demselben Bewegungsverb, einmal mit Wo und einmal mit Wohin"
     }
    },

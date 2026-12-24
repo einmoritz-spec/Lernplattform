@@ -807,7 +807,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Mache den Deckstein mit 12, 31 und 25 möglichst groß.",
+     "anw": "Vermute erst. Mache den Deckstein mit 12, 31, 25 möglichst groß.",
      "aufbau": "umordnen",
      "stufen": 3,
      "max": 100,
@@ -842,7 +842,7 @@
      "sk": 1.15
     },
     {
-     "anw": "Vier Stufen: Lege 1, 2, 3, 4 für den größten Deckstein.",
+     "anw": "Vier Stufen: Lege 1, 2, 3, 4. Der Deckstein soll am größten sein.",
      "aufbau": "umordnen",
      "stufen": 4,
      "max": 30,

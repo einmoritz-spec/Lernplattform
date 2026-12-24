@@ -607,7 +607,7 @@
    "bs": [
     {
      "titel": "Wortspeicher und Satzanfänge",
-     "text": "Anrede: Liebe … · Lieber … · Sehr geehrte …   Gruß: Liebe Grüße · Mit freundlichen Grüßen\nIch schreibe dir, weil … · Ich wünsche mir … · Kannst du …? · Können Sie …?",
+     "text": "Anrede: Liebe … · Lieber … · Sehr geehrte …\nGruß: Liebe Grüße · Mit freundlichen Grüßen\nIch schreibe dir, weil … · Ich wünsche mir … · Kannst du …? · Können Sie …?",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"

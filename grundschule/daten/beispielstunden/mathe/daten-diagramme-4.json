@@ -572,7 +572,7 @@
     {
      "zellen": [
       [
-       "Was haben wir gezählt?",
+       "Gezählt",
        "",
        "",
        "",
@@ -598,10 +598,10 @@
      "anw": "Tragt eure vier Zahlen ein."
     },
     {
-     "anw": "Ein Kästchen nach oben steht für … Dinge. Schreibe die Zahl auf und zeichne das Säulendiagramm.",
-     "loesung": "Zum Beispiel: Kinder 5 (oder 10), Stühle 10, Garderobenhaken 2.",
+     "anw": "Ein Kästchen steht für … Dinge, weil … Schreibt das auf und zeichnet die Säulen.",
+     "loesung": "Zum Beispiel: Kinder 5 (oder 10), Stühle 10, Garderobenhaken 2. Darum: Die größte Zahl passt aufs Blatt und die Säulen sind gut zu unterscheiden.",
      "niveau": 0,
-     "z": 1,
+     "z": 2,
      "lin": "3",
      "typ": "aufgabe"
     },
@@ -609,7 +609,7 @@
      "anw": "",
      "art": "karo",
      "breite": 18,
-     "hoehe": 13,
+     "hoehe": 16,
      "achse": "keine",
      "k": "10",
      "modus": "spiegeln",
@@ -619,14 +619,6 @@
      "typ": "punktfeld",
      "motivName": "",
      "figur": []
-    },
-    {
-     "anw": "Darum haben wir diese Einteilung gewählt:",
-     "loesung": "Die größte Zahl passt aufs Blatt und die Säulen sind gut zu unterscheiden.",
-     "niveau": 0,
-     "z": 1,
-     "lin": "3",
-     "typ": "aufgabe"
     }
    ]
   }
