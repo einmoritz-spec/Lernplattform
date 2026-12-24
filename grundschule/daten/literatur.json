@@ -10651,7 +10651,7 @@
     "isbn": "",
     "fach": "mathe",
     "seiten": 1,
-    "versatz": 0,
+    "versatz": -109,
     "drive": "",
     "pdf": "https://www.pedocs.de/volltexte/2025/34372/pdf/Breidenstein_et_al_2025_Gute_Gruende.pdf",
     "apa": {
@@ -50298,5 +50298,25 @@
       "url": "https://www.goethe.de/resources/files/pdf252/vorlesung_schattenspiele_leitfaden2.pdf"
     },
     "leser": true
+  },
+  {
+    "id": "suvabrenn",
+    "kurz": "Suva: Brennbare Flüssigkeiten",
+    "titel": "Brennbare Flüssigkeiten sicher handhaben",
+    "autoren": "",
+    "verlag": "Suva (Schweizerische Unfallversicherungsanstalt)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.suva.ch/de-ch/praevention/nach-gefahren/gefaehrliche-materialien-strahlungen-und-situationen/explosionen-durch-brennbare-und-leichtentzuendliche-stoffe/brennbare-fluessigkeiten",
+    "apa": {
+      "org": "Suva",
+      "url": "https://www.suva.ch/de-ch/praevention/nach-gefahren/gefaehrliche-materialien-strahlungen-und-situationen/explosionen-durch-brennbare-und-leichtentzuendliche-stoffe/brennbare-fluessigkeiten",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]

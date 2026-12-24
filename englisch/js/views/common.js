@@ -65,11 +65,14 @@ export function collapseRounds(cards, ids, names, opts = {}){
     group.querySelector('.rt-count').textContent = `${n} / ${ids.length}`;
     group.querySelector('.rt-prog i').style.width = `${n / ids.length * 100}%`;
     // Runde geschafft → Knopf zur nächsten offenen Runde
-    const c = cards[cur], nx = ids.findIndex((id, k) => k > cur && !store.isDone(id));
-    if(c && store.isDone(ids[cur]) && nx > 0 && !c.querySelector('.rt-next')){
+    const c = cards[cur];
+    let nx = ids.findIndex((id, k) => k > cur && !store.isDone(id));
+    if(nx < 0) nx = ids.findIndex(id => !store.isDone(id));     // sonst zur ersten noch offenen davor
+    if(c && store.isDone(ids[cur]) && nx >= 0 && !c.querySelector('.rt-next')){
       const foot = c.querySelector('.ex-foot') || c.appendChild(el('<div class="ex-foot"></div>'));
       const b = el(`<button type="button" class="btn rt-next">Weiter: ${esc(names[nx])} ${icon('chev')}</button>`);
-      b.addEventListener('click', () => { show(nx); group.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+      const da = performance.now();   // Doppeltipp darf die Rückmeldung nicht überspringen
+      b.addEventListener('click', () => { if(performance.now() - da < 350) return; show(nx); group.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
       foot.append(b);
     }
   };

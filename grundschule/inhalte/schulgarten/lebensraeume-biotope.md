@@ -143,7 +143,7 @@ Mit **Gehölzpfaden** verbessert sich die Artenkenntnis und die Natur wird lesba
 ### Wildobst [[lkb 85]]
 In einer Hecke haben auch **Wildformen** von Obst Platz, zum Beispiel Wildbirne, Wildapfel, Vogelkirsche und die Kirschpflaume. Dazu kommen Gehölze mit essbaren Früchten wie Deutsche Mispel, Kornelkirsche, Sanddorn, Sauerdorn und Holunder. Manche eignen sich zum Naschen, aus anderen kocht man Marmelade; Holunderblüten und -beeren werden vielfältig verwendet. Obstbäume und Beerensträucher haben eigene Themen.
 
-### Extremstandorte: Trockenbiotope [[lkb 87]]
+### Extremstandorte: Trockenbiotope [[lkb 85–87]]
 An extrem trockenen, feuchten, kalten oder heißen Standorten wird die **ökologische Angepasstheit** von Pflanzen und Tieren besonders deutlich: Die Organismen brauchen besondere Merkmale, um dort zu (über)leben. Um das unmittelbar zu erleben, legt man Biotope mit extremen Bedingungen an; gut geeignet sind südexponierte, stark besonnte Bereiche wie **Trockenmauern** und **Schotterbeete**.
 
 ### Trockenmauern [[lkb 87–89]]
