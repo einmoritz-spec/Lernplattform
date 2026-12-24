@@ -1156,10 +1156,10 @@ const seitenBereich = ref => { const m = String(ref).match(/(\d+)\s*[–-]\s*(\d
 const DATEIEN = "https://raw.githubusercontent.com/einmoritz-spec/lernplattform-dateien/main/grundschule/";
 function dateiUrl(p) { return typeof p === "string" && p.startsWith("literatur/") ? DATEIEN + p : p; }
 window.dateiUrl = dateiUrl;
-function pdfZeigen({ datei, url, seiten, titel, angabe, schluessel, el, zitat, material }) {
+function pdfZeigen({ datei, url, seiten, titel, angabe, schluessel, el, zitat, material, original, suchen }) {
   if (!datei && !Z.hefte.length && /^(zeitschriften\/pdf\/|referendariat\/rathmann-)/.test(url)) { location.hash = "#/zeitschriften"; return; }
   url = dateiUrl(url);
-  if (window.PdfLeser) { PdfLeser.oeffne({ datei, url, seite: seiten[0], seiten, titel, angabe, schluessel, zitat, material, kontext: el ? PdfLeser.kontextVon(el) : "" }); return; }
+  if (window.PdfLeser) { PdfLeser.oeffne({ datei, url, seite: seiten[0], seiten, titel, angabe, schluessel, zitat, material, original, suchen, kontext: el ? PdfLeser.kontextVon(el) : "" }); return; }
   window.open((datei ? URL.createObjectURL(datei) : url) + "#page=" + seiten[0], "_blank");
 }
 /* Zettel-Sammlung: PDF über seinen Schlüssel wieder öffnen */
@@ -1207,8 +1207,11 @@ async function buchOeffne(id, ref, el, pdfSeite) {
   const o = { seiten, titel: b.titel, angabe: ref && !b.ohneZitat ? (b.material?.[ref] != null ? ref : "S. " + bereich) : "", schluessel: "buch:" + werk + (w.teile ? "#" + (teil || w.teile.findIndex(t => t.pdf === b.pdf)) : ""), el, zitat: b.ohneZitat ? false : zitat };
   const datei = await pdfHole("buch", id);
   if (datei) { pdfZeigen({ ...o, datei }); return; }
+  const web = b.web ? { angabe: "", zitat: false, suchen: true } : {};   // Webquellen: Seitenzahl nicht geprüft, also Stelle suchen und keine S. angeben
   /* Kopie einer Online-Quelle im geschützten Repo (kopie: "buecher/…"): mit Code im Leser, sonst wie bisher online */
-  if (kopie) { pdfZeigen({ ...o, url: b.kopie }); return; }
+  if (kopie) { pdfZeigen({ ...o, url: b.kopie, ...web }); return; }
+  /* Online-PDF, das der Worker vom Original durchreicht (leser: true) */
+  if (b.leser && window.Hefte?.frei()) { pdfZeigen({ ...o, url: `extern/${b.id}.pdf`, original: b.pdf, ...web }); return; }
   if (b.web) { window.open(b.pdf, "_blank", "noopener"); return; }
   if (b.pdf && !/^https?:/.test(b.pdf)) { pdfZeigen({ ...o, url: b.pdf }); return; }
   if (b.pdf) { window.open(b.pdf + "#page=" + seiten[0], "_blank"); return; }

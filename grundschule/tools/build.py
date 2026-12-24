@@ -174,7 +174,7 @@ def quelle(m):
     name = "Handbuch" if art == "lkb" else w.get("kurz", art)
     if w.get("web"):
         dom = re.sub(r"^https?://(www\.)?([^/]+).*$", r"\2", w.get("pdf", ""))
-        tip = f"{name}\nöffnet die Webseite ({dom})" if dom else name
+        tip = f"{name}\nöffnet {'das PDF' if w.get('leser') or w.get('kopie') else 'die Webseite'} ({dom})" if dom else name
         return f'<a class="quelle web" href="#" data-buch="{art}|{erste}" data-tip="{html.escape(tip)}">{LINK_SVG}</a>'
     pdf = w.get("pdf", "")
     if w.get("kopie"):   # mit Code im Leser auf der Seite, sonst als Online-PDF

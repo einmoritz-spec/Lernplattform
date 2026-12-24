@@ -20,6 +20,7 @@ html.pdl-auf{overflow:hidden}
 .pdl-seite{position:relative;width:var(--b);aspect-ratio:1/var(--v);background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.12);content-visibility:auto;contain-intrinsic-size:auto var(--b) auto calc(var(--b) * var(--v))}
 .pdl-seite canvas{display:block;width:100%;height:100%}
 .pdl-laden{height:100%;display:grid;place-items:center}
+.pdl-fehlt{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;text-align:center}
 .pdl-laden i{width:28px;height:28px;border-radius:50%;border:3px solid color-mix(in srgb,var(--akzent) 25%,transparent);border-top-color:var(--akzent);animation:pdl-dreh .8s linear infinite}
 @keyframes pdl-dreh{to{transform:rotate(360deg)}}
 /* die Stelle: dezent durchsichtig in der Akzentfarbe */
