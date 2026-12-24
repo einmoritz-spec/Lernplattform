@@ -316,7 +316,7 @@
     let d;
     try {
       const r = await fetch(`${SERVER}/r/${c.raum}/code`, { method: 'POST', headers: { Authorization: 'Bearer ' + c.tok, 'Content-Type': 'application/json' }, body: JSON.stringify({ salz: c.salz }) });
-      if (!r.ok) throw 0; d = await r.json();
+      if (!r.ok) throw 0; d = await r.json(); if (!/^[A-Z0-9]{6}$/.test(d.code)) throw 0; // kommt vom Server, wird unten angezeigt
     } catch { knopf.disabled = false; knopf.querySelector('span').textContent = navigator.onLine ? 'Nochmal versuchen' : 'Offline'; return; }
     const zeile = knopf.closest('.lsy-koppeln'), bis = Date.now() + d.gueltig;
     zeile.innerHTML = `<div class="lsy-qr"></div><div class="lps-text"><b>Weiteres Gerät verbinden</b><div class="lsy-code">${d.code.slice(0, 3)}<i></i>${d.code.slice(3)}</div><small data-lsy-rest></small></div>`;

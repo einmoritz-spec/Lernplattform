@@ -81,6 +81,7 @@ export function adjtrainer(set, ctx){
     st.all++; if(ok){ st.ok++; st.streak++; } else st.streak = 0;
     if(t.options) note(ctx, 'm', { question: t.question, options: t.options, correctIndex: t.correct }, ok);
     else note(ctx, 's', { sentence: t.sentence, blanks: t.blanks }, ok);
+    card.melden.antwort({ ok, q: t.sentence || t.question, e: t.options ? t.options[st.chosen] : st.values.map(v => v.trim() || '–').join(' / '), r: t.options ? t.options[t.correct] : t.blanks.map(b => b[0]).join(' / ') });
     if(st.ok >= 15) card.done();
     card.result(st.ok, st.all, false);
     save(); drawTask(); stats();

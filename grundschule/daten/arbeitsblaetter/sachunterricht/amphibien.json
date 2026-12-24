@@ -37,7 +37,12 @@
      "unter": "",
      "bmm": 0,
      "loesung": "",
-     "typ": "bild"
+     "typ": "bild",
+     "bq": {
+      "a": "buch",
+      "t": "Gretler 2023, S. 122–123, 128–129 · BMLEH, Waldfibel 2025, S. 58",
+      "s": ""
+     }
     },
     {
      "zellen": [
@@ -74,7 +79,12 @@
      "unter": "",
      "bmm": 0,
      "loesung": "",
-     "typ": "bild"
+     "typ": "bild",
+     "bq": {
+      "a": "buch",
+      "t": "Gretler 2023",
+      "s": "122–123, 124–125"
+     }
     },
     {
      "anw": "Wer sind D und E? Woran erkennst du das?",

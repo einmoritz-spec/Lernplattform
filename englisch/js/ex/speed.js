@@ -99,6 +99,7 @@ export function speed(set0, ctx){
     clearInterval(st.timer);
     const rec = store.setBest(key, st.ok);
     store.addBlitzRun(key, { ok: st.ok, bad: st.bad, streak: st.maxStreak || 0, parts: TAGS.length > 1 && on.length < TAGS.length ? on.map(short) : null });
+    card.melden.runde({ n: st.ok + st.bad, ok: st.ok, falsch: st.wrong.map(w => ({ q: w.q, e: w.given, r: w.sol })) });
     if(st.ok + st.bad > 0) store.markDone(key);   // gespielt – zählt im Lernpfad
     const res = { ok: st.ok, bad: st.bad, rec, streak: st.maxStreak || 0, ...collect(st.wrong) };
     st = null; t0 = Date.now(); idle(res);

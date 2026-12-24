@@ -1,9 +1,11 @@
 /* Stundenplanung · „Vorher erledigen“ und „Karten und Texte“
    p.vorher = [{ id, t, tage, ok }]           Vorbereitung mit Vorlauf (0 = am selben Tag); die Woche erinnert rechtzeitig daran
-   p.karten = [{ id, name, art, gr, stufe, saetze, liste: [{ v, r, bild, n }], text }]
+   p.karten = [{ id, name, art, gr, stufe, saetze, liste: [{ v, r, bild, bq, n }], text }]
      art „karten“: Vorderseite v, Rückseite r, n = wie oft diese Karte im Satz liegt (sonst 1);
      bild = App-Bild („bilder/…“), Bildzeichen („zeichen:schauen“), Punktbild („punkte:7“), Zeigeruhr („uhr:7“, „uhr:7:30“), leeres Feld zum Malen oder Einkleben („malen“) oder eigenes Bild („data:image/…“); gr = streifen | klein | mittel | gross
      art „text“: Vorlesetext, Reim, Tafelbild …; stufe „“ | basis | erw; saetze = wie oft die Karten gedruckt werden
+   bq = Quelle eines eigenen Bilds (Aufbau: plan/BILDQUELLEN.md); fehlt sie, zeigt das Fenster „Quelle fehlt“
+   quelleAus = true: Bildquellen nicht auf die Karten drucken (fehlt es, stehen sie klein am unteren Kartenrand)
    Im Verlauf liegen Karten als Material { typ: "karten", ref: id, name }. */
 window.PlanKarten = (() => {
   const L = () => window.PL;
@@ -96,11 +98,40 @@ window.PlanKarten = (() => {
   }
 
   /* ---------- Drucken: A4 hoch, Schneidelinien, Rückseiten gespiegelt ---------- */
+  const appBild = b => /^bilder\//.test(b || ""), eigenesFoto = b => /^data:image\/(?!svg)/.test(b || "");
+  const mitQuelle = x => appBild(x.bild) || eigenesFoto(x.bild), ohneQuelle = l => l.filter(k => !k.quelleAus).flatMap(k => (k.liste || []).filter(x => eigenesFoto(x.bild) && !x.bq));
+  /* „Woher ist das Bild?“ aus dem Arbeitsblatt-Editor. Das Fenster braucht AB.bq; ist der Editor nicht geladen, gibt es AB nur,
+     solange gefragt wird, sonst hielte der Rest der App den Editor für geladen. */
+  const skript = src => new Promise((ok, nein) => { const e = document.createElement("script"); e.src = src; e.onload = ok; e.onerror = () => nein(new Error(src)); document.head.append(e); });
+  let leihAB = null;
+  async function nachQuelle(x) {
+    const leihen = !window.AB; if (leihen) window.AB = leihAB ||= {};
+    try {
+      if (!window.AB.bq) await skript("js/blatt/bildquellen.js"); if (!window.ABQuelle) await skript("js/blatt/quelle-fragen.js");
+      const q = await window.ABQuelle.frage({ src: x.bild, q: x.bq || null, aendern: !!x.bq });
+      if (q) x.bq = q; else if (q === null) delete x.bq;   // undefined: ohne Angabe geschlossen, alles bleibt
+      return q;
+    } catch { window.PlanKlassen?.hinweis("Die Quelle ließ sich gerade nicht abfragen"); return undefined; }
+    finally { if (leihen && window.AB === leihAB) delete window.AB; }
+  }
+  /* Vor dem Drucken an fehlende Quellen erinnern. true = drucken */
+  async function quellenPruefen(l, aendern) {
+    const f = ohneQuelle(l); if (!f.length || !aendern) return true;
+    try { if (!window.ABFrage) await skript("js/blatt/frage.js"); } catch { return true; }
+    const w = await window.ABFrage.frage({ titel: f.length === 1 ? "Bei einem Bild fehlt die Quelle" : `Bei ${f.length} Bildern fehlt die Quelle`, text: "Du kannst sie jetzt eintragen oder ohne Angabe weitermachen.", ja: "Trotzdem drucken", nein: "Eintragen" });
+    if (w === false) for (const x of f) { if (!await nachQuelle(x)) break; aendern(); }
+    return w === true || w === false && !ohneQuelle(l).length;
+  }
+  /* Bildquellen (plan/BILDQUELLEN.md): Die Skripte laufen nur im Druckfenster, der Arbeitsblatt-Editor lädt seine eigenen */
+  function quellenZeigen(w) {
+    const bq = w.AB?.bq; if (!bq) return;
+    for (const f of w.document.querySelectorAll("[data-quelle], [data-bq]")) { const t = bq.text(f.dataset.bq ? JSON.parse(f.dataset.bq) : bq.appQuelle(f.dataset.quelle)); if (t) { const s = w.document.createElement("small"); s.className = "pk-quelle"; s.textContent = "Bild: " + t; f.append(s); } }
+  }
   function seitenHtml(k) {
     const { esc } = L();
     if (k.art === "text") return `<section class="pk-text"><h1>${esc(k.name)}</h1><div>${esc(k.text || "").replace(/\n/g, "<br>")}</div></section>`;
     const [, sp, ze] = GR[k.gr] || GR.mittel, je = sp * ze, l = Array.from({ length: Math.max(1, k.saetze || 1) }, () => k.liste.filter(x => x.v || x.bild || x.r).flatMap(x => Array(Math.max(1, +x.n || 1)).fill(x))).flat(), aus = [], ruecken = hatRueck(k), fs = { v: schrift(k, "v").g, r: schrift(k, "r").g };
-    const feld = (x, seite) => `<div class="pk-f">${x ? (seite === "r" ? `<span>${esc(x.r || "")}</span>` : `${x.bild ? `<figure>${bildHtml(x.bild)}</figure>` : ""}${x.v ? `<span>${esc(x.v)}</span>` : ""}`) : ""}</div>`;
+    const feld = (x, seite) => `<div class="pk-f"${x && seite === "v" && !k.quelleAus ? appBild(x.bild) ? ` data-quelle="${esc(x.bild)}"` : x.bq && eigenesFoto(x.bild) ? ` data-bq="${esc(JSON.stringify(x.bq))}"` : "" : ""}>${x ? (seite === "r" ? `<span>${esc(x.r || "")}</span>` : `${x.bild ? `<figure>${bildHtml(x.bild)}</figure>` : ""}${x.v ? `<span>${esc(x.v)}</span>` : ""}`) : ""}</div>`;
     for (let i = 0; i < l.length; i += je) {
       const teil = l.slice(i, i + je); while (teil.length % sp) teil.push(null);
       const blatt = (t, seite) => `<section class="pk-seite pk-${k.gr || "mittel"}" style="--pk-fs:${fs[seite]}pt">${t.map(x => feld(x, seite)).join("")}</section>`;
@@ -112,8 +143,8 @@ window.PlanKarten = (() => {
   function drucken(l) {
     const { esc } = L(); document.querySelectorAll("#pkDruck").forEach(x => x.remove());
     const f = document.createElement("iframe"); f.id = "pkDruck"; f.setAttribute("aria-hidden", "true"); f.style.cssText = "position:fixed;width:0;height:0;border:0;right:0;bottom:0;visibility:hidden";
-    f.srcdoc = `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><base href="${esc(new URL(".", location.href).href)}"><title>${esc(l.length === 1 ? l[0].name : "Karten und Texte")}</title><link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/planung-karten.css"></head><body class="pk-druck">${l.map(seitenHtml).join("")}</body></html>`;
-    f.onload = async () => { const w = f.contentWindow, d = f.contentDocument; try { await d.fonts.ready; await Promise.all([...d.images].map(i => i.decode().catch(() => { }))); } catch { } w.addEventListener("afterprint", () => setTimeout(() => f.remove(), 500)); w.focus(); w.print(); };
+    f.srcdoc = `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><base href="${esc(new URL(".", location.href).href)}"><title>${esc(l.length === 1 ? l[0].name : "Karten und Texte")}</title><link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/planung-karten.css"></head><body class="pk-druck">${l.map(seitenHtml).join("")}${l.some(k => !k.quelleAus && (k.liste || []).some(mitQuelle)) ? `<script src="js/blatt/bildquellen-daten.js"><\/script><script src="js/blatt/bildquellen.js"><\/script>` : ""}</body></html>`;
+    f.onload = async () => { const w = f.contentWindow, d = f.contentDocument; try { quellenZeigen(w); } catch { } try { await d.fonts.ready; await Promise.all([...d.images].map(i => i.decode().catch(() => { }))); } catch { } w.addEventListener("afterprint", () => setTimeout(() => f.remove(), 500)); w.focus(); w.print(); };
     document.body.append(f);
   }
 
@@ -124,11 +155,11 @@ window.PlanKarten = (() => {
     const hg = document.createElement("div"); hg.className = "pl-abb-hg pk-hg"; document.body.append(hg);
     const seg = (feld, l) => `<div class="pl-seg" data-feld="${feld}">${l.map(([v, n]) => `<button data-v="${v}" class="${String(k[feld] || "") === v ? "an" : ""}">${n}</button>`).join("")}</div>`;
     const karte = (x, i) => `<div class="pk-k" data-i="${i}">${nur ? (x.bild ? `<span class="pk-b">${bildHtml(x.bild)}</span>` : "") : `<button class="pk-b ${x.bild ? "" : "leer"}" data-bild aria-label="Bild wählen">${x.bild ? bildHtml(x.bild) : `${IC.plus}Bild`}</button>`}
-        ${nur ? `<p>${esc(x.v)}</p>${x.r ? `<p class="pk-r"><small>Rückseite</small>${esc(x.r)}</p>` : ""}` : `<textarea data-f="v" rows="2" placeholder="Vorderseite" aria-label="Vorderseite">${esc(x.v)}</textarea><textarea data-f="r" rows="1" placeholder="Rückseite" aria-label="Rückseite">${esc(x.r)}</textarea><button class="pk-weg" data-weg aria-label="Karte entfernen">${IC.weg}</button><button class="pk-n" data-n aria-label="Anzahl im Satz" data-tip="So oft liegt die Karte im Satz">${Math.max(1, +x.n || 1)}×</button>`}${nur && x.n > 1 ? `<span class="pk-n">${+x.n}×</span>` : ""}</div>`;
+        ${nur ? `<p>${esc(x.v)}</p>${x.r ? `<p class="pk-r"><small>Rückseite</small>${esc(x.r)}</p>` : ""}` : `${eigenesFoto(x.bild) ? `<button class="pk-q${x.bq || k.quelleAus ? "" : " fehlt"}" data-q>${x.bq ? "Quelle ändern" : "Quelle fehlt"}</button>` : ""}<textarea data-f="v" rows="2" placeholder="Vorderseite" aria-label="Vorderseite">${esc(x.v)}</textarea><textarea data-f="r" rows="1" placeholder="Rückseite" aria-label="Rückseite">${esc(x.r)}</textarea><button class="pk-weg" data-weg aria-label="Karte entfernen">${IC.weg}</button><button class="pk-n" data-n aria-label="Anzahl im Satz" data-tip="So oft liegt die Karte im Satz">${Math.max(1, +x.n || 1)}×</button>`}${nur && x.n > 1 ? `<span class="pk-n">${+x.n}×</span>` : ""}</div>`;
     const zeichne = () => {
       hg.innerHTML = `<div class="pl-abb pk" role="dialog" aria-label="Karten und Texte"><div class="pl-abb-kopf">${nur ? `<b>${esc(k.name)}</b>` : `<input class="pk-name" value="${esc(k.name)}" placeholder="Name" aria-label="Name">`}<span style="flex:1"></span>
           <button class="pl-knopf" data-druck>${IC.druck}Drucken</button><button class="pl-abb-x" aria-label="Schließen">${IC.weg}</button></div>
-        ${nur || k.art === "text" ? "" : `<div class="pk-optionen">${seg("gr", Object.entries(GR).map(([v, g]) => [v, g[0]]))}${seg("stufe", Object.entries(STUFE))}<label class="pk-saetze">Sätze<input type="number" min="1" max="30" value="${k.saetze || 1}"></label></div>`}
+        ${nur || k.art === "text" ? "" : `<div class="pk-optionen">${seg("gr", Object.entries(GR).map(([v, g]) => [v, g[0]]))}${seg("stufe", Object.entries(STUFE))}<label class="pk-saetze">Sätze<input type="number" min="1" max="30" value="${k.saetze || 1}"></label>${k.liste.some(mitQuelle) ? `<label class="pk-saetze pk-qs"><input type="checkbox"${k.quelleAus ? "" : " checked"}>Quelle anzeigen</label>` : ""}</div>`}
         <div class="pl-abb-liste">${k.art === "text" ? (nur ? `<div class="pk-lang">${esc(k.text)}</div>` : `<textarea class="pk-lang" placeholder="Vorlesetext, Reim, Tafelbild …" aria-label="Text">${esc(k.text)}</textarea>`)
           : `<div class="pk-raster">${k.liste.map(karte).join("")}${nur ? "" : `<button class="pk-neu" data-neu>${IC.plus}Karte</button>`}</div>`}</div>
         ${nur ? "" : `<div class="pl-abb-fuss"><button class="pl-klein" data-loeschen>${IC.muell}Löschen</button><button class="pl-knopf haupt" data-fertig>Fertig</button></div>`}</div>`;
@@ -136,11 +167,12 @@ window.PlanKarten = (() => {
     };
     const hoehe = t => { t.style.height = "auto"; t.style.height = t.scrollHeight + 2 + "px"; };
     const zu = () => { hg.remove(); removeEventListener("keydown", taste, true); o.fertig?.(); };
-    const taste = e => { if (e.key !== "Escape" || $(".bb-fenster, .pl-pop")) return; e.stopPropagation(); e.preventDefault(); zu(); };
+    const taste = e => { if (e.key !== "Escape" || $(".bb-fenster, .pl-pop, .ab-qf, .ab-frage")) return; e.stopPropagation(); e.preventDefault(); zu(); };
     addEventListener("keydown", taste, true); hg.onpointerdown = e => { if (e.target === hg) zu(); };
     if (!nur) hg.oninput = e => {
       const t = e.target, i = t.closest("[data-i]")?.dataset.i;
       if (t.matches(".pk-name")) { k.name = t.value.trim(); o.name?.(k); } else if (t.matches(".pk-lang")) k.text = t.value;
+      else if (t.closest(".pk-qs")) { if (t.checked) delete k.quelleAus; else k.quelleAus = true; o.aendern(); zeichne(); $(".pk-qs input", hg)?.focus(); return; }
       else if (t.closest(".pk-saetze")) k.saetze = Math.max(1, Math.min(30, +t.value || 1));
       else if (t.dataset.f) { k.liste[i][t.dataset.f] = t.value; hoehe(t); } else return;
       o.aendern();
@@ -153,13 +185,14 @@ window.PlanKarten = (() => {
     hg.onclick = e => {
       const nimm = a => e.target.closest(`[${a}]`), i = +(e.target.closest("[data-i]")?.dataset.i ?? -1);
       if (nimm("data-fertig") || e.target.closest(".pl-abb-x")) { zu(); return; }
-      if (nimm("data-druck")) { drucken([k]); return; }
+      if (nimm("data-druck")) { quellenPruefen([k], nur ? null : () => { o.aendern(); zeichne(); }).then(ja => ja && drucken([k])); return; }
       if (nur) return;
       const v = nimm("data-v"); if (v && v.closest("[data-feld]")) { k[v.closest("[data-feld]").dataset.feld] = v.dataset.v; o.aendern(); $$("button", v.parentElement).forEach(x => x.classList.toggle("an", x === v)); return; }
       if (nimm("data-neu")) { k.liste.push({ v: "", r: "", bild: "" }); o.aendern(); zeichne(); $$('textarea[data-f="v"]', hg).at(-1)?.focus(); return; }
       if (nimm("data-weg")) { k.liste.splice(i, 1); o.aendern(); zeichne(); return; }
       if (nimm("data-loeschen")) { const b = nimm("data-loeschen"); if (!b.classList.contains("frage")) { b.classList.add("frage"); b.lastChild.nodeValue = "Wirklich löschen?"; return; } o.loeschen?.(k); zu(); return; }
       if (nimm("data-n")) { const x = k.liste[i]; L().pop(nimm("data-n"), `<div class="pl-pop-titel">So oft im Satz</div><div class="pk-zahlen">${[1, 2, 3, 4, 5, 6, 8, 10, 12, 20].map(n => `<button data-z="${n}" class="${(+x.n || 1) === n ? "an" : ""}">${n}</button>`).join("")}</div>`, pp => { pp.classList.add("pk-pop"); pp.onclick = ev => { const z = ev.target.closest("[data-z]"); if (!z) return; if (+z.dataset.z > 1) x.n = +z.dataset.z; else delete x.n; pp.remove(); o.aendern(); zeichne(); }; }); return; }
+      if (nimm("data-q")) { nachQuelle(k.liste[i]).then(q => { if (q !== undefined) { o.aendern(); zeichne(); } }); return; }
       if (nimm("data-bild")) bildWaehlen(nimm("data-bild"), k.liste[i], () => { o.aendern(); zeichne(); });
     };
     zeichne(); if (!nur && !k.name) $(".pk-name", hg)?.focus();
@@ -175,13 +208,13 @@ window.PlanKarten = (() => {
       <button class="pl-pop-eintrag" data-bb>${IC.buch}Bild aus der App</button><label class="pl-pop-eintrag" tabindex="0">${IC.plus}Eigenes Bild<input type="file" accept="image/*" hidden></label>
       <button class="pl-pop-eintrag" data-malen>${IC.karten || ""}Leeres Feld zum Malen</button><div class="pl-pop-eintrag pk-pz">Punkte<input type="number" min="1" max="100" value="${/^punkte:/.test(x.bild || "") ? x.bild.slice(7) : ""}" placeholder="7" aria-label="Anzahl der Punkte"></div><div class="pl-pop-eintrag pk-pz">Uhrzeit<input type="time" data-uhr value="${/^uhr:/.test(x.bild || "") ? x.bild.slice(4).split(":").map(y => y.padStart(2, "0")).concat("00").slice(0, 2).join(":") : ""}" aria-label="Uhrzeit"></div>${x.bild ? `<button class="pl-pop-eintrag leise" data-ohne>${IC.weg}Kein Bild</button>` : ""}`, pp => {
       pp.classList.add("pk-pop");
-      const zeit = pp.querySelector("[data-uhr]"); zeit.onchange = () => { if (!zeit.value) return; const [h, m] = zeit.value.split(":"); x.bild = `uhr:${+h}:${m}`; pp.remove(); fertig(); };
-      const zahl = pp.querySelector(".pk-pz input"); zahl.onchange = () => { const n = Math.max(1, Math.min(100, +zahl.value || 0)); if (!+zahl.value) return; x.bild = "punkte:" + n; pp.remove(); fertig(); };
-      pp.querySelector("input[type=file]").onchange = async e => { const d = e.target.files[0]; if (!d) return; try { x.bild = await verkleinern(d); pp.remove(); fertig(); } catch { window.PlanKlassen?.hinweis("Das Bild ließ sich nicht öffnen"); } };
+      const zeit = pp.querySelector("[data-uhr]"); zeit.onchange = () => { if (!zeit.value) return; const [h, m] = zeit.value.split(":"); delete x.bq; x.bild = `uhr:${+h}:${m}`; pp.remove(); fertig(); };
+      const zahl = pp.querySelector(".pk-pz input"); zahl.onchange = () => { const n = Math.max(1, Math.min(100, +zahl.value || 0)); if (!+zahl.value) return; delete x.bq; x.bild = "punkte:" + n; pp.remove(); fertig(); };
+      pp.querySelector("input[type=file]").onchange = async e => { const d = e.target.files[0]; if (!d) return; try { x.bild = await verkleinern(d); delete x.bq; pp.remove(); fertig(); if (await nachQuelle(x)) fertig(); } catch { window.PlanKlassen?.hinweis("Das Bild ließ sich nicht öffnen"); } };
       pp.onclick = e => {
-        if (e.target.closest("[data-malen]")) { x.bild = "malen"; pp.remove(); fertig(); return; }
-        const z = e.target.closest("[data-z]"); if (z) x.bild = "zeichen:" + z.dataset.z; else if (e.target.closest("[data-ohne]")) x.bild = "";
-        else if (e.target.closest("[data-bb]")) { pp.remove(); window.Bildbrowser.oeffnen({ waehlen: b => { x.bild = b.src; fertig(); } }); return; } else return;
+        if (e.target.closest("[data-malen]")) { delete x.bq; x.bild = "malen"; pp.remove(); fertig(); return; }
+        const z = e.target.closest("[data-z]"); if (z) { delete x.bq; x.bild = "zeichen:" + z.dataset.z; } else if (e.target.closest("[data-ohne]")) { delete x.bq; x.bild = ""; }
+        else if (e.target.closest("[data-bb]")) { pp.remove(); window.Bildbrowser.oeffnen({ waehlen: async b => { delete x.bq; if (b.bq) x.bq = b.bq; x.bild = b.src; fertig(); if (eigenesFoto(b.src) && !x.bq && await nachQuelle(x)) fertig(); } }); return; } else return;
         pp.remove(); fertig();
       };
     });
@@ -217,7 +250,7 @@ window.PlanKarten = (() => {
         pp.onclick = ev => { const b = ev.target.closest("[data-t]"); if (b) setze(b.dataset.t); }; pp.querySelector("input").onkeydown = ev => { if (ev.key === "Enter") setze(ev.target.value); };
       });
     };
-    kb.onclick = e => { const n = e.target.closest("[data-kneu]"); if (n) { const k = anlegen(p, n.dataset.kneu); aendern(); bearbeiten(p, k.id, aendern, voll); } else if (e.target.closest("#pkAlle")) drucken(p.karten); };
+    kb.onclick = e => { const n = e.target.closest("[data-kneu]"); if (n) { const k = anlegen(p, n.dataset.kneu); aendern(); bearbeiten(p, k.id, aendern, voll); } else if (e.target.closest("#pkAlle")) quellenPruefen(p.karten, aendern).then(ja => ja && drucken(p.karten)); };
     /* Kacheln und Material-Chips öffnen die Karten */
     el.querySelector(".pl-koerper").addEventListener("click", e => { const b = e.target.closest("[data-karten]"); if (b && !e.target.closest(".pl-chip-weg")) { e.preventDefault(); bearbeiten(p, b.dataset.karten, aendern, voll); } });
   }

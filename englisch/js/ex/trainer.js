@@ -176,6 +176,10 @@ export function trainer(def){
       if(t.type === 'blanks') note(ctx, 's', { sentence: t.sentence, blanks: t.blanks }, ok);
       if(t.type === 'type') note(ctx, 's', { sentence: `${t.question} ___`, blanks: [t.answers] }, ok);
       if(t.type === 'order') note(ctx, 's', { sentence: `${t.tokens.join(' / ')} → ___`, blanks: [[t.answer, ...(t.alts || [])].map(a => a + (t.end || ''))] }, ok);
+      const satz = l => l.join(' ');
+      card.melden.antwort({ ok, q: t.type === 'mc' ? `${t.lead ? t.lead + ' ' : ''}${t.question}` : t.type === 'order' ? t.lead || 'Wörter ordnen' : t.sentence || t.question,
+        e: t.type === 'mc' ? t.options[st.chosen] : t.type === 'order' ? satz(st.built.map(i => t.tokens[i])) : st.values.map(v => v.trim() || '–').join(' / '),
+        r: t.type === 'mc' ? t.options[t.correct] : t.type === 'order' ? t.answer + (t.end || '') : t.type === 'type' ? t.answers[0] : t.blanks.map(b => b[0]).join(' / ') });
       if(st.ok >= 15) card.done();
       card.result(st.ok, st.all, false);
       save(); drawTask(); stats();

@@ -7,6 +7,7 @@ import { store } from '../store.js';
 import { pageHead, setTotals, sidebarFor } from './common.js';
 import { attachCheck } from '../write/panel.js';
 import { notebook } from '../write/notebook.js';
+import { meldeText } from '../melden.js';
 
 let HILFEN = null;
 const hilfen = async () => HILFEN || (HILFEN = await load('schreiben/schreibhilfen.json'));
@@ -75,7 +76,7 @@ function itemCard(entry, data, it, i, H, ids){
       live();
       const allOk = checks.every(c => testCheck(c, ta.value));
       const errs = found.filter(f => !f.done && (f.cat === 'grammatik' || f.cat === 'rechtschreibung')).length;
-      if(allOk && !errs && wc(ta.value) >= 3){ if(!store.isDone(id)) toast('Stark – Aufgabe geschafft!'); store.markDone(id); done(); }
+      if(allOk && !errs && wc(ta.value) >= 3){ if(!store.isDone(id)){ toast('Stark – Aufgabe geschafft!'); meldeText(entry); } store.markDone(id); done(); }
       else if(!allOk) toast('Schau noch auf die Punkte in der Liste.');
     }
   });
@@ -172,7 +173,7 @@ function stepsView(entry, main, data, H){
     onCheck(found){
       const allOk = data.checks.every(c => testCheck(c, text.value));
       const errs = found.filter(f => !f.done && (f.cat === 'grammatik' || f.cat === 'rechtschreibung')).length;
-      if(allOk && errs <= 1){ if(!store.isDone(id)) toast('Text geschafft – super!'); store.markDone(id); }
+      if(allOk && errs <= 1){ if(!store.isDone(id)){ toast('Text geschafft – super!'); meldeText(entry); } store.markDone(id); }
       else if(!allOk) toast('Schau noch auf die Punkte in der Liste.');
     }
   });

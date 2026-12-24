@@ -16,6 +16,7 @@ import { examView } from './views/exam.js';
 import { dailyView } from './views/daily.js';
 import { wordListView, flashcardsView, statsView, mistakesView, vocabTestView, verbFormsView, learnPathView } from './views/tools.js';
 import { errorBox, pageHead } from './views/common.js';
+import { verbindeMelden } from './melden.js';
 import { writingView } from './views/writing.js';
 import { notebookView, notebookEntryView, correctionView, feedbackView } from './views/notebook.js';
 import { el, esc, toast, tts } from './util.js';
@@ -208,6 +209,7 @@ window.addEventListener('progress', () => {
   try {
     await initI18n();
     await init();
+    verbindeMelden();
     initShell();
     await initDictionary().catch(() => {});
     window.addEventListener('hashchange', () => { tts.stop(); route(); });

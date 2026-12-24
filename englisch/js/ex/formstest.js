@@ -17,7 +17,7 @@ export function formsTest(words, opts = {}){
   const zuFrueh = () => Date.now() - t0 < 350;
 
   function start(list){
-    queue = shuffle(list).map(w => ({ w, tries: 0 })); firstTry = 0; wrong = []; total = queue.length;
+    queue = shuffle(list).map(w => ({ w, tries: 0 })); firstTry = 0; wrong = []; total = queue.length; card.melden.neu();
     card.body.innerHTML = `<div class="vt-top"><span></span><span class="vt-count"></span></div>
       <div class="fm-q"></div>
       <div class="fm-row">
@@ -44,6 +44,7 @@ export function formsTest(words, opts = {}){
     t0 = Date.now();
     const res = ins.map(i => { const ok = same(i.value, alts(cur.w.forms[i.dataset.f])); i.classList.add(ok ? 'ok' : 'bad'); i.readOnly = true; return ok; });
     const ok = res.every(Boolean); answered = true;
+    if(cur.tries === 0) card.melden.antwort({ ok, q: `${cur.w.en} (${cur.w.de})`, e: ins.map(i => i.value.trim() || '–').join(' / '), r: `${cur.w.forms.past} / ${cur.w.forms.pp}` });
     if(ok){ if(cur.tries === 0) firstTry++; queue.shift(); }
     else { if(cur.tries === 0) wrong.push(cur.w); cur.tries++; queue.push(queue.shift()); }
     const f = cur.w.forms, line = `${esc(cur.w.en)} – <b>${esc(f.past)}</b> – <b>${esc(f.pp)}</b>`;

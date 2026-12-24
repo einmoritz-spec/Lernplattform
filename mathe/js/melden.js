@@ -3,18 +3,11 @@
 import { einlesen, tex } from './core/ausdruck.js';
 import { alleThemen } from './daten.js';
 import { standDaten } from './lernstand.js';
+import { uebungszeit } from '../../gemeinsam/uebungszeit.js';
 
 const X = 'mathe';
 const melde = (o) => window.LPMelden?.eintrag({ x: X, ...o });
 const neueId = () => `m${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`;
-
-// Übungszeit: nur, solange die Seite sichtbar ist und bedient wird (Pausen zählen höchstens zwei Minuten)
-let aktiv = 0, letzte = Date.now();
-const tick = () => { const n = Date.now(); if (document.visibilityState === 'visible') aktiv += Math.min(n - letzte, 12e4); letzte = n; };
-if (typeof document !== 'undefined') {
-  for (const e of ['pointerdown', 'keydown', 'scroll']) addEventListener(e, tick, { passive: true, capture: true });
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') letzte = Date.now(); else { const n = Date.now(); aktiv += Math.min(n - letzte, 12e4); letzte = n; } });
-}
 
 const FORMEL = /(\\\(.+?\\\))/s;
 export function klartext(html) {
@@ -45,13 +38,12 @@ const fehlerVon = (aufgabe, s, antwort) => ({ q: `${aufgabeText(aufgabe)} · ${k
 
 // Eine Aufgabe von Anfang bis Ende. merk: Stand einer angefangenen Aufgabe (i, z, d) nach dem Neuladen
 export function meldeLauf({ u, t, th, st, art = 'aufgabe' }, merk = null) {
-  tick();
-  const ab = aktiv - (+merk?.d || 0) * 1000, i = merk?.i || neueId(), z = merk?.z || Date.now(), fehler = [];
+  const ab = uebungszeit() - (+merk?.d || 0) * 1000, i = merk?.i || neueId(), z = merk?.z || Date.now(), fehler = [];
   let lauf = { i, z, d: 0 };
   return {
     fehler(aufgabe, s, antwort) { try { fehler.push(fehlerVon(aufgabe, s, antwort)); } catch { /* ohne Beispiel weiter */ } },
     protokoll(p, id = i) {
-      tick(); lauf = { i: id, z, d: Math.round((aktiv - ab) / 1000) };
+      lauf = { i: id, z, d: Math.round((uebungszeit() - ab) / 1000) };
       melde({ ...lauf, u, t: klartext(t), th: klartext(th), st, art, fertig: p.fertig, f: fehler, h: { tipps: p.tipps || 0, muster: !!p.muster, loesung: !!p.aufgedeckt } });
     },
     merk: () => lauf,

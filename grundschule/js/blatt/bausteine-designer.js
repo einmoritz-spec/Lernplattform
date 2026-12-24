@@ -368,7 +368,7 @@ function formatAktualisieren(b, f0) {
   const fmt = formatNormal(f0); delete fmt.aus;
   const keys = new Set(fmt.spalten.map(s0 => s0.k));
   b.fmt = fmt;
-  b.liste = (b.liste || []).map(it => Object.fromEntries(Object.entries(it).filter(([k]) => keys.has(k))));
+  b.liste = (b.liste || []).map(it => Object.fromEntries(Object.entries(it).filter(([k]) => k === "bq" || keys.has(k))));
   b.items?.forEach(it => delete it._o);
   return b;
 }
@@ -419,7 +419,7 @@ function fmtListeBinden(el, fmt, holen, aendern, o = {}) {
     if (b.dataset.ohne != null) return strukturell((l, ohne) => { const r = +b.dataset.ohne, k = ohne.indexOf(r); k < 0 ? ohne.push(r) : ohne.splice(k, 1); ohne.sort((a, c) => a - c); });
     if (b.dataset.weg != null) return strukturell((l, ohne) => { const r = +b.dataset.weg; l.splice(r, 1); const neu = ohne.filter(x => x !== r).map(x => x > r ? x - 1 : x); ohne.length = 0; ohne.push(...neu); });
     if (b.hasAttribute("data-neu")) return strukturell(l => l.push({}));
-    if (b.hasAttribute("data-bild") && o.galerie) o.galerie(res => { if (!res?.src) return; o.vorher?.(true); const { liste } = holen(), r = +b.dataset.r; (liste[r] ||= {})[b.dataset.sp] = res.src; aendern(true); });
+    if (b.hasAttribute("data-bild") && o.galerie) o.galerie(res => { if (!res?.src) return; o.vorher?.(true); const { liste } = holen(), r = +b.dataset.r, sp = b.dataset.sp, z = liste[r] ||= {}; z[sp] = res.src; z.bq = { ...(z.bq || {}) }; if (res.bq) z.bq[sp] = res.bq; else delete z.bq[sp]; if (!Object.keys(z.bq).length) delete z.bq; aendern(true); });
   });
   el.addEventListener("paste", e => {
     const t = e.clipboardData?.getData("text/plain") || "";

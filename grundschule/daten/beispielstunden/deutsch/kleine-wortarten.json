@@ -585,7 +585,8 @@
      "align": "mitte",
      "rahmen": false,
      "unter": "Bild: Duden – Basiswissen Grundschule Deutsch",
-     "typ": "bild"
+     "typ": "bild",
+     "herkunftAus": true
     },
     {
      "anw": "Wo ist jemand im Haus? Schreibe drei Sätze mit Wo, zum Beispiel: Der Hund sitzt neben …",
