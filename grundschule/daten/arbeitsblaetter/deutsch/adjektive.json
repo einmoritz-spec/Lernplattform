@@ -1,0 +1,108 @@
+{
+ "thema": "deutsch/adjektive",
+ "blaetter": [
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Schneeweiß und blitzschnell",
+   "kurz": "Aus „so … wie“ ein zusammengesetztes Adjektiv bilden, es passend einsetzen und seine Grenzen prüfen.",
+   "s": {
+    "titel": "Schneeweiß und blitzschnell",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Ein Nomen und ein Adjektiv ergeben ein neues Adjektiv. Man schreibt es **klein**:\nso weiß wie Schnee = **schneeweiß**",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Mache aus jedem Vergleich ein Wort.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Vergleich",
+       "ein Wort"
+      ],
+      [
+       "so weiß wie Schnee",
+       "schneeweiß"
+      ],
+      [
+       "so schnell wie ein Blitz",
+       "[blitzschnell]"
+      ],
+      [
+       "so glatt wie ein Spiegel",
+       "[spiegelglatt]"
+      ],
+      [
+       "so leicht wie eine Feder",
+       "[federleicht]"
+      ],
+      [
+       "so süß wie Zucker",
+       "[zuckersüß]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Setze deine Wörter aus ① passend ein. Achte auf die Endung.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Der [blitzschnelle] Hase ist schon weg.\nAuf dem [spiegelglatten] Eis rutscht Ida aus.\nMein neuer Rucksack ist [federleicht].\nOma schenkt mir eine [zuckersüße] Birne.",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      3,
+      0,
+      1,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Jan sagt: „Mein Hemd ist am schneeweißesten.“ Warum passt das nicht?\nUnd: Ist eine **kinderleichte** Aufgabe so leicht wie ein Kind? Erkläre.",
+     "loesung": "Schneeweiß heißt schon so weiß wie Schnee, das steigert man nicht. Kinderleicht heißt: so leicht, dass sogar Kinder es können.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

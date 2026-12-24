@@ -1,0 +1,173 @@
+{
+ "thema": "deutsch/realistische-kinderliteratur",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Kann das wirklich sein?",
+   "kurz": "Unterscheiden, was wirklich passieren kann, und für Ungewöhnliches eine mögliche Erklärung finden.",
+   "s": {
+    "titel": "Kann das wirklich sein?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Kann das wirklich sein? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "ja",
+       "nein"
+      ],
+      [
+       "Tom verliert einen Zahn.",
+       "☒",
+       "☐"
+      ],
+      [
+       "Ein Hund liest ein Buch.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Oma fährt Rad.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Der Mond isst Suppe.",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 22, 22",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ein Satz kann nicht sein. Streiche ihn durch.",
+     "text": "Ali ist neu in der Klasse.\nEr kennt noch kein Kind.\n[Sein Stuhl sagt: „Hallo, Ali!“]\nMia fragt: „Spielst du mit?“\nAli freut sich sehr.",
+     "art": "streichen",
+     "liste": false,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "typ": "markieren",
+     "niveau": 2
+    },
+    {
+     "anw": "Ein Elefant läuft durch die Stadt. Wie kann das wirklich sein? Schreibe.",
+     "loesung": "Zum Beispiel: Er ist vom Zirkus.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "1",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Zwei sehen dasselbe",
+   "kurz": "Eine Geschichte aus zwei Blickwinkeln lesen: Wer weiß was, wer denkt was, und warum es zum Streit kommt.",
+   "s": {
+    "titel": "Warum rennt Aylin weg?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Finn und Aylin gehen immer zusammen nach Hause. Seit Montag ist das anders. Nach der letzten Stunde packt Aylin schnell ihre Sachen und rennt los. „Warte doch!“, ruft Finn. „Keine Zeit!“, ruft Aylin.\nAylins Mama arbeitet jetzt am Nachmittag. Darum muss Aylin ihren kleinen Bruder pünktlich von der Kita abholen. Ihr Bauch kribbelt, wenn sie auf die Uhr schaut.\nAm Mittwoch sieht Finn ihr nach. Er kickt einen Stein weg und ruft laut: „Dann gehe ich eben mit Ben!“ Aylin hört es. Sie bleibt kurz stehen. Dann rennt sie weiter.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Wer weiß das? Kreuze an, bei manchen Sätzen auch zweimal.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das ist so",
+       "Finn weiß es",
+       "Aylin weiß es"
+      ],
+      [
+       "Aylin rennt nach der Schule los.",
+       "☒",
+       "☒"
+      ],
+      [
+       "Mama arbeitet am Nachmittag.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Der Bruder wartet in der Kita.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Finn ruft: „Ich gehe mit Ben!“",
+       "☐[x]",
+       "☐[x]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 36, 36",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Was denkt Finn, als er den Stein wegkickt? Was denkt Aylin, als sie stehen bleibt? Schreibe beides auf.",
+     "loesung": "Finn: Aylin will nicht mehr mit mir gehen.\nAylin: Ist Finn jetzt sauer auf mich?",
+     "niveau": 2,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Finn sagt: „Aylin mag mich nicht mehr.“ Stimmt das? Begründe mit dem Text. Was kann Aylin ihm sagen?",
+     "loesung": "Nein. Sie muss ihren Bruder pünktlich abholen.\nSie kann sagen: Komm doch mit zur Kita!",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "thema": "deutsch/verben",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Ich spiele, du spielst",
+   "kurz": "Die Endung an die Person anpassen: verbinden, einsetzen und Fehler erklären.",
+   "s": {
+    "titel": "Ich spiele, du spielst",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Ein Verb ändert seine Endung:\nich spiel**e**, du spiel**st**, er spiel**t**, wir spiel**en**.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Verbinde, was zusammenpasst.",
+     "text": "ich = lache\ndu = rufst\ner = singt\nwir = hüpfen",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "typ": "zuordnen",
+     "niveau": 1
+    },
+    {
+     "anw": "Setze das Verb richtig ein.",
+     "text": "Ich (malen) [male] ein Haus.\nDu (bauen) [baust] einen Turm.\nTom (holen) [holt] den Ball.\nWir (turnen) [turnen] gern.",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      2,
+      1,
+      3,
+      0
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext",
+     "niveau": 2
+    },
+    {
+     "anw": "Ole schreibt: **Du lachen laut. Er kommst heute.**\nSchreibe richtig. Erkläre Ole: Was bestimmt die Endung?",
+     "loesung": "Du lachst laut.\nEr kommt heute.\nWer es tut: du, er, ich oder wir.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Perfekt: haben oder sein?",
+   "kurz": "Perfektformen untersuchen, die Regel für „sein“ finden und an neuen Verben prüfen.",
+   "s": {
+    "titel": "Perfekt: haben oder sein?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Das **Perfekt** hat zwei Teile: **haben** oder **sein** und eine Form wie **gemalt** oder **gelaufen**.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Kreise in jedem Satz die Form von **haben** oder **sein** ein. Trage das Verb in die passende Spalte ein.\n**Ich habe gemalt. Wir sind gelaufen. Er hat gelesen.\nSie ist gefallen. Du hast gelacht. Ich bin gerannt.**",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Perfekt mit haben",
+       "Perfekt mit sein"
+      ],
+      [
+       "malen",
+       "laufen"
+      ],
+      [
+       "[lesen]",
+       "[fallen]"
+      ],
+      [
+       "[lachen]",
+       "[rennen]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Setze die richtige Form von **haben** oder **sein** ein.",
+     "text": "Die Ente [ist] über den Teich geflogen.\nPaul [hat] einen Brief geschrieben.\nWir [sind] mit dem Zug gefahren.\nDer Frosch [ist] ins Wasser gehüpft.\nMira [hat] die Tür geöffnet.",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      3,
+      1,
+      2,
+      4,
+      0
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 5,
+     "typ": "lueckentext",
+     "niveau": 2
+    },
+    {
+     "anw": "Vergleiche die Verben in deiner Tabelle. Wann braucht man **sein**?\nSchreibe eine Regel und ein eigenes Beispiel.",
+     "loesung": "Sein braucht man oft, wenn sich jemand von einem Ort zum anderen bewegt. Zum Beispiel: Ich bin geschwommen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

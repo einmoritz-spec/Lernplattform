@@ -1,0 +1,264 @@
+{
+ "thema": "sachunterricht/mein-koerper",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Wie fühlt sich das Kind?",
+   "kurz": "Gesichter lesen, Gefühle malen und merken: Wer Stopp ruft, meint Stopp, auch wenn er dabei lacht.",
+   "s": {
+    "titel": "Ich sehe Gefühle",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Verbinde Gesicht und Wort.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgMzQ1JyB3aWR0aD0nODAwJyBoZWlnaHQ9JzM0NScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48Y2lyY2xlIGN4PScxNTAnIGN5PSc4NScgcj0nNzUnIGZpbGw9J3doaXRlJyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PScxMjMnIGN5PSc3Mycgcj0nOCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScxNzcnIGN5PSc3Mycgcj0nOCcgZmlsbD0nYmxhY2snLz48cGF0aCBkPSdNMTAyIDM3IEwxMzggNTcgTTE5OCAzNyBMMTYyIDU3IE0xMTYgMTI3IFExNTAgOTkgMTg0IDEyNycgc3Ryb2tlLXdpZHRoPSc3Jy8+PGNpcmNsZSBjeD0nMTUwJyBjeT0nMTg1JyByPSc4JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzQwMCcgY3k9Jzg1JyByPSc3NScgZmlsbD0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNScvPjxjaXJjbGUgY3g9JzM3MycgY3k9JzczJyByPSc4JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzQyNycgY3k9JzczJyByPSc4JyBmaWxsPSdibGFjaycvPjxwYXRoIGQ9J00zNjIgMTA1IFE0MDAgMTQ3IDQzOCAxMDUnIHN0cm9rZS13aWR0aD0nNicvPjxjaXJjbGUgY3g9JzQwMCcgY3k9JzE4NScgcj0nOCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2NTAnIGN5PSc4NScgcj0nNzUnIGZpbGw9J3doaXRlJyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PSc2MjMnIGN5PSc3Mycgcj0nOCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2NzcnIGN5PSc3Mycgcj0nOCcgZmlsbD0nYmxhY2snLz48cGF0aCBkPSdNNjA2IDU5IEw2MzQgNDMgTTY5NCA1OSBMNjY2IDQzIE02MTYgMTMwIFE2NTAgMTAyIDY4NCAxMzAnIHN0cm9rZS13aWR0aD0nNicvPjxwYXRoIGQ9J002MjAgODcgcS0xMCAxNiAwIDIwIHExMCAtNCAwIC0yMHonIGZpbGw9JyNiYmInIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzY1MCcgY3k9JzE4NScgcj0nOCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScxNTAnIGN5PScyNjgnIHI9JzgnIGZpbGw9J2JsYWNrJy8+PHRleHQgeD0nMTUwJyB5PSczMjUnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPmZyb2g8L3RleHQ+PGNpcmNsZSBjeD0nNDAwJyBjeT0nMjY4JyByPSc4JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzQwMCcgeT0nMzI1JyBmb250LXNpemU9JzQ0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz50cmF1cmlnPC90ZXh0PjxjaXJjbGUgY3g9JzY1MCcgY3k9JzI2OCcgcj0nOCcgZmlsbD0nYmxhY2snLz48dGV4dCB4PSc2NTAnIHk9JzMyNScgZm9udC1zaXplPSc0NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+d8O8dGVuZDwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.4313,
+     "breite": 72,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgMzQ1JyB3aWR0aD0nODAwJyBoZWlnaHQ9JzM0NScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48Y2lyY2xlIGN4PScxNTAnIGN5PSc4NScgcj0nNzUnIGZpbGw9J3doaXRlJyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PScxMjMnIGN5PSc3Mycgcj0nOCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScxNzcnIGN5PSc3Mycgcj0nOCcgZmlsbD0nYmxhY2snLz48cGF0aCBkPSdNMTAyIDM3IEwxMzggNTcgTTE5OCAzNyBMMTYyIDU3IE0xMTYgMTI3IFExNTAgOTkgMTg0IDEyNycgc3Ryb2tlLXdpZHRoPSc3Jy8+PGNpcmNsZSBjeD0nMTUwJyBjeT0nMTg1JyByPSc4JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzQwMCcgY3k9Jzg1JyByPSc3NScgZmlsbD0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNScvPjxjaXJjbGUgY3g9JzM3MycgY3k9JzczJyByPSc4JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzQyNycgY3k9JzczJyByPSc4JyBmaWxsPSdibGFjaycvPjxwYXRoIGQ9J00zNjIgMTA1IFE0MDAgMTQ3IDQzOCAxMDUnIHN0cm9rZS13aWR0aD0nNicvPjxjaXJjbGUgY3g9JzQwMCcgY3k9JzE4NScgcj0nOCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2NTAnIGN5PSc4NScgcj0nNzUnIGZpbGw9J3doaXRlJyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PSc2MjMnIGN5PSc3Mycgcj0nOCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2NzcnIGN5PSc3Mycgcj0nOCcgZmlsbD0nYmxhY2snLz48cGF0aCBkPSdNNjA2IDU5IEw2MzQgNDMgTTY5NCA1OSBMNjY2IDQzIE02MTYgMTMwIFE2NTAgMTAyIDY4NCAxMzAnIHN0cm9rZS13aWR0aD0nNicvPjxwYXRoIGQ9J002MjAgODcgcS0xMCAxNiAwIDIwIHExMCAtNCAwIC0yMHonIGZpbGw9JyNiYmInIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzY1MCcgY3k9JzE4NScgcj0nOCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScxNTAnIGN5PScyNjgnIHI9JzgnIGZpbGw9J2JsYWNrJy8+PHRleHQgeD0nMTUwJyB5PSczMjUnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPmZyb2g8L3RleHQ+PGNpcmNsZSBjeD0nNDAwJyBjeT0nMjY4JyByPSc4JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzQwMCcgeT0nMzI1JyBmb250LXNpemU9JzQ0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz50cmF1cmlnPC90ZXh0PjxjaXJjbGUgY3g9JzY1MCcgY3k9JzI2OCcgcj0nOCcgZmlsbD0nYmxhY2snLz48dGV4dCB4PSc2NTAnIHk9JzMyNScgZm9udC1zaXplPSc0NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+d8O8dGVuZDwvdGV4dD48cGF0aCBkPSdNMTUwIDE4NSBMNjUwIDI2OCBNNDAwIDE4NSBMMTUwIDI2OCBNNjUwIDE4NSBMNDAwIDI2OCcgc3Ryb2tlLXdpZHRoPSc1Jy8+PC9zdmc+",
+       "ratio": 0.4313
+      }
+     ]
+    },
+    {
+     "anw": "Wie fühlt sich Mika? Male.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgMjgyJyB3aWR0aD0nODAwJyBoZWlnaHQ9JzI4MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48dGV4dCB4PScyMDAnIHk9JzM2JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5FaW4gS2luZCBuaW1tdDwvdGV4dD48dGV4dCB4PScyMDAnIHk9JzgwJyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5NaWthIGRlbiBCYWxsIHdlZy48L3RleHQ+PGNpcmNsZSBjeD0nMjAwJyBjeT0nMTkwJyByPSc4MCcgZmlsbD0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNScvPjx0ZXh0IHg9JzYwMCcgeT0nMzYnIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPk1pa2EgZGFyZiB6dW08L3RleHQ+PHRleHQgeD0nNjAwJyB5PSc4MCcgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+S2luZGVyZ2VidXJ0c3RhZy48L3RleHQ+PGNpcmNsZSBjeD0nNjAwJyBjeT0nMTkwJyByPSc4MCcgZmlsbD0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNScvPjxwYXRoIGQ9J000MDAgMTAgVjI3NScgc3Ryb2tlPScjOTk5JyBzdHJva2UtZGFzaGFycmF5PScxMCAxMCcvPjwvc3ZnPg==",
+     "ratio": 0.3525,
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgMjgyJyB3aWR0aD0nODAwJyBoZWlnaHQ9JzI4MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48dGV4dCB4PScyMDAnIHk9JzM2JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5FaW4gS2luZCBuaW1tdDwvdGV4dD48dGV4dCB4PScyMDAnIHk9JzgwJyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5NaWthIGRlbiBCYWxsIHdlZy48L3RleHQ+PGNpcmNsZSBjeD0nMjAwJyBjeT0nMTkwJyByPSc4MCcgZmlsbD0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNScvPjxjaXJjbGUgY3g9JzE3MycgY3k9JzE3OCcgcj0nOCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyMjcnIGN5PScxNzgnIHI9JzgnIGZpbGw9J2JsYWNrJy8+PHBhdGggZD0nTTE1MiAxNDIgTDE4OCAxNjIgTTI0OCAxNDIgTDIxMiAxNjIgTTE2NiAyMzIgUTIwMCAyMDQgMjM0IDIzMicgc3Ryb2tlLXdpZHRoPSc3Jy8+PHRleHQgeD0nNjAwJyB5PSczNicgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+TWlrYSBkYXJmIHp1bTwvdGV4dD48dGV4dCB4PSc2MDAnIHk9JzgwJyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5LaW5kZXJnZWJ1cnRzdGFnLjwvdGV4dD48Y2lyY2xlIGN4PSc2MDAnIGN5PScxOTAnIHI9JzgwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPSc1Jy8+PGNpcmNsZSBjeD0nNTczJyBjeT0nMTc4JyByPSc4JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzYyNycgY3k9JzE3OCcgcj0nOCcgZmlsbD0nYmxhY2snLz48cGF0aCBkPSdNNTYyIDIxMCBRNjAwIDI1MiA2MzggMjEwJyBzdHJva2Utd2lkdGg9JzYnLz48cGF0aCBkPSdNNDAwIDEwIFYyNzUnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLWRhc2hhcnJheT0nMTAgMTAnLz48L3N2Zz4=",
+       "ratio": 0.3525
+      }
+     ]
+    },
+    {
+     "text": "Mia kitzelt Tom. Tom lacht. Er ruft: „Stopp!“",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Was macht Mia? Kreuze an.",
+     "text": "- Sie kitzelt weiter. Tom lacht ja.\n+ Sie hört auf. Tom hat Stopp gesagt.",
+     "nebeneinander": false,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl",
+     "niveau": 3
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Ja-Gefühl und Nein-Gefühl",
+   "kurz": "Entscheiden, welche Berührungen man mag, freundlich Nein sagen und erklären, warum ein Ja von gestern heute nicht gilt.",
+   "s": {
+    "titel": "Mein Körper, mein Nein",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Mein Körper gehört mir. Ich darf Ja oder Nein sagen. Du musst hier nichts Geheimes erzählen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Magst du das? Kreuze an. Jede Antwort ist richtig.",
+     "loesung": "Jedes Kind darf anders ankreuzen.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das passiert",
+       "Mag ich",
+       "Mag ich nicht"
+      ],
+      [
+       "Jemand kitzelt mich.",
+       "☐",
+       "☐"
+      ],
+      [
+       "Jemand umarmt mich.",
+       "☐",
+       "☐"
+      ],
+      [
+       "Jemand wuschelt in meinen Haaren.",
+       "☐",
+       "☐"
+      ],
+      [
+       "Wir klatschen ab.",
+       "☐",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "100, 30, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Tante Uli will dir einen Kuss geben. Du willst nicht. Was sagst du? Was magst du lieber?",
+     "loesung": "Zum Beispiel: Nein, bitte keinen Kuss. Wir können abklatschen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Gestern durfte Ben Ida umarmen. Heute will Ida nicht. Ben sagt: „Gestern durfte ich doch auch!“ Hat Ben recht? Erkläre.",
+     "loesung": "Nein. Ida darf jedes Mal neu entscheiden. Ihr Körper gehört ihr.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Hilfe holen und dranbleiben",
+   "kurz": "Petzen von Hilfe holen unterscheiden und planen, was man tut, wenn beim ersten Mal niemand richtig zuhört.",
+   "s": {
+    "titel": "Ich hole Hilfe und bleibe dran",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Beim Petzen will man, dass jemand Ärger bekommt. Beim Hilfeholen braucht ein Kind Schutz oder schafft etwas nicht allein. Hilfe holen ist kein Petzen. Du musst hier nichts Eigenes erzählen.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Petzen oder Hilfe holen? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das sagt ein Kind",
+       "Petzen",
+       "Hilfe holen"
+      ],
+      [
+       "„Ein großer Junge schubst Lea jeden Tag.“",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "„Ali hat über den Rand gemalt. Schimpf ihn!“",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "„Ich habe ein Geheimnis, das mir Angst macht.“",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "„Ida hat heimlich genascht. Schimpf mit ihr!“",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "112, 28, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mika will Papa etwas erzählen, das ihm Sorgen macht. Papa telefoniert und sagt: „Jetzt nicht.“ Was kann Mika tun? Schreibe zwei Ideen.",
+     "loesung": "Zum Beispiel: Später noch einmal zu Papa gehen. Es der Lehrerin erzählen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mika sagt: „Ich habe es schon einmal versucht. Dann hilft mir eben keiner.“ Schreibe Mika eine Antwort mit „weil“.",
+     "loesung": "Zum Beispiel: Frag weiter, weil du ein Recht auf Hilfe hast. Oft klappt es erst beim zweiten Mal.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Nummer gegen Kummer: **116 111**. Sie ist kostenlos. Du musst deinen Namen nicht sagen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    }
+   ]
+  }
+ ]
+}

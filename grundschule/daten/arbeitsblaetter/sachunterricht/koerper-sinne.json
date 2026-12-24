@@ -1,0 +1,86 @@
+{
+ "thema": "sachunterricht/koerper-sinne",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "So schütze ich Augen, Ohren und Haut",
+   "kurz": "Gefahr und Schutz verbinden, einen Sommertag planen und begründen, warum man auch Unsichtbares beachten muss.",
+   "s": {
+    "titel": "Schütze deine Sinne",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Verbinde: Was schützt dich?",
+     "text": "Augen in heller Sonne = Sonnenbrille tragen\nOhren bei lauter Musik = leiser stellen\nHaut in der Mittagshitze = in den Schatten gehen",
+     "reihe": [
+      2,
+      0,
+      1
+     ],
+     "typ": "zuordnen",
+     "niveau": 1
+    },
+    {
+     "anw": "Mia feiert im Sommer draußen. Die Sonne brennt, die Musik ist laut. Wie schützt sie sich?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Das macht Mia:"
+      ],
+      [
+       "Augen",
+       "[Sonnenbrille]"
+      ],
+      [
+       "Ohren",
+       "[weg von der Box]"
+      ],
+      [
+       "Haut",
+       "[Hut, Sonnencreme]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 15,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "35, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "titel": "UV-Strahlen",
+     "text": "Die Sonne sendet UV-Strahlen. Sie können Haut und Augen schaden. Wir haben keinen Sinn für sie.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Tom sagt: „Ich spüre keine UV-Strahlen. Also brauche ich keinen Schutz.“ Was antwortest du ihm?",
+     "loesung": "Die Strahlen schaden trotzdem. Du kannst sie nur nicht spüren.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

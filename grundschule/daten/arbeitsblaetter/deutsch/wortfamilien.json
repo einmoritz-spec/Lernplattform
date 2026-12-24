@@ -1,0 +1,218 @@
+{
+ "thema": "deutsch/wortfamilien",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "ä oder e? Frag die Wortfamilie",
+   "kurz": "Mit verwandten Wörtern begründen, wann man ä und äu schreibt.",
+   "s": {
+    "titel": "ä oder e? Frag die Wortfamilie",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "**ä** und **äu** kommen oft von **a** und **au**.\nSuche ein verwandtes Wort: die H**ä**nde, denn: die H**a**nd.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Verbinde die verwandten Wörter.",
+     "text": "der Bäcker = backen\nder Gärtner = der Garten\nder Räuber = rauben\ndas Häuschen = das Haus\nträumen = der Traum",
+     "reihe": [
+      3,
+      0,
+      4,
+      1,
+      2
+     ],
+     "typ": "zuordnen",
+     "niveau": 1
+    },
+    {
+     "anw": "Fehlt **ä** oder **e**? Suche ein verwandtes Wort mit **a**. Gibt es keins, mache einen Strich und schreibe **e**.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Lückenwort",
+       "verwandtes Wort",
+       "So ist es richtig."
+      ],
+      [
+       "die W_nde",
+       "die Wand",
+       "die Wände"
+      ],
+      [
+       "die K_lte",
+       "[kalt]",
+       "[die Kälte]"
+      ],
+      [
+       "das F_ld",
+       "[–]",
+       "[das Feld]"
+      ],
+      [
+       "er f_hrt",
+       "[fahren]",
+       "[er fährt]"
+      ],
+      [
+       "die N_chte",
+       "[die Nacht]",
+       "[die Nächte]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Warum schreibt man **Gebäude** mit **äu**, aber **Leute** mit **eu**? Erkläre mit der Wortfamilie.",
+     "loesung": "Gebäude: bauen, darum äu. Leute: kein Wort mit au.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Verwandt trotz anderem Selbstlaut",
+   "kurz": "Wortfamilien mit wechselndem Stammvokal ordnen, Nomen zu Verben bilden und Verwandtschaft prüfen.",
+   "s": {
+    "titel": "Verwandt trotz anderem Selbstlaut",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "In einer Wortfamilie kann sich der Stamm ändern:\n**fliegen**, der **Flug**, der **Flügel**",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Ordne die Wörter in die Familien:\n**die Sprache, der Zug, das Schloss, der Spruch, der Anzug, der Schlüssel,\ndas Gespräch, der Verschluss, der Aufzug**",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "sprechen",
+       "ziehen",
+       "schließen"
+      ],
+      [
+       "[die Sprache]",
+       "[der Zug]",
+       "[das Schloss]"
+      ],
+      [
+       "[der Spruch]",
+       "[der Anzug]",
+       "[der Schlüssel]"
+      ],
+      [
+       "[das Gespräch]",
+       "[der Aufzug]",
+       "[der Verschluss]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Bilde zu jedem Verb ein verwandtes Nomen ohne **-en**. Unterstreiche, was sich im Stamm ändert.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Verb",
+       "Nomen mit Artikel"
+      ],
+      [
+       "werfen",
+       "[der Wurf]"
+      ],
+      [
+       "springen",
+       "[der Sprung]"
+      ],
+      [
+       "beißen",
+       "[der Biss]"
+      ],
+      [
+       "fließen",
+       "[der Fluss]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Lea sagt: „**fliegen, die Fliege, der Flug** und **der Fluss** sind eine Familie, denn alle beginnen mit Fl.“\nHat sie recht? Erkläre, woran man eine Familie erkennt.",
+     "loesung": "Nein. Der Fluss gehört zu fließen. Verwandte Wörter haben etwas mit derselben Sache zu tun, nicht nur gleiche Buchstaben.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

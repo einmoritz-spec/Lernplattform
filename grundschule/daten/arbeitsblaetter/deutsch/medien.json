@@ -1,0 +1,160 @@
+{
+ "thema": "deutsch/medien",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Werbung oder Information?",
+   "kurz": "Werbung von Informationen unterscheiden, Lockwörter finden und eine Information zur Werbung umschreiben.",
+   "s": {
+    "titel": "Werbung oder Information?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Werbung will, dass du etwas **kaufst**. Eine Information will dir Bescheid sagen.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Text",
+       "Werbung",
+       "Information"
+      ],
+      [
+       "Neu! Knusperli, die beste Pause der Welt!",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Die Bücherei hat am Montag zu.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Nur heute: 2 Säfte zum Preis von 1!",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Der Bus fährt um 8 Uhr ab.",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 28, 34",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Kreuze an: Werbung oder Information?",
+     "niveau": 1
+    },
+    {
+     "anw": "Unterstreiche die Wörter, die dich zum Kaufen locken sollen.",
+     "text": "Der [tollste] Ball der Welt! Er ist rot und kostet 5 Euro. [Nur heute!] [Kauf ihn sofort!]",
+     "art": "unter",
+     "liste": false,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "niveau": 2,
+     "typ": "markieren"
+    },
+    {
+     "anw": "Mia schreibt: **Der Apfel ist rot. Er kommt aus dem Garten.** Mache daraus eine Werbung. Was hast du geändert?",
+     "loesung": "Zum Beispiel: Der knackigste Apfel der Welt! Hol ihn dir!\nGeändert: Ich lobe ihn und locke.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Die richtigen Suchwörter finden",
+   "kurz": "Gute Suchwörter auswählen und selbst bilden und erklären, warum ein einzelnes Wort in die Irre führen kann.",
+   "s": {
+    "titel": "Gute Suchwörter finden",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "So suchst du",
+     "text": "Tippe nur **wichtige Wörter** ein. Diese Wörter heißen **Suchwörter**.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Welche Suchwörter helfen am besten? Kreuze an.",
+     "text": "Was frisst ein Igel im Herbst?\n- Igel\n+ Igel Futter Herbst\n- Was frisst denn der Igel in unserem Garten?\nWie alt wird eine Schildkröte?\n+ Schildkröte Alter\n- Schildkröte\n- Ich möchte etwas über Schildkröten wissen",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "niveau": 1,
+     "typ": "auswahl"
+    },
+    {
+     "zellen": [
+      [
+       "Deine Frage",
+       "Deine Suchwörter"
+      ],
+      [
+       "Wie hoch kann ein Känguru springen?",
+       "[Känguru Sprung Höhe]"
+      ],
+      [
+       "Wer hat das Fahrrad erfunden?",
+       "[Fahrrad Erfinder]"
+      ],
+      [
+       "Wie macht man aus Äpfeln Saft?",
+       "[Apfelsaft selber machen]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "92, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Schreibe zu jeder Frage zwei oder drei Suchwörter auf.",
+     "niveau": 2
+    },
+    {
+     "anw": "Jonas sucht **Maus**, weil er wissen will, was eine Maus im Winter frisst. Er findet Computermäuse. Warum? Schreibe bessere Suchwörter.",
+     "loesung": "Das Wort Maus hat zwei Bedeutungen.\nBesser: Feldmaus Futter Winter",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

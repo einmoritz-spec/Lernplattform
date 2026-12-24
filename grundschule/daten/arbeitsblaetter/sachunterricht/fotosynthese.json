@@ -1,0 +1,103 @@
+{
+ "thema": "sachunterricht/fotosynthese",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Wie die Pflanze ihre Nahrung macht",
+   "kurz": "Was hinein- und hinausgeht beschriften, für vier Pflanzen entscheiden, ob sie Zucker machen, und die Nahrungskette zur Sonne verfolgen.",
+   "s": {
+    "titel": "Wie die Pflanze ihre Nahrung macht",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Grüne Blätter machen aus **Wasser** und **Kohlenstoffdioxid** mit **Licht** ihre Nahrung: **Zucker**. Dabei entsteht **Sauerstoff**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Schreibe zu jeder Nummer das richtige Wort aus dem Text.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDUgNTEwJyB3aWR0aD0nOTA1JyBoZWlnaHQ9JzUxMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxjaXJjbGUgY3g9Jzk1JyBjeT0nNzInIHI9JzQwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PGxpbmUgeDE9JzE0NScgeTE9JzcyJyB4Mj0nMTY1JyB5Mj0nNzInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPSc0NScgeTE9JzcyJyB4Mj0nMjUnIHkyPSc3Micgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PGxpbmUgeDE9Jzk1JyB5MT0nMTIyJyB4Mj0nOTUnIHkyPScxNDInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPSc5NScgeTE9JzIyJyB4Mj0nOTUnIHkyPScyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48bGluZSB4MT0nMTMwLjAnIHkxPScxMDcuMCcgeDI9JzE0NC4wJyB5Mj0nMTIxLjAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPSc2MC4wJyB5MT0nMTA3LjAnIHgyPSc0Ni4wJyB5Mj0nMTIxLjAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPScxMzAuMCcgeTE9JzM3LjAnIHgyPScxNDQuMCcgeTI9JzIzLjAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPSc2MC4wJyB5MT0nMzcuMCcgeDI9JzQ2LjAnIHkyPScyMy4wJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48cGF0aCBkPSdNNDUwIDQxMCBWMzAwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEwJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNNDUwIDMwNSBDMjUwIDMwMCAyNzAgMTMwIDQ1MCA5MCBDNjMwIDEzMCA2NTAgMzAwIDQ1MCAzMDUgWicgZmlsbD0nI2U0ZTRlNCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48bGluZSB4MT0nNDUwJyB5MT0nMzA1JyB4Mj0nNDUwJyB5Mj0nMjYyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48cGF0aCBkPSdNMjkwIDQxMCBINjEwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxwYXRoIGQ9J000NTAgNDEwIHY2NSBNNDUwIDQxOCBxLTU1IDE1IC04MCA1MCBNNDUwIDQyNSBxNTUgMTUgODAgNTAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PGxpbmUgeDE9JzE0MCcgeTE9JzcxJyB4Mj0nMTY2JyB5Mj0nNzEnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxwb2x5Z29uIHBvaW50cz0nMTY2LDcxIDE0Niw2MSAxNDYsODEnIGZpbGw9J2JsYWNrJy8+PGxpbmUgeDE9JzMwMCcgeTE9JzEwNCcgeDI9JzM2MCcgeTI9JzE0OCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PHBvbHlnb24gcG9pbnRzPSczNjAsMTQ4IDM1MCwxMjkgMzM4LDE0NCcgZmlsbD0nYmxhY2snLz48bGluZSB4MT0nNjE1JyB5MT0nMTQwJyB4Mj0nNTQ1JyB5Mj0nMTc1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48cG9seWdvbiBwb2ludHM9JzU0NSwxNzUgNTY3LDE3NSA1NTgsMTU4JyBmaWxsPSdibGFjaycvPjxsaW5lIHgxPSc1NDUnIHkxPScyNTAnIHgyPSc2MjUnIHkyPSczMDAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxwb2x5Z29uIHBvaW50cz0nNjI1LDMwMCA2MTMsMjgxIDYwMywyOTgnIGZpbGw9J2JsYWNrJy8+PGxpbmUgeDE9JzI5NScgeTE9JzQ2NScgeDI9JzQwMCcgeTI9JzQ1MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PHBvbHlnb24gcG9pbnRzPSc0MDAsNDUwIDM3OSw0NDMgMzgyLDQ2MicgZmlsbD0nYmxhY2snLz48cmVjdCB4PScxNzAnIHk9JzQwJyB3aWR0aD0nMjgwJyBoZWlnaHQ9JzYyJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxjaXJjbGUgY3g9JzE5NCcgY3k9JzcxJyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzE5NCcgeT0nODEnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nbm9ybWFsJz4xPC90ZXh0PjxyZWN0IHg9JzYxNScgeT0nODAnIHdpZHRoPScyODAnIGhlaWdodD0nNjInIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nNjM5JyBjeT0nMTExJyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzYzOScgeT0nMTIxJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J25vcm1hbCc+MjwvdGV4dD48cmVjdCB4PSc2MTUnIHk9JzMwMCcgd2lkdGg9JzI4MCcgaGVpZ2h0PSc2Micgcng9JzgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PSc2MzknIGN5PSczMzEnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nNjM5JyB5PSczNDEnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nbm9ybWFsJz4zPC90ZXh0PjxyZWN0IHg9JzEwJyB5PSc0MzUnIHdpZHRoPScyODAnIGhlaWdodD0nNjInIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMzQnIGN5PSc0NjYnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMzQnIHk9JzQ3NicgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdub3JtYWwnPjQ8L3RleHQ+PHJlY3QgeD0nMzYwJyB5PScxNzAnIHdpZHRoPScxODAnIGhlaWdodD0nNjInIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMzg0JyBjeT0nMjAxJyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzM4NCcgeT0nMjExJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J25vcm1hbCc+NTwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.5635,
+     "breite": 72,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDUgNTEwJyB3aWR0aD0nOTA1JyBoZWlnaHQ9JzUxMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxjaXJjbGUgY3g9Jzk1JyBjeT0nNzInIHI9JzQwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PGxpbmUgeDE9JzE0NScgeTE9JzcyJyB4Mj0nMTY1JyB5Mj0nNzInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPSc0NScgeTE9JzcyJyB4Mj0nMjUnIHkyPSc3Micgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PGxpbmUgeDE9Jzk1JyB5MT0nMTIyJyB4Mj0nOTUnIHkyPScxNDInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPSc5NScgeTE9JzIyJyB4Mj0nOTUnIHkyPScyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48bGluZSB4MT0nMTMwLjAnIHkxPScxMDcuMCcgeDI9JzE0NC4wJyB5Mj0nMTIxLjAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPSc2MC4wJyB5MT0nMTA3LjAnIHgyPSc0Ni4wJyB5Mj0nMTIxLjAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPScxMzAuMCcgeTE9JzM3LjAnIHgyPScxNDQuMCcgeTI9JzIzLjAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxsaW5lIHgxPSc2MC4wJyB5MT0nMzcuMCcgeDI9JzQ2LjAnIHkyPScyMy4wJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48cGF0aCBkPSdNNDUwIDQxMCBWMzAwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEwJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNNDUwIDMwNSBDMjUwIDMwMCAyNzAgMTMwIDQ1MCA5MCBDNjMwIDEzMCA2NTAgMzAwIDQ1MCAzMDUgWicgZmlsbD0nI2U0ZTRlNCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48bGluZSB4MT0nNDUwJyB5MT0nMzA1JyB4Mj0nNDUwJyB5Mj0nMjYyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48cGF0aCBkPSdNMjkwIDQxMCBINjEwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxwYXRoIGQ9J000NTAgNDEwIHY2NSBNNDUwIDQxOCBxLTU1IDE1IC04MCA1MCBNNDUwIDQyNSBxNTUgMTUgODAgNTAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PGxpbmUgeDE9JzE0MCcgeTE9JzcxJyB4Mj0nMTY2JyB5Mj0nNzEnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxwb2x5Z29uIHBvaW50cz0nMTY2LDcxIDE0Niw2MSAxNDYsODEnIGZpbGw9J2JsYWNrJy8+PGxpbmUgeDE9JzMwMCcgeTE9JzEwNCcgeDI9JzM2MCcgeTI9JzE0OCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PHBvbHlnb24gcG9pbnRzPSczNjAsMTQ4IDM1MCwxMjkgMzM4LDE0NCcgZmlsbD0nYmxhY2snLz48bGluZSB4MT0nNjE1JyB5MT0nMTQwJyB4Mj0nNTQ1JyB5Mj0nMTc1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgLz48cG9seWdvbiBwb2ludHM9JzU0NSwxNzUgNTY3LDE3NSA1NTgsMTU4JyBmaWxsPSdibGFjaycvPjxsaW5lIHgxPSc1NDUnIHkxPScyNTAnIHgyPSc2MjUnIHkyPSczMDAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyAvPjxwb2x5Z29uIHBvaW50cz0nNjI1LDMwMCA2MTMsMjgxIDYwMywyOTgnIGZpbGw9J2JsYWNrJy8+PGxpbmUgeDE9JzI5NScgeTE9JzQ2NScgeDI9JzQwMCcgeTI9JzQ1MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIC8+PHBvbHlnb24gcG9pbnRzPSc0MDAsNDUwIDM3OSw0NDMgMzgyLDQ2MicgZmlsbD0nYmxhY2snLz48cmVjdCB4PScxNzAnIHk9JzQwJyB3aWR0aD0nMjgwJyBoZWlnaHQ9JzYyJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxjaXJjbGUgY3g9JzE5NCcgY3k9JzcxJyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzE5NCcgeT0nODEnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nbm9ybWFsJz4xPC90ZXh0PjxyZWN0IHg9JzYxNScgeT0nODAnIHdpZHRoPScyODAnIGhlaWdodD0nNjInIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nNjM5JyBjeT0nMTExJyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzYzOScgeT0nMTIxJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J25vcm1hbCc+MjwvdGV4dD48cmVjdCB4PSc2MTUnIHk9JzMwMCcgd2lkdGg9JzI4MCcgaGVpZ2h0PSc2Micgcng9JzgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PSc2MzknIGN5PSczMzEnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nNjM5JyB5PSczNDEnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nbm9ybWFsJz4zPC90ZXh0PjxyZWN0IHg9JzEwJyB5PSc0MzUnIHdpZHRoPScyODAnIGhlaWdodD0nNjInIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMzQnIGN5PSc0NjYnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMzQnIHk9JzQ3NicgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdub3JtYWwnPjQ8L3RleHQ+PHJlY3QgeD0nMzYwJyB5PScxNzAnIHdpZHRoPScxODAnIGhlaWdodD0nNjInIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMzg0JyBjeT0nMjAxJyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzM4NCcgeT0nMjExJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J25vcm1hbCc+NTwvdGV4dD48dGV4dCB4PSczMzAnIHk9JzgxJyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5MaWNodDwvdGV4dD48dGV4dCB4PSc3NzUnIHk9JzEyMScgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+S29obGVuc3RvZmZkaW94aWQ8L3RleHQ+PHRleHQgeD0nNzc1JyB5PSczNDEnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPlNhdWVyc3RvZmY8L3RleHQ+PHRleHQgeD0nMTcwJyB5PSc0NzYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPldhc3NlcjwvdGV4dD48dGV4dCB4PSc0NzAnIHk9JzIxMScgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+WnVja2VyPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.5635
+      }
+     ]
+    },
+    {
+     "anw": "Kann diese grüne Pflanze jetzt Zucker machen? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Die Pflanze steht …",
+       "Zucker?"
+      ],
+      [
+       "am Fenster in der Sonne und ist gegossen.",
+       "☐[x] ja  ☐ nein"
+      ],
+      [
+       "gegossen in einem dunklen Schrank.",
+       "☐ ja  ☐[x] nein"
+      ],
+      [
+       "in der Sonne, aber der Boden ist völlig trocken. Sie ist verdorrt.",
+       "☐ ja  ☐[x] nein"
+      ],
+      [
+       "nachts im dunklen Garten im nassen Beet.",
+       "☐ ja  ☐[x] nein"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 40",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Der Fuchs frisst Mäuse, die Maus frisst Körner. Warum braucht auch der Fuchs das Sonnenlicht? Erkläre.",
+     "loesung": "Körner wachsen nur mit Licht. Ohne sie verhungert die Maus, dann auch der Fuchs.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

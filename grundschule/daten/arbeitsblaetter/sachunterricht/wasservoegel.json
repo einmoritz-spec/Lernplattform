@@ -1,0 +1,267 @@
+{
+ "thema": "sachunterricht/wasservoegel",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Welcher Fuß gehört zu wem?",
+   "kurz": "Füße von Stockente, Blässhuhn und Teichhuhn zuordnen, mit den Fingern paddeln und eine Behauptung prüfen.",
+   "s": {
+    "titel": "Welcher Fuß gehört zu wem?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "titel": "",
+     "text": "Die Stockente hat **Schwimmhäute** zwischen den Zehen.\nDas Blässhuhn hat **Schwimmlappen** an den Zehen.\nDas Teichhuhn hat lange Zehen **ohne** Schwimmhäute.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe unter jeden Fuß den richtigen Vogel.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMjY4JyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzI2OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00xMTEgMjYwIEwxMTMgMjA1IEwxMjcgMjA1IEwxMjkgMjYwIFonIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTEyMCAyMDggTDI1IDc1IFE2NSA4NSAxMjAgMzAgUTE3NSA4NSAyMTUgNzUgWicgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMTIwJyB5MT0nMjA1JyB4Mj0nMjUnIHkyPSc3NScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzEyMCcgeTE9JzIwNScgeDI9JzI1JyB5Mj0nNzUnIHN0cm9rZT0nI2JiYicgc3Ryb2tlLXdpZHRoPSc5JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMTIwJyB5MT0nMjA1JyB4Mj0nMTIwJyB5Mj0nMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMTYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScxMjAnIHkxPScyMDUnIHgyPScxMjAnIHkyPSczMCcgc3Ryb2tlPScjYmJiJyBzdHJva2Utd2lkdGg9JzknIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScxMjAnIHkxPScyMDUnIHgyPScyMTUnIHkyPSc3NScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzEyMCcgeTE9JzIwNScgeDI9JzIxNScgeTI9Jzc1JyBzdHJva2U9JyNiYmInIHN0cm9rZS13aWR0aD0nOScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nMTIwJyBjeT0nMjA2JyByPScxMycgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nMzAnIGN5PScyMzYnIHI9JzI0LjAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzMwJyB5PScyNDcuMicgZm9udC1zaXplPSczMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5BPC90ZXh0PjxwYXRoIGQ9J00zNTEgMjYwIEwzNTMgMjA1IEwzNjcgMjA1IEwzNjkgMjYwIFonIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nMzIxJyBjeT0nMTUyJyByPScyNycgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nOCcvPjxjaXJjbGUgY3g9JzI5NycgY3k9JzEyMCcgcj0nMjcnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzgnLz48Y2lyY2xlIGN4PScyNzUnIGN5PSc5MCcgcj0nMjEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzgnLz48Y2lyY2xlIGN4PSczNjAnIGN5PScxMzInIHI9JzI3JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc4Jy8+PGNpcmNsZSBjeD0nMzYwJyBjeT0nODYnIHI9JzI3JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc4Jy8+PGNpcmNsZSBjeD0nMzYwJyBjeT0nNDQnIHI9JzIxJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc4Jy8+PGNpcmNsZSBjeD0nMzk5JyBjeT0nMTUyJyByPScyNycgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nOCcvPjxjaXJjbGUgY3g9JzQyMycgY3k9JzEyMCcgcj0nMjcnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzgnLz48Y2lyY2xlIGN4PSc0NDUnIGN5PSc5MCcgcj0nMjEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzgnLz48Y2lyY2xlIGN4PSczMjEnIGN5PScxNTInIHI9JzI3JyBmaWxsPScjZGRkJy8+PGNpcmNsZSBjeD0nMjk3JyBjeT0nMTIwJyByPScyNycgZmlsbD0nI2RkZCcvPjxjaXJjbGUgY3g9JzI3NScgY3k9JzkwJyByPScyMScgZmlsbD0nI2RkZCcvPjxjaXJjbGUgY3g9JzM2MCcgY3k9JzEzMicgcj0nMjcnIGZpbGw9JyNkZGQnLz48Y2lyY2xlIGN4PSczNjAnIGN5PSc4Nicgcj0nMjcnIGZpbGw9JyNkZGQnLz48Y2lyY2xlIGN4PSczNjAnIGN5PSc0NCcgcj0nMjEnIGZpbGw9JyNkZGQnLz48Y2lyY2xlIGN4PSczOTknIGN5PScxNTInIHI9JzI3JyBmaWxsPScjZGRkJy8+PGNpcmNsZSBjeD0nNDIzJyBjeT0nMTIwJyByPScyNycgZmlsbD0nI2RkZCcvPjxjaXJjbGUgY3g9JzQ0NScgY3k9JzkwJyByPScyMScgZmlsbD0nI2RkZCcvPjxsaW5lIHgxPSczNjAnIHkxPScyMDUnIHgyPScyNjgnIHkyPSc4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzM2MCcgeTE9JzIwNScgeDI9JzI2OCcgeTI9JzgwJyBzdHJva2U9JyNiYmInIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzM2MCcgeTE9JzIwNScgeDI9JzM2MCcgeTI9JzMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzE0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMzYwJyB5MT0nMjA1JyB4Mj0nMzYwJyB5Mj0nMzAnIHN0cm9rZT0nI2JiYicgc3Ryb2tlLXdpZHRoPSc3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMzYwJyB5MT0nMjA1JyB4Mj0nNDUyJyB5Mj0nODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMTQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSczNjAnIHkxPScyMDUnIHgyPSc0NTInIHkyPSc4MCcgc3Ryb2tlPScjYmJiJyBzdHJva2Utd2lkdGg9JzcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzM2MCcgY3k9JzIwNicgcj0nMTMnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzI3MCcgY3k9JzIzNicgcj0nMjQuMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMjcwJyB5PScyNDcuMicgZm9udC1zaXplPSczMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5CPC90ZXh0PjxwYXRoIGQ9J001OTEgMjYwIEw1OTMgMjA1IEw2MDcgMjA1IEw2MDkgMjYwIFonIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzYwMCcgeTE9JzIwNScgeDI9JzUwMicgeTI9JzY1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzE1JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nNjAwJyB5MT0nMjA1JyB4Mj0nNTAyJyB5Mj0nNjUnIHN0cm9rZT0nI2JiYicgc3Ryb2tlLXdpZHRoPSc4JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nNjAwJyB5MT0nMjA1JyB4Mj0nNjAwJyB5Mj0nMTUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMTUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc2MDAnIHkxPScyMDUnIHgyPSc2MDAnIHkyPScxNScgc3Ryb2tlPScjYmJiJyBzdHJva2Utd2lkdGg9JzgnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc2MDAnIHkxPScyMDUnIHgyPSc2OTgnIHkyPSc2NScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzYwMCcgeTE9JzIwNScgeDI9JzY5OCcgeTI9JzY1JyBzdHJva2U9JyNiYmInIHN0cm9rZS13aWR0aD0nOCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nNjAwJyBjeT0nMjA2JyByPScxMycgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNTEwJyBjeT0nMjM2JyByPScyNC4wJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc1MTAnIHk9JzI0Ny4yJyBmb250LXNpemU9JzMyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPkM8L3RleHQ+PC9zdmc+",
+     "ratio": 0.3722,
+     "breite": 66,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "A",
+       "B",
+       "C"
+      ],
+      [
+       "[Stockente]",
+       "[Blässhuhn]",
+       "[Teichhuhn]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Paddle in einer Schüssel Wasser: Finger gespreizt, dann zusammen. Was schiebt mehr Wasser? Welcher Fuß ist auch so breit?",
+     "loesung": "Die Finger zusammen. Fuß A.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mia sagt: „Alle Wasservögel haben Schwimmhäute.“ Stimmt das? Erkläre.",
+     "loesung": "Nein. Das Teichhuhn hat keine.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Der Schnabel verrät das Futter",
+   "kurz": "Schnäbel von Löffelente, Graureiher und Brachvogel zuordnen, einen neuen Schnabel deuten und über das Ufer nachdenken.",
+   "s": {
+    "titel": "Der Schnabel verrät das Futter",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Löffelente:** breit wie ein Löffel, siebt das Wasser durch.\n**Graureiher:** spitz wie ein Dolch, packt Fische.\n**Brachvogel:** lang und nach unten gebogen, sucht im Schlamm.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Schreibe Vogel und Futter zu A, B und C: Fische, Würmer im Schlamm, kleine Tiere im Wasser.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAwIDE3NScgd2lkdGg9JzEwMDAnIGhlaWdodD0nMTc1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHBhdGggZD0nTTI4IDE0NSBRMjAgOTUgNDAgNzAnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNMTA1IDY0IEwxNjUgNzAgQzE4MCA2MiAyMjAgNjQgMjIyIDg0IEMyMjAgMTA0IDE4MCAxMDQgMTY1IDkyIEwxMDUgOTIgWicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nODAnIGN5PSc3MCcgcj0nMzYnIGZpbGw9JyNjY2MnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxjaXJjbGUgY3g9JzkwJyBjeT0nNjEnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMjUnIGN5PSczMCcgcj0nMjQuMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMjUnIHk9JzQxLjInIGZvbnQtc2l6ZT0nMzInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+QTwvdGV4dD48cGF0aCBkPSdNMjY4IDE0NSBRMjYwIDk1IDI4MCA3MCcgZmlsbD0nbm9uZScvPjxwYXRoIGQ9J00zNDUgNTYgTDQ4MCA3NiBMMzQ1IDkyIFonIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00zNTYgNzUgTDQ3OCA3NicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMzIwJyBjeT0nNzAnIHI9JzM2JyBmaWxsPScjY2NjJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48Y2lyY2xlIGN4PSczMzAnIGN5PSc2MScgcj0nNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyNjUnIGN5PSczMCcgcj0nMjQuMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMjY1JyB5PSc0MS4yJyBmb250LXNpemU9JzMyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPkI8L3RleHQ+PHBhdGggZD0nTTQ5MyAxNDUgUTQ4NSA5NSA1MDUgNzAnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNNTcwIDU4IEM2NDUgNTggNjkwIDkwIDcwMCAxNTUgQzY3NSAxMTAgNjQwIDg0IDU3MCA4NCBaJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc1NDUnIGN5PSc3MCcgcj0nMzYnIGZpbGw9JyNjY2MnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxjaXJjbGUgY3g9JzU1NScgY3k9JzYxJyByPSc2JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzQ5MCcgY3k9JzMwJyByPScyNC4wJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc0OTAnIHk9JzQxLjInIGZvbnQtc2l6ZT0nMzInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+QzwvdGV4dD48cGF0aCBkPSdNNzM4IDE0NSBRNzMwIDk1IDc1MCA3MCcgZmlsbD0nbm9uZScvPjxwYXRoIGQ9J004MTUgNTggTDk1NSA2OCBROTc1IDcyIDk2NiA5NCBMOTU4IDgwIEw4MTUgOTIgWicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTgzNSA4MCBMODQwIDcyIEw4NDYgODAgTDg1MSA3MiBMODU3IDgwIEw4NjIgNzIgTDg2OCA4MCBMODczIDcyIEw4NzkgODAgTDg4NCA3MiBMODkwIDgwIEw4OTUgNzIgTDkwMSA4MCBMOTA2IDcyIEw5MTIgODAgTDkxNyA3MiBMOTIzIDgwIEw5MjggNzIgTDkzNCA4MCBMOTM5IDcyIEw5NDUgODAgJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjxjaXJjbGUgY3g9Jzc5MCcgY3k9JzcwJyByPSczNicgZmlsbD0nI2NjYycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PGNpcmNsZSBjeD0nODAwJyBjeT0nNjEnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNzM1JyBjeT0nMzAnIHI9JzI0LjAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzczNScgeT0nNDEuMicgZm9udC1zaXplPSczMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5EPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.175,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "A",
+       "B",
+       "C"
+      ],
+      [
+       "Vogel",
+       "[Löffelente]",
+       "[Graureiher]",
+       "[Brachvogel]"
+      ],
+      [
+       "Futter",
+       "[kleine Tiere im Wasser]",
+       "[Fische]",
+       "[Würmer im Schlamm]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "22, 0, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Der Gänsesäger taucht. Sein Schnabel D hat Haken und Zacken. Was frisst er wohl? Begründe.",
+     "loesung": "Fische. Sie rutschen nicht weg.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Der Schlamm am Ufer wird mit Steinen zugedeckt. Welcher Vogel aus 1 hat nun ein Problem? Warum die anderen weniger?",
+     "loesung": "Der Brachvogel kommt nicht an die Würmer. Die anderen fressen im Wasser.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Warm und trocken im kalten Wasser",
+   "kurz": "Deckfedern und Daunen beschriften, mit Fett und Wasser forschen und erklären, warum kalte Entenfüße gut sind.",
+   "s": {
+    "titel": "Warm und trocken im kalten Wasser",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "So bleibt die Ente warm",
+     "text": "Außen halten **Deckfedern** das Wasser ab. Darunter wärmen weiche **Daunen** die **Haut**. Enten fetten ihre Federn selbst ein.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe zu den Zahlen: Daunen, Haut, Deckfedern.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA1MDAgMjU1JyB3aWR0aD0nNTAwJyBoZWlnaHQ9JzI1NScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00yMCAxOTUgUTIwMCAxODAgMzgwIDE5NSBMMzgwIDI1MCBMMjAgMjUwIFonIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nNDUnIGN5PScxNzInIHI9JzE3JyBmaWxsPScjNjY2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nNScvPjxjaXJjbGUgY3g9JzMxJyBjeT0nMTgwJyByPScxMicgZmlsbD0nIzY2Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PSc2MCcgY3k9JzE3OScgcj0nMTInIGZpbGw9JyM2NjYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPSc1Jy8+PGNpcmNsZSBjeD0nNDcnIGN5PScxNTgnIHI9JzExJyBmaWxsPScjNjY2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nNScvPjxjaXJjbGUgY3g9JzkxJyBjeT0nMTcyJyByPScxNycgZmlsbD0nIzY2Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PSc3NycgY3k9JzE4MCcgcj0nMTInIGZpbGw9JyM2NjYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPSc1Jy8+PGNpcmNsZSBjeD0nMTA2JyBjeT0nMTc5JyByPScxMicgZmlsbD0nIzY2Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PSc5MycgY3k9JzE1OCcgcj0nMTEnIGZpbGw9JyM2NjYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPSc1Jy8+PGNpcmNsZSBjeD0nMTM3JyBjeT0nMTcyJyByPScxNycgZmlsbD0nIzY2Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PScxMjMnIGN5PScxODAnIHI9JzEyJyBmaWxsPScjNjY2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nNScvPjxjaXJjbGUgY3g9JzE1MicgY3k9JzE3OScgcj0nMTInIGZpbGw9JyM2NjYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPSc1Jy8+PGNpcmNsZSBjeD0nMTM5JyBjeT0nMTU4JyByPScxMScgZmlsbD0nIzY2Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PScxODMnIGN5PScxNzInIHI9JzE3JyBmaWxsPScjNjY2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nNScvPjxjaXJjbGUgY3g9JzE2OScgY3k9JzE4MCcgcj0nMTInIGZpbGw9JyM2NjYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPSc1Jy8+PGNpcmNsZSBjeD0nMTk4JyBjeT0nMTc5JyByPScxMicgZmlsbD0nIzY2Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PScxODUnIGN5PScxNTgnIHI9JzExJyBmaWxsPScjNjY2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nNScvPjxjaXJjbGUgY3g9JzIyOScgY3k9JzE3Micgcj0nMTcnIGZpbGw9JyM2NjYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPSc1Jy8+PGNpcmNsZSBjeD0nMjE1JyBjeT0nMTgwJyByPScxMicgZmlsbD0nIzY2Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PScyNDQnIGN5PScxNzknIHI9JzEyJyBmaWxsPScjNjY2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nNScvPjxjaXJjbGUgY3g9JzIzMScgY3k9JzE1OCcgcj0nMTEnIGZpbGw9JyM2NjYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPSc1Jy8+PGNpcmNsZSBjeD0nMjc1JyBjeT0nMTcyJyByPScxNycgZmlsbD0nIzY2Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PScyNjEnIGN5PScxODAnIHI9JzEyJyBmaWxsPScjNjY2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nNScvPjxjaXJjbGUgY3g9JzI5MCcgY3k9JzE3OScgcj0nMTInIGZpbGw9JyM2NjYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPSc1Jy8+PGNpcmNsZSBjeD0nMjc3JyBjeT0nMTU4JyByPScxMScgZmlsbD0nIzY2Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PSczMjEnIGN5PScxNzInIHI9JzE3JyBmaWxsPScjNjY2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nNScvPjxjaXJjbGUgY3g9JzMwNycgY3k9JzE4MCcgcj0nMTInIGZpbGw9JyM2NjYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPSc1Jy8+PGNpcmNsZSBjeD0nMzM2JyBjeT0nMTc5JyByPScxMicgZmlsbD0nIzY2Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PSczMjMnIGN5PScxNTgnIHI9JzExJyBmaWxsPScjNjY2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nNScvPjxjaXJjbGUgY3g9JzM2NycgY3k9JzE3Micgcj0nMTcnIGZpbGw9JyM2NjYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPSc1Jy8+PGNpcmNsZSBjeD0nMzUzJyBjeT0nMTgwJyByPScxMicgZmlsbD0nIzY2Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PSczODInIGN5PScxNzknIHI9JzEyJyBmaWxsPScjNjY2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nNScvPjxjaXJjbGUgY3g9JzM2OScgY3k9JzE1OCcgcj0nMTEnIGZpbGw9JyM2NjYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPSc1Jy8+PGNpcmNsZSBjeD0nNDUnIGN5PScxNzInIHI9JzE3JyBmaWxsPSd3aGl0ZScvPjxjaXJjbGUgY3g9JzMxJyBjeT0nMTgwJyByPScxMicgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSc2MCcgY3k9JzE3OScgcj0nMTInIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nNDcnIGN5PScxNTgnIHI9JzExJyBmaWxsPSd3aGl0ZScvPjxjaXJjbGUgY3g9JzkxJyBjeT0nMTcyJyByPScxNycgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSc3NycgY3k9JzE4MCcgcj0nMTInIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMTA2JyBjeT0nMTc5JyByPScxMicgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSc5MycgY3k9JzE1OCcgcj0nMTEnIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMTM3JyBjeT0nMTcyJyByPScxNycgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PScxMjMnIGN5PScxODAnIHI9JzEyJyBmaWxsPSd3aGl0ZScvPjxjaXJjbGUgY3g9JzE1MicgY3k9JzE3OScgcj0nMTInIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMTM5JyBjeT0nMTU4JyByPScxMScgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PScxODMnIGN5PScxNzInIHI9JzE3JyBmaWxsPSd3aGl0ZScvPjxjaXJjbGUgY3g9JzE2OScgY3k9JzE4MCcgcj0nMTInIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMTk4JyBjeT0nMTc5JyByPScxMicgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PScxODUnIGN5PScxNTgnIHI9JzExJyBmaWxsPSd3aGl0ZScvPjxjaXJjbGUgY3g9JzIyOScgY3k9JzE3Micgcj0nMTcnIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMjE1JyBjeT0nMTgwJyByPScxMicgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PScyNDQnIGN5PScxNzknIHI9JzEyJyBmaWxsPSd3aGl0ZScvPjxjaXJjbGUgY3g9JzIzMScgY3k9JzE1OCcgcj0nMTEnIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMjc1JyBjeT0nMTcyJyByPScxNycgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PScyNjEnIGN5PScxODAnIHI9JzEyJyBmaWxsPSd3aGl0ZScvPjxjaXJjbGUgY3g9JzI5MCcgY3k9JzE3OScgcj0nMTInIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMjc3JyBjeT0nMTU4JyByPScxMScgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSczMjEnIGN5PScxNzInIHI9JzE3JyBmaWxsPSd3aGl0ZScvPjxjaXJjbGUgY3g9JzMwNycgY3k9JzE4MCcgcj0nMTInIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMzM2JyBjeT0nMTc5JyByPScxMicgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSczMjMnIGN5PScxNTgnIHI9JzExJyBmaWxsPSd3aGl0ZScvPjxjaXJjbGUgY3g9JzM2NycgY3k9JzE3Micgcj0nMTcnIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMzUzJyBjeT0nMTgwJyByPScxMicgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSczODInIGN5PScxNzknIHI9JzEyJyBmaWxsPSd3aGl0ZScvPjxjaXJjbGUgY3g9JzM2OScgY3k9JzE1OCcgcj0nMTEnIGZpbGw9J3doaXRlJy8+PGxpbmUgeDE9JzQ1JyB5MT0nMTkwJyB4Mj0nMjcnIHkyPScxNzYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzQ1JyB5MT0nMTkwJyB4Mj0nMzgnIHkyPScxNjgnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzQ1JyB5MT0nMTkwJyB4Mj0nNTInIHkyPScxNjgnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzQ1JyB5MT0nMTkwJyB4Mj0nNjMnIHkyPScxNzYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzkxJyB5MT0nMTkwJyB4Mj0nNzMnIHkyPScxNzYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzkxJyB5MT0nMTkwJyB4Mj0nODQnIHkyPScxNjgnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzkxJyB5MT0nMTkwJyB4Mj0nOTgnIHkyPScxNjgnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzkxJyB5MT0nMTkwJyB4Mj0nMTA5JyB5Mj0nMTc2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxMzcnIHkxPScxOTAnIHgyPScxMTknIHkyPScxNzYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzEzNycgeTE9JzE5MCcgeDI9JzEzMCcgeTI9JzE2OCcgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTM3JyB5MT0nMTkwJyB4Mj0nMTQ0JyB5Mj0nMTY4JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxMzcnIHkxPScxOTAnIHgyPScxNTUnIHkyPScxNzYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzE4MycgeTE9JzE5MCcgeDI9JzE2NScgeTI9JzE3Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTgzJyB5MT0nMTkwJyB4Mj0nMTc2JyB5Mj0nMTY4JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxODMnIHkxPScxOTAnIHgyPScxOTAnIHkyPScxNjgnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzE4MycgeTE9JzE5MCcgeDI9JzIwMScgeTI9JzE3Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMjI5JyB5MT0nMTkwJyB4Mj0nMjExJyB5Mj0nMTc2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScyMjknIHkxPScxOTAnIHgyPScyMjInIHkyPScxNjgnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzIyOScgeTE9JzE5MCcgeDI9JzIzNicgeTI9JzE2OCcgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMjI5JyB5MT0nMTkwJyB4Mj0nMjQ3JyB5Mj0nMTc2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScyNzUnIHkxPScxOTAnIHgyPScyNTcnIHkyPScxNzYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzI3NScgeTE9JzE5MCcgeDI9JzI2OCcgeTI9JzE2OCcgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMjc1JyB5MT0nMTkwJyB4Mj0nMjgyJyB5Mj0nMTY4JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScyNzUnIHkxPScxOTAnIHgyPScyOTMnIHkyPScxNzYnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzMyMScgeTE9JzE5MCcgeDI9JzMwMycgeTI9JzE3Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMzIxJyB5MT0nMTkwJyB4Mj0nMzE0JyB5Mj0nMTY4JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSczMjEnIHkxPScxOTAnIHgyPSczMjgnIHkyPScxNjgnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzMyMScgeTE9JzE5MCcgeDI9JzMzOScgeTI9JzE3Nicgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMzY3JyB5MT0nMTkwJyB4Mj0nMzQ5JyB5Mj0nMTc2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSczNjcnIHkxPScxOTAnIHgyPSczNjAnIHkyPScxNjgnIHN0cm9rZT0nIzY2Nicgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzM2NycgeTE9JzE5MCcgeDI9JzM3NCcgeTI9JzE2OCcgc3Ryb2tlPScjNjY2JyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMzY3JyB5MT0nMTkwJyB4Mj0nMzg1JyB5Mj0nMTc2JyBzdHJva2U9JyM2NjYnIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J00yNSAxMzggUTQ1IDg1IDEzNSAxMTggUTg1IDEyMiAyNSAxMzggWicgZmlsbD0nIzk5OScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNODAgMTM4IFExMDAgODUgMTkwIDExOCBRMTQwIDEyMiA4MCAxMzggWicgZmlsbD0nIzk5OScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMTM1IDEzOCBRMTU1IDg1IDI0NSAxMTggUTE5NSAxMjIgMTM1IDEzOCBaJyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00xOTAgMTM4IFEyMTAgODUgMzAwIDExOCBRMjUwIDEyMiAxOTAgMTM4IFonIGZpbGw9JyM5OTknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTI0NSAxMzggUTI2NSA4NSAzNTUgMTE4IFEzMDUgMTIyIDI0NSAxMzggWicgZmlsbD0nIzk5OScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMzAwIDEzOCBRMzIwIDg1IDQxMCAxMTggUTM2MCAxMjIgMzAwIDEzOCBaJyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00xNjUgMzMgUTE4MSA1NyAxNjUgNjMgUTE0OSA1NyAxNjUgMzMgWicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J00yNTAgMTggUTI2NiA0MiAyNTAgNDggUTIzNCA0MiAyNTAgMTggWicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J00zMzAgNDMgUTM0NiA2NyAzMzAgNzMgUTMxNCA2NyAzMzAgNDMgWicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSczODAnIHkxPScxMTAnIHgyPSc0NTAnIHkyPSc5NScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48bGluZSB4MT0nMzcwJyB5MT0nMTY1JyB4Mj0nNDUwJyB5Mj0nMTY1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjxsaW5lIHgxPSczNzAnIHkxPScyMjUnIHgyPSc0NTAnIHkyPScyMjUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PGNpcmNsZSBjeD0nNDcwJyBjeT0nOTUnIHI9JzIxLjAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzQ3MCcgeT0nMTA0LjgnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTwvdGV4dD48Y2lyY2xlIGN4PSc0NzAnIGN5PScxNjUnIHI9JzIxLjAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzQ3MCcgeT0nMTc0LjgnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MjwvdGV4dD48Y2lyY2xlIGN4PSc0NzAnIGN5PScyMjUnIHI9JzIxLjAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzQ3MCcgeT0nMjM0LjgnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MzwvdGV4dD48dGV4dCB4PScwJyB5PSc0NScgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjayc+V2Fzc2VyPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.51,
+     "breite": 48,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3"
+      ],
+      [
+       "[Deckfedern]",
+       "[Daunen]",
+       "[Haut]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Du brauchst: Papier, etwas Creme, Wasser. Creme die eine Hälfte ein. Tropfe auf beide Hälften. Was siehst du? Was heißt das für die Ente?",
+     "loesung": "Auf Creme bleibt der Tropfen rund. Fett hält die Ente trocken.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "titel": "Füße auf dem Eis",
+     "text": "Warmes Blut fließt zu den Füßen. Unterwegs gibt es seine Wärme an das Blut ab, das zurückfließt. So bleiben die Füße kalt.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Stell dir vor, die Füße wären so warm wie der Körper. Was würde auf dem Eis passieren? Nenne zwei Folgen.",
+     "loesung": "Das Eis schmilzt, die Füße frieren fest. Die Ente verliert viel Wärme.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

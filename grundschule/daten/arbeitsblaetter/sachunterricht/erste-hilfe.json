@@ -1,0 +1,207 @@
+{
+ "thema": "sachunterricht/erste-hilfe",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Wann rufe ich die 112?",
+   "kurz": "Die Notrufnummer auf dem Telefon finden und entscheiden, wann man sie ruft und was man dabei sagen muss.",
+   "s": {
+    "titel": "Hilfe mit der 112",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Male die Tasten für die 112 an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzNDAgNDQwJyB3aWR0aD0nMzQwJyBoZWlnaHQ9JzQ0MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cmVjdCB4PScyMCcgeT0nMTAnIHdpZHRoPSczMDAnIGhlaWdodD0nNDIwJyByeD0nMjYnIHN0cm9rZS13aWR0aD0nNScvPjxyZWN0IHg9JzUwJyB5PSczNScgd2lkdGg9JzI0MCcgaGVpZ2h0PSc3MCcgcng9JzgnIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nOTUnIGN5PScxNTAnIHI9JzMxJyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9Jzk1JyB5PScxNjUnIGZvbnQtc2l6ZT0nNDInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjE8L3RleHQ+PGNpcmNsZSBjeD0nMTcwJyBjeT0nMTUwJyByPSczMScgZmlsbD0nd2hpdGUnLz48dGV4dCB4PScxNzAnIHk9JzE2NScgZm9udC1zaXplPSc0MicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MjwvdGV4dD48Y2lyY2xlIGN4PScyNDUnIGN5PScxNTAnIHI9JzMxJyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9JzI0NScgeT0nMTY1JyBmb250LXNpemU9JzQyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4zPC90ZXh0PjxjaXJjbGUgY3g9Jzk1JyBjeT0nMjI1JyByPSczMScgZmlsbD0nd2hpdGUnLz48dGV4dCB4PSc5NScgeT0nMjQwJyBmb250LXNpemU9JzQyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz40PC90ZXh0PjxjaXJjbGUgY3g9JzE3MCcgY3k9JzIyNScgcj0nMzEnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nMTcwJyB5PScyNDAnIGZvbnQtc2l6ZT0nNDInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjU8L3RleHQ+PGNpcmNsZSBjeD0nMjQ1JyBjeT0nMjI1JyByPSczMScgZmlsbD0nd2hpdGUnLz48dGV4dCB4PScyNDUnIHk9JzI0MCcgZm9udC1zaXplPSc0MicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+NjwvdGV4dD48Y2lyY2xlIGN4PSc5NScgY3k9JzMwMCcgcj0nMzEnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nOTUnIHk9JzMxNScgZm9udC1zaXplPSc0MicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+NzwvdGV4dD48Y2lyY2xlIGN4PScxNzAnIGN5PSczMDAnIHI9JzMxJyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9JzE3MCcgeT0nMzE1JyBmb250LXNpemU9JzQyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz44PC90ZXh0PjxjaXJjbGUgY3g9JzI0NScgY3k9JzMwMCcgcj0nMzEnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nMjQ1JyB5PSczMTUnIGZvbnQtc2l6ZT0nNDInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjk8L3RleHQ+PGNpcmNsZSBjeD0nOTUnIGN5PSczNzUnIHI9JzMxJyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9Jzk1JyB5PSczOTAnIGZvbnQtc2l6ZT0nNDInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPio8L3RleHQ+PGNpcmNsZSBjeD0nMTcwJyBjeT0nMzc1JyByPSczMScgZmlsbD0nd2hpdGUnLz48dGV4dCB4PScxNzAnIHk9JzM5MCcgZm9udC1zaXplPSc0MicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MDwvdGV4dD48Y2lyY2xlIGN4PScyNDUnIGN5PSczNzUnIHI9JzMxJyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9JzI0NScgeT0nMzkwJyBmb250LXNpemU9JzQyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4jPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 1.2941,
+     "breite": 24,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzNDAgNDQwJyB3aWR0aD0nMzQwJyBoZWlnaHQ9JzQ0MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cmVjdCB4PScyMCcgeT0nMTAnIHdpZHRoPSczMDAnIGhlaWdodD0nNDIwJyByeD0nMjYnIHN0cm9rZS13aWR0aD0nNScvPjxyZWN0IHg9JzUwJyB5PSczNScgd2lkdGg9JzI0MCcgaGVpZ2h0PSc3MCcgcng9JzgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nMTcwJyB5PSc4OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J2JvbGQnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjEgMSAyPC90ZXh0PjxjaXJjbGUgY3g9Jzk1JyBjeT0nMTUwJyByPSczMScgZmlsbD0nI2FhYScvPjx0ZXh0IHg9Jzk1JyB5PScxNjUnIGZvbnQtc2l6ZT0nNDInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjE8L3RleHQ+PGNpcmNsZSBjeD0nMTcwJyBjeT0nMTUwJyByPSczMScgZmlsbD0nI2FhYScvPjx0ZXh0IHg9JzE3MCcgeT0nMTY1JyBmb250LXNpemU9JzQyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4yPC90ZXh0PjxjaXJjbGUgY3g9JzI0NScgY3k9JzE1MCcgcj0nMzEnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nMjQ1JyB5PScxNjUnIGZvbnQtc2l6ZT0nNDInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjM8L3RleHQ+PGNpcmNsZSBjeD0nOTUnIGN5PScyMjUnIHI9JzMxJyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9Jzk1JyB5PScyNDAnIGZvbnQtc2l6ZT0nNDInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjQ8L3RleHQ+PGNpcmNsZSBjeD0nMTcwJyBjeT0nMjI1JyByPSczMScgZmlsbD0nd2hpdGUnLz48dGV4dCB4PScxNzAnIHk9JzI0MCcgZm9udC1zaXplPSc0MicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+NTwvdGV4dD48Y2lyY2xlIGN4PScyNDUnIGN5PScyMjUnIHI9JzMxJyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9JzI0NScgeT0nMjQwJyBmb250LXNpemU9JzQyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz42PC90ZXh0PjxjaXJjbGUgY3g9Jzk1JyBjeT0nMzAwJyByPSczMScgZmlsbD0nd2hpdGUnLz48dGV4dCB4PSc5NScgeT0nMzE1JyBmb250LXNpemU9JzQyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz43PC90ZXh0PjxjaXJjbGUgY3g9JzE3MCcgY3k9JzMwMCcgcj0nMzEnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nMTcwJyB5PSczMTUnIGZvbnQtc2l6ZT0nNDInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjg8L3RleHQ+PGNpcmNsZSBjeD0nMjQ1JyBjeT0nMzAwJyByPSczMScgZmlsbD0nd2hpdGUnLz48dGV4dCB4PScyNDUnIHk9JzMxNScgZm9udC1zaXplPSc0MicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+OTwvdGV4dD48Y2lyY2xlIGN4PSc5NScgY3k9JzM3NScgcj0nMzEnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nOTUnIHk9JzM5MCcgZm9udC1zaXplPSc0MicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+KjwvdGV4dD48Y2lyY2xlIGN4PScxNzAnIGN5PSczNzUnIHI9JzMxJyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9JzE3MCcgeT0nMzkwJyBmb250LXNpemU9JzQyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4wPC90ZXh0PjxjaXJjbGUgY3g9JzI0NScgY3k9JzM3NScgcj0nMzEnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nMjQ1JyB5PSczOTAnIGZvbnQtc2l6ZT0nNDInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPiM8L3RleHQ+PC9zdmc+",
+       "ratio": 1.2941
+      }
+     ]
+    },
+    {
+     "anw": "Wo rufst du die 112? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgMzYwJyB3aWR0aD0nODAwJyBoZWlnaHQ9JzM2MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNNDUgMTg1IFYxMDAgTDEzNSA0MCBMMjI1IDEwMCBWMTg1IFonIGZpbGw9J3doaXRlJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PScxMTAnIHk9JzEzNScgd2lkdGg9JzQ0JyBoZWlnaHQ9JzUwJy8+PHBhdGggZD0nTTE2NSA2MiBDMTUwIDMwIDE4NSAyNSAxNzUgMCBDMjE1IDIwIDIyNSA1MCAyMDUgNzggQzIwMCA1NSAxOTAgNTUgMTg4IDY4IEMxODAgNTAgMTcwIDUyIDE2NSA2MiBaJyBmaWxsPScjYmJiJy8+PHBhdGggZD0nTTYyIDExMiBDNDggODUgNzUgNzUgNjggNTIgQzEwMCA3MiAxMDggOTIgOTYgMTEyIEM5MCA5NSA4NCA5NSA4MiAxMDUgQzc2IDkwIDY2IDk4IDYyIDExMlonIGZpbGw9JyNiYmInLz48cGF0aCBkPSdNMzcwIDE5NSBWNzAgYTMwIDMwIDAgMCAxIDYwIDAgVjE5NScgZmlsbD0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNScvPjxwYXRoIGQ9J00zODIgNTggcTE4IC0xMCAzNiAwJyBzdHJva2U9JyM4ODgnLz48cGF0aCBkPSdNMzcwIDEzNSBoNjAgTTM3MiA5MiBsMTIgMTAgTTM4NyA4OCBsMTAgOScgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTUzMCAxODUgSDc3MCcgc3Ryb2tlPScjODg4Jy8+PGNpcmNsZSBjeD0nNTYwJyBjeT0nMTUwJyByPScyOCcgZmlsbD0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNCcvPjxwYXRoIGQ9J001NTAgMTQ2IGg4IE01NjggMTQ2IGg4JyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNNTg4IDE2MCBINjkwIE02OTAgMTYwIEw3NTUgMTQ4IE02OTAgMTYwIEw3NTAgMTc4IE02MTUgMTYwIEw2NDAgMTgyIE02MjUgMTYwIEw2NTUgMTQwJyBzdHJva2Utd2lkdGg9JzcnLz48dGV4dCB4PSc1NjAnIHk9JzEwMCcgZm9udC1zaXplPSc2MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J2JvbGQnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPj88L3RleHQ+PHRleHQgeD0nMTM1JyB5PScyMzgnIGZvbnQtc2l6ZT0nMzgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPkVzIGJyZW5udC48L3RleHQ+PHJlY3QgeD0nMTA1JyB5PScyOTAnIHdpZHRoPSc2MCcgaGVpZ2h0PSc2MCcgcng9JzYnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzQwMCcgeT0nMjM4JyBmb250LXNpemU9JzM4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5laW4gS3JhdHplcjwvdGV4dD48cmVjdCB4PSczNzAnIHk9JzI5MCcgd2lkdGg9JzYwJyBoZWlnaHQ9JzYwJyByeD0nNicgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNjUwJyB5PScyMzgnIGZvbnQtc2l6ZT0nMzgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPkVyIGFudHdvcnRldDwvdGV4dD48dGV4dCB4PSc2NTAnIHk9JzI3NicgZm9udC1zaXplPSczOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+bmljaHQuPC90ZXh0PjxyZWN0IHg9JzYyMCcgeT0nMjkwJyB3aWR0aD0nNjAnIGhlaWdodD0nNjAnIHJ4PSc2JyBzdHJva2Utd2lkdGg9JzMnLz48L3N2Zz4=",
+     "ratio": 0.45,
+     "breite": 84,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgMzYwJyB3aWR0aD0nODAwJyBoZWlnaHQ9JzM2MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNNDUgMTg1IFYxMDAgTDEzNSA0MCBMMjI1IDEwMCBWMTg1IFonIGZpbGw9J3doaXRlJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PScxMTAnIHk9JzEzNScgd2lkdGg9JzQ0JyBoZWlnaHQ9JzUwJy8+PHBhdGggZD0nTTE2NSA2MiBDMTUwIDMwIDE4NSAyNSAxNzUgMCBDMjE1IDIwIDIyNSA1MCAyMDUgNzggQzIwMCA1NSAxOTAgNTUgMTg4IDY4IEMxODAgNTAgMTcwIDUyIDE2NSA2MiBaJyBmaWxsPScjYmJiJy8+PHBhdGggZD0nTTYyIDExMiBDNDggODUgNzUgNzUgNjggNTIgQzEwMCA3MiAxMDggOTIgOTYgMTEyIEM5MCA5NSA4NCA5NSA4MiAxMDUgQzc2IDkwIDY2IDk4IDYyIDExMlonIGZpbGw9JyNiYmInLz48cGF0aCBkPSdNMzcwIDE5NSBWNzAgYTMwIDMwIDAgMCAxIDYwIDAgVjE5NScgZmlsbD0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNScvPjxwYXRoIGQ9J00zODIgNTggcTE4IC0xMCAzNiAwJyBzdHJva2U9JyM4ODgnLz48cGF0aCBkPSdNMzcwIDEzNSBoNjAgTTM3MiA5MiBsMTIgMTAgTTM4NyA4OCBsMTAgOScgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTUzMCAxODUgSDc3MCcgc3Ryb2tlPScjODg4Jy8+PGNpcmNsZSBjeD0nNTYwJyBjeT0nMTUwJyByPScyOCcgZmlsbD0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNCcvPjxwYXRoIGQ9J001NTAgMTQ2IGg4IE01NjggMTQ2IGg4JyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNNTg4IDE2MCBINjkwIE02OTAgMTYwIEw3NTUgMTQ4IE02OTAgMTYwIEw3NTAgMTc4IE02MTUgMTYwIEw2NDAgMTgyIE02MjUgMTYwIEw2NTUgMTQwJyBzdHJva2Utd2lkdGg9JzcnLz48dGV4dCB4PSc1NjAnIHk9JzEwMCcgZm9udC1zaXplPSc2MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J2JvbGQnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPj88L3RleHQ+PHRleHQgeD0nMTM1JyB5PScyMzgnIGZvbnQtc2l6ZT0nMzgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPkVzIGJyZW5udC48L3RleHQ+PHJlY3QgeD0nMTA1JyB5PScyOTAnIHdpZHRoPSc2MCcgaGVpZ2h0PSc2MCcgcng9JzYnIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J00xMTcgMzAyIEwxNTMgMzM4IE0xNTMgMzAyIEwxMTcgMzM4JyBzdHJva2Utd2lkdGg9JzcnLz48dGV4dCB4PSc0MDAnIHk9JzIzOCcgZm9udC1zaXplPSczOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+ZWluIEtyYXR6ZXI8L3RleHQ+PHJlY3QgeD0nMzcwJyB5PScyOTAnIHdpZHRoPSc2MCcgaGVpZ2h0PSc2MCcgcng9JzYnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzY1MCcgeT0nMjM4JyBmb250LXNpemU9JzM4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5FciBhbnR3b3J0ZXQ8L3RleHQ+PHRleHQgeD0nNjUwJyB5PScyNzYnIGZvbnQtc2l6ZT0nMzgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPm5pY2h0LjwvdGV4dD48cmVjdCB4PSc2MjAnIHk9JzI5MCcgd2lkdGg9JzYwJyBoZWlnaHQ9JzYwJyByeD0nNicgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTYzMiAzMDIgTDY2OCAzMzggTTY2OCAzMDIgTDYzMiAzMzgnIHN0cm9rZS13aWR0aD0nNycvPjwvc3ZnPg==",
+       "ratio": 0.45
+      }
+     ]
+    },
+    {
+     "text": "Tim ruft die 112. Er sagt nur „Hilfe!“. Dann legt er auf.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Warum ist das nicht gut? Kreuze an.",
+     "text": "+ Keiner weiß, wo Tim ist.\n- Tim hat zu leise gerufen.",
+     "nebeneinander": false,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl",
+     "niveau": 3
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "112, 110 oder 116 117?",
+   "kurz": "Für Notfälle und Krankheiten die passende Nummer wählen, begründen und merken, wann sich die Nummer ändert.",
+   "s": {
+    "titel": "Welche Nummer ist richtig?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Drei Nummern",
+     "text": "**112:** Feuerwehr und Rettungsdienst  (Lebensgefahr, Feuer)\n**110:** Polizei\n**116 117:** Ärztlicher Bereitschaftsdienst. Die Praxis ist zu, es kann nicht warten, aber es besteht keine Lebensgefahr.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Welche Nummer passt? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das passiert",
+       "112",
+       "110",
+       "116 117"
+      ],
+      [
+       "Im Nachbarhaus brennt es.",
+       "☐[x]",
+       "☐",
+       "☐"
+      ],
+      [
+       "Jemand bricht gerade ein Fahrrad auf.",
+       "☐",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Sonntag: Opa hat starke Ohrenschmerzen.",
+       "☐",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Ein Kind fällt vom Baum und antwortet nicht.",
+       "☐[x]",
+       "☐",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 7,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "106, 18, 18, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe die Nummer auf und begründe.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Fall",
+       "Nummer",
+       "weil …"
+      ],
+      [
+       "Samstag, Praxis zu: Mia hat Fieber. Sie redet normal.",
+       "[116 117]",
+       "[keine Lebensgefahr]"
+      ],
+      [
+       "Ein Mann liegt am Boden und reagiert nicht.",
+       "[112]",
+       "[Lebensgefahr]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "80, 28, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mama will die 116 117 anrufen. Plötzlich antwortet sie nicht mehr. Welche Nummer wählst du jetzt? Warum?",
+     "loesung": "Die 112. Sie antwortet nicht mehr, jetzt kann es um ihr Leben gehen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}
