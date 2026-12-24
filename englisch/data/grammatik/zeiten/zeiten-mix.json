@@ -463,7 +463,9 @@
      "sentence": "She ___ (not / wear) her helmet on the way home.",
      "answers": [
       "didn't wear",
-      "did not wear"
+      "did not wear",
+      "wasn't wearing",
+      "was not wearing"
      ]
     },
     {
@@ -641,10 +643,12 @@
      ]
     },
     {
-     "sentence": "That boat is full of water. It ___ (sink)!",
+     "sentence": "That boat has a big hole in it. It ___ (sink) any minute now!",
      "answers": [
       "is going to sink",
-      "'s going to sink"
+      "'s going to sink",
+      "will sink",
+      "'ll sink"
      ]
     },
     {
@@ -859,7 +863,9 @@
     {
      "sentence": "The streets were white when I woke up because it ___ (snow) during the night.",
      "answers": [
-      "had snowed"
+      "had snowed",
+      "snowed",
+      "had been snowing"
      ]
     },
     {
@@ -1368,7 +1374,7 @@
      "correctIndex": 2
     },
     {
-     "question": "Where ___ your penguin project? – In my room.",
+     "question": "Where ___ your old comics? – In my room.",
      "options": [
       "is you keep",
       "do you keep",

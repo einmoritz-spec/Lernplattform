@@ -5,7 +5,7 @@ import { third, ing, past, pp } from '../gen.js';
 const SPEAKERS = [['Tom', 'he', 'his', 'him'], ['Emma', 'she', 'her', 'her'], ['My parents', 'they', 'their', 'them'], ['Our teacher', 'she', 'her', 'her'],
   ['Grandpa', 'he', 'his', 'him'], ['Lisa and Ben', 'they', 'their', 'them'], ['My best friend', 'she', 'her', 'her']];
 // Handlungen (my → his/her im Bericht), 3. Feld: Zeiten, in denen der Satz natürlich klingt
-const ACT = [['like', 'pizza', 'present past will'], ['play', 'football every weekend', 'present past will goingto can'], ['live', 'in Leipzig', 'present past will goingto'],
+const ACT = [['like', 'pizza', 'present past'], ['play', 'football every weekend', 'present past will goingto can'], ['live', 'in Leipzig', 'present past will goingto'],
   ['need', 'a new phone', 'present past will'], ['love', 'horror films', 'present past'], ['know', 'the answer', 'present past'],
   ['visit', '{my} grandparents', 'progressive past perfect will goingto can'], ['watch', 'a film', 'progressive past perfect will goingto can'], ['wait', 'for the bus', 'progressive past will can'],
   ['work', 'on {my} project', 'progressive past perfect will goingto can'], ['lose', '{my} keys', 'past perfect'], ['finish', '{my} homework', 'past perfect will goingto can'],
@@ -49,6 +49,7 @@ function make(f, recent){
     if(task === 'frage'){
       const [v, c0] = pick(QACT), cq = c0.replace('{your}', 'your'), cr = c0.replace('{your}', 'my');
       const wh = pick(['', 'Where', 'Why', 'When', 'How often']);
+      if(wh === 'Where' && /visit|homework|clothes/.test(`${v} ${c0}`)) continue;
       const direct = wh ? `${S} asked, "${wh} do you ${v} ${cq}?"` : `${S} asked, "Do you ${v} ${cq}?"`;
       t = { type: 'blanks', sentence: `${direct} → ${S} asked me ${wh ? wh.toLowerCase() : 'if'} I ___ (${v}) ${cr}.`, blanks: [[past(v)]], badge: 'Frage', info: wh ? 'Fragewort bleibt, danach Aussage-Satzstellung (ohne do), Zeit zurückversetzen.' : 'Ja/Nein-Frage → if/whether + Aussage-Satzstellung, Zeit zurückversetzen.' };
     }

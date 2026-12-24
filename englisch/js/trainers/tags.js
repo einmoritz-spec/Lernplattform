@@ -21,6 +21,14 @@ const SPECIAL = [
 ];
 const pick = a => a[Math.floor(Math.random() * a.length)];
 const n = s => s + "n't";
+// Auch die Langform gilt: „aren't I“ = „am I not“, „didn't we“ = „did we not“
+const LONG = { "won't": 'will', "can't": 'can', "shan't": 'shall' };
+const withLong = tags => tags.flatMap(t => {
+  const m = t.match(/^(\w+n't|won't|can't) (\w+)$/);
+  if(!m) return [t];
+  const aux = m[2] === 'I' && m[1] === "aren't" ? 'am' : LONG[m[1]] || m[1].slice(0, -3);
+  return [t, `${aux} ${m[2]} not`];
+});
 
 function make(f, recent){
   for(let i = 0; i < 40; i++){
@@ -38,7 +46,7 @@ function make(f, recent){
       info = 'Hilfsverb aus dem Satz wiederholen (ohne Hilfsverb: do/does/did) · positiver Satz → verneintes Tag, verneinter Satz → positives Tag · Pronomen statt Name';
     }
     if(!s || recent.includes(s)) continue;
-    return { type: 'blanks', sentence: s, blanks: [tag], badge: { be: 'be', bepast: 'was / were', present: 'Simple Present', past: 'Simple Past', perfect: 'Present Perfect', modal: 'Modalverben & will', special: 'Sonderfälle' }[z], info, key: s };
+    return { type: 'blanks', sentence: s, blanks: [withLong(tag)], badge: { be: 'be', bepast: 'was / were', present: 'Simple Present', past: 'Simple Past', perfect: 'Present Perfect', modal: 'Modalverben & will', special: 'Sonderfälle' }[z], info, key: s };
   }
   return null;
 }

@@ -23,7 +23,7 @@
      "finally",
      "currently",
      "sensible",
-     "eventually",
+     "economic",
      "actually",
      "sensitive"
     ]
@@ -151,7 +151,7 @@
   "schwer": [
    {
     "title": "A Historic Day",
-    "text": "The fall of the Berlin Wall was a ___ (geschichtsträchtig) moment. My grandpa, who is interested in ___ (historisch, neutral) documents, collected newspapers from that time. The ___ (wirtschaftlich) situation changed a lot afterwards. Today he drives a very ___ (sparsam) car and ___ (zurzeit) writes a book about his life.",
+    "text": "The fall of the Berlin Wall was a ___ (geschichtsträchtig) moment. My grandpa, who is interested in ___ (historisch, neutral) documents, collected newspapers from that time. The ___ (wirtschaftlich) situation changed a lot afterwards. Today he drives a very ___ (sparsam) car and is ___ (zurzeit) writing a book about his life.",
     "blanks": [
      [
       "historic"
@@ -198,15 +198,13 @@
    },
    {
     "title": "The Archive",
-    "text": "Working in an archive requires patience. The ___ (historisch) letters are extremely ___ (empfindlich), so visitors have to wear gloves. To be ___ (sparsam) with light, the lamps switch off automatically. After weeks of reading, a young researcher ___ (schließlich) discovered a note that changed our view of a ___ (geschichtsträchtig) event.",
+    "text": "Working in an archive requires patience. The ___ (historisch) letters are extremely ___ (empfindlich) to light and damp, so visitors have to wear gloves. To be ___ (sparsam) with electricity, the lamps switch off automatically. After weeks of reading, a young researcher ___ (schließlich) discovered a note that changed our view of a ___ (geschichtsträchtig) event.",
     "blanks": [
      [
       "historical"
      ],
      [
-      "sensitive",
-      "delicate",
-      "fragile"
+      "sensitive"
      ],
      [
       "economical"
@@ -1291,7 +1289,7 @@
    "subtitle": "Sätze mit Wortpaaren",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "The bus has finally arrived at our stop.",
+    "The bus has finally arrived at Victoria Station.",
     "She is a very sensitive person.",
     "It was a sensible decision.",
     "This is a very economical car.",
@@ -1380,10 +1378,10 @@
      ]
     },
     {
-     "task": "I'm actually reading a book about sharks, so I can't lend it to you yet.",
+     "task": "The actual price of petrol is higher than it was a year ago.",
      "answers": [
-      "I'm currently reading a book about sharks, so I can't lend it to you yet.",
-      "I'm reading a book about sharks at the moment, so I can't lend it to you yet."
+      "The current price of petrol is higher than it was a year ago.",
+      "The present price of petrol is higher than it was a year ago."
      ]
     },
     {
@@ -1515,10 +1513,12 @@
      ]
     },
     {
-     "sentence": "I'm staying with my uncle actually, until our flat is ready.",
-     "wrong": 5,
+     "sentence": "She isn't at school today. Eventually she's ill.",
+     "wrong": 4,
      "answers": [
-      "currently"
+      "Perhaps",
+      "Maybe",
+      "Possibly"
      ]
     },
     {

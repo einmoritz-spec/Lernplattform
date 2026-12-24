@@ -200,7 +200,8 @@
   {
    "en": "to take photos",
    "de": "Fotos machen",
-   "example": "We [took photos] of the Eiffel Tower."
+   "example": "We [took photos] of the Eiffel Tower yesterday.",
+   "hint": "mit „photos“"
   }
  ]
 }

@@ -233,7 +233,9 @@
      ],
      [
       "anybody",
-      "anyone"
+      "anyone",
+      "someone",
+      "somebody"
      ],
      [
       "anywhere"
@@ -1358,7 +1360,7 @@
     "My grandma has got a lot of old photos.",
     "We have only got a few minutes left.",
     "I can't find my phone anywhere.",
-    "Somebody is waiting for you outside."
+    "Somebody has left a message for you."
    ]
   },
   {
@@ -1439,7 +1441,8 @@
       "I haven't got any time.",
       "I've got no time.",
       "I have no time.",
-      "I don't have any time."
+      "I don't have any time.",
+      "I have got no time."
      ]
     },
     {
@@ -1615,17 +1618,26 @@
     },
     {
      "sentence": "Would you like a few water?",
-     "wrong": 4,
+     "wrong": [
+      3,
+      4
+     ],
      "answers": [
-      "little",
-      "bit of"
+      "a little",
+      "a bit of",
+      "some"
      ]
     },
     {
      "sentence": "Dad gave me a good advice.",
-     "wrong": 3,
+     "wrong": [
+      3,
+      5
+     ],
      "answers": [
-      "some"
+      "some good advice",
+      "a good piece of advice",
+      "a piece of good advice"
      ]
     },
     {

@@ -141,7 +141,11 @@
       "Who has been voted as class representative?",
       "Who has been voted as class rep?",
       "Who has been voted as class president?",
-      "Who has been voted as class spokesperson?"
+      "Who has been voted as class spokesperson?",
+      "Who was elected class captain?",
+      "Who was chosen as class captain?",
+      "Who was elected as class captain?",
+      "Who was voted class captain?"
      ]
     }
    ]
@@ -364,7 +368,8 @@
       "The new library will be opened in May",
       "The new library will open in May",
       "The new library is being opened in May",
-      "The new library is going to be opened in May"
+      "The new library is going to be opened in May",
+      "The new library opens in May"
      ]
     },
     {

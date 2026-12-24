@@ -185,7 +185,8 @@
   {
    "en": "to seek compensation",
    "de": "Schadenersatz verlangen",
-   "example": "Passengers can [seek compensation] if their flight is badly delayed."
+   "example": "Passengers can [seek compensation] if their flight is badly delayed.",
+   "hint": "nicht: claim, demand"
   },
   {
    "en": "juvenile",

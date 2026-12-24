@@ -45,7 +45,8 @@
   {
    "en": "companionship",
    "de": "Gesellschaft, Kameradschaft",
-   "example": "Old people often keep a dog for [companionship]."
+   "example": "After his wife died, what he missed most was her [companionship].",
+   "hint": "nicht: company"
   },
   {
    "en": "to fall in love with",
@@ -69,7 +70,7 @@
   },
   {
    "en": "to share your worries",
-   "de": "seine Sorgen anvertrauen",
+   "de": "seine Sorgen teilen",
    "example": "It helps to [share your worries] with someone you trust."
   },
   {
@@ -80,7 +81,8 @@
   {
    "en": "vocation",
    "de": "Berufung",
-   "example": "For her, nursing is not just a job but a [vocation]."
+   "example": "For her, nursing is not just a job but a [vocation].",
+   "hint": "nicht: calling"
   },
   {
    "en": "ambition",
@@ -160,7 +162,8 @@
   {
    "en": "to long for",
    "de": "sich sehnen nach",
-   "example": "Far from home, she began to [long for] her mother's cooking."
+   "example": "Far from home, she began to [long for] her mother's cooking.",
+   "hint": "nicht: yearn for, crave"
   },
   {
    "en": "to overcome adversity",
@@ -200,7 +203,8 @@
   {
    "en": "fate",
    "de": "Schicksal",
-   "example": "Was it chance or [fate] that they met again after thirty years?"
+   "example": "Was it chance or [fate] that they met again after thirty years?",
+   "hint": "nicht: destiny"
   }
  ]
 }

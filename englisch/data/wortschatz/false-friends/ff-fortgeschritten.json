@@ -143,7 +143,8 @@
     "blanks": [
      [
       "placement",
-      "work placement"
+      "work placement",
+      "internship"
      ],
      [
       "curious"
@@ -188,7 +189,7 @@
    },
    {
     "title": "A Difficult Report",
-    "text": "The committee's report is ___ (ernst) reading. According to the latest ___ (Zahlen), the city has lost two thousand jobs. The authors criticise the council for its ___ (erbärmlich) response and demand better ___ (Vorkehrungen) for families. One member said she felt real ___ (Mitgefühl) for those affected.",
+    "text": "The committee's report is a ___ (ernst) warning. According to the latest ___ (Zahlen), the city has lost two thousand jobs. The authors criticise the council for its ___ (erbärmlich) response and demand better ___ (Vorkehrungen) for families. One member said she felt real ___ (Mitgefühl) for those affected.",
     "blanks": [
      [
       "serious"
@@ -205,7 +206,8 @@
      ],
      [
       "provision",
-      "arrangements"
+      "arrangements",
+      "provisions"
      ],
      [
       "sympathy",
@@ -391,7 +393,9 @@
     {
      "sentence": "The school play needs one more ___ (Figur, Rolle): a pirate.",
      "answers": [
-      "character"
+      "character",
+      "part",
+      "role"
      ]
     },
     {
@@ -579,7 +583,8 @@
      "sentence": "This summer I'm doing a ___ (Praktikum) at a radio station.",
      "answers": [
       "placement",
-      "work placement"
+      "work placement",
+      "internship"
      ]
     },
     {
@@ -659,7 +664,11 @@
       "melodramatic",
       "over-emotional",
       "dramatic",
-      "theatrical"
+      "theatrical",
+      "pompous",
+      "emotional",
+      "overblown",
+      "high-flown"
      ]
     },
     {
@@ -667,7 +676,8 @@
      "answers": [
       "vulgar",
       "crude",
-      "coarse"
+      "coarse",
+      "rude"
      ]
     },
     {
@@ -699,7 +709,8 @@
      "answers": [
       "provision",
       "arrangements",
-      "preparations"
+      "preparations",
+      "provisions"
      ]
     },
     {
@@ -811,7 +822,8 @@
      "sentence": "The new law makes ___ (Vorkehrungen) for people who can't work.",
      "answers": [
       "provision",
-      "arrangements"
+      "arrangements",
+      "provisions"
      ]
     }
    ],
@@ -1203,7 +1215,7 @@
    "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
    "items": [
     {
-     "sentence": "In Germany, I go to a gymnasium – it's a school for older students.",
+     "sentence": "In Germany, I go to a gymnasium – it's a school that prepares you for university.",
      "wrong": 6,
      "answers": [
       "grammar school",
@@ -1233,12 +1245,14 @@
      ]
     },
     {
-     "sentence": "I have a lot of sympathy for him – I like him a lot.",
+     "sentence": "Our new neighbours are very sympathetic – they always tell jokes and we like them a lot.",
      "wrong": 5,
      "answers": [
-      "liking",
-      "affection",
-      "fondness"
+      "likeable",
+      "likable",
+      "nice",
+      "friendly",
+      "pleasant"
      ]
     },
     {
@@ -1309,7 +1323,7 @@
    "subtitle": "Sätze mit False Friends",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "Don't throw away the receipt.",
+    "Don't throw the receipt in the bin.",
     "My sister got engaged last summer.",
     "Our school has a new gymnasium.",
     "The physician examined the patient.",
@@ -1415,10 +1429,9 @@
      ]
     },
     {
-     "task": "My opinion is that the text's central figure is a tragic hero.",
+     "task": "My favourite figure in the film is the clever little dog.",
      "answers": [
-      "My opinion is that the text's central character is a tragic hero.",
-      "My opinion is that the text's main character is a tragic hero."
+      "My favourite character in the film is the clever little dog."
      ]
     },
     {

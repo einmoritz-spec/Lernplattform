@@ -181,7 +181,7 @@
    },
    {
     "title": "A Literary Discovery",
-    "text": "The manuscript, ___ (believe) to have been lost, ___ (turn up) in an attic last year. Experts suspect it ___ (be) genuine. Hardly ___ (the news / break) when offers began to pour in. The owner, ___ (Relativpronomen) grandmother had kept the box, says she has no intention of ___ (sell) it. She would rather it ___ (display) in a library.",
+    "text": "The manuscript, ___ (believe) to have been lost, ___ (turn up) in an attic last year. Experts consider it ___ (be) genuine. Hardly ___ (the news / break) when offers began to pour in. The owner, ___ (Relativpronomen) grandmother had kept the box, says she has no intention of ___ (sell) it. She would rather it ___ (display) in a library.",
     "blanks": [
      [
       "believed"
@@ -255,7 +255,8 @@
       "might have been avoided"
      ],
      [
-      "having paid"
+      "having paid",
+      "paying"
      ],
      [
       "was",
@@ -1238,9 +1239,13 @@
     },
     {
      "sentence": "When I arrived, they already left.",
-     "wrong": 5,
+     "wrong": [
+      4,
+      5
+     ],
      "answers": [
-      "had left"
+      "had already left",
+      "already had left"
      ]
     },
     {

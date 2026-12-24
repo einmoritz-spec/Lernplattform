@@ -180,7 +180,8 @@
   {
    "en": "harmonica",
    "de": "Mundharmonika",
-   "example": "A [harmonica] is small enough to carry in your pocket."
+   "example": "A [harmonica] is small enough to carry in your pocket.",
+   "hint": "ein Wort"
   }
  ]
 }

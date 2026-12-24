@@ -173,7 +173,8 @@
       "What"
      ],
      [
-      "about"
+      "about",
+      "like"
      ],
      [
       "Who",
@@ -717,7 +718,7 @@
    ],
    [
     {
-     "sentence": "___ this poem? – A girl in my class wrote it.",
+     "sentence": "___ (wer / write) this poem? – A girl in my class.",
      "answers": [
       "Who wrote"
      ]
@@ -1371,11 +1372,11 @@
    "subtitle": "Fragen bilden",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "how long does your journey to school take",
-    "whose jacket is lying on the floor",
-    "what time does the last train leave",
-    "where did you buy those shoes",
-    "how often do you go swimming"
+    "How long does your journey to school take?",
+    "Whose jacket is lying on the floor?",
+    "What time does the last train leave?",
+    "Where did you buy those shoes?",
+    "How often do you go swimming?"
    ]
   },
   {

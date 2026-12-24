@@ -72,7 +72,8 @@
       "in"
      ],
      [
-      "about"
+      "about",
+      "of"
      ]
     ]
    }
@@ -180,7 +181,7 @@
    },
    {
     "title": "The Missing Cake",
-    "text": "When the cake disappeared, Dad immediately accused the dog ___ eating it. My brother, who is famous ___ his sweet tooth, insisted ___ his innocence. Mum didn't believe ___ either story. She reminded us ___ the crumbs on the stairs and blamed my brother ___ the whole thing. He finally apologised ___ lying.",
+    "text": "When the cake disappeared, Dad immediately accused the dog ___ eating it. My brother, who is famous ___ his sweet tooth, insisted ___ his innocence. Mum wasn't convinced ___ either story. She reminded us ___ the crumbs on the stairs and blamed my brother ___ the whole thing. He finally apologised ___ lying.",
     "blanks": [
      [
       "of"
@@ -192,7 +193,7 @@
       "on"
      ],
      [
-      "in"
+      "by"
      ],
      [
       "of"
@@ -728,7 +729,8 @@
      "sentence": "The lifeguard warned the children ___ the strong current.",
      "answers": [
       "about",
-      "of"
+      "of",
+      "against"
      ]
     }
    ],

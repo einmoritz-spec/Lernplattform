@@ -9,7 +9,7 @@
   },
   {
    "en": "sovereign",
-   "de": "Monarch(in), Staatsoberhaupt",
+   "de": "Monarch(in) (förmliches Wort mit s), Staatsoberhaupt",
    "example": "The [sovereign] formally opens each new session of Parliament."
   },
   {
@@ -24,7 +24,7 @@
   },
   {
    "en": "Chancellor of the Exchequer",
-   "de": "Finanzminister(in) (GB)",
+   "de": "Finanzminister(in) (GB; voller Amtstitel)",
    "example": "The [Chancellor of the Exchequer] presents the budget."
   },
   {
@@ -79,7 +79,7 @@
   },
   {
    "en": "to leave the European Union",
-   "de": "aus der EU austreten",
+   "de": "aus der Europäischen Union austreten (ohne Abkürzung)",
    "example": "In 2016, a majority voted to [leave the European Union]."
   },
   {
@@ -100,7 +100,8 @@
   {
    "en": "to be divided",
    "de": "gespalten sein",
-   "example": "After the vote, the country seemed to [be divided] into two camps."
+   "example": "After the vote, the country seemed to [be divided] into two camps.",
+   "hint": "nicht mit „split“"
   },
   {
    "en": "House of Lords",
@@ -129,7 +130,7 @@
   },
   {
    "en": "to devolve",
-   "de": "(Befugnisse) übertragen",
+   "de": "(Befugnisse) an eine Region übertragen (Fachwort mit d)",
    "example": "The government agreed to [devolve] more powers to Wales."
   },
   {
@@ -139,8 +140,9 @@
   },
   {
    "en": "to succeed to the throne",
-   "de": "den Thron erben",
-   "example": "The eldest child is first in line to [succeed to the throne]."
+   "de": "die Thronfolge antreten",
+   "example": "The eldest child is first in line to [succeed to the throne].",
+   "hint": "nicht mit „inherit“"
   },
   {
    "en": "coronation",
@@ -154,18 +156,19 @@
   },
   {
    "en": "upper class",
-   "de": "Oberschicht",
+   "de": "Oberschicht (Einzahl)",
    "example": "Fox hunting was once a typical pastime of the [upper class]."
   },
   {
    "en": "working class",
    "de": "Arbeiterschicht",
-   "example": "He comes from a [working class] family in Glasgow."
+   "example": "Many people in this part of Glasgow belong to the [working class]."
   },
   {
    "en": "social divide",
    "de": "soziale Kluft",
-   "example": "The [social divide] between rich and poor areas remains large."
+   "example": "The [social divide] between rich and poor areas remains large.",
+   "hint": "nicht mit „gap“"
   },
   {
    "en": "austerity",
@@ -185,7 +188,8 @@
   {
    "en": "to decline",
    "de": "an Bedeutung verlieren",
-   "example": "Britain's role as a world power began to [decline] after 1945."
+   "example": "Britain's role as a world power began to [decline] after 1945.",
+   "hint": "Wort mit d"
   },
   {
    "en": "Anglo-Saxon",

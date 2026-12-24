@@ -100,7 +100,8 @@
   {
    "en": "neighbouring country",
    "de": "Nachbarland",
-   "example": "France is a [neighbouring country] of Germany."
+   "example": "France is a [neighbouring country] of Germany.",
+   "hint": "zwei Wörter"
   },
   {
    "en": "Northern Ireland",
@@ -124,7 +125,7 @@
   },
   {
    "en": "the Houses of Parliament",
-   "de": "das Parlamentsgebäude in London",
+   "de": "das Parlamentsgebäude in London (wörtlich: die „Häuser“ …)",
    "example": "Big Ben is the bell in the clock tower of [the Houses of Parliament]."
   },
   {
@@ -164,7 +165,7 @@
   },
   {
    "en": "the Channel Tunnel",
-   "de": "der Eurotunnel (unter dem Ärmelkanal)",
+   "de": "der Tunnel unter dem Ärmelkanal",
    "example": "You can travel from England to France by train through [the Channel Tunnel]."
   },
   {
@@ -184,7 +185,7 @@
   },
   {
    "en": "full English breakfast",
-   "de": "warmes englisches Frühstück",
+   "de": "großes englisches Frühstück (wörtlich: ein „volles“)",
    "example": "A [full English breakfast] includes eggs, bacon and sausages."
   },
   {

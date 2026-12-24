@@ -29,8 +29,9 @@
   },
   {
    "en": "candidate",
-   "de": "Bewerber(in), Kandidat(in)",
-   "example": "We have interviewed three [candidates] for the position."
+   "de": "Kandidat(in), Bewerber(in)",
+   "example": "We have interviewed three [candidates] for the position.",
+   "hint": "Wort mit c"
   },
   {
    "en": "employer",
@@ -149,7 +150,7 @@
   },
   {
    "en": "to hire",
-   "de": "einstellen (Personal)",
+   "de": "einstellen (Personal – Wort mit h)",
    "example": "The shop wants to [hire] two new assistants before Christmas."
   },
   {

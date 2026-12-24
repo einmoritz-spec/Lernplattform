@@ -227,7 +227,9 @@
       "'ll still play",
       "are still playing",
       "'re still playing",
-      "still play"
+      "still play",
+      "will still be playing",
+      "'ll still be playing"
      ],
      [
       "throw"
@@ -643,7 +645,9 @@
     {
      "sentence": "My plane lands at six. ___ I get there, I'll take a taxi.",
      "answers": [
-      "When"
+      "When",
+      "As soon as",
+      "Once"
      ]
     },
     {
@@ -655,7 +659,9 @@
     {
      "sentence": "It's only six now. ___ it gets dark, we'll light the candles.",
      "answers": [
-      "When"
+      "When",
+      "As soon as",
+      "Once"
      ]
     }
    ]
@@ -669,7 +675,7 @@
      ]
     },
     {
-     "sentence": "The library is open ___ seven o'clock.",
+     "sentence": "The library doesn't close early: it stays open ___ seven in the evening.",
      "answers": [
       "until",
       "till"
@@ -1150,7 +1156,7 @@
      "options": [
       "after",
       "while",
-      "until"
+      "during"
      ],
      "correctIndex": 0
     },

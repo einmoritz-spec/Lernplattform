@@ -112,7 +112,7 @@
   "mittel": [
    {
     "title": "My Exchange Year",
-    "text": "___ (obwohl) I was nervous at first, my exchange year was great. My host family was friendly. ___ (jedoch), the food was very different. I didn't go out much at first ___ (weil) I didn't know anybody. ___ (außerdem), the school was huge. ___ (nachdem) a few weeks, I had lots of friends. ___ (schließlich), I didn't want to go home!",
+    "text": "___ (obwohl) I was nervous at first, my exchange year was great. My host family was friendly. ___ (jedoch), the food was very different. I didn't go out much at first ___ (weil) I didn't know anybody. ___ (außerdem), the school was huge. ___ (nachdem) a few weeks, I had lots of friends. ___ (am Ende), I didn't want to go home!",
     "blanks": [
      [
       "Although",
@@ -141,7 +141,6 @@
       "After"
      ],
      [
-      "Finally",
       "In the end",
       "Eventually"
      ]
@@ -176,7 +175,8 @@
       "since"
      ],
      [
-      "until"
+      "until",
+      "unless"
      ]
     ],
     "words": [
@@ -285,7 +285,9 @@
      ],
      [
       "In addition to",
-      "As well as"
+      "As well as",
+      "Besides",
+      "Apart from"
      ],
      [
       "therefore",
@@ -1424,14 +1426,15 @@
      ]
     },
     {
-     "sentence": "He was tired. But, he finished his work.",
+     "sentence": "He was tired. Although, he finished his work.",
      "wrong": 3,
      "answers": [
       "However",
       "Nevertheless",
       "Nonetheless",
       "Still",
-      "Yet"
+      "Yet",
+      "But"
      ]
     },
     {

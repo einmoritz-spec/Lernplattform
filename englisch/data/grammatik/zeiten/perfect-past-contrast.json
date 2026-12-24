@@ -429,7 +429,7 @@
      ]
     },
     {
-     "sentence": "Really? When ___ she ___ (have) it?",
+     "sentence": "Really? When ___ she ___ (have) the baby?",
      "blanks": [
       [
        "did"
@@ -1591,14 +1591,19 @@
      "task": "Nachfrage (Who … with): We have seen that film.",
      "answers": [
       "Who did you see it with?",
-      "With whom did you see it?"
+      "With whom did you see it?",
+      "Who did you see that film with?"
      ]
     },
     {
      "task": "Nachfrage (What … like): They have met the new teacher.",
      "answers": [
       "What was the new teacher like?",
-      "What is the new teacher like?"
+      "What is the new teacher like?",
+      "What was he like?",
+      "What was she like?",
+      "What is he like?",
+      "What is she like?"
      ]
     }
    ]
@@ -1833,7 +1838,7 @@
     },
     {
      "left": "Did you enjoy the party?",
-     "right": "Yes, it was great."
+     "right": "Yes, the music was great."
     },
     {
      "left": "Have you finished your homework?",
@@ -2116,7 +2121,8 @@
      ],
      [
       "spent",
-      "would spend"
+      "would spend",
+      "used to spend"
      ],
      [
       "have disappeared"

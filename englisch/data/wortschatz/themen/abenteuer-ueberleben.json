@@ -34,7 +34,7 @@
   },
   {
    "en": "journey of a lifetime",
-   "de": "die Reise seines Lebens",
+   "de": "die Reise seines Lebens (mit journey)",
    "example": "Sailing around the world was the [journey of a lifetime] for them."
   },
   {
@@ -80,7 +80,8 @@
   {
    "en": "to be scared",
    "de": "Angst haben",
-   "example": "When I was little, I [was scared] of the dark."
+   "example": "When I was little, I [was scared] of the dark.",
+   "hint": "nicht: afraid"
   },
   {
    "en": "brave",
@@ -160,7 +161,7 @@
   {
    "en": "to be in danger",
    "de": "in Gefahr sein",
-   "example": "Call for help if someone seems to [be in danger]."
+   "example": "Tell an adult at once if someone seems to [be in danger]."
   },
   {
    "en": "emergency",
@@ -175,7 +176,7 @@
   {
    "en": "to call for help",
    "de": "um Hilfe rufen",
-   "example": "He waved his arms and shouted to [call for help]."
+   "example": "Without a phone signal, they had no way to [call for help]."
   },
   {
    "en": "courage",

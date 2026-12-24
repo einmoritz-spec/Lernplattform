@@ -591,7 +591,7 @@
      ]
     },
     {
-     "sentence": "___ a spelling test on Monday.",
+     "sentence": "___ a spelling test last Monday.",
      "answers": [
       "there was"
      ]
@@ -819,10 +819,10 @@
      "sentence": "___ ever ___ a flood in your village?",
      "blanks": [
       [
-       "has"
+       "has there"
       ],
       [
-       "there been"
+       "been"
       ]
      ]
     },
@@ -1352,10 +1352,10 @@
    "items": [
     "There is a spider in the bath.",
     "Are there any lions in this zoo?",
-    "Is there a bank near the station?",
+    "Is there a post office on this street?",
     "How many eggs are there in the box?",
     "There was a big storm last night.",
-    "There are two new boys in my class.",
+    "There are thirty chairs in this room.",
     "There has been an accident near our house.",
     "Is there anything good on television?"
    ]

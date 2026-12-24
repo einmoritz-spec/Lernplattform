@@ -80,7 +80,8 @@
   {
    "en": "spectator",
    "de": "Zuschauer(in)",
-   "example": "One [spectator] even climbed onto a chair to get a better view of the dancers."
+   "example": "One [spectator] even climbed onto a chair to get a better view of the dancers.",
+   "hint": "nicht: onlooker"
   },
   {
    "en": "critic",
@@ -130,12 +131,14 @@
   {
    "en": "work of art",
    "de": "Kunstwerk",
-   "example": "Each [work of art] in the museum has a small information card."
+   "example": "Each [work of art] in the museum has a small information card.",
+   "hint": "3 Wörter"
   },
   {
    "en": "brushstroke",
    "de": "Pinselstrich",
-   "example": "If you look closely, you can see every [brushstroke]."
+   "example": "If you look closely, you can see every [brushstroke].",
+   "hint": "ein Wort"
   },
   {
    "en": "sculptor",
@@ -174,7 +177,7 @@
   },
   {
    "en": "to put on a play",
-   "de": "ein Theaterstück aufführen",
+   "de": "ein Theaterstück aufführen (mit put)",
    "example": "The drama group is going to [put on a play] by Oscar Wilde in June."
   },
   {
@@ -190,7 +193,8 @@
   {
    "en": "to evoke",
    "de": "(Gefühle) hervorrufen",
-   "example": "The old photographs [evoke] memories of my childhood."
+   "example": "The old photographs [evoke] memories of my childhood.",
+   "hint": "ein Wort"
   },
   {
    "en": "breathtaking",

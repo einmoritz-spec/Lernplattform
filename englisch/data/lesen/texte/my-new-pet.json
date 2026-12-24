@@ -112,13 +112,13 @@
    "correctIndex": 1
   },
   {
-   "question": "Lena paid for the cage herself.",
+   "question": "The hamster was a present from Lena's parents.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
-   "correctIndex": 1
+   "correctIndex": 0
   },
   {
    "question": "Biscuit is two years old.",

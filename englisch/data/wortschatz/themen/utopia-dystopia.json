@@ -69,7 +69,7 @@
   },
   {
    "en": "rebellion",
-   "de": "Auflehnung, Rebellion",
+   "de": "Rebellion, Auflehnung",
    "example": "The story ends with a failed [rebellion]."
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "en": "genetic modification",
-   "de": "genetische Veränderung",
+   "de": "genetische Veränderung (verwandt mit „modify“)",
    "example": "Through [genetic modification], babies are designed for their future class."
   },
   {
@@ -124,7 +124,7 @@
   },
   {
    "en": "fictional world",
-   "de": "erfundene Welt",
+   "de": "erfundene Welt (verwandt mit „fiction“)",
    "example": "The author builds a detailed [fictional world] with its own laws."
   },
   {
@@ -159,7 +159,7 @@
   },
   {
    "en": "dictator",
-   "de": "Gewaltherrscher(in)",
+   "de": "Diktator(in), Gewaltherrscher(in)",
    "example": "The [dictator] had his portrait hung in every classroom."
   },
   {
@@ -174,12 +174,12 @@
   },
   {
    "en": "to suppress",
-   "de": "niederschlagen, unterbinden",
-   "example": "Soldiers were sent to [suppress] the uprising."
+   "de": "niederschlagen (formelles Wort mit „press“), unterbinden",
+   "example": "Soldiers were sent to [suppress] the protests."
   },
   {
    "en": "uprising",
-   "de": "Aufstand",
+   "de": "Aufstand (darin steckt „up“)",
    "example": "The [uprising] began when bread prices rose."
   },
   {
@@ -194,7 +194,7 @@
   },
   {
    "en": "scarcity",
-   "de": "Mangel, Knappheit",
+   "de": "Knappheit (verwandt mit „scarce“), Mangel",
    "example": "In a world of [scarcity], even clean water is rationed."
   },
   {
@@ -204,13 +204,14 @@
   },
   {
    "en": "to envision",
-   "de": "sich ausmalen",
+   "de": "sich ausmalen (darin steckt „vision“)",
    "example": "Thomas More tried to [envision] a perfect island society."
   },
   {
    "en": "bleak",
    "de": "trostlos, düster",
-   "example": "The novel paints a [bleak] picture of the future."
+   "example": "The novel paints a [bleak] picture of the future.",
+   "hint": "nicht „gloomy“ oder „grim“"
   },
   {
    "en": "flawed",

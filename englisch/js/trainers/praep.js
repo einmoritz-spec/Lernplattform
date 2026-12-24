@@ -10,22 +10,25 @@ const TIME = {
 };
 // Satzrahmen, die zum Zeitausdruck passen
 const CLOCK = ['seven o\'clock', 'half past three', 'midnight', 'lunchtime', 'noon', 'sunrise'];
-const REGULAR = ['night', 'the end of the lesson', 'the morning', 'the evening', 'the afternoon', 'winter', 'the summer', 'Tuesdays', 'the weekend'];
+const REGULAR = ['night', 'the morning', 'the evening', 'the afternoon', 'winter', 'the summer', 'Tuesdays', 'the weekend'];
 const TFRAME_CLOCK = ['Let\'s meet ___ {x}.', 'The train leaves ___ {x}.', 'The alarm went off ___ {x}.', 'We have to be there ___ {x}.'];
 const TFRAME_REGULAR = ['I often feel tired ___ {x}.', 'My cousins sometimes visit us ___ {x}.', 'The streets are very quiet ___ {x}.'];
 const TFRAME_DATE = ['The museum is closed ___ {x}.', 'We are having a party ___ {x}.', 'My cousins are going to visit us ___ {x}.', 'Something strange happened ___ {x}.'];
 const TFRAME_PAST = { '2015': ['My sister was born ___ {x}.', 'This house was built ___ {x}.', 'My parents got married ___ {x}.'],
   'the 21st century': ['Smartphones changed our lives ___ {x}.'], 'the 1990s': ['My parents went to school ___ {x}.', 'This song was very popular ___ {x}.'] };
+TFRAME_PAST['the end of the lesson'] = ['Please hand in your tests ___ {x}.', 'We can talk about it ___ {x}.'];
 const timeFrames = x => TFRAME_PAST[x] || (CLOCK.includes(x) ? TFRAME_CLOCK : REGULAR.includes(x) ? TFRAME_REGULAR : TFRAME_DATE);
-// Ort: Satz | Lösung
+// Ort: Satz | Lösung. Der deutsche Hinweis legt fest, welche Lage gemeint ist (sonst passen oft mehrere Präpositionen).
 const PLACE = [
-  ['Don\'t leave your wet towel lying ___ the floor.', 'on'], ['There is some milk ___ the fridge.', 'in'], ['Wait for me ___ the bus stop.', 'at'], ['The picture is ___ the wall.', 'on'],
-  ['My keys are ___ my bag.', 'in'], ['We met ___ the station.', 'at'], ['She lives ___ London.', 'in'], ['He is sitting ___ the back of the classroom.', 'at|in'],
-  ['There\'s a spider ___ the ceiling.', 'on'], ['I read it ___ a magazine.', 'in'], ['They are ___ school right now.', 'at|in'], ['Put the plates ___ the table.', 'on'],
-  ['My grandma lives ___ the second floor.', 'on'], ['The children are playing ___ the garden.', 'in'], ['I\'ll see you ___ the party.', 'at'], ['The car is parked ___ front of the house.', 'in'],
-  ['There\'s a nice café ___ the corner.', 'on|at'], ['We stayed ___ a hotel.', 'in|at'], ['He was ___ hospital for a week.', 'in'], ['Let\'s sit ___ the shade.', 'in'],
-  ['The book is ___ the shelf.', 'on'], ['She\'s waiting ___ the entrance.', 'at|by'], ['We swam ___ the sea.', 'in'], ['I saw it ___ TV.', 'on'],
-  ['We walked ___ the bridge to the other side of the river.', 'across|over'], ['He jumped ___ the pool.', 'into|in'], ['The glass fell ___ the table and broke on the floor.', 'off'], ['The plane was flying high ___ the clouds.', 'above|over']
+  ['Don\'t leave your wet towel lying ___ (auf) the floor.', 'on'], ['There is some milk ___ (in) the fridge.', 'in|inside'], ['Wait for me ___ (an) the bus stop.', 'at'],
+  ['The picture is ___ (an) the wall.', 'on'], ['My keys are ___ (in) my bag.', 'in|inside'], ['We met ___ (am) the station.', 'at'], ['She lives ___ (in) London.', 'in'],
+  ['He is sitting ___ (hinten in) the back of the classroom.', 'at|in'], ['There\'s a spider ___ (an) the ceiling.', 'on'], ['I read it ___ a magazine.', 'in'],
+  ['They are ___ (in der) school right now.', 'at|in'], ['Put the plates ___ (auf) the table.', 'on|onto'], ['My grandma lives ___ (im) the second floor.', 'on'],
+  ['The children are playing ___ (im) the garden.', 'in'], ['I\'ll see you ___ (bei) the party.', 'at'], ['The car is parked ___ (vor) front of the house.', 'in'],
+  ['There\'s a nice café ___ (an) the corner.', 'on|at'], ['We stayed ___ (in) a hotel.', 'in|at'], ['He was ___ hospital for a week.', 'in'], ['Let\'s sit ___ (im) the shade.', 'in'],
+  ['The book is ___ (auf) the shelf.', 'on'], ['She\'s waiting ___ (am) the entrance.', 'at|by'], ['We swam ___ (im) the sea.', 'in'], ['I saw it ___ TV.', 'on'],
+  ['We walked ___ (über) the bridge to the other side of the river.', 'across|over'], ['He jumped ___ (in … hinein) the pool.', 'into|in'],
+  ['The glass fell ___ (vom … herunter) the table and broke on the floor.', 'off|from'], ['The plane was flying high ___ (über) the clouds.', 'above|over']
 ];
 // Adjektiv/Verb + Präposition: [Ausdruck, Präposition, Ergänzungen, eigene Subjekte?]
 // {poss} = my/her/… passend zum Subjekt, {refl} = myself/herself/…

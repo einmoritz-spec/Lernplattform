@@ -1813,7 +1813,9 @@
      "task": "Spontan (will): Oh, we're out of milk. I / buy / some",
      "answers": [
       "I'll buy some.",
-      "I will buy some."
+      "I will buy some.",
+      "Oh, we're out of milk. I'll buy some.",
+      "Oh, we are out of milk. I will buy some."
      ]
     },
     {

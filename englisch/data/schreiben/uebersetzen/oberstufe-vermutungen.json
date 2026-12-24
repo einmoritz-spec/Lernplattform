@@ -207,7 +207,9 @@
       "It is said that the company is cutting 500 jobs",
       "It is said that the company will cut 500 jobs",
       "It is reported that the company is cutting 500 jobs",
-      "It is reported that the company will cut 500 jobs"
+      "It is reported that the company will cut 500 jobs",
+      "The company is to cut 500 jobs",
+      "The company is to cut five hundred jobs"
      ]
     }
    ]
@@ -248,7 +250,10 @@
       "You could at least have rung",
       "You might at least have called",
       "You might at least have phoned",
-      "You might at least have rung"
+      "You might at least have rung",
+      "You could have called at least",
+      "You could have phoned at least",
+      "You could have rung at least"
      ]
     },
     {

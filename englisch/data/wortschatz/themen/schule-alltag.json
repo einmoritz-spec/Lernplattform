@@ -49,8 +49,8 @@
   },
   {
    "en": "exam",
-   "de": "Prüfung",
-   "example": "We have a maths [exam] on Friday."
+   "de": "Prüfung, Examen",
+   "example": "She passed her A-level maths [exam] last summer."
   },
   {
    "en": "to learn",
@@ -65,7 +65,7 @@
   {
    "en": "pupil",
    "de": "Schüler(in)",
-   "example": "Our school has about six hundred [pupils]."
+   "example": "Our primary school has about six hundred [pupils]."
   },
   {
    "en": "headteacher",

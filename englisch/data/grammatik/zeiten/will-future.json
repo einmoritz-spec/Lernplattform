@@ -243,7 +243,9 @@
       "'ll still play",
       "still play",
       "are still playing",
-      "'re still playing"
+      "'re still playing",
+      "will still be playing",
+      "'ll still be playing"
      ],
      [
       "won't have given up",
@@ -1543,7 +1545,14 @@
       "I'll make tea.",
       "I will make tea.",
       "I'll make some tea.",
-      "I will make some tea."
+      "I will make some tea.",
+      "I'll make you some tea.",
+      "I will make you some tea.",
+      "I'll make you a cup of tea.",
+      "I will make you a cup of tea.",
+      "I'll make a cup of tea.",
+      "I will make a cup of tea.",
+      "I'll make you tea."
      ]
     },
     {

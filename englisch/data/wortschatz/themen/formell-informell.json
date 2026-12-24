@@ -94,7 +94,7 @@
   },
   {
    "en": "to be up for",
-   "de": "Lust haben auf (locker)",
+   "de": "Lust haben auf (locker mit „up“)",
    "example": "Who wants pizza tonight? – I'd definitely [be up for] that!"
   },
   {
@@ -104,7 +104,7 @@
   },
   {
    "en": "to chill out",
-   "de": "chillen, entspannen (locker)",
+   "de": "chillen (locker mit „out“), entspannen",
    "example": "Let's just [chill out] on the sofa tonight."
   },
   {
@@ -135,17 +135,19 @@
   {
    "en": "Could you possibly …?",
    "de": "Wäre es Ihnen vielleicht möglich (… zu tun)?",
-   "example": "[Could you possibly] let me know the opening hours?"
+   "example": "[Could you possibly] let me know the opening hours?",
+   "hint": "mit „Could“"
   },
   {
    "en": "I am afraid that …",
-   "de": "Leider muss ich mitteilen (dass …)",
+   "de": "Leider muss ich mitteilen (dass … – mit „I am“)",
    "example": "[I am afraid that] the course is already fully booked."
   },
   {
    "en": "Further to …",
    "de": "Bezugnehmend auf …",
-   "example": "[Further to] our telephone conversation, I am sending you the details."
+   "example": "[Further to] our telephone conversation, I am sending you the details.",
+   "hint": "zwei Wörter – das erste mit F"
   },
   {
    "en": "Thank you in advance.",
@@ -165,7 +167,8 @@
   {
    "en": "to request",
    "de": "ersuchen um, anfordern",
-   "example": "Visitors are kindly asked to [request] a ticket at the front desk."
+   "example": "Visitors are kindly asked to [request] a ticket at the front desk.",
+   "hint": "Wort mit r"
   },
   {
    "en": "to obtain",
@@ -189,7 +192,7 @@
   },
   {
    "en": "guy",
-   "de": "Typ, Kerl (locker)",
+   "de": "Typ (locker – Wort mit g), Kerl",
    "example": "Who's that [guy] in the yellow jacket?"
   },
   {

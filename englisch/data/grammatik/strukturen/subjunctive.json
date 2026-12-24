@@ -81,7 +81,7 @@
   "mittel": [
    {
     "title": "Letter from the Residents",
-    "text": "We demand that the council ___ (repair) the playground at once. It is essential that every swing ___ (be) checked. We also recommend that a fence ___ (be) put up. We are anxious that no child ___ (get) hurt. If the mayor ___ (be) to visit, she would see the problem herself.",
+    "text": "We demand that the council ___ (repair) the playground at once. It is essential that every swing ___ (be) checked. We also recommend that a fence ___ (be) put up. We also ask that dogs ___ (not / allow) on the grass. If the mayor ___ (be) to visit, she would see the problem herself.",
     "blanks": [
      [
       "repair",
@@ -96,8 +96,8 @@
       "should be"
      ],
      [
-      "get",
-      "should get"
+      "not be allowed",
+      "should not be allowed"
      ],
      [
       "were"
@@ -233,7 +233,7 @@
   "profi": [
    {
     "title": "A Motion in the Debating Club",
-    "text": "Be it ___ (resolve) that this house ___ (support) votes at sixteen. The chair moved that each speaker ___ (be) given five minutes. The opposition asked that the vote ___ (not / be) taken before the break. ___ be it from me to interrupt, said the judge, but it is essential that everybody ___ (remain) polite. ___ it to say that the evening was lively. If only the discussion ___ (be) shorter!",
+    "text": "Be it ___ (resolve) that this house ___ (support) votes at sixteen. The chair moved that each speaker ___ (be) given five minutes. The opposition asked that the vote ___ (not / be) taken before the break. ___ be it from me to interrupt, said the judge, but it is essential that everybody ___ (remain) polite. ___ it to say that the evening was lively. If only such debates ___ (be) shorter!",
     "blanks": [
      [
       "resolved"
@@ -261,9 +261,7 @@
       "Suffice"
      ],
      [
-      "were",
-      "had been",
-      "was"
+      "were"
      ]
     ]
    }
@@ -1352,7 +1350,7 @@
    "format": "free",
    "title": "Fehler korrigieren",
    "subtitle": "Höflich, aber falsch",
-   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig (mit that).",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig (wo es passt mit that).",
    "items": [
     {
      "task": "I suggest him to take the train.",
@@ -1464,22 +1462,30 @@
      ]
     },
     {
-     "sentence": "It is essential that every pupil brings a pencil.",
-     "wrong": 6,
+     "sentence": "It is essential that every pupil to bring a pencil.",
+     "wrong": [
+      6,
+      7
+     ],
      "answers": [
       "bring",
       "should bring"
      ]
     },
     {
-     "sentence": "If I was to tell you the truth, you wouldn't believe me.",
-     "wrong": 2,
+     "sentence": "If I would tell you the truth, you wouldn't believe me.",
+     "wrong": [
+      2,
+      3
+     ],
      "answers": [
-      "were"
+      "told",
+      "were to tell",
+      "was to tell"
      ]
     },
     {
-     "sentence": "We recommend that the museum stays open longer.",
+     "sentence": "We recommend that the museum staying open longer.",
      "wrong": 5,
      "answers": [
       "stay",

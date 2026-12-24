@@ -4,8 +4,9 @@
  "words": [
   {
    "en": "Can you help me, please?",
-   "de": "Kannst du / Können Sie mir bitte helfen?",
-   "example": "[Can you help me, please]? I'm stuck on number three."
+   "de": "Kannst du mir bitte helfen?",
+   "example": "[Can you help me, please]? I'm stuck on number three.",
+   "hint": "mit „Can“"
   },
   {
    "en": "How do you say … in English?",
@@ -105,7 +106,8 @@
   {
    "en": "Pardon?",
    "de": "Wie bitte?",
-   "example": "[Pardon]? I didn't hear you."
+   "example": "[Pardon]? I didn't hear you.",
+   "hint": "Wort mit P"
   },
   {
    "en": "Well done!",
@@ -115,7 +117,8 @@
   {
    "en": "What's for homework?",
    "de": "Was haben wir als Hausaufgabe auf?",
-   "example": "The lesson is nearly over. [What's for homework]?"
+   "example": "The lesson is nearly over. [What's for homework]?",
+   "hint": "mit „for“"
   },
   {
    "en": "Open your books at page …",
@@ -125,12 +128,14 @@
   {
    "en": "to read aloud",
    "de": "laut vorlesen",
-   "example": "Who would like to [read aloud] the first paragraph?"
+   "example": "Who would like to [read aloud] the first paragraph?",
+   "hint": "Wort mit a"
   },
   {
    "en": "Take out your books.",
    "de": "Holt eure Bücher heraus.",
-   "example": "Sit down, please, and [take out your books]."
+   "example": "Sit down, please, and [take out your books].",
+   "hint": "mit „take“"
   },
   {
    "en": "glue stick",

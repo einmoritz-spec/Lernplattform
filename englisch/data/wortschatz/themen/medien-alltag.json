@@ -54,8 +54,8 @@
   },
   {
    "en": "to play games",
-   "de": "am Computer spielen",
-   "example": "I'm allowed to [play games] for one hour a day."
+   "de": "Spiele spielen",
+   "example": "I'm allowed to [play games] on my computer for one hour a day."
   },
   {
    "en": "to download",
@@ -100,7 +100,8 @@
   {
    "en": "to switch over",
    "de": "umschalten",
-   "example": "This film is boring. Let's [switch over] to the other channel."
+   "example": "This film is boring. Let's [switch over] to the other channel.",
+   "hint": "mit „switch“"
   },
   {
    "en": "password",
@@ -160,7 +161,8 @@
   {
    "en": "remote control",
    "de": "Fernbedienung",
-   "example": "Where's the [remote control]? I want to change the channel."
+   "example": "Where's the [remote control]? I want to change the channel.",
+   "hint": "zwei Wörter"
   },
   {
    "en": "to record",

@@ -44,7 +44,9 @@
       "would have had",
       "'d have had",
       "could have had",
-      "might have had"
+      "might have had",
+      "would have",
+      "'d have"
      ]
     ]
    },
@@ -175,11 +177,14 @@
       "'d have visited"
      ],
      [
-      "come"
+      "come",
+      "came"
      ],
      [
       "will practise",
-      "'ll practise"
+      "'ll practise",
+      "would practise",
+      "'d practise"
      ]
     ]
    },
@@ -1414,7 +1419,11 @@
       "If we lived nearer, we would have visited you.",
       "If we lived nearer, we'd have visited you.",
       "We would have visited you if we lived nearer.",
-      "We'd have visited you if we lived nearer."
+      "We'd have visited you if we lived nearer.",
+      "If we hadn't lived so far away, we would have visited you.",
+      "We would have visited you if we hadn't lived so far away.",
+      "If we hadn't lived far away, we would have visited you.",
+      "We would have visited you if we hadn't lived far away."
      ]
     }
    ]
@@ -1479,7 +1488,7 @@
      ]
     },
     {
-     "task": "If you would have come, you had met my cousin.",
+     "task": "If you would have come, you would have met my cousin.",
      "answers": [
       "If you had come, you would have met my cousin.",
       "If you had come, you'd have met my cousin.",

@@ -20,7 +20,7 @@
   {
    "en": "taxpayer",
    "de": "Steuerzahler(in)",
-   "example": "The new stadium was paid for by the [taxpayer]."
+   "example": "Every [taxpayer] has to help pay for the new stadium."
   },
   {
    "en": "law",
@@ -30,7 +30,7 @@
   {
    "en": "to govern",
    "de": "regieren",
-   "example": "The winner of the election will [govern] the country for four years."
+   "example": "The coalition found it hard to [govern] without a majority."
   },
   {
    "en": "welfare state",
@@ -40,7 +40,7 @@
   {
    "en": "subsidy",
    "de": "staatlicher Zuschuss, Subvention",
-   "example": "Farmers receive a [subsidy] from the government for protecting the landscape."
+   "example": "A government [subsidy] keeps the price of bus tickets low."
   },
   {
    "en": "homelessness",
@@ -65,7 +65,7 @@
   {
    "en": "to ban",
    "de": "verbieten",
-   "example": "Some politicians want to [ban] adverts for sweets on children's TV."
+   "example": "Some politicians want to [ban] adverts for sweets from children's TV."
   },
   {
    "en": "issue",
@@ -115,17 +115,18 @@
   {
    "en": "demonstration",
    "de": "Kundgebung, Demonstration",
-   "example": "About 5,000 people marched in the [demonstration]."
+   "example": "Thousands of people took to the streets in a mass [demonstration]."
   },
   {
    "en": "ruling party",
-   "de": "Regierungspartei",
+   "de": "Regierungspartei (wörtlich: herrschende Partei)",
    "example": "The [ruling party] lost many votes, so it can no longer govern alone."
   },
   {
    "en": "to stand up to",
    "de": "die Stirn bieten",
-   "example": "It takes courage to [stand up to] a powerful government."
+   "example": "It takes courage to [stand up to] a powerful government.",
+   "hint": "3 Wörter"
   },
   {
    "en": "policy",
@@ -145,7 +146,8 @@
   {
    "en": "contender",
    "de": "Anwärter(in) auf ein Amt",
-   "example": "There are three [contenders] for the post of mayor."
+   "example": "There are three [contenders] for the post of mayor.",
+   "hint": "nicht: candidate"
   },
   {
    "en": "authorities",
@@ -164,13 +166,15 @@
   },
   {
    "en": "to take action",
-   "de": "handeln, aktiv werden",
-   "example": "We cannot just wait; we have to [take action] now."
+   "de": "Maßnahmen ergreifen",
+   "example": "We cannot just wait; we have to [take action] now.",
+   "hint": "2 Wörter"
   },
   {
    "en": "jobless",
    "de": "erwerbslos",
-   "example": "After the factory closed, hundreds of workers were suddenly [jobless]."
+   "example": "After the factory closed, hundreds of workers were suddenly [jobless].",
+   "hint": "nicht: unemployed"
   },
   {
    "en": "corruption",
@@ -180,7 +184,8 @@
   {
    "en": "welfare benefits",
    "de": "Sozialleistungen",
-   "example": "Families with very low incomes can apply for [welfare benefits]."
+   "example": "Families with very low incomes can apply for [welfare benefits].",
+   "hint": "2 Wörter"
   },
   {
    "en": "to reform",
@@ -190,7 +195,8 @@
   {
    "en": "public debate",
    "de": "öffentliche Debatte",
-   "example": "The new law started a heated [public debate]."
+   "example": "The new law started a heated [public debate].",
+   "hint": "2 Wörter"
   },
   {
    "en": "integration",
@@ -200,12 +206,14 @@
   {
    "en": "to strengthen",
    "de": "stärken",
-   "example": "Lessons about politics can [strengthen] young people's trust in democracy."
+   "example": "Lessons about politics can [strengthen] young people's trust in democracy.",
+   "hint": "nicht: boost"
   },
   {
    "en": "socially disadvantaged",
    "de": "sozial benachteiligt",
-   "example": "The scholarship helps students from [socially disadvantaged] families."
+   "example": "The scholarship helps students from [socially disadvantaged] families.",
+   "hint": "2 Wörter"
   }
  ]
 }

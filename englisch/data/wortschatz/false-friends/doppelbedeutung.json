@@ -128,7 +128,7 @@
      "options": [
       "Turnhalle",
       "Gymnasium",
-      "Sporthalle"
+      "Schwimmbad"
      ],
      "correctIndex": 0
     },
@@ -332,11 +332,11 @@
      "correctIndex": 1
     },
     {
-     "question": "'We sat on a big rock by the sea.' — Was bedeutet 'rock' hier?",
+     "question": "'Dad parked the car in the drive.' — Was bedeutet 'drive' hier?",
      "options": [
-      "Rock",
-      "Kleid",
-      "Fels"
+      "Fahrt",
+      "Antrieb",
+      "Einfahrt"
      ],
      "correctIndex": 2
     }
@@ -570,11 +570,11 @@
     {
      "question": "'My little brother is such a pest!' — Was bedeutet 'pest' hier?",
      "options": [
-      "Schädling",
       "Pest",
-      "Plage"
+      "Schädling",
+      "Nervensäge"
      ],
-     "correctIndex": 0
+     "correctIndex": 2
     },
     {
      "question": "'Take one dose of this medicine every morning.' — Was bedeutet 'dose' hier?",
@@ -1457,7 +1457,7 @@
      "correctIndex": 2
     },
     {
-     "question": "Wie sagt man „Mailbox“ auf Englisch?",
+     "question": "Wie sagt man „Mailbox“ (am Handy, für gesprochene Nachrichten) auf Englisch?",
      "options": [
       "voicemail",
       "mailbox",
@@ -1577,12 +1577,12 @@
      "correctIndex": 2
     },
     {
-     "question": "Wie sagt man „Wellness“ auf Englisch?",
+     "question": "Wie sagt man „Wellnessbereich“ (Sauna, Massagen) im Hotel auf Englisch?",
      "options": [
       "spa",
-      "wellness",
-      "wellbeing",
-      "fitness"
+      "welfare",
+      "comfort zone",
+      "fitness studio"
      ],
      "correctIndex": 0
     },

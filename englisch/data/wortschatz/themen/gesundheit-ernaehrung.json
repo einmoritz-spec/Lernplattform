@@ -19,8 +19,8 @@
   },
   {
    "en": "to feel sick",
-   "de": "mir ist schlecht, sich übergeben müssen",
-   "example": "I [feel sick] after that roller coaster."
+   "de": "mir ist schlecht",
+   "example": "Please don't offer me any food – I [feel sick] after that roller coaster."
   },
   {
    "en": "symptom",
@@ -95,7 +95,7 @@
   {
    "en": "contagious",
    "de": "ansteckend",
-   "example": "Chickenpox is very [contagious], so stay at home."
+   "example": "Yawning is [contagious]: when one person starts, everybody does it."
   },
   {
    "en": "treatment",
@@ -109,7 +109,7 @@
   },
   {
    "en": "sickness bug",
-   "de": "Magen-Darm-Infekt",
+   "de": "Magen-Darm-Infekt (wörtlich: „Übelkeits-Virus“)",
    "example": "Half the class is at home with a [sickness bug]."
   },
   {
@@ -145,22 +145,25 @@
   {
    "en": "to faint",
    "de": "ohnmächtig werden",
-   "example": "It was so hot that I thought I was going to [faint]."
+   "example": "It was so hot that I thought I was going to [faint].",
+   "hint": "ein Wort"
   },
   {
    "en": "to get enough sleep",
-   "de": "ausreichend schlafen",
+   "de": "genug Schlaf bekommen",
    "example": "You can't concentrate if you don't [get enough sleep]."
   },
   {
    "en": "to keep fit",
    "de": "sich fit halten",
-   "example": "My grandma goes swimming every day to [keep fit]."
+   "example": "My grandma goes swimming every day to [keep fit].",
+   "hint": "mit „keep“"
   },
   {
    "en": "to put on weight",
    "de": "zunehmen",
-   "example": "If you eat lots of sweets and never move, you'll [put on weight]."
+   "example": "If you eat lots of sweets and never move, you'll [put on weight].",
+   "hint": "Wendung mit „put“"
   },
   {
    "en": "to lose weight",
@@ -195,7 +198,7 @@
   {
    "en": "vegetarian",
    "de": "vegetarisch",
-   "example": "She doesn't eat meat or fish – she's [vegetarian]."
+   "example": "She doesn't eat meat or fish because she follows a [vegetarian] diet."
   },
   {
    "en": "immune system",
@@ -204,7 +207,7 @@
   },
   {
    "en": "vaccination",
-   "de": "Impfung",
+   "de": "Impfung (förmliches Wort)",
    "example": "You need a [vaccination] before you travel to some countries."
   }
  ]

@@ -263,7 +263,7 @@
   "profi": [
    {
     "title": "An Open Letter",
-    "text": "Dear editor, last month the council closed our youth centre. I wish the councillors ___ (ask) us before they took the decision. Had they done so, they ___ (realise) how much the place means to us. I wish they ___ (not / treat) young people as if our opinions ___ (not / matter). It is high time they ___ (visit) a school and listened. We would rather they ___ (spend) less on brochures and more on people. If only someone on the council ___ (grow) up without a safe place to go, they might understand.",
+    "text": "Dear editor, last month the council closed our youth centre. I wish the councillors ___ (ask) us before they took the decision. Had they done so, they ___ (realise) how much the place means to us. I wish they ___ (not / treat) us as if our opinions ___ (not / matter). It is high time they ___ (visit) a school and listened. We would rather they ___ (spend) less on brochures and more on people. If only someone on the council ___ (grow) up without a safe place to go, they might understand.",
     "blanks": [
      [
       "had asked"
@@ -970,7 +970,8 @@
       ],
       [
        "let",
-       "have let"
+       "have let",
+       "had let"
       ]
      ]
     }

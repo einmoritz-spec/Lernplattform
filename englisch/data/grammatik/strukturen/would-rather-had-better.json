@@ -136,13 +136,16 @@
     "blanks": [
      [
       "hadn't told",
-      "had not told"
+      "had not told",
+      "didn't tell",
+      "did not tell"
      ],
      [
       "knew"
      ],
      [
-      "had heard"
+      "had heard",
+      "heard"
      ],
      [
       "hold"
@@ -1120,7 +1123,7 @@
     "It is high time we cleaned the garage.",
     "I'd rather you didn't wear my jacket.",
     "Would you prefer to sit by the window?",
-    "She would rather walk than wait for the bus.",
+    "She would rather starve than eat mushrooms.",
     "Hadn't we better ask someone for directions?"
    ]
   },
@@ -1210,7 +1213,9 @@
      "task": "would rather: I regret that we didn't stay (we)",
      "answers": [
       "I would rather we had stayed.",
-      "I'd rather we had stayed."
+      "I'd rather we had stayed.",
+      "We would rather have stayed.",
+      "We'd rather have stayed."
      ]
     },
     {
@@ -1495,8 +1500,8 @@
    "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
    "pairs": [
     {
-     "left": "Shall I tell your parents?",
-     "right": "No, I'd rather you didn't."
+     "left": "Are you going to tell my parents?",
+     "right": "No, I'd rather you told them yourself."
     },
     {
      "left": "Would you like to join us?",

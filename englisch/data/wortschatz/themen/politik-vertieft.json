@@ -155,7 +155,8 @@
   {
    "en": "ballot",
    "de": "geheime Abstimmung",
-   "example": "The workers held a [ballot] on whether to strike."
+   "example": "The workers held a [ballot] on whether to strike.",
+   "hint": "ein Wort"
   },
   {
    "en": "polling station",
@@ -165,7 +166,8 @@
   {
    "en": "to run for office",
    "de": "für ein Amt kandidieren",
-   "example": "She decided to [run for office] in her home town."
+   "example": "She decided to [run for office] in her home town.",
+   "hint": "nicht: stand for"
   },
   {
    "en": "incumbent",
@@ -175,17 +177,20 @@
   {
    "en": "landslide victory",
    "de": "Erdrutschsieg",
-   "example": "The party won a [landslide victory] with a majority of over 150 seats."
+   "example": "The party won a [landslide victory] with a majority of over 150 seats.",
+   "hint": "zwei Wörter"
   },
   {
    "en": "to hold to account",
    "de": "zur Rechenschaft ziehen",
-   "example": "A free press helps to [hold to account] those in power."
+   "example": "Those in power must be [held to account] by a free press.",
+   "hint": "mit „account“"
   },
   {
    "en": "to implement",
    "de": "umsetzen",
-   "example": "The government failed to [implement] its promises."
+   "example": "The government failed to [implement] the reforms it had announced.",
+   "hint": "nicht: carry out"
   },
   {
    "en": "to ratify",

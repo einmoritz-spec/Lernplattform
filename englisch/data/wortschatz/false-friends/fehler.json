@@ -31,10 +31,15 @@
      ]
     },
     {
-     "task": "Also, I am going to the cinema tonight.",
+     "task": "It was raining, also we stayed at home.",
      "answers": [
-      "So, I am going to the cinema tonight.",
-      "Well, I am going to the cinema tonight."
+      "It was raining, so we stayed at home.",
+      "It was raining, so we stayed home.",
+      "It was raining, and so we stayed at home.",
+      "It was raining, and therefore we stayed at home.",
+      "It was raining, therefore we stayed at home.",
+      "As it was raining, we stayed at home.",
+      "Because it was raining, we stayed at home."
      ]
     },
     {
@@ -182,7 +187,8 @@
       "My little sister is a very good girl – she always does what Mum says.",
       "My little sister is a very well-behaved girl – she always does what Mum says.",
       "My little sister is a very good girl - she always does what Mum says.",
-      "My little sister is a very well-behaved girl - she always does what Mum says."
+      "My little sister is a very well-behaved girl - she always does what Mum says.",
+      "My little sister is a very obedient girl – she always does what Mum says."
      ]
     },
     {
@@ -236,7 +242,8 @@
      "answers": [
       "Put your books into your folder.",
       "Put your books into your bag.",
-      "Put your books into your school bag."
+      "Put your books into your school bag.",
+      "Put your books into your schoolbag."
      ]
     },
     {
@@ -406,7 +413,8 @@
       "We stayed in a nice guesthouse near the beach.",
       "We stayed in a nice B&B near the beach.",
       "We stayed in a nice bed and breakfast near the beach.",
-      "We stayed in a nice hotel near the beach."
+      "We stayed in a nice hotel near the beach.",
+      "We stayed in a nice guest house near the beach."
      ]
     },
     {
@@ -440,11 +448,11 @@
      ]
     },
     {
-     "task": "Her summary was short and pregnant.",
+     "task": "Her summary was clear and pregnant.",
      "answers": [
-      "Her summary was short and concise.",
-      "Her summary was short and to the point.",
-      "Her summary was short and succinct."
+      "Her summary was clear and concise.",
+      "Her summary was clear and succinct.",
+      "Her summary was clear and to the point."
      ]
     },
     {
@@ -526,7 +534,8 @@
       "My father works for a big car company.",
       "My father works for a big car corporation.",
       "My father works for a big car firm.",
-      "My father works for a big car manufacturer."
+      "My father works for a big car manufacturer.",
+      "My father works for a big car group."
      ]
     },
     {
@@ -563,7 +572,8 @@
      "task": "Our teacher was very consequent – she never let anyone break the rules.",
      "answers": [
       "Our teacher was very consistent – she never let anyone break the rules.",
-      "Our teacher was very consistent - she never let anyone break the rules."
+      "Our teacher was very consistent - she never let anyone break the rules.",
+      "Our teacher was very strict – she never let anyone break the rules."
      ]
     },
     {
@@ -673,7 +683,8 @@
       "My uncle has a strange habit – he collects old train tickets.",
       "My uncle has a quirk - he collects old train tickets.",
       "My uncle has an obsession - he collects old train tickets.",
-      "My uncle has a strange habit - he collects old train tickets."
+      "My uncle has a strange habit - he collects old train tickets.",
+      "My uncle has an odd habit – he collects old train tickets."
      ]
     },
     {

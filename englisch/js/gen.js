@@ -50,7 +50,7 @@ const VERBS = [
   ['visit', ['{poss} grandparents', 'the museum', 'London', 'an old castle'], ''],
   ['buy', ['some bread', 'a new jacket', 'concert tickets', 'fresh vegetables at the market'], ''],
   ['cook', ['dinner', 'spaghetti', 'a vegetable curry'], 'd'],
-  ['clean', ['the kitchen', 'the bathroom', 'the car', '{poss} bike'], 'd'],
+  ['clean', ['the kitchen', 'the bathroom', 'the car', '{poss} bike{pl}'], 'd'],
   ['ride', ['a horse', '{poss} bike{pl} to school', '{poss} bike{pl} in the park'], 'd'],
   ['meet', ['{poss} friends', 'the new neighbours', '{poss} cousins in town'], ''],
   ['learn', ['English', 'the new words', 'a poem by heart'], 'd'],
@@ -146,13 +146,17 @@ const CHILD = /^(Tom|Emma|Jonas|Mia|My sister|My brother|Lisa and Ben|The twins|
 let WHO = null, TPL = '';
 function fits(comp){
   const s = WHO?.s || '';
-  if(ADULT.test(s) && /by heart|school|maths test|exams|for the test|homework|essay|\{poss\} project|new vocabulary|new words|canteen|classroom|teacher|the exam|good mark|doctor|\{poss\} (grand|dad|sister)|dad in the garden/.test(comp)) return false;
+  if(ADULT.test(s) && /by heart|school|maths test|exams|for the test|homework|essay|\{poss\} project|new vocabulary|new words|canteen|classroom|teacher|the exam|good mark|doctor|\{poss\} (grand|dad|sister)|dad in the garden|to drive/.test(comp)) return false;
   if(CHILD.test(s) && /to work|the van|tractor|^maths$|the children a song|the job/.test(comp)) return false;
   if(/sister/.test(s) && /sister/.test(comp)) return false;
   if(/neighbours/.test(s) && /neighbours/.test(comp)) return false;
   if(/^(I|We|My best friend and I)$/.test(s) && /us again/.test(comp)) return false;
   if(/summer/.test(TPL) && /canteen|school|maths test|exams|for the test|new vocabulary|new words|classroom|teacher/.test(comp)) return false;
   if(/night|tonight|p\.m\.|in the evening|every afternoon|after school|Saturdays|weekend/.test(TPL) && /breakfast|canteen|to school|to work/.test(comp)) return false;
+  if(/2019|last summer/i.test(TPL) && /^(the train|the bus|a message|some bread|a cup of tea|breakfast|the dishes|\{poss\} homework|English|to the head teacher)$/.test(comp)) return false;
+  if(WHO?.p === 4 && comp === 'the job') return false;   // mehrere bekommen nicht „den“ Job
+  if(/since|for ages|for two hours|all (morning|afternoon)|very long|How long/.test(TPL) && /cup of tea|hot chocolate|orange juice|breakfast|ice cream|to school/.test(comp)) return false;
+  if(/with \{poss\} friends/.test(TPL) && /with |friends|cousin|room/.test(comp)) return false;
   if(/I hope|I'm afraid/.test(TPL) && /^(late|on Mars|\{a:doctor\}|help with the project)$/.test(comp)) return false;
   if(/one day/.test(TPL) && /^(late|help with the project|a great time|\{poss\} keys)$/.test(comp)) return false;
   return true;
@@ -363,6 +367,8 @@ function single(t, kind){
     blanks = [g[0].map(x => x + part)];
     sentence = sentence.replace('{V}', `___ (${kind === 'neg' ? 'not / ' : ''}${a.verb})`);
   }
+  // Erfahrung bis jetzt: „has been swimming“ ist genauso richtig wie „has gone swimming“
+  if(t === 'present-perfect' && v === 'go') blanks = blanks.map(g => g.flatMap(x => /\bgone\b/.test(x) ? [x, x.replace('gone', 'been')] : [x]));
   sentence = fillTokens(sentence.replace('{C}', a.c), S);
   if(/^___/.test(sentence)) blanks[0] = blanks[0].map(cap);
   return { sentence, blanks, tense: T.name, topic: T.topic, why: T.why + (kind === 'neg' ? ' · verneint' : kind === 'q' ? ' · Frage' : ''), kind, tenses: [t] };

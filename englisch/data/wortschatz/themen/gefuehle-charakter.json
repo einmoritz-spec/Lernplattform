@@ -64,7 +64,7 @@
   },
   {
    "en": "anxious",
-   "de": "ängstlich, beklommen",
+   "de": "ängstlich besorgt (verwandt mit „anxiety“), beklommen",
    "example": "She felt [anxious] before the exam."
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "en": "guilty conscience",
-   "de": "schlechtes Gewissen",
+   "de": "schlechtes Gewissen (wörtlich: „schuldiges“)",
    "example": "I had a [guilty conscience] because I had forgotten her birthday."
   },
   {
@@ -160,12 +160,13 @@
   {
    "en": "to feel like",
    "de": "Lust haben auf",
-   "example": "I don't [feel like] going out tonight – I'm too tired."
+   "example": "I don't [feel like] going out tonight – I'm too tired.",
+   "hint": "Wendung mit „feel“"
   },
   {
    "en": "to get on someone's nerves",
    "de": "jemandem auf die Nerven gehen",
-   "example": "Loud chewing can really [get on someone's nerves]."
+   "example": "I hate sitting next to him at lunch: his loud chewing really [gets on my nerves]."
   },
   {
    "en": "cheerful",
@@ -199,7 +200,7 @@
   },
   {
    "en": "easy-going",
-   "de": "unkompliziert, locker",
+   "de": "unkompliziert (darin steckt „easy“), locker",
    "example": "Our teacher is [easy-going] and doesn't get angry about small things."
   },
   {

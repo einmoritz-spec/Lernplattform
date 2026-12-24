@@ -19,13 +19,14 @@
   },
   {
    "en": "historical context",
-   "de": "historischer Hintergrund",
-   "example": "To understand the speech, you need to know its [historical context]."
+   "de": "historischer Kontext",
+   "example": "To understand the speech, you have to see it in its [historical context]."
   },
   {
    "en": "storyline",
    "de": "Handlungsstrang",
-   "example": "The second [storyline] follows the girl's brother."
+   "example": "The second [storyline] follows the girl's brother.",
+   "hint": "ein Wort, nicht: plot line"
   },
   {
    "en": "climax",
@@ -69,8 +70,9 @@
   },
   {
    "en": "intended readership",
-   "de": "angesprochene Leserschaft",
-   "example": "The simple language suggests that the [intended readership] is children."
+   "de": "beabsichtigte Leserschaft",
+   "example": "The simple language suggests that the book's [intended readership] is children.",
+   "hint": "nicht: target audience"
   },
   {
    "en": "style",
@@ -115,7 +117,8 @@
   {
    "en": "to substantiate",
    "de": "belegen, untermauern",
-   "example": "Use quotations to [substantiate] your interpretation."
+   "example": "Use quotations to [substantiate] your interpretation.",
+   "hint": "nicht: support, back up"
   },
   {
    "en": "to illustrate",
@@ -130,7 +133,8 @@
   {
    "en": "to depict",
    "de": "schildern",
-   "example": "The novel [depicts] life in a small fishing village."
+   "example": "The novel [depicts] life in a small fishing village.",
+   "hint": "nicht: portray"
   },
   {
    "en": "to highlight",
@@ -140,7 +144,7 @@
   {
    "en": "to create an effect",
    "de": "eine Wirkung erzeugen",
-   "example": "Short sentences can [create an effect] of panic."
+   "example": "Short sentences can [create an effect] that makes the reader feel the character's panic."
   },
   {
    "en": "metaphor",
@@ -194,7 +198,7 @@
   },
   {
    "en": "rhetorical device",
-   "de": "Stilmittel",
+   "de": "rhetorisches Mittel, Stilmittel",
    "example": "Irony is a [rhetorical device] that says the opposite of what is meant."
   },
   {

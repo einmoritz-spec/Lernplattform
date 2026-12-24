@@ -626,7 +626,7 @@
      ]
     },
     {
-     "sentence": "Why ___ she ___ (have) her nose pierced?",
+     "sentence": "Why ___ she ___ (have) her nose pierced last week?",
      "blanks": [
       [
        "did"
@@ -1662,7 +1662,11 @@
      "answers": [
       "I had my bike repaired.",
       "I got my bike repaired.",
-      "I have had my bike repaired."
+      "I have had my bike repaired.",
+      "I have my bike repaired.",
+      "I get my bike repaired.",
+      "I'm having my bike repaired.",
+      "I'm getting my bike repaired."
      ]
     },
     {

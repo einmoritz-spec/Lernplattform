@@ -49,13 +49,13 @@
   },
   {
    "en": "to clear-cut",
-   "de": "kahlschlagen, komplett roden",
+   "de": "kahlschlagen (Zusammensetzung mit „cut“), komplett roden",
    "example": "If companies [clear-cut] a forest, many animals lose their home."
   },
   {
-   "en": "fauna and flora",
-   "de": "Tier- und Pflanzenwelt",
-   "example": "The national park protects the local [fauna and flora]."
+   "en": "flora and fauna",
+   "de": "Pflanzen- und Tierwelt (lateinische Fachbegriffe)",
+   "example": "The national park protects the local [flora and fauna]."
   },
   {
    "en": "to conserve",
@@ -134,7 +134,7 @@
   },
   {
    "en": "shopper",
-   "de": "Käufer(in)",
+   "de": "Käufer(in) im Laden (verwandt mit „shop“)",
    "example": "A careful [shopper] reads the small print before putting something in the basket."
   },
   {
@@ -160,7 +160,7 @@
   {
    "en": "coral reef",
    "de": "Korallenriff",
-   "example": "Warmer oceans are bleaching the [coral reef]."
+   "example": "Warmer oceans are bleaching the [coral reefs]."
   },
   {
    "en": "overfishing",
@@ -170,7 +170,8 @@
   {
    "en": "to dwindle",
    "de": "schwinden, immer weniger werden",
-   "example": "The number of hedgehogs in our gardens continues to [dwindle]."
+   "example": "The number of hedgehogs in our gardens continues to [dwindle].",
+   "hint": "nicht „decline“"
   },
   {
    "en": "to restore",

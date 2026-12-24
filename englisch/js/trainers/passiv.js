@@ -27,7 +27,7 @@ const T = {
     pas: pl => [pl ? 'were' : 'was'], act: v => past(v) },
   perfect: { name: 'Present Perfect', time: ['already', 'just', 'recently'],
     pas: pl => [pl ? 'have been' : 'has been'], act: (v, pl) => `${pl ? 'have' : 'has'} ${pp(v)}` },
-  future: { name: 'will-Future', time: ['tomorrow', 'next week', 'next year'],
+  future: { name: 'will-Future', time: ['tomorrow', 'next week', 'soon'],
     pas: () => ['will be'], act: v => `will ${v}` },
   modal: { name: 'mit Modalverb', time: ['today', 'soon', 'before Friday'], modal: ['must', 'can', 'should'],
     pas: () => ['must be'], act: v => `must ${v}` },
@@ -36,6 +36,10 @@ const T = {
   pastperfect: { name: 'Past Perfect', time: ['before we arrived', 'by the time we got there'],
     pas: () => ['had been'], act: v => `had ${pp(v)}` }
 };
+// Zeitangabe muss zur Handlung passen (eine Brücke baut niemand „gestern“, ein Abendessen kocht niemand „2019“)
+const timeOk = (v, time) => !(/^(build|translate)$/.test(v) && /yesterday|two days ago|tomorrow|^today$/.test(time))
+  && !(v === 'grow' && /tomorrow|^today$|before Friday/.test(time))
+  && !(time === 'in 2019' && !/^(build|translate|write|design|paint|plant|steal)$/.test(v));
 const pick = a => a[Math.floor(Math.random() * a.length)];
 const shuffle = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
 const pre = time => /^(already|just|recently)$/.test(time);   // steht zwischen Hilfsverb und Partizip
@@ -58,7 +62,7 @@ function active(a, tk, time, modal){
 
 function make(f, recent){
   for(let i = 0; i < 40; i++){
-    const task = pick(f.aufgaben), tk = pick(f.zeiten), a = pick(ACTS.filter(x => fits(x[0], tk))), time = pick(T[tk].time), modal = pick(T.modal.modal);
+    const task = pick(f.aufgaben), tk = pick(f.zeiten), a = pick(ACTS.filter(x => fits(x[0], tk))), time = pick(T[tk].time.filter(z => timeOk(a[0], z))), modal = pick(T.modal.modal);
     const P = passive(a, tk, time, modal);
     const info = `Passiv ${tk === 'modal' ? 'mit Modalverb: Modalverb + be' : `im ${T[tk].name}: ${T[tk].pas(0)[0]}`} + 3. Form (${pp(a[0])})`;
     let t;

@@ -20,7 +20,8 @@
   {
    "en": "human resources",
    "de": "Personalabteilung",
-   "example": "Please send your application to [human resources]."
+   "example": "Please send your application to [human resources].",
+   "hint": "2 Wörter"
   },
   {
    "en": "unemployment",
@@ -39,8 +40,8 @@
   },
   {
    "en": "competence",
-   "de": "Sachkenntnis, Kompetenz",
-   "example": "The task requires a high level of technical [competence]."
+   "de": "Kompetenz",
+   "example": "Nobody doubts her [competence] to run the department."
   },
   {
    "en": "soft skills",
@@ -79,8 +80,8 @@
   },
   {
    "en": "to make redundant",
-   "de": "betriebsbedingt entlassen",
-   "example": "The new machines will [make redundant] a third of the workers."
+   "de": "betriebsbedingt entlassen (mit make)",
+   "example": "Dozens of employees were [made redundant] when the orders dried up."
   },
   {
    "en": "digitalisation",
@@ -159,12 +160,12 @@
   },
   {
    "en": "to hand in your notice",
-   "de": "die Kündigung einreichen",
+   "de": "die Kündigung einreichen (mit notice)",
    "example": "He decided to [hand in his notice] and travel for a year."
   },
   {
    "en": "to earn a living",
-   "de": "seinen Lebensunterhalt verdienen",
+   "de": "seinen Lebensunterhalt verdienen (mit earn)",
    "example": "Few writers can [earn a living] from their books alone."
   },
   {
@@ -204,7 +205,7 @@
   },
   {
    "en": "to take on responsibility",
-   "de": "Verantwortung übernehmen",
+   "de": "Verantwortung übernehmen (mit on)",
    "example": "In this role you will have to [take on responsibility] for a small team."
   },
   {
@@ -220,7 +221,8 @@
   {
    "en": "job listing",
    "de": "Stellenausschreibung",
-   "example": "I found the [job listing] for a part-time receptionist online."
+   "example": "I found the [job listing] for a part-time receptionist online.",
+   "hint": "nicht: advert"
   }
  ]
 }

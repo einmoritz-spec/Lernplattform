@@ -439,7 +439,8 @@
     {
      "sentence": "Do you get lots of presents ___ your birthday?",
      "answers": [
-      "on"
+      "on",
+      "for"
      ]
     },
     {
@@ -1014,7 +1015,7 @@
      ]
     },
     {
-     "sentence": "Don't get ___ the train before it stops, and wait ___ the platform. (aussteigen: aus … heraus)",
+     "sentence": "Don't get ___ the train before it stops, and wait ___ the platform. (aus dem Zug aussteigen)",
      "blanks": [
       [
        "off",
@@ -1366,8 +1367,8 @@
      "right": "five years."
     },
     {
-     "left": "I haven't seen her since",
-     "right": "we left primary school."
+     "left": "I haven't seen her since we",
+     "right": "left primary school."
     },
     {
      "left": "The keys are lying on",
@@ -1386,7 +1387,7 @@
     "Is your bike behind the garage?",
     "I was born on the first of June.",
     "The dog jumped into the river.",
-    "There is a bank opposite the station.",
+    "My cousin sat opposite me at lunch.",
     "He has been ill since Monday.",
     "Our friends are waiting outside the cinema.",
     "She put the letter into her pocket."

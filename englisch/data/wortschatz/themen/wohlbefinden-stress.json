@@ -35,12 +35,14 @@
   {
    "en": "to unwind",
    "de": "abschalten, zur Ruhe kommen",
-   "example": "After a long day, I like to [unwind] with a book."
+   "example": "After a long day, I like to [unwind] with a book.",
+   "hint": "Wort mit un-"
   },
   {
    "en": "to slow down",
    "de": "kürzertreten",
-   "example": "The doctor told him to [slow down] and work fewer hours."
+   "example": "The doctor told him to [slow down] and work fewer hours.",
+   "hint": "mit „down“"
   },
   {
    "en": "balance",
@@ -69,7 +71,7 @@
   },
   {
    "en": "self-worth",
-   "de": "Selbstachtung",
+   "de": "Selbstachtung (self-w…)",
    "example": "Your [self-worth] should not depend on your marks."
   },
   {
@@ -80,7 +82,8 @@
   {
    "en": "to be worn out",
    "de": "völlig fertig sein",
-   "example": "After three night shifts in a row, she must [be worn out]."
+   "example": "After three night shifts in a row, she must [be worn out].",
+   "hint": "mit „worn“"
   },
   {
    "en": "mindfulness",
@@ -124,7 +127,7 @@
   },
   {
    "en": "positive",
-   "de": "zuversichtlich, positiv",
+   "de": "positiv, zuversichtlich",
    "example": "Try to stay [positive], even if things go wrong."
   },
   {
@@ -160,7 +163,8 @@
   {
    "en": "to seek help",
    "de": "sich Hilfe suchen",
-   "example": "There is nothing shameful about deciding to [seek help]."
+   "example": "There is nothing shameful about deciding to [seek help].",
+   "hint": "mit „seek“"
   },
   {
    "en": "to suffer from",

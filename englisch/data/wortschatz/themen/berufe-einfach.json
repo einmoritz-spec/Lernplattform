@@ -5,7 +5,8 @@
   {
    "en": "builder",
    "de": "Bauarbeiter(in)",
-   "example": "The [builders] are putting up a new house."
+   "example": "The [builders] are putting up a new house.",
+   "hint": "ein Wort mit b"
   },
   {
    "en": "police officer",
@@ -49,7 +50,7 @@
   },
   {
    "en": "chef",
-   "de": "Koch, Köchin",
+   "de": "Koch, Köchin (im Restaurant, Wort mit ch)",
    "example": "He is the head [chef] in a hotel kitchen."
   },
   {
@@ -145,7 +146,8 @@
   {
    "en": "carpenter",
    "de": "Tischler(in), Zimmermann",
-   "example": "The [carpenter] made a table out of wood."
+   "example": "The [carpenter] made a table out of wood.",
+   "hint": "Wort mit c"
   },
   {
    "en": "flight attendant",
@@ -170,7 +172,7 @@
   {
    "en": "to become",
    "de": "werden",
-   "example": "I want to [become] a doctor when I grow up."
+   "example": "She studied for six years and finally [became] a doctor."
   },
   {
    "en": "zookeeper",

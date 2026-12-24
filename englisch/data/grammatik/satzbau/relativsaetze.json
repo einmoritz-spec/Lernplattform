@@ -190,7 +190,7 @@
    },
    {
     "title": "The Volunteer",
-    "text": "My brother, ___ is usually rather lazy, has started helping at an animal shelter, ___ amazes the whole family. The dogs ___ he takes for walks have all been abandoned. There is one old terrier, ___ owner died last year, ___ follows him everywhere. ___ he likes best is the moment ___ a dog finds a new home.",
+    "text": "My brother, ___ is usually rather lazy, has started helping at an animal shelter, ___ amazes the whole family. The dogs ___ he takes for walks have all been abandoned. There is one old terrier, ___ owner died last year. It is this dog ___ follows him everywhere. ___ he likes best is the moment ___ a dog finds a new home.",
     "blanks": [
      [
       "who"
@@ -207,7 +207,8 @@
       "whose"
      ],
      [
-      "which"
+      "which",
+      "that"
      ],
      [
       "What"
@@ -1224,10 +1225,14 @@
     },
     {
      "sentence": "This is the flat who we lived in until May.",
-     "wrong": 4,
+     "wrong": [
+      3,
+      4
+     ],
      "answers": [
-      "that",
-      "which"
+      "flat that",
+      "flat which",
+      "flat"
      ]
     },
     {

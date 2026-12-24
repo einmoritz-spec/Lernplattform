@@ -40,7 +40,8 @@
   {
    "en": "to go out with",
    "de": "mit jemandem zusammen sein",
-   "example": "He has been [going out with] Lucy for a month."
+   "example": "He has been [going out with] Lucy for a month.",
+   "hint": "Wendung mit „go“"
   },
   {
    "en": "to split up",
@@ -135,7 +136,8 @@
   {
    "en": "to get together",
    "de": "sich treffen, zusammenkommen",
-   "example": "Let's [get together] at the weekend and watch a film."
+   "example": "Let's [get together] at the weekend and watch a film.",
+   "hint": "Wendung mit „get“"
   },
   {
    "en": "to make friends with",
@@ -145,17 +147,20 @@
   {
    "en": "to have an argument",
    "de": "Streit haben",
-   "example": "We often [have an argument] about who should do the washing-up."
+   "example": "We often [have an argument] about who should do the washing-up.",
+   "hint": "Wendung mit „have“"
   },
   {
    "en": "to keep your promise",
    "de": "sein Versprechen halten",
-   "example": "You said you'd come, so please [keep your promise]."
+   "example": "You said you'd come, so please [keep your promise].",
+   "hint": "nicht mit „word“"
   },
   {
    "en": "to rely on",
    "de": "sich verlassen auf",
-   "example": "You can always [rely on] me when you need help."
+   "example": "You can always [rely on] me when you need help.",
+   "hint": "Wendung mit r"
   },
   {
    "en": "to confide in",
@@ -165,7 +170,8 @@
   {
    "en": "to take someone's side",
    "de": "sich auf jemandes Seite stellen",
-   "example": "I can't [take someone's side] before I've heard both stories."
+   "example": "I can't [take someone's side] before I've heard both stories.",
+   "hint": "Wendung mit „someone’s“"
   },
   {
    "en": "to lose touch",

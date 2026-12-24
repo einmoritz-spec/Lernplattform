@@ -105,7 +105,8 @@
   {
    "en": "Merry Christmas!",
    "de": "Frohe Weihnachten!",
-   "example": "[Merry Christmas], Grandma! Here's your present."
+   "example": "[Merry Christmas], Grandma! Here's your present.",
+   "hint": "nicht mit „Happy“"
   },
   {
    "en": "to dress up",
@@ -135,7 +136,8 @@
   {
    "en": "Christmas carol",
    "de": "Weihnachtslied",
-   "example": "We sang a [Christmas carol] in front of our neighbours' door."
+   "example": "We sang a [Christmas carol] in front of our neighbours' door.",
+   "hint": "zwei Wörter"
   },
   {
    "en": "stocking",

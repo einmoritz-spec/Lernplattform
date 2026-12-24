@@ -25,7 +25,7 @@
    },
    {
     "title": "At the Bakery",
-    "text": "At our bakery, the dough ___ (make) very early. The rolls ___ (bake) before six o'clock. Then they ___ (put) into baskets. The shop ___ (open) at half past six, and the first customer ___ (usually / serve) a few seconds later.",
+    "text": "At our bakery, the dough ___ (make) very early. The rolls ___ (bake) before six o'clock. Then they ___ (put) into baskets. The shop ___ (open) by the baker at half past six, and the first customer ___ (usually / serve) a few seconds later.",
     "blanks": [
      [
       "is made"
@@ -55,7 +55,8 @@
       "were milked"
      ],
      [
-      "was made"
+      "was made",
+      "was being made"
      ],
      [
       "were fed"
@@ -115,7 +116,7 @@
    },
    {
     "title": "A New Skate Park",
-    "text": "A new skate park ___ (just / open) in our town. It ___ (pay) for by local companies last year. The design ___ (choose) by young people. Next spring, more lights ___ (add), so the park ___ (can / use) in the evenings too.",
+    "text": "A new skate park ___ (just / open) in our town by the mayor. It ___ (pay) for by local companies last year. The design ___ (choose) by young people. Next spring, more lights ___ (add), so the park ___ (can / use) in the evenings too.",
     "blanks": [
      [
       "has just been opened"
@@ -445,7 +446,8 @@
      "sentence": "This film ___ (show) in cinemas next month.",
      "answers": [
       "will be shown",
-      "is going to be shown"
+      "is going to be shown",
+      "is being shown"
      ]
     },
     {
@@ -592,7 +594,13 @@
       "isn't going to be used",
       "is not going to be used",
       "hasn't been used",
-      "has not been used"
+      "has not been used",
+      "can't be used",
+      "cannot be used",
+      "mustn't be used",
+      "must not be used",
+      "shouldn't be used",
+      "should not be used"
      ]
     }
    ]
@@ -720,7 +728,8 @@
      "sentence": "Every visitor ___ (give) a free map at the entrance.",
      "answers": [
       "is given",
-      "will be given"
+      "will be given",
+      "was given"
      ]
     },
     {
@@ -804,7 +813,7 @@
    ],
    [
     {
-     "sentence": "While the hall ___ (paint), lessons ___ (hold) in the library.",
+     "sentence": "Last week, while the hall ___ (paint), lessons ___ (hold) in the library.",
      "blanks": [
       [
        "was being painted"
@@ -1312,7 +1321,7 @@
    "subtitle": "Passivsätze",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "The window was broken by a football.",
+    "The window was broken by my little brother.",
     "Our car is being repaired at the moment.",
     "When was the Berlin Wall built?",
     "The keys have not been found yet.",
@@ -1329,7 +1338,9 @@
     {
      "task": "Passiv: Somebody stole my umbrella.",
      "answers": [
-      "My umbrella was stolen."
+      "My umbrella was stolen.",
+      "My umbrella has been stolen.",
+      "My umbrella got stolen."
      ]
     },
     {
@@ -1440,7 +1451,9 @@
      "answers": [
       "My bike was stolen yesterday.",
       "Yesterday my bike was stolen.",
-      "My bike got stolen yesterday."
+      "My bike got stolen yesterday.",
+      "My bicycle was stolen yesterday.",
+      "Yesterday my bicycle was stolen."
      ]
     },
     {
@@ -1477,7 +1490,9 @@
       "The letter must be posted today.",
       "The letter has to be posted today.",
       "The letter needs to be sent today.",
-      "The letter needs to be posted today."
+      "The letter needs to be posted today.",
+      "The letter must be sent off today.",
+      "The letter has to be sent off today."
      ]
     }
    ]

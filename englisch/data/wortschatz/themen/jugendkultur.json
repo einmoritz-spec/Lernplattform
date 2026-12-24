@@ -174,8 +174,9 @@
   },
   {
    "en": "fan base",
-   "de": "Anhängerschaft",
-   "example": "The young rapper already has a huge [fan base]."
+   "de": "Anhängerschaft, Fangemeinde",
+   "example": "The young rapper already has a huge [fan base].",
+   "hint": "mit „fan“"
   },
   {
    "en": "to impress",

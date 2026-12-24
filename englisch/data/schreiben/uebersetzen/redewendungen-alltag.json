@@ -64,7 +64,7 @@
      ]
     },
     {
-     "task": "Schöne Grüße an deine Eltern! (look oder give)",
+     "task": "Schöne Grüße an deine Eltern! (mit give oder say)",
      "answers": [
       "Give my regards to your parents",
       "Give my love to your parents",
@@ -72,7 +72,10 @@
       "Say hello to your parents for me",
       "Say hello to your parents from me",
       "Say hi to your parents for me",
-      "Say hi to your parents from me"
+      "Say hi to your parents from me",
+      "Say hello to your parents",
+      "Say hi to your parents",
+      "Give my best to your parents"
      ]
     },
     {
@@ -203,9 +206,9 @@
      "answers": [
       "I have no idea",
       "I have no clue",
-      "I haven't got a idea",
+      "I haven't got an idea",
       "I haven't got a clue",
-      "I don't have a idea",
+      "I don't have an idea",
       "I don't have a clue",
       "I've no idea"
      ]

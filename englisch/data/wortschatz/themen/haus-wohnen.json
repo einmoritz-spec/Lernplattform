@@ -115,7 +115,8 @@
   {
    "en": "carpet",
    "de": "Teppich",
-   "example": "I sit on the soft [carpet] and play with my cat."
+   "example": "I sit on the soft [carpet] and play with my cat.",
+   "hint": "Wort mit c"
   },
   {
    "en": "upstairs",
@@ -155,7 +156,8 @@
   {
    "en": "hall",
    "de": "Flur, Diele",
-   "example": "Leave your shoes in the [hall], next to the front door."
+   "example": "Leave your shoes in the [hall], next to the front door.",
+   "hint": "Wort mit vier Buchstaben"
   },
   {
    "en": "roof",
@@ -170,11 +172,11 @@
   {
    "en": "curtain",
    "de": "Vorhang",
-   "example": "Close the [curtains] – it's getting dark outside."
+   "example": "Close the two [curtains] – it's getting dark outside."
   },
   {
    "en": "cooker",
-   "de": "Herd",
+   "de": "Herd (britisch – Wort mit c)",
    "example": "Be careful, the [cooker] is still hot."
   },
   {
@@ -185,12 +187,14 @@
   {
    "en": "to lay the table",
    "de": "den Tisch decken",
-   "example": "Can you [lay the table]? Dinner is nearly ready."
+   "example": "Can you [lay the table]? Dinner is nearly ready.",
+   "hint": "mit „lay“"
   },
   {
    "en": "to move house",
    "de": "umziehen",
-   "example": "We're going to [move house] next month."
+   "example": "We're going to [move house] next month.",
+   "hint": "zwei Wörter"
   }
  ]
 }

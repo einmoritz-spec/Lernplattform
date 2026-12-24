@@ -50,7 +50,7 @@
   {
    "en": "automation of work",
    "de": "Automatisierung der Arbeit",
-   "example": "The [automation of work] may leave many people without a job."
+   "example": "Economists are debating how the [automation of work] will change society."
   },
   {
    "en": "genetic engineering",
@@ -59,13 +59,13 @@
   },
   {
    "en": "cyberattack",
-   "de": "Hackerangriff",
+   "de": "Hackerangriff (im Englischen als ein Wort)",
    "example": "A [cyberattack] shut down the hospital's computers."
   },
   {
    "en": "data security",
    "de": "Datensicherheit",
-   "example": "Weak passwords put your [data security] at risk."
+   "example": "Every new employee has to complete a course on [data security]."
   },
   {
    "en": "ethical",
@@ -89,7 +89,7 @@
   },
   {
    "en": "to confront",
-   "de": "sich (einem Problem) stellen",
+   "de": "sich (einem Problem) stellen (Stichwort Konfrontation)",
    "example": "Governments can no longer look away; they must [confront] the crisis."
   },
   {
@@ -139,17 +139,18 @@
   },
   {
    "en": "water scarcity",
-   "de": "Wasserknappheit",
+   "de": "Wasserknappheit (verwandt mit „scarce“)",
    "example": "[Water scarcity] forces farmers to leave their fields."
   },
   {
    "en": "to pose a threat to",
    "de": "eine Gefahr darstellen für",
-   "example": "Rising sea levels [pose a threat to] millions of homes."
+   "example": "Rising sea levels [pose a threat to] millions of homes.",
+   "hint": "Wendung mit „threat“"
   },
   {
    "en": "to address",
-   "de": "sich befassen mit",
+   "de": "sich befassen mit (förmliches Wort, klingt wie „Adresse“)",
    "example": "The conference will [address] the causes of poverty."
   },
   {

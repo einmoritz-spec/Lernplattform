@@ -155,7 +155,8 @@
   {
    "en": "swimming pool",
    "de": "Schwimmbad, Schwimmbecken",
-   "example": "The [swimming pool] is 50 metres long."
+   "example": "The [swimming pool] is 50 metres long.",
+   "hint": "zwei Wörter"
   },
   {
    "en": "gym",
@@ -190,7 +191,8 @@
   {
    "en": "to do sport",
    "de": "Sport treiben",
-   "example": "I [do sport] three times a week to stay healthy."
+   "example": "I [do sport] three times a week to stay healthy.",
+   "hint": "mit „sport“"
   }
  ]
 }

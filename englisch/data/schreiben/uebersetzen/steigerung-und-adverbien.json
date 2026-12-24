@@ -27,7 +27,10 @@
       "My school bag is lighter than your bag",
       "My bag is lighter than yours",
       "My bag is lighter than your rucksack",
-      "My bag is lighter than your bag"
+      "My bag is lighter than your bag",
+      "My schoolbag is lighter than yours",
+      "My schoolbag is lighter than your rucksack",
+      "My schoolbag is lighter than your bag"
      ]
     },
     {
@@ -322,16 +325,6 @@
     {
      "task": "Könntest du bitte etwas lauter sprechen?",
      "answers": [
-      "Could you please speak a bit louder, please?",
-      "Could you please speak a little louder, please?",
-      "Could you please speak louder, please?",
-      "Could you please speak a bit more loudly, please?",
-      "Could you please speak more loudly, please?",
-      "Could you please talk a bit louder, please?",
-      "Could you please talk a little louder, please?",
-      "Could you please talk louder, please?",
-      "Could you please talk a bit more loudly, please?",
-      "Could you please talk more loudly, please?",
       "Could you speak a bit louder, please?",
       "Could you speak a little louder, please?",
       "Could you speak louder, please?",
@@ -350,27 +343,20 @@
       "Could you please talk a little louder?",
       "Could you please talk louder?",
       "Could you please talk more loudly?",
-      "Could you please speak up a bit, please?",
-      "Could you please speak up a little, please?",
-      "Could you please speak up, please?",
       "Could you speak up a bit, please?",
       "Could you speak up a little, please?",
       "Could you speak up, please?",
       "Could you please speak up?",
-      "Can you please speak up, please?",
-      "Can you speak up, please?"
+      "Can you speak up, please?",
+      "Can you speak a bit louder, please?"
      ]
     },
     {
      "task": "Heute spielen wir besser als gestern.",
      "answers": [
-      "Today we are playing better today than yesterday",
-      "Today we're playing better today than yesterday",
       "We are playing better today than yesterday",
       "We're playing better today than yesterday",
       "We play better today than yesterday",
-      "We are playing better than yesterday today",
-      "We play better than yesterday today",
       "Today we are playing better than yesterday",
       "Today we are playing better than we did yesterday",
       "Today we play better than yesterday",

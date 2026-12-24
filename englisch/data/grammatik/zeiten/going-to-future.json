@@ -220,7 +220,7 @@
   "profi": [
    {
     "title": "The new school garden",
-    "text": "The school council has finally reached a decision: we ___ (turn) the empty car park behind the gym into a garden. I have seen the plans, and it ___ (look) amazing. A local firm ___ (remove) the asphalt during the summer holidays. After that, each year group ___ (look) after its own area. The Year 9s ___ (grow) vegetables, which the canteen ___ (buy) from them. 'We ___ (not / use) any chemicals,' says Ms Adeyemi, who ___ (run) the project. Originally, she ___ (ask) parents for money, but a charity offered to pay for everything. ___ (there / be) any problems? Probably. Just look at the sky today: it ___ (pour) down, and half of the site is already under water. It seems we ___ (need) a pond as well!",
+    "text": "The school council has finally reached a decision: we ___ (turn) the empty car park behind the gym into a garden. I have seen the plans, and it ___ (look) amazing. A local firm ___ (remove) the asphalt during the summer holidays. After that, each year group ___ (look) after its own area. The Year 9s ___ (grow) vegetables, which the canteen ___ (buy) from them. 'We ___ (not / use) any chemicals,' says Ms Adeyemi, who ___ (run) the project. Originally, she ___ (ask) parents for money, but a charity offered to pay for everything. ___ (there / be) any problems? Probably. Just look at those black clouds: it ___ (pour) down any minute, and half of the site is still under water from yesterday. It seems we ___ (need) a pond as well!",
     "blanks": [
      [
       "are going to turn",
@@ -1793,7 +1793,10 @@
      "answers": [
       "It is going to crash.",
       "The car is going to crash.",
-      "That car is going to crash."
+      "That car is going to crash.",
+      "That car is driving much too fast. It is going to crash.",
+      "That car is driving much too fast. The car is going to crash.",
+      "That car is driving much too fast. That car is going to crash."
      ]
     },
     {
@@ -1803,7 +1806,11 @@
       "The glass is going to fall.",
       "It is going to fall off.",
       "It is going to fall off the table.",
-      "The glass is going to fall off the table."
+      "The glass is going to fall off the table.",
+      "The glass is at the edge of the table. It is going to fall.",
+      "The glass is at the edge of the table. It is going to fall off.",
+      "The glass is at the edge of the table. The glass is going to fall.",
+      "The glass is at the edge of the table. It is going to fall off the table."
      ]
     },
     {
@@ -1811,7 +1818,10 @@
      "answers": [
       "They are going to win.",
       "The team is going to win.",
-      "The team are going to win."
+      "The team are going to win.",
+      "The team is 4:0 ahead. They are going to win.",
+      "The team is 4:0 ahead. The team is going to win.",
+      "The team is 4:0 ahead. The team are going to win."
      ]
     },
     {

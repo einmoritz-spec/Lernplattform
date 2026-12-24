@@ -160,7 +160,8 @@
   {
    "en": "gross domestic product",
    "de": "Bruttoinlandsprodukt",
-   "example": "[Gross domestic product] measures the value of everything a country produces."
+   "example": "[Gross domestic product] measures the value of everything a country produces.",
+   "hint": "nicht abgekürzt"
   },
   {
    "en": "standard of living",
@@ -199,8 +200,8 @@
   },
   {
    "en": "consumption pattern",
-   "de": "Konsumverhalten",
-   "example": "Our [consumption pattern] affects people on the other side of the world."
+   "de": "Konsummuster, Verbrauchsgewohnheiten",
+   "example": "Our [consumption patterns] affect people on the other side of the world."
   }
  ]
 }

@@ -1017,10 +1017,9 @@
      ]
     },
     {
-     "sentence": "The poor tourists ___ (stand) in the wrong queue for an hour before anyone told them.",
+     "sentence": "The poor tourists ___ (stand) in the wrong queue all morning, and nobody told them.",
      "answers": [
-      "were standing",
-      "had been standing"
+      "were standing"
      ]
     }
    ]
@@ -1075,7 +1074,8 @@
        "was thinking"
       ],
       [
-       "signed"
+       "signed",
+       "was signing"
       ]
      ]
     },
@@ -1524,7 +1524,7 @@
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
     "I was having a really strange dream.",
-    "Was your brother wearing my jacket?",
+    "Was your brother wearing a red jacket?",
     "They were playing cards all evening.",
     "Who was knocking at the back door?",
     "The sun wasn't shining that morning."
@@ -1597,10 +1597,10 @@
      ]
     },
     {
-     "task": "While I cooked, the phone was ringing.",
+     "task": "She was doing her homework when the lights were going out.",
      "answers": [
-      "While I was cooking, the phone rang.",
-      "The phone rang while I was cooking."
+      "She was doing her homework when the lights went out.",
+      "When the lights went out, she was doing her homework."
      ]
     },
     {
@@ -1726,10 +1726,10 @@
      ]
     },
     {
-     "task": "While I watched TV, the phone was ringing.",
+     "task": "I watched TV when the phone rang.",
      "answers": [
-      "While I was watching TV, the phone rang.",
-      "The phone rang while I was watching TV."
+      "I was watching TV when the phone rang.",
+      "When the phone rang, I was watching TV."
      ]
     },
     {

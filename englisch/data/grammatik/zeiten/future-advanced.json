@@ -485,7 +485,9 @@
      "sentence": "In ten years' time robots ___ (drive) our cars.",
      "answers": [
       "will be driving",
-      "'ll be driving"
+      "'ll be driving",
+      "will drive",
+      "'ll drive"
      ]
     }
    ]
@@ -1712,7 +1714,8 @@
       "will cook",
       "'ll cook",
       "will be cooking",
-      "'ll be cooking"
+      "'ll be cooking",
+      "cooks"
      ]
     ]
    },
@@ -1779,7 +1782,9 @@
      ],
      [
       "will have been working",
-      "'ll have been working"
+      "'ll have been working",
+      "will have worked",
+      "'ll have worked"
      ]
     ]
    },
@@ -1789,7 +1794,9 @@
     "blanks": [
      [
       "will have retired",
-      "'ll have retired"
+      "'ll have retired",
+      "will retire",
+      "'ll retire"
      ],
      [
       "will be living",
@@ -1845,7 +1852,10 @@
     "text": "In July my sister ___ (finish) her studies. By then she ___ (study) medicine for six years. Next autumn she ___ (work) in a hospital in Hamburg. By the time she is 35, she ___ (become) a specialist – at least that is her plan.",
     "blanks": [
      [
-      "will have finished"
+      "will have finished",
+      "will finish",
+      "'ll finish",
+      "will be finishing"
      ],
      [
       "will have been studying"

@@ -72,7 +72,7 @@
   "mittel": [
    {
     "title": "The Letter",
-    "text": "I have ___ (write) a long letter to my pen friend. I ___ (send) a postcard last week, too. She has never ___ (be) to Germany, so I ___ (tell) her about our town. I have ___ (put) some photos in the envelope.",
+    "text": "I have ___ (write) a long letter to my pen friend. I ___ (send) a postcard last week, too. She has never ___ (be) to Germany, so yesterday I ___ (tell) her all about our town. I have ___ (put) some photos in the envelope.",
     "blanks": [
      [
       "written"
@@ -84,8 +84,7 @@
       "been"
      ],
      [
-      "told",
-      "have told"
+      "told"
      ],
      [
       "put"

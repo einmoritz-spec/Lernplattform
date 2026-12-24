@@ -4,7 +4,36 @@ import { tenseTask, TENSES } from '../gen.js';
 
 const GROUPS = { gegenwart: ['simple-present', 'present-progressive', 'present-perfect', 'present-perfect-progressive'],
   vergangenheit: ['simple-past', 'past-progressive', 'past-perfect'], zukunft: ['will-future', 'going-to'] };
-const NAMES = /^(I|Tom|Emma|Jonas|Mia|Grandpa|Mrs|Mr|Lisa|Ben|Mum|Dad|London|New|York|Spain|English|Germany|Leipzig|Christmas|Columbus)$/;
+// Nur diese Wörter werden am Satzanfang klein geschrieben (Namen und Ausrufe wie „Look!“ bleiben groß)
+const LOWER = /^(The|My|Our|He|She|We|We've|They|You|It|A|An|Do|Does|Did|Is|Are|Was|Were|Will|Has|Have|Had|Why|What|Where|When|How|At|In|On|This|Two|Last|While|After|By|If|As|Maybe|Yesterday|Neither|Somebody)$/;
+
+// Zeitangaben dürfen am Satzanfang oder -ende stehen, Nebensätze vor oder nach dem Hauptsatz
+const TIME = "(?:at (?:\\d{1,2}(?: p\\.m\\.|:\\d\\d)|(?:seven|eight|nine|ten)(?: o'clock)?)(?: (?:last night|yesterday|tonight|tomorrow|every morning))?"
+  + "|this time (?:yesterday|tomorrow|next week)|the day before yesterday|yesterday|today|tomorrow|tonight|last (?:weekend|week|night|summer)|next (?:saturday|summer|week)|this (?:week|weekend|month)"
+  + "|two days ago|in (?:\\d{4}|the (?:morning|afternoon|evening))|every (?:weekend|summer|morning|afternoon)|on (?:saturdays|sundays|fridays)|(?:twice|three times) (?:a week|this year)"
+  + "|right now|at the moment|now|for two hours|since (?:nine o'clock|monday|this morning)|all (?:morning|afternoon)|by (?:friday|tonight|2040|(?:six|eight|ten) o'clock)|during the week|after school)";
+const AT_START = new RegExp(`^(${TIME}),? (.+)$`, 'i'), AT_END = new RegExp(`^(.+?) (${TIME})$`, 'i');
+function moves(s){
+  const out = [];
+  let m;
+  // einzelne Teilsätze („…, but today …“): Zeitangabe innerhalb des Teilsatzes verschieben
+  const parts = s.split(/(?<=,) (?=but |so )/);
+  parts.forEach((part, i) => {
+    const [, link = '', body, comma = ''] = part.match(/^((?:but|so) )?(.*?)(,)?$/);
+    const put = x => out.push(parts.map((q, j) => j === i ? link + x + comma : q).join(' '));
+    if((m = body.match(AT_START))) put(`${m[2]} ${m[1]}`);
+    if((m = body.match(AT_END)) && !/^(?:while|when|by the time|after|as soon as|if)$/i.test(m[1])) put(`${m[2]} ${m[1]}`);
+  });
+  if((m = s.match(/^((?:while|when|by the time|after|as soon as|if) [^,]+), (.+)$/i))) out.push(`${m[2]} ${m[1]}`);
+  else if((m = s.match(/^([^,]+?) ((?:while|when|by the time|as soon as|if) [^,]+)$/i))) out.push(`${m[2]} ${m[1]}`);
+  return out;
+}
+export function orderAlts(s){
+  const all = new Set([s]);
+  for(let n = 0; n < 2; n++) for(const x of [...all]) moves(x).forEach(y => all.add(y));
+  all.delete(s);
+  return [...all];
+}
 
 function make(f, recent){
   for(let i = 0; i < 30; i++){
@@ -19,10 +48,12 @@ function make(f, recent){
     const tokens = s.split(' ');
     if(f.laenge === 'kurz' && tokens.length > 8) continue;
     if(tokens.length < 4 || tokens.length > 16) continue;
-    if(!/^I('|$)/.test(tokens[0]) && !NAMES.test(tokens[0].replace(/[,']/g, ''))) tokens[0] = tokens[0].charAt(0).toLowerCase() + tokens[0].slice(1);
+    if(LOWER.test(tokens[0].replace(/,/g, ''))) tokens[0] = tokens[0].charAt(0).toLowerCase() + tokens[0].slice(1);
     const answer = s;
     if(recent.includes(answer)) continue;
-    return { type: 'order', tokens, answer, end, badge: t.tense, info: `${t.tense} – ${t.why}`, topic: t.topic, key: answer };
+    // Fragen beginnen nicht mit der Zeitangabe („Yesterday did you …?“)
+    const alts = end === '?' ? [] : orderAlts(answer);
+    return { type: 'order', tokens, answer, alts, end, badge: t.tense, info: `${t.tense} – ${t.why}`, topic: t.topic, key: answer };
   }
   return null;
 }

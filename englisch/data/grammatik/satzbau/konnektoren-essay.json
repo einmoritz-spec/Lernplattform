@@ -207,7 +207,7 @@
    },
    {
     "title": "Space Research",
-    "text": "Critics argue that space research wastes money ___ (während) millions go hungry. This argument, ___ (jedoch), overlooks the benefits. Satellites, ___ (beispielsweise), help farmers to predict droughts. ___ (in der Tat), modern navigation would be unthinkable without them. ___ (dies vorausgeschickt), not every mission is worth its price. Governments should ___ (daher) set clear priorities.",
+    "text": "Critics argue that space research wastes money ___ (während) millions go hungry. This argument, ___ (jedoch), overlooks the benefits. Satellites, ___ (beispielsweise), help farmers to predict droughts. ___ (in der Tat), modern navigation would be unthinkable without them. ___ (allerdings – wörtlich: „das gesagt“), not every mission is worth its price. Governments should ___ (daher) set clear priorities.",
     "blanks": [
      [
       "while",
@@ -227,7 +227,8 @@
      ],
      [
       "That said",
-      "Even so"
+      "Even so",
+      "Having said that"
      ],
      [
       "hence",
@@ -242,7 +243,8 @@
     "blanks": [
      [
       "yet",
-      "but"
+      "but",
+      "and yet"
      ],
      [
       "Even if"
@@ -844,7 +846,7 @@
      ]
     },
     {
-     "sentence": "Renewables are growing fast. ___, coal is still widely used. (gleichzeitig: At the same …)",
+     "sentence": "Renewables are growing fast. ___, coal is still widely used. (gleichzeitig)",
      "answers": [
       "At the same time",
       "Meanwhile"
@@ -857,14 +859,15 @@
      ]
     },
     {
-     "sentence": "Many jobs will disappear; ___, new ones will be created. (andererseits, ein Wort)",
+     "sentence": "Many jobs will disappear; ___, new ones will be created. (andererseits)",
      "answers": [
-      "conversely",
+      "on the other hand",
+      "then again",
       "however",
-      "though",
+      "conversely",
+      "meanwhile",
       "nevertheless",
-      "nonetheless",
-      "meanwhile"
+      "nonetheless"
      ]
     },
     {
@@ -1034,7 +1037,7 @@
      ]
     },
     {
-     "sentence": "Be that as it ___, the decision has been taken; ___, we must make the best of it.",
+     "sentence": "Be that as it ___, the decision has been taken; ___ (folglich), we must make the best of it.",
      "blanks": [
       [
        "may"
@@ -1340,7 +1343,7 @@
    "items": [
     "The new law is, however, difficult to enforce.",
     "Admittedly, the plan has a few weak points.",
-    "Some people enjoy crowds whereas others avoid them.",
+    "My sister loves crowds whereas they make me nervous.",
     "The evidence, therefore, does not support this claim.",
     "Not only is it cheap but it also saves time.",
     "Although the task seemed easy, nobody solved it.",
@@ -1359,7 +1362,11 @@
      "answers": [
       "However",
       "Nevertheless",
-      "Nonetheless"
+      "Nonetheless",
+      "Despite this",
+      "Despite that",
+      "In spite of this",
+      "In spite of that"
      ]
     },
     {
@@ -1383,7 +1390,9 @@
      "answers": [
       "Although",
       "Though",
-      "Even though"
+      "Even though",
+      "Despite the fact that",
+      "In spite of the fact that"
      ]
     },
     {
@@ -1402,7 +1411,7 @@
      ]
     },
     {
-     "sentence": "My sister is shy, on the other side I am not.",
+     "sentence": "My sister is shy. On the other side, I am not.",
      "wrong": 7,
      "answers": [
       "hand"
@@ -1490,7 +1499,9 @@
      "task": "Because of: As there was a strike, we stayed home",
      "answers": [
       "Because of the strike, we stayed home.",
-      "We stayed home because of the strike."
+      "We stayed home because of the strike.",
+      "Because of a strike, we stayed home.",
+      "We stayed home because of a strike."
      ]
     },
     {
@@ -1705,7 +1716,7 @@
      "cat": 4
     },
     {
-     "text": "namely",
+     "text": "to illustrate",
      "cat": 4
     }
    ]

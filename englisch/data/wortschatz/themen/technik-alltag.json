@@ -20,7 +20,8 @@
   {
    "en": "alarm clock",
    "de": "Wecker",
-   "example": "My [alarm clock] rings at half past six."
+   "example": "My [alarm clock] rings at half past six.",
+   "hint": "zwei Wörter"
   },
   {
    "en": "button",
@@ -40,7 +41,8 @@
   {
    "en": "to switch off",
    "de": "ausschalten",
-   "example": "Don't forget to [switch off] the computer when you've finished."
+   "example": "Don't forget to [switch off] the computer when you've finished.",
+   "hint": "mit „switch“"
   },
   {
    "en": "to save",
@@ -79,7 +81,7 @@
   },
   {
    "en": "to restart",
-   "de": "neu starten",
+   "de": "neu starten (darin steckt „start“)",
    "example": "If the computer is very slow, try to [restart] it."
   },
   {
@@ -105,7 +107,8 @@
   {
    "en": "to fix",
    "de": "reparieren",
-   "example": "My computer is broken. Can you [fix] it?"
+   "example": "My computer is broken. Can you [fix] it?",
+   "hint": "das Wort mit drei Buchstaben"
   },
   {
    "en": "user",
@@ -129,7 +132,7 @@
   },
   {
    "en": "memory stick",
-   "de": "USB-Stick",
+   "de": "Speicherstick, USB-Stick",
    "example": "I saved my presentation on a [memory stick] and took it to school."
   },
   {
@@ -169,7 +172,7 @@
   },
   {
    "en": "speaker",
-   "de": "Lautsprecher",
+   "de": "Lautsprecher (Kurzform)",
    "example": "Connect your phone to the [speaker] so that everyone can hear the music."
   },
   {

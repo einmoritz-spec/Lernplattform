@@ -108,7 +108,7 @@
    },
    {
     "title": "The School Fair",
-    "text": "At the school fair I sold ___ (homemade / delicious) biscuits. My friend offered ___ (second-hand / cheap) books. A parent had brought a ___ (ice-cream / white) van, and the winner of the quiz got a ___ (giant / cuddly) panda. I spent my ___ (two / last) pounds on a ___ (silk / Chinese) lantern.",
+    "text": "At the school fair I sold ___ (homemade / delicious) biscuits. My friend offered ___ (second-hand / cheap) books. A parent had brought a ___ (ice-cream / white) van, and the winner of the quiz got a ___ (toy / huge) panda. I spent my ___ (two / last) pounds on a ___ (silk / Chinese) lantern.",
     "blanks": [
      [
       "delicious homemade"
@@ -120,7 +120,7 @@
       "white ice-cream"
      ],
      [
-      "cuddly giant"
+      "huge toy"
      ],
      [
       "last two"
@@ -1120,7 +1120,7 @@
    "items": [
     "She has a lovely old farmhouse.",
     "Uncle Joe drives a small yellow van.",
-    "I love my comfortable new slippers.",
+    "I love my comfortable woollen slippers.",
     "We bought some delicious French cheese.",
     "They live in a charming narrow house.",
     "He gave her a beautiful red silk scarf.",
@@ -1246,7 +1246,7 @@
     "There is a huge old oak tree behind our school.",
     "Our teacher has a funny little green frog on her desk.",
     "I'd like a pair of black leather riding boots.",
-    "The museum shows a famous large Spanish painting.",
+    "The museum shows a large old Spanish painting.",
     "He keeps his coins in a round glass jar.",
     "The last three questions were really hard."
    ]

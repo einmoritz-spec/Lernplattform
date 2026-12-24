@@ -411,7 +411,8 @@
      "sentence": "Our teacher didn't see us, ___?",
      "answers": [
       "did he",
-      "did she"
+      "did she",
+      "did they"
      ]
     },
     {
@@ -1426,7 +1427,7 @@
     "You haven't seen my glasses, have you?",
     "We should ring Grandma, shouldn't we?",
     "Nobody told you about it, did they?",
-    "There isn't much to eat, is there?",
+    "There isn't anything to eat, is there?",
     "Your new teacher seems nice, doesn't she?"
    ]
   },

@@ -462,7 +462,7 @@
      ]
     },
     {
-     "sentence": "The dog ___ (bark) if a stranger comes to the door.",
+     "sentence": "The dog ___ (bark) if a stranger comes to the door tonight.",
      "answers": [
       "will bark",
       "is going to bark"
@@ -572,7 +572,7 @@
    ],
    [
     {
-     "sentence": "Our cat ___ (hide) under the bed if the doorbell rings.",
+     "sentence": "Our cat ___ (hide) under the bed if the doorbell rings during the party.",
      "answers": [
       "will hide",
       "is going to hide"

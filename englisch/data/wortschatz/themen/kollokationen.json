@@ -40,12 +40,14 @@
   {
    "en": "to make a noise",
    "de": "Lärm machen",
-   "example": "Please don't [make a noise], the baby is sleeping."
+   "example": "Please don't [make a noise], the baby is sleeping.",
+   "hint": "Wendung mit „a“"
   },
   {
    "en": "to make a complaint",
    "de": "sich beschweren",
-   "example": "The food was cold, so we decided to [make a complaint]."
+   "example": "The food was cold, so we decided to [make a complaint].",
+   "hint": "Wendung mit „make“"
   },
   {
    "en": "to take place",
@@ -85,7 +87,8 @@
   {
    "en": "to run a risk",
    "de": "ein Risiko eingehen",
-   "example": "If you cycle without a helmet, you [run a risk]."
+   "example": "If you cycle without a helmet, you [run a risk].",
+   "hint": "Wendung mit „run“"
   },
   {
    "en": "to miss the bus",
@@ -130,7 +133,8 @@
   {
    "en": "to make a phone call",
    "de": "telefonieren, jemanden anrufen",
-   "example": "Excuse me, I need to [make a phone call]."
+   "example": "Excuse me, I need to [make a phone call].",
+   "hint": "Wendung mit „phone“"
   },
   {
    "en": "to make a suggestion",
@@ -145,7 +149,8 @@
   {
    "en": "to do damage",
    "de": "Schaden anrichten",
-   "example": "A strong storm can [do damage] to roofs and trees."
+   "example": "A strong storm can [do damage] to roofs and trees.",
+   "hint": "Wendung mit „do“"
   },
   {
    "en": "to do research",
@@ -165,17 +170,20 @@
   {
    "en": "to take a break",
    "de": "eine Pause machen",
-   "example": "We've been working for hours – let's [take a break]."
+   "example": "We've been working for hours – let's [take a break].",
+   "hint": "Wendung mit „take“"
   },
   {
    "en": "to take care of",
    "de": "sich kümmern um",
-   "example": "Who will [take care of] the dog while you're away?"
+   "example": "Who will [take care of] the dog while you're away?",
+   "hint": "Wendung mit „care“"
   },
   {
    "en": "to keep calm",
    "de": "ruhig bleiben",
-   "example": "In an emergency it's important to [keep calm]."
+   "example": "In an emergency it's important to [keep calm].",
+   "hint": "Wendung mit „keep“"
   },
   {
    "en": "to break a promise",
@@ -190,7 +198,8 @@
   {
    "en": "to lose your way",
    "de": "sich verirren",
-   "example": "It's easy to [lose your way] in the old part of the city."
+   "example": "It's easy to [lose your way] in the old part of the city.",
+   "hint": "Wendung mit „way“"
   },
   {
    "en": "heavy traffic",

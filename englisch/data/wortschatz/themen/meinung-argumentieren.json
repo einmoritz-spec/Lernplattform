@@ -34,7 +34,7 @@
   },
   {
    "en": "furthermore",
-   "de": "außerdem, darüber hinaus",
+   "de": "außerdem (darin steckt „further“), darüber hinaus",
    "example": "The plan is unfair. [Furthermore], it is far too expensive."
   },
   {
@@ -55,7 +55,8 @@
   {
    "en": "as a result",
    "de": "als Folge davon",
-   "example": "He didn't revise. [As a result], he failed."
+   "example": "He didn't revise. [As a result], he failed.",
+   "hint": "Wendung mit „result“"
   },
   {
    "en": "for instance",
@@ -64,7 +65,7 @@
   },
   {
    "en": "to underline",
-   "de": "nachdrücklich unterstreichen",
+   "de": "nachdrücklich unterstreichen (wie mit einer Linie darunter)",
    "example": "I would like to [underline] that nobody is forced to take part."
   },
   {
@@ -135,12 +136,14 @@
   {
    "en": "to take the view that",
    "de": "die Ansicht vertreten, dass",
-   "example": "Many experts [take the view that] homework has little effect on young children."
+   "example": "Many experts [take the view that] homework has little effect on young children.",
+   "hint": "Wendung mit „view“"
   },
   {
    "en": "to put forward",
    "de": "(ein Argument) vorbringen",
-   "example": "She [put forward] a convincing case for a later start to the school day."
+   "example": "She [put forward] a convincing case for a later start to the school day.",
+   "hint": "mit „put“"
   },
   {
    "en": "to refute",
@@ -149,8 +152,9 @@
   },
   {
    "en": "to support your view",
-   "de": "seine Meinung stützen",
-   "example": "You should give examples to [support your view]."
+   "de": "seine Ansicht stützen",
+   "example": "You should give examples to [support your view].",
+   "hint": "mit „view“"
   },
   {
    "en": "counter-argument",
@@ -159,27 +163,28 @@
   },
   {
    "en": "drawback",
-   "de": "Haken, Nachteil",
+   "de": "Haken (darin steckt „draw“), Nachteil",
    "example": "The only [drawback] of the flat is the noise from the street."
   },
   {
    "en": "benefit",
    "de": "Nutzen, Vorteil",
-   "example": "One [benefit] of cycling is that it keeps you fit."
+   "example": "One [benefit] of cycling is that it keeps you fit.",
+   "hint": "nicht „advantage“"
   },
   {
    "en": "whereas",
-   "de": "wohingegen",
+   "de": "wohingegen (darin steckt „where“)",
    "example": "My sister loves big cities, [whereas] I prefer the countryside."
   },
   {
    "en": "moreover",
-   "de": "zudem (gehoben)",
+   "de": "zudem (gehoben; darin steckt „more“)",
    "example": "The hotel was dirty. [Moreover], the staff were rude."
   },
   {
    "en": "consequently",
-   "de": "folglich, infolgedessen",
+   "de": "folglich (verwandt mit „consequence“), infolgedessen",
    "example": "The last bus had left; [consequently], we had to walk home."
   },
   {
@@ -190,7 +195,8 @@
   {
    "en": "to a certain extent",
    "de": "bis zu einem gewissen Grad",
-   "example": "I agree [to a certain extent], but not completely."
+   "example": "I agree [to a certain extent], but not completely.",
+   "hint": "mit „certain“"
   },
   {
    "en": "to jump to conclusions",

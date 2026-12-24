@@ -4,8 +4,9 @@
  "words": [
   {
    "en": "to reply",
-   "de": "antworten (auf eine Nachricht)",
-   "example": "I sent her a message, but she didn't [reply]."
+   "de": "antworten",
+   "example": "I sent her a message, but she didn't [reply].",
+   "hint": "nicht: answer"
   },
   {
    "en": "username",
@@ -15,7 +16,7 @@
   {
    "en": "follower",
    "de": "Follower(in), Abonnent(in)",
-   "example": "She has 500 [followers] who watch all her videos."
+   "example": "Her photos are seen by her 500 [followers]."
   },
   {
    "en": "to subscribe",
@@ -45,17 +46,19 @@
   {
    "en": "to delete an account",
    "de": "ein Konto löschen",
-   "example": "You can [delete an account] if you no longer want to use a website."
+   "example": "It isn't always easy to [delete an account] that you no longer use."
   },
   {
    "en": "to log out",
    "de": "sich abmelden",
-   "example": "Don't forget to [log out] when you use a computer at the library."
+   "example": "Don't forget to [log out] when you use a computer at the library.",
+   "hint": "nicht: log off, sign out"
   },
   {
    "en": "to refresh",
    "de": "(eine Seite) neu laden",
-   "example": "If the page doesn't load properly, try to [refresh] it."
+   "example": "If the page doesn't load properly, try to [refresh] it.",
+   "hint": "nicht: reload"
   },
   {
    "en": "browser",
@@ -90,7 +93,8 @@
   {
    "en": "network coverage",
    "de": "Netzabdeckung",
-   "example": "There's no [network coverage] in the mountains, so I can't call you."
+   "example": "There's no [network coverage] in the mountains, so I can't call you.",
+   "hint": "nicht: signal, reception"
   },
   {
    "en": "privacy",
@@ -110,7 +114,8 @@
   {
    "en": "data allowance",
    "de": "Datenvolumen",
-   "example": "I've used up my [data allowance], so I need Wi-Fi."
+   "example": "I've used up my [data allowance], so I need Wi-Fi.",
+   "hint": "zwei Wörter"
   },
   {
    "en": "reliable source",

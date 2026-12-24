@@ -45,7 +45,7 @@
    },
    {
     "title": "A Day at the Pool",
-    "text": "My little brother can't swim yet, but he wants to do everything ___. At the pool I changed quickly and looked at ___ in the big mirror. Mum bought ___ a coffee and sat down. My brother jumped in and splashed ___ in the face. Later my friends and I raced ___. We really enjoyed ___!",
+    "text": "My little brother can't swim yet, but he wants to do everything ___. At the pool I changed quickly and looked at ___ in the big mirror. Mum bought ___ a coffee and sat down. My brother jumped in too fast and hurt ___. Later my friends and I raced ___. We really enjoyed ___!",
     "blanks": [
      [
       "himself"
@@ -244,7 +244,9 @@
       "himself"
      ],
      [
-      "yourselves"
+      "yourselves",
+      "each other",
+      "one another"
      ]
     ]
    },
@@ -278,7 +280,7 @@
   "profi": [
    {
     "title": "Helping Yourself, Helping Others",
-    "text": "Volunteers at the youth centre say the work changes them as much as the people they help. \"I used to keep to ___,\" says Lena, \"but here you can't hide.\" New members introduce ___ on the first day and are soon working side by side. The older ones don't just tell the younger ones what to do; they let them find things out for ___. \"We learn from ___,\" Lena explains. When a project goes wrong, nobody blames ___ too much, and the group as a whole asks ___ what it can do better.",
+    "text": "Volunteers at the youth centre say the work changes them as much as the people they help. \"I used to keep to ___,\" says Lena, \"but here you can't hide.\" New members introduce ___ on the first day and are soon working side by side. The older ones don't just tell the younger ones what to do; they let them find things out for ___. \"We learn from ___,\" Lena explains. When a project goes wrong, nobody should feel they have to blame ___, and the group as a whole asks ___ what it can do better.",
     "blanks": [
      [
       "myself"
@@ -867,7 +869,11 @@
       "I was really happy with your present.",
       "I was very pleased about your present.",
       "I was delighted with your present.",
-      "I was so pleased with your present."
+      "I was so pleased with your present.",
+      "I was really glad about your present.",
+      "I was very glad about your present.",
+      "I loved your present.",
+      "I really loved your present."
      ]
     },
     {
@@ -898,7 +904,7 @@
      ]
     },
     {
-     "sentence": "\"Help ___, both of you,\" she said, and poured ___ a cup of tea.",
+     "sentence": "\"Help ___, both of you,\" she said. Then she poured ___ a cup too, because she was thirsty as well.",
      "blanks": [
       [
        "yourselves"
@@ -923,7 +929,7 @@
      ]
     },
     {
-     "sentence": "My brother taught ___ to cook, and now we take turns cooking for ___.",
+     "sentence": "My brother never had cookery lessons: he taught ___ to cook. Now he and I take turns cooking for ___.",
      "blanks": [
       [
        "himself"
@@ -1351,7 +1357,8 @@
      "sentence": "Ouch! My sister has burnt her on the oven.",
      "wrong": 5,
      "answers": [
-      "herself"
+      "herself",
+      "My sister has burnt herself on the oven."
      ]
     },
     {
@@ -1397,11 +1404,11 @@
    "subtitle": "Reflexive Sätze",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "he taught himself to play the guitar",
-    "the guests helped themselves to the food",
-    "the cat washed itself in the sun",
-    "i hurt myself while playing football",
-    "we introduced ourselves to the new teacher"
+    "He taught himself to play the guitar.",
+    "The guests helped themselves to the food.",
+    "The cat washed itself in the sun.",
+    "I hurt myself while playing football.",
+    "We introduced ourselves to the new teacher."
    ]
   },
   {

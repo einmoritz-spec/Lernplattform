@@ -55,7 +55,8 @@
   {
    "en": "car-dependent",
    "de": "auf das Auto angewiesen",
-   "example": "Without buses, people in the valley are completely [car-dependent]."
+   "example": "Without buses, people in the valley are completely [car-dependent].",
+   "hint": "ein Wort mit Bindestrich"
   },
   {
    "en": "broadband",
@@ -125,7 +126,8 @@
   {
    "en": "rural exodus",
    "de": "Landflucht",
-   "example": "The [rural exodus] leaves many farmhouses empty."
+   "example": "The [rural exodus] leaves many farmhouses empty.",
+   "hint": "Wendung mit e im zweiten Wort"
   },
   {
    "en": "outskirts",
@@ -149,7 +151,7 @@
   },
   {
    "en": "high-rise building",
-   "de": "Hochhaus",
+   "de": "Hochhaus (Ausdruck mit „high“)",
    "example": "They live on the twentieth floor of a [high-rise building]."
   },
   {
@@ -164,13 +166,14 @@
   },
   {
    "en": "landlord",
-   "de": "Vermieter(in)",
-   "example": "Our [landlord] refused to repair the heating."
+   "de": "Vermieter",
+   "example": "Our [landlord] says he is too busy to repair the heating."
   },
   {
    "en": "property prices",
    "de": "Immobilienpreise",
-   "example": "Rising [property prices] make it impossible for many to buy a home."
+   "example": "Rising [property prices] make it impossible for many to buy a home.",
+   "hint": "Wendung mit „property“"
   },
   {
    "en": "overcrowded",
@@ -199,7 +202,7 @@
   },
   {
    "en": "tranquil",
-   "de": "beschaulich",
+   "de": "beschaulich (gehobenes Wort mit t)",
    "example": "We spent a week in a [tranquil] village where you only heard birds."
   },
   {

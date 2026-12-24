@@ -10,7 +10,8 @@
   {
    "en": "presenter",
    "de": "Moderator(in)",
-   "example": "The [presenter] welcomed the guests to the show."
+   "example": "The [presenter] welcomed the guests to the show.",
+   "hint": "nicht: host"
   },
   {
    "en": "character",
@@ -19,7 +20,7 @@
   },
   {
    "en": "science fiction",
-   "de": "Science-Fiction",
+   "de": "Science-Fiction (ausgeschrieben)",
    "example": "I love [science fiction] films about space travel and aliens."
   },
   {
@@ -89,7 +90,7 @@
   },
   {
    "en": "chat show",
-   "de": "Talkshow",
+   "de": "Talkshow (britisches Wort)",
    "example": "The singer talked about her new album on a [chat show]."
   },
   {
@@ -110,7 +111,8 @@
   {
    "en": "role",
    "de": "Rolle (eines Schauspielers)",
-   "example": "She played the [role] of a young doctor."
+   "example": "She played the [role] of a young doctor.",
+   "hint": "nicht: part"
   },
   {
    "en": "ending",
@@ -120,7 +122,7 @@
   {
    "en": "to be on",
    "de": "laufen (im TV/Kino)",
-   "example": "Which films are [on] this week?"
+   "example": "Turn the radio up, the news is [on]."
   },
   {
    "en": "review",
@@ -165,7 +167,8 @@
   {
    "en": "quiz show",
    "de": "Quizsendung",
-   "example": "You can win a lot of money on that [quiz show]."
+   "example": "You can win a lot of money on that [quiz show].",
+   "hint": "nicht: game show"
   },
   {
    "en": "to entertain",
@@ -179,12 +182,12 @@
   },
   {
    "en": "scary",
-   "de": "gruselig",
+   "de": "gruselig (von: to scare)",
    "example": "The monster was so [scary] that I closed my eyes."
   },
   {
    "en": "commercial break",
-   "de": "Werbepause",
+   "de": "Werbepause (ohne advert oder ad)",
    "example": "I always get a snack during the [commercial break]."
   }
  ]

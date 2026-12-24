@@ -5,7 +5,8 @@
   {
    "en": "to look round",
    "de": "sich umsehen, besichtigen",
-   "example": "We had an hour to [look round] the old castle."
+   "example": "We had an hour to [look round] the old castle.",
+   "hint": "mit „round“"
   },
   {
    "en": "to look for",
@@ -70,7 +71,8 @@
   {
    "en": "to run into",
    "de": "zufällig treffen",
-   "example": "I might [run into] my old teacher at the market."
+   "example": "I might [run into] my old teacher at the market.",
+   "hint": "nicht: bump into"
   },
   {
    "en": "to break down",
@@ -110,7 +112,8 @@
   {
    "en": "to hand out",
    "de": "austeilen",
-   "example": "Could you [hand out] the worksheets, please?"
+   "example": "Could you [hand out] the worksheets, please?",
+   "hint": "nicht: give out"
   },
   {
    "en": "to take up",
@@ -175,7 +178,8 @@
   {
    "en": "to hold on",
    "de": "warten, dranbleiben (am Telefon)",
-   "example": "[Hold on] a second, I'll fetch her."
+   "example": "[Hold on] a second, I'll fetch her.",
+   "hint": "nicht: hang on"
   },
   {
    "en": "to cut down on",

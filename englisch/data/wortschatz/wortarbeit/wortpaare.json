@@ -1405,7 +1405,11 @@
       "Will you lend me your pen?",
       "Can I borrow your pen?",
       "Could I borrow your pen?",
-      "May I borrow your pen?"
+      "May I borrow your pen?",
+      "Can you lend me your pencil?",
+      "Could you lend me your pencil?",
+      "Can I borrow your pencil?",
+      "Could I borrow your pencil?"
      ]
     },
     {
@@ -1441,7 +1445,9 @@
       "Please bring your bike!",
       "Bring your bike, please!",
       "Please bring your bike with you!",
-      "Bring your bike with you, please!"
+      "Bring your bike with you, please!",
+      "Please bring your bike along!",
+      "Bring your bike along, please!"
      ]
     },
     {

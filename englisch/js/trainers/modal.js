@@ -4,7 +4,7 @@ import { trainer } from '../ex/trainer.js';
 // Situationen: Satz mit deutschem Hinweis | Lösungen
 const SIT = [
   ['You ___ (nicht dürfen) use your phone during the test.', "mustn't|are not allowed to|aren't allowed to|can't"],
-  ['You ___ (nicht müssen) bring anything – there will be lots of food.', "don't have to|needn't|don't need to"],
+  ['You ___ (nicht müssen) bring anything – there will be lots of food.', "don't have to|needn't|don't need to|won't have to|won't need to"],
   ['___ I (dürfen) open the window, please?', 'May|Can|Could'],
   ['You look tired. You ___ (sollten) go to bed earlier.', 'should|ought to'],
   ['My grandma is 85, but she ___ (können) still run a mile.', 'can|is able to'],
@@ -12,7 +12,7 @@ const SIT = [
   ['You ___ (nicht sollten) eat so many sweets.', "shouldn't|should not|ought not to"],
   ['___ you (können) help me with this box?', 'Can|Could'],
   ['It ___ (könnte) rain later – take an umbrella.', 'might|could|may'],
-  ['We ___ (nicht müssen) get up early tomorrow – it\'s Sunday!', "don't have to|needn't|don't need to"],
+  ['We ___ (nicht müssen) get up early tomorrow – it\'s Sunday!', "don't have to|needn't|don't need to|won't have to|won't need to"],
   ['Visitors ___ (nicht dürfen) feed the animals.', "mustn't|are not allowed to|aren't allowed to|may not|can't"],
   ['I ___ (nicht können) find my keys anywhere.', "can't|cannot"],
   ['You ___ (müssen) wear a helmet when you ride a bike.', 'must|have to|need to|have got to'],
@@ -42,10 +42,10 @@ const ERS = [
   ['können', 'Vergangenheit', 'As a child, {s} ___ (können) {x}.', p => ['could', p === 1 || p === 3 ? 'was able to' : 'were able to'], SKILL, true],
   ['können', 'Zukunft', 'Next year {s} ___ (können) {x}.', () => ['will be able to'], SKILL],
   ['können', 'Present Perfect', '{S} ___ (können) {x} since last summer.', p => [p === 3 ? 'has been able to' : 'have been able to'], SKILL],
-  ['müssen', 'Vergangenheit', 'Yesterday {s} ___ (müssen) {x}.', () => ['had to'], DUTY],
-  ['müssen', 'Zukunft', 'Tomorrow {s} ___ (müssen) {x}.', () => ['will have to'], DUTY],
-  ['nicht müssen', 'Vergangenheit', 'Last week {s} ___ (nicht müssen) {x}.', () => ["didn't have to"], DUTY],
-  ['nicht müssen', 'Zukunft', 'Next week {s} ___ (nicht müssen) {x}.', () => ["won't have to"], DUTY],
+  ['müssen', 'Vergangenheit', 'Yesterday {s} ___ (müssen) {x}.', () => ['had to', 'needed to'], DUTY],
+  ['müssen', 'Zukunft', 'Tomorrow {s} ___ (müssen) {x}.', () => ['will have to', 'will need to'], DUTY],
+  ['nicht müssen', 'Vergangenheit', 'Last week {s} ___ (nicht müssen) {x}.', () => ["didn't have to", "didn't need to"], DUTY],
+  ['nicht müssen', 'Zukunft', 'Next week {s} ___ (nicht müssen) {x}.', () => ["won't have to", "won't need to"], DUTY],
   ['dürfen', 'Vergangenheit', 'Last weekend {s} ___ (dürfen) {x}.', p => [p === 1 || p === 3 ? 'was allowed to' : 'were allowed to', 'could'], ALLOW],
   ['dürfen', 'Zukunft', 'On Saturday {s} ___ (dürfen) {x}.', () => ['will be allowed to'], ALLOW],
   ['nicht dürfen', 'Vergangenheit', 'Yesterday {s} ___ (nicht dürfen) {x}.', p => [p === 1 || p === 3 ? "wasn't allowed to" : "weren't allowed to", "couldn't"], ALLOW]
@@ -67,7 +67,8 @@ function make(f, recent){
       const [S, p] = pick(SUBJ), raw = pick(E[4]);
       if(!fits(E[0], E[1], S, raw)) continue;
       const x = raw.replace('{poss}', POSS[S]);
-      const sent = E[2].replace('{S}', S).replace('{s}', low(S)).replace('{s2}', PRO[S]).replace('{x}', x);
+      // „As a child“ nur bei einer Person, sonst „As children“
+      const sent = E[2].replace('As a child', p === 4 ? 'As children' : 'As a child').replace('{S}', S).replace('{s}', low(S)).replace('{s2}', PRO[S]).replace('{x}', x);
       t = { type: 'blanks', sentence: sent.charAt(0).toUpperCase() + sent.slice(1), blanks: [E[3](p)], badge: `${E[0]} – ${E[1]}`, info: 'Ersatzformen: can → be able to, must → have to, may → be allowed to' };
     }
     if(!t) continue;

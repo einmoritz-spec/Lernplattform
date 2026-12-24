@@ -150,12 +150,14 @@
   {
    "en": "a little",
    "de": "ein wenig, ein bisschen",
-   "example": "Just [a little] milk in my tea, please."
+   "example": "Just [a little] milk in my tea, please.",
+   "hint": "Wort mit l"
   },
   {
    "en": "a lot of",
    "de": "viel(e)",
-   "example": "There are [a lot of] people in the supermarket today."
+   "example": "There are [a lot of] people in the supermarket today.",
+   "hint": "drei Wörter"
   },
   {
    "en": "enough",

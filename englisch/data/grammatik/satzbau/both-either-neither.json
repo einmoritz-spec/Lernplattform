@@ -1399,11 +1399,11 @@
    "subtitle": "Sätze mit both, either, neither",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "neither of my brothers plays the piano",
-    "both my parents work at the hospital",
-    "i have not read either of these books",
-    "she has two cats and both of them are black",
-    "he does not eat fish and neither do his children"
+    "Neither of my brothers plays the piano.",
+    "Both my parents work at the hospital.",
+    "I have not read either of these books.",
+    "She has two cats and both of them are black.",
+    "He does not eat fish and neither do his children."
    ]
   },
   {
@@ -1496,7 +1496,7 @@
      ]
     },
     {
-     "task": "„Ich kann nicht kochen.“ Antworte: Ich auch nicht.",
+     "task": "„Ich kann nicht kochen.“ – „Ich auch nicht.“ (nur die Antwort)",
      "answers": [
       "Neither can I.",
       "Nor can I.",

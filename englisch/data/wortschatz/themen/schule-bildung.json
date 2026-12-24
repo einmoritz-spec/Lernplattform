@@ -145,7 +145,8 @@
   {
    "en": "school uniform",
    "de": "Schuluniform",
-   "example": "Pupils in Britain often have to wear a [school uniform]."
+   "example": "Pupils in Britain often have to wear a [school uniform].",
+   "hint": "zwei Wörter"
   },
   {
    "en": "mark scheme",
@@ -165,7 +166,8 @@
   {
    "en": "presentation",
    "de": "Referat, Vortrag",
-   "example": "I'm giving a [presentation] on volcanoes next Monday."
+   "example": "I'm giving a [presentation] on volcanoes next Monday.",
+   "hint": "nicht: talk"
   },
   {
    "en": "to take notes",
@@ -175,7 +177,8 @@
   {
    "en": "to skip class",
    "de": "den Unterricht schwänzen",
-   "example": "If you [skip class], the school will phone your parents."
+   "example": "If you [skip class], the school will phone your parents.",
+   "hint": "mit „class“"
   },
   {
    "en": "to drop a subject",
@@ -189,13 +192,14 @@
   },
   {
    "en": "to apply to university",
-   "de": "sich an der Universität bewerben",
+   "de": "sich an der Universität bewerben (Präposition: to)",
    "example": "You need good grades if you want to [apply to university]."
   },
   {
    "en": "grade",
    "de": "Schulnote",
-   "example": "I got a good [grade] in the maths test."
+   "example": "I got a good [grade] in the maths test.",
+   "hint": "nicht: mark"
   }
  ]
 }

@@ -1408,13 +1408,10 @@
      ]
     },
     {
-     "sentence": "My dad has to worked a lot last year.",
-     "wrong": [
-      2,
-      4
-     ],
+     "sentence": "My dad had to worked a lot last year.",
+     "wrong": 4,
      "answers": [
-      "had to work"
+      "work"
      ]
     },
     {

@@ -149,7 +149,7 @@
    },
    {
     "title": "Moving House",
-    "text": "When we moved, we ___ a company carry the heavy furniture. Dad ___ my uncle to drive the van. My little brother wasn't ___ to lift anything, which ___ him very cross. In the end, Mum ___ him pack his own toys.",
+    "text": "When we moved, we ___ a company carry the heavy furniture. Dad ___ my uncle to drive the van. My little brother wasn't ___ to lift anything, which ___ him very cross. In the end, to cheer him up, Mum ___ him pack his own toys.",
     "blanks": [
      [
       "had"
@@ -511,7 +511,7 @@
      ]
     },
     {
-     "sentence": "Ich lasse den Friseur meine Haare schneiden. → I ___ the hairdresser cut my hair.",
+     "sentence": "Ich lasse den Friseur meine Haare schneiden. (veranlassen, nicht: erlauben) → I ___ the hairdresser cut my hair.",
      "answers": [
       "have",
       "will have",
@@ -701,7 +701,8 @@
     {
      "sentence": "Umformen: I asked the porter to carry our bags, and he did. → I ___ our bags. (have)",
      "answers": [
-      "had the porter carry"
+      "had the porter carry",
+      "had him carry"
      ]
     },
     {
@@ -745,7 +746,7 @@
      ]
     },
     {
-     "sentence": "Umformen: The guide will show you round; I'll arrange it. → I'll have ___ round.",
+     "sentence": "Umformen: The guide will show you round; I'll arrange it. → I'll have ___ round. (mit „the guide“)",
      "answers": [
       "the guide show you"
      ]
@@ -1420,7 +1421,8 @@
      "sentence": "I couldn't get the engine starting.",
      "wrong": 5,
      "answers": [
-      "to start"
+      "to start",
+      "started"
      ]
     },
     {

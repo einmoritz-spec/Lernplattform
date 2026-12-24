@@ -198,7 +198,7 @@
    },
    {
     "title": "A Marathon",
-    "text": "Running a marathon is ___, but my aunt finds it strangely ___. The first time, she was so ___ that she hardly slept. The crowd was ___, and at the finish she felt ___. Her time was a little ___, yet she was ___ simply to have made it.",
+    "text": "Running a marathon is ___ (exhaust), but my aunt finds it strangely ___ (relax). The first time, she was so ___ (worry) that she hardly slept. The crowd was ___ (encourage), and at the finish she felt ___ (overwhelm). Her time was a little ___ (disappoint), yet she was ___ (thrill) simply to have made it.",
     "blanks": [
      [
       "exhausting"
@@ -221,22 +221,6 @@
      [
       "thrilled"
      ]
-    ],
-    "words": [
-     "exhausting",
-     "exhausted",
-     "relaxing",
-     "relaxed",
-     "worried",
-     "worrying",
-     "encouraging",
-     "encouraged",
-     "overwhelmed",
-     "overwhelming",
-     "disappointing",
-     "disappointed",
-     "thrilled",
-     "thrilling"
     ]
    },
    {
@@ -273,7 +257,7 @@
   "profi": [
    {
     "title": "News Overload",
-    "text": "Many people say they find the news ___. A constant stream of ___ headlines can leave readers feeling ___ and ___. Psychologists are not ___: our brains react strongly to anything ___. Some users become so ___ that they cannot stop scrolling, which is hardly ___. A ___ amount of news, taken from reliable sources, is far more ___. Being ___ need not mean being permanently ___.",
+    "text": "Many people say they find the news ___ (overwhelm). A constant stream of ___ (alarm) headlines can leave readers feeling ___ (power) and ___ (discourage). Psychologists are not ___ (surprise): our brains react strongly to anything ___ (threaten). Some users become so ___ (worry) that they cannot stop scrolling, which is hardly ___ (relax). A ___ (limit) amount of news, taken from reliable sources, is far more ___ (satisfy). Being ___ (inform) need not mean being permanently ___ (stress).",
     "blanks": [
      [
       "overwhelming"
@@ -311,31 +295,6 @@
      [
       "stressed"
      ]
-    ],
-    "words": [
-     "overwhelming",
-     "overwhelmed",
-     "alarming",
-     "alarmed",
-     "powerless",
-     "discouraged",
-     "discouraging",
-     "surprised",
-     "surprising",
-     "threatening",
-     "threatened",
-     "worried",
-     "worrying",
-     "relaxing",
-     "relaxed",
-     "limited",
-     "limiting",
-     "satisfying",
-     "satisfied",
-     "informed",
-     "informative",
-     "stressed",
-     "stressful"
     ]
    }
   ]
@@ -743,7 +702,8 @@
     {
      "sentence": "My dog is frightened ___ fireworks.",
      "answers": [
-      "of"
+      "of",
+      "by"
      ]
     },
     {
@@ -767,7 +727,8 @@
       "with",
       "by",
       "at",
-      "about"
+      "about",
+      "in"
      ]
     },
     {
@@ -1397,7 +1358,7 @@
     "I have never been so embarrassed.",
     "Is there anything more annoying than mosquitoes?",
     "She didn't seem very interested in my idea.",
-    "The most exciting part was the last chapter."
+    "Why was everybody so disappointed with the match?"
    ]
   },
   {

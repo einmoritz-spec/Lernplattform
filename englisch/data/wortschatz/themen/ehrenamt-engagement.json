@@ -70,7 +70,8 @@
   {
    "en": "to lend a hand",
    "de": "mit anpacken, helfen",
-   "example": "We need people to [lend a hand] with setting up the tents."
+   "example": "We need people to [lend a hand] with setting up the tents.",
+   "hint": "Wendung mit „hand“"
   },
   {
    "en": "rewarding",
@@ -94,7 +95,7 @@
   },
   {
    "en": "voluntary service",
-   "de": "Freiwilligendienst",
+   "de": "Freiwilligendienst (wörtlich: freiwilliger Dienst)",
    "example": "After school, he did a year of [voluntary service] in a kindergarten."
   },
   {
@@ -105,16 +106,16 @@
   {
    "en": "fundraiser",
    "de": "Spendenaktion",
-   "example": "The cake sale was a successful [fundraiser] for the animal shelter."
+   "example": "The cake sale was a successful [fundraiser] for the new youth club."
   },
   {
    "en": "non-profit organisation",
-   "de": "gemeinnützige Organisation",
+   "de": "gemeinnützige Organisation (wörtlich: ohne Gewinn)",
    "example": "A [non-profit organisation] does not keep its profits but spends them on its aims."
   },
   {
    "en": "campaigner",
-   "de": "Aktivist(in), Vorkämpfer(in)",
+   "de": "Vorkämpfer(in) (wer Kampagnen führt), Aktivist(in)",
    "example": "She is a well-known [campaigner] for the rights of disabled people."
   },
   {
@@ -129,13 +130,13 @@
   },
   {
    "en": "care home",
-   "de": "Pflegeheim",
+   "de": "Pflegeheim (wörtlich: Betreuungs-Zuhause)",
    "example": "My great-grandmother lives in a [care home], where nurses look after her."
   },
   {
-   "en": "neighbourhood help",
+   "en": "neighbourly help",
    "de": "Nachbarschaftshilfe",
-   "example": "[Neighbourhood help] means doing the shopping for the old lady next door."
+   "example": "Mrs Ahmed cannot carry heavy bags, so she is glad of some [neighbourly help]."
   },
   {
    "en": "in need",
@@ -145,11 +146,12 @@
   {
    "en": "to be of use to",
    "de": "von Nutzen sein für",
-   "example": "Your computer skills could [be of use to] our club."
+   "example": "Your computer skills could [be of use to] our club.",
+   "hint": "Wendung mit „use“"
   },
   {
    "en": "to commit yourself to",
-   "de": "sich verpflichten zu",
+   "de": "sich verpflichten zu (mit Reflexivpronomen)",
    "example": "If you [commit yourself to] the project, you have to turn up every week."
   },
   {
@@ -164,7 +166,7 @@
   },
   {
    "en": "to distribute",
-   "de": "verteilen",
+   "de": "verteilen (formelles Wort)",
    "example": "Volunteers [distribute] food parcels every Friday."
   },
   {
@@ -179,7 +181,7 @@
   },
   {
    "en": "committed",
-   "de": "engagiert",
+   "de": "engagiert (verwandt mit „commitment“)",
    "example": "He is so [committed] to the club that he trains the children three times a week."
   },
   {
@@ -195,7 +197,8 @@
   {
    "en": "to set up a project",
    "de": "ein Projekt ins Leben rufen",
-   "example": "Two students wanted to [set up a project] that brings old and young people together."
+   "example": "Two students wanted to [set up a project] that brings old and young people together.",
+   "hint": "mit „set“"
   }
  ]
 }

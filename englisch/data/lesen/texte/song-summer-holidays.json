@@ -1,8 +1,8 @@
 {
  "title": "A Song for the Summer Holidays",
  "grade": 6,
- "text": "Mia and her friends sing this song in the last week before the summer holidays. Verse 1: The school is out, the sun is high, We look up at the summer sky. No more books and no more tests, We run outside, we do our best. Chorus: Summer holidays, here we come! We play and swim and have some fun. Summer holidays, hip hooray! We are free for every day! Verse 2: We go to the beach, we dig in the sand, We eat an ice cream in our hand. The waves are blue, the sea is wide, We swim together, side by side. Chorus: Summer holidays, here we come! We play and swim and have some fun. Summer holidays, hip hooray! We are free for every day! Verse 3: We build a castle near the sea With shells for Grandpa and for me. At night we watch the stars so bright And tell our stories by their light. Chorus: Summer holidays, here we come! We play and swim and have some fun. Summer holidays, hip hooray! We are free for every day!",
- "html": "<p>Mia and her friends sing this song in the last week before the summer holidays.</p><h3>Verse 1</h3><div class='poem'>The school is out, the sun is high,\nWe look up at the summer sky.\nNo more books and no more tests,\nWe run outside, we do our best.</div><h3>Chorus</h3><div class='poem'>Summer holidays, here we come!\nWe play and swim and have some fun.\nSummer holidays, hip hooray!\nWe are free for every day!</div><h3>Verse 2</h3><div class='poem'>We go to the beach, we dig in the sand,\nWe eat an ice cream in our hand.\nThe waves are blue, the sea is wide,\nWe swim together, side by side.</div><h3>Chorus</h3><div class='poem'>Summer holidays, here we come!\nWe play and swim and have some fun.\nSummer holidays, hip hooray!\nWe are free for every day!</div><h3>Verse 3</h3><div class='poem'>We build a castle near the sea\nWith shells for Grandpa and for me.\nAt night we watch the stars so bright\nAnd tell our stories by their light.</div><h3>Chorus</h3><div class='poem'>Summer holidays, here we come!\nWe play and swim and have some fun.\nSummer holidays, hip hooray!\nWe are free for every day!</div>",
+ "text": "Mia and her friends sing this song in the last week before the summer holidays. Verse 1: The school is out, the sun is high, We look up at the summer sky. No more books and no more tests, We run outside, we do our best. Chorus: Summer holidays, here we come! We play and swim and have some fun. Summer holidays, hip hooray! We can play all night and day! Verse 2: We go to the beach, we dig in the sand, We hold an ice cream in our hand. The waves are blue, the sea is wide, We swim together, side by side. Chorus: Summer holidays, here we come! We play and swim and have some fun. Summer holidays, hip hooray! We can play all night and day! Verse 3: We build a castle near the sea With shells for Grandpa and for me. At night we watch the stars so bright And tell our stories by their light. Chorus: Summer holidays, here we come! We play and swim and have some fun. Summer holidays, hip hooray! We can play all night and day!",
+ "html": "<p>Mia and her friends sing this song in the last week before the summer holidays.</p><h3>Verse 1</h3><div class='poem'>The school is out, the sun is high,\nWe look up at the summer sky.\nNo more books and no more tests,\nWe run outside, we do our best.</div><h3>Chorus</h3><div class='poem'>Summer holidays, here we come!\nWe play and swim and have some fun.\nSummer holidays, hip hooray!\nWe can play all night and day!</div><h3>Verse 2</h3><div class='poem'>We go to the beach, we dig in the sand,\nWe hold an ice cream in our hand.\nThe waves are blue, the sea is wide,\nWe swim together, side by side.</div><h3>Chorus</h3><div class='poem'>Summer holidays, here we come!\nWe play and swim and have some fun.\nSummer holidays, hip hooray!\nWe can play all night and day!</div><h3>Verse 3</h3><div class='poem'>We build a castle near the sea\nWith shells for Grandpa and for me.\nAt night we watch the stars so bright\nAnd tell our stories by their light.</div><h3>Chorus</h3><div class='poem'>Summer holidays, here we come!\nWe play and swim and have some fun.\nSummer holidays, hip hooray!\nWe can play all night and day!</div>",
  "questions": [
   {
    "question": "When do the friends sing the song?",
@@ -47,10 +47,10 @@
   {
    "question": "Which words rhyme in the chorus?",
    "options": [
-    "come and fun",
-    "hooray and sky",
-    "swim and sun",
-    "here and day"
+    "hooray and day",
+    "come and hooray",
+    "swim and fun",
+    "here and play"
    ],
    "correctIndex": 0
   },
@@ -132,7 +132,7 @@
    "correctIndex": 0
   },
   {
-   "question": "It rains in verse 2.",
+   "question": "The friends swim alone.",
    "options": [
     "richtig",
     "falsch",

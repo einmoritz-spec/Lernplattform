@@ -190,7 +190,8 @@
   {
    "en": "single ticket",
    "de": "Einzelfahrkarte (nur Hinfahrt)",
-   "example": "I'm not coming back today, so a [single ticket] is enough."
+   "example": "I'm not coming back today, so a [single ticket] is enough.",
+   "hint": "zwei Wörter"
   }
  ]
 }

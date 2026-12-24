@@ -1733,7 +1733,11 @@
      "task": "Mit while: The thief / steal / the bag – the owner / sleep",
      "answers": [
       "The thief stole the bag while the owner was sleeping.",
-      "While the owner was sleeping, the thief stole the bag."
+      "While the owner was sleeping, the thief stole the bag.",
+      "While the thief was stealing the bag, the owner was sleeping.",
+      "The thief was stealing the bag while the owner was sleeping.",
+      "While the owner was sleeping, the thief was stealing the bag.",
+      "The owner was sleeping while the thief was stealing the bag."
      ]
     },
     {
@@ -1965,7 +1969,7 @@
      "right": "was climbing up the wall."
     },
     {
-     "left": "When the bell rang, we",
+     "left": "Nobody heard the bell because we",
      "right": "were still working."
     },
     {
@@ -2112,7 +2116,7 @@
     "text": "This morning I ___ (wait) at the bus stop when I ___ (realise) that my homework wasn't in my bag. I ___ (run) back home. My little brother ___ (sit) at the table and he ___ (draw) on my homework!",
     "blanks": [
      [
-      "was walking"
+      "was waiting"
      ],
      [
       "realised",

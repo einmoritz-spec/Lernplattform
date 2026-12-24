@@ -80,7 +80,8 @@
   {
    "en": "to steer",
    "de": "(Aufmerksamkeit) lenken",
-   "example": "Clever headlines [steer] our attention towards certain details."
+   "example": "Clever headlines [steer] our attention towards certain details.",
+   "hint": "Wort mit s"
   },
   {
    "en": "target audience",
@@ -130,17 +131,20 @@
   {
    "en": "fabricated",
    "de": "frei erfunden",
-   "example": "The interview was completely [fabricated]; it never took place."
+   "example": "The interview was completely [fabricated]; it never took place.",
+   "hint": "ein Wort mit f"
   },
   {
    "en": "to distort",
    "de": "verzerren",
-   "example": "Cutting the quote short [distorts] what she really said."
+   "example": "Cutting a quote short often [distorts] what the speaker really meant.",
+   "hint": "Wort mit d"
   },
   {
    "en": "to mislead the public",
    "de": "die Öffentlichkeit täuschen",
-   "example": "The company was accused of trying to [mislead the public] about the dangers."
+   "example": "The company was accused of trying to [mislead the public] about the dangers.",
+   "hint": "Wendung mit m"
   },
   {
    "en": "to shape public opinion",
@@ -170,7 +174,8 @@
   {
    "en": "emotive language",
    "de": "gefühlsbetonte Sprache",
-   "example": "Words like \"flood\" and \"invasion\" are examples of [emotive language]."
+   "example": "Words like \"flood\" and \"invasion\" are examples of [emotive language].",
+   "hint": "Wendung mit e"
   },
   {
    "en": "selective",

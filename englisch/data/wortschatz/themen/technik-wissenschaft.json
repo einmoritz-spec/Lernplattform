@@ -30,7 +30,7 @@
   {
    "en": "to examine",
    "de": "untersuchen, prüfen",
-   "example": "A team of experts will [examine] the cause of the power cut."
+   "example": "The doctor will [examine] you before you have the blood test."
   },
   {
    "en": "gadget",
@@ -55,7 +55,8 @@
   {
    "en": "nuclear power",
    "de": "Atomkraft, Kernenergie",
-   "example": "[Nuclear power] produces little CO2, but it leaves radioactive waste."
+   "example": "[Nuclear power] produces little CO2, but it leaves radioactive waste.",
+   "hint": "nicht „energy“"
   },
   {
    "en": "to develop",
@@ -75,7 +76,8 @@
   {
    "en": "precise",
    "de": "präzise, exakt",
-   "example": "The sensor gives very [precise] measurements, right to the millimetre."
+   "example": "The sensor gives very [precise] measurements, right to the millimetre.",
+   "hint": "nicht „accurate“ oder „exact“"
   },
   {
    "en": "to store",
@@ -119,7 +121,7 @@
   },
   {
    "en": "to conduct",
-   "de": "durchführen",
+   "de": "durchführen (ein einzelnes, förmliches Wort)",
    "example": "The students will [conduct] a survey about screen time."
   },
   {
@@ -129,12 +131,12 @@
   },
   {
    "en": "evidence-based",
-   "de": "wissenschaftlich belegt",
+   "de": "evidenzbasiert, wissenschaftlich belegt",
    "example": "Doctors should give [evidence-based] advice, not rely on rumours."
   },
   {
    "en": "laboratory",
-   "de": "Labor",
+   "de": "Labor (Langform)",
    "example": "The samples are tested in a modern [laboratory]."
   },
   {
@@ -149,13 +151,14 @@
   },
   {
    "en": "cutting-edge",
-   "de": "hochmodern, auf dem neuesten Stand",
+   "de": "hochmodern (Ausdruck mit „edge“), auf dem neuesten Stand",
    "example": "The hospital uses [cutting-edge] technology that few others can offer yet."
   },
   {
    "en": "obsolete",
-   "de": "veraltet, überholt",
-   "example": "Floppy disks became [obsolete] when better ways of saving files appeared."
+   "de": "veraltet und nicht mehr in Gebrauch, überholt",
+   "example": "Floppy disks became [obsolete] when better ways of saving files appeared.",
+   "hint": "ein Wort mit o"
   },
   {
    "en": "to enable",
@@ -194,8 +197,8 @@
   },
   {
    "en": "to revolutionise",
-   "de": "von Grund auf verändern",
-   "example": "The smartphone [revolutionised] the way we communicate."
+   "de": "revolutionieren, von Grund auf verändern",
+   "example": "The invention of the printing press [revolutionised] the way ideas spread."
   }
  ]
 }

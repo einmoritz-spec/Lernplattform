@@ -9,7 +9,7 @@
   },
   {
    "en": "upward mobility",
-   "de": "sozialer Aufstieg",
+   "de": "sozialer Aufstieg (wörtlich: Mobilität nach oben)",
    "example": "A good education is often seen as the key to [upward mobility]."
   },
   {
@@ -130,7 +130,7 @@
   {
    "en": "liberty",
    "de": "Freiheit (Ideal)",
-   "example": "The Declaration speaks of life, [liberty] and the pursuit of happiness."
+   "example": "The statue in New York harbour is a symbol of [liberty]."
   },
   {
    "en": "pursuit of happiness",
@@ -154,7 +154,7 @@
   },
   {
    "en": "to emancipate",
-   "de": "(aus der Sklaverei) befreien",
+   "de": "(aus der Sklaverei) befreien (formelles Wort mit e)",
    "example": "Lincoln's proclamation of 1863 was a step to [emancipate] enslaved people."
   },
   {
@@ -165,7 +165,8 @@
   {
    "en": "hard-working",
    "de": "fleißig",
-   "example": "The myth says that any [hard-working] person can become rich."
+   "example": "The myth says that any [hard-working] person can become rich.",
+   "hint": "nicht: industrious"
   },
   {
    "en": "consumer society",

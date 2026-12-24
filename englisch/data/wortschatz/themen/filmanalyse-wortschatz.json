@@ -9,8 +9,9 @@
   },
   {
    "en": "extreme long shot",
-   "de": "Weit (Panoramaeinstellung)",
-   "example": "An [extreme long shot] shows the whole city from above."
+   "de": "Weit (Einstellungsgröße)",
+   "example": "An [extreme long shot] shows the whole city from above.",
+   "hint": "drei Wörter"
   },
   {
    "en": "long shot",
@@ -99,7 +100,7 @@
   },
   {
    "en": "theme tune",
-   "de": "Titelmelodie",
+   "de": "Titelmelodie (nicht: Titelsong)",
    "example": "Everyone who has seen the series can hum the [theme tune]."
   },
   {
@@ -145,7 +146,7 @@
   {
    "en": "camera movement",
    "de": "Kamerabewegung",
-   "example": "Pans and zooms are types of [camera movement]."
+   "example": "Pans and tracking shots are types of [camera movement]."
   },
   {
    "en": "tilt",
@@ -160,7 +161,8 @@
   {
    "en": "cross-cutting",
    "de": "Parallelmontage",
-   "example": "[Cross-cutting] between the bomb and the running hero increases the tension."
+   "example": "[Cross-cutting] between the bomb and the running hero increases the tension.",
+   "hint": "Wort mit „cut“"
   },
   {
    "en": "dissolve",
@@ -194,7 +196,7 @@
   },
   {
    "en": "screenplay",
-   "de": "Drehbuch",
+   "de": "Drehbuch (Zusammensetzung mit „screen“)",
    "example": "She adapted her own novel and wrote the [screenplay]."
   },
   {

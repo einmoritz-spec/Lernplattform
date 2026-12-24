@@ -1360,7 +1360,7 @@
      ]
     },
     {
-     "task": "Gewohnheit verneinen (usually): He is wearing a jumper today.",
+     "task": "Gewohnheit verneinen (usually, ohne today): He is wearing a jumper today.",
      "answers": [
       "He doesn't usually wear a jumper.",
       "He usually doesn't wear a jumper."
@@ -1424,7 +1424,7 @@
    "subtitle": "Beide Zeiten",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "My sister normally walks, but she is cycling now.",
+    "My sister normally walks, but she is taking the bus.",
     "What does your mother do?",
     "What is your mother doing right now?",
     "I don't know the answer.",
@@ -2177,7 +2177,8 @@
       "record"
      ],
      [
-      "is making"
+      "is making",
+      "has made"
      ],
      [
       "knows"

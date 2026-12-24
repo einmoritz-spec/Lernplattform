@@ -88,7 +88,7 @@
   "mittel": [
    {
     "title": "My Weekend Plans",
-    "text": "This weekend, I want to ___ (verbringen) some time with my friends. Last time, we waited for the bus for an hour, but we ___ (schließlich) got to the cinema. The ___ (tatsächlich) plan for Saturday depends on the weather.",
+    "text": "This weekend, I want to ___ (verbringen) some time with my friends. Last time, we waited for the bus for an hour, but we ___ (schließlich, Wort mit e) got to the cinema. The ___ (tatsächlich) plan for Saturday depends on the weather.",
     "blanks": [
      [
       "spend"
@@ -1286,12 +1286,12 @@
      ]
     },
     {
-     "sentence": "The children were very brave and sat quietly.",
+     "sentence": "The children were so brave at dinner: nobody shouted or threw food.",
      "wrong": 4,
      "answers": [
-      "good",
-      "well-behaved",
-      "well behaved"
+      "The children were so good at dinner: nobody shouted or threw food.",
+      "The children were so well-behaved at dinner: nobody shouted or threw food.",
+      "The children were so well behaved at dinner: nobody shouted or threw food."
      ]
     },
     {
@@ -1451,9 +1451,10 @@
      ]
     },
     {
-     "task": "My sister is very bald in the dark.",
+     "task": "I have to go now. I'll see you bald!",
      "answers": [
-      "My sister is very brave in the dark."
+      "I have to go now. I'll see you soon!",
+      "I have to go now. See you soon!"
      ]
     },
     {

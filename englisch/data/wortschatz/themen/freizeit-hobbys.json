@@ -150,7 +150,8 @@
   {
    "en": "to do crafts",
    "de": "basteln",
-   "example": "On rainy days we [do crafts] with paper and glue."
+   "example": "On rainy days we [do crafts] with paper and glue.",
+   "hint": "zwei Wörter mit „do“"
   },
   {
    "en": "comic",

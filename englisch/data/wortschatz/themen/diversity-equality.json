@@ -105,7 +105,8 @@
   {
    "en": "to advance",
    "de": "voranbringen",
-   "example": "The network works to [advance] the careers of women in engineering."
+   "example": "The network works to [advance] the careers of women in engineering.",
+   "hint": "nicht: promote oder further"
   },
   {
    "en": "to challenge",
@@ -120,7 +121,8 @@
   {
    "en": "biased against",
    "de": "voreingenommen gegenüber",
-   "example": "The judges seemed [biased against] the younger competitors."
+   "example": "The judges seemed [biased against] the younger competitors.",
+   "hint": "nicht: prejudiced"
   },
   {
    "en": "tolerance",
@@ -130,7 +132,8 @@
   {
    "en": "to value",
    "de": "wertschätzen",
-   "example": "A good team learns to [value] different points of view."
+   "example": "A good team learns to [value] different points of view.",
+   "hint": "nicht: appreciate"
   },
   {
    "en": "sexual orientation",
@@ -214,7 +217,7 @@
   },
   {
    "en": "affirmative action",
-   "de": "gezielte Förderung Benachteiligter",
+   "de": "gezielte Förderung Benachteiligter (US-Begriff)",
    "example": "Universities have argued about [affirmative action] for decades."
   }
  ]

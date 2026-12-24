@@ -374,7 +374,8 @@
     {
      "sentence": "Did you see Ali ___ (win) the race?",
      "answers": [
-      "win"
+      "win",
+      "winning"
      ]
     },
     {

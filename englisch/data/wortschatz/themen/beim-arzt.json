@@ -74,8 +74,9 @@
   },
   {
    "en": "chemist's",
-   "de": "Apotheke, Drogerie",
-   "example": "You can get your medicine at the [chemist's]."
+   "de": "Apotheke (britisch), Drogerie",
+   "example": "You can get your medicine at the [chemist's].",
+   "hint": "nicht: pharmacy"
   },
   {
    "en": "hospital",
@@ -130,11 +131,12 @@
   {
    "en": "cough syrup",
    "de": "Hustensaft",
-   "example": "This [cough syrup] tastes of cherries, but my cough is getting better."
+   "example": "This [cough syrup] tastes of cherries, so I don't mind taking it.",
+   "hint": "nicht: cough mixture"
   },
   {
    "en": "insect bite",
-   "de": "Insektenstich",
+   "de": "Insektenstich (z. B. von einer Mücke)",
    "example": "Don't scratch that [insect bite], or it'll get worse."
   },
   {
@@ -175,7 +177,8 @@
   {
    "en": "to be sick",
    "de": "sich übergeben",
-   "example": "I think I'm going to [be sick] – where's the toilet?"
+   "example": "I think I'm going to [be sick] – where's the toilet?",
+   "hint": "nicht: throw up, vomit"
   },
   {
    "en": "pain",

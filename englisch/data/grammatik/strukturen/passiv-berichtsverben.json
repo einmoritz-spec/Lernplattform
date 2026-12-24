@@ -784,7 +784,7 @@
      ]
     },
     {
-     "sentence": "The missing climbers ___ (fear, vorher: die), but they ___ (now / think, Gegenwart: be) alive.",
+     "sentence": "The missing climbers ___ (Vergangenheit: fear, vorher: die), but they ___ (now / think, Gegenwart: be) alive.",
      "blanks": [
       [
        "were feared to have died",
@@ -1296,7 +1296,8 @@
     {
      "task": "Start with Cats: People think that cats can see in the dark.",
      "answers": [
-      "Cats are thought to be able to see in the dark."
+      "Cats are thought to be able to see in the dark.",
+      "Cats are thought to see in the dark."
      ]
     },
     {

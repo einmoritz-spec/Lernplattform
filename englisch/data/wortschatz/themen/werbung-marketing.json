@@ -89,7 +89,7 @@
   },
   {
    "en": "hidden advertising",
-   "de": "Schleichwerbung",
+   "de": "Schleichwerbung (wörtlich: „versteckte Werbung“)",
    "example": "A post that praises a product without saying it is paid for is [hidden advertising]."
   },
   {
@@ -165,7 +165,8 @@
   {
    "en": "voucher",
    "de": "Gutschein",
-   "example": "I got a ten-pound [voucher] for my birthday."
+   "example": "I got a ten-pound [voucher] for my birthday.",
+   "hint": "ein Wort"
   },
   {
    "en": "consumer",
@@ -174,7 +175,7 @@
   },
   {
    "en": "to attract attention",
-   "de": "Aufmerksamkeit erregen",
+   "de": "Aufmerksamkeit erregen (wörtlich: „anziehen“)",
    "example": "The company used a giant balloon to [attract attention]."
   },
   {
@@ -185,11 +186,12 @@
   {
    "en": "to be worth it",
    "de": "sich lohnen",
-   "example": "The trainers were expensive, but they turned out to [be worth it]."
+   "example": "The trainers were expensive, but they turned out to [be worth it].",
+   "hint": "mit „worth“"
   },
   {
    "en": "designer label",
-   "de": "Designermarke",
+   "de": "Designer-Etikett, Designermarke",
    "example": "He only wears clothes with a [designer label]."
   },
   {

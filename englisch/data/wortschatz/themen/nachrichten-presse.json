@@ -90,7 +90,8 @@
   {
    "en": "opinion piece",
    "de": "Meinungsartikel, Kommentar",
-   "example": "In his [opinion piece], he criticises the government's plan."
+   "example": "In his [opinion piece], he criticises the government's plan.",
+   "hint": "zwei Wörter"
   },
   {
    "en": "to fact-check",

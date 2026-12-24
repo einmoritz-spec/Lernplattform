@@ -618,7 +618,8 @@
      "answers": [
       "Having won",
       "After winning",
-      "Winning"
+      "Winning",
+      "On winning"
      ]
     },
     {
@@ -753,7 +754,8 @@
     {
      "sentence": "Kürze: Unless it is stated otherwise, all prices include tax. → Unless ___, all prices include tax.",
      "answers": [
-      "stated otherwise"
+      "stated otherwise",
+      "otherwise stated"
      ]
     }
    ],
@@ -1567,7 +1569,7 @@
      ]
     },
     {
-     "task": "Being very tired, the alarm did not wake her. (Subjekt: she)",
+     "task": "Being very tired, the alarm did not wake her. (Subjekt: she; Verb: hear)",
      "answers": [
       "Being very tired, she did not hear the alarm.",
       "Being very tired, she did not wake up when the alarm went off.",
@@ -1575,11 +1577,13 @@
      ]
     },
     {
-     "task": "Driving through the city, the traffic lights were all red. (Subjekt: we)",
+     "task": "Driving through the city, the traffic lights were all red. (Subjekt: we; Verb: find)",
      "answers": [
       "Driving through the city, we found that all the traffic lights were red.",
       "Driving through the city, we found all the traffic lights red.",
-      "Driving through the city, we noticed that all the traffic lights were red."
+      "Driving through the city, we found all the traffic lights were red.",
+      "Driving through the city, we found that the traffic lights were all red.",
+      "Driving through the city, we found the traffic lights all red."
      ]
     }
    ]
