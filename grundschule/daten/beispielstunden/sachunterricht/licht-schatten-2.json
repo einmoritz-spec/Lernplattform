@@ -1,0 +1,850 @@
+{
+ "thema": "sachunterricht/licht-schatten",
+ "titel": "Teddy will schlafen: Was lässt Licht hindurch?",
+ "kurz": "Die Kinder vermuten, prüfen fünf Materialien mit Taschenlampe und Sternkarte, ordnen in drei Gruppen und wählen passende Stoffe für Fenster, Lampe und Rollo.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Licht und Schatten an verschiedenen Materialien mit Hilfe von Versuchen erforschen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, was Licht hindurchlässt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand von fünf Materialproben",
+     "mass": "vor dem Versuch",
+     "inhalt": "eine Vermutung zur Lichtdurchlässigkeit jedes Materials",
+     "op": "ankreuzen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Fühlen und Ansehen der Probe und der Wahl zwischen ja und nein",
+     "erw": "mit einer mündlichen Begründung zu einem Zweifelsfall"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Taschenlampe und Sternkarte",
+     "mass": "sorgsam",
+     "inhalt": "die fünf Materialien",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "mit Geräten und Materialien bei Versuchen und Experimenten sorgsam umgehen"
+    },
+    "diff": {
+     "an": true,
+     "basis": "mit der Versuchskarte und festen Rollen",
+     "erw": "mit einer zusätzlichen eigenen Sache"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach den beiden Proben",
+     "mass": "richtig",
+     "inhalt": "die Materialien in die Gruppen durchsichtig, durchscheinend und undurchsichtig",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen"
+    },
+    "diff": {
+     "an": true,
+     "basis": "mit den Schildern und den Merkmalen Licht durch und Stern klar",
+     "erw": "mit der Begründung am Beispiel der zwei Pappen, dass die Farbe nicht entscheidet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Fenster, Lampenschirm und Rollo",
+     "mass": "passend zum Zweck",
+     "inhalt": "ein Material",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "ausgewählte naturwissenschaftliche Phänomene im Alltag wiedererkennen."
+    },
+    "diff": {
+     "an": true,
+     "basis": "mit der Tabelle zum Ankreuzen",
+     "erw": "mit einer schriftlichen Begründung zu Badfenster und Pappfenster"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Dunkelt etwas ab, legt eine Puppe oder ein Stofftier hin und leuchtet es mit der Taschenlampe an: „Teddy möchte schlafen. Das Licht stört ihn.“\nLegt eine Klarsichthülle, Butterbrotpapier und eine dicke weiße und schwarze Pappe dazu: „Was halten wir davor?“\nLässt die Ideen begründen und hält die Forscherfrage fest: Was lässt Licht hindurch?",
+    "kinder": "Sehen zu und schlagen etwas vor, zum Beispiel „Die schwarze Pappe, die ist dunkel.“\nNennen auch Dinge von zu Hause, die Licht abhalten: Rollo, Vorhang, Tür.\nLesen die Forscherfrage gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Stofftier, 1 Taschenlampe, je 1 Stück Klarsichthülle, Butterbrotpapier, weiße und schwarze Pappe"
+     }
+    ],
+    "kommentar": "Teddy gibt der Frage einen Zweck: Ein Material wird gesucht, das Licht abhält. Die Antworten „weil es dunkel ist“ kommen dabei von selbst und bleiben als Vermutung stehen."
+   },
+   {
+    "phase": "Vermutung",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar die fünf Materialien, noch ohne Lampe.\nSagt: „Fühlt und schaut. Kommt Licht hindurch? Jedes Kind kreuzt in der ersten Spalte seine Vermutung an.“\nFragt zwei Paare: „Bei welchem Material seid ihr euch nicht einig?“",
+    "kinder": "Sehen sich jedes Material an, sprechen mit dem Nachbarkind und kreuzen allein an.\nNennen Zweifelsfälle, zum Beispiel: „Bei der weißen Pappe glaube ich ja, mein Partner nein.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Tüte mit den 5 Materialstücken"
+     }
+    ],
+    "kommentar": "Jedes Kind legt sich vor der Probe fest. Uneinige Paare haben einen echten Grund zu prüfen."
+   },
+   {
+    "phase": "Erarbeitung: Prüfen",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt an einem Material, das nicht im Satz ist, die zwei Proben: erst durch das Material auf die Sternkarte schauen (Karte eine Handbreit dahinter), dann mit der Lampe auf das Material leuchten und auf die Wand sehen.\nSagt: „Leuchtet nie in Augen. Nach jedem Material tauscht ihr die Aufgaben.“\nDunkelt ab, geht herum und fragt: „Was siehst du auf der Wand? Siehst du die Zacken vom Stern?“",
+    "kinder": "Prüfen zu zweit ein Material nach dem anderen mit beiden Proben und kreuzen sofort an.\nWechseln zwischen Leuchten und Halten.\nSprechen über Überraschungen: „Durch die weiße Pappe kommt gar nichts!“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Versuchskarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sternkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rollen zu zweit"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Taschenlampe, 1 weißes Blatt als Wand, 5 Materialstücke"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Lampe zeigt, ob Licht durchkommt, der Stern, ob man klar hindurchsieht. Erst beide Proben zusammen trennen durchsichtig von durchscheinend.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft nach der Versuchskarte Schritt für Schritt, spricht zu jeder Probe einen Satz und kreuzt an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft zusätzlich eine eigene Sache aus dem Mäppchen, ordnet sie ein und begründet mit beiden Proben."
+     }
+    ],
+    "auftrag": [
+     "18 Minuten",
+     "Prüft jedes Material mit beiden Proben und kreuzt an.",
+     "Zu zweit, mit Wechsel",
+     "Versuchskarte, Rollenkarte",
+     "Fertig, wenn alle fünf Zeilen angekreuzt sind.",
+     "Vergleicht mit dem Paar am Tisch. Prüft noch einmal, wenn ihr verschieden angekreuzt habt.",
+     "Forscherblatt „Was lässt Licht durch?“"
+    ]
+   },
+   {
+    "phase": "Sicherung: Drei Gruppen",
+    "min": 17,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die fünf Materialien in die Mitte: „Welche gehören zusammen? Warum?“\nHängt nach den Ideen der Kinder die drei Schilder auf und ordnet die Wortkarten darunter.\nHält beide Pappen nebeneinander: „Viele haben gedacht, die helle lässt Licht durch. Was habt ihr gesehen?“\nLeuchtet nacheinander durch schwarze Pappe, rote Folie und Klarsichthülle auf die Wand: „Wie sieht der Schatten aus?“\nLässt dann die drei Spalten auf dem Blatt ausfüllen.",
+    "kinder": "Legen zusammen, was sich gleich verhalten hat, und nennen den Grund.\nStellen fest: „Die weiße Pappe ist hell, aber es kommt kein Licht durch. Die Farbe entscheidet nicht.“\nBeschreiben: Hinter der Pappe ist ein dunkler Schatten, hinter der Folie nur ein schwacher, roter.\nSchreiben die Materialien in die drei Spalten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schilder der drei Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Materialwörter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 starke Taschenlampe, die 5 Materialien, helle Wand"
+     }
+    ],
+    "kommentar": "Die Fachwörter kommen erst, wenn die Gruppen schon da sind, und benennen etwas Gesehenes. Die zwei Pappen nebeneinander stellen die Farbvermutung direkt auf die Probe."
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft ein Wort oder ein Ding und macht die Zeichen zuerst vor: durchsichtig (Arme weit auf), durchscheinend (gespreizte Finger vor die Augen), undurchsichtig (Hände flach vor die Augen).\nRuft dann Dinge: „Fensterscheibe! Holztür! Butterbrotpapier!“",
+    "kinder": "Stehen auf, zeigen das passende Zeichen und setzen sich beim letzten Ruf wieder.",
+    "medien": [],
+    "kommentar": "Die Kinder bewegen sich und wiederholen die drei neuen Wörter an neuen Dingen."
+   },
+   {
+    "phase": "Anwendung",
+    "min": 20,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt am Klassenfenster, an einer Lampe und am Rollo: „Jedes Ding braucht ein anderes Material. Überlegt zuerst: Was soll es können?“\nBespricht das Fenster gemeinsam und lässt dann arbeiten.\nFragt beim Herumgehen: „Kommt Licht durch? Soll man klar hindurchsehen?“",
+    "kinder": "Kreuzen für Fenster, Lampenschirm und Rollo an.\nLösen die Aufgabe zum Badfenster und, wer mag, die Aufgabe zu Ben.\nVergleichen mit dem Nachbarkind und begründen mit „weil“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Klassenfenster, 1 Lampe mit Schirm, Rollo oder Vorhang"
+     }
+    ],
+    "kommentar": "Die Richtung dreht sich um: Vom Zweck wird auf das Material geschlossen. Die zwei Fragen nach Licht und klarem Sehen reichen für jede Entscheidung.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Löst die Tabelle (ein Stern) und das Badfenster mit dem Satzanfang „Ich nehme …, weil …“ mündlich oder schriftlich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst alle drei Aufgaben und sucht im Klassenraum je ein weiteres Ding für zwei der drei Gruppen."
+     }
+    ],
+    "auftrag": [
+     "15 Minuten",
+     "Überlege, was jedes Ding können soll, und kreuze an.",
+     "Erst allein, dann zu zweit",
+     "Die drei Schilder an der Tafel",
+     "Fertig, wenn die Tabelle und die Aufgabe mit zwei Sternen gelöst sind.",
+     "Vergleiche mit dem Nachbarkind und erkläre mit „weil“.",
+     "Blatt „Welches Material passt?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Holt den Teddy zurück: „Was halten wir nun davor? Warum?“\nFragt: „Welche Vermutung hast du geändert?“\nLässt mit dem Daumen einschätzen: „Ich kann die drei Gruppen erklären.“",
+    "kinder": "Wählen ein undurchsichtiges Material und begründen: „Da kommt kein Licht durch. Die Farbe ist egal.“\nNennen eine geänderte Vermutung und zeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stofftier, Taschenlampe, die 5 Materialien"
+     }
+    ],
+    "kommentar": "Die Frage vom Anfang lässt sich jetzt mit einer Eigenschaft statt mit der Farbe beantworten. Eine geänderte Vermutung zu nennen, zeigt das Umdenken als Erfolg."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rätsel hinter dem Fenster",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Beobachten"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Gibt jedem Paar Butterbrotpapier und Klarsichthülle: „Ein Kind hält heimlich eine Sache dahinter, das andere rät.“\nSagt: „Haltet die Sache erst weit weg und dann ganz nah an das Papier.“\nFragt: „Was errätst du? Was bleibt verborgen?“",
+   "kinder": "Raten abwechselnd, erst durch das Papier, dann durch die Hülle.\nStellen fest: Durch die Hülle sieht man alles klar, durch das Papier nicht. Nah am Papier ist eher der Umriss zu ahnen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Bogen Butterbrotpapier, 1 Klarsichthülle, kleine Sachen aus dem Mäppchen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Anwendung früh fertig ist. Die Kinder erleben an eigenen Sachen, dass Licht durch das Papier kommt und man trotzdem nicht klar sieht."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schilder der drei Gruppen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "durchsichtig\nLicht kommt durch.\nIch sehe klar.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='6' width='48' height='52'/><polygon points='32.0,17.0 36.5,27.8 48.2,28.7 39.3,36.4 42.0,47.8 32.0,41.6 22.0,47.8 24.7,36.4 15.8,28.7 27.5,27.8' fill='black'/></svg>"
+     },
+     {
+      "v": "durchscheinend\nLicht kommt durch.\nIch sehe nicht klar.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='6' width='48' height='52' fill='gainsboro'/><polygon points='32.0,17.0 36.5,27.8 48.2,28.7 39.3,36.4 42.0,47.8 32.0,41.6 22.0,47.8 24.7,36.4 15.8,28.7 27.5,27.8' fill='silver' stroke='silver' stroke-width='9' opacity='0.8'/></svg>"
+     },
+     {
+      "v": "undurchsichtig\nKein Licht kommt durch.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='6' width='48' height='52' fill='dimgray'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Sternkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><polygon points='32.0,5.0 39.7,23.4 59.6,25.0 44.4,38.0 49.0,57.5 32.0,47.0 15.0,57.5 19.6,38.0 4.4,25.0 24.3,23.4' fill='black'/></svg>",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Versuchskarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "1. Stern eine Handbreit dahinter.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><polygon points='46.0,19.0 49.4,27.3 58.4,28.0 51.6,33.8 53.6,42.5 46.0,37.9 38.4,42.5 40.4,33.8 33.6,28.0 42.6,27.3' fill='black'/><path d='M14 10v44'/></svg>"
+     },
+     {
+      "v": "2. Durchschauen: Stern klar?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 32q14-16 28 0q-14 16-28 0z'/><circle cx='18' cy='32' r='3'/><path d='M38 12v40'/><polygon points='52.0,22.0 54.6,28.4 61.5,28.9 56.3,33.4 57.9,40.1 52.0,36.5 46.1,40.1 47.7,33.4 42.5,28.9 49.4,28.4' /></svg>"
+     },
+     {
+      "v": "3. Leuchten: Licht an der Wand?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 26h18v12H6zM24 26l8-5v22l-8-5'/><path d='M40 12v40M56 6v52'/></svg>"
+     },
+     {
+      "v": "Nie in Augen leuchten!",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8l26 46H6z'/><path d='M32 24v14M32 46v1'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rollen zu zweit",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ich leuchte auf das Material.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 26h18v12H6zM24 26l8-5v22l-8-5'/><path d='M40 12v40M56 6v52'/></svg>"
+     },
+     {
+      "v": "Ich halte und schaue.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Materialwörter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Klarsicht-Hülle",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "rote Folie",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Butterbrot-Papier",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "weiße Pappe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schwarze Pappe",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was lässt Licht hindurch?\n\ndurchsichtig: Klarsicht-Hülle, rote Folie\nLicht kommt durch. Ich sehe klar. Schwacher Schatten.\n\ndurchscheinend: Butterbrot-Papier\nLicht kommt durch. Ich sehe nicht klar.\n\nundurchsichtig: weiße Pappe, schwarze Pappe\nKein Licht kommt durch. Dunkler Schatten.\n\nDie Farbe entscheidet nicht. Es kommt auf den Stoff an."
+   }
+  ],
+  "material": "Je Paar (12): 1 Taschenlampe, 1 weißes Blatt als Wand, 1 Tüte mit je 1 Stück (etwa 10 mal 15 cm) glasklarer glatter Klarsichthülle, roter durchsichtiger Folie, Butterbrotpapier, dicker weißer Pappe und dicker schwarzer Pappe\nLehrkraft: 1 Stofftier, 1 starke Taschenlampe, die 5 Materialien groß, 1 Lampe mit Schirm, Magnete\nReserve: je Paar 1 Bogen Butterbrotpapier und 1 Klarsichthülle; Timer",
+  "notizen": "Plan B\n– Raum lässt sich kaum abdunkeln: Die Wandprobe im Schatten unter dem Tisch oder in einem offenen Karton machen.\n– Zu wenige Lampen: Vierergruppen mit vier Rollen (leuchten, halten, schauen, ansagen).\nErwartete Ergebnisse\n– Hülle und rote Folie: Licht durch, Stern klar. Butterbrotpapier: Licht durch, Stern unklar. Beide Pappen: kein Licht.\nSicherheit\n– Mit der Taschenlampe niemandem in die Augen leuchten. Nie in die Sonne schauen.\n– Keine Laserpointer. Kein Glas in Kinderhand.\nOrganisation\n– Jedes Kind füllt sein eigenes Blatt aus.\n– Lampen erst zur Probe austeilen und danach einsammeln.",
+  "sachanalyse": "Drei Arten von Stoffen\n– Trifft Licht auf einen Gegenstand, kann es hindurchgehen; wie viel hindurchkommt, hängt vom Stoff ab [[leistoff]]\n– Durchsichtig heißt: Licht kommt fast ungehindert hindurch und dahinter ist alles klar zu sehen, wie bei Fensterglas [[leistoff]] [[koelnlis 2]]\n– Durchscheinend heißt: Licht kommt nur zum Teil hindurch und dahinter ist nichts mehr klar zu sehen, wie bei Transparentpapier [[leistoff]] [[koelnlis 2]]\n– Undurchsichtig heißt: Licht kommt nicht hindurch, wie bei dicker Pappe [[leistoff]] [[koelnlis 2]]\n– Die Farbe entscheidet nicht: Helle Pappe ist ebenso undurchsichtig wie dunkle [[leistoff]] [[koelnlis 2]]\n– Ganz durchsichtig ist kaum etwas, auch eine Glasscheibe wirft einen kleinen Teil des Lichts zurück [[leistoff]] [[koelnlis 2]]\n\nZusammenhang zum Schatten\n– Hinter einem undurchsichtigen Körper kommt das Licht nicht an [[boeschl18 124]]\n– Durchsichtige Dinge werfen nur einen schwachen Schatten, farbig durchsichtige einen farbigen [[skfschat 1–2]]\n\nVorstellungen und Sicherheit\n– Manche Kinder denken, helle Pappe lasse mehr Licht durch als dunkle [[koelntag]]\n– Nie direkt in die Sonne schauen, auch nicht mit Sonnenbrille [[bfssonne]]",
+  "lernvoraussetzungen": "Die Kinder kennen aus dem Alltag Fensterscheiben, Vorhänge, Rollos und Taschenlampen und wissen, dass es hinter manchen Dingen dunkel bleibt. Die Fachwörter durchsichtig, durchscheinend und undurchsichtig sind als sicherer Wortschatz nicht vorausgesetzt. Vermuten und Prüfen nach Anleitung ist aus früheren Versuchen bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Taschenlampe ein- und ausschalten und gezielt ausrichten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in Tabellen die passende Zeile finden und ankreuzen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "mit dem Partnerkind Aufgaben abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Entscheidung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Helle Pappe lässt mehr Licht durch als dunkle.",
+     "b": [
+      "koelntag",
+      ""
+     ]
+    },
+    {
+     "t": "Durchscheinendes Papier wird zu den durchsichtigen Dingen gezählt, weil es „durchlässt“."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Versuchskarte mit Bildern und feste Rollen für Kinder, die Schritte brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Sache prüfen und das Pappfenster beurteilen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die drei Wörter mit Zeichen, Bild und Merksatz sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Materialtüten vorab packen und die Pappen mit der Lampe testen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Jedes Material mit genau diesen Lampen testen: Durch beide Pappen darf kein Licht kommen, die Klarsichthülle muss den Stern klar zeigen, das Butterbrotpapier nicht",
+    "tage": 7
+   },
+   {
+    "t": "Taschenlampen und Batterien für alle Paare besorgen",
+    "tage": 5
+   },
+   {
+    "t": "Materialien schneiden und je Paar eine Tüte packen, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Raum abdunkeln und eine helle Wandfläche freiräumen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Fünf Proben stehen für alle Stoffe, auf die Licht trifft: Es geht ungehindert, nur zum Teil oder gar nicht hindurch. Mit denselben zwei Proben lässt sich jedes weitere Ding einordnen, vom Vorhang bis zur Trinkflasche.",
+   "gegenwart": "Zweitklässler ziehen abends das Rollo herunter, schauen durchs Autofenster und halten die Hand vor die Taschenlampe. Sie wissen, was abdunkelt, haben aber selten überlegt, woran das liegt. Viele verbinden hell mit „lässt Licht durch“.",
+   "zukunft": "Wer weiß, welche Stoffe Licht aufhalten, kann später erklären, wann ein Schatten entsteht und warum ein Glas kaum einen wirft. Die Schattengröße bleibt dafür bewusst offen. Vermuten, prüfen und ordnen nach Merkmalen wird bei weiteren Versuchen gebraucht.",
+   "struktur": "Entscheidend ist der Stoff zwischen Lampe und Wand, nicht seine Farbe. Zwei Merkmale trennen drei Gruppen: Kommt Licht hindurch, und sieht man klar hindurch? Daran hängt auch der Schatten: Lässt ein Ding das Licht fast ganz durch, bleibt er schwach, hält es das Licht auf, ist er dunkel.",
+   "zugang": "Der Teddy, den das Licht beim Schlafen stört, macht aus der Frage eine Aufgabe. Fragwürdig wird es bei der hellen Pappe: Viele erwarten, dass sie Licht durchlässt, und sehen an der Wand nichts davon.",
+   "bildung": "Die Kinder erfahren, dass man eine Eigenschaft eines Stoffes nicht an seiner Farbe ablesen muss, sondern prüfen kann. Sie erleben, dass eine Vermutung falsch sein darf und dass ihre eigene Probe den Streit mit dem Partnerkind entscheidet.",
+   "reduktion": "Nur das Hindurchlassen wird betrachtet. Verschlucken, Zurückwerfen und die Schattengröße bleiben weg. Die drei Gruppen mit klaren Grenzen sind vereinfacht, denn ganz durchsichtig ist kaum etwas, auch Glas wirft etwas Licht zurück. Die Pappe muss dick sein und wird vorher mit der Lampe getestet.",
+   "lernaufgabe": "„Teddy will schlafen. Findet heraus, welches Material das Licht aufhält, und ordnet alle fünf.“ Die Kinder müssen sich erst festlegen, dann selbst prüfen und ihre Ordnung am Ergebnis rechtfertigen. So wird aus dem Ausprobieren ein Antworten auf eine eigene Vermutung.",
+   "methodik": "Vermutet wird mit den Proben in der Hand, aber ohne Lampe, damit niemand nebenbei schon prüft. Die Fachwörter folgen erst nach dem Versuch. Selbst prüfen statt vorführen, weil der Blick auf den Stern aus dem eigenen Auge geschehen muss. Am Ende dreht die Anwendung die Frage um.",
+   "diff": "Alle prüfen dieselben fünf Materialien und ordnen sie. Basis hat die Versuchskarte, feste Rollen und darf mündlich begründen. Erweitert prüft eine eigene Sache und beurteilt das Pappfenster schriftlich. Wer beim Stern unsicher ist, bekommt die Frage: „Kannst du die Zacken zählen?“",
+   "schwierig": "Der Stern liegt direkt am Butterbrotpapier und ist gut zu sehen: eine Handbreit Abstand zeigen lassen. „Die weiße Pappe ist hell, also kommt Licht durch“, weil das Licht auf ihr selbst leuchtet: auf die Wand dahinter schauen lassen. Die rote Folie gilt als undurchsichtig: nach dem Stern fragen.",
+   "momente": "Beim Ankreuzen der Vermutung zeigt sich, ob ein Kind nach der Farbe urteilt. Beim Prüfen ist zu sehen, ob es an der Wand oder auf dem Material sucht. In der Anwendung zeigt das „weil“, ob es mit Licht und klarem Sehen begründet."
+  },
+  "ziele": [
+   "Der Schüler kann anhand von fünf Materialproben vor dem Versuch eine Vermutung zur Lichtdurchlässigkeit jedes Materials ankreuzen.",
+   "Der Schüler kann mit Taschenlampe und Sternkarte sorgsam die fünf Materialien prüfen.",
+   "Der Schüler kann nach den beiden Proben richtig die Materialien in die Gruppen durchsichtig, durchscheinend und undurchsichtig ordnen.",
+   "Der Schüler kann an Fenster, Lampenschirm und Rollo passend zum Zweck ein Material auswählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Was lässt Licht durch?",
+   "s": {
+    "titel": "Was lässt Licht durch?",
+    "klasse": "2",
+    "lin": "2",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "titel": "Achtung",
+     "text": "Leuchte nie in Augen. Schau nie in die Sonne.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MjQgMjAwJyB3aWR0aD0nNjI0JyBoZWlnaHQ9JzIwMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHRleHQgeD0nMTUwJyB5PScyNicgZm9udC1mYW1pbHk9J0FyaWFsLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzIxJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nYm9sZCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MS4gRHVyY2hzY2hhdWVuPC90ZXh0PjxwYXRoIGQ9J00xNCAxMDRxMjgtMzAgNTYgMHEtMjggMzAtNTYgMHonLz48Y2lyY2xlIGN4PSc0OCcgY3k9JzEwNCcgcj0nOScgZmlsbD0nYmxhY2snLz48cGF0aCBkPSdNODAgMTA0aDUwJyBzdHJva2UtZGFzaGFycmF5PSc3IDcnLz48cGF0aCBkPSdNMTIyIDk3bDEwIDdsLTEwIDcnLz48cGF0aCBkPSdNMTQ2IDU4bDI2LTE0djEwNGwtMjYgMTR6JyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9JzE1OScgeT0nMTkwJyBmb250LWZhbWlseT0nQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPk1hdGVyaWFsPC90ZXh0PjxyZWN0IHg9JzIzMCcgeT0nNjInIHdpZHRoPSc2MicgaGVpZ2h0PSc4NCcgcng9JzQnLz48cG9seWdvbiBwb2ludHM9JzI2MS4wLDc5LjAgMjY3LjYsOTQuOSAyODQuOCw5Ni4zIDI3MS43LDEwNy41IDI3NS43LDEyNC4yIDI2MS4wLDExNS4yIDI0Ni4zLDEyNC4yIDI1MC4zLDEwNy41IDIzNy4yLDk2LjMgMjU0LjQsOTQuOScgZmlsbD0nYmxhY2snLz48dGV4dCB4PScyNjEnIHk9JzE5MCcgZm9udC1mYW1pbHk9J0FyaWFsLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzE4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5TdGVybmthcnRlPC90ZXh0PjxwYXRoIGQ9J00zMTIgMTZ2MTgwJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWRhc2hhcnJheT0nMyA2Jy8+PHRleHQgeD0nNDg1JyB5PScyNicgZm9udC1mYW1pbHk9J0FyaWFsLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzIxJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nYm9sZCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+Mi4gTGV1Y2h0ZW48L3RleHQ+PHBhdGggZD0nTTMzMCA5MGg0MnYyOGgtNDJ6JyBmaWxsPSd3aGl0ZScvPjxwYXRoIGQ9J00zNzIgOTBsMTgtMTB2NDhsLTE4LTEweicgZmlsbD0nd2hpdGUnLz48cGF0aCBkPSdNMzQ0IDkwdi02aDEydjYnLz48dGV4dCB4PSczNjAnIHk9JzE1MicgZm9udC1mYW1pbHk9J0FyaWFsLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzE4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5MYW1wZTwvdGV4dD48cGF0aCBkPSdNMzk4IDEwNGg0MCcgc3Ryb2tlLWRhc2hhcnJheT0nNyA3Jy8+PHBhdGggZD0nTTQzMCA5N2wxMCA3bC0xMCA3Jy8+PHBhdGggZD0nTTQ1OCA1OGwyNi0xNHYxMDRsLTI2IDE0eicgZmlsbD0nd2hpdGUnLz48dGV4dCB4PSc0NzEnIHk9JzE5MCcgZm9udC1mYW1pbHk9J0FyaWFsLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzE4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5NYXRlcmlhbDwvdGV4dD48cmVjdCB4PSc1NjAnIHk9JzQ4JyB3aWR0aD0nNTAnIGhlaWdodD0nMTE0JyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9JzU4NScgeT0nMTE2JyBmb250LWZhbWlseT0nQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdib2xkJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4/PC90ZXh0Pjx0ZXh0IHg9JzU4NScgeT0nMTkwJyBmb250LWZhbWlseT0nQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPldhbmQ8L3RleHQ+PC9zdmc+",
+     "ratio": 0.3205,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "Material",
+       "Ich vermute: Kommt Licht durch?",
+       "Licht an der Wand?",
+       "Stern klar zu sehen?"
+      ],
+      [
+       "Klarsicht-Hülle",
+       "☐ ja   ☐ nein",
+       "☐[x] ja   ☐ nein",
+       "☐[x] ja   ☐ nein"
+      ],
+      [
+       "rote Folie",
+       "☐ ja   ☐ nein",
+       "☐[x] ja   ☐ nein",
+       "☐[x] ja   ☐ nein"
+      ],
+      [
+       "Butterbrot-Papier",
+       "☐ ja   ☐ nein",
+       "☐[x] ja   ☐ nein",
+       "☐ ja   ☐[x] nein"
+      ],
+      [
+       "weiße Pappe",
+       "☐ ja   ☐ nein",
+       "☐ ja   ☐[x] nein",
+       "☐ ja   ☐[x] nein"
+      ],
+      [
+       "schwarze Pappe",
+       "☐ ja   ☐ nein",
+       "☐ ja   ☐[x] nein",
+       "☐ ja   ☐[x] nein"
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 13,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "46, 46, 44, 44",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "niveau": 1,
+     "anw": "Vermute zuerst. Prüfe dann. Kreuze an.",
+     "kopfSp": true
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "zellen": [
+      [
+       "durchsichtig\nLicht durch, Stern klar",
+       "durchscheinend\nLicht durch, Stern unklar",
+       "undurchsichtig\nkein Licht durch"
+      ],
+      [
+       "[Klarsicht-Hülle]",
+       "[Butterbrot-Papier]",
+       "[weiße Pappe]"
+      ],
+      [
+       "[rote Folie]",
+       "",
+       "[schwarze Pappe]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 22,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "niveau": 2,
+     "anw": "Ordne ein: Schreibe jedes Material in eine Spalte."
+    },
+    {
+     "anw": "Entscheidet die Farbe? Schau auf beide Pappen.",
+     "loesung": "Nein. Beide Pappen lassen kein Licht durch.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Prüfe eine eigene Sache. Male sie. Schreibe ihre Gruppe darunter.",
+     "loesung": "Zum Beispiel: Radiergummi, undurchsichtig.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 55,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 1,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Was passt wohin?",
+   "s": {
+    "titel": "Welches Material passt?",
+    "klasse": "2",
+    "lin": "2",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Das soll es können",
+       "durch-\nsichtig",
+       "durch-\nscheinend",
+       "undurch-\nsichtig"
+      ],
+      [
+       "**Fenster:** Ich will klar hinaussehen.",
+       "☐[x]",
+       "☐",
+       "☐"
+      ],
+      [
+       "**Lampenschirm:** Licht soll durch. Nichts soll blenden.",
+       "☐",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "**Rollo:** Es soll dunkel werden.",
+       "☐",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 15,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "78, 34, 34, 34",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "niveau": 1,
+     "anw": "Kreuze an: Welches Material passt?"
+    },
+    {
+     "anw": "Fenster im Bad: Es soll hell sein. Niemand soll hineinsehen. Was nimmst du? Warum?",
+     "loesung": "Etwas Durchscheinendes. Licht kommt durch, aber man sieht nicht klar.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ben sagt: „Weiße Pappe ist gut für ein Fenster. Sie ist ja hell.“ Hat Ben recht? Warum?",
+     "loesung": "Nein. Durch Pappe kommt kein Licht. Die Farbe entscheidet nicht.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

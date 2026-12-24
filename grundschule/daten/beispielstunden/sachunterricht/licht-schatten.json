@@ -1,0 +1,630 @@
+{
+ "thema": "sachunterricht/licht-schatten",
+ "titel": "Schattenrätsel: Was braucht ein Schatten?",
+ "kurz": "Die Kinder raten Schatten am Tuch, lassen beim Forschen Licht, Ding oder Fläche weg und finden heraus, auf welcher Seite der Schatten liegt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Mit Versuchen erforschen, was ein Schatten braucht und auf welcher Seite er liegt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf Licht und Schatten"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was ein Schatten braucht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Schattenrätsel am Tuch",
+     "mass": "mit eigenen Worten",
+     "inhalt": "eine Vermutung zum Gegenstand hinter dem Schatten",
+     "op": "äußern"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf einen der Gegenstände vom Tisch",
+     "erw": "mit einer Begründung zum Umriss, etwa „Ich sehe den Henkel.“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Taschenlampe, Gegenstand und weißem Blatt zu zweit",
+     "mass": "sorgsam",
+     "inhalt": "das Weglassen von Licht, Gegenstand und Blatt",
+     "op": "erproben"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "Schritt für Schritt mit den drei Forscherkarten",
+     "erw": "mit der zusätzlichen Frage, wohin der Schatten ohne Blatt fällt"
+    },
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der drei Bildkarten",
+     "mass": "richtig",
+     "inhalt": "die drei Dinge, die ein Schatten braucht,",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Karten und die echten Dinge",
+     "erw": "in einem Satz mit „Ein Schatten braucht …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Aufbau mit der Lampe und auf dem Arbeitsblatt",
+     "mass": "richtig",
+     "inhalt": "die Seite, auf der der Schatten liegt,",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "bei einer Lampe und einem Gegenstand mit Nachstellen am Tisch",
+     "erw": "beim Finden falscher Schatten und dem Erklären des Fehlers"
+    },
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf Licht und Schatten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Schattenrätsel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Dunkelt den Raum etwas ab. Steht verdeckt hinter dem gespannten Tuch: Die Lampe leuchtet von hinten, die Kinder sitzen vorn. Hält nacheinander Schere, Tasse und Schlüssel zwischen Lampe und Tuch.\nFragt: „Was ist das? Woran siehst du das?“\nZeigt nach jeder Vermutung den Gegenstand.\nHält zuletzt die Tasse so, dass der Henkel nach hinten zeigt: „Und jetzt?“\nFragt: „Was ist das Dunkle auf dem Tuch? Was braucht es, damit man es sieht?“",
+    "kinder": "Raten und zeigen, was sie erkannt haben, etwa „Eine Schere, ich sehe die zwei Ringe.“\nMerken, dass die gedrehte Tasse schwer zu erraten ist.\nSagen „Das ist ein Schatten“ und vermuten: „Eine Lampe“, „Das Ding“, „Es muss dunkel sein.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 weißes Bettlaken, gespannt"
+     },
+     {
+      "typ": "frei",
+      "name": "1 helle Lampe oder starke Taschenlampe"
+     },
+     {
+      "typ": "frei",
+      "name": "Schere, Tasse, Schlüssel, Kuscheltier in einer Kiste"
+     }
+    ],
+    "kommentar": "Das Rätsel stellt die Frage nach dem Schatten, ohne sie vorwegzunehmen. Die gedrehte Tasse zeigt, dass ein Schatten nur den Umriss hat."
+   },
+   {
+    "phase": "Vermuten und Auftrag",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt das Ziel: „Heute finden wir heraus, was ein Schatten braucht.“\nSammelt Vermutungen und malt sie als kleine Bilder an die Tafel.\nZeigt am Tisch: Lampe an, Radiergummi aufs Blatt. „Gleich lasst ihr immer eine Sache weg.“\nZeigt die Forscherkarten und spricht die Regel: „Die Lampe leuchtet nie in Augen. Niemand schaut in die Sonne.“",
+    "kinder": "Nennen Vermutungen.\nSprechen die Regel nach.\nZeigen an den Forscherkarten, was sie zuerst weglassen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Taschenlampe, 1 Radiergummi, 1 weißes Blatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Forscherkarten"
+     }
+    ],
+    "kommentar": "Die Vermutungen bleiben an der Tafel stehen, damit die Kinder sie gleich prüfen können. Vormachen ersetzt den gelesenen Auftrag."
+   },
+   {
+    "phase": "Forschen: Immer eine Sache weg",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Verteilt Lampe, Gegenstand, Blatt und Karten und lässt zuerst einen Schatten erzeugen.\nGeht herum und fragt: „Was ist weg? Siehst du noch einen Schatten?“\nFragt bei „Ohne Blatt“: „Schau genau: Wo ist der Schatten jetzt?“\nFragt nach dem dritten Versuch: „Halte die Lampe auf die andere Seite. Wohin geht der Schatten?“",
+    "kinder": "Machen mit Lampe und Gegenstand einen Schatten auf das Blatt.\nLegen eine Forscherkarte hin, lassen diese Sache weg und schauen.\nStellen fest: Ohne Licht und ohne Ding ist kein Schatten auf dem Blatt. Ohne Blatt liegt er auf dem Tisch oder an der Wand.\nHalten die Lampe von links, von rechts und von vorn und zeigen mit dem Finger auf den Schatten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Taschenlampe, 1 Gegenstand, 1 weißes Blatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Forscherkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Weglassen erfahren die Kinder selbst, wovon der Schatten abhängt. Das Wechseln der Lampenseite bereitet die Regel zur Seite vor.",
+    "auftrag": [
+     "11 Minuten",
+     "Macht einen Schatten. Lasst dann immer eine Sache weg und schaut.",
+     "Zu zweit: Ein Kind hält die Lampe, eines den Gegenstand, nach jeder Karte tauschen.",
+     "Forscherkarten, Lehrkraft",
+     "Fertig, wenn alle drei Karten ausprobiert sind und die Lampe auf zwei Seiten war.",
+     "Zeigt der Lehrkraft, wohin der Schatten geht.",
+     "Versuch mit Taschenlampe und weißem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Probiert die drei Forscherkarten mit dem Radiergummi und wechselt die Lampe von links nach rechts."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht ohne Blatt, wo der Schatten nun liegt, und stellt danach zwei Gegenstände so auf, dass beide Schatten sichtbar sind."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Drei Karten",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was war weg, als kein Schatten da war?“ und hängt zu jeder Antwort eine Bildkarte auf: Licht, Ding, Fläche.\nKlärt das Blatt: „Und warum war ohne Blatt doch ein Schatten da?“\nStellt Lampe und Tasse vor alle und fragt: „Zeig, wohin der Schatten fällt, bevor ich anschalte.“\nSchaltet an, dann stellt sie die Lampe um.\nSpricht mit allen: „Der Schatten liegt auf der anderen Seite vom Licht.“",
+    "kinder": "Nennen die drei Dinge und zeigen die passende Karte.\nErklären: „Der Tisch hat den Schatten aufgefangen. Der ist auch eine Fläche.“\nZeigen mit dem Arm auf die Stelle, prüfen beim Anschalten und sprechen den Satz mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten Licht, Ding, Fläche"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Taschenlampe, 1 Tasse, 1 großes weißes Papier"
+     }
+    ],
+    "kommentar": "Die drei Karten verdichten viele Beobachtungen auf drei Begriffe. Erst zeigen, dann anschalten: So muss jedes Kind sich bei der Seite festlegen."
+   },
+   {
+    "phase": "Üben auf dem Blatt",
+    "min": 7,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest die drei Aufträge vor und zeigt bei jedem auf das Bild.\nSagt: „Alle beginnen mit einem Stern. Wer fertig ist, macht zwei und dann drei Sterne.“\nLegt eine Lampe für Kinder bereit, die eine Seite nachprüfen wollen.\nFragt bei Aufgabe 3: „Wo ist die Lampe? Wohin muss der Schatten?“",
+    "kinder": "Verbinden Gegenstände und Schatten.\nMalen den Schatten auf die richtige Seite.\nSuchen die falschen Schatten und erzählen dem Nachbarkind, warum sie falsch sind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Taschenlampe zum Nachprüfen, Bleistifte"
+     }
+    ],
+    "kommentar": "Alle drei Aufgaben gehen ohne eigenes Lesen. Die Sterne führen vom Umriss über die Seite zum Prüfen fremder Schatten.",
+    "auftrag": [
+     "7 Minuten",
+     "Löse die Aufgaben der Reihe nach mit dem Bleistift.",
+     "Erst allein, dann mit dem Nachbarkind vergleichen",
+     "Bildkarten an der Tafel, Lampe zum Nachprüfen",
+     "Fertig, wenn die Aufgaben mit einem und zwei Sternen gelöst sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Licht und Schatten“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Löst die Aufgaben mit einem und zwei Sternen und darf die Bilder mit Lampe und Klotz nachstellen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst auch die Aufgabe mit drei Sternen und erklärt, wohin die falschen Schatten gehören."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Spannt wieder das Tuch und zeigt einen Schatten: „Was braucht dieser Schatten? Wo steht die Lampe?“\nVergleicht mit den Bildern von den Vermutungen.\nLässt mit dem Daumen antworten: „Ich weiß, auf welcher Seite ein Schatten liegt.“\nFragt: „Wo hast du draußen schon einen Schatten gesehen?“",
+    "kinder": "Nennen Licht, Ding und Fläche und zeigen hinter das Tuch zur Lampe.\nSagen, welche Vermutung gestimmt hat.\nSchätzen sich mit dem Daumen ein und erzählen, etwa vom eigenen Schatten auf dem Schulhof.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch, Lampe, 1 Gegenstand"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Rätsel zeigt, dass die Kinder den Anfang jetzt erklären können. Die Daumenprobe zeigt, wer die Seite noch nachstellen muss."
+   }
+  ],
+  "material": "Lehrkraft: 1 weißes Bettlaken mit Kartenständer oder zwei Haken, 1 helle Lampe oder starke Taschenlampe, Kiste mit Schere, Tasse, Schlüssel, Kuscheltier, 1 großes weißes Papier, Magnete\nJe Paar (12): 1 Taschenlampe, 1 Radiergummi oder Bauklotz, 1 weißes Blatt\nJe Kind: Arbeitsblatt, Bleistift\nFür die Reserve: 12 kleine Steine\nTimer",
+  "notizen": "Plan B\n– Raum nicht abzudunkeln: In einer Ecke forschen oder einen Karton als Schattenhöhle um das Blatt stellen.\n– Zu wenige Lampen: Vierergruppen, die Rollen wandern reihum.\n– Zeit knapp: Vom Blatt nur die Aufgaben mit einem und zwei Sternen.\nErwartete Ergebnisse\n– Ohne Licht oder ohne Ding ist kein Schatten auf dem Blatt. Ohne Blatt fällt er auf den Tisch oder die Wand.\n– Der Schatten liegt gegenüber der Lampe.\nSicherheit\n– Mit der Taschenlampe niemandem in die Augen leuchten, nie in die Sonne schauen.\n– Keinen Laserpointer verwenden. Kabel der Lampe festkleben.\nOrganisation\n– Schalen mit Material vor der Stunde auf die Fensterbank stellen.",
+  "sachanalyse": "Was ein Schatten braucht\n– Für ein Schattenbild braucht es drei Dinge: eine Lichtquelle, einen Gegenstand, der Licht aufhält, und eine Fläche, auf die der Schatten fällt [[wissonn]] [[koelnlis 2]]\n– Der Schatten liegt immer auf der Seite, die der Lichtquelle abgewandt ist [[wissonn]] [[koelnlis 2]]\n– Trifft Licht auf einen undurchsichtigen Körper, kommt es dahinter nicht an und läuft wegen der geraden Ausbreitung auch nicht um ihn herum; dahinter liegt der lichtfreie Schattenraum [[boeschl18 124]]\n– Steht im Schattenraum eine Fläche, zeigt sich darauf ein dunkles Schattenbild [[koelnlis 6]]\nWas der Schatten zeigt\n– Ein Schatten ist kein Ding, sondern eine Lichtlücke; er zeigt nur den Umriss, darum ist nicht immer zu erkennen, was ihn wirft [[skfschat 1–2]]\n– Auf hellen Flächen sieht man ihn gut, auf dunklen kaum [[skfschat 1–2]]\nLicht und Lichtquellen\n– Eine Lichtquelle im engeren Sinn erzeugt ihr Licht selbst, etwa Sonne, Flamme, Glühlampe oder Leuchtdiode [[leilquell]]\n– Von einer Lichtquelle geht Licht nach allen Richtungen geradlinig aus [[leilstr]] [[boeschl18 124]]\nWas Kinder mitbringen\n– Manche Kinder denken, der Schatten komme aus dem Körper und sei im Dunkeln nur unsichtbar; ohne Licht gibt es aber keinen Schatten [[boeschl18 130]]\n– Eine Vorstellung ist, der Schatten liege auf der Seite, wo das Licht ist [[boeschl18 131]]\nSicherheit\n– Nie direkt in die Sonne schauen, auch nicht mit Sonnenbrille; das Licht kann die Netzhaut für immer schädigen, ohne weh zu tun [[bfssonne]]",
+  "lernvoraussetzungen": "Die Kinder kennen Schatten aus dem Alltag und können eine Taschenlampe bedienen. Lesen ist kaum nötig, Aufträge werden mündlich gegeben und vorgemacht. Die Arbeit zu zweit mit Rollenwechsel wird angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Taschenlampe an- und ausschalten und ruhig halten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit einem anderen Kind abwechselnd handeln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter Licht, dunkel, vorne und hinten verstehen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "Umrisse bekannter Dinge wiederfinden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Schatten gehört zu mir und ist auch ohne Licht da.",
+     "b": [
+      "boeschl18",
+      "130"
+     ]
+    },
+    {
+     "t": "Der Schatten liegt auf der Seite, wo das Licht ist.",
+     "b": [
+      "boeschl18",
+      "131"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis stellt die Aufgaben am Tisch mit Lampe und Klotz nach",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert sucht den Schatten ohne Blatt und erklärt falsche Schatten",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Licht, Ding, Fläche und Schatten beim Zeigen auf die Karten sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Raum mäßig abdunkeln, Lampen vorher mit frischen Batterien prüfen",
+     "art": "material"
+    },
+    {
+     "t": "Aufträge mündlich geben und vormachen, Regeln mit Zeichen zeigen",
+     "art": "methode"
+    },
+    {
+     "t": "Material je Paar in einer Schale bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Drei Bildkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Licht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 24h22l12-8v32l-12-8H6z'/><path d='M14 24v-5h8v5'/><path d='M46 20l10-6M48 32h12M46 44l10 6'/></svg>"
+     },
+     {
+      "v": "Ding",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 18h28v30q0 6-6 6H20q-6 0-6-6z'/><path d='M42 24h6q7 0 7 9t-13 10'/></svg>"
+     },
+     {
+      "v": "Fläche",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 8h36L46 56H10z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Forscherkarten: Was fehlt?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ohne Licht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 24h22l12-8v32l-12-8H6z'/><path d='M14 24v-5h8v5'/><path d='M46 20l10-6M48 32h12M46 44l10 6'/><path d='M6 6l52 52M58 6L6 58' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "Ohne Ding",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 18h28v30q0 6-6 6H20q-6 0-6-6z'/><path d='M42 24h6q7 0 7 9t-13 10'/><path d='M6 6l52 52M58 6L6 58' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "Ohne Blatt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 8h36L46 56H10z'/><path d='M6 6l52 52M58 6L6 58' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "Nicht in Augen leuchten!",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 32q26-30 52 0q-26 30-52 0z'/><circle cx='32' cy='32' r='9' fill='black'/><path d='M6 6l52 52M58 6L6 58' stroke-width='6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was braucht ein Schatten?\n\nLicht        Ding        Fläche\n\nDer Schatten liegt auf der anderen Seite vom Licht.\n\n(Skizze: links eine Lampe, in der Mitte eine Tasse, rechts davon der Schatten)"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Von zu Hause ein weißes Bettlaken mitbringen und eine Aufhängung im Raum suchen",
+    "tage": 3
+   },
+   {
+    "t": "12 Taschenlampen besorgen, notfalls die Eltern um je eine Lampe bitten",
+    "tage": 7
+   },
+   {
+    "t": "Batterien prüfen und das Schattenrätsel mit Lampe und Tuch im abgedunkelten Raum ausprobieren",
+    "tage": 1
+   },
+   {
+    "t": "Bildkarten, Forscherkarten und Arbeitsblatt drucken und die Karten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Tuch spannen, Lampe aufstellen und die Rätseldinge in eine geschlossene Kiste legen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Schatten vorhersagen",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Lernspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind stellt das Ding aufs Blatt und hält die Lampe noch aus an eine Seite. Das andere legt einen Stein dorthin, wo der Schatten kommt. Dann Licht an.“\nFragt: „Liegt dein Stein im Schatten?“",
+   "kinder": "Wählen eine Seite, sagen den Ort voraus, schalten an und prüfen. Danach tauschen sie die Rollen und suchen eine neue Seite, auch vorn oder hinten.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Taschenlampe, 1 Gegenstand, 1 weißes Blatt, 1 kleiner Stein"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Regel zur Seite an, bevor sie das Ergebnis sehen. Lohnt sich für schnelle Klassen; fehlt die Zeit, ist das Stundenziel trotzdem erreicht."
+  },
+  "dida": {
+   "exemplar": "Der Schatten einer Tasse auf dem Blatt steht für jeden Schatten: Licht wird aufgehalten, und dahinter fehlt es auf einer Fläche. Wer diese drei Teile an der Taschenlampe gefunden hat, kann sie auch beim eigenen Schatten auf dem Schulhof suchen.",
+   "gegenwart": "Die Kinder sehen ihren Schatten beim Gehen zur Schule, unter der Straßenlaterne und an der Zimmerwand beim Zubettgehen. Viele haben mit den Händen schon Figuren an die Wand geworfen, ohne zu fragen, warum das geht.",
+   "zukunft": "Auf den drei Dingen baut in Klasse 2 die Frage auf, welche Stoffe Licht durchlassen, und in Klasse 3 die Größe des Schattens. Auch Schattenstab, Sonnenuhr und Tag und Nacht brauchen später die Regel zur abgewandten Seite.",
+   "struktur": "Der Schatten hängt von drei Dingen zugleich ab: Licht, Gegenstand und Fläche. Die Lage der Lampe bestimmt, auf welcher Seite er liegt, die Form des Gegenstands bestimmt seinen Umriss. Ändert man die Seite der Lampe, wandert der Schatten auf die Gegenseite.",
+   "zugang": "Das Rätsel am Tuch macht den Schatten fragwürdig, weil man nur ihn sieht und den Gegenstand erschließen muss. Danach haben die Kinder alle drei Teile selbst in der Hand und können jeden wegnehmen.",
+   "bildung": "Die Kinder erfahren, dass ein Schatten kein Teil eines Menschen oder Dings ist, sondern entsteht, wenn Licht aufgehalten wird. Sie erleben, dass man eine Frage beantworten kann, indem man immer nur eine Sache ändert und genau hinschaut.",
+   "reduktion": "Ausgewählt sind die drei Bedingungen und die abgewandte Seite. Größe des Schattens, durchsichtige Stoffe und zwei Lampen bleiben weg. „Ding“ steht für einen Gegenstand, der Licht aufhält; das genügt, weil nur undurchsichtige Dinge benutzt werden.",
+   "lernaufgabe": "„Macht einen Schatten auf euer Blatt. Lasst dann immer eine Sache weg und findet heraus, was der Schatten braucht.“ Die Kinder handeln selbst und stoßen beim Weglassen des Blattes auf eine neue Frage, weil der Schatten auf dem Tisch wieder auftaucht.",
+   "methodik": "Erst das gemeinsame Rätsel, dann das Forschen zu zweit, weil zwei Hände für Lampe und Gegenstand nötig sind. Gesichert wird mit drei Bildkarten statt mit einem Satz an der Tafel, da die Kinder noch kaum lesen. Das Blatt kommt zuletzt und prüft, was vorher gehandelt wurde.",
+   "diff": "Alle erproben die drei Forscherkarten und die Seite der Lampe. Basis hat Karten, Klotz und Lampe auch beim Üben in der Hand. Erweitert sucht den Schatten ohne Blatt und erklärt die falschen Schatten. Wer beim Zeigen zur Lampenseite deutet, stellt den Aufbau noch einmal nach.",
+   "schwierig": "Ohne Blatt liegt der Schatten auf dem Tisch: als Entdeckung aufgreifen und fragen, was ihn jetzt auffängt. Ohne Taschenlampe bleibt durch Fensterlicht ein schwacher Schatten: nach dem anderen Licht suchen lassen. Kinder zeigen den Schatten zur Lampe hin: erst zeigen lassen, dann anschalten und vergleichen.",
+   "momente": "Beim Rätsel zeigt sich, ob ein Kind am Umriss argumentiert. Beim Weglassen des Blattes wird hörbar, ob es den Tisch als Fläche erkennt. In der Sicherung verrät der ausgestreckte Arm vor dem Anschalten, welche Seite es erwartet."
+  },
+  "ziele": [
+   "Der Schüler kann beim Schattenrätsel am Tuch mit eigenen Worten eine Vermutung zum Gegenstand hinter dem Schatten äußern.",
+   "Der Schüler kann mit Taschenlampe, Gegenstand und weißem Blatt zu zweit sorgsam das Weglassen von Licht, Gegenstand und Blatt erproben.",
+   "Der Schüler kann mit Hilfe der drei Bildkarten richtig die drei Dinge, die ein Schatten braucht, benennen.",
+   "Der Schüler kann am Aufbau mit der Lampe und auf dem Arbeitsblatt richtig die Seite, auf der der Schatten liegt, zeigen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Licht und Schatten",
+   "s": {
+    "titel": "Licht und Schatten",
+    "klasse": "1",
+    "lin": "1",
+    "groesse": 18
+   },
+   "bs": [
+    {
+     "anw": "Was macht welchen Schatten? Verbinde.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgMjU2JyB3aWR0aD0nNjAwJyBoZWlnaHQ9JzI1NicgZmlsbD0nbm9uZScgc3Ryb2tlPScjMWUyNjMzJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg3NSA0NCknPjxwYXRoIGQ9J00tMzAgLTI2SDIwVjIwUTIwIDMyIDggMzJILTE4US0zMCAzMiAtMzAgMjBaJyBmaWxsPScjY2ZlM2ZiJyBzdHJva2U9JyMxZTI2MzMnLz48cGF0aCBkPSdNMjAgLTE2SDMwUTQwIC0xNiA0MCAtMlE0MCAxNCAyMCAxNlY3UTMxIDYgMzEgLTJRMzEgLTggMjYgLThIMjBaJyBmaWxsPScjY2ZlM2ZiJyBzdHJva2U9JyMxZTI2MzMnLz48cGF0aCBkPSdNLTMwIC0xNkgyMCcvPjxjaXJjbGUgY3g9Jy01JyBjeT0nOCcgcj0nOScgZmlsbD0nI2YwOGEzYycvPjwvZz48Y2lyY2xlIGN4PSc3NScgY3k9JzkyJyByPSc1JyBmaWxsPScjMWUyNjMzJy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMjI1IDQ0KSc+PHBhdGggZD0nTS04IDhMMjIgLTM0UTI4IC0zOCAyNyAtMzBMNCAxNFonIGZpbGw9JyNkNWQ5ZGYnIHN0cm9rZT0nIzFlMjYzMycvPjxwYXRoIGQ9J004IDhMLTIyIC0zNFEtMjggLTM4IC0yNyAtMzBMLTQgMTRaJyBmaWxsPScjZDVkOWRmJyBzdHJva2U9JyMxZTI2MzMnLz48cGF0aCBmaWxsLXJ1bGU9J2V2ZW5vZGQnIGQ9J00tMTQgOGExNCAxNCAwIDEgMCAuMSAwWiBNLTE0IDE1YTcgNyAwIDEgMSAtLjEgMFonIGZpbGw9JyNkNWQ5ZGYnIHN0cm9rZT0nIzFlMjYzMycvPjxwYXRoIGZpbGwtcnVsZT0nZXZlbm9kZCcgZD0nTTE0IDhhMTQgMTQgMCAxIDAgLjEgMFogTTE0IDE1YTcgNyAwIDEgMSAtLjEgMFonIGZpbGw9JyNkNWQ5ZGYnIHN0cm9rZT0nIzFlMjYzMycvPjxjaXJjbGUgY3g9JzAnIGN5PScxJyByPSczJyBmaWxsPScjMWUyNjMzJy8+PC9nPjxjaXJjbGUgY3g9JzIyNScgY3k9JzkyJyByPSc1JyBmaWxsPScjMWUyNjMzJy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMzc1IDQ0KSc+PHBhdGggZD0nTS0zNCAtNkwwIC0zNkwxNCAtMjRWLTMzSDI1Vi0xNEwzNCAtNkgyOFYzMkgtMjhWLTZaJyBmaWxsPScjZmRlYWE4JyBzdHJva2U9JyMxZTI2MzMnLz48cmVjdCB4PSctMTknIHk9JzQnIHdpZHRoPScxNScgaGVpZ2h0PScyOCcgZmlsbD0nI2M4ODc0YScvPjxyZWN0IHg9JzUnIHk9JzQnIHdpZHRoPScxNScgaGVpZ2h0PScxNCcgZmlsbD0nI2JmZTBmNScvPjxwYXRoIGQ9J00tMjggLTZIMjgnLz48L2c+PGNpcmNsZSBjeD0nMzc1JyBjeT0nOTInIHI9JzUnIGZpbGw9JyMxZTI2MzMnLz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg1MjUgNDQpJz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgwIC0xMiknPjxwYXRoIGZpbGwtcnVsZT0nZXZlbm9kZCcgZD0nTS0yMCAtMjBhMjAgMjAgMCAxIDAgLjEgMFogTS0yMCAtOWE5IDkgMCAxIDEgLS4xIDBaJyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgtMTIgMjApJyBmaWxsPScjZjZjNDQ1JyBzdHJva2U9JyMxZTI2MzMnLz48cGF0aCBkPSdNLTEzIC02SDQyVjZIMzhWMThIMzBWNkgyNFYxNEgxNlY2SC0xM1onIGZpbGw9JyNmNmM0NDUnIHN0cm9rZT0nIzFlMjYzMycvPjxwYXRoIGQ9J00tNiAwSDM0Jy8+PC9nPjwvZz48Y2lyY2xlIGN4PSc1MjUnIGN5PSc5Micgcj0nNScgZmlsbD0nIzFlMjYzMycvPjxjaXJjbGUgY3g9Jzc1JyBjeT0nMTcwJyByPSc1JyBmaWxsPScjMWUyNjMzJy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoNzUgMjE4KSc+PHBhdGggZD0nTS0zNCAtNkwwIC0zNkwxNCAtMjRWLTMzSDI1Vi0xNEwzNCAtNkgyOFYzMkgtMjhWLTZaJyBmaWxsPScjM2EzZjRhJyBzdHJva2U9JyMzYTNmNGEnLz48L2c+PGNpcmNsZSBjeD0nMjI1JyBjeT0nMTcwJyByPSc1JyBmaWxsPScjMWUyNjMzJy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMjI1IDIxOCknPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDAgLTEyKSc+PHBhdGggZmlsbC1ydWxlPSdldmVub2RkJyBkPSdNLTIwIC0yMGEyMCAyMCAwIDEgMCAuMSAwWiBNLTIwIC05YTkgOSAwIDEgMSAtLjEgMFonIHRyYW5zZm9ybT0ndHJhbnNsYXRlKC0xMiAyMCknIGZpbGw9JyMzYTNmNGEnIHN0cm9rZT0nIzNhM2Y0YScvPjxwYXRoIGQ9J00tMTMgLTZINDJWNkgzOFYxOEgzMFY2SDI0VjE0SDE2VjZILTEzWicgZmlsbD0nIzNhM2Y0YScgc3Ryb2tlPScjM2EzZjRhJy8+PC9nPjwvZz48Y2lyY2xlIGN4PSczNzUnIGN5PScxNzAnIHI9JzUnIGZpbGw9JyMxZTI2MzMnLz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgzNzUgMjE4KSc+PHBhdGggZD0nTS0zMCAtMjZIMjBWMjBRMjAgMzIgOCAzMkgtMThRLTMwIDMyIC0zMCAyMFonIGZpbGw9JyMzYTNmNGEnIHN0cm9rZT0nIzNhM2Y0YScvPjxwYXRoIGQ9J00yMCAtMTZIMzBRNDAgLTE2IDQwIC0yUTQwIDE0IDIwIDE2VjdRMzEgNiAzMSAtMlEzMSAtOCAyNiAtOEgyMFonIGZpbGw9JyMzYTNmNGEnIHN0cm9rZT0nIzNhM2Y0YScvPjwvZz48Y2lyY2xlIGN4PSc1MjUnIGN5PScxNzAnIHI9JzUnIGZpbGw9JyMxZTI2MzMnLz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg1MjUgMjE4KSc+PHBhdGggZD0nTS04IDhMMjIgLTM0UTI4IC0zOCAyNyAtMzBMNCAxNFonIGZpbGw9JyMzYTNmNGEnIHN0cm9rZT0nIzNhM2Y0YScvPjxwYXRoIGQ9J004IDhMLTIyIC0zNFEtMjggLTM4IC0yNyAtMzBMLTQgMTRaJyBmaWxsPScjM2EzZjRhJyBzdHJva2U9JyMzYTNmNGEnLz48cGF0aCBmaWxsLXJ1bGU9J2V2ZW5vZGQnIGQ9J00tMTQgOGExNCAxNCAwIDEgMCAuMSAwWiBNLTE0IDE1YTcgNyAwIDEgMSAtLjEgMFonIGZpbGw9JyMzYTNmNGEnIHN0cm9rZT0nIzNhM2Y0YScvPjxwYXRoIGZpbGwtcnVsZT0nZXZlbm9kZCcgZD0nTTE0IDhhMTQgMTQgMCAxIDAgLjEgMFogTTE0IDE1YTcgNyAwIDEgMSAtLjEgMFonIGZpbGw9JyMzYTNmNGEnIHN0cm9rZT0nIzNhM2Y0YScvPjwvZz48L3N2Zz4=",
+     "ratio": 0.4267,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 166,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgMjU2JyB3aWR0aD0nNjAwJyBoZWlnaHQ9JzI1NicgZmlsbD0nbm9uZScgc3Ryb2tlPScjMWUyNjMzJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg3NSA0NCknPjxwYXRoIGQ9J00tMzAgLTI2SDIwVjIwUTIwIDMyIDggMzJILTE4US0zMCAzMiAtMzAgMjBaJyBmaWxsPScjY2ZlM2ZiJyBzdHJva2U9JyMxZTI2MzMnLz48cGF0aCBkPSdNMjAgLTE2SDMwUTQwIC0xNiA0MCAtMlE0MCAxNCAyMCAxNlY3UTMxIDYgMzEgLTJRMzEgLTggMjYgLThIMjBaJyBmaWxsPScjY2ZlM2ZiJyBzdHJva2U9JyMxZTI2MzMnLz48cGF0aCBkPSdNLTMwIC0xNkgyMCcvPjxjaXJjbGUgY3g9Jy01JyBjeT0nOCcgcj0nOScgZmlsbD0nI2YwOGEzYycvPjwvZz48Y2lyY2xlIGN4PSc3NScgY3k9JzkyJyByPSc1JyBmaWxsPScjMWUyNjMzJy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMjI1IDQ0KSc+PHBhdGggZD0nTS04IDhMMjIgLTM0UTI4IC0zOCAyNyAtMzBMNCAxNFonIGZpbGw9JyNkNWQ5ZGYnIHN0cm9rZT0nIzFlMjYzMycvPjxwYXRoIGQ9J004IDhMLTIyIC0zNFEtMjggLTM4IC0yNyAtMzBMLTQgMTRaJyBmaWxsPScjZDVkOWRmJyBzdHJva2U9JyMxZTI2MzMnLz48cGF0aCBmaWxsLXJ1bGU9J2V2ZW5vZGQnIGQ9J00tMTQgOGExNCAxNCAwIDEgMCAuMSAwWiBNLTE0IDE1YTcgNyAwIDEgMSAtLjEgMFonIGZpbGw9JyNkNWQ5ZGYnIHN0cm9rZT0nIzFlMjYzMycvPjxwYXRoIGZpbGwtcnVsZT0nZXZlbm9kZCcgZD0nTTE0IDhhMTQgMTQgMCAxIDAgLjEgMFogTTE0IDE1YTcgNyAwIDEgMSAtLjEgMFonIGZpbGw9JyNkNWQ5ZGYnIHN0cm9rZT0nIzFlMjYzMycvPjxjaXJjbGUgY3g9JzAnIGN5PScxJyByPSczJyBmaWxsPScjMWUyNjMzJy8+PC9nPjxjaXJjbGUgY3g9JzIyNScgY3k9JzkyJyByPSc1JyBmaWxsPScjMWUyNjMzJy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMzc1IDQ0KSc+PHBhdGggZD0nTS0zNCAtNkwwIC0zNkwxNCAtMjRWLTMzSDI1Vi0xNEwzNCAtNkgyOFYzMkgtMjhWLTZaJyBmaWxsPScjZmRlYWE4JyBzdHJva2U9JyMxZTI2MzMnLz48cmVjdCB4PSctMTknIHk9JzQnIHdpZHRoPScxNScgaGVpZ2h0PScyOCcgZmlsbD0nI2M4ODc0YScvPjxyZWN0IHg9JzUnIHk9JzQnIHdpZHRoPScxNScgaGVpZ2h0PScxNCcgZmlsbD0nI2JmZTBmNScvPjxwYXRoIGQ9J00tMjggLTZIMjgnLz48L2c+PGNpcmNsZSBjeD0nMzc1JyBjeT0nOTInIHI9JzUnIGZpbGw9JyMxZTI2MzMnLz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg1MjUgNDQpJz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgwIC0xMiknPjxwYXRoIGZpbGwtcnVsZT0nZXZlbm9kZCcgZD0nTS0yMCAtMjBhMjAgMjAgMCAxIDAgLjEgMFogTS0yMCAtOWE5IDkgMCAxIDEgLS4xIDBaJyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgtMTIgMjApJyBmaWxsPScjZjZjNDQ1JyBzdHJva2U9JyMxZTI2MzMnLz48cGF0aCBkPSdNLTEzIC02SDQyVjZIMzhWMThIMzBWNkgyNFYxNEgxNlY2SC0xM1onIGZpbGw9JyNmNmM0NDUnIHN0cm9rZT0nIzFlMjYzMycvPjxwYXRoIGQ9J00tNiAwSDM0Jy8+PC9nPjwvZz48Y2lyY2xlIGN4PSc1MjUnIGN5PSc5Micgcj0nNScgZmlsbD0nIzFlMjYzMycvPjxjaXJjbGUgY3g9Jzc1JyBjeT0nMTcwJyByPSc1JyBmaWxsPScjMWUyNjMzJy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoNzUgMjE4KSc+PHBhdGggZD0nTS0zNCAtNkwwIC0zNkwxNCAtMjRWLTMzSDI1Vi0xNEwzNCAtNkgyOFYzMkgtMjhWLTZaJyBmaWxsPScjM2EzZjRhJyBzdHJva2U9JyMzYTNmNGEnLz48L2c+PHBhdGggZD0nTTM3NSA5Mkw3NSAxNzAnIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nMjI1JyBjeT0nMTcwJyByPSc1JyBmaWxsPScjMWUyNjMzJy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMjI1IDIxOCknPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDAgLTEyKSc+PHBhdGggZmlsbC1ydWxlPSdldmVub2RkJyBkPSdNLTIwIC0yMGEyMCAyMCAwIDEgMCAuMSAwWiBNLTIwIC05YTkgOSAwIDEgMSAtLjEgMFonIHRyYW5zZm9ybT0ndHJhbnNsYXRlKC0xMiAyMCknIGZpbGw9JyMzYTNmNGEnIHN0cm9rZT0nIzNhM2Y0YScvPjxwYXRoIGQ9J00tMTMgLTZINDJWNkgzOFYxOEgzMFY2SDI0VjE0SDE2VjZILTEzWicgZmlsbD0nIzNhM2Y0YScgc3Ryb2tlPScjM2EzZjRhJy8+PC9nPjwvZz48cGF0aCBkPSdNNTI1IDkyTDIyNSAxNzAnIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nMzc1JyBjeT0nMTcwJyByPSc1JyBmaWxsPScjMWUyNjMzJy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMzc1IDIxOCknPjxwYXRoIGQ9J00tMzAgLTI2SDIwVjIwUTIwIDMyIDggMzJILTE4US0zMCAzMiAtMzAgMjBaJyBmaWxsPScjM2EzZjRhJyBzdHJva2U9JyMzYTNmNGEnLz48cGF0aCBkPSdNMjAgLTE2SDMwUTQwIC0xNiA0MCAtMlE0MCAxNCAyMCAxNlY3UTMxIDYgMzEgLTJRMzEgLTggMjYgLThIMjBaJyBmaWxsPScjM2EzZjRhJyBzdHJva2U9JyMzYTNmNGEnLz48L2c+PHBhdGggZD0nTTc1IDkyTDM3NSAxNzAnIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNTI1JyBjeT0nMTcwJyByPSc1JyBmaWxsPScjMWUyNjMzJy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoNTI1IDIxOCknPjxwYXRoIGQ9J00tOCA4TDIyIC0zNFEyOCAtMzggMjcgLTMwTDQgMTRaJyBmaWxsPScjM2EzZjRhJyBzdHJva2U9JyMzYTNmNGEnLz48cGF0aCBkPSdNOCA4TC0yMiAtMzRRLTI4IC0zOCAtMjcgLTMwTC00IDE0WicgZmlsbD0nIzNhM2Y0YScgc3Ryb2tlPScjM2EzZjRhJy8+PHBhdGggZmlsbC1ydWxlPSdldmVub2RkJyBkPSdNLTE0IDhhMTQgMTQgMCAxIDAgLjEgMFogTS0xNCAxNWE3IDcgMCAxIDEgLS4xIDBaJyBmaWxsPScjM2EzZjRhJyBzdHJva2U9JyMzYTNmNGEnLz48cGF0aCBmaWxsLXJ1bGU9J2V2ZW5vZGQnIGQ9J00xNCA4YTE0IDE0IDAgMSAwIC4xIDBaIE0xNCAxNWE3IDcgMCAxIDEgLS4xIDBaJyBmaWxsPScjM2EzZjRhJyBzdHJva2U9JyMzYTNmNGEnLz48L2c+PHBhdGggZD0nTTIyNSA5Mkw1MjUgMTcwJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMycvPjwvc3ZnPg==",
+       "ratio": 0.4267
+      }
+     ]
+    },
+    {
+     "anw": "Wo ist der Schatten? Male das Feld an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgMTgwJyB3aWR0aD0nNjAwJyBoZWlnaHQ9JzE4MCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMWUyNjMzJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cmVjdCB4PSc2JyB5PScxMjgnIHdpZHRoPScyODInIGhlaWdodD0nNDQnIHJ4PSc2JyBmaWxsPScjZjFlM2NjJyBzdHJva2U9J25vbmUnLz48cmVjdCB4PScxNjMuMCcgeT0nMTM5JyB3aWR0aD0nNzUuMycgaGVpZ2h0PScyMicgcng9JzExJyBmaWxsPScjZmZmZmZmJyBzdHJva2UtZGFzaGFycmF5PSc2IDUnLz48cmVjdCB4PSc1NS43JyB5PScxMzknIHdpZHRoPSc3NS4zJyBoZWlnaHQ9JzIyJyByeD0nMTEnIGZpbGw9JyNmZmZmZmYnIHN0cm9rZS1kYXNoYXJyYXk9JzYgNScvPjxyZWN0IHg9JzEzMS4wJyB5PScxMDQnIHdpZHRoPSczMicgaGVpZ2h0PSc0Nicgcng9JzMnIGZpbGw9JyNmMDhhM2MnLz48cGF0aCBkPSdNMTMxLjAgMTEzSDE2My4wJy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoNTUgMzgpIHJvdGF0ZSg0NC4xKSc+PHJlY3QgeD0nLTQ4JyB5PSctOCcgd2lkdGg9JzM0JyBoZWlnaHQ9JzE2JyByeD0nMycgZmlsbD0nIzJkNmNkZicvPjxwYXRoIGQ9J00tMTQgLThMLTIgLTEzVjEzTC0xNCA4WicgZmlsbD0nI2Y2YzQ0NScvPjxyZWN0IHg9Jy0yJyB5PSctMTMnIHdpZHRoPSc1JyBoZWlnaHQ9JzI2JyByeD0nMicgZmlsbD0nI2ZmZjdkNicvPjxwYXRoIGQ9J005IC0xMUwxNyAtMTVNMTEgMEgyMU05IDExTDE3IDE1JyBzdHJva2U9JyNlMGExMDAnIHN0cm9rZS13aWR0aD0nMycvPjwvZz48cmVjdCB4PSczJyB5PScxJyB3aWR0aD0nMjg4JyBoZWlnaHQ9JzE3OCcgcng9JzEwJyBzdHJva2U9JyM5YWEzYWQnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHJlY3QgeD0nMzEyJyB5PScxMjgnIHdpZHRoPScyODInIGhlaWdodD0nNDQnIHJ4PSc2JyBmaWxsPScjZjFlM2NjJyBzdHJva2U9J25vbmUnLz48cmVjdCB4PSczNjEuNycgeT0nMTM5JyB3aWR0aD0nNzUuMycgaGVpZ2h0PScyMicgcng9JzExJyBmaWxsPScjZmZmZmZmJyBzdHJva2UtZGFzaGFycmF5PSc2IDUnLz48cmVjdCB4PSc0NjkuMCcgeT0nMTM5JyB3aWR0aD0nNzUuMycgaGVpZ2h0PScyMicgcng9JzExJyBmaWxsPScjZmZmZmZmJyBzdHJva2UtZGFzaGFycmF5PSc2IDUnLz48cmVjdCB4PSc0MzcuMCcgeT0nMTA0JyB3aWR0aD0nMzInIGhlaWdodD0nNDYnIHJ4PSczJyBmaWxsPScjZjA4YTNjJy8+PHBhdGggZD0nTTQzNy4wIDExM0g0NjkuMCcvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDU0NSAzOCkgcm90YXRlKDEzNS45KSc+PHJlY3QgeD0nLTQ4JyB5PSctOCcgd2lkdGg9JzM0JyBoZWlnaHQ9JzE2JyByeD0nMycgZmlsbD0nIzJkNmNkZicvPjxwYXRoIGQ9J00tMTQgLThMLTIgLTEzVjEzTC0xNCA4WicgZmlsbD0nI2Y2YzQ0NScvPjxyZWN0IHg9Jy0yJyB5PSctMTMnIHdpZHRoPSc1JyBoZWlnaHQ9JzI2JyByeD0nMicgZmlsbD0nI2ZmZjdkNicvPjxwYXRoIGQ9J005IC0xMUwxNyAtMTVNMTEgMEgyMU05IDExTDE3IDE1JyBzdHJva2U9JyNlMGExMDAnIHN0cm9rZS13aWR0aD0nMycvPjwvZz48cmVjdCB4PSczMDknIHk9JzEnIHdpZHRoPScyODgnIGhlaWdodD0nMTc4JyByeD0nMTAnIHN0cm9rZT0nIzlhYTNhZCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48L3N2Zz4=",
+     "ratio": 0.3,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 176,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgMTgwJyB3aWR0aD0nNjAwJyBoZWlnaHQ9JzE4MCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMWUyNjMzJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cmVjdCB4PSc2JyB5PScxMjgnIHdpZHRoPScyODInIGhlaWdodD0nNDQnIHJ4PSc2JyBmaWxsPScjZjFlM2NjJyBzdHJva2U9J25vbmUnLz48cmVjdCB4PScxNjMuMCcgeT0nMTM5JyB3aWR0aD0nNzUuMycgaGVpZ2h0PScyMicgcng9JzExJyBmaWxsPScjM2EzZjRhJyAvPjxyZWN0IHg9JzU1LjcnIHk9JzEzOScgd2lkdGg9Jzc1LjMnIGhlaWdodD0nMjInIHJ4PScxMScgZmlsbD0nI2ZmZmZmZicgc3Ryb2tlLWRhc2hhcnJheT0nNiA1Jy8+PHJlY3QgeD0nMTMxLjAnIHk9JzEwNCcgd2lkdGg9JzMyJyBoZWlnaHQ9JzQ2JyByeD0nMycgZmlsbD0nI2YwOGEzYycvPjxwYXRoIGQ9J00xMzEuMCAxMTNIMTYzLjAnLz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg1NSAzOCkgcm90YXRlKDQ0LjEpJz48cmVjdCB4PSctNDgnIHk9Jy04JyB3aWR0aD0nMzQnIGhlaWdodD0nMTYnIHJ4PSczJyBmaWxsPScjMmQ2Y2RmJy8+PHBhdGggZD0nTS0xNCAtOEwtMiAtMTNWMTNMLTE0IDhaJyBmaWxsPScjZjZjNDQ1Jy8+PHJlY3QgeD0nLTInIHk9Jy0xMycgd2lkdGg9JzUnIGhlaWdodD0nMjYnIHJ4PScyJyBmaWxsPScjZmZmN2Q2Jy8+PHBhdGggZD0nTTkgLTExTDE3IC0xNU0xMSAwSDIxTTkgMTFMMTcgMTUnIHN0cm9rZT0nI2UwYTEwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PC9nPjxyZWN0IHg9JzMnIHk9JzEnIHdpZHRoPScyODgnIGhlaWdodD0nMTc4JyByeD0nMTAnIHN0cm9rZT0nIzlhYTNhZCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48cmVjdCB4PSczMTInIHk9JzEyOCcgd2lkdGg9JzI4MicgaGVpZ2h0PSc0NCcgcng9JzYnIGZpbGw9JyNmMWUzY2MnIHN0cm9rZT0nbm9uZScvPjxyZWN0IHg9JzM2MS43JyB5PScxMzknIHdpZHRoPSc3NS4zJyBoZWlnaHQ9JzIyJyByeD0nMTEnIGZpbGw9JyMzYTNmNGEnIC8+PHJlY3QgeD0nNDY5LjAnIHk9JzEzOScgd2lkdGg9Jzc1LjMnIGhlaWdodD0nMjInIHJ4PScxMScgZmlsbD0nI2ZmZmZmZicgc3Ryb2tlLWRhc2hhcnJheT0nNiA1Jy8+PHJlY3QgeD0nNDM3LjAnIHk9JzEwNCcgd2lkdGg9JzMyJyBoZWlnaHQ9JzQ2JyByeD0nMycgZmlsbD0nI2YwOGEzYycvPjxwYXRoIGQ9J000MzcuMCAxMTNINDY5LjAnLz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg1NDUgMzgpIHJvdGF0ZSgxMzUuOSknPjxyZWN0IHg9Jy00OCcgeT0nLTgnIHdpZHRoPSczNCcgaGVpZ2h0PScxNicgcng9JzMnIGZpbGw9JyMyZDZjZGYnLz48cGF0aCBkPSdNLTE0IC04TC0yIC0xM1YxM0wtMTQgOFonIGZpbGw9JyNmNmM0NDUnLz48cmVjdCB4PSctMicgeT0nLTEzJyB3aWR0aD0nNScgaGVpZ2h0PScyNicgcng9JzInIGZpbGw9JyNmZmY3ZDYnLz48cGF0aCBkPSdNOSAtMTFMMTcgLTE1TTExIDBIMjFNOSAxMUwxNyAxNScgc3Ryb2tlPScjZTBhMTAwJyBzdHJva2Utd2lkdGg9JzMnLz48L2c+PHJlY3QgeD0nMzA5JyB5PScxJyB3aWR0aD0nMjg4JyBoZWlnaHQ9JzE3OCcgcng9JzEwJyBzdHJva2U9JyM5YWEzYWQnIHN0cm9rZS13aWR0aD0nMS41Jy8+PC9zdmc+",
+       "ratio": 0.3
+      }
+     ]
+    },
+    {
+     "anw": "Zwei Schatten sind falsch. Kreise sie ein.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgMTkwJyB3aWR0aD0nNjAwJyBoZWlnaHQ9JzE5MCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMWUyNjMzJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cmVjdCB4PScyJyB5PScxNDYnIHdpZHRoPSc1OTYnIGhlaWdodD0nNDAnIHJ4PSc2JyBmaWxsPScjZjFlM2NjJyBzdHJva2U9J25vbmUnLz48cGF0aCBkPSdNMzAwIDE2NVY0OCcgc3Ryb2tlLXdpZHRoPSc1Jy8+PGVsbGlwc2UgY3g9JzMwMCcgY3k9JzE2NScgcng9JzIyJyByeT0nNicgZmlsbD0nIzlhYTNhZCcvPjxjaXJjbGUgY3g9JzMwMCcgY3k9JzMwJyByPScxNScgZmlsbD0nI2ZmZTI3YScvPjxyZWN0IHg9JzI5MycgeT0nNDMnIHdpZHRoPScxNCcgaGVpZ2h0PSc5JyBmaWxsPScjOWFhM2FkJy8+PHBhdGggZD0nTTI3NSAzMEgyNjRNMzI1IDMwSDMzNk0yODAgMTJMMjcyIDVNMzIwIDEyTDMyOCA1TTI3OSA0N0wyNzAgNTRNMzIxIDQ3TDMzMCA1NCcgc3Ryb2tlPScjZTBhMTAwJyBzdHJva2Utd2lkdGg9JzMnLz48cGF0aCBkPSdNNzAgMTU4SDE3MC41ODc2Mjg4NjU5NzkzOFExODIuNTg3NjI4ODY1OTc5MzggMTY1IDE3MC41ODc2Mjg4NjU5NzkzOCAxNzJINzBaJyBmaWxsPScjM2EzZjRhJyBzdHJva2U9JyMzYTNmNGEnLz48cmVjdCB4PSc2NicgeT0nMTUzJyB3aWR0aD0nOCcgaGVpZ2h0PScxMicgZmlsbD0nI2M4ODc0YScvPjxwYXRoIGQ9J001NSAxNTVMNzAgMTI3TDg1IDE1NVonIGZpbGw9JyM1YWE4NjQnLz48cGF0aCBkPSdNMjM2IDE1OEgyMDAuNDQzMjk4OTY5MDcyMTVRMTg4LjQ0MzI5ODk2OTA3MjE1IDE2NSAyMDAuNDQzMjk4OTY5MDcyMTUgMTcySDIzNlonIGZpbGw9JyMzYTNmNGEnIHN0cm9rZT0nIzNhM2Y0YScvPjxyZWN0IHg9JzIyMycgeT0nMTMxJyB3aWR0aD0nMjYnIGhlaWdodD0nMzQnIGZpbGw9JyNiZmM2Y2YnLz48ZWxsaXBzZSBjeD0nMjM2JyBjeT0nMTMxJyByeD0nMTMnIHJ5PSc0JyBmaWxsPScjZGZlM2U4Jy8+PHJlY3QgeD0nMjIzJyB5PScxMzknIHdpZHRoPScyNicgaGVpZ2h0PScxMycgZmlsbD0nIzJkNmNkZicvPjxwYXRoIGQ9J00zNjggMTU4SDMzMC44NzYyODg2NTk3OTM4M1EzMTguODc2Mjg4NjU5NzkzODMgMTY1IDMzMC44NzYyODg2NTk3OTM4MyAxNzJIMzY4WicgZmlsbD0nIzNhM2Y0YScgc3Ryb2tlPScjM2EzZjRhJy8+PHJlY3QgeD0nMzU1JyB5PScxNDYnIHdpZHRoPScyNicgaGVpZ2h0PScxOScgZmlsbD0nI2Y2YzQ0NScvPjxyZWN0IHg9JzM1NScgeT0nMTI3JyB3aWR0aD0nMjYnIGhlaWdodD0nMTknIGZpbGw9JyM4ZTZiYmYnLz48cGF0aCBkPSdNNTAwIDE1OEg1ODguODM1MDUxNTQ2MzkxN1E2MDAuODM1MDUxNTQ2MzkxNyAxNjUgNTg4LjgzNTA1MTU0NjM5MTcgMTcySDUwMFonIGZpbGw9JyMzYTNmNGEnIHN0cm9rZT0nIzNhM2Y0YScvPjxyZWN0IHg9JzQ5NCcgeT0nMTQ1JyB3aWR0aD0nMTInIGhlaWdodD0nMjAnIHJ4PSczJyBmaWxsPScjZmZmN2U2Jy8+PHBhdGggZD0nTTQ4NCAxNDdRNDg2IDEyNyA1MDAgMTI3UTUxNCAxMjcgNTE2IDE0N1onIGZpbGw9JyNlMjUxM2InLz48L3N2Zz4=",
+     "ratio": 0.3167,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 176,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgMTkwJyB3aWR0aD0nNjAwJyBoZWlnaHQ9JzE5MCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMWUyNjMzJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cmVjdCB4PScyJyB5PScxNDYnIHdpZHRoPSc1OTYnIGhlaWdodD0nNDAnIHJ4PSc2JyBmaWxsPScjZjFlM2NjJyBzdHJva2U9J25vbmUnLz48cGF0aCBkPSdNMzAwIDE2NVY0OCcgc3Ryb2tlLXdpZHRoPSc1Jy8+PGVsbGlwc2UgY3g9JzMwMCcgY3k9JzE2NScgcng9JzIyJyByeT0nNicgZmlsbD0nIzlhYTNhZCcvPjxjaXJjbGUgY3g9JzMwMCcgY3k9JzMwJyByPScxNScgZmlsbD0nI2ZmZTI3YScvPjxyZWN0IHg9JzI5MycgeT0nNDMnIHdpZHRoPScxNCcgaGVpZ2h0PSc5JyBmaWxsPScjOWFhM2FkJy8+PHBhdGggZD0nTTI3NSAzMEgyNjRNMzI1IDMwSDMzNk0yODAgMTJMMjcyIDVNMzIwIDEyTDMyOCA1TTI3OSA0N0wyNzAgNTRNMzIxIDQ3TDMzMCA1NCcgc3Ryb2tlPScjZTBhMTAwJyBzdHJva2Utd2lkdGg9JzMnLz48cGF0aCBkPSdNNzAgMTU4SDE3MC41ODc2Mjg4NjU5NzkzOFExODIuNTg3NjI4ODY1OTc5MzggMTY1IDE3MC41ODc2Mjg4NjU5NzkzOCAxNzJINzBaJyBmaWxsPScjM2EzZjRhJyBzdHJva2U9JyMzYTNmNGEnLz48cmVjdCB4PSc2NicgeT0nMTUzJyB3aWR0aD0nOCcgaGVpZ2h0PScxMicgZmlsbD0nI2M4ODc0YScvPjxwYXRoIGQ9J001NSAxNTVMNzAgMTI3TDg1IDE1NVonIGZpbGw9JyM1YWE4NjQnLz48ZWxsaXBzZSBjeD0nMTE2LjgnIGN5PScxNDknIHJ4PSc4MC44JyByeT0nMzInIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTIzNiAxNThIMjAwLjQ0MzI5ODk2OTA3MjE1UTE4OC40NDMyOTg5NjkwNzIxNSAxNjUgMjAwLjQ0MzI5ODk2OTA3MjE1IDE3MkgyMzZaJyBmaWxsPScjM2EzZjRhJyBzdHJva2U9JyMzYTNmNGEnLz48cmVjdCB4PScyMjMnIHk9JzEzMScgd2lkdGg9JzI2JyBoZWlnaHQ9JzM0JyBmaWxsPScjYmZjNmNmJy8+PGVsbGlwc2UgY3g9JzIzNicgY3k9JzEzMScgcng9JzEzJyByeT0nNCcgZmlsbD0nI2RmZTNlOCcvPjxyZWN0IHg9JzIyMycgeT0nMTM5JyB3aWR0aD0nMjYnIGhlaWdodD0nMTMnIGZpbGw9JyMyZDZjZGYnLz48cGF0aCBkPSdNMzY4IDE1OEgzMzAuODc2Mjg4NjU5NzkzODNRMzE4Ljg3NjI4ODY1OTc5MzgzIDE2NSAzMzAuODc2Mjg4NjU5NzkzODMgMTcySDM2OFonIGZpbGw9JyMzYTNmNGEnIHN0cm9rZT0nIzNhM2Y0YScvPjxyZWN0IHg9JzM1NScgeT0nMTQ2JyB3aWR0aD0nMjYnIGhlaWdodD0nMTknIGZpbGw9JyNmNmM0NDUnLz48cmVjdCB4PSczNTUnIHk9JzEyNycgd2lkdGg9JzI2JyBoZWlnaHQ9JzE5JyBmaWxsPScjOGU2YmJmJy8+PGVsbGlwc2UgY3g9JzM1Mi45JyBjeT0nMTQ5JyByeD0nNDkuMScgcnk9JzMyJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nNCcvPjxwYXRoIGQ9J001MDAgMTU4SDU4OC44MzUwNTE1NDYzOTE3UTYwMC44MzUwNTE1NDYzOTE3IDE2NSA1ODguODM1MDUxNTQ2MzkxNyAxNzJINTAwWicgZmlsbD0nIzNhM2Y0YScgc3Ryb2tlPScjM2EzZjRhJy8+PHJlY3QgeD0nNDk0JyB5PScxNDUnIHdpZHRoPScxMicgaGVpZ2h0PScyMCcgcng9JzMnIGZpbGw9JyNmZmY3ZTYnLz48cGF0aCBkPSdNNDg0IDE0N1E0ODYgMTI3IDUwMCAxMjdRNTE0IDEyNyA1MTYgMTQ3WicgZmlsbD0nI2UyNTEzYicvPjwvc3ZnPg==",
+       "ratio": 0.3167
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

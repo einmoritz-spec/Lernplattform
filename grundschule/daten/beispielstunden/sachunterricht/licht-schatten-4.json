@@ -1,0 +1,760 @@
+{
+ "thema": "sachunterricht/licht-schatten",
+ "titel": "Licht um die Ecke: Triffst du den Stern, ohne die Lampe zu bewegen?",
+ "kurz": "Die Kinder lenken Licht mit Spiegeln, zeichnen Lichtwege auf, finden das Reflexionsgesetz und planen einen Weg über zwei Spiegel.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit Versuchen erforschen, wie sich Licht mit Spiegeln auf einen geplanten Weg lenken lässt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf Licht und Schatten"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie ich Licht mit Spiegeln dorthin lenke, wo ich es haben will.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Aufgabe mit der festen Lampe",
+     "mass": "mit einem eigenen Vorschlag",
+     "inhalt": "eine Vermutung zum Weg des Lichts am Spiegel",
+     "op": "äußern"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen mit dem Arm und dem Satzanfang „Das Licht geht dann …“",
+     "erw": "mit einer Skizze und einer Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Lampe, Schlitzpappe und Spiegel auf dem Forscherblatt",
+     "mass": "sorgfältig",
+     "inhalt": "Lichtwege vor und hinter dem Spiegel",
+     "op": "aufzeichnen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "für Weg 1 und Weg 2 mit einer festen Rolle im Paar",
+     "erw": "für alle drei Wege, Weg 3 zuerst vorhergesagt und dann geprüft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der gezeichneten Lichtwege",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass Licht im gleichen Winkel vom Spiegel weggeht, in dem es ankommt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzteilen „je schräger“ und „desto schräger“",
+     "erw": "mit dem Wort „Winkel“ und einer Begründung durch das Falten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an neuen Zeichnungen im Kästchenraster",
+     "mass": "genau",
+     "inhalt": "den Weg des Lichts am Spiegel",
+     "op": "fortsetzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Auswählen des richtigen Weges und durch Abzählen der Kästchen",
+     "erw": "durch Einzeichnen eines fehlenden Spiegels"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für ein Ziel hinter einer Mauer in der Gruppe",
+     "mass": "nachvollziehbar",
+     "inhalt": "einen Lichtweg über zwei Spiegel",
+     "op": "planen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Tippkarten und durch Ausprobieren mit den Spiegeln",
+     "erw": "allein auf Papier, danach geprüft und mit der Stellung beider Spiegel begründet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Lampe sitzt fest",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hat vorher die Taschenlampe mit Klebeband auf einem Tisch befestigt. Sie leuchtet am Ziel vorbei, das Sternbild hängt um die Ecke an der Seite eines Schranks. Verdunkelt, schaltet ein und wartet.\nLegt Spiegel daneben und liest die Regel vor: „Die Lampe darf niemand bewegen. Trotzdem soll der Stern hell werden.“\nFragt: „Was würdest du tun? Zeig mit dem Arm, wie das Licht dann läuft.“\nHält zwei oder drei Vermutungen als Skizze an der Tafel fest und nennt die Frage: „Wie geht das Licht vom Spiegel weg?“\nKlärt vor dem Austeilen: nie jemandem in die Augen spiegeln.",
+    "kinder": "Betrachten Lampe, Lichtfleck und Stern.\nSchlagen vor: „Einen Spiegel in das Licht halten“, „Den Spiegel schräg drehen“.\nZeigen den vermuteten Weg mit dem Arm und sagen zum Beispiel: „Das Licht geht dann zur Seite.“\nLesen die Forscherfrage.\nWiederholen die Regel zu den Augen mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 festgeklebte LED-Taschenlampe, 1 Kunststoffspiegel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zielbild Stern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die festgeklebte Lampe macht aus „Spiegel ausprobieren“ ein Problem mit Ziel: Nur das Licht kann seinen Weg ändern. Die Armbewegung zwingt jedes Kind, sich auf eine Richtung festzulegen."
+   },
+   {
+    "phase": "Erkunden: Den Lichtfleck lenken",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar eine Lampe, die liegen bleibt, einen Spiegel und eine Zielkarte an der Tischkante.\nSagt: „Lenkt den Lichtfleck auf eure Karte. Stellt die Karte dann an eine andere Stelle.“\nFragt an den Tischen: „Wie drehst du den Spiegel, wenn das Ziel weiter rechts steht?“\nSammelt nach 9 Minuten: „Was war leicht, was war schwer?“",
+    "kinder": "Halten den Spiegel in den Lichtkegel und suchen den Fleck.\nTreffen die Karte, tauschen die Rollen und versetzen das Ziel.\nAntworten: „Ich muss den Spiegel ein bisschen drehen. Dann wandert der Fleck weit.“\nBerichten: „Treffen geht, aber vorher wissen ist schwer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 LED-Taschenlampe, 1 Spiegel, 1 Zielkarte aus Pappe"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Freies Lenken liefert die Erfahrung, an die das genaue Messen anknüpft. Die Schwierigkeit, den Fleck vorherzusagen, begründet, warum danach der Weg auf Papier festgehalten wird.",
+    "auftrag": [
+     "10 Minuten",
+     "Lenkt das Licht mit dem Spiegel auf eure Zielkarte.",
+     "Zu zweit, nach jedem Treffer tauschen",
+     "Fragen der Lehrkraft, Blick zum Nachbartisch",
+     "Fertig, wenn ihr zwei verschiedene Plätze getroffen habt.",
+     "Zeigt einen Treffer vor.",
+     "Ziel mit dem Spiegel treffen"
+    ]
+   },
+   {
+    "phase": "Forschen: Lichtwege festhalten",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Macht einmal vor: Schlitzpappe dicht vor die Lampe, Blatt darunter drehen, bis der Streifen auf Weg 1 liegt, Spiegel auf die dicke Linie, zwei Kreuze, Lineal.\nTeilt die Rollen ein: Ein Kind hält den Spiegel, eines markiert. Beim nächsten Weg wird getauscht.\nPrüft an den Tischen: Steht der Spiegel senkrecht und genau auf der Linie?\nFragt: „Wo wird Weg 3 weggehen? Zeig es, bevor du leuchtest.“\nErinnert zum Schluss an das Falten.",
+    "kinder": "Legen Lampe und Schlitzpappe fest hin und drehen das Blatt.\nMarkieren den weggehenden Lichtstreifen mit zwei Kreuzen und zeichnen die Linie von M aus.\nVergleichen die drei Wege: „Weg 3 kommt ganz schräg an und geht ganz schräg weg.“\nFalten an der Faltlinie, halten das Blatt ans Licht und schreiben ihre Entdeckung auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Lampe, 1 Schlitzpappe, 1 Spiegel, Lineal, spitzer Bleistift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tippkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der schmale Lichtstreifen macht den Weg auf dem Papier sichtbar und zeichenbar. Das Falten zeigt die gleichen Winkel, ohne dass die Kinder Gradzahlen messen müssen.",
+    "auftrag": [
+     "18 Minuten",
+     "Zeichnet auf, wie das Licht vom Spiegel weggeht.",
+     "Zu zweit, Rollen nach jedem Weg tauschen",
+     "Tippkarte 1, Vormachen am Lehrertisch",
+     "Fertig, wenn die Wege gezeichnet und beide Sätze geschrieben sind.",
+     "Faltprobe am Blatt",
+     "Forscherblatt mit drei Lichtwegen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet Weg 1 und Weg 2. Die Faltprobe und der Satz mit „je … desto“ folgen gleich danach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet bei Weg 3 zuerst mit dünnem Strich eine Vorhersage und prüft sie dann mit der Lampe."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Gleich schräg hin und weg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt zwei Forscherblätter nebeneinander unter die Dokumentenkamera oder hält sie hoch.\nFragt: „Was ist bei allen Paaren gleich, obwohl sie verschieden genau gezeichnet haben?“\nZeichnet Spiegel, Lot als gestrichelte Linie und beide Wege an die Tafel und markiert die zwei gleichen Winkel in einer Farbe.\nSichert den Merksatz und fragt zurück zum Anfang: „Wie muss unser Spiegel am Schrank stehen?“\nLässt ein Kind den Stern treffen.",
+    "kinder": "Zeigen ihre Wege und erklären: „Falte ich das Blatt, liegen die Linien aufeinander.“\nNennen kleine Abweichungen: „Unser Spiegel stand ein bisschen schief.“\nSprechen den Merksatz: „Das Licht geht im gleichen Winkel weg, in dem es ankommt.“\nEin Kind stellt den Spiegel und beleuchtet den Stern, die anderen beschreiben den Weg.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafellineal, Lampe und Spiegel vom Einstieg"
+     }
+    ],
+    "kommentar": "Der Vergleich vieler Blätter trennt die Regel von Zeichenfehlern. Die Rückkehr zur festen Lampe zeigt sofort, dass die Regel das Ausgangsproblem löst."
+   },
+   {
+    "phase": "Anwenden: Lichtwege vorhersagen",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Teilt die Sternaufgaben aus und klärt am Bild: „Jetzt gibt es keine Lampe zum Probieren. Ihr sagt den Weg voraus.“\nZeigt an einem Beispiel: „3 Kästchen zur Seite und 6 hinunter. Nach dem Spiegel zähle ich …“ und lässt die Kinder den Satz beenden.\nHilft bei der Aufgabe mit fehlendem Spiegel: „Leg deinen Bleistift als Spiegel auf den Punkt und dreh ihn.“",
+    "kinder": "Kreuzen den richtigen Weg an, setzen die Wege fort und zeichnen den Spiegel ein.\nErgänzen am Beispiel: „… 3 Kästchen zur Seite und 6 hinauf.“\nVergleichen zu zweit und prüfen Zweifelsfälle mit Lampe und Spiegel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Lineal, Geodreieck, je Tisch 1 Spiegel zum Nachprüfen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tippkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Ohne Lampe müssen die Kinder die Regel wirklich benutzen. Das Raster macht die gleiche Schräge zählbar, und jede Aufgabe lässt sich mit dem Spiegel selbst prüfen.",
+    "auftrag": [
+     "10 Minuten",
+     "Sagt voraus, wohin das Licht geht.",
+     "Erst allein, dann mit dem Nachbarkind vergleichen",
+     "Tippkarte 2, Spiegel zum Prüfen",
+     "Fertig, wenn Seite 1 bearbeitet ist.",
+     "Partnerkontrolle, im Zweifel mit dem Spiegel",
+     "Sternaufgaben, Seite 1"
+    ]
+   },
+   {
+    "phase": "Knobeln und Bauen: Zwei Spiegel",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Versuch"
+    ],
+    "tz": [
+     5,
+     4
+    ],
+    "lehrer": "Zeigt Seite 2: Lampe, Mauer, Ziel. „Erst planen, dann bauen. Zeichnet jeden Spiegel so, dass er zum Merksatz passt.“\nGibt Lampe und Mauer aus, sobald ein Plan gezeichnet ist. Wer mit Tippkarten arbeitet, darf sofort ausprobieren.\nFragt beim Bauen: „Wo geht euer Licht wirklich hin? Welchen Spiegel müsst ihr drehen?“\nBittet schnelle Gruppen: „Verschiebt den ersten Spiegel. Was muss dann der zweite tun?“",
+    "kinder": "Planen den Weg auf dem Blatt und sprechen sich ab: „Zuerst nach oben, dann nach rechts.“\nStellen eine Pappe als Mauer und die Spiegel auf die gezeichneten Striche, leuchten und vergleichen.\nDrehen zuerst den ersten, dann den zweiten Spiegel.\nStellen fest: „Wenn wir den ersten verschieben, muss der zweite mitwandern.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Lampe, 1 Schlitzpappe, 2 Spiegel, 1 Pappstreifen als Mauer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tippkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Planen über zwei Spiegel muss die Regel zweimal nacheinander angewendet werden. Der Nachbau gibt eine ehrliche Rückmeldung und macht das Nachbessern Spiegel für Spiegel sinnvoll.",
+    "auftrag": [
+     "14 Minuten",
+     "Plant einen Weg zum Stern und baut ihn nach.",
+     "In der Vierergruppe",
+     "Tippkarten 3 und 4",
+     "Fertig, wenn das Licht den Stern trifft und der Grund dasteht.",
+     "Der Versuch zeigt, ob der Plan stimmt.",
+     "Zwei Spiegel, ein Ziel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Probiert zuerst mit den Spiegeln auf dem Blatt und zeichnet dann ein, wo sie stehen. Tippkarten 3 und 4 liegen bereit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet zuerst den ganzen Plan ohne Lampe, begründet schriftlich und prüft erst danach."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Hast du das Licht im Griff?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Zeigt wieder die Lampe und den Stern: „Am Anfang habt ihr vermutet. Was weißt du jetzt sicher?“\nFragt: „Welcher Spiegel war beim Bauen schwerer einzustellen und warum?“\nGibt je Kind einen Zettel: eine Lampe von links, ein Spiegel. „Zeichne, wie das Licht weitergeht.“\nSammelt die Zettel an der Tür ein.",
+    "kinder": "Vergleichen mit ihrer Vermutung: „Ich dachte, das Licht geht gerade zurück. Es geht schräg weiter.“\nAntworten: „Der zweite, weil er vom ersten abhängt.“\nZeichnen auf dem Zettel den weggehenden Weg und schreiben „gleich schräg“ dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lampe und Spiegel vom Einstieg, je Kind 1 Zettel mit Spiegel und Lichtweg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf die eigene Vermutung macht den Lernzuwachs spürbar. Der Zettel zeigt in einer Minute je Kind, ob die Regel ohne Hilfe angewendet wird."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Lichtstaffel",
+   "min": 8,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    5
+   ],
+   "lehrer": "Stellt das Ziel an die gegenüberliegende Wand und verteilt vier Spiegel: „Gebt das Licht von Spiegel zu Spiegel weiter. Die Lampe bleibt, wo sie ist.“\nFragt: „Vergleicht den Fleck nach einem und nach vier Spiegeln.“",
+   "kinder": "Stellen sich mit den Spiegeln auf, stellen einen Spiegel nach dem anderen ein und treffen das Ziel.\nBeschreiben: „Nach vier Spiegeln ist der Fleck schwächer.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 helle Lampe, 4 Kunststoffspiegel, Zielbild"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Gruppen ihr Ziel früh treffen. Die Regel wird im ganzen Raum angewendet, und die Kinder sehen zusätzlich, dass das Licht bei jeder Spiegelung schwächer wird."
+  },
+  "material": "Je Paar (12 Paare): 1 LED-Taschenlampe (flach hinlegbar, kein Laserpointer), 1 Schlitzpappe (etwa 10 × 8 cm, 2 mm breiter Schlitz bis zur Unterkante), Lineal, Geodreieck, spitzer Bleistift\nSpiegel: 24 kleine Kunststoffspiegel mit Klötzchen oder Klammer als Halter\nJe Gruppe (6): 1 Pappstreifen als Mauer, 1 Zielkarte\nLehrkraft: 1 Lampe mit Klebeband, Sternbild, Verdunklung, Tafellineal, 25 Zettel für die Reflexion, für die Reserve 4 Spiegel",
+  "notizen": "Plan B\n– Raum lässt sich nicht abdunkeln: Lampe und Blatt in einen seitlich offenen Karton stellen.\n– Lichtstreifen zu breit: Schlitz enger machen, Lampe dicht hinter die Pappe.\n– Zeit knapp: auf b1 nur Weg 1 und 2, Seite 2 nur planen und an einem Tisch bauen.\nErwartetes Ergebnis\n– Weggehende Wege liegen beim Falten auf den ankommenden, kleine Abweichungen durch schiefe Spiegel.\nSicherheit\n– Nie jemandem in die Augen leuchten oder spiegeln.\n– Nie Sonnenlicht spiegeln, nie in die Sonne schauen.\n– Kein Laserpointer.\n– Kunststoffspiegel nehmen. Sind nur Glasspiegel da: Kanten vorher abkleben, nur am Tisch benutzen, Scherben räumt die Lehrkraft weg. Beim Glasspiegel gehört die Rückseite auf die Linie.\nOrganisation\n– Im dunklen Raum liegen Taschen an der Wand, Wege bleiben frei.",
+  "sachanalyse": "Licht am Spiegel\n– Am Spiegel gilt das Reflexionsgesetz: Licht verlässt ihn im gleichen Winkel, in dem es ankommt [[leirefl]]\n– Mit einem Spiegel lässt sich ein Lichtbündel lenken, mit mehreren auch um Ecken führen, wobei es jedes Mal etwas schwächer wird [[skflenk]]\n– Raue Flächen streuen Licht in alle Richtungen, glatte wie ein Spiegel werfen es geordnet in eine Richtung zurück [[leistoff]] [[boeschl18 125]]\nDer Weg des Lichts\n– In einem gleichmäßigen Stoff wie Luft breitet sich Licht geradlinig aus [[leilstr]] [[boeschl18 124]]\n– Der Lichtstrahl ist ein Modell: Wirklich gibt es Bündel, deren Weg man als gerade Linie zeichnet [[leilstr]]\n– Von der Seite ist Licht unterwegs nicht zu sehen, erst Staub oder Tröpfchen lenken etwas davon ins Auge [[koelnlis 6]]\nWas Kinder mitbringen\n– Manche meinen, nur Spiegel würfen Licht zurück, obwohl auch Wände, Papier und Haut es tun [[boeschl18 129–131]]\n– Licht wird oft mit Lampe oder Helligkeit gleichgesetzt, dass es unterwegs ist, ist ein weiter Schritt [[boeschl18 129]]\n– Reflexion und Lichtwege eignen sich als Weiterführung in Klasse 3 und 4 [[koelntag]]\nSicherheit\n– Glasspiegel können zerbrechen, darum Kanten abkleben oder Kunststoffspiegel nehmen [[skfspieg 1]]\n– Laserpointer gehören nicht in Kinderhände [[bfslaser]]\n– Nie direkt in die Sonne schauen, die Netzhaut kann ohne Schmerz dauerhaft geschädigt werden [[bfssonne]]",
+  "lernvoraussetzungen": "Die Kinder haben mit Taschenlampen und Spiegeln im Alltag gespielt und wissen, dass Licht für das Sehen und für Schatten nötig ist. Sie zeichnen sicher mit dem Lineal, zählen Kästchen und arbeiten in Paaren nach Schritten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit dem Lineal eine Linie durch zwei Punkte zeichnen",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "wissen, dass Licht geradeaus läuft",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "im Paar Rollen abwechseln und Material ruhig handhaben",
+     "kb": "selbst",
+     "tz": [
+      2,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur Spiegel werfen Licht zurück.",
+     "b": [
+      "boeschl18",
+      "129–131"
+     ]
+    },
+    {
+     "t": "Licht ist dort, wo es hell ist, sein Weg wird nicht mitgedacht.",
+     "b": [
+      "boeschl18",
+      "129"
+     ]
+    },
+    {
+     "t": "Der Spiegel schickt das Licht immer gerade dorthin zurück, wo es herkommt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Weg 1 und 2 als Pflicht, Vorhersage zu Weg 3 für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Tippkarten und Ausprobieren auf dem Plan für die Zwei-Spiegel-Aufgabe",
+     "art": "diff"
+    },
+    {
+     "t": "„ankommen“, „weggehen“, „gleich schräg“, „Winkel“ an der Tafel mit Zeichnung festhalten",
+     "art": "sprache"
+    },
+    {
+     "t": "Lampen, Schlitzpappen und Spiegelhalter vorher im abgedunkelten Raum erproben",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Kunststoffspiegel und Halter besorgen, bei Glasspiegeln alle Kanten abkleben",
+    "tage": 7
+   },
+   {
+    "t": "Versuch im abgedunkelten Klassenraum mit genau diesen Lampen und Schlitzpappen ausprobieren",
+    "tage": 3
+   },
+   {
+    "t": "Schlitzpappen und Mauerstreifen zuschneiden, Akkus laden",
+    "tage": 1
+   },
+   {
+    "t": "b1 und b2 kopieren (b2 zwei Seiten einzeln, nicht Rücken an Rücken), Karten drucken, Reflexionszettel mit Spiegel und Lichtweg vorzeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Lampe festkleben und Sternbild so um die Ecke hängen, dass es mit einem Spiegel erreichbar ist",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zielbild Stern",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ziel",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><polygon points='32,4 39,24 60,24 43,37 50,58 32,45 14,58 21,37 4,24 25,24' fill='white' stroke='black' stroke-width='3' stroke-linejoin='round'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tippkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Tipp 1: Der Lichtstreifen muss genau bei M auf den Spiegel treffen. Schiebe das Blatt, nicht die Lampe."
+     },
+     {
+      "v": "Tipp 2: Zähle vor dem Spiegel: Wie viele Kästchen zur Seite, wie viele hinauf oder hinunter? Danach geht es gleich schräg weiter."
+     },
+     {
+      "v": "Tipp 3: Wo muss das Licht nach oben abbiegen, damit die Mauer nicht stört? Dort steht Spiegel 1."
+     },
+     {
+      "v": "Tipp 4: Spiegel 2 steht so hoch wie der Stern. Er steht schräg durch die Ecken der Kästchen."
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie geht das Licht vom Spiegel weg?\n\n(Zeichnen: waagerechter Spiegel, Lot gestrichelt, ein Weg von links oben zum Lot-Fußpunkt, ein gleich schräger Weg nach rechts oben. Beide Winkel zum Lot in derselben Farbe markieren.)\n\nLicht kommt an          Licht geht weg\n\nMerke: Das Licht geht im gleichen Winkel vom Spiegel weg, in dem es ankommt."
+   }
+  ],
+  "dida": {
+   "exemplar": "Die feste Lampe und der versteckte Stern stehen für alle Fälle, in denen Licht seinen Weg nur durch eine spiegelnde Fläche ändert. An einem ebenen Spiegel lässt sich eine Naturregelmäßigkeit selbst finden, die genau genug ist, um Ergebnisse vorherzusagen. Gerade dieses Vorhersagen unterscheidet die Stunde vom Spielen mit dem Lichtfleck.",
+   "gegenwart": "Viele Kinder haben schon mit einem Spiegel oder einer Uhr einen Lichtfleck über die Decke wandern lassen und kennen den Blick in den Rückspiegel im Auto. Dass sich die Richtung vorhersagen lässt, haben sie dabei kaum geprüft. An diese Erfahrung knüpft die Frage an, wie man den Fleck gezielt auf den Stern bringt.",
+   "zukunft": "Die gleichen Winkel am Spiegel werden später mit dem Lot und Gradzahlen genau beschrieben. Das Zeichnen von Lichtwegen als gerade Linien bereitet das Strahlenmodell vor, mit dem auch Brechung und Abbildungen erklärt werden. Methodisch üben die Kinder, erst zu planen und dann zu prüfen.",
+   "struktur": "Entscheidend ist die Beziehung zwischen der Richtung des ankommenden Lichts, der Stellung des Spiegels und der Richtung des weggehenden Lichts. Dreht man den Spiegel, ändern sich beide Winkel zum Lot gemeinsam, sie bleiben aber gleich. Bei zwei Spiegeln hängt der zweite vom ersten ab, weil dessen weggehendes Licht beim zweiten ankommt.",
+   "zugang": "Das Problem ist anschaulich und hat eine klare Regel: Die Lampe darf nicht bewegt werden. Erst wird mit dem Lichtfleck im Raum gehandelt, dann wird der Weg als schmaler Streifen auf dem Papier sichtbar und schließlich als Linie gezeichnet. Fragwürdig wird die Sache, weil Treffen durch Probieren gelingt, das Vorhersagen aber zunächst nicht.",
+   "bildung": "Die Kinder erfahren, dass sich Licht nach einer Regel verhält, die man durch eigenes Beobachten finden und nutzen kann. Sie erleben sich als Menschen, die ein Problem nicht nur durch Probieren lösen, sondern vorher durchdenken. Abweichungen auf dem Blatt zeigen ihnen, dass Messen Sorgfalt braucht und trotzdem eine klare Regel erkennen lässt.",
+   "reduktion": "Betrachtet werden nur ebene Spiegel und Wege in der Ebene des Blattes. Das Spiegelbild, gewölbte Spiegel und Brechung bleiben weg, weil sie von der Frage nach dem Weg ablenken. „Gleicher Winkel“ wird als gleich schräg erfahren und über Falten und Kästchenzählen geprüft, ohne Gradzahlen. Der breite Lichtstreifen steht für eine Linie, das ist als Modell richtig, solange man seine Mitte markiert.",
+   "lernaufgabe": "„Die Lampe darf niemand bewegen. Trotzdem soll der Stern hell werden. Wie geht das Licht vom Spiegel weg?“ Die Aufgabe lässt sich sofort probieren, aber erst die Regel macht den Treffer planbar. Am Ende kehrt sie verschärft als Mauer mit zwei Spiegeln wieder, wo blindes Probieren kaum noch reicht.",
+   "methodik": "Das freie Lenken kommt vor dem Zeichnen, damit die Kinder wissen, wozu sie genau arbeiten. Zu zweit hat ein Kind den Spiegel und eines den Stift, weil beides zugleich die Linien verwackelt. Die Lampe liegt fest und das Blatt wird gedreht, so bleibt der Streifen ruhig und jeder Weg trifft denselben Punkt. Das Zwei-Spiegel-Problem folgt erst nach der gesicherten Regel und wird gezeichnet, bevor gebaut wird.",
+   "diff": "Alle lenken, zeichnen Wege und planen den Weg um die Mauer. Basis: Weg 1 und 2, Auswählen und Kästchenzählen, Tippkarten und Probieren mit den Spiegeln auf dem Plan. Erweitert: Vorhersage zu Weg 3, fehlenden Spiegel zeichnen, Plan ohne Lampe mit schriftlicher Begründung. Wer nach der Sicherung den Satz mit „je … desto“ nicht zeigen kann, beginnt die Anwendung mit Spiegel und Lampe neben dem Blatt.",
+   "schwierig": "Der Spiegel steht neben der Linie oder kippt: Halter verwenden und vor den Kreuzen von oben auf die Linie schauen. Kinder zeichnen den weggehenden Weg bis zur Spiegelmitte statt durch die Kreuze: Lineal erst an beide Kreuze legen und prüfen, ob es durch M geht. Beim Einzeichnen des Spiegels steht er entlang des Lichts: Bleistift auf den Punkt legen und drehen, bis der Spiegel zum Licht zeigt.",
+   "momente": "Beim Einstieg zeigt die Armbewegung, ob ein Kind eine Richtung erwartet oder nur „irgendwie zur Seite“ sagt. Bei Weg 3 wird sichtbar, wer die Schräge aus Weg 1 und 2 überträgt. Beim Bauen zeigt sich das Lernen daran, ob nach einem Fehlschuss gezielt der erste Spiegel zuerst geprüft wird."
+  },
+  "ziele": [
+   "Der Schüler kann an der Aufgabe mit der festen Lampe mit einem eigenen Vorschlag eine Vermutung zum Weg des Lichts am Spiegel äußern.",
+   "Der Schüler kann mit Lampe, Schlitzpappe und Spiegel auf dem Forscherblatt sorgfältig Lichtwege vor und hinter dem Spiegel aufzeichnen.",
+   "Der Schüler kann anhand der gezeichneten Lichtwege mit eigenen Worten beschreiben, dass Licht im gleichen Winkel vom Spiegel weggeht, in dem es ankommt.",
+   "Der Schüler kann an neuen Zeichnungen im Kästchenraster genau den Weg des Lichts am Spiegel fortsetzen.",
+   "Der Schüler kann für ein Ziel hinter einer Mauer in der Gruppe nachvollziehbar einen Lichtweg über zwei Spiegel planen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Wie geht das Licht vom Spiegel weg?",
+   "s": {
+    "titel": "Wie geht das Licht vom Spiegel weg?",
+    "klasse": "4",
+    "lin": "4",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "text": "**Achtung:** Leuchtet und spiegelt niemandem in die Augen.\n1. Die Lampe mit der Schlitzpappe bleibt liegen. Dreht euer Blatt, bis der Lichtstreifen genau auf Weg 1 liegt.\n2. Stellt den Spiegel senkrecht auf die dicke Linie. Die glänzende Seite zeigt zu den Wegen.\n3. Macht zwei Kreuze auf das Licht, das vom Spiegel weggeht.\n4. Nehmt den Spiegel weg. Zeichnet mit dem Lineal von M durch die Kreuze. Schreibt die 1 dazu.\n5. Macht es genauso mit Weg 2 und Weg 3.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMTE4IiB3aWR0aD0iMTQ0MCIgaGVpZ2h0PSI5NDQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiI+PGxpbmUgeDE9IjkwIiB5MT0iNCIgeDI9IjkwIiB5Mj0iMTA0IiBzdHJva2U9IiM1NTU1NTUiIHN0cm9rZS13aWR0aD0iMC40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1kYXNoYXJyYXk9IjMgMiIvPjx0ZXh0IHg9IjkyIiB5PSI3IiBmb250LXNpemU9IjMuNiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjNTU1NTU1Ij5GYWx0bGluaWU8L3RleHQ+PGxpbmUgeDE9IjQ3Ljc0IiB5MT0iMTMuMzciIHgyPSI5MCIgeTI9IjEwNCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iNjkuNSw2MC4wNCA2Ny4wMSw1Ny45IDY5LjQ2LDU2Ljc1IiBmaWxsPSJibGFjayIvPjxjaXJjbGUgY3g9IjQ1LjYzIiBjeT0iOC44NCIgcj0iNCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjUiLz48dGV4dCB4PSI0NS42MyIgeT0iMTAuNDQiIGZvbnQtc2l6ZT0iNC42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJibGFjayIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PGxpbmUgeDE9IjE2LjQ2IiB5MT0iMzAuNDYiIHgyPSI5MCIgeTI9IjEwNCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iNTQuMjksNjguMjkgNTEuMjIsNjcuMTIgNTMuMTIsNjUuMjIiIGZpbGw9ImJsYWNrIi8+PGNpcmNsZSBjeD0iMTIuOTMiIGN5PSIyNi45MyIgcj0iNCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjUiLz48dGV4dCB4PSIxMi45MyIgeT0iMjguNTMiIGZvbnQtc2l6ZT0iNC42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJibGFjayIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PGxpbmUgeDE9IjExLjE1IiB5MT0iNjcuMjMiIHgyPSI5MCIgeTI9IjEwNCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iNTEuOTQsODYuMjUgNDguNjUsODYuMjEgNDkuNzksODMuNzYiIGZpbGw9ImJsYWNrIi8+PGNpcmNsZSBjeD0iNi42MiIgY3k9IjY1LjEyIiByPSI0IiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNSIvPjx0ZXh0IHg9IjYuNjIiIHk9IjY2LjcyIiBmb250LXNpemU9IjQuNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iYmxhY2siIGZvbnQtd2VpZ2h0PSJib2xkIj4zPC90ZXh0PjxsaW5lIHgxPSIzNSIgeTE9IjEwNCIgeDI9IjE0NSIgeTI9IjEwNCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zNiAxMDRsLTEuMzIgMi4yTTM4LjUgMTA0bC0xLjMyIDIuMk00MSAxMDRsLTEuMzIgMi4yTTQzLjUgMTA0bC0xLjMyIDIuMk00NiAxMDRsLTEuMzIgMi4yTTQ4LjUgMTA0bC0xLjMyIDIuMk01MSAxMDRsLTEuMzIgMi4yTTUzLjUgMTA0bC0xLjMyIDIuMk01NiAxMDRsLTEuMzIgMi4yTTU4LjUgMTA0bC0xLjMyIDIuMk02MSAxMDRsLTEuMzIgMi4yTTYzLjUgMTA0bC0xLjMyIDIuMk02NiAxMDRsLTEuMzIgMi4yTTY4LjUgMTA0bC0xLjMyIDIuMk03MSAxMDRsLTEuMzIgMi4yTTczLjUgMTA0bC0xLjMyIDIuMk03NiAxMDRsLTEuMzIgMi4yTTc4LjUgMTA0bC0xLjMyIDIuMk04MSAxMDRsLTEuMzIgMi4yTTgzLjUgMTA0bC0xLjMyIDIuMk04NiAxMDRsLTEuMzIgMi4yTTg4LjUgMTA0bC0xLjMyIDIuMk05MSAxMDRsLTEuMzIgMi4yTTkzLjUgMTA0bC0xLjMyIDIuMk05NiAxMDRsLTEuMzIgMi4yTTk4LjUgMTA0bC0xLjMyIDIuMk0xMDEgMTA0bC0xLjMyIDIuMk0xMDMuNSAxMDRsLTEuMzIgMi4yTTEwNiAxMDRsLTEuMzIgMi4yTTEwOC41IDEwNGwtMS4zMiAyLjJNMTExIDEwNGwtMS4zMiAyLjJNMTEzLjUgMTA0bC0xLjMyIDIuMk0xMTYgMTA0bC0xLjMyIDIuMk0xMTguNSAxMDRsLTEuMzIgMi4yTTEyMSAxMDRsLTEuMzIgMi4yTTEyMy41IDEwNGwtMS4zMiAyLjJNMTI2IDEwNGwtMS4zMiAyLjJNMTI4LjUgMTA0bC0xLjMyIDIuMk0xMzEgMTA0bC0xLjMyIDIuMk0xMzMuNSAxMDRsLTEuMzIgMi4yTTEzNiAxMDRsLTEuMzIgMi4yTTEzOC41IDEwNGwtMS4zMiAyLjJNMTQxIDEwNGwtMS4zMiAyLjJNMTQzLjUgMTA0bC0xLjMyIDIuMiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuMyIvPjxjaXJjbGUgY3g9IjkwIiBjeT0iMTA0IiByPSIxLjEiIGZpbGw9ImJsYWNrIi8+PHRleHQgeD0iOTUiIHk9IjExMyIgZm9udC1zaXplPSI0LjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImJsYWNrIiBmb250LXdlaWdodD0iYm9sZCI+TTwvdGV4dD48dGV4dCB4PSIzNSIgeT0iMTE1IiBmb250LXNpemU9IjMuOCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSJibGFjayI+SGllciBzdGVodCBkZXIgU3BpZWdlbC48L3RleHQ+PC9zdmc+",
+     "ratio": 0.6556,
+     "breite": 60,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 160,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMTE4IiB3aWR0aD0iMTQ0MCIgaGVpZ2h0PSI5NDQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiI+PGxpbmUgeDE9IjkwIiB5MT0iNCIgeDI9IjkwIiB5Mj0iMTA0IiBzdHJva2U9IiM1NTU1NTUiIHN0cm9rZS13aWR0aD0iMC40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1kYXNoYXJyYXk9IjMgMiIvPjx0ZXh0IHg9IjkyIiB5PSI3IiBmb250LXNpemU9IjMuNiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjNTU1NTU1Ij5GYWx0bGluaWU8L3RleHQ+PGxpbmUgeDE9IjQ3Ljc0IiB5MT0iMTMuMzciIHgyPSI5MCIgeTI9IjEwNCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iNjkuNSw2MC4wNCA2Ny4wMSw1Ny45IDY5LjQ2LDU2Ljc1IiBmaWxsPSJibGFjayIvPjxjaXJjbGUgY3g9IjQ1LjYzIiBjeT0iOC44NCIgcj0iNCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjUiLz48dGV4dCB4PSI0NS42MyIgeT0iMTAuNDQiIGZvbnQtc2l6ZT0iNC42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJibGFjayIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PGxpbmUgeDE9IjkwIiB5MT0iMTA0IiB4Mj0iMTMyLjI2IiB5Mj0iMTMuMzciIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMTExLjc2LDU3LjMzIDExMS43Miw2MC42MSAxMDkuMjcsNTkuNDciIGZpbGw9IiNjMDM5MmIiLz48dGV4dCB4PSIxMzQuMzciIHk9IjEwLjQ0IiBmb250LXNpemU9IjQuNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2MwMzkyYiIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PGxpbmUgeDE9IjE2LjQ2IiB5MT0iMzAuNDYiIHgyPSI5MCIgeTI9IjEwNCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iNTQuMjksNjguMjkgNTEuMjIsNjcuMTIgNTMuMTIsNjUuMjIiIGZpbGw9ImJsYWNrIi8+PGNpcmNsZSBjeD0iMTIuOTMiIGN5PSIyNi45MyIgcj0iNCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjUiLz48dGV4dCB4PSIxMi45MyIgeT0iMjguNTMiIGZvbnQtc2l6ZT0iNC42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJibGFjayIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PGxpbmUgeDE9IjkwIiB5MT0iMTA0IiB4Mj0iMTYzLjU0IiB5Mj0iMzAuNDYiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMTI3LjgzLDY2LjE3IDEyNi42Niw2OS4yNSAxMjQuNzUsNjcuMzQiIGZpbGw9IiNjMDM5MmIiLz48dGV4dCB4PSIxNjcuMDciIHk9IjI4LjUzIiBmb250LXNpemU9IjQuNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2MwMzkyYiIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PGxpbmUgeDE9IjExLjE1IiB5MT0iNjcuMjMiIHgyPSI5MCIgeTI9IjEwNCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iNTEuOTQsODYuMjUgNDguNjUsODYuMjEgNDkuNzksODMuNzYiIGZpbGw9ImJsYWNrIi8+PGNpcmNsZSBjeD0iNi42MiIgY3k9IjY1LjEyIiByPSI0IiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNSIvPjx0ZXh0IHg9IjYuNjIiIHk9IjY2LjcyIiBmb250LXNpemU9IjQuNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iYmxhY2siIGZvbnQtd2VpZ2h0PSJib2xkIj4zPC90ZXh0PjxsaW5lIHgxPSI5MCIgeTE9IjEwNCIgeDI9IjE2OC44NSIgeTI9IjY3LjIzIiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iMC44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cG9seWdvbiBwb2ludHM9IjEzMC43OCw4NC45OCAxMjguNjQsODcuNDcgMTI3LjQ5LDg1LjAzIiBmaWxsPSIjYzAzOTJiIi8+PHRleHQgeD0iMTczLjM4IiB5PSI2Ni43MiIgZm9udC1zaXplPSI0LjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNjMDM5MmIiIGZvbnQtd2VpZ2h0PSJib2xkIj4zPC90ZXh0PjxsaW5lIHgxPSIzNSIgeTE9IjEwNCIgeDI9IjE0NSIgeTI9IjEwNCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zNiAxMDRsLTEuMzIgMi4yTTM4LjUgMTA0bC0xLjMyIDIuMk00MSAxMDRsLTEuMzIgMi4yTTQzLjUgMTA0bC0xLjMyIDIuMk00NiAxMDRsLTEuMzIgMi4yTTQ4LjUgMTA0bC0xLjMyIDIuMk01MSAxMDRsLTEuMzIgMi4yTTUzLjUgMTA0bC0xLjMyIDIuMk01NiAxMDRsLTEuMzIgMi4yTTU4LjUgMTA0bC0xLjMyIDIuMk02MSAxMDRsLTEuMzIgMi4yTTYzLjUgMTA0bC0xLjMyIDIuMk02NiAxMDRsLTEuMzIgMi4yTTY4LjUgMTA0bC0xLjMyIDIuMk03MSAxMDRsLTEuMzIgMi4yTTczLjUgMTA0bC0xLjMyIDIuMk03NiAxMDRsLTEuMzIgMi4yTTc4LjUgMTA0bC0xLjMyIDIuMk04MSAxMDRsLTEuMzIgMi4yTTgzLjUgMTA0bC0xLjMyIDIuMk04NiAxMDRsLTEuMzIgMi4yTTg4LjUgMTA0bC0xLjMyIDIuMk05MSAxMDRsLTEuMzIgMi4yTTkzLjUgMTA0bC0xLjMyIDIuMk05NiAxMDRsLTEuMzIgMi4yTTk4LjUgMTA0bC0xLjMyIDIuMk0xMDEgMTA0bC0xLjMyIDIuMk0xMDMuNSAxMDRsLTEuMzIgMi4yTTEwNiAxMDRsLTEuMzIgMi4yTTEwOC41IDEwNGwtMS4zMiAyLjJNMTExIDEwNGwtMS4zMiAyLjJNMTEzLjUgMTA0bC0xLjMyIDIuMk0xMTYgMTA0bC0xLjMyIDIuMk0xMTguNSAxMDRsLTEuMzIgMi4yTTEyMSAxMDRsLTEuMzIgMi4yTTEyMy41IDEwNGwtMS4zMiAyLjJNMTI2IDEwNGwtMS4zMiAyLjJNMTI4LjUgMTA0bC0xLjMyIDIuMk0xMzEgMTA0bC0xLjMyIDIuMk0xMzMuNSAxMDRsLTEuMzIgMi4yTTEzNiAxMDRsLTEuMzIgMi4yTTEzOC41IDEwNGwtMS4zMiAyLjJNMTQxIDEwNGwtMS4zMiAyLjJNMTQzLjUgMTA0bC0xLjMyIDIuMiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuMyIvPjxjaXJjbGUgY3g9IjkwIiBjeT0iMTA0IiByPSIxLjEiIGZpbGw9ImJsYWNrIi8+PHRleHQgeD0iOTUiIHk9IjExMyIgZm9udC1zaXplPSI0LjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImJsYWNrIiBmb250LXdlaWdodD0iYm9sZCI+TTwvdGV4dD48dGV4dCB4PSIzNSIgeT0iMTE1IiBmb250LXNpemU9IjMuOCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSJibGFjayI+SGllciBzdGVodCBkZXIgU3BpZWdlbC48L3RleHQ+PC9zdmc+",
+       "ratio": 0.6556
+      }
+     ]
+    },
+    {
+     "anw": "Falte das Blatt an der Faltlinie und halte es gegen das Licht. Was fällt dir auf?",
+     "loesung": "Der Weg zum Spiegel und der Weg vom Spiegel weg liegen genau aufeinander.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe den Satz zu Ende: Je schräger das Licht auf den Spiegel trifft, …",
+     "loesung": "… desto schräger geht es wieder weg. Es geht im gleichen Winkel weg, in dem es ankommt.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Licht auf Umwegen: Sternaufgaben",
+   "s": {
+    "titel": "Licht auf Umwegen",
+    "klasse": "4",
+    "lin": "4",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgNTgiIHdpZHRoPSIxNDQwIiBoZWlnaHQ9IjQ2NCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj48cGF0aCBkPSJNNSAydjQwTTEwIDJ2NDBNMTUgMnY0ME0yMCAydjQwTTI1IDJ2NDBNMzAgMnY0ME0zNSAydjQwTTQwIDJ2NDBNNDUgMnY0ME01MCAydjQwTTU1IDJ2NDBNNSAyaDUwTTUgN2g1ME01IDEyaDUwTTUgMTdoNTBNNSAyMmg1ME01IDI3aDUwTTUgMzJoNTBNNSAzN2g1ME01IDQyaDUwIiBzdHJva2U9IiNjM2M5ZDEiIHN0cm9rZS13aWR0aD0iLjE4IiBmaWxsPSJub25lIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIpIHJvdGF0ZSg1Ni4zMDk5MzI0NzQwMjAyMTUpIiBmaWxsPSIjZThlYmVmIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii41Ij48cmVjdCB4PSItMTMiIHk9Ii0yLjYiIHdpZHRoPSI4IiBoZWlnaHQ9IjUuMiIgcng9IjEiLz48cGF0aCBkPSJNLTUgLTIuNkwwIC00LjVWNC41TC01IDIuNloiLz48L2c+PGxpbmUgeDE9IjEwIiB5MT0iMTIiIHgyPSIzMCIgeTI9IjQyIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIyMS44MywyOS43NSAxOS4wNCwyOCAyMS4yOSwyNi41IiBmaWxsPSJibGFjayIvPjxsaW5lIHgxPSIzMCIgeTE9IjQyIiB4Mj0iNTUiIHkyPSIzMiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iNDYuMzksMzUuNDQgNDQuMTEsMzcuODEgNDMuMTEsMzUuMyIgZmlsbD0iYmxhY2siLz48bGluZSB4MT0iOCIgeTE9IjQyIiB4Mj0iNTIiIHkyPSI0MiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik05IDQybC0xLjMyIDIuMk0xMS41IDQybC0xLjMyIDIuMk0xNCA0MmwtMS4zMiAyLjJNMTYuNSA0MmwtMS4zMiAyLjJNMTkgNDJsLTEuMzIgMi4yTTIxLjUgNDJsLTEuMzIgMi4yTTI0IDQybC0xLjMyIDIuMk0yNi41IDQybC0xLjMyIDIuMk0yOSA0MmwtMS4zMiAyLjJNMzEuNSA0MmwtMS4zMiAyLjJNMzQgNDJsLTEuMzIgMi4yTTM2LjUgNDJsLTEuMzIgMi4yTTM5IDQybC0xLjMyIDIuMk00MS41IDQybC0xLjMyIDIuMk00NCA0MmwtMS4zMiAyLjJNNDYuNSA0MmwtMS4zMiAyLjJNNDkgNDJsLTEuMzIgMi4yTTUxLjUgNDJsLTEuMzIgMi4yIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii4zIi8+PGNpcmNsZSBjeD0iMzAiIGN5PSI0MiIgcj0iMS4xIiBmaWxsPSJibGFjayIvPjx0ZXh0IHg9IjIzIiB5PSI1NC41IiBmb250LXNpemU9IjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImJsYWNrIiBmb250LXdlaWdodD0iYm9sZCI+QTwvdGV4dD48cmVjdCB4PSIzMCIgeT0iNDguNSIgd2lkdGg9IjciIGhlaWdodD0iNyIgZmlsbD0id2hpdGUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjUiLz48cGF0aCBkPSJNNjYgMnY0ME03MSAydjQwTTc2IDJ2NDBNODEgMnY0ME04NiAydjQwTTkxIDJ2NDBNOTYgMnY0ME0xMDEgMnY0ME0xMDYgMnY0ME0xMTEgMnY0ME0xMTYgMnY0ME02NiAyaDUwTTY2IDdoNTBNNjYgMTJoNTBNNjYgMTdoNTBNNjYgMjJoNTBNNjYgMjdoNTBNNjYgMzJoNTBNNjYgMzdoNTBNNjYgNDJoNTAiIHN0cm9rZT0iI2MzYzlkMSIgc3Ryb2tlLXdpZHRoPSIuMTgiIGZpbGw9Im5vbmUiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3MSAxMikgcm90YXRlKDU2LjMwOTkzMjQ3NDAyMDIxNSkiIGZpbGw9IiNlOGViZWYiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjUiPjxyZWN0IHg9Ii0xMyIgeT0iLTIuNiIgd2lkdGg9IjgiIGhlaWdodD0iNS4yIiByeD0iMSIvPjxwYXRoIGQ9Ik0tNSAtMi42TDAgLTQuNVY0LjVMLTUgMi42WiIvPjwvZz48bGluZSB4MT0iNzEiIHkxPSIxMiIgeDI9IjkxIiB5Mj0iNDIiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMC44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cG9seWdvbiBwb2ludHM9IjgyLjgzLDI5Ljc1IDgwLjA0LDI4IDgyLjI5LDI2LjUiIGZpbGw9ImJsYWNrIi8+PGxpbmUgeDE9IjkxIiB5MT0iNDIiIHgyPSIxMDEiIHkyPSI3IiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSI5Ny40MSwxOS41NiA5Ny44OSwyMi44MSA5NS4yOSwyMi4wNyIgZmlsbD0iYmxhY2siLz48bGluZSB4MT0iNjkiIHkxPSI0MiIgeDI9IjExMyIgeTI9IjQyIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTcwIDQybC0xLjMyIDIuMk03Mi41IDQybC0xLjMyIDIuMk03NSA0MmwtMS4zMiAyLjJNNzcuNSA0MmwtMS4zMiAyLjJNODAgNDJsLTEuMzIgMi4yTTgyLjUgNDJsLTEuMzIgMi4yTTg1IDQybC0xLjMyIDIuMk04Ny41IDQybC0xLjMyIDIuMk05MCA0MmwtMS4zMiAyLjJNOTIuNSA0MmwtMS4zMiAyLjJNOTUgNDJsLTEuMzIgMi4yTTk3LjUgNDJsLTEuMzIgMi4yTTEwMCA0MmwtMS4zMiAyLjJNMTAyLjUgNDJsLTEuMzIgMi4yTTEwNSA0MmwtMS4zMiAyLjJNMTA3LjUgNDJsLTEuMzIgMi4yTTExMCA0MmwtMS4zMiAyLjJNMTEyLjUgNDJsLTEuMzIgMi4yIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii4zIi8+PGNpcmNsZSBjeD0iOTEiIGN5PSI0MiIgcj0iMS4xIiBmaWxsPSJibGFjayIvPjx0ZXh0IHg9Ijg0IiB5PSI1NC41IiBmb250LXNpemU9IjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImJsYWNrIiBmb250LXdlaWdodD0iYm9sZCI+QjwvdGV4dD48cmVjdCB4PSI5MSIgeT0iNDguNSIgd2lkdGg9IjciIGhlaWdodD0iNyIgZmlsbD0id2hpdGUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjUiLz48cGF0aCBkPSJNMTI3IDJ2NDBNMTMyIDJ2NDBNMTM3IDJ2NDBNMTQyIDJ2NDBNMTQ3IDJ2NDBNMTUyIDJ2NDBNMTU3IDJ2NDBNMTYyIDJ2NDBNMTY3IDJ2NDBNMTcyIDJ2NDBNMTc3IDJ2NDBNMTI3IDJoNTBNMTI3IDdoNTBNMTI3IDEyaDUwTTEyNyAxN2g1ME0xMjcgMjJoNTBNMTI3IDI3aDUwTTEyNyAzMmg1ME0xMjcgMzdoNTBNMTI3IDQyaDUwIiBzdHJva2U9IiNjM2M5ZDEiIHN0cm9rZS13aWR0aD0iLjE4IiBmaWxsPSJub25lIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTMyIDEyKSByb3RhdGUoNTYuMzA5OTMyNDc0MDIwMjE1KSIgZmlsbD0iI2U4ZWJlZiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNSI+PHJlY3QgeD0iLTEzIiB5PSItMi42IiB3aWR0aD0iOCIgaGVpZ2h0PSI1LjIiIHJ4PSIxIi8+PHBhdGggZD0iTS01IC0yLjZMMCAtNC41VjQuNUwtNSAyLjZaIi8+PC9nPjxsaW5lIHgxPSIxMzIiIHkxPSIxMiIgeDI9IjE1MiIgeTI9IjQyIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxNDMuODMsMjkuNzUgMTQxLjA0LDI4IDE0My4yOSwyNi41IiBmaWxsPSJibGFjayIvPjxsaW5lIHgxPSIxNTIiIHkxPSI0MiIgeDI9IjE3MiIgeTI9IjEyIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxNjQuODMsMjIuNzUgMTY0LjI5LDI2IDE2Mi4wNCwyNC41IiBmaWxsPSJibGFjayIvPjxsaW5lIHgxPSIxMzAiIHkxPSI0MiIgeDI9IjE3NCIgeTI9IjQyIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTEzMSA0MmwtMS4zMiAyLjJNMTMzLjUgNDJsLTEuMzIgMi4yTTEzNiA0MmwtMS4zMiAyLjJNMTM4LjUgNDJsLTEuMzIgMi4yTTE0MSA0MmwtMS4zMiAyLjJNMTQzLjUgNDJsLTEuMzIgMi4yTTE0NiA0MmwtMS4zMiAyLjJNMTQ4LjUgNDJsLTEuMzIgMi4yTTE1MSA0MmwtMS4zMiAyLjJNMTUzLjUgNDJsLTEuMzIgMi4yTTE1NiA0MmwtMS4zMiAyLjJNMTU4LjUgNDJsLTEuMzIgMi4yTTE2MSA0MmwtMS4zMiAyLjJNMTYzLjUgNDJsLTEuMzIgMi4yTTE2NiA0MmwtMS4zMiAyLjJNMTY4LjUgNDJsLTEuMzIgMi4yTTE3MSA0MmwtMS4zMiAyLjJNMTczLjUgNDJsLTEuMzIgMi4yIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii4zIi8+PGNpcmNsZSBjeD0iMTUyIiBjeT0iNDIiIHI9IjEuMSIgZmlsbD0iYmxhY2siLz48dGV4dCB4PSIxNDUiIHk9IjU0LjUiIGZvbnQtc2l6ZT0iNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iYmxhY2siIGZvbnQtd2VpZ2h0PSJib2xkIj5DPC90ZXh0PjxyZWN0IHg9IjE1MiIgeT0iNDguNSIgd2lkdGg9IjciIGhlaWdodD0iNyIgZmlsbD0id2hpdGUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjUiLz48L3N2Zz4=",
+     "ratio": 0.3222,
+     "breite": 60,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 166,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgNTgiIHdpZHRoPSIxNDQwIiBoZWlnaHQ9IjQ2NCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj48cGF0aCBkPSJNNSAydjQwTTEwIDJ2NDBNMTUgMnY0ME0yMCAydjQwTTI1IDJ2NDBNMzAgMnY0ME0zNSAydjQwTTQwIDJ2NDBNNDUgMnY0ME01MCAydjQwTTU1IDJ2NDBNNSAyaDUwTTUgN2g1ME01IDEyaDUwTTUgMTdoNTBNNSAyMmg1ME01IDI3aDUwTTUgMzJoNTBNNSAzN2g1ME01IDQyaDUwIiBzdHJva2U9IiNjM2M5ZDEiIHN0cm9rZS13aWR0aD0iLjE4IiBmaWxsPSJub25lIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIpIHJvdGF0ZSg1Ni4zMDk5MzI0NzQwMjAyMTUpIiBmaWxsPSIjZThlYmVmIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii41Ij48cmVjdCB4PSItMTMiIHk9Ii0yLjYiIHdpZHRoPSI4IiBoZWlnaHQ9IjUuMiIgcng9IjEiLz48cGF0aCBkPSJNLTUgLTIuNkwwIC00LjVWNC41TC01IDIuNloiLz48L2c+PGxpbmUgeDE9IjEwIiB5MT0iMTIiIHgyPSIzMCIgeTI9IjQyIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIyMS44MywyOS43NSAxOS4wNCwyOCAyMS4yOSwyNi41IiBmaWxsPSJibGFjayIvPjxsaW5lIHgxPSIzMCIgeTE9IjQyIiB4Mj0iNTUiIHkyPSIzMiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iNDYuMzksMzUuNDQgNDQuMTEsMzcuODEgNDMuMTEsMzUuMyIgZmlsbD0iYmxhY2siLz48bGluZSB4MT0iOCIgeTE9IjQyIiB4Mj0iNTIiIHkyPSI0MiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik05IDQybC0xLjMyIDIuMk0xMS41IDQybC0xLjMyIDIuMk0xNCA0MmwtMS4zMiAyLjJNMTYuNSA0MmwtMS4zMiAyLjJNMTkgNDJsLTEuMzIgMi4yTTIxLjUgNDJsLTEuMzIgMi4yTTI0IDQybC0xLjMyIDIuMk0yNi41IDQybC0xLjMyIDIuMk0yOSA0MmwtMS4zMiAyLjJNMzEuNSA0MmwtMS4zMiAyLjJNMzQgNDJsLTEuMzIgMi4yTTM2LjUgNDJsLTEuMzIgMi4yTTM5IDQybC0xLjMyIDIuMk00MS41IDQybC0xLjMyIDIuMk00NCA0MmwtMS4zMiAyLjJNNDYuNSA0MmwtMS4zMiAyLjJNNDkgNDJsLTEuMzIgMi4yTTUxLjUgNDJsLTEuMzIgMi4yIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii4zIi8+PGNpcmNsZSBjeD0iMzAiIGN5PSI0MiIgcj0iMS4xIiBmaWxsPSJibGFjayIvPjx0ZXh0IHg9IjIzIiB5PSI1NC41IiBmb250LXNpemU9IjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImJsYWNrIiBmb250LXdlaWdodD0iYm9sZCI+QTwvdGV4dD48cmVjdCB4PSIzMCIgeT0iNDguNSIgd2lkdGg9IjciIGhlaWdodD0iNyIgZmlsbD0id2hpdGUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjUiLz48cGF0aCBkPSJNNjYgMnY0ME03MSAydjQwTTc2IDJ2NDBNODEgMnY0ME04NiAydjQwTTkxIDJ2NDBNOTYgMnY0ME0xMDEgMnY0ME0xMDYgMnY0ME0xMTEgMnY0ME0xMTYgMnY0ME02NiAyaDUwTTY2IDdoNTBNNjYgMTJoNTBNNjYgMTdoNTBNNjYgMjJoNTBNNjYgMjdoNTBNNjYgMzJoNTBNNjYgMzdoNTBNNjYgNDJoNTAiIHN0cm9rZT0iI2MzYzlkMSIgc3Ryb2tlLXdpZHRoPSIuMTgiIGZpbGw9Im5vbmUiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3MSAxMikgcm90YXRlKDU2LjMwOTkzMjQ3NDAyMDIxNSkiIGZpbGw9IiNlOGViZWYiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjUiPjxyZWN0IHg9Ii0xMyIgeT0iLTIuNiIgd2lkdGg9IjgiIGhlaWdodD0iNS4yIiByeD0iMSIvPjxwYXRoIGQ9Ik0tNSAtMi42TDAgLTQuNVY0LjVMLTUgMi42WiIvPjwvZz48bGluZSB4MT0iNzEiIHkxPSIxMiIgeDI9IjkxIiB5Mj0iNDIiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMC44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cG9seWdvbiBwb2ludHM9IjgyLjgzLDI5Ljc1IDgwLjA0LDI4IDgyLjI5LDI2LjUiIGZpbGw9ImJsYWNrIi8+PGxpbmUgeDE9IjkxIiB5MT0iNDIiIHgyPSIxMDEiIHkyPSI3IiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSI5Ny40MSwxOS41NiA5Ny44OSwyMi44MSA5NS4yOSwyMi4wNyIgZmlsbD0iYmxhY2siLz48bGluZSB4MT0iNjkiIHkxPSI0MiIgeDI9IjExMyIgeTI9IjQyIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTcwIDQybC0xLjMyIDIuMk03Mi41IDQybC0xLjMyIDIuMk03NSA0MmwtMS4zMiAyLjJNNzcuNSA0MmwtMS4zMiAyLjJNODAgNDJsLTEuMzIgMi4yTTgyLjUgNDJsLTEuMzIgMi4yTTg1IDQybC0xLjMyIDIuMk04Ny41IDQybC0xLjMyIDIuMk05MCA0MmwtMS4zMiAyLjJNOTIuNSA0MmwtMS4zMiAyLjJNOTUgNDJsLTEuMzIgMi4yTTk3LjUgNDJsLTEuMzIgMi4yTTEwMCA0MmwtMS4zMiAyLjJNMTAyLjUgNDJsLTEuMzIgMi4yTTEwNSA0MmwtMS4zMiAyLjJNMTA3LjUgNDJsLTEuMzIgMi4yTTExMCA0MmwtMS4zMiAyLjJNMTEyLjUgNDJsLTEuMzIgMi4yIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii4zIi8+PGNpcmNsZSBjeD0iOTEiIGN5PSI0MiIgcj0iMS4xIiBmaWxsPSJibGFjayIvPjx0ZXh0IHg9Ijg0IiB5PSI1NC41IiBmb250LXNpemU9IjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImJsYWNrIiBmb250LXdlaWdodD0iYm9sZCI+QjwvdGV4dD48cmVjdCB4PSI5MSIgeT0iNDguNSIgd2lkdGg9IjciIGhlaWdodD0iNyIgZmlsbD0id2hpdGUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjUiLz48cGF0aCBkPSJNMTI3IDJ2NDBNMTMyIDJ2NDBNMTM3IDJ2NDBNMTQyIDJ2NDBNMTQ3IDJ2NDBNMTUyIDJ2NDBNMTU3IDJ2NDBNMTYyIDJ2NDBNMTY3IDJ2NDBNMTcyIDJ2NDBNMTc3IDJ2NDBNMTI3IDJoNTBNMTI3IDdoNTBNMTI3IDEyaDUwTTEyNyAxN2g1ME0xMjcgMjJoNTBNMTI3IDI3aDUwTTEyNyAzMmg1ME0xMjcgMzdoNTBNMTI3IDQyaDUwIiBzdHJva2U9IiNjM2M5ZDEiIHN0cm9rZS13aWR0aD0iLjE4IiBmaWxsPSJub25lIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTMyIDEyKSByb3RhdGUoNTYuMzA5OTMyNDc0MDIwMjE1KSIgZmlsbD0iI2U4ZWJlZiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNSI+PHJlY3QgeD0iLTEzIiB5PSItMi42IiB3aWR0aD0iOCIgaGVpZ2h0PSI1LjIiIHJ4PSIxIi8+PHBhdGggZD0iTS01IC0yLjZMMCAtNC41VjQuNUwtNSAyLjZaIi8+PC9nPjxsaW5lIHgxPSIxMzIiIHkxPSIxMiIgeDI9IjE1MiIgeTI9IjQyIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxNDMuODMsMjkuNzUgMTQxLjA0LDI4IDE0My4yOSwyNi41IiBmaWxsPSJibGFjayIvPjxsaW5lIHgxPSIxNTIiIHkxPSI0MiIgeDI9IjE3MiIgeTI9IjEyIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxNjQuODMsMjIuNzUgMTY0LjI5LDI2IDE2Mi4wNCwyNC41IiBmaWxsPSJibGFjayIvPjxsaW5lIHgxPSIxMzAiIHkxPSI0MiIgeDI9IjE3NCIgeTI9IjQyIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTEzMSA0MmwtMS4zMiAyLjJNMTMzLjUgNDJsLTEuMzIgMi4yTTEzNiA0MmwtMS4zMiAyLjJNMTM4LjUgNDJsLTEuMzIgMi4yTTE0MSA0MmwtMS4zMiAyLjJNMTQzLjUgNDJsLTEuMzIgMi4yTTE0NiA0MmwtMS4zMiAyLjJNMTQ4LjUgNDJsLTEuMzIgMi4yTTE1MSA0MmwtMS4zMiAyLjJNMTUzLjUgNDJsLTEuMzIgMi4yTTE1NiA0MmwtMS4zMiAyLjJNMTU4LjUgNDJsLTEuMzIgMi4yTTE2MSA0MmwtMS4zMiAyLjJNMTYzLjUgNDJsLTEuMzIgMi4yTTE2NiA0MmwtMS4zMiAyLjJNMTY4LjUgNDJsLTEuMzIgMi4yTTE3MSA0MmwtMS4zMiAyLjJNMTczLjUgNDJsLTEuMzIgMi4yIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii4zIi8+PGNpcmNsZSBjeD0iMTUyIiBjeT0iNDIiIHI9IjEuMSIgZmlsbD0iYmxhY2siLz48dGV4dCB4PSIxNDUiIHk9IjU0LjUiIGZvbnQtc2l6ZT0iNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iYmxhY2siIGZvbnQtd2VpZ2h0PSJib2xkIj5DPC90ZXh0PjxyZWN0IHg9IjE1MiIgeT0iNDguNSIgd2lkdGg9IjciIGhlaWdodD0iNyIgZmlsbD0id2hpdGUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjUiLz48bGluZSB4MT0iMTUzIiB5MT0iNDkuNSIgeDI9IjE1OCIgeTI9IjU0LjUiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMTU4IiB5MT0iNDkuNSIgeDI9IjE1MyIgeTI9IjU0LjUiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=",
+       "ratio": 0.3222
+      }
+     ],
+     "anw": "Nur bei einem Bild stimmt der Weg des Lichts. Kreuze an.",
+     "niveau": 1
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgODgiIHdpZHRoPSIxNDQwIiBoZWlnaHQ9IjcwNCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj48cGF0aCBkPSJNNCA2djgwTTkgNnY4ME0xNCA2djgwTTE5IDZ2ODBNMjQgNnY4ME0yOSA2djgwTTM0IDZ2ODBNMzkgNnY4ME00NCA2djgwTTQ5IDZ2ODBNNTQgNnY4ME01OSA2djgwTTY0IDZ2ODBNNjkgNnY4ME03NCA2djgwTTc5IDZ2ODBNODQgNnY4ME00IDZoODBNNCAxMWg4ME00IDE2aDgwTTQgMjFoODBNNCAyNmg4ME00IDMxaDgwTTQgMzZoODBNNCA0MWg4ME00IDQ2aDgwTTQgNTFoODBNNCA1Nmg4ME00IDYxaDgwTTQgNjZoODBNNCA3MWg4ME00IDc2aDgwTTQgODFoODBNNCA4Nmg4MCIgc3Ryb2tlPSIjYzNjOWQxIiBzdHJva2Utd2lkdGg9Ii4xOCIgZmlsbD0ibm9uZSIvPjx0ZXh0IHg9IjQiIHk9IjQiIGZvbnQtc2l6ZT0iNC42IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9ImJsYWNrIiBmb250LXdlaWdodD0iYm9sZCI+YSk8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOSAzNikgcm90YXRlKDYzLjQzNDk0ODgyMjkyMjAxKSIgZmlsbD0iI2U4ZWJlZiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNSI+PHJlY3QgeD0iLTEzIiB5PSItMi42IiB3aWR0aD0iOCIgaGVpZ2h0PSI1LjIiIHJ4PSIxIi8+PHBhdGggZD0iTS01IC0yLjZMMCAtNC41VjQuNUwtNSAyLjZaIi8+PC9nPjxsaW5lIHgxPSI5IiB5MT0iMzYiIHgyPSIyOSIgeTI9Ijc2IiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIyMC42Nyw1OS4zNCAxOC4xMiw1Ny4yNiAyMC41NCw1Ni4wNSIgZmlsbD0iYmxhY2siLz48bGluZSB4MT0iOSIgeTE9Ijc2IiB4Mj0iNjQiIHkyPSI3NiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMCA3NmwtMS4zMiAyLjJNMTIuNSA3NmwtMS4zMiAyLjJNMTUgNzZsLTEuMzIgMi4yTTE3LjUgNzZsLTEuMzIgMi4yTTIwIDc2bC0xLjMyIDIuMk0yMi41IDc2bC0xLjMyIDIuMk0yNSA3NmwtMS4zMiAyLjJNMjcuNSA3NmwtMS4zMiAyLjJNMzAgNzZsLTEuMzIgMi4yTTMyLjUgNzZsLTEuMzIgMi4yTTM1IDc2bC0xLjMyIDIuMk0zNy41IDc2bC0xLjMyIDIuMk00MCA3NmwtMS4zMiAyLjJNNDIuNSA3NmwtMS4zMiAyLjJNNDUgNzZsLTEuMzIgMi4yTTQ3LjUgNzZsLTEuMzIgMi4yTTUwIDc2bC0xLjMyIDIuMk01Mi41IDc2bC0xLjMyIDIuMk01NSA3NmwtMS4zMiAyLjJNNTcuNSA3NmwtMS4zMiAyLjJNNjAgNzZsLTEuMzIgMi4yTTYyLjUgNzZsLTEuMzIgMi4yIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii4zIi8+PGNpcmNsZSBjeD0iMjkiIGN5PSI3NiIgcj0iMS4xIiBmaWxsPSJibGFjayIvPjx0ZXh0IHg9IjI5IiB5PSI4Mi41IiBmb250LXNpemU9IjQuNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iYmxhY2siIGZvbnQtd2VpZ2h0PSJib2xkIj5NPC90ZXh0PjxwYXRoIGQ9Ik0zOSAyMCBDMzAgMTQgMzYgOCAzOSAxMy41IEM0MiA4IDQ4IDE0IDM5IDIwWiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNiIvPjxwYXRoIGQ9Ik03NSAxMS41IEE0LjggNC44IDAgMSAwIDc4LjIgMTguOCBBNCA0IDAgMCAxIDc1IDExLjVaIiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii42Ii8+PHBvbHlnb24gcG9pbnRzPSI1OSwxMSA2MC4zMiwxNC4xOCA2My43NiwxNC40NSA2MS4xNCwxNi43IDYxLjk0LDIwLjA1IDU5LDE4LjI1IDU2LjA2LDIwLjA1IDU2Ljg2LDE2LjcgNTQuMjQsMTQuNDUgNTcuNjgsMTQuMTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNOTcgNnY4ME0xMDIgNnY4ME0xMDcgNnY4ME0xMTIgNnY4ME0xMTcgNnY4ME0xMjIgNnY4ME0xMjcgNnY4ME0xMzIgNnY4ME0xMzcgNnY4ME0xNDIgNnY4ME0xNDcgNnY4ME0xNTIgNnY4ME0xNTcgNnY4ME0xNjIgNnY4ME0xNjcgNnY4ME0xNzIgNnY4ME0xNzcgNnY4ME05NyA2aDgwTTk3IDExaDgwTTk3IDE2aDgwTTk3IDIxaDgwTTk3IDI2aDgwTTk3IDMxaDgwTTk3IDM2aDgwTTk3IDQxaDgwTTk3IDQ2aDgwTTk3IDUxaDgwTTk3IDU2aDgwTTk3IDYxaDgwTTk3IDY2aDgwTTk3IDcxaDgwTTk3IDc2aDgwTTk3IDgxaDgwTTk3IDg2aDgwIiBzdHJva2U9IiNjM2M5ZDEiIHN0cm9rZS13aWR0aD0iLjE4IiBmaWxsPSJub25lIi8+PHRleHQgeD0iOTciIHk9IjQiIGZvbnQtc2l6ZT0iNC42IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9ImJsYWNrIiBmb250LXdlaWdodD0iYm9sZCI+Yik8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTA3IDE2KSByb3RhdGUoMzMuNjkwMDY3NTI1OTc5Nzg1KSIgZmlsbD0iI2U4ZWJlZiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNSI+PHJlY3QgeD0iLTEzIiB5PSItMi42IiB3aWR0aD0iOCIgaGVpZ2h0PSI1LjIiIHJ4PSIxIi8+PHBhdGggZD0iTS01IC0yLjZMMCAtNC41VjQuNUwtNSAyLjZaIi8+PC9nPjxsaW5lIHgxPSIxMDciIHkxPSIxNiIgeDI9IjE2NyIgeTI9IjU2IiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxNDEuMjUsMzguODMgMTM4LDM4LjI5IDEzOS41LDM2LjA0IiBmaWxsPSJibGFjayIvPjxsaW5lIHgxPSIxNjciIHkxPSIzMSIgeDI9IjE2NyIgeTI9IjgxIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE2NyAzMmwyLjIgLTEuMzJNMTY3IDM0LjVsMi4yIC0xLjMyTTE2NyAzN2wyLjIgLTEuMzJNMTY3IDM5LjVsMi4yIC0xLjMyTTE2NyA0MmwyLjIgLTEuMzJNMTY3IDQ0LjVsMi4yIC0xLjMyTTE2NyA0N2wyLjIgLTEuMzJNMTY3IDQ5LjVsMi4yIC0xLjMyTTE2NyA1MmwyLjIgLTEuMzJNMTY3IDU0LjVsMi4yIC0xLjMyTTE2NyA1N2wyLjIgLTEuMzJNMTY3IDU5LjVsMi4yIC0xLjMyTTE2NyA2MmwyLjIgLTEuMzJNMTY3IDY0LjVsMi4yIC0xLjMyTTE2NyA2N2wyLjIgLTEuMzJNMTY3IDY5LjVsMi4yIC0xLjMyTTE2NyA3MmwyLjIgLTEuMzJNMTY3IDc0LjVsMi4yIC0xLjMyTTE2NyA3N2wyLjIgLTEuMzJNMTY3IDc5LjVsMi4yIC0xLjMyIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii4zIi8+PGNpcmNsZSBjeD0iMTY3IiBjeT0iNTYiIHI9IjEuMSIgZmlsbD0iYmxhY2siLz48dGV4dCB4PSIxNzIuNSIgeT0iNTcuNSIgZm9udC1zaXplPSI0LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImJsYWNrIiBmb250LXdlaWdodD0iYm9sZCI+TTwvdGV4dD48cG9seWdvbiBwb2ludHM9IjExMiw3NiAxMTMuMzIsNzkuMTggMTE2Ljc2LDc5LjQ1IDExNC4xNCw4MS43IDExNC45NCw4NS4wNSAxMTIsODMuMjUgMTA5LjA2LDg1LjA1IDEwOS44Niw4MS43IDEwNy4yNCw3OS40NSAxMTAuNjgsNzkuMTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTI5LjUgODUgQzEyMC41IDc5IDEyNi41IDczIDEyOS41IDc4LjUgQzEzMi41IDczIDEzOC41IDc5IDEyOS41IDg1WiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNiIvPjxwYXRoIGQ9Ik0xNTMgNzYuNSBBNC44IDQuOCAwIDEgMCAxNTYuMiA4My44IEE0IDQgMCAwIDEgMTUzIDc2LjVaIiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii42Ii8+PC9zdmc+",
+     "ratio": 0.4889,
+     "breite": 60,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 166,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgODgiIHdpZHRoPSIxNDQwIiBoZWlnaHQ9IjcwNCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj48cGF0aCBkPSJNNCA2djgwTTkgNnY4ME0xNCA2djgwTTE5IDZ2ODBNMjQgNnY4ME0yOSA2djgwTTM0IDZ2ODBNMzkgNnY4ME00NCA2djgwTTQ5IDZ2ODBNNTQgNnY4ME01OSA2djgwTTY0IDZ2ODBNNjkgNnY4ME03NCA2djgwTTc5IDZ2ODBNODQgNnY4ME00IDZoODBNNCAxMWg4ME00IDE2aDgwTTQgMjFoODBNNCAyNmg4ME00IDMxaDgwTTQgMzZoODBNNCA0MWg4ME00IDQ2aDgwTTQgNTFoODBNNCA1Nmg4ME00IDYxaDgwTTQgNjZoODBNNCA3MWg4ME00IDc2aDgwTTQgODFoODBNNCA4Nmg4MCIgc3Ryb2tlPSIjYzNjOWQxIiBzdHJva2Utd2lkdGg9Ii4xOCIgZmlsbD0ibm9uZSIvPjx0ZXh0IHg9IjQiIHk9IjQiIGZvbnQtc2l6ZT0iNC42IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9ImJsYWNrIiBmb250LXdlaWdodD0iYm9sZCI+YSk8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOSAzNikgcm90YXRlKDYzLjQzNDk0ODgyMjkyMjAxKSIgZmlsbD0iI2U4ZWJlZiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNSI+PHJlY3QgeD0iLTEzIiB5PSItMi42IiB3aWR0aD0iOCIgaGVpZ2h0PSI1LjIiIHJ4PSIxIi8+PHBhdGggZD0iTS01IC0yLjZMMCAtNC41VjQuNUwtNSAyLjZaIi8+PC9nPjxsaW5lIHgxPSI5IiB5MT0iMzYiIHgyPSIyOSIgeTI9Ijc2IiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIyMC42Nyw1OS4zNCAxOC4xMiw1Ny4yNiAyMC41NCw1Ni4wNSIgZmlsbD0iYmxhY2siLz48bGluZSB4MT0iOSIgeTE9Ijc2IiB4Mj0iNjQiIHkyPSI3NiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMCA3NmwtMS4zMiAyLjJNMTIuNSA3NmwtMS4zMiAyLjJNMTUgNzZsLTEuMzIgMi4yTTE3LjUgNzZsLTEuMzIgMi4yTTIwIDc2bC0xLjMyIDIuMk0yMi41IDc2bC0xLjMyIDIuMk0yNSA3NmwtMS4zMiAyLjJNMjcuNSA3NmwtMS4zMiAyLjJNMzAgNzZsLTEuMzIgMi4yTTMyLjUgNzZsLTEuMzIgMi4yTTM1IDc2bC0xLjMyIDIuMk0zNy41IDc2bC0xLjMyIDIuMk00MCA3NmwtMS4zMiAyLjJNNDIuNSA3NmwtMS4zMiAyLjJNNDUgNzZsLTEuMzIgMi4yTTQ3LjUgNzZsLTEuMzIgMi4yTTUwIDc2bC0xLjMyIDIuMk01Mi41IDc2bC0xLjMyIDIuMk01NSA3NmwtMS4zMiAyLjJNNTcuNSA3NmwtMS4zMiAyLjJNNjAgNzZsLTEuMzIgMi4yTTYyLjUgNzZsLTEuMzIgMi4yIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii4zIi8+PGNpcmNsZSBjeD0iMjkiIGN5PSI3NiIgcj0iMS4xIiBmaWxsPSJibGFjayIvPjx0ZXh0IHg9IjI5IiB5PSI4Mi41IiBmb250LXNpemU9IjQuNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iYmxhY2siIGZvbnQtd2VpZ2h0PSJib2xkIj5NPC90ZXh0PjxwYXRoIGQ9Ik0zOSAyMCBDMzAgMTQgMzYgOCAzOSAxMy41IEM0MiA4IDQ4IDE0IDM5IDIwWiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNiIvPjxwYXRoIGQ9Ik03NSAxMS41IEE0LjggNC44IDAgMSAwIDc4LjIgMTguOCBBNCA0IDAgMCAxIDc1IDExLjVaIiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii42Ii8+PHBvbHlnb24gcG9pbnRzPSI1OSwxMSA2MC4zMiwxNC4xOCA2My43NiwxNC40NSA2MS4xNCwxNi43IDYxLjk0LDIwLjA1IDU5LDE4LjI1IDU2LjA2LDIwLjA1IDU2Ljg2LDE2LjcgNTQuMjQsMTQuNDUgNTcuNjgsMTQuMTgiIGZpbGw9IiNmZmQzNGQiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48bGluZSB4MT0iMjkiIHkxPSI3NiIgeDI9IjU5IiB5Mj0iMTYiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iNDQuNjcsNDQuNjYgNDQuNTQsNDcuOTUgNDIuMTIsNDYuNzQiIGZpbGw9IiNjMDM5MmIiLz48cGF0aCBkPSJNOTcgNnY4ME0xMDIgNnY4ME0xMDcgNnY4ME0xMTIgNnY4ME0xMTcgNnY4ME0xMjIgNnY4ME0xMjcgNnY4ME0xMzIgNnY4ME0xMzcgNnY4ME0xNDIgNnY4ME0xNDcgNnY4ME0xNTIgNnY4ME0xNTcgNnY4ME0xNjIgNnY4ME0xNjcgNnY4ME0xNzIgNnY4ME0xNzcgNnY4ME05NyA2aDgwTTk3IDExaDgwTTk3IDE2aDgwTTk3IDIxaDgwTTk3IDI2aDgwTTk3IDMxaDgwTTk3IDM2aDgwTTk3IDQxaDgwTTk3IDQ2aDgwTTk3IDUxaDgwTTk3IDU2aDgwTTk3IDYxaDgwTTk3IDY2aDgwTTk3IDcxaDgwTTk3IDc2aDgwTTk3IDgxaDgwTTk3IDg2aDgwIiBzdHJva2U9IiNjM2M5ZDEiIHN0cm9rZS13aWR0aD0iLjE4IiBmaWxsPSJub25lIi8+PHRleHQgeD0iOTciIHk9IjQiIGZvbnQtc2l6ZT0iNC42IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9ImJsYWNrIiBmb250LXdlaWdodD0iYm9sZCI+Yik8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTA3IDE2KSByb3RhdGUoMzMuNjkwMDY3NTI1OTc5Nzg1KSIgZmlsbD0iI2U4ZWJlZiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNSI+PHJlY3QgeD0iLTEzIiB5PSItMi42IiB3aWR0aD0iOCIgaGVpZ2h0PSI1LjIiIHJ4PSIxIi8+PHBhdGggZD0iTS01IC0yLjZMMCAtNC41VjQuNUwtNSAyLjZaIi8+PC9nPjxsaW5lIHgxPSIxMDciIHkxPSIxNiIgeDI9IjE2NyIgeTI9IjU2IiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxNDEuMjUsMzguODMgMTM4LDM4LjI5IDEzOS41LDM2LjA0IiBmaWxsPSJibGFjayIvPjxsaW5lIHgxPSIxNjciIHkxPSIzMSIgeDI9IjE2NyIgeTI9IjgxIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE2NyAzMmwyLjIgLTEuMzJNMTY3IDM0LjVsMi4yIC0xLjMyTTE2NyAzN2wyLjIgLTEuMzJNMTY3IDM5LjVsMi4yIC0xLjMyTTE2NyA0MmwyLjIgLTEuMzJNMTY3IDQ0LjVsMi4yIC0xLjMyTTE2NyA0N2wyLjIgLTEuMzJNMTY3IDQ5LjVsMi4yIC0xLjMyTTE2NyA1MmwyLjIgLTEuMzJNMTY3IDU0LjVsMi4yIC0xLjMyTTE2NyA1N2wyLjIgLTEuMzJNMTY3IDU5LjVsMi4yIC0xLjMyTTE2NyA2MmwyLjIgLTEuMzJNMTY3IDY0LjVsMi4yIC0xLjMyTTE2NyA2N2wyLjIgLTEuMzJNMTY3IDY5LjVsMi4yIC0xLjMyTTE2NyA3MmwyLjIgLTEuMzJNMTY3IDc0LjVsMi4yIC0xLjMyTTE2NyA3N2wyLjIgLTEuMzJNMTY3IDc5LjVsMi4yIC0xLjMyIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii4zIi8+PGNpcmNsZSBjeD0iMTY3IiBjeT0iNTYiIHI9IjEuMSIgZmlsbD0iYmxhY2siLz48dGV4dCB4PSIxNzIuNSIgeT0iNTcuNSIgZm9udC1zaXplPSI0LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImJsYWNrIiBmb250LXdlaWdodD0iYm9sZCI+TTwvdGV4dD48cG9seWdvbiBwb2ludHM9IjExMiw3NiAxMTMuMzIsNzkuMTggMTE2Ljc2LDc5LjQ1IDExNC4xNCw4MS43IDExNC45NCw4NS4wNSAxMTIsODMuMjUgMTA5LjA2LDg1LjA1IDEwOS44Niw4MS43IDEwNy4yNCw3OS40NSAxMTAuNjgsNzkuMTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTI5LjUgODUgQzEyMC41IDc5IDEyNi41IDczIDEyOS41IDc4LjUgQzEzMi41IDczIDEzOC41IDc5IDEyOS41IDg1WiIgZmlsbD0iI2ZmZDM0ZCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNiIvPjxwYXRoIGQ9Ik0xNTMgNzYuNSBBNC44IDQuOCAwIDEgMCAxNTYuMiA4My44IEE0IDQgMCAwIDEgMTUzIDc2LjVaIiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii42Ii8+PGxpbmUgeDE9IjE2NyIgeTE9IjU2IiB4Mj0iMTI5LjUiIHkyPSI4MSIgc3Ryb2tlPSIjYzAzOTJiIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxNDcsNjkuMzMgMTQ4Ljc1LDY2LjU0IDE1MC4yNSw2OC43OSIgZmlsbD0iI2MwMzkyYiIvPjwvc3ZnPg==",
+       "ratio": 0.4889
+      }
+     ],
+     "anw": "Setze den Lichtweg mit Lineal fort. Zähle dabei Kästchen. Male das Zeichen an, das hell wird.",
+     "niveau": 2
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgNTUiIHdpZHRoPSIxNDQwIiBoZWlnaHQ9IjQ0MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj48cGF0aCBkPSJNNCA4djQ1TTkgOHY0NU0xNCA4djQ1TTE5IDh2NDVNMjQgOHY0NU0yOSA4djQ1TTM0IDh2NDVNMzkgOHY0NU00NCA4djQ1TTQ5IDh2NDVNNTQgOHY0NU01OSA4djQ1TTY0IDh2NDVNNjkgOHY0NU03NCA4djQ1TTc5IDh2NDVNODQgOHY0NU00IDhoODBNNCAxM2g4ME00IDE4aDgwTTQgMjNoODBNNCAyOGg4ME00IDMzaDgwTTQgMzhoODBNNCA0M2g4ME00IDQ4aDgwTTQgNTNoODAiIHN0cm9rZT0iI2MzYzlkMSIgc3Ryb2tlLXdpZHRoPSIuMTgiIGZpbGw9Im5vbmUiLz48dGV4dCB4PSI0IiB5PSI0IiBmb250LXNpemU9IjQuNiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSJibGFjayIgZm9udC13ZWlnaHQ9ImJvbGQiPmMpPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0IDE4KSByb3RhdGUoMC4wKSIgZmlsbD0iI2U4ZWJlZiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNSI+PHJlY3QgeD0iLTEzIiB5PSItMi42IiB3aWR0aD0iOCIgaGVpZ2h0PSI1LjIiIHJ4PSIxIi8+PHBhdGggZD0iTS01IC0yLjZMMCAtNC41VjQuNUwtNSAyLjZaIi8+PC9nPjxsaW5lIHgxPSIxNCIgeTE9IjE4IiB4Mj0iNjQiIHkyPSIxOCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iNDMsMTggNDAsMTkuMzUgNDAsMTYuNjUiIGZpbGw9ImJsYWNrIi8+PGxpbmUgeDE9IjY0IiB5MT0iMTgiIHgyPSI2NCIgeTI9IjQzIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtZGFzaGFycmF5PSIyLjUgMiIvPjxwb2x5Z29uIHBvaW50cz0iNjQsMzMuMjUgNjIuNjUsMzAuMjUgNjUuMzUsMzAuMjUiIGZpbGw9ImJsYWNrIi8+PHBvbHlnb24gcG9pbnRzPSI2NCw0My41IDY1LjE5LDQ2LjM2IDY4LjI4LDQ2LjYxIDY1LjkzLDQ4LjYzIDY2LjY1LDUxLjY0IDY0LDUwLjAyIDYxLjM1LDUxLjY0IDYyLjA3LDQ4LjYzIDU5LjcyLDQ2LjYxIDYyLjgxLDQ2LjM2IiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii42IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNjQiIGN5PSIxOCIgcj0iMS4xIiBmaWxsPSJibGFjayIvPjxwYXRoIGQ9Ik05NyA4djQ1TTEwMiA4djQ1TTEwNyA4djQ1TTExMiA4djQ1TTExNyA4djQ1TTEyMiA4djQ1TTEyNyA4djQ1TTEzMiA4djQ1TTEzNyA4djQ1TTE0MiA4djQ1TTE0NyA4djQ1TTE1MiA4djQ1TTE1NyA4djQ1TTE2MiA4djQ1TTE2NyA4djQ1TTE3MiA4djQ1TTE3NyA4djQ1TTk3IDhoODBNOTcgMTNoODBNOTcgMThoODBNOTcgMjNoODBNOTcgMjhoODBNOTcgMzNoODBNOTcgMzhoODBNOTcgNDNoODBNOTcgNDhoODBNOTcgNTNoODAiIHN0cm9rZT0iI2MzYzlkMSIgc3Ryb2tlLXdpZHRoPSIuMTgiIGZpbGw9Im5vbmUiLz48dGV4dCB4PSI5NyIgeT0iNCIgZm9udC1zaXplPSI0LjYiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iYmxhY2siIGZvbnQtd2VpZ2h0PSJib2xkIj5kKTwvdGV4dD48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTcgMTgpIHJvdGF0ZSg5MC4wKSIgZmlsbD0iI2U4ZWJlZiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNSI+PHJlY3QgeD0iLTEzIiB5PSItMi42IiB3aWR0aD0iOCIgaGVpZ2h0PSI1LjIiIHJ4PSIxIi8+PHBhdGggZD0iTS01IC0yLjZMMCAtNC41VjQuNUwtNSAyLjZaIi8+PC9nPjxsaW5lIHgxPSIxNTciIHkxPSIxOCIgeDI9IjE1NyIgeTI9IjM4IiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxNTcsMzAuNSAxNTUuNjUsMjcuNSAxNTguMzUsMjcuNSIgZmlsbD0iYmxhY2siLz48bGluZSB4MT0iMTU3IiB5MT0iMzgiIHgyPSIxMTIiIHkyPSIzOCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMi41IDIiLz48cG9seWdvbiBwb2ludHM9IjEzMC43NSwzOCAxMzMuNzUsMzYuNjUgMTMzLjc1LDM5LjM1IiBmaWxsPSJibGFjayIvPjxwb2x5Z29uIHBvaW50cz0iMTA3LDMzLjUgMTA4LjE5LDM2LjM2IDExMS4yOCwzNi42MSAxMDguOTMsMzguNjMgMTA5LjY1LDQxLjY0IDEwNyw0MC4wMiAxMDQuMzUsNDEuNjQgMTA1LjA3LDM4LjYzIDEwMi43MiwzNi42MSAxMDUuODEsMzYuMzYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIxNTciIGN5PSIzOCIgcj0iMS4xIiBmaWxsPSJibGFjayIvPjwvc3ZnPg==",
+     "ratio": 0.3056,
+     "breite": 60,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 166,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgNTUiIHdpZHRoPSIxNDQwIiBoZWlnaHQ9IjQ0MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj48cGF0aCBkPSJNNCA4djQ1TTkgOHY0NU0xNCA4djQ1TTE5IDh2NDVNMjQgOHY0NU0yOSA4djQ1TTM0IDh2NDVNMzkgOHY0NU00NCA4djQ1TTQ5IDh2NDVNNTQgOHY0NU01OSA4djQ1TTY0IDh2NDVNNjkgOHY0NU03NCA4djQ1TTc5IDh2NDVNODQgOHY0NU00IDhoODBNNCAxM2g4ME00IDE4aDgwTTQgMjNoODBNNCAyOGg4ME00IDMzaDgwTTQgMzhoODBNNCA0M2g4ME00IDQ4aDgwTTQgNTNoODAiIHN0cm9rZT0iI2MzYzlkMSIgc3Ryb2tlLXdpZHRoPSIuMTgiIGZpbGw9Im5vbmUiLz48dGV4dCB4PSI0IiB5PSI0IiBmb250LXNpemU9IjQuNiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSJibGFjayIgZm9udC13ZWlnaHQ9ImJvbGQiPmMpPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0IDE4KSByb3RhdGUoMC4wKSIgZmlsbD0iI2U4ZWJlZiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNSI+PHJlY3QgeD0iLTEzIiB5PSItMi42IiB3aWR0aD0iOCIgaGVpZ2h0PSI1LjIiIHJ4PSIxIi8+PHBhdGggZD0iTS01IC0yLjZMMCAtNC41VjQuNUwtNSAyLjZaIi8+PC9nPjxsaW5lIHgxPSIxNCIgeTE9IjE4IiB4Mj0iNjQiIHkyPSIxOCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iNDMsMTggNDAsMTkuMzUgNDAsMTYuNjUiIGZpbGw9ImJsYWNrIi8+PGxpbmUgeDE9IjY0IiB5MT0iMTgiIHgyPSI2NCIgeTI9IjQzIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtZGFzaGFycmF5PSIyLjUgMiIvPjxwb2x5Z29uIHBvaW50cz0iNjQsMzMuMjUgNjIuNjUsMzAuMjUgNjUuMzUsMzAuMjUiIGZpbGw9ImJsYWNrIi8+PHBvbHlnb24gcG9pbnRzPSI2NCw0My41IDY1LjE5LDQ2LjM2IDY4LjI4LDQ2LjYxIDY1LjkzLDQ4LjYzIDY2LjY1LDUxLjY0IDY0LDUwLjAyIDYxLjM1LDUxLjY0IDYyLjA3LDQ4LjYzIDU5LjcyLDQ2LjYxIDYyLjgxLDQ2LjM2IiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii42IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNjQiIGN5PSIxOCIgcj0iMS4xIiBmaWxsPSJibGFjayIvPjxsaW5lIHgxPSI2OS42NiIgeTE9IjIzLjY2IiB4Mj0iNTguMzQiIHkyPSIxMi4zNCIgc3Ryb2tlPSIjYzAzOTJiIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTY4Ljk1IDIyLjk1bDIuNDkgLTAuNjJNNjcuMTggMjEuMThsMi40OSAtMC42Mk02NS40MSAxOS40MWwyLjQ5IC0wLjYyTTYzLjY1IDE3LjY1bDIuNDkgLTAuNjJNNjEuODggMTUuODhsMi40OSAtMC42Mk02MC4xMSAxNC4xMWwyLjQ5IC0wLjYyTTU4LjM0IDEyLjM0bDIuNDkgLTAuNjIiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIuMyIvPjxwYXRoIGQ9Ik05NyA4djQ1TTEwMiA4djQ1TTEwNyA4djQ1TTExMiA4djQ1TTExNyA4djQ1TTEyMiA4djQ1TTEyNyA4djQ1TTEzMiA4djQ1TTEzNyA4djQ1TTE0MiA4djQ1TTE0NyA4djQ1TTE1MiA4djQ1TTE1NyA4djQ1TTE2MiA4djQ1TTE2NyA4djQ1TTE3MiA4djQ1TTE3NyA4djQ1TTk3IDhoODBNOTcgMTNoODBNOTcgMThoODBNOTcgMjNoODBNOTcgMjhoODBNOTcgMzNoODBNOTcgMzhoODBNOTcgNDNoODBNOTcgNDhoODBNOTcgNTNoODAiIHN0cm9rZT0iI2MzYzlkMSIgc3Ryb2tlLXdpZHRoPSIuMTgiIGZpbGw9Im5vbmUiLz48dGV4dCB4PSI5NyIgeT0iNCIgZm9udC1zaXplPSI0LjYiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iYmxhY2siIGZvbnQtd2VpZ2h0PSJib2xkIj5kKTwvdGV4dD48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTcgMTgpIHJvdGF0ZSg5MC4wKSIgZmlsbD0iI2U4ZWJlZiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNSI+PHJlY3QgeD0iLTEzIiB5PSItMi42IiB3aWR0aD0iOCIgaGVpZ2h0PSI1LjIiIHJ4PSIxIi8+PHBhdGggZD0iTS01IC0yLjZMMCAtNC41VjQuNUwtNSAyLjZaIi8+PC9nPjxsaW5lIHgxPSIxNTciIHkxPSIxOCIgeDI9IjE1NyIgeTI9IjM4IiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxNTcsMzAuNSAxNTUuNjUsMjcuNSAxNTguMzUsMjcuNSIgZmlsbD0iYmxhY2siLz48bGluZSB4MT0iMTU3IiB5MT0iMzgiIHgyPSIxMTIiIHkyPSIzOCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMi41IDIiLz48cG9seWdvbiBwb2ludHM9IjEzMC43NSwzOCAxMzMuNzUsMzYuNjUgMTMzLjc1LDM5LjM1IiBmaWxsPSJibGFjayIvPjxwb2x5Z29uIHBvaW50cz0iMTA3LDMzLjUgMTA4LjE5LDM2LjM2IDExMS4yOCwzNi42MSAxMDguOTMsMzguNjMgMTA5LjY1LDQxLjY0IDEwNyw0MC4wMiAxMDQuMzUsNDEuNjQgMTA1LjA3LDM4LjYzIDEwMi43MiwzNi42MSAxMDUuODEsMzYuMzYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIxNTciIGN5PSIzOCIgcj0iMS4xIiBmaWxsPSJibGFjayIvPjxsaW5lIHgxPSIxNTEuMzQiIHkxPSI0My42NiIgeDI9IjE2Mi42NiIgeTI9IjMyLjM0IiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTUyLjA1IDQyLjk1bDAuNjIgMi40OU0xNTMuODIgNDEuMThsMC42MiAyLjQ5TTE1NS41OSAzOS40MWwwLjYyIDIuNDlNMTU3LjM1IDM3LjY1bDAuNjIgMi40OU0xNTkuMTIgMzUuODhsMC42MiAyLjQ5TTE2MC44OSAzNC4xMWwwLjYyIDIuNDkiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIuMyIvPjwvc3ZnPg==",
+       "ratio": 0.3056
+      }
+     ],
+     "anw": "Zeichne den Spiegel am Punkt ein, damit das Licht dem gestrichelten Weg folgt.",
+     "niveau": 2
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMTQyIiB3aWR0aD0iMTQ0MCIgaGVpZ2h0PSIxMTM2IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiPjxwYXRoIGQ9Ik0wIDF2MTQwTTUgMXYxNDBNMTAgMXYxNDBNMTUgMXYxNDBNMjAgMXYxNDBNMjUgMXYxNDBNMzAgMXYxNDBNMzUgMXYxNDBNNDAgMXYxNDBNNDUgMXYxNDBNNTAgMXYxNDBNNTUgMXYxNDBNNjAgMXYxNDBNNjUgMXYxNDBNNzAgMXYxNDBNNzUgMXYxNDBNODAgMXYxNDBNODUgMXYxNDBNOTAgMXYxNDBNOTUgMXYxNDBNMTAwIDF2MTQwTTEwNSAxdjE0ME0xMTAgMXYxNDBNMTE1IDF2MTQwTTEyMCAxdjE0ME0xMjUgMXYxNDBNMTMwIDF2MTQwTTEzNSAxdjE0ME0xNDAgMXYxNDBNMTQ1IDF2MTQwTTE1MCAxdjE0ME0xNTUgMXYxNDBNMTYwIDF2MTQwTTE2NSAxdjE0ME0xNzAgMXYxNDBNMTc1IDF2MTQwTTE4MCAxdjE0ME0wIDFoMTgwTTAgNmgxODBNMCAxMWgxODBNMCAxNmgxODBNMCAyMWgxODBNMCAyNmgxODBNMCAzMWgxODBNMCAzNmgxODBNMCA0MWgxODBNMCA0NmgxODBNMCA1MWgxODBNMCA1NmgxODBNMCA2MWgxODBNMCA2NmgxODBNMCA3MWgxODBNMCA3NmgxODBNMCA4MWgxODBNMCA4NmgxODBNMCA5MWgxODBNMCA5NmgxODBNMCAxMDFoMTgwTTAgMTA2aDE4ME0wIDExMWgxODBNMCAxMTZoMTgwTTAgMTIxaDE4ME0wIDEyNmgxODBNMCAxMzFoMTgwTTAgMTM2aDE4ME0wIDE0MWgxODAiIHN0cm9rZT0iI2MzYzlkMSIgc3Ryb2tlLXdpZHRoPSIuMTgiIGZpbGw9Im5vbmUiLz48cmVjdCB4PSI5NSIgeT0iNTYiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4NSIgZmlsbD0iIzlhYTFhYiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNiIvPjx0ZXh0IHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMS42IDEwMSkgcm90YXRlKC05MCkiIGZvbnQtc2l6ZT0iNC42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+TWF1ZXI8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAgMTExKSByb3RhdGUoMCkiIGZpbGw9IiNlOGViZWYiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjUiPjxyZWN0IHg9Ii0xMyIgeT0iLTIuNiIgd2lkdGg9IjgiIGhlaWdodD0iNS4yIiByeD0iMSIvPjxwYXRoIGQ9Ik0tNSAtMi42TDAgLTQuNVY0LjVMLTUgMi42WiIvPjwvZz48bGluZSB4MT0iMjAiIHkxPSIxMTEiIHgyPSI0NSIgeTI9IjExMSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMzUuMjUsMTExIDMyLjI1LDExMi4zNSAzMi4yNSwxMDkuNjUiIGZpbGw9ImJsYWNrIi8+PHRleHQgeD0iMTQiIHk9IjEyMSIgZm9udC1zaXplPSI0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJibGFjayI+TGFtcGUgKGZlc3QpPC90ZXh0Pjxwb2x5Z29uIHBvaW50cz0iMTU1LDIwIDE1Ni41OSwyMy44MiAxNjAuNzEsMjQuMTUgMTU3LjU3LDI2LjgzIDE1OC41MywzMC44NSAxNTUsMjguNyAxNTEuNDcsMzAuODUgMTUyLjQzLDI2LjgzIDE0OS4yOSwyNC4xNSAxNTMuNDEsMjMuODIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIxNTUiIHk9IjM3IiBmb250LXNpemU9IjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImJsYWNrIj5aaWVsPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.7889,
+     "breite": 60,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 180,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMTQyIiB3aWR0aD0iMTQ0MCIgaGVpZ2h0PSIxMTM2IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiPjxwYXRoIGQ9Ik0wIDF2MTQwTTUgMXYxNDBNMTAgMXYxNDBNMTUgMXYxNDBNMjAgMXYxNDBNMjUgMXYxNDBNMzAgMXYxNDBNMzUgMXYxNDBNNDAgMXYxNDBNNDUgMXYxNDBNNTAgMXYxNDBNNTUgMXYxNDBNNjAgMXYxNDBNNjUgMXYxNDBNNzAgMXYxNDBNNzUgMXYxNDBNODAgMXYxNDBNODUgMXYxNDBNOTAgMXYxNDBNOTUgMXYxNDBNMTAwIDF2MTQwTTEwNSAxdjE0ME0xMTAgMXYxNDBNMTE1IDF2MTQwTTEyMCAxdjE0ME0xMjUgMXYxNDBNMTMwIDF2MTQwTTEzNSAxdjE0ME0xNDAgMXYxNDBNMTQ1IDF2MTQwTTE1MCAxdjE0ME0xNTUgMXYxNDBNMTYwIDF2MTQwTTE2NSAxdjE0ME0xNzAgMXYxNDBNMTc1IDF2MTQwTTE4MCAxdjE0ME0wIDFoMTgwTTAgNmgxODBNMCAxMWgxODBNMCAxNmgxODBNMCAyMWgxODBNMCAyNmgxODBNMCAzMWgxODBNMCAzNmgxODBNMCA0MWgxODBNMCA0NmgxODBNMCA1MWgxODBNMCA1NmgxODBNMCA2MWgxODBNMCA2NmgxODBNMCA3MWgxODBNMCA3NmgxODBNMCA4MWgxODBNMCA4NmgxODBNMCA5MWgxODBNMCA5NmgxODBNMCAxMDFoMTgwTTAgMTA2aDE4ME0wIDExMWgxODBNMCAxMTZoMTgwTTAgMTIxaDE4ME0wIDEyNmgxODBNMCAxMzFoMTgwTTAgMTM2aDE4ME0wIDE0MWgxODAiIHN0cm9rZT0iI2MzYzlkMSIgc3Ryb2tlLXdpZHRoPSIuMTgiIGZpbGw9Im5vbmUiLz48cmVjdCB4PSI5NSIgeT0iNTYiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4NSIgZmlsbD0iIzlhYTFhYiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIuNiIvPjx0ZXh0IHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMS42IDEwMSkgcm90YXRlKC05MCkiIGZvbnQtc2l6ZT0iNC42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+TWF1ZXI8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAgMTExKSByb3RhdGUoMCkiIGZpbGw9IiNlOGViZWYiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjUiPjxyZWN0IHg9Ii0xMyIgeT0iLTIuNiIgd2lkdGg9IjgiIGhlaWdodD0iNS4yIiByeD0iMSIvPjxwYXRoIGQ9Ik0tNSAtMi42TDAgLTQuNVY0LjVMLTUgMi42WiIvPjwvZz48bGluZSB4MT0iMjAiIHkxPSIxMTEiIHgyPSI0NSIgeTI9IjExMSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMzUuMjUsMTExIDMyLjI1LDExMi4zNSAzMi4yNSwxMDkuNjUiIGZpbGw9ImJsYWNrIi8+PHRleHQgeD0iMTQiIHk9IjEyMSIgZm9udC1zaXplPSI0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJibGFjayI+TGFtcGUgKGZlc3QpPC90ZXh0Pjxwb2x5Z29uIHBvaW50cz0iMTU1LDIwIDE1Ni41OSwyMy44MiAxNjAuNzEsMjQuMTUgMTU3LjU3LDI2LjgzIDE1OC41MywzMC44NSAxNTUsMjguNyAxNTEuNDcsMzAuODUgMTUyLjQzLDI2LjgzIDE0OS4yOSwyNC4xNSAxNTMuNDEsMjMuODIiIGZpbGw9IiNmZmQzNGQiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIxNTUiIHk9IjM3IiBmb250LXNpemU9IjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImJsYWNrIj5aaWVsPC90ZXh0PjxsaW5lIHgxPSI0NSIgeTE9IjExMSIgeDI9IjYwIiB5Mj0iMTExIiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iMC44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cG9seWdvbiBwb2ludHM9IjU0LDExMSA1MSwxMTIuMzUgNTEsMTA5LjY1IiBmaWxsPSIjYzAzOTJiIi8+PGxpbmUgeDE9IjYwIiB5MT0iMTExIiB4Mj0iNjAiIHkyPSIyNiIgc3Ryb2tlPSIjYzAzOTJiIiBzdHJva2Utd2lkdGg9IjAuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSI2MCw2Mi43NSA2MS4zNSw2NS43NSA1OC42NSw2NS43NSIgZmlsbD0iI2MwMzkyYiIvPjxsaW5lIHgxPSI2MCIgeTE9IjI2IiB4Mj0iMTQ5IiB5Mj0iMjYiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMTEwLjQ1LDI2IDEwNy40NSwyNy4zNSAxMDcuNDUsMjQuNjUiIGZpbGw9IiNjMDM5MmIiLz48bGluZSB4MT0iNTQiIHkxPSIxMTciIHgyPSI2NiIgeTI9IjEwNSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik01NC43MSAxMTYuMjlsMC42MiAyLjQ5TTU2LjQ3IDExNC41M2wwLjYyIDIuNDlNNTguMjQgMTEyLjc2bDAuNjIgMi40OU02MC4wMSAxMTAuOTlsMC42MiAyLjQ5TTYxLjc4IDEwOS4yMmwwLjYyIDIuNDlNNjMuNTUgMTA3LjQ1bDAuNjIgMi40OU02NS4zMSAxMDUuNjlsMC42MiAyLjQ5IiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii4zIi8+PGxpbmUgeDE9IjU0IiB5MT0iMzIiIHgyPSI2NiIgeTI9IjIwIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTU0LjcxIDMxLjI5bC0yLjQ5IC0wLjYyTTU2LjQ3IDI5LjUzbC0yLjQ5IC0wLjYyTTU4LjI0IDI3Ljc2bC0yLjQ5IC0wLjYyTTYwLjAxIDI1Ljk5bC0yLjQ5IC0wLjYyTTYxLjc4IDI0LjIybC0yLjQ5IC0wLjYyTTYzLjU1IDIyLjQ1bC0yLjQ5IC0wLjYyTTY1LjMxIDIwLjY5bC0yLjQ5IC0wLjYyIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9Ii4zIi8+PC9zdmc+",
+       "ratio": 0.7889
+      }
+     ],
+     "anw": "Die Lampe bleibt fest. Plane mit zwei Spiegeln einen Weg zum Stern. Das Licht läuft nur waagerecht oder senkrecht. Zeichne Spiegel und Weg mit Lineal und Geodreieck.",
+     "niveau": 3
+    },
+    {
+     "anw": "Begründe: Warum müssen deine beiden Spiegel gleich schräg stehen?",
+     "loesung": "Am ersten Spiegel knickt das Licht nach oben. Am zweiten soll es wieder nach rechts knicken, genau andersherum. Weil es im gleichen Winkel weggeht, wie es ankommt, stehen beide Spiegel gleich schräg. Der erste Spiegel kann auch an einer anderen Stelle links von der Mauer stehen.",
+     "niveau": 0,
+     "z": 5,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "**Beim Bauen:** Leuchtet und spiegelt niemandem in die Augen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    }
+   ]
+  }
+ ]
+}
