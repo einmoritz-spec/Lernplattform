@@ -48398,5 +48398,28 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "leibpap",
+    "kurz": "Die Papiermühle Rottweil",
+    "titel": "Die Papiermühle Rottweil",
+    "autoren": "Leibold, H.",
+    "verlag": "Schweizer Papierhistoriker",
+    "jahr": "2009",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.papierhistoriker.ch/allgemein/die-papiermuehle-rottweil/",
+    "apa": {
+      "autoren": [
+        "Leibold, H."
+      ],
+      "verlag": "Schweizer Papierhistoriker",
+      "zusatz": "sph-Kontakte, Nr. 89; abgerufen am 24.12.2026",
+      "url": "https://www.papierhistoriker.ch/allgemein/die-papiermuehle-rottweil/"
+    },
+    "web": true
   }
 ]
