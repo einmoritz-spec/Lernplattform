@@ -102,7 +102,7 @@
       const titel = { lehrplan: "Lehrplan" }[location.hash.split("/")[1]] || "";
       blatt(titel, `<div class="m-liste">${as.map(a => `<a href="${esc(a.getAttribute("href"))}" class="m-zeile ${a.classList.contains("aktiv") ? "aktiv" : ""}"><span>${esc(a.textContent)}</span></a>`).join("")}</div>`);
     };
-    wischen(k, r => { const i = as.indexOf(akt), n = as[i + r]; if (n) location.hash = n.getAttribute("href"); });
+    wischen(k, r => { const i = as.indexOf(akt), n = as[i + r]; if (n) Portal.zuReiter(n.getAttribute("href")); });
   }
 
   /* ---------- Seitenleiste → Inhaltsleiste ---------- */
@@ -149,7 +149,7 @@
     wischen(bar, r => {
       const es = eintraege(), i = es.findIndex(a => a.classList.contains("aktiv")), n = es[Math.max(0, i) + r];
       if (!n) return;
-      if (n.dataset.ziel) springe(document.getElementById(n.dataset.ziel)); else location.hash = n.getAttribute("href");
+      if (n.dataset.ziel) springe(document.getElementById(n.dataset.ziel)); else Portal.zuReiter(n.getAttribute("href"));
     });
   }
   /* zu einem Abschnitt springen: Kopfzeile weg, Abschnitt direkt unter der Inhaltsleiste */

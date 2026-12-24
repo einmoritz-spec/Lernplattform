@@ -217,8 +217,9 @@ function zsKlassenListe(a) { const m = String(a.klassen).match(/(\d)\s*[–-]\s*
 /* ---------- Deutsch › Literatur: Gattungen, literarisches Lernen, Bücherregal, Grundlagenbeiträge ---------- */
 const REGAL_ARTEN = ["Bilderbuch", "Erstlesebuch", "Kinderroman", "Märchen", "Gedichte"];
 async function zeigeLiteratur() {
-  kopf("deutsch"); fachUnterleiste("deutsch", "literatur");
+  kopf("deutsch"); fachUnterleiste("deutsch", "literatur"); const da = nochDa();
   if (!Z.regal) { try { Z.regal = await fetch("daten/buecherregal.json").then(r => r.json()); } catch { Z.regal = []; } }
+  if (!da()) return;
   const sicht = Z.index.filter(t => t.fach === "deutsch" && passtLand(t) && passtKlasse(t));
   const gatt = sicht.filter(t => t.lit === "gattung"), lern = sicht.filter(t => t.lit === "lernen");
   const litIds = new Set(Z.index.filter(t => t.fach === "deutsch" && t.bereich === "literatur").map(t => t.id));
@@ -317,6 +318,11 @@ function feldUnterleiste(t) {
 
 /* ---------- Ansichten ---------- */
 const haupt = () => $("#haupt");
+/* Je Seitenwechsel ein frisches #haupt mit dem alten Inhalt darin (er bleibt stehen, bis die neue Seite da ist).
+   Lädt die vorige Seite noch, schreibt sie ins abgehängte Element und überdeckt die neue nicht mehr. */
+function hauptNeu() { const alt = haupt(), neu = alt.cloneNode(false); neu.append(...alt.childNodes); alt.replaceWith(neu); return neu; }
+/* const da = nochDa(); … await …; if (!da()) return;  – inzwischen weggegangen: nichts mehr zeichnen */
+const nochDa = () => { const h = haupt(); return () => h.isConnected; };
 
 function zeigeStart() {
   document.body.classList.add("startseite");
@@ -348,8 +354,9 @@ function zeigeFach(fach, bereich) {
 }
 
 async function zeigeThema(fach, id) {
-  let t;
-  try { t = await thema(fach, id); } catch { haupt().innerHTML = `<div class="seite leer">Thema nicht gefunden.</div>`; return; }
+  let t; const da = nochDa();
+  try { t = await thema(fach, id); } catch { if (da()) haupt().innerHTML = `<div class="seite leer">Thema nicht gefunden.</div>`; return; }
+  if (!da()) return;
   kopf(fach); if (t.feld && FELDER[t.feld]) feldUnterleiste({ ...t, id }); else fachUnterleiste(fach, t.bereich);
   const key = fach + "/" + id;
   Z.zuletzt = [key, ...Z.zuletzt.filter(k => k !== key)].slice(0, 12); ls.set("zuletzt", Z.zuletzt);
@@ -1313,7 +1320,9 @@ async function zeigeMerkliste() {
   const klKeys = Z.merk.filter(k => k.startsWith("kl:"));
   let klHtml = "", kl = null;
   if (klKeys.length) {
+    const da = nochDa();
     try { await klassenlebenVorbereiten(); kl = await klassenleben(); } catch { }
+    if (!da()) return;
     const es = kl ? klKeys.map(k => kl.eintraege.find(e => "kl:" + e.id === k)).filter(Boolean) : [];
     if (es.length) klHtml = `<section class="kl-merk"><h3 class="gs-gruppe">Klassenleben</h3><div class="kl-karten">${es.map(e => {
       const kat = kl.kategorien.find(k => k.id === e.kategorie); return KLeben.karte(e, e.kategorie).replace('class="kl-k', `style="--kl:${kat?.farbe}" class="kl-k`); }).join("")}</div></section>`;
@@ -1393,10 +1402,10 @@ const blattApi = {
 const EDITOR_SKRIPTE = ["kern", "praxis-grundschule", "jojo-mathe", "farbe", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "woerter/merkwoerter", "woerter/gsg-saetze", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-sache2", "nachbarn-daten", "bausteine-bild", "bausteine-bzfe", "steckbrief-daten", "bausteine-steckbrief", "bausteine-gemuese", "bausteine-saatgut", "bausteine-ernte", "bausteine-nuetzlinge", "bausteine-kraeuter", "bausteine-obst", "bausteine-blumen", "bausteine-klettern", "bausteine-faerben", "bausteine-lebensraeume", "bausteine-gewaesser", "bausteine-schall", "bausteine-zeit", "bausteine-ort", "bausteine-laute", "bausteine-luft", "bausteine-wasser", "bausteine-karte", "bausteine-schwimmen", "bausteine-brief", "bausteine-handschrift", "bausteine-rechtschreibung", "bausteine-sprachvielfalt", "bausteine-bilderbuch", "bausteine-symmetrie", "bausteine-ohr", "stationen-schall", "stationen-luft", "stationen-schwimmen", "stationen-wasser", "stationen-magnetismus", "bausteine-stationen", "bausteine-ticket", "euro-neu-daten", "bausteine-vergleichen", "waldsymbole", "bausteine-wald", "bausteine-jahr", "bausteine-hochbeet", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "wortfelder-daten", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-deutsch5", "woerter/gwb", "bausteine-woerterbuch", "bausteine-deutsch6", "bausteine-deutsch7", "bausteine-mathe5", "bausteine-mathe6", "bausteine-malbus", "klassenleben-karten", "bausteine-klspiel", "bausteine-maerchen", "bewertung-daten", "bausteine-bewertung", "bausteine-reflexion", "textaufgaben-daten", "textaufgaben-wissen", "textaufgaben-rechnung", "bausteine-textaufgabe", "bausteine-textaufgabe2", "material-daten", "bausteine-material", "silben", "lesehilfe", "klassen", "bausteine-spiele", "bausteine-erklaer", "bausteine-mregel", "sprachen", "bwgs/kern", "bwgs/lernen", "bwgs/sprache", "bwgs/rechtschreiben", "bwgs/schreiben", "bwgs/lesen", "bwgs/tests", "bwgs/klasse", "ssf/blaetter", "mmg/raetsel", "kartei/grammatik", "gsg/szenen", "bausteine-kurzaufgaben", "fachbegriffe-daten", "bausteine-fachbegriffe", "dre/kern", "dre/zahlen", "dre/rechnen", "dre/muster", "dre/groessen", "dre/sach", "regeln-deutsch", "verbformen-daten", "uebersichten-deutsch", "quellen", "qrcode-lib", "bausteine-qr", "bausteine-planen", "bausteine-druck", "bausteine-wortschatz", "stufen", "bausteine-designer", "layout", "bausteine-auswahl", "vorschlaege", "lehrplan-hilfe", "sammlungen", "wuerfelbau-ed", "zeilen-editor", "plan-vollbild", "menue", "editor"];
 async function zeigeBlatt(teil) {
   if (!window.ABEditor) { kopf(""); unterleiste(""); if (blattMobil()) setzeViewport(VP_BLATT_MOBIL); }
-  const lader = window.ABEditor ? null : zeigeLader("blatt", haupt(), { dunkel: blattDunkel() });
+  const da = nochDa(), lader = window.ABEditor ? null : zeigeLader("blatt", haupt(), { dunkel: blattDunkel() });
   try { await skripteLaden(EDITOR_SKRIPTE, lader, .85); }
   catch (e) { console.error(e); lader ? lader.fehler("Das Arbeitsblatt konnte nicht geladen werden. Bitte prüfe die Internetverbindung und versuche es noch einmal.", () => zeigeBlatt(teil)) : null; return; }
-  await blattUebernehmen();
+  await blattUebernehmen(); if (!da()) return;
   lader?.setze(.95);
   await ABEditor.zeige(blattApi, teil);
 }
@@ -1752,9 +1761,10 @@ function hefteSchloss() {
 async function zeigeZeitschriften(heftId) {
   kopf(""); 
   if (!Z.hefte.length) { hefteSchloss(); return; }
-  const reihen = Object.keys(ZS_KURZ).filter(r => Z.hefte.some(h => h.reihe === r));
+  const da = nochDa(), reihen = Object.keys(ZS_KURZ).filter(r => Z.hefte.some(h => h.reihe === r));
   try { await Promise.all([cssLaden("css/zeitschriften.css"), cssLaden("css/zeitschriften-heft.css"), cssLaden("css/zeitschriften-suche.css"), ladeSkript("js/zeitschriften.js"), ladeSkript("js/zeitschriften-heft.js"), ladeSkript("js/zeitschriften-suche.js")]); }
-  catch { haupt().innerHTML = `<div class="seite leer">Die Zeitschriften konnten nicht geladen werden.</div>`; return; }
+  catch { if (da()) haupt().innerHTML = `<div class="seite leer">Die Zeitschriften konnten nicht geladen werden.</div>`; return; }
+  if (!da()) return;
   /* Zeitschriften mit nur einem Heft zeigen es gleich */
   const einzige = Z.hefte.filter(x => x.reihe === heftId), h = Z.hefte.find(x => x.id === heftId) || (einzige.length === 1 && !ZSStart.buehne() ? einzige[0] : null);
   const aktReihe = h ? h.reihe : (reihen.includes(heftId) ? heftId : "");
@@ -1806,20 +1816,24 @@ async function zeigeGestalten(teil, schluessel, eintrag, unter) {
   kopf("gestalten");
   unterleiste((NUR_PLANUNG ? [["planung", "Stundenplanung"]] : [["klassenleben", "Klassenleben"], ["didaktik", "Didaktik"], ["planung", "Stundenplanung"], ["jahr", "Jahresplan"], ["beobachtungen", "Beobachtungen"]]).map(([k, n]) =>
     `<a href="#/gestalten/${k}" class="ul-l ${bereich === k ? "aktiv" : ""}">${n}</a>`).join(""));
+  const da = nochDa();
   if (bereich === "didaktik") {
     try { await didaktikLaden(); } catch { }
     if (location.hash.startsWith("#/gestalten/didaktik")) zeigeDidaktik(schluessel);
     return;
   }
   if (bereich === "planung" || bereich === "jahr") {
-    try { await planungLaden(); } catch { haupt().innerHTML = `<div class="seite leer">Die Planung konnte nicht geladen werden.</div>`; return; }
-    return bereich === "jahr" ? Jahresplan.zeige(haupt(), { Z, LAENDER, FAECHER }) : Planung.zeige(haupt(), schluessel, { Z, LAENDER, planAn, thema, daten: schluessel === "teilen" ? eintrag : "", beispiel: schluessel === "beispiele" && unter ? eintrag + "/" + unter : "" });
+    const h = haupt();
+    try { await planungLaden(); } catch { h.innerHTML = `<div class="seite leer">Die Planung konnte nicht geladen werden.</div>`; return; }
+    if (!da()) return;
+    return bereich === "jahr" ? Jahresplan.zeige(h, { Z, LAENDER, FAECHER }) : Planung.zeige(h, schluessel, { Z, LAENDER, planAn, thema, daten: schluessel === "teilen" ? eintrag : "", beispiel: schluessel === "beispiele" && unter ? eintrag + "/" + unter : "" });
   }
   if (bereich === "beobachtungen") {
     try { await Promise.all([planungLaden(), cssLaden("css/beobachtung.css"), ladeSkript("js/beobachtung/tresor.js"), ladeSkript("js/beobachtung/seite.js")]); } catch { haupt().innerHTML = `<div class="seite leer">Die Beobachtungen konnten nicht geladen werden.</div>`; return; }
+    if (!da()) return;
     return Beobachtungen.zeige(haupt(), schluessel, eintrag, { Z, LAENDER, fachAn });
   }
-  const kl = await klassenleben();
+  const kl = await klassenleben(); if (!da()) return;
   const kat = kl.kategorien.find(k => k.id === schluessel);
   const anzahl = k => kl.eintraege.filter(e => e.kategorie === k.id || e.auch?.some(a => a[0] === k.id)).length;
   if (!kat) {
@@ -1829,6 +1843,7 @@ async function zeigeGestalten(teil, schluessel, eintrag, unter) {
     return;
   }
   try { await klassenlebenVorbereiten(); } catch { haupt().innerHTML = `<div class="seite leer">Klassenleben konnte nicht geladen werden.</div>`; return; }
+  if (!da()) return;
   haupt().innerHTML = `
     <div class="mit-leiste ${Z.leisteZu ? "zu" : ""}" id="mitLeiste" style="padding-top:28px">
       <nav class="seitenleiste" id="leiste" style="--lt:28px"></nav>
@@ -1909,13 +1924,9 @@ addEventListener("hashchange", e => {
   const alt = new URL(e.oldURL).hash, neu = location.hash;
   if (/^#\/klasse/.test(neu) && !/^#\/klasse/.test(alt)) try { sessionStorage.setItem("gsp.kwZurueck", alt || "#/"); } catch { }
 });
-/* Arbeitsblatt aus einer Stundenplanung oder Beispielstunde geöffnet: Zurück und Schließen führen wieder dorthin */
-addEventListener("hashchange", e => {
-  const alt = new URL(e.oldURL).hash;
-  if (/^#\/arbeitsblatt/.test(location.hash) && !/^#\/arbeitsblatt/.test(alt)) try { sessionStorage.setItem("gsp.abZurueck", /^#\/gestalten\/planung\/./.test(alt) ? alt : ""); } catch { }
-});
-const abHerkunft = () => { try { return sessionStorage.getItem("gsp.abZurueck") || "#/"; } catch { return "#/"; } };
-window.abSchliessen = () => { const z = abHerkunft(); if (z !== "#/" && window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(z); else location.hash = z; };
+/* Arbeitsblatt schließen (X): zur Seite, von der aus der Editor geöffnet wurde – andere Blätter dazwischen zählen nicht */
+const istBlatt = h => /^#\/arbeitsblatt/.test(h);
+window.abSchliessen = () => { const z = window.LP_ZURUECK?.herkunft(h => !istBlatt(h)) || "#/"; if (window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(z); else location.hash = z; };
 const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "sitzplan", "aktiv", "blatt", "thema", "bild", "brett", "raster", "liste", "stift"];
 /* Stylesheet einhängen und warten, bis es da ist (sonst blitzt das Werkzeug kurz ohne Gestaltung auf) */
 function cssLaden(href) {
@@ -1950,11 +1961,33 @@ function zeigeVorlesen() {
 }
 
 /* ---------- Router ---------- */
-window.LP_ZURUECK && (LP_ZURUECK.eltern = () => eltern());
-function eltern() {
-  const p = location.hash.replace(/^#\/?/, "").split("/");
+/* Zurück (Taste, Geste, Esc) führt dorthin, wo man herkam. Nur wer mitten in der App anfängt, geht eine Ebene höher. */
+function eltern() { return window.LP_ZURUECK?.herkunft() || ebeneHoeher(location.hash); }
+if (window.LP_ZURUECK) {
+  LP_ZURUECK.eltern = eltern;
+  LP_ZURUECK.hinauf = (von, nach) => ebeneHoeher(von) === nach || von.startsWith(nach + "/");
+  /* von Blatt zu Blatt (Fassungen, Jahrgänge, neues Blatt) bleibt ein Schritt; die Übersicht aller Blätter ist eine eigene Seite */
+  const einzeln = h => istBlatt(h) && !/^#\/arbeitsblatt\/(alle|neu)/.test(h), uebersicht = h => /^#\/arbeitsblatt\/alle/.test(h);
+  LP_ZURUECK.gleich = (von, nach) => einzeln(von) && einzeln(nach) || uebersicht(von) && uebersicht(nach);
+  /* Reiter (Fächer oben, Leiste darunter, Seitenleiste): wer nur durchblättert, muss nicht jeden Reiter zurückgehen */
+  document.addEventListener("click", e => {
+    if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest?.('#reiter a[href^="#/"], #unterleiste a[href^="#/"], #leiste a[href^="#/"], .m-blatt a[href^="#/"]');
+    if (a && !a.target && istReiterwechsel(location.hash, a.getAttribute("href"))) LP_ZURUECK.reiter();
+  }, true);
+}
+function istReiterwechsel(von, nach) {
+  const [v, n] = [von, nach].map(h => h.replace(/^#\/?/, "").split("?")[0].split("/").filter(Boolean));
+  if (!v.length || !n.length || von === nach) return false;
+  if (n.length === 1 && v[0] !== n[0]) return !!FAECHER[v[0]] || v[0] === "gestalten" && v.length === 1;   // Fach → Fach
+  if (v[0] !== n[0]) return false;
+  if (v[0] === "gestalten") return v.length <= 2 && n.length === 2 || v.length === 3 && n.length === 3 && v[1] === n[1];
+  return true;
+}
+const zuReiter = h => { if (window.LP_ZURUECK && istReiterwechsel(location.hash, h)) LP_ZURUECK.reiter(h); else location.hash = h; };
+function ebeneHoeher(h) {
+  const p = h.replace(/^#\/?/, "").split("/");
   if (p[0] === "thema") { const t = Z.index.find(x => x.fach === p[1] && x.id === p[2]); return `#/${p[1]}/${t?.bereich || ""}`; }
-  if (p[0] === "arbeitsblatt") return abHerkunft();
   if (FAECHER[p[0]] && p[1]) return `#/${p[0]}`;
   if (p[0] === "lehrplan" && p[3]) return `#/lehrplan/${p[1]}/${p[2]}`;
   if (p[0] === "gestalten" && p[3]) return `#/gestalten/${p[1]}/${p[2]}`;
@@ -1990,6 +2023,7 @@ async function route() {
   if (nurAB() && p[0] !== "arbeitsblatt") { let z = "#/arbeitsblatt"; try { z = sessionStorage.getItem(NUR_AB + ".ziel") || z; } catch { } location.replace(z); return; }
   if (nurAB() && p[0] === "arbeitsblatt") { try { sessionStorage.setItem(NUR_AB + ".ziel", location.hash); } catch { } }
   if (p[0] === "thema" && UMBENANNT[p[1] + "/" + p[2]]) { location.replace("#/thema/" + [UMBENANNT[p[1] + "/" + p[2]], ...p.slice(3)].join("/")); return; }
+  const hoehe = window.LP_ZURUECK?.scrollHolen() || 0;
   document.body.classList.remove("start", "startseite", "gescrollt");
   $$(".overlay").forEach(o => o.hidden = true);
   window.scrollTo(0, 0);
@@ -1998,7 +2032,7 @@ async function route() {
   if (p[0] !== "arbeitsblatt") setzeViewport(window.Mobil ? Mobil.vpPortal() : VP_PORTAL); // falls das Arbeitsblatt beim Laden verlassen wurde
   /* Seitenwechsel: nach kurzer Zeit dünne Linie oben und alter Inhalt blasser; dauert es länger, kommt die Ladeanzeige des Bereichs.
      Arbeitsblatt und Tafel zeigen ihre Vollbild-Anzeige selbst. Sobald neuer Inhalt erscheint, ist beides weg. */
-  const art = GSLader.art(location.hash), h = haupt(), nr = ++routeNr;
+  const art = GSLader.art(location.hash), h = hauptNeu(), nr = ++routeNr;
   let linieT = 0, laderT = 0, wache = null;
   const fertig = () => { clearTimeout(linieT); clearTimeout(laderT); wache?.disconnect(); if (nr === routeNr) document.body.classList.remove("laedt"); };
   if (!GSLader.voll(art)) {
@@ -2007,8 +2041,20 @@ async function route() {
     laderT = setTimeout(() => { wache.disconnect(); document.body.classList.remove("laedt"); zeigeLader(art, h); }, 700);
   } else document.body.classList.remove("laedt");
   try { await routeZeigen(p); } finally { fertig(); }
+  if (hoehe && nr === routeNr) scrollWieder(hoehe, () => nr === routeNr);
   zaehler();
   window.Mobil?.nachRoute();
+}
+/* Zurück auf eine Seite: wieder an die alte Stelle. Bilder und nachgeladene Teile machen die Seite erst nach und nach
+   lang genug, deshalb kurz nachfassen – bis jemand selbst scrollt oder tippt. */
+function scrollWieder(y, gilt) {
+  const ende = Date.now() + 1500; let halt = false;
+  const stopp = () => { halt = true; }, arten = ["wheel", "touchstart", "pointerdown", "keydown"];
+  arten.forEach(a => addEventListener(a, stopp, { passive: true, once: true, capture: true }));
+  (function los() {
+    if (!halt && gilt() && Math.abs(scrollY - y) > 2) scrollTo(0, y);
+    if (!halt && gilt() && Date.now() < ende) setTimeout(los, 60); else arten.forEach(a => removeEventListener(a, stopp, { capture: true }));
+  })();
 }
 async function routeZeigen(p) {
   if (!p[0]) zeigeStart();
@@ -2020,7 +2066,7 @@ async function routeZeigen(p) {
   else if (p[0] === "arbeitsblatt") await zeigeBlatt(p.slice(1));
   else if (p[0] === "galerie") zeigeGalerie();
   else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
-  else if (p[0] === "referendariat") { kopf(""); await Promise.all([ladeSkript("js/referendariat.js"), cssLaden("css/referendariat.css")]); await window.Referendariat.zeige(haupt(), unterleiste, p[1]); }
+  else if (p[0] === "referendariat") { kopf(""); const da = nochDa(); await Promise.all([ladeSkript("js/referendariat.js"), cssLaden("css/referendariat.css")]); if (da()) await window.Referendariat.zeige(haupt(), unterleiste, p[1]); }
   else if (p[0] === "gestalten") await zeigeGestalten(p[1], p[2], p[3], p[4]);
   else if (p[0] === "klasse") await zeigeKlasse(p[1]);
   else if (p[0] === "vorlesen") zeigeVorlesen();
@@ -2112,13 +2158,13 @@ function binden() {
   document.addEventListener("keydown", e => {
     if (NUR_TAFEL && !["ArrowLeft", "ArrowRight"].includes(e.key)) return; // geteiltes Tafeltool: keine Portal-Kürzel
     const offen = $$(".overlay").filter(o => !o.hidden).pop();
-    if (e.key === "Escape") { if (offen) { offen.hidden = true; return; } if (window.GSP_ZURUECK?.aktiv) { GSP_ZURUECK.seiteZurueck(eltern()); return; } location.hash = eltern(); return; }
+    if (e.key === "Escape") { if (offen) { offen.hidden = true; return; } if (window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(eltern()); else location.hash = eltern(); return; }
     if (offen?.id === "zsDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); zsBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
     if (offen?.id === "spielDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); spielBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
     if (offen || e.target.matches("input, textarea, select") || e.target.isContentEditable || e.altKey || e.metaKey) return;
     if (e.ctrlKey && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
       e.preventDefault(); const as = $$("#reiter a"), i = as.findIndex(a => a.classList.contains("aktiv"));
-      const n = i < 0 ? 0 : (i + (e.key === "ArrowRight" ? 1 : -1) + as.length) % as.length; location.hash = as[n].getAttribute("href"); return;
+      const n = i < 0 ? 0 : (i + (e.key === "ArrowRight" ? 1 : -1) + as.length) % as.length; zuReiter(as[n].getAttribute("href")); return;
     }
     if (e.ctrlKey) return;
     if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
@@ -2127,7 +2173,7 @@ function binden() {
       if (/^#\/klasse/.test(location.hash)) return; // Tafeltool: Pfeile gehören den Werkzeugen (Folien, Bilder …), nie zum Wechsel Aktivierung → Arbeitsblatt usw.
       const as = $$("#unterleiste .ul-l"); if (!as.length) return;
       const i = as.findIndex(a => a.classList.contains("aktiv")), n = i + (e.key === "ArrowRight" ? 1 : -1);
-      if (as[n]) { e.preventDefault(); location.hash = as[n].getAttribute("href"); }
+      if (as[n]) { e.preventDefault(); zuReiter(as[n].getAttribute("href")); }
       return;
     }
     if (e.key === "ArrowDown" || e.key === "ArrowUp") {
@@ -2137,7 +2183,7 @@ function binden() {
       const aktiv = es.findIndex(a => a.classList.contains("aktiv")), frisch = leisteTaste.hash === location.hash && Date.now() - leisteTaste.t < 2500;
       const i = frisch ? leisteTaste.i : Math.max(0, aktiv), n = Math.max(0, Math.min(es.length - 1, i + (e.key === "ArrowDown" ? 1 : -1)));
       leisteTaste = { hash: location.hash, i: n, t: Date.now() };
-      if (es[n].dataset.seite) { if (n !== aktiv) location.hash = es[n].getAttribute("href"); return; }
+      if (es[n].dataset.seite) { if (n !== aktiv) zuReiter(es[n].getAttribute("href")); return; }
       es.forEach((a, k) => a.classList.toggle("aktiv", k === n)); es[n].scrollIntoView({ block: "nearest" });
       document.getElementById(es[n].dataset.ziel)?.scrollIntoView({ behavior: "smooth" }); return;
     }
@@ -2163,7 +2209,7 @@ function zsKlassenleben(katId) {
   }
   return out;
 }
-window.Portal = { ladeSkript, hefte: () => Z.hefte || [], blattKern, zaehler, lupe, zsKlassenleben, zsKarten,
+window.Portal = { ladeSkript, zuReiter, hefte: () => Z.hefte || [], blattKern, zaehler, lupe, zsKlassenleben, zsKarten,
   /* Klassenleben-Einträge auf der Merkliste („kl:<id>“) */
   merkListe: () => Z.merk,
   merkUmschalten: key => { const i = Z.merk.indexOf(key); i < 0 ? Z.merk.push(key) : Z.merk.splice(i, 1); speichern(); return i < 0; },
