@@ -1,0 +1,614 @@
+{
+ "thema": "sachunterricht/licht-schatten",
+ "titel": "Die Münze taucht auf: Was macht das Wasser mit dem Licht?",
+ "kurz": "Zu zweit lassen die Kinder eine versteckte Münze mit Wasser auftauchen, zeichnen den Lichtweg und prüfen andere Erklärungen.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit einem Versuch erklären, wie Licht an der Wasseroberfläche seine Richtung ändert",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf Licht und Schatten"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum ich eine versteckte Münze mit Wasser wieder sehen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Gießen",
+     "mass": "schriftlich in einem Satz",
+     "inhalt": "den Ausgang des Münzenversuchs",
+     "op": "vermuten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich glaube, die Münze …“",
+     "erw": "mit einer Begründung, die vom Licht ausgeht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu zweit an einer Schale mit festgeklebter Münze",
+     "mass": "mit still gehaltenem Kopf und nacheinander in beiden Rollen",
+     "inhalt": "den Münzenversuch",
+     "op": "durchführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den geordneten Ablaufstreifen neben der Schale",
+     "erw": "mit selbst geordnetem Ablauf und dem Prüfen einer anderen Erklärung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Seitenansicht der Schale",
+     "mass": "mit zwei geraden Strichen und Pfeilspitzen",
+     "inhalt": "den Weg des Lichts von der Münze ins Auge",
+     "op": "einzeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lineal über den vorgegebenen Punkt P",
+     "erw": "mit dem Vergleich, wo der Weg steiler und wo er flacher verläuft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Skizze",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Münze erst mit Wasser zu sehen ist, obwohl sie liegen bleibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mündlich oder schriftlich mit den Satzanfängen der Hilfekarte",
+     "erw": "schriftlich als Widerlegung von Pias Erklärung und am Stab im Wasserglas"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die versteckte Münze",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt eine Münze sichtbar in die Mitte: „Was muss passieren, damit ihr die Münze seht?“\nHält ein Heft zwischen die Münze und ein Kind: „Warum siehst du sie jetzt nicht mehr?“\nHält den Satz an der Tafel fest: „Wir sehen etwas, wenn Licht von dort in unser Auge kommt.“ Zeigt den Weg mit dem Finger: von der Münze zum Auge.\nKlebt die Münze mit Knete in eine Schale. Ein Kind geht zurück, bis der Rand sie verdeckt: „Ohne die Münze, die Schale oder deinen Kopf zu bewegen: Kannst du sie wieder sehen?“\nZeigt den Wasserbecher und nennt das Ziel: „Ihr findet heraus, was das Wasser mit dem Licht macht.“",
+    "kinder": "Antworten: „Augen auf“, „Licht“, „hinschauen“.\nSagen: „Das Heft ist davor.“ „Das Licht von der Münze kommt nicht durch.“\nVerfolgen den Weg mit dem Finger von der Münze zum Auge.\nBeschreiben, dass das Kind die Münze nicht mehr sieht.\nÄußern erste Ideen: „Wasser vergrößert.“ „Die Münze kommt hoch.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Münze, 1 undurchsichtige Schale, Knete, 1 Heft, 1 Becher Wasser"
+     }
+    ],
+    "kommentar": "Ohne den Satz vom Licht ins Auge lässt sich später nichts erklären. Er wird an einem Fall gesichert, den alle sofort nachvollziehen, bevor das Rätsel kommt."
+   },
+   {
+    "phase": "Ablauf planen und vermuten",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Schreiben"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar vier Ablaufstreifen: „Ordnet sie so, dass man den Versuch durchführen kann.“\nFragt ein Paar nach seiner Reihenfolge und lässt begründen: „Warum muss der Kopf still bleiben?“\nBittet jedes Kind, allein seine Vermutung auf das Blatt zu schreiben, erst dann wird verglichen.\nSchreibt zwei oder drei Ideen an die Tafel, ohne sie zu bewerten, auch „Die Münze schwimmt hoch“. Fragt: „Wie könnten wir das prüfen?“",
+    "kinder": "Legen die Streifen in eine Reihenfolge und lesen sie vor.\nSagen: „Sonst sieht man die Münze, nur weil man höher guckt.“\nSchreiben ihre Vermutung.\nSchlagen vor: „Wir kleben die Münze fest und schauen nachher, ob sie noch klebt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ablaufstreifen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Wer den Ablauf selbst ordnet, weiß beim Versuch, worauf es ankommt. Die Gegenerklärungen werden zu Prüffragen statt zu Fehlern.",
+    "auftrag": [
+     "6 Minuten",
+     "Ordnet die Streifen und schreibt eure Vermutung auf.",
+     "Zu zweit, die Vermutung schreibt jedes Kind selbst",
+     "Ablaufstreifen",
+     "Fertig, wenn die Streifen liegen und die Vermutung steht.",
+     "Ein Paar liest seine Reihenfolge vor",
+     "Streifen und Aufgabe zur Vermutung"
+    ]
+   },
+   {
+    "phase": "Versuch: Die Münze taucht auf",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt das Material holen und startet, wenn die Streifen in der richtigen Reihenfolge liegen.\nAchtet darauf, dass langsam gegossen wird und der Kopf still bleibt, zum Beispiel mit dem Kinn auf den Fäusten.\nFragt an den Tischen: „Klebt die Münze noch? Woran siehst du das?“ und „Was passiert, wenn du während des Gießens ganz genau hinschaust?“\nErinnert an den Rollentausch: Wasser zurück in den Becher gießen, Münze kontrollieren.\nRäumt das Wasser vor dem Zeichnen weg, eine Schale bleibt vorn stehen.",
+    "kinder": "Kleben die Münze fest, gehen mit dem Kopf zurück, bis sie verschwindet, und halten still.\nSehen beim Gießen, wie die Münze nach und nach auftaucht.\nPrüfen mit dem Finger, dass die Münze noch klebt.\nTauschen die Rollen und schreiben die Beobachtung auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar Schale, Münze, Knete, Becher mit Wasser, Tuch"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Jedes Kind sieht das Auftauchen mit eigenen Augen, denn von der Seite sieht man es nicht mit. Der Griff zur Knete prüft die Idee vom Hochschwimmen am Gegenstand.",
+    "auftrag": [
+     "10 Minuten",
+     "Führt den Versuch zweimal durch und schreibt auf, was ihr seht.",
+     "Zu zweit mit Rollentausch",
+     "Ablaufstreifen",
+     "Fertig, wenn beide die Münze auftauchen gesehen und die Beobachtung notiert haben.",
+     "Partnerkontrolle: Klebt die Münze noch?",
+     "Münzenversuch und Aufgabe mit einem Stern"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Arbeitet mit den geordneten Streifen neben der Schale und schreibt kurze Sätze zur Beobachtung."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft zusätzlich die Idee „Ich hätte sie auch so wieder gesehen“: Wasser zurückgießen, Kopf still halten und beobachten, ob die Münze wieder verschwindet."
+     }
+    ]
+   },
+   {
+    "phase": "Den Lichtweg erklären",
+    "min": 13,
+    "soz": [
+     "ea",
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Die Münze liegt noch unten. Was hat sich dann geändert?“ und verweist auf den Satz vom Anfang.\nZeigt auf dem Blatt Auge, Münze und Punkt P: „Bei P kommt das Licht aus dem Wasser. Zeichnet seinen Weg.“ Sagt dazu, dass wir nur den einen Weg zeichnen, der ins Auge führt.\nLässt Paare ihre Skizzen vergleichen, hängt danach die Bildkarte auf und lässt ohne und mit Wasser beschreiben.\nSichert am Tafelbild: An der Wasseroberfläche ändert das Licht die Richtung, die Münze bleibt liegen. Nennt erst jetzt das Wort Lichtbrechung.",
+    "kinder": "Vermuten: „Das Licht geht anders.“\nZeichnen zwei gerade Striche mit Pfeilspitzen und vergleichen, wo der Weg steiler ist.\nSchreiben die Erklärung oder widerlegen Pia.\nBeschreiben die Bildkarte: „Ohne Wasser bleibt das Licht am Rand hängen. Mit Wasser knickt es und kommt ins Auge.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Hilfekarte Erklären"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lichtweg für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder zeichnen selbst, bevor sie das fertige Bild sehen. Der vorgegebene Punkt entlastet, sodass der Knick sauber gelingt und über ihn gesprochen werden kann.",
+    "auftrag": [
+     "9 Minuten",
+     "Zeichne den Lichtweg und erkläre, warum du die Münze siehst.",
+     "Erst allein, dann Skizzen zu zweit vergleichen",
+     "Lineal, Hilfekarte, Satz an der Tafel",
+     "Fertig, wenn zwei Striche mit Pfeilen und eine Erklärung da sind.",
+     "Vergleich mit dem Nachbarkind, dann mit der Bildkarte",
+     "Aufgaben mit zwei und drei Sternen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet über den Punkt P und erklärt mit der Hilfekarte, schriftlich in zwei Sätzen oder der Lehrkraft mündlich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet, vergleicht die Steilheit und widerlegt Pia schriftlich mit dem Weg des Lichts."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Der geknickte Stab",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt ein Glas Wasser mit einem schräg hineingestellten Stab nach vorn und lässt nacheinander kleine Gruppen schräg von oben schauen: „Ist der Stab kaputt?“\nZieht den Stab heraus und wieder hinein.\nFragt: „Erklärt mit unserem Satz: Woher kommt das Licht, und was passiert an der Wasseroberfläche?“\nGreift eine Vermutung vom Anfang auf: „Was würdest du jetzt anders sagen?“\nDaumenprobe: „Ich kann erklären, warum die Münze auftaucht.“",
+    "kinder": "Sehen den Stab an der Wasseroberfläche geknickt und prüfen, dass er gerade ist.\nSagen: „Das Licht vom unteren Teil kommt aus dem Wasser und ändert die Richtung. Darum sieht es aus, als wäre der Stab woanders.“\nVergleichen mit ihrer Vermutung.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Glas mit Wasser und 1 gerader Stab"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Am Stab zeigt sich, ob die Erklärung auch ohne Münze trägt. Der Rückblick auf die Vermutung macht den Lernweg sichtbar."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 1 undurchsichtige Schale mit mindestens 5 cm hohem Rand, 1 Münze, erbsengroß Knete, 1 Becher mit Wasser, 1 Tuch, Lineal\nLehrkraft: 1 Schale mit Münze und Knete zum Zeigen, 1 Heft, 1 durchsichtiges Glas mit Wasser, 1 gerader Stab, Magnete für die Bildkarte\nFür die Reserve: je Paar 1 Esslöffel",
+  "notizen": "Plan B\n– Ein Paar sieht nichts auftauchen: Schale höher füllen, Kopf neu einstellen (Münze gerade eben verdeckt).\n– Zeit knapp: Aufgabe mit drei Sternen mündlich, den Stab nur zeigen.\nErwartetes Ergebnis\n– Die Münze taucht beim Gießen auf und klebt noch an derselben Stelle.\n– Gezeichnet: im Wasser steiler, in der Luft flacher, Knick an der Oberfläche.\nSicherheit\n– Verschüttetes Wasser sofort aufwischen. Münzen und Knete nicht in den Mund. Glas nur bei der Lehrkraft.\n– Es wird keine Lampe gebraucht. Falls doch: niemandem in die Augen leuchten. Nie in die Sonne schauen.\nOrganisation\n– Wasser erst zum Versuch ausgeben und vor dem Zeichnen wegstellen.",
+  "sachanalyse": "Wann wir etwas sehen\n– Man sieht einen Gegenstand nur, wenn Licht von ihm ins Auge gelangt, ob er selbst leuchtet oder Licht zurückwirft [[boeschl18 125]]\n– Das Auge sendet nichts aus, es empfängt Licht [[leisehen]]\n– In gleichmäßigen Stoffen wie Luft breitet sich Licht geradlinig aus [[leilstr]]\n– Der Lichtstrahl ist ein Modell: eine gerade Linie, mit der sich der Weg des Lichts zeichnen lässt [[leilstr]]\nLicht wird gebrochen\n– Geht Licht schräg von einem durchsichtigen Stoff in einen anderen, etwa von Wasser in Luft, ändert es an der Grenze die Richtung [[leibrech]]\n– Der Grund ist, dass Licht in verschiedenen Stoffen verschieden schnell ist [[leibrech]]\n– Die Münze im Wasser scheint höher zu liegen, als sie wirklich liegt [[leimuenz]]\n– Die Münze bleibt am Ort, nur das Licht nimmt einen anderen Weg [[lmulicht 30]]\n– Auch ein Stab im Wasserglas wirkt deshalb geknickt [[leibheim]]\nWas Kinder mitbringen\n– Viele Kinder denken sich einen Blick, der aus dem Auge kommt [[boeschl18 127–128]]\n– Der Sehvorgang mit Lichtquelle, Körper und Auge ist deutlich schwerer als die Schattenbildung [[boeschl18 135]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass man zum Sehen Licht braucht, und haben Erfahrung damit, dass sich Licht geradeaus ausbreitet. Sie können zu zweit nach Schritten arbeiten, mit dem Lineal zeichnen und eine Beobachtung in Sätzen notieren.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Vermutung aufschreiben und von der Beobachtung trennen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit mit verteilten Aufgaben an einem Versuch arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "wissen, dass Licht sich in der Luft geradeaus ausbreitet",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Blick geht vom Auge zur Münze, nicht das Licht von der Münze ins Auge.",
+     "b": [
+      "boeschl18",
+      "127–128"
+     ]
+    },
+    {
+     "t": "Die Münze ist im Wasser hochgeschwommen oder verrutscht."
+    },
+    {
+     "t": "Das Wasser zieht oder vergrößert die Münze, bis sie über den Rand schaut."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Hilfekarte mit Satzanfängen und geordnete Streifen für Kinder, die mehr Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Steilheit vergleichen, Pia schriftlich widerlegen und eine weitere Idee prüfen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Wasseroberfläche, Richtung, steiler und flacher an der Skizze zeigen und mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Schalen, Münzen und Knete vorher bereitstellen und den Blickwinkel selbst ausprobieren",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Den Versuch mit den echten Schalen ausprobieren: Die Münze muss verdeckt sein und bei voller Schale ganz auftauchen.",
+    "tage": 2
+   },
+   {
+    "t": "Je Paar Schale, Münze, Knete, Becher und Tuch auf einem Tablett zusammenstellen",
+    "tage": 1
+   },
+   {
+    "t": "Ablaufstreifen und Hilfekarten drucken und schneiden, Bildkarte und Blätter drucken",
+    "tage": 1
+   },
+   {
+    "t": "Becher mit Wasser füllen und auf einem Seitentisch bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ablaufstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Münze mit Knete in die Schale kleben",
+      "r": ""
+     },
+     {
+      "v": "Zurückgehen, bis der Rand die Münze verdeckt",
+      "r": ""
+     },
+     {
+      "v": "Kopf still halten",
+      "r": ""
+     },
+     {
+      "v": "Das andere Kind gießt langsam Wasser ein",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Hilfekarte Erklären",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich sehe etwas, wenn Licht von dort …",
+      "r": ""
+     },
+     {
+      "v": "Das Licht geht von der Münze durch das Wasser nach …",
+      "r": ""
+     },
+     {
+      "v": "An der Wasseroberfläche ändert das Licht …",
+      "r": ""
+     },
+     {
+      "v": "Die Münze selbst …",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lichtweg für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "bilder/sachunterricht/muenze-wasser.svg"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Warum sehen wir die Münze erst mit Wasser?\n\nSehen:  Licht kommt von dort ins Auge.\n\nOhne Wasser:  Der Rand hält das Licht von der Münze auf.\n\nMit Wasser:  An der Wasseroberfläche ändert das Licht die Richtung.\n             Im Wasser verläuft es steiler, in der Luft flacher.\n             So kommt es über den Rand ins Auge.\n\nDie Münze bleibt liegen. Nur das Licht nimmt einen anderen Weg.\nDas heißt Lichtbrechung."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie viel Wasser braucht die Münze?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar einen Löffel: „Gießt Löffel für Löffel. Ab wann seht ihr den ersten Rand der Münze, ab wann die ganze?“\nFragt: „Warum reicht ein kleiner Schluck noch nicht?“ und lässt am Tafelbild zeigen, wo das Licht aus dem Wasser kommt.",
+   "kinder": "Zählen die Löffel, halten den Kopf still und melden erst den Rand, dann die ganze Münze.\nSagen: „Bei wenig Wasser knickt das Licht zu weit unten. Dann trifft es noch den Rand der Schale.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Esslöffel, Schale mit Münze, Becher mit Wasser"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Skizzen früh fertig sind. Die Kinder verbinden die Wasserhöhe mit dem Lichtweg und sehen, dass nicht das bloße Nasswerden die Münze sichtbar macht."
+  },
+  "dida": {
+   "exemplar": "Die Münze in der Schale zeigt an einem einzigen, gut überprüfbaren Fall, dass das Gesehene davon abhängt, welchen Weg das Licht ins Auge nimmt. Dasselbe gilt für den geknickt wirkenden Stab und für jeden Gegenstand unter Wasser. Weil sich nichts bewegt außer dem Wasserstand, bleibt als Erklärung nur das Licht.",
+   "gegenwart": "Im Schwimmbad, in der Badewanne und am Trinkglas begegnet den Kindern, dass Dinge unter Wasser anders liegen oder geknickt aussehen. Meist halten sie das für eine Laune des Wassers. In der Stunde bekommt die vertraute Beobachtung einen Grund, den sie selbst zeichnen können.",
+   "zukunft": "Der Satz, dass Licht vom Gegenstand ins Auge kommen muss, trägt später die Erklärung von Spiegeln, Schatten und Farben. Die Richtungsänderung an einer Grenze wird in der Physik zur Lichtbrechung bei Linsen und Brillen ausgebaut. Das Zeichnen eines Lichtwegs ist dafür das erste Werkzeug.",
+   "struktur": "Sichtbar ist die Münze nur, wenn Licht von ihr ins Auge gelangt. Ohne Wasser läuft es geradeaus, und was über den Rand käme, geht am Auge vorbei. Mit Wasser ändert es an der Oberfläche die Richtung und kommt ins Auge. Verändert wird nur der Weg des Lichts, nicht der Ort der Münze.",
+   "zugang": "Die Münze verschwindet vor den Augen des Kindes und kommt wieder, ohne dass jemand sie berührt. Dieser Widerspruch zum Alltagswissen erzeugt die Frage. Anschaulich wird die Antwort durch die Seitenansicht, in der das Kind den unsichtbaren Lichtweg mit dem Lineal sichtbar macht.",
+   "bildung": "Die Kinder erfahren, dass die Augen nicht immer zeigen, wo etwas wirklich ist, und dass sich das erklären lässt. Sie erleben sich als Forschende, die eine überraschende Beobachtung nicht als Trick abtun. Bildungsziel ist, eigene Erklärungen an der Sache zu prüfen und zu ändern.",
+   "reduktion": "Gezeichnet wird nur das eine Lichtbündel, das ins Auge führt, als Linie. Einfallslot, Winkel, Geschwindigkeit des Lichts in Wasser und das scheinbar höher liegende Bild als Konstruktion bleiben weg. „Ändert die Richtung, im Wasser steiler, in der Luft flacher“ ist vereinfacht, für diesen schrägen Blick aber richtig.",
+   "lernaufgabe": "„Die Münze ist hinter dem Rand versteckt und bleibt festgeklebt. Warum siehst du sie, sobald Wasser in der Schale ist? Zeichne den Weg des Lichts und erkläre.“ Die Aufgabe lässt Vermutungen zu, zwingt aber dazu, sie an der Knete, an der Beobachtung und an der Skizze zu messen.",
+   "methodik": "Zuerst wird geklärt, wann man etwas sieht, dann erst kommt das Wasser ins Spiel. Der Versuch läuft zu zweit statt als Vorführung, weil das Auftauchen nur aus einem bestimmten Blickpunkt zu sehen ist. Die Kinder zeichnen auf eine Vorlage ohne Lösung, bevor die fertige Bildkarte gezeigt wird.",
+   "diff": "Alle vermuten, führen den Versuch durch und zeichnen den Lichtweg. Basis arbeitet mit geordneten Streifen, Punkt P und Hilfekarte und darf mündlich erklären. Erweitert prüft eine weitere Idee, vergleicht die Steilheit und widerlegt Pia schriftlich. Die Lehrkraft entscheidet beim Zeichnen: Wer die Striche nicht beim Gegenstand beginnt, bekommt die Hilfekarte.",
+   "schwierig": "Kinder zeichnen den Pfeil vom Auge zur Münze: auf den Satz an der Tafel zeigen und fragen, woher das Licht kommt. Kinder sagen, die Münze sei hochgeschwommen: mit dem Finger an der Knete prüfen lassen. Kinder bewegen den Kopf und sehen die Münze schon vorher: Kinn auf die Fäuste stützen und neu beginnen.",
+   "momente": "Beim Vermuten: Nennt das Kind nur, was geschieht, oder schon etwas über das Licht? Beim Versuch: Prüft es von sich aus, ob die Münze noch klebt? Beim Zeichnen: Beginnt der Weg an der Münze und knickt er an der Oberfläche? Beim Stab: Überträgt es den Satz ohne Hilfe?"
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Gießen schriftlich in einem Satz den Ausgang des Münzenversuchs vermuten.",
+   "Der Schüler kann zu zweit an einer Schale mit festgeklebter Münze mit still gehaltenem Kopf und nacheinander in beiden Rollen den Münzenversuch durchführen.",
+   "Der Schüler kann in der Seitenansicht der Schale mit zwei geraden Strichen und Pfeilspitzen den Weg des Lichts von der Münze ins Auge einzeichnen.",
+   "Der Schüler kann mit Hilfe der Skizze in eigenen Worten begründen, warum die Münze erst mit Wasser zu sehen ist, obwohl sie liegen bleibt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Protokoll: Die Münze taucht auf",
+   "s": {
+    "titel": "Die Münze taucht auf",
+    "klasse": "4",
+    "lin": "4",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "text": "**Ihr braucht:** eine Schale, eine Münze mit Knete, einen Becher Wasser, ein Tuch.\n**Sicherheit:** Gießt langsam und wischt Wasser sofort auf. Die Münze kommt nicht in den Mund. Schaut nie in die Sonne.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "**Vermute vor dem Gießen:** Die Münze ist hinter dem Rand versteckt. Was passiert, wenn Wasser dazukommt?",
+     "loesung": "Eigene Vermutung, zum Beispiel: Ich sehe die Münze wieder.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "**Beobachte:** Zeichne, was du in der Schale siehst. Bewege deinen Kopf nicht.",
+     "loesung": "Ohne Wasser ist nur die leere Schale mit dem Rand zu sehen. Mit Wasser ist die Münze zu sehen.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 62,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "ohne Wasser\nmit Wasser",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Schreibe auf, was sich geändert hat. Hat sich die Münze bewegt?",
+     "loesung": "Erst mit Wasser sehe ich die Münze. Sie klebt noch an derselben Stelle und hat sich nicht bewegt.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "**Zeichne** mit dem Lineal den Weg des Lichts: von der Münze zum Punkt P und von P ins Auge. Male Pfeilspitzen dorthin, wohin das Licht geht.",
+     "loesung": "Zwei gerade Striche von der Münze über P ins Auge, die Pfeile zeigen zum Auge. Der Knick liegt an der Wasseroberfläche.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjMwIDQwIDU2MCAyODUiIHdpZHRoPSI1NjAiIGhlaWdodD0iMjg1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIwMCIgeT0iMTkwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjExMCIgZmlsbD0iI2Q2ZWVmYiIvPjxwYXRoIGQ9Ik0yMDAgMTkwSDQyMCIgc3Ryb2tlPSIjM2Y4NmQ2IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yMDAgMTgwVjMwMEg0MjBWMTgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iNSIvPjxwYXRoIGQ9Ik0zMDYgMjk4UTMwOCAyOTMgMzE4IDI5M1EzMjggMjkzIDMzMCAyOThaIiBmaWxsPSIjN2JiZjZhIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGVsbGlwc2UgY3g9IjMxOCIgY3k9IjI5MiIgcng9IjE3IiByeT0iNC41IiBmaWxsPSIjZjZjNDQ1IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDc4IDg5KSByb3RhdGUoMzMpIj48cGF0aCBkPSJNLTI3IDBRMCAtMjMgMjcgMFEwIDIzIC0yNyAwWiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9IjQiIHI9IjEwIiBmaWxsPSIjM2Y4NmQ2IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iNiIgcj0iNC41IiBmaWxsPSIjMWUyNjMzIi8+PC9nPjx0ZXh0IHg9Ijc4IiB5PSI1NiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyI+QXVnZTwvdGV4dD48dGV4dCB4PSI0MzIiIHk9IjE5NCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0ibm9ybWFsIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxZTI2MzMiPldhc3Nlcm9iZXJmbMOkY2hlPC90ZXh0Pjx0ZXh0IHg9IjM1MCIgeT0iMTYwIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSJub3JtYWwiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzFlMjYzMyI+THVmdDwvdGV4dD48dGV4dCB4PSIzNDUiIHk9IjIzMiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0ibm9ybWFsIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxZTI2MzMiPldhc3NlcjwvdGV4dD48dGV4dCB4PSIzMzgiIHk9IjI4MiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMWUyNjMzIj5Nw7xuemU8L3RleHQ+PHRleHQgeD0iMzE4IiB5PSIzMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyI+YXVmIEtuZXRlPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMjQwIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSJub3JtYWwiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMxZTI2MzMiPlJhbmQgZGVyIFNjaGFsZTwvdGV4dD48cGF0aCBkPSJNMTkyIDIzMkwxOTggMjE1IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGNpcmNsZSBjeD0iMjM1IiBjeT0iMTkwIiByPSI1LjUiIGZpbGw9IiMxZTI2MzMiLz48dGV4dCB4PSIyMzUiIHk9IjEyOCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyI+UHVua3QgUDwvdGV4dD48cGF0aCBkPSJNMjM1IDEzNVYxODEiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1kYXNoYXJyYXk9IjMgNCIvPjwvc3ZnPg==",
+     "ratio": 0.5089285714285714,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Schale von der Seite, bei P kommt das Licht aus dem Wasser",
+     "bmm": 165,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjMwIDQwIDU2MCAyODUiIHdpZHRoPSI1NjAiIGhlaWdodD0iMjg1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIwMCIgeT0iMTkwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjExMCIgZmlsbD0iI2Q2ZWVmYiIvPjxwYXRoIGQ9Ik0yMDAgMTkwSDQyMCIgc3Ryb2tlPSIjM2Y4NmQ2IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yMDAgMTgwVjMwMEg0MjBWMTgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iNSIvPjxwYXRoIGQ9Ik0zMDYgMjk4UTMwOCAyOTMgMzE4IDI5M1EzMjggMjkzIDMzMCAyOThaIiBmaWxsPSIjN2JiZjZhIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGVsbGlwc2UgY3g9IjMxOCIgY3k9IjI5MiIgcng9IjE3IiByeT0iNC41IiBmaWxsPSIjZjZjNDQ1IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDc4IDg5KSByb3RhdGUoMzMpIj48cGF0aCBkPSJNLTI3IDBRMCAtMjMgMjcgMFEwIDIzIC0yNyAwWiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9IjQiIHI9IjEwIiBmaWxsPSIjM2Y4NmQ2IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iNiIgcj0iNC41IiBmaWxsPSIjMWUyNjMzIi8+PC9nPjx0ZXh0IHg9Ijc4IiB5PSI1NiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyI+QXVnZTwvdGV4dD48dGV4dCB4PSI0MzIiIHk9IjE5NCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0ibm9ybWFsIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxZTI2MzMiPldhc3Nlcm9iZXJmbMOkY2hlPC90ZXh0Pjx0ZXh0IHg9IjM1MCIgeT0iMTYwIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSJub3JtYWwiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzFlMjYzMyI+THVmdDwvdGV4dD48dGV4dCB4PSIzNDUiIHk9IjIzMiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0ibm9ybWFsIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxZTI2MzMiPldhc3NlcjwvdGV4dD48dGV4dCB4PSIzMzgiIHk9IjI4MiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMWUyNjMzIj5Nw7xuemU8L3RleHQ+PHRleHQgeD0iMzE4IiB5PSIzMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyI+YXVmIEtuZXRlPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMjQwIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSJub3JtYWwiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMxZTI2MzMiPlJhbmQgZGVyIFNjaGFsZTwvdGV4dD48cGF0aCBkPSJNMTkyIDIzMkwxOTggMjE1IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBhdGggZD0iTTMxOCAyOTJMMjM1IDE5MEw4MCA5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDkyZDIwIiBzdHJva2Utd2lkdGg9IjMuNSIvPjxwYXRoIGQ9Ik0yODUuNCAyNDAuOEwyNzIuNCAyMzUuOUwyNzQuNSAyNDkuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDkyZDIwIiBzdHJva2Utd2lkdGg9IjMuNSIvPjxwYXRoIGQ9Ik0xNjMuNiAxMzUuNkwxNDkuOCAxMzUuMEwxNTYuMCAxNDcuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDkyZDIwIiBzdHJva2Utd2lkdGg9IjMuNSIvPjxjaXJjbGUgY3g9IjIzNSIgY3k9IjE5MCIgcj0iNS41IiBmaWxsPSIjMWUyNjMzIi8+PHRleHQgeD0iMjM1IiB5PSIxMjgiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxZTI2MzMiPlB1bmt0IFA8L3RleHQ+PHBhdGggZD0iTTIzNSAxMzVWMTgxIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtZGFzaGFycmF5PSIzIDQiLz48L3N2Zz4=",
+       "ratio": 0.5089285714285714
+      }
+     ]
+    },
+    {
+     "anw": "Vergleiche deine Striche. Setze „Wasser“ und „Luft“ ein.",
+     "text": "Der Weg des Lichts verläuft steiler im [Wasser] und flacher in der [Luft].",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      1,
+      0
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "**Erkläre:** Pia sagt: „Die Münze ist hochgeschwommen. Darum sehe ich sie.“ Warum hat Pia nicht recht? Warum siehst du die Münze wirklich?",
+     "loesung": "Die Münze klebt mit Knete fest und liegt noch unten. Ich sehe etwas, wenn Licht von dort in mein Auge kommt. Das Licht von der Münze ändert an der Wasseroberfläche die Richtung. So kommt es über den Rand ins Auge.",
+     "niveau": 3,
+     "z": 5,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

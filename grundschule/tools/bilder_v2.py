@@ -1917,6 +1917,141 @@ def run(namen):
         print("✓", n)
 
 
+# ================================================================= Licht und Schatten
+KATZE = ("M-15 0 C-20 -14 -15 -28 -9 -34 C-15 -40 -15 -47 -13 -58 L-6 -52 C-3 -53 3 -53 6 -52 L13 -58 "
+         "C15 -47 15 -40 9 -34 C15 -28 20 -14 15 0 C24 -2 26 -12 24 -20 C23 -25 30 -26 31 -20 C33 -6 26 5 15 4 L-15 4 Z")
+
+
+def taschenlampe(x, y, s=1, rot=0):
+    """Lampe leuchtet nach rechts, die Öffnung liegt bei (x, y)."""
+    o = form("M-20 -8 L-6 -13 L0 -13 L0 13 L-6 13 L-20 8 Z", "#f6c445", dx=0, dy=-3, sw=2.4)
+    o += form(d_rr(-62, -8, 43, 16, 3), "#2d6cdf", dx=0, dy=-3, sw=2.4) + R(-46, -11, 12, 5, "#e2513b", 2, INK, 1.8)
+    o += E(0, 0, 3, 13, "#fff7d6", INK, 2)
+    return G(o, x, y, s, rot)
+
+
+def katze(x, y, s=1, f=ORANGE, st=INK, gesicht=True):
+    if not st:
+        return G(P(KATZE, f, None), x, y, s)
+    o = form(KATZE, f, dx=-3, dy=-1, sw=2.4 / max(s, .6))
+    if gesicht:
+        o += C(-5, -43, 1.8, INK, None) + C(5, -43, 1.8, INK, None) + P("M-3 -38 Q0 -35 3 -38", "none", INK, 1.6)
+    return G(o, x, y, s)
+
+
+@bild("sachunterricht/licht-schatten")
+def licht_schatten():
+    d = d_rr(56, 10, 234, 146, 8)
+    o = P(d, "#4b5a7a", None)
+    o += clip(d, E(186, 86, 104, 78, "#fdeaa8", None) + E(186, 86, 90, 66, "#fff6d2", None)
+              + katze(190, 158, 2.05, "#3a4766", None))
+    o += P(d, "none", INK, 2.6)
+    o += form("M8 156 L292 156 L292 188 Q292 192 288 192 L12 192 Q8 192 8 188 Z", "#c8874a", "#a8703a", dx=0, dy=-5, sw=2.6)
+    o += P("M75 152 L118 108 L118 176 L75 166 Z", "#fff2b8", None, extra=' opacity=".75"')
+    o += schatten(136, 177, 24, 4, .25) + katze(134, 174, .95)
+    o += taschenlampe(76, 160, 1, -6)
+    return o
+
+
+def _lampe_wand(y, fx, kopf, w=300):
+    """Seitenansicht: Lampe links, Katze bei fx, Wand rechts; die Schattenhöhe folgt aus dem Strahlensatz."""
+    lx, wx, h = 74, 246, 28.0
+    top = y - h * (wx - lx) / (fx - lx)
+    o = P(f"M{lx} {y} L{wx} {f2(y - 92)} L{wx} {y} Z", "#fff2b8", None)
+    o += P(f"M{fx} {f2(y - h)} L{wx} {f2(top)} L{wx} {y} L{fx} {y} Z", "#c3cad8", None)
+    o += L(lx, y, wx, top, "#d9a21b", 2, ' stroke-dasharray="6 5"')
+    o += R(wx, y - 98, 10, 98, "#ffffff", 0, INK, 2.4) + R(wx, top, 10, y - top, "#3a4766", 0, INK, 2)
+    o += L(8, y, 292, y, INK, 2.6)
+    o += katze(fx, y - 1.5, h / 58) + G(taschenlampe(0, 0, .8), lx, y - 11)
+    o += T(kopf, 10, y - 84, 13, INK, "start", 800)
+    return o
+
+
+@bild("sachunterricht/schattengroesse", 300, 250)
+def schattengroesse():
+    return _lampe_wand(112, 132, "nah an der Lampe") + _lampe_wand(236, 214, "nah an der Wand")
+
+
+@bild("sachunterricht/kernschatten", 300, 210)
+def kernschatten():
+    # Aufsicht: zwei Lampen links, Klotz in der Mitte, Wand rechts
+    a, b, (kx, k0, k1), wx = (56, 78), (56, 112), (130, 74, 116), 236
+
+    def auf(p, y):
+        return p[1] + (y - p[1]) * (wx - p[0]) / (kx - p[0])
+    a0, a1, b0, b1 = auf(a, k0), auf(a, k1), auf(b, k0), auf(b, k1)
+    o = R(56, 6, 180, 178, "#fff6d2", 0, None)
+    o += P(f"M{kx} {k0} L{wx} {f2(a0)} L{wx} {f2(a1)} L{kx} {k1} Z", "#c3cad8", None)
+    o += P(f"M{kx} {k0} L{wx} {f2(b0)} L{wx} {f2(b1)} L{kx} {k1} Z", "#c3cad8", None)
+    # Kernschatten = Schnitt beider Schattenräume
+    o += P(f"M{kx} {k0} L{wx} {f2(max(a0, b0))} L{wx} {f2(min(a1, b1))} L{kx} {k1} Z", "#3a4766", None)
+    for p in (a, b):
+        for k in (k0, k1):
+            o += L(p[0], p[1], wx, auf(p, k), "#d9a21b", 1.8, ' stroke-dasharray="5 5"')
+    o += form(d_rr(kx - 14, k0, 14, k1 - k0, 2), ROT, sw=2.4)
+    o += R(wx, 6, 9, 178, "#ffffff", 0, INK, 2.4)
+    o += taschenlampe(a[0], a[1], .72) + taschenlampe(b[0], b[1], .72)
+    o += T("Halb-", 250, (min(a0, b0) + max(a0, b0)) / 2 - 2, 11, INK, "start", 800) + T("schatten", 250, (min(a0, b0) + max(a0, b0)) / 2 + 10, 11, INK, "start", 800)
+    o += T("Kern-", 250, 93, 11, INK, "start", 800) + T("schatten", 250, 105, 11, INK, "start", 800)
+    o += T("Halb-", 250, (min(a1, b1) + max(a1, b1)) / 2 - 2, 11, INK, "start", 800) + T("schatten", 250, (min(a1, b1) + max(a1, b1)) / 2 + 10, 11, INK, "start", 800)
+    o += T("von oben gesehen", 146, 203, 12, INK, "middle", 700)
+    return o
+
+
+@bild("sachunterricht/lichtdurchlass", 300, 170)
+def lichtdurchlass():
+    o = ""
+    for i, (name, f, op, stern) in enumerate((("durchsichtig", "#dff1fb", .25, 1), ("durchscheinend", "#e9edf3", .88, .3), ("undurchsichtig", "#a8703a", 1, 0))):
+        x = 6 + i * 98
+        o += R(x, 10, 92, 122, "#4b5a7a", 8, INK, 2.4)
+        o += C(x + 46, 66, 40, "#fff2b8", None) + G(P("M0 -24 L7 -8 L24 -7 L11 4 L15 21 L0 12 L-15 21 L-11 4 L-24 -7 L-7 -8 Z", "#e2513b", INK, 2.4), x + 46, 66)
+        o += R(x + 12, 34, 68, 64, f, 3, None, extra=f' opacity="{op}"') + R(x + 12, 34, 68, 64, "none", 3, INK, 2.4)
+        if i == 0:
+            o += L(x + 20, 54, x + 34, 40, "#ffffff", 3) + L(x + 20, 68, x + 48, 40, "#ffffff", 3)
+        o += T(name, x + 46, 152, 12, INK, "middle", 800)
+    return o
+
+
+@bild("sachunterricht/muenze-wasser", 320, 190)
+def muenze_wasser():
+    o = ""
+    for i in (0, 1):
+        x = 8 + i * 160
+        bx, by, bw, bh = x + 62, 104, 78, 56      # Schale
+        mx, my = bx + 46, by + bh - 5              # Münze
+        rand = (bx, by)
+        if i:
+            o += R(bx, by + 10, bw, bh - 10, "#bfe3f7", 0, None) + L(bx, by + 10, bx + bw, by + 10, "#3f86d6", 2)
+        o += P(f"M{bx} {by} L{bx} {by + bh} L{bx + bw} {by + bh} L{bx + bw} {by}", "none", INK, 4)
+        o += E(mx, my, 11, 3.6, "#f6c445", INK, 2)
+        ax, ay = x + 18, 62
+        if i:
+            # Lichtweg: Münze -> Wasseroberfläche -> knapp über den Rand -> Auge
+            kx, ky = bx + 14.5, by + 10
+            o += L(mx, my - 3, kx, ky, "#e2513b", 2.6) + pfeil(kx, ky, ax + 12, ay + 5, "#e2513b", 2.6, 8)
+        else:
+            sx, sy = bx, by + 13                  # Licht trifft die Schalenwand
+            o += pfeil(mx, my - 3, sx + 4, sy + 9, "#e2513b", 2.6, 8)
+            o += L(rand[0], rand[1], ax + 12, ay + 5, "#94a3b8", 2, ' stroke-dasharray="5 5"')
+        o += G(ic_auge(), ax - 2, ay, .42)
+        o += T("ohne Wasser" if not i else "mit Wasser", x + 78, 182, 13, INK, "middle", 800)
+        o += T("nicht zu sehen" if not i else "zu sehen", x + 78, 24, 12, "#4b5563", "middle", 700)
+    return o
+
+
+@bild("sachunterricht/schattenstab", 320, 190)
+def schattenstab():
+    o = form("M8 132 L312 132 L312 182 L8 182 Z", "#bfe3c6", "#9fd0a9", dx=0, dy=-4, sw=2.4)
+    o += P("M40 118 Q160 -40 280 118", "none", "#d9a21b", 2, ' stroke-dasharray="5 6"')
+    # Blick nach Süden: Osten links, die Schatten fallen zum Betrachter hin
+    for (sx, sy, tx, ty, name, ax) in ((44, 104, 280, 158, "Morgen", 44), (160, 36, 160, 160, "Mittag", 160), (276, 104, 40, 158, "Abend", 276)):
+        o += L(160, 140, tx, ty, "#4b5a7a", 7, ' opacity=".8"')
+        o += sonne(sx, sy, 13, 8)
+        o += T(name, ax if name != "Mittag" else 206, sy - 37 if name != "Mittag" else 30, 13, INK, "middle" if name != "Mittag" else "start", 800)
+    o += L(160, 140, 160, 92, INK, 8) + L(160, 139, 160, 93, "#c8874a", 4)
+    return o
+
+
 if __name__ == "__main__":
     import bilder_v2 as _m
     import bilder_v2_mathe  # noqa: F401  (registriert die Mathe-Bilder)
