@@ -1,0 +1,288 @@
+{
+ "thema": "sachunterricht/medien-nutzung",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Womit kann ich hören?",
+   "kurz": "Radio, Zeitung, Fernseher und Buch: entscheiden, was man hören oder sehen kann, und ein Gerät passend auswählen.",
+   "s": {
+    "titel": "Hören oder sehen?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Kreuze an.",
+     "text": "Womit kannst du etwas hören?\n+ [Bild 1] Radio\n- [Bild 2] Zeitung\n+ [Bild 3] Fernseher\n- [Bild 4] Buch",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNDAgMjAwJyB3aWR0aD0nMjQwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxsaW5lIHgxPSc3MCcgeTE9JzY1JyB4Mj0nMTkwJyB5Mj0nMTUnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc2JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cmVjdCB4PScyNScgeT0nNjUnIHdpZHRoPScxOTAnIGhlaWdodD0nMTEwJyByeD0nMTQnIGZpbGw9JyNkZGQnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc2JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc4MCcgY3k9JzEyMCcgcj0nMzUnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nODAnIGN5PScxMjAnIHI9JzEyJyBmaWxsPScjNjY2Jy8+PHJlY3QgeD0nMTM1JyB5PSc4OCcgd2lkdGg9JzYyJyBoZWlnaHQ9JzIyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzE1MCcgY3k9JzE0Micgcj0nMTAnIGZpbGw9JyM2NjYnLz48Y2lyY2xlIGN4PScxODInIGN5PScxNDInIHI9JzEwJyBmaWxsPScjNjY2Jy8+PC9zdmc+",
+       "ratio": 0.8333
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNDAgMjAwJyB3aWR0aD0nMjQwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzMwJyB5PScxNScgd2lkdGg9JzE4MCcgaGVpZ2h0PScxNzAnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nNDUnIHk9JzMwJyB3aWR0aD0nMTUwJyBoZWlnaHQ9JzI4JyBmaWxsPScjNDQ0Jy8+PHJlY3QgeD0nNDUnIHk9JzcyJyB3aWR0aD0nNjgnIGhlaWdodD0nNTUnIGZpbGw9JyNiYmInIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTEyOCA3OCBIMTk1IE0xMjggOTggSDE5NSBNMTI4IDExOCBIMTk1IE00NSAxNDUgSDE5NSBNNDUgMTY1IEgxOTUnIHN0cm9rZT0nIzU1NScgc3Ryb2tlLXdpZHRoPSc2Jy8+PC9zdmc+",
+       "ratio": 0.8333
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNDAgMjAwJyB3aWR0aD0nMjQwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J004NSA2IEwxMjAgMjQgTDE1OCA2JyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nMTUnIHk9JzIwJyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzEzNScgcng9JzEwJyBmaWxsPScjNTU1JyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nMjgnIHk9JzMzJyB3aWR0aD0nMTg0JyBoZWlnaHQ9JzEwOScgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PScxNzAnIGN5PSc2MCcgcj0nMTYnIGZpbGw9JyNiYmInIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTI4IDE0MiBMOTAgNzUgTDEzNSAxMjAgTDE2MCAxMDAgTDIxMiAxNDIgWicgZmlsbD0nIzk5OScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNMTIwIDE1NSBWMTc2IE03NSAxODAgSDE2NScgZmlsbD0nbm9uZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjwvc3ZnPg==",
+       "ratio": 0.8333
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNDAgMjAwJyB3aWR0aD0nMjQwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00xMjAgNTAgQzkwIDI1IDQ1IDI1IDE4IDQwIFYxNjUgQzQ1IDE1MCA5MCAxNTAgMTIwIDE3NSBDMTUwIDE1MCAxOTUgMTUwIDIyMiAxNjUgVjQwIEMxOTUgMjUgMTUwIDI1IDEyMCA1MCBaJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00xMjAgNTAgVjE3NScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J000MCA2NSBRNzAgNTUgOTggNjggTTQwIDkwIFE3MCA4MCA5OCA5MyBNNDAgMTE1IFE3MCAxMDUgOTggMTE4IE0xNDIgNjggUTE3MCA1NSAyMDAgNjUgTTE0MiA5MyBRMTcwIDgwIDIwMCA5MCBNMTQyIDExOCBRMTcwIDEwNSAyMDAgMTE1JyBmaWxsPSdub25lJyBzdHJva2U9JyM1NTUnIHN0cm9rZS13aWR0aD0nNScvPjwvc3ZnPg==",
+       "ratio": 0.8333
+      }
+     ],
+     "bh": 19,
+     "typ": "auswahl",
+     "niveau": 1
+    },
+    {
+     "anw": "Was passt? Kreuze an.",
+     "text": "Mia will ein Igelbild lange ansehen.\n- [Bild 1] Radio\n+ [Bild 4] Buch\nPapa kocht. Er will dabei die Nachrichten hören.\n+ [Bild 1] Radio\n- [Bild 2] Zeitung\n- [Bild 4] Buch",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNDAgMjAwJyB3aWR0aD0nMjQwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxsaW5lIHgxPSc3MCcgeTE9JzY1JyB4Mj0nMTkwJyB5Mj0nMTUnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc2JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cmVjdCB4PScyNScgeT0nNjUnIHdpZHRoPScxOTAnIGhlaWdodD0nMTEwJyByeD0nMTQnIGZpbGw9JyNkZGQnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc2JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc4MCcgY3k9JzEyMCcgcj0nMzUnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nODAnIGN5PScxMjAnIHI9JzEyJyBmaWxsPScjNjY2Jy8+PHJlY3QgeD0nMTM1JyB5PSc4OCcgd2lkdGg9JzYyJyBoZWlnaHQ9JzIyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzE1MCcgY3k9JzE0Micgcj0nMTAnIGZpbGw9JyM2NjYnLz48Y2lyY2xlIGN4PScxODInIGN5PScxNDInIHI9JzEwJyBmaWxsPScjNjY2Jy8+PC9zdmc+",
+       "ratio": 0.8333
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNDAgMjAwJyB3aWR0aD0nMjQwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzMwJyB5PScxNScgd2lkdGg9JzE4MCcgaGVpZ2h0PScxNzAnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nNDUnIHk9JzMwJyB3aWR0aD0nMTUwJyBoZWlnaHQ9JzI4JyBmaWxsPScjNDQ0Jy8+PHJlY3QgeD0nNDUnIHk9JzcyJyB3aWR0aD0nNjgnIGhlaWdodD0nNTUnIGZpbGw9JyNiYmInIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTEyOCA3OCBIMTk1IE0xMjggOTggSDE5NSBNMTI4IDExOCBIMTk1IE00NSAxNDUgSDE5NSBNNDUgMTY1IEgxOTUnIHN0cm9rZT0nIzU1NScgc3Ryb2tlLXdpZHRoPSc2Jy8+PC9zdmc+",
+       "ratio": 0.8333
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNDAgMjAwJyB3aWR0aD0nMjQwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J004NSA2IEwxMjAgMjQgTDE1OCA2JyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nMTUnIHk9JzIwJyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzEzNScgcng9JzEwJyBmaWxsPScjNTU1JyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nMjgnIHk9JzMzJyB3aWR0aD0nMTg0JyBoZWlnaHQ9JzEwOScgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PScxNzAnIGN5PSc2MCcgcj0nMTYnIGZpbGw9JyNiYmInIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTI4IDE0MiBMOTAgNzUgTDEzNSAxMjAgTDE2MCAxMDAgTDIxMiAxNDIgWicgZmlsbD0nIzk5OScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNMTIwIDE1NSBWMTc2IE03NSAxODAgSDE2NScgZmlsbD0nbm9uZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjwvc3ZnPg==",
+       "ratio": 0.8333
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNDAgMjAwJyB3aWR0aD0nMjQwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00xMjAgNTAgQzkwIDI1IDQ1IDI1IDE4IDQwIFYxNjUgQzQ1IDE1MCA5MCAxNTAgMTIwIDE3NSBDMTUwIDE1MCAxOTUgMTUwIDIyMiAxNjUgVjQwIEMxOTUgMjUgMTUwIDI1IDEyMCA1MCBaJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00xMjAgNTAgVjE3NScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J000MCA2NSBRNzAgNTUgOTggNjggTTQwIDkwIFE3MCA4MCA5OCA5MyBNNDAgMTE1IFE3MCAxMDUgOTggMTE4IE0xNDIgNjggUTE3MCA1NSAyMDAgNjUgTTE0MiA5MyBRMTcwIDgwIDIwMCA5MCBNMTQyIDExOCBRMTcwIDEwNSAyMDAgMTE1JyBmaWxsPSdub25lJyBzdHJva2U9JyM1NTUnIHN0cm9rZS13aWR0aD0nNScvPjwvc3ZnPg==",
+       "ratio": 0.8333
+      }
+     ],
+     "bh": 18,
+     "typ": "auswahl",
+     "niveau": 2
+    },
+    {
+     "anw": "Kreuze an. Erzähle, warum.",
+     "text": "Radio und Fernseher haben keinen Ton. Was hilft dir noch?\n- [Bild 1] Radio\n+ [Bild 3] Fernseher",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNDAgMjAwJyB3aWR0aD0nMjQwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxsaW5lIHgxPSc3MCcgeTE9JzY1JyB4Mj0nMTkwJyB5Mj0nMTUnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc2JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cmVjdCB4PScyNScgeT0nNjUnIHdpZHRoPScxOTAnIGhlaWdodD0nMTEwJyByeD0nMTQnIGZpbGw9JyNkZGQnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc2JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc4MCcgY3k9JzEyMCcgcj0nMzUnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nODAnIGN5PScxMjAnIHI9JzEyJyBmaWxsPScjNjY2Jy8+PHJlY3QgeD0nMTM1JyB5PSc4OCcgd2lkdGg9JzYyJyBoZWlnaHQ9JzIyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzE1MCcgY3k9JzE0Micgcj0nMTAnIGZpbGw9JyM2NjYnLz48Y2lyY2xlIGN4PScxODInIGN5PScxNDInIHI9JzEwJyBmaWxsPScjNjY2Jy8+PC9zdmc+",
+       "ratio": 0.8333
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNDAgMjAwJyB3aWR0aD0nMjQwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzMwJyB5PScxNScgd2lkdGg9JzE4MCcgaGVpZ2h0PScxNzAnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nNDUnIHk9JzMwJyB3aWR0aD0nMTUwJyBoZWlnaHQ9JzI4JyBmaWxsPScjNDQ0Jy8+PHJlY3QgeD0nNDUnIHk9JzcyJyB3aWR0aD0nNjgnIGhlaWdodD0nNTUnIGZpbGw9JyNiYmInIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTEyOCA3OCBIMTk1IE0xMjggOTggSDE5NSBNMTI4IDExOCBIMTk1IE00NSAxNDUgSDE5NSBNNDUgMTY1IEgxOTUnIHN0cm9rZT0nIzU1NScgc3Ryb2tlLXdpZHRoPSc2Jy8+PC9zdmc+",
+       "ratio": 0.8333
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNDAgMjAwJyB3aWR0aD0nMjQwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J004NSA2IEwxMjAgMjQgTDE1OCA2JyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nMTUnIHk9JzIwJyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzEzNScgcng9JzEwJyBmaWxsPScjNTU1JyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nMjgnIHk9JzMzJyB3aWR0aD0nMTg0JyBoZWlnaHQ9JzEwOScgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PScxNzAnIGN5PSc2MCcgcj0nMTYnIGZpbGw9JyNiYmInIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTI4IDE0MiBMOTAgNzUgTDEzNSAxMjAgTDE2MCAxMDAgTDIxMiAxNDIgWicgZmlsbD0nIzk5OScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNMTIwIDE1NSBWMTc2IE03NSAxODAgSDE2NScgZmlsbD0nbm9uZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjwvc3ZnPg==",
+       "ratio": 0.8333
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNDAgMjAwJyB3aWR0aD0nMjQwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00xMjAgNTAgQzkwIDI1IDQ1IDI1IDE4IDQwIFYxNjUgQzQ1IDE1MCA5MCAxNTAgMTIwIDE3NSBDMTUwIDE1MCAxOTUgMTUwIDIyMiAxNjUgVjQwIEMxOTUgMjUgMTUwIDI1IDEyMCA1MCBaJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00xMjAgNTAgVjE3NScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J000MCA2NSBRNzAgNTUgOTggNjggTTQwIDkwIFE3MCA4MCA5OCA5MyBNNDAgMTE1IFE3MCAxMDUgOTggMTE4IE0xNDIgNjggUTE3MCA1NSAyMDAgNjUgTTE0MiA5MyBRMTcwIDgwIDIwMCA5MCBNMTQyIDExOCBRMTcwIDEwNSAyMDAgMTE1JyBmaWxsPSdub25lJyBzdHJva2U9JyM1NTUnIHN0cm9rZS13aWR0aD0nNScvPjwvc3ZnPg==",
+       "ratio": 0.8333
+      }
+     ],
+     "bh": 18,
+     "typ": "auswahl",
+     "niveau": 3
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Informieren, unterhalten oder werben?",
+   "kurz": "Die Absicht von Beiträgen erkennen, selbst in drei Absichten schreiben und versteckte Werbung in einem Film aufspüren.",
+   "s": {
+    "titel": "Was will der Beitrag von dir?",
+    "groesse": 15,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Medien haben eine Absicht",
+     "text": "**informieren:** Du erfährst etwas.\n**unterhalten:** Du sollst Spaß haben.\n**werben:** Du sollst etwas kaufen oder haben wollen.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Was will der Beitrag vor allem? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Beitrag",
+       "informieren",
+       "unterhalten",
+       "werben"
+      ],
+      [
+       "Morgen regnet es in Erfurt.",
+       "☒",
+       "☐",
+       "☐"
+      ],
+      [
+       "Im Trickfilm tanzt ein Bär auf Rollschuhen.",
+       "☐",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Nur heute: 2 Becher Eis zum Preis von 1!",
+       "☐",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Die Bücherei bleibt am Montag zu.",
+       "☐[x]",
+       "☐",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 34, 34, 24",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe über ein Fahrrad drei Sätze: Der erste informiert, der zweite unterhält, der dritte wirbt.",
+     "loesung": "Zum Beispiel: Ein Fahrrad hat zwei Räder. Mein Rad quietscht so laut, dass alle Enten lachen. Kauf jetzt den Blitzflitzer!",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Löwe Leo erklärt im Film lustig, wie Löwen leben. Dann ruft er: „Echte Löwenfans essen Leo-Kekse!“ Welche Absichten hat der Film? Warum ist er vorher so lustig?",
+     "loesung": "Er informiert, unterhält und wirbt. Weil man gern zusieht und Leo mag, will man eher seine Kekse.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Von der Zeitung bis zum Internet",
+   "kurz": "Wann kamen Buchdruck, Zeitung, Radio, Fernsehen und Internet? Ordnen, rechnen und eine Behauptung prüfen.",
+   "s": {
+    "titel": "Wie Nachrichten zu uns kommen",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Aus der Geschichte der Medien",
+     "text": "Um 1450 erfand Johannes Gutenberg den Buchdruck mit beweglichen Buchstaben. Nun konnte man Texte viel schneller herstellen. Die älteste bekannte Wochenzeitung erschien 1605. In Deutschland gab es 1923 die erste Radiosendung. 1935 begann in Berlin das regelmäßige Fernsehen. In den 1990er Jahren breiteten sich Computer und Internet stark aus.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Lies den Kasten und fülle die Tabelle aus.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wann?",
+       "Was war neu?",
+       "Was kann man damit tun?"
+      ],
+      [
+       "um 1450",
+       "Buchdruck",
+       "lesen"
+      ],
+      [
+       "1605",
+       "[Wochenzeitung]",
+       "[lesen]"
+      ],
+      [
+       "1923",
+       "[Radio]",
+       "[hören]"
+      ],
+      [
+       "1935",
+       "[Fernsehen]",
+       "[sehen und hören]"
+      ],
+      [
+       "1990er Jahre",
+       "[Internet]",
+       "[lesen, hören, sehen]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "30, 55, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Frau Berg wurde 1928 geboren. Kreuze an.",
+     "text": "Was gab es bei ihrer Geburt schon?\n+ Zeitung\n+ Radio\n- Fernsehen\n- Internet",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl",
+     "niveau": 2
+    },
+    {
+     "anw": "Wie viele Jahre nach ihrer Geburt begann das regelmäßige Fernsehen? Rechne.",
+     "loesung": "1935 − 1928 = 7. Es begann 7 Jahre später.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Paul sagt: „Kommt ein neues Medium, dann verschwindet das alte.“ Stimmt das? Begründe mit einem Beispiel.",
+     "loesung": "Nein. Zeitung und Radio gibt es heute noch, obwohl später Fernsehen und Internet kamen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

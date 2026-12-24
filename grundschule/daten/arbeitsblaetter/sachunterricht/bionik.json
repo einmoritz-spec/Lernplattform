@@ -1,0 +1,133 @@
+{
+ "thema": "sachunterricht/bionik",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Von der Natur abgeschaut: Was ist der Trick?",
+   "kurz": "Vorbilder und Erfindungen zuordnen, für ein Problem ein Vorbild wählen und prüfen, ob Bionik genau nachbaut.",
+   "s": {
+    "titel": "Von der Natur abgeschaut",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Erfindungen: Klettverschluss · Farbe, die sauber bleibt · Rillenfolie am Flugzeug · Wabenplatte aus Pappe",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Welche Erfindung gehört zum Vorbild? Schreibe sie in die Tabelle.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Vorbild",
+       "Sein Trick",
+       "Erfindung"
+      ],
+      [
+       "Klette",
+       "Kleine Haken halten sich fest.",
+       "Klettverschluss"
+      ],
+      [
+       "Lotusblatt",
+       "Tropfen nehmen Schmutz mit.",
+       "[Farbe, die sauber bleibt]"
+      ],
+      [
+       "Haihaut",
+       "Rillen: Der Hai gleitet leichter.",
+       "[Rillenfolie am Flugzeug]"
+      ],
+      [
+       "Bienenwabe",
+       "Sechsecke machen stabil.",
+       "[Wabenplatte aus Pappe]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "30, 76, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Welches Vorbild aus der Tabelle hilft hier? Schreibe das Vorbild und seinen Trick auf.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Problem",
+       "Vorbild",
+       "Trick"
+      ],
+      [
+       "Eine Hauswand soll sauber bleiben.",
+       "[Lotusblatt]",
+       "[Regen rollt ab und nimmt den Schmutz mit.]"
+      ],
+      [
+       "Eine Kiste soll leicht und stabil sein.",
+       "[Bienenwabe]",
+       "[Sechsecke in der Wand]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 14,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "48, 36, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjEwIDE4IDI4MCAxMTYiIHdpZHRoPSIyODAiIGhlaWdodD0iMTE2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik05NS4wIDc4LjBMMTExLjAgNzguMFExMTUuMiA4Mi4zIDExMC41IDg0LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRjN2EzNSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNOTQuNCA4My42TDExNC4wIDg3LjhRMTE3LjIgOTIuOSAxMTIuMiA5My41IiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTkyLjcgODkuMEwxMDcuMyA5NS41UTEwOS40IDEwMS4xIDEwNC40IDEwMC43IiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTg5LjggOTMuOUwxMDYuMCAxMDUuNlExMDYuOSAxMTEuNiAxMDIuMSAxMTAuMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik04Ni4xIDk4LjFMOTYuOCAxMTAuMFE5Ni40IDExNS45IDkyLjAgMTEzLjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRjN2EzNSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNODEuNSAxMDEuNEw5MS41IDExOC43UTg5LjkgMTI0LjUgODYuMSAxMjEuMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik03Ni4zIDEwMy43TDgxLjMgMTE4LjlRNzguNSAxMjQuMiA3NS40IDEyMC4yIiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTcwLjggMTA0LjlMNzIuOSAxMjQuN1E2OS4xIDEyOS4zIDY2LjkgMTI0LjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRjN2EzNSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNNjUuMiAxMDQuOUw2My41IDEyMC44UTU4LjggMTI0LjUgNTcuNiAxMTkuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik01OS43IDEwMy43TDUzLjUgMTIyLjdRNDguMSAxMjUuMyA0OC4wIDEyMC4zIiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTU0LjUgMTAxLjRMNDYuNSAxMTUuMlE0MC43IDExNi43IDQxLjYgMTExLjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRjN2EzNSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNNDkuOSA5OC4xTDM2LjYgMTEyLjlRMzAuNiAxMTMuMiAzMi41IDEwOC41IiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTQ2LjIgOTMuOUwzMy4yIDEwMy4zUTI3LjMgMTAyLjIgMzAuMSA5OC4xIiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTQzLjMgODkuMEwyNS4xIDk3LjFRMTkuNSA5NC45IDIzLjEgOTEuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik00MS42IDgzLjZMMjUuOSA4Ni45UTIxLjAgODMuNiAyNS4yIDgxLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRjN2EzNSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNNDEuMCA3OC4wTDIxLjAgNzguMFExNi44IDczLjcgMjEuNSA3Mi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTQxLjYgNzIuNEwyNS45IDY5LjFRMjIuNyA2NC4wIDI3LjcgNjMuMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik00My4zIDY3LjBMMjUuMSA1OC45UTIzLjAgNTMuMyAyOC4wIDUzLjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRjN2EzNSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNNDYuMiA2Mi4xTDMzLjIgNTIuN1EzMi40IDQ2LjggMzcuMiA0OC4yIiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTQ5LjkgNTcuOUwzNi42IDQzLjFRMzcuMCAzNy4xIDQxLjMgMzkuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik01NC41IDU0LjZMNDYuNSA0MC44UTQ4LjEgMzUuMCA1MS45IDM4LjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRjN2EzNSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNNTkuNyA1Mi4zTDUzLjUgMzMuM1E1Ni4zIDI4LjAgNTkuMyAzMi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTY1LjIgNTEuMUw2My41IDM1LjJRNjcuMyAzMC42IDY5LjUgMzUuMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik03MC44IDUxLjFMNzIuOSAzMS4zUTc3LjYgMjcuNiA3OC44IDMyLjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRjN2EzNSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNNzYuMyA1Mi4zTDgxLjMgMzcuMVE4Ni43IDM0LjUgODYuOCAzOS41IiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTgxLjUgNTQuNkw5MS41IDM3LjNROTcuMyAzNS44IDk2LjQgNDAuNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik04Ni4xIDU3LjlMOTYuOCA0Ni4wUTEwMi44IDQ1LjggMTAwLjkgNTAuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik04OS44IDYyLjFMMTA2LjAgNTAuNFExMTEuOSA1MS40IDEwOS4xIDU1LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRjN2EzNSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48cGF0aCBkPSJNOTIuNyA2Ny4wTDEwNy4zIDYwLjVRMTEyLjkgNjIuNyAxMDkuMiA2Ni4yIiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMi40Ii8+PHBhdGggZD0iTTk0LjQgNzIuNEwxMTQuMCA2OC4yUTExOS4wIDcxLjYgMTE0LjcgNzQuMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjIuNCIvPjxjaXJjbGUgY3g9IjY4IiBjeT0iNzgiIHI9IjMwIiBmaWxsPSIjN2ZhZTRlIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi42Ii8+PHBhdGggZD0iTTcxLjAgODAuMHEzIC01IDYgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjEuOCIvPjxwYXRoIGQ9Ik02Mi4wIDg1LjJxMyAtNSA2IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRjN2EzNSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48cGF0aCBkPSJNNjIuMCA3NC44cTMgLTUgNiAwIiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHBhdGggZD0iTTc3LjQgODYuOHEzIC01IDYgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjEuOCIvPjxwYXRoIGQ9Ik02Mi40IDkzLjlxMyAtNSA2IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRjN2EzNSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48cGF0aCBkPSJNNTEuMCA4MS44cTMgLTUgNiAwIiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHBhdGggZD0iTTU5LjAgNjcuM3EzIC01IDYgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjEuOCIvPjxwYXRoIGQ9Ik03NS4zIDcwLjNxMyAtNSA2IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRjN2EzNSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48cGF0aCBkPSJNNzcuMCA5OC43cTMgLTUgNiAwIiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHBhdGggZD0iTTU3LjkgMTAxLjBxMyAtNSA2IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRjN2EzNSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48cGF0aCBkPSJNNDQuMSA4Ny41cTMgLTUgNiAwIiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHBhdGggZD0iTTQ2LjEgNjguNHEzIC01IDYgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjEuOCIvPjxwYXRoIGQ9Ik02Mi4zIDU4LjBxMyAtNSA2IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRjN2EzNSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48cGF0aCBkPSJNODAuNSA2NC4xcTMgLTUgNiAwIiBmaWxsPSJub25lIiBzdHJva2U9IiM0YzdhMzUiIHN0cm9rZS13aWR0aD0iMS44Ii8+PHBhdGggZD0iTTg3LjEgODIuM3EzIC01IDYgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM3YTM1IiBzdHJva2Utd2lkdGg9IjEuOCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgLTYpIj48cGF0aCBkPSJNMTMzIDg0aDI4TTE1MiA3NWwxMCA5bC0xMCA5IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMmE4MWQiIHN0cm9rZS13aWR0aD0iNCIvPjwvZz48cGF0aCBkPSJNMTgwIDEwMmgxMDR2MTRoLTEwNFoiIGZpbGw9IiM0YTkwZDkiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjYiIC8+PHBhdGggZD0iTTE4MCA0MGgxMDR2MTRoLTEwNFoiIGZpbGw9IiNlMjU3NGMiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjYiIC8+PHBhdGggZD0iTTE4OCAxMDJ2LTIwYzAgLTEwIDEwIC0xMCA5IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48cGF0aCBkPSJNMTg1IDU1Yy02IDI2IDE2IDI2IDkgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYjgzYjMyIiBzdHJva2Utd2lkdGg9IjIuMiIvPjxwYXRoIGQ9Ik0yMDEgMTAydi0yMGMwIC0xMCAxMCAtMTAgOSAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi42Ii8+PHBhdGggZD0iTTE5OCA1NWMtNiAyNiAxNiAyNiA5IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2I4M2IzMiIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48cGF0aCBkPSJNMjE0IDEwMnYtMjBjMCAtMTAgMTAgLTEwIDkgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNiIvPjxwYXRoIGQ9Ik0yMTEgNTVjLTYgMjYgMTYgMjYgOSAwIiBmaWxsPSJub25lIiBzdHJva2U9IiNiODNiMzIiIHN0cm9rZS13aWR0aD0iMi4yIi8+PHBhdGggZD0iTTIyNyAxMDJ2LTIwYzAgLTEwIDEwIC0xMCA5IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48cGF0aCBkPSJNMjI0IDU1Yy02IDI2IDE2IDI2IDkgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYjgzYjMyIiBzdHJva2Utd2lkdGg9IjIuMiIvPjxwYXRoIGQ9Ik0yNDAgMTAydi0yMGMwIC0xMCAxMCAtMTAgOSAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi42Ii8+PHBhdGggZD0iTTIzNyA1NWMtNiAyNiAxNiAyNiA5IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2I4M2IzMiIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48cGF0aCBkPSJNMjUzIDEwMnYtMjBjMCAtMTAgMTAgLTEwIDkgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjIuNiIvPjxwYXRoIGQ9Ik0yNTAgNTVjLTYgMjYgMTYgMjYgOSAwIiBmaWxsPSJub25lIiBzdHJva2U9IiNiODNiMzIiIHN0cm9rZS13aWR0aD0iMi4yIi8+PHBhdGggZD0iTTI2NiAxMDJ2LTIwYzAgLTEwIDEwIC0xMCA5IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48cGF0aCBkPSJNMjYzIDU1Yy02IDI2IDE2IDI2IDkgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYjgzYjMyIiBzdHJva2Utd2lkdGg9IjIuMiIvPjxwYXRoIGQ9Ik0yNzkgMTAydi0yMGMwIC0xMCAxMCAtMTAgOSAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMi42Ii8+PHBhdGggZD0iTTI3NiA1NWMtNiAyNiAxNiAyNiA5IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2I4M2IzMiIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48L3N2Zz4K",
+     "ratio": 0.4142857142857143,
+     "breite": 30,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Kim sagt: „Beim Klettverschluss wurde die Klette genau nachgebaut.“ Stimmt das? Was ist gleich, was ist anders?",
+     "loesung": "Nein. Gleich: Haken halten sich fest. Anders: Es sind zwei flache Bänder, eines mit Haken und eines mit Schlaufen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

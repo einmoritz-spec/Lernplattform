@@ -1,0 +1,115 @@
+{
+ "thema": "sachunterricht/energie",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Was wird aus der Energie?",
+   "kurz": "Geräte nach Licht, Wärme und Bewegung ordnen, Stromerzeugung als Kette ergänzen und „verbraucht“ prüfen.",
+   "s": {
+    "titel": "Was wird aus der Energie?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Merke:** Energie verschwindet nicht. Sie wird nur **umgewandelt**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Diese Geräte brauchen Strom. Was sollen sie vor allem machen? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Gerät",
+       "Licht",
+       "Wärme",
+       "Bewegung"
+      ],
+      [
+       "Lampe",
+       "☒",
+       "☐",
+       "☐"
+      ],
+      [
+       "Bügeleisen",
+       "☐",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Ventilator",
+       "☐",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Toaster",
+       "☐",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 7,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "48, 0, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true,
+     "lin": "0"
+    },
+    {
+     "anw": "So wird Strom gemacht und genutzt. Fülle wie bei der Kurbellampe aus: Bewegung, Licht oder Strom?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMTcwIDYzIiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjI1MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNC42IiBmaWxsPSIjMjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0IDExKSBzY2FsZSgwLjcyKSB0cmFuc2xhdGUoLTIyIC0xMSkiPjxyZWN0IHg9IjEzIiB5PSI2IiB3aWR0aD0iMTgiIGhlaWdodD0iMTMiIHJ4PSIzIiBmaWxsPSIjY2NjIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGNpcmNsZSBjeD0iMTgiIGN5PSIxMi41IiByPSIyIiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjE4IiB5MT0iMTIuNSIgeDI9IjkiIHkyPSIzIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS40IiAvPjxjaXJjbGUgY3g9IjkiIGN5PSIzIiByPSIyLjIiIGZpbGw9IiM4ODgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCBkPSJNMzEgOEwzOSAzVjIxTDMxIDE3WiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjwvZz48dGV4dCB4PSIyOCIgeT0iMTMiIHRleHQtYW5jaG9yPSJzdGFydCIgPkt1cmJlbGxhbXBlPC90ZXh0PjxyZWN0IHg9IjYyIiB5PSI0IiB3aWR0aD0iMjkiIGhlaWdodD0iMTUiIHJ4PSIyIiBmaWxsPSIjZWVlIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHRleHQgeD0iNzYuNSIgeT0iMTMiIHRleHQtYW5jaG9yPSJtaWRkbGUiID5CZXdlZ3VuZzwvdGV4dD48bGluZSB4MT0iOTIiIHkxPSIxMSIgeDI9IjEwMCIgeTI9IjExIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45IiAvPjxwYXRoIGQ9Ik05NiA4TDEwMCAxMUw5NiAxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIvPjxyZWN0IHg9IjEwMSIgeT0iNCIgd2lkdGg9IjI5IiBoZWlnaHQ9IjE1IiByeD0iMiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjx0ZXh0IHg9IjExNS41IiB5PSIxMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgPlN0cm9tPC90ZXh0PjxsaW5lIHgxPSIxMzEiIHkxPSIxMSIgeDI9IjEzOSIgeTI9IjExIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45IiAvPjxwYXRoIGQ9Ik0xMzUgOEwxMzkgMTFMMTM1IDE0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45Ii8+PHJlY3QgeD0iMTQwIiB5PSI0IiB3aWR0aD0iMjkiIGhlaWdodD0iMTUiIHJ4PSIyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHRleHQgeD0iMTU0LjUiIHk9IjEzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiA+TGljaHQ8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQgMzIpIHNjYWxlKDAuNzIpIHRyYW5zbGF0ZSgtMjIgLTMyKSI+PGxpbmUgeDE9IjIyIiB5MT0iMjgiIHgyPSIyMiIgeTI9IjQ1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS42IiAvPjxlbGxpcHNlIGN4PSIyMiIgY3k9IjIxIiByeD0iMi40IiByeT0iOCIgZmlsbD0iI2NjYyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIgdHJhbnNmb3JtPSJyb3RhdGUoMCAyMiAyOCkiLz48ZWxsaXBzZSBjeD0iMjIiIGN5PSIyMSIgcng9IjIuNCIgcnk9IjgiIGZpbGw9IiNjY2MiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiIHRyYW5zZm9ybT0icm90YXRlKDEyMCAyMiAyOCkiLz48ZWxsaXBzZSBjeD0iMjIiIGN5PSIyMSIgcng9IjIuNCIgcnk9IjgiIGZpbGw9IiNjY2MiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiIHRyYW5zZm9ybT0icm90YXRlKDI0MCAyMiAyOCkiLz48Y2lyY2xlIGN4PSIyMiIgY3k9IjI4IiByPSIyIiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PC9nPjx0ZXh0IHg9IjI4IiB5PSIzNCIgdGV4dC1hbmNob3I9InN0YXJ0IiA+V2luZHJhZDwvdGV4dD48cmVjdCB4PSI2MiIgeT0iMjUiIHdpZHRoPSIyOSIgaGVpZ2h0PSIxNSIgcng9IjIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iOTIiIHkxPSIzMiIgeDI9IjEwMCIgeTI9IjMyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45IiAvPjxwYXRoIGQ9Ik05NiAyOUwxMDAgMzJMOTYgMzUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48cmVjdCB4PSIxMDEiIHk9IjI1IiB3aWR0aD0iMjkiIGhlaWdodD0iMTUiIHJ4PSIyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQgNTMpIHNjYWxlKDAuNzIpIHRyYW5zbGF0ZSgtMjIgLTUzKSI+PHBhdGggZD0iTTEwIDYzTDE2IDQ1SDM2TDMwIDYzWiIgZmlsbD0iIzg4OCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxsaW5lIHgxPSIxMyIgeTE9IjU0IiB4Mj0iMzMiIHkyPSI1NCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjAuNCIgLz48bGluZSB4MT0iMjYiIHkxPSI0NSIgeDI9IjIwIiB5Mj0iNjMiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIwLjQiIC8+PC9nPjx0ZXh0IHg9IjI4IiB5PSI1NSIgdGV4dC1hbmNob3I9InN0YXJ0IiA+U29sYXJ6ZWxsZTwvdGV4dD48cmVjdCB4PSI2MiIgeT0iNDYiIHdpZHRoPSIyOSIgaGVpZ2h0PSIxNSIgcng9IjIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iOTIiIHkxPSI1MyIgeDI9IjEwMCIgeTI9IjUzIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45IiAvPjxwYXRoIGQ9Ik05NiA1MEwxMDAgNTNMOTYgNTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48cmVjdCB4PSIxMDEiIHk9IjQ2IiB3aWR0aD0iMjkiIGhlaWdodD0iMTUiIHJ4PSIyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PC9zdmc+",
+     "ratio": 0.3706,
+     "breite": 94,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMTcwIDYzIiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjI1MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNC42IiBmaWxsPSIjMjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0IDExKSBzY2FsZSgwLjcyKSB0cmFuc2xhdGUoLTIyIC0xMSkiPjxyZWN0IHg9IjEzIiB5PSI2IiB3aWR0aD0iMTgiIGhlaWdodD0iMTMiIHJ4PSIzIiBmaWxsPSIjY2NjIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGNpcmNsZSBjeD0iMTgiIGN5PSIxMi41IiByPSIyIiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjE4IiB5MT0iMTIuNSIgeDI9IjkiIHkyPSIzIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS40IiAvPjxjaXJjbGUgY3g9IjkiIGN5PSIzIiByPSIyLjIiIGZpbGw9IiM4ODgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCBkPSJNMzEgOEwzOSAzVjIxTDMxIDE3WiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjwvZz48dGV4dCB4PSIyOCIgeT0iMTMiIHRleHQtYW5jaG9yPSJzdGFydCIgPkt1cmJlbGxhbXBlPC90ZXh0PjxyZWN0IHg9IjYyIiB5PSI0IiB3aWR0aD0iMjkiIGhlaWdodD0iMTUiIHJ4PSIyIiBmaWxsPSIjZWVlIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHRleHQgeD0iNzYuNSIgeT0iMTMiIHRleHQtYW5jaG9yPSJtaWRkbGUiID5CZXdlZ3VuZzwvdGV4dD48bGluZSB4MT0iOTIiIHkxPSIxMSIgeDI9IjEwMCIgeTI9IjExIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45IiAvPjxwYXRoIGQ9Ik05NiA4TDEwMCAxMUw5NiAxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIvPjxyZWN0IHg9IjEwMSIgeT0iNCIgd2lkdGg9IjI5IiBoZWlnaHQ9IjE1IiByeD0iMiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjx0ZXh0IHg9IjExNS41IiB5PSIxMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgPlN0cm9tPC90ZXh0PjxsaW5lIHgxPSIxMzEiIHkxPSIxMSIgeDI9IjEzOSIgeTI9IjExIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45IiAvPjxwYXRoIGQ9Ik0xMzUgOEwxMzkgMTFMMTM1IDE0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45Ii8+PHJlY3QgeD0iMTQwIiB5PSI0IiB3aWR0aD0iMjkiIGhlaWdodD0iMTUiIHJ4PSIyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHRleHQgeD0iMTU0LjUiIHk9IjEzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiA+TGljaHQ8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQgMzIpIHNjYWxlKDAuNzIpIHRyYW5zbGF0ZSgtMjIgLTMyKSI+PGxpbmUgeDE9IjIyIiB5MT0iMjgiIHgyPSIyMiIgeTI9IjQ1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS42IiAvPjxlbGxpcHNlIGN4PSIyMiIgY3k9IjIxIiByeD0iMi40IiByeT0iOCIgZmlsbD0iI2NjYyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIgdHJhbnNmb3JtPSJyb3RhdGUoMCAyMiAyOCkiLz48ZWxsaXBzZSBjeD0iMjIiIGN5PSIyMSIgcng9IjIuNCIgcnk9IjgiIGZpbGw9IiNjY2MiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiIHRyYW5zZm9ybT0icm90YXRlKDEyMCAyMiAyOCkiLz48ZWxsaXBzZSBjeD0iMjIiIGN5PSIyMSIgcng9IjIuNCIgcnk9IjgiIGZpbGw9IiNjY2MiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiIHRyYW5zZm9ybT0icm90YXRlKDI0MCAyMiAyOCkiLz48Y2lyY2xlIGN4PSIyMiIgY3k9IjI4IiByPSIyIiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PC9nPjx0ZXh0IHg9IjI4IiB5PSIzNCIgdGV4dC1hbmNob3I9InN0YXJ0IiA+V2luZHJhZDwvdGV4dD48cmVjdCB4PSI2MiIgeT0iMjUiIHdpZHRoPSIyOSIgaGVpZ2h0PSIxNSIgcng9IjIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48dGV4dCB4PSI3Ni41IiB5PSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2MwMCI+QmV3ZWd1bmc8L3RleHQ+PGxpbmUgeDE9IjkyIiB5MT0iMzIiIHgyPSIxMDAiIHkyPSIzMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIgLz48cGF0aCBkPSJNOTYgMjlMMTAwIDMyTDk2IDM1IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45Ii8+PHJlY3QgeD0iMTAxIiB5PSIyNSIgd2lkdGg9IjI5IiBoZWlnaHQ9IjE1IiByeD0iMiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjx0ZXh0IHg9IjExNS41IiB5PSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2MwMCI+U3Ryb208L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQgNTMpIHNjYWxlKDAuNzIpIHRyYW5zbGF0ZSgtMjIgLTUzKSI+PHBhdGggZD0iTTEwIDYzTDE2IDQ1SDM2TDMwIDYzWiIgZmlsbD0iIzg4OCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxsaW5lIHgxPSIxMyIgeTE9IjU0IiB4Mj0iMzMiIHkyPSI1NCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjAuNCIgLz48bGluZSB4MT0iMjYiIHkxPSI0NSIgeDI9IjIwIiB5Mj0iNjMiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIwLjQiIC8+PC9nPjx0ZXh0IHg9IjI4IiB5PSI1NSIgdGV4dC1hbmNob3I9InN0YXJ0IiA+U29sYXJ6ZWxsZTwvdGV4dD48cmVjdCB4PSI2MiIgeT0iNDYiIHdpZHRoPSIyOSIgaGVpZ2h0PSIxNSIgcng9IjIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48dGV4dCB4PSI3Ni41IiB5PSI1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2MwMCI+TGljaHQ8L3RleHQ+PGxpbmUgeDE9IjkyIiB5MT0iNTMiIHgyPSIxMDAiIHkyPSI1MyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIgLz48cGF0aCBkPSJNOTYgNTBMMTAwIDUzTDk2IDU2IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45Ii8+PHJlY3QgeD0iMTAxIiB5PSI0NiIgd2lkdGg9IjI5IiBoZWlnaHQ9IjE1IiByeD0iMiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjx0ZXh0IHg9IjExNS41IiB5PSI1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2MwMCI+U3Ryb208L3RleHQ+PC9zdmc+",
+       "ratio": 0.3706
+      }
+     ]
+    },
+    {
+     "anw": "Tom sagt: „Die Lampe verbraucht die Energie, dann ist sie weg.“ Die Lampe wird beim Leuchten warm. Hat Tom recht? Wohin geht die Energie?",
+     "loesung": "Nein. Die Energie wird zu Licht und Wärme. Die Wärme geht in die Luft und wir können sie nicht mehr nutzen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

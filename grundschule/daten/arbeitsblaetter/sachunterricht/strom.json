@@ -1,0 +1,104 @@
+{
+ "thema": "sachunterricht/strom",
+ "blaetter": [
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Reihe oder parallel? Zwei Lämpchen",
+   "kurz": "Zwei Schaltungen vergleichen, ein Lämpchen herausdrehen und erklären, warum Steckdosen parallel geschaltet sind.",
+   "s": {
+    "titel": "Reihe oder parallel?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMTcwIDYzIiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjI1MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNC4zIiBmaWxsPSIjMjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjx0ZXh0IHg9IjQiIHk9IjciIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSI3Ij5BPC90ZXh0PjxsaW5lIHgxPSIxMCIgeTE9IjEyIiB4Mj0iNzUiIHkyPSIxMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48bGluZSB4MT0iMTAiIHkxPSIxMiIgeDI9IjEwIiB5Mj0iNDgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PGxpbmUgeDE9Ijc1IiB5MT0iMTIiIHgyPSI3NSIgeTI9IjQ4IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjxsaW5lIHgxPSIxMCIgeTE9IjQ4IiB4Mj0iNzUiIHkyPSI0OCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48cmVjdCB4PSIzOSIgeT0iNDIiIHdpZHRoPSI2IiBoZWlnaHQ9IjEyIiByeD0iMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjAiLz48bGluZSB4MT0iNDAiIHkxPSI0MSIgeDI9IjQwIiB5Mj0iNTUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiIC8+PGxpbmUgeDE9IjQ0IiB5MT0iNDQuNSIgeDI9IjQ0IiB5Mj0iNTEuNSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIC8+PHRleHQgeD0iNDIiIHk9IjYxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiA+QmF0dGVyaWU8L3RleHQ+PGNpcmNsZSBjeD0iMzAiIGN5PSIxMiIgcj0iNS41IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjI2LjEiIHkxPSI4LjEiIHgyPSIzMy45IiB5Mj0iMTUuOSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48bGluZSB4MT0iMjYuMSIgeTE9IjE1LjkiIHgyPSIzMy45IiB5Mj0iOC4xIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjx0ZXh0IHg9IjMwIiB5PSIyMy41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiA+MTwvdGV4dD48Y2lyY2xlIGN4PSI1NiIgY3k9IjEyIiByPSI1LjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iNTIuMSIgeTE9IjguMSIgeDI9IjU5LjkiIHkyPSIxNS45IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjxsaW5lIHgxPSI1Mi4xIiB5MT0iMTUuOSIgeDI9IjU5LjkiIHkyPSI4LjEiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iNTYiIHk9IjIzLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiID4yPC90ZXh0Pjx0ZXh0IHg9Ijk0IiB5PSI3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iNyI+QjwvdGV4dD48bGluZSB4MT0iMTAwIiB5MT0iOSIgeDI9IjE2NSIgeTI9IjkiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PGxpbmUgeDE9IjEwMCIgeTE9IjI4IiB4Mj0iMTY1IiB5Mj0iMjgiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PGxpbmUgeDE9IjEwMCIgeTE9IjkiIHgyPSIxMDAiIHkyPSI0OCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48bGluZSB4MT0iMTY1IiB5MT0iOSIgeDI9IjE2NSIgeTI9IjQ4IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjxsaW5lIHgxPSIxMDAiIHkxPSI0OCIgeDI9IjE2NSIgeTI9IjQ4IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjxyZWN0IHg9IjEyOSIgeT0iNDIiIHdpZHRoPSI2IiBoZWlnaHQ9IjEyIiByeD0iMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjAiLz48bGluZSB4MT0iMTMwIiB5MT0iNDEiIHgyPSIxMzAiIHkyPSI1NSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIgLz48bGluZSB4MT0iMTM0IiB5MT0iNDQuNSIgeDI9IjEzNCIgeTI9IjUxLjUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiAvPjx0ZXh0IHg9IjEzMiIgeT0iNjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiID5CYXR0ZXJpZTwvdGV4dD48Y2lyY2xlIGN4PSIxMzIiIGN5PSI5IiByPSI1LjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iMTI4LjEiIHkxPSI1LjEiIHgyPSIxMzUuOSIgeTI9IjEyLjkiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PGxpbmUgeDE9IjEyOC4xIiB5MT0iMTIuOSIgeDI9IjEzNS45IiB5Mj0iNS4xIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjx0ZXh0IHg9IjEzMiIgeT0iMjAuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgPjwvdGV4dD48Y2lyY2xlIGN4PSIxMzIiIGN5PSIyOCIgcj0iNS41IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjEyOC4xIiB5MT0iMjQuMSIgeDI9IjEzNS45IiB5Mj0iMzEuOSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48bGluZSB4MT0iMTI4LjEiIHkxPSIzMS45IiB4Mj0iMTM1LjkiIHkyPSIyNC4xIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjx0ZXh0IHg9IjEzMiIgeT0iMzkuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgPjwvdGV4dD48dGV4dCB4PSIxNDEiIHk9IjYiIHRleHQtYW5jaG9yPSJzdGFydCIgPjM8L3RleHQ+PHRleHQgeD0iMTQxIiB5PSIyNSIgdGV4dC1hbmNob3I9InN0YXJ0IiA+NDwvdGV4dD48Y2lyY2xlIGN4PSIxMDAiIGN5PSIyOCIgcj0iMSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxjaXJjbGUgY3g9IjE2NSIgY3k9IjI4IiByPSIxIiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PC9zdmc+",
+     "ratio": 0.3706,
+     "breite": 94,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Fahre bei A und B mit dem Finger alle Wege von der Batterie und zurück nach. Ergänze die Sätze.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Bei A liegen Lämpchen 1 und 2 auf [einem] gemeinsamen Weg. Das heißt [Reihenschaltung]. Bei B hat jedes Lämpchen seinen [eigenen] Weg. Das heißt Parallelschaltung.",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      2,
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "In A wird Lämpchen 1 herausgedreht, in B Lämpchen 3. Was passiert? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "leuchtet weiter",
+       "geht aus"
+      ],
+      [
+       "Lämpchen 2",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Lämpchen 4",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "40, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true,
+     "lin": "0"
+    },
+    {
+     "anw": "Zu Hause sind die Steckdosen parallel geschaltet. Stell dir vor, sie wären in Reihe: Was passiert mit dem Kühlschrank, wenn du die Lampe ausschaltest? Begründe.",
+     "loesung": "Der Kühlschrank geht auch aus. Bei der Reihenschaltung gibt es nur einen Weg. Der offene Schalter unterbricht den ganzen Kreis.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

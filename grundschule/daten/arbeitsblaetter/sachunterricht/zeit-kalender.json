@@ -1,0 +1,333 @@
+{
+ "thema": "sachunterricht/zeit-kalender",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Gestern, heute, morgen",
+   "kurz": "In Wochenstreifen gestern, heute und morgen anmalen, auch über das Wochenende hinweg und rückwärts gedacht.",
+   "s": {
+    "titel": "Gestern, heute, morgen",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: Gelb, Grün und Rot.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Heute ist Mittwoch. Male gestern gelb und morgen grün.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPk1vPC90ZXh0PjxyZWN0IHg9JzEzMicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PScxOTInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5EaTwvdGV4dD48cmVjdCB4PScyNjAnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc5Jy8+PHRleHQgeD0nMzIwJyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+TWk8L3RleHQ+PHRleHQgeD0nMzIwJyB5PScxNjAnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdib2xkJz5oZXV0ZTwvdGV4dD48cmVjdCB4PSczODgnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNDQ4JyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+RG88L3RleHQ+PHJlY3QgeD0nNTE2JyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzU3NicgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkZyPC90ZXh0PjxyZWN0IHg9JzY0NCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc3MDQnIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5TYTwvdGV4dD48cmVjdCB4PSc3NzInIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nODMyJyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+U288L3RleHQ+PC9zdmc+",
+     "ratio": 0.1911,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPk1vPC90ZXh0PjxyZWN0IHg9JzEzMicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZTI3YScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PScxOTInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5EaTwvdGV4dD48dGV4dCB4PScxOTInIHk9JzE2MCcgZm9udC1zaXplPSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+Z2VzdGVybjwvdGV4dD48cmVjdCB4PScyNjAnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc5Jy8+PHRleHQgeD0nMzIwJyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+TWk8L3RleHQ+PHRleHQgeD0nMzIwJyB5PScxNjAnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdib2xkJz5oZXV0ZTwvdGV4dD48cmVjdCB4PSczODgnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyM4ZmQwOGYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNDQ4JyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+RG88L3RleHQ+PHRleHQgeD0nNDQ4JyB5PScxNjAnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPm1vcmdlbjwvdGV4dD48cmVjdCB4PSc1MTYnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNTc2JyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+RnI8L3RleHQ+PHJlY3QgeD0nNjQ0JyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzcwNCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPlNhPC90ZXh0PjxyZWN0IHg9Jzc3MicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc4MzInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5TbzwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.1911
+      }
+     ]
+    },
+    {
+     "anw": "Heute ist Sonntag. Male gestern gelb und morgen grün.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPk1vPC90ZXh0PjxyZWN0IHg9JzEzMicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PScxOTInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5EaTwvdGV4dD48cmVjdCB4PScyNjAnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMzIwJyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+TWk8L3RleHQ+PHJlY3QgeD0nMzg4JyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzQ0OCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkRvPC90ZXh0PjxyZWN0IHg9JzUxNicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc1NzYnIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5GcjwvdGV4dD48cmVjdCB4PSc2NDQnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNzA0JyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+U2E8L3RleHQ+PHJlY3QgeD0nNzcyJyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nOScvPjx0ZXh0IHg9JzgzMicgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPlNvPC90ZXh0Pjx0ZXh0IHg9JzgzMicgeT0nMTYwJyBmb250LXNpemU9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nYm9sZCc+aGV1dGU8L3RleHQ+PC9zdmc+",
+     "ratio": 0.1911,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nIzhmZDA4Zicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPk1vPC90ZXh0Pjx0ZXh0IHg9JzY0JyB5PScxNjAnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPm1vcmdlbjwvdGV4dD48cmVjdCB4PScxMzInIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMTkyJyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+RGk8L3RleHQ+PHJlY3QgeD0nMjYwJyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzMyMCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPk1pPC90ZXh0PjxyZWN0IHg9JzM4OCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc0NDgnIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5EbzwvdGV4dD48cmVjdCB4PSc1MTYnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNTc2JyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+RnI8L3RleHQ+PHJlY3QgeD0nNjQ0JyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZlMjdhJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzcwNCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPlNhPC90ZXh0Pjx0ZXh0IHg9JzcwNCcgeT0nMTYwJyBmb250LXNpemU9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5nZXN0ZXJuPC90ZXh0PjxyZWN0IHg9Jzc3MicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzknLz48dGV4dCB4PSc4MzInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5TbzwvdGV4dD48dGV4dCB4PSc4MzInIHk9JzE2MCcgZm9udC1zaXplPSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J2JvbGQnPmhldXRlPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.1911
+      }
+     ]
+    },
+    {
+     "anw": "Morgen ist Freitag. Male heute rot und gestern gelb.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPk1vPC90ZXh0PjxyZWN0IHg9JzEzMicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PScxOTInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5EaTwvdGV4dD48cmVjdCB4PScyNjAnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMzIwJyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+TWk8L3RleHQ+PHJlY3QgeD0nMzg4JyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzQ0OCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkRvPC90ZXh0PjxyZWN0IHg9JzUxNicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzknLz48dGV4dCB4PSc1NzYnIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5GcjwvdGV4dD48dGV4dCB4PSc1NzYnIHk9JzE2MCcgZm9udC1zaXplPSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J2JvbGQnPm1vcmdlbjwvdGV4dD48cmVjdCB4PSc2NDQnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNzA0JyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+U2E8L3RleHQ+PHJlY3QgeD0nNzcyJyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzgzMicgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPlNvPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.1911,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPk1vPC90ZXh0PjxyZWN0IHg9JzEzMicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PScxOTInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5EaTwvdGV4dD48cmVjdCB4PScyNjAnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmUyN2EnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMzIwJyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+TWk8L3RleHQ+PHRleHQgeD0nMzIwJyB5PScxNjAnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPmdlc3Rlcm48L3RleHQ+PHJlY3QgeD0nMzg4JyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZjI5YThlJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzQ0OCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkRvPC90ZXh0Pjx0ZXh0IHg9JzQ0OCcgeT0nMTYwJyBmb250LXNpemU9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5oZXV0ZTwvdGV4dD48cmVjdCB4PSc1MTYnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc5Jy8+PHRleHQgeD0nNTc2JyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+RnI8L3RleHQ+PHRleHQgeD0nNTc2JyB5PScxNjAnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdib2xkJz5tb3JnZW48L3RleHQ+PHJlY3QgeD0nNjQ0JyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzcwNCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPlNhPC90ZXh0PjxyZWN0IHg9Jzc3MicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc4MzInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5TbzwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.1911
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Wir rechnen mit dem Kalender",
+   "kurz": "Im Monatskalender Wochentage finden, mit Wochen und Tagen weiterzählen und in den nächsten Monat denken.",
+   "s": {
+    "titel": "Wir rechnen mit dem Kalender",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Mai**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "**Mo**",
+       "**Di**",
+       "**Mi**",
+       "**Do**",
+       "**Fr**",
+       "**Sa**",
+       "**So**"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "1",
+       "2"
+      ],
+      [
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9"
+      ],
+      [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14",
+       "15",
+       "16"
+      ],
+      [
+       "17",
+       "18",
+       "19",
+       "20",
+       "21",
+       "22",
+       "23"
+      ],
+      [
+       "24",
+       "25",
+       "26",
+       "27",
+       "28",
+       "29",
+       "30"
+      ],
+      [
+       "31",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 7,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Der 3. Mai ist ein Montag. Welcher Wochentag ist der 12. Mai? Wie viele Dienstage hat der Mai?",
+     "loesung": "Mittwoch. Es sind 4 Dienstage.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Heute ist Donnerstag, der 6. Mai. In 2 Wochen und 5 Tagen ist der Zoo-Ausflug. Kreise den Tag ein. Schreibe Datum und Wochentag.",
+     "loesung": "Dienstag, der 25. Mai",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Der Juni fehlt. Welcher Wochentag ist der 10. Juni? Erkläre, wie du das herausfindest.",
+     "loesung": "Donnerstag. 31. Mai und 7. Juni sind Montage. 3 Tage weiter ist der 10. Juni.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Woher kommen Tag, Monat und Jahr?",
+   "kurz": "Drehungen und Umläufe den Zeiteinheiten zuordnen, Natur und Festlegung unterscheiden, Schaltjahr erklären.",
+   "s": {
+    "titel": "Woher kommen Tag, Monat und Jahr?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Die Erde dreht sich einmal um sich selbst: ein Tag.\nDer Mond läuft einmal um die Erde: ungefähr ein Monat.\nDie Erde läuft einmal um die Sonne: ein Jahr.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Schreibe unter jedes Bild: Tag, Monat oder Jahr.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMzM4JyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzMzOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNCcgeT0nNCcgd2lkdGg9JzI4MicgaGVpZ2h0PSczMzAnIHJ4PScxNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSczMCcgeT0nNDQnIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdib2xkJz5BPC90ZXh0PjxwYXRoIGQ9J000MCAzMDJIMjUwJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nMzA5JyB5PSc0JyB3aWR0aD0nMjgyJyBoZWlnaHQ9JzMzMCcgcng9JzE0JyBmaWxsPSdub25lJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzMzNScgeT0nNDQnIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdib2xkJz5CPC90ZXh0PjxwYXRoIGQ9J00zNDUgMzAySDU1NScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzYxNCcgeT0nNCcgd2lkdGg9JzI4MicgaGVpZ2h0PSczMzAnIHJ4PScxNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSc2NDAnIHk9JzQ0JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nYm9sZCc+QzwvdGV4dD48cGF0aCBkPSdNNjUwIDMwMkg4NjAnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPScyLjUnLz48Y2lyY2xlIGN4PSc0OCcgY3k9JzE1MCcgcj0nMjInIGZpbGw9JyNmZmQ4NGQnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTc3IDE1MEw4OSAxNTAnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTY5IDE3MUw3NyAxNzknIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTQ4IDE3OUw0OCAxOTEnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTI3IDE3MUwxOSAxNzknIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTE5IDE1MEw3IDE1MCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNMjcgMTI5TDE5IDEyMScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNNDggMTIxTDQ4IDEwOScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNNjkgMTI5TDc3IDEyMScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48Y2lyY2xlIGN4PScxNzUnIGN5PScxNTAnIHI9JzYyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nNCcvPjxwYXRoIGQ9J00xNzUgODhBNjIgNjIgMCAwIDEgMTc1IDIxMlonIGZpbGw9JyM5YWEwYTYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTE3NSA2MlY4OE0xNzUgMjEyVjI0MCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNMTI1IDIyMlExNzUgMjYyIDIyOCAyMjAnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc1Jy8+PHBhdGggZD0nTS0xNCAtOUwwIDBMLTE0IDknIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDIyOCAyMjApIHJvdGF0ZSgtNDApJyBmaWxsPSdub25lJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nNScvPjxlbGxpcHNlIGN4PSc0NTAnIGN5PScxNTAnIHJ4PScxMDUnIHJ5PSc5MCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1kYXNoYXJyYXk9JzkgOCcvPjxjaXJjbGUgY3g9JzQ1MCcgY3k9JzE1MCcgcj0nNDQnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHRleHQgeD0nNDUwJyB5PScxNjAnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkVyZGU8L3RleHQ+PGNpcmNsZSBjeD0nNTU1JyBjeT0nMTUwJyByPScyMCcgZmlsbD0nI2NmZDNkNycgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNLTE0IC05TDAgMEwtMTQgOScgdHJhbnNmb3JtPSd0cmFuc2xhdGUoNDUwIDYwKSByb3RhdGUoMTgwKScgZmlsbD0nbm9uZScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzUnLz48dGV4dCB4PSc1NDUnIHk9JzcwJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5Nb25kPC90ZXh0PjxwYXRoIGQ9J001NTAgODJMNTU1IDEyNCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzIuNScvPjxlbGxpcHNlIGN4PSc3NTUnIGN5PScxNTAnIHJ4PScxMDUnIHJ5PSc5MCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1kYXNoYXJyYXk9JzkgOCcvPjxjaXJjbGUgY3g9Jzc1NScgY3k9JzE1MCcgcj0nMzYnIGZpbGw9JyNmZmQ4NGQnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTc5OCAxNTBMODEwIDE1MCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNNzg1IDE4MEw3OTQgMTg5JyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nNCcvPjxwYXRoIGQ9J003NTUgMTkzTDc1NSAyMDUnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTcyNSAxODBMNzE2IDE4OScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNNzEyIDE1MEw3MDAgMTUwJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nNCcvPjxwYXRoIGQ9J003MjUgMTIwTDcxNiAxMTEnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTc1NSAxMDdMNzU1IDk1JyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nNCcvPjxwYXRoIGQ9J003ODUgMTIwTDc5NCAxMTEnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PGNpcmNsZSBjeD0nODYwJyBjeT0nMTUwJyByPScyNicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNLTE0IC05TDAgMEwtMTQgOScgdHJhbnNmb3JtPSd0cmFuc2xhdGUoNzU1IDYwKSByb3RhdGUoMTgwKScgZmlsbD0nbm9uZScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzUnLz48dGV4dCB4PSc4NTAnIHk9JzcwJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5FcmRlPC90ZXh0PjxwYXRoIGQ9J004NTUgODJMODYwIDExOCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzIuNScvPjwvc3ZnPg==",
+     "ratio": 0.3756,
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMzM4JyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzMzOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNCcgeT0nNCcgd2lkdGg9JzI4MicgaGVpZ2h0PSczMzAnIHJ4PScxNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSczMCcgeT0nNDQnIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdib2xkJz5BPC90ZXh0PjxwYXRoIGQ9J000MCAzMDJIMjUwJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nMzA5JyB5PSc0JyB3aWR0aD0nMjgyJyBoZWlnaHQ9JzMzMCcgcng9JzE0JyBmaWxsPSdub25lJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzMzNScgeT0nNDQnIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdib2xkJz5CPC90ZXh0PjxwYXRoIGQ9J00zNDUgMzAySDU1NScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzYxNCcgeT0nNCcgd2lkdGg9JzI4MicgaGVpZ2h0PSczMzAnIHJ4PScxNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSc2NDAnIHk9JzQ0JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nYm9sZCc+QzwvdGV4dD48cGF0aCBkPSdNNjUwIDMwMkg4NjAnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPScyLjUnLz48Y2lyY2xlIGN4PSc0OCcgY3k9JzE1MCcgcj0nMjInIGZpbGw9JyNmZmQ4NGQnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTc3IDE1MEw4OSAxNTAnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTY5IDE3MUw3NyAxNzknIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTQ4IDE3OUw0OCAxOTEnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTI3IDE3MUwxOSAxNzknIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTE5IDE1MEw3IDE1MCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNMjcgMTI5TDE5IDEyMScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNNDggMTIxTDQ4IDEwOScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNNjkgMTI5TDc3IDEyMScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48Y2lyY2xlIGN4PScxNzUnIGN5PScxNTAnIHI9JzYyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nNCcvPjxwYXRoIGQ9J00xNzUgODhBNjIgNjIgMCAwIDEgMTc1IDIxMlonIGZpbGw9JyM5YWEwYTYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTE3NSA2MlY4OE0xNzUgMjEyVjI0MCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNMTI1IDIyMlExNzUgMjYyIDIyOCAyMjAnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc1Jy8+PHBhdGggZD0nTS0xNCAtOUwwIDBMLTE0IDknIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDIyOCAyMjApIHJvdGF0ZSgtNDApJyBmaWxsPSdub25lJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nNScvPjxlbGxpcHNlIGN4PSc0NTAnIGN5PScxNTAnIHJ4PScxMDUnIHJ5PSc5MCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1kYXNoYXJyYXk9JzkgOCcvPjxjaXJjbGUgY3g9JzQ1MCcgY3k9JzE1MCcgcj0nNDQnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHRleHQgeD0nNDUwJyB5PScxNjAnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkVyZGU8L3RleHQ+PGNpcmNsZSBjeD0nNTU1JyBjeT0nMTUwJyByPScyMCcgZmlsbD0nI2NmZDNkNycgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNLTE0IC05TDAgMEwtMTQgOScgdHJhbnNmb3JtPSd0cmFuc2xhdGUoNDUwIDYwKSByb3RhdGUoMTgwKScgZmlsbD0nbm9uZScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzUnLz48dGV4dCB4PSc1NDUnIHk9JzcwJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5Nb25kPC90ZXh0PjxwYXRoIGQ9J001NTAgODJMNTU1IDEyNCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzIuNScvPjxlbGxpcHNlIGN4PSc3NTUnIGN5PScxNTAnIHJ4PScxMDUnIHJ5PSc5MCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1kYXNoYXJyYXk9JzkgOCcvPjxjaXJjbGUgY3g9Jzc1NScgY3k9JzE1MCcgcj0nMzYnIGZpbGw9JyNmZmQ4NGQnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTc5OCAxNTBMODEwIDE1MCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNNzg1IDE4MEw3OTQgMTg5JyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nNCcvPjxwYXRoIGQ9J003NTUgMTkzTDc1NSAyMDUnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTcyNSAxODBMNzE2IDE4OScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNNzEyIDE1MEw3MDAgMTUwJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nNCcvPjxwYXRoIGQ9J003MjUgMTIwTDcxNiAxMTEnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTc1NSAxMDdMNzU1IDk1JyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nNCcvPjxwYXRoIGQ9J003ODUgMTIwTDc5NCAxMTEnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PGNpcmNsZSBjeD0nODYwJyBjeT0nMTUwJyByPScyNicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzQnLz48cGF0aCBkPSdNLTE0IC05TDAgMEwtMTQgOScgdHJhbnNmb3JtPSd0cmFuc2xhdGUoNzU1IDYwKSByb3RhdGUoMTgwKScgZmlsbD0nbm9uZScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzUnLz48dGV4dCB4PSc4NTAnIHk9JzcwJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5FcmRlPC90ZXh0PjxwYXRoIGQ9J004NTUgODJMODYwIDExOCcgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzE0NScgeT0nMjkyJyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAwJyBmb250LXdlaWdodD0nbm9ybWFsJz4xIFRhZzwvdGV4dD48dGV4dCB4PSc0NTAnIHk9JzI5MicgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+MSBNb25hdDwvdGV4dD48dGV4dCB4PSc3NTUnIHk9JzI5MicgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+MSBKYWhyPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.3756
+      }
+     ]
+    },
+    {
+     "anw": "Was kommt aus der Natur, was haben Menschen festgelegt? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "aus der Natur",
+       "von Menschen festgelegt"
+      ],
+      [
+       "Tag",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Stunde",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Woche",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Jahr",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Minute",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 7,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "40, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Die Erde braucht für eine Runde um die Sonne ungefähr 365 Tage und 6 Stunden. Der Kalender zählt 365 Tage. Was passiert in 4 Jahren? Was hilft dagegen?",
+     "loesung": "4 · 6 Stunden = 24 Stunden. Nach 4 Jahren fehlt ein ganzer Tag. Darum gibt es das Schaltjahr mit 366 Tagen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

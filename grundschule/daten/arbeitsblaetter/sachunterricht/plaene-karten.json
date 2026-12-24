@@ -1,0 +1,243 @@
+{
+ "thema": "sachunterricht/plaene-karten",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Unser Zimmer von oben",
+   "kurz": "Auf einem Zimmerplan Dinge an die richtige Stelle malen und mit zwei Hinweisen den Schatz finden.",
+   "s": {
+    "titel": "Das Zimmer von oben",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "So sieht Mias Zimmer **von oben** aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Male einen Ball auf den Teppich.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Male eine Blume zwischen Bett und Tür.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wo ist der Schatz? Er ist neben dem Schrank. Er ist nicht am Fenster. Kreise 1, 2 oder 3 ein.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgMTE4IiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjQ3MiIgZm9udC1mYW1pbHk9IkFuZGlrYSwgQXJpYWwsIHNhbnMtc2VyaWYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTYyIDExNiBIMiBWMiBIMTY4IFYxMTYgSDkyIiBzdHJva2Utd2lkdGg9IjIuMiIvPjxwYXRoIGQ9Ik02MiAxMTYgVjg4IE02MiA4OCBBMzAgMjggMCAwIDEgOTIgMTE2IiBzdHJva2Utd2lkdGg9IjAuNyIvPjxyZWN0IHg9IjYyIiB5PSIwLjgiIHdpZHRoPSI0NiIgaGVpZ2h0PSI0IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTYyIDIuOCBIMTA4Ii8+PHJlY3QgeD0iNSIgeT0iOCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjYyIiByeD0iMyIvPjxyZWN0IHg9IjExIiB5PSIxMiIgd2lkdGg9IjI4IiBoZWlnaHQ9IjEzIiByeD0iNCIvPjxwYXRoIGQ9Ik01IDMxIEg0NSIvPjxyZWN0IHg9IjEyNCIgeT0iNiIgd2lkdGg9IjQxIiBoZWlnaHQ9IjIzIi8+PHJlY3QgeD0iMTE1IiB5PSI3MCIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjI4IiByeD0iMiIvPjxyZWN0IHg9IjEyOSIgeT0iMTAxIiB3aWR0aD0iMTYiIGhlaWdodD0iMTEiIHJ4PSIyIi8+PGVsbGlwc2UgY3g9Ijg0IiBjeT0iNTAiIHJ4PSIyNCIgcnk9IjE5IiBmaWxsPSIjZWVlIi8+PC9nPjx0ZXh0IHg9IjI1IiB5PSI1MiIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5CZXR0PC90ZXh0Pjx0ZXh0IHg9IjE0NSIgeT0iMjIuNSIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5TY2hyYW5rPC90ZXh0Pjx0ZXh0IHg9IjEzNyIgeT0iODYiIGZvbnQtc2l6ZT0iNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+VGlzY2g8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjExMCIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5Uw7xyPC90ZXh0Pjx0ZXh0IHg9Ijg1IiB5PSIxNSIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5GZW5zdGVyPC90ZXh0Pjx0ZXh0IHg9Ijg0IiB5PSI3NiIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5UZXBwaWNoPC90ZXh0PjxjaXJjbGUgY3g9IjExNSIgY3k9IjEzIiByPSI2LjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48dGV4dCB4PSIxMTUiIHk9IjE1LjYiIGZvbnQtc2l6ZT0iNy41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID4xPC90ZXh0PjxjaXJjbGUgY3g9IjE1MyIgY3k9IjM5IiByPSI2LjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48dGV4dCB4PSIxNTMiIHk9IjQxLjYiIGZvbnQtc2l6ZT0iNy41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID4yPC90ZXh0PjxjaXJjbGUgY3g9IjUyIiBjeT0iMTAyIiByPSI2LjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48dGV4dCB4PSI1MiIgeT0iMTA0LjYiIGZvbnQtc2l6ZT0iNy41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID4zPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.6941,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgMTE4IiB3aWR0aD0iNjgwIiBoZWlnaHQ9IjQ3MiIgZm9udC1mYW1pbHk9IkFuZGlrYSwgQXJpYWwsIHNhbnMtc2VyaWYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTYyIDExNiBIMiBWMiBIMTY4IFYxMTYgSDkyIiBzdHJva2Utd2lkdGg9IjIuMiIvPjxwYXRoIGQ9Ik02MiAxMTYgVjg4IE02MiA4OCBBMzAgMjggMCAwIDEgOTIgMTE2IiBzdHJva2Utd2lkdGg9IjAuNyIvPjxyZWN0IHg9IjYyIiB5PSIwLjgiIHdpZHRoPSI0NiIgaGVpZ2h0PSI0IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTYyIDIuOCBIMTA4Ii8+PHJlY3QgeD0iNSIgeT0iOCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjYyIiByeD0iMyIvPjxyZWN0IHg9IjExIiB5PSIxMiIgd2lkdGg9IjI4IiBoZWlnaHQ9IjEzIiByeD0iNCIvPjxwYXRoIGQ9Ik01IDMxIEg0NSIvPjxyZWN0IHg9IjEyNCIgeT0iNiIgd2lkdGg9IjQxIiBoZWlnaHQ9IjIzIi8+PHJlY3QgeD0iMTE1IiB5PSI3MCIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjI4IiByeD0iMiIvPjxyZWN0IHg9IjEyOSIgeT0iMTAxIiB3aWR0aD0iMTYiIGhlaWdodD0iMTEiIHJ4PSIyIi8+PGVsbGlwc2UgY3g9Ijg0IiBjeT0iNTAiIHJ4PSIyNCIgcnk9IjE5IiBmaWxsPSIjZWVlIi8+PC9nPjx0ZXh0IHg9IjI1IiB5PSI1MiIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5CZXR0PC90ZXh0Pjx0ZXh0IHg9IjE0NSIgeT0iMjIuNSIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5TY2hyYW5rPC90ZXh0Pjx0ZXh0IHg9IjEzNyIgeT0iODYiIGZvbnQtc2l6ZT0iNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+VGlzY2g8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjExMCIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5Uw7xyPC90ZXh0Pjx0ZXh0IHg9Ijg1IiB5PSIxNSIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5GZW5zdGVyPC90ZXh0Pjx0ZXh0IHg9Ijg0IiB5PSI3NiIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5UZXBwaWNoPC90ZXh0PjxjaXJjbGUgY3g9IjExNSIgY3k9IjEzIiByPSI2LjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48dGV4dCB4PSIxMTUiIHk9IjE1LjYiIGZvbnQtc2l6ZT0iNy41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID4xPC90ZXh0PjxjaXJjbGUgY3g9IjE1MyIgY3k9IjM5IiByPSI2LjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48dGV4dCB4PSIxNTMiIHk9IjQxLjYiIGZvbnQtc2l6ZT0iNy41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID4yPC90ZXh0PjxjaXJjbGUgY3g9IjUyIiBjeT0iMTAyIiByPSI2LjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48dGV4dCB4PSI1MiIgeT0iMTA0LjYiIGZvbnQtc2l6ZT0iNy41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID4zPC90ZXh0PjxnIGZpbGw9IiNjMDI2MmMiIHN0cm9rZT0iI2MwMjYyYyIgc3Ryb2tlLXdpZHRoPSIxIj48Y2lyY2xlIGN4PSI4NCIgY3k9IjUwIiByPSI3IiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTc3IDUwaDE0TTg0IDQzdjE0IiBmaWxsPSJub25lIi8+PGNpcmNsZSBjeD0iMjQiIGN5PSI4NiIgcj0iNiIgZmlsbD0ibm9uZSIvPjwvZz48Y2lyY2xlIGN4PSIxNTMiIGN5PSIzOSIgcj0iOS41IiBmaWxsPSJub25lIiBzdHJva2U9IiNjMDI2MmMiIHN0cm9rZS13aWR0aD0iMS40Ii8+PC9zdmc+",
+       "ratio": 0.6941
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Felder auf dem Plan: Wo liegt was?",
+   "kurz": "Auf einem Dorfplan mit Feldern wie B2 Orte finden, Felder benennen und ein Plan-Rätsel lösen und erfinden.",
+   "s": {
+    "titel": "Wo liegt was im Dorf?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Jedes Feld hat einen Namen: erst der Buchstabe, dann die Zahl. Der Baum steht in **A1**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgODYiIHdpZHRoPSI2ODAiIGhlaWdodD0iMzQ0IiBmb250LWZhbWlseT0iQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMTIgVjg0IiBzdHJva2U9IiM2NjYiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHBhdGggZD0iTTUxIDEyIFY4NCIgc3Ryb2tlPSIjNjY2IiBzdHJva2Utd2lkdGg9IjAuNiIvPjxwYXRoIGQ9Ik05MCAxMiBWODQiIHN0cm9rZT0iIzY2NiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCBkPSJNMTI5IDEyIFY4NCIgc3Ryb2tlPSIjNjY2IiBzdHJva2Utd2lkdGg9IjAuNiIvPjxwYXRoIGQ9Ik0xNjggMTIgVjg0IiBzdHJva2U9IiM2NjYiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHBhdGggZD0iTTEyIDEyIEgxNjgiIHN0cm9rZT0iIzY2NiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCBkPSJNMTIgMzYgSDE2OCIgc3Ryb2tlPSIjNjY2IiBzdHJva2Utd2lkdGg9IjAuNiIvPjxwYXRoIGQ9Ik0xMiA2MCBIMTY4IiBzdHJva2U9IiM2NjYiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHBhdGggZD0iTTEyIDg0IEgxNjgiIHN0cm9rZT0iIzY2NiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48dGV4dCB4PSIzMS41IiB5PSI4LjUiIGZvbnQtc2l6ZT0iOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+QTwvdGV4dD48dGV4dCB4PSI3MC41IiB5PSI4LjUiIGZvbnQtc2l6ZT0iOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+QjwvdGV4dD48dGV4dCB4PSIxMDkuNSIgeT0iOC41IiBmb250LXNpemU9IjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPkM8L3RleHQ+PHRleHQgeD0iMTQ4LjUiIHk9IjguNSIgZm9udC1zaXplPSI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5EPC90ZXh0Pjx0ZXh0IHg9IjUiIHk9IjI2LjgiIGZvbnQtc2l6ZT0iOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+MTwvdGV4dD48dGV4dCB4PSI1IiB5PSI1MC44IiBmb250LXNpemU9IjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPjI8L3RleHQ+PHRleHQgeD0iNSIgeT0iNzQuOCIgZm9udC1zaXplPSI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID4zPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMxLjUgMjAuNSkgc2NhbGUoMC43NSkgdHJhbnNsYXRlKC0zMS41IC0yMC41KSI+PGNpcmNsZSBjeD0iMzEuNSIgY3k9IjE2LjUiIHI9IjcuNSIgZmlsbD0iI2NjYyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxwYXRoIGQ9Ik0zMS41IDI0LjAgVjI4LjUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjx0ZXh0IHg9IjMxLjUiIHk9IjM0LjAiIGZvbnQtc2l6ZT0iNi4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5CYXVtPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwOS41IDIwLjUpIHNjYWxlKDAuNzUpIHRyYW5zbGF0ZSgtMTA5LjUgLTIwLjUpIj48cGF0aCBkPSJNOTkuNSAyNy41IFYxNC41IEwxMDMuNSA3LjUgTDEwNy41IDE0LjUgVjE5LjUgSDEyMC41IFYyNy41WiBNMTAzLjUgNy41IHYtMSBNMTAxLjcgOC4wIGgzLjYgTTExMS41IDI3LjUgdi00IGg0IHY0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44IiBmaWxsPSJub25lIi8+PC9nPjx0ZXh0IHg9IjEwOS41IiB5PSIzNC4wIiBmb250LXNpemU9IjYuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+S2lyY2hlPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcwLjUgNDQuNSkgc2NhbGUoMC43NSkgdHJhbnNsYXRlKC03MC41IC00NC41KSI+PHBhdGggZD0iTTU3LjUgNTEuNSBWNDAuNSBIODMuNSBWNTEuNVogTTcwLjUgNDAuNSBWMzIuNSBoNiBsLTIgMiBsMiAyIGgtNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIgZmlsbD0ibm9uZSIvPjxyZWN0IHg9IjYwLjUiIHk9IjQzLjUiIHdpZHRoPSI0IiBoZWlnaHQ9IjQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiIGZpbGw9Im5vbmUiLz48cmVjdCB4PSI2Ny41IiB5PSI0My41IiB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44IiBmaWxsPSJub25lIi8+PHJlY3QgeD0iNzQuNSIgeT0iNDMuNSIgd2lkdGg9IjQiIGhlaWdodD0iNCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIgZmlsbD0ibm9uZSIvPjwvZz48dGV4dCB4PSI3MC41IiB5PSI1OC4wIiBmb250LXNpemU9IjYuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+U2NodWxlPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0OC41IDQ0LjUpIHNjYWxlKDAuNzUpIHRyYW5zbGF0ZSgtMTQ4LjUgLTQ0LjUpIj48ZWxsaXBzZSBjeD0iMTQ4LjUiIGN5PSI0NC41IiByeD0iMTMiIHJ5PSI3LjUiIGZpbGw9IiNkZGQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48cGF0aCBkPSJNMTQxLjUgNDMuNXEzLjUgLTMgNyAwdDcgMCBNMTQxLjUgNDcuNXEzLjUgLTMgNyAwdDcgMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIgZmlsbD0ibm9uZSIvPjwvZz48dGV4dCB4PSIxNDguNSIgeT0iNTguMCIgZm9udC1zaXplPSI2LjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPlRlaWNoPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMxLjUgNjguNSkgc2NhbGUoMC43NSkgdHJhbnNsYXRlKC0zMS41IC02OC41KSI+PHBhdGggZD0iTTE5LjUgNzYuNSBMMjMuNSA2MC41IEgzOS41IEw0My41IDc2LjUgTTI4LjUgNjAuNSBWNzAuNSBNMzQuNSA2MC41IFY3MC41IE0yNy41IDcwLjUgSDM1LjUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiIGZpbGw9Im5vbmUiLz48L2c+PHRleHQgeD0iMzEuNSIgeT0iODIuMCIgZm9udC1zaXplPSI2LjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPlNwaWVscGxhdHo8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ4LjUgNjguNSkgc2NhbGUoMC43NSkgdHJhbnNsYXRlKC0xNDguNSAtNjguNSkiPjxwYXRoIGQ9Ik0xNDAuNSA3NS41IFY2Ni41IEwxNDguNSA1OS41IEwxNTYuNSA2Ni41IFY3NS41WiBNMTQ2LjUgNzUuNSB2LTYgaDQgdjYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiIGZpbGw9Im5vbmUiLz48L2c+PHRleHQgeD0iMTQ4LjUiIHk9IjgyLjAiIGZvbnQtc2l6ZT0iNi4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5NaWFzIEhhdXM8L3RleHQ+PC9zdmc+",
+     "ratio": 0.5059,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgODYiIHdpZHRoPSI2ODAiIGhlaWdodD0iMzQ0IiBmb250LWZhbWlseT0iQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMTIgVjg0IiBzdHJva2U9IiM2NjYiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHBhdGggZD0iTTUxIDEyIFY4NCIgc3Ryb2tlPSIjNjY2IiBzdHJva2Utd2lkdGg9IjAuNiIvPjxwYXRoIGQ9Ik05MCAxMiBWODQiIHN0cm9rZT0iIzY2NiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCBkPSJNMTI5IDEyIFY4NCIgc3Ryb2tlPSIjNjY2IiBzdHJva2Utd2lkdGg9IjAuNiIvPjxwYXRoIGQ9Ik0xNjggMTIgVjg0IiBzdHJva2U9IiM2NjYiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHBhdGggZD0iTTEyIDEyIEgxNjgiIHN0cm9rZT0iIzY2NiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCBkPSJNMTIgMzYgSDE2OCIgc3Ryb2tlPSIjNjY2IiBzdHJva2Utd2lkdGg9IjAuNiIvPjxwYXRoIGQ9Ik0xMiA2MCBIMTY4IiBzdHJva2U9IiM2NjYiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHBhdGggZD0iTTEyIDg0IEgxNjgiIHN0cm9rZT0iIzY2NiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48dGV4dCB4PSIzMS41IiB5PSI4LjUiIGZvbnQtc2l6ZT0iOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+QTwvdGV4dD48dGV4dCB4PSI3MC41IiB5PSI4LjUiIGZvbnQtc2l6ZT0iOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+QjwvdGV4dD48dGV4dCB4PSIxMDkuNSIgeT0iOC41IiBmb250LXNpemU9IjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPkM8L3RleHQ+PHRleHQgeD0iMTQ4LjUiIHk9IjguNSIgZm9udC1zaXplPSI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5EPC90ZXh0Pjx0ZXh0IHg9IjUiIHk9IjI2LjgiIGZvbnQtc2l6ZT0iOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+MTwvdGV4dD48dGV4dCB4PSI1IiB5PSI1MC44IiBmb250LXNpemU9IjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPjI8L3RleHQ+PHRleHQgeD0iNSIgeT0iNzQuOCIgZm9udC1zaXplPSI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID4zPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMxLjUgMjAuNSkgc2NhbGUoMC43NSkgdHJhbnNsYXRlKC0zMS41IC0yMC41KSI+PGNpcmNsZSBjeD0iMzEuNSIgY3k9IjE2LjUiIHI9IjcuNSIgZmlsbD0iI2NjYyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxwYXRoIGQ9Ik0zMS41IDI0LjAgVjI4LjUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjx0ZXh0IHg9IjMxLjUiIHk9IjM0LjAiIGZvbnQtc2l6ZT0iNi4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5CYXVtPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwOS41IDIwLjUpIHNjYWxlKDAuNzUpIHRyYW5zbGF0ZSgtMTA5LjUgLTIwLjUpIj48cGF0aCBkPSJNOTkuNSAyNy41IFYxNC41IEwxMDMuNSA3LjUgTDEwNy41IDE0LjUgVjE5LjUgSDEyMC41IFYyNy41WiBNMTAzLjUgNy41IHYtMSBNMTAxLjcgOC4wIGgzLjYgTTExMS41IDI3LjUgdi00IGg0IHY0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44IiBmaWxsPSJub25lIi8+PC9nPjx0ZXh0IHg9IjEwOS41IiB5PSIzNC4wIiBmb250LXNpemU9IjYuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+S2lyY2hlPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcwLjUgNDQuNSkgc2NhbGUoMC43NSkgdHJhbnNsYXRlKC03MC41IC00NC41KSI+PHBhdGggZD0iTTU3LjUgNTEuNSBWNDAuNSBIODMuNSBWNTEuNVogTTcwLjUgNDAuNSBWMzIuNSBoNiBsLTIgMiBsMiAyIGgtNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIgZmlsbD0ibm9uZSIvPjxyZWN0IHg9IjYwLjUiIHk9IjQzLjUiIHdpZHRoPSI0IiBoZWlnaHQ9IjQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiIGZpbGw9Im5vbmUiLz48cmVjdCB4PSI2Ny41IiB5PSI0My41IiB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44IiBmaWxsPSJub25lIi8+PHJlY3QgeD0iNzQuNSIgeT0iNDMuNSIgd2lkdGg9IjQiIGhlaWdodD0iNCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIgZmlsbD0ibm9uZSIvPjwvZz48dGV4dCB4PSI3MC41IiB5PSI1OC4wIiBmb250LXNpemU9IjYuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+U2NodWxlPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0OC41IDQ0LjUpIHNjYWxlKDAuNzUpIHRyYW5zbGF0ZSgtMTQ4LjUgLTQ0LjUpIj48ZWxsaXBzZSBjeD0iMTQ4LjUiIGN5PSI0NC41IiByeD0iMTMiIHJ5PSI3LjUiIGZpbGw9IiNkZGQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48cGF0aCBkPSJNMTQxLjUgNDMuNXEzLjUgLTMgNyAwdDcgMCBNMTQxLjUgNDcuNXEzLjUgLTMgNyAwdDcgMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIgZmlsbD0ibm9uZSIvPjwvZz48dGV4dCB4PSIxNDguNSIgeT0iNTguMCIgZm9udC1zaXplPSI2LjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPlRlaWNoPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMxLjUgNjguNSkgc2NhbGUoMC43NSkgdHJhbnNsYXRlKC0zMS41IC02OC41KSI+PHBhdGggZD0iTTE5LjUgNzYuNSBMMjMuNSA2MC41IEgzOS41IEw0My41IDc2LjUgTTI4LjUgNjAuNSBWNzAuNSBNMzQuNSA2MC41IFY3MC41IE0yNy41IDcwLjUgSDM1LjUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiIGZpbGw9Im5vbmUiLz48L2c+PHRleHQgeD0iMzEuNSIgeT0iODIuMCIgZm9udC1zaXplPSI2LjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPlNwaWVscGxhdHo8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ4LjUgNjguNSkgc2NhbGUoMC43NSkgdHJhbnNsYXRlKC0xNDguNSAtNjguNSkiPjxwYXRoIGQ9Ik0xNDAuNSA3NS41IFY2Ni41IEwxNDguNSA1OS41IEwxNTYuNSA2Ni41IFY3NS41WiBNMTQ2LjUgNzUuNSB2LTYgaDQgdjYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiIGZpbGw9Im5vbmUiLz48L2c+PHRleHQgeD0iMTQ4LjUiIHk9IjgyLjAiIGZvbnQtc2l6ZT0iNi4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5NaWFzIEhhdXM8L3RleHQ+PHRleHQgeD0iMTA5LjUiIHk9Ijc0LjUiIGZvbnQtc2l6ZT0iOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2MwMjYyYyIgc3Ryb2tlPSJub25lIiA+QmFuazwvdGV4dD48cGF0aCBkPSJNMTAxLjUgNTEuMCBWNDIuMCBMMTA5LjUgMzUuMCBMMTE3LjUgNDIuMCBWNTEuMFogTTEwNy41IDUxLjAgdi02IGg0IHY2IiBzdHJva2U9IiNjMDI2MmMiIHN0cm9rZS13aWR0aD0iMC44IiBmaWxsPSJub25lIi8+PHRleHQgeD0iMTA5LjUiIHk9IjU4LjAiIGZvbnQtc2l6ZT0iNi4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYzAyNjJjIiBzdHJva2U9Im5vbmUiID5Ub208L3RleHQ+PC9zdmc+",
+       "ratio": 0.5059
+      }
+     ]
+    },
+    {
+     "anw": "Was steht in diesen Feldern? Schreibe.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "in B2:",
+       "[Schule]",
+       "in D2:",
+       "[Teich]"
+      ]
+     ],
+     "zl": 1,
+     "sp": 4,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wo ist das? Schreibe das Feld. Male dann eine Bank in C3.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "die Kirche:",
+       "[C1]",
+       "der Spielplatz:",
+       "[A3]"
+      ]
+     ],
+     "zl": 1,
+     "sp": 4,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Toms Haus steht unter der Kirche und neben der Schule. Male es in das Feld.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erfinde so ein Rätsel für ein anderes Kind.",
+     "loesung": "Zum Beispiel: Unter dem Baum, über dem Spielplatz: A2.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Wie weit ist es wirklich? Rechnen mit dem Maßstab",
+   "kurz": "Auf einem Plan mit dem Lineal messen, Wege in Meter umrechnen und erkennen, dass der Maßstab entscheidet.",
+   "s": {
+    "titel": "Wie weit ist es wirklich?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: ein Lineal. Miss von Punkt zu Punkt. **1 cm auf dem Plan sind 100 m in echt.**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgOTIiIHdpZHRoPSI2ODAiIGhlaWdodD0iMzY4IiBmb250LWZhbWlseT0iQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9IjE2OSIgaGVpZ2h0PSI5MSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxwYXRoIGQ9Ik0zMCA3MCBIMTEwIFYxMCIgc3Ryb2tlPSIjY2NjIiBzdHJva2Utd2lkdGg9IjciIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiLz48cGF0aCBkPSJNMzAgNzAgSDExMCBWMTAiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIwLjYiIHN0cm9rZS1kYXNoYXJyYXk9IjMgMiIgZmlsbD0ibm9uZSIvPjxjaXJjbGUgY3g9IjMwIiBjeT0iNzAiIHI9IjEuOCIgZmlsbD0iIzExMSIvPjxjaXJjbGUgY3g9IjExMCIgY3k9IjEwIiByPSIxLjgiIGZpbGw9IiMxMTEiLz48Y2lyY2xlIGN4PSIzMCIgY3k9IjMwIiByPSIxLjgiIGZpbGw9IiMxMTEiLz48dGV4dCB4PSIyNCIgeT0iNzkiIGZvbnQtc2l6ZT0iNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+U2NodWxlPC90ZXh0Pjx0ZXh0IHg9IjEyNyIgeT0iOCIgZm9udC1zaXplPSI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5TcGllbHBsYXR6PC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIyNCIgZm9udC1zaXplPSI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5Cw6Rja2VyPC90ZXh0Pjx0ZXh0IHg9Ijc4IiB5PSI2NSIgZm9udC1zaXplPSI1LjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPlN0cmHDn2U8L3RleHQ+PHJlY3QgeD0iMTQwIiB5PSI1NSIgd2lkdGg9IjI0IiBoZWlnaHQ9IjE2IiByeD0iNiIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjx0ZXh0IHg9IjE1MiIgeT0iNzkiIGZvbnQtc2l6ZT0iNS42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5UZWljaDwvdGV4dD48cmVjdCB4PSI1NSIgeT0iODMiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzIiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHJlY3QgeD0iNjUiIHk9IjgzIiB3aWR0aD0iMTAiIGhlaWdodD0iMyIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNCIvPjxyZWN0IHg9Ijc1IiB5PSI4MyIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMiIGZpbGw9IiMyMjIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48cmVjdCB4PSI4NSIgeT0iODMiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHJlY3QgeD0iOTUiIHk9IjgzIiB3aWR0aD0iMTAiIGhlaWdodD0iMyIgZmlsbD0iIzIyMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNCIvPjx0ZXh0IHg9IjU1IiB5PSI4MSIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPjA8L3RleHQ+PHRleHQgeD0iNjUiIHk9IjgxIiBmb250LXNpemU9IjUuNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+MTAwPC90ZXh0Pjx0ZXh0IHg9Ijg1IiB5PSI4MSIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPjMwMDwvdGV4dD48dGV4dCB4PSIxMDUiIHk9IjgxIiBmb250LXNpemU9IjUuNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+NTAwIG08L3RleHQ+PHRleHQgeD0iMTM3IiB5PSI4Ni41IiBmb250LXNpemU9IjUuOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+MSBjbSA9IDEwMCBtPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.5412,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgOTIiIHdpZHRoPSI2ODAiIGhlaWdodD0iMzY4IiBmb250LWZhbWlseT0iQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9IjE2OSIgaGVpZ2h0PSI5MSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxwYXRoIGQ9Ik0zMCA3MCBIMTEwIFYxMCIgc3Ryb2tlPSIjY2NjIiBzdHJva2Utd2lkdGg9IjciIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiLz48cGF0aCBkPSJNMzAgNzAgSDExMCBWMTAiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIwLjYiIHN0cm9rZS1kYXNoYXJyYXk9IjMgMiIgZmlsbD0ibm9uZSIvPjxjaXJjbGUgY3g9IjMwIiBjeT0iNzAiIHI9IjEuOCIgZmlsbD0iIzExMSIvPjxjaXJjbGUgY3g9IjExMCIgY3k9IjEwIiByPSIxLjgiIGZpbGw9IiMxMTEiLz48Y2lyY2xlIGN4PSIzMCIgY3k9IjMwIiByPSIxLjgiIGZpbGw9IiMxMTEiLz48dGV4dCB4PSIyNCIgeT0iNzkiIGZvbnQtc2l6ZT0iNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+U2NodWxlPC90ZXh0Pjx0ZXh0IHg9IjEyNyIgeT0iOCIgZm9udC1zaXplPSI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5TcGllbHBsYXR6PC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIyNCIgZm9udC1zaXplPSI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5Cw6Rja2VyPC90ZXh0Pjx0ZXh0IHg9Ijc4IiB5PSI2NSIgZm9udC1zaXplPSI1LjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPlN0cmHDn2U8L3RleHQ+PHJlY3QgeD0iMTQwIiB5PSI1NSIgd2lkdGg9IjI0IiBoZWlnaHQ9IjE2IiByeD0iNiIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjx0ZXh0IHg9IjE1MiIgeT0iNzkiIGZvbnQtc2l6ZT0iNS42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiID5UZWljaDwvdGV4dD48cmVjdCB4PSI1NSIgeT0iODMiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzIiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHJlY3QgeD0iNjUiIHk9IjgzIiB3aWR0aD0iMTAiIGhlaWdodD0iMyIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNCIvPjxyZWN0IHg9Ijc1IiB5PSI4MyIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMiIGZpbGw9IiMyMjIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48cmVjdCB4PSI4NSIgeT0iODMiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHJlY3QgeD0iOTUiIHk9IjgzIiB3aWR0aD0iMTAiIGhlaWdodD0iMyIgZmlsbD0iIzIyMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNCIvPjx0ZXh0IHg9IjU1IiB5PSI4MSIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPjA8L3RleHQ+PHRleHQgeD0iNjUiIHk9IjgxIiBmb250LXNpemU9IjUuNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+MTAwPC90ZXh0Pjx0ZXh0IHg9Ijg1IiB5PSI4MSIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgPjMwMDwvdGV4dD48dGV4dCB4PSIxMDUiIHk9IjgxIiBmb250LXNpemU9IjUuNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+NTAwIG08L3RleHQ+PHRleHQgeD0iMTM3IiB5PSI4Ni41IiBmb250LXNpemU9IjUuOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiA+MSBjbSA9IDEwMCBtPC90ZXh0PjxwYXRoIGQ9Ik0zMCA3MCBMMTEwIDEwIiBzdHJva2U9IiNjMDI2MmMiIHN0cm9rZS13aWR0aD0iMC44IiBzdHJva2UtZGFzaGFycmF5PSIyIDIiLz48cGF0aCBkPSJNMzAgMzAgVjcwIiBzdHJva2U9IiNjMDI2MmMiIHN0cm9rZS13aWR0aD0iMC44Ii8+PC9zdmc+",
+       "ratio": 0.5412
+      }
+     ]
+    },
+    {
+     "anw": "Wie weit ist es von der Schule zum Bäcker? Miss und schreibe den Weg in Metern auf.",
+     "loesung": "4 cm, also 400 m.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Lina geht auf der Straße zum Spielplatz. Ein Vogel fliegt von der Schule gerade hin. Wie viel Meter ist Linas Weg länger?",
+     "loesung": "8 cm + 6 cm = 14 cm: 1400 m. Vogel: 10 cm: 1000 m. 1400 m − 1000 m = 400 m.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Auf einer anderen Karte gilt: 1 cm sind 1 km. Von Tims Haus zur Oma sind es dort auch 4 cm. Tim sagt: „Das ist so weit wie von der Schule zum Bäcker.“ Stimmt das? Begründe.",
+     "loesung": "Nein. Dort sind es 4 km, also zehnmal so weit.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

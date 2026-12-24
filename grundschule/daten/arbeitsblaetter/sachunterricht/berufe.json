@@ -1,0 +1,386 @@
+{
+ "thema": "sachunterricht/berufe",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Wer braucht das? Werkzeuge und Berufe",
+   "kurz": "Werkzeuge den Berufen zuordnen, für die Tischlerin auswählen und überlegen, was man im Beruf alles schneidet.",
+   "s": {
+    "titel": "Wer braucht das?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Verbinde. Was braucht wer?",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3ODAgNDU1IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ1NSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxyZWN0IHg9IjM1IiB5PSI0IiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEzMCIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDUgOCkgc2NhbGUoMSkiPjxwYXRoIGQ9Ik0yMCAxMDAgTDYyIDU4IEw3MiA2OCBMMzAgMTEwIFExOCAxMTYgMTQgMTA4IFoiIGZpbGw9IiNmZmYiIC8+PHJlY3QgdHJhbnNmb3JtPSJyb3RhdGUoNDUgNzEgNTUpIiB4PSI1OCIgeT0iNDQiIHdpZHRoPSIyNiIgaGVpZ2h0PSIyMiIgcng9IjAiIGZpbGw9IiNiYmIiLz48cGF0aCBkPSJNNzMgMzYgUTg4IDE0IDExMCAxMCBRMTA4IDMyIDkyIDU1IFoiIGZpbGw9IiM1NTUiIC8+PC9nPjxjaXJjbGUgY3g9IjEwNSIgY3k9IjE1MCIgcj0iNyIgZmlsbD0iIzIyMiIvPjxyZWN0IHg9IjIyNSIgeT0iNCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMzAiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIzNSA4KSBzY2FsZSgxKSI+PHJlY3QgeD0iMzAiIHk9IjQ1IiB3aWR0aD0iNjAiIGhlaWdodD0iMzQiIHJ4PSI4IiBmaWxsPSIjZGRkIi8+PHJlY3QgeD0iOCIgeT0iNTUiIHdpZHRoPSIyMiIgaGVpZ2h0PSIxNCIgcng9IjYiIGZpbGw9IiM5OTkiLz48cmVjdCB4PSI5MCIgeT0iNTUiIHdpZHRoPSIyMiIgaGVpZ2h0PSIxNCIgcng9IjYiIGZpbGw9IiM5OTkiLz48L2c+PGNpcmNsZSBjeD0iMjk1IiBjeT0iMTUwIiByPSI3IiBmaWxsPSIjMjIyIi8+PHJlY3QgeD0iNDE1IiB5PSI0IiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEzMCIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDI1IDgpIHNjYWxlKDEpIj48Y2lyY2xlIGN4PSIzMCIgY3k9IjkyIiByPSIxNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjkwIiBjeT0iOTIiIHI9IjE1IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTM4IDgwIEw4NCAxMiBMNzAgNjIgWiIgZmlsbD0iI2JiYiIgLz48cGF0aCBkPSJNODIgODAgTDM2IDEyIEw1MCA2MiBaIiBmaWxsPSIjYmJiIiAvPjxjaXJjbGUgY3g9IjYwIiBjeT0iNDgiIHI9IjQiIGZpbGw9IiMyMjIiLz48L2c+PGNpcmNsZSBjeD0iNDg1IiBjeT0iMTUwIiByPSI3IiBmaWxsPSIjMjIyIi8+PHJlY3QgeD0iNjA1IiB5PSI0IiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEzMCIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjE1IDgpIHNjYWxlKDEpIj48cGF0aCBkPSJNMzUgNDUgSDg1IFYxMDUgSDM1IFoiIGZpbGw9IiNjY2MiIC8+PHBhdGggZD0iTTg1IDYyIEMxMTIgNTAgMTEyIDEwMCA4NSA5NSIgZmlsbD0ibm9uZSIgLz48cGF0aCBkPSJNMzUgNzUgTDEwIDQwIEw0IDQ2IEwzNSA5NSIgZmlsbD0iI2NjYyIgLz48cGF0aCBkPSJNMCAzNiBMMTYgNTAiIGZpbGw9Im5vbmUiIC8+PHBhdGggZD0iTTQ1IDQ1IEM0NSAyMiA3NSAyMiA3NSA0NSIgZmlsbD0ibm9uZSIgLz48L2c+PGNpcmNsZSBjeD0iNjc1IiBjeT0iMTUwIiByPSI3IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMTA1IiBjeT0iMjYyIiByPSI3IiBmaWxsPSIjMjIyIi8+PHJlY3QgeD0iMjUiIHk9IjI3OCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNzAiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ1IDI4NCkgc2NhbGUoMSkiPjxjaXJjbGUgY3g9IjYwIiBjeT0iNjgiIHI9IjM0IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTI2IDY2IEMxOCAyMCAxMDIgMjAgOTQgNjYgQzg1IDQ1IDcwIDUwIDYyIDM4IEM1MiA1MiAzNiA0OCAyNiA2NiBaIiBmaWxsPSIjNTU1IiAvPjxjaXJjbGUgY3g9IjQ4IiBjeT0iNzIiIHI9IjMiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI3MiIgY3k9IjcyIiByPSIzIiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTQ4IDg2IFE2MCA5NCA3MiA4NiIgZmlsbD0ibm9uZSIgLz48L2c+PHRleHQgeD0iMTA1IiB5PSI0MzYiIGZvbnQtc2l6ZT0iMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+RnJpc2V1cjwvdGV4dD48Y2lyY2xlIGN4PSIyOTUiIGN5PSIyNjIiIHI9IjciIGZpbGw9IiMyMjIiLz48cmVjdCB4PSIyMTUiIHk9IjI3OCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNzAiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIzNSAyODQpIHNjYWxlKDEpIj48cGF0aCBkPSJNNjAgMiBWMTQgTTMwIDkwIEwxMiAxMTYgTTkwIDkwIEwxMDggMTE2IE02MCA5MCBWMTA2IiBmaWxsPSJub25lIiAvPjxyZWN0IHg9IjE0IiB5PSIxNCIgd2lkdGg9IjkyIiBoZWlnaHQ9Ijc2IiByeD0iMCIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9Ijg4IiBjeT0iMzIiIHI9IjkiIGZpbGw9IiM5OTkiLz48cGF0aCBkPSJNMjggNzggVjU0IEw0OCAzOCBMNjggNTQgVjc4IFoiIGZpbGw9IiNiYmIiIC8+PHBhdGggZD0iTTIyIDc4IEg5OCIgZmlsbD0ibm9uZSIgLz48L2c+PHRleHQgeD0iMjk1IiB5PSI0MzYiIGZvbnQtc2l6ZT0iMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+TWFsZXI8L3RleHQ+PGNpcmNsZSBjeD0iNDg1IiBjeT0iMjYyIiByPSI3IiBmaWxsPSIjMjIyIi8+PHJlY3QgeD0iNDA1IiB5PSIyNzgiIHdpZHRoPSIxNjAiIGhlaWdodD0iMTcwIiByeD0iMTIiIGZpbGw9IiNmZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MjUgMjg0KSBzY2FsZSgxKSI+PHBhdGggZD0iTTYwIDYwIFYxMTIiIGZpbGw9Im5vbmUiIC8+PHBhdGggZD0iTTYwIDk1IEMzNSA5NSAzMCA3OCAzMCA3OCBDNTAgNzIgNjAgOTAgNjAgOTUiIGZpbGw9IiNhYWEiIC8+PGNpcmNsZSBjeD0iNjAiIGN5PSIxOCIgcj0iMTQiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI4MiIgY3k9IjMyIiByPSIxNCIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjgyIiBjeT0iNTYiIHI9IjE0IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNjAiIGN5PSI2OCIgcj0iMTQiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzOCIgY3k9IjU2IiByPSIxNCIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjM4IiBjeT0iMzIiIHI9IjE0IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNjAiIGN5PSI0MyIgcj0iMTMiIGZpbGw9IiM4ODgiLz48L2c+PHRleHQgeD0iNDg1IiB5PSI0MzYiIGZvbnQtc2l6ZT0iMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+R8OkcnRuZXJpbjwvdGV4dD48Y2lyY2xlIGN4PSI2NzUiIGN5PSIyNjIiIHI9IjciIGZpbGw9IiMyMjIiLz48cmVjdCB4PSI1OTUiIHk9IjI3OCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNzAiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYxNSAyODQpIHNjYWxlKDEpIj48cGF0aCBkPSJNMTIgOTIgQy0yIDQ1IDQwIDMyIDYwIDMyIEM4MCAzMiAxMjIgNDUgMTA4IDkyIFoiIGZpbGw9IiNjY2MiIC8+PHBhdGggZD0iTTM1IDQ1IEw0OCA2NiBNNTggNDAgTDcxIDYxIE04MSA0NSBMOTMgNjQiIGZpbGw9Im5vbmUiIC8+PC9nPjx0ZXh0IHg9IjY3NSIgeT0iNDM2IiBmb250LXNpemU9IjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkLDpGNrZXJpbjwvdGV4dD48cGF0aCBkPSJNMTA1IDE1MCBMMjk1IDI2MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48L3N2Zz4=",
+     "ratio": 0.5833,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 150,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3ODAgNDU1IiB3aWR0aD0iNzgwIiBoZWlnaHQ9IjQ1NSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxyZWN0IHg9IjM1IiB5PSI0IiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEzMCIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDUgOCkgc2NhbGUoMSkiPjxwYXRoIGQ9Ik0yMCAxMDAgTDYyIDU4IEw3MiA2OCBMMzAgMTEwIFExOCAxMTYgMTQgMTA4IFoiIGZpbGw9IiNmZmYiIC8+PHJlY3QgdHJhbnNmb3JtPSJyb3RhdGUoNDUgNzEgNTUpIiB4PSI1OCIgeT0iNDQiIHdpZHRoPSIyNiIgaGVpZ2h0PSIyMiIgcng9IjAiIGZpbGw9IiNiYmIiLz48cGF0aCBkPSJNNzMgMzYgUTg4IDE0IDExMCAxMCBRMTA4IDMyIDkyIDU1IFoiIGZpbGw9IiM1NTUiIC8+PC9nPjxjaXJjbGUgY3g9IjEwNSIgY3k9IjE1MCIgcj0iNyIgZmlsbD0iIzIyMiIvPjxyZWN0IHg9IjIyNSIgeT0iNCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMzAiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIzNSA4KSBzY2FsZSgxKSI+PHJlY3QgeD0iMzAiIHk9IjQ1IiB3aWR0aD0iNjAiIGhlaWdodD0iMzQiIHJ4PSI4IiBmaWxsPSIjZGRkIi8+PHJlY3QgeD0iOCIgeT0iNTUiIHdpZHRoPSIyMiIgaGVpZ2h0PSIxNCIgcng9IjYiIGZpbGw9IiM5OTkiLz48cmVjdCB4PSI5MCIgeT0iNTUiIHdpZHRoPSIyMiIgaGVpZ2h0PSIxNCIgcng9IjYiIGZpbGw9IiM5OTkiLz48L2c+PGNpcmNsZSBjeD0iMjk1IiBjeT0iMTUwIiByPSI3IiBmaWxsPSIjMjIyIi8+PHJlY3QgeD0iNDE1IiB5PSI0IiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEzMCIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDI1IDgpIHNjYWxlKDEpIj48Y2lyY2xlIGN4PSIzMCIgY3k9IjkyIiByPSIxNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjkwIiBjeT0iOTIiIHI9IjE1IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTM4IDgwIEw4NCAxMiBMNzAgNjIgWiIgZmlsbD0iI2JiYiIgLz48cGF0aCBkPSJNODIgODAgTDM2IDEyIEw1MCA2MiBaIiBmaWxsPSIjYmJiIiAvPjxjaXJjbGUgY3g9IjYwIiBjeT0iNDgiIHI9IjQiIGZpbGw9IiMyMjIiLz48L2c+PGNpcmNsZSBjeD0iNDg1IiBjeT0iMTUwIiByPSI3IiBmaWxsPSIjMjIyIi8+PHJlY3QgeD0iNjA1IiB5PSI0IiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEzMCIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjE1IDgpIHNjYWxlKDEpIj48cGF0aCBkPSJNMzUgNDUgSDg1IFYxMDUgSDM1IFoiIGZpbGw9IiNjY2MiIC8+PHBhdGggZD0iTTg1IDYyIEMxMTIgNTAgMTEyIDEwMCA4NSA5NSIgZmlsbD0ibm9uZSIgLz48cGF0aCBkPSJNMzUgNzUgTDEwIDQwIEw0IDQ2IEwzNSA5NSIgZmlsbD0iI2NjYyIgLz48cGF0aCBkPSJNMCAzNiBMMTYgNTAiIGZpbGw9Im5vbmUiIC8+PHBhdGggZD0iTTQ1IDQ1IEM0NSAyMiA3NSAyMiA3NSA0NSIgZmlsbD0ibm9uZSIgLz48L2c+PGNpcmNsZSBjeD0iNjc1IiBjeT0iMTUwIiByPSI3IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMTA1IiBjeT0iMjYyIiByPSI3IiBmaWxsPSIjMjIyIi8+PHJlY3QgeD0iMjUiIHk9IjI3OCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNzAiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ1IDI4NCkgc2NhbGUoMSkiPjxjaXJjbGUgY3g9IjYwIiBjeT0iNjgiIHI9IjM0IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTI2IDY2IEMxOCAyMCAxMDIgMjAgOTQgNjYgQzg1IDQ1IDcwIDUwIDYyIDM4IEM1MiA1MiAzNiA0OCAyNiA2NiBaIiBmaWxsPSIjNTU1IiAvPjxjaXJjbGUgY3g9IjQ4IiBjeT0iNzIiIHI9IjMiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI3MiIgY3k9IjcyIiByPSIzIiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTQ4IDg2IFE2MCA5NCA3MiA4NiIgZmlsbD0ibm9uZSIgLz48L2c+PHRleHQgeD0iMTA1IiB5PSI0MzYiIGZvbnQtc2l6ZT0iMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+RnJpc2V1cjwvdGV4dD48Y2lyY2xlIGN4PSIyOTUiIGN5PSIyNjIiIHI9IjciIGZpbGw9IiMyMjIiLz48cmVjdCB4PSIyMTUiIHk9IjI3OCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNzAiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIzNSAyODQpIHNjYWxlKDEpIj48cGF0aCBkPSJNNjAgMiBWMTQgTTMwIDkwIEwxMiAxMTYgTTkwIDkwIEwxMDggMTE2IE02MCA5MCBWMTA2IiBmaWxsPSJub25lIiAvPjxyZWN0IHg9IjE0IiB5PSIxNCIgd2lkdGg9IjkyIiBoZWlnaHQ9Ijc2IiByeD0iMCIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9Ijg4IiBjeT0iMzIiIHI9IjkiIGZpbGw9IiM5OTkiLz48cGF0aCBkPSJNMjggNzggVjU0IEw0OCAzOCBMNjggNTQgVjc4IFoiIGZpbGw9IiNiYmIiIC8+PHBhdGggZD0iTTIyIDc4IEg5OCIgZmlsbD0ibm9uZSIgLz48L2c+PHRleHQgeD0iMjk1IiB5PSI0MzYiIGZvbnQtc2l6ZT0iMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+TWFsZXI8L3RleHQ+PGNpcmNsZSBjeD0iNDg1IiBjeT0iMjYyIiByPSI3IiBmaWxsPSIjMjIyIi8+PHJlY3QgeD0iNDA1IiB5PSIyNzgiIHdpZHRoPSIxNjAiIGhlaWdodD0iMTcwIiByeD0iMTIiIGZpbGw9IiNmZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MjUgMjg0KSBzY2FsZSgxKSI+PHBhdGggZD0iTTYwIDYwIFYxMTIiIGZpbGw9Im5vbmUiIC8+PHBhdGggZD0iTTYwIDk1IEMzNSA5NSAzMCA3OCAzMCA3OCBDNTAgNzIgNjAgOTAgNjAgOTUiIGZpbGw9IiNhYWEiIC8+PGNpcmNsZSBjeD0iNjAiIGN5PSIxOCIgcj0iMTQiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI4MiIgY3k9IjMyIiByPSIxNCIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjgyIiBjeT0iNTYiIHI9IjE0IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNjAiIGN5PSI2OCIgcj0iMTQiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzOCIgY3k9IjU2IiByPSIxNCIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjM4IiBjeT0iMzIiIHI9IjE0IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNjAiIGN5PSI0MyIgcj0iMTMiIGZpbGw9IiM4ODgiLz48L2c+PHRleHQgeD0iNDg1IiB5PSI0MzYiIGZvbnQtc2l6ZT0iMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+R8OkcnRuZXJpbjwvdGV4dD48Y2lyY2xlIGN4PSI2NzUiIGN5PSIyNjIiIHI9IjciIGZpbGw9IiMyMjIiLz48cmVjdCB4PSI1OTUiIHk9IjI3OCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNzAiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYxNSAyODQpIHNjYWxlKDEpIj48cGF0aCBkPSJNMTIgOTIgQy0yIDQ1IDQwIDMyIDYwIDMyIEM4MCAzMiAxMjIgNDUgMTA4IDkyIFoiIGZpbGw9IiNjY2MiIC8+PHBhdGggZD0iTTM1IDQ1IEw0OCA2NiBNNTggNDAgTDcxIDYxIE04MSA0NSBMOTMgNjQiIGZpbGw9Im5vbmUiIC8+PC9nPjx0ZXh0IHg9IjY3NSIgeT0iNDM2IiBmb250LXNpemU9IjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkLDpGNrZXJpbjwvdGV4dD48cGF0aCBkPSJNMTA1IDE1MCBMMjk1IDI2MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNMjk1IDE1MCBMNjc1IDI2MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNNDg1IDE1MCBMMTA1IDI2MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNNjc1IDE1MCBMNDg1IDI2MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48L3N2Zz4=",
+       "ratio": 0.5833
+      }
+     ]
+    },
+    {
+     "anw": "Die Tischlerin baut einen Stuhl. Kreise ein, was sie braucht.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMTM1IiB3aWR0aD0iNzYwIiBoZWlnaHQ9IjEzNSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxyZWN0IHg9IjEwIiB5PSI1IiB3aWR0aD0iMTE1IiBoZWlnaHQ9IjEyNSIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQgMTIpIHNjYWxlKDAuOSkiPjxyZWN0IHg9IjEwIiB5PSI0MCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxOCIgcng9IjUiIGZpbGw9IiM5OTkiLz48cGF0aCBkPSJNMTggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNMjggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNMzggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNNDggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNNTggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNNjggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNNzggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNODggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNOTggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48L2c+PHJlY3QgeD0iMTM1IiB5PSI1IiB3aWR0aD0iMTE1IiBoZWlnaHQ9IjEyNSIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTM5IDEyKSBzY2FsZSgwLjkpIj48cGF0aCBkPSJNOCA1NSBIODYgVjg1IEw4MCA3NSBMNzQgODUgTDY4IDc1IEw2MiA4NSBMNTYgNzUgTDUwIDg1IEw0NCA3NSBMMzggODUgTDMyIDc1IEwyNiA4NSBMMjAgNzUgTDE0IDg1IEw4IDc1IFoiIGZpbGw9IiNjY2MiIC8+PHBhdGggZD0iTTg2IDQ1IEgxMTIgVjkyIEg4NiBaIiBmaWxsPSIjODg4IiAvPjxyZWN0IHg9IjkzIiB5PSI1NyIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIyIiByeD0iNSIgZmlsbD0iI2ZmZiIvPjwvZz48cmVjdCB4PSIyNjAiIHk9IjUiIHdpZHRoPSIxMTUiIGhlaWdodD0iMTI1IiByeD0iMTIiIGZpbGw9IiNmZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjQgMTIpIHNjYWxlKDAuOSkiPjxyZWN0IHg9IjMwIiB5PSI0NSIgd2lkdGg9IjYwIiBoZWlnaHQ9IjM0IiByeD0iOCIgZmlsbD0iI2RkZCIvPjxyZWN0IHg9IjgiIHk9IjU1IiB3aWR0aD0iMjIiIGhlaWdodD0iMTQiIHJ4PSI2IiBmaWxsPSIjOTk5Ii8+PHJlY3QgeD0iOTAiIHk9IjU1IiB3aWR0aD0iMjIiIGhlaWdodD0iMTQiIHJ4PSI2IiBmaWxsPSIjOTk5Ii8+PC9nPjxyZWN0IHg9IjM4NSIgeT0iNSIgd2lkdGg9IjExNSIgaGVpZ2h0PSIxMjUiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM4OSAxMikgc2NhbGUoMC45KSI+PHJlY3QgeD0iNTIiIHk9IjQwIiB3aWR0aD0iMTYiIGhlaWdodD0iNzUiIHJ4PSI0IiBmaWxsPSIjYmJiIi8+PHBhdGggZD0iTTIyIDE0IEg4NiBRMTA0IDE2IDEwOCAzNCBMODggMzggSDIyIFoiIGZpbGw9IiM2NjYiIC8+PC9nPjxyZWN0IHg9IjUxMCIgeT0iNSIgd2lkdGg9IjExNSIgaGVpZ2h0PSIxMjUiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxNCAxMikgc2NhbGUoMC45KSI+PHBhdGggZD0iTTM1IDQ1IEg4NSBWMTA1IEgzNSBaIiBmaWxsPSIjY2NjIiAvPjxwYXRoIGQ9Ik04NSA2MiBDMTEyIDUwIDExMiAxMDAgODUgOTUiIGZpbGw9Im5vbmUiIC8+PHBhdGggZD0iTTM1IDc1IEwxMCA0MCBMNCA0NiBMMzUgOTUiIGZpbGw9IiNjY2MiIC8+PHBhdGggZD0iTTAgMzYgTDE2IDUwIiBmaWxsPSJub25lIiAvPjxwYXRoIGQ9Ik00NSA0NSBDNDUgMjIgNzUgMjIgNzUgNDUiIGZpbGw9Im5vbmUiIC8+PC9nPjxyZWN0IHg9IjYzNSIgeT0iNSIgd2lkdGg9IjExNSIgaGVpZ2h0PSIxMjUiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYzOSAxMikgc2NhbGUoMC45KSI+PHBhdGggZD0iTTMwIDEwIFY0NSBDMzAgODAgNzUgODAgNzUgNDUgVjEwIiBmaWxsPSJub25lIiAvPjxjaXJjbGUgY3g9IjMwIiBjeT0iMTAiIHI9IjUiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI3NSIgY3k9IjEwIiByPSI1IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTUyIDcxIFY4OCBDNTIgMTEyIDk1IDExMiA5NSA4NSIgZmlsbD0ibm9uZSIgLz48Y2lyY2xlIGN4PSI5NSIgY3k9IjcyIiByPSIxNCIgZmlsbD0iI2JiYiIvPjwvZz48L3N2Zz4=",
+     "ratio": 0.1776,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 160,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMTM1IiB3aWR0aD0iNzYwIiBoZWlnaHQ9IjEzNSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxyZWN0IHg9IjEwIiB5PSI1IiB3aWR0aD0iMTE1IiBoZWlnaHQ9IjEyNSIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQgMTIpIHNjYWxlKDAuOSkiPjxyZWN0IHg9IjEwIiB5PSI0MCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxOCIgcng9IjUiIGZpbGw9IiM5OTkiLz48cGF0aCBkPSJNMTggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNMjggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNMzggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNNDggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNNTggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNNjggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNNzggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNODggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNOTggNTggVjg4IiBzdHJva2Utd2lkdGg9IjUiLz48L2c+PHJlY3QgeD0iMTM1IiB5PSI1IiB3aWR0aD0iMTE1IiBoZWlnaHQ9IjEyNSIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTM5IDEyKSBzY2FsZSgwLjkpIj48cGF0aCBkPSJNOCA1NSBIODYgVjg1IEw4MCA3NSBMNzQgODUgTDY4IDc1IEw2MiA4NSBMNTYgNzUgTDUwIDg1IEw0NCA3NSBMMzggODUgTDMyIDc1IEwyNiA4NSBMMjAgNzUgTDE0IDg1IEw4IDc1IFoiIGZpbGw9IiNjY2MiIC8+PHBhdGggZD0iTTg2IDQ1IEgxMTIgVjkyIEg4NiBaIiBmaWxsPSIjODg4IiAvPjxyZWN0IHg9IjkzIiB5PSI1NyIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIyIiByeD0iNSIgZmlsbD0iI2ZmZiIvPjwvZz48cmVjdCB4PSIyNjAiIHk9IjUiIHdpZHRoPSIxMTUiIGhlaWdodD0iMTI1IiByeD0iMTIiIGZpbGw9IiNmZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjQgMTIpIHNjYWxlKDAuOSkiPjxyZWN0IHg9IjMwIiB5PSI0NSIgd2lkdGg9IjYwIiBoZWlnaHQ9IjM0IiByeD0iOCIgZmlsbD0iI2RkZCIvPjxyZWN0IHg9IjgiIHk9IjU1IiB3aWR0aD0iMjIiIGhlaWdodD0iMTQiIHJ4PSI2IiBmaWxsPSIjOTk5Ii8+PHJlY3QgeD0iOTAiIHk9IjU1IiB3aWR0aD0iMjIiIGhlaWdodD0iMTQiIHJ4PSI2IiBmaWxsPSIjOTk5Ii8+PC9nPjxyZWN0IHg9IjM4NSIgeT0iNSIgd2lkdGg9IjExNSIgaGVpZ2h0PSIxMjUiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM4OSAxMikgc2NhbGUoMC45KSI+PHJlY3QgeD0iNTIiIHk9IjQwIiB3aWR0aD0iMTYiIGhlaWdodD0iNzUiIHJ4PSI0IiBmaWxsPSIjYmJiIi8+PHBhdGggZD0iTTIyIDE0IEg4NiBRMTA0IDE2IDEwOCAzNCBMODggMzggSDIyIFoiIGZpbGw9IiM2NjYiIC8+PC9nPjxyZWN0IHg9IjUxMCIgeT0iNSIgd2lkdGg9IjExNSIgaGVpZ2h0PSIxMjUiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxNCAxMikgc2NhbGUoMC45KSI+PHBhdGggZD0iTTM1IDQ1IEg4NSBWMTA1IEgzNSBaIiBmaWxsPSIjY2NjIiAvPjxwYXRoIGQ9Ik04NSA2MiBDMTEyIDUwIDExMiAxMDAgODUgOTUiIGZpbGw9Im5vbmUiIC8+PHBhdGggZD0iTTM1IDc1IEwxMCA0MCBMNCA0NiBMMzUgOTUiIGZpbGw9IiNjY2MiIC8+PHBhdGggZD0iTTAgMzYgTDE2IDUwIiBmaWxsPSJub25lIiAvPjxwYXRoIGQ9Ik00NSA0NSBDNDUgMjIgNzUgMjIgNzUgNDUiIGZpbGw9Im5vbmUiIC8+PC9nPjxyZWN0IHg9IjYzNSIgeT0iNSIgd2lkdGg9IjExNSIgaGVpZ2h0PSIxMjUiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYzOSAxMikgc2NhbGUoMC45KSI+PHBhdGggZD0iTTMwIDEwIFY0NSBDMzAgODAgNzUgODAgNzUgNDUgVjEwIiBmaWxsPSJub25lIiAvPjxjaXJjbGUgY3g9IjMwIiBjeT0iMTAiIHI9IjUiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI3NSIgY3k9IjEwIiByPSI1IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTUyIDcxIFY4OCBDNTIgMTEyIDk1IDExMiA5NSA4NSIgZmlsbD0ibm9uZSIgLz48Y2lyY2xlIGN4PSI5NSIgY3k9IjcyIiByPSIxNCIgZmlsbD0iI2JiYiIvPjwvZz48ZWxsaXBzZSBjeD0iMTkyIiBjeT0iNjciIHJ4PSI1OCIgcnk9IjY2IiBzdHJva2Utd2lkdGg9IjYiLz48ZWxsaXBzZSBjeD0iNDQyIiBjeT0iNjciIHJ4PSI1OCIgcnk9IjY2IiBzdHJva2Utd2lkdGg9IjYiLz48L3N2Zz4=",
+       "ratio": 0.1776
+      }
+     ]
+    },
+    {
+     "anw": "Viele Berufe brauchen eine Schere. Male zwei Sachen, die man damit schneidet.",
+     "loesung": "Zum Beispiel: Haare und Stoff.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 40,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Viele arbeiten für einen Stuhl",
+   "kurz": "Arbeitsteilung verstehen: Schritte vom Baum zum Stuhl ordnen, Arbeit zu viert verteilen und eine Lücke erklären.",
+   "s": {
+    "titel": "Viele arbeiten für einen Stuhl",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "In welcher Reihe passiert das? Nummeriere von 1 bis 4.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NDUgMjUwIiB3aWR0aD0iOTQ1IiBoZWlnaHQ9IjI1MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyMjAiIGhlaWdodD0iMjQwIiByeD0iMTIiIGZpbGw9IiNmZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NSAxNSkgc2NhbGUoMSkiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwIDApIHNjYWxlKDEpIj48cGF0aCBkPSJNMTUgNSBWMTE1IE0xNSA2NSBINzUgVjExNSBNMTUgMjUgSDMwIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjciLz48L2c+PC9nPjx0ZXh0IHg9IjExNSIgeT0iMTY2IiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPlRpc2NobGVyaW48L3RleHQ+PHRleHQgeD0iMTE1IiB5PSIyMDAiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+YmF1dCBTdHVobDwvdGV4dD48cmVjdCB4PSI5MCIgeT0iMjA4IiB3aWR0aD0iNTAiIGhlaWdodD0iMzIiIHJ4PSI0IiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMjQwIiB5PSI1IiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjI0MCIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjkwIDE1KSBzY2FsZSgxKSI+PHJlY3QgeD0iNTIiIHk9IjkwIiB3aWR0aD0iMTYiIGhlaWdodD0iMjUiIHJ4PSIwIiBmaWxsPSIjOTk5Ii8+PHBhdGggZD0iTTYwIDUgTDkyIDQ1IEg3NiBMMTAyIDg4IEgxOCBMNDQgNDUgSDI4IFoiIGZpbGw9IiNiYmIiIC8+PC9nPjx0ZXh0IHg9IjM1MCIgeT0iMTY2IiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkZvcnN0d2lydDwvdGV4dD48dGV4dCB4PSIzNTAiIHk9IjIwMCIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5mw6RsbHQgQmF1bTwvdGV4dD48cmVjdCB4PSIzMjUiIHk9IjIwOCIgd2lkdGg9IjUwIiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iI2ZmZiIvPjx0ZXh0IHg9IjM1MCIgeT0iMjMzIiBmb250LXNpemU9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPjE8L3RleHQ+PHJlY3QgeD0iNDc1IiB5PSI1IiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjI0MCIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTI1IDE1KSBzY2FsZSgxKSI+PHJlY3QgeD0iMTAiIHk9IjU1IiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjU1IiByeD0iNiIgZmlsbD0iI2NjYyIvPjxyZWN0IHg9IjI1IiB5PSIyMCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjM1IiByeD0iNCIgZmlsbD0iI2ZmZiIvPjx0ZXh0IHg9IjU1IiB5PSI0OCIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj4yMCDigqw8L3RleHQ+PHJlY3QgeD0iMjIiIHk9IjY2IiB3aWR0aD0iMTYiIGhlaWdodD0iMTIiIHJ4PSIwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMjIiIHk9Ijg2IiB3aWR0aD0iMTYiIGhlaWdodD0iMTIiIHJ4PSIwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iNDciIHk9IjY2IiB3aWR0aD0iMTYiIGhlaWdodD0iMTIiIHJ4PSIwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iNDciIHk9Ijg2IiB3aWR0aD0iMTYiIGhlaWdodD0iMTIiIHJ4PSIwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iNzIiIHk9IjY2IiB3aWR0aD0iMTYiIGhlaWdodD0iMTIiIHJ4PSIwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iNzIiIHk9Ijg2IiB3aWR0aD0iMTYiIGhlaWdodD0iMTIiIHJ4PSIwIiBmaWxsPSIjZmZmIi8+PC9nPjx0ZXh0IHg9IjU4NSIgeT0iMTY2IiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPlZlcmvDpHVmZXI8L3RleHQ+PHRleHQgeD0iNTg1IiB5PSIyMDAiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+dmVya2F1ZnQ8L3RleHQ+PHJlY3QgeD0iNTYwIiB5PSIyMDgiIHdpZHRoPSI1MCIgaGVpZ2h0PSIzMiIgcng9IjQiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSI3MTAiIHk9IjUiIHdpZHRoPSIyMjAiIGhlaWdodD0iMjQwIiByeD0iMTIiIGZpbGw9IiNmZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3NjAgMTUpIHNjYWxlKDEpIj48cmVjdCB4PSI4IiB5PSIyMCIgd2lkdGg9IjEwNCIgaGVpZ2h0PSIyMCIgcng9IjAiIGZpbGw9IiNkZGQiLz48cmVjdCB4PSI4IiB5PSI1MCIgd2lkdGg9IjEwNCIgaGVpZ2h0PSIyMCIgcng9IjAiIGZpbGw9IiNkZGQiLz48cmVjdCB4PSI4IiB5PSI4MCIgd2lkdGg9IjEwNCIgaGVpZ2h0PSIyMCIgcng9IjAiIGZpbGw9IiNkZGQiLz48L2c+PHRleHQgeD0iODIwIiB5PSIxNjYiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+U8OkZ2VyaW48L3RleHQ+PHRleHQgeD0iODIwIiB5PSIyMDAiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+c8OkZ3QgQnJldHRlcjwvdGV4dD48cmVjdCB4PSI3OTUiIHk9IjIwOCIgd2lkdGg9IjUwIiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg==",
+     "ratio": 0.2646,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 180,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NDUgMjUwIiB3aWR0aD0iOTQ1IiBoZWlnaHQ9IjI1MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxyZWN0IHg9IjUiIHk9IjUiIHdpZHRoPSIyMjAiIGhlaWdodD0iMjQwIiByeD0iMTIiIGZpbGw9IiNmZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NSAxNSkgc2NhbGUoMSkiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwIDApIHNjYWxlKDEpIj48cGF0aCBkPSJNMTUgNSBWMTE1IE0xNSA2NSBINzUgVjExNSBNMTUgMjUgSDMwIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjciLz48L2c+PC9nPjx0ZXh0IHg9IjExNSIgeT0iMTY2IiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPlRpc2NobGVyaW48L3RleHQ+PHRleHQgeD0iMTE1IiB5PSIyMDAiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+YmF1dCBTdHVobDwvdGV4dD48cmVjdCB4PSI5MCIgeT0iMjA4IiB3aWR0aD0iNTAiIGhlaWdodD0iMzIiIHJ4PSI0IiBmaWxsPSIjZmZmIi8+PHRleHQgeD0iMTE1IiB5PSIyMzMiIGZvbnQtc2l6ZT0iMjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+MzwvdGV4dD48cmVjdCB4PSIyNDAiIHk9IjUiIHdpZHRoPSIyMjAiIGhlaWdodD0iMjQwIiByeD0iMTIiIGZpbGw9IiNmZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTAgMTUpIHNjYWxlKDEpIj48cmVjdCB4PSI1MiIgeT0iOTAiIHdpZHRoPSIxNiIgaGVpZ2h0PSIyNSIgcng9IjAiIGZpbGw9IiM5OTkiLz48cGF0aCBkPSJNNjAgNSBMOTIgNDUgSDc2IEwxMDIgODggSDE4IEw0NCA0NSBIMjggWiIgZmlsbD0iI2JiYiIgLz48L2c+PHRleHQgeD0iMzUwIiB5PSIxNjYiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+Rm9yc3R3aXJ0PC90ZXh0Pjx0ZXh0IHg9IjM1MCIgeT0iMjAwIiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPmbDpGxsdCBCYXVtPC90ZXh0PjxyZWN0IHg9IjMyNSIgeT0iMjA4IiB3aWR0aD0iNTAiIGhlaWdodD0iMzIiIHJ4PSI0IiBmaWxsPSIjZmZmIi8+PHRleHQgeD0iMzUwIiB5PSIyMzMiIGZvbnQtc2l6ZT0iMjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+MTwvdGV4dD48cmVjdCB4PSI0NzUiIHk9IjUiIHdpZHRoPSIyMjAiIGhlaWdodD0iMjQwIiByeD0iMTIiIGZpbGw9IiNmZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MjUgMTUpIHNjYWxlKDEpIj48cmVjdCB4PSIxMCIgeT0iNTUiIHdpZHRoPSIxMDAiIGhlaWdodD0iNTUiIHJ4PSI2IiBmaWxsPSIjY2NjIi8+PHJlY3QgeD0iMjUiIHk9IjIwIiB3aWR0aD0iNjAiIGhlaWdodD0iMzUiIHJ4PSI0IiBmaWxsPSIjZmZmIi8+PHRleHQgeD0iNTUiIHk9IjQ4IiBmb250LXNpemU9IjI0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPjIwIOKCrDwvdGV4dD48cmVjdCB4PSIyMiIgeT0iNjYiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxMiIgcng9IjAiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSIyMiIgeT0iODYiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxMiIgcng9IjAiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSI0NyIgeT0iNjYiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxMiIgcng9IjAiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSI0NyIgeT0iODYiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxMiIgcng9IjAiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSI3MiIgeT0iNjYiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxMiIgcng9IjAiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSI3MiIgeT0iODYiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxMiIgcng9IjAiIGZpbGw9IiNmZmYiLz48L2c+PHRleHQgeD0iNTg1IiB5PSIxNjYiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+VmVya8OkdWZlcjwvdGV4dD48dGV4dCB4PSI1ODUiIHk9IjIwMCIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj52ZXJrYXVmdDwvdGV4dD48cmVjdCB4PSI1NjAiIHk9IjIwOCIgd2lkdGg9IjUwIiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iI2ZmZiIvPjx0ZXh0IHg9IjU4NSIgeT0iMjMzIiBmb250LXNpemU9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPjQ8L3RleHQ+PHJlY3QgeD0iNzEwIiB5PSI1IiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjI0MCIgcng9IjEyIiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzYwIDE1KSBzY2FsZSgxKSI+PHJlY3QgeD0iOCIgeT0iMjAiIHdpZHRoPSIxMDQiIGhlaWdodD0iMjAiIHJ4PSIwIiBmaWxsPSIjZGRkIi8+PHJlY3QgeD0iOCIgeT0iNTAiIHdpZHRoPSIxMDQiIGhlaWdodD0iMjAiIHJ4PSIwIiBmaWxsPSIjZGRkIi8+PHJlY3QgeD0iOCIgeT0iODAiIHdpZHRoPSIxMDQiIGhlaWdodD0iMjAiIHJ4PSIwIiBmaWxsPSIjZGRkIi8+PC9nPjx0ZXh0IHg9IjgyMCIgeT0iMTY2IiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPlPDpGdlcmluPC90ZXh0Pjx0ZXh0IHg9IjgyMCIgeT0iMjAwIiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPnPDpGd0IEJyZXR0ZXI8L3RleHQ+PHJlY3QgeD0iNzk1IiB5PSIyMDgiIHdpZHRoPSI1MCIgaGVpZ2h0PSIzMiIgcng9IjQiIGZpbGw9IiNmZmYiLz48dGV4dCB4PSI4MjAiIHk9IjIzMyIgZm9udC1zaXplPSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj4yPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.2646
+      }
+     ]
+    },
+    {
+     "anw": "Vier Kinder machen Obstsalat. Verteile die Arbeit: Jedes Kind hat eine andere.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Kind",
+       "Das macht das Kind."
+      ],
+      [
+       "Ali",
+       "Er wäscht das Obst."
+      ],
+      [
+       "Mia",
+       "[Sie schält die Bananen.]"
+      ],
+      [
+       "Ben",
+       "[Er schneidet die Äpfel.]"
+      ],
+      [
+       "Lea",
+       "[Sie deckt den Tisch.]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 13,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "35, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Die Sägerin ist krank. Warum bekommt der Laden bald keinen neuen Stuhl?",
+     "loesung": "Ohne Bretter kann die Tischlerin nicht bauen. Dann gibt es nichts zu verkaufen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Arbeit für Geld, zu Hause oder freiwillig?",
+   "kurz": "Erwerbsarbeit, Familienarbeit und Ehrenamt unterscheiden und begründen, warum auch unbezahlte Arbeit zählt.",
+   "s": {
+    "titel": "Ist das auch Arbeit?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Drei Arten von Arbeit",
+     "text": "**Erwerbsarbeit:** Man bekommt dafür Geld.\n**Familienarbeit:** Haushalt und Sorge für die Familie, ohne Geld.\n**Ehrenamt:** freiwillig für andere, ohne Lohn.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Kreuze an: Welche Art von Arbeit ist das?",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wer tut was?",
+       "Erwerbs-\narbeit",
+       "Familien-\narbeit",
+       "Ehrenamt"
+      ],
+      [
+       "Frau Nowak repariert Autos.",
+       "☒",
+       "☐",
+       "☐"
+      ],
+      [
+       "Herr Demir verkauft Brot.",
+       "☐[x]",
+       "☐",
+       "☐"
+      ],
+      [
+       "Jan trainiert ohne Lohn die Fußballkinder.",
+       "☐",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Frau Klein pflegt ihre kranke Mutter.",
+       "☐",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 11,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "96, 0, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Vorlesen kann jede der drei Arten sein. Schreibe zu jeder ein Beispiel.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Art",
+       "Beispiel zum Vorlesen"
+      ],
+      [
+       "Erwerbsarbeit",
+       "[Ein Erzieher liest im Kindergarten vor.]"
+      ],
+      [
+       "Familienarbeit",
+       "[Mama liest ihrem Kind vor.]"
+      ],
+      [
+       "Ehrenamt",
+       "[Eine Frau liest freiwillig in der Bücherei vor.]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "40, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Ben sagt: „Richtige Arbeit gibt es nur für Geld.“ Was passiert, wenn zu Hause eine Woche niemand arbeitet? Antworte Ben.",
+     "loesung": "Zum Beispiel: Kein Essen, keine saubere Wäsche. Auch unbezahlte Arbeit ist wichtige Arbeit.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Was verlangt ein Beruf?",
+   "kurz": "Berufe in der Landwirtschaft nach Anforderungen und Belastungen untersuchen, bewerten und ein Rollenbild prüfen.",
+   "s": {
+    "titel": "Was verlangt ein Beruf?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Drei Arbeiten in der Landwirtschaft",
+     "text": "**Salat ernten:** Salat ist empfindlich. Man schneidet jeden Kopf vorsichtig mit dem Messer ab. Die Arbeit beginnt früh am Morgen.\n**Spargel stechen:** Jede Stange wird mit einem besonderen Messer gestochen. Man arbeitet gebückt, bei Wind und Wetter.\n**Einen Hof führen:** Man muss gut wirtschaften, Vorschriften verstehen und Computer für Anbau und Fütterung nutzen.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Was muss man können? Was ist anstrengend? Schreibe Stichwörter auf.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Arbeit",
+       "Das muss man können.",
+       "Das ist anstrengend."
+      ],
+      [
+       "Salat ernten",
+       "vorsichtig mit dem Messer schneiden",
+       "[früh aufstehen]"
+      ],
+      [
+       "Spargel stechen",
+       "[mit dem Spargelmesser stechen]",
+       "[gebückt arbeiten, Wind und Wetter]"
+      ],
+      [
+       "Hof führen",
+       "[wirtschaften, Vorschriften, Computer]",
+       "[zum Beispiel: an vieles denken]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "40, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Welche dieser Arbeiten sollte am besten bezahlt werden? Entscheide. Begründe mit Können und Anstrengung.",
+     "loesung": "Offen. Zum Beispiel: Die Hofleitung, weil man sehr viel wissen muss. Oder Spargel stechen, weil es den Rücken stark belastet.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Tom sagt: „Einen Hof führen ist Männersache.“ Was entscheidet wirklich, ob jemand das kann? Antworte ihm mit Beispielen aus dem Text.",
+     "loesung": "Es kommt darauf an, was man gelernt hat und kann: wirtschaften, Vorschriften verstehen, mit Computern arbeiten. Das können Frauen und Männer.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

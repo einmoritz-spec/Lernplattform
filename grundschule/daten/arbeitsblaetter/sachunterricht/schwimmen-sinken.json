@@ -1,0 +1,225 @@
+{
+ "thema": "sachunterricht/schwimmen-sinken",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Schwimmt es oder geht es unter?",
+   "kurz": "Dinge im Wasser ausprobieren, einzeichnen und eine schwimmende Dose zum Untergehen bringen.",
+   "s": {
+    "titel": "Schwimmt es oder geht es unter?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Ihr braucht:\nWasser, Korken, Stein, Löffel, Holzklotz, Dose mit Deckel, kleine Steine.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Probiere aus. Male jedes Ding in das Wasser: oben oder unten.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMzQ1JyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzM0NScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J002OCAzMCBMNjIgNzAgUTkwIDgwIDExOCA3MCBMMTEyIDMwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48ZWxsaXBzZSBjeD0nOTAnIGN5PSczMCcgcng9JzIyJyByeT0nOCcgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNzgnIGN5PSc1MCcgcj0nMicgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9Jzk2JyBjeT0nNDgnIHI9JzInIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PSc4OCcgY3k9JzYyJyByPScyJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nMTA0JyBjeT0nNjAnIHI9JzInIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PSc3NCcgY3k9JzY0JyByPScyJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nOTAnIHk9JzExOCcgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPktvcmtlbjwvdGV4dD48cGF0aCBkPSdNMjI4IDY4IEwyMzggMzggTDI2NiAyNiBMMzAwIDM2IEwzMTQgNjQgTDI4OCA3NCBaJyBmaWxsPScjODg4JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48dGV4dCB4PScyNzAnIHk9JzExOCcgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPlN0ZWluPC90ZXh0PjxlbGxpcHNlIGN4PSc0MjAnIGN5PSc1MCcgcng9JzI3JyByeT0nMTknIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxyZWN0IHg9JzQ0NCcgeT0nNDUnIHdpZHRoPSc2OCcgaGVpZ2h0PScxMCcgcng9JzUnIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PSc0NTAnIHk9JzExOCcgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPkzDtmZmZWw8L3RleHQ+PHJlY3QgeD0nNTg0JyB5PScyNCcgd2lkdGg9JzkyJyBoZWlnaHQ9JzUyJyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjxwYXRoIGQ9J001OTYgNDAgcTIwIC04IDQwIDAgdDM2IDAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J001OTYgNjAgcTIwIC04IDQwIDAgdDM2IDAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjx0ZXh0IHg9JzYzMCcgeT0nMTE4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+SG9semtsb3R6PC90ZXh0PjxyZWN0IHg9JzIzJyB5PScxNzAnIHdpZHRoPSc2NzQnIGhlaWdodD0nMTYyJyByeD0nMCcgZmlsbD0nI2VlZScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnIC8+PHBhdGggZD0nTTIwIDEzNSBWMzM1IEg3MDAgVjEzNScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PHBhdGggZD0nTTIzIDE3MCBxMjAgLTkgNDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J002OCAxNTAgTDYyIDE5MCBROTAgMjAwIDExOCAxOTAgTDExMiAxNTAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxlbGxpcHNlIGN4PSc5MCcgY3k9JzE1MCcgcng9JzIyJyByeT0nOCcgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNzgnIGN5PScxNzAnIHI9JzInIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PSc5NicgY3k9JzE2OCcgcj0nMicgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9Jzg4JyBjeT0nMTgyJyByPScyJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nMTA0JyBjeT0nMTgwJyByPScyJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNzQnIGN5PScxODQnIHI9JzInIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48L3N2Zz4=",
+     "ratio": 0.4792,
+     "breite": 66,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMzQ1JyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzM0NScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J002OCAzMCBMNjIgNzAgUTkwIDgwIDExOCA3MCBMMTEyIDMwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48ZWxsaXBzZSBjeD0nOTAnIGN5PSczMCcgcng9JzIyJyByeT0nOCcgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNzgnIGN5PSc1MCcgcj0nMicgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9Jzk2JyBjeT0nNDgnIHI9JzInIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PSc4OCcgY3k9JzYyJyByPScyJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nMTA0JyBjeT0nNjAnIHI9JzInIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PSc3NCcgY3k9JzY0JyByPScyJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nOTAnIHk9JzExOCcgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPktvcmtlbjwvdGV4dD48cGF0aCBkPSdNMjI4IDY4IEwyMzggMzggTDI2NiAyNiBMMzAwIDM2IEwzMTQgNjQgTDI4OCA3NCBaJyBmaWxsPScjODg4JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48dGV4dCB4PScyNzAnIHk9JzExOCcgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPlN0ZWluPC90ZXh0PjxlbGxpcHNlIGN4PSc0MjAnIGN5PSc1MCcgcng9JzI3JyByeT0nMTknIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxyZWN0IHg9JzQ0NCcgeT0nNDUnIHdpZHRoPSc2OCcgaGVpZ2h0PScxMCcgcng9JzUnIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PSc0NTAnIHk9JzExOCcgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPkzDtmZmZWw8L3RleHQ+PHJlY3QgeD0nNTg0JyB5PScyNCcgd2lkdGg9JzkyJyBoZWlnaHQ9JzUyJyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjxwYXRoIGQ9J001OTYgNDAgcTIwIC04IDQwIDAgdDM2IDAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J001OTYgNjAgcTIwIC04IDQwIDAgdDM2IDAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjx0ZXh0IHg9JzYzMCcgeT0nMTE4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+SG9semtsb3R6PC90ZXh0PjxyZWN0IHg9JzIzJyB5PScxNzAnIHdpZHRoPSc2NzQnIGhlaWdodD0nMTYyJyByeD0nMCcgZmlsbD0nI2VlZScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnIC8+PHBhdGggZD0nTTIwIDEzNSBWMzM1IEg3MDAgVjEzNScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PHBhdGggZD0nTTIzIDE3MCBxMjAgLTkgNDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J002OCAxNTAgTDYyIDE5MCBROTAgMjAwIDExOCAxOTAgTDExMiAxNTAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxlbGxpcHNlIGN4PSc5MCcgY3k9JzE1MCcgcng9JzIyJyByeT0nOCcgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNzgnIGN5PScxNzAnIHI9JzInIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PSc5NicgY3k9JzE2OCcgcj0nMicgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9Jzg4JyBjeT0nMTgyJyByPScyJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nMTA0JyBjeT0nMTgwJyByPScyJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNzQnIGN5PScxODQnIHI9JzInIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cGF0aCBkPSdNMjI4IDMyNiBMMjM4IDI5NiBMMjY2IDI4NCBMMzAwIDI5NCBMMzE0IDMyMiBMMjg4IDMzMiBaJyBmaWxsPScjODg4JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48ZWxsaXBzZSBjeD0nNDIwJyBjeT0nMzEyJyByeD0nMjcnIHJ5PScxOScgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHJlY3QgeD0nNDQ0JyB5PSczMDcnIHdpZHRoPSc2OCcgaGVpZ2h0PScxMCcgcng9JzUnIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48cmVjdCB4PSc1ODQnIHk9JzE0NCcgd2lkdGg9JzkyJyBoZWlnaHQ9JzUyJyByeD0nMCcgZmlsbD0nI2JiYicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjxwYXRoIGQ9J001OTYgMTYwIHEyMCAtOCA0MCAwIHQzNiAwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNNTk2IDE4MCBxMjAgLTggNDAgMCB0MzYgMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PC9zdmc+",
+       "ratio": 0.4792
+      }
+     ]
+    },
+    {
+     "anw": "Such dir zwei neue Dinge. Probiere und male.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMTcwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzE3MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzIzJyB5PSc0Mycgd2lkdGg9JzY3NCcgaGVpZ2h0PScxMTcnIHJ4PScwJyBmaWxsPScjZWVlJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcgLz48cGF0aCBkPSdNMjAgOCBWMTYzIEg3MDAgVjgnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J00yMyA0MyBxMjAgLTkgNDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjwvc3ZnPg==",
+     "ratio": 0.2361,
+     "breite": 60,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMTcwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzE3MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzIzJyB5PSc0Mycgd2lkdGg9JzY3NCcgaGVpZ2h0PScxMTcnIHJ4PScwJyBmaWxsPScjZWVlJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcgLz48cGF0aCBkPSdNMjAgOCBWMTYzIEg3MDAgVjgnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J00yMyA0MyBxMjAgLTkgNDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxjaXJjbGUgY3g9JzIzMCcgY3k9JzEzNycgcj0nMjInIGZpbGw9JyM5OTknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzIzMCcgeT0nOTUnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz5NdXJtZWw8L3RleHQ+PGNpcmNsZSBjeD0nNDgwJyBjeT0nNDUnIHI9JzM2JyBmaWxsPScjZGRkJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cGF0aCBkPSdNNDQ4IDMwIFE0ODAgNTUgNTE0IDMwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48dGV4dCB4PSc0ODAnIHk9JzEyMCcgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPkJhbGw8L3RleHQ+PC9zdmc+",
+       "ratio": 0.2361
+      }
+     ]
+    },
+    {
+     "anw": "Wie geht die Dose unter? Probiere und male.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMjcwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzI3MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzIzJyB5PScxMDUnIHdpZHRoPSczMTQnIGhlaWdodD0nMTUyJyByeD0nMCcgZmlsbD0nI2VlZScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnIC8+PHBhdGggZD0nTTIwIDcwIFYyNjAgSDM0MCBWNzAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J00yMyAxMDUgcTIwIC05IDQwIDAgdDQwIDAgdDQwIDAgdDQwIDAgdDQwIDAgdDQwIDAgdDQwIDAgJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cmVjdCB4PScxMDUnIHk9JzY1JyB3aWR0aD0nMTUwJyBoZWlnaHQ9JzcwJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48cmVjdCB4PSc5NycgeT0nNTAnIHdpZHRoPScxNjYnIGhlaWdodD0nMTgnIHJ4PSc1JyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHJlY3QgeD0nMzgzJyB5PScxMDUnIHdpZHRoPSczMTQnIGhlaWdodD0nMTUyJyByeD0nMCcgZmlsbD0nI2VlZScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnIC8+PHBhdGggZD0nTTM4MCA3MCBWMjYwIEg3MDAgVjcwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMzgzIDEwNSBxMjAgLTkgNDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjx0ZXh0IHg9JzE4MCcgeT0nMzUnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz5EaWUgRG9zZSBzY2h3aW1tdC48L3RleHQ+PHRleHQgeD0nNTQwJyB5PSczNScgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPlNvIGdlaHQgc2llIHVudGVyOjwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.375,
+     "breite": 64,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMjcwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzI3MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzIzJyB5PScxMDUnIHdpZHRoPSczMTQnIGhlaWdodD0nMTUyJyByeD0nMCcgZmlsbD0nI2VlZScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnIC8+PHBhdGggZD0nTTIwIDcwIFYyNjAgSDM0MCBWNzAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J00yMyAxMDUgcTIwIC05IDQwIDAgdDQwIDAgdDQwIDAgdDQwIDAgdDQwIDAgdDQwIDAgdDQwIDAgJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cmVjdCB4PScxMDUnIHk9JzY1JyB3aWR0aD0nMTUwJyBoZWlnaHQ9JzcwJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48cmVjdCB4PSc5NycgeT0nNTAnIHdpZHRoPScxNjYnIGhlaWdodD0nMTgnIHJ4PSc1JyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHJlY3QgeD0nMzgzJyB5PScxMDUnIHdpZHRoPSczMTQnIGhlaWdodD0nMTUyJyByeD0nMCcgZmlsbD0nI2VlZScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnIC8+PHBhdGggZD0nTTM4MCA3MCBWMjYwIEg3MDAgVjcwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMzgzIDEwNSBxMjAgLTkgNDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCB0NDAgMCAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjx0ZXh0IHg9JzE4MCcgeT0nMzUnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz5EaWUgRG9zZSBzY2h3aW1tdC48L3RleHQ+PHRleHQgeD0nNTQwJyB5PSczNScgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPlNvIGdlaHQgc2llIHVudGVyOjwvdGV4dD48cmVjdCB4PSc0NjUnIHk9JzE4Nycgd2lkdGg9JzE1MCcgaGVpZ2h0PSc3MCcgcng9JzgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHJlY3QgeD0nNDU3JyB5PScxNzInIHdpZHRoPScxNjYnIGhlaWdodD0nMTgnIHJ4PSc1JyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHBhdGggZD0nTTQ2OCAyNDggTDQ3OCAyMTggTDUwNiAyMDYgTDU0MCAyMTYgTDU1NCAyNDQgTDUyOCAyNTQgWicgZmlsbD0nIzg4OCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PHBhdGggZD0nTTUzMCAyNDggTDU0MCAyMTggTDU2OCAyMDYgTDYwMiAyMTYgTDYxNiAyNDQgTDU5MCAyNTQgWicgZmlsbD0nIzg4OCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PC9zdmc+",
+       "ratio": 0.375
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Groß oder klein: Was schwimmt?",
+   "kurz": "Große und kleine Dinge aus Holz, Stein und Metall testen und herausfinden: Es kommt nicht auf die Größe an.",
+   "s": {
+    "titel": "Groß oder klein: Was schwimmt?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Ihr braucht:** Wasser und die Dinge. Wischt Pfützen gleich weg.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Ding",
+       "Ich glaube",
+       "schwimmt",
+       "geht unter"
+      ],
+      [
+       "großer Holzklotz",
+       "s",
+       "☒",
+       "☐"
+      ],
+      [
+       "kleines Stück Holz",
+       "",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "großer Stein",
+       "",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "kleiner Stein",
+       "",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "großer Löffel aus Metall",
+       "",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "kleine Schraube aus Metall",
+       "",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "zh": 0,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "72, 34, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "niveau": 1,
+     "anw": "Vermute: s (schwimmt) oder u (unter). Probiere dann.",
+     "kopfSp": true
+    },
+    {
+     "zellen": [
+      [
+       "Ding (nicht ausprobieren)",
+       "schwimmt",
+       "geht unter"
+      ],
+      [
+       "ein riesiger Baumstamm aus Holz",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "ein winziger Nagel aus Eisen",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 0,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "98, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "niveau": 2,
+     "anw": "Überlege und kreuze an.",
+     "kopfSp": true
+    },
+    {
+     "anw": "Paul sagt: „Schwere Sachen gehen immer unter.“ Stimmt das? Zeige es mit einem Beispiel.",
+     "loesung": "Nein. Der große Holzklotz ist schwer und schwimmt. Die leichte Schraube geht unter.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

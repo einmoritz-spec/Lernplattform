@@ -1,0 +1,271 @@
+{
+ "thema": "sachunterricht/konsum-werbung",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Brauchen oder wünschen?",
+   "kurz": "Dinge in Bedürfnisse und Wünsche unterscheiden und entdecken, dass es darauf ankommt, wer etwas schon hat.",
+   "s": {
+    "titel": "Brauchen oder wünschen?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Was braucht man zum Leben? Kreise ein. Wasser ist fertig.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMzYwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjM2MCIgZm9udC1mYW1pbHk9IkFyaWFsIj48cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjE2OCIgcng9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLDE0KSI+PHBhdGggZD0iTTQ1IDE1IEw5NSAxNSBMODYgMTAwIEw1NCAxMDAgWiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik00OSA0NSBRNjIgMzYgNzIgNDUgVDkxIDQ1IEw4NiAxMDAgTDU0IDEwMCBaIiBmaWxsPSIjY2NjIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjx0ZXh0IHg9IjkwIiB5PSIxNjAiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPldhc3NlcjwvdGV4dD48ZWxsaXBzZSBjeD0iOTAiIGN5PSI2OCIgcng9IjYyIiByeT0iNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtZGFzaGFycmF5PSIxMCA4Ii8+PHJlY3QgeD0iMTg2IiB5PSI2IiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjE2OCIgcng9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCwxNCkiPjxjaXJjbGUgY3g9IjcwIiBjeT0iNTgiIHI9IjQyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik0yOCA1OCBRNzAgODAgMTEyIDU4IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTcwIDE2IFE0OCA1OCA3MCAxMDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNzAgMTYgUTkyIDU4IDcwIDEwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48dGV4dCB4PSIyNzAiIHk9IjE2MCIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QmFsbDwvdGV4dD48cmVjdCB4PSIzNjYiIHk9IjYiIHdpZHRoPSIxNjgiIGhlaWdodD0iMTY4IiByeD0iMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzgwLDE0KSI+PHBhdGggZD0iTTIyIDkyIEwyMiA1NSBRMjIgMzAgNzAgMzAgUTExOCAzMCAxMTggNTUgTDExOCA5MiBaIiBmaWxsPSIjZGRkIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTQ1IDQwIEw1NSA2MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik02NiAzNiBMNzYgNTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNODcgNDAgTDk3IDYyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjx0ZXh0IHg9IjQ1MCIgeT0iMTYwIiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Ccm90PC90ZXh0PjxyZWN0IHg9IjU0NiIgeT0iNiIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxNjgiIHJ4PSIxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NjAsMTQpIj48Y2lyY2xlIGN4PSI0NiIgY3k9IjI0IiByPSIxMyIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSI5NCIgY3k9IjI0IiByPSIxMyIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSI3MCIgY3k9IjQyIiByPSIzMCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjM2IiByPSIzIiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iMzYiIHI9IjMiIGZpbGw9IiMyMjIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iNzAiIGN5PSI1MiIgcj0iMTEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iNzAiIGN5PSI0NyIgcj0iMyIgZmlsbD0iIzIyMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNNDYgNjYgUTI4IDEwMCA0OCAxMDQgTDkyIDEwNCBRMTEyIDEwMCA5NCA2NiBRNzAgODAgNDYgNjYgWiIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48dGV4dCB4PSI2MzAiIHk9IjE2MCIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VGVkZHk8L3RleHQ+PHJlY3QgeD0iNiIgeT0iMTg2IiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjE2OCIgcng9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLDE5NCkiPjxwYXRoIGQ9Ik00NiA1NSBMNzAgMTA1IEw5NCA1NSBaIiBmaWxsPSIjZGRkIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNTYiIGN5PSI0NSIgcj0iMTgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iODQiIGN5PSI0NSIgcj0iMTgiIGZpbGw9IiNiYmIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iNzAiIGN5PSIyOCIgcj0iMTgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PC9nPjx0ZXh0IHg9IjkwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVpczwvdGV4dD48cmVjdCB4PSIxODYiIHk9IjE4NiIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxNjgiIHJ4PSIxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAsMTk0KSI+PHBhdGggZD0iTTE1IDI1IEwxNSAxMDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTI1IDU1IEwxMjUgMTAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHJlY3QgeD0iMTUiIHk9IjY2IiB3aWR0aD0iMTEwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48cmVjdCB4PSIyMiIgeT0iNDgiIHdpZHRoPSIzMiIgaGVpZ2h0PSIxOCIgcng9IjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTU0IDY2IFE1NSA1MCA3NSA1MiBMMTI1IDU1IEwxMjUgNjYgWiIgZmlsbD0iI2JiYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48dGV4dCB4PSIyNzAiIHk9IjM0MCIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QmV0dDwvdGV4dD48cmVjdCB4PSIzNjYiIHk9IjE4NiIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxNjgiIHJ4PSIxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzODAsMTk0KSI+PHBhdGggZD0iTTcwIDggTDEwOCA0NiBMNzAgOTIgTDMyIDQ2IFoiIGZpbGw9IiNkZGQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNzAgOCBMNzAgOTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzIgNDYgTDEwOCA0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03MCA5MiBROTUgOTggODAgMTA2IFE2NSAxMTQgMTAwIDEwNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48dGV4dCB4PSI0NTAiIHk9IjM0MCIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RHJhY2hlbjwvdGV4dD48cmVjdCB4PSI1NDYiIHk9IjE4NiIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxNjgiIHJ4PSIxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NjAsMTk0KSI+PHBhdGggZD0iTTUwIDE0IEw5MCAxNCBMMTE4IDM0IEwxMzIgOTAgTDExMiA5NCBMMTAyIDU0IEwxMDIgMTAyIEwzOCAxMDIgTDM4IDU0IEwyOCA5NCBMOCA5MCBMMjIgMzQgWiIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03MCAyNiBMNzAgMTAyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTUwIDE0IEw3MCAzMCBMOTAgMTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PHRleHQgeD0iNjMwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkphY2tlPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.5,
+     "breite": 80,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMzYwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjM2MCIgZm9udC1mYW1pbHk9IkFyaWFsIj48cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjE2OCIgcng9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLDE0KSI+PHBhdGggZD0iTTQ1IDE1IEw5NSAxNSBMODYgMTAwIEw1NCAxMDAgWiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik00OSA0NSBRNjIgMzYgNzIgNDUgVDkxIDQ1IEw4NiAxMDAgTDU0IDEwMCBaIiBmaWxsPSIjY2NjIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjx0ZXh0IHg9IjkwIiB5PSIxNjAiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPldhc3NlcjwvdGV4dD48ZWxsaXBzZSBjeD0iOTAiIGN5PSI2OCIgcng9IjYyIiByeT0iNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtZGFzaGFycmF5PSIxMCA4Ii8+PHJlY3QgeD0iMTg2IiB5PSI2IiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjE2OCIgcng9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCwxNCkiPjxjaXJjbGUgY3g9IjcwIiBjeT0iNTgiIHI9IjQyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik0yOCA1OCBRNzAgODAgMTEyIDU4IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTcwIDE2IFE0OCA1OCA3MCAxMDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNzAgMTYgUTkyIDU4IDcwIDEwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48dGV4dCB4PSIyNzAiIHk9IjE2MCIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QmFsbDwvdGV4dD48cmVjdCB4PSIzNjYiIHk9IjYiIHdpZHRoPSIxNjgiIGhlaWdodD0iMTY4IiByeD0iMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzgwLDE0KSI+PHBhdGggZD0iTTIyIDkyIEwyMiA1NSBRMjIgMzAgNzAgMzAgUTExOCAzMCAxMTggNTUgTDExOCA5MiBaIiBmaWxsPSIjZGRkIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTQ1IDQwIEw1NSA2MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik02NiAzNiBMNzYgNTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNODcgNDAgTDk3IDYyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjx0ZXh0IHg9IjQ1MCIgeT0iMTYwIiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Ccm90PC90ZXh0PjxyZWN0IHg9IjU0NiIgeT0iNiIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxNjgiIHJ4PSIxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NjAsMTQpIj48Y2lyY2xlIGN4PSI0NiIgY3k9IjI0IiByPSIxMyIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSI5NCIgY3k9IjI0IiByPSIxMyIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSI3MCIgY3k9IjQyIiByPSIzMCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjM2IiByPSIzIiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iMzYiIHI9IjMiIGZpbGw9IiMyMjIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iNzAiIGN5PSI1MiIgcj0iMTEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iNzAiIGN5PSI0NyIgcj0iMyIgZmlsbD0iIzIyMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNNDYgNjYgUTI4IDEwMCA0OCAxMDQgTDkyIDEwNCBRMTEyIDEwMCA5NCA2NiBRNzAgODAgNDYgNjYgWiIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48dGV4dCB4PSI2MzAiIHk9IjE2MCIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VGVkZHk8L3RleHQ+PHJlY3QgeD0iNiIgeT0iMTg2IiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjE2OCIgcng9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwLDE5NCkiPjxwYXRoIGQ9Ik00NiA1NSBMNzAgMTA1IEw5NCA1NSBaIiBmaWxsPSIjZGRkIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNTYiIGN5PSI0NSIgcj0iMTgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iODQiIGN5PSI0NSIgcj0iMTgiIGZpbGw9IiNiYmIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iNzAiIGN5PSIyOCIgcj0iMTgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PC9nPjx0ZXh0IHg9IjkwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVpczwvdGV4dD48cmVjdCB4PSIxODYiIHk9IjE4NiIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxNjgiIHJ4PSIxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAsMTk0KSI+PHBhdGggZD0iTTE1IDI1IEwxNSAxMDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTI1IDU1IEwxMjUgMTAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHJlY3QgeD0iMTUiIHk9IjY2IiB3aWR0aD0iMTEwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48cmVjdCB4PSIyMiIgeT0iNDgiIHdpZHRoPSIzMiIgaGVpZ2h0PSIxOCIgcng9IjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTU0IDY2IFE1NSA1MCA3NSA1MiBMMTI1IDU1IEwxMjUgNjYgWiIgZmlsbD0iI2JiYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48dGV4dCB4PSIyNzAiIHk9IjM0MCIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QmV0dDwvdGV4dD48cmVjdCB4PSIzNjYiIHk9IjE4NiIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxNjgiIHJ4PSIxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzODAsMTk0KSI+PHBhdGggZD0iTTcwIDggTDEwOCA0NiBMNzAgOTIgTDMyIDQ2IFoiIGZpbGw9IiNkZGQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNzAgOCBMNzAgOTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzIgNDYgTDEwOCA0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03MCA5MiBROTUgOTggODAgMTA2IFE2NSAxMTQgMTAwIDEwNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48dGV4dCB4PSI0NTAiIHk9IjM0MCIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RHJhY2hlbjwvdGV4dD48cmVjdCB4PSI1NDYiIHk9IjE4NiIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxNjgiIHJ4PSIxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NjAsMTk0KSI+PHBhdGggZD0iTTUwIDE0IEw5MCAxNCBMMTE4IDM0IEwxMzIgOTAgTDExMiA5NCBMMTAyIDU0IEwxMDIgMTAyIEwzOCAxMDIgTDM4IDU0IEwyOCA5NCBMOCA5MCBMMjIgMzQgWiIgZmlsbD0iI2RkZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03MCAyNiBMNzAgMTAyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTUwIDE0IEw3MCAzMCBMOTAgMTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PHRleHQgeD0iNjMwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkphY2tlPC90ZXh0PjxlbGxpcHNlIGN4PSI0NTAiIGN5PSI2OCIgcng9Ijc2IiByeT0iNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMTgyYiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGVsbGlwc2UgY3g9IjI3MCIgY3k9IjI0OCIgcng9Ijc2IiByeT0iNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMTgyYiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGVsbGlwc2UgY3g9IjYzMCIgY3k9IjI0OCIgcng9Ijc2IiByeT0iNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMTgyYiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PC9zdmc+",
+       "ratio": 0.5
+      }
+     ]
+    },
+    {
+     "anw": "Male in jedes Feld eine neue Sache.",
+     "loesung": "Zum Beispiel: ein Haus und ein Roller.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 32,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Das braucht man.\nDas wünscht man sich.",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Ben und Ida rufen: „Ich will eine Jacke!“\nWer braucht eine? Kreise ein. Erzähle, warum.",
+     "loesung": "Ben braucht eine Jacke: Er friert. Ida hat schon eine.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMjY1IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjI2NSIgZm9udC1mYW1pbHk9IkFyaWFsIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjAsMCkiPjxjaXJjbGUgY3g9IjkwIiBjeT0iNDIiIHI9IjI4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iMzgiIHI9IjMiIGZpbGw9IiMyMjIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMzgiIHI9IjMiIGZpbGw9IiMyMjIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTc4IDU3IEw4NCA1MiBMOTAgNTcgTDk2IDUyIEwxMDIgNTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjggNzIgTDExMiA3MiBMMTM0IDkyIEwxMjIgMTA2IEwxMTIgOTggTDExMiAxNjUgTDY4IDE2NSBMNjggOTggTDU4IDEwNiBMNDYgOTIgWiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMjAgMTA4IFExMjYgMTMyIDEzMCAxNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjAgMTA4IFE1NCAxMzIgNTAgMTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE2IDcwIGwtMTAgMTAgbDEwIDEwIGwtMTAgMTAgbDEwIDEwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE2OCA3MCBsLTEwIDEwIGwxMCAxMCBsLTEwIDEwIGwxMCAxMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03NSAxNjUgTDcyIDIxNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMDUgMTY1IEwxMDggMjE1IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQzMCwwKSI+PGNpcmNsZSBjeD0iOTAiIGN5PSI0MiIgcj0iMjgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iODAiIGN5PSIzOCIgcj0iMyIgZmlsbD0iIzIyMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIzOCIgcj0iMyIgZmlsbD0iIzIyMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNNzggNTIgUTkwIDYyIDEwMiA1MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik02OCA3MiBMMTEyIDcyIEwxNDIgMTAwIEwxNTAgMTUwIEwxMzAgMTU0IEwxMjAgMTEyIEwxMjAgMTY1IEw2MCAxNjUgTDYwIDExMiBMNTAgMTU0IEwzMCAxNTAgTDM4IDEwMCBaIiBmaWxsPSIjYmJiIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTkwIDc0IEw5MCAxNjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNzUgMTY1IEw3MiAyMTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTA1IDE2NSBMMTA4IDIxNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZyBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMyI+PHBhdGggZD0iTTUxIDQwaDE4TTYwIDMxdjE4TTU0IDM0bDEyIDEyTTY2IDM0bC0xMiAxMiIvPjwvZz48ZyBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMyI+PHBhdGggZD0iTTgxIDEzMGgxOE05MCAxMjF2MThNODQgMTI0bDEyIDEyTTk2IDEyNGwtMTIgMTIiLz48L2c+PGcgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik0zMjEgMzBoMThNMzMwIDIxdjE4TTMyNCAyNGwxMiAxMk0zMzYgMjRsLTEyIDEyIi8+PC9nPjxnIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIzIj48cGF0aCBkPSJNMzcxIDExMGgxOE0zODAgMTAxdjE4TTM3NCAxMDRsMTIgMTJNMzg2IDEwNGwtMTIgMTIiLz48L2c+PGcgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik02NTEgNjBoMThNNjYwIDUxdjE4TTY1NCA1NGwxMiAxMk02NjYgNTRsLTEyIDEyIi8+PC9nPjxnIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIzIj48cGF0aCBkPSJNNjMxIDE3MGgxOE02NDAgMTYxdjE4TTYzNCAxNjRsMTIgMTJNNjQ2IDE2NGwtMTIgMTIiLz48L2c+PGcgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik0zMjEgMTkwaDE4TTMzMCAxODF2MThNMzI0IDE4NGwxMiAxMk0zMzYgMTg0bC0xMiAxMiIvPjwvZz48dGV4dCB4PSIyMTAiIHk9IjI1NSIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QmVuPC90ZXh0Pjx0ZXh0IHg9IjUyMCIgeT0iMjU1IiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5JZGE8L3RleHQ+PC9zdmc+",
+     "ratio": 0.3681,
+     "breite": 48,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMjY1IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjI2NSIgZm9udC1mYW1pbHk9IkFyaWFsIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjAsMCkiPjxjaXJjbGUgY3g9IjkwIiBjeT0iNDIiIHI9IjI4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iMzgiIHI9IjMiIGZpbGw9IiMyMjIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMzgiIHI9IjMiIGZpbGw9IiMyMjIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTc4IDU3IEw4NCA1MiBMOTAgNTcgTDk2IDUyIEwxMDIgNTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjggNzIgTDExMiA3MiBMMTM0IDkyIEwxMjIgMTA2IEwxMTIgOTggTDExMiAxNjUgTDY4IDE2NSBMNjggOTggTDU4IDEwNiBMNDYgOTIgWiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMjAgMTA4IFExMjYgMTMyIDEzMCAxNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjAgMTA4IFE1NCAxMzIgNTAgMTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE2IDcwIGwtMTAgMTAgbDEwIDEwIGwtMTAgMTAgbDEwIDEwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE2OCA3MCBsLTEwIDEwIGwxMCAxMCBsLTEwIDEwIGwxMCAxMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03NSAxNjUgTDcyIDIxNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMDUgMTY1IEwxMDggMjE1IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQzMCwwKSI+PGNpcmNsZSBjeD0iOTAiIGN5PSI0MiIgcj0iMjgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iODAiIGN5PSIzOCIgcj0iMyIgZmlsbD0iIzIyMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIzOCIgcj0iMyIgZmlsbD0iIzIyMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNNzggNTIgUTkwIDYyIDEwMiA1MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik02OCA3MiBMMTEyIDcyIEwxNDIgMTAwIEwxNTAgMTUwIEwxMzAgMTU0IEwxMjAgMTEyIEwxMjAgMTY1IEw2MCAxNjUgTDYwIDExMiBMNTAgMTU0IEwzMCAxNTAgTDM4IDEwMCBaIiBmaWxsPSIjYmJiIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTkwIDc0IEw5MCAxNjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNzUgMTY1IEw3MiAyMTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTA1IDE2NSBMMTA4IDIxNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZyBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMyI+PHBhdGggZD0iTTUxIDQwaDE4TTYwIDMxdjE4TTU0IDM0bDEyIDEyTTY2IDM0bC0xMiAxMiIvPjwvZz48ZyBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMyI+PHBhdGggZD0iTTgxIDEzMGgxOE05MCAxMjF2MThNODQgMTI0bDEyIDEyTTk2IDEyNGwtMTIgMTIiLz48L2c+PGcgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik0zMjEgMzBoMThNMzMwIDIxdjE4TTMyNCAyNGwxMiAxMk0zMzYgMjRsLTEyIDEyIi8+PC9nPjxnIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIzIj48cGF0aCBkPSJNMzcxIDExMGgxOE0zODAgMTAxdjE4TTM3NCAxMDRsMTIgMTJNMzg2IDEwNGwtMTIgMTIiLz48L2c+PGcgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik02NTEgNjBoMThNNjYwIDUxdjE4TTY1NCA1NGwxMiAxMk02NjYgNTRsLTEyIDEyIi8+PC9nPjxnIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIzIj48cGF0aCBkPSJNNjMxIDE3MGgxOE02NDAgMTYxdjE4TTYzNCAxNjRsMTIgMTJNNjQ2IDE2NGwtMTIgMTIiLz48L2c+PGcgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik0zMjEgMTkwaDE4TTMzMCAxODF2MThNMzI0IDE4NGwxMiAxMk0zMzYgMTg0bC0xMiAxMiIvPjwvZz48dGV4dCB4PSIyMTAiIHk9IjI1NSIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QmVuPC90ZXh0Pjx0ZXh0IHg9IjUyMCIgeT0iMjU1IiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5JZGE8L3RleHQ+PGVsbGlwc2UgY3g9IjIxMCIgY3k9IjExMiIgcng9IjEwOCIgcnk9IjEwNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzAxODJiIiBzdHJva2Utd2lkdGg9IjUiLz48L3N2Zz4=",
+       "ratio": 0.3681
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Kaufen oder nicht? Der Kauf-Check",
+   "kurz": "Vor dem Kauf vier Fragen stellen, einen Fall prüfen, selbst raten und überlegen, wann sich der Kauf doch lohnt.",
+   "s": {
+    "titel": "Kaufen oder nicht?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Lina hat 6 Euro. Sie möchte einen Ball für 4 Euro.\nZu Hause liegen schon zwei Bälle. Lina spielt nur selten Ball.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Lina überlegt vor dem Kauf. Kreuze für sie an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Lina fragt sich",
+       "ja",
+       "nein"
+      ],
+      [
+       "Habe ich so etwas schon?",
+       "☒",
+       "☐"
+      ],
+      [
+       "Brauche ich den Ball wirklich?",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Werde ich den Ball oft benutzen?",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Habe ich genug Geld?",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 22, 22",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Bens Kleber ist leer. Er braucht ihn jeden Tag in der Schule. Ein neuer Kleber kostet 2 Euro. Ben hat 3 Euro. Soll er ihn kaufen? Warum?",
+     "loesung": "Ja. Er braucht den Kleber oft, hat keinen mehr und hat genug Geld.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wann wäre ein neuer Ball für Lina ein guter Kauf? Was müsste anders sein?",
+     "loesung": "Zum Beispiel: Ihre Bälle sind kaputt und sie spielt jeden Tag.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Ist das Werbung? Videos prüfen",
+   "kurz": "Werbung in Videos erkennen, Tricks und Regelverstöße finden und begründen, warum Werbung gekennzeichnet sein muss.",
+   "s": {
+    "titel": "Ist das Werbung?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Jemand lobt eine Sache und bekommt dafür Geld oder Geschenke von der Firma. Das ist **Werbung**. Das muss man **gleich am Anfang** deutlich erkennen.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Werbung oder nicht? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Fall",
+       "Werbung",
+       "keine"
+      ],
+      [
+       "Eine Firma bezahlt Tom. Er lobt im Video ihren Rucksack.",
+       "☒",
+       "☐"
+      ],
+      [
+       "Lea hat ein Buch selbst gekauft und lobt es.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Samu bekommt Schuhe geschenkt. Er soll sie loben.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Ida bekommt von Opa ein Spiel. Sie zeigt es ihrer Freundin.",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 24, 24",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Eine Firma bezahlt Noa für dieses Video. Finde zwei Tricks und schreibe sie auf. Was ist mit dem Wort „Werbung“ falsch?",
+     "loesung": "Tricks, zum Beispiel: „Alle haben sie schon“ und „Nur noch heute“. „Werbung“ steht erst am Ende und ganz klein.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMjI2IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjIyNiIgZm9udC1mYW1pbHk9IkFyaWFsIj48dGV4dCB4PSIxMTUiIHk9IjI2IiBmb250LXNpemU9IjI0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+QW5mYW5nPC90ZXh0PjxyZWN0IHg9IjQiIHk9IjQwIiB3aWR0aD0iMjIyIiBoZWlnaHQ9IjE4MiIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjExNSIgeT0iNzYiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuKAnkhhbGxvIEtpbmRlciE8L3RleHQ+PHRleHQgeD0iMTE1IiB5PSIxMDYiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkljaCB6ZWlnZSBldWNoPC90ZXh0Pjx0ZXh0IHg9IjExNSIgeT0iMTM2IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5tZWluZSBuZXVlbjwvdGV4dD48dGV4dCB4PSIxMTUiIHk9IjE2NiIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TGllYmxpbmdzc3RpZnRlLuKAnDwvdGV4dD48cGF0aCBkPSJNMjAgMjA4IGgxOTAiIHN0cm9rZT0iI2FhYSIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHRleHQgeD0iMzYwIiB5PSIyNiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPk1pdHRlPC90ZXh0PjxyZWN0IHg9IjI0OSIgeT0iNDAiIHdpZHRoPSIyMjIiIGhlaWdodD0iMTgyIiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iMzYwIiB5PSI3NiIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+4oCeRGllIGJlc3RlbjwvdGV4dD48dGV4dCB4PSIzNjAiIHk9IjEwNiIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ZGVyIFdlbHQhPC90ZXh0Pjx0ZXh0IHg9IjM2MCIgeT0iMTM2IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5BbGxlIGhhYmVuIHNpZTwvdGV4dD48dGV4dCB4PSIzNjAiIHk9IjE2NiIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+c2Nob24u4oCcPC90ZXh0PjxwYXRoIGQ9Ik0yNjUgMjA4IGgxOTAiIHN0cm9rZT0iI2FhYSIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHRleHQgeD0iNjA1IiB5PSIyNiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPkVuZGU8L3RleHQ+PHJlY3QgeD0iNDk0IiB5PSI0MCIgd2lkdGg9IjIyMiIgaGVpZ2h0PSIxODIiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiLz48dGV4dCB4PSI2MDUiIHk9Ijc2IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7igJ5OdXIgbm9jaCBoZXV0ZSE8L3RleHQ+PHRleHQgeD0iNjA1IiB5PSIxMDYiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkhvbHQgc2llIGV1Y2g8L3RleHQ+PHRleHQgeD0iNjA1IiB5PSIxMzYiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmF1Y2gh4oCcPC90ZXh0PjxwYXRoIGQ9Ik01MTAgMjA4IGgxOTAiIHN0cm9rZT0iI2FhYSIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHRleHQgeD0iNzA2IiB5PSIxOTYiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiM1NTUiPldlcmJ1bmc8L3RleHQ+PC9zdmc+",
+     "ratio": 0.3139,
+     "breite": 76,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Jan sagt: „Ich mag Noa. Da ist es doch egal, ob sie Geld bekommt.“ Was antwortest du? Begründe.",
+     "loesung": "Es ist nicht egal. Wer bezahlt wird, lobt vielleicht mehr, als die Sache verdient. Wenn ich das weiß, prüfe ich genauer, ob ich die Stifte brauche.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

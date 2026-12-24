@@ -96,6 +96,252 @@
      ]
     }
    ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Anziehen oder abstoßen?",
+   "kurz": "Magnetpole zusammenschieben, die Polregel finden und damit unbekannte Enden und Stäbe bestimmen.",
+   "s": {
+    "titel": "Anziehen oder abstoßen?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** 2 Stabmagnete. Nie in den Mund nehmen!\nJeder Magnet hat einen Nordpol **N** und einen Südpol **S**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Schiebt eure Magnete wie im Bild zueinander. Kreuzt an. A ist schon fertig.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMTY2JyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzE2NicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzUnIHk9JzQnIHdpZHRoPSczNDAnIGhlaWdodD0nNzAnIHJ4PScxMCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInIC8+PHRleHQgeD0nMjknIHk9JzUwJyBmb250LXNpemU9JzMyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPkE8L3RleHQ+PHJlY3QgeD0nNTMuMCcgeT0nMTYnIHdpZHRoPSc2Mi4wJyBoZWlnaHQ9JzQ2JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PSc4NC4wJyB5PSc1MC4wJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPlM8L3RleHQ+PHJlY3QgeD0nMTE1LjAnIHk9JzE2JyB3aWR0aD0nNjIuMCcgaGVpZ2h0PSc0Nicgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PScxNDYuMCcgeT0nNTAuMCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5OPC90ZXh0PjxyZWN0IHg9JzIwNS4wJyB5PScxNicgd2lkdGg9JzYyLjAnIGhlaWdodD0nNDYnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHRleHQgeD0nMjM2LjAnIHk9JzUwLjAnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+TjwvdGV4dD48cmVjdCB4PScyNjcuMCcgeT0nMTYnIHdpZHRoPSc2Mi4wJyBoZWlnaHQ9JzQ2JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PScyOTguMCcgeT0nNTAuMCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5TPC90ZXh0PjxyZWN0IHg9JzM3NScgeT0nNCcgd2lkdGg9JzM0MCcgaGVpZ2h0PSc3MCcgcng9JzEwJyBmaWxsPSdub25lJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicgLz48dGV4dCB4PSczOTknIHk9JzUwJyBmb250LXNpemU9JzMyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPkI8L3RleHQ+PHJlY3QgeD0nNDIzLjAnIHk9JzE2JyB3aWR0aD0nNjIuMCcgaGVpZ2h0PSc0Nicgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PSc0NTQuMCcgeT0nNTAuMCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5OPC90ZXh0PjxyZWN0IHg9JzQ4NS4wJyB5PScxNicgd2lkdGg9JzYyLjAnIGhlaWdodD0nNDYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjx0ZXh0IHg9JzUxNi4wJyB5PSc1MC4wJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPlM8L3RleHQ+PHJlY3QgeD0nNTc1LjAnIHk9JzE2JyB3aWR0aD0nNjIuMCcgaGVpZ2h0PSc0Nicgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PSc2MDYuMCcgeT0nNTAuMCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5OPC90ZXh0PjxyZWN0IHg9JzYzNy4wJyB5PScxNicgd2lkdGg9JzYyLjAnIGhlaWdodD0nNDYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjx0ZXh0IHg9JzY2OC4wJyB5PSc1MC4wJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPlM8L3RleHQ+PHJlY3QgeD0nNScgeT0nODYnIHdpZHRoPSczNDAnIGhlaWdodD0nNzAnIHJ4PScxMCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInIC8+PHRleHQgeD0nMjknIHk9JzEzMicgZm9udC1zaXplPSczMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5DPC90ZXh0PjxyZWN0IHg9JzUzLjAnIHk9Jzk4JyB3aWR0aD0nNjIuMCcgaGVpZ2h0PSc0Nicgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PSc4NC4wJyB5PScxMzIuMCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5OPC90ZXh0PjxyZWN0IHg9JzExNS4wJyB5PSc5OCcgd2lkdGg9JzYyLjAnIGhlaWdodD0nNDYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjx0ZXh0IHg9JzE0Ni4wJyB5PScxMzIuMCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5TPC90ZXh0PjxyZWN0IHg9JzIwNS4wJyB5PSc5OCcgd2lkdGg9JzYyLjAnIGhlaWdodD0nNDYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjx0ZXh0IHg9JzIzNi4wJyB5PScxMzIuMCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5TPC90ZXh0PjxyZWN0IHg9JzI2Ny4wJyB5PSc5OCcgd2lkdGg9JzYyLjAnIGhlaWdodD0nNDYnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHRleHQgeD0nMjk4LjAnIHk9JzEzMi4wJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPk48L3RleHQ+PHJlY3QgeD0nMzc1JyB5PSc4Nicgd2lkdGg9JzM0MCcgaGVpZ2h0PSc3MCcgcng9JzEwJyBmaWxsPSdub25lJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicgLz48dGV4dCB4PSczOTknIHk9JzEzMicgZm9udC1zaXplPSczMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5EPC90ZXh0PjxyZWN0IHg9JzQyMy4wJyB5PSc5OCcgd2lkdGg9JzYyLjAnIGhlaWdodD0nNDYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjx0ZXh0IHg9JzQ1NC4wJyB5PScxMzIuMCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5TPC90ZXh0PjxyZWN0IHg9JzQ4NS4wJyB5PSc5OCcgd2lkdGg9JzYyLjAnIGhlaWdodD0nNDYnIHJ4PScwJyBmaWxsPScjYmJiJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHRleHQgeD0nNTE2LjAnIHk9JzEzMi4wJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPk48L3RleHQ+PHJlY3QgeD0nNTc1LjAnIHk9Jzk4JyB3aWR0aD0nNjIuMCcgaGVpZ2h0PSc0Nicgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHRleHQgeD0nNjA2LjAnIHk9JzEzMi4wJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPlM8L3RleHQ+PHJlY3QgeD0nNjM3LjAnIHk9Jzk4JyB3aWR0aD0nNjIuMCcgaGVpZ2h0PSc0Nicgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PSc2NjguMCcgeT0nMTMyLjAnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+TjwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.2306,
+     "breite": 72,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "Paar",
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      [
+       "ziehen sich an",
+       "☐",
+       "☐[x]",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "stoßen sich ab",
+       "☒",
+       "☐",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": true,
+     "zh": 7,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42, 0, 0, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Schreibe die Regel fertig: Gleiche Pole ______________ . Verschiedene Pole ______________ .",
+     "loesung": "stoßen sich ab, ziehen sich an",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Die Farbe ist abgegangen. Der Nordpol stößt Ende 1 ab. Welche Pole haben Ende 1 und Ende 2?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMTgwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzE4MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzIwLjAnIHk9JzIwJyB3aWR0aD0nMTAwLjAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjx0ZXh0IHg9JzcwLjAnIHk9JzU5LjAnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+UzwvdGV4dD48cmVjdCB4PScxMjAuMCcgeT0nMjAnIHdpZHRoPScxMDAuMCcgaGVpZ2h0PSc1Nicgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PScxNzAuMCcgeT0nNTkuMCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5OPC90ZXh0PjxyZWN0IHg9JzMzMC4wJyB5PScyMCcgd2lkdGg9JzExMC4wJyBoZWlnaHQ9JzU2JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48cmVjdCB4PSc0NDAuMCcgeT0nMjAnIHdpZHRoPScxMTAuMCcgaGVpZ2h0PSc1Nicgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHJlY3QgeD0nMzMyJyB5PScyMicgd2lkdGg9JzIxNicgaGVpZ2h0PSc1Micgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcgLz48dGV4dCB4PSczNjAnIHk9JzU4JyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjE8L3RleHQ+PHRleHQgeD0nNTIwJyB5PSc1OCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz4yPC90ZXh0PjxwYXRoIGQ9J00yMzUgNDggSDMwNSBNMjQ4IDM2IEwyMzUgNDggTDI0OCA2MCBNMjkyIDM2IEwzMDUgNDggTDI5MiA2MCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PHRleHQgeD0nMjcwJyB5PScxMTAnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz5zdMO2w590IGFiPC90ZXh0Pjx0ZXh0IHg9JzM2MCcgeT0nMTYwJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nZW5kJyBmaWxsPSdibGFjayc+RW5kZSAxOjwvdGV4dD48cGF0aCBkPSdNMzc1IDE2NSBINDI1JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48dGV4dCB4PSc1ODAnIHk9JzE2MCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nYmxhY2snPkVuZGUgMjo8L3RleHQ+PHBhdGggZD0nTTU5NSAxNjUgSDY0NScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PC9zdmc+",
+     "ratio": 0.25,
+     "breite": 62,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMTgwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzE4MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzIwLjAnIHk9JzIwJyB3aWR0aD0nMTAwLjAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjx0ZXh0IHg9JzcwLjAnIHk9JzU5LjAnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+UzwvdGV4dD48cmVjdCB4PScxMjAuMCcgeT0nMjAnIHdpZHRoPScxMDAuMCcgaGVpZ2h0PSc1Nicgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PScxNzAuMCcgeT0nNTkuMCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5OPC90ZXh0PjxyZWN0IHg9JzMzMC4wJyB5PScyMCcgd2lkdGg9JzExMC4wJyBoZWlnaHQ9JzU2JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48cmVjdCB4PSc0NDAuMCcgeT0nMjAnIHdpZHRoPScxMTAuMCcgaGVpZ2h0PSc1Nicgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHJlY3QgeD0nMzMyJyB5PScyMicgd2lkdGg9JzIxNicgaGVpZ2h0PSc1Micgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcgLz48dGV4dCB4PSczNjAnIHk9JzU4JyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjE8L3RleHQ+PHRleHQgeD0nNTIwJyB5PSc1OCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz4yPC90ZXh0PjxwYXRoIGQ9J00yMzUgNDggSDMwNSBNMjQ4IDM2IEwyMzUgNDggTDI0OCA2MCBNMjkyIDM2IEwzMDUgNDggTDI5MiA2MCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PHRleHQgeD0nMjcwJyB5PScxMTAnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz5zdMO2w590IGFiPC90ZXh0Pjx0ZXh0IHg9JzM2MCcgeT0nMTYwJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nZW5kJyBmaWxsPSdibGFjayc+RW5kZSAxOjwvdGV4dD48cGF0aCBkPSdNMzc1IDE2NSBINDI1JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48dGV4dCB4PSc1ODAnIHk9JzE2MCcgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nYmxhY2snPkVuZGUgMjo8L3RleHQ+PHBhdGggZD0nTTU5NSAxNjUgSDY0NScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PHRleHQgeD0nNDAwJyB5PScxNTcnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+TjwvdGV4dD48dGV4dCB4PSc2MjAnIHk9JzE1NycgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5TPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.25
+      }
+     ]
+    },
+    {
+     "anw": "Tim prüft einen grauen Stab mit dem Nordpol seines Magneten. Beide Enden des Stabs werden angezogen. Ist der Stab ein Magnet? Begründe.",
+     "loesung": "Nein. Ein Magnet würde ein Ende abstoßen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Ein Nagel wird zum Magneten",
+   "kurz": "Einen Eisennagel magnetisieren, fair testen und mit dem Modell der winzigen Magnete erklären.",
+   "s": {
+    "titel": "Ein Nagel wird zum Magneten",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Stabmagnet, Eisennagel, 10 kleine Büroklammern. Vorsicht, der Nagel ist spitz! Magnete nie in den Mund.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Streiche mit **einem** Pol in **eine** Richtung über den Nagel. Führe den Magneten in großem Bogen zurück.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMTYwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzE2MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzIwJyB5PScxMTInIHdpZHRoPScxNicgaGVpZ2h0PSc0NCcgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48cmVjdCB4PSczNicgeT0nMTI1JyB3aWR0aD0nMzYwJyBoZWlnaHQ9JzE4JyByeD0nMCcgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjxwYXRoIGQ9J00zOTYgMTI1IEw0MzIgMTM0IEwzOTYgMTQzIFonIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxyZWN0IHg9JzcwJyB5PScyNScgd2lkdGg9JzUwJyBoZWlnaHQ9JzQ0JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48cmVjdCB4PSc3MCcgeT0nNjknIHdpZHRoPSc1MCcgaGVpZ2h0PSc1Nicgcng9JzAnIGZpbGw9JyNiYmInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PSc5NScgeT0nNTgnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+UzwvdGV4dD48dGV4dCB4PSc5NScgeT0nMTA4JyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPk48L3RleHQ+PHBhdGggZD0nTTE0NSA4MCBIMzMwIE0zMTIgNjggTDMzMCA4MCBMMzEyIDkyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMzcwIDkwIEMzNjAgLTEwIDE0MCAtMTAgMTAwIDE2JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWRhc2hhcnJheT0nMTAgOCcvPjxwYXRoIGQ9J00xMDQgMCBMMTAwIDE3IEwxMjAgMTgnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjx0ZXh0IHg9JzQ3MCcgeT0nNzUnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snPmltbWVyIHNvIGhlcnVtPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.2222,
+     "breite": 64,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Wie viele Klammern hält der Nagel? Prüfe weit weg vom Magneten.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Striche",
+       "0",
+       "10",
+       "20",
+       "40"
+      ],
+      [
+       "Ich vermute",
+       "0",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Ich zähle",
+       "0",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Was fällt dir auf? Was muss bei jedem Versuch gleich bleiben, damit der Test fair ist?",
+     "loesung": "Zum Beispiel: Mehr Striche, mehr Klammern. Gleich bleiben Nagel, Magnet, Klammern und Richtung.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Im Modell stecken im Eisen winzige drehbare Magnete. Zeichne ihre Pfeile nach dem Streichen.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMTEwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzExMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzE3NScgeT0nMzInIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz52b3IgZGVtIFN0cmVpY2hlbjwvdGV4dD48dGV4dCB4PSc1NDUnIHk9JzMyJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+bmFjaCBkZW0gU3RyZWljaGVuPC90ZXh0PjxyZWN0IHg9JzUnIHk9JzQ1JyB3aWR0aD0nMzQwJyBoZWlnaHQ9JzYwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHJlY3QgeD0nMzc1JyB5PSc0NScgd2lkdGg9JzM0MCcgaGVpZ2h0PSc2MCcgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDQwIDc1KSByb3RhdGUoMjAwKSc+PHBhdGggZD0nTS0xOCAwIEgxOCBNNiAtOSBMMTggMCBMNiA5JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48L2c+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoOTQgNzUpIHJvdGF0ZSg0MCknPjxwYXRoIGQ9J00tMTggMCBIMTggTTYgLTkgTDE4IDAgTDYgOScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE0OCA3NSkgcm90YXRlKDEzNSknPjxwYXRoIGQ9J00tMTggMCBIMTggTTYgLTkgTDE4IDAgTDYgOScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDIwMiA3NSkgcm90YXRlKDI5MCknPjxwYXRoIGQ9J00tMTggMCBIMTggTTYgLTkgTDE4IDAgTDYgOScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDI1NiA3NSkgcm90YXRlKDgwKSc+PHBhdGggZD0nTS0xOCAwIEgxOCBNNiAtOSBMMTggMCBMNiA5JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48L2c+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMzEwIDc1KSByb3RhdGUoMTcwKSc+PHBhdGggZD0nTS0xOCAwIEgxOCBNNiAtOSBMMTggMCBMNiA5JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48L2c+PC9zdmc+",
+     "ratio": 0.1528,
+     "breite": 80,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMTEwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzExMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzE3NScgeT0nMzInIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz52b3IgZGVtIFN0cmVpY2hlbjwvdGV4dD48dGV4dCB4PSc1NDUnIHk9JzMyJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+bmFjaCBkZW0gU3RyZWljaGVuPC90ZXh0PjxyZWN0IHg9JzUnIHk9JzQ1JyB3aWR0aD0nMzQwJyBoZWlnaHQ9JzYwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHJlY3QgeD0nMzc1JyB5PSc0NScgd2lkdGg9JzM0MCcgaGVpZ2h0PSc2MCcgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDQwIDc1KSByb3RhdGUoMjAwKSc+PHBhdGggZD0nTS0xOCAwIEgxOCBNNiAtOSBMMTggMCBMNiA5JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48L2c+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoOTQgNzUpIHJvdGF0ZSg0MCknPjxwYXRoIGQ9J00tMTggMCBIMTggTTYgLTkgTDE4IDAgTDYgOScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE0OCA3NSkgcm90YXRlKDEzNSknPjxwYXRoIGQ9J00tMTggMCBIMTggTTYgLTkgTDE4IDAgTDYgOScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDIwMiA3NSkgcm90YXRlKDI5MCknPjxwYXRoIGQ9J00tMTggMCBIMTggTTYgLTkgTDE4IDAgTDYgOScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDI1NiA3NSkgcm90YXRlKDgwKSc+PHBhdGggZD0nTS0xOCAwIEgxOCBNNiAtOSBMMTggMCBMNiA5JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48L2c+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMzEwIDc1KSByb3RhdGUoMTcwKSc+PHBhdGggZD0nTS0xOCAwIEgxOCBNNiAtOSBMMTggMCBMNiA5JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48L2c+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoNDEwIDc1KSByb3RhdGUoMCknPjxwYXRoIGQ9J00tMTggMCBIMTggTTYgLTkgTDE4IDAgTDYgOScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDQ2NCA3NSkgcm90YXRlKDApJz48cGF0aCBkPSdNLTE4IDAgSDE4IE02IC05IEwxOCAwIEw2IDknIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjwvZz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg1MTggNzUpIHJvdGF0ZSgwKSc+PHBhdGggZD0nTS0xOCAwIEgxOCBNNiAtOSBMMTggMCBMNiA5JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48L2c+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoNTcyIDc1KSByb3RhdGUoMCknPjxwYXRoIGQ9J00tMTggMCBIMTggTTYgLTkgTDE4IDAgTDYgOScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDYyNiA3NSkgcm90YXRlKDApJz48cGF0aCBkPSdNLTE4IDAgSDE4IE02IC05IEwxOCAwIEw2IDknIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjwvZz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg2ODAgNzUpIHJvdGF0ZSgwKSc+PHBhdGggZD0nTS0xOCAwIEgxOCBNNiAtOSBMMTggMCBMNiA5JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48L2c+PC9zdmc+",
+       "ratio": 0.1528
+      }
+     ]
+    },
+    {
+     "anw": "Der Nagel fällt mehrmals auf den Boden. Danach hält er weniger Klammern. Erkläre mit dem Modell.",
+     "loesung": "Die Stöße drehen die kleinen Magnete wieder durcheinander.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
   }
  ]
 }
