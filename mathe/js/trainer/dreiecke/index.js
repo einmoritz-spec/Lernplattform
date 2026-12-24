@@ -34,9 +34,13 @@ function hoehenBild(g, p, h, { tg, th, ta = '', tb = '' }) {
   if (p > g) Z.linie(B, F, { strich: true, farbe: FARBE.grau });
   Z.linie(C, F, { strich: true, farbe: FARBE.rot }).recht(F, p > g / 2 ? A : B, C, { s: 10 });
   Z.seite(A, B, tg, C);
-  if (ta) Z.seite(B, C, ta, s);
-  if (tb) Z.seite(C, A, tb, s);
-  Z.text(mitte(C, F), th, { dx: p < 0 ? -7 : 7, anker: p < 0 ? 'end' : 'start', farbe: FARBE.rot, size: 14 });
+  // Höhe außerhalb: Die schräge Seite wird unten beschriftet, dort ist zwischen ihr und der Höhe am meisten Platz
+  const unten = (E) => [(F[0] + E[0]) / 2 + (F[0] - E[0]) * 0.13, h * 0.27];
+  if (ta) { if (p > g) Z.text(unten(B), ta, { size: 13 }); else Z.seite(B, C, ta, s); }
+  if (tb) { if (p < 0) Z.text(unten(A), tb, { size: 13 }); else Z.seite(C, A, tb, s); }
+  // Höhe innen: Beschriftung auf die breitere Seite
+  const nachLinks = p < 0 || (p <= g && p > g / 2);
+  Z.text([p, h * (p < 0 || p > g ? 0.5 : 0.36)], th, { dx: nachLinks ? -7 : 7, anker: nachLinks ? 'end' : 'start', farbe: FARBE.rot, size: 14 });
   return Z.svg(`Dreieck mit gestrichelt eingezeichneter Höhe ${th} auf die Grundseite ${tg}`);
 }
 
