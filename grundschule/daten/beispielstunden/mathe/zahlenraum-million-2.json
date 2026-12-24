@@ -596,12 +596,13 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 8,
+     "zh": 10,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 8
     },
     {
      "anw": "Unsere Entscheidung und der Grund:",
@@ -648,12 +649,13 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 8,
+     "zh": 10,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 8
     },
     {
      "anw": "Unsere Entscheidung und der Grund:",
@@ -703,12 +705,13 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 8,
+     "zh": 10,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 8
     },
     {
      "anw": "Unsere Entscheidung und der Grund:",

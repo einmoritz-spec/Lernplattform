@@ -609,7 +609,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 30,
+     "zh": 56,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -650,15 +650,16 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 9,
+     "zh": 11,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 10
     },
     {
-     "anw": "Miss im Sitzen und folgere.",
+     "anw": "Miss im Sitzen und trage ein. So hoch und breit darf das Beet sein.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -691,12 +692,13 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "zh": 9,
+     "zh": 11,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 10
     },
     {
      "typ": "umbruch"
@@ -761,8 +763,8 @@
      "anw": "Rechne: Wie viele Pflanzen sind es?",
      "loesung": "Zum Beispiel 6 · 16 = 96, 4 · 4 = 16, 2 · 9 = 18, zusammen 130.",
      "niveau": 0,
-     "z": 3,
-     "lin": "4",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {

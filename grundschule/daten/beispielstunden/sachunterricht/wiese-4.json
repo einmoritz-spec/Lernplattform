@@ -805,8 +805,8 @@
      "anw": "Wie viele Kästchen sind Spielrasen, Hälfte A und Hälfte B? Wie viele Quadratmeter hat jede Hälfte?",
      "loesung": "Zum Beispiel: Spielrasen 8 Kästchen, Hälfte A 8 und Hälfte B 8 Kästchen. 1 Kästchen hat 25 m², eine Hälfte 200 m².",
      "niveau": 1,
-     "z": 2,
-     "lin": "",
+     "z": 3,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {

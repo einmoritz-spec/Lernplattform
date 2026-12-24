@@ -444,8 +444,8 @@
    "name": "Werkraumplan und Lösungswort",
    "s": {
     "titel": "Unser Sicherheitsplan",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -461,7 +461,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20360%20170%22%20width=%22360%22%20height=%22170%22%20font-family=%22Arial,sans-serif%22%3E%3Crect%20x=%222%22%20y=%222%22%20width=%22356%22%20height=%22166%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%222.5%22/%3E%3Ctext%20x=%22180%22%20y=%2218%22%20text-anchor=%22middle%22%20font-size=%2210%22%20fill=%22%236b7280%22%3EUnser%20Werkraum%20von%20oben%3C/text%3E%3C/svg%3E",
      "ratio": 0.4722,
-     "breite": 100,
+     "breite": 84,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -469,7 +469,7 @@
     },
     {
      "anw": "Zeichne oder klebe die vier Zeichen dorthin, wo die Dinge wirklich sind. Male den Fluchtweg bis zur Tür.",
-     "loesung": "Je nach Raum: Die Zeichen stehen an den echten Plätzen, der Weg führt zur Tür.",
+     "loesung": "Je nach Raum.",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -478,7 +478,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20360%2052%22%20width=%22360%22%20height=%2252%22%20font-family=%22Arial,sans-serif%22%3E%3Crect%20x=%2262%22%20y=%222%22%20width=%2234%22%20height=%2234%22%20rx=%224%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.5%22/%3E%3Ctext%20x=%2279%22%20y=%2248%22%20text-anchor=%22middle%22%20font-size=%2210%22%20fill=%22%231e2633%22%3E1%3C/text%3E%3Crect%20x=%22102%22%20y=%222%22%20width=%2234%22%20height=%2234%22%20rx=%224%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.5%22/%3E%3Ctext%20x=%22119%22%20y=%2248%22%20text-anchor=%22middle%22%20font-size=%2210%22%20fill=%22%231e2633%22%3E2%3C/text%3E%3Crect%20x=%22142%22%20y=%222%22%20width=%2234%22%20height=%2234%22%20rx=%224%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.5%22/%3E%3Ctext%20x=%22159%22%20y=%2248%22%20text-anchor=%22middle%22%20font-size=%2210%22%20fill=%22%231e2633%22%3E3%3C/text%3E%3Crect%20x=%22182%22%20y=%222%22%20width=%2234%22%20height=%2234%22%20rx=%224%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.5%22/%3E%3Ctext%20x=%22199%22%20y=%2248%22%20text-anchor=%22middle%22%20font-size=%2210%22%20fill=%22%231e2633%22%3E4%3C/text%3E%3Crect%20x=%22222%22%20y=%222%22%20width=%2234%22%20height=%2234%22%20rx=%224%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.5%22/%3E%3Ctext%20x=%22239%22%20y=%2248%22%20text-anchor=%22middle%22%20font-size=%2210%22%20fill=%22%231e2633%22%3E5%3C/text%3E%3Crect%20x=%22262%22%20y=%222%22%20width=%2234%22%20height=%2234%22%20rx=%224%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.5%22/%3E%3Ctext%20x=%22279%22%20y=%2248%22%20text-anchor=%22middle%22%20font-size=%2210%22%20fill=%22%231e2633%22%3E6%3C/text%3E%3C/svg%3E",
      "ratio": 0.1444,
-     "breite": 100,
+     "breite": 86,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -494,7 +494,7 @@
     },
     {
      "anw": "Erfinde eine eigene Rätselkarte mit drei Antworten. Schreibe auf, warum die richtige Antwort richtig ist.",
-     "loesung": "Zum Beispiel: Was tun mit dem Werkzeug nach der Arbeit? Reinigen und an seinen Platz legen, damit das nächste Kind es findet und niemand hineingreift.",
+     "loesung": "Zum Beispiel: Wohin mit dem Werkzeug? An seinen Platz, damit niemand hineingreift.",
      "niveau": 3,
      "z": 2,
      "lin": "",

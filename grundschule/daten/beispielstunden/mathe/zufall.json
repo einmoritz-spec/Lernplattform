@@ -549,7 +549,7 @@
      "anw": "Vermute vor dem Spiel: Wer bekommt öfter den Punkt? Warum?",
      "loesung": "Vermutungen sind offen.",
      "niveau": 0,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -631,7 +631,7 @@
      "zl": 12,
      "sp": 4,
      "kopf": true,
-     "zh": 9,
+     "zh": 8.5,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",

@@ -734,10 +734,10 @@
     },
     {
      "anw": "Ihr seid 30: Rechne alle vier Zutaten um und erkläre deinen Weg.",
-     "loesung": "30 = 28 + 2. 28 ist 7-mal 4, 2 ist die Hälfte von 4, also 7,5-mal: 1875 g Quark, 750 ml Milch, 1500 g Obst, 7½ EL Honig.",
+     "loesung": "30 ist 7-mal 4 und noch die Hälfte von 4. Also: 1875 g Quark, 750 ml Milch, 1500 g Obst, 7½ EL Honig.",
      "niveau": 3,
-     "z": 4,
-     "lin": "",
+     "z": 6,
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]

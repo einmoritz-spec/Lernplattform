@@ -526,8 +526,8 @@
    "name": "Forschertabelle Zugprobe",
    "s": {
     "titel": "Schieben, rollen, fahren",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -585,12 +585,13 @@
      "zl": 5,
      "sp": 6,
      "kopf": true,
-     "zh": 10,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 13
     },
     {
      "anw": "Wie lang ist euer Band ohne Ziehen? Schreibe die Zahl mit cm auf.",
@@ -604,7 +605,7 @@
      "anw": "Was muss bei jeder Messung gleich bleiben?",
      "loesung": "Karton, Bücher, Band, langsames Ziehen und Ablesen beim Fahren.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -612,7 +613,15 @@
      "anw": "Nach dem Messen: Was stimmt mit deiner Vermutung überein, was nicht?",
      "loesung": "Je nach Vermutung und Messung.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe weiter: Das Rad mit Achse war besser als die Rollen, weil …",
+     "loesung": "… das Rad mit der Last mitfährt und niemand Rollen nach vorn tragen muss.",
+     "niveau": 0,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -750,18 +759,11 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
-     "anw": "Schreibe weiter: Das Rad mit Achse war besser als die Rollen, weil …",
-     "loesung": "… das Rad mit der Last mitfährt und niemand Rollen nach vorn tragen muss.",
-     "niveau": 0,
-     "z": 3,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
-     "anw": "Stern: Wo ist es gut, wenn es reibt? Nenne ein Beispiel und erkläre.",
+     "anw": "Wo ist es gut, wenn es reibt? Nenne ein Beispiel und erkläre.",
      "loesung": "Zum Beispiel beim Fahrrad in der Kurve: Ohne Reibung rutscht es weg.",
      "niveau": 3,
      "z": 2,

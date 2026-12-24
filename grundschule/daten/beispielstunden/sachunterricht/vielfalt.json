@@ -544,12 +544,13 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 17,
+     "zh": 18,
      "align": "links",
-     "breiten": "inhalt",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "spB": "0, 40, 40, 30"
     },
     {
      "anw": "Schreibe den ersten Satz richtig. Beginne mit „Manche“.",

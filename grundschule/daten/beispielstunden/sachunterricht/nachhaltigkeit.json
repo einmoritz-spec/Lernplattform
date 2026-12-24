@@ -713,7 +713,9 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Schreibt zu jedem Plan etwas Gutes und ein Problem auf.",
+     "kh": 9
     },
     {
      "anw": "Was wollt ihr noch wissen?",
@@ -754,7 +756,7 @@
     {
      "anw": "Gut für … aber schlecht für … Wo widerspricht sich dein Plan?",
      "loesung": "Gut für Kinder und Bauern, aber schlecht für die Gemeindekasse, weil der Umbau viel Geld kostet.",
-     "niveau": 1,
+     "niveau": 2,
      "z": 3,
      "lin": "",
      "typ": "aufgabe"

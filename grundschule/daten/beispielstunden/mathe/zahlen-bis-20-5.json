@@ -693,11 +693,13 @@
      "kopf": true,
      "zh": 14,
      "align": "links",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "spB": "36, 0, 0, 0, 0, 0, 0, 0",
+     "kh": 10
     },
     {
      "text": "**Unser Diagramm:** Je Spalte links blau (ungeordnet), rechts rot (geordnet).",
@@ -754,11 +756,13 @@
      "kopf": true,
      "zh": 18,
      "align": "links",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "spB": "36, 0, 0, 0, 0, 0, 0, 0",
+     "kh": 10
     },
     {
      "anw": "Vergleiche blau und rot. Schreibe einen Satz.",

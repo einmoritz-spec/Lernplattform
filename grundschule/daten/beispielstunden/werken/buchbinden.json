@@ -581,8 +581,8 @@
      "anw": "Rechne nach: Wie breit und wie hoch wird der Leinenstreifen? Schreibe beide Rechnungen auf.",
      "loesung": "Breite: 20 + 5 + 15 + 5 + 20 = 65 mm. Höhe: 20 + 230 + 20 = 270 mm.",
      "niveau": 2,
-     "z": 3,
-     "lin": "4",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -676,8 +676,8 @@
      "anw": "Deine Mappe bekommt einen 20 mm breiten Rücken. Wie breit muss dein Leinen sein? Rechne.",
      "loesung": "Leinen: 20 + 5 + 20 + 5 + 20 = 70 mm.",
      "niveau": 3,
-     "z": 2,
-     "lin": "",
+     "z": 3,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {

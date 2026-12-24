@@ -716,9 +716,20 @@
      "anw": "Zeichne deinen Apfelring und schreibe dazu, wie dick er ungefähr ist.",
      "loesung": "Zeichnung eines Rings mit Loch, etwa 5 mm dick",
      "niveau": 0,
-     "z": 8,
+     "z": 1,
      "lin": "0",
      "typ": "aufgabe"
+    },
+    {
+     "typ": "zeichnen",
+     "n": 1,
+     "h": 42,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 1,
+     "lin": ""
     }
    ]
   },
@@ -783,8 +794,8 @@
      "anw": "Rechne: Gewicht frisch minus Gewicht trocken. Wie viel ist verloren gegangen? Was ist das wohl?",
      "loesung": "Frisch minus trocken (eigene Werte). Vor allem Wasser ist aus den Ringen herausgegangen.",
      "niveau": 2,
-     "z": 2,
-     "lin": "",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {

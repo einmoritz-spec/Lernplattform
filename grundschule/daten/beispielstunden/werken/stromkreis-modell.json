@@ -710,7 +710,7 @@
      "anw": "Leuchtet die Lampe so, wie der Plan gezeichnet ist? Begründe.",
      "loesung": "Nein. Der Schalter ist offen, der Kreis ist nicht geschlossen.",
      "niveau": 2,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -730,18 +730,11 @@
    "name": "Fehler-Detektive",
    "s": {
     "titel": "Fehler-Detektive",
-    "groesse": 12,
+    "groesse": 13,
     "lin": "4",
     "klasse": "4"
    },
    "bs": [
-    {
-     "titel": "Prüfweg",
-     "text": "Schalter zu? Lampe fest? Metall blank? Weg von Pol zu Pol? Batterie tauschen.",
-     "stil": "tipp",
-     "align": "links",
-     "typ": "kasten"
-    },
     {
      "zellen": [
       [
@@ -773,12 +766,14 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 6,
+     "zh": 10,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Findet an jeder Station den Fehler und repariert ihn.",
+     "kh": 8
     },
     {
      "anw": "Leuchtet die Lampe? Kreuze an.",
@@ -799,7 +794,7 @@
        "schalter": "keiner"
       }
      ],
-     "hoch": 60,
+     "hoch": 40,
      "typ": "stromkreis",
      "lin": "4"
     },

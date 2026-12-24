@@ -494,7 +494,7 @@
    },
    "bs": [
     {
-     "anw": "Lege Rechtecke mit 12 Stäbchen und zeichne sie. Ein Stäbchen ist eine Kästchenlänge.",
+     "anw": "Lege Rechtecke mit 12 Stäbchen und zeichne sie. Nenne sie A, B und C. Ein Stäbchen ist eine Kästchenlänge.",
      "art": "karo",
      "breite": 18,
      "hoehe": 10,
@@ -556,8 +556,8 @@
      "anw": "Was ist bei allen gleich? Was ist verschieden?",
      "loesung": "Der Umfang ist immer 12 Stäbchen. Der Flächeninhalt ist verschieden: 5, 8 und 9 Kästchen.",
      "niveau": 0,
-     "z": 5,
-     "lin": "",
+     "z": 3,
+     "lin": "4",
      "typ": "aufgabe"
     }
    ]
@@ -574,7 +574,7 @@
    "bs": [
     {
      "anw": "Kreuze an: richtig oder falsch?",
-     "text": "Der Umfang beschreibt, wie lang der Rand ist. = r\nDer Flächeninhalt wird in Stäbchenlängen angegeben. = f\nFiguren mit gleichem Umfang sind immer gleich groß. = f\nDer Flächeninhalt sagt, wie viel Platz eine Fläche hat. = r",
+     "text": "Der Umfang beschreibt, wie lang der Rand ist. = r\nDen Flächeninhalt misst man in Stäbchenlängen. = f\nFiguren mit gleichem Umfang sind immer gleich groß. = f\nDer Flächeninhalt sagt, wie viel Platz eine Fläche hat. = r",
      "typ": "richtigfalsch",
      "niveau": 1
     },

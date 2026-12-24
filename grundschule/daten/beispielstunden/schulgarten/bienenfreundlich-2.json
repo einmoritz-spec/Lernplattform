@@ -749,12 +749,13 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 13,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     }
    ]
   },

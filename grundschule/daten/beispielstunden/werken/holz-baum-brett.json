@@ -593,7 +593,7 @@
    "name": "Forscherbogen: die Nagelprobe",
    "s": {
     "titel": "Die Nagelprobe",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -601,7 +601,7 @@
     {
      "src": "bilder/werken/baum-brett.svg",
      "ratio": 0.6667,
-     "breite": 40,
+     "breite": 34,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -625,7 +625,7 @@
     },
     {
      "anw": "Schlage, miss und trage ein. Eindringtiefe = 40 mm minus Rest.",
-     "loesung": "Eigene Messwerte. Die Buche hat in der Regel die kleinste Eindringtiefe.",
+     "loesung": "Eigene Messwerte.",
      "niveau": 2,
      "z": 0,
      "lin": "",
@@ -662,7 +662,7 @@
        ""
       ],
       [
-       "Viertes Holz:",
+       "4. Holz:",
        "",
        "",
        "",
@@ -677,11 +677,12 @@
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Ordne die Hölzer von weich nach hart.",
-     "loesung": "Zum Beispiel: Fichte, Linde, Buche. Buche ist am härtesten (nach den eigenen Messwerten).",
+     "loesung": "Zum Beispiel: Fichte, Linde, Buche (nach den eigenen Messwerten).",
      "niveau": 2,
      "z": 1,
      "lin": "",

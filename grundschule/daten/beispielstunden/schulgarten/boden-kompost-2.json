@@ -620,6 +620,13 @@
    },
    "bs": [
     {
+     "text": "**Fühlt jede Probe und rollt eine Wurst. Schreibt auf.**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "zellen": [
       [
        "Probe",
@@ -649,13 +656,15 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 10,
+     "zh": 9,
      "align": "links",
-     "breiten": "inhalt",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "spB": "18, 55, 70, 0",
+     "kh": 8
     },
     {
      "text": "**Durchlaufprobe:** je 100 ml Erde, je 100 ml Wasser, 5 Minuten warten.",
@@ -694,13 +703,14 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 15,
+     "zh": 13,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 8
     },
     {
      "anw": "Welche Probe muss am häufigsten gegossen werden? Nenne zwei Spuren.",
@@ -714,12 +724,12 @@
      "anw": "Was kann die Gärtnerin für diesen Boden tun?",
      "loesung": "Beispiel: Kompost einarbeiten oder den Boden mit Stroh abdecken.",
      "niveau": 2,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Passen zwei Spuren nicht zusammen? Erkläre. Oder: Wie hilft Humus einem Sandboden?",
+     "anw": "Passen zwei Spuren nicht zusammen? Erkläre. Oder: Wie hilft Humus dem Sandboden?",
      "loesung": "Beispiel: Humus bindet Wasser. Ein sandiger Boden mit Kompost hält es deshalb besser fest.",
      "niveau": 3,
      "z": 2,

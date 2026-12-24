@@ -596,8 +596,8 @@
      "anw": "Wie viele Kinder kommen nicht mit dem Auto? Rechne.",
      "loesung": "48 − 15 = 33 Kinder.",
      "niveau": 1,
-     "z": 1,
-     "lin": "4",
+     "z": 2,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -612,8 +612,8 @@
      "anw": "Stell dir vor, 6 Kinder aus der Auto-Gruppe gehen mit dem Laufbus. Wie viele fahren dann noch Auto?",
      "loesung": "15 − 6 = 9 Kinder. Dann gehen 24 Kinder zu Fuß.",
      "niveau": 3,
-     "z": 1,
-     "lin": "4",
+     "z": 2,
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]
@@ -676,7 +676,7 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -693,19 +693,19 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Elternhaltestelle am Sportplatz: 6 Minuten zu Fuß bis zur Post. Wann gehen die Kinder dort los? Rechne.",
-     "loesung": "7:38 Uhr − 6 Minuten = 7:32 Uhr.",
-     "niveau": 3,
-     "z": 2,
-     "lin": "4",
-     "typ": "aufgabe"
-    },
-    {
      "anw": "Prüft: Rechnet vom Brunnen vorwärts. Wann seid ihr an der Schule?",
      "loesung": "7:20 Uhr + 8 + 10 + 7 Minuten = 7:45 Uhr.",
      "niveau": 2,
-     "z": 2,
-     "lin": "4",
+     "z": 4,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Elternhaltestelle am Sportplatz: 6 Minuten zu Fuß bis zur Post. Wann gehen die Kinder dort los? Rechne.",
+     "loesung": "7:38 Uhr − 6 Minuten = 7:32 Uhr.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {

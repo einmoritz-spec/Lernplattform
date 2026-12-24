@@ -644,11 +644,12 @@
    },
    "bs": [
     {
-     "text": "Vergleiche immer **gleich viel**. Wie viel kostet die kleine Packung, wenn du so viel nimmst wie in der großen ist?",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
+     "anw": "Vergleiche immer **gleich viel**. Wie viel kostet die kleine Packung, wenn du so viel nimmst wie in der großen ist?",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "zellen": [
@@ -700,11 +701,12 @@
      "kopfSp": true
     },
     {
-     "text": "★★★ Vergleiche den Preis für **50 g**. Kreise das günstigere ein.",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
+     "anw": "Vergleiche den Preis für **50 g**. Kreise das günstigere ein.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "zellen": [
@@ -753,7 +755,7 @@
     {
      "anw": "So vergleiche ich Preise (3 Schritte):",
      "loesung": "1. Ich schaue, wie viel in jeder Packung ist. 2. Ich rechne aus, was dieselbe Menge kostet. 3. Ich vergleiche die Preise.",
-     "niveau": 2,
+     "niveau": 0,
      "z": 4,
      "lin": "",
      "typ": "aufgabe"

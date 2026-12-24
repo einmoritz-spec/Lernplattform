@@ -567,7 +567,7 @@
      "typ": "kasten"
     },
     {
-     "anw": "Skizze mit allen Maßen in mm. Sternchen: zeichnet Vorder- und Seitenansicht.",
+     "anw": "Skizziert eure Stütze mit allen Maßen in mm. Sternchen: zeichnet Vorder- und Seitenansicht.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -575,14 +575,14 @@
      "typ": "aufgabe"
     },
     {
-     "z": 14,
+     "z": 19,
      "lin": "k5",
      "modus": "leer",
      "text": "",
      "typ": "linien"
     },
     {
-     "anw": "Stückliste",
+     "anw": "Füllt die Stückliste aus.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -641,7 +641,7 @@
      "typ": "umbruch"
     },
     {
-     "anw": "Arbeitsschritte (Sternchen: auch das Werkzeug je Schritt)",
+     "anw": "Schreibt die Arbeitsschritte auf. Sternchen: auch das Werkzeug je Schritt.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -707,7 +707,7 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Fragezeichen vom Nachbau-Büro",
+     "anw": "Tragt die Fragezeichen vom Nachbau-Büro ein.",
      "loesung": "",
      "niveau": 0,
      "z": 0,

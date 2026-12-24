@@ -378,7 +378,7 @@
      4,
      5
     ],
-    "lehrer": "Lässt zwei Paare mit sehr verschieden laufenden Zangen vorführen.\nFragt: „Was war entscheidend?“ und hält die Antworten an der Tafel fest.\nFragt nach dem Tipp aus Aufgabe 6.\nLegt die Zielscheibe mit den Feldern Genauigkeit und Zusammenarbeit aus.",
+    "lehrer": "Lässt zwei Paare mit sehr verschieden laufenden Zangen vorführen.\nFragt: „Was war entscheidend?“ und hält die Antworten an der Tafel fest.\nFragt nach dem Tipp aus Aufgabe 7.\nLegt die Zielscheibe mit den Feldern Genauigkeit und Zusammenarbeit aus.",
     "kinder": "Führen vor und lesen ihren Protokollsatz.\nNennen: gleich breite Streifen, Löcher an derselben Stelle, fest geklebt, lockere Klammern.\nLesen ihren Tipp vor.\nSetzen je einen Punkt in beide Felder und nennen eine Absprache, die geholfen hat.",
     "medien": [
      {
@@ -687,12 +687,14 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 8,
+     "zh": 10,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Prüft eure Zange. Kreuzt an.",
+     "kh": 9
     },
     {
      "anw": "Fehlerprotokoll: Schreibe einen Satz mit „Es klemmte, weil …“ und einen mit „Ich habe …“.",

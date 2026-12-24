@@ -656,7 +656,7 @@
    },
    "bs": [
     {
-     "anw": "Unsere Szene: Gefährlich ist, dass …",
+     "anw": "Schreibt auf: In unserer Szene ist gefährlich, dass …",
      "loesung": "Beispiel: … die offene Schere mit der Spitze zum anderen Kind zeigt.",
      "niveau": 0,
      "z": 1,
@@ -666,7 +666,7 @@
     {
      "zellen": [
       [
-       "Unser Feld einkreisen",
+       "",
        "leicht",
        "schlimm"
       ],
@@ -690,10 +690,11 @@
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "anw": "Wie oft passiert das und wie schlimm ist es? Kreist euer Feld ein."
     },
     {
-     "anw": "Unsere Regel: … weil …",
+     "anw": "Schreibt eure Regel auf: … weil …",
      "loesung": "Beispiel: Wir reichen die Schere geschlossen, weil die Spitze verletzen kann.",
      "niveau": 0,
      "z": 2,
@@ -701,7 +702,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Wenn es doch passiert, dann …",
+     "anw": "Schreibt auf: Wenn es doch passiert, dann …",
      "loesung": "… bleiben wir ruhig und holen sofort einen Erwachsenen. Bei Kontakt mit Haut oder Augen spülen wir mit viel Wasser.",
      "niveau": 0,
      "z": 2,
@@ -737,13 +738,14 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "zh": 9,
+     "zh": 10,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "anw": "Für Planer: Tragt ein, wer wann was macht."
     },
     {
      "anw": "Für Planer: Schreibe auf, warum euer Wechsel das Beet entlastet.",

@@ -667,6 +667,13 @@
    },
    "bs": [
     {
+     "text": "**Plant den Versuch: Was ist bei A und B gleich, was ist anders? Tragt ein.**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "zellen": [
       [
        "",
@@ -702,7 +709,7 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "zh": 11,
+     "zh": 14,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -800,12 +807,13 @@
      "zl": 6,
      "sp": 5,
      "kopf": true,
-     "zh": 16,
+     "zh": 21,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "gruen",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 12
     },
     {
      "anw": "Vergleiche nach vier Wochen A und B. Was hat sich verändert?",

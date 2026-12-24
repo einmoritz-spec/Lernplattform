@@ -551,7 +551,7 @@
    "name": "Kontrollliste",
    "s": {
     "titel": "Kontrollliste: Wer nascht Strom?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -632,16 +632,18 @@
      "zl": 9,
      "sp": 5,
      "kopf": true,
-     "zh": 15,
+     "zh": 13,
      "align": "links",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 9,
+     "spB": "52, 0, 0, 0, 0"
     },
     {
-     "anw": "Unsere Stelle und wer dort etwas ändern kann:",
+     "anw": "Schreibt auf: Welche Stelle wählt ihr? Wer kann dort etwas ändern?",
      "loesung": "Beispiel: Licht in der leeren Garderobe. Wir Kinder schalten es aus.",
      "niveau": 0,
      "z": 2,

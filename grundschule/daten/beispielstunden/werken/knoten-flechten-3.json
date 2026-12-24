@@ -291,7 +291,7 @@
      4
     ],
     "lehrer": "Lässt die Gruppen zuerst die Fragen 2 bis 4 beantworten (8 Minuten).\nLegt an der Tafel die Tabelle mit den Zahlen aller Gruppen an, die Kinder tragen sie ins Blatt ein.\nFragt: „Warum haben Gruppen bei derselben Schnur andere Zahlen?“\nBittet je eine Gruppe, ihre Empfehlung mit „weil“ zu zeigen.\nZeigt Seil, geflochtenen Gürtel und Korb: „Wo steckt euer Versuch darin?“",
-    "kinder": "Schreiben Vergleich und Empfehlung. Schnelle Gruppen bearbeiten die letzte Frage zum Rucksackgurt.\nLesen Zahlen vor und vergleichen.\nNennen Gründe: Knoten, ungleiche Streifen, ruckartiges Einlegen.\nZeigen die Stränge in Seil, Gürtel und Korb.",
+    "kinder": "Schreiben Vergleich und Empfehlung. Schnelle Gruppen bearbeiten die Frage zum Rucksackgurt.\nLesen Zahlen vor und vergleichen.\nNennen Gründe: Knoten, ungleiche Streifen, ruckartiges Einlegen.\nZeigen die Stränge in Seil, Gürtel und Korb.",
     "medien": [
      {
       "typ": "blatt",
@@ -537,7 +537,7 @@
    "s": {
     "titel": "Was trägt am meisten?",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -585,12 +585,13 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 12,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "titel": "Fairer Versuch",
@@ -603,7 +604,7 @@
      "anw": "Vergleicht: Was trug mehr, ein Streifen oder drei zusammen?",
      "loesung": "Drei Streifen zusammen trugen mehr als ein einzelner.",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -611,7 +612,7 @@
      "anw": "Waren eure zwei Durchgänge gleich? Woran kann ein Unterschied liegen?",
      "loesung": "Meist nicht genau gleich: Knoten, ein kleiner Riss, ein ruckartig eingelegtes Stück, ungleich breit geschnitten.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -619,15 +620,7 @@
      "anw": "Empfehlung für eine Tragschlaufe: Wir nehmen …, weil …",
      "loesung": "Zum Beispiel: den Zopf, weil er viel trägt und die Streifen zusammenhält. Die Wahl muss zu den eigenen Zahlen passen.",
      "niveau": 0,
-     "z": 3,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
-     "anw": "Stern: Trägt fest geflochten mehr als locker geflochten? Schreibt euren Versuchsplan: Was bleibt gleich, was ändert ihr, was zählt ihr?",
-     "loesung": "Gleich: Papier, Breite, Länge, Knoten, Stücke. Geändert: nur, wie fest geflochten wird. Gezählt: Stücke bis zum Riss.",
-     "niveau": 3,
-     "z": 4,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -694,18 +687,27 @@
      "zl": 7,
      "sp": 5,
      "kopf": true,
-     "zh": 10,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Weiterdenken: Würdet ihr eure stärkste Schnur als Rucksackgurt nehmen? Was müsstet ihr vorher noch prüfen?",
      "loesung": "Zum Beispiel: Nein, Papier ist dafür zu schwach und reißt nass. Prüfen müsste man ein anderes Material, Nässe, Reiben und oftes Ziehen.",
      "niveau": 0,
-     "z": 4,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Trägt fest geflochten mehr als locker geflochten? Schreibt euren Versuchsplan: Was bleibt gleich, was ändert ihr, was zählt ihr?",
+     "loesung": "Gleich: Papier, Breite, Länge, Knoten, Stücke. Geändert: nur, wie fest geflochten wird. Gezählt: Stücke bis zum Riss.",
+     "niveau": 3,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

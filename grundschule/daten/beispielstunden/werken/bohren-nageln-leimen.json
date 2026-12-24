@@ -530,18 +530,18 @@
    "name": "Nagelprofi",
    "s": {
     "titel": "Nagelprofi: Welcher Nagel passt?",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20560%20252%22%20width%3D%22560%22%20height%3D%22252%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%2210%22%20y%3D%2260%22%20width%3D%22160%22%20height%3D%2230%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2290%22%20width%3D%22160%22%20height%3D%2272%22%20rx%3D%220%22%20fill%3D%22%23dfa96a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%2290%22%20y1%3D%2260%22%20x2%3D%2290%22%20y2%3D%22100%22%20stroke%3D%22%235b6472%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cpolygon%20points%3D%2286.5%2C99%2093.5%2C99%2090%2C108%22%20fill%3D%22%235b6472%22/%3E%3Crect%20x%3D%2276%22%20y%3D%2254%22%20width%3D%2228%22%20height%3D%228%22%20rx%3D%222%22%20fill%3D%22%235b6472%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2290%22%20y%3D%22244%22%20text-anchor%3D%22middle%22%20font-size%3D%2226%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ENagel%20A%3C/text%3E%3Crect%20x%3D%22200%22%20y%3D%2260%22%20width%3D%22160%22%20height%3D%2230%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22200%22%20y%3D%2290%22%20width%3D%22160%22%20height%3D%2272%22%20rx%3D%220%22%20fill%3D%22%23dfa96a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22280%22%20y1%3D%2260%22%20x2%3D%22280%22%20y2%3D%22142%22%20stroke%3D%22%235b6472%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cpolygon%20points%3D%22276.5%2C141%20283.5%2C141%20280%2C150%22%20fill%3D%22%235b6472%22/%3E%3Crect%20x%3D%22266%22%20y%3D%2254%22%20width%3D%2228%22%20height%3D%228%22%20rx%3D%222%22%20fill%3D%22%235b6472%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22280%22%20y%3D%22244%22%20text-anchor%3D%22middle%22%20font-size%3D%2226%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ENagel%20B%3C/text%3E%3Crect%20x%3D%22390%22%20y%3D%2260%22%20width%3D%22160%22%20height%3D%2230%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22390%22%20y%3D%2290%22%20width%3D%22160%22%20height%3D%2272%22%20rx%3D%220%22%20fill%3D%22%23dfa96a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22470%22%20y1%3D%2260%22%20x2%3D%22470%22%20y2%3D%22202%22%20stroke%3D%22%235b6472%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cpolygon%20points%3D%22466.5%2C201%20473.5%2C201%20470%2C210%22%20fill%3D%22%235b6472%22/%3E%3Crect%20x%3D%22456%22%20y%3D%2254%22%20width%3D%2228%22%20height%3D%228%22%20rx%3D%222%22%20fill%3D%22%235b6472%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22470%22%20y%3D%22244%22%20text-anchor%3D%22middle%22%20font-size%3D%2226%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ENagel%20C%3C/text%3E%3Cline%20x1%3D%2210%22%20y1%3D%22162%22%20x2%3D%22550%22%20y2%3D%22162%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E",
      "ratio": 0.45,
-     "breite": 78,
+     "breite": 62,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Oben liegt die dünne Deckleiste, unten die dicke Unterleiste. Die Nägel sind eingeschlagen.",
+     "unter": "Oben die dünne Deckleiste, unten die dicke Unterleiste.",
      "typ": "bild"
     },
     {
@@ -586,15 +586,15 @@
    "name": "Mein Untersetzer",
    "s": {
     "titel": "Mein Untersetzer",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20800%20450%22%20width%3D%22800%22%20height%3D%22450%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%2260%22%20y%3D%2230%22%20width%3D%22360%22%20height%3D%2260%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2260%22%20y%3D%22130%22%20width%3D%22360%22%20height%3D%2260%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2260%22%20y%3D%22230%22%20width%3D%22360%22%20height%3D%2260%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2260%22%20y%3D%22330%22%20width%3D%22360%22%20height%3D%2260%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2260%22%20y%3D%2230%22%20width%3D%2296%22%20height%3D%22360%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2210%207%22/%3E%3Crect%20x%3D%22324%22%20y%3D%2230%22%20width%3D%2296%22%20height%3D%22360%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%2210%207%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2260%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%2260%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22160%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22360%22%20cy%3D%22160%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%22260%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22260%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22360%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Ccircle%20cx%3D%22360%22%20cy%3D%22360%22%20r%3D%226%22%20fill%3D%22%231e2633%22/%3E%3Cline%20x1%3D%2260%22%20y1%3D%22410%22%20x2%3D%22420%22%20y2%3D%22410%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2260%22%20y1%3D%22400%22%20x2%3D%2260%22%20y2%3D%22420%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22420%22%20y1%3D%22400%22%20x2%3D%22420%22%20y2%3D%22420%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22240%22%20y%3D%22444%22%20text-anchor%3D%22middle%22%20font-size%3D%2230%22%20fill%3D%22%231e2633%22%3E18%20cm%3C/text%3E%3Cline%20x1%3D%22440%22%20y1%3D%2230%22%20x2%3D%22440%22%20y2%3D%2290%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22430%22%20y1%3D%2230%22%20x2%3D%22450%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22430%22%20y1%3D%2290%22%20x2%3D%22450%22%20y2%3D%2290%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22456%22%20y%3D%2268%22%20text-anchor%3D%22start%22%20font-size%3D%2230%22%20fill%3D%22%231e2633%22%3E3%20cm%3C/text%3E%3Cline%20x1%3D%22440%22%20y1%3D%2290%22%20x2%3D%22440%22%20y2%3D%22130%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22430%22%20y1%3D%22130%22%20x2%3D%22450%22%20y2%3D%22130%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22456%22%20y%3D%22118%22%20text-anchor%3D%22start%22%20font-size%3D%2230%22%20fill%3D%22%231e2633%22%3E2%20cm%3C/text%3E%3Ctext%20x%3D%22540%22%20y%3D%2260%22%20text-anchor%3D%22start%22%20font-size%3D%2230%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ESkizze%20von%20oben%3C/text%3E%3Crect%20x%3D%22540%22%20y%3D%22100%22%20width%3D%2260%22%20height%3D%2230%22%20rx%3D%220%22%20fill%3D%22%23f3cf98%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22616%22%20y%3D%22125%22%20text-anchor%3D%22start%22%20font-size%3D%2228%22%20fill%3D%22%231e2633%22%3EDeckleiste%3C/text%3E%3Crect%20x%3D%22540%22%20y%3D%22160%22%20width%3D%2260%22%20height%3D%2230%22%20rx%3D%220%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22616%22%20y%3D%22185%22%20text-anchor%3D%22start%22%20font-size%3D%2228%22%20fill%3D%22%231e2633%22%3EUnterleiste%3C/text%3E%3Ctext%20x%3D%22616%22%20y%3D%22218%22%20text-anchor%3D%22start%22%20font-size%3D%2228%22%20fill%3D%22%231e2633%22%3E%28darunter%29%3C/text%3E%3Ccircle%20cx%3D%22570%22%20cy%3D%22262%22%20r%3D%228%22%20fill%3D%22%231e2633%22/%3E%3Ctext%20x%3D%22616%22%20y%3D%22272%22%20text-anchor%3D%22start%22%20font-size%3D%2228%22%20fill%3D%22%231e2633%22%3ENagel%3C/text%3E%3C/svg%3E",
      "ratio": 0.5625,
-     "breite": 58,
+     "breite": 45,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -626,12 +626,14 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 6,
+     "zh": 10,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9,
+     "anw": "Trage die Anzahl ein."
     },
     {
      "zellen": [
@@ -664,12 +666,14 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 6,
+     "zh": 7,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9,
+     "anw": "Prüfe und kreuze an."
     },
     {
      "anw": "Schreibe einen Tipp für das nächste Nageln.",
@@ -686,11 +690,6 @@
      "z": 1,
      "lin": "",
      "typ": "aufgabe"
-    },
-    {
-     "text": "So sicher kann ich jetzt nageln:",
-     "art": "sterne",
-     "typ": "selbst"
     }
    ]
   }

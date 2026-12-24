@@ -472,8 +472,8 @@
    "name": "Zauberforschung",
    "s": {
     "titel": "Der Plättchen-Zaubertrick",
-    "groesse": 14,
-    "lin": "5",
+    "groesse": 13,
+    "lin": "4",
     "klasse": "4"
    },
    "bs": [
@@ -538,7 +538,8 @@
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 8
     },
     {
      "anw": "Warum sind es bei H nach Z immer 90?",

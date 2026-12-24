@@ -607,7 +607,7 @@
    "name": "Die Pflanzengürtel am See",
    "s": {
     "titel": "Die Pflanzengürtel am See",
-    "groesse": 12.5,
+    "groesse": 13,
     "lin": "4",
     "klasse": "4"
    },
@@ -626,8 +626,7 @@
       "tpw-weisse-seerose",
       "tpw-schilfrohr",
       "tpw-armleuchteralge",
-      "tpw-quirlblaettriges-tausendblatt",
-      "tpw-gewoehnliche-seekanne"
+      "tpw-quirlblaettriges-tausendblatt"
      ],
      "fest": false,
      "zeige": "beides",
@@ -668,7 +667,7 @@
      "typ": "aufgabe"
     },
     {
-     "z": 5,
+     "z": 4,
      "lin": "0",
      "modus": "leer",
      "text": "",

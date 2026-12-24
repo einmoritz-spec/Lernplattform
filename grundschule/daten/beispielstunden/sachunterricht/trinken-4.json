@@ -699,11 +699,11 @@
      "typ": "umbruch"
     },
     {
-     "anw": "Du trinkst ein Glas mit 200 ml. Wie viel Fruchtsaft steckt bei jeder Packung darin?",
-     "loesung": "A 200 ml, B 100 ml, C 12 ml, D 0 ml.",
-     "niveau": 3,
-     "z": 5,
-     "lin": "",
+     "anw": "Du mischst 1 Teil Saft aus Packung A mit 3 Teilen Wasser. Wie viel Saft ist in einem Glas mit 200 ml?",
+     "loesung": "50 ml Saft und 150 ml Wasser.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -715,18 +715,18 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Du mischst 1 Teil Saft aus Packung A mit 3 Teilen Wasser. Wie viel Saft ist in einem Glas mit 200 ml?",
-     "loesung": "50 ml Saft und 150 ml Wasser.",
-     "niveau": 2,
+     "anw": "Du trinkst ein Glas mit 200 ml. Wie viel Fruchtsaft steckt bei jeder Packung darin?",
+     "loesung": "A 200 ml, B 100 ml, C 12 ml, D 0 ml.",
+     "niveau": 3,
      "z": 4,
-     "lin": "",
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Schreibe auf, woran du beim nächsten Einkauf den Fruchtanteil prüfst.",
      "loesung": "Ich lese auf der Rückseite den Namen des Getränks und den Fruchtgehalt.",
      "niveau": 1,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

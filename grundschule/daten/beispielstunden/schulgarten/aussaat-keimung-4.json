@@ -627,10 +627,11 @@
      "linien": "alle",
      "farbe": "gruen",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 11
     },
     {
-     "titel": "So rechnest du",
+     "titel": "Fülle die leeren Spalten aus",
      "text": "Wochen = Tage : 7. Späteste Aussaatwoche = 18 − Wochen. Tomate und Kürbis vertragen keinen Frost. Sie dürfen erst ab dem 15. Mai nach draußen (Woche 11).",
      "stil": "tipp",
      "align": "links",
@@ -698,7 +699,8 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "gruen",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Sucht die Angaben auf eurer Samentüte und tragt sie ein."
     },
     {
      "anw": "Diese drei Gemüse soll unsere Klasse säen, weil …",
@@ -745,7 +747,8 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "gruen",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Schreibt auf, wann ihr sät und wer es macht."
     }
    ]
   }

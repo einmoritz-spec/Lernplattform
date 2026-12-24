@@ -543,12 +543,12 @@
    "s": {
     "titel": "Stoffkartei der Stoffdetektive",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
-     "text": "**Lupe:** Zeichne, was du siehst.  **Ziehen:** Schreibe kaum oder stark.  **Rand:** Was löst sich?  **Bauart:** Gewebe, Gestrick oder Verbundstoff.",
+     "text": "**Lupe:** Zeichne, was du siehst.\n**Ziehen:** Schreibe kaum oder stark.\n**Rand:** Was löst sich?\n**Bauart:** Gewebe, Gestrick oder Verbundstoff.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -600,27 +600,29 @@
      "zl": 5,
      "sp": 6,
      "kopf": true,
-     "zh": 21,
+     "zh": 18,
      "align": "links",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "spB": "38, 24, 34, 20, 27, 37",
+     "kh": 9
     },
     {
      "anw": "Kreise ein: **Turnhose** oder **Einkaufsbeutel**. Welche Bauart nimmst du? Begründe mit einem Test.",
      "loesung": "Zum Beispiel: Für die Turnhose nehme ich Gestrick, weil es sich beim Ziehen stark dehnt. Für den Beutel nehme ich Gewebe, weil es sich kaum dehnt.",
      "niveau": 0,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
     {
      "anw": "Für schnelle Detektive: Ziehe das Geschirrtuch längs, quer und schräg. Wo gibt es am meisten nach?",
-     "loesung": "Schräg gibt das Gewebe am meisten nach (am eigenen Stoff prüfen).",
+     "loesung": "Schräg gibt das Gewebe am meisten nach.",
      "niveau": 3,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }

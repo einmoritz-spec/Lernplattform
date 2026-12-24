@@ -650,13 +650,14 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 27,
+     "zh": 34,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 9
     },
     {
      "anw": "Wie viele Punkte hat euer Ort zusammen? Begründe.",

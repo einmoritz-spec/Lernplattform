@@ -542,7 +542,7 @@
      "anw": "Testpaar: Bei welchem Schritt habt ihr gezögert oder falsch gefaltet? Schreibt die Nummer und warum.",
      "loesung": "Zum Beispiel: Schritt 2, weil man nicht sieht, ob die Ecke nach vorn oder nach hinten kommt.",
      "niveau": 0,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -580,7 +580,7 @@
      "anw": "Testpaar: Bei welchem Schritt habt ihr gezögert oder falsch gefaltet? Schreibt die Nummer und warum.",
      "loesung": "Zum Beispiel: Schritt 4, weil zwei Lagen da sind und der Pfeil nicht zeigt, welche gemeint ist.",
      "niveau": 0,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

@@ -618,7 +618,8 @@
      "linien": "alle",
      "farbe": "gruen",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 11
     },
     {
      "titel": "Mischkultur",
@@ -879,14 +880,16 @@
      "linien": "alle",
      "farbe": "gruen",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "anw": "Plant eure Reihen und rechnet, wie viele Pflanzen passen.",
+     "kh": 11
     },
     {
      "anw": "Wie viele Pflanzen stehen in eurem ganzen Beet? Rechne.",
      "loesung": "Beispiel mit zweimal Kopfsalat: 4 + 2 + 4 = 10 Pflanzen.",
      "niveau": 2,
-     "z": 2,
-     "lin": "",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -901,8 +904,8 @@
      "anw": "Profis: Ihr pflanzt Radieschen. Wie viele passen in eine Reihe? Was bleibt übrig?",
      "loesung": "100 cm : 3 cm = 33 Rest 1. Es passen 33 Radieschen, 1 cm bleibt übrig.",
      "niveau": 3,
-     "z": 2,
-     "lin": "",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]

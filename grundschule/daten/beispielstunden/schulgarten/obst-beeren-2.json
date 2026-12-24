@@ -765,13 +765,6 @@
      "typ": "text"
     },
     {
-     "text": "**Unsere Empfehlung**",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
-    },
-    {
      "zellen": [
       [
        "Baumform",
@@ -794,7 +787,8 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Lest euren Auftrag und den Katalog. Tragt eure Empfehlung ein."
     },
     {
      "anw": "Wir empfehlen das, weil …",

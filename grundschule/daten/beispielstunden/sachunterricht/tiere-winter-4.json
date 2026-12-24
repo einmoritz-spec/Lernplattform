@@ -756,7 +756,7 @@
      "zl": 17,
      "sp": 4,
      "kopf": true,
-     "zh": 10,
+     "zh": 12,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
@@ -775,11 +775,11 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Wie viele Tage wach hält ein Igel mit 200 Punkten aus? Rechne.",
+     "anw": "Dein Igel hat 200 Punkte und spielt 15 Runden. Ein Tag wach kostet 10 Punkte. Wie viele Tage wach schafft er noch? Rechne.",
      "loesung": "200 − 15 × 10 = 50. 50 : 10 = 5 Tage wach.",
      "niveau": 1,
-     "z": 4,
-     "lin": "4",
+     "z": 5,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -791,11 +791,11 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Wie viele Punkte braucht ein Igel am Start, damit er acht Tage wach übersteht?",
+     "anw": "Wie viele Punkte braucht ein Igel am Start für 15 Runden und acht Tage wach? Rechne.",
      "loesung": "150 + 8 × 10 = 230 Punkte",
      "niveau": 3,
-     "z": 3,
-     "lin": "4",
+     "z": 5,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {

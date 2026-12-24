@@ -571,11 +571,27 @@
    "bs": [
     {
      "anw": "Unsere Skizze: Zeichne dein Werkstück und schreibe Material und Zweck dazu.",
-     "loesung": "Freie Skizze mit Beschriftung, zum Beispiel: Stiftebox aus einer Dose für unseren Stifteplatz.",
+     "loesung": "Zum Beispiel: Stiftebox aus einer Dose.",
      "niveau": 0,
-     "z": 5,
-     "lin": "0",
+     "z": 0,
+     "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 46,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "anw": "Wer braucht das Ding? Wofür?",

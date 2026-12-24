@@ -634,7 +634,7 @@
    "s": {
     "titel": "Testbogen: Welcher Löffel?",
     "groesse": 14,
-    "lin": "5",
+    "lin": "4",
     "klasse": "4"
    },
    "bs": [
@@ -713,7 +713,7 @@
      "loesung": "Zum Beispiel: Wir empfehlen den Edelstahllöffel mit 20 Punkten. Uns war wichtig, dass wenig Müll entsteht und der Löffel hält.",
      "niveau": 0,
      "z": 3,
-     "lin": "5",
+     "lin": "4",
      "typ": "aufgabe"
     },
     {
@@ -721,7 +721,7 @@
      "loesung": "Zum Beispiel D und E mit 3, alle anderen mit 1: Holz 21, Edelstahl 15, Kunststoff 13. Sinnvoll, wenn niemand spülen kann und der Rohstoff nachwachsen soll.",
      "niveau": 3,
      "z": 4,
-     "lin": "5",
+     "lin": "4",
      "typ": "aufgabe"
     }
    ]
@@ -792,7 +792,7 @@
      "loesung": "Zum Beispiel: Wir empfehlen den Edelstahllöffel. Uns war wichtig, dass wenig Müll entsteht.",
      "niveau": 0,
      "z": 5,
-     "lin": "5",
+     "lin": "4",
      "typ": "aufgabe"
     }
    ]

@@ -621,7 +621,7 @@
      "anw": "Der Riemen rutscht durch, und du zählst zu wenige Umdrehungen. Was änderst du?",
      "loesung": "Ich spanne den Riemen straffer, zum Beispiel mit einem engeren Gummiring.",
      "niveau": 2,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -650,7 +650,7 @@
      "anw": "Welcher Antrieb passt zum Karussell? Begründe.",
      "loesung": "Der indirekte Antrieb, weil die große Scheibe am Karussell die Drehung langsamer macht.",
      "niveau": 1,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -658,7 +658,7 @@
      "anw": "Welche Scheibe kommt auf den Motor, welche ans Karussell?",
      "loesung": "Die kleine Scheibe kommt auf die Motorwelle, die große ans Karussell.",
      "niveau": 1,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
