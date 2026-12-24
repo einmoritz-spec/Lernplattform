@@ -81,24 +81,28 @@ baustein("lesetext", {
 /* =====================================================================
    Schreibplan – Elfchen, Akrostichon, W-Fragen, Brief, Textlupe
    ===================================================================== */
-const SP_ANW = { elfchen: "Schreibe ein Elfchen.", akrostichon: "Schreibe zu jedem Buchstaben ein Wort oder einen Satz.", wfragen: "Plane deine Geschichte. Schreibe Stichwörter auf.", brief: "Schreibe einen Brief.", haiku: "Schreibe ein Haiku.", rondell: "Schreibe ein Rondell.", cluster: "Sammle deine Ideen in einem Cluster.", textlupe: "Überprüfe deinen Text mit der Textlupe." };
+const SP_ANW = { elfchen: "Schreibe ein Elfchen.", akrostichon: "Schreibe zu jedem Buchstaben ein Wort oder einen Satz.", wfragen: "Plane deine Geschichte. Schreibe Stichwörter auf.", brief: "Schreibe einen Brief.", haiku: "Schreibe ein Haiku.", rondell: "Schreibe ein Rondell.", avenida: "Schreibe eine Avenida.", sinne: "Schreibe ein Sinne-Gedicht.", cluster: "Sammle deine Ideen in einem Cluster.", textlupe: "Überprüfe deinen Text mit der Textlupe." };
 const ELFCHEN = [[1, "ein Wort: eine Farbe oder Eigenschaft"], [2, "zwei Wörter: Wer oder was ist so?"], [3, "drei Wörter: Wo oder wie ist es?"], [4, "vier Wörter: Was denkst oder fühlst du? (Ich …)"], [1, "ein Wort: ein Schlusswort"]];
+/* Avenida: drei Nomen, verbunden durch „und“; am Schluss kommt etwas Neues dazu (Bauplan nach Gomringers „avenidas“). Zahl = Nomen 1–3, 4 = Schluss */
+const AVENIDA = [[1], [1, 2], [2], [2, 3], [1], [1, 3], [1, 2, 3], [0, 4]];
+const SINNE = ["Ich sehe", "Ich höre", "Ich rieche", "Ich schmecke", "Ich fühle"];
 const WFRAGEN = [["Wer?", "Wer kommt in der Geschichte vor?"], ["Wo?", "Wo spielt die Geschichte?"], ["Wann?", "Wann passiert es?"], ["Was passiert?", "Was ist das Problem oder das Abenteuer?"], ["Wie endet es?", "Wie geht die Geschichte aus?"]];
 const LUPE = [["ueberschrift", "Mein Text hat eine passende Überschrift."], ["anfaenge", "Ich habe verschiedene Satzanfänge benutzt."], ["reihenfolge", "Die Reihenfolge stimmt: Anfang, Mitte, Schluss."], ["woerter", "Ich habe treffende Wörter benutzt (Verben, Adjektive)."], ["zeichen", "Am Satzende steht ein Satzzeichen."], ["gross", "Nomen und Satzanfänge schreibe ich groß."], ["gelesen", "Ich habe meinen Text noch einmal laut gelesen."]];
 baustein("schreibplan", {
-  name: "Schreibplan", kat: "deutsch", such: "schreiben elfchen akrostichon w-fragen brief textlupe überarbeiten planen geschichte",
+  name: "Schreibplan", kat: "deutsch", such: "schreiben elfchen akrostichon haiku rondell avenida sinne gedicht w-fragen brief textlupe überarbeiten planen geschichte",
   ic: "M4 20h4L19 9l-4-4L4 16zM13 7l4 4",
   neu: () => ({ anw: SP_ANW.elfchen, art: "elfchen", thema: "", wort: "HERBST", zeilen: 8, hilfen: true, lupe: LUPE.map(l => l[0]), wortspeicher: "" }),
   anw: SP_ANW.elfchen,
-  f: [{ t: "wahl", k: "art", l: "Art", o: [["elfchen", "Elfchen"], ["akrostichon", "Akrostichon"], ["wfragen", "W-Fragen-Plan"], ["brief", "Brief"], ["haiku", "Haiku"], ["rondell", "Rondell"], ["cluster", "Cluster / Reizwörter"], ["textlupe", "Textlupe"]], gen: true },
+  f: [{ t: "wahl", k: "art", l: "Art", o: [["elfchen", "Elfchen"], ["akrostichon", "Akrostichon"], ["wfragen", "W-Fragen-Plan"], ["brief", "Brief"], ["haiku", "Haiku"], ["rondell", "Rondell"], ["avenida", "Avenida"], ["sinne", "Sinne-Gedicht"], ["cluster", "Cluster / Reizwörter"], ["textlupe", "Textlupe"]], gen: true },
     { t: "text", k: "kehr", l: "Kehrzeile (Zeile 1, 4 und 7)", wenn: d => d.art === "rondell" },
     { t: "text", k: "mitte", l: "Mitte (mehrere mit Komma; [Wort] = Schüler tragen ein)", wenn: d => d.art === "cluster" },
     { t: "lang", k: "aeste", l: "Vorgegebene Ideen (je Zeile eine)", zeilen: 3, wenn: d => d.art === "cluster" },
     { t: "zahl", k: "blasen", l: "Ideenblasen je Mitte", min: 3, max: 10, wenn: d => d.art === "cluster" },
-    { t: "lang", k: "beispiel", l: "Beispiel für die Lösung (Überschrift, dann je Zeile eine)", zeilen: 4, wenn: d => d.art === "rondell" || d.art === "haiku" },
-    { t: "text", k: "thema", l: "Thema (frei lassen = selbst wählen)", wenn: d => d.art === "elfchen" || d.art === "wfragen" || d.art === "haiku" || d.art === "rondell" },
+    { t: "lang", k: "beispiel", l: "Beispiel für die Lösung (Überschrift, dann je Zeile eine)", zeilen: 4, wenn: d => ["rondell", "haiku", "sinne"].includes(d.art) },
+    { t: "text", k: "avWoerter", l: "Beispiel für die Lösung (drei Nomen und ein Schluss, mit Komma)", wenn: d => d.art === "avenida" },
+    { t: "text", k: "thema", l: "Thema (frei lassen = selbst wählen)", wenn: d => d.art === "elfchen" || d.art === "wfragen" || ["haiku", "rondell", "avenida", "sinne"].includes(d.art) },
     { t: "text", k: "wort", l: "Wort", wenn: d => d.art === "akrostichon" },
-    { t: "an", k: "hilfen", l: "Hilfen anzeigen", wenn: d => d.art === "elfchen" || d.art === "wfragen" },
+    { t: "an", k: "hilfen", l: "Hilfen anzeigen", wenn: d => d.art === "elfchen" || d.art === "wfragen" || d.art === "avenida" },
     { t: "text", k: "wortspeicher", l: "Wortspeicher (Wörter mit Komma)", wenn: d => d.art === "wfragen" || d.art === "brief" || d.art === "elfchen" },
     { t: "katwahl", k: "wfSpeicher", l: "Wortspeicher: Wortfeld", get o() { return [["Kein Wortfeld", [["", "ohne Wortfeld"]]], ...(AB.wfGruppen?.() || [])]; }, wenn: d => (d.art === "wfragen" || d.art === "brief" || d.art === "elfchen") && !!AB.wfGruppen },
     { t: "eigen", k: "lupe", l: "Prüfpunkte", wenn: d => d.art === "textlupe", html: d => `<div class="ab-seg mehr raster" style="--sp:1" data-mehrliste="lupe">${LUPE.map(([v, n]) => `<button data-v="${v}" class="${(d.lupe || []).includes(v) ? "an" : ""}">${n}</button>`).join("")}</div>` },
@@ -173,6 +177,34 @@ baustein("schreibplan", {
         else if (L && bsp[i + 1]) inhalt = AB.loesAufLinien(bsp[i + 1], Lz, art, { ...c, w: c.w - lw });
         svg += g(y, Lz.svg + inhalt, lw); y += Lz.h + 1.5; br.push(y - 1);
       }
+      return { h: y, svg, br };
+    }
+    if (d.art === "avenida") {
+      thema("Thema:", d.thema);
+      const W = String(d.avWoerter || "").split(",").map((s, i) => i === 3 ? s.trim().replace(/^und\s+/i, "") : s.trim()), hilfe = d.hilfen !== false, uw = txtBreite("und", o) + 6, lw = 18, w = c.w - lw, feld = (w - 2 * uw) / 3;
+      AVENIDA.forEach((teile, i) => {
+        const Lz = lineatur(art, feld, 1), grund = Lz.grund?.[0] ?? Lz.h * .7; let x0 = lw;
+        svg += txt(0, y + grund, `${i + 1}. Zeile`, { ...o, size: c.size * .8, farbe: FARBE.grau });
+        teile.forEach((n, k) => {
+          if (k) { svg += txt(x0 + uw / 2, y + grund, "und", { ...o, anchor: "mitte" }); x0 += uw; }
+          if (!n) return;
+          const L4 = n === 4 ? lineatur(art, w - uw, 1) : Lz, b = n === 4 ? w - uw : feld;
+          svg += g(y, L4.svg + (c.loes && W[n - 1] ? AB.loesAufLinien(W[n - 1], L4, art, { ...c, w: b }) : ""), x0);
+          if (hilfe) svg += txt(x0, y + Lz.h + 2.6, n === 4 ? "etwas Neues zum Schluss" : `${n}. Nomen`, klein);
+          x0 += b;
+        });
+        y += Lz.h + (hilfe ? 5 : 1.5); br.push(y - 1);
+      });
+      return { h: y, svg, br };
+    }
+    if (d.art === "sinne") {
+      const bsp = String(d.beispiel || "").split("\n").map(z => z.trim()), lw = Math.max(...SINNE.map(t => txtBreite(t, o))) + 3;
+      thema("Überschrift:", d.thema || (c.loes ? bsp[0] : ""));
+      SINNE.forEach((t, i) => {
+        const Lz = lineatur(art, c.w - lw, 1);
+        svg += txt(0, y + (Lz.grund?.[0] ?? Lz.h * .7), t, o) + g(y, Lz.svg + (c.loes && bsp[i + 1] ? AB.loesAufLinien(bsp[i + 1], Lz, art, { ...c, w: c.w - lw }) : ""), lw);
+        y += Lz.h + 1.5; br.push(y - 1);
+      });
       return { h: y, svg, br };
     }
     if (d.art === "cluster") {

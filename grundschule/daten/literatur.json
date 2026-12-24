@@ -49413,5 +49413,26 @@
     },
     "web": true,
     "leser": true
+  },
+  {
+    "id": "reber23",
+    "kurz": "Reber: Lese-Rechtschreibstörungen",
+    "titel": "Prävention von Lese- und Rechtschreibstörungen im Unterricht. Systematischer Schriftspracherwerb von Anfang an",
+    "autoren": "Reber, K.",
+    "verlag": "Ernst Reinhardt Verlag",
+    "jahr": "2023",
+    "isbn": "978-3-497-03164-1",
+    "fach": "deutsch",
+    "seiten": 168,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "",
+    "apa": {
+      "autoren": [
+        "Reber, K."
+      ],
+      "verlag": "Ernst Reinhardt Verlag",
+      "auflage": "3., überarb. Aufl."
+    }
   }
 ]

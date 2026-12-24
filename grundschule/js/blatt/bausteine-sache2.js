@@ -601,15 +601,17 @@ const WSYM = {
 };
 const WNAME = { sonne: "sonnig", wolke: "bewölkt", regen: "Regen", schnee: "Schnee", wind: "windig" };
 const BEOB = {
-  wetter: { name: "Wetter", rows: 7, hoehe: 11 }, pflanze: { name: "Pflanze (Wachstum)", rows: 6, hoehe: 22 }, frei: { name: "Eigene Spalten", rows: 7, hoehe: 10 },
+  wetter: { name: "Wetter", rows: 7, hoehe: 11 }, pflanze: { name: "Pflanze (Wachstum)", rows: 6, hoehe: 22 }, muell: { name: "Mülltagebuch", rows: 7, hoehe: 15 }, frei: { name: "Eigene Spalten", rows: 7, hoehe: 10 },
 };
+const BEOB_ANW = { wetter: "Beobachte und trage ein.", muell: "Mache für jedes Teil, das du wegwirfst, einen Strich." };
 baustein("beobachtung", {
-  name: "Beobachtungsbogen", kat: "sache", such: "beobachtung wetter tabelle tagebuch pflanze wachstum messen tage woche protokoll",
+  name: "Beobachtungsbogen", kat: "sache", such: "beobachtung wetter müll mülltagebuch tabelle tagebuch pflanze wachstum messen tage woche protokoll",
   ic: "M4 5h16v14H4zM4 10h16M9.5 5v14M15 5v14",
+  gen(d) { if (!d.anw || Object.values(BEOB_ANW).includes(d.anw)) d.anw = BEOB_ANW[d.art] || BEOB_ANW.wetter; },
   neu: () => ({ anw: "Beobachte und trage ein.", art: "wetter", n: 7, tage: "wochentage", eigenSp: "Datum, Beobachtung, Bemerkung" }),
-  f: [{ t: "wahl", k: "art", l: "Beobachtung", o: Object.entries(BEOB).map(([k, v]) => [k, v.name]) },
+  f: [{ t: "wahl", k: "art", l: "Beobachtung", o: Object.entries(BEOB).map(([k, v]) => [k, v.name]), gen: true },
     { t: "text", k: "eigenSp", l: "Spalten (mit Komma)", wenn: d => d.art === "frei" },
-    { t: "wahl", k: "tage", l: "Tage", o: [["wochentage", "Wochentage vorgeben"], ["frei", "Datum selbst eintragen"]], wenn: d => d.art === "wetter" },
+    { t: "wahl", k: "tage", l: "Tage", o: [["wochentage", "Wochentage vorgeben"], ["frei", "Datum selbst eintragen"]], wenn: d => d.art === "wetter" || d.art === "muell" },
     { t: "zahl", k: "n", l: "Anzahl Zeilen", min: 2, max: 21 }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.art === "pflanze" }],
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, n = Math.max(2, d.n || 7), art = d.art || "wetter", zh = BEOB[art]?.hoehe || 10;
@@ -617,13 +619,14 @@ baustein("beobachtung", {
     let cols; // [Name, Breite, Art]
     if (art === "wetter") { const sw = Math.max(9, Math.min(13, c.w * .075)), tg = Math.max(18, Math.min(26, c.w * .15)), tp = Math.max(18, Math.min(24, c.w * .14)); cols = [["Tag", tg, "tag"], ...Object.keys(WSYM).map(k => [k, sw, "sym"]), ["Temperatur in °C", tp, "frei"], ["Bemerkung", c.w - tg - 5 * sw - tp, "frei"]]; }
     else if (art === "pflanze") { const dw = Math.min(26, c.w * .18), hw = Math.min(24, c.w * .16), zw = Math.min(46, c.w * .3); cols = [["Datum", dw, "frei"], ["Höhe in cm", hw, "frei"], ["Zeichnung", zw, "frei"], ["Das sehe ich", c.w - dw - hw - zw, "frei"]]; }
+    else if (art === "muell") { const tg = Math.max(12, Math.min(26, c.w * .13)), mw = (c.w - tg) / 5; cols = [["Tag", tg, "tag"], ...["Gelbe Tonne", "Papier", "Glas", "Biotonne", "Restmüll"].map(t => [t, mw, "frei"])]; }
     else { const sp = String(d.eigenSp || "").split(",").map(s => s.trim()).filter(Boolean); const k = Math.max(2, sp.length); cols = (sp.length ? sp : ["Datum", "Beobachtung"]).map((s, i) => [s, (c.w) / k, "frei"]); }
     const kh = art === "wetter" ? 13 : 10; let x = 0;
     const xs = cols.map(cc => { const a = x; x += cc[1]; return a; });
     cols.forEach(([nm, w, ar], i) => {
       svg += S.rect(xs[i], 0, w, kh, kopfS);
       if (ar === "sym") svg += WSYM[nm](xs[i] + w / 2, kh / 2, Math.min(w * .95, 9), FARBE.tinte) ;
-      else { const z = umbrechen(nm, w - 2, os); z.forEach((t, j) => svg += txt(xs[i] + w / 2, kh / 2 + K(c) * .33 - (z.length - 1) * K(c) * .45 + j * K(c) * .9, t, os)); }
+      else { const z = umbrechen(nm, w - 2, os), ks = { ...os, size: Math.min(os.size, ...z.map(t => (w - 1.6) / txtBreite(t, { ...os, size: 1 }))) }; z.forEach((t, j) => svg += txt(xs[i] + w / 2, kh / 2 + K(c) * .33 - (z.length - 1) * K(c) * .45 + j * K(c) * .9, t, ks)); }
     });
     y = kh; const WT = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
     for (let r = 0; r < n; r++) {

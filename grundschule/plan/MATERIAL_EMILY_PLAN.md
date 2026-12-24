@@ -350,3 +350,13 @@ Jahreszahlen „o. J.“ beim Anlegen am Impressum bzw. an den PDF-Metadaten pr�
 | 77 Unterrichtseinstiege (4 Scans) | Stundeneinstiege, Spiele, kooperative Formen | abgeschnittene Ideen, Szenisches Lernen (unbelegte Wirkversprechen) |
 | forscher Herbst 2023 | – | KI eingesetzt |
 | Mit KI die Umwelt entdecken | – | KI-Bilder, Sachfehler |
+
+## 11. Nachlese (24.12.2026): Ideen aus „Material Emily“ und „Material sortiert“
+
+Vorgabe von Moritz: nur wirklich Gutes. Übernommen sind Ideen, neu gebaut, keine Seiten oder Bilder.
+
+**Eingebaut:** Kettenspiel „Ich habe, wer hat?“, Lese-Logical, Futoshiki, Rechen- und Lesespaziergang, Tagbogen der Sonne, Mülltagebuch (Beobachtungsbogen), Avenida und Sinne-Gedicht (Schreibplan), Klassenleben „Klassenämter an der Wand“ und „Gemeinsam in den Tag“, Sachinfo „Wenn Lesen und Schreiben schwerfallen“ (Reber 2023).
+
+**Bewusst nicht:** Cinquain (gleiche Übung wie Elfchen und Haiku), Helferkinder-Schilder (nur Deko), „Ein Kind leitet den Morgenkreis“ (keine Quelle), Bilder sortieren nach Beschreibung (ähnlich wie „Rücken an Rücken“), Experimentekartei (Bild-PDF, 112 MB, nicht gelesen).
+
+**Fachtexte, bewusst nicht:** Mesch 2021 (Klasse 7–8, Treppentexte sind schon drin), Bangel 2022 (Klasse 5), Spiegel 2014 und Rasch 2007 (Scans ohne lesbaren Text, nicht gelesen), Künzli/Bertschy 2008 (allgemein, für die ganze Schulzeit), Schockemöhle/Stein 2015 (nachhaltige Ernährung ist schon belegt drin), Lipowsky/Hess 2019 (gute Unterrichtstheorie, gehört ins Referendariat).
