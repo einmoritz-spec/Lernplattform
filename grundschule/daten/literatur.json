@@ -50318,5 +50318,1175 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "dwdsbib",
+    "kurz": "DWDS: Bibliothek",
+    "titel": "Bibliothek",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Bibliothek",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.dwds.de/wb/Bibliothek",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbwendl",
+    "kurz": "Wendland 2019: öffentliche Bibliothek",
+    "titel": "Sozialer Lernort: die öffentliche Bibliothek",
+    "autoren": "Wendland, M.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2019",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/lernen/digitale-bildung/werkstatt/283868/sozialer-lernort-die-oeffentliche-bibliothek/",
+    "apa": {
+      "verlag": "Bundeszentrale für politische Bildung",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.bpb.de/lernen/digitale-bildung/werkstatt/283868/sozialer-lernort-die-oeffentliche-bibliothek/",
+      "autoren": [
+        "Wendland, M."
+      ]
+    },
+    "web": true
+  },
+  {
+    "id": "bpbreinw",
+    "kurz": "Reinwand 2012: Literaturvermittlung",
+    "titel": "Literaturvermittlung als kulturelle Bildung",
+    "autoren": "Reinwand, V.-I.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/lernen/kulturelle-bildung/137304/literaturvermittlung-als-kulturelle-bildung/",
+    "apa": {
+      "verlag": "Bundeszentrale für politische Bildung",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.bpb.de/lernen/kulturelle-bildung/137304/literaturvermittlung-als-kulturelle-bildung/",
+      "autoren": [
+        "Reinwand, V.-I."
+      ]
+    },
+    "web": true
+  },
+  {
+    "id": "bpbdugu",
+    "kurz": "Duguid 2011: Die Suche vor grep",
+    "titel": "Die Suche vor grep",
+    "autoren": "Duguid, P.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2011",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/themen/digitalisierung/politik-des-suchens/75876/die-suche-vor-grep/?p=all",
+    "apa": {
+      "verlag": "Bundeszentrale für politische Bildung",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.bpb.de/themen/digitalisierung/politik-des-suchens/75876/die-suche-vor-grep/?p=all",
+      "autoren": [
+        "Duguid, P."
+      ]
+    },
+    "web": true
+  },
+  {
+    "id": "bpbdaten",
+    "kurz": "Rahlf (Hrsg.) 2022: Deutschland in Daten",
+    "titel": "Deutschland in Daten. Zeitreihen zur Historischen Statistik (2. Aufl.), Kap. 11",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 300,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "https://www.bpb.de/system/files/dokument_pdf/deutschland_in_daten_online_komplett.pdf",
+    "apa": {
+      "verlag": "Bundeszentrale für politische Bildung",
+      "zusatz": "Hrsg. von Thomas Rahlf; abgerufen am 24.12.2026",
+      "url": "https://www.bpb.de/system/files/dokument_pdf/deutschland_in_daten_online_komplett.pdf",
+      "org": "Bundeszentrale für politische Bildung"
+    },
+    "web": true
+  },
+  {
+    "id": "dbvoeb",
+    "kurz": "dbv: Öffentliche Bibliotheken 2030",
+    "titel": "Öffentliche Bibliotheken 2030",
+    "autoren": "",
+    "verlag": "Deutscher Bibliotheksverband e. V.",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 14,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bibliotheksverband.de/sites/default/files/2026-05/O%CC%88ffentliche%20Bibliotheken%202030_final.pdf",
+    "apa": {
+      "verlag": "Deutscher Bibliotheksverband e. V.",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.bibliotheksverband.de/sites/default/files/2026-05/O%CC%88ffentliche%20Bibliotheken%202030_final.pdf",
+      "org": "Deutscher Bibliotheksverband",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "ubpgloss",
+    "kurz": "UB Passau: Bibliotheksglossar",
+    "titel": "Bibliotheksglossar",
+    "autoren": "",
+    "verlag": "Universität Passau",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.ub.uni-passau.de/fileadmin/dokumente/einrichtungen/universitaetsbibliothek/oeffentlich/information/services/Bibliotheksglossar.pdf",
+    "apa": {
+      "verlag": "Universität Passau",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.ub.uni-passau.de/fileadmin/dokumente/einrichtungen/universitaetsbibliothek/oeffentlich/information/services/Bibliotheksglossar.pdf",
+      "org": "Universitätsbibliothek Passau",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwdsfrei",
+    "kurz": "DWDS: Freihandbibliothek",
+    "titel": "Freihandbibliothek",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Freihandbibliothek",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.dwds.de/wb/Freihandbibliothek"
+    },
+    "web": true
+  },
+  {
+    "id": "dwdsblok",
+    "kurz": "DWDS: Schreibblockade",
+    "titel": "Schreibblockade",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Schreibblockade",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.dwds.de/wb/Schreibblockade",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "fupuesch",
+    "kurz": "Püschel: Ängste und Blockaden beim Schreiben",
+    "titel": "Ängste und Blockaden beim Schreiben wissenschaftlicher Arbeiten",
+    "autoren": "Püschel, E.",
+    "verlag": "Freie Universität Berlin, Studienberatung und Psychologische Beratung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.fu-berlin.de/sites/studienberatung/psychologische_beratung/Texte/ressourcen_Textdokumente/Aengste-und-Blockaden.pdf",
+    "apa": {
+      "verlag": "Freie Universität Berlin, Studienberatung und Psychologische Beratung",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.fu-berlin.de/sites/studienberatung/psychologische_beratung/Texte/ressourcen_Textdokumente/Aengste-und-Blockaden.pdf",
+      "autoren": [
+        "Püschel, E."
+      ],
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "tudfree",
+    "kurz": "TU Dresden: Freewriting",
+    "titel": "Freewriting (aus: Starthilfe Schreiben)",
+    "autoren": "",
+    "verlag": "Technische Universität Dresden",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 31,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.uni-goettingen.de/de/document/download/6d6db2752e4411e0c683aacecc345fc3.pdf/Handout%20Freewriting.pdf",
+    "apa": {
+      "verlag": "Technische Universität Dresden",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.uni-goettingen.de/de/document/download/6d6db2752e4411e0c683aacecc345fc3.pdf/Handout%20Freewriting.pdf",
+      "org": "Schreibzentrum der TU Dresden"
+    },
+    "web": true
+  },
+  {
+    "id": "splgleich",
+    "kurz": "Lexikon der Mathematik: Gleichung",
+    "titel": "Gleichung",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/mathematik/gleichung/3514",
+    "apa": {
+      "org": "Lexikon der Mathematik",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "ohneJahr": true,
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 24.12.2026",
+      "url": "https://www.spektrum.de/lexikon/mathematik/gleichung/3514"
+    },
+    "web": true
+  },
+  {
+    "id": "maaequiv",
+    "kurz": "Krause & Hamann 2020: Äquivalenzrelationen",
+    "titel": "Äquivalenzrelationen. Formale Grundlagen der Informatik, Herbstsemester 2020",
+    "autoren": "Krause, M. & Hamann, M.",
+    "verlag": "Universität Mannheim",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.wim.uni-mannheim.de/media/Lehrstuehle/wim/ths/TEACHING/2020.hws/cs301.formale_grundlagen_der_informatik/06_aequivalenzrelationen.pdf",
+    "apa": {
+      "autoren": [
+        "Krause, M.",
+        "Hamann, M."
+      ],
+      "verlag": "Universität Mannheim, Lehrstuhl für Theoretische Informatik",
+      "zusatz": "Vorlesungsfolien; abgerufen am 24.12.2026",
+      "url": "https://www.wim.uni-mannheim.de/media/Lehrstuehle/wim/ths/TEACHING/2020.hws/cs301.formale_grundlagen_der_informatik/06_aequivalenzrelationen.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "mtrecorde",
+    "kurz": "MacTutor: Robert Recorde",
+    "titel": "Robert Recorde",
+    "autoren": "O'Connor, J. J. & Robertson, E. F.",
+    "verlag": "University of St Andrews, MacTutor History of Mathematics",
+    "jahr": "2002",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://mathshistory.st-andrews.ac.uk/Biographies/Recorde/",
+    "apa": {
+      "autoren": [
+        "O'Connor, J. J.",
+        "Robertson, E. F."
+      ],
+      "verlag": "University of St Andrews, MacTutor History of Mathematics",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Recorde/"
+    },
+    "web": true
+  },
+  {
+    "id": "splungl",
+    "kurz": "Lexikon der Mathematik: Ungleichung",
+    "titel": "Ungleichung",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/mathematik/ungleichung/10554",
+    "apa": {
+      "org": "Lexikon der Mathematik",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.spektrum.de/lexikon/mathematik/ungleichung/10554"
+    },
+    "web": true
+  },
+  {
+    "id": "mhzehner",
+    "kurz": "Mahiko: Zehnereinsdurcheins (Grundlagen)",
+    "titel": "ZR 1000 – Zehnereinmaleins, Zehnereinsdurcheins – Grundlagen",
+    "autoren": "",
+    "verlag": "DZLM, Mahiko",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://mahiko.dzlm.de/zahlraum-bis-1000-ueberblick/zehnereinmaleins-zehnereinsdurcheins/grundlagen",
+    "apa": {
+      "org": "Mahiko",
+      "verlag": "Deutsches Zentrum für Lehrkräftebildung Mathematik",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://mahiko.dzlm.de/zahlraum-bis-1000-ueberblick/zehnereinmaleins-zehnereinsdurcheins/grundlagen"
+    },
+    "web": true
+  },
+  {
+    "id": "pklangfr",
+    "kurz": "Götze, Selter & Holzäpfel 2025: Langfristige Lernprozesse",
+    "titel": "Langfristige Lernprozesse im Blick. Hintergrundinformationen und Beispiele zum Prinzip der Durchgängigkeit",
+    "autoren": "Götze, D., Selter, C. & Holzäpfel, L.",
+    "verlag": "Projekt QuaMath und PIKAS",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 28,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/FOM/Handreichungen/handreichung_langfristige_lernprozesse.pdf",
+    "apa": {
+      "autoren": [
+        "Götze, D.",
+        "Selter, C.",
+        "Holzäpfel, L."
+      ],
+      "verlag": "Projekt QuaMath und PIKAS",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/FOM/Handreichungen/handreichung_langfristige_lernprozesse.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "wbsaenger",
+    "kurz": "Wartburg-Stiftung: Sängerkrieg",
+    "titel": "Sängerkrieg auf der Wartburg",
+    "autoren": "",
+    "verlag": "Wartburg-Stiftung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.wartburg.de/themen/saengerkrieg",
+    "apa": {
+      "org": "Wartburg-Stiftung",
+      "verlag": "Wartburg-Stiftung",
+      "url": "https://www.wartburg.de/themen/saengerkrieg",
+      "zusatz": "abgerufen am 24.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "eissomm",
+    "kurz": "Stadt Eisenach: Sommergewinn ist immaterielles Kulturerbe",
+    "titel": "Eisenacher Sommergewinn ist immaterielles Kulturerbe",
+    "autoren": "",
+    "verlag": "Wartburgstadt Eisenach",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.eisenach.de/startseite/newsdetails/eisenacher-sommergewinn-ist-immaterielles-kulturerbe/",
+    "apa": {
+      "org": "Wartburgstadt Eisenach",
+      "verlag": "Wartburgstadt Eisenach",
+      "url": "https://www.eisenach.de/startseite/newsdetails/eisenacher-sommergewinn-ist-immaterielles-kulturerbe/",
+      "zusatz": "abgerufen am 24.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "wezwieb",
+    "kurz": "Stadt Weimar: Geschichte des Zwiebelmarkts",
+    "titel": "Geschichte (Weimarer Zwiebelmarkt)",
+    "autoren": "",
+    "verlag": "Stadt Weimar",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.weimar.de/kultur/veranstaltungen/maerkte-und-feste/zwiebelmarkt/geschichte/",
+    "apa": {
+      "org": "Stadt Weimar",
+      "verlag": "Stadt Weimar",
+      "url": "https://www.weimar.de/kultur/veranstaltungen/maerkte-und-feste/zwiebelmarkt/geschichte/",
+      "zusatz": "abgerufen am 24.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "ruvogel",
+    "kurz": "Stadt Rudolstadt: Historie des Vogelschießens",
+    "titel": "Historie (Rudolstädter Vogelschießen)",
+    "autoren": "",
+    "verlag": "Stadt Rudolstadt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://vogelschiessen.rudolstadt.de/historie",
+    "apa": {
+      "org": "Stadt Rudolstadt",
+      "verlag": "Stadt Rudolstadt",
+      "url": "https://vogelschiessen.rudolstadt.de/historie",
+      "zusatz": "abgerufen am 24.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "efkraem",
+    "kurz": "Stadt Erfurt: Geschichte des Krämerbrückenfests",
+    "titel": "Krämerbrückenfest: Geschichte",
+    "autoren": "",
+    "verlag": "Landeshauptstadt Erfurt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.erfurt.de/ef/de/erleben/veranstaltungen/feste/kraemerbrueckenfest/141505.html",
+    "apa": {
+      "org": "Landeshauptstadt Erfurt",
+      "verlag": "Landeshauptstadt Erfurt",
+      "url": "https://www.erfurt.de/ef/de/erleben/veranstaltungen/feste/kraemerbrueckenfest/141505.html",
+      "zusatz": "abgerufen am 24.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "iqnase",
+    "kurz": "IQWiG: Nasenbluten",
+    "titel": "Nasenbluten",
+    "autoren": "",
+    "verlag": "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesundheitsinformation.de/nasenbluten.html",
+    "apa": {
+      "org": "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen",
+      "verlag": "",
+      "zusatz": "gesundheitsinformation.de; abgerufen am 24.12.2026",
+      "url": "https://www.gesundheitsinformation.de/nasenbluten.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "giplatzw",
+    "kurz": "IQWiG: Platzwunden",
+    "titel": "Platzwunden",
+    "autoren": "",
+    "verlag": "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesundheitsinformation.de/platzwunden.html",
+    "apa": {
+      "org": "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen",
+      "verlag": "",
+      "zusatz": "gesundheitsinformation.de; abgerufen am 24.12.2026",
+      "url": "https://www.gesundheitsinformation.de/platzwunden.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbkrip",
+    "kurz": "Kerbel: Das Bildungssystem der DDR",
+    "titel": "Von der Krippe bis zur Hochschule – das Bildungssystem der DDR",
+    "autoren": "Kerbel, B.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/themen/bildung/dossier-bildung/230383/von-der-krippe-bis-zur-hochschule-das-bildungssystem-der-ddr/",
+    "apa": {
+      "autoren": [
+        "Kerbel, B."
+      ],
+      "verlag": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/themen/bildung/dossier-bildung/230383/von-der-krippe-bis-zur-hochschule-das-bildungssystem-der-ddr/",
+      "zusatz": "abgerufen am 24.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "bpbpio",
+    "kurz": "Kerbel: Staat und Bildung in der DDR",
+    "titel": "Wie der sozialistische Staat die Bildungseinrichtungen prägte",
+    "autoren": "Kerbel, B.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/themen/bildung/dossier-bildung/230382/wie-der-sozialistische-staat-die-bildungseinrichtungen-praegte/",
+    "apa": {
+      "autoren": [
+        "Kerbel, B."
+      ],
+      "verlag": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/themen/bildung/dossier-bildung/230382/wie-der-sozialistische-staat-die-bildungseinrichtungen-praegte/",
+      "zusatz": "abgerufen am 24.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "bpbwoche",
+    "kurz": "Stary: Wochenkrippen in der DDR",
+    "titel": "Wochenkrippen und Kinderwochenheime in der DDR",
+    "autoren": "Stary, U.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2018",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/themen/deutschlandarchiv/262920/wochenkrippen-und-kinderwochenheime-in-der-ddr/",
+    "apa": {
+      "autoren": [
+        "Stary, U."
+      ],
+      "verlag": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/themen/deutschlandarchiv/262920/wochenkrippen-und-kinderwochenheime-in-der-ddr/",
+      "zusatz": "abgerufen am 24.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "bpbmutti",
+    "kurz": "Janz: Mutti, erzähl doch mal von der DDR",
+    "titel": "Mutti, erzähl doch mal von der DDR",
+    "autoren": "Janz, C.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/themen/deutschlandarchiv/340956/mutti-erzaehl-doch-mal-von-der-ddr/",
+    "apa": {
+      "autoren": [
+        "Janz, C."
+      ],
+      "verlag": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/themen/deutschlandarchiv/340956/mutti-erzaehl-doch-mal-von-der-ddr/",
+      "zusatz": "abgerufen am 24.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "bpbalt",
+    "kurz": "Heydemann: Gesellschaft und Alltag in der DDR",
+    "titel": "Gesellschaft und Alltag in der DDR",
+    "autoren": "Heydemann, G.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2002",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/shop/zeitschriften/izpb/deutschland-in-den-70er-80er-jahren-270/9766/gesellschaft-und-alltag-in-der-ddr/",
+    "apa": {
+      "autoren": [
+        "Heydemann, G."
+      ],
+      "verlag": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/shop/zeitschriften/izpb/deutschland-in-den-70er-80er-jahren-270/9766/gesellschaft-und-alltag-in-der-ddr/",
+      "zusatz": "abgerufen am 24.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "bpberin",
+    "kurz": "Zöller: Die Schulzeit in der langen Geschichte der Wende",
+    "titel": "Erinnerung, Wandel und Neubewertung – Die Schulzeit in der langen Geschichte der „Wende“",
+    "autoren": "Zöller, K.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/themen/deutschlandarchiv/315771/erinnerung-wandel-und-neubewertung-die-schulzeit-in-der-langen-geschichte-der-wende/",
+    "apa": {
+      "autoren": [
+        "Zöller, K."
+      ],
+      "verlag": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/themen/deutschlandarchiv/315771/erinnerung-wandel-und-neubewertung-die-schulzeit-in-der-langen-geschichte-der-wende/",
+      "zusatz": "abgerufen am 24.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "schmbr90",
+    "kurz": "Schmidt (1990): Bildungsreform in der DDR",
+    "titel": "Bildungsreform in der DDR zwischen „pädagogischer Erneuerung der Schule“ und deutsch-deutscher Bildungsunion",
+    "autoren": "Schmidt, G.",
+    "verlag": "Zeitschrift für Bildungsverwaltung",
+    "jahr": "1990",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 16,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2011/1870/pdf/Schmidt_Gerlind_Bildungsreform_in_der_DDR_zwischen_paedagogischer_Erneuerung_der_Schule_und_deutsch_deutscher_Bildungunion_D_A.pdf",
+    "apa": {
+      "autoren": [
+        "Schmidt, G."
+      ],
+      "verlag": "",
+      "zusatz": "Zeitschrift für Bildungsverwaltung, 6(1), 3–18; abgerufen auf pedocs.de am 24.12.2026",
+      "url": "https://www.pedocs.de/volltexte/2011/1870/pdf/Schmidt_Gerlind_Bildungsreform_in_der_DDR_zwischen_paedagogischer_Erneuerung_der_Schule_und_deutsch_deutscher_Bildungunion_D_A.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "bsiki",
+    "kurz": "BSI 2025: KI im Alltag",
+    "titel": "Künstliche Intelligenz im Alltag: Was Verbraucherinnen und Verbraucher wissen sollten",
+    "autoren": "",
+    "verlag": "Bundesamt für Sicherheit in der Informationstechnik",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2025/250127_KI-im-Alltag.html",
+    "apa": {
+      "org": "Bundesamt für Sicherheit in der Informationstechnik",
+      "jahr": "2025",
+      "zusatz": "Pressemitteilung; abgerufen am 24.12.2026",
+      "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2025/250127_KI-im-Alltag.html"
+    },
+    "web": true
+  },
+  {
+    "id": "bpbdeep",
+    "kurz": "bpb 2024: Deepfakes",
+    "titel": "Deepfakes: Technische Hintergründe und Trends",
+    "autoren": "Ladwig, P.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/lernen/bewegtbild-und-politische-bildung/556238/deepfakes-technische-hintergruende-und-trends/",
+    "apa": {
+      "autoren": [
+        "Ladwig, P."
+      ],
+      "jahr": "2024",
+      "verlag": "Bundeszentrale für politische Bildung",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.bpb.de/lernen/bewegtbild-und-politische-bildung/556238/deepfakes-technische-hintergruende-und-trends/"
+    },
+    "web": true
+  },
+  {
+    "id": "vzingame",
+    "kurz": "Verbraucherzentrale: In-App-Käufe",
+    "titel": "In-Game- und In-App-Käufe: Wenn virtueller Spielspaß teuer wird",
+    "autoren": "",
+    "verlag": "Verbraucherzentrale",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.verbraucherzentrale.de/wissen/digitale-welt/apps-und-software/ingame-und-inappkaeufe-wenn-virtueller-spielspass-teuer-wird-12941",
+    "apa": {
+      "org": "Verbraucherzentrale",
+      "zusatz": "Stand 19.12.2025; abgerufen am 24.12.2026",
+      "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/apps-und-software/ingame-und-inappkaeufe-wenn-virtueller-spielspass-teuer-wird-12941",
+      "jahr": "2025"
+    },
+    "web": true
+  },
+  {
+    "id": "vzkind",
+    "kurz": "Verbraucherzentrale: Geschäftsfähigkeit",
+    "titel": "Geschäftsfähigkeit: Was dürfen Kinder im Internet einkaufen?",
+    "autoren": "",
+    "verlag": "Verbraucherzentrale",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/geschaeftsfaehigkeit-was-duerfen-kinder-im-internet-einkaufen-8377",
+    "apa": {
+      "org": "Verbraucherzentrale",
+      "zusatz": "Stand 12.08.2026; abgerufen am 24.12.2026",
+      "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/geschaeftsfaehigkeit-was-duerfen-kinder-im-internet-einkaufen-8377",
+      "jahr": "2026"
+    },
+    "web": true
+  },
+  {
+    "id": "vzappkauf",
+    "kurz": "VZ Niedersachsen: App-Käufe",
+    "titel": "Kinder am Smartphone: Unerwünschte App- und In-App-Käufe vermeiden",
+    "autoren": "",
+    "verlag": "Verbraucherzentrale Niedersachsen",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.verbraucherzentrale-niedersachsen.de/unerwuenschte-app-app-kaeufe-vermeiden",
+    "apa": {
+      "org": "Verbraucherzentrale Niedersachsen",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.verbraucherzentrale-niedersachsen.de/unerwuenschte-app-app-kaeufe-vermeiden",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bgb312j",
+    "kurz": "§ 312j BGB",
+    "titel": "Bürgerliches Gesetzbuch (BGB), § 312j Besondere Pflichten im elektronischen Geschäftsverkehr gegenüber Verbrauchern",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/bgb/__312j.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.gesetze-im-internet.de/bgb/__312j.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bgb108",
+    "kurz": "§ 108 BGB",
+    "titel": "Bürgerliches Gesetzbuch (BGB), § 108 Vertragsschluss ohne Einwilligung",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/bgb/__108.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.gesetze-im-internet.de/bgb/__108.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "ubaeag",
+    "kurz": "UBA: Alte Elektrogeräte entsorgen",
+    "titel": "Wohin mit dem Elektroschrott? Alte Elektrogeräte richtig entsorgen schont Ressourcen und Umwelt",
+    "autoren": "",
+    "verlag": "Umweltbundesamt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/en/alte-elektrogerate-richtig-entsorgen",
+    "apa": {
+      "org": "Umweltbundesamt",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.umweltbundesamt.de/en/alte-elektrogerate-richtig-entsorgen",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "ubaeadat",
+    "kurz": "UBA: Elektroaltgeräte (Daten)",
+    "titel": "Elektro- und Elektronikaltgeräte",
+    "autoren": "",
+    "verlag": "Umweltbundesamt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/daten/ressourcen-abfall/verwertung-entsorgung-ausgewaehlter-abfallarten/elektro-elektronikaltgeraete",
+    "apa": {
+      "org": "Umweltbundesamt",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.umweltbundesamt.de/daten/ressourcen-abfall/verwertung-entsorgung-ausgewaehlter-abfallarten/elektro-elektronikaltgeraete",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "ubabatt",
+    "kurz": "UBA: Batterien und Akkus",
+    "titel": "Batterien und Akkus richtig nutzen und fachgerecht entsorgen",
+    "autoren": "",
+    "verlag": "Umweltbundesamt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/en/batterien-akkus",
+    "apa": {
+      "org": "Umweltbundesamt",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.umweltbundesamt.de/en/batterien-akkus",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "elektg17",
+    "kurz": "ElektroG § 17",
+    "titel": "Elektro- und Elektronikgerätegesetz (ElektroG), § 17 Rücknahmepflicht der Vertreiber",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/elektrog_2015/__17.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.gesetze-im-internet.de/elektrog_2015/__17.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "rlpzim",
+    "kurz": "Herrmannsdörfer: FAQ Zimmerpflanzen und Raumbegrünung",
+    "titel": "FAQ Zimmerpflanzen und Raumbegrünung",
+    "autoren": "Herrmannsdörfer, J.",
+    "verlag": "Gartenakademie Rheinland-Pfalz (DLR)",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze)/28791152EC8ED385C1257F1B0051AC6A/$FILE/FAQ_Zimmerpflanzen_und_Raumbegruenung.pdf",
+    "apa": {
+      "url": "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze)/28791152EC8ED385C1257F1B0051AC6A/$FILE/FAQ_Zimmerpflanzen_und_Raumbegruenung.pdf",
+      "zusatz": "abgerufen am 24.12.2026",
+      "autoren": [
+        "Herrmannsdörfer, J."
+      ],
+      "verlag": "Gartenakademie Rheinland-Pfalz (DLR)"
+    },
+    "web": true
+  },
+  {
+    "id": "rlpstand",
+    "kurz": "Gartenakademie RLP: Standortansprüche von Zimmerpflanzen",
+    "titel": "Standortansprüche von Zimmerpflanzen",
+    "autoren": "",
+    "verlag": "Gartenakademie Rheinland-Pfalz (DLR)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gartenakademie.rlp.de/Gartenakademie/Themen/Boden-und-Pflanze/StandortanspruechevonZimmerpflanzen",
+    "apa": {
+      "url": "https://www.gartenakademie.rlp.de/Gartenakademie/Themen/Boden-und-Pflanze/StandortanspruechevonZimmerpflanzen",
+      "zusatz": "abgerufen am 24.12.2026",
+      "org": "Gartenakademie Rheinland-Pfalz (DLR)",
+      "verlag": "Gartenakademie Rheinland-Pfalz (DLR)",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "rlptopf",
+    "kurz": "Gartenakademie RLP: Umtopfen",
+    "titel": "Häufig gestellte Fragen zum Thema Umtopfen",
+    "autoren": "",
+    "verlag": "Gartenakademie Rheinland-Pfalz (DLR)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gartenakademie.rlp.de/Gartenakademie/Themen/Boden-und-Pflanze/HaeufiggestellteFragenzumThemaUmtopfen",
+    "apa": {
+      "url": "https://www.gartenakademie.rlp.de/Gartenakademie/Themen/Boden-und-Pflanze/HaeufiggestellteFragenzumThemaUmtopfen",
+      "zusatz": "abgerufen am 24.12.2026",
+      "org": "Gartenakademie Rheinland-Pfalz (DLR)",
+      "verlag": "Gartenakademie Rheinland-Pfalz (DLR)",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "cummings",
+    "kurz": "Cummings & Waring 2020: Potted plants and indoor air quality",
+    "titel": "Potted plants do not improve indoor air quality: a review and analysis of reported VOC removal efficiencies",
+    "autoren": "Cummings, B. E.; Waring, M. S.",
+    "verlag": "Journal of Exposure Science & Environmental Epidemiology",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 9,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://doi.org/10.1038/s41370-019-0175-9",
+    "apa": {
+      "autoren": [
+        "Cummings, B. E.",
+        "Waring, M. S."
+      ],
+      "verlag": "Journal of Exposure Science & Environmental Epidemiology, 30(2), 253–261",
+      "url": "https://doi.org/10.1038/s41370-019-0175-9"
+    },
+    "web": true
+  },
+  {
+    "id": "forstav",
+    "kurz": "ForstWiAusbV 1998",
+    "titel": "Verordnung über die Berufsausbildung zum Forstwirt/zur Forstwirtin",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz",
+    "jahr": "1998",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/forstwiausbv_1998/BJNR020600998.html",
+    "apa": {
+      "verlag": "Bundesministerium der Justiz",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.gesetze-im-internet.de/forstwiausbv_1998/BJNR020600998.html",
+      "org": "Bundesministerium der Justiz"
+    },
+    "web": true
+  },
+  {
+    "id": "holzbmav",
+    "kurz": "HolzbearbMechAusbV 2004",
+    "titel": "Verordnung über die Berufsausbildung zum Holzbearbeitungsmechaniker/zur Holzbearbeitungsmechanikerin",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz",
+    "jahr": "2004",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/holzbearbmechausbv_2004-07/BJNR164500004.html",
+    "apa": {
+      "verlag": "Bundesministerium der Justiz",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.gesetze-im-internet.de/holzbearbmechausbv_2004-07/BJNR164500004.html",
+      "org": "Bundesministerium der Justiz"
+    },
+    "web": true
+  },
+  {
+    "id": "tischlav",
+    "kurz": "TischlAusbV 2006",
+    "titel": "Verordnung über die Berufsausbildung zum Tischler/zur Tischlerin",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz",
+    "jahr": "2006",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 12,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/tischlausbv_2006/TischlAusbV_2006.pdf",
+    "apa": {
+      "verlag": "Bundesministerium der Justiz",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.gesetze-im-internet.de/tischlausbv_2006/TischlAusbV_2006.pdf",
+      "org": "Bundesministerium der Justiz"
+    },
+    "web": true
+  },
+  {
+    "id": "ausbauav",
+    "kurz": "AusbauBAusbV 2024",
+    "titel": "Ausbauberufeausbildungsverordnung (in Kraft seit 1.8.2026)",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/ausbaubausbv/BJNR0B30D0024.html",
+    "apa": {
+      "verlag": "Bundesministerium der Justiz",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.gesetze-im-internet.de/ausbaubausbv/BJNR0B30D0024.html",
+      "org": "Bundesministerium der Justiz"
+    },
+    "web": true
+  },
+  {
+    "id": "drechsav",
+    "kurz": "DrechslAusbV 1987",
+    "titel": "Verordnung über die Berufsausbildung zum Drechsler (Elfenbeinschnitzer)/zur Drechslerin (Elfenbeinschnitzerin)",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz",
+    "jahr": "1987",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/drechslausbv/BJNR025210987.html",
+    "apa": {
+      "verlag": "Bundesministerium der Justiz",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.gesetze-im-internet.de/drechslausbv/BJNR025210987.html",
+      "org": "Bundesministerium der Justiz"
+    },
+    "web": true
+  },
+  {
+    "id": "bootsbav",
+    "kurz": "BootsbAusbV 2011",
+    "titel": "Verordnung über die Berufsausbildung zum Bootsbauer und zur Bootsbauerin (BGBl. I S. 1058)",
+    "autoren": "",
+    "verlag": "Bundesgesetzblatt",
+    "jahr": "2011",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 8,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/regulation/bootsbauer.pdf",
+    "apa": {
+      "verlag": "Bundesgesetzblatt",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/regulation/bootsbauer.pdf",
+      "org": "Bundesinstitut für Berufsbildung"
+    },
+    "web": true
+  },
+  {
+    "id": "dwdsschr",
+    "kurz": "DWDS: Schreiner",
+    "titel": "Schreiner",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Schreiner",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.dwds.de/wb/Schreiner",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]

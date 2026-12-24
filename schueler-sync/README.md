@@ -30,13 +30,16 @@ Trennen (Schüler), Gerät entfernen oder Schüler löschen (Lehrkraft) löscht 
 node --no-warnings schueler/test/server_test.mjs
 node schueler/test/auswertung_test.mjs
 node --no-warnings schueler/test/ablauf_test.cjs [Bilderordner]
+node --no-warnings schueler/test/fremd_test.cjs
 node --no-warnings schueler/test/mathe_test.cjs [Bilderordner]
+node --no-warnings schueler/test/englisch_test.cjs [Bilderordner]
 ```
 
-Die letzten beiden brauchen Playwright und laufen ganz im Speicher, ohne Netz. Mit Bilderordner legen sie Screenshots ab.
+Die letzten vier brauchen Playwright und laufen ganz im Speicher, ohne Netz. Mit Bilderordner legen sie Screenshots ab.
 
 ## Anschluss der Fächer
 
 - **Mathe** (`mathe/js/melden.js`): Übungen, Nachhilfe, Klassenarbeiten und der Lernstand. Texte gehen als Klartext mit Formeln in `\( … \)` hinaus, die Lehrerseite zeichnet sie mit KaTeX. „Ganzer Lernstand“ öffnet den Link aus `mathe/js/lernstand.js`.
-- **Englisch**: noch nicht angeschlossen.
+- **Englisch** (`englisch/js/melden.js`): Übungskarten, Trainer, Vokabeltest, Blitzrunden und Prüfungen. Jede Übungsart gibt bei „Prüfen“ in `falsch` an, was falsch war (`{ i, q, e, r }`), oder meldet einzelne Antworten über `card.melden.antwort(…)`. Richtig zählt nur, was nie falsch war. Von Schreibaufgaben geht nur „geschafft“ hinaus, von Abfragen der eigenen Wortliste nur die Anzahl.
+- Ein Gerät meldet nur die Fächer aus seiner Einladung. Kommt ein Fach dazu, braucht es eine neue Einladung. Das Häkchen „Auch schicken, was ich bisher geübt habe“ gilt für jedes Fach, auch wenn es erst später geöffnet wird.
 - Eine nur angesehene Musterlösung zählt nicht als gelöste Aufgabe.

@@ -117,7 +117,7 @@ const zuKnopf = (t = 'Abbrechen') => `<button type="button" data-a="zu">${t}</bu
 const formular = (titel, form, felder, knopf, extra = '') => dialog(`<h2 id="dtitel">${titel}</h2><form data-f="${form}">${felder}<p class="fehler" role="alert"></p><div class="knoepfe">${extra}${zuKnopf()}<button class="haupt">${knopf}</button></div></form>`);
 const schuelerFelder = (s = { name: '', klasse: '', faecher: ['mathe', 'englisch'] }) => `<label>Name oder Kürzel<input name="name" maxlength="60" autocomplete="off" required value="${esc(s.name)}"></label>
   <label>Klasse<select name="klasse"><option value="">keine Angabe</option>${[5, 6, 7, 8, 9, 10, 11, 12, 13].map((k) => `<option${String(k) === s.klasse ? ' selected' : ''}>${k}</option>`).join('')}</select></label>
-  <fieldset><legend>Fächer</legend>${Object.entries(FACH).map(([f, n]) => `<label class="haken"><input type="checkbox" name="faecher" value="${f}"${s.faecher.includes(f) ? ' checked' : ''}>${n}</label>`).join('')}</fieldset>`;
+  <fieldset><legend>Fächer</legend>${Object.entries(FACH).map(([f, n]) => `<label class="haken"><input type="checkbox" name="faecher" value="${f}"${s.faecher.includes(f) ? ' checked' : ''}>${n}</label>`).join('')}</fieldset>${s.id ? '<p class="klein">Ein neues Fach wird erst gemeldet, wenn du das Gerät neu einlädst.</p>' : ''}`;
 function einladungsLink(s, code) { const f = s.faecher[0] || 'mathe', u = new URL(`../${f}/`, document.baseURI); if (s.faecher.length === 1) u.searchParams.set('nur', f); u.hash = 'verbinden=' + code; return u.href; }
 function qr(t) {
   const q = window.qrcode(0, 'M'); q.addData(t); q.make(); const n = q.getModuleCount(); let d = '';

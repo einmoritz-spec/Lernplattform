@@ -18,16 +18,17 @@ function unmarkOnInput(card){
 export function free(set, ctx){
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check(){
-      let c = 0;
+      let c = 0; const falsch = [];
       card.body.querySelectorAll('.free').forEach((row, i) => {
         const inp = row.querySelector('input');
         const ok = same(inp.value, set.items[i].answers);
         inp.classList.toggle('ok', ok); inp.classList.toggle('bad', !ok);
         row.classList.toggle('ok', ok); row.classList.toggle('bad', !ok && !!inp.value.trim());
         row.querySelector('.sol').hidden = true;
-        if(ok) c++;
+        const it = set.items[i];
+        if(ok) c++; else if(inp.value.trim()) falsch.push({ i, q: [it.task, it.sentence].filter(Boolean).join(': '), e: inp.value, r: it.answers[0] });
       });
-      return { correct: c, total: set.items.length };
+      return { correct: c, total: set.items.length, falsch };
     },
     solve(){ card.body.querySelectorAll('.free').forEach(row => { if(!row.querySelector('input').classList.contains('ok')) row.querySelector('.sol').hidden = false; }); },
     reset(){ card.body.querySelectorAll('.free').forEach(row => { const i = row.querySelector('input'); i.value = ''; i.className = 'blank wide'; row.classList.remove('ok', 'bad'); row.querySelector('.sol').hidden = true; }); }
@@ -61,14 +62,14 @@ export function free(set, ctx){
 export function deen(set, ctx){
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check(){
-      let c = 0;
+      let c = 0; const falsch = [];
       card.body.querySelectorAll('.free').forEach((row, i) => {
         const inp = row.querySelector('input');
         const ok = same(inp.value, set.items[i].correctAnswers);
         inp.classList.toggle('ok', ok); inp.classList.toggle('bad', !ok);
-        if(ok) c++;
+        if(ok) c++; else if(inp.value.trim()) falsch.push({ i, q: set.items[i].german, e: inp.value, r: set.items[i].correctAnswers[0] });
       });
-      return { correct: c, total: set.items.length };
+      return { correct: c, total: set.items.length, falsch };
     },
     solve(){ card.body.querySelectorAll('.sample').forEach(s => s.hidden = false); },
     reset(){ card.body.querySelectorAll('input').forEach(i => { i.value = ''; i.className = 'blank wide'; }); card.body.querySelectorAll('textarea').forEach(t => t.value = ''); card.body.querySelectorAll('.sample').forEach(s => s.hidden = true); }

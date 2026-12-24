@@ -8,7 +8,7 @@ export function verbtable(set, ctx){
   const alts = s => [s].concat(s.replace(/[()]/g, '').split('/'), s.includes('(') ? [s.replace(/\(.*?\)/g, '')] : []);
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor,
     check(){
-      let c = 0;
+      let c = 0; const falsch = [];
       card.body.querySelectorAll('tbody tr').forEach((tr, i) => {
         const v = set.verbs[i];
         const [a, b] = tr.querySelectorAll('input');
@@ -16,8 +16,9 @@ export function verbtable(set, ctx){
         a.classList.toggle('ok', oa); a.classList.toggle('bad', !oa);
         b.classList.toggle('ok', ob); b.classList.toggle('bad', !ob);
         if(oa && ob) c++;
+        else if(a.value.trim() || b.value.trim()) falsch.push({ i, q: `${v.base} (${v.de})`, e: `${a.value.trim() || '–'} / ${b.value.trim() || '–'}`, r: `${v.past} / ${v.pp}` });
       });
-      return { correct: c, total: set.verbs.length };
+      return { correct: c, total: set.verbs.length, falsch };
     },
     solve(){
       card.body.querySelectorAll('tbody tr').forEach((tr, i) => {

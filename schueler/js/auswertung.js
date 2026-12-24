@@ -36,7 +36,7 @@ export const tagNr = (z) => { const d = new Date(z); return Math.round(Date.UTC(
 
 function themen(e) {
   const m = new Map();
-  for (const x of e) { const k = x.x + '|' + x.u, t = m.get(k) || { x: x.x, u: x.u, t: x.t, th: x.th, st: x.st, l: [] }; t.l.push(x); m.set(k, t); }
+  for (const x of e) { const k = x.x + '|' + x.u, t = m.get(k) || { x: x.x, u: x.u, t: x.t, th: x.th, st: x.st, l: [] }; t.l.push(x); if (x.st !== t.st) t.st = ''; m.set(k, t); } // Stufe nur, wenn alle dieselbe haben
   return [...m.values()].map((t) => { const q = t.l.map(quote).filter((v) => v != null); return { ...t, geloest: q.length, q: mittel(q.slice(0, 10)) }; }).sort((a, b) => (a.q ?? 2) - (b.q ?? 2) || b.l.length - a.l.length);
 }
 export function uebersicht({ e }, jetzt = Date.now()) {
@@ -58,7 +58,10 @@ export function seit({ e }, ab) {
   const hakt = th.map((t) => {
     const gruende = [], muster = t.l.filter((x) => x.h?.muster || x.h?.loesung).length, abbruch = t.l.filter((x) => !x.fertig).length, fehl = t.l.filter((x) => x.f.length || (x.fertig && x.ok < x.n)).length;
     if (t.l[0].art === 'arbeit') gruende.push(...t.l.slice(0, 3).map((x) => `${String(x.ok).replace('.', ',')} von ${x.n} Punkten`));
-    else if (fehl) gruende.push(`${fehl} von ${t.l.length} mit Fehlern`);
+    else if (fehl) { // Englisch zählt einzelne Fragen, Mathe ganze Aufgaben
+      const f = t.l.filter((x) => x.n && x.fertig), n = f.reduce((s, x) => s + x.n, 0);
+      gruende.push(n ? `${f.reduce((s, x) => s + x.ok, 0)} von ${n} Antworten richtig` : `${fehl} von ${t.l.length} mit Fehlern`);
+    }
     if (muster) gruende.push(`Lösung ${muster}-mal geöffnet`);
     if (abbruch) gruende.push(`${abbruch}-mal abgebrochen`);
     return { ...t, gruende, beispiele: [...new Map(t.l.flatMap((x) => x.f).filter((f) => f.e).map((f) => [f.q + '|' + f.e, f])).values()].sort((a, b) => (a.e === 'keine Antwort') - (b.e === 'keine Antwort')).slice(0, 3) };

@@ -133,6 +133,7 @@ export function fftrainer(set, ctx){
     st.all++; if(right){ st.ok++; st.streak++; } else st.streak = 0;
     if(t.options) note(ctx, 'm', { question: (t.sentence ? t.sentence + ` (${t.hint})` : t.prompt.replace(/<[^>]+>/g, '')), options: t.options, correctIndex: t.correct }, right);
     else note(ctx, 's', { sentence: t.prompt.replace(/<[^>]+>/g, '') + ' ___', blanks: [t.answers] }, right);
+    card.melden.antwort({ ok: right, q: t.sentence ? `${t.sentence} (${t.hint})` : t.prompt, e: t.options ? t.options[st.chosen] : st.value, r: t.options ? t.options[t.correct] : t.answers[0] });
     if(st.ok >= 15) card.done();
     card.result(st.ok, st.all, false);
     save(); drawTask(); stats();
