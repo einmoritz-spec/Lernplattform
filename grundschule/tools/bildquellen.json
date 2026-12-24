@@ -115,7 +115,8 @@
   "praxis/m9[0-7].webp": "dtt4",
   "praxis/m9[89].webp": "u2go",
   "praxis/m1??.webp": "u2go",
-  "geld": "ezb"
+  "geld": "ezb",
+  "sachunterricht/schall": "kintsch 15"
  },
  "bilder": {
   "deutsch/duden/gsg/adjektive-beispiele.webp": "gsg 26",

@@ -5361,8 +5361,8 @@ async function kleinesBild(src) {
    ohne Portal – auch auf Geräten, die für ein anderes Fach gesperrt sind (gemeinsam/fachwahl.js). */
 async function blattLink() {
   const kopie = JSON.parse(JSON.stringify(doc)); delete kopie.id;
-  for (const b of kopie.bs) if (b.src) b.src = await kleinesBild(b.src);
-  for (const f of kopie.frei) f.src = await kleinesBild(f.src);
+  /* eigene Zeichnungen (SVG) werden hier zu Pixelbildern: vermerken, sonst hieße es beim Empfänger „Quelle fehlt“ */
+  for (const b of [...kopie.bs, ...kopie.frei]) if (b.src) { if (!b.bq && b.src.startsWith("data:") && AB.bq.quelle(b, b.src)?.a === "eigen") b.bq = { a: "eigen" }; b.src = await kleinesBild(b.src); }
   return "#/arbeitsblatt/teilen/" + await packen(kopie);
 }
 function teilen() {

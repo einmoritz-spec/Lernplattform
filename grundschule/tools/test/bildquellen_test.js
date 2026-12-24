@@ -103,18 +103,41 @@ async function appBilder(br) {
   ok("App-Bild kennt seine Quelle", /Gretler 2023, S\. /.test(r.tpw), r.tpw); ok("Eigene Zeichnung", r.eigen === "eigen"); ok("Unbekanntes Bild", r.fremd === null); ok("Vorschaubild", r.vorschau === "Lehnert u. a. 2016, S. 29", r.vorschau);
   // Randfälle der Zeile: nie über Inhalt oder Blattrand
   const lage = await p.evaluate(() => {
-    const out = [], q = n => Array.from({ length: n }, (_, i) => ({ a: "buch", t: "Autorin Nummer " + i + " u. a. 20" + (10 + i), s: String(i + 3) })), px = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==";
+    const out = [], UM = Object.keys(AB.B).find(t => AB.B[t].umbruch), q = n => Array.from({ length: n }, (_, i) => ({ a: "buch", t: "Autorin Nummer " + i + " u. a. 20" + (10 + i), s: String(i + 3) })), px = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==";
     for (const fmt of ["a4", "a5"]) for (const quer of [false, true]) for (const rand of [6, 14, 30]) for (const zahl of ["", "l", "m", "r"]) for (const n of [1, 4, 14]) {
-      const d = JSON.parse(JSON.stringify(T.doc())); Object.assign(d.s, { format: fmt, quer, rand, seitenzahl: zahl, zahl }); d.bs = q(n).map((bq, i) => ({ id: "t" + i, typ: "bild", src: px + "#" + i, ratio: 1, breite: 10, align: "links", unter: "", rahmen: false, bq }));
+      const d = JSON.parse(JSON.stringify(T.doc())); Object.assign(d.s, { format: fmt, quer, rand, seitenzahl: !!zahl, szPos: zahl || "m" }); d.bs = q(n).map((bq, i) => ({ id: "t" + i, typ: "bild", src: px + "#" + i, ratio: 1, breite: 10, align: "links", unter: "", rahmen: false, bq }));
+      if (zahl) { d.bs.push({ id: "um", typ: UM }, ...d.bs.map(b => ({ ...b, id: b.id + "b" }))); }   // zwei Seiten, sonst fehlt die Seitenzahl
       const L = AB.layout(d, { loes: false }); for (const s of L.seiten) { const svg = AB.seiteSvg(L, s, d), m = /<g data-bq="1">(.*?)<\/g>/s.exec(svg); if (!m) { out.push([fmt, quer, rand, zahl, n, "keine Zeile"]); continue; }
         const ys = [...m[1].matchAll(/ y="([\d.]+)"/g)].map(x => +x[1]), unten = Math.max(...ys), oben = Math.min(...ys), inhalt = Math.max(...s.stuecke.map(x => x.y + x.h));
+        if (zahl) { const text = m[1].replace(/<[^>]*>/g, ""), nr = zahl === "l" ? L.m : zahl === "r" ? L.m + L.cw : L.m + L.cw / 2, xs = [...m[1].matchAll(/ x="([\d.]+)"/g)].map(x => +x[1]);
+          if (L.seiten.length < 2) out.push("nur eine Seite"); if (zahl === "l" && Math.min(...xs) < nr + 5) out.push([fmt, quer, rand, zahl, n, "auf der Seitenzahl", text.length]); }
         if (unten > L.H - 2) out.push([fmt, quer, rand, zahl, n, "unter dem Blatt", unten, L.H]); if (oben < inhalt) out.push([fmt, quer, rand, zahl, n, "über Inhalt", oben, inhalt]); }
     } return out; });
   ok("Zeile bleibt im Rand", !lage.length, lage.length + ": " + JSON.stringify(lage.slice(0, 4)));
   await p.close();
 }
+/* Teilen: Quellen gehen mit, eigene Zeichnungen bleiben eigene; Ausschneidebögen tragen die Quelle in der Karte */
+async function teilenUndKarten(br) {
+  const p = await seite(br);
+  await p.einfuegen(); await F(p, "t").fill("Mein Buch 2020"); await F(p, "s").fill("7"); await K(p, "ja").click(); await p.w();
+  await p.evaluate(() => { const d = T.doc(), svg = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="red"/></svg>'); d.bs.push({ ...AB.B.bild.neu(), id: "eigenbild", typ: "bild", src: svg, ratio: 1, breite: 20 }); ABEditor.neuZeichnen?.();
+    window.LernplattformTeilen = { ...(window.LernplattformTeilen || {}), werkzeug: async o => { window.LINK = await o.link("blatt"); } }; });
+  await p.locator('[data-band="export"]').first().click(); await p.locator('[data-ex="teilen"]').first().click(); await p.waitForFunction(() => window.LINK);
+  const link = await p.evaluate(() => window.LINK), q = await seite(br); await q.goto(link); await q.waitForSelector(".ab-seite [data-bq]", { state: "attached" }); await q.w(600);
+  const geteilt = await q.evaluate(() => [...document.querySelectorAll(".ab-seite [data-bq] text")].map(t => t.textContent.trim()).join(" "));
+  ok("Geteilt: Quelle dabei", geteilt === "Bild: Mein Buch 2020, S. 7", geteilt); ok("Geteilt: eigene Zeichnung bleibt eigene", !await q.locator(".ab-bqfehlt").count());
+  await q.close();
+  const k = await p.evaluate(() => { const out = [];
+    for (const [typ, def] of Object.entries(AB.B)) { try { const d = JSON.parse(JSON.stringify(T.doc())); d.frei = []; if (typeof def.blatt === "object") Object.assign(d.s, def.blatt); d.bs = [{ ...def.neu?.(), id: "k", typ }]; const L = AB.layout(d, { loes: false });
+      const an = L.seiten.map(s => AB.seiteSvg(L, s, d)).join(""); if (!an.includes("data-bqk")) continue;
+      d.bs[0].herkunftAus = true; const M = AB.layout(d, { loes: false }), aus = M.seiten.map(s => AB.seiteSvg(M, s, d)).join("");
+      out.push([typ, L.seiten.length === M.seiten.length, !aus.includes("data-bqk") && !aus.includes("data-bq=")]); } catch { /* braucht mehr Angaben */ } }
+    return out; });
+  ok("Ausschneidebögen mit Quelle in der Karte", k.length > 0, "keine gefunden"); for (const [typ, gleich, aus] of k) ok("Bogen " + typ + ": Schalter", gleich && aus === true, JSON.stringify([gleich, aus]));
+  await p.close();
+}
 (async () => {
   const br = await chromium.launch();
-  await Promise.all([antworten, schalter, fehlt, appBilder].map(t => t(br).catch(e => ok(t.name, false, e.message.split("\n").slice(0, 9).join(" ")))));
+  await Promise.all([antworten, schalter, fehlt, appBilder, teilenUndKarten].map(t => t(br).catch(e => ok(t.name, false, e.message.split("\n").slice(0, 9).join(" ")))));
   await br.close(); console.log(`${gut} in Ordnung, ${fehler} Fehler`); process.exit(fehler ? 1 : 0);
 })();

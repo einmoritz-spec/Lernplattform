@@ -715,6 +715,9 @@ const SVGB_EL = new Set("svg g path line rect text tspan circle ellipse polygon 
 const SVGB_AT = new Set("viewBox transform d x y x1 x2 y1 y2 dx dy cx cy r rx ry points width height id href fill fill-opacity fill-rule stroke stroke-width stroke-opacity stroke-linecap stroke-linejoin stroke-miterlimit stroke-dasharray stroke-dashoffset opacity font-size text-anchor preserveAspectRatio".split(" "));
 const SVGB_WEG = new Set("xmlns xmlns:xlink version class role aria-label aria-hidden font-family font-weight font-style xml:space".split(" "));
 const svgbCache = new Map(); let svgbNr = 0;
+/* Eingesetzte SVG-Bilder mit Foto darin: Nummer am <svg> → ursprüngliche Adresse (bildquellen.js sucht damit die Quelle) */
+const svgbFotos = [], svgbFotoNr = new Map();
+const fotoNr = src => { let n = svgbFotoNr.get(src); if (!n) { svgbFotoNr.set(src, n = svgbFotos.push(src)); } return n; };
 function svgBild(src, xx, y, w, h) {
   if (typeof src !== "string" || !/^data:image\/svg\+xml/i.test(src) || typeof DOMParser === "undefined") return "";
   const fam = bs(), key = fam + "|" + src;
@@ -722,7 +725,7 @@ function svgBild(src, xx, y, w, h) {
   if (!svgbCache.has(key)) { if (svgbCache.size > 80) svgbCache.clear(); let v = null; try { v = svgbLesen(src, fam); } catch { v = null; } svgbCache.set(key, v); }
   const v = svgbCache.get(key); if (!v) return "";
   const id = "sb" + (svgbNr = (svgbNr + 1) % 1e6) + "-";
-  return `<svg data-svgbild="1" x="${r2(xx)}" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" viewBox="${v.vb}" preserveAspectRatio="xMidYMid meet" pointer-events="none"><g fill="#000" stroke="none" stroke-width="1">${v.innen.replace(/\u0001/g, id)}</g></svg>`;
+  return `<svg data-svgbild="1"${v.innen.includes("<image") ? ` data-foto="${fotoNr(src)}"` : ""} x="${r2(xx)}" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" viewBox="${v.vb}" preserveAspectRatio="xMidYMid meet" pointer-events="none"><g fill="#000" stroke="none" stroke-width="1">${v.innen.replace(/\u0001/g, id)}</g></svg>`;
 }
 function svgbLesen(src, fam) {
   const k = src.indexOf(","), roh = /;base64/i.test(src.slice(0, k)) ? new TextDecoder().decode(Uint8Array.from(atob(src.slice(k + 1)), c => c.charCodeAt(0))) : decodeURIComponent(src.slice(k + 1));
@@ -1405,6 +1408,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { linLoesen, linSelbst, linAlle, propAlle, skalar, figEd, ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, leseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, artDaten, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
+return { svgFoto: n => svgbFotos[n - 1], linLoesen, linSelbst, linAlle, propAlle, skalar, figEd, ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, leseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, artDaten, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
   behalten, anwAbgleich, anwEigenMerken, ANW_TEXTE, S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, teilWert, raster, zeilenAbstand, dehnExtra, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();

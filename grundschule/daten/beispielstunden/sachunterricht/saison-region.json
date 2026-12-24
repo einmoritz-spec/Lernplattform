@@ -444,7 +444,8 @@
      "align": "mitte",
      "rahmen": false,
      "unter": "Obst- und Gemüsekalender, BZfE (CC BY-NC-SA 4.0)",
-     "typ": "bild"
+     "typ": "bild",
+     "herkunftAus": true
     },
     {
      "anw": "In welchen Monaten ist das Angebot groß oder sehr groß? Male die Kästchen an.",

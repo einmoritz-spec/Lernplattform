@@ -15,6 +15,8 @@ const roh = s => s.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g
 /* ---------- Bilder in einer fertigen Zeichnung ---------- */
 function bilderIn(svg) {
   const out = new Set(), such = '<image href="';
+  /* SVG mit Foto, das kern.js direkt eingesetzt hat: das ganze Bild zählt, nicht die Fotos darin */
+  svg = svg.replace(/<svg data-svgbild="1" data-foto="(\d+)"[^]*?<\/svg>/g, (m, n) => { const src = AB.svgFoto(+n); if (src) out.add(src); return ""; });
   for (let i = svg.indexOf(such); i >= 0; i = svg.indexOf(such, i)) { i += such.length; const e = svg.indexOf('"', i); if (e < 0) break; out.add(roh(svg.slice(i, e))); i = e; }
   return [...out];
 }
