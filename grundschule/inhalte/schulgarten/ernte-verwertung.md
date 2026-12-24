@@ -134,7 +134,7 @@ Aus Möhren, Sellerie, Lauch, Blumenkohl oder Kürbis lässt sich einfach eine S
 ### Apfelmus, Apfelsaft und mehr [[lkb 168]]
 - **Apfelsaft** mit einer Saftpresse keltern. Frisch gepresster Saft schmeckt aromatisch und süß, darf aber **nur in Maßen** getrunken werden, weil er **abführend** wirkt.
 - **Apfelmus:** Äpfel schälen, klein schneiden und verkochen, evtl. mit Zimt und Honig. [[mat 4.19]]
-- **Apfelringe:** Äpfel schälen, Kerngehäuse entfernen, in **0,5 cm dicke Scheiben** schneiden und an einem warmen, trockenen Ort oder im Backofen bei etwa 80 °C und leicht geöffneter Tür **zwei Stunden** trocknen. [[mat 4.18]]
+- **Apfelringe:** Äpfel schälen, Kerngehäuse entfernen, in **0,5 cm dicke Scheiben** schneiden und an einem warmen, trockenen Ort oder im Backofen bei etwa 80 °C und leicht geöffneter Tür **zwei Stunden** trocknen. [[lkb 168]]
 - Aus Beeren **Marmelade oder Gelee** kochen, mit einem Mixer **Smoothies** aus Obst oder Gemüse (zum Beispiel aus frischen Erdbeeren) herstellen. Man kann alle Geschmacksrichtungen kombinieren und probiert so auch Ungewohntes.
 
 ### Frisches aus dem Ofen [[lkb 168–169]] [[mat 4.21]] [[mat 4.22]]

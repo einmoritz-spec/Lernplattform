@@ -65,7 +65,7 @@ Durch die Holzernte im Wald haben viele Menschen einen Arbeitsplatz. [[wf 84]]
 ### Was die Jahresringe erzählen [[wf 31]]
 Bäume bekommen keine Falten, wenn sie altern, sie bekommen **Jahresringe**. An ihnen lässt sich ablesen, wie alt der Baum wurde und wie er gelebt hat. Sind die Ringe breit, hatte der Baum ein gutes Jahr; schmale Ringe erzählen von mageren Jahren mit Trockenheit oder Schädlingen. Jahresringe entstehen durch den jahreszeitlich bedingten Wachstumsrhythmus: Im Frühjahr wächst der Baum schnell und bildet das **Frühholz** aus – den meist heller gefärbten, größeren Teil eines Jahresrings. Zum Herbst hin verlangsamt sich das Wachstum und die dunklere, schmale **Spätholzschicht** entsteht.
 
-### Holz speichert Kohlenstoff [[wf 82]]
+### Holz speichert Kohlenstoff [[wf 79]]
 Die Bäume sind kleine Fabriken mit Sonnenantrieb. Aus Sonne, Wasser und dem Kohlendioxid (CO2) der Luft erzeugen sie Sauerstoff und Zucker. Dieser Vorgang heißt **Fotosynthese**. Aus dem Zucker bauen die Bäume dann neue Triebe, Knospen, Blätter, Blüten, Früchte, Wurzeln, Rinde und Holz. Im Holz wird der Kohlenstoff aus der Luft gespeichert. Mit dem Holz können energieintensive Rohstoffe, wie Metall und Plastik, und fossile Brennstoffe ersetzt werden. So wird weniger CO2 freigesetzt. [[wf 79]]
 
 Die Wälder in Deutschland nahmen im Jahr 2025 in der Bilanz rund 19,3 Millionen Tonnen CO2-Äquivalente auf, Holzprodukte speicherten zusätzlich 1,7 Millionen Tonnen (Stand August 2026). Diese Leistung ist nicht sicher: Sie schwankt mit dem Wetter, seit 2018 sind durch Borkenkäfer und Stürme viele Bäume abgestorben, und seit dem Jahr 2000 werden die natürlichen Senken in Deutschland schwächer. Die gesamte Landnutzung, zu der auch der Wald gezählt wird, gab 2025 mehr Treibhausgase ab, als sie aufnahm. [[ubathg 1]]
@@ -76,7 +76,7 @@ Nach der Waldfibel (Stand Juni 2025): 32 % der Landesfläche sind bewaldet. 117,
 Nach der Bundeswaldinventur 2022 sind die häufigsten Baumarten **Kiefer** (22 % des Holzbodens), Fichte (21 %), Buche (17 %) und Eiche (12 %). [[bwi22 6]]
 
 ### Hart- und Weichholz
-Holzarten werden nach ihrer Dichte eingeteilt: Liegt die Darrdichte (Dichte des völlig trockenen Holzes) **über 0,55 g/cm³**, spricht man von **Hartholz**, darunter von **Weichholz**. [[bnwdarr 1]]
+Die **Darrdichte** ist die durchschnittliche Rohdichte von trockenem Holz bei null Prozent Holzfeuchte. [[bnwdarr 1]]
 Das Holz der Fichte und der Weißtanne ist leicht und weich. [[wb 65]] Buchenholz ist dagegen sehr hart, zäh und abriebfest [[wb 20]], und das härteste einheimische Holz liefert die Hainbuche. [[wf 31]] „Hartholz“ wird nicht überall gleich verwendet: Im Gefahrstoffrecht zählen zu den krebserzeugenden Hartholzarten (TRGS 906) zum Beispiel auch Linde, Pappel und Weide. [[dg209044 30]]
 
 **Nagelprobe:** Nägel mit gleich vielen Hammerschlägen in verschiedene Hölzer schlagen und die Eindringtiefe vergleichen; **Sägeprobe:** Sägezüge zählen.
@@ -106,7 +106,6 @@ Schnittholz wird nach dem Querschnitt unterschieden: **Brett** (8–40 mm stark,
 
 ## Typische Fehler
 - „Einen Baum fällen ist immer schlecht für den Wald.“ Nachhaltig heißt: Es wird nur so viel Holz entnommen, wie nachwächst. [[wf 7]]
-- Hartholz stamme immer vom Laubbaum. Entscheidend ist die Dichte des trockenen Holzes. [[bnwdarr 1]]
 - Ein Brett verändere sich nicht mehr. Holz schrumpft beim Trocknen und quillt bei Nässe. [[wb 20]]
 - Holzstapel im Wald werden als Klettergerüst benutzt. Das ist sehr gefährlich und verboten. [[wf 84]]
 
@@ -155,11 +154,9 @@ Schnittholz wird nach dem Querschnitt unterschieden: **Brett** (8–40 mm stark,
 - das Lignin: natürlicher Klebstoff, der die Holzfasern verklebt und das Holz hart und fest macht [[wb 21]]
 - die Borke: äußere, wasserdichte Schicht, die den Stamm schützt [[wb 63]]
 - das Kambium: Wachstumsgewebe unter der Rinde [[wb 9]]
-- die Fotosynthese: Aus Sonne, Wasser und Kohlendioxid erzeugen Bäume Sauerstoff und Zucker [[wf 82]]
+- die Fotosynthese: Aus Sonne, Wasser und Kohlendioxid erzeugen Bäume Sauerstoff und Zucker [[wf 79]]
 - das Kohlendioxid: wird im Holz als Kohlenstoff gespeichert [[wf 82]]
-- das Hartholz: Holz mit einer Darrdichte über 0,55 g/cm³ [[bnwdarr 1]]
-- das Weichholz: Holz mit einer Darrdichte unter 0,55 g/cm³ [[bnwdarr 1]]
-- die Darrdichte: Dichte des völlig trockenen Holzes [[bnwdarr 1]]
+- die Darrdichte: Rohdichte von trockenem Holz bei null Prozent Holzfeuchte [[bnwdarr 1]]
 - quellen: Unterhalb des Fasersättigungspunkts (bei den meisten Holzarten um 30 % Holzfeuchte) kann Holz quellen [[urwfho 1]]
 - schwinden: Unterhalb des Fasersättigungspunkts (bei den meisten Holzarten um 30 % Holzfeuchte) kann Holz schwinden [[urwfho 1]]
 - die Nagelprobe

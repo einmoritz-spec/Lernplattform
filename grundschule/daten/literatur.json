@@ -48354,5 +48354,49 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "dwdsdank",
+    "kurz": "DWDS: dank",
+    "titel": "dank",
+    "autoren": "",
+    "verlag": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/dank",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.dwds.de/wb/dank",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwdsschar",
+    "kurz": "DWDS: Scharniergelenk",
+    "titel": "Scharniergelenk",
+    "autoren": "",
+    "verlag": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Scharniergelenk",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.dwds.de/wb/Scharniergelenk",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]

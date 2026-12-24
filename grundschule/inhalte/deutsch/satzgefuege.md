@@ -67,8 +67,8 @@ Ein Nebensatz übernimmt die Aufgabe eines Satzglieds oder eines Attributs. [[gr
 
 Steht der Nebensatz vor dem Hauptsatz, besetzt er dessen Vorfeld; er kann auch im Mittelfeld eingeschoben oder im Nachfeld stehen. [[gramvg 1]]
 
-### Relativsatz [[gsg 121]]
-Der Relativsatz ist ein Nebensatz, der mit einem **Relativpronomen** (*der, die, das*) beginnt. Es bezieht sich auf ein Wort im Hauptsatz, steht oft direkt dahinter und stimmt in Geschlecht und Zahl mit ihm überein: *Dort sitzt ein Junge, der auf den Bus wartet.* Den Fall bestimmt seine Rolle im Nebensatz (*dessen, dem, den*); oft steht eine Präposition davor (*auf dem ich sonst sitze*). [[gsg 120]]
+### Relativsatz [[gsg 120–121]]
+Der Relativsatz ist ein Nebensatz, der mit einem **Relativpronomen** (*der, die, das*) beginnt. Es bezieht sich auf ein Wort im Hauptsatz, steht oft direkt dahinter und stimmt in Geschlecht und Zahl mit ihm überein: *Dort sitzt ein Junge, der auf den Bus wartet.* Den Fall bestimmt seine Rolle im Nebensatz (*dessen, dem, den*); oft steht eine Präposition davor (*auf dem ich sonst sitze*). [[gsg 120–121]]
 
 Relativsätze werden auch mit W-Wörtern angeschlossen und können sich auf einen ganzen Satz beziehen (*Sie schrieb einen Roman, was alle überraschte.*). Ein **einschränkender** (restriktiver) Relativsatz legt fest, wer gemeint ist (*die Frau, die den Roman geschrieben hat*). Ein **zusätzlich erläuternder** (appositiver) gibt nur eine Information über jemanden, der schon feststeht (*Petra, die übrigens einen Roman geschrieben hat, ist vierzig.*). [[gramrel 1]]
 

@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Knochen, Gelenke und Muskeln – wie wir uns bewegen und warum Bewegung gesund ist.
 lehrplan: lsa-s34-mensch, he-s-natur, th26-s-1, th26-s-5, th15-s-2, pr-nawi-tb4, pr-ges
 bild: sachunterricht/skelett.svg
-buch: iqsk 1 | iqws 1 | iqkn 1 | iqha 1 | iqfu 1 | iqsch 1 | iqkni 1 | iqseh 1 | lef 43, 45 | iqge 1 | iqhue 1 | gbbew 1 | iqmu 1 | bzgahalt 3, 3–4, 4, 5, 7, 9, 17 | gvmus 1 | gvske 1 | gvgel 1 | bietenhard18 74 | idwranz 1 | ruepf16 25–26
+buch: iqsk 1 | iqws 1 | iqkn 1 | iqha 1 | iqfu 1 | iqsch 1 | iqkni 1 | iqseh 1 | lef 43, 45 | iqge 1 | iqhue 1 | gbbew 1 | iqmu 1 | bzgahalt 3, 3–4, 4, 5, 7, 9, 17 | gvmus 1 | gvske 1 | gvgel 1 | bietenhard18 74 | idwranz 1 | ruepf16 25–26 | dwdsschar 1
 schlagworte: Skelett, Knochen, Gelenke, Muskeln, Wirbelsäule, Schädel, Rippen, Beuger, Strecker, Bewegung, Haltung, Kugelgelenk, Scharniergelenk, Sitzhaltung
 ---
 ## Sachinfo
@@ -33,7 +33,7 @@ Die meisten Gelenke sind bewegliche Verbindungen zwischen zwei Knochen. Bei ihne
 
 Gelenkformen:
 - **Kugelgelenk** (Schulter, Hüfte): in viele Richtungen; die Schulter ist das beweglichste Gelenk des Körpers [[iqsch 1]]
-- **Scharniergelenk** (Ellenbogen, Finger): wie eine Tür. Das **Knie** lässt sich beugen, strecken und etwas drehen, es ist ein Dreh-Scharniergelenk [[iqkni 1]]
+- **Scharniergelenk** (Ellenbogen, Finger): erlaubt nur Beugen und Strecken, wie bei einer Tür. [[dwdsschar 1]] Das **Knie** lässt sich beugen, strecken und etwas drehen, es ist ein Dreh-Scharniergelenk [[iqkni 1]]
 - **Drehgelenk** (Zapfengelenk zwischen Elle und Speiche): dreht sich um die Längsachse des Knochens [[gvgel 1]]
 - **Sattelgelenk** (Daumen): vor und zurück sowie zur Seite [[gvgel 1]]
 

@@ -38,7 +38,7 @@ An Pflanzen, deren verwelkte Blüten stehen bleiben, entstehen Früchte, währen
 ### Zweijährige [[lkb 113]]
 Sie werden **im Sommer ausgesät** und überwintern als **Rosette**. Erst im **zweiten Jahr** entwickelt sich der Blütenstand. Nach der Samenreife sterben sie ab. Sät man sie jährlich aus, hat man immer Pflanzen im Rosetten- und im blühenden Stadium. Entfernt man abgeblühte Teile, bilden sie neue Blüten.
 
-### Fleißige Wanderinnen [[gaf 12]]
+### Fleißige Wanderinnen [[gaf 13]]
 Abwechslung im Garten gesucht? Mit Sommerblumen sind jedes Jahr neue Kombinationen möglich. Viele ein- und zweijährige Pflanzen wandern durch den Garten, wenn die Samenstände ausreifen dürfen und die verwelkten Blüten nicht zu früh abgeschnitten werden. Dadurch erhält der Garten ein lebendiges Bild, das in jedem Jahr ein wenig anders aussieht. Noch ein Vorteil: Man spart sich viel gärtnerische Mühe, weil die Pflanzen die Aussaat selbst übernehmen und sich im Garten verbreiten. Für Wildbienen, Hummeln und andere Insekten wird so eine feste Nahrungsquelle geschaffen, die ausgiebig genutzt wird und den heimischen Garten zu einem dauerhaften Treffpunkt für die Tiere werden lässt. [[gaf 13]]
 
 ### Stauden [[lkb 113]]

@@ -14,7 +14,7 @@ Ein **Baum** ist eine hohe Holzpflanze, die meist über 3 m hoch wird und in der
 
 ### Aufbau: Stamm, Wurzel und Krone
 - **Rinde und Borke:** Außen schützt die **Borke**, die vor allem aus Korkzellen besteht und wasserdicht ist, den Stamm vor Kälte, Hitze, Verletzungen und Krankheitserregern. [[wb 63]]
-- **Kambium:** Unter der Rinde liegt ein dünnes Bildungsgewebe, das abwechselnd nach innen und nach außen neue Zellen abgibt. Von ihm geht das **Dickenwachstum** aus. [[spkam 1]]
+- **Kambium:** Unter der Rinde liegt ein dünnes Bildungsgewebe, das abwechselnd nach innen und nach außen neue Zellen abgibt. Von ihm geht das **Dickenwachstum** aus. [[spkam 1]] [[wb 9]]
 - **Leitungsbahnen:** Das Wasser steigt im **Xylem**, dem Holzteil, nach oben; angetrieben wird es vor allem durch die Verdunstung an den Blättern. [[spwtr 1]] Die in den Blättern erzeugten Zuckerverbindungen werden über die Leitungsbahnen dorthin transportiert, wo der Baum sie zum Wachsen braucht. [[wb 24]]
 - **Wurzeln:** Eine **Pfahlwurzel** reicht tief in den Boden, verankert den Baum gegen Stürme und erschließt tiefe Wasser- und Nährstoffvorräte, etwa bei Kiefer und Weißtanne. [[wb 47, 63]]
 

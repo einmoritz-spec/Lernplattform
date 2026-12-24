@@ -10,9 +10,9 @@ buch: lkb 147, 159–162, 183–188 | mat 6.1, 4.7 | gaf 3, 40–43, 48–51 | l
 schlagworte: Gartenjahr, Jahreszeiten, Frühling, Sommer, Herbst, Winter, Arbeitskalender, Frost, Eisheilige, Wetter, Regenmesser, Gießen, Regenwasser, Wasser sparen, Mulchen, Klimawandel, Trockenheit, Hitze
 ---
 ## Sachinfo
-### Tag und Jahr: zeitliche Rhythmen [[lkb 160]]
+### Tag und Jahr: zeitliche Rhythmen [[lkb 159–160]]
 Als Bewohner der Nordhalbkugel erleben wir den **Sonnenaufgang im Osten**, den Höchststand der Sonne mittags im **Süden** und den Sonnenuntergang im **Westen**. Der **Tageslauf** entsteht durch die **Drehung der Erde um die eigene Achse**: Auf der sonnenzugewandten Seite ist Tag, auf der abgewandten Nacht. Im Garten gibt es Tagesrhythmen, zum Beispiel im Gesang der Vögel (Vogeluhr), bei Blättern (Schlafbewegungen) und Blüten (Blumenuhr) sowie im Pollen- und Nektarangebot und bei den Blütenbesuchern.
-Der **Jahreslauf** entsteht, weil die Erde in einem Jahr einmal die Sonne umläuft und sich dabei rund **365 Tage** lang um ihre eigene, **geneigte Achse** dreht. [[lkb 159]] Ihre Bahn ist kein exakter Kreis, sondern eine **Ellipse**. Die Jahreszeiten entstehen aber nicht durch den wechselnden Abstand zur Sonne, der nur eine untergeordnete Rolle spielt, sondern durch die um **23,5°** geneigte Erdachse: Ein halbes Jahr ist die Nordhalbkugel der Sonne zugewandt, das andere die Südhalbkugel. [[dwdjz 1]] Im Winter treffen die Strahlen flacher auf, und die Sonne scheint täglich etwa 8 Stunden kürzer als im Sommer; deshalb ist es kälter, obwohl die Erde der Sonne dann sogar etwas näher ist. [[taenzer14 164]] Mittags steht die Sonne bei uns zur **Sommersonnenwende am 21. Juni** am höchsten und zur **Wintersonnenwende am 21. Dezember** am niedrigsten. Dann steht die Sonne nur sehr flach und wenige Stunden am Himmel. Nach einem vollen Umlauf beginnt ein neues Jahr mit Frühling, Sommer, Herbst und Winter und den wiederkehrenden Tätigkeiten im Garten. Der Schulgarten ist ein sehr guter Ort, um zeitliche Zyklen bewusst wahrzunehmen. [[lkb 159]]
+Der **Jahreslauf** entsteht, weil die Erde in einem Jahr einmal die Sonne umläuft und sich dabei rund **365 Tage** lang um ihre eigene, **geneigte Achse** dreht. [[lkb 159]] Ihre Bahn ist kein exakter Kreis, sondern eine **Ellipse**. Die Jahreszeiten entstehen aber nicht durch den wechselnden Abstand zur Sonne, der nur eine untergeordnete Rolle spielt, sondern durch die um **23,5°** geneigte Erdachse: Ein halbes Jahr ist die Nordhalbkugel der Sonne zugewandt, das andere die Südhalbkugel. [[dwdjz 1]] Im Winter treffen die Strahlen flacher auf, und die Sonne scheint täglich etwa 8 Stunden kürzer als im Sommer; deshalb ist es kälter, obwohl die Erde der Sonne dann sogar etwas näher ist. [[taenzer14 164]] Mittags steht die Sonne bei uns zur **Sommersonnenwende am 21. Juni** am höchsten und zur **Wintersonnenwende am 21. Dezember** am niedrigsten. Dann steht die Sonne nur sehr flach und wenige Stunden am Himmel. Nach einem vollen Umlauf beginnt ein neues Jahr mit Frühling, Sommer, Herbst und Winter und den wiederkehrenden Tätigkeiten im Garten. Der Schulgarten ist ein sehr guter Ort, um zeitliche Zyklen bewusst wahrzunehmen. [[lkb 159–160]]
 
 ### Der Lerngartenkalender: Jahreslauf im Garten [[mat 6.1]]
 Das Material 6.1 hat für jeden Monat Spalten für **Beobachtungen** und **Arbeiten im Garten**, jeweils mit Platz für eigene Eintragungen.
@@ -175,10 +175,10 @@ Mulchen des Bodens um die Pflanzen herum kann Wasser sparen. [[lkb 41]] Zwei Tö
 
 ## Wortschatz
 ### Tag, Jahr und Jahreszeiten
-- der Tageslauf: entsteht durch die Drehung der Erde um die eigene Achse; auf der sonnenzugewandten Seite ist Tag, auf der abgewandten Nacht [[lkb 160]]
+- der Tageslauf: entsteht durch die Drehung der Erde um die eigene Achse; auf der sonnenzugewandten Seite ist Tag, auf der abgewandten Nacht [[lkb 159]]
 - der Jahreslauf: entsteht, weil die Erde mit geneigter Achse in einem Jahr einmal die Sonne umläuft [[lkb 159]]
-- die Sommersonnenwende: am 21. Juni; mittags steht die Sonne bei uns am höchsten [[lkb 160]]
-- die Wintersonnenwende: am 21. Dezember; die Sonne steht mittags am niedrigsten, nur sehr flach und wenige Stunden am Himmel [[lkb 160]]
+- die Sommersonnenwende: am 21. Juni; mittags steht die Sonne bei uns am höchsten [[lkb 159]]
+- die Wintersonnenwende: am 21. Dezember; die Sonne steht mittags am niedrigsten, nur sehr flach und wenige Stunden am Himmel [[lkb 159–160]]
 - die Eisheilige: 11. Mai Mamertus bis 15. Mai Kalte Sophie; Merksatz: Pflanze nie vor der Kalten Sophie! [[mat 6.1]]
 - die Schafskälte: 4.–20. Juni; Kälteeinbruch Anfang Juni [[mat 6.1]]
 - die Schutzzeit: 1. März bis 30. September für Hecken, Wallhecken, Gebüsche, Röhricht und Schilf [[mat 6.1]]
