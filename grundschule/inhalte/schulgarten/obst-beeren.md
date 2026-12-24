@@ -115,7 +115,7 @@ Obst enthält Vitamine, Mineralstoffe, Ballaststoffe, sekundäre Pflanzenstoffe 
 Alltagssprachlich sind Beeren kleine, saftige, meist intensiv gefärbte Früchte mit kleinen Kernen. Für Biologen sind **Beeren** saftige oder luftgefüllte Früchte mit mehreren Samen, die aus einem Fruchtknoten hervorgegangen sind.
 - Heidelbeere, Johannisbeere, Stachelbeere und Weinbeere sind Beeren, auch für Biologen.
 - **Himbeere und Brombeere** sind aus vielen Steinfrüchten zusammengesetzt, also „Sammelsteinfrüchte“.
-- Die kleinen Kerne auf der **Erdbeere** sind viele kleine Nussfrüchte auf einer fleischig verdickten Blütenstandsachse: „Sammelnussfrüchte“, genauso wie die Hagebutte. Weil nicht allein der Fruchtknoten die Frucht bildet, spricht man auch von einer **Scheinfrucht**; die Erdbeere gehört wie die Hagebutte zu den Rosengewächsen. [[gaf 23]]
+- Die kleinen Kerne auf der **Erdbeere** sind viele kleine Nussfrüchte auf einer fleischig verdickten Blütenachse: „Sammelnussfrüchte“, genauso wie die Hagebutte. Weil nicht allein der Fruchtknoten die Frucht bildet, spricht man auch von einer **Scheinfrucht**; die Erdbeere gehört wie die Hagebutte zu den Rosengewächsen. [[gaf 23]]
 - Dafür zählen Biologen Bananen, Melonen, Gurken, Tomaten, Zucchini und Kürbis zu den Beeren. Kürbis nennt man wegen der harten Schale „Panzerbeere“.
 
 ### Erdbeeren [[lkb 102–103]]
@@ -359,7 +359,7 @@ Vier Sorten mit je sechs Pflanzen anbauen und im nächsten Jahr nach Geschmack, 
 ### Beeren
 - die Beere: Für Biologen saftige oder luftgefüllte Früchte mit mehreren Samen, die aus einem Fruchtknoten hervorgegangen sind [[lkb 102]]
 - die Sammelsteinfrucht: Himbeere und Brombeere sind aus vielen Steinfrüchten zusammengesetzt [[lkb 102]]
-- die Sammelnussfrucht: Die kleinen Kerne der Erdbeere sind viele kleine Nussfrüchte auf einer fleischig verdickten Blütenstandsachse, genauso wie bei der Hagebutte [[lkb 102]]
+- die Sammelnussfrucht: Die kleinen Kerne der Erdbeere sind viele kleine Nussfrüchte auf einer fleischig verdickten Blütenachse, genauso wie bei der Hagebutte [[lkb 102]]
 - die Panzerbeere: So nennt man den Kürbis wegen der harten Schale [[lkb 102]]
 - die Erdbeere: Reihenabstand 60 cm, Pflanzabstand 30 cm; spätestens im 3. Jahr lässt der Ertrag nach, dann zieht das Beet um [[lkb 102–103]]
 - die Himbeere: Waldrandpflanze; braucht ständige Bodenbedeckung mit Mulch und eine Rankhilfe (Drahtspalier) [[lkb 103]] {bild: schulgarten/fibel/himbeere.webp}

@@ -18,7 +18,7 @@ Im Deutschunterricht wird viel über Literatur gesprochen – ob das echte Gespr
 - **Partizipierende Leitung:** Nach der Themenzentrierten Interaktion leitet die Lehrkraft das Gespräch und bringt sich zugleich mit eigenen echten Wahrnehmungen und Fragen ein. [[steinb10 3–4]]
 
 ### Herkunft und theoretische Grundlagen [[haerste14 1, 5, 11]]
-Über Literatur wird seit Langem gesprochen. Seine höchste gesellschaftliche Ausprägung fand das im **literarischen Salon** der Romantik um 1800. [[haerste14 5]] Ein lange verbreitetes Muster des Unterrichtsgesprächs geht auf die **sokratische**, auf Platon zurückgehende und seit der Aufklärung bevorzugte Idee zurück, die Lehrperson könne durch gezielte Fragen zur richtigen Antwort führen. Bis in die 1980er-Jahre galt das Gespräch als die Methode der Wahl im Literaturunterricht der Oberstufe. [[haerste14 1]]
+Über Literatur wird seit Langem gesprochen. Seine höchste gesellschaftliche Ausprägung fand das im **literarischen Salon** der Romantik um 1800. [[haerste14 5]] Ein lange verbreitetes Muster des Unterrichtsgesprächs geht auf die **sokratische**, auf Platon zurückgehende und seit der Aufklärung bevorzugte Idee zurück, die Lehrperson könne durch gezielte Fragen zur richtigen Antwort führen. Bis in die 1980er-Jahre galt das Gespräch als die Methode der Wahl im Literaturunterricht der Sekundarstufen I und II. [[haerste14 1]]
 
 Das Heidelberger Modell begründet das Gespräch dagegen verstehenstheoretisch. Wichtige Impulse gibt Manfred Frank, der zwischen der **Hermeneutik** (Lehre vom Verstehen) Schleiermachers und der Dekonstruktion Derridas vermittelt. Der Begriff des Verstehens steht damit im Zentrum der Begründung. [[haerste14 11]]
 

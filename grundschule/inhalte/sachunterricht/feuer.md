@@ -48,7 +48,7 @@ Ordnung nach Brennbarkeit im Arbeitsblatt: **brennt nicht** – Backstein, Eimer
 
 ### Löschen
 Nimmt man eine der drei Grundvoraussetzungen einer Verbrennung weg, geht das Feuer aus: [[lfr 44]]
-- **Luft – Ersticken** (z. B. Glas über die Kerze, Deckel auf den Topf) [[lfr 44]]
+- **Luft – Ersticken** (z. B. Glas über die Kerze, Deckel auf den Topf) [[lfr 44–45, 50–51]]
 - **Stoff – Entfernen**
 - **Temperatur – Kühlen**
 
@@ -132,7 +132,7 @@ In Schulen und anderen öffentlichen Gebäuden sind Rauchmelder dagegen mit eine
 ### Der Notruf
 Ist eine Gefahr erkannt, muss schnell und richtig gehandelt werden, ohne sich dabei selbst in Gefahr zu bringen. [[lfr 142]]
 
-Die europaweit gültige Notrufnummer für Feuerwehr und Rettungsdienst ist **112**. Die **fünf W**: [[lfr 142–143]]
+Die europaweit gültige Notrufnummer für Feuerwehr und Rettungsdienst ist **112**. Die **fünf W**: [[lfr 142–144]]
 1. **Wer** meldet?
 2. **Wo** ist es passiert?
 3. **Was** ist passiert?
@@ -232,7 +232,7 @@ Ein dickes Holzstück, Holzspäne oder einen dünnen Holzstab und einen Kieselst
 - die brennbare Flüssigkeit: bei ihr brennen nur die Dämpfe; kaltes Benzin brennt, kaltes Dieselöl erst erwärmt [[lfr 58–59]]
 ### Löschen
 - löschen: eine der drei Grundvoraussetzungen wegnehmen, dann geht das Feuer aus [[lfr 44]]
-- das Ersticken: Löschen durch Wegnehmen der Luft, z. B. Glas über die Kerze oder Deckel auf den Topf [[lfr 44]]
+- das Ersticken: Löschen durch Wegnehmen der Luft, z. B. Glas über die Kerze oder Deckel auf den Topf [[lfr 44–45, 50–51]]
 - das Entfernen: Löschen durch Wegnehmen des Stoffes [[lfr 44]]
 - das Kühlen: Löschen durch Senken der Temperatur [[lfr 44]]
 - das Kohlenstoffdioxid: löscht die Kerzenflamme, weil es die Luft verdrängt [[lfr 53–55]]
@@ -256,7 +256,7 @@ Ein dickes Holzstück, Holzspäne oder einen dünnen Holzstab und einen Kieselst
 - die Brandmeldeanlage: in Schulen und öffentlichen Gebäuden mit den Rauchmeldern verbunden [[lfr 84]]
 ### Notruf und Warnung
 - der Notruf: Anruf bei der europaweit gültigen Nummer 112 für Feuerwehr und Rettungsdienst [[lfr 142–143]]
-- die fünf W: Wer meldet? Wo ist es passiert? Was ist passiert? Wie viele sind betroffen? Warten auf Rückfragen! [[lfr 142–143]]
+- die fünf W: Wer meldet? Wo ist es passiert? Was ist passiert? Wie viele sind betroffen? Warten auf Rückfragen! [[lfr 142–144]]
 - die Leitstelle: nimmt den Notruf an, stellt Rückfragen und löst den Alarm aus [[lfr 146]]
 - die Alarmzeit: Zeit vom Notruf bis zur Ankunft der Feuerwehr am Ort des Geschehens [[lfr 147]]
 - die Sirene: dreimal an- und abschwellender Ton alarmiert die Feuerwehr; einminütiger Heulton warnt, einminütiger gleichbleibender Ton entwarnt [[lfr 148]]

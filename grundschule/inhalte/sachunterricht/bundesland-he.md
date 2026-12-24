@@ -6,14 +6,14 @@ kurz: Landkreise, Städte, Flüsse, Mittelgebirge und Besonderheiten Hessens.
 laender: he
 lehrplan: he-s-raum, he-s-zeit, th26-s-15, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-he.svg
-buch: khp26 1 | hlt24 1 | tihe20 1 | rpks 1 | unjb21 1 | hehoh 1 | hesist 14, 17, 8, 22, 45, 47, 53, 41, 66, 68, 70, 16–17, 8–9, 70–71, 64–65, 44–45, 46–47, 52–53, 40–41 | adaerde18 224–225 | schubert18 150 | herdat 1, 2 | bpbhe 1 | hlguek 1 | hlschief 1 | hlvogel 9, 21, 11, 17 | hlklima 15, 17, 23, 24 | ubahe 1 | hewist 1 | hevfass 51, 71 | hemuehl 18, 8, 21, 19 | dsland 1 | bfnbuche 1 | grimmcas 1 | bpbsgh 1
+buch: khp26 1 | hlt24 1 | tihe20 1 | rpks 1 | unjb21 1 | hehoh 1 | hesist 14, 17, 8, 22, 45, 47, 53, 41, 66, 68, 70, 16–17, 8–9, 70–71, 64–65, 44–45, 46–47, 52–53, 40–41 | adaerde18 224–225 | schubert18 150 | herdat 2 | bpbhe 1 | hlguek 1 | hlschief 1 | hlvogel 9, 21, 11, 17 | hlklima 15, 17, 23, 24 | ubahe 1 | hewist 1 | hevfass 51, 71 | hemuehl 18, 8, 21, 19 | dsland 1 | bfnbuche 1 | grimmcas 1 | bpbsgh 1
 schlagworte: Hessen, Wiesbaden, Frankfurt, Kassel, Darmstadt, Main, Rhein, Lahn, Fulda, Rhön, Wasserkuppe, Vogelsberg, Taunus, Odenwald, Nationalpark Kellerwald-Edersee, Grube Messel, Brüder Grimm, Landkreise
 ---
 ## Sachinfo
 ### Hessen im Überblick
 **Hessen** liegt in der **Mitte Deutschlands**. Ende 2025 hatte es rund **6,28 Millionen Einwohner** [[dsland 1]], auf einer Fläche von 21 115 km². Nach der Bevölkerung ist es das fünftgrößte, nach der Fläche das siebtgrößte Bundesland. [[bpbhe 1]] Nachbarländer sind Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Baden-Württemberg, Bayern und Thüringen. [[khp26 1]] Hessen ist in **drei Regierungsbezirke** (Darmstadt, Gießen, Kassel) gegliedert. [[hlt24 1]]
 
-**Landeshauptstadt** ist **Wiesbaden**. Die größte Stadt ist **Frankfurt am Main**, danach folgen Wiesbaden, Kassel, Darmstadt und Offenbach. [[hlt24 1]] Ende 2025 hatte Frankfurt rund 761 000 Einwohner, Wiesbaden rund 289 000, Kassel 197 000, Darmstadt 168 000 und Offenbach 133 000. [[herdat 1]] Im Durchschnitt leben 297 Menschen auf einem Quadratkilometer. [[herdat 2]]
+**Landeshauptstadt** ist **Wiesbaden**. Die größte Stadt ist **Frankfurt am Main**, danach folgen Wiesbaden, Kassel, Darmstadt und Offenbach. [[hlt24 1]] Ende 2024 hatte Frankfurt rund 756 000 Einwohner, Wiesbaden rund 289 000, Kassel 197 000, Darmstadt 167 000 und Offenbach 133 000. [[herdat 2]] Im Durchschnitt leben 297 Menschen auf einem Quadratkilometer. [[herdat 2]]
 
 **Frankfurt** hat mehr als 200 Kreditinstitute und eine der weltweit größten Wertpapierbörsen, seit dem Mittelalter ist es eine wichtige Messestadt. Der Flughafen ist mit rund 81 000 Beschäftigten die größte Arbeitsstätte Deutschlands. [[hesist 16–17]] Auch die Europäische Zentralbank hat ihren Sitz in Hessen. [[hesist 8–9]]
 

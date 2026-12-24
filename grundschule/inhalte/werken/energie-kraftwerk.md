@@ -37,7 +37,7 @@ Der Anteil der **erneuerbaren Energien** am Bruttostromverbrauch in Deutschland 
 Auch Wind und Wasserkraft gehen auf die Sonne zurück: Sie erwärmt die Erde ungleich, so entsteht Wind. Und sie lässt Wasser verdunsten, das als Regen wieder herabfällt. [[uiuerz 1]]
 
 ### Erneuerbare Energien vergleichen
-Erneuerbare Energien lassen sich nach ihrer Nutzung ordnen und vergleichen: [[swk 21]]
+Erneuerbare Energien lassen sich unter verschiedenen Gesichtspunkten vergleichen: [[swk 21]]
 
 - **Erneuerbare Energiequellen:** Sonnenlicht (Photovoltaik), Sonnenwärme (Solarthermie), Wasserkraft, Windkraft, Biomasse [[swk 21]]
 - **Thematische Schwerpunkte:** Umweltfreundlichkeit, Kostenfaktor (kurz-, mittel- und langfristig), Einsatzmöglichkeiten, Effektivität, Nutzungsdauer [[swk 21]]

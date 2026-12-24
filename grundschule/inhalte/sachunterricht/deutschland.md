@@ -23,7 +23,7 @@ Von der Küste bis zu den Alpen lassen sich fünf Großlandschaften unterscheide
 - **Alpen**
 
 ### Wie die Landschaften entstanden sind
-Die heutigen **Mittelgebirge** sind die Reste älterer Gebirge, der **Varisziden**. [[natgeo 34]] In Süddeutschland und im Weser- und Leinebergland prägen **Schichtstufen** und Schichtrippen das Bild. [[natgeo 34]] Die Entstehung der **Alpen** begann in der Kreidezeit und dauert bis heute an; der Schutt der aufsteigenden Berge lagerte sich im **Alpenvorland** als **Molasse** ab. [[natgeo 34]] Den Norden haben die Eiszeiten geformt: Das Inlandeis schliff den Untergrund ab und hinterließ beim Rückzug mächtige Ablagerungen. [[natgeo 35]]
+Die heutigen **Mittelgebirge** sind die Reste älterer Gebirge, der **Varisziden**. [[natgeo 33]] In Süddeutschland und im Weser- und Leinebergland prägen **Schichtstufen** und Schichtrippen das Bild. [[natgeo 33]] Die Entstehung der **Alpen** begann in der Kreidezeit und dauert bis heute an; der Schutt der aufsteigenden Berge lagerte sich im **Alpenvorland** als **Molasse** ab. [[natgeo 33]] Den Norden haben die Eiszeiten geformt: Das Inlandeis schliff den Untergrund ab und hinterließ beim Rückzug mächtige Ablagerungen. [[natgeo 35]]
 
 ### Klima
 Deutschland gehört zur Zone des warm-gemäßigten Regenklimas der mittleren Breiten. Überwiegend westliche Winde bringen das ganze Jahr über feuchte Luft vom Atlantik. [[hlklima 15]] Im Zeitraum 1991 bis 2019 fielen im Mittel 794 mm Niederschlag im Jahr. [[lsaklim 20]] Regional gibt es Unterschiede: In Hessen etwa fallen die meisten Niederschläge in den Mittelgebirgen [[hlklima 23]], und die Gebiete im Regenschatten des Harzes sind besonders trocken. [[lsaklim 20]]
