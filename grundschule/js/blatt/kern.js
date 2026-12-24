@@ -344,7 +344,7 @@ function satzRoh(inhalt, o) {
           svg += `<line x1="${r2(xx)}" x2="${r2(xx + s.w)}" y1="${r2(bl + d * .16)}" y2="${r2(bl + d * .16)}" stroke="${FARBE.linie}" stroke-width=".3"/>`;
           if (o.loes && s.loes) svg += textEl(xx + s.w / 2, bl, s.loes, { fam, size: sz, farbe: FARBE.loes, anchor: "mitte" });
         } else if (s.box != null) {
-          svg += `<rect x="${r2(xx)}" y="${r2(bl - d * .85)}" width="${r2(s.w)}" height="${r2(d * 1.1)}" fill="none" stroke="${FARBE.linie}" stroke-width=".3" rx=".6"/>`;
+          const kh = o.boxH || d * 1.1; svg += `<rect x="${r2(xx)}" y="${r2(bl - d * .3 - kh / 2)}" width="${r2(s.w)}" height="${r2(kh)}" fill="none" stroke="${FARBE.linie}" stroke-width=".3" rx=".6"/>`;
           if (o.loes && s.loes) svg += textEl(xx + s.w / 2, bl, s.loes, { fam, size: sz, farbe: FARBE.loes, anchor: "mitte" });
         } else if (s.kleb) { /* geschütztes Leerzeichen: nur Abstand */ }
         else if (s.lh) svg += lhWort(s, xx, bl, sz, f, d);
@@ -585,7 +585,7 @@ const S = {
   rect: (xx, y, w, h, o = {}) => `<rect x="${r2(xx)}" y="${r2(y)}" width="${r2(Math.max(0, w))}" height="${r2(Math.max(0, h))}" fill="${o.fill || "none"}"${o.farbe !== "none" ? ` stroke="${o.farbe || FARBE.linie}" stroke-width="${o.d || .3}"` : ""}${o.rx ? ` rx="${o.rx}"` : ""}${o.strich ? ` stroke-dasharray="${o.strich}"` : ""}/>`,
   kreis: (cx, cy, r, o = {}) => `<circle cx="${r2(cx)}" cy="${r2(cy)}" r="${r2(r)}" fill="${o.fill || "none"}"${o.farbe !== "none" ? ` stroke="${o.farbe || FARBE.linie}" stroke-width="${o.d || .3}"` : ""}/>`,
   pfad: (d, o = {}) => `<path d="${d}" fill="${o.fill || "none"}" stroke="${o.farbe || FARBE.linie}" stroke-width="${o.d || .3}" stroke-linecap="round" stroke-linejoin="round"${o.strich ? ` stroke-dasharray="${o.strich}"` : ""}/>`,
-  bild: (src, xx, y, w, h) => `<image href="${x(src)}" x="${r2(xx)}" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" preserveAspectRatio="xMidYMid meet"/>`,
+  bild: (src, xx, y, w, h) => svgBild(src, xx, y, w, h) || `<image href="${x(src)}" x="${r2(xx)}" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" preserveAspectRatio="xMidYMid meet"/>`,
   g: (xx, y, inhalt) => `<g transform="translate(${r2(xx)} ${r2(y)})">${inhalt}</g>`,
   // Kästchen/Karo-Raster
   karo: (xx, y, w, h, k, o = {}) => {
@@ -705,6 +705,68 @@ function lineaturGroesse(art, fam, fallback) {
   if (!l || !l.sys) return l?.einfach ? Math.min(fallback * 1.2, l.raster / PT * .55) : fallback;
   return l.sys[1] / (METRIK[fam] || METRIK.GS).xh / PT;
 }
+
+/* ---------- Eigene SVG-Bilder mit Wörtern: in der Schrift des Blatts ----------
+   Ein SVG in <image> kennt die Schriften des Blatts nicht und zeigt Arial. Darum wird es als verschachteltes <svg> eingesetzt.
+   Nur aus einer festen Liste von Elementen und Merkmalen neu aufgebaut (Blätter kommen auch von anderen, kein fremder Code);
+   ist etwas anderes darin, bleibt es ein gewöhnliches Bild. Ersetzt werden nur Arial, Andika, sans-serif und fehlende Angaben:
+   Wer eine andere Schrift nennt (Georgia auf einem Zifferblatt, Helvetica auf einem Plakat), meint sie und behält sie. */
+const SVGB_EL = new Set("svg g path line rect text tspan circle ellipse polygon polyline defs use title desc".split(" "));
+const SVGB_AT = new Set("viewBox transform d x y x1 x2 y1 y2 dx dy cx cy r rx ry points width height id href fill fill-opacity fill-rule stroke stroke-width stroke-opacity stroke-linecap stroke-linejoin stroke-miterlimit stroke-dasharray stroke-dashoffset opacity font-size text-anchor preserveAspectRatio".split(" "));
+const SVGB_WEG = new Set("xmlns xmlns:xlink version class role aria-label aria-hidden font-family font-weight font-style xml:space".split(" "));
+const svgbCache = new Map(); let svgbNr = 0;
+function svgBild(src, xx, y, w, h) {
+  if (typeof src !== "string" || !/^data:image\/svg\+xml/i.test(src) || typeof DOMParser === "undefined") return "";
+  const fam = bs(), key = fam + "|" + src;
+  if (SPAET[fam] && !SPAET[fam].da) svgbCache.delete(key);   // Schrift lädt noch: danach neu messen
+  if (!svgbCache.has(key)) { if (svgbCache.size > 80) svgbCache.clear(); let v = null; try { v = svgbLesen(src, fam); } catch { v = null; } svgbCache.set(key, v); }
+  const v = svgbCache.get(key); if (!v) return "";
+  const id = "sb" + (svgbNr = (svgbNr + 1) % 1e6) + "-";
+  return `<svg data-svgbild="1" x="${r2(xx)}" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" viewBox="${v.vb}" preserveAspectRatio="xMidYMid meet" pointer-events="none"><g fill="#000" stroke="none" stroke-width="1">${v.innen.replace(/\u0001/g, id)}</g></svg>`;
+}
+function svgbLesen(src, fam) {
+  const k = src.indexOf(","), roh = /;base64/i.test(src.slice(0, k)) ? new TextDecoder().decode(Uint8Array.from(atob(src.slice(k + 1)), c => c.charCodeAt(0))) : decodeURIComponent(src.slice(k + 1));
+  if (!/<text[\s>]/.test(roh)) return null;
+  const el = new DOMParser().parseFromString(roh, "image/svg+xml").documentElement;
+  if (el.localName !== "svg" || el.querySelector("parsererror")) return null;
+  const vb = el.getAttribute("viewBox") || `0 0 ${parseFloat(el.getAttribute("width")) || 0} ${parseFloat(el.getAttribute("height")) || 0}`;
+  if (!/^\s*-?[\d.]+([\s,]+-?[\d.]+){3}\s*$/.test(vb) || +vb.trim().split(/[\s,]+/)[2] <= 0) return null;
+  const nein = () => { throw new Error("SVG bleibt ein Bild"); };
+  const bau = (e, ctx) => {
+    const n = e.localName; if (!SVGB_EL.has(n) || (n === "svg" && e !== el)) nein();
+    if (n === "title" || n === "desc") return "";
+    let at = "", o = { ...ctx };
+    for (const a of e.attributes) {
+      const name = a.name === "xlink:href" ? "href" : a.name, v = a.value;
+      if (name === "font-size") o.fs = parseFloat(v) || nein();
+      if (name === "fill") o.fill = v;
+      if (name === "font-weight") o.fett = v === "bold" || +v >= 600;
+      if (name === "font-style") o.kursiv = v === "italic";
+      if (name === "font-family" && !/^\s*["']?(arial|andika|sans-serif)\b/i.test(v)) nein();
+      if (SVGB_WEG.has(name)) continue;
+      if (!SVGB_AT.has(name) || /url\(|javascript:/i.test(v)) nein();
+      if (e === el && ["viewBox", "width", "height", "x", "y", "preserveAspectRatio"].includes(name)) continue;
+      if (name === "href") { if (v[0] !== "#") nein(); at += ` href="#\u0001${x(v.slice(1))}"`; continue; }
+      if (name === "id") { at += ` id="\u0001${x(v)}"`; continue; }
+      if (name === "font-size" && (n === "text" || n === "tspan")) continue;
+      at += ` ${name}="${x(v)}"`;
+    }
+    if (n !== "text") { const innen = [...e.children].map(q => bau(q, o)).join(""); return e === el ? `<g${at}>${innen}</g>` : `<${n}${at}>${innen}</${n}>`; }
+    /* Text: Schrift des Blatts, so breit wie vorher in Arial (die Grundschrift wirkt bei gleicher Größe kleiner), höchstens 12 % größer; Großbuchstaben und Ziffern sind schon hoch genug */
+    const stuecke = [...e.childNodes].map(q => q.nodeType === 3 ? { t: q.data } : q.nodeType === 1 && q.localName === "tspan" && !q.children.length ? { t: q.textContent, q } : q.nodeType === 8 ? null : nein()).filter(Boolean);
+    const t = stuecke.map(s => s.t).join("").replace(/\s+/g, " ").replace(/…/g, "...").trim(), f = teileNachSchrift(t, fam).some(p => p.f !== fam) ? "Andika" : fam;
+    if (f === "Andika" && teileNachSchrift(t, "Andika").some(p => p.f !== "Andika" && !SONDER[p.t])) nein();
+    messCtx ||= document.createElement("canvas").getContext("2d");
+    messCtx.font = `${o.fett ? "bold " : ""}100px Arial, sans-serif`; const arial = messCtx.measureText(t).width, neu = mess(t, f, 100 / PT * 1, o.fett, o.kursiv) * 1;
+    const fs = (o.fs || 16) * Math.min(/[a-zäöüß]/.test(t) ? 1.12 : 1, neu ? arial / neu : 1), fett = o.fett && !ECHT(f);
+    if (fett) at = at.replace(/ stroke="none"/, "");
+    const ta = ` font-family="${f}" font-size="${r2(fs)}"${ECHT(f) && o.fett ? ' font-weight="bold"' : ""}${ECHT(f) && o.kursiv ? ' font-style="italic"' : ""}${fett && !/ stroke="/.test(at) ? ` stroke="${x(o.fill || "#000")}" stroke-width="${r2(fs * .045)}" stroke-linejoin="round"` : ""}`;
+    const teil = s => { if (!s.q) return x(s.t.replace(/\s+/g, " ").replace(/…/g, "...")); let a2 = ""; for (const a of s.q.attributes) { if (SVGB_WEG.has(a.name) || a.name === "font-size") continue; if (!["x", "y", "dx", "dy", "fill", "text-anchor"].includes(a.name) || /url\(/i.test(a.value)) nein(); a2 += ` ${a.name}="${x(a.value)}"`; } return `<tspan${a2}>${x(s.t)}</tspan>`; };
+    return `<text${at}${ta}>${stuecke.map(teil).join("")}</text>`;
+  };
+  return { vb: vb.trim(), innen: bau(el, {}) };
+}
+let messCtx = null;
 
 /* ---------- Arbeitsanweisungs-Symbole (10 × 10) ---------- */
 /* Arbeitsanweisungs-Symbole: einheitlich auf einem 24er-Raster, nur Linien mit runden Enden.
@@ -1138,8 +1200,9 @@ function teilBeschriften(r) {
   // Teile: eigene Teil-Flächen (data-teil, z. B. Päckchen-Aufgaben) oder die Element-Flächen (data-item)
   const sel = teilSvg.querySelector("rect[data-teil]") ? "rect[data-teil]" : "rect[data-item]", flaechen = new Map();
   for (const el of teilSvg.querySelectorAll(sel)) flaechen.set(el.getAttribute(sel.includes("teil") ? "data-teil" : "data-item"), box(el));
-  const texte = [...teilSvg.querySelectorAll("text")].map(el => ({ ...box(el), fs: parseFloat(el.getAttribute("font-size")) || 0 })).filter(t => t.w > .3);
-  const formen = [...teilSvg.querySelectorAll("text,line,path,rect:not([data-item]):not([data-teil]),circle,ellipse,polygon,polyline,image")].map(box).filter(b => b.w > .2 || b.h > .2);
+  const inBild = el => el.parentElement?.closest("[data-svgbild]");   // eingesetzte SVG-Bilder zählen als ein Bild
+  const texte = [...teilSvg.querySelectorAll("text")].filter(el => !inBild(el)).map(el => ({ ...box(el), fs: parseFloat(el.getAttribute("font-size")) || 0 })).filter(t => t.w > .3);
+  const formen = [...teilSvg.querySelectorAll("text,line,path,rect:not([data-item]):not([data-teil]),circle,ellipse,polygon,polyline,image,svg[data-svgbild]")].filter(el => !inBild(el)).map(box).filter(b => b.w > .2 || b.h > .2);
   teilSvg.innerHTML = "";
   // Reihen und Spalten erkennen (gleiche Oberkante bzw. gleiche linke Kante)
   const liste = [...flaechen.entries()].filter(([k]) => +k >= 0).map(([k, f]) => ({ k: +k, ...f }));

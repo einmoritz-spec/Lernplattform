@@ -129,7 +129,8 @@ baustein("wortzerlegen", {
   anw: ZV_ANW,
   f: [{ t: "lang", k: "text", l: "Wörter: Han[d] + tuch = Hände", zeilen: 7 }, { t: "an", k: "frage", l: "Eigenes Wort finden", standard: true }],
   render(d, c) {
-    const halb = c.w < 120, br = [], nr = (x, y, n, k = 1) => kr(x, y, 3.900 * k, { d: .5 }) + TX(c, x, y + 2.100 * k, String(n), { anchor: "mitte", size: c.size * k }); let s = "", y = 0;
+    const halb = c.w < 120, br = [], nr = (x, y, n, k = 1) => TX(c, x, y + 2.100 * k, "abc"[n - 1] + ")", { anchor: "mitte", size: c.size * k });   // Buchstaben, damit die Schritte nicht wie Aufgabennummern aussehen
+    let s = "", y = 0;
     const X = halb ? [36, 7, 50] : [36, 88, 134];
     if (halb) { let x = 0; const o = { size: c.size * .88 }, q = ZVS.map((t, i) => { const b = mm(c, t, .88) + 1, u = satzT(c, t, x + 7, .6, Math.max(b, 17), o); s += nr(x + 3, 3.300, i + 1, .72) + u.svg; x += 7 + b + 2.500; return u.h; }); y = Math.max(...q) + 3; }
     else { const q = ZVS.map((t, i) => { const u = satzT(c, t, X[i] + 10, .8, i === 2 ? 30 : 36); s += nr(X[i] + 4, 4, i + 1) + u.svg; return u.h; }); y = Math.max(9, ...q) + 2; }

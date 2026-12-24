@@ -112,7 +112,7 @@ function bogen(d, c) {
   const kopfH = c.doc && AB.kopfRender ? AB.kopfRender(c.doc, W0).h : 0;
   const frei = M.H - 2 * rand - kopfH - 4, doppelt = !!d.doppelt && (form === "check" || form === "smiley");
   const ziel = doppelt ? (frei - 8) / 2 : frei;
-  let fs = Math.min(c.size * .8, 13), r;
+  let fs = d.gr === "normal" ? c.size : Math.min(c.size * .8, 13), r;   // passt der Bogen nicht auf die Seite, wird die Schrift kleiner
   for (; fs >= 6.4; fs -= .5) { r = zeichne(d, c, fs, W0, m, form); if (r.h <= ziel) break; }
   if (!r) r = zeichne(d, c, 6.4, W0, m, form);
   if (!doppelt) return { h: r.h, svg: r.svg };
@@ -127,6 +127,7 @@ baustein("bewertung", {
   f: [
     { t: "wahl", k: "thema", l: "Thema", o: THEMEN() },
     { t: "wahl", k: "form", l: "Form", o: FORMEN },
+    { t: "wahl", k: "gr", l: "Schrift", o: [["", "Klein"], ["normal", "Wie das Blatt"]], std: "", gruppe: "aussehen" },
     { t: "an", k: "titelAn", l: "Überschrift", standard: true, gruppe: "aussehen" },
     { t: "an", k: "punkte", l: "Punkte anzeigen", wenn: d => d.form === "kind" || d.form === "klasse" },
     { t: "an", k: "name", l: "Namenszeile", wenn: d => d.form === "kind" || d.form === "check" },

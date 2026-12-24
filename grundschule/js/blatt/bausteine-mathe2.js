@@ -781,7 +781,7 @@ baustein("muster", {
   anw: MU_ANW.formen,
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["formen", "Formenmuster"], ["zahlen", "Zahlenfolge"], ["fehler", "Fehler finden"], ["wachsend", "Wachsendes Muster"]], gen: true },
     { t: "wahl", k: "wachs", l: "Muster", o: Object.entries(WACHS).map(([k, v]) => [k, v.name]), wenn: d => d.modus === "wachsend" },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 8, gen: true, wenn: d => d.modus !== "wachsend" }, { t: "wuerfel", wenn: d => d.modus !== "wachsend" }],
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 8, gen: true, wenn: d => d.modus !== "wachsend" }, { t: "zahl", k: "sh", l: "Kästchengröße (mm, 0 = passend)", min: 0, max: 20, gruppe: "aussehen", wenn: d => d.modus !== "wachsend" }, { t: "wuerfel", wenn: d => d.modus !== "wachsend" }],
   eigen: {
     titel: "Eigene Zahlenfolgen", modusK: "modus", modi: ["zahlen"],
     felder: [{ k: "eigFolge", l: "Zahlenfolgen", z: 4, beispiel: "3, 6, 9, 12, 15, 18, 21, 24\n50, 45, ?, 35, ?, ?, 20\n1, 2, 4, 8, 16, 32", platzhalter: "je Zeile eine Folge" }],
@@ -819,23 +819,23 @@ baustein("muster", {
     }
     if (!d.reihen || (!(d.eigenAn && d.modus === "zahlen") && d.reihen.length !== d.n) || (d.modus === "formen") !== !!d.reihen[0]?.kern) this.gen(d);
     if (d.modus === "formen") {
-      const r = 2.8, st = 8.2, anzahl = Math.floor((c.w - 2) / st);
+      const kg = +d.sh > 0 ? Math.max(6, +d.sh) : 0, f0 = kg ? kg / 7 : 1, r = 2.8 * f0, st = kg ? kg + 1.2 : 8.2, kh = kg || 8.8, anzahl = Math.max(6, Math.floor((c.w - 2) / st));
       d.reihen.forEach((rh, i) => {
         const folge = Array.from({ length: anzahl }, (_, k) => rh.el["ABC".indexOf(rh.kern[k % rh.kern.length])]), sicht = Math.min(anzahl - 4, rh.kern.length * 2 + 1);
-        folge.forEach(([art, f], k) => { const cx = 1 + st * k + st / 2; if (k < sicht) svg += formSvg(art, cx, y + 5, r, f); else { svg += S.rect(cx - st / 2 + .6, y + .6, st - 1.2, 8.8, { d: .25, farbe: "#c4ccd4", rx: 1 }); if (c.loes) svg += `<g opacity=".55">${formSvg(art, cx, y + 5, r, f)}</g>`; } });
-        y += 13; br.push(y - 1);
+        folge.forEach(([art, f], k) => { const cx = 1 + st * k + st / 2; if (k < sicht) svg += formSvg(art, cx, y + .6 + kh / 2, r, f); else { svg += S.rect(cx - st / 2 + .6, y + .6, st - 1.2, kh, { d: .25, farbe: "#c4ccd4", rx: 1 }); if (c.loes) svg += `<g opacity=".55">${formSvg(art, cx, y + .6 + kh / 2, r, f)}</g>`; } });
+        y += kh + 4.2; br.push(y - 1);
       });
       return { h: y - 3, svg, br };
     }
-    const kw = Math.min(16, (c.w - 4) / 8);
+    const kh = +d.sh > 0 ? Math.max(6, +d.sh) : 8, kw = Math.min(Math.max(16, kh * 1.4 + 2), (c.w - 4) / 8), ty = kh / 2 + 1.6;
     d.reihen.forEach((f, i) => {
       const zeigen = d.modus === "fehler" ? 8 : 4;
       f.a.forEach((v, k) => {
-        const x = k * kw; svg += S.rect(x, y, kw - 2, 8, { d: .3, rx: 1 });
-        if (f.sicht ? f.sicht.includes(k) : k < zeigen) { const wert = d.modus === "fehler" && k === f.fi ? f.falsch : v; svg += txt(x + (kw - 2) / 2, y + 5.6, zahl(wert), { ...o, size: c.size * (String(wert).length > 3 ? .8 : .95), anchor: "mitte" }); if (c.loes && d.modus === "fehler" && k === f.fi) svg += S.kreis(x + (kw - 2) / 2, y + 4, 4.6, { farbe: L, d: .45 }) + txt(x + (kw - 2) / 2, y + 12.8, zahl(v), { ...o, size: c.size * .8, anchor: "mitte", farbe: L }); }
-        else if (c.loes) svg += txt(x + (kw - 2) / 2, y + 5.6, zahl(v), { ...o, size: c.size * (String(v).length > 3 ? .8 : .95), anchor: "mitte", farbe: L });
+        const x = k * kw; svg += S.rect(x, y, kw - 2, kh, { d: .3, rx: 1 });
+        if (f.sicht ? f.sicht.includes(k) : k < zeigen) { const wert = d.modus === "fehler" && k === f.fi ? f.falsch : v; svg += txt(x + (kw - 2) / 2, y + ty, zahl(wert), { ...o, size: c.size * (String(wert).length > 3 ? .8 : .95), anchor: "mitte" }); if (c.loes && d.modus === "fehler" && k === f.fi) svg += S.kreis(x + (kw - 2) / 2, y + kh / 2, 4.6, { farbe: L, d: .45 }) + txt(x + (kw - 2) / 2, y + kh + 4.8, zahl(v), { ...o, size: c.size * .8, anchor: "mitte", farbe: L }); }
+        else if (c.loes) svg += txt(x + (kw - 2) / 2, y + ty, zahl(v), { ...o, size: c.size * (String(v).length > 3 ? .8 : .95), anchor: "mitte", farbe: L });
       });
-      y += d.modus === "fehler" ? 15 : 10;
+      y += kh + (d.modus === "fehler" ? 7 : 2);
       if (d.modus === "zahlen") { const lab = "Regel: "; svg += txt(0, y + 4, lab, { ...o, size: c.size * .9, farbe: FARBE.grau }); svg += antwort(txtBreite(lab, { ...o, size: c.size * .9 }) + 1, y + 4.6, Math.min(80, c.w - 20), c.loes ? f.regel : null, c); y += 9; }
       y += 3; br.push(y - 1);
     });
