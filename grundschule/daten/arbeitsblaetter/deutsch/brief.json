@@ -1,0 +1,185 @@
+{
+ "thema": "deutsch/brief",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Danke sagen auf einer Karte",
+   "kurz": "Die Teile einer Dankeskarte ordnen, eine eigene Karte schreiben und eine zu kurze Karte verbessern.",
+   "s": {
+    "titel": "Danke sagen auf einer Karte",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Paul bedankt sich. Nummeriere von 1 bis 4.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "[3]",
+       "Viele Grüße",
+       "[1]",
+       "Liebe Oma,"
+      ],
+      [
+       "[4]",
+       "dein Paul",
+       "[2]",
+       "danke für das Buch."
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": false,
+     "zh": 12,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "14, 0, 14, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Dein Freund Ben hat deine Katze gefüttert.\nSchreibe ihm eine Dankeskarte.",
+     "loesung": "Zum Beispiel: Lieber Ben,\ndanke, dass du Minka gefüttert hast.\nViele Grüße\nMia",
+     "niveau": 2,
+     "z": 4,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Lea schreibt an Opa nur: „Danke. Lea“\nWas fehlt? Schreibe eine bessere Karte.",
+     "loesung": "Zum Beispiel: Lieber Opa,\ndanke für den Ball. Er ist toll.\nViele Grüße von Lea",
+     "niveau": 3,
+     "z": 3,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Was steht im Betreff?",
+   "kurz": "E-Mails passende Betreffzeilen zuordnen, selbst Betreffe finden und eine Regel begründen.",
+   "s": {
+    "titel": "Was steht im Betreff?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Der Betreff ist die Überschrift einer E-Mail.\nVerbinde jede E-Mail mit ihrem Betreff.",
+     "text": "Bring am Freitag deine Badehose mit. = Schwimmen am Freitag\nIch habe deine blaue Mütze gefunden. = Mütze gefunden\nMeine Party ist am 3. Mai. Kommst du? = Einladung zur Party\nHast du die Hausaufgabe notiert? = Frage zur Hausaufgabe",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "niveau": 1,
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Lies beide E-Mails. Schreibe einen passenden Betreff dazu.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "E-Mail",
+       "Betreff"
+      ],
+      [
+       "Liebe Frau Kurz, ich bin krank. Ich kann morgen nicht kommen. Viele Grüße Ali",
+       "[Ali ist krank]"
+      ],
+      [
+       "Hallo Ida, unser Training fällt am Montag aus. Liebe Grüße Ben",
+       "[Kein Training am Montag]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": true,
+     "zh": 16,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "100, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Tom schreibt in jeden Betreff nur „Hallo“. Seine Lehrerin bekommt viele E-Mails.\nWarum hilft ihr das nicht? Schreibe zwei Regeln für einen guten Betreff.",
+     "loesung": "Zum Beispiel: Die Lehrerin weiß nicht, worum es geht. Sie muss jede E-Mail öffnen.\nRegel 1: Der Betreff nennt das Thema.\nRegel 2: Er ist kurz.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Sie oder sie? Höflich schreiben",
+   "kurz": "Die großgeschriebene Höflichkeitsform erkennen, anwenden und „Sie“ von „sie“ unterscheiden.",
+   "s": {
+    "titel": "Sie oder sie? Höflich schreiben",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Die höfliche Anrede **Sie, Ihnen, Ihr** schreibt man immer groß.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Vier höfliche Anredewörter sind klein geschrieben. Streiche sie durch und schreibe sie richtig darüber.",
+     "text": "Sehr geehrte Frau Weber,\nwir möchten {sie|Sie} etwas fragen. Dürfen wir {ihre|Ihre} Bücherei besuchen? Wir bringen {ihnen|Ihnen} unsere Fragen mit. Hat {ihr|Ihr} Team am Freitag Zeit?\nMit freundlichen Grüßen\nKlasse 4a",
+     "anzahl": false,
+     "niveau": 1,
+     "typ": "fehlertext"
+    },
+    {
+     "anw": "Schreibe die Nachricht höflich an Herrn Braun.\n**Hallo Herr Braun, kannst du uns dein Museum zeigen? Wir freuen uns auf dich.**",
+     "loesung": "Sehr geehrter Herr Braun,\nkönnen Sie uns Ihr Museum zeigen? Wir freuen uns auf Sie.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Frau Weber liest zwei Fragen:\nA: Kommen **Sie** mit ins Museum?\nB: Kommen **sie** mit ins Museum?\nWer ist jeweils gemeint? Erkläre den Unterschied.",
+     "loesung": "Bei A ist Frau Weber selbst gemeint: Man redet Frau Weber direkt und höflich an. Bei B geht es um andere Leute, über die man spricht, zum Beispiel um die Eltern.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

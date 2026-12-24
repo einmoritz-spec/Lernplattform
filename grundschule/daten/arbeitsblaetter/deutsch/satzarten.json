@@ -1,0 +1,159 @@
+{
+ "thema": "deutsch/satzarten",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Fragst du oder erzählst du?",
+   "kurz": "Punkt oder Fragezeichen setzen, selbst fragen und aus einer Aussage eine Frage bauen.",
+   "s": {
+    "titel": "Fragst du oder erzählst du?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Du erzählst etwas: Punkt **.**\nDu fragst: Fragezeichen **?**",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Setze Punkt oder Fragezeichen ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Tom hat einen Ball",
+       "**.**"
+      ],
+      [
+       "Wo ist der Ball",
+       "[?]"
+      ],
+      [
+       "Der Ball ist im Garten",
+       "[.]"
+      ],
+      [
+       "Magst du Eis",
+       "[?]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 24",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe eine Frage an dein Nachbarkind.",
+     "loesung": "Zum Beispiel: Hast du einen Hund?",
+     "niveau": 2,
+     "z": 1,
+     "lin": "1",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Stelle die Wörter um. Mache Fragen.\n**Mia ist da.**\n**Du kannst malen.**",
+     "loesung": "Ist Mia da?\nKannst du malen?",
+     "niveau": 3,
+     "z": 2,
+     "lin": "1",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Bitte, mach das! Aufforderungssätze bilden",
+   "kurz": "Aussagen zu Aufforderungen umbauen, passende Bitten schreiben und eine Bitte in Frageform untersuchen.",
+   "s": {
+    "titel": "Bitte, mach das!",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Bei einer **Aufforderung** soll jemand etwas tun.\nAm Ende steht ein Punkt. Sagst du es sehr bestimmt, steht **!**",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe als Aufforderung wie im Beispiel.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Du machst die Tür zu.",
+       "Mach die Tür zu."
+      ],
+      [
+       "Du holst den Ball.",
+       "[Hol den Ball.]"
+      ],
+      [
+       "Du gibst mir den Stift.",
+       "[Gib mir den Stift.]"
+      ],
+      [
+       "Du liest laut vor.",
+       "[Lies laut vor.]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "70, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Was sagst du? Schreibe eine Aufforderung. Setze das Zeichen.\na) Ein Kind rennt bei Rot los.\nb) Du möchtest die Schere von Ali.",
+     "loesung": "a) Bleib stehen!\nb) Gib mir bitte die Schere.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Lea fragt: „Kannst du mir helfen?“ Will sie nur ein Ja hören? Erkläre. Schreibe ihre Bitte als Aufforderung.",
+     "loesung": "Nein, man soll ihr helfen.\nHilf mir bitte.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

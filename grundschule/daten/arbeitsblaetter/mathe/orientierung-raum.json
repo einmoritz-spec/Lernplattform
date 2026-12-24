@@ -1,0 +1,118 @@
+{
+ "thema": "mathe/orientierung-raum",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Links von mir, links von dir",
+   "kurz": "Aus der Sicht anderer Kinder sagen, was links und rechts liegt, und einen Sitzplatz herausfinden.",
+   "s": {
+    "titel": "Wer sieht was links?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "So sehen die Kinder den Tisch von oben. Die Nase zeigt, wohin sie schauen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzYgODgnIHdpZHRoPSc3MDQnIGhlaWdodD0nMzUyJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPSc2Jz48cmVjdCB4PSc0NScgeT0nMTYnIHdpZHRoPSc4NicgaGVpZ2h0PSc1OCcgcng9JzMnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEnLz48cGF0aCBkPSdNODMuNSAxOCBMOTIuNSAxOCBMOTEgMjggTDg1IDI4IFonIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNicgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9Jzg0LjInIHkxPScyMycgeDI9JzkxLjgnIHkyPScyMycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjx0ZXh0IHg9Jzg4JyB5PSczNC41JyBmb250LXNpemU9JzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz5HbGFzPC90ZXh0PjxjaXJjbGUgY3g9JzgzJyBjeT0nNjAnIHI9JzIuNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC43Jy8+PGNpcmNsZSBjeD0nOTMnIGN5PSc2MCcgcj0nMi42JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjcnLz48bGluZSB4MT0nODQuNScgeTE9JzU4JyB4Mj0nOTInIHkyPSc1MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjknIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc5MS41JyB5MT0nNTgnIHgyPSc4NCcgeTI9JzUwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuOScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHRleHQgeD0nODgnIHk9JzY4LjUnIGZvbnQtc2l6ZT0nNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPlNjaGVyZTwvdGV4dD48Y2lyY2xlIGN4PSc1OCcgY3k9JzQxJyByPSc1JyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNScvPjxwYXRoIGQ9J001OCAzNi41IHEwIC0zIDMgLTQnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC43JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48dGV4dCB4PSc1OCcgeT0nNTIuNScgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+QXBmZWw8L3RleHQ+PHJlY3QgeD0nMTExJyB5PSczNicgd2lkdGg9JzE0JyBoZWlnaHQ9JzEwJyByeD0nMScgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnLz48bGluZSB4MT0nMTE0JyB5MT0nMzYnIHgyPScxMTQnIHkyPSc0Nicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjx0ZXh0IHg9JzExOCcgeT0nNTIuNScgZm9udC1zaXplPSc2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+QnVjaDwvdGV4dD48ZWxsaXBzZSBjeD0nODgnIGN5PSc4MScgcng9JzYnIHJ5PSczLjgnIGZpbGw9JyNjY2MnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nLjYnLz48Y2lyY2xlIGN4PSc4OCcgY3k9JzgxJyByPSc0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnLz48cGF0aCBkPSdNODkuNiA3Ny40IEw4OC4wIDc0LjQgTDg2LjQgNzcuNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC42JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48dGV4dCB4PScxMDMnIHk9Jzg0JyBmb250LXNpemU9JzcnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+TGVhPC90ZXh0PjxlbGxpcHNlIGN4PSc4OCcgY3k9JzgnIHJ4PSc2JyByeT0nMy44JyBmaWxsPScjY2NjJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9Jy42Jy8+PGNpcmNsZSBjeD0nODgnIGN5PSc4JyByPSc0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnLz48cGF0aCBkPSdNODYuNCAxMS42IEw4OC4wIDE0LjYgTDg5LjYgMTEuNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC42JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48dGV4dCB4PScxMDMnIHk9JzExJyBmb250LXNpemU9JzcnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+QmVuPC90ZXh0PjxlbGxpcHNlIGN4PSczNicgY3k9JzQ0JyByeD0nMy44JyByeT0nNicgZmlsbD0nI2NjYycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScuNicvPjxjaXJjbGUgY3g9JzM2JyBjeT0nNDQnIHI9JzQnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNicvPjxwYXRoIGQ9J00zOS42IDQyLjQgTDQyLjYgNDQuMCBMMzkuNiA0NS42JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjYnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjx0ZXh0IHg9JzIyJyB5PSc0NicgZm9udC1zaXplPSc3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPk1pYTwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.5,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 146,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Lea schaut auf den Tisch. Was liegt links, was rechts von ihr?",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Kind",
+       "links liegt",
+       "rechts liegt"
+      ],
+      [
+       "Lea",
+       "[der Apfel]",
+       "[das Buch]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Was liegt links und rechts von Ben und von Mia? Du darfst das Blatt drehen.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Kind",
+       "links liegt",
+       "rechts liegt"
+      ],
+      [
+       "Ben",
+       "[das Buch]",
+       "[der Apfel]"
+      ],
+      [
+       "Mia",
+       "[das Glas]",
+       "[die Schere]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Lea sagt: „Der Apfel liegt links.“ Ben sagt: „Nein, rechts!“ Wer hat recht? Erkläre.",
+     "loesung": "Beide. Sie sitzen sich gegenüber.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

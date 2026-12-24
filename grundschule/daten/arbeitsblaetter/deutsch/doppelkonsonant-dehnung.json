@@ -1,0 +1,130 @@
+{
+ "thema": "deutsch/doppelkonsonant-dehnung",
+ "blaetter": [
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Zwei Arten von h: hören oder merken?",
+   "kurz": "Mit der langen Form das silbentrennende h vom Dehnungs-h unterscheiden, Wortfamilien sammeln und eine Regel prüfen.",
+   "s": {
+    "titel": "Hörst du das h beim Trennen?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "So findest du es",
+     "text": "Bilde die **lange Form** und trenne sie in Silben.\nBeginnt die 2. Silbe mit h? Dann verrät die lange Form das h.\nEndet die 1. Silbe mit h? Dann musst du dir das Wort merken.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Wo steht das h? Schreibe die lange Form in Silben und kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wort",
+       "lange Form in Silben",
+       "h beginnt die 2. Silbe",
+       "h endet die 1. Silbe"
+      ],
+      [
+       "er sieht",
+       "se-hen",
+       "☒",
+       "☐"
+      ],
+      [
+       "es fehlt",
+       "[feh-len]",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "er dreht",
+       "[dre-hen]",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "er zählt",
+       "[zäh-len]",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "du gehst",
+       "[ge-hen]",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 11,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "34, 0, 36, 36",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "In der Wortfamilie bleibt das h. Schreibe zu jedem Wort drei verwandte Wörter.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wort",
+       "drei verwandte Wörter"
+      ],
+      [
+       "fahren",
+       "[du fährst, die Fahrt, das Fahrrad]"
+      ],
+      [
+       "wohnen",
+       "[die Wohnung, bewohnen, das Wohnzimmer]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "34, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Tim sagt: „Vor **l, m, n** und **r** steht nach langem Selbstlaut immer ein h.“ Prüfe mit **Schule, Name** und **Krone**. Schreibe eine bessere Regel.",
+     "loesung": "Das stimmt nicht: Schule, Name und Krone haben kein h. Besser: Ein Dehnungs-h steht nur vor l, m, n und r, aber nicht immer.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "thema": "werken/falten-falzen",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Genau gefaltet: Ecke auf Ecke",
+   "kurz": "Genaues Falten erkennen und üben, Faltlinie und Form zuordnen und Knicke für vier Dreiecke finden.",
+   "s": {
+    "titel": "Ecke auf Ecke",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: 2 quadratische Blätter.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Wer hat genau gefaltet? Kreuze an. Falte auch so.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3ODAgMjgwJyB3aWR0aD0nNzgwJyBoZWlnaHQ9JzI4MCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cG9seWdvbiBwb2ludHM9JzQwLDIwMCAyMTAsMjAwIDQwLDMwJyBmaWxsPScjZDlkOWQ5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cG9seWdvbiBwb2ludHM9JzQwLDIwMCAxODkuNiwyMDAuMCA3NCwzMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjx0ZXh0IHg9JzgwJyB5PScyNTUnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0iYm9sZCI+QTwvdGV4dD48cmVjdCB4PScxMjUnIHk9JzIyNScgd2lkdGg9JzM4JyBoZWlnaHQ9JzM4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjxwb2x5Z29uIHBvaW50cz0nMzAwLDIwMCA0NzAsMjAwIDMwMCwzMCcgZmlsbD0nI2Q5ZDlkOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBvbHlnb24gcG9pbnRzPSczMDAsMjAwIDQ3MC4wLDIwMC4wIDMwMCwzMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjx0ZXh0IHg9JzM0MCcgeT0nMjU1JyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9ImJvbGQiPkI8L3RleHQ+PHJlY3QgeD0nMzg1JyB5PScyMjUnIHdpZHRoPSczOCcgaGVpZ2h0PSczOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48cG9seWdvbiBwb2ludHM9JzU2MCwyMDAgNzMwLDIwMCA1NjAsMzAnIGZpbGw9JyNkOWQ5ZDknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxwb2x5Z29uIHBvaW50cz0nNTYwLDIwMCA3MzAuMCwxNjkuNCA1NjAsNjQnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48dGV4dCB4PSc2MDAnIHk9JzI1NScgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSJib2xkIj5DPC90ZXh0PjxyZWN0IHg9JzY0NScgeT0nMjI1JyB3aWR0aD0nMzgnIGhlaWdodD0nMzgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHJ4PScwJy8+PC9zdmc+",
+     "ratio": 0.359,
+     "breite": 74,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3ODAgMjgwJyB3aWR0aD0nNzgwJyBoZWlnaHQ9JzI4MCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cG9seWdvbiBwb2ludHM9JzQwLDIwMCAyMTAsMjAwIDQwLDMwJyBmaWxsPScjZDlkOWQ5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cG9seWdvbiBwb2ludHM9JzQwLDIwMCAxODkuNiwyMDAuMCA3NCwzMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjx0ZXh0IHg9JzgwJyB5PScyNTUnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0iYm9sZCI+QTwvdGV4dD48cmVjdCB4PScxMjUnIHk9JzIyNScgd2lkdGg9JzM4JyBoZWlnaHQ9JzM4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjxwb2x5Z29uIHBvaW50cz0nMzAwLDIwMCA0NzAsMjAwIDMwMCwzMCcgZmlsbD0nI2Q5ZDlkOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBvbHlnb24gcG9pbnRzPSczMDAsMjAwIDQ3MC4wLDIwMC4wIDMwMCwzMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjx0ZXh0IHg9JzM0MCcgeT0nMjU1JyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9ImJvbGQiPkI8L3RleHQ+PHJlY3QgeD0nMzg1JyB5PScyMjUnIHdpZHRoPSczOCcgaGVpZ2h0PSczOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48bGluZSB4MT0nMzkxJyB5MT0nMjMxJyB4Mj0nNDE3JyB5Mj0nMjU3JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc0MTcnIHkxPScyMzEnIHgyPSczOTEnIHkyPScyNTcnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBvbHlnb24gcG9pbnRzPSc1NjAsMjAwIDczMCwyMDAgNTYwLDMwJyBmaWxsPScjZDlkOWQ5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cG9seWdvbiBwb2ludHM9JzU2MCwyMDAgNzMwLjAsMTY5LjQgNTYwLDY0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHRleHQgeD0nNjAwJyB5PScyNTUnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0iYm9sZCI+QzwvdGV4dD48cmVjdCB4PSc2NDUnIHk9JzIyNScgd2lkdGg9JzM4JyBoZWlnaHQ9JzM4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjwvc3ZnPg==",
+       "ratio": 0.359
+      }
+     ]
+    },
+    {
+     "anw": "Falte am Strich. Wie sieht es dann aus? Verbinde.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MDAgNDYwJyB3aWR0aD0nNzAwJyBoZWlnaHQ9JzQ2MCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cmVjdCB4PSc0MCcgeT0nMTAnIHdpZHRoPScxMjAnIGhlaWdodD0nMTIwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjxsaW5lIHgxPSc0MCcgeTE9JzEzMCcgeDI9JzE2MCcgeTI9JzEwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWRhc2hhcnJheT0iMTIgOSIvPjxjaXJjbGUgY3g9JzIxMCcgY3k9JzcwJyByPSc5JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNDkwJyBjeT0nNzAnIHI9JzknIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc0MCcgeT0nMTcwJyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEyMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48bGluZSB4MT0nNDAnIHkxPScyMzAuMCcgeDI9JzE2MCcgeTI9JzIzMC4wJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWRhc2hhcnJheT0iMTIgOSIvPjxjaXJjbGUgY3g9JzIxMCcgY3k9JzIzMCcgcj0nOScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzQ5MCcgY3k9JzIzMCcgcj0nOScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxyZWN0IHg9JzQwJyB5PSczMzAnIHdpZHRoPScxMjAnIGhlaWdodD0nMTIwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjxsaW5lIHgxPScxMDAnIHkxPSczMzAnIHgyPScxNjAnIHkyPSczOTAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtZGFzaGFycmF5PSIxMiA5Ii8+PGNpcmNsZSBjeD0nMjEwJyBjeT0nMzkwJyByPSc5JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNDkwJyBjeT0nMzkwJyByPSc5JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHJlY3QgeD0nNTQwJyB5PSc0MCcgd2lkdGg9JzEyMCcgaGVpZ2h0PSc2MCcgZmlsbD0nI2Q5ZDlkOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyByeD0nMCcvPjxwb2x5Z29uIHBvaW50cz0nNTQwLDE3MCA2MDAsMTcwIDY2MCwyMzAgNjYwLDI5MCA1NDAsMjkwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBvbHlnb24gcG9pbnRzPSc2MDAsMTcwIDYwMCwyMzAgNjYwLDIzMCcgZmlsbD0nI2Q5ZDlkOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBvbHlnb24gcG9pbnRzPSc1NDAsNDUwIDY2MCw0NTAgNjYwLDMzMCcgZmlsbD0nI2Q5ZDlkOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PC9zdmc+",
+     "ratio": 0.6571,
+     "breite": 54,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MDAgNDYwJyB3aWR0aD0nNzAwJyBoZWlnaHQ9JzQ2MCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cmVjdCB4PSc0MCcgeT0nMTAnIHdpZHRoPScxMjAnIGhlaWdodD0nMTIwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjxsaW5lIHgxPSc0MCcgeTE9JzEzMCcgeDI9JzE2MCcgeTI9JzEwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWRhc2hhcnJheT0iMTIgOSIvPjxjaXJjbGUgY3g9JzIxMCcgY3k9JzcwJyByPSc5JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNDkwJyBjeT0nNzAnIHI9JzknIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc0MCcgeT0nMTcwJyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEyMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48bGluZSB4MT0nNDAnIHkxPScyMzAuMCcgeDI9JzE2MCcgeTI9JzIzMC4wJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWRhc2hhcnJheT0iMTIgOSIvPjxjaXJjbGUgY3g9JzIxMCcgY3k9JzIzMCcgcj0nOScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzQ5MCcgY3k9JzIzMCcgcj0nOScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxyZWN0IHg9JzQwJyB5PSczMzAnIHdpZHRoPScxMjAnIGhlaWdodD0nMTIwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyByeD0nMCcvPjxsaW5lIHgxPScxMDAnIHkxPSczMzAnIHgyPScxNjAnIHkyPSczOTAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtZGFzaGFycmF5PSIxMiA5Ii8+PGNpcmNsZSBjeD0nMjEwJyBjeT0nMzkwJyByPSc5JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nNDkwJyBjeT0nMzkwJyByPSc5JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHJlY3QgeD0nNTQwJyB5PSc0MCcgd2lkdGg9JzEyMCcgaGVpZ2h0PSc2MCcgZmlsbD0nI2Q5ZDlkOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyByeD0nMCcvPjxwb2x5Z29uIHBvaW50cz0nNTQwLDE3MCA2MDAsMTcwIDY2MCwyMzAgNjYwLDI5MCA1NDAsMjkwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBvbHlnb24gcG9pbnRzPSc2MDAsMTcwIDYwMCwyMzAgNjYwLDIzMCcgZmlsbD0nI2Q5ZDlkOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBvbHlnb24gcG9pbnRzPSc1NDAsNDUwIDY2MCw0NTAgNjYwLDMzMCcgZmlsbD0nI2Q5ZDlkOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PGxpbmUgeDE9JzIxMCcgeTE9JzcwJyB4Mj0nNDkwJyB5Mj0nMzkwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScyMTAnIHkxPScyMzAnIHgyPSc0OTAnIHkyPSc3MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMjEwJyB5MT0nMzkwJyB4Mj0nNDkwJyB5Mj0nMjMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjwvc3ZnPg==",
+       "ratio": 0.6571
+      }
+     ]
+    },
+    {
+     "anw": "Falte, klappe auf: Du siehst 4 Dreiecke. Male die Knicke.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMzAgMjMwJyB3aWR0aD0nMjMwJyBoZWlnaHQ9JzIzMCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cmVjdCB4PSc1JyB5PSc1JyB3aWR0aD0nMjIwJyBoZWlnaHQ9JzIyMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48L3N2Zz4=",
+     "ratio": 1,
+     "breite": 21,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMzAgMjMwJyB3aWR0aD0nMjMwJyBoZWlnaHQ9JzIzMCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cmVjdCB4PSc1JyB5PSc1JyB3aWR0aD0nMjIwJyBoZWlnaHQ9JzIyMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgcng9JzAnLz48bGluZSB4MT0nNScgeTE9JzUnIHgyPScyMjUnIHkyPScyMjUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtZGFzaGFycmF5PSIxNCAxMCIvPjxsaW5lIHgxPScyMjUnIHkxPSc1JyB4Mj0nNScgeTI9JzIyNScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1kYXNoYXJyYXk9IjE0IDEwIi8+PC9zdmc+",
+       "ratio": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Talfalte oder Bergfalte?",
+   "kurz": "Knicke in der Seitenansicht benennen, eine Treppe planen und mit nur einer Faltart einen Zickzack erklären.",
+   "s": {
+    "titel": "Talfalte oder Bergfalte?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Talfalte:** Der Knick liegt unten wie ein Tal.\n**Bergfalte:** Der Knick zeigt nach oben wie ein Berg.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Du siehst den Streifen von der Seite. Welche Falte ist es? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3NDAgMzEwJyB3aWR0aD0nNzQwJyBoZWlnaHQ9JzMxMCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cG9seWxpbmUgcG9pbnRzPSc0MCwyMDAgMTkwLDIwMCAyNzAsODAgNDcwLDgwIDU1MCwyMDAgNzAwLDIwMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc4JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PScxOTAnIGN5PScyMDAnIHI9JzknIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PScxOTAnIGN5PScyMzgnIHI9JzIyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMTkwJyB5PScyNDgnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48Y2lyY2xlIGN4PScyNzAnIGN5PSc4MCcgcj0nOScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzI3MCcgY3k9JzQyJyByPScyMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzI3MCcgeT0nNTInIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48Y2lyY2xlIGN4PSc0NzAnIGN5PSc4MCcgcj0nOScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzQ3MCcgY3k9JzQyJyByPScyMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzQ3MCcgeT0nNTInIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0iYm9sZCI+MzwvdGV4dD48Y2lyY2xlIGN4PSc1NTAnIGN5PScyMDAnIHI9JzknIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PSc1NTAnIGN5PScyMzgnIHI9JzIyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNTUwJyB5PScyNDgnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0iYm9sZCI+NDwvdGV4dD48bGluZSB4MT0nMjAnIHkxPScyNjUnIHgyPSc3MjAnIHkyPScyNjUnIHN0cm9rZT0nZ3JheScgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48dGV4dCB4PSczNzAnIHk9JzI5OCcgZm9udC1zaXplPSczMycgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPlVudGVuIGlzdCBkZXIgVGlzY2guIERpZSBWb3JkZXJzZWl0ZSBpc3Qgb2Jlbi48L3RleHQ+PC9zdmc+",
+     "ratio": 0.4189,
+     "breite": 66,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "Knick",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      [
+       "Talfalte",
+       "☒",
+       "☐",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Bergfalte",
+       "☐",
+       "☐[x]",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": true,
+     "zh": 7,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "34, 0, 0, 0, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Zeichne eine Treppe mit 2 Stufen weiter. Schreibe an jeden Knick „Tal“ oder „Berg“. Falte sie dann.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMjgwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzI4MCcgZm9udC1mYW1pbHk9J0FyaWFsJz48bGluZSB4MT0nMCcgeTE9JzAnIHgyPScwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzQwJyB5MT0nMCcgeDI9JzQwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzgwJyB5MT0nMCcgeDI9JzgwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzEyMCcgeTE9JzAnIHgyPScxMjAnIHkyPScyODAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMTYwJyB5MT0nMCcgeDI9JzE2MCcgeTI9JzI4MCcgc3Ryb2tlPScjYmJiYmJiJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzI0MCcgeTE9JzAnIHgyPScyNDAnIHkyPScyODAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMjgwJyB5MT0nMCcgeDI9JzI4MCcgeTI9JzI4MCcgc3Ryb2tlPScjYmJiYmJiJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSczMjAnIHkxPScwJyB4Mj0nMzIwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzM2MCcgeTE9JzAnIHgyPSczNjAnIHkyPScyODAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nNDAwJyB5MT0nMCcgeDI9JzQwMCcgeTI9JzI4MCcgc3Ryb2tlPScjYmJiYmJiJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc0NDAnIHkxPScwJyB4Mj0nNDQwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzQ4MCcgeTE9JzAnIHgyPSc0ODAnIHkyPScyODAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nNTIwJyB5MT0nMCcgeDI9JzUyMCcgeTI9JzI4MCcgc3Ryb2tlPScjYmJiYmJiJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc1NjAnIHkxPScwJyB4Mj0nNTYwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzYwMCcgeTE9JzAnIHgyPSc2MDAnIHkyPScyODAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nNjQwJyB5MT0nMCcgeDI9JzY0MCcgeTI9JzI4MCcgc3Ryb2tlPScjYmJiYmJiJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc2ODAnIHkxPScwJyB4Mj0nNjgwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzcyMCcgeTE9JzAnIHgyPSc3MjAnIHkyPScyODAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMCcgeTE9JzAnIHgyPSc3MjAnIHkyPScwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzAnIHkxPSc0MCcgeDI9JzcyMCcgeTI9JzQwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzAnIHkxPSc4MCcgeDI9JzcyMCcgeTI9JzgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzAnIHkxPScxMjAnIHgyPSc3MjAnIHkyPScxMjAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMCcgeTE9JzE2MCcgeDI9JzcyMCcgeTI9JzE2MCcgc3Ryb2tlPScjYmJiYmJiJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScwJyB5MT0nMjAwJyB4Mj0nNzIwJyB5Mj0nMjAwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzAnIHkxPScyNDAnIHgyPSc3MjAnIHkyPScyNDAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMCcgeTE9JzI4MCcgeDI9JzcyMCcgeTI9JzI4MCcgc3Ryb2tlPScjYmJiYmJiJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwb2x5bGluZSBwb2ludHM9JzQwLDI0MCAyMDAsMjQwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzgnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjx0ZXh0IHg9JzQwJyB5PScyNjgnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snPkFuZmFuZzwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.3889,
+     "breite": 62,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMjgwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzI4MCcgZm9udC1mYW1pbHk9J0FyaWFsJz48bGluZSB4MT0nMCcgeTE9JzAnIHgyPScwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzQwJyB5MT0nMCcgeDI9JzQwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzgwJyB5MT0nMCcgeDI9JzgwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzEyMCcgeTE9JzAnIHgyPScxMjAnIHkyPScyODAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMTYwJyB5MT0nMCcgeDI9JzE2MCcgeTI9JzI4MCcgc3Ryb2tlPScjYmJiYmJiJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScyMDAnIHkxPScwJyB4Mj0nMjAwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzI0MCcgeTE9JzAnIHgyPScyNDAnIHkyPScyODAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMjgwJyB5MT0nMCcgeDI9JzI4MCcgeTI9JzI4MCcgc3Ryb2tlPScjYmJiYmJiJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSczMjAnIHkxPScwJyB4Mj0nMzIwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzM2MCcgeTE9JzAnIHgyPSczNjAnIHkyPScyODAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nNDAwJyB5MT0nMCcgeDI9JzQwMCcgeTI9JzI4MCcgc3Ryb2tlPScjYmJiYmJiJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc0NDAnIHkxPScwJyB4Mj0nNDQwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzQ4MCcgeTE9JzAnIHgyPSc0ODAnIHkyPScyODAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nNTIwJyB5MT0nMCcgeDI9JzUyMCcgeTI9JzI4MCcgc3Ryb2tlPScjYmJiYmJiJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc1NjAnIHkxPScwJyB4Mj0nNTYwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzYwMCcgeTE9JzAnIHgyPSc2MDAnIHkyPScyODAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nNjQwJyB5MT0nMCcgeDI9JzY0MCcgeTI9JzI4MCcgc3Ryb2tlPScjYmJiYmJiJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc2ODAnIHkxPScwJyB4Mj0nNjgwJyB5Mj0nMjgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzcyMCcgeTE9JzAnIHgyPSc3MjAnIHkyPScyODAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMCcgeTE9JzAnIHgyPSc3MjAnIHkyPScwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzAnIHkxPSc0MCcgeDI9JzcyMCcgeTI9JzQwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzAnIHkxPSc4MCcgeDI9JzcyMCcgeTI9JzgwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzAnIHkxPScxMjAnIHgyPSc3MjAnIHkyPScxMjAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMCcgeTE9JzE2MCcgeDI9JzcyMCcgeTI9JzE2MCcgc3Ryb2tlPScjYmJiYmJiJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScwJyB5MT0nMjAwJyB4Mj0nNzIwJyB5Mj0nMjAwJyBzdHJva2U9JyNiYmJiYmInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzAnIHkxPScyNDAnIHgyPSc3MjAnIHkyPScyNDAnIHN0cm9rZT0nI2JiYmJiYicgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMCcgeTE9JzI4MCcgeDI9JzcyMCcgeTI9JzI4MCcgc3Ryb2tlPScjYmJiYmJiJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwb2x5bGluZSBwb2ludHM9JzQwLDI0MCAyMDAsMjQwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzgnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwb2x5bGluZSBwb2ludHM9JzIwMCwyNDAgMjAwLDE2MCAzNjAsMTYwIDM2MCw4MCA1MjAsODAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nOCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nMjAwJyBjeT0nMjQwJyByPSc5JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMjE0JyB5PScyNzAnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSJib2xkIj5UYWw8L3RleHQ+PGNpcmNsZSBjeD0nMjAwJyBjeT0nMTYwJyByPSc5JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMjE0JyB5PScxNDgnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSJib2xkIj5CZXJnPC90ZXh0PjxjaXJjbGUgY3g9JzM2MCcgY3k9JzE2MCcgcj0nOScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzM3NCcgeT0nMTkwJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0iYm9sZCI+VGFsPC90ZXh0PjxjaXJjbGUgY3g9JzM2MCcgY3k9JzgwJyByPSc5JyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMzc0JyB5PSc2OCcgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9ImJvbGQiPkJlcmc8L3RleHQ+PC9zdmc+",
+       "ratio": 0.3889
+      }
+     ]
+    },
+    {
+     "anw": "Ben faltet immer nur Talfalten. Trotzdem wird sein Streifen ein Zickzack. Wie macht er das? Probiere und erkläre.",
+     "loesung": "Zum Beispiel: Er dreht den Streifen nach jeder Falte um. Von der anderen Seite ist eine Talfalte eine Bergfalte.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Wo muss die Rille hin?",
+   "kurz": "Rilllinien für Klappkarte, Leporello und Hülle auf den Millimeter genau anreißen und die Rückenbreite bedenken.",
+   "s": {
+    "titel": "Wo muss die Rille hin?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Karton bricht leicht am Knick. Deshalb rillst du ihn vorher.\n**Du brauchst:** Lineal und spitzen Bleistift. Die Streifen sind in echter Größe.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "**Klappkarte:** Beide Seiten sollen gleich breit sein. Miss und zeichne die Rille mit dem Bleistift an. Schreibe das Maß dazu.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzAgMzcnIHdpZHRoPScxNzAnIGhlaWdodD0nMzcnIGZvbnQtZmFtaWx5PSdBcmlhbCc+PHJlY3QgeD0nNScgeT0nMicgd2lkdGg9JzE2MCcgaGVpZ2h0PScyNCcgZmlsbD0nI2Q5ZDlkOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjUnIHJ4PScwJy8+PGxpbmUgeDE9JzUnIHkxPSczMicgeDI9JzE2NScgeTI9JzMyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzUnIHkxPScyOScgeDI9JzUnIHkyPSczNScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScxNjUnIHkxPScyOScgeDI9JzE2NScgeTI9JzM1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nNzMuMCcgeT0nMjknIHdpZHRoPScyNCcgaGVpZ2h0PSc2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScwJyByeD0nMCcvPjx0ZXh0IHg9Jzg1LjAnIHk9JzM0JyBmb250LXNpemU9JzUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4xNjAgbW08L3RleHQ+PC9zdmc+",
+     "ratio": 0.2176,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzAgMzcnIHdpZHRoPScxNzAnIGhlaWdodD0nMzcnIGZvbnQtZmFtaWx5PSdBcmlhbCc+PHJlY3QgeD0nNScgeT0nMicgd2lkdGg9JzE2MCcgaGVpZ2h0PScyNCcgZmlsbD0nI2Q5ZDlkOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjUnIHJ4PScwJy8+PGxpbmUgeDE9JzUnIHkxPSczMicgeDI9JzE2NScgeTI9JzMyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzUnIHkxPScyOScgeDI9JzUnIHkyPSczNScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScxNjUnIHkxPScyOScgeDI9JzE2NScgeTI9JzM1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nNzMuMCcgeT0nMjknIHdpZHRoPScyNCcgaGVpZ2h0PSc2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScwJyByeD0nMCcvPjx0ZXh0IHg9Jzg1LjAnIHk9JzM0JyBmb250LXNpemU9JzUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4xNjAgbW08L3RleHQ+PGxpbmUgeDE9Jzg1JyB5MT0nMCcgeDI9Jzg1JyB5Mj0nMjgnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC45JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1kYXNoYXJyYXk9IjMgMiIvPjx0ZXh0IHg9Jzg3JyB5PScxNicgZm9udC1zaXplPSc1JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0iYm9sZCI+ODAgbW08L3RleHQ+PC9zdmc+",
+       "ratio": 0.2176
+      }
+     ]
+    },
+    {
+     "anw": "**Leporello:** Der Streifen soll drei gleich breite Teile bekommen. Zeichne beide Rillen an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNjAgMzcnIHdpZHRoPScxNjAnIGhlaWdodD0nMzcnIGZvbnQtZmFtaWx5PSdBcmlhbCc+PHJlY3QgeD0nNScgeT0nMicgd2lkdGg9JzE1MCcgaGVpZ2h0PScyNCcgZmlsbD0nI2Q5ZDlkOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjUnIHJ4PScwJy8+PGxpbmUgeDE9JzUnIHkxPSczMicgeDI9JzE1NScgeTI9JzMyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzUnIHkxPScyOScgeDI9JzUnIHkyPSczNScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScxNTUnIHkxPScyOScgeDI9JzE1NScgeTI9JzM1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nNjguMCcgeT0nMjknIHdpZHRoPScyNCcgaGVpZ2h0PSc2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScwJyByeD0nMCcvPjx0ZXh0IHg9JzgwLjAnIHk9JzM0JyBmb250LXNpemU9JzUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4xNTAgbW08L3RleHQ+PC9zdmc+",
+     "ratio": 0.2313,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 160,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNjAgMzcnIHdpZHRoPScxNjAnIGhlaWdodD0nMzcnIGZvbnQtZmFtaWx5PSdBcmlhbCc+PHJlY3QgeD0nNScgeT0nMicgd2lkdGg9JzE1MCcgaGVpZ2h0PScyNCcgZmlsbD0nI2Q5ZDlkOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjUnIHJ4PScwJy8+PGxpbmUgeDE9JzUnIHkxPSczMicgeDI9JzE1NScgeTI9JzMyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzUnIHkxPScyOScgeDI9JzUnIHkyPSczNScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScxNTUnIHkxPScyOScgeDI9JzE1NScgeTI9JzM1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nNjguMCcgeT0nMjknIHdpZHRoPScyNCcgaGVpZ2h0PSc2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScwJyByeD0nMCcvPjx0ZXh0IHg9JzgwLjAnIHk9JzM0JyBmb250LXNpemU9JzUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4xNTAgbW08L3RleHQ+PGxpbmUgeDE9JzU1JyB5MT0nMCcgeDI9JzU1JyB5Mj0nMjgnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC45JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1kYXNoYXJyYXk9IjMgMiIvPjxsaW5lIHgxPScxMDUnIHkxPScwJyB4Mj0nMTA1JyB5Mj0nMjgnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC45JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1kYXNoYXJyYXk9IjMgMiIvPjx0ZXh0IHg9JzUzJyB5PScxNicgZm9udC1zaXplPSc1JyB0ZXh0LWFuY2hvcj0nZW5kJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9ImJvbGQiPjUwIG1tPC90ZXh0Pjx0ZXh0IHg9JzEwNycgeT0nMTYnIGZvbnQtc2l6ZT0nNScgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9ImJvbGQiPjEwMCBtbTwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.2313
+      }
+     ]
+    },
+    {
+     "anw": "**Hülle für einen Block:** Vorne und hinten gleich breit, dazwischen der Rücken mit 8 mm. Rechne und zeichne an.",
+     "loesung": "(168 − 8) : 2 = 80. Rillen bei 80 mm und 88 mm.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzggMzcnIHdpZHRoPScxNzgnIGhlaWdodD0nMzcnIGZvbnQtZmFtaWx5PSdBcmlhbCc+PHJlY3QgeD0nNScgeT0nMicgd2lkdGg9JzE2OCcgaGVpZ2h0PScyNCcgZmlsbD0nI2Q5ZDlkOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjUnIHJ4PScwJy8+PGxpbmUgeDE9JzUnIHkxPSczMicgeDI9JzE3MycgeTI9JzMyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzUnIHkxPScyOScgeDI9JzUnIHkyPSczNScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScxNzMnIHkxPScyOScgeDI9JzE3MycgeTI9JzM1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nNzcuMCcgeT0nMjknIHdpZHRoPScyNCcgaGVpZ2h0PSc2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScwJyByeD0nMCcvPjx0ZXh0IHg9Jzg5LjAnIHk9JzM0JyBmb250LXNpemU9JzUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4xNjggbW08L3RleHQ+PC9zdmc+",
+     "ratio": 0.2079,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 178,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzggMzcnIHdpZHRoPScxNzgnIGhlaWdodD0nMzcnIGZvbnQtZmFtaWx5PSdBcmlhbCc+PHJlY3QgeD0nNScgeT0nMicgd2lkdGg9JzE2OCcgaGVpZ2h0PScyNCcgZmlsbD0nI2Q5ZDlkOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjUnIHJ4PScwJy8+PGxpbmUgeDE9JzUnIHkxPSczMicgeDI9JzE3MycgeTI9JzMyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzUnIHkxPScyOScgeDI9JzUnIHkyPSczNScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwLjQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScxNzMnIHkxPScyOScgeDI9JzE3MycgeTI9JzM1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nNzcuMCcgeT0nMjknIHdpZHRoPScyNCcgaGVpZ2h0PSc2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScwJyByeD0nMCcvPjx0ZXh0IHg9Jzg5LjAnIHk9JzM0JyBmb250LXNpemU9JzUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4xNjggbW08L3RleHQ+PGxpbmUgeDE9Jzg1JyB5MT0nMCcgeDI9Jzg1JyB5Mj0nMjgnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMC45JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1kYXNoYXJyYXk9IjMgMiIvPjxsaW5lIHgxPSc5MycgeTE9JzAnIHgyPSc5MycgeTI9JzI4JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAuOScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtZGFzaGFycmF5PSIzIDIiLz48dGV4dCB4PSc4MycgeT0nMTYnIGZvbnQtc2l6ZT0nNScgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSJib2xkIj44MDwvdGV4dD48dGV4dCB4PSc5NScgeT0nMTYnIGZvbnQtc2l6ZT0nNScgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9ImJvbGQiPjg4PC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.2079
+      }
+     ]
+    },
+    {
+     "anw": "Warum reicht bei der Hülle eine Rille in der Mitte nicht?",
+     "loesung": "Zum Beispiel: Der Block ist dick. Die Hülle muss zweimal knicken, damit sie flach am Rücken liegt.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

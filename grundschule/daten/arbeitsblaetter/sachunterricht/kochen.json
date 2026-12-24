@@ -1,0 +1,279 @@
+{
+ "thema": "sachunterricht/kochen",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Gabel links, Messer rechts",
+   "kurz": "Teller prüfen und richtig decken, auch für ein Kind, das gegenüber sitzt.",
+   "s": {
+    "titel": "Ich decke den Tisch",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Die Gabel liegt links. Das Messer liegt rechts.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMjAwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgyMzAgMTAwKSByb3RhdGUoMCknPjxwYXRoIGQ9J00tMTYgLTcwIFYtMzAgUS0xNiAtMTAgMCAtMTAgUTE2IC0xMCAxNiAtMzAgVi03MCBNLTUgLTcwIFYtMzQgTTUgLTcwIFYtMzQgTTAgLTEwIFY3Micgc3Ryb2tlLXdpZHRoPSc1Jy8+PC9nPjxjaXJjbGUgY3g9JzM2MCcgY3k9JzEwMCcgcj0nNzgnIGZpbGw9J3doaXRlJyBzdHJva2Utd2lkdGg9JzQnLz48Y2lyY2xlIGN4PSczNjAnIGN5PScxMDAnIHI9JzYwJy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoNDkwIDEwMCkgcm90YXRlKDApJz48cGF0aCBkPSdNLTcgMCBWLTU1IFEtNyAtNzIgNSAtNzIgUTE0IC02MCAxNCAtMzAgVjAgWicgZmlsbD0nI2RkZCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nLTcnIHk9JzAnIHdpZHRoPScxNicgaGVpZ2h0PSc3NCcgcng9JzgnIGZpbGw9JyM3NzcnIHN0cm9rZS13aWR0aD0nNCcvPjwvZz48dGV4dCB4PScxMTAnIHk9JzExNScgZm9udC1zaXplPSc0OCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+R2FiZWw8L3RleHQ+PHRleHQgeD0nNjIyJyB5PScxMTUnIGZvbnQtc2l6ZT0nNDgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPk1lc3NlcjwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.2778,
+     "breite": 48,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Welcher Platz ist richtig? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4NjAgMjcwJyB3aWR0aD0nODYwJyBoZWlnaHQ9JzI3MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48Y2lyY2xlIGN4PScxMzAnIGN5PScxMDUnIHI9JzYyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPSc0Jy8+PGNpcmNsZSBjeD0nMTMwJyBjeT0nMTA1JyByPSc0NCcvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDM1IDEwNSkgcm90YXRlKDApJz48cGF0aCBkPSdNLTcgMCBWLTU1IFEtNyAtNzIgNSAtNzIgUTE0IC02MCAxNCAtMzAgVjAgWicgZmlsbD0nI2RkZCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nLTcnIHk9JzAnIHdpZHRoPScxNicgaGVpZ2h0PSc3NCcgcng9JzgnIGZpbGw9JyM3NzcnIHN0cm9rZS13aWR0aD0nNCcvPjwvZz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgyMjUgMTA1KSByb3RhdGUoMCknPjxwYXRoIGQ9J00tMTYgLTcwIFYtMzAgUS0xNiAtMTAgMCAtMTAgUTE2IC0xMCAxNiAtMzAgVi03MCBNLTUgLTcwIFYtMzQgTTUgLTcwIFYtMzQgTTAgLTEwIFY3Micgc3Ryb2tlLXdpZHRoPSc1Jy8+PC9nPjxyZWN0IHg9JzEwMicgeT0nMjA1JyB3aWR0aD0nNTYnIGhlaWdodD0nNTYnIHJ4PSc2Jy8+PHRleHQgeD0nNzUnIHk9JzI0OScgZm9udC1zaXplPSc0NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J2JvbGQnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPkE8L3RleHQ+PGNpcmNsZSBjeD0nNDMwJyBjeT0nMTA1JyByPSc2MicgZmlsbD0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNCcvPjxjaXJjbGUgY3g9JzQzMCcgY3k9JzEwNScgcj0nNDQnLz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgzMzUgMTA1KSByb3RhdGUoMCknPjxwYXRoIGQ9J00tMTYgLTcwIFYtMzAgUS0xNiAtMTAgMCAtMTAgUTE2IC0xMCAxNiAtMzAgVi03MCBNLTUgLTcwIFYtMzQgTTUgLTcwIFYtMzQgTTAgLTEwIFY3Micgc3Ryb2tlLXdpZHRoPSc1Jy8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDUyNSAxMDUpIHJvdGF0ZSgwKSc+PHBhdGggZD0nTS03IDAgVi01NSBRLTcgLTcyIDUgLTcyIFExNCAtNjAgMTQgLTMwIFYwIFonIGZpbGw9JyNkZGQnIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9Jy03JyB5PScwJyB3aWR0aD0nMTYnIGhlaWdodD0nNzQnIHJ4PSc4JyBmaWxsPScjNzc3JyBzdHJva2Utd2lkdGg9JzQnLz48L2c+PHJlY3QgeD0nNDAyJyB5PScyMDUnIHdpZHRoPSc1NicgaGVpZ2h0PSc1Nicgcng9JzYnLz48dGV4dCB4PSczNzUnIHk9JzI0OScgZm9udC1zaXplPSc0NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J2JvbGQnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPkI8L3RleHQ+PGNpcmNsZSBjeD0nNzMwJyBjeT0nMTA1JyByPSc2MicgZmlsbD0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNCcvPjxjaXJjbGUgY3g9JzczMCcgY3k9JzEwNScgcj0nNDQnLz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg4MTIgMTA1KSByb3RhdGUoMCknPjxwYXRoIGQ9J00tMTYgLTcwIFYtMzAgUS0xNiAtMTAgMCAtMTAgUTE2IC0xMCAxNiAtMzAgVi03MCBNLTUgLTcwIFYtMzQgTTUgLTcwIFYtMzQgTTAgLTEwIFY3Micgc3Ryb2tlLXdpZHRoPSc1Jy8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDg0MCAxMDUpIHJvdGF0ZSgwKSc+PHBhdGggZD0nTS03IDAgVi01NSBRLTcgLTcyIDUgLTcyIFExNCAtNjAgMTQgLTMwIFYwIFonIGZpbGw9JyNkZGQnIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9Jy03JyB5PScwJyB3aWR0aD0nMTYnIGhlaWdodD0nNzQnIHJ4PSc4JyBmaWxsPScjNzc3JyBzdHJva2Utd2lkdGg9JzQnLz48L2c+PHJlY3QgeD0nNzAyJyB5PScyMDUnIHdpZHRoPSc1NicgaGVpZ2h0PSc1Nicgcng9JzYnLz48dGV4dCB4PSc2NzUnIHk9JzI0OScgZm9udC1zaXplPSc0NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J2JvbGQnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPkM8L3RleHQ+PC9zdmc+",
+     "ratio": 0.314,
+     "breite": 70,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4NjAgMjcwJyB3aWR0aD0nODYwJyBoZWlnaHQ9JzI3MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48Y2lyY2xlIGN4PScxMzAnIGN5PScxMDUnIHI9JzYyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPSc0Jy8+PGNpcmNsZSBjeD0nMTMwJyBjeT0nMTA1JyByPSc0NCcvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDM1IDEwNSkgcm90YXRlKDApJz48cGF0aCBkPSdNLTcgMCBWLTU1IFEtNyAtNzIgNSAtNzIgUTE0IC02MCAxNCAtMzAgVjAgWicgZmlsbD0nI2RkZCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nLTcnIHk9JzAnIHdpZHRoPScxNicgaGVpZ2h0PSc3NCcgcng9JzgnIGZpbGw9JyM3NzcnIHN0cm9rZS13aWR0aD0nNCcvPjwvZz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgyMjUgMTA1KSByb3RhdGUoMCknPjxwYXRoIGQ9J00tMTYgLTcwIFYtMzAgUS0xNiAtMTAgMCAtMTAgUTE2IC0xMCAxNiAtMzAgVi03MCBNLTUgLTcwIFYtMzQgTTUgLTcwIFYtMzQgTTAgLTEwIFY3Micgc3Ryb2tlLXdpZHRoPSc1Jy8+PC9nPjxyZWN0IHg9JzEwMicgeT0nMjA1JyB3aWR0aD0nNTYnIGhlaWdodD0nNTYnIHJ4PSc2Jy8+PHRleHQgeD0nNzUnIHk9JzI0OScgZm9udC1zaXplPSc0NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J2JvbGQnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPkE8L3RleHQ+PGNpcmNsZSBjeD0nNDMwJyBjeT0nMTA1JyByPSc2MicgZmlsbD0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNCcvPjxjaXJjbGUgY3g9JzQzMCcgY3k9JzEwNScgcj0nNDQnLz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgzMzUgMTA1KSByb3RhdGUoMCknPjxwYXRoIGQ9J00tMTYgLTcwIFYtMzAgUS0xNiAtMTAgMCAtMTAgUTE2IC0xMCAxNiAtMzAgVi03MCBNLTUgLTcwIFYtMzQgTTUgLTcwIFYtMzQgTTAgLTEwIFY3Micgc3Ryb2tlLXdpZHRoPSc1Jy8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDUyNSAxMDUpIHJvdGF0ZSgwKSc+PHBhdGggZD0nTS03IDAgVi01NSBRLTcgLTcyIDUgLTcyIFExNCAtNjAgMTQgLTMwIFYwIFonIGZpbGw9JyNkZGQnIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9Jy03JyB5PScwJyB3aWR0aD0nMTYnIGhlaWdodD0nNzQnIHJ4PSc4JyBmaWxsPScjNzc3JyBzdHJva2Utd2lkdGg9JzQnLz48L2c+PHJlY3QgeD0nNDAyJyB5PScyMDUnIHdpZHRoPSc1NicgaGVpZ2h0PSc1Nicgcng9JzYnLz48dGV4dCB4PSczNzUnIHk9JzI0OScgZm9udC1zaXplPSc0NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J2JvbGQnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPkI8L3RleHQ+PHBhdGggZD0nTTQxMiAyMTUgTDQ0OCAyNTEgTTQ0OCAyMTUgTDQxMiAyNTEnIHN0cm9rZS13aWR0aD0nNycvPjxjaXJjbGUgY3g9JzczMCcgY3k9JzEwNScgcj0nNjInIGZpbGw9J3doaXRlJyBzdHJva2Utd2lkdGg9JzQnLz48Y2lyY2xlIGN4PSc3MzAnIGN5PScxMDUnIHI9JzQ0Jy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoODEyIDEwNSkgcm90YXRlKDApJz48cGF0aCBkPSdNLTE2IC03MCBWLTMwIFEtMTYgLTEwIDAgLTEwIFExNiAtMTAgMTYgLTMwIFYtNzAgTS01IC03MCBWLTM0IE01IC03MCBWLTM0IE0wIC0xMCBWNzInIHN0cm9rZS13aWR0aD0nNScvPjwvZz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg4NDAgMTA1KSByb3RhdGUoMCknPjxwYXRoIGQ9J00tNyAwIFYtNTUgUS03IC03MiA1IC03MiBRMTQgLTYwIDE0IC0zMCBWMCBaJyBmaWxsPScjZGRkJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSctNycgeT0nMCcgd2lkdGg9JzE2JyBoZWlnaHQ9Jzc0JyByeD0nOCcgZmlsbD0nIzc3Nycgc3Ryb2tlLXdpZHRoPSc0Jy8+PC9nPjxyZWN0IHg9JzcwMicgeT0nMjA1JyB3aWR0aD0nNTYnIGhlaWdodD0nNTYnIHJ4PSc2Jy8+PHRleHQgeD0nNjc1JyB5PScyNDknIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdib2xkJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5DPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.314
+      }
+     ]
+    },
+    {
+     "anw": "Male Gabel und Messer an die Teller.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4NjAgMjIwJyB3aWR0aD0nODYwJyBoZWlnaHQ9JzIyMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cmVjdCB4PSc0MCcgeT0nMTAnIHdpZHRoPSczNDAnIGhlaWdodD0nMjAwJyByeD0nMTQnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLWRhc2hhcnJheT0nMTAgMTAnLz48Y2lyY2xlIGN4PScyMTAnIGN5PScxMTAnIHI9JzY2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPSc0Jy8+PGNpcmNsZSBjeD0nMjEwJyBjeT0nMTEwJyByPSc0OCcvPjxyZWN0IHg9JzQ4MCcgeT0nMTAnIHdpZHRoPSczNDAnIGhlaWdodD0nMjAwJyByeD0nMTQnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLWRhc2hhcnJheT0nMTAgMTAnLz48Y2lyY2xlIGN4PSc2NTAnIGN5PScxMTAnIHI9JzY2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPSc0Jy8+PGNpcmNsZSBjeD0nNjUwJyBjeT0nMTEwJyByPSc0OCcvPjwvc3ZnPg==",
+     "ratio": 0.2558,
+     "breite": 60,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4NjAgMjIwJyB3aWR0aD0nODYwJyBoZWlnaHQ9JzIyMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cmVjdCB4PSc0MCcgeT0nMTAnIHdpZHRoPSczNDAnIGhlaWdodD0nMjAwJyByeD0nMTQnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLWRhc2hhcnJheT0nMTAgMTAnLz48Y2lyY2xlIGN4PScyMTAnIGN5PScxMTAnIHI9JzY2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPSc0Jy8+PGNpcmNsZSBjeD0nMjEwJyBjeT0nMTEwJyByPSc0OCcvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDk1IDExMCkgcm90YXRlKDApJz48cGF0aCBkPSdNLTE2IC03MCBWLTMwIFEtMTYgLTEwIDAgLTEwIFExNiAtMTAgMTYgLTMwIFYtNzAgTS01IC03MCBWLTM0IE01IC03MCBWLTM0IE0wIC0xMCBWNzInIHN0cm9rZS13aWR0aD0nNScvPjwvZz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgzMjUgMTEwKSByb3RhdGUoMCknPjxwYXRoIGQ9J00tNyAwIFYtNTUgUS03IC03MiA1IC03MiBRMTQgLTYwIDE0IC0zMCBWMCBaJyBmaWxsPScjZGRkJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSctNycgeT0nMCcgd2lkdGg9JzE2JyBoZWlnaHQ9Jzc0JyByeD0nOCcgZmlsbD0nIzc3Nycgc3Ryb2tlLXdpZHRoPSc0Jy8+PC9nPjxyZWN0IHg9JzQ4MCcgeT0nMTAnIHdpZHRoPSczNDAnIGhlaWdodD0nMjAwJyByeD0nMTQnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLWRhc2hhcnJheT0nMTAgMTAnLz48Y2lyY2xlIGN4PSc2NTAnIGN5PScxMTAnIHI9JzY2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPSc0Jy8+PGNpcmNsZSBjeD0nNjUwJyBjeT0nMTEwJyByPSc0OCcvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDUzNSAxMTApIHJvdGF0ZSgwKSc+PHBhdGggZD0nTS0xNiAtNzAgVi0zMCBRLTE2IC0xMCAwIC0xMCBRMTYgLTEwIDE2IC0zMCBWLTcwIE0tNSAtNzAgVi0zNCBNNSAtNzAgVi0zNCBNMCAtMTAgVjcyJyBzdHJva2Utd2lkdGg9JzUnLz48L2c+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoNzY1IDExMCkgcm90YXRlKDApJz48cGF0aCBkPSdNLTcgMCBWLTU1IFEtNyAtNzIgNSAtNzIgUTE0IC02MCAxNCAtMzAgVjAgWicgZmlsbD0nI2RkZCcgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nLTcnIHk9JzAnIHdpZHRoPScxNicgaGVpZ2h0PSc3NCcgcng9JzgnIGZpbGw9JyM3NzcnIHN0cm9rZS13aWR0aD0nNCcvPjwvZz48L3N2Zz4=",
+       "ratio": 0.2558
+      }
+     ]
+    },
+    {
+     "anw": "Tom sitzt gegenüber. Male für Tom.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgNTM0JyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzUzNCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48Y2lyY2xlIGN4PSczNjAnIGN5PSc0OCcgcj0nNDInIGZpbGw9JyNlZWUnIHN0cm9rZS13aWR0aD0nNCcvPjxjaXJjbGUgY3g9JzM0NicgY3k9JzU2JyByPSc1JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzM3NCcgY3k9JzU2JyByPSc1JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzQ5MCcgeT0nNjYnIGZvbnQtc2l6ZT0nNjAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdib2xkJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5Ub208L3RleHQ+PHJlY3QgeD0nNDAnIHk9Jzk4JyB3aWR0aD0nNjQwJyBoZWlnaHQ9JzM0MCcgcng9JzIwJyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PSczNjAnIGN5PScxODMnIHI9JzYyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPSc0Jy8+PGNpcmNsZSBjeD0nMzYwJyBjeT0nMTgzJyByPSc0NCcvPjxjaXJjbGUgY3g9JzM2MCcgY3k9JzM1Mycgcj0nNjInIGZpbGw9J3doaXRlJyBzdHJva2Utd2lkdGg9JzQnLz48Y2lyY2xlIGN4PSczNjAnIGN5PSczNTMnIHI9JzQ0Jy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMjE1IDM1Mykgcm90YXRlKDApJz48cGF0aCBkPSdNLTE2IC03MCBWLTMwIFEtMTYgLTEwIDAgLTEwIFExNiAtMTAgMTYgLTMwIFYtNzAgTS01IC03MCBWLTM0IE01IC03MCBWLTM0IE0wIC0xMCBWNzInIHN0cm9rZS13aWR0aD0nNScvPjwvZz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg1MDUgMzUzKSByb3RhdGUoMCknPjxwYXRoIGQ9J00tNyAwIFYtNTUgUS03IC03MiA1IC03MiBRMTQgLTYwIDE0IC0zMCBWMCBaJyBmaWxsPScjZGRkJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSctNycgeT0nMCcgd2lkdGg9JzE2JyBoZWlnaHQ9Jzc0JyByeD0nOCcgZmlsbD0nIzc3Nycgc3Ryb2tlLXdpZHRoPSc0Jy8+PC9nPjxjaXJjbGUgY3g9JzM2MCcgY3k9JzQ4OCcgcj0nNDInIGZpbGw9JyNlZWUnIHN0cm9rZS13aWR0aD0nNCcvPjxjaXJjbGUgY3g9JzM0NicgY3k9JzQ4MCcgcj0nNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczNzQnIGN5PSc0ODAnIHI9JzUnIGZpbGw9J2JsYWNrJy8+PHRleHQgeD0nNDkwJyB5PSc1MDYnIGZvbnQtc2l6ZT0nNjAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdib2xkJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5kdTwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.7417,
+     "breite": 43,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgNTM0JyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzUzNCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48Y2lyY2xlIGN4PSczNjAnIGN5PSc0OCcgcj0nNDInIGZpbGw9JyNlZWUnIHN0cm9rZS13aWR0aD0nNCcvPjxjaXJjbGUgY3g9JzM0NicgY3k9JzU2JyByPSc1JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzM3NCcgY3k9JzU2JyByPSc1JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzQ5MCcgeT0nNjYnIGZvbnQtc2l6ZT0nNjAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdib2xkJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5Ub208L3RleHQ+PHJlY3QgeD0nNDAnIHk9Jzk4JyB3aWR0aD0nNjQwJyBoZWlnaHQ9JzM0MCcgcng9JzIwJyBzdHJva2Utd2lkdGg9JzUnLz48Y2lyY2xlIGN4PSczNjAnIGN5PScxODMnIHI9JzYyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPSc0Jy8+PGNpcmNsZSBjeD0nMzYwJyBjeT0nMTgzJyByPSc0NCcvPjxjaXJjbGUgY3g9JzM2MCcgY3k9JzM1Mycgcj0nNjInIGZpbGw9J3doaXRlJyBzdHJva2Utd2lkdGg9JzQnLz48Y2lyY2xlIGN4PSczNjAnIGN5PSczNTMnIHI9JzQ0Jy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMjE1IDM1Mykgcm90YXRlKDApJz48cGF0aCBkPSdNLTE2IC03MCBWLTMwIFEtMTYgLTEwIDAgLTEwIFExNiAtMTAgMTYgLTMwIFYtNzAgTS01IC03MCBWLTM0IE01IC03MCBWLTM0IE0wIC0xMCBWNzInIHN0cm9rZS13aWR0aD0nNScvPjwvZz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg1MDUgMzUzKSByb3RhdGUoMCknPjxwYXRoIGQ9J00tNyAwIFYtNTUgUS03IC03MiA1IC03MiBRMTQgLTYwIDE0IC0zMCBWMCBaJyBmaWxsPScjZGRkJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSctNycgeT0nMCcgd2lkdGg9JzE2JyBoZWlnaHQ9Jzc0JyByeD0nOCcgZmlsbD0nIzc3Nycgc3Ryb2tlLXdpZHRoPSc0Jy8+PC9nPjxjaXJjbGUgY3g9JzM2MCcgY3k9JzQ4OCcgcj0nNDInIGZpbGw9JyNlZWUnIHN0cm9rZS13aWR0aD0nNCcvPjxjaXJjbGUgY3g9JzM0NicgY3k9JzQ4MCcgcj0nNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczNzQnIGN5PSc0ODAnIHI9JzUnIGZpbGw9J2JsYWNrJy8+PHRleHQgeD0nNDkwJyB5PSc1MDYnIGZvbnQtc2l6ZT0nNjAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdib2xkJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5kdTwvdGV4dD48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg1MDUgMTgzKSByb3RhdGUoMTgwKSc+PHBhdGggZD0nTS0xNiAtNzAgVi0zMCBRLTE2IC0xMCAwIC0xMCBRMTYgLTEwIDE2IC0zMCBWLTcwIE0tNSAtNzAgVi0zNCBNNSAtNzAgVi0zNCBNMCAtMTAgVjcyJyBzdHJva2Utd2lkdGg9JzUnLz48L2c+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMjE1IDE4Mykgcm90YXRlKDE4MCknPjxwYXRoIGQ9J00tNyAwIFYtNTUgUS03IC03MiA1IC03MiBRMTQgLTYwIDE0IC0zMCBWMCBaJyBmaWxsPScjZGRkJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSctNycgeT0nMCcgd2lkdGg9JzE2JyBoZWlnaHQ9Jzc0JyByeD0nOCcgZmlsbD0nIzc3Nycgc3Ryb2tlLXdpZHRoPSc0Jy8+PC9nPjwvc3ZnPg==",
+       "ratio": 0.7417
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Womit misst du in der Küche?",
+   "kurz": "Waage, Messbecher und Esslöffel passend wählen, mit Löffeln messen und einen Messfehler erklären.",
+   "s": {
+    "titel": "Messen in der Küche",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMjYwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzI2MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNNjAgNzAgSDI0MCBMMjI1IDk1IEg3NSBaJyBmaWxsPScjZGRkJy8+PHBhdGggZD0nTTgwIDk1IEw2MCAyMDAgSDI0MCBMMjIwIDk1JyBmaWxsPSd3aGl0ZScvPjxyZWN0IHg9JzEwMicgeT0nMTI1JyB3aWR0aD0nOTYnIGhlaWdodD0nNDgnIHJ4PSc2JyBmaWxsPScjZWVlJy8+PHRleHQgeD0nMTUwJyB5PScxNjAnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjI1MCBnPC90ZXh0PjxwYXRoIGQ9J00zODggNDAgTDM5OCAyMDAgSDUwMiBMNTEyIDQwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBhdGggZD0nTTM5NCAxMzAgSDUwNicgc3Ryb2tlPScjOTk5Jy8+PHBhdGggZD0nTTUxMCA2NSBRNTYwIDcwIDU1MCAxMTUgUTU0NSAxNDUgNTA2IDE0MCcgc3Ryb2tlLXdpZHRoPSc2Jy8+PHBhdGggZD0nTTM5NiA2NSBoMjYnLz48cGF0aCBkPSdNMzk4IDk3IGgyNicvPjxwYXRoIGQ9J000MDAgMTMwIGgyNicvPjxwYXRoIGQ9J000MDIgMTYyIGgyNicvPjx0ZXh0IHg9JzQ2MicgeT0nMTA3JyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXdlaWdodD0nbm9ybWFsJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz5tbDwvdGV4dD48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg3NTAgMTIwKSByb3RhdGUoMzUpJz48ZWxsaXBzZSBjeD0nMCcgY3k9Jy01NScgcng9JzM0JyByeT0nNDgnIGZpbGw9JyNkZGQnIHN0cm9rZS13aWR0aD0nNCcvPjxlbGxpcHNlIGN4PScwJyBjeT0nLTU1JyByeD0nMjAnIHJ5PSczMicgc3Ryb2tlPScjODg4Jy8+PHJlY3QgeD0nLTgnIHk9Jy04JyB3aWR0aD0nMTYnIGhlaWdodD0nMTEwJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNCcvPjwvZz48dGV4dCB4PScxNTAnIHk9JzI1MCcgZm9udC1zaXplPSc0NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC13ZWlnaHQ9J25vcm1hbCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+QSAgV2FhZ2U8L3RleHQ+PHRleHQgeD0nNDUwJyB5PScyNTAnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPkIgIE1lc3NiZWNoZXI8L3RleHQ+PHRleHQgeD0nNzUwJyB5PScyNTAnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtd2VpZ2h0PSdub3JtYWwnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPkMgIEVzc2zDtmZmZWw8L3RleHQ+PC9zdmc+",
+     "ratio": 0.2889,
+     "breite": 58,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "text": "**Spickzettel:** g heißt Gramm. ml heißt Milliliter.\nAuf 1 Esslöffel passen etwa 10 g.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Womit misst du? Schreibe A, B oder C.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Im Rezept steht",
+       "Womit?"
+      ],
+      [
+       "250 g Quark",
+       "[A]"
+      ],
+      [
+       "100 ml Milch",
+       "[B]"
+      ],
+      [
+       "1 Esslöffel Honig",
+       "[C]"
+      ],
+      [
+       "200 g Äpfel",
+       "[A]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 7,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "80, 40",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Die Waage ist kaputt. Du brauchst 30 g Haferflocken. Wie viele Esslöffel nimmst du?",
+     "loesung": "3 Esslöffel, denn 10 g + 10 g + 10 g = 30 g.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mia sagt: „Ich brauche 20 g Zucker. Also nehme ich 20 Löffel.“ Was stimmt nicht? Erkläre.",
+     "loesung": "Auf 1 Löffel passen schon etwa 10 g. Mia braucht nur 2 Löffel. 20 Löffel wären viel zu viel.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Wie kommen Keime ins Essen?",
+   "kurz": "Küchenregeln prüfen, Fehler in drei Szenen verbessern und erklären, warum ein Brett krank machen kann.",
+   "s": {
+    "titel": "Keime in der Küche",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Gut zu wissen",
+     "text": "Bakterien und Viren können krank machen. Sie kommen über Hände, Bretter, Messer und Löffel ins Essen. Rohes Fleisch und rohe Eier können Salmonellen enthalten. Gutes Durchgaren tötet die Bakterien.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Kreuze an: richtig oder falsch?",
+     "text": "Ich wasche meine Hände mit Seife, bevor ich koche. = r\nWer Durchfall hat, darf für alle kochen. = f\nQuark und Joghurt gehören in den Kühlschrank. = r\nGewaschenes und ungewaschenes Gemüse darf in dieselbe Schüssel. = f\nRohes Hähnchen kann Salmonellen enthalten. = r",
+     "typ": "richtigfalsch",
+     "niveau": 1
+    },
+    {
+     "anw": "Hier passieren Fehler. Schreibe auf, wie es richtig geht.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das passiert",
+       "So ist es richtig"
+      ],
+      [
+       "Ema probiert die Soße mit dem Rührlöffel.",
+       "[Mit zwei Löffeln probieren.]"
+      ],
+      [
+       "Jan legt ungewaschene Möhren neben den geschnittenen Salat.",
+       "[Getrennt legen, erst waschen.]"
+      ],
+      [
+       "Der Quark steht den ganzen Vormittag neben der Heizung.",
+       "[Quark in den Kühlschrank.]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 13,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Auf einem Brett lag rohes Hähnchen. Dann schneidet Paul darauf eine gewaschene Gurke. Warum kann er trotzdem krank werden? Warum ist das gut gebratene Hähnchen sicher?",
+     "loesung": "Bakterien vom Fleisch bleiben am Brett und kommen an die Gurke. Die Gurke wird roh gegessen. Beim Braten sterben die Bakterien im Fleisch.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "thema": "deutsch/fabeln-sagen",
+ "blaetter": [
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Der Fuchs und der Rabe: Was steckt hinter den Worten?",
+   "kurz": "Schmeichelei durchschauen: Worte und Absicht des Fuchses trennen, eine Lehre finden und die Fabel neu erzählen.",
+   "s": {
+    "titel": "Der Fuchs und der Rabe",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Ein Rabe saß auf einem Ast. Im Schnabel hielt er ein großes Stück Käse. Ein Fuchs roch den Käse und setzte sich unter den Baum. „Guten Morgen, schöner Rabe!“, rief er. „Wie deine Federn glänzen! Bestimmt singst du auch am schönsten von allen Vögeln. Lass mich nur ein Lied hören!“\nDer Rabe freute sich sehr. Er riss den Schnabel auf und krächzte, so laut er konnte. Da fiel der Käse hinunter. Der Fuchs schnappte ihn und lachte: „Singen kannst du. Das Nachdenken musst du noch üben.“\nNach Äsop",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Was sagt der Fuchs, und was will er wirklich damit? Trage ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Der Fuchs sagt",
+       "Er will damit erreichen, dass …"
+      ],
+      [
+       "„Guten Morgen, schöner Rabe!“",
+       "der Rabe ihm zuhört."
+      ],
+      [
+       "„Wie deine Federn glänzen!“",
+       "[der Rabe sich freut und ihm glaubt.]"
+      ],
+      [
+       "„Lass mich nur ein Lied hören!“",
+       "[der Rabe den Schnabel öffnet.]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "70, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe die Lehre so, dass sie auch für Menschen gilt. Tiere dürfen darin nicht vorkommen. Nenne dann ein Beispiel aus der Schule.",
+     "loesung": "Zum Beispiel: Wer dich sehr lobt, will vielleicht etwas von dir.\nIn der Schule: Ein Kind lobt deine Stifte, weil es sie haben will.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Diesmal durchschaut der Rabe den Fuchs. Was tut er, nachdem der Fuchs „Lass mich nur ein Lied hören!“ gesagt hat? Erzähle das neue Ende und schreibe eine neue Lehre dazu.",
+     "loesung": "Zum Beispiel: Der Rabe legt den Käse sicher in eine Astgabel. Dann sagt er: „Ich singe gern, aber der Käse bleibt oben.“ Der Fuchs geht hungrig weg.\nLehre: Wer erst nachdenkt, lässt sich nicht hereinlegen.",
+     "niveau": 3,
+     "z": 5,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

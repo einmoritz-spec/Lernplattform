@@ -1,0 +1,259 @@
+{
+ "thema": "sachunterricht/pubertaet",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Jeder wächst in seinem Tempo",
+   "kurz": "Wachstumstabellen lesen, den Wachstumsschub finden und erklären: Er kommt bei jedem zu einer anderen Zeit.",
+   "s": {
+    "titel": "Jeder wächst in seinem Tempo",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "In der Pubertät kommt ein **Wachstumsschub**: Man wächst eine Zeit lang besonders schnell.\nMia und Ben messen sich an jedem Geburtstag (in cm).",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Alter",
+       "8",
+       "9",
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      [
+       "Mia",
+       "128",
+       "133",
+       "138",
+       "146",
+       "153",
+       "158",
+       "161"
+      ],
+      [
+       "dazu",
+       "–",
+       "[5]",
+       "[5]",
+       "[8]",
+       "[7]",
+       "[5]",
+       "[3]"
+      ],
+      [
+       "Ben",
+       "126",
+       "132",
+       "137",
+       "142",
+       "147",
+       "155",
+       "162"
+      ],
+      [
+       "dazu",
+       "–",
+       "[6]",
+       "[5]",
+       "[5]",
+       "[5]",
+       "[8]",
+       "[7]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 8,
+     "kopf": true,
+     "zh": 11,
+     "kh": 9,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "24, 0, 0, 0, 0, 0, 0, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Wie viel sind Mia und Ben von 8 bis 14 Jahren gewachsen? Rechne.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "mit 8",
+       "mit 14",
+       "gewachsen"
+      ],
+      [
+       "Mia",
+       "128",
+       "[161]",
+       "[33]"
+      ],
+      [
+       "Ben",
+       "[126]",
+       "[162]",
+       "[36]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Trage in die Zeilen „dazu“ ein, wie viel jedes Jahr dazukommt. Kreise bei Mia und Ben die größte Zahl ein.",
+     "loesung": "Größte Zahl: Mia 8 (von 10 bis 11), Ben 8 (von 12 bis 13).",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mit 11 sagte Ben: „Ich bin kleiner als Mia. Das bleibt immer so. Mit mir stimmt etwas nicht.“ Antworte ihm. Nutze die Tabelle.",
+     "loesung": "Mit 14 bist du 162 cm groß, Mia 161 cm. Dein Schub kommt nur später. Das ist normal.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Von der Befruchtung bis zur Geburt",
+   "kurz": "Stationen der Schwangerschaft ordnen, am Zeitstrahl arbeiten und damit eine Behauptung prüfen.",
+   "s": {
+    "titel": "Von der Befruchtung bis zur Geburt",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Ein Baby entsteht, wenn sich eine **Eizelle** der Frau und eine **Samenzelle** des Mannes verbinden. Das heißt **Befruchtung**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Was passiert nacheinander? Schreibe die Zahlen 2 bis 6 in die Kästchen.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Nr.",
+       "Das passiert"
+      ],
+      [
+       "[5]",
+       "Die Wehen beginnen."
+      ],
+      [
+       "[3]",
+       "Die Mutter spürt deutlich, wie sich das Kind bewegt."
+      ],
+      [
+       "1",
+       "Eizelle und Samenzelle verbinden sich."
+      ],
+      [
+       "[6]",
+       "Das Kind wird geboren."
+      ],
+      [
+       "[2]",
+       "Die befruchtete Eizelle nistet sich in der Gebärmutter ein."
+      ],
+      [
+       "[4]",
+       "Das Kind dreht sich mit dem Kopf nach unten."
+      ]
+     ],
+     "zl": 7,
+     "sp": 2,
+     "kopf": true,
+     "zh": 8,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "18, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMTk2IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjE5NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjIwIiB5PSIzNCIgd2lkdGg9IjIyMSIgaGVpZ2h0PSI4OCIgcng9IjAiIGZpbGw9IiNmMmYyZjIiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjx0ZXh0IHg9IjEzMC41IiB5PSI1OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjEuIERyaXR0ZWw8L3RleHQ+PHRleHQgeD0iMTMwLjUiIHk9Ijg2IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+b2Z0IG3DvGRlPC90ZXh0Pjx0ZXh0IHg9IjEzMC41IiB5PSIxMTEiIGZvbnQtc2l6ZT0iMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxMTEiID51bmQgw7xiZWw8L3RleHQ+PHJlY3QgeD0iMjQxIiB5PSIzNCIgd2lkdGg9IjIzOCIgaGVpZ2h0PSI4OCIgcng9IjAiIGZpbGw9IiNkY2RjZGMiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjx0ZXh0IHg9IjM2MC4wIiB5PSI1OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjIuIERyaXR0ZWw8L3RleHQ+PHRleHQgeD0iMzYwLjAiIHk9Ijg2IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+QmV3ZWd1bmdlbjwvdGV4dD48dGV4dCB4PSIzNjAuMCIgeT0iMTExIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+c3DDvHJiYXI8L3RleHQ+PHJlY3QgeD0iNDc5IiB5PSIzNCIgd2lkdGg9IjIyMSIgaGVpZ2h0PSI4OCIgcng9IjAiIGZpbGw9IiNjNmM2YzYiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjx0ZXh0IHg9IjU4OS41IiB5PSI1OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjMuIERyaXR0ZWw8L3RleHQ+PHRleHQgeD0iNTg5LjUiIHk9Ijg2IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+d2lyZCBzY2huZWxsPC90ZXh0Pjx0ZXh0IHg9IjU4OS41IiB5PSIxMTEiIGZvbnQtc2l6ZT0iMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxMTEiID5ncsO2w59lcjwvdGV4dD48bGluZSB4MT0iMjAiIHkxPSIxMjIiIHgyPSIyMCIgeTI9IjE0MCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMzciIHkxPSIxMjIiIHgyPSIzNyIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNTQiIHkxPSIxMjIiIHgyPSI1NCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNzEiIHkxPSIxMjIiIHgyPSI3MSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iODgiIHkxPSIxMjIiIHgyPSI4OCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMTA1IiB5MT0iMTIyIiB4Mj0iMTA1IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIxMjIiIHkxPSIxMjIiIHgyPSIxMjIiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjEzOSIgeTE9IjEyMiIgeDI9IjEzOSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMTU2IiB5MT0iMTIyIiB4Mj0iMTU2IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIxNzMiIHkxPSIxMjIiIHgyPSIxNzMiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjE5MCIgeTE9IjEyMiIgeDI9IjE5MCIgeTI9IjE0MCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMjA3IiB5MT0iMTIyIiB4Mj0iMjA3IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIyMjQiIHkxPSIxMjIiIHgyPSIyMjQiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjI0MSIgeTE9IjEyMiIgeDI9IjI0MSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMjU4IiB5MT0iMTIyIiB4Mj0iMjU4IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIyNzUiIHkxPSIxMjIiIHgyPSIyNzUiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjI5MiIgeTE9IjEyMiIgeDI9IjI5MiIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMzA5IiB5MT0iMTIyIiB4Mj0iMzA5IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIzMjYiIHkxPSIxMjIiIHgyPSIzMjYiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjM0MyIgeTE9IjEyMiIgeDI9IjM0MyIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMzYwIiB5MT0iMTIyIiB4Mj0iMzYwIiB5Mj0iMTQwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIzNzciIHkxPSIxMjIiIHgyPSIzNzciIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjM5NCIgeTE9IjEyMiIgeDI9IjM5NCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNDExIiB5MT0iMTIyIiB4Mj0iNDExIiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI0MjgiIHkxPSIxMjIiIHgyPSI0MjgiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjQ0NSIgeTE9IjEyMiIgeDI9IjQ0NSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNDYyIiB5MT0iMTIyIiB4Mj0iNDYyIiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI0NzkiIHkxPSIxMjIiIHgyPSI0NzkiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjQ5NiIgeTE9IjEyMiIgeDI9IjQ5NiIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNTEzIiB5MT0iMTIyIiB4Mj0iNTEzIiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI1MzAiIHkxPSIxMjIiIHgyPSI1MzAiIHkyPSIxNDAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjU0NyIgeTE9IjEyMiIgeDI9IjU0NyIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNTY0IiB5MT0iMTIyIiB4Mj0iNTY0IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI1ODEiIHkxPSIxMjIiIHgyPSI1ODEiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjU5OCIgeTE9IjEyMiIgeDI9IjU5OCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNjE1IiB5MT0iMTIyIiB4Mj0iNjE1IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI2MzIiIHkxPSIxMjIiIHgyPSI2MzIiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjY0OSIgeTE9IjEyMiIgeDI9IjY0OSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNjY2IiB5MT0iMTIyIiB4Mj0iNjY2IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI2ODMiIHkxPSIxMjIiIHgyPSI2ODMiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjcwMCIgeTE9IjEyMiIgeDI9IjcwMCIgeTI9IjE0MCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48dGV4dCB4PSIyMCIgeT0iMTYzIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+MDwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjE2MyIgZm9udC1zaXplPSIyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgPjEwPC90ZXh0Pjx0ZXh0IHg9IjM2MCIgeT0iMTYzIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+MjA8L3RleHQ+PHRleHQgeD0iNTMwIiB5PSIxNjMiIGZvbnQtc2l6ZT0iMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxMTEiID4zMDwvdGV4dD48dGV4dCB4PSI3MDAiIHk9IjE2MyIgZm9udC1zaXplPSIyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgPjQwPC90ZXh0PjxsaW5lIHgxPSI1NCIgeTE9IjI1IiB4Mj0iNTQiIHkyPSIzNCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIC8+PHRleHQgeD0iNDYiIHk9IjIxIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxMTEiID5CZWZydWNodHVuZzwvdGV4dD48dGV4dCB4PSI3MDAiIHk9IjIyIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMTExIiA+R2VidXJ0PC90ZXh0Pjx0ZXh0IHg9IjM2MCIgeT0iMTg4IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+V29jaGU8L3RleHQ+PC9zdmc+",
+     "ratio": 0.2722,
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMTk2IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjE5NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjIwIiB5PSIzNCIgd2lkdGg9IjIyMSIgaGVpZ2h0PSI4OCIgcng9IjAiIGZpbGw9IiNmMmYyZjIiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjx0ZXh0IHg9IjEzMC41IiB5PSI1OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjEuIERyaXR0ZWw8L3RleHQ+PHRleHQgeD0iMTMwLjUiIHk9Ijg2IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+b2Z0IG3DvGRlPC90ZXh0Pjx0ZXh0IHg9IjEzMC41IiB5PSIxMTEiIGZvbnQtc2l6ZT0iMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxMTEiID51bmQgw7xiZWw8L3RleHQ+PHJlY3QgeD0iMjQxIiB5PSIzNCIgd2lkdGg9IjIzOCIgaGVpZ2h0PSI4OCIgcng9IjAiIGZpbGw9IiNkY2RjZGMiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjx0ZXh0IHg9IjM2MC4wIiB5PSI1OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjIuIERyaXR0ZWw8L3RleHQ+PHRleHQgeD0iMzYwLjAiIHk9Ijg2IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+QmV3ZWd1bmdlbjwvdGV4dD48dGV4dCB4PSIzNjAuMCIgeT0iMTExIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+c3DDvHJiYXI8L3RleHQ+PHJlY3QgeD0iNDc5IiB5PSIzNCIgd2lkdGg9IjIyMSIgaGVpZ2h0PSI4OCIgcng9IjAiIGZpbGw9IiNjNmM2YzYiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjx0ZXh0IHg9IjU4OS41IiB5PSI1OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjMuIERyaXR0ZWw8L3RleHQ+PHRleHQgeD0iNTg5LjUiIHk9Ijg2IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+d2lyZCBzY2huZWxsPC90ZXh0Pjx0ZXh0IHg9IjU4OS41IiB5PSIxMTEiIGZvbnQtc2l6ZT0iMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxMTEiID5ncsO2w59lcjwvdGV4dD48bGluZSB4MT0iMjAiIHkxPSIxMjIiIHgyPSIyMCIgeTI9IjE0MCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMzciIHkxPSIxMjIiIHgyPSIzNyIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNTQiIHkxPSIxMjIiIHgyPSI1NCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNzEiIHkxPSIxMjIiIHgyPSI3MSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iODgiIHkxPSIxMjIiIHgyPSI4OCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMTA1IiB5MT0iMTIyIiB4Mj0iMTA1IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIxMjIiIHkxPSIxMjIiIHgyPSIxMjIiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjEzOSIgeTE9IjEyMiIgeDI9IjEzOSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMTU2IiB5MT0iMTIyIiB4Mj0iMTU2IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIxNzMiIHkxPSIxMjIiIHgyPSIxNzMiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjE5MCIgeTE9IjEyMiIgeDI9IjE5MCIgeTI9IjE0MCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMjA3IiB5MT0iMTIyIiB4Mj0iMjA3IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIyMjQiIHkxPSIxMjIiIHgyPSIyMjQiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjI0MSIgeTE9IjEyMiIgeDI9IjI0MSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMjU4IiB5MT0iMTIyIiB4Mj0iMjU4IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIyNzUiIHkxPSIxMjIiIHgyPSIyNzUiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjI5MiIgeTE9IjEyMiIgeDI9IjI5MiIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMzA5IiB5MT0iMTIyIiB4Mj0iMzA5IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIzMjYiIHkxPSIxMjIiIHgyPSIzMjYiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjM0MyIgeTE9IjEyMiIgeDI9IjM0MyIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMzYwIiB5MT0iMTIyIiB4Mj0iMzYwIiB5Mj0iMTQwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIzNzciIHkxPSIxMjIiIHgyPSIzNzciIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjM5NCIgeTE9IjEyMiIgeDI9IjM5NCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNDExIiB5MT0iMTIyIiB4Mj0iNDExIiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI0MjgiIHkxPSIxMjIiIHgyPSI0MjgiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjQ0NSIgeTE9IjEyMiIgeDI9IjQ0NSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNDYyIiB5MT0iMTIyIiB4Mj0iNDYyIiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI0NzkiIHkxPSIxMjIiIHgyPSI0NzkiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjQ5NiIgeTE9IjEyMiIgeDI9IjQ5NiIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNTEzIiB5MT0iMTIyIiB4Mj0iNTEzIiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI1MzAiIHkxPSIxMjIiIHgyPSI1MzAiIHkyPSIxNDAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjU0NyIgeTE9IjEyMiIgeDI9IjU0NyIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNTY0IiB5MT0iMTIyIiB4Mj0iNTY0IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI1ODEiIHkxPSIxMjIiIHgyPSI1ODEiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjU5OCIgeTE9IjEyMiIgeDI9IjU5OCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNjE1IiB5MT0iMTIyIiB4Mj0iNjE1IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI2MzIiIHkxPSIxMjIiIHgyPSI2MzIiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjY0OSIgeTE9IjEyMiIgeDI9IjY0OSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNjY2IiB5MT0iMTIyIiB4Mj0iNjY2IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI2ODMiIHkxPSIxMjIiIHgyPSI2ODMiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjcwMCIgeTE9IjEyMiIgeDI9IjcwMCIgeTI9IjE0MCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48dGV4dCB4PSIyMCIgeT0iMTYzIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+MDwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjE2MyIgZm9udC1zaXplPSIyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgPjEwPC90ZXh0Pjx0ZXh0IHg9IjM2MCIgeT0iMTYzIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+MjA8L3RleHQ+PHRleHQgeD0iNTMwIiB5PSIxNjMiIGZvbnQtc2l6ZT0iMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxMTEiID4zMDwvdGV4dD48dGV4dCB4PSI3MDAiIHk9IjE2MyIgZm9udC1zaXplPSIyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgPjQwPC90ZXh0PjxsaW5lIHgxPSI1NCIgeTE9IjI1IiB4Mj0iNTQiIHkyPSIzNCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIC8+PHRleHQgeD0iNDYiIHk9IjIxIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxMTEiID5CZWZydWNodHVuZzwvdGV4dD48dGV4dCB4PSI3MDAiIHk9IjIyIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMTExIiA+R2VidXJ0PC90ZXh0Pjx0ZXh0IHg9IjM2MCIgeT0iMTg4IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+V29jaGU8L3RleHQ+PGxpbmUgeDE9IjUyMSIgeTE9IjExNyIgeDI9IjUzOSIgeTI9IjEzNSIgc3Ryb2tlPSIjYzAwIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNTIxIiB5MT0iMTM1IiB4Mj0iNTM5IiB5Mj0iMTE3IiBzdHJva2U9IiNjMDAiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjwvc3ZnPg==",
+       "ratio": 0.2722
+      }
+     ]
+    },
+    {
+     "anw": "Frau Kaya ist in der 30. Woche. Mache im Zeitstrahl ein Kreuz. Was ist wohl gerade mit dem Baby los? Wie lange dauert es noch?",
+     "loesung": "Es wird schnell größer und schwerer und dreht sich. Noch ungefähr 10 Wochen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Frau Berg sagt: „Ich bin in der 8. Woche. Mein Baby strampelt so stark, dass ich es deutlich spüre.“\nKann das sein? Begründe mit dem Zeitstrahl.",
+     "loesung": "Nein. Die 8. Woche ist im 1. Drittel. Bewegungen spürt man meist erst im 2. Drittel.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

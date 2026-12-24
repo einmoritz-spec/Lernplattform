@@ -1,0 +1,102 @@
+{
+ "thema": "mathe/laengen",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Genau messen: Zentimeter und Millimeter",
+   "kurz": "Strecken auf den Millimeter messen, Längen umrechnen und ordnen und einen Rechenfehler mit cm und mm aufklären.",
+   "s": {
+    "titel": "Genau messen mit mm",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**1 cm = 10 mm.** Lege beim Messen die 0 genau an den Anfang.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Miss die Strecken. Schreibe cm und mm auf.",
+     "modus": "messen",
+     "genau": "mm",
+     "n": 3,
+     "items": [
+      48,
+      85,
+      112
+     ],
+     "typ": "messen",
+     "niveau": 1
+    },
+    {
+     "anw": "Rechne alle Längen in mm um. Ordne dann von kurz nach lang.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Streifen",
+       "Länge",
+       "in mm",
+       "Platz (1 = am kürzesten)"
+      ],
+      [
+       "A",
+       "8 cm",
+       "[80]",
+       "[4]"
+      ],
+      [
+       "B",
+       "75 mm",
+       "[75]",
+       "[2]"
+      ],
+      [
+       "C",
+       "7 cm 8 mm",
+       "[78]",
+       "[3]"
+      ],
+      [
+       "D",
+       "9 mm",
+       "[9]",
+       "[1]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Tim legt zwei Streifen aneinander: 3 cm und 25 mm. Er sagt: „3 + 25 = 28, also 28 cm.“ Warum kann das nicht stimmen? Rechne richtig.",
+     "loesung": "Zum Beispiel: Er hat cm und mm vermischt. 3 cm = 30 mm, 30 mm + 25 mm = 55 mm = 5 cm 5 mm.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "thema": "deutsch/beschreiben",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Male und beschreibe das Monster",
+   "kurz": "Nach genauen Angaben malen, ein Monster beschreiben und ungenaue Sätze verbessern.",
+   "s": {
+    "titel": "Male und beschreibe das Monster",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Male das Monster fertig. Lies genau.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Es hat **drei runde** Augen.\nEs hat **zwei spitze** Hörner.\nIm Mund sind **vier eckige** Zähne.\nAuf dem Bauch sind **fünf** Punkte.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text",
+     "bf": 0.62
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjYwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjI2MCIgZm9udC1mYW1pbHk9IkFuZGlrYSwgQXJpYWwsIHNhbnMtc2VyaWYiPjxwYXRoIGQ9Ik05NSAyMTAgTDc1IDI1MCBMMTI1IDI1MCBMMTIwIDIxNSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMjI1IDIxMCBMMjQ1IDI1MCBMMTk1IDI1MCBMMjAwIDIxNSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNODAgMTMwIEwzMCAxNjUgTTI0MCAxMzAgTDI5MCAxNjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48ZWxsaXBzZSBjeD0iMTYwIiBjeT0iMTM1IiByeD0iOTAiIHJ5PSI5MCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=",
+     "ratio": 0.8125,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bf": 0.38,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjYwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjI2MCIgZm9udC1mYW1pbHk9IkFuZGlrYSwgQXJpYWwsIHNhbnMtc2VyaWYiPjxwYXRoIGQ9Ik05NSAyMTAgTDc1IDI1MCBMMTI1IDI1MCBMMTIwIDIxNSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMjI1IDIxMCBMMjQ1IDI1MCBMMTk1IDI1MCBMMjAwIDIxNSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNODAgMTMwIEwzMCAxNjUgTTI0MCAxMzAgTDI5MCAxNjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48ZWxsaXBzZSBjeD0iMTYwIiBjeT0iMTM1IiByeD0iOTAiIHJ5PSI5MCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIxMjAiIGN5PSIxMDAiIHI9IjE1IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjEyMCIgY3k9IjEwMCIgcj0iNSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjE2MCIgY3k9IjEwMCIgcj0iMTUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMTYwIiBjeT0iMTAwIiByPSI1IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMjAwIiBjeT0iMTAwIiByPSIxNSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIyMDAiIGN5PSIxMDAiIHI9IjUiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNMTA1IDYyIEwxMDAgMTIgTDEzNSA0NyBaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMTUgNjIgTDIyMCAxMiBMMTg1IDQ3IFoiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTExMCAxMzUgSDIxMCBWMTY1IEgxMTAgWiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIxMTgiIHk9IjEzNSIgd2lkdGg9IjEzIiBoZWlnaHQ9IjE0IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjE0MiIgeT0iMTM1IiB3aWR0aD0iMTMiIGhlaWdodD0iMTQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMTY2IiB5PSIxMzUiIHdpZHRoPSIxMyIgaGVpZ2h0PSIxNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIxOTAiIHk9IjEzNSIgd2lkdGg9IjEzIiBoZWlnaHQ9IjE0IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjEyMCIgY3k9IjE5MiIgcj0iNiIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjE0MCIgY3k9IjIwNSIgcj0iNiIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjE2MCIgY3k9IjE5MCIgcj0iNiIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjE4MCIgY3k9IjIwNSIgcj0iNiIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjIwMCIgY3k9IjE5MiIgcj0iNiIgZmlsbD0iIzIyMiIvPjwvc3ZnPg==",
+       "ratio": 0.8125
+      }
+     ]
+    },
+    {
+     "anw": "Beschreibe dieses Monster.\nWie viele? Welche Form? Wo?",
+     "loesung": "Zum Beispiel: Oben ist eine Antenne. Es hat ein rundes Auge und sechs Striche.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "2",
+     "typ": "aufgabe",
+     "bf": 0.66
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjYwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjI2MCIgZm9udC1mYW1pbHk9IkFuZGlrYSwgQXJpYWwsIHNhbnMtc2VyaWYiPjxwYXRoIGQ9Ik0xMTAgMjAwIFYyNTAgSDg1IE0yMTAgMjAwIFYyNTAgSDIzNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03MCAxMjAgTDI1IDcwIE0yNTAgMTIwIEwyOTUgNzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSI3MCIgeT0iNTAiIHdpZHRoPSIxODAiIGhlaWdodD0iMTYwIiByeD0iNiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTYwIDUwIFYxOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjE2MCIgY3k9IjE0IiByPSIxMSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjE2MCIgY3k9IjEwMCIgcj0iMzAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMTYwIiBjeT0iMTAwIiByPSIxMCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0xMTUgMTU1IFExNjAgMTk1IDIwNSAxNTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNODAgMTMwIEgxMDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjIwIDEzMCBIMjQwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTgwIDE1NSBIMTAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIyMCAxNTUgSDI0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik04MCAxODAgSDEwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMjAgMTgwIEgyNDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=",
+     "ratio": 0.8125,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bf": 0.34
+    },
+    {
+     "anw": "Tim schreibt: „Mein Monster ist toll. Es hat Arme.“\nKann man es so malen? Schreibe genauer.",
+     "loesung": "Nein. „Toll“ kann man nicht malen.\nZum Beispiel: Es hat zwei lange Arme.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Wo geht es lang? Wege beschreiben",
+   "kurz": "Einen Weg auf dem Plan verfolgen, selbst beschreiben und den Rückweg durchdenken.",
+   "s": {
+    "titel": "Wo geht es lang? Wege beschreiben",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3OTAgNDkwIiB3aWR0aD0iNzkwIiBoZWlnaHQ9IjQ5MCIgZm9udC1mYW1pbHk9IkFuZGlrYSwgQXJpYWwsIHNhbnMtc2VyaWYiPjxwYXRoIGQ9Ik0xOTAgNTAgVjQyMCIgc3Ryb2tlPSIjY2NjIiBzdHJva2Utd2lkdGg9IjM0IiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTM4MCA1MCBWNDcwIiBzdHJva2U9IiNjY2MiIHN0cm9rZS13aWR0aD0iMzQiIGZpbGw9Im5vbmUiLz48cGF0aCBkPSJNNTcwIDUwIFY0MjAiIHN0cm9rZT0iI2NjYyIgc3Ryb2tlLXdpZHRoPSIzNCIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik0xNTAgMTAwIEg2MTAiIHN0cm9rZT0iI2NjYyIgc3Ryb2tlLXdpZHRoPSIzNCIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik0xNTAgMjQwIEg2MTAiIHN0cm9rZT0iI2NjYyIgc3Ryb2tlLXdpZHRoPSIzNCIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik0xNTAgMzgwIEg2MTAiIHN0cm9rZT0iI2NjYyIgc3Ryb2tlLXdpZHRoPSIzNCIgZmlsbD0ibm9uZSIvPjx0ZXh0IHg9IjE5MCIgeT0iMzYiIGZvbnQtc2l6ZT0iMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxMTEiPlpvbzwvdGV4dD48dGV4dCB4PSIzODAiIHk9IjM2IiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIj5LaXJjaGU8L3RleHQ+PHRleHQgeD0iNTcwIiB5PSIzNiIgZm9udC1zaXplPSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSI+S2lubzwvdGV4dD48dGV4dCB4PSIxMzAiIHk9IjExMiIgZm9udC1zaXplPSIzNCIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iIzExMSI+QmFkPC90ZXh0Pjx0ZXh0IHg9IjYzMCIgeT0iMTEyIiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxMTEiPkVpc2RpZWxlPC90ZXh0Pjx0ZXh0IHg9IjEzMCIgeT0iMjUyIiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMTExIj5QYXJrPC90ZXh0Pjx0ZXh0IHg9IjYzMCIgeT0iMjUyIiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxMTEiPkLDpGNrZXJlaTwvdGV4dD48dGV4dCB4PSIxMzAiIHk9IjM5MiIgZm9udC1zaXplPSIzNCIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iIzExMSI+UG9zdDwvdGV4dD48dGV4dCB4PSI2MzAiIHk9IjM5MiIgZm9udC1zaXplPSIzNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMTExIj5UdXJuaGFsbGU8L3RleHQ+PGNpcmNsZSBjeD0iMzgwIiBjeT0iNDYyIiByPSIxMyIgZmlsbD0iIzExMSIvPjx0ZXh0IHg9IjQwNSIgeT0iNDc0IiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxMTEiIGZvbnQtd2VpZ2h0PSdib2xkJz5TY2h1bGUgKFN0YXJ0KTwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.6203,
+     "breite": 62,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Du startest an der Schule und schaust nach oben zur Kirche. Verfolge den Weg.\nGeh geradeaus bis zur zweiten Kreuzung. Biege links ab.\nBiege an der nächsten Kreuzung rechts ab. Geh bis zum Ende. Wo bist du?",
+     "loesung": "Am Zoo.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Beschreibe einen Weg von der Schule zum Kino. Nenne Kreuzungen, rechts und links.\nSatzanfänge: Zuerst … Dann … Danach … Zum Schluss …",
+     "loesung": "Zum Beispiel: Zuerst gehst du bis zur ersten Kreuzung. Dann biegst du rechts ab. Danach biegst du an der nächsten Kreuzung links ab. Zum Schluss gehst du geradeaus bis zum Kino.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ben will vom Zoo zurück zur Schule. Er sagt: „Ich nehme den Text aus Aufgabe 1 und tausche nur rechts und links.“\nSchreibe den richtigen Rückweg auf. Erkläre, warum Bens Idee nicht reicht.",
+     "loesung": "Vom Zoo gehst du geradeaus bis zur zweiten Kreuzung und biegst links ab. An der nächsten Kreuzung biegst du rechts ab und gehst bis zur Schule.\nBens Idee reicht nicht: Auf dem Rückweg dreht sich auch die Reihenfolge um. Das Letzte kommt zuerst.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

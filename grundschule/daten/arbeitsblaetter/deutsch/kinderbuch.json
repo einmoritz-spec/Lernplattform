@@ -1,0 +1,335 @@
+{
+ "thema": "deutsch/kinderbuch",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Wie fühlt sich Ole? Eine Figur verstehen",
+   "kurz": "Eine vorgelesene Geschichte hören, Gefühle einer Figur ins Gesicht malen, begründen und ihr etwas sagen.",
+   "s": {
+    "titel": "Wie fühlt sich Ole?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "titel": "Vorlesen",
+     "text": "Am **Morgen** bekommt Ole einen roten Drachen. Er freut sich.\nOle geht in den Park. Der Wind zieht fest. Der Drachen bleibt im **Baum** hängen.\nAm **Abend** holt Opa eine lange Leiter. Er gibt Ole den Drachen zurück.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Wie fühlt sich Ole? **Male** jedes Mal den Mund.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2OTAgMTY2IiB3aWR0aD0iNjkwIiBoZWlnaHQ9IjE2NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMTUiIGN5PSI2OCIgcj0iNTYiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNNjAgNTYgcTggLTUyIDU1IC01MCBxNDggMCA1NSA1MCBxLTMwIC0yNiAtNTUgLTIyIHEtMjggLTYgLTU1IDIyeiIgZmlsbD0iIzk5OSIvPjxjaXJjbGUgY3g9Ijk1IiBjeT0iNjIiIHI9IjYiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIxMzUiIGN5PSI2MiIgcj0iNiIgZmlsbD0iIzIyMiIvPjx0ZXh0IHg9IjExNSIgeT0iMTU2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+QW0gTW9yZ2VuPC90ZXh0PjxjaXJjbGUgY3g9IjM0NSIgY3k9IjY4IiByPSI1NiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0yOTAgNTYgcTggLTUyIDU1IC01MCBxNDggMCA1NSA1MCBxLTMwIC0yNiAtNTUgLTIyIHEtMjggLTYgLTU1IDIyeiIgZmlsbD0iIzk5OSIvPjxjaXJjbGUgY3g9IjMyNSIgY3k9IjYyIiByPSI2IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMzY1IiBjeT0iNjIiIHI9IjYiIGZpbGw9IiMyMjIiLz48dGV4dCB4PSIzNDUiIHk9IjE1NiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkFtIEJhdW08L3RleHQ+PGNpcmNsZSBjeD0iNTc1IiBjeT0iNjgiIHI9IjU2IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTUyMCA1NiBxOCAtNTIgNTUgLTUwIHE0OCAwIDU1IDUwIHEtMzAgLTI2IC01NSAtMjIgcS0yOCAtNiAtNTUgMjJ6IiBmaWxsPSIjOTk5Ii8+PGNpcmNsZSBjeD0iNTU1IiBjeT0iNjIiIHI9IjYiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1OTUiIGN5PSI2MiIgcj0iNiIgZmlsbD0iIzIyMiIvPjx0ZXh0IHg9IjU3NSIgeT0iMTU2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+QW0gQWJlbmQ8L3RleHQ+PC9zdmc+",
+     "ratio": 0.2406,
+     "breite": 78,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2OTAgMTY2IiB3aWR0aD0iNjkwIiBoZWlnaHQ9IjE2NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMTUiIGN5PSI2OCIgcj0iNTYiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNNjAgNTYgcTggLTUyIDU1IC01MCBxNDggMCA1NSA1MCBxLTMwIC0yNiAtNTUgLTIyIHEtMjggLTYgLTU1IDIyeiIgZmlsbD0iIzk5OSIvPjxjaXJjbGUgY3g9Ijk1IiBjeT0iNjIiIHI9IjYiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIxMzUiIGN5PSI2MiIgcj0iNiIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik05MSA5MCBxMjQgMjIgNDggMCIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHRleHQgeD0iMTE1IiB5PSIxNTYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5BbSBNb3JnZW48L3RleHQ+PGNpcmNsZSBjeD0iMzQ1IiBjeT0iNjgiIHI9IjU2IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTI5MCA1NiBxOCAtNTIgNTUgLTUwIHE0OCAwIDU1IDUwIHEtMzAgLTI2IC01NSAtMjIgcS0yOCAtNiAtNTUgMjJ6IiBmaWxsPSIjOTk5Ii8+PGNpcmNsZSBjeD0iMzI1IiBjeT0iNjIiIHI9IjYiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIzNjUiIGN5PSI2MiIgcj0iNiIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0zMjEgOTAgcTI0IC0xOCA0OCAwIiBzdHJva2Utd2lkdGg9IjQiLz48dGV4dCB4PSIzNDUiIHk9IjE1NiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkFtIEJhdW08L3RleHQ+PGNpcmNsZSBjeD0iNTc1IiBjeT0iNjgiIHI9IjU2IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTUyMCA1NiBxOCAtNTIgNTUgLTUwIHE0OCAwIDU1IDUwIHEtMzAgLTI2IC01NSAtMjIgcS0yOCAtNiAtNTUgMjJ6IiBmaWxsPSIjOTk5Ii8+PGNpcmNsZSBjeD0iNTU1IiBjeT0iNjIiIHI9IjYiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1OTUiIGN5PSI2MiIgcj0iNiIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik01NTEgOTAgcTI0IDIyIDQ4IDAiIHN0cm9rZS13aWR0aD0iNCIvPjx0ZXh0IHg9IjU3NSIgeT0iMTU2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+QW0gQWJlbmQ8L3RleHQ+PC9zdmc+",
+       "ratio": 0.2406
+      }
+     ]
+    },
+    {
+     "anw": "**Warum** fühlt sich Ole am Baum so? Male, was passiert ist.",
+     "loesung": "Der Drachen hängt im Baum fest.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 52,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Tim sagt: „Ole war den ganzen Tag traurig.“ Stimmt das? **Erkläre** es einem Kind.",
+     "loesung": "Nein. Morgens und abends freut er sich.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Was passiert wirklich? Die Haupthandlung finden",
+   "kurz": "Sätze einer Geschichte ordnen, in zwei Sätzen erzählen und prüfen, was für die Handlung wichtig ist.",
+   "s": {
+    "titel": "Nina und der Schlüssel",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Nina hat einen kleinen Schlüssel für ihr Fahrrad.\nAm Nachmittag legt sie ihn auf den Tisch im Garten.\nSpäter ist er weg. Nina sucht im Gras und in der Tasche.\nMama trägt heute eine grüne Jacke.\nDann sieht Nina eine Elster auf dem Zaun. Im Schnabel glänzt etwas.\nNina legt einen Keks hin. Die Elster lässt den Schlüssel fallen und nimmt den Keks.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Was passiert der Reihe nach? **Nummeriere** 1 bis 4.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Nina hat den Schlüssel wieder.",
+       "[4]"
+      ],
+      [
+       "Sie sucht überall.",
+       "[2]"
+      ],
+      [
+       "Der Schlüssel liegt auf dem Tisch.",
+       "[1]"
+      ],
+      [
+       "Eine Elster hat ihn.",
+       "[3]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 0,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 18",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Erzähle die Geschichte in **zwei Sätzen**.",
+     "loesung": "Ninas Schlüssel ist weg, weil eine Elster ihn hat. Nina tauscht ihn gegen einen Keks zurück.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welcher Satz aus dem Text ist **nicht wichtig**? Schreibe ihn ab und begründe.",
+     "loesung": "„Mama trägt heute eine grüne Jacke.“ Auch ohne diesen Satz versteht man die Geschichte.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Klappentext: neugierig machen, nichts verraten",
+   "kurz": "Zwei Klappentexte vergleichen, einen verratenen Schluss reparieren und eine Behauptung über gute Klappentexte prüfen.",
+   "s": {
+    "titel": "Was steht hinten auf dem Buch?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Klappentext A",
+       "Klappentext B"
+      ],
+      [
+       "Tim findet im Keller eine alte Karte. Darauf ist ein Kreuz im Garten von Frau Krause. Aber Frau Krause hat einen riesigen Hund. Traut sich Tim hinein?",
+       "Tim findet im Keller eine alte Karte. Er schleicht in den Garten von Frau Krause. Unter dem Apfelbaum gräbt er die Kiste mit Omas Briefen aus. So wird Frau Krause seine Freundin."
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": true,
+     "zh": 0,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
+    },
+    {
+     "anw": "Ein **Klappentext** steht hinten auf dem Buch. Was steht in A, was in B? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "A",
+       "B"
+      ],
+      [
+       "Die Hauptfigur wird genannt.",
+       "☐[x]",
+       "☐[x]"
+      ],
+      [
+       "Man erfährt, wie es ausgeht.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Am Ende steht eine Frage.",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 0,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 18, 18",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ändere B: Schreibe die letzten zwei Sätze neu, ohne das Ende zu verraten.",
+     "loesung": "Zum Beispiel: Unter dem Apfelbaum liegt etwas. Was ist es?",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Jule sagt: „Ein guter Klappentext verrät gar nichts.“ Hat sie recht? Begründe mit A.",
+     "loesung": "Zum Beispiel: Nein. A verrät die Hauptfigur, die Karte und den Hund. Erst dadurch wird man neugierig. Nur das Ende bleibt geheim.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Warum sagt Jonas das? Deutungen am Text belegen",
+   "kurz": "Textstellen finden, zwei Deutungen einer Figur prüfen und eine eigene Deutung mit Zeilen belegen.",
+   "s": {
+    "titel": "Warum sagt Jonas das?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Heute bringt Mila ein großes Bild mit in die Klasse.\nSie hat ein Pferd gemalt, das über einen Zaun springt.\nAlle drängen sich um ihren Tisch. Nur Jonas bleibt sitzen.\n„Pferde sind langweilig“, sagt er laut.\nIn der Pause bleibt er allein im Klassenraum.\nEr steht lange vor dem Bild und schaut.\nDann holt er sein eigenes Heft heraus.\nDarin ist ein Pferd mit viel zu kurzen Beinen.\nJonas radiert, zeichnet, radiert wieder.\nAls es klingelt, klappt er das Heft schnell zu.\n„Mila“, sagt er leise, „wie machst du die Beine?“",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": true,
+     "typ": "text"
+    },
+    {
+     "anw": "In welcher Zeile steht das? Schreibe die Nummer.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das passiert",
+       "Zeile"
+      ],
+      [
+       "Jonas sagt, Pferde seien langweilig.",
+       "[4]"
+      ],
+      [
+       "Jonas sieht sich das Bild genau an.",
+       "[6]"
+      ],
+      [
+       "Jonas übt selbst ein Pferd.",
+       "[9]"
+      ],
+      [
+       "Jonas bittet Mila um Hilfe.",
+       "[11]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 0,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 22",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Kim sagt: „Jonas mag Pferde wirklich nicht.“ Ben sagt: „Er möchte sie so gut malen wie Mila.“ Wer hat bessere Belege? Nenne zwei Zeilen.",
+     "loesung": "Ben. Zeile 6: Er schaut lange auf das Bild. Zeile 9: Er zeichnet immer wieder an seinem Pferd.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Der Text verrät nie, wie Jonas sich fühlt. Wie fühlt er sich in Zeile 4, wie in Zeile 11? Belege deine Deutung.",
+     "loesung": "Zum Beispiel: Zeile 4: neidisch, denn alle schauen auf Milas Bild. Zeile 11: mutig, denn er fragt Mila um Rat.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

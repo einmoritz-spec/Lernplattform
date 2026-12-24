@@ -107,7 +107,8 @@ Zu jedem Thema mindestens vier fertig geplante Stunden mit verschiedenem Kern (4
 Nach jeder Änderung, auch an Sachinfos, Quellen oder Bausteinen (Server im Repo-Ordner: `python3 -m http.server 8765`):
 
 - `node tools/beispielstunden/werkzeug.js pruefen alle` prüft Ziele, Zeiten, Differenzierung, Quellenmarken gegen die Themenseite und die Arbeitsblätter
-- `node tools/beispielstunden/werkzeug.js index` schreibt das Verzeichnis neu
+- `node tools/beispielstunden/werkzeug.js pruefen ab:alle` prüft die Arbeitsblätter der Themenseiten (`daten/arbeitsblaetter/`, Regeln in `plan/ARBEITSBLAETTER_THEMA_PLAN.md`)
+- `node tools/beispielstunden/werkzeug.js index` schreibt das Verzeichnis neu (Beispielstunden und Arbeitsblätter)
 - Ansicht eines Beispiels und eigene Planung zeichnet derselbe Code: `editor(el, p, lesen)` in `js/planung.js`. Änderungen am Layout nur dort und in den Planungs-Stilen vornehmen, sie gelten dann für beides.
 - `node tools/test/planung_ansicht_test.js` prüft gemeinsame Ansicht, Lehrplanwahl, didaktische Reserve und Didaktische Überlegungen
 - `node tools/test/beispielstunden_test.js` übernimmt jede Stunde in die Planung und erstellt den Word-Entwurf

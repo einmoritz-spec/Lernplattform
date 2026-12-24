@@ -1,0 +1,434 @@
+{
+ "thema": "deutsch/rechtschreibstrategien",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Sprich mit! Silbe für Silbe",
+   "kurz": "Silben zählen, lauttreue Wörter schreiben und fehlende Laute durch genaues Mitsprechen finden.",
+   "s": {
+    "titel": "Sprich mit!",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Sprich und klatsche. Wie viele Silben? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "[Bild 1]\n+ 2\n- 3",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "bilder/sachunterricht/obst-gemuese/zeichnungen/birne.webp",
+       "ratio": 1
+      }
+     ],
+     "bh": 24,
+     "bf": 0.333,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "",
+     "text": "[Bild 1]\n- 2\n+ 3",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "bilder/sachunterricht/obst-gemuese/zeichnungen/banane.webp",
+       "ratio": 1
+      }
+     ],
+     "bh": 24,
+     "bf": 0.333,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "",
+     "text": "[Bild 1]\n- 2\n+ 3",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "bilder/sachunterricht/obst-gemuese/zeichnungen/ananas.webp",
+       "ratio": 1
+      }
+     ],
+     "bh": 24,
+     "bf": 0.333,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Sprich langsam mit. Schreibe das Wort.",
+     "sym": [
+      "schreiben"
+     ],
+     "satz": "gemuese-zeichnungen",
+     "modus": "beschriften",
+     "n": 3,
+     "items": [
+      "tomate",
+      "salat",
+      "paprika"
+     ],
+     "fest": true,
+     "artikel": false,
+     "speicher": false,
+     "luecken": "vokale",
+     "kart": "paare",
+     "gr": 30,
+     "gross": "normal",
+     "spalten": "3",
+     "anordnung": "oben",
+     "lage": "unter",
+     "zeilen": 1,
+     "wahlen": 3,
+     "wortPos": "unten",
+     "rahmen": true,
+     "name": true,
+     "lin": "1",
+     "niveau": 2,
+     "typ": "bildwort",
+     "mix": [
+      0.28725542071183763,
+      0.10681574848125108,
+      0.4397914330341134,
+      0.016304777740713483,
+      0.6430433849699437,
+      0.01597235513798978,
+      0.5220481856494088,
+      0.7111120011397085,
+      0.7739411954579776,
+      0.7558202471259807,
+      0.1938248458291898,
+      0.1783269501615823,
+      0.3245671185240335,
+      0.5467559915879753,
+      0.7406702466171853,
+      0.0020476185700297744,
+      0.9064610106455335,
+      0.42347985721061465,
+      0.4302429756944527,
+      0.3334544427371926,
+      0.5637702986262938,
+      0.868583673706149,
+      0.2639369448203498,
+      0.4726847855168922,
+      0.7590890489242742,
+      0.40973796987717004,
+      0.1186539967042729,
+      0.9988508686481803,
+      0.01230385469269113,
+      0.5884902871511177,
+      0.7902040280869063,
+      0.5314610747008198,
+      0.5345992324310055,
+      0.622401619674768,
+      0.4388640620949298,
+      0.47352727266935035,
+      0.49908471666804655,
+      0.357336067966734,
+      0.8426309907291489,
+      0.27737204063212095
+     ],
+     "abl": {
+      "tomate": [
+       "zuckermais",
+       "zucchini",
+       "aubergine"
+      ],
+      "salat": [
+       "zuckermais",
+       "fenchel",
+       "aubergine"
+      ],
+      "paprika": [
+       "radieschen",
+       "bohnen",
+       "kohl"
+      ]
+     },
+     "antwPos": {
+      "tomate": 0.6157386503790987,
+      "salat": 0.0741207094837868,
+      "paprika": 0.731728345177312
+     }
+    },
+    {
+     "anw": "Hier fehlt etwas. Sprich und schreibe richtig.\n**Salmi** und **Melne**",
+     "loesung": "Salami, Melone",
+     "niveau": 3,
+     "z": 2,
+     "lin": "1",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "ä oder e? Der Verwandte verrät es",
+   "kurz": "Zu Wörtern mit ä und äu Verwandte suchen, ä/e und äu/eu entscheiden und die Grenze der Regel erkennen.",
+   "s": {
+    "titel": "ä oder e? äu oder eu?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Tipp",
+     "text": "Gibt es ein verwandtes Wort mit **a** oder **au**? Dann schreibe **ä** oder **äu**. Sonst meistens **e** oder **eu**.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Verwandte: **Ast**, **Zaun**, **Glas**. Schreibe den passenden Verwandten und dann das Wort.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Lückenwort",
+       "Verwandter",
+       "So ist es richtig"
+      ],
+      [
+       "die H…nde",
+       "Hand",
+       "die Hände"
+      ],
+      [
+       "die …ste",
+       "[Ast]",
+       "[die Äste]"
+      ],
+      [
+       "die Z…ne",
+       "[Zaun]",
+       "[die Zäune]"
+      ],
+      [
+       "die Gl…ser",
+       "[Glas]",
+       "[die Gläser]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 7,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "ä oder e? äu oder eu? Suche selbst einen Verwandten. Findest du keinen, mache einen Strich.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Lückenwort",
+       "Verwandter",
+       "So ist es richtig"
+      ],
+      [
+       "die W…lder",
+       "[Wald]",
+       "[die Wälder]"
+      ],
+      [
+       "das F…nster",
+       "[–]",
+       "[das Fenster]"
+      ],
+      [
+       "die L…te",
+       "[–]",
+       "[die Leute]"
+      ],
+      [
+       "er tr…mt",
+       "[Traum]",
+       "[er träumt]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 7,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Hilft der Tipp auch bei **Bär** und **sägen**? Begründe. Was hilft dir hier?",
+     "loesung": "Nein. Es gibt keinen Verwandten mit a. Trotzdem schreibt man ä. Ich merke mir die Wörter oder schlage nach.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Wörter mitten im Wort knacken",
+   "kurz": "Zusammengesetzte Wörter zerlegen, den Baustein verlängern und so b/p, d/t, g/k im Wortinneren entscheiden.",
+   "s": {
+    "titel": "Erst zerlegen, dann verlängern",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "So geht es",
+     "text": "**kindlich** = kind + lich. Verlängern: **Kinder**. Also schreibe ich **d**.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Zerlege das Wort. Verlängere den ersten Teil als Beweis.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wort",
+       "Teile",
+       "Beweis",
+       "Stelle"
+      ],
+      [
+       "Burgtor",
+       "Burg + Tor",
+       "die Burgen",
+       "g"
+      ],
+      [
+       "Korbstuhl",
+       "[Korb + Stuhl]",
+       "[die Körbe]",
+       "[b]"
+      ],
+      [
+       "Raubtier",
+       "[Raub + Tier]",
+       "[rauben]",
+       "[b]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 7,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Welcher Buchstabe fehlt? Zerlege, verlängere und schreibe richtig.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Lückenwort",
+       "Teile und Beweis",
+       "So ist es richtig"
+      ],
+      [
+       "Stau…sauger (b/p)",
+       "[Staub + Sauger, stauben]",
+       "[Staubsauger]"
+      ],
+      [
+       "freun…lich (d/t)",
+       "[Freund + lich, Freunde]",
+       "[freundlich]"
+      ],
+      [
+       "Zwer…haus (g/k)",
+       "[Zwerg + Haus, Zwerge]",
+       "[Zwerghaus]"
+      ],
+      [
+       "gel…lich (b/p)",
+       "[gelb + lich, gelbe]",
+       "[gelblich]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "45, 0, 40",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "**endlich** und **entdecken** klingen vorne gleich. Warum schreibt man einmal **d** und einmal **t**? Zerlege beide Wörter.",
+     "loesung": "endlich = End + lich. Es kommt von Ende, darum d. entdecken = ent + decken. ent- ist ein Wortbaustein vorne, den man immer mit t schreibt.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum hat **Fahrrad** zwei r, obwohl man nur eins hört?",
+     "loesung": "Fahr + Rad: Ein r gehört zu fahren, das andere zu Rad. An der Nahtstelle bleiben beide.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

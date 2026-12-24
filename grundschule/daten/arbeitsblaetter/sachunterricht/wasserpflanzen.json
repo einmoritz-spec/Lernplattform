@@ -1,0 +1,102 @@
+{
+ "thema": "sachunterricht/wasserpflanzen",
+ "blaetter": [
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Wie ist die Seerose ans Wasser angepasst?",
+   "kurz": "Teile der Seerose benennen, ihren Bau erklären und überlegen, wie eine Pflanze für den schnellen Bach gebaut ist.",
+   "s": {
+    "titel": "Wie ist die Seerose ans Wasser angepasst?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA1NjAgMzQ1JyB3aWR0aD0nNTYwJyBoZWlnaHQ9JzM0NScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzAnIHk9JzEwMCcgd2lkdGg9JzU2MCcgaGVpZ2h0PScxOTAnIGZpbGw9JyNmMmYyZjInLz48cmVjdCB4PScwJyB5PScyOTAnIHdpZHRoPSc1NjAnIGhlaWdodD0nNTUnIGZpbGw9JyNiYmInLz48cGF0aCBkPSdNMCAxMDAgSDU2MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTI1MCAzMTAgQzIzMCAyNDAgMTkwIDE4MCAxODAgMTA2JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzE0Jy8+PHBhdGggZD0nTTI1MCAzMTAgQzIzMCAyNDAgMTkwIDE4MCAxODAgMTA2JyBmaWxsPSdub25lJyBzdHJva2U9JyNkZGQnIHN0cm9rZS13aWR0aD0nNycvPjxwYXRoIGQ9J00yNzAgMzEwIEMzMDAgMjMwIDM2MCAxNzAgMzcwIDgwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEyJy8+PHBhdGggZD0nTTI3MCAzMTAgQzMwMCAyMzAgMzYwIDE3MCAzNzAgODAnIGZpbGw9J25vbmUnIHN0cm9rZT0nI2RkZCcgc3Ryb2tlLXdpZHRoPSc1Jy8+PGVsbGlwc2UgY3g9JzE3NScgY3k9JzEwMCcgcng9JzEwMCcgcnk9JzE1JyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzExMCcgY3k9JzEwMCcgcj0nMycgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PScxMzUnIGN5PSc5NCcgcj0nMycgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PScxNjAnIGN5PScxMDQnIHI9JzMnIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMTkwJyBjeT0nOTYnIHI9JzMnIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMjE1JyBjeT0nMTA0JyByPSczJyBmaWxsPSd3aGl0ZScvPjxjaXJjbGUgY3g9JzI0MCcgY3k9Jzk4JyByPSczJyBmaWxsPSd3aGl0ZScvPjxlbGxpcHNlIGN4PSczMzgnIGN5PSc2Micgcng9JzEwJyByeT0nMjQnIHRyYW5zZm9ybT0ncm90YXRlKC03MCAzMzggNjIpJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGVsbGlwc2UgY3g9JzM1MCcgY3k9JzQ2JyByeD0nMTAnIHJ5PScyNCcgdHJhbnNmb3JtPSdyb3RhdGUoLTM4IDM1MCA0NiknIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48ZWxsaXBzZSBjeD0nMzcwJyBjeT0nNDAnIHJ4PScxMCcgcnk9JzI0JyB0cmFuc2Zvcm09J3JvdGF0ZSgwIDM3MCA0MCknIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48ZWxsaXBzZSBjeD0nMzkwJyBjeT0nNDYnIHJ4PScxMCcgcnk9JzI0JyB0cmFuc2Zvcm09J3JvdGF0ZSgzOCAzOTAgNDYpJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGVsbGlwc2UgY3g9JzQwMicgY3k9JzYyJyByeD0nMTAnIHJ5PScyNCcgdHJhbnNmb3JtPSdyb3RhdGUoNzAgNDAyIDYyKScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxlbGxpcHNlIGN4PSczNzAnIGN5PSc3Micgcng9JzIyJyByeT0nMTInIGZpbGw9JyM5OTknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J00yMDAgMzEwIFEyNjAgMjg1IDMyMCAzMTIgUTMwMCAzMzUgMjYwIDMzMCBRMjIwIDMzNSAyMDAgMzEwIFonIGZpbGw9JyM2NjYnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTIyMCAzMjYgcS02IDggLTIgMTYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J00yNDUgMzI2IHEtNiA4IC0yIDE2JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cGF0aCBkPSdNMjcwIDMyNiBxLTYgOCAtMiAxNicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTI5NSAzMjYgcS02IDggLTIgMTYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc0MDUnIHkxPSc0NScgeDI9JzQ4MCcgeTI9JzM1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjxjaXJjbGUgY3g9JzQ4MCcgY3k9JzM1JyByPScyMi41JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc0ODAnIHk9JzQ1LjUnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTwvdGV4dD48bGluZSB4MT0nMTAwJyB5MT0nMTAwJyB4Mj0nNTAnIHkyPSc1MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48Y2lyY2xlIGN4PSc1MCcgY3k9JzUwJyByPScyMi41JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc1MCcgeT0nNjAuNScgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz4yPC90ZXh0PjxsaW5lIHgxPScyMTQnIHkxPScyMTAnIHgyPSc5MCcgeTI9JzIxMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48Y2lyY2xlIGN4PSc5MCcgY3k9JzIxMCcgcj0nMjIuNScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nOTAnIHk9JzIyMC41JyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjM8L3RleHQ+PGxpbmUgeDE9JzMxNScgeTE9JzMxNScgeDI9JzQ0MCcgeTI9JzMyMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48Y2lyY2xlIGN4PSc0NDAnIGN5PSczMjAnIHI9JzIyLjUnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzQ0MCcgeT0nMzMwLjUnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+NDwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.6161,
+     "breite": 50,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "",
+     "text": "Der **Wurzelstock** hält im Schlamm fest. Luftkanäle im **Stiel** geben Auftrieb. Das **Schwimmblatt** hat oben Poren zum Atmen. Darüber steht die **Blüte**.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe zu 2, 3 und 4 den Teil und was er tut.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Nr.",
+       "Teil",
+       "Aufgabe"
+      ],
+      [
+       "1",
+       "Blüte",
+       "blüht über dem Wasser"
+      ],
+      [
+       "2",
+       "[Schwimmblatt]",
+       "[hat oben Poren zum Atmen]"
+      ],
+      [
+       "3",
+       "[Stiel]",
+       "[Luftkanäle geben Auftrieb]"
+      ],
+      [
+       "4",
+       "[Wurzelstock]",
+       "[hält sie im Schlamm fest]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "14, 42, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Außerhalb des Wassers fällt eine Unterwasserpflanze schlaff zusammen. Sie hat wenig festes Gewebe. Warum steht sie im Wasser trotzdem aufrecht?",
+     "loesung": "Das Wasser trägt sie. Sie braucht darum wenig Halt.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Stell dir eine Seerose in einem schnellen Bach vor. Was wird schwierig? Wie müsste eine Bachpflanze gebaut sein? Begründe.",
+     "loesung": "Große Blätter werden mitgerissen. Besser: schmal, biegsam, fest verankert.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

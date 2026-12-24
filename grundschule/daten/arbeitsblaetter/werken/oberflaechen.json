@@ -1,0 +1,102 @@
+{
+ "thema": "werken/oberflaechen",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Erst glatt, dann streichen",
+   "kurz": "Holz schleifen, anfeuchten, fühlen und erklären, warum man vor dem Streichen zweimal schleift.",
+   "s": {
+    "titel": "Erst glatt, dann streichen",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** 1 Brettchen, Schleifpapier grob und fein um einen Klotz, 1 feuchten Schwamm. Staub abwischen, nicht pusten.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Mache jeden Schritt, fühle mit dem Finger und kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Schritt",
+       "rau",
+       "glatt"
+      ],
+      [
+       "1. vor dem Schleifen",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "2. mit grobem Papier geschliffen",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "3. mit feinem Papier geschliffen",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "4. angefeuchtet und getrocknet",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 7,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 30, 30",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMzggMzMiIHdpZHRoPSIxMzgwIiBoZWlnaHQ9IjMzMCIgZm9udC1mYW1pbHk9IkFuZGlrYSwgc2Fucy1zZXJpZiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI5IiB5PSIxMSIgd2lkdGg9IjUyIiBoZWlnaHQ9IjE0IiByeD0iMCIgZmlsbD0iI2UzYzlhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxsaW5lIHgxPSIxMyIgeTE9IjE2IiB4Mj0iNTciIHkyPSIxNiIgc3Ryb2tlPSIjYTk4NTVhIiBzdHJva2Utd2lkdGg9IjAuMyIvPjxsaW5lIHgxPSIxMyIgeTE9IjIxIiB4Mj0iNTciIHkyPSIyMSIgc3Ryb2tlPSIjYTk4NTVhIiBzdHJva2Utd2lkdGg9IjAuMyIvPjxwYXRoIGQ9Ik0xMiAxMSBxMiAtMS41IDUgLTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCBkPSJNMTggMTEgcTIgLTEuNSA1IC0xIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHBhdGggZD0iTTI0IDExIHEyIC0xLjUgNSAtMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxwYXRoIGQ9Ik0zMCAxMSBxMiAtMS41IDUgLTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCBkPSJNMzYgMTEgcTIgLTEuNSA1IC0xIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHBhdGggZD0iTTQyIDExIHEyIC0xLjUgNSAtMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxwYXRoIGQ9Ik00OCAxMSBxMiAtMS41IDUgLTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCBkPSJNNTQgMTEgcTIgLTEuNSA1IC0xIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHJlY3QgeD0iNzciIHk9IjExIiB3aWR0aD0iNTIiIGhlaWdodD0iMTQiIHJ4PSIwIiBmaWxsPSIjZTNjOWEwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43Ii8+PGxpbmUgeDE9IjgxIiB5MT0iMTYiIHgyPSIxMjUiIHkyPSIxNiIgc3Ryb2tlPSIjYTk4NTVhIiBzdHJva2Utd2lkdGg9IjAuMyIvPjxsaW5lIHgxPSI4MSIgeTE9IjIxIiB4Mj0iMTI1IiB5Mj0iMjEiIHN0cm9rZT0iI2E5ODU1YSIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48cGF0aCBkPSJNODAgMTEgcTAgLTQgMyAtNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxwYXRoIGQ9Ik04NiAxMSBxMCAtNCAxLjUgLTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCBkPSJNOTIgMTEgcTAgLTQgMyAtNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxwYXRoIGQ9Ik05OCAxMSBxMCAtNCAxLjUgLTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCBkPSJNMTA0IDExIHEwIC00IDMgLTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCBkPSJNMTEwIDExIHEwIC00IDEuNSAtNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxwYXRoIGQ9Ik0xMTYgMTEgcTAgLTQgMyAtNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxwYXRoIGQ9Ik0xMjIgMTEgcTAgLTQgMS41IC03IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHRleHQgeD0iMzUiIHk9IjMxIiBmb250LXNpemU9IjUuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj5BOiBmZWluIGdlc2NobGlmZmVuPC90ZXh0Pjx0ZXh0IHg9IjEwMyIgeT0iMzEiIGZvbnQtc2l6ZT0iNS4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0ibm9ybWFsIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPkI6IG5hc3MsIGRhbm4gdHJvY2tlbjwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.2391,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 138,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Warum fühlt sich B anders an als A? Was tust du jetzt?",
+     "loesung": "Durch das Wasser stellen sich Holzfasern auf. Ich schleife noch einmal.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Lea schleift fein und streicht. Tom schleift, feuchtet an, lässt trocknen und streicht. Die Farbe enthält Wasser. Wer bekommt ein raues Brettchen? Begründe.",
+     "loesung": "Beide. Bei Lea stellt die nasse Farbe die Fasern auf. Bei Tom stehen sie noch vom Wasser. Er hätte nochmals schleifen müssen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

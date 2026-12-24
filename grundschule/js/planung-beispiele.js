@@ -1,5 +1,6 @@
 /* Beispielstunden: zu jedem Thema fertig geplante Stunden (daten/beispielstunden/<fach>/<id>.json, weitere <id>-2.json usw., Verzeichnis daten/beispielstunden.json).
    Kennung einer Stunde = Pfad ohne Endung („mathe/geld“, „mathe/geld-2“); b.thema ist immer das Thema.
+   „ab:mathe/geld“ sind die Blätter der Themenseite ohne Stunde (daten/arbeitsblaetter/, js/thema-blaetter.js).
    Fundorte: Themenseite (Reiter „Unterricht“), Stundenplanung (Knopf „Beispielstunden“, Fenster „Neue Stunde“, leere Stunde mit Thema), Suche.
    Übernehmen legt immer eine eigene Kopie an: neue Kennungen, die Arbeitsblätter landen unter „Meine Blätter“ in einem Ordner mit dem Namen der Stunde.
    Quellen stehen in den Texten als [[kennung Seiten]] und werden beim Übernehmen zu Kurzbelegen in der gewählten Zitierweise;
@@ -11,7 +12,7 @@
   let IDX = null;
   const verzeichnis = () => IDX ||= lade("daten/beispielstunden.json").catch(() => { IDX = null; return []; });
   const HOL = new Map();
-  const holen = id => { if (!HOL.has(id)) HOL.set(id, lade(`daten/beispielstunden/${id}.json`).then(b => ({ ...b, id })).catch(e => { HOL.delete(id); throw e; })); return HOL.get(id); };
+  const holen = id => { if (!HOL.has(id)) HOL.set(id, lade(`daten/${id.startsWith("ab:") ? "arbeitsblaetter/" + id.slice(3) : "beispielstunden/" + id}.json`).then(b => ({ ...b, id })).catch(e => { HOL.delete(id); throw e; })); return HOL.get(id); };
   const eintraege = async thema => (await verzeichnis()).filter(x => x.thema === thema).sort((a, b) => a.klasse - b.klasse);
   const ladeSkript = src => new Promise((ok, f) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = f; document.head.append(s); });
   const FARBEN = { einstieg: "#e0a400", erarbeitung: "#2d6cdf", sicherung: "#23935a", uebung: "#7a55c7", reflexion: "#c2567a", bewegung: "#d9772b", sonst: "#8a93a0" };
@@ -42,7 +43,7 @@
       if (da) { map.set(x.id, da); continue; }
       const d = ABSpeicher.leer(x.name);
       Object.assign(d.s, structuredClone(x.s || {}), { ordner: titel });
-      d.bs = structuredClone(x.bs).map(y => ({ ...y, id: L().uid() })); d.bsp = b.id + "|" + x.id; d.bspInhalt = inhalt;
+      d.bs = structuredClone(x.bs).map(y => ({ ...y, id: (window.AB?.uid || L().uid)() })); d.bsp = b.id + "|" + x.id; d.bspInhalt = inhalt;
       map.set(x.id, await ABSpeicher.neu(d));
     }
     if (vorher) ABSpeicher.setze(vorher);
@@ -163,8 +164,8 @@
   }
 
   /* Gespeichertes oder mitgegebenes Blatt groß zeigen */
-  async function zeigeBlatt(d, name, bearbeiten) {
-    try { await window.Portal.blattKern(); try { await AB.sprachenBereit?.(d); } catch { } gross(d, name, bearbeiten); } catch (e) { console.error(e); window.PlanKlassen?.hinweis("Das Blatt konnte nicht geladen werden"); }
+  async function zeigeBlatt(d, name, bearbeiten, knopf) {
+    try { await window.Portal.blattKern(); try { await AB.sprachenBereit?.(d); } catch { } gross(d, name, bearbeiten, knopf); } catch (e) { console.error(e); window.PlanKlassen?.hinweis("Das Blatt konnte nicht geladen werden"); }
   }
 
   /* Eine Beispielstunde ansehen: dieselbe Seite wie eine eigene Planung (PL.editor), nur gesperrt. Hier steht deshalb kein eigenes Layout –
@@ -207,9 +208,9 @@
   }
   const blattDoc = x => { const d = ABSpeicher.leer(x.name); Object.assign(d.s, structuredClone(x.s || {})); d.bs = structuredClone(x.bs).map((y, i) => ({ ...y, id: "b" + i })); return d; };
   function seiten(d, id, loes = false) { try { const Lx = AB.layout(d, { loes }); return Lx.seiten.map((s, i) => AB.seiteSvg(Lx, s, d, { id: id + "s" + i })); } catch (e) { console.error(e); return []; } }
-  function gross(d, name, bearbeiten) { // ohne bearbeiten: nur zeigen (Tafelansicht)
-    const { esc, IC } = L(), h = document.createElement("div"); h.className = "pb-gross";
-    h.innerHTML = `<div class="pb-gross-k"><b>${esc(name)}</b><div class="pl-seg"><button data-l="0" class="an">Blatt</button><button data-l="1">Lösung</button></div>${bearbeiten ? `<button class="pl-knopf haupt" data-bearbeiten>Bearbeiten</button>` : ""}<button class="pl-rund" data-zu aria-label="Schließen">${IC.weg}</button></div><div class="pb-gross-s"></div>`;
+  function gross(d, name, bearbeiten, knopf = "Bearbeiten") { // ohne bearbeiten: nur zeigen (Tafelansicht)
+    const h = document.createElement("div"); h.className = "pb-gross"; // auch von der Themenseite aus, dort ist die Planung nicht geladen
+    h.innerHTML = `<div class="pb-gross-k"><b>${escH(name)}</b><div class="pl-seg"><button data-l="0" class="an">Blatt</button><button data-l="1">Lösung</button></div>${bearbeiten ? `<button class="pl-knopf haupt" data-bearbeiten>${knopf}</button>` : ""}<button class="pl-rund" data-zu aria-label="Schließen"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="pb-gross-s"></div>`;
     const zeig = l => { h.querySelector(".pb-gross-s").innerHTML = seiten(d, "pg" + l, !!l).map(s => `<div class="pb-seite">${s}</div>`).join(""); };
     const zu = () => { h.remove(); removeEventListener("keydown", taste, true); }, taste = e => { if (e.key === "Escape") { e.stopPropagation(); e.preventDefault(); zu(); } };
     h.onclick = e => { const bb = e.target.closest("[data-bearbeiten]"); if (bb) { bb.disabled = true; bearbeiten().then(zu, err => { console.error(err); bb.disabled = false; window.PlanKlassen?.hinweis("Das Blatt ließ sich nicht öffnen"); }); return; }
@@ -219,6 +220,6 @@
 
   /* Platz für die nächste Übernahme merken; aus einer Klasse heraus auch gleich ihre Stufe filtern */
   const ziel = z => { ZIEL = z; if (z?.k) { const s = window.PlanKlassen.stufenVon(z.k.stufe); F.klasse = s.length === 1 ? String(s[0]) : ""; } };
-  window.Beispielstunden = { merken, original, zeigeBlatt, unveraendert, blaetterAnlegen, verzeichnis, holen, eintraege, uebernehmen, inhalt, leer, galerie, ansicht, themenKarte, adresse, aufloesen, belegText, paare,
+  window.Beispielstunden = { blattDoc, seiten, merken, original, zeigeBlatt, unveraendert, blaetterAnlegen, verzeichnis, holen, eintraege, uebernehmen, inhalt, leer, galerie, ansicht, themenKarte, adresse, aufloesen, belegText, paare,
     ziel, zeige: (el, id) => id ? ansicht(el, id) : galerie(el) };
 })();

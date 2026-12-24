@@ -1,0 +1,69 @@
+{
+ "thema": "deutsch/satzzeichen",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Kommas in der Aufzählung: Was ist im Rucksack?",
+   "kurz": "Kommas setzen, aus einem Einkaufszettel einen Satz bauen und Bens Kommafehler erklären.",
+   "s": {
+    "titel": "Komma oder und?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "Bei einer **Aufzählung** steht zwischen den Dingen ein Komma.\nVor **und** steht in der Aufzählung kein Komma.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Setze die Kommas.",
+     "modus": "komma",
+     "arten": "vier",
+     "n": 3,
+     "items": [
+      [
+       "Im Rucksack sind Brot",
+       "Käse und Saft"
+      ],
+      [
+       "Lina mag Hunde",
+       "Katzen",
+       "Pferde und Igel"
+      ],
+      [
+       "Wir brauchen Kleber",
+       "Schere",
+       "Stift und Papier"
+      ]
+     ],
+     "wafarb": true,
+     "niveau": 1,
+     "eigenAn": true,
+     "eigenKomma": "Im Rucksack sind Brot, Käse und Saft.\nLina mag Hunde, Katzen, Pferde und Igel.\nWir brauchen Kleber, Schere, Stift und Papier.",
+     "typ": "satzzeichen"
+    },
+    {
+     "anw": "Mach aus dem Einkaufszettel einen ganzen Satz.\n**Milch · Eier · Mehl · Äpfel**\nOma kauft …",
+     "loesung": "Oma kauft Milch, Eier, Mehl und Äpfel.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ben macht zwei Fehler. Er schreibt:\n**Ich packe Ball Seil, und Kreide ein.**\nSchreibe den Satz richtig. Was war falsch?",
+     "loesung": "Ich packe Ball, Seil und Kreide ein.\nNach „Ball“ fehlt ein Komma.\nVor „und“ steht hier kein Komma.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

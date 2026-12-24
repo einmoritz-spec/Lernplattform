@@ -1,0 +1,143 @@
+{
+ "thema": "mathe/geld",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Wie viel Geld bekomme ich zurück?",
+   "kurz": "Rückgeld durch Ergänzen bestimmen, mit wenigen Scheinen und Münzen darstellen und alle Preise zu zwei Münzen finden.",
+   "s": {
+    "titel": "Wie viel bekommst du zurück?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Du zahlst mit 10 €. Wie viel bekommst du zurück? Ergänze.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Du kaufst",
+       "Preis",
+       "zurück",
+       "zusammen"
+      ],
+      [
+       "Ball",
+       "7 €",
+       "3 €",
+       "10 €"
+      ],
+      [
+       "Heft",
+       "2 €",
+       "[8 €]",
+       "10 €"
+      ],
+      [
+       "Auto",
+       "6 €",
+       "[4 €]",
+       "10 €"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ben kauft ein Puzzle für 8 € und einen Stift für 5 €. Er zahlt mit 20 €. Rechne.",
+     "loesung": "8 € + 5 € = 13 €, 20 € − 13 € = 7 € (5 € und 2 €)",
+     "niveau": 2,
+     "z": 2,
+     "lin": "k7",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Male sein Rückgeld mit möglichst wenigen Scheinen und Münzen.",
+     "loesung": "Ein 5-€-Schein und eine 2-€-Münze.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 18,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Lena zahlt mit 10 € und bekommt 2 Münzen zurück, je 1 € oder 2 €. Was kann ihr Spiel gekostet haben? Finde alle Möglichkeiten.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Münzen",
+       "zurück",
+       "Preis"
+      ],
+      [
+       "[1 € und 1 €]",
+       "[2 €]",
+       "[8 €]"
+      ],
+      [
+       "[1 € und 2 €]",
+       "[3 €]",
+       "[7 €]"
+      ],
+      [
+       "[2 € und 2 €]",
+       "[4 €]",
+       "[6 €]"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "thema": "sachunterricht/erfindungen",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Abschreiben oder drucken? Gutenbergs Erfindung",
+   "kurz": "Druckschritte ordnen, den richtigen Stempel finden und ausrechnen, wann sich der Buchdruck lohnt.",
+   "s": {
+    "titel": "Abschreiben oder drucken?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Um das Jahr 1450 erfand Johannes Gutenberg in Mainz den Buchdruck mit beweglichen Buchstaben. Vorher schrieb man Bücher mit der Hand ab.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "So entsteht eine gedruckte Seite. Nummeriere von 1 bis 4.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "[3]",
+       "Farbe auf die Buchstaben streichen."
+      ],
+      [
+       "1",
+       "Einzelne Buchstaben aus Metall gießen."
+      ],
+      [
+       "[4]",
+       "Papier mit einer Presse auf die Buchstaben drücken."
+      ],
+      [
+       "[2]",
+       "Die Buchstaben zu Wörtern zusammensetzen."
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "16, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ein Stempel soll ein R drucken. Welcher ist richtig?",
+     "text": "So sehen die Stempel von unten aus:\n- [Bild 1]\n- [Bild 2]\n+ [Bild 3]",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iOCIgeT0iOCIgd2lkdGg9IjEwNCIgaGVpZ2h0PSIxMDQiIHJ4PSIxMCIgZmlsbD0iI2U2ZTZlNiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjAgNjApICI+PHRleHQgeD0iMCIgeT0iMjgiIGZvbnQtc2l6ZT0iODIiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJibGFjayI+UjwvdGV4dD48L2c+PC9zdmc+",
+       "ratio": 1
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iOCIgeT0iOCIgd2lkdGg9IjEwNCIgaGVpZ2h0PSIxMDQiIHJ4PSIxMCIgZmlsbD0iI2U2ZTZlNiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjAgNjApIHJvdGF0ZSgxODApIj48dGV4dCB4PSIwIiB5PSIyOCIgZm9udC1zaXplPSI4MiIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImJsYWNrIj5SPC90ZXh0PjwvZz48L3N2Zz4=",
+       "ratio": 1
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iOCIgeT0iOCIgd2lkdGg9IjEwNCIgaGVpZ2h0PSIxMDQiIHJ4PSIxMCIgZmlsbD0iI2U2ZTZlNiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjAgNjApIHNjYWxlKC0xIDEpIj48dGV4dCB4PSIwIiB5PSIyOCIgZm9udC1zaXplPSI4MiIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImJsYWNrIj5SPC90ZXh0PjwvZz48L3N2Zz4=",
+       "ratio": 1
+      }
+     ],
+     "bh": 17,
+     "niveau": 1,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Eine Schreiberin schreibt an einem Tag 2 Seiten ab. Ein Drucker setzt 1 Tag lang eine Seite zusammen. Danach druckt er sie an einem Tag 100-mal. Beide sollen dieselbe Seite 100-mal herstellen. Wie viele Tage braucht jeder? Rechne.",
+     "loesung": "Schreiberin: 100 : 2 = 50 Tage\nDrucker: 1 + 1 = 2 Tage",
+     "niveau": 2,
+     "z": 4,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Nun braucht jemand die Seite nur 1-mal. Wer ist schneller? Erkläre, wann sich das Drucken lohnt.",
+     "loesung": "Die Schreiberin, sie braucht nur einen halben Tag. Drucken lohnt sich für viele gleiche Seiten, weil man nur einmal setzen muss.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "thema": "werken/ton",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Kugel, Wurst oder Platte?",
+   "kurz": "Drei Grundformen aus Ton rollen und drücken, in einer Tonfigur zählen und über die Tonmenge nachdenken.",
+   "s": {
+    "titel": "Kugel, Wurst, Platte",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: Ton. Danach Hände waschen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Forme alle drei. Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgNTQiIHdpZHRoPSI2ODAiIGhlaWdodD0iMjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSI3IiBmaWxsPSIjMjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDggMCkgc2NhbGUoLjkpIj48Y2lyY2xlIGN4PSIyNyIgY3k9IjE1IiByPSIxMSIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik0yMC40IDEzLjM1QTYuODIgNi44MiAwIDAgMSAyNS4zNSA4LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjMxOTk5OTk5OTk5OTk5OTgiIC8+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMCA4NSAxNSkiPjxyZWN0IHg9IjYzLjAiIHk9IjEwLjUiIHdpZHRoPSI0NCIgaGVpZ2h0PSI5IiByeD0iNC41IiBmaWxsPSIjY2ZjOGJmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxwYXRoIGQ9Ik02OC40IDEzLjJoMTUuMzk5OTk5OTk5OTk5OTk5IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yNjAwMDAwMDAwMDAwMDAyIiAvPjwvZz48cGF0aCBkPSJNMTI0LjAgMTlsNS4zMiAtMTNoMzIuNjhsLTUuMzIgMTN6IiBmaWxsPSIjY2ZjOGJmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxwYXRoIGQ9Ik0xMjQuMCAxOWgzMi42OHYzaC0zMi42OHoiIGZpbGw9IiNhODllOTIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTE1Ni42OCAxOWw1LjMyIC0xM3YzbC01LjMyIDEzeiIgZmlsbD0iI2E4OWU5MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48dGV4dCB4PSIyNyIgeT0iMzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNy41IiBmb250LXdlaWdodD0iYm9sZCI+S3VnZWw8L3RleHQ+PHRleHQgeD0iMjciIHk9IjQzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjYuNCIgPmluIGRlciBIYW5kIHJvbGxlbjwvdGV4dD48cmVjdCB4PSIyMiIgeT0iNDciIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iODUiIHk9IjM1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjcuNSIgZm9udC13ZWlnaHQ9ImJvbGQiPld1cnN0PC90ZXh0Pjx0ZXh0IHg9Ijg1IiB5PSI0MyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI2LjQiID5hdWYgZGVtIEJyZXR0IHJvbGxlbjwvdGV4dD48cmVjdCB4PSI4MCIgeT0iNDciIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iMTQzIiB5PSIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI3LjUiIGZvbnQtd2VpZ2h0PSJib2xkIj5QbGF0dGU8L3RleHQ+PHRleHQgeD0iMTQzIiB5PSI0MyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI2LjQiID5mbGFjaCBkcsO8Y2tlbjwvdGV4dD48cmVjdCB4PSIxMzgiIHk9IjQ3IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIHJ4PSIxIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjwvZz48L3N2Zz4=",
+     "ratio": 0.3176,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgNTQiIHdpZHRoPSI2ODAiIGhlaWdodD0iMjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSI3IiBmaWxsPSIjMjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDggMCkgc2NhbGUoLjkpIj48Y2lyY2xlIGN4PSIyNyIgY3k9IjE1IiByPSIxMSIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik0yMC40IDEzLjM1QTYuODIgNi44MiAwIDAgMSAyNS4zNSA4LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjMxOTk5OTk5OTk5OTk5OTgiIC8+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMCA4NSAxNSkiPjxyZWN0IHg9IjYzLjAiIHk9IjEwLjUiIHdpZHRoPSI0NCIgaGVpZ2h0PSI5IiByeD0iNC41IiBmaWxsPSIjY2ZjOGJmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxwYXRoIGQ9Ik02OC40IDEzLjJoMTUuMzk5OTk5OTk5OTk5OTk5IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yNjAwMDAwMDAwMDAwMDAyIiAvPjwvZz48cGF0aCBkPSJNMTI0LjAgMTlsNS4zMiAtMTNoMzIuNjhsLTUuMzIgMTN6IiBmaWxsPSIjY2ZjOGJmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxwYXRoIGQ9Ik0xMjQuMCAxOWgzMi42OHYzaC0zMi42OHoiIGZpbGw9IiNhODllOTIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTE1Ni42OCAxOWw1LjMyIC0xM3YzbC01LjMyIDEzeiIgZmlsbD0iI2E4OWU5MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48dGV4dCB4PSIyNyIgeT0iMzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNy41IiBmb250LXdlaWdodD0iYm9sZCI+S3VnZWw8L3RleHQ+PHRleHQgeD0iMjciIHk9IjQzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjYuNCIgPmluIGRlciBIYW5kIHJvbGxlbjwvdGV4dD48cmVjdCB4PSIyMiIgeT0iNDciIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHBhdGggZD0iTTIzLjUgNDguNUwzMC41IDU1LjVNMzAuNSA0OC41TDIzLjUgNTUuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzAzOTJiIiBzdHJva2Utd2lkdGg9IjEiIC8+PHRleHQgeD0iODUiIHk9IjM1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjcuNSIgZm9udC13ZWlnaHQ9ImJvbGQiPld1cnN0PC90ZXh0Pjx0ZXh0IHg9Ijg1IiB5PSI0MyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI2LjQiID5hdWYgZGVtIEJyZXR0IHJvbGxlbjwvdGV4dD48cmVjdCB4PSI4MCIgeT0iNDciIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHBhdGggZD0iTTgxLjUgNDguNUw4OC41IDU1LjVNODguNSA0OC41TDgxLjUgNTUuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzAzOTJiIiBzdHJva2Utd2lkdGg9IjEiIC8+PHRleHQgeD0iMTQzIiB5PSIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI3LjUiIGZvbnQtd2VpZ2h0PSJib2xkIj5QbGF0dGU8L3RleHQ+PHRleHQgeD0iMTQzIiB5PSI0MyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI2LjQiID5mbGFjaCBkcsO8Y2tlbjwvdGV4dD48cmVjdCB4PSIxMzgiIHk9IjQ3IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIHJ4PSIxIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjxwYXRoIGQ9Ik0xMzkuNSA0OC41TDE0Ni41IDU1LjVNMTQ2LjUgNDguNUwxMzkuNSA1NS41IiBmaWxsPSJub25lIiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iMSIgLz48L2c+PC9zdmc+",
+       "ratio": 0.3176
+      }
+     ]
+    },
+    {
+     "anw": "Zähle. Schreibe die Zahl. Baue die Figur nach.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgNjMiIHdpZHRoPSI2ODAiIGhlaWdodD0iMjUyIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSI3LjYiIGZpbGw9IiMyMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQgMCkgc2NhbGUoLjgzKSI+PHBhdGggZD0iTTEwLjAgNzBsOS44IC0xMWg2MC4xOTk5OTk5OTk5OTk5OTZsLTkuOCAxMXoiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTEwLjAgNzBoNjAuMTk5OTk5OTk5OTk5OTk2djRoLTYwLjE5OTk5OTk5OTk5OTk5NnoiIGZpbGw9IiNhODllOTIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTcwLjIgNzBsOS44IC0xMXY0bC05LjggMTF6IiBmaWxsPSIjYTg5ZTkyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxnIHRyYW5zZm9ybT0icm90YXRlKDkwIDM3IDU3KSI+PHJlY3QgeD0iMjcuNSIgeT0iNTMuMjUiIHdpZHRoPSIxOSIgaGVpZ2h0PSI3LjUiIHJ4PSIzLjc1IiBmaWxsPSIjY2ZjOGJmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxwYXRoIGQ9Ik0zMi4wIDU1LjVoNi42NDk5OTk5OTk5OTk5OTk1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4wNSIgLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoOTAgNTEgNTcpIj48cmVjdCB4PSI0MS41IiB5PSI1My4yNSIgd2lkdGg9IjE5IiBoZWlnaHQ9IjcuNSIgcng9IjMuNzUiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTQ2LjAgNTUuNWg2LjY0OTk5OTk5OTk5OTk5OTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjA1IiAvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgyOCAyNyAzOSkiPjxyZWN0IHg9IjE2LjUiIHk9IjM1LjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjY2ZjOGJmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxwYXRoIGQ9Ik0yMC43IDM3LjZoNy4zNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjAuOTgwMDAwMDAwMDAwMDAwMSIgLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoLTI4IDYxIDM5KSI+PHJlY3QgeD0iNTAuNSIgeT0iMzUuNSIgd2lkdGg9IjIxIiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTU0LjcgMzcuNmg3LjM1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMC45ODAwMDAwMDAwMDAwMDAxIiAvPjwvZz48Y2lyY2xlIGN4PSI0NCIgY3k9IjM5IiByPSIxMiIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik0zNi44IDM3LjJBNy40Mzk5OTk5OTk5OTk5OTk1IDcuNDM5OTk5OTk5OTk5OTk5NSAwIDAgMSA0Mi4yIDMxLjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjQ0IiAvPjxjaXJjbGUgY3g9IjQ0IiBjeT0iMTkiIHI9IjguNSIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik0zOC45IDE3LjcyNUE1LjI3IDUuMjcgMCAwIDEgNDIuNzI1IDEzLjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjAyIiAvPjxjaXJjbGUgY3g9IjQ0IiBjeT0iNi41IiByPSI0LjUiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciLz48cGF0aCBkPSJNNDEuMyA1LjgyNUEyLjc5IDIuNzkgMCAwIDEgNDMuMzI1IDMuODAwMDAwMDAwMDAwMDAwMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjAuNTQiIC8+PGNpcmNsZSBjeD0iNDEiIGN5PSIxOCIgcj0iMC45IiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGNpcmNsZSBjeD0iNDciIGN5PSIxOCIgcj0iMC45IiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHBhdGggZD0iTTQxIDIyLjVxMyAyIDYgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIgLz48Y2lyY2xlIGN4PSIxMTMiIGN5PSIxMiIgcj0iNyIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik0xMDguOCAxMC45NUE0LjM0IDQuMzQgMCAwIDEgMTExLjk1IDcuOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjAuODQiIC8+PHRleHQgeD0iMTMwIiB5PSIxNC4zIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iNi41IiA+S3VnZWxuPC90ZXh0PjxyZWN0IHg9IjE1NyIgeT0iNiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiByeD0iMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgwIDExMyAzNikiPjxyZWN0IHg9IjEwMi4wIiB5PSIzMi43NSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjYuNSIgcng9IjMuMjUiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTEwNS45IDM0LjdoNy42OTk5OTk5OTk5OTk5OTkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIwLjkxMDAwMDAwMDAwMDAwMDEiIC8+PC9nPjx0ZXh0IHg9IjEzMCIgeT0iMzguMyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjYuNSIgPlfDvHJzdGU8L3RleHQ+PHJlY3QgeD0iMTU3IiB5PSIzMCIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiByeD0iMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48cGF0aCBkPSJNMTAyLjAgNjJsMy4wOCAtOGgxOC45MTk5OTk5OTk5OTk5OThsLTMuMDggOHoiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTEwMi4wIDYyaDE4LjkxOTk5OTk5OTk5OTk5OHYyLjVoLTE4LjkxOTk5OTk5OTk5OTk5OHoiIGZpbGw9IiNhODllOTIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTEyMC45MiA2MmwzLjA4IC04djIuNWwtMy4wOCA4eiIgZmlsbD0iI2E4OWU5MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48dGV4dCB4PSIxMzAiIHk9IjYyLjMiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSI2LjUiID5QbGF0dGVuPC90ZXh0PjxyZWN0IHg9IjE1NyIgeT0iNTQiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PC9nPjwvc3ZnPg==",
+     "ratio": 0.3706,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgNjMiIHdpZHRoPSI2ODAiIGhlaWdodD0iMjUyIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSI3LjYiIGZpbGw9IiMyMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQgMCkgc2NhbGUoLjgzKSI+PHBhdGggZD0iTTEwLjAgNzBsOS44IC0xMWg2MC4xOTk5OTk5OTk5OTk5OTZsLTkuOCAxMXoiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTEwLjAgNzBoNjAuMTk5OTk5OTk5OTk5OTk2djRoLTYwLjE5OTk5OTk5OTk5OTk5NnoiIGZpbGw9IiNhODllOTIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTcwLjIgNzBsOS44IC0xMXY0bC05LjggMTF6IiBmaWxsPSIjYTg5ZTkyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxnIHRyYW5zZm9ybT0icm90YXRlKDkwIDM3IDU3KSI+PHJlY3QgeD0iMjcuNSIgeT0iNTMuMjUiIHdpZHRoPSIxOSIgaGVpZ2h0PSI3LjUiIHJ4PSIzLjc1IiBmaWxsPSIjY2ZjOGJmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxwYXRoIGQ9Ik0zMi4wIDU1LjVoNi42NDk5OTk5OTk5OTk5OTk1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4wNSIgLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoOTAgNTEgNTcpIj48cmVjdCB4PSI0MS41IiB5PSI1My4yNSIgd2lkdGg9IjE5IiBoZWlnaHQ9IjcuNSIgcng9IjMuNzUiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTQ2LjAgNTUuNWg2LjY0OTk5OTk5OTk5OTk5OTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjA1IiAvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgyOCAyNyAzOSkiPjxyZWN0IHg9IjE2LjUiIHk9IjM1LjUiIHdpZHRoPSIyMSIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjY2ZjOGJmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxwYXRoIGQ9Ik0yMC43IDM3LjZoNy4zNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjAuOTgwMDAwMDAwMDAwMDAwMSIgLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoLTI4IDYxIDM5KSI+PHJlY3QgeD0iNTAuNSIgeT0iMzUuNSIgd2lkdGg9IjIxIiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTU0LjcgMzcuNmg3LjM1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMC45ODAwMDAwMDAwMDAwMDAxIiAvPjwvZz48Y2lyY2xlIGN4PSI0NCIgY3k9IjM5IiByPSIxMiIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik0zNi44IDM3LjJBNy40Mzk5OTk5OTk5OTk5OTk1IDcuNDM5OTk5OTk5OTk5OTk5NSAwIDAgMSA0Mi4yIDMxLjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjQ0IiAvPjxjaXJjbGUgY3g9IjQ0IiBjeT0iMTkiIHI9IjguNSIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik0zOC45IDE3LjcyNUE1LjI3IDUuMjcgMCAwIDEgNDIuNzI1IDEzLjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjAyIiAvPjxjaXJjbGUgY3g9IjQ0IiBjeT0iNi41IiByPSI0LjUiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciLz48cGF0aCBkPSJNNDEuMyA1LjgyNUEyLjc5IDIuNzkgMCAwIDEgNDMuMzI1IDMuODAwMDAwMDAwMDAwMDAwMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjAuNTQiIC8+PGNpcmNsZSBjeD0iNDEiIGN5PSIxOCIgcj0iMC45IiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGNpcmNsZSBjeD0iNDciIGN5PSIxOCIgcj0iMC45IiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHBhdGggZD0iTTQxIDIyLjVxMyAyIDYgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIgLz48Y2lyY2xlIGN4PSIxMTMiIGN5PSIxMiIgcj0iNyIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik0xMDguOCAxMC45NUE0LjM0IDQuMzQgMCAwIDEgMTExLjk1IDcuOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjAuODQiIC8+PHRleHQgeD0iMTMwIiB5PSIxNC4zIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtc2l6ZT0iNi41IiA+S3VnZWxuPC90ZXh0PjxyZWN0IHg9IjE1NyIgeT0iNiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiByeD0iMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48dGV4dCB4PSIxNjMuMCIgeT0iMTUuMTIwMDAwMDAwMDAwMDAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjkiIGZpbGw9IiNjMDM5MmIiPjM8L3RleHQ+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMCAxMTMgMzYpIj48cmVjdCB4PSIxMDIuMCIgeT0iMzIuNzUiIHdpZHRoPSIyMiIgaGVpZ2h0PSI2LjUiIHJ4PSIzLjI1IiBmaWxsPSIjY2ZjOGJmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxwYXRoIGQ9Ik0xMDUuOSAzNC43aDcuNjk5OTk5OTk5OTk5OTk5IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMC45MTAwMDAwMDAwMDAwMDAxIiAvPjwvZz48dGV4dCB4PSIxMzAiIHk9IjM4LjMiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSI2LjUiID5Xw7xyc3RlPC90ZXh0PjxyZWN0IHg9IjE1NyIgeT0iMzAiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iMTYzLjAiIHk9IjM5LjEyMDAwMDAwMDAwMDAwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI5IiBmaWxsPSIjYzAzOTJiIj40PC90ZXh0PjxwYXRoIGQ9Ik0xMDIuMCA2MmwzLjA4IC04aDE4LjkxOTk5OTk5OTk5OTk5OGwtMy4wOCA4eiIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48cGF0aCBkPSJNMTAyLjAgNjJoMTguOTE5OTk5OTk5OTk5OTk4djIuNWgtMTguOTE5OTk5OTk5OTk5OTk4eiIgZmlsbD0iI2E4OWU5MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48cGF0aCBkPSJNMTIwLjkyIDYybDMuMDggLTh2Mi41bC0zLjA4IDh6IiBmaWxsPSIjYTg5ZTkyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjx0ZXh0IHg9IjEzMCIgeT0iNjIuMyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmb250LXNpemU9IjYuNSIgPlBsYXR0ZW48L3RleHQ+PHJlY3QgeD0iMTU3IiB5PSI1NCIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiByeD0iMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48dGV4dCB4PSIxNjMuMCIgeT0iNjMuMTIwMDAwMDAwMDAwMDA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjkiIGZpbGw9IiNjMDM5MmIiPjE8L3RleHQ+PC9nPjwvc3ZnPg==",
+       "ratio": 0.3706
+      }
+     ]
+    },
+    {
+     "anw": "Aus Tims Kugel wird eine Wurst. Nichts kommt dazu. Wie viel Ton hat er jetzt? Kreuze an.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgMzEiIHdpZHRoPSI2ODAiIGhlaWdodD0iMTI0IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSI2LjQiIGZpbGw9IiMyMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGNpcmNsZSBjeD0iMzIiIGN5PSI4IiByPSI3IiBmaWxsPSIjY2ZjOGJmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43Ii8+PHBhdGggZD0iTTI3LjggNi45NUE0LjM0IDQuMzQgMCAwIDEgMzAuOTUgMy44IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMC44NCIgLz48cGF0aCBkPSJNNTggOGgyMk03NCA0bDcgNC03IDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjIiIC8+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMCAxMjUgOCkiPjxyZWN0IHg9IjkyLjAiIHk9IjUuMCIgd2lkdGg9IjY2IiBoZWlnaHQ9IjYiIHJ4PSIzLjAiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTk1LjYgNi44aDIzLjA5OTk5OTk5OTk5OTk5OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjAuODQwMDAwMDAwMDAwMDAwMSIgLz48L2c+PHJlY3QgeD0iNCIgeT0iMTkiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iMTgiIHk9IjI2LjUiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSI2LjQiID5tZWhyIFRvbjwvdGV4dD48cmVjdCB4PSI1MiIgeT0iMTkiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iNjYiIHk9IjI2LjUiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSI2LjQiID5nbGVpY2ggdmllbCBUb248L3RleHQ+PHJlY3QgeD0iMTE3IiB5PSIxOSIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiByeD0iMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48dGV4dCB4PSIxMzEiIHk9IjI2LjUiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSI2LjQiID53ZW5pZ2VyIFRvbjwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.1824,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgMzEiIHdpZHRoPSI2ODAiIGhlaWdodD0iMTI0IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSI2LjQiIGZpbGw9IiMyMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGNpcmNsZSBjeD0iMzIiIGN5PSI4IiByPSI3IiBmaWxsPSIjY2ZjOGJmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43Ii8+PHBhdGggZD0iTTI3LjggNi45NUE0LjM0IDQuMzQgMCAwIDEgMzAuOTUgMy44IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMC44NCIgLz48cGF0aCBkPSJNNTggOGgyMk03NCA0bDcgNC03IDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjIiIC8+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMCAxMjUgOCkiPjxyZWN0IHg9IjkyLjAiIHk9IjUuMCIgd2lkdGg9IjY2IiBoZWlnaHQ9IjYiIHJ4PSIzLjAiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTk1LjYgNi44aDIzLjA5OTk5OTk5OTk5OTk5OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjAuODQwMDAwMDAwMDAwMDAwMSIgLz48L2c+PHJlY3QgeD0iNCIgeT0iMTkiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iMTgiIHk9IjI2LjUiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSI2LjQiID5tZWhyIFRvbjwvdGV4dD48cmVjdCB4PSI1MiIgeT0iMTkiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHBhdGggZD0iTTUzLjUgMjAuNUw2MC41IDI3LjVNNjAuNSAyMC41TDUzLjUgMjcuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzAzOTJiIiBzdHJva2Utd2lkdGg9IjEiIC8+PHRleHQgeD0iNjYiIHk9IjI2LjUiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSI2LjQiID5nbGVpY2ggdmllbCBUb248L3RleHQ+PHJlY3QgeD0iMTE3IiB5PSIxOSIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiByeD0iMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48dGV4dCB4PSIxMzEiIHk9IjI2LjUiIHRleHQtYW5jaG9yPSJzdGFydCIgZm9udC1zaXplPSI2LjQiID53ZW5pZ2VyIFRvbjwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.1824
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Der Henkel hält: anritzen und verstreichen",
+   "kurz": "Die Schritte zum Ansetzen eines Henkels ordnen, auf eine Igelnase übertragen und begründen, warum Andrücken allein nicht reicht.",
+   "s": {
+    "titel": "Damit der Henkel hält",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: Ton und eine Gabel.\nZwei Tonteile halten nur gut zusammen:\nErst **anritzen**, dann **verstreichen**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Nummeriere die Bilder in der richtigen Reihenfolge.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgNjQiIHdpZHRoPSI2NDAiIGhlaWdodD0iMjU2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSI1LjciIGZpbGw9IiMyMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJzY2FsZSguOTQpIj48cmVjdCB4PSIxLjAiIHk9IjEiIHdpZHRoPSI0MCIgaGVpZ2h0PSI1MiIgcng9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjQiIC8+PHBhdGggZD0iTTQuMCAxMUw2LjAgMzVRMTUuMCAzOCAyNC4wIDM1TDI2LjAgMTEiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PGVsbGlwc2UgY3g9IjE1LjAiIGN5PSIxMSIgcng9IjExIiByeT0iMyIgZmlsbD0iI2E4OWU5MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik0yNS41IDE3QzM5LjAgMTQgMzkuMCAzMiAyNC41IDI5IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNi40IiAvPjxwYXRoIGQ9Ik0yNS41IDE3QzM5LjAgMTQgMzkuMCAzMiAyNC41IDI5IiBmaWxsPSJub25lIiBzdHJva2U9IiNjZmM4YmYiIHN0cm9rZS13aWR0aD0iNSIgLz48cGF0aCBkPSJNMjUuMyAxMy42bC0uNCA2LjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiIC8+PHBhdGggZD0iTTI1LjMgMjUuNmwtLjQgNi44IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45IiAvPjxwYXRoIGQ9Ik00MS4wIDIzaC04TTM2LjAgMTkuNWwtNCAzLjUgNCAzLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIiAvPjx0ZXh0IHg9IjIxLjAiIHk9IjQ5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjUuNyIgPmFuZHLDvGNrZW48L3RleHQ+PHJlY3QgeD0iMTYuMCIgeT0iNTYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHJlY3QgeD0iNDMuNiIgeT0iMSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjUyIiByeD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuNCIgLz48cGF0aCBkPSJNNDUuNiAzNmw1LjA0MDAwMDAwMDAwMDAwMSAtOWgzMC45NmwtNS4wNDAwMDAwMDAwMDAwMDEgOXoiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTQ1LjYgMzZoMzAuOTZ2M2gtMzAuOTZ6IiBmaWxsPSIjYTg5ZTkyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxwYXRoIGQ9Ik03Ni41NiAzNmw1LjA0MDAwMDAwMDAwMDAwMSAtOXYzbC01LjA0MDAwMDAwMDAwMDAwMSA5eiIgZmlsbD0iI2E4OWU5MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgwIDY0LjYgMzApIj48cmVjdCB4PSI1MS4wOTk5OTk5OTk5OTk5OTQiIHk9IjI2Ljc1IiB3aWR0aD0iMjciIGhlaWdodD0iNi41IiByeD0iMy4yNSIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48cGF0aCBkPSJNNTQuOTk5OTk5OTk5OTk5OTkgMjguN2g5LjQ1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMC45MTAwMDAwMDAwMDAwMDAxIiAvPjwvZz48cGF0aCBkPSJNNTcuNiAxNmgxM002MS42IDEzbC00IDMgNCAzTTY2LjYgMTNsNCAzLTQgMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIgLz48dGV4dCB4PSI2My42IiB5PSI0OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI1LjciID5IZW5rZWwgcm9sbGVuPC90ZXh0PjxyZWN0IHg9IjU4LjYiIHk9IjU2IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIHJ4PSIxIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjx0ZXh0IHg9IjYzLjYiIHk9IjYzLjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNy41IiBmaWxsPSIjMjIyIj4xPC90ZXh0PjxyZWN0IHg9Ijg2LjIiIHk9IjEiIHdpZHRoPSI0MCIgaGVpZ2h0PSI1MiIgcng9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjQiIC8+PHBhdGggZD0iTTg5LjIgMTFMOTEuMiAzNVExMDAuMiAzOCAxMDkuMiAzNUwxMTEuMiAxMSIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48ZWxsaXBzZSBjeD0iMTAwLjIiIGN5PSIxMSIgcng9IjExIiByeT0iMyIgZmlsbD0iI2E4OWU5MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik0xMTAuNyAxN0MxMjQuMiAxNCAxMjQuMiAzMiAxMDkuNyAyOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjYuNCIgLz48cGF0aCBkPSJNMTEwLjcgMTdDMTI0LjIgMTQgMTI0LjIgMzIgMTA5LjcgMjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NmYzhiZiIgc3Ryb2tlLXdpZHRoPSI1IiAvPjxlbGxpcHNlIGN4PSIxMTAuMiIgY3k9IjE3IiByeD0iNCIgcnk9IjMuOCIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSJub25lIi8+PGVsbGlwc2UgY3g9IjExMC4yIiBjeT0iMjkiIHJ4PSI0IiByeT0iMy44IiBmaWxsPSIjY2ZjOGJmIiBzdHJva2U9Im5vbmUiLz48cGF0aCBkPSJNMTA3LjIgMTUuNXEzIDIgNiAxTTEwNy4yIDMwLjVxMyAtMiA2IC0xIiBmaWxsPSJub25lIiBzdHJva2U9IiM2NjYiIHN0cm9rZS13aWR0aD0iMC40IiAvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExMC4yIDE0KSByb3RhdGUoNDUpIj48cmVjdCB4PSItMy4yIiB5PSItMTciIHdpZHRoPSI2LjQiIGhlaWdodD0iMTkiIHJ4PSIzLjIiIGZpbGw9IiNmM2UyZDMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTS0xLjggLTEuNXExLjggMiAzLjYgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIgLz48L2c+PHRleHQgeD0iMTA2LjIiIHk9IjQ5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjUuNyIgPnZlcnN0cmVpY2hlbjwvdGV4dD48cmVjdCB4PSIxMDEuMiIgeT0iNTYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHJlY3QgeD0iMTI4LjgiIHk9IjEiIHdpZHRoPSI0MCIgaGVpZ2h0PSI1MiIgcng9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjQiIC8+PHBhdGggZD0iTTEzNS44IDExTDEzNy44IDM1UTE0Ni44IDM4IDE1NS44IDM1TDE1Ny44IDExIiBmaWxsPSIjY2ZjOGJmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxlbGxpcHNlIGN4PSIxNDYuOCIgY3k9IjExIiByeD0iMTEiIHJ5PSIzIiBmaWxsPSIjYTg5ZTkyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43Ii8+PHBhdGggZD0iTTE1MS44IDE0bC0zIDZNMTQ4LjggMTRsMyA2IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41IiAvPjxwYXRoIGQ9Ik0xNTQuMyAxNGwtMyA2TTE1MS4zIDE0bDMgNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIgLz48cGF0aCBkPSJNMTUxLjggMjZsLTMgNk0xNDguOCAyNmwzIDYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiIC8+PHBhdGggZD0iTTE1NC4zIDI2bC0zIDZNMTUxLjMgMjZsMyA2IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41IiAvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1OSAyMikgcm90YXRlKC0xNDApIj48cGF0aCBkPSJNLTMgLTl2NnEzIDMgNiAwdi02TS0xIC05djZNMSAtOXY2IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44IiAvPjxwYXRoIGQ9Ik0wIC0xdjEzIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgLz48L2c+PHRleHQgeD0iMTQ4LjgiIHk9IjQ5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjUuNyIgPmFucml0emVuPC90ZXh0PjxyZWN0IHg9IjE0My44IiB5PSI1NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiByeD0iMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48L2c+PC9zdmc+",
+     "ratio": 0.4,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 160,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgNjQiIHdpZHRoPSI2NDAiIGhlaWdodD0iMjU2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSI1LjciIGZpbGw9IiMyMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJzY2FsZSguOTQpIj48cmVjdCB4PSIxLjAiIHk9IjEiIHdpZHRoPSI0MCIgaGVpZ2h0PSI1MiIgcng9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjQiIC8+PHBhdGggZD0iTTQuMCAxMUw2LjAgMzVRMTUuMCAzOCAyNC4wIDM1TDI2LjAgMTEiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PGVsbGlwc2UgY3g9IjE1LjAiIGN5PSIxMSIgcng9IjExIiByeT0iMyIgZmlsbD0iI2E4OWU5MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik0yNS41IDE3QzM5LjAgMTQgMzkuMCAzMiAyNC41IDI5IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNi40IiAvPjxwYXRoIGQ9Ik0yNS41IDE3QzM5LjAgMTQgMzkuMCAzMiAyNC41IDI5IiBmaWxsPSJub25lIiBzdHJva2U9IiNjZmM4YmYiIHN0cm9rZS13aWR0aD0iNSIgLz48cGF0aCBkPSJNMjUuMyAxMy42bC0uNCA2LjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiIC8+PHBhdGggZD0iTTI1LjMgMjUuNmwtLjQgNi44IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45IiAvPjxwYXRoIGQ9Ik00MS4wIDIzaC04TTM2LjAgMTkuNWwtNCAzLjUgNCAzLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIiAvPjx0ZXh0IHg9IjIxLjAiIHk9IjQ5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjUuNyIgPmFuZHLDvGNrZW48L3RleHQ+PHJlY3QgeD0iMTYuMCIgeT0iNTYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iMjEuMCIgeT0iNjMuNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI3LjUiIGZpbGw9IiNjMDM5MmIiPjM8L3RleHQ+PHJlY3QgeD0iNDMuNiIgeT0iMSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjUyIiByeD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuNCIgLz48cGF0aCBkPSJNNDUuNiAzNmw1LjA0MDAwMDAwMDAwMDAwMSAtOWgzMC45NmwtNS4wNDAwMDAwMDAwMDAwMDEgOXoiIGZpbGw9IiNjZmM4YmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTQ1LjYgMzZoMzAuOTZ2M2gtMzAuOTZ6IiBmaWxsPSIjYTg5ZTkyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxwYXRoIGQ9Ik03Ni41NiAzNmw1LjA0MDAwMDAwMDAwMDAwMSAtOXYzbC01LjA0MDAwMDAwMDAwMDAwMSA5eiIgZmlsbD0iI2E4OWU5MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgwIDY0LjYgMzApIj48cmVjdCB4PSI1MS4wOTk5OTk5OTk5OTk5OTQiIHk9IjI2Ljc1IiB3aWR0aD0iMjciIGhlaWdodD0iNi41IiByeD0iMy4yNSIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48cGF0aCBkPSJNNTQuOTk5OTk5OTk5OTk5OTkgMjguN2g5LjQ1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMC45MTAwMDAwMDAwMDAwMDAxIiAvPjwvZz48cGF0aCBkPSJNNTcuNiAxNmgxM002MS42IDEzbC00IDMgNCAzTTY2LjYgMTNsNCAzLTQgMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIgLz48dGV4dCB4PSI2My42IiB5PSI0OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI1LjciID5IZW5rZWwgcm9sbGVuPC90ZXh0PjxyZWN0IHg9IjU4LjYiIHk9IjU2IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIHJ4PSIxIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjx0ZXh0IHg9IjYzLjYiIHk9IjYzLjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNy41IiBmaWxsPSIjYzAzOTJiIj4xPC90ZXh0PjxyZWN0IHg9Ijg2LjIiIHk9IjEiIHdpZHRoPSI0MCIgaGVpZ2h0PSI1MiIgcng9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjQiIC8+PHBhdGggZD0iTTg5LjIgMTFMOTEuMiAzNVExMDAuMiAzOCAxMDkuMiAzNUwxMTEuMiAxMSIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48ZWxsaXBzZSBjeD0iMTAwLjIiIGN5PSIxMSIgcng9IjExIiByeT0iMyIgZmlsbD0iI2E4OWU5MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik0xMTAuNyAxN0MxMjQuMiAxNCAxMjQuMiAzMiAxMDkuNyAyOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjYuNCIgLz48cGF0aCBkPSJNMTEwLjcgMTdDMTI0LjIgMTQgMTI0LjIgMzIgMTA5LjcgMjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NmYzhiZiIgc3Ryb2tlLXdpZHRoPSI1IiAvPjxlbGxpcHNlIGN4PSIxMTAuMiIgY3k9IjE3IiByeD0iNCIgcnk9IjMuOCIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSJub25lIi8+PGVsbGlwc2UgY3g9IjExMC4yIiBjeT0iMjkiIHJ4PSI0IiByeT0iMy44IiBmaWxsPSIjY2ZjOGJmIiBzdHJva2U9Im5vbmUiLz48cGF0aCBkPSJNMTA3LjIgMTUuNXEzIDIgNiAxTTEwNy4yIDMwLjVxMyAtMiA2IC0xIiBmaWxsPSJub25lIiBzdHJva2U9IiM2NjYiIHN0cm9rZS13aWR0aD0iMC40IiAvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExMC4yIDE0KSByb3RhdGUoNDUpIj48cmVjdCB4PSItMy4yIiB5PSItMTciIHdpZHRoPSI2LjQiIGhlaWdodD0iMTkiIHJ4PSIzLjIiIGZpbGw9IiNmM2UyZDMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTS0xLjggLTEuNXExLjggMiAzLjYgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIgLz48L2c+PHRleHQgeD0iMTA2LjIiIHk9IjQ5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjUuNyIgPnZlcnN0cmVpY2hlbjwvdGV4dD48cmVjdCB4PSIxMDEuMiIgeT0iNTYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iMTA2LjIiIHk9IjYzLjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNy41IiBmaWxsPSIjYzAzOTJiIj40PC90ZXh0PjxyZWN0IHg9IjEyOC44IiB5PSIxIiB3aWR0aD0iNDAiIGhlaWdodD0iNTIiIHJ4PSIzIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC40IiAvPjxwYXRoIGQ9Ik0xMzUuOCAxMUwxMzcuOCAzNVExNDYuOCAzOCAxNTUuOCAzNUwxNTcuOCAxMSIgZmlsbD0iI2NmYzhiZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48ZWxsaXBzZSBjeD0iMTQ2LjgiIGN5PSIxMSIgcng9IjExIiByeT0iMyIgZmlsbD0iI2E4OWU5MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik0xNTEuOCAxNGwtMyA2TTE0OC44IDE0bDMgNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIgLz48cGF0aCBkPSJNMTU0LjMgMTRsLTMgNk0xNTEuMyAxNGwzIDYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiIC8+PHBhdGggZD0iTTE1MS44IDI2bC0zIDZNMTQ4LjggMjZsMyA2IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41IiAvPjxwYXRoIGQ9Ik0xNTQuMyAyNmwtMyA2TTE1MS4zIDI2bDMgNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIgLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTkgMjIpIHJvdGF0ZSgtMTQwKSI+PHBhdGggZD0iTS0zIC05djZxMyAzIDYgMHYtNk0tMSAtOXY2TTEgLTl2NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIgLz48cGF0aCBkPSJNMCAtMXYxMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIC8+PC9nPjx0ZXh0IHg9IjE0OC44IiB5PSI0OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI1LjciID5hbnJpdHplbjwvdGV4dD48cmVjdCB4PSIxNDMuOCIgeT0iNTYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iMTQ4LjgiIHk9IjYzLjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNy41IiBmaWxsPSIjYzAzOTJiIj4yPC90ZXh0PjwvZz48L3N2Zz4=",
+       "ratio": 0.4
+      }
+     ]
+    },
+    {
+     "anw": "Dein Tonigel bekommt eine Nase. Schreibe auf, was du tust.",
+     "loesung": "Ich ritze beide Stellen an. Ich drücke die Nase an und verstreiche.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ben sagt: „Ich drücke den Henkel nur ganz fest an. Das reicht.“ Stimmt das? Erkläre.",
+     "loesung": "Nein. Erst das Verstreichen macht aus zwei Teilen ein Stück.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Feucht, trocken, gebrannt: Was geht wann?",
+   "kurz": "Den Weg einer Tonschale ordnen, für jeden Zustand entscheiden, was geht, und Trockenrisse erklären.",
+   "s": {
+    "titel": "Ton verändert sich",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "So ist der Ton",
+       "Das kannst du jetzt tun"
+      ],
+      [
+       "**feucht:** weich",
+       "formen, Teile ansetzen"
+      ],
+      [
+       "**trocken:** kleiner, bricht leicht",
+       "vorsichtig glatt reiben, Staub nicht pusten"
+      ],
+      [
+       "**einmal gebrannt:** fest, saugt Wasser auf",
+       "glasieren"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 0,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "80, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
+    },
+    {
+     "anw": "Nummeriere: So entsteht eine Schale.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "geschichte": "eigen",
+     "text": "Ich forme eine Schale aus feuchtem Ton.\nDie Schale trocknet einige Tage.\nSie wird zum ersten Mal gebrannt.\nSie wird glasiert und noch einmal gebrannt.",
+     "typ": "ordnen",
+     "reihe": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "anw": "Geht das? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das will das Kind tun",
+       "ja",
+       "nein"
+      ],
+      [
+       "Aylas Tasse ist feucht. Sie setzt einen Henkel an.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Bens Schale ist trocken. Er baut eine Wurst an.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Cems Tier ist feucht. Er stellt es in den Ofen.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Danas Becher ist einmal gebrannt. Sie füllt Saft ein.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Evas Schale ist trocken. Sie reibt sie glatt.",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 16, 16",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Jonas trocknet seine Schale am offenen Fenster im Zugwind. Sie bekommt Risse. Warum? Wo trocknet sie besser?",
+     "loesung": "Eine Seite trocknet schneller und wird zuerst kleiner. Besser: im warmen Raum ohne Zugluft.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Brennofen einräumen: Was darf wie stehen?",
+   "kurz": "Fehler im Glattbrand finden, für Rohbrand und Glattbrand richtig entscheiden und den Unterschied mit der Glasur erklären.",
+   "s": {
+    "titel": "Der Brennofen wird eingeräumt",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Rohbrand** (ohne Glasur): Alles ganz trocken, Dickes ausgehöhlt. Stücke dürfen sich berühren.\n**Glattbrand** (mit Glasur): Unten keine Glasur. Jedes Stück allein auf einen Dreifuß.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Glattbrand: Welches Stück steht richtig? Kreuze an. Erzähle, was bei den anderen falsch ist.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgNTYiIHdpZHRoPSI2ODAiIGhlaWdodD0iMjI0IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSI4IiBmaWxsPSIjMjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyIDApIHNjYWxlKC44NikiPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIxNjgiIGhlaWdodD0iNDUiIHJ4PSIzIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS4yIiAvPjxyZWN0IHg9IjUiIHk9IjM2IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjUiIHJ4PSIxIiBmaWxsPSIjYmJiIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjxwYXRoIGQ9Ik0xNSAzNmwzIC01IDMgNXpNMjkgMzZsMyAtNSAzIDV6IiBmaWxsPSIjNTU1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41IiAvPjxwYXRoIGQ9Ik0xMiA5UTExIDMxIDE4IDMxSDMyUTM5IDMxIDM4IDlaIiBmaWxsPSIjNmQ2YTY2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxwYXRoIGQ9Ik0xMy4zIDI1UTE0LjQgMzEgMTggMzFIMzJRMzUuNiAzMSAzNi43IDI1WiIgZmlsbD0iI2RkZDZjYyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48ZWxsaXBzZSBjeD0iMjUiIGN5PSI5IiByeD0iMTMiIHJ5PSIzIiBmaWxsPSIjOGI4NzgyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43Ii8+PHBhdGggZD0iTTE1LjUgMTR2OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuNiIgLz48cGF0aCBkPSJNNTggMzZsMyAtNSAzIDV6TTcyIDM2bDMgLTUgMyA1eiIgZmlsbD0iIzU1NSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIgLz48cGF0aCBkPSJNNTUgOVE1NCAzMSA2MSAzMUg3NVE4MiAzMSA4MSA5WiIgZmlsbD0iIzZkNmE2NiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48cGF0aCBkPSJNNTYuMyAyNVE1Ny40IDMxIDYxIDMxSDc1UTc4LjYgMzEgNzkuNyAyNVoiIGZpbGw9IiNkZGQ2Y2MiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PGVsbGlwc2UgY3g9IjY4IiBjeT0iOSIgcng9IjEzIiByeT0iMyIgZmlsbD0iIzhiODc4MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik01OC41IDE0djgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjYiIC8+PHBhdGggZD0iTTg0IDM2bDMgLTUgMyA1ek05OCAzNmwzIC01IDMgNXoiIGZpbGw9IiM1NTUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiIC8+PHBhdGggZD0iTTgxIDlRODAgMzEgODcgMzFIMTAxUTEwOCAzMSAxMDcgOVoiIGZpbGw9IiM2ZDZhNjYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTgyLjMgMjVRODMuNCAzMSA4NyAzMUgxMDFRMTA0LjYgMzEgMTA1LjcgMjVaIiBmaWxsPSIjZGRkNmNjIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxlbGxpcHNlIGN4PSI5NCIgY3k9IjkiIHJ4PSIxMyIgcnk9IjMiIGZpbGw9IiM4Yjg3ODIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciLz48cGF0aCBkPSJNODQuNSAxNHY4IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS42IiAvPjxwYXRoIGQ9Ik0xMjggMTRRMTI3IDM2IDEzNCAzNkgxNDhRMTU1IDM2IDE1NCAxNFoiIGZpbGw9IiM2ZDZhNjYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PGVsbGlwc2UgY3g9IjE0MSIgY3k9IjE0IiByeD0iMTMiIHJ5PSIzIiBmaWxsPSIjOGI4NzgyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43Ii8+PHBhdGggZD0iTTEzMS41IDE5djgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjYiIC8+PHRleHQgeD0iMjAiIHk9IjU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjciID5BPC90ZXh0PjxyZWN0IHg9IjI2IiB5PSI0OC41IiB3aWR0aD0iOSIgaGVpZ2h0PSI5IiByeD0iMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48dGV4dCB4PSI2MyIgeT0iNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNyIgPkI8L3RleHQ+PHJlY3QgeD0iNjkiIHk9IjQ4LjUiIHdpZHRoPSI5IiBoZWlnaHQ9IjkiIHJ4PSIxIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjx0ZXh0IHg9Ijg5IiB5PSI1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI3IiA+QzwvdGV4dD48cmVjdCB4PSI5NSIgeT0iNDguNSIgd2lkdGg9IjkiIGhlaWdodD0iOSIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iMTM2IiB5PSI1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI3IiA+RDwvdGV4dD48cmVjdCB4PSIxNDIiIHk9IjQ4LjUiIHdpZHRoPSI5IiBoZWlnaHQ9IjkiIHJ4PSIxIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjwvZz48L3N2Zz4=",
+     "ratio": 0.3294,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgNTYiIHdpZHRoPSI2ODAiIGhlaWdodD0iMjI0IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSI4IiBmaWxsPSIjMjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyIDApIHNjYWxlKC44NikiPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIxNjgiIGhlaWdodD0iNDUiIHJ4PSIzIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS4yIiAvPjxyZWN0IHg9IjUiIHk9IjM2IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjUiIHJ4PSIxIiBmaWxsPSIjYmJiIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjxwYXRoIGQ9Ik0xNSAzNmwzIC01IDMgNXpNMjkgMzZsMyAtNSAzIDV6IiBmaWxsPSIjNTU1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC41IiAvPjxwYXRoIGQ9Ik0xMiA5UTExIDMxIDE4IDMxSDMyUTM5IDMxIDM4IDlaIiBmaWxsPSIjNmQ2YTY2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxwYXRoIGQ9Ik0xMy4zIDI1UTE0LjQgMzEgMTggMzFIMzJRMzUuNiAzMSAzNi43IDI1WiIgZmlsbD0iI2RkZDZjYyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48ZWxsaXBzZSBjeD0iMjUiIGN5PSI5IiByeD0iMTMiIHJ5PSIzIiBmaWxsPSIjOGI4NzgyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43Ii8+PHBhdGggZD0iTTE1LjUgMTR2OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuNiIgLz48cGF0aCBkPSJNNTggMzZsMyAtNSAzIDV6TTcyIDM2bDMgLTUgMyA1eiIgZmlsbD0iIzU1NSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNSIgLz48cGF0aCBkPSJNNTUgOVE1NCAzMSA2MSAzMUg3NVE4MiAzMSA4MSA5WiIgZmlsbD0iIzZkNmE2NiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48cGF0aCBkPSJNNTYuMyAyNVE1Ny40IDMxIDYxIDMxSDc1UTc4LjYgMzEgNzkuNyAyNVoiIGZpbGw9IiNkZGQ2Y2MiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PGVsbGlwc2UgY3g9IjY4IiBjeT0iOSIgcng9IjEzIiByeT0iMyIgZmlsbD0iIzhiODc4MiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIvPjxwYXRoIGQ9Ik01OC41IDE0djgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjYiIC8+PHBhdGggZD0iTTg0IDM2bDMgLTUgMyA1ek05OCAzNmwzIC01IDMgNXoiIGZpbGw9IiM1NTUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjUiIC8+PHBhdGggZD0iTTgxIDlRODAgMzEgODcgMzFIMTAxUTEwOCAzMSAxMDcgOVoiIGZpbGw9IiM2ZDZhNjYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PHBhdGggZD0iTTgyLjMgMjVRODMuNCAzMSA4NyAzMUgxMDFRMTA0LjYgMzEgMTA1LjcgMjVaIiBmaWxsPSIjZGRkNmNjIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxlbGxpcHNlIGN4PSI5NCIgY3k9IjkiIHJ4PSIxMyIgcnk9IjMiIGZpbGw9IiM4Yjg3ODIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciLz48cGF0aCBkPSJNODQuNSAxNHY4IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS42IiAvPjxwYXRoIGQ9Ik0xMjggMTRRMTI3IDM2IDEzNCAzNkgxNDhRMTU1IDM2IDE1NCAxNFoiIGZpbGw9IiM2ZDZhNjYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PGVsbGlwc2UgY3g9IjE0MSIgY3k9IjE0IiByeD0iMTMiIHJ5PSIzIiBmaWxsPSIjOGI4NzgyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43Ii8+PHBhdGggZD0iTTEzMS41IDE5djgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjYiIC8+PHRleHQgeD0iMjAiIHk9IjU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjciID5BPC90ZXh0PjxyZWN0IHg9IjI2IiB5PSI0OC41IiB3aWR0aD0iOSIgaGVpZ2h0PSI5IiByeD0iMSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNiIgLz48cGF0aCBkPSJNMjcuNSA1MC4wTDMzLjUgNTYuME0zMy41IDUwLjBMMjcuNSA1Ni4wIiBmaWxsPSJub25lIiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iMSIgLz48dGV4dCB4PSI2MyIgeT0iNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNyIgPkI8L3RleHQ+PHJlY3QgeD0iNjkiIHk9IjQ4LjUiIHdpZHRoPSI5IiBoZWlnaHQ9IjkiIHJ4PSIxIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjx0ZXh0IHg9Ijg5IiB5PSI1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI3IiA+QzwvdGV4dD48cmVjdCB4PSI5NSIgeT0iNDguNSIgd2lkdGg9IjkiIGhlaWdodD0iOSIgcng9IjEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjYiIC8+PHRleHQgeD0iMTM2IiB5PSI1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI3IiA+RDwvdGV4dD48cmVjdCB4PSIxNDIiIHk9IjQ4LjUiIHdpZHRoPSI5IiBoZWlnaHQ9IjkiIHJ4PSIxIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC42IiAvPjwvZz48dGV4dCB4PSI4NSIgeT0iNTQuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSI1IiBmaWxsPSIjYzAzOTJiIj5CIHVuZCBDIGJlcsO8aHJlbiBzaWNoLiBEIGhhdCB1bnRlbiBHbGFzdXIgdW5kIGtlaW5lbiBEcmVpZnXDny48L3RleHQ+PC9zdmc+",
+       "ratio": 0.3294
+      }
+     ]
+    },
+    {
+     "anw": "Darf das so in den Ofen? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das steht im Ofen",
+       "ja",
+       "nein"
+      ],
+      [
+       "Rohbrand: Zwei trockene Becher berühren sich.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Rohbrand: Eine dicke Tonkugel ist innen nicht hohl.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Rohbrand: Ein Tontier ist innen noch feucht.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Glattbrand: Zwei glasierte Schalen berühren sich.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Glattbrand: Die Glasur unten ist abgewischt. Die Tasse steht auf dem Dreifuß.",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 16, 16",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Beim Rohbrand dürfen sich Stücke berühren, beim Glattbrand nicht. Erkläre, warum.",
+     "loesung": "Nur beim Glattbrand ist Glasur drauf. Sie schmilzt und klebt Stücke zusammen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -3,11 +3,15 @@
    node tools/beispielstunden/werkzeug.js mappen <Ordner> [thema …]     je Thema eine .md mit Sachinfo samt Quellenmarken, Lehrplan, Vorschlägen; dazu bausteine.md
    node tools/beispielstunden/werkzeug.js pruefen <thema …|alle> [--bilder <Ordner>]
    node tools/beispielstunden/werkzeug.js fest <thema …|alle>            zufällig Erzeugtes (Mischungen, Aufgaben) festschreiben, damit jedes Laden dasselbe Blatt ergibt; als letzten Schritt
-   node tools/beispielstunden/werkzeug.js index                          daten/beispielstunden.json neu schreiben */
+   node tools/beispielstunden/werkzeug.js index                          daten/beispielstunden.json und daten/arbeitsblaetter.json neu schreiben
+   Blätter der Themenseiten (daten/arbeitsblaetter/<fach>/<id>.json, Regeln in plan/ARBEITSBLAETTER_THEMA_PLAN.md): pruefen und fest mit „ab:“ vor dem Thema,
+   z. B. pruefen ab:mathe/geld --bilder <Ordner>, alle zusammen mit pruefen ab:alle */
 const { chromium } = require("playwright"), fs = require("fs"), path = require("path");
 const WURZEL = path.resolve(__dirname, "../.."), DATEN = path.join(WURZEL, "daten/beispielstunden");
 const BASIS = process.env.BASIS || "http://localhost:8765/grundschule/index.html";
 const lies = f => JSON.parse(fs.readFileSync(f, "utf8"));
+const BLAETTER = path.join(WURZEL, "daten/arbeitsblaetter"), eigen = t => t.startsWith("ab:"), datei = t => eigen(t) ? path.join(BLAETTER, t.slice(3) + ".json") : path.join(DATEN, t + ".json");
+const alleBlaetter = () => fs.existsSync(BLAETTER) ? fs.readdirSync(BLAETTER).sort().flatMap(f => fs.readdirSync(path.join(BLAETTER, f)).filter(x => x.endsWith(".json")).sort().map(x => `ab:${f}/${x.slice(0, -5)}`)) : [];
 const themen = () => fs.existsSync(DATEN) ? fs.readdirSync(DATEN).sort().flatMap(f => fs.readdirSync(path.join(DATEN, f)).filter(x => x.endsWith(".json")).map(x => x.slice(0, -5)).sort().map(x => `${f}/${x}`)) : [];
 
 async function seite() {
@@ -37,17 +41,22 @@ async function teil(liste, bilder, fest, alles) {
   const { br, g, fehler } = await seite(); let schlecht = 0;
   for (const t of liste) {
     let b; fehler.length = 0;
-    try { b = lies(path.join(DATEN, t + ".json")); } catch (e) { console.log(`✗ ${t}\n   FEHLER ${e.message}`); schlecht++; continue; }
+    try { b = lies(datei(t)); } catch (e) { console.log(`✗ ${t}\n   FEHLER ${e.message}`); schlecht++; continue; }
+    let r;
+    if (eigen(t)) r = await g.evaluate(([t, b]) => BSP.pruefeBlaetter(t, b), [t.slice(3), b]).catch(e => ({ f: ["Absturz: " + e.message], w: [], svg: [] }));
+    else {
     /* Teilziele entstehen immer aus ihren vier Teilen (zieleMeta.teile) */
     const z = await g.evaluate(m => (m || []).map(x => x.teile ? ZielWerkstatt.satz({ form: "k", ...x.teile }) : ""), b.plan?.zieleMeta);
     if (z.length && z.every(Boolean) && JSON.stringify(z) !== JSON.stringify(b.plan.ziele)) { b.plan.ziele = z; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
     const andere = {}; for (const x of themen()) if (x !== t && x.replace(/-[2-9]$/, "") === b.thema) try { andere[x] = lies(path.join(DATEN, x + ".json")); } catch { }
-    const r = await g.evaluate(([t, b, a]) => BSP.pruefe(t, b, a), [t, b, andere]).catch(e => ({ f: ["Absturz: " + e.message], w: [], svg: [] }));
+    r = await g.evaluate(([t, b, a]) => BSP.pruefe(t, b, a), [t, b, andere]).catch(e => ({ f: ["Absturz: " + e.message], w: [], svg: [] }));
+    }
     r.f.push(...fehler.map(x => "Seite: " + x)); if (r.f.length) schlecht++;
     if (r.f.length || r.w.length || alles) console.log(`${r.f.length ? "✗" : "✓"} ${t}${r.f.map(x => "\n   FEHLER " + x).join("")}${r.w.map(x => "\n   Hinweis " + x).join("")}`);
-    if (fest && !r.f.length) { for (const x of b.blaetter) if (r.fest[x.id]) x.bs = r.fest[x.id]; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
+    if (fest && !r.f.length) { for (const x of b.blaetter) if (r.fest[x.id]) x.bs = r.fest[x.id]; fs.writeFileSync(datei(t), JSON.stringify(b, null, 1) + "\n"); }
     /* Karten und Texte: ein Satz, je Bild vier Druckseiten nebeneinander; Bilder früherer Läufe vorher weg */
-    if (bilder && fs.existsSync(bilder)) for (const x of fs.readdirSync(bilder)) if (x.startsWith(t.replace("/", "-") + "-") && !/^-[2-9]-/.test(x.slice(t.length)) && x.endsWith(".png")) fs.unlinkSync(path.join(bilder, x));
+    const vorn = t.replace(/[/:]/g, "-");
+    if (bilder && fs.existsSync(bilder)) for (const x of fs.readdirSync(bilder)) if (x.startsWith(vorn + "-") && (eigen(t) ? /^-k\d/.test(x.slice(vorn.length)) : !/^-[2-9]-/.test(x.slice(t.length))) && x.endsWith(".png")) fs.unlinkSync(path.join(bilder, x));
     if (bilder) for (const x of r.karten || []) {
       const f = path.join(bilder, `${t.replace("/", "-")}-karten-${x.name}.png`); fs.mkdirSync(bilder, { recursive: true });
       const k = await g.context().newPage(); await k.setViewportSize({ width: 800, height: 600 });
@@ -57,7 +66,7 @@ async function teil(liste, bilder, fest, alles) {
       await k.close();
     }
     if (bilder) for (const x of r.svg) {
-      const f = path.join(bilder, `${t.replace("/", "-")}-${x.name}.png`); fs.mkdirSync(bilder, { recursive: true });
+      const f = path.join(bilder, `${vorn}-${x.name}.png`); fs.mkdirSync(bilder, { recursive: true });
       await g.evaluate(async s => { const d = document.createElement("div"); d.id = "bspBild"; d.style.cssText = "position:fixed;left:0;top:0;width:660px;background:#fff;z-index:99999"; d.innerHTML = s; document.body.append(d); d.firstElementChild.style.cssText = "width:660px;height:auto;display:block;fill:revert;stroke:revert;stroke-width:revert;stroke-linecap:revert;stroke-linejoin:revert"; await Promise.all([...d.querySelectorAll("image, img")].map(b => { const u = b.getAttribute("href") || b.getAttribute("xlink:href") || b.src; if (!u) return; const q = new Image(); q.src = u; return q.decode().catch(() => { }); })); await new Promise(f => requestAnimationFrame(() => requestAnimationFrame(f))); }, x.svg);
       await (await g.$("#bspBild")).screenshot({ path: f }); await g.evaluate(() => document.getElementById("bspBild").remove()); console.log("   Bild " + f);
     }
@@ -68,13 +77,19 @@ async function teil(liste, bilder, fest, alles) {
 function index() {
   const l = themen().map(t => { const b = lies(path.join(DATEN, t + ".json")); return { id: t, thema: b.thema, titel: b.titel, kurz: b.kurz, klasse: String(b.klasse), dauer: b.dauer, phasen: b.plan.phasen.map(x => [x.phase, x.min]), blaetter: (b.blaetter || []).length }; });
   fs.writeFileSync(path.join(WURZEL, "daten/beispielstunden.json"), "[\n" + l.map(x => JSON.stringify(x)).join(",\n") + "\n]\n"); console.log(`${l.length} Beispielstunden im Verzeichnis`);
+  /* Verzeichnis aller fertigen Blätter je Thema: [Klasse, Name, Herkunft (Stunde oder „ab:thema“), Kennung, Sterne oder basis/erw, Kurztext] */
+  const v = {}, sterne = x => x.stufe || [...new Set((x.bs || []).map(y => +y.niveau || 0).filter(Boolean))].sort().join("");
+  for (const t of alleBlaetter()) { const b = lies(datei(t)); for (const x of b.blaetter) (v[b.thema] ||= []).push([String(x.klasse), x.name, t, x.id, sterne(x), x.kurz]); }
+  for (const t of themen()) { const b = lies(datei(t)); for (const x of b.blaetter || []) (v[b.thema] ||= []).push([String(b.klasse), x.name, t, x.id, sterne(x), b.titel]); }
+  for (const l of Object.values(v)) l.sort((a, b) => a[0] - b[0]);
+  fs.writeFileSync(path.join(WURZEL, "daten/arbeitsblaetter.json"), "{\n" + Object.keys(v).sort().map(k => JSON.stringify(k) + ":" + JSON.stringify(v[k])).join(",\n") + "\n}\n"); console.log(`${Object.values(v).flat().length} Arbeitsblätter zu ${Object.keys(v).length} Themen im Verzeichnis`);
 }
 
 (async () => {
   const [was, ...a] = process.argv.slice(2), i = a.indexOf("--bilder"), bilder = i >= 0 ? a.splice(i, 2)[1] : "";
   if (was === "mappen") await mappen(a[0], a.slice(1));
-  else if (was === "pruefen") await pruefen(a[0] === "alle" ? themen() : a, bilder);
-  else if (was === "fest") await pruefen(a[0] === "alle" ? themen() : a, "", true);
+  else if (was === "pruefen") await pruefen(a[0] === "alle" ? themen() : a[0] === "ab:alle" ? alleBlaetter() : a, bilder);
+  else if (was === "fest") await pruefen(a[0] === "alle" ? themen() : a[0] === "ab:alle" ? alleBlaetter() : a, "", true);
   else if (was === "index") index();
   else console.log("mappen | pruefen | fest | index");
 })().catch(e => { console.error(e); process.exit(1); });

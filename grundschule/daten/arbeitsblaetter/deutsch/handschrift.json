@@ -1,0 +1,328 @@
+{
+ "thema": "deutsch/handschrift",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "So beginnt das o",
+   "kurz": "Buchstaben mit dem o-Schwung nachspuren, Wörter schreiben und Buchstaben finden, die anders beginnen.",
+   "s": {
+    "titel": "So beginnt das o",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Fahre mit dem Finger nach. Dann mit dem Stift. Beginne beim Punkt.",
+     "loesung": "Alle beginnen oben.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgNjEiIHdpZHRoPSIxNzBtbSIgaGVpZ2h0PSI2MW1tIiBmb250LWZhbWlseT0iQW5kaWthLCBzYW5zLXNlcmlmIj48cGF0aCBkPSJNMCA0NiBIMTcwIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuNCIvPjxwYXRoIGQ9Ik0wIDI2IEgxNzAiIHN0cm9rZT0icmdiKDE3MCwxNzAsMTcwKSIgc3Ryb2tlLXdpZHRoPSIwLjQiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQgNDYpIj48cGF0aCBkPSJNMTQgLTE4IEM4IC0xOS41IDMuNSAtMTUgMy41IC05LjUgQzMuNSAtNC41IDcgLTIgMTEuNSAtMiBDMTYuNSAtMiAyMCAtNiAyMCAtMTAuNSBDMjAgLTE1IDE3LjUgLTE3LjUgMTQgLTE4IiBmaWxsPSJub25lIiBzdHJva2U9InJnYigxMTAsMTEwLDExMCkiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE0IC0xOCBDOCAtMTkuNSAzLjUgLTE1IDMuNSAtOS41IEMzLjUgLTQuNSA3IC0yIDExLjUgLTIgQzE2LjUgLTIgMjAgLTYgMjAgLTEwLjUgQzIwIC0xNSAxNy41IC0xNy41IDE0IC0xOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTIuNSAtMTguMyBDOS41IC0xOC42IDYuNSAtMTcgNC44IC0xNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik00LjggLTE0LjAgTDYuNjcgLTE1LjE2IEw0LjgzIC0xNi4yMCB6IiBmaWxsPSJibGFjayIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjE0LjAiIGN5PSItMTguMCIgcj0iMS41IiBmaWxsPSJibGFjayIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0NS41IDQ2KSI+PHBhdGggZD0iTTE4LjUgLTE2IEMxNSAtMTkuNSAzLjUgLTE4LjUgMy41IC04LjUgQzMuNSAtMy41IDYuNSAtMiA5IC0yIEMxNCAtMiAxOC41IC03IDE4LjUgLTE2IFYtNi41IEMxOC41IC0xLjUgMjIgLTEgMjUuNSAtNC41IiBmaWxsPSJub25lIiBzdHJva2U9InJnYigxMTAsMTEwLDExMCkiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE4LjUgLTE2IEMxNSAtMTkuNSAzLjUgLTE4LjUgMy41IC04LjUgQzMuNSAtMy41IDYuNSAtMiA5IC0yIEMxNCAtMiAxOC41IC03IDE4LjUgLTE2IFYtNi41IEMxOC41IC0xLjUgMjIgLTEgMjUuNSAtNC41IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNyAtMTcuMyBDMTQuNSAtMTguNyAxMSAtMTguNSA4IC0xNi4zIiBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTguMCAtMTYuMyBMMTAuMTggLTE2LjU5IEw4LjkzIC0xOC4yOSB6IiBmaWxsPSJibGFjayIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjE4LjUiIGN5PSItMTYuMCIgcj0iMS41IiBmaWxsPSJibGFjayIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5MS41IDQ2KSI+PHBhdGggZD0iTTE4LjUgLTE2IEMxNSAtMTkuNSAzLjUgLTE4LjUgMy41IC04LjUgQzMuNSAtMy41IDYuNSAtMiA5IC0yIEMxNCAtMiAxOC41IC03IDE4LjUgLTE2IFYtMzIgVi02LjUgQzE4LjUgLTEuNSAyMiAtMSAyNS41IC00LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiKDExMCwxMTAsMTEwKSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTguNSAtMTYgQzE1IC0xOS41IDMuNSAtMTguNSAzLjUgLTguNSBDMy41IC0zLjUgNi41IC0yIDkgLTIgQzE0IC0yIDE4LjUgLTcgMTguNSAtMTYgVi0zMiBWLTYuNSBDMTguNSAtMS41IDIyIC0xIDI1LjUgLTQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTcgLTE3LjMgQzE0LjUgLTE4LjcgMTEgLTE4LjUgOCAtMTYuMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik04LjAgLTE2LjMgTDEwLjE4IC0xNi41OSBMOC45MyAtMTguMjkgeiIgZmlsbD0iYmxhY2siIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMC40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIxOC41IiBjeT0iLTE2LjAiIHI9IjEuNSIgZmlsbD0iYmxhY2siLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTM3LjUgNDYpIj48cGF0aCBkPSJNMTguNSAtMTYgQzE1IC0xOS41IDMuNSAtMTguNSAzLjUgLTguNSBDMy41IC0zLjUgNi41IC0yIDkgLTIgQzE0IC0yIDE4LjUgLTcgMTguNSAtMTYgVjMgQzE4LjUgMTAuNSA5LjUgMTMgNCA4IiBmaWxsPSJub25lIiBzdHJva2U9InJnYigxMTAsMTEwLDExMCkiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE4LjUgLTE2IEMxNSAtMTkuNSAzLjUgLTE4LjUgMy41IC04LjUgQzMuNSAtMy41IDYuNSAtMiA5IC0yIEMxNCAtMiAxOC41IC03IDE4LjUgLTE2IFYzIEMxOC41IDEwLjUgOS41IDEzIDQgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTcgLTE3LjMgQzE0LjUgLTE4LjcgMTEgLTE4LjUgOCAtMTYuMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik04LjAgLTE2LjMgTDEwLjE4IC0xNi41OSBMOC45MyAtMTguMjkgeiIgZmlsbD0iYmxhY2siIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMC40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIxOC41IiBjeT0iLTE2LjAiIHI9IjEuNSIgZmlsbD0iYmxhY2siLz48L2c+PC9zdmc+",
+     "ratio": 0.359,
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Schreibe jedes Wort noch zweimal daneben.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "z": 3,
+     "lin": "1",
+     "modus": "vorgabe",
+     "text": "Oma\nda\nDose",
+     "typ": "linien"
+    },
+    {
+     "anw": "Zwei Buchstaben beginnen nicht wie das o. Kreise sie ein.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgMjYiIHdpZHRoPSIxNzBtbSIgaGVpZ2h0PSIyNm1tIiBmb250LWZhbWlseT0iQW5kaWthLCBzYW5zLXNlcmlmIj48dGV4dCB4PSIxMiIgeT0iMTciIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmE8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjE3IiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5kPC90ZXh0Pjx0ZXh0IHg9IjYwIiB5PSIxNyIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+bTwvdGV4dD48dGV4dCB4PSI4NCIgeT0iMTciIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmc8L3RleHQ+PHRleHQgeD0iMTA4IiB5PSIxNyIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+YzwvdGV4dD48cGF0aCBkPSJNMTMwLjggNy4yIFYxNC42IEMxMzAuOCAxNy40IDEzMy4yIDE3LjYgMTM1LjIgMTUuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iMTU2IiB5PSIxNyIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+bzwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.153,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgMjYiIHdpZHRoPSIxNzBtbSIgaGVpZ2h0PSIyNm1tIiBmb250LWZhbWlseT0iQW5kaWthLCBzYW5zLXNlcmlmIj48dGV4dCB4PSIxMiIgeT0iMTciIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmE8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjE3IiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5kPC90ZXh0Pjx0ZXh0IHg9IjYwIiB5PSIxNyIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+bTwvdGV4dD48Y2lyY2xlIGN4PSI2MCIgY3k9IjEzIiByPSIxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2IoMjIwLDQwLDQwKSIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iODQiIHk9IjE3IiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5nPC90ZXh0Pjx0ZXh0IHg9IjEwOCIgeT0iMTciIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmM8L3RleHQ+PHBhdGggZD0iTTEzMC44IDcuMiBWMTQuNiBDMTMwLjggMTcuNCAxMzMuMiAxNy42IDEzNS4yIDE1LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIxLjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjEzMiIgY3k9IjEzIiByPSIxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2IoMjIwLDQwLDQwKSIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMTU2IiB5PSIxNyIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+bzwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.153
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Oben, Mitte, unten: die Höhe der Buchstaben",
+   "kurz": "Buchstaben nach ihrer Höhe sortieren, passende Wörter finden und Fehler in geschriebenen Wörtern erkennen.",
+   "s": {
+    "titel": "Oben, Mitte, unten",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Wohin reicht der Buchstabe? Schreibe ihn in die Spalte: **a, g, h, m, p, l, o, q**",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "nach oben",
+       "nur Mitte",
+       "nach unten"
+      ],
+      [
+       "b\n[h]  [l]",
+       "[a]  [m]  [o]",
+       "[g]  [p]  [q]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe zwei Wörter. Im ersten geht ein Buchstabe nach unten. Im zweiten bleibt alles in der Mitte. Auch kein Punkt ist oben.",
+     "loesung": "Zum Beispiel: Igel, nur",
+     "niveau": 2,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "In jedem Wort hat ein Buchstabe die falsche Höhe. Kreise ihn ein. Welcher sieht so aus wie ein n? Schreibe die Wörter richtig.",
+     "loesung": "Ball: ein l zu klein. Igel: g zu hoch. Uhr: h sieht aus wie n.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgMzgiIHdpZHRoPSIxNzBtbSIgaGVpZ2h0PSIzOG1tIj48cGF0aCBkPSJNMCA0IEgxNzAgTTAgMTQgSDE3MCBNMCAzNCBIMTcwIiBzdHJva2U9InJnYigxNTAsMTUwLDE1MCkiIHN0cm9rZS13aWR0aD0iMC4zIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTAgMjQgSDE3MCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEuMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNOCAyNCBWNCBIMTMgQzE5IDQgMTkgMTMgMTMgMTMgSDggTTEzIDEzIEMyMC41IDEzIDIwLjUgMjQgMTMgMjQgSDgiLz48cGF0aCBkPSJNMzIgMTYgQzMwIDEzIDIzIDEzIDIzIDE5IEMyMyAyNSAzMCAyNSAzMiAyMSBNMzIgMTQgVjIxLjUgQzMyIDI0LjUgMzQgMjQuNSAzNS41IDIyLjUiLz48cGF0aCBkPSJNMzkgNCBWMjEuNSBDMzkgMjQuNSA0MSAyNC41IDQzIDIyLjUiLz48cGF0aCBkPSJNNDcgMTQgVjIxLjUgQzQ3IDI0LjUgNDkgMjQuNSA1MSAyMi41Ii8+PHBhdGggZD0iTTcwIDQgVjI0Ii8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAtOSkiIGQ9Ik04NiAxNiBDODQgMTMgNzcgMTMgNzcgMTkgQzc3IDI1IDg0IDI1IDg2IDIxIE04NiAxNCBWMjkgQzg2IDM0IDc5IDM0LjUgNzggMzEiLz48cGF0aCBkPSJNOTEgMTkgSDEwMCBDMTAwIDEyLjUgOTEgMTIuNSA5MSAxOSBDOTEgMjUgOTcgMjUuNSAxMDAgMjIuNSIvPjxwYXRoIGQ9Ik0xMDUgNCBWMjEuNSBDMTA1IDI0LjUgMTA3IDI0LjUgMTA5IDIyLjUiLz48cGF0aCBkPSJNMTMyIDQgVjE3IEMxMzIgMjYuMyAxNDUgMjYuMyAxNDUgMTcgVjQiLz48cGF0aCBkPSJNMTUwIDE0IFYyNCBNMTUwIDE4IEMxNTIgMTMgMTU4IDEzIDE1OCAxOCBWMjQiLz48cGF0aCBkPSJNMTY0IDE0IFYyNCBNMTY0IDE4IEMxNjUgMTQuNSAxNjggMTMuNSAxNzAgMTUiLz48L2c+PC9zdmc+",
+     "ratio": 0.224,
+     "breite": 80,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "z": 2,
+     "lin": "2",
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Wörter als Bild: Typogramme gestalten",
+   "kurz": "Wörter so schreiben, dass man ihre Bedeutung sieht, und prüfen, ob ein Typogramm lesbar bleibt.",
+   "s": {
+    "titel": "Wörter als Bild",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgNDgiIHdpZHRoPSIxNzBtbSIgaGVpZ2h0PSI0OG1tIiBmb250LWZhbWlseT0iQW5kaWthLCBzYW5zLXNlcmlmIj48dGV4dCB4PSI4IiB5PSI0MiIgZm9udC1zaXplPSIxNCI+VDwvdGV4dD48cGF0aCBkPSJNMjIuNiAyOS40IFYzNiBNMjIuNiAzMiBDMjMuNCAyOS45IDI1LjMgMjkgMjcuMiAyOS42IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMS4xIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIzNCIgeT0iMzAiIGZvbnQtc2l6ZT0iMTQiPmU8L3RleHQ+PHRleHQgeD0iNDciIHk9IjI0IiBmb250LXNpemU9IjE0Ij5wPC90ZXh0Pjx0ZXh0IHg9IjYwIiB5PSIxOCIgZm9udC1zaXplPSIxNCI+cDwvdGV4dD48dGV4dCB4PSI3MyIgeT0iMTIiIGZvbnQtc2l6ZT0iMTQiPmU8L3RleHQ+PHBhdGggZD0iTTYgNDQgSDE5IFYzOCBIMzIgVjMyIEg0NSBWMjYgSDU4IFYyMCBINzEgVjE0IEg4NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2IoMTIwLDEyMCwxMjApIiBzdHJva2Utd2lkdGg9IjAuOCIvPjx0ZXh0IHg9IjEwNSIgeT0iMjIiIGZvbnQtc2l6ZT0iMjIiPmcgciBvIMOfPC90ZXh0Pjx0ZXh0IHg9IjExOCIgeT0iNDAiIGZvbnQtc2l6ZT0iOCI+a2xlaW48L3RleHQ+PC9zdmc+",
+     "ratio": 0.282,
+     "breite": 55,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Ein **Typogramm** zeigt mit der Schrift, was ein Wort bedeutet. Gestalte die drei Wörter.",
+     "loesung": "Zum Beispiel: „hoch“ lang gezogen, „zittern“ in Zacken, „rund“ im Kreis.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 3,
+     "h": 25,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "hoch\nzittern\nrund",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Wähle selbst ein Wort. Gestalte daraus ein Typogramm.",
+     "loesung": "Zum Beispiel: „Schlange“ in Schlangenlinien.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 18,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Zwei Typogramme zu **Regen**: Welches ist besser, A oder B? Begründe.",
+     "loesung": "B: Es fällt wie Regen und ist gut zu lesen.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgNjAiIHdpZHRoPSIxNzBtbSIgaGVpZ2h0PSI2MG1tIiBmb250LWZhbWlseT0iQW5kaWthLCBzYW5zLXNlcmlmIj48dGV4dCB4PSI0IiB5PSI4IiBmb250LXNpemU9IjgiPkE8L3RleHQ+PHRleHQgeD0iOTAiIHk9IjgiIGZvbnQtc2l6ZT0iOCI+QjwvdGV4dD48cGF0aCBkPSJNODUgMiBWNTYiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMC40Ii8+PHRleHQgeD0iMTgiIHk9IjE2IiBmb250LXNpemU9IjExIj5nPC90ZXh0Pjx0ZXh0IHg9IjQ0IiB5PSIxMyIgZm9udC1zaXplPSIxMSI+bjwvdGV4dD48dGV4dCB4PSI2MiIgeT0iMzAiIGZvbnQtc2l6ZT0iMTEiPmU8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjQwIiBmb250LXNpemU9IjExIj5SPC90ZXh0Pjx0ZXh0IHg9IjU1IiB5PSI1MiIgZm9udC1zaXplPSIxMSI+ZTwvdGV4dD48dGV4dCB4PSIxMDAuMCIgeT0iMTMuMCIgZm9udC1zaXplPSI5Ij5SPC90ZXh0Pjx0ZXh0IHg9IjEwMS41IiB5PSIyMi4wIiBmb250LXNpemU9IjkiPmU8L3RleHQ+PHRleHQgeD0iMTAzLjAiIHk9IjMxLjAiIGZvbnQtc2l6ZT0iOSI+ZzwvdGV4dD48dGV4dCB4PSIxMDQuNSIgeT0iNDAuMCIgZm9udC1zaXplPSI5Ij5lPC90ZXh0Pjx0ZXh0IHg9IjEwNi4wIiB5PSI0OS4wIiBmb250LXNpemU9IjkiPm48L3RleHQ+PHRleHQgeD0iMTI4LjAiIHk9IjE0LjUiIGZvbnQtc2l6ZT0iOSI+UjwvdGV4dD48dGV4dCB4PSIxMjkuNSIgeT0iMjMuNSIgZm9udC1zaXplPSI5Ij5lPC90ZXh0Pjx0ZXh0IHg9IjEzMS4wIiB5PSIzMi41IiBmb250LXNpemU9IjkiPmc8L3RleHQ+PHRleHQgeD0iMTMyLjUiIHk9IjQxLjUiIGZvbnQtc2l6ZT0iOSI+ZTwvdGV4dD48dGV4dCB4PSIxMzQuMCIgeT0iNTAuNSIgZm9udC1zaXplPSI5Ij5uPC90ZXh0Pjx0ZXh0IHg9IjE1My4wIiB5PSIxNi4wIiBmb250LXNpemU9IjkiPlI8L3RleHQ+PHRleHQgeD0iMTU0LjUiIHk9IjI1LjAiIGZvbnQtc2l6ZT0iOSI+ZTwvdGV4dD48dGV4dCB4PSIxNTYuMCIgeT0iMzQuMCIgZm9udC1zaXplPSI5Ij5nPC90ZXh0Pjx0ZXh0IHg9IjE1Ny41IiB5PSI0My4wIiBmb250LXNpemU9IjkiPmU8L3RleHQ+PHRleHQgeD0iMTU5LjAiIHk9IjUyLjAiIGZvbnQtc2l6ZT0iOSI+bjwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.353,
+     "breite": 52,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "z": 2,
+     "lin": "3",
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Schnell und trotzdem lesbar",
+   "kurz": "Eine Minute lang schreiben, lesbare Wörter zählen und Tempo und Lesbarkeit gegeneinander abwägen.",
+   "s": {
+    "titel": "Schnell und lesbar",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Du brauchst: eine Uhr und ein Partnerkind",
+     "text": "**Unser Satz:** Der flinke Fuchs springt über den kleinen Bach.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe den Satz eine Minute lang immer wieder. Schreibe zügig, aber lesbar.",
+     "loesung": "Der flinke Fuchs springt über den kleinen Bach.",
+     "niveau": 1,
+     "z": 6,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Dein Partnerkind streicht Wörter durch, die es nicht lesen kann. Zähle dann.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wörter geschrieben",
+       "durchgestrichen",
+       "gut lesbar"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Was nimmst du dir vor? Probiere es gleich aus: Schreibe den Satz noch einmal.",
+     "loesung": "Zum Beispiel: Ich lasse mehr Abstand zwischen den Wörtern.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ben schreibt 16 Wörter, 6 davon kann man nicht lesen. Mia schreibt 12 Wörter, nur 1 kann man nicht lesen. Wem ist das Schreiben besser gelungen? Rechne und gib Ben einen Tipp.",
+     "loesung": "Mia: 11 lesbare Wörter, Ben nur 10. Tipp: Ben, schreibe etwas ruhiger. Dann kann man mehr lesen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

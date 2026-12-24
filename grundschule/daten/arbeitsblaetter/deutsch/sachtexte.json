@@ -1,0 +1,275 @@
+{
+ "thema": "deutsch/sachtexte",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Wo steht das? Nachschlagen im Inhaltsverzeichnis",
+   "kurz": "Seiten im Inhaltsverzeichnis finden, zur Frage das Kapitel wählen und auf das Ende eines Kapitels schließen.",
+   "s": {
+    "titel": "Wo steht das im Buch?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Mein Tierbuch: Inhalt",
+       "Seite"
+      ],
+      [
+       "Der Hund",
+       "4"
+      ],
+      [
+       "Die Katze",
+       "10"
+      ],
+      [
+       "Das Meerschweinchen",
+       "16"
+      ],
+      [
+       "Der Igel",
+       "22"
+      ],
+      [
+       "Die Biene",
+       "28"
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "zh": 6,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "90, 30",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": ""
+    },
+    {
+     "zellen": [
+      [
+       "Kapitel",
+       "Der Hund",
+       "Das Meerschweinchen"
+      ],
+      [
+       "Seite",
+       "[4]",
+       "[16]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Auf welcher Seite fängt das Kapitel an? Trage ein.",
+     "niveau": 1
+    },
+    {
+     "zellen": [
+      [
+       "Das will ich wissen",
+       "Kapitel",
+       "Seite"
+      ],
+      [
+       "Welches Tier macht Honig?",
+       "[Die Biene]",
+       "[28]"
+      ],
+      [
+       "Welches Tier hat Stacheln?",
+       "[Der Igel]",
+       "[22]"
+      ],
+      [
+       "Welches Tier miaut?",
+       "[Die Katze]",
+       "[10]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "82, 0, 22",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Wo liest du nach? Schreibe Kapitel und Seite auf.",
+     "niveau": 2
+    },
+    {
+     "anw": "Lea liest das ganze Katzen-Kapitel. Auf welcher Seite hört sie auf? Woher weißt du das?",
+     "loesung": "Auf Seite 15.\nAuf Seite 16 beginnt das neue Kapitel.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Überschriften für Abschnitte finden",
+   "kurz": "Abschnitte eines Sachtexts betiteln, Schlüsselwörter unterstreichen und eine Regel für gute Überschriften finden.",
+   "s": {
+    "titel": "Der Regenwurm",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Welche Überschrift passt zu Abschnitt 1? Schreibe sie auf die Linie.\n**Der Winterschlaf, Der Körper, Die Feinde**",
+     "loesung": "Der Körper",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe zu Abschnitt 2 und 3 eine eigene Überschrift. Unterstreiche dort je zwei Wörter, die dir geholfen haben.",
+     "loesung": "2: Die Nahrung (fressen, Laub). 3: Der Nutzen (lockert, fruchtbar).",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "**1** Überschrift: ______________________________\nDer Regenwurm hat keine Augen und keine Beine. Sein Körper besteht aus vielen Ringen. Mit der Haut spürt er Licht und Feuchtigkeit.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "**2** Überschrift: ______________________________\nRegenwürmer fressen abgestorbene Pflanzenteile wie Laub. Sie ziehen die Blätter in ihre Gänge. Auch Erde nehmen sie auf.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "**3** Überschrift: ______________________________\nDurch die Gänge kommen Luft und Wasser in den Boden. Der Regenwurm lockert die Erde. Seine Ausscheidungen machen den Boden fruchtbar.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Ali schreibt über jeden Abschnitt „Der Regenwurm“. Warum hilft das beim Suchen nicht? Schreibe eine Regel für gute Überschriften.",
+     "loesung": "Alle heißen gleich. Man weiß nicht, wo was steht.\nEine gute Überschrift sagt kurz, worum es in genau diesem Abschnitt geht.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Stimmt das? Aussagen am Text und Diagramm prüfen",
+   "kurz": "Werte im Säulendiagramm ablesen, Aussagen prüfen und erkennen, was die Daten nicht zeigen.",
+   "s": {
+    "titel": "Stimmt das wirklich?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Die Klasse 4b hat 24 Kinder. An einem sonnigen Dienstag im Juni fragte Frau Roth jedes Kind: „Wie bist du heute zur Schule gekommen?“ Daraus entstand dieses Säulendiagramm.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMzE0IiB3aWR0aD0iMTMyMCIgaGVpZ2h0PSI2MjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTgwIDI3MEg2NDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NjYyIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48dGV4dCB4PSI2OCIgeT0iMjc4IiBmb250LXNpemU9IjI2IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj4wPC90ZXh0PjxwYXRoIGQ9Ik04MCAyNDhINjQwIiBmaWxsPSJub25lIiBzdHJva2U9IiNjY2MiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHBhdGggZD0iTTgwIDIyNkg2NDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NjYyIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48dGV4dCB4PSI2OCIgeT0iMjM0IiBmb250LXNpemU9IjI2IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj4yPC90ZXh0PjxwYXRoIGQ9Ik04MCAyMDRINjQwIiBmaWxsPSJub25lIiBzdHJva2U9IiNjY2MiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHBhdGggZD0iTTgwIDE4Mkg2NDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NjYyIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48dGV4dCB4PSI2OCIgeT0iMTkwIiBmb250LXNpemU9IjI2IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj40PC90ZXh0PjxwYXRoIGQ9Ik04MCAxNjBINjQwIiBmaWxsPSJub25lIiBzdHJva2U9IiNjY2MiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHBhdGggZD0iTTgwIDEzOEg2NDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NjYyIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48dGV4dCB4PSI2OCIgeT0iMTQ2IiBmb250LXNpemU9IjI2IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj42PC90ZXh0PjxwYXRoIGQ9Ik04MCAxMTZINjQwIiBmaWxsPSJub25lIiBzdHJva2U9IiNjY2MiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHBhdGggZD0iTTgwIDk0SDY0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjY2NjIiBzdHJva2Utd2lkdGg9IjEuNCIvPjx0ZXh0IHg9IjY4IiB5PSIxMDIiIGZvbnQtc2l6ZT0iMjYiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjg8L3RleHQ+PHBhdGggZD0iTTgwIDcySDY0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjY2NjIiBzdHJva2Utd2lkdGg9IjEuNCIvPjxwYXRoIGQ9Ik04MCA1MEg2NDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NjYyIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48dGV4dCB4PSI2OCIgeT0iNTgiIGZvbnQtc2l6ZT0iMjYiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjEwPC90ZXh0PjxwYXRoIGQ9Ik04MCAzNFYyNzBINjQwIiBmaWxsPSJub25lIiAvPjx0ZXh0IHg9IjE2IiB5PSIyNCIgZm9udC1zaXplPSIyOCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCI+S2luZGVyPC90ZXh0PjxyZWN0IHg9IjEyMCIgeT0iNzIiIHdpZHRoPSI3MCIgaGVpZ2h0PSIxOTgiIHJ4PSIwIiBmaWxsPSIjYmJiIiAvPjx0ZXh0IHg9IjE1NSIgeT0iMzA2IiBmb250LXNpemU9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj56dSBGdcOfPC90ZXh0PjxyZWN0IHg9IjI2MCIgeT0iMTE2IiB3aWR0aD0iNzAiIGhlaWdodD0iMTU0IiByeD0iMCIgZmlsbD0iI2JiYiIgLz48dGV4dCB4PSIyOTUiIHk9IjMwNiIgZm9udC1zaXplPSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+RmFocnJhZDwvdGV4dD48cmVjdCB4PSI0MDAiIHk9IjE2MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjExMCIgcng9IjAiIGZpbGw9IiNiYmIiIC8+PHRleHQgeD0iNDM1IiB5PSIzMDYiIGZvbnQtc2l6ZT0iMjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPkJ1czwvdGV4dD48cmVjdCB4PSI1NDAiIHk9IjIwNCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjY2IiByeD0iMCIgZmlsbD0iI2JiYiIgLz48dGV4dCB4PSI1NzUiIHk9IjMwNiIgZm9udC1zaXplPSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+QXV0bzwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.4758,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 112,
+     "loesung": "",
+     "typ": "bild",
+     "anw": ""
+    },
+    {
+     "zellen": [
+      [
+       "Weg",
+       "zu Fuß",
+       "Fahrrad",
+       "Bus",
+       "Auto"
+      ],
+      [
+       "Kinder",
+       "[9]",
+       "[7]",
+       "[5]",
+       "[3]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Lies das Diagramm ab. Trage die Anzahl ein.",
+     "niveau": 1
+    },
+    {
+     "anw": "Stimmt das? Prüfe mit Text und Diagramm.",
+     "text": "A: Mehr als die Hälfte kam zu Fuß oder mit dem Rad.\n+ stimmt\n- stimmt nicht\n- weiß man nicht\nB: Mit dem Rad kamen doppelt so viele wie mit dem Auto.\n- stimmt\n+ stimmt nicht\n- weiß man nicht\nC: Die Buskinder wohnen am weitesten weg.\n- stimmt\n- stimmt nicht\n+ weiß man nicht",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "niveau": 2,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Jonas schreibt in die Schülerzeitung: „An unserer Schule kommen die meisten Kinder zu Fuß.“ Warum darf er das nicht schreiben? Schreibe einen richtigen Satz.",
+     "loesung": "Gefragt wurde nur die Klasse 4b und nur an einem Tag.\nRichtig: In der Klasse 4b kamen am Dienstag die meisten Kinder zu Fuß.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

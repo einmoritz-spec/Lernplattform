@@ -1,0 +1,91 @@
+{
+ "thema": "sachunterricht/feuer",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Der Notruf: Was sage ich der 112?",
+   "kurz": "Die fünf W an einem Anruf erkennen, selbst einen Notruf formulieren und begründen, warum jede Angabe zählt.",
+   "s": {
+    "titel": "Der Notruf 112",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Notruf 112: die fünf W",
+     "text": "**Wer** meldet? **Wo?** **Was** ist passiert? **Wie viele** sind verletzt? **Warten** auf Rückfragen!\nBringe dich immer **zuerst in Sicherheit**.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "text": "Lea ist vor dem Haus und ruft an: „Hier ist Lea Braun. In der Lindenstraße 4 in Neudorf brennt die Küche im ersten Stock. Mein Opa hat sich die Hand verbrannt.“",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Lies, was Lea sagt. Trage ihre Antworten ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wer?",
+       "Lea Braun"
+      ],
+      [
+       "Wo?",
+       "[Lindenstraße 4, Neudorf, 1. Stock]"
+      ],
+      [
+       "Was?",
+       "[Die Küche brennt.]"
+      ],
+      [
+       "Wie viele verletzt?",
+       "[1 Person, der Opa]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "48, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true,
+     "lin": "3"
+    },
+    {
+     "anw": "Du bist zu Hause in Neudorf, Gartenstraße 7. Du siehst: Hinter eurem Haus brennt der Schuppen. Niemand ist verletzt. Schreibe, was du der 112 sagst.",
+     "loesung": "Zum Beispiel: Hier ist Mia Koch. In Neudorf, Gartenstraße 7, brennt hinter dem Haus der Schuppen. Niemand ist verletzt. (Dann warten.)",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Tim ruft an: „Es brennt! Kommt schnell!“ Dann legt er auf. Welches Problem hat die Leitstelle jetzt? Nenne zwei Angaben, die fehlen, und erkläre, wozu sie nötig sind.",
+     "loesung": "Zum Beispiel: Ohne Ort weiß die Feuerwehr nicht, wohin. Ohne Zahl der Verletzten fehlt vielleicht der Rettungswagen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

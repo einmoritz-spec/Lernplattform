@@ -1,0 +1,242 @@
+{
+ "thema": "deutsch/bilderbuch",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Mia und das Eis: Was passiert dazwischen?",
+   "kurz": "Eine Bildfolge ohne Worte ordnen, Gefühle in die Gesichter malen und das fehlende Bild selbst zeichnen.",
+   "s": {
+    "titel": "Mia und das Eis",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Was passiert zuerst? Schreibe **1, 2, 3** in die Kästchen.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wie fühlt sich Mia? Male ihr in jedem Bild einen **Mund**.",
+     "loesung": "In Bild 3 darf Mia auch lachen.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NDAgMjY0IiB3aWR0aD0iNzQwIiBoZWlnaHQ9IjI2NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI1IiB5PSI1IiB3aWR0aD0iMjMwIiBoZWlnaHQ9IjE5NiIgcng9IjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1IDgpIj48Y2lyY2xlIGN4PSI1MiIgY3k9IjYyIiByPSIzMCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0yMiA1NiBxNCAtMzQgMzAgLTM0IHEyOCAwIDMwIDM0IHEtMTQgLTIwIC0zMCAtMTggcS0xOCAwIC0zMCAxOHoiIGZpbGw9IiM4ODgiLz48Y2lyY2xlIGN4PSIyMSIgY3k9IjcyIiByPSI4IiBmaWxsPSIjODg4Ii8+PGNpcmNsZSBjeD0iODMiIGN5PSI3MiIgcj0iOCIgZmlsbD0iIzg4OCIvPjxjaXJjbGUgY3g9IjQxIiBjeT0iNTgiIHI9IjMuNSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjYzIiBjeT0iNTgiIHI9IjMuNSIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik01MiA5MiBsLTI0IDY2IGg0OHoiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNNDIgMTU4IHYyNiBNNjIgMTU4IHYyNiIvPjxwYXRoIGQ9Ik02MiAxMTAgTDg0IDEzMiBNNDQgMTEwIEwyNCAxMzIiLz48cGF0aCBkPSJNODYgMTg0IHE2IC0xNiAxOCAtMTAgcTggLTE2IDIyIC0zIHExOCAtNCAxNiAxM3oiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNMTE4IDE3MiBsMjIgLTE0IDQgMjB6IiBmaWxsPSIjYmJiIi8+PGVsbGlwc2UgY3g9IjE4NCIgY3k9IjE1MiIgcng9IjI1IiByeT0iMTUiIGZpbGw9IiNhYWEiLz48cGF0aCBkPSJNMTY2IDE2MyB2MTggTTE3OCAxNjYgdjE1IE0xOTMgMTY2IHYxNSBNMjAzIDE2MiB2MTkgTTIwOCAxNDYgcTE0IC02IDEyIC0yMCIvPjxjaXJjbGUgY3g9IjE1NCIgY3k9IjE2NiIgcj0iMTQiIGZpbGw9IiNhYWEiLz48ZWxsaXBzZSBjeD0iMTYzIiBjeT0iMTYwIiByeD0iNiIgcnk9IjEyIiBmaWxsPSIjNjY2Ii8+PGNpcmNsZSBjeD0iMTQ5IiBjeT0iMTYzIiByPSIyLjUiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIxNDEiIGN5PSIxNzEiIHI9IjMuNSIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0xNDQgMTc2IHEtNiA2IC0xMiAzIiBzdHJva2Utd2lkdGg9IjYiLz48L2c+PHJlY3QgeD0iOTUiIHk9IjIwOCIgd2lkdGg9IjUwIiBoZWlnaHQ9IjUwIiByeD0iNiIvPjxyZWN0IHg9IjI1NSIgeT0iNSIgd2lkdGg9IjIzMCIgaGVpZ2h0PSIxOTYiIHJ4PSI4Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjU1IDgpIj48Y2lyY2xlIGN4PSI3MCIgY3k9IjYyIiByPSIzMCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik00MCA1NiBxNCAtMzQgMzAgLTM0IHEyOCAwIDMwIDM0IHEtMTQgLTIwIC0zMCAtMTggcS0xOCAwIC0zMCAxOHoiIGZpbGw9IiM4ODgiLz48Y2lyY2xlIGN4PSIzOSIgY3k9IjcyIiByPSI4IiBmaWxsPSIjODg4Ii8+PGNpcmNsZSBjeD0iMTAxIiBjeT0iNzIiIHI9IjgiIGZpbGw9IiM4ODgiLz48Y2lyY2xlIGN4PSI1OSIgY3k9IjU4IiByPSIzLjUiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI4MSIgY3k9IjU4IiByPSIzLjUiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNNzAgOTIgbC0yNCA2NiBoNDh6IiBmaWxsPSIjZGRkIi8+PHBhdGggZD0iTTYwIDE1OCB2MjYgTTgwIDE1OCB2MjYiLz48cGF0aCBkPSJNODAgMTEwIEwxMTIgMTEyIi8+PHBhdGggZD0iTTEwNSAxMDQgbDExIDMwIDExIC0zMHoiIGZpbGw9IiNiYmIiLz48Y2lyY2xlIGN4PSIxMTYiIGN5PSI5NSIgcj0iMTQiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxMTYiIGN5PSI3NSIgcj0iMTEiIGZpbGw9IiNkZGQiLz48ZWxsaXBzZSBjeD0iMTg4IiBjeT0iMTUwIiByeD0iMjUiIHJ5PSIxNSIgZmlsbD0iI2FhYSIvPjxwYXRoIGQ9Ik0xNzAgMTYxIHYxOCBNMTgyIDE2NCB2MTUgTTE5NyAxNjQgdjE1IE0yMDcgMTYwIHYxOSBNMjEyIDE0NCBxMTQgLTYgMTIgLTIwIi8+PGNpcmNsZSBjeD0iMTYzIiBjeT0iMTMyIiByPSIxNCIgZmlsbD0iI2FhYSIvPjxlbGxpcHNlIGN4PSIxNzIiIGN5PSIxMjYiIHJ4PSI2IiByeT0iMTIiIGZpbGw9IiM2NjYiLz48Y2lyY2xlIGN4PSIxNTgiIGN5PSIxMjkiIHI9IjIuNSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjE1MCIgY3k9IjEzNyIgcj0iMy41IiBmaWxsPSIjMjIyIi8+PC9nPjxyZWN0IHg9IjM0NSIgeT0iMjA4IiB3aWR0aD0iNTAiIGhlaWdodD0iNTAiIHJ4PSI2Ii8+PHJlY3QgeD0iNTA1IiB5PSI1IiB3aWR0aD0iMjMwIiBoZWlnaHQ9IjE5NiIgcng9IjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MDUgOCkiPjxjaXJjbGUgY3g9IjYyIiBjeT0iNjIiIHI9IjMwIiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTMyIDU2IHE0IC0zNCAzMCAtMzQgcTI4IDAgMzAgMzQgcS0xNCAtMjAgLTMwIC0xOCBxLTE4IDAgLTMwIDE4eiIgZmlsbD0iIzg4OCIvPjxjaXJjbGUgY3g9IjMxIiBjeT0iNzIiIHI9IjgiIGZpbGw9IiM4ODgiLz48Y2lyY2xlIGN4PSI5MyIgY3k9IjcyIiByPSI4IiBmaWxsPSIjODg4Ii8+PGNpcmNsZSBjeD0iNTEiIGN5PSI1OCIgcj0iMy41IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNzMiIGN5PSI1OCIgcj0iMy41IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTYyIDkyIGwtMjQgNjYgaDQ4eiIgZmlsbD0iI2RkZCIvPjxwYXRoIGQ9Ik01MiAxNTggdjI2IE03MiAxNTggdjI2Ii8+PHBhdGggZD0iTTcyIDExMCBMMTA0IDEyNCIvPjxwYXRoIGQ9Ik05NCAxODQgcTYgLTE2IDE4IC0xMCBxOCAtMTYgMjIgLTMgcTE4IC00IDE2IDEzeiIgZmlsbD0iI2RkZCIvPjxwYXRoIGQ9Ik0xMjYgMTcyIGwyMiAtMTQgNCAyMHoiIGZpbGw9IiNiYmIiLz48ZWxsaXBzZSBjeD0iMTkyIiBjeT0iMTU0IiByeD0iMjUiIHJ5PSIxNSIgZmlsbD0iI2FhYSIvPjxwYXRoIGQ9Ik0xNzQgMTY1IHYxOCBNMTg2IDE2OCB2MTUgTTIwMSAxNjggdjE1IE0yMTEgMTY0IHYxOSBNMjE2IDE0OCBxMTQgLTYgMTIgLTIwIi8+PGNpcmNsZSBjeD0iMTY3IiBjeT0iMTM2IiByPSIxNCIgZmlsbD0iI2FhYSIvPjxlbGxpcHNlIGN4PSIxNzYiIGN5PSIxMzAiIHJ4PSI2IiByeT0iMTIiIGZpbGw9IiM2NjYiLz48Y2lyY2xlIGN4PSIxNjIiIGN5PSIxMzMiIHI9IjIuNSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjE1NCIgY3k9IjE0MSIgcj0iMy41IiBmaWxsPSIjMjIyIi8+PC9nPjxyZWN0IHg9IjU5NSIgeT0iMjA4IiB3aWR0aD0iNTAiIGhlaWdodD0iNTAiIHJ4PSI2Ii8+PC9zdmc+",
+     "ratio": 0.3568,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NDAgMjY0IiB3aWR0aD0iNzQwIiBoZWlnaHQ9IjI2NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI1IiB5PSI1IiB3aWR0aD0iMjMwIiBoZWlnaHQ9IjE5NiIgcng9IjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1IDgpIj48Y2lyY2xlIGN4PSI1MiIgY3k9IjYyIiByPSIzMCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0yMiA1NiBxNCAtMzQgMzAgLTM0IHEyOCAwIDMwIDM0IHEtMTQgLTIwIC0zMCAtMTggcS0xOCAwIC0zMCAxOHoiIGZpbGw9IiM4ODgiLz48Y2lyY2xlIGN4PSIyMSIgY3k9IjcyIiByPSI4IiBmaWxsPSIjODg4Ii8+PGNpcmNsZSBjeD0iODMiIGN5PSI3MiIgcj0iOCIgZmlsbD0iIzg4OCIvPjxjaXJjbGUgY3g9IjQxIiBjeT0iNTgiIHI9IjMuNSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjYzIiBjeT0iNTgiIHI9IjMuNSIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik01MiA5MiBsLTI0IDY2IGg0OHoiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNNDIgMTU4IHYyNiBNNjIgMTU4IHYyNiIvPjxwYXRoIGQ9Ik00MCA4MCBxMTIgLTExIDI0IDAiLz48cGF0aCBkPSJNNjIgMTEwIEw4NCAxMzIgTTQ0IDExMCBMMjQgMTMyIi8+PHBhdGggZD0iTTg2IDE4NCBxNiAtMTYgMTggLTEwIHE4IC0xNiAyMiAtMyBxMTggLTQgMTYgMTN6IiBmaWxsPSIjZGRkIi8+PHBhdGggZD0iTTExOCAxNzIgbDIyIC0xNCA0IDIweiIgZmlsbD0iI2JiYiIvPjxlbGxpcHNlIGN4PSIxODQiIGN5PSIxNTIiIHJ4PSIyNSIgcnk9IjE1IiBmaWxsPSIjYWFhIi8+PHBhdGggZD0iTTE2NiAxNjMgdjE4IE0xNzggMTY2IHYxNSBNMTkzIDE2NiB2MTUgTTIwMyAxNjIgdjE5IE0yMDggMTQ2IHExNCAtNiAxMiAtMjAiLz48Y2lyY2xlIGN4PSIxNTQiIGN5PSIxNjYiIHI9IjE0IiBmaWxsPSIjYWFhIi8+PGVsbGlwc2UgY3g9IjE2MyIgY3k9IjE2MCIgcng9IjYiIHJ5PSIxMiIgZmlsbD0iIzY2NiIvPjxjaXJjbGUgY3g9IjE0OSIgY3k9IjE2MyIgcj0iMi41IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMTQxIiBjeT0iMTcxIiByPSIzLjUiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNMTQ0IDE3NiBxLTYgNiAtMTIgMyIgc3Ryb2tlLXdpZHRoPSI2Ii8+PC9nPjxyZWN0IHg9Ijk1IiB5PSIyMDgiIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgcng9IjYiLz48dGV4dCB4PSIxMjAiIHk9IjI0NSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPjM8L3RleHQ+PHJlY3QgeD0iMjU1IiB5PSI1IiB3aWR0aD0iMjMwIiBoZWlnaHQ9IjE5NiIgcng9IjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTUgOCkiPjxjaXJjbGUgY3g9IjcwIiBjeT0iNjIiIHI9IjMwIiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTQwIDU2IHE0IC0zNCAzMCAtMzQgcTI4IDAgMzAgMzQgcS0xNCAtMjAgLTMwIC0xOCBxLTE4IDAgLTMwIDE4eiIgZmlsbD0iIzg4OCIvPjxjaXJjbGUgY3g9IjM5IiBjeT0iNzIiIHI9IjgiIGZpbGw9IiM4ODgiLz48Y2lyY2xlIGN4PSIxMDEiIGN5PSI3MiIgcj0iOCIgZmlsbD0iIzg4OCIvPjxjaXJjbGUgY3g9IjU5IiBjeT0iNTgiIHI9IjMuNSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjgxIiBjeT0iNTgiIHI9IjMuNSIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik03MCA5MiBsLTI0IDY2IGg0OHoiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNNjAgMTU4IHYyNiBNODAgMTU4IHYyNiIvPjxwYXRoIGQ9Ik01OCA3NCBxMTIgMTIgMjQgMCIvPjxwYXRoIGQ9Ik04MCAxMTAgTDExMiAxMTIiLz48cGF0aCBkPSJNMTA1IDEwNCBsMTEgMzAgMTEgLTMweiIgZmlsbD0iI2JiYiIvPjxjaXJjbGUgY3g9IjExNiIgY3k9Ijk1IiByPSIxNCIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjExNiIgY3k9Ijc1IiByPSIxMSIgZmlsbD0iI2RkZCIvPjxlbGxpcHNlIGN4PSIxODgiIGN5PSIxNTAiIHJ4PSIyNSIgcnk9IjE1IiBmaWxsPSIjYWFhIi8+PHBhdGggZD0iTTE3MCAxNjEgdjE4IE0xODIgMTY0IHYxNSBNMTk3IDE2NCB2MTUgTTIwNyAxNjAgdjE5IE0yMTIgMTQ0IHExNCAtNiAxMiAtMjAiLz48Y2lyY2xlIGN4PSIxNjMiIGN5PSIxMzIiIHI9IjE0IiBmaWxsPSIjYWFhIi8+PGVsbGlwc2UgY3g9IjE3MiIgY3k9IjEyNiIgcng9IjYiIHJ5PSIxMiIgZmlsbD0iIzY2NiIvPjxjaXJjbGUgY3g9IjE1OCIgY3k9IjEyOSIgcj0iMi41IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMTUwIiBjeT0iMTM3IiByPSIzLjUiIGZpbGw9IiMyMjIiLz48L2c+PHJlY3QgeD0iMzQ1IiB5PSIyMDgiIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgcng9IjYiLz48dGV4dCB4PSIzNzAiIHk9IjI0NSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjM0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBzdHJva2U9Im5vbmUiPjE8L3RleHQ+PHJlY3QgeD0iNTA1IiB5PSI1IiB3aWR0aD0iMjMwIiBoZWlnaHQ9IjE5NiIgcng9IjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MDUgOCkiPjxjaXJjbGUgY3g9IjYyIiBjeT0iNjIiIHI9IjMwIiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTMyIDU2IHE0IC0zNCAzMCAtMzQgcTI4IDAgMzAgMzQgcS0xNCAtMjAgLTMwIC0xOCBxLTE4IDAgLTMwIDE4eiIgZmlsbD0iIzg4OCIvPjxjaXJjbGUgY3g9IjMxIiBjeT0iNzIiIHI9IjgiIGZpbGw9IiM4ODgiLz48Y2lyY2xlIGN4PSI5MyIgY3k9IjcyIiByPSI4IiBmaWxsPSIjODg4Ii8+PGNpcmNsZSBjeD0iNTEiIGN5PSI1OCIgcj0iMy41IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNzMiIGN5PSI1OCIgcj0iMy41IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTYyIDkyIGwtMjQgNjYgaDQ4eiIgZmlsbD0iI2RkZCIvPjxwYXRoIGQ9Ik01MiAxNTggdjI2IE03MiAxNTggdjI2Ii8+PHBhdGggZD0iTTUwIDgwIHExMiAtMTEgMjQgMCIvPjxwYXRoIGQ9Ik03MiAxMTAgTDEwNCAxMjQiLz48cGF0aCBkPSJNOTQgMTg0IHE2IC0xNiAxOCAtMTAgcTggLTE2IDIyIC0zIHExOCAtNCAxNiAxM3oiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNMTI2IDE3MiBsMjIgLTE0IDQgMjB6IiBmaWxsPSIjYmJiIi8+PGVsbGlwc2UgY3g9IjE5MiIgY3k9IjE1NCIgcng9IjI1IiByeT0iMTUiIGZpbGw9IiNhYWEiLz48cGF0aCBkPSJNMTc0IDE2NSB2MTggTTE4NiAxNjggdjE1IE0yMDEgMTY4IHYxNSBNMjExIDE2NCB2MTkgTTIxNiAxNDggcTE0IC02IDEyIC0yMCIvPjxjaXJjbGUgY3g9IjE2NyIgY3k9IjEzNiIgcj0iMTQiIGZpbGw9IiNhYWEiLz48ZWxsaXBzZSBjeD0iMTc2IiBjeT0iMTMwIiByeD0iNiIgcnk9IjEyIiBmaWxsPSIjNjY2Ii8+PGNpcmNsZSBjeD0iMTYyIiBjeT0iMTMzIiByPSIyLjUiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIxNTQiIGN5PSIxNDEiIHI9IjMuNSIgZmlsbD0iIzIyMiIvPjwvZz48cmVjdCB4PSI1OTUiIHk9IjIwOCIgd2lkdGg9IjUwIiBoZWlnaHQ9IjUwIiByeD0iNiIvPjx0ZXh0IHg9IjYyMCIgeT0iMjQ1IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMzQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+MjwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.3568
+      }
+     ]
+    },
+    {
+     "anw": "Zwischen Bild 1 und Bild 2 fehlt etwas. **Male es.** Erzähle es dann einem Kind.",
+     "loesung": "Zum Beispiel: Mia stolpert über einen Stein. Oder: Der Hund springt an ihr hoch.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 76,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Was sagt der Text, was zeigt nur das Bild?",
+   "kurz": "Eine Bilderbuchseite prüfen: Aussagen dem Text oder dem Bild zuordnen, Spuren deuten und einen Zusatzsatz beurteilen.",
+   "s": {
+    "titel": "Text und Bild: Wer erzählt was?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Text der Seite:** „Ben wartet an der Haltestelle. Der Bus kommt spät.“",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MDAgMzUwIiB3aWR0aD0iNzAwIiBoZWlnaHQ9IjM1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSIzIiB3aWR0aD0iNjk0IiBoZWlnaHQ9IjM0NCIgcng9IjEwIi8+PHBhdGggZD0iTTYwIDYyIHEtNiAtMjYgMjYgLTI0IHExMCAtMjYgNDAgLTEyIHEyOCAtMTQgMzYgMTIgcTI4IDAgMjAgMjR6IiBmaWxsPSIjZGRkIi8+PHBhdGggZD0iTTI1MCA1MCBxLTYgLTI2IDI2IC0yNCBxMTAgLTI2IDQwIC0xMiBxMjggLTE0IDM2IDEyIHEyOCAwIDIwIDI0eiIgZmlsbD0iI2RkZCIvPjxwYXRoIGQ9Ik00NzAgNjYgcS02IC0yNiAyNiAtMjQgcTEwIC0yNiA0MCAtMTIgcTI4IC0xNCAzNiAxMiBxMjggMCAyMCAyNHoiIGZpbGw9IiNkZGQiLz48cGF0aCBkPSJNNDcgOTAgbC02IDE2IiBzdHJva2U9IiM3NzciLz48cGF0aCBkPSJNNTYgMTUwIGwtNiAxNiIgc3Ryb2tlPSIjNzc3Ii8+PHBhdGggZD0iTTQzIDIxNSBsLTYgMTYiIHN0cm9rZT0iIzc3NyIvPjxwYXRoIGQ9Ik01MCAyNjIgbC02IDE2IiBzdHJva2U9IiM3NzciLz48cGF0aCBkPSJNOTEgOTAgbC02IDE2IiBzdHJva2U9IiM3NzciLz48cGF0aCBkPSJNMTAwIDE1MCBsLTYgMTYiIHN0cm9rZT0iIzc3NyIvPjxwYXRoIGQ9Ik04NyAyMTUgbC02IDE2IiBzdHJva2U9IiM3NzciLz48cGF0aCBkPSJNOTQgMjYyIGwtNiAxNiIgc3Ryb2tlPSIjNzc3Ii8+PHBhdGggZD0iTTEzNSA5MCBsLTYgMTYiIHN0cm9rZT0iIzc3NyIvPjxwYXRoIGQ9Ik0xNDQgMTUwIGwtNiAxNiIgc3Ryb2tlPSIjNzc3Ii8+PHBhdGggZD0iTTEzMSAyMTUgbC02IDE2IiBzdHJva2U9IiM3NzciLz48cGF0aCBkPSJNMTM4IDI2MiBsLTYgMTYiIHN0cm9rZT0iIzc3NyIvPjxwYXRoIGQ9Ik0xNzkgOTAgbC02IDE2IiBzdHJva2U9IiM3NzciLz48cGF0aCBkPSJNMTg4IDE1MCBsLTYgMTYiIHN0cm9rZT0iIzc3NyIvPjxwYXRoIGQ9Ik0xNzUgMjE1IGwtNiAxNiIgc3Ryb2tlPSIjNzc3Ii8+PHBhdGggZD0iTTE4MiAyNjIgbC02IDE2IiBzdHJva2U9IiM3NzciLz48cGF0aCBkPSJNMjIzIDkwIGwtNiAxNiIgc3Ryb2tlPSIjNzc3Ii8+PHBhdGggZD0iTTIzMiAxNTAgbC02IDE2IiBzdHJva2U9IiM3NzciLz48cGF0aCBkPSJNMjE5IDIxNSBsLTYgMTYiIHN0cm9rZT0iIzc3NyIvPjxwYXRoIGQ9Ik0yMjYgMjYyIGwtNiAxNiIgc3Ryb2tlPSIjNzc3Ii8+PHBhdGggZD0iTTQ1MiAxNTAgbC02IDE2IiBzdHJva2U9IiM3NzciLz48cGF0aCBkPSJNNDQ2IDI2MiBsLTYgMTYiIHN0cm9rZT0iIzc3NyIvPjxwYXRoIGQ9Ik00ODcgOTAgbC02IDE2IiBzdHJva2U9IiM3NzciLz48cGF0aCBkPSJNNDgzIDIxNSBsLTYgMTYiIHN0cm9rZT0iIzc3NyIvPjxwYXRoIGQ9Ik00OTAgMjYyIGwtNiAxNiIgc3Ryb2tlPSIjNzc3Ii8+PHBhdGggZD0iTTYxOSA5MCBsLTYgMTYiIHN0cm9rZT0iIzc3NyIvPjxwYXRoIGQ9Ik02MjggMTUwIGwtNiAxNiIgc3Ryb2tlPSIjNzc3Ii8+PHBhdGggZD0iTTYxNSAyMTUgbC02IDE2IiBzdHJva2U9IiM3NzciLz48cGF0aCBkPSJNNjIyIDI2MiBsLTYgMTYiIHN0cm9rZT0iIzc3NyIvPjxwYXRoIGQ9Ik02NjMgOTAgbC02IDE2IiBzdHJva2U9IiM3NzciLz48cGF0aCBkPSJNNjcyIDE1MCBsLTYgMTYiIHN0cm9rZT0iIzc3NyIvPjxwYXRoIGQ9Ik02NTkgMjE1IGwtNiAxNiIgc3Ryb2tlPSIjNzc3Ii8+PHBhdGggZD0iTTY2NiAyNjIgbC02IDE2IiBzdHJva2U9IiM3NzciLz48cGF0aCBkPSJNMyAzMDUgaDY5NCIvPjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMjQiIHJ4PSI1OCIgcnk9IjgiIGZpbGw9IiNkZGQiLz48ZWxsaXBzZSBjeD0iNDcwIiBjeT0iMzI2IiByeD0iNDAiIHJ5PSI3IiBmaWxsPSIjZGRkIi8+PHBhdGggZD0iTTU0MCAzMDUgdi0xNzUiIHN0cm9rZS13aWR0aD0iNyIvPjxjaXJjbGUgY3g9IjU0MCIgY3k9IjExMiIgcj0iMzIiIGZpbGw9IiNmZmYiIHN0cm9rZS13aWR0aD0iNSIvPjx0ZXh0IHg9IjU0MCIgeT0iMTI1IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+SDwvdGV4dD48Y2lyY2xlIGN4PSIzMzAiIGN5PSIxMzAiIHI9IjM2IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTI5NCAxMjIgcTQgLTM2IDM4IC0zNiBxMzQgMiAzNCAzOCBxLTM2IC0yMCAtNzIgLTJ6IiBmaWxsPSIjNzc3Ii8+PGNpcmNsZSBjeD0iMzE5IiBjeT0iMTMwIiByPSI0IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMzQ1IiBjeT0iMTMwIiByPSI0IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTMyMCAxNTEgcTEyIC04IDI0IDAiLz48cGF0aCBkPSJNMzMwIDE4NCB2NjIiIHN0cm9rZS13aWR0aD0iMzQiIHN0cm9rZT0iIzk5OSIvPjxwYXRoIGQ9Ik0zMjIgMjQ2IGwtNiA1OCBNMzQwIDI0NiBsNiA1OCIgc3Ryb2tlLXdpZHRoPSI5Ii8+PHBhdGggZD0iTTMyMiAxODUgTDI4MiAyMDUiIHN0cm9rZS13aWR0aD0iOCIvPjxyZWN0IHg9IjIzMiIgeT0iMTk2IiB3aWR0aD0iNjYiIGhlaWdodD0iNTYiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMjY1IDE5NiB2NTYgTTIzMiAyMjIgaDY2Ii8+PHBhdGggZD0iTTI2NSAxOTYgcS0zMCAtMjggLTE4IC0yIE0yNjUgMTk2IHEzMCAtMjggMTggLTIiIGZpbGw9IiNiYmIiLz48cGF0aCBkPSJNMzM4IDE4NSBMMzg2IDIxMCIgc3Ryb2tlLXdpZHRoPSI4Ii8+PHBhdGggZD0iTTM4OCAxOTggbC0xMiA4NCBxMTQgMTIgMjYgMHoiIGZpbGw9IiNiYmIiLz48cGF0aCBkPSJNMzg5IDI4MiB2MTQgcS0yIDggLTEwIDQgTTM4OSAxOTggdi04IHEyIC04IDEwIC00Ii8+PC9zdmc+",
+     "ratio": 0.5,
+     "breite": 43,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Wo erfährst du das? Kreuze in jeder Zeile an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das sagt die Seite",
+       "nur im Text",
+       "nur im Bild",
+       "in beiden"
+      ],
+      [
+       "Ben steht an der Haltestelle.",
+       "☐",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Der Bus kommt spät.",
+       "☐[x]",
+       "☐",
+       "☐"
+      ],
+      [
+       "Es regnet.",
+       "☐",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Ben hat ein Geschenk dabei.",
+       "☐",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Sein Schirm ist zu.",
+       "☐",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 0,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 28, 28, 28",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wohin will Ben wohl? Schreibe deine Vermutung. Nenne die Spur im Bild.",
+     "loesung": "Zum Beispiel: Er will zu einem Geburtstag. Das Geschenk im Bild verrät es.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ein Satz soll noch in den Text: „Es regnet.“ oder „Oma wartet schon auf ihn.“ Welcher bringt mehr? Begründe.",
+     "loesung": "Zum Beispiel: „Oma wartet schon auf ihn.“ Das sieht man nicht im Bild. Den Regen zeigt das Bild schon.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Wo blätterst du um? Spannung im Bilderbuch",
+   "kurz": "Den Seitenwechsel als Spannungsmittel nutzen: Umblätterstelle wählen, Bilder dazu planen und eine Layout-Idee prüfen.",
+   "s": {
+    "titel": "Wo blätterst du um?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Aus dieser Geschichte wird ein Bilderbuch. Beim **Umblättern** soll es richtig spannend werden.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "Nachts hört Lina im Keller ein Kratzen.\nSie holt ihre Taschenlampe.\nLeise schleicht sie die Treppe hinunter.\nDas Kratzen wird immer lauter.\nLangsam drückt sie die Klinke herunter.\nIm Wäschekorb sitzt ein dicker Igel.\nEr blinzelt ins Licht und niest.\nLina muss so lachen, dass Papa aufwacht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": true,
+     "typ": "text"
+    },
+    {
+     "anw": "Wo soll man umblättern? Ziehe im Text einen Strich. Begründe.",
+     "loesung": "Zum Beispiel: Nach Zeile 5. Man will wissen, was hinter der Tür ist.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Skizziere in die Bücher, was man vor und nach dem Umblättern sieht. Erzähle einem Kind, was du gemalt hast.",
+     "loesung": "Zum Beispiel: Vorher die Klinke, nachher der Igel.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MTAgMjQyIiB3aWR0aD0iNzEwIiBoZWlnaHQ9IjI0MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNSA4IHE4MCAtMTAgMTYwIDYgcTgwIC0xNiAxNjAgLTYgdjE5MCBxLTgwIC0xMCAtMTYwIDYgcS04MCAtMTYgLTE2MCAtNnogTTE2NSAxNCB2MTkwIiAvPjxwYXRoIGQ9Ik0zNzUgOCBxODAgLTEwIDE2MCA2IHE4MCAtMTYgMTYwIC02IHYxOTAgcS04MCAtMTAgLTE2MCA2IHEtODAgLTE2IC0xNjAgLTZ6IE01MzUgMTQgdjE5MCIgLz48cGF0aCBkPSJNMzM1IDEwOCBoMzQgbS0xMCAtOSBsMTAgOSAtMTAgOSIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHRleHQgeD0iMTg1IiB5PSIyMzIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj52b3IgZGVtIFVtYmzDpHR0ZXJuPC90ZXh0Pjx0ZXh0IHg9IjU1NSIgeT0iMjMyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSI+bmFjaCBkZW0gVW1ibMOkdHRlcm48L3RleHQ+PC9zdmc+",
+     "ratio": 0.3408,
+     "breite": 84,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Ein Zeichner malt links die Tür und rechts daneben den Igel. Beide Seiten sieht man zugleich. Was geht schief? Mache einen Vorschlag.",
+     "loesung": "Man sieht den Igel schon beim Blick auf die Tür. Besser nach dem Umblättern.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

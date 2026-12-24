@@ -1,0 +1,136 @@
+{
+ "thema": "sachunterricht/nachhaltigkeit",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Wie viele Bäume dürfen weg?",
+   "kurz": "Für zwei Förster rechnen, wie sich ein Wald verändert, und begründen, welcher Plan nachhaltig ist.",
+   "s": {
+    "titel": "Wie viele Bäume dürfen weg?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "**Nachhaltig** heißt: Die Menschen heute bekommen, was sie brauchen, und die Menschen später auch.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "text": "In einem Wald stehen **20 Bäume**. Jedes Jahr wachsen **4 Bäume** nach.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Frau Berg fällt jedes Jahr 4 Bäume. Rechne und fülle die Tabelle aus.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Jahr",
+       "am Anfang",
+       "gefällt",
+       "neu",
+       "am Ende"
+      ],
+      [
+       "1",
+       "20",
+       "4",
+       "4",
+       "20"
+      ],
+      [
+       "2",
+       "[20]",
+       "[4]",
+       "[4]",
+       "[20]"
+      ],
+      [
+       "3",
+       "[20]",
+       "[4]",
+       "[4]",
+       "[20]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 5,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Herr Klein fällt jedes Jahr 7 Bäume. Wie viele stehen am Ende jedes Jahres?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Ende von Jahr",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      [
+       "Bäume",
+       "17",
+       "[14]",
+       "[11]",
+       "[8]",
+       "[5]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 6,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "eigen",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "spB": "36, 0, 0, 0, 0, 0"
+    },
+    {
+     "anw": "In welchem Jahr kann er zum ersten Mal keine 7 Bäume mehr fällen?",
+     "loesung": "Im Jahr 6. Dann stehen nur noch 5 Bäume.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welcher Plan ist nachhaltig? Begründe. Was müsste Herr Klein an seinem Plan ändern?",
+     "loesung": "Frau Bergs Plan. Auch später stehen noch 20 Bäume. Herr Klein darf nur 4 fällen oder muss mehr pflanzen, damit 7 nachwachsen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

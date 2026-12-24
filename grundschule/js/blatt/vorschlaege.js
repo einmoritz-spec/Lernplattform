@@ -163,7 +163,7 @@ const ohneHtml = h => AB.ausHtml ? AB.ausHtml(String(h || "")).replace(/\*\*|__|
 /* Seitenbelege („S. 21“) und „ohne Beleg“ gehören nicht in Rätsel und Zuordnungen */
 const ohneBeleg = h => String(h || "").replace(/<a[^>]*class="quelle[^>]*>[\s\S]*?<\/a>/g, "").replace(/<span[^>]*class="ohnebeleg[^>]*>[^<]*<\/span>/g, "").trim();
 const einWort = w => /^[A-Za-zÄÖÜäöüß]{3,15}$/.test(w);
-const kurzHinweis = h => { h = ohneHtml(h).replace(/\s+/g, " ").trim(); const s = h.split(/[;.(]/)[0].trim(); return (s.length > 6 ? s : h).slice(0, 70); };
+const kurzHinweis = h => { h = ohneHtml(h).replace(/\s+/g, " ").replace(/[,:]?\s*(?:z\.\s?B\.|d\.\s?h\.|u\.\s?a\.|usw\.|bzw\.).*$/, "").trim(); const s = h.split(/[;(]|\.(?!\d)/)[0].replace(/[,:]$/, "").trim(); return (s.length > 6 ? s : h).slice(0, 70); };
 
 function vorschlaege(t) {
   const key = t.fach + "/" + t.id, out = [];
@@ -177,15 +177,15 @@ function vorschlaege(t) {
   const tName = themen[0]?.startsWith("p-") ? "Fachwörter" : themen.map(id => AB.WORT.themen[id].name).join(", ");
   const tPaare = mischen(themen.flatMap(id => AB.WORT.themen[id].paare)).filter(p => einWort(p.w));
 
-  // 1. Rätsel mit den Wörtern des Themas
-  if (themen.length) {
+  // Rätsel mit den Wörtern des Themas: stehen hinter den Aufgaben zur Sache, in reinen Klasse-1-Themen entfallen sie (Kinder lesen und schreiben noch kaum)
+  const raetsel = () => { if (t.klassen?.length && Math.max(...t.klassen) < 2) return; if (themen.length) {
     add("kreuzwort", { quelle: "themen", themen, anzahl: 8, laenge: "alle" }, tName);
     add("suchsel", { quelle: "themen", themen, anzahl: 8, laenge: "alle" }, tName);
   } else if (fach.length >= 3) {
     add("kreuzwort", { quelle: "eigen", text: fach.slice(0, 8).map(p => p.w + " = " + p.h).join("\n") }, "Fachwörter");
     add("suchsel", { quelle: "eigen", woerter: fach.slice(0, 10).map(p => p.w).join(", ") }, "Fachwörter");
-  }
-  // 2. Fachspezifische Bausteine
+  } };
+  // 1. Fachspezifische Bausteine
   for (const [typ, d, unter] of SPEZIAL[key] || []) add(typ, d, unter || "");
   // 2a. Stationen (nur mit Code): je Gruppe ein Eintrag mit allen Karten; Themen mit eigenen Einträgen in SPEZIAL ausgenommen
   if (!SPEZIAL[key]?.some(s => s[0] === "stationen")) { const l = (AB.STATIONEN || []).filter(s => s.fach === t.fach && s.thema === t.id);
@@ -203,6 +203,7 @@ function vorschlaege(t) {
   if (tPaare.length >= 6) {
     if (!SPEZIAL[key]?.some(s => s[0] === "abc")) add("abc", { woerter: (tPaare.length >= 12 ? tPaare.slice(6, 12) : tPaare.slice(-6)).map(p => p.w).join(", ") }, tName);
   }
+  raetsel();
   // 5. Werken: eigenes Werkstück einschätzen
   if (t.fach === "werken" && !out.some(v => v.typ === "selbst")) add("selbst", { text: "So gut ist mein Werkstück gelungen:", art: "sterne" });
   // 6. Nachdenken über das Gelernte
