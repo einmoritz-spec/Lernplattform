@@ -1857,7 +1857,7 @@ const UNTER = {
     ["Zusammen leben", ["meinung"]],
   ],
   mathe: [
-    ["Zahlen", ["zahlenstrahl", "hundertertafel", "zwanzigerfeld", "stellenwert", "ziffernkarten", "werbinich", "zerlegen", "vergleichen", "roemisch"]],
+    ["Zahlen", ["zahlenstrahl", "hundertertafel", "zwanzigerfeld", "stellenwert", "ziffernkarten", "werbinich", "zerlegen", "vergleichen", "futoshiki", "roemisch"]],
     ["Rechnen", ["paeckchen", "einmaleins", "rechenstrich", "rechentabelle", "schriftlich", "rechenwege", "ueberschlag"]],
     ["Rechenformate", ["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "malplushaus", "malbus", "zauberdreieck", "zauberquadrat", "rechenschlange", "zahlengitter", "zahlenkette", "familie"]],
     ["Sachrechnen", ["sachaufgabe", "textaufgabe"]],
@@ -1871,7 +1871,7 @@ const UNTER = {
     ["Lesen und Schreiben lernen", ["lautelegen", "lautwo", "zauberwort", "silbenraetsel", "anlaut", "silben", "reime"]],
     ["Texte schreiben", ["umschreiben", "schreibplan", "bildergeschichte", "comic"]],
     ["Rechtschreiben", ["woerterschlange", "rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat", "strategien", "abschreiben", "woerterbuch"]],
-    ["Lesen", ["lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen", "stolper", "lesemal", "sachtext"]],
+    ["Lesen", ["lesetraining", "lesetext", "lueckentext", "lesespur", "logical", "ordnen", "stolper", "lesemal", "sachtext"]],
     ["Texte und Medien", ["maerchenraetsel"]],
     ["Sprache untersuchen", ["markieren", "wortbausteine", "wortarten", "zeitformen", "satzglieder", "satzbau", "rede", "wortfeld", "nomen", "steigern", "konjugieren", "satzzeichen"]],
   ],

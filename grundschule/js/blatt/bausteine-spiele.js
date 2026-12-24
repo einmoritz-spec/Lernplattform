@@ -1,4 +1,4 @@
-/* Arbeitsblatt – Spielkarten zum Ausschneiden: Memory und Domino
+/* Arbeitsblatt – Spielkarten zum Ausschneiden: Memory, Domino und Kettenspiel „Ich habe – wer hat?“
    Paare: Aufgabe – Ergebnis (Rechenaufgaben ohne doppelte Ergebnisse), Bild – Wort und Bild – Bild (aus den Bildersätzen).
    Domino als Ringdomino (das letzte Kärtchen passt wieder an das erste) oder mit Start und Ziel. */
 (() => {
@@ -63,6 +63,7 @@ function rechenPaare(art, n) {
 /* höchstens so viele Paare, wie es verschiedene Ergebnisse gibt (z. B. Plus bis 20: 4 … 20) */
 const MAX_PAARE = { plus10: 9, minus10: 9, plus20: 17, minus20: 19, pm20: 20, geteilt: 9 };
 const maxPaare = art => MAX_PAARE[art] || 24;
+AB.SPIEL_RECHNEN = RECHNEN; AB.spielRechenPaare = rechenPaare;   // auch für den Rechenspaziergang (bausteine-knobeln.js)
 
 /* ---------- gemeinsame Felder ---------- */
 const PAARE = [["aufgabe", "Aufgabe – Ergebnis"], ["bildwort", "Bild – Wort"], ["bildbild", "Bild – Bild"], ["eigen", "Selbst eingeben"]];
@@ -248,6 +249,63 @@ baustein("domino", {
     });
   },
 });
+/* ---------- Kettenspiel „Ich habe … – wer hat …?“ ----------
+   Für die ganze Klasse: Jede Karte trägt oben eine Lösung und unten die nächste Frage. Wer die Lösung hat, liest vor und fragt weiter.
+   Paare wie beim Domino; jede Lösung kommt nur einmal vor, sonst antworten zwei Kinder. „Ich habe“ und „Wer hat“ bleiben deutsch: Das ist der Sprechsatz. */
+const KETTE_MAX = 30;
+/* Eigene Paare: unvollständige Zeilen und doppelte Antworten fallen weg */
+function ketteEindeutig(l) { const da = new Set(); return l.filter(p => p.a && p.e && !da.has(p.e.toLowerCase()) && da.add(p.e.toLowerCase())); }
+const ketteAus = d => d.paare === "eigen" ? eigenePaare(d).filter(p => p.a).length - ketteEindeutig(eigenePaare(d)).length : 0;
+const ketteMax = art => MAX_PAARE[art] || KETTE_MAX;
+baustein("kette", {
+  name: "Kettenspiel: Ich habe, wer hat?", kat: "quiz", ohneBeispiel: true, such: "kettenspiel ich habe wer hat karten ganze klasse kopfrechnen wortschatz sprechen zuhören spiel ausschneiden",
+  ic: "M4 3h7v8H4zM13 13h7v8h-7zM11 7h5v6M5.5 8.5h4M14.5 18.5h4",
+  neu: () => ({ anw: "", sym: ["schneiden"], paare: "aufgabe", rechnen: "mal", satz: "gartengeraete", n: 24, form: "ring", je: "8", gemischt: true,
+    text: "das Gegenteil von groß = klein\ndas Gegenteil von hell = dunkel\ndas Gegenteil von laut = leise\ndas Gegenteil von schnell = langsam\ndas Gegenteil von alt = neu\ndas Gegenteil von warm = kalt" }),
+  anw: "",
+  blatt: () => AB.BOGEN_BLATT(6),
+  f: [
+    { t: "wahl", k: "paare", l: "Karten", o: [["aufgabe", "Aufgabe – Ergebnis"], ["bildwort", "Wort – Bild"], ["bildbild", "Bild – Bild"], ["eigen", "Selbst eingeben"]], gen: true },
+    { t: "wahl", k: "rechnen", l: "Aufgaben", o: RECHNEN, gen: true, wenn: d => d.paare === "aufgabe" },
+    ...[...new Set([...Object.values(MAX_PAARE), KETTE_MAX])].map(max => ({ t: "zahl", k: "n", l: "Anzahl der Karten", min: 4, max, gen: true, wenn: d => d.paare === "aufgabe" && ketteMax(d.rechnen || "mal") === max })),
+    { t: "lang", k: "text", l: "Frage = Antwort (je Zeile eine Karte, jede Antwort nur einmal)", zeilen: 8, gen: true, wenn: d => d.paare === "eigen" },
+    { t: "eigen", k: "hinweis", l: "", wenn: d => ketteAus(d) > 0, html: d => `<div class="ab-hinweise"><p>${ketteAus(d) === 1 ? "Eine Zeile fehlt" : ketteAus(d) + " Zeilen fehlen"} im Spiel: Antwort leer oder doppelt.</p></div>` },
+    Object.create(satzFeld, { wenn: { value: d => ["bildwort", "bildbild"].includes(d.paare), enumerable: true } }),
+    { ...bilderFeld, wenn: d => ["bildwort", "bildbild"].includes(d.paare) },
+    { t: "wahl", k: "form", l: "Form", o: [["ring", "Ring"], ["start", "Mit Start und Ende"]], std: "ring" },
+    { t: "wahl", k: "je", l: "Karten je Blatt", o: [["4", "4"], ["8", "8"], ["12", "12"]], std: "8" },
+    { t: "an", k: "gemischt", l: "Karten gemischt anordnen", standard: true },
+    { t: "wuerfel", l: "Neu mischen" },
+  ],
+  gen(d) {
+    if (d.paare === "aufgabe") { d.n = Math.max(4, Math.min(+d.n || 24, ketteMax(d.rechnen))); d.p = rechenPaare(d.rechnen || "mal", d.n); d.n = d.p.length; }
+    else if (d.paare === "eigen") d.p = ketteEindeutig(eigenePaare(d));
+    else { const l = bilderVon(d); d.bilder = l; d._satz = d.satz; d.p = mischen(l).map(f => ({ f })); }
+    d.mix = Array.from({ length: d.p.length + 1 }, () => Math.random());
+  },
+  render(d, c) {
+    if (!d.p) this.gen(d);
+    const ring = d.form !== "start", n = d.p.length;
+    /* je Paar: [Frage, Lösung]; bei Bildern fragt das Wort (oder Bild) nach dem Bild */
+    const P = d.p.map(p => { if (d.paare === "aufgabe" || d.paare === "eigen") return [{ t: p.a, wrap: true }, { t: p.e, wrap: true }];
+      const it = itemVon(d, p.f); return !it ? [{ t: "?" }, { t: "?" }] : [d.paare === "bildbild" ? { bild: it } : { t: it.w, wrap: true }, { bild: it }]; });
+    if (!n) return { h: 0, svg: "", br: [] };
+    const karten = [];
+    for (let i = 0; i < n; i++) karten.push({ i, hab: i ? P[i - 1][1] : ring ? P[n - 1][1] : null, frag: P[i][0] });
+    if (!ring) karten.push({ i: n, hab: P[n - 1][1], frag: null });
+    const reihe = d.gemischt === false ? karten : nachMix(karten, d.mix), [sp, zeilen] = { 4: [2, 2], 8: [2, 4], 12: [3, 4] }[d.je] || [2, 4];
+    const K = AB.bogenKasten(c, d, sp, zeilen), kopf = 6.5, halb = K.h / 2;
+    einheitlich(reihe.flatMap(k => [k.hab, k.frag]).filter(Boolean), K.w - 4, halb - kopf - 1, { ...c, size: c.size * 1.25 });
+    const teil = (t, inh, y, w, h) => txt(w / 2, y + 4.6, t, { fam: c.fam, size: Math.min(c.size * .85, 13), anchor: "mitte", farbe: FARBE.grau }) + inhalt(d, { ...c, size: c.size * 1.25 }, 2, y + kopf, w - 4, h - kopf - 1, inh);
+    const rand = (t, y, w, h) => txt(w / 2, y + h / 2 + c.size * PT * .5, t, { fam: c.fam, size: c.size * 1.4, b: true, anchor: "mitte" });
+    return AB.kartenBogen(c, d, sp, zeilen, reihe.length, (m, w, h) => {
+      const k = reihe[m], hh = h / 2;
+      return (k.hab ? teil("Ich habe", k.hab, 0, w, hh) : rand("Start", 0, w, hh)) + S.linie(0, hh, w, hh, { d: .3, farbe: FARBE.linie })
+        + (k.frag ? teil("Wer hat?", k.frag, hh, w, hh) : rand("Ende", hh, w, hh)) + (c.loes ? rotNr(w, 3.5, k.i + 1, c) : "");
+    });
+  },
+});
+
 /* Themenseite Müll: Domino direkt in der Bausteinliste */
 AB.themenBausteine ||= [];
 if (AB.PG) AB.themenBausteine.push({ fach: "sachunterricht", fachName: "Sachunterricht", thema: "muell", themaName: "Müll trennen, vermeiden und recyceln",
