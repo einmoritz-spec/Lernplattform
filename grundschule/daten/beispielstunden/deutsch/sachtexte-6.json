@@ -197,7 +197,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Legt je Paar zwei Zeichenkärtchen auf den Tisch: links die Lupe, rechts den Stern. Gibt jedem Paar die sieben Igelkarten.\nSagt: „Nehmt abwechselnd eine Karte. Sagt: Das gibt es wirklich. Oder: Das ist ausgedacht. Passt eine Karte zu beidem, legt sie in die Mitte.“\nHilft, wo Paare streiten: „Was auf der Karte gibt es wirklich? Was nicht?“\nBespricht nach sieben Minuten nur die Karte mit der Sprechblase: „Wohin habt ihr sie gelegt und warum?“",
+    "lehrer": "Legt je Paar zwei Zeichenkärtchen auf den Tisch: links die Lupe, rechts den Stern. Gibt jedem Paar das Tütchen mit den Karten A, C, D und E. Schnelle und sichere Paare bekommen B, F und G gleich oder nach den ersten drei Karten dazu.\nSagt: „Nehmt abwechselnd eine Karte. Sagt: Das gibt es wirklich. Oder: Das ist ausgedacht. Passt eine Karte zu beidem, legt sie in die Mitte.“\nHilft, wo Paare streiten: „Was auf der Karte gibt es wirklich? Was nicht?“\nZeigt nach sieben Minuten allen die Karte G mit der Sprechblase: „Dieser Igel sagt: Ich fresse Käfer. Wohin legt ihr die Karte und warum?“",
     "kinder": "Ziehen abwechselnd, sagen den Satz und legen die Karte.\nBei der Sprechblase sagen manche: „Der Igel kann nicht sprechen.“ „Aber Käfer frisst er wirklich.“\nLegen die Karte in die Mitte.",
     "medien": [
      {
@@ -218,18 +218,18 @@
      "Sortiert die Igelkarten: wirklich, ausgedacht oder beides.",
      "Zu zweit",
      "Zeichenkärtchen Lupe und Stern",
-     "Fertig, wenn alle sieben Karten liegen.",
+     "Fertig, wenn alle eure Karten liegen.",
      "Schaut beim Nachbarpaar: Liegt eine Karte anders?",
      "Igelkarten"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Sortiert vier Karten: Käfer, Winternest, Fahrrad, Kakao. Zeigt statt zu sprechen mit den Handzeichen."
+      "t": "Sortiert vier Karten: A Käfer, C Winternest, D Fahrrad, E Kakao. Zeigt statt zu sprechen mit den Handzeichen."
      },
      {
       "n": "Erweitert",
-      "t": "Sortiert alle sieben Karten, sagt zu jeder einen Grund und erfindet bei der Sprechblase eine weitere Karte, die beides zeigt."
+      "t": "Sortiert alle sieben Karten, sagt zu jeder einen Grund und beschreibt nach der Sprechblase eine weitere Karte, die beides zeigt."
      }
     ]
    },
@@ -388,7 +388,7 @@
     "tage": 3
    },
    {
-    "t": "Igelkarten und Zeichenkärtchen drucken, schneiden und in zwölf Tütchen packen",
+    "t": "Igelkarten und Zeichenkärtchen drucken und schneiden: zwölf Tütchen mit A, C, D, E und den Kärtchen, zwölf Umschläge mit B, F, G",
     "tage": 2
    },
    {
@@ -415,7 +415,7 @@
      },
      {
       "v": "C",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='5 15 195 130' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M47 104L47 104L36 96L49 92L42 81L56 82L54 69L66 74L69 62L79 70L86 60L93 71L103 63L105 76L118 72L114 84L128 85Q128 85 140 97Q128 106 115 104Z'/><path d='M116 90q5 4 10 0'/><circle cx='141' cy='97' r='3' fill='black'/><path d='M170 62h12l-12 14h12M186 40h9l-9 10h9'/><path d='M14 44q22.0 -26.4 44 0q-22.0 26.4 -44 0ZM14 44h44'/><path d='M66 30q22.0 -26.4 44 0q-22.0 26.4 -44 0ZM66 30h44'/><path d='M122 42q22.0 -26.4 44 0q-22.0 26.4 -44 0ZM122 42h44'/><path d='M20 122q20.0 -24.0 40 0q-20.0 24.0 -40 0ZM20 122h40'/><path d='M80 130q20.0 -24.0 40 0q-20.0 24.0 -40 0ZM80 130h40'/><path d='M140 122q20.0 -24.0 40 0q-20.0 24.0 -40 0ZM140 122h40'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 5 205 150' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(34 48) rotate(-35) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><g transform='translate(78 34) rotate(25) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><g transform='translate(124 40) rotate(-20) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><path d='M47 104L36 96L49 92L42 81L56 82L54 69L66 74L69 62L79 70L86 60L93 71L103 63L105 76L118 72L114 84L128 85Q128 85 140 97Q128 106 115 104Z' fill='white'/><path d='M116 90q5 4 10 0'/><circle cx='141' cy='97' r='3' fill='black'/><path d='M170 52h12l-12 14h12M188 26h10l-10 11h10'/><g transform='translate(24 100) rotate(-70) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><g transform='translate(36 126) rotate(50) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><g transform='translate(70 128) rotate(100) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><g transform='translate(106 126) rotate(75) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><g transform='translate(142 128) rotate(115) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g><g transform='translate(172 110) rotate(35) scale(1)' fill='white' stroke-width='3'><path d='M0 -18C14 -10 15 6 0 16C-15 6 -14 -10 0 -18Z'/><path d='M0 -12V24M0 -3l7-6M0 -3l-7-6M0 7l7-6M0 7l-7-6' fill='none'/></g></svg>"
      },
      {
       "v": "D",
@@ -427,7 +427,7 @@
      },
      {
       "v": "F",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='24 40 176 96' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M56 100L56 100L44 91L59 86L51 73L67 74L64 59L79 65L83 50L94 60L103 48L110 61L123 52L125 67L140 63L136 77L152 78Q152 78 166 92Q152 102 136 100Z'/><circle cx='144' cy='84' r='3'/><circle cx='167' cy='92' r='4' fill='black'/><path d='M76 100v10h9M120 100v10h9'/><rect x='34' y='56' width='40' height='44' rx='8'/><path d='M44 56q10-16 20 0M42 76h24'/><path d='M168 130V84l14-12 14 12v46zM176 130v-18h12v18'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='25 22 215 120' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M56 100L44 91L59 86L51 73L67 74L64 59L79 65L83 50L94 60L103 48L110 61L123 52L125 67L140 63L136 77L152 78Q152 78 166 92Q152 102 136 100Z'/><circle cx='144' cy='84' r='3'/><circle cx='167' cy='92' r='4' fill='black'/><path d='M76 100v10h9M120 100v10h9'/><rect x='66' y='34' width='48' height='42' rx='9' fill='white'/><path d='M66 52q24 14 48 0M90 55v8M80 34q10-14 20 0M80 76q-4 14 8 24M108 76q6 12 0 24'/><path d='M186 130V88l23-22 23 22v42zM202 130v-20h14v20M209 66V34h18l-5 7 5 7h-18'/><circle cx='209' cy='91' r='7'/><path d='M30 130h206'/></svg>"
      },
      {
       "v": "G",
@@ -475,7 +475,7 @@
     "id": "k4",
     "name": "Ersatztexte zum Vorlesen",
     "art": "text",
-    "text": "Erzählend: Pips und der Schal\nPips, der Igel, wachte auf und fror. „Ich brauche einen Schal“, sagte er. Er fuhr mit dem Rad zum Laden. Dort kaufte er einen roten Schal und trank danach eine Tasse Kakao.\n\nErklärend: So lebt der Igel\nDer Igel ist nachts unterwegs. Er frisst vor allem Käfer und Raupen. Wenn Gefahr droht, rollt er sich ein. Seine Stacheln schützen ihn. Im Winter schläft er in einem Nest aus Laub."
+    "text": "Erzählend: Pips und der Schal\nPips, der Igel, wachte auf und fror. „Ich brauche einen Schal“, sagte er. Er fuhr mit dem Rad zum Laden. Dort kaufte er einen roten Schal und trank danach eine Tasse Kakao.\n\nErklärend: So lebt der Igel\nDer Igel ist nachts unterwegs. Er frisst vor allem Insekten, zum Beispiel Käfer und Raupen. Wenn Gefahr droht, rollt er sich ein. Seine Stacheln schützen ihn. Im Winter schläft er in einem Nest aus Laub."
    }
   ],
   "reserve": {
@@ -537,7 +537,6 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 208' fill='none' stroke='black' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='3' width='164' height='97' rx='5'/><rect x='3' y='108' width='164' height='97' rx='5'/><g transform='translate(8 8) scale(0.34)'><circle cx='26' cy='26' r='16'/><path d='M38 38l18 18'/></g><g transform='translate(8 113) scale(0.34)'><path d='M32 6l7 18 19 1-15 12 5 19-16-11-16 11 5-19L6 25l19-1z'/></g></svg>",
      "ratio": 1.224,
      "breite": 100,
@@ -545,7 +544,8 @@
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     }
    ]
   }

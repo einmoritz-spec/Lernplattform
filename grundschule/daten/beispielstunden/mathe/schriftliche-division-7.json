@@ -210,10 +210,9 @@
      "Tafelbild entwickeln"
     ],
     "tz": [
-     2,
-     4
+     2
     ],
-    "lehrer": "Lässt eine Gruppe links und rechts zeigen und hält den Satz fest.\nFragt: „Und wenn ich nur die 240 lasse und die Portion 3 nehme?“ Schreibt 240 : 3 = 80 an.\n„Und wenn ich bei 8 : 2 einfach bei beiden 1 dazuzähle?“ Lässt 9 : 3 rechnen.\nHält fest: Beide Zahlen mal oder geteilt durch dieselbe Zahl, dann bleibt das Ergebnis.",
+    "lehrer": "Lässt eine Gruppe links und rechts zeigen und hält den Satz fest.\nFragt: „Und wenn ich nur die 240 lasse und die Portion 3 nehme?“ Schreibt 240 : 3 = 80 an.\n„Und wenn ich bei 8 : 2 einfach bei beiden 1 dazuzähle?“ Lässt 9 : 3 rechnen.\nHält fest und schreibt an: „Beide Zahlen mal oder geteilt durch dieselbe Zahl: Das Ergebnis bleibt.“",
     "kinder": "Erklären: „Die Menge und die Portion sind beide zehnmal so groß.“\nRechnen: 240 : 3 = 80, das ist zehnmal so viel wie 8.\nStellen fest: 8 : 2 = 4, aber 9 : 3 = 3.\nSagen: „Plus 1 geht nicht, mal 10 geht.“",
     "medien": [
      {
@@ -288,10 +287,11 @@
     ],
     "tz": [
      2,
-     3
+     3,
+     4
     ],
-    "lehrer": "Holt die Vermutungen vom Anfang zurück: „Wer sieht es jetzt anders?“\nFragt: „Jemand sagt: Ich streiche einfach die Nullen. Was fehlt in diesem Satz?“\nGibt jedem Kind einen Zettel: „360 : 60. Schreibe die leichtere Aufgabe und einen Satz, warum sie passt.“",
-    "kinder": "Vergleichen mit ihrem Zettel.\nSagen: „Man muss bei beiden gleich viele Nullen streichen, und hinten hängt man nichts mehr an.“\nSchreiben 36 : 6 = 6 und begründen.",
+    "lehrer": "Lässt ein Kind Kims Fehler mit der Probe an der Tafel zeigen.\nHolt die Vermutungen vom Anfang zurück: „Wer sieht es jetzt anders?“\nFragt: „Jemand sagt: Ich streiche einfach die Nullen. Was fehlt in diesem Satz?“\nGibt jedem Kind einen Zettel: „360 : 60. Schreibe die leichtere Aufgabe und einen Satz, warum sie passt.“ Sammelt die Zettel ein.",
+    "kinder": "Rechnen vor: „30 000 mal 30 sind 900 000 und nicht 9 000.“\nLesen ihre Vermutung vom Anfang und vergleichen.\nSagen: „Man muss bei beiden gleich viele Nullen streichen, und hinten hängt man nichts mehr an.“\nSchreiben 36 : 6 = 6 und begründen.",
     "medien": [
      {
       "typ": "frei",
@@ -308,7 +308,7 @@
   ],
   "material": "Je Vierergruppe (6 Gruppen): 24 Einerwürfel und 24 Zehnerstangen (sonst Papierstangen k1)\nJe Kind: Blatt „Zwei Rechenstriche“ (b1), Blatt „Kim und die Nullen“ (b2) oder Forscherblatt (b3), 2 Zettel, Bleistift\nTafel für das Tafelbild (k2), Karopapier für die Reserve",
   "notizen": "Plan B\n– Zu wenig Zehnerstangen: Papierstangen k1 verwenden oder je Gruppe nur 240 : 30 legen und 24 : 3 zeichnen.\n– Wenig Zeit: Sicherung nur mit dem Gegenbeispiel 240 : 3.\nErwartete Ergebnisse\n– 240 : 30 = 8, 24 : 3 = 8, 240 : 3 = 80, 9 000 : 30 = 300.\n– b2: 5, 8, 8, 30, 50, 7. b3: 7, 7, 30, 30.\nOrganisation\n– Material je Gruppe vorher in eine Kiste zählen. Würfel und Stangen am Ende wieder auf 24 prüfen.",
-  "sachanalyse": "Warum beide Aufgaben gleich enden\n– Der Quotient ändert sich nicht, wenn Dividend und Divisor mit derselben Zahl multipliziert oder dividiert werden [[pwb 254]]\n– Gleichsinnig verändern heißt beim Teilen nicht addieren: 8 : 2 ist nicht dasselbe wie 9 : 3 [[pwb 254]]\n– Es empfiehlt sich, diese Strategie in einer Aufteil-Situation anschaulich zu begründen [[pwb 254]]\n– Am Rechenstrich gilt: Bei 80 : 40 sind Dividend und Divisor verzehnfacht, das Ergebnis lässt sich aus 8 : 4 ableiten [[mhzehner]]\n– Dass 72 : 4 dasselbe ergibt wie 36 : 2, ist das Konstanzgesetz der Division [[pkarsv 28]]\nVorsicht mit dem Nullentrick\n– Beim Übertragen auf die Division entsteht aus 9 000 : 30 das falsche Ergebnis 30 000 [[pklangfr 4]]\n– Merksätze wie „Null hinzufügen oder wegstreichen“ führen langfristig zu keiner tragfähigen Strategie [[mhzehner]]\n– Den Divisor darf man beim Teilen in der Regel nicht in Summanden zerlegen [[pkarsv 28]]\nSprechen beim Aufteilen\n– Kinder sollen beim Aufteilen die Gruppensprache verwenden, etwa „Drei Fünfer passen in die 15“ [[pkaw100dv]]",
+  "sachanalyse": "Warum beide Aufgaben gleich enden\n– Der Quotient ändert sich nicht, wenn Dividend und Divisor mit derselben Zahl multipliziert oder dividiert werden [[pwb 254]]\n– Gleichsinnig verändern heißt beim Teilen nicht addieren: 8 : 2 ist nicht dasselbe wie 9 : 3 [[pwb 254]]\n– Für das Teilen von Bruchzahlen wird empfohlen, auch diese Strategie in einer Aufteil-Situation anschaulich zu begründen [[pwb 254]]\n– Am Rechenstrich gilt: Bei 80 : 40 sind Dividend und Divisor verzehnfacht, das Ergebnis lässt sich aus 8 : 4 ableiten [[mhzehner]]\n– Dass 72 : 4 dasselbe ergibt wie 36 : 2, ist das Konstanzgesetz der Division [[pkarsv 28]]\nVorsicht mit dem Nullentrick\n– Beim Übertragen auf die Division entsteht aus 9 000 : 30 das falsche Ergebnis 30 000 [[pklangfr 4]]\n– Merksätze wie „Null hinzufügen oder wegstreichen“ führen langfristig zu keiner tragfähigen Strategie [[mhzehner]]\n– Den Divisor darf man beim Teilen in der Regel nicht in Summanden zerlegen [[pkarsv 28]]\nSprechen beim Aufteilen\n– Kinder sollen beim Aufteilen die Gruppensprache verwenden, etwa „Drei Fünfer passen in die 15“ [[pkaw100dv]]",
   "lernvoraussetzungen": "Die Kinder kennen Teilen als Aufteilen, rechnen das Einsdurcheins sicher, lesen Zahlen bis 10 000 und können mit Mal nachprüfen.",
   "lv": {
    "vw": [
@@ -372,7 +372,7 @@
   },
   "vorher": [
    {
-    "t": "Zehnerstangen zählen: Reichen 144 für 6 Gruppen? Sonst Papierstangen (k1) drucken und schneiden.",
+    "t": "Zehnerstangen zählen: Reichen 144 für 6 Gruppen? Sonst so viele Sätze Papierstangen (k1) drucken und schneiden, wie Gruppen ohne Stangen bleiben.",
     "tage": 3
    },
    {
@@ -389,7 +389,7 @@
     "id": "k1",
     "name": "Zehnerstangen aus Papier",
     "art": "karten",
-    "gr": "mittel",
+    "gr": "klein",
     "stufe": "",
     "saetze": 6,
     "liste": [
@@ -404,7 +404,7 @@
     "id": "k2",
     "name": "Tafelbild",
     "art": "text",
-    "text": "24 : 3 = 8          240 : 30 = 8\nMenge und Portion zehnmal so groß,\ndie Anzahl der Portionen bleibt gleich.\n\n240 : 3 = 80      nur die Portion anders: nicht dasselbe\n8 : 2 = 4      9 : 3 = 3      plus 1 geht nicht\n\nKim: 9 000 : 30 = 900 : 3 = 300\nProbe: 300 · 30 = 9 000\n30 000 · 30 = 900 000, also falsch"
+    "text": "24 : 3 = 8          240 : 30 = 8\nMenge und Portion zehnmal so groß,\ndie Anzahl der Portionen bleibt gleich.\nBeide mal oder geteilt durch dieselbe Zahl:\nDas Ergebnis bleibt.\n\n240 : 3 = 80      nur die Portion anders: nicht dasselbe\n8 : 2 = 4      9 : 3 = 3      plus 1 geht nicht\n\nKim: 9 000 : 30 = 900 : 3 = 300\nProbe: 300 · 30 = 9 000\n30 000 · 30 = 900 000, also falsch"
    }
   ],
   "reserve": {
@@ -420,8 +420,8 @@
    "tz": [
     3
    ],
-   "lehrer": "„Rechnet 4 860 : 30 mit der leichteren Aufgabe 486 : 3, jetzt schriftlich. Prüft mit Mal.“",
-   "kinder": "Rechnen schriftlich 486 : 3 = 162.\nPrüfen: 162 · 30 = 4 860.",
+   "lehrer": "„Rechnet 4 860 : 30 mit der leichteren Aufgabe 486 : 3, schriftlich oder halbschriftlich. Prüft mit Mal.“",
+   "kinder": "Rechnen 486 : 3 = 162.\nPrüfen: 162 · 30 = 4 860.",
    "medien": [
     {
      "typ": "frei",
@@ -432,7 +432,7 @@
   },
   "dida": {
    "exemplar": "240 : 30 steht für alle Divisionen durch Zehner- und Hunderterzahlen. Die Einsicht, dass sich das Verhältnis nicht ändert, wenn beide Zahlen gleich vervielfacht werden, trägt weit über diese Aufgabe hinaus.",
-   "gegenwart": "In Klasse 4 kommen Aufgaben mit Zehnerzahlen beim Rechnen mit Geld, beim Verpacken und beim schriftlichen Teilen vor. Viele Kinder haben schon einmal gehört, man dürfe Nullen streichen, ohne zu wissen, warum.",
+   "gegenwart": "In Klasse 4 kommen Aufgaben mit Zehnerzahlen beim Rechnen mit Geld, beim Verpacken und beim schriftlichen Teilen vor. Manche Kinder bringen den Rat mit, man dürfe Nullen einfach streichen. Warum das beim Teilen geht und wann nicht, klärt diese Stunde.",
    "zukunft": "Gleichsinniges Verändern wird später beim Teilen durch Kommazahlen und beim Kürzen von Brüchen gebraucht. Wer hier mit Portionen argumentiert, hat für diese Regeln ein Bild.",
    "struktur": "Gesucht ist, wie oft die Portion in die Menge passt. Werden Menge und Portion um denselben Faktor größer oder kleiner, bleibt diese Anzahl gleich. Ändert sich nur eine der beiden Zahlen, ändert sich das Ergebnis.",
    "zugang": "Zwei Aufgaben mit denselben Ziffern lassen Kinder vermuten. Stangen und Würfel machen zehnmal so große Portionen sichtbar, der Rechenstrich zeigt, dass die Sprünge gleich aussehen.",
@@ -460,35 +460,39 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 580 290' width='580' height='290'><text x='40' y='35' font-family='sans-serif' font-size='26' font-weight='bold' text-anchor='start'>24 : 3</text><line x1='50' y1='90' x2='530' y2='90' stroke='black' stroke-width='3' /><line x1='50' y1='84' x2='50' y2='96' stroke='black' stroke-width='1.5' /><line x1='70' y1='84' x2='70' y2='96' stroke='black' stroke-width='1.5' /><line x1='90' y1='84' x2='90' y2='96' stroke='black' stroke-width='1.5' /><line x1='110' y1='84' x2='110' y2='96' stroke='black' stroke-width='1.5' /><line x1='130' y1='84' x2='130' y2='96' stroke='black' stroke-width='1.5' /><line x1='150' y1='84' x2='150' y2='96' stroke='black' stroke-width='1.5' /><line x1='170' y1='84' x2='170' y2='96' stroke='black' stroke-width='1.5' /><line x1='190' y1='84' x2='190' y2='96' stroke='black' stroke-width='1.5' /><line x1='210' y1='84' x2='210' y2='96' stroke='black' stroke-width='1.5' /><line x1='230' y1='84' x2='230' y2='96' stroke='black' stroke-width='1.5' /><line x1='250' y1='84' x2='250' y2='96' stroke='black' stroke-width='1.5' /><line x1='270' y1='84' x2='270' y2='96' stroke='black' stroke-width='1.5' /><line x1='290' y1='84' x2='290' y2='96' stroke='black' stroke-width='1.5' /><line x1='310' y1='84' x2='310' y2='96' stroke='black' stroke-width='1.5' /><line x1='330' y1='84' x2='330' y2='96' stroke='black' stroke-width='1.5' /><line x1='350' y1='84' x2='350' y2='96' stroke='black' stroke-width='1.5' /><line x1='370' y1='84' x2='370' y2='96' stroke='black' stroke-width='1.5' /><line x1='390' y1='84' x2='390' y2='96' stroke='black' stroke-width='1.5' /><line x1='410' y1='84' x2='410' y2='96' stroke='black' stroke-width='1.5' /><line x1='430' y1='84' x2='430' y2='96' stroke='black' stroke-width='1.5' /><line x1='450' y1='84' x2='450' y2='96' stroke='black' stroke-width='1.5' /><line x1='470' y1='84' x2='470' y2='96' stroke='black' stroke-width='1.5' /><line x1='490' y1='84' x2='490' y2='96' stroke='black' stroke-width='1.5' /><line x1='510' y1='84' x2='510' y2='96' stroke='black' stroke-width='1.5' /><line x1='530' y1='84' x2='530' y2='96' stroke='black' stroke-width='1.5' /><line x1='50' y1='78' x2='50' y2='102' stroke='black' stroke-width='3' /><line x1='530' y1='78' x2='530' y2='102' stroke='black' stroke-width='3' /><text x='50' y='126' font-family='sans-serif' font-size='22' font-weight='normal' text-anchor='middle'>0</text><text x='530' y='126' font-family='sans-serif' font-size='22' font-weight='normal' text-anchor='middle'>24</text><text x='40' y='185' font-family='sans-serif' font-size='26' font-weight='bold' text-anchor='start'>240 : 30</text><line x1='50' y1='240' x2='530' y2='240' stroke='black' stroke-width='3' /><line x1='50' y1='234' x2='50' y2='246' stroke='black' stroke-width='1.5' /><line x1='70' y1='234' x2='70' y2='246' stroke='black' stroke-width='1.5' /><line x1='90' y1='234' x2='90' y2='246' stroke='black' stroke-width='1.5' /><line x1='110' y1='234' x2='110' y2='246' stroke='black' stroke-width='1.5' /><line x1='130' y1='234' x2='130' y2='246' stroke='black' stroke-width='1.5' /><line x1='150' y1='234' x2='150' y2='246' stroke='black' stroke-width='1.5' /><line x1='170' y1='234' x2='170' y2='246' stroke='black' stroke-width='1.5' /><line x1='190' y1='234' x2='190' y2='246' stroke='black' stroke-width='1.5' /><line x1='210' y1='234' x2='210' y2='246' stroke='black' stroke-width='1.5' /><line x1='230' y1='234' x2='230' y2='246' stroke='black' stroke-width='1.5' /><line x1='250' y1='234' x2='250' y2='246' stroke='black' stroke-width='1.5' /><line x1='270' y1='234' x2='270' y2='246' stroke='black' stroke-width='1.5' /><line x1='290' y1='234' x2='290' y2='246' stroke='black' stroke-width='1.5' /><line x1='310' y1='234' x2='310' y2='246' stroke='black' stroke-width='1.5' /><line x1='330' y1='234' x2='330' y2='246' stroke='black' stroke-width='1.5' /><line x1='350' y1='234' x2='350' y2='246' stroke='black' stroke-width='1.5' /><line x1='370' y1='234' x2='370' y2='246' stroke='black' stroke-width='1.5' /><line x1='390' y1='234' x2='390' y2='246' stroke='black' stroke-width='1.5' /><line x1='410' y1='234' x2='410' y2='246' stroke='black' stroke-width='1.5' /><line x1='430' y1='234' x2='430' y2='246' stroke='black' stroke-width='1.5' /><line x1='450' y1='234' x2='450' y2='246' stroke='black' stroke-width='1.5' /><line x1='470' y1='234' x2='470' y2='246' stroke='black' stroke-width='1.5' /><line x1='490' y1='234' x2='490' y2='246' stroke='black' stroke-width='1.5' /><line x1='510' y1='234' x2='510' y2='246' stroke='black' stroke-width='1.5' /><line x1='530' y1='234' x2='530' y2='246' stroke='black' stroke-width='1.5' /><line x1='50' y1='228' x2='50' y2='252' stroke='black' stroke-width='3' /><line x1='530' y1='228' x2='530' y2='252' stroke='black' stroke-width='3' /><text x='50' y='276' font-family='sans-serif' font-size='22' font-weight='normal' text-anchor='middle'>0</text><text x='530' y='276' font-family='sans-serif' font-size='22' font-weight='normal' text-anchor='middle'>240</text></svg>",
      "ratio": 0.5,
      "breite": 90,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne in beide Striche Sprünge ein: oben immer 3 weit, unten immer 30 weit. Ein kleiner Strich weiter heißt oben 1 und unten 10. Zähle die Sprünge.",
      "loesung": "8 Sprünge oben und 8 Sprünge unten: 24 : 3 = 8 und 240 : 30 = 8.",
      "niveau": 1,
      "z": 1,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe, warum beide Aufgaben dasselbe Ergebnis haben. Benutze die Wörter Menge und Portion.",
      "loesung": "Die Menge und die Portion sind beide zehnmal so groß. Darum passen gleich viele Portionen hinein.",
      "niveau": 2,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine dritte Aufgabe mit dem Ergebnis 8, bei der du wieder so denken kannst.",
      "loesung": "Zum Beispiel 2 400 : 300 = 8.",
      "niveau": 3,
      "z": 2,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -503,26 +507,37 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Kim rechnet",
+     "text": "9 000 : 30 = 30 000\n„Ich streiche die Nullen und hänge sie wieder an.“",
      "stil": "rahmen",
-     "text": "9 000 : 30 = 30 000\n„Ich streiche die Nullen und hänge sie wieder an.“"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ist 30 000 richtig? Prüfe mit Mal und erkläre den Fehler.",
      "loesung": "Nein. 30 000 · 30 = 900 000, das ist nicht 9 000. Richtig ist 9 000 : 30 = 900 : 3 = 300. Die gestrichenen Nullen werden nicht wieder angehängt.",
      "niveau": 2,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "paeckchen",
      "anw": "Schreibe die leichtere Aufgabe und das Ergebnis.",
      "aufbau": "zufall",
+     "art": "plus20",
+     "n": 6,
      "sp": 2,
      "form": "linie",
-     "n": 6,
+     "reihe": 0,
+     "eigene": "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13",
+     "op": "+",
+     "muster": "erster",
+     "bis": "20",
+     "schritt": "1",
+     "pk": 3,
+     "frage": false,
+     "fz": 2,
+     "typ": "paeckchen",
      "items": [
       {
        "t": "150 : 30 = {} : {} = {}",
@@ -575,12 +590,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Rechne eine Probe mit Mal zu zwei Aufgaben deiner Wahl.",
      "loesung": "Zum Beispiel 5 · 30 = 150 und 8 · 40 = 320.",
      "niveau": 1,
      "z": 3,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -595,20 +610,30 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Kim rechnet 9 000 : 30 = 30 000. Erkläre den Fehler mit der Probe und gib Kim einen Tipp.",
      "loesung": "30 000 · 30 = 900 000 und nicht 9 000. Tipp: Beide Zahlen durch 10, 900 : 3 = 300, nichts anhängen.",
      "niveau": 2,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "paeckchen",
      "anw": "Schreibe die leichtere Aufgabe und das Ergebnis.",
      "aufbau": "zufall",
+     "art": "plus20",
+     "n": 4,
      "sp": 2,
      "form": "linie",
-     "n": 4,
+     "reihe": 0,
+     "eigene": "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13",
+     "op": "+",
+     "muster": "erster",
+     "bis": "20",
+     "schritt": "1",
+     "pk": 3,
+     "frage": false,
+     "fz": 2,
+     "typ": "paeckchen",
      "items": [
       {
        "t": "2 100 : 300 = {} : {} = {}",
@@ -645,20 +670,20 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde drei Aufgaben mit dem Ergebnis 40. Jede soll eine Zehner- oder Hunderterzahl als Teiler haben.",
      "loesung": "Zum Beispiel 1 200 : 30 = 40, 2 400 : 60 = 40, 8 000 : 200 = 40.",
      "niveau": 3,
      "z": 4,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stimmt 250 : 50 = 25 : 5? Darf man auch von beiden Zahlen 10 abziehen und 240 : 40 rechnen? Prüfe beides.",
      "loesung": "25 : 5 = 5 stimmt, denn beide Zahlen wurden durch 10 geteilt. 240 : 40 = 6 und nicht 5. Von beiden abziehen ändert das Ergebnis.",
      "niveau": 3,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

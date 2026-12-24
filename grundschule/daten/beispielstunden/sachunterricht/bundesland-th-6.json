@@ -111,7 +111,7 @@
      1,
      4
     ],
-    "lehrer": "Stellt einen Korb mit Zwiebeln an einer Schnur, einem Vogel aus Papier auf einem Stab, einer Papierblume und dem Bild einer Brücke in die Mitte. Wartet.\nFragt: „Wozu gehören diese Dinge?“\nSagt: „Sie gehören zu Festen in Thüringen. Welches Fest gehört zu welchem Ort? Das findet ihr heute heraus.“\nFragt kurz: „Welches Fest kennt ihr?“",
+    "lehrer": "Stellt einen Korb mit Zwiebeln an einer Schnur, einem Vogel aus Papier auf einem Stab, einer Papierblume und dem Bild einer Brücke in die Mitte. Wartet.\nFragt: „Wozu gehören diese Dinge?“\nSagt: „Sie alle haben mit Festen in unserem Land Thüringen zu tun. Welches Fest gehört zu welchem Ort? Das findet ihr heute heraus.“\nFragt kurz: „Welches Fest kennt ihr?“",
     "kinder": "Schauen, vermuten: „Zwiebeln sind zum Kochen.“, „Die Blume ist für den Frühling.“\nNennen Feste, die sie kennen, etwa Kirmes oder Zuckerfest.",
     "medien": [
      {
@@ -140,8 +140,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Bildet 6 Vierergruppen und verteilt je Umschlag 4 Festkarten und 5 Dinge-Karten.\nSagt: „Jedes Kind liest eine Festkarte vor. Dann legt ihr die Dinge dazu. Ein Fest bekommt zwei Dinge.“\nHilft beim Lesen und fragt: „Welches Wort auf der Karte verrät es?“\nPrüft am Ende mit den Karten an der Tafel.",
-    "kinder": "Lesen vor und hören zu.\nLegen Zwiebeln zum Zwiebelmarkt, Vogel und Armbrust zum Vogelschießen, Brücke zum Krämerbrückenfest, Blumenwagen zum Sommergewinn.\nPrüfen an der Tafel.",
+    "lehrer": "Bildet 6 Vierergruppen und verteilt je Umschlag 4 Festkarten und 5 Dinge-Karten.\nSagt: „Jedes Kind liest eine Festkarte vor. Dann legt ihr die Dinge dazu. Ein Fest bekommt zwei Dinge.“\nHilft beim Lesen und fragt: „Welches Wort auf der Karte verrät es?“\nLiest am Ende die Lösung vor, die Gruppen verbessern. Die Umschläge bleiben auf dem Tisch, die Festkarten werden noch gebraucht.",
+    "kinder": "Lesen vor und hören zu.\nLegen Zwiebeln zum Zwiebelmarkt, Vogel und Armbrust zum Vogelschießen, Brücke zum Krämerbrückenfest, Blumenwagen zum Sommergewinn.\nHören die Lösung und verbessern.",
     "medien": [
      {
       "typ": "karten",
@@ -164,9 +164,9 @@
      "12 Minuten",
      "Ordnet die Dinge den Festen zu.",
      "In der Vierergruppe, jedes Kind liest eine Karte",
-     "Lehrkraft, Wörter an der Tafel",
+     "Lehrkraft, die Wörter Rispen, Armbrust und Festzug an der Tafel",
      "Fertig, wenn alle fünf Dinge liegen.",
-     "Vergleich mit den Karten an der Tafel",
+     "Die Lehrkraft liest die Lösung vor",
      "Umschlag mit Festkarten und Dinge-Karten"
     ],
     "teile": [
@@ -249,8 +249,8 @@
      3,
      4
     ],
-    "lehrer": "Fragt: „Ein Fest passiert nicht von allein. Wer macht mit?“\nLässt zu zweit eine Festkarte nennen und einen Satz sagen: „Beim … helfen …“\nErgänzt: „Der Zwiebelmarkt war früher kürzer. Heute dauert er wieder drei Tage.“\nFragt: „Und bei uns? Wer mag, erzählt von einem Fest, das er kennt.“",
-    "kinder": "Sagen: „Bauern wickeln die Zwiebeln.“, „Schützen schießen auf den Vogel.“, „Alte und Junge gehen im Zug mit.“\nManche erzählen von einem eigenen Fest, andere hören zu.",
+    "lehrer": "Fragt: „Ein Fest passiert nicht von allein. Wer macht mit?“\nLässt jedes Paar eine Festkarte aussuchen und sagen: „Beim … helfen …“\nFragt: „Warum gibt es das Fest heute noch?“ Die Paare sprechen den Satz: „Das Fest gibt es noch, weil …“\nRuft drei bis vier Paare auf und schreibt an die Tafel: „Ein Fest bleibt, wenn Menschen mitmachen.“\nFragt: „Und bei uns? Wer mag, erzählt von einem Fest, das er kennt.“",
+    "kinder": "Sagen: „Beim Zwiebelmarkt helfen Bauern.“, „Beim Vogelschießen machen Schützen mit.“, „Beim Sommergewinn gehen Alte und Junge im Zug mit.“\nBegründen: „Das Fest gibt es noch, weil Menschen jedes Jahr mitmachen.“\nManche erzählen von einem eigenen Fest, andere hören zu.",
     "medien": [
      {
       "typ": "karten",
@@ -369,6 +369,10 @@
    {
     "t": "Für die Reserve 3 Papierstreifen (37 cm, 30 cm, 5 cm) zuschneiden",
     "tage": 1
+   },
+   {
+    "t": "Die Wörter Rispen, Armbrust und Festzug an die Tafel schreiben und mit je einer kleinen Skizze erklären",
+    "tage": 0
    }
   ],
   "karten": [
@@ -381,12 +385,12 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Sommergewinn in Eisenach: Ein Fest im Frühling, obwohl „Sommer“ im Namen steht. Ein Festzug geht durch die Stadt. Alte und junge Menschen machen mit.",
+      "v": "Sommergewinn in Eisenach: Ein Fest im Frühling. Ein bunt geschmückter Festzug geht durch die Stadt. Alt und Jung machen mit.",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Zwiebelmarkt in Weimar: Bauern aus Heldrungen wickeln Zwiebeln zu Ketten. Sie heißen Rispen. Den Markt gibt es seit über 300 Jahren.",
+      "v": "Zwiebelmarkt in Weimar: Bauern aus Heldrungen wickeln Zwiebeln zu Ketten. Sie heißen Rispen. Den Markt gibt es seit über 350 Jahren.",
       "r": "",
       "bild": ""
      },
@@ -441,7 +445,7 @@
     "id": "k3",
     "name": "Erzähltext zum Korb",
     "art": "text",
-    "text": "Ich habe etwas mitgebracht.\nDiese Dinge gehören nicht in die Küche und nicht ins Kinderzimmer.\nSie gehören zu Festen in unserem Land Thüringen.\nWer findet heraus, zu welchem?"
+    "text": "Diese Dinge habe ich euch mitgebracht.\nSie alle haben mit Festen in unserem Land Thüringen zu tun.\nWelches Fest gehört zu welchem Ort?\nDas findet ihr heute heraus."
    },
    {
     "id": "k4",
@@ -464,15 +468,15 @@
    "tz": [
     3
    ],
-   "lehrer": "Legt drei Papierstreifen auf den Boden: 37 cm, 30 cm und 5 cm. „1 cm steht für 10 Jahre.“\nFragt: „Welcher Streifen gehört zum Zwiebelmarkt, zum Vogelschießen und zum Krämerbrückenfest?“\nSagt: „Das lange Fest haben viele Menschen nacheinander weitergegeben.“",
-   "kinder": "Ordnen: Der längste Streifen gehört zum Zwiebelmarkt, der mittlere zum Vogelschießen, der kurze zum Krämerbrückenfest.\nSagen: „Die Uroma von meiner Uroma war noch nicht geboren.“",
+   "lehrer": "Legt drei Papierstreifen auf den Boden: einen sehr kurzen (5 cm) und zwei lange (30 cm und 37 cm). „Jeder Streifen zeigt, wie lange es ein Fest schon gibt.“\nLiest noch einmal vor, was die Karten über die Zeit sagen: Zwiebelmarkt „seit über 350 Jahren“, Vogelschießen „vor rund 300 Jahren“, Krämerbrückenfest „1975“.\nSagt: „1975, da waren eure Großeltern vielleicht schon Kinder.“\nFragt: „Welcher Streifen gehört zu welchem Fest?“\nFragt: „Wie konnte ein Fest so lange bleiben?“",
+   "kinder": "Ordnen: Der kurze Streifen gehört zum Krämerbrückenfest, der längste zum Zwiebelmarkt, der andere lange zum Vogelschießen.\nSagen: „Die ersten Leute leben nicht mehr. Andere haben weitergemacht.“",
    "medien": [
     {
      "typ": "frei",
      "name": "3 Papierstreifen (37 cm, 30 cm, 5 cm)"
     }
    ],
-   "kommentar": "Macht Zeitdauer ohne große Zahlen sichtbar und zeigt, dass Feste weitergegeben werden. Lohnt sich, wenn die Karten früh kleben. Ohne sie ist das Stundenziel erreicht."
+   "kommentar": "Macht Zeitdauer als Länge sichtbar, ohne dass die Kinder mit großen Zahlen rechnen, und zeigt, dass Feste weitergegeben werden. Lohnt sich, wenn die Karten früh kleben. Ohne sie ist das Stundenziel erreicht."
   },
   "dida": {
    "exemplar": "Die vier Feste stehen für Bräuche, die in Orten gepflegt werden. An ihnen lernen die Kinder, Dinge, Menschen und Orte zu verbinden. Mit demselben Blick lässt sich später die Kirmes im eigenen Dorf oder ein Fest in einem anderen Land ansehen.",
@@ -481,10 +485,10 @@
    "struktur": "Ein Fest verbindet einen Ort, typische Dinge und Menschen, die mitmachen. Es entsteht zu einer Zeit und bleibt, wenn andere es weiterführen. Deshalb tragen die Dinge im Korb zu verschiedenen Orten.",
    "zugang": "Gegenstände und Bilder führen vom Sehen zum Lesen. Die Karte verwandelt die Frage „Wo?“ in eine Handlung: ausschneiden, hinlegen, kleben.",
    "bildung": "Die Kinder erfahren, dass Bräuche nicht von selbst da sind, sondern von Menschen über lange Zeit weitergegeben werden. Sie erleben, dass auch ihr eigenes Fest zählt und dass andere Feste genauso zu Menschen gehören.",
-   "reduktion": "Ausgewählt sind vier Feste in vier gut unterscheidbaren Orten. Jahreszahlen, Sagen und die Geschichte der Städte bleiben weg, bis auf „seit etwa 300 Jahren“. „Vor 1975 war die Altstadt kaputt“ vereinfacht: Sie war verfallen, nicht zerstört.",
+   "reduktion": "Ausgewählt sind vier Feste in vier gut unterscheidbaren Orten. Sagen und die Geschichte der Städte bleiben weg, Zeitangaben stehen nur als Hinweise auf den Karten. „1975 waren viele Häuser kaputt“ vereinfacht: Die Altstadt war verfallen, nicht zerstört.",
    "lernaufgabe": "„Findet zu jedem Fest die passenden Dinge und den Ort auf der Karte. Wer sorgt dafür, dass es das Fest noch gibt?“ Die Dinge geben Hinweise, aber das Zuordnen und Begründen müssen die Kinder selbst leisten.",
    "methodik": "Die Rätsel kommen vor der Karte, damit die Kinder erst Namen und Dinge kennen und dann den Ort dazulegen. Jedes Kind liest eine Festkarte, so lesen auch leisere Kinder. Ein gedrucktes Blatt mit Orten ist genauer als freies Zeichnen der Lage.",
-   "diff": "Alle ordnen Dinge zu und kleben die Karte. Basis liest eine kürzere Festkarte und klebt nur. Erweitert liest eine schwerere Festkarte und füllt zusätzlich die Tabelle Fest-Namen aus. Wer in Phase zwei sofort ein Beweiswort nennt, bekommt das Zusatzblatt.",
+   "diff": "Alle ordnen Dinge zu und kleben die Karte. Basis liest die kürzere Karte zum Sommergewinn oder die zum Zwiebelmarkt und klebt nur. Erweitert liest die Karte zum Vogelschießen oder Krämerbrückenfest und füllt zusätzlich die Tabelle auf dem Zusatzblatt aus. Wer in der Gruppe ein Beweiswort nennt, bekommt das Zusatzblatt.",
    "schwierig": "Kinder verwechseln Erfurt und Weimar, weil die Punkte nah liegen: Die Namen mit dem Finger an der großen Karte suchen. Die Armbrust wird zum Spielzeug: Nur als Bild zeigen und sagen, dass Schützen üben müssen. Ein Kind sagt, sein Fest gebe es in Thüringen nicht: danken und in die Sammlung schreiben.",
    "momente": "In der Gruppe: Sucht das Kind ein Wort auf der Karte, um die Zuordnung zu begründen? Beim Kleben: Liest es erst den Ortsnamen? Beim Gespräch: Nennt es Menschen, die das Fest tragen, oder nur Dinge?"
   }
@@ -501,34 +505,38 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schneide die Bilder aus. Klebe jedes Bild an seinen Ort.",
      "loesung": "Eisenach: Blumenwagen (Sommergewinn). Erfurt: Brücke mit Häusern (Krämerbrückenfest). Weimar: Zwiebeln (Zwiebelmarkt). Rudolstadt: Holzvogel (Vogelschießen).",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzE4IDAgMTk4IDExMCcgd2lkdGg9Jzc5MicgaGVpZ2h0PSc0NDAnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJz48cGF0aCBkPSdNOTkgNC40TDEwMC44IDQuN0wxMDAuOSA1LjdMMTAyLjMgNS4xTDEwMy40IDYuNEwxMDQuNyA2TDEwNC4yIDYuNEwxMDUuMSA2LjZMMTA0LjkgNy41TDEwMy40IDcuM0wxMDMuMSA4LjFMMTAzLjYgOS42TDEwNS41IDEwLjdMMTA1LjEgMTIuOUwxMDYuNCAxMy45TDEwNi4yIDE2LjdMMTA3LjcgMTYuOUwxMDcgMTcuNkwxMTAuMSAxNi45TDExMi42IDE4LjRMMTE1LjUgMTcuN0wxMTYuMyAxOC44TDExOS4xIDE4TDEyMCAxOS40TDEyMS44IDE5LjRMMTIyIDIxLjhMMTIzLjEgMjEuOEwxMjIuOCAyMi45TDEyNC44IDI0LjRMMTIwLjYgMjguOUwxMjEuNyAyOS4xTDEyMS43IDI5LjlMMTIzLjIgMjkuM0wxMjQuNSAzMC42TDEyNS4xIDMyLjFMMTIzLjggMzMuNEwxMjUuMSAzNS43TDEyNy4zIDM1LjdMMTI4LjEgMzQuNkwxMjkuOSAzNS45TDEzMS42IDM1LjFMMTMyLjcgMzUuOUwxMzIuOSAzNy40TDEzNC45IDM4LjFMMTM1IDM5LjFMMTM5LjQgMzguMUwxNDAuOSAzOS4yTDE0MC43IDM5LjhMMTQxLjggMzkuNkwxNDMuMyA0MC43TDE0Mi45IDQxLjdMMTQzLjkgNDEuN0wxNDQuNCA0My4yTDE0Ny40IDQyLjZMMTUwIDQzLjdMMTUwLjcgNDIuN0wxNTEuMyA0My45TDE1MiA0My43TDE1MiA0NC44TDE1NC44IDQwLjJMMTU0LjYgMzkuMUwxNTMuMSAzOS4xTDE1NC41IDM2LjFMMTU2LjQgMzUuNkwxNTcuMyAzNi44TDE1OC40IDM2LjZMMTU5IDM3LjNMMTYwLjcgMzYuNUwxNjEuMiAzNy44TDE2Mi41IDM3LjhMMTYyLjYgNDAuNEwxNjMuNyA0MEwxNjMuOSA0MUwxNjMuMiA0MS41TDE2NS4yIDQyLjNMMTY2LjMgNDEuNUwxNjYuOCA0NC45TDE2Ny45IDQ2TDE2Ny40IDQ3LjFMMTYzLjEgNDYuOEwxNjIuNyA0Ny42TDE2MS42IDQ3LjVMMTYwLjEgNTAuNUwxNTkuNCA1MC43TDE1OS40IDQ5LjZMMTU3LjcgNDkuOEwxNTYuOCA1MS40TDE1NS40IDUxLjZMMTU1LjEgNTFMMTU0LjUgNTIuMkwxNTMuMiA1MS44TDE1My40IDUzLjVMMTU0LjcgNTMuM0wxNTQuNyA1NC4xTDE1My44IDU1TDE1Mi45IDU0LjVMMTUyLjUgNTYuMkwxNTMuOCA1Ni4yTDE1My43IDU4LjdMMTU1LjcgNTkuMkwxNTUuNyA2MC41TDE1My43IDYxLjhMMTUzLjkgNjIuNEwxNTEuMyA2MkwxNTEgNjMuNUwxNDkuNSA2Mi42TDE0OSA2NS40TDE0OS45IDY1LjZMMTQ4LjEgNjYuM0wxNDcuNyA2NS40TDE0Ni44IDY1LjdMMTQ2LjggNjYuN0wxNDUuOSA2Ny4xTDE0NC43IDY2LjVMMTQ1LjMgNjQuNkwxNDQuMSA2My43TDE0NC43IDYyLjlMMTQ0LjMgNjIuNEwxNDMuMiA2My4xTDE0My42IDYzLjdMMTQxLjIgNjUuMkwxNDEuMiA2N0wxMzkuMiA2Ny44TDEzOS42IDY5LjNMMTQxLjIgNjguN0wxNDIuNiA3MS4yTDE0MS43IDcxLjVMMTQyLjEgNzIuOUwxNDEuMyA3Mi4zTDEzOS44IDczLjZMMTQxLjIgNzQuNUwxMzguOSA3NkwxMzcuMiA3Ni42TDEzNy42IDc2TDEzNS43IDc0LjlMMTM0LjYgNzUuNEwxMzUuMyA3NS44TDEzMC4zIDc2LjlMMTI4LjggNzZMMTI2LjMgNzcuOEwxMjYuMSA3Ni41TDEyNC44IDc2LjNMMTI0LjggNzQuM0wxMjMuNSA3NUwxMjIuNSA3My4zTDEyMi41IDcwLjdMMTIzLjQgNzAuNUwxMjIuOSA2OS42TDEyMCA2OS4yTDExOS4xIDY5LjhMMTE5LjEgNzEuMUwxMTYuMyA3MS44TDExNi41IDczLjFMMTE3LjUgNzguOUwxMTYuOSA3OS4xTDExNi40IDg0TDExNC42IDgyLjVMMTE0LjIgODMuOEwxMTIuNSA4Mi43TDExMiA4MS41TDExMy4xIDgwLjRMMTExLjQgNzguMkwxMDguOSA3OS41TDEwOC43IDc4LjdMMTA3LjIgNzguM0wxMDcuMiA3OS41TDEwNS4xIDc2LjhMMTAzLjUgNzcuNEwxMDIuOCA3Ni42TDEwMS4yIDc2LjhMOTguNSA3OC43TDk3LjIgNzguNUw5NyA4MC43TDk5LjEgODIuNkwxMDAuNCA4Mi42TDEwMC40IDgzLjVMMTAxLjggODMuNkwxMDIgODQuOUwxMDEgODUuOEwxMDAuMSA4NC45TDk5LjEgODUuNkw5Ny42IDg1TDk3LjQgODcuOEw5NS4xIDg2LjFMOTMuNCA4Ni41TDkyLjUgODMuOUw5My4yIDgyLjZMOTIuNSA4MS44TDkzIDgwLjNMOTEuNSA4MEw5MC40IDc4LjNMODkuOSA3OS4yTDg4LjkgNzlMODcuNiA3Ni4yTDg1LjIgNzYuNkw4NS43IDc0LjlMODMuMyA3Mi41TDgzLjEgNzAuOEw3OS40IDY5LjdMNzguMyA2Ny40TDc2IDY4TDc1LjYgNjYuN0w3Mi40IDY5LjVMNzMuMiA2Ny4xTDcyLjMgNjMuOUw3My4yIDYzTDc0LjEgNjMuNUw3Mi43IDYwLjJMNjkuMiA2MC42TDY5LjYgNjIuMUw2OSA2M0w2Ni4zIDYyLjNMNjYuNCA2MC40TDY4LjcgNTYuOEw2OC4zIDU0LjJMNjkuNCA1NC4yTDY5LjEgNTEuOUw3MCA1MUw3MS43IDUxLjJMNzIuNCA0OS45TDcxLjcgNTAuMkw3MS43IDQ5LjNMNzMuMiA0OC4zTDcxLjUgNDYuMUw2OS43IDQ2LjVMNzAuNiA0NS4yTDY5LjEgNDUuOUw2OSA0NC42TDcxLjUgNDUuMkw3My40IDQ0LjZMNzIuNSA0NC42TDcyLjUgNDMuM0w3MS43IDQyLjdMNzIuNSA0MC44TDc1LjcgNDFMNzYuNCA0MS45TDc4LjMgNDEuNUw3OC4xIDQwLjRMNzkgNDAuMkw3OC4zIDM5LjFMNzYuNCAzOC40TDc2LjQgMzYuNUw3Ny40IDM0LjhMNzUuNSAzMy41TDc3LjIgMzIuOUw3OC4xIDM1TDc4LjcgMzQuOEw3OC41IDMyLjlMNzkuNiAzMS4yTDc2LjUgMjkuN0w3Ni4xIDI4LjhMNzMuNyAyOC42TDczIDI1LjZMNzAgMjUuMUw3MCAyNC4yTDY4LjkgMjMuOEw2OC4yIDIwLjJMNzEuMiAxOC4zTDcxLjQgMTcuMkw3Mi43IDE3LjJMNzIuOSAxNi4zTDczLjYgMTcuNEw3NC40IDE2LjRMNzYuOCAxNi44TDc2LjEgMTYuMkw3Ny41IDE2TDc4LjEgMTMuOEw3OS42IDE0LjVMODEuOSAxMy4yTDgxLjkgMTIuNEw4NC4zIDEwLjdMODQuNyA3LjlMODcuMSA3LjdMODkuOSA5LjlMOTIuMSA5LjVMOTIuOSA4LjRMOTQuOSA5LjdMOTUuMyA4LjVMOTQuMiA4LjJMOTQuMiA1LjlMOTYuMSA0LjZMOTkgNC40WicgZmlsbD0nI2U4ZThlOCcgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzAuOCcvPjxwYXRoIGQ9J002MiAyM0w4Mi41IDQzLjMnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScwLjcnIGZpbGw9J25vbmUnLz48Y2lyY2xlIGN4PSc4Mi41JyBjeT0nNDMuMycgcj0nMi4yJyBmaWxsPScjMTExJy8+PHJlY3QgeD0nMjInIHk9JzMnIHdpZHRoPSc0MCcgaGVpZ2h0PSczOCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzAuOCcgc3Ryb2tlLWRhc2hhcnJheT0nMi41IDEuNScvPjx0ZXh0IHg9JzQyJyB5PSc0OC41JyBmb250LXNpemU9JzYuNicgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMxMTEnPkVpc2VuYWNoPC90ZXh0PjxwYXRoIGQ9J002MiA3N0wxMDguNSA0My4xJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMC43JyBmaWxsPSdub25lJy8+PGNpcmNsZSBjeD0nMTA4LjUnIGN5PSc0My4xJyByPScyLjInIGZpbGw9JyMxMTEnLz48cmVjdCB4PScyMicgeT0nNTcnIHdpZHRoPSc0MCcgaGVpZ2h0PSczOCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzAuOCcgc3Ryb2tlLWRhc2hhcnJheT0nMi41IDEuNScvPjx0ZXh0IHg9JzQyJyB5PScxMDIuNScgZm9udC1zaXplPSc2LjYnIGZvbnQtd2VpZ2h0PSdib2xkJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMTExJz5FcmZ1cnQ8L3RleHQ+PHBhdGggZD0nTTE3MiAyM0wxMTkuNSA0My4wJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMC43JyBmaWxsPSdub25lJy8+PGNpcmNsZSBjeD0nMTE5LjUnIGN5PSc0My4wJyByPScyLjInIGZpbGw9JyMxMTEnLz48cmVjdCB4PScxNzInIHk9JzMnIHdpZHRoPSc0MCcgaGVpZ2h0PSczOCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzAuOCcgc3Ryb2tlLWRhc2hhcnJheT0nMi41IDEuNScvPjx0ZXh0IHg9JzE5MicgeT0nNDguNScgZm9udC1zaXplPSc2LjYnIGZvbnQtd2VpZ2h0PSdib2xkJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMTExJz5XZWltYXI8L3RleHQ+PHBhdGggZD0nTTE3MiA3N0wxMTkuOCA1OC4wJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMC43JyBmaWxsPSdub25lJy8+PGNpcmNsZSBjeD0nMTE5LjgnIGN5PSc1OC4wJyByPScyLjInIGZpbGw9JyMxMTEnLz48cmVjdCB4PScxNzInIHk9JzU3JyB3aWR0aD0nNDAnIGhlaWdodD0nMzgnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScwLjgnIHN0cm9rZS1kYXNoYXJyYXk9JzIuNSAxLjUnLz48dGV4dCB4PScxOTInIHk9JzEwMi41JyBmb250LXNpemU9JzYuNicgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMxMTEnPlJ1ZG9sc3RhZHQ8L3RleHQ+PC9zdmc+",
      "ratio": 0.5555555555555556,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzE4IDAgMTk4IDQyJyB3aWR0aD0nNzkyJyBoZWlnaHQ9JzE2OCc+PHJlY3QgeD0nMjAnIHk9JzInIHdpZHRoPSc0MCcgaGVpZ2h0PSczOCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzAuNycgc3Ryb2tlLWRhc2hhcnJheT0nMi41IDEuNScvPjxzdmcgeD0nMjMnIHk9JzQnIHdpZHRoPSczNCcgaGVpZ2h0PSczNCcgdmlld0JveD0nMCAwIDY0IDY0JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNOCA0MGg0OHYxMEg4eicvPjxjaXJjbGUgY3g9JzE4JyBjeT0nNTQnIHI9JzYnLz48Y2lyY2xlIGN4PSc0NicgY3k9JzU0JyByPSc2Jy8+PHBhdGggZD0nTTU2IDQ0aDYnLz48Y2lyY2xlIGN4PScxOCcgY3k9JzE4JyByPSczJy8+PGNpcmNsZSBjeD0nMTInIGN5PScxOCcgcj0nMy40Jy8+PGNpcmNsZSBjeD0nMjQnIGN5PScxOCcgcj0nMy40Jy8+PGNpcmNsZSBjeD0nMTgnIGN5PScxMicgcj0nMy40Jy8+PGNpcmNsZSBjeD0nMTgnIGN5PScyNCcgcj0nMy40Jy8+PHBhdGggZD0nTTE4IDI3VjQwJy8+PGNpcmNsZSBjeD0nMzMnIGN5PScxMCcgcj0nMycvPjxjaXJjbGUgY3g9JzI3JyBjeT0nMTAnIHI9JzMuNCcvPjxjaXJjbGUgY3g9JzM5JyBjeT0nMTAnIHI9JzMuNCcvPjxjaXJjbGUgY3g9JzMzJyBjeT0nNCcgcj0nMy40Jy8+PGNpcmNsZSBjeD0nMzMnIGN5PScxNicgcj0nMy40Jy8+PHBhdGggZD0nTTMzIDE5VjQwJy8+PGNpcmNsZSBjeD0nNDgnIGN5PScyMCcgcj0nMycvPjxjaXJjbGUgY3g9JzQyJyBjeT0nMjAnIHI9JzMuNCcvPjxjaXJjbGUgY3g9JzU0JyBjeT0nMjAnIHI9JzMuNCcvPjxjaXJjbGUgY3g9JzQ4JyBjeT0nMTQnIHI9JzMuNCcvPjxjaXJjbGUgY3g9JzQ4JyBjeT0nMjYnIHI9JzMuNCcvPjxwYXRoIGQ9J000OCAyOVY0MCcvPjwvc3ZnPjxyZWN0IHg9JzY5JyB5PScyJyB3aWR0aD0nNDAnIGhlaWdodD0nMzgnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScwLjcnIHN0cm9rZS1kYXNoYXJyYXk9JzIuNSAxLjUnLz48c3ZnIHg9JzcyJyB5PSc0JyB3aWR0aD0nMzQnIGhlaWdodD0nMzQnIHZpZXdCb3g9JzAgMCA2NCA2NCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHBhdGggZD0nTTIgNDBoNjB2MThoLThxLTYtMTQtMTMgMGgtNnEtNy0xNC0xMyAwaC02cS03LTE0LTEyIDBIMnonLz48cGF0aCBkPSdNNiA0MFYyNmw2LThsNiA4djE0TTE4IDQwVjIybDgtMTBsOCAxMHYxOE0zNCA0MFYyOGw2LThsNiA4djEyTTQ2IDQwVjI0bDYtOGw2IDh2MTYnLz48cGF0aCBkPSdNMTAgMzBoNE0yMyAyNmg2TTM4IDMxaDRNNTAgMjhoNCcvPjwvc3ZnPjxyZWN0IHg9JzExOCcgeT0nMicgd2lkdGg9JzQwJyBoZWlnaHQ9JzM4JyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMC43JyBzdHJva2UtZGFzaGFycmF5PScyLjUgMS41Jy8+PHN2ZyB4PScxMjEnIHk9JzQnIHdpZHRoPSczNCcgaGVpZ2h0PSczNCcgdmlld0JveD0nMCAwIDY0IDY0JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMzIgNDR2MThNMjQgNjJoMTYnLz48cGF0aCBkPSdNMTggMzRxNC0xNiAxOC0xNHE0LTEwIDEyLTZsOCA0bC04IDNxMiAxOC0xMiAyMnEtMTQgMy0yMC00bC0xMiA2bDYtMTJ6Jy8+PGNpcmNsZSBjeD0nNDcnIGN5PScxOScgcj0nMS42JyBmaWxsPSdibGFjaycvPjxwYXRoIGQ9J00yOCAzMHExMC00IDE0IDQnLz48L3N2Zz48cmVjdCB4PScxNjcnIHk9JzInIHdpZHRoPSc0MCcgaGVpZ2h0PSczOCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzAuNycgc3Ryb2tlLWRhc2hhcnJheT0nMi41IDEuNScvPjxzdmcgeD0nMTcwJyB5PSc0JyB3aWR0aD0nMzQnIGhlaWdodD0nMzQnIHZpZXdCb3g9JzAgMCA2NCA2NCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHBhdGggZD0nTTMyIDJjLTYgNiA2IDEwIDAgMTZzNiAxMCAwIDE2czQgOCAwIDEyJy8+PHBhdGggZD0nTTIwIDdDMjIgMTMgMzIgMTQgMzAgMjJDMjkgMjkgMjQgMzAgMjAgMzBDMTYgMzAgMTEgMjkgMTAgMjJDOCAxNCAxOCAxMyAyMCA3WicvPjxwYXRoIGQ9J00yMCAxMnEtNiAxMCAwIDE3TTIwIDMwdjRNMjAgMzBsLTIgM00yMCAzMGwyIDMnLz48cGF0aCBkPSdNNDQgMTVDNDYgMjEgNTYgMjIgNTQgMzBDNTMgMzcgNDggMzggNDQgMzhDNDAgMzggMzUgMzcgMzQgMzBDMzIgMjIgNDIgMjEgNDQgMTVaJy8+PHBhdGggZD0nTTQ0IDIwcS02IDEwIDAgMTdNNDQgMzh2NE00NCAzOGwtMiAzTTQ0IDM4bDIgMycvPjxwYXRoIGQ9J00yMiAzMUMyNCAzNyAzNCAzOCAzMiA0NkMzMSA1MyAyNiA1NCAyMiA1NEMxOCA1NCAxMyA1MyAxMiA0NkMxMCAzOCAyMCAzNyAyMiAzMVonLz48cGF0aCBkPSdNMjIgMzZxLTYgMTAgMCAxN00yMiA1NHY0TTIyIDU0bC0yIDNNMjIgNTRsMiAzJy8+PHBhdGggZD0nTTQzIDM2QzQ1IDQyIDU1IDQzIDUzIDUxQzUyIDU4IDQ3IDU5IDQzIDU5QzM5IDU5IDM0IDU4IDMzIDUxQzMxIDQzIDQxIDQyIDQzIDM2WicvPjxwYXRoIGQ9J000MyA0MXEtNiAxMCAwIDE3TTQzIDU5djRNNDMgNTlsLTIgM000MyA1OWwyIDMnLz48L3N2Zz48L3N2Zz4=",
      "ratio": 0.21212121212121213,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
     }
    ]
   },
@@ -543,21 +551,21 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zu jedem Ort den Namen des Festes. Wer macht mit?",
-     "loesung": "Eisenach: Sommergewinn (alte und junge Menschen). Erfurt: Krämerbrückenfest (Menschen aus Erfurt). Weimar: Zwiebelmarkt (Bauern aus Heldrungen). Rudolstadt: Vogelschießen (Schützen-Vereine).",
+     "loesung": "Eisenach: Sommergewinn (alte und junge Menschen). Erfurt: Krämerbrückenfest (viele Menschen). Weimar: Zwiebelmarkt (Bauern aus Heldrungen). Rudolstadt: Vogelschießen (Schützen-Vereine).",
      "niveau": 2,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Wörter",
+     "text": "Sommergewinn, Krämerbrückenfest, Zwiebelmarkt, Vogelschießen",
      "stil": "tipp",
-     "text": "Sommergewinn, Krämerbrückenfest, Zwiebelmarkt, Vogelschießen"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ort",
@@ -593,8 +601,10 @@
      "align": "links",
      "breiten": "eigen",
      "spB": "35,0,55",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

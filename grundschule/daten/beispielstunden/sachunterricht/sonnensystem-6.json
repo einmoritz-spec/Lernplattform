@@ -326,8 +326,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Lässt alle Gruppen die Flaschen so drehen, dass die hohe Seite zur Tür zeigt. Sagt: „Jeder Tisch ist jetzt ein anderer Monat auf dem Weg um die Sonne.“\nFührt die Klasse im Uhrzeigersinn von Tisch zu Tisch. Alle gehen leise und mit den Händen auf dem Rücken, niemand fasst etwas an.\nHält bei jedem Tisch bei Neumond und fragt: „Trifft es?“\nStreicht an der Tafel zwei Tische an: „Hier sind Finsternisse möglich.“",
-    "kinder": "Gehen von Tisch zu Tisch, hocken sich hin und schauen aus der Höhe der Erde.\nRufen: „Vorbei!“ oder „Trifft!“\nStellen fest: „Nur an zwei Stellen kommt es vor.“",
+    "lehrer": "Lässt alle Gruppen die Flaschen so drehen, dass die hohe Seite zur Tür zeigt. Sagt: „Jeder Tisch ist jetzt ein anderer Monat auf dem Weg um die Sonne.“\nFührt die Klasse im Uhrzeigersinn von Tisch zu Tisch. Alle gehen leise und mit den Händen auf dem Rücken, niemand fasst etwas an.\nHält bei jedem Tisch selbst die Perle auf Neumond und fragt: „Trifft es?“\nAchtet darauf, dass alle außen neben dem Tisch stehen, nie zwischen Lampe und Erde.\nStreicht an der Tafel zwei Tische an: „Hier sind Finsternisse möglich.“",
+    "kinder": "Gehen von Tisch zu Tisch, stellen sich außen um den Tisch und schauen von der Seite auf die Erdkugel, nie zur Lampe: Liegt der Schatten darauf?\nRufen: „Vorbei!“ oder „Trifft!“\nStellen fest: „Nur an zwei Stellen kommt es vor.“",
     "medien": [
      {
       "typ": "karten",
@@ -454,7 +454,7 @@
      2,
      3
     ],
-    "lehrer": "Hängt die Vermutungen vom Anfang wieder auf: „Welche stimmt, welche nicht?“\nFragt: „Erklärt jemand, warum es nicht jeden Monat eine Finsternis gibt?“\nVerteilt Zettel: „Schreibe einen Satz mit ‚weil‘.“\nSammelt die Zettel ein.",
+    "lehrer": "Hängt die Vermutungen vom Anfang wieder auf: „Welche stimmt, welche nicht?“\nFragt: „Erklärt jemand, warum es nicht jeden Monat eine Finsternis gibt?“\nErklärt in einem Satz das Rot: „Die Lufthülle der Erde lenkt ein wenig Sonnenlicht in den Schatten.“\nVerteilt Zettel: „Schreibe einen Satz mit ‚weil‘.“ An der Tafel steht zur Hilfe: „Der Schatten geht vorbei, weil …“\nSammelt die Zettel ein.",
     "kinder": "Vergleichen und streichen: „Eine Wolke war es nicht.“\nErklären: „Die Mondbahn ist schief.“\nSchreiben: „Es passiert nicht jeden Monat, weil der Schatten meist darüber oder darunter vorbeigeht.“",
     "medien": [
      {
@@ -472,7 +472,7 @@
   ],
   "material": "1 matte LED-Kugellampe (etwa 6 cm, mindestens 1000 Lumen) auf Kiste und Tisch in der Raummitte, Verlängerungskabel und Klebeband\nJe Gruppe (6 Gruppen): 1 Styroporkugel 8 cm auf Holzstab in einer Flasche mit Sand, 1 Holzperle 2,5 cm auf Schaschlikspieß (Spitze mit Kork), 1 Drahtring 60 cm (höchstens 5 mm dick, zum Beispiel Makramee-Ring), 4 Flaschen mit Sand und Stab mit Wäscheklammer (zwei 7 cm über, zwei 7 cm unter der Erdmitte), 1 weiße Karte A5, 1 Maßband\nBlätter (etwa 14 Basis, 12 Erweitert), Zettel, Karten",
   "notizen": "Plan B\n– Raum wird nicht dunkel: Rollos und Pappe an die Fenster; sonst in Turnraum oder Flur mit drei Gruppen, die anderen rechnen die Modellkarten.\n– Ring wackelt: Klammern mit Klebeband sichern.\n– Zeit knapp: Rundgang nur an zwei Tischen, Augenschutz mündlich.\nSicherheit\n– Nicht in die Lampe schauen. Kabel festkleben, Lampe wird nur von der Lehrkraft angefasst. LED-Lampe, nicht heiß werdende Fassung.\n– Stäbe mit Kork an der Spitze. Im Dunkeln gehen alle langsam.\nErwartete Ergebnisse\n– A: beide Male vorbei. B: beide Male trifft. Rundgang: zwei von sechs Tischen.",
-  "sachanalyse": "Wie Finsternisse entstehen\n– Sonnenfinsternisse gibt es nur bei Neumond, wenn der Mondschatten auf die Erde trifft [[leisofi]] [[dlrsofi]]\n– Wer im Kernschatten steht, erlebt eine totale, wer im Halbschatten steht, eine partielle Sonnenfinsternis [[leisofi]]\n– Erreicht der Kernschatten die Erde nicht, bleibt ein Sonnenrand um den Mond sichtbar: eine ringförmige Finsternis [[leisofi]]\n– Mondfinsternisse gibt es nur bei Vollmond, wenn die Erde dem Mond das direkte Sonnenlicht nimmt [[leimofi]]\n– Eine Mondfinsternis sieht man überall dort, wo auch der Mond zu sehen ist [[leimofi]]\n– Auch im Kernschatten ist der Mond oft rötlich, weil die Erdatmosphäre Sonnenlicht in den Schatten bricht [[leimofi]]\nWarum nicht jeden Monat\n– Die Mondbahn ist etwa 5 Grad gegen die Erdbahn geneigt, darum gehen Schatten und Ziel meist aneinander vorbei [[leisofi]] [[leimofi]] [[hdamond]]\n– Der Mond kann deshalb nur etwa zweimal im Jahr eine Sonnenfinsternis verursachen [[dlrfins]]\n– Mondfinsternisse gibt es pro Jahr mindestens zwei und höchstens fünf [[leimofi]]\nGrößen und Abstände\n– Der Durchmesser der Erde ist etwa viermal so groß wie der des Mondes [[dlrfins]]\n– Der Mond misst 3476 km, die Sonne 1,4 Millionen km, und der Mond ist im Mittel 383 000 km entfernt [[dlrsofi]]\nAugen schützen\n– Schon ein kurzer ungeschützter Blick in die Sonne kann die Netzhaut bleibend schädigen [[bfssonne]]\n– Sonnenbrillen, rußige Gläser, schwarze Filmstreifen und CDs sind ungeeignet [[bfssonne]]\n– Am sichersten ist die indirekte Beobachtung, etwa mit einer Lochkamera [[bfssonne]]",
+  "sachanalyse": "Wie Finsternisse entstehen\n– Sonnenfinsternisse gibt es nur bei Neumond, wenn der Mondschatten auf die Erde trifft [[leisofi]] [[dlrsofi]]\n– Wer im Kernschatten steht, erlebt eine totale, wer im Halbschatten steht, eine partielle Sonnenfinsternis [[leisofi]]\n– Erreicht der Kernschatten die Erde nicht, bleibt ein Sonnenrand um den Mond sichtbar: eine ringförmige Finsternis [[leisofi]]\n– Mondfinsternisse gibt es nur bei Vollmond, wenn die Erde dem Mond das direkte Sonnenlicht nimmt [[leimofi]]\n– Eine Mondfinsternis sieht man überall dort, wo auch der Mond zu sehen ist [[leimofi]]\n– Auch im Kernschatten ist der Mond oft rötlich, weil die Erdatmosphäre Sonnenlicht in den Schatten bricht [[leimofi]]\nWarum nicht jeden Monat\n– Die Mondbahn ist etwa 5 Grad gegen die Erdbahn geneigt, darum gehen Schatten und Ziel meist aneinander vorbei [[leisofi]] [[leimofi]] [[hdamond]]\n– Der Mond kann deshalb nur etwa zweimal im Jahr eine Sonnenfinsternis verursachen [[dlrfins]]\n– Mondfinsternisse gibt es pro Jahr mindestens zwei und höchstens fünf [[leimofi]]\nGrößen und Abstände\n– Der Durchmesser der Erde ist etwa viermal so groß wie der des Mondes [[dlrfins]]\n– Der Mond misst 3476 km, die Sonne 1,4 Millionen km, und der Mond ist im Mittel 383 000 km entfernt [[dlrsofi]]\nAugen schützen\n– Schon ein kurzer ungeschützter Blick in die Sonne kann die Netzhaut bleibend schädigen [[bfssonne]]\n– Sonnenbrillen, rußige Gläser, schwarze Filmstreifen und CDs sind ungeeignet [[bfssonne]]\n– Am sichersten ist die indirekte Beobachtung, etwa mit einer Lochkamera [[bfssonne]]\n– Wer direkt hinschaut, braucht eine unbeschädigte, dafür gekennzeichnete Sonnenfinsternisbrille mit CE-Zeichen [[bfssonne]]\n– Hochgefährlich ist der direkte Blick durch Ferngläser, Teleskope oder Kameras [[bfssonne]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass der Mond sein Licht von der Sonne bekommt, dass er um die Erde läuft und was Neumond und Vollmond sind. Sie können zu viert mit Rollen arbeiten und mit Zentimetern messen und multiplizieren.",
   "lv": {
    "vw": [
@@ -632,7 +632,7 @@
       "bild": ""
      },
      {
-      "v": "Modell: Die Sonne ist eine Birne von 6 cm. Wirklichkeit: Sie ist etwa 109-mal so breit wie die Erde.",
+      "v": "Modell: Die Sonne ist eine Lampe von 6 cm. Wirklichkeit: Sie ist etwa 109-mal so breit wie die Erde.",
       "r": "",
       "bild": ""
      },
@@ -725,7 +725,7 @@
     1,
     2
    ],
-   "lehrer": "Sagt: „Manchmal ist der Mond weiter weg. Haltet die Perle etwa in der Mitte zwischen Lampe und Karte, rund 1 m vor die Karte. Bleibt dabei neben dem Licht.“\nFragt: „Gibt es noch einen ganz dunklen Fleck? Was würde man vom Fleck aus sehen?“\nSagt: „Dann sieht man rund um den Mond noch einen Sonnenring. Das heißt Ringfinsternis.“",
+   "lehrer": "Sagt: „Manchmal ist der Mond weiter weg. Haltet die Perle etwa in der Mitte zwischen Lampe und Karte, rund 1 m vor die Karte. Bleibt dabei neben dem Licht.“\nErinnert: „Nur überlegen, nicht zur Lampe schauen.“\nFragt: „Gibt es noch einen ganz dunklen Fleck? Was würde man vom Fleck aus sehen?“\nSagt: „Dann sieht man rund um den Mond noch einen Sonnenring. Das heißt Ringfinsternis.“",
    "kinder": "Halten die Perle weiter von der Karte weg und bemerken: „Der ganz dunkle Teil verschwindet.“\nVermuten: „Dann sieht man die Sonne am Rand noch.“",
    "medien": [
     {
@@ -769,15 +769,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Blick von oben: Male den Mond bei einer **Sonnenfinsternis** und seinen Schatten ein.",
      "loesung": "Mond links, zwischen Sonne und Erde.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' width='500' height='300' fill='none' stroke='black' stroke-width='0.7' stroke-linecap='round' stroke-linejoin='round'><path d='M1 8a22 22 0 0 1 0 44' fill='%23f5e6a0'/><text x='11' y='32' font-family='sans-serif' font-size='5.5' text-anchor='middle' fill='black' stroke='none'>Sonne</text><path d='M24 18 h11M32 16 l3 2 -3 2'/><path d='M24 42 h11M32 40 l3 2 -3 2'/><circle cx='68' cy='30' r='28' stroke-dasharray='2 2'/><circle cx='68' cy='30' r='8'/><text x='68' y='32' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Erde</text></svg>",
      "ratio": 0.6,
      "breite": 72,
@@ -785,18 +784,18 @@
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male den Mond bei einer **Mondfinsternis** ein. Male auch den Schatten der Erde.",
      "loesung": "Mond rechts, im Erdschatten.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' width='500' height='300' fill='none' stroke='black' stroke-width='0.7' stroke-linecap='round' stroke-linejoin='round'><path d='M1 8a22 22 0 0 1 0 44' fill='%23f5e6a0'/><text x='11' y='32' font-family='sans-serif' font-size='5.5' text-anchor='middle' fill='black' stroke='none'>Sonne</text><path d='M24 18 h11M32 16 l3 2 -3 2'/><path d='M24 42 h11M32 40 l3 2 -3 2'/><circle cx='68' cy='30' r='28' stroke-dasharray='2 2'/><circle cx='68' cy='30' r='8'/><text x='68' y='32' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Erde</text></svg>",
      "ratio": 0.6,
      "breite": 72,
@@ -804,21 +803,21 @@
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Trage ein: **trifft** oder **vorbei**. Prüfe mit eurem Ring.",
-     "loesung": "A: vorbei, vorbei. B: trifft, trifft.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ring",
@@ -827,19 +826,18 @@
       ],
       [
        "A: hohe Seite zur Lampe",
-       "",
-       ""
+       "[vorbei]",
+       "[vorbei]"
       ],
       [
        "B: hohe Seite zur Seite",
-       "",
-       ""
+       "[trifft]",
+       "[trifft]"
       ]
      ],
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "kh": 0,
      "align": "links",
@@ -847,28 +845,32 @@
      "spB": "44,0,0",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze die Wörter ein.",
      "text": "Die Mondbahn ist [schief].\nDer Schatten geht deshalb meist [vorbei].",
      "speicher": true,
      "laenge": "gleich",
      "reihe": [
       1,
-      0
+      2,
+      0,
+      3
      ],
      "extra": true,
      "extraAnz": 2,
      "extraText": "gerade, Wolken",
      "gsgl": "",
-     "lzahl": 2
+     "lzahl": 2,
+     "typ": "lueckentext"
     },
     {
-     "typ": "richtigfalsch",
      "anw": "Augen schützen: Kreuze an.",
-     "text": "Mit der Sonnenbrille darf ich in die Sonne schauen. = f\nDen dunklen Mond darf ich mit bloßen Augen ansehen. = r\nMit dem Fernglas darf ich in die Sonne schauen. = f"
+     "text": "Mit der Sonnenbrille darf ich in die Sonne schauen. = f\nDen dunklen Mond darf ich mit bloßen Augen ansehen. = r\nMit dem Fernglas darf ich in die Sonne schauen. = f",
+     "typ": "richtigfalsch"
     }
    ]
   },
@@ -883,15 +885,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Blick von oben: Male den Mond bei einer **Sonnenfinsternis** und seinen Schatten ein.",
      "loesung": "Mond links, zwischen Sonne und Erde.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' width='500' height='300' fill='none' stroke='black' stroke-width='0.7' stroke-linecap='round' stroke-linejoin='round'><path d='M1 8a22 22 0 0 1 0 44' fill='%23f5e6a0'/><text x='11' y='32' font-family='sans-serif' font-size='5.5' text-anchor='middle' fill='black' stroke='none'>Sonne</text><path d='M24 18 h11M32 16 l3 2 -3 2'/><path d='M24 42 h11M32 40 l3 2 -3 2'/><circle cx='68' cy='30' r='28' stroke-dasharray='2 2'/><circle cx='68' cy='30' r='8'/><text x='68' y='32' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Erde</text></svg>",
      "ratio": 0.6,
      "breite": 72,
@@ -899,18 +900,18 @@
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male den Mond bei einer **Mondfinsternis** ein. Male auch den Schatten der Erde.",
      "loesung": "Mond rechts, im Erdschatten.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' width='500' height='300' fill='none' stroke='black' stroke-width='0.7' stroke-linecap='round' stroke-linejoin='round'><path d='M1 8a22 22 0 0 1 0 44' fill='%23f5e6a0'/><text x='11' y='32' font-family='sans-serif' font-size='5.5' text-anchor='middle' fill='black' stroke='none'>Sonne</text><path d='M24 18 h11M32 16 l3 2 -3 2'/><path d='M24 42 h11M32 40 l3 2 -3 2'/><circle cx='68' cy='30' r='28' stroke-dasharray='2 2'/><circle cx='68' cy='30' r='8'/><text x='68' y='32' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Erde</text></svg>",
      "ratio": 0.6,
      "breite": 72,
@@ -918,21 +919,21 @@
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Trage ein: **trifft** oder **vorbei**. Prüfe mit eurem Ring.",
-     "loesung": "A: vorbei, vorbei. B: trifft, trifft.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ring",
@@ -941,19 +942,18 @@
       ],
       [
        "A: hohe Seite zur Lampe",
-       "",
-       ""
+       "[vorbei]",
+       "[vorbei]"
       ],
       [
        "B: hohe Seite zur Seite",
-       "",
-       ""
+       "[trifft]",
+       "[trifft]"
       ]
      ],
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "kh": 0,
      "align": "links",
@@ -961,49 +961,51 @@
      "spB": "44,0,0",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Schau dir die Seitenansicht an. Warum fallen hier beide Finsternisse aus? Zeichne die Schatten ein und erkläre.",
      "loesung": "Neumond zu hoch, Vollmond zu tief.",
      "niveau": 3,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
-     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 76' width='850' height='380' fill='none' stroke='black' stroke-width='0.7' stroke-linecap='round' stroke-linejoin='round'><path d='M2 8a32 32 0 0 1 0 64' fill='%23f5e6a0'/><text x='14' y='42' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Sonne</text><path d='M36 24 h16M49 22 l3 2 -3 2'/><path d='M36 40 h16M49 38 l3 2 -3 2'/><path d='M36 56 h16M49 54 l3 2 -3 2'/><path d='M62 24L158 56' stroke-dasharray='2.5 2'/><circle cx='110' cy='40' r='10' fill='white'/><text x='110' y='58' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Erde</text><circle cx='68' cy='26' r='4' fill='white'/><text x='68' y='17' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Neumond</text><circle cx='152' cy='54' r='4' fill='white'/><text x='150' y='68' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Vollmond</text></svg>",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 76' width='850' height='380' fill='none' stroke='black' stroke-width='0.7' stroke-linecap='round' stroke-linejoin='round'><path d='M2 8a32 32 0 0 1 0 64' fill='%23f5e6a0'/><text x='14' y='42' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Sonne</text><path d='M36 24 h16M49 22 l3 2 -3 2'/><path d='M36 40 h16M49 38 l3 2 -3 2'/><path d='M36 56 h16M49 54 l3 2 -3 2'/><path d='M62 19L158 61' stroke-dasharray='2.5 2'/><circle cx='110' cy='40' r='10' fill='white'/><text x='110' y='58' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Erde</text><circle cx='68' cy='21.6' r='4' fill='white'/><text x='68' y='13' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Neumond</text><circle cx='152' cy='58.4' r='4' fill='white'/><text x='150' y='71' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Vollmond</text></svg>",
      "ratio": 0.4470588235294118,
      "breite": 60,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "linien",
      "z": 2,
      "lin": "",
      "modus": "leer",
-     "text": ""
+     "text": "",
+     "typ": "linien"
     },
     {
-     "typ": "aufgabe",
      "anw": "Im Modell ist die Erde 8 cm breit. Die Sonne ist etwa 109-mal so breit. Wie breit wäre sie?",
      "loesung": "872 cm",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Der Mond ist 30 Erdbreiten weit weg. Wie weit wäre das im Modell?",
      "loesung": "240 cm",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

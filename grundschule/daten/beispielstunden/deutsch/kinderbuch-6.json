@@ -204,7 +204,7 @@
    },
    {
     "phase": "Erarbeitungsphase: Signaturen und Katalogkarten",
-    "min": 22,
+    "min": 25,
     "soz": [
      "pa"
     ],
@@ -216,7 +216,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Macht an einem Buch vor: „Welches Zeichen passt? Wie heißt die Autorin mit Nachnamen? Dieser Buchstabe ist der zweite Teil.“ Schreibt Zeichen und Buchstabe auf Kreppband und klebt es oben links auf den Umschlag.\nSagt: „Das nennt man Signatur. Sie sagt, wo ein Buch steht.“\nZeigt die Katalogkarte an der Tafel und füllt sie mit den Kindern aus.\nSagt: „In eurer Vierergruppe nimmt jedes Paar drei der sechs Bücher.“ Verteilt je Paar ein Kartenblatt. Geht reihum und fragt: „Wo steht der Name? Welcher ist der Nachname?“\nSammelt die fertigen Karten in einer Schachtel: „Das ist unser Katalog. Er sagt, welche Bücher wir haben.“",
+    "lehrer": "Macht an einem Buch vor: „Welches Zeichen passt? Wie heißt die Autorin mit Nachnamen? Dieser Buchstabe ist der zweite Teil.“ Schreibt Zeichen und Buchstabe auf Kreppband und klebt es oben links auf den Umschlag.\nSagt: „Das nennt man Signatur. Sie sagt, wo ein Buch steht.“\nZeigt die Katalogkarte an der Tafel und füllt sie mit den Kindern aus.\nSagt: „In eurer Vierergruppe nimmt jedes Paar drei der sechs Bücher.“ Verteilt je Paar ein Kartenblatt. Setzt bei den Basispaaren einen kleinen Klebepunkt neben den Nachnamen auf ihren drei Büchern.\nGeht reihum und fragt: „Wo steht der Name? Welcher ist der Nachname?“\nSagt nach 15 Minuten: „Wer erst ein Buch fertig hat, macht noch eines. Das dritte übernimmt ein schnelles Paar.“\nSammelt die fertigen Karten in einer Schachtel: „Das ist unser Katalog. Er sagt, welche Bücher wir haben.“",
     "kinder": "Suchen Titel und Namen auf Umschlag oder Titelseite.\nMalen das Zeichen und schreiben den Buchstaben auf das Kreppband, kleben es auf.\nSchreiben für jedes Buch eine Karte, schneiden sie aus und legen sie in die Schachtel.",
     "medien": [
      {
@@ -237,7 +237,7 @@
     "kommentar": "Signatur und Karte entstehen an demselben Buch. So verstehen die Kinder, dass die Karte auf den Platz verweist und das Zeichen am Buch dazugehört.",
     "kommentarAp": "Paare teilen sich die Arbeit nach eigener Wahl. Ein Name, den ein Kind nicht lesen kann, ist kein Fehler, sondern ein Anlass zum Nachfragen.",
     "auftrag": [
-     "22 Minuten",
+     "25 Minuten",
      "Gebt drei Büchern eine Signatur und schreibt je eine Katalogkarte.",
      "Zu zweit",
      "Musterkarte an der Tafel, Zeichen an den Kisten",
@@ -248,7 +248,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Bekommt Bücher, bei denen die Lehrkraft den Nachnamen vorher mit einem kleinen Klebepunkt markiert hat. Das Zeichen wird mit dem Finger am Kistenschild ausgesucht, beim Titel reicht das erste Wort mit drei Punkten."
+      "t": "Bekommt von der Lehrkraft einen Klebepunkt neben den Nachnamen. Das Zeichen wird mit dem Finger am Kistenschild ausgesucht, beim Titel reichen ein oder zwei wichtige Wörter mit drei Punkten."
      },
      {
       "n": "Erweitert",
@@ -258,7 +258,7 @@
    },
    {
     "phase": "Übungsphase: Die Bücher ziehen ein",
-    "min": 13,
+    "min": 10,
     "soz": [
      "ga"
     ],
@@ -270,8 +270,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Sagt: „Jetzt ziehen die Bücher ein. Jedes Buch kommt in die Kiste mit seinem Zeichen.“\nBildet danach vier Gruppen zu je sechs Kindern, je eine pro Kiste, und zeigt das Abc an der Tafel.\nSagt: „Jedes Kind nimmt ein oder zwei Bücher. Stellt euch mit den Büchern nach dem Buchstaben auf der Signatur in die Abc-Reihe. Dann stellt ihr sie in dieser Reihenfolge in die Kiste, vorne das A.“\nFragt: „Was macht ihr, wenn zwei Bücher den gleichen Buchstaben haben?“",
-    "kinder": "Tragen ihre Bücher zur richtigen Kiste.\nStellen sich nach dem Abc in eine Reihe, vergleichen Buchstaben und helfen einander.\nRäumen die Bücher ein: „Zwei mit M stehen nebeneinander.“",
+    "lehrer": "Sagt: „Jetzt ziehen die Bücher ein. Jedes Buch kommt in die Kiste mit seinem Zeichen.“\nBildet danach vier Gruppen zu je sechs Kindern, je eine pro Kiste, und zeigt das Abc an der Tafel.\nSagt: „Jedes Kind nimmt ein oder zwei Bücher. Legt die Bücher vor der Kiste nebeneinander auf den Boden, geordnet nach dem Buchstaben auf der Signatur. Dann stellt ihr sie in dieser Reihenfolge in die Kiste, vorne das A.“\nFragt: „Was macht ihr, wenn zwei Bücher den gleichen Buchstaben haben?“",
+    "kinder": "Tragen ihre Bücher zur richtigen Kiste.\nLegen eine Buchreihe nach dem Abc, vergleichen Buchstaben und helfen einander.\nRäumen die Bücher ein: „Zwei mit M stehen nebeneinander.“",
     "medien": [
      {
       "typ": "frei",
@@ -282,10 +282,10 @@
       "name": "Abc an der Tafel"
      }
     ],
-    "kommentar": "Beim Einräumen wird das Abc gebraucht und nicht nur aufgesagt. Die Reihe aus Kindern macht sichtbar, wo ein Buch zwischen zwei anderen steht.",
-    "kommentarAp": "Bewegung und gemeinsames Aufstellen lösen die Sitzphase auf. Niemand ist Verlierer, die Gruppe prüft zusammen.",
+    "kommentar": "Beim Einräumen wird das Abc gebraucht und nicht nur aufgesagt. Die Buchreihe auf dem Boden macht sichtbar, wo ein Buch zwischen zwei anderen steht.",
+    "kommentarAp": "Aufstehen, Tragen und gemeinsames Legen lösen die Sitzphase auf. Niemand ist Verlierer, die Gruppe prüft zusammen.",
     "auftrag": [
-     "13 Minuten",
+     "10 Minuten",
      "Räumt jedes Buch in seine Kiste und ordnet die Kiste nach dem Abc.",
      "In der Sechsergruppe",
      "Abc an der Tafel",
@@ -308,7 +308,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt die 8 Karten zu den Büchern auf den Suchstreifen in eine zweite Schachtel, den Katalog für Erweitert. Mischt die anderen Karten in der ersten Schachtel. Macht einen Suchauftrag vor: Karte ziehen, Signatur lesen, zur Kiste gehen, Buch holen, Titel vergleichen.\nSagt: „Danach stellt ihr das Buch wieder genau an seinen Platz. Die erledigte Karte kommt ganz unten in die Schachtel. Erst dann holt ihr eine neue Karte.“\nStellt beide Schachteln in die Mitte. An jeder Kiste suchen höchstens zwei Paare, eines links, eines rechts. Wer wartet, blättert leise im geholten Buch.\nFragt: „Woher weißt du, dass es das richtige Buch ist? Wo steht es wieder?“",
+    "lehrer": "Legt die 8 Karten zu den Büchern auf den Suchstreifen in eine zweite Schachtel, den Katalog für Erweitert. Mischt die anderen Karten in der ersten Schachtel. Macht einen Suchauftrag vor: Karte ziehen, Signatur lesen, zur Kiste gehen, Buch holen, Titel vergleichen.\nSagt: „Danach stellt ihr das Buch wieder genau an seinen Platz. Die erledigte Karte kommt ganz unten in die Schachtel. Erst dann holt ihr eine neue Karte.“\nNimmt die Karte des Suchbuchs vom Anfang heraus und hebt sie für den Schluss auf.\nStellt beide Schachteln in die Mitte. An jeder Kiste suchen höchstens zwei Paare, eines links, eines rechts. Wer wartet, blättert leise im geholten Buch.\nFragt: „Woher weißt du, dass es das richtige Buch ist? Wo steht es wieder?“",
     "kinder": "Ziehen eine fremde Katalogkarte, lesen Zeichen und Buchstaben, suchen in der Kiste.\nZeigen das Buch dem Partnerkind, das den Titel vergleicht, und stellen es zurück.\nWechseln sich beim Suchen und Prüfen ab.",
     "medien": [
      {
@@ -343,7 +343,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Vier Paare bekommen je zwei Suchstreifen nur mit dem Titel. Das Paar muss zuerst im Katalog die passende Karte finden und erst dann in die Kiste gehen."
+      "t": "Vier Paare bekommen je zwei Suchstreifen nur mit dem Titel. Das Paar findet zuerst im Katalog die passende Karte und geht erst dann zur Kiste. Danach tauschen diese Paare ihre Streifen."
      }
     ]
    },
@@ -361,7 +361,7 @@
     "tz": [
      5
     ],
-    "lehrer": "Stellt noch einmal dasselbe Suchbuch wie am Anfang zur Aufgabe. Ein Kind holt es mit der Karte.\nFragt: „Was war am Anfang anders? Was hat euch geholfen?“\nFragt: „Ein Kind stellt ein Buch in die falsche Kiste. Was passiert?“\nSagt: „In einer großen Bücherei hat jedes Buch eine Signatur aus Buchstaben und Zahlen. Den Katalog findet man dort meist im Computer.“\nDaumenprobe: „Ich kann ein Buch mit einer Signatur finden.“",
+    "lehrer": "Stellt noch einmal dasselbe Suchbuch wie am Anfang zur Aufgabe. Ein Kind holt es mit der aufgehobenen Karte.\nFragt: „Was war am Anfang anders? Was hat euch geholfen?“\nFragt: „Ein Kind stellt ein Buch in die falsche Kiste. Was passiert?“\nSagt: „In einer großen Bücherei hat jedes Buch eine Signatur aus Buchstaben und Zahlen. Den Katalog findet man dort meist im Computer.“\nDaumenprobe: „Ich kann ein Buch mit einer Signatur finden.“",
     "kinder": "Holen das Suchbuch in wenigen Sekunden.\nSagen: „Jetzt wissen wir, in welcher Kiste und an welcher Stelle es steht.“ „Ein falsches Buch findet keiner mehr.“\nZeigen mit dem Daumen.",
     "medien": [
      {
@@ -373,7 +373,7 @@
       "name": "Kisten"
      }
     ],
-    "kommentar": "Der Vergleich mit dem Anfang zeigt den Nutzen der Ordnung am gleichen Buch. Die Frage nach dem Fehlstellen prüft, ob die Kinder den Zusammenhang von Zeichen und Platz verstanden haben.",
+    "kommentar": "Der Vergleich mit dem Anfang zeigt den Nutzen der Ordnung am gleichen Buch. Die Frage nach dem falsch gestellten Buch prüft, ob die Kinder den Zusammenhang von Zeichen und Platz verstanden haben.",
     "kommentarAp": "Lob für das Zurückstellen, nicht nur für das schnelle Finden."
    }
   ],
@@ -457,15 +457,15 @@
     "tage": 1
    },
    {
-    "t": "Bei den Büchern für die Basis den Nachnamen mit einem kleinen Klebepunkt markieren",
-    "tage": 1
-   },
-   {
     "t": "Acht Titel aus den vier Themen auf die Suchstreifen schreiben",
     "tage": 1
    },
    {
     "t": "Abc an die Tafel schreiben, Decke auslegen",
+    "tage": 0
+   },
+   {
+    "t": "Kleine Klebepunkte für die Bücher der Basispaare bereitlegen",
     "tage": 0
    }
   ],
@@ -536,15 +536,15 @@
    "kommentar": "Lohnt sich, wenn alle Suchaufträge früh erledigt sind. Die Kinder prüfen die Ordnung selbst und merken, warum ein Buch am richtigen Platz stehen muss. Das Ziel ist auch ohne die Reserve erreicht."
   },
   "dida": {
-   "gegenwart": "Die Kinder haben eine Klassenbücherei oder ein Regal zu Hause und suchen dort oft ein bestimmtes Buch. Sie kennen Bücher, die verschwinden, weil sie irgendwohin zurückgestellt wurden. In der Schule oder Stadt steht vielleicht eine Bücherei, die sie bisher nur mit Erwachsenen betreten haben.",
+   "gegenwart": "In der Klasse, im Hort oder zu Hause suchen Kinder oft ein bestimmtes Buch. Sie kennen Bücher, die verschwinden, weil sie irgendwohin zurückgestellt wurden. In der Schule oder Stadt steht vielleicht eine Bücherei, die manche bisher nur mit Erwachsenen betreten haben.",
    "zukunft": "Aus Zeichen und Abc wird später die Recherche im Katalog, am Computer und mit Schlagwörtern. Die Vorstellung, dass ein Eintrag auf einen Platz verweist, hilft auch beim Inhaltsverzeichnis und beim Register. Wer eine Bücherei nutzen kann, kommt selbstständig an neue Bücher.",
    "exemplar": "Die Kisten im Klassenraum stehen für jede geordnete Sammlung, etwa die Bücherei, ein Spieleregal oder den Ordner am Computer. Exemplarisch ist die Trennung von Verzeichnis und Platz.",
    "struktur": "Drei Dinge hängen zusammen: Das Buch steht an einem Platz, das Zeichen am Buch nennt diesen Platz, und die Katalogkarte sagt, welches Buch zu welchem Zeichen gehört. Fehlt einer der Teile oder steht das Buch falsch, ist die Ordnung nutzlos. Darum gehört das Zurückstellen zum Suchen.",
    "zugang": "Der Bücherberg stellt das Problem vor Augen, ohne dass etwas erklärt werden muss. Die eigene Ordnung der Gruppen geht der vorgegebenen voraus. Mit Zeichen und Anfangsbuchstaben finden auch Kinder hinein, die noch langsam lesen.",
    "reduktion": "Aus der Signatur bleiben Thema und Anfangsbuchstabe, Zahlen und das Sachgebietssystem echter Büchereien fehlen. Vier Themen reichen für 36 Bücher. Der Katalog ist eine Schachtel mit Karten, der Computerkatalog wird nur erwähnt. Die Vereinfachung ist zulässig, weil der Verweis vom Eintrag auf den Platz erhalten bleibt.",
-   "methodik": "Erst Unordnung, dann eigene Ordnung, dann gemeinsame Zeichen: So wird die Regel als Antwort verstanden. Paare schreiben Karten, weil zwei Kinder den Namen leichter finden. Das Einräumen als Kinderreihe bringt Bewegung und übt das Abc. Suchaufträge mit fremden Karten sind echte Proben, weil das Paar das Buch nicht selbst beschriftet hat.",
+   "methodik": "Erst Unordnung, dann eigene Ordnung, dann gemeinsame Zeichen: So wird die Regel als Antwort verstanden. Paare schreiben Karten, weil zwei Kinder den Namen leichter finden. Das Einräumen über eine Buchreihe auf dem Boden bringt Bewegung und übt das Abc. Suchaufträge mit fremden Karten sind echte Proben, weil das Paar das Buch nicht selbst beschriftet hat.",
    "diff": "Alle beschriften Bücher, räumen ein und suchen. Basis hat Bücher mit markiertem Nachnamen und Karten mit Zeichen und Buchstabe. Erweitert findet den Nachnamen selbst und sucht nur nach Titel im Katalog. Die Lehrkraft entscheidet nach den ersten zehn Minuten der Kartenarbeit, wer die schwereren Suchstreifen bekommt.",
-   "schwierig": "Kinder verwechseln Vor- und Nachnamen: auf den Umschlag zeigen und fragen, welcher Name hinten steht. Ein Buch hat mehrere Namen: Es gilt der erste. Beim Suchen wühlen mehrere in einer Kiste: ein Kind sucht, das andere wartet an einer Klebelinie."
+   "schwierig": "Kinder verwechseln Vor- und Nachnamen: auf den Umschlag zeigen und fragen, welcher Name hinten steht. Ein Buch hat mehrere Namen: Es gilt der erste. Beim Suchen wühlen mehrere in einer Kiste: ein Kind sucht, das andere steht einen Schritt hinter der Kiste."
   },
   "ziele": [
    "Die Schülerinnen und Schüler können am Bücherstapel der Gruppe für andere nachvollziehbar eine Ordnung für Bücher vorschlagen.",
@@ -566,15 +566,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Fülle für jedes Buch eine Karte aus. Schneide die Karten aus.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Signatur",
@@ -599,14 +598,14 @@
      "spB": "32,0",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "abstand",
-     "h": 6
+     "h": 6,
+     "typ": "abstand"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Signatur",
@@ -631,14 +630,14 @@
      "spB": "32,0",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "abstand",
-     "h": 6
+     "h": 6,
+     "typ": "abstand"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Signatur",
@@ -663,7 +662,8 @@
      "spB": "32,0",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

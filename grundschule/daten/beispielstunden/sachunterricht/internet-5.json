@@ -36,7 +36,7 @@
     "diff": {
      "an": true,
      "basis": "an den Sätzen 1 bis 5 mit den beiden Infokarten",
-     "erw": "an den Sätzen 6 bis 9 und mit Büchern aus der Bücherei"
+     "erw": "an den Sätzen 6 bis 9 und, falls vorhanden, zusätzlich in Büchern aus der Bücherei"
     }
    },
    {
@@ -54,7 +54,7 @@
     "diff": {
      "an": true,
      "basis": "mit dem Satzanfang „Richtig ist: …“",
-     "erw": "und zusätzlich mit zwei Quellen"
+     "erw": "und zusätzlich an einem zweiten falschen Satz, jeweils mit Quelle"
     }
    },
    {
@@ -72,7 +72,7 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit den Schildern Adresse, Passwort, Kreditkarte, Foto",
+     "basis": "an sieben Karten ohne die gelbe mit den Schildern Adresse, Passwort, Kreditkarte, Foto",
      "erw": "und zusätzlich an der gelben Karte mit eigener Umformulierung"
     }
    },
@@ -112,7 +112,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Sagt vorweg: „Fips ist ein Chatbot, den ich erfunden habe. Die Antwort habe ich selbst geschrieben, so wie ein Chatbot antworten könnte.“\nLiest die Antwort mit sicherer Stimme vor.\nFragt: „Glaubt ihr das? Daumen.“ Fragt: „Was klingt besonders überzeugend?“\nFragt: „Wie könnten wir herausfinden, ob es stimmt?“",
+    "lehrer": "Sagt vorweg: „Fips ist ein Chatbot, den ich erfunden habe. Die Antwort habe ich selbst geschrieben, so wie ein Chatbot antworten könnte.“\nLiest die neun Sätze von einem Protokollblatt mit sicherer Stimme vor.\nFragt: „Glaubt ihr das? Daumen.“ Fragt: „Was klingt besonders überzeugend?“\nFragt: „Wie könnten wir herausfinden, ob es stimmt?“",
     "kinder": "Hören zu.\nZeigen den Daumen, manche zögern.\nSagen: „Die Zahlen.“ „Er hat sogar ein Buch genannt.“\nSchlagen vor: „Nachschlagen.“ „Jemanden fragen.“ „In zwei Büchern vergleichen.“",
     "medien": [
      {
@@ -172,18 +172,18 @@
      "Prüft die Sätze von Fips an Quellen und schreibt auf, wo ihr es gefunden habt.",
      "Zwei Paare in der Vierergruppe",
      "Infokarten, Bücher, Lehrkraft",
-     "Fertig, wenn alle neun Sätze ein Kreuz haben.",
+     "Fertig, wenn eure Sätze ein Kreuz haben und ihr beim anderen Paar nachgeprüft habt.",
      "Partnerkontrolle nach dem Tausch",
      "Blatt „Stimmt das, Fips?“"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Prüft die Sätze 1 bis 5 mit den beiden Infokarten und kontrolliert dann beim anderen Paar nur die Sätze 6 und 7."
+      "t": "Prüft die Sätze 1 bis 5 mit den beiden Infokarten und kontrolliert nach dem Tausch beim anderen Paar die Sätze 6 und 7. Die Sätze 8 und 9 klärt danach der Halbkreis."
      },
      {
       "n": "Erweitert",
-      "t": "Prüft die Sätze 6 bis 9, sucht zusätzlich in einem Buch und berichtigt am Ende zwei falsche Sätze."
+      "t": "Prüft die Sätze 6 bis 9, sucht zusätzlich in einem Buch, falls eines da ist, und berichtigt am Ende zwei falsche Sätze, bei Aufgabe 2 und auf der Rückseite."
      }
     ]
    },
@@ -226,8 +226,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Ruft Sätze vom Mond. Bei „stimmt“ strecken sich alle, bei „stimmt nicht“ gehen alle in die Hocke, bei „weiß ich nicht“ legen sie die Hände auf den Kopf.",
-    "kinder": "Hören, entscheiden und zeigen mit dem Körper.",
+    "lehrer": "Ruft nacheinander: „Der Mond hat Krater.“ (stimmt) „Der Mond leuchtet selbst.“ (stimmt nicht) „1969 waren zum ersten Mal Menschen auf dem Mond.“ (stimmt) „Der Mond braucht ein Jahr für eine Runde um die Erde.“ (stimmt nicht) „Fips hat ein Lieblingsessen.“ (weiß ich nicht)\nSagt: „Bei stimmt streckt ihr euch, bei stimmt nicht geht ihr in die Hocke, bei weiß ich nicht legt ihr die Hände auf den Kopf.“",
+    "kinder": "Stehen auf, hören jeden Satz, entscheiden und zeigen es mit dem Körper.",
     "medien": [],
     "kommentar": "Nach langem Sitzen bewegen sich alle. „Weiß ich nicht“ bleibt eine erlaubte Antwort."
    },
@@ -245,13 +245,18 @@
     "tz": [
      3
     ],
-    "lehrer": "Fragt: „Fips fragt euch nach eurem Namen und eurer Adresse. Was macht ihr?“\nVerteilt Eingabekarten und lässt in Grün, Gelb und Rot ordnen.\nErklärt: „KI-Programme sammeln viele Daten. Fremde können Eingaben auslesen.“\nFragt bei Gelb: „Wie fragt man ohne Namen?“",
-    "kinder": "Vermuten: „Nicht sagen.“\nOrdnen die acht Karten und begründen: „Die Adresse gehört mir.“\nSchreiben die Nummern auf das Blatt.\nFormulieren die gelbe Frage neu: „Was hilft bei Bauchweh bei Kindern? Ich frage auch Erwachsene.“",
+    "lehrer": "Fragt: „Fips fragt euch nach eurem Namen und eurer Adresse. Was macht ihr?“\nVerteilt Eingabekarten und Schilder und lässt unter Grün, Gelb und Rot ordnen.\nErklärt: „KI-Programme sammeln viele Daten. Fremde können Eingaben auslesen.“\nFragt bei Gelb: „Wie fragt man ohne Namen?“",
+    "kinder": "Vermuten: „Nicht sagen.“\nOrdnen die Karten und begründen: „Die Adresse gehört mir.“\nSchreiben die Nummern auf das Blatt (Aufgabe 1) und bei einer roten Karte das Warum (Aufgabe 2).\nFormulieren die gelbe Frage neu: „Was kann Bauchweh bei Kindern sein?“ und sagen: „Bei Tim muss ein Erwachsener nachsehen.“",
     "medien": [
      {
       "typ": "karten",
       "ref": "k3",
       "name": "Eingabekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Ampel und Schilder"
      },
      {
       "typ": "blatt",
@@ -272,11 +277,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Ordnet nur die Karten 1 bis 5 und nutzt die Schilder mit den Wörtern Adresse, Passwort, Karte, Foto."
+      "t": "Ordnet die Karten 1 bis 5, 7 und 8 und legt die Schilder Adresse, Passwort, Kreditkarte und Foto an die passenden roten Karten."
      },
      {
       "n": "Erweitert",
-      "t": "Ordnet alle acht Karten und schreibt die gelbe Frage ohne Namen neu."
+      "t": "Ordnet alle acht Karten und schreibt die gelbe Frage ohne Namen neu auf die Rückseite."
      }
     ]
    },
@@ -295,8 +300,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Erklärt: „Stimmen können nachgemacht werden. Dafür reichen wenige Sekunden bis Minuten Tonaufnahme.“\nSagt: „Alle Anrufe hier sind erfunden. Ihr dürft jederzeit Stopp sagen.“\nMacht vor: Anrufer hinter dem Heft, Angerufene sagt: „Ich lege auf und rufe dich auf deiner Nummer an.“\nVerteilt Anruferkarten. Ruft alle 3 Minuten „Wechsel“.\nFragt am Ende: „Was war schwer, ruhig zu bleiben?“",
-    "kinder": "Hören zu und fragen nach.\nSpielen zu dritt: Anrufer, Angerufene, Beobachter.\nDer Anrufer drängt mit der Karte. Die Angerufene legt auf, ruft auf der bekannten Nummer zurück oder fragt einen Erwachsenen.\nDer Beobachter prüft: Nichts verraten? Rückfrage? Ruhig?\nSagen: „Er hat so gedrängt. Das macht Stress.“",
+    "lehrer": "Erklärt: „Stimmen können nachgemacht werden. Dafür reichen wenige Sekunden bis Minuten Tonaufnahme.“\nSagt: „Alle Anrufe hier sind erfunden. Ihr dürft jederzeit Stopp sagen.“\nMacht vor: Anrufer hinter dem Heft, Angerufene sagt: „Ich lege auf und rufe dich auf deiner Nummer an.“\nVerteilt Anruferkarten. Stellt vier Rollen vor und ruft alle zweieinhalb Minuten „Wechsel“.\nFragt am Ende: „Was war schwer daran, ruhig zu bleiben?“\nLässt den eigenen Rückfrage-Satz aufschreiben (Aufgabe 3).",
+    "kinder": "Hören zu und fragen nach.\nSpielen zu viert: Anrufer, Angerufene, Beobachter und eine erwachsene Person, die gefragt werden darf.\nDer Anrufer drängt mit der Karte. Die Angerufene legt auf, ruft auf der bekannten Nummer zurück oder fragt einen Erwachsenen.\nDer Beobachter prüft: Nichts verraten? Rückfrage? Ruhig?\nSagen: „Er hat so gedrängt. Das macht Stress.“\nSchreiben ihren Rückfrage-Satz auf.",
     "medien": [
      {
       "typ": "karten",
@@ -311,9 +316,9 @@
     ],
     "kommentar": "Erst das Üben macht die Rückfrage abrufbar, wenn jemand drängt. Die Beobachterrolle hält die Regel sichtbar.",
     "auftrag": [
-     "12 Minuten",
+     "10 Minuten",
      "Spielt den Anruf und antwortet mit einer Rückfrage.",
-     "Zu dritt",
+     "Zu viert",
      "Satzstreifen an der Tafel",
      "Fertig, wenn jedes Kind einmal angerufen wurde.",
      "Beobachter mit drei Prüffragen",
@@ -358,9 +363,9 @@
     "kommentar": "Die Kinder urteilen ausgewogen: nicht verbieten, sondern prüfen und schützen."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 Lexikonkarte, 1 Sachbuchkarte, 1 Satz Eingabekarten, 1 Satz Anruferkarten\nJe Kind: Blatt „Stimmt das, Fips?“, Blatt „Was gebe ich ein?“\n3 bis 6 Kindersachbücher oder Lexika zum Mond, falls vorhanden (vorher geprüft)\nTafel oder Plakat mit den drei Spalten, Satzstreifen mit dem Rückfrage-Satz",
-  "notizen": "Plan B\n– Keine Bücher: die zwei Infokarten reichen für alle Sätze.\n– Zeit knapp: beim Anrufspiel nur zwei Runden, Regel als Hausaufgabe.\nErwartete Ergebnisse\n– Stimmt: 1, 3, 4, 5, 8. Stimmt nicht: 2 (Sonnenlicht wird zurückgeworfen), 6 (12 Menschen), 7 (rund 27 Tage). Nicht gefunden: 9, das Buch ist erfunden.\n– Karten: Grün 1, 2, 8, Gelb 6, Rot 3, 4, 5, 7.\nSicherheit und Organisation\n– Kein Kind braucht ein Gerät oder ein Konto. Keine echten Namen, Adressen oder Nummern sagen.\n– Anrufszenen ruhig halten, niemand muss mitspielen, Stopp gilt sofort.\n– Fragt ein Kind, ob das zu Hause passiert ist, allein in Ruhe sprechen.",
-  "sachanalyse": "KI und Chatbots\n– KI-Inhalte lassen sich zunehmend schwer von echten Informationen und Bildern unterscheiden [[klkiam]]\n– Chatbots erfinden mitunter Inhalte und Quellen, das heißt Halluzination [[klkiam]]\n– Sie stützen sich etwa auf Quellen, die sie frei erfunden haben [[bsiki]]\nDaten schützen\n– KI-Anwendungen erfassen große Datenmengen, auf die es auch Cyberkriminelle abgesehen haben können [[bsiki]]\n– Angreifer versuchen zum Beispiel, die Eingaben auszulesen [[bsiki]]\n– Adresse, Passwörter und Kreditkartendaten sollten nicht in falsche Hände geraten und gehören nicht ins Eingabefeld [[bsiki]]\n– Bilder einer Person dürfen nicht ohne ihre Zustimmung veröffentlicht werden [[bsicy]]\nGefälschte Stimmen\n– Deepfakes sind realistisch wirkende, aber gefälschte Bilder, Videos oder Tonaufnahmen [[bpbdeep]]\n– Für glaubhafte Fälschungen reichen wenige Minuten bis wenige Sekunden Video oder Ton [[bpbdeep]]\n– Kriminelle ahmen auch Stimmen am Telefon nach [[bsiki]]\n– Wer Verdacht schöpft, fragt bei der Person auf anderem Weg nach [[bsiki]]",
+  "material": "Je Gruppe (6 Gruppen): 1 Lexikonkarte, 1 Sachbuchkarte, 1 Satz Eingabekarten, 1 Satz Ampel und Schilder, 1 Satz Anruferkarten\nJe Kind: Blatt „Stimmt das, Fips?“, Blatt „Was gebe ich ein?“\n3 bis 6 Kindersachbücher oder Lexika zum Mond, falls vorhanden (vorher geprüft)\nTafel oder Plakat mit den drei Spalten, Satzstreifen mit dem Rückfrage-Satz",
+  "notizen": "Plan B\n– Keine Bücher: die zwei Infokarten reichen für alle Sätze.\n– Zeit knapp: beim Anrufspiel nur zwei Runden mit getauschten Gruppenrollen, Regel als Hausaufgabe.\nErwartete Ergebnisse\n– Stimmt: 1, 3, 4, 5, 8. Stimmt nicht: 2 (Sonnenlicht wird zurückgeworfen), 6 (12 Menschen), 7 (rund 27 Tage). Nicht gefunden: 9, das Buch ist erfunden.\n– Karten: Grün 1, 2, 8, Gelb 6, Rot 3, 4, 5, 7.\nSicherheit und Organisation\n– Kein Kind braucht ein Gerät oder ein Konto. Keine echten Namen, Adressen oder Nummern sagen.\n– Anrufszenen ruhig halten, niemand muss mitspielen, Stopp gilt sofort.\n– Fragt ein Kind, ob das zu Hause passiert ist, allein in Ruhe sprechen.",
+  "sachanalyse": "KI und Chatbots\n– KI-Inhalte lassen sich zunehmend schwer von echten Informationen und Bildern unterscheiden [[klkiam]]\n– Chatbots erfinden mitunter Inhalte und Quellen, das heißt Halluzination [[klkiam]]\n– Sie stützen sich etwa auf Quellen, die sie frei erfunden haben [[bsiki]]\nDaten schützen\n– KI-Anwendungen erfassen große Datenmengen, auf die es auch Cyberkriminelle abgesehen haben können [[bsiki]]\n– Angreifer versuchen zum Beispiel, die Eingaben auszulesen [[bsiki]]\n– Adresse, Passwörter und Kreditkartendaten sollten nicht in falsche Hände geraten und gehören nicht unüberlegt ins Eingabefeld [[bsiki]]\n– Bilder einer Person dürfen nicht ohne ihre Zustimmung veröffentlicht werden [[bsicy]]\nGefälschte Stimmen\n– Deepfakes sind realistisch wirkende, aber gefälschte Bilder, Videos oder Tonaufnahmen [[bpbdeep]]\n– Für glaubhafte Fälschungen reichen wenige Minuten bis wenige Sekunden Video oder Ton [[bpbdeep]]\n– Kriminelle ahmen auch Stimmen am Telefon nach [[bsiki]]\n– Wer Verdacht schöpft, fragt bei der Person auf anderem Weg nach [[bsiki]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sachtexte und suchen darin eine Angabe. Ein Sachbuch mit Inhaltsverzeichnis ist bekannt. Erfahrungen mit Chatbots sind nicht nötig.",
   "lv": {
    "vw": [
@@ -550,10 +555,55 @@
     ]
    },
    {
+    "id": "k7",
+    "name": "Ampel und Schilder",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Grün: darf hinein",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Gelb: nachdenken",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Rot: nicht hinein",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Adresse",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Passwort",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kreditkarte",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Foto",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
     "id": "k6",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Antwort von Fips: Beispiel, erfunden\n\nstimmt          stimmt nicht          nicht gefunden\n\n\n\nKlingt klug ist kein Beweis.\nPrüfe an einer Quelle.\nAdresse, Passwort, Karte: nicht eingeben.\nStimme am Telefon: „Ich lege auf und rufe dich auf deiner Nummer an.“"
+    "text": "Antwort von Fips: Beispiel, erfunden\n\nstimmt          stimmt nicht          nicht gefunden\n\n\n\nKlingt klug ist kein Beweis.\nPrüfe an einer Quelle.\nAdresse, Passwort, Karte: nicht eingeben.\nBeobachter: Nichts verraten? Rückfrage? Ruhig?\nStimme am Telefon: „Ich lege auf und rufe dich auf deiner Nummer an.“"
    }
   ],
   "reserve": {
@@ -591,7 +641,7 @@
    "reduktion": "Ausgewählt sind erfundene Antworten, erfundene Quellen, private Angaben und nachgemachte Stimmen. Wie ein Sprachmodell rechnet, Bilder erzeugen, Urheberrecht und Altersgrenzen bleiben weg. Fips hat feste Fehler, echte Chatbots machen andere. Das Prüfverfahren bleibt aber gleich.",
    "lernaufgabe": "„Du bist Faktenprüfer: Welche Sätze von Fips stimmen, welche nicht, und woher weißt du das? Und was darf Fips von dir wissen?“ Die Aufgabe verlangt Nachsehen statt Raten und führt zu einer eigenen Regel.",
    "methodik": "Erst hören, dann prüfen, dann schützen: Der Zweifel aus dem Einstieg trägt die Werkstatt. Die Infokarten ersetzen ein Gerät, das Kinder ohne Konto nicht brauchen. Das Anrufspiel kommt zuletzt, weil die Regel nun nicht mehr gelesen, sondern geübt wird.",
-   "diff": "Alle prüfen Sätze, ordnen Karten und spielen den Anruf. Basis prüft die Sätze 1 bis 5 mit den Infokarten und hat Schilder und Satzstreifen. Erweitert prüft 6 bis 9 mit Büchern, schreibt die gelbe Frage neu und begründet frei. Wer nach fünf Minuten noch keine Stelle gefunden hat, bekommt den Satz gezeigt, in dem sie steht.",
+   "diff": "Alle prüfen Sätze, ordnen Karten und spielen den Anruf. Basis prüft die Sätze 1 bis 5 mit den Infokarten, ordnet sieben Karten mit Schildern und liest den Rückfrage-Satz ab. Erweitert prüft 6 bis 9 mit Büchern, schreibt die gelbe Frage neu und begründet frei. Wer nach fünf Minuten noch keine Stelle gefunden hat, bekommt den Satz gezeigt, in dem sie steht.",
    "schwierig": "Ein Kind kreuzt nach Gefühl an: nach der Fundstelle fragen. „Nicht gefunden“ wird als „falsch“ gelesen: am Satz 9 die Unterschiede klären. Ein Kind berichtet von einem echten Betrugsanruf: ernst nehmen, loben, dass es erzählt, und später mit den Eltern sprechen.",
    "momente": "Beim Einstieg: Zweifelt das Kind trotz sicherer Stimme? In der Werkstatt: Nennt es den Fundort oder rät es? Bei den Karten: Trennt es Frage und Angabe über eine Person? Beim Anruf: Legt es auf und fragt auf anderem Weg nach?"
   },
@@ -614,19 +664,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Beispiel: Antwort des erfundenen Chatbots Fips auf „Erzähl mir etwas über den Mond!“",
      "text": "Gern! Ich weiß alles über den Mond.\n**1** Der Mond ist im Mittel etwa 384 000 Kilometer von der Erde entfernt.\n**2** Er leuchtet selbst, wie eine kleine Sonne.\n**3** Auf dem Mond gibt es viele Krater.\n**4** Dort gibt es keine Luft zum Atmen.\n**5** Im Jahr 1969 betraten zum ersten Mal Menschen den Mond.\n**6** Bis heute waren über 100 Menschen auf dem Mond.\n**7** Für eine Runde um die Erde braucht der Mond ein ganzes Jahr.\n**8** Fußabdrücke bleiben auf dem Mond sehr lange erhalten.\n**9** Das steht im „Großen Mondbuch“ von Professor Lorbeer auf Seite 212.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüfe jeden Satz an einer Quelle. Kreuze an. Bei Wo schreibst du L (Lexikonkarte), S (Sachbuchkarte) oder B (Buch). Nicht gefunden heißt nicht falsch.",
+     "loesung": "",
+     "niveau": 1,
      "z": 0,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Satz",
@@ -642,25 +694,25 @@
       ],
       [
        "stimmt",
+       "[x]",
+       "",
+       "[x]",
+       "[x]",
+       "[x]",
        "",
        "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
+       "[x]",
        ""
       ],
       [
        "stimmt nicht",
        "",
+       "[x]",
        "",
        "",
        "",
-       "",
-       "",
-       "",
+       "[x]",
+       "[x]",
        "",
        ""
       ],
@@ -674,37 +726,41 @@
        "",
        "",
        "",
-       ""
+       "[x]"
       ],
       [
        "Wo? L, S, B",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
+       "[L]",
+       "[L]",
+       "[S]",
+       "[S]",
+       "[L]",
+       "[S]",
+       "[L]",
+       "[S]",
+       "[–]"
       ]
      ],
      "zl": 5,
      "sp": 10,
      "kopf": true,
-     "breiten": "eigen",
-     "spB": "32,16,16,16,16,16,16,16,16,0",
      "zh": 9,
      "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "32,16,16,16,16,16,16,16,16,0",
      "ganz": true,
-     "align": "links"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wähle einen falschen Satz. Schreibe ihn richtig auf und nenne deine Quelle.",
      "loesung": "z. B.: Der Mond leuchtet nicht selbst. (Lexikonkarte)",
+     "niveau": 2,
      "z": 2,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -719,14 +775,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Ordne die Eingabekarten. Schreibe die Nummern in die Spalten.",
-     "loesung": "Grün: 1, 2, 8. Gelb: 6. Rot: 3, 4, 5, 7.",
+     "loesung": "",
+     "niveau": 1,
      "z": 0,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Grün: darf hinein",
@@ -734,41 +790,47 @@
        "Rot: nicht hinein"
       ],
       [
-       "",
-       "",
-       ""
+       "[1, 2, 8]",
+       "[6]",
+       "[3, 4, 5, 7]"
       ]
      ],
      "zl": 2,
      "sp": 3,
      "kopf": true,
-     "breiten": "eigen",
-     "spB": "58,58,0",
      "zh": 22,
      "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "58,58,0",
      "ganz": true,
-     "align": "links"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zu einer roten Karte, warum sie nicht hineingehört.",
      "loesung": "z. B. Passwörter und Adressen können ausgelesen werden.",
+     "niveau": 2,
      "z": 3,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Am Telefon drängt jemand: „Sag mir schnell das Passwort!“ Schreibe deinen Satz für die Rückfrage.",
      "loesung": "z. B. Ich lege auf und rufe dich auf deiner Nummer an.",
+     "niveau": 2,
      "z": 3,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Deine Regel für kluges Prüfen. Begründe sie.",
      "loesung": "z. B. Ich prüfe an einer zweiten Quelle, weil die KI erfinden kann.",
+     "niveau": 3,
      "z": 4,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

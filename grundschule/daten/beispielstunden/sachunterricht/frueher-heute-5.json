@@ -163,8 +163,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt eine Schnur mit den Karten „1949“, „1961“, „1989“, „1990“, „heute“ aus und verteilt fünf Ereigniskarten an fünf Kinder.\nLässt sie zuordnen und von der Klasse prüfen.\nFragt: „Eine Frau wurde 1978 geboren. Wie alt war sie 1986? Wie alt ist sie heute?“\nStellt zwei ausgedachte Personen vor: „Frau Seidel und Herr Brandt gibt es nicht. Ich habe sie nach belegten Angaben erfunden, damit wir üben können, ohne über echte Familien zu reden.“",
-    "kinder": "Legen die Karten: 1949 DDR gegründet, 1961 Mauer gebaut, 1989 Grenze geöffnet, 1990 Deutschland vereint, heute.\nRechnen: 1986 war sie 8, heute ist sie 48.\nFragen nach: „Kennen die das wirklich?“",
+    "lehrer": "Legt eine Schnur mit den Karten „1949“, „1961“, „1989“, „1990“, „heute“ aus und verteilt die vier Ereigniskarten an vier Kinder.\nLässt sie zuordnen. Die anderen zeigen mit dem Daumen, ob jede Karte richtig liegt.\nFragt: „Eine Frau wurde 1978 geboren. Wie alt war sie 1986? Wie alt ist sie heute?“\nStellt zwei ausgedachte Personen vor: „Frau Seidel und Herr Brandt gibt es nicht. Ich habe sie nach belegten Angaben erfunden, damit wir üben können, ohne über echte Familien zu reden.“",
+    "kinder": "Legen die Karten: 1949 DDR gegründet, 1961 Mauer gebaut, 1989 Grenze geöffnet, 1990 Deutschland vereint, heute.\nRechnen: 1986 war sie 8. Heute ist sie fast 50.\nFragen nach: „Kennen die das wirklich?“",
     "medien": [
      {
       "typ": "karten",
@@ -303,7 +303,7 @@
      2,
      3
     ],
-    "lehrer": "Hängt die Urteilskarten in vier Ecken.\nLiest nacheinander die Sätze 4, 8, 11 und 5 vor. Die Kinder gehen in die Ecke, die sie für richtig halten.\nBittet das Paar, das den Satz bearbeitet hat: „Lest eure Karte vor.“ Wer überzeugt wurde, darf die Ecke wechseln.\nFragt am Ende: „Wie kann es sein, dass beide Recht haben, obwohl sie Verschiedenes erzählen?“",
+    "lehrer": "Hängt die Urteilskarten in vier Ecken.\nLiest nacheinander die Sätze 4, 8, 11 und 5 vor. Die Kinder gehen in die Ecke, die sie für richtig halten.\nBittet das Paar, das den Satz bearbeitet hat: „Lest eure Karte vor.“ Wer überzeugt wurde, darf die Ecke wechseln.\nFragt am Ende: „Wie kann es sein, dass beide Recht haben, obwohl sie Verschiedenes erzählen?“ Schreibt als Hilfe an die Tafel: „Sie haben Verschiedenes erlebt, denn …“",
     "kinder": "Gehen in eine Ecke, begründen und wechseln, wenn die Karte etwas anderes zeigt.\nErklären: „Satz 4 passt nur zum Teil, weil die Eltern oft Druck bekamen.“\nAntworten: „Jeder hat etwas anderes erlebt.“, „Sie erinnern sich an andere Sachen.“",
     "medien": [
      {
@@ -333,7 +333,7 @@
      4,
      3
     ],
-    "lehrer": "Verteilt das dritte Blatt und zeigt die Satzanfänge.\nSagt: „Schreibt, was für Kinder gut sein konnte, was schwer war und was ihr nicht wissen könnt. Nennt zu jeder Seite den Buchstaben einer Karte.“\nLässt die Belegkarten auf dem Tisch liegen.\nHilft Kindern, die nur eine Seite nennen: „Such eine Karte, die etwas anderes zeigt.“",
+    "lehrer": "Verteilt das dritte Blatt und zeigt die Satzanfänge.\nSagt: „Schreibt, was für Kinder gut sein konnte, was schwer war und was ihr nicht wissen könnt. Nennt zu jeder Seite den Buchstaben einer Karte.“\nLässt beide Paare ihre Karten in die Tischmitte legen, sodass alle zehn Karten zur Wahl stehen: „Ihr dürft auch Karten des anderen Paares nutzen. Lest sie zuerst.“\nHilft Kindern, die nur eine Seite nennen: „Such eine Karte, die etwas anderes zeigt.“",
     "kinder": "Schreiben drei oder vier Sätze, etwa: „Gut war für viele, dass Kindergartenplätze nichts kosteten (A). Schwer war, dass man nicht überallhin reisen durfte (F).“\nSchreiben auf, was offen bleibt.",
     "medien": [
      {
@@ -352,7 +352,7 @@
      "12 Minuten",
      "Schreibe dein Urteil mit einer guten und einer schweren Seite.",
      "Jedes Kind für sich",
-     "Satzanfänge, Belegkarten auf dem Tisch",
+     "Satzanfänge, alle zehn Belegkarten auf dem Tisch",
      "Fertig, wenn beide Seiten mit Buchstaben dastehen.",
      "Partnerkontrolle: Sind beide Seiten da?",
      "Blatt „Mein Urteil“, Aufgabe 1"
@@ -364,7 +364,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Vier Sätze, dazu: Warum erzählen zwei Menschen dieselbe Zeit verschieden?"
+      "t": "Vier Sätze: eine gute Seite, eine schwere Seite, was offen bleibt und ein Grund, warum zwei Menschen dieselbe Zeit verschieden erzählen."
      }
     ]
    },
@@ -734,21 +734,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Ausgedacht",
+     "text": "Frau Seidel gibt es nicht. Sie wurde für diese Stunde erfunden: geboren 1978, aufgewachsen in Gera.",
      "stil": "info",
-     "text": "Frau Seidel gibt es nicht. Sie wurde für diese Stunde erfunden: geboren 1978, aufgewachsen in Gera."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
-     "anw": "Prüfe jeden Satz mit den Belegkarten. Trage den Buchstaben ein (oder einen Strich) und schreibe: passt, zum Teil, Gefühl oder offen.",
+     "anw": "Prüfe jeden Satz mit den Belegkarten. Trage den Buchstaben ein (oder einen Strich) und schreibe: passt, zum Teil, Gefühl, Meinung oder offen.",
      "loesung": "1 A passt, 2 B passt, 3 Gefühl, 4 C zum Teil, 5 offen, 6 E passt",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nr.",
@@ -764,7 +764,7 @@
       ],
       [
        "2",
-       "Am Samstag hatten wir auch Schule, aber nur bis mittags.",
+       "Am Samstag hatten wir auch Schule.",
        "[B]",
        "[passt]"
       ],
@@ -788,7 +788,7 @@
       ],
       [
        "6",
-       "Für manche Sachen mussten wir lange anstehen.",
+       "Manche Sachen gab es bei uns nur selten zu kaufen.",
        "[E]",
        "[passt]"
       ]
@@ -801,8 +801,10 @@
      "align": "links",
      "breiten": "eigen",
      "spB": "12,0,18,32",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -817,21 +819,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Ausgedacht",
+     "text": "Herr Brandt gibt es nicht. Er wurde für diese Stunde erfunden: geboren 1971, aufgewachsen in einem Dorf in Thüringen.",
      "stil": "info",
-     "text": "Herr Brandt gibt es nicht. Er wurde für diese Stunde erfunden: geboren 1971, aufgewachsen in einem Dorf in Thüringen."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
-     "anw": "Prüfe jeden Satz mit den Belegkarten. Trage den Buchstaben ein (oder einen Strich) und schreibe: passt, zum Teil, Gefühl oder offen.",
+     "anw": "Prüfe jeden Satz mit den Belegkarten. Trage den Buchstaben ein (oder einen Strich) und schreibe: passt, zum Teil, Gefühl, Meinung oder offen.",
      "loesung": "7 G passt, 8 D passt (so etwas gab es; ob es bei ihm genau daran lag, weiß nur er), 9 F passt, 10 offen, 11 G zum Teil, 12 Meinung",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nr.",
@@ -884,8 +886,10 @@
      "align": "links",
      "breiten": "eigen",
      "spB": "12,0,18,32",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -900,20 +904,20 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Wie war eine Kindheit in der DDR? Schreibe über eine gute und eine schwere Seite. Nenne Kartenbuchstaben. Satzanfänge: Gut war für viele … Schwer war … Nicht wissen kann ich …",
      "loesung": "Zum Beispiel: Gut war für viele, dass es einen kostenlosen Kindergartenplatz gab (A). Schwer war, dass man nicht überallhin reisen durfte (F). Nicht wissen kann ich, ob alle es so empfunden haben.",
      "niveau": 0,
      "z": 8,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zwei Fragen an einen Menschen, der dabei war. Eine nach etwas Schönem, eine nach etwas Schwerem. Anfänge: Woran erinnern Sie sich …? Wie war es für Sie, als …?",
      "loesung": "Zum Beispiel: Woran erinnern Sie sich gern aus Ihrer Schulzeit? Was war damals für Sie schwer?",
      "niveau": 0,
      "z": 6,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

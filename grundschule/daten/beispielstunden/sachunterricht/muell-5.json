@@ -143,7 +143,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Verteilt je Vierergruppe einen Satz Zwillingskarten.\nSagt: „Immer zwei Dinge sehen sich ähnlich. Legt Paare. Dann trennt: Was braucht Strom, was nicht?“\nSagt: „Findet ein Zeichen, an dem man es erkennt.“\nGeht herum und fragt: „Woran habt ihr das beim Teddy gemerkt?“\nSammelt nach 8 Minuten die Regeln und schreibt: Stecker, Batterie, Kabel.\nErgänzt: „Auch Schränke oder Sessel mit eingebautem Licht zählen dazu.“",
+    "lehrer": "Verteilt je Vierergruppe einen Satz Zwillingskarten.\nSagt: „Immer zwei Dinge sehen sich ähnlich. Legt Paare. Dann trennt: Was braucht Strom, was nicht?“\nSagt: „Findet ein Zeichen, an dem man es erkennt.“\nGeht herum und fragt: „Woran habt ihr das beim Teddy gemerkt?“\nSammelt nach 9 Minuten die Regeln, schreibt „Stecker, Batterie, Kabel“ an und zeichnet je ein kleines Zeichen dazu.\nErklärt: „Ein Akku ist eine Batterie, die man wieder laden kann.“\nErgänzt: „Auch Schränke oder Sessel mit eingebautem Licht zählen dazu.“",
     "kinder": "Legen sechs Paare und trennen in zwei Reihen.\nSuchen die Regel, zum Beispiel: „Alles mit Batterie oder Kabel.“\nZeigen beim Besprechen ein Beispiel: „Die singende Karte hat eine Batterie, die Postkarte nicht.“",
     "medien": [
      {
@@ -170,7 +170,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Bekommt das Merkbild Stecker, Batterie, Kabel an der Tafel gezeigt und sortiert zuerst nur die sechs Dinge mit Strom heraus."
+      "t": "Sortiert zuerst nur die Dinge heraus, die Strom brauchen. Wer nach drei Minuten keine Regel findet, bekommt das Merkbild mit Stecker, Batterie und Kabel an der Tafel gezeigt."
      },
      {
       "n": "Erweitert",
@@ -193,7 +193,7 @@
      2,
      3
     ],
-    "lehrer": "Hält ein altes Ladekabel hoch: „Warum nicht einfach in den Restmüll?“\nVerteilt je Gruppe die Wegstreifen und die Karten „Schatz oder Gift“.\nSagt: „Ordnet den Weg. Dann legt jede Schatz- und Giftkarte in Schatz oder Gift.“\nFragt: „Wann nimmt man die Batterie heraus? Darf man das Gerät aufbrechen?“\nErklärt: „Nie aufbrechen. Ein beschädigter Akku kann brennen. Das macht ein Erwachsener oder die Sammelstelle.“",
+    "lehrer": "Hält ein altes Ladekabel hoch: „Warum nicht einfach in den Restmüll?“\nVerteilt je Gruppe die Wegstreifen und die Karten „Schatz oder Gift“.\nSagt: „Ordnet den Weg. Dann legt jede Karte zu Schatz oder zu Gift. Gift heißt hier: Es schadet Menschen oder der Natur.“\nFragt: „Wann nimmt man die Batterie heraus? Darf man das Gerät aufbrechen?“\nErklärt: „Nie aufbrechen. Ein beschädigter Akku kann brennen. Das macht ein Erwachsener oder die Sammelstelle.“",
     "kinder": "Legen sechs Streifen in eine Reihe und sortieren die Karten in zwei Häufchen.\nAntworten: „Im Kabel ist Kupfer, das braucht man wieder.“ „In manchen Lampen ist Gift.“\nSagen: „Erst schauen, ob es noch geht.“",
     "medien": [
      {
@@ -302,8 +302,8 @@
      1,
      3
     ],
-    "lehrer": "Legt den Blinkschuh wieder in die Mitte: „Dreht eure Zettel um. Bleibt eure Zahl?“\nFragt: „Was hat euch überzeugt?“\nFragt: „Wohin bringt Jules Familie den Schuh?“\nDaumenprobe: „Ich kann zu Hause ein Gerät erkennen, das nie in die Tonne darf.“",
-    "kinder": "Vergleichen und sagen: „Ich ändere auf woanders, wegen der Batterie.“\nAntworten: „Zum Wertstoffhof oder in einen großen Laden.“\nZeigen mit dem Daumen.",
+    "lehrer": "Legt den Blinkschuh wieder in die Mitte: „Dreht eure Zettel um. Bleibt eure Zahl?“\nFragt: „Was hat euch überzeugt?“\nFragt: „Wohin bringt Jules Familie den Schuh?“\nFragt: „Warum nicht in den Restmüll? Nennt einen Schatz und ein Gift aus Geräten.“\nDaumenprobe: „Ich kann zu Hause ein Gerät erkennen, das nie in die Tonne darf.“",
+    "kinder": "Vergleichen und sagen: „Ich ändere auf woanders, wegen der Batterie.“\nAntworten: „Zum Wertstoffhof oder in einen großen Laden.“\nBegründen: „In Geräten ist Kupfer, das braucht man wieder. In manchen Lampen ist Quecksilber, das macht krank.“\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "karten",
@@ -498,7 +498,7 @@
       "bild": ""
      },
      {
-      "v": "Wenn nein: Batterie und Akku heraus.",
+      "v": "Geht es leicht? Erwachsene nehmen die Batterie heraus.",
       "r": "",
       "bild": ""
      },
@@ -528,32 +528,32 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Kupfer: in Kabeln",
+      "v": "Kupfer: Metall in Kabeln, braucht man wieder",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Gold: wertvoll",
+      "v": "Gold: wertvolles Metall in Geräten",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Aluminium: Metall",
+      "v": "Aluminium: Metall, braucht man wieder",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Neodym: selten",
+      "v": "Neodym: seltenes Metall für neue Geräte",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Quecksilber: in Sparlampen",
+      "v": "Quecksilber in Sparlampen: macht krank",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Kühlmittel FCKW: in alten Kühlschränken",
+      "v": "Kühlmittel in alten Kühlschränken: schadet dem Klima",
       "r": "",
       "bild": ""
      }
@@ -583,7 +583,7 @@
       "bild": ""
      },
      {
-      "v": "E-Roller, der nicht mehr fährt",
+      "v": "Taschenlampe, die Batterie ist schon heraus",
       "r": "",
       "bild": ""
      }
@@ -593,7 +593,7 @@
     "id": "k6",
     "name": "Jules Frage, Tafelbild und Lösungen",
     "art": "text",
-    "text": "Vorlesen:\nJules Schuhe haben bei jedem Schritt geblinkt. Jetzt sind sie zu klein. Einer blinkt nicht mehr. Die Sohle ist gerissen.\nJule steht vor den Tonnen und fragt: Wo kommt der hinein?\n\nVier Antworten an der Tafel:\n1 Restmüll     2 Gelbe Tonne     3 Altkleider     4 woanders\n\nTafelbild:\nStecker, Batterie oder Kabel?\nJA: meistens ein Elektrogerät. NIE in eine Haustonne.\nSchätze + Gifte\nWertstoffhof oder Laden\n\nLösung Zwillingskarten:\nMit Strom: Blinkschuh, singende Karte, Zahnbürste mit Akku, sprechender Teddy, Uhr mit Batterie, Ladekabel.\nOhne Strom: Turnschuh, Postkarte, Zahnbürste, Stoffteddy, Sanduhr, Springseil.\n\nLösung Weg: in der Reihenfolge der Streifen wie gedruckt.\nLösung Schatz oder Gift: Schatz = Kupfer, Gold, Aluminium, Neodym. Gift oder Schadstoff = Quecksilber, FCKW.\n\nKnifflige Fälle:\nRauchmelder: Elektrogerät. Leere Batterie: kein Gerät, aber auch nie in die Tonne, sondern in die Sammelbox. Schrank mit Licht: zählt als Elektrogerät, der Wertstoffhof hilft. E-Roller: Elektrogerät."
+    "text": "Vorlesen:\nJules Schuhe haben bei jedem Schritt geblinkt. Jetzt sind sie zu klein. Einer blinkt nicht mehr. Die Sohle ist gerissen.\nJule steht vor den Tonnen und fragt: Wo kommt der hinein?\n\nVier Antworten an der Tafel:\n1 Restmüll     2 Gelbe Tonne     3 Altkleider     4 woanders\n\nTafelbild:\nStecker, Batterie oder Kabel?\n(Ein Akku ist eine Batterie, die man wieder laden kann.)\nJA: meistens ein Elektrogerät. NIE in eine Haustonne.\nSchätze + Gifte\nWertstoffhof oder Laden\n\nLösung Zwillingskarten:\nMit Strom: Blinkschuh, singende Karte, Zahnbürste mit Akku, sprechender Teddy, Uhr mit Batterie, Ladekabel.\nOhne Strom: Turnschuh, Postkarte, Zahnbürste, Stoffteddy, Sanduhr, Springseil.\n\nLösung Weg: in der Reihenfolge der Streifen wie gedruckt.\nLösung Schatz oder Gift: Schatz = Kupfer, Gold, Aluminium, Neodym. Gift oder Schadstoff = Quecksilber, FCKW.\n\nKnifflige Fälle:\nRauchmelder: Elektrogerät. Leere Batterie: kein Gerät, aber auch nie in die Tonne, sondern in die Sammelbox. Schrank mit Licht: zählt als Elektrogerät, der Wertstoffhof hilft. Taschenlampe ohne Batterie: bleibt ein Elektrogerät, denn sie ist für Strom gebaut."
    }
   ],
   "reserve": {
@@ -610,7 +610,7 @@
     1
    ],
    "lehrer": "Gibt jeder Gruppe die vier kniffligen Fälle: „Passt unsere Regel? Überlegt erst allein, dann in der Gruppe.“\nFragt: „Wo hilft die Regel nicht ganz?“",
-   "kinder": "Prüfen jeden Fall an Stecker, Batterie, Kabel.\nStreiten über die leere Batterie: „Die ist kein Gerät, aber in die Tonne darf sie auch nicht.“",
+   "kinder": "Prüfen jeden Fall an Stecker, Batterie, Kabel.\nÜberlegen bei der Taschenlampe: „Sie braucht eine Batterie, also ist sie ein Elektrogerät, auch wenn gerade keine drin ist.“\nStreiten über die leere Batterie: „Die ist kein Gerät, aber in die Tonne darf sie auch nicht.“",
    "medien": [
     {
      "typ": "karten",
@@ -623,7 +623,7 @@
      "name": "Lösungen"
     }
    ],
-   "kommentar": "Die Batterie ohne Gerät zeigt die Grenze der Regel: Sie ist kein Gerät und gehört trotzdem gesondert in die Sammelbox. Lohnt sich, wenn die Gruppen die Zwillinge früh sortiert haben."
+   "kommentar": "Die lose Batterie zeigt die Grenze der Regel: Sie ist kein Gerät und gehört trotzdem in die Sammelbox. Die Taschenlampe ohne Batterie prüft, ob die Kinder auf die Bauart achten. Lohnt sich, wenn die Gruppen die Zwillinge früh sortiert haben."
   },
   "dida": {
    "gegenwart": "Die Kinder besitzen oder kennen Dinge mit Batterien: Spielzeug, blinkende Schuhe, Zahnbürsten, Grußkarten. Was davon kaputtgeht, landet schnell im nächsten Mülleimer, weil niemand es für ein Elektrogerät hält.",
@@ -658,14 +658,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Jule hat gelernt: Manche Dinge dürfen **nie** in eine Haustonne.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 122 40' width='610' height='200' fill='none' stroke='black' stroke-width='0.7' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(2,0)'><path d='M8 10h12v10a6 6 0 0 1-12 0zM11 10V4M17 10V4M14 26v4'/><text x='14' y='36' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Stecker</text></g><g transform='translate(46,0)'><path d='M6 10h16v18H6zM11 10V7h6v3M11 17h6M14 14v6M11 24h6'/><text x='14' y='36' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Batterie</text></g><g transform='translate(90,0)'><path d='M4 8c14 0 2 16 14 16s2-12 10-12'/><text x='14' y='36' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Kabel</text></g></svg>",
      "ratio": 0.32786885245901637,
      "breite": 80,
@@ -673,10 +672,10 @@
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze die Wörter ein.",
      "text": "Hat ein Ding einen [Stecker], eine [Batterie] oder ein [Kabel], ist es meistens ein Elektrogerät.\nDarin stecken [Schätze] und auch Gifte.\nIch bringe es zum [Wertstoffhof] oder in einen Laden.",
      "speicher": true,
@@ -692,18 +691,18 @@
      "extraAnz": 3,
      "extraText": "",
      "gsgl": "",
-     "lzahl": 5
+     "lzahl": 5,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male zwei Geräte von zu Hause, die nie in die Tonne dürfen.",
      "loesung": "Z. B. Wecker.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 2,
      "h": 46,
      "fb": 0,
@@ -711,14 +710,15 @@
      "grund": "",
      "titel": "",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "kasten",
      "titel": "Achtung",
      "text": "Ein Akku ist dick, kaputt oder heiß? **Nicht anfassen.** Hol einen Erwachsenen.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -733,14 +733,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Dein Aushang soll deiner Familie zeigen, wie es richtig geht.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 122 40' width='610' height='200' fill='none' stroke='black' stroke-width='0.7' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(2,0)'><path d='M8 10h12v10a6 6 0 0 1-12 0zM11 10V4M17 10V4M14 26v4'/><text x='14' y='36' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Stecker</text></g><g transform='translate(46,0)'><path d='M6 10h16v18H6zM11 10V7h6v3M11 17h6M14 14v6M11 24h6'/><text x='14' y='36' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Batterie</text></g><g transform='translate(90,0)'><path d='M4 8c14 0 2 16 14 16s2-12 10-12'/><text x='14' y='36' font-family='sans-serif' font-size='5' text-anchor='middle' fill='black' stroke='none'>Kabel</text></g></svg>",
      "ratio": 0.32786885245901637,
      "breite": 52,
@@ -748,38 +747,39 @@
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe die Regel: Was darf nie in eine Haustonne?",
      "loesung": "Zum Beispiel: Alles mit Stecker, Batterie oder Kabel darf nie in eine Haustonne.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum? Nenne einen Schatz und ein Gift.",
      "loesung": "Zum Beispiel: Schatz: Kupfer. Gift: Quecksilber.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
-     "anw": "Wohin bringt man die Geräte bei uns? Frage nach und schreibe.",
-     "loesung": "Zum Beispiel: zum Wertstoffhof.",
+     "anw": "Wohin bringt man die Geräte? Schreibe zwei Möglichkeiten.",
+     "loesung": "Zum Beispiel: zum Wertstoffhof oder in einen großen Laden.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Achtung",
      "text": "Ein Akku ist dick, kaputt oder heiß? **Nicht anfassen.** Hol einen Erwachsenen.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

@@ -348,8 +348,8 @@
     "tz": [
      5
     ],
-    "lehrer": "Zeigt die Grünlilie mit Wurzeln, die aus den Löchern wachsen: „Was sehen wir?“\nLegt Unterlage und Werkzeug hin und gibt jeder Gruppe eine Schrittkarte.\nHolt die Pflanze selbst vorsichtig aus dem alten Topf.\nLässt die Gruppen nacheinander ihren Schritt ausführen und vorher ansagen.\nFragt: „Warum ist der neue Topf nur etwas größer? Warum kein Teller voll Wasser darunter?“",
-    "kinder": "Beschreiben: „Die Wurzeln kommen unten heraus.“\nFühren je einen Schritt aus: Topf wählen, Scherbe, Erde, Wurzeln lockern, auffüllen, gießen.\nBeobachten das Wasser, das unten abläuft.",
+    "lehrer": "Zeigt die Grünlilie mit Wurzeln, die aus den Löchern wachsen: „Was sehen wir?“\nLegt Unterlage und Werkzeug hin und gibt jeder Gruppe eine Schrittkarte.\nHolt die Pflanze selbst vorsichtig aus dem alten Topf.\nLässt die Gruppen nacheinander ihren Schritt ausführen und vorher ansagen. Die anderen fünf Gruppen überlegen dabei, wozu der Schritt gut ist, und eine nennt es.\nFragt: „Warum ist der neue Topf nur etwas größer? Warum kein Teller voll Wasser darunter?“",
+    "kinder": "Beschreiben: „Die Wurzeln kommen unten heraus.“\nFühren je einen Schritt aus: Topf wählen, Scherbe, Erde, Wurzeln lockern, auffüllen, gießen.\nErklären beim Zuschauen, zum Beispiel: „Die Scherbe hält die Erde zurück.“\nBeobachten das Wasser, das unten abläuft.",
     "medien": [
      {
       "typ": "frei",
@@ -387,7 +387,7 @@
      4,
      5
     ],
-    "lehrer": "Lässt die Gruppen ihre Töpfe mit Untersetzer an ihren Platz tragen (Grünlilien: Untersetzer nach dem Angießen leeren).\nVerteilt je Gruppe den Gießplan.\nSagt: „Plant, wer wann die Erde prüft. Denkt an die Ferien.“\nPrüft, dass kein Topf über der Heizung, vor Türen oder Fluchtwegen steht.",
+    "lehrer": "Lässt die Gruppen ihre Töpfe mit Untersetzer an ihren Platz tragen (Wer gießt, leert danach den Untersetzer).\nVerteilt je Gruppe den Gießplan.\nSagt: „Plant, wer wann die Erde prüft. Denkt an die Ferien.“\nPrüft, dass kein Topf über der Heizung, vor Türen oder Fluchtwegen steht.",
     "kinder": "Tragen mit beiden Händen und stellen die Töpfe ab.\nPrüfen die Erde, gießen nur bei Bedarf.\nTragen Tag, Name und Ferienlösung ein.",
     "medien": [
      {
@@ -448,7 +448,7 @@
     "kommentar": "Der Rückblick an den Plätzen verbindet Entscheidung und Beobachtung und kündigt die Kontrolle an."
    }
   ],
-  "material": "3 Arten, je 2 Töpfe: 2 Grünlilien (eine mit Wurzeln aus den Löchern), 2 Bergpalmen (Chamaedorea elegans), 2 Echeverien; 6 Untersetzer\n1 Luxmeter oder Gerät der Lehrkraft mit Lichtsensor-App\n6 Platzschilder, 6 weiße Blätter\n3 Töpfe mit trockener, feuchter und nasser torffreier Erde, 2 Lappen\nUmtopfen: 1 Topf 1 bis 2 Nummern größer mit Loch, Tonscherbe, torffreie Erde, Schaufel, Schale, Unterlage\nGießkanne mit Wasser, Waschbecken mit Seife\n24 Umzugsprotokolle, 6 Gießpläne",
+  "material": "3 Arten, je 2 Töpfe: 2 Grünlilien (eine mit Wurzeln aus den Löchern), 2 Bergpalmen (Chamaedorea elegans), 2 Echeverien; 6 Untersetzer\n1 Luxmeter oder Gerät der Lehrkraft mit Lichtsensor-App\n6 Platzschilder, 6 weiße Blätter\n1 Koffer oder ein gemalter Koffer\n3 Töpfe mit trockener, feuchter und nasser torffreier Erde, 2 Lappen\nUmtopfen: 1 Topf 1 bis 2 Nummern größer mit Loch, Tonscherbe, torffreie Erde, Schaufel, Schale, Unterlage\nGießkanne mit Wasser, Waschbecken mit Seife\n24 Umzugsprotokolle, 6 Gießpläne",
   "notizen": "Plan B\n– Kein Luxmeter und keine App: nur Schattenprobe, Plätze in „deutlich“, „weich“, „kaum“ ordnen. Die Richtwerte entfallen.\n– Trüber Wintertag mit überall wenig Licht: Echeverie an den hellsten Platz, Nachmessen im Frühling vereinbaren.\n– Zeit knapp: Umtopfen als Vorführung ohne Schrittkarten.\nSicherheit\n– Nichts in den Mund, Hände nach der Erde waschen. Offene Wunden abkleben.\n– Vor der Stunde nach Allergien fragen; wer Erde nicht anfassen soll, misst und schreibt.\n– Keine Pflanze über die Heizung, in Fluchtwege oder an die Fensterkante.\nErwartete Ergebnisse\n– Fensterplätze deutlich heller als Regal und Ecke. Echeverie am hellsten Platz.",
   "sachanalyse": "Herkunft und Standort\n– Zimmerpflanzen stammen aus den Tropen und Subtropen [[rlpzim]]\n– Die geografische Herkunft bestimmt, welchen Standort eine Art braucht [[rlpstand]]\n– Die Grünlilie stammt aus Südafrika und ist in allen Teilen ungiftig [[dguvpfl 77]]\nLicht\n– Im Wohnraum ist Licht meist der knappste Faktor [[rlpstand]]\n– Das Auge schätzt Helligkeit schlecht ein, darum misst man sie in Lux [[rlpzim]]\n– Als grobe Stufen gelten 500 bis 1000 Lux für geringen, 1000 bis 2000 für mittleren und 2000 bis 3000 für großen Lichtbedarf [[rlpstand]]\n– Pflanzen mit sehr hohem Bedarf wie Kakteen brauchen über 4300 Lux [[rlpzim]]\nWasser und Topf\n– Wie viel Wasser nötig ist, hängt von der Blattmasse und vom Wasserspeicher im Topf ab [[rlpzim]]\n– Eine Fingerprobe zeigt, wie feucht die Erde ist [[rlpzim]]\n– Wasser soll nie im Untersetzer oder Übertopf stehen bleiben [[rlpzim]]\n– Wachsen Wurzeln aus den Abzugslöchern, ist der Topf zu klein [[rlptopf]]\n– Günstig zum Umtopfen sind Frühjahr und Herbst, nicht die Blüte- oder Ruhezeit [[rlptopf]]\n– Meist genügt ein Topf, der ein bis zwei Nummern größer ist [[rlptopf]]\nVorsicht\n– Viele Zimmerpflanzen enthalten Wirkstoffe, die für Menschen giftig sein können [[dguvpfl 74]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass Pflanzen Wasser und Licht brauchen. Sie können kurze Steckbriefe lesen, Zahlen bis 10 000 ablesen und in der Gruppe nacheinander eine Aufgabe übernehmen.",
@@ -514,6 +514,10 @@
     "tage": 14
    },
    {
+    "t": "Die Pflegeschilder der gekauften Pflanzen lesen und mit den Angaben auf den Steckbriefen vergleichen",
+    "tage": 13
+   },
+   {
     "t": "Eltern nach Allergien gegen Pflanzen oder Erde fragen",
     "tage": 14
    },
@@ -544,17 +548,17 @@
     "saetze": 2,
     "liste": [
      {
-      "v": "GRÜNLILIE. Heimat: Südafrika. Licht: mittel, ab etwa 1000 Lux. Wasser: gießen, wenn die Erde oben trocken ist. Sie bildet kleine Ableger.",
+      "v": "GRÜNLILIE. Heimat: Südafrika. Licht: mittel, Richtwert ab 1000 Lux. Wasser: gießen, wenn die Erde oben trocken ist. Sie bildet kleine Ableger.",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M20 46h24l-4 14H24zM32 46C30 30 18 22 8 24M32 46C32 28 24 12 16 8M32 46c2-20 8-34 18-38M32 46c4-14 14-22 24-20M32 46c0-16 2-28 6-36M32 46C26 38 16 36 10 42'/></svg>"
      },
      {
-      "v": "BERGPALME. Heimat: Wälder in Mexiko, unter großen Bäumen. Licht: wenig reicht, ab etwa 500 Lux. Wasser: Erde leicht feucht halten, nie nass.",
+      "v": "BERGPALME. Heimat: Wälder in Mexiko, unter großen Bäumen. Licht: wenig reicht, Richtwert ab 500 Lux. Wasser: Erde leicht feucht halten, nie nass.",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M22 46h20l-3 14H25zM32 46V14M32 14c-4-8-14-10-22-6M32 14c4-8 14-10 22-6M32 24c-8-4-18-2-24 6M32 24c8-4 18-2 24 6M32 32c-6-2-14 2-16 8M32 32c6-2 14 2 16 8'/><path d='M14 8l-2 5M20 6l-1 6M44 6l2 6M50 8l3 5M12 27l1 5M52 27l-1 5' /></svg>"
      },
      {
-      "v": "ECHEVERIE. Heimat: trockene Gegenden in Mexiko. Licht: viel, ab etwa 2000 Lux. Wasser: dicke Blätter speichern. Erst gießen, wenn die Erde ganz trocken ist.",
+      "v": "ECHEVERIE. Heimat: trockene Gegenden in Mexiko. Licht: viel, Richtwert ab 2000 Lux. Wasser: dicke Blätter speichern. Erst gießen, wenn die Erde ganz trocken ist.",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M18 46h28l-4 14H22z'/><path d='M32 46c-8-4-10-16 0-26 10 10 8 22 0 26zM32 46C20 46 10 38 8 26c12 0 22 8 24 20zM32 46c12 0 22-8 24-20-12 0-22 8-24 20zM32 46c-10-6-18-18-12-30 8 8 14 18 12 30zM32 46c10-6 18-18 12-30-8 8-14 18-12 30z'/></svg>"
      }
@@ -611,12 +615,12 @@
      {
       "v": "Krümel trocken und hell: Die Erde ist trocken.",
       "r": "",
-      "bild": "zeichen:fuehlen"
+      "bild": "zeichen:sonne"
      },
      {
       "v": "Kühl und dunkel, klebt etwas: Die Erde ist feucht.",
       "r": "",
-      "bild": "zeichen:gut"
+      "bild": "zeichen:wasser"
      },
      {
       "v": "Wasser am Finger, matschig: Die Erde ist nass. Nicht gießen!",
@@ -724,7 +728,7 @@
     "id": "k7",
     "name": "Erzähltext, Tafelbild und Lösungen",
     "art": "text",
-    "text": "Vorlesen:\nIn den Koffern stecken drei Pflanzen, die neu in unserer Klasse sind. Eine möchte es hell wie in einer trockenen Gegend. Eine mag den Schatten großer Bäume. Eine liegt dazwischen. Aber wo bei uns ist welcher Platz?\n\nTafelbild:\nHerkunft bestimmt, was die Pflanze braucht.\nLicht messen: Lux\nWasser prüfen: Fingerprobe\nNie Wasser im Untersetzer stehen lassen.\n\nTabelle an der Tafel: Platz | Lux | Schatten\n\nRichtwerte: Bergpalme ab 500, Grünlilie ab 1000, Echeverie ab 2000 Lux.\nReicht kein Platz für die Echeverie, kommt sie an den hellsten Platz und wir messen im Frühling noch einmal.\n\nKnifflige Plätze:\nFlur: Keine der drei. Anderer Platz oder später nachmessen.\nHeizung: hell, aber die Luft ist trocken und warm; lieber etwas daneben.\nFerien: Gießdienst absprechen oder die Pflanzen mitnehmen dürfen nur Erwachsene entscheiden."
+    "text": "Vorlesen:\nIn den Koffern stecken drei Pflanzen, die neu in unserer Klasse sind. Eine möchte es hell wie in einer trockenen Gegend. Eine mag den Schatten großer Bäume. Eine liegt dazwischen. Aber wo bei uns ist welcher Platz?\n\nTafelbild:\nHerkunft bestimmt, was die Pflanze braucht.\nLicht messen: Lux\nWasser prüfen: Fingerprobe\nNie Wasser im Untersetzer stehen lassen.\n\nTabelle an der Tafel: Platz | Lux | Schatten\n\nRichtwerte: Bergpalme ab 500, Grünlilie ab 1000, Echeverie ab 2000 Lux.\n(Die Stufen stammen von der Gartenakademie. Welche der drei Pflanzen zu welcher Stufe gehört, ist für diese Stunde festgelegt.)\nReicht kein Platz für die Echeverie, kommt sie an den hellsten Platz und wir messen im Frühling noch einmal.\n\nKnifflige Plätze:\nFlur: Keine der drei. Anderer Platz oder später nachmessen.\nHeizung: hell, aber die Luft ist trocken und warm; lieber etwas daneben.\nFerien: Gießdienst absprechen. Ob jemand die Pflanzen mitnimmt, entscheiden Erwachsene."
    }
   ],
   "reserve": {
@@ -763,7 +767,7 @@
    "exemplar": "Drei Pflanzen mit deutlich verschiedenem Bedarf zeigen, dass es nicht die eine Pflege gibt. Wer Herkunft und Platz vergleicht, kann auch eine unbekannte Pflanze befragen.",
    "zugang": "Der Umzug ist eine echte Entscheidung mit Folgen für die Pflanzen im eigenen Raum. Das Messgerät macht Licht als Zahl sichtbar und widerspricht oft dem Augenschein.",
    "bildung": "Die Kinder erfahren, dass Lebewesen Ansprüche haben, die man herausfinden muss, bevor man handelt. Sie erleben sich als verantwortlich: Ihre Entscheidung und ihr Gießdienst wirken sich sichtbar aus.",
-   "reduktion": "Ausgewählt sind Licht und Wasser. Dünger, Luftfeuchte und Temperatur bleiben weg, außer im Gespräch über die Heizung. Die Lichtstufen sind Richtwerte, die vereinfacht in drei Gruppen geordnet sind, und gelten nur für den Vergleich.",
+   "reduktion": "Ausgewählt sind Licht und Wasser. Dünger, Luftfeuchte und Temperatur bleiben weg, außer im Gespräch über die Heizung. Die Lichtstufen sind Richtwerte, die vereinfacht in drei Gruppen geordnet sind, und gelten nur für den Vergleich. Welche der drei Pflanzen zu welcher Stufe gehört, ist für den Unterricht festgelegt und kein gemessener Artwert.",
    "lernaufgabe": "„Findet für eure Pflanze einen Platz und begründet ihn mit Steckbrief und Messwert. Plant, wer sie versorgt.“ Die Aufgabe verbindet Lesen, Messen, Entscheiden und Handeln und hat ein Ergebnis, das im Raum stehen bleibt.",
    "methodik": "Erst der Steckbrief, dann die Messung: So wissen die Kinder, wonach sie suchen. Drei Stationen halten das Messgerät in Lehrkraftnähe und beschäftigen alle. Das Umtopfen kommt nach der Entscheidung, weil es dann der Einzug in den neuen Platz ist.",
    "diff": "Alle wählen einen Platz und versorgen ihre Pflanze. Basis: heller oder dunkler, Fühlkarten, Satzanfänge. Erweitert: Lux ordnen, Heimat einbeziehen, Ferienplan. Entschieden wird an der ersten Station: Wer mit Zahlen nicht zurechtkommt, ordnet die Plätze mit den Schattenblättern.",
@@ -790,15 +794,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Trage für jeden Platz ein: Lux und Schatten (deutlich, weich oder kaum).",
      "loesung": "Zum Beispiel: A 2500 Lux, deutlich. E 300 Lux, kaum.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Platz",
@@ -839,7 +842,6 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "kh": 0,
      "align": "links",
@@ -847,31 +849,33 @@
      "spB": "24,0,0",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Pflanze ist die … und braucht … Licht.",
      "loesung": "Zum Beispiel: Die Grünlilie braucht mittleres Licht.",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Sie zieht zu Platz …, weil …",
      "loesung": "Zum Beispiel: Platz B, weil dort 1400 Lux sind. Das ist genug für die Grünlilie.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
-     "anw": "Was weißt du über ihre Heimat? Warum passt das?",
+     "anw": "Was weißt du über ihre Heimat? Was hat das mit ihrem Licht und Wasser zu tun?",
      "loesung": "Zum Beispiel: Die Echeverie kommt aus trockenen Gegenden. Darum speichert sie Wasser in dicken Blättern.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -886,22 +890,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Gieß-Regeln",
      "text": "Erst **Fingerprobe**, dann gießen. Nie Wasser im Untersetzer stehen lassen.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe: Unsere Pflanze, ihr Platz und wann sie Wasser braucht.",
      "loesung": "Zum Beispiel: Echeverie, Platz A, nur wenn die Erde ganz trocken ist.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Tag",
@@ -943,7 +946,6 @@
      "zl": 6,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 12,
      "kh": 0,
      "align": "links",
@@ -951,15 +953,17 @@
      "spB": "32,0,30,32",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Ferienplan: Wer schaut in den Ferien nach? Was braucht die Pflanze?",
-     "loesung": "Zum Beispiel: Wir fragen die Lehrkraft. Die Echeverie braucht fast kein Wasser.",
+     "loesung": "Zum Beispiel: Wir bitten den Hausmeister nachzuschauen. Die Echeverie braucht nur selten Wasser.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

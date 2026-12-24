@@ -143,7 +143,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Bildet 6 Vierergruppen und gibt jeder eine Berufskarte.\nSagt: „Ihr seid ein Betrieb. Lest die Karte, entscheidet, wer was sagt, und stellt euch in drei Sätzen vor.“\nStartet 4 Minuten Vorbereitung, dann liest jeder Betrieb kurz vor.",
+    "lehrer": "Bildet 6 Vierergruppen und gibt jeder eine Berufskarte.\nSagt: „Ihr seid ein Betrieb. Lest die Karte, entscheidet, wer was sagt, und stellt euch in vier kurzen Sätzen vor: wer ihr seid, wo ihr arbeitet und zwei Dinge, die ihr tut.“\nStartet 4 Minuten Vorbereitung, dann liest jeder Betrieb kurz vor.",
     "kinder": "Lesen die Karte und verteilen die Sätze.\nStellen sich vor: „Wir sind Zimmerer. Wir bauen Holzkonstruktionen …“\nHören zu und merken sich, wer was tut.",
     "medien": [
      {
@@ -157,10 +157,10 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Jedes Kind sagt einen Satz und übernimmt so den Beruf. Wer die anderen Betriebe kennt, kann nachher begründet ablehnen.",
+    "kommentar": "Vier Sätze für vier Kinder: Jedes sagt einen und übernimmt so den Beruf. Wer die anderen Betriebe kennt, kann nachher begründet ablehnen.",
     "auftrag": [
      "4 Minuten",
-     "Lest die Berufskarte und bereitet drei Sätze über euren Betrieb vor.",
+     "Lest die Berufskarte und bereitet vier Sätze über euren Betrieb vor.",
      "In der Vierergruppe",
      "Die Berufskarte, Lehrkraft",
      "Fertig, wenn jedes Kind weiß, was es sagt.",
@@ -170,17 +170,17 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Ein Kind liest die Tätigkeiten vor, ein Kind zeigt auf das Bild des Arbeitsorts."
+      "t": "Ein Kind nennt Beruf und Arbeitsort, die anderen lesen die Tätigkeiten von der Karte vor."
      },
      {
       "n": "Erweitert",
-      "t": "Ein Kind erzählt in eigenen Worten, ein Kind nennt ein Ding, das der Betrieb herstellt."
+      "t": "Ein Kind erzählt eine Tätigkeit in eigenen Worten, ein Kind nennt ein Ding, das der Betrieb herstellt oder bearbeitet."
      }
     ]
    },
    {
     "phase": "Die Auftragsbörse",
-    "min": 15,
+    "min": 16,
     "soz": [
      "ga",
      "kl"
@@ -194,8 +194,8 @@
      2,
      4
     ],
-    "lehrer": "Sagt: „Das ist unser Haus. Ich lese Aufträge vor. Meldet euch, wenn euer Betrieb das kann, und begründet mit eurer Karte.“\nLiest die Aufträge 1 bis 6 und heftet sie an das Haus, je etwa eine Minute.\nStellt den Streitfall Treppe (Auftrag 7): „Zwei Betriebe melden sich. Was spricht für jeden?“ Sagt: „Beides lässt sich begründen. Im echten Leben fragt man den Betrieb.“\nStellt Auftrag 8: „Ein Stuhl soll entstehen, vom Baum bis in die Küche. Wer arbeitet mit, in welcher Reihenfolge?“",
-    "kinder": "Melden sich: „Das ist unser Auftrag, weil auf unserer Karte Sägewerk steht.“\nStreiten über die Treppe: „Zimmerer bauen Bauteile ein.“, „Tischler stellen Erzeugnisse her und montieren sie.“\nLegen für den Stuhl eine Kette: Forstwirtin, Holzbearbeitungsmechaniker, Tischlerin, Drechslerin für die Beine.\nSchreiben die Kette und ihre Entscheidung zur Treppe auf.",
+    "lehrer": "Sagt: „Das ist unser Haus. Ich lese Aufträge vor. Meldet euch, wenn euer Betrieb das kann, und begründet mit eurer Karte.“\nLiest die Aufträge 1 bis 6 und heftet sie an das Haus, je etwa eine Minute.\nStellt den Streitfall Treppe (Auftrag 7): „Zwei Betriebe melden sich. Was spricht für jeden?“ Sagt: „Beides lässt sich begründen. Im echten Leben fragt man den Betrieb.“\nStellt Auftrag 8: „Ein Stuhl soll entstehen, vom Baum bis in die Küche. Wer arbeitet mit, in welcher Reihenfolge?“ Vergleicht kurz an der Tafel.\nVerteilt dann erst das Blatt: „Haltet in fünf Minuten die Kette und eure Treppen-Entscheidung fest.“",
+    "kinder": "Melden sich: „Das ist unser Auftrag, weil auf unserer Karte Sägewerk steht.“\nStreiten über die Treppe: „Zimmerer bauen Bauteile ein.“, „Tischler stellen Erzeugnisse her und montieren sie.“\nLegen für den Stuhl eine Kette: Forstwirtin, Holzbearbeitungsmechaniker, Tischlerin, Drechslerin für die Beine.\nSchreiben die Kette und ihre Entscheidung zur Treppe auf. Wer früher fertig ist, bearbeitet Aufgabe 3.",
     "medien": [
      {
       "typ": "karten",
@@ -220,13 +220,13 @@
     ],
     "kommentar": "Das Begründen mit der Karte macht die Unterschiede der Berufe sichtbar. Der Streitfall zeigt, dass Berufsgrenzen nicht immer scharf sind.",
     "auftrag": [
-     "15 Minuten",
+     "16 Minuten",
      "Übernehmt nur die Aufträge, die zu eurem Betrieb passen, und begründet.",
      "In der Betriebsgruppe, dann mit der Klasse",
      "Berufskarte, Nachbarbetrieb",
      "Fertig, wenn alle Aufträge vergeben sind und die Kette steht.",
      "Vergleich an der Tafel",
-     "Blatt „Unsere Auftragsbörse“"
+     "Berufskarte, dann Blatt „Unsere Auftragsbörse“, Aufgaben 1 und 2, für Schnelle 3"
     ],
     "teile": [
      {
@@ -253,8 +253,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Sagt: „Jede Werkstatt prüft ihr Holz, bevor sie baut. Jetzt seid ihr die Prüfer.“\nMacht an einem Rest vor: ansehen, mit den Fingern über die Fläche fahren, auf den Tisch legen, messen.\nVerteilt je Gruppe ein Tablett mit 6 nummerierten Resten und die Prüfkarte.\nFragt an den Tischen: „Warum ist dieses Brett nicht für den Tisch geeignet?“",
-    "kinder": "Prüfen Rest für Rest: Astloch, Riss, rau, wackelt oder gerade, Länge.\nLegen die Reste auf drei Felder: „Sichtholz“, „für verdeckte Teile“, „aussortiert“.\nNennen für mindestens ein Stück den Grund.",
+    "lehrer": "Sagt: „Jede Werkstatt prüft ihr Holz, bevor sie baut. Jetzt seid ihr die Prüfer.“\nMacht an einem Rest vor: ansehen, mit den Fingern über die Fläche fahren, auf den Tisch legen, ob er wackelt.\nLiest die Prüfkarte vor und zeigt an je einem Rest, was ein fester Ast und was ein Riss ist.\nVerteilt je Gruppe ein Tablett mit 6 nummerierten Resten und die Prüfkarte.\nFragt an den Tischen: „Warum kommt dieses Stück auf dieses Feld?“",
+    "kinder": "Prüfen Rest für Rest: Riss, Loch, wackelt, Ast, rau oder glatt.\nLegen die Reste nach der Prüfkarte auf drei Felder: „Sichtholz“, „für verdeckte Teile“, „aussortiert“.\nNennen für mindestens ein Stück den Grund.",
     "medien": [
      {
       "typ": "karten",
@@ -283,13 +283,13 @@
      },
      {
       "n": "Erweitert",
-      "t": "Misst zusätzlich die Länge in Zentimetern und begründet einen Grenzfall."
+      "t": "Misst zusätzlich mit dem Stahllineal, ob jedes Sichtholz für eine 20 cm lange Leiste reicht, und begründet einen Grenzfall."
      }
     ]
    },
    {
     "phase": "Reflexion: Ohne wen geht es nicht?",
-    "min": 8,
+    "min": 7,
     "soz": [
      "kl"
     ],
@@ -384,11 +384,11 @@
   ],
   "vorher": [
    {
-    "t": "36 Holzreste aus Fichte oder Kiefer besorgen (Baumarkt, Tischlerei), davon je Tablett einige mit Astloch, einen mit Riss, einen rauen und glatte",
+    "t": "36 Holzreste aus Fichte oder Kiefer besorgen (Baumarkt, Tischlerei), 10 bis 30 cm lang: je Tablett glatte, einen rauen, einen mit festem Ast, einen mit Riss und einen mit Loch oder krummen",
     "tage": 7
    },
    {
-    "t": "Reste schleifen, lose Äste und Splitter entfernen, nummerieren und auf 6 Tabletts verteilen",
+    "t": "Reste schleifen, lose Aststücke und Splitter entfernen, nummerieren und auf 6 Tabletts verteilen",
     "tage": 2
    },
    {
@@ -516,7 +516,7 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Ansehen: Astloch? Riss? Anfassen: rau oder glatt? Auf den Tisch legen: wackelt es? Messen: Länge. Felder: Sichtholz, verdeckte Teile, aussortiert.",
+      "v": "Ansehen, fühlen, auf den Tisch legen. 1. Riss, Loch oder wackelt: aussortiert. 2. Sonst Ast oder rau: verdeckte Teile. 3. Sonst: Sichtholz.",
       "r": "",
       "bild": ""
      }
@@ -526,7 +526,7 @@
     "id": "k5",
     "name": "Lösungen zur Börse",
     "art": "text",
-    "text": "1 Forstwirtin\n2 Holzbearbeitungsmechaniker\n3 Zimmerer\n4 Tischlerin\n5 Drechslerin\n6 Bootsbauer\n7 Streitfall: Zimmerer (Bauteile herstellen und einbauen) oder Tischlerin (Erzeugnisse herstellen und montieren). Beides begründbar.\n8 Kette: Forstwirtin, Holzbearbeitungsmechaniker, Tischlerin. Für gedrehte Beine hilft die Drechslerin.\n\nGütesortieren (Werkstatt-Regel dieser Stunde)\nSichtholz: glatt, ohne Riss, ohne Astloch, liegt ruhig.\nVerdeckte Teile: kleiner Ast oder rau, aber ohne Riss.\nAussortiert: Riss, Loch quer durch oder stark krumm."
+    "text": "1 Forstwirtin\n2 Holzbearbeitungsmechaniker\n3 Zimmerer\n4 Tischlerin\n5 Drechslerin\n6 Bootsbauer\n7 Streitfall: Zimmerer (Bauteile herstellen und einbauen) oder Tischlerin (Erzeugnisse herstellen und montieren). Beides begründbar.\n8 Kette: Forstwirtin, Holzbearbeitungsmechaniker, Tischlerin. Für gedrehte Beine hilft die Drechslerin.\n\nGütesortieren (Werkstatt-Regel dieser Stunde), der Reihe nach prüfen\n1. Riss, Loch oder wackelt: aussortiert.\n2. Sonst Ast oder rau: verdeckte Teile.\n3. Sonst: Sichtholz."
    }
   ],
   "reserve": {
@@ -555,7 +555,7 @@
    "zugang": "Die Börse macht aus einer Liste von Berufen eine Entscheidung: Wer bekommt den Auftrag? Das Haus gibt den Rahmen, die Berufsprobe die Hand am echten Holz.",
    "reduktion": "Sechs Berufe stehen für viel mehr. Ausbildungsordnungen werden auf drei oder vier Tätigkeiten verkürzt. „Beim Drechseln dreht sich das Holz“ und „Werft“ sind vereinfachte Bilder. Die Sortierregel ist eine Werkstatt-Regel dieser Stunde, keine amtliche Güteklasse.",
    "methodik": "Die Berufe werden erst kurz vorgestellt und dann gleich gebraucht, statt in einem Vortrag aufgezählt zu werden. Gruppen sind Betriebe, so trägt jedes Kind den eigenen Beruf. Die Berufsprobe folgt erst danach, damit die Kinder wissen, warum geprüft wird.",
-   "diff": "Alle arbeiten an Vorstellung, Börse, Sortierung und Kette. Basis liest Sätze der Karte vor, begründet mit „weil“ und prüft mit Augen und Händen. Erweitert erzählt frei, vertritt beim Streitfall beide Seiten, misst zusätzlich und begründet Grenzfälle. Entschieden wird beim Vorbereiten, wie sicher ein Kind den Satz liest.",
+   "diff": "Alle arbeiten an Vorstellung, Börse, Sortierung und Kette. Basis liest Sätze der Karte vor, begründet mit „weil“ und prüft mit Augen und Händen. Erweitert erzählt frei, vertritt beim Streitfall beide Seiten, prüft zusätzlich mit dem Lineal die Länge und begründet Grenzfälle. Entschieden wird beim Vorbereiten, wie sicher ein Kind den Satz liest.",
    "schwierig": "Kinder nennen Zimmerer und Tischler gleich: beide Karten nebeneinander legen und „Konstruktion am Bau“ und „Erzeugnis“ unterstreichen. Ein Betrieb meldet sich bei allem: nach dem passenden Satz auf der Karte fragen. Beim Prüfen werden die Reste zum Spielen: Reste bleiben auf dem Tablett."
   }
  },
@@ -571,52 +571,60 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
-     "anw": "Trage die Berufe ein, die für den Stuhl zusammenarbeiten. Nenne sie in der richtigen Reihenfolge.",
+     "anw": "Tragt die Berufe ein, die für den Stuhl zusammenarbeiten. Beachtet die richtige Reihenfolge.",
      "loesung": "Forstwirtin oder Forstwirt, Holzbearbeitungsmechaniker oder -mechanikerin, Tischlerin oder Tischler (für gedrehte Beine auch Drechslerin oder Drechsler).",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
-       "1. im Wald",
-       "2. im Sägewerk",
-       "3. in der Werkstatt"
+       "Wo?",
+       "Welcher Beruf?"
       ],
       [
-       "[Forstwirtin]",
-       "[Holzbearbeitungsmechaniker]",
+       "1. im Wald",
+       "[Forstwirtin]"
+      ],
+      [
+       "2. im Sägewerk",
+       "[Holzbearbeitungsmechaniker]"
+      ],
+      [
+       "3. in der Werkstatt",
        "[Tischlerin]"
       ]
      ],
-     "zl": 2,
-     "sp": 3,
+     "zl": 4,
+     "sp": 2,
      "kopf": true,
-     "zh": 18,
-     "kh": 9,
-     "align": "mitte",
-     "breiten": "gleich",
+     "zh": 14,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "45,0",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Treppe: Welchen Betrieb würdet ihr beauftragen? Begründet mit der Berufskarte.",
      "loesung": "Zum Beispiel: die Zimmerei, weil sie Holzbauteile einbaut. Oder die Tischlerei, weil sie Erzeugnisse herstellt und montiert.",
      "niveau": 2,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was fehlt der Kette, wenn ein Beruf ausfällt? Wählt einen Beruf und schreibt es auf.",
      "loesung": "Zum Beispiel: Ohne das Sägewerk hat die Tischlerei keine getrockneten Bretter.",
      "niveau": 3,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

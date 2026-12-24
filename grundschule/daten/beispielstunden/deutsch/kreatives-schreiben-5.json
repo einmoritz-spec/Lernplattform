@@ -127,7 +127,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Hält ein leeres Blatt hoch und wartet. Schreibt DRAUSSEN an die Tafel.\nSagt: „Schreibt den allerbesten ersten Satz dazu. Er muss sofort perfekt sein: spannend, schön und ohne Fehler. Ihr habt zwei Minuten.“ Stellt den Timer.\nSagt danach: „Das war absichtlich schwer. Niemand muss den Satz zeigen. Was ist in eurem Kopf passiert?“\nSchreibt die Antworten unter „Was bremst“ an die Tafel.\nSagt: „Wenn einem nichts einfällt oder man nicht anfangen kann, nennt man das Schreibblockade. Heute probiert ihr einen Trick dagegen aus.“",
+    "lehrer": "Hält ein leeres Blatt hoch und wartet. Schreibt DRAUSSEN an die Tafel und teilt das Arbeitsblatt aus.\nSagt: „Schreibt bei Aufgabe 1 den allerbesten ersten Satz dazu. Er muss sofort perfekt sein: spannend, schön und ohne Fehler. Ihr habt zwei Minuten.“ Stellt den Timer.\nSagt danach: „Das war absichtlich schwer. Niemand muss den Satz zeigen. Was ist in eurem Kopf passiert?“\nSchreibt die Antworten unter „Was bremst“ an die Tafel.\nSagt: „Wenn einem nichts einfällt oder man nicht anfangen kann, nennt man das Schreibblockade. Heute probiert ihr einen Trick dagegen aus.“",
     "kinder": "Schreiben auf dem Blatt bei Aufgabe 1 einen Satz oder sitzen davor.\nNennen zum Beispiel: „Mir ist nichts eingefallen.“ „Ich habe dauernd durchgestrichen.“ „Ich hatte Angst, dass er doof ist.“ „Bei mir ging es gut.“",
     "medien": [
      {
@@ -187,7 +187,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Verteilt je ein liniertes Blatt und legt die Startwörter aus: „Nimm ein Wort oder ein eigenes. Du darfst auch ganz woanders landen.“\nSagt: „Wenn das Signal kommt, legt den Stift weg. Vorher läuft er.“ Stellt den Timer auf fünf Minuten.\nSchreibt sichtbar selbst mit und geht nicht lesend durch die Reihen.\nGibt nach dem Signal eine halbe Minute zum Händeausschütteln.",
+    "lehrer": "Verteilt je ein liniertes Blatt und legt die Startwörter aus: „Nimm ein Wort oder ein eigenes. Du darfst auch ganz woanders landen.“\nSagt: „Wenn das Signal kommt, legt den Stift weg. Vorher läuft er.“ Stellt den Timer auf fünf Minuten.\nSagt leise zu den Kindern mit dem Zusatz: „Wenn dein Stift zum ersten Mal stockt, schreib als das Ding oder das Wetter weiter: Ich …“\nSchreibt sichtbar selbst mit und geht nicht lesend durch die Reihen.\nGibt nach dem Signal eine halbe Minute zum Händeausschütteln.",
     "kinder": "Wählen ein Startwort und schreiben fünf Minuten auf ihr eigenes Blatt.\nSchauen bei Stockungen auf die Hilfekarte.\nSchütteln die Schreibhand aus.",
     "medien": [
      {
@@ -228,7 +228,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Wählt ein eigenes Startwort. Beim leisen Klopfzeichen nach drei Minuten schreibt das Kind als das Ding oder das Wetter weiter, in der Ich-Form."
+      "t": "Wählt ein eigenes Startwort. Stockt der Stift zum ersten Mal, schreibt das Kind als das Ding oder das Wetter weiter, in der Ich-Form."
      }
     ]
    },
@@ -297,7 +297,7 @@
      2,
      3
     ],
-    "lehrer": "Sagt: „Zeigt nur Aufgabe 2 und 3. Der Freitext bleibt umgedreht. Wer nicht vorlesen mag, sagt: Heute höre ich zu.“\nZeigt die Satzanfänge: „Neugierig macht mich …“ und „Ich möchte wissen …“\nBittet zum Schluss zwei Freiwillige, Fundstelle und Anfang laut zu lesen.",
+    "lehrer": "Sagt: „Lest nur Aufgabe 2 und 3 vor. Der Freitext bleibt umgedreht. Wer nicht vorlesen mag, sagt: Heute höre ich zu.“\nZeigt die Satzanfänge: „Neugierig macht mich …“ und „Ich möchte wissen …“\nBittet zum Schluss zwei Freiwillige, Fundstelle und Anfang laut zu lesen.",
     "kinder": "Lesen dem Partnerkind Fundstelle und Anfang vor oder hören nur zu.\nSagen: „Neugierig macht mich, wem die Stiefel gehören.“\nZwei Kinder lesen vor, die anderen hören zu.",
     "medien": [
      {
@@ -319,7 +319,7 @@
      "Zu zweit",
      "Zwei Satzanfänge an der Tafel",
      "Fertig, wenn jedes Kind eine Rückfrage gehört oder gestellt hat.",
-     "Daumen: Ich habe eine Frage bekommen.",
+     "Daumen: Ich habe eine Frage gestellt oder bekommen.",
      "Aufgaben 2 und 3"
     ]
    },
@@ -337,8 +337,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Sagt: „Zähle für dich: Wie viele Zeilen hatte der perfekte Satz, wie viele der Freitext? Schreib beide Zahlen bei Aufgabe 4.“\nFragt: „Was hat dir geholfen? Was hat nicht geholfen?“ Schreibt die Antworten auf das Plakat „Wenn mir nichts einfällt“.\nSagt: „Freischreiben ist ein Trick von mehreren. Wer etwas anderes braucht, darf malen, erzählen oder ein Cluster machen.“\nDaumenprobe: „Ich weiß, womit ich beim nächsten Mal anfange.“",
-    "kinder": "Zählen ihre Zeilen und füllen Aufgabe 4 aus.\nSagen zum Beispiel: „Ich hatte mehr Zeilen.“ „Das Wiederholen hat geholfen.“ „Bei mir war das Zählen der Zeit nervig.“\nZeigen mit dem Daumen.",
+    "lehrer": "Sagt: „Denk an den perfekten Satz und an das Freischreiben. Wobei kam dein Stift besser in Gang? Kreuze es bei Aufgabe 4 an und schreib auf, was dir hilft.“\nFragt: „Was hat dir geholfen? Was hat nicht geholfen?“ Schreibt die Antworten auf das Plakat „Wenn mir nichts einfällt“.\nSagt: „Freischreiben ist ein Trick von mehreren. Wer etwas anderes braucht, darf malen, erzählen oder ein Cluster machen.“\nDaumenprobe: „Ich weiß, womit ich beim nächsten Mal anfange.“",
+    "kinder": "Kreuzen an und schreiben bei Aufgabe 4.\nSagen zum Beispiel: „Beim Freischreiben musste ich nicht so lange überlegen.“ „Das Wiederholen hat geholfen.“ „Bei mir war die Uhr nervig.“\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "blatt",
@@ -350,13 +350,13 @@
       "name": "Plakat und dicker Stift"
      }
     ],
-    "kommentar": "Der Vergleich am eigenen Blatt macht die Erfahrung sichtbar, ohne Texte zu bewerten. Auch ein „hat nicht geholfen“ ist ein nützliches Ergebnis.",
+    "kommentar": "Der Vergleich zweier eigener Schreibversuche macht die Erfahrung sichtbar, ohne Texte zu bewerten. Auch ein „hat nicht geholfen“ ist ein nützliches Ergebnis.",
     "kommentarAp": "Jede Erfahrung wird gleich ernst genommen. Niemand muss etwas aus seinem Text erzählen."
    }
   ],
-  "material": "Je Kind: Arbeitsblatt, 1 liniertes DIN-A4-Blatt (Lineatur 4), Füller oder Stift, Lineal nicht nötig\nFür die Klasse: 1 leeres Blatt zum Zeigen, Timer, Plakat „Wenn mir nichts einfällt“ mit dickem Stift, Karten k1 bis k4",
-  "notizen": "Plan B\n– Ein Kind schreibt gar nicht: daneben setzen, das erste Wort laut sagen lassen und aufschreiben, dann weiterschreiben lassen.\n– Unruhe beim Freischreiben: Timer weg vom Blickfeld, Fenster zu, nach dem Signal erst reden.\n– Zeit knapp: Präsentation nur zu zweit, ohne Vorlesen im Plenum.\nErwartete Ergebnisse\n– Meist mehr Zeilen beim Freischreiben als beim perfekten Satz. Kommt es anders, wird das im Gespräch so stehen gelassen.\nOrganisation\n– Freitexte bleiben bei den Kindern und werden nicht eingesammelt oder korrigiert.\n– Zeigt ein Kind etwas, das Sorge macht, vertraulich und ruhig nachfragen und die Schulregeln zum Kinderschutz beachten.",
-  "sachanalyse": "Wenn nichts kommt\n– Eine Schreibblockade ist die Unfähigkeit, etwas zu schreiben oder zu verfassen, zum Beispiel weil Einfälle ausbleiben [[dwdsblok]]\n– Für das Schreiben an Universitäten nennt die Psychologische Beratung der FU Berlin mangelnde Kenntnisse der Arbeitstechniken und Anforderungen als häufigste Ursache [[fupuesch]]\n– Dort wird auch beschrieben, dass der innere Zwang, Grandioses leisten zu müssen, das Zeigen eigener Ergebnisse erschweren kann [[fupuesch]]\nFreischreiben (Anleitung für Studierende)\n– Beim Freewriting hält man Gedanken möglichst schnell und unzensiert fest [[tudfree]]\n– Man schaut nicht zurück und streicht nichts, sprachliche Richtigkeit spielt dabei keine Rolle [[tudfree]]\n– Stockt der Schreibfluss, kann man den letzten Satz oder das letzte Wort wiederholen [[tudfree]]\nIn der Grundschule\n– Angst vor Fehlern kann beim Schreiben zu Blockaden führen, deshalb bleiben Rechtschreibung und Grammatik beim kreativen Schreiben außen vor [[wag14 27]]\n– Die besten Ideen kommen oft erst während des Schreibens [[wag14 27]]\n– Assoziative Schreibverfahren können Schreibblockaden lösen, weil die Gedanken nicht als falsch gewertet werden [[wag14 20]]\n– Für kreative Texte wird von einer fest vorgegebenen Schreibzeit abgeraten, weil sie Ruhe und Zeit brauchen [[wag14 27]]\n– Ob ein Kind Persönliches preisgibt oder vorliest, entscheidet es selbst [[wag14 28]]",
+  "material": "Je Kind: Arbeitsblatt, 1 liniertes DIN-A4-Blatt (Lineatur 4), Füller oder Stift\nFür die Klasse: 1 leeres Blatt zum Zeigen, Timer, Plakat „Wenn mir nichts einfällt“ mit dickem Stift, Karten k1 bis k4",
+  "notizen": "Plan B\n– Ein Kind schreibt gar nicht: daneben setzen, das erste Wort laut sagen lassen und aufschreiben, dann weiterschreiben lassen.\n– Unruhe beim Freischreiben: Timer weg vom Blickfeld, Fenster zu, nach dem Signal erst reden.\n– Zeit knapp: Präsentation nur zu zweit, ohne Vorlesen im Plenum.\nErwartete Ergebnisse\n– Viele empfinden das Freischreiben als leichter. Wem der perfekte Satz leichter fiel, sagt, warum. Das bleibt so stehen.\nOrganisation\n– Freitexte bleiben bei den Kindern und werden nicht eingesammelt oder korrigiert.\n– Zeigt ein Kind etwas, das Sorge macht, vertraulich und ruhig nachfragen und die Schulregeln zum Kinderschutz beachten.",
+  "sachanalyse": "Wenn nichts kommt\n– Eine Schreibblockade ist die Unfähigkeit, etwas zu schreiben oder zu verfassen, zum Beispiel weil Einfälle ausbleiben [[dwdsblok]]\n– Für das Schreiben an Universitäten nennt die Psychologische Beratung der FU Berlin mangelnde Kenntnisse der Arbeitstechniken und Anforderungen als häufigste Ursache [[fupuesch]]\n– Dort wird auch beschrieben, dass der innere Zwang, Grandioses leisten zu müssen, das Zeigen eigener Ergebnisse erschweren kann [[fupuesch]]\nFreischreiben (Anleitung für Studierende)\n– Beim Freewriting hält man Gedanken möglichst schnell und unzensiert fest [[tudfree]]\n– Man schaut nicht zurück und streicht nichts, sprachliche Richtigkeit spielt dabei keine Rolle [[tudfree]]\n– Stockt der Schreibfluss, kann man den letzten Satz oder das letzte Wort wiederholen [[tudfree]]\n– Die Anleitung rät zu einem Zeitrahmen von 5 bis 10 Minuten, in dem man nicht aufhört zu schreiben [[tudfree]]\nIn der Grundschule\n– Angst vor Fehlern kann beim Schreiben zu Blockaden führen, deshalb bleiben Rechtschreibung und Grammatik beim kreativen Schreiben außen vor [[wag14 27]]\n– Die besten Ideen kommen oft erst während des Schreibens [[wag14 27]]\n– Assoziative Schreibverfahren können Schreibblockaden lösen, weil die Gedanken nicht als falsch gewertet werden [[wag14 20]]\n– Für kreative Texte wird von einer fest vorgegebenen Schreibzeit abgeraten, weil sie Ruhe und Zeit brauchen [[wag14 27]]\n– Ob ein Kind Persönliches preisgibt oder vorliest, entscheidet es selbst [[wag14 28]]",
   "lernvoraussetzungen": "Die Kinder schreiben eigene Sätze zu einem Wort und kennen das Unterstreichen und Abschreiben. Sie haben schon erlebt, dass ein Text nach dem ersten Schreiben verändert werden kann.",
   "lv": {
    "vw": [
@@ -491,23 +491,14 @@
    },
    {
     "id": "k3",
-    "name": "Hilfen, wenn der Stift stehen will",
+    "name": "Hilfekarte: Wenn der Stift stehen will",
     "art": "karten",
     "gr": "mittel",
     "stufe": "basis",
     "saetze": 8,
     "liste": [
      {
-      "v": "Schreib das letzte Wort noch einmal."
-     },
-     {
-      "v": "Schreib: Mir fällt gerade ein …"
-     },
-     {
-      "v": "Schau dich um. Schreib, was du siehst."
-     },
-     {
-      "v": "Anfänge: Als … / Eines Tages … / Plötzlich …"
+      "v": "1. Schreib das letzte Wort noch einmal.\n2. Schreib: Mir fällt gerade ein …\n3. Schau dich um. Schreib, was du siehst.\nAnfänge: Als … · Eines Tages … · Plötzlich …"
      }
     ]
    },
@@ -569,7 +560,7 @@
    "struktur": "Die Stunde zeigt eine Beziehung zwischen Anspruch und Schreibfluss: Wer beim ersten Satz schon bewertet, kommt schwerer voran. Darum folgen auf das unzensierte Schreiben das Auswählen und erst dann das Verbessern. Die Fundstelle verbindet beide Schritte.",
    "zugang": "Ein absichtlich überzogener Auftrag erzeugt das Problem, das die Kinder kennen. Das Vorschreiben mit stockenden Sätzen an der Tafel nimmt die Angst, etwas Falsches zu schreiben. Die Startwörter geben einen Zugang, ohne das Thema festzulegen.",
    "reduktion": "Ausgewählt sind fünf Minuten Freischreiben, eine Fundstelle und ein Anfang. Die Anleitung aus der Hochschule wird für Kinder verkürzt: Einzelne Wörter zählen, und die Ich-Form bleibt Zusatz. Ursachen von Blockaden werden nicht erklärt, nur als „Was bremst“ gesammelt. Der fertige Text ist bewusst nicht Ziel der Stunde.",
-   "methodik": "Erst erleben die Kinder die Sperre, dann sehen sie ein Vorbild und schreiben allein. Das Ausgewählte wird erst danach geteilt, weil Freitexte privat bleiben sollen. Für fertige Geschichten wäre eine knappe feste Zeit ungünstig. Hier begrenzt der Timer nur den Anlauf, der Anfang bekommt mehr Zeit. Ein Partnergespräch ersetzt eine lange Vorleserunde.",
+   "methodik": "Erst erleben die Kinder die Sperre, dann sehen sie ein Vorbild und schreiben allein. Das Ausgewählte wird erst danach geteilt, weil Freitexte privat bleiben sollen. Für fertige Geschichten wäre eine knappe feste Zeit ungünstig. Hier begrenzt der Timer nur den Anlauf, der Anfang bekommt mehr Zeit. Die Freewriting-Anleitung selbst sieht 5 bis 10 Minuten vor, gewählt ist das kürzeste Maß. Ein Partnergespräch ersetzt eine lange Vorleserunde.",
    "diff": "Alle schreiben frei, wählen eine Stelle und beginnen einen Text. Basis hat Startwortkarten und Hilfekarte, darf Wortgruppen schreiben und nimmt einen Satzbeginn. Erweitert wählt ein eigenes Wort, wechselt die Perspektive und schreibt zwei Anfänge. Die Lehrkraft entscheidet nach der ersten Minute: Wer noch nichts geschrieben hat, bekommt die Hilfekarte.",
    "schwierig": "Ein Kind fragt „Wie schreibt man …?“: auf die Regel „Fehler sind egal“ zeigen. Ein Kind hört auf zu schreiben: das letzte Wort vorsprechen und wiederholen lassen. Ein Kind findet keine Fundstelle: fragen, welches Wort es laut am liebsten sagt."
   },
@@ -592,39 +583,40 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zu DRAUSSEN den allerbesten ersten Satz.",
      "loesung": "Zum Beispiel: Draußen wartet etwas, das niemand kennt.",
      "niveau": 0,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
+     "art": "linie",
      "typ": "linie"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Fundstelle: Schreibe die unterstrichene Stelle aus deinem Freitext ab.",
      "loesung": "Zum Beispiel: die Stiefel die Stiefel",
      "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mache daraus den Anfang eines Textes. Du darfst streichen und verbessern.",
      "loesung": "Zum Beispiel: Die Stiefel standen vor der Tür und gehörten niemandem. Als ich hineinschaute, raschelte es.",
      "niveau": 0,
      "z": 9,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
-     "anw": "Zähle deine Zeilen. Erster Satz: ____ Freitext: ____ Was hilft dir, wenn dir nichts einfällt?",
-     "loesung": "Zum Beispiel: Ich schreibe einfach los und wiederhole ein Wort, bis mir etwas einfällt.",
+     "anw": "Was ging leichter? Kreuze an: ☐ der perfekte Satz  ☐ das Freischreiben. Was hilft dir, wenn dir nichts einfällt?",
+     "loesung": "Beide Kreuze sind möglich. Zum Beispiel: Ich schreibe einfach los und wiederhole ein Wort, bis mir etwas einfällt.",
      "niveau": 0,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

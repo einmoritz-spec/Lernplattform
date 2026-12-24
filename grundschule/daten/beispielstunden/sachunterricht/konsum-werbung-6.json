@@ -182,7 +182,7 @@
      },
      {
       "n": "Basis und Erweitert",
-      "t": "Basis bekommt eine Edelstein-Leiste in Zehnern auf dem Tisch. Erweitert führt das Konto allein und überlegt vor jeder Runde, ob das Ziel noch ohne Kauf geht."
+      "t": "Basis bekommt eine Edelstein-Leiste in Zehnern von 0 bis 600 auf den Tisch. Erweitert führt das Konto allein und überlegt vor jeder Runde, ob das Ziel noch ohne Kauf geht."
      }
     ]
    },
@@ -253,8 +253,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Ruft Sätze: „Nur noch 5 Sekunden!“ Dann: „Das ist gratis!“ „Frag erst deine Eltern.“\nSagt: „Bei einem Lock-Satz hüpft ihr einmal und setzt euch dann ganz ruhig. Bei einem Schutz-Satz streckt ihr euch.“",
-    "kinder": "Hören den Satz.\nHüpfen bei Lockrufen und setzen sich. Strecken sich bei Schutzsätzen.",
+    "lehrer": "Ruft Lock-Sätze und Schutz-Sätze gemischt. Locken: „Nur noch 5 Sekunden!“, „Heute geschenkt!“, „Nur noch 2 Blumen!“, „Nur jetzt!“\nSchützen: „Frag erst.“, „Warte bis morgen.“, „Rechne in Euro um.“, „Passwort für jeden Kauf.“\nSagt: „Bei einem Lock-Satz hüpft ihr einmal und setzt euch dann ganz ruhig. Bei einem Schutz-Satz streckt ihr euch.“",
+    "kinder": "Stehen auf und hören den Satz.\nHüpfen bei Lock-Sätzen und setzen sich, stehen dann wieder auf.\nStrecken sich bei Schutz-Sätzen.",
     "medien": [],
     "kommentar": "Die Pause löst die Spannung und übt schon die Unterscheidung zwischen Locken und Schützen."
    },
@@ -273,7 +273,7 @@
      2,
      3
     ],
-    "lehrer": "Gibt jeder Gruppe Trickkarten und Schutzkarten: „Welcher Trick kam in welcher Runde vor? Welche Regel hilft dagegen?“\nFragt beim Herumgehen: „Woran hast du das im Spiel gemerkt?“\nSammelt drei Paare an der Tafel.\nErgänzt: „Manche Spiele arbeiten so, andere nicht. Und eine Regel hilft nicht allein, mehrere zusammen sind besser.“",
+    "lehrer": "Gibt jeder Gruppe Trickkarten und Schutzkarten: „Welcher Trick kam in welcher Runde vor? Welche Regel hilft dagegen?“\nErklärt zwei Wörter: „Drittanbietersperre heißt, über die Handyrechnung kann niemand mehr etwas abbuchen. Zahlungsart ist zum Beispiel die Karte, die im Tablet gespeichert ist.“\nFragt beim Herumgehen: „Woran hast du das im Spiel gemerkt?“\nSammelt drei Paare an der Tafel.\nErgänzt: „Manche Spiele arbeiten so, andere nicht. Und eine Regel hilft nicht allein, mehrere zusammen sind besser.“",
     "kinder": "Legen die Trickkarten an die Runden: Countdown bei Runde 4, Truhe bei 3 und 6, „Fast geschafft“ bei 8.\nLegen zu jedem Trick eine Schutzkarte.\nSchreiben zwei Paare auf ihr Blatt.\nBegründen: „Bei Edelsteinen merkt man nicht, dass es Geld ist.“",
     "medien": [
      {
@@ -297,15 +297,15 @@
      "14 Minuten",
      "Legt zu jedem Trick eine passende Schutzregel und schreibt zwei Paare auf.",
      "In der Vierergruppe",
-     "Trickkarten, Schutzkarten, Blätter b1",
+     "Trickkarten, Schutzkarten, Blatt „Mein Garten“",
      "Fertig, wenn alle Tricks einen Schutz haben.",
      "Eine Gruppe liest, die anderen ergänzen",
-     "Trickdetektive"
+     "Trickkarten und Schutzkarten, dann Blatt „Was hat mein Spiel gekostet?“ Aufgabe 3"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Arbeitet mit drei Trickkarten (Geschenk, Countdown, Truhe) und drei Schutzkarten."
+      "t": "Arbeitet mit drei Trickkarten (Geschenk, Countdown, Truhe) und drei Schutzkarten (Vorher in Euro umrechnen, Warten und Erwachsene fragen, Passwort für jeden Kauf)."
      },
      {
       "n": "Erweitert",
@@ -328,7 +328,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Liest den Fall vor und gibt je Gruppe die Fallkarte.\nFragt: „Wie viel Geld ist das? War es Mias eigenes Geld?“\nLiest die Hilfekarte zum Taschengeldparagraph vor: „Er gilt nur, wenn ein Kind sofort mit Geld bezahlt, das es dafür oder frei bekommen hat.“\nSpielt mit einem Kind vor, wie Mia mit dem Vater spricht: ehrlich und ohne Ausrede.\nErklärt: „Die Eltern müssen dem Kauf zustimmen. Sagen sie Nein, gilt er nicht. Sie sollen schnell handeln.“",
+    "lehrer": "Liest den Fall vor und gibt je Gruppe die Fallkarte.\nFragt: „Wie viel Geld ist das? War es Mias eigenes Geld?“\nLiest die Hilfekarte zum Taschengeldparagraph vor: „Ohne die Eltern gilt ein Kauf nur, wenn ein Kind ihn sofort mit Geld bezahlt, das es dafür oder zur freien Verfügung bekommen hat.“\nSpielt mit einem Kind vor, wie Mia mit dem Vater spricht: ehrlich und ohne Ausrede.\nErklärt: „Die Eltern müssen dem Kauf zustimmen. Sagen sie Nein, gilt er nicht und muss in der Regel nicht bezahlt werden. Dafür müssen sie es schnell dem Anbieter sagen.“",
     "kinder": "Hören den Fall.\nRechnen 3 mal 9,99 € = 29,97 €.\nSagen: „Nein, es war die Karte vom Vater.“\nSpielen zu zweit das Gespräch Mia und Vater.\nSchreiben ihren Rat mit Grund auf das Blatt.",
     "medien": [
      {
@@ -399,9 +399,9 @@
     "kommentar": "Der Blick auf die erste Vermutung zeigt den Lernweg. Die Regel für ein jüngeres Kind verlangt, sie in eigene Worte zu fassen."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 Würfel, 4 Buntstiftsätze, 1 Satz Trickkarten und Schutzkarten, 1 Fallkarte Mia\nJe Spielkind (18): Blatt „Mein Garten“ und Blatt „Abrechnung“; je Shop-Kind (6): Shop-Zettel, Blatt „Abrechnung“\nTafel oder Plakat „GRATIS!“, Kreide\n24 Zettel A6\nBasis: je Tisch eine Edelstein-Leiste in Zehnerschritten (0 bis 200)\nReserve: 6 leere Blätter",
+  "material": "Je Gruppe (6 Gruppen): 1 Würfel, 4 Buntstiftsätze, 1 Satz Trickkarten und Schutzkarten, 1 Fallkarte Mia\nJe Spielkind (18): Blatt „Mein Garten“ und Blatt „Abrechnung“; je Shop-Kind (6): Shop-Zettel, Blatt „Abrechnung“\nTafel oder Plakat „GRATIS!“, Kreide\n24 Zettel A6\nBasis: je Tisch eine Edelstein-Leiste in Zehnerschritten (0 bis 600, zwei Streifen aneinandergeklebt)\nReserve: 6 leere Blätter",
   "notizen": "Plan B\n– Spiel dauert zu lange: nach Runde 6 stoppen, das Ziel heißt dann 12 Beete.\n– Ein Shop-Kind kann nicht gut lesen: Lehrkraft liest dort die Angebote.\nErwartete Ergebnisse\n– Ohne Kauf höchstens 14 Beete, bei sparsamer Wahl 0,99 € und 16 Beete, bei allen Angeboten rund 6 €.\n– Rechnung: 5,98 € (Beutel und Säckchen), 5,94 € (6 Säckchen), 7 Tage zu 5,98 € sind 41,86 €.\nOrganisation\n– Kein echtes Geld, keine Geräte, keine echten App-Namen. Niemand berichtet eigene Käufe.\n– Das Shop-Kind rechnet am Ende mit den anderen die Abrechnung aus den Strichen.",
-  "sachanalyse": "Wie Gratisspiele verdienen\n– Bei kostenlosen Spielen können Käufe im Spiel das Spielen später teuer machen [[vzingame]]\n– Oft summieren sich viele kleine Käufe zu einer großen Summe [[vzingame]]\n– Mit einer Spielwährung kann man den Überblick über die Kosten verlieren [[vzingame]]\n– Zu den drängenden Mustern zählen zeitlich begrenzte Angebote mit Countdown, außerdem gibt es Lootboxen gegen echtes Geld [[vzingame]]\n– Ohne Passwort- oder Fingerabdruckschutz sind unbeabsichtigte Käufe leicht möglich [[vzingame]]\nSchutz\n– Ein Passwortschutz hilft, unbeabsichtigte Käufe zu vermeiden [[vzappkauf]]\n– Eine Drittanbietersperre verhindert, dass Anbieter allein mit der Telefonnummer eine Zahlung auslösen [[vzappkauf]]\n– Ungewollte Käufe nicht lange hinnehmen, sonst kann rechtlich der Anschein entstehen, sie seien geduldet [[vzappkauf]]\nRecht und Geld\n– Ab 7 Jahren sind Kinder beschränkt geschäftsfähig [[bpbgesch]]\n– Der Taschengeldparagraph gilt, wenn das Kind die Leistung mit Mitteln bewirkt, die ihm dafür oder frei überlassen wurden [[bgb]]\n– Zahlt man nicht sofort, müssen Eltern dem Internetkauf zustimmen, ohne Zustimmung ist er unwirksam [[vzkind]]\n– Fordert der Anbieter die Eltern auf, bleiben ihnen zwei Wochen für die Genehmigung [[bgb108]]\n– Ein Bestellknopf im Netz muss klar sagen, dass er zum Zahlen verpflichtet [[bgb312j]]\n– Empfohlen werden für 10 Jahre 5 bis 5,60 € Taschengeld je Woche [[gvs 33]]",
+  "sachanalyse": "Wie Gratisspiele verdienen\n– Bei kostenlosen Spielen können Käufe im Spiel das Spielen später teuer machen [[vzingame]]\n– Oft summieren sich viele kleine Käufe zu einer großen Summe [[vzingame]]\n– Mit einer Spielwährung kann man den Überblick über die Kosten verlieren [[vzingame]]\n– Zu den manipulativen Gestaltungen, die zum Geldausgeben drängen, gehören zeitlich begrenzte Angebote mit Countdown [[vzingame]]\n– Ohne Passwort- oder Fingerabdruckschutz sind unbeabsichtigte Käufe leicht möglich [[vzingame]]\nSchutz\n– Ein Passwortschutz hilft, unbeabsichtigte Käufe zu vermeiden [[vzappkauf]]\n– Eine Drittanbietersperre verhindert, dass Anbieter allein mit der Telefonnummer eine Zahlung auslösen [[vzappkauf]]\n– Verweigern die Eltern die Genehmigung, besteht grundsätzlich keine Zahlungspflicht [[vzappkauf]]\n– Ungewollte Käufe nicht lange hinnehmen, sonst kann rechtlich der Anschein entstehen, sie seien geduldet [[vzappkauf]]\nRecht und Geld\n– Ab 7 Jahren sind Kinder beschränkt geschäftsfähig [[bpbgesch]]\n– Der Taschengeldparagraph gilt, wenn das Kind die Leistung mit Mitteln bewirkt, die ihm dafür oder frei überlassen wurden [[bgb]]\n– Zahlt man nicht sofort, müssen Eltern dem Internetkauf zustimmen, ohne Zustimmung ist er unwirksam [[vzkind]]\n– Fordert der Anbieter die Eltern auf, bleiben ihnen zwei Wochen für die Genehmigung [[bgb108]]\n– Ein Bestellknopf im Netz muss klar sagen, dass er zum Zahlen verpflichtet [[bgb312j]]\n– Empfohlen werden für 10 Jahre 5 bis 5,60 € Taschengeld je Woche [[gvs 33]]",
   "lernvoraussetzungen": "Die Kinder kennen Geldbeträge mit Komma und addieren sie mit Hilfe. Viele haben schon von Spielen auf Tablet oder Handy gehört, ein eigenes Gerät ist nicht nötig. Gruppenarbeit mit Rollen ist bekannt.",
   "lv": {
    "vw": [
@@ -475,7 +475,7 @@
     "tage": 1
    },
    {
-    "t": "Würfel, Stifte und Edelstein-Leisten bereitlegen",
+    "t": "Würfel, Stifte und Edelstein-Leisten (0 bis 600 in Zehnern) bereitlegen",
     "tage": 0
    }
   ],
@@ -590,7 +590,7 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Ein Kind darf mit eigenem Geld sofort bezahlen. Sonst müssen die Eltern zustimmen. Sagen sie Nein, gilt der Kauf nicht.",
+      "v": "Mit Taschengeld darfst du manches selbst sofort bezahlen. Sonst müssen die Eltern zustimmen. Sagen sie Nein, gilt der Kauf nicht.",
       "r": "",
       "bild": "zeichen:fragen"
      }
@@ -655,27 +655,32 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So gewinnst du",
      "text": "Ziel: In 8 Runden blühen **16 Beete**. Jede Runde: **1 Beet gratis** anmalen, dann entscheidest du über das Angebot. Start: **100 Edelsteine** geschenkt. Funkelgarten ist erfunden.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzODggMTAwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cmVjdCB4PSc0JyB5PSc0JyB3aWR0aD0nNDQnIGhlaWdodD0nNDQnIHJ4PScxMCcvPjxjaXJjbGUgY3g9JzI2JyBjeT0nMjYnIHI9JzcnIHN0cm9rZS1kYXNoYXJyYXk9JzMgNCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PScxMCcgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4xPC90ZXh0PjxyZWN0IHg9JzUyJyB5PSc0JyB3aWR0aD0nNDQnIGhlaWdodD0nNDQnIHJ4PScxMCcvPjxjaXJjbGUgY3g9Jzc0JyBjeT0nMjYnIHI9JzcnIHN0cm9rZS1kYXNoYXJyYXk9JzMgNCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PSc1OCcgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4yPC90ZXh0PjxyZWN0IHg9JzEwMCcgeT0nNCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PScxMjInIGN5PScyNicgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzEwNicgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4zPC90ZXh0PjxyZWN0IHg9JzE0OCcgeT0nNCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PScxNzAnIGN5PScyNicgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzE1NCcgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz40PC90ZXh0PjxyZWN0IHg9JzE5NicgeT0nNCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PScyMTgnIGN5PScyNicgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzIwMicgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz41PC90ZXh0PjxyZWN0IHg9JzI0NCcgeT0nNCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PScyNjYnIGN5PScyNicgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzI1MCcgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz42PC90ZXh0PjxyZWN0IHg9JzI5MicgeT0nNCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PSczMTQnIGN5PScyNicgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzI5OCcgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz43PC90ZXh0PjxyZWN0IHg9JzM0MCcgeT0nNCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PSczNjInIGN5PScyNicgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzM0NicgeT0nMTcnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz44PC90ZXh0PjxyZWN0IHg9JzQnIHk9JzUyJyB3aWR0aD0nNDQnIGhlaWdodD0nNDQnIHJ4PScxMCcvPjxjaXJjbGUgY3g9JzI2JyBjeT0nNzQnIHI9JzcnIHN0cm9rZS1kYXNoYXJyYXk9JzMgNCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PScxMCcgeT0nNjUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz45PC90ZXh0PjxyZWN0IHg9JzUyJyB5PSc1Micgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PSc3NCcgY3k9Jzc0JyByPSc3JyBzdHJva2UtZGFzaGFycmF5PSczIDQnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nNTgnIHk9JzY1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MTA8L3RleHQ+PHJlY3QgeD0nMTAwJyB5PSc1Micgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PScxMjInIGN5PSc3NCcgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzEwNicgeT0nNjUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4xMTwvdGV4dD48cmVjdCB4PScxNDgnIHk9JzUyJyB3aWR0aD0nNDQnIGhlaWdodD0nNDQnIHJ4PScxMCcvPjxjaXJjbGUgY3g9JzE3MCcgY3k9Jzc0JyByPSc3JyBzdHJva2UtZGFzaGFycmF5PSczIDQnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nMTU0JyB5PSc2NScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjEyPC90ZXh0PjxyZWN0IHg9JzE5NicgeT0nNTInIHdpZHRoPSc0NCcgaGVpZ2h0PSc0NCcgcng9JzEwJy8+PGNpcmNsZSBjeD0nMjE4JyBjeT0nNzQnIHI9JzcnIHN0cm9rZS1kYXNoYXJyYXk9JzMgNCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PScyMDInIHk9JzY1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MTM8L3RleHQ+PHJlY3QgeD0nMjQ0JyB5PSc1Micgd2lkdGg9JzQ0JyBoZWlnaHQ9JzQ0JyByeD0nMTAnLz48Y2lyY2xlIGN4PScyNjYnIGN5PSc3NCcgcj0nNycgc3Ryb2tlLWRhc2hhcnJheT0nMyA0JyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzI1MCcgeT0nNjUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4xNDwvdGV4dD48cmVjdCB4PScyOTInIHk9JzUyJyB3aWR0aD0nNDQnIGhlaWdodD0nNDQnIHJ4PScxMCcvPjxjaXJjbGUgY3g9JzMxNCcgY3k9Jzc0JyByPSc3JyBzdHJva2UtZGFzaGFycmF5PSczIDQnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nMjk4JyB5PSc2NScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjE1PC90ZXh0PjxyZWN0IHg9JzM0MCcgeT0nNTInIHdpZHRoPSc0NCcgaGVpZ2h0PSc0NCcgcng9JzEwJy8+PGNpcmNsZSBjeD0nMzYyJyBjeT0nNzQnIHI9JzcnIHN0cm9rZS1kYXNoYXJyYXk9JzMgNCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PSczNDYnIHk9JzY1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MTY8L3RleHQ+PC9zdmc+",
      "ratio": 0.258,
      "breite": 76,
      "align": "mitte",
-     "unter": "Male die Beete aus, sobald dort eine Blume wächst."
+     "rahmen": false,
+     "unter": "Male die Beete aus, sobald dort eine Blume wächst.",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe nach jeder Runde auf, was du getan hast, und rechne deine Edelsteine aus.",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Runde",
@@ -751,12 +756,15 @@
      "zl": 10,
      "sp": 5,
      "kopf": true,
-     "breiten": "eigen",
-     "spB": "16,62,26,22,0",
      "zh": 7,
      "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "16,62,26,22,0",
      "ganz": true,
-     "align": "links"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -771,14 +779,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Hole den Kassenzettel beim Shop. Trage ein und rechne aus, wie viel Euro du ausgegeben hast.",
      "loesung": "Beispiel: 4,99 € + 0,99 € = 5,98 €",
+     "niveau": 1,
      "z": 0,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Paket",
@@ -814,29 +822,33 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "breiten": "eigen",
-     "spB": "52,26,42,0",
      "zh": 9,
      "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "52,26,42,0",
      "ganz": true,
-     "align": "links"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stell dir vor, du spielst 7 Tage genauso. Wie viel Euro wären das? Vergleiche mit 5 bis 5,60 € Taschengeld pro Woche.",
      "loesung": "Beispiel: 7 · 5,98 € = 41,86 €, viel mehr als 5 €.",
+     "niveau": 2,
      "z": 2,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zwei Tricks aus dem Spiel auf und zu jedem eine Schutzregel.",
      "loesung": "z. B. Countdown: warten und fragen",
+     "niveau": 2,
      "z": 0,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Trick im Spiel",
@@ -854,19 +866,23 @@
      "zl": 3,
      "sp": 2,
      "kopf": true,
-     "breiten": "eigen",
-     "spB": "80,0",
      "zh": 14,
      "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "80,0",
      "ganz": true,
-     "align": "links"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Fall Mia: Was rätst du Mia? Begründe deinen Rat mit einem Satz zum Recht.",
      "loesung": "z. B.: Sag es sofort. Die Eltern dürfen Nein sagen.",
+     "niveau": 3,
      "z": 4,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -881,12 +897,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Lies in jeder Runde das Angebot vor, wenn alle ihr Gratis-Beet gemalt haben. Frage freundlich: „Möchtest du das?“ Wem Edelsteine fehlen, dem bietest du die Pakete an. Die Person wählt, und du machst einen Strich im Kassenzettel. Nenne den Preis nur, wenn jemand danach fragt. Überrede niemanden mit eigenen Worten.",
-     "gr": "normal"
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Runde",
@@ -946,20 +963,24 @@
      "zl": 9,
      "sp": 4,
      "kopf": true,
-     "breiten": "eigen",
-     "spB": "16,66,18,0",
      "zh": 8,
      "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "16,66,18,0",
      "ganz": true,
-     "align": "links"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
      "text": "**Edelstein-Laden:** Säckchen 40 Edelsteine 0,99 € · Beutel 220 Edelsteine 4,99 € · **Beliebt!** Schatzkiste 500 Edelsteine 9,99 €",
-     "gr": "normal"
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Kassenzettel (Striche)",
@@ -989,12 +1010,15 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "breiten": "eigen",
-     "spB": "58,38,38,0",
      "zh": 12,
      "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "58,38,38,0",
      "ganz": true,
-     "align": "links"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }
