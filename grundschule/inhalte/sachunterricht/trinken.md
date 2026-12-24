@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Warum Trinken wichtig ist, Leitungs- und Mineralwasser, Zucker in Getränken, Schorle und Verpackungen.
 lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th26-s-5, th15-s-2, pr-ges, pr-ls-ges
 bild: sachunterricht/trinken.svg
-buch: cdl 1–2 | mwt 2–7 | sas 10–11 | lef 36–40 | mfj 8, 35 | iqblut 1 | iqnier 1 | iqharn 1 | iqdarm 1 | dgeempf 1 | ubatw 8, 10-11, 20, 21, 45 | ubahahn 1 | iqdehy 1 | iqhirn 1 | iqhypo 1 | dst24 1
+buch: cdl 1–2 | mwt 2–7, 11 | sas 10–11 | lef 36–40 | mfj 8, 35 | iqblut 1 | iqnier 1 | iqharn 1 | iqdarm 1 | dgeempf 1 | ubatw 8, 10-11, 20, 21, 45 | ubahahn 1 | iqdehy 1 | iqhirn 1 | iqhypo 1 | dst24 1
 schlagworte: Trinken, Wasser, Leitungswasser, Trinkwasser, Mineralwasser, Kohlensäure, Durst, Durstlöscher, Schorle, Saftschorle, Limonade, Zucker, Zuckerwürfel, Süß-Sauer-Trick, Einweg, Mehrweg, Trinkflasche, Wasserwerk, Grundwasser
 ---
 ## Sachinfo
@@ -25,7 +25,7 @@ Bei Erwachsenen macht Wasser etwa 50 bis 60 % des Körpergewichts aus, bei Säug
 
 ### Zucker in Getränken
 Limonaden, Eistees, Fruchtsäfte und Energydrinks enthalten sehr viel Zucker. Der Konsum zuckerhaltiger Getränke im Kindes- und Jugendalter gilt als wesentlicher Risikofaktor für Übergewicht, Diabetes, Herzerkrankungen und Karies. Daher ist es wichtig, Kindern leckere Alternativen aufzuzeigen. [[mwt 2]] Viel Zucker gewöhnt Kinder außerdem an den süßen Geschmack, sodass sie immer Süßeres wünschen; wer weniger Zucker isst, nimmt Süße mit der Zeit wieder stärker wahr. [[cdl 1]]
-- Zum Umrechnen: **1 Stück Würfelzucker entspricht 3 g Zucker.** Die Angabe steht auf der Verpackung unter „davon Zucker“ (pro 100 ml). [[mwt 5]]
+- Zum Umrechnen: **1 Stück Würfelzucker entspricht 3 g Zucker.** Die Angabe steht auf der Verpackung unter „davon Zucker“ (pro 100 ml). [[mwt 5]] [[mwt 11]]
 - Eine Marktstudie von foodwatch (2024), die im Heft zitiert wird, kommt bei Kindergetränken auf durchschnittlich **6,5 Würfel Zucker pro 250-ml-Glas**. [[mwt 2]]
 - Zucker kann auf der Zutatenliste **verschiedene Namen** haben. [[mwt 5]]
 - **Süß-Sauer-Trick:** Wird Süßes mit Saurem (Zitronensäure, E 330) kombiniert, schmeckt es weniger süß. So „versteckt“ die Säure in Limonade, Erfrischungsgetränken, sauren Gummibärchen oder Ketchup eine große Zuckermenge. [[mwt 5]]
@@ -101,7 +101,7 @@ gruppe: Getränke
 ### Projekttag: Mission Wasser trinken
 Die Kinder hinterfragen ihre Getränkeauswahl, entdecken das Wassertrinken neu und tragen es in die Schule. [[mwt 2]] Bausteine (Auswahl und Reihenfolge frei):
 - **Ins Thema einsteigen:** Warum ist Trinken so wichtig? Impulsfragen, Bilder zum Ausmalen [[mat mwt:2]]. Wie viel trinkt ihr pro Tag? Was trinkt ihr? Verpackungen von Wasser, Saft, Eistee, Cola, Limo zeigen und über Vorlieben und Aufmachung sprechen (Hat die Verpackung Einfluss darauf, was ihr trinkt? Haben die Aufdrucke etwas mit dem Getränk zu tun?). [[mwt 4]]
-- **Ausprobieren:** Wässer verkosten (Mineralwasser classic, Mineralwasser still, Leitungswasser) [[mat mwt:3]] [[mwt 4]]; eigene Getränke kreieren (zum Beispiel Orange-Ingwer, Zitrone-Melisse-Minze, Apfel-Zimt, Orange-Rosmarin), Rezept aufschreiben und ihnen einen Namen geben. [[mwt 5]]
+- **Ausprobieren:** Wässer verkosten (Mineralwasser classic, Mineralwasser still, Leitungswasser) [[mat mwt:3]] [[mwt 4]]; eigene Getränke kreieren (zum Beispiel Orange-Ingwer, Zitrone-Melisse-Minze, Apfel-Zimt, Orange-Rosmarin), für die Abschlusspräsentation Rezept aufschreiben und Neukreationen einen Namen geben. [[mwt 5]]
 - **Erkunden:** Zucker in Getränken (Zucker hat verschiedene Namen; in Würfel umrechnen und den Verpackungen zuordnen) [[mat mwt:4]], Süß-Sauer-Versuch [[mat mwt:5]] [[mwt 5]]; zwei Gruppen schauen je einen Kurzfilm zu Trink- und Mineralwasser und stellen sich die Ergebnisse vor [[mat mwt:6]] [[mat mwt:7]], Exkursion zu Wasserwerk, Kläranlage, Quelle oder Stausee (manche Betriebe bieten kostenlose Führungen an). [[mwt 6]]
 - **Einweg oder Mehrweg?** Bewegungsspiel mit Karten: Die Kinder suchen ihr Pärchen (Verpackung und Eigenschaften); Ampelfarben zeigen, was eher gut oder schlecht für die Umwelt ist [[mat mwt:8]]; anschließend stellen sich alle Pärchen vor. [[mwt 6]]
 - **Dokumentationsfilm:** Drei Gruppen (Klassenzimmer, Mensa, Schulgelände) filmen, wann, wo und wie man an Getränke kommt [[mat mwt:9]]. Vorher klären, ob an der Schule gefilmt werden darf, und die Kinder dafür sensibilisieren, dass nicht jeder Mensch gefilmt werden möchte und das Recht hat, Nein zu sagen. [[mwt 6]]

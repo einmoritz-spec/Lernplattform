@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Wurzel, Stängel, Blatt, Blüte – und was Pflanzen zum Wachsen brauchen.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-2, th15-s-5, th15-s-6, he-s-dokumentieren, he-s-erkunden, pr-nawi-tb4, pr-nawi-tb5, pr-nawi-dah2, pr-ls-nawi12
 bild: sachunterricht/keimling.svg
-buch: lkb 21, 32–36, 62, 133 | splgo 1 | skblu 1 | schrenk18 95–97 | spwur 1 | spwtr 1 | wb 12, 24, 24–25 | spkeim 1 | spwz 1 | ubastom 14 | spmono 1 | spspra 1 | spblatt 1 | spfrucht 1
+buch: lkb 21, 32–36, 53, 62, 133 | splgo 1 | skblu 1 | schrenk18 95–97 | spwur 1 | spwtr 1 | wb 12, 24, 24–25 | spkeim 1 | spwz 1 | ubastom 14 | spmono 1 | spspra 1 | spblatt 1 | spfrucht 1
 schlagworte: Pflanze, Fotosynthese, Photosynthese, Wurzel, Stängel, Blatt, Blüte, Samen, keimen, Keimversuch, Kresse, Bohne, Wasser, Licht, Wärme, Wachstumsprotokoll
 ---
 ## Sachinfo
@@ -35,7 +35,7 @@ Die Keimung beginnt damit, dass der Samen Wasser aufnimmt und **quillt**; der da
 
 Der **Nährstoffvorrat im Samen** ermöglicht nach der Keimung die Ausbildung der Grundorgane (**zuerst Wurzel, dann Sprossachse und schließlich Blätter**), bevor die Pflanze beginnt, sich durch Fotosynthese selbst zu ernähren. Die Aussaaterde dient den Keimpflanzen zur Verankerung und Wasserversorgung. Weist sie nur wenige Mineralstoffe auf, bildet die Pflanze auf der „Suche“ danach vermehrt Wurzeln; ist sie gut gedüngt, bildet sie weniger Wurzeln, was zu geringerer Standfestigkeit führen kann. [[lkb 33]]
 
-Auch Samen haben ein „Verfallsdatum“; es stimmt nur selten mit dem auf der Tüte überein. Ob Saatgut noch keimt, zeigt eine **Keimprobe** (siehe Versuche). Um das Keimen sichtbar zu machen, kann ein **Keimungskarussell** angefertigt werden. [[mat 1.10]]
+Auch Samen haben ein „Verfallsdatum“; es stimmt nur selten mit dem auf der Tüte überein. [[lkb 32]] Ob Saatgut noch keimt, zeigt eine **Keimprobe** (siehe Versuche). [[lkb 53]] Um das Keimen sichtbar zu machen, kann ein **Keimungskarussell** angefertigt werden. [[mat 1.10]]
 
 ### Von der Blüte zum neuen Samen
 Pflanzen sind mit den Wurzeln verankert und können keinen Geschlechtspartner aufsuchen. Bei der **Bestäubung** tragen Tiere, zum Beispiel Bienen, oder der Wind die **Pollenkörner** mit den männlichen Geschlechtszellen auf die klebrige **Narbe** einer Blüte; seltener bestäubt sich eine Blüte selbst. [[lkb 50]] Vom Pollenkorn wächst ein **Pollenschlauch** zur Samenanlage. Bei der **Befruchtung** verschmilzt ein Spermakern mit der Eizelle, wodurch die Anlagen beider Eltern neu kombiniert werden. Bei den Bedecktsamern bildet ein zweiter Spermakern das Nährgewebe (**doppelte Befruchtung**). [[lkb 50]] In der Frucht entwickeln sich ein oder mehrere Samen. Verbreitet werden sie, indem die Pflanze sie wegschleudert, durch Flugorgane mit dem Wind oder durch Tiere. [[lkb 51]] Daneben können sich viele Pflanzen **vegetativ** vermehren, etwa durch Ausläufer oder Knollen; dabei entstehen durch Zellteilung und Wachstum genetisch gleiche Nachkommen. [[lkb 50, 53]]
@@ -116,7 +116,7 @@ Um die Vorteile des Pikierens für das Pflanzenwachstum zu verdeutlichen, könne
 - die Fotosynthese: Pflanzen bauen mit Hilfe der Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse auf [[lkb 133]]
 - die Biomasse: wird von der Pflanze aus Wasser und Kohlenstoffdioxid aufgebaut [[lkb 133]]
 - der Mineralstoff: kommt aus dem Boden und wird von der Pflanze zum Wachsen gebraucht [[lkb 62]]
-- der Standort: Für Zimmerpflanzen sollte er so hell wie möglich sein [[lkb 34]]
+- der Standort: Für Jungpflanzen im Zimmer sollte er so hell wie möglich sein [[lkb 34]]
 - die Aussaaterde: dient den Keimpflanzen zur Verankerung und Wasserversorgung [[lkb 33]]
 ### Vom Samen zur Pflanze
 - die Keimwurzel: erste Wurzel, die beim Keimen aus dem Samen wächst [[spkeim 1]]
@@ -128,7 +128,7 @@ Um die Vorteile des Pikierens für das Pflanzenwachstum zu verdeutlichen, könne
 - der Wärmekeimer: Angaben zur Temperatur (Wärme- oder Kältekeimer) stehen auf den Samentüten [[lkb 32]]
 - der Lichtkeimer: Pflanze, deren Samen unbedeckt bleiben, z. B. Basilikum und Sellerie [[lkb 32]] [[lkb 33, 35–36]]
 - der Dunkelkeimer: Angaben zur Bedeckung mit Erde (Licht- oder Dunkelkeimer) stehen auf den Samentüten [[lkb 32]]
-- die Keimprobe: Test, ob Saatgut noch keimt [[mat 1.10]]
+- die Keimprobe: Test, ob Saatgut noch keimt [[lkb 53]]
 - das Keimungskarussell: macht das Keimen sichtbar [[mat 1.10]]
 - das Saatband: legt die Abstände der Samen fest [[mat 1.11]]
 - das Keimblatt: Die Pflanzen dürfen an einem Keimblatt angefasst werden, niemals am Stängel [[lkb 35]]

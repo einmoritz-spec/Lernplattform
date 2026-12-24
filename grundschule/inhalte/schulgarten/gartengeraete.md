@@ -49,7 +49,7 @@ Viele Gartengeräte sind **Hebel**. Jeder Hebel hat einen **Drehpunkt**, einen *
 Es gilt das **Hebelgesetz**: Kraft mal Kraftarm ist gleich Last mal Lastarm. Je länger der Kraftarm im Vergleich zum Lastarm ist, desto weniger Kraft braucht man. Deshalb lässt sich mit langen Griffen und nahe am Drehpunkt leichter schneiden. Die Ersparnis hat ihren Preis, denn die Hände müssen dafür einen längeren Weg zurücklegen. [[moelkg 44]]
 
 ### Richtig arbeiten [[lkb 31]]
-Der Gebrauch der Geräte wird mit den Kindern erarbeitet und geübt. Geräte müssen robust sein, und doch überschätzen viele ihre Stabilität: Schon zahlreiche Spaten sind beim Hebeln zerbrochen. Den Spaten setzt man vor allem in schweren Böden so an, dass nur eine **kleine Bodenmenge** bewegt wird; dann verkantet er nicht.
+Der Gebrauch der Geräte wird mit den Kindern erarbeitet und geübt. Geräte sollten robust gebaut sein, und doch überschätzen vor allem Jugendliche leicht ihre Stabilität: Schon zahlreiche Spaten sind beim Hebeln zerbrochen. Den Spaten setzt man vor allem in schweren Böden so an, dass nur eine **kleine Bodenmenge** bewegt wird; dann verkantet er nicht.
 
 ### Sicherheit im Garten [[lkb 22]]
 Die wichtigsten Gefahrenquellen sind **offene Wasserflächen**, **giftige Pflanzen** und der **unsachgemäße Umgang mit Geräten**. Besondere Gefahren entstehen, weil die Kinder oft unter beengten Bedingungen in Gruppen zusammenarbeiten; hier ist ein besonderes Gefahrenbewusstsein der Lehrperson gefordert.

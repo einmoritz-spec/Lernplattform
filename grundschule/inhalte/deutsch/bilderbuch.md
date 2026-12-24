@@ -106,7 +106,7 @@ Ein Beispiel für das Zusammenspiel: Eine Figur wird durch Mimik, Gestik und Kle
 - **Vorlesen im Dialog:** Studien zum Vorlesen in der Familie zeigen die Bedeutung des Gesprächs zwischen Erwachsenem und Kind – und wie stark Erwachsene dabei lenken und bewerten. [[thi 229]]
 - **Lyrik-Bilderbücher:** Ein einzelnes Gedicht wird über Doppelseiten verteilt und vom Bild gedeutet – mehr dazu unter [Gedichte](#/thema/deutsch/gedichte). [[zoehrer21 20–21]]
 
-- **Text und Bild vergleichen:** Was vom Text steht im Bild, was vom Bild im Text? Das beginnt bei Aussehen und Schauplätzen und führt weiter zu Fragen wie: Wie zeigen Text und Bild die Angst einer Figur? So kann es bis zum symbolischen Verstehen gehen, etwa wenn runde und zackige Linien gedeutet werden. Spannend ist auch der Vergleich mehrerer Bilderbücher zum selben Text, besonders bei Märchen. [[spin10 219–220]]
+- **Text und Bild vergleichen:** Was vom Text steht im Bild, was vom Bild im Text? Das beginnt bei Aussehen und Schauplätzen und führt weiter zu Fragen wie: Wie zeigen Text und Bild die Angst einer Figur? So kann es bis zum symbolischen Verstehen gehen, etwa wenn runde und zackige Linien gedeutet werden. Spannend sein kann auch der Vergleich mehrerer Bilderbücher zum selben Text; dafür gibt es zu Märchen ein größeres Angebot. [[spin10 219–220]]
 
 ## Typische Fehler
 - Ein Bilderbuch gilt als „leichte“ Lektüre für Kleine, weil es viele Bilder hat – das unterschätzt Kinder und Medium. [[staiger22 5]]
@@ -188,10 +188,10 @@ Kleine Bücher müssen für alle gut zu sehen sein: Seiten vergrößern, im **Ka
 - der Werkzeugkasten: Staigers Kategorien sind als Werkzeugkasten gedacht, nicht als Checkliste; eine klare Fragestellung entscheidet, welche Werkzeuge gebraucht werden [[staiger22 8]]
 - paratextuell und materiell: Format, Größe, Umschlag, Vorsatzpapier, Titelseite, Papier, Klappen und Tastelemente, Zusatzmedien [[staiger22 6–11]]
 - verbal: Wortwahl, Satzbau, Textaufbau, Stil, Reim und Rhythmus, Tempus, Mehrsprachigkeit [[staiger22 6–11]]
-- bildlich: Linie, Farbe, Fläche, Raum und Perspektive, Bildausschnitt, Technik, Stil [[staiger22 6–11]]
+- bildlich: Linie, Farbe, Fläche, Raum und Perspektive, Bildausschnitt, Technik, Stil [[staiger22 6–11]] [[staiger22 9]]
 - intermodal: Verteilung und Verhältnis von Bild und Schrift, Layout, Blicklenkung, Typografie [[staiger22 6–11]]
 - narrativ: Was wird erzählt (Thema, Motive, Handlung, Figuren, Raum, Zeit)? Wie wird erzählt (Perspektive, Bildfolgen, Umblättern)? [[staiger22 6–11]]
-- kontextuell: Bezüge zu anderen Texten und Gattungen, zu anderen Medien, zu Werk und Leben der Künstler:innen [[staiger22 6–11]]
+- kontextuell: Bezüge zu anderen Texten und Gattungen, zu anderen Medien, zu Werk und Leben der Künstler:innen [[staiger22 6–11]] [[staiger22 11]]
 
 ## Bücher und Medien
 ### Textfreie Bilderbücher zum Erzählen

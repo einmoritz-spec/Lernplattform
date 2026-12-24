@@ -181,7 +181,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Kinder sehen am Feld, wie viele Gruppen dazukommen oder weggehen, und üben die Ableitungsstrategie, bevor sie auswendig lernen [[pkarsv 46]]. Erwartete Schwierigkeit: Sie addieren nur 1 statt eine ganze Gruppe [[pkagmh 2]].",
+    "kommentar": "Die Kinder sehen am Feld, wie viele Gruppen dazukommen oder weggehen, und üben die Ableitungsstrategie, bevor sie auswendig lernen [[pkarsv 46]]. Erwartete Schwierigkeit: Sie addieren nur 1 statt eine ganze Gruppe [[pkagmh 3]].",
     "auftrag": [
      "13 Minuten",
      "Rechne jede schwere Aufgabe mit einer leichten Aufgabe.",
@@ -312,7 +312,7 @@
   ],
   "material": "Je Paar: 60 Wendeplättchen in zwei Farben\nJe Kind: Blatt „Leicht hilft schwer“, 1 kleiner Zettel\n30 Magnetplättchen in zwei Farben, Timer",
   "notizen": "Plan B\n– Keine Wendeplättchen: Die Kinder färben die leichte Aufgabe auf dem Blatt rot.\n– Zeit knapp: Das Bild mit drei Sternen entfällt, die Mathekonferenz findet vor der Klasse statt.\nErwartete Ergebnisse\n– 6 Vierer 24, 9 Vierer 36, 7 Achter 56, 6 · 8 = 48.\nVorwissen\n– Die Aufgaben mit 1, 2, 5 und 10 sollten bekannt sein. Sonst zu Beginn mit Punktefeldern wiederholen.\nOrganisation\n– Plättchen paarweise in Dosen packen.",
-  "sachanalyse": "Gleich große Gruppen\n– Multiplikation ist das Operieren mit gleich großen Gruppen, nicht nur verkürzte Addition [[pkarsv 44]]\n– Bedeutungsbezogene Sprache wie „3 Vierer“ kommt vor „3 mal 4“ [[pkarsv 44]]\n– Rechteckige Anordnungen zeigen die Struktur und lassen Tauschaufgaben sehen, etwa „4 Fünfer“ und „5 Vierer“ [[pkabk 4]]\nKernaufgaben und Ableiten\n– 6 Vierer sind 5 Vierer und 1 Vierer: So lässt sich der Weg leichter verstehen und sagen als mit Malzeichen [[pkarsv 46]]\n– Kernaufgaben sind 1mal, 2mal, 5mal und 10mal; auch Quadratzahlaufgaben merkt man sich leicht [[pkarsv 44]]\n– Grundlage für das Ableiten ist die Einsicht in das Kommutativ- und Distributivgesetz [[pka1x1 2]]\n– Tauschaufgaben, Verdopplungen und Nachbaraufgaben erschließen weitere Aufgaben [[pka1x1 2]]\n– Vor der Automatisierung einzelner Aufgaben werden die Ableitungsstrategien automatisiert [[pkarsv 46]]\nVoraussetzungen und Fehler\n– Das Einmaleins setzt sicheres Addieren, Subtrahieren, Verdoppeln, Halbieren und Stellenwertverständnis voraus [[pkarsv 46]]\n– Ein typischer Fehler beim Ableiten ist, dass nicht der gemeinsame Faktor addiert oder subtrahiert wird [[pkagmh 2]]",
+  "sachanalyse": "Gleich große Gruppen\n– Multiplikation ist das Operieren mit gleich großen Gruppen, nicht nur verkürzte Addition [[pkarsv 44]]\n– Bedeutungsbezogene Sprache wie „3 Vierer“ kommt vor „3 mal 4“ [[pkarsv 44]]\n– Rechteckige Anordnungen zeigen die Struktur und lassen Tauschaufgaben sehen, etwa „4 Fünfer“ und „5 Vierer“ [[pkarsv 25]]\nKernaufgaben und Ableiten\n– 6 Vierer sind 5 Vierer und 1 Vierer: So lässt sich der Weg leichter verstehen und sagen als mit Malzeichen [[pkarsv 46]]\n– Kernaufgaben sind 1mal, 2mal, 5mal und 10mal; auch Quadratzahlaufgaben merkt man sich leicht [[pkarsv 44]] [[pka1x1 2]]\n– Grundlage für das Ableiten ist die Einsicht in das Kommutativ- und Distributivgesetz [[pka1x1 2]]\n– Tauschaufgaben, Verdopplungen und Nachbaraufgaben erschließen weitere Aufgaben [[pka1x1 2]]\n– Vor der Automatisierung einzelner Aufgaben werden die Ableitungsstrategien automatisiert [[pkarsv 46]]\nVoraussetzungen und Fehler\n– Das Einmaleins setzt sicheres Addieren, Subtrahieren, Verdoppeln, Halbieren und Stellenwertverständnis voraus [[pkarsv 46]]\n– Ein typischer Fehler beim Ableiten ist, dass nicht der gemeinsame Faktor addiert oder subtrahiert wird [[pkagmh 3]]",
   "lernvoraussetzungen": "Die Kinder kennen Malaufgaben als gleich große Gruppen. Die Aufgaben mit 1, 2, 5 und 10 sind überwiegend bekannt. Dass eine neue Aufgabe aus einer bekannten entsteht, wird in dieser Stunde erarbeitet.",
   "lv": {
    "vw": [
@@ -351,7 +351,7 @@
      "t": "Beim Ableiten wird nicht die ganze Gruppe, sondern nur 1 dazugezählt.",
      "b": [
       "pkagmh",
-      "2"
+      "3"
      ]
     },
     {

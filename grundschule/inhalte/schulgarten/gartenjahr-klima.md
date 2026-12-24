@@ -6,7 +6,7 @@ kurz: Arbeiten im Jahreslauf, Wetter beobachten, Wasser sparen und Folgen des Kl
 lehrplan: th26-sg-4, th26-sg-8, th10-sg-2, th10-sg-4, pr-geo-tb1, pr-nawi-tb5
 bild: schulgarten/gartenjahr.svg
 laender: th
-buch: lkb 147, 159–162, 183–188 | mat 6.1, 4.7 | gaf 3, 40–43, 48–51 | lanuvns 2 | nabkg 1 | dwdjz 1 | taenzer14 164 | dwdeis 1 | ubaphen 1 | dguvau 35 | ubathe 1 | dwdsf 1 | dwdwet 1 | dwdkli 1
+buch: lkb 46, 147, 159–162, 183–188 | mat 6.1, 4.7 | gaf 3, 40–43, 48–51 | lanuvns 2 | nabkg 1 | dwdjz 1 | taenzer14 164 | dwdeis 1 | ubaphen 1 | dguvau 35 | ubathe 1 | dwdsf 1 | dwdwet 1 | dwdkli 1
 schlagworte: Gartenjahr, Jahreszeiten, Frühling, Sommer, Herbst, Winter, Arbeitskalender, Frost, Eisheilige, Wetter, Regenmesser, Gießen, Regenwasser, Wasser sparen, Mulchen, Klimawandel, Trockenheit, Hitze
 ---
 ## Sachinfo
@@ -90,7 +90,7 @@ Wasser **verdunstet** über offenen Wasserflächen und feuchten Böden (**Evapor
 ### Wasser sparen im Schulgarten
 Es gibt drei Bereiche, in denen man den Wasserkreislauf positiv beeinflussen kann: [[lkb 161]]
 - **Verdunstung mindern:** Tropfbewässerung statt Sprenger, nur am Morgen und nicht bei praller Sonne gießen, hacken, mulchen. [[lkb 161]] Hacken wirkt, weil es die Verbindungen und tiefen Spalten eines verkrusteten lehmigen Bodens zu den unteren Schichten unterbricht, aus denen sonst viel Wasser verdunstet; zugleich kommt Luft an die Wurzeln („Einmal Hacken ist so wichtig wie dreimal Gießen“). [[lkb 45]]
-- **Regenwasser sammeln** (Sicherheitshinweise beachten): Gartenhütte mit Dachrinne und Tonne, Fallrohr des Schulgebäudes mit einem „Wasserdieb“, Zisterne und Gartenwassersystem. [[lkb 162]] Regentonnen brauchen einen Deckel, den Kinder nicht entfernen können, und einen sicheren Stand; das Wasser kann über Ablaufhahn oder Schlauch entnommen werden. [[dguvau 35]]
+- **Regenwasser sammeln** (Sicherheitshinweise beachten): Gartenhütte mit Dachrinne und Tonne, Fallrohr des Schulgebäudes mit einem „Wasserdieb“, Zisterne und Gartenwassersystem. [[lkb 161–162]] Regentonnen brauchen einen Deckel, den Kinder nicht entfernen können, und einen sicheren Stand; das Wasser kann über Ablaufhahn oder Schlauch entnommen werden. [[dguvau 35]]
 - **Versiegelung vermeiden:** Wege mit wassergebundenem Belag, Versickerungsflächen schaffen, Dachflächen begrünen. [[lkb 162]]
 
 ### Stoffkreisläufe im Garten [[lkb 162]]
@@ -99,7 +99,7 @@ Nachhaltigkeit kann auch heißen, **mit möglichst wenig auszukommen** (Suffizie
 ### Wetter beobachten
 Als **Wetter** bezeichnet man den Zustand der Atmosphäre zu einem bestimmten Zeitpunkt oder in einem kürzeren Zeitraum an einem Ort oder in einem Gebiet. [[dwdwet 1]] Das **Klima** fasst dagegen die Wettererscheinungen zusammen, die den mittleren Zustand der Atmosphäre an einem Ort oder in einem Gebiet kennzeichnen. Beschrieben wird es statistisch, etwa mit Mittelwerten, Extremwerten und Häufigkeiten, meist über einen Zeitraum von 30 Jahren. [[dwdkli 1]]
 
-Wetter und Klima wirken sich unmittelbar auf die abiotischen Faktoren (Licht, Wasser, Wärme) aus und bedingen die (jahres-)zeitliche Blühfolge und Entwicklung der Pflanzen. [[lkb 147]] Niederschlag wird als Niederschlagshöhe in Millimetern angegeben; 1 mm entspricht einem Liter Wasser pro Quadratmeter Bodenfläche. [[lanuvns 2]]
+Wetter und Klima wirken sich unmittelbar auf die abiotischen Faktoren (Licht, Wasser, Wärme) aus und bedingen die (jahres-)zeitliche Blühfolge und Entwicklung der Pflanzen. [[lkb 147]] Niederschlag wird als Niederschlagshöhe in Millimetern angegeben; 1 mm entspricht einem Liter Wasser pro Quadratmeter Bodenfläche. [[lanuvns 2]] [[lkb 46]]
 
 ### Klimawandel im Garten
 Ursache des heutigen Klimawandels ist der zusätzliche, vom Menschen verursachte **Treibhauseffekt**: Treibhausgase wie Kohlenstoffdioxid lassen Sonnenstrahlung weitgehend durch, halten aber einen Teil der Wärmestrahlung zurück, und seit der Industrialisierung steigt ihre Konzentration. [[ubathe 1]]

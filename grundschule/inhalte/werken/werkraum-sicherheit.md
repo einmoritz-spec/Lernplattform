@@ -44,7 +44,7 @@ Die Werkraumordnung der Handreichung stammt vom Plakat „Die Werkraumordnung“
 - Arbeitskleidung verstauen und Hände waschen
 - Raum lüften
 
-### Werkzeuge mit besonderen Hinweisen [[swk 41–43]]
+### Werkzeuge mit besonderen Hinweisen [[swk 40–43]]
 | Arbeitsmittel | Verwendungszweck in der Grundschule |
 |---|---|
 | **Vorstecher** | Einstechen und Vorbereiten größerer Bohrungen. Hinweis: Aufsicht und Extrabelehrung erforderlich |
@@ -63,7 +63,7 @@ Die Werkraumordnung der Handreichung stammt vom Plakat „Die Werkraumordnung“
 Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule). Sie zitiert den Lehrplan: Für den praxisorientierten Unterricht ist die Nutzung von geeigneten Werkräumen mit ausreichenden Arbeitsplätzen und entsprechender Ausstattung erforderlich. Beim Einsatz von Werkzeugen, Maschinen, Werkstoffen und Verfahren sind Sicherheits- und Gesundheitsbewusstsein durch Vorbildwirkung und entsprechende Einführung zu vermitteln. [[oot 33]]
 
 - **Sicherheit:** Die Sicherheit der Schülerinnen und Schüler im Unterricht/ beim Arbeiten muss gewährleistet sein. Zum Thema Sicherheit bietet die Mappe „Sicherheit im Werkunterricht – Arbeitsbehelf für die Primarstufe“ der AUVA (Allgemeine Unfallversicherungsanstalt, die österreichische Unfallversicherung – entspricht der DGUV bzw. den Unfallkassen) eine wertvolle Unterstützung. Klassen- und Gruppengrößen können je nach pädagogisch-didaktischer Gestaltung der Lernphase geändert werden; es gibt keine zentral vorgegebenen Mindest- oder Maximalzahlen für Gruppen. [[oot 6]]
-- **In allen Schulstufen:** Vorgegebene Sicherheitsbestimmungen einhalten. Werkzeuge in angeleiteten Situationen sachgerecht und sicher verwenden. Ab der 3. Schulstufe: Arbeitsplatz übersichtlich organisieren; in der 4. Schulstufe: den Arbeitsplatz organisieren und vorgegebene Sicherheitsbestimmungen einhalten. [[oot 17, 19, 21, 23]]
+- **In allen Schulstufen:** Vorgegebene Sicherheitsbestimmungen einhalten. Werkzeuge in angeleiteten Situationen sachgerecht und sicher verwenden. Ab der 3. Schulstufe: Arbeitsplatz übersichtlich organisieren [[oot 21, 23]]; in der 4. Schulstufe: den Arbeitsplatz organisieren und vorgegebene Sicherheitsbestimmungen einhalten. [[oot 17, 19, 21, 23]]
 - **Ordnungssysteme:** Materiallager, Fächer (Schachteln) für die Schülerinnen und Schüler, Mappen, … Aufbewahrungsplätze für die persönlichen Mappen, Schachteln, Materialien … der Schulkinder in deren Nähe wäre sinnvoll. Das Kind kann dadurch Verantwortung für sich, für seine Materialien und Werkstücke und für das, was allen gehört, übernehmen. [[oot 33]]
 - **Werkraumordnung:** Eine Werkraumordnung schafft Klarheit für das sichere Arbeiten im praktischen Unterricht. [[oot 33]]
 - **Präsentationsmöglichkeiten (Reflexion):** Schaukästen, Pinnwände, Regale, Smartboard, … schaffen Möglichkeiten für die Präsentation der Werkstücke. [[oot 33]]
@@ -138,11 +138,11 @@ Bei kleineren Unfällen reicht es aus, Grund, Hergang und Art der Verletzungen i
 - die Schutzausrüstung: bei gefährlichen Arbeiten festgelegte Schutzausrüstung benutzen, z. B. Haarband, Schutzbrille, Gehörschutz [[swk 36]]
 - der Fluchtweg: Fluchtwege und Einrichtungen zur Brandbekämpfung kennen und freihalten [[swk 36]]
 - die Schülerstromversorgung: Flachbatterie oder zentrale Stromversorgung bis 24 Volt; ausschließlich sie wird beim Arbeiten mit Strom genutzt [[swk 20, 23, 28, 30–31]]
-- der Arbeitsplatz: Ab der 3. Schulstufe übersichtlich organisieren [[oot 17, 19, 21, 23]]
+- der Arbeitsplatz: Ab der 3. Schulstufe übersichtlich organisieren [[oot 21, 23]]
 - das Ordnungssystem: Materiallager, Fächer (Schachteln), Mappen; das Kind übernimmt Verantwortung für sich, seine Materialien und Werkstücke [[oot 33]]
 ### Werkzeuge und Geräte
-- der Vorstecher: Aufsicht und Extrabelehrung erforderlich [[swk 41–43]]
-- der Cutter: sehr scharfe Klinge, die nach Gebrauch unbedingt eingezogen werden muss; ständige Aufsicht, Extrabelehrung und Lehrerdemonstration erforderlich [[swk 41–43]]
+- der Vorstecher: Aufsicht und Extrabelehrung erforderlich [[swk 40]]
+- der Cutter: sehr scharfe Klinge, die nach Gebrauch unbedingt eingezogen werden muss; ständige Aufsicht, Extrabelehrung und Lehrerdemonstration erforderlich [[swk 40]]
 - die Ziehklinge: ständige Aufsicht und Extrabelehrung erforderlich [[swk 41–43]]
 - die Handhebelschere: Sicherung gegen unbefugtes Benutzen [[swk 41–43]]
 - die Tischbohrmaschine: für Lehrende; auf Maschinentisch verschraubt, mit Bohrfutterschutzklappe und Höhenverstellung [[swk 41–43]]

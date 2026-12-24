@@ -24,6 +24,14 @@ window.BSP = (() => {
   }
   const marken = s => new Set([...String(s).matchAll(/\[\[([^\]]+)\]\]/g)].map(m => m[1].trim()));
 
+  /* „12–14, 20“ → [12, 13, 14, 20] */
+  const seiten = s => [...String(s).matchAll(/(\d+)(?:\s*[–-]\s*(\d+))?/g)].flatMap(([, a, b]) => Array.from({ length: Math.max(1, Math.min(500, (b || a) - a + 1)) }, (_, i) => +a + i));
+  /* Darf eine Stunde diese Marke zitieren? Ja, wenn sie so auf der Themenseite steht oder wenn dort jede ihrer Seiten belegt ist. Webquellen verlieren auf der Themenseite ihre Seite, dort genügt die Kennung. */
+  function belegt(m, erlaubt) {
+    if (erlaubt.has(m)) return true; const [, id, s] = /^(\S+)\s*(.*)$/.exec(m) || []; if (!s || /:/.test(m)) return false; if (lit(id)?.web && erlaubt.has(id)) return true;
+    const da = new Set([...erlaubt].filter(x => x.startsWith(id + " ") && !/:/.test(x)).flatMap(x => seiten(x.slice(id.length)))), will = seiten(s); return will.length > 0 && will.every(x => da.has(x));
+  }
+
   /* ---------- Mappe ---------- */
   function knoten(t) {
     return (t.lehrplan || []).map(id => [id, PL.C.Z.knoten[id]]).filter(([, r]) => r && ["th", "kmk", "pr"].includes(r.land)).sort((a, b) => (b[1].land === "th") - (a[1].land === "th"))
@@ -128,10 +136,10 @@ window.BSP = (() => {
     const erlaubt = marken([...t.abschnitte, ...nach].map(a => text(a.html)).join("\n")), z = String(pl.sachanalyse || "").split("\n").map(x => x.trim()).filter(Boolean), pkt = z.filter(x => /^–\s/.test(x)), kopf = z.filter(x => !/^–\s/.test(x));
     (b.wenigBelege ? W : F)(pkt.length >= 6, `Sachanalyse: ${pkt.length} Stichpunkte, mindestens 6`); W(pkt.length <= 22, "Sachanalyse: mehr als 22 Stichpunkte"); F(kopf.length >= 2, "Sachanalyse: mindestens 2 Überschriften"); kopf.forEach(x => F(x.length <= 90 && !/\[\[/.test(x), `Sachanalyse: Überschrift zu lang oder mit Marke: ${x.slice(0, 50)}`));
     pkt.forEach(x => { F(/\]\]\.?$/.test(x), `Sachanalyse: Beleg fehlt am Ende: ${x.slice(0, 60)}`); W(x.replace(/\[\[[^\]]+\]\]/g, "").length <= 230, `Sachanalyse: Stichpunkt zu lang: ${x.slice(0, 50)}`); });
-    const alles = JSON.stringify(pl); for (const m of marken(alles)) F(erlaubt.has(m), `Quelle [[${m}]] steht nicht auf der Themenseite (auch nicht in quellenThemen)`);
+    const alles = JSON.stringify(pl); for (const m of marken(alles)) F(belegt(m, erlaubt), `Quelle [[${m}]] steht nicht auf der Themenseite (auch nicht in quellenThemen)`);
     /* Voraussetzungen, Differenzierung, Material */
     const lv = pl.lv || {}; F(lv.vw?.length >= 2 && lv.vw.every(x => voll(x.t) && x.tz?.length), "lv.vw: mindestens 2 Voraussetzungen, je mit tz"); F(lv.vst?.length >= 1, "lv.vst: mindestens eine erwartete Vorstellung oder Schwierigkeit");
-    for (const x of lv.vst || []) if (x.b) F([...erlaubt].some(m => m === [x.b[0], x.b[1]].filter(Boolean).join(" ")), `lv.vst: Quelle ${x.b} steht nicht auf der Themenseite`);
+    for (const x of lv.vst || []) if (x.b) F(belegt([x.b[0], x.b[1]].filter(Boolean).join(" "), erlaubt), `lv.vst: Quelle ${x.b} steht nicht auf der Themenseite`);
     F(lv.kons?.filter(x => x.art === "diff").length >= 2, "lv.kons: mindestens 2 Folgen mit art „diff“"); for (const x of lv.kons || []) F(["diff", "sprache", "material", "methode", "orga"].includes(x.art), `lv.kons: art „${x.art}“ ungültig`);
     for (const x of pl.lv?.vw || []) F(!x.kb || ["sach", "methode", "selbst"].includes(x.kb), `lv.vw: kb „${x.kb}“ gibt es nicht (sach, methode, selbst)`);
     W(!/^Differenzierung/m.test(pl.notizen || ""), "notizen: Differenzierung gehört nach dida.diff"); W((pl.notizen || "").length <= 1200, "notizen: länger als 1200 Zeichen, Wortlaut gehört auf Karten und Texte, Begründungen nach dida"); F(voll(pl.material), "material fehlt"); F(voll(pl.lernvoraussetzungen), "lernvoraussetzungen fehlen");

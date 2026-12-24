@@ -70,7 +70,7 @@ Ein **Vorbereitungsblatt** hilft beim Planen: Gründe für die Textwahl, möglic
 
 ### Woran man ein literarisches Gespräch erkennt [[spin10 202–203]]
 Spinner fasst die Kennzeichen so zusammen: [[spin10 202]]
-- Alle nennen ihre **eigenen Leseeindrücke**, und die Eindrücke der anderen gelten als subjektive Äußerungen.
+- Alle nennen ihre **eigenen Leseeindrücke**, und die Eindrücke der anderen werden als subjektive Äußerungen akzeptiert.
 - Sichtweisen werden **aufeinander bezogen** – das kann Deutungen ergänzen oder korrigieren, verschiedene Auffassungen dürfen aber auch nebeneinander stehen bleiben. Niemand muss sich einigen.
 - Immer wieder kommt der **Text** ins Spiel – nicht unbedingt als Beleg, auch als vorsichtig kreisende Suche.
 - **Nicht-Verstehen gehört dazu:** Wenn manches rätselhaft bleibt, ist das zu akzeptieren.

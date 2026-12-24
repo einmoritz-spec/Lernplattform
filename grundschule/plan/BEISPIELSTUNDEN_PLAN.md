@@ -113,3 +113,10 @@ Muster: `daten/beispielstunden/sachunterricht/wasser-3.json`. Ein Lehrprobenentw
 - `grobMeta.quelle`: Hat das Thema einen Knoten im aktuellen Thüringer Lehrplan (`th26-…`), kommt er dorthin. Steht keiner am Thema oder passt ein anderer besser zum Kern, darf es jeder `th26-…`-Knoten des Faches sein (`/tmp/lehrplan/<fach>.md` bzw. `daten/lehrplaene.json`), `t` im genauen Wortlaut. Viele haben im Tool nur diesen Lehrplan eingeschaltet.
 - **Lineatur** (`s.lin` am Blatt, `lin` an Bausteinen) nach Klasse: Klasse 1 „1“ (nur hier Häuser, die setzt das Tool selbst), Klasse 2 „2“ ohne Häuser, Klasse 3 „3“ oder „4“, Klasse 4 „4“ oder „5“. In Mathe zum Rechnen Karo „k7“ (Klasse 1/2) oder „k5“. Freie Felder ohne Linien „0“. `s.klasse` ist immer gesetzt. Nie `haus` ab Klasse 2.
 - Karten: Die Schrift ist je Satz einheitlich und so groß wie möglich. Ein einziger langer Text macht also den ganzen Satz klein: gleich lange, kurze Texte. Neue Zeichen: `zeichen:riechen, schmecken, plus, minus, links, oben, unten` und Zeigeruhr `uhr:7:30`. Mehrere Leerzeichen bleiben in Texten erhalten (Tafelbild in Spalten).
+
+## Zitate (seit der Prüfung an den Originalen, Dezember 2026)
+- Jeder Stichpunkt der Sachanalyse muss auf der genannten Seite des Originals stehen, nicht nur in der Sachinfo. Zahlen, Einschränkungen („oft“, „in einer Studie“) und Geltungsbereich nicht weglassen.
+- Eine Materialmarke wie `[[pkdkdsvol pkdkdsvol:1]]` zeigt ein Arbeitsblatt. Sie belegt keine Aussage, dafür die Seite der Quelle nehmen.
+- Die Seite ist die gedruckte. Weicht die PDF-Seite ab, gehört `versatz` oder `seitenkarte` in `daten/literatur.json`.
+- Nur die Seiten nennen, auf denen die Aussage steht, keine Sammellisten wie „6, 14–15, 24–25“.
+- `pruefen` lässt eine Marke zu, wenn sie so auf der Themenseite steht, wenn dort jede ihrer Seiten belegt ist oder wenn es eine Webquelle der Themenseite ist.

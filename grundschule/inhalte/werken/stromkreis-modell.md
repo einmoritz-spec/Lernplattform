@@ -40,7 +40,7 @@ Mit Symbolen lassen sich Schaltungen übersichtlich zeichnen. [[suprasy 1]] Die 
 
 ### Leiter und Nichtleiter
 In der Handreichung wird die Leitfähigkeit verschiedener Materialien mit Leitungsdrähten, Glühlampe, Fassung und Flachbatterie getestet [[swk 23]]: **Metalle** leiten meist, **Kunststoff** und **Holz** verhindern den Stromfluss. [[bfstrom 4]]
-- **Leiter:** Metalle (Kupfer, Eisen, Aluminium – Büroklammer, Münze, Alufolie, Schlüssel), Graphit (Bleistiftmine). [[scilu 4]]
+- **Leiter:** alle Metalle und Graphit (Bleistiftmine) [[scilu 4]], etwa eine Münze oder ein Löffel aus Metall [[scilu 1]]; weitere Beispiele: Kupfer, Eisen, Aluminium, Büroklammer, Alufolie, Schlüssel.
 - **Nichtleiter (Isolatoren):** Kunststoff, Holz, Glas [[scilu 4]], Papier und Textilien. [[scilu 1, 4]]
 Kabel bestehen deshalb aus einem **Kupferdraht** (Leiter) mit einer **Kunststoffhülle** (Isolator) [[leikabel 1]]: Innen leitet das Metall, außen isoliert die Hülle. [[scilu 4]]
 
@@ -68,7 +68,7 @@ Verbindet ein Draht die beiden Pole direkt, ohne Verbraucher, entsteht ein **Kur
 ### Schutzmaßnahmen und Werkzeuge [[swk 20, 23–24, 40, 43]]
 - Vor dem Arbeiten: **Belehrung über Schutzmaßnahmen zum Umgang mit elektrischem Strom** – ausschließlich Nutzung der **Schülerstromversorgung**. Zum Testen der Leitfähigkeit: Flachbatterie/zentrale Stromversorgung bis 24 Volt.
 - **Recherchieren und Besprechen von Schutzmaßnahmen und Verhaltensweisen im Umgang mit elektrischem Strom** anhand von Experimenten zur Leitfähigkeit der Materialien.
-- **Ziehen von Schlussfolgerungen** aus den gewonnenen Ergebnissen hinsichtlich der Leitfähigkeit der Materialien (z. B. Kunststoffhüllen bei Kabeln und Werkzeugen, Schutzmaßnahmen).
+- **Ziehen von Schlussfolgerungen** aus den gewonnenen Ergebnissen hinsichtlich der Leitfähigkeit der Materialien (z. B. Kunststoffhüllen bei Kabeln und Werkzeugen, Schutzmaßnahmen). [[swk 24]]
 - **Erstellen eines Schaltplanes** mit Hilfe vorgegebener Bauteile.
 
 | Arbeitsmittel | Verwendungszweck in der Grundschule |

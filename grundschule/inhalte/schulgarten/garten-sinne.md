@@ -31,7 +31,7 @@ Als Alternative zur täglichen Dauerbeschallung lauschen die Kinder mit geschlos
 - **Ätherische Öle** sind ölige, leicht verdampfende Stoffe aus Pflanzen oder Pflanzenteilen mit einem starken, für die Herkunftspflanze typischen Geruch. [[giaether 1]] Sie dienen nicht nur dem Menschen: Bäume zum Beispiel schützen sich mit solchen Ölen und Duftstoffen gegen Krankheiten und Schaderreger. [[wb 10]]
 - **Duftbeete** mit duftenden, aber auch stinkenden Pflanzen differenzieren den Geruchssinn. Sie können einer Duftnote folgen, zum Beispiel Zitrone. Bei verschiedenen Duftnoten braucht es genug Abstand, damit sich die Düfte nicht vermischen. **Hochbeete** eignen sich gut, weil die Pflanzen in Nasenhöhe stehen. Mit geschlossenen Augen wird das Riechen intensiver. [[lkb 151]]
 - Gerüche mit passenden **Adjektiven** zu beschreiben ist nicht leicht, denn schnell fehlen die Worte. [[lkb 151]]
-- Besonders geeignet sind Gewürzpflanzen, die in unterschiedlichen Duftrichtungen gezüchtet werden, zum Beispiel Ananas- oder Honigmelonen-Salbei, Schokoladen-Kosmee (*Cosmos atrosanguineus* „Chocamocha“), Gewürztagetes (*Tagetes tenuifolia* „Lemon Gem“), Pfefferminze, Schokominze, Ananas-, Apfel- und Erdbeer-Minze. **Minze** breitet sich mit unterirdischen Sprossen stark aus und wird deshalb in einen Kübel gepflanzt. Im Winter zieht sie ein und treibt im Frühjahr am Kübelrand aus; dann wird sie umgetopft und wieder in die Mitte gesetzt. [[lkb 151–153]]
+- Besonders geeignet sind Gewürzpflanzen, die in unterschiedlichen Duftrichtungen gezüchtet werden, zum Beispiel Ananas- oder Honigmelonen-Salbei, Schokoladen-Kosmee (*Cosmos atrosanguineus* „Chocamocha“), Gewürztagetes (*Tagetes tenuifolia* „Lemon Gem“), Pfefferminze, Schokominze, Ananas-, Apfel- und Erdbeer-Minze. **Minze** breitet sich mit unterirdischen Sprossen stark aus und kann deshalb in einen Kübel gepflanzt werden. [[lkb 153]] Im Winter zieht sie ein und treibt im Frühjahr am Kübelrand aus; dann wird sie umgetopft und wieder in die Mitte gesetzt. [[lkb 151–153]]
 - Um die Duftbeete herum entstehen mit Kübelpflanzen wie Zitronen-Verbene (*Aloysia triphylla*) und wohlriechenden Sträuchern ein **Duftgarten**. [[lkb 153]]
 - **Duftsäckchen** aus getrockneten Lavendelblüten oder Zitronen-Verbenen-Blättern (selbst genäht oder als kleine Schmuckbeutel), **Duftmemory** in Filmdöschen mit etwas Watte darüber (nur Pflanzen, die ohne Zerreiben duften) und ein **Duftquiz** am Beet: mit geschlossenen Augen riechen und die Pflanze suchen. [[mat 4.8]] [[lkb 153–154]]
 
@@ -119,7 +119,7 @@ Für den Unterricht ist der Schulgarten Inspirationsquelle ästhetischer Forschu
 - Man lerne vor allem mit Augen und Ohren. Je mehr Sinne beteiligt sind, desto besser wird behalten. [[lkb 150–151]]
 - Alle Duftpflanzen duften von selbst. Bei vielen duften die Blätter erst, wenn man sie berührt oder reibt. [[lkb 151]]
 - Im Duftbeet dürfe man alles probieren. Geschmackstests nur mit Pflanzen, die sicher essbar sind. [[lkb 154]]
-- Minze könne man einfach ins Beet setzen. Sie breitet sich stark aus und gehört in einen Kübel. [[lkb 153]]
+- Minze könne man einfach ins Beet setzen. Sie breitet sich stark aus; ein Kübel verhindert das. [[lkb 153]]
 
 ## Bilder
 ![NaturGalerie: eine Blüte im bunten Rahmen](schulgarten/sinne/naturgalerie.webp)
@@ -180,8 +180,8 @@ Mit geschlossenen Augen an einem Blatt oder einer Blüte riechen und die Pflanze
 - das Duftbeet: Beet mit duftenden, aber auch stinkenden Pflanzen, das den Geruchssinn differenziert; kann einer Duftnote folgen, z. B. Zitrone [[lkb 151]]
 - der Duftgarten: entsteht um die Duftbeete herum mit Kübelpflanzen und wohlriechenden Sträuchern [[lkb 153]]
 - das ätherische Öl: Bei manchen Pflanzen duften die Blätter, wenn man sie berührt oder zwischen den Fingern reibt [[mat 4.12]]
-- der Blütenduft: lockt Bestäuber an; die Duftnote richtet sich nach der Art des Bestäubers [[mat 4.12]]
-- die Duftnote: z. B. blumig bei Rosen für Bienen und Käfer; der Aronstab riecht nach Aas für Fliegen [[mat 4.12]]
+- der Blütenduft: lockt Bestäuber an; die Duftnote richtet sich nach der Art des Bestäubers [[lkb 151]]
+- die Duftnote: z. B. blumig bei Rosen für Bienen und Käfer; der Aronstab riecht nach Aas für Fliegen [[lkb 151]]
 - das Duftsäckchen: aus getrockneten Lavendelblüten oder Zitronen-Verbenen-Blättern [[mat 4.8]]
 - das Duftmemory: in Filmdöschen mit etwas Watte darüber; nur Pflanzen, die ohne Zerreiben duften [[mat 4.8]]
 - das Duftquiz: am Beet mit geschlossenen Augen riechen und die Pflanze suchen [[mat 4.8]]

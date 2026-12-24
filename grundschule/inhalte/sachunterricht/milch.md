@@ -49,7 +49,7 @@ Milch und Milchprodukte sind besonders klimabelastend; Käse verursacht zum Beis
 
 Rohmilch und Produkte daraus können **Campylobacter**-Bakterien enthalten, häufige Auslöser von Durchfallerkrankungen. [[iqdurchf 1]] Durch das Erhitzen in der Molkerei werden Keime abgetötet, die die Milch verderben lassen oder krank machen können. [[lef 42]]
 
-### Milch richtig lagern [[mfj 7]]
+### Milch richtig lagern [[mfj 25]]
 Milch und Milchprodukte verderben leicht und gehören in den Kühlschrank – ausgenommen verschlossene H-Milch und H-Milchprodukte. Optimal ist das **mittlere Fach bei etwa 5 °C**, geöffnete Milchtüten stehen gut in der Tür. Geöffnete Packungen immer gut verschließen, weil Milch Fremdgerüche annimmt. Das **Mindesthaltbarkeitsdatum** gilt nur für die original verschlossene Packung; ist es abgelaufen, ist das Produkt nicht zwangsläufig verdorben, sollte aber mit Nase und Zunge geprüft werden. Angebrochene Milch zügig verbrauchen. Übrigens mögen die meisten Kinder gekühlte Milch (auch H-Milch) lieber.
 - Frischmilch (pasteurisiert): ungeöffnet gekühlt 7 bis 10 Tage haltbar, geöffnet gekühlt bis zu 5 Tage
 - ESL-Milch, „länger frische Milch“ (hocherhitzt und pasteurisiert): gekühlt bis zu 3 Wochen haltbar
@@ -103,7 +103,7 @@ Milch und Milchprodukte gibt es überall, aber verschieden: In einem Dorf in Nig
 - „Milch ist ein Getränk.“ – Sie ist ein Lebensmittel mit eigener Pyramidengruppe, kein Durstlöscher. [[mfj 44]]
 - „Braune Kühe geben Kakao.“ – Kakao kommt von Kakaobäumen. [[mfj 22, 31]]
 - „Kindermilchsnacks sind eine Milchmahlzeit.“ – Sie enthalten wenig Milch und viel Zucker und Fett. [[mfj 29]]
-- „Nach dem MHD muss Milch weg.“ – Erst mit Nase und Zunge prüfen. [[mfj 7]]
+- „Nach dem MHD muss Milch weg.“ – Erst mit Nase und Zunge prüfen. [[mfj 25]]
 
 ## Versuche
 ### Der Eiweißdetektiv [[mat mfj:10]]
@@ -256,7 +256,7 @@ Blitzlicht mit Wort-Bildkarten [[mat mfj:wbk]] (jedes Kind wählt eine Karte und
 - die Bio-Milch: Milch nach den Regeln der ökologischen Milchviehhaltung [[mfj 23]]
 - pasteurisieren: Milch kurz auf 72 bis 75 °C erhitzen [[mfj 23]]
 - homogenisieren: große Fetttropfen durch eine Düse drücken, damit sie klein und fein verteilt sind und die Milch nicht mehr aufrahmt [[mfj 48]]
-- das Mindesthaltbarkeitsdatum: gilt nur für die original verschlossene Packung; danach mit Nase und Zunge prüfen [[mfj 7]]
+- das Mindesthaltbarkeitsdatum: gilt nur für die original verschlossene Packung; danach mit Nase und Zunge prüfen [[mfj 25]]
 ### Quark, Joghurt, Käse und Butter
 - gerinnen: Milcheiweiß bildet durch Zitronensäure weiße Flocken [[mfj 27]]
 - der Quark: entsteht, wenn das Milcheiweiß gerinnt [[mfj 27]]

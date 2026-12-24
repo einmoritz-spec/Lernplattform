@@ -48,7 +48,7 @@ Zur Bestimmung nutzt man **Blätter, Früchte, Rinde, Knospen und Wuchsform**:
 - **Rosskastanie:** gefingerte Blätter mit fünf bis sieben Blättchen [[sdwkast 1]]
 
 ### Heimische Bäume im Porträt [[wb 17–18, 51]]
-- **Stieleiche:** gebuchtete Blätter, Eicheln, rissige Rinde; wird bis zu 800 Jahre alt, einzelne Bäume über 1.000 Jahre [[wf 24–25]]; Lebensraum für über 1.000 Tier- und Pflanzenarten [[wf 24–25]].
+- **Stieleiche:** gebuchtete Blätter, Eicheln, dicke Borke [[wb 30]]; Eichen werden bis zu 800 Jahre alt, einzelne Bäume über 1.000 Jahre [[wf 24]]; Lebensraum für über 1.000 Tier- und Pflanzenarten [[wf 25]].
 - **Rotbuche:** glatte graue Rinde, ganzrandige Blätter, Bucheckern (roh leicht giftig).
 - **Bergahorn:** handförmige Blätter, Flügelfrüchte („Nasen“).
 - **Linde:** herzförmige Blätter, duftende Blüten, beliebt bei Bienen.
@@ -59,12 +59,12 @@ Zur Bestimmung nutzt man **Blätter, Früchte, Rinde, Knospen und Wuchsform**:
 
 ### Die Posterbäume genauer [[wb 7–78]]
 Das Begleitheft zur Posterserie „Unsere Waldbäume“ (Stand 2019) beschreibt sechs Baumarten ausführlich; die Poster gibt es als Material [[mat wbp:1]] [[mat wbp:2]] [[mat wbp:3]] [[mat wbp:4]] [[mat wbp:5]] [[mat wbp:6]].
-- **Rotbuche – „Mutter des Waldes“:** Ihr dichtes Kronendach hält den Boden feucht und schattig; ihr Laub verrottet leicht und düngt den Boden. Steil nach oben gerichtete Äste leiten Regenwasser wie ein Trichter am glatten Stamm zu den Wurzeln. Ohne den Menschen wäre der größte Teil Deutschlands mit Buchen- und Buchenmischwäldern bedeckt. Im Buchenwald leben etwa 7.000 Tierarten. Die dünne Rinde bekommt leicht Sonnenbrand. Bucheckern gibt es reichlich nur in **Mastjahren**, alle sechs bis zehn Jahre.
-- **Eiche – Lichtbaumart:** Sie wächst nur, wo sie genug Licht bekommt, treibt im Frühjahr als letzte aus und mag es warm. Der **Eichelhäher** versteckt Eicheln im Boden und „pflanzt“ so neue Eichen. Früher trieb man Schweine zur Eichelmast in den Wald („Hutewald“), aus Eichenrinde (Lohe) wurde Gerbstoff für Leder gewonnen.
-- **Fichte – „Brotbaum“ der Forstwirtschaft:** wächst schnell, liefert ausgezeichnetes Bauholz und kann auf Freiflächen anwachsen. Auf nassen Böden bildet sie flache Tellerwurzeln und wird leicht vom Sturm geworfen. Die Zapfen hängen; bei Trockenheit öffnen sie sich, bei Regen schließen sie sich.
-- **Waldkiefer – Pionierbaum:** kommt mit Hitze, Trockenheit, Frost und armen Sandböden zurecht und reicht mit ihrer Pfahlwurzel tief in den Boden. Sie hat das größte natürliche Verbreitungsgebiet aller heimischen Bäume (von Spanien bis Sibirien); in Brandenburg wachsen auf rund 72 % der Waldfläche Kiefern. Ihre harzreichen Nadeln brennen bei Hitze leicht.
-- **Weißtanne – Schattenkünstlerin:** kann bis zu 100 Jahre im Schatten älterer Bäume ausharren („Schattenschlaf“) und wächst los, sobald Licht kommt. Rehe fressen gern ihre Knospen (**Wildverbiss**), deshalb ist sie selten geworden. Die Zapfen stehen aufrecht, die Nadeln pieksen nicht. Ihre Empfindlichkeit für Luftschadstoffe löste in den 1970er- und 80er-Jahren die Diskussion um das „Waldsterben“ aus.
-- **Vogelkirsche – „Mutter aller Süßkirschen“:** quergestreifte Rinde, weiße Blüten im April vor dem Laubaustrieb (ein großer Baum hatte rund eine Million Blüten), gelb-orangefarbenes Herbstlaub. Vögel verbreiten die Kerne. Saftdrüsen am Blattstiel locken Ameisen an, die den Baum von Raupen freihalten. Sie ist selten (0,4 % der Waldfläche).
+- **Rotbuche – „Mutter des Waldes“:** Ihr dichtes Kronendach hält den Boden feucht und schattig; ihr Laub verrottet leicht und düngt den Boden. Steil nach oben gerichtete Äste leiten Regenwasser wie ein Trichter am glatten Stamm zu den Wurzeln. Ohne den Menschen wäre der größte Teil Deutschlands mit Buchen- und Buchenmischwäldern bedeckt. Im Buchenwald leben etwa 7.000 Tierarten. Die dünne Rinde bekommt leicht Sonnenbrand. [[wb 9]] Bucheckern gibt es reichlich nur in **Mastjahren**, alle sechs bis zehn Jahre.
+- **Eiche – Lichtbaumart:** Sie wächst nur, wo sie genug Licht bekommt, treibt im Frühjahr als letzte aus und mag es warm. [[wb 23]] Der **Eichelhäher** versteckt Eicheln im Boden und „pflanzt“ so neue Eichen. Früher trieb man Schweine zur Eichelmast in den Wald („Hutewald“), aus Eichenrinde (Lohe) wurde Gerbstoff für Leder gewonnen.
+- **Fichte – „Brotbaum“ der Forstwirtschaft:** wächst schnell, liefert ausgezeichnetes Bauholz und kann auf Freiflächen anwachsen. Auf wechselfeuchten Böden bildet sie flache Tellerwurzeln und wird leicht vom Sturm geworfen. [[wb 35]] Die Zapfen hängen; bei Trockenheit öffnen sie sich, bei Regen schließen sie sich.
+- **Waldkiefer – Pionierbaum:** kommt mit Hitze, Trockenheit, Frost und armen Sandböden zurecht und reicht mit ihrer Pfahlwurzel tief in den Boden. [[wb 47]] Sie hat das größte natürliche Verbreitungsgebiet aller heimischen Bäume (von Spanien bis Sibirien); in Brandenburg wachsen auf rund 72 % der Waldfläche Kiefern. Ihre harzreichen Nadeln brennen bei Hitze leicht. [[wb 51]]
+- **Weißtanne – Schattenkünstlerin:** kann bis zu 100 Jahre im Schatten älterer Bäume ausharren („Schattenschlaf“) und wächst los, sobald Licht kommt. Rehe fressen gern ihre Knospen (**Wildverbiss**), deshalb ist sie selten geworden. [[wb 63, 65]] Die Zapfen stehen aufrecht, die Nadeln pieksen nicht. Ihre Empfindlichkeit für Luftschadstoffe löste in den 1970er- und 80er-Jahren die Diskussion um das „Waldsterben“ aus.
+- **Vogelkirsche – „Mutter aller Süßkirschen“:** quergestreifte Rinde [[wb 75]], weiße Blüten im April vor dem Laubaustrieb (ein großer Baum hatte rund eine Million Blüten), gelb-orangefarbenes Herbstlaub. Vögel verbreiten die Kerne. Saftdrüsen am Blattstiel locken Ameisen an, die den Baum von Raupen freihalten. Sie ist selten (0,4 % der Waldfläche).
 
 ### Holz und was daraus wird [[wb 20–21, 26–27, 38–39, 48, 65]]
 - **Buche:** hart und zäh, für Möbel, Parkett, Paletten, Brennholz und sogar die Textilfaser „Modal“; mit rund 250 Verwendungen das vielseitigste heimische Holz. Gedämpft lässt es sich biegen (Wiener Kaffeehausstuhl).
@@ -76,10 +76,10 @@ Das Begleitheft zur Posterserie „Unsere Waldbäume“ (Stand 2019) beschreibt 
 **Jahresringe als Kalender:** Weil jedes Jahr ein Ring dazukommt und breite und schmale Ringe sich mit dem Wetter abwechseln, lässt sich mit Ringfolgen alter Hölzer bestimmen, wann ein Holz gewachsen ist (**Dendrochronologie**).
 
 ### Wuchs und Leben
-Ein Baum wächst **jährlich** in Länge und Dicke. Im Frühjahr bildet er helles, großes **Frühholz**, zum Herbst hin dunkles, schmales **Spätholz**: Ein **Jahresring** zeigt ein Jahr. An den Jahresringen lässt sich ablesen, wie alt der Baum wurde und wie er gelebt hat: Breite Ringe bedeuten ein gutes Jahr, schmale Ringe magere Jahre mit Trockenheit oder Schädlingen [[wf 31]]. Bäume geben durch **Fotosynthese** **Sauerstoff** ab, binden **Kohlenstoffdioxid**, spenden Schatten und sind Lebensraum. [[wf 79, 82]]
+Ein Baum wird **jährlich** dicker, solange er lebt. [[wb 27]] Im Frühjahr bildet er helles, großes **Frühholz**, zum Herbst hin dunkles, schmales **Spätholz**: Ein **Jahresring** zeigt ein Jahr. An den Jahresringen lässt sich ablesen, wie alt der Baum wurde und wie er gelebt hat: Breite Ringe bedeuten ein gutes Jahr, schmale Ringe magere Jahre mit Trockenheit oder Schädlingen [[wf 31]]. Bäume geben durch **Fotosynthese** **Sauerstoff** ab, binden **Kohlenstoffdioxid**, spenden Schatten und sind Lebensraum. [[wf 79, 82]]
 
 ### Wie alt werden Bäume? [[wb 80–81]]
-Sehr alte Bäume sind Ausnahmen: Der älteste Baum Deutschlands soll die Tanzlinde in Schenklengsfeld (Hessen) mit rund 1.120 Jahren sein. Im Wirtschaftswald werden die meisten Bäume geerntet, lange bevor sie an Altersschwäche sterben. Schon als Keimling ist die Konkurrenz groß: In einer Buchen-Naturverjüngung überleben im Durchschnitt nur drei von 10.000 Sämlingen die ersten 50 Jahre.
+Sehr alte Bäume sind Ausnahmen: Der älteste Baum Deutschlands soll die Tanzlinde in Schenklengsfeld (Hessen) mit rund 1.120 Jahren sein. Im Wirtschaftswald sterben die wenigsten Bäume an Altersschwäche, alte Bäume werden geerntet. [[wb 80]] Schon als Keimling ist die Konkurrenz groß: In einer Buchen-Naturverjüngung überleben im Durchschnitt nur drei von 10.000 Sämlingen die ersten 50 Jahre.
 
 ### Bäume im Klimawandel
 Ob Fichte, Kiefer, Buche oder Eiche: Dürre und Hitze erschweren die Wasserversorgung der Bäume und führen zu Stress, das schwächt ihre Abwehr. Borkenkäfer befallen geschwächte Bäume, nagen unter der Rinde ihre Gänge und zerstören dadurch die lebensnotwendigen Wasserleitungen – die Bäume sterben. Gesunde Fichten wehren Borkenkäfer mit reichlich klebrigem Harz leichter ab. [[wf 80]]
@@ -350,7 +350,7 @@ Eine Plastiktüte über einen belaubten Zweig stülpen und zubinden (am Baum ode
 - gefingert: Blattform der Rosskastanie [[wb 17–18, 51]]
 - gefiedert: Blattform der Eberesche [[wb 17–18, 51]]
 - ganzrandig: Blattrand ohne Einschnitte, z. B. bei der Rotbuche [[wb 17–18, 51]]
-- die Rinde: äußere Schicht des Stammes; zur Bestimmung nutzt man sie: Birke weiß, Buche glatt und grau, Eiche rissig [[wb 17–18, 51]]
+- die Rinde: äußere Schicht des Stammes; zur Bestimmung nutzt man sie: Birke weiß, Buche glatt und grau, Eiche mit dicker Borke [[wb 30]]
 - die Frucht: Merkmal zum Bestimmen: Eichel, Buchecker, Ahorn-„Nase“, Kastanie [[wb 17–18, 51]]
 - die Eichel: Frucht der Eiche [[wb 17–18, 51]]
 - die Buchecker: Frucht der Rotbuche, roh leicht giftig [[wb 17–18, 51]]

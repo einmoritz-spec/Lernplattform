@@ -343,7 +343,7 @@
       "name": "Übungszeit (18 Minuten)"
      }
     ],
-    "kommentar": "Die Aufgaben steigen von Zahlen ohne Rest über die kleine erste Ziffer und die Null im Ergebnis bis zum Rest. Besonders die Null lassen Kinder häufig weg [[pkemhdiv3 pkemhdiv3:1]]. Geübt werden wenige Aufgaben mit Verständnis statt vieler Päckchen.",
+    "kommentar": "Die Aufgaben steigen von Zahlen ohne Rest über die kleine erste Ziffer und die Null im Ergebnis bis zum Rest. Besonders die Null lassen Kinder häufig weg [[pkemhdiv3 2]]. Geübt werden wenige Aufgaben mit Verständnis statt vieler Päckchen.",
     "auftrag": [
      "18 Minuten",
      "Rechne schriftlich und sprich die Schritte leise mit.",
@@ -396,7 +396,7 @@
   ],
   "material": "Je Vierergruppe: Rechengeld (7 Hunderterscheine, 35 Zehnerscheine, 35 Ein-Euro-Münzen)\nJe Kind: Verteilprotokoll, Blatt „Timo und Aiko“, Übungsblatt „Schriftlich dividieren“, Buntstifte in Blau, Rot und Grün\nFür die Tafel: großes Demonstrationsgeld oder Magnetgeld\nTimer",
   "notizen": "Plan B\n– Kein Rechengeld: Stellenwertmaterial (Platten, Stangen, Würfel) verteilen.\n– Zeit knapp: 732 : 4 entfällt, in der Übung reichen zwei Sternstufen. Die Reflexion mit Marvins Rechnung bleibt.\nErwartete Ergebnisse\n– 624 : 4 = 156. 732 : 4 = 183. 852 : 3 = 284.\n– Übung: 234, 242, 142. 589, 520. 1 249 R 5, 312 R 1. Marvin: richtig ist 786.\nOrganisation\n– Kinder, die beim Einsdurcheins unsicher sind, schreiben sich vor der Übung eine Vielfachenliste.\n– Das Geld vor der Bewegungspause zurück in die Tüten.",
-  "sachanalyse": "Das Verfahren\n– Begonnen wird beim größten Stellenwert des Dividenden: Für jede Stelle wird geprüft, welches größtmögliche Vielfache des Divisors hineinpasst [[pkbsr 6]]\n– Bei 624 : 4 passt die 4 einmal in die 6 Hunderter, 2 Hunderter bleiben übrig [[pkbsmdm 5]]\n– Die übrigen Hunderter werden in 20 Zehner entbündelt und mit den 2 Zehnern zu 22 Zehnern zusammengefasst, ebenso geht es bei den Einern weiter [[pkbsmdm 5–6]]\n– Bleibt an der letzten Stelle etwas übrig, wird es als Rest hinter das Ergebnis geschrieben [[pkemhdivw]]\nVerbindung zum schrittweisen Rechnen\n– Das Verfahren knüpft an die halbschriftliche Strategie „Schrittweise“ an, notiert wird aber ziffernweise [[pkbsr 6]]\n– Beim schrittweisen Rechnen wird die Zerlegung frei gewählt, beim schriftlichen sind die Teildividenden vorgegeben [[pkbsr 6]]\n– Beim schrittweisen Rechnen müssen die Teilergebnisse am Ende addiert werden, zum Beispiel 100 + 50 + 6 [[pkbsmdm 6]]\nSchwierige Stellen und typische Fehler\n– Die schriftliche Division gilt als das schwierigste schriftliche Verfahren, Verständnis soll wichtiger sein als langes Automatisieren [[pkemhdivw]]\n– Wird nicht das größte Vielfache des Divisors genutzt, wird das Ergebnis häufig zu groß [[pkemhdiv4 1–4]]\n– Nullen, die im Ergebnis notiert werden müssen, lassen Kinder häufig weg [[pkemhdiv3 pkemhdiv3:1]]\n– Ist die erste Ziffer kleiner als der Divisor, wird die nächstkleinere Stelle gleich dazugenommen [[pkemhdiv2 2–3]]\nHilfen\n– Stellenwerte T H Z E und Pfeile unterstützen am Anfang die stellengerechte Notation [[pkemhdiv2 1]]\n– Mit der Umkehraufgabe, also schriftlicher Multiplikation, wird das Ergebnis geprüft [[pkemhdiv2 2–3]]",
+  "sachanalyse": "Das Verfahren\n– Begonnen wird beim größten Stellenwert des Dividenden: Für jede Stelle wird geprüft, welches größtmögliche Vielfache des Divisors hineinpasst [[pkbsr 6]]\n– Bei 624 : 4 passt die 4 einmal in die 6 Hunderter, 2 Hunderter bleiben übrig [[pkbsmdm 5]]\n– Die übrigen Hunderter werden in 20 Zehner entbündelt und mit den 2 Zehnern zu 22 Zehnern zusammengefasst, ebenso geht es bei den Einern weiter [[pkbsmdm 5–6]]\n– Bleibt an der letzten Stelle etwas übrig, wird es als Rest hinter das Ergebnis geschrieben [[pkemhdivw]]\nVerbindung zum schrittweisen Rechnen\n– Das Verfahren knüpft an die halbschriftliche Strategie „Schrittweise“ an, notiert wird aber ziffernweise [[pkbsr 6]]\n– Beim schrittweisen Rechnen wird die Zerlegung frei gewählt, beim schriftlichen sind die Teildividenden vorgegeben [[pkbsr 6]]\n– Beim schrittweisen Rechnen müssen die Teilergebnisse am Ende addiert werden, zum Beispiel 150 + 5 + 1 bei 624 : 4 [[pkbsmdm 6]]\nSchwierige Stellen und typische Fehler\n– Die schriftliche Division gilt als das schwierigste schriftliche Verfahren, Verständnis soll wichtiger sein als langes Automatisieren [[pkemhdivw]]\n– Wird nicht das größte Vielfache des Divisors genutzt, wird das Ergebnis häufig zu groß [[pkemhdivw]]\n– Nullen, die im Ergebnis notiert werden müssen, lassen Kinder häufig weg [[pkemhdiv3 2]]\n– Ist die erste Ziffer kleiner als der Divisor, wird die nächstkleinere Stelle gleich dazugenommen [[pkemhdiv2 2–3]]\nHilfen\n– Stellenwerte T H Z E und Pfeile unterstützen am Anfang die stellengerechte Notation [[pkemhdiv2 1]]\n– Mit der Umkehraufgabe, also schriftlicher Multiplikation, wird das Ergebnis geprüft [[pkemhdiv2 2–3]]",
   "lernvoraussetzungen": "Die Kinder beherrschen die Grundaufgaben der Multiplikation und Division, kennen Hunderter, Zehner und Einer und das Wechseln von Geld, haben halbschriftlich schrittweise dividiert und schriftlich subtrahiert. Die schriftliche Notation der Division ist neu.",
   "lv": {
    "vw": [
@@ -435,15 +435,15 @@
     {
      "t": "Manche Kinder nutzen nicht das größte Vielfache und erhalten ein viel zu großes Ergebnis.",
      "b": [
-      "pkemhdiv4",
-      "1–4"
+      "pkemhdivw",
+      ""
      ]
     },
     {
      "t": "Manche Kinder lassen eine Null im Ergebnis weg.",
      "b": [
       "pkemhdiv3",
-      "pkemhdiv3:1"
+      "2"
      ]
     },
     {

@@ -34,7 +34,7 @@ Ein Feuer erkennt man an drei Erscheinungsformen:
 2. **Wärme** – Kachelofen, Lagerfeuer, Feuerstelle, offener Kamin
 3. **Stoffliche Umwandlung** – Asche, Brandflecken, Rauch und giftige Gase (z. B. CO und CO₂)
 
-Die Menschen haben diese Erscheinungsformen genutzt (Licht, Wärme, Kochen, Schutz vor Tieren), das Feuer bringt aber auch Gefahren: **Feuer als Freund und Feind**.
+Die Menschen haben diese Erscheinungsformen genutzt (Licht, Wärme, Kochen, Schutz vor Tieren), das Feuer bringt aber auch Gefahren: **Feuer als Freund und Feind**. [[lfr 8]]
 
 ### Mensch und Feuer
 Die kontrollierte Nutzung des Feuers war entscheidend für die Entwicklung des Menschen. Der bislang älteste direkte Nachweis ist nach einem Bericht von 2012 eine etwa eine Million Jahre alte Feuerstelle in der Wonderwerk-Höhle in Südafrika. Weil die Stelle tief in der Höhle liegt, schließen die Forscher eine natürliche Brandursache aus. Hinweise darauf, dass die Urmenschen das Feuer selbst entzündet hatten, fanden sie aber nicht. [[beck12 1]]
@@ -44,7 +44,7 @@ Wie leicht etwas brennt, hängt vom Stoff und von seiner Form ab: Ein **dicker H
 
 Bei **brennbaren Flüssigkeiten** brennen nur die **Dämpfe**: Kaltes Dieselöl brennt nicht, man muss es erwärmen, damit es brennt; kaltes Benzin brennt dagegen schon. Wasser brennt weder kalt noch erwärmt. [[lfr 58–59]]
 
-Ordnung nach Brennbarkeit im Arbeitsblatt: **brennt nicht** – Backstein, Eimer, Schere; **brennt gut** – Holz, Becher, T-Shirt, Kohle, Wolle, Nudeln; **brennt sehr gut** – Zeitung, Stroh, Benzin, Holzspäne. Fehlt eine der drei Voraussetzungen, „erlischt das Feuer oder kann gar nicht entstehen“. [[lfr 57]]
+Ordnung nach Brennbarkeit im Arbeitsblatt: **brennt nicht** – Backstein, Eimer, Schere; **brennt gut** – Holz, Becher, T-Shirt, Kohle, Wolle, Nudeln; **brennt sehr gut** – Zeitung, Stroh, Benzin, Holzspäne. Fehlt eine der drei Voraussetzungen, „erlischt das Feuer oder kann gar nicht entstehen“. [[lfr 57–58]]
 
 ### Löschen
 Nimmt man eine der drei Grundvoraussetzungen einer Verbrennung weg, geht das Feuer aus: [[lfr 44]]
@@ -80,7 +80,7 @@ So zündet man ein Streichholz an, ohne sich zu verbrennen: [[lfr 39]]
 4. Das brennende Streichholz waagrecht halten – nicht nach oben oder unten – und die Kerze anzünden. [[lfr 39]]
 5. Streichholz auspusten, einen Augenblick warten und auf eine feuerfeste Unterlage legen. [[lfr 39]]
 
-Zu kurze, abgebrannte oder zerbrochene Zündhölzer benutzt man nicht mehr. [[lfr 48]]
+Zu kurze, abgebrannte oder zerbrochene Zündhölzer benutzt man nicht mehr. [[lfr 48–49]]
 
 „Bei allen Versuchen muss auf die Sicherheit größter Wert gelegt und die Versuchsaufbauten müssen genau eingehalten werden.“ Typischer Aufbau: feuerfeste Unterlage, Kerze mit sicherem Stand, Streichholz oder Feuerzeug, Löschmittel, Tiegelzange, feuerfeste Ablage für Brandreste. Lange Haare zusammenbinden oder mit einem Haarnetz schützen; Tische in U-Form (bessere Aufsicht, die Kinder sehen auch die Ergebnisse der anderen). Keine Stoffe verbrennen, bei denen giftige Dämpfe entstehen (z. B. Plastikbecher, Schaumstoff, Styropor). [[lfr 41]]
 
@@ -102,16 +102,16 @@ Ein Feuer nimmt man mit mehreren Sinnen wahr: Man sieht Flammen und Rauch, riech
 ### Wie schnell sich ein Brand ausbreitet
 Ein brennender Papierkorb im Kinderzimmer: Nach etwa 20 Sekunden brennt der ganze Müll, nach etwa 40 Sekunden der Vorhang, nach etwa 60 Sekunden ist der Rauch immer dichter. Wer erst Wasser holt, kommt zu spät – **ein eigener Löschversuch ist nicht immer ratsam.** Richtig ist, sich schnell vor Feuer und Rauch in Sicherheit zu bringen und Hilfe zu holen. [[lfr 78–79]]
 
-Luft anhalten hilft nur für kurze Zeit, deshalb muss man sich so schnell wie möglich aus dem Gefahrenbereich retten. [[lfr 80]] Rauch steigt nach oben; unten am Boden bleibt die Luft länger gut, deshalb verrauchte Räume **kriechend** verlassen. [[lfr 81]] Berührung mit Brandrauch generell vermeiden, immer einen rauchfreien Fluchtweg wählen, keine Aufzüge benutzen. [[lfr 10]]
+Luft anhalten hilft nur für kurze Zeit, deshalb muss man sich so schnell wie möglich aus dem Gefahrenbereich retten. [[lfr 80]] Rauch steigt nach oben; unten am Boden bleibt die Luft länger gut, deshalb verrauchte Räume **kriechend** verlassen. [[lfr 10, 81]] Berührung mit Brandrauch generell vermeiden, immer einen rauchfreien Fluchtweg wählen, keine Aufzüge benutzen. [[lfr 10]]
 
 ### Verhalten im Brandfall
 - **Sofort** raus aus dem Raum und die **Tür schließen** – so werden Feuer und Rauch im Zimmer eingesperrt und können nicht so schnell hinterherkommen. [[lfr 113]]
-- **Nicht verstecken** (nicht im Schrank, nicht unter dem Bett), sonst wird man nicht gefunden. [[lfr 81]]
+- **Nicht verstecken** (auch nicht im Schrank), sonst wird man nicht gefunden. [[lfr 81, 93]]
 - **Spielsachen und Kuscheltier zurücklassen** – „mein Leben ist wichtiger“. [[lfr 113]]
 - Auf einem schnellen und **sicheren** Weg ins Freie; vorher schauen, ob der Fluchtweg rauchfrei ist. [[lfr 102]]
 - Erwachsene zu Hilfe rufen oder die Feuerwehr: **112**. [[lfr 111]]
 - **Keinen Aufzug** benutzen, zügig gehen, nicht rennen. [[lfr 111]]
-- Ist der Fluchtweg verraucht: Tür schließen, **Türschlitz abdichten** und sich **am Fenster** oder auf dem Balkon durch lautes Rufen („Hilfe! Feuer!“) und Winken bemerkbar machen. Weil Kinder im Ernstfall unter starkem Stress stehen, lautes Rufen und deutliches Winken mit den Armen üben. [[lfr 81]]
+- Ist der Fluchtweg verraucht: Tür schließen, **Türschlitz abdichten** und sich **am Fenster** oder auf dem Balkon durch lautes Rufen („Hilfe! Feuer!“) und Winken bemerkbar machen. Weil Kinder im Ernstfall unter starkem Stress stehen, lautes Rufen und deutliches Winken mit den Armen üben. [[lfr 81, 102]]
 
 ### Feueralarm in der Schule
 Vorgeschriebene Probealarme üben das richtige Verhalten, damit alle das Gebäude im Ernstfall geordnet und auf festgelegten Wegen verlassen. [[lfr 81]] Jeder Raum sollte **zwei Fluchtwege** haben (Haupt- und Ersatzfluchtweg, im Wechsel üben), die schnell ins Freie führen und sich nicht mit vielen anderen kreuzen. Die **Sammelstelle** muss allen bekannt sein; dort stellt jemand die Vollzähligkeit fest. Abzusprechen ist auch, was ein Kind tut, das beim Alarm nicht bei seiner Klasse ist (z. B. auf der Toilette). Rennen ist nicht erlaubt; ein Wettbewerb „Wer ist als Schnellster am Sammelplatz?“ ist deshalb nicht zielführend. [[lfr 83]]
@@ -246,7 +246,7 @@ Ein dickes Holzstück, Holzspäne oder einen dünnen Holzstab und einen Kieselst
 - der CO-Warnmelder: spezielles Gerät, das vor Kohlenmonoxid schützt [[lfr 66]]
 - die Waldbrandgefahr: bei langer Trockenheit und hohen Temperaturen; der Deutsche Wetterdienst gibt einen Waldbrand-Gefahrenindex mit fünf Stufen heraus [[lfr 67]]
 - der Fluchtweg: schneller und sicherer Weg ins Freie; vorher schauen, ob er rauchfrei ist [[lfr 102]]
-- kriechen: verrauchte Räume kriechend verlassen, weil unten am Boden die Luft länger gut bleibt [[lfr 81]]
+- kriechen: verrauchte Räume kriechend verlassen, weil unten am Boden die Luft länger gut bleibt [[lfr 10, 81]]
 - die Sammelstelle: Ort, an dem sich alle nach dem Alarm treffen und jemand die Vollzähligkeit feststellt [[lfr 83]]
 - der Probealarm: vorgeschriebene Übung, damit alle das Gebäude im Ernstfall geordnet verlassen [[lfr 81]]
 - das Rettungszeichen: grünes Zeichen für Notausgang und Rettungsweg, Richtungspfeile, Notruftelefon und Sammelstelle [[lfr 82]]
