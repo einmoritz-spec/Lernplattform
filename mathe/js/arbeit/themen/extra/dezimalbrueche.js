@@ -1,6 +1,6 @@
 import { wahl, zufall } from '../../gemeinsam.js';
 import { bauePaket } from './_fabrik.js';
-const K = (x) => String(+x.toFixed(3)).replace('.', ',');
+const K = (x) => String(+x.toFixed(3)).replace('.', '{,}');
 export const bausteine = bauePaket('dezimalbrueche', {
   wfPool: () => [
     { text: 'Es gilt \\(0{,}5 > 0{,}45\\).', wahr: true },

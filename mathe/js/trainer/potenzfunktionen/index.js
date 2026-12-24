@@ -5,6 +5,17 @@ import { wahl, zufall } from '../gemeinsam.js';
 import { neueAufgabe as graphen } from '../graphzuordnen/index.js';
 import { z, fak, folge, zahlSchritt, auswahlSchritt, reihenSchritt, termSchritt, stellen, UNENDL } from '../funktionsklassen/gemeinsam.js';
 
+// Zahl exakt: kurze Dezimalzahl, sonst gekürzter Bruch (keine gerundeten Werte in Aufgaben)
+const zx = (v) => {
+  if (Math.abs(v * 1e4 - Math.round(v * 1e4)) < 1e-7) return z(v, 4);
+  for (let q = 3; q <= 4096; q++) if (Math.abs(v * q - Math.round(v * q)) < 1e-9) return `${v < 0 ? '-' : ''}\\tfrac{${Math.abs(Math.round(v * q))}}{${q}}`;
+  return z(v, 4);
+};
+const kl = (v) => (v < 0 ? `(${zx(v)})` : zx(v)); // negative Zahl in Klammern
+const hoch = (basis, n) => `${kl(basis)}^{${n}}`;
+const mal = (a, p) => (a === 1 ? p : a === -1 ? `-${p}` : `${zx(a)} \\cdot ${p}`);
+const genau = (v) => (Math.abs(v) < 100 ? 0.0006 : undefined);
+
 export const titel = 'Potenzfunktionen';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 
@@ -61,9 +72,9 @@ function eigenschaften(stufe) {
   const x0 = wahl(n < 0 ? [-2, 2, 0.5, -1] : [-2, -1, 2, 3]);
   sch.push(zahlSchritt({
     id: 'wert', titel: 'Funktionswert', frage: `Berechne \\(f(${z(x0)})\\).`,
-    felder: [{ label: `f(${z(x0)}) =`, soll: f(x0) }],
-    tipps: [`Setze \\(${z(x0)}\\) für \\(x\\) ein: \\(${z(a)} \\cdot (${z(x0)})^{${n}}\\)`, 'Bei negativer Basis: Klammer setzen!'],
-    loesung: `\\(f(${z(x0)}) = ${z(a)} \\cdot (${z(x0)})^{${n}} = ${z(f(x0))}\\)`,
+    felder: [{ label: `f(${z(x0)}) =`, soll: f(x0) }], tol: genau(f(x0)),
+    tipps: [`Setze \\(${z(x0)}\\) für \\(x\\) ein: \\(${mal(a, hoch(x0, n))}\\)`, n < 0 ? `Negativer Exponent heißt Kehrwert: \\(x^{${n}} = \\dfrac{1}{x^{${-n}}}\\).` : 'Erst die Potenz ausrechnen, dann den Faktor davor. Bei negativer Basis: Klammer setzen!'],
+    loesung: `\\(f(${z(x0)}) = ${mal(a, hoch(x0, n))} = ${a === 1 ? '' : `${mal(a, kl(x0 ** n))} = `}${zx(f(x0))}\\)`,
     falsch: [{ werte: [-f(x0)], hinweis: 'Vorzeichen prüfen: Die Basis steht in Klammern.' }],
   }));
   if (stufe !== 'leicht') {
@@ -71,10 +82,10 @@ function eigenschaften(stufe) {
     const yp = f(xp2);
     sch.push(zahlSchritt({
       id: 'a', titel: 'Streckfaktor aus einem Punkt',
-      frage: `Eine Funktion \\(g(x) = a \\cdot x^{${n}}\\) geht durch \\(P(${z(xp2)} \\mid ${z(yp)})\\). Bestimme \\(a\\).`,
-      felder: [{ label: 'a =', soll: a }],
-      tipps: [`Punkt einsetzen: \\(${z(yp)} = a \\cdot (${z(xp2)})^{${n}}\\)`, 'Nach \\(a\\) auflösen (durch die Potenz teilen).'],
-      loesung: `\\(a = \\dfrac{${z(yp)}}{(${z(xp2)})^{${n}}} = ${z(a)}\\)`,
+      frage: `Eine Funktion \\(g(x) = a \\cdot x^{${n}}\\) geht durch \\(P(${z(xp2)} \\mid ${zx(yp)})\\). Bestimme \\(a\\).`,
+      felder: [{ label: 'a =', soll: a }], tol: 0.0006,
+      tipps: [`Punkt einsetzen: \\(${zx(yp)} = a \\cdot ${hoch(xp2, n)}\\)`, `\\(${hoch(xp2, n)} = ${zx(xp2 ** n)}\\). Teile den y-Wert durch diese Zahl.`],
+      loesung: `\\(a = \\dfrac{${zx(yp)}}{${hoch(xp2, n)}} = \\dfrac{${zx(yp)}}{${zx(xp2 ** n)}} = ${zx(a)}\\)`,
     }));
   }
   if (stufe === 'schwer') {
@@ -85,7 +96,7 @@ function eigenschaften(stufe) {
       frage: `Der Graph von \\(f\\) wird um ${k} nach rechts und um ${Math.abs(d)} nach ${d > 0 ? 'oben' : 'unten'} verschoben. Gib den neuen Term an.`,
       label: 'g(x) =', f: g, xs: stellen(k + 0.3, k + 4), plain: `${a}*(x-${k})^(${n})+(${d})`,
       tipps: ['Rechts verschieben: \\(x\\) durch \\((x - c)\\) ersetzen; nach oben: \\(+ d\\).'],
-      loesung: `\\(g(x) = ${fak(a)}(x - ${k})^{${n}} ${d > 0 ? '+' : '-'} ${Math.abs(d)}\\)`,
+      loesung: `\\(x\\) durch \\(x - ${k}\\) ersetzen und \\(${d > 0 ? '+' : '-'} ${Math.abs(d)}\\) anhängen: \\(g(x) = ${fak(a)}(x - ${k})^{${n}} ${d > 0 ? '+' : '-'} ${Math.abs(d)}\\)`,
       falsch: [{ f: (x) => a * (x + k) ** n + d, hinweis: 'Nach rechts heißt \\(x - c\\), nicht \\(x + c\\).' }],
     }));
   }
@@ -108,31 +119,58 @@ function aufstellen(stufe) {
   let text;
   if (stufe === 'leicht') {
     const x1 = wahl([2, -2, 3]);
-    text = `Der Graph einer Potenzfunktion \\(f(x) = a \\cdot x^{${n}}\\) verläuft durch \\(P(${xT(x1)} \\mid ${z(f(x1))})\\).`;
+    text = `Der Graph einer Potenzfunktion \\(f(x) = a \\cdot x^{${n}}\\) verläuft durch \\(P(${xT(x1)} \\mid ${zx(f(x1))})\\).`;
     sch.push(zahlSchritt({ id: 'a', titel: 'Streckfaktor', frage: 'Bestimme \\(a\\).', felder: [{ label: 'a =', soll: a }],
-      tipps: [`Punkt einsetzen: \\(${z(f(x1))} = a \\cdot (${xT(x1)})^{${n}}\\)`, `\\((${xT(x1)})^{${n}} = ${z(x1 ** n)}\\) – dann durch diese Zahl teilen.`],
-      loesung: `\\(a = \\dfrac{${z(f(x1))}}{${z(x1 ** n)}} = ${z(a)}\\)`, falsch: [{ werte: [f(x1) / (x1 * n)], hinweis: `\\(x^{${n}}\\) ist nicht \\(${n} \\cdot x\\).` }] }));
+      tipps: [`Punkt einsetzen: \\(${zx(f(x1))} = a \\cdot ${hoch(x1, n)}\\)`, `\\(${hoch(x1, n)} = ${zx(x1 ** n)}\\). Teile durch diese Zahl.`],
+      loesung: `\\(a = \\dfrac{${zx(f(x1))}}{${zx(x1 ** n)}} = ${zx(a)}\\)`, falsch: [{ werte: [f(x1) / (x1 * n)], hinweis: `\\(x^{${n}}\\) ist nicht \\(${n} \\cdot x\\).` }] }));
     const x2 = wahl([1, -1, 0.5].filter((v) => v !== x1));
-    sch.push(zahlSchritt({ id: 'wert', titel: 'Zweiter Punkt', frage: `Welchen y-Wert hat der Graph an der Stelle \\(x = ${xT(x2)}\\)?`, felder: [{ label: `f(${xT(x2)}) =`, soll: f(x2) }],
-      tipps: ['Setze in den fertigen Term ein.'], loesung: `\\(f(${xT(x2)}) = ${z(a)} \\cdot (${xT(x2)})^{${n}} = ${z(f(x2))}\\)` }));
+    sch.push(zahlSchritt({ id: 'wert', titel: 'Zweiter Punkt', frage: `Welchen y-Wert hat der Graph an der Stelle \\(x = ${xT(x2)}\\)?`, felder: [{ label: `f(${xT(x2)}) =`, soll: f(x2) }], tol: genau(f(x2)),
+      tipps: ['Setze in den fertigen Term ein.', `\\(f(${xT(x2)}) = ${mal(a, hoch(x2, n))}\\)`], loesung: `\\(f(${xT(x2)}) = ${mal(a, hoch(x2, n))} = ${zx(f(x2))}\\)` }));
   } else {
     const [x1, x2] = stufe === 'mittel' ? [1, 2] : wahl([[1, 2], [2, 4], [1, 3]]);
     const y1 = f(x1), y2 = f(x2), q = x2 / x1;
-    text = `Der Graph einer Potenzfunktion \\(f(x) = a \\cdot x^n\\) verläuft durch \\(P(${x1} \\mid ${z(y1)})\\) und \\(Q(${x2} \\mid ${z(y2)})\\).`;
+    text = `Der Graph einer Potenzfunktion \\(f(x) = a \\cdot x^n\\) verläuft durch \\(P(${x1} \\mid ${zx(y1)})\\) und \\(Q(${x2} \\mid ${zx(y2)})\\).`;
     sch.push(zahlSchritt({ id: 'n', titel: 'Exponent', frage: 'Bestimme den Exponenten \\(n\\).', felder: [{ label: 'n =', soll: n }],
-      tipps: [`Teile die Gleichungen: \\(\\dfrac{${z(y2)}}{${z(y1)}} = \\dfrac{a \\cdot ${x2}^n}{a \\cdot ${x1}^n} = ${q}^n\\)`, `\\(${q}^n = ${z(y2 / y1)}\\) – welche Hochzahl passt? (Oder: \\(n = \\log_{${q}}(${z(y2 / y1)})\\))`],
-      loesung: `\\(${q}^n = ${z(y2 / y1)} \\Rightarrow n = ${n}\\)` }));
-    sch.push(zahlSchritt({ id: 'a', titel: 'Streckfaktor', frage: 'Bestimme \\(a\\).', felder: [{ label: 'a =', soll: a }],
-      tipps: [`Setze \\(P\\) ein: \\(${z(y1)} = a \\cdot ${x1}^{${n}}\\)`], loesung: `\\(a = \\dfrac{${z(y1)}}{${x1}^{${n}}} = ${z(a)}\\)` }));
+      tipps: [`Teile die Gleichungen: \\(\\dfrac{f(${x2})}{f(${x1})} = \\dfrac{a \\cdot ${x2}^n}{a \\cdot ${x1}^n} = ${q}^n\\)`, `\\(${q}^n = ${zx(y2 / y1)}\\). Welche Hochzahl passt?${n < 0 ? ' Ein Bruch bedeutet: Die Hochzahl ist negativ.' : ''}`],
+      loesung: `\\(${q}^n = ${zx(y2 / y1)} \\Rightarrow n = ${n}\\)` }));
+    sch.push(zahlSchritt({ id: 'a', titel: 'Streckfaktor', frage: 'Bestimme \\(a\\).', felder: [{ label: 'a =', soll: a }], tol: 0.0006,
+      tipps: [`Setze \\(P\\) ein: \\(${zx(y1)} = a \\cdot ${x1}^{${n}}\\)`, `\\(${x1}^{${n}} = ${zx(x1 ** n)}\\). Teile durch diese Zahl.`], loesung: `\\(a = \\dfrac{${zx(y1)}}{${x1}^{${n}}} = ${zx(a)}\\)` }));
   }
   sch.push(termSchritt({ id: 'term', titel: 'Funktionsterm', frage: 'Gib den Funktionsterm an.', label: 'f(x) =', f, xs: stellen(0.3, 3), plain: `${a}*x^(${n})`,
-    tipps: ['\\(f(x) = a \\cdot x^n\\) mit deinen Werten.'], loesung: `\\(f(x) = ${fak(a)}x^{${n}}\\)` }));
+    tipps: ['\\(f(x) = a \\cdot x^n\\) mit deinen Werten.', `Setze \\(a = ${zx(a)}\\) und \\(n = ${n}\\) ein.`], loesung: `\\(f(x) = ${fak(a)}x^{${n}}\\)` }));
   return folge({ text, tex: null, grafik: { funktionen: [], punkte: [], einheiten: { x: 10, y: 10 }, mitte: { x: 0, y: 0 } }, schritte: sch,
     grafikNach: (sid) => (sid === 'term' ? { funktionen: [{ f, farbe: FARBEN[0] }] } : null) });
 }
 
 // ---------- Verschobene Potenzfunktionen ----------
+// schwer: rückwärts – aus Scheitel bzw. Asymptoten und einem Punkt auf den Term schließen
+function rueckwaerts() {
+  const n = wahl([2, 3, 4, -1, -2]), a = wahl([-2, -0.5, 0.5, 2, 3, -1]);
+  const c = wahl([-3, -2, -1, 1, 2, 3]), d = wahl([-3, -2, -1, 1, 2, 3]);
+  const g = (x) => a * (x - c) ** n + d;
+  const x1 = c + (n < 0 ? wahl([1, -1]) : wahl([1, -1, 2])), y1 = g(x1);
+  const lage = n < 0 ? `Er hat die Asymptoten \\(x = ${c}\\) und \\(y = ${d}\\).` : `Sein ${n % 2 === 0 ? 'Scheitelpunkt' : 'Wendepunkt (Symmetriezentrum)'} ist \\(S(${c} \\mid ${d})\\).`;
+  const kern = `(x ${c > 0 ? '-' : '+'} ${Math.abs(c)})^{${n}}`, ende = `${d > 0 ? '+' : '-'} ${Math.abs(d)}`;
+  return folge({
+    text: `Der Graph von \\(g\\) entsteht aus dem Graphen von \\(f(x) = a \\cdot x^{${n}}\\) durch Verschieben. ${lage} Außerdem liegt \\(P(${x1} \\mid ${zx(y1)})\\) auf dem Graphen.`, tex: null,
+    grafik: { funktionen: [], punkte: [], einheiten: { x: 12, y: 10 }, mitte: { x: c, y: d } },
+    schritte: [
+      zahlSchritt({ id: 'wie', titel: 'Verschiebung', frage: 'In der Form \\(g(x) = a \\cdot (x - c)^n + d\\): Wie groß sind \\(c\\) und \\(d\\)?', felder: [{ label: 'c =', soll: c }, { label: 'd =', soll: d }],
+        tipps: ['\\(f\\) hat seine besondere Stelle im Ursprung. Wohin ist sie gewandert?', '\\(c\\) ist die Verschiebung nach rechts, \\(d\\) die nach oben. Nach links oder unten ist der Wert negativ.'], loesung: `\\(c = ${c},\\ d = ${d}\\)`,
+        falsch: [{ werte: [-c, d], hinweis: 'In \\((x - c)\\) steht \\(c\\) selbst für die Verschiebung nach rechts.' }] }),
+      zahlSchritt({ id: 'a', titel: 'Streckfaktor', frage: 'Bestimme \\(a\\) mit dem Punkt \\(P\\).', felder: [{ label: 'a =', soll: a }], tol: 0.0006,
+        tipps: [`Setze \\(P\\) ein: \\(${zx(y1)} = a \\cdot ${hoch(x1 - c, n)} ${ende}\\)`, `Erst \\(${Math.abs(d)}\\) auf die andere Seite bringen, dann durch \\(${hoch(x1 - c, n)}\\) teilen.`], loesung: `\\(a = \\dfrac{${zx(y1)} ${d > 0 ? '-' : '+'} ${Math.abs(d)}}{${hoch(x1 - c, n)}} = ${zx(a)}\\)`,
+        falsch: [{ werte: [y1 / (x1 - c) ** n], hinweis: 'Zuerst die Verschiebung \\(d\\) abziehen, dann teilen.' }] }),
+      termSchritt({ id: 'term', titel: 'Funktionsterm', frage: 'Gib den Term von \\(g\\) an.', label: 'g(x) =', f: g, xs: stellen(c + 0.3, c + 3), plain: `${a}*(x-(${c}))^(${n})+(${d})`,
+        tipps: ['\\(g(x) = a \\cdot (x - c)^n + d\\)', `Setze \\(a = ${zx(a)}\\), \\(c = ${c}\\), \\(d = ${d}\\) ein.`], loesung: `\\(g(x) = ${fak(a)}${kern} ${ende}\\)`,
+        falsch: [{ f: (x) => a * (x + c) ** n + d, hinweis: 'In der Klammer kehrt sich das Vorzeichen um: \\(x - c\\).' }] }),
+    ],
+    grafikNach: (sid) => (sid === 'term' ? { funktionen: [{ f: g, farbe: FARBEN[0] }], punkte: [{ x: x1, y: y1, farbe: '#0f172a', label: 'P' }] } : null),
+  });
+}
+
 function verschieben(stufe) {
+  if (stufe === 'schwer') return rueckwaerts();
   const n = wahl(stufe === 'leicht' ? [2, 3] : stufe === 'mittel' ? [2, 3, 4, -1] : [-1, -2, 3, 4]);
   const a = wahl(stufe === 'leicht' ? [1, -1, 2] : [1, -1, 2, 0.5, -2]);
   const c = wahl([-3, -2, -1, 1, 2, 3]), d = wahl([-2, -1, 1, 2, 3]);
@@ -162,8 +200,8 @@ function verschieben(stufe) {
       tipps: ['Ausgeschlossen ist die Stelle, an der die Klammer null wird.'], loesung: `\\(D = \\mathbb{R} \\setminus \\{${c}\\}\\)` }));
   }
   const x0 = c + wahl([1, 2, -1]);
-  sch.push(zahlSchritt({ id: 'wert', titel: 'Funktionswert', frage: `Berechne \\(g(${x0})\\).`, felder: [{ label: `g(${x0}) =`, soll: g(x0) }],
-    tipps: [`Erst die Klammer: \\(${x0} ${c > 0 ? '-' : '+'} ${Math.abs(c)} = ${x0 - c}\\)`], loesung: `\\(g(${x0}) = ${z(a)} \\cdot (${x0 - c})^{${n}} ${d > 0 ? '+' : '-'} ${Math.abs(d)} = ${z(g(x0))}\\)` }));
+  sch.push(zahlSchritt({ id: 'wert', titel: 'Funktionswert', frage: `Berechne \\(g(${x0})\\).`, felder: [{ label: `g(${x0}) =`, soll: g(x0) }], tol: genau(g(x0)),
+    tipps: [`Erst die Klammer: \\(${x0} ${c > 0 ? '-' : '+'} ${Math.abs(c)} = ${x0 - c}\\)`], loesung: `\\(g(${x0}) = ${mal(a, hoch(x0 - c, n))} ${d > 0 ? '+' : '-'} ${Math.abs(d)} = ${zx(g(x0))}\\)` }));
   return folge({ text: 'Untersuche die verschobene Potenzfunktion.', tex, grafik: { funktionen: [], punkte: [], einheiten: { x: 12, y: 10 }, mitte: { x: c, y: d } }, schritte: sch,
     grafikNach: (sid) => (sid === 'wie' ? { funktionen: [{ f: (x) => a * x ** n, farbe: '#94a3b8', gestrichelt: true }, { f: g, farbe: FARBEN[0] }] } : null) });
 }

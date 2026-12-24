@@ -25,11 +25,29 @@ function mitRaum(a, vs, namen, nach = null) {
   return a;
 }
 
+// schwer: fehlende Koordinaten so bestimmen, dass die Vektoren kollinear sind
+function zweiRueckwaerts() {
+  const b = [nichtNull(-3, 3), nichtNull(-3, 3), nichtNull(-3, 3)].map((x) => 2 * x), f = wahl([0.5, -0.5, 1.5, -1.5, -2, 2.5]);
+  const a = mal(f, b); // a = f · b, ganzzahlig
+  const spalte = (x, y, z) => `\\begin{pmatrix} ${x} \\\\ ${y} \\\\ ${z} \\end{pmatrix}`;
+  return mitRaum(folge({
+    text: 'Bestimme \\(t\\) und \\(u\\) so, dass die Vektoren linear abhängig sind.', tex: [`\\vec{a} = ${spalte(a[0], 't', a[2])}`, `\\vec{b} = ${spalte(b[0], b[1], 'u')}`],
+    schritte: [
+      zahlSchritt({ id: 'k', titel: 'Faktor', frage: 'Es muss \\(\\vec{a} = k \\cdot \\vec{b}\\) gelten. Bestimme \\(k\\).', felder: [{ label: 'k =', soll: f }], tol: 1e-6, tipps: ['Nur in einer Zeile sind beide Zahlen bekannt.', `\\(${a[0]} = k \\cdot ${k(b[0])}\\)`], loesung: `\\(k = \\frac{${a[0]}}{${b[0]}} = ${dezTex(f, 3)}\\)`, falsch: fa(f, 1 / f, 'Umgekehrt: Teile die Zahl aus \\(\\vec{a}\\) durch die aus \\(\\vec{b}\\).') }),
+      zahlSchritt({ id: 'tu', titel: 'Fehlende Zahlen', frage: 'Berechne \\(t\\) und \\(u\\).', felder: [{ label: 't =', soll: f * b[1] }, { label: 'u =', soll: a[2] / f }], tipps: ['Der gleiche Faktor gilt in der zweiten und dritten Zeile.', `\\(t = k \\cdot ${k(b[1])}\\) und \\(${a[2]} = k \\cdot u\\)`], loesung: `\\(t = ${dezTex(f * b[1], 3)},\\ u = ${a[2]} : ${k(f)} = ${dezTex(a[2] / f, 3)}\\)` }),
+    ],
+  }), [a, b], ['a', 'b']);
+}
+
 // zwei Vektoren: Vielfache?
-function zwei() {
-  const a = vec(), kk = wahl([2, 3, -1, -2, -3, ...(a.every((x) => x % 2 === 0) ? [0.5, -0.5] : [])]), abh = Math.random() < 0.5;
-  const b = mal(kk, a);
-  if (!abh) { const j = wahl([1, 2]); b[j] += nichtNull(-2, 2); }
+function zwei(stufe = 'leicht') {
+  if (stufe === 'schwer') return zweiRueckwaerts();
+  let a, kk;
+  if (stufe === 'leicht') { a = vec(); kk = wahl([2, 3, 4]); }
+  else { a = vec().map((x) => 2 * x); kk = wahl([0.5, -0.5, 1.5, -1.5, -2, -3, 2.5]); }
+  const abh = Math.random() < 0.5, b = mal(kk, a);
+  // mittel und schwer: die Abweichung steckt erst in der dritten Zeile (schwer: sie ist klein)
+  if (!abh) { const j = stufe === 'leicht' ? wahl([1, 2]) : 2; b[j] += stufe === 'schwer' ? wahl([-1, 1]) : nichtNull(-2, 2); }
   const zeilen = a.map((x, i) => `${k(b[i])} = k \\cdot ${k(x)}`);
   return mitRaum(folge({
     text: 'Untersuche, ob die Vektoren linear abhängig (kollinear) sind.', tex: [`\\vec{a} = ${vt(a)}`, `\\vec{b} = ${vt(b)}`],
@@ -45,7 +63,13 @@ function zwei() {
 // drei Vektoren: c = r·a + s·b?
 function drei(stufe) {
   let a, b, r, s, c;
-  do { a = vec(); b = vec(); r = nichtNull(-3, 3); s = nichtNull(-3, 3); c = add(mal(r, a), mal(s, b)); } while (a[0] * b[1] - a[1] * b[0] === 0 || c.some((x) => Math.abs(x) > 9));
+  do {
+    a = vec(); b = vec(); r = nichtNull(-3, 3); s = nichtNull(-3, 3);
+    // leicht: eine Zeile enthält nur eine Unbekannte; schwer: r und s sind halbe Zahlen
+    if (stufe === 'leicht') { b[0] = 0; r = nichtNull(-2, 3); s = nichtNull(-2, 3); }
+    if (stufe === 'schwer') { a = a.map((x) => 2 * x); b = b.map((x) => 2 * x); r = wahl([-1.5, -0.5, 0.5, 1.5, 2.5]); s = wahl([-1.5, -0.5, 0.5, 1.5, 2.5]); }
+    c = add(mal(r, a), mal(s, b));
+  } while (a[0] * b[1] - a[1] * b[0] === 0 || c.some((x) => Math.abs(x) > (stufe === 'schwer' ? 20 : 9)));
   const abh = stufe === 'schwer' || Math.random() < 0.5, t = c[2];
   if (!abh) c[2] += nichtNull(-3, 3);
   const zeile = (i) => gl([a[i], b[i]], ['r', 's'], c[i]);
@@ -75,8 +99,21 @@ function drei(stufe) {
   }), [a, b, c], ['a', 'b', 'c']);
 }
 
-// zwei Vektoren mit Parameter
-function zweiParameter() {
+// Parameter: leicht ein Wert, mittel zwei unbekannte Koordinaten, schwer drei Vektoren
+function zweiParameter(stufe = 'leicht') {
+  if (stufe === 'schwer') return drei('schwer');
+  if (stufe === 'mittel') {
+    let a, kk;
+    do { a = vec().map((x) => 2 * x); kk = wahl([1.5, -1.5, -0.5, 2.5]); } while (!a[1] || !a[2]);
+    const b = mal(kk, a), u = b[2];
+    return mitRaum(folge({
+      text: 'Bestimme \\(s\\) und \\(t\\) so, dass die Vektoren linear abhängig sind.', tex: [`\\vec{a} = \\begin{pmatrix} ${a[0]} \\\\ ${a[1]} \\\\ s \\end{pmatrix}`, `\\vec{b} = \\begin{pmatrix} ${dezTex(b[0], 3)} \\\\ t \\\\ ${dezTex(u, 3)} \\end{pmatrix}`],
+      schritte: [
+        zahlSchritt({ id: 'k', titel: 'Faktor', frage: 'Bestimme \\(k\\) mit \\(\\vec{b} = k \\cdot \\vec{a}\\).', felder: [{ label: 'k =', soll: kk }], tipps: ['Welche Koordinate ist in beiden Vektoren bekannt?', `\\(${dezTex(b[0], 3)} = k \\cdot ${k(a[0])}\\)`], loesung: `\\(k = \\frac{${dezTex(b[0], 3)}}{${a[0]}} = ${dezTex(kk, 3)}\\)`, falsch: [{ werte: [a[0] / b[0]], hinweis: 'Umgekehrt: \\(k = \\frac{b_1}{a_1}\\).' }] }),
+        zahlSchritt({ id: 'st', titel: 'Parameter', frage: 'Wie groß sind \\(s\\) und \\(t\\)?', felder: [{ label: 's =', soll: a[2] }, { label: 't =', soll: b[1] }], tipps: ['In jeder Zeile gilt \\(b_i = k \\cdot a_i\\). Einmal ist \\(a_i\\) unbekannt, einmal \\(b_i\\).', `\\(t = k \\cdot ${k(a[1])}\\) und \\(${dezTex(u, 3)} = k \\cdot s\\)`], loesung: `\\(s = ${dezTex(u, 3)} : ${k(kk)} = ${a[2]},\\quad t = ${k(kk)} \\cdot ${k(a[1])} = ${dezTex(b[1], 3)}\\)` }),
+      ],
+    }), [a, (g) => (g.has('st') ? b : null)], ['a', 'b']);
+  }
   const a = vec(), kk = wahl([2, 3, -2, -3]), t = kk * a[1];
   return mitRaum(folge({
     text: 'Bestimme \\(t\\) so, dass die Vektoren linear abhängig (parallel) sind.', tex: [`\\vec{a} = ${vt(a)}`, `\\vec{b} = \\begin{pmatrix} ${kk * a[0]} \\\\ t \\\\ ${kk * a[2]} \\end{pmatrix}`],
@@ -88,11 +125,30 @@ function zweiParameter() {
   }), [a, (g) => (g.has('t') ? mal(kk, a) : null)], ['a', 'b']);
 }
 
-const VORRAT = { leicht: [zwei], mittel: [() => drei('mittel'), zwei], schwer: [() => drei('schwer'), zweiParameter] };
 export const arten = [
   { id: 'zwei', titel: 'Zwei Vektoren' },
   { id: 'drei', titel: 'Drei Vektoren' },
   { id: 'parameter', titel: 'Mit Parameter' },
 ];
-const ARTEN = { zwei, drei: () => drei('schwer'), parameter: zweiParameter };
-export const neueAufgabe = (stufe, art) => (ARTEN[art] || (art === 'mix' ? wahl(Object.values(ARTEN)) : wahl(VORRAT[stufe] || VORRAT.mittel)))();
+const ARTEN = { zwei, drei: (stufe) => (stufe === 'schwer' && Math.random() < 0.5 ? drei3() : drei(stufe)), parameter: zweiParameter };
+// schwer ohne Parameter: unabhängig oder abhängig mit halben Faktoren
+function drei3() {
+  let a, b, c;
+  const abh = Math.random() < 0.5, r = wahl([-1.5, -0.5, 0.5, 1.5]), s = wahl([-1.5, -0.5, 0.5, 1.5]);
+  do { a = vec().map((x) => 2 * x); b = vec().map((x) => 2 * x); c = add(mal(r, a), mal(s, b)); if (!abh) c[2] += wahl([-2, -1, 1, 2]); } while (a[0] * b[1] - a[1] * b[0] === 0 || c.some((x) => Math.abs(x) > 20));
+  const t = r * a[2] + s * b[2];
+  return mitRaum(folge({
+    text: 'Untersuche, ob die drei Vektoren linear abhängig sind.', tex: [`\\vec{a} = ${vt(a)}`, `\\vec{b} = ${vt(b)}`, `\\vec{c} = ${vt(c)}`],
+    schritte: [
+      zahlSchritt({ id: 'rs', titel: 'Erste zwei Zeilen lösen', frage: 'Setze \\(r \\cdot \\vec{a} + s \\cdot \\vec{b} = \\vec{c}\\) an und löse die ersten beiden Zeilen (Brüche sind möglich).', felder: [{ label: 'r =', soll: r }, { label: 's =', soll: s }], tipps: [`\\(\\text{I: } ${gl([a[0], b[0]], ['r', 's'], c[0])}\\),\\quad \\(\\text{II: } ${gl([a[1], b[1]], ['r', 's'], c[1])}\\)`, 'Eliminiere eine Unbekannte mit dem Additionsverfahren.'], loesung: `\\(r = ${dezTex(r)},\\ s = ${dezTex(s)}\\)` }),
+      auswahlSchritt({ id: 'u', titel: 'Entscheidung', frage: 'Prüfe die dritte Zeile. Was folgt?', optionen: URTEIL, soll: abh ? 'ab' : 'un', tipps: ['Berechne \\(r \\cdot a_3 + s \\cdot b_3\\) und vergleiche mit \\(c_3\\).', `\\(${k(r)} \\cdot ${k(a[2])} + ${k(s)} \\cdot ${k(b[2])}\\) mit \\(c_3 = ${c[2]}\\) vergleichen.`], loesung: abh ? `\\(${dezTex(t)} = ${c[2]}\\): linear abhängig.` : `\\(${dezTex(t)} \\neq ${c[2]}\\): linear unabhängig.` }),
+    ],
+  }), [a, b, c], ['a', 'b', 'c']);
+}
+export function neueAufgabe(stufe, art) {
+  if (art === 'mix') art = wahl(arten).id;
+  if (ARTEN[art]) return ARTEN[art](stufe);
+  if (stufe === 'leicht') return zwei('leicht');
+  if (stufe === 'mittel') return wahl([() => drei('mittel'), () => zwei('mittel')])();
+  return wahl([() => drei('schwer'), () => zweiParameter('mittel')])();
+}

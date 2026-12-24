@@ -6,6 +6,7 @@ import { loesePolynom, pq as pqFormel } from '../../core/loesen.js';
 import { leseZahl, gleicheZahl, gleichwertig, vergleicheMengen } from '../../core/vergleich.js';
 import { einlesen } from '../../core/ausdruck.js';
 import { erzeuge } from './generator.js';
+import { anzahlAufgabe } from './anzahl.js';
 
 export const titel = 'Quadratische Gleichungen';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -58,9 +59,11 @@ export const arten = [
   { id: 'allgemein', titel: 'Allgemeine Form (abc-Formel)' },
   { id: 'umstellen', titel: 'Erst umstellen' },
   { id: 'biquadratisch', titel: 'Biquadratisch (Substitution)' },
+  { id: 'anzahl', titel: 'Anzahl der Lösungen und Parameter' },
 ];
 export function neueAufgabe(stufe, art) {
   if (art === 'mix') art = arten[Math.floor(Math.random() * arten.length)].id;
+  if (art === 'anzahl') return anzahlAufgabe(stufe);
   const { typ, poly, links, rechts } = erzeuge(stufe, art);
   const p = poly;                         // Gleichung p(x) = 0
   const loes = loesePolynom(p).loesungen;

@@ -16,6 +16,7 @@ export const arten = [
   { id: 'wende', titel: 'Wendepunkte' },
   { id: 'monotonie', titel: 'Monotonie' },
   { id: 'symmetrie', titel: 'Symmetrie, Verhalten, Achsenschnittpunkte' },
+  { id: 'efunktion', titel: 'e-Funktionen: (ax + b)·e^(kx)' },
 ];
 const REIHEN = {
   komplett: ['sym', 'unendlich', 'y', 'ns', 'abl', 'hp', 'tp', 'wp', 'mono'],
@@ -100,7 +101,8 @@ function yFalsch(w, soll, d1, d2) {
 }
 
 export function neueAufgabe(stufe, art) {
-  if (art === 'mix') art = wahl(['komplett', 'extrema', 'extrema', 'wende', 'monotonie', 'symmetrie']);
+  if (art === 'mix') art = wahl(['komplett', 'extrema', 'extrema', 'wende', 'monotonie', 'symmetrie', 'efunktion']);
+  if (art === 'efunktion') return eFunktion(stufe);
   if (!REIHEN[art]) art = 'komplett';
   const p = erzeuge(stufe);
   const k = new Kurve(einlesen(p.toString()));
@@ -308,6 +310,146 @@ export function neueAufgabe(stufe, art) {
       if (!n) return null;
       fertig.push(n);
       return S[n]();
+    },
+  };
+}
+
+// ---------- e-Funktionen f(x) = (ax + b)·e^(kx) ----------
+
+const E_REIHEN = { leicht: ['abl', 'hp', 'tp'], mittel: ['ns', 'abl', 'hp', 'tp', 'wp'], schwer: ['y', 'ns', 'unendlich', 'abl', 'hp', 'tp', 'wp'] };
+const eHoch = (m) => (m === 1 ? 'e' : `e^${m}`);
+// c·e^m als TeX (c ganz oder Bruch, m ganz)
+function eTex(c, m) {
+  if (m === 0) return T(c);
+  const z = Math.abs(c.z), v = c.wert < 0 ? '-' : '';
+  if (m > 0) return `${c.ganz ? (z === 1 ? v : T(c)) : T(c)}${eHoch(m)}`;
+  return `${v}\\frac{${z}}{${c.n === 1 ? '' : c.n}${eHoch(-m)}}`;
+}
+// (u·x + v)·e^(kx)
+function eTerm(u, v, k) {
+  const kt = k === 1 ? 'x' : k === -1 ? '-x' : `${k < 0 ? '-' : ''}0{,}5x`;
+  const lin = new Polynom([v, u]).tex();
+  const vorne = v.null ? (u.eq(1) ? 'x' : u.eq(-1) ? '-x' : lin) : u.null ? T(v) : `(${lin})`;
+  return { tex: `${vorne} \\cdot e^{${kt}}`, str: `((${u.toString()})*x+(${v.toString()}))*e^((${k})*x)`, wert: (x) => (u.wert * x + v.wert) * Math.exp(k * x) };
+}
+
+function eFunktion(stufe) {
+  const k = stufe === 'schwer' ? wahl([1, -1, 0.5, -0.5]) : wahl([1, -1]);
+  let a, n;
+  do {
+    a = wahl(stufe === 'leicht' ? [1, -1] : [1, -1, 2, -2]);
+    n = stufe === 'leicht' ? wahl([-2, -1, 0, 1, 2]) : nichtNull(-3, 3);
+  } while (!Number.isInteger(k * n) || k * n > 2 || k * n < -2);
+  const A = new Bruch(a), B = new Bruch(-a * n), K = k === 1 || k === -1 ? new Bruch(k) : new Bruch(k * 2, 2);
+  const f = eTerm(A, B, k);
+  const u1 = K.mul(A), v1 = K.mul(B).add(A);
+  const u2 = K.mul(u1), v2 = K.mul(v1).add(u1);
+  const d1 = eTerm(u1, v1, k), d2 = eTerm(u2, v2, k);
+  for (const d of [d1, d2]) d.toString = () => d.str;
+  const inv = new Bruch(1).div(K);
+  const xE = new Bruch(n).sub(inv), xW = new Bruch(n).sub(inv.mul(2));
+  const cE = A.mul(inv).neg(), cW = cE.mul(2);
+  const punkt = (x, c, m) => ({ x: x.wert, y: c.wert * Math.exp(m), xTex: T(x), yTex: eTex(c, m) });
+  const E = punkt(xE, cE, k * n - 1), W = punkt(xW, cW, k * n - 2);
+  const istHoch = k * a < 0;
+  const hp = istHoch ? [E] : [], tp = istHoch ? [] : [E], wp = [W];
+  const f0 = B, ns = [new Bruch(n)];
+  const vz = (s) => (s > 0 ? 'plus' : 'minus');
+  const plus = k > 0 ? vz(a) : 'null', minus = k < 0 ? vz(-a) : 'null';
+  const grenz = { plus: '+\\infty', minus: '-\\infty', null: '0' };
+  const kTex = k === 1 ? '' : k === -1 ? '-' : `${k < 0 ? '-' : ''}0{,}5`;
+  const reihe = E_REIHEN[stufe] || E_REIHEN.mittel;
+  const klammerE = 'Der Faktor \\(e^{kx}\\) ist immer positiv. Null wird nur der andere Faktor.';
+  const fertig = [], geloest = new Set();
+
+  const extremSchritt = (art) => {
+    const liste = art === 'hp' ? hp : tp, name = art === 'hp' ? 'Hochpunkt' : 'Tiefpunkt', zeichen = art === 'hp' ? '<' : '>';
+    const loesung = liste.length
+      ? `\\(f'(x) = 0 \\Rightarrow x = ${T(xE)}\\), \\(f''(${T(xE)}) ${zeichen} 0\\), also \\(${punktTex(art === 'hp' ? 'H' : 'T', E)}\\)`
+      : `kein ${name}: An der einzigen Stelle mit \\(f'(x) = 0\\) ist \\(f''(x) ${art === 'hp' ? '>' : '<'} 0\\).`;
+    return {
+      id: art, titel: art === 'hp' ? 'Hochpunkte' : 'Tiefpunkte',
+      frage: `${art === 'hp' ? 'Notwendig: \\(f\'(x) = 0\\). Hinreichend: \\(f\'\'(x) < 0\\)' : 'Hinreichend: \\(f\'\'(x) > 0\\)'}. Gib alle ${name}e an. Den y-Wert exakt mit \\(e\\) oder auf zwei Nachkommastellen.`,
+      eingabe: { art: 'punkte', name: art === 'hp' ? 'H' : 'T', start: 1 },
+      pruefe: (w) => wendeStatt(w, [W].map((q) => ({ ...q })), 'Wendepunkt') || keineStelle(w, [E.x], "f'") || (liste.length ? null : artFalsch(w, [E], art === 'hp' ? 'Tiefpunkt' : 'Hochpunkt')) || yFalsch(w, liste, d1, d2) || pruefePunkte(w, liste, name),
+      tipps: [klammerE, `\\(f'(x) = 0\\) heißt \\(${new Polynom([v1, u1]).tex()} = 0\\). Prüfe die Stelle mit \\(f''\\) und setze sie dann in \\(f\\) ein.`],
+      loesung, loesungWert: true, zusammenfassung: () => (liste.length ? `\\(${punktTex(art === 'hp' ? 'H' : 'T', E)}\\)` : `kein ${name}`),
+    };
+  };
+
+  const S = {
+    y: () => ({
+      id: 'y', titel: 'Schnittpunkt mit der y-Achse', frage: 'Berechne \\(f(0)\\).',
+      eingabe: { art: 'felder', felder: [{ name: 'y', label: 'f(0) =' }] },
+      pruefe: (w) => (zahlGleich(w.y, f0) ? { ok: true } : { ok: false, hinweis: zahlGleich(w.y, 0) && !f0.null ? '\\(e^0 = 1\\), nicht 0.' : 'Setze \\(x = 0\\) ein. Es gilt \\(e^0 = 1\\).' }),
+      tipps: ['Setze \\(x = 0\\) ein.', '\\(e^0 = 1\\): Es bleibt die Zahl aus der Klammer.'],
+      loesung: `\\(f(0) = ${f0.abs().eq(1) ? (f0.wert < 0 ? '-' : '') : `${T(f0)} \\cdot `}e^0 = ${T(f0)}\\)`, loesungWert: true, zusammenfassung: () => `\\(S_y(0 \\mid ${T(f0)})\\)`,
+    }),
+    ns: () => ({
+      id: 'ns', titel: 'Nullstellen', frage: 'Löse \\(f(x) = 0\\).',
+      eingabe: { art: 'menge', v: 'x' },
+      pruefe: (w) => pruefeMenge(w, ns, (werte) => (werte.length > 1 && werte.map(zahlWert).some((v) => Math.abs(v - n) < 1e-9) ? '\\(e^{kx}\\) wird nie 0. Es gibt nur die Nullstelle aus dem linearen Faktor.' : null)),
+      tipps: [klammerE, `Löse \\(${new Polynom([B, A]).tex()} = 0\\).`],
+      loesung: `\\(e^{${kTex}x} > 0\\), also \\(${new Polynom([B, A]).tex()} = 0 \\Rightarrow x = ${n}\\)`, loesungWert: true, zusammenfassung: () => `Nullstelle: \\(x = ${n}\\)`,
+    }),
+    unendlich: () => {
+      const optionen = [{ id: 'plus', text: '\\(f(x) \\to +\\infty\\)' }, { id: 'minus', text: '\\(f(x) \\to -\\infty\\)' }, { id: 'null', text: '\\(f(x) \\to 0\\)' }];
+      const loesung = `\\(x \\to +\\infty: f(x) \\to ${grenz[plus]};\\quad x \\to -\\infty: f(x) \\to ${grenz[minus]}\\)`;
+      return {
+        id: 'unendlich', titel: 'Verhalten im Unendlichen', frage: 'Wohin gehen die Funktionswerte?',
+        eingabe: { art: 'reihen', reihen: [{ label: '\\(x \\to +\\infty\\)', optionen }, { label: '\\(x \\to -\\infty\\)', optionen }] },
+        pruefe: (w) => (w[0] === plus && w[1] === minus ? { ok: true } : { ok: false, hinweis: (k > 0 ? w[1] !== minus : w[0] !== plus) ? `Für \\(x \\to ${k > 0 ? '-' : '+'}\\infty\\) geht \\(e^{${kTex}x}\\) gegen 0. Die e-Funktion ist stärker als der lineare Faktor.` : `Für \\(x \\to ${k > 0 ? '+' : '-'}\\infty\\) wächst \\(e^{${kTex}x}\\) unbegrenzt. Das Vorzeichen kommt vom linearen Faktor.` }),
+        tipps: ['Die e-Funktion wächst oder fällt schneller als jede Potenz von \\(x\\).', `Überlege zuerst, wohin \\(e^{${kTex}x}\\) auf jeder Seite geht.`],
+        loesung, loesungWert: true, zusammenfassung: () => loesung,
+      };
+    },
+    abl: () => ({
+      id: 'abl', titel: 'Ableitungen', frage: 'Bilde die erste und zweite Ableitung.',
+      eingabe: { art: 'felder', felder: [{ name: 'a1', label: "f'(x) =", breit: true }, { name: 'a2', label: "f''(x) =", breit: true }] },
+      pruefe: (w) => {
+        if (!termGleich(w.a1, d1.str)) {
+          const ohneProdukt = termGleich(w.a1, `(${A})*e^((${k})*x)`) || termGleich(w.a1, `(${u1})*e^((${k})*x)`);
+          const ohneKette = k !== 1 && termGleich(w.a1, `((${A})*x+(${B.add(A)}))*e^((${k})*x)`);
+          return { ok: false, hinweis: ohneProdukt ? 'Produktregel: \\((u \\cdot v)\' = u\' \\cdot v + u \\cdot v\'\\). Beide Summanden gehören dazu.' : ohneKette ? `Kettenregel: Die Ableitung von \\(e^{${kTex}x}\\) ist \\(${kTex} \\cdot e^{${kTex}x}\\).` : 'Produktregel mit \\(u\\) = linearer Faktor und \\(v\\) = e-Term. Klammere danach den e-Term aus.' };
+        }
+        if (!termGleich(w.a2, d2.str)) return { ok: false, hinweis: '\\(f\'\\) hat dieselbe Form wie \\(f\\). Leite noch einmal mit Produkt- und Kettenregel ab.' };
+        return { ok: true };
+      },
+      tipps: ['Produktregel und Kettenregel.', `\\((e^{${kTex}x})' = ${kTex} e^{${kTex}x}\\). Klammere den e-Term aus.`.replace("= - e", '= -e')],
+      loesung: `\\(f'(x) = ${d1.tex},\\quad f''(x) = ${d2.tex}\\)`, loesungWert: true,
+      zusammenfassung: () => `\\(f'(x) = ${d1.tex},\\quad f''(x) = ${d2.tex}\\)`,
+    }),
+    hp: () => extremSchritt('hp'),
+    tp: () => extremSchritt('tp'),
+    wp: () => ({
+      id: 'wp', titel: 'Wendepunkte', frage: 'Notwendig: \\(f\'\'(x) = 0\\). Hinreichend: Vorzeichenwechsel von \\(f\'\'\\). Den y-Wert exakt mit \\(e\\) oder auf zwei Nachkommastellen.',
+      eingabe: { art: 'punkte', name: 'W', start: 1 },
+      pruefe: (w) => wendeStatt(w, [E], 'Extrempunkt') || keineStelle(w, [W.x], "f''") || yFalsch(w, wp, d1, d2) || pruefePunkte(w, wp, 'Wendepunkt'),
+      tipps: [klammerE, `\\(f''(x) = 0\\) heißt \\(${new Polynom([v2, u2]).tex()} = 0\\). Dort wechselt \\(f''\\) das Vorzeichen.`],
+      loesung: `\\(f''(x) = 0 \\Rightarrow x = ${T(xW)}\\) mit Vorzeichenwechsel, also \\(${punktTex('W', W)}\\)`, loesungWert: true, zusammenfassung: () => `\\(${punktTex('W', W)}\\)`,
+    }),
+  };
+
+  const nachSchritt = (id) => {
+    geloest.add(id);
+    const punkte = [];
+    if (geloest.has('y')) punkte.push({ x: 0, y: f0.wert, farbe: '#0f172a', label: 'Sᵧ' });
+    for (const [sid, liste, label, farbe] of [['hp', hp, 'H', FARBEN[0]], ['tp', tp, 'T', FARBEN[0]], ['wp', wp, 'W', '#7c3aed']]) if (geloest.has(sid)) liste.forEach((q) => punkte.push({ x: q.x, y: q.y, farbe, label }));
+    return { punkte, kreuze: geloest.has('ns') ? [{ x: n, y: 0 }] : [], funktionen: geloest.has(reihe[reihe.length - 1]) ? [{ f: f.wert, farbe: FARBEN[0] }] : [] };
+  };
+  const xs = [n, E.x, W.x, 0], ys = [E.y, W.y, 0];
+  const mitte = { x: (Math.min(...xs) + Math.max(...xs)) / 2, y: (Math.min(...ys) + Math.max(...ys)) / 2 };
+  const einheiten = { x: Math.max(8, (Math.max(...xs) - Math.min(...xs)) * 1.6), y: Math.max(7, (Math.max(...ys) - Math.min(...ys)) * 1.8) };
+
+  return {
+    text: 'Untersuche die e-Funktion.', tex: `f(x) = ${f.tex}`, art: 'efunktion', poly: f, loes: { ns, hp, tp, wp, d1, d2, sym: 'keine', plus, minus, f0, steigt: [] },
+    grafik: { funktionen: [], mitte, einheiten },
+    nachSchritt,
+    naechster() {
+      const id = reihe.find((x) => !fertig.includes(x));
+      if (!id) return null;
+      fertig.push(id);
+      return S[id]();
     },
   };
 }

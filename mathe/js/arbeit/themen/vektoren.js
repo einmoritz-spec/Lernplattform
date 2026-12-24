@@ -7,6 +7,7 @@ const wurzel = (q) => (Number.isInteger(Math.sqrt(q)) ? String(Math.sqrt(q)) : `
 const q = (v) => v.reduce((s, x) => s + x * x, 0);
 const qd = (v) => String(q(v)).replace('.', '{,}');
 const fmt = (x) => String(+x.toFixed(2)).replace('.', '{,}');
+const kl = (x) => (x < 0 ? `(${x})` : String(x));
 
 function vektorAB() {
   const A = p3(), B = p3();
@@ -44,15 +45,15 @@ function dreieck() {
 }
 
 function orthogonal() {
-  const a = nz(-3, 4), b = nz(-3, 4), c = nz(1, 4), x = zufall(-3, 3), y = zufall(-3, 3);
-  const z = -(a * x + b * y) / c;
-  const t = Number.isInteger(z) ? z : 0;
-  const v = [a, b, c], w = [x, y, t];
+  let a, b, c, x, y; // s soll ganzzahlig sein
+  do { a = nz(-3, 4); b = nz(-3, 4); c = nz(1, 4); x = zufall(-3, 3); y = zufall(-3, 3); } while ((a * x + b * y) % c !== 0);
+  const t = -(a * x + b * y) / c || 0;
+  const v = [a, b, c];
   return aufgabe({
     text: 'Gegeben sind die Vektoren',
     tex: `\\vec{u} = ${vek(v)}\\quad \\vec{w} = ${vek([x, y, 's'])}`.replace("'s'", 's'),
     teile: [
-      zahl('Für welches \\(s\\) stehen \\(\\vec{u}\\) und \\(\\vec{w}\\) senkrecht aufeinander?', [{ label: 's =', soll: t }], { p: 3, afb: 2, tipps: ['Skalarprodukt gleich 0.'], loesung: `\\(${a}\\cdot ${x} + ${b}\\cdot ${y} + ${c}s = 0 \\Rightarrow s = ${t}\\)` }),
+      zahl('Für welches \\(s\\) stehen \\(\\vec{u}\\) und \\(\\vec{w}\\) senkrecht aufeinander?', [{ label: 's =', soll: t }], { p: 3, afb: 2, tipps: ['Skalarprodukt gleich 0.'], loesung: `\\(${a}\\cdot ${kl(x)} + ${kl(b)}\\cdot ${kl(y)} + ${c}s = 0 \\Rightarrow s = ${t}\\)` }),
     ],
   });
 }
@@ -70,7 +71,7 @@ function lagerhalle() {
       zahl('Gib die Koordinaten der Dachspitze \\(S\\) an.', [{ label: 'x =', soll: S[0] }, { label: 'y =', soll: S[1] }, { label: 'z =', soll: S[2] }], { p: 2, afb: 1, loesung: `\\(S = ${pkt('', S)}\\)` }),
       zahl('Wie lang ist eine Dachkante, die von einer Traufecke zur Spitze führt, z. B. von \\(E\\) nach \\(S\\)? (zwei Nachkommastellen)', [{ label: '|ES| ≈', soll: dach, nach: '\\text{ m}' }], { p: 3, afb: 2, tol: 0.011, tipps: [`\\(E = ${pkt('', E)}\\)`], loesung: `\\(|\\overrightarrow{ES}| = \\sqrt{${qd(sub(S, E))}} \\approx ${fmt(dach)}\\text{ m}\\)` }),
       zahl('Wie viel Meter Dachkante (alle vier) müssen insgesamt verkleidet werden? (zwei Nachkommastellen)', [{ label: 'L ≈', soll: dachGes, nach: '\\text{ m}' }], { p: 1, afb: 2, tol: 0.05, loesung: `\\(4 \\cdot ${fmt(dach)} \\approx ${fmt(dachGes)}\\text{ m}\\)` }),
-      zahl('Wie lang ist die Raumdiagonale der Grundfläche von \\(A\\) nach \\(C\\)? (zwei Nachkommastellen)', [{ label: '|AC| ≈', soll: rWand, nach: '\\text{ m}' }], { p: 2, afb: 2, tol: 0.011, loesung: `\\(\\sqrt{${q(C)}} \\approx ${fmt(rWand)}\\text{ m}\\)` }),
+      zahl('Wie lang ist die Diagonale der Grundfläche von \\(A\\) nach \\(C\\)? (zwei Nachkommastellen)', [{ label: '|AC| ≈', soll: rWand, nach: '\\text{ m}' }], { p: 2, afb: 2, tol: 0.011, loesung: `\\(\\sqrt{${q(C)}} \\approx ${fmt(rWand)}\\text{ m}\\)` }),
       zahl('Berechne das gesamte Volumen von Halle und Dach. (auf ganze m³)', [{ label: 'V ≈', soll: vol, nach: '\\text{ m}^3' }], { p: 3, afb: 3, tol: 0.51, tipps: ['Quader + Pyramide: \\(V = G \\cdot h\\) bzw. \\(\\frac13 G h\\).'], loesung: `\\(${L}\\cdot ${Bb}\\cdot ${H} + \\tfrac13 \\cdot ${L}\\cdot ${Bb}\\cdot ${D} \\approx ${Math.round(vol)}\\text{ m}^3\\)` }),
       zahl(`Ein Kran fährt vom Punkt \\(K = ${pkt('', [L / 2, 0, 0])}\\) geradlinig zur Spitze \\(S\\). Wie lang ist die Strecke? (zwei Nachkommastellen)`, [{ label: '|KS| ≈', soll: betrag(sub(S, [L / 2, 0, 0])), nach: '\\text{ m}' }], { p: 3, afb: 3, tol: 0.011, loesung: `\\(\\sqrt{${qd(sub(S, [L / 2, 0, 0]))}} \\approx ${fmt(betrag(sub(S, [L / 2, 0, 0])))}\\text{ m}\\)` }),
     ],
@@ -84,7 +85,7 @@ const parallel = (a, b) => { const k = a.findIndex((x) => x); return a.every((x,
 function vekWahrfalsch() {
   const a = p3(-3, 3), b = p3(-3, 3), r = skalar(a, b), falsch = Math.random() < 0.5;
   const pool = [
-    { text: `Das Skalarprodukt von \\(${vek(a)}\\) und \\(${vek(b)}\\) ist \\(${falsch ? r + wahl([-2, 1, 3]) : r}\\).`, wahr: !falsch, grund: `Richtig wäre ${r}.` },
+    { text: `Das Skalarprodukt von \\(${vek(a)}\\) und \\(${vek(b)}\\) ist \\(${falsch ? r + wahl([-2, 1, 3]) : r}\\).`, wahr: !falsch, grund: `Es ist ${r}.` },
     { text: 'Das Skalarprodukt zweier Vektoren ist eine Zahl.', wahr: true },
     { text: 'Das Kreuzprodukt zweier Vektoren im Raum ist wieder ein Vektor.', wahr: true },
     { text: 'Die Länge eines Vektors kann negativ sein.', wahr: false, grund: 'Längen sind nie negativ.' },
@@ -117,7 +118,7 @@ function vekFehler() {
     tex: zeilenTex,
     teile: [
       auswahl('In welcher Zeile steckt der Fehler?', ['In der ersten Zeile', 'In der zweiten Zeile', 'In der dritten Zeile'], wo - 1, { mischen: false, p: 1, afb: 2, loesung: wo === 2 ? 'Eines der Produkte ist falsch.' : 'Die Summe stimmt nicht.' }),
-      zahl('Wie lautet das richtige Skalarprodukt?', [{ label: '', soll: r }], { p: 2, afb: 2, loesung: `\\(${prod.join(' + ').replace(/\+ -/g, '+ (-')}${prod.some((x) => x < 0) ? '' : ''} = ${r}\\)` }),
+      zahl('Wie lautet das richtige Skalarprodukt?', [{ label: '', soll: r }], { p: 2, afb: 2, loesung: `\\(${prod.map(kl).join(' + ')} = ${r}\\)` }),
     ],
   });
 }
@@ -145,7 +146,7 @@ function vekBegruenden() {
     text: `Gegeben sind \\(\\vec{u} = ${vek(a)}\\) und \\(\\vec{v} = ${vek(b)}\\).`,
     teile: [auswahl('Welche Begründung zeigt, dass \\(\\vec{u}\\) und \\(\\vec{v}\\) senkrecht aufeinander stehen?', [
       `Das Skalarprodukt \\(\\vec{u} \\cdot \\vec{v}\\) ist \\(0\\).`, 'Beide Vektoren haben gleich viele Komponenten.', 'Die Komponenten von \\(\\vec{v}\\) sind kleiner als die von \\(\\vec{u}\\).', 'Das Kreuzprodukt der Vektoren ist \\(0\\).',
-    ], 0, { p: 2, afb: 3, loesung: `\\(${a[0]}\\cdot ${b[0]} + ${a[1]}\\cdot ${b[1]} + ${a[2]}\\cdot 0 = 0\\)`.replace(/\+ -/g, '- ') })],
+    ], 0, { p: 2, afb: 3, loesung: `\\(${kl(a[0])}\\cdot ${kl(b[0])} + ${kl(a[1])}\\cdot ${kl(b[1])} + ${kl(a[2])}\\cdot 0 = 0\\)` })],
   });
 }
 
@@ -176,8 +177,8 @@ export const kurz = [
   () => { const a = p3(-3, 3), k = nz(-3, 3); return zahl(`Berechne \\(${k}\\cdot ${vek(a)}\\). Gib die \\(z\\)-Komponente an.`, [{ label: 'z =', soll: k * a[2] }], { loesung: `\\(${k * a[2]}\\)` }); },
   () => { const a = p3(-4, 4), b = p3(-4, 4); return zahl(`Berechne das Skalarprodukt von \\(${vek(a)}\\) und \\(${vek(b)}\\).`, [{ label: '', soll: skalar(a, b) }], { loesung: `\\(${skalar(a, b)}\\)` }); },
   () => { const k = wahl([[1, 2, 2, 3], [2, 3, 6, 7], [2, 6, 9, 11], [4, 4, 7, 9]]); return zahl(`Berechne die Länge des Vektors \\(${vek(k.slice(0, 3))}\\).`, [{ label: '|v| =', soll: k[3] }], { loesung: `\\(\\sqrt{${q(k.slice(0, 3))}} = ${k[3]}\\)` }); },
-  () => { const A = p3(-3, 5), B = p3(-3, 5); return zahl(`Für \\(${pkt('A', A)}\\) und \\(${pkt('B', B)}\\) Wie groß ist die \\(x\\)-Komponente des Vektors \\(\\overrightarrow{AB}\\)?`, [{ label: 'x =', soll: B[0] - A[0] }], { loesung: `\\(${B[0]} - ${A[0]} = ${B[0] - A[0]}\\)` }); },
-  () => { const A = p3(-3, 5), B = A.map((a) => a + 2 * zufall(-3, 3)); return zahl(`Wie groß ist die \\(z\\)-Koordinate des Mittelpunkts von \\(${pkt('A', A)}\\) und \\(${pkt('B', B)}\\)?`, [{ label: 'z =', soll: (A[2] + B[2]) / 2 }], { loesung: `\\(\\frac{${A[2]} + ${B[2]}}{2} = ${(A[2] + B[2]) / 2}\\)` }); },
+  () => { const A = p3(-3, 5), B = p3(-3, 5); return zahl(`Für \\(${pkt('A', A)}\\) und \\(${pkt('B', B)}\\): Wie groß ist die \\(x\\)-Komponente des Vektors \\(\\overrightarrow{AB}\\)?`, [{ label: 'x =', soll: B[0] - A[0] }], { loesung: `\\(${B[0]} - ${kl(A[0])} = ${B[0] - A[0]}\\)` }); },
+  () => { const A = p3(-3, 5), B = A.map((a) => a + 2 * zufall(-3, 3)); return zahl(`Wie groß ist die \\(z\\)-Koordinate des Mittelpunkts von \\(${pkt('A', A)}\\) und \\(${pkt('B', B)}\\)?`, [{ label: 'z =', soll: (A[2] + B[2]) / 2 }], { loesung: `\\(\\frac{${A[2]} + ${kl(B[2])}}{2} = ${(A[2] + B[2]) / 2}\\)` }); },
   () => { const a = nz(-3, 3), b = nz(1, 4), c = zufall(-3, 3), k = nz(-3, 3), ja = Math.random() < 0.5; const v = [a, b, c], w = mal(k, v); if (!ja) w[0] += 1; return auswahl(`Sind \\(${vek(v)}\\) und \\(${vek(w)}\\) parallel?`, ['ja', 'nein'], ja ? 0 : 1, { mischen: false, loesung: ja ? `Der zweite Vektor ist das \\(${k}\\)-fache.` : 'Es gibt kein gemeinsames Vielfaches.' }); },
   () => { return auswahl(`Das Skalarprodukt zweier Vektoren (beide ungleich dem Nullvektor) ist \\(0\\). Welche Aussage stimmt?`, ['Die Vektoren stehen senkrecht aufeinander.', 'Die Vektoren sind parallel.', 'Die Vektoren sind gleich lang.', 'Einer der Vektoren ist der Ortsvektor.'], 0, { loesung: 'Skalarprodukt \\(0\\) bedeutet orthogonal (sofern beide ungleich dem Nullvektor).' }); },
   () => { const v = p3(-4, 4); return zahl(`Wie groß ist die \\(x\\)-Komponente des Gegenvektors von \\(${vek(v)}\\)?`, [{ label: 'x =', soll: -v[0] }], { loesung: `\\(${-v[0]}\\)` }); },

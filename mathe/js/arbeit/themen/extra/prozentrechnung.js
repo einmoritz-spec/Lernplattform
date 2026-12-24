@@ -8,7 +8,7 @@ function wf() {
   const g = G(), p = P(), w = (g * p) / 100, falsch = Math.random() < 0.5;
   const alt = wahl([80, 100, 125]), neu = alt + wahl([20, 25]);
   const pool = [
-    { text: `${p} % von ${g} sind ${zt(falsch ? w + wahl([-5, 4, 10]) : w)}.`, wahr: !falsch, grund: `Richtig sind ${zt(w)}.` },
+    { text: `${p} % von ${g} sind ${zt(falsch ? w + wahl([-2, 4, 10]) : w)}.`, wahr: !falsch, grund: `Richtig sind ${zt(w)}.` },
     { text: 'Der Grundwert entspricht immer 100 %.', wahr: true },
     { text: 'Ein Prozentsatz kann größer als 100 % sein.', wahr: true },
     { text: 'Erst 20 % Aufschlag, dann 20 % Rabatt ergibt wieder den Ausgangspreis.', wahr: false, grund: 'Der Rabatt bezieht sich auf einen größeren Grundwert.' },
@@ -39,7 +39,7 @@ function begruenden() {
     text: `Ein Preis wird um ${p} % erhöht und danach um ${p} % gesenkt.`,
     teile: [auswahl('Warum ist der Endpreis nicht gleich dem Ausgangspreis?', [
       `Die Senkung bezieht sich auf den erhöhten Preis, also auf einen größeren Grundwert.`,
-      'Prozentrechnung darf man nur einmal anwenden.', 'Erhöhungen zählen stärker als Senkungen.', 'Der Endpreis ist gleich dem Ausgangspreis.'], 0, { p: 2, afb: 3, loesung: `Mit \\(1{,}${p < 10 ? '0' : ''}${p}\\) bzw. \\(${zt(1 - p / 100)}\\) multipliziert ergibt sich nicht 1.` })],
+      'Prozentrechnung darf man nur einmal anwenden.', 'Erhöhungen zählen stärker als Senkungen.', 'Der Endpreis ist gleich dem Ausgangspreis.'], 0, { p: 2, afb: 3, loesung: `\\(${zt(1 + p / 100)} \\cdot ${zt(1 - p / 100)} = ${zt(1 - (p * p) / 10000, 4)}\\), also nicht 1.` })],
   });
 }
 

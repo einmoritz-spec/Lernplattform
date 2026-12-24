@@ -1,7 +1,7 @@
 // Klassenarbeit lineare Funktionen: weitere Aufgabentypen
 import { zahl, auswahl, aufgabe, wahl, zufall, nz, mischen, reihen, wahrfalsch } from '../../gemeinsam.js';
 
-const geraden = (m, b) => `y = ${m === 1 ? '' : m === -1 ? '-' : m}x ${b < 0 ? '-' : '+'} ${Math.abs(b)}`;
+const geraden = (m, b) => `y = ${m === 1 ? '' : m === -1 ? '-' : m}x ${b < 0 ? '-' : '+'} ${Math.abs(b)}`.replace(' + 0', '');
 
 function wf() {
   const x1 = zufall(-3, 2), y1 = zufall(-3, 4), dx = wahl([1, 2, 3]), m = nz(-3, 3), falsch = Math.random() < 0.5;
@@ -19,14 +19,12 @@ function wf() {
 }
 
 function fehler() {
-  const x1 = zufall(-2, 2), y1 = zufall(-3, 3), dx = wahl([1, 2, 3]), m = nz(-3, 3), x2 = x1 + dx, y2 = y1 + m * dx, fz = wahl([1, 2]);
+  const x1 = zufall(-2, 2), y1 = zufall(-3, 3), dx = wahl([1, 2, 3]), fz = wahl([1, 2]), m = fz === 1 ? wahl([-3, -2, 2, 3]) : nz(-3, 3), x2 = x1 + dx, y2 = y1 + m * dx; // bei |m| = 1 fiele das Vertauschen nicht auf
   const k = (v) => (v < 0 ? `(${v})` : v);
   const l1 = fz === 1 ? `m = \\frac{${x2} - ${k(x1)}}{${y2} - ${k(y1)}}` : `m = \\frac{${y2} - ${k(y1)}}{${x2} - ${k(x1)}}`;
-  const ist = fz === 1 ? `${dx}/${m * dx}` : `${m * dx}/${dx}`;
   const l2 = fz === 1 ? `m = \\frac{${dx}}{${m * dx}}` : `m = \\frac{${m * dx}}{${dx}} = ${m + (dx > 1 ? 1 : 2)}`;
-  void ist;
   return aufgabe({
-    text: `Berechne die Steigung der Geraden durch \\(P(${x1} \\mid ${y1})\\) und \\(Q(${x2} \\mid ${y2})\\). Jans Rechnung enthält genau einen Fehler:`,
+    text: `Jan berechnet die Steigung der Geraden durch \\(P(${x1} \\mid ${y1})\\) und \\(Q(${x2} \\mid ${y2})\\). Seine Rechnung enthält genau einen Fehler:`,
     tex: [l1, l2],
     teile: [
       auswahl('In welcher Zeile steckt der Fehler?', ['In der ersten Zeile', 'In der zweiten Zeile'], fz - 1, { mischen: false, p: 1, afb: 2, loesung: fz === 1 ? 'Zähler und Nenner sind vertauscht.' : 'Der Quotient ist falsch berechnet.' }),

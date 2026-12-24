@@ -7,7 +7,7 @@ export const bausteine = bauePaket('dreiecke-und-vierecke', {
     { text: 'Jede Raute ist ein Parallelogramm.', wahr: true },
     { text: 'Jedes Rechteck ist eine Raute.', wahr: false, grund: 'Nur Rechtecke mit gleich langen Seiten sind Rauten.' },
     { text: 'Die Diagonalen eines Rechtecks sind gleich lang.', wahr: true },
-    { text: 'Ein Trapez hat immer zwei parallele Seiten.', wahr: true },
+    { text: 'Ein Trapez hat mindestens ein Paar paralleler Seiten.', wahr: true },
   ],
   fehlerSpez: () => { const g = zufall(4, 10), h = zufall(3, 8); const A = (g * h) / 2;
     return { text: `Ein Dreieck hat die Grundseite ${g} cm und die Höhe ${h} cm. Nina berechnet den Flächeninhalt.`, zeilen: [`A = ${g} \\cdot ${h}`, `A = ${g * h}\\text{ cm}^2`], fz: 0, erkl: 'Beim Dreieck fehlt der Faktor \\(\\frac{1}{2}\\).', frage2: 'Wie groß ist der Flächeninhalt richtig? (in cm²)', label: 'A =', nach: '\\text{ cm}^2', soll: A, tol: 0.011, loes2: `\\(A = \\frac{1}{2} \\cdot ${g} \\cdot ${h} = ${String(A).replace('.', '{,}')}\\text{ cm}^2\\)` }; },

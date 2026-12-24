@@ -4,7 +4,7 @@ const T = 'wahrscheinlichkeit';
 const fr = (z, n) => `\\frac{${z}}{${n}}`;
 
 function wf() {
-  const r = zufall(2, 6), g = zufall(2, 6), falsch = Math.random() < 0.5;
+  const r = zufall(2, 6), g = zufall(2, 6), falsch = Math.random() < 0.5 && r !== g;
   const pool = [
     { text: `In einer Urne liegen ${r} rote und ${g} grüne Kugeln. Die Wahrscheinlichkeit für „rot“ beträgt \\(${fr(falsch ? g : r, r + g)}\\).`, wahr: !falsch, grund: `Es ist \\(${fr(r, r + g)}\\).` },
     { text: 'Jede Wahrscheinlichkeit liegt zwischen 0 und 1.', wahr: true },

@@ -1,7 +1,7 @@
 // Trainer: Winkel am Kreis – Satz des Thales, Umfangs- und Mittelpunktswinkel, Sehnen-Tangenten-Winkel, Sehnenviereck
 
-import { wahl, zufall, mischen, artZweig } from '../gemeinsam.js';
-import { auf, plus, minus, strecke, rad, DUNKEL, GRAU } from '../kreis/skizze.js';
+import { wahl, zufall } from '../gemeinsam.js';
+import { auf, plus, strecke, rad, DUNKEL, GRAU } from '../kreis/skizze.js';
 import { kreisAufgabe, gradSchritt } from '../kreis/aufbau.js';
 
 export const titel = 'Winkel am Kreis';
@@ -117,21 +117,91 @@ function viereck() {
   });
 }
 
-const VORRAT = {
-  leicht: [() => thales('leicht'), () => umfang('leicht')],
-  mittel: [() => thales('mittel'), () => umfang('mittel'), viereck],
-  schwer: [kleinerBogen, tangente, viereck],
-};
-const neueAufgabeStufe = (stufe) => wahl(VORRAT[stufe] || VORRAT.mittel)();
-void mischen; void minus;
+// Thales mit zwei Punkten auf verschiedenen Seiten des Durchmessers
+function thalesZwei() {
+  const al = zufall(25, 60), ab = zufall(25, 60);
+  const A = auf(R, 180), B = auf(R, 0), C = auf(R, 2 * al);
+  const D2 = auf(R, 360 - 2 * (90 - ab)), bad = 90 - ab;
+  return kreisAufgabe({
+    text: '\\(AB\\) ist ein Durchmesser. \\(C\\) und \\(D\\) liegen auf dem Kreis, auf verschiedenen Seiten von \\(AB\\).', tex: [`\\alpha = \\angle BAC = ${g(al)}`, `\\beta = \\angle ABD = ${g(ab)}`],
+    punkte: [['A', A], ['B', B], ['C', C], ['D', D2]], linien: [strecke(A, B, GRAU, 1.6), strecke(A, C), strecke(C, B), strecke(B, D2), strecke(D2, A)],
+    winkelListe: [{ S: A, P: B, Q: C, sym: 'α', wert: al, abstand: 1.5 }, { S: B, P: A, Q: D2, sym: 'β', wert: ab, abstand: 1.3 }, { S: D2, P: A, Q: B, sym: 'δ', wert: 90, schritt: 'de', recht: true, zeigeWert: true, abstand: 0.95 }],
+    schritte: [
+      gradSchritt({ id: 'de', titel: 'Winkel bei D', frage: 'Wie groß ist \\(\\delta = \\angle ADB\\)?', label: '\\delta =', soll: 90, tipps: ['\\(AB\\) ist ein Durchmesser und \\(D\\) liegt auf dem Kreis.'], loesung: '\\(\\delta = 90^\\circ\\) (Satz des Thales)' }),
+      gradSchritt({ id: 'bad', titel: 'Winkel BAD', frage: 'Wie groß ist \\(\\angle BAD\\)?', label: '\\angle BAD =', soll: bad, tipps: ['Winkelsumme im Dreieck \\(ABD\\).'], loesung: `\\(\\angle BAD = 90^\\circ - ${g(ab)} = ${g(bad)}\\)` }),
+      gradSchritt({ id: 'ges', titel: 'Ganzer Winkel bei A', frage: 'Wie groß ist der Winkel \\(\\angle DAC\\) im Viereck \\(ADBC\\)?', label: '\\angle DAC =', soll: al + bad, tipps: ['Der Durchmesser teilt den Winkel in zwei Teile.'], loesung: `\\(\\angle DAC = ${g(al)} + ${g(bad)} = ${g(al + bad)}\\)` }),
+    ],
+  });
+}
 
-// Aufgabenarten: jede Art entspricht einem Aufgabentyp (bisher über die Stufe gewählt)
+// Sehnenviereck rückwärts: gegenüberliegende Winkel unterscheiden sich um d
+function viereckDifferenz() {
+  let k;
+  do { k = [zufall(26, 62), zufall(26, 62), zufall(26, 62)]; k.push(180 - k[0] - k[1] - k[2]); } while (k[3] < 26 || k[3] > 70 || Math.abs(k[1] + k[2] - 90) < 6);
+  const b = k.map((x) => 2 * x), st = zufall(190, 230);
+  const [A, B, C, D] = [st, st + b[0], st + b[0] + b[1], st + b[0] + b[1] + b[2]].map((w) => auf(R, w));
+  const al = k[1] + k[2], ga = 180 - al, gr = Math.max(al, ga), kl = Math.min(al, ga), d = gr - kl, [x, y] = al > ga ? ['α', 'γ'] : ['γ', 'α'], tex = { α: '\\alpha', γ: '\\gamma' };
+  return kreisAufgabe({
+    text: `Das Viereck \\(ABCD\\) ist ein Sehnenviereck. \\(${tex[x]}\\) ist um \\(${g(d)}\\) größer als \\(${tex[y]}\\).`, tex: `${tex[x]} - ${tex[y]} = ${g(d)}`,
+    punkte: [['A', A], ['B', B], ['C', C], ['D', D]], linien: [strecke(A, B), strecke(B, C), strecke(C, D), strecke(D, A)],
+    winkelListe: [{ S: A, P: D, Q: B, sym: 'α', wert: al, schritt: al > ga ? 'gr' : 'kl' }, { S: C, P: B, Q: D, sym: 'γ', wert: ga, schritt: al > ga ? 'kl' : 'gr' }],
+    schritte: [
+      gradSchritt({ id: 'kl', titel: `Kleinerer Winkel ${y}`, frage: `Wie groß ist \\(${tex[y]}\\)?`, label: `${tex[y]} =`, soll: kl, tipps: ['Gegenüberliegende Winkel ergeben zusammen \\(180^\\circ\\).', `\\(${tex[y]} + (${tex[y]} + ${g(d)}) = 180^\\circ\\)`], loesung: `\\(${tex[y]} = \\frac{180^\\circ - ${g(d)}}{2} = ${g(kl)}\\)` }),
+      gradSchritt({ id: 'gr', titel: `Größerer Winkel ${x}`, frage: `Wie groß ist \\(${tex[x]}\\)?`, label: `${tex[x]} =`, soll: gr, tipps: ['Addiere den Unterschied oder ergänze zu \\(180^\\circ\\).'], loesung: `\\(${tex[x]} = 180^\\circ - ${g(kl)} = ${g(gr)}\\)` }),
+    ],
+  });
+}
+
+// Sehnen-Tangenten-Winkel: rückwärts (leicht) und mit Dreieckswinkel (schwer)
+function tangentenBild(ga, be) {
+  // Umfangswinkel bei C = ga, bei A = 180 − ga − be
+  const al = 180 - ga - be, B = auf(R, 270 + ga), A = auf(R, 270 - ga), C = auf(R, 270 + ga + 2 * al);
+  const t = [-Math.sin(rad(270 + ga)), Math.cos(rad(270 + ga))];
+  const strahl = t[0] * (A[0] - B[0]) + t[1] * (A[1] - B[1]) > 0 ? t : [-t[0], -t[1]];
+  return { A, B, C, al, T: plus(B, strahl, 2.6), T2: plus(B, strahl, -2.6), strahl };
+}
+function tangenteLeicht() {
+  const ga = zufall(30, 75), { A, B, C, T, T2, strahl } = tangentenBild(ga, zufall(40, 70));
+  return kreisAufgabe({
+    text: 'Die Gerade \\(t\\) berührt den Kreis in \\(B\\). \\(C\\) liegt auf dem Kreis.', tex: `\\gamma = \\angle ACB = ${g(ga)}`,
+    punkte: [['A', A], ['B', B], ['C', C], ['M', M, [0, 0.45]]], linien: [strecke(T2, T, '#7c3aed', 2.2), strecke(A, B), strecke(C, A), strecke(C, B), strecke(M, A, GRAU, 1.6), strecke(M, B, GRAU, 1.6)],
+    winkelListe: [{ S: C, P: A, Q: B, sym: 'γ', wert: ga, abstand: 1.3 }, { S: B, P: A, Q: T, sym: 'τ', wert: ga, schritt: 'ta', abstand: 1 }, { S: M, P: A, Q: B, sym: 'μ', wert: 2 * ga, schritt: 'mu', abstand: 0.85 }],
+    extra: () => ({ texte: [{ x: T[0] + 0.3 * strahl[0], y: T[1] + 0.3 * strahl[1] + 0.35, text: 't', farbe: '#7c3aed', size: 14 }] }),
+    schritte: [
+      gradSchritt({ id: 'ta', titel: 'Sehnen-Tangenten-Winkel', frage: 'Wie groß ist der Winkel \\(\\tau\\) zwischen Sehne \\(AB\\) und Tangente?', label: '\\tau =', soll: ga, tipps: ['Der Sehnen-Tangenten-Winkel ist so groß wie der Umfangswinkel über derselben Sehne.'], loesung: `\\(\\tau = \\gamma = ${g(ga)}\\)` }),
+      gradSchritt({ id: 'mu', titel: 'Mittelpunktswinkel', frage: 'Wie groß ist \\(\\mu = \\angle AMB\\)?', label: '\\mu =', soll: 2 * ga, tipps: ['Mittelpunktswinkel = doppelter Umfangswinkel.'], loesung: `\\(\\mu = 2 \\cdot ${g(ga)} = ${g(2 * ga)}\\)` }),
+    ],
+  });
+}
+function tangenteSchwer() {
+  let ga, be;
+  do { ga = zufall(35, 70); be = zufall(40, 80); } while (180 - ga - be < 40);
+  const { A, B, C, al, T, T2, strahl } = tangentenBild(ga, be);
+  return kreisAufgabe({
+    text: 'Die Gerade \\(t\\) berührt den Kreis in \\(B\\). \\(A\\) und \\(C\\) liegen auf dem Kreis.', tex: [`\\tau = ${g(ga)}`, `\\beta = \\angle ABC = ${g(be)}`],
+    punkte: [['A', A], ['B', B], ['C', C]], linien: [strecke(T2, T, '#7c3aed', 2.2), strecke(A, B), strecke(C, A), strecke(C, B)],
+    winkelListe: [{ S: B, P: A, Q: T, sym: 'τ', wert: ga, abstand: 1.1 }, { S: B, P: A, Q: C, sym: 'β', wert: be, abstand: 1.1 }, { S: C, P: A, Q: B, sym: 'γ', wert: ga, schritt: 'ga', abstand: 1.3 }, { S: A, P: B, Q: C, sym: 'α', wert: al, schritt: 'al', abstand: 1.2 }, { S: B, P: C, Q: T2, sym: 'ω', wert: al, schritt: 'om', abstand: 1.3 }],
+    extra: () => ({ texte: [{ x: T[0] + 0.3 * strahl[0], y: T[1] + 0.3 * strahl[1] + 0.35, text: 't', farbe: '#7c3aed', size: 14 }] }),
+    schritte: [
+      gradSchritt({ id: 'ga', titel: 'Winkel bei C', frage: 'Wie groß ist \\(\\gamma = \\angle ACB\\)?', label: '\\gamma =', soll: ga, tipps: ['Sehnen-Tangenten-Winkel und Umfangswinkel über \\(AB\\) sind gleich groß.'], loesung: `\\(\\gamma = \\tau = ${g(ga)}\\)` }),
+      gradSchritt({ id: 'al', titel: 'Winkel bei A', frage: 'Wie groß ist \\(\\alpha = \\angle BAC\\)?', label: '\\alpha =', soll: al, tipps: ['Winkelsumme im Dreieck \\(ABC\\).'], loesung: `\\(\\alpha = 180^\\circ - ${g(be)} - ${g(ga)} = ${g(al)}\\)` }),
+      gradSchritt({ id: 'om', titel: 'Zweiter Tangentenwinkel', frage: 'Wie groß ist der Winkel \\(\\omega\\) zwischen der Sehne \\(BC\\) und der Tangente?', label: '\\omega =', soll: al, tipps: ['Gleicher Satz für die Sehne \\(BC\\).', 'Oder: Die drei Winkel bei \\(B\\) bilden einen gestreckten Winkel.'], loesung: `\\(\\omega = \\alpha = ${g(al)}\\)` }),
+    ],
+  });
+}
+
+// Aufgabenarten: jede Art hat eigene Aufgaben in drei Stufen
+const BAU = {
+  thales: { leicht: [() => thales('leicht')], mittel: [() => thales('mittel')], schwer: [thalesZwei] },
+  sehnen: { leicht: [() => umfang('leicht'), viereck], mittel: [() => umfang('mittel'), kleinerBogen], schwer: [viereckDifferenz] },
+  tangente: { leicht: [tangenteLeicht], mittel: [tangente], schwer: [tangenteSchwer] },
+};
 export const arten = [
-  { id: 'thales', titel: 'Thales und Umfangswinkel' },
-  { id: 'sehnen', titel: 'Sehnenviereck, Mittelpunktswinkel' },
-  { id: 'tangente', titel: 'Umfangswinkel und Tangente' },
+  { id: 'thales', titel: 'Satz des Thales' },
+  { id: 'sehnen', titel: 'Umfangswinkel und Sehnenviereck' },
+  { id: 'tangente', titel: 'Sehnen-Tangenten-Winkel' },
 ];
 export function neueAufgabe(stufe, art) {
-  ({ stufe } = artZweig(art, { thales: 'leicht', sehnen: 'mittel', tangente: 'schwer' }, stufe));
-  return neueAufgabeStufe(stufe);
+  if (!BAU[art]) art = wahl(Object.keys(BAU));
+  return wahl(BAU[art][stufe] || BAU[art].mittel)();
 }

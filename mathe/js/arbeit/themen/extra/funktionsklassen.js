@@ -10,7 +10,7 @@ export const bausteine = bauePaket('funktionsklassen', {
     { text: 'Die Umkehrfunktion von \\(f(x) = 2^x\\) ist \\(\\log_2 x\\).', wahr: true },
   ],
   fehlerSpez: () => { const b = wahl([2, 3]); const x = wahl([3, 4]);
-    return { text: `Ben berechnet für \\(f(x) = ${b}^x\\) den Funktionswert an der Stelle \\(x = ${x}\\).`, zeilen: [`f(${x}) = ${b} \\cdot ${x}`, `f(${x}) = ${b * x}`], fz: 0, erkl: `Hier wird \\(${b}\\) genau \\(${x}\\)-mal mit sich selbst multipliziert, nicht mit ${x}.`, frage2: `Wie groß ist \\(f(${x})\\) richtig?`, label: `f(${x}) =`, soll: b ** x, loes2: `\\(${b}^{${x}} = ${b ** x}\\)` }; },
+    return { text: `Ben berechnet für \\(f(x) = ${b}^x\\) den Funktionswert an der Stelle \\(x = ${x}\\).`, zeilen: [`f(${x}) = ${b} \\cdot ${x}`, `f(${x}) = ${b * x}`], fz: 0, erkl: `\\(${b}^{${x}}\\) heißt: Die ${b} steht ${x}-mal als Faktor da. Das ist nicht \\(${b} \\cdot ${x}\\).`, frage2: `Wie groß ist \\(f(${x})\\) richtig?`, label: `f(${x}) =`, soll: b ** x, loes2: `\\(${b}^{${x}} = ${b ** x}\\)` }; },
   begr: () => ({ text: 'Eine Exponentialfunktion \\(f(x) = a^x\\) mit \\(a > 1\\) wird betrachtet.', frage: 'Warum nimmt sie nie negative Werte an?', optionen: ['Eine positive Zahl hoch einer beliebigen Zahl ist immer positiv.', 'Weil der Graph steigt.', 'Weil \\(x\\) positiv sein muss.', 'Sie nimmt negative Werte an.'], loesung: '\\(a^x > 0\\) für alle \\(x\\).' }),
   zuord: () => ({ text: 'Ordne jeden Funktionstyp seiner Gleichung zu.', optionen: ['\\(f(x) = x^2\\)', '\\(f(x) = 2^x\\)', '\\(f(x) = \\sin x\\)'], paare: [['Parabel', 0], ['Exponentialfunktion', 1], ['Sinusfunktion', 2]], afb: 1 }),
 });
