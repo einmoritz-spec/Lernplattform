@@ -48,7 +48,7 @@ Hochbeete sind die **größten Elemente (XL)** für das Gärtnern ohne Garten un
 - Hochbeete lassen sich gut mit Schülern bauen. [[mat 2.4]]
 
 ### Beete für Kinder im Rollstuhl [[fuchs22 12]]
-Barrierefrei ist etwas, wenn es für Menschen mit Behinderungen ohne besondere Erschwernis und grundsätzlich ohne fremde Hilfe auffindbar, zugänglich und nutzbar ist. [[bgg4]]
+Barrierefrei ist etwas, wenn es für Menschen mit Behinderungen ohne besondere Erschwernis und grundsätzlich ohne fremde Hilfe auffindbar, zugänglich und nutzbar ist. [[bgg4 1]]
 
 An einem gewöhnlichen Hochbeet sitzt man im Rollstuhl nur seitlich. Bequemer sind Beete, unter die man mit den Knien fahren kann:
 | Beet | Vorteil | Was wächst gut |

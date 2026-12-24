@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Was ein Feuer braucht, wie man es löscht und wie man sich im Brandfall verhält.
 lehrplan: lsa-s34-energie, he-s-natur, th26-s-8, th26-s-6, th15-s-10, th15-s-12, pr-nawi-tb2, pr-nawi-tb1
 bild: sachunterricht/feuer.svg
-buch: lfr 16–19, 39–45, 63–67, 78–86, 142–149, 162–165 | imbwfw 1 | bfchron 1 | dguv205 10, 11, 41, 14 | gans03 46 | beck12 1
+buch: lfr 16–19, 39–45, 63–67, 78–86, 142–149, 162–165 | imbwfw 1 | bfchron 1 | dguv205 10, 11, 41, 14 | gans03 46 | beck12 1 | suvabrenn 1
 schlagworte: Feuer, Verbrennung, Verbrennungsdreieck, brennbares Material, Sauerstoff, Zündtemperatur, Mengenverhältnis, löschen, Ersticken, Kühlen, Fettexplosion, Brandrauch, Kohlenmonoxid, Rauchwarnmelder, Fluchtweg, Sammelstelle, Rettungszeichen, Notruf, 112, fünf W, Sirene, Feuerwehr, Retten, Löschen, Bergen, Schützen, Brandschutzerziehung
 ---
 ## Sachinfo
@@ -42,9 +42,9 @@ Die kontrollierte Nutzung des Feuers war entscheidend für die Entwicklung des M
 ### Was brennt?
 Wie leicht etwas brennt, hängt vom Stoff und von seiner Form ab: Ein **dicker Holzklotz** lässt sich mit einem Streichholz nicht anzünden, **Holzspäne** oder ein dünner Holzstab schon, ein **Kieselstein** gar nicht. Der dicke Holzklotz brennt erst, wenn genügend Wärme zur Verfügung gestellt wird (Lehrerversuch mit dem Bunsenbrenner). [[lfr 41–42]]
 
-Bei **brennbaren Flüssigkeiten** brennen nur die **Dämpfe**: Kaltes Dieselöl brennt nicht, man muss es erwärmen, damit es brennt; kaltes Benzin brennt dagegen schon. Wasser brennt weder kalt noch erwärmt. [[lfr 58–59]]
+Bei **brennbaren Flüssigkeiten** brennen nur die **Dämpfe**: Kaltes Dieselöl brennt nicht, man muss es erwärmen, damit es brennt. [[lfr 59]] Aus Benzin entstehen schon unbemerkt Dämpfe. Sie sind schwerer als Luft, unsichtbar und breiten sich am Boden aus; eine Zündquelle in der Nähe kann sie entzünden. [[suvabrenn 1]]
 
-Ordnung nach Brennbarkeit im Arbeitsblatt: **brennt nicht** – Backstein, Eimer, Schere; **brennt gut** – Holz, Becher, T-Shirt, Kohle, Wolle, Nudeln; **brennt sehr gut** – Zeitung, Stroh, Benzin, Holzspäne. Fehlt eine der drei Voraussetzungen, „erlischt das Feuer oder kann gar nicht entstehen“. [[lfr 57–58]]
+Ordnung nach Brennbarkeit im Arbeitsblatt: **brennt nicht** – Backstein, Eimer, Schere; **brennt gut** – Holz, Becher, T-Shirt, Kohle, Nudeln; **brennt sehr gut** – Zeitung, Stroh, Benzin, Holzspäne. Fehlt eine der drei Voraussetzungen, „erlischt das Feuer oder kann gar nicht entstehen“. [[lfr 57–58]]
 
 ### Löschen
 Nimmt man eine der drei Grundvoraussetzungen einer Verbrennung weg, geht das Feuer aus: [[lfr 44]]
@@ -229,7 +229,7 @@ Ein dickes Holzstück, Holzspäne oder einen dünnen Holzstab und einen Kieselst
 - die Oxidation: Reaktion eines Stoffes mit Sauerstoff; bei der Verbrennung wird dabei Wärme frei [[dguv205 10]]
 - der Flammpunkt: niedrigste Temperatur, bei der eine Flüssigkeit genug Dampf bildet, um entzündet zu werden [[dguv205 11]]
 - die stoffliche Umwandlung: Erscheinungsform des Feuers: Asche, Brandflecken, Rauch und giftige Gase [[lfr 17]]
-- die brennbare Flüssigkeit: bei ihr brennen nur die Dämpfe; kaltes Benzin brennt, kaltes Dieselöl erst erwärmt [[lfr 58–59]]
+- die brennbare Flüssigkeit: bei ihr brennen nur die Dämpfe; Dieselöl muss man dafür erst erwärmen [[lfr 59]]
 ### Löschen
 - löschen: eine der drei Grundvoraussetzungen wegnehmen, dann geht das Feuer aus [[lfr 44]]
 - das Ersticken: Löschen durch Wegnehmen der Luft, z. B. Glas über die Kerze oder Deckel auf den Topf [[lfr 44–45, 50–51]]
