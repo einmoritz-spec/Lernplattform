@@ -128,7 +128,7 @@
       const a = e.target.closest("[data-a]")?.dataset.a; if (!a) return;
       if (a === "zu") zurueck(st);
       else if (a === "plus" || a === "minus") zoome(st, a === "plus" ? 1.2 : 1 / 1.2);
-      else if (a === "extern") window.open(url + "#page=" + (aktuelleSeite(st) || seiten[0]), "_blank", "noopener");
+      else if (a === "extern") window.open((o.original || url) + "#page=" + (aktuelleSeite(st) || seiten[0]), "_blank", "noopener");
       else if (a === "druck") drucken(url);
       else if (a === "suche") sucheAuf(st);
       else if (a === "vor" || a === "nach") trefferWeiter(st, a === "nach" ? 1 : -1);
@@ -142,6 +142,7 @@
     markierLeiste(st);
     // Markierung bleibt, bis man in die PDF klickt
     fl.addEventListener("pointerdown", () => { if (!st.markiert) return; st.markiert = false; fl.querySelectorAll(".pdl-mark.auto").forEach(m => { m.classList.add("weg"); setTimeout(() => m.remove(), 450); }); });
+    for (const art of ["wheel", "touchmove", "pointerdown"]) fl.addEventListener(art, () => { st.bewegt = true; }, { passive: true });   // wer schon blättert, wird nicht mehr zur Stelle geholt
     fl.addEventListener("wheel", e => { if (e.ctrlKey) { e.preventDefault(); zoome(st, e.deltaY < 0 ? 1.1 : 1 / 1.1, e); } }, { passive: false });
     zweiFinger(st);
     st.taste = e => {
@@ -172,11 +173,14 @@
       st.doc = await p;
     } catch (err) {
       if (offen !== st) return;
+      if (o.original) {   // durchgereichtes Online-PDF nicht erreichbar: Link aufs Original (ein Fenster von selbst würde der Browser blockieren)
+        fl.innerHTML = `<div class="pdl-fehlt"><p>Das PDF lässt sich hier gerade nicht laden.</p><a class="knopf" target="_blank" rel="noopener" href="${esc(o.original)}${o.suchen ? "" : "#page=" + seiten[0]}">Im Browser öffnen</a></div>`; return;
+      }
       // geht nicht (z. B. alter Browser): wie früher im Browser öffnen
       schliessen(); window.open(url + "#page=" + seiten[0], "_blank"); return;
     }
     if (offen !== st) return;
-    await aufbauen(st, Math.min(seiten[0], st.doc.numPages));
+    await aufbauen(st, o.suchen && seiten[0] > st.doc.numPages ? 1 : Math.min(seiten[0], st.doc.numPages));
     // Begleitmaterial der Zeitschriften (js/heftmaterial.js): Knöpfe neben „Material zum Download“
     if (o.material) window.HeftMaterial?.anbringen(st, o.material, s => oeffne({ ...o, seiten: [s], kontext: "" }));
     // ältere Markierungen auf der rechten Doppelseite hingen an der linken Seite: umhängen
@@ -185,6 +189,7 @@
     if (geaendert) markenSetzen(st.sch, alle);
     if (offen !== st) return;
     if (o.kontext) await markiere(st, seiten.filter(n => n <= st.doc.numPages), o.kontext);
+    if (o.kontext && o.suchen && !st.markiert && offen === st) { const n = await stelleSuchen(st, o.kontext); if (n && offen === st) { st.seitenEl[n - 1].scrollIntoView({ block: "start" }); await markiere(st, [n], o.kontext); } }
   }
 
   async function aufbauen(st, ziel) {
@@ -571,6 +576,17 @@
     st.fl.addEventListener("pointerup", weg); st.fl.addEventListener("pointercancel", weg);
   }
 
+  /* Seite mit der besten Übereinstimmung im ganzen Dokument (höchstens 150 Seiten), 0 = nichts Passendes */
+  async function stelleSuchen(st, kontext) {
+    let beste = 0, punkte = 0;
+    for (let n = 1; n <= Math.min(st.doc.numPages, 150); n++) {
+      if (offen !== st || st.bewegt) return 0;
+      let text; try { text = await textVon(st, n); } catch { continue; }
+      const b = bewerte(zeilenAus(text, (await st.doc.getPage(n)).getViewport({ scale: 1 }).height), kontext);
+      if (b && b.punkte > punkte) { punkte = b.punkte; beste = n; }
+    }
+    return beste;
+  }
   async function markiere(st, seiten, kontext) {
     const funde = [];
     for (const n of [...new Set(seiten)].slice(0, 6)) {

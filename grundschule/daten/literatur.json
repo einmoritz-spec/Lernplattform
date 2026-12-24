@@ -151,7 +151,8 @@
     "apa": {
       "org": "Bundesministerium für Ernährung und Landwirtschaft",
       "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Waldfibel-LeichteSprache.pdf?__blob=publicationFile"
-    }
+    },
+    "leser": true
   },
   {
     "id": "wb",
@@ -189,7 +190,8 @@
     "apa": {
       "org": "Bundesministerium für Ernährung und Landwirtschaft",
       "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/UnsereWaldbaeumePoster.pdf?__blob=publicationFile"
-    }
+    },
+    "leser": true
   },
   {
     "id": "tiw",
@@ -228,7 +230,8 @@
       "org": "Bundesministerium für Ernährung und Landwirtschaft",
       "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/WaldKlammerkarten.pdf?__blob=publicationFile",
       "ohneJahr": true
-    }
+    },
+    "leser": true
   },
   {
     "id": "wdo",
@@ -248,7 +251,8 @@
       "org": "Bundesministerium für Ernährung und Landwirtschaft",
       "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/WaldDominospiel.pdf?__blob=publicationFile",
       "ohneJahr": true
-    }
+    },
+    "leser": true
   },
   {
     "id": "whb",
@@ -267,7 +271,8 @@
     "apa": {
       "org": "Bundesministerium für Ernährung und Landwirtschaft",
       "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/WaldHerbarium.pdf?__blob=publicationFile"
-    }
+    },
+    "leser": true
   },
   {
     "id": "gwf",
@@ -429,7 +434,8 @@
       "org": "Bundesministerium für Ernährung und Landwirtschaft",
       "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Arbeitsheft-Haustiere.pdf?__blob=publicationFile",
       "ohneJahr": true
-    }
+    },
+    "leser": true
   },
   {
     "id": "htp",
@@ -486,7 +492,8 @@
     "apa": {
       "org": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
       "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/zgfdT_Arbeitsblattheft_3-6.pdf?__blob=publicationFile"
-    }
+    },
+    "leser": true
   },
   {
     "id": "zgtas",
@@ -1017,7 +1024,8 @@
       "org": "Landesfeuerwehrverband Bayern",
       "zusatz": "Ausgabe 04/26",
       "url": "https://www.lfv-bayern.de/media/filer_public/04/70/04704151-06e7-42fe-8dca-6983a2219c21/alles-ueber-feuer-und-rauch-edition-bayern-2026-04-7.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "hgr",
@@ -1042,7 +1050,8 @@
       ],
       "verlag": "Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen",
       "url": "https://www.ew.uni-hamburg.de/ueber-die-fakultaet/personen/huettis-graff/files//hinweise-und-materialien-fuer-einen-systematischen-rechtschreibunterricht-in-der-primarstufe-in-nrw-handreichung.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "bgbm",
@@ -1066,7 +1075,8 @@
       ],
       "verlag": "Botanischer Garten und Botanisches Museum Berlin",
       "url": "https://www.bgbm.org/sites/default/files/00_paedagogischehandreichung_fruehblueher.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "hdw",
@@ -1104,7 +1114,8 @@
     "apa": {
       "org": "Pädagogisches Landesinstitut Rheinland-Pfalz",
       "url": "https://bildung.rlp.de/fileadmin/user_upload/grundschule.bildung.rlp.de/Aktuelle_Nachrichten/Leseband_Grundschule_20240626.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "mkr",
@@ -1122,7 +1133,8 @@
     "apa": {
       "org": "Ministerium für Bildung, Jugend und Sport des Landes Brandenburg",
       "url": "https://mbjs.Brandenburg.de/sixcms/media.php/140/kinderrechte_unterrichtsanregungen.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "sks",
@@ -1268,7 +1280,8 @@
       "verlag": "Projekt PIKAS",
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/Dokumente/buch/handreichung-arithmetische-basiskompetenzen.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkazz",
@@ -1289,7 +1302,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/pikaskompakt/unterricht_guteaufgaben_pikaskompakt_anfangsunterricht_zahlzerlegung.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkazzh",
@@ -1310,7 +1324,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenzerlegen_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkazzs",
@@ -1330,7 +1345,8 @@
       "org": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenzerlegen_sob.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkaib10",
@@ -1351,7 +1367,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/lernen-auf-distanz/lad-blitzblickkartei-immer10.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkazlh",
@@ -1372,7 +1389,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zaehlen_hr_muendlich.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkazdh",
@@ -1414,7 +1432,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenvergleichen_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkazoh",
@@ -1435,7 +1454,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenordnen_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkazsh",
@@ -1456,7 +1476,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenschnellsehen_hr_muendlich.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkazwf",
@@ -1476,7 +1497,8 @@
       "org": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/lernen-auf-distanz/lad-zwanzigerfeld-zum-ausschneiden.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pka11b",
@@ -1497,7 +1519,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/1plus1_richtig_ueben/Basisinfos/H3_UM_Basisinfo_1plus1_Karten.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pka11u",
@@ -1518,7 +1541,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/1plus1_richtig_ueben/Basisinfos/H3_UM_Uebersicht_1plus1_Karten_Tabelle.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pka11v",
@@ -1539,7 +1563,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/1plus1_richtig_ueben/Kartensatz_1/H3_UM_1plus1_Karten_1_Verdopplung_10_rot.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pka11t",
@@ -1563,7 +1588,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/IM/Informationstexte/h3_aufgabenbeziehungen_einspluseinstafel_200411.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkagah",
@@ -1584,7 +1610,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_geschickteaddition_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkagas",
@@ -1605,7 +1632,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_geschickteaddition_sob.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkaakh",
@@ -1626,7 +1654,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_additionimkopf_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkaavh",
@@ -1647,7 +1676,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr10_20_additionverstehen_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkasvh",
@@ -1668,7 +1698,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr1020_subtraktionverstehen_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkagsh",
@@ -1689,7 +1720,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_geschicktesubtraktion_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkaskh",
@@ -1710,7 +1742,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_subtraktionimkopf_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pka100o",
@@ -1731,7 +1764,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_orientierungimzahlraum_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pka100s",
@@ -1752,7 +1786,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_orientierungimzahlraum_sob.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkahah",
@@ -1773,7 +1808,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_halbschriftlicheaddition_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkahap",
@@ -1794,7 +1830,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/halbschriftliche_addition/unterricht_zo_zr100_halbschriftlicheaddition_unterrichtsplanung.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkahaa",
@@ -1815,7 +1852,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/halbschriftliche_addition/unterricht_zo_zr100_halbschriftlicheaddition_arbeitsblatt_rechenstrategieentwickeln.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkahas",
@@ -1836,7 +1874,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/halbschriftliche_addition/unterricht_zo_zr100_halbschriftlicheaddition_sprachspeichergesamt.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkahsh",
@@ -1857,7 +1896,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_halbschriftliche_subtraktion_handreichung.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkahsp",
@@ -1878,7 +1918,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/halbschriftliche_subtraktion/unterricht_zo_zr100_halbschriftlichesubtraktion_unterrichtsplanung.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkahss",
@@ -1899,7 +1940,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_halbschriftlichesubtraktion_sob.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pka1x1",
@@ -1919,7 +1961,8 @@
       "org": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/1x1_richtig_ueben/Basisinfos/basisinfos_1x1_ueben.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pka1x1k",
@@ -1940,7 +1983,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/multiplikation_ueben/1x1_karten_kernaufgaben.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkamdt",
@@ -1961,7 +2005,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/multiplikation_verstehen/unterricht_zo_zr100_multiplikationverstehen_malaufgabedestages_unterrichtsplanung.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkamda",
@@ -1982,7 +2027,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/multiplikation_verstehen/unterricht_zo_zr100_multiplikationverstehen_malaufgabedestages_arbeitsblatt.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkamkh",
@@ -2003,7 +2049,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_multiplikationimkopf_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkagmh",
@@ -2024,7 +2071,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_geschicktemultiplikation_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkagms",
@@ -2045,7 +2093,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_geschicktemultiplikation_sob.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pka1d1",
@@ -2065,7 +2114,8 @@
       "org": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/basisinfo_1_1_neu.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pka1d1k",
@@ -2086,7 +2136,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/Division%20Kartensatz%20Kernaufgaben.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkagdh",
@@ -2107,7 +2158,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_geschicktedivision_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkagds",
@@ -2128,7 +2180,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_geschicktedivision_sob_231112.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkadkh",
@@ -2149,7 +2202,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/zr100_divisionimkopf_hr_220831.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkaw20zl",
@@ -2573,7 +2627,8 @@
       "verlag": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/selbststudium_neu/haus3_rechenschwierigkeiten/handreichung_schriftliches_rechnen_dzlm.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbsasm",
@@ -2601,7 +2656,8 @@
       "verlag": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/selbststudium_neu/haus3_rechenschwierigkeiten/dzlm_brief_mathehelfende_schriftliche_add_und_sub.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbsmdm",
@@ -2629,7 +2685,8 @@
       "verlag": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/selbststudium_neu/haus3_rechenschwierigkeiten/dzlm_brief_mathehelfende_schriftliche_mult_und_div.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbhr",
@@ -2657,7 +2714,8 @@
       "verlag": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/selbststudium_neu/haus3_rechenschwierigkeiten/handreichung_halbschriftliches_rechnen_dzlm.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbbi2",
@@ -2677,7 +2735,8 @@
       "org": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Planungen/Basisinfos_Planung_Teil2.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbpadd",
@@ -2697,7 +2756,8 @@
       "org": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Planungen/Planung_RechenwegeTeil2_Addition.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbpsub",
@@ -2717,7 +2777,8 @@
       "org": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Planungen/Planung_RechenwegeTeil2_Subtraktion.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbeentb",
@@ -2737,7 +2798,8 @@
       "org": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/IM/Elterninfos/elterninfo_entbuendeln.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbeauff",
@@ -2757,7 +2819,8 @@
       "org": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/IM/Elterninfos/elterninfo_auffuellen.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbabadd",
@@ -2778,7 +2841,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Medien_AB/Schuelermaterial_Teil2_Addition/Einf_schriftl_Add_ohne_Namen_ohne_Zwischenschritt.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbabentb",
@@ -2799,7 +2863,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Medien_AB/Schuelermaterial_Teil2_Subtraktion/Entbuendeln/Einf_schriftl_Sub_ohne_Namen_Wechseltrick.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbabauff",
@@ -2820,7 +2885,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Medien_AB/Schuelermaterial_Teil2_Subtraktion/Auffuellen/Einf_schriftl_Sub_ohne_Namen_Auffuellen.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbzks",
@@ -2840,7 +2906,8 @@
       "org": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_8_-_Guter_Unterricht/UM/Merkmale_schriftl_Add_Ziffernkarten/Sachinformation_Produktives_Ueben_mit_Ziffernkarten.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbzkp",
@@ -2860,7 +2927,8 @@
       "org": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_8_-_Guter_Unterricht/UM/Merkmale_schriftl_Add_Ziffernkarten/planung_addieren_ziffernkarten_neu_0.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbzk1000",
@@ -2881,7 +2949,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_8_-_Guter_Unterricht/UM/Merkmale_schriftl_Add_Ziffernkarten/2_Einheit/Sch_Einheit_2_1000_treffen/AB_1000_treffen.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbhsm",
@@ -2901,7 +2970,8 @@
       "org": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/IM/Informationstexte/Haus_5_IM_halb_zu_schr_Mult.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbmsk7a",
@@ -2927,7 +2997,8 @@
       "verlag": "Cornelsen",
       "zusatz": "Auszug, bereitgestellt auf pikas.dzlm.de",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/msk_primar/ziffernrechnen/mskgs_n7a_handreichung.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "pkbmsk7b",
@@ -2953,7 +3024,8 @@
       "verlag": "Cornelsen",
       "zusatz": "Auszug, bereitgestellt auf pikas.dzlm.de",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/msk_primar/ziffernrechnen/mskgs_n7b_handreichung.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "pkbmsk8a",
@@ -2979,7 +3051,8 @@
       "verlag": "Cornelsen",
       "zusatz": "Auszug, bereitgestellt auf pikas.dzlm.de",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/mskgs_n8a_handreichung.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "pkbhsadd",
@@ -3000,7 +3073,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse3/dif_zr_1000_halbschriftliche_addition_hr_220831.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbhssub",
@@ -3021,7 +3095,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse3/hr_zr1000_halbschriftliche_subtraktion_230712.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbhsmul",
@@ -3042,7 +3117,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/dif_zr1000000_halbschriftlichemultiplikation_hr.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbhsdiv",
@@ -3063,7 +3139,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/hr_zr1000000_halbschriftliche_division_220628.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbsobadd",
@@ -3084,7 +3161,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse3/sob_zr_1000_zahlenrechnen_halbschriftliche_addition_220318.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbsobsub",
@@ -3105,7 +3183,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse3/sob_zr1000_halbschriftliche_subtraktion_220412.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbsobmul",
@@ -3126,7 +3205,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/dif_zr1000000_halbschriftlichemultiplikation_sob.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbsobdiv",
@@ -3147,7 +3227,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/sob_zr_1000000_halbschriftliche_division.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbhsplanadd",
@@ -3168,7 +3249,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1000/halbschriftliche_addition_und_subtraktion/unterricht_zo_zr1000_halbschriftlicheaddition_unterrichtsplanung.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbhsplansub",
@@ -3189,7 +3271,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1000/halbschriftliche_addition_und_subtraktion/unterricht_zo_zr1000_halbschriftlichesubtraktion_unterrichtsplanung.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbzl1000",
@@ -3210,7 +3293,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1000/zahlen_darstellen/unterricht_zo_zr1000_zahlendarstellen_zahlunterderlupe_unterrichtsplanung.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbzl1000ab",
@@ -3231,7 +3315,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1000/zahlen_darstellen/unterricht_zo_zr1000_zahlendarstellen_zahlunterderlupe_arbeitsblatt.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbzlmio",
@@ -3252,7 +3337,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1mio/zahlen_darstellen/unterricht_zo_zr1mio_zahlendarstellen_zahlunterderlupe_unterrichtsplanung.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbzlmioab",
@@ -3273,7 +3359,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1mio/zahlen_darstellen/unterricht_zo_zr1mio_zahlendarstellen_zahlunterderlupe_arbeitsblatt.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbor1000",
@@ -3294,7 +3381,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/handreichung_zr_1000_orientierung_in_neuen_zahlenraumen_220809.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbsobor1000",
@@ -3315,7 +3403,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/sob_zr_1000_orientierung_in_neuen_zahlenraumen_20220809.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbormio",
@@ -3336,7 +3425,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/handreichung_zr_1000000_zahlvrstandnis_orientierung_in_neuen_zahlenraumen_220809.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbsobormio",
@@ -3357,7 +3447,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/sob_zr_1000000_zahlverstandnis_orientierung_in_neuen_zahlenraumen_240130.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbkzl",
@@ -3378,7 +3469,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/pikaskompakt/unterricht_guteaufgaben_pikaskompakt_zahlraumerweiterung_zahlenlegen.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbkzs",
@@ -3399,7 +3491,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/pikaskompakt/unterricht_guteaufgaben_pikaskompakt_zahlraumerweiterung_zahlenstrahl.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbzm",
@@ -3420,7 +3513,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/zahlenmauern/unterricht_guteaufgaben_zahlemauern_unterrichtsplanung.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbzmab",
@@ -3441,7 +3535,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/zahlenmauern/unterricht_guteaufgaben_zahlenmauern_arbeitsblaetter.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbep",
@@ -3462,7 +3557,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/entdeckerpaeckchen/unterricht_guteaufgaben_entdeckerpaeckchen_unterrichtsplanung.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbepab",
@@ -3483,7 +3579,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/entdeckerpaeckchen/unterricht_guteaufgaben_entdeckerpaeckchen_arbeitsblaetter.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbzket",
@@ -3504,7 +3601,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/zahlenketten/unterricht_guteaufgaben_zahlenketten_unterrichtsplanung.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbmw",
@@ -3524,7 +3622,8 @@
       "org": "PIKAS (DZLM)",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_6_-_Heterogene_Lerngruppen/UM/Folgen_mit_Farben_und_Formen/Infopapier_Reihe_FormenFolgen.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkbmwsm",
@@ -3545,7 +3644,8 @@
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_6_-_Heterogene_Lerngruppen/UM/Folgen_mit_Farben_und_Formen/Werkstatt_FormenFarbenFolgen_Schuelermaterial_neu.pdf",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwnb",
@@ -3566,7 +3666,8 @@
       "org": "PIKAS (DZLM)",
       "jahr": "2010"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwnu1",
@@ -3587,7 +3688,8 @@
       "org": "PIKAS (DZLM)",
       "jahr": "2010"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwnu2",
@@ -3608,7 +3710,8 @@
       "org": "PIKAS (DZLM)",
       "jahr": "2010"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwnu3",
@@ -3629,7 +3732,8 @@
       "org": "PIKAS (DZLM)",
       "jahr": "2010"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwnu4",
@@ -3650,7 +3754,8 @@
       "org": "PIKAS (DZLM)",
       "jahr": "2010"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwn11",
@@ -3671,7 +3776,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwnan",
@@ -3692,7 +3798,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwnmu",
@@ -3713,7 +3820,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwntk",
@@ -3734,7 +3842,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcinz",
@@ -3755,7 +3864,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcfsb",
@@ -3779,7 +3889,8 @@
       "verlag": "PIKAS (DZLM)",
       "jahr": "2012"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcfsu",
@@ -3803,7 +3914,8 @@
       "verlag": "PIKAS (DZLM)",
       "jahr": "2012"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcfa2",
@@ -3824,7 +3936,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcfa3",
@@ -3845,7 +3958,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcfa5",
@@ -3866,7 +3980,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcsy1",
@@ -3887,7 +4002,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcsy2",
@@ -3911,7 +4027,8 @@
       "verlag": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwg1",
@@ -3935,7 +4052,8 @@
       "verlag": "PIKAS (DZLM)",
       "jahr": "2013"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwg2",
@@ -3959,7 +4077,8 @@
       "verlag": "PIKAS (DZLM)",
       "jahr": "2013"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwg3",
@@ -3983,7 +4102,8 @@
       "verlag": "PIKAS (DZLM)",
       "jahr": "2013"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwg4",
@@ -4007,7 +4127,8 @@
       "verlag": "PIKAS (DZLM)",
       "jahr": "2013"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwgws",
@@ -4028,7 +4149,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwgbp",
@@ -4049,7 +4171,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcw15",
@@ -4070,7 +4193,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkckbau",
@@ -4091,7 +4215,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkckbes",
@@ -4112,7 +4237,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcksei",
@@ -4133,7 +4259,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcgag",
@@ -4154,7 +4281,8 @@
       "org": "PIKAS (DZLM)",
       "jahr": "2017"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcgab",
@@ -4175,7 +4303,8 @@
       "org": "PIKAS (DZLM)",
       "jahr": "2017"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcsom",
@@ -4196,7 +4325,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcso6",
@@ -4217,7 +4347,8 @@
       "org": "PIKAS (DZLM)",
       "jahr": "2010"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcpeb",
@@ -4241,7 +4372,8 @@
       "verlag": "PIKAS (DZLM)",
       "jahr": "2013"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcpab",
@@ -4262,7 +4394,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcmus",
@@ -4283,7 +4416,8 @@
       "org": "PIKAS (DZLM)",
       "jahr": "2010"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkcwrf",
@@ -5093,7 +5227,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdbearb",
@@ -5114,7 +5249,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdkdssach",
@@ -5134,7 +5270,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/UM/Kann_das_stimmen/Basisinfos/H7_Kds_Sachinfos.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdkdsbasis",
@@ -5154,7 +5291,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/UM/Kann_das_stimmen/Basisinfos/H7_Kds_Basisinfos.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdkdszeit",
@@ -5179,7 +5317,8 @@
       "verlag": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdkdsup1",
@@ -5199,7 +5338,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/UM/Kann_das_stimmen/Lehrer-Material/Einheit1/H7_Kds_LM_Unterrichtsplanung1.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdkdsup2",
@@ -5219,7 +5359,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/UM/Kann_das_stimmen/Lehrer-Material/Einheit2/H7_Kds_LM_Unterrichtsplanung2.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdkdsup3",
@@ -5239,7 +5380,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/UM/Kann_das_stimmen/Lehrer-Material/Einheit3/H7_Kds_LM_Unterrichtsplanung3.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdkdsvol",
@@ -5260,7 +5402,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdkdstipp",
@@ -5281,7 +5424,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdkdsexp",
@@ -5302,7 +5446,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdkdsstart",
@@ -5323,7 +5468,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdkdsdusche",
@@ -5344,7 +5490,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdrechg",
@@ -5369,7 +5516,8 @@
       "verlag": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdfrisach",
@@ -5389,7 +5537,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/UM/Preisangebote_Beim_Friseur/Basisinfos/H7_UM_Lehrer_Friseur_Sachinfo.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdfrikomp",
@@ -5409,7 +5558,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/UM/Preisangebote_Beim_Friseur/Basisinfos/H7_UM_Lehrer_Friseur_Kompetenzen.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdfrivergl",
@@ -5430,7 +5580,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdfrihinw",
@@ -5450,7 +5601,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/UM/Preisangebote_Beim_Friseur/Lehrer-Material/H7_UM_Lehrer_Friseur_Hinweise_Unterrichtsdurchfuehrung.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdfriang",
@@ -5471,7 +5623,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdfriaufg",
@@ -5492,7 +5645,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdgeldinfo",
@@ -5512,7 +5666,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_6_-_Heterogene_Lerngruppen/UM/Anfangsunterricht/Geldmemory/L/info.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdgeldab",
@@ -5533,7 +5688,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdgeldpaare",
@@ -5554,7 +5710,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdsabhinw",
@@ -5575,7 +5732,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdsabina",
@@ -5596,7 +5754,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdsomhinw",
@@ -5617,7 +5776,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdradtour",
@@ -5638,7 +5798,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdausfhinw",
@@ -5659,7 +5820,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdschnhinw",
@@ -5680,7 +5842,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkddinohinw",
@@ -5701,7 +5864,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdstego",
@@ -5722,7 +5886,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdptera",
@@ -5743,7 +5908,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkddhwbasis",
@@ -5763,7 +5929,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/UM/Daten_Hauefigkeiten_und_Wahrscheinlichlkeiten/Basisinfos/Basisinfos.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdglueck",
@@ -5783,7 +5950,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/UM/Daten_Hauefigkeiten_und_Wahrscheinlichlkeiten/Basisinfos/Sachinfos_Gluecksraeder.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdgsup1",
@@ -5803,7 +5971,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/UM/Daten_Hauefigkeiten_und_Wahrscheinlichlkeiten/Lehrer-Material/Unterrichtsplanung_Einheit1.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdgsup2",
@@ -5823,7 +5992,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/UM/Daten_Hauefigkeiten_und_Wahrscheinlichlkeiten/Lehrer-Material/Unterrichtsplanung_Einheit2.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdgsup3",
@@ -5843,7 +6013,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/UM/Daten_Hauefigkeiten_und_Wahrscheinlichlkeiten/Lehrer-Material/Unterrichtsplanung_Einheit3.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdgsrad",
@@ -5863,7 +6034,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/UM/Daten_Hauefigkeiten_und_Wahrscheinlichlkeiten/Lehrer-Material/Gluecksrad_und_Gewinnkarten.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdgsab1",
@@ -5884,7 +6056,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdgsab3",
@@ -5905,7 +6078,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdgsab4",
@@ -5926,7 +6100,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdzzbasis",
@@ -5949,7 +6124,8 @@
       ],
       "verlag": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdzzregeln",
@@ -5970,7 +6146,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdfm16",
@@ -5990,7 +6167,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_1_-_Entdecken_Beschreiben_Begruenden/FM/weiteres_Fortbildungsmaterial/modul_1.6_wahrscheinlichkeiten_folien.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdfm15",
@@ -6010,7 +6188,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_1_-_Entdecken_Beschreiben_Begruenden/FM/Modul_1.5/folien_modul_1.5_daten_haeufigkeiten.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdmp15",
@@ -6030,7 +6209,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_1_-_Entdecken_Beschreiben_Begruenden/FM/Modul_1.5/Moderationspfad_FM_Daten_Haeufigkeiten.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdkosammeln",
@@ -6051,7 +6231,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdkolesen",
@@ -6072,7 +6253,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdcheck",
@@ -6092,7 +6274,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/daten_haeufigkeiten_wahrscheinlichkeiten/daten_und_diagramme/unterricht_dhw_datenunddiagramme_sammeln-und-darstellen_checkliste-saeulendiagramme.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdfehler",
@@ -6113,7 +6296,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkddiakds",
@@ -6134,7 +6318,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdmanip",
@@ -6155,7 +6340,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdschulzahl",
@@ -6176,7 +6362,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdpikogesch",
@@ -6196,7 +6383,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/Spezial-Material/Piko_Geschenke.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdpikotorte",
@@ -6216,7 +6404,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/Spezial-Material/Piko_Torte.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdpikofoto",
@@ -6236,7 +6425,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_7_-_Gute_-_Aufgaben/Spezial-Material/Pikos%20Geburtstagsfotos_Freunde%20vorgegeben.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdinfsteck",
@@ -6257,7 +6447,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdinfstat",
@@ -6277,7 +6468,8 @@
       "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Fortbildung_neu/Digitale_Medien/Modul_6/folien-_stationen_zur_erprobung.pdf",
       "org": "PIKAS (DZLM)"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkddomzeit",
@@ -6298,7 +6490,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkddomlaengen",
@@ -6319,7 +6512,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkddomgew",
@@ -6340,7 +6534,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkddomhohl",
@@ -6361,7 +6556,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdbriefuhr",
@@ -6382,7 +6578,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkdbrieflin",
@@ -6403,7 +6600,8 @@
       "org": "PIKAS (DZLM)",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkemhdivw",
@@ -6445,7 +6643,8 @@
       "org": "Mahiko (DZLM)",
       "url": "https://mahiko.dzlm.de/sites/mahiko/files/uploads/4_schuljahr/SchriftlicheDivision/zr1mio_schriftlichedivision_ubung1_schrittweisesundschriftlichesdividierenvergleichen.pdf"
     },
-    "reihe": "dzlm"
+    "reihe": "dzlm",
+    "leser": true
   },
   {
     "id": "pkemhdiv2",
@@ -6465,7 +6664,8 @@
       "org": "Mahiko (DZLM)",
       "url": "https://mahiko.dzlm.de/sites/mahiko/files/uploads/4_schuljahr/SchriftlicheDivision/zr1mio_schriftlichedivision_ubung2_schriftlichdividieren.pdf"
     },
-    "reihe": "dzlm"
+    "reihe": "dzlm",
+    "leser": true
   },
   {
     "id": "pkemhdiv3",
@@ -6485,7 +6685,8 @@
       "org": "Mahiko (DZLM)",
       "url": "https://mahiko.dzlm.de/sites/mahiko/files/uploads/4_schuljahr/SchriftlicheDivision/zr1mio_schriftlichedivision_ubung3_dividierenmitnullen.pdf"
     },
-    "reihe": "dzlm"
+    "reihe": "dzlm",
+    "leser": true
   },
   {
     "id": "pkemhdiv4",
@@ -6505,7 +6706,8 @@
       "org": "Mahiko (DZLM)",
       "url": "https://mahiko.dzlm.de/sites/mahiko/files/uploads/4_schuljahr/SchriftlicheDivision/zr1mio_schriftlichedivision_ubung4_fehlerfinden.pdf"
     },
-    "reihe": "dzlm"
+    "reihe": "dzlm",
+    "leser": true
   },
   {
     "id": "pkemhdvw",
@@ -6591,7 +6793,8 @@
       "org": "Mahiko (DZLM)",
       "url": "https://mahiko.dzlm.de/sites/mahiko/files/uploads/4_schuljahr/Ueberschlagsrechnung/img/img2/ubung_vorgehensweisen_kennenlernen.pdf"
     },
-    "reihe": "dzlm"
+    "reihe": "dzlm",
+    "leser": true
   },
   {
     "id": "pkemhue3",
@@ -6611,7 +6814,8 @@
       "org": "Mahiko (DZLM)",
       "url": "https://mahiko.dzlm.de/sites/mahiko/files/uploads/4_schuljahr/Ueberschlagsrechnung/img/img2/ubung_verschiedene_uberschlagsfragen.pdf"
     },
-    "reihe": "dzlm"
+    "reihe": "dzlm",
+    "leser": true
   },
   {
     "id": "pkepkue",
@@ -6786,7 +6990,8 @@
       "url": "https://primakom.dzlm.de/sites/primakom/files/uploads/arbeitsblatt_2_-_einheiten_einordnen.pdf",
       "ohneJahr": true
     },
-    "reihe": "dzlm"
+    "reihe": "dzlm",
+    "leser": true
   },
   {
     "id": "pkepkzeit",
@@ -6912,7 +7117,8 @@
       "url": "https://primakom.dzlm.de/sites/primakom/files/uploads/material_mogelpackungen_oder_sonderangebot.pdf",
       "ohneJahr": true
     },
-    "reihe": "dzlm"
+    "reihe": "dzlm",
+    "leser": true
   },
   {
     "id": "pkepkze",
@@ -6955,7 +7161,8 @@
       "url": "https://primakom.dzlm.de/sites/primakom/files/uploads/zeichenuhr.pdf",
       "ohneJahr": true
     },
-    "reihe": "dzlm"
+    "reihe": "dzlm",
+    "leser": true
   },
   {
     "id": "pkemila2",
@@ -7195,7 +7402,8 @@
       "org": "Mathe inklusiv mit PIKAS (DZLM)",
       "url": "https://pikas-mi.dzlm.de/pikasmifiles/uploads/Inhalte/Bruchvorstellungen/Material/material_ak2_vertiefung_darstellen-von-anteilen-bruchschreibweise_kv-sprachspeicher_neu.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkedform",
@@ -7215,7 +7423,8 @@
       "org": "PIKAS digi (DZLM)",
       "url": "https://pikas-digi.dzlm.de/sites/default/files/uploads/Unterricht/Formenmuster/um_formenmuster.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkedformkv",
@@ -7235,7 +7444,8 @@
       "org": "PIKAS digi (DZLM)",
       "url": "https://pikas-digi.dzlm.de/sites/default/files/uploads/Unterricht/Formenmuster/um_formenmuster_kv01.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "pkemhzf",
@@ -7255,7 +7465,8 @@
       "org": "Mahiko (DZLM)",
       "url": "https://mahiko.dzlm.de/sites/mahiko/files/uploads/4_schuljahr/ZahlenVergleichenOrdnen/pdf/zahlen_vgl_und_ordnen_zr1mio_zahlenfolgen_erkunden.pdf"
     },
-    "reihe": "dzlm"
+    "reihe": "dzlm",
+    "leser": true
   },
   {
     "id": "wrb",
@@ -7273,7 +7484,8 @@
     "apa": {
       "org": "Landesbetrieb HessenForst",
       "url": "https://hessen-forst.de/sites/forst.hessen.de/files/2025-09/20250916_waldrandbuch_digital_150dpi_verkleinert_fuer_homepage.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "kirsd",
@@ -8436,7 +8648,8 @@
       ],
       "verlag": "Landesinstitut für Lehrerbildung und Schulentwicklung",
       "url": "https://li.hamburg.de/resource/blob/655766/2952f70fac948930f443a40d4a9c2bab/pdf-durchgaengige-sprachbildung-am-beispiel-der-operatoren-data.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "ref-planungsunterlagen-minimalanforderungen",
@@ -10357,7 +10570,8 @@
       "zusatz": "PTB-Mitteilungen 135 (2025), Heft 2",
       "url": "https://oar.ptb.de/files/download/689ae7f376c686d02a05d7b1"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ada1015",
@@ -10401,7 +10615,8 @@
       "zusatz": "Beilage zu LOG IN, Heft 191/192",
       "url": "https://dl.gi.de/bitstream/handle/20.500.12116/20121/61-GI-Empfehlung_Kompetenzen_informatische_Bildung_Primarbereich.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "flpmlsa",
@@ -10421,7 +10636,8 @@
       "zusatz": "Stand: 01.08.2026",
       "url": "https://www.bildung-lsa.de/files/7c5f6ff122fa27b7eb9822ab54ee6396/FLP_GS_Mathe_LT_01082026.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "brgg",
@@ -10446,7 +10662,8 @@
       "zusatz": "In J. Leicht, P. Schreyer, G. Breidenstein & F. Heinzel (Hrsg.); https://doi.org/10.35468/6192-05",
       "url": "https://www.pedocs.de/volltexte/2025/34372/pdf/Breidenstein_et_al_2025_Gute_Gruende.pdf"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/pedocs-brgg.pdf"
   },
   {
     "id": "lisarf",
@@ -10465,7 +10682,8 @@
       "org": "Landesinstitut für Schulqualität und Lehrerbildung Sachsen-Anhalt",
       "url": "https://www.bildung-lsa.de/files/74b52d018c4021321c03b3d0e1a7e49a/SPZ_DID_Raum_und_Form.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "phfzs",
@@ -10488,7 +10706,8 @@
       "zusatz": "Vorlesungsfolien Geometrie, Sommersemester 2005, Sätze 4.4 und Definition 4.2",
       "url": "https://home.ph-freiburg.de/deisslerfr/geometrie/export_pdf_ss05/folien-kapitel_4_05-1s.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ezbbm",
@@ -10624,7 +10843,8 @@
       "zusatz": "verbindlich seit 1. Juli 2024",
       "url": "https://www.rechtschreibrat.com/media/dummy_files/rfdr_amtliches-regelwerk_2024.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "duddass",
@@ -10713,7 +10933,8 @@
       "zusatz": "Beschluss vom 09.09.1994 i. d. F. vom 21.09.2023",
       "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/1994/1994_09_09-Sicherheit-im-Unterricht.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "splbr",
@@ -10757,7 +10978,8 @@
       "verlag": "Deutsche Gesellschaft für die Vereinten Nationen",
       "url": "https://www.dgvn.de/publications/PDFs/Zeitschrift_VN/VN_2016/Heft_2_2016/07_c_Berichte_Lux_VN_2-16_11-4-2016.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "unnsom",
@@ -10797,7 +11019,8 @@
       "url": "https://www.soziales.niedersachsen.de/download/64633/Uebereinkommen_ueber_die_Rechte_des_Kindes_-_Wortlaut_der_UN-Kinderrechtsreform.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lpbkgg",
@@ -10837,7 +11060,8 @@
       "zusatz": "Stand Juli 2025",
       "url": "https://www.dkhw.de/filestorage/1_Informieren/1.1_Unsere_Themen/Kinderrechte/Kinderrechte-Index/2025/Indikatoren_Datengrundlage/Schutz/Kinderrechte_in_der_Landesverfassung.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "nabuwi",
@@ -11027,7 +11251,8 @@
       "org": "Ministerium für Kultus, Jugend und Sport Baden-Württemberg",
       "zusatz": "Sichere Schule",
       "url": "https://sichere-schule.kultus-bw.de/,Lde/Startseite/themenspezifische-hinweise/handlungshilfen-maschinen-werkzeuge"
-    }
+    },
+    "leser": true
   },
   {
     "id": "dguvbo",
@@ -11047,7 +11272,8 @@
       "zusatz": "DGUV Information 202-068",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1431"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ukbdok",
@@ -11067,7 +11293,8 @@
       "url": "https://www.unfallkasse-berlin.de/fileadmin/user_data/service/broschueren/informationen-fur-lehrkrafte/Schulsekretariat/Eine_gute_Dokumentation_ist_wichtig.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lihhwz",
@@ -11091,7 +11318,8 @@
       "url": "https://li.hamburg.de/resource/blob/652662/b5de83e636170edaeb28f0f5d8a9f41d/pdf-tippliste-holzwerkzeuge-data.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "urwfha",
@@ -11341,7 +11569,8 @@
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://web.stanford.edu/~jurafsky/pubs/tea.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "duotier",
@@ -11429,7 +11658,8 @@
       "zusatz": "Pressemitteilung Nr. 94/2023 vom 28.09.2023",
       "url": "https://ovgu.de/unimagdeburg_media/Presse/Dokumente/Pressemitteilungen/2023/PM+Wie+steht+es+um+Nedderd%C3%BCtsch+in+Sassen_Anholt-p-109430.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bwi22",
@@ -11511,7 +11741,8 @@
       "zusatz": "GUV-SI 8037 (heute DGUV)",
       "url": "https://www.sachsen.schule/~nw/tc/files/SI_8037.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lpwe26",
@@ -11755,7 +11986,8 @@
       "zusatz": "Merkblatt, 1. Auflage März 2024",
       "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/schwebfliegen_lfl-merkblatt.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "slkern",
@@ -11778,7 +12010,8 @@
       "zusatz": "Gartenakademie, Redaktionsschluss 01/2006",
       "url": "https://publikationen.sachsen.de/bdb/artikel/13804/documents/16049"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "spstae",
@@ -11945,7 +12178,8 @@
       "url": "https://www.nlga.niedersachsen.de/download/169617/Merkblatt_mit_Hinweisen_fuer_Kindergemeinschaftseinrichtungen.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bnatsg44",
@@ -12007,7 +12241,8 @@
       "zusatz": "Fachbrief Grundschule Sachunterricht, Naturwissenschaften 5/6, Nr. 5 (Juni 2026), Anlage 2",
       "url": "https://schulportal.berlin.de/get-data/095f828c-a041-4f38-bfb8-f57731e21241/Anlagen%202_Unterrichtsreihe_B_Strom%20Energie%20und%20Schaltungen.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "nepsi",
@@ -12027,7 +12262,8 @@
       "zusatz": "NEPSI-Leitfaden, Blatt 2.2.23",
       "url": "https://www.bgrci.de/fileadmin/BGRCI/Downloads/DL_Praevention/Fachwissen/Gefahrstoffe/Staeube/nepSi/2_2_23_Plastische_Formgebung.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "isbfilz",
@@ -12047,7 +12283,8 @@
       "zusatz": "LehrplanPLUS Grundschule, Werken und Gestalten 1/2",
       "url": "https://www.lehrplanplus.bayern.de/sixcms/media.php/71/WG34_Unterwasserwelt%20gefilzt_Aug22.21472.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "nabuam",
@@ -12196,7 +12433,8 @@
       "verlag": "Deutsches Schifffahrtsmuseum",
       "url": "https://urn.dsm.museum/DSA/DSA40_2017_325362_SagerHagen.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "berwvf",
@@ -12343,7 +12581,8 @@
       "zusatz": "abgerufen am 17.12.2026",
       "url": "https://www.berliner-feuerwehr.de/fileadmin/bfw/dokumente/Publikationen/chronik_der_berliner_feuerwehr_1851-2026.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "tschhuv2",
@@ -12470,7 +12709,8 @@
       "org": "Grün Stadt Zürich",
       "url": "https://www.anl.bayern.de/projekte/tierelive/doc/06_amphibien_a3.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "barkow15",
@@ -13862,7 +14102,8 @@
       "zusatz": "SINUS-Transfer Grundschule, Modul G2",
       "verlag": "IPN",
       "url": "http://www.sinus-an-grundschulen.de/fileadmin/uploads/Material_aus_STG/Mathe-Module/M2.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "huhmann10",
@@ -13883,7 +14124,8 @@
       "zusatz": "Sachinfo",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/gesamtes_Material/Rechenquadrate_mit_Ohren.pdf"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "leser": true
   },
   {
     "id": "wittm90",
@@ -13935,7 +14177,8 @@
       "zusatz": "Handreichungen des Programms SINUS an Grundschulen",
       "verlag": "IPN",
       "url": "http://www.sinus-an-grundschulen.de/fileadmin/uploads/Material_aus_SGS/Handreichung_Gallin_final.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "hart13",
@@ -13961,7 +14204,8 @@
       "zusatz": "Handreichungen des Programms SINUS an Grundschulen",
       "verlag": "IPN",
       "url": "http://www.sinus-an-grundschulen.de/fileadmin/uploads/Material_aus_SGS/Handreichung_Hartinger_et_al_fuer_web.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "gryg08",
@@ -14272,7 +14516,8 @@
       "zusatz": "abgerufen am 17.12.2026",
       "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/brochure/a-propos/A_propos_Cour_des_comptes_europeenne/A_propos_Cour_des_comptes_europeenne-DE.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwdwe",
@@ -14845,7 +15090,8 @@
       "url": "https://www.umwelt-im-unterricht.de/uiufiles/dateien/gs_energie_lehrer.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "uiukw",
@@ -14865,7 +15111,8 @@
       "url": "https://www.umwelt-im-unterricht.de/fileadmin/user_upload/Archiv/Handreichung__Klimawandel_Grundschule.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "uiuew",
@@ -15020,7 +15267,8 @@
       "org": "Deutscher Verkehrssicherheitsrat",
       "url": "https://www.dvr.de/fileadmin/downloads/Kampagnen/kind-und-verkehr/2024_Kind_und_Verkehr_Projekthandbuch.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "vmsfg",
@@ -15060,7 +15308,8 @@
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/3052",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dguveh",
@@ -15079,7 +15328,8 @@
       "org": "Deutsche Gesetzliche Unfallversicherung",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/2769"
     },
-    "web": false
+    "web": false,
+    "leser": true
   },
   {
     "id": "dguvh7",
@@ -15099,7 +15349,8 @@
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/826",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "biovb",
@@ -15179,7 +15430,8 @@
       "org": "Hessischer Landtag",
       "url": "https://hessischer-landtag.de/sites/default/files/dateien/2024-05/Der_Hessische_Landtag_Daten_und_Fakten_(Apr2024)_final_web_1.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "khp26",
@@ -15378,7 +15630,8 @@
       "url": "https://www.hanisauland.de/system/files/2026-01/arbeitsblaetter-ue-familie.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "hlarb",
@@ -15538,7 +15791,8 @@
       "url": "https://www.klicksafe.de/fileadmin/cms/download/Material/KI-and-me_Material-paed-Praxis_klicksafe.pdf",
       "jahr": "2026"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dguvtw",
@@ -15815,7 +16069,8 @@
       "org": "Thüringer Landesamt für Statistik",
       "url": "https://statistik.thueringen.de/webshop/pdf/2021/80112_2021_00.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "thjb23",
@@ -15834,7 +16089,8 @@
       "org": "Thüringer Landesamt für Statistik",
       "url": "https://statistik.thueringen.de/webshop/pdf/2023/40101_2023_00.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "thwap",
@@ -15933,7 +16189,8 @@
       "org": "Bundeszentrale für politische Bildung",
       "url": "https://www.bpb.de/system/files/dokument_pdf/einfach_POLITIK_Lexikon_barrierefrei_2021_12.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "hlwg",
@@ -16072,7 +16329,8 @@
       "org": "Wissenschaft in die Schulen!",
       "url": "https://www.spektrum.de/sixcms/media.php/1308/WIS-2021-08-MSOS-mit_Sonne_Zeit_messen.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "spfahr",
@@ -16133,7 +16391,8 @@
       "org": "Calliope",
       "url": "https://calliope.cc/media/pages/schulen/schulmaterial-2020/86f4341bc8-1567083343/kiwiz_190110_calliope-handbuch.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "calrl",
@@ -16153,7 +16412,8 @@
       "url": "https://calliope.cc/media/pages/projekte/der-calliope-mini-als-automatisches-rollerlicht/b07c63edea-1560250666/cornelsen_rollerlicht.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "orwiki",
@@ -16747,7 +17007,8 @@
       "org": "Deutsche UNESCO-Kommission",
       "url": "https://www.unesco.de/assets/dokumente/Deutsche_UNESCO-Kommission/02_Publikationen/Publikation_Jahrbuch_2021_bf.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "unwar",
@@ -16807,7 +17068,8 @@
       "url": "https://www.unesco.de/assets/dokumente/Deutsche_UNESCO-Kommission/02_Publikationen/DUK_Managementplaene_Welterbe_Web-1.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lsagm",
@@ -16826,7 +17088,8 @@
       "org": "Landesamt für Vermessung und Geoinformation Sachsen-Anhalt",
       "url": "https://www.lvermgeo.sachsen-anhalt.de/datei/anzeigen/id/142031,501/gmb_2019.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lsageb",
@@ -16963,7 +17226,8 @@
       "url": "https://www.verkehrswacht-medien-service.de/wp-content/uploads/Elternratgeber-Radfahren-lernen-DVW-BMVI.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "vmsra",
@@ -16983,7 +17247,8 @@
       "url": "https://www.verkehrswacht-medien-service.de/wp-content/uploads/VMS-Radfahrausbildung-Praktisch-ueben-zuhause.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "vmssw",
@@ -17223,7 +17488,8 @@
       "url": "https://shop.bioeg.de/pdf/13160005.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bioel",
@@ -17243,7 +17509,8 @@
       "url": "https://shop.bioeg.de/pdf/13660400.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bioez",
@@ -17263,7 +17530,8 @@
       "url": "https://shop.bioeg.de/pdf/13160006.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bsm20",
@@ -17283,7 +17551,8 @@
       "url": "https://www.heldermann.de/BSM/BSM20/bsm20kap2.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "hldekl",
@@ -17481,7 +17750,8 @@
       "org": "Bundeszentrale für politische Bildung",
       "url": "https://www.bpb.de/system/files/dokument_pdf/BPB_IzpB_355_Medienkompetenz_02082023.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "klsuc",
@@ -17521,7 +17791,8 @@
       "url": "https://www.klicksafe.de/fileadmin/user_upload/materials_and_ordering_system/download/klicksafe_Digitale_Abhaengigkeit_07_WEB.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "kgmed",
@@ -17601,7 +17872,8 @@
       "url": "https://www.baua.de/DE/Angebote/Publikationen/Praxis/A80.pdf?__blob=publicationFile",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "kisiv",
@@ -17660,7 +17932,8 @@
       "org": "Wissenschaft in die Schulen!",
       "url": "https://www.spektrum.de/sixcms/media.php/1308/WIS-2018-08-USMSOS-Sonnenbahn.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "spein",
@@ -17700,7 +17973,8 @@
       "url": "https://www.haus-der-astronomie.de/3844729/UiaB-Kapitel-Die-Sternbilder.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dlrso",
@@ -17720,7 +17994,8 @@
       "url": "https://www.dlr.de/de/schoollab/medien/publikationen/materialien-fuer-den-unterricht/UnserSonnensystem_08_V2_Web.pdf/@@download/file",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "hdaso",
@@ -17740,7 +18015,8 @@
       "url": "https://www.haus-der-astronomie.de/3844689/UiaB-Kapitel-Das-Sonnensystem.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "wisag",
@@ -17759,7 +18035,8 @@
       "org": "Wissenschaft in die Schulen!",
       "url": "https://www.spektrum.de/sixcms/media.php/1308/WIS-2025-12GS-AstronomieAG.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "nabhb",
@@ -17960,7 +18237,8 @@
       "org": "Bundeszahnärztekammer",
       "url": "https://www.bzaek.de/fileadmin/PDFs/p/Handbuch_Mundhygiene_2025.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "leiaw",
@@ -18301,7 +18579,8 @@
       "org": "Thüringer Landesamt für Statistik",
       "url": "https://statistik.thueringen.de/webshop/pdf/2019/40407_2019_00.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bauko",
@@ -18460,7 +18739,8 @@
       "org": "Umweltbundesamt",
       "url": "https://www.umweltbundesamt.de/system/files/document/2026-03-23_UBA-Poster%20M%C3%BClltrennung.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubasr",
@@ -18479,7 +18759,8 @@
       "org": "Umweltbundesamt",
       "url": "https://www.umweltbundesamt.de/system/files/medien/2546/publikationen/uba_sp_recycling_01-2018_web.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "vzbio",
@@ -18779,7 +19060,8 @@
       "url": "https://www.bmz.de/resource/blob/23316/stickerbuch-schokolade.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bmzagr",
@@ -18799,7 +19081,8 @@
       "url": "https://www.bmz.de/resource/blob/92838/7184723f341186a5b131897099851b1d/bmz-113-nachhaltige-agrarlieferketten-data.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bmasg",
@@ -18858,7 +19141,8 @@
       "org": "Universität Duisburg-Essen (DuEPublico)",
       "url": "https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00081647/Entstehung_Struktur_2024_Kap1_Historische_Perspektiven.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "hewies",
@@ -18877,7 +19161,8 @@
       "org": "Bildungsserver Hessen",
       "url": "https://lernarchiv.bildung.hessen.de/grundschule/Sachunterricht/pflanzen/wiese/lernpfad/kontrolle_wiese_jan19.pdf",
       "ohneJahr": true
-    }
+    },
+    "leser": true
   },
   {
     "id": "lnvbr",
@@ -18899,7 +19184,8 @@
     "seitenkarte": {
       "10": 6,
       "11": 6
-    }
+    },
+    "leser": true
   },
   {
     "id": "ubaklh",
@@ -18919,7 +19205,8 @@
       "url": "https://www.umweltbundesamt.de/system/files/medien/479/publikationen/uba_kleider_mit_haken_bf.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubaplb",
@@ -18939,7 +19226,8 @@
       "url": "https://www.umweltbundesamt.de/system/files/medien/5750/publikationen/kbu_plastik_u_andere_persistente_neue_stoffe_2aufl_bf.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "kmkdp22",
@@ -18998,7 +19286,8 @@
       "url": "https://www.laves.niedersachsen.de/download/199280/Tierschutzleitlinie_fuer_die_Schafhaltung.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lwlfilz",
@@ -19278,7 +19567,8 @@
       "url": "https://www.umwelt-im-unterricht.de/fileadmin/user_upload/EnergieUmweltfreundlich_SH_BF.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "vzstrom",
@@ -19378,7 +19668,8 @@
       "url": "https://www.isb.bayern.de/fileadmin/user_upload/Realschule/Werken/Infohefte/Infohefte_7/RSWerken7_LB1_Infoheft_Holz_im_LehrplanPLUS_der_Realschule_in_Bayern.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "isbfeil",
@@ -19397,7 +19688,8 @@
       "org": "Staatsinstitut für Schulqualität und Bildungsforschung München (ISB)",
       "url": "https://www.isb.bayern.de/fileadmin/user_upload/Realschule/Leistungserhebungen/Abschlusspruefung/Werken/2020/2020_loesung_werken.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dmpapier",
@@ -19677,7 +19969,8 @@
       "url": "https://www.vdi.de/fileadmin/pages/vdini_club/Magazine/PDF/RZ_vdini_magazin_krane_DRUCK_01.pdf",
       "jahr": "2022"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "tuvkran",
@@ -19896,7 +20189,8 @@
       "url": "https://www.unfallkasse-nrw.de/fileadmin/server/download/praevention_in_nrw/praevention_nrw._24.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bglast",
@@ -19935,7 +20229,8 @@
       "url": "https://www.unfallkasse-nrw.de/fileadmin/server/download/Regeln_und_Schriften/Regeln/101-603.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "tsele",
@@ -19954,7 +20249,8 @@
       "org": "Technoseum",
       "url": "https://www.technoseum.de/fileadmin/media/pdf/mupaed-material/_Elementa-1_Komplett_20180323.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dmtret",
@@ -20014,7 +20310,8 @@
       "url": "https://www.koelner-dom.de/fileadmin/media/PDF/newsroom/Der_Dom_kurz_und_buendig_I_-_Der_Koelner_Dom.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "domge",
@@ -20154,7 +20451,8 @@
       "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/faecher/naturwissenschaften/mint/iMINT-Akademie/SCP_Mathematik_Berlin/Matheband/Klasse_5/Matheband_Klasse_5.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "thstatk",
@@ -20273,7 +20571,8 @@
       "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Broschueren/Verfassung_Grundgesetz_barrierefrei_261125.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lmhim",
@@ -20332,7 +20631,8 @@
       "org": "Max-Planck-Gesellschaft",
       "url": "https://www.mpg.de/19685165/MPF_2022_4.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dgwelt",
@@ -20512,7 +20812,8 @@
       "url": "https://www.anl.bayern.de/projekte/tierelive/doc/009_schmetterlinge_ges_ba.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "basea",
@@ -20571,7 +20872,8 @@
       "url": "https://assets.johanniter.de/assets/JUH/Baden-Wuerttemberg/Landesgeschaeftsstelle/Dokumente/Sonstiges/Handzettel_Notfallnummern_A5.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bmgbd",
@@ -20690,7 +20992,8 @@
       "url": "https://shop.duden.de/media/d2/b6/5d/1687343517/Leseprobe_9783411740710_Abiwissen_Deutsch_Lyrik_und_Gedichtinterpretation.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lhrhy",
@@ -20790,7 +21093,8 @@
       "url": "https://www.lehrerfortbildung-bw.de/u_sprachlit/deutsch/bs/6bg/6bg2/4epische_texte/3fabeln/4merkmale/doc/merkmale_fabel.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "spfab",
@@ -20870,7 +21174,8 @@
       "url": "https://lehrerfortbildung-bw.de/u_sprachlit/deutsch/bs/6bg/6bg1/1_beschreibung/doc/themeneinheit_beschreibung.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bbbes",
@@ -20890,7 +21195,8 @@
       "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/themen/sprachbildung/Lesen_und_Schreiben_Fachunterricht/3_4_1_Beschreiben_biologischer_Objekte.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dudauf",
@@ -20910,7 +21216,8 @@
       "url": "https://shop.duden.de/media/ae/e5/30/1687433216/Leseprobe_9783411742059_Wissen_%E2%80%93_%C3%9Cben_%E2%80%93_Testen_Deutsch_%E2%80%93_Aufsatz_4_Klasse.PDF",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lhvor",
@@ -20950,7 +21257,8 @@
       "url": "https://www.lehrplanplus.bayern.de/sixcms/media.php/71/GS_DaZ_1-4_Texte_gestalten_Brief.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "slbrief",
@@ -20970,7 +21278,8 @@
       "url": "https://www.stiftunglesen.de/fileadmin/Schulportal/06_Lehrmaterial/01_Materialien_fuer_den_Unterricht/11_Briefe-schreiben-fuer-Profis_Klasse5-8/Themenheft_5_8_Briefe_schreiben_160629.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bbspr",
@@ -20990,7 +21299,8 @@
       "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/themen/sprachbildung/Sprachfeststellungpruefung/Sprachfeststellungspruefung_in_der_Herkunftssprache_Leitfaden_zur_Durchfuehrung.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lpmail",
@@ -21010,7 +21320,8 @@
       "url": "https://www.lehrplanplus.bayern.de/sixcms/media.php/71/7_3_3_04_Merkblatt%20DIN-Regeln-E-Mail_EM.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "iqgeb",
@@ -21090,7 +21401,8 @@
       "org": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
       "url": "https://www.kindergesundheit-info.de/fileadmin/user_upload/kindergesundheit-info.de/Infografiken/Infografiken_als_PDF/Erste-Zaehne_BIOEG_kindergesundheit-info.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bzflu",
@@ -21130,7 +21442,8 @@
       "url": "https://www.bzaek.de/fileadmin/PDFs/b16/Hinweise_fuer_Eltern_ecc.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwdci",
@@ -21230,7 +21543,8 @@
       "url": "https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Pools/Bildungsmaterialien/gs_abfall_handreichung_lehrer.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bmugss",
@@ -21250,7 +21564,8 @@
       "url": "https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Pools/Bildungsmaterialien/gs_abfall_arbeitsblaetter_schueler.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "nabmee",
@@ -21350,7 +21665,8 @@
       "url": "https://www.internet-abc.de/fileadmin/user_upload/categories/for_teachers/unterrichtsmaterialien/Arbeitsheft_01_15042021_WEB-komprimiert.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "iabwa",
@@ -21449,7 +21765,8 @@
       "url": "https://www.dlr.de/de/schoollab/medien/publikationen/materialien-fuer-den-unterricht/ErdeMond_07_V2_Web.pdf/@@download/file/ErdeMond_07_V2_Web.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dlrjan",
@@ -21489,7 +21806,8 @@
       "url": "https://climatedetectives.esa.int/wp-content/uploads/2023/08/PR45-One-year-on-Earth_DE-2.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "hdason",
@@ -21509,7 +21827,8 @@
       "url": "https://www.haus-der-astronomie.de/3844719/UiaB-Kapitel-Die-Sonne.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ptbsom",
@@ -21625,7 +21944,8 @@
       "org": "Regionale Planungsgemeinschaft Mittelthüringen",
       "url": "https://regionalplanung.thueringen.de/fileadmin/user_upload/Mittelthueringen/Dokumente/RPM-Bestand/RPM2011/RPM-Inet-3_UB.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lsawein",
@@ -21665,7 +21985,8 @@
       "url": "https://lvwa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/LVWA/LVwA/Bilder/stabsstellen/02/Strasse_der_Romanik/broschuere_148x148.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "moelsw",
@@ -21961,7 +22282,8 @@
       "org": "Landesamt für Vermessung und Geobasisinformation Rheinland-Pfalz",
       "url": "https://lvermgeo.rlp.de/fileadmin/lvermgeo/pdf/faltblaetter_broschueren/Flyer_Kartenlesen.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lglkar",
@@ -22044,7 +22366,8 @@
       "org": "Thüringer Landesamt für Statistik",
       "url": "https://statistik.thueringen.de/webshop/pdf/2026/40301_2026_07.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "gvske",
@@ -22158,7 +22481,8 @@
       "org": "Lehrerfortbildung Baden-Württemberg (ZPG BNT)",
       "url": "https://lehrerfortbildung-bw.de/u_matnatech/bnt/gym/bp2016/fb2/4_energie/7_voegel/2_fortbewegung/47110_voegel_energieopt_fortbeweg_gesamt.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lsawill",
@@ -22430,7 +22754,8 @@
       "org": "Technisches Museum Wien",
       "ohneJahr": true,
       "url": "https://www.technischesmuseum.at/jart/prj3/tmw/data/uploads/Experimente/Winter/winterliche%20Kl%C3%A4nge.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "kintsch",
@@ -24743,7 +25068,8 @@
       "org": "Ministerium für Kinder, Jugend, Familie, Gleichstellung, Flucht und Integration des Landes Nordrhein-Westfalen",
       "url": "https://www.mkjfgfi.nrw/system/files/media/document/file/ik-2026-monatsansichten_0.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "webkal",
@@ -25393,7 +25719,8 @@
       "verlag": "LMU München",
       "url": "https://www.idl.lehrerbildung-at-lmu.mzl.uni-muenchen.de/fachdidaktiken/chemie/downloads/asuva_03_ele.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwdbft",
@@ -26074,7 +26401,8 @@
       "url": "https://www.ph-weingarten.de/media/9470/download/Biologische%20Grundlagen%20zur%20Ente%20und%20der%20Riesenseerose.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dlrgbade",
@@ -26094,7 +26422,8 @@
       "url": "https://zeitz.dlrg.de/fileadmin/groups/20040020/Flyer/DLRG_Flyer_Baderegeln.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "niemzs03",
@@ -26161,7 +26490,8 @@
       "ohneJahr": true,
       "url": "https://www.deutschepost.de/dam/jcr:80e75cb4-cf9a-4c8f-b002-37624e570aec/DP_Post_Schule_Downloadpaket_Grundschule_RZ_06.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "wfgruss",
@@ -26203,7 +26533,8 @@
       "verlag": "Pädagogische Hochschule FHNW",
       "url": "https://fhnw.ch/plattformen/verbindungstechnik-primarschule/wp-content/uploads/sites/112/2020/02/Flechten.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "webbri",
@@ -26269,7 +26600,8 @@
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://www.ble-medienservice.de/simpledownloadable/freedownload/link/hash/179ba4d8bd85622bc140d91398717089/"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "wilcke06",
@@ -26292,7 +26624,8 @@
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://publikationen.sachsen.de/bdb/artikel/13822/documents/16282"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "srfschnee",
@@ -26354,7 +26687,8 @@
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://www.phst.at/fileadmin/Redakteure/Dokumente/ZIDAs/hochschullernwerkstaetten/projekte/weihnachtsvorlesung_2022/Faltanleitung_Schneekristall.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dguvbar",
@@ -26478,7 +26812,8 @@
       "jahr": "2024",
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/faecher/naturwissenschaften/mathematik/Planungshilfen_kompetenzorientierter_Unterricht/Grundschule/Jahrgangsstufe_4_Planungshilfe_fuer_den_MU_Graf.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "lisumgm",
@@ -26498,7 +26833,8 @@
       "ohneJahr": true,
       "zusatz": "Didaktischer Kommentar von Kortenkamp und Kuzle; abgerufen am 22.12.2026",
       "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Materialien_zum_Themenfeld2_Groessen_und_Messen/Ma_MzDuF_L2_GM__Didaktischer_Kommentar_2023-05.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "mskfl",
@@ -26521,7 +26857,8 @@
       "jahr": "2017",
       "zusatz": "In S. Prediger, C. Selter, S. Hußmann & M. Nührenbörger (Hrsg.), Mathe sicher können – Handreichungen Sachrechnen (Auszug); abgerufen am 22.12.2026",
       "url": "https://mathe-sicher-koennen.dzlm.de/mskfiles/uploads/docs/MSK_BausteinS1B_L_Beziehungen_zwischen_Laengen_und_Flaecheneinheiten.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "assm24",
@@ -26544,7 +26881,8 @@
       "jahr": "2024",
       "zusatz": "Beiträge zum Mathematikunterricht 2024, S. 549–552; abgerufen am 22.12.2026",
       "url": "https://eldorado.tu-dortmund.de/server/api/core/bitstreams/591ff5de-576e-451f-884c-a3e8cedf0755/content"
-    }
+    },
+    "leser": true
   },
   {
     "id": "leiatom",
@@ -26837,7 +27175,8 @@
       "ohneJahr": true,
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://www.science.lu/sites/default/files/2024-03/Materialien%20Strom_2023kurz.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "fauled",
@@ -26862,7 +27201,8 @@
       "ohneJahr": true,
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://www.eei.tf.fau.de/files/2025/10/LED-Taschenlampe-Anleitung-v02.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "haifoe",
@@ -26884,7 +27224,8 @@
       ],
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://epub.uni-regensburg.de/44665/1/Haider-F%C3%B6lling-Albers2020_Article_AuswirkungenVonAnalogiemodelle.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "appenz",
@@ -26905,7 +27246,8 @@
       ],
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://www.pedocs.de/volltexte/2026/36070/pdf/tedu_2025_2_Appenzeller_Strom_als_Unterrichtsthema.pdf"
-    }
+    },
+    "kopie": "buecher/pedocs-appenz.pdf"
   },
   {
     "id": "bfrknopf",
@@ -27025,7 +27367,8 @@
       "org": "Aktion Das Sichere Haus & GDV",
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://das-sichere-haus.de/fileadmin/user_data/Broschueren/Haushalt/aktion-dsh-broschuere-strom-2018.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "dshweb",
@@ -27065,7 +27408,8 @@
       "org": "Staatsinstitut für Schulqualität und Bildungsforschung (ISB)",
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://www.isb.bayern.de/fileadmin/user_upload/Realschule/Mathematik/Formelsammlung_Realschule/schaltzeichen_physik_2019.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "nawistrom",
@@ -27125,7 +27469,8 @@
       "org": "Stiftung Haus der kleinen Forscher",
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://www.stiftung-kinder-forschen.de/uploads/tx_hdkfexp/06_EK_strom06_Was_macht_ein_Schalter.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "skfspur",
@@ -27144,7 +27489,8 @@
       "org": "Stiftung Haus der kleinen Forscher",
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://www.stiftung-kinder-forschen.de/fileadmin/Ext/Experimente/04_EK_strom04_Stromspuernasen.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "skfwerk",
@@ -27163,7 +27509,8 @@
       "org": "Stiftung Kinder forschen",
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://meine-stromwerkstatt.de/assets/Leitfaden_zur_Unterrichtsbegleitung.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "hlgem",
@@ -27228,7 +27575,8 @@
       "url": "https://www.feuerwehrverband.de/app/uploads/2025/11/251103_Statistik-Webseite.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "djfself",
@@ -27793,7 +28141,8 @@
       "url": "https://www.bfn.de/sites/default/files/2021-06/Naturraeumliche_Haupteinheiten_in_Deutschland_Biogeografische_Regionen_Web.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "hlld",
@@ -28107,7 +28456,8 @@
       ],
       "zusatz": "Mercator-Institut, abgerufen am 22.12.2026",
       "url": "https://mercator-institut.uni-koeln.de/sites/mercator/user_upload/PDF/05_Publikationen_und_Material/2211120_Basiswissen_Schreiben_inundmit_digitalenMedien.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "goergen23",
@@ -28129,7 +28479,8 @@
       ],
       "zusatz": "Mercator-Institut, abgerufen am 22.12.2026",
       "url": "https://mercator-institut.uni-koeln.de/sites/mercator/user_upload/PDF/05_Publikationen_und_Material/Faktencheck_Lesen_und_Schreiben_lernen_in_der_digitalisiertenGesellschaft.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "swkllm24",
@@ -28148,7 +28499,8 @@
       "org": "Ständige Wissenschaftliche Kommission der Kultusministerkonferenz",
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://swk-bildung.org/content/uploads/2024/02/SWK-2024-Impulspapier_LargeLanguageModels.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "phfhnwrs",
@@ -28312,7 +28664,8 @@
       "org": "Medienberatung NRW",
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://medienkompetenzrahmen.nrw/fileadmin/pdf/LVR_ZMB_MKR_Rahmen_A4_2020_03_Final.pdf"
-    }
+    },
+    "leser": true
   },
   {
     "id": "calab",
@@ -28338,7 +28691,8 @@
       "url": "https://calliope.cc/assets/unterrichtsmaterial/calliope_arbeitsheft.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "caldoc",
@@ -28422,7 +28776,8 @@
       "url": "https://calliope.cc/media/pages/dateien/zu-hause-lernen/b829197756-1585729749/schrittzahler_makecode.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "oberta",
@@ -28484,7 +28839,8 @@
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/fachbriefe_berlin/grundschule/Fachbrief_Naturwissenschaften_Grundschule_03_Programmieren.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "mdiss",
@@ -28528,7 +28884,8 @@
       "zusatz": "Vortragsfolien, abgerufen am 22.12.2026",
       "url": "https://computingeducation.de/81a6ed32ca4dc4e6666132aed5967192/ws_debugging_250321.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "hsecal",
@@ -28555,7 +28912,8 @@
       "zusatz": "Kompetenzverbund lernen:digital",
       "url": "https://hse-heidelberg.de/sites/default/files/documents/Unterrichtsbeispiel_HSE_MINT-ProNeD_CalliopeMini_2025.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "icer25",
@@ -28663,7 +29021,8 @@
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://lfd.niedersachsen.de/download/185537"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "csukr",
@@ -28747,7 +29106,8 @@
       "url": "https://blog.tts-group.co.uk/wp-content/uploads/2025/01/Bee-Bot-Teacher-User-Guide.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "wwubee",
@@ -28769,7 +29129,8 @@
       "zusatz": "Universität Münster",
       "url": "https://www.uni-muenster.de/imperia/md/content/grundschulinformatik/unterrichtsbausteine/unterrichtsbaustein_-_programmieren_lernen_mit_dem_bee-bot.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "wwumuell",
@@ -28795,7 +29156,8 @@
       "url": "https://uni-muenster.de/Lernroboter/um/08_info.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dtmrob",
@@ -28815,7 +29177,8 @@
       "zusatz": "abgerufen am 22.12.2026",
       "url": "https://technikmuseum.berlin/fileadmin/user_upload/technikmuseum/Download/Bildung/Kids-Digilab/dtm_digilab_roboter_programmieren_kita.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "aadgsanl",
@@ -28858,7 +29221,8 @@
       "url": "https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Publikationen/Grundschule/2025_Rechtschreibrahmen_aktualisiert.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "gramsverd",
@@ -29047,7 +29411,8 @@
       "url": "https://philtypo3.uni-koeln.de/sites/idslII/Lehrende/Sappok/sappok-naumann-kommabrille.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "frankei",
@@ -29069,7 +29434,8 @@
       "zusatz": "Masterarbeit, Universität Oldenburg, abgerufen am 22.12.2026",
       "url": "https://uol.de/fileadmin/user_upload/germanistik/personen/nanna.fuhrhop/Franke_Interpunktionserwerb_in_der_Grundschule.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "wdint",
@@ -29149,7 +29515,8 @@
       "url": "https://www.mainz.de/microsite/gutenberg-museum/medien/bindata/texte_gutenberg_museum/GM_1300_Zeichen.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dhmbau",
@@ -29289,7 +29656,8 @@
       "url": "https://www.deutsches-museum.de/assets/Museumsinsel/Programm/Kita/Handreichungen/Handreichung_Werkstoffe.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "skfschmutz",
@@ -29309,7 +29677,8 @@
       "url": "https://www.stiftung-kinder-forschen.de/fileadmin/Ext/Experimente/HdkF_EK_Vom_Schmutz_befreit_Web.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "woolm",
@@ -29347,7 +29716,8 @@
     "apa": {
       "org": "Bundesinstitut für Öffentliche Gesundheit",
       "url": "https://shop.bioeg.de/pdf/20411800.pdf"
-    }
+    },
+    "kopie": "buecher/bzga-gesund-und-munter-18-zaehne.pdf"
   },
   {
     "id": "bzgm22",
@@ -29365,7 +29735,8 @@
     "apa": {
       "org": "Bundesinstitut für Öffentliche Gesundheit",
       "url": "https://shop.bioeg.de/pdf/20412200.pdf"
-    }
+    },
+    "kopie": "buecher/bzga-gesund-und-munter-22-sinne.pdf"
   },
   {
     "id": "bzgm29",
@@ -29383,7 +29754,8 @@
     "apa": {
       "org": "Bundesinstitut für Öffentliche Gesundheit",
       "url": "https://shop.bioeg.de/pdf/20412900.pdf"
-    }
+    },
+    "kopie": "buecher/bioeg-gesund-und-munter-29-dem-leben-auf-der-spur.pdf"
   },
   {
     "id": "iabc25",
@@ -29401,7 +29773,8 @@
     "apa": {
       "org": "Internet-ABC e. V.",
       "url": "https://www.internet-abc.de/fileadmin/user_upload/categories/for_kids/20250818-Lernmodul-Handbuch-E-Book.pdf"
-    }
+    },
+    "kopie": "buecher/internet-abc-2025-lernmodul-handbuch.pdf"
   },
   {
     "id": "wag14",
@@ -29420,7 +29793,7 @@
       "org": "kassel university press",
       "url": "https://www.pedocs.de/volltexte/2024/30654/pdf/Wagener_2014_Kreatives_Schreiben.pdf"
     },
-    "web": true
+    "kopie": "buecher/wagener-2014-kreatives-schreiben-im-religionsunterricht.pdf"
   },
   {
     "id": "iqshld",
@@ -29439,7 +29812,7 @@
       "org": "Ministerium für Bildung, Wissenschaft und Kultur des Landes Schleswig-Holstein",
       "url": "https://fachportal.lernnetz.de/files/Fachanforderungen%20und%20Leitf%C3%A4den/Grundschule_Primarstufe/Leitf%C3%A4den%20barrierearm/Leitfaden_Deutsch_GS_barrierearm.pdf"
     },
-    "web": true
+    "kopie": "buecher/iqsh-2018-leitfaden-deutsch-primarstufe.pdf"
   },
   {
     "id": "bzgred",
@@ -29458,7 +29831,75 @@
       "org": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
       "url": "https://shop.bioeg.de/pdf/13660300.pdf"
     },
-    "web": true
+    "seitenkarte": {
+      "4": 3,
+      "5": 3,
+      "6": 4,
+      "7": 4,
+      "8": 5,
+      "9": 5,
+      "10": 6,
+      "11": 6,
+      "12": 7,
+      "13": 7,
+      "14": 8,
+      "15": 8,
+      "16": 9,
+      "17": 9,
+      "18": 10,
+      "19": 10,
+      "20": 11,
+      "21": 11,
+      "22": 12,
+      "23": 12,
+      "24": 13,
+      "25": 13,
+      "26": 14,
+      "27": 14,
+      "28": 15,
+      "29": 15,
+      "30": 16,
+      "31": 16,
+      "32": 17,
+      "33": 17,
+      "34": 18,
+      "35": 18,
+      "36": 19,
+      "37": 19,
+      "38": 20,
+      "39": 20,
+      "40": 21,
+      "41": 21,
+      "42": 22,
+      "43": 22,
+      "44": 23,
+      "45": 23,
+      "46": 24,
+      "47": 24,
+      "48": 25,
+      "49": 25,
+      "50": 26,
+      "51": 26,
+      "52": 27,
+      "53": 27,
+      "54": 28,
+      "55": 28,
+      "56": 29,
+      "57": 29,
+      "58": 30,
+      "59": 30,
+      "60": 31,
+      "61": 31,
+      "62": 32,
+      "63": 32,
+      "64": 33,
+      "65": 33,
+      "66": 34,
+      "67": 34,
+      "68": 35,
+      "69": 35
+    },
+    "kopie": "buecher/bioeg-2025-lass-uns-drueber-reden.pdf"
   },
   {
     "id": "strk25",
@@ -29477,7 +29918,8 @@
       "org": "Verlag Barbara Budrich",
       "url": "https://www.pedocs.de/volltexte/2025/33619/pdf/Struck_Warburg_2025_Sexuelle_Bildung.pdf"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/pedocs-strk25.pdf"
   },
   {
     "id": "lwfpap",
@@ -29496,7 +29938,7 @@
       "org": "Bayerische Landesanstalt für Wald und Forstwirtschaft",
       "url": "https://www.lwf.bayern.de/mam/cms04/biodiversitaet/dateien/a89_papier_ist_nicht_gleich_papier.pdf"
     },
-    "web": true
+    "kopie": "buecher/zollner-croll-2012-papier-ist-nicht-gleich-papier.pdf"
   },
   {
     "id": "pwwolle",
@@ -29792,7 +30234,8 @@
       "org": "kindergesundheit-info.de",
       "url": "https://www.kindergesundheit-info.de/fileadmin/user_upload/kindergesundheit-info.de/sonnenschutz-kinder_BZgA_kindergesundheit-info.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubaohr",
@@ -29851,7 +30294,8 @@
       "url": "https://www.sdw.de/fileadmin/Bundesverband/01_Dateien/Infobl%C3%A4tter/Faltblatt_Rosskastanie.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "klxuhr",
@@ -29910,7 +30354,8 @@
       "org": "Unabhängige Beauftragte für Fragen des sexuellen Kindesmissbrauchs",
       "url": "https://www.bmbfsfj.bund.de/resource/blob/205076/86b02cfd693f01c8e910017e7151a83d/was-kann-ich-tun-bei-vermutung-und-verdacht-heft-02-data.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "klxamsel",
@@ -30030,7 +30475,8 @@
       "url": "https://www.klicksafe.de/fileadmin/cms/download/Material/Was-tun-bei-Cybermobbing_Tipps-Jugendliche_klicksafe.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "shsucht",
@@ -30089,7 +30535,8 @@
       "url": "https://li.hamburg.de/resource/blob/652662/b5de83e636170edaeb28f0f5d8a9f41d/pdf-tippliste-holzwerkzeuge-data.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "krauter20",
@@ -30108,7 +30555,8 @@
       "org": "Anne Krauter, in: Arts in Context (transcript)",
       "url": "https://arbor.bfh.ch/bitstreams/3bdd437d-bee0-4f98-b179-cf1b5d9221ab/download"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "klxkunst",
@@ -30148,7 +30596,8 @@
       "url": "https://blog.zhdk.ch/werkstattlehre/files/2025/02/Papierwerkstatt_Z-Tech-Kurs_Laufrichtung.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "jntoorig",
@@ -30188,7 +30637,8 @@
       "url": "https://stadt.winterthur.ch/themen/leben-in-winterthur/bildung-und-schule/schulische-unterstuetzung/therapien/psychomotorik-therapie/ideen-fuer-zuhause/idee-fuer-zu-hause/schneidetraining-fuer-zuhause.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "gramadj",
@@ -30347,7 +30797,8 @@
       "zusatz": "Online-Fassung auf dem Publikationsserver der Universität Regensburg; abgerufen am 23.12.2026",
       "url": "https://epub.uni-regensburg.de/16735/1/Rinderkopf.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwdsbrief",
@@ -30413,7 +30864,8 @@
       "zusatz": "Verlagsleseprobe; abgerufen am 23.12.2026",
       "url": "https://api.pageplace.de/preview/DT0400.9783110376531_A33653787/preview-9783110376531_A33653787.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "apuzcomic",
@@ -30434,7 +30886,8 @@
       "zusatz": "Themenheft mit Beiträgen u. a. von A. C. Knigge und C. Gundermann; abgerufen am 23.12.2026",
       "url": "https://www.bpb.de/system/files/dokument_pdf/APuZ_2014-33-34_online.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bruegsil",
@@ -30457,7 +30910,8 @@
         "Brügelmann, H."
       ]
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/pedocs-bruegsil.pdf"
   },
   {
     "id": "erzfaeh",
@@ -30470,17 +30924,18 @@
     "fach": "deutsch",
     "seiten": 10,
     "versatz": 0,
+    "kopieVersatz": 2,
     "drive": "",
-    "pdf": "https://www.uni-potsdam.de/fileadmin/projects/inklusion/PDFs/ZEIF-Blog/Gerlach_2016_Erzaehlfaehigkeit.pdf",
+    "pdf": "https://doi.org/10.25932/publishup-66910",
     "apa": {
       "autoren": [
         "Gerlach, T."
       ],
       "verlag": "Potsdamer Zentrum für empirische Inklusionsforschung (ZEIF)",
       "zusatz": "ZEIF-Beitrag Nr. 4; abgerufen am 23.12.2026",
-      "url": "https://www.uni-potsdam.de/fileadmin/projects/inklusion/PDFs/ZEIF-Blog/Gerlach_2016_Erzaehlfaehigkeit.pdf"
+      "url": "https://doi.org/10.25932/publishup-66910"
     },
-    "web": true
+    "kopie": "buecher/gerlach-2016-erzaehlfaehigkeit-im-grundschulalter.pdf"
   },
   {
     "id": "ohlh11",
@@ -30503,7 +30958,8 @@
       "zusatz": "Schweizerische Zeitschrift für Bildungswissenschaften, 33(2); abgerufen am 23.12.2026",
       "url": "https://www.pedocs.de/volltexte/2014/8617/pdf/SZBW_2011_2_Ohlhus_Kontextuelle_und_literarische_Ressourcen.pdf"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/pedocs-ohlh11.pdf"
   },
   {
     "id": "gramprt",
@@ -30548,7 +31004,8 @@
       "zusatz": "Rostocker Lehrimpulse Nr. 13; abgerufen am 23.12.2026",
       "url": "https://rosdok.uni-rostock.de/file/rosdok_document_0000026723/rosdok_derivate_0000225924/Lewandowski_Fabeln_2026.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "spiaesop",
@@ -30571,7 +31028,8 @@
       "zusatz": "In G. Butzer & H. Zapf (Hrsg.), Interpretationen großer Werke der Literatur, Band 13 (Leseprobe); abgerufen am 23.12.2026",
       "url": "https://ebooks-fachzeitungen-de.ciando.com/img/books/extract/3772055443_lp.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "sikwolf",
@@ -30842,7 +31300,8 @@
       "zusatz": "In J. Gras & R. Schieferdecker (Hrsg.), Einführung in Qualitative Sozialforschung (S. 122–141). DOI 10.25656/01:33850",
       "url": "https://www.pedocs.de/volltexte/2025/33850/pdf/Kreuz_2025_Gespraechsanalyse_Why_that_now.pdf"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/pedocs-kreuz25.pdf"
   },
   {
     "id": "fiehl17",
@@ -30865,7 +31324,8 @@
       "zusatz": "In S. Hauser & M. Luginbühl (Hrsg.), Gesprächskompetenz in schulischer Interaktion (S. 16–37)",
       "url": "https://zenodo.org/records/5779422/files/A_2017_Gespraechskompetenz_in_schulischer_Interaktion.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "gramloku",
@@ -30974,7 +31434,8 @@
       "zusatz": "DGUV Information 202-090; Januar 2012, aktualisierte Fassung Oktober 2018; abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/20"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ewerskjl",
@@ -31197,7 +31658,8 @@
       "zusatz": "Überarbeitete Fassung auf pedocs, https://doi.org/10.25656/01:16920; abgerufen am 23.12.2026",
       "url": "https://www.pedocs.de/volltexte/2019/16920/pdf/Ehm_2018_simpel_aber_doch_komplex_A.pdf"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/pedocs-ehm18.pdf"
   },
   {
     "id": "haerste14",
@@ -31221,7 +31683,8 @@
         "Steinbrenner, M."
       ]
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/pedocs-haerste14.pdf"
   },
   {
     "id": "grimmwkhm",
@@ -31310,7 +31773,8 @@
       "org": "Bundeszentrale für politische Bildung",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bpbnetz",
@@ -31332,7 +31796,8 @@
       "org": "Bundeszentrale für politische Bildung",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bpbglos",
@@ -31815,7 +32280,8 @@
       "zusatz": "Vorlesungsskript, Wintersemester 2018/19; abgerufen am 23.12.2026",
       "url": "http://gallmann.uni-jena.de/Ortho/V_Eszettgeschichte_Skript.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bmbflese",
@@ -31843,7 +32309,8 @@
       "zusatz": "Online auf pedocs.de; abgerufen am 23.12.2026",
       "url": "https://www.pedocs.de/volltexte/2023/25990/pdf/BMBF_2005_Foerderung_von_Lesekompetenz.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "pkpdiag",
@@ -31865,7 +32332,8 @@
       "org": "PRIMAKOM",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "kmkgram",
@@ -31886,7 +32354,8 @@
       "zusatz": "Von der Kultusministerkonferenz am 7. November 2019 zustimmend zur Kenntnis genommen. https://doi.org/10.14618/kmk_gra_fachausdruecke_2020",
       "url": "https://grammis.ids-mannheim.de/pdf/sgt/Verzeichnis_grammatischer_Fachausdruecke_180220.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "gramsmod",
@@ -32465,7 +32934,8 @@
       "verlag": "Empirische Sonderpädagogik, 10(3), 294–310",
       "url": "https://www.pedocs.de/volltexte/2019/16599/pdf/ESP_2018_3_Hennes_et_al_Schreibkompetenz_diagnostizieren.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lindau21",
@@ -32487,7 +32957,8 @@
       "zusatz": "peDOCS; abgerufen am 23.12.2026",
       "url": "https://www.pedocs.de/volltexte/2021/22806/pdf/Lindauer_2021_Textproduktion_von_schwach.pdf"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/pedocs-lindau21.pdf"
   },
   {
     "id": "gramstd",
@@ -32555,7 +33026,8 @@
       "zusatz": "2. Auflage",
       "url": "https://www.bpb.de/system/files/dokument_pdf/bpb_Spicker_36_Nationale_Minderheiten_chronologisch_A4_WEB_0.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "mpfschr",
@@ -32576,7 +33048,8 @@
       "zusatz": "Max Planck Forschung 4/2022, S. 22–23; abgerufen am 23.12.2026",
       "url": "https://www.mpg.de/19685225/S004_Infografik_022-023.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwdslaut",
@@ -32754,7 +33227,8 @@
       "ohneJahr": true,
       "url": "https://www.kinderundjugendmedien.de/images/fachlexikon/fachdidaktik/pdf/theater.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwdsszen",
@@ -33175,7 +33649,8 @@
       "zusatz": "Online auf pedocs.de; abgerufen am 23.12.2026",
       "url": "https://www.pedocs.de/volltexte/2019/17152/pdf/Didaktik_Deutsch_2014_37_Lauer-Schmaltz_et-al_Lautlesetandems_in_der_Grundschule.pdf"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/pedocs-lauers14.pdf"
   },
   {
     "id": "rhetred",
@@ -33200,7 +33675,8 @@
       "zusatz": "Leseprobe; abgerufen am 23.12.2026",
       "url": "https://beckassets.blob.core.windows.net/product/other/23947/978-3-476-02165-6_leseprobe.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "grampse",
@@ -33766,7 +34242,8 @@
       ],
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "mahdiv11",
@@ -33830,7 +34307,8 @@
       "url": "https://primakom.dzlm.de/primafiles/uploads/Dokumente/EbeneFiguren_Hintergrund_Tabelle%20Haus%20der%20Vierecke.pdf",
       "org": "PriMakom"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "spkreis",
@@ -34207,7 +34685,8 @@
       "url": "https://www.uni-bremen.de/fileadmin/user_upload/fachbereiche/fb3/appanalysis/PlatonischeKoerper.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "spkkeg",
@@ -34298,7 +34777,8 @@
       ],
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ptbelle",
@@ -34385,7 +34865,8 @@
       "url": "https://www.tu-ilmenau.de/fileadmin/Bereiche/IA/telematik/Lehre/Programmierung_und_Algorithmen/WS_2025/02_Grundkonzepte-2Up.pdf",
       "org": "Technische Universität Ilmenau"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwdsdebug",
@@ -34498,7 +34979,8 @@
       ],
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "rothsa3",
@@ -34522,7 +35004,8 @@
       ],
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "pkpsubgv",
@@ -34648,7 +35131,8 @@
       "url": "https://mahiko.dzlm.de/sites/mahiko/files/uploads/3_schuljahr/schriftlicheSubtraktion/pdf/zr1000_schriftliche_subtraktion_entbundeln_ubung_2.pdf",
       "zusatz": "abgerufen am 23.12.2026"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "motzer11",
@@ -34735,7 +35219,8 @@
       "url": "https://home.ph-freiburg.de/deisslerfr/geometrie/export_pdf_ss05/skript05-Kapitel3.pdf",
       "org": "Pädagogische Hochschule Freiburg"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "brepark",
@@ -34757,7 +35242,8 @@
       "org": "Universität Bremen, Fachbereich Mathematik",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "kitpark",
@@ -34779,7 +35265,8 @@
       "org": "Karlsruher Institut für Technologie, Didaktik der Mathematik",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "sppp",
@@ -34869,7 +35356,8 @@
         "Roth, J."
       ]
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "pkaseph",
@@ -34890,7 +35378,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/gesamtes_Material/Arithemtikunterricht_in_der_Schuleingangsphase.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "pmrdh",
@@ -35132,7 +35621,8 @@
       ],
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "spamph",
@@ -35538,7 +36028,8 @@
       "url": "https://landesplanung.hessen.de/sites/landesplanung.hessen.de/files/2026-02/regionaldaten.pdf",
       "org": "Landesplanung Hessen"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "hewist",
@@ -35559,7 +36050,8 @@
       "url": "https://statistik.hessen.de/sites/statistik.hessen.de/files/2026-06/2026_poster_wirtschaftsstruktur_statistikhessen.pdf",
       "org": "Hessisches Statistisches Landesamt"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bpbhe",
@@ -35603,7 +36095,8 @@
       "url": "https://www.hlnug.de/fileadmin/dokumente/geologie/geologie/flyer_GUEK_2009_final_screen.pdf",
       "org": "Hessisches Landesamt für Umwelt und Geologie"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "hlvogel",
@@ -35625,7 +36118,8 @@
       "org": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "hlschief",
@@ -35647,7 +36141,8 @@
       "org": "Hessisches Landesamt für Umwelt und Geologie",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "hlklima",
@@ -35668,7 +36163,8 @@
       "url": "https://www.hlnug.de/fileadmin/dokumente/klima/Klimareport_Hessen_2024.pdf",
       "org": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubahe",
@@ -35711,7 +36207,8 @@
       "url": "https://hessischer-landtag.de/sites/default/files/dateien/2026-05/HL_Verfassung_Apr2026_final_web_2.pdf",
       "org": "Hessischer Landtag"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "hemuehl",
@@ -35734,7 +36231,8 @@
         "Mühlhausen, W."
       ]
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bfnbuche",
@@ -35844,7 +36342,8 @@
       "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Rechtsgrundlagen/Gesetze_8.WP/2022_07_Landesverfassung_LV.pdf",
       "org": "Land Sachsen-Anhalt"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "lsanat",
@@ -35943,7 +36442,8 @@
         "Radke, G."
       ]
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "thverf",
@@ -35964,7 +36464,8 @@
       "url": "https://www.thueringer-landtag.de/fileadmin/user_upload/Verf_TH.pdf",
       "org": "Freistaat Thüringen"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "thbev25",
@@ -35985,7 +36486,8 @@
       "url": "https://statistik.thueringen.de/presse/2026/pr_111_26.pdf",
       "org": "Thüringer Landesamt für Statistik"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dsstadt",
@@ -36028,7 +36530,8 @@
       "url": "https://www.umweltbundesamt.de/system/files/medien/421/dokumente/16_thueringen.pdf",
       "org": "Umweltbundesamt",
       "ohneJahr": true
-    }
+    },
+    "leser": true
   },
   {
     "id": "bfnthb",
@@ -36521,7 +37024,8 @@
       ],
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dsnat",
@@ -37005,7 +37509,8 @@
       "zusatz": "Neugefasst durch Bekanntmachung vom 16.12.1980, zuletzt geändert durch Art. 13 des Gesetzes vom 20.05.2026; abgerufen am 23.12.2026",
       "url": "https://www.gesetze-im-internet.de/patg/PatG.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "nsfnet",
@@ -37367,7 +37872,8 @@
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/3102",
       "org": "Deutsche Gesetzliche Unfallversicherung"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dmfahr",
@@ -37389,7 +37895,8 @@
       "org": "Deutsches Museum",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubarad",
@@ -37454,7 +37961,8 @@
       "zusatz": "Ausgabe Dezember 2020; abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/324"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "gans03",
@@ -37649,7 +38157,8 @@
       "verlag": "Umweltbundesamt, Dessau-Roßlau",
       "url": "https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-10/157_2026_TEXTE.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "spwkn",
@@ -37714,7 +38223,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://zeitgeschichte-digital.de/doks/files/2902/docupedia_dipper_periodisierung_v1_de_2025.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "tenorth14",
@@ -38058,7 +38568,8 @@
       "zusatz": "Broschüre; abgerufen am 23.12.2026",
       "url": "https://www.umweltbundesamt.de/system/files/medien/421/publikationen/unserefluesse_online_04e.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubaostz",
@@ -38291,7 +38802,8 @@
       "url": "https://www.gesetze-im-internet.de/bartschv_2005/BArtSchV.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "tschg2",
@@ -38359,7 +38871,8 @@
       "zusatz": "Schriftenreihe Band 10450; abgerufen am 23.12.2026",
       "url": "https://www.bpb.de/system/files/dokument_pdf/SR_10450_Haben_Tiere_Rechte_ba.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "leidm",
@@ -38608,7 +39121,8 @@
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/759",
       "org": "Deutsche Gesetzliche Unfallversicherung"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bnetza110",
@@ -38653,7 +39167,8 @@
         "von der Ohe, W."
       ]
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "nabuins",
@@ -38737,7 +39252,8 @@
       "url": "https://www.bpb.de/system/files/dokument_pdf/IzPB_344_Digitalisierung_barrierefrei.pdf",
       "org": "Bundeszentrale für politische Bildung"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bpbsuch",
@@ -38912,7 +39428,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/221010_uba_fb_wasserrichtlinie_bf.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bfnkrebs",
@@ -38932,7 +39449,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://www.bfn.de/sites/default/files/2025-07/EU-VO-Art-19_MMB-Decapoda-spp_Version-2019-05.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubaspin",
@@ -38996,7 +39514,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/3604/102-602-pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwkoch",
@@ -39579,7 +40098,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://doks.zeitgeschichte-digital.de/doks/files/323/docupedia_moller_erinnerung_gedaechtnis_v1_de_2010.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubaver",
@@ -39888,7 +40408,8 @@
       "org": "Bundeszentrale für politische Bildung",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "kim24",
@@ -40037,7 +40558,8 @@
       "url": "https://www.bpb.de/system/files/dokument_pdf/5675_akt_falter_kinderrechte_aufl5_vs.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bzgtrau",
@@ -40059,7 +40581,8 @@
       "url": "https://shop.bioeg.de/pdf/16100102.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwkas",
@@ -40210,7 +40733,8 @@
       "zusatz": "Stand Januar 2026; abgerufen am 23.12.2026",
       "url": "https://www.umweltbundesamt.de/system/files/document/Factsheet_Sortierung_LVP.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubavp",
@@ -40319,7 +40843,8 @@
         "Riemann, A."
       ]
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubapap",
@@ -40382,7 +40907,8 @@
       "url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2020_abfaelle_im_haushalt_bf.pdf",
       "org": "Umweltbundesamt"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ueko14",
@@ -40450,7 +40976,8 @@
       ],
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bpbsdgd",
@@ -40545,7 +41072,8 @@
       "verlag": "Zeitschrift für Didaktik der Naturwissenschaften, 22, 215–229",
       "url": "https://doi.org/10.1007/s40573-016-0051-2"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/pedocs-werne16.pdf"
   },
   {
     "id": "ubaessen",
@@ -41059,7 +41587,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://www.bfn.de/sites/default/files/2025-07/EU-VO-Art-19_MMB-Ondatra-zibethicus_Version-2019-05.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "nprobben",
@@ -41104,7 +41633,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://www.umweltbundesamt.de/system/files/medien/6232/dokumente/ifeu_2020_oekologische-fussabdruecke-von-lebensmitteln.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "sgb7p8",
@@ -41212,7 +41742,8 @@
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/2948",
       "org": "Deutsche Gesetzliche Unfallversicherung"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dguvanh",
@@ -41233,7 +41764,8 @@
       "url": "https://www.dguv.de/medien/inhalt/mediencenter/pm/pressearchiv/2025/quartal_4/dguv_infografik_sichtbarkeit-von-personen-bei-dunkelheit.pdf",
       "org": "Deutsche Gesetzliche Unfallversicherung"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "leiuboot",
@@ -41300,7 +41832,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/B/Bewegung/Nationale-Empfehlungen-fuer-Bewegung-und-Bewegungsfoerderung-2016.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dlrbahn",
@@ -41432,7 +41965,8 @@
       "url": "https://www.haus-der-astronomie.de/3844699/UiaB-Kapitel-Der-Mond.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "leimon",
@@ -41758,7 +42292,8 @@
       "zusatz": "Ausgabe Dezember 2012; abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/313"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "leilad",
@@ -41846,7 +42381,8 @@
         "Seewald, U."
       ]
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "skwisch",
@@ -42220,7 +42756,8 @@
         "Richter, S."
       ]
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bpbrasse",
@@ -42288,7 +42825,8 @@
         "Gugel, G."
       ]
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dlrflug",
@@ -42500,7 +43038,8 @@
       "zusatz": "UmSoRess Steckbrief im Auftrag des Umweltbundesamtes; abgerufen am 23.12.2026",
       "url": "https://www.umweltbundesamt.de/system/files/medien/378/dokumente/umsoress_kurzsteckbrief_ramsar_final.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "spwoba",
@@ -42946,7 +43485,8 @@
       "zusatz": "Fachbereich Aktuell FBEH-007, Stand 01.02.2019; abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/3576"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "zmputz",
@@ -43009,7 +43549,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://www.geschichte.uni-rostock.de/storages/uni-rostock/Alle_PHF/HI/Studium/Starthilfe/Downloadbereich/2025/Merkblatt-Historische-Chronologie_2025.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dlrwoche",
@@ -43096,7 +43637,8 @@
       "url": "https://www.dlr.de/de/ar/downloads/dokumente/rn/Schulinfo_Navigation.pdf/@@download/file/Schulinfo_Navigation.pdf",
       "org": "Deutsches Zentrum für Luft- und Raumfahrt"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwdutc",
@@ -43289,7 +43831,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://www.umweltbundesamt.de/system/files/medien/376/publikationen/bwih_paedagogisches_begleitheft.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubabtyp",
@@ -43374,7 +43917,8 @@
       "zusatz": "Mitteilung Nr. 001/2016 vom 4. Januar 2016",
       "url": "https://www.bfr.bund.de/cm/343/selbst-hergestellte-kraeuteroele-und-in-oel-eingelegte-gemuese-bergen-gesundheitliche-risiken.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "spkons",
@@ -43443,7 +43987,8 @@
       "zusatz": "TEXTE 117/2024",
       "url": "https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/117_2024_texte_oekologische_bewertung_textiler_fasern.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "spbeizen",
@@ -43528,7 +44073,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://www.umweltbundesamt.de/system/files/medien/pdfs/faqs-pak.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dguvpfl",
@@ -43548,7 +44094,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1384"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "giaether",
@@ -43635,7 +44182,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1546"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dguv3",
@@ -43656,7 +44204,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1052"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "giplatz",
@@ -44018,7 +44567,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1383"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubabtp",
@@ -44059,7 +44609,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://www.bfn.de/sites/default/files/2021-04/PK_Gruenlandpapier_30.06.2014_final_layout_barrierefrei_0.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "nabuheck",
@@ -44142,7 +44693,8 @@
       "url": "https://www.umweltbundesamt.de/system/files/medien/1/dokumente/jki_nuetzlinge_zu_kaufen.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "nabunutz",
@@ -44334,7 +44886,8 @@
       "zusatz": "Informationsblatt, Stand 11.10.2023 laut Dateiname; abgerufen am 23.12.2026",
       "url": "https://www.bundessortenamt.de/bsa/media/Files/Saatgut/P1_Amateursorten_20231011.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwdrill",
@@ -44396,7 +44949,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/2776"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwkodex",
@@ -44607,7 +45161,8 @@
       "zusatz": "Hintergrundpapier März 2026",
       "url": "https://www.umweltbundesamt.de/system/files/medien/479/publikationen/2026-03/UBA_Erneuerbare%20Energien%20in%20Deutschland%202025.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubaenhh",
@@ -44627,7 +45182,8 @@
       "zusatz": "Stand Juli 2013",
       "url": "https://www.umweltbundesamt.de/system/files/medien/381/publikationen/energiesparen-im-haushalt.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwdswg",
@@ -44692,7 +45248,8 @@
       ],
       "verlag": "Bundesamt für Bevölkerungsschutz, Kulturgüterschutz (Merkblätter)"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dmeck",
@@ -44735,7 +45292,8 @@
       "zusatz": "Ausgabe Oktober 2020",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/3642"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dworigami",
@@ -44804,7 +45362,8 @@
       "zusatz": "Papiertechnische Stiftung (PTS), Online-Ausgabe; abgerufen am 23.12.2026",
       "url": "https://www.ptspaper.de/fileadmin/user_upload/Aktuelles/Veroeffentlichungen/Veroeffentlichungen_2023/202301_WPN_online__A._Nikowski__K._Roeber__B._Hiller__F._Schlimpert__Prof._Dr.-Ing._E._Herzau.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwfaser",
@@ -45142,7 +45701,8 @@
       "zusatz": "Nachdruck November 2021; abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/320"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dguv53",
@@ -45162,7 +45722,8 @@
       "zusatz": "Online; abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1535"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "spsens",
@@ -45369,7 +45930,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://www.umweltbundesamt.de/system/files/medien/479/publikationen/240506_uba_rg_gesund_und_umweltfreundlich_einrichten_rz.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dg209044",
@@ -45389,7 +45951,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/496"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwsplint",
@@ -45491,7 +46054,8 @@
       "url": "https://www.umweltbundesamt.de/system/files/medien/367/dokumente/hintergrundpapier_anhang28_papier_pappe.pdf",
       "zusatz": "abgerufen am 23.12.2026"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubafaq",
@@ -45511,7 +46075,8 @@
       "url": "https://www.umweltbundesamt.de/system/files/medien/6232/publikationen/faq_recyclingpapier_2022.pdf",
       "zusatz": "abgerufen am 23.12.2026"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dmschaef",
@@ -45851,7 +46416,8 @@
       "url": "https://www.deutsches-museum.de/assets/Museumsinsel/Programm/Schulklassenprogramme/Primarstufe/Bruecke/Handout_Brueckenbau_MoDFinal.pdf",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwmessen",
@@ -46291,7 +46857,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://www.umweltbundesamt.de/system/files/medien/479/publikationen/uba_rg_gesund_und_umweltfreundlich_renovieren_bf.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dgfbfh4",
@@ -46311,7 +46878,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/3711"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwdina0",
@@ -46374,7 +46942,8 @@
       "zusatz": "Broschüre, 1. Auflage November 2012; Redaktion: Forum Ökologie & Papier und FUPS; abgerufen am 23.12.2026",
       "url": "https://www.umweltbundesamt.de/system/files/medien/378/publikationen/papier_-_wald_und_klima_schuetzen-reichart_1.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwskizze",
@@ -46479,7 +47048,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "ohneJahr": true
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "sprob",
@@ -46520,7 +47090,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/299"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dg202038",
@@ -46540,7 +47111,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1401"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwschlpa",
@@ -46687,7 +47259,8 @@
       "zusatz": "Ausgabe November 2022; abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/855"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "leiundod",
@@ -46961,7 +47534,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1434"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dguvholz",
@@ -46981,7 +47555,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/13"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "sgbsieben",
@@ -47090,7 +47665,8 @@
       ],
       "verlag": "Beltz Juventa"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bpbbazil",
@@ -47113,7 +47689,8 @@
       ],
       "verlag": "Aus Politik und Zeitgeschichte 8/2010, Bundeszentrale für politische Bildung"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwwinkm",
@@ -47241,7 +47818,8 @@
       "zusatz": "30.12.2025; abgerufen am 23.12.2026",
       "url": "https://www.dwd.de/DE/presse/pressemitteilungen/DE/2025/20251230_pm_jahr-2025.pdf?__blob=publicationFile&v=4"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubapevab",
@@ -47262,7 +47840,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://www.umweltbundesamt.de/system/files/medien/384/bilder/dateien/3_abb_pev-energietraeger_2025-12-18.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwdampfm",
@@ -47501,7 +48080,8 @@
       ],
       "verlag": "Deutscher Wetterdienst"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwpromet",
@@ -47524,7 +48104,8 @@
       ],
       "verlag": "Deutscher Wetterdienst"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwgewaes",
@@ -47569,7 +48150,8 @@
       "zusatz": "EINS 22; abgerufen am 23.12.2026",
       "url": "https://www.bpb.de/system/files/dokument_pdf/BPB_Wasgeht_Tier_SH_web_einzeln_0.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwdsdomz",
@@ -47655,7 +48237,8 @@
       "zusatz": "Berlin; DOI 10.25656/01:20441",
       "url": "https://www.pedocs.de/volltexte/2020/20441/pdf/Valtin_2020_Was_Kinder_und_Jugendliche.pdf"
     },
-    "web": true
+    "web": true,
+    "kopie": "buecher/pedocs-valtin20.pdf"
   },
   {
     "id": "ubamzb",
@@ -47680,7 +48263,8 @@
       "zusatz": "TEXTE 139/2021; abgerufen am 23.12.2026",
       "url": "https://www.umweltbundesamt.de/system/files/medien/479/publikationen/texte_139-2021_oekologische_typisierung_der_aquatischen_makrofauna_und_flora_deutschlands.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "ubaneo",
@@ -47705,7 +48289,8 @@
       "zusatz": "Texte 25/02; abgerufen am 23.12.2026",
       "url": "https://www.umweltbundesamt.de/system/files/medien/publikation/long/2141.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "spcasein",
@@ -47924,7 +48509,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://www.umweltbundesamt.de/system/files/medien/publikation/long/3683.pdf"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dguvbus",
@@ -47945,7 +48531,8 @@
       "zusatz": "abgerufen am 23.12.2026",
       "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1408"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwelast",
@@ -48135,7 +48722,8 @@
       "org": "Umweltbundesamt",
       "verlag": "Umweltbundesamt, Dessau"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwwelk",
@@ -48286,7 +48874,8 @@
       ],
       "verlag": "Selbstverlag des Deutschen Wetterdienstes"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "dwpara",
@@ -48331,7 +48920,8 @@
       ],
       "verlag": "Bundeszentrale für politische Bildung"
     },
-    "web": true
+    "web": true,
+    "leser": true
   },
   {
     "id": "bpbindrev",
