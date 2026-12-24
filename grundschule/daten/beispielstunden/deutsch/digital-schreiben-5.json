@@ -1,0 +1,798 @@
+{
+ "thema": "deutsch/digital-schreiben",
+ "titel": "Mein Text im Netz: Wem gehört er und wer darf Ja sagen?",
+ "kurz": "Die Kinder ordnen Fälle zum Veröffentlichen, tippen ihren Text fertig, wählen einen Namen und bitten ihre Eltern um Erlaubnis.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eigene Texte nach Beachtung von Datenschutz und Urheberrecht für die Veröffentlichung vorbereiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-12",
+    "t": "eigene Texte (z. B. Klassenblog, Schulwebsite, E-Mail, Kommentare) unter Beachtung von Datenschutz und Urheberrecht veröffentlichen"
+   }
+  },
+  "grobziel2": "Eigene Auffassungen zur Veröffentlichung in der Gruppe mit Gründen vertreten",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "sach"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "eigene Anliegen und Auffassungen argumentativ vertreten"
+   }
+  },
+  "kinderziel": "Heute entscheide ich, ob und wie mein Text erscheinen darf, und wer Ja sagen muss.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Feldern „geht“, „erst fragen“ und „geht nicht“",
+     "mass": "mit einem Grund",
+     "inhalt": "die Fälle zum Veröffentlichen",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit Ampelkarten bei fünf Fällen und dem Satzanfang „Das geht nicht, weil …“",
+     "erw": "bei allen acht Fällen mit einem Vergleich zweier Fälle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem eigenen kurzen Text",
+     "mass": "am Gerät mit Tastatur und Löschtaste",
+     "inhalt": "den eigenen Text",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "vier Sätze abtippen und drei Fehler verbessern",
+     "erw": "Absätze setzen, die Rechtschreibprüfung prüfen und selbst nachlesen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für den eigenen Text",
+     "mass": "selbst und ohne Begründungspflicht",
+     "inhalt": "den Namen unter dem Text",
+     "op": "festlegen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen einer Möglichkeit",
+     "erw": "und zwei Folgen der Wahl nennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Freigabezettel",
+     "mass": "mit was, wo, welchem Namen, Widerruf und dem Hinweis auf Schweigen",
+     "inhalt": "eine Bitte um Erlaubnis",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Satzanfängen",
+     "erw": "mit eigenen Worten und dem Hinweis, dass Ja widerrufbar ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Redaktionssitzung",
+     "mass": "mit Verweis auf die Regel",
+     "inhalt": "die Auswahl der Texte",
+     "op": "begründen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen des eigenen Textes auf „wartet“ oder „bleibt privat“",
+     "erw": "mit drei Redaktionsregeln und je einem Grund"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Wem gehört der Regenwurm?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt eine erfundene Klassenseite auf: die Geschichte „Der Regenwurm Rudi“, darunter „von Lena“. Zeigt dann Mikas Heft mit derselben Geschichte und wartet.\nFragt: „Was stimmt hier nicht?“ Sammelt.\nFragt: „Wem gehört die Geschichte? Wer darf sagen, dass sie ins Netz kommt?“\nSchreibt an: „Heute entscheiden wir als Redaktion, was auf unsere Seite darf.“",
+    "kinder": "Lesen und vergleichen: „Das ist Mikas Geschichte.“ „Lena hat ihren Namen drunter.“\nVermuten: „Mika muss Ja sagen.“ „Die Eltern auch?“\nNennen Folgen: „Mika ist sauer.“ „Alle denken, Lena kann das.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Erfundene Klassenseite",
+      "ref": "k1"
+     }
+    ],
+    "kommentar": "Ein erfundener Fall macht die Verletzung sichtbar, ohne ein Kind der Klasse hineinzuziehen.",
+    "kommentarAp": "Die Kinder dürfen zuerst empören, dann suchen sie Regeln. Das hält die Aufmerksamkeit."
+   },
+   {
+    "phase": "Verstehensphase 1: Geht, fragen oder nicht?",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Vierergruppe die acht Fallkarten und drei Felder „geht“, „erst fragen“, „geht nicht“: „Legt jede Karte und sagt laut weil.“ Verteilt die Rollen: Vorlesen, Legen, Begründen nachfragen, auf die Zeit achten.\nGeht herum und fragt: „Wer hat das gemacht? Wer müsste Ja sagen?“\nSammelt je Gruppe einen Fall, bei dem sie gestritten hat.\nSagt am Ende: „Wer einen Text geschrieben hat, darf mitbestimmen, ob und unter welchem Namen er erscheint. Und bei euch müssen auch die Eltern Ja sagen.“",
+    "kinder": "Lesen reihum je eine Karte vor und legen sie auf ein Feld.\nBegründen: „Das Gedicht ist aus einem Buch, das hat jemand anderes gemacht.“\nStreiten beim Spitznamen und beim Blumenfoto, einigen sich oder legen „erst fragen“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Fallkarten",
+      "ref": "k2"
+     },
+     {
+      "typ": "karten",
+      "name": "Sortierfelder",
+      "ref": "k3"
+     },
+     {
+      "typ": "karten",
+      "name": "Ampelkarten für die Basis",
+      "ref": "k4"
+     },
+     {
+      "typ": "karten",
+      "name": "Lösungen",
+      "ref": "k5"
+     }
+    ],
+    "kommentar": "Erst beim Legen mit „weil“ zeigt sich, ob ein Kind nach der Person fragt, die das Werk gemacht hat.",
+    "kommentarAp": "Die vier Rollen geben jedem Kind eine Aufgabe. Niemand schaut nur zu.",
+    "auftrag": [
+     "18 Minuten",
+     "Sortiert die acht Fälle und begründet.",
+     "Vierergruppe",
+     "Fallkarten, Ampelkarten, Satzanfänge",
+     "Fertig, wenn alle Karten liegen und jeder ein weil gesagt hat.",
+     "Gruppen nennen einen strittigen Fall",
+     "Fallkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Entscheidet fünf Fälle mit den Ampelkarten und dem Satzanfang „Das geht nicht, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sortiert alle acht Fälle und vergleicht zwei Fälle, bei denen sich die Antwort unterscheidet."
+     }
+    ]
+   },
+   {
+    "phase": "Erarbeitungsphase 2: Mein Text wird fertig",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt je Paar ein Gerät aus und lässt die vorbereiteten Texte aus den Heften abtippen. Zeigt kurz: Umschalttaste, Löschtaste, Speichern unter dem Vornamen.\nSagt: „Zehn Minuten tippt das eine, dann das andere. Das Partnerkind liest mit.“\nErinnert: „Das Programm findet nicht jeden Fehler.“",
+    "kinder": "Tippen ihren Text, verbessern Fehler und speichern.\nLesen beim Partner mit und zeigen auf Fehler, ohne selbst zu tippen.\nWechseln nach zehn Minuten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Geräte mit Textprogramm, Schreibhefte mit eigenen Texten"
+     }
+    ],
+    "kommentar": "Die fertige Datei macht aus der Frage nach der Veröffentlichung eine Frage nach etwas Eigenem.",
+    "kommentarAp": "Das Partnerkind darf zeigen, nicht tippen. So bleibt der Text beim Verfasser.",
+    "auftrag": [
+     "20 Minuten",
+     "Tippt euren eigenen Text fertig.",
+     "Zu zweit, abwechselnd",
+     "Partnerkind liest mit, Heft",
+     "Fertig, wenn der Text gespeichert ist.",
+     "Partnerkind liest einmal laut",
+     "Textdatei"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Tippt vier Sätze und verbessert gemeinsam mit dem Partnerkind drei Stellen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Tippt den ganzen Text mit Absätzen und liest nach der Rechtschreibprüfung selbst noch einmal."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Ampel-Gang",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest kurze Fälle vor: „Du schreibst den Namen deines Freundes ohne zu fragen in eine Geschichte.“\nSagt: „Grün: gehen auf der Stelle. Gelb: stehen und Arm heben. Rot: Arme kreuzen.“",
+    "kinder": "Zeigen die Farbe mit dem Körper und rufen ein kurzes „weil“.",
+    "medien": [],
+    "kommentar": "Die Bewegung wiederholt die Sortierung und lockert nach der Arbeit am Gerät.",
+    "kommentarAp": "Jedes Kind antwortet gleichzeitig, Unsicherheit bleibt unsichtbar."
+   },
+   {
+    "phase": "Entscheidungsphase: Welcher Name?",
+    "min": 7,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt vier Möglichkeiten auf: Vorname, voller Name, Fantasiename, ohne Namen.\nSagt: „Du darfst auch entscheiden: Mein Text kommt gar nicht ins Netz. Du musst nichts erklären.“\nFragt in die Runde: „Was kann man mit dem vollen Namen machen, was mit dem Fantasienamen nicht?“",
+    "kinder": "Denken nach, nennen Vor- und Nachteile: „Fremde finden mich beim vollen Namen.“ „Beim Fantasienamen weiß niemand, dass es meiner ist.“\nKreuzen auf dem Zettel an.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "name": "Mein Freigabezettel",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "name": "Namenskarten",
+      "ref": "k6"
+     }
+    ],
+    "kommentar": "Die eigene Wahl ist das Recht des Verfassers im Kleinen. Kein Kind muss sich rechtfertigen.",
+    "kommentarAp": "Die Wahl geschieht still am Platz, niemand sieht sie."
+   },
+   {
+    "phase": "Anschlussphase: Der Freigabezettel",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Liest mit den Kindern den Kasten auf dem Blatt: „Dieser Entwurf ersetzt nicht das Blatt der Schule.“\nFragt: „Was müssen Eltern wissen, bevor sie Ja sagen?“ und sammelt: was, wo, Name, Widerruf, Schweigen.\nGeht herum und prüft, ob alle fünf Punkte vorkommen.",
+    "kinder": "Schreiben den Titel, die Seite und die Bitte an die Eltern.\nTauschen und prüfen mit den fünf Punkten: „Wo steht, dass man später Nein sagen kann?“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "name": "Mein Freigabezettel",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "name": "Satzanfänge für die Basis",
+      "ref": "k7"
+     }
+    ],
+    "kommentar": "Der Zettel übersetzt die Regeln in eine echte Nachricht an echte Leserinnen und Leser.",
+    "kommentarAp": "Das Partnerkind hilft als erste Testleserin und verbessert mit, ohne zu bewerten.",
+    "auftrag": [
+     "14 Minuten",
+     "Schreibe die Bitte an deine Eltern.",
+     "Allein, dann zu zweit prüfen",
+     "Fünf Punkte an der Tafel, Satzanfänge",
+     "Fertig, wenn alle fünf Punkte stehen.",
+     "Partnerkind prüft mit den fünf Punkten",
+     "Freigabezettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vervollständigt drei Satzanfänge und prüft mit dem Partnerkind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt frei und dazu auf dem Blatt „Unsere Redaktionsregeln“ drei Regeln mit „weil“."
+     }
+    ]
+   },
+   {
+    "phase": "Redaktionssitzung: Die Seite entsteht",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Kreisgespräch",
+     "Präsentation"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Legt ein großes Blatt „Unsere Klassenseite“ aus mit Feldern „Titel“ und „wartet auf Ja“.\nFragt: „Wer hat heute schon ein Ja der Eltern?“ Antwort: niemand.\nSagt: „Dann wartet jeder Text. Wir planen nur die Seite.“\nLässt die Kinder, die möchten, ihre Überschrift auf ein Kärtchen schreiben und anheften.\nFragt: „Was kommt in die Seite, was nie ohne Erlaubnis?“",
+    "kinder": "Heften Überschriften an das Feld „wartet auf Ja“.\nNennen Regeln: „Erst fragen. Kein Gedicht aus Büchern. Kein Foto ohne Erlaubnis.“\nWer nicht veröffentlichen will, behält sein Kärtchen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Seitenkopf und Wartefeld",
+      "ref": "k8"
+     },
+     {
+      "typ": "blatt",
+      "name": "Regeln für die Redaktion",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die Seite bleibt leer von Texten, weil die Erlaubnis noch fehlt. Genau das zeigt den Kern der Stunde.",
+    "kommentarAp": "Ein Kärtchen anzuheften ist freiwillig. Keiner sieht, wer nicht mitmacht."
+   },
+   {
+    "phase": "Reflexion: Was gehört mir?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     5,
+     4
+    ],
+    "lehrer": "Fragt: „Was darfst du mit deinem Text bestimmen, was andere nicht?“\nFragt: „Du siehst deinen Text ohne Erlaubnis im Netz. Was tust du?“\nLässt jedes Kind auf einen Zettel schreiben: „Vor dem Veröffentlichen frage ich …“\nSagt: „Zeigt den Freigabezettel zu Hause. Unterschrieben bringt ihr ihn mit und steckt ihn in diesen Umschlag.“",
+    "kinder": "Antworten: „Ob er erscheint und mit welchem Namen.“\nSchlagen vor: „Ich sage es der Lehrerin oder den Eltern.“\nSchreiben das Exit-Ticket und geben es ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel für das Exit-Ticket, Umschlag für die Freigabezettel"
+     }
+    ],
+    "kommentar": "Das Exit-Ticket zeigt, ob die Kinder vor dem Veröffentlichen nach Erlaubnis fragen.",
+    "kommentarAp": "Niemand muss vorlesen, was er geschrieben hat oder was zu Hause entschieden wird."
+   }
+  ],
+  "material": "12 Geräte mit Textprogramm (je Paar eins), Schreibhefte mit eigenem Text von 4 bis 6 Sätzen, 6 Sätze Fallkarten und Sortierfelder, 24 Freigabezettel, ein großes Blatt „Unsere Klassenseite“, Umschlag, kleine Zettel, offizielles Einwilligungsblatt der Schule",
+  "notizen": "Plan B\n– Keine Geräte: Die Kinder schreiben die Reinschrift auf Papier.\n– Zeit knapp: Bewegungspause kürzen, Redaktionsregeln nur mündlich.\nErwartete Ergebnisse\n– Siehe Karte „Lösungen zu den Fällen“.\n– Freigabezettel: Titel, Ort, Name, Bitte an die Eltern, Hinweis auf Widerruf und Schweigen.\nOrganisation und Recht\n– Vor jeder Veröffentlichung die Einwilligung nach dem Formular der Schule einholen; der Zettel der Kinder ist nur ein Entwurf. Ohne schriftliches Ja erscheint nichts.\n– Zettel vertraulich sammeln, niemanden vor der Klasse nennen.\nSicherheit\n– Keine vollen Namen, Adressen oder erkennbaren Fotos ohne Erlaubnis in Dateien auf gemeinsamen Geräten.",
+  "sachanalyse": "Veröffentlichen mit Regeln\n– Die Kinder veröffentlichen eigene Texte, etwa auf Klassenblog, Schulwebsite oder per E-Mail, unter Beachtung von Datenschutz und Urheberrecht [[lpdth26 22]]\n– Sie sollen Chancen und Risiken digitalen Schreibens reflektieren [[lpdth26 22]]\nUrheberrecht\n– Geschützt sind persönliche geistige Schöpfungen, dazu kann auch ein Kindertext gehören [[urhg2]]\n– Wer ein Werk geschaffen hat, kann bestimmen, ob und mit welcher Bezeichnung es versehen wird [[urhg13]]\n– Vor einer Veröffentlichung braucht die Schule bei Kindern unter 12 Jahren die Einwilligung der Sorgeberechtigten [[rlpwerke]]\n– Fotos mit erkennbaren Personen dürfen nur mit Einwilligung veröffentlicht werden [[rlpwerke]]\nDatenschutz\n– Namen von Schülerinnen und Schülern gehören nach Auskunft des Schulministeriums Nordrhein-Westfalen nur mit Einwilligung auf die Schulhomepage [[nrwds]]\n– Die Einwilligung lässt sich für die Zukunft widerrufen, Schweigen gilt nicht als Zustimmung [[nrwds]]\nSchreiben am Gerät\n– Rechtschreibhilfen und Wörterbuch gehören zu den Hilfen, die Kinder nutzen lernen [[kmkdp22 14]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Texte mit der Tastatur schreiben, speichern und löschen. Sie haben selbst geschrieben und in Gruppen diskutiert. Jedes Kind bringt einen eigenen kurzen Text mit.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen eigenen Text von vier bis sechs Sätzen mitbringen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Tastatur und Speichern kennen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      1,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was im Netz steht, darf jeder benutzen."
+    },
+    {
+     "t": "Ein abgemaltes Bild gehört dem, der es abmalt."
+    },
+    {
+     "t": "Wenn die Eltern nichts sagen, ist es erlaubt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ampelkarten und weniger Fälle für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Redaktionsregeln für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Einwilligung und widerrufen an der Tafel erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Geräte vorher prüfen",
+     "art": "material"
+    },
+    {
+     "t": "Einwilligungsformular der Schule vorher klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Mit der Schulleitung klären, welches Einwilligungsformular gilt und ob und wo die Klassenseite erscheinen darf",
+    "tage": 14
+   },
+   {
+    "t": "Kinder in einer früheren Stunde einen eigenen kurzen Text ins Heft schreiben lassen",
+    "tage": 7
+   },
+   {
+    "t": "Elterninfo: Zweck der Klassenseite, Freiwilligkeit, Formular der Schule",
+    "tage": 7
+   },
+   {
+    "t": "Geräte laden, Fallkarten und Sortierfelder sechsmal drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Erfundene Klassenseite groß drucken oder anschreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Erfundene Klassenseite",
+    "art": "text",
+    "text": "Klassenseite der 4b\n\nDer Regenwurm Rudi\nRudi ist ein Regenwurm mit einer roten Mütze. Jeden Morgen frühstückt er ein altes Blatt.\nvon Lena\n\n(Auf einem Heft daneben steht dieselbe Geschichte mit „Mika“.)"
+   },
+   {
+    "id": "k2",
+    "name": "Fallkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Du hast eine Geschichte geschrieben. Du und deine Eltern sagen Ja. Sie soll mit deinem Vornamen auf die Klassenseite.",
+      "r": ""
+     },
+     {
+      "v": "2 Du hast ein Gedicht geschrieben. Es soll auf die Klassenseite. Niemand hat bisher gefragt.",
+      "r": ""
+     },
+     {
+      "v": "3 Ein Foto zeigt euch alle, die Gesichter sind gut zu erkennen. Es soll auf die Website.",
+      "r": ""
+     },
+     {
+      "v": "4 Du hast ein Foto vom Schulbeet gemacht, ohne Personen. Die Redaktion will es zeigen.",
+      "r": ""
+     },
+     {
+      "v": "5 Du hast eine Figur aus einem Comic abgemalt und willst das Bild auf die Seite stellen.",
+      "r": ""
+     },
+     {
+      "v": "6 Du schreibst ein Gedicht aus einem neuen Kinderbuch ab und stellst es auf die Seite.",
+      "r": ""
+     },
+     {
+      "v": "7 Deine Freundin hat eine Geschichte geschrieben. Du setzt deinen Namen darunter.",
+      "r": ""
+     },
+     {
+      "v": "8 In deiner Geschichte kommt der Spitzname eines Mädchens aus der Klasse vor. Sie weiß nichts davon.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sortierfelder",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "geht",
+      "r": ""
+     },
+     {
+      "v": "erst fragen",
+      "r": ""
+     },
+     {
+      "v": "geht nicht",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ampelkarten für die Basis",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Grün: Das geht.",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Gelb: Erst fragen.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Rot: Das geht nicht.",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen zu den Fällen",
+    "art": "text",
+    "text": "1 geht (Verfasserin und Eltern haben Ja gesagt, Schulregeln beachten)\n2 erst fragen (Einwilligung der Eltern und dein Ja)\n3 erst fragen (alle Abgebildeten und ihre Eltern)\n4 geht, wenn die Lehrkraft zustimmt (keine Personen)\n5 geht nicht ohne Erlaubnis (fremde Figur)\n6 geht nicht ohne Erlaubnis (fremder Text)\n7 geht nicht (der Text gehört ihr)\n8 erst fragen (sonst den Namen ändern)\nFachlich vereinfacht: Im Zweifel nachfragen."
+   },
+   {
+    "id": "k6",
+    "name": "Namenskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Vorname",
+      "r": ""
+     },
+     {
+      "v": "voller Name",
+      "r": ""
+     },
+     {
+      "v": "Fantasiename",
+      "r": ""
+     },
+     {
+      "v": "ohne Namen",
+      "r": ""
+     },
+     {
+      "v": "gar nicht",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Satzanfänge für die Basis",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Mein Text heißt …",
+      "r": ""
+     },
+     {
+      "v": "Er soll auf …",
+      "r": ""
+     },
+     {
+      "v": "Wenn ihr nichts ankreuzt, …",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Seitenkopf und Wartefeld",
+    "art": "text",
+    "text": "UNSERE KLASSENSEITE (Entwurf)\n\nTitel der Texte:\n\nwartet auf Ja          |          bleibt privat\n\nErst das Ja, dann die Seite."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mein Text, meine Regeln",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    5
+   ],
+   "lehrer": "Gibt jedem Paar die Lage: „Eine andere Klasse will deine Geschichte auf ihre Seite stellen.“\nFragt: „Was schreibt ihr ihr zurück: Ja, Nein oder Ja mit Bedingung?“",
+   "kinder": "Formulieren eine kurze Antwort mit Bedingung, zum Beispiel: „Ja, aber mit meinem Vornamen und nur bis zu den Ferien.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zettel, Stifte"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Zettel fertig sind. Die Kinder wenden an, dass der Verfasser Bedingungen stellen darf. Das Stundenziel ist auch ohne die Reserve erreicht.",
+   "kommentarAp": "Die Antwort ist erfunden, niemand muss seinen Text wirklich weggeben."
+  },
+  "dida": {
+   "exemplar": "Die Klassenseite steht für jedes Veröffentlichen, das Kinder später erleben: Schulzeitung, Blog, Chatgruppe. Wer fragt, wer etwas gemacht hat und wer Ja sagen muss, kann Texte, Fotos und Bilder prüfen.",
+   "gegenwart": "Viertklässler schicken Fotos und Sprachnachrichten in Gruppen und finden Bilder im Netz, die sie weiterleiten. Selten fragen sie, wem das gehört. Die Klassenseite gibt ihnen einen Ort, an dem die Frage Folgen hat.",
+   "zukunft": "In der weiterführenden Schule entstehen Präsentationen und Beiträge, in denen Quellen genannt und Rechte beachtet werden. Die Frage nach Verfasser und Erlaubnis ist dafür die Grundlage.",
+   "struktur": "Zu einer Veröffentlichung gehören ein Werk, eine Person, die es gemacht hat, ein Ort, an dem es erscheint, und eine Erlaubnis. Name und Erlaubnis hängen zusammen: Wer entscheidet, darf auch Bedingungen stellen.",
+   "zugang": "Die Geschichte unter fremdem Namen empört und macht die Frage lebendig. Die Fallkarten bringen Grenzfälle, die nach Person und Ort fragen. Der eigene Text macht aus der Regel eine eigene Entscheidung.",
+   "reduktion": "Behandelt werden Urheberschaft, Name, Einwilligung und erkennbare Fotos. Zitate, Lizenzen, gemeinfreie Werke und Vertragsfragen bleiben weg. „Geht nicht“ bedeutet für die Klasse: ohne Erlaubnis nicht. Ob ein Fall rechtlich Ausnahmen kennt, wird nicht vertieft.",
+   "methodik": "Erst Empörung, dann Fälle, dann der eigene Text und erst danach die Bitte an die Eltern. So haben die Kinder etwas Eigenes, wenn sie entscheiden. Die Seite wird nur geplant, weil am selben Tag kein Ja vorliegen kann.",
+   "diff": "Alle sortieren Fälle, schreiben ihren Text und entscheiden über den Namen. Basis hat Ampelkarten, fünf Fälle und Satzanfänge. Erweitert bearbeitet alle acht Fälle und schreibt drei Redaktionsregeln. Die Lehrkraft gibt die Ampelkarten an Gruppen, die bei der ersten Karte keine Begründung finden.",
+   "schwierig": "Kinder denken, ein abgemaltes Bild sei das eigene: nach der Figur fragen, wer sie erfunden hat. Schweigen der Eltern gilt als Ja: den Satz „Wer nichts sagt, hat nicht Ja gesagt“ lesen lassen. Ein Kind will nicht veröffentlichen: Das ist sein Recht, ohne Nachfrage."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den Feldern „geht“, „erst fragen“ und „geht nicht“ mit einem Grund die Fälle zum Veröffentlichen einordnen.",
+   "Die Schülerinnen und Schüler können an einem eigenen kurzen Text am Gerät mit Tastatur und Löschtaste den eigenen Text überarbeiten.",
+   "Die Schülerinnen und Schüler können für den eigenen Text selbst und ohne Begründungspflicht den Namen unter dem Text festlegen.",
+   "Die Schülerinnen und Schüler können auf dem Freigabezettel mit was, wo, welchem Namen, Widerruf und dem Hinweis auf Schweigen eine Bitte um Erlaubnis formulieren.",
+   "Die Schülerinnen und Schüler können in der Redaktionssitzung mit Verweis auf die Regel die Auswahl der Texte begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Freigabezettel",
+   "s": {
+    "titel": "Mein Freigabezettel",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Übungsentwurf",
+     "text": "Dieser Zettel ersetzt nicht das Einwilligungsblatt der Schule.\nWer nichts sagt, hat nicht Ja gesagt.",
+     "stil": "tipp",
+     "align": "links"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was soll veröffentlicht werden? Schreibe den Titel deines Textes und wo er erscheinen soll (zum Beispiel: Klassenseite auf der Schulwebsite).",
+     "z": 2,
+     "lin": "4",
+     "loesung": "Zum Beispiel: Die Geschichte „Der Regenwurm Rudi“ auf der Klassenseite der Schulwebsite.",
+     "niveau": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unter welchem Namen? Kreuze an: ☐ Vorname ☐ voller Name ☐ Fantasiename ☐ ohne Namen ☐ gar nicht veröffentlichen",
+     "z": 0,
+     "lin": "",
+     "loesung": "Jede Wahl ist richtig. Sie muss nicht begründet werden.",
+     "niveau": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe an deine Eltern in zwei bis drei Sätzen: Worum geht es? Was passiert, wenn sie nichts ankreuzen? Können sie später Nein sagen?",
+     "z": 4,
+     "lin": "4",
+     "loesung": "Zum Beispiel: Mein Text soll auf die Klassenseite. Ohne euer Ja wird er nicht veröffentlicht. Ihr könnt später widerrufen.",
+     "niveau": 2
+    },
+    {
+     "typ": "kasten",
+     "titel": "Das sagen die Eltern",
+     "text": "☐ Ja    ☐ Nein\nUnterschrift Eltern: ______________________\nMein Ja (Kind): ☐ Ja    ☐ Nein",
+     "stil": "tipp",
+     "align": "links"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Regeln für die Redaktion",
+   "s": {
+    "titel": "Unsere Redaktionsregeln",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe drei Regeln für unsere Klassenseite. Begründe jede Regel mit „weil“.",
+     "z": 9,
+     "lin": "4",
+     "loesung": "Zum Beispiel: Wir veröffentlichen einen Text erst, wenn die Verfasserin und die Eltern Ja gesagt haben, weil der Text ihnen gehört.\nNamen und Fotos erscheinen nur mit Erlaubnis, weil sonst Fremde sie sehen.\nFremde Texte und Bilder nehmen wir nur mit Erlaubnis, weil jemand anderes sie gemacht hat.",
+     "niveau": 3
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Du findest ein Bild aus einem Comic toll. Was tust du stattdessen? Schreibe einen Satz.",
+     "z": 2,
+     "lin": "4",
+     "loesung": "Zum Beispiel: Ich zeichne eine eigene Figur.",
+     "niveau": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,614 @@
+{
+ "thema": "sachunterricht/sonnensystem",
+ "titel": "Eine Erbse, 107 Meter weit: Wie leer ist das Sonnensystem?",
+ "kurz": "Die Kinder tippen Größe und Abstand der Erde, bauen einen Planetenweg auf 30 Metern, laufen die Jahre und prüfen Buchbilder.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An einem Maßstabsmodell Abstände und Umlaufzeiten der Planeten erkunden und das Jahr auf den Umlauf zurückführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-12",
+    "t": "ausgewählte Zeitzyklen (z. B. Jahr, Monat, Jahreszeiten) auf natürliche Vorgänge zurückführen"
+   }
+  },
+  "kinderziel": "Heute baue ich mit euch einen Planetenweg und staune, wie weit alles auseinanderliegt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Anfang vor der gelben Sonne",
+     "mass": "mit einem eigenen Grund",
+     "inhalt": "die Größe und den Abstand der Erde",
+     "op": "schätzen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Zeichnung und einer Schrittzahl",
+     "erw": "mit Zeichnung, Schrittzahl und Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Planetenkarte und Maßband",
+     "mass": "genau",
+     "inhalt": "den eigenen Planeten im Abstand zur Sonne auf dem Hof",
+     "op": "aufstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vorgegebenen Metern auf der Karte",
+     "erw": "und dazu aus „so viele Male wie die Erde“ den Abstand selbst berechnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Planetenweg und im eigenen Plan",
+     "mass": "anschaulich",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass zwischen den Planeten vor allem leerer Raum liegt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit „Die Planeten sind weit auseinander“",
+     "erw": "mit den Begriffen Abstand, innen, außen und Maßstab"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Planetenlauf und an den Umlaufzeiten",
+     "mass": "richtig",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "dass ein Planet umso länger für eine Runde braucht, je weiter er von der Sonne entfernt ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit „Außen dauert ein Jahr länger“",
+     "erw": "mit den Umlaufzeiten von Merkur, Erde und Jupiter"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Vergleich mit einem Buchbild",
+     "mass": "kritisch",
+     "inhalt": "zwei Unterschiede zum Planetenweg",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Unterschied",
+     "erw": "mit zwei Unterschieden und einem Grund, warum Buchbilder so gemalt werden"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo ist die Erde?",
+    "min": 12,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt einen gelben Kreis mit 1 Meter Durchmesser an die Tafel: „Das ist die Sonne. Wie groß ist die Erde, und wo steht sie?“\nLässt jedes Kind auf dem Blatt malen und in Schritten tippen, sammelt drei Beispiele.\nLöst auf: „So klein wie eine Erbse, und 107 Meter weit.“ Zeigt die Erbse und den Punkt auf dem Ortsplan.\nFragt: „Neptun ist 30-mal so weit wie die Erde. Passt das auf den Hof?“",
+    "kinder": "Malen und tippen, vergleichen zu zweit.\nRufen: „Nur eine Erbse?“ „Hinter der Turnhalle?“\nRechnen mit: 30-mal 107 Meter sind über 3 Kilometer.\nSagen: „Das passt nicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "gelber Kreis mit 1 m Durchmesser, 1 Erbse, Ortsplan mit markiertem 107-m-Punkt"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Planetenweg, Aufgabe 1"
+     }
+    ],
+    "kommentar": "Der eigene Tipp macht die Auflösung zum Staunen. Die Frage nach Neptun erzwingt den zweiten Maßstab, statt ihn vorzugeben."
+   },
+   {
+    "phase": "Planetenforscher: Unser Schild",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Recherche"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erklärt den neuen Maßstab: „Wir schrumpfen alles 107-mal kleiner. Jetzt ist die Erbse die Sonne, und die Erde steht 1 Meter weit.“\nVerteilt je Dreiergruppe eine Planetenkarte und eine Pappe.\nSagt: „Malt euer Planetenschild: Name, Gestein oder Gas, Abstand, Jahr, Punkt in echter Größe.“\nGeht herum und lässt vorlesen: „Wie viel breiter ist euer Planet als die Erde?“",
+    "kinder": "Lesen die Karte und gestalten das Schild.\nMalen den Planetenpunkt mit spitzem Bleistift und kreisen ihn ein.\nDie schnellen Gruppen rechnen nach: Erde 1 m, Jupiter 5,2-mal so weit, also 5,2 m.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Planetenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Pappen A4, Filzstifte, spitze Bleistifte, 1 Erbse"
+     }
+    ],
+    "kommentar": "Jede Gruppe wird Fachfrau für genau einen Planeten. Der winzige Punkt zeigt schon am Tisch, wie klein die Planeten gegenüber den Abständen sind.",
+    "auftrag": [
+     "18 Minuten",
+     "Macht ein Schild für euren Planeten.",
+     "Dreiergruppe: eins liest, eins schreibt, eins malt",
+     "Planetenkarte, Musterschild",
+     "Fertig, wenn Name, Abstand, Jahr und Punkt auf dem Schild stehen.",
+     "Ein anderes Kind liest es laut und findet alle vier Angaben",
+     "Planetenschild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schild mit den Metern von der Karte; Planeten mit nah liegenden Abständen (Merkur, Venus, Erde, Mars)."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Jupiter bis Neptun: Abstand aus „so viele Male wie die Erde“ selbst berechnen und mit der Karte prüfen."
+     }
+    ]
+   },
+   {
+    "phase": "Planetenweg auf dem Hof",
+    "min": 27,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Lerngang",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt draußen die Erbse als Sonne auf den Startpunkt. Zeigt die 30-Meter-Linie.\nLässt jede Gruppe mit dem Maßband ihren Abstand abmessen und das Schild dort ablegen.\nGeht mit der Klasse von der Sonne bis Neptun: An jedem Schild sagt die Gruppe einen Satz.\nFragt unterwegs: „Wo stehen die vier Gesteinsplaneten? Und was liegt dazwischen?“\nMacht von der Sonne aus ein Foto.",
+    "kinder": "Messen und legen ihr Schild ab, die inneren vier liegen dicht beieinander.\nBerichten: „Unser Jupiter ist 5 Meter weit, 12 Jahre braucht er.“\nRufen: „Zwischen den Gasplaneten ist riesig viel Platz!“\nSchauen von der Sonne zum Neptun und suchen die Punkte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Maßbänder (mindestens 30 m) oder 3 Schnüre zu 10 m mit Meterknoten, 8 Planetenschilder, Erbse, 8 Steine zum Beschweren, Fotoapparat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wegplan für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Der selbst abgeschrittene Weg prägt die Abstände ein, die kein Buchbild zeigt. Alle Angaben stimmen im selben Maßstab.",
+    "auftrag": [
+     "27 Minuten",
+     "Legt euer Schild im richtigen Abstand zur Erbsen-Sonne ab.",
+     "In der Planetengruppe",
+     "Maßband, Schnur mit Meterknoten, Schild",
+     "Fertig, wenn das Schild liegt und euer Satz bereit ist.",
+     "Die Nachbargruppe prüft den Abstand",
+     "Planetenweg"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit der Schnur zählen und ablegen, den eigenen Satz vorlesen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwischenabstände berechnen, zum Beispiel wie weit es von Jupiter bis Saturn ist."
+     }
+    ]
+   },
+   {
+    "phase": "Planetenlauf: Wie lange dauert ein Jahr?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Rollenspiel",
+     "Bewegungspause"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Malt oder legt vier Kreise um eine Sonne: „Jetzt stimmt nur die Zeit, nicht der Abstand.“\nVier Kinder sind Merkur, Venus, Erde und Mars. In 20 Sekunden läuft die Erde eine Runde, Merkur vier, Venus eineinhalb, Mars nur eine halbe.\nZeigt danach Jupiter: in derselben Zeit nur ein kleines Zwölftel.",
+    "kinder": "Laufen und zählen die Runden laut.\nSagen: „Der Außenplanet kommt kaum voran.“\nWechseln die Rollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Kreidekreise oder Seile (Radien etwa 1, 2, 3, 4 m)"
+     }
+    ],
+    "kommentar": "Die Kinder erleben mit dem Körper, dass ein Jahr auf jedem Planeten anders lang ist. Die Bewegung lockert nach dem langen Messen."
+   },
+   {
+    "phase": "Unser Plan und das Buchbild",
+    "min": 17,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Zeigt ein gewöhnliches Buchbild des Sonnensystems, auf dem Planeten dicht und groß nebeneinander liegen.\nFragt: „Was zeigt dieses Bild falsch, und warum malt man es trotzdem so?“\nLässt den Planetenweg maßstäblich in den Plan zeichnen (1 Meter ist 5 Millimeter) und die Frage bearbeiten.",
+    "kinder": "Zeichnen die Planeten auf die Linie und sehen die innere Häufung.\nSchreiben zwei Unterschiede: „Die Planeten sind viel zu groß“, „Die Abstände stimmen nicht“.\nDie schnellen Kinder rechnen Neptun im großen Modell aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Planetenweg, Aufgaben 2 bis 4"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Buchbild"
+     }
+    ],
+    "kommentar": "Der Plan bringt den Weg in eine zweite Darstellung. Der Vergleich mit dem Buchbild schult den prüfenden Blick auf Modelle.",
+    "auftrag": [
+     "14 Minuten",
+     "Trage die Planeten in den Plan ein und prüfe das Buchbild.",
+     "Allein, dann mit dem Sitznachbarn",
+     "Planetenschilder, Tabelle an der Tafel",
+     "Fertig, wenn acht Planeten im Plan stehen und ein Unterschied aufgeschrieben ist.",
+     "Vergleich mit dem Foto vom Hof",
+     "Blatt „Mein Planetenweg“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 2 mit der Zahlenliste an der Tafel und Aufgabe 3 mit einem Unterschied."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Aufgabe 4: Neptun im Modell mit 107 Metern Erdabstand berechnen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was hat mich überrascht?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     4,
+     5
+    ],
+    "lehrer": "Legt das Foto und die Anfangszeichnungen aus.\nFragt: „Was hast du am Anfang anders gedacht?“ und „Warum dauert ein Neptunjahr so lange?“\nSagt: „Auch diese Linie ist ein Modell: In echt stehen die Planeten nicht in einer Reihe.“\nLässt einen Satz auf einen Zettel schreiben.",
+    "kinder": "Vergleichen ihren ersten Tipp: „Ich dachte, die Erde ist ganz nah.“\nAntworten: „Weil er weit außen ist, ist sein Weg um die Sonne lang.“\nSchreiben: „Das Sonnensystem ist fast leer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel, Foto oder Skizze vom Weg"
+     }
+    ],
+    "kommentar": "Der Rückblick auf den ersten Tipp zeigt das eigene Umlernen. Der Modellhinweis verhindert die neue falsche Vorstellung von der Planetenreihe."
+   }
+  ],
+  "material": "Gelber Kreis (1 m Durchmesser), 2 Erbsen, Ortsplan mit Punkt in 107 m Abstand\n8 Pappen A4, Filzstifte, spitze Bleistifte, 8 Steine\n2 Maßbänder (mindestens 30 m) oder 3 Schnüre zu 10 m mit Meterknoten\nKreide oder 4 Seile, Fotoapparat oder Tablet, 24 Blätter, Zettel",
+  "notizen": "Plan B\n– Regen oder Frost: Turnhalle, Diagonale etwa 30 m, oder langer Flur.\n– Nur 25 m frei: Uranus und Neptun auf dem Boden mit Pfeil und Zahl markieren.\nErwartetes Ergebnis\n– Merkur 0,4 m, Venus 0,7 m, Erde 1 m, Mars 1,5 m, Jupiter 5,2 m, Saturn 9,5 m, Uranus 19,1 m, Neptun 30 m.\n– Im großen Modell: Neptun rund 3,2 km.\nSicherheit\n– Aufsicht draußen mit Warnwesten, nicht auf Parkflächen messen. Nie in die Sonne schauen. Maßbänder nicht quer über Laufwege spannen, warm anziehen.",
+  "sachanalyse": "Das Sonnensystem\n– Neben den acht Planeten gibt es Zwergplaneten, Monde, Asteroiden und Kometen [[dlrso]]\n– Alle Planeten umlaufen die Sonne in gleicher Richtung und nahezu in einer Ebene [[dlrmis 9]]\nGestein und Gas\n– Merkur, Venus, Erde und Mars bestehen vor allem aus Gestein und Metall, Jupiter, Saturn, Uranus und Neptun vorwiegend aus Gas [[dlrmis 11]]\n– Die Gasriesen haben einen bis zu elfmal größeren Durchmesser als die Erde [[dlrmis 9]]\nAbstände\n– Entfernungen im Sonnensystem gibt man als Vielfaches des Erdabstands an, der Astronomischen Einheit [[dlrweit]]\n– Merkur steht 0,39, Jupiter 5,2 und Neptun 30,1 Astronomische Einheiten von der Sonne [[dlrweit]]\n– Die Erde ist im Mittel 149,6 Millionen Kilometer von der Sonne entfernt [[dlrmis 23]]\nUmlaufzeiten\n– Die Erde umkreist die Sonne einmal in 365,24 Tagen [[dlrmis 23]]\n– Merkur braucht 88 Tage für einen Umlauf, der Zwergplanet Pluto 248 Jahre [[dlrmis 11]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Namen mehrerer Planeten und wissen, dass die Erde um die Sonne läuft. Sie können Längen in Metern messen und mit Kommazahlen auf dem Maßband umgehen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit Maßband oder Meterschnur einen Abstand abmessen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "wissen, dass die Erde die Sonne in einem Jahr umrundet",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "in der Kleingruppe Aufgaben teilen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Planeten liegen dicht nebeneinander wie im Buchbild."
+    },
+    {
+     "t": "Alle Planeten sind ungefähr gleich groß, die Erde ist kaum kleiner als die Sonne."
+    },
+    {
+     "t": "Ein Jahr ist auf jedem Planeten gleich lang."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fertige Meterangaben auf der Karte für Kinder, die Kommazahlen noch nicht sicher lesen",
+     "art": "diff"
+    },
+    {
+     "t": "Rechenaufgaben zum großen Modell für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Abstand, Umlauf, Maßstab an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Messstrecke vorher abgehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eine gerade 30 m lange, verkehrsfreie Strecke auf dem Hof oder in der Turnhalle abgehen und Startpunkt festlegen",
+    "tage": 3
+   },
+   {
+    "t": "Auf einem Ortsplan den Punkt in 107 m Luftlinie vom Klassenraum markieren",
+    "tage": 3
+   },
+   {
+    "t": "Gelben Kreis mit 1 m Durchmesser aus Packpapier schneiden, Meterschnüre knoten",
+    "tage": 2
+   },
+   {
+    "t": "Planetenkarten und Blätter drucken, Erbsen und Steine bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Wetter prüfen und Turnhalle als Ausweichort sichern",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Planetenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Merkur: Gesteinsplanet. Abstand 0,4 m (0,4-mal Erde). Ein Jahr: 88 Tage. Größe: etwa ein Drittel so breit wie die Erde. Punkt: kaum sichtbar (0,03 mm).",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Venus: Gesteinsplanet. Abstand 0,7 m (0,7-mal Erde). Ein Jahr: 225 Tage. Größe: fast so breit wie die Erde. Punkt: ein Nadelstich (0,08 mm).",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Erde: Gesteinsplanet. Abstand 1 m (1-mal Erde). Ein Jahr: 365 Tage. Größe: unser Planet. Punkt: ein Nadelstich (0,09 mm).",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mars: Gesteinsplanet. Abstand 1,5 m (1,5-mal Erde). Ein Jahr: 687 Tage. Größe: etwa halb so breit wie die Erde. Punkt: kaum sichtbar (0,05 mm).",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jupiter: Gasplanet. Abstand 5,2 m (5,2-mal Erde). Ein Jahr: 12 Jahre. Größe: 11-mal so breit wie die Erde. Punkt: ein Salzkorn (1 mm).",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Saturn: Gasplanet. Abstand 9,5 m (9,5-mal Erde). Ein Jahr: 29 Jahre. Größe: 9-mal so breit wie die Erde. Punkt: fast 1 mm.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Uranus: Gasplanet. Abstand 19,1 m (19,1-mal Erde). Ein Jahr: 84 Jahre. Größe: 4-mal so breit wie die Erde. Punkt: ein Staubkorn (0,3 mm).",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Neptun: Gasplanet. Abstand 30 m (30-mal Erde). Ein Jahr: 165 Jahre. Größe: 4-mal so breit wie die Erde. Punkt: ein Staubkorn (0,3 mm).",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wegplan für die Lehrkraft",
+    "art": "text",
+    "text": "Start: Erbse = Sonne (0 m)\nMerkur        0,4 m\nVenus         0,7 m\nErde          1,0 m\nMars          1,5 m\nJupiter       5,2 m\nSaturn        9,5 m\nUranus       19,1 m\nNeptun       30,0 m\n\nBeim Planetenlauf (eine Erdrunde in 20 Sekunden):\nMerkur 4 Runden, Venus 1 1/2, Erde 1, Mars 1/2, Jupiter 1/12"
+   },
+   {
+    "id": "k3",
+    "name": "Buchbild",
+    "art": "text",
+    "text": "An die Tafel malen oder ein Buchbild zeigen:\nDie Sonne als halber Kreis links, rechts daneben acht Planeten in einer Reihe, nah beieinander und so groß, dass man ihre Farben gut sieht.\nDarunter die Frage: Was stimmt nicht?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie lange braucht das Licht?",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Das Licht der Sonne braucht rund 8 Minuten bis zur Erde. Wie lange braucht es bis Jupiter, 5,2-mal so weit?“",
+   "kinder": "Rechnen 8 mal 5: etwa 40 Minuten. Vergleichen mit Neptun: etwa 4 Stunden.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Heft"
+    }
+   ],
+   "kommentar": "Die Lichtlaufzeit ist eine zweite Art, den riesigen Abstand zu begreifen. Lohnt sich, wenn der Plan früh fertig ist."
+  },
+  "dida": {
+   "gegenwart": "Planeten kennen die Kinder aus Büchern, Filmen und Spielzeug, meist als bunte Kugeln nebeneinander. Dass diese Bilder die Größen und Abstände verzerren, haben die wenigsten bemerkt.",
+   "zukunft": "Das Arbeiten mit Maßstab trägt Karten und Pläne in Sachunterricht und Mathematik. Auf die Umlaufzeit als Jahr bauen später Jahreszeiten und Kalender auf.",
+   "struktur": "Alle Planeten kreisen in gleicher Richtung um die Sonne, innen die kleinen Gesteinsplaneten, außen die großen Gasplaneten. Der Abstand bestimmt, wie lang der Weg ist und damit wie lange ein Jahr dauert. Die Körper sind winzig gegenüber den Zwischenräumen.",
+   "exemplar": "Der Planetenweg steht für jedes maßstäbliche Modell: Es muss alles im selben Verhältnis schrumpfen. Am Sonnensystem wird das besonders deutlich, weil Größen und Abstände weit auseinanderklaffen.",
+   "zugang": "Der Tipp zur gelben Sonne deckt das Buchbild im Kopf auf. Der Weg, den die Kinder selbst messen und abschreiten, macht die Abstände körperlich erfahrbar.",
+   "bildung": "Die Kinder erfahren, wie klein unsere Erde im Weltraum ist, und dass Bilder Wirklichkeit auswählen und verzerren. Sie lernen, ein Modell zu befragen, statt es für die Sache zu halten.",
+   "reduktion": "Weggelassen sind Ellipsenbahnen, Monde und Ringe. Die Planeten stehen auf einer Linie, obwohl sie es nie alle tun. Die Zahlen sind gerundete Mittelwerte. Der Planetenlauf zeigt nur die Zeit, nicht die Abstände.",
+   "lernaufgabe": "„Baut einen Planetenweg, der im richtigen Verhältnis steht, und erklärt, was Buchbilder verschweigen.“ Die Aufgabe verlangt Ablesen, Messen, Ordnen und Urteilen über ein Modell.",
+   "methodik": "Erst der eigene Tipp, dann die Auflösung, dann der zweite Maßstab, weil ohne die Frage kein Grund zum Umrechnen besteht. Arbeit in acht Gruppen, damit jede genau einen Planeten hat. Die Bewegung kommt nach dem Messen und vor dem Zeichnen.",
+   "diff": "Alle gestalten ein Schild, messen und zeichnen. Basis: innere Planeten und fertige Meterwerte. Erweitert: äußere Planeten selbst berechnen, Zwischenabstände und Neptun im 107-m-Modell. Entschieden wird bei der Gruppenbildung nach Rechensicherheit.",
+   "schwierig": "Kinder messen vom Nachbarschild statt von der Sonne: immer bei der Erbse beginnen. Sie meinen, die Planeten stünden in einer Reihe: am Ende das Kreismodell des Planetenlaufs zeigen. Kommazahlen: 0,4 m als 40 cm lesen lassen.",
+   "momente": "Beim Schild: Schreibt die Gruppe den Abstand zur Sonne und nicht zum Nachbarn? Auf dem Weg: Kommentiert jemand die Leere zwischen Jupiter und Saturn? Beim Buchbild: Werden Größe und Abstand getrennt genannt?"
+  },
+  "ziele": [
+   "Der Schüler kann am Anfang vor der gelben Sonne mit einem eigenen Grund die Größe und den Abstand der Erde schätzen.",
+   "Der Schüler kann mit Planetenkarte und Maßband genau den eigenen Planeten im Abstand zur Sonne auf dem Hof aufstellen.",
+   "Der Schüler kann am Planetenweg und im eigenen Plan anschaulich beschreiben, dass zwischen den Planeten vor allem leerer Raum liegt.",
+   "Der Schüler kann am Planetenlauf und an den Umlaufzeiten richtig begründen, dass ein Planet umso länger für eine Runde braucht, je weiter er von der Sonne entfernt ist.",
+   "Der Schüler kann im Vergleich mit einem Buchbild kritisch zwei Unterschiede zum Planetenweg benennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Planetenweg",
+   "s": {
+    "titel": "Mein Planetenweg",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Die Sonne ist so groß wie der gelbe Kreis. Male, wie groß du die Erde vermutest. Wie viele Schritte weit steht sie?",
+     "loesung": "Eine Erbse, 107 m weit.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 36,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 1,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Trage die acht Planeten ein. 1 m auf dem Hof sind 5 mm auf dem Blatt.",
+     "loesung": "Die vier Gesteinsplaneten liegen ganz dicht bei der Sonne.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzAgNDQnIHdpZHRoPSc2ODAnIGhlaWdodD0nMTc2JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPSc0JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEuNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMTAgMzRIMTYwJyBzdHJva2Utd2lkdGg9JzAuNicvPjxjaXJjbGUgY3g9JzEwJyBjeT0nMzQnIHI9JzEuNScgZmlsbD0nYmxhY2snLz48dGV4dCB4PScxMCcgeT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nNCc+U29ubmU8L3RleHQ+PHBhdGggZD0nTTEwIDMydjQnIHN0cm9rZS13aWR0aD0nMC40Jy8+PHRleHQgeD0nMTAnIHk9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzQnPjAgbTwvdGV4dD48cGF0aCBkPSdNMzUgMzJ2NCcgc3Ryb2tlLXdpZHRoPScwLjQnLz48dGV4dCB4PSczNScgeT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nNCc+NSBtPC90ZXh0PjxwYXRoIGQ9J002MCAzMnY0JyBzdHJva2Utd2lkdGg9JzAuNCcvPjx0ZXh0IHg9JzYwJyB5PSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPSc0Jz4xMCBtPC90ZXh0PjxwYXRoIGQ9J004NSAzMnY0JyBzdHJva2Utd2lkdGg9JzAuNCcvPjx0ZXh0IHg9Jzg1JyB5PSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPSc0Jz4xNSBtPC90ZXh0PjxwYXRoIGQ9J00xMTAgMzJ2NCcgc3Ryb2tlLXdpZHRoPScwLjQnLz48dGV4dCB4PScxMTAnIHk9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzQnPjIwIG08L3RleHQ+PHBhdGggZD0nTTEzNSAzMnY0JyBzdHJva2Utd2lkdGg9JzAuNCcvPjx0ZXh0IHg9JzEzNScgeT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nNCc+MjUgbTwvdGV4dD48cGF0aCBkPSdNMTYwIDMydjQnIHN0cm9rZS13aWR0aD0nMC40Jy8+PHRleHQgeD0nMTYwJyB5PSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPSc0Jz4zMCBtPC90ZXh0PjxwYXRoIGQ9J00xNSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00yMCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00yNSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00zMCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00zNSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J000MCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J000NSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J001MCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J001NSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J002MCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J002NSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J003MCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J003NSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J004MCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J004NSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J005MCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J005NSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00xMDAgMzN2Micgc3Ryb2tlLXdpZHRoPScwLjInLz48cGF0aCBkPSdNMTA1IDMzdjInIHN0cm9rZS13aWR0aD0nMC4yJy8+PHBhdGggZD0nTTExMCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00xMTUgMzN2Micgc3Ryb2tlLXdpZHRoPScwLjInLz48cGF0aCBkPSdNMTIwIDMzdjInIHN0cm9rZS13aWR0aD0nMC4yJy8+PHBhdGggZD0nTTEyNSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00xMzAgMzN2Micgc3Ryb2tlLXdpZHRoPScwLjInLz48cGF0aCBkPSdNMTM1IDMzdjInIHN0cm9rZS13aWR0aD0nMC4yJy8+PHBhdGggZD0nTTE0MCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00xNDUgMzN2Micgc3Ryb2tlLXdpZHRoPScwLjInLz48cGF0aCBkPSdNMTUwIDMzdjInIHN0cm9rZS13aWR0aD0nMC4yJy8+PHBhdGggZD0nTTE1NSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjwvc3ZnPg==",
+     "ratio": 0.2588,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzAgNDQnIHdpZHRoPSc2ODAnIGhlaWdodD0nMTc2JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPSc0JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEuNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMTAgMzRIMTYwJyBzdHJva2Utd2lkdGg9JzAuNicvPjxjaXJjbGUgY3g9JzEwJyBjeT0nMzQnIHI9JzEuNScgZmlsbD0nYmxhY2snLz48dGV4dCB4PScxMCcgeT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nNCc+U29ubmU8L3RleHQ+PHBhdGggZD0nTTEwIDMydjQnIHN0cm9rZS13aWR0aD0nMC40Jy8+PHRleHQgeD0nMTAnIHk9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzQnPjAgbTwvdGV4dD48cGF0aCBkPSdNMzUgMzJ2NCcgc3Ryb2tlLXdpZHRoPScwLjQnLz48dGV4dCB4PSczNScgeT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nNCc+NSBtPC90ZXh0PjxwYXRoIGQ9J002MCAzMnY0JyBzdHJva2Utd2lkdGg9JzAuNCcvPjx0ZXh0IHg9JzYwJyB5PSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPSc0Jz4xMCBtPC90ZXh0PjxwYXRoIGQ9J004NSAzMnY0JyBzdHJva2Utd2lkdGg9JzAuNCcvPjx0ZXh0IHg9Jzg1JyB5PSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPSc0Jz4xNSBtPC90ZXh0PjxwYXRoIGQ9J00xMTAgMzJ2NCcgc3Ryb2tlLXdpZHRoPScwLjQnLz48dGV4dCB4PScxMTAnIHk9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzQnPjIwIG08L3RleHQ+PHBhdGggZD0nTTEzNSAzMnY0JyBzdHJva2Utd2lkdGg9JzAuNCcvPjx0ZXh0IHg9JzEzNScgeT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nNCc+MjUgbTwvdGV4dD48cGF0aCBkPSdNMTYwIDMydjQnIHN0cm9rZS13aWR0aD0nMC40Jy8+PHRleHQgeD0nMTYwJyB5PSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPSc0Jz4zMCBtPC90ZXh0PjxwYXRoIGQ9J00xNSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00yMCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00yNSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00zMCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00zNSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J000MCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J000NSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J001MCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J001NSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J002MCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J002NSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J003MCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J003NSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J004MCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J004NSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J005MCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J005NSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00xMDAgMzN2Micgc3Ryb2tlLXdpZHRoPScwLjInLz48cGF0aCBkPSdNMTA1IDMzdjInIHN0cm9rZS13aWR0aD0nMC4yJy8+PHBhdGggZD0nTTExMCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00xMTUgMzN2Micgc3Ryb2tlLXdpZHRoPScwLjInLz48cGF0aCBkPSdNMTIwIDMzdjInIHN0cm9rZS13aWR0aD0nMC4yJy8+PHBhdGggZD0nTTEyNSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00xMzAgMzN2Micgc3Ryb2tlLXdpZHRoPScwLjInLz48cGF0aCBkPSdNMTM1IDMzdjInIHN0cm9rZS13aWR0aD0nMC4yJy8+PHBhdGggZD0nTTE0MCAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxwYXRoIGQ9J00xNDUgMzN2Micgc3Ryb2tlLXdpZHRoPScwLjInLz48cGF0aCBkPSdNMTUwIDMzdjInIHN0cm9rZS13aWR0aD0nMC4yJy8+PHBhdGggZD0nTTE1NSAzM3YyJyBzdHJva2Utd2lkdGg9JzAuMicvPjxjaXJjbGUgY3g9JzEyLjAnIGN5PSczNCcgcj0nMC44JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzEzLjUnIGN5PSczNCcgcj0nMC44JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzE1LjAnIGN5PSczNCcgcj0nMC44JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzE3LjUnIGN5PSczNCcgcj0nMC44JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzM2LjAnIGN5PSczNCcgcj0nMC44JyBmaWxsPSdibGFjaycvPjxwYXRoIGQ9J00zNi4wIDM0VjI0JyBzdHJva2Utd2lkdGg9JzAuMicvPjx0ZXh0IHg9JzM2LjAnIHk9JzIyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzQnPkp1cGl0ZXI8L3RleHQ+PGNpcmNsZSBjeD0nNTcuNScgY3k9JzM0JyByPScwLjgnIGZpbGw9J2JsYWNrJy8+PHBhdGggZD0nTTU3LjUgMzRWMjQnIHN0cm9rZS13aWR0aD0nMC4yJy8+PHRleHQgeD0nNTcuNScgeT0nMjInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nNCc+U2F0dXJuPC90ZXh0PjxjaXJjbGUgY3g9JzEwNS41JyBjeT0nMzQnIHI9JzAuOCcgZmlsbD0nYmxhY2snLz48cGF0aCBkPSdNMTA1LjUgMzRWMjQnIHN0cm9rZS13aWR0aD0nMC4yJy8+PHRleHQgeD0nMTA1LjUnIHk9JzIyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzQnPlVyYW51czwvdGV4dD48Y2lyY2xlIGN4PScxNjAnIGN5PSczNCcgcj0nMC44JyBmaWxsPSdibGFjaycvPjxwYXRoIGQ9J00xNjAgMzRWMjQnIHN0cm9rZS13aWR0aD0nMC4yJy8+PHRleHQgeD0nMTYwJyB5PScyMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPSc0Jz5OZXB0dW48L3RleHQ+PHBhdGggZD0nTTEyIDMxdi0yaDZ2Mk0xNSAyOUwyNiAxMicgc3Ryb2tlLXdpZHRoPScwLjMnIGZpbGw9J25vbmUnLz48dGV4dCB4PSc0OCcgeT0nMTEnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nNCc+TWVya3VyLCBWZW51cywgRXJkZSwgTWFyczwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.2588
+      }
+     ]
+    },
+    {
+     "anw": "Vergleiche mit einem Buchbild: Was ist dort falsch?",
+     "loesung": "Die Planeten sind viel zu groß und viel zu nah beieinander gemalt.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Im großen Modell ist die Erde 107 m weg, Neptun 30-mal so weit. Wie weit ist Neptun?",
+     "loesung": "30 · 107 m = 3210 m, also rund 3,2 km",
+     "niveau": 3,
+     "z": 3,
+     "lin": "k5",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,570 @@
+{
+ "thema": "mathe/zahlenmauern",
+ "titel": "Ein Würfel mehr innen: Welche Zahlen wachsen draußen?",
+ "kurz": "Am Rechendreieck aus Würfeln vermuten und prüfen die Kinder, was sich außen ändert, und begründen, warum jedes Feld zweimal zählt.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Im Rechendreieck beschreiben und begründen, wie sich die Außenzahlen mit den Innenzahlen ändern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-7",
+    "t": "Muster beschreiben, begründen und selbst entwickeln"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finde ich heraus, welche Zahlen draußen wachsen, wenn innen eine wächst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am gelegten Rechendreieck",
+     "mass": "richtig",
+     "inhalt": "die drei Außenzahlen",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Würfeln, die an jeder Seite zusammengeschoben und gezählt werden",
+     "erw": "ohne Zählen aus den Innenzahlen im Kopf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Dazulegen eines Würfels",
+     "mass": "mit den Wörtern „größer“ und „bleibt gleich“",
+     "inhalt": "die Änderung der Außenzahlen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf die zwei Seiten und dem Satzstreifen",
+     "erw": "für 1 mehr in jedem der drei Felder und mit eigener Vermutung davor"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den farbigen Würfeln",
+     "mass": "anschaulich",
+     "inhalt": "an einem Feld",
+     "op": "begründen",
+     "nach": "warum es zu zwei Außenzahlen gehört"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Abfahren der beiden Seiten, an denen das Feld liegt",
+     "erw": "auch für die Entdeckung, dass außen doppelt so viel steht wie innen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Partnerarbeit",
+     "mass": "zuverlässig",
+     "inhalt": "die Rollen Legen und Nachrechnen",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Rollenwechsel nach jedem Dreieck",
+     "erw": "und dem Partnerkind dabei den Fehler zeigen, ohne die Zahl zu verraten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Dreieck am Boden",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Kniet sich an das Bodendreieck aus Klebeband und legt wortlos 4 rote Würfel oben, 3 blaue unten links, 5 gelbe unten rechts. Wartet.\nSagt: „An jeder Seite wohnt draußen eine Zahl. Sie zählt die zwei Felder an dieser Seite zusammen.“\nLässt ein Kind eine Seite mit dem Finger entlangfahren: „Welche Felder berührst du?“\nLässt die drei Außenzahlen nennen und legt die Zahlenkarten 7, 8 und 9 an die Seiten.\nZeigt das Regelschild und sagt: „Heute verändern wir innen und schauen, was draußen passiert.“",
+    "kinder": "Beschreiben, was sie sehen: drei Felder, drei Farben.\nZeigen an der Seite, welche Felder dazugehören.\nRechnen: 4 und 3 sind 7, 3 und 5 sind 8, 4 und 5 sind 9.\nWiederholen die Regel mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bodendreieck aus Klebeband (Seite etwa 1,2 m), 4 rote, 3 blaue, 5 gelbe Würfel, Zahlenkarten 7, 8, 9"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelschild"
+     }
+    ],
+    "kommentar": "Das große Dreieck macht sichtbar, dass eine Seite an genau zwei Felder stößt. Darauf baut die spätere Begründung auf."
+   },
+   {
+    "phase": "Eigene Dreiecke legen und rechnen",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Verteilt je Paar ein großes Dreieck, eine Schale Würfel und einen Spielwürfel.\nMacht vor: „Kind A würfelt für jedes Feld und legt so viele Würfel in der Farbe des Feldes. Kind B nennt die drei Außenzahlen. Dann tauscht ihr.“\nLegt fest: Oben rot, unten links blau, unten rechts gelb.\nGeht herum und fragt: „Zeig mir die zwei Felder zu dieser Zahl.“",
+    "kinder": "Würfeln, legen und rechnen abwechselnd.\nKind A prüft durch Zusammenschieben und Nachzählen.\nLegen etwa drei bis vier Dreiecke.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Dreiecke zum Legen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 10 rote, 10 blaue, 10 gelbe Steckwürfel, 1 Spielwürfel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wer die Regel erst sicher anwendet, kann danach auf Veränderungen achten statt aufs Rechnen.",
+    "auftrag": [
+     "9 Minuten",
+     "Würfeln, in die Felder legen, außen rechnen",
+     "Zu zweit, nach jedem Dreieck tauschen",
+     "Würfel zum Zusammenschieben, Regelschild",
+     "Fertig, wenn jedes Kind zweimal gerechnet hat",
+     "Das Partnerkind zählt nach",
+     "Eigene Rechendreiecke"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Würfelt und legt, bei einer 6 noch einmal. Schiebt zum Rechnen die Würfel der zwei Felder an der Seite zusammen und zählt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet im Kopf, sagt die drei Zahlen und prüft danach mit den Würfeln. Kind A darf eine Außenzahl absichtlich falsch nennen, Kind B findet sie."
+     }
+    ]
+   },
+   {
+    "phase": "Forschen: Ein Würfel mehr",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt alle den Anfang legen: oben 4, links 3, rechts 5.\nSagt: „Gleich legt ihr oben 1 dazu. Halt! Zeigt erst mit den Fingern auf die Seiten, deren Zahl sich ändert.“\nLässt legen, rechnen, auf dem Forscherblatt eintragen und wieder wegnehmen. Dann ebenso links und rechts.\nFragt beim Herumgehen: „Welche Zahl ist gleich geblieben? Liegt sie neben dem neuen Würfel?“\nWeist schnelle Paare auf die letzte Aufgabe hin.",
+    "kinder": "Vermuten durch Zeigen, legen den Würfel dazu und prüfen.\nTragen die Außenzahlen ein und kreisen die größeren ein.\nSagen: „Oben 1 mehr: links 8, unten bleibt 8, rechts 10.“\nSchreiben ihren Satz auf das Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Dreiecke zum Legen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzstreifen"
+     }
+    ],
+    "kommentar": "Vermuten vor dem Legen lässt jedes Kind eine Erwartung bilden. Da immer nur ein Würfel dazukommt, lässt sich die Wirkung eindeutig zuordnen.",
+    "auftrag": [
+     "12 Minuten",
+     "Erst zeigen, dann 1 Würfel dazulegen und rechnen",
+     "Zu zweit, abwechselnd legen und schreiben",
+     "Satzstreifen, Würfel in drei Farben",
+     "Fertig, wenn alle drei Felder einmal gewachsen sind und dein Satz steht",
+     "Vergleich mit dem Nachbarpaar",
+     "Forscherblatt „Ein Würfel mehr“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt jedes Dreieck auf der Legekarte, zählt außen nach und kreist ein. Sagt den Satz mit dem Satzstreifen, statt ihn zu schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vermutet auch die neuen Zahlen vor dem Legen und bearbeitet die Zusatzaufgabe: in jedem Feld 1 mehr."
+     }
+    ]
+   },
+   {
+    "phase": "Warum immer zwei?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt im Bodendreieck wieder 4, 3, 5. Steckt außen an jede Seite einen Turm aus Würfeln in den Farben der beiden Felder.\nFragt: „Wo draußen finde ich die roten Würfel wieder?“\nLegt einen neuen roten Würfel oben dazu: „Wohin muss draußen noch ein roter?“\nFragt: „Wie viele Würfel liegen innen, wie viele außen?“ und lässt paarweise zählen.\nHält den Merksatz an der Tafel fest.",
+    "kinder": "Entdecken rot in zwei Türmen, blau in zwei und gelb in zwei.\nErklären: „Das Feld oben gehört zur linken und zur rechten Seite.“\nZählen am Anfang innen 12 und außen 24: doppelt so viele.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Würfel für die Außentürme (nach dem Anfang: 8 rote, 6 blaue, 10 gelbe)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Farben zeigen, dass jeder Würfel innen draußen zweimal nachgebaut wird. So wird aus der Beobachtung eine Begründung."
+   },
+   {
+    "phase": "Reflexion: Kann das sein?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Erzählt: „Mia sagt: Ich habe in ein Feld 1 Würfel gelegt. Alle drei Zahlen draußen sind größer geworden.“\nFragt: „Kann das stimmen? Flüstert es eurem Nachbarkind zu und zeigt dann den Daumen.“\nLässt ein Kind am Bodendreieck zeigen, welche Seite das Feld nicht berührt.\nFragt zurück zum Ziel: „Was wächst draußen, wenn innen etwas wächst?“",
+    "kinder": "Vermuten und begründen: „Nein, eine Seite berührt das Feld nicht.“\nZeigen am Dreieck die Seite, die gleich bleibt.\nSagen den Merksatz in eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bodendreieck mit 4, 3, 5 Würfeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzstreifen"
+     }
+    ],
+    "kommentar": "Eine falsche Behauptung zu prüfen zeigt, ob der Grund verstanden ist und nicht nur das Ergebnis gemerkt wurde."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Innen ist zugedeckt",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Gibt jedem Paar die Knobelkarte 9, 10, 11 und die Würfel: „Draußen stehen diese Zahlen. Was liegt innen? Probiert und verbessert.“\nFragt: „Eine Außenzahl ist zu groß. In welchem Feld nimmst du einen Würfel weg, und welche Zahl wird noch kleiner?“\nSchnelle Paare bekommen 12, 14, 16.",
+   "kinder": "Legen probeweise Würfel, rechnen außen und verändern, bis alle drei Zahlen passen.\nFinden 4, 5 und 6.\nMerken: Ein Würfel weg macht zwei Seiten kleiner.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Knobelkarten"
+    },
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Dreiecke zum Legen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Begründung schnell sitzt. Beim Rückwärtsdenken muss die doppelte Wirkung jedes Feldes mitgedacht werden."
+  },
+  "material": "Klebeband für 1 Bodendreieck\n12 Schalen mit je 10 roten, 10 blauen, 10 gelben Steckwürfeln, für vorn 40 weitere (ersatzweise Muggelsteine in drei Farben)\n12 Spielwürfel\n24 Forscherblätter, Stifte\n3 Zahlenkarten 7, 8, 9 (auf Zettel geschrieben)",
+  "notizen": "Plan B\n– Zu wenig Würfel in drei Farben: jedes Feld bekommt ein anderes Material, etwa Knöpfe, Kastanien, Bohnen.\n– Zeit knapp: in der Forschungsphase nur oben und links verändern, rechts wird im Kreis vorhergesagt.\nErwartete Ergebnisse\n– Forscherblatt: Anfang 7, 8, 9. Oben mehr: 8, 8, 10. Links mehr: 8, 9, 9. Rechts mehr: 7, 9, 10.\n– Für Schnelle: oben 5, links 4, rechts 6 ergibt 9, 10, 11, also jeweils 2 mehr.\n– Knobeln: 9, 10, 11 aus 4, 5, 6; 12, 14, 16 aus 5, 7, 9.\nSicherheit\n– Kleine Würfel nicht in den Mund nehmen.\nOrganisation\n– Material je Paar in einer Schale vorher abzählen. Je zwei Legekarten liegen auf einem A4-Blatt. Liegen die Würfel zu eng, werden sie im Feld zu Türmen gesteckt.",
+  "sachanalyse": "Das Rechendreieck\n– Jede Außenzahl ist die Summe der beiden Innenzahlen an dieser Seite [[pmrdh]]\n– Wird eine Innenzahl um 1 erhöht, wachsen die beiden angrenzenden Außenzahlen um 1 [[pmrdu]]\n– Werden alle drei Innenzahlen um 1 erhöht, wird jede Außenzahl um 2 größer [[pmrdu]]\nWarum außen doppelt so viel steht\n– Die Außensumme ist das Doppelte der Innensumme, weil jede Innenzahl in zwei Außenzahlen eingeht [[pmrdu]]\n– Säckchen je Innenfeld zeigen, dass jedes außen zweimal vorkommt [[pmrdh]]\nIm Unterricht\n– Vor dem Entdecken sollen alle die Rechenregel sicher anwenden können [[pmrdu]]\n– Beim Verändern einer Innenzahl stehen Beschreiben und Begründen im Mittelpunkt [[pmrdu]]\n– In der Schuleingangsphase kann eine Erklärung auch eine Skizze oder ein gelegter Plättchenbeweis sein, wo die Sprache noch nicht reicht [[pkzmheft]]",
+  "lernvoraussetzungen": "Die Kinder addieren sicher bis 20, können zwei Mengen zusammenlegen und kennen „doppelt“. Das Rechendreieck ist neu oder erst kurz bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis 20 addieren, auch mit Material",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd legen und rechnen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "eine Vermutung zeigen, bevor man nachprüft",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zu einer Außenzahl werden alle drei Felder zusammengezählt."
+    },
+    {
+     "t": "Wenn innen ein Würfel dazukommt, werden alle Außenzahlen größer."
+    },
+    {
+     "t": "Jede Außenzahl gehört zu nur einem Feld."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zusammenschieben und Zählen statt Kopfrechnen",
+     "art": "diff"
+    },
+    {
+     "t": "Kopfrechnen und Zusatzaufgabe für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzstreifen und Zeigen auf die Seiten",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfel in drei Farben, je Feld eine",
+     "art": "material"
+    },
+    {
+     "t": "Schalen vorher füllen, Regel vor dem Verteilen klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Legekarten (12 Dreiecke), Satzstreifen und Knobelkarten drucken, Forscherblatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Ein Dreieck mit einer Seitenlänge von etwa 1,2 m aus Klebeband auf den Boden kleben, drei Felder wie auf der Legekarte",
+    "tage": 0
+   },
+   {
+    "t": "12 Schalen mit je 30 Würfeln in drei Farben füllen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Dreiecke zum Legen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 525'><path d='M300 20 L20 505 L580 505 Z' fill='white' stroke='black' stroke-width='6' stroke-linejoin='round'/><path d='M300 343 L160 262' stroke='black' stroke-width='5'/><path d='M300 343 L300 505' stroke='black' stroke-width='5'/><path d='M300 343 L440 262' stroke='black' stroke-width='5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Regelschild und Tafelbild",
+    "art": "text",
+    "text": "Rechendreieck\nInnen liegen drei Zahlen.\nAußen steht an jeder Seite eine Zahl.\nAußenzahl = die zwei Felder an dieser Seite zusammen.\n\nUnser Anfang:  oben 4, links 3, rechts 5\naußen:  linke Seite 7, unten 8, rechte Seite 9\n\nOben 1 dazu:   8, 8, 10\nLinks 1 dazu:  8, 9, 9\nRechts 1 dazu: 7, 9, 10\n\nMerksatz:\nIch lege in ein Feld 1 dazu.\nDann werden zwei Außenzahlen um 1 größer.\nEine bleibt gleich.\nJedes Feld gehört zu zwei Seiten."
+   },
+   {
+    "id": "k3",
+    "name": "Satzstreifen zum Beschreiben",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wenn ich oben 1 dazulege, ändern sich …"
+     },
+     {
+      "v": "… bleibt gleich, weil …"
+     },
+     {
+      "v": "Das Feld gehört zu zwei Seiten."
+     },
+     {
+      "v": "Außen ist doppelt so viel wie innen, weil …"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Knobeldreiecke",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Außen:\n9, 10, 11",
+      "r": "4, 5 und 6"
+     },
+     {
+      "v": "Außen:\n6, 9, 11",
+      "r": "2, 4 und 7"
+     },
+     {
+      "v": "Außen:\n12, 14, 16",
+      "r": "5, 7 und 9"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Rechendreieck steht für Aufgabenformate, in denen eine Zahl an mehreren Stellen zugleich wirkt. An ihm lernen die Kinder, eine Veränderung nicht nur an einer Stelle zu verfolgen. Dasselbe Nachfragen „Wo steckt diese Zahl noch drin?“ trägt später bei Tabellen und Gleichungen.",
+   "gegenwart": "Die Kinder kennen aus dem Alltag, dass etwas zu zwei Dingen gehören kann, etwa eine Ecke zu zwei Seiten eines Tisches. Zahlenmauern und Päckchen haben ihnen vielleicht schon gezeigt, dass Aufgaben zusammenhängen. Hier wird das am Würfel zum Anfassen.",
+   "zukunft": "Auf der doppelten Wirkung jedes Feldes bauen das Rückwärtsrechnen von den Außenzahlen und das Begründen mit geraden Zahlen auf. Die Säckchenidee bahnt an, später mit unbekannten Zahlen zu argumentieren.",
+   "struktur": "Drei Innenfelder und drei Seiten hängen so zusammen, dass jede Seite zwei Felder zusammenfasst und jedes Feld an zwei Seiten liegt. Daraus folgt: Ein Würfel mehr innen erhöht zwei Außenzahlen um 1, und außen liegen zusammen doppelt so viele wie innen.",
+   "zugang": "Ein begehbares Dreieck mit drei Farben macht die Nachbarschaft der Felder sichtbar. Fragwürdig wird die Sache durch die Vermutung vor jedem Dazulegen: Welche Zahl ändert sich, welche nicht?",
+   "reduktion": "Innenzahlen bleiben bis 6, damit die Würfel übersichtlich liegen und niemand am Rechnen hängt. Das Rückwärtsrechnen steht nur in der Reserve. Gerade und ungerade Summen werden nicht behandelt. Die Farben sind eine Hilfe zum Zählen und ändern an der Mathematik nichts.",
+   "methodik": "Erst wenden alle die Regel an, dann ändert sich genau eine Zahl. Zu zweit kann ein Kind legen und das andere auf die Seiten schauen. Ein fertiges Arbeitsblatt mit Lücken allein würde die doppelte Wirkung nicht zeigen, deshalb liegt jedes Dreieck zuerst mit Würfeln da.",
+   "diff": "Alle verändern dieselben drei Felder. Basis legt jedes Dreieck auf der Karte, zählt außen nach und sagt den Satz mit Streifen. Erweitert sagt die neuen Zahlen vorher voraus und erhöht alle drei Felder. Entschieden wird in der zweiten Phase danach, ob ein Kind die Außenzahl ohne Zusammenschieben findet.",
+   "schwierig": "Manche Kinder addieren alle drei Felder: Sie fahren die Seite mit dem Finger ab und nennen nur die berührten Felder. Manche lassen nach dem Versuch den zusätzlichen Würfel liegen: Vor jeder neuen Veränderung wird der Anfang wieder gelegt und gemeinsam geprüft. Andere raten beim Vermuten: Sie zeigen dann die Felder neben dem Würfel und prüfen die Seite."
+  },
+  "ziele": [
+   "Der Schüler kann am gelegten Rechendreieck richtig die drei Außenzahlen bestimmen.",
+   "Der Schüler kann beim Dazulegen eines Würfels mit den Wörtern „größer“ und „bleibt gleich“ die Änderung der Außenzahlen beschreiben.",
+   "Der Schüler kann mit den farbigen Würfeln anschaulich an einem Feld begründen, warum es zu zwei Außenzahlen gehört.",
+   "Der Schüler kann in der Partnerarbeit zuverlässig die Rollen Legen und Nachrechnen übernehmen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Ein Würfel mehr",
+   "s": {
+    "titel": "Ein Würfel mehr",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "rechendreieck",
+     "anw": "Rechne außen. Oben links ist der Anfang. Danach liegt in einem Feld 1 mehr. Kreise die Außenzahlen ein, die größer werden.",
+     "aufbau": "zufall",
+     "max": 20,
+     "n": 4,
+     "modus": "innen",
+     "frage": false,
+     "fz": 2,
+     "items": [
+      [
+       4,
+       3,
+       5
+      ],
+      [
+       5,
+       3,
+       5
+      ],
+      [
+       4,
+       4,
+       5
+      ],
+      [
+       4,
+       3,
+       6
+      ]
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Lege in ein Feld 1 dazu. Wie viele Außenzahlen werden größer? Schreibe einen Satz.",
+     "loesung": "Zwei Außenzahlen werden um 1 größer, eine bleibt gleich, weil jedes Feld zu zwei Seiten gehört.",
+     "niveau": 0,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Schnelle: Lege in jedem Feld 1 mehr als am Anfang. Wie heißen die Außenzahlen jetzt?",
+     "loesung": "9, 10 und 11: Jede ist um 2 größer.",
+     "niveau": 3,
+     "z": 1,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

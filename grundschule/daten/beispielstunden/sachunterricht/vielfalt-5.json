@@ -1,0 +1,735 @@
+{
+ "thema": "sachunterricht/vielfalt",
+ "titel": "Kommt der Wagen allein bis zur Toilette? Unser Haus im Test",
+ "kurz": "Die Kinder prüfen mit Rollwagen und Blick auf Zeichen und Töne das Schulhaus auf Barrieren und bauen eine Lösung als Modell.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Barrieren im Schulhaus untersuchen und eine Veränderung mit Begründung vorschlagen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-18",
+    "t": "Möglichkeiten der Mitgestaltung von Lebensräumen nutzen und deren Grenzen erkennen"
+   }
+  },
+  "kinderziel": "Heute prüfe ich, wo in unserem Haus jemand Hilfe braucht, und überlege, wie man das ändern kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Bild des Eingangs",
+     "mass": "mit eigenen Worten",
+     "inhalt": "Menschen, die nicht allein hineinkommen,",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Beispiel",
+     "erw": "mit dem Grund, woran es liegt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Prüfgang mit Rollwagen und Prüfblatt",
+     "mass": "sorgfältig und an der richtigen Stelle",
+     "inhalt": "Barrieren",
+     "op": "feststellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen von Stufen und Türen",
+     "erw": "durch Beschreiben auch von Problemen beim Hören und Sehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem Modell aus Karton",
+     "mass": "nachprüfbar",
+     "inhalt": "eine Lösung für eine Barriere",
+     "op": "entwickeln"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einer vorgeschlagenen Lösung wie Rampe oder Bildschild",
+     "erw": "mit der Prüfung, ob die Lösung neue Probleme für andere macht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Fall Kim und am eigenen Modell",
+     "mass": "mit einem „weil“-Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum Hilfe durch andere allein noch keine Barrierefreiheit ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "am Fall Kim mit dem Satzanfang „Nein, weil …“",
+     "erw": "am eigenen Modell mit Blick auf zwei verschiedene Menschen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer kommt hier nicht allein hinein?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt das Bild eines Eingangs mit drei Stufen und wartet.\nFragt: „Wer kommt hier nicht allein hinein?“\nFragt nach: „Gibt es auch Menschen ohne Rollstuhl, die hier Mühe haben?“\nStellt klar: „Heute spielt niemand eine Behinderung. Wir prüfen das Haus, nicht Menschen.“\nStellt die Frage: „Ist unser Schulhaus so, dass alle allein hineinkommen und zurechtfinden?“",
+    "kinder": "Betrachten, nennen: „jemand im Rollstuhl“, „eine Frau mit Kinderwagen“, „ein Kind mit Krücken“, „jemand, der schwer tragen muss“.\nVermuten, wo in der Schule es Schwierigkeiten gibt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bild Eingang"
+     }
+    ],
+    "kommentar": "Die Sammlung zeigt, dass Barrieren viele treffen. Das Verbot, Behinderung zu spielen, schützt vor Bloßstellung."
+   },
+   {
+    "phase": "Der Prüfauftrag",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lehrervortrag",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Liest die Karte zu „barrierefrei“ vor und hebt hervor: „ohne fremde Hilfe“.\nTeilt 6 Vierergruppen ein und gibt Auftragskarten: Wagen (2 Gruppen), Türen und Höhen (2), Zeichen und Töne (2).\nZeigt am Klassenraum: „So prüft man eine Tür. Ist sie schwer, breit, hat sie eine Schwelle?“\nSpricht Regeln ab: leise gehen, niemand trägt den Wagen, Toiletten nicht betreten, an Treppen Halt.",
+    "kinder": "Lesen ihre Auftragskarte, nennen die Prüffrage: „Geht es allein?“\nProben an der Klassentür: „Die Tür ist breit genug, aber schwer.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Barrierefrei und Auftragskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Ein gemeinsames Prüfbeispiel macht vor, worauf man achtet. Verschiedene Aufträge sorgen dafür, dass alle etwas zu tun haben."
+   },
+   {
+    "phase": "Prüfgang durch die Schule",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Führt die Klasse geschlossen den Weg: Klassenraum, Toilettentür, Ausgang zum Hof, Sekretariat.\nHält an jeder Stelle: „Alle prüfen. Wagen zuerst, dann Türen, dann Zeichen und Töne.“\nFragt: „Woran erkennt jemand, der nicht hört, dass es gongt? Wer liest den Aushang, wenn er nicht sieht?“\nAchtet darauf, dass niemand den Wagen an Treppen oder schweren Türen allein bewegt.",
+    "kinder": "Schieben zu zweit den Wagen, prüfen Schwellen, Türbreite, Höhe von Klinken und Schaltern, Aushänge und Signale.\nKreuzen an und notieren: „Hofausgang: eine Stufe, Wagen braucht Hilfe.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Rollwagen mit je 2 Ranzen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Der Wagen reagiert auf Stufen und Türen anders als die Kinder und macht Hindernisse sichtbar, ohne dass jemand eine Behinderung nachahmt.",
+    "auftrag": [
+     "20 Minuten",
+     "Prüft an jeder Stelle mit eurem Auftrag.",
+     "In sechs Gruppen, die Klasse bleibt zusammen",
+     "Auftragskarte, Lehrkraft",
+     "Fertig, wenn jede Stelle ein Kreuz oder eine Notiz hat.",
+     "An der letzten Stelle kurz vergleichen",
+     "Prüfblatt"
+    ],
+    "teile": [
+     {
+      "n": "Wagen",
+      "t": "Zwei Gruppen schieben je einen Rollwagen und kreuzen an, wo Stufe, Schwelle oder Tür stoppen. Zwischen den Stellen wird abgewechselt."
+     },
+     {
+      "n": "Türen und Höhen",
+      "t": "Zwei Gruppen prüfen, ob Klinken, Schalter und Haken erreichbar sind, auch vom Sitzen aus, und ob Türen schwer gehen."
+     },
+     {
+      "n": "Zeichen und Töne",
+      "t": "Zwei Gruppen prüfen: Wo gibt es Informationen nur als Ton oder nur als Schrift?"
+     }
+    ]
+   },
+   {
+    "phase": "Auswerten: Reicht Helfen?",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Sammelt drei Fundstellen an der Tafel.\nVerteilt das Blatt „Barrierefrei? Unsere Schule prüfen“.\nLiest Toms Satz vor: „Wir tragen Kim einfach die Treppe hoch.“\nFragt: „Ist der Eingang dann barrierefrei?“ und lässt erst allein, dann zu zweit antworten.",
+    "kinder": "Bearbeiten die Aufgaben, vergleichen mit dem Nachbarkind.\nSagen: „Nein, Kim braucht dann immer jemanden.“ „Eine Rampe wäre besser.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Fall Kim trennt nett gemeinte Hilfe von Barrierefreiheit. Das ist der Gedanke, auf dem der Umbau aufbaut.",
+    "auftrag": [
+     "14 Minuten",
+     "Bearbeite das Blatt und begründe bei Toms Satz.",
+     "Erst allein, dann zu zweit",
+     "Kasten auf dem Blatt",
+     "Fertig, wenn alle Aufgaben bearbeitet sind.",
+     "Partnerkind prüft deine Begründung",
+     "Blatt Barrierefrei"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Löst die erste und zweite Aufgabe mit den Bildern und antwortet bei Toms Satz mit „Nein, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst alle Aufgaben und nennt zu einer Fundstelle aus dem Prüfgang, was Kim dort bräuchte."
+     }
+    ]
+   },
+   {
+    "phase": "Umbau-Werkstatt: Unsere Lösung",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Jede Gruppe nimmt eine Fundstelle und baut eine Lösung aus Karton.“\nLegt Ideen bereit: Rampe, Bildschild, Lichtzeichen, Griff niedriger.\nFragt an den Tischen: „Kann Kim das allein nutzen? Stört die Lösung jemand anderen?“\nZeigt nach 12 Minuten an, wie viel Zeit bleibt.",
+    "kinder": "Wählen eine Stelle, planen kurz, bauen und erproben ein Modell.\nPrüfen an ihrem Modell: „Ein Spielzeugauto kommt die Rampe hoch.“\nSchreiben einen Satz „Jetzt geht es allein, weil …“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Karton, Schere, Klebeband, Stifte, 1 Spielzeugauto"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ideenkarten"
+     }
+    ],
+    "kommentar": "Am Modell werden aus Kritik Vorschläge. Die Nachfrage nach Nebenwirkungen verhindert vorschnelle Lösungen.",
+    "auftrag": [
+     "20 Minuten",
+     "Baut ein Modell, das das Problem löst.",
+     "In der Vierergruppe",
+     "Ideenkarten, Prüffrage",
+     "Fertig, wenn Modell und Satz da sind.",
+     "Prüfen mit der Frage: Geht es jetzt allein?",
+     "Umbaumodell"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut eine Rampe oder ein Bildschild nach einer Ideenkarte und prüft es mit dem Spielzeugauto oder durch Zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Entwickelt eine eigene Lösung und prüft, ob sie jemand anderem Probleme macht, zum Beispiel eine steile Rampe."
+     }
+    ]
+   },
+   {
+    "phase": "Vorstellen mit der Prüffrage",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt drei Gruppen ihre Modelle zeigen, die anderen stellen sie an die Fensterbank.\nFragt jedes Mal: „Geht es jetzt ohne fremde Hilfe?“ und „Für wen noch nicht?“\nSammelt Vorschläge, die man der Schulleitung geben kann, auf einem Blatt.",
+    "kinder": "Zeigen, erklären: „Die Lampe blinkt, wenn die Pause beginnt.“\nFragen nach: „Und jemand, der nicht gut sieht?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Modelle der Gruppen, Vorschlagsblatt"
+     }
+    ],
+    "kommentar": "Die wiederholte Prüffrage macht alle Modelle vergleichbar. Nachfragen anderer Gruppen erweitern den Blick."
+   },
+   {
+    "phase": "Reflexion: Wer muss sich ändern?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Am Anfang stand jemand vor den Stufen. Wer muss sich ändern: der Mensch oder das Haus?“\nDaumenprobe: „Jemanden tragen ist gut, aber nicht genug.“\nFragt: „Was davon können wir selbst, was nur die Schule oder die Gemeinde?“\nSagt: „Die Vorschläge gehen an die Schulleitung. Ob und wann sie umgesetzt werden, ist offen.“",
+    "kinder": "Antworten: „Oft kann man das Haus ändern.“\nUnterscheiden: „Ein Bildschild können wir machen, eine Rampe müssen Erwachsene bauen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bild Eingang, Modelle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bild Eingang"
+     }
+    ],
+    "kommentar": "Die Frage am Ende greift den Einstieg auf und lenkt den Blick auf veränderbare Räume. Die ehrliche Auskunft verhindert falsche Erwartungen."
+   }
+  ],
+  "material": "Bild Eingang, Karte „barrierefrei“, 6 Auftragskarten (jede Gruppenkarte zweimal drucken), 6 Prüfblätter auf Klemmbrettern, Bleistifte\n2 Rollwagen mit je 2 Ranzen\nJe Gruppe (6): Karton, Schere, Klebeband, Stifte, Ideenkarten\n1 bis 2 Spielzeugautos, Vorschlagsblatt\nJe Kind: Blatt „Barrierefrei? Unsere Schule prüfen“",
+  "notizen": "Plan B\n– Kein Rollwagen: ein Stuhl mit Rollen oder ein Spielzeugwagen auf Höhe der Stufe zeigen, Prüfblatt wie geplant.\n– Schulhaus belegt: Weg auf Eingang, Klassentür und Flur kürzen.\nErwartete Ergebnisse\n– Typische Funde: Stufen am Eingang, schwere Türen, Schalter hoch, Gong nur als Ton, Aushänge nur als Schrift. Hängt vom Haus ab.\nSicherheit\n– Weg vorher selbst abgehen. Wagen nie auf Treppen. Türen nicht auf Personen schwingen lassen. Leise, Unterricht nicht stören.\nSensibel\n– Kinder mit Behinderung nicht als Beispiel vorführen und nicht befragen. Freiwillig dürfen sie erzählen.",
+  "sachanalyse": "Barrierefreiheit\n– Barrierefrei heißt, dass Menschen mit Behinderung Gebäude, Verkehrsmittel, Geräte und Informationen ohne besondere Erschwernis und grundsätzlich ohne fremde Hilfe finden, erreichen und nutzen können [[bgg4]]\n– Hilfsmittel dürfen sie dabei benutzen [[bgg4]]\n– Laut einem Beitrag von 2012 genügt die Mehrheit der Schulgebäude nicht den Standards der Barrierefreiheit [[gebsim12 2]]\nDazugehören\n– Inklusion heißt: Alle sind willkommen, verschieden und haben die gleichen Rechte [[gebsim12 1]]\n– Bei der Inklusion richtet die Schule ihre Bedingungen an den Bedürfnissen der Kinder aus, nicht umgekehrt [[gebsim12 2]]\n– In der Schule lernen dann Kinder mit und ohne Behinderung in einer Klasse [[bpbau]]\nRecht\n– Niemand darf wegen seiner Behinderung benachteiligt werden [[gg3]]\n– Die UN-Behindertenrechtskonvention hat Deutschland 2009 rechtsverbindlich anerkannt [[gebsim12 2]]",
+  "lernvoraussetzungen": "Die Kinder kennen ihr Schulhaus, können in Gruppen Aufträge übernehmen und kurze Sätze notieren. Rücksicht beim Gehen im Haus ist verabredet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in der Gruppe Aufgaben verteilen und durchführen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Beobachtungen durch Ankreuzen festhalten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Behauptung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer nicht allein hineinkommt, braucht einfach nur jemanden, der hilft."
+    },
+    {
+     "t": "Barrieren betreffen nur Menschen im Rollstuhl."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Prüfblatt mit Ankreuzspalten und Ideenkarten für Kinder, die Hilfe brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Lösungen und Nebenwirkungen prüfen für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Barriere, Schwelle, Rampe mit Gegenstand zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Weg mit Hausmeister und Sekretariat vorher klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Weg selbst abgehen und mit Hausmeister und Sekretariat absprechen",
+    "tage": 5
+   },
+   {
+    "t": "Zwei Rollwagen ausleihen und prüfen, dass Ranzen sicher liegen",
+    "tage": 3
+   },
+   {
+    "t": "Kinder mit Behinderung und ihre Eltern vorab informieren, dass niemand vorgeführt wird",
+    "tage": 5
+   },
+   {
+    "t": "Karton sammeln, Karten drucken und schneiden",
+    "tage": 3
+   },
+   {
+    "t": "Eine zweite erwachsene Person für den Gang anfragen",
+    "tage": 5
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bild Eingang",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kommt man hier allein hinein?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='8' width='56' height='56' rx='0' fill='%23eee'/><rect x='46' y='24' width='24' height='40' rx='0' fill='%23bbb'/><circle cx='65' cy='44' r='2' fill='black'/><path d='M22 92V82H34V74H46V66H96'/><path d='M22 92H4'/><circle cx='14' cy='58' r='7' fill='none'/><path d='M14 65V80L8 92M14 80L20 92M14 70L4 76M14 70L24 74'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Barrierefrei und Auftragskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Barrierefrei: allein finden, hinkommen und nutzen, ohne fremde Hilfe.",
+      "r": ""
+     },
+     {
+      "v": "WAGEN: Kommt der Wagen allein hindurch? Stufe, Schwelle, Tür?",
+      "r": ""
+     },
+     {
+      "v": "TÜREN UND HÖHEN: Ist die Tür schwer? Erreicht man Griff und Schalter?",
+      "r": ""
+     },
+     {
+      "v": "ZEICHEN UND TÖNE: Wo gibt es nur einen Ton oder nur Schrift?",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ideenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Eine Rampe aus Karton",
+      "r": ""
+     },
+     {
+      "v": "Ein Schild mit Bild statt nur Schrift",
+      "r": ""
+     },
+     {
+      "v": "Ein Licht, das beim Gong blinkt",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Barriere oder nicht?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Nennt drei Beispiele: „ein Aushang in kleiner Schrift“, „ein Lichtsignal beim Gong“, „eine Tür, die von selbst aufgeht“.\nFragt: „Barriere oder Hilfe? Für wen?“",
+   "kinder": "Besprechen zu zweit und begründen: „Kleine Schrift ist schwer, wenn man schlecht sieht.“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn das Bauen früh endet. Das Hin und Her zwischen Problem und Lösung festigt den Begriff."
+  },
+  "dida": {
+   "exemplar": "Das eigene Schulhaus steht für jeden Raum, der von vielen Menschen genutzt wird. An ihm lässt sich zeigen, dass Teilhabe davon abhängt, wie Räume und Informationen gestaltet sind.",
+   "gegenwart": "Die Kinder gehen täglich durch das Haus, sehen schwere Türen und hören den Gong. Manche kennen Menschen, die Treppen schlecht schaffen, oder schieben selbst einen Kinderwagen.",
+   "zukunft": "Aus dem Prüfen wächst die Frage, wie Städte, Verkehr und Medien für alle gestaltet werden. Die Kinder üben, Missstände zu benennen und Vorschläge an Zuständige zu richten.",
+   "struktur": "Eine Behinderung wird erst in Verbindung mit dem Raum zum Hindernis. Hilfe durch andere ersetzt die bauliche Lösung nicht. Jede Lösung kann für jemand anderen neue Probleme erzeugen.",
+   "zugang": "Der beladene Rollwagen scheitert an denselben Stufen, an denen Räder scheitern, und zeigt das Problem ohne Rollenspiel. Der Fall Kim macht die Frage nach Hilfe oder Selbstständigkeit konkret.",
+   "reduktion": "Ausgewählt sind Stufen, Türen, Höhen, Töne und Schrift. Normen und Maße, Rechtsfolgen und weitere Behinderungsarten bleiben weg. Der Satz, oft sei das Gebäude das Problem, vereinfacht, weil auch Haltungen und Regeln zählen.",
+   "methodik": "Der Gang geht als ganze Klasse, weil Aufsicht und Rücksicht gesichert sind und alle dasselbe sehen. Die Lösung entsteht erst nach dem Fall Kim, damit sie auf Selbstständigkeit zielt. Gebaut wird statt nur geredet, weil am Modell neue Fragen auftauchen.",
+   "diff": "Alle prüfen, urteilen und bauen. Basis kreuzt Funde an, arbeitet mit Ideenkarten und begründet mit Satzanfang. Erweitert beschreibt Probleme beim Hören und Sehen, erfindet Lösungen und prüft Nebenwirkungen. Wer beim Gang nur mitläuft, bekommt den Stift für das Prüfblatt.",
+   "schwierig": "Kinder wollen Rollstuhl spielen: freundlich auf den Wagen verweisen. Die Gruppe findet nichts: an einer Stelle gemeinsam fragen, ob ein kleines Kind den Griff erreicht. Kinder sagen „Kim kann ja getragen werden“: fragen, ob das jeden Tag angenehm wäre und wer gerade keine Zeit hat.",
+   "bildung": "Die Kinder erfahren, dass Räume von Menschen gemacht sind und geändert werden können. Sie lernen, Rücksicht nicht mit Mitleid zu verwechseln und Selbstständigkeit anderer zu achten.",
+   "lernaufgabe": "„Findet eine Stelle, an der jemand Hilfe braucht, und baut etwas, das sie überflüssig macht.“ Die Aufgabe beginnt bei eigenen Funden, verlangt Erfinden und lässt sich mit der Prüffrage überprüfen.",
+   "momente": "Beim Prüfgang: Fragt das Kind für wen ein Hindernis besteht? Beim Fall Kim: Nennt es die fremde Hilfe als Grund? Beim Bauen: Prüft es an Kim? Beim Vorstellen: Bedenkt es andere Menschen?"
+  },
+  "ziele": [
+   "Der Schüler kann am Bild des Eingangs mit eigenen Worten Menschen, die nicht allein hineinkommen, benennen.",
+   "Der Schüler kann beim Prüfgang mit Rollwagen und Prüfblatt sorgfältig und an der richtigen Stelle Barrieren feststellen.",
+   "Der Schüler kann an einem Modell aus Karton nachprüfbar eine Lösung für eine Barriere entwickeln.",
+   "Der Schüler kann am Fall Kim und am eigenen Modell mit einem „weil“-Satz begründen, warum Hilfe durch andere allein noch keine Barrierefreiheit ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "klasse": "3",
+   "name": "Barrierefrei? Unsere Schule prüfen",
+   "kurz": "Hindernisse für Kinder mit Behinderung finden, Lösungen entwickeln und den Begriff barrierefrei begründet anwenden.",
+   "von": "ab:sachunterricht/vielfalt#k3",
+   "s": {
+    "titel": "Kommt jedes Kind zurecht?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "**Barrierefrei** heißt: Menschen mit Behinderung kommen überall hin und können alles nutzen, möglichst **ohne fremde Hilfe**.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgNDYwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjQ2MCIgZm9udC1mYW1pbHk9IkFyaWFsIj48cmVjdCB4PSI1IiB5PSI1IiB3aWR0aD0iMzUwIiBoZWlnaHQ9IjI1MCIgcng9IjEwIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjIwIiB5PSIzNiIgZm9udC1zaXplPSIzMSIgdGV4dC1hbmNob3I9InN0YXJ0Ij4xIEVpbmdhbmc8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCA2MCkiPjxjaXJjbGUgY3g9IjkwIiBjeT0iMTUwIiByPSIyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSIxMzAiIGN5PSIxNjYiIHI9IjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTgyIDEwOFYxNDRIMTIwTDEzMCAxNTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI5MCIgY3k9IjkyIiByPSIxMyIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNOTAgMTA2VjEzOEgxMTZMMTIyIDE1NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNzAgMTgwSDIxNVYxNTJIMjUwVjEyNEgyODVWOTZIMzM1VjE4MFoiIGZpbGw9IiNkZGQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjg4IDk2VjUySDMyNVY5NiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48cmVjdCB4PSIzNjUiIHk9IjUiIHdpZHRoPSIzNTAiIGhlaWdodD0iMjUwIiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzgwIiB5PSIzNiIgZm9udC1zaXplPSIzMSIgdGV4dC1hbmNob3I9InN0YXJ0Ij4yIELDvGNoZXJyZWdhbDwvdGV4dD48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIC0xMikiPjxwYXRoIGQ9Ik01NTUgOTJINjk1TTU2NSA5MmwxMiAxNE02ODUgOTJsLTEyIDE0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTU2NiA1NlY5MmgxMVY1NloiIGZpbGw9IiNiYmIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNTgxIDY0VjkyaDExVjY0WiIgZmlsbD0iI2JiYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik01OTYgNTRWOTJoMTFWNTRaIiBmaWxsPSIjYmJiIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTYxMSA2MFY5MmgxMVY2MFoiIGZpbGw9IiNiYmIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjI2IDY4VjkyaDExVjY4WiIgZmlsbD0iI2JiYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik02NDEgNTZWOTJoMTFWNTZaIiBmaWxsPSIjYmJiIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTY1NiA2MlY5MmgxMVY2MloiIGZpbGw9IiNiYmIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjcxIDU4VjkyaDExVjU4WiIgZmlsbD0iI2JiYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDYwKSI+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMTU1IiByPSIyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSI1MjAiIGN5PSIxNzEiIHI9IjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTQ3MiAxMTNWMTQ5SDUxMEw1MjAgMTYyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iOTciIHI9IjEzIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik00ODAgMTExVjE0M0g1MDZMNTEyIDE1OSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDYwKSI+PHJlY3QgeD0iNSIgeT0iMjA1IiB3aWR0aD0iMzUwIiBoZWlnaHQ9IjE5MCIgcng9IjEwIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjIwIiB5PSIyMzYiIGZvbnQtc2l6ZT0iMzEiIHRleHQtYW5jaG9yPSJzdGFydCI+MyBBdXNoYW5nPC90ZXh0PjxwYXRoIGQ9Ik05MCAyNTBIMjcwVjM4OEg5MFoiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48dGV4dCB4PSIxODAiIHk9IjI4NSIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+SGV1dGUgaXN0PC90ZXh0Pjx0ZXh0IHg9IjE4MCIgeT0iMzE3IiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TcG9ydCBlcnN0PC90ZXh0Pjx0ZXh0IHg9IjE4MCIgeT0iMzQ5IiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj51bSAxMSBVaHIuPC90ZXh0PjxyZWN0IHg9IjM2NSIgeT0iMjA1IiB3aWR0aD0iMzUwIiBoZWlnaHQ9IjE5MCIgcng9IjEwIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjM4MCIgeT0iMjM2IiBmb250LXNpemU9IjMxIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjQgUGF1c2Vua2xpbmdlbDwvdGV4dD48cGF0aCBkPSJNNDk1IDM0NVE1MDUgMzM1IDUwNSAzMDBRNTA1IDI2NSA1NDAgMjY1UTU3NSAyNjUgNTc1IDMwMFE1NzUgMzM1IDU4NSAzNDVaIiBmaWxsPSIjZGRkIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNTQwIiBjeT0iMzU3IiByPSI5IiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik01NDAgMjY1VjI1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik01OTggMjg1UTYxNSAzMDUgNTk4IDMyNU02MjAgMjcwUTY0OCAzMDUgNjIwIDM0ME00ODIgMjg1UTQ2NSAzMDUgNDgyIDMyNU00NjAgMjcwUTQzMiAzMDUgNDYwIDM0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48L3N2Zz4=",
+     "ratio": 0.6389,
+     "breite": 62,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgNDYwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjQ2MCIgZm9udC1mYW1pbHk9IkFyaWFsIj48cmVjdCB4PSI1IiB5PSI1IiB3aWR0aD0iMzUwIiBoZWlnaHQ9IjI1MCIgcng9IjEwIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjIwIiB5PSIzNiIgZm9udC1zaXplPSIzMSIgdGV4dC1hbmNob3I9InN0YXJ0Ij4xIEVpbmdhbmc8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCA2MCkiPjxjaXJjbGUgY3g9IjkwIiBjeT0iMTUwIiByPSIyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSIxMzAiIGN5PSIxNjYiIHI9IjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTgyIDEwOFYxNDRIMTIwTDEzMCAxNTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI5MCIgY3k9IjkyIiByPSIxMyIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNOTAgMTA2VjEzOEgxMTZMMTIyIDE1NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNzAgMTgwSDIxNVYxNTJIMjUwVjEyNEgyODVWOTZIMzM1VjE4MFoiIGZpbGw9IiNkZGQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjg4IDk2VjUySDMyNVY5NiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48cmVjdCB4PSIzNjUiIHk9IjUiIHdpZHRoPSIzNTAiIGhlaWdodD0iMjUwIiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzgwIiB5PSIzNiIgZm9udC1zaXplPSIzMSIgdGV4dC1hbmNob3I9InN0YXJ0Ij4yIELDvGNoZXJyZWdhbDwvdGV4dD48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIC0xMikiPjxwYXRoIGQ9Ik01NTUgOTJINjk1TTU2NSA5MmwxMiAxNE02ODUgOTJsLTEyIDE0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTU2NiA1NlY5MmgxMVY1NloiIGZpbGw9IiNiYmIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNTgxIDY0VjkyaDExVjY0WiIgZmlsbD0iI2JiYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik01OTYgNTRWOTJoMTFWNTRaIiBmaWxsPSIjYmJiIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTYxMSA2MFY5MmgxMVY2MFoiIGZpbGw9IiNiYmIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjI2IDY4VjkyaDExVjY4WiIgZmlsbD0iI2JiYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik02NDEgNTZWOTJoMTFWNTZaIiBmaWxsPSIjYmJiIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTY1NiA2MlY5MmgxMVY2MloiIGZpbGw9IiNiYmIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjcxIDU4VjkyaDExVjU4WiIgZmlsbD0iI2JiYiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDYwKSI+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMTU1IiByPSIyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSI1MjAiIGN5PSIxNzEiIHI9IjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTQ3MiAxMTNWMTQ5SDUxMEw1MjAgMTYyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iOTciIHI9IjEzIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik00ODAgMTExVjE0M0g1MDZMNTEyIDE1OSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDYwKSI+PHJlY3QgeD0iNSIgeT0iMjA1IiB3aWR0aD0iMzUwIiBoZWlnaHQ9IjE5MCIgcng9IjEwIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjIwIiB5PSIyMzYiIGZvbnQtc2l6ZT0iMzEiIHRleHQtYW5jaG9yPSJzdGFydCI+MyBBdXNoYW5nPC90ZXh0PjxwYXRoIGQ9Ik05MCAyNTBIMjcwVjM4OEg5MFoiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48dGV4dCB4PSIxODAiIHk9IjI4NSIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+SGV1dGUgaXN0PC90ZXh0Pjx0ZXh0IHg9IjE4MCIgeT0iMzE3IiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TcG9ydCBlcnN0PC90ZXh0Pjx0ZXh0IHg9IjE4MCIgeT0iMzQ5IiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj51bSAxMSBVaHIuPC90ZXh0PjxyZWN0IHg9IjM2NSIgeT0iMjA1IiB3aWR0aD0iMzUwIiBoZWlnaHQ9IjE5MCIgcng9IjEwIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjM4MCIgeT0iMjM2IiBmb250LXNpemU9IjMxIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjQgUGF1c2Vua2xpbmdlbDwvdGV4dD48cGF0aCBkPSJNNDk1IDM0NVE1MDUgMzM1IDUwNSAzMDBRNTA1IDI2NSA1NDAgMjY1UTU3NSAyNjUgNTc1IDMwMFE1NzUgMzM1IDU4NSAzNDVaIiBmaWxsPSIjZGRkIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNTQwIiBjeT0iMzU3IiByPSI5IiBmaWxsPSIjMjIyIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik01NDAgMjY1VjI1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik01OTggMjg1UTYxNSAzMDUgNTk4IDMyNU02MjAgMjcwUTY0OCAzMDUgNjIwIDM0ME00ODIgMjg1UTQ2NSAzMDUgNDgyIDMyNU00NjAgMjcwUTQzMiAzMDUgNDYwIDM0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDYwKSI+PGVsbGlwc2UgY3g9IjI1NSIgY3k9IjEzNSIgcng9Ijk1IiByeT0iNTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMTgyYiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PC9nPjxlbGxpcHNlIGN4PSI2MjUiIGN5PSI3MCIgcng9Ijg0IiByeT0iMzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMTgyYiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PC9zdmc+",
+       "ratio": 0.6389
+      }
+     ]
+    },
+    {
+     "anw": "Kim sitzt im Rollstuhl. Wo kommt Kim nicht allein zurecht? Kreise zwei Stellen ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Jo kann nicht hören. Ada kann nicht sehen. Welches Bild ist für wen ein Problem? Finde eine Lösung.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Kind",
+       "Bild Nr.",
+       "Meine Lösung"
+      ],
+      [
+       "Jo",
+       "[4]",
+       "[Eine Lampe blinkt zur Pause.]"
+      ],
+      [
+       "Ada",
+       "[3]",
+       "[Jemand liest vor, oder es gibt eine Ansage.]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "22, 24, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Tom sagt: „Wir tragen Kim einfach die Treppe hoch.“ Ist der Eingang dann barrierefrei? Begründe. Was wäre besser?",
+     "loesung": "Nein. Kim braucht dann fremde Hilfe. Besser ist eine Rampe oder ein Aufzug.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "klasse": "3",
+   "name": "Unser Prüfblatt",
+   "kurz": "Fundstellen auf dem Weg durch die Schule ankreuzen.",
+   "s": {
+    "titel": "Prüfblatt: Kommt man allein hin?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibt jede Stelle auf und kreuzt an, was stört.",
+     "loesung": "Zum Beispiel: Hofausgang, Stufe, nein.",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Stelle auf dem Weg",
+       "Stufe?",
+       "Tür schwer oder schmal?",
+       "zu hoch?",
+       "nur Ton oder nur Schrift?",
+       "Geht es allein? ja oder nein"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 8,
+     "sp": 6,
+     "kopf": true,
+     "zh": 22,
+     "kh": 22,
+     "breiten": "eigen",
+     "spB": "0,18,26,18,30,26",
+     "ganz": true
+    }
+   ]
+  }
+ ]
+}

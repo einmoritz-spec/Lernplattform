@@ -1,0 +1,694 @@
+{
+ "thema": "mathe/division",
+ "titel": "Ein Punktebild, vier Aufgaben: Malnehmen hilft beim Teilen",
+ "kurz": "Am Punktefeld bilden die Kinder Aufgabenfamilien, decken Zahlen zu und lösen Geteiltaufgaben mit der passenden Malaufgabe.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Geteiltaufgaben mit Hilfe der passenden Malaufgabe lösen und die vier Aufgaben einer Familie am Punktefeld zeigen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Zusammenhänge zwischen den Operationen beim Rechnen erkennen und nutzen (z. B. Tausch- oder Umkehraufgaben)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, wie mir Malaufgaben beim Teilen helfen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am gelegten Punktefeld",
+     "mass": "vollständig",
+     "inhalt": "die Aufgaben einer Familie",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf Reihen und Punkte bei Feldern mit 2, 5 und 10",
+     "erw": "auch bei Feldern mit 6, 7, 8 und 9"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei einer Geteiltaufgabe mit verdeckter Zahl",
+     "mass": "mit Blick auf das Feld",
+     "inhalt": "die passende Malaufgabe",
+     "op": "angeben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem gelegten Feld in der Hand",
+     "erw": "ohne Feld und mit einer Nachbaraufgabe als Weg"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der eigenen Familienkarte",
+     "mass": "fehlerfrei",
+     "inhalt": "ein Punktebild mit seinen Aufgaben",
+     "op": "gestalten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "zu einem Feld mit höchstens 20 Punkten",
+     "erw": "zu einem Feld, das für das Partnerkind knifflig ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Familie zu 16, 4 und 4",
+     "mass": "mit eigenen Worten",
+     "inhalt": "am gedrehten Feld",
+     "op": "begründen",
+     "nach": "warum es nur zwei Aufgaben gibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Drehen und Zeigen",
+     "erw": "auch mit weiteren Familien dieser Art"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Abdeckspiel",
+     "mass": "zuverlässig",
+     "inhalt": "zwischen Legen und Nennen",
+     "op": "wechseln"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "nach jedem Feld mit Ansage",
+     "erw": "und dem Partnerkind den Fehler am Feld zeigen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Kurz gesehen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt das Feld mit 4 Reihen und 6 Punkten etwa 3 Sekunden und deckt es zu.\nFragt: „Welche Aufgabe hast du gesehen?“ Sammelt 4 · 6, 6 · 4 und auch Falsches und prüft es, indem das Feld wieder gezeigt wird.\nZählt 24 Punkte und fragt: „Ich lege 24 in 4 Reihen. Wie viele sind in jeder?“\nSchreibt die vier Aufgaben untereinander und nennt sie eine Familie.\nNennt das Ziel: „Malaufgaben helfen uns beim Teilen.“",
+    "kinder": "Nennen Aufgaben: „4 mal 6 ist 24.“ „6 mal 4.“\nAntworten: „In jeder Reihe sind 6, also 24 geteilt durch 4 ist 6.“\nSchlagen die vierte Aufgabe vor: „24 geteilt durch 6.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Punktefeld"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Feld wird nur kurz gezeigt, damit die Kinder Reihen als Ganzes sehen. Alle vier Aufgaben entstehen aus demselben Bild."
+   },
+   {
+    "phase": "Abdeckspiel: Legen und nennen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Verteilt Plättchen und Lege-Aufträge.\nMacht vor: „Kind A zieht einen Auftrag und legt. Kind B schaut, dann deckt A zu. B nennt alle Aufgaben, A zeigt am Feld nach.“\nVerlangt bei jeder Aufgabe: „Zeig die Reihen und wie viele in einer Reihe sind.“\nGeht herum und fragt: „Wo ist die 15? Wo ist die 3?“",
+    "kinder": "Legen, schauen, nennen und decken auf.\nZeigen: „Das sind 3 Reihen. In jeder Reihe 5. Alle 15.“\nWechseln nach jedem Feld.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Aufträge Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Aufträge Erweitert"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 40 Plättchen und 1 Deckblatt"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wer die Reihen am Feld zeigt, verbindet die Zahlen mit ihrer Bedeutung. Das Abdecken zwingt, sich das Bild zu merken.",
+    "auftrag": [
+     "10 Minuten",
+     "Legen, abdecken, alle Aufgaben nennen, nachzeigen",
+     "Zu zweit, abwechselnd",
+     "Lege-Aufträge, Tafelbild",
+     "Fertig, wenn jedes Kind drei Felder benannt hat",
+     "Aufdecken und am Feld prüfen",
+     "Abdeckspiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Felder mit 2, 5 und 10 Punkten je Reihe und darf beim Nennen noch einmal kurz schauen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt Felder mit 6 bis 9 Punkten je Reihe und nennt die Aufgaben ohne zweites Hinsehen."
+     }
+    ]
+   },
+   {
+    "phase": "Eine Zahl ist zugedeckt",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt das Feld mit 7 Reihen zu je 5 Punkten, deckt alle Reihen außer der ersten ab: „35 Punkte, in Fünferreihen. Wie viele Reihen?“\nSchreibt 35 : 5 = ▢ und darunter ▢ · 5 = 35.\nDeckt Reihe für Reihe auf und lässt mitzählen: 5, 10, 15 …\nGibt den Paaren die Geteilt-Karten und die zwei Schilder: „Sortiert. Zu jeder Karte im zweiten Fach sagt ihr die Malaufgabe.“",
+    "kinder": "Antworten: „Sieben, weil 7 mal 5 gleich 35.“\nSortieren und sprechen: „20 geteilt durch 10 weiß ich sofort.“ „36 geteilt durch 6: 6 mal 6.“\nLegen bei Unsicherheit das Feld mit Plättchen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Feld zum Zudecken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Geteilt-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Schilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Plättchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die unbekannte Zahl wird als Anzahl der Reihen sichtbar. So wird die Malaufgabe zum Werkzeug für das Teilen.",
+    "auftrag": [
+     "6 von 10 Minuten",
+     "Karten in zwei Fächer legen und Malaufgabe nennen",
+     "Zu zweit",
+     "Plättchen zum Nachlegen",
+     "Fertig, wenn alle Karten liegen",
+     "Vergleich mit dem Nachbarpaar",
+     "Geteilt-Karten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt die Karten 20 : 10, 16 : 2, 40 : 5 und 45 : 5 und legt jede mit Plättchen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nimmt alle Karten, auch 36 : 6 und 24 : 8, und erklärt, warum 6 · 6 eine besondere Aufgabe ist."
+     }
+    ]
+   },
+   {
+    "phase": "Meine Familienkarte",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     1
+    ],
+    "lehrer": "Verteilt das Blatt und erklärt das erste Dreieck: „Oben stehen alle Punkte, unten die Reihen und die Punkte je Reihe. Schreibe zuerst alle Aufgaben, dann male dein Bild.“\nSagt zur Familienkarte: „Male ein Punktebild, schreibe die Aufgaben. Klebe einen Zettel über eine Zahl.“\nLässt die Karte mit dem Partnerkind tauschen: „Was steckt unter dem Zettel? Welche Malaufgabe hilft?“\nGeht herum und prüft, ob Zahlen und Bild zusammenpassen.",
+    "kinder": "Schreiben die Aufgaben zu den zwei Dreiecken.\nMalen ein eigenes Feld, schreiben die Aufgaben und kleben eine Zahl zu.\nRaten beim Partnerkind und nennen die Malaufgabe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Meine Aufgabenfamilien"
+     },
+     {
+      "typ": "frei",
+      "name": "24 kleine Haftzettel"
+     }
+    ],
+    "kommentar": "Ein eigenes Punktebild und die verdeckte Zahl prüfen, ob das Kind Bild und Aufgaben in beide Richtungen verbindet.",
+    "auftrag": [
+     "9 Minuten",
+     "Aufgaben schreiben, eigene Karte mit verdeckter Zahl",
+     "Allein, dann Partnertausch",
+     "Tafelbild, Plättchen",
+     "Fertig, wenn die Karte getauscht wurde",
+     "Partnerkind rät und prüft",
+     "Blatt „Meine Aufgabenfamilien“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeitet Aufgabe 1, legt bei Bedarf nach und malt ein Feld mit höchstens 20 Punkten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet alle Aufgaben und malt ein Feld, das für das Partnerkind knifflig ist."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Nur zwei Aufgaben?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Legt 16 Plättchen in 4 Reihen zu 4 und dreht das Feld mit dem Tablett.\nFragt: „Wie viele verschiedene Aufgaben gehören dazu? Warum nicht vier?“\nZeigt eine zugedeckte Karte: „40 : 5. Welche Malaufgabe hilft dir?“\nDaumenprobe: „Ich kann zu einer Geteiltaufgabe die Malaufgabe finden.“",
+    "kinder": "Vermuten und zeigen, dass das gedrehte Feld gleich aussieht.\nNennen 4 · 4 = 16 und 16 : 4 = 4.\nAntworten: „8 mal 5 ist 40, also 40 geteilt durch 5 ist 8.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "16 Plättchen auf einem Tablett"
+     }
+    ],
+    "kommentar": "Der Sonderfall zeigt, dass die Familie aus dem Feld kommt und nicht aus einer Regel über vier Aufgaben."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Fünfer weniger",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Legt 10 Fünferreihen und schreibt 50 : 5 = 10. Nimmt eine Reihe weg: „Jetzt sind es 45. Wie heißt 45 : 5, ohne alle Reihen zu zählen?“\nFragt: „Was wird bei der ersten und bei der letzten Zahl kleiner?“",
+   "kinder": "Nehmen eine Reihe weg und sagen: „45 geteilt durch 5 ist 9.“\nErklären: Die erste Zahl wird um 5 kleiner, das Ergebnis um 1.\nPrüfen mit 9 · 5 = 45.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 50 Plättchen"
+    }
+   ],
+   "kommentar": "Lohnt sich für Kinder, die die Umkehrung sicher nutzen. Sie lernen eine erste Ableitung aus einer bekannten Aufgabe."
+  },
+  "material": "12 Schalen mit je 40 Plättchen, für die Reserve 10 weitere je Paar\n12 Deckblätter\n1 Tuch, 1 Tablett mit 16 Plättchen\n24 Haftzettel\n24 Blätter",
+  "notizen": "Plan B\n– Zu wenig Plättchen: Knöpfe oder Bohnen nehmen, je Paar 40.\n– Zeit knapp: Sortieren nur mit 20 : 10, 45 : 5, 36 : 6.\nErwartete Ergebnisse\n– Blatt: 3 · 5 = 15, 5 · 3 = 15, 15 : 3 = 5, 15 : 5 = 3; 2 · 8 = 16, 8 · 2 = 16, 16 : 2 = 8, 16 : 8 = 2.\n– 30 : 5 = 6 (6 · 5), 18 : 2 = 9 (9 · 2).\n– Geteilt-Karten: 2, 9, 8, 8, 6, 3.\nSicherheit\n– Plättchen nicht in den Mund nehmen.\nOrganisation\n– Wer noch keine Malaufgaben kennt, legt immer das Feld und zählt in Reihen.",
+  "sachanalyse": "Mal und geteilt gehören zusammen\n– Eine Aufgabe und ihre Umkehraufgabe bestehen aus denselben drei Zahlen, einem Zahlentripel [[mahdiv11]]\n– Bei einer Geteiltaufgabe überlegt man, wie oft die zweite Zahl genommen werden muss, um die erste zu erhalten [[mahdiv11]]\n– An Punktefeldern lässt sich der Zusammenhang zeigen [[mahdiv11]]\nWelche Aufgaben sofort gehen\n– Aufgaben mit dem Divisor 1, 2, 5 oder 10 gehören zu den Kernaufgaben [[pka1d1 2]]\n– Aufgaben mit Ergebnis 5 merken sich Kinder häufig leicht, weil sie die 5er-Malaufgaben umkehren [[pkadkh 1]]\n– Aus einer bekannten Aufgabe lässt sich die Nachbaraufgabe ableiten, das Ergebnis ändert sich um 1 [[pka1d1 3]]\nWorauf man achtet\n– Kinder sollen passende Mal- und Geteiltaufgaben benennen und mit Umkehraufgaben lösen können [[pkarsv 47]]",
+  "lernvoraussetzungen": "Die Kinder kennen Punktefelder und Malaufgaben mit 2, 5 und 10 und haben das Aufteilen und Verteilen mit Material erlebt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Malaufgaben als Reihen deuten",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Plättchen ordentlich in Reihen legen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Geteiltaufgaben haben mit Malaufgaben nichts zu tun.",
+     "b": [
+      "pkarsv",
+      "47"
+     ]
+    },
+    {
+     "t": "24 : 4 und 4 : 24 sind dasselbe."
+    },
+    {
+     "t": "Zu jeder Familie gehören immer vier Aufgaben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Felder mit 2, 5 und 10 und Plättchen nachlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Felder mit 6 bis 9 und Nachbaraufgaben",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „… Reihen mit … sind zusammen …“",
+     "art": "sprache"
+    },
+    {
+     "t": "Plättchen je Paar vorher abzählen",
+     "art": "material"
+    },
+    {
+     "t": "Feld vor dem Zeigen verdecken",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Punktefelder, Lege-Aufträge, Geteilt-Karten und Schilder drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Blätter kopieren, Haftzettel bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "12 Schalen mit je 40 Plättchen abzählen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Punktefeld zum Zeigen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 240'><circle cx='30' cy='30' r='22' fill='black'/><circle cx='90' cy='30' r='22' fill='black'/><circle cx='150' cy='30' r='22' fill='black'/><circle cx='210' cy='30' r='22' fill='black'/><circle cx='270' cy='30' r='22' fill='black'/><circle cx='350' cy='30' r='22' fill='black'/><circle cx='30' cy='90' r='22' fill='black'/><circle cx='90' cy='90' r='22' fill='black'/><circle cx='150' cy='90' r='22' fill='black'/><circle cx='210' cy='90' r='22' fill='black'/><circle cx='270' cy='90' r='22' fill='black'/><circle cx='350' cy='90' r='22' fill='black'/><circle cx='30' cy='150' r='22' fill='black'/><circle cx='90' cy='150' r='22' fill='black'/><circle cx='150' cy='150' r='22' fill='black'/><circle cx='210' cy='150' r='22' fill='black'/><circle cx='270' cy='150' r='22' fill='black'/><circle cx='350' cy='150' r='22' fill='black'/><circle cx='30' cy='210' r='22' fill='black'/><circle cx='90' cy='210' r='22' fill='black'/><circle cx='150' cy='210' r='22' fill='black'/><circle cx='210' cy='210' r='22' fill='black'/><circle cx='270' cy='210' r='22' fill='black'/><circle cx='350' cy='210' r='22' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Punktefeld zum Zudecken",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 420'><circle cx='30' cy='30' r='22' fill='black'/><circle cx='90' cy='30' r='22' fill='black'/><circle cx='150' cy='30' r='22' fill='black'/><circle cx='210' cy='30' r='22' fill='black'/><circle cx='270' cy='30' r='22' fill='black'/><circle cx='30' cy='90' r='22' fill='black'/><circle cx='90' cy='90' r='22' fill='black'/><circle cx='150' cy='90' r='22' fill='black'/><circle cx='210' cy='90' r='22' fill='black'/><circle cx='270' cy='90' r='22' fill='black'/><circle cx='30' cy='150' r='22' fill='black'/><circle cx='90' cy='150' r='22' fill='black'/><circle cx='150' cy='150' r='22' fill='black'/><circle cx='210' cy='150' r='22' fill='black'/><circle cx='270' cy='150' r='22' fill='black'/><circle cx='30' cy='210' r='22' fill='black'/><circle cx='90' cy='210' r='22' fill='black'/><circle cx='150' cy='210' r='22' fill='black'/><circle cx='210' cy='210' r='22' fill='black'/><circle cx='270' cy='210' r='22' fill='black'/><circle cx='30' cy='270' r='22' fill='black'/><circle cx='90' cy='270' r='22' fill='black'/><circle cx='150' cy='270' r='22' fill='black'/><circle cx='210' cy='270' r='22' fill='black'/><circle cx='270' cy='270' r='22' fill='black'/><circle cx='30' cy='330' r='22' fill='black'/><circle cx='90' cy='330' r='22' fill='black'/><circle cx='150' cy='330' r='22' fill='black'/><circle cx='210' cy='330' r='22' fill='black'/><circle cx='270' cy='330' r='22' fill='black'/><circle cx='30' cy='390' r='22' fill='black'/><circle cx='90' cy='390' r='22' fill='black'/><circle cx='150' cy='390' r='22' fill='black'/><circle cx='210' cy='390' r='22' fill='black'/><circle cx='270' cy='390' r='22' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lege-Aufträge Basis",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "3 Reihen\nmit 5"
+     },
+     {
+      "v": "8 Reihen\nmit 2"
+     },
+     {
+      "v": "4 Reihen\nmit 10"
+     },
+     {
+      "v": "6 Reihen\nmit 2"
+     },
+     {
+      "v": "4 Reihen\nmit 5"
+     },
+     {
+      "v": "3 Reihen\nmit 10"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lege-Aufträge Erweitert",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "5 Reihen\nmit 7"
+     },
+     {
+      "v": "4 Reihen\nmit 8"
+     },
+     {
+      "v": "3 Reihen\nmit 9"
+     },
+     {
+      "v": "4 Reihen\nmit 7"
+     },
+     {
+      "v": "6 Reihen\nmit 6"
+     },
+     {
+      "v": "3 Reihen\nmit 8"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Geteilt-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "20 : 10"
+     },
+     {
+      "v": "45 : 5"
+     },
+     {
+      "v": "16 : 2"
+     },
+     {
+      "v": "40 : 5"
+     },
+     {
+      "v": "36 : 6"
+     },
+     {
+      "v": "24 : 8"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Sortierschilder",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Das weiß ich sofort."
+     },
+     {
+      "v": "Dafür hilft mir eine Malaufgabe."
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Eine Familie: 4, 6 und 24\n\n4 · 6 = 24        4 Reihen mit 6\n6 · 4 = 24        das Feld gedreht\n24 : 4 = 6        24 in 4 gleiche Reihen\n24 : 6 = 4        24 in Sechserreihen\n\nGeteiltaufgabe gesucht? Frage: Wie viele Reihen? Oder: Wie viele in jeder Reihe?\n35 : 5 = ?       Welche Malaufgabe? ? · 5 = 35"
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Zahlen 4, 6 und 24 stehen für jede Aufgabenfamilie: Ein Bild trägt Mal- und Geteiltaufgaben zugleich. Wer das sieht, muss Geteiltaufgaben nicht einzeln auswendig lernen, sondern kann sie aus dem Einmaleins holen.",
+   "gegenwart": "Im Klassenraum liegen Dinge in Reihen: Eier im Karton, Kästchen im Heft, Stifte im Etui. Die Kinder teilen und sammeln täglich in gleichen Gruppen, ohne dafür schon eine Rechnung zu haben.",
+   "zukunft": "Auf der Umkehrung bauen das Einsdurcheins, das Teilen mit Rest und später das halbschriftliche und schriftliche Teilen auf. Auch Probe und Brüche brauchen den Blick auf gleich große Gruppen.",
+   "struktur": "Drei Zahlen bilden ein Feld: Anzahl der Reihen, Punkte je Reihe und alle Punkte. Sind zwei bekannt, folgt die dritte. Daraus entstehen zwei Mal- und zwei Geteiltaufgaben; beim Quadrat fallen sie paarweise zusammen.",
+   "zugang": "Das kurz gezeigte Feld weckt die Frage, was man gesehen hat. Beim Zudecken der Reihen wird die gesuchte Zahl sichtbar und fragwürdig: Wie viele Reihen sind es wohl?",
+   "reduktion": "Keine Aufgaben mit Rest; im Spiel und beim Sortieren bleiben die Zahlen bis 40, nur die Reserve geht bis 50. Neue Ableitungen beschränken sich auf die Reserve. Die Sprache bleibt bei „Reihen“ und „in jeder Reihe“, auch wenn man ein Feld in beide Richtungen lesen kann.",
+   "methodik": "Zuerst das Bild, dann die Symbole: Beim Abdeckspiel müssen die Kinder die Aufgaben aus dem Gedächtnis holen und mit dem Feld beweisen. Ein Päckchen auf dem Blatt am Anfang hätte nur das Abrufen geprüft, nicht den Zusammenhang.",
+   "diff": "Alle bilden Familien am Feld. Basis legt Felder mit 2, 5 und 10 und darf noch einmal schauen. Erweitert arbeitet mit 6 bis 9, nennt Aufgaben ohne zweites Hinsehen und nutzt Nachbaraufgaben. Entschieden wird nach dem Abdeckspiel, ob ein Kind die Geteiltaufgabe ohne Feld nennt.",
+   "schwierig": "Manche Kinder nennen nur die Malaufgaben: Dann wird gefragt, wie viele in jeder Reihe liegen, wenn man 24 in 4 Reihen legt. Manche verwechseln alle Punkte mit der Zahl der Reihen: Sie zeigen zuerst auf alle Punkte, dann auf eine Reihe. Bei 16, 4, 4 hilft das Drehen des Tabletts."
+  },
+  "ziele": [
+   "Der Schüler kann am gelegten Punktefeld vollständig die Aufgaben einer Familie nennen.",
+   "Der Schüler kann bei einer Geteiltaufgabe mit verdeckter Zahl mit Blick auf das Feld die passende Malaufgabe angeben.",
+   "Der Schüler kann auf der eigenen Familienkarte fehlerfrei ein Punktebild mit seinen Aufgaben gestalten.",
+   "Der Schüler kann an der Familie zu 16, 4 und 4 mit eigenen Worten am gedrehten Feld begründen, warum es nur zwei Aufgaben gibt.",
+   "Der Schüler kann beim Abdeckspiel zuverlässig zwischen Legen und Nennen wechseln."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Aufgabenfamilien",
+   "s": {
+    "titel": "Meine Aufgabenfamilien",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "familie",
+     "z": 1,
+     "anw": "Schreibe zu jedem Dreieck alle Aufgaben auf.",
+     "op": "mal",
+     "modus": "schreiben",
+     "items": [
+      [
+       3,
+       5,
+       15
+      ],
+      [
+       2,
+       8,
+       16
+      ]
+     ],
+     "n": 2,
+     "max": "100",
+     "niveau": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche Malaufgabe hilft bei 30 : 5 und bei 18 : 2? Schreibe beide dazu.",
+     "loesung": "30 : 5 = 6, denn 6 · 5 = 30. 18 : 2 = 9, denn 9 · 2 = 18.",
+     "niveau": 2,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "zeichnen",
+     "titel": "Meine Familienkarte: Punktebild und Aufgaben",
+     "n": 1,
+     "h": 45,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "punkte",
+     "z": 1,
+     "lin": "2"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Schnelle: Zu 16, 4 und 4 gibt es nur zwei Aufgaben. Warum?",
+     "loesung": "4 · 4 und 16 : 4. Zweimal dieselbe Zahl, das Feld gedreht sieht gleich aus.",
+     "niveau": 3,
+     "z": 1,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

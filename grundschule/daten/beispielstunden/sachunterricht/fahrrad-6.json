@@ -1,0 +1,539 @@
+{
+ "thema": "sachunterricht/fahrrad",
+ "titel": "Acht Räder auf einem Parkplatz: Womit kommen wir ans Ziel?",
+ "kurz": "Die Kinder legen acht Papierräder auf einen Autoparkplatz und wählen für sechs Wege begründet ein Verkehrsmittel.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "sachunterricht/schulweg"
+ ],
+ "plan": {
+  "grobziel": "Verkehrsmittel an Alltagsnutzen, Umwelt und Gesundheit vergleichen und eine Wahl begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-20",
+    "t": "Verkehrsmittel miteinander vergleichen in Bezug auf Alltagsnutzen, Klima- und Umweltschutz, Gesundheit."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, womit man gut ans Ziel kommt, und sage, warum.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am geklebten Parkplatz mit den Papierrädern",
+     "mass": "genau",
+     "inhalt": "die Zahl der Räder, die auf einen Autoparkplatz passen,",
+     "op": "ermitteln"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Auflegen und lautes Mitzählen",
+     "erw": "durch Schätzen vor dem Legen und Vergleich mit den Sitzen im Auto"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einer Wegekarte mit den vier Prüffragen",
+     "mass": "mit einem Grund",
+     "inhalt": "ein Verkehrsmittel",
+     "op": "wählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir nehmen …, weil …“",
+     "erw": "mit Grund und zusätzlich einem Nachteil der Wahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Gespräch über eine strittige Karte",
+     "mass": "sachlich",
+     "inhalt": "den Vorschlag einer anderen Gruppe",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Sagen, ob man zustimmt, und eine Frage",
+     "erw": "mit der Bedingung, unter der man anders entscheiden würde"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wie viele Räder passen auf ein Auto?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt sich in ein mit Kreppband geklebtes Rechteck (2,5 m mal 5 m): „Das ist ein Parkplatz. Er ist für ein Auto.“\nZeigt ein Papierrad in echter Größe (k1): „Wie viele Räder passen hier hinein? Zeig mit den Fingern.“\nFragt nach: „Und wie viele Menschen sitzen in einem Auto?“ Notiert die Schätzungen an der Tafel.",
+    "kinder": "Schätzen mit den Fingern, zum Beispiel 3, 6 oder 10.\nSagen: „Meistens sitzt da nur einer.“ oder „Bis zu fünf.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kreppbandrechteck 2,5 m mal 5 m"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Papierrad"
+     }
+    ],
+    "kommentar": "Eine Fläche zum Stehen macht Platz sichtbar. Die eigene Schätzung gibt jedem Kind einen Grund, genau hinzuschauen."
+   },
+   {
+    "phase": "Platzversuch",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt acht Dreiergruppen ein. Jede Gruppe bekommt ein Papierrad und legt es ohne Überlappen in den Parkplatz.\nFragt nach dem Legen: „Wie viele sind es? Passt noch eins?“ Zählt laut mit.\nStellt je ein Kind auf jedes Rad: „Acht Menschen können mit dem Rad hier parken. Im Auto sitzt oft nur einer.“",
+    "kinder": "Legen die Räder in zwei Reihen mit je vier.\nZählen acht und vergleichen mit ihrer Schätzung.\nSagen: „Acht Räder brauchen so viel Platz wie ein Auto.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "8 Papierräder (je 1,8 m mal 60 cm)"
+     }
+    ],
+    "kommentar": "Die Kinder messen Platz mit dem eigenen Körper und mit Gegenständen. Das Ergebnis lässt sich sehen und nachzählen.",
+    "auftrag": [
+     "8 Minuten",
+     "Legt eure Räder in den Parkplatz, ohne dass sie sich überlappen.",
+     "Zu dritt",
+     "Lehrkraft, Kreppbandrand",
+     "Fertig, wenn alle Räder liegen.",
+     "Gemeinsames Zählen",
+     "Platzversuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen ihr Rad mit der langen Seite neben das Rad der Nachbargruppe und zählen mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schätzen vorher, ob noch ein neuntes Rad passt, und begründen mit dem Rand."
+     }
+    ]
+   },
+   {
+    "phase": "Sechs Wege, sechs Entscheidungen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt die Verkehrsmittel-Bilder an die Tafel: zu Fuß, Rad, Bus, Bahn, Auto. Klärt die vier Prüffragen: Braucht es wenig Platz? Macht es keine Abgase? Bewege ich mich? Geht es schnell genug?\nGibt jeder Vierergruppe eine Wegekarte und liest die Karten vor. Zeigt: erst das Verkehrsmittel wählen, dann die vier Fragen auf dem Blatt ankreuzen, dann den Satz mit „weil“ schreiben.\nGeht herum und fragt: „Was müsst ihr tragen? Regnet es? Kann ein Kind diese Strecke schon allein fahren?“",
+    "kinder": "Lesen die Karte, streiten kurz über das Verkehrsmittel, kreuzen die vier Fragen an.\nSchreiben: „Wir nehmen den Bus, weil es regnet.“ oder „Wir gehen zu Fuß, weil es kurz ist.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wegekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Verkehrsmittel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Vier feste Fragen sorgen dafür, dass nicht nur die Schnelligkeit zählt. Unterschiedliche Karten zeigen, dass keine Antwort immer richtig ist.",
+    "auftrag": [
+     "14 Minuten",
+     "Wählt für euren Weg ein Verkehrsmittel und begründet.",
+     "In Vierergruppen",
+     "Vier Prüffragen, Bildkarten",
+     "Fertig, wenn die vier Fragen angekreuzt sind und der Satz steht.",
+     "Gruppen stellen vor",
+     "Blatt „Unser Weg“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählen das Verkehrsmittel, kreuzen die vier Fragen an und sagen den Grund."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben zusätzlich einen Nachteil: „Nachteil: …“ und wann sie anders fahren würden."
+     }
+    ]
+   },
+   {
+    "phase": "Die Klassentafel: Wer würde anders entscheiden?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Heftet die sechs Wegekarten untereinander und daneben das gewählte Bild (k3) jeder Gruppe.\nRuft die Gruppen zu einer Karte auf, bei der zwei Lösungen gut sind, zum Beispiel die Karte B (3 km zum Sport): „Wer hätte etwas anderes genommen? Warum?“\nHält bei Karte D (sehr weit zur Oma) fest: Hier geht zu Fuß nicht. Fragt: „Was wäre hier besser für die Luft, Auto oder Bahn?“",
+    "kinder": "Stellen ihre Wahl vor und hören zu.\nSagen: „Wir nehmen das Rad, wenn es trocken ist.“ oder „Mit der Bahn fahren viele zusammen.“\nFragen nach: „Und wenn ihr die schwere Tasche habt?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sechs Wegekarten an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Verkehrsmittel"
+     }
+    ],
+    "kommentar": "Der Streit um eine Karte zeigt, dass es auf Bedingungen ankommt. Die Frage „Wann anders?“ verhindert eine Liste von „gut“ und „schlecht“."
+   },
+   {
+    "phase": "Reflexion: Was nehme ich wann?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Setzt das Gespräch beim Parkplatz fort: „Wie viele Räder passten hinein? Was heißt das für eine volle Straße in der Stadt?“\nFragt: „Was ist dir beim Entscheiden am wichtigsten: Platz, Luft, Bewegung oder Zeit?“ Jedes Kind legt einen Stein auf eines von vier Bildern.\nSagt: „Wer mag, überlegt sich einen Weg, den er einmal anders machen könnte, und fragt zu Hause.“ Niemand muss etwas über die Familie erzählen.\nDaumenprobe: „Ich kann für einen Weg sagen, warum ich ein Verkehrsmittel wähle.“",
+    "kinder": "Sagen: „Acht Räder, so viel wie ein Auto.“\nLegen ihren Stein und begründen mit einem Satz.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Bilder: Platz, Luft, Bewegung, Zeit"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Steine"
+     }
+    ],
+    "kommentar": "Der Stein zwingt zu einer Gewichtung und zeigt, dass Menschen verschieden wählen können. Der Vorschlag an zu Hause bleibt freiwillig."
+   }
+  ],
+  "material": "Kreppband für ein Rechteck 2,5 m mal 5 m\n9 Papierräder je 1,8 m mal 60 cm (Packpapier)\n6 Wegekarten, 10 Verkehrsmittel-Bilder (k2, k3)\nje Kind Blatt b1, Bleistift\n4 Bilder für Platz, Luft, Bewegung, Zeit, 24 Steine",
+  "notizen": "Plan B\n– Kein Platz im Raum: Rechteck in der Turnhalle oder auf dem Hof mit Kreide.\n– Zeit knapp: nur drei Karten am Ende besprechen.\nErwartetes Ergebnis\n– Acht Räder passen hinein; bei nahen Wegen meist zu Fuß oder Rad, bei Gepäck und Weite Auto, Bus oder Bahn. Mehrere Lösungen können gut sein.\nOrganisation\n– Die Papierräder vorher ausmessen: acht müssen ohne Überlappung hineinpassen.",
+  "sachanalyse": "Platz, Gesundheit und Umwelt\n– Auf jedem einzelnen Autoparkplatz kann man gut acht Fahrräder abstellen [[ubarad]]\n– Radfahren ist geräuscharm und gemeinsam mit dem Zufußgehen die klimaschonendste Art, sich fortzubewegen [[ubarad]]\n– Mehr als 40 % der Autofahrten in deutschen Großstädten sind kürzer als fünf Kilometer [[ubarad]]\n– Wer im Auto gebracht wird, dem fehlt die Bewegung des Schulwegs, und die noch zu Fuß gehenden Kinder werden zusätzlich gefährdet [[prsu13 133]]\nWas Kinder schon dürfen\n– Kinder unter 12 Jahren sollten nur dann allein zur Schule radeln, wenn die Strecke kurz, übersichtlich, verkehrsarm und lange mit Erwachsenen geübt ist [[dguvrad]]\n– Am Verkehr sicher teilnehmen kann nur, wer das Rad beherrscht [[dguvrad]]\n– Geschwindigkeiten anderer schätzen Kinder erst mit etwa 11 bis 12 Jahren richtig ein [[dguvrad]]",
+  "lernvoraussetzungen": "Die Kinder kennen die gängigen Verkehrsmittel aus dem Alltag und können einfache Sätze lesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einfache Sätze mit „weil“ sagen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in einer Vierergruppe eine Aufgabe gemeinsam lösen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Gegenstände zählen bis 10",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Auto ist immer das schnellste Verkehrsmittel."
+    },
+    {
+     "t": "Ein Auto braucht nicht mehr Platz als ein paar Fahrräder."
+    },
+    {
+     "t": "Umweltfreundlich ist nur, was keinen Motor hat."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfang und mündliche Begründung als Hilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Nachteil und Bedingung als Zusatzaufgabe",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Verkehrsmittel, Abgase, Platz und Bewegung mit Bildern sichern",
+     "art": "sprache"
+    },
+    {
+     "t": "Acht Papierräder und Kreppband am Vortag vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am geklebten Parkplatz mit den Papierrädern genau die Zahl der Räder, die auf einen Autoparkplatz passen, ermitteln.",
+   "Der Schüler kann an einer Wegekarte mit den vier Prüffragen mit einem Grund ein Verkehrsmittel wählen.",
+   "Der Schüler kann beim Gespräch über eine strittige Karte sachlich den Vorschlag einer anderen Gruppe prüfen."
+  ],
+  "vorher": [
+   {
+    "t": "9 Papierräder (1,8 m mal 60 cm) zuschneiden und bemalen",
+    "tage": 2
+   },
+   {
+    "t": "Wegekarten und Verkehrsmittelbilder drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Parkplatz 2,5 m mal 5 m mit Kreppband kleben und testen, ob acht Räder hineinpassen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vorlage Papierrad",
+    "art": "text",
+    "text": "Ein Papierstreifen 1,8 m lang und 60 cm breit aus Packpapier.\nDarauf ein Fahrrad von der Seite malen (zwei Räder, Rahmen, Lenker).\nAcht Streifen für acht Gruppen, ein Streifen zum Zeigen."
+   },
+   {
+    "id": "k2",
+    "name": "Wegekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Karte A: Zum Bäcker. Zu Fuß 7 Minuten. Die Sonne scheint. Du holst 2 Brötchen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte B: Zum Sport. Zu Fuß 45 Minuten, mit dem Rad 12. Du hast eine Sporttasche. Es regnet.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte C: Großeinkauf. 3 volle Taschen und 2 Kästen Wasser.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte D: Zu Oma, sehr weit. Du hast einen Koffer. Ein Zug fährt hin.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte E: Zum Freund. Zu Fuß 15 Minuten. Es ist hell und trocken.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte F: Zur Bücherei. Zu Fuß 30 Minuten. Jede Stunde fährt ein Bus.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Verkehrsmittel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Zu Fuß",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='34' cy='10' r='6'/%3E%3Cpath d='M34 18v20M34 38l-10 20M34 38l12 18M34 24l-12 10M34 24l12 8'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Rad",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='15' cy='42' r='12'/%3E%3Ccircle cx='49' cy='42' r='12'/%3E%3Cpath d='M15 42l11-18h16l7 18M26 24l8 18H15M34 42l8-18M22 20h10M40 18h8'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Bus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='6' y='12' width='52' height='34' rx='5'/%3E%3Cpath d='M6 30h52M18 12v18M30 12v18M42 12v18'/%3E%3Ccircle cx='18' cy='50' r='5'/%3E%3Ccircle cx='46' cy='50' r='5'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Bahn",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='16' y='6' width='32' height='40' rx='8'/%3E%3Cpath d='M16 26h32M24 34h0M40 34h0M22 46l-8 14M42 46l8 14M18 54h28'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Auto",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 44V34l8-4 8-12h20l9 12 7 3v11H6z'/%3E%3Ccircle cx='18' cy='46' r='6'/%3E%3Ccircle cx='46' cy='46' r='6'/%3E%3Cpath d='M32 20v10H16'/%3E%3C/svg%3E"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Schulweg-Vorschlag",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Stellt eine erfundene Lage: „Jonas wird jeden Tag mit dem Auto zur Schule gebracht. Zu Fuß braucht er 10 Minuten. Macht ihm einen Vorschlag.“\nFragt nach dem Besprechen: „Was muss Jonas dafür erst üben?“",
+   "kinder": "Überlegen zu zweit und sagen: „Er kann mit Freunden gehen.“\nNennen: „Er muss den Weg erst mit den Eltern üben.“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn alle Gruppen schon vorgestellt haben. Die Kinder geben einen Rat, der auch die Sicherheit mitdenkt."
+  },
+  "dida": {
+   "exemplar": "Der Parkplatz steht für die Frage, wie viel Raum, Luft und Kraft ein Weg kostet. Die vier Prüffragen lassen sich auf jeden Weg anwenden, auch auf den Weg zum Arzt oder in den Urlaub.",
+   "gegenwart": "Die Kinder werden gefahren, fahren Bus, laufen zu Freunden oder rollern zum Spielplatz. Wer wen wohin bringt, erleben sie jeden Tag. Die Kinder sind in Klasse 2 alt genug, erste eigene Wege mitzubestimmen.",
+   "zukunft": "Später vergleichen die Kinder Verkehrsmittel mit Statistiken und machen Vorschläge für ihren Ort. Die Gewohnheit, eine Wahl an mehreren Fragen zu prüfen, braucht man auch beim Einkaufen und beim Sparen von Strom.",
+   "struktur": "Jedes Verkehrsmittel hat Vorteile und Nachteile. Sie hängen vom Weg ab: Länge, Gepäck, Wetter. Zufußgehen und Radfahren brauchen wenig Platz, machen keine Abgase und bewegen den Körper. Keines ist immer das Beste.",
+   "zugang": "Das Kreppbandrechteck macht eine abstrakte Fläche begehbar. Die Überraschung, dass acht Räder hineinpassen, wo nur ein Auto steht, führt zur Frage, womit man wann ankommt. Die Wegekarten sind kurz und lassen sich vorlesen.",
+   "bildung": "Die Kinder erfahren, dass Entscheidungen über Wege andere mitbetreffen, durch Platz und Luft. Sie erleben sich als Menschen, die einen Vorschlag machen und begründen dürfen, ohne dass es eine einzig richtige Antwort gibt.",
+   "reduktion": "Verglichen werden fünf Verkehrsmittel an vier Fragen. Kosten, CO2-Werte und Fahrpläne bleiben weg. Kilometer werden durch Gehzeiten ersetzt, weil die Kinder in Klasse 2 mit Kilometern noch kaum rechnen. „Keine Abgase“ gilt für Fuß und Rad, Bus und Bahn brauchen Antrieb, sind aber für viele zusammen.",
+   "lernaufgabe": "„Wählt für euren Weg ein Verkehrsmittel und sagt, warum.“ Weil die sechs Karten verschiedene Bedingungen setzen, müssen die Kinder abwägen statt eine Regel aufzusagen. Die Klassentafel zeigt, wie verschieden gute Antworten sind.",
+   "methodik": "Zuerst wird mit dem Körper ein Unterschied erlebt, dann an Karten entschieden. Ein Gespräch über Verkehrsmittel ohne Anschauung würde nur Meinungen sammeln. Gruppen mit verschiedenen Karten und gemeinsamen Fragen erzeugen am Ende einen Vergleich. Der Stein am Schluss fragt nach dem eigenen Gewicht der Gründe.",
+   "diff": "Alle legen die Räder, wählen und begründen. Basis: Satzanfang, ankreuzen und mündlich begründen. Erweitert: ein Nachteil, eine Bedingung zum Anderswählen. Die Lehrkraft entscheidet beim Herumgehen: Wer nach vier Minuten noch bei der ersten Frage ist, bekommt den Satzanfang und darf den Grund nur sagen.",
+   "schwierig": "Ein Kind sagt „Auto ist immer am besten, weil es schnell ist“: an der Karte A den Weg zum Bäcker durchspielen, mit Parkplatzsuche. Eine Gruppe hängt am Lieblingsfahrzeug fest: auf die Karte zeigen und fragen, was dort schwer zu tragen ist. Kinder berichten von zu Hause: freundlich zuhören, nichts bewerten.",
+   "momente": "Beim Legen: Vergleicht das Kind das Ergebnis mit seiner Schätzung? Beim Wählen: Nennt es einen Grund aus der Karte oder nur „weil ich das mag“? Beim Gespräch: Kann es eine Bedingung nennen, unter der es anders wählen würde?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Weg",
+   "s": {
+    "titel": "Unser Weg",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Verkehrsmittel:",
+     "loesung": "Zum Beispiel: Bus",
+     "z": 1,
+     "lin": "2",
+     "niveau": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Prüf-Frage",
+       "Ja",
+       "Nein"
+      ],
+      [
+       "Braucht wenig Platz?",
+       "",
+       ""
+      ],
+      [
+       "Macht keine Abgase?",
+       "",
+       ""
+      ],
+      [
+       "Ich bewege mich?",
+       "",
+       ""
+      ],
+      [
+       "Schnell genug?",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "breiten": "eigen",
+     "spB": "0,28,28",
+     "zh": 15
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe: Wir nehmen …, weil …",
+     "loesung": "Zum Beispiel: Wir nehmen den Bus, weil es regnet.",
+     "z": 2,
+     "lin": "2",
+     "niveau": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe einen Nachteil auf.",
+     "loesung": "Zum Beispiel: Man muss auf den Bus warten.",
+     "z": 2,
+     "lin": "2",
+     "niveau": 3
+    }
+   ]
+  }
+ ]
+}

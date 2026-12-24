@@ -80,7 +80,7 @@ function index() {
   /* Verzeichnis aller fertigen Blätter je Thema: [Klasse, Name, Herkunft (Stunde oder „ab:thema“), Kennung, Sterne oder basis/erw, Kurztext] */
   const v = {}, sterne = x => x.stufe || [...new Set((x.bs || []).map(y => +y.niveau || 0).filter(Boolean))].sort().join("");
   for (const t of alleBlaetter()) { const b = lies(datei(t)); for (const x of b.blaetter) (v[b.thema] ||= []).push([String(x.klasse), x.name, t, x.id, sterne(x), x.kurz]); }
-  for (const t of themen()) { const b = lies(datei(t)); for (const x of b.blaetter || []) (v[b.thema] ||= []).push([String(b.klasse), x.name, t, x.id, sterne(x), b.titel]); }
+  for (const t of themen()) { const b = lies(datei(t)); for (const x of b.blaetter || []) if (!x.von) /* übernommenes Blatt der Themenseite steht dort schon */ (v[b.thema] ||= []).push([String(b.klasse), x.name, t, x.id, sterne(x), b.titel]); }
   for (const l of Object.values(v)) l.sort((a, b) => a[0] - b[0]);
   fs.writeFileSync(path.join(WURZEL, "daten/arbeitsblaetter.json"), "{\n" + Object.keys(v).sort().map(k => JSON.stringify(k) + ":" + JSON.stringify(v[k])).join(",\n") + "\n}\n"); console.log(`${Object.values(v).flat().length} Arbeitsblätter zu ${Object.keys(v).length} Themen im Verzeichnis`);
 }

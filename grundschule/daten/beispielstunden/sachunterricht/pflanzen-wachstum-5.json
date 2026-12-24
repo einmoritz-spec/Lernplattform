@@ -1,0 +1,666 @@
+{
+ "thema": "sachunterricht/pflanzen-wachstum",
+ "titel": "Wo trinkt die Blume? Dem Wasser durch den Stängel nach",
+ "kurz": "Mit bunten Nelken, Selleriescheiben, Zweigen und Tüten verfolgen die Kinder den Weg des Wassers von der Wurzel bis in die Luft.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit Versuchen erforschen, wie Wasser durch die Pflanze nach oben gelangt und an den Blättern verdunstet",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie das Wasser bis in die Blätter kommt und wo es wieder hinausgeht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Beobachtungen am Stängel",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Weg des Wassers durch die Pflanze",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an den vier Stellen der Zeichnung",
+     "erw": "mit den Wörtern Leitungsbahnen und verdunsten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Quer- und Längsschnitt",
+     "mass": "mit der Lupe",
+     "inhalt": "die Leitungsbahnen",
+     "op": "finden"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "im Querschnitt",
+     "erw": "auch im Längsschnitt mit einem Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Zweigen mit und ohne Blätter",
+     "mass": "mit nur einem Unterschied",
+     "inhalt": "den Wasserverbrauch",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit „mehr“ und „weniger“",
+     "erw": "mit dem Grund für das Öl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am heißen Tag mit hängenden Blättern",
+     "mass": "mit Verdunstung und Nachschub",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die Pflanze welkt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Es verdunstet mehr, als nachkommt“",
+     "erw": "mit den Spaltöffnungen und ihrem Nachteil"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die bunte Nelke",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt wortlos eine Nelke in die Mitte, deren eine Hälfte rot und deren andere blau ist, daneben eine weiße Nelke im klaren Wasser. Wartet.\nFragt: „Was ist hier passiert?“ und zeigt den gespaltenen Stängel in den zwei Gläsern.\nSchreibt Vermutungen mit Namen an die Tafel.\nSagt: „Heute verfolgen wir den Weg, den das Wasser in der Pflanze nimmt.“",
+    "kinder": "Vermuten: „Jemand hat die Blüte angemalt.“ „Die Farbe ist im Wasser nach oben gekrochen.“ „Die Blume hat durch die Blätter getrunken.“\nPrüfen mit Blick auf die weiße Nelke, was dagegen spricht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 zweifarbige Nelke mit gespaltenem Stängel in 2 Gläsern, 1 weiße Nelke in klarem Wasser"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Zwei Farben in einer Blüte kann man sich nicht anmalen denken. Die Frage nach dem Weg entsteht von selbst, die Vermutungen bleiben zum Prüfen stehen."
+   },
+   {
+    "phase": "Schneiden und suchen: die Röhren im Stängel",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar ein Stück Staudensellerie aus der Farbe, Schneidebrett, Kindermesser und Lupe: „Schneidet ein Ende gerade ab. Nichts in den Mund.“\nZeigt vorher, wie man mit der Krallenhand hält.\nFragt an den Tischen: „Wo ist die Farbe? Überall oder nur an bestimmten Stellen? Was seht ihr, wenn ihr längs schneidet?“\nNennt das Wort: Leitungsbahnen.",
+    "kinder": "Schneiden, legen die Scheibe unter die Lupe und zeichnen die Farbpunkte.\nSchneiden ein Stück längs und finden Farbstreifen.\nSagen: „Die Punkte sind wie Enden von Röhren.“ „Die Farbe läuft in Bahnen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Stücke gefärbter Staudensellerie oder Chinakohlblätter, 12 Kindermesser, Bretter, 12 Lupen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Der Weg des Wassers"
+     }
+    ],
+    "kommentar": "Die Punkte am Querschnitt werden erst zu Bahnen, wenn man sie auch längs sieht. Selbst zu schneiden macht den Stängel zum Gegenstand der Untersuchung.",
+    "auftrag": [
+     "18 Minuten",
+     "Schneidet, schaut mit der Lupe und zeichnet, was ihr seht.",
+     "Zu zweit, ein Kind hält und schaut, das andere schneidet, dann Tausch",
+     "Zeichenfeld auf dem Blatt, Lehrkraft",
+     "Fertig, wenn Querschnitt und Längsschnitt gezeichnet sind.",
+     "Vergleich mit dem Nachbarpaar",
+     "Blatt „Der Weg des Wassers“, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Kinder zeichnen den Querschnitt und zeigen mit dem Finger, wo die Farbe ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Längsschnitt und ein Satz, warum die Farbe nicht überall ist."
+     }
+    ]
+   },
+   {
+    "phase": "Wir setzen den Vergleich an",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Wo bleibt das Wasser oben? Wir vergleichen: ein Zweig mit Blättern, einer ohne.“\nFragt: „Was muss bei beiden Gläsern gleich sein?“\nZeigt die Aufbaukarte und erklärt das Öl: „Es deckt das Wasser zu. So kann nur der Zweig Wasser wegnehmen.“\nHilft beim Messen und lässt die Marke an die Grenze zwischen Wasser und Öl setzen.",
+    "kinder": "Nennen: gleiche Gläser, gleich viel Wasser, gleich dicke Zweige, gleicher Platz.\nBauen auf, zupfen bei einem Zweig alle Blätter ab, markieren den Wasserstand.\nVermuten auf dem Blatt, wo am Morgen mehr Wasser fehlt, und stellen den dritten Zweig ins dritte Glas und binden die Tüte darüber.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 schmale Gläser oder Messzylinder, 3 frische Zweige, Messbecher, Öl, Folienstift, 1 klare Tüte, Band"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Aufbaukarte für jede Gruppe"
+     }
+    ],
+    "kommentar": "Die Kinder benennen selbst, was gleich bleiben muss. Das Öl macht den Vergleich fair und zeigt, dass Verdunsten aus dem Glas nicht mitzählt.",
+    "auftrag": [
+     "18 Minuten",
+     "Baut den Vergleich nach der Karte auf und vermutet.",
+     "In der Vierergruppe: Messen, Zweig vorbereiten, Öl, Marke",
+     "Aufbaukarte, Lehrkraft",
+     "Fertig, wenn beide Gläser markiert sind, die Tüte sitzt und jede Vermutung im Blatt steht.",
+     "Die Lehrkraft prüft: gleich viel Wasser, gleiche Zweige, Öl obenauf.",
+     "Versuch „Zweig mit und ohne Blätter“, Blatt Aufgabe 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe folgt der Karte Schritt für Schritt und kreuzt die Vermutung an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich begründet die Gruppe ihre Vermutung und nennt, warum das Öl sein muss."
+     }
+    ]
+   },
+   {
+    "phase": "Was ist über Nacht passiert?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt drei Vergleiche von gestern auf drei Tische, je ein Zweig mit und ohne Blätter und eine Tüte vom Fenster.\nSagt: „Lest ab, wie viel Wasser fehlt. Schaut in die Tüte: Woher kommen die Tropfen?“\nFragt: „Kann das Wasser aus der Luft von außen kommen? Seht euch die Tüte über dem kahlen Zweig an.“\nHält die Ergebnisse an der Tafel fest.",
+    "kinder": "Messen den Abstand zwischen alter Marke und neuer Grenze und tragen ein.\nBeschreiben Tropfen in der belaubten Tüte.\nSchließen: „Mit Blättern fehlt mehr. Die Tropfen kommen aus den Blättern.“\nVergleichen mit ihren Vermutungen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Vergleiche und 2 Tüten vom Vortag, Lineal"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Der Weg des Wassers"
+     }
+    ],
+    "kommentar": "Die fertige Reihe liefert in der Stunde ein Ergebnis, das die eigenen Gläser erst morgen zeigen. Der kahle Zweig als Gegenprobe verhindert, dass die Tropfen der Luft zugeschrieben werden.",
+    "auftrag": [
+     "12 Minuten",
+     "Lest den Wasserstand ab, schaut in die Tüten und schreibt auf.",
+     "In der Vierergruppe an einem Tisch",
+     "Lineal, Tafel",
+     "Fertig, wenn beide Zahlen und eine Beobachtung zur Tüte im Blatt stehen.",
+     "Vergleich der drei Tische an der Tafel",
+     "Vortagsreihe, Blatt Aufgabe 2"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Die Wasserkette",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt vier Plätze auf: Wurzel, Stängel, Blatt, Luft, mit Schildern.\nErklärt: „Ein zusammengeknülltes Blatt Papier ist ein Wassertropfen. Er wandert durch die Pflanze.“\nDas Blatt-Kind wirft den Tropfen in die Luft, erst dann darf der nächste nach.",
+    "kinder": "Reichen die Tropfen von Wurzel zu Stängel zu Blatt und werfen sie in die Luft.\nRufen: „Verdunstet!“ und schieben den nächsten nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stationsschilder Wasserkette"
+     },
+     {
+      "typ": "frei",
+      "name": "20 Papierkugeln"
+     }
+    ],
+    "kommentar": "Der Körper spielt, dass das Weggehen oben Platz für Nachschub schafft. Das Bild bereitet den Satz vom Nachziehen vor."
+   },
+   {
+    "phase": "Den Weg in die Zeichnung setzen",
+    "min": 17,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt die Pflanzenzeichnung und liest die vier Wörter vor.\nSagt: „Schreibt die Wörter an die richtige Stelle und zeichnet mit Pfeilen den Weg des Wassers.“\nHilft mit Fragen: „Womit nimmt die Pflanze Wasser auf? Wo geht es hinaus?“\nLässt danach den Weg zu zweit mit dem Finger nachfahren.",
+    "kinder": "Beschriften die vier Stellen und zeichnen Pfeile von der Erde bis in die Luft.\nFahren den Weg mit dem Finger ab und sprechen ihn: „Zuerst …, dann …“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Der Weg des Wassers"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Zeichnung und Sätze fügen die drei Beobachtungen zu einem Weg zusammen. Fehlende Stellen werden sofort sichtbar.",
+    "auftrag": [
+     "17 Minuten",
+     "Beschrifte die Pflanze und zeichne den Weg des Wassers.",
+     "Allein, dann mit dem Nachbarkind erzählen",
+     "Wörter auf dem Blatt, die Scheiben unter der Lupe",
+     "Fertig, wenn alle vier Wörter stehen und die Pfeile durchgehen.",
+     "Partnerkontrolle mit dem Finger",
+     "Blatt „Der Weg des Wassers“, Aufgaben 3 und 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vier Wörter an die vier Kästchen setzen und die Pfeile zeichnen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Aufgabe 4: erklären, warum eine Pflanze bei Trockenheit die Spaltöffnungen verengt und was ihr dann fehlt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Schlappe Blätter am heißen Tag",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Zeigt eine welke und eine frische Topfpflanze oder zwei Fotos: „Es ist heiß. Die Erde wurde gestern gegossen. Warum hängen die Blätter?“\nGibt Paaren eine Minute.\nKehrt zur Nelke zurück: „Wie kam die Farbe in die Blüte? Was würdet ihr jetzt streichen, was ergänzen?“",
+    "kinder": "Erklären: „Heute verdunstet viel Wasser, mehr als von unten nachkommt.“\nBerichtigen die Vermutung: „Nicht durch die Blätter, sondern durch den Stängel.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 welke und 1 frische Topfpflanze oder Fotos"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Der Transfer prüft, ob Verdunstung und Nachschub zusammengedacht werden. Der Rückblick auf die erste Vermutung macht den Lernweg sichtbar."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wohin ziehen die Blätter?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Recherche",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jedem Paar ein Blatt, das auf der Unterseite blass und matt ist, und eine Lupe: „Suche Ober- und Unterseite. Wo, vermutet ihr, sind die winzigen Öffnungen?“\nErzählt: „Bei vielen Blättern sitzen tausende Spaltöffnungen auf der Unterseite, geschützt vor der Sonne.“",
+   "kinder": "Fühlen und vergleichen beide Seiten, vermuten und hören, warum die Öffnungen unten liegen.\nSagen: „Unten scheint nicht so die Sonne darauf.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "12 Blätter einer Pflanze, 12 Lupen"
+    }
+   ],
+   "kommentar": "Lohnt sich bei schnellem Fortschritt. Die Öffnungen selbst sieht man mit der Lupe nicht, das wird gesagt; die Kinder begründen ihre Lage. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "material": "1 zweifarbig gefärbte und 1 weiße Nelke (je eine als Ersatz), 3 Gläser, Lebensmittelfarbe oder Tinte in Rot und Blau\n12 Stücke gefärbter Staudensellerie (Ersatz Chinakohlblätter), 12 Kindermesser, 12 Bretter, 12 Lupen\nJe Gruppe (6): 3 schmale Gläser oder Messzylinder, 3 frische ungiftige Zweige oder kräftige Stängel, Messbecher, Öl, Folienstift, Gefrierbeutel, Band\nVortagsreihe: 3 Vergleiche und 2 Tüten, Lineal; 1 welke und 1 frische Topfpflanze; 20 Papierkugeln, 24 Blätter b1",
+  "notizen": "Plan B\n– Keine Zweige (Winter): kräftige Basilikum- oder Minzestängel nehmen.\n– Vortagsreihe zeigt wenig Unterschied: Ergebnis ehrlich festhalten und die eigenen Gläser in zwei Tagen ablesen.\nDanach\n– Am nächsten Morgen die eigenen Gläser ablesen und mit der Vermutung vergleichen.\nErwartete Ergebnisse\n– Farbpunkte im Querschnitt, mit Blättern fehlt deutlich mehr Wasser, Tropfen in der belaubten Tüte.\nSicherheit\n– Sellerie ist ein häufiges Allergen: Allergien abfragen, betroffene Kinder schneiden Chinakohl. Nichts essen.\n– Messer nur am Platz und mit Krallenhand. Öl und Farbe sofort wischen, Glasbruch nur durch die Lehrkraft.\n– Keine giftigen Zweige wie Eibe, Kirschlorbeer oder Goldregen.",
+  "sachanalyse": "Der Weg des Wassers\n– Wasser bewegt sich aus dem Boden durch die Pflanze bis in die Atmosphäre [[spwtr]]\n– Die Wurzel verankert die Pflanze und nimmt Wasser und Nährstoffe auf, Wurzelhaare sind röhrenförmig ausgewachsene Zellen [[spwur]]\n– Die längste Strecke wird bei den meisten Pflanzen im Xylem, dem Holzteil der Leitbündel, zurückgelegt [[spwtr]]\n– Treibende Kraft ist vor allem die Saugwirkung der verdunstenden Blätter, fällt sie weg, wirkt der Wurzeldruck [[spwtr]]\nBlätter und Verdunstung\n– Über die Blätter verdunstet sehr viel Wasser, die Saugspannung erzeugt einen Strom, der Nährstoffe bis in die Krone trägt [[wb 12]]\n– Auf der Blattunterseite der Eiche liegen tausende kleine Spaltöffnungen, die der Baum öffnen und schließen kann [[wb 24–25]]\n– Verengt die Pflanze ihre Spaltöffnungen, bremst das die Verdunstung, aber auch die Aufnahme von Kohlenstoffdioxid [[ubastom]]\nWas Kinder mitbringen\n– Kinder vermuten häufig, Wasser werde über die Blätter aufgenommen, weil die Pflanze von oben gegossen wird [[schrenk18 95]]\n– Die Verdunstung ist ihnen nicht bewusst, weil man sie nicht unmittelbar beobachten kann [[schrenk18 95]]\nStandort\n– Direkte Sonne birgt im Zimmer die Gefahr des Austrocknens [[lkb 34]]",
+  "lernvoraussetzungen": "Die Kinder kennen Wurzel, Stängel, Blatt und Blüte. Sie können mit der Lupe beobachten, einfache Sätze schreiben und in Vierergruppen Aufgaben verteilen. Mit Kindermessern haben sie schon geschnitten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Pflanzenteile benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "beim Vergleich eine Sache gleich und eine verschieden lassen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sicher schneiden und sorgsam mit Gläsern umgehen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Pflanze trinkt mit den Blättern, wenn man sie von oben gießt.",
+     "b": [
+      "schrenk18",
+      "95"
+     ]
+    },
+    {
+     "t": "Das Wasser bleibt in der Pflanze und geht nicht wieder hinaus.",
+     "b": [
+      "schrenk18",
+      "95"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wörter auf dem Blatt und Schritte auf der Karte für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Spaltöffnungen und Begründung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Leitungsbahnen, verdunsten, Spaltöffnung am Gegenstand einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Nelke und Vortagsreihe rechtzeitig ansetzen und ausprobieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Beobachtungen am Stängel in der richtigen Reihenfolge den Weg des Wassers durch die Pflanze beschreiben.",
+   "Der Schüler kann an Quer- und Längsschnitt mit der Lupe die Leitungsbahnen finden.",
+   "Der Schüler kann mit den Zweigen mit und ohne Blätter mit nur einem Unterschied den Wasserverbrauch vergleichen.",
+   "Der Schüler kann am heißen Tag mit hängenden Blättern mit Verdunstung und Nachschub erklären, warum die Pflanze welkt."
+  ],
+  "vorher": [
+   {
+    "t": "Probelauf: Welche Farbe färbt Nelke und Sellerie sichtbar, und wie viel Wasser zieht ein belaubter Zweig in einem Tag? Die Stunde nur so planen.",
+    "tage": 7
+   },
+   {
+    "t": "Allergien abfragen, besonders Sellerie, und Ersatz bereithalten",
+    "tage": 7
+   },
+   {
+    "t": "Nelkenstängel längs spalten und je eine Hälfte in rotes und blaues Wasser stellen, weiße Nelke ins klare Wasser",
+    "tage": 1
+   },
+   {
+    "t": "Sellerie oder Chinakohl in gefärbtes Wasser stellen",
+    "tage": 1
+   },
+   {
+    "t": "3 Vergleiche mit und ohne Blätter und 2 Tüten (ein belaubter, ein kahler Zweig) am sonnigen Fenster ansetzen",
+    "tage": 1
+   },
+   {
+    "t": "Zweige frisch schneiden und bis zur Stunde im Wasser lassen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Aufbaukarte für jede Gruppe",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Unser Vergleich\n1. In beide Gläser 100 ml Wasser.\n2. Einen Zweig ohne Blätter machen.\n3. Zweige hineinstellen.\n4. Etwas Öl auf das Wasser gießen.\n5. Den Wasserstand unter dem Öl anzeichnen.\n6. Den dritten Zweig ins dritte Glas stellen und die Tüte darüberbinden.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Stationsschilder Wasserkette",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wurzel",
+      "r": ""
+     },
+     {
+      "v": "Stängel",
+      "r": ""
+     },
+     {
+      "v": "Blatt",
+      "r": ""
+     },
+     {
+      "v": "Luft",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Wie kommt die Farbe in die Blüte?\n\nWurzelhaare nehmen Wasser aus der Erde auf.\nLeitungsbahnen im Stängel bringen es nach oben.\nAn den Blättern verdunstet es durch winzige Spaltöffnungen.\nDas zieht neues Wasser nach.\n\nAm heißen Tag verdunstet mehr Wasser, als nachkommt.\nDie Blätter hängen.\n\nErwartung bei den Gläsern von gestern:\nIm Glas mit Blättern fehlt viel mehr Wasser.\nIn der Tüte sitzen Tropfen."
+   }
+  ],
+  "dida": {
+   "exemplar": "An einer Blume lässt sich sehen, was in jeder Sprosspflanze geschieht. Wer den Weg kennt, versteht, warum abgeschnittene Zweige Wasser brauchen und Bäume an heißen Tagen viel Wasser abgeben.",
+   "gegenwart": "Die Kinder gießen Pflanzen zu Hause oder sehen welke Blumen in der Vase. Dass das Wasser nicht in der Erde bleibt, haben sie erlebt, aber kaum jemand fragt, wohin es geht.",
+   "zukunft": "Darauf bauen die Fotosynthese und der Wasserkreislauf auf: Pflanzen geben Wasser an die Luft ab, das später als Wolken und Regen wiederkommt. Auch die Frage, warum Trockenheit Bäumen schadet, wird verständlich.",
+   "struktur": "Aufnahme, Leitung und Abgabe hängen zusammen: Weil oben Wasser verdunstet, wird unten nachgezogen. Fehlt Nachschub bei starker Verdunstung, welkt die Pflanze.",
+   "zugang": "Die zweifarbige Nelke ist überraschend und zugleich prüfbar. Der Schnitt durch den Stängel zeigt die Bahnen, die Zweige und Tüten machen das unsichtbare Verdunsten sichtbar.",
+   "bildung": "Die Kinder erfahren, dass eine Pflanze etwas tut, auch wenn man es nicht sieht, und dass man Unsichtbares durch kluge Vergleiche nachweisen kann. Das stärkt die Achtung vor Pflanzen als Lebewesen.",
+   "reduktion": "Ausgewählt sind Wurzelhaare, Leitungsbahnen, Verdunstung und Spaltöffnungen. Kohäsion, Wurzeldruck als eigener Versuch und die Zellen des Leitbündels bleiben weg. Die Aussage „Die Verdunstung zieht Wasser nach“ lässt den Wurzeldruck aus, trifft aber den wichtigsten Antrieb. Der Selleriestiel ist botanisch ein Blattstiel, seine Bahnen zeigen dasselbe.",
+   "lernaufgabe": "„Findet heraus, wie das Wasser in die Blüte kommt und wo es hinausgeht.“ Die Aufgabe verbindet drei Beobachtungen: Bahnen im Stängel, Wasserverlust am Zweig und Tropfen in der Tüte. Erst zusammen erklären sie den Weg und das Welken.",
+   "methodik": "Der Schnitt kommt zuerst, weil er sofort ein Ergebnis bringt. Danach setzen die Kinder den eigenen Vergleich an und lesen den von gestern ab, damit die Antwort nicht erst morgen kommt. Die Bewegungspause nimmt den Nachschub vorweg, den man sonst schlecht zeigen kann.",
+   "diff": "Alle schneiden, bauen auf, lesen ab und beschriften. Basis arbeitet mit Wörtern und Schritten, Erweitert begründet und bearbeitet Aufgabe 4 zu den Spaltöffnungen. Die Lehrkraft gibt die Aufgabe 4 an Paare, die Aufgabe 3 nach zehn Minuten gelöst haben.",
+   "schwierig": "Kinder sehen die Farbe und sagen „durch die Blätter getrunken“: auf den Stängel und die weiße Nelke zeigen und fragen, wo die Farbe ankam. Der Zweig rutscht oder das Öl läuft aus: Gläser in eine Wanne stellen. Die Tropfen werden für Regen gehalten: die kahle Tüte danebenhalten.",
+   "momente": "Beim Schneiden: Sucht das Kind die Farbe an bestimmten Stellen? Beim Ansetzen: Nennt die Gruppe, was gleich sein muss? Beim Welken: Verbindet das Kind Verdunsten und Nachschub in einem Satz?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Der Weg des Wassers",
+   "s": {
+    "titel": "Der Weg des Wassers",
+    "klasse": "3",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schneide den Stängel auf. Zeichne den Querschnitt und den Längsschnitt.",
+     "z": 0,
+     "lin": "",
+     "loesung": "Farbige Punkte im Querschnitt, farbige Streifen im Längsschnitt."
+    },
+    {
+     "typ": "zeichnen",
+     "n": 2,
+     "h": 55,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Querschnitt\nLängsschnitt",
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vermute heute, lies an der Reihe von gestern ab.",
+     "z": 0,
+     "lin": "",
+     "loesung": "Mit Blättern fehlt mehr Wasser."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Zweig",
+       "Ich vermute: mehr oder weniger Wasser weg",
+       "Gestern-Reihe: so viel fehlt"
+      ],
+      [
+       "mit Blättern",
+       "",
+       ""
+      ],
+      [
+       "ohne Blätter",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 14,
+     "kh": 14,
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "ganz": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was siehst du in den Tüten?",
+     "z": 2,
+     "lin": "3",
+     "loesung": "In der Tüte mit Blättern sind Tropfen."
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe an die Zahlen: Wurzelhaare, Leitungsbahnen, Spaltöffnungen, Luft. Zeichne mit Pfeilen den Weg des Wassers.",
+     "z": 0,
+     "lin": "",
+     "loesung": "1 Wurzelhaare, 2 Leitungsbahnen, 3 Spaltöffnungen, 4 Luft."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMTg4JyB3aWR0aD0nODAwJyBoZWlnaHQ9Jzc1MicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxLjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00xMCAxMThoMTgwJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNMTQgMTI0aDhNNDAgMTMyaDhNMTYwIDEyNmg4TTE4MCAxNDBoOE0yNCAxNTBoOE0xNzAgMTUyaDgnIC8+PHBhdGggZD0nTTk3IDExOHYxOGMwIDgtOCAxNC0yMiAyMk05NyAxMzZjMCAxMCAyIDE4IDQgMzBNOTcgMTMwYzEwIDggMjIgMTIgMzQgMTQnIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J003NiAxNTZsLTUgM003NiAxNTZsNSA0Jy8+PHBhdGggZD0nTTgyIDE1MWwtNSAzTTgyIDE1MWw1IDQnLz48cGF0aCBkPSdNNzIgMTYwbC01IDNNNzIgMTYwbDUgNCcvPjxwYXRoIGQ9J005OSAxNTJsLTUgM005OSAxNTJsNSA0Jy8+PHBhdGggZD0nTTEwMCAxNjBsLTUgM00xMDAgMTYwbDUgNCcvPjxwYXRoIGQ9J00xMDAgMTQ2bC01IDNNMTAwIDE0Nmw1IDQnLz48cGF0aCBkPSdNMTE4IDE0MmwtNSAzTTExOCAxNDJsNSA0Jy8+PHBhdGggZD0nTTEyNSAxNDNsLTUgM00xMjUgMTQzbDUgNCcvPjxwYXRoIGQ9J00xMTEgMTM4bC01IDNNMTExIDEzOGw1IDQnLz48cGF0aCBkPSdNOTIgMTE4VjM0TTEwMiAxMThWMzQnIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J005MiA4MEM3MCA1NiA0NiA2MCAzNiA3NGMyMCAxOCA0MiAxOCA1NiA2eicvPjxwYXRoIGQ9J005MiA4MEw0OCA3NCcvPjxwYXRoIGQ9J00xMDIgNjJjMjItMjQgNDYtMjAgNTYtNi0yMCAxOC00MiAxOC01NiA2eicvPjxwYXRoIGQ9J00xMDIgNjJsNDQtNicvPjxjaXJjbGUgY3g9Jzk3JyBjeT0nMjQnIHI9JzknLz48Y2lyY2xlIGN4PSc5NycgY3k9JzEwJyByPSc3Jy8+PGNpcmNsZSBjeD0nMTEwJyBjeT0nMTgnIHI9JzcnLz48Y2lyY2xlIGN4PSc4NCcgY3k9JzE4JyByPSc3Jy8+PHJlY3QgeD0nMicgeT0nMTY2JyB3aWR0aD0nNTInIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nNicgeT0nMTc5JyBmb250LXNpemU9JzEwJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4xPC90ZXh0PjxwYXRoIGQ9J001NCAxNjZMNzUgMTU4JyBzdHJva2UtZGFzaGFycmF5PSczIDMnLz48cmVjdCB4PScxMzgnIHk9Jzk2JyB3aWR0aD0nNjAnIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nMTQyJyB5PScxMDknIGZvbnQtc2l6ZT0nMTAnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjI8L3RleHQ+PHBhdGggZD0nTTEzOCAxMDUuMEwxMDIgMTAwJyBzdHJva2UtZGFzaGFycmF5PSczIDMnLz48cmVjdCB4PScwJyB5PScyOCcgd2lkdGg9JzUyJyBoZWlnaHQ9JzE4JyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9JzQnIHk9JzQxJyBmb250LXNpemU9JzEwJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4zPC90ZXh0PjxwYXRoIGQ9J00yNi4wIDQ2TDQ1IDY4JyBzdHJva2UtZGFzaGFycmF5PSczIDMnLz48cmVjdCB4PScxNDAnIHk9JzInIHdpZHRoPSc1OCcgaGVpZ2h0PScxOCcgZmlsbD0nd2hpdGUnLz48dGV4dCB4PScxNDQnIHk9JzE1JyBmb250LXNpemU9JzEwJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz40PC90ZXh0PjxwYXRoIGQ9J00xNjkuMCAyMEwxNTAgNDAnIHN0cm9rZS1kYXNoYXJyYXk9JzMgMycvPjwvc3ZnPg==",
+     "ratio": 0.94,
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 150,
+     "loesung": "",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMTg4JyB3aWR0aD0nODAwJyBoZWlnaHQ9Jzc1MicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxLjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00xMCAxMThoMTgwJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNMTQgMTI0aDhNNDAgMTMyaDhNMTYwIDEyNmg4TTE4MCAxNDBoOE0yNCAxNTBoOE0xNzAgMTUyaDgnIC8+PHBhdGggZD0nTTk3IDExOHYxOGMwIDgtOCAxNC0yMiAyMk05NyAxMzZjMCAxMCAyIDE4IDQgMzBNOTcgMTMwYzEwIDggMjIgMTIgMzQgMTQnIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J003NiAxNTZsLTUgM003NiAxNTZsNSA0Jy8+PHBhdGggZD0nTTgyIDE1MWwtNSAzTTgyIDE1MWw1IDQnLz48cGF0aCBkPSdNNzIgMTYwbC01IDNNNzIgMTYwbDUgNCcvPjxwYXRoIGQ9J005OSAxNTJsLTUgM005OSAxNTJsNSA0Jy8+PHBhdGggZD0nTTEwMCAxNjBsLTUgM00xMDAgMTYwbDUgNCcvPjxwYXRoIGQ9J00xMDAgMTQ2bC01IDNNMTAwIDE0Nmw1IDQnLz48cGF0aCBkPSdNMTE4IDE0MmwtNSAzTTExOCAxNDJsNSA0Jy8+PHBhdGggZD0nTTEyNSAxNDNsLTUgM00xMjUgMTQzbDUgNCcvPjxwYXRoIGQ9J00xMTEgMTM4bC01IDNNMTExIDEzOGw1IDQnLz48cGF0aCBkPSdNOTIgMTE4VjM0TTEwMiAxMThWMzQnIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J005MiA4MEM3MCA1NiA0NiA2MCAzNiA3NGMyMCAxOCA0MiAxOCA1NiA2eicvPjxwYXRoIGQ9J005MiA4MEw0OCA3NCcvPjxwYXRoIGQ9J00xMDIgNjJjMjItMjQgNDYtMjAgNTYtNi0yMCAxOC00MiAxOC01NiA2eicvPjxwYXRoIGQ9J00xMDIgNjJsNDQtNicvPjxjaXJjbGUgY3g9Jzk3JyBjeT0nMjQnIHI9JzknLz48Y2lyY2xlIGN4PSc5NycgY3k9JzEwJyByPSc3Jy8+PGNpcmNsZSBjeD0nMTEwJyBjeT0nMTgnIHI9JzcnLz48Y2lyY2xlIGN4PSc4NCcgY3k9JzE4JyByPSc3Jy8+PHJlY3QgeD0nMicgeT0nMTY2JyB3aWR0aD0nNTInIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nNicgeT0nMTc5JyBmb250LXNpemU9JzEwJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4xPC90ZXh0PjxwYXRoIGQ9J001NCAxNjZMNzUgMTU4JyBzdHJva2UtZGFzaGFycmF5PSczIDMnLz48dGV4dCB4PScxNCcgeT0nMTc5JyBmb250LXNpemU9JzYuNCcgZmlsbD0ncmVkJyBzdHJva2U9J25vbmUnPld1cnplbGhhYXJlPC90ZXh0PjxyZWN0IHg9JzEzOCcgeT0nOTYnIHdpZHRoPSc2MCcgaGVpZ2h0PScxOCcgZmlsbD0nd2hpdGUnLz48dGV4dCB4PScxNDInIHk9JzEwOScgZm9udC1zaXplPScxMCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MjwvdGV4dD48cGF0aCBkPSdNMTM4IDEwNS4wTDEwMiAxMDAnIHN0cm9rZS1kYXNoYXJyYXk9JzMgMycvPjx0ZXh0IHg9JzE1MCcgeT0nMTA5JyBmb250LXNpemU9JzYuNCcgZmlsbD0ncmVkJyBzdHJva2U9J25vbmUnPkxlaXR1bmdzYmFobmVuPC90ZXh0PjxyZWN0IHg9JzAnIHk9JzI4JyB3aWR0aD0nNTInIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nNCcgeT0nNDEnIGZvbnQtc2l6ZT0nMTAnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjM8L3RleHQ+PHBhdGggZD0nTTI2LjAgNDZMNDUgNjgnIHN0cm9rZS1kYXNoYXJyYXk9JzMgMycvPjx0ZXh0IHg9JzEyJyB5PSc0MScgZm9udC1zaXplPSc2LjQnIGZpbGw9J3JlZCcgc3Ryb2tlPSdub25lJz5TcGFsdMO2ZmZudW5nZW48L3RleHQ+PHJlY3QgeD0nMTQwJyB5PScyJyB3aWR0aD0nNTgnIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nMTQ0JyB5PScxNScgZm9udC1zaXplPScxMCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+NDwvdGV4dD48cGF0aCBkPSdNMTY5LjAgMjBMMTUwIDQwJyBzdHJva2UtZGFzaGFycmF5PSczIDMnLz48dGV4dCB4PScxNTInIHk9JzE1JyBmb250LXNpemU9JzYuNCcgZmlsbD0ncmVkJyBzdHJva2U9J25vbmUnPkx1ZnQ8L3RleHQ+PGcgc3Ryb2tlPSdyZWQnIHN0cm9rZS13aWR0aD0nMi41Jz48cGF0aCBkPSdNNzIgMTcwTDkwIDE0Mk05MCAxNDJsLTcgM005MCAxNDJsMSA4TTk3IDExMlY0OE05NyA0OGwtNCA3TTk3IDQ4bDQgN00xMDggNTZMMTQwIDUwTTE0MCA1MGwtOC0zTTE0MCA1MGwtNiA1TTE0OCA1MGwxMi0xOE0xNjAgMzJsLTggM00xNjAgMzJsMCA5Jy8+PC9nPjwvc3ZnPg==",
+       "ratio": 0.94
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bei Trockenheit macht die Pflanze ihre Spaltöffnungen enger. Was spart sie? Was bekommt sie dann weniger?",
+     "niveau": 3,
+     "z": 3,
+     "lin": "3",
+     "loesung": "Sie spart Wasser. Sie bekommt weniger Kohlenstoffdioxid und kann weniger Fotosynthese machen."
+    }
+   ]
+  }
+ ]
+}

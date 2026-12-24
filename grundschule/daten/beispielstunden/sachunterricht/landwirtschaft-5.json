@@ -1,0 +1,791 @@
+{
+ "thema": "sachunterricht/landwirtschaft",
+ "titel": "Gleicher Acker, zwei Höfe: Was macht der Biobauer anders?",
+ "kurz": "Die Kinder vergleichen zwei erfundene Höfe bei vier Problemen, spannen den Kreislauf am Seil und wägen ein eigenes Urteil ab.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ökologischen und herkömmlichen Ackerbau vergleichen und zu einem Zielkonflikt eine begründete Position formulieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-26",
+    "t": "Zielkonflikte und Spannungen diskutieren"
+   }
+  },
+  "kinderziel": "Heute vergleiche ich zwei Höfe und sage dann, was ich selbst richtig finde.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Problemkarten",
+     "mass": "in Stichwörtern",
+     "inhalt": "für jedes Problem Vorteil und Nachteil beider Höfe",
+     "op": "festhalten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher und je einem Stichwort",
+     "erw": "mit eigenen Stichwörtern und einem Satz mit „dafür“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Seil mit den Kreislaufkarten",
+     "mass": "in richtiger Reihenfolge",
+     "inhalt": "den Kreislauf auf dem Bio-Hof",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Halten einer Karte und Sagen, wohin es weitergeht",
+     "erw": "auch mit der Frage, was bei zugekauftem Dünger und Futter offen bleibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Hunderterfeld",
+     "mass": "richtig",
+     "inhalt": "den Anteil der Bio-Flächen",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ausmalen von 11 Kästchen",
+     "erw": "mit Berechnen der bis 30 fehlenden Kästchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Wiegen der Argumente",
+     "mass": "mit einem Grund und einem Gegenargument",
+     "inhalt": "eine eigene Position zum Anbau",
+     "op": "formulieren"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich würde …, weil …, aber …“",
+     "erw": "mit Prüfung des Satzes „Bio ist immer besser für das Klima“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was verspricht das Zeichen?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt zwei Packungen desselben Lebensmittels in die Mitte, eine mit Bio-Zeichen. „Was ist anders? Was verspricht das Zeichen?“\nSammelt Vermutungen und schreibt sie an.\nSagt: „Bevor wir das Zeichen erklären, besucht ihr zwei Höfe. Sie haben dieselben Probleme und lösen sie verschieden.“\nStellt die Frage: „Was macht der eine Hof anders, und lohnt es sich?“",
+    "kinder": "Schauen, vergleichen, vermuten: „Gesünder.“ „Ohne Gift.“ „Von nebenan.“ „Teurer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Packungen desselben Lebensmittels, eine mit Bio-Zeichen"
+     }
+    ],
+    "kommentar": "Die Vermutungen werden später geprüft. Das Wort Bio wird noch nicht erklärt, damit die Höfe unvoreingenommen verglichen werden."
+   },
+   {
+    "phase": "Vier Probleme, zwei Höfe",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt die Höfe als erfunden vor: Hof Ahorn und Hof Birke.\nGibt jeder Gruppe die zwölf Karten, nach Problemen sortiert, und die Vergleichstafel. Rollen: Vorlesen, Hof Ahorn vertreten, Hof Birke vertreten, Zeit.\nMacht Problem 1 vor: lesen, fragen „Was ist gut? Was ist schwierig?“, ein Stichwort eintragen.\nFragt am Tisch: „Warum spritzt Ahorn? Warum tut Birke es nicht?“\nErklärt Wörter: Beikraut, Stickstoff als Nährstoff für Pflanzen.",
+    "kinder": "Lesen je Problem drei Karten, spielen den Hof und widersprechen.\nTragen für beide Höfe ein Gut und ein Schwierig ein.\nSchreiben unten den Satz mit „dafür“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Problemkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Vergleichstafel"
+     }
+    ],
+    "kommentar": "Gleiche Probleme machen den Vergleich fair. Jede Lösung muss einen Vorteil und einen Preis bekommen, so entsteht kein Schwarz-Weiß.",
+    "auftrag": [
+     "24 Minuten",
+     "Vergleicht die beiden Höfe bei vier Problemen.",
+     "In der Vierergruppe mit Rollen",
+     "Wortspeicher, Lehrkraft",
+     "Fertig, wenn alle vier Zeilen ausgefüllt sind.",
+     "Vergleich mit der Nachbargruppe",
+     "Vergleichstafel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Trägt je Feld ein Stichwort aus dem Wortspeicher ein und vertritt einen Hof mit einem Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt eigene Stichwörter, fragt nach Folgen („Was passiert dann?“) und formuliert den Satz mit „dafür“."
+     }
+    ]
+   },
+   {
+    "phase": "Welcher Hof ist Bio? Der Kreislauf am Seil",
+    "min": 16,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Standbild",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Welcher Hof verspricht das Bio-Zeichen?“ Löst auf: Hof Birke arbeitet so, wie es im Bio-Anbau üblich ist. Zeigt das Zeichen auf der Packung.\nVier Kinder halten ein Seil im Kreis und je eine Karte: Feld, Futter, Stall, Mist.\nLässt sagen: „Vom Feld kommt …“\nDann treten zwei Kinder mit „Dünger aus der Fabrik“ und „Futter von weit her“ von außen hinzu: „Was passiert mit dem Kreis? Wohin geht der Mist, wenn so viel dazukommt?“",
+    "kinder": "Ordnen die Karten zum Kreis: Feld, Futter, Stall, Mist, Feld.\nErklären: „Bei Birke bleiben die Nährstoffe auf dem Hof.“\nSehen, dass bei Ahorn von außen etwas dazukommt: „Dann ist zu viel Mist da.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kreislaufkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Seil, etwa 5 Meter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Kreislauf wird als Körperhaltung erlebbar. Die beiden Besucher von außen zeigen den Unterschied ohne einen Hof schlechtzumachen."
+   },
+   {
+    "phase": "Wie viel ist schon Bio?",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt das Hunderterfeld: „100 Kästchen sind alle Felder und Wiesen der Höfe in Deutschland. Schätzt: Wie viele sind Bio?“\nLässt Zahlen raten, nennt dann: „2025 waren es etwa 11. Bis 2030 sollen es 30 sein.“\nFragt: „Warum ist das noch nicht überall so? Denkt an eure Tafel.“",
+    "kinder": "Schätzen, malen 11 Kästchen grün, rechnen 30 minus 11 gleich 19.\nVergleichen zu zweit.\nVermuten: „Mehr Arbeit.“ „Weniger Ernte.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Feldanteil und Urteil"
+     },
+     {
+      "typ": "frei",
+      "name": "grüne Buntstifte"
+     }
+    ],
+    "kommentar": "Die Zahl wird als Fläche sichtbar. Die Warum-Frage führt vom Staunen zurück zu den Problemen.",
+    "auftrag": [
+     "8 Minuten",
+     "Male den Bio-Anteil und rechne, wie viel bis 30 fehlt.",
+     "Allein, dann zu zweit vergleichen",
+     "Hunderterfeld",
+     "Fertig, wenn 11 Kästchen grün und die Zahl da ist.",
+     "Partnerkontrolle",
+     "Nummer 1"
+    ]
+   },
+   {
+    "phase": "Die Waage: Wie würdest du es machen?",
+    "min": 17,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt die Waagekarten und erinnert: „Die Waage hilft beim Überlegen. Am Ende entscheidet jedes Kind selbst.“\nLässt die Karten links oder rechts legen, dann die wichtigste Karte jeder Seite hervorheben.\nSagt: „Schreibt allein euer Urteil mit weil und aber.“\nFür Schnelle: das Sack-Beispiel.\nAchtet darauf: Niemand muss sagen, was zu Hause gekauft wird.",
+    "kinder": "Sortieren die Karten, streiten über die wichtigste.\nSchreiben: „Ich würde wie Birke arbeiten, weil …, aber …“ oder anders begründet.\nErweitert rechnet 10 durch 10 und 7 durch 7 und findet: je Sack gleich.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Waagekarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Feldanteil und Urteil"
+     }
+    ],
+    "kommentar": "Erst legen, dann allein schreiben: So nimmt jedes Kind Argumente beider Seiten wahr, bevor es sich festlegt.",
+    "auftrag": [
+     "12 Minuten",
+     "Wiege die Gründe und schreibe dein Urteil.",
+     "Karten in der Gruppe, Urteil allein",
+     "Waagekarten; „Ich würde …, weil …, aber …“",
+     "Fertig, wenn Urteil mit weil und aber dasteht.",
+     "Vorlesen im Plenum, freiwillig",
+     "Nummer 2, für Schnelle Nummer 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Karten links oder rechts, wählt je eine aus und schreibt den Satz mit dem Satzanfang."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zwei Gründe und ein Gegenargument und prüft mit dem Sack-Beispiel den Satz zum Klima."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Gibt es die richtige Lösung?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt einige Urteile vorlesen, je eines für und gegen Bio oder unentschieden.\nZeigt die Vermutungen vom Anfang: „Was stimmt? Was versprach das Zeichen nicht?“\nSagt: „Menschen dürfen verschieden entscheiden. Manche können nicht mehr Geld ausgeben, auch das ist in Ordnung.“\nFragt: „Was möchtest du noch prüfen, zum Beispiel bei einem Hofbesuch?“",
+    "kinder": "Lesen vor, hören zu und fragen nach.\nStreichen oder ergänzen Vermutungen: „Bio heißt nicht automatisch von nebenan.“\nNennen offene Fragen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Urteile"
+     }
+    ],
+    "kommentar": "Der Rückbezug auf die Vermutungen zeigt, was geprüft wurde und was offen ist."
+   }
+  ],
+  "material": "Je Gruppe (6): 12 Problemkarten, 9 Waagekarten\nJe Kind: Vergleichstafel, Blatt Feldanteil, grüner Buntstift\nLehrkraft: 2 Packungen desselben Lebensmittels (eine mit Bio-Zeichen), 1 Seil (etwa 5 m), 6 Kreislaufkarten, Tafelbild",
+  "notizen": "Plan B\n– Zeit knapp: je Gruppe nur zwei Probleme, der Rest wird vorgestellt.\n– Kein Seil: Kreislauf als Kreis am Boden.\nErwartete Ergebnisse\n– Hof Birke: weniger Dünger-Überschuss und chemische Mittel, mehr Arbeit, oft weniger Ernte.\n– Hunderterfeld: 19 Kästchen bis 30.\n– Sack-Beispiel: je Sack 1 Wolke bei beiden.\nOrganisation und Sensibilität\n– Die Höfe sind erfunden; herkömmliche Höfe nicht als schlecht darstellen.\n– Kinder aus Höfen dürfen berichten, müssen aber nichts.\n– Keine Frage, wer zu Hause Bio kauft.",
+  "sachanalyse": "Wie der Ökolandbau arbeitet\n– Er wirtschaftet in Kreisläufen: Pflanzen vom Hof sind oft Futter, der Mist kommt als Dünger auf die Felder [[laf 88]]\n– Er verzichtet auf synthetisch hergestellten Mineraldünger, chemisch-synthetische Pflanzenschutzmittel und Gentechnik [[laf 88]]\n– Er setzt auf Vorbeugung: meist widerstandsfähiges Saatgut, hilfreiche Nachbarpflanzen und Nützlinge wie Marienkäfer [[laf 90]]\n– Zur Regulierung von Beikraut werden auch mechanische Geräte eingesetzt [[laf 90]]\n– Er ist oft viel aufwendiger, Bio-Lebensmittel können etwas teurer sein [[laf 90]]\nBoden und Umwelt\n– Hülsenfrüchte wie Erbsen und Bohnen binden Stickstoff aus der Luft und machen den Boden fruchtbarer [[laf 91]]\n– Auf ökologisch bewirtschafteten Flächen wurde im Durchschnitt eine höhere Artenvielfalt festgestellt [[laf 91]]\n– Stickstoffdünger ermöglicht hohe Erträge; wird mehr gedüngt, als die Pflanzen aufnehmen, entsteht ein Überschuss, der Gewässern und Arten schaden kann [[ubastick]]\nAbwägen\n– Je Hektar schneidet der Ökolandbau beim Klima besser ab, bezogen auf den Ertrag sind die Leistungen wegen des niedrigeren Ertrags vermutlich vergleichbar [[thoeko]]\n– 2025 wurden 11,4 % der landwirtschaftlich genutzten Fläche ökologisch bewirtschaftet, Ziel für 2030 sind 30 % [[ubaoeko]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass Getreide und Tiere auf Höfen erzeugt werden und dass Pflanzen Nährstoffe brauchen. Sie können kurze Texte lesen, in Gruppen mit Rollen arbeiten und Anteile von 100 darstellen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sachtexte lesen und Stichwörter notieren",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Zahlen bis 100 am Hunderterfeld darstellen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Meinung begründen und andere gelten lassen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bio heißt, dass gar nichts gespritzt oder gedüngt wird."
+    },
+    {
+     "t": "Bio ist immer in allem besser, herkömmlich ist schlecht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortspeicher und Satzanfang für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Sack-Beispiel und Gegenargument für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "Beikraut, Stickstoff, Ertrag vorab klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartensätze nach Problemen bündeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Zwei Packungen desselben Lebensmittels besorgen, eine mit Bio-Zeichen",
+    "tage": 3
+   },
+   {
+    "t": "Problem- und Waagekarten 6-mal drucken, schneiden und bündeln; Kreislaufkarten drucken",
+    "tage": 2
+   },
+   {
+    "t": "Seil bereitlegen und eine freie Fläche für den Halbkreis einplanen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Problemkarten mit beiden Höfen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Problem 1, hungriger Boden: Jede Ernte nimmt dem Boden Nährstoffe weg. Was tun?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hof Ahorn: Wir streuen Dünger aus der Fabrik. Er wirkt schnell und bringt viel Ernte. Zu viel davon schadet Bächen und Seen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hof Birke: Wir bringen Mist auf das Feld und bauen Erbsen und Klee an. Sie holen Stickstoff aus der Luft. Oft ernten wir weniger.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Problem 2, Beikraut: Zwischen dem Getreide wachsen andere Pflanzen und nehmen ihm Licht und Wasser.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hof Ahorn: Wir spritzen ein chemisches Mittel. Das geht schnell. Dann finden Insekten dort weniger Pflanzen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hof Birke: Wir fahren mit Hackgeräten durch das Feld. Das macht mehr Arbeit und kostet mehr.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Problem 3, Blattläuse: Sie saugen an den Pflanzen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hof Ahorn: Wir spritzen ein Mittel. Die Läuse sterben rasch. Auch andere Insekten können getroffen werden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hof Birke: Wir säen robuste Sorten und lassen Blumen für Marienkäfer stehen. Die fressen Läuse, aber nicht sofort alle.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Problem 4, Futter: Die Tiere im Stall wollen jeden Tag fressen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hof Ahorn: Wir kaufen Futter dazu, auch von weit her. So können wir viele Tiere halten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hof Birke: Das Futter wächst möglichst bei uns. Der Mist geht wieder aufs Feld. Dafür halten wir weniger Tiere.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kreislaufkarten fürs Seil",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Feld",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Futter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stall mit Tieren",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mist",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dünger aus der Fabrik",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Futter von weit her",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Waagekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Auf Bio-Feldern leben im Durchschnitt mehr Arten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vom Bio-Feld gelangt weniger Stickstoff ins Wasser.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bio-Tiere haben viel Platz und Auslauf.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Je Feld entstehen beim Bio-Anbau weniger Klimagase.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Je Feld ist die Ernte beim Bio-Anbau niedriger.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Bio-Anbau macht oft mehr Arbeit.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bio-Lebensmittel sind oft teurer.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Waage links: Das spricht für Bio.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Waage rechts: Das macht Bio schwierig.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Zwei Höfe, vier Probleme\n\nProblem        Hof Ahorn                  Hof Birke\nBoden            Fabrikdünger           Mist, Erbsen, Klee\nBeikraut        Spritze                        Hacke\nLäuse              Spritze                        Marienkäfer, Sorten\nFutter            zugekauft                  vom eigenen Hof\n\nHof Birke arbeitet wie ein Bio-Hof:\nKreislauf und Vorbeugen.\nBio: etwa 11 von 100 (2025), Ziel 30 (2030)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein dritter Hof",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Hof Erle arbeitet meist wie Ahorn, will aber weniger spritzen. Welche zwei Ideen von Birke könnte er übernehmen, ohne ganz Bio zu werden? Was kostet ihn das?“",
+   "kinder": "Wählen zu zweit zwei Ideen, zum Beispiel Erbsen in der Fruchtfolge und Blühstreifen, und nennen je einen Preis.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Problemkarten zum Nachlesen"
+    },
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Tafelbild"
+    }
+   ],
+   "kommentar": "Die Reserve öffnet das Entweder-oder. Sie lohnt sich, wenn die Urteile früh stehen."
+  },
+  "dida": {
+   "gegenwart": "Bio-Zeichen begegnen den Kindern auf Brot, Milch und Äpfeln im Supermarkt. Viele haben gehört, Bio sei gesünder oder teurer, ohne zu wissen, was auf dem Feld anders läuft.",
+   "zukunft": "Abwägen zwischen Ertrag, Umwelt und Preis wird bei Fragen zu Energie, Verkehr und Konsum wiederkehren. Die Unterscheidung zwischen je Fläche und je Ernte bahnt das Lesen von Vergleichen mit unterschiedlichem Bezug an.",
+   "struktur": "Boden, Pflanzen, Tiere und Mist bilden einen Kreislauf. Wird von außen Dünger oder Futter zugeführt, steigt meist die Menge, aber es kann ein Überschuss entstehen. Weniger Mittel schonen Wasser und Arten und kosten Arbeit und Ernte. Vorteil und Preis hängen zusammen.",
+   "exemplar": "Die zwei Höfe stehen für Entscheidungen, bei denen Ziele gegeneinander stehen: genug Nahrung, bezahlbare Preise, gesunde Umwelt. Keine Lösung erfüllt alle zugleich, und gerade daran lässt sich Urteilen lernen.",
+   "zugang": "Die Packungen mit und ohne Zeichen machen neugierig. Die Kinder versetzen sich in zwei Höfe mit denselben Problemen und erleben den Kreislauf am Seil. So wird aus dem Siegel eine Frage nach dem, was auf dem Acker geschieht.",
+   "bildung": "Die Kinder erfahren, dass hinter einem Lebensmittel Entscheidungen stehen, die Boden, Wasser, Tiere und Geld betreffen. Sie erleben sich als Menschen, die abwägen, begründen und anderen eine andere Entscheidung lassen.",
+   "reduktion": "Ausgewählt sind vier Probleme, je zwei Lösungen und zwei erfundene Höfe. Vorschriften, Siegelstufen, Gentechnik und Tierhaltungsformen bleiben weg. Herkömmliche Höfe arbeiten sehr verschieden; Hof Ahorn ist eine Vereinfachung. Das Sack-Beispiel nutzt ausgedachte Zahlen, die nur die Richtung des Unterschieds zeigen.",
+   "lernaufgabe": "„Hof Ahorn und Hof Birke haben dieselben vier Probleme. Vergleiche ihre Lösungen und sage dann, wie du den Acker bewirtschaften würdest, mit weil und aber.“ Die Aufgabe verlangt erst genaues Hinsehen und dann eine eigene Entscheidung, die das Gegenargument mitdenkt.",
+   "methodik": "Bio wird erst nach dem Vergleich benannt, sonst bewerten die Kinder das Wort statt die Lösungen. Die Rollen am Tisch zwingen dazu, auch den weniger sympathischen Hof zu vertreten. Das Seil steht nach der Sitzphase, das Urteil kommt zuletzt, wenn alle Argumente auf dem Tisch liegen.",
+   "diff": "Alle vergleichen, legen die Waage und urteilen. Basis: Wortspeicher, ein Stichwort je Feld, Satzanfang. Erweitert: eigene Stichwörter, Satz mit „dafür“, Sack-Beispiel und Prüfung der Klimabehauptung. Entschieden wird nach Problem 1: Wer noch nichts eingetragen hat, bekommt den Wortspeicher gezeigt.",
+   "schwierig": "Kinder erklären Ahorn zum Bösewicht: fragen, was Ahorn besser kann und wer davon etwas hat. „Bio spritzt nie“: auf „chemisch-synthetisch“ verweisen und sagen, dass auch Bio-Höfe schützen dürfen, mit anderen Mitteln. Je Feld und je Sack werden verwechselt: mit zwei Fingern auf Feld oder Sack zeigen.",
+   "momente": "Beim Ausfüllen: Findet das Kind auch beim bevorzugten Hof etwas Schwieriges? Am Seil: Sagt es, wohin die Nährstoffe gehen? Beim Urteil: Folgt nach „aber“ ein echtes Gegenargument? Daran zeigt sich das Abwägen."
+  },
+  "ziele": [
+   "Der Schüler kann mit den Problemkarten in Stichwörtern für jedes Problem Vorteil und Nachteil beider Höfe festhalten.",
+   "Der Schüler kann am Seil mit den Kreislaufkarten in richtiger Reihenfolge den Kreislauf auf dem Bio-Hof erklären.",
+   "Der Schüler kann am Hunderterfeld richtig den Anteil der Bio-Flächen darstellen.",
+   "Der Schüler kann nach dem Wiegen der Argumente mit einem Grund und einem Gegenargument eine eigene Position zum Anbau formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Vergleichstafel: Hof Ahorn und Hof Birke",
+   "s": {
+    "titel": "Zwei Höfe, vier Probleme",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Lies zu jedem Problem die beiden Karten. Schreibe in Stichwörtern, was gut und was schwierig ist.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Problem",
+       "Ahorn: gut",
+       "Ahorn: schwierig",
+       "Birke: gut",
+       "Birke: schwierig"
+      ],
+      [
+       "Hungriger Boden",
+       "[wirkt schnell, viel Ernte]",
+       "[zu viel schadet dem Wasser]",
+       "[Mist und Erbsen düngen]",
+       "[dauert, oft weniger Ernte]"
+      ],
+      [
+       "Beikraut",
+       "[schnell, wenig Arbeit]",
+       "[weniger für Insekten]",
+       "[ohne Spritze]",
+       "[mehr Arbeit, teurer]"
+      ],
+      [
+       "Blattläuse",
+       "[Läuse sterben rasch]",
+       "[andere Insekten getroffen]",
+       "[Käfer helfen]",
+       "[wirkt nicht sofort]"
+      ],
+      [
+       "Futter",
+       "[viele Tiere möglich]",
+       "[Futter von weit her]",
+       "[Nährstoffe bleiben am Hof]",
+       "[weniger Tiere]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 5,
+     "kopf": true,
+     "zh": 30,
+     "kh": 12,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "32, 37, 37, 37, 37",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Wörter, die helfen",
+     "stil": "tipp",
+     "align": "links",
+     "text": "schnell, langsam, viel Arbeit, wenig Arbeit, viel Ernte, wenig Ernte, teuer, Wasser, Käfer, Mist, viele Tiere"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche Probleme lösen beide Höfe gut? Wo zahlt ein Hof dafür einen Preis? Schreibe einen Satz mit „dafür“.",
+     "loesung": "Zum Beispiel: Hof Birke schont Wasser und Käfer, dafür hat er mehr Arbeit und oft weniger Ernte.",
+     "niveau": 2,
+     "z": 3,
+     "lin": ""
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Feldanteil und eigenes Urteil",
+   "s": {
+    "titel": "Wie viel ist schon Bio?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "100 Kästchen sind alle Felder und Wiesen der Bauernhöfe in Deutschland. 2025 waren etwa 11 davon Bio. Male 11 Kästchen grün. Bis 2030 sollen es 30 sein. Wie viele fehlen noch?",
+     "loesung": "Es fehlen noch 19 Kästchen.",
+     "niveau": 1,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 700' width='700' height='700' font-family='sans-serif'%3E%3Crect width='700' height='700' fill='white'/%3E%3Cpath d='M0 0 V700 M0 0 H700' stroke='black' stroke-width='4'/%3E%3Cpath d='M70 0 V700 M0 70 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M140 0 V700 M0 140 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M210 0 V700 M0 210 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M280 0 V700 M0 280 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M350 0 V700 M0 350 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M420 0 V700 M0 420 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M490 0 V700 M0 490 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M560 0 V700 M0 560 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M630 0 V700 M0 630 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M700 0 V700 M0 700 H700' stroke='black' stroke-width='4'/%3E%3C/svg%3E",
+     "ratio": 1.0,
+     "breite": 34,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Dein Urteil: Wie soll unser Beispielacker bewirtschaftet werden? Schreibe: „Ich würde …, weil …, aber …“",
+     "loesung": "Zum Beispiel: Ich würde wie Hof Birke arbeiten, weil Wasser und Käfer geschont werden, aber man erntet oft weniger.",
+     "niveau": 2,
+     "z": 4,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Hof",
+       "Säcke Ernte",
+       "Klimagase (Wolken)",
+       "Wolken je Sack"
+      ],
+      [
+       "Ahorn",
+       "10",
+       "10",
+       "[1]"
+      ],
+      [
+       "Birke",
+       "7",
+       "7",
+       "[1]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Die Tabelle ist ausgedacht. Rechne in der Tabelle die Wolken je Sack aus. Prüfe dann: „Bio ist immer besser für das Klima.“",
+     "loesung": "Je Sack gleich viel: 1. Je Feld hat Birke weniger, je Sack nicht. Der Satz stimmt so nicht.",
+     "niveau": 3,
+     "z": 2,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

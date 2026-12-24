@@ -1,0 +1,695 @@
+{
+ "thema": "sachunterricht/luft",
+ "titel": "Die Schlange tanzt über der Heizung: Was kann warme Luft?",
+ "kurz": "Die Kinder bauen Drehschlangen, vergleichen drei Orte, sehen den Ballon auf der Flasche wachsen und erklären, warum warme Luft steigt.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "sachunterricht/schwimmen-sinken"
+ ],
+ "plan": {
+  "grobziel": "Mit Versuchen erforschen, dass warme Luft mehr Platz braucht und nach oben steigt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "Eigenschaften von Luft mit Hilfe von Versuchen oder Experimenten erforschen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was warme Luft kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Versuch",
+     "mass": "mit einem eigenen Gedanken",
+     "inhalt": "",
+     "op": "vermuten",
+     "nach": "warum sich die Schlange über der Heizung dreht"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und ein Wort",
+     "erw": "mit „Ich glaube, …, weil …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an drei Orten",
+     "mass": "ruhig und genau",
+     "inhalt": "die stillhängende Drehschlange",
+     "op": "beobachten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Ankreuzen von ja oder nein",
+     "erw": "mit einem Satz, warum man warten muss, bis die Schlange stillhängt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Bild von den zwei Flaschen",
+     "mass": "richtig",
+     "inhalt": "den Luftballon bei warmem und bei kaltem Wasser",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dicken Umrissen: prall oder schlaff",
+     "erw": "und dazu schreiben, ob neue Luft in die Flasche gekommen ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Teilchenspiel",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass warme Luft mehr Platz braucht und nach oben steigt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „mehr Platz“",
+     "erw": "mit „dieselbe Luft“, „mehr Platz“ und „nach oben“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer dreht die Schlange?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt wortlos eine fertige Papierschlange am Faden über die warme Heizung. Wartet, bis die ersten Kinder staunen.\nFragt: „Niemand fasst sie an, niemand pustet. Wer dreht sie?“\nLässt erst zu zweit flüstern, dann sammeln.\nSchreibt die Vermutungen mit Namen an die Tafel und sagt: „Heute prüfen wir das und jeder baut eine eigene Schlange.“",
+    "kinder": "Schauen still zu.\nVermuten zum Beispiel: „Der Wind vom Fenster“, „Der Faden dreht sich“, „Die Heizung pustet“, „Warme Luft“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 fertige Schlange am Faden, Heizung aufgedreht"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Phänomen geschieht ohne Berührung und ist darum wirklich fragwürdig. Die Namen an der Tafel machen die Vermutungen später wieder aufgreifbar."
+   },
+   {
+    "phase": "Wir bauen Drehschlangen",
+    "min": 17,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt an der Vorlage: erst den großen Kreis ausschneiden, dann auf der Linie bis zum Punkt in der Mitte.\nSagt: „Die Mitte ist der Kopf und bleibt dran.“\nVerteilt die Vorlagen und die vorbereiteten Fäden mit Klebestreifen.\nHilft beim Ankleben des Fadens am Kopf in der Mitte.",
+    "kinder": "Schneiden den Kreis und dann die Spirale aus.\nKleben den Faden auf den Punkt am Kopf.\nMalen ihrer Schlange Muster auf, wer früh fertig ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Vorlage Drehschlange"
+     },
+     {
+      "typ": "frei",
+      "name": "Scheren, 24 Fäden (30 cm) mit Klebestreifen, Buntstifte"
+     }
+    ],
+    "kommentar": "Jedes Kind besitzt ein eigenes Versuchsgerät. Das Ausschneiden der Spirale übt nebenbei genaues Führen der Schere.",
+    "auftrag": [
+     "17 Minuten",
+     "Schneide deine Schlange aus und klebe den Faden an.",
+     "Jedes Kind für sich",
+     "Vorgemachtes Muster, Nachbarkind",
+     "Fertig, wenn die Schlange am Faden hängt.",
+     "Lehrkraft hebt jede Schlange einmal kurz an",
+     "Vorlage „Meine Drehschlange“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vorlage mit nachgezogener dicker Linie (vorher mit Filzstift verstärken); das Ankleben macht ein Partnerkind mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich die Schlange bemalen und einem Partnerkind beim Ankleben helfen."
+     }
+    ]
+   },
+   {
+    "phase": "Wo dreht sie sich?",
+    "min": 18,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Macht vor: Arm ausstrecken, Faden oben halten, stillstehen und warten, bis die Schlange nicht mehr pendelt und nicht mehr vom Faden zurückdreht. Erst dann gilt es.\nVerteilt das Forscherblatt und teilt die Gruppen ein: je Heizkörper vier Kinder, die anderen beginnen am Tisch und an der Wand ohne Heizung. Wechsel nach 4 Minuten.\nBleibt an den Heizkörpern und erinnert: „Nicht an die Heizung fassen.“",
+    "kinder": "Halten ihre Schlange nacheinander über die Heizung, über den Tisch und an die Wand ohne Heizung.\nWarten, bis sie stillhängt, schauen und kreuzen an.\nSagen zum Beispiel: „Nur über der Heizung dreht sie sich immer weiter.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Forscherblatt"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer: 4 Minuten je Ort"
+     },
+     {
+      "typ": "frei",
+      "name": "eigene Schlangen"
+     }
+    ],
+    "kommentar": "Der Vergleich von drei Orten prüft die Vermutungen vom Anfang: Faden, Atem und Zugluft wären an allen Orten da, die Wärme nur an einem.",
+    "auftrag": [
+     "14 Minuten",
+     "Schau, wo sich deine Schlange dreht.",
+     "Zu zweit: eins hält, eins schaut, dann Tausch",
+     "Partnerkind, Merksatz „erst stillhängen“",
+     "Fertig, wenn alle drei Orte angekreuzt sind.",
+     "Vergleich mit einem anderen Paar",
+     "Forscherblatt, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ankreuzen: dreht sich ja oder nein, mit dem Partnerkind als Zeitwächter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich die Schlange über der Heizung einmal höher halten und sagen, was sich ändert."
+     }
+    ]
+   },
+   {
+    "phase": "Der Ballon auf der Flasche",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Wärme dreht die Schlange. Was macht Wärme mit der Luft selbst?“\nZeigt die kalte Flasche mit dem Ballon: „Darin ist nur Luft.“ Lässt vermuten: „Ich stelle sie in warmes Wasser. Zeigt mit den Händen, was der Ballon tut.“\nStellt die Flasche in warmes Wasser und hält sie fest, danach in Eiswasser, dann noch einmal warm.\nFragt: „Ist Luft dazugekommen? Der Ballon sitzt fest.“",
+    "kinder": "Vermuten mit den Händen.\nBeschreiben: „Er steht auf und wird dick.“ „Im Eiswasser fällt er zusammen.“\nStreiten über die Frage: „Die Luft kommt aus dem Wasser.“ „Nein, die Flasche ist zu.“\nZeichnen beide Ballons auf dem Forscherblatt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Glasflasche (1 Liter), 1 Luftballon, 2 hohe Schüsseln, Thermoskanne, Eiswürfel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Forscherblatt, Aufgabe 2"
+     }
+    ],
+    "kommentar": "Die Flasche ist geschlossen. Deshalb kann die Vergrößerung nur von der Luft kommen, die schon darin ist. Die offene Streitfrage führt zum Spiel."
+   },
+   {
+    "phase": "Wir sind die Luft",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt ein langes Seil als Kreis auf den Boden: „Das ist die Flasche mit Ballon. Ihr acht seid Luftteilchen. Das ist nur ein Modell.“ Die acht halten das Seil locker von innen.\nRuft „kalt“: kleine Schritte auf der Stelle, eng zusammen.\nRuft „warm“: kräftig wackeln, mehr Abstand halten, das Seil wird weiter.\nLässt vorher und nachher zählen und wechselt zweimal die Gruppe.",
+    "kinder": "Spielen kalt und warm.\nZählen: „Vorher acht, nachher acht.“\nDie Zuschauenden sagen: „Keiner ist dazugekommen, sie brauchen nur mehr Platz.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Seil (etwa 6 m, Enden verknotet)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wörterkarten kalt und warm"
+     }
+    ],
+    "kommentar": "Das Spiel macht sichtbar, was in der Flasche unsichtbar bleibt: gleiche Anzahl, mehr Platz. Zugleich bewegen sich die Kinder nach dem langen Stehen."
+   },
+   {
+    "phase": "Sicherung: Warum fliegt der Heißluftballon?",
+    "min": 15,
+    "soz": [
+     "kl",
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Hängt das Bild vom Heißluftballon auf: „Unten ist er offen, darunter brennt eine Flamme.“\nEntwickelt an der Tafel drei Schritte: Die Luft wird warm. Sie braucht mehr Platz, ein Teil geht unten hinaus. Der Ballon ist jetzt leichter und die kalte Luft drückt ihn nach oben.\nVergleicht mit einem Korken, den man unter Wasser loslässt.\nLässt Aufgabe 3 und 4 bearbeiten.",
+    "kinder": "Erzählen die drei Schritte mit dem Finger am Bild nach, erst zu zweit.\nZeichnen über der Heizung Pfeile: die warme Luft geht nach oben.\nSchreiben oder sagen, warum sich der Ballon auf der Flasche füllt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bild Heißluftballon"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Forscherblatt, Aufgaben 3 und 4"
+     }
+    ],
+    "kommentar": "Der Heißluftballon überträgt die Flasche auf die Welt. Die drei Schritte verbinden mehr Platz mit dem Aufsteigen, das sonst als „warme Luft ist eben leicht“ stehen bliebe.",
+    "auftrag": [
+     "8 Minuten",
+     "Zeichne Pfeile und erkläre den Ballon auf der Flasche.",
+     "Jedes Kind für sich, vorher zu zweit erzählen",
+     "Tafelbild, Wörter „mehr Platz“, „nach oben“",
+     "Fertig, wenn Pfeile da sind und ein Satz gesagt oder geschrieben ist.",
+     "Sitznachbar liest oder hört zu",
+     "Forscherblatt, Aufgaben 3 und 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 3: Pfeile malen. Aufgabe 4 einem Partnerkind mit den Tafelwörtern mündlich erklären."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgabe 4 schriftlich: Warum füllt dieselbe Luft den Ballon?"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Und unsere Vermutungen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt auf die Vermutungen an der Tafel und hält noch einmal die Schlange über die Heizung.\nFragt: „Welche Vermutung passt zu dem, was wir gesehen haben? Wer hat seine Meinung geändert?“\nFragt: „Wo ist es im Zimmer am wärmsten: oben oder unten? Was glaubt ihr?“\nDaumenprobe: „Ich kann erklären, warum sich die Schlange dreht.“",
+    "kinder": "Nennen: „Warme Luft steigt von der Heizung hoch und schiebt die Schlange an.“\nSagen ihre alte und neue Meinung.\nVermuten: „Oben an der Decke ist es wärmer.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schlange, Tafel"
+     }
+    ],
+    "kommentar": "Der Rückweg zur Anfangsfrage zeigt jedem Kind den eigenen Zuwachs. Die Deckenfrage öffnet eine neue, leicht prüfbare Forscherfrage."
+   }
+  ],
+  "material": "Heizkörper, die wirklich warm sind (mindestens 2)\n1 fertige Schlange, 24 Fäden (30 cm) mit je 1 Klebestreifen, 24 Scheren, Buntstifte\n1 Glasflasche (1 Liter) aus dem Kühlschrank, 2 Luftballons (1 Ersatz), 2 hohe Schüsseln, Thermoskanne mit warmem Wasser (etwa 50 °C), Eiswürfel, Handtuch\n1 Seil (etwa 6 m), Timer\nFür die Reserve: 6 Streifen Seidenpapier (2 mal 20 cm) an Holzstäbchen",
+  "notizen": "Plan B\n– Heizung zu schwach: Die Lehrkraft hält die Schlangen mit Abstand über eine eingeschaltete Schreibtischlampe mit Halogenbirne; Kinder fassen die Lampe nicht an.\n– Ballon rührt sich kaum: Flasche länger wärmen, vorher noch einmal kühlen.\nErwartetes Ergebnis\n– Über der Heizung dreht sich die Schlange anhaltend, an Tisch und Wand hängt sie nach dem Ausdrehen fast still. Die Drehrichtung hängt vom Schnitt ab.\n– Warm: Ballon richtet sich auf. Kalt: er fällt zusammen.\nSicherheit\n– Heizkörper nicht berühren, Faden weit oben halten. Warmes Wasser gießt nur die Lehrkraft. Keine Kerzen. Latexallergie beim Ballon bedenken (latexfreien nehmen).",
+  "sachanalyse": "Warme Luft braucht mehr Platz\n– Luft dehnt sich bei Erwärmung aus. Dabei kommt keine neue Luft dazu, dieselbe Luft nimmt nur mehr Platz ein [[wodz 10]]\n– Ein Luftballon auf einem Flaschenhals lässt sich durch Erwärmen aufrichten [[wodz 34]]\n– Fast alle Körper, ob fest, flüssig oder gasförmig, dehnen sich beim Erwärmen aus [[wodz 34]]\nWarme Luft steigt\n– Warme Luft steigt auf, mit ihr kann man Gegenstände in Bewegung versetzen, etwa bei der Weihnachtspyramide [[wodz 34]]\n– Der Auftrieb eines Heißluftballons in kalter Luft lässt sich über Dichteunterschiede mit dem eines Korkens im Wasser vergleichen [[wodz 34]]\n– Auftrieb erfahren auch Gegenstände in Gasen [[moelsw 54]]\nWas Kinder mitbringen\n– Luft nehmen wir oft gar nicht wahr, aber sie ist immer da und nicht nichts [[wodz 10]]\n– Äußern Kinder im Unterricht ihre Vorstellungen, beginnt damit schon ihr Lernen [[hartinger18 58]]",
+  "lernvoraussetzungen": "Die Kinder wissen aus dem Alltag, dass die Heizung warm ist. Sie können mit der Schere auf einer Linie schneiden. Dass Luft Platz braucht, ist hilfreich, wird aber nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit der Schere einer gebogenen Linie folgen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "ruhig stehen und abwarten, bevor man beobachtet",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter warm, kalt, Platz sicher verwenden",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Luftzug oder die Heizung selbst pustet die Schlange an, die Luft ringsum spielt keine Rolle."
+    },
+    {
+     "t": "In den Ballon kommt neue Luft von außen oder aus dem Wasser."
+    },
+    {
+     "t": "Warme Luft ist einfach leicht, ohne dass sie mehr Platz braucht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorlage mit verstärkter Schnittlinie für Kinder mit motorischem Förderbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Schriftliche Erklärung nur für Kinder, die sicher schreiben; alle anderen erklären mündlich",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Die warme Luft …“ an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Heizung und Flaschenversuch am Vortag ausprobieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Vorher ausprobieren: Eine Schlange über dem Heizkörper des Klassenraums halten. Sie muss sich nach dem Ausdrehen des Fadens deutlich weiterdrehen; sonst Halogenlampe als Ersatz besorgen.",
+    "tage": 3
+   },
+   {
+    "t": "Flaschenversuch mit Flasche, Ballon und etwa 50 °C warmem Wasser einmal durchführen. Den Ballon vorher zweimal aufblasen, damit er weich wird.",
+    "tage": 2
+   },
+   {
+    "t": "Vorlagen auf normales Papier kopieren, 24 Fäden zuschneiden und mit Klebestreifen versehen, eine Muster-Schlange bauen",
+    "tage": 1
+   },
+   {
+    "t": "Glasflasche in den Kühlschrank legen, Eiswürfel bereitstellen",
+    "tage": 1
+   },
+   {
+    "t": "Heizung aufdrehen, Fenster schließen, Thermoskanne füllen, kalte Flasche mit dem Ballon bespannen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wörterkarten kalt und warm",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "kalt: eng stehen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "warm: mehr Platz",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bild Heißluftballon",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Heißluftballon",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 66' width='256' height='264' font-family='sans-serif' font-size='16' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6c-17 0 -26 11 -26 23c0 12 14 20 20 27h12c6 -7 20 -15 20 -27c0 -12 -9 -23 -26 -23z'/><path d='M27 56l1 3h8l1 -3'/><rect x='27' y='59' width='10' height='5'/><path d='M32 52c-4 -4 2 -6 0 -10c5 3 5 8 0 10z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wer dreht die Schlange?  (Vermutungen mit Namen)\n\nWarme Luft\n1. braucht mehr Platz.\n2. ist dann leichter als gleich viel kalte Luft.\n3. steigt nach oben.\n\nSie dreht die Schlange und hebt den Ballon."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Oben warm, unten kalt?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe ein Stäbchen mit Seidenpapierstreifen: „Haltet den Streifen über die Heizung, dann daneben unten am Boden. Vermutet zuerst.“\nÖffnet die Zimmertür einen Spalt und lässt den Streifen oben und unten in den Spalt halten.",
+   "kinder": "Vermuten und prüfen: Über der Heizung flattert der Streifen nach oben. An der Tür bewegt er sich oben und unten verschieden.\nSagen, wohin die warme Luft zieht.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "6 Stäbchen mit Seidenpapierstreifen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Protokoll früh fertig ist. Die Kinder übertragen das Aufsteigen auf den ganzen Raum. An der Tür vorher ausprobieren, ob Flur und Zimmer sich genug unterscheiden."
+  },
+  "dida": {
+   "gegenwart": "Heizkörper, aufsteigender Dampf, die drehende Weihnachtspyramide und Heißluftballons am Himmel kennen viele Kinder dieser Klasse. Dass die Luft dabei selbst etwas tut, fällt ihnen kaum auf, weil man sie nicht sieht.",
+   "zukunft": "Dass Stoffe beim Erwärmen mehr Platz brauchen, kehrt beim Thermometer, beim Wetter und beim Wind wieder. In Klasse 3 und 4 bauen die Fragen nach Wind und Luftdruck darauf auf. Auch der faire Vergleich an mehreren Orten ist eine Vorstufe des geplanten Experimentierens.",
+   "struktur": "Erwärmen führt dazu, dass dieselbe Luft mehr Platz braucht. Dadurch ist sie für ihre Größe leichter als die kalte Luft ringsum und wird nach oben gedrückt. Die aufsteigende Luft stößt an die schrägen Streifen und dreht die Schlange. Die Reihenfolge Wärme, Platz, Aufsteigen, Bewegung trägt die ganze Stunde.",
+   "exemplar": "Schlange und Flaschenballon stehen für das Verhalten aller Gase beim Erwärmen. Die beiden Versuche zeigen zwei Seiten derselben Sache: Die Flasche hält die Luft fest und zeigt den Platzbedarf, die offene Heizung zeigt das Aufsteigen.",
+   "zugang": "Eine Schlange, die sich ohne Berührung dreht, wirft die Frage von selbst auf. Jedes Kind baut sein eigenes Messgerät. Das Seilspiel übersetzt die unsichtbare Veränderung in Bewegung am eigenen Körper.",
+   "bildung": "Die Kinder erfahren, dass auch Unsichtbares wirkt und dass man seine Wirkungen prüfen kann. Sie erleben, dass eine genaue Beobachtung Geduld braucht und dass man eine erste Vermutung ändern darf.",
+   "reduktion": "Teilchen, Dichte und Temperaturangaben werden nicht eingeführt. „Luftteilchen“ erscheint nur als Rolle im Spiel und wird Modell genannt. Die Teilchen selbst werden nicht größer, was das Spiel richtig zeigt. „Leichter“ heißt immer „leichter als gleich viel kalte Luft“, damit keine falsche Regel entsteht.",
+   "lernaufgabe": "„Wo dreht sich deine Schlange, und wer dreht sie?“ Die Aufgabe verlangt ein selbst gebautes Gerät, einen Vergleich dreier Orte und eine eigene Antwort. Sie führt zwangsläufig zur Frage, was die Wärme mit der Luft macht.",
+   "methodik": "Erst das Staunen, dann das Bauen: So weiß jedes Kind beim Schneiden, wofür es schneidet. Der Ortsvergleich kommt vor dem Flaschenversuch, weil er die eigene Frage beantwortet, während die Flasche die Erklärung liefert. Die Flasche wird nur einmal vorgeführt, weil heißes Wasser nicht in Kinderhände gehört.",
+   "diff": "Alle bauen, vergleichen und spielen. Basis: verstärkte Schnittlinie, Ankreuzen, Pfeile malen und mündlich erklären. Erweitert: die Höhe über der Heizung verändern und schriftlich begründen, warum dieselbe Luft den Ballon füllt. Entschieden wird nach der Schneidephase: Wer flüssig schreibt, bekommt den schriftlichen Teil.",
+   "schwierig": "Die Schlange dreht sich auch am Tisch, weil der neue Faden sich ausdreht: warten lassen, bis sie stillhängt. Kinder pusten unbemerkt: Arm lang ausstrecken lassen. Ein Kind sagt, die Luft komme aus dem Wasser: die fest sitzende Öffnung des Ballons zeigen und nach Blasen fragen.",
+   "momente": "Beim Ortsvergleich: Wartet das Kind, bis die Schlange stillhängt, bevor es ankreuzt? Beim Seilspiel: Zählt es die Kinder und sagt, dass keines dazukam? Bei Aufgabe 4: Steht dort „mehr Platz“ oder nur „warm“?"
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Versuch mit einem eigenen Gedanken vermuten, warum sich die Schlange über der Heizung dreht.",
+   "Der Schüler kann an drei Orten ruhig und genau die stillhängende Drehschlange beobachten.",
+   "Der Schüler kann im Bild von den zwei Flaschen richtig den Luftballon bei warmem und bei kaltem Wasser zeichnen.",
+   "Der Schüler kann nach dem Teilchenspiel in eigenen Worten erklären, dass warme Luft mehr Platz braucht und nach oben steigt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Vorlage Drehschlange",
+   "s": {
+    "titel": "Meine Drehschlange",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Schneide den Kreis aus. Schneide dann auf der Linie bis zur Mitte.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODAgMTgwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzcyMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMS42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxjaXJjbGUgY3g9JzkwJyBjeT0nOTAnIHI9Jzg1JyBzdHJva2Utd2lkdGg9JzEnLz48cGF0aCBkPSdNOTAuMCw1LjAgTDk3LjQsNS42IEwxMDQuNiw2LjkgTDExMS44LDguOCBMMTE4LjYsMTEuMyBMMTI1LjIsMTQuNCBMMTMxLjUsMTguMCBMMTM3LjUsMjIuMiBMMTQzLjAsMjYuOCBMMTQ4LjEsMzEuOSBMMTUyLjcsMzcuNCBMMTU2LjcsNDMuMyBMMTYwLjMsNDkuNCBMMTYzLjMsNTUuOCBMMTY1LjcsNjIuNSBMMTY3LjUsNjkuMiBMMTY4LjcsNzYuMSBMMTY5LjMsODMuMSBMMTY5LjIsOTAuMCBMMTY4LjYsOTYuOSBMMTY3LjQsMTAzLjcgTDE2NS42LDExMC4zIEwxNjMuMywxMTYuNyBMMTYwLjQsMTIyLjggTDE1Ny4wLDEyOC43IEwxNTMuMSwxMzQuMiBMMTQ4LjgsMTM5LjMgTDE0NC4wLDE0NC4wIEwxMzguOSwxNDguMyBMMTMzLjQsMTUyLjAgTDEyNy43LDE1NS4zIEwxMjEuNywxNTguMSBMMTE1LjYsMTYwLjMgTDEwOS4zLDE2MS45IEwxMDIuOSwxNjMuMCBMOTYuNCwxNjMuNSBMOTAuMCwxNjMuNSBMODMuNiwxNjIuOSBMNzcuMywxNjEuOCBMNzEuMiwxNjAuMSBMNjUuMywxNTcuOSBMNTkuNiwxNTUuMiBMNTQuMiwxNTIuMCBMNDkuMSwxNDguNCBMNDQuNCwxNDQuMyBMNDAuMSwxMzkuOSBMMzYuMSwxMzUuMiBMMzIuNywxMzAuMSBMMjkuNywxMjQuOCBMMjcuMiwxMTkuMyBMMjUuMSwxMTMuNiBMMjMuNiwxMDcuOCBMMjIuNywxMDEuOSBMMjIuMiw5NS45IEwyMi4yLDkwLjAgTDIyLjgsODQuMSBMMjMuOSw3OC4zIEwyNS41LDcyLjcgTDI3LjUsNjcuMyBMMzAuMCw2Mi4wIEwzMy4wLDU3LjEgTDM2LjMsNTIuNCBMNDAuMSw0OC4xIEw0NC4xLDQ0LjEgTDQ4LjUsNDAuNSBMNTMuMiwzNy40IEw1OC4wLDM0LjYgTDYzLjEsMzIuNCBMNjguNCwzMC41IEw3My43LDI5LjIgTDc5LjEsMjguMyBMODQuNiwyNy45IEw5MC4wLDI4LjAgTDk1LjQsMjguNiBMMTAwLjcsMjkuNiBMMTA1LjgsMzEuMCBMMTEwLjgsMzIuOSBMMTE1LjUsMzUuMyBMMTIwLjAsMzguMCBMMTI0LjMsNDEuMCBMMTI4LjIsNDQuNSBMMTMxLjgsNDguMiBMMTM1LjAsNTIuMiBMMTM3LjksNTYuNSBMMTQwLjQsNjAuOSBMMTQyLjQsNjUuNiBMMTQ0LjEsNzAuMyBMMTQ1LjMsNzUuMiBMMTQ2LjAsODAuMSBMMTQ2LjQsODUuMSBMMTQ2LjIsOTAuMCBMMTQ1LjcsOTQuOSBMMTQ0LjgsOTkuNyBMMTQzLjQsMTA0LjMgTDE0MS43LDEwOC44IEwxMzkuNSwxMTMuMSBMMTM3LjEsMTE3LjIgTDEzNC4yLDEyMS4wIEwxMzEuMSwxMjQuNSBMMTI3LjcsMTI3LjcgTDEyNC4xLDEzMC42IEwxMjAuMiwxMzMuMiBMMTE2LjIsMTM1LjQgTDExMi4wLDEzNy4yIEwxMDcuNywxMzguNyBMMTAzLjMsMTM5LjcgTDk4LjksMTQwLjQgTDk0LjQsMTQwLjYgTDkwLjAsMTQwLjUgTDg1LjYsMTQwLjAgTDgxLjMsMTM5LjEgTDc3LjIsMTM3LjkgTDczLjIsMTM2LjMgTDY5LjMsMTM0LjMgTDY1LjcsMTMyLjEgTDYyLjMsMTI5LjUgTDU5LjIsMTI2LjcgTDU2LjMsMTIzLjcgTDUzLjgsMTIwLjQgTDUxLjUsMTE3LjAgTDQ5LjYsMTEzLjMgTDQ4LjAsMTA5LjYgTDQ2LjcsMTA1LjcgTDQ1LjgsMTAxLjggTDQ1LjMsOTcuOSBMNDUuMSw5My45IEw0NS4yLDkwLjAgTDQ1LjcsODYuMSBMNDYuNiw4Mi4zIEw0Ny43LDc4LjcgTDQ5LjEsNzUuMSBMNTAuOSw3MS44IEw1Mi45LDY4LjYgTDU1LjIsNjUuNiBMNTcuNyw2Mi45IEw2MC40LDYwLjQgTDYzLjMsNTguMiBMNjYuMyw1Ni4yIEw2OS41LDU0LjYgTDcyLjgsNTMuMiBMNzYuMiw1Mi4yIEw3OS43LDUxLjQgTDgzLjEsNTEuMCBMODYuNiw1MC44IEw5MC4wLDUxLjAgTDkzLjQsNTEuNSBMOTYuNyw1Mi4yIEw5OS44LDUzLjMgTDEwMi45LDU0LjYgTDEwNS44LDU2LjEgTDEwOC41LDU3LjkgTDExMS4xLDU5LjkgTDExMy40LDYyLjEgTDExNS41LDY0LjUgTDExNy40LDY3LjAgTDExOS4xLDY5LjYgTDEyMC41LDcyLjQgTDEyMS42LDc1LjMgTDEyMi40LDc4LjIgTDEyMy4wLDgxLjEgTDEyMy40LDg0LjEgTDEyMy40LDg3LjEgTDEyMy4yLDkwLjAgTDEyMi44LDkyLjkgTDEyMi4xLDk1LjcgTDEyMS4yLDk4LjQgTDEyMC4wLDEwMC45IEwxMTguNywxMDMuNCBMMTE3LjEsMTA1LjcgTDExNS40LDEwNy44IEwxMTMuNSwxMDkuNyBMMTExLjUsMTExLjUgTDEwOS4zLDExMy4wIEwxMDcuMSwxMTQuNCBMMTA0LjcsMTE1LjUgTDEwMi4zLDExNi40IEw5OS44LDExNy4wIEw5Ny40LDExNy41IEw5NC45LDExNy43IEw5Mi40LDExNy43IEw5MC4wLDExNy41IEw4Ny42LDExNy4xIEw4NS4zLDExNi41IEw4My4xLDExNS42IEw4MS4wLDExNC42IEw3OS4xLDExMy41IEw3Ny4yLDExMi4yIEw3NS41LDExMC43IEw3NC4wLDEwOS4xIEw3Mi42LDEwNy40IEw3MS40LDEwNS42IEw3MC40LDEwMy44IEw2OS41LDEwMS44IEw2OC44LDk5LjkgTDY4LjQsOTcuOSBMNjguMSw5NS45IEw2OC4wLDkzLjkgTDY4LjAsOTEuOSBMNjguMiw5MC4wIEw2OC43LDg4LjEgTDY5LjIsODYuMyBMNjkuOSw4NC42IEw3MC44LDgzLjAgTDcxLjcsODEuNSBMNzIuOCw4MC4xIEw3NC4wLDc4LjggTDc1LjMsNzcuNyBMNzYuNyw3Ni43IEw3OC4xLDc1LjggTDc5LjUsNzUuMSBMODEuMCw3NC41IEw4Mi42LDc0LjEgTDg0LjEsNzMuOCBMODUuNiw3My42IEw4Ny4xLDczLjYgTDg4LjYsNzMuNyBMOTAuMCw3NC4wJyBzdHJva2Utd2lkdGg9JzEnLz48Y2lyY2xlIGN4PSc4NScgY3k9Jzg0JyByPScyLjgnLz48Y2lyY2xlIGN4PSc4NScgY3k9Jzg0JyByPScxJyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9Jzk1JyBjeT0nODQnIHI9JzIuOCcvPjxjaXJjbGUgY3g9Jzk1JyBjeT0nODQnIHI9JzEnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nOTAnIGN5PSc5MScgcj0nMS44JyBmaWxsPSdibGFjaycvPjwvc3ZnPg==",
+     "ratio": 1.0,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 172,
+     "loesung": "",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Forscherblatt Warme Luft",
+   "s": {
+    "titel": "Was kann warme Luft?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Wo dreht sich die Schlange? Kreuze an.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wo?",
+       "Dreht sie sich? ja",
+       "nein"
+      ],
+      [
+       "über der Heizung",
+       "[x]",
+       ""
+      ],
+      [
+       "über dem Tisch",
+       "",
+       "[x]"
+      ],
+      [
+       "an der Wand ohne Heizung",
+       "",
+       "[x]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,45,30",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Zeichne die zwei Ballons auf die Flaschen.",
+     "loesung": "Kalt: Der Ballon hängt schlaff. Warm: Er steht auf und ist dick.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMzAgMTUyJyB3aWR0aD0nOTIwJyBoZWlnaHQ9JzYwOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTEnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMS42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxwYXRoIGQ9J001NCA1MiB2MTQgYzAgNiAtMTYgMTAgLTE2IDIyIHY0MCBxMCA2IDYgNiBoMzIgcTYgMCA2IC02IHYtNDAgYzAgLTEyIC0xNiAtMTYgLTE2IC0yMiB2LTE0Jy8+PHBhdGggZD0nTTE2NCA1MiB2MTQgYzAgNiAtMTYgMTAgLTE2IDIyIHY0MCBxMCA2IDYgNiBoMzIgcTYgMCA2IC02IHYtNDAgYzAgLTEyIC0xNiAtMTYgLTE2IC0yMiB2LTE0Jy8+PHRleHQgeD0nNjAnIHk9JzE0NicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPScxMSc+a2FsdGVzIFdhc3NlcjwvdGV4dD48dGV4dCB4PScxNzAnIHk9JzE0NicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPScxMSc+d2FybWVzIFdhc3NlcjwvdGV4dD48cGF0aCBkPSdNMjUgMTE4cTkgLTYgMTggMHQxOCAwdDE4IDB0MTggME0xMzUgMTE4cTkgLTYgMTggMHQxOCAwdDE4IDB0MTggMCcvPjwvc3ZnPg==",
+     "ratio": 0.6609,
+     "breite": 80,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMzAgMTUyJyB3aWR0aD0nOTIwJyBoZWlnaHQ9JzYwOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTEnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMS42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxwYXRoIGQ9J001NCA1MiB2MTQgYzAgNiAtMTYgMTAgLTE2IDIyIHY0MCBxMCA2IDYgNiBoMzIgcTYgMCA2IC02IHYtNDAgYzAgLTEyIC0xNiAtMTYgLTE2IC0yMiB2LTE0Jy8+PHBhdGggZD0nTTE2NCA1MiB2MTQgYzAgNiAtMTYgMTAgLTE2IDIyIHY0MCBxMCA2IDYgNiBoMzIgcTYgMCA2IC02IHYtNDAgYzAgLTEyIC0xNiAtMTYgLTE2IC0yMiB2LTE0Jy8+PHRleHQgeD0nNjAnIHk9JzE0NicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPScxMSc+a2FsdGVzIFdhc3NlcjwvdGV4dD48dGV4dCB4PScxNzAnIHk9JzE0NicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPScxMSc+d2FybWVzIFdhc3NlcjwvdGV4dD48cGF0aCBkPSdNMjUgMTE4cTkgLTYgMTggMHQxOCAwdDE4IDB0MTggME0xMzUgMTE4cTkgLTYgMTggMHQxOCAwdDE4IDB0MTggMCcvPjxwYXRoIGQ9J001MyA1NCB2LTQgYzYgLTEwIDE4IC04IDIyIDIgYzMgOCA0IDE4IC0xIDE5IGMtNiAxIC02IC0xMiAtMTEgLTEzIGgtMyB2LTQnLz48cGF0aCBkPSdNMTY0IDUyIGMwIC02IC0xOCAtMTAgLTE4IC0yNiBjMCAtMzAgNDggLTMwIDQ4IDAgYzAgMTYgLTE4IDIwIC0xOCAyNicvPjwvc3ZnPg==",
+       "ratio": 0.6609
+      }
+     ]
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Male Pfeile: Wohin geht die warme Luft?",
+     "loesung": "Von der Heizung nach oben.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMzAgMTEwJyB3aWR0aD0nOTIwJyBoZWlnaHQ9JzQ0MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMS42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxyZWN0IHg9JzcwJyB5PSc3Micgd2lkdGg9JzEwJyBoZWlnaHQ9JzM0JyByeD0nNScvPjxyZWN0IHg9JzgzJyB5PSc3Micgd2lkdGg9JzEwJyBoZWlnaHQ9JzM0JyByeD0nNScvPjxyZWN0IHg9Jzk2JyB5PSc3Micgd2lkdGg9JzEwJyBoZWlnaHQ9JzM0JyByeD0nNScvPjxyZWN0IHg9JzEwOScgeT0nNzInIHdpZHRoPScxMCcgaGVpZ2h0PSczNCcgcng9JzUnLz48cmVjdCB4PScxMjInIHk9JzcyJyB3aWR0aD0nMTAnIGhlaWdodD0nMzQnIHJ4PSc1Jy8+PHJlY3QgeD0nMTM1JyB5PSc3Micgd2lkdGg9JzEwJyBoZWlnaHQ9JzM0JyByeD0nNScvPjxwYXRoIGQ9J002NiA3OGg4M002NiAxMDBoODMnLz48cGF0aCBkPSdNMTA5IDR2MTInIC8+PHBhdGggZD0nTTEwOSAxNmMxNCAwIDE2IDE0IDIgMTVjLTE4IDEgLTIwIC0xOCAwIC0yMGMyNCAtMiAzMCAyOCAyIDMyYy0zMCA0IC00MCAtMjYgLTE4IC0zNCcvPjwvc3ZnPg==",
+     "ratio": 0.4783,
+     "breite": 85,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMzAgMTEwJyB3aWR0aD0nOTIwJyBoZWlnaHQ9JzQ0MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMS42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxyZWN0IHg9JzcwJyB5PSc3Micgd2lkdGg9JzEwJyBoZWlnaHQ9JzM0JyByeD0nNScvPjxyZWN0IHg9JzgzJyB5PSc3Micgd2lkdGg9JzEwJyBoZWlnaHQ9JzM0JyByeD0nNScvPjxyZWN0IHg9Jzk2JyB5PSc3Micgd2lkdGg9JzEwJyBoZWlnaHQ9JzM0JyByeD0nNScvPjxyZWN0IHg9JzEwOScgeT0nNzInIHdpZHRoPScxMCcgaGVpZ2h0PSczNCcgcng9JzUnLz48cmVjdCB4PScxMjInIHk9JzcyJyB3aWR0aD0nMTAnIGhlaWdodD0nMzQnIHJ4PSc1Jy8+PHJlY3QgeD0nMTM1JyB5PSc3Micgd2lkdGg9JzEwJyBoZWlnaHQ9JzM0JyByeD0nNScvPjxwYXRoIGQ9J002NiA3OGg4M002NiAxMDBoODMnLz48cGF0aCBkPSdNMTA5IDR2MTInIC8+PHBhdGggZD0nTTEwOSAxNmMxNCAwIDE2IDE0IDIgMTVjLTE4IDEgLTIwIC0xOCAwIC0yMGMyNCAtMiAzMCAyOCAyIDMyYy0zMCA0IC00MCAtMjYgLTE4IC0zNCcvPjxwYXRoIGQ9J003OCA2OCB2LTIwIG0tNSA2IGw1IC03IGw1IDcnIHN0cm9rZS13aWR0aD0nMi42Jy8+PHBhdGggZD0nTTE0NSA2OCB2LTIwIG0tNSA2IGw1IC03IGw1IDcnIHN0cm9rZS13aWR0aD0nMi42Jy8+PHRleHQgeD0nMTkwJyB5PSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPScxMCc+d2FybWUgTHVmdDwvdGV4dD48dGV4dCB4PScxOTAnIHk9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEwJz5uYWNoIG9iZW48L3RleHQ+PC9zdmc+",
+       "ratio": 0.4783
+      }
+     ]
+    },
+    {
+     "anw": "Warum wird der Ballon dick? Kommt neue Luft dazu?",
+     "loesung": "Es kommt keine neue Luft dazu. Die warme Luft braucht mehr Platz.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

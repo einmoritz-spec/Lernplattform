@@ -1,0 +1,655 @@
+{
+ "thema": "sachunterricht/schwimmen-sinken",
+ "titel": "Der Stein wird leichter: Wer hilft da im Wasser beim Tragen?",
+ "kurz": "Die Kinder messen mit einer Gummiwaage, wie Wasser Körper nach oben drückt, vergleichen Stein und Sandflasche und zeichnen Kraftpfeile.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit der Gummiwaage untersuchen, wie Wasser einen Körper nach oben drückt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "mit Hilfe geeigneter Versuche oder Experimente physikalische Prinzipien des Schwimmens, Schwebens und Sinkens (Dichte, Verdrängung, Auftrieb) verstehen"
+   }
+  },
+  "kinderziel": "Heute messe ich, wie stark mir das Wasser beim Tragen hilft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an leeren Flaschen und am Stein",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "was er im Wasser spürt und sieht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit „Ich muss drücken“ und „Der Stein wird leichter“",
+     "erw": "mit den Wörtern „Wasser drückt nach oben“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Gummiwaage in der Gruppe",
+     "mass": "sorgfältig und auf halbe Zentimeter",
+     "inhalt": "die Dehnung in der Luft, halb und ganz im Wasser",
+     "op": "messen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgegebenen Feldern und „länger“ oder „kürzer“",
+     "erw": "und dazu in Salzwasser oder tiefer messen und vergleichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den zwei Körpern mit gleichem Gewicht",
+     "mass": "anhand der Messwerte",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum der größere Körper im Wasser stärker nach oben gedrückt wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Die Flasche verdrängt mehr Wasser“",
+     "erw": "mit „verdrängen“, „mehr Platz“ und „stärker nach oben“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Messblatt",
+     "mass": "mit richtiger Richtung und Länge",
+     "inhalt": "die zwei Kräfte als Pfeile",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Pfeilen am Stein",
+     "erw": "mit zwei Pfeilen an beiden Körpern und Begründung der Länge"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Flasche will nach oben",
+    "min": 6,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Fragt: „Im Schwimmbad kannst du einen Freund tragen, den du an Land kaum heben kannst. Wer hilft da mit?“\nLässt jede Gruppe eine leere verschlossene 0,5-Liter-Flasche und eine 1,5-Liter-Flasche nacheinander ganz in den Eimer drücken.\nSammelt Beschreibungen an der Tafel und schreibt die Frage dazu: „Wer hilft beim Tragen, und wann mehr?“",
+    "kinder": "Drücken nacheinander die Flaschen hinein und vergleichen.\nSagen: „Die große will viel stärker raus.“ „Ich muss richtig drücken.“\nVermuten: „Die Luft in der Flasche“, „Das Wasser“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Eimer (10 l, etwa 7 l Wasser), 2 leere Flaschen, Handtuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Widerstand in den Händen ist unmittelbar. Zwei Flaschengrößen legen die Vermutung nahe, dass es auf die Größe ankommt."
+   },
+   {
+    "phase": "Die Gummiwaage: Was passiert mit dem Stein?",
+    "min": 5,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die Gummiwaage: oben festhalten, unten die Büroklammer am Lineal ablesen. Liest einmal gemeinsam ab.\nVerteilt Rollen und Blatt: Halten, Ablesen, Schreiben, Wasser.\nSagt: „Sagt voraus: Wird das Gummi im Wasser länger, kürzer oder bleibt es gleich? Kreuzt an, bevor ihr eintaucht.“",
+    "kinder": "Üben das Ablesen an der Büroklammer.\nKreuzen ihre Vermutung an und sagen der Gruppe ihren Grund.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Messblatt Auftrieb"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Gummiwaage, Stein im Netz"
+     }
+    ],
+    "kommentar": "Die Vorhersage vor dem Eintauchen macht das Ergebnis bedeutsam. Vorher üben verhindert, dass die erste Messung am Ablesen scheitert."
+   },
+   {
+    "phase": "Messen: Luft, halb, ganz",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erinnert: „Der Stein berührt weder Boden noch Eimerwand. Erst wenn er ruhig hängt, wird abgelesen.“\nGeht herum und fragt: „Wie viel kürzer ist das Gummi? Was bedeutet das für den Stein?“\nSchreibt je Gruppe die Länge in der Luft und ganz im Wasser an die Tafel.",
+    "kinder": "Messen nacheinander in der Luft, halb eingetaucht und ganz eingetaucht und tragen die Werte ein.\nBerechnen den Unterschied.\nRufen: „Halb drin ist schon weniger, ganz drin noch weniger.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Messblatt, Aufgabe 2"
+     },
+     {
+      "typ": "frei",
+      "name": "Gummiwaage, Stein im Netz, Eimer"
+     }
+    ],
+    "kommentar": "Dass schon das halbe Eintauchen wirkt, lenkt den Blick von „im Wasser“ auf „wie viel vom Stein im Wasser ist“.",
+    "auftrag": [
+     "11 Minuten",
+     "Messt die Länge des Gummis in der Luft, halb und ganz im Wasser.",
+     "Vierergruppe mit Rollen",
+     "Rollenkarten, Vorführung",
+     "Fertig, wenn drei Werte und der Unterschied eingetragen sind.",
+     "Werte an der Tafel vergleichen",
+     "Aufgabe 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Halten oder Wasser wachen; bei jeder Messung nur „länger“ oder „kürzer“ zum Vorwert sagen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ablesen und Schreiben, den Unterschied berechnen und prüfen, ob sich der Wert ändert, wenn der Stein tiefer hängt."
+     }
+    ]
+   },
+   {
+    "phase": "Gleich schwer, verschieden groß",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Hält Stein und Sandflasche hoch und legt beide auf die Küchenwaage: „Beide 600 Gramm. Aber die Flasche ist größer. Was zeigt die Gummiwaage?“\nLässt vermuten und messen.\nNimmt zwei schnelle Gruppen an den Salzwassereimer: „Misst die Flasche dort.“\nFragt: „Wo verdrängt der Körper mehr Wasser? Woran seht ihr das?“",
+    "kinder": "Messen die Sandflasche in der Luft und ganz im Wasser und tragen ein.\nStellen fest: „Gleich schwer, aber im Wasser viel kürzer.“\nVergleichen: „Die Flasche braucht mehr Platz im Wasser.“\nDie Salzgruppen messen: „Im Salzwasser drückt es noch stärker.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Messblatt, Aufgabe 3"
+     },
+     {
+      "typ": "frei",
+      "name": "Sandflasche (600 g) je Gruppe, 1 Eimer Salzwasser, Küchenwaage"
+     }
+    ],
+    "kommentar": "Gleiches Gewicht und verschiedene Größe trennen die zwei Ursachen, die Kinder sonst vermischen. So wird Verdrängung zur Erklärung.",
+    "auftrag": [
+     "7 Minuten",
+     "Messt die Sandflasche und vergleicht mit dem Stein.",
+     "Vierergruppe, Rollen wechseln",
+     "Messwerte von Aufgabe 2",
+     "Fertig, wenn alle Felder und der Satz stehen.",
+     "Vergleich mit der Nachbargruppe",
+     "Aufgabe 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Flasche in der Luft und ganz im Wasser messen und einen Vergleichssatz ankreuzen oder sagen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich im Salzwasser messen und den Unterschied mit der Dichte begründen."
+     }
+    ]
+   },
+   {
+    "phase": "Pfeile: Erde zieht, Wasser drückt",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Zeichnet einen Stein an die Tafel: „Die Erde zieht nach unten. Was zeigt unser Messen noch?“\nZeichnet den ersten Pfeil nach oben, etwas kürzer, und sagt das Wort „Auftrieb“.\nErklärt mit dem Tafelbild: „Unten drückt das Wasser stärker als oben. Übrig bleibt ein Druck nach oben.“\nLässt Aufgabe 4 zeichnen und Aufgabe 5 erklären.",
+    "kinder": "Zeichnen am Stein und an der Flasche zwei Pfeile.\nMachen den Pfeil nach oben bei der Flasche länger.\nSchreiben oder sagen die Regel: „Je mehr Wasser ein Körper verdrängt, desto stärker drückt es ihn nach oben.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Messblatt, Aufgaben 4 und 5"
+     }
+    ],
+    "kommentar": "Die Pfeile machen aus Gummilängen zwei Kräfte. Die unterschiedlich langen Pfeile nach oben halten das Ergebnis des Vergleichs fest.",
+    "auftrag": [
+     "6 Minuten",
+     "Zeichne die Pfeile und erkläre den Unterschied.",
+     "Jedes Kind für sich",
+     "Tafelbild, Wortspeicher „verdrängen, Auftrieb, Erde“",
+     "Fertig, wenn alle Pfeile da sind und ein Satz steht.",
+     "Partnervergleich",
+     "Aufgaben 4 und 5"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 4 nur am Stein, Aufgabe 5 mit einem Partnerkind mündlich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beide Körper zeichnen und den Regelsatz selbst formulieren."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer hilft beim Tragen?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Zeigt wieder die Frage vom Anfang: „Wer trägt mit, wenn du im Schwimmbad einen Freund hebst?“\nFragt: „Warum ist die große Flasche schwerer unterzutauchen als die kleine?“\nLässt auf einer Zielscheibe an der Tafel kleben: „Ich kann erklären, warum der Stein im Wasser leichter wirkt.“",
+    "kinder": "Antworten mit „Das Wasser drückt nach oben, je mehr Platz, desto stärker.“\nÄndern ihre erste Vermutung, wenn nötig.\nKleben ihren Punkt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel, Klebepunkte"
+     }
+    ],
+    "kommentar": "Die Anfangsfrage schließt den Kreis. Die Zielscheibe zeigt, wer die Erklärung sicher hat."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Eimer (10 l) mit etwa 7 l Wasser, 2 leere verschlossene Flaschen (0,5 l und 1,5 l), 1 Gummiwaage (30-cm-Lineal, 2 verbundene Haushaltsgummis, Klammer, Büroklammer), 1 Stein (etwa 600 g) im Netz mit 25 cm Schnur, 1 Sandflasche (0,5 l, 600 g) mit Schnur, 2 Handtücher\nFür alle: Küchenwaage, 1 Eimer mit 5 l Wasser und 1 kg Salz, Klebepunkte",
+  "notizen": "Plan B\n– Gummi reißt oder dehnt sich kaum: stärkere oder doppelte Gummis; Federwaage in Newton, falls vorhanden.\n– Zu wenige Eimer: Zwei Gruppen teilen sich einen.\nErwartetes Ergebnis\n– In der Luft am längsten, halb kürzer, ganz im Wasser am kürzesten; tiefer ändert sich nichts.\n– Sandflasche viel kürzer als der Stein, im Salzwasser noch kürzer oder sie schwimmt. Zahlen hängen vom Gummi ab.\nSicherheit\n– Lineal nicht vors Gesicht, Gummis können reißen. Stein immer über dem Eimer halten, nie über Füßen. Nasse Böden sofort wischen. Salzwasser nicht trinken, Hände abwaschen.",
+  "sachanalyse": "Verdrängung\n– Ein eingetauchter Gegenstand verdrängt genau so viel Flüssigkeit, wie er Platz darin braucht [[moelsw 54]]\n– Kinder nehmen häufig an, schwere Körper verdrängten mehr Flüssigkeit als leichte [[moelsw 21]]\n– Erst wenn die Verdrängung verstanden ist, lässt sich der Auftrieb verstehen, denn viele Kinder binden die verdrängte Wassermenge an das Gewicht [[kleickm12 10]]\nAuftrieb\n– Im Wasser wird ein Körper scheinbar um so viel leichter, wie das verdrängte Wasser wiegt, und dieser Zusammenhang heißt Satz des Archimedes [[moelsw 54]]\n– Die Auftriebskraft wird größer, je weiter ein Körper eingetaucht wird, also je mehr Flüssigkeit er verdrängt [[moelsw 23]]\n– Der Druck am Körper ist oben geringer als unten, so entsteht insgesamt eine Kraft nach oben [[moelsw 23]]\n– Die Auftriebskraft hängt auch von der Dichte der Flüssigkeit ab [[moelsw 23]]\n– Meerwasser ist salzig, darum fällt das Schwimmen dort leichter, umso mehr, je salziger es ist [[dlrsalz]]\n– Ist die Auftriebskraft kleiner als die Gewichtskraft, sinkt ein Körper [[moelsw 54]]",
+  "lernvoraussetzungen": "Die Kinder haben Schwimmen und Sinken schon erkundet und kennen das Wort verdrängen. Sie können mit dem Lineal Längen ablesen und in der Gruppe Rollen übernehmen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Länge auf halbe Zentimeter am Lineal ablesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "wissen, dass ein eingetauchter Körper Wasser verdrängt",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Rolle in der Gruppe verlässlich ausführen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Schwere Körper verdrängen mehr Wasser als leichte.",
+     "b": [
+      "moelsw",
+      "21"
+     ]
+    },
+    {
+     "t": "Ein schwerer Stein wird im Wasser nicht leichter, weil er ja untergeht."
+    },
+    {
+     "t": "Je tiefer, desto mehr hilft das Wasser."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ablesen und Rechnen nur für sichere Kinder, Halten und Wasserwache für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Salzwasser und Tiefentest für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wortspeicher verdrängen, Auftrieb, Erde zieht, Wasser drückt",
+     "art": "sprache"
+    },
+    {
+     "t": "Gummiwaagen vor der Stunde bauen und erproben",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Vorher ausprobieren: Stein und Sandflasche an der Gummiwaage. In der Luft mindestens 5 cm länger als ohne Körper, im Wasser sichtbar kürzer, ohne zu reißen.",
+    "tage": 3
+   },
+   {
+    "t": "6 Flaschen (0,5 l) mit Sand auf genau 600 g füllen, 6 Steine zu etwa 600 g suchen und in Netze stecken; prüfen, dass die Flasche in Leitungswasser sinkt",
+    "tage": 2
+   },
+   {
+    "t": "6 Gummiwaagen bauen, Messblatt und Rollenkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Salzwasser ansetzen (1 kg Salz in 5 l), umrühren; Eimer und Handtücher bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Halten: Lineal ruhig oben halten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='44' y='4' width='14' height='74'/><path d='M44 10h6' stroke-width='1.5'/><path d='M44 18h6' stroke-width='1.5'/><path d='M44 26h6' stroke-width='1.5'/><path d='M44 34h6' stroke-width='1.5'/><path d='M44 42h6' stroke-width='1.5'/><path d='M44 50h6' stroke-width='1.5'/><path d='M44 58h6' stroke-width='1.5'/><path d='M44 66h6' stroke-width='1.5'/><path d='M44 74h6' stroke-width='1.5'/><path d='M58 4h8v10h-8'/><path d='M68 14c-8 8 8 10 0 18c-8 8 8 10 0 18'/><path d='M68 50v24'/><path d='M58 82l6 -9h12l6 8l-5 12h-14z'/></svg>"
+     },
+     {
+      "v": "Ablesen: Büroklammer lesen",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Schreiben: Werte eintragen",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Wasser: Stein ohne Boden und Wand, Boden trocken",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wer hilft beim Tragen, und wann mehr?\n\n          Wasser drückt (Auftrieb)\n                  ↑\n               [Stein]\n                  ↓\n          Erde zieht (Gewicht)\n\nUnten drückt das Wasser stärker als oben.\nJe mehr Wasser ein Körper verdrängt, desto größer ist der Auftrieb."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das U-Boot-Rätsel",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Fragt: „Ein U-Boot will auftauchen. Sein Platzbedarf bleibt gleich. Was muss es ändern, damit der Pfeil nach oben gewinnt?“\nLässt mit zwei Pfeilen zeichnen.",
+   "kinder": "Vermuten: „Es muss leichter werden, Wasser muss raus.“\nZeichnen den Pfeil nach unten kürzer als den nach oben.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Heft"
+    }
+   ],
+   "kommentar": "Die Kinder vergleichen beide Pfeile an einem neuen Fall. Lohnt sich, wenn die Gruppen zügig messen."
+  },
+  "dida": {
+   "gegenwart": "Im Schwimmbad heben die Kinder einander mühelos, beim Baden schwimmen Bälle und jeder kennt das Drücken eines Balls unter Wasser. Selten wird gefragt, woher diese Hilfe kommt und wann sie größer ist.",
+   "zukunft": "Gewicht und Auftrieb als zwei Pfeile sind die Vorstufe für Kräfte in der Sekundarstufe. Mit derselben Überlegung lassen sich später Schiffe, U-Boote und Ballons erklären.",
+   "struktur": "Ein eingetauchter Körper verdrängt Wasser. Je mehr er verdrängt, desto stärker drückt das Wasser nach oben. Das Gewicht zieht nach unten; welcher Pfeil länger ist, entscheidet, ob er sinkt oder steigt.",
+   "exemplar": "Stein und Sandflasche stehen für alle Körper in Flüssigkeiten. Weil beide gleich viel wiegen und sich nur in der Größe unterscheiden, zeigt sich an ihnen rein, dass das verdrängte Wasser den Auftrieb bestimmt.",
+   "zugang": "Die Flasche, die aus dem Eimer herauswill, ist ein starkes Körpergefühl. Die Gummiwaage übersetzt das Gefühl in eine ablesbare Länge. So wird aus „leichter“ eine Zahl.",
+   "bildung": "Die Kinder erfahren, dass sie eine unsichtbare Kraft durch eine selbst gebaute Messung sichtbar machen können. Sie erleben sich als Forschende, die ihren Augen und Zahlen trauen, auch gegen die erste Vermutung.",
+   "reduktion": "Newton, Druckformeln und Rechnen mit Gewichtskräften bleiben weg. Die Gummilänge steht für die Kraft, ist aber nicht genau verhältnisgleich, weshalb nur verglichen wird. „Das Wasser drückt“ fasst den Druckunterschied kindgemäß zusammen.",
+   "lernaufgabe": "„Wie viel hilft das Wasser beim Tragen, und wovon hängt das ab?“ Die Aufgabe verlangt Messen, Vorhersagen und Vergleichen und lässt sich nur über die verdrängte Wassermenge beantworten.",
+   "methodik": "Erst spüren, dann messen, dann erklären. Die Verdrängung kommt vor den Pfeilen, weil Kinder sonst Gewicht und Größe verwechseln. Gemessen wird in Gruppen mit Rollen, erklärt wird allein, damit jede Vorstellung sichtbar wird.",
+   "diff": "Alle messen und zeichnen. Basis: halten oder Wasser wachen, länger und kürzer sagen, Pfeile am Stein. Erweitert: ablesen, Unterschiede berechnen, tiefer und im Salzwasser messen, beide Körper zeichnen. Entschieden wird bei der Rollenverteilung und nach den ersten Messungen.",
+   "schwierig": "Der Stein berührt den Boden und wird „leichter“: auf Abstand hinweisen und neu ablesen. Kinder meinen, tiefer helfe mehr: ganz eingetaucht tiefer messen. Kinder sagen, die Flasche sei leichter: auf die Küchenwaage legen und beide Gewichte zeigen.",
+   "momente": "Beim Vorhersagen: Nennt das Kind einen Grund? Beim Flaschenvergleich: Verweist es auf die Größe statt auf das Gewicht? Bei den Pfeilen: Ist der Pfeil nach oben bei der Flasche länger?"
+  },
+  "ziele": [
+   "Der Schüler kann an leeren Flaschen und am Stein mit eigenen Worten beschreiben, was er im Wasser spürt und sieht.",
+   "Der Schüler kann mit der Gummiwaage in der Gruppe sorgfältig und auf halbe Zentimeter die Dehnung in der Luft, halb und ganz im Wasser messen.",
+   "Der Schüler kann an den zwei Körpern mit gleichem Gewicht anhand der Messwerte begründen, warum der größere Körper im Wasser stärker nach oben gedrückt wird.",
+   "Der Schüler kann auf dem Messblatt mit richtiger Richtung und Länge die zwei Kräfte als Pfeile zeichnen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Messblatt Auftrieb",
+   "s": {
+    "titel": "Wer hilft beim Tragen?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Meine Vermutung: Im Wasser wird das Gummiband am Stein …",
+     "loesung": "kürzer",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "☐ länger     ☐ kürzer     ☐ bleibt gleich",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Lies die Büroklammer am Lineal ab. Berechne den Unterschied.",
+     "loesung": "Beispielwerte, die Zahlen hängen vom Gummi ab.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Stein",
+       "Büroklammer bei cm",
+       "Unterschied zur Luft in cm"
+      ],
+      [
+       "in der Luft",
+       "[23]",
+       "0"
+      ],
+      [
+       "halb im Wasser",
+       "[21,5]",
+       "[1,5]"
+      ],
+      [
+       "ganz im Wasser",
+       "[20]",
+       "[3]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,45,55",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Sandflasche: Miss und vergleiche mit dem Stein.",
+     "loesung": "Die Sandflasche ist gleich schwer, aber im Wasser wird das Gummi viel kürzer.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Sandflasche",
+       "Büroklammer bei cm",
+       "Unterschied zur Luft in cm"
+      ],
+      [
+       "in der Luft",
+       "[23]",
+       "0"
+      ],
+      [
+       "ganz im Wasser",
+       "[17]",
+       "[6]"
+      ],
+      [
+       "im Salzwasser (★)",
+       "[16]",
+       "[7]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,45,55",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Zeichne an jedem Punkt zwei Pfeile: Erde zieht, Wasser drückt. Lang heißt stark.",
+     "loesung": "Unten gleich lang, oben bei der Flasche länger.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMDAgMTc4JyB3aWR0aD0nMTIwMCcgaGVpZ2h0PSc3MTInIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzEyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEuNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNOCAzMEwxNiAxNTBIMTIwTDEyOCAzMCcvPjxwYXRoIGQ9J00xMSA1MHExMiAtNiAyNCAwdDI0IDB0MjQgMHQyNCAwdDE4IDAnIHN0cm9rZS13aWR0aD0nMScvPjxwYXRoIGQ9J00xNzIgMzBMMTgwIDE1MEgyODRMMjkyIDMwJy8+PHBhdGggZD0nTTE3NSA1MHExMiAtNiAyNCAwdDI0IDB0MjQgMHQyNCAwdDE4IDAnIHN0cm9rZS13aWR0aD0nMScvPjxwYXRoIGQ9J002OCA2VjcyJyBzdHJva2Utd2lkdGg9JzEnLz48cGF0aCBkPSdNNDYgODRsMTIgLTEzaDI0bDEwIDEwbC02IDE3aC0zMHonLz48cGF0aCBkPSdNMjMyIDZWNjInIHN0cm9rZS13aWR0aD0nMScvPjxwYXRoIGQ9J00yMjIgNzBjMCAtNiA2IC04IDYgLTEyaDhjMCA0IDYgNiA2IDEydjM2cTAgNiAtNiA2aC04cS02IDAgLTYgLTZ6Jy8+PHBhdGggZD0nTTIyMyA5NmgxOE0yMjMgMTA0aDE4JyBzdHJva2Utd2lkdGg9JzEnLz48dGV4dCB4PSc2OCcgeT0nMTcwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEyJz5TdGVpbiAoNjAwIGcpPC90ZXh0Pjx0ZXh0IHg9JzIzMicgeT0nMTcwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEyJz5TYW5kZmxhc2NoZSAoNjAwIGcpPC90ZXh0PjxjaXJjbGUgY3g9JzY4JyBjeT0nODYnIHI9JzIuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyMzInIGN5PSc5Micgcj0nMi41JyBmaWxsPSdibGFjaycvPjwvc3ZnPg==",
+     "ratio": 0.5933,
+     "breite": 96,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMDAgMTc4JyB3aWR0aD0nMTIwMCcgaGVpZ2h0PSc3MTInIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzEyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEuNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNOCAzMEwxNiAxNTBIMTIwTDEyOCAzMCcvPjxwYXRoIGQ9J00xMSA1MHExMiAtNiAyNCAwdDI0IDB0MjQgMHQyNCAwdDE4IDAnIHN0cm9rZS13aWR0aD0nMScvPjxwYXRoIGQ9J00xNzIgMzBMMTgwIDE1MEgyODRMMjkyIDMwJy8+PHBhdGggZD0nTTE3NSA1MHExMiAtNiAyNCAwdDI0IDB0MjQgMHQyNCAwdDE4IDAnIHN0cm9rZS13aWR0aD0nMScvPjxwYXRoIGQ9J002OCA2VjcyJyBzdHJva2Utd2lkdGg9JzEnLz48cGF0aCBkPSdNNDYgODRsMTIgLTEzaDI0bDEwIDEwbC02IDE3aC0zMHonLz48cGF0aCBkPSdNMjMyIDZWNjInIHN0cm9rZS13aWR0aD0nMScvPjxwYXRoIGQ9J00yMjIgNzBjMCAtNiA2IC04IDYgLTEyaDhjMCA0IDYgNiA2IDEydjM2cTAgNiAtNiA2aC04cS02IDAgLTYgLTZ6Jy8+PHBhdGggZD0nTTIyMyA5NmgxOE0yMjMgMTA0aDE4JyBzdHJva2Utd2lkdGg9JzEnLz48dGV4dCB4PSc2OCcgeT0nMTcwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEyJz5TdGVpbiAoNjAwIGcpPC90ZXh0Pjx0ZXh0IHg9JzIzMicgeT0nMTcwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEyJz5TYW5kZmxhc2NoZSAoNjAwIGcpPC90ZXh0PjxjaXJjbGUgY3g9JzY4JyBjeT0nODYnIHI9JzIuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyMzInIGN5PSc5Micgcj0nMi41JyBmaWxsPSdibGFjaycvPjxwYXRoIGQ9J002OCA5MFYxNDZNNjMgMTM4TDY4IDE0Nkw3MyAxMzgnIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J002OCA4MlY0Nk02MyA1NEw2OCA0Nkw3MyA1NCcgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTIzMiA5NlYxNTJNMjI3IDE0NEwyMzIgMTUyTDIzNyAxNDQnIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J00yMzIgODhWMzhNMjI3IDQ2TDIzMiAzOEwyMzcgNDYnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9Jzk1JyB5PScxMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nOSc+RXJkZSB6aWVodDwvdGV4dD48dGV4dCB4PScxMDEnIHk9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzgnPldhc3NlciBkcsO8Y2t0PC90ZXh0Pjx0ZXh0IHg9JzI1NicgeT0nMTM0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzknPkVyZGUgemllaHQ8L3RleHQ+PHRleHQgeD0nMjYyJyB5PSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPSc5Jz5XYXNzZXIgZHLDvGNrdDwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.5933
+      }
+     ]
+    },
+    {
+     "anw": "Warum wird die Flasche stärker nach oben gedrückt als der Stein?",
+     "loesung": "Die Flasche ist größer und verdrängt mehr Wasser. Darum drückt das Wasser sie stärker nach oben.",
+     "niveau": 3,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

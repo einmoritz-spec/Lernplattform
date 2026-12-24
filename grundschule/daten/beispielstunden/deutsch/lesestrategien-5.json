@@ -1,0 +1,657 @@
+{
+ "thema": "deutsch/lesestrategien",
+ "titel": "Kein Wort von Kälte, und doch bist du sicher: Zwischen den Zeilen",
+ "kurz": "Die Kinder schließen aus Wörtern und eigenem Wissen, was nirgends steht, nennen den Beleg und bauen ein Rätsel ohne Lösungswort.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zu kurzen Texten Schlüsse ziehen und die Wörter nennen, die sie stützen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-15",
+    "t": "Informationen finden und diese mit Textstellen belegen"
+   }
+  },
+  "grobziel2": "Ein kurzes Rätsel schreiben, dessen Lösung aus Hinweisen erschlossen werden muss",
+  "grobMeta2": {
+   "th": [
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "unter Berücksichtigung der Textabsicht formulieren"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was nicht im Text steht, und sage, welches Wort es verraten hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Tafelsatz",
+     "mass": "mit dem Finger auf den Wörtern",
+     "inhalt": "das Geschriebene vom Erschlossenen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Wörter, die da stehen",
+     "erw": "mit dem Satz „Von Kälte steht da nichts, aber …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu kurzen Texten",
+     "mass": "mit Nennung der stützenden Wörter",
+     "inhalt": "einen Schluss",
+     "op": "ziehen",
+     "indem": "Wörter aus dem Text mit eigenem Wissen verbinden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Bildkarten zur Auswahl und durch Unterstreichen der Wörter",
+     "erw": "mit selbst geschriebenen Lösungen und Verräterwörtern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem Satz mit zwei möglichen Lösungen",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum der Text für eine sichere Antwort nicht reicht"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Es kann auch sein, dass …“",
+     "erw": "mit einem eigenen Zusatzsatz, der nur noch eine Lösung zulässt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für ein Partnerkind",
+     "mass": "in zwei bis drei Sätzen ohne das Lösungswort",
+     "inhalt": "ein Ungesagt-Rätsel",
+     "op": "schreiben"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Ortskarte als Lösung und den Satzanfängen „Ich sehe …“ und „Ich nehme …“",
+     "erw": "mit zwei möglichen Lösungen und einem nachgelieferten Entscheidungssatz"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Steht das wirklich da?",
+    "min": 6,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt an die Tafel: „Ben zieht die Mütze tief über die Ohren und haucht in seine Hände.“ Wartet, bis alle gelesen haben.\nFragt: „Wie ist es dort, wo Ben ist? Flüstert eurem Nachbarkind eure Antwort zu.“\nRuft zwei Paare auf, dann: „Zeig mir das Wort kalt an der Tafel.“\nWartet. Sagt: „Es steht nicht da. Woher wisst ihr es trotzdem?“\nSchreibt das Stundenziel dazu: „Ich finde heraus, was nicht im Satz steht, und sage, welches Wort es verraten hat.“",
+    "kinder": "Lesen leise und flüstern: „Es ist kalt.“ „Er friert.“\nSuchen an der Tafel und merken: „Da steht gar nichts von kalt.“\nVermuten: „Wegen der Mütze.“ „Weil er in die Hände haucht. Das mache ich im Winter.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Tafelsätze",
+      "ref": "k1"
+     }
+    ],
+    "kommentar": "Die vergebliche Suche nach dem Wort macht den Schluss sichtbar, den die Kinder sonst unbemerkt ziehen.",
+    "kommentarAp": "Jedes Kind antwortet zuerst leise einem Kind, so wagt sich auch ein unsicheres an die Frage."
+   },
+   {
+    "phase": "Verstehensphase 1: Aus zwei Dingen wird eins",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeichnet drei Kästen an die Tafel: „Das steht da“ plus „Das weiß ich“ gleich „Das schließe ich“.\nFüllt mit den Kindern den Satz von Ben ein: Mütze, haucht. Im Winter friert man. Also: Es ist kalt.\nSchreibt den zweiten Satz an: „Ayla schüttet Wasser auf die Glut. Es zischt.“ Fragt: „Was passiert mit der Glut? Füllt alle drei Kästen.“\nFragt nach: „Welches Wissen aus eurem Kopf habt ihr gebraucht?“\nNennt die Wörter aus dem Text die Verräterwörter und kreist sie ein.",
+    "kinder": "Diktieren zu Ben: „Mütze, Hände anhauchen. So macht man, wenn man friert.“\nZum zweiten Satz: „Die Glut geht aus, weil Wasser löscht.“\nNennen: „Ich weiß, dass Wasser Feuer löscht. Das steht da nicht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Tafelsätze",
+      "ref": "k1"
+     }
+    ],
+    "kommentar": "Die drei Kästen geben dem Schließen eine Form, mit der die Kinder später jede Antwort prüfen können.",
+    "kommentarAp": "Die Kinder diktieren, die Lehrkraft schreibt. So zählt jeder Beitrag, ohne dass Schreibschwierigkeiten bremsen."
+   },
+   {
+    "phase": "Verstehensphase 2: Verräterwörter finden",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt das Blatt und an die Basispaare die drei Ortskarten aus.\nLiest die Anweisungen der ersten beiden Aufgaben vor. Sagt: „Aufgabe 3 kommt später.“\nGeht herum und fragt bei jeder Antwort: „Welches Wort im Satz hat dir das verraten? Und was wusstest du schon?“\nRuft nach neun Minuten zwei Paare auf: „Ein Satz, eine Lösung, ein Verräterwort.“",
+    "kinder": "Lesen die Sätze abwechselnd laut, leise genug für die anderen.\nKreuzen an und schreiben die Verräterwörter auf, zum Beispiel „Becken, taucht“.\nEinigen sich, wenn sie verschiedene Wörter nennen: „Beide Wörter helfen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "name": "Was steht nicht im Text?",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "name": "Ortskarten für die Basis",
+      "ref": "k2"
+     }
+    ],
+    "kommentar": "Der Sinn des Schlusses zeigt sich erst, wenn jedes Paar die Belege selbst benennen muss.",
+    "kommentarAp": "Das abwechselnde Vorlesen gibt jedem Kind eine feste Aufgabe.",
+    "auftrag": [
+     "10 Minuten",
+     "Lest die Sätze, findet die Lösung und das Verräterwort.",
+     "Zu zweit, abwechselnd vorlesen",
+     "Ortskarten, Tafelbild mit den drei Kästen",
+     "Fertig, wenn Aufgabe 1 und 2 ausgefüllt sind.",
+     "Zwei Paare nennen Lösung und Verräterwort",
+     "Blatt, Aufgaben 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die passende Ortskarte neben den Satz von Aufgabe 2 und unterstreicht die Verräterwörter im Blatt, statt sie abzuschreiben. Bei Aufgabe 1 wird wie bei allen angekreuzt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Lösungen und Verräterwörter selbst und notiert zu einem Satz, was man dafür schon wissen musste."
+     }
+    ]
+   },
+   {
+    "phase": "Verstehensphase 3: Der Kniff-Satz",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vier Ecken",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt den Streifen „Tom stellt seinen Ranzen ab und gähnt.“ auf. Weist drei Ecken zu: „morgens“, „nachmittags“, „Man kann es nicht wissen.“\nSagt: „Geht leise in eure Ecke und überlegt euch ein weil.“\nFragt aus jeder Ecke ein Kind.\nHängt dann verdeckt den ersten Zusatzsatz an: „Gleich fängt die erste Stunde an.“ Fragt: „Wer wechselt?“ Deckt ihn ab und zeigt den zweiten: „In der Küche duftet das Mittagessen.“",
+    "kinder": "Stellen sich in eine Ecke und begründen: „Er ist müde, also morgens.“ „Er ist müde von der Schule, also nachmittags.“\nMerken: „Beides geht. Der Satz sagt nicht genug.“\nWechseln beim Zusatzsatz und nennen den neuen Verräter: „erste Stunde“, „Mittagessen“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Kniff-Satz und Zusatzsätze",
+      "ref": "k3"
+     }
+    ],
+    "kommentar": "Erst ein Fall mit zwei guten Antworten zeigt, dass ein Schluss nur so sicher ist wie seine Belege.",
+    "kommentarAp": "Der Gang in die Ecke ist eine kurze Bewegung, und Wechseln wird als gutes Zuhören gelobt."
+   },
+   {
+    "phase": "Anschlussphase: Mein Ungesagt-Rätsel",
+    "min": 9,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Jetzt versteckst du selbst einen Ort. Schreibe unten zwei oder drei Sätze. Der Ort darf nicht vorkommen.“\nLiest ein eigenes Beispiel vor: „Mia holt ein Brot aus dem Regal. Sie legt es aufs Band und bezahlt.“ Lässt nach dem Ort und zwei Verräterwörtern fragen.\nGeht zuerst zu Kindern, die den Ort verraten haben, und bittet um ein anderes Wort.\nLässt nach fünf Minuten tauschen: „Rate den Ort und unterstreiche das Wort, das ihn verrät.“",
+    "kinder": "Wählen heimlich einen Ort und schreiben zwei oder drei Sätze unter Aufgabe 3.\nTauschen die Blätter mit dem Kind gegenüber, raten und unterstreichen.\nSagen zum Autor: „Bei mir hat dieses Wort gereicht.“ oder „Das kann auch … sein.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "name": "Was steht nicht im Text?",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "name": "Ortskarten für die Basis",
+      "ref": "k2"
+     }
+    ],
+    "kommentar": "Wer Hinweise selbst setzt, muss vorher überlegen, welches Wissen die lesende Person mitbringt.",
+    "kommentarAp": "Das Raten durch ein echtes Kind macht das Schreiben lohnend. Unterstreichen statt Bewerten schützt die Autorin und den Autor.",
+    "auftrag": [
+     "9 Minuten",
+     "Schreibe ein Rätsel ohne das Lösungswort und lass es raten.",
+     "Allein schreiben, zu zweit raten",
+     "Beispielrätsel, Ortskarten, Satzanfänge an der Tafel",
+     "Fertig, wenn dein Partnerkind geraten und ein Wort unterstrichen hat.",
+     "Partnerkind rät und unterstreicht",
+     "Blatt, Aufgabe 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht eine Ortskarte als geheime Lösung und schreibt mit „Ich sehe …“ und „Ich nehme …“ zwei Sätze."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt ein Rätsel, zu dem zwei Orte passen, und schreibt auf die Rückseite den Satz, der entscheidet."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was habt ihr dazugetan?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Bittet zwei Kinder, ihr Rätsel vorzulesen. Die Klasse rät erst leise, dann laut.\nFragt: „Welches Wissen aus eurem Kopf habt ihr beim Raten gebraucht?“\nZeigt auf die drei Kästen: „Wann hat jemand den Ort nicht gefunden? Lag es am Text oder am Wissen?“\nFragt: „Wann könnt ihr beim Lesen in Zukunft die drei Kästen brauchen?“\nDaumenprobe: „Ich kann sagen, welches Wort mir etwas verraten hat.“",
+    "kinder": "Lesen vor und raten.\nSagen: „Ich wusste, dass man im Supermarkt ein Band hat.“\nÜberlegen: „Die Person kannte das Wort Kasse nicht.“ „Es gab zwei Möglichkeiten.“\nNennen Situationen: beim Geschichtenlesen, bei Aufgabentexten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Tafelsätze",
+      "ref": "k1"
+     }
+    ],
+    "kommentar": "Der Rückblick benennt, was die Kinder beim Lesen beisteuern, und knüpft an die Frage vom Anfang an.",
+    "kommentarAp": "Vorlesen dürfen nur Kinder, die es möchten. Auch ein nicht gelöstes Rätsel wird als Fund behandelt."
+   }
+  ],
+  "material": "24 Blätter, Bleistifte, 1 Plakat oder Tafel für die drei Kästen, 3 Schilder für die Ecken (auf den Karten), Klebestreifen oder Magnete",
+  "notizen": "Plan B\n– Ecken zu unruhig: Handzeichen statt Gehen (Faust „morgens“, offene Hand „nachmittags“, Hände gekreuzt „kann man nicht wissen“).\n– Zeit knapp: Das Rätsel wird nur vom Banknachbarn geraten, die Vorlese-Runde entfällt.\nErwartete Ergebnisse\n– Aufgabe 1: Regen (Gummistiefel, Schirm); Geburtstag (Kerzen, Singen).\n– Aufgabe 2: Schwimmbad (Becken, taucht); Bücherei (flüstert, Regale, Bücher zurückgeben).\n– Kniff-Satz: ohne Zusatz nicht entscheidbar; erste Stunde: morgens; Mittagessen: nachmittags oder mittags, nach der Schule.\n– Reserve: Haare nass steht da; gebadet oder geduscht ist gut geschlossen; Schwimmbad und Hunger sind geraten.\nOrganisation\n– Zwei Kinder, die schwer lesen, bekommen die Sätze vorgelesen.",
+  "sachanalyse": "Schlussfolgern beim Lesen\n– Kein Text sagt alles, was zum Verstehen nötig ist, darum müssen Lesende fast immer mit Vorwissen Schlüsse ziehen [[bmbflese]]\n– Beim Satzpaar vom Wasser auf dem Feuer muss man ergänzen, dass Wasser Feuer löscht [[bmbflese]]\n– Verstanden ist ein Text erst, wenn Textinformation und Vorwissen zu einer passenden Vorstellung des Sachverhalts verbunden sind, dem Situationsmodell [[bmbflese]]\n– Manche Schlüsse sind nicht nötig, reichern das Gelesene aber an oder bilden Erwartungen über den weiteren Text [[bmbflese]]\nWissen und Lesen\n– Ein gutes Textverständnis braucht passendes Vorwissen [[bmbflese]]\n– Die Anwendung dieses Wissens beim Verstehen soll im Unterricht systematisch geübt werden [[bmbflese]]\n– Etwa ab dem 2. bis 3. Schuljahr hängt das Leseverständnis immer stärker von Wortschatz und Weltwissen ab [[scheer06 523]]\nVerstehen prüfen\n– Gute Leserinnen und Leser ziehen Schlussfolgerungen aus dem Text und überprüfen sie [[bmbflese]]\n– Schon Leseanfänger achten in der Regel darauf, ob Wörter und Sätze Sinn ergeben, dabei gibt es große Unterschiede [[scheer06 521]]\n– Lesestrategien sind mentale Werkzeuge, die das Verstehen vor, während und nach dem Lesen unterstützen [[lsb 11]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sätze selbstständig und sinnverstehend und kennen Orte wie Schwimmbad und Bücherei. Sie haben schon Fragen zu einem Text beantwortet und kurze Sätze selbst geschrieben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze selbstständig lesen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Alltagswissen über Wetter und Orte mit anderen teilen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "zwei bis drei Sätze verständlich schreiben",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was ich richtig weiß, steht auch im Text."
+    },
+    {
+     "t": "Zu jedem Satz gibt es genau eine richtige Lösung."
+    },
+    {
+     "t": "Beim Raten darf man sich alles dazudenken."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ortskarten und Unterstreichen statt Abschreiben",
+     "art": "diff"
+    },
+    {
+     "t": "Rätsel mit zwei Lösungen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge an der Tafel für das Begründen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kniff-Satz als großer Streifen, Zusatzsätze verdeckt",
+     "art": "material"
+    },
+    {
+     "t": "Ecken vor der Stunde festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Blatt 24-mal kopieren, Ortskarten fünfmal drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Kniff-Satz, Zusatzsätze und Eckenschilder groß drucken, Reservekarten sechsmal schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Drei Kästen und die beiden Tafelsätze anschreiben oder auf ein Plakat zeichnen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Ben zieht die Mütze tief über die Ohren und haucht in seine Hände.\n\nDas steht da          +   Das weiß ich          =   Das schließe ich\nMütze, haucht             Wer friert, haucht in die Hände.   Es ist kalt.\n\nAyla schüttet Wasser auf die Glut. Es zischt.\nWasser, Glut, zischt   +   Wasser löscht Glut.   =   Die Glut geht aus.\n\nSatzanfänge: Ich schließe, dass …   Verraten hat es das Wort …   Ich weiß, dass …\nFür das Rätsel: Ich sehe …   Ich nehme …\n\nZiel: Ich finde heraus, was nicht im Satz steht, und sage, welches Wort es verraten hat."
+   },
+   {
+    "id": "k2",
+    "name": "Ortskarten für die Basis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "Schwimmbad",
+      "r": "",
+      "bild": "bilder/sachunterricht/schwimmen.svg"
+     },
+     {
+      "v": "Bücherei",
+      "r": "",
+      "bild": "bilder/deutsch/kinderbuch.svg"
+     },
+     {
+      "v": "Garten",
+      "r": "",
+      "bild": "bilder/schulgarten/apfelbaum.svg"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Kniff-Satz und Zusatzsätze",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Tom stellt seinen Ranzen ab und gähnt.",
+      "r": ""
+     },
+     {
+      "v": "Gleich fängt die erste Stunde an.",
+      "r": ""
+     },
+     {
+      "v": "In der Küche duftet das Mittagessen.",
+      "r": ""
+     },
+     {
+      "v": "morgens",
+      "r": ""
+     },
+     {
+      "v": "nachmittags",
+      "r": ""
+     },
+     {
+      "v": "Man kann es nicht wissen.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Reserve: Wie sicher ist das?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Mia kommt mit nassen Haaren und im Bademantel in die Küche.",
+      "r": ""
+     },
+     {
+      "v": "Mias Haare sind nass.",
+      "r": ""
+     },
+     {
+      "v": "Mia hat gerade gebadet oder geduscht.",
+      "r": ""
+     },
+     {
+      "v": "Mia war heute im Schwimmbad.",
+      "r": ""
+     },
+     {
+      "v": "Mia hat großen Hunger.",
+      "r": ""
+     },
+     {
+      "v": "Steht da",
+      "r": ""
+     },
+     {
+      "v": "Gut geschlossen",
+      "r": ""
+     },
+     {
+      "v": "Nur geraten",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Steht da, geschlossen oder geraten?",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Gibt jedem Paar den Kartensatz: „Lest den Satz über Mia. Legt jede der vier Aussagen unter ein Schild.“\nFragt danach: „Was müsste im Text stehen, damit das Schwimmbad gut geschlossen wäre?“",
+   "kinder": "Ordnen und begründen: „Nasse Haare stehen da.“ „Bademantel, also Bad oder Dusche.“ „Vom Schwimmbad steht nichts, vom Hunger auch nicht.“\nErfinden einen passenden Zusatz, zum Beispiel: „Ihre Badetasche riecht nach Chlor.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "name": "Reserve: Wie sicher ist das?",
+     "ref": "k4"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Rätsel schnell geraten sind. Die Kinder unterscheiden nun drei Grade von Sicherheit. Das Stundenziel ist auch ohne die Reserve erreicht.",
+   "kommentarAp": "Das Legen der Karten erlaubt Umentscheiden ohne Durchstreichen."
+  },
+  "dida": {
+   "exemplar": "Der Satz mit Mütze und Händen steht für jede Stelle, an der ein Text etwas voraussetzt, ohne es zu sagen. Wer dort das Verräterwort und das eigene Wissen auseinanderhält, hat ein Werkzeug für Geschichten, Sachtexte und Aufgaben in allen Fächern.",
+   "gegenwart": "Drittklässler lesen Witze, Comics und kurze Geschichten, in denen die Pointe gerade im Ungesagten steckt. Sie antworten oft sofort richtig, können aber nicht sagen, woher sie es wissen. Die Stunde holt dieses stille Schließen ans Licht.",
+   "zukunft": "Spätere Texte setzen immer mehr voraus: Figurenmotive in Erzählungen, Ursachen in Sachtexten. Dafür brauchen die Kinder die Frage nach dem Beleg und die Einsicht, dass manches offen bleibt. Beides wird in Klasse 4 beim Belegen mit Textstellen weitergeführt.",
+   "struktur": "Ein Schluss entsteht aus zwei Teilen: Wörtern im Text und Wissen der lesenden Person. Fehlt eines, gelingt er nicht. Passen zu den Wörtern zwei Wissensbilder, bleibt er unsicher, und erst ein weiterer Satz entscheidet.",
+   "zugang": "Die Suche nach dem Wort „kalt“, das nicht da ist, macht das Phänomen fragwürdig. Alle Sätze stammen aus dem Alltag, sodass das nötige Wissen vorhanden ist. Das eigene Rätsel dreht die Blickrichtung um: Vom Leser zum Verfasser.",
+   "reduktion": "Ausgewählt sind nur Schlüsse auf Ort, Wetter, Anlass und Tageszeit. Brückenschlüsse über Pronomen und Voraussagen zum weiteren Verlauf bleiben weg. Das Bild „Text plus Wissen gleich Schluss“ vereinfacht das Zusammenspiel, ist aber richtig, weil beide Seiten nötig sind.",
+   "methodik": "Vom Erleben über die Form zur Anwendung: Erst die drei Kästen, dann das Blatt. Der Kniff-Satz steht nach dem sicheren Üben, weil er sonst verunsichert. Das Rätsel am Ende statt eines weiteren Ankreuzblatts, weil es das Belegen und das Versteckspiel verbindet.",
+   "diff": "Alle lesen die gleichen Sätze, nennen Verräterwörter und schreiben ein Rätsel. Basis hat drei Ortskarten und unterstreicht, Erweitert schreibt selbst und baut zwei Lösungen ein. Die Lehrkraft gibt die Ortskarten an Paare, die beim ersten Satz raten, ohne ein Wort nennen zu können.",
+   "schwierig": "Kinder nennen ihr Wissen als Textstelle („da steht, dass es kalt ist“): die Stelle zeigen lassen. Kinder raten frei dazu („Es ist Nacht“): fragen, welches Wort das verrät. Im Rätsel steht der Ort doch: das Wort mit dem Partnerkind durch eine Handlung ersetzen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Tafelsatz mit dem Finger auf den Wörtern das Geschriebene vom Erschlossenen unterscheiden.",
+   "Die Schülerinnen und Schüler können zu kurzen Texten mit Nennung der stützenden Wörter einen Schluss ziehen, indem sie Wörter aus dem Text mit eigenem Wissen verbinden.",
+   "Die Schülerinnen und Schüler können an einem Satz mit zwei möglichen Lösungen nachvollziehbar begründen, warum der Text für eine sichere Antwort nicht reicht.",
+   "Die Schülerinnen und Schüler können für ein Partnerkind in zwei bis drei Sätzen ohne das Lösungswort ein Ungesagt-Rätsel schreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Lese-Detektive: Was steht nicht im Text?",
+   "s": {
+    "titel": "Was steht nicht im Text?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Lese-Detektive",
+     "text": "Nicht alles steht im Text.\nVerbinde die **Hinweise** im Text mit dem, was du schon weißt.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Was steht im Text?",
+       "Kreuze an.",
+       "Diese Wörter verraten es:"
+      ],
+      [
+       "Lena zieht die Gummistiefel an und nimmt den Schirm mit.",
+       "☐[x] Es regnet.\n☐ Es ist heiß.",
+       "Gummistiefel, Schirm"
+      ],
+      [
+       "Paul pustet sieben Kerzen aus. Alle singen für ihn.",
+       "☐[x] Geburtstag\n☐ Einschulung",
+       "[Kerzen, singen]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 16,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "72, 44, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Was steht nicht da? Kreuze an und schreibe die Verräter-Wörter auf.",
+     "niveau": 1
+    },
+    {
+     "zellen": [
+      [
+       "Was steht im Text?",
+       "Wo ist das Kind?",
+       "Diese Wörter verraten es:"
+      ],
+      [
+       "Jonas zieht die Schuhe aus. Er springt ins Becken und taucht bis zum Boden.",
+       "[im Schwimmbad]",
+       "[Becken, taucht]"
+      ],
+      [
+       "Ida flüstert. Um sie stehen hohe Regale. Sie gibt zwei Bücher zurück.",
+       "[in der Bücherei]",
+       "[flüstert, Regale, Bücher zurück]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 16,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "72, 44, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Wo ist das Kind? Es steht nicht da. Finde es heraus.",
+     "niveau": 2
+    },
+    {
+     "anw": "Schreibe selbst ein Rätsel mit zwei oder drei Sätzen. Der Ort darf nicht vorkommen. Dein Partner rät und nennt die Wörter, die es verraten.",
+     "loesung": "Zum Beispiel: Mia holt ein Brot aus dem Regal. Sie legt es aufs Band und bezahlt. (im Supermarkt)",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:deutsch/lesestrategien#k3"
+  }
+ ]
+}

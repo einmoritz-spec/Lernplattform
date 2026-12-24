@@ -1,0 +1,534 @@
+{
+ "thema": "sachunterricht/koerper-sinne",
+ "titel": "Sonne, die man nicht spürt: So schützt du Augen, Haut und Ohren",
+ "kurz": "Die Kinder beobachten die Pupille, suchen auf dem Schulhof Schattenplätze, hängen eine Schutzampel auf und planen Schutz.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Grenzen der Sinne erfahren und daraus Schutz für Augen, Haut und Ohren ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-1",
+    "t": "die Leistungsfähigkeit der menschlichen Sinne anhand von Versuchen erfahren und deren Bedeutung erfassen."
+   }
+  },
+  "kinderziel": "Ich weiß, wie ich Augen, Haut und Ohren schütze, auch wenn ich die Gefahr nicht spüre.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Auge des Partnerkindes",
+     "mass": "genau",
+     "inhalt": "die Veränderung der Pupille bei Helligkeit und Dunkel",
+     "op": "beobachten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen mit Daumen und Finger, wie groß der schwarze Punkt ist",
+     "erw": "und in einem Satz sagen, wann die Pupille kleiner wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Schulhof",
+     "mass": "begründet",
+     "inhalt": "Orte nach Sonne und Schatten",
+     "op": "einteilen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Ampelfarben und einer Gruppe",
+     "erw": "und vorhersagen, wohin der Schatten wandert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "passend",
+     "inhalt": "Schutz für Augen, Ohren und Haut",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Verbindeteil und Bildern der Schutzdinge",
+     "erw": "und für eine Situation ohne die üblichen Mittel eine Lösung finden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch über Toms Satz",
+     "mass": "mit einem Grund",
+     "inhalt": "Toms Behauptung",
+     "op": "widerlegen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch ein Ja oder Nein mit Zeigen auf das Auge",
+     "erw": "mit der Erklärung, dass wir für UV-Strahlen kein Sinnesorgan haben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Kann man Sonne sehen, die schadet?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt ein Bild der Sonne und eine Sonnencreme in die Mitte.\nFragt: „Könnt ihr UV-Strahlen sehen oder spüren?“ Lässt mit dem Daumen abstimmen und zählt an die Tafel.\nSagt: „Heute prüfen wir, was unsere Augen merken und was nicht.“\nNennt das Ziel und die Regel: Nie in die Sonne schauen.",
+    "kinder": "Stimmen ab: „Ich spüre die Wärme.“ „Man sieht nichts.“\nWiederholen die Regel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sonnencreme, Bild einer Sonne an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sicher an die Augen"
+     }
+    ],
+    "kommentar": "Die Abstimmung legt die Vorstellung offen, dass man Gefahren immer spürt, und gibt der Stunde ein Ziel."
+   },
+   {
+    "phase": "Die Pupille verrät etwas",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt die Paare ans Fenster, das Partnerkind schaut zum hellen Himmel, nicht zur Sonne.\nMacht vor: erst schauen, dann 10 Sekunden die Augen mit der hohlen Hand abdecken, nicht drücken, dann öffnen.\nFragt: „Was passiert mit dem schwarzen Punkt?“ Zeigt mit den Fingern groß und klein.\nSagt: „Er heißt Pupille. Sie wird bei Helligkeit kleiner.“\nFügt an: „Für UV-Strahlen haben wir aber kein Sinnesorgan.“",
+    "kinder": "Schauen abwechselnd: „Erst war der Punkt groß, dann klein.“\nZeigen mit den Fingern die Größe.\nSagen: „Bei hellem Licht wird er klein.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Fensterfront"
+     }
+    ],
+    "kommentar": "Die Kinder sehen selbst, dass das Auge auf Helligkeit reagiert. Gerade dann überrascht, dass es vor UV nicht warnt.",
+    "auftrag": [
+     "7 Minuten",
+     "Schaut auf die Pupille des Partnerkindes, vor und nach dem Abdecken.",
+     "Zu zweit, abwechselnd",
+     "Vormachen, Zeigen mit den Fingern",
+     "Fertig, wenn jedes Kind einmal geschaut hat.",
+     "Ein Satz im Kreis",
+     "Pupille hell und dunkel"
+    ]
+   },
+   {
+    "phase": "Schatten suchen und Ampel setzen",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Präsentation"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Geht mit der Klasse auf den Hof und zeigt die sechs Gruppenbereiche.\nSagt: „Malt den Rand eines Schattens mit Kreide und legt die passende Ampelkarte dazu. Ein Stein hält sie fest.“\nStellt je Gruppe die Frage: „Wie viele von euch passen in den Schatten?“\nRuft nach 8 Minuten alle zu einem grünen und einem roten Platz und lässt zwei Gruppen erklären.",
+    "kinder": "Suchen in ihrem Bereich, umranden den Schatten.\nLegen rote, gelbe oder grüne Karten.\nErklären: „Hier ist grün, weil der Baum Schatten macht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schutzampel"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Stück Kreide, 18 Steine"
+     }
+    ],
+    "kommentar": "Schatten lässt sich draußen mit Kreide festhalten und zeigen. Die Ampel zwingt, sich für eine Stufe zu entscheiden und sie zu begründen.",
+    "auftrag": [
+     "13 Minuten",
+     "Findet Plätze für Grün, Gelb und Rot und markiert einen Schatten.",
+     "In Vierergruppen, jede Gruppe ein Bereich",
+     "Kreide, Ampelkarten, Lehrkraft",
+     "Fertig, wenn alle drei Karten liegen.",
+     "Zwei Gruppen erklären ihren Platz",
+     "Schatten auf dem Pausenhof"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt mit dem Fuß in die Sonne und in den Schatten und legt Rot und Grün."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet den Schattenrand genau und sagt voraus, in welche Richtung er sich bis zur großen Pause verschiebt."
+     }
+    ]
+   },
+   {
+    "phase": "Ab ins Freibad: Schutz planen",
+    "min": 12,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zieht zuerst gemeinsam die Stoffpuppe für das Freibad an: Brille mit UV-Schutz, Hut mit Nackenschutz, luftige lange Kleidung; Creme nur zeigen.\nTeilt das Blatt aus und erklärt die Reihenfolge: erst Aufgabe 1, dann Toms Frage ganz unten, dann Mia.\nFragt beim Kopfhörer-Beispiel: „Wie laut ist gut? Nicht volle Lautstärke.“\nHilft lesen, wer stockt.",
+    "kinder": "Legen oder ziehen der Puppe die Sachen an.\nVerbinden, antworten Tom und planen für Mia.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "So schütze ich Augen, Ohren und Haut"
+     },
+     {
+      "typ": "frei",
+      "name": "Stoffpuppe, Sonnenbrille, Hut mit Nackenschutz, lange luftige Bluse, leere Creme-Tube"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Die Puppe macht die Schutzdinge greifbar, bevor die Kinder für neue Lagen planen. Ohren kommen mit, weil Lärm ebenfalls ein Schaden ist, den man oft erst spät merkt.",
+    "auftrag": [
+     "12 Minuten",
+     "Verbinde, antworte Tom und hilf dann Mia.",
+     "Zu zweit sprechen, dann allein schreiben",
+     "Schutzdinge auf dem Tisch, Kasten UV-Strahlen",
+     "Fertig, wenn Aufgabe 1 und 3 bearbeitet sind.",
+     "Partnervergleich und Lösungskarte",
+     "Blatt „Schütze deine Sinne“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Verbindet die Paare, sagt Tom die Antwort mündlich und nennt für Mia je einen Schutz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt die Tabelle selbst und widerlegt Tom mit einem ganzen Satz."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Merkt man alles?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Stimmt noch einmal ab: „Kann man UV-Strahlen sehen oder spüren?“\nFragt: „Was merkt unser Auge? Was nicht?“\nLiest Toms Satz und lässt zwei Kinder antworten.\nFragt: „Wo auf dem Hof spielst du morgen?“ und erinnert an die Schutzampel.\nDaumenprobe: „Ich schütze mich auch, wenn ich nichts spüre.“",
+    "kinder": "Stimmen neu ab.\nSagen: „Die Pupille merkt Helligkeit, UV merken wir nicht.“\nAntworten Tom: „Du spürst es nicht, es schadet trotzdem.“\nNennen ihren Platz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Zahlen vom Anfang"
+     }
+    ],
+    "kommentar": "Die zweite Abstimmung zeigt die veränderte Vorstellung. Die Frage nach dem morgigen Platz bringt die Regel in den Alltag."
+   }
+  ],
+  "material": "6 Stück Straßenkreide, 18 kleine Steine\nStoffpuppe, Kinder-Sonnenbrille mit UV-Schutz, Hut mit Nackenschutz, luftige lange Bluse, leere Creme-Tube, Bild einer Sonne\nArbeitsblatt für 24 Kinder",
+  "notizen": "Plan B\n– Keine Sonne: Schattenplätze mit Lampe und Figuren auf dem Tisch nachstellen, Ampeln am Modell des Hofes legen.\n– Hof nicht möglich: Fensterplätze im Klassenraum als sonnig und schattig einteilen.\nErwartetes Ergebnis\n– Grün unter Baum oder Dach, Gelb am Rand, Rot in der offenen Fläche. Pupille: im Hellen klein, nach dem Abdecken kurz groß.\nSicherheit\n– Nie in die Sonne schauen. Hut tragen, Trinken mitnehmen, nur kurz in der Sonne bleiben.\n– Kein Kind wird mit Creme eingecremt.\n– Hofregeln und Aufsicht: alle bleiben in Sichtweite.",
+  "sachanalyse": "Was die Sinne merken und was nicht\n– Die Pupille verengt sich bei Helligkeit und erweitert sich bei Dunkelheit [[gvauge]]\n– Für manche Einflüsse wie UV-Licht haben wir keine Sinnesorgane [[bzgm22 9]]\n– Sichtbar ist nur ein schmaler Bereich von etwa 390 bis 770 Nanometern, ultraviolettes und infrarotes Licht gehören nicht dazu [[boeschl18 124]]\nSchutz vor der Sonne\n– Kinder möglichst an schattigen Plätzen spielen lassen [[bzgsonne]]\n– Luftige, möglichst langärmelige Kleidung und Hut, Kappe oder Tuch mit Schirm und Nackenschutz schützen [[bzgsonne]]\n– Vor allem im Gebirge und an der See sind Sonnenbrillen mit gutem UV-Filter wichtig [[bzgsonne]]\n– In der starken Mittagssonne von 11 bis 15 Uhr besser nicht draußen spielen [[bzgsonne]]\n– Auch bei bedecktem Himmel kommt bis zu 80 Prozent der UV-Strahlung bis auf die Haut durch [[bzgsonne]]\nOhren und Augen\n– Lärm kann Menschen krank machen, schon im Kindesalter [[ubaohr]]\n– Musik über Kopfhörer soll man nicht in voller Lautstärke hören [[ubaohr]]\n– Das Risiko für Kurzsichtigkeit lässt sich wahrscheinlich senken, wenn Kinder genügend Zeit draußen verbringen [[gikurz]]",
+  "lernvoraussetzungen": "Die Kinder kennen ihre Sinnesorgane, gehen mit Regeln auf den Schulhof und können kurze Sätze lesen und schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Sinnesorgane Auge, Ohr, Haut benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "sich an Regeln auf dem Hof halten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit genau beobachten",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn ich nichts spüre, passiert meiner Haut nichts."
+    },
+    {
+     "t": "Im Schatten oder bei Wolken braucht man keinen Schutz."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeigen und Zeigefinger statt Schreiben für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Vorhersage zum Schattenweg für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Pupille, Schatten, Sonnenschutz an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Hof vorab auf Schatten prüfen, Eltern um Hut und Sonnencreme bitten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Sonnigen Tag zwischen April und September wählen, Stunde möglichst am Vormittag vor 11 Uhr legen",
+    "tage": 7
+   },
+   {
+    "t": "Eltern bitten: Sonnenhut mitgeben und morgens eincremen",
+    "tage": 2
+   },
+   {
+    "t": "Hof abgehen, sechs Gruppenbereiche mit Schatten und Sonne festlegen",
+    "tage": 1
+   },
+   {
+    "t": "Ampelkarten drucken und schneiden, Puppe und Schutzdinge bereitlegen, Blatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Wetterbericht prüfen und bei großer Hitze den Hofgang kürzen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schutzampel (je Gruppe drei Karten)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "ROT\nPralle Sonne. Nicht lange bleiben.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='18' y='3' width='28' height='58' rx='8'/><circle cx='32' cy='14' r='8' fill='#d62828'/><circle cx='32' cy='32' r='8'/><circle cx='32' cy='50' r='8'/></svg>"
+     },
+     {
+      "v": "GELB\nEtwas Schatten. Hut aufsetzen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='18' y='3' width='28' height='58' rx='8'/><circle cx='32' cy='14' r='8'/><circle cx='32' cy='32' r='8' fill='#f4c20d'/><circle cx='32' cy='50' r='8'/></svg>"
+     },
+     {
+      "v": "GRÜN\nSchatten. Guter Platz zum Spielen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='18' y='3' width='28' height='58' rx='8'/><circle cx='32' cy='14' r='8'/><circle cx='32' cy='32' r='8'/><circle cx='32' cy='50' r='8' fill='#2b9348'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Sicher an die Augen",
+    "art": "text",
+    "text": "Niemals in die Sonne schauen, auch nicht mit Sonnenbrille.\nIn die Augen des Partners nur schauen, ohne zu berühren.\nKeine Lampe in die Augen halten."
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen zum Blatt",
+    "art": "text",
+    "text": "Verbinden: Augen in heller Sonne: Sonnenbrille. Ohren bei lauter Musik: leiser stellen. Haut in der Mittagshitze: Schatten.\nMia: Augen: Kappe mit Schirm. Ohren: weg von der Box. Haut: Sonnencreme, lange luftige Kleidung.\nTom: Die Strahlen schaden trotzdem. Du kannst sie nur nicht spüren."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ohren-Test mit der Lautstärke",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Spielt leise Musik ab, sagt: „Schließt die Augen. Hebt die Hand, wenn ihr meine Stimme nicht mehr versteht.“ Macht die Musik etwas lauter, nie sehr laut.\nFragt: „Was tut ihr, damit die Ohren geschützt bleiben?“",
+   "kinder": "Hören, heben die Hand, sagen: „Leiser stellen“, „weggehen“, „Ohren zuhalten“.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Abspielgerät in mäßiger Lautstärke"
+    }
+   ],
+   "kommentar": "Die Kinder merken, dass Lärm das Zuhören stört, und nennen eigene Schutzwege. Lohnt sich, wenn das Blatt früh fertig ist."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder sind in Pause, Sportstunde und Ferien draußen und hören oft Musik. Sonnenbrille, Hut und Creme kennen sie, halten sie aber eher für Sache der Eltern.",
+   "zukunft": "Spätere Themen zu Gesundheit, Licht und Sinnen knüpfen an: Nicht alles, was auf den Körper wirkt, lässt sich wahrnehmen. Vorsorge beruht auf Wissen, nicht nur auf Gefühl.",
+   "struktur": "Sinne melden viel, aber nicht alles. Wo kein Sinn warnt, braucht es Wissen und Verhalten: Schatten, Kleidung, Brille. Lärm dagegen hört man, schützen muss man sich trotzdem.",
+   "exemplar": "UV-Strahlung steht für alle Gefahren, die man nicht rechtzeitig bemerkt. An ihr lässt sich lernen, sich vorsorglich zu schützen, statt auf ein Warnsignal des Körpers zu warten. Das gilt auch für dauernden Lärm.",
+   "zugang": "Die Pupille zeigt, dass der Körper reagiert, und die Schattensuche macht Schutz zum Ort, den man selbst finden kann. Beides ist sichtbar.",
+   "bildung": "Bildungsinhalt ist die Einsicht, dass unsere Sinne Grenzen haben und dass wir für uns selbst Verantwortung übernehmen können, indem wir vorsorgen. Die Kinder erleben, dass sie sich aktiv schützen können.",
+   "reduktion": "UV-Strahlung heißt „Strahlen, die wir nicht sehen und nicht spüren“. Wellenlängen, Hauttypen und Lichtschutzfaktor bleiben weg. Für Lärm genügt die Regel „nicht volle Lautstärke“. Die Ampel vereinfacht Schutzstufen auf drei.",
+   "lernaufgabe": "„Findet Schutzplätze auf dem Hof und entscheidet, was Augen, Haut und Ohren brauchen, auch wenn ihr die Gefahr nicht spürt.“ Die Aufgabe führt vom Schauen zum Handeln.",
+   "methodik": "Die Pupillen kommen vor dem Hof, weil die Kinder so erfahren, was ihr Auge merkt. Draußen ordnen sie den Ort nach Schutz. Erst danach planen sie für andere Lagen auf dem Blatt. Die Ampel bleibt als Spur auf dem Hof.",
+   "diff": "Alle beobachten, suchen Schatten und planen. Basis zeigt statt zu schreiben und legt Rot und Grün. Erweitert sagt die Schattenbewegung voraus und widerlegt Tom mit einem ganzen Satz. Entschieden wird am Tisch nach Schreibsicherheit.",
+   "schwierig": "„Ich spüre die Sonne, also auch die UV-Strahlen“: Wärme und UV trennen, Wärme kommt von der Sonne, UV spürt man nicht. Pupille bei dunklen Augen schwer zu sehen: näher an die Fensterseite oder mit dem Partner tauschen. Kinder rennen auf dem Hof: vorher Bereiche zeigen und das Rufzeichen vereinbaren.",
+   "momente": "Beim Pupillenblick: Beschreibt das Kind eine Veränderung? Auf dem Hof: Begründet es die Ampelfarbe mit dem Schatten? Bei Tom: Trennt es Spüren und Schaden?"
+  },
+  "ziele": [
+   "Der Schüler kann am Auge des Partnerkindes genau die Veränderung der Pupille bei Helligkeit und Dunkel beobachten.",
+   "Der Schüler kann auf dem Schulhof begründet Orte nach Sonne und Schatten einteilen.",
+   "Der Schüler kann auf dem Arbeitsblatt passend Schutz für Augen, Ohren und Haut zuordnen.",
+   "Der Schüler kann im Gespräch über Toms Satz mit einem Grund Toms Behauptung widerlegen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "So schütze ich Augen, Ohren und Haut",
+   "s": {
+    "titel": "Schütze deine Sinne",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Verbinde: Was schützt dich?",
+     "text": "Augen in heller Sonne = Sonnenbrille tragen\nOhren bei lauter Musik = leiser stellen\nHaut in der Mittagshitze = in den Schatten gehen",
+     "reihe": [
+      2,
+      0,
+      1
+     ],
+     "typ": "zuordnen",
+     "niveau": 1
+    },
+    {
+     "anw": "Mia feiert draußen. Die Sonne brennt, die Musik ist laut. Sie hat keine Sonnenbrille. Sie findet keinen Schatten und kann die Musik nicht leiser stellen. Wie schützt sie sich trotzdem?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Das macht Mia:"
+      ],
+      [
+       "Augen",
+       "[Kappe mit Schirm]"
+      ],
+      [
+       "Ohren",
+       "[weg von der Box]"
+      ],
+      [
+       "Haut",
+       "[Sonnencreme, lange Kleidung]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 15,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "35, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "titel": "UV-Strahlen",
+     "text": "Die Sonne sendet UV-Strahlen. Sie können Haut und Augen schaden. Wir haben keinen Sinn für sie.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Tom sagt: „Ich spüre keine UV-Strahlen. Also brauche ich keinen Schutz.“ Was antwortest du ihm?",
+     "loesung": "Die Strahlen schaden trotzdem. Du kannst sie nur nicht spüren.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:sachunterricht/koerper-sinne#k2"
+  }
+ ]
+}

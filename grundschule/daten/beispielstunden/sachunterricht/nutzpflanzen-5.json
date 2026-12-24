@@ -1,0 +1,647 @@
+{
+ "thema": "sachunterricht/nutzpflanzen",
+ "titel": "Ein wilder Kohl, viele Kinder: Wir züchten mit Würfeln",
+ "kurz": "Die Kinder züchten im Würfelspiel aus Wildkohl eine eigene Sorte, vergleichen mit einer Zufallsreihe und fragen, was man selbst wieder aussäen kann.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An der Kohlfamilie und im Zuchtspiel erfahren, wie Menschen durch Auswahl über viele Generationen aus einer Wildpflanze neue Nutzpflanzen geschaffen haben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "den Lebenszyklus ausgewählter Tiere und Pflanzen beobachten und dokumentieren"
+   }
+  },
+  "kinderziel": "Heute züchte ich im Spiel eine neue Kohlsorte und erkläre, wie das geht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an echtem Kohl und der Zeichnung des Klippenkohls",
+     "mass": "richtig",
+     "inhalt": "den veränderten Pflanzenteil",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen am Gemüse und mit dem Wortspeicher",
+     "erw": "mit allen drei Sorten im Vergleich zur Wildpflanze"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Würfel und Zuchtprotokoll",
+     "mass": "nach den Regeln über vier Generationen",
+     "inhalt": "eine Sorte",
+     "op": "züchten"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Würfelplan und einem Kind als Regelwächter",
+     "erw": "mit einer Vorhersage, welche Zahl nach vier Generationen herauskommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Vergleich mit der Zufallsreihe",
+     "mass": "mit „weil“",
+     "inhalt": "wie durch Auswahl eine neue Sorte entsteht",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Bei unserer Sorte ist …“",
+     "erw": "mit der Frage, was bei nur einer Sorte verloren geht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ist das wirklich Verwandtschaft?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt zuerst nur die Zeichnung des Klippenkohls: „Diese Pflanze wächst an Felsküsten.“\nLegt dann Kohlrabi, Brokkoli und Weißkohl daneben: „Aus ihr sollen alle drei geworden sein. Wie kann das gehen?“\nLässt an jedem Gemüse zeigen, was dick oder groß ist.\nSchreibt Vermutungen an die Tafel.",
+    "kinder": "Zeigen: Stängel, Blütenstand, Blätter.\nVermuten: „Jemand hat sie anders gegossen.“ „Die sind gekreuzt.“ „Die Menschen haben ausgesucht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Kohlfamilie"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Kohlrabi, 1 Brokkoli, 1 Weißkohl"
+     }
+    ],
+    "kommentar": "Das Staunen über die Verwandtschaft stellt die Frage nach dem Wie. Die Vermutungen werden später geprüft."
+   },
+   {
+    "phase": "So züchten wir: eine Generation gemeinsam",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erzählt: „Bauern vor etwa 10 000 Jahren haben wahrscheinlich die Samen der Pflanzen gesät, die ihnen am besten gefielen.“\nMacht Generation 1 an der Tafel vor: aus 2, 1, 2, 1 die zwei Zweien einkreisen, vier Mal würfeln, neue Zahlen aufschreiben.\nFragt: „Welche zwei kommen weiter?“",
+    "kinder": "Würfeln mit, rechnen, wählen die zwei größten Zahlen aus und begründen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zuchtprotokoll"
+     },
+     {
+      "typ": "frei",
+      "name": "1 großer Würfel"
+     }
+    ],
+    "kommentar": "Die Regel wird einmal vollständig gezeigt, damit die Gruppen nicht an ihr hängen bleiben."
+   },
+   {
+    "phase": "Zuchtbetrieb in der Gruppe",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe Protokoll und Würfel und lässt das Zuchtziel wählen.\nRollen: Würfeln, Schreiben, Auswählen, Regelwache.\nGeht herum: „Warum habt ihr diese zwei gewählt?“ „Was passiert, wenn ihr eine schwächere nehmt?“\nBittet schnelle Gruppen, die Zahl nach Generation 4 vorherzusagen, bevor sie würfeln.",
+    "kinder": "Kreuzen das Ziel an, würfeln je Generation vier Mal, kreisen die zwei Besten ein, zeichnen ihre Sorte.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zuchtprotokoll"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Würfel"
+     }
+    ],
+    "kommentar": "Die Kinder entscheiden selbst und erleben: Die Würfel sind Zufall, die Auswahl nicht.",
+    "auftrag": [
+     "14 Minuten",
+     "Züchtet über vier Generationen und zeichnet eure Sorte.",
+     "Vierergruppe mit Rollen",
+     "Würfelplan im Kasten",
+     "Fertig, wenn Generation 4 ausgefüllt und die Sorte gezeichnet ist.",
+     "Regelwache prüft jede Zahl.",
+     "Zuchtprotokoll, Aufgaben 1 bis 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Würfelt und liest die Zahl vor, wählt mit Hilfe der Regelwache die zwei Besten und zeigt am Gemüse, was die Zahl bedeutet."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt die Zahl nach Generation 4 voraus, überwacht die Regel und vergleicht mit dem Ergebnis."
+     }
+    ]
+   },
+   {
+    "phase": "Ohne Auswahl: die Zufallsreihe",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schreibt die besten Zahlen aller Gruppen an.\nStartet eine Vergleichsreihe: Zwei Kinder ziehen blind je einen Zufallszettel als Eltern, vier Kinder würfeln. Die vier Zahlen kommen auf neue Zettel, wieder werden blind zwei gezogen. Vier Runden.\nFragt: „Was ist anders? Kann auch Zufall einmal hoch kommen?“\nSchreibt das Ergebnis daneben.",
+    "kinder": "Ziehen, würfeln, vergleichen.\nStellen fest: „Ohne Auswählen bleibt es meist kleiner.“ Manchmal steigt die Zahl trotzdem, das ist Glück.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zufallszettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 großer Würfel"
+     }
+    ],
+    "kommentar": "Erst der Vergleich zeigt, dass die Auswahl wirkt. Dass Zufall gelegentlich hoch kommt, wird offen besprochen."
+   },
+   {
+    "phase": "Saatgut: selber ernten oder kaufen?",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jedem Paar die beiden Saatgutkarten: „Welches Saatgut kann man selbst wieder ernten?“\nSagt: „Viele alte Sorten werden kaum noch angebaut. Vereine heben sie auf.“\nFragt: „Warum kann das wichtig sein?“",
+    "kinder": "Lesen, vergleichen und antworten: „Samenfestes.“ „Falls eine Sorte krank wird.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Saatgutkarten"
+     }
+    ],
+    "kommentar": "Die Frage nach der Vielfalt knüpft an die eigene Zucht an: Wer nur die Besten nimmt, lässt anderes weg.",
+    "auftrag": [
+     "4 Minuten",
+     "Lest beide Karten und entscheidet: Was kann man selbst wieder säen?",
+     "Zu zweit",
+     "Karten",
+     "Fertig, wenn ihr euch einig seid.",
+     "Antwort im Plenum",
+     "Saatgutkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Karte zur samenfesten Sorte und zeigt, was man damit tun kann."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt, warum F1-Samen nicht wieder dieselben Pflanzen ergeben."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Weil ich ausgewählt habe",
+    "min": 5,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt wieder die Kohlfamilie: „Warum ist der Kohlrabi so dick? Sagt es mit weil.“\nLässt drei Sätze sagen und hält die Vermutungen vom Anfang daneben.\nSchließt: „Heute züchten auch Betriebe, mit viel mehr Wissen.“",
+    "kinder": "Schreiben ihren Satz fertig und lesen ihn vor: „weil Menschen immer die dicksten Pflanzen weitergesät haben.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Kohlfamilie"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zuchtprotokoll"
+     }
+    ],
+    "kommentar": "Der Satz verbindet Spiel und echte Pflanze."
+   }
+  ],
+  "material": "Je Gruppe (6): 1 Würfel, je Kind 1 Zuchtprotokoll\nLehrkraft: 1 Kohlrabi, 1 Brokkoli, 1 Weißkohl, Kohlfamilien-Karten, 1 großer Würfel, 8 Zufallszettel, 2 Saatgutkarten je Paar, Tafelbild",
+  "notizen": "Plan B\n– Kein Gemüse: Bilder der Kohlfamilie nutzen.\n– Zeit knapp: nur drei Generationen.\nErwartete Ergebnisse\n– Mit Auswahl liegt die beste Zahl nach vier Generationen meist bei 4 bis 6, höher geht es nicht.\n– Die Zufallsreihe liegt meist bei 2 bis 4. Etwa in jedem fünften Fall erreicht sie das Ergebnis einer Zuchtgruppe.\nOrganisation\n– Gemüse nur anschauen, nicht kosten. Würfel im Becher rollen.\n– Das Spiel vereinfacht: In Wirklichkeit erben Pflanzen von beiden Eltern viele Merkmale zugleich.",
+  "sachanalyse": "Vom Wildkohl zur Sorte\n– Der Klippenkohl gilt als Urform aller Kohlsorten; Kohlrabi, Brokkoli und Rosenkohl wurden aus dieser Wildpflanze gezüchtet [[lkb 51]]\n– Wahrscheinlich wählten schon die ersten sesshaften Bauern gezielt Pflanzen mit erwünschten Eigenschaften aus [[lkb 51]]\n– Sie säten deren Samen wieder aus und ließen erneut nur die passenden Pflanzen blühen; durch mehrfache Auslese entstand eine neue Sorte [[lkb 51]]\n– Die ersten Bauern wurden vor etwa 10 000 Jahren sesshaft [[lkb 183]]\nSaatgut\n– Pflanzen einer samenfesten Sorte haben bei Fortpflanzung untereinander wieder die Sorteneigenschaften [[lkb 51]]\n– F1-Saatgut muss immer wieder neu vom Züchter gekauft werden [[lkb 50]]\n– Aus Früchten von F1-Sorten lässt sich kein brauchbares Saatgut selbst gewinnen [[lkb 52]]\n– Saatgut vieler alter Sorten darf ohne Zulassung nicht mehr gehandelt werden, sie verschwinden weitgehend aus dem Anbau [[lkb 52]]\n– Vereine und Initiativen tragen zur Erhaltung der Sortenvielfalt bei [[lkb 52]]\nWelcher Teil wird genutzt\n– Beim Brokkoli essen wir die Blütenstände, beim Kohlrabi die verdickte Sprossachse [[laf 62]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Pflanzenteile Stängel, Blatt und Blüte und wissen, dass aus Samen neue Pflanzen wachsen. Sie können mit Zahlen bis 6 plus und minus 1 rechnen und in Gruppen mit Rollen arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Pflanzenteile an echtem Gemüse benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Regeln im Spiel einhalten und Ergebnisse notieren",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Erklärung mit „weil“ formulieren",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kohlrabi, Brokkoli und Weißkohl sind ganz verschiedene Pflanzen."
+    },
+    {
+     "t": "Neue Sorten entstehen, weil man die Pflanzen anders gießt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Würfelplan im Kasten und Regelwache",
+     "art": "diff"
+    },
+    {
+     "t": "Vorhersage und Sternaufgabe für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "Generation, Eltern, Auslese am Beispiel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfelbecher gegen Herunterfallen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Kohlrabi mit Blättern, Brokkoli und Weißkohl besorgen",
+    "tage": 1
+   },
+   {
+    "t": "Protokolle drucken, Karten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Zufallszettel in einen Becher legen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Die Kohlfamilie",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Klippenkohl (Zeichnung)",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 220' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 205 L50 178 L95 190 L140 172 L190 188 L232 176 L232 215 L10 215 Z' fill='#d8d8d8'/><path d='M118 182 Q112 140 122 108 Q128 80 118 52' stroke-width='5'/><path d='M122 108 Q150 90 160 62 M119 76 Q96 62 90 40' stroke-width='3'/><g transform='translate(116 172) rotate(-165)'><path d='M0 0 C14 -22 34 -26 42 -18 C54 -22 62 -8 70 0 C60 6 56 20 44 16 C34 26 14 20 0 0 Z' fill='#b9d4b0'/><path d='M0 0 L52 -2' stroke-width='2'/></g><g transform='translate(118 168) rotate(-15)'><path d='M0 0 C14 -22 34 -26 42 -18 C54 -22 62 -8 70 0 C60 6 56 20 44 16 C34 26 14 20 0 0 Z' fill='#b9d4b0'/><path d='M0 0 L52 -2' stroke-width='2'/></g><g transform='translate(116 142) rotate(-150)'><path d='M0 0 C14 -22 34 -26 42 -18 C54 -22 62 -8 70 0 C60 6 56 20 44 16 C34 26 14 20 0 0 Z' fill='#b9d4b0'/><path d='M0 0 L52 -2' stroke-width='2'/></g><g transform='translate(121 132) rotate(-30)'><path d='M0 0 C14 -22 34 -26 42 -18 C54 -22 62 -8 70 0 C60 6 56 20 44 16 C34 26 14 20 0 0 Z' fill='#b9d4b0'/><path d='M0 0 L52 -2' stroke-width='2'/></g><g transform='translate(120 104) rotate(-140)'><path d='M0 0 C14 -22 34 -26 42 -18 C54 -22 62 -8 70 0 C60 6 56 20 44 16 C34 26 14 20 0 0 Z' fill='#b9d4b0'/><path d='M0 0 L52 -2' stroke-width='2'/></g><g fill='#f5d33a' stroke-width='1.5'><ellipse cx='118' cy='37' rx='4' ry='8'/><ellipse cx='118' cy='51' rx='4' ry='8'/><ellipse cx='111' cy='44' rx='8' ry='4'/><ellipse cx='125' cy='44' rx='8' ry='4'/></g><g fill='#f5d33a' stroke-width='1.5'><ellipse cx='162' cy='45' rx='4' ry='8'/><ellipse cx='162' cy='59' rx='4' ry='8'/><ellipse cx='155' cy='52' rx='8' ry='4'/><ellipse cx='169' cy='52' rx='8' ry='4'/></g><g fill='#f5d33a' stroke-width='1.5'><ellipse cx='88' cy='25' rx='4' ry='8'/><ellipse cx='88' cy='39' rx='4' ry='8'/><ellipse cx='81' cy='32' rx='8' ry='4'/><ellipse cx='95' cy='32' rx='8' ry='4'/></g><g fill='#f5d33a' stroke-width='1.5'><ellipse cx='140' cy='29' rx='4' ry='8'/><ellipse cx='140' cy='43' rx='4' ry='8'/><ellipse cx='133' cy='36' rx='8' ry='4'/><ellipse cx='147' cy='36' rx='8' ry='4'/></g></svg>"
+     },
+     {
+      "v": "Kohlrabi",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/kohlrabi.webp"
+     },
+     {
+      "v": "Brokkoli",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/brokkoli.webp"
+     },
+     {
+      "v": "Weißkohl",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/weisskohl.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zufallszettel für die Vergleichsreihe",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Saatgutkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Samenfeste Sorte: Man sät die eigenen Samen aus. Die neuen Pflanzen haben wieder die Eigenschaften der Sorte.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F1-Saatgut: Ein Züchter kreuzt zwei Elternsorten. Die Kinder sind oft sehr kräftig. Aus ihren Samen wird aber etwas anderes als erwartet. Deshalb kauft man das Saatgut jedes Jahr neu.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Vom Wildkohl zur Sorte\n\nKlippenkohl (Wildpflanze)\n     Menschen wählen die besten Pflanzen aus\n     und säen ihre Samen. Wieder und wieder.\nKohlrabi: dicker Stängel\nBrokkoli: große Blütenstände\nWeißkohl: viele Blätter\n\nDas heißt Züchtung."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein neues Zuchtziel",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Eure Sorte soll jetzt auch bei Trockenheit wachsen. Welche Pflanzen sät ihr weiter? Müsst ihr auf euer erstes Ziel verzichten?“",
+   "kinder": "Überlegen: Man braucht Pflanzen mit beiden Eigenschaften. Vielleicht gibt es keine, dann muss man länger suchen oder kreuzen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Tafelbild"
+    }
+   ],
+   "kommentar": "Zwei Ziele zugleich zeigen, warum Vielfalt nützt."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder essen Kohlrabi und Brokkoli, ohne sie als Verwandte zu kennen. Viele glauben, Gemüse habe es schon immer so gegeben, wie es im Laden liegt.",
+   "zukunft": "Wer versteht, dass Menschen Pflanzen verändern, kann später über Züchtung, Gentechnik und Vielfalt mitreden. Dass Auswahl über Generationen wirkt, bahnt das Verständnis von Vererbung an.",
+   "struktur": "Nachkommen ähneln ihren Eltern, sind aber nicht gleich. Wählt man immer die passenden aus und sät nur sie weiter, verschiebt sich ein Merkmal über viele Generationen.",
+   "exemplar": "Die Kohlfamilie zeigt an sichtbaren Teilen, was für Getreide, Obst und Tiere ebenso gilt: Aus Wildformen wurden durch Auswahl Nutzformen.",
+   "zugang": "Echtes Gemüse und eine unscheinbare Wildpflanze stellen ein Rätsel. Das Würfelspiel lässt die Kinder selbst entscheiden und die Wirkung an Zahlen ablesen.",
+   "bildung": "Die Kinder erfahren, dass unsere Nahrung von Entscheidungen vieler Generationen abhängt und dass Vielfalt bewahrt werden muss. Sie sehen sich als Teil dieser Kette.",
+   "reduktion": "Vererbung wird auf ein Merkmal mit Zahlenwert und eine Zufallsänderung um eins verkürzt. Zwei Eltern je Generation, Dominanz, Kreuzungsschritte und Gentechnik fehlen. Die Vermutung zu den ersten Bauern ist im Unterricht als wahrscheinlich zu nennen.",
+   "lernaufgabe": "„Züchtet über vier Generationen eure eigene Kohlsorte und erklärt danach, warum sie sich verändert hat.“ Die Aufgabe verlangt Regeln einhalten, auswählen, vergleichen und begründen.",
+   "methodik": "Erst eine Generation gemeinsam, dann in der Gruppe. Die Zufallsreihe folgt erst nach der eigenen Zucht, damit die Kinder eine Erwartung haben, gegen die sie vergleichen.",
+   "diff": "Alle züchten und erklären. Basis: Würfelplan, Regelwache, Zeigen am Gemüse, Satzanfang. Erweitert: Vorhersage, Sternaufgabe, Erklärung zu F1. Entschieden wird bei Generation 1: Wer die Regel nicht anwendet, bekommt ein Kind als Regelwache zur Seite.",
+   "schwierig": "Kinder wählen nicht die Besten: fragen, welches Ziel sie haben. Sie glauben, die Pflanze strenge sich an: „Die Zahl ändert der Würfel. Ausgewählt hast du.“ Die Zufallsreihe steigt hoch: als Glück benennen und auf die Gruppenergebnisse zeigen.",
+   "momente": "Beim Auswählen: Begründet das Kind die Wahl mit dem Ziel? Beim Vergleich: Sagt es, was anders war? Im Schlusssatz: Kommen Auswahl und Wiederaussäen vor?"
+  },
+  "ziele": [
+   "Der Schüler kann an echtem Kohl und der Zeichnung des Klippenkohls richtig den veränderten Pflanzenteil benennen.",
+   "Der Schüler kann mit Würfel und Zuchtprotokoll nach den Regeln über vier Generationen eine Sorte züchten.",
+   "Der Schüler kann nach dem Vergleich mit der Zufallsreihe mit „weil“ wie durch Auswahl eine neue Sorte entsteht erklären."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zuchtprotokoll",
+   "s": {
+    "titel": "Unser Zuchtstammbaum",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Zuchtziel: ☐ Stängel ☐ Blüten ☐ Blätter",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Große Zahl heißt starkes Merkmal. Kreist in jeder Reihe die 2 besten Pflanzen ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Generation",
+       "Pflanze 1",
+       "Pflanze 2",
+       "Pflanze 3",
+       "Pflanze 4"
+      ],
+      [
+       "0 (Start)",
+       "2",
+       "1",
+       "2",
+       "1"
+      ],
+      [
+       "1 (Kinder)",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 5,
+     "kopf": true,
+     "zh": 7,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "38, 34, 34, 34, 34",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Würfeln",
+     "stil": "tipp",
+     "align": "links",
+     "text": "Pflanze 1, 2 starten mit der Zahl des 1. Kreises, 3, 4 mit der des 2.\nWürfel: 1, 2 minus 1. 3, 4 gleich. 5, 6 plus 1. Nie unter 1."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichnet eure Sorte nach Generation 4.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 70' width='700' height='70' font-family='sans-serif'%3E%3Crect x='4' y='4' width='692' height='62' fill='white' stroke='black' stroke-width='3'/%3E%3C/svg%3E",
+     "ratio": 0.1,
+     "breite": 70,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe: „Bei unserer Sorte ist … stärker geworden, weil …“",
+     "loesung": "Zum Beispiel: Bei unserer Sorte ist der Stängel dicker geworden, weil wir immer die Samen der dicksten Pflanzen ausgesät haben.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stern-Aufgabe: Alle Bauern bauen nur noch eine einzige Sorte an. Was könnte verloren gehen?",
+     "loesung": "Zum Beispiel: Die anderen Eigenschaften. Wenn eine Krankheit kommt, fehlen vielleicht Pflanzen, die sie überstehen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4"
+    }
+   ]
+  }
+ ]
+}

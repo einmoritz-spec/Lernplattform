@@ -1,0 +1,580 @@
+{
+ "thema": "deutsch/gedichte",
+ "titel": "Die Biene wiehert: Wir knacken den Trick der Lügengedichte",
+ "kurz": "Die Kinder tauschen in einem Lügengedicht Tiere zurück, finden die Regel und bauen zu zweit eine eigene Lüge.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "deutsch/literarisches-lernen"
+ ],
+ "plan": {
+  "grobziel": "Den Bau eines Lügengedichts durch Vertauschen untersuchen und nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "Sätze umstellen und sprachliche Wirkungen entdecken"
+   }
+  },
+  "grobziel2": "Mit einem Gedicht handelnd und produktiv arbeiten",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-mediennutzen",
+    "t": "mit Texten unterschiedlicher Textsorten handlungs- und produktionsorientiert arbeiten"
+   }
+  },
+  "kinderziel": "Heute knacke ich den Trick im Lügengedicht und baue selbst eine Lüge.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören des Gedichts",
+     "mass": "richtig",
+     "inhalt": "die gelogenen Sätze",
+     "op": "herausfinden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "durch Rufen und Zeigen auf ein Tierbild",
+     "erw": "mit einem Satz, was in Wahrheit stimmt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "durch Zurücktauschen der Tierkarten",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Trick des Lügengedichts",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Vormachen mit zwei Karten und das Wort „tauschen“",
+     "erw": "mit dem Satz „Zwei haben ihre Plätze getauscht“ und dem Grund, warum dann alles gelogen ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Tier- und Satzkarten",
+     "mass": "nach dem gefundenen Trick",
+     "inhalt": "einen eigenen Lügenvers aus zwei Zeilen",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "aus vier Karten durch Legen und Vorsprechen",
+     "erw": "mit einer eigenen Lüge ohne Karten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vortragen im Stehen",
+     "mass": "laut und deutlich",
+     "inhalt": "den eigenen Lügenvers",
+     "op": "sprechen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "zu zweit im Wechsel, mit den Karten in der Hand",
+     "erw": "auswendig und mit einer passenden Stimme"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase: Gelogen!",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Hört gut zu. Wenn ihr eine Lüge hört, ruft ‚Gelogen!‘.“\nLiest das Gedicht langsam: „Die Biene wiehert vor dem Haus, / das Pferd saugt sich den Nektar raus. / Der Hund legt Eier in das Nest, / die Henne wedelt froh und fest.“\nLiest ein zweites Mal und hält nach jeder Zeile an: „Was stimmt da nicht?“\nSagt: „Das Gedicht lügt nach einer Regel. Heute knackt ihr den Trick und baut eigene Lügen.“",
+    "kinder": "Hören und rufen „Gelogen!“.\nSagen zum Beispiel: „Bienen wiehern nicht!“ „Hunde legen keine Eier!“\nVermuten, was nicht stimmt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Gedicht zum Vorlesen"
+     }
+    ],
+    "kommentar": "Das Rufen macht aus dem Zuhören eine Suche. Die Kinder merken sofort, dass sie über die Welt Bescheid wissen und deshalb die Lüge hören.",
+    "kommentarAp": "Rufen ist erlaubt und gewollt. So kommen auch Kinder zum Zug, die sich sonst nicht melden."
+   },
+   {
+    "phase": "Verstehensphase: Den Trick knacken",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Legt die acht Streifen in vier Zeilen in die Mitte, Tierstreifen und Satzstreifen nebeneinander.\nFragt: „Macht daraus die Wahrheit. Was müsst ihr bewegen?“ Lässt Paare kurz flüstern.\nLässt ein Kind zwei Tierstreifen tauschen, dann ein zweites die anderen zwei. Liest die wahre Fassung vor.\nFragt: „Was ist also der Trick? Sagt es eurem Nachbarkind.“ Schreibt an die Tafel: „Zwei Tiere tauschen. Dann wird gelogen.“",
+    "kinder": "Sehen die Streifen, flüstern.\nTauschen „Die Biene“ mit „Das Pferd“ und „Der Hund“ mit „Die Henne“.\nRufen „Jetzt stimmt es!“\nSagen: „Die haben die Plätze getauscht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gedichtstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Gedicht zum Vorlesen"
+     }
+    ],
+    "kommentar": "Zurücktauschen zeigt, dass der Unsinn gebaut ist: Nur die Tiere wandern, die Sätze bleiben. Damit haben die Kinder die Regel selbst in der Hand.",
+    "kommentarAp": "Alle dürfen erst leise überlegen. Wer die Streifen bewegt, erklärt nichts, die Klasse prüft durch Vorlesen."
+   },
+   {
+    "phase": "Erarbeitung: Unsere Lüge",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar einen Umschlag mit zwei Tierkarten und zwei Satzkarten, die sich reimen.\nSagt: „Legt zuerst die wahre Fassung. Prüft mit eurem Nachbarpaar. Dann tauscht die Tiere und lest eure Lüge laut.“\nBittet: „Schreibt die Lüge auf den Streifen.“ Geht herum und fragt: „Welche zwei habt ihr getauscht? Ist alles gelogen?“",
+    "kinder": "Lesen die Karten, ordnen Tier und Satz: „Die Katze fängt die Maus. / Die Schnecke trägt ihr Haus.“\nTauschen und lachen: „Die Schnecke fängt die Maus, die Katze trägt ihr Haus.“\nSchreiben die zwei Zeilen auf den Streifen und üben zu zweit das Lesen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tierkarten und Satzkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Papierstreifen, Bleistift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Erst die wahre Fassung legen, dann tauschen: So bleibt der Trick bewusst und wird nicht zum Zufall. Die Reimpaare sorgen dafür, dass die Lüge wie ein Gedicht klingt.",
+    "kommentarAp": "Jedes Kind legt ein Tier und liest eine Zeile. Das Lachen über die eigene Lüge gehört dazu.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt die Wahrheit, tauscht die Tiere, schreibt eure Lüge.",
+     "Zu zweit",
+     "Karten, Tafelsatz, Prüfen mit dem Nachbarpaar",
+     "Fertig, wenn die Lüge auf dem Streifen steht und ihr sie zweimal gelesen habt.",
+     "Das Nachbarpaar sagt, was wahr ist.",
+     "Umschlag mit Karten und Streifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Karten und sprecht die Lüge. Schreibt nur die zwei Tiernamen auf den Streifen und zeigt beim Vortrag die Karten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zuerst die Lüge ab. Erfindet dann mit zwei eigenen Tieren eine neue Lüge und prüft, ob alle Sätze gelogen sind."
+     }
+    ]
+   },
+   {
+    "phase": "Anschlussphase: Das Lügenkonzert",
+    "min": 7,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Lernspiel"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Stellt die Klasse im Halbkreis auf. Sagt: „Ein Paar nach dem anderen spricht seine zwei Zeilen. Alle anderen rufen leise ‚Gelogen!‘ und ein Kind nennt die Wahrheit.“\nTippt den Paaren auf die Schulter, damit es zügig weitergeht.\nLobt genau: „Ihr habt laut und deutlich gesprochen.“",
+    "kinder": "Jedes Kind spricht eine Zeile, die anderen hören zu.\nRufen „Gelogen!“ und sagen: „Die Katze fängt die Maus!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die beschriebenen Streifen"
+     }
+    ],
+    "kommentar": "Die Lüge wird erst im Hören zum Spiel. Wer die Wahrheit nennt, wendet den Trick rückwärts an.",
+    "kommentarAp": "Zu zweit sprechen nimmt die Angst. Wer nicht möchte, hält die Karten hoch und der Partner liest.",
+    "auftrag": [
+     "7 Minuten",
+     "Sprecht eure Lüge. Die anderen nennen die Wahrheit.",
+     "Paare nacheinander vor der Klasse",
+     "Streifen in der Hand",
+     "Fertig, wenn alle zwölf Paare gesprochen haben.",
+     "Ein Kind nennt nach jeder Lüge die Wahrheit.",
+     "Eigene Lüge"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt die Karten und spricht die Zeile mit dem Partner gemeinsam."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spricht die eigene, erfundene Lüge auswendig."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Lügen mit Regel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Was habt ihr gemacht, damit aus Wahrheit Unsinn wurde?“\nFragt: „Geht das auch, wenn man die Wahrheit nicht kennt?“ Nimmt als Beispiel zwei Tiere, die die Kinder nicht kennen.\nFragt: „Was hat euch beim Lügen Spaß gemacht?“\nSagt: „Lügengedichte kennen noch viele andere Tricks. Vielleicht findet ihr beim Lesen welche.“\nDaumenprobe: „Ich kann erklären, wie ein Lügengedicht gebaut ist.“",
+    "kinder": "Sagen: „Wir haben die Tiere getauscht.“\nÜberlegen: „Man muss wissen, was wirklich passiert, sonst merkt keiner die Lüge.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelsatz „Zwei Tiere tauschen. Dann wird gelogen.“"
+     }
+    ],
+    "kommentar": "Die Frage nach dem Wissen um die Wahrheit führt an den Kern: Eine Lüge funktioniert nur, wenn man weiß, wie es richtig ist.",
+    "kommentarAp": "Der Daumen geht vor dem Bauch, niemand schaut auf andere. So bleibt die Einschätzung ehrlich."
+   }
+  ],
+  "material": "Je Paar: 1 Umschlag mit 2 Tierkarten und 2 passenden Satzkarten, 1 Papierstreifen, Bleistift\nFreie Fläche in der Mitte für die Gedichtstreifen",
+  "notizen": "Plan B\n– Zeit knapp: beim Lügenkonzert nur sechs Paare, die anderen nach der Pause.\n– Ein Kind fehlt: eine Dreiergruppe liest die zwei Zeilen zu dritt.\nErwartete Ergebnisse\n– Der Trick: zwei Tiere tauschen die Plätze, die Sätze bleiben stehen.\n– Eigene Lügen können reimlos sein, solange beide Sätze gelogen sind.\nOrganisation\n– Umschläge nach Reimpaaren vorbereiten: je drei Paare bekommen dasselbe Reimpaar.\n– Klopfzeichen für Stille beim Konzert vereinbaren.",
+  "sachanalyse": "Sprachspiele\n– In Sprachspielen wird Sprache abweichend vom normalen Gebrauch verwendet, aber nicht regellos [[reger00 80–81]]\n– Wer die Spielregel durchschaut, kann zum Mitspieler werden [[reger00 80–81]]\n– Kinder wachsen noch in die Sprachnormen hinein und sind darum für Verstöße gegen sie sehr aufgeschlossen [[reger00 80–81]]\n– Verkehrte-Welt- und Lügengedichte stellen die Wirklichkeit auf den Kopf, durch Verstöße gegen Logik und Naturgesetze oder durch Lügen [[reger00 102]]\n– Lügen- und Nonsensgedichte können die Fantasie der Kinder für eigene Gestaltungen wecken [[reger00 106]]\n– Texte mit einer Spielregel lassen sich leicht nachahmen oder abwandeln [[reger00 112]]\nGedichte hören und erleben\n– Kinder lachen über Nonsens-Gedichte [[ajum21 4]]\n– Das Hören ist wichtig, weil das Spiel mit Sprache und Melodie Zugänge zu sprachlichen Besonderheiten öffnet [[ajum21 4]]\n– Reime spielen für die phonologische Bewusstheit eine wichtige Rolle [[ajum21 4]]\n– Schon Grundschulkinder sind offen für ungewohnte Ausdrucksweisen, etwa in Nonsenstexten [[spin06ll 12]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sätze und kennen bekannte Tiere und was diese tun. Reimwörter hören sie. Fachbegriffe sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "wissen, was bekannte Tiere tun",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit Karten abwechselnd legen und lesen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche halten ein Lügengedicht einfach für falsch und wollen es berichtigen."
+    },
+    {
+     "t": "Manche meinen, Unsinn habe keine Regel und man könne beliebig würfeln."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Weniger Schreiben und Karten zum Zeigen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Lüge mit neuen Tieren für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Tiernamen und Tätigkeiten mit Gesten zeigen, besonders für Kinder, die Deutsch neu lernen",
+     "art": "sprache"
+    },
+    {
+     "t": "Umschläge vorher packen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Gedichtstreifen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Tier- und Satzkarten drucken (dreimal), nach Reimpaaren in 12 Umschläge stecken",
+    "tage": 1
+   },
+   {
+    "t": "24 Papierstreifen zuschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Das Gedicht einmal laut mit Betonung üben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gedichtstreifen für den Sitzkreis",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Die Biene",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wiehert vor dem Haus,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Pferd",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "saugt sich den Nektar raus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Hund",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "legt Eier in das Nest,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Henne",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wedelt froh und fest.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tier- und Satzkarten für die Paare",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Die Katze",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "fängt die Maus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Schnecke",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "trägt ihr Haus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Kuh",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "frisst den Klee.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Fisch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "taucht im See.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Eichhorn",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "klettert auf den Baum.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Hund",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "bellt im Traum.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Eule",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "fliegt leise durch die Nacht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Elefant",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "trompetet, dass es kracht.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Wahr ist: Katze fängt die Maus, Schnecke trägt ihr Haus. Kuh frisst den Klee, Fisch taucht im See.\nEichhorn klettert auf den Baum, Hund bellt im Traum. Eule fliegt leise durch die Nacht, Elefant trompetet, dass es kracht.\n\nIm Gedicht wahr: Das Pferd wiehert vor dem Haus, die Biene saugt sich den Nektar raus. Die Henne legt Eier in das Nest, der Hund wedelt froh und fest."
+   },
+   {
+    "id": "k4",
+    "name": "Gedicht zum Vorlesen",
+    "art": "text",
+    "text": "Die Biene wiehert vor dem Haus,\ndas Pferd saugt sich den Nektar raus.\nDer Hund legt Eier in das Nest,\ndie Henne wedelt froh und fest."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wahr oder gelogen?",
+   "min": 4,
+   "soz": [
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Bewegungspause"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Spricht Sätze vor: „Der Fisch fährt Rad.“ „Die Kuh gibt Milch.“ „Der Frosch legt Schokolade.“ Bei wahr stehen die Kinder auf, bei Lüge bleiben sie sitzen. Lässt zu jeder Lüge ein Kind sagen, wer das tun kann.",
+   "kinder": "Stehen auf oder bleiben sitzen und erklären: „Die Lüge ist, dass Fische Rad fahren. Menschen fahren Rad.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Sätze aus dem Kopf"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Konzert früh endet. Die Kinder entscheiden sehr schnell und begründen mit ihrem Weltwissen. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Das Gedicht mit den getauschten Tieren steht für die Lügen- und Verkehrte-Welt-Gedichte überhaupt. An ihm lässt sich zeigen, dass Unsinn eine Bauregel haben kann. Wer diese Regel findet, geht auch an andere Sprachspiele mit der Frage heran, was hier vertauscht oder verdreht wird.",
+   "gegenwart": "Kinder der zweiten Klasse lieben Quatschsätze und rufen begeistert „Stimmt nicht!“, wenn Erwachsene absichtlich Unsinn sagen. Dabei benutzen sie ihr Wissen über Tiere, ohne darüber nachzudenken. Die Stunde nimmt diese Lust ernst und macht sie zum Lernanlass.",
+   "zukunft": "Das Untersuchen einer Spielregel in einem Text bereitet späteres Untersuchen von Gedichten und Geschichten vor: Was wiederholt sich, was wird verdreht? Auch das eigene Dichten nach einem Muster wird hier erstmals gelungen.",
+   "struktur": "Jede Zeile hat ein Tier und eine Tätigkeit. In der Wahrheit passen beide zusammen. Die Lüge entsteht, wenn zwei Zeilen ihre Tiere tauschen. Der Reim am Zeilenende bleibt beim Tausch erhalten, weil er an der Tätigkeit hängt.",
+   "zugang": "Der laute Ruf „Gelogen!“ macht den Unsinn zu einem Ereignis, das alle mitbekommen. Die Streifen auf dem Boden lassen den Trick mit den Händen ausführen. So entsteht die Regel aus dem Tun, nicht aus einer Erklärung.",
+   "reduktion": "Gezeigt wird nur ein Trick, der Tausch von zwei Tieren in zwei Zeilen. Andere Spielarten wie Wortvertauschungen, Buchstabenspiele oder der Widerspruch zu Naturgesetzen bleiben weg. Dass Lügengedichte viele Tricks kennen, sagt die Lehrkraft nur in einem Satz.",
+   "methodik": "Erst hören und rufen, dann gemeinsam zurücktauschen, dann selbst tauschen, dann vortragen. Die Regel wird im Sitzkreis gefunden, damit alle dieselben Streifen sehen. In Paaren liegen vier Karten, mehr wäre unübersichtlich. Gedichtet wird mit vorgegebenen Reimpaaren, weil freies Reimen in dieser Klasse den Trick verdecken würde.",
+   "diff": "Alle hören, finden den Trick und bauen eine Lüge. Basis legt Karten, spricht die Zeilen und schreibt nur die Tiernamen. Erweitert erfindet eine eigene Lüge mit zwei neuen Tieren und spricht sie auswendig. Entschieden wird beim Legen: Wer nach drei Minuten die wahre Fassung nicht hat, bekommt Hilfe beim Lesen der Satzkarten.",
+   "schwierig": "Kinder tauschen Sätze statt Tiere und bekommen dieselbe Wahrheit in anderer Reihenfolge: Tierkarten in der Hand tauschen lassen, Satzkarten liegen lassen. Manche finden eine Lüge nicht lustig, sondern falsch und wollen sie verbessern: als Spiel benennen und fragen, was daran lustig klingt. Beim Konzert reden alle durcheinander: Klopfzeichen vereinbaren."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören des Gedichts richtig die gelogenen Sätze herausfinden.",
+   "Die Schülerinnen und Schüler können durch Zurücktauschen der Tierkarten mit eigenen Worten den Trick des Lügengedichts erklären.",
+   "Die Schülerinnen und Schüler können mit Tier- und Satzkarten nach dem gefundenen Trick einen eigenen Lügenvers aus zwei Zeilen bauen.",
+   "Die Schülerinnen und Schüler können beim Vortragen im Stehen laut und deutlich den eigenen Lügenvers sprechen."
+  ]
+ },
+ "blaetter": []
+}

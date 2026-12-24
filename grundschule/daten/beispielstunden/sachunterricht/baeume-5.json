@@ -1,0 +1,601 @@
+{
+ "thema": "sachunterricht/baeume",
+ "titel": "Durstige Blätter: Warum wirft der Baum im Herbst alles ab?",
+ "kurz": "Die Kinder vergleichen Tüten an Zweigen, lassen eine Papierwurzel am Eis trinken, legen den Laubfall in fünf Bildern und zeichnen ihren Schulbaum im Jahr.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Jahreslauf eines Laubbaums beobachten, erklären, warum er die Blätter abwirft, und in Bildern dokumentieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "den Lebenszyklus ausgewählter Tiere und Pflanzen beobachten und dokumentieren"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum der Baum im Herbst seine Blätter abwirft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den zwei Tüten",
+     "mass": "genau",
+     "inhalt": "die Tropfen an Laub- und Nadelzweig",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Tüte mit mehr Tropfen",
+     "erw": "mit einer Begründung, was das über die Blätter sagt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Lupe am Zweig",
+     "mass": "ohne etwas abzureißen",
+     "inhalt": "eine Knospe",
+     "op": "finden"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Hinweis der Lehrkraft, wo zu suchen ist",
+     "erw": "zusätzlich mit dem Vergleich von Blatt und Nadel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Versuch mit Wasser und Eis",
+     "mass": "mit einem Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein Baum aus gefrorenem Boden kaum Wasser bekommt und darum die Blätter abwirft"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen auf den Streifen",
+     "erw": "und zusätzlich mit Gedanken zu Nadel und Lärche"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit fünf Bildkarten",
+     "mass": "in sinnvoller Reihenfolge",
+     "inhalt": "die Schritte vor dem Laubfall",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Wort je Bild",
+     "erw": "mit Begründung der Reihenfolge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Leporello",
+     "mass": "erkennbar",
+     "inhalt": "den Schulbaum in vier Jahreszeiten",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit abgeschriebenen Jahreszeitwörtern",
+     "erw": "mit Satz zum Winterbild"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ist der Baum krank?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Versammelt die Klasse im Halbkreis am Schulbaum und legt ein grünes, ein gelbes und ein braunes Blatt auf ein Tuch.\nWartet, dann: „Bald ist dieser Baum ganz kahl. Ist er dann krank oder tot?“ Sammelt Vermutungen.\nZeigt die beiden Tüten am Laubzweig und am Nadelzweig: „Gestern habe ich sie zugebunden. In welcher Tüte ist mehr drin?“\nLässt jedes Kind mit einem Klebepunkt auf ein Bild (Laubzweig oder Nadelzweig) tippen.",
+    "kinder": "Betrachten die drei Blätter und den Baum.\nVermuten: „Ihm ist kalt“, „Er schläft“, „Er ist tot“, „Er braucht Wasser“.\nKleben ihren Punkt und sagen, warum.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Blätter auf einem Tuch, 2 Tüten an den Zweigen, Klebepunkte, 2 Bilder Laubzweig und Nadelzweig"
+     }
+    ],
+    "kommentar": "Der echte Baum macht die Frage dringlich. Mit dem Klebepunkt legt sich jedes Kind vor dem Öffnen fest."
+   },
+   {
+    "phase": "Draußen forschen",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar eine Lupe: „Sucht unter dem Baum ein gelbes Blatt und sucht am Zweig eine Knospe. Abreißen nicht.“\nZeigt, wo die Zweige niedrig genug sind.\nÖffnet nach 10 Minuten beide Tüten vor allen und lässt die Kinder hineinschauen.\nFragt: „Wo sind mehr Tropfen? Woher kommt das Wasser?“\nGeht mit allen zurück ins Zimmer.",
+    "kinder": "Heben ein Blatt auf und suchen mit der Lupe die Knospe neben dem Blattstiel.\nZeigen sie dem Partner: „Da ist schon die Knospe fürs nächste Jahr.“\nSchauen in die Tüten und vergleichen die Tropfen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Lupen"
+     },
+     {
+      "typ": "frei",
+      "name": "die zwei Tüten an den Zweigen"
+     }
+    ],
+    "kommentar": "Knospe und Tropfen sind die beiden Befunde, aus denen die Erklärung später gebaut wird. Beides sehen die Kinder selbst.",
+    "auftrag": [
+     "10 Minuten",
+     "Sucht ein gelbes Blatt und eine Knospe.",
+     "Zu zweit",
+     "Lupe und Partner",
+     "Fertig, wenn ihr die Knospe gezeigt habt.",
+     "Vergleich mit einem Nachbarpaar",
+     "Forschen am Schulbaum"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sucht die Knospe mit der Lupe und zeigt sie. Die Lehrkraft zeigt bei Bedarf eine erste."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht zusätzlich eine Nadel und ein Blatt: Wie fühlen sie sich an? Welche ist glatt und fest?"
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Bäume im Wind",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Sagt an: „Frühling: Knospen auf!“, „Sommer: Blätter rauschen“, „Herbst: Blätter fallen“, „Winter: ganz still“.",
+    "kinder": "Machen mit: Fäuste öffnen, Arme wiegen, Hände sinken, ruhig stehen.",
+    "medien": [],
+    "kommentar": "Bewegung nach dem Draußensein, die die vier Jahreszeiten des Baumes wiederholt."
+   },
+   {
+    "phase": "Wurzeln im Eis",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt jeder Gruppe einen Becher mit Wasser und einen Becher mit einem Eisblock hin und je einen Streifen Küchenpapier an einer Wäscheklammer.\nSagt: „Der Streifen ist die Wurzel. Vermutet: Wo kann sie trinken?“\nLässt beide Streifen gleichzeitig mit der Spitze eintauchen oder aufsetzen und nach 2 Minuten mit den Fingern messen, wie weit die Nässe gestiegen ist.\nFragt: „Was heißt das für die Wurzeln, wenn der Boden gefroren ist?“",
+    "kinder": "Halten die Streifen an den Klammern: einen ins Wasser, einen aufs Eis.\nMessen mit den Fingern und berichten: „Im Wasser ist sie hoch, auf dem Eis fast nur an der Spitze nass.“\nErklären: „Aus Eis kann die Wurzel kaum trinken.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Becher mit etwas Wasser, 1 Becher mit Eisblock, 2 Streifen Küchenpapier, 2 Wäscheklammern, 1 Handtuch"
+     }
+    ],
+    "kommentar": "Der gefrorene Boden wird greifbar. Zusammen mit den Tropfen in der Tüte ergibt sich der Widerspruch: Die Blätter geben Wasser ab, aber es kommt keines nach.",
+    "auftrag": [
+     "12 Minuten",
+     "Prüft, wo die Papierwurzel trinken kann.",
+     "In Vierergruppen: zwei halten, zwei messen",
+     "Die Lehrkraft hilft beim Eintauchen",
+     "Fertig, wenn ihr beide Streifen verglichen habt.",
+     "Zwei Gruppen berichten",
+     "Versuch Wurzel im Eis"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält den Streifen an der Klammer und zeigt mit den Fingern, wie hoch die Nässe steht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor dem Eintauchen eine Vermutung und erklärt danach, was das für gefrorenen Boden heißt."
+     }
+    ]
+   },
+   {
+    "phase": "Was passiert im Herbst?",
+    "min": 13,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar die fünf Bildkarten: „Der Baum will nicht vertrocknen. Was tut er vor dem Winter? Legt die Karten in eine Reihe.“\nGeht herum, lässt Paare jeden Satz vorlesen.\nFragt: „Warum holt er die Stoffe zurück, bevor das Blatt fällt?“\nSichert an der Tafel die Reihe und den Satz mit „Darum“.",
+    "kinder": "Lesen die Karten und ordnen sie.\nSagen: „Erst holt er die Stoffe, dann wird das Blatt gelb, dann macht er zu, dann fällt es.“\nAntworten: „Die Stoffe braucht er im Frühling wieder.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildfolge Laubfall"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfänge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Forscherkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Karten zerlegen den langsamen Vorgang in Schritte. So wird aus „Die Blätter fallen“ eine Handlung des Baumes mit einem Sinn.",
+    "auftrag": [
+     "8 Minuten",
+     "Legt die fünf Bilder in die richtige Reihenfolge.",
+     "Zu zweit",
+     "Bilder und kurze Sätze auf den Karten",
+     "Fertig, wenn ihr die Reihe einmal vorgelesen habt.",
+     "Vergleich mit der Reihe an der Tafel",
+     "Bildfolge Laubfall"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Karten, sagt zu jedem Bild ein Wort und ergänzt mündlich die Satzanfänge."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt die Karten, begründet die Reihenfolge und bearbeitet danach die Forscherkarten zu Nadel und Lärche."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Baumleporello",
+    "min": 25,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Faltet mit den Kindern ein Blatt quer zweimal, sodass vier schmale Felder entstehen.\nSchreibt die vier Jahreszeiten an die Tafel und zeigt: „Zeichnet euren Schulbaum in jedem Feld, so wie er dann aussieht.“\nGibt Hinweise aus dem Gang draußen: „Denkt an die Knospe, die ihr gesehen habt.“\nFordert beim Herumgehen: „Zeig mir im Winterbild, dass er lebt.“",
+    "kinder": "Falten und beschriften die Felder mit Frühling, Sommer, Herbst, Winter.\nZeichnen ihren Schulbaum viermal: Knospen und Blüten, grüne Blätter, bunte und fallende Blätter, kahle Zweige mit Knospen.\nZeigen das Leporello dem Nachbarkind, das Winterbild wird geprüft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Blatt A4, Buntstifte"
+     }
+    ],
+    "kommentar": "Das Leporello zeigt den Jahreslauf als Folge, in der sich Herbst und Winter an das Gesehene anschließen. Die Knospen im Winterbild halten fest, dass der Baum lebt.",
+    "auftrag": [
+     "20 Minuten",
+     "Zeichne deinen Schulbaum in den vier Jahreszeiten.",
+     "Jedes Kind für sich",
+     "Tafelwörter, gefundenes Blatt",
+     "Fertig, wenn vier Felder gezeichnet und beschriftet sind.",
+     "Das Nachbarkind sucht die Knospen im Winter",
+     "Leporello „Mein Baum durch das Jahr“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet in jedes Feld den Baum und schreibt die Jahreszeit ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt unter das Winterbild einen Satz mit „weil“, warum der kahle Baum lebt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Warum ist er kahl?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4,
+     5
+    ],
+    "lehrer": "Legt die Leporellos in die Mitte, zeigt auf ein Winterbild: „Ist dieser Baum tot?“\nFragt: „Warum wirft er im Herbst alles ab? Erzählt es mit den Wörtern Wasser, gefroren, Knospe.“\nKommt auf die Klebepunkte zurück: „War die Vermutung richtig?“\nBlitzlicht: „Was hat dich überrascht?“",
+    "kinder": "Antworten: „Nein, er hat Knospen.“\nErklären: „Die Blätter geben Wasser ab. Im Winter kann der Boden gefrieren. Darum wirft er sie ab.“\nVergleichen und berichten, was sie überrascht hat.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Leporellos der Kinder"
+     }
+    ],
+    "kommentar": "Die drei Wörter helfen beim Erklären in eigenen Sätzen. Der Rückblick auf die Vermutung zeigt, was sich im Kopf verändert hat."
+   }
+  ],
+  "material": "Am Baum: 2 durchsichtige Gefrierbeutel mit Schnur, 12 Lupen, 3 Blätter auf einem Tuch, 24 Klebepunkte, Bilder von Laub- und Nadelzweig\nJe Gruppe (6): 1 Becher mit Wasser, 1 Becher mit Eisblock, 2 Streifen Küchenpapier, 2 Wäscheklammern, 1 Handtuch\nJe Paar: 5 Bildkarten\nJe Kind: 1 Blatt A4 für das Leporello, Buntstifte; für die Reserve je Paar 1 Zweig mit Knospen und 1 toter Ast",
+  "notizen": "Plan B\n– Regen oder kein Laubbaum in Reichweite: Zweig im Wasserglas mit Tüte auf der Fensterbank, Knospen am mitgebrachten Zweig suchen.\n– Keine Tropfen: offen sagen, dass Sonne fehlte, und das Foto oder die Fensterbanktüte zeigen.\nErwartete Ergebnisse\n– In der Laubtüte mehr Tropfen als in der Nadeltüte.\n– Im Wasser steigt die Nässe mehrere Zentimeter, am Eis wird nur die Spitze etwas feucht.\nSicherheit\n– Nur Erwachsene binden Tüten an und ab, danach gleich mitnehmen.\n– Keine Eibe oder andere giftige Pflanzen verwenden, nichts in den Mund.\n– Vor dem Hinausgehen wetterfeste Kleidung prüfen.",
+  "sachanalyse": "Warum der Laubbaum seine Blätter abwirft\n– Viele Laubbäume der gemäßigten Breiten werfen für den Winter ihre Blätter ab [[wb 12]]\n– Über die Blätter verdunstet sehr viel Wasser [[wb 12]]\n– Ist im Winter der Boden gefroren, können die Wurzeln kein Wasser nachliefern und der Baum müsste vertrocknen [[wb 12]]\n– Ausgelöst durch Tageslänge und Temperatur werden vor dem Laubfall Nährelemente und organische Stoffe in Stamm und Wurzeln umgelagert [[wb 12]]\n– Durch den Abbau des Blattgrüns verlieren die Blätter ihre grüne Farbe und die Herbstfärbung beginnt [[wb 12]]\n– Ein Trenngewebe am Blattstiel unterbricht die Leitungsbahnen und dichtet den Baum ab, dann kann das Blatt abfallen [[wb 12]]\n– Fällt das Blattgrün weg, kommen andere Farbstoffe zur Geltung, darunter gelbe und orange [[nabuhf]]\nNadeln und Knospen\n– Nadeln haben einen dicken Wachsüberzug, eine feste Haut und versenkte Spaltöffnungen, Nadelbäume verlieren darüber nur sehr wenig Wasser [[wb 12]]\n– Als einziger heimischer Nadelbaum wirft die Lärche im Winter ihre Nadeln ab [[wf 39]]\n– Gegen Ende der Wachstumszeit legen Laub- und Nadelbäume Knospen an, darin stecken Triebe und Blätter oder Nadeln für das nächste Jahr [[wb 13]]\n– Im Frühjahr muss der Baum nur noch Wasser in die Knospen pumpen, damit sich die Triebe entfalten [[wb 13]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Wechsel der Jahreszeiten und haben buntes Laub gesehen. Kurze Sätze lesen sie selbst, das Zeichnen eines Baumes gelingt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die vier Jahreszeiten benennen",
+     "kb": "sach",
+     "tz": [
+      5
+     ]
+    },
+    {
+     "t": "zu zweit mit einer Lupe suchen und ein Gefundenes zeigen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen und in eine Reihenfolge bringen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein kahler Baum ist tot oder krank."
+    },
+    {
+     "t": "Die Blätter fallen, weil dem Baum kalt ist oder weil der Wind sie abreißt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzstreifen und ein Wort je Bild für Kinder, die noch langsam lesen",
+     "art": "diff"
+    },
+    {
+     "t": "Forscherkarten zu Nadel und Lärche für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Knospe, Stamm, Wurzel, gefroren am Gegenstand sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Versuche und Tüten am Vortag vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Termin im September oder Oktober wählen, wenn die Blätter erst beginnen, sich zu färben. Einen Laubbaum und einen Nadelbaum (keine Eibe) mit erreichbaren Zweigen aussuchen",
+    "tage": 14
+   },
+   {
+    "t": "Versuch Wurzel im Eis einmal selbst ausprobieren: Der Streifen muss im Wasser deutlich höher nass werden als am Eis",
+    "tage": 7
+   },
+   {
+    "t": "6 Becher mit etwa 3 cm Wasser einfrieren",
+    "tage": 1
+   },
+   {
+    "t": "Am Vormittag bei trockenem, sonnigem Wetter je eine Tüte über einen belaubten Zweig und einen Nadelzweig binden; die Laubmenge etwa gleich",
+    "tage": 1
+   },
+   {
+    "t": "Bildkarten, Satzstreifen und Forscherkarten drucken und schneiden",
+    "tage": 2
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildfolge Laubfall",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Die grünen Blätter geben viel Wasser ab.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8C14 18 10 34 20 46c4 5 8 7 12 7s8-2 12-7c10-12 6-28-12-38z' fill='%237cc576'/><path d='M32 16v46'/><path d='M50 12q-5 7 0 9t0-9zM58 26q-5 7 0 9t0-9zM6 18q-5 7 0 9t0-9z'/></svg>"
+     },
+     {
+      "v": "Der Baum holt gute Stoffe zurück in Stamm und Wurzeln.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8C14 18 10 34 20 46c4 5 8 7 12 7s8-2 12-7c10-12 6-28-12-38z' fill='%23b5d99c'/><path d='M32 16v46'/><path d='M54 24v34M54 58l-5-7M54 58l5-7'/></svg>"
+     },
+     {
+      "v": "Das Grün verschwindet. Gelb wird sichtbar.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8C14 18 10 34 20 46c4 5 8 7 12 7s8-2 12-7c10-12 6-28-12-38z' fill='%23f4d03f'/><path d='M32 16v46'/></svg>"
+     },
+     {
+      "v": "Am Stiel macht der Baum die Leitungen zu.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8C14 18 10 34 20 46c4 5 8 7 12 7s8-2 12-7c10-12 6-28-12-38z' fill='%23f4d03f'/><path d='M32 16v46'/><path d='M20 57h24' stroke='%23c0392b' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "Das Blatt fällt ab.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(8 2) rotate(30 24 24) scale(.7)'><path d='M32 8C14 18 10 34 20 46c4 5 8 7 12 7s8-2 12-7c10-12 6-28-12-38z' fill='%23e59a3c'/><path d='M32 16v46'/></g><path d='M8 14q8 6 2 14M14 36q8 6 2 14M4 60h56'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Im Winter ist der Boden manchmal …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dann können die Wurzeln …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Darum wirft der Baum …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Forscherkarten für Schnelle",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Fühlt eine Nadel und ein Blatt. Warum darf die Nadel im Winter bleiben?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Lärche ist ein Nadelbaum. Trotzdem wird sie kahl. Was vermutet ihr über ihre Nadeln?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Warum wirft der Baum die Blätter ab?\nBlätter: viel Wasser geht weg.\nWinter: Boden gefroren. Kein Wasser kommt nach.\nVorher: Stoffe zurück → Grün weg → Stiel zu → Blatt fällt\nDer Baum lebt: Die Knospen warten auf den Frühling."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Pauls kahler Zweig",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    5
+   ],
+   "lehrer": "Legt jedem Paar einen kahlen Zweig eines Laubbaums und einen trockenen, toten Ast hin und liest vor: „Paul sagt: Beide sind kahl, also sind beide tot.“\nFragt: „Wie prüft ihr das, ohne etwas abzubrechen?“\nLässt Paare ihre Prüfung nennen.",
+   "kinder": "Suchen mit der Lupe nach Knospen und vergleichen beide Stücke.\nAntworten: „Am lebenden Zweig sind Knospen. Der Ast hat keine.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Zweig mit Knospen und 1 toter Ast, Lupe"
+    }
+   ],
+   "kommentar": "Die Kinder wenden den Fund der Knospe auf einen neuen Fall an. Lohnt sich, wenn die Leporellos früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Am Laubfall zeigt sich, dass Lebewesen auf wiederkehrende Bedingungen eingestellt sind, bevor sie eintreten. Dieselbe Denkfigur trägt später Winterschlaf, Vogelzug und Frühblüher.",
+   "gegenwart": "Die Kinder laufen im Herbst durch Laub, sammeln bunte Blätter und sehen die Bäume kahl werden. Viele halten einen kahlen Baum für schlafend oder tot.",
+   "zukunft": "Später werden Fotosynthese, Wasserleitung im Stamm und Angepasstheit an Lebensräume erarbeitet. Die Erfahrung, dass Blätter Wasser abgeben, ist dafür ein Anker.",
+   "struktur": "Blätter geben Wasser ab, Wurzeln liefern es nach. Gefriert der Boden, bricht der Nachschub ab. Der Baum verliert die Blätter, nachdem er Wertvolles zurückgeholt hat, und trägt die nächsten schon als Knospen. Die Nadel verliert wenig und darf bleiben.",
+   "zugang": "Tüte, Knospe und Eisbecher liefern Befunde, die sich anfassen und vergleichen lassen. Der eigene Schulbaum gibt der Frage ein Gesicht und bleibt über das Jahr sichtbar.",
+   "bildung": "Die Kinder erfahren, dass ein scheinbarer Verlust in der Natur einen Sinn hat und dass Leben auch dort weitergeht, wo man es nicht sieht. Sie lernen, eine Vermutung an Befunden zu prüfen.",
+   "reduktion": "Verdunstung wird als „Wasser geht aus den Blättern weg“ gefasst. Hormone, Farbstoffnamen und Blattgewebe bleiben weg. Die Papierwurzel saugt anders als eine echte Wurzel, zeigt aber richtig, dass aus Eis kaum Wasser aufzunehmen ist. „Darum wirft er ab“ meint eine Anpassung, keine Absicht des Baumes.",
+   "lernaufgabe": "„Warum wirft der Baum im Herbst alles ab? Findet Beweise und legt die Schritte.“ Die Frage beginnt am eigenen Baum, verlangt Befunde aus zwei Versuchen und eine geordnete Erklärung.",
+   "momente": "Beim Öffnen der Tüten: Verbindet das Kind die Tropfen mit den Blättern? Am Eisbecher: Überträgt es den Befund auf den Boden? Im Winterbild: Zeichnet es Knospen und kann sagen, warum der Baum lebt?",
+   "methodik": "Zuerst die Befunde draußen, dann der Versuch zum Eis, dann die Bildfolge: Die Kinder kennen die beiden Ursachen, bevor sie den Ablauf legen. Das Leporello folgt zuletzt, weil es Wissen bündelt. Ein Film zum Herbstlaub würde die eigene Beobachtung ersetzen.",
+   "diff": "Alle forschen, legen die Bildfolge und zeichnen den Jahreslauf. Basis: Hinweise zum Suchen, ein Wort je Bild, Satzstreifen, Jahreszeiten abschreiben. Erweitert: Vergleich von Nadel und Blatt, Forscherkarten zur Lärche, Satz mit weil. Entschieden wird nach dem Lesen der ersten Bildkarte.",
+   "schwierig": "„Dem Baum ist kalt“: auf den Eisbecher zeigen und fragen, was dem Baum beim Trinken passiert. Keine Tropfen in der Tüte: offen nach dem Grund fragen, Sonne und Wetter nennen. Die Bildkarte zum Stiel wird zuletzt gelegt: die Frage „Kann das Blatt erst fallen und dann zumachen?“ klärt es."
+  },
+  "ziele": [
+   "Der Schüler kann an den zwei Tüten genau die Tropfen an Laub- und Nadelzweig vergleichen.",
+   "Der Schüler kann mit der Lupe am Zweig ohne etwas abzureißen eine Knospe finden.",
+   "Der Schüler kann am Versuch mit Wasser und Eis mit einem Satz erklären, warum ein Baum aus gefrorenem Boden kaum Wasser bekommt und darum die Blätter abwirft.",
+   "Der Schüler kann mit fünf Bildkarten in sinnvoller Reihenfolge die Schritte vor dem Laubfall ordnen.",
+   "Der Schüler kann auf dem Leporello erkennbar den Schulbaum in vier Jahreszeiten zeichnen."
+  ]
+ },
+ "blaetter": []
+}

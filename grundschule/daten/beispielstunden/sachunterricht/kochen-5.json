@@ -1,0 +1,717 @@
+{
+ "thema": "sachunterricht/kochen",
+ "titel": "Roh, bissfest, Matsch: Was macht der Kochtopf mit der Möhre?",
+ "kurz": "Die Kinder schneiden Möhrenscheiben, vergleichen roh, kurz und lang gekocht und ordnen Garverfahren den Speisen zu.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit einem Vergleichsversuch erforschen, wie Hitze Lebensmittel verändert",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "aus Phänomenen sinnvolle Fragen ableiten und die Bedeutung des Experimentierens für das Erforschen von naturwissenschaftlichen Zusammenhängen erkennen (BO)"
+   }
+  },
+  "kinderziel": "Ich finde heraus, was Hitze mit Möhre und Ei macht, und wähle aus, wie man Essen gart.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Kindermesser und Krallengriff",
+     "mass": "sicher",
+     "inhalt": "gleich dicke Möhrenscheiben",
+     "op": "schneiden"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorgemachten Griff und einer halbierten Möhre",
+     "erw": "und erklären, warum gleich dicke Scheiben für den Vergleich wichtig sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Gabel und Mund",
+     "mass": "in passenden Wörtern",
+     "inhalt": "drei Möhrenproben nach ihrer Festigkeit",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Ordnen der drei Proben von hart nach weich",
+     "erw": "und auch Farbe und Geschmack beschreiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Ergebnissen aus dem Versuch",
+     "mass": "in einem Satz",
+     "inhalt": "den Zusammenhang zwischen Kochzeit und Festigkeit",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Je länger …, desto …“",
+     "erw": "mit dem Zusatz, was bei zu langem Kochen verloren geht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Kärtchen",
+     "mass": "begründet",
+     "inhalt": "Speisen einem Garverfahren",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit drei bekannten Paaren",
+     "erw": "und für Gemüse mit vielen Vitaminen ein Verfahren begründet wählen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was darf roh in den Mund?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt eine rohe Möhre, ein rohes Ei im Schälchen und trockene Bohnen im geschlossenen Glas auf ein Tuch.\nFragt: „Was darf roh in den Mund? Was nicht? Warum?“\nZu den Bohnen: „Rohe Bohnen enthalten einen Giftstoff. Beim Kochen wird er zerstört. Wir fassen sie nicht an und probieren sie nie.“\nLeitet zur Frage: „Was macht der Kochtopf mit dem Essen?“ und nennt das Ziel.",
+    "kinder": "Vermuten: „Die Möhre ja“, „das Ei nein“, „die Bohnen weiß ich nicht“.\nStellen Fragen: „Wird die Möhre süßer?“, „Warum wird das Ei fest?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Möhre, 1 Ei im Schälchen, Bohnen im verschlossenen Glas, 1 Tuch"
+     }
+    ],
+    "kommentar": "Aus echten Dingen entstehen echte Fragen. Die Bohne macht deutlich, dass Kochen mehr sein kann als Geschmack."
+   },
+   {
+    "phase": "Startklar und Möhren schneiden",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schickt die Gruppen nacheinander zum Händewaschen. Die zweite erwachsene Person setzt am Herd die Scheiben der Probe C an (25 Minuten).\nMacht am Tisch vor: feuchtes Tuch unter das Brett, halbe Möhre mit flacher Seite nach unten, Finger zur Kralle.\nLässt erst die ganzen Möhren schälen, halbiert sie dann selbst der Länge nach.\nSagt: „Jedes Kind schneidet vier Scheiben, etwa 5 Millimeter dick.“ Zeigt die Dicke am Lineal.\nGeht herum, korrigiert die Haltung und sammelt je Kind zwei Scheiben für Probe B.",
+    "kinder": "Waschen die Hände, binden Haare zurück.\nSchälen mit dem Sparschäler im Wechsel, schneiden die halbierten Möhren.\nLegen je zwei Scheiben auf den Teller A und in die Dose B.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regeln für Schneiden und Herd"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 Möhren (vom Erwachsenen halbiert), 4 Kindermesser, 4 Bretter, 4 Tücher, 2 Sparschäler"
+     }
+    ],
+    "kommentar": "Die gleich dicken Scheiben machen den Vergleich fair. Der Griff wird an einem festen Stück geübt, das nicht wegrollt.",
+    "auftrag": [
+     "20 Minuten",
+     "Schneidet gleich dicke Möhrenscheiben mit dem Krallengriff.",
+     "In Vierergruppen, jedes Kind schneidet",
+     "Vormachen, Regelkarte, Lehrkraft am Tisch",
+     "Fertig, wenn vier Scheiben je Kind geschnitten und verteilt sind.",
+     "Lehrkraft schaut auf Finger und Dicke",
+     "Möhre schneiden"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schneidet mit der halbierten Möhre und der Lehrkraft daneben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Misst die Dicke mit dem Lineal (5 Millimeter) und erklärt, warum alle Scheiben gleich sein sollen."
+     }
+    ]
+   },
+   {
+    "phase": "Der Herd arbeitet: Ei beobachten",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Die Kinder sitzen hinter dem Klebeband, zwei Meter vom Herd.\nZeigt das rohe Ei: „Wie sieht das Eiweiß aus?“\nBrät das Ei selbst auf kleiner Stufe in wenig Öl und zeigt die fertige Pfanne auf einem Brett.\nFragt: „Was ist mit dem Eiweiß passiert?“ und nennt das Wort: Es gerinnt.\nDie zweite erwachsene Person gibt die Scheiben B für 5 Minuten in den Topf.",
+    "kinder": "Schreiben aufs Blatt: „vorher flüssig“, „nachher weiß und fest“.\nSagen: „Es wird nie wieder flüssig.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Meine Garleiste"
+     },
+     {
+      "typ": "frei",
+      "name": "Kochplatte, Pfanne, 1 Ei, wenig Öl, Klebeband"
+     }
+    ],
+    "kommentar": "Das Ei verändert sich in Sekunden sichtbar und zeigt, dass Hitze Stoffe im Essen umbaut. Die Kinder bleiben dabei Zuschauende.",
+    "auftrag": [
+     "10 Minuten",
+     "Beobachtet das Ei vorher und nachher.",
+     "Alle, jedes Kind schreibt",
+     "Die zwei Wörter „flüssig“ und „fest“ an der Tafel",
+     "Fertig, wenn zwei Felder gefüllt sind.",
+     "Zwei Kinder lesen vor",
+     "Eiweiß vor und nach der Pfanne"
+    ]
+   },
+   {
+    "phase": "Kosten und Fühlen: A, B, C",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt wieder Hände waschen.\nLegt je Gruppe die abgekühlten Proben A, B und C aus, mit Schildern.\nMacht die Gabelprobe vor: Gabel senkrecht drücken, nicht stechen. Dann beißen, langsam kauen.\nSagt: „Niemand muss kosten. Wer nicht möchte, prüft nur mit der Gabel. Kein Würgegesicht, wir beschreiben freundlich.“\nLässt die Ergebnisse in die Garleiste schreiben.",
+    "kinder": "Drücken mit der Gabel, beißen ab, beschreiben: „A knackt“, „B ist noch fest“, „C zerfällt“.\nSchreiben in die Tabelle und vergleichen in der Gruppe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Probenschilder"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Meine Garleiste"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 Teller, 4 Gabeln"
+     }
+    ],
+    "kommentar": "Dieselbe Möhre in drei Zeiten zeigt den Einfluss der Hitze allein. Gabel und Mund liefern zwei voneinander unabhängige Belege.",
+    "auftrag": [
+     "15 Minuten",
+     "Prüft A, B und C und tragt ein, wie fest sie sind.",
+     "In Vierergruppen, jedes Kind eine Scheibe je Probe",
+     "Wörter an der Tafel: hart, bissfest, weich, matschig",
+     "Fertig, wenn alle drei Zeilen ausgefüllt sind.",
+     "Vergleich in der Gruppe",
+     "Möhrenproben A, B, C"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die drei Proben nach der Härte in eine Reihe und zeigt darauf."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beschreibt auch Farbe und Geschmack und vermutet, wohin die Vitamine gegangen sind."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Garleiste und die Regel",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zieht an der Tafel eine Leiste „roh“ bis „25 Minuten“ und klebt je eine Scheibe jeder Probe darauf.\nFragt: „Was passiert, wenn man länger kocht?“ und sammelt die Sätze.\nNennt dazu: Gekochtes Essen lässt sich meist leichter verdauen. Sehr langes Kochen macht matschig und zerstört manche Vitamine.\nKlärt: „Warum kocht man dann Bohnen und Kartoffeln?“",
+    "kinder": "Stellen die Regel auf: „Je länger die Möhre kocht, desto weicher wird sie.“\nErgänzen: „Zu lange ist auch nicht gut.“\nSagen: „Bohnen und Kartoffeln kann man nur gekocht essen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, 3 Scheiben, Klebestreifen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Meine Garleiste"
+     }
+    ],
+    "kommentar": "Die Leiste macht die Zeit zu einer Linie, an der man ablesen kann. Die Regel fasst zusammen, was alle selbst gefühlt haben."
+   },
+   {
+    "phase": "Sechs Wege, Essen zu garen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt je Gruppe die Kärtchen: sechs Verfahren und sechs Speisen.\nSagt: „Legt zu jedem Verfahren eine Speise.“\nFragt an den Tischen: „Warum passt das Spiegelei zum Braten?“\nLässt danach in Aufgabe zum Brokkoli ein Verfahren wählen und begründen.\nBespricht zwei Antworten und zeigt die Lösung.",
+    "kinder": "Lesen Verfahren vor, legen Speisen dazu, begründen: „Spaghetti liegen ganz im Wasser, also Kochen.“\nSchreiben ihre Wahl für den Brokkoli mit „weil“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Garverfahren und Speisen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Meine Garleiste"
+     }
+    ],
+    "kommentar": "Zuordnen verbindet die Fachwörter mit bekannten Gerichten. Die Brokkolifrage verlangt, die Regel aus dem Versuch anzuwenden.",
+    "auftrag": [
+     "14 Minuten",
+     "Ordnet jedem Verfahren eine Speise zu und wählt eines für Brokkoli.",
+     "In Vierergruppen, dann allein schreiben",
+     "Verfahrenskarten mit Beschreibung",
+     "Fertig, wenn sechs Paare liegen und ein Satz mit „weil“ steht.",
+     "Lösungskarte",
+     "Garverfahren und Brokkoli"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit Spaghetti, Spiegelei und Brötchen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ordnet alle sechs und begründet die Brokkoliwahl mit der Kochzeit und den Vitaminen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was macht der Kochtopf?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt Möhre roh und Möhre lang gekocht.\nFragt: „Was hat der Topf verändert? Was hat er besser gemacht, was schlechter?“\nFragt: „Was kochst du zu Hause mit jemandem? Wie lange?“\nDaumenprobe: „Ich kann erklären, warum man nicht immer lange kocht.“",
+    "kinder": "Antworten: „Er macht weich“, „er macht die Bohne essbar“, „zu lange ist matschig“.\nNennen Beispiele aus der Küche.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 rohe und 1 lange gekochte Möhrenscheibe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Die beiden Scheiben nebeneinander holen die Ausgangsfrage zurück. Besser und schlechter verlangt ein Urteil, nicht nur eine Beschreibung."
+   }
+  ],
+  "material": "Je Gruppe (6): 3 Möhren, 4 Kindermesser, 4 Bretter, 4 feuchte Tücher, 2 Sparschäler, 3 Teller, 4 Gabeln\nLehrkraft: 1 Kochplatte, 1 Topf mit 2 kleinen Metallsieben (Proben B und C getrennt), 1 Pfanne, etwas Öl, 1 Ei, 1 Glas trockene Bohnen (verschlossen), Klebeband für die Sicherheitslinie, Topflappen\nInsgesamt: 18 Möhren und 4 für die Probe C",
+  "notizen": "Plan B\n– Kein Herd im Raum: Proben B und C am Morgen kochen und kühlen. Das Ei auf einem Foto oder am nächsten Tag zeigen.\n– Zeit knapp: Garverfahren nur mit drei Paaren.\nErwartetes Ergebnis\n– A hart und knackig, B bissfest, C weich bis matschig. Ei: flüssig, dann weiß und fest.\nSicherheit\n– Nur Erwachsene am Herd, Stiele nach hinten, Kinder hinter der Linie.\n– Proben erst lauwarm oder kalt verteilen. Bohnen nur im Glas zeigen.\n– Vorher Allergien klären (Möhre, Ei). Niemand muss kosten.",
+  "sachanalyse": "Warum wir garen\n– Manche Lebensmittel, wie Kartoffeln oder Bohnen, kann man nur gekocht essen [[lef 25]]\n– Gekochtes Essen lässt sich meist leichter verdauen als rohes [[lef 25]]\n– Sehr langes Kochen macht Gemüse matschig und zerstört manche gesunde Stoffe, zum Beispiel Vitamine [[lef 25]]\n– Rohe Bohnen enthalten den Giftstoff Phasin, der beim Kochen zerstört wird [[lef 19]]\nWas in der Hitze passiert\n– Denaturieren: Eiweißstoffe werden zum Beispiel durch Erhitzen verändert und gerinnen [[dwdenat]]\nGarverfahren\n– Kochen: mit Flüssigkeit bedeckt auf Siedetemperatur erhitzen und dadurch garen [[dwkoch]]\n– Dämpfen: Nahrungsmittel im Dampf gar machen [[dwdaempf]]\n– Braten: in zerlassenem Fett in der erhitzten Pfanne gar werden lassen [[dwbrat]]\n– Schmoren: in Fett anbraten und im verdeckten Topf mit wenig Flüssigkeit gar werden lassen [[dwschmor]]\n– Backen: bei großer Hitze im Ofen oder in schwimmendem Fett gar werden lassen [[dwback]]",
+  "lernvoraussetzungen": "Die Kinder haben schon Obst oder Gemüse geschnitten, kennen Grundregeln der Hygiene und können kurze Tabellen ausfüllen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Messer unter Aufsicht sicher führen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Wörter für Festigkeit anwenden (hart, weich)",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Regeln in der Küche einhalten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kochen macht alles gesünder."
+    },
+    {
+     "t": "Langes Kochen schadet nichts, es wird nur weicher."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Halbierte Möhren und Begleitung beim Schneiden für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Messen der Dicke und Zusatzbegründung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter bissfest, matschig, gerinnen an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Zweite erwachsene Person am Herd, Allergien vorab klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern fragen: Allergie gegen Möhre oder Ei, darf gekostet werden?",
+    "tage": 14
+   },
+   {
+    "t": "Zweite erwachsene Person für Herd und Messer anfragen",
+    "tage": 14
+   },
+   {
+    "t": "Probekochen: Scheiben von 5 mm, 5 und 25 Minuten. 25 Minuten müssen deutlich weicher sein als 5 Minuten, sonst länger kochen",
+    "tage": 3
+   },
+   {
+    "t": "Möhren waschen, 4 Möhren für Probe C in Scheiben schneiden, Karten drucken, Blatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Topf mit Wasser aufsetzen, Klebeband für die Linie kleben, Möhren halbieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Regeln für Schneiden und Herd",
+    "art": "text",
+    "text": "Vor dem Schneiden: Hände gründlich waschen, Haare zusammen, Ärmel hoch.\nDas feuchte Tuch liegt unter dem Brett.\nDie halbe Möhre liegt mit der flachen Seite unten.\nDie Finger machen die Kralle: Fingerspitzen nach innen.\nScheiben etwa 5 Millimeter dick.\nZum Herd gehen nur Erwachsene. Bleibt hinter dem Klebeband."
+   },
+   {
+    "id": "k2",
+    "name": "Garverfahren und Speisen (je Gruppe)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Kochen: mit sprudelnd heißem Wasser bedeckt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dämpfen: im Sieb, im Dampf über dem Wasser",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dünsten: mit wenig Wasser, Topf mit Deckel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Braten: in heißem Fett in der Pfanne",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schmoren: anbraten, dann zugedeckt weitergaren",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Backen: bei großer Hitze im Ofen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Spaghetti",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Brokkoli im Siebeinsatz",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Apfelstücke in wenig Wasser mit Deckel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Spiegelei",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gulasch mit Soße",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Brötchen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Probenschilder A, B, C",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "A  roh",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B  5 Minuten gekocht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C  25 Minuten gekocht",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Garleiste: A hart, B bissfest, C weich bis matschig (nach Probelauf anpassen).\nEi: vorher flüssig und durchsichtig, nachher weiß und fest.\nPaare: Kochen Spaghetti; Dämpfen Brokkoli; Dünsten Apfelstücke; Braten Spiegelei; Schmoren Gulasch; Backen Brötchen.\nBohnen: roh enthalten sie einen Giftstoff, Kochen zerstört ihn."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Speisekarte fürs Klassenfest",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Plant ein Essen mit einem rohen, einem gekochten und einem gebackenen Teil. Schreibt zu jedem das Verfahren.“",
+   "kinder": "Planen zum Beispiel: Gurkensticks roh, Nudeln gekocht, Brötchen gebacken.\nTauschen mit dem Nachbarpaar und prüfen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zettel, Stifte"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Fachwörter in einer eigenen Planung an. Lohnt sich, wenn die Zuordnung früh fertig ist."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder essen Möhren roh und gekocht und wissen, dass Eier in der Pfanne fest werden. Warum gegart wird und warum man nicht alles lange kocht, haben die meisten noch nicht bedacht.",
+   "zukunft": "Später kommen Eiweißgerinnung, Stärke und Haltbarmachung dazu. Die Haltung, eine Vermutung mit gleichen Proben und einer einzigen Veränderung zu prüfen, ist Grundlage jedes Versuchs.",
+   "struktur": "Hitze wirkt je nach Zeit: erst gar, dann sehr weich. Je länger, desto weicher; was besser verdaulich wird, kann an Vitaminen verlieren. Die Art des Garens entscheidet, wie das Wasser und die Hitze an das Essen kommen.",
+   "exemplar": "Möhre und Ei stehen für zwei Arten der Veränderung: weich werden und fest werden. An ihnen lässt sich zeigen, dass Kochen den Stoff selbst verändert.",
+   "zugang": "Die Frage, was roh in den Mund darf, verbindet Alltag mit Gefahr. Das eigene Schneiden und Kosten macht den Unterschied spürbar, das Ei macht ihn sichtbar.",
+   "bildung": "Bildungsinhalt ist die Einsicht, dass Menschen mit Wärme Nahrung verändern, um sie essbar, verdaulich und schmackhaft zu machen, und dass jede Methode Folgen hat. Die Kinder erleben sich als Personen, die begründet entscheiden, wie sie kochen.",
+   "reduktion": "Statt Eiweißgerinnung im Detail heißt es: Das Eiweiß wird fest. Stärke, Farbstoffe und Vitamingruppen bleiben weg. Die sechs Verfahren werden nur an ihrer Wirkung mit Wasser, Fett oder Ofen unterschieden; in der Küche gibt es Mischformen.",
+   "lernaufgabe": "„Schneidet gleiche Scheiben, kocht sie verschieden lang und findet heraus, was Hitze macht. Wählt dann, wie ihr Brokkoli garen würdet.“ Die Aufgabe führt vom eigenen Handeln zur begründeten Entscheidung.",
+   "methodik": "Die lange Probe wird gleich am Anfang angesetzt, damit niemand wartet. Das Ei füllt die Zeit, in der die kurze Probe kocht. Erst danach wird gekostet, weil dann alle drei Proben abgekühlt nebeneinander liegen. Die Garverfahren kommen am Ende, weil die Kinder jetzt wissen, worauf es ankommt.",
+   "diff": "Alle schneiden, prüfen und schreiben. Basis arbeitet mit halbierter Möhre und Begleitung, ordnet die Proben nur nach Härte und legt drei Paare. Erweitert misst die Dicke, beschreibt Farbe und Geschmack und begründet die Brokkoliwahl mit Vitaminen. Entschieden wird beim Schneiden nach der Sicherheit mit dem Messer.",
+   "schwierig": "Ein Kind hält die Finger flach: Stopp, Kralle zeigen, neu beginnen. Die B-Probe ist noch hart: Proben länger garen oder als Ergebnis gelten lassen und nach dem Probelauf fragen. Kinder sagen „Kochen macht alles gesünder“: auf die Zeile mit 25 Minuten zeigen und an die Vitamine erinnern.",
+   "momente": "Beim Schneiden: Sind die Scheiben gleich dick und die Finger geschützt? Beim Prüfen: Vergleicht das Kind A, B und C oder nur eine Probe? Beim Brokkoli: Begründet es mit dem Versuch?"
+  },
+  "ziele": [
+   "Der Schüler kann mit Kindermesser und Krallengriff sicher gleich dicke Möhrenscheiben schneiden.",
+   "Der Schüler kann mit Gabel und Mund in passenden Wörtern drei Möhrenproben nach ihrer Festigkeit vergleichen.",
+   "Der Schüler kann mit den Ergebnissen aus dem Versuch in einem Satz den Zusammenhang zwischen Kochzeit und Festigkeit formulieren.",
+   "Der Schüler kann mit den Kärtchen begründet Speisen einem Garverfahren zuordnen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Garleiste",
+   "s": {
+    "titel": "Meine Garleiste",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Prüfe die Möhrenscheiben mit Gabel und Mund. Schreibe: hart, bissfest, weich oder matschig.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Probe",
+       "So lange gekocht",
+       "Gabel",
+       "Mund"
+      ],
+      [
+       "A",
+       "gar nicht",
+       "[hart]",
+       "[hart]"
+      ],
+      [
+       "B",
+       "5 Minuten",
+       "[bissfest]",
+       "[bissfest]"
+      ],
+      [
+       "C",
+       "25 Minuten",
+       "[matschig]",
+       "[matschig]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ergänze die Regel: Je länger die Möhre kocht, desto …",
+     "loesung": "… weicher wird sie. Kocht sie zu lange, wird sie matschig.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Das Ei: Wie sieht das Eiweiß vor und nach der Pfanne aus?",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "vorher",
+       "nachher"
+      ],
+      [
+       "[flüssig, durchsichtig]",
+       "[weiß, fest]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": true,
+     "zh": 12,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Lea will Brokkoli für das Fest. Sie will, dass er knackig bleibt. Welches Garverfahren und wie lange? Begründe.",
+     "loesung": "Zum Beispiel: Dämpfen und nur kurz. Sehr langes Kochen macht Gemüse matschig und zerstört Vitamine.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

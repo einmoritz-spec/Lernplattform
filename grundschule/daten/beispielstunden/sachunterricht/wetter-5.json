@@ -1,0 +1,637 @@
+{
+ "thema": "sachunterricht/wetter",
+ "quellenThemen": [
+  "sachunterricht/bundesland-th"
+ ],
+ "titel": "Heute friert es. Ist die Erde trotzdem wärmer geworden?",
+ "kurz": "Die Kinder trennen Wetter und Klima, lesen ein Diagramm und antworten einem Mann, der wegen eines Frosttags nicht an die Erwärmung glaubt.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wetter und Klima an Beispielen unterscheiden und am Diagramm begründen, dass ein kalter Tag den Klimawandel nicht widerlegt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-7",
+    "t": "sich mit extremen Wettererscheinungen und ihren möglichen Folgen auseinandersetzen (BNE)."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum ein kalter Tag nichts gegen den Klimawandel beweist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den sechs Satzkarten",
+     "mass": "richtig",
+     "inhalt": "Aussagen über Wetter und Klima",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Merksatz und den Bildern auf den Karten",
+     "erw": "mit einem Grund für jede Karte und einem eigenen Satz für Wetter und für Klima"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Säulendiagramm mit zwei Durchschnitten aus je 30 Jahren",
+     "mass": "in der Reihenfolge Achsen, Werte, Richtung",
+     "inhalt": "die Veränderung der Temperatur in Deutschland",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Unten steht …“ und „Die zweite Säule ist …“",
+     "erw": "mit dem Unterschied in Grad und einem Grund, warum die dritte Säule anders zählt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Antwort an Herrn Brr",
+     "mass": "mit dem Wort „Durchschnitt“",
+     "inhalt": "den Unterschied zwischen einem kalten Tag und dem Klima",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ein kalter Tag ist …, das Klima ist …“",
+     "erw": "mit einem weil-Satz, der den kalten Tag in die lange Reihe einordnet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "mit einem Grund",
+     "inhalt": "eine Handlung, die das Klima schont,",
+     "op": "nennen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer der Handlungskarten",
+     "erw": "mit einer eigenen Idee für die Klasse"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Brr, heute friert es",
+    "min": 6,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Stummer Impuls",
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt das Bild eines frierenden Mannes mit Sprechblase an die Tafel und liest sie vor: „Brr, heute friert es! Von wegen, die Erde wird wärmer!“\nFragt nichts, wartet.\nSagt: „Das ist Herr Brr, eine erfundene Person. Schreibt ihm eure erste Antwort auf.“\nSammelt drei Antworten ohne Bewertung und schreibt „Wetter“ und „Klima“ darunter.\nNennt das Ziel: „Am Ende antwortet ihr ihm mit Beweisen.“",
+    "kinder": "Lesen die Sprechblase und schreiben eine erste Antwort auf das Blatt.\nSagen zum Beispiel: „Er hat recht, es ist kalt“, „Ein Tag sagt nichts.“\nHören das Ziel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sprechblase"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt, Aufgabe 1"
+     }
+    ],
+    "kommentar": "Die eigene erste Antwort liegt schriftlich vor. Am Ende kann jedes Kind selbst sehen, was sich geändert hat."
+   },
+   {
+    "phase": "Wetter oder Klima?",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt an die Tafel: „Wetter: heute, hier, gleich wieder anders. Klima: Durchschnitt über mindestens 30 Jahre.“\nErklärt Durchschnitt kurz: „Viele Werte werden zusammengenommen und gleich verteilt. Ein einzelner Ausreißer zählt wenig.“\nGibt jedem Paar die sechs Satzkarten und die Überschriften.\nGeht herum und fragt: „Gilt der Satz für einen Tag oder für viele Jahre?“",
+    "kinder": "Lesen jede Karte, legen sie unter „Wetter“ oder „Klima“ und begründen dem Partnerkind: „Das ist nur ein Dienstag, also Wetter.“\nVergleichen mit dem Nachbarpaar.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Satzkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Überschriften"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Lösung für die Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Unterscheidung wird an Beispielen geübt, bevor es um das Diagramm geht. Ohne sie lässt sich Herrn Brr nicht antworten.",
+    "auftrag": [
+     "10 Minuten",
+     "Ordnet die Karten und begründet.",
+     "Zu zweit",
+     "Merksatz an der Tafel",
+     "Fertig, wenn alle sechs Karten liegen.",
+     "Nachbarpaar prüft",
+     "Satzkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sortiert zuerst die drei Karten mit einem Wort wie „Dienstag“, „heute“, „morgen“ und dann die anderen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sortiert alle sechs, begründet jede Karte und schreibt je einen eigenen Satz für Wetter und Klima auf die Rückseite eines Zettels."
+     }
+    ]
+   },
+   {
+    "phase": "Die lange Reihe",
+    "min": 12,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Projiziert zuerst die Kurve der Welttemperatur seit 1880 und lässt nur beschreiben: „Was fällt dir auf?“\nFragt: „Geht die Linie immer nach oben?“ und zeigt die Zacken.\nVerteilt Aufgabe 2 und 3: „Klärt erst: Was steht unten, was links? Lest dann die Werte.“\nFragt: „Zwei Säulen stehen für 30 Jahre, eine für ein Jahr. Wo ist der Unterschied?“\nFasst zusammen: „Der Durchschnitt aus 30 Jahren ist gestiegen.“",
+    "kinder": "Beschreiben die Kurve: „Es geht hoch und runter, aber insgesamt nach oben.“\nLesen im Diagramm ab: 8,2 Grad und 9,3 Grad, rechnen 1,1 Grad Unterschied.\nSagen: „2025 ist nur ein Jahr. Das zählt nicht so wie 30 Jahre.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Projektion: Kurve der Welttemperatur seit 1880, als Ersatz das Säulendiagramm groß an der Tafel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt, Aufgabe 2 und 3"
+     }
+    ],
+    "kommentar": "Die Kurve zeigt Auf und Ab, die beiden Säulen zeigen die Richtung im Sinn der Klimadefinition. Die dritte Säule verhindert, dass ein einzelnes Jahr als Beweis gilt.",
+    "auftrag": [
+     "12 Minuten",
+     "Lies das Diagramm und vergleiche.",
+     "Erst allein, dann alle",
+     "Satzanfänge an der Tafel",
+     "Fertig, wenn Aufgabe 2 und 3 gelöst sind.",
+     "Werte mit dem Nachbarkind vergleichen",
+     "Blatt, Aufgabe 2 und 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die drei Werte ab und trägt sie mit dem Satzanfang „Die zweite Säule ist höher als …“ ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Berechnet den Unterschied und erklärt, warum die Säule für 2025 gestrichelt ist."
+     }
+    ]
+   },
+   {
+    "phase": "Antwort für Herrn Brr",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Schreiben"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt die Sprechblase wieder: „Antwortet ihm jetzt mit einem Beweis aus der Stunde.“\nNennt die Folgen: „Hitze und Starkregen kommen häufiger vor. Auch der Meeresspiegel steigt.“\nLegt die Handlungskarten aus: „Was kann unsere Klasse tun?“\nHilft Paaren mit dem Satzanfang: „Ein kalter Tag ist …, das Klima ist …“",
+    "kinder": "Schreiben die Antwort in Aufgabe 4 und nennen etwas, das sie tun können.\nLesen sie dem Partnerkind vor und prüfen: „Kommt das Wort Durchschnitt vor?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Handlungskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt, Aufgabe 4"
+     }
+    ],
+    "kommentar": "Die Antwort verlangt, beide Begriffe zu verbinden. Die Handlung gibt dem Kind etwas in die Hand, statt nur Sorge zu machen.",
+    "auftrag": [
+     "9 Minuten",
+     "Schreibt Herrn Brr eine Antwort mit „weil“.",
+     "Zu zweit, jedes schreibt selbst",
+     "Tafelbild, Handlungskarten",
+     "Fertig, wenn Antwort und Handlung dastehen.",
+     "Partnerkind prüft auf „weil“ und „Durchschnitt“",
+     "Blatt, Aufgabe 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vervollständigt „Ein kalter Tag ist …, das Klima ist …“ und wählt eine Handlungskarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt eine zusammenhängende Antwort mit „weil“ und mit einer Zahl aus dem Diagramm und eine eigene Idee für die Klasse."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was sagen wir Herrn Brr?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt drei Kinder ihre Antwort vorlesen und fragt: „Was hat eure erste Antwort gebraucht, um besser zu werden?“\nFragt: „Morgen ist es 30 Grad warm. Ist das der Beweis, dass es den Klimawandel gibt?“\nLässt die Kinder auf der Zielscheibe einen Punkt setzen: „Ich kann Wetter und Klima erklären.“",
+    "kinder": "Lesen vor und vergleichen mit der ersten Antwort.\nBegründen: „Nein, ein heißer Tag ist auch nur Wetter.“\nSetzen ihren Punkt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sprechblase"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel, 24 Klebepunkte"
+     }
+    ],
+    "kommentar": "Die Gegenfrage mit dem heißen Tag prüft, ob die Regel in beide Richtungen gilt. Das schützt vor dem nächsten Fehlschluss."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Warmes Wasser braucht Platz",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Stellt eine randvolle Flasche mit gefärbtem Wasser und abgedichtetem Strohhalm in eine Schüssel. Gießt selbst sehr warmes Wasser in die Schüssel.\nFragt: „Was passiert im Strohhalm? Was bedeutet das für die Meere, wenn sie wärmer werden?“",
+   "kinder": "Beobachten, wie das Wasser im Strohhalm steigt.\nVermuten: „Warmes Wasser braucht mehr Platz, die Meere steigen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 PET-Flasche 0,5 l, Strohhalm, Knete, Lebensmittelfarbe, 1 Schüssel, sehr warmes Leitungswasser"
+    }
+   ],
+   "kommentar": "Die Kinder sehen einen Grund, warum eine wärmere Erde Folgen hat. Die Reserve passt, wenn die Antworten früh stehen. Ohne sie ist das Ziel erreicht."
+  },
+  "material": "1 Bild oder Zeichnung von Herrn Brr mit Sprechblase, Projektor mit Kurve der Welttemperatur seit 1880, 24 Klebepunkte, Zielscheibe an der Tafel\nJe Paar (12 Paare): 1 Satz Satzkarten, Überschriften, Handlungskarten\nJe Kind: Blatt „Heute friert es“\nFür die Reserve: 1 PET-Flasche 0,5 l, Strohhalm, Knete, Lebensmittelfarbe, 1 Schüssel, sehr warmes Leitungswasser",
+  "notizen": "Plan B\n– Keine Projektion: die Kurve an der Tafel mit Zacken und Aufwärtstrend skizzieren und auf die Säulen umsteigen.\n– Zeit knapp: nur vier Satzkarten, Aufgabe 4 mündlich.\nErwartetes Ergebnis\n– Wetter: Dienstag, Reif, Sturm morgen. Klima: die drei Sätze über viele Jahre.\n– Unterschied der 30-Jahre-Säulen: 1,1 Grad.\nSicherheit und Organisation\n– Keine Familie bewerten oder beschämen: gefragt ist, was die Klasse tun kann.\n– Wird eine Sorge geäußert, ernst nehmen und auf das verweisen, was Menschen tun.\n– Reserve: Sehr warmes Wasser gießt nur die Lehrkraft.",
+  "sachanalyse": "Wetter und Klima\n– Wetter ist der Zustand der Atmosphäre zu einem bestimmten Zeitpunkt an einem Ort und wird durch Wetterelemente gekennzeichnet [[dwdwe]]\n– Für das Klima wird ein Zeitraum von mindestens 30 Jahren empfohlen [[uiukw]]\n– Wetter ist eher kurzfristig und örtlich begrenzt, Klima umfasst einen Zeitraum von etwa 30 Jahren, der Unterschied ist Kindern häufig nicht bekannt [[rohen20 123]]\nTemperatur und Ursachen\n– Deutschland hatte 2025 eine Mitteltemperatur von 10,1 °C, im Mittel 1961 bis 1990 waren es 8,2 °C, im Mittel 1991 bis 2020 9,3 °C [[dwdjahr25]]\n– Klimaschwankungen gab es in der Erdgeschichte immer, auffällig ist heute die rasante Geschwindigkeit [[rohen20 124]]\n– Mit der Industrialisierung stieg der Gehalt an Kohlenstoffdioxid und mit ihm die Erwärmung [[rohen20 124]]\nFolgen\n– Bereits heute sind vielfältige Folgen des Klimawandels spürbar [[uiukw]]\n– Der Meeresspiegel ist seit 1900 um etwa 20 cm gestiegen, durch schmelzendes Landeis und sich ausdehnendes Wasser [[rohen20 128]]\nKinder\n– In einer Studie kannten 9 von 20 befragten Drittklässlern den Begriff Klimawandel nicht, andere erklärten lange Ursachenketten [[rohen20 118]]",
+  "lernvoraussetzungen": "Die Kinder beschreiben Wetter mit Sonne, Regen, Wind und Temperatur, lesen Säulendiagramme und Zahlen mit Komma. Vom Klimawandel haben viele schon gehört.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Säulendiagramme lesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Temperaturen in Grad vergleichen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit begründen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn es heute kalt ist, gibt es keine Erwärmung."
+    },
+    {
+     "t": "Wetter und Klima sind dasselbe.",
+     "b": [
+      "rohen20",
+      "123"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit Satzanfängen und Karten mit Zeitwörtern",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert mit Zahlen und eigenen Sätzen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Durchschnitt, Wetter, Klima an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Kurve vorher heraussuchen und testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eine aktuelle Kurve der weltweiten Durchschnittstemperatur seit 1880 (zum Beispiel NASA, Deutscher Wetterdienst oder Umweltbundesamt) heraussuchen und die Projektion testen",
+    "tage": 3
+   },
+   {
+    "t": "Satzkarten, Überschriften, Handlungskarten und Sprechblase drucken und schneiden, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Versuch für die Reserve mit genau dieser Flasche ausprobieren: Das Wasser muss im Strohhalm sichtbar steigen, Flasche randvoll und ohne Luftblase",
+    "tage": 2
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Satzkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Am Dienstag hagelte es bei uns.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 28a12 12 0 0 1 4-23 15 15 0 0 1 27 5 10 10 0 0 1-2 18z'/><circle cx='22' cy='42' r='4'/><circle cx='36' cy='52' r='4'/><circle cx='46' cy='40' r='4'/></svg>"
+     },
+     {
+      "v": "Heute Morgen lag Reif auf der Wiese.",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Morgen soll es stürmisch werden.",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Bei uns ist es im Winter meistens kälter als im Sommer.",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Auf der Schmücke waren es im Mittel der Jahre 1991 bis 2020 nur 5,4 Grad.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 54L24 20l12 18 8-10 16 26z'/></svg>"
+     },
+     {
+      "v": "In einer Wüste fällt über viele Jahre sehr wenig Regen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 48q14-14 28 0t28 0'/><circle cx='46' cy='16' r='8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Überschriften",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Wetter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Klima",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sprechblase",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Herr Brr: „Brr, heute friert es! Von wegen, die Erde wird wärmer!“",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='20' r='13'/><path d='M26 18h1M37 18h1M26 27q6-4 12 0'/><path d='M14 60q4-22 18-22t18 22'/><path d='M8 30l5 3-5 3M56 30l-5 3 5 3'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wetter oder Klima?\n\nWetter:   heute, hier, kann morgen anders sein\nKlima:    Durchschnitt über mindestens 30 Jahre\n\nDeutschland:   1961 bis 1990:  8,2 Grad\n               1991 bis 2020:  9,3 Grad\n\nEin kalter Tag ist Wetter.\nDer Durchschnitt über viele Jahre ist gestiegen."
+   },
+   {
+    "id": "k5",
+    "name": "Handlungskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "kurz lüften",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Licht ausschalten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "zu Fuß oder mit dem Rad",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Heizung nicht zu hoch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Obst und Gemüse der Jahreszeit",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bus und Bahn nutzen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Lösung für die Lehrkraft: Satzkarten",
+    "art": "text",
+    "text": "Wetter: Am Dienstag hagelte es. Heute Morgen lag Reif. Morgen soll es stürmisch werden.\nKlima: Winter meistens kälter als Sommer. Schmücke im Mittel 1991 bis 2020. Wüste über viele Jahre trocken."
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Sprechblase von Herrn Brr steht für alle Schlüsse vom Einzelfall auf das Ganze. An Wetter und Klima lernen die Kinder, eine Aussage auf ihren Zeitraum zu prüfen, bevor sie ihr glauben.",
+   "gegenwart": "Kinder hören an kalten Tagen Sätze wie den von Herrn Brr und gleichzeitig Nachrichten über Hitze und Klimawandel. Viele wissen nicht, wie beides zusammenpasst.",
+   "zukunft": "Wer Wetter und Klima trennen kann, liest später Diagramme zu Klima und Umwelt kritischer und versteht, warum über lange Zeiträume gemittelt wird.",
+   "struktur": "Wetter beschreibt einen Zeitpunkt, Klima einen Durchschnitt über viele Jahre. Einzelne Jahre schwanken um diesen Durchschnitt. Ein kalter Tag ändert den Durchschnitt nur minimal, die lange Reihe zeigt die Richtung.",
+   "zugang": "Der Satz eines erfundenen Mannes fordert Widerspruch oder Zustimmung heraus. Karten machen die Zeiträume greifbar, die Säulen machen die Zahlen sichtbar.",
+   "reduktion": "Ausgewählt sind Deutschland, zwei Durchschnitte und ein Jahr. Treibhauseffekt und Ursachen werden nicht vertieft. „Durchschnitt“ wird als gleiches Verteilen erklärt, was für Klasse 4 genügt.",
+   "bildung": "Die Kinder erfahren, dass man große Zusammenhänge nicht an einem Tag ablesen kann. Sie erleben, dass ihre Meinung mit Daten besser wird und dass sie selbst etwas beitragen können.",
+   "lernaufgabe": "„Herr Brr sagt: Heute friert es, also wird die Erde nicht wärmer. Antworte ihm mit Beweis.“ Die Aufgabe zwingt, Wetter und Klima zu verbinden und eine Zahl zu nutzen.",
+   "momente": "Beim Sortieren: Nennt das Kind den Zeitraum als Grund? Beim Diagramm: Vergleicht es die 30-Jahre-Säulen oder nur das Jahr 2025? In der Antwort: Steht „Durchschnitt“ sinnvoll darin?",
+   "methodik": "Erst die eigene Antwort, dann die Begriffe, dann die Zahlen: So wird das Diagramm mit einer Frage gelesen und nicht nur abgelesen. Karten statt Vortrag lassen jedes Paar die Grenze selbst ziehen.",
+   "diff": "Alle sortieren, lesen und antworten. Basis hat Zeitwörter auf den Karten, Satzanfänge und eine Handlungskarte. Erweitert begründet jede Karte, rechnet den Unterschied und erklärt die gestrichelte Säule. Die Lehrkraft gibt Satzanfänge, wenn ein Kind nach einer Minute nicht schreibt.",
+   "schwierig": "Ein Kind sagt „2025 war warm, also Beweis“: zurück zur Regel und zur gestrichelten Säule. Ein Kind hält Herrn Brr für recht: fragen, für welchen Zeitraum seine Aussage gilt. Sorge oder Angst: zuhören, dann über Handlungen sprechen."
+  },
+  "ziele": [
+   "Der Schüler kann mit den sechs Satzkarten richtig Aussagen über Wetter und Klima ordnen.",
+   "Der Schüler kann am Säulendiagramm mit zwei Durchschnitten aus je 30 Jahren in der Reihenfolge Achsen, Werte, Richtung die Veränderung der Temperatur in Deutschland beschreiben.",
+   "Der Schüler kann in der Antwort an Herrn Brr mit dem Wort „Durchschnitt“ den Unterschied zwischen einem kalten Tag und dem Klima erklären.",
+   "Der Schüler kann am Ende der Stunde mit einem Grund eine Handlung, die das Klima schont, nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wetter oder Klima?",
+   "s": {
+    "titel": "Heute friert es",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Herr Brr sagt: „Brr, heute friert es! Von wegen, die Erde wird wärmer!“ Schreibe deine erste Antwort.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "text",
+     "text": "Mitteltemperatur in Deutschland (Deutscher Wetterdienst)",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzAgMTAwJyB3aWR0aD0nNjgwJyBoZWlnaHQ9JzQwMCcgZm9udC1mYW1pbHk9J0FuZGlrYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nNS41JyBzdHJva2U9J25vbmUnIGZpbGw9JyMyMjInPjxwYXRoIGQ9J00yMCA4MkgxNjYnIHN0cm9rZT0nI2JiYicgc3Ryb2tlLXdpZHRoPScuMycgZmlsbD0nbm9uZScvPjx0ZXh0IHg9JzE3JyB5PSc4NCcgdGV4dC1hbmNob3I9J2VuZCc+MDwvdGV4dD48cGF0aCBkPSdNMjAgNzBIMTY2JyBzdHJva2U9JyNiYmInIHN0cm9rZS13aWR0aD0nLjMnIGZpbGw9J25vbmUnLz48dGV4dCB4PScxNycgeT0nNzInIHRleHQtYW5jaG9yPSdlbmQnPjI8L3RleHQ+PHBhdGggZD0nTTIwIDU4SDE2Nicgc3Ryb2tlPScjYmJiJyBzdHJva2Utd2lkdGg9Jy4zJyBmaWxsPSdub25lJy8+PHRleHQgeD0nMTcnIHk9JzYwJyB0ZXh0LWFuY2hvcj0nZW5kJz40PC90ZXh0PjxwYXRoIGQ9J00yMCA0NkgxNjYnIHN0cm9rZT0nI2JiYicgc3Ryb2tlLXdpZHRoPScuMycgZmlsbD0nbm9uZScvPjx0ZXh0IHg9JzE3JyB5PSc0OCcgdGV4dC1hbmNob3I9J2VuZCc+NjwvdGV4dD48cGF0aCBkPSdNMjAgMzRIMTY2JyBzdHJva2U9JyNiYmInIHN0cm9rZS13aWR0aD0nLjMnIGZpbGw9J25vbmUnLz48dGV4dCB4PScxNycgeT0nMzYnIHRleHQtYW5jaG9yPSdlbmQnPjg8L3RleHQ+PHBhdGggZD0nTTIwIDIySDE2Nicgc3Ryb2tlPScjYmJiJyBzdHJva2Utd2lkdGg9Jy4zJyBmaWxsPSdub25lJy8+PHRleHQgeD0nMTcnIHk9JzI0JyB0ZXh0LWFuY2hvcj0nZW5kJz4xMDwvdGV4dD48cGF0aCBkPSdNMjAgMTBIMTY2JyBzdHJva2U9JyNiYmInIHN0cm9rZS13aWR0aD0nLjMnIGZpbGw9J25vbmUnLz48dGV4dCB4PScxNycgeT0nMTInIHRleHQtYW5jaG9yPSdlbmQnPjEyPC90ZXh0Pjx0ZXh0IHg9JzMnIHk9JzYnPsKwQzwvdGV4dD48cGF0aCBkPSdNMjAgOFY4MkgxNjYnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScuOCcgZmlsbD0nbm9uZScvPjxyZWN0IHg9JzM0JyB5PSczMi44MDAwMDAwMDAwMDAwMDQnIHdpZHRoPScyNCcgaGVpZ2h0PSc0OS4xOTk5OTk5OTk5OTk5OTYnIGZpbGw9JyM5YmI3ZDQnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScuNicvPjx0ZXh0IHg9JzQ2JyB5PSczMC44MDAwMDAwMDAwMDAwMDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtc2l6ZT0nNi41Jz44LDI8L3RleHQ+PHRleHQgeD0nNDYnIHk9JzkwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4xOTYxIGJpcyAxOTkwPC90ZXh0Pjx0ZXh0IHg9JzQ2JyB5PSc5NycgdGV4dC1hbmNob3I9J21pZGRsZSc+MzAgSmFocmU8L3RleHQ+PHJlY3QgeD0nODAnIHk9JzI2LjE5OTk5OTk5OTk5OTk5Nicgd2lkdGg9JzI0JyBoZWlnaHQ9JzU1LjgwMDAwMDAwMDAwMDAwNCcgZmlsbD0nIzVmODZhZCcgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9Jy42Jy8+PHRleHQgeD0nOTInIHk9JzI0LjE5OTk5OTk5OTk5OTk5NicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1zaXplPSc2LjUnPjksMzwvdGV4dD48dGV4dCB4PSc5MicgeT0nOTAnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjE5OTEgYmlzIDIwMjA8L3RleHQ+PHRleHQgeD0nOTInIHk9Jzk3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4zMCBKYWhyZTwvdGV4dD48cmVjdCB4PScxMzInIHk9JzIxLjQwMDAwMDAwMDAwMDAwNicgd2lkdGg9JzI0JyBoZWlnaHQ9JzYwLjU5OTk5OTk5OTk5OTk5NCcgZmlsbD0nI2ZmZmZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9Jy42JyBzdHJva2UtZGFzaGFycmF5PScyIDEuNScvPjx0ZXh0IHg9JzE0NCcgeT0nMTkuNDAwMDAwMDAwMDAwMDA2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXNpemU9JzYuNSc+MTAsMTwvdGV4dD48dGV4dCB4PScxNDQnIHk9JzkwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4yMDI1PC90ZXh0Pjx0ZXh0IHg9JzE0NCcgeT0nOTcnIHRleHQtYW5jaG9yPSdtaWRkbGUnPm51ciAxIEphaHI8L3RleHQ+PC9zdmc+",
+     "ratio": 0.5882,
+     "breite": 80,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 112,
+     "loesung": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was steht unten und was links? Lies die Werte der beiden 30-Jahre-Säulen ab. Wie groß ist der Unterschied?",
+     "loesung": "Unten die Zeiträume, links die Temperatur in Grad. 8,2 und 9,3 Grad, Unterschied 1,1 Grad.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Die Säule für 2025 ist gestrichelt. Warum zählt sie anders?",
+     "loesung": "Sie zeigt nur ein Jahr. Klima ist der Durchschnitt aus vielen Jahren.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Antworte Herrn Brr mit „weil“. Nenne auch etwas, das du für das Klima tun kannst.",
+     "loesung": "Zum Beispiel: Ein kalter Tag ist Wetter. Das Klima ist der Durchschnitt aus 30 Jahren, und er ist gestiegen, weil … Ich lüfte kurz statt lange.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4"
+    }
+   ]
+  }
+ ]
+}

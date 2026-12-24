@@ -1,0 +1,610 @@
+{
+ "thema": "sachunterricht/berufe",
+ "titel": "Darf Mia Zeitungen austragen? Welche Arbeit Kinder dürfen",
+ "kurz": "Die Kinder prüfen erfundene Fälle mit den Regeln des Jugendarbeitsschutzes, färben eine Tagesuhr und fragen, welches Kinderrecht dahintersteht.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Regeln zur Arbeit von Kindern an Alltagsfällen prüfen und dabei Wunsch und Schutzrecht abwägen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-22",
+    "t": "ausgewählte Rechte in konkreten Alltagssituationen analysieren und Begrenzungen und Kollisionen zwischen einzelnen Rechten reflektieren"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welche Arbeit Kinder machen dürfen und warum es dafür Regeln gibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Regeln auf dem Arbeitsblatt",
+     "mass": "richtig",
+     "inhalt": "die Zeiten ohne erlaubte Arbeit für Mia auf der Tagesuhr",
+     "op": "markieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "von 18 bis 8 Uhr und in der Unterrichtszeit mit dem Finger der Partnerin oder des Partners mitgezählt",
+     "erw": "mit der zusätzlichen Grenze von 2 Stunden in der erlaubten Zeit"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei fünf erfundenen Fällen",
+     "mass": "mit Bezug auf eine passende Regel oder einen Grund",
+     "inhalt": "die Erlaubnis einer Tätigkeit",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei den Fällen A bis C mit Ja oder Nein und Regelnummer",
+     "erw": "bei allen fünf Fällen und beim Grenzfall mit dem Rasenmähen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch",
+     "mass": "mit „weil“ und einem Beispiel",
+     "inhalt": "den Schutz hinter den Regeln",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem der Wörter Gesundheit, Schlaf oder Schule",
+     "erw": "mit dem Kinderrecht auf Schutz vor Ausbeutung oder auf Spielen und Erholen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Fall mit Mias Wunsch",
+     "mass": "fair",
+     "inhalt": "beide Seiten, den Wunsch und den Schutz,",
+     "op": "benennen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mia möchte …, aber …“",
+     "erw": "mit einem Vorschlag, der den Wunsch erlaubt erfüllt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Mia will Geld verdienen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erzählt: „Mia ist 13 Jahre alt, sie ist ausgedacht. Sie will Geld für ein Fahrrad verdienen. Ihr Plan: Jeden Morgen ab 6 Uhr Zeitungen austragen.“\nFragt: „Darf sie das? Zeigt Daumen hoch, Daumen quer oder Daumen runter.“\nSammelt Vermutungen und schreibt zwei davon an die Tafel.\nSagt: „Heute prüfen wir das und viele andere Fälle. Danach könnt ihr Mia eine Antwort geben.“",
+    "kinder": "Hören zu und zeigen mit dem Daumen.\nVermuten zum Beispiel: „Ja, wenn die Eltern es erlauben.“ „Nein, Kinder dürfen nicht arbeiten.“\nFragen vielleicht: „Darf ich auch Geld verdienen?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Mias Plan"
+     }
+    ],
+    "kommentar": "Der Fall trifft eine Frage, die Kinder selbst haben. Die Daumen zeigen, dass verschiedene Meinungen da sind, bevor eine Regel fällt."
+   },
+   {
+    "phase": "Die Regeln lesen und ordnen",
+    "min": 9,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Textarbeit",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt das Blatt und hängt die fünf Regelkarten an die Tafel.\nLässt Paare eine Regel vorlesen und mit eigenen Worten sagen.\nKlärt „grundsätzlich“: „Es gibt wenige Ausnahmen, sonst gilt das Verbot.“\nKlärt „Einverständnis“: „Die Eltern müssen Ja sagen.“\nSagt: „Diese Regeln stehen in Gesetzen. Sie gelten für Arbeit für Geld, nicht für das Helfen zu Hause.“\nZeigt am Ende eine Uhr mit 24 Stunden.",
+    "kinder": "Lesen zu zweit und erklären: „Ab 13 ist leichte Arbeit erlaubt, aber nicht länger als 2 Stunden.“\nFragen nach: „Was ist leichte Arbeit?“ und nennen Beispiele wie Zeitungen austragen oder Nachhilfe.\nSuchen auf der Uhr 18 Uhr und 8 Uhr.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Arbeitsblatt Seite 1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
+     }
+    ],
+    "kommentar": "Fünf kurze Regeln sind die Grundlage für alles Weitere. Wer sie in eigenen Worten sagt, kann sie an Fällen anwenden.",
+    "auftrag": [
+     "9 Minuten",
+     "Lest eure Regel und sagt sie mit eigenen Worten.",
+     "Zu zweit",
+     "Wörterkasten an der Tafel, Lehrkraft",
+     "Fertig, wenn ihr die Regel ohne Ablesen sagen könnt.",
+     "Jedes Paar sagt eine Regel vor.",
+     "Arbeitsblatt Seite 1, Regelkasten"
+    ]
+   },
+   {
+    "phase": "Die Tagesuhr",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt an der Uhr: „Jedes Feld ist eine Stunde, von 0 bis 24.“\nMacht ein Feld vor: „18 bis 19 Uhr. Darf Mia da arbeiten?“\nLässt die Kinder die Felder färben, erst rot, dann grün.\nFragt an den Tischen: „Warum ist 7 Uhr rot?“\nFragt Schnelle: „Wie viele grüne Stunden darf Mia davon nutzen?“\nZeigt die Lösung an der Dokumentenkamera.",
+    "kinder": "Suchen die Uhrzeiten, zählen die Felder und färben.\nBegründen: „7 Uhr ist rot, weil es vor dem Unterricht ist.“\nSagen bei der grünen Zeit: „Nur 2 Stunden davon.“\nBeantworten Mias Frage mit der Regelnummer.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Arbeitsblatt Seite 1"
+     },
+     {
+      "typ": "frei",
+      "name": "Rot- und Grünstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösung Tagesuhr"
+     }
+    ],
+    "kommentar": "Auf der Uhr wird aus zwei Verboten ein sichtbares Zeitfenster. Das Färben macht klar, dass vor und während der Schule derselbe Schutz gilt.",
+    "auftrag": [
+     "11 Minuten",
+     "Färbt die Uhr rot und grün.",
+     "Zu zweit, jedes Kind auf seinem Blatt",
+     "Regelkasten, Uhr an der Tafel",
+     "Fertig, wenn jedes Feld eine Farbe hat und die Frage zu Mia beantwortet ist.",
+     "Vergleich mit der Lösung",
+     "Tagesuhr und Aufgabe 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Färbt zuerst nur die Nacht von 18 bis 8 Uhr, dann die Schulzeit, mit dem Finger der Partnerin oder des Partners mitgezählt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schraffiert in der grünen Zeit, welche 2 Stunden Mia nehmen könnte, und begründet die Wahl."
+     }
+    ]
+   },
+   {
+    "phase": "Fälle prüfen",
+    "min": 12,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Liest die fünf Fälle vor und lässt Paare entscheiden.\nSagt: „Schreibt die Regelnummer dazu. Passt keine Regel, sagt, warum.“\nBespricht Fall D: „Ist Tischdecken Arbeit für Geld?“\nSammelt zu Fall C zwei Gründe: Alter und Unterricht.\nFragt: „Warum gibt es diese Regeln?“ und notiert die Wörter Gesundheit, Schlaf, Schule.\nLässt Schnelle den Grenzfall mit dem Rasenmähen beraten.",
+    "kinder": "Entscheiden, kreuzen an und nennen die Regel.\nSagen zum Beispiel: „B nicht, weil es nach 18 Uhr ist.“ „D ist erlaubt, das ist Helfen.“\nBegründen die Regeln: „Damit die Kinder schlafen und lernen können.“\nStreiten über Toms Rasenmähen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Arbeitsblatt Seite 2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Die Fälle unterscheiden sich in Alter, Uhrzeit und Art der Tätigkeit. So müssen die Kinder prüfen, welches Merkmal entscheidet.",
+    "auftrag": [
+     "12 Minuten",
+     "Entscheidet bei jedem Fall und schreibt die Regel dazu.",
+     "Zu zweit",
+     "Regelkasten, Uhr",
+     "Fertig, wenn alle fünf Fälle ein Kreuz und eine Regel haben.",
+     "Gespräch in der Klasse mit Lösungen",
+     "Arbeitsblatt Seite 2, Aufgabe 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeitet die Fälle A, B und C und zeigt die passende Regel mit dem Finger im Kasten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet alle fünf Fälle und den Grenzfall mit Tom und nennt, was man noch wissen müsste."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was sagen wir Mia?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt Mias Plan vom Anfang: „Was antwortet ihr Mia jetzt? Sie will ja ein Fahrrad.“\nSagt: „Die Kinderrechte sagen: Kinder haben ein Recht auf Schutz vor Ausbeutung. Sie dürfen auch lernen, spielen und sich erholen.“\nFragt: „Was ist Ausbeutung?“ und erklärt: „Jemand nutzt ein Kind für seine Arbeit aus und achtet nicht auf sein Wohl.“\nDaumenprobe: „Ich kann an einem Fall begründen, ob Arbeit erlaubt ist.“",
+    "kinder": "Antworten: „Du darfst, aber erst nach der Schule und nur 2 Stunden.“\nNennen Gründe und vergleichen mit ihrem Daumen vom Anfang.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Mias Plan"
+     }
+    ],
+    "kommentar": "Die Antwort verbindet den Wunsch mit dem Schutz. Die Kinder sehen, dass Regeln nicht nur verbieten, sondern auch Möglichkeiten lassen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mias erlaubter Wochenplan",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Fragt: „Mia darf höchstens 2 Stunden am Tag. Schreibt für Montag und Dienstag auf, wann sie austragen könnte und was sonst in ihrem Nachmittag Platz braucht.“",
+   "kinder": "Planen zu zweit, zum Beispiel: „Montag 15 bis 17 Uhr, danach Hausaufgaben.“\nPrüfen den Plan mit der Uhr.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zettel für den Wochenplan"
+    }
+   ],
+   "kommentar": "Der Schutz wird zum Planen benutzt. Lohnt sich, wenn die Fälle schnell gelöst sind; für das Stundenziel ist es nicht nötig."
+  },
+  "material": "Je Kind: Arbeitsblatt (2 Seiten), Rot- und Grünstift\nKarten: Mias Plan, 5 Regelkarten für die Tafel, Lösung der Tagesuhr und der Fälle für die Lehrkraft\nTafel, Dokumentenkamera\nFür die Reserve: je Paar 1 Zettel",
+  "notizen": "Plan B\n– Zeit knapp: Fall E nur besprechen.\n– Die Uhr ist zu schwer: an der Tafel gemeinsam färben, die Kinder färben nur die Felder von 18 bis 8 Uhr.\nErwartetes Ergebnis\n– Rot von 18 bis 13 Uhr, grün von 13 bis 18 Uhr, höchstens 2 Stunden davon.\n– Die Regeln werden hier vereinfacht. Es gibt Ausnahmen, die in der Stunde nicht gebraucht werden.\nSensibel\n– Niemand muss erzählen, ob er zu Hause mithilft oder Geld bekommt. Fälle mit erfundenen Kindern besprechen.\n– Wer im Familienbetrieb mithilft, wird nicht bewertet.",
+  "sachanalyse": "Wer ist ein Kind im Gesetz?\n– Nach dem Jugendarbeitsschutzgesetz ist die Beschäftigung von Kindern, also von unter 15-Jährigen, grundsätzlich verboten [[bpbjarb]]\n– Ab 13 Jahren sind mit Einwilligung der Sorgeberechtigten leichte, für Kinder geeignete Tätigkeiten erlaubt, etwa Zeitungen austragen, Nachhilfe oder Botengänge [[bpbkinarb]]\n– Diese Tätigkeiten sind auf bis zu zwei Stunden täglich begrenzt, nicht zwischen 18 und 8 Uhr und nicht vor oder während des Unterrichts [[bpbkinarb]]\nSchutz für Jugendliche\n– Das Gesetz schützt Jugendliche unter 18 in Ausbildung oder Arbeit, ihre Gesundheit und Entwicklung sollen nicht gefährdet werden [[bpbjarb]]\n– Es regelt unter anderem höchstens 40 Stunden in der Woche und acht am Tag, Ruhepausen und ein Verbot von Akkord- und Fließbandarbeit [[bpbjarb]]\n– Arbeitgeber müssen die Vorschriften einhalten, und das Gewerbeaufsichtsamt kontrolliert [[bpbjarb]]\nRechte\n– Niemand darf zu einer bestimmten Arbeit gezwungen werden, außer im Rahmen weniger Ausnahmen [[bpbart12]]\n– Kinder haben das Recht auf Schutz vor Gewalt, Missbrauch und Ausbeutung [[mkr 2]]\n– Kinder haben das Recht, zu spielen, sich zu erholen und künstlerisch tätig zu sein [[mkr 2]]\n– Kinder haben das Recht, zu lernen und eine Ausbildung zu machen, die ihren Fähigkeiten entspricht [[mkr 2]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Regeltexte lesen, kennen die Uhr mit vollen Stunden und wissen, dass Erwachsene für ihre Arbeit Geld bekommen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "volle Stunden bis 24 Uhr ablesen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Regel auf einen einfachen Fall anwenden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder dürfen gar nicht arbeiten, auch nicht helfen."
+    },
+    {
+     "t": "Wenn die Eltern Ja sagen, ist jede Arbeit erlaubt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fälle A bis C mit Regelnummern für Kinder, die langsam lesen",
+     "art": "diff"
+    },
+    {
+     "t": "Grenzfall und Wochenplan für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter grundsätzlich, Einwilligung und Ausbeutung mit Beispiel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Blätter doppelseitig drucken, Stifte bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Arbeitsblatt für jedes Kind drucken, Regelkarten ausdrucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Uhr mit 24 Stunden an die Tafel zeichnen oder das Blatt an die Dokumentenkamera legen",
+    "tage": 0
+   },
+   {
+    "t": "Eltern kurz informieren, dass über Regeln zur Kinderarbeit gesprochen wird",
+    "tage": 7
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Mias Plan",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mia, 13: Ich trage jeden Morgen ab 6 Uhr Zeitungen aus.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 14h44v36H10z'/><path d='M16 22h32M16 30h14M16 36h14M16 42h14M36 30h12v12H36z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Unter 15: Arbeit grundsätzlich verboten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ab 13: leichte Arbeit, höchstens 2 Stunden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nicht zwischen 18 Uhr und 8 Uhr.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nicht vor oder während des Unterrichts.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Azubis unter 18: höchstens 8 Stunden, kein Fließband.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösung Tagesuhr",
+    "art": "text",
+    "text": "Mia, 13, Unterricht 8 bis 13 Uhr\nrot: 18 Uhr bis 13 Uhr\ngrün: 13 Uhr bis 18 Uhr, davon höchstens 2 Stunden\nMia darf nicht um 6 Uhr austragen (Regel 3 und 4).\nMit Erlaubnis der Eltern darf sie am Nachmittag austragen."
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen zu den Fällen",
+    "art": "text",
+    "text": "A Ja: 13 Jahre, 16 Uhr, eine Stunde, Eltern einverstanden (Regel 2 und 3).\nB Nein: 19 Uhr liegt nach 18 Uhr (Regel 3).\nC Nein: unter 13 und während der Unterrichtszeit (Regel 1 und 4).\nD Ja: Helfen zu Hause ist keine Arbeit für Geld.\nE Nein: keine Fließbandarbeit für Jugendliche (Regel 5).\nTom: Er ist unter 13, hilft aber nur einmal aus Gefälligkeit. Das ist etwas anderes als eine regelmäßige Arbeit. Man muss genau hinschauen."
+   }
+  ],
+  "dida": {
+   "exemplar": "Mias Plan steht für alle Fälle, in denen ein Wunsch auf eine Schutzregel trifft. An Alter, Uhrzeit, Dauer und Art der Arbeit lernen die Kinder, wie man eine Regel auf einen neuen Fall anwendet.",
+   "gegenwart": "Kinder in Klasse 3 bekommen Taschengeld, helfen zu Hause und hören, dass Ältere sich etwas dazuverdienen. Ob sie selbst Geld verdienen dürfen, ist eine echte Frage, die sie selten beantwortet bekommen.",
+   "zukunft": "Später verdienen viele selbst Geld und beginnen eine Ausbildung. Wer Schutzregeln als etwas Verständliches erlebt hat, fragt nach ihnen und kann Rechte für sich und andere einfordern.",
+   "struktur": "Die Regeln hängen vom Alter ab und schützen Zeit für Schlaf, Schule und Erholung. Drei Merkmale entscheiden: wie alt, wann am Tag und welche Arbeit. Helfen zu Hause liegt außerhalb dieser Arbeit für Geld.",
+   "zugang": "Ein erfundenes Kind mit einem sehr verständlichen Wunsch macht die Regel fragwürdig. Die Tagesuhr übersetzt Sätze in eine sichtbare Fläche, die man vergleichen kann.",
+   "bildung": "Die Kinder erfahren, dass Schutzregeln nicht gegen sie gerichtet sind, sondern Raum für Lernen und Erholung sichern. Sie erleben sich als Menschen mit Rechten, die man begründen kann.",
+   "reduktion": "Ausgewählt sind die Grundregeln für Kinder und je eine für Jugendliche. Ausnahmen, etwa für Filme oder landwirtschaftliche Familienbetriebe, bleiben weg. Das Verbot wird mit dem Wort „grundsätzlich“ so erklärt, dass die Vereinfachung ehrlich bleibt.",
+   "lernaufgabe": "„Darf Mia das? Prüft es mit den Regeln und gebt ihr eine Antwort, die ihren Wunsch ernst nimmt.“ Die Aufgabe verlangt, mehrere Merkmale zugleich zu beachten und eine eigene Antwort zu formulieren.",
+   "methodik": "Die Vermutung kommt vor den Regeln, damit die Kinder sie prüfen können. Die Tagesuhr steht vor den Fällen, weil sie das Zeitfenster anschaulich macht. Die Fälle wechseln Alter, Zeit und Art, damit niemand nur das erste Merkmal abliest.",
+   "diff": "Alle färben die Uhr und prüfen Fälle. Basis hat Fälle A bis C und zählt mit dem Finger der Partnerin oder des Partners. Erweitert plant die zwei Stunden und berät den Grenzfall. Die Lehrkraft entscheidet bei der Uhr: Wer nach drei Minuten kein Feld gefärbt hat, beginnt mit der Nacht.",
+   "schwierig": "18 Uhr wird als 8 Uhr abends verwechselt: an der Uhr zeigen und abzählen. Kinder lesen die Regel als „Kinder dürfen nichts“: auf Fall D zeigen und fragen, ob das Arbeit für Geld ist. Ein Kind erzählt von Arbeit zu Hause: anhören, nicht bewerten und zum erfundenen Fall zurücklenken.",
+   "momente": "Beim Färben: Erklärt ein Kind, warum 7 Uhr rot ist? Bei Fall C: Nennt es zwei Gründe? Im Kreis: Verbindet die Antwort an Mia Wunsch und Schutz in einem Satz?"
+  },
+  "ziele": [
+   "Der Schüler kann mit den Regeln auf dem Arbeitsblatt richtig die Zeiten ohne erlaubte Arbeit für Mia auf der Tagesuhr markieren.",
+   "Der Schüler kann bei fünf erfundenen Fällen mit Bezug auf eine passende Regel oder einen Grund die Erlaubnis einer Tätigkeit beurteilen.",
+   "Der Schüler kann im Gespräch mit „weil“ und einem Beispiel den Schutz hinter den Regeln erklären.",
+   "Der Schüler kann beim Fall mit Mias Wunsch fair beide Seiten, den Wunsch und den Schutz, benennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Darf Mia das? Tagesuhr und Fälle",
+   "s": {
+    "titel": "Darf Mia das?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Regeln für Arbeit bei Kindern und Jugendlichen",
+     "text": "**1** Wer unter 15 Jahre alt ist, darf grundsätzlich nicht arbeiten.\n**2** Ab 13 Jahren sind mit Erlaubnis der Eltern leichte Arbeiten erlaubt, höchstens 2 Stunden am Tag.\n**3** Dabei nicht zwischen 18 Uhr und 8 Uhr.\n**4** Nicht vor und nicht während des Unterrichts.\n**5** Jugendliche in der Ausbildung: meist höchstens 8 Stunden am Tag, kein Fließband.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Mia ist 13. Ihr Unterricht geht von 8 bis 13 Uhr. Male rot an, wann sie nicht für Geld arbeiten darf. Male grün an, wann es erlaubt ist.",
+     "loesung": "Rot 18 bis 13 Uhr, grün 13 bis 18 Uhr.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' width='600' height='600' font-family='Arial' stroke-width='2'><path d='M300 65A235 235 0 0 1 361 73L325 208A95 95 0 0 0 300 205Z' fill='white' stroke='black'/><path d='M361 73A235 235 0 0 1 418 96L348 218A95 95 0 0 0 325 208Z' fill='white' stroke='black'/><path d='M418 96A235 235 0 0 1 466 134L367 233A95 95 0 0 0 348 218Z' fill='white' stroke='black'/><path d='M466 134A235 235 0 0 1 504 182L382 252A95 95 0 0 0 367 233Z' fill='white' stroke='black'/><path d='M504 182A235 235 0 0 1 527 239L392 275A95 95 0 0 0 382 252Z' fill='white' stroke='black'/><path d='M527 239A235 235 0 0 1 535 300L395 300A95 95 0 0 0 392 275Z' fill='white' stroke='black'/><path d='M535 300A235 235 0 0 1 527 361L392 325A95 95 0 0 0 395 300Z' fill='white' stroke='black'/><path d='M527 361A235 235 0 0 1 504 418L382 348A95 95 0 0 0 392 325Z' fill='white' stroke='black'/><path d='M504 418A235 235 0 0 1 466 466L367 367A95 95 0 0 0 382 348Z' fill='white' stroke='black'/><path d='M466 466A235 235 0 0 1 418 504L348 382A95 95 0 0 0 367 367Z' fill='white' stroke='black'/><path d='M418 504A235 235 0 0 1 361 527L325 392A95 95 0 0 0 348 382Z' fill='white' stroke='black'/><path d='M361 527A235 235 0 0 1 300 535L300 395A95 95 0 0 0 325 392Z' fill='white' stroke='black'/><path d='M300 535A235 235 0 0 1 239 527L275 392A95 95 0 0 0 300 395Z' fill='white' stroke='black'/><path d='M239 527A235 235 0 0 1 183 504L253 382A95 95 0 0 0 275 392Z' fill='white' stroke='black'/><path d='M183 504A235 235 0 0 1 134 466L233 367A95 95 0 0 0 253 382Z' fill='white' stroke='black'/><path d='M134 466A235 235 0 0 1 96 418L218 348A95 95 0 0 0 233 367Z' fill='white' stroke='black'/><path d='M96 418A235 235 0 0 1 73 361L208 325A95 95 0 0 0 218 348Z' fill='white' stroke='black'/><path d='M73 361A235 235 0 0 1 65 300L205 300A95 95 0 0 0 208 325Z' fill='white' stroke='black'/><path d='M65 300A235 235 0 0 1 73 239L208 275A95 95 0 0 0 205 300Z' fill='white' stroke='black'/><path d='M73 239A235 235 0 0 1 96 182L218 252A95 95 0 0 0 208 275Z' fill='white' stroke='black'/><path d='M96 182A235 235 0 0 1 134 134L233 233A95 95 0 0 0 218 252Z' fill='white' stroke='black'/><path d='M134 134A235 235 0 0 1 182 96L252 218A95 95 0 0 0 233 233Z' fill='white' stroke='black'/><path d='M182 96A235 235 0 0 1 239 73L275 208A95 95 0 0 0 252 218Z' fill='white' stroke='black'/><path d='M239 73A235 235 0 0 1 300 65L300 205A95 95 0 0 0 275 208Z' fill='white' stroke='black'/><text x='300' y='42' font-size='28' text-anchor='middle'>0</text><text x='369' y='51' font-size='28' text-anchor='middle'>1</text><text x='434' y='78' font-size='28' text-anchor='middle'>2</text><text x='489' y='120' font-size='28' text-anchor='middle'>3</text><text x='531' y='176' font-size='28' text-anchor='middle'>4</text><text x='558' y='240' font-size='28' text-anchor='middle'>5</text><text x='567' y='309' font-size='28' text-anchor='middle'>6</text><text x='558' y='378' font-size='28' text-anchor='middle'>7</text><text x='531' y='442' font-size='28' text-anchor='middle'>8</text><text x='489' y='498' font-size='28' text-anchor='middle'>9</text><text x='434' y='540' font-size='28' text-anchor='middle'>10</text><text x='369' y='567' font-size='28' text-anchor='middle'>11</text><text x='300' y='576' font-size='28' text-anchor='middle'>12</text><text x='231' y='567' font-size='28' text-anchor='middle'>13</text><text x='167' y='540' font-size='28' text-anchor='middle'>14</text><text x='111' y='498' font-size='28' text-anchor='middle'>15</text><text x='69' y='442' font-size='28' text-anchor='middle'>16</text><text x='42' y='378' font-size='28' text-anchor='middle'>17</text><text x='33' y='309' font-size='28' text-anchor='middle'>18</text><text x='42' y='240' font-size='28' text-anchor='middle'>19</text><text x='69' y='175' font-size='28' text-anchor='middle'>20</text><text x='111' y='120' font-size='28' text-anchor='middle'>21</text><text x='166' y='78' font-size='28' text-anchor='middle'>22</text><text x='231' y='51' font-size='28' text-anchor='middle'>23</text><text x='300' y='292' font-size='30' text-anchor='middle'>Meine</text><text x='300' y='330' font-size='30' text-anchor='middle'>Tagesuhr</text></svg>",
+     "ratio": 1,
+     "breite": 48,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' width='600' height='600' font-family='Arial' stroke-width='2'><path d='M300 65A235 235 0 0 1 361 73L325 208A95 95 0 0 0 300 205Z' fill='%23f29c94' stroke='black'/><path d='M361 73A235 235 0 0 1 418 96L348 218A95 95 0 0 0 325 208Z' fill='%23f29c94' stroke='black'/><path d='M418 96A235 235 0 0 1 466 134L367 233A95 95 0 0 0 348 218Z' fill='%23f29c94' stroke='black'/><path d='M466 134A235 235 0 0 1 504 182L382 252A95 95 0 0 0 367 233Z' fill='%23f29c94' stroke='black'/><path d='M504 182A235 235 0 0 1 527 239L392 275A95 95 0 0 0 382 252Z' fill='%23f29c94' stroke='black'/><path d='M527 239A235 235 0 0 1 535 300L395 300A95 95 0 0 0 392 275Z' fill='%23f29c94' stroke='black'/><path d='M535 300A235 235 0 0 1 527 361L392 325A95 95 0 0 0 395 300Z' fill='%23f29c94' stroke='black'/><path d='M527 361A235 235 0 0 1 504 418L382 348A95 95 0 0 0 392 325Z' fill='%23f29c94' stroke='black'/><path d='M504 418A235 235 0 0 1 466 466L367 367A95 95 0 0 0 382 348Z' fill='%23f29c94' stroke='black'/><path d='M466 466A235 235 0 0 1 418 504L348 382A95 95 0 0 0 367 367Z' fill='%23f29c94' stroke='black'/><path d='M418 504A235 235 0 0 1 361 527L325 392A95 95 0 0 0 348 382Z' fill='%23f29c94' stroke='black'/><path d='M361 527A235 235 0 0 1 300 535L300 395A95 95 0 0 0 325 392Z' fill='%23f29c94' stroke='black'/><path d='M300 535A235 235 0 0 1 239 527L275 392A95 95 0 0 0 300 395Z' fill='%23f29c94' stroke='black'/><path d='M239 527A235 235 0 0 1 183 504L253 382A95 95 0 0 0 275 392Z' fill='%23a9d99a' stroke='black'/><path d='M183 504A235 235 0 0 1 134 466L233 367A95 95 0 0 0 253 382Z' fill='%23a9d99a' stroke='black'/><path d='M134 466A235 235 0 0 1 96 418L218 348A95 95 0 0 0 233 367Z' fill='%23a9d99a' stroke='black'/><path d='M96 418A235 235 0 0 1 73 361L208 325A95 95 0 0 0 218 348Z' fill='%23a9d99a' stroke='black'/><path d='M73 361A235 235 0 0 1 65 300L205 300A95 95 0 0 0 208 325Z' fill='%23a9d99a' stroke='black'/><path d='M65 300A235 235 0 0 1 73 239L208 275A95 95 0 0 0 205 300Z' fill='%23f29c94' stroke='black'/><path d='M73 239A235 235 0 0 1 96 182L218 252A95 95 0 0 0 208 275Z' fill='%23f29c94' stroke='black'/><path d='M96 182A235 235 0 0 1 134 134L233 233A95 95 0 0 0 218 252Z' fill='%23f29c94' stroke='black'/><path d='M134 134A235 235 0 0 1 182 96L252 218A95 95 0 0 0 233 233Z' fill='%23f29c94' stroke='black'/><path d='M182 96A235 235 0 0 1 239 73L275 208A95 95 0 0 0 252 218Z' fill='%23f29c94' stroke='black'/><path d='M239 73A235 235 0 0 1 300 65L300 205A95 95 0 0 0 275 208Z' fill='%23f29c94' stroke='black'/><text x='300' y='42' font-size='28' text-anchor='middle'>0</text><text x='369' y='51' font-size='28' text-anchor='middle'>1</text><text x='434' y='78' font-size='28' text-anchor='middle'>2</text><text x='489' y='120' font-size='28' text-anchor='middle'>3</text><text x='531' y='176' font-size='28' text-anchor='middle'>4</text><text x='558' y='240' font-size='28' text-anchor='middle'>5</text><text x='567' y='309' font-size='28' text-anchor='middle'>6</text><text x='558' y='378' font-size='28' text-anchor='middle'>7</text><text x='531' y='442' font-size='28' text-anchor='middle'>8</text><text x='489' y='498' font-size='28' text-anchor='middle'>9</text><text x='434' y='540' font-size='28' text-anchor='middle'>10</text><text x='369' y='567' font-size='28' text-anchor='middle'>11</text><text x='300' y='576' font-size='28' text-anchor='middle'>12</text><text x='231' y='567' font-size='28' text-anchor='middle'>13</text><text x='167' y='540' font-size='28' text-anchor='middle'>14</text><text x='111' y='498' font-size='28' text-anchor='middle'>15</text><text x='69' y='442' font-size='28' text-anchor='middle'>16</text><text x='42' y='378' font-size='28' text-anchor='middle'>17</text><text x='33' y='309' font-size='28' text-anchor='middle'>18</text><text x='42' y='240' font-size='28' text-anchor='middle'>19</text><text x='69' y='175' font-size='28' text-anchor='middle'>20</text><text x='111' y='120' font-size='28' text-anchor='middle'>21</text><text x='166' y='78' font-size='28' text-anchor='middle'>22</text><text x='231' y='51' font-size='28' text-anchor='middle'>23</text><text x='300' y='292' font-size='30' text-anchor='middle'>Meine</text><text x='300' y='330' font-size='30' text-anchor='middle'>Tagesuhr</text></svg>",
+       "ratio": 1
+      }
+     ]
+    },
+    {
+     "anw": "Darf Mia um 6 Uhr Zeitungen austragen? Antworte und nenne die Nummer der Regel.",
+     "loesung": "Nein, Regel 3 und 4.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Erlaubt? Kreuze an. Schreibe die Regelnummer oder einen Grund dazu.",
+     "loesung": "Siehe Tabelle.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Fall",
+       "Ja",
+       "Nein",
+       "Regel oder Grund"
+      ],
+      [
+       "A  Ben, 13, gibt um 16 Uhr Nachhilfe. Die Eltern sagen Ja.",
+       "[x]",
+       "",
+       "[2, 3]"
+      ],
+      [
+       "B  Aylin, 14, soll um 19 Uhr Botengänge machen.",
+       "",
+       "[x]",
+       "[3]"
+      ],
+      [
+       "C  Finn, 10, soll jeden Vormittag am Marktstand verkaufen.",
+       "",
+       "[x]",
+       "[1, 4]"
+      ],
+      [
+       "D  Lea, 9, deckt zu Hause den Tisch.",
+       "[x]",
+       "",
+       "[Helfen]"
+      ],
+      [
+       "E  Jonas, 16, Azubi, soll am Fließband arbeiten.",
+       "",
+       "[x]",
+       "[5]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 15,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,16,16,38",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Für Schnelle: Tom, 12, mäht einmal den Rasen der Nachbarin und bekommt 5 Euro. Warum ist das schwer zu entscheiden?",
+     "loesung": "Er hilft nur einmal. Das ist keine regelmäßige Arbeit.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum gibt es solche Regeln? Schreibe einen Satz mit „weil“.",
+     "loesung": "Weil Kinder gesund bleiben und lernen sollen.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ],
+ "quellenThemen": [
+  "sachunterricht/kinderrechte"
+ ]
+}

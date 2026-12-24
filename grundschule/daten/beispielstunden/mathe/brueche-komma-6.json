@@ -1,0 +1,696 @@
+{
+ "thema": "mathe/brueche-komma",
+ "titel": "3,48 m + 4,3 m = 7,51 m? Wir legen nach und finden den Fehler",
+ "kurz": "Die Kinder legen 3,48 m und 4,3 m Schnur aus, finden eigene Rechenwege und erklären auf Plakaten, warum 7,51 m falsch ist.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit Größen in Sach- und Problemaufgaben rechnen und dabei die Stellen der Kommaschreibweise deuten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-13",
+    "t": "mit Größen in Sach- und Problemaufgaben rechnen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finde ich heraus, was die Ziffern hinter dem Komma zählen, damit ich richtig addieren kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Schnur und Maßband",
+     "mass": "auf wenige Zentimeter genau",
+     "inhalt": "die Längen 3,48 m und 4,3 m",
+     "op": "ablegen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Festhalten der Null und gemeinsames Ablesen mit dem Partnerkind",
+     "erw": "und dabei die Gesamtlänge vorher berechnen und eine Abweichung erklären"
+    },
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in Zentimetern, in zwei Einheiten oder in der Stellentafel",
+     "mass": "richtig",
+     "inhalt": "Längen, Gewichte und Geldbeträge in Kommaschreibweise",
+     "op": "addieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Umwandeln in die kleinere Einheit",
+     "erw": "auf zwei verschiedenen Wegen und mit einem Vergleich der Wege"
+    },
+    "pk": [
+     "Mathematisch darstellen"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Rechenfehler 7,51 m",
+     "mass": "mit den Wörtern Meter, Dezimeter und Zentimeter",
+     "inhalt": "seine Ursache",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Spalten der Stellentafel",
+     "erw": "und dazu eine Regel formulieren, die auch für Gewichte gilt"
+    },
+    "pk": [
+     "Mathematisch argumentieren"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an selbst geprüften Aufgaben",
+     "mass": "begründet",
+     "inhalt": "",
+     "op": "entscheiden",
+     "nach": "wann „Vor dem Komma plus, nach dem Komma plus“ zufällig stimmt und wann nicht"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "an zwei vorgegebenen Aufgaben durch Nachrechnen in Zentimetern",
+     "erw": "an zwei selbst erfundenen Aufgaben mit einer Begründung zu den Stellen"
+    },
+    "pk": [
+     "Mathematisch argumentieren"
+    ]
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Ergebnisse, eine Aufgabe",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt zwei Rechnungen untereinander an die Tafel und wartet: „Jona: 3,48 m + 4,3 m = 7,51 m. Nele: 3,48 m + 4,3 m = 7,78 m.“\nSagt: „Beide Kinder sind erfunden, beide haben sorgfältig gerechnet. Wer hat recht? Überschlage und schreibe deinen Namen und deine Wahl auf den Zettel.“\nSammelt die Zettel in zwei Dosen und zählt laut, ohne zu verraten, wer richtig liegt.\nFragt: „Reicht ein Überschlag in ganzen Metern, um es zu entscheiden?“\nNennt das Ziel: „Heute legen wir die Längen wirklich aus und finden heraus, was die Zahlen hinter dem Komma zählen.“",
+    "kinder": "Überschlagen: „3 m und 4 m sind 7 m, dazu noch ein bisschen.“\nEntscheiden sich geheim.\nMerken: „Beide Ergebnisse liegen zwischen 7 m und 8 m.“\nSchlagen vor: „Nachmessen!“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild Einstieg"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 kleiner Zettel, 2 Dosen"
+     }
+    ],
+    "kommentar": "Weil ein Überschlag in ganzen Metern beide Ergebnisse zulässt, muss genau hingeschaut werden. Die geheime Wahl macht den Fehler zur Frage jedes Kindes."
+   },
+   {
+    "phase": "Nachlegen: Die Schnur entscheidet",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt sechs Vierergruppen ein und gibt Rollenkarten.\nSagt: „Bevor ihr schneidet, füllt euren Messzettel aus: Wie viel Meter und wie viel Zentimeter sind das?“ Kontrolliert nicht und verbessert nichts.\nZeigt im Flur jeder Gruppe eine Bahn mit Startstrich aus Kreppband.\nSagt: „Messt jede Schnur ab, schneidet sie, legt beide ohne Lücke hintereinander und messt das Ganze.“\nFragt beim Herumgehen: „Wo ist bei euch die Null? Was habt ihr als 4,3 m abgemessen?“",
+    "kinder": "Schreiben „3 m 48 cm“ und zum Beispiel „4 m 30 cm“ oder „4 m 3 cm“.\nMessen ab der Null, schneiden, legen die Stücke aneinander und kleben sie fest.\nLesen die Gesamtlänge ab und schreiben sie auf den Messzettel.\nVergleichen mit den Nachbarbahnen: „Unsere ist länger!“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Messzettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 9 m Paketschnur, 1 Maßband von mindestens 8 m, 1 Schere, Kreppband"
+     }
+    ],
+    "kommentar": "Das Ergebnis ist am Boden zu sehen: 7,78 m und 7,51 m unterscheiden sich um 27 cm. Wer 4,3 m als 4 m 3 cm abmisst, sieht den Unterschied zu den anderen Bahnen.",
+    "auftrag": [
+     "20 Minuten",
+     "Legt 3,48 m und 4,3 m hintereinander und messt, wie lang beide zusammen sind.",
+     "In der Vierergruppe mit den Rollen auf den Karten",
+     "Messzettel und Maßband",
+     "Fertig, wenn die Gesamtlänge auf dem Zettel steht.",
+     "Vergleich mit den Nachbarbahnen",
+     "Messzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Halten die Null fest und lesen die Meter und Zentimeter am Maßband ab, ein Partnerkind zählt mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Berechnen vor dem Messen, wie lang beide Stücke zusammen sein müssten, und erklären eine Abweichung."
+     }
+    ]
+   },
+   {
+    "phase": "Eigene Wege: Rechenkonferenz",
+    "min": 20,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Schreibt an, was die Bahnen zeigen, und fragt: „Wie bekommt man das durch Rechnen heraus?“\nVerteilt Blatt 1 und die Hilfekarten: „Zuerst allein an Aufgabe 1 und 2, dann vergleicht ihr in der Gruppe.“\nFragt in den Konferenzen: „Was bedeutet die 3 in 4,3 m? Und was die 4 in 3,48 m?“\nBittet jede Gruppe, sich auf den Weg zu einigen, an dem man den Fehler am besten sieht.",
+    "kinder": "Rechnen allein: 348 cm + 430 cm = 778 cm, oder 3 m + 4 m und 48 cm + 30 cm, oder spaltenweise in der Stellentafel.\nZeigen sich die Wege und finden: „4,3 m sind 4 m und 3 dm, also 30 cm.“\nSehen am Fehler: „Bei 7,51 hat man 48 und 3 addiert.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Hilfekarte Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Lösungen"
+     },
+     {
+      "typ": "frei",
+      "name": "Messzettel der Gruppe"
+     }
+    ],
+    "kommentar": "Die Wege werden erst nach dem Messen gebraucht. So prüft jeder Rechenweg etwas, das am Boden schon zu sehen ist.",
+    "auftrag": [
+     "20 Minuten",
+     "Rechnet 3,48 m + 4,3 m und zeigt, warum 7,51 m falsch ist.",
+     "Erst allein, dann in der Vierergruppe",
+     "Stellentafel auf dem Blatt und Hilfekarte",
+     "Fertig, wenn ihr einen Weg gemeinsam erklären könnt.",
+     "Das Ergebnis passt zur Bahn am Boden.",
+     "Blatt 1, Aufgaben 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rechnen mit der Hilfekarte alles in Zentimeter um, addieren und wandeln in Meter zurück."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnen auf zwei Wegen, einen davon in der Stellentafel, und vergleichen, welcher den Fehler zeigt."
+     }
+    ]
+   },
+   {
+    "phase": "Plakat: So passiert es nicht",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation",
+     "Galeriegang"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe einen Plakatbogen und hängt die Vorlage an: falsche Rechnung, Fehlerstelle, richtiger Weg, ein Satz.\nSagt: „Ein Kind aus einer anderen Klasse soll euer Plakat verstehen.“\nLässt die Plakate an die Wand hängen und jedes Kind still an zwei fremden Plakaten lesen.\nFragt: „Welcher Satz hat es dir am klarsten gemacht?“",
+    "kinder": "Schreiben die falsche Rechnung groß auf und streichen sie durch.\nMarkieren die 3 nach dem Komma und schreiben: „Sie zählt Dezimeter, also 30 cm.“\nZeichnen die Stellentafel oder die zwei Schnüre dazu.\nLesen beim Rundgang und zeigen auf einen Satz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Plakatvorlage"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Plakatbögen A3, Filzstifte, Kreppband"
+     }
+    ],
+    "kommentar": "Wer den Fehler für andere erklärt, muss die Stellen benennen und kann sich nicht mit dem richtigen Ergebnis begnügen.",
+    "auftrag": [
+     "12 Minuten",
+     "Gestaltet ein Plakat, das den Fehler 7,51 m erklärt.",
+     "In der Vierergruppe",
+     "Vorlage an der Tafel und das eigene Blatt",
+     "Fertig, wenn alle vier Teile darauf sind.",
+     "Lesen beim Rundgang",
+     "Plakat „So passiert es nicht“"
+    ]
+   },
+   {
+    "phase": "Übertragen: Gewicht, Geld und ein Trick",
+    "min": 20,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sagt: „Der gleiche Gedanke muss auch bei Kilogramm und Euro tragen.“ Verweist auf die Aufgaben 3 bis 5.\nSchreibt nach zehn Minuten an: „Jonas Trick: Zahl vor dem Komma plus Zahl vor dem Komma, danach genauso.“\nFragt: „Stimmt der Trick bei 3,40 m + 4,35 m? Und bei 2,60 m + 1,70 m? Rechnet in Zentimetern nach.“\nSammelt die Begründungen: „Wann geht es gut, wann nicht?“",
+    "kinder": "Rechnen 135 cm + 80 cm = 215 cm = 2,15 m, 2500 g + 750 g = 3250 g = 3,25 kg, 500 ct − 135 ct = 365 ct = 3,65 €.\nPrüfen den Trick: 7,75 m stimmt, 3,130 m stimmt nicht, denn richtig sind 4,30 m.\nBegründen: „Er klappt, wenn beide Zahlen gleich viele Stellen haben und hinten kein neuer Meter entsteht.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Erfinderkarte Erweitert"
+     }
+    ],
+    "kommentar": "Die Regel wird nicht nur für Längen geübt. Der zufällig richtige Fall zeigt, warum man sich auf den Trick nicht verlassen darf.",
+    "auftrag": [
+     "20 Minuten",
+     "Rechnet in der kleineren Einheit und prüft Jonas Trick.",
+     "Zu zweit",
+     "Hilfekarte und Stellentafel",
+     "Fertig, wenn Aufgabe 5 begründet ist.",
+     "Nachrechnen in Zentimetern",
+     "Blatt 1, Aufgaben 3 bis 5"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lösen Aufgabe 3 und 4 mit Umrechnen und prüfen den Trick an den beiden vorgegebenen Aufgaben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfinden mit der Erfinderkarte je eine Aufgabe, bei der der Trick stimmt und eine, bei der er versagt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer hatte recht?",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt die Zettel vom Anfang zurück: „Dreh deinen Zettel um. Schreibe: Richtig ist …, weil die 3 in 4,3 m … zählt.“\nHängt das Ergebnis der Bahnen neben die beiden Rechnungen.\nFragt: „Was machst du morgen als Erstes, bevor du zwei Kommazahlen addierst?“",
+    "kinder": "Schreiben ihren Satz.\nSagen zum Beispiel: „Ich schaue, was jede Stelle zählt“, oder „Ich rechne erst in Zentimeter um“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel vom Einstieg"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf den eigenen Zettel zeigt jedem Kind, ob und warum sich seine Antwort geändert hat."
+   }
+  ],
+  "material": "6 Gruppen: je 9 m Paketschnur, 1 Maßband (mindestens 8 m, zum Beispiel aus der Sporthalle), 1 Schere, 1 Rolle Kreppband\n6 Plakatbögen A3, Filzstifte\n2 Dosen, je Kind 1 kleiner Zettel\nBlatt 1 für alle Kinder",
+  "notizen": "Organisation\n– Flur oder Aula für sechs Bahnen von 8 m vorher ansehen. Fluchtwege bleiben frei.\n– Schnüre festkleben, niemand läuft darüber.\n– Scheren werden sitzend benutzt und zurückgelegt.\nErwartete Ergebnisse\n– Die Bahnen zeigen 7,78 m, wenige Zentimeter Abweichung sind normal.\n– Misst eine Gruppe 4,03 m als zweite Schnur, kommt sie auf 7,51 m. Die Bahn bleibt liegen und wird in Phase 3 mit den anderen verglichen.\nPlan B\n– Kein Flur frei: Jede Gruppe misst mit Zehntelmaßen (10 cm Schnur für 1 m) und legt die Stücke auf dem Tisch.\n– Zeit knapp: Plakat nur mit Teil 1, 2 und 4.",
+  "sachanalyse": "Der Fehler beim Addieren\n– Vor der Behandlung der Dezimalbrüche löste rund die Hälfte befragter Sechstklässler 3,48 m + 4,3 m mit 7,51 [[pwb 226]]\n– Die Strategie, Teile vor und nach dem Komma getrennt zu verrechnen, kann ohne Stellenwertübergänge und bei gleich vielen Nachkommastellen richtige Ergebnisse liefern [[pwb 226]]\n– Deshalb ist diese Fehlerstrategie besonders intuitiv und robust [[pwb 226]]\n– Sie soll sorgfältig thematisiert und richtigen Wegen anschaulich gegenübergestellt werden [[pwb 226]]\nWas das Komma trennt\n– In der Grundschule wirkt das Komma meist wie eine Trennmarke zwischen Einheit und Untereinheit, das begünstigt den Fehler [[pwb 175]]\n– Eine einheitenbasierte Stellenwerttafel mit m, dm, cm und mm kann eine Brücke zwischen Größen und Dezimalbrüchen bilden [[pwb 175]]\n– 1,5 m und 1,50 m sind mathematisch gleich lang, denn 1 m und 5 dm sind 1 m und 50 cm [[pwb 192]]\n– Angehängte Endnullen rechts vom Komma ändern die Größe der Zahl nicht [[pwb 182]]\nRechenwege\n– Man kann in getrennten Einheiten rechnen oder alles in die kleinste Einheit umwandeln [[pwb 221–222]]\n– Die Schreibweise in zwei Einheiten kann die falsche Vorstellung vom Komma begünstigen [[pwb 221–222]]\n– Häufige Aufgaben mit gleich vielen Nachkommastellen sind Sonderfälle, die den Fehler festigen können [[pwb 221–222]]\n– Strategien, die die ganze Zahl in Gebrauch nehmen, beugen dem Fehler vermutlich eher vor als frühes stellenweises Rechnen [[pwb 226]]",
+  "lernvoraussetzungen": "Die Kinder messen Längen in Metern und Zentimetern, kennen die Kommaschreibweise bei Größen und addieren Zahlen bis zur Tausend sicher. Das Rechnen mit unterschiedlich vielen Nachkommastellen ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "1 m = 100 cm und 1 m = 10 dm anwenden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "ein Maßband an der Null anlegen und ablesen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe eine Rolle übernehmen und abwechselnd sprechen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was hinter dem Komma steht, ist eine eigene Zahl, die man getrennt addiert.",
+     "b": [
+      "pwb",
+      "226"
+     ]
+    },
+    {
+     "t": "3 m 7 cm und 3,7 m sind gleich.",
+     "b": [
+      "pwb",
+      "175"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Umrechnen in Zentimeter mit der Hilfekarte für Kinder, die noch unsicher mit Dezimetern sind",
+     "art": "diff"
+    },
+    {
+     "t": "eigene Aufgaben erfinden und Trickfälle begründen für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Die 3 zählt …, weil …“",
+     "art": "sprache"
+    },
+    {
+     "t": "Schnüre, Maßbänder und Messzettel in sechs Tüten vorbereiten",
+     "art": "material"
+    },
+    {
+     "t": "Bahnen im Flur vorher mit Startstrich markieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Flur oder Aula für sechs Bahnen von 8 m klären",
+    "tage": 2
+   },
+   {
+    "t": "6 Maßbänder von mindestens 8 m und 60 m Paketschnur besorgen",
+    "tage": 2
+   },
+   {
+    "t": "Messzettel, Rollen- und Hilfekarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Startstriche im Flur mit Kreppband kleben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild Einstieg",
+    "art": "text",
+    "text": "Jona:  3,48 m + 4,3 m = 7,51 m\nNele:  3,48 m + 4,3 m = 7,78 m\n\nWer hat recht? Überschlage!"
+   },
+   {
+    "id": "k2",
+    "name": "Messzettel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schnur 1: 3,48 m\n= ___ m ___ cm\nSchnur 2: 4,3 m\n= ___ m ___ cm\nZusammen gemessen:\n___ m ___ cm",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Null halten\nSchnur an die Null",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Abrollen\nund schneiden",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     },
+     {
+      "v": "Ablesen\nam Maßband",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Aufschreiben\nauf den Zettel",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Hilfekarte Basis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 m = 10 dm = 100 cm\n\n3,48 m = 3 m 4 dm 8 cm\n\n4,3 m = 4 m ___ dm ___ cm\n\nRechne in cm.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Plakatvorlage",
+    "art": "text",
+    "text": "So passiert es nicht\n1. Die falsche Rechnung: 3,48 m + 4,3 m = 7,51 m\n2. Hier ist der Fehler: ______\n3. So ist es richtig (Stellentafel oder cm)\n4. Unser Satz: Die 3 in 4,3 m zählt ______"
+   },
+   {
+    "id": "k6",
+    "name": "Erfinderkarte Erweitert",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Erfinde zwei Plusaufgaben mit Kommazahlen:\nBei einer stimmt Jonas Trick.\nBei der anderen nicht.\nPrüfe in cm.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "3,48 m + 4,3 m = 7,78 m (348 cm + 430 cm = 778 cm)\n1,35 m + 0,8 m = 2,15 m\n2,5 kg + 0,75 kg = 3,25 kg\n5 € − 1,35 € = 3,65 €\n3,40 m + 4,35 m = 7,75 m: Der Trick stimmt zufällig.\n2,60 m + 1,70 m = 4,30 m: Der Trick liefert 3,130 m und ist falsch."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Stück wegschneiden",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "im Schulhaus",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Fragt: „Ihr schneidet von der 3,48-m-Schnur 1,3 m ab. Wie lang bleibt sie? Rechnet erst, dann messt.“",
+   "kinder": "Rechnen 348 cm − 130 cm = 218 cm, schneiden und messen 2,18 m.\nPrüfen den Trick: 2 m und 45 cm wären falsch.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Schnur 1 und das Maßband jeder Gruppe"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Bahnen noch liegen. Sie zeigt, dass die Stellenfrage auch beim Wegnehmen zählt, und wird für das Stundenziel nicht gebraucht."
+  },
+  "dida": {
+   "exemplar": "Die Aufgabe 3,48 m + 4,3 m steht für jede Rechnung mit verschieden vielen Nachkommastellen. An ihr lässt sich zeigen, dass man beim Addieren gleiche Einheiten zusammenbringen muss. Derselbe Gedanke trägt bei Kilogramm, Gramm und Geld.",
+   "gegenwart": "Viertklässler begegnen Kommazahlen beim Bezahlen, beim Weitsprung und auf Verpackungen. Beim Addieren liegt es nahe, so zu rechnen wie mit ganzen Zahlen. Am Boden im Flur wird sichtbar, dass 7,51 m und 7,78 m fast 30 cm auseinanderliegen.",
+   "zukunft": "Die Stellentafel wird später beim Rechnen mit Dezimalbrüchen gebraucht. Wer weiß, was eine Stelle zählt, kann Aufgaben mit drei Stellen wie 2,079 kg ordnen. Auch beim schriftlichen Addieren von Größen hilft der Gedanke, gleiche Einheiten untereinander zu schreiben.",
+   "struktur": "Die Zahl vor dem Komma zählt die große Einheit, jede Stelle danach ein Zehntel davon. 4,3 m heißt also 4 m und 3 dm, gleich 430 cm. Addieren kann man nur Anzahlen derselben Einheit. Deshalb rechnet man entweder alles in cm oder Stelle unter Stelle.",
+   "zugang": "Zwei glaubwürdige Ergebnisse stehen nebeneinander, und ein Überschlag in ganzen Metern entscheidet nicht. Die Kinder legen die beiden Längen als Schnur aus. Das Maßband gibt die Antwort, bevor ein Rechenweg erklärt wird.",
+   "reduktion": "Ausgewählt ist das Addieren mit ein und zwei Nachkommastellen, dazu eine Subtraktion. Zehntel und Hundertstel werden an Dezimetern und Zentimetern erlebt, die Wörter Zehntel und Hundertstel bleiben nebenbei. Die Vereinfachung, dass 3,48 m genau 348 cm sind, ist richtig, obwohl ein Messwert nie exakt ist.",
+   "methodik": "Gemessen wird vor dem Rechnen, damit die Kinder ihre Wege selbst prüfen können. Die Rechenkonferenz folgt auf eine kurze Einzelarbeit, damit niemand nur zuhört. Das Plakat zwingt dazu, den Fehler in Worte zu fassen. Ein Merksatz an der Tafel allein würde die Vorstellung vom Komma als Trennstrich kaum ändern.",
+   "diff": "Alle messen dieselben Schnüre und lösen dieselbe Kernaufgabe. Basiskinder haben die Hilfekarte mit der Zerlegung und rechnen in Zentimetern. Erweiterte Kinder rechnen auf zwei Wegen und erfinden mit der Erfinderkarte Trickfälle. Wer in der Konferenz 4,3 m nicht in Zentimeter umwandeln kann, bekommt die Stellentafel und das Maßband.",
+   "schwierig": "Gruppen messen 4 m 3 cm statt 4 m 30 cm: Die Bahn bleibt liegen und wird in Phase 3 mit den anderen verglichen. Kinder halten 3,48 m für länger als 4,3 m, weil 48 größer als 3 ist: Meterzahlen zuerst vergleichen und die Bahnen ansehen. Bei 2,60 m + 1,70 m entsteht 3,130 m: in Zentimetern nachrechnen und nach der Zahl der Meter in 130 cm fragen."
+  },
+  "ziele": [
+   "Der Schüler kann mit Schnur und Maßband auf wenige Zentimeter genau die Längen 3,48 m und 4,3 m ablegen.",
+   "Der Schüler kann in Zentimetern, in zwei Einheiten oder in der Stellentafel richtig Längen, Gewichte und Geldbeträge in Kommaschreibweise addieren.",
+   "Der Schüler kann am Rechenfehler 7,51 m mit den Wörtern Meter, Dezimeter und Zentimeter seine Ursache erklären.",
+   "Der Schüler kann an selbst geprüften Aufgaben begründet entscheiden, wann „Vor dem Komma plus, nach dem Komma plus“ zufällig stimmt und wann nicht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "3,48 m + 4,3 m: Rechne und prüfe",
+   "s": {
+    "titel": "3,48 m + 4,3 m: Rechne und prüfe",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Rechne 3,48 m + 4,3 m auf deinem Weg. Zum Beispiel in cm.",
+     "loesung": "348 cm + 430 cm = 778 cm = 7,78 m",
+     "niveau": 1,
+     "z": 3,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Trage beide Längen und die Summe in die Stellentafel ein.",
+     "loesung": "3,48 m: 3 | 4 | 8. 4,3 m: 4 | 3 | 0. Zusammen: 7 | 7 | 8, also 7,78 m.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "m",
+       "dm",
+       "cm"
+      ],
+      [
+       "3,48 m",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4,3 m",
+       "",
+       "",
+       ""
+      ],
+      [
+       "zusammen",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Rechne in cm: 1,35 m + 0,8 m",
+     "loesung": "135 cm + 80 cm = 215 cm = 2,15 m",
+     "niveau": 1,
+     "z": 2,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Rechne in der kleineren Einheit: 2,5 kg + 0,75 kg und 5 € − 1,35 €.",
+     "loesung": "2500 g + 750 g = 3250 g = 3,25 kg\n500 ct − 135 ct = 365 ct = 3,65 €",
+     "niveau": 2,
+     "z": 4,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Jonas Trick: Meter plus Meter, die Zahlen nach dem Komma auch. Prüfe 3,40 m + 4,35 m und 2,60 m + 1,70 m. Wann stimmt der Trick?",
+     "loesung": "Bei 3,40 m + 4,35 m stimmt er: 7,75 m. Bei 2,60 m + 1,70 m ergibt er 3,130 m, richtig sind 4,30 m. Er stimmt nur, wenn beide Zahlen gleich viele Stellen haben und hinten kein neuer Meter entsteht.",
+     "niveau": 3,
+     "z": 5,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

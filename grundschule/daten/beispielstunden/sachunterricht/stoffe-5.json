@@ -1,0 +1,588 @@
+{
+ "thema": "sachunterricht/stoffe",
+ "titel": "Salz weg? Die Waage verrät, was im Wasser steckt",
+ "kurz": "Die Kinder rühren vier Stoffe in Wasser, sortieren „löst sich“ und prüfen mit Waage und Teller, ob das Salz wirklich verschwunden ist.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Durch Versuche und Wiegen erforschen, dass ein gelöster Stoff noch im Wasser ist",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf Löslichkeit"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, ob Salz im Wasser wirklich weg ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den vier Bechern der Gruppe",
+     "mass": "genau",
+     "inhalt": "das Aussehen des Wassers nach dem Rühren",
+     "op": "beschreiben"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „klar“, „trüb“ und „unten“ durch Ankreuzen",
+     "erw": "zusätzlich mit dem Vergleich, was nach zwei Minuten Warten beim Mehl anders ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Merksatz „klar und nichts unten“",
+     "mass": "richtig",
+     "inhalt": "Salz, Zucker, Sand und Mehl in „löst sich“ und „löst sich nicht“",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Stoffnamen in der Tabelle",
+     "erw": "mit einer Begründung, warum das trübe Mehlwasser nicht als Lösung zählt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Zahl auf der Küchenwaage",
+     "mass": "mit einem eigenen Satz",
+     "inhalt": "das Salz nach dem Rühren",
+     "op": "erklären",
+     "nach": "dass es noch im Wasser ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Die Waage zeigt gleich viel, also ist das Salz noch da.“ zum Nachsprechen",
+     "erw": "mit einer Vorhersage der Zahl vor dem Rühren und einem Satz mit „weil“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo ist das Salz?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt ein klares Glas Wasser in die Mitte. Gibt vor allen einen Teelöffel Salz hinein und rührt, bis nichts mehr zu sehen ist. Wartet.\nFragt: „Wo ist das Salz?“\nLegt die drei Vermutungskarten aus und liest sie vor. Gibt jedem Kind eine Wäscheklammer: „Klemme sie an die Karte, die du glaubst.“\nSagt: „Probieren dürfen wir nicht. Heute findet ihr es anders heraus.“",
+    "kinder": "Schauen zu und beschreiben: „Jetzt sieht man nichts mehr.“\nVermuten: „Das Salz ist weg“, „Es ist geschmolzen“, „Es ist noch da“.\nKlemmen ihre Klammer an eine Karte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 klares Glas, Salz, 1 Teelöffel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vermutungskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "26 Wäscheklammern"
+     }
+    ],
+    "kommentar": "Das Verschwinden vor den Augen ist das Rätsel der Stunde. Mit der Klammer legt sich jedes Kind fest, ohne etwas schreiben zu müssen."
+   },
+   {
+    "phase": "Was löst sich? Vier Becher",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe das Tablett: vier Becher mit Wasser, vier Schälchen mit Salz, Zucker, Sand und Mehl, vier Rührstäbe.\nZeigt das Blatt und macht am leeren Becher vor: erst tippen und ankreuzen, dann alles aus dem Schälchen hinein, 20-mal rühren, Stab herausnehmen, bis 30 warten, schauen.\nSagt: „Löst sich heißt: Das Wasser ist klar und unten liegt nichts.“\nGeht herum und fragt: „Was siehst du unten? Kannst du durch den Becher deinen Finger sehen?“\nLässt am Ende die Becher mit dem Tablett auf den Sammeltisch stellen.",
+    "kinder": "Jedes Kind übernimmt einen Stoff und tippt für alle vier Stoffe.\nRühren ihren Becher, zählen laut bis 20 und warten.\nSchauen alle vier Becher an, kreuzen an und ordnen: Salz und Zucker lösen sich, Sand und Mehl nicht.\nBringen das Tablett zum Sammeltisch.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Was löst sich?"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Becherschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Tabletts mit je 4 Bechern, 4 Schälchen, 4 Rührstäben"
+     }
+    ],
+    "kommentar": "Vier Becher nebeneinander zeigen, dass Verschwinden nicht bei jedem Stoff passiert. Das Kriterium „klar und nichts unten“ macht aus dem Hinschauen eine Entscheidung.",
+    "auftrag": [
+     "15 Minuten",
+     "Erst tippen, dann rühren, dann schauen.",
+     "In der Vierergruppe, jedes Kind rührt einen Becher",
+     "Merksatz an der Tafel, Blatt",
+     "Fertig, wenn alle vier Zeilen angekreuzt sind.",
+     "Vergleicht in der Gruppe eure Kreuze",
+     "Versuch „Was löst sich?“, Blatt Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreuzt „Ich sehe“ und „Löst sich?“ an und spricht dazu „klar“, „trüb“ oder „unten“. Das Tippen geschieht durch Zeigen am eigenen Becher."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Kreuzt alle Spalten an, schaut den Mehlbecher nach zwei Minuten noch einmal an und sagt der Gruppe, was sich verändert hat."
+     }
+    ]
+   },
+   {
+    "phase": "Die Waage wird gefragt",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt die Küchenwaage auf den Tisch, für alle sichtbar. Wiegt zuerst das Salz im Papierschälchen allein und lässt die Zahl vorlesen.\nStellt dann alles zusammen auf die Waage: Becher mit Wasser, Schälchen mit Salz, Rührstab. Ein Kind liest die Zahl, sie kommt an die Tafel.\nFragt: „Ich rühre das Salz ein. Zeigt die Waage danach mehr, gleich viel oder weniger?“ Lässt mit den Händen zeigen: oben, gerade, unten.\nSchüttet das Salz in den Becher, rührt, stellt Becher, leeres Schälchen und Stab wieder auf die Waage.\nFragt: „Wäre das Salz weg, was müsste die Waage zeigen?“",
+    "kinder": "Lesen die Zahlen vor, zum Beispiel 6 und 62.\nZeigen ihre Vermutung mit den Händen.\nLesen die neue Zahl und vergleichen: „Gleich viel!“\nSagen: „Wenn es weg wäre, müsste die Zahl kleiner sein.“\nSchreiben beide Zahlen auf das Blatt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Küchenwaage mit 1-Gramm-Anzeige, 1 leichter Becher mit 50 ml Wasser, 1 Papierschälchen mit 1 Teelöffel Salz, 1 Rührstab"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt, Aufgabe 2"
+     }
+    ],
+    "kommentar": "Die Waage macht das Unsichtbare messbar. Weil nichts vom Teller genommen wird, kann die Zahl nur gleich bleiben, wenn das Salz noch da ist.",
+    "auftrag": [
+     "11 Minuten",
+     "Sage voraus, lies ab und schreibe die Zahlen auf.",
+     "Alle gemeinsam, jedes Kind schreibt selbst",
+     "Zahlen an der Tafel",
+     "Fertig, wenn beide Zahlen im Blatt stehen.",
+     "Zahlen mit der Tafel vergleichen",
+     "Blatt, Aufgabe 2"
+    ]
+   },
+   {
+    "phase": "Noch ein Beweis und ein neues Wort",
+    "min": 7,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Beobachten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Holt den dunklen Teller hervor, auf dem seit gestern Salzwasser getrocknet ist: „Gestern war hier nur Wasser mit Salz.“ Lässt die weiße Kruste anschauen.\nGibt zwei Löffel des heutigen Salzwassers auf einen zweiten dunklen Teller und stellt ihn an das Fenster.\nSchreibt an die Tafel: „Das Salz löst sich. Es ist noch da.“\nZeigt ein Schälchen mit trockenem Salz: „Salz allein wird nicht flüssig. Es schmilzt nicht, es löst sich im Wasser.“\nLässt Aufgabe 3 schreiben.",
+    "kinder": "Sehen die weißen Krümel und sagen: „Das Salz ist wieder da.“\nSprechen nach: „Das Salz löst sich.“\nSchreiben auf das Blatt, wo das Salz ist und woher sie das wissen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 vorbereiteter dunkler Teller, 1 zweiter dunkler Teller, 1 Löffel, 1 Schälchen trockenes Salz"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt, Aufgabe 3"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Nach der Zahl sehen die Kinder das Salz selbst wieder. Das neue Wort kommt erst, wenn es etwas zu benennen gibt.",
+    "auftrag": [
+     "5 Minuten",
+     "Schreibe: Wo ist das Salz? Woher weißt du das?",
+     "Jedes Kind für sich",
+     "Tafelbild mit den Wörtern Salz, Wasser, Waage",
+     "Fertig, wenn ein Satz da ist.",
+     "Lies deinen Satz dem Nachbarkind vor",
+     "Blatt, Aufgabe 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt den Satz von der Tafel ab und kreist „noch da“ ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt einen eigenen Satz mit „weil“, der die Waage oder den Teller nennt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wo steckt deine Klammer?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die drei Vermutungskarten mit den Klammern wieder in die Mitte: „Schau deine Klammer an. Willst du sie umstecken?“\nFragt ein Kind, das umsteckt: „Was hat dich überzeugt?“\nHält einen Zuckerwürfel hoch: „Du rührst ihn in Tee. Ist er weg?“\nDaumenprobe: „Ich kann erklären, warum das Salz nicht weg ist.“",
+    "kinder": "Stecken ihre Klammer um oder lassen sie.\nBegründen: „Die Waage hat gleich viel gezeigt“ oder „Auf dem Teller war es wieder da“.\nSagen zum Zucker: „Er löst sich. Er ist noch im Tee.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vermutungskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Zuckerwürfel"
+     }
+    ],
+    "kommentar": "Das Umstecken zeigt jedem Kind seinen eigenen Lernweg. Der Zucker prüft, ob der Gedanke auch bei einem anderen Stoff trägt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welcher Becher hat das Salz?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Beobachten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Stellt zwei gleiche Becher mit Deckel, A und B, hin. Beide sehen klar aus. „In einem ist Salz gelöst. Wie findet ihr ihn, ohne zu probieren?“\nSammelt Ideen und prüft die mit der Waage: beide nacheinander wiegen.\nFragt: „Warum ist einer schwerer?“",
+   "kinder": "Schlagen vor: „Wiegen“ oder „Trocknen lassen“.\nLesen die beiden Zahlen und sagen: „B ist schwerer, da ist das Salz drin.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "2 gleiche Becher mit Deckel, je 100 ml Wasser, in einem 2 Teelöffel Salz gelöst, Küchenwaage"
+    }
+   ],
+   "kommentar": "Die Kinder drehen den Gedanken um: Aus dem Gewicht schließen sie auf den unsichtbaren Stoff. Sie lohnt sich, wenn die Gruppen schnell aufgeräumt haben. Ohne sie ist das Stundenziel erreicht."
+  },
+  "material": "Lehrkraft: 1 klares Glas, Salz, Teelöffel, Küchenwaage mit 1-Gramm-Anzeige, 1 leichter Becher mit 50 ml Wasser, 1 Papierschälchen, 1 Rührstab, 2 dunkle Teller (einer mit getrocknetem Salzwasser), 1 Zuckerwürfel, 26 Wäscheklammern\nJe Gruppe (6 Gruppen): 1 Tablett, 4 klare Kunststoffbecher mit je 100 ml Leitungswasser, 4 Schälchen mit je 1 gestrichenen Teelöffel Salz, Zucker, Sand, Mehl, 4 Rührstäbe, 1 Lappen\n1 Eimer für das Wasser, 1 Kanne\nFür die Reserve: 2 gleiche Becher mit Deckel",
+  "notizen": "Plan B\n– Waage fehlt: Kleiderbügel als Balkenwaage reicht nicht für 6 Gramm. Dann nur den Teller zeigen und die Waage nachholen.\n– Zeit knapp: nur Salz und Sand rühren, Zucker und Mehl als Vorführung.\nErwartetes Ergebnis\n– Salzwasser und Zuckerwasser klar, Sand liegt unten, Mehlwasser ist trüb und setzt sich langsam ab.\n– Die Waage darf um 1 Gramm abweichen (Rundung, Tropfen). Dann gemeinsam sagen: fast gleich, das Salz mit 6 Gramm fehlt nicht.\nSicherheit\n– Nichts probieren, auch nicht Zucker. Kunststoffbecher statt Glas.\n– Bei Weizenallergie oder Zöliakie statt Weizenmehl Maisstärke nehmen.\n– Verschüttetes Wasser sofort aufwischen. Danach Hände waschen.",
+  "sachanalyse": "Lösen\n– Manche Kinder meinen, ein gelöster Stoff verschwinde oder werde zu Wasser [[hadenfeldt18 108]]\n– Lösen und Schmelzen werden häufig verwechselt, etwa beim Lutscher, der im Mund „schmilzt“ [[hadenfeldt18 108]]\n– Manche nehmen an, der Stoff gebe Farbe oder Geschmack an das Wasser ab und bleibe selbst nicht erhalten [[hadenfeldt18 108]]\nErhaltung\n– Jüngere Kinder nutzen die Idee, dass Stoffe erhalten bleiben, selten von selbst [[hadenfeldt18 108]]\n– Wiegen vor und nach dem Lösen von Salz oder das Verdampfen von Salzwasser können ein Verständnis der Erhaltung vorbereiten [[hadenfeldt18 108]]\n– Viele jüngere Kinder setzen „ein Gewicht haben“ gleich mit „sich schwer anfühlen“ [[hadenfeldt18 107]]\nStoffe in der Grundschule\n– Zucker und Sand kann man gießen, sie sind trotzdem keine Flüssigkeiten [[hadenfeldt18 107]]\n– In der Grundschule soll das Augenmerk vor allem auf dem Sichtbaren liegen, von früher Teilchenebene wird eher abgeraten [[hadenfeldt18 106]]\n– Einfache Versuche zur Löslichkeit von Stoffen gehören zum Sachunterricht der ersten Klassen [[lpslsa26 18]]",
+  "lernvoraussetzungen": "Die Kinder rühren Zucker in Tee und kennen Salz aus der Küche. Sie können zweistellige Zahlen lesen und kurze Sätze schreiben. Eine Küchenwaage ist den meisten bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "zweistellige Zahlen lesen und vergleichen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "nach Schritten arbeiten und warten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Salz, Zucker, Sand und Mehl benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Salz ist weg, weil man es nicht mehr sieht.",
+     "b": [
+      "hadenfeldt18",
+      "108"
+     ]
+    },
+    {
+     "t": "Das Salz ist geschmolzen wie ein Bonbon im Mund.",
+     "b": [
+      "hadenfeldt18",
+      "108"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit Ankreuzen und Satz von der Tafel",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert mit Vorhersage, Begründung und zweitem Blick auf das Mehl",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter klar, trüb, löst sich am Becher sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Tabletts fertig gefüllt bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Versuch mit denselben Stoffen ausprobieren: Salz und Zucker müssen nach 20-mal Rühren klar sein. Wird Salzwasser trüb, Salz ohne Rieselhilfe nehmen.",
+    "tage": 3
+   },
+   {
+    "t": "Waage prüfen: Becher, 50 ml Wasser, Schälchen mit Salz und Stab wiegen, Salz einrühren, wieder wiegen. Die Zahl muss gleich bleiben.",
+    "tage": 3
+   },
+   {
+    "t": "2 Löffel Salzwasser auf einen dunklen Teller geben und auf der Heizung oder am Fenster trocknen lassen",
+    "tage": 1
+   },
+   {
+    "t": "Nach Weizenallergie oder Zöliakie in der Klasse erkundigen",
+    "tage": 3
+   },
+   {
+    "t": "Becherschilder und Vermutungskarten drucken und schneiden, Schilder auf die Becher kleben",
+    "tage": 1
+   },
+   {
+    "t": "24 Becher mit je 100 ml Wasser füllen und die Schälchen auf die Tabletts stellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vermutungskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Das Salz ist weg.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 10l5 46h22l5-46'/><path d='M19 24h26'/></svg>"
+     },
+     {
+      "v": "Das Salz ist geschmolzen.",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Das Salz ist noch da.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 10l5 46h22l5-46'/><path d='M19 24h26'/><circle cx='28' cy='36' r='2'/><circle cx='37' cy='45' r='2'/><circle cx='35' cy='32' r='2'/><circle cx='27' cy='49' r='2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Becherschilder",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Salz",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zucker",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sand",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mehl",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was löst sich im Wasser?\n\nlöst sich:          Salz, Zucker\nlöst sich nicht:    Sand, Mehl\n\nSalz:   vorher ___ g     nachher ___ g\n\nDas Salz löst sich. Es ist noch da."
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Salz im Wasser steht für alle Stoffveränderungen, bei denen etwas aus dem Blick gerät und doch da ist. An ihm üben die Kinder, nicht allein den Augen zu glauben und ein zweites Mittel zu befragen. Zucker im Tee zeigt am Ende, dass der Gedanke weiter reicht.",
+   "gegenwart": "Die Kinder sehen täglich, wie Salz im Nudelwasser oder Zucker im Kakaotee verschwindet. Sie wissen, dass es danach salzig oder süß schmeckt, haben aber meist nie gefragt, wo der Stoff geblieben ist.",
+   "zukunft": "Auf dem Erhalt des gelösten Stoffes bauen später das Trennen von Gemischen, das Eindampfen und der Wasserkreislauf auf. In höheren Klassen erklärt ein Teilchenmodell, was die Kinder heute nur an Waage und Teller sehen.",
+   "struktur": "Ob ein Stoff sich löst, erkennt man am Wasser: klar und ohne Rest unten. Dass er noch da ist, erkennt man nicht am Aussehen, sondern am Gewicht und daran, dass er beim Trocknen wieder erscheint. Sichtbarkeit und Vorhandensein sind also zweierlei.",
+   "zugang": "Das Salz verschwindet vor den Augen aller, und die Frage „Wo ist es?“ ist sofort da. Die Klammern geben jedem Kind eine eigene Vermutung. Waage und Teller geben zwei Antworten, die ein Kind selbst ablesen und anschauen kann.",
+   "reduktion": "Ausgewählt sind vier Stoffe und kaltes Wasser. Teilchen, Sättigung und Temperatur bleiben weg. „Löst sich“ heißt hier: klar und nichts am Boden. Das ist für diese vier Stoffe richtig und genügt in Klasse 2.",
+   "bildung": "Die Kinder erfahren, dass es Dinge gibt, die man nicht sieht und die trotzdem da sind. Sie lernen, dass man eine Meinung mit einer Messung prüfen und dann ändern kann.",
+   "lernaufgabe": "„Das Salz ist nicht mehr zu sehen. Ist es weg? Finde es heraus, ohne zu probieren.“ Das Verbot zu schmecken zwingt zu einem anderen Beweis. So führt die Frage vom Vermuten zum Wiegen und Trocknen.",
+   "momente": "Beim Klammern: Welche Vermutung wählt das Kind? Beim Becher: Sagt es, was unten liegt, oder nur „weg“? Bei der Waage: Kann es sagen, was die Zahl bei verschwundenem Salz sein müsste? Am Ende: Steckt es die Klammer um und nennt einen Grund?",
+   "methodik": "Erst rühren die Kinder selbst vier Stoffe, damit sie „löst sich“ als Besonderheit erleben. Gewogen wird gemeinsam, weil eine Waage mit kleinen Schritten ruhiges Ablesen braucht. Der getrocknete Teller vom Vortag kommt zuletzt, sonst wäre die Frage schon beantwortet.",
+   "diff": "Alle rühren, schauen und erleben die Waage. Basis kreuzt an, spricht die Wörter am Becher und schreibt den Satz ab. Erweitert sagt die Zahl voraus, beobachtet das Mehl ein zweites Mal und begründet mit „weil“. Wer nach dem ersten Becher unsicher ist, was „klar“ heißt, hält ein Blatt Schrift hinter den Becher.",
+   "schwierig": "Kinder halten trübes Mehlwasser für gelöst: nach zwei Minuten den Bodensatz zeigen. Kinder wollen kosten: Regel vorab nennen und die Schälchen nach dem Einfüllen leer einsammeln. Die Waage zeigt 1 Gramm Unterschied: gemeinsam mit den 6 Gramm Salz vergleichen."
+  },
+  "ziele": [
+   "Der Schüler kann an den vier Bechern der Gruppe genau das Aussehen des Wassers nach dem Rühren beschreiben.",
+   "Der Schüler kann mit dem Merksatz „klar und nichts unten“ richtig Salz, Zucker, Sand und Mehl in „löst sich“ und „löst sich nicht“ ordnen.",
+   "Der Schüler kann an der Zahl auf der Küchenwaage mit einem eigenen Satz das Salz nach dem Rühren erklären, dass es noch im Wasser ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Was löst sich?",
+   "s": {
+    "titel": "Was löst sich?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Löst sich heißt: Das Wasser ist klar. Unten liegt nichts.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Tippe zuerst. Rühre. Schau genau und kreuze an.",
+     "loesung": "Salz, Zucker: klar, ja. Sand, Mehl: nein.",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Stoff",
+       "Ich tippe: Löst es sich?",
+       "Ich sehe",
+       "Löst es sich?"
+      ],
+      [
+       "Salz",
+       "○ ja  ○ nein",
+       "○ klar  ○ trüb\n○ unten liegt etwas",
+       "○ ja  ○ nein"
+      ],
+      [
+       "Zucker",
+       "○ ja  ○ nein",
+       "○ klar  ○ trüb\n○ unten liegt etwas",
+       "○ ja  ○ nein"
+      ],
+      [
+       "Sand",
+       "○ ja  ○ nein",
+       "○ klar  ○ trüb\n○ unten liegt etwas",
+       "○ ja  ○ nein"
+      ],
+      [
+       "Mehl",
+       "○ ja  ○ nein",
+       "○ klar  ○ trüb\n○ unten liegt etwas",
+       "○ ja  ○ nein"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "24, 48, 0, 44",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Die Waage: Schreibe die Zahlen auf.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "text",
+     "text": "vor dem Rühren: ________ g          nach dem Rühren: ________ g",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wo ist das Salz? Woher weißt du das?",
+     "loesung": "Noch im Wasser. Die Waage zeigt gleich viel.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2"
+    }
+   ]
+  }
+ ]
+}

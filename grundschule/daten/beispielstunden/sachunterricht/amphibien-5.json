@@ -1,0 +1,763 @@
+{
+ "thema": "sachunterricht/amphibien",
+ "titel": "Warzen, Schwanz, Haftzehen: Wer ist wer am Teich?",
+ "kurz": "Die Kinder raten Tiere mit Ja-Nein-Fragen, bauen daraus einen Bestimmungsweg am Boden und prüfen ihn an einem neuen Tier.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Amphibien nach sichtbaren Merkmalen in Gruppen unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene Tier- und Pflanzenarten der Schul- oder Wohnumgebung unterscheiden"
+   }
+  },
+  "kinderziel": "Ich finde an Haut, Schwanz und Beinen heraus, ob ein Tier Frosch, Kröte, Molch oder Salamander ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Tierkarten",
+     "mass": "mit Ja oder Nein beantwortbar",
+     "inhalt": "eine Frage zu einem sichtbaren Merkmal",
+     "op": "stellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Fragekarte zum Vorlesen",
+     "erw": "und so fragen, dass möglichst viele Tiere auf einmal wegfallen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Weg am Boden",
+     "mass": "Schritt für Schritt",
+     "inhalt": "die Gruppe seines Tieres",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Partnerkind, das die Frage mitliest",
+     "erw": "und dazu die drei Frösche auf den Forscherkarten an Schnauze und Zehen trennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Tier X",
+     "mass": "mit einer neuen Frage",
+     "inhalt": "den Weg am Boden",
+     "op": "erweitern"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den Unterschied an den beiden Bildern",
+     "erw": "indem es die neue Frage selbst formuliert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Bens Satz",
+     "mass": "mit einem Merkmal der Haut",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein Molch keine Eidechse ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Vergleich: feucht oder mit Schuppen",
+     "erw": "mit dem Unterschied und einem zweiten Merkmal zum Leben im Wasser"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ist das eine Eidechse?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Daumenprobe",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die Karte mit Tier 1 groß in die Mitte und wartet.\nFragt: „Ist das eine Eidechse?“ Lässt mit Daumen abstimmen und zählt an die Tafel.\nSagt: „Wir sammeln, woran man es sehen kann. Am Ende stimmen wir noch einmal ab.“\nNennt das Ziel: „Heute baut ihr einen Weg, mit dem ihr Tiere am Teich bestimmen könnt.“",
+    "kinder": "Stimmen ab und begründen erste Ideen: „Es hat einen Schwanz“, „Es sieht glatt aus“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
+     }
+    ],
+    "kommentar": "Die Abstimmung legt eine Vermutung offen, die das Ende der Stunde prüft."
+   },
+   {
+    "phase": "Ratespiel: Wer bin ich?",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Vierergruppe einen Satz Tierkarten. Paar gegen Paar.\nMacht mit einem Kind vor: heimlich eine Karte merken, die anderen fragen nur Ja-Nein-Fragen und drehen falsche Karten um.\nSagt: „Fragt nach dem, was man sieht. Namen braucht ihr noch nicht.“\nGeht herum und schreibt gute Fragen an die Tafel.",
+    "kinder": "Ein Paar merkt sich heimlich eine Karte, das andere fragt abwechselnd: „Hast du einen Schwanz?“ „Bist du grün?“\nDrehen Karten um und merken, welche Frage viele Tiere wegschickt.\nTauschen die Rollen der Paare.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Fragehilfen (Basis)"
+     }
+    ],
+    "kommentar": "Wer raten will, muss ein Merkmal genau ansehen und benennen. Die Frage mit dem Schwanz trennt die Tiere am besten, das erfahren die Kinder selbst.",
+    "auftrag": [
+     "8 Minuten",
+     "Erratet das gemerkte Tier mit Ja-Nein-Fragen.",
+     "Zu viert, Paar gegen Paar, nach jedem Tier Rollentausch",
+     "Fragekarten und Fragen an der Tafel",
+     "Fertig, wenn jedes Paar zweimal geraten hat.",
+     "Das andere Paar zeigt die Karte",
+     "Kartensatz mit acht Tieren"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Fragen von den vier Fragekarten ab und dreht die Tiere um, die nicht passen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fragt ohne Karten und versucht, mit höchstens vier Fragen zum Ziel zu kommen."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Bestimmungsweg am Boden",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt auf die Fragen an der Tafel: „Welche Frage teilt die acht Tiere in zwei große Haufen?“\nKlebt die erste Gabel mit Kreppband auf den Boden und legt „Hat es einen Schwanz?“ dazu.\nLegt mit den Kindern die zweite und dritte Gabel, am Ende die vier Gruppennamen.\nVerteilt je Paar zwei verschiedene Tiere. Jedes Kind geht mit seinem Tier den Weg. Ruft die Paare dicht nacheinander auf, damit niemand lange wartet.\nFragt am Ziel: „Seid ihr richtig? Woran habt ihr das gesehen?“",
+    "kinder": "Schlagen Fragen vor und prüfen sie: „Schwanz: drei Tiere nach links, fünf nach rechts.“\nGehen mit ihrer Karte den Weg und sagen an jeder Gabel „Ja“ oder „Nein“.\nDas Partnerkind geht in Gedanken mit und prüft.\nWarten am Gruppenschild.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gabelfragen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gruppennamen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Forscherkarten Frösche"
+     },
+     {
+      "typ": "frei",
+      "name": "Kreppband, freie Fläche 4 mal 3 Meter"
+     }
+    ],
+    "kommentar": "Die Kinder begehen jede Entscheidung. Wer mit den Füßen an der Gabel steht, muss sich für Ja oder Nein festlegen.",
+    "auftrag": [
+     "12 Minuten",
+     "Geh mit deinem Tier den Weg und finde die Gruppe.",
+     "Zu zweit, Aufruf der Lehrkraft",
+     "Fragen an den Gabeln, Partnerkind",
+     "Fertig, wenn dein Tier bei seinem Namen steht.",
+     "Vergleich mit den anderen Tieren am selben Schild",
+     "Tierkarte und Bodenweg"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Geht mit dem Partnerkind gemeinsam und liest die Frage laut."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt, während andere gehen, mit den Forscherkarten neben dem Schild „Frosch“ eine weitere Gabel: Schnauze oder Haftzehen."
+     }
+    ]
+   },
+   {
+    "phase": "Ein neues Tier taucht auf",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Geht mit Tier X (Bild von oben) den Weg: „Kein Schwanz, Warzen: Also Kröte?“\nDreht das zweite Bild um: „So sieht sein Bauch aus.“\nFragt: „Was müssen wir am Weg ändern?“\nKlebt die neue Gabel an und legt „Unke“ dazu. Nennt den Namen Gelbbauchunke.",
+    "kinder": "Rufen erst „Kröte“, stutzen beim Bauch.\nSchlagen vor: „Noch eine Frage: Ist der Bauch gelb und schwarz?“\nGehen mit dem neuen Weg zum Schild „Unke“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Das neue Tier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gabelfragen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gruppennamen"
+     }
+    ],
+    "kommentar": "Die Überraschung zeigt, dass ein Weg nur so gut ist wie seine Fragen. Ein neues Tier braucht eine neue Frage."
+   },
+   {
+    "phase": "Jedes Kind bestimmt selbst",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Teilt das Blatt aus und zeigt: „Das ist unser Weg vom Boden.“\nSagt: „Aufgabe 1 und 2. Wer früher fertig ist, antwortet Ben in Aufgabe 3.“\nLegt die Lösungskarte umgedreht ans Pult.",
+    "kinder": "Tragen die vier Gruppen in den Weg ein.\nGehen für jede Beschreibung den Weg und schreiben den Namen.\nSchnelle erklären Bens Satz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Bestimmungsweg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Jedes Kind ordnet den Weg noch einmal selbst und nutzt ihn mit Wörtern statt Bildern. So wird sichtbar, wer die Fragen wirklich beantworten kann.",
+    "auftrag": [
+     "8 Minuten",
+     "Fülle den Weg aus und finde die vier Tiere.",
+     "Allein",
+     "Bodenweg",
+     "Fertig, wenn Aufgabe 1 und 2 ausgefüllt sind.",
+     "Lösungskarte am Pult",
+     "Blatt „Mein Bestimmungsweg“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Tierkarten auf die vier Kästen und schreibt dann die Namen ab, die an den Schildern stehen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet unter den Kasten „Kröte“ die neue Gabel für die Unke und beantwortet Ben."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Molch oder Eidechse?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt Tier 1 wieder in die Mitte und liest: „Eidechsen haben trockene Haut mit Schuppen.“\nLässt erneut abstimmen und vergleicht mit den Zahlen vom Anfang.\nFragt: „Was sagst du Ben? Welche Frage am Weg hat dir heute am meisten geholfen?“\nErinnert: „Draußen schauen wir nur und lassen die Tiere in Ruhe.“",
+    "kinder": "Stimmen neu ab: „Nein, ein Molch ist ein Amphibium.“\nAntworten: „Seine Haut ist feucht und hat keine Schuppen“, „Er braucht Wasser für seine Eier.“\nNennen ihre beste Frage.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
+     }
+    ],
+    "kommentar": "Die zweite Abstimmung macht den Lernzuwachs sichtbar. Der Satz über Ben verlangt eine Begründung mit einem Merkmal."
+   }
+  ],
+  "material": "Kreppband, freie Fläche etwa 4 mal 3 Meter\n6 Kartensätze (je 8 Tiere), 4 Sätze Forscherkarten, 6 Sätze Fragehilfen\nTafel, Kreide",
+  "notizen": "Plan B\n– Wenig Platz: Den Weg an die Tafel zeichnen, Kinder heften Karten mit Magneten.\n– Zeit knapp: Aufgabe 3 entfällt, Bens Satz nur mündlich.\nErwartetes Ergebnis\n– Weg: Schwanz ja: gelbe Flecken ja Salamander, nein Molch. Schwanz nein: Warzen ja Kröte, nein Frosch; bei gelb-schwarzem Bauch Unke. Der Weg gilt für erwachsene Tiere.\nSicherheit\n– Kreppband gut andrücken, langsam gehen.\n– Nur Bilder, keine lebenden Tiere. Amphibien und Laich sind geschützt.",
+  "sachanalyse": "Zwei große Gruppen\n– In Deutschland unterscheidet man Schwanzlurche wie Molche und Salamander sowie Froschlurche wie Unken, Kröten und Frösche [[nabuamph]]\n– Amphibien haben eine durchlässige Haut, Reptilien eine schützende Hornschuppenhaut [[nabuamph]]\n– Amphibien entwickeln sich über eine Larvenphase mit Metamorphose [[nabuamph]]\nMerkmale zum Unterscheiden\n– Die Erdkröte ist kräftig und hat eine warzige Haut mit großen Ohrdrüsen [[tpw 126]]\n– Kreuzkröten haben rötliche Warzen und typisch einen gelben Rückenstreifen [[tpw 124]]\n– Der Grasfrosch hat eine stumpfe Schnauze, der Moorfrosch eine spitze, oft mit hellem Rückenstreifen [[tpw 126]]\n– Der Laubfrosch hat Haftscheiben an den Enden von Fingern und Zehen [[tpw 128]]\n– Die Gelbbauchunke ist warzig, hat herzförmige Pupillen und eine gelbschwarze Unterseite [[tpw 124]]\n– Der Feuersalamander hat einen glänzend schwarzen Körper mit gelben Flecken [[tpw 120]]\n– Der Kammmolch ist der größte heimische Molch [[tpw 122]]\nSchutz\n– Seit 1980 stehen alle Amphibienarten in Deutschland unter besonderem Schutz [[nabuamph]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sätze und vergleichen Bilder. Frosch und Kröte kennen sie dem Namen nach. Fachwörter sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Bilder genau vergleichen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Ja-Nein-Fragen stellen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Frösche und Kröten sind das Gleiche."
+    },
+    {
+     "t": "Ein Molch ist eine Eidechse."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fragekarten und gemeinsames Gehen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zusätzliche Gabel mit Forscherkarten für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Schwanz, Warze, Schuppe mit Zeigen an den Bildern klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Bodenweg vor der Stunde proben, Platz freiräumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Karten drucken und schneiden: 6 Tierkartensätze, Gabelfragen, Gruppennamen, Forscher- und Fragekarten, Tier X",
+    "tage": 2
+   },
+   {
+    "t": "Arbeitsblatt für 24 Kinder kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Kreppband besorgen und Fläche für den Weg klären",
+    "tage": 1
+   },
+   {
+    "t": "Bildkarte Tier X hinter der Tafel bereitlegen, erst in der vierten Phase zeigen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tierkarten ohne Namen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Tier 1",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/bergmolch-b.webp"
+     },
+     {
+      "v": "Tier 2",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/europaeischer-laubfrosch.webp"
+     },
+     {
+      "v": "Tier 3",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/kreuzkroete.webp"
+     },
+     {
+      "v": "Tier 4",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/feuersalamander.webp"
+     },
+     {
+      "v": "Tier 5",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/moorfrosch-b.webp"
+     },
+     {
+      "v": "Tier 6",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/kammmolch.webp"
+     },
+     {
+      "v": "Tier 7",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/wechselkroete.webp"
+     },
+     {
+      "v": "Tier 8",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/kleiner-wasserfrosch.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gabelfragen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Hat es einen Schwanz?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ist es schwarz mit gelben Flecken?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hat die Haut viele Warzen?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ist der Bauch gelb und schwarz?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ja",
+      "r": "",
+      "bild": "zeichen:ja",
+      "n": 3
+     },
+     {
+      "v": "Nein",
+      "r": "",
+      "bild": "zeichen:nein",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Gruppennamen für die Ziele",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Frosch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kröte",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Molch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Salamander",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Unke",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Das neue Tier",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Tier X von oben",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/gelbbauchunke.webp"
+     },
+     {
+      "v": "Tier X von unten: gelb und schwarz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 110'><g stroke='black' stroke-width='3' fill='#f4c20d' stroke-linejoin='round'><path d='M38 70Q6 66 10 96l12 8 6-16 16 0zM82 70q32-4 28 26l-12 8-6-16-16 0zM40 34Q14 30 12 48l8 8 8-10 14 4zM80 34q26-4 28 14l-8 8-8-10-14 4z'/><path d='M60 8c-20 0-28 20-26 40s8 44 26 44 24-24 26-44S80 8 60 8z'/></g><g fill='black'><path d='M46 36q12-8 12 4t-10 8q-8-4-2-12zM68 46q14-4 10 8t-12 6q-6-8 2-14zM48 66q10-6 14 4t-8 12q-12-4-6-16zM68 72q9-2 6 8t-8 2zM52 18q6-4 8 4t-8 4zM22 92l6 4-4 4zM96 92l-6 4 4 4z'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Forscherkarten Frösche (Erweitert)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Grasfrosch\nSchnauze stumpf, dunkler Fleck an der Schläfe",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/grasfrosch.webp"
+     },
+     {
+      "v": "Moorfrosch\nSchnauze spitz, oft heller Streifen am Rücken",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/moorfrosch-b.webp"
+     },
+     {
+      "v": "Laubfrosch\nHaftscheiben an Fingern und Zehen",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/europaeischer-laubfrosch.webp"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Fragehilfen (Basis)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Hast du einen Schwanz?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hast du Warzen?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hast du gelbe Flecken?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hast du lange Hinterbeine?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Lösungen und Namen",
+    "art": "text",
+    "text": "Tier 1 Bergmolch: Molch\nTier 2 Laubfrosch: Frosch\nTier 3 Kreuzkröte: Kröte\nTier 4 Feuersalamander: Salamander\nTier 5 Moorfrosch: Frosch\nTier 6 Kammmolch: Molch\nTier 7 Wechselkröte: Kröte\nTier 8 Kleiner Wasserfrosch: Frosch\nTier X Gelbbauchunke: Unke\n\nBlatt: Kästen von links Salamander, Molch, Kröte, Frosch. Tabelle: Frosch, Salamander, Kröte, Molch"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Steckbrief für ein Geheimtier",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Schreiben"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Schreibt drei Merkmale zu einem Tier, ohne den Namen. Das Nachbarpaar sucht die passende Karte.“",
+   "kinder": "Schreiben: „Kein Schwanz. Viele Warzen. Gelber Streifen.“\nTauschen und suchen die Karte.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Tierkarten"
+    },
+    {
+     "typ": "frei",
+     "name": "12 Zettel"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Merkmale in umgekehrter Richtung an. Lohnt sich, wenn das Blatt früh fertig ist."
+  },
+  "dida": {
+   "gegenwart": "Viele Kinder sehen im Frühjahr Laich oder Tiere am Teich und auf dem Weg. Für sie sind das oft alles Frösche. Molche sehen sie selten und halten sie leicht für Eidechsen.",
+   "zukunft": "Bestimmen nach Merkmalen trägt durch die ganze Naturkunde, etwa bei Vögeln, Blättern und Insekten. Auch spätere Bestimmungsschlüssel arbeiten mit Entscheidungen an Gabeln.",
+   "struktur": "Amphibien werden zuerst danach getrennt, ob sie als erwachsene Tiere einen Schwanz haben. Innerhalb beider Gruppen helfen Farbe und Haut weiter. Jede Frage teilt eine Menge in zwei, bis nur noch eine Gruppe bleibt.",
+   "exemplar": "Die acht Tiere stehen für das Bestimmen überhaupt: genau hinschauen, eine Frage mit zwei Wegen stellen und bei einem neuen Tier den Weg verbessern.",
+   "zugang": "Die Frage „Ist das eine Eidechse?“ trifft eine verbreitete Vermutung. Das Ratespiel macht Merkmale wichtig, weil man sie zum Gewinnen braucht.",
+   "bildung": "Bildungsinhalt ist die Einsicht, dass ähnlich aussehende Tiere verschieden sind und man sie an wenigen genauen Merkmalen auseinanderhält. Die Kinder erleben, dass sie selbst Ordnung herstellen können.",
+   "reduktion": "Ausgewählt sind fünf Gruppen und wenige sichtbare Merkmale. Arten und Kaulquappen bleiben weg, ebenso Ohrdrüsen und Pupillen. Der Weg gilt nur für die Tiere dieser Stunde: Warzen haben auch andere Tiere, und manche Kröten sind nicht sehr warzig. Für die Unterscheidung am Teich ist das eine erste, brauchbare Regel.",
+   "lernaufgabe": "„Baut einen Weg mit Fragen, auf dem jedes Tier bei seiner Gruppe ankommt. Schafft der Weg auch ein neues Tier?“ Die Kinder prüfen ihre eigenen Fragen am Tier und verbessern sie.",
+   "methodik": "Zuerst raten die Kinder in Vierergruppen, Paar gegen Paar, damit sie Merkmale selbst finden. Dann macht der Weg am Boden die Reihenfolge der Entscheidungen sichtbar. Die Karten ohne Namen verhindern, dass der Name die Antwort verrät. Das Blatt am Ende prüft jedes Kind einzeln.",
+   "diff": "Alle raten, gehen den Weg und bestimmen. Basis nutzt Fragekarten und geht mit dem Partnerkind. Erweitert baut eine zusätzliche Gabel für die Frösche und begründet bei Ben mit zwei Merkmalen. Entschieden wird im Ratespiel: Wer keine Frage findet, bekommt die Karten.",
+   "schwierig": "„Kröten sind braune Frösche“: an Haut und Körper vergleichen lassen. Ein Kind findet den Bergmolch nicht glatt: Er hat einen Schwanz, das entscheidet zuerst. Beim Unkenbild streiten die Kinder um Kröte oder Unke: das zweite Bild zeigen und fragen, welche Frage fehlt.",
+   "momente": "Beim Raten: Fragt das Kind nach Merkmalen oder rät es Namen? Am Boden: Liest es die Frage und entscheidet begründet? Beim Tier X: Merkt es, dass der Weg nicht reicht?"
+  },
+  "ziele": [
+   "Der Schüler kann an den Tierkarten mit Ja oder Nein beantwortbar eine Frage zu einem sichtbaren Merkmal stellen.",
+   "Der Schüler kann mit dem Weg am Boden Schritt für Schritt die Gruppe seines Tieres bestimmen.",
+   "Der Schüler kann am Tier X mit einer neuen Frage den Weg am Boden erweitern.",
+   "Der Schüler kann an Bens Satz mit einem Merkmal der Haut erklären, warum ein Molch keine Eidechse ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Bestimmungsweg",
+   "s": {
+    "titel": "Mein Bestimmungsweg",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe in die leeren Kästen: Frosch, Kröte, Molch, Salamander.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMzcwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzM3MCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cmVjdCB4PScyMDAnIHk9JzQnIHdpZHRoPSczMjAnIGhlaWdodD0nNjInIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMzYwJyB5PSc0NCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZSc+SGF0IGVzIGVpbmVuIFNjaHdhbno/PC90ZXh0PjxwYXRoIGQ9J00yODAgNjZMMTgwIDEyMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PScxOTUnIHk9JzkwJyBmb250LXNpemU9JzI0Jz5qYTwvdGV4dD48cGF0aCBkPSdNNDQwIDY2TDU0MCAxMjAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNTA1JyB5PSc5MCcgZm9udC1zaXplPScyNCc+bmVpbjwvdGV4dD48cmVjdCB4PSc0MCcgeT0nMTIwJyB3aWR0aD0nMjgwJyBoZWlnaHQ9Jzg2JyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzE4MCcgeT0nMTU4JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5TY2h3YXJ6IG1pdDwvdGV4dD48dGV4dCB4PScxODAnIHk9JzE4NicgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZSc+Z2VsYmVuIEZsZWNrZW4/PC90ZXh0PjxyZWN0IHg9JzQwMCcgeT0nMTIwJyB3aWR0aD0nMjgwJyBoZWlnaHQ9Jzg2JyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzU0MCcgeT0nMTU4JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5IYXQgZGllIEhhdXQ8L3RleHQ+PHRleHQgeD0nNTQwJyB5PScxODYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnPnZpZWxlIFdhcnplbj88L3RleHQ+PHBhdGggZD0nTTExMCAyMDZMOTAgMjgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzYyJyB5PScyNDQnIGZvbnQtc2l6ZT0nMjQnPmphPC90ZXh0PjxwYXRoIGQ9J00yNTAgMjA2TDI3MCAyODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMjcwJyB5PScyNDQnIGZvbnQtc2l6ZT0nMjQnPm5laW48L3RleHQ+PHBhdGggZD0nTTQ3MCAyMDZMNDUwIDI4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc0MjInIHk9JzI0NCcgZm9udC1zaXplPScyNCc+amE8L3RleHQ+PHBhdGggZD0nTTYxMCAyMDZMNjMwIDI4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc2MzAnIHk9JzI0NCcgZm9udC1zaXplPScyNCc+bmVpbjwvdGV4dD48cmVjdCB4PSc2JyB5PScyODAnIHdpZHRoPScxNjgnIGhlaWdodD0nODAnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41JyBzdHJva2UtZGFzaGFycmF5PSc4IDYnLz48cmVjdCB4PScxODYnIHk9JzI4MCcgd2lkdGg9JzE2OCcgaGVpZ2h0PSc4MCcgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIHN0cm9rZS1kYXNoYXJyYXk9JzggNicvPjxyZWN0IHg9JzM2NicgeT0nMjgwJyB3aWR0aD0nMTY4JyBoZWlnaHQ9JzgwJyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWRhc2hhcnJheT0nOCA2Jy8+PHJlY3QgeD0nNTQ2JyB5PScyODAnIHdpZHRoPScxNjgnIGhlaWdodD0nODAnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41JyBzdHJva2UtZGFzaGFycmF5PSc4IDYnLz48L3N2Zz4=",
+     "ratio": 0.5138888888888888,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Gehe den Weg. Wer ist das?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "kein Schwanz, keine Warzen",
+       "[Frosch]"
+      ],
+      [
+       "Schwanz, schwarz mit gelben Flecken",
+       "[Salamander]"
+      ],
+      [
+       "kein Schwanz, viele Warzen",
+       "[Kröte]"
+      ],
+      [
+       "Schwanz, ein Kamm am Rücken",
+       "[Molch]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 34",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ben sagt: „Ein Molch ist eine Eidechse.“ Eidechsen haben Schuppen. Hat Ben recht? Erkläre.",
+     "loesung": "Nein. Er hat keine Schuppen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

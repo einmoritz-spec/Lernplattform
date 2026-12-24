@@ -1,0 +1,751 @@
+{
+ "thema": "mathe/ebene-figuren",
+ "titel": "Vier Streifen, vier Klammern: Welche Vierecke kannst du bauen?",
+ "kurz": "Die Kinder bauen Gelenkvierecke und spannen Trapeze, schreiben Steckbriefe und ordnen ihre Modelle ins Haus der Vierecke.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beziehungen zwischen Vierecken am eigenen Modell beschreiben, begründen und ordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "Beziehungen zwischen ebenen Figuren beschreiben, begründen und systematisieren"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute baue ich Vierecke und finde heraus, warum jedes Quadrat auch eine Raute ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Lochstreifen und Klammern oder am Geobrett",
+     "mass": "genau",
+     "inhalt": "Parallelogramm, Drachen, Raute, Rechteck, Quadrat und Trapez",
+     "op": "herstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "bei Parallelogramm und Drachen, mit farbig markierten gleich langen Seiten",
+     "erw": "bei allen sechs Figuren und dazu ein Pfeilviereck aus dem Drachengelenk"
+    },
+    "pk": [
+     "Mathematisch darstellen"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den eigenen Modellen",
+     "mass": "mit Lineal und Faltwinkel",
+     "inhalt": "gleich lange Seiten, parallele Seiten und rechte Winkel",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an den gleich langen Seiten durch Aufeinanderlegen",
+     "erw": "an allen drei Merkmalen mit dem Geodreieck"
+    },
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in einem Steckbrief",
+     "mass": "mit Fachwörtern",
+     "inhalt": "für jede Figur die Eigenschaften, die sie haben muss,",
+     "op": "festhalten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Wortkarten für die Eigenschaften und einer Skizze",
+     "erw": "in ganzen Sätzen mit „mindestens“ und „muss“"
+    },
+    "pk": [
+     "Mathematisch darstellen"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Haus der Vierecke",
+     "mass": "mit einer Eigenschaft",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum jedes Quadrat eine Raute ist, aber nicht jede Raute ein Quadrat"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen der gleich langen Seiten an beiden Modellen",
+     "erw": "auch für ein zweites Paar wie Rechteck und Parallelogramm"
+    },
+    "pk": [
+     "Mathematisch argumentieren"
+    ]
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ist das noch ein Quadrat?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hält ein Gelenkviereck aus vier gleich langen Streifen als Quadrat hoch und drückt langsam eine Ecke.\nFragt: „Ist das noch ein Quadrat? Zeig mit Daumen hoch, Daumen quer oder Daumen runter.“\nSchreibt zwei Spalten an: „bleibt gleich“ und „ändert sich“.\nFragt: „Wie heißen die Figuren, die ihr beim Kippen seht? Und welche kennt ihr noch?“\nNennt das Ziel: „Heute baut ihr Vierecke und baut ein Haus, in dem jede Figur wohnt.“",
+    "kinder": "Schauen beim Kippen zu und zeigen mit dem Daumen.\nSagen: „Die Seiten bleiben gleich lang. Die Ecken werden schief.“\nVermuten Namen, zum Beispiel „Raute“ oder „schiefes Quadrat“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Gelenkviereck aus 4 gleich langen Streifen (10 cm) für die Lehrkraft, Tafel"
+     }
+    ],
+    "kommentar": "Die eine Bewegung trennt Seitenlängen von Winkeln. Das Daumenzeichen verpflichtet jedes Kind zu einer Entscheidung, die am Ende neu geprüft wird."
+   },
+   {
+    "phase": "Bauen: Vier Streifen, vier Klammern",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe die Streifentüte und den Bauauftrag.\nSagt: „Legt zuerst die zwei langen Streifen gegenüber, dann nebeneinander. Streifen nie über Kreuz.“\nFragt beim Herumgehen: „Welche Seiten sind gleich lang? Wo liegen sie? Was passiert, wenn du an einer Ecke ziehst?“\nZeigt, wie man mit dem Faltwinkel einen rechten Winkel prüft.",
+    "kinder": "Bauen mit 12 cm und 8 cm: lange gegenüber ergibt Parallelogramm, mit rechten Ecken ein Rechteck.\nLegen die langen Streifen nebeneinander: ein Drachen, und beim Eindrücken ein Pfeil.\nBauen aus vier 10-cm-Streifen die Raute und das Quadrat.\nPrüfen gleich lange Seiten durch Aufeinanderlegen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bauauftrag"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Streifentüte mit 2 Streifen 12 cm, 2 Streifen 8 cm, 4 Streifen 10 cm, 10 Musterklammern, Buntstifte"
+     }
+    ],
+    "kommentar": "Die Kinder merken, dass Seitenlängen allein die Figur nicht festlegen und dass die Lage der gleichen Seiten entscheidet.",
+    "auftrag": [
+     "22 Minuten",
+     "Baut so viele verschiedene Vierecke wie möglich.",
+     "In der Vierergruppe, abwechselnd bauen und prüfen",
+     "Faltwinkel, Lineal, Bauauftrag",
+     "Fertig, wenn ihr fünf verschiedene Figuren nacheinander gebaut habt.",
+     "Jede Figur wird den anderen in der Gruppe gezeigt.",
+     "Modelle aus Streifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bauen Parallelogramm und Drachen und malen die gleich langen Seiten in derselben Farbe an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bauen alle Figuren, finden das Pfeilviereck und beschreiben, was beim Ziehen gleich bleibt."
+     }
+    ]
+   },
+   {
+    "phase": "Das Trapez am Geobrett",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Fragt: „Kann ein Streifengelenk dafür sorgen, dass zwei Seiten parallel bleiben, die anderen aber nicht?“\nLässt das am Gelenk probieren und verteilt die Geobretter.\nSagt: „Spannt ein Viereck, bei dem genau ein Paar Seiten parallel ist.“\nFragt: „Woran prüft ihr parallel?“",
+    "kinder": "Probieren am Gelenk und stellen fest: „Beim Ziehen kippt alles.“\nSpannen ein Trapez am Geobrett.\nPrüfen mit dem Geodreieck oder messen den Abstand an zwei Stellen.\nZeigen dem Nachbarpaar ihre Figur.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Geobrett mit Gummiring, 1 Geodreieck"
+     }
+    ],
+    "kommentar": "Das Trapez braucht eine Lagebedingung, die ein Gelenk nicht sichert. Am Raster wird parallel sichtbar und lässt sich prüfen.",
+    "auftrag": [
+     "12 Minuten",
+     "Spannt ein Viereck mit genau einem Paar paralleler Seiten.",
+     "Zu zweit, abwechselnd spannen und prüfen",
+     "Geodreieck, Raster auf dem Brett",
+     "Fertig, wenn euer Nachbarpaar das Paar paralleler Seiten findet.",
+     "Nachbarpaar prüft",
+     "Figur auf dem Geobrett"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Parallel und rechtwinklig",
+    "min": 3,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft: „Arme parallel nach vorn! Arme im rechten Winkel! Eine Raute mit Daumen und Zeigefingern!“",
+    "kinder": "Stehen auf und zeigen die Lage mit Armen und Händen.",
+    "medien": [],
+    "kommentar": "Die Lagebegriffe werden kurz mit dem Körper aufgefrischt, bevor sie im Steckbrief gebraucht werden."
+   },
+   {
+    "phase": "Steckbriefe: Was muss eine Figur haben?",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt den Steckbrief und sagt: „Schreibt nur auf, was die Figur immer haben muss. Ein Beispiel darf mehr haben.“\nZeigt an der Raute: „Muss sie rechte Winkel haben?“\nLässt jede Gruppe die Zeilen zu ihren Modellen ausfüllen und gegenseitig prüfen.\nLegt Wortkarten für Kinder mit Sprachhilfe aus.",
+    "kinder": "Messen und vergleichen an den Modellen.\nTragen ein: „Raute: alle vier Seiten gleich lang. Rechte Winkel nicht nötig.“\nStreiten freundlich: „Unser Quadrat hat rechte Winkel, eine Raute muss das nicht.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten Basis"
+     },
+     {
+      "typ": "frei",
+      "name": "die Modelle der Gruppe, Geodreieck"
+     }
+    ],
+    "kommentar": "Der Satz „muss immer haben“ trennt eine einzelne Figur von ihrer Art. Daran hängt später die Ordnung im Haus.",
+    "auftrag": [
+     "18 Minuten",
+     "Schreibt zu jeder Figur auf, was sie haben muss.",
+     "In der Vierergruppe, je zwei Kinder prüfen drei Figuren",
+     "Modelle, Wortkarten",
+     "Fertig, wenn alle sechs Zeilen ausgefüllt sind.",
+     "Vergleich zwischen den zwei Paaren",
+     "Blatt „Steckbriefe“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllen mit den Wortkarten die Zeilen für Raute, Rechteck und Drachen und skizzieren sie."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllen alle sechs Zeilen mit „mindestens“ und „muss“ und prüfen die Zeilen der anderen."
+     }
+    ]
+   },
+   {
+    "phase": "Das Haus der Vierecke",
+    "min": 17,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt die Wohnungsschilder wie im Plan auf den Boden und verbindet sie mit Kreppband-Treppen.\nTeilt jeder Gruppe eine Wohnung zu: Quadrat, Rechteck, Raute, Parallelogramm und Drachen aus Streifen, das Trapez am Geobrett.\nLegt selbst ein schiefes Geobrett-Viereck in die unterste Wohnung.\nFragt: „Darf die Raute beim Quadrat wohnen oder darf das Quadrat bei der Raute zu Besuch sein?“\nErklärt die Hausregel: „Wer alles hat, was eine Wohnung verlangt, darf dort zu Besuch sein.“\nVerteilt das Blatt „Haus der Vierecke“.",
+    "kinder": "Bauen ihre Figur, legen sie in die Wohnung und begründen mit dem Steckbrief.\nPrüfen: „Das Quadrat hat vier gleiche Seiten. Also ist es auch eine Raute.“\nMerken: „Eine Raute muss keine rechten Winkel haben, also kein Quadrat.“\nZeichnen Beispiele in ihr Haus und begründen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wohnungsschilder"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Plan und Lösungen"
+     },
+     {
+      "typ": "frei",
+      "name": "Kreppband, alle Modelle"
+     }
+    ],
+    "kommentar": "Die Treppen machen aus einzelnen Namen eine Ordnung. Am Boden kann man wandern und sehen, welche Figur in welche Wohnungen darf.",
+    "auftrag": [
+     "17 Minuten",
+     "Ordnet die Figuren ins Haus und begründet, wer wen besuchen darf.",
+     "Im Sitzkreis, danach zu zweit",
+     "Steckbrief und Haus am Boden",
+     "Fertig, wenn ihr die Frage nach Raute und Quadrat beantwortet habt.",
+     "Partnerkind hört zu",
+     "Blatt „Haus der Vierecke“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnen in jede Wohnung ein Beispiel und zeigen die gleich langen Seiten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben auf, wer alles bei den Trapezen zu Besuch sein darf, und begründen mit einer Eigenschaft."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Quadrat oder nicht?",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Kippt noch einmal das Gelenkquadrat: „Ist es jetzt noch ein Quadrat? Und was ist es jetzt?“\nSagt: „Schreib auf einen Zettel: Das ist …, weil … Vergleiche mit deinem Daumen vom Anfang.“",
+    "kinder": "Schreiben zum Beispiel: „Eine Raute, weil alle vier Seiten gleich lang sind, aber keine rechten Winkel.“\nZeigen den Daumen neu und sagen, was sich geändert hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel, das Gelenkviereck"
+     }
+    ],
+    "kommentar": "Am Anfangsbild zeigt sich, ob aus dem schiefen Quadrat eine Raute geworden ist, die nach Eigenschaften benannt wird."
+   }
+  ],
+  "material": "6 Gruppen: je 2 Lochstreifen mit Lochabstand 12 cm, 2 mit 8 cm, 4 mit 10 cm, 10 Musterklammern, Buntstifte\n1 Gelenkviereck mit 10-cm-Seiten für die Lehrkraft\n12 Geobretter (5 × 5 oder größer) mit Gummiringen, 12 Geodreiecke\nKreppband, je Kind 1 Zettel, Faltwinkel aus Papierresten",
+  "notizen": "Organisation\n– Streifen 2 cm breit aus Tonkarton, Loch je 1 cm vom Ende. Jede Gruppe legt ihre Streifen nach dem Bauen zurück in die Tüte.\nSicherheit\n– Musterklammern werden flach gebogen und nicht in die Finger gestochen. Gummiringe nicht schießen.\nErwartete Ergebnisse\n– Parallelogramm, Rechteck, Drachen, Pfeil, Raute, Quadrat, Trapez.\nPlan B\n– Zu wenige Geobretter: Punktraster auf Karopapier und Lineal.\n– Zeit knapp: Steckbrief nur für Raute, Quadrat, Rechteck und Drachen.",
+  "sachanalyse": "Arten von Vierecken\n– Vierecksarten werden über Eigenschaften wie parallele und gleich lange Seiten und rechte Winkel beschrieben [[pkphv 2]]\n– Das allgemeine Viereck hat keine besonderen Eigenschaften und steht im Haus der Vierecke ganz unten [[pkphv 3]]\n– Ein Quadrat ist ein spezielles Rechteck, ein Rechteck ein spezielles Parallelogramm [[pkphv 4]]\n– Ein Quadrat ist auch eine spezielle Raute und ein spezielles Drachenviereck [[pkphv 4]]\n– Ein Rechteck ist in der Regel kein Drachenviereck, weil benachbarte Seiten nicht gleich lang sind [[pkphv 4]]\nVom Sehen zum Begriff\n– Das Quadrat sehen Kinder häufig als das Viereck schlechthin an, obwohl Vierecke vielfältig sind [[pkpeb]]\n– Gleich lange Seiten können benachbart sein oder sich gegenüberliegen, dadurch entstehen verschiedene Vierecke [[pkpeb]]\n– Verändert man beim Quadrat nur die Winkel und lässt die Seitenlängen, entsteht eine Raute [[pkpeb]]\n– Um Merkmale zu unterscheiden, müssen Kinder ebene Figuren selbst herstellen und mit ihnen hantieren [[pkcwef]]\nHandeln und Sprechen\n– Ohne sprachliche Begleitung besteht die Gefahr, dass Aktivitäten zum inhaltsleeren Basteln werden [[pkpeb]]\n– Eigenschaften von Figuren lassen sich in Steckbriefen festhalten [[pkpeb]]",
+  "lernvoraussetzungen": "Die Kinder benennen Quadrat, Rechteck, Dreieck und Kreis, kennen rechte Winkel und das Wort parallel und können mit Lineal und Geodreieck prüfen. Parallelogramm, Raute, Drachen und Trapez sind neu oder nur als Namen bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Ecken und Seiten einer Figur zählen und benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "rechte Winkel mit Faltwinkel oder Geodreieck prüfen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Material teilen und sich abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur das Quadrat ist ein richtiges Viereck.",
+     "b": [
+      "pkpeb",
+      "1"
+     ]
+    },
+    {
+     "t": "Ein gekipptes Quadrat bleibt ein Quadrat."
+    },
+    {
+     "t": "Ein Quadrat ist keine Raute, weil es anders aussieht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Parallelogramm und Drachen bauen, Wortkarten für den Steckbrief",
+     "art": "diff"
+    },
+    {
+     "t": "Pfeilviereck und Besuchsregeln für alle Wohnungen für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Das ist eine …, weil …“",
+     "art": "sprache"
+    },
+    {
+     "t": "Streifentüten vorher lochen und packen",
+     "art": "material"
+    },
+    {
+     "t": "Haus am Boden vorher mit Kreppband markieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "48 Lochstreifen schneiden und lochen, in 6 Tüten mit Klammern packen",
+    "tage": 2
+   },
+   {
+    "t": "Geobretter und Geodreiecke bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Bauauftrag, Wortkarten und Wohnungsschilder drucken",
+    "tage": 1
+   },
+   {
+    "t": "Haus der Vierecke am Boden mit Kreppband-Treppen markieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bauauftrag",
+    "art": "text",
+    "text": "Baut verschiedene Vierecke.\n1. Zwei lange (12 cm) und zwei kurze (8 cm) Streifen: die langen gegenüber.\n2. Dieselben Streifen: die langen nebeneinander.\n3. Vier Streifen mit 10 cm.\nZieht an den Ecken. Legt keine Streifen über Kreuz."
+   },
+   {
+    "id": "k2",
+    "name": "Wohnungsschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Quadrat",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Rechteck",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Raute",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Parallelogramm",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Trapez",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Drachen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Viereck",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wortkarten Basis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "alle vier Seiten gleich lang",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gegenüber gleich lang",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "nebeneinander gleich lang",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "parallel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "rechter Winkel",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Plan und Lösungen",
+    "art": "text",
+    "text": "Haus am Boden (von oben nach unten):\n            Quadrat\n   Rechteck       Raute\n   Parallelogramm\n   Trapez         Drachen\n            Viereck\nTreppen: Quadrat–Rechteck, Quadrat–Raute, Rechteck–Parallelogramm,\nRaute–Parallelogramm, Raute–Drachen, Parallelogramm–Trapez,\nTrapez–Viereck, Drachen–Viereck.\n\nQuadrat: alles gleich lang, 2 Paare parallel, 4 rechte Winkel.\nRechteck: gegenüber gleich lang, 2 Paare parallel, 4 rechte Winkel.\nRaute: alle gleich lang, 2 Paare parallel.\nParallelogramm: gegenüber gleich lang, 2 Paare parallel.\nDrachen: zwei Paare nebeneinander gleich lang.\nTrapez: mindestens 1 Paar parallel."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer bin ich?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Macht ein Rätsel vor: „Ich habe vier gleich lange Seiten, aber keinen rechten Winkel. Wer bin ich?“\nLässt die Kinder eigene Rätsel für das Nachbarpaar erfinden.",
+   "kinder": "Raten: „Eine Raute.“\nErfinden Rätsel mit zwei Eigenschaften.\nPrüfen mit dem Steckbrief, ob mehrere Figuren passen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "der ausgefüllte Steckbrief"
+    }
+   ],
+   "kommentar": "Lohnt sich bei schnellen Gruppen. Rätsel mit mehreren Lösungen zeigen die Ordnung im Haus noch einmal von der Sprache her."
+  },
+  "dida": {
+   "exemplar": "Am Gelenkviereck wird sichtbar, dass eine Figur durch Eigenschaften bestimmt ist und nicht durch ihre Lage oder ihr Aussehen. Die Vierecke stehen für jede Begriffsordnung, in der ein Sonderfall alle Eigenschaften des Allgemeinen behält. Rechteck und Quadrat sind nur zwei Glieder dieser Kette.",
+   "gegenwart": "Fliesen, Fenster und Schulhefte sind für Viertklässler vor allem Rechtecke und Quadrate. Ein Lenkdrachen und das Scherengitter am Gartentor zeigen andere Vierecke, die sich sogar bewegen. Beim Bauen mit Klammern erleben sie, wie aus einer Form eine andere wird.",
+   "zukunft": "In Klasse 5 und 6 werden Vierecke genau definiert und gezeichnet. Die Frage, was eine Figur haben muss, trägt auch beim Begründen und bei Körpern wie Quader und Würfel. Parallel und rechtwinklig braucht man beim Zeichnen mit dem Geodreieck.",
+   "struktur": "Seitenlängen, Lage der gleichen Seiten, Parallelität und rechte Winkel legen fest, welches Viereck entsteht. Kommt eine Eigenschaft hinzu, entsteht ein speziellerer Fall. Das Quadrat hat alle, das allgemeine Viereck keine davon.",
+   "zugang": "Ein Quadrat wird vor den Augen der Kinder schief und wirft die Frage nach dem Namen auf. Die Kinder bauen dann selbst und spüren, was sich bewegt und was fest ist. Das Haus am Boden ordnet die eigenen Modelle.",
+   "reduktion": "Ausgewählt sind sechs Vierecksarten und das allgemeine Viereck. Das gleichschenklige Trapez, die Symmetrie und die Diagonalen bleiben weg. Als Trapez zählt jedes Viereck mit mindestens einem parallelen Seitenpaar, deshalb ist auch ein Parallelogramm ein Trapez.",
+   "methodik": "Das Gelenk kommt vor dem Steckbrief, weil die Kinder zuerst erfahren sollen, was veränderlich ist. Für das Trapez wechselt das Material zum Geobrett, denn ein Gelenk kann keine Parallele sichern. Ein Arbeitsblatt mit fertigen Figuren würde die Ordnung nur abfragen.",
+   "diff": "Alle bauen mit denselben Streifen. Basiskinder bauen Parallelogramm und Drachen und nutzen Wortkarten. Erweiterte Kinder suchen das Pfeilviereck und klären die Besuchsregeln. Wer im Sitzkreis Quadrat und Raute nicht vergleichen kann, legt beide Modelle aufeinander und zählt die gleich langen Seiten.",
+   "schwierig": "Kinder sagen, ein gekipptes Quadrat sei immer noch eines: an den Ecken den Faltwinkel anlegen lassen. Kinder halten die Lage der Figur für ein Merkmal: das Modell drehen und neu benennen. Bei Trapezen wird jede schiefe Figur gewählt: nach dem Paar paralleler Seiten fragen und den Abstand messen lassen."
+  },
+  "ziele": [
+   "Der Schüler kann mit Lochstreifen und Klammern oder am Geobrett genau Parallelogramm, Drachen, Raute, Rechteck, Quadrat und Trapez herstellen.",
+   "Der Schüler kann an den eigenen Modellen mit Lineal und Faltwinkel gleich lange Seiten, parallele Seiten und rechte Winkel prüfen.",
+   "Der Schüler kann in einem Steckbrief mit Fachwörtern für jede Figur die Eigenschaften, die sie haben muss, festhalten.",
+   "Der Schüler kann am Haus der Vierecke mit einer Eigenschaft begründen, warum jedes Quadrat eine Raute ist, aber nicht jede Raute ein Quadrat."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Steckbriefe der Vierecke",
+   "s": {
+    "titel": "Steckbriefe der Vierecke",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Trage ein, was jede Figur haben muss.",
+     "loesung": "Quadrat: alle 4 | 2 | ja. Rechteck: gegenüber | 2 | ja. Raute: alle 4 | 2 | nein. Parallelogramm: gegenüber | 2 | nein. Drachen: nebeneinander | 0 | nein. Trapez: keine | 1 | nein.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Figur",
+       "Diese Seiten sind gleich lang",
+       "Paare paralleler Seiten",
+       "Muss rechte Winkel haben?"
+      ],
+      [
+       "Quadrat",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Rechteck",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Raute",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Parallelogramm",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Drachen",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Trapez",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "zh": 18,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "38,62,38,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Zeichne zu drei Figuren eine kleine Skizze.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 3,
+     "h": 30,
+     "fb": 0,
+     "rahmen": "strich",
+     "grund": "punkte",
+     "titel": "",
+     "z": 1,
+     "lin": "4",
+     "typ": "zeichnen"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Haus der Vierecke",
+   "s": {
+    "titel": "Haus der Vierecke",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Zeichne in jede Wohnung ein Beispiel.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2NjAgNjYwJyB3aWR0aD0nNjYwJyBoZWlnaHQ9JzY2MCcgZm9udC1mYW1pbHk9J0FyaWFsLCBzYW5zLXNlcmlmJz48bGluZSB4MT0nMzMwJyB5MT0nNjUnIHgyPScxNjAnIHkyPScyMDAnIHN0cm9rZT0nIzU1NScgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzMzMCcgeTE9JzY1JyB4Mj0nNTAwJyB5Mj0nMjAwJyBzdHJva2U9JyM1NTUnIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNjAnIHkxPScyMDAnIHgyPScxNjAnIHkyPSczMzUnIHN0cm9rZT0nIzU1NScgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzUwMCcgeTE9JzIwMCcgeDI9JzE2MCcgeTI9JzMzNScgc3Ryb2tlPScjNTU1JyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNTAwJyB5MT0nMjAwJyB4Mj0nNTAwJyB5Mj0nNDcwJyBzdHJva2U9JyM1NTUnIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNjAnIHkxPSczMzUnIHgyPScxNjAnIHkyPSc0NzAnIHN0cm9rZT0nIzU1NScgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzE2MCcgeTE9JzQ3MCcgeDI9JzMzMCcgeTI9JzU5NScgc3Ryb2tlPScjNTU1JyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNTAwJyB5MT0nNDcwJyB4Mj0nMzMwJyB5Mj0nNTk1JyBzdHJva2U9JyM1NTUnIHN0cm9rZS13aWR0aD0nMycvPjxyZWN0IHg9JzIzMCcgeT0nMTUnIHdpZHRoPScyMDAnIGhlaWdodD0nMTAwJyBmaWxsPScjZmZmJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzMzMCcgeT0nMzknIGZvbnQtc2l6ZT0nMjInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMxMTEnPlF1YWRyYXQ8L3RleHQ+PHJlY3QgeD0nNjAnIHk9JzE1MCcgd2lkdGg9JzIwMCcgaGVpZ2h0PScxMDAnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMTYwJyB5PScxNzQnIGZvbnQtc2l6ZT0nMjInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMxMTEnPlJlY2h0ZWNrPC90ZXh0PjxyZWN0IHg9JzQwMCcgeT0nMTUwJyB3aWR0aD0nMjAwJyBoZWlnaHQ9JzEwMCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc1MDAnIHk9JzE3NCcgZm9udC1zaXplPScyMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzExMSc+UmF1dGU8L3RleHQ+PHJlY3QgeD0nNjAnIHk9JzI4NScgd2lkdGg9JzIwMCcgaGVpZ2h0PScxMDAnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMTYwJyB5PSczMDknIGZvbnQtc2l6ZT0nMjInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMxMTEnPlBhcmFsbGVsb2dyYW1tPC90ZXh0PjxyZWN0IHg9JzYwJyB5PSc0MjAnIHdpZHRoPScyMDAnIGhlaWdodD0nMTAwJyBmaWxsPScjZmZmJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzE2MCcgeT0nNDQ0JyBmb250LXNpemU9JzIyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMTExJz5UcmFwZXo8L3RleHQ+PHJlY3QgeD0nNDAwJyB5PSc0MjAnIHdpZHRoPScyMDAnIGhlaWdodD0nMTAwJyBmaWxsPScjZmZmJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzUwMCcgeT0nNDQ0JyBmb250LXNpemU9JzIyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMTExJz5EcmFjaGVuPC90ZXh0PjxyZWN0IHg9JzIzMCcgeT0nNTQ1JyB3aWR0aD0nMjAwJyBoZWlnaHQ9JzEwMCcgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSczMzAnIHk9JzU2OScgZm9udC1zaXplPScyMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzExMSc+VmllcmVjazwvdGV4dD48L3N2Zz4=",
+     "ratio": 1,
+     "breite": 80,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Darf die Raute beim Quadrat wohnen, oder darf das Quadrat bei der Raute zu Besuch sein? Begründe.",
+     "loesung": "Das Quadrat darf die Raute besuchen, denn es hat vier gleich lange Seiten. Die Raute muss keine rechten Winkel haben, also ist sie nicht immer ein Quadrat.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wer darf bei den Trapezen zu Besuch sein? Schreibe mit Grund.",
+     "loesung": "Parallelogramm, Rechteck, Raute und Quadrat, denn sie haben mindestens ein Paar paralleler Seiten.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

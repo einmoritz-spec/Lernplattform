@@ -1,0 +1,684 @@
+{
+ "thema": "sachunterricht/gewaesser",
+ "titel": "Ein See, sieben Wünsche: Wer darf wohin ans Ufer?",
+ "kurz": "Die Kinder vertreten Wünsche am See, legen sie auf einen Uferplan, markieren Streit mit roten Fäden und finden Regeln für Menschen, Vogel und Schilf.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "sachunterricht/wasservoegel"
+ ],
+ "plan": {
+  "grobziel": "Die Bedeutung eines Sees für Menschen, Tiere und Pflanzen erklären und Regeln für eine rücksichtsvolle Nutzung aushandeln",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-4",
+    "t": "die Bedeutung des Ökosystems Gewässer für Tiere, Pflanzen und Menschen verstehen (BNE)"
+   }
+  },
+  "kinderziel": "Heute planen wir ein Seeufer, an dem Menschen und Tiere Platz haben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Wunschkarte",
+     "mass": "in zwei Sätzen",
+     "inhalt": "den eigenen Wunsch und was er braucht",
+     "op": "vorstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf dem Plan und einem Satz",
+     "erw": "mit Angabe, was der Wunsch im Wasser verändern kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Uferrunde",
+     "mass": "mit „weil“",
+     "inhalt": "Konflikte zwischen zwei Wünschen",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "zwischen zwei Marken, die er selbst gelegt hat",
+     "erw": "mit mehreren Betroffenen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Uferplan",
+     "mass": "so, dass weniger Fäden bleiben",
+     "inhalt": "eine Lösung mit Ort, Zeit oder Abstand",
+     "op": "entwickeln"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Verschieben einer Marke",
+     "erw": "mit Begründung, wer dabei etwas verliert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Plan und auf dem Zettel",
+     "mass": "mit „weil“",
+     "inhalt": "eine Uferregel",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „Hier darf man …, weil …“",
+     "erw": "mit Abwägung zweier Seiten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Kreis",
+     "mass": "mit je einem Beispiel",
+     "inhalt": "die Bedeutung des Sees für Menschen und für Tiere",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf dem Plan",
+     "erw": "mit dem Hinweis auf Schutz durch Gesetze"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Grünsee hat Besuch",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Erzählen",
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest den Einstieg vor und hängt den großen Uferplan auf.\nLässt zuerst schweigend schauen, dann: „Was möchtet ihr an diesem See tun?“\nSammelt Wünsche an der Tafel.\nZeigt die Marke des Haubentauchers: „Hier wohnt schon jemand. Passt das alles zusammen?“\nNennt das Ziel: „Ihr plant das Ufer so, dass möglichst viele Wünsche Platz haben und nichts zerstört wird.“",
+    "kinder": "Betrachten den Plan und finden Schilf, Bach, Wiese, Ufer, Straße.\nNennen Wünsche: baden, Boot fahren, angeln, picknicken, Tiere sehen.\nVermuten, wo es Ärger geben könnte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Einstieg zum Vorlesen"
+     },
+     {
+      "typ": "frei",
+      "name": "Uferplan groß (Kopie von Blatt „Uferplan“)"
+     }
+    ],
+    "kommentar": "Eigene Wünsche der Kinder zuerst, dann der Vogel als Gegenstimme. So entsteht der Konflikt, den die Planung lösen muss."
+   },
+   {
+    "phase": "Wunschgruppen: Was braucht unser Wunsch?",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Bildet 6 Vierergruppen: Badegäste, Angelverein, Bootsverleih, Fischzucht, Parkplatz, Naturschutz (mit zwei Karten).\nVerteilt Karten und Auftrag. Sagt: „Ihr vertretet diesen Wunsch in einer neuen Runde. Jeder von euch muss ihn erklären können.“\nFragt an den Tischen: „Wen stört euer Wunsch? Was braucht er?“",
+    "kinder": "Lesen ihre Karte, wählen eine Stelle auf dem Plan und üben zwei Sätze.\nSagen zum Beispiel: „Wir brauchen flaches Ufer. Die Boote könnten uns stören.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wunschkarten mit Wissen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftrag"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Uferplan"
+     }
+    ],
+    "kommentar": "Jedes Kind wird Fachperson für einen Wunsch und muss ihn später allein vertreten. Das Wissen auf der Karte gibt Argumente statt bloßer Vorlieben.",
+    "auftrag": [
+     "13 Minuten",
+     "Lest eure Karte, sucht einen Platz am See und übt zwei Sätze.",
+     "In Vierergruppen",
+     "Wissen auf der Karte, Lehrkraft",
+     "Fertig, wenn jeder die zwei Sätze sagen kann.",
+     "Jedes Kind sagt die Sätze einmal in der Gruppe",
+     "Wunschkarte und Uferplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt Badegäste, Parkplatz oder Naturschutz und zeigt auf dem Plan den Platz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt Fischzucht oder Bootsverleih und überlegt zusätzlich, was der Wunsch im Wasser verändert."
+     }
+    ]
+   },
+   {
+    "phase": "Uferrunde: Alle Wünsche an den See",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet 4 gemischte Gruppen mit je einem Kind aus jeder Wunschgruppe (6 Kinder). Gibt jeder Gruppe einen Uferplan in A3, die Marken und rote Wollfäden.\nErklärt: „Jeder stellt seinen Wunsch vor und legt die Marke. Stören sich zwei, spannt ihr einen roten Faden.“ Das Naturschutzkind legt zwei Marken, Haubentaucher und Schilf.\nGeht herum und fragt: „Warum ist hier ein Faden? Wen trifft es?“\nHält nach 12 Minuten an und zählt an der Tafel die Fäden je Gruppe.",
+    "kinder": "Stellen ihre Wünsche vor und legen die Marken.\nSpannen Fäden und begründen: „Die Boote stören den Haubentaucher am Nest.“\nZählen ihre Fäden.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Uferplan"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Marken für den Plan"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Uferpläne A3, rote Wolle, Schere"
+     }
+    ],
+    "kommentar": "Der rote Faden macht Konflikte sichtbar und zählbar. Jede Stimme ist nötig, weil jedes Kind allein eine Seite kennt.",
+    "auftrag": [
+     "20 Minuten",
+     "Stellt alle Wünsche vor, legt sie an den See und spannt Fäden bei Streit.",
+     "In gemischten Sechsergruppen",
+     "Wunschkarten zum Nachschauen",
+     "Fertig, wenn alle sieben Marken liegen und jeder Faden begründet ist.",
+     "Die Gruppe prüft jeden Faden mit „weil“",
+     "Uferrunde am A3-Plan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Stellt den Wunsch mit zwei Sätzen vor und legt die Marke. Bei Fäden sagt es, wer gestört wird."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fragt bei jedem neuen Wunsch nach, wen er trifft, und begründet Fäden aus Sicht des Vogels."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Am Ufer",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft: „Haubentaucher!“ (leise paddeln), „Tretboot!“ (strampeln), „Angler!“ (ganz still stehen).",
+    "kinder": "Machen die Bewegungen mit.",
+    "medien": [],
+    "kommentar": "Ruhige und kräftige Bewegungen im Wechsel nach dem langen Sitzen."
+   },
+   {
+    "phase": "Umplanen: Weniger Fäden",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Jetzt planen wir um. Möglich sind ein anderer Ort, eine andere Zeit, ein Abstand, eine Grenze oder ein Nein. Ziel: wenige Fäden.“\nFragt an den Gruppen: „Wer verliert bei dieser Lösung etwas?“\nLässt drei Regeln mit „weil“ auf den Plan schreiben.",
+    "kinder": "Verschieben Marken, vereinbaren Zeiten oder Abstände.\nEntscheiden zum Beispiel: Boote nur weit weg vom Schilf, Parkplatz an der Straße.\nSchreiben drei Regeln mit „weil“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Uferplan mit Regeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Werkzeuge an der Tafel zeigen, dass Schutz nicht nur Verbieten heißt. Die Regeln halten die Abwägung schriftlich fest.",
+    "auftrag": [
+     "18 Minuten",
+     "Verschiebt Wünsche und findet drei Regeln, die möglichst viele Fäden lösen.",
+     "In der gemischten Gruppe",
+     "Tafelbild mit den Werkzeugen",
+     "Fertig, wenn drei Regeln mit „weil“ auf dem Plan stehen.",
+     "Die Gruppe liest jede Regel vor und prüft: Gibt es noch Streit?",
+     "Uferplan mit Regeln"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Marken um, sagt, wen ein Wunsch stört, und schreibt eine Regel mit dem Muster „Hier darf man …, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft, wer bei jeder Regel verliert, und schreibt die zweite und dritte Regel mit Abwägung."
+     }
+    ]
+   },
+   {
+    "phase": "Ufergalerie",
+    "min": 13,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Galeriegang",
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt in jeder Gruppe zwei Kinder als Erklärer am Plan bleiben, die anderen besuchen zwei Pläne, je 3 Minuten. Dann erklären zwei andere, und die ersten Erklärer besuchen zwei Pläne.\nGibt die Besuchsfrage: „Wer verliert hier etwas, und ist das gerecht?“",
+    "kinder": "Erklären ihren Plan oder fragen an einem anderen.\nVergleichen: „Bei euch ist der Parkplatz an der Straße, bei uns gibt es keinen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Uferpläne auf den Tischen"
+     }
+    ],
+    "kommentar": "Verschiedene Lösungen nebeneinander zeigen, dass es nicht nur einen richtigen Plan gibt. Die Besuchsfrage lenkt den Blick auf Gewinner und Verlierer.",
+    "auftrag": [
+     "13 Minuten",
+     "Besucht zwei Uferpläne und fragt, wer dort etwas verliert.",
+     "Zwei erklären, vier besuchen, dann Wechsel",
+     "Besuchsfrage an der Tafel",
+     "Fertig, wenn ihr zwei Pläne gesehen habt.",
+     "Die Erklärer beantworten die Frage",
+     "Ufergalerie"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bleibt als Besucher, zeigt auf eine Regel und sagt, was sie erlaubt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt am eigenen Plan oder benennt beim Besuch, wer etwas verliert."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Welche Regel zählt am meisten?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Fragt: „Warum ist das Ufer für Menschen und Tiere wichtig? Nennt je ein Beispiel.“\nLässt jedes Kind auf einen Zettel schreiben: „Am wichtigsten ist die Regel …, weil …“\nLiest einige vor und fragt: „Welcher Wunsch bleibt offen? Was müssten wir noch wissen?“\nErinnert: „Ans Wasser geht ihr nie ohne Erwachsene.“",
+    "kinder": "Nennen Beispiele: „Der See ist zum Baden da und zum Brüten.“\nSchreiben ihren Satz.\nBenennen offene Fragen, etwa: „Wann brütet der Haubentaucher genau?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Ticket zeigt bei jedem Kind, ob es eine Regel mit einem Grund verbinden kann. Die offene Frage lädt zum Weiterforschen ein."
+   }
+  ],
+  "material": "Lehrkraft: 1 Uferplan groß, 1 Schere, 24 Zettel\nJe Wunschgruppe (6): 1 Wunschkarte (Naturschutz 2), 1 Auftrag, 1 Uferplan A4\nJe Uferrunde (4): 1 Uferplan A3, 1 Satz Marken (7), 8 rote Wollfäden je 20 cm, 4 Stifte, Klebeband für die Fäden",
+  "notizen": "Plan B\n– Zeit knapp: Galerie auf einen Besuch kürzen, Reflexion mündlich.\n– Gruppe streitet ohne Ergebnis: je Wunsch ein Vorschlag, dann abstimmen und den Grund notieren.\nErwartete Ergebnisse\n– Typische Fäden: Boote und Haubentaucher, Parkplatz und Schilf, Baden und Angeln, Fischzucht und Baden.\n– Typische Lösungen: Baden am flachen Ufer, Boote mit Bojen vom Schilf fernhalten, Parken an der Straße, Fischzucht klein oder gar nicht.\nSicherheit und Organisation\n– Die Stunde findet im Klassenraum statt. Bei einem Besuch am Wasser nur mit ausreichender Aufsicht.\n– Gemischte Gruppen vorher notieren, Plätze mit Nummern.",
+  "sachanalyse": "Menschen nutzen Gewässer\n– Wer angelt, braucht einen Fischereischein und zusätzlich eine Erlaubnis für den jeweiligen Fluss oder See [[gwf 59]]\n– Der Großteil der deutschen Süßwasserfische stammt aus der Zucht, vor allem Forellen und Karpfen [[gwf 81]]\n– Gebadet werden sollte nur an dafür ausgewiesenen Plätzen [[tpw 46–47]]\n– Gewässernutzungen setzen oft Ausbau, Ufersicherung, Begradigung und Aufstau voraus, davon sind 86 % der Gewässer betroffen [[ubawrrlg]]\n– Nur 9 % der Oberflächengewässer erreichen einen guten oder sehr guten ökologischen Zustand oder ein entsprechendes Potenzial [[ubawrrlg]]\nWas Tiere und Pflanzen brauchen\n– Der Haubentaucher brütet an größeren stehenden Gewässern mit pflanzenreichen Ufern und legt die Eier in ein schwimmendes Nest [[tpw 78]]\n– Wasservögel dürfen nie an ihren Nestern gestört werden, sonst kann das den Bruterfolg gefährden [[tpw 46–48]]\n– Beim Beobachten an kleinen Gewässern ist Abstand wichtig, weil die Tiere oft nur wenige Rückzugsorte haben [[tpw 46–48]]\n– Zu viele Nährstoffe lassen Pflanzen und Algen stark wachsen, beim Abbau wird Sauerstoff verbraucht [[tpw 9–10]]\nSchutz\n– Naturnahe Gewässer mit ihren Ufern und der Ufervegetation sowie Röhrichte sind gesetzlich geschützte Biotope [[bfnbiot]]\n– Handlungen, die solche Biotope zerstören oder erheblich beeinträchtigen können, sind verboten [[bfnbiot]]\nSicherheit\n– Kinder dürfen nie unbeaufsichtigt an Gewässern spielen [[tpw 46–48]]",
+  "lernvoraussetzungen": "Die Kinder kennen Seen oder Teiche vom Baden oder Spazierengehen und haben Erfahrung mit Gruppenarbeit. Kurze Sachtexte lesen sie selbst.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sachsätze lesen und mit eigenen Worten weitergeben",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Gruppe nacheinander sprechen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einen einfachen Plan von oben lesen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein See ist vor allem zum Baden da."
+    },
+    {
+     "t": "Naturschutz heißt, dass niemand mehr an den See darf."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Verständliche Wünsche und Satzmuster für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Verändernde Wünsche und Abwägung für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Ufer, Schilf, Nest, Regel beim Legen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Pläne in A3 und rote Fäden bereitlegen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Blatt „Uferplan“ für 4 Uferrunden auf A3 kopieren und einmal groß für die Tafel, für die Wunschgruppen auf A4",
+    "tage": 2
+   },
+   {
+    "t": "Wunschkarten, Auftrag und Marken drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Je 8 rote Wollfäden für vier Gruppen schneiden, gemischte Gruppen notieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wunschkarten mit Wissen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Badegäste: Wir wollen baden und im Sand liegen. Wissen: Man badet nur an Plätzen, die dafür ausgewiesen sind.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Angelverein: Wir wollen angeln. Wissen: Dafür braucht man einen Fischereischein und eine Erlaubnis für diesen See.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bootsverleih: Wir wollen Tretboote verleihen. Wissen: Wer Wasservögel am Nest stört, gefährdet ihren Nachwuchs.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fischzucht: Wir wollen Fische züchten. Wissen: Die meisten Süßwasserfische zum Essen stammen aus Zucht. Zu viele Nährstoffe lassen Algen wachsen, dann fehlt Sauerstoff.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Parkplatz: Gäste wollen mit dem Auto ans Wasser. Wissen: Naturnahe Ufer sind geschützt. Man darf sie nicht zerstören.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Naturschutz: Der Haubentaucher soll hier brüten. Wissen: Er braucht Ufer mit vielen Pflanzen. Sein Nest schwimmt. Man darf ihn dort nicht stören.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Naturschutz: Das Schilf soll bleiben. Wissen: Röhrichte, also auch Schilf, sind gesetzlich geschützt.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Marken für den Plan",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Baden",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Angeln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 54L46 8l8 2v26q0 9-7 8M54 36'/><path d='M28 52q10-10 22 0q-12 10-22 0l-6-5v10z'/></svg>"
+     },
+     {
+      "v": "Boote",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 38h48l-9 14H17z'/><path d='M30 38V10l18 22H30'/></svg>"
+     },
+     {
+      "v": "Fischzucht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 32q14-18 34 0q-20 18-34 0l-8-9v18z'/><circle cx='36' cy='28' r='2'/><rect x='2' y='8' width='60' height='48' rx='4'/></svg>"
+     },
+     {
+      "v": "Parken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='8' width='44' height='48' rx='6'/><path d='M24 48V18h11a9 9 0 0 1 0 18H24'/></svg>"
+     },
+     {
+      "v": "Haubentaucher",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 46q8-14 28-10q6 0 8-10l-2-12q8-4 12 2l8 4l-8 2q-2 22-14 28H16z'/><path d='M42 14l-4-8M46 12l2-8M6 56q8-4 16 0t16 0t20 0'/></svg>"
+     },
+     {
+      "v": "Schilf",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Aufgaben für die Wunschgruppen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Lest eure Karte. 2. Wo am Plan soll euer Wunsch hin? 3. Wen könnte er stören? Übt zwei Sätze.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Einstieg zum Vorlesen",
+    "art": "text",
+    "text": "Am Grünsee will das Dorf neu planen.\nViele Menschen haben Wünsche für das Ufer.\nAber am See wohnt schon jemand: Ein Vogel mit einer Federhaube baut hier sein Nest auf dem Wasser. Er heißt Haubentaucher.\nWer darf wohin ans Ufer?"
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wer darf wohin ans Ufer?\nWunsch → stört wen? → Regel\nMöglichkeiten: anderer Ort, andere Zeit, Abstand, Grenze (zum Beispiel Bojen), nein"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein neuer Wunsch",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Legt eine leere Karte hin: „Neuer Wunsch: Ein Festival mit lauter Musik am Seeufer. Wohin, wann, oder gar nicht?“\nSammelt zwei Meinungen mit Grund.",
+   "kinder": "Besprechen zu zweit und entscheiden mit „weil“.\nWählen ein Werkzeug: Ort, Zeit, Abstand, Grenze oder Nein.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Tafelbild"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen die Werkzeuge auf einen Wunsch, der in ihrer Planung fehlte. Lohnt sich, wenn die Galerie früh endet."
+  },
+  "dida": {
+   "exemplar": "Der Streit um ein Seeufer steht für viele Fragen, in denen Menschen denselben Raum verschieden nutzen wollen, etwa Spielplatz, Wald oder Straße. Gelernt wird, Interessen zu benennen, Betroffene mitzudenken und Regeln zu begründen.",
+   "gegenwart": "Viele Kinder kennen Badestellen, Stege oder Tretboote und haben Verbotsschilder am Ufer gesehen. Warum dort nicht alles erlaubt ist, wissen sie meist nicht.",
+   "zukunft": "Aus dem Aushandeln am Modell wachsen später Planungsfragen im Heimatort, Naturschutz und politische Entscheidungen. Die Frage, wer gewinnt und wer verliert, kommt dort wieder.",
+   "struktur": "Ein Ufer ist zugleich Freizeitort, Wirtschaftsraum und Lebensraum. Nutzungen überlagern sich; sie stören sich je nach Ort, Zeit und Abstand mehr oder weniger. Gesetze setzen Grenzen, die nicht verhandelt werden.",
+   "zugang": "Ein gezeichneter See, eigene Wünsche und ein Vogel als stiller Bewohner öffnen den Konflikt. Marken und rote Fäden machen ihn sichtbar und veränderbar.",
+   "bildung": "Die Kinder erfahren, dass ihre Wünsche andere berühren und dass sie selbst Regeln finden können, mit denen Menschen und Tiere nebeneinander Platz haben. Sie erleben Verantwortung als Aushandeln, nicht als bloßes Verbot.",
+   "reduktion": "Ausgewählt sind sieben Wünsche an einem erfundenen See. Wasserchemie, Behörden und Kosten bleiben weg. Gesetzliche Grenzen werden vereinfacht als „geschützt, nicht zerstören“ genannt, das ist im Kern richtig, im Einzelfall entscheiden Fachleute.",
+   "lernaufgabe": "„Wer darf wohin ans Ufer? Findet drei Regeln, mit denen möglichst wenig Streit bleibt.“ Die Aufgabe hat keine fertige Lösung und zwingt dazu, Wissen und Wünsche abzuwägen.",
+   "momente": "In der Uferrunde: Spannt das Kind einen Faden aus Sicht des Vogels oder nur aus eigener? Beim Umplanen: Schlägt es Ort, Zeit oder Abstand vor? In der Galerie: Fragt es, wer etwas verliert?",
+   "methodik": "Das Gruppenpuzzle gibt jedem Kind eine eigene Aufgabe in der Runde. Der Plan kommt vor den Regeln, weil Streit erst am Ort sichtbar wird. Ein Rollenspiel mit Debatte würde die Räumlichkeit und die Entscheidung am Ufer verlieren.",
+   "diff": "Alle vertreten einen Wunsch, legen und begründen. Basis übernimmt leicht zu erklärende Wünsche und nutzt das Satzmuster. Erweitert übernimmt Fischzucht oder Boote, wägt ab und prüft Verlierer. Entschieden wird nach den ersten Sätzen in der Wunschgruppe.",
+   "schwierig": "Eine Gruppe setzt alles durch: fragen, wer verliert, und den Vogel ans Wort lassen. Die Regeln werden nur Verbote: die Werkzeuge Zeit und Abstand zeigen. Streit unter Kindern: nur über den Wunsch reden, nie über Personen."
+  },
+  "ziele": [
+   "Der Schüler kann mit der Wunschkarte in zwei Sätzen den eigenen Wunsch und was er braucht vorstellen.",
+   "Der Schüler kann in der Uferrunde mit „weil“ Konflikte zwischen zwei Wünschen benennen.",
+   "Der Schüler kann am Uferplan so, dass weniger Fäden bleiben eine Lösung mit Ort, Zeit oder Abstand entwickeln.",
+   "Der Schüler kann im Plan und auf dem Zettel mit „weil“ eine Uferregel begründen.",
+   "Der Schüler kann im Kreis mit je einem Beispiel die Bedeutung des Sees für Menschen und für Tiere nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Uferplan",
+   "s": {
+    "titel": "Unser Uferplan",
+    "groesse": 15,
+    "klasse": "3",
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Legt eure Marken auf den Plan. Spannt einen roten Faden, wo sich zwei Wünsche stören.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 800' width='1000' height='800' font-family='sans-serif' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='5' width='990' height='790' rx='12' stroke-width='3'/%3E%3Cpath d='M300 170C420 100 640 120 750 210C860 300 850 450 740 530C640 610 420 620 310 540C200 470 190 250 300 170Z' fill='%23d6ecf8'/%3E%3Cpath d='M5 60C80 90 110 60 160 100S240 190 262 222' stroke='%233f8fc4' stroke-width='14'/%3E%3Ctext x='105' y='45' font-size='30' text-anchor='middle' fill='%23222' stroke='none'%3EBach%3C/text%3E%3Cpath d='M560 160v-34M570 160l4 -30M550 160l-4 -30' stroke='%232e7d32'/%3E%3Cpath d='M560 126v-9' stroke='%23795548' stroke-width='9'/%3E%3Cpath d='M610 170v-34M620 170l4 -30M600 170l-4 -30' stroke='%232e7d32'/%3E%3Cpath d='M610 136v-9' stroke='%23795548' stroke-width='9'/%3E%3Cpath d='M660 185v-34M670 185l4 -30M650 185l-4 -30' stroke='%232e7d32'/%3E%3Cpath d='M660 151v-9' stroke='%23795548' stroke-width='9'/%3E%3Cpath d='M705 215v-34M715 215l4 -30M695 215l-4 -30' stroke='%232e7d32'/%3E%3Cpath d='M705 181v-9' stroke='%23795548' stroke-width='9'/%3E%3Cpath d='M745 250v-34M755 250l4 -30M735 250l-4 -30' stroke='%232e7d32'/%3E%3Cpath d='M745 216v-9' stroke='%23795548' stroke-width='9'/%3E%3Cpath d='M580 205v-34M590 205l4 -30M570 205l-4 -30' stroke='%232e7d32'/%3E%3Cpath d='M580 171v-9' stroke='%23795548' stroke-width='9'/%3E%3Cpath d='M650 225v-34M660 225l4 -30M640 225l-4 -30' stroke='%232e7d32'/%3E%3Cpath d='M650 191v-9' stroke='%23795548' stroke-width='9'/%3E%3Cpath d='M720 275v-34M730 275l4 -30M710 275l-4 -30' stroke='%232e7d32'/%3E%3Cpath d='M720 241v-9' stroke='%23795548' stroke-width='9'/%3E%3Ctext x='760' y='120' font-size='32' text-anchor='middle' fill='%23222' stroke='none'%3ESchilf%3C/text%3E%3Cpath d='M60 230l-8 -16M60 230v-20M60 230l8 -16' stroke='%23558b2f'/%3E%3Cpath d='M110 270l-8 -16M110 270v-20M110 270l8 -16' stroke='%23558b2f'/%3E%3Cpath d='M70 320l-8 -16M70 320v-20M70 320l8 -16' stroke='%23558b2f'/%3E%3Cpath d='M140 340l-8 -16M140 340v-20M140 340l8 -16' stroke='%23558b2f'/%3E%3Cpath d='M100 400l-8 -16M100 400v-20M100 400l8 -16' stroke='%23558b2f'/%3E%3Cpath d='M60 450l-8 -16M60 450v-20M60 450l8 -16' stroke='%23558b2f'/%3E%3Cpath d='M150 450l-8 -16M150 450v-20M150 450l8 -16' stroke='%23558b2f'/%3E%3Cpath d='M130 220l-8 -16M130 220v-20M130 220l8 -16' stroke='%23558b2f'/%3E%3Cpath d='M170 280l-8 -16M170 280v-20M170 280l8 -16' stroke='%23558b2f'/%3E%3Ctext x='95' y='500' font-size='32' text-anchor='middle' fill='%23222' stroke='none'%3EAuwiese%3C/text%3E%3Cpath d='M310 540C420 620 560 615 650 575L680 630C560 680 380 680 270 590Z' fill='%23f6e3b4'/%3E%3Ctext x='470' y='690' font-size='30' text-anchor='middle' fill='%23222' stroke='none'%3Eflaches Ufer mit Sand%3C/text%3E%3Cpath d='M815 300c35 60 35 130 -5 190M845 320l30 -12M855 350l32 -8M860 385l34 0M857 420l32 8M845 455l30 16M825 490l26 20'/%3E%3Ctext x='905' y='560' font-size='28' text-anchor='middle' fill='%23222' stroke='none'%3Esteiles Ufer%3C/text%3E%3Cpath d='M5 715H995M5 765H995' stroke='%23555'/%3E%3Cpath d='M30 740H980' stroke='%23999' stroke-dasharray='24 22'/%3E%3Ctext x='140' y='700' font-size='30' text-anchor='middle' fill='%23222' stroke='none'%3EStra%C3%9Fe%3C/text%3E%3Cpath d='M740 700v-40l30 -26l30 26v40z' fill='white'/%3E%3Cpath d='M820 700v-40l30 -26l30 26v40z' fill='white'/%3E%3Cpath d='M900 700v-40l30 -26l30 26v40z' fill='white'/%3E%3Ctext x='850' y='622' font-size='30' text-anchor='middle' fill='%23222' stroke='none'%3EDorf%3C/text%3E%3C/svg%3E",
+     "ratio": 0.8,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Schreibt eure drei wichtigsten Uferregeln mit „weil“ auf.",
+     "loesung": "Zum Beispiel: Boote bleiben weit weg vom Schilf, weil dort Vögel brüten. Gebadet wird nur am flachen Ufer, weil das sicherer ist. Geparkt wird an der Straße, weil die Ufer geschützt sind.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

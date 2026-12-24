@@ -1,0 +1,589 @@
+{
+ "thema": "sachunterricht/demokratie",
+ "titel": "19 gegen 2: Darf die Mehrheit wirklich alles beschließen?",
+ "kurz": "Die Kinder beraten sechs Vorschläge, halten bei den heiklen das Stoppschild hoch und formulieren Klassengrundrechte, die keine Mehrheit aufheben darf.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mehrheitsentscheidungen an Grundrechten prüfen und Grenzen der Mehrheit begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-22",
+    "t": "ausgewählte Rechte in konkreten Alltagssituationen analysieren und Begrenzungen und Kollisionen zwischen einzelnen Rechten reflektieren"
+   }
+  },
+  "kinderziel": "Heute prüfe ich, was eine Mehrheit entscheiden darf und wo sie Stopp machen muss.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Gruppenberatung mit den sechs Vorschlagskarten",
+     "mass": "mit „weil“",
+     "inhalt": "die Vorschläge für die Klasse",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen auf die Schilder „darf“ und „Stopp“ und mit einem Grund für eine Karte",
+     "erw": "mit dem Schild „unsicher“ und der Bedingung, unter der abgestimmt werden dürfte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich mit zwei Sätzen aus dem Grundgesetz",
+     "mass": "passend",
+     "inhalt": "einem Stopp-Fall das betroffene Recht",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei markierten Sätzen auf dem Blatt",
+     "erw": "auch mit der Erklärung, warum bei manchen Fällen kein Satz passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "verständlich und nachprüfbar",
+     "inhalt": "drei Klassengrundrechte",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Jedes Kind darf …“ und „Niemand darf …“",
+     "erw": "mit einem Gegenbeispiel, an dem sie geprüft werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Beratung",
+     "mass": "ruhig und ohne zu unterbrechen",
+     "inhalt": "die Ansicht eines anderen Kindes",
+     "op": "wiedergeben"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Du meinst, dass …“",
+     "erw": "mit dem Satzanfang und einer Antwort auf das Argument"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: 19 gegen 2",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „In einer ausgedachten Klasse 4c stimmen 21 Kinder ab: Wer einen grünen Rucksack hat, darf beim Ausflug nicht mit.“\nSchreibt groß an die Tafel: „19 Ja, 2 Nein“.\nFragt nach kurzem Schweigen: „Gilt das? Zeigt Daumen hoch, runter oder quer.“\nFragt: „Die Mehrheit hat doch entschieden. Was spricht dafür, was dagegen?“\nNennt die Frage der Stunde: „Darf eine Mehrheit alles beschließen?“",
+    "kinder": "Hören zu und zeigen ihre Einschätzung.\nNennen zum Beispiel: „Mehrheit ist Mehrheit.“ „Das ist gemein, die Rucksackfarbe hat nichts damit zu tun.“\nMerken sich ihre Daumenstellung für später.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelzettel 19 gegen 2"
+     }
+    ],
+    "kommentar": "Der Fall ist absurd genug, um niemanden zu treffen, und ernst genug, um die erste Vorstellung „Mehrheit hat immer recht“ sichtbar zu machen."
+   },
+   {
+    "phase": "Stoppschild-Beratung",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Verteilt je Vierergruppe sechs Vorschlagskarten und die drei Schilder.\nSagt: „Liegt eine Karte unter ‚darf abgestimmt werden‘, unter ‚Stopp‘ oder unter ‚unsicher‘? Jede Karte braucht ein ‚weil‘.“\nMacht die Regel vor: Ein Kind liest, ein anderes wiederholt erst „Du meinst, dass …“, dann antwortet es.\nGeht herum und fragt: „Was wäre, wenn du das betroffene Kind wärst?“",
+    "kinder": "Lesen die Karten, sagen zuerst allein ihre Einschätzung und dann reihum.\nBegründen: „Beim Tierpark darf man abstimmen, keinem wird etwas weggenommen.“ „Paul ausschließen geht nicht.“\nStreiten beim Meerschweinchen: „Was, wenn jemand allergisch ist?“\nLegen die Karten ab.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Vorschlagskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schilder"
+     }
+    ],
+    "kommentar": "Die sechs Fälle liegen verschieden weit vom Stopp entfernt. Die Karte „unsicher“ erlaubt ehrliche Zweifel und bringt Bedingungen ins Spiel.",
+    "auftrag": [
+     "13 Minuten",
+     "Ordnet jede Karte zu und begründet mit „weil“.",
+     "In der Vierergruppe",
+     "Schilder, Satzanfänge an der Tafel",
+     "Fertig, wenn alle sechs Karten liegen und jede ein „weil“ hat.",
+     "Vergleich im Gespräch",
+     "Sechs Vorschläge sortieren"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nutzt nur die Schilder „darf“ und „Stopp“ und begründet mindestens eine Karte mit dem Satzanfang an der Tafel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nutzt alle drei Schilder und sagt bei „unsicher“, was vorher geklärt werden müsste."
+     }
+    ]
+   },
+   {
+    "phase": "Was würde jemandem genommen?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sammelt die Stopp-Karten an der Tafel.\nFragt bei jeder: „Was würde jemandem genommen?“ Notiert: Dazugehören, die eigene Meinung sagen, über das eigene Essen bestimmen.\nHängt die zwei Sätze aus dem Grundgesetz daneben und lässt sie vorlesen.\nErklärt „unantastbar“: „Niemand darf sie verletzen.“ Erklärt: „Diese Sätze gelten für den Staat. Wir nehmen sie als Maßstab auch für unsere Klasse.“\nErgänzt: „Daran darf auch eine sehr große Mehrheit nichts ändern.“\nLässt Aufgabe 1 und 2 auf dem Blatt schreiben.",
+    "kinder": "Antworten: „Paul darf nicht mehr dazugehören.“ „Man darf nichts Schlechtes mehr sagen.“\nLesen die Sätze vor und ordnen zu: „Kritik verbieten geht gegen die Meinungsfreiheit.“\nSchreiben ihren Stopp-Fall mit Grund und Artikel auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Sätze aus dem Grundgesetz"
+     }
+    ],
+    "kommentar": "Der Vergleich gibt den Bauchgefühlen ein Wort. Die Kinder sehen, dass es Rechte gibt, die nicht zur Abstimmung stehen.",
+    "auftrag": [
+     "10 Minuten",
+     "Ordne deinem Stopp-Fall ein Recht zu.",
+     "Allein, dann mit der Nachbarin oder dem Nachbarn",
+     "Die zwei Sätze an der Tafel",
+     "Fertig, wenn Aufgabe 1 und 2 beantwortet sind.",
+     "Zwei Kinder lesen vor.",
+     "Forscherblatt Aufgabe 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt Paul oder das Kritikverbot und ordnet den passenden Artikel zu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nimmt den Pausenbrot-Fall und erklärt, warum keiner der zwei Sätze direkt passt."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Klassengrundrechte",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Eine Mehrheit darf morgen neu abstimmen. Welche drei Sätze sollen davon nie betroffen sein?“\nLässt jede Gruppe drei Sätze beraten, jedes Kind schreibt sie bei Aufgabe 3 auf.\nDann: „Die Nachbargruppe sucht ein Gegenbeispiel, bei dem euer Satz nicht gut passt.“\nHilft, Wünsche wie „jeden Tag Eis“ von Rechten zu unterscheiden.",
+    "kinder": "Formulieren: „Niemand darf ausgeschlossen werden.“ „Jedes Kind darf seine Meinung sagen, ohne andere zu beleidigen.“\nTauschen und prüfen: „Und wenn ein Kind andere stört?“\nVerbessern ihren Satz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt Aufgabe 3"
+     }
+    ],
+    "kommentar": "Die Kinder müssen selbst eine Grenze formulieren. Das Gegenbeispiel zeigt, dass auch Rechte Grenzen haben und mit anderen Rechten zusammenstoßen können.",
+    "auftrag": [
+     "9 Minuten",
+     "Schreibt drei Sätze und lasst sie von der Nachbargruppe prüfen.",
+     "In der Vierergruppe",
+     "Satzanfänge, Merksatz",
+     "Fertig, wenn drei Sätze dastehen und geprüft sind.",
+     "Die Nachbargruppe nennt ein Gegenbeispiel.",
+     "Forscherblatt Aufgabe 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt mit den Satzanfängen einen eigenen Satz und hilft bei zwei weiteren."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet für Aufgabe 4 einen Fall, in dem zwei Rechte gegeneinanderstehen, und entscheidet ihn."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Und die 19?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt wieder „19 gegen 2“: „Zeigt noch einmal mit dem Daumen.“\nFragt: „Wer zeigt jetzt anders? Welches Argument hat dich umgestimmt?“\nFragt: „Was wäre, wenn 21 von 21 dafür wären? Wäre es dann in Ordnung?“\nHört zwei Klassengrundrechte an und hängt die Blätter als Plakat auf.",
+    "kinder": "Vergleichen und begründen: „Auch wenn alle dafür sind, darf man niemanden ausschließen.“\nDiskutieren den Fall 21 von 21.\nLesen ein Grundrecht vor und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelzettel 19 gegen 2"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebestreifen"
+     }
+    ],
+    "kommentar": "Die Frage nach 21 von 21 zeigt, dass es nicht um die Zahl der Stimmen geht. Das Stundenziel ist erreicht, wenn die Kinder ihr Urteil mit dem Recht begründen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Warum so ein Schutz?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Erzählen",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Erzählt: „Vor dem Grundgesetz gab es in Deutschland eine Verfassung, bei der eine Zweidrittelmehrheit sogar die Grundrechte außer Kraft setzen konnte. Das nutzten Feinde der Demokratie.“\nFragt: „Warum ist es wohl heute anders?“",
+   "kinder": "Vermuten: „Damit nicht eine Mehrheit anderen alles wegnehmen kann.“\nVergleichen mit ihren Klassengrundrechten.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Erzählzettel"
+    }
+   ],
+   "kommentar": "Der historische Grund zeigt, warum Schutzrechte nicht selbstverständlich sind. Lohnt sich bei Kindern, die nach dem Warum fragen; für das Stundenziel ist es nicht nötig."
+  },
+  "material": "Je Gruppe (6 Gruppen): 6 Vorschlagskarten, 3 Schilder\nJe Kind: Forscherblatt, Stift\nTafel: „19 Ja, 2 Nein“, die zwei Sätze, Satzanfänge „Ich sehe das so, weil …“ und „Du meinst, dass …“, Klebestreifen\nFür die Reserve: Erzählzettel",
+  "notizen": "Plan B\n– Zeit knapp: Nur vier Karten beraten (Tierpark, Paul, Kritikverbot, Meerschweinchen).\n– Gruppen kommen nicht voran: eine Karte gemeinsam an der Tafel sortieren.\nErwartete Sortierung\n– darf: Tierpark oder Burg, Sitzplätze losen. Stopp: Paul, Kritikverbot. Pausenbrot: Stopp oder unsicher. Meerschweinchen: unsicher. Andere Zuordnungen gelten mit guter Begründung.\nSensibel\n– Kein echtes Kind der Klasse ausschließen oder abstimmen lassen. Heißt ein Kind Paul, Namen ändern.\n– Ausgrenzungserlebnisse nur anhören, nicht erfragen; bei Sorgen später unter vier Augen.",
+  "sachanalyse": "Mehrheit\n– Bei Wahlen und Abstimmungen entscheidet die Mehrheit, und die Minderheit erkennt die Entscheidung an [[poetzsch]]\n– Die Entscheidung der Mehrheit muss nicht „richtig“ sein, das Verfahren sorgt aber für friedliches Austragen von Konflikten [[poetzsch]]\n– Bei Abstimmungen setzt sich der Wille der Mehrheit durch, und die Entscheidung ist für alle gültig [[bpbmehr]]\nGrenzen der Mehrheit\n– Die Würde des Menschen ist unantastbar [[ggart1]]\n– Die Grundrechte binden Gesetzgebung, vollziehende Gewalt und Rechtsprechung unmittelbar [[ggart1]]\n– Eine Änderung des Grundgesetzes, die die Grundsätze der Artikel 1 und 20 berührt, ist unzulässig [[ggart79]]\n– Früher konnten in der Weimarer Republik sogar die Grundrechte mit Zweidrittelmehrheit außer Kraft gesetzt werden [[poetzsch]]\nMeinungsfreiheit und ihre Schranken\n– Alle haben das Recht, ihre Meinung frei zu äußern und zu verbreiten [[ggart5]]\n– Schranken sind allgemeine Gesetze, Jugendschutz und das Recht der persönlichen Ehre [[ggart5]]",
+  "lernvoraussetzungen": "Die Kinder kennen Abstimmungen aus Klasse und Familie, können in einer kleinen Gruppe reihum sprechen und kurze Sätze mit „weil“ formulieren.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Abstimmung durch Handzeichen auswerten",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "andere ausreden lassen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was die Mehrheit will, ist automatisch richtig und erlaubt."
+    },
+    {
+     "t": "Es gibt für jede Streitfrage eine einzige gute Lösung.",
+     "b": [
+      "daengeli18",
+      "260–261"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei statt drei Schilder und Satzanfänge für Kinder, die noch unsicher begründen",
+     "art": "diff"
+    },
+    {
+     "t": "Grenzfälle erfinden und entscheiden für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Mehrheit, Recht, unantastbar an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten vorher schneiden, Gruppen einteilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Vorschlagskarten und Schilder 6 mal drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Forscherblätter drucken",
+    "tage": 1
+   },
+   {
+    "t": "Prüfen, ob ein Kind Paul heißt oder ein grüner Rucksack nur einmal vorkommt, sonst Namen und Farbe ändern",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelzettel 19 gegen 2",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "19 Ja, 2 Nein: Wer einen grünen Rucksack hat, darf nicht mit.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M24 34V14a4 4 0 018 0v16M32 28V10a4 4 0 018 0v18M40 28V14a4 4 0 018 0v24q0 18-16 18-10 0-18-14l-6-10a4 4 0 017-4l7 8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Vorschlagskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wir fahren zum Tierpark oder zur Burg. Wir stimmen ab.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wir losen die Sitzplätze neu. Wir stimmen ab.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Paul darf nie mehr mitspielen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Niemand darf die Klassenregeln kritisieren.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wir schaffen ein Meerschweinchen für die Klasse an.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Alle müssen ihr Pausenbrot teilen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Schilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "darf abgestimmt werden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M24 34V14a4 4 0 018 0v16M32 28V10a4 4 0 018 0v18M40 28V14a4 4 0 018 0v24q0 18-16 18-10 0-18-14l-6-10a4 4 0 017-4l7 8'/></svg>"
+     },
+     {
+      "v": "Stopp",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 6h24l14 14v24L44 58H20L6 44V20z'/><path d='M18 32h28'/></svg>"
+     },
+     {
+      "v": "unsicher",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='26'/><path d='M24 25q0-9 9-9 8 0 8 7 0 5-8 9v6'/><circle cx='33' cy='47' r='2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Sätze aus dem Grundgesetz",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Die Würde des Menschen ist unantastbar. (Artikel 1)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jeder hat das Recht, seine Meinung … frei zu äußern … (Artikel 5)",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Erzählzettel",
+    "art": "text",
+    "text": "Vor dem Grundgesetz gab es in Deutschland eine Verfassung, bei der eine Zweidrittelmehrheit sogar die Grundrechte außer Kraft setzen konnte.\nFeinde der Demokratie nutzten das.\nWarum ist es wohl heute anders?"
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Klassenabstimmung steht für jede Mehrheitsentscheidung: Sie ist nützlich, solange sie niemandem die Würde oder ein Grundrecht nimmt. Der Rucksackfall macht das an einem harmlosen Merkmal sichtbar, das nichts mit der Person zu tun hat.",
+   "gegenwart": "Kinder stimmen täglich ab, beim Spiel, bei Ausflügen oder in der Gruppe. Sie erleben auch, dass viele gegen wenige stehen, und kennen das Gefühl, überstimmt zu werden.",
+   "zukunft": "Später wählen sie in Gemeinde, Land und Bund. Wer früh verstanden hat, dass Mehrheiten Grenzen haben, kann Forderungen prüfen, die Minderheiten etwas nehmen wollen.",
+   "struktur": "Mehrheit und Minderheit, Entscheiden und Schützen hängen zusammen. Manche Fragen darf man zur Abstimmung stellen, weil alle weiter dazugehören. Andere nicht, weil sie jemandem die Würde oder ein Recht nehmen. Rechte können sich auch gegenseitig begrenzen.",
+   "zugang": "Ein erfundener Beschluss mit großer Mehrheit erzeugt Widerspruch. Die Karten mit Schildern machen aus dem Widerspruch eine Handlung, bei der man sich festlegt und begründet.",
+   "bildung": "Die Kinder erfahren, dass Demokratie nicht nur Zählen ist, sondern auch Schutz für die, die verlieren. Sie erleben sich als Menschen, die für andere eintreten dürfen, auch wenn viele dagegen sind.",
+   "reduktion": "Ausgewählt sind zwei Grundrechte und ein Schutz vor Änderung. Gewaltenteilung und Gerichte bleiben weg. Dass Grundrechte den Staat binden, wird offen gesagt; in der Klasse gelten sie als Maßstab. Diese Vereinfachung bleibt richtig, weil der Unterschied genannt wird.",
+   "lernaufgabe": "„Haltet das Stoppschild hoch, wo eine Abstimmung nicht reicht, und begründet, was jemandem genommen würde.“ Die Aufgabe hat Fälle mit verschiedenen Antworten und verlangt, ein Recht zu benennen.",
+   "methodik": "Zuerst urteilen die Kinder, dann begegnen sie dem Grundgesetz. So dient der Text der Klärung und wird nicht zur Belehrung. Die Klassengrundrechte kommen zuletzt, weil man sie erst nach den Fällen begründet formulieren kann. Das Gegenbeispiel aus der Nachbargruppe ersetzt eine Lösung der Lehrkraft.",
+   "diff": "Alle beraten die sechs Vorschläge. Basis legt nur darf und Stopp und wählt einen klaren Fall für das Grundrecht. Erweitert arbeitet mit unsicher, den Grenzfall Pausenbrot und einen selbst erfundenen Rechtekonflikt. Die Lehrkraft entscheidet in der Beratung: Wer nach drei Minuten keine Karte gelegt hat, beginnt mit Tierpark und Paul.",
+   "schwierig": "Kinder halten Mehrheit für Recht: nach 21 von 21 fragen. „Unsicher“ wird zum Ausweichen: fragen, was noch geklärt werden müsste. Ein Kind erzählt, selbst ausgeschlossen worden zu sein: ernst nehmen, nicht vor der Klasse vertiefen.",
+   "momente": "Beim Legen: Nennt ein Kind den Betroffenen? Beim Grundgesetz: Ordnet es den Fall passend zu? Beim Formulieren: Ist der Satz so, dass ein Gegenbeispiel ihn prüfen kann? In der Reflexion: Begründet es mit dem Recht statt mit der Stimmenzahl?"
+  },
+  "ziele": [
+   "Der Schüler kann in der Gruppenberatung mit den sechs Vorschlagskarten mit „weil“ die Vorschläge für die Klasse beurteilen.",
+   "Der Schüler kann beim Vergleich mit zwei Sätzen aus dem Grundgesetz passend einem Stopp-Fall das betroffene Recht zuordnen.",
+   "Der Schüler kann in der Vierergruppe verständlich und nachprüfbar drei Klassengrundrechte formulieren.",
+   "Der Schüler kann in der Beratung ruhig und ohne zu unterbrechen die Ansicht eines anderen Kindes wiedergeben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Stopp für die Mehrheit",
+   "s": {
+    "titel": "Darf die Mehrheit das?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Nimm einen Stopp-Vorschlag. Was würde jemandem genommen? Schreibe einen Satz mit „weil“.",
+     "loesung": "Zum Beispiel: Paul würde die Würde genommen, weil er nicht mehr dazugehören dürfte.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "titel": "Zwei Sätze aus dem Grundgesetz",
+     "text": "**Artikel 1:** „Die Würde des Menschen ist unantastbar.“\n**Artikel 5:** „Jeder hat das Recht, seine Meinung … frei zu äußern …“\nGrenzen setzen Gesetze und die persönliche Ehre.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Welcher Satz passt zu deinem Stopp-Fall? Schreibe Artikel 1 oder Artikel 5 und begründe. Passt keiner, schreibe auf, warum es trotzdem schwierig ist.",
+     "loesung": "Paul: Artikel 1. Nicht kritisieren dürfen: Artikel 5. Pausenbrot: keiner der beiden, es geht um das eigene Essen und um Allergien.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Unsere Klassengrundrechte: Schreibt drei Sätze auf, die keine Abstimmung aufheben darf. Beginnt mit „Jedes Kind darf …“ oder „Niemand darf …“.",
+     "loesung": "Zum Beispiel: Niemand darf ausgeschlossen werden. Jedes Kind darf seine Meinung sagen, ohne andere zu beleidigen. Niemand darf zu etwas gezwungen werden, das ihn krank macht.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "titel": "Merke",
+     "text": "Die Mehrheit entscheidet vieles. Aber nicht alles: Die Würde und die Grundrechte der anderen darf sie nicht wegstimmen.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Für Schnelle: Erfinde einen Fall, in dem zwei Rechte gegeneinanderstehen. Wie würdest du entscheiden?",
+     "loesung": "Zum Beispiel: Tim will laut seine Meinung rufen, Ayla will in Ruhe arbeiten. Er darf seine Meinung sagen, aber nicht so, dass andere nicht lernen können.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

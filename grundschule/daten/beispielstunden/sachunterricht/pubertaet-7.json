@@ -1,0 +1,601 @@
+{
+ "thema": "sachunterricht/pubertaet",
+ "titel": "Jeden Monat ein neues Nest: Was bei der Regel im Körper passiert",
+ "kurz": "Die Kinder legen den Zyklus als Kreis, rechnen mit Neles Kalender und klären, was zu tun ist, wenn die Regel in der Schule beginnt.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Veränderungen des Körpers am Menstruationszyklus als wiederkehrenden Vorgang erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-1",
+    "t": "Fortpflanzung, Wachstum und Veränderung des Menschen in verschiedenen Lebensabschnitten (von Geburt bis Tod) erklären."
+   }
+  },
+  "kinderziel": "Heute kann ich erklären, warum die Regel kommt und was ich dann tun kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Zykluskarten",
+     "mass": "mit Begründung",
+     "inhalt": "den Ablauf des Zyklus",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Stationen und dann allen sechs",
+     "erw": "mit den gleichzeitigen Vorgängen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Kalender",
+     "mass": "auf den Tag genau",
+     "inhalt": "den frühesten und den spätesten Beginn der nächsten Regel",
+     "op": "berechnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Abzählen",
+     "erw": "und die 28-Tage-Behauptung widerlegen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für die erfundene Situation in der Schule",
+     "mass": "konkret",
+     "inhalt": "einen Hilfeweg",
+     "op": "beschreiben"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wort für die Person",
+     "erw": "mit Person, Ort und erstem Schritt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch",
+     "mass": "verlässlich",
+     "inhalt": "die vereinbarten Regeln",
+     "op": "einhalten"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Erinnerung der Lehrkraft",
+     "erw": "und andere freundlich daran erinnern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was habt ihr schon gehört?",
+    "min": 7,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt eine ungeöffnete Binde in die Mitte und wartet kurz.\nSagt: „Heute geht es um die Regel, die Monatsblutung. Das betrifft viele Menschen. Alle sollen sie verstehen.“\nErinnert an die Klassenregeln: zuhören, niemanden auslachen, Persönliches nicht weitererzählen. Niemand muss etwas über sich sagen.\nGibt jedem Kind einen Zettel: „Schreibe ohne Namen: Was hast du schon gehört oder was willst du wissen?“\nSammelt in der Box und sagt: „Am Ende beantworte ich einige.“",
+    "kinder": "Schreiben ein Stichwort oder eine Frage, wer nichts weiß, schreibt „?“.\nFalten den Zettel und werfen ihn ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Binde in der Verpackung, Fragenbox, 24 gleiche Zettel"
+     }
+    ],
+    "kommentar": "Die verschlossene Binde ist vertraut aus dem Laden und macht das Thema greifbar. Der Zettel nimmt jedem Kind die Scheu, vor allen zu fragen."
+   },
+   {
+    "phase": "Wo passiert das?",
+    "min": 7,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt das Organbild groß auf oder zeigt es am Beamer. Zeigt Eierstock, Eileiter, Gebärmutter und Scheide.\nSagt: „Die Gebärmutter ist etwa so groß wie eine Birne. Innen hat sie eine Schleimhaut.“\nTeilt das Blatt aus: „Beschriftet die vier Teile.“",
+    "kinder": "Sehen das Bild an und schreiben die vier Namen an die Linien.\nVergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Der Kreis im Körper"
+     }
+    ],
+    "kommentar": "Ohne die Orte bleiben Wörter wie Eisprung leer. Ein gemeinsames Bild zeigt sachlich, was sonst nur geflüstert wird.",
+    "auftrag": [
+     "7 Minuten",
+     "Beschriftet das Bild mit vier Namen.",
+     "Jedes Kind für sich, dann Vergleich zu zweit",
+     "Wörter an der Tafel",
+     "Fertig, wenn vier Namen stehen",
+     "Vergleich mit dem großen Bild",
+     "Organe beschriften"
+    ]
+   },
+   {
+    "phase": "Der Kreis im Körper",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar die sechs Zykluskarten gemischt: „Die Karten bilden einen Kreis. Beginnt bei der Blutung. Legt sie in die Reihenfolge.“\nFragt an den Tischen: „Was passiert, wenn keine Samenzelle die Eizelle erreicht?“\nFasst mit den Kindern zusammen: „Die Schleimhaut ist wie ein weiches Nest. Wird es nicht gebraucht, verlässt es den Körper. Dann baut sich ein neues auf.“",
+    "kinder": "Legen die Karten im Kreis, begründen die Übergänge: „Erst wenn die Schleimhaut wächst, kann sich eine befruchtete Eizelle einnisten.“\nTragen die Stationen in den Kreis auf dem Blatt ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zykluskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Der Kreis im Körper"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösung zum Kreis"
+     }
+    ],
+    "kommentar": "Legen und Umlegen zwingt zum Begründen der Reihenfolge. Der Kreis zeigt, dass sich alles wiederholt.",
+    "auftrag": [
+     "11 Minuten",
+     "Ordnet die sechs Karten zum Kreis und tragt sie ein.",
+     "Zu zweit",
+     "Wörter auf den Karten, Start bei der Blutung",
+     "Fertig, wenn der Kreis geschlossen und eingetragen ist",
+     "Lösungskarte an der Tafel",
+     "Zykluskarten legen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zuerst vier Stationen: Blutung, Schleimhaut wächst, Eisprung, keine Befruchtung. Dann kommen die zwei restlichen Karten dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt alle sechs und erklärt, warum Eizelle reifen und Schleimhaut wachsen gleichzeitig geschehen."
+     }
+    ]
+   },
+   {
+    "phase": "Wann kommt die nächste?",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Liest vor: „Nele hat seit einem Jahr ihre Regel. Die letzte begann am 3. März. Ein Zyklus dauert meist 25 bis 32 Tage.“ Hängt einen Kalender für März und April auf.\nSagt: „Rechnet den frühesten und den spätesten Tag aus.“\nFragt: „Warum gibt es zwei Antworten?“",
+    "kinder": "Zählen am Kalender 25 Tage (28. März) und 32 Tage (4. April) weiter.\nSagen: „Man kann es nur ungefähr sagen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Der Kreis im Körper"
+     },
+     {
+      "typ": "frei",
+      "name": "Kalender März und April"
+     }
+    ],
+    "kommentar": "Die Rechnung zeigt, dass der Zyklus eine Spanne ist. Das nimmt die Angst, „nicht richtig“ zu sein, wenn es nicht genau 28 Tage sind.",
+    "auftrag": [
+     "7 Minuten",
+     "Berechnet, wann Neles nächste Regel etwa beginnt.",
+     "Zu zweit",
+     "Kalender mit Tageszahlen",
+     "Fertig, wenn zwei Daten aufgeschrieben sind",
+     "Vergleich mit dem Kalender an der Tafel",
+     "Zyklus berechnen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt am Kalender mit dem Finger 25 und 32 Tage weiter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft auf dem Blatt mit den zwei Kalendern (Februar mit 28 Tagen) die Behauptung „Jeder Zyklus dauert genau 28 Tage“."
+     }
+    ]
+   },
+   {
+    "phase": "Wenn es in der Schule losgeht",
+    "min": 6,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Packt die Binde aus und zeigt Klebestreifen und saugende Seite. Gießt teelöffelweise rot gefärbtes Wasser darauf: „Das ist Wasser, kein Blut.“\nFragt: „Was kann ein Kind tun, wenn die Regel in der Schule beginnt?“\nSammelt: Toilettenpapier als erste Hilfe, eine Vertrauensperson ansprechen, Binde holen (Ort nennen), ohne dass jemand fragen muss.",
+    "kinder": "Zählen mit: „Ein Löffel, zwei Löffel.“ Beobachten, ob Wasser an der Seite austritt.\nNennen Schritte und schreiben den Tipp auf das Blatt (Aufgabe 5).",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Binden, 1 Teller, 1 Glas rot gefärbtes Wasser, 1 Teelöffel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Der Kreis im Körper"
+     }
+    ],
+    "kommentar": "Wer weiß, was zu tun ist und wo die Binde liegt, hat weniger Angst. Auch Mitschüler können dann helfen, ohne zu lachen."
+   },
+   {
+    "phase": "Reflexion: Was nehme ich mit?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Gibt 3 Minuten für Aufgabe 6 auf dem Blatt.\nBeantwortet zwei Zettel aus der Box.\nLässt ein oder zwei Kinder ihre Erklärung für das Kind aus Klasse 3 (Aufgabe 6) vorlesen oder sagen.\nLetzte Runde: „Ein Satz zum Kreis im Körper.“ Wer mag, sagt ihn.\nNennt die Vertrauensperson und die Nummer gegen Kummer 116 111.",
+    "kinder": "Schreiben ihre Erklärung.\nErklären: „Die Gebärmutter baut ein neues Nest auf und das alte geht raus.“\nSagen einen Satz oder passen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Antworthilfen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Der Kreis im Körper"
+     },
+     {
+      "typ": "frei",
+      "name": "Fragenbox"
+     }
+    ],
+    "kommentar": "Die eigene Erklärung zeigt, ob die Kinder Ursache und Folge verbunden haben. Freiwillig bleibt, was persönlich ist."
+   }
+  ],
+  "material": "Fragenbox, 24 Zettel\n2 Binden, 1 Teller, 1 Glas rot gefärbtes Wasser, 1 Teelöffel\nKalender März und April, Organbild groß",
+  "notizen": "Plan B\n– Zeit knapp: Kalenderaufgabe nur an der Tafel rechnen.\n– Ohne Binde: Die Hilfewege besprechen und auf der Tafel festhalten.\nErwartete Ergebnisse\n– Blatt: Eierstock, Eileiter, Gebärmutter, Scheide. Nele: 28. März bis 4. April. Jule 28 und 28 Tage, Amira 28, 31 und 25 Tage.\n– Kreis wie auf der Lösungskarte; 2 und 3 dürfen vertauscht sein.\nSicherheit und Schutz\n– Niemand wird nach der eigenen Regel gefragt. Gefärbtes Wasser nicht trinken, Teller wischen.\n– Sorgen aus der Box vertraulich behandeln, nach dem Schutzkonzept der Schule.",
+  "sachanalyse": "Was im Körper geschieht\n– Die Eierstöcke bereiten sich darauf vor, jeden Monat eine befruchtungsfähige Eizelle abzugeben (Eisprung) [[iqpu]]\n– Die Gebärmutter bereitet sich jeden Monat neu auf eine mögliche Schwangerschaft vor [[iqpu]]\n– Durch Hormone wächst die Schleimhaut in jedem Zyklus zu einer stark durchbluteten, dicken Schicht heran [[gifrau]]\n– Im Eileiter kann die Eizelle ungefähr einen Tag lang befruchtet werden [[fplmz]]\n– Mit der nächsten Monatsblutung wird der größte Teil der Gebärmutterschleimhaut ausgeschieden [[fplmz]]\n– Kommt es zu keiner Befruchtung, wird die Schleimhaut mit der Regelblutung abgestoßen [[gifrau]]\n– Ein Zyklus dauert meist zwischen 25 und 32 Tage [[fplmz]]\nWann es beginnt\n– Meist kommt die erste Regelblutung um das 13. Lebensjahr, manchmal früher oder später [[iqpu]]\n– Die erste Regel kommt bei den meisten Mädchen zwischen 11 und 15 Jahren [[fplmz]]\n– Anfangs kann die Regel in unregelmäßigen Abständen kommen [[iqpu]]\nRahmen für das Gespräch\n– Regeln wie zuhören und niemanden auslachen werden vorher vereinbart [[bzgm29 11]]\n– Fragen ohne Namen kommen in eine Fragenbox [[bzgm29 12]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Begriff Pubertät und die Gesprächsregeln. Sie können mit dem Kalender Tage zählen und eine Reihenfolge begründen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Tage am Kalender weiterzählen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Gesprächsregeln kennen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "Wörter Eizelle und Gebärmutter hören und wiederholen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Regel ist eine Krankheit oder eine Verletzung."
+    },
+    {
+     "t": "Alle Zyklen dauern genau 28 Tage."
+    },
+    {
+     "t": "Jungen geht das nichts an."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kreis zuerst mit vier Stationen, Kalender mit Zählhilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Paralleles erklären und Behauptung prüfen",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit Bildern sichern",
+     "art": "sprache"
+    },
+    {
+     "t": "Eltern vorab informieren, Ort für Binden klären",
+     "art": "orga"
+    },
+    {
+     "t": "Persönliches bleibt freiwillig",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Zykluskarten mit Begründung den Ablauf des Zyklus ordnen.",
+   "Der Schüler kann am Kalender auf den Tag genau den frühesten und den spätesten Beginn der nächsten Regel berechnen.",
+   "Der Schüler kann für die erfundene Situation in der Schule konkret einen Hilfeweg beschreiben.",
+   "Der Schüler kann im Gespräch verlässlich die vereinbarten Regeln einhalten."
+  ],
+  "vorher": [
+   {
+    "t": "Eltern schriftlich über Ziel, Inhalt und Formen informieren; Ort für Binden in der Schule und Vertrauensperson klären",
+    "tage": 14
+   },
+   {
+    "t": "Ausprobieren, wie viele Teelöffel rot gefärbtes Wasser die gezeigte Binde hält; 2 Binden bereitlegen",
+    "tage": 2
+   },
+   {
+    "t": "Zykluskarten, Antworthilfen und Blatt drucken und schneiden, Kalender März und April bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Organbild groß drucken oder am Beamer bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zykluskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Blutung: Die alte Schleimhaut wird ausgeschieden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Schleimhaut wächst neu und wird dick.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Im Eierstock reift eine Eizelle.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eisprung: Die Eizelle verlässt den Eierstock.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Im Eileiter etwa 1 Tag befruchtbar.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nicht befruchtet: keine Einnistung.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Antworthilfen",
+    "art": "text",
+    "text": "Tut die Regel weh? Manche haben Bauchweh, andere nicht. Wärme und Bewegung helfen manchmal. Bei starken Schmerzen mit den Eltern zum Arzt.\nWie viel Blut ist das? Nicht so viel, wie man denkt. Eine Binde nimmt es auf.\nWann ist die erste Regel? Meist zwischen 11 und 15 Jahren, auch früher oder später.\nKann man baden oder Sport machen? Ja, wenn man sich wohlfühlt, mit passendem Schutz.\nHaben auch Jungen eine Regel? Nein. Sie haben keine Gebärmutter. Verstehen sollen sie es trotzdem.\nPersönliche Fragen: „Darüber sprechen wir zu zweit.“"
+   },
+   {
+    "id": "k4",
+    "name": "Lösung zum Kreis (Tafel)",
+    "art": "text",
+    "text": "1 Blutung\n2 Schleimhaut wächst neu\n3 Eizelle reift (gleichzeitig mit 2)\n4 Eisprung\n5 etwa 1 Tag befruchtbar\n6 nicht befruchtet, keine Einnistung\nDann wieder 1."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stimmt das?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Liest drei Sätze vor, die Paare zeigen Daumen hoch oder runter und begründen: „Die Regel ist eine Krankheit.“ „Jungen müssen davon nichts wissen.“ „Ein Zyklus kann kürzer oder länger als 28 Tage sein.“",
+   "kinder": "Zeigen und begründen: falsch, weil es ein normaler Vorgang ist. Falsch, weil man sich helfen und verstehen will. Richtig, meist sind es 25 bis 32 Tage.",
+   "medien": [],
+   "kommentar": "Die Kinder prüfen Meinungen mit dem neuen Wissen. Die Reserve lohnt sich, wenn der Kreis schnell liegt."
+  },
+  "dida": {
+   "gegenwart": "In Klasse 4 hat vielleicht schon ein Mädchen seine Regel, andere haben Geschwister, Eltern oder Werbung gesehen. Binden stehen im Bad oder im Laden. Jungen begegnen dem Thema oft nur als Geheimnis oder Witz. Das macht es gerade jetzt nötig, sachlich darüber zu sprechen.",
+   "zukunft": "Zyklus, Eisprung und Einnistung sind die Grundlage für spätere Sexualerziehung, Verhütung und Fortpflanzung. Die Kinder erleben außerdem, dass man Fragen zum Körper stellen und nachschlagen darf, ohne dafür ausgelacht zu werden.",
+   "struktur": "Ein Kreislauf verbindet zwei Orte: Im Eierstock reift eine Eizelle, in der Gebärmutter wächst gleichzeitig eine Schleimhaut. Wird die Eizelle nicht befruchtet, wird die Schleimhaut nicht gebraucht und mit der Blutung ausgeschieden. Dann beginnt alles neu.",
+   "exemplar": "Der Zyklus steht für Körpervorgänge, die sich regelmäßig wiederholen, aber nicht wie eine Uhr. Auch Schlafen, Wachsen oder Zahnwechsel verlaufen bei jedem Menschen mit eigenem Tempo und eigenen Zeiten.",
+   "zugang": "Die verschlossene Binde ist aus dem Alltag bekannt und lenkt sachlich auf die Frage, wofür sie gebraucht wird. Das Bild der Organe und die Karten zum Kreis machen einen verborgenen Vorgang sichtbar. Die erfundene Nele erlaubt Rechnen ohne eigene Geschichten.",
+   "bildung": "Bildungsinhalt ist das Verständnis, dass der Körper sich regelmäßig auf eine mögliche Schwangerschaft vorbereitet und dass die Blutung dazugehört. Die Kinder erfahren, dass alle Körper respektiert werden und dass Wissen hilft, anderen ohne Scham beizustehen.",
+   "reduktion": "Hormone werden nicht benannt, Regelschmerzen, Tampons und Menstruationstassen bleiben für Nachfragen. Die Schleimhaut heißt für die Kinder ein weiches Nest, ergänzt durch den Fachbegriff. Die Angabe 25 bis 32 Tage ist als „meist“ zu verstehen, am Anfang sind die Abstände oft unregelmäßig.",
+   "lernaufgabe": "„Ordnet die sechs Karten zu einem Kreis und erklärt, warum er bei der Blutung wieder von vorn beginnt.“ Die Kinder müssen Ursache und Folge verbinden und sich streiten dürfen, welche Station zuerst kommt. Das Eintragen auf dem Blatt sichert ihr Ergebnis.",
+   "methodik": "Zuerst die Frage der Kinder, dann die Orte, dann der Ablauf, zuletzt der Alltag in der Schule. Der Kreis wird gelegt und nicht vorgetragen, damit jedes Paar denkt. Die Binde kommt erst nach dem Verstehen, weil sie sonst nur Neugier oder Gekicher auslöst.",
+   "diff": "Alle beschriften, legen den Kreis, rechnen und schreiben einen Tipp. Basis: vier Stationen zuerst, Kalender mit Zählhilfe. Erweitert: Parallele Vorgänge erklären und mit zwei Kalendern die 28-Tage-Behauptung widerlegen. Die Lehrkraft gibt die Kalenderprüfung an Paare, die den Kreis früh richtig legen.",
+   "schwierig": "Ein Kind denkt, die Blutung sei eine Wunde: auf die Schleimhaut zeigen, die nicht gebraucht wird. Gekicher beim Auspacken der Binde: ruhig weitermachen und die Regel nennen. Ein Kind erzählt von der eigenen Regel: freundlich danken, nicht nachfragen und später allein anbieten zu reden.",
+   "momente": "Beim Legen: Begründet das Paar die Reihenfolge oder ordnet es nur nach dem Gefühl? Beim Rechnen: Gibt es eine Spanne an statt eines Tages? Beim Tipp: Nennt das Kind eine konkrete Person und einen Ort? In der Reflexion: Erklärt es die Blutung mit der Schleimhaut?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Der Kreis im Körper",
+   "s": {
+    "titel": "Der Kreis im Körper",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "beschriften",
+     "anw": "Beschrifte: Eierstock, Eileiter, Gebärmutter, Scheide.",
+     "bildart": "eigen",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMTUwJyB3aWR0aD0nNjAwJyBoZWlnaHQ9JzQ1MCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHBhdGggZD0nTTc0IDQwQzgwIDMyIDEyMCAzMiAxMjYgNDBDMTMwIDYyIDExOCA4NCAxMDggOThMMTA4IDEzOE03NCA0MEM3MCA2MiA4MiA4NCA5MiA5OEw5MiAxMzgnLz48cGF0aCBkPSdNODIgNDZDODggNDIgMTEyIDQyIDExOCA0NkMxMTggNjIgMTA4IDgwIDEwMSA5NEw5OSA5NEM5MiA4MCA4MiA2MiA4MiA0NlonIGZpbGw9JyNlOGU4ZTgnLz48cGF0aCBkPSdNNzYgNDBDNjIgMjYgNDQgMjYgMzQgMzhDMzAgNDIgMjggNDggMzAgNTJNNzggNDZDNjYgMzYgNTAgMzYgNDIgNDQnLz48cGF0aCBkPSdNMTI0IDQwQzEzOCAyNiAxNTYgMjYgMTY2IDM4QzE3MCA0MiAxNzIgNDggMTcwIDUyTTEyMiA0NkMxMzQgMzYgMTUwIDM2IDE1OCA0NCcvPjxlbGxpcHNlIGN4PSczNCcgY3k9JzY4JyByeD0nMTUnIHJ5PScxMScvPjxlbGxpcHNlIGN4PScxNjYnIGN5PSc2OCcgcng9JzE1JyByeT0nMTEnLz48Y2lyY2xlIGN4PSczMCcgY3k9JzY2JyByPSczJy8+PGNpcmNsZSBjeD0nMzknIGN5PSc3MScgcj0nMicvPjxjaXJjbGUgY3g9JzE3MCcgY3k9JzcwJyByPSczJy8+PGNpcmNsZSBjeD0nMTYxJyBjeT0nNjUnIHI9JzInLz48cGF0aCBkPSdNNDggNzBMNzcgNjZNMTUyIDcwTDEyMyA2Nicgc3Ryb2tlLWRhc2hhcnJheT0nMyAzJyBzdHJva2Utd2lkdGg9JzEuMicvPjwvc3ZnPg==",
+     "ratio": 1.3333,
+     "breite": 60,
+     "modus": "leer",
+     "pkte": "Eierstock | 17 | 45\nEileiter | 25 | 20\nGebärmutter | 50 | 34\nScheide | 50 | 82",
+     "lin": "4"
+    },
+    {
+     "typ": "kreislauf",
+     "anw": "Trage die Stationen in den Kreis ein. Beginne bei der Blutung.",
+     "vorlage": "eigen",
+     "eigenSt": "Blutung, Schleimhaut wächst, Eizelle reift, Eisprung, 1 Tag befruchtbar, nicht befruchtet",
+     "anzahl": "6",
+     "modus": "beschriften",
+     "wortspeicher": true,
+     "mitte": true,
+     "titelText": "Zyklus",
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Neles Regel begann am 3. März. Ein Zyklus dauert meist 25 bis 32 Tage. Zwischen welchen Tagen beginnt die nächste?",
+     "loesung": "Zwischen dem 28. März und dem 4. April.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stimmt das: „Jeder Zyklus dauert genau 28 Tage“? Rechne die Abstände in der Tabelle aus und begründe.",
+     "loesung": "Nein. Jule: 28 und 28 Tage. Amira: 28, 31 und 25 Tage. Die Abstände sind verschieden.",
+     "niveau": 3,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Name",
+       "Regelbeginn",
+       "Tage dazwischen"
+      ],
+      [
+       "Jule",
+       "3. Januar, 31. Januar, 28. Februar",
+       "[28, 28]"
+      ],
+      [
+       "Amira",
+       "5. Januar, 2. Februar, 5. März, 30. März",
+       "[28, 31, 25]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "kh": 8,
+     "zh": 12,
+     "breiten": "eigen",
+     "spB": "20, 0, 40"
+    },
+    {
+     "typ": "linien",
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Die Regel beginnt in der Schule. Schreibe einen Tipp: Wen fragst du? Wo gibt es eine Binde?",
+     "loesung": "Ich sage es leise einer Vertrauensperson. Binden gibt es zum Beispiel im Sekretariat.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ein Kind aus Klasse 3 fragt: „Ist die Blutung eine Verletzung?“ Erkläre ihm, was wirklich passiert. Benutze die Wörter Gebärmutter, Schleimhaut und Eizelle.",
+     "loesung": "Nein. In der Gebärmutter wächst eine Schleimhaut. Wird keine Eizelle befruchtet, braucht man sie nicht. Sie geht als Blutung ab und wächst neu.",
+     "niveau": 2,
+     "z": 6,
+     "lin": "4"
+    }
+   ]
+  }
+ ]
+}

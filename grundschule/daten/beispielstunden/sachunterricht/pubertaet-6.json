@@ -1,0 +1,843 @@
+{
+ "thema": "sachunterricht/pubertaet",
+ "titel": "Eine Eizelle, eine Samenzelle: Wie ein Baby heranwächst",
+ "kurz": "Die Kinder klären, wie ein Mensch entsteht, legen 40 Wochen auf eine Schnur, ordnen die Geburt und prüfen Behauptungen am Zeitstrahl.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Fortpflanzung und Entwicklung des Menschen von der Befruchtung bis zur Geburt erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-1",
+    "t": "Fortpflanzung, Wachstum und Veränderung des Menschen in verschiedenen Lebensabschnitten (von Geburt bis Tod) erklären."
+   }
+  },
+  "kinderziel": "Heute kann ich erklären, wie ein Baby entsteht, heranwächst und auf die Welt kommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Bild von Eizelle und Samenzelle",
+     "mass": "mit den richtigen Wörtern",
+     "inhalt": "die Entstehung eines Kindes",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Merksatz",
+     "erw": "mit dem Hinweis, dass beide die Hälfte des Bauplans mitgeben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der 40-Wochen-Schnur",
+     "mass": "mit Begründung",
+     "inhalt": "ein Ereignis der Schwangerschaft in das passende Drittel",
+     "op": "einordnen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarte und Drittelschild",
+     "erw": "mit dem berechneten Termin am Kalender"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Geburtskarten",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die drei Phasen der Geburt und den Kaiserschnitt",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der Karten",
+     "erw": "mit eigenen Sätzen ohne Karte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Zeitstrahl",
+     "mass": "mit einem Grund",
+     "inhalt": "eine Behauptung zur Schwangerschaft",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen und mündliche Begründung",
+     "erw": "mit einem schriftlichen „weil“-Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in allen Gesprächen der Stunde",
+     "mass": "verlässlich",
+     "inhalt": "die vereinbarten Gesprächsregeln",
+     "op": "einhalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeichen der Lehrkraft als Erinnerung",
+     "erw": "und andere freundlich daran erinnern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Regeln und Fragenbox",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Legt ein Foto oder eine Zeichnung einer schwangeren Frau (erfunden oder aus einem Sachbuch) in die Mitte.\nSagt: „Heute geht es darum, wie ein neuer Mensch entsteht und auf die Welt kommt. Wir reden sachlich. Niemand muss etwas von sich erzählen.“\nErinnert an die Klassenregeln: zuhören, niemanden auslachen, Persönliches nicht weitererzählen. Sagt auch: „Kichern darf sein, dann atmen wir und machen weiter.“\nGibt jedem Kind einen Zettel: „Schreibt eine Frage ohne Namen. Wer keine hat, malt eine Blume.“ Sammelt in der Box.",
+    "kinder": "Nennen die Regeln in eigenen Worten.\nSchreiben eine Frage oder malen eine Blume, falten den Zettel und werfen ihn in die Box. Alle werfen etwas ein, so fällt niemand auf.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gesprächsregeln"
+     },
+     {
+      "typ": "frei",
+      "name": "Fragenbox, 24 gleiche Zettel, Stifte, 1 Zeichnung oder Sachbuchbild einer schwangeren Frau"
+     }
+    ],
+    "kommentar": "Weil jedes Kind einen Zettel abgibt, verrät die Box nicht, wer fragt. Die Regeln schützen, bevor das erste Wort fällt."
+   },
+   {
+    "phase": "Von wem hat das Baby etwas?",
+    "min": 15,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „Frau und Herr Weber bekommen ein Baby. Die Oma sagt: Das Baby wächst im Bauch der Mutter, also kommt alles von ihr.“ Fragt: „Stimmt das?“\nLässt jedes Kind verdeckt A (alles von der Frau), B (alles vom Mann) oder C (von beiden) auf einen Streifen schreiben und in einen Umschlag legen.\nZeichnet Eizelle und Samenzelle an (Bild auf der Karte). Erklärt: „Die Eierstöcke der Frau enthalten Eizellen. In den Hoden des Mannes entstehen Samenzellen. Jede der beiden bringt die Hälfte des Bauplans mit.“\nBeantwortet offen, wie sie zusammenkommen: „Beim Geschlechtsverkehr kann der Penis in die Scheide eingeführt werden. Beim Samenerguss gelangen Samenzellen hinein und wandern zur Eizelle in den Eileiter. Nur eine verschmilzt mit ihr. Das heißt Befruchtung. Manchmal helfen auch Ärztinnen und Ärzte, dass beide zusammenkommen.“\nLässt die Vermutung aufdecken und den Merksatz sprechen.",
+    "kinder": "Stimmen verdeckt ab.\nStellen Fragen, etwa: „Ist die Eizelle so groß wie ein Hühnerei?“ (Nein, kleiner als ein Punkt mit dem Bleistift.)\nSprechen mit: „Ein Baby entsteht, wenn sich eine Eizelle und eine Samenzelle verbinden. Beide geben etwas mit.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bilder: Eizelle und Samenzelle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Streifen und 1 Umschlag"
+     }
+    ],
+    "kommentar": "Die verdeckte Abstimmung holt die Vorstellung heraus, dass nur ein Elternteil etwas gibt, ohne ein Kind zu zeigen. Die klare, kurze Antwort zur Zeugung beugt Gerüchten vor."
+   },
+   {
+    "phase": "40 Wochen auf der Schnur",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Spannt eine 4 m lange Schnur mit 40 Markierungen am Boden. Sagt: „Jeder Abschnitt ist eine Woche. Eine Schwangerschaft dauert etwa 40 Wochen.“\nLässt die Kinder nacheinander die 40 nummerierten Klammern anklemmen, bis 24 Kinder 1 oder 2 Klammern gesetzt haben.\nFragt: „In welcher Woche entsteht das Baby?“ Erklärt: „Gezählt wird schon ab dem ersten Tag der letzten Regel. Die Befruchtung ist etwa zwei Wochen später. Darum liegt sie etwa bei Woche 3.“\nTeilt die Schnur in drei Drittel und legt die Drittelschilder.",
+    "kinder": "Klemmen Klammern in Reihenfolge an und zählen mit.\nZeigen Woche 3, Woche 20 und Woche 40.\nStaunen: „Am Anfang ist noch gar kein Baby da, obwohl man schon zählt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Drittelschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Schnur, etwa 4,2 m, 40 Wäscheklammern mit den Zahlen 1 bis 40"
+     }
+    ],
+    "kommentar": "Die Zeit wird zu einer Strecke, die man abschreiten kann. Der Zählbeginn vor der Befruchtung ist eine echte Überraschung und muss deshalb an der Schnur geklärt werden."
+   },
+   {
+    "phase": "Was passiert wann?",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Präsentation"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder der 6 Gruppen eine Ereigniskarte mit der Faktenkarte dazu, die schnellste Gruppe bekommt die siebte.\nSagt: „Lest, dann legt ihr die Karte an die passende Stelle der Schnur. Ein Kind sagt, warum sie dorthin gehört.“\nGeht umher und fragt: „In welches Drittel gehört das? Woher wisst ihr es?“\nLässt die Gruppen in der Reihenfolge der Schnur sprechen.",
+    "kinder": "Lesen die Faktenkarte und wählen Woche oder Drittel.\nLegen die Ereigniskarte an die Schnur.\nBegründen: „Die Bewegungen spürt man meist im 2. Drittel.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ereigniskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Faktenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Kalenderaufgabe für die Schnellen"
+     }
+    ],
+    "kommentar": "Jede Gruppe wird für ein Ereignis Expertin. Am Ende trägt die ganze Klasse die Zeitleiste gemeinsam.",
+    "auftrag": [
+     "14 Minuten",
+     "Legt eure Ereigniskarte an die passende Stelle der Schnur.",
+     "In der Vierergruppe: ein Kind liest, eines zeigt, eines begründet, eines prüft",
+     "Faktenkarte, Drittelschilder",
+     "Fertig, wenn die Karte liegt und der Grund gesagt ist",
+     "Die Klasse prüft die Reihenfolge an der Schnur",
+     "Ereignisse der Schwangerschaft einordnen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet die Karte einem der drei Drittel zu und zeigt die Bildkarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nimmt zusätzlich die Kalenderaufgabe: In welche Woche und an welchen Tag fällt der berechnete Termin?"
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Kind im Bauch",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft nacheinander: „1. Drittel: gähnen.“ „2. Drittel: strampeln.“ „3. Drittel: schwer werden.“ „Geburt: tief ausatmen.“",
+    "kinder": "Machen die Bewegungen mit, wer mag auch nur im Sitzen.",
+    "medien": [],
+    "kommentar": "Nach viel Zuhören tut Bewegung gut, und die drei Drittel werden noch einmal mit dem Körper erinnert."
+   },
+   {
+    "phase": "Wie kommt das Baby auf die Welt?",
+    "min": 15,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erzählen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erzählt ruhig von den drei Phasen und vom Kaiserschnitt: „Die Gebärmutter ist ein kräftiger Muskel. Bei den Wehen zieht sie sich zusammen.“\nGibt jedem Paar die vier Geburtskarten: „Legt sie in die richtige Reihenfolge. Was passiert, wenn die Geburt so nicht möglich ist?“\nVergleicht gemeinsam. Sagt: „Ein Kaiserschnitt ist genauso eine Geburt. Niemand hat etwas falsch gemacht.“",
+    "kinder": "Hören zu und fragen nach.\nOrdnen: Eröffnung, Austritt, Nachgeburt. Legen den Kaiserschnitt daneben.\nErklären: „Zuerst öffnet sich der Muttermund, dann wird das Baby geboren, dann kommt der Mutterkuchen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Geburtskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Kartensatz"
+     }
+    ],
+    "kommentar": "Die Kinder ordnen selbst, statt nur zuzuhören. Der Kaiserschnitt wird als anderer Weg gezeigt, damit keine Geburtsart als besser gilt.",
+    "auftrag": [
+     "9 Minuten",
+     "Ordnet die Geburtskarten.",
+     "Zu zweit",
+     "Bildzeichen auf den Karten",
+     "Fertig, wenn die drei Phasen liegen und die Kaiserschnitt-Karte daneben",
+     "Gemeinsam an der Tafel",
+     "Ablauf der Geburt ordnen"
+    ]
+   },
+   {
+    "phase": "Prüfen am Zeitstrahl",
+    "min": 13,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Verteilt das Blatt. Sagt: „Ordnet die Stationen und prüft die Aussagen der zwei erfundenen Frauen.“\nHilft mit Rückfragen: „In welchem Drittel liegt die 8. Woche?“\nZeigt nach 10 Minuten die Lösung an der Tafel.",
+    "kinder": "Schreiben die Zahlen 2 bis 6, setzen ein Kreuz bei Woche 30 und beantworten beide Fragen.\nPrüfen mit der Lösung und verbessern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Von der Befruchtung bis zur Geburt"
+     }
+    ],
+    "kommentar": "Die Behauptung zur 8. Woche zwingt dazu, den Zeitstrahl als Werkzeug zu benutzen, nicht nur zu lesen.",
+    "auftrag": [
+     "13 Minuten",
+     "Bearbeitet das Blatt zum Zeitstrahl.",
+     "Erst allein, dann vergleichen mit dem Nachbarkind",
+     "Die Schnur mit den Karten",
+     "Fertig, wenn beide Aussagen geprüft und begründet sind",
+     "Lösung an der Tafel",
+     "Zeitstrahl der Schwangerschaft"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nummeriert die Stationen und kreuzt die Woche an, die Begründung wird mündlich gesagt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Begründung mit „weil“ und vergleicht sie mit der Schnur."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unsere Fragen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     3,
+     5
+    ],
+    "lehrer": "Zieht drei Zettel aus der Box und beantwortet sie sachlich. Zettel, die nicht für alle sind, legt sie zurück: „Die beantworte ich einzeln oder nächste Stunde.“\nFragt: „Was würdet ihr der Oma Weber jetzt antworten?“\nLetzte Runde: „Eine Sache, die mich überrascht hat.“ Wer mag, sagt sie.\nWeist auf die Nummer gegen Kummer 116 111 und eine Vertrauensperson hin.",
+    "kinder": "Hören die Antworten.\nAntworten der Oma: „Das Baby wächst in der Mutter, aber es hat auch etwas vom Vater.“\nNennen eine Überraschung oder passen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Fragenbox"
+     },
+     {
+      "typ": "karten",
+      "ref": "k9",
+      "name": "Antworthilfen für häufige Fragen"
+     }
+    ],
+    "kommentar": "Die Fragen aus der Box sind der eigentliche Abschluss. Dass nicht alle sofort beantwortet werden, ist ehrlich und schützt das einzelne Kind."
+   }
+  ],
+  "material": "Fragenbox, 24 Zettel, 24 Streifen, 1 Umschlag\nSchnur 4,2 m, 40 nummerierte Wäscheklammern\nBild einer schwangeren Frau\nFür die Kalenderaufgabe: 2 bis 3 Jahreskalender\nFür die Reserve: 12 Blätter mit Schreiblinien",
+  "notizen": "Plan B\n– Wenig Platz: Die Schnur liegt an der Tafel mit Magneten.\n– Sehr unruhig: Zeugung nur mit den zwei Zellen und dem Merksatz, Fragen in der Box sammeln.\nErwartetes Ergebnis\n– Ereignisse A bis G in Reihenfolge. Blatt: 2 Einnisten, 3 Bewegungen, 4 Kopf unten, 5 Wehen, 6 Geburt. Woche 30: groß und schwer, noch etwa 10 Wochen. Woche 8: nein.\n– Kalenderaufgabe: Woche 40 ist etwa am 14. Februar des nächsten Jahres.\nSicherheit und Schutz\n– Niemand muss etwas von sich oder der Familie erzählen. Verschiedene Familien und Wege zum Kind sind selbstverständlich.\n– Zettel, die auf Sorgen oder Übergriffe hinweisen, nicht vorlesen, sondern nach dem Schutzkonzept der Schule handeln.",
+  "sachanalyse": "Wie ein Kind entsteht\n– Die Eierstöcke enthalten die Eizellen, die durch männliche Spermien (Samenzellen) befruchtet werden können [[gifrau]]\n– In den Hoden entstehen die Samenzellen, nur sie können eine Eizelle befruchten [[gimann]]\n– Beim Geschlechtsverkehr kann der Penis in die Scheide eingeführt werden, sodass nach dem Samenerguss eine Befruchtung stattfinden kann [[gimann]]\n– Schon im Eileiter kann ein Spermium die Eizelle erreichen und befruchten [[gifrau]]\n– Nistet sich eine befruchtete Eizelle in der Gebärmutter ein, beginnt eine Schwangerschaft, die Gebärmutter dehnt sich mit dem Kind [[gifrau]]\nSchwangerschaft und Geburt\n– Eine Schwangerschaft dauert im Durchschnitt 40 Wochen, gezählt ab dem ersten Tag der letzten Regelblutung [[gischwa]]\n– Zu Anfang ist Übelkeit ein häufiges Problem [[gischwa]]\n– Die Bewegungen des Kindes sind im zweiten Drittel meist deutlich zu spüren [[gischwa]]\n– Etwa vier Wochen vor der Geburt dreht sich das Kind in der Regel mit dem Kopf nach unten [[gischwa]]\n– Die Geburt beginnt mit regelmäßigen Wehen, dabei öffnet sich der Muttermund [[gigeburt]]\n– Nach Presswehen wird das Kind geboren, meist mit dem Kopf zuerst; danach kommt die Plazenta und die Nabelschnur wird getrennt [[gigeburt]]\n– Ein Kaiserschnitt ist eine Operation durch Bauch und Gebärmutter, wenn eine Geburt durch die Scheide nicht möglich oder zu riskant ist [[gigeburt]]\nWas Kinder mitbringen und was der Rahmen verlangt\n– In einer Untersuchung stellten sich die meisten Erstklässler vor, nur Vater oder Mutter leiste einen stofflichen Beitrag zur Zeugung [[bietenhard18 76]]\n– Die Eltern sind über Ziel, Inhalt und Formen der Sexualerziehung zu unterrichten [[thschg 44]]\n– Vor dem Gespräch vereinbart die Klasse Regeln, niemand wird ausgelacht [[bzgm29 11]]",
+  "lernvoraussetzungen": "Die Kinder kennen Wörter wie Körper, Bauch und Baby, haben oft Vorwissen und auch Gerüchte. Sie können kurze Informationstexte lesen und ihre Aussagen begründen. Gesprächsregeln kennen sie.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gesprächsregeln einhalten",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    },
+    {
+     "t": "einen kurzen Sachtext lesen und eine Information entnehmen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Wörter wie Eizelle, Gebärmutter wiederholen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Baby hat alles nur von der Mutter, weil es in ihr wächst.",
+     "b": [
+      "bietenhard18",
+      "76"
+     ]
+    },
+    {
+     "t": "Die Schwangerschaft beginnt genau an dem Tag, an dem man anfängt zu zählen."
+    },
+    {
+     "t": "Ein Baby kann man schon nach wenigen Wochen strampeln spüren."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und mündliche Begründung als Hilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Kalenderaufgabe und schriftliche Begründung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter an der Tafel sammeln und gemeinsam sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Eltern vorab informieren, Teilnahme an persönlichen Äußerungen ist freiwillig",
+     "art": "orga"
+    },
+    {
+     "t": "Fragenbox und ruhige, sachliche Sprache der Lehrkraft",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit dem Bild von Eizelle und Samenzelle mit den richtigen Wörtern die Entstehung eines Kindes erklären.",
+   "Der Schüler kann an der 40-Wochen-Schnur mit Begründung ein Ereignis der Schwangerschaft in das passende Drittel einordnen.",
+   "Der Schüler kann mit den Geburtskarten in der richtigen Reihenfolge die drei Phasen der Geburt und den Kaiserschnitt beschreiben.",
+   "Der Schüler kann am Zeitstrahl mit einem Grund eine Behauptung zur Schwangerschaft prüfen.",
+   "Der Schüler kann in allen Gesprächen der Stunde verlässlich die vereinbarten Gesprächsregeln einhalten."
+  ],
+  "vorher": [
+   {
+    "t": "Eltern schriftlich über Ziel, Inhalt und Formen informieren und zu Rückfragen einladen; Schutzkonzept und Ansprechperson der Schule klären",
+    "tage": 14
+   },
+   {
+    "t": "Ein sachliches Bild einer schwangeren Frau und die Antworthilfen bereitlegen; Fragen, die nicht in die Klasse gehören, vorher durchdenken",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken (Ereignis-, Fakten-, Geburts- und Schildkarten) und schneiden, Blätter kopieren, Zettel und Streifen vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Schnur von 4,2 m mit 40 Abschnitten zu 10 cm markieren, 40 Wäscheklammern beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Freien Streifen von 4,5 m im Raum oder Flur schaffen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gesprächsregeln",
+    "art": "text",
+    "text": "Unsere Regeln für heute\nWir hören einander zu.\nNiemand wird ausgelacht.\nPersönliche Dinge werden nicht weitererzählt.\nWer nicht sprechen mag, sagt „weiter“.\nJede Frage ist erlaubt, auch ohne Namen."
+   },
+   {
+    "id": "k2",
+    "name": "Bilder: Eizelle und Samenzelle",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Eizelle und Samenzelle",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='42' cy='52' r='30'/><circle cx='42' cy='52' r='9' fill='black'/><ellipse cx='80' cy='48' rx='6' ry='4' fill='black'/><path d='M86 48q4-6 6 0t6 0'/></svg>"
+     },
+     {
+      "v": "Befruchtete Eizelle nistet sich ein",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M22 30C12 14 34 6 50 10C66 6 88 14 78 30C84 52 68 70 60 78L58 92L42 92L40 78C32 70 16 52 22 30Z'/><circle cx='68' cy='36' r='4' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Drittelschilder",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Drittel: Woche 1 bis 13",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2. Drittel: Woche 14 bis 27",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3. Drittel: Woche 28 bis 40",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ereigniskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A: Eizelle und Samenzelle verbinden sich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='42' cy='52' r='30'/><circle cx='42' cy='52' r='9' fill='black'/><ellipse cx='80' cy='48' rx='6' ry='4' fill='black'/><path d='M86 48q4-6 6 0t6 0'/></svg>"
+     },
+     {
+      "v": "B: Die Eizelle nistet sich ein",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M22 30C12 14 34 6 50 10C66 6 88 14 78 30C84 52 68 70 60 78L58 92L42 92L40 78C32 70 16 52 22 30Z'/><circle cx='68' cy='36' r='4' fill='black'/></svg>"
+     },
+     {
+      "v": "C: oft Übelkeit und Müdigkeit",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M22 30C12 14 34 6 50 10C66 6 88 14 78 30C84 52 68 70 60 78L58 92L42 92L40 78C32 70 16 52 22 30Z'/><circle cx='50' cy='36' r='6.0'/><path d='M47.6 41.6q-7.2 8.8 1.6 13.6q7.2 3.2 8.8 -2.4l-4.8 -1.6'/><path d='M50 44q6.4 0.8 7.2 -4.0'/></svg>"
+     },
+     {
+      "v": "D: Bewegungen deutlich zu spüren",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M22 30C12 14 34 6 50 10C66 6 88 14 78 30C84 52 68 70 60 78L58 92L42 92L40 78C32 70 16 52 22 30Z'/><circle cx='50' cy='29' r='9.75'/><path d='M46.1 38.1q-11.700000000000001 14.3 2.6 22.099999999999998q11.700000000000001 5.2 14.3 -3.9l-7.8 -2.6'/><path d='M50 42q10.4 1.3 11.700000000000001 -6.5'/><path d='M10 50q-6 6 0 12M90 50q6 6 0 12'/></svg>"
+     },
+     {
+      "v": "E: Das Kind wird groß und schwer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M22 30C12 14 34 6 50 10C66 6 88 14 78 30C84 52 68 70 60 78L58 92L42 92L40 78C32 70 16 52 22 30Z'/><circle cx='50' cy='24' r='13.5'/><path d='M44.6 36.6q-16.2 19.8 3.6 30.599999999999998q16.2 7.2 19.8 -5.3999999999999995l-10.799999999999999 -3.6'/><path d='M50 42q14.4 1.8 16.2 -9.0'/></svg>"
+     },
+     {
+      "v": "F: Das Kind dreht den Kopf nach unten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M22 30C12 14 34 6 50 10C66 6 88 14 78 30C84 52 68 70 60 78L58 92L42 92L40 78C32 70 16 52 22 30Z'/><g transform='rotate(180 50 42)'><circle cx='50' cy='24' r='13.5'/><path d='M44.6 36.6q-16.2 19.8 3.6 30.599999999999998q16.2 7.2 19.8 -5.3999999999999995l-10.799999999999999 -3.6'/><path d='M50 42q14.4 1.8 16.2 -9.0'/></g></svg>"
+     },
+     {
+      "v": "G: Die Geburt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M20 20q0 45 20 60M80 20q0 45-20 60'/><circle cx='50' cy='62' r='14'/><path d='M50 20v18m-6-6l6 6l6-6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Faktenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A",
+      "r": "Gezählt wird ab der letzten Regel. Die Befruchtung ist etwa 2 Wochen später, also etwa in Woche 3. Sie geschieht im Eileiter.",
+      "bild": ""
+     },
+     {
+      "v": "B",
+      "r": "Die befruchtete Eizelle wandert zur Gebärmutter. Dort nistet sie sich wenige Tage später ein, etwa in Woche 3 oder 4.",
+      "bild": ""
+     },
+     {
+      "v": "C",
+      "r": "Am Anfang stellt sich der Körper um. Übelkeit ist dann häufig, auch Müdigkeit kommt vor. Das ist im 1. Drittel.",
+      "bild": ""
+     },
+     {
+      "v": "D",
+      "r": "Im 2. Drittel sind die Bewegungen des Kindes meist deutlich zu spüren.",
+      "bild": ""
+     },
+     {
+      "v": "E",
+      "r": "Im 3. Drittel reift das Kind schnell. Es wird größer und schwerer.",
+      "bild": ""
+     },
+     {
+      "v": "F",
+      "r": "Etwa 4 Wochen vor der Geburt, also um Woche 36, dreht sich das Kind meist mit dem Kopf nach unten.",
+      "bild": ""
+     },
+     {
+      "v": "G",
+      "r": "Nach etwa 40 Wochen beginnt die Geburt. Nicht jedes Kind kommt genau dann.",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "So entsteht ein Mensch\n\nEizelle (Frau)  +  Samenzelle (Mann)  →  befruchtete Eizelle\nBeide geben die Hälfte des Bauplans mit.\n\nWoche:  1 ....... 13 ....... 27 ....... 40\n            1. Drittel    2. Drittel    3. Drittel\n\nGeburt: Eröffnung, Austritt, Nachgeburt, oder Kaiserschnitt"
+   },
+   {
+    "id": "k7",
+    "name": "Kalenderaufgabe für die Schnellen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Frau Lenz: letzte Regel am 10. Mai. Wann etwa ist Woche 40? Zählt am Kalender.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Geburtskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Eröffnung",
+      "r": "Wehen kommen regelmäßig. Der Muttermund öffnet sich.",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='30' cy='50' r='22'/><circle cx='30' cy='50' r='3' fill='black'/><path d='M56 50h12m-5-5l5 5l-5 5'/><circle cx='84' cy='50' r='14'/><circle cx='84' cy='50' r='11'/></svg>"
+     },
+     {
+      "v": "Austritt",
+      "r": "Bei Presswehen wird das Kind geboren, meist mit dem Kopf zuerst.",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M20 20q0 45 20 60M80 20q0 45-20 60'/><circle cx='50' cy='62' r='14'/><path d='M50 20v18m-6-6l6 6l6-6'/></svg>"
+     },
+     {
+      "v": "Nachgeburt",
+      "r": "Der Mutterkuchen wird geboren. Die Nabelschnur wird getrennt.",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='64' cy='62' rx='26' ry='18'/><path d='M40 58c-18-4-4-26-20-30c-8-2-12 4-10 10'/><path d='M12 30l8 14M24 30l-16 12'/></svg>"
+     },
+     {
+      "v": "Kaiserschnitt",
+      "r": "Ärztinnen und Ärzte holen das Kind durch eine Operation durch Bauch und Gebärmutter.",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M22 30C12 14 34 6 50 10C66 6 88 14 78 30C84 52 68 70 60 78L58 92L42 92L40 78C32 70 16 52 22 30Z'/><circle cx='50' cy='27' r='11.25'/><path d='M45.5 37.5q-13.5 16.5 3.0 25.5q13.5 6.0 16.5 -4.5l-9.0 -3.0'/><path d='M50 42q12.0 1.5 13.5 -7.5'/><path d='M26 62q24 12 48 0' stroke-dasharray='6 5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k9",
+    "name": "Antworthilfen für häufige Fragen",
+    "art": "text",
+    "text": "Wie isst das Baby im Bauch? Über die Nabelschnur bekommt es Nahrung und Sauerstoff vom Mutterkuchen.\nWer bestimmt, ob es ein Junge oder Mädchen wird? Die Samenzelle. Man kann es nicht aussuchen.\nWie entstehen Zwillinge? Aus zwei Eizellen mit zwei Samenzellen, oder eine befruchtete Eizelle teilt sich.\nTut eine Geburt weh? Ja, Wehen können sehr weh tun. Es gibt Hilfen und Mittel dagegen.\nKann eine Schwangerschaft aufhören? Manchmal, meist früh. Das ist traurig. Niemand soll sich Vorwürfe machen.\nPrivate oder sehr genaue Fragen: „Darüber sprechen wir zu zweit“ oder „Frag auch zu Hause“."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Brief an Oma Weber",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Gibt jedem Paar ein Blatt: „Schreibt Oma Weber drei Sätze. Erklärt ihr, warum nicht alles von der Mutter kommt.“\nLässt zwei Paare vorlesen und fragt: „Kommen Eizelle und Samenzelle vor?“",
+   "kinder": "Schreiben zum Beispiel: „Liebe Oma, das Baby wächst in der Mutter. Es entsteht aber aus einer Eizelle und einer Samenzelle. Beide geben etwas mit.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "12 Blätter mit Schreiblinien, Stifte"
+    }
+   ],
+   "kommentar": "Die Kinder sichern das Wichtigste in eigenen Sätzen für eine Person, die es anders sieht. Die Reserve lohnt sich, wenn das Blatt früh fertig ist."
+  },
+  "dida": {
+   "gegenwart": "Viele Kinder dieser Klasse erleben, dass eine Frau in der Nachbarschaft, eine Lehrerin oder eine Verwandte schwanger ist, oder sie fragen nach ihrer eigenen Geburt. Oft haben sie halbe Erklärungen aus Gesprächen und Medien. Die Frage, woher Babys kommen, ist deshalb längst da.",
+   "zukunft": "Auf den Begriffen Eizelle, Samenzelle, Befruchtung und Gebärmutter baut später die Sexualerziehung und Biologie auf, auch Verhütung und Verantwortung. Die Vorstellung, dass beide Eltern etwas mitgeben, ist die erste Grundlage für das Verstehen von Vererbung.",
+   "struktur": "Zwei Zellen, eine von der Frau und eine vom Mann, verbinden sich. Aus der befruchteten Eizelle wächst in der Gebärmutter in etwa 40 Wochen ein Kind, das sich dabei verändert. Am Ende zieht sich der Muskel zusammen, oder Ärztinnen und Ärzte holen das Kind durch eine Operation.",
+   "exemplar": "Die Schwangerschaft zeigt an einem Beispiel, dass Entwicklung Zeit braucht und in einer festen Reihenfolge geschieht. Das gilt auch für das Wachsen nach der Geburt und für viele Tiere, allerdings mit sehr verschiedenen Zeiten.",
+   "zugang": "Die Behauptung der Oma macht die eigene Vorstellung sichtbar. Die 4 m lange Schnur macht 40 Wochen zu einer begehbaren Strecke. Die erfundenen Frauen auf dem Blatt geben Gelegenheit, mit dem Wissen zu prüfen, ohne eigene Erlebnisse zu erzählen.",
+   "bildung": "Bildungsinhalt ist das Wissen, dass jeder Mensch aus zwei Zellen entstanden ist und eine lange Entwicklung durchlaufen hat. Die Kinder erfahren, dass man über den eigenen Körper und seine Herkunft ohne Scham, mit genauen Wörtern und mit Respekt vor Unterschieden sprechen kann.",
+   "reduktion": "Gezeigt werden Befruchtung, drei Drittel und die Geburt mit Kaiserschnitt. Verhütung, Fehlgeburt, Zwillinge und vorgeburtliche Untersuchungen bleiben für Nachfragen. Vom Bauplan wird nur gesagt, dass jeder Elternteil die Hälfte mitgibt. Die Wochen sind ungefähre Werte, deshalb heißt es „etwa“ und „meist“.",
+   "lernaufgabe": "„Wohin gehört euer Ereignis auf der Schnur, und warum?“ Die Gruppe muss eine Information lesen, eine Entscheidung treffen und sie vor der Klasse begründen. So entsteht die Zeitleiste als gemeinsames Werk, und jedes Kind kann sie am Ende auf dem Blatt prüfen.",
+   "methodik": "Die Fragenbox kommt zuerst, damit keine Frage aus Scham liegen bleibt. Die Zeugung wird vor der Schnur geklärt, denn ohne den Anfang hängt die Zeitleiste in der Luft. Die Geburt folgt in ruhiger Lehrererzählung und nicht durch Filme, weil Kinder dann nachfragen können und nichts Unerwartetes sehen.",
+   "diff": "Alle ordnen ein Ereignis und prüfen die Aussagen. Basis: Ereignis einem Drittel zuordnen mit Bildkarte, Begründung mündlich. Erweitert: Kalenderaufgabe mit Termin und schriftliche Begründung. Die Lehrkraft gibt die siebte Ereigniskarte und die Kalenderaufgabe an Gruppen, die ihre Karte schnell begründen.",
+   "schwierig": "Gekicher oder ein grobes Wort: ruhig wiederholen, welche Wörter wir benutzen, ohne das Kind vorzuführen. Ein Kind erzählt Privates: freundlich stoppen und später allein fragen. Ein Kind hält Woche 1 für den Tag der Befruchtung: an der Schnur auf die ersten zwei Klammern zeigen.",
+   "momente": "Bei der Abstimmung: Wie verteilen sich A, B und C? An der Schnur: Versteht ein Kind, warum die Befruchtung nicht bei null liegt? Beim Blatt: Nutzt es die Drittel, um die Aussage zur 8. Woche zu widerlegen? Beim Sprechen über die Geburt: Verwendet es die genauen Wörter?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Von der Befruchtung bis zur Geburt",
+   "s": {
+    "titel": "Von der Befruchtung bis zur Geburt",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Ein Baby entsteht, wenn sich eine **Eizelle** der Frau und eine **Samenzelle** des Mannes verbinden. Das heißt **Befruchtung**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Was passiert nacheinander? Schreibe die Zahlen 2 bis 6 in die Kästchen.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Nr.",
+       "Das passiert"
+      ],
+      [
+       "[5]",
+       "Die Wehen beginnen."
+      ],
+      [
+       "[3]",
+       "Die Mutter spürt deutlich, wie sich das Kind bewegt."
+      ],
+      [
+       "1",
+       "Eizelle und Samenzelle verbinden sich."
+      ],
+      [
+       "[6]",
+       "Das Kind wird geboren."
+      ],
+      [
+       "[2]",
+       "Die befruchtete Eizelle nistet sich in der Gebärmutter ein."
+      ],
+      [
+       "[4]",
+       "Das Kind dreht sich mit dem Kopf nach unten."
+      ]
+     ],
+     "zl": 7,
+     "sp": 2,
+     "kopf": true,
+     "zh": 8,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "18, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMTk2IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjE5NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjIwIiB5PSIzNCIgd2lkdGg9IjIyMSIgaGVpZ2h0PSI4OCIgcng9IjAiIGZpbGw9IiNmMmYyZjIiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjx0ZXh0IHg9IjEzMC41IiB5PSI1OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjEuIERyaXR0ZWw8L3RleHQ+PHRleHQgeD0iMTMwLjUiIHk9Ijg2IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+b2Z0IG3DvGRlPC90ZXh0Pjx0ZXh0IHg9IjEzMC41IiB5PSIxMTEiIGZvbnQtc2l6ZT0iMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxMTEiID51bmQgw7xiZWw8L3RleHQ+PHJlY3QgeD0iMjQxIiB5PSIzNCIgd2lkdGg9IjIzOCIgaGVpZ2h0PSI4OCIgcng9IjAiIGZpbGw9IiNkY2RjZGMiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjx0ZXh0IHg9IjM2MC4wIiB5PSI1OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjIuIERyaXR0ZWw8L3RleHQ+PHRleHQgeD0iMzYwLjAiIHk9Ijg2IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+QmV3ZWd1bmdlbjwvdGV4dD48dGV4dCB4PSIzNjAuMCIgeT0iMTExIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+c3DDvHJiYXI8L3RleHQ+PHJlY3QgeD0iNDc5IiB5PSIzNCIgd2lkdGg9IjIyMSIgaGVpZ2h0PSI4OCIgcng9IjAiIGZpbGw9IiNjNmM2YzYiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjx0ZXh0IHg9IjU4OS41IiB5PSI1OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjMuIERyaXR0ZWw8L3RleHQ+PHRleHQgeD0iNTg5LjUiIHk9Ijg2IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+d2lyZCBzY2huZWxsPC90ZXh0Pjx0ZXh0IHg9IjU4OS41IiB5PSIxMTEiIGZvbnQtc2l6ZT0iMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxMTEiID5ncsO2w59lcjwvdGV4dD48bGluZSB4MT0iMjAiIHkxPSIxMjIiIHgyPSIyMCIgeTI9IjE0MCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMzciIHkxPSIxMjIiIHgyPSIzNyIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNTQiIHkxPSIxMjIiIHgyPSI1NCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNzEiIHkxPSIxMjIiIHgyPSI3MSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iODgiIHkxPSIxMjIiIHgyPSI4OCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMTA1IiB5MT0iMTIyIiB4Mj0iMTA1IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIxMjIiIHkxPSIxMjIiIHgyPSIxMjIiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjEzOSIgeTE9IjEyMiIgeDI9IjEzOSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMTU2IiB5MT0iMTIyIiB4Mj0iMTU2IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIxNzMiIHkxPSIxMjIiIHgyPSIxNzMiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjE5MCIgeTE9IjEyMiIgeDI9IjE5MCIgeTI9IjE0MCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMjA3IiB5MT0iMTIyIiB4Mj0iMjA3IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIyMjQiIHkxPSIxMjIiIHgyPSIyMjQiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjI0MSIgeTE9IjEyMiIgeDI9IjI0MSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMjU4IiB5MT0iMTIyIiB4Mj0iMjU4IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIyNzUiIHkxPSIxMjIiIHgyPSIyNzUiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjI5MiIgeTE9IjEyMiIgeDI9IjI5MiIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMzA5IiB5MT0iMTIyIiB4Mj0iMzA5IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIzMjYiIHkxPSIxMjIiIHgyPSIzMjYiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjM0MyIgeTE9IjEyMiIgeDI9IjM0MyIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMzYwIiB5MT0iMTIyIiB4Mj0iMzYwIiB5Mj0iMTQwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIzNzciIHkxPSIxMjIiIHgyPSIzNzciIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjM5NCIgeTE9IjEyMiIgeDI9IjM5NCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNDExIiB5MT0iMTIyIiB4Mj0iNDExIiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI0MjgiIHkxPSIxMjIiIHgyPSI0MjgiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjQ0NSIgeTE9IjEyMiIgeDI9IjQ0NSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNDYyIiB5MT0iMTIyIiB4Mj0iNDYyIiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI0NzkiIHkxPSIxMjIiIHgyPSI0NzkiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjQ5NiIgeTE9IjEyMiIgeDI9IjQ5NiIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNTEzIiB5MT0iMTIyIiB4Mj0iNTEzIiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI1MzAiIHkxPSIxMjIiIHgyPSI1MzAiIHkyPSIxNDAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjU0NyIgeTE9IjEyMiIgeDI9IjU0NyIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNTY0IiB5MT0iMTIyIiB4Mj0iNTY0IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI1ODEiIHkxPSIxMjIiIHgyPSI1ODEiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjU5OCIgeTE9IjEyMiIgeDI9IjU5OCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNjE1IiB5MT0iMTIyIiB4Mj0iNjE1IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI2MzIiIHkxPSIxMjIiIHgyPSI2MzIiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjY0OSIgeTE9IjEyMiIgeDI9IjY0OSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNjY2IiB5MT0iMTIyIiB4Mj0iNjY2IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI2ODMiIHkxPSIxMjIiIHgyPSI2ODMiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjcwMCIgeTE9IjEyMiIgeDI9IjcwMCIgeTI9IjE0MCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48dGV4dCB4PSIyMCIgeT0iMTYzIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+MDwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjE2MyIgZm9udC1zaXplPSIyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgPjEwPC90ZXh0Pjx0ZXh0IHg9IjM2MCIgeT0iMTYzIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+MjA8L3RleHQ+PHRleHQgeD0iNTMwIiB5PSIxNjMiIGZvbnQtc2l6ZT0iMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxMTEiID4zMDwvdGV4dD48dGV4dCB4PSI3MDAiIHk9IjE2MyIgZm9udC1zaXplPSIyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgPjQwPC90ZXh0PjxsaW5lIHgxPSI1NCIgeTE9IjI1IiB4Mj0iNTQiIHkyPSIzNCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIC8+PHRleHQgeD0iNDYiIHk9IjIxIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxMTEiID5CZWZydWNodHVuZzwvdGV4dD48dGV4dCB4PSI3MDAiIHk9IjIyIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMTExIiA+R2VidXJ0PC90ZXh0Pjx0ZXh0IHg9IjM2MCIgeT0iMTg4IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+V29jaGU8L3RleHQ+PC9zdmc+",
+     "ratio": 0.2722,
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMTk2IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjE5NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjIwIiB5PSIzNCIgd2lkdGg9IjIyMSIgaGVpZ2h0PSI4OCIgcng9IjAiIGZpbGw9IiNmMmYyZjIiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjx0ZXh0IHg9IjEzMC41IiB5PSI1OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjEuIERyaXR0ZWw8L3RleHQ+PHRleHQgeD0iMTMwLjUiIHk9Ijg2IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+b2Z0IG3DvGRlPC90ZXh0Pjx0ZXh0IHg9IjEzMC41IiB5PSIxMTEiIGZvbnQtc2l6ZT0iMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxMTEiID51bmQgw7xiZWw8L3RleHQ+PHJlY3QgeD0iMjQxIiB5PSIzNCIgd2lkdGg9IjIzOCIgaGVpZ2h0PSI4OCIgcng9IjAiIGZpbGw9IiNkY2RjZGMiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjx0ZXh0IHg9IjM2MC4wIiB5PSI1OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjIuIERyaXR0ZWw8L3RleHQ+PHRleHQgeD0iMzYwLjAiIHk9Ijg2IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+QmV3ZWd1bmdlbjwvdGV4dD48dGV4dCB4PSIzNjAuMCIgeT0iMTExIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+c3DDvHJiYXI8L3RleHQ+PHJlY3QgeD0iNDc5IiB5PSIzNCIgd2lkdGg9IjIyMSIgaGVpZ2h0PSI4OCIgcng9IjAiIGZpbGw9IiNjNmM2YzYiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiAvPjx0ZXh0IHg9IjU4OS41IiB5PSI1OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjMuIERyaXR0ZWw8L3RleHQ+PHRleHQgeD0iNTg5LjUiIHk9Ijg2IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+d2lyZCBzY2huZWxsPC90ZXh0Pjx0ZXh0IHg9IjU4OS41IiB5PSIxMTEiIGZvbnQtc2l6ZT0iMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxMTEiID5ncsO2w59lcjwvdGV4dD48bGluZSB4MT0iMjAiIHkxPSIxMjIiIHgyPSIyMCIgeTI9IjE0MCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMzciIHkxPSIxMjIiIHgyPSIzNyIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNTQiIHkxPSIxMjIiIHgyPSI1NCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNzEiIHkxPSIxMjIiIHgyPSI3MSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iODgiIHkxPSIxMjIiIHgyPSI4OCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMTA1IiB5MT0iMTIyIiB4Mj0iMTA1IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIxMjIiIHkxPSIxMjIiIHgyPSIxMjIiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjEzOSIgeTE9IjEyMiIgeDI9IjEzOSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMTU2IiB5MT0iMTIyIiB4Mj0iMTU2IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIxNzMiIHkxPSIxMjIiIHgyPSIxNzMiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjE5MCIgeTE9IjEyMiIgeDI9IjE5MCIgeTI9IjE0MCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMjA3IiB5MT0iMTIyIiB4Mj0iMjA3IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIyMjQiIHkxPSIxMjIiIHgyPSIyMjQiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjI0MSIgeTE9IjEyMiIgeDI9IjI0MSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMjU4IiB5MT0iMTIyIiB4Mj0iMjU4IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIyNzUiIHkxPSIxMjIiIHgyPSIyNzUiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjI5MiIgeTE9IjEyMiIgeDI9IjI5MiIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMzA5IiB5MT0iMTIyIiB4Mj0iMzA5IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIzMjYiIHkxPSIxMjIiIHgyPSIzMjYiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjM0MyIgeTE9IjEyMiIgeDI9IjM0MyIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iMzYwIiB5MT0iMTIyIiB4Mj0iMzYwIiB5Mj0iMTQwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSIzNzciIHkxPSIxMjIiIHgyPSIzNzciIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjM5NCIgeTE9IjEyMiIgeDI9IjM5NCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNDExIiB5MT0iMTIyIiB4Mj0iNDExIiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI0MjgiIHkxPSIxMjIiIHgyPSI0MjgiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjQ0NSIgeTE9IjEyMiIgeDI9IjQ0NSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNDYyIiB5MT0iMTIyIiB4Mj0iNDYyIiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI0NzkiIHkxPSIxMjIiIHgyPSI0NzkiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjQ5NiIgeTE9IjEyMiIgeDI9IjQ5NiIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNTEzIiB5MT0iMTIyIiB4Mj0iNTEzIiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI1MzAiIHkxPSIxMjIiIHgyPSI1MzAiIHkyPSIxNDAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjU0NyIgeTE9IjEyMiIgeDI9IjU0NyIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNTY0IiB5MT0iMTIyIiB4Mj0iNTY0IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI1ODEiIHkxPSIxMjIiIHgyPSI1ODEiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjU5OCIgeTE9IjEyMiIgeDI9IjU5OCIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNjE1IiB5MT0iMTIyIiB4Mj0iNjE1IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI2MzIiIHkxPSIxMjIiIHgyPSI2MzIiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjY0OSIgeTE9IjEyMiIgeDI9IjY0OSIgeTI9IjEzMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNjY2IiB5MT0iMTIyIiB4Mj0iNjY2IiB5Mj0iMTMwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjxsaW5lIHgxPSI2ODMiIHkxPSIxMjIiIHgyPSI2ODMiIHkyPSIxMzAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PGxpbmUgeDE9IjcwMCIgeTE9IjEyMiIgeDI9IjcwMCIgeTI9IjE0MCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48dGV4dCB4PSIyMCIgeT0iMTYzIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+MDwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjE2MyIgZm9udC1zaXplPSIyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgPjEwPC90ZXh0Pjx0ZXh0IHg9IjM2MCIgeT0iMTYzIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+MjA8L3RleHQ+PHRleHQgeD0iNTMwIiB5PSIxNjMiIGZvbnQtc2l6ZT0iMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxMTEiID4zMDwvdGV4dD48dGV4dCB4PSI3MDAiIHk9IjE2MyIgZm9udC1zaXplPSIyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzExMSIgPjQwPC90ZXh0PjxsaW5lIHgxPSI1NCIgeTE9IjI1IiB4Mj0iNTQiIHkyPSIzNCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIC8+PHRleHQgeD0iNDYiIHk9IjIxIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxMTEiID5CZWZydWNodHVuZzwvdGV4dD48dGV4dCB4PSI3MDAiIHk9IjIyIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMTExIiA+R2VidXJ0PC90ZXh0Pjx0ZXh0IHg9IjM2MCIgeT0iMTg4IiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMTExIiA+V29jaGU8L3RleHQ+PGxpbmUgeDE9IjUyMSIgeTE9IjExNyIgeDI9IjUzOSIgeTI9IjEzNSIgc3Ryb2tlPSIjYzAwIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48bGluZSB4MT0iNTIxIiB5MT0iMTM1IiB4Mj0iNTM5IiB5Mj0iMTE3IiBzdHJva2U9IiNjMDAiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPjwvc3ZnPg==",
+       "ratio": 0.2722
+      }
+     ]
+    },
+    {
+     "anw": "Frau Kaya ist in der 30. Woche. Mache im Zeitstrahl ein Kreuz. Was ist wohl gerade mit dem Baby los? Wie lange dauert es noch?",
+     "loesung": "Es wird schnell größer und schwerer und dreht sich. Noch ungefähr 10 Wochen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Frau Berg sagt: „Ich bin in der 8. Woche. Mein Baby strampelt so stark, dass ich es deutlich spüre.“\nKann das sein? Begründe mit dem Zeitstrahl.",
+     "loesung": "Nein. Die 8. Woche ist im 1. Drittel. Bewegungen spürt man meist erst im 2. Drittel.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:sachunterricht/pubertaet#k4"
+  }
+ ]
+}

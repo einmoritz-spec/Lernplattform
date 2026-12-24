@@ -1,0 +1,578 @@
+{
+ "thema": "sachunterricht/zeit-kalender",
+ "titel": "Gestern, heute, morgen: Unsere Woche als Zug mit sieben Wagen",
+ "kurz": "Die Kinder bauen mit Wagenschildern die Woche als Zug, verschieben den Lokführer „heute“ und finden gestern und morgen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Wochentage in ihrer Reihenfolge ordnen und gestern, heute und morgen bestimmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-12",
+    "t": "sich in der Zeit unter Verwendung zutreffender Zeitbegriffe orientieren sowie Gegenwart, Vergangenheit und Zukunft unterscheiden,"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was gestern war und was morgen kommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Wagenschildern in der Gruppe",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die sieben Wochentage",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Farbe und Anfangsbuchstaben als Hilfe und mit dem Sprechvers",
+     "erw": "ohne Sprechvers und von einem beliebigen Wagen aus"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Wochenzug mit der Klammer",
+     "mass": "richtig",
+     "inhalt": "gestern und morgen zum Heute",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den Wagen davor und danach",
+     "erw": "auch mit „vorgestern“ und „übermorgen“ über das Wochenende"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Spiel mit dem Lokführer",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass nach dem Sonntag wieder der Montag kommt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit „Nach Sonntag kommt Montag“",
+     "erw": "mit dem Satz, warum gestern sich ändert, wenn heute weitergeht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was war gestern?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Was habt ihr gestern gemacht?“ Lässt drei bis vier Kinder erzählen. Niemand muss erzählen.\nGreift ein Erlebnis auf, das nicht gestern war (zum Beispiel Geburtstag letzte Woche), und fragt freundlich: „War das wirklich gestern?“\nLegt einen Zettel „irgendwann früher“ (mit einem langen Pfeil nach hinten) in die Mitte und sagt: „Heute bauen wir einen Zug. Er sagt uns, was gestern war.“",
+    "kinder": "Erzählen: „Gestern habe ich …“\nÜberlegen: „Nein, das war schon lange her.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Zettel mit Pfeil für früher"
+     }
+    ],
+    "kommentar": "Kinder verwenden „gestern“ oft für alles Vergangene. Das aufgegriffene Beispiel macht daraus eine echte Frage, ohne ein Kind zu belehren."
+   },
+   {
+    "phase": "Der Wochenzug",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die sieben Wagenschilder. Nennt den Tag, zeigt Farbe und Anfangsbuchstaben und gibt je ein Schild an ein Kind.\nSagt: „Stellt euch als Zug auf. Der erste Wagen ist Montag.“ Die anderen helfen.\nLässt den Sprechvers klatschen: „Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag, und dann geht es wieder los.“\nHolt den Sonntagswagen und fragt: „Wohin fährt der Zug nach Sonntag?“ Der Sonntag hängt wieder an den Montag: Der Zug wird zum Kreis.\nGibt die Schilder an sieben neue Kinder, dann an eine dritte Gruppe.",
+    "kinder": "Stellen sich nach dem Ruf der Klasse auf, korrigieren sich gegenseitig.\nSprechen den Vers mit Klatschen.\nSagen: „Er hängt sich wieder an den Montag.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wagenschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "7 Schnüre zum Umhängen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sprechvers"
+     }
+    ],
+    "kommentar": "Die Reihenfolge wird mit dem Körper erlebt. Der Kreis zeigt, dass die Woche nicht endet. Drei Durchgänge geben fast allen Kindern eine Rolle."
+   },
+   {
+    "phase": "Der Lokführer heißt „heute“",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt den Zug am Boden aus. Ein Kind trägt die Lokführer-Mütze mit „heute“ und steht am Mittwoch.\nFragt: „Wo ist gestern? Wo ist morgen?“ Der Lokführer rückt weiter, auch über Samstag und Sonntag. Jedes Mal fragt die Lehrkraft neu.\nGibt jedem Paar einen kleinen Zug aus sieben Wagen und eine Klammer (k2). Sagt: „Setzt die Klammer auf heute. Zeigt gestern und morgen. Dann rückt weiter.“\nHört zu und fragt: „Warum ist gestern jetzt ein anderer Wagen?“",
+    "kinder": "Zeigen den Wagen davor und danach.\nRücken die Klammer weiter und sagen: „Jetzt ist Dienstag gestern.“\nEntdecken: „Nach Sonntag kommt Montag.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lokführer-Mütze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kleine Züge"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Wäscheklammern"
+     }
+    ],
+    "kommentar": "Der bewegte Lokführer zeigt, dass gestern und morgen sich mit dem Heute verschieben. Jedes Paar handelt dabei selbst.",
+    "auftrag": [
+     "11 Minuten",
+     "Setz die Klammer auf heute und zeig gestern und morgen.",
+     "Zu zweit, abwechselnd",
+     "Farben und Buchstaben der Wagen",
+     "Fertig, wenn ihr dreimal weitergerückt seid.",
+     "Partner prüft",
+     "Kleiner Wochenzug"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigen auf den Wagen vor und hinter der Klammer und sagen „gestern“ und „morgen“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fragen sich gegenseitig: „Was ist übermorgen?“ und prüfen über das Wochenende hinweg."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Wochenblatt",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt das Blatt aus, liest Aufgabe 1 vor, zeigt Gelb und Grün und macht am großen Zug vor: „Heute ist Mittwoch.“\nLiest die weiteren Aufgaben erst vor, wenn die erste fertig ist. Zeigt dabei immer zuerst auf den Wagen mit der dicken Umrandung.\nLässt die Paare am Ende ihre Farben vergleichen.",
+    "kinder": "Malen gestern gelb und morgen grün an.\nSchnelle bearbeiten die Aufgaben 2 und 3.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte Gelb, Grün, Rot"
+     }
+    ],
+    "kommentar": "Das Blatt sichert, was am Zug erlebt wurde. Die Reihenfolge der Aufgaben steigert sich: in der Mitte, am Rand der Woche, rückwärts gedacht.",
+    "auftrag": [
+     "9 Minuten",
+     "Male gestern und morgen an.",
+     "Jedes Kind für sich",
+     "Vorlesen, großer Zug",
+     "Fertig, wenn Aufgabe 1 angemalt ist.",
+     "Partner vergleicht Farben",
+     "Blatt „Gestern, heute, morgen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malen Aufgabe 1, die Lehrkraft zeigt am Zug mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malen auch Aufgabe 2 und 3 und erzählen, wie sie bei „Morgen ist Freitag“ gedacht haben."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Rätsel im Zug",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt den Zug auf und fragt: „Morgen ist Montag. Welcher Tag ist heute?“\nLässt die Kinder die Antwort leise ihrem Partner sagen und dann gemeinsam zeigen.\nFragt: „Wie heißt euer Lieblingstag? Wo steht er im Zug?“\nDaumenprobe: „Ich kann sagen, was gestern war und was morgen kommt.“",
+    "kinder": "Sagen: „Heute ist Sonntag.“\nZeigen auf den Wagen ihres Lieblingstags.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wagenzug am Boden"
+     }
+    ],
+    "kommentar": "Das Rätsel verlangt rückwärts zu denken und zeigt, ob die Kreisordnung sitzt. Der Lieblingstag verbindet die Ordnung mit dem eigenen Leben."
+   }
+  ],
+  "material": "7 große Wagenschilder mit Schnur (k1), 12 kleine Züge und 12 Wäscheklammern (k2)\n1 Mütze mit dem Wort „heute“ und einer gemalten Sonne\nje Kind Blatt b1, Buntstifte Gelb, Grün, Rot\n1 Zettel mit Pfeil für „früher“",
+  "notizen": "Plan B\n– Weniger Platz: Zug als Reihe auf dem Boden mit den Schildern, Kinder zeigen mit dem Finger.\n– Zeit knapp: nur Aufgabe 1 vom Blatt.\nErwartetes Ergebnis\n– Aufgabe 1: gestern Di, morgen Do. Aufgabe 2: gestern Sa, morgen Mo. Aufgabe 3: heute Do, gestern Mi.\nOrganisation\n– Die kleinen Züge vorher als Streifen zusammenkleben, Montag links.",
+  "sachanalyse": "Die Woche als Ordnung\n– Die Woche hat sieben Tage [[taenzer14 97]]\n– Sekunde, Minute, Stunde und Woche sind Einteilungen, die Menschen festgelegt haben [[taenzer14 164]]\n– Stundenplan, Wochenplan und Kalender sind Instrumente, um Zeit einzuteilen [[lpslsa26 20]]\n– Feste Abläufe in der Schule helfen, Zeit zu ordnen, etwa ein kleiner Höhepunkt an jedem Tag der Woche [[taenzer14 20–21]]\nZeit sichtbar machen\n– Für die Zeit haben wir kein Sinnesorgan, darum brauchen wir Hilfen wie Zeichen, Symbole und räumliche Modelle [[taenzer14 11]]\n– Grundschulkindern sind aus dem Alltag zuerst wiederkehrende Abläufe vertraut, etwa Tages- und Wochenablauf [[taenzer14 176]]\nWas Kinder mitbringen\n– Schon mit sieben Jahren konnten Kinder in Untersuchungen Abbildungen mit Wochentagen und Monaten sortieren [[taenzer14 33]]\n– Wie weit ein Kind ist, hängt mehr von seinen Erfahrungen ab als vom Alter [[taenzer14 33]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Wochentage aus dem Alltag und die Farben Gelb, Grün und Rot.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Farben Gelb, Grün und Rot unterscheiden",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd handeln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Sprechvers mitsprechen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "„Gestern“ heißt irgendwann früher."
+    },
+    {
+     "t": "Nach Sonntag ist die Woche zu Ende und nichts kommt mehr."
+    },
+    {
+     "t": "Heute ist immer Montag, weil die Woche da anfängt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeigen statt Sprechen, Farbe und Buchstaben",
+     "art": "diff"
+    },
+    {
+     "t": "Vorgestern und übermorgen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wochentagsnamen gemeinsam sprechen, gestern und morgen mit Geste",
+     "art": "sprache"
+    },
+    {
+     "t": "Wagenschilder farbig drucken und laminieren",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Wagenschildern in der Gruppe in der richtigen Reihenfolge die sieben Wochentage ordnen.",
+   "Der Schüler kann am eigenen Wochenzug mit der Klammer richtig gestern und morgen zum Heute bestimmen.",
+   "Der Schüler kann beim Spiel mit dem Lokführer mit eigenen Worten erklären, dass nach dem Sonntag wieder der Montag kommt."
+  ],
+  "vorher": [
+   {
+    "t": "Wagenschilder und kleine Züge farbig drucken",
+    "tage": 3
+   },
+   {
+    "t": "Kleine Züge ausschneiden und je sieben Wagen in richtiger Folge auf einen Streifen kleben",
+    "tage": 2
+   },
+   {
+    "t": "Schnüre an die großen Schilder knoten, Lokführer-Mütze basteln",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wagenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Montag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%23f4c20d'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3EMo%3C/text%3E%3C/svg%3E"
+     },
+     {
+      "v": "Dienstag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%23e8710a'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3EDi%3C/text%3E%3C/svg%3E"
+     },
+     {
+      "v": "Mittwoch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%23d93025'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3EMi%3C/text%3E%3C/svg%3E"
+     },
+     {
+      "v": "Donnerstag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%239334e6'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3EDo%3C/text%3E%3C/svg%3E"
+     },
+     {
+      "v": "Freitag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%231a73e8'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3EFr%3C/text%3E%3C/svg%3E"
+     },
+     {
+      "v": "Samstag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%23188038'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3ESa%3C/text%3E%3C/svg%3E"
+     },
+     {
+      "v": "Sonntag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%23777777'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3ESo%3C/text%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kleine Züge für die Paare",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Mo",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%23f4c20d'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3EMo%3C/text%3E%3C/svg%3E"
+     },
+     {
+      "v": "Di",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%23e8710a'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3EDi%3C/text%3E%3C/svg%3E"
+     },
+     {
+      "v": "Mi",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%23d93025'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3EMi%3C/text%3E%3C/svg%3E"
+     },
+     {
+      "v": "Do",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%239334e6'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3EDo%3C/text%3E%3C/svg%3E"
+     },
+     {
+      "v": "Fr",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%231a73e8'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3EFr%3C/text%3E%3C/svg%3E"
+     },
+     {
+      "v": "Sa",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%23188038'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3ESa%3C/text%3E%3C/svg%3E"
+     },
+     {
+      "v": "So",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%23777777'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3ESo%3C/text%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sprechvers",
+    "art": "text",
+    "text": "Montag, Dienstag, Mittwoch,\nDonnerstag, Freitag,\nSamstag, Sonntag,\nund dann geht es wieder los."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Tage weiter",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Ruft: „Heute ist Freitag. Was ist übermorgen?“ Die Paare setzen die Klammer und zeigen.\nLässt die Kinder selbst eine solche Frage stellen.",
+   "kinder": "Zählen zwei Wagen weiter und kommen bei Sonntag an.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Kleine Züge"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Blatt früh fertig ist. Die Kinder übertragen die Ordnung auf zwei Schritte."
+  },
+  "dida": {
+   "exemplar": "Der Wochenzug steht für alle Ordnungen, die sich wiederholen: die Monate, die Jahreszeiten, den Tageslauf. Am kleinen Kreis von sieben Tagen erleben die Kinder, dass nach dem Ende wieder der Anfang kommt.",
+   "gegenwart": "Die Kinder fragen oft, wann Sporttag ist, wann Wochenende ist oder was morgen passiert. Sie sagen „gestern“ auch für Dinge, die lange zurückliegen. Der Zug gibt ihren Fragen eine Antwort, die man sehen kann.",
+   "zukunft": "Auf der Wochenordnung bauen später Monatskalender, Stundenplan und Zeitleiste auf. Auch das Planen, etwa „in zwei Tagen“, braucht die Sicherheit mit den Wochentagen.",
+   "struktur": "Die sieben Tage haben eine feste Reihenfolge. Nach dem Sonntag beginnt die Folge neu. „Gestern“, „heute“ und „morgen“ sind keine Tage, sondern Stellen neben dem Tag, der gerade ist, und sie wandern mit.",
+   "zugang": "Die Frage nach dem Gestern trifft einen echten Sprachgebrauch. An Farbe und Anfangsbuchstaben erkennen die Kinder die Wagen wieder, ohne ganze Wörter lesen zu müssen. Der Lokführer, der weiterrückt, macht das Verschieben von gestern und morgen sichtbar.",
+   "bildung": "Die Kinder erfahren, dass Zeit geordnet ist und dass alle dieselbe Ordnung teilen. Sie erleben sich als Menschen, die sich in dieser Ordnung zurechtfinden und anderen sagen können, was war und was kommt.",
+   "reduktion": "Ausgewählt sind die sieben Wochentage, gestern, heute und morgen. Monate, Uhrzeiten, Feiertage und die Herkunft der Woche bleiben weg. „Vorgestern“ und „übermorgen“ kommen nur für schnelle Kinder. Die Reihe beginnt am Montag, weil der Schulkalender so aufgebaut ist.",
+   "lernaufgabe": "„Setz die Klammer auf heute und zeig gestern und morgen. Dann rück weiter.“ Die Aufgabe ist einfach im Handeln und verlangt doch, jedes Mal neu zu denken. Am Wochenende zeigt sich, ob die Kreisordnung verstanden ist.",
+   "methodik": "Zuerst ein großer Zug mit dem Körper, dann ein kleiner Zug in der Hand, erst dann das Blatt. So geht die Ordnung vom Raum auf das Papier. Die Paare arbeiten gleichzeitig, während im großen Zug nur sieben Kinder eine Rolle haben. Das Blatt ist vorbereitet und wird vorgelesen.",
+   "diff": "Alle stehen im Zug, spielen mit der Klammer und malen. Basis: Zeigen statt Sprechen, nur Aufgabe 1. Erweitert: vorgestern und übermorgen, Aufgaben 2 und 3, Erklärung zur Rückwärtsfrage. Die Lehrkraft entscheidet am Zug: Wer die Nachbarwagen sicher zeigt, bekommt die weiteren Fragen.",
+   "schwierig": "Die Reihenfolge wird im Vers geleiert, aber nicht gezeigt: Wagen einzeln antippen lassen. Gestern und morgen werden vertauscht: am Zug ein Pfeil für die Fahrtrichtung legen. Kinder mit anderer Erstsprache kennen die Tagesnamen noch nicht: Farbe und Anfangsbuchstabe genügen zum Zeigen, die Namen sprechen alle gemeinsam.",
+   "momente": "Beim Aufstellen: Hilft das Kind anderen, ihren Platz zu finden? Mit der Klammer: Zeigt es „gestern“ vor dem Heute, ohne zu zählen? Am Wochenende: Geht es von So weiter nach Mo? Im Rätsel: Denkt es rückwärts oder rät es?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Gestern, heute, morgen",
+   "s": {
+    "titel": "Gestern, heute, morgen",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: Gelb, Grün und Rot.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Heute ist Mittwoch. Male gestern gelb und morgen grün.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPk1vPC90ZXh0PjxyZWN0IHg9JzEzMicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PScxOTInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5EaTwvdGV4dD48cmVjdCB4PScyNjAnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc5Jy8+PHRleHQgeD0nMzIwJyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+TWk8L3RleHQ+PHRleHQgeD0nMzIwJyB5PScxNjAnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdib2xkJz5oZXV0ZTwvdGV4dD48cmVjdCB4PSczODgnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNDQ4JyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+RG88L3RleHQ+PHJlY3QgeD0nNTE2JyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzU3NicgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkZyPC90ZXh0PjxyZWN0IHg9JzY0NCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc3MDQnIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5TYTwvdGV4dD48cmVjdCB4PSc3NzInIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nODMyJyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+U288L3RleHQ+PC9zdmc+",
+     "ratio": 0.1911,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPk1vPC90ZXh0PjxyZWN0IHg9JzEzMicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZTI3YScgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PScxOTInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5EaTwvdGV4dD48dGV4dCB4PScxOTInIHk9JzE2MCcgZm9udC1zaXplPSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+Z2VzdGVybjwvdGV4dD48cmVjdCB4PScyNjAnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc5Jy8+PHRleHQgeD0nMzIwJyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+TWk8L3RleHQ+PHRleHQgeD0nMzIwJyB5PScxNjAnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdib2xkJz5oZXV0ZTwvdGV4dD48cmVjdCB4PSczODgnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyM4ZmQwOGYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNDQ4JyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+RG88L3RleHQ+PHRleHQgeD0nNDQ4JyB5PScxNjAnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPm1vcmdlbjwvdGV4dD48cmVjdCB4PSc1MTYnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNTc2JyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+RnI8L3RleHQ+PHJlY3QgeD0nNjQ0JyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzcwNCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPlNhPC90ZXh0PjxyZWN0IHg9Jzc3MicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc4MzInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5TbzwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.1911
+      }
+     ]
+    },
+    {
+     "anw": "Heute ist Sonntag. Male gestern gelb und morgen grün.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPk1vPC90ZXh0PjxyZWN0IHg9JzEzMicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PScxOTInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5EaTwvdGV4dD48cmVjdCB4PScyNjAnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMzIwJyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+TWk8L3RleHQ+PHJlY3QgeD0nMzg4JyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzQ0OCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkRvPC90ZXh0PjxyZWN0IHg9JzUxNicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc1NzYnIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5GcjwvdGV4dD48cmVjdCB4PSc2NDQnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNzA0JyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+U2E8L3RleHQ+PHJlY3QgeD0nNzcyJyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nOScvPjx0ZXh0IHg9JzgzMicgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPlNvPC90ZXh0Pjx0ZXh0IHg9JzgzMicgeT0nMTYwJyBmb250LXNpemU9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nYm9sZCc+aGV1dGU8L3RleHQ+PC9zdmc+",
+     "ratio": 0.1911,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nIzhmZDA4Zicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPk1vPC90ZXh0Pjx0ZXh0IHg9JzY0JyB5PScxNjAnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPm1vcmdlbjwvdGV4dD48cmVjdCB4PScxMzInIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMTkyJyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+RGk8L3RleHQ+PHJlY3QgeD0nMjYwJyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzMyMCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPk1pPC90ZXh0PjxyZWN0IHg9JzM4OCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc0NDgnIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5EbzwvdGV4dD48cmVjdCB4PSc1MTYnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNTc2JyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+RnI8L3RleHQ+PHJlY3QgeD0nNjQ0JyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZlMjdhJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzcwNCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPlNhPC90ZXh0Pjx0ZXh0IHg9JzcwNCcgeT0nMTYwJyBmb250LXNpemU9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5nZXN0ZXJuPC90ZXh0PjxyZWN0IHg9Jzc3MicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzknLz48dGV4dCB4PSc4MzInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5TbzwvdGV4dD48dGV4dCB4PSc4MzInIHk9JzE2MCcgZm9udC1zaXplPSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J2JvbGQnPmhldXRlPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.1911
+      }
+     ]
+    },
+    {
+     "anw": "Morgen ist Freitag. Male heute rot und gestern gelb.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPk1vPC90ZXh0PjxyZWN0IHg9JzEzMicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PScxOTInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5EaTwvdGV4dD48cmVjdCB4PScyNjAnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMzIwJyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+TWk8L3RleHQ+PHJlY3QgeD0nMzg4JyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzQ0OCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkRvPC90ZXh0PjxyZWN0IHg9JzUxNicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzknLz48dGV4dCB4PSc1NzYnIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5GcjwvdGV4dD48dGV4dCB4PSc1NzYnIHk9JzE2MCcgZm9udC1zaXplPSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J2JvbGQnPm1vcmdlbjwvdGV4dD48cmVjdCB4PSc2NDQnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNzA0JyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+U2E8L3RleHQ+PHJlY3QgeD0nNzcyJyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzgzMicgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPlNvPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.1911,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPk1vPC90ZXh0PjxyZWN0IHg9JzEzMicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PScxOTInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5EaTwvdGV4dD48cmVjdCB4PScyNjAnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmUyN2EnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMzIwJyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+TWk8L3RleHQ+PHRleHQgeD0nMzIwJyB5PScxNjAnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPmdlc3Rlcm48L3RleHQ+PHJlY3QgeD0nMzg4JyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZjI5YThlJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzQ0OCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPkRvPC90ZXh0Pjx0ZXh0IHg9JzQ0OCcgeT0nMTYwJyBmb250LXNpemU9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5oZXV0ZTwvdGV4dD48cmVjdCB4PSc1MTYnIHk9JzYnIHdpZHRoPScxMjAnIGhlaWdodD0nMTA4JyByeD0nMTInIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzAwMCcgc3Ryb2tlLXdpZHRoPSc5Jy8+PHRleHQgeD0nNTc2JyB5PSc3OCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzAwMCcgZm9udC13ZWlnaHQ9J25vcm1hbCc+RnI8L3RleHQ+PHRleHQgeD0nNTc2JyB5PScxNjAnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdib2xkJz5tb3JnZW48L3RleHQ+PHJlY3QgeD0nNjQ0JyB5PSc2JyB3aWR0aD0nMTIwJyBoZWlnaHQ9JzEwOCcgcng9JzEyJyBmaWxsPScjZmZmJyBzdHJva2U9JyMwMDAnIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzcwNCcgeT0nNzgnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMwMDAnIGZvbnQtd2VpZ2h0PSdub3JtYWwnPlNhPC90ZXh0PjxyZWN0IHg9Jzc3MicgeT0nNicgd2lkdGg9JzEyMCcgaGVpZ2h0PScxMDgnIHJ4PScxMicgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMDAwJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc4MzInIHk9Jzc4JyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMDAwJyBmb250LXdlaWdodD0nbm9ybWFsJz5TbzwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.1911
+      }
+     ]
+    }
+   ],
+   "von": "ab:sachunterricht/zeit-kalender#k1"
+  }
+ ]
+}

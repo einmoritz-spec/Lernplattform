@@ -1,0 +1,655 @@
+{
+ "thema": "deutsch/anlaute",
+ "titel": "Kein Haus ohne König: In jeder Silbe steckt ein Selbstlaut",
+ "kurz": "Die Kinder singen die Selbstlaute, klatschen Silben, legen Kronen und setzen auf dem Blatt den fehlenden Silbenkönig ein.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "In jeder Silbe den Selbstlaut als Kern finden und mit den Fachwörtern Silbe und Selbstlaut benennen",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-fachwortschatz",
+    "t": "Selbstlaut/Vokal, Mitlaut/Konsonant, Umlaut, Zwielaut"
+   }
+  },
+  "grobziel2": "Wörter in Silben klatschen und die Silben hörbar machen",
+  "grobMeta2": {
+   "th": [
+    "methode"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-5",
+    "t": "Silben rhythmisch darstellen, schwingen und laufen"
+   }
+  },
+  "kinderziel": "Heute suche ich in jeder Silbe den König.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Singen von A, E, I, O und U",
+     "mass": "durch Vergleichen von Mund und Ton",
+     "inhalt": "fünf Selbstlaute als Silbenkönige",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die passende Königskarte",
+     "erw": "mit einem Vergleich zu M und S"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Wörtern mit zwei und drei Silben",
+     "mass": "im Takt beim Klatschen",
+     "inhalt": "die Silben",
+     "op": "klatschen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Silben und Vormachen",
+     "erw": "mit drei Silben und dem Schwingen der Arme"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Blatt mit Bild und Lücken",
+     "mass": "passend zum Bild",
+     "inhalt": "den Silbenkönig",
+     "op": "einsetzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit a oder o und vorgezeichneten Bögen",
+     "erw": "mit zwei Königen je Wort, dem leisen e und dem Doppelkönig Au"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem Wort mit Lücke",
+     "mass": "durch Zeigen oder in einem Satz",
+     "inhalt": "",
+     "op": "zeigen",
+     "nach": "dass jede Silbe einen König braucht"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der Krone in die Lücke",
+     "erw": "mit dem Satz „Ohne König kann ich das nicht lesen“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Wer kann das lesen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Brainstorming"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Karte mit dem Hut und den Buchstaben H und t, dazwischen eine Lücke. Liest übertrieben: „h … t“. Wartet.\nFragt: „Was fehlt, damit man Hut lesen kann?“ Legt die Krone in die Lücke, dann die Karte mit dem U.\nLiest jetzt: „Hut“. Macht dasselbe mit dem Bus.\nSagt: „Der König heißt Selbstlaut. Heute suchen wir in jeder Silbe den König.“ Zeigt die Krone als Stundenziel.",
+    "kinder": "Hören das Stottern, lachen und rufen: „Hut!“ „Da fehlt was.“\nSchauen auf die Lücke und raten: „Ein U.“ „Ein o?“\nSprechen „Hut“ und „Bus“ nach und setzen beim Vokal den Mund auf.",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Lückenkarten zum Einstieg",
+      "ref": "k1"
+     },
+     {
+      "typ": "karten",
+      "name": "Kronen",
+      "ref": "k3"
+     },
+     {
+      "typ": "karten",
+      "name": "Königsbuchstaben",
+      "ref": "k4"
+     }
+    ],
+    "kommentar": "Das Wort ohne König lässt sich nicht lesen. Die Kinder spüren das Problem, bevor es einen Namen hat.",
+    "kommentarAp": "Das übertriebene Stottern bringt alle zum Lachen und lädt zum Helfen ein."
+   },
+   {
+    "phase": "Verstehensphase 1: Könige singen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die fünf Königskarten A, E, I, O, U in die Mitte.\nSingt mit den Kindern jeden Laut lang: „Mund auf, die Stimme klingt.“ Zeigt auf den eigenen Mund.\nSummt M und zischt S: „Ist der Mund offen?“\nSpielt: Bei einem König stehen die Kinder auf und machen eine Krone mit den Händen, sonst bleiben sie sitzen. Ruft: a, m, o, s, u, t, i, e.",
+    "kinder": "Singen a, e, i, o, u mit langem Atem und legen die Hand an den Hals.\nMerken: Bei M ist der Mund zu, bei S zischt nur die Luft.\nStehen bei Königen auf und bleiben bei m, s und t sitzen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Königsbuchstaben",
+      "ref": "k4"
+     },
+     {
+      "typ": "karten",
+      "name": "Vergleichsbuchstaben M, S, T",
+      "ref": "k5"
+     }
+    ],
+    "kommentar": "Offener Mund und klingende Stimme sind Merkmale, die ein Kind an sich selbst prüfen kann.",
+    "kommentarAp": "Aufstehen und Hände zur Krone geben dem Bewegungsdrang Raum, jedes Kind antwortet gleichzeitig."
+   },
+   {
+    "phase": "Verstehensphase 2: Jede Silbe, eine Krone",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt die Silbenkarten Nase, Sofa und Banane. Klatscht „Na-se“ vor und legt mit zwei Fingern zwei Bögen auf den Boden.\nSagt: „Jede Silbe bekommt genau eine Krone. Wer findet den König in Na?“\nLässt je ein Kind eine Krone auf den passenden Buchstaben legen: Na und se, So und fa, Ba, na und ne.\nZeigt am Ende den Eimer mit der Karte Ei: „Zwei Buchstaben, aber nur eine Krone. Das ist ein Doppelkönig.“ Bei Auto ist es Au.",
+    "kinder": "Klatschen mit, zählen die Silben und legen Kronen: „a in Na, e in se.“\nHören beim leisen e in se: „Das hört man fast nicht, aber es steht da.“\nStaunen beim Doppelkönig: „E und i wohnen zusammen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Silbenkarten",
+      "ref": "k2"
+     },
+     {
+      "typ": "karten",
+      "name": "Kronen",
+      "ref": "k3"
+     }
+    ],
+    "kommentar": "Die Krone liegt am Buchstaben, so wird aus dem Klatschen der Blick auf die Schrift.",
+    "kommentarAp": "Jedes Kind, das möchte, darf eine Krone legen. Ein Fehler wird gemeinsam geklatscht und geprüft."
+   },
+   {
+    "phase": "Verstehensphase 3: Könige einsetzen",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt an einer Beispielzeile: Bild anschauen, Wort sprechen, klatschen, König in die Lücke schreiben.\nTeilt Blatt und je Paar einen Satz Königskarten aus. Sagt: „Erst legen, dann schreiben.“\nGeht herum, spricht mit den Kindern gedehnt „Naaa-se“ und fragt: „Welchen König hörst du?“\nRuft nach zehn Minuten zum Vergleichen mit dem Partner.",
+    "kinder": "Sagen das Bildwort, klatschen die Silben und legen eine Königskarte in die Lücke.\nSchreiben den Buchstaben in das Kästchen und fahren oder malen die Bögen.\nVergleichen mit dem Nachbarkind und lesen die Wörter gemeinsam.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "name": "Wo ist der König?",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "name": "Könige für Profis",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "name": "Königsbuchstaben für die Paare",
+      "ref": "k6"
+     }
+    ],
+    "kommentar": "Das Legen vor dem Schreiben lässt jedes Kind ausprobieren, ohne etwas durchstreichen zu müssen.",
+    "kommentarAp": "Jedes Kind bestimmt sein Tempo. Am Ende zeigt jedes Kind mindestens ein fertiges Wort, das zählt.",
+    "auftrag": [
+     "12 Minuten",
+     "Klatsche, lege den König in die Lücke und schreibe ihn.",
+     "Allein, dann zu zweit vergleichen",
+     "Königskarten, Kronen, Lehrkraft spricht mit",
+     "Fertig, wenn in jeder Lücke ein König steht.",
+     "Partnerkind liest die Wörter mit",
+     "Blatt mit Bildern und Lücken"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt das Blatt „Wo ist der König?“ mit den Königen a und o. Die Bögen sind gepunktet, das leise e steht schon da."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt das Blatt „Könige für Profis“ mit Hut, Gabel, Lupe und Auto: Alle Könige fehlen, das leise e muss gehört und geschrieben werden, die Bögen malt man selbst."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Kein Haus ohne König",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Legt die Karte mit H und t noch einmal hin: „Wer braucht hier Hilfe, und welche?“\nLässt zwei Kinder ein Wort vom Blatt klatschen und den König zeigen.\nFragt: „Was passiert, wenn man den König wegnimmt?“\nNennt kurz: „Auch Ä, Ö und Ü tragen Kronen.“ Smiley zeigen: „Ich habe in jede Silbe einen König gesetzt.“",
+    "kinder": "Antworten: „Ein U.“\nKlatschen „Ga-bel“ und zeigen die zwei Könige.\nSagen: „Dann kann man es nicht lesen.“\nZeigen ihr Smiley mit den Fingern im Gesicht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Lückenkarten zum Einstieg",
+      "ref": "k1"
+     },
+     {
+      "typ": "karten",
+      "name": "Königsbuchstaben",
+      "ref": "k4"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf das Anfangsproblem zeigt, dass jetzt alle die Lücke füllen können.",
+    "kommentarAp": "Wer ein Wort vorklatschen möchte, meldet sich selbst. Niemand wird vor allen geprüft."
+   }
+  ],
+  "material": "Je Kind 1 Blatt (Basis oder Erweitert), Bleistift; je Paar 1 Satz kleine Königsbuchstaben; Tafel und Kreide; 1 Kronenklammer oder Kronenkarten; Ablagetuch für die Silbenkarten",
+  "notizen": "Plan B\n– Aufstehen wird unruhig: Kinder zeigen die Krone im Sitzen mit den Händen.\n– Die Zeit reicht nicht: Vom Blatt zählen zwei Zeilen, die Reflexion beginnt pünktlich.\nErwartete Ergebnisse\n– Basis: Rad a, Nase a, Hose o, Sofa o und a.\n– Erweitert: Hut u, Gabel a und e, Lupe u und e, Auto Au und o.\nOrganisation\n– Basisblätter und Profiblätter vor der Stunde getrennt stapeln. Kinder mit wenig Deutsch sprechen die Bildwörter vorher mit: Rad, Nase, Hose, Sofa, Hut, Gabel, Lupe, Auto.\nSicherheit\n– Beim Aufstehen Stühle zurückschieben, Sitzkreis frei von Ranzen.",
+  "sachanalyse": "Silbe und Selbstlaut\n– Kinder untersuchen Laute und Silben in Wörtern und lernen Begriffe wie Selbstlaut, Umlaut, Lautpaar und Silbe [[lpdlsa26 23]]\n– Man artikuliert nicht Laut für Laut, sondern in Silben als rhythmischer Einheit [[betzdroll20 40]]\n– Jede Silbe hat einen Silbenkern, in der Schreibung steht dort immer ein Vokalzeichen [[kmkgram]]\n– In der geschriebenen Silbe steht im Kern immer ein Vokalbuchstabe, in der gesprochenen kann er in schwachen Silben fehlen [[bredel11 232]]\n– Eine Silbe ohne Konsonant am Ende heißt offen, mit Konsonant am Ende geschlossen [[betzdroll20 41]]\n– Fibeln zeigen den Silbenkern kindgemäß als König der Silbe [[schruender13 34]]\nSchwierigkeiten\n– Den schwachen Laut am Ende, wie in Vase, hören Kinder oft nicht und lassen ihn weg [[schruender13 19]]\n– Skelettschreibungen wie MS für Maus gehören zu einer frühen Stufe des Schreibens [[valt97 80]]\n– Der Kern hat die größte Schallfülle, zum Vokal hin öffnet sich der Mund [[betzdroll20 42–43]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Buchstaben A, E, I, O, U und einige Mitlaute und können einfache Bildwörter nennen. Silben klatschen haben sie schon erlebt. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Bildwörter erkennen und nachsprechen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Silben mit der Lehrkraft klatschen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einzelne Buchstaben in Kästchen schreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn ich die Mitlaute schreibe, ist das Wort fertig.",
+     "b": [
+      "valt97",
+      "80"
+     ]
+    },
+    {
+     "t": "Das e am Ende hört man nicht, also gehört es nicht dazu.",
+     "b": [
+      "schruender13",
+      "19"
+     ]
+    },
+    {
+     "t": "Jeder Buchstabe ist ein eigener Laut, auch Au."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Könige a und o mit gepunkteten Bögen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Alle Könige und freie Bögen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Bildwörter vorher gemeinsam sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Große Karten zum Legen, kleine für die Paare",
+     "art": "material"
+    },
+    {
+     "t": "Sitzkreis frei räumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Lückenkarten, Silbenkarten, Kronen und Königsbuchstaben drucken und schneiden, je Paar einen Satz kleine Königsbuchstaben in eine Tüte",
+    "tage": 2
+   },
+   {
+    "t": "Blätter kopieren, zwei Stapel: Basis und Erweitert",
+    "tage": 1
+   },
+   {
+    "t": "Stuhlkreis vorbereiten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Lückenkarten zum Einstieg",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "H   t",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M40 104V50Q40 34 60 34H100Q120 34 120 50V104M10 104H150Q150 120 130 120H30Q10 120 10 104ZM40 86H120'/></svg>"
+     },
+     {
+      "v": "B   s",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 40Q10 28 22 28H138Q150 28 150 40V116H10Z'/><path d='M24 44H56V72H24ZM64 44H96V72H64ZM104 44H136V72H104Z'/><circle cx='42' cy='120' r='14'/><circle cx='118' cy='120' r='14'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Silbenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Na  se",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M40 10C70 14 82 30 84 52C86 72 128 90 126 104C124 118 104 112 96 112C96 124 90 128 80 130C86 138 78 144 66 146C62 154 46 154 40 150'/><path d='M104 108c-8-8-18-4-16 4'/><circle cx='58' cy='48' r='5'/><path d='M46 34q12-8 24 0'/></svg>"
+     },
+     {
+      "v": "So  fa",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M35 82V44Q35 34 45 34H115Q125 34 125 44V82M35 74H20Q10 74 10 84V118H150V84Q150 74 140 74H125M35 82V96H125V82M80 36V96M24 118V134M136 118V134'/></svg>"
+     },
+     {
+      "v": "Ba  na  ne",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/banane.webp"
+     },
+     {
+      "v": "Ei  mer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M34 54H126L112 148H48ZM34 54Q80 66 126 54M34 54Q80 40 126 54M42 56Q44 6 80 6Q116 6 118 56'/></svg>"
+     },
+     {
+      "v": "Au  to",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 110V84Q10 74 24 72L44 42Q48 36 56 36H106Q114 36 120 44L134 72Q152 76 152 88V110Z'/><path d='M52 48H78V72H38ZM88 48H108L122 72H88Z'/><circle cx='44' cy='112' r='16'/><circle cx='118' cy='112' r='16'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Kronen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "König",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 70V20L30 42L50 8L70 42L90 20V70Z'/><path d='M10 84H90'/></svg>",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Königsbuchstaben",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A a",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 70V20L30 42L50 8L70 42L90 20V70Z'/><path d='M10 84H90'/></svg>"
+     },
+     {
+      "v": "E e",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 70V20L30 42L50 8L70 42L90 20V70Z'/><path d='M10 84H90'/></svg>"
+     },
+     {
+      "v": "I i",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 70V20L30 42L50 8L70 42L90 20V70Z'/><path d='M10 84H90'/></svg>"
+     },
+     {
+      "v": "O o",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 70V20L30 42L50 8L70 42L90 20V70Z'/><path d='M10 84H90'/></svg>"
+     },
+     {
+      "v": "U u",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 70V20L30 42L50 8L70 42L90 20V70Z'/><path d='M10 84H90'/></svg>"
+     },
+     {
+      "v": "Au",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 70V20L30 42L50 8L70 42L90 20V70Z'/><path d='M10 84H90'/></svg>"
+     },
+     {
+      "v": "Ei",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 70V20L30 42L50 8L70 42L90 20V70Z'/><path d='M10 84H90'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Vergleichsbuchstaben",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "M",
+      "r": ""
+     },
+     {
+      "v": "S",
+      "r": ""
+     },
+     {
+      "v": "T",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Königsbuchstaben für die Paare",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "a",
+      "r": "",
+      "n": 2
+     },
+     {
+      "v": "o",
+      "r": "",
+      "n": 2
+     },
+     {
+      "v": "e",
+      "r": "",
+      "n": 2
+     },
+     {
+      "v": "u",
+      "r": ""
+     },
+     {
+      "v": "Au",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Könige im Klassenzimmer",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Zeigt auf ein Ding, spricht „Tisch“ und schreibt „T  sch“ an die Tafel: „Welcher König fehlt?“\nMacht so mit Lampe (L  mp  ), Regal (R  g  l) und Fenster (F  nst  r) weiter.\nFragt jedes Mal: „Wie viele Silben? Wie viele Kronen?“",
+   "kinder": "Klatschen das Wort und rufen den König: „i!“, „a und e.“\nLegen oder malen je Silbe eine Krone und zählen: „Zwei Silben, zwei Kronen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel und Kreide, Kronen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Blätter früh fertig sind. Die Kinder übertragen die Regel auf Dinge im Raum. Das Stundenziel ist auch ohne die Reserve erreicht.",
+   "kommentarAp": "Die Dinge im Raum sind sichtbar, auch Kinder mit wenig Deutsch können mitsprechen."
+  },
+  "dida": {
+   "exemplar": "Hut ohne U steht für jedes Wort, das Kinder als Skelett schreiben. Wer weiß, dass in jeder Silbe ein König sitzt, hat eine Prüfung für jedes eigene Wort: Silbe klatschen, König suchen.",
+   "gegenwart": "Erstklässler schreiben mit der Anlauttabelle oft nur die deutlich hörbaren Mitlaute. Sie lesen solche Wörter später selbst nicht wieder. Die Stunde gibt ihnen ein Spielbild, mit dem sie eine Lücke selbst entdecken.",
+   "zukunft": "Silbenbögen und Könige begleiten das Lesen längerer Wörter und später das Mitsprechen beim Rechtschreiben. Auch das leise e am Wortende wird in Klasse 2 an Nomen wie Nase und Hose weiter geübt.",
+   "struktur": "Ein Wort zerfällt beim Sprechen in Silben, und jede geschriebene Silbe hat einen Selbstlaut, Umlaut oder Zwielaut im Kern. Die Zahl der Kronen hängt an der Zahl der Silben, nicht an der Zahl der Buchstaben.",
+   "zugang": "Das Stottern ohne König ist komisch und unmittelbar. Dann helfen Singen, Körper und eine Krone zum Anfassen, bevor auf dem Blatt geschrieben wird. Bilder sichern, welches Wort gemeint ist.",
+   "reduktion": "Gearbeitet wird mit A, E, I, O, U, Au und Ei; Ä, Ö, Ü werden nur genannt, das y entfällt. „Jede Silbe hat einen König“ gilt für geschriebene Silben; beim Sprechen kann der Vokal in schwachen Silben fehlen. Für das Schreiben ist die Vereinfachung richtig.",
+   "methodik": "Zuerst das Problem, dann der Test an Mund und Stimme, erst danach Silben und Schrift. Das Blatt folgt dem Kreis, weil die Kinder die Krone dort an großen Karten gelegt haben. Ein bloßes Ausmalen aller Vokale wäre leichter, verlangt aber keine Entscheidung.",
+   "diff": "Alle singen, klatschen und setzen Könige ein. Basis hat a und o, gepunktete Bögen und das e steht da. Erweitert wählt aus allen Königen, hört das leise e in Gabel und Lupe und setzt bei Auto den Doppelkönig. Die Lehrkraft entscheidet im Kreis: Wer beim Kronenlegen sicher ist, bekommt Erweitert.",
+   "schwierig": "M oder S werden für Könige gehalten, weil man sie lang halten kann: Mund zeigen lassen, er ist zu oder es klingt kein Ton. Das leise e wird weggelassen: die zweite Silbe langsam und übertrieben sprechen. Au zählt ein Kind als zwei Könige: die beiden Buchstaben mit einer Krone zusammen umfassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Singen von A, E, I, O und U durch Vergleichen von Mund und Ton fünf Selbstlaute als Silbenkönige benennen.",
+   "Die Schülerinnen und Schüler können an Wörtern mit zwei und drei Silben im Takt beim Klatschen die Silben klatschen.",
+   "Die Schülerinnen und Schüler können auf dem Blatt mit Bild und Lücken passend zum Bild den Silbenkönig einsetzen.",
+   "Die Schülerinnen und Schüler können an einem Wort mit Lücke durch Zeigen oder in einem Satz zeigen, dass jede Silbe einen König braucht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wo ist der König?",
+   "s": {
+    "titel": "Wo ist der König?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Setze a oder o ein. Fahre die Bögen nach."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 870' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(10 35) scale(1.05)'><circle cx='80' cy='80' r='70'/><circle cx='80' cy='80' r='62'/><circle cx='80' cy='80' r='10'/><path d='M80 18V70M80 90V142M18 80H70M90 80H142M36 36L73 73M87 87L124 124M124 36L87 73M73 87L36 124'/></g><g transform='translate(260 50)'><g transform='translate(0 0)'><path d='M0 100V10H18C46 10 46 56 18 56H0M18 56L40 100'/></g><path d='M60 40V12L70 24L80 4L90 24L100 12V40Z'/><rect x='58' y='46' width='44' height='62' rx='6' stroke-dasharray='7 7'/><g transform='translate(120 0)'><circle cx='19' cy='76' r='21'/><path d='M40 10V100'/></g><path d='M0 140Q85 172 170 140' stroke-dasharray='4 8'/></g><g transform='translate(10 250) scale(1.05)'><path d='M40 10C70 14 82 30 84 52C86 72 128 90 126 104C124 118 104 112 96 112C96 124 90 128 80 130C86 138 78 144 66 146C62 154 46 154 40 150'/><path d='M104 108c-8-8-18-4-16 4'/><circle cx='58' cy='48' r='5'/><path d='M46 34q12-8 24 0'/></g><g transform='translate(260 265)'><g transform='translate(0 0)'><path d='M0 100V10L40 100V10'/></g><path d='M60 40V12L70 24L80 4L90 24L100 12V40Z'/><rect x='58' y='46' width='44' height='62' rx='6' stroke-dasharray='7 7'/><g transform='translate(120 0)'><path d='M26 60C20 48 2 50 3 64C4 76 27 74 27 88C27 104 6 102 1 92'/></g><g transform='translate(166 0)'><path d='M0 75H40C40 44 0 44 0 76C0 104 30 108 39 92'/></g><path d='M0 140Q51 172 102 140' stroke-dasharray='4 8'/><path d='M116 140Q166 172 216 140' stroke-dasharray='4 8'/></g><path d='M0 227H700' stroke='gray' stroke-width='2'/><g transform='translate(10 465) scale(1.05)'><path d='M45 14H115L128 146H94L80 62L66 146H32Z'/><path d='M45 30H115M80 30V62'/></g><g transform='translate(260 480)'><g transform='translate(0 0)'><path d='M0 10V100M40 10V100M0 55H40'/></g><path d='M60 40V12L70 24L80 4L90 24L100 12V40Z'/><rect x='58' y='46' width='44' height='62' rx='6' stroke-dasharray='7 7'/><g transform='translate(120 0)'><path d='M26 60C20 48 2 50 3 64C4 76 27 74 27 88C27 104 6 102 1 92'/></g><g transform='translate(166 0)'><path d='M0 75H40C40 44 0 44 0 76C0 104 30 108 39 92'/></g><path d='M0 140Q51 172 102 140' stroke-dasharray='4 8'/><path d='M116 140Q166 172 216 140' stroke-dasharray='4 8'/></g><path d='M0 442H700' stroke='gray' stroke-width='2'/><g transform='translate(10 680) scale(1.05)'><path d='M35 82V44Q35 34 45 34H115Q125 34 125 44V82M35 74H20Q10 74 10 84V118H150V84Q150 74 140 74H125M35 82V96H125V82M80 36V96M24 118V134M136 118V134'/></g><g transform='translate(260 695)'><g transform='translate(0 0)'><path d='M36 24C30 4 2 8 4 31C6 52 38 52 38 76C38 104 8 106 2 88'/></g><path d='M60 40V12L70 24L80 4L90 24L100 12V40Z'/><rect x='58' y='46' width='44' height='62' rx='6' stroke-dasharray='7 7'/><g transform='translate(120 0)'><path d='M28 14C16 6 10 14 10 30V100M0 53H26'/></g><path d='M170 40V12L180 24L190 4L200 24L210 12V40Z'/><rect x='168' y='46' width='44' height='62' rx='6' stroke-dasharray='7 7'/><path d='M0 140Q51 172 102 140' stroke-dasharray='4 8'/><path d='M116 140Q166 172 216 140' stroke-dasharray='4 8'/></g><path d='M0 657H700' stroke='gray' stroke-width='2'/></svg>",
+     "ratio": 1.2428571428571429,
+     "breite": 88,
+     "align": "mitte",
+     "loesung": "Rad: a. Nase: a. Hose: o. Sofa: o und a."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Könige für Profis",
+   "s": {
+    "titel": "Könige für Profis",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Setze die Könige ein. Male die Bögen."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 870' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(10 35) scale(1.05)'><path d='M40 104V50Q40 34 60 34H100Q120 34 120 50V104M10 104H150Q150 120 130 120H30Q10 120 10 104ZM40 86H120'/></g><g transform='translate(260 50)'><g transform='translate(0 0)'><path d='M0 10V100M40 10V100M0 55H40'/></g><path d='M60 40V12L70 24L80 4L90 24L100 12V40Z'/><rect x='58' y='46' width='44' height='62' rx='6' stroke-dasharray='7 7'/><g transform='translate(120 0)'><path d='M12 22V84Q12 102 30 97M0 53H28'/></g></g><g transform='translate(10 250) scale(1.05)'><path d='M50 10V60Q50 84 80 84Q110 84 110 60V10M70 10V58M90 10V58M80 84V150'/></g><g transform='translate(260 265)'><g transform='translate(0 0)'><path d='M42 24C32 2 0 10 0 55C0 108 36 108 44 90V60H24'/></g><path d='M66 40V12L76 24L86 4L96 24L106 12V40Z'/><rect x='64' y='46' width='44' height='62' rx='6' stroke-dasharray='7 7'/><g transform='translate(126 0)'><circle cx='22' cy='76' r='21'/><path d='M1 10V100'/></g><path d='M188 40V12L198 24L208 4L218 24L228 12V40Z'/><rect x='186' y='46' width='44' height='62' rx='6' stroke-dasharray='7 7'/><g transform='translate(248 0)'><path d='M4 10V100'/></g></g><path d='M0 227H700' stroke='gray' stroke-width='2'/><g transform='translate(10 465) scale(1.05)'><circle cx='66' cy='64' r='48'/><path d='M101 99L146 144M111 93L152 134'/></g><g transform='translate(260 480)'><g transform='translate(0 0)'><path d='M0 10V100H30'/></g><path d='M50 40V12L60 24L70 4L80 24L90 12V40Z'/><rect x='48' y='46' width='44' height='62' rx='6' stroke-dasharray='7 7'/><g transform='translate(110 0)'><circle cx='22' cy='76' r='21'/><path d='M1 53V130'/></g><path d='M172 40V12L182 24L192 4L202 24L212 12V40Z'/><rect x='170' y='46' width='44' height='62' rx='6' stroke-dasharray='7 7'/></g><path d='M0 442H700' stroke='gray' stroke-width='2'/><g transform='translate(10 680) scale(1.05)'><path d='M10 110V84Q10 74 24 72L44 42Q48 36 56 36H106Q114 36 120 44L134 72Q152 76 152 88V110Z'/><path d='M52 48H78V72H38ZM88 48H108L122 72H88Z'/><circle cx='44' cy='112' r='16'/><circle cx='118' cy='112' r='16'/></g><g transform='translate(260 695)'><path d='M26 22V-6L36 6L46 -14L56 6L66 -6V22Z'/><rect x='0' y='30' width='92' height='78' rx='6' stroke-dasharray='7 7'/><g transform='translate(110 0)'><path d='M12 22V84Q12 102 30 97M0 53H28'/></g><path d='M160 40V12L170 24L180 4L190 24L200 12V40Z'/><rect x='158' y='46' width='44' height='62' rx='6' stroke-dasharray='7 7'/></g><path d='M0 657H700' stroke='gray' stroke-width='2'/></svg>",
+     "ratio": 1.2428571428571429,
+     "breite": 88,
+     "align": "mitte",
+     "loesung": "Hut: u. Gabel: a und e. Lupe: u und e. Auto: Au und o."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,800 @@
+{
+ "thema": "sachunterricht/wasser",
+ "titel": "Vom Abfluss zum Fluss: Wir bauen eine Kläranlage aus Bechern",
+ "kurz": "Die Gruppen reinigen Schmutzwasser in Stufen, entdecken die Grenzen ihrer Anlage und entscheiden, was nie ins Klo gehört.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit einem Modell in Stufen nachbauen, wie Abwasser gereinigt wird, und die Grenzen der Reinigung begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-9",
+    "t": "die Aufbereitung des Wassers für Trinkwasser beschreiben"
+   }
+  },
+  "kinderziel": "Heute baue ich eine Kläranlage und finde heraus, was sie nicht schafft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den vier Stufenkarten in der Gruppe",
+     "mass": "mit einem Grund für jeden Platz",
+     "inhalt": "die Reihenfolge der Reinigungsstufen",
+     "op": "planen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der vorgegebenen Reihenfolge Sieb, Kies-Sand-Trichter, Filtertüte und einem Grund für die erste Stufe",
+     "erw": "mit eigener Reihenfolge aller vier Stufen und einer Vorhersage, was bei anderer Reihenfolge passiert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Probegläsern der eigenen Anlage",
+     "mass": "genau",
+     "inhalt": "die Wirkung jeder Stufe",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „weniger Dreck“, „klarer“ und „noch farbig“",
+     "erw": "mit dem Vergleich zu einem zweiten Versuch ohne Vorreinigung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von Farbe und Salz",
+     "mass": "mit den Wörtern „gelöst“ und „Bakterien“",
+     "inhalt": "die Grenzen der selbst gebauten Anlage",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Unsere Anlage hält … zurück, aber nicht …“",
+     "erw": "mit dem Hinweis, was eine echte Kläranlage zusätzlich tut und was sie trotzdem nicht schafft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Abfallkarten",
+     "mass": "mit einem Grund",
+     "inhalt": "für acht Dinge den richtigen Weg zwischen Klo, Mülltonne und Sammelstelle",
+     "op": "bestimmen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zuordnen zu den drei Schildern",
+     "erw": "zusätzlich mit einem Satz, was in der Kläranlage mit dem Ding passieren würde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Wegkarten",
+     "mass": "in richtiger Reihenfolge",
+     "inhalt": "den Weg vom Abfluss zurück zum Wasserhahn",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der fünf Karten",
+     "erw": "mit dem Satz, warum Wasser nicht verbraucht, sondern gebraucht wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Vom Spülbecken wohin?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt ein Glas klares Wasser auf den Tisch. Gibt nacheinander etwas hinein und erzählt dazu: Erde vom Schuh, Sand vom Spielplatz, Klopapier, ein Salatblatt, einen Löffel Salz, drei Tropfen blaue Farbe.\nFragt: „Jetzt spüle ich das weg. Wohin geht es?“\nSchreibt Stationen der Kinder an: Abfluss, Rohr, …\nFragt: „Kann man dieses Wasser wieder sauber machen? Was geht leicht raus, was schwer?“\nLässt für „leicht“ und „schwer“ je zwei Vermutungen nennen und hält sie fest.",
+    "kinder": "Beschreiben das Glas: „Blau, trüb, Sachen schwimmen.“\nNennen: „In den Abfluss, ins Rohr, zur Kläranlage.“\nVermuten: „Blätter kann man rausfischen“, „Die Farbe kriegt man nicht weg“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Glas Wasser, Erde, Sand, Klopapier, Salatblatt, Salz, Lebensmittelfarbe"
+     }
+    ],
+    "kommentar": "Das Wasser wird vor den Augen schmutzig. Die Frage „leicht oder schwer“ führt direkt zu der Idee, mit mehreren Stufen zu arbeiten."
+   },
+   {
+    "phase": "Plant eure Kläranlage",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt die Stufenkarten und zeigt an einem Tisch die Werkzeuge: Sieb, Absetzbecher, Flaschentrichter mit Kies und Sand, Filtertüte.\nSagt: „Legt die Karten in eine Reihenfolge. Sagt zu jeder Karte: Die kommt dahin, weil …“\nFragt an den Tischen: „Was passiert mit der Filtertüte, wenn die Blätter zuerst hineinkommen?“\nLässt die Reihenfolge auf das Blatt schreiben.",
+    "kinder": "Sortieren die Karten, streiten und begründen: „Erst das Grobe, sonst verstopft es.“\nSchreiben die Reihenfolge und eine Begründung auf.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stufenkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Kläranlage"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Werkzeugtisch mit den vier Werkzeugen"
+     }
+    ],
+    "kommentar": "Vor dem Bauen legen die Kinder eine Begründung fest. Sie wird durch die Probegläser bestätigt oder widerlegt.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt die Stufen in eine Reihenfolge und begründet.",
+     "In der Vierergruppe",
+     "Stufenkarten, Werkzeugtisch",
+     "Fertig, wenn alle Stufen mit Grund auf dem Blatt stehen.",
+     "Nachbargruppe liest die Gründe",
+     "Blatt, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die drei Karten Sieb, Kies-Sand-Trichter und Filtertüte in der vorgegebenen Reihenfolge und nennt den Grund für das Sieb zuerst."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant alle vier Stufen, auch den Absetzbecher, und sagt vorher, was passiert, wenn das Schmutzwasser direkt in die Filtertüte kommt."
+     }
+    ]
+   },
+   {
+    "phase": "Werkstatt: Die Stufen arbeiten",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe das Tablett mit Schmutzwasser, Werkzeugen und vier Probegläsern. Verteilt die Rollen: Gießen, Proben, Zeit, Schreiben.\nMacht vor, wie man nach jeder Stufe etwas in ein Probeglas gießt und es beschriftet. Sagt: „Nichts trinken. Nach dem Absetzbecher gießt ihr ganz vorsichtig ab.“\nGeht herum und fragt: „Was liegt im Sieb? Was liegt im Becher unten? Wo ist die blaue Farbe jetzt?“\nGibt Gruppen mit Zeit das zweite Schmutzwasser für die Gegenprobe.",
+    "kinder": "Gießen das Schmutzwasser nacheinander durch ihre Stufen, stellen nach jeder Stufe ein Probeglas auf und tragen ein, was zurückblieb.\nWarten beim Absetzen und erzählen, was zu Boden sinkt.\nRäumen Kies und Sand in den Eimer.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Tabelle zu den Stufen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Schmutzwasser, Sieb, Absetzbecher, Flaschentrichter, Filtertüte, 5 Probegläser"
+     }
+    ],
+    "kommentar": "Jede Stufe hinterlässt einen sichtbaren Rückstand und ein klareres Glas. So wird aus dem Wort Stufe eine Erfahrung.",
+    "auftrag": [
+     "30 Minuten",
+     "Reinigt nach eurem Plan und stellt nach jeder Stufe ein Probeglas auf.",
+     "In der Vierergruppe mit Rollen",
+     "Plan, Rollenkarten, Lehrkraft",
+     "Fertig, wenn die Probegläser stehen und die Tabelle ausgefüllt ist.",
+     "Gläser gegen weißes Papier halten und vergleichen",
+     "Blatt, Tabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Arbeitet mit drei Stufen in vorgegebener Reihenfolge und beschreibt nach jeder Stufe mit einem Wort, was zurückblieb."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Arbeitet mit vier Stufen und gießt zur Gegenprobe 100 ml frisches Schmutzwasser direkt in eine zweite Filtertüte. Vergleicht Tempo und Rückstand."
+     }
+    ]
+   },
+   {
+    "phase": "Was bleibt drin?",
+    "min": 16,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lehrervortrag",
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt jede Gruppe ihre Probegläser in einer Reihe vor ein weißes Blatt stellen. Fragt: „Was habt ihr herausbekommen? Was nicht?“\nHält das letzte Glas hoch: „Die Farbe ist noch da. Und das Salz?“ Gibt je Gruppe einen Löffel vom letzten Glas auf eine dunkle Untertasse ans Fenster.\nLiest die Karte „So arbeitet die echte Kläranlage“ vor und zeichnet drei Kästen: mechanisch, biologisch mit Bakterien, chemisch gegen Phosphor.\nFragt: „Eine Tablette löst sich im Klo auf. Wer hält sie auf?“",
+    "kinder": "Zeigen: „Sand und Blätter sind raus, die Farbe nicht.“\nSagen: „Das Salz ist gelöst, der Filter fängt es nicht.“\nNennen zu den drei Kästen, was die Stufe macht, und vergleichen mit ihrer eigenen Anlage.\nVermuten: „Manches rutscht durch.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "So arbeitet die echte Kläranlage"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 dunkle Untertasse, 1 Löffel, Filzstift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst die eigenen Grenzen sehen, dann die echte Anlage kennen: So verstehen die Kinder, warum es Bakterien und chemische Schritte braucht, und auch, dass nicht alles herauskommt.",
+    "auftrag": [
+     "16 Minuten",
+     "Erklärt, was eure Anlage schafft und was nicht.",
+     "Klasse und Gruppe",
+     "Probegläser, Tafelbild",
+     "Fertig, wenn zwei Sätze auf dem Blatt stehen.",
+     "Gruppen vergleichen die letzten Gläser",
+     "Blatt, Aufgabe 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt: „Unsere Anlage hält … zurück, aber nicht …“ mit den Wörtern von der Tafel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zusätzlich, was Bakterien in der echten Anlage tun und warum Arzneimittel trotzdem im Fluss landen können."
+     }
+    ]
+   },
+   {
+    "phase": "Klo, Tonne oder Sammelstelle?",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die drei Schilder auf jeden Tisch und gibt die acht Dingekarten aus.\nSagt: „Zu jedem Ding: Wohin, und warum? Denkt an eure Anlage.“\nFragt nach: „Was passiert, wenn das Ding in die Kläranlage kommt?“\nBespricht strittige Karten, zum Beispiel Feuchttuch und Tablette. Sagt: „Wohin genau, regelt jeder Ort selbst. Ins Klo gehören sie nicht.“",
+    "kinder": "Ordnen die Karten und begründen: „Das Tuch verstopft“, „Die Tablette kommt durch die Kläranlage.“\nÜberprüfen mit der Gruppe nebenan.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Dingekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Lösung für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Die Kinder wenden an, dass eine Kläranlage Grenzen hat. So wird die Umwelterziehung zu einer begründeten Entscheidung und nicht zu einer Regel zum Auswendiglernen.",
+    "auftrag": [
+     "10 Minuten",
+     "Ordnet jedes Ding einem Schild zu und begründet.",
+     "In der Vierergruppe",
+     "Schilder, Probegläser",
+     "Fertig, wenn alle acht Karten liegen.",
+     "Nachbargruppe prüft zwei Karten",
+     "Dingekarten und Schilder"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Karten zu den Schildern und sagt „weil“ zu zwei Karten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet jede Karte und erfindet ein neuntes Ding mit richtigem Weg."
+     }
+    ]
+   },
+   {
+    "phase": "Der Weg zurück",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Gibt jedem Paar die fünf Wegkarten: „Wie kommt unser Abwasser wieder zum Hahn?“\nFragt: „Warum sagt man, Wasser wird gebraucht und nicht verbraucht?“",
+    "kinder": "Legen Kläranlage, Fluss, Boden, Wasserwerk, Wasserhahn in eine Reihe.\nSagen: „Das Wasser kommt zurück, deshalb muss man aufpassen, was man hineintut.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Wegkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt, Aufgabe 3"
+     }
+    ],
+    "kommentar": "Die Reihe schließt den Bogen zum Trinkwasser und macht klar, warum der Abfluss kein Ende ist.",
+    "auftrag": [
+     "6 Minuten",
+     "Legt die fünf Stationen in die richtige Reihenfolge.",
+     "Zu zweit",
+     "Karten",
+     "Fertig, wenn die Reihe liegt und ein Satz dazu gesagt ist.",
+     "Mit dem Nachbarpaar vergleichen",
+     "Wegkarten, Blatt Aufgabe 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die fünf Karten und zeigt den Weg mit dem Finger."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt die Karten und schreibt den Satz zu „gebraucht, nicht verbraucht“."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Noch einmal das Glas",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt das Glas vom Anfang und das sauberste Probeglas nebeneinander: „Was hat eure Anlage geschafft? Was nicht?“\nZeigt die Vermutungen vom Anfang: „Was stimmte?“\nFragt: „Was tust du ab heute nicht mehr ins Klo?“\nDaumenprobe: „Ich kann erklären, warum eine Kläranlage nicht alles schafft.“\nSagt: „Morgen schauen wir auf die Untertassen.“",
+    "kinder": "Vergleichen: „Sauberer, aber noch blau.“\nBeziehen sich auf ihre Vermutungen.\nNennen ein Ding, das sie anders entsorgen wollen, und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Glas vom Anfang, 1 sauberstes Probeglas"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Vergleich mit dem Anfang macht den Zuwachs sichtbar. Die Untertasse hält die Frage nach dem Salz offen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Zettel an die Toilettentür",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Schreibt für unsere Schule einen kurzen Zettel, was nicht ins Klo gehört. Mit einem Grund.“",
+   "kinder": "Schreiben in Paaren einen Satz wie „Feuchttücher nicht ins Klo, sie verstopfen die Rohre.“ und malen ein Zeichen dazu.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "A5-Zettel, Stifte"
+    }
+   ],
+   "kommentar": "Die Kinder formulieren ihr Wissen für andere. Sie lohnt sich für schnelle Gruppen nach dem Sortieren. Ohne sie ist das Stundenziel erreicht."
+  },
+  "material": "Für 6 Gruppen je: 1 Krug mit 500 ml Schmutzwasser (Wasser, 1 Löffel Erde, 1 Löffel Sand, Blattstücke, Klopapierschnipsel, 1 Teelöffel Salz, 3 Tropfen Lebensmittelfarbe), 1 Küchensieb, 2 klare Becher zum Absetzen, 1 abgeschnittene PET-Flasche als Trichter mit Watte, gewaschenem Kies und Sand, 1 zweite Flasche als Filterhalter, 2 Kaffeefilter, 5 klare Probegläser, 1 wasserfester Stift, 1 Tablett, 1 Lappen, 1 dunkle Untertasse\nFür Erweitert: 3 Krüge mit je 100 ml frischem Schmutzwasser\n2 Eimer für Kies, Sand und Wasser\nLehrkraft: 1 Glas, Zutaten für den Einstieg, Schutzhandschuhe\nFür die Reserve: A5-Zettel",
+  "notizen": "Plan B\n– Zeit knapp: nur drei Stufen, ohne Absetzbecher, Gegenprobe entfällt.\n– Trichter läuft zu langsam: Watte lockern. Läuft Sand mit: mehr Watte in den Flaschenhals.\nErwartetes Ergebnis\n– Grobes bleibt im Sieb, Sand und Erde setzen sich ab, das Wasser wird klarer. Die blaue Farbe bleibt. Gegenprobe: die Filtertüte verstopft und tropft langsam.\n– Am Folgetag liegt auf den Untertassen eine weiße Kruste mit Farbe.\nSicherheit\n– Nichts trinken oder probieren. Hände waschen. Kinder mit offenen Wunden tragen Handschuhe.\n– Flaschenränder vorher abkleben, Schneiden übernimmt die Lehrkraft.\n– Kies, Sand und Erde nicht ins Waschbecken gießen.",
+  "sachanalyse": "Wie eine Kläranlage arbeitet\n– Abwasser wird über öffentliche Kanäle abgeleitet und in kommunalen Kläranlagen behandelt [[ubaabw]]\n– Kommunale Kläranlagen arbeiten heute üblicherweise dreistufig [[ubaabw]]\n– In einem Großteil der Anlagen entfernen Bakterien den Stickstoff in zwei Schritten [[ubaklaer]]\n– Phosphor wird bei einem Großteil des Abwassers entfernt, durch zugegebene Salze oder Bakterien, er gelangt in den Klärschlamm [[ubaklaer]]\nGrenzen\n– Die übliche Technik ist nicht dafür ausgelegt, Arzneimittelwirkstoffe ausreichend zu entfernen [[ubaabw]]\n– Einzelne große Kläranlagen werden mit einer vierten Stufe ausgerüstet [[ubaabw]]\n– Reste von Arzneimitteln gehören nicht in Toilette oder Spüle, sondern zum Beispiel in die Apotheke oder zur Schadstoffsammelstelle [[ubatw 62]]\nDer Weg zurück\n– Gereinigtes Abwasser fließt in einen Fluss und kann über Boden und Wasserwerk wieder Trinkwasser werden [[ubatw 9]]\n– Wasser wird nicht verbraucht, sondern gebraucht und kehrt zumindest teilweise zurück [[ubatw 9]]\n– Die Möglichkeiten eines Klärwerks und die Reinigungsleistung des Bodens sind begrenzt [[ubatw 9]]\n– Trinkwasser ist gesundheitlich sicher, aber nicht steril [[ubatw 28]]",
+  "lernvoraussetzungen": "Die Kinder kennen Abfluss und Toilette und haben Wasser schon gesiebt oder durch ein Filter gegossen. Sie können in der Gruppe Rollen übernehmen und Beobachtungen in eine Tabelle schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Unterschied zwischen gelösten und ungelösten Stoffen an Beispielen nennen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Versuche nach Schritten durchführen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Rollen in der Gruppe halten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Aus dem Abfluss verschwindet das Schmutzwasser einfach."
+    },
+    {
+     "t": "Klares Wasser ist sauberes Wasser."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit drei Stufen in fester Reihenfolge und Satzanfang",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert mit vier Stufen und Gegenprobe",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Stufe, absetzen, gelöst, Bakterien am Material sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Tabletts und Trichter vorher vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Alle vier Stufen mit genau diesem Material ausprobieren: Das letzte Glas muss klarer sein als das erste, die Farbe muss sichtbar bleiben. Zeit je Stufe messen.",
+    "tage": 7
+   },
+   {
+    "t": "PET-Flaschen sammeln (12), abschneiden und die Ränder abkleben",
+    "tage": 5
+   },
+   {
+    "t": "Kies und Sand waschen, bis das Wasser fast klar bleibt, in Becher füllen",
+    "tage": 2
+   },
+   {
+    "t": "Stufen-, Dinge-, Weg- und Schilderkarten drucken und schneiden, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "6 Krüge Schmutzwasser und 3 kleine Krüge ansetzen, Tabletts packen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stufenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Sieb",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Absetzbecher: stehen lassen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Trichter mit Kies und Sand",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Filtertüte",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Dingekarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Klopapier",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pipi",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "alte Tablette",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Feuchttuch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Rest vom Lack",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Essensrest",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wattestäbchen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "leere Batterie",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Schilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ins Klo",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "In die Mülltonne",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     },
+     {
+      "v": "Zur Sammelstelle",
+      "r": "",
+      "bild": "zeichen:haus"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "So arbeitet die echte Kläranlage",
+    "art": "text",
+    "text": "So arbeitet die echte Kläranlage\n\nAbwasser fließt durch die Kanalisation zur Kläranlage.\nStufe 1, mechanisch: Rechen und Becken halten Grobes und Sand zurück.\nStufe 2, biologisch: Bakterien bauen Schmutz ab. Bei vielen Anlagen entfernen sie auch Stickstoff.\nStufe 3, chemisch: Ein Salz lässt Phosphor zu Flocken werden. Er landet im Klärschlamm.\nDanach fließt das Wasser in einen Fluss.\nManche Arzneimittel rutschen trotzdem durch. Nur einzelne große Anlagen haben eine vierte Stufe."
+   },
+   {
+    "id": "k5",
+    "name": "Wegkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Kläranlage",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fluss",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 46q8-7 16 0t16 0 16 0'/></svg>"
+     },
+     {
+      "v": "Boden",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Wasserwerk",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Wasserhahn",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Kläranlage: Stufe für Stufe\n\nraus:       Blätter, Papier, Sand, Erde\nnoch drin:  Farbe, Salz (gelöst)\n\necht:  mechanisch  →  biologisch (Bakterien)  →  chemisch (Phosphor)\n\nAbfluss → Kläranlage → Fluss → Boden → Wasserwerk → Hahn"
+   },
+   {
+    "id": "k7",
+    "name": "Lösung für die Lehrkraft: Dingekarten",
+    "art": "text",
+    "text": "Ins Klo: Klopapier, Pipi.\nIn die Mülltonne: Feuchttuch, Wattestäbchen, Essensrest (Bio- oder Restmüll).\nZur Sammelstelle: leere Batterie, Lackrest, alte Tablette (Apotheke oder Schadstoffsammelstelle, je nach Ort auch Restmüll). Nie ins Klo."
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Becher-Kläranlage steht für technische Reinigung in Stufen, bei der jede Stufe etwas anderes herausholt. An ihr lernen die Kinder auch, dass ein Modell Vorteile und Grenzen hat.",
+   "gegenwart": "Die Kinder spülen, duschen und drücken die Toilettenspülung mehrmals am Tag. Wohin das Wasser geht, ist aus den Augen. Feuchttücher und Essensreste sind im Alltag nahe dran.",
+   "zukunft": "Von hier führt der Weg zu Wasserwerk, Stoffkreisläufen und Schutz der Gewässer. Die Frage, was eine Technik kann und was nicht, begegnet den Kindern später in vielen Umweltthemen.",
+   "struktur": "Die Stufen ergänzen einander: Erst Grobes, dann Sinkendes, dann Feines. Gelöste Stoffe wie Salz und Farbe lassen sich so nicht zurückhalten. Dafür braucht es andere Verfahren, und einiges bleibt übrig.",
+   "zugang": "Das Glas wird vor aller Augen schmutzig und wirft die Frage auf, ob man es retten kann. Das Bauen gibt jedem Kind etwas in die Hand. Die Probegläser machen jeden Schritt sichtbar.",
+   "reduktion": "Ausgewählt sind vier Stufen, Farbe und Salz als gelöste Stoffe und acht Dinge. Belebungsbecken, Nachklärung und Schlammbehandlung bleiben weg. „Bakterien bauen Schmutz ab“ ist vereinfacht, aber für die Grundschule tragfähig.",
+   "bildung": "Die Kinder erfahren, dass Sauberkeit gemacht wird und nicht von selbst entsteht. Sie erleben, dass ihr eigenes Handeln am Abfluss Folgen hat, weil Wasser zurückkehrt.",
+   "lernaufgabe": "„Baut eine Anlage in Stufen und findet heraus, was eure Anlage nicht schafft.“ Die Aufgabe fordert Planen und Vergleichen. Die Grenze entdecken die Kinder selbst an der Farbe, die bleibt.",
+   "momente": "Beim Planen: Begründet das Kind die Reihenfolge mit Verstopfen oder Absinken? Beim Probeglas: Beschreibt es genau, was sich ändert? Beim Sortieren: Nennt es die Grenze der Kläranlage als Grund?",
+   "methodik": "Geplant wird vor dem Bauen, damit der Versuch eine Vermutung prüft. Die echte Anlage wird erst nach der eigenen erklärt, weil die Grenzen der Becher die Frage danach erzeugen. Sortiert wird zum Schluss als Anwendung.",
+   "diff": "Alle bauen, beobachten und sortieren. Basis hat drei Stufen in fester Reihenfolge und Satzanfänge. Erweitert plant vier Stufen und macht die Gegenprobe. Die Lehrkraft gibt die Gegenprobe erst, wenn die Tabelle gefüllt ist.",
+   "schwierig": "Die Kinder halten klares Wasser für sauber: auf Salz auf der Untertasse und unsichtbare Keime hinweisen und nicht trinken. Der Sand läuft mit: Watte nachstopfen. Kinder streiten um Gießrollen: Rollen auf Karten festlegen und nach jeder Stufe wechseln."
+  },
+  "ziele": [
+   "Der Schüler kann mit den vier Stufenkarten in der Gruppe mit einem Grund für jeden Platz die Reihenfolge der Reinigungsstufen planen.",
+   "Der Schüler kann an den Probegläsern der eigenen Anlage genau die Wirkung jeder Stufe vergleichen.",
+   "Der Schüler kann am Beispiel von Farbe und Salz mit den Wörtern „gelöst“ und „Bakterien“ die Grenzen der selbst gebauten Anlage erklären.",
+   "Der Schüler kann mit den Abfallkarten mit einem Grund für acht Dinge den richtigen Weg zwischen Klo, Mülltonne und Sammelstelle bestimmen.",
+   "Der Schüler kann mit den Wegkarten in richtiger Reihenfolge den Weg vom Abfluss zurück zum Wasserhahn beschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Kläranlage",
+   "s": {
+    "titel": "Unsere Kläranlage",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Vor dem Bauen: Tragt eure Stufen ein und schreibt, warum sie dort stehen. Danach: Was kommt raus, was bleibt drin?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Stufe",
+       "Warum hier?",
+       "Das kommt raus",
+       "Bleibt drin"
+      ],
+      [
+       "[Sieb]",
+       "[erst Grobes]",
+       "[Blätter, Papier]",
+       "[Sand, Farbe, Salz]"
+      ],
+      [
+       "[Absetzbecher]",
+       "[Schweres sinkt]",
+       "[Sand, Erde]",
+       "[Feines, Farbe, Salz]"
+      ],
+      [
+       "[Kies-Sand]",
+       "[kleine Teile]",
+       "[feine Teile]",
+       "[Farbe, Salz]"
+      ],
+      [
+       "[Filtertüte]",
+       "[Feines zuletzt]",
+       "[feinste Teile]",
+       "[Farbe, Salz]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 17,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was schafft eure Anlage, was nicht? Wie macht es die echte Kläranlage?",
+     "loesung": "Grobes und Trübes bleibt zurück, Farbe und Salz nicht. Die echte Anlage nutzt auch Bakterien und Mittel gegen Phosphor. Arzneimittelreste schaffen viele nicht.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum sagt man: Wasser wird nicht verbraucht, sondern gebraucht?",
+     "loesung": "Gereinigtes Abwasser fließt in den Fluss und kann über Boden und Wasserwerk wieder Trinkwasser werden.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,769 @@
+{
+ "thema": "deutsch/lesen-lernen",
+ "titel": "Kennst du es nur oder liest du es schon?",
+ "kurz": "Die Kinder suchen Schrift im Schulhaus, prüfen sie ohne Farbe und Form, erlesen Wörter und entlarven Fälschungen.",
+ "klasse": "1",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Schrift in der Schule wiedererkennen und vom Lesen der Buchstaben unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-14",
+    "t": "Zeichen und Schrift in der eigenen Umgebung wiedererkennen und ein Symbolverständnis entwickeln"
+   }
+  },
+  "grobziel2": "Buchstabenfolgen in Schriftzügen genau betrachten und vergleichen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "Buchstaben visuell analysieren (optische Analyse)"
+   }
+  },
+  "kinderziel": "Ich finde heraus, ob ich ein Wort kenne oder lese.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Wörtergang im Schulhaus",
+     "mass": "sorgsam",
+     "inhalt": "zwei Wörter so, wie sie dort aussehen,",
+     "op": "abzeichnen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem kurzen Wort und der Hilfe der Partnerin oder des Partners",
+     "erw": "mit allen Farben und Formen und einer zweiten Fundstelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Verkleidungsprobe mit schwarzen Wortkarten",
+     "mass": "ehrlich",
+     "inhalt": "Wörter, die nur mit Farbe und Form erkannt werden, von erlesenen Wörtern",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit drei kurzen Wörtern und dem Auge und dem Finger als Bildzeichen",
+     "erw": "mit allen acht Wörtern und einem Grund, warum ein Wort nur gekannt war"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Anlauttabelle",
+     "mass": "Laut für Laut",
+     "inhalt": "ein Fundwort",
+     "op": "erlesen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit Fingerzeig unter jedem Buchstaben und Hilfe der Lehrkraft",
+     "erw": "mit zwei Wörtern und ohne Tabelle, wo die Buchstaben bekannt sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an gefälschten Schriftzügen",
+     "mass": "genau",
+     "inhalt": "den vertauschten Buchstaben",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Vergleichen zweier Karten nebeneinander",
+     "erw": "ohne das Original nebeneinander zu legen und mit Nennen der Buchstaben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Plakat",
+     "mass": "an einem eigenen Beispiel",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "woran man merkt, dass man ein Wort wirklich gelesen hat"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "durch Vorlesen eines Worts, das er oder sie gelesen hat",
+     "erw": "mit dem Unterschied zwischen Kennen und Lesen in eigenen Worten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase: Das kann ich schon lesen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt nacheinander Verpackungen, die viele kennen, und ein selbst gemaltes STOP-Schild: „Was steht da?“\nLässt alle im Chor antworten.\nHält danach dasselbe Wort schwarz auf weißem Papier hoch: „Und jetzt? Kennst du es noch?“\nSagt: „Heute findet ihr heraus, ob ihr Wörter wirklich lest oder nur kennt.“",
+    "kinder": "Rufen die Namen und „Stopp“.\nStutzen bei der schwarzen Karte, manche lesen, manche nicht.\nVermuten: „Das ist auch Stopp.“ „Das weiß ich nicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 bis 4 Verpackungen mit Schrift, 1 selbst gemaltes STOP-Schild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schwarze Wortkarten"
+     }
+    ],
+    "kommentar": "Die schwarze Karte nimmt dem Wort sein Kleid. Der Bruch zwischen „kenne ich“ und „kann ich lesen“ wird erlebt, bevor er benannt wird.",
+    "kommentarAp": "Alle rufen zusammen, niemand muss allein raten. Verschiedene Antworten sind willkommen."
+   },
+   {
+    "phase": "Zielangabe: Unser Wörtergang",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die Fundkarte: „Wir suchen Wörter im Schulhaus. Zu zweit malt ihr ein Wort so, wie es dort aussieht, mit seinen Farben.“\nMacht einmal vor: ein Schild an der Klassentür abzeichnen.\nVerabredet: leise, nur auf unserem Weg, wir bleiben als Gruppe.",
+    "kinder": "Sehen zu, wie das Wort mit Farbe und Form entsteht.\nWiederholen die Regeln: „leise, zusammen, auf unserem Weg“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fundkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Klemmbrett, Buntstifte"
+     }
+    ],
+    "kommentar": "Das Vormachen zeigt, worauf es ankommt: nicht nur die Buchstaben, sondern auch Farbe und Form. Beides spielt später eine Rolle.",
+    "kommentarAp": "Die Regeln werden gemeinsam gesprochen. So fühlt sich jedes Kind zuständig."
+   },
+   {
+    "phase": "Erarbeitung: Wörterjagd im Schulhaus",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lerngang",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Führt die Klasse auf dem vorher festgelegten Weg an den Schildern vorbei.\nBleibt an zwei Stellen stehen, lässt jedes Paar ein Wort suchen und abmalen.\nGeht von Paar zu Paar und fragt: „Woran habt ihr das Wort erkannt?“\nRuft nach zehn Minuten zum Rückweg.",
+    "kinder": "Suchen zu zweit nach Schildern und Aufschriften.\nMalen zwei Wörter auf die Fundkarten, so bunt wie am Original.\nSagen: „Das Grün heißt raus.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fundkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "Klemmbretter, Buntstifte"
+     }
+    ],
+    "kommentar": "Echte Schrift aus der eigenen Schule gibt den Wörtern Bedeutung. Das Abmalen zwingt zum Hinschauen.",
+    "kommentarAp": "Im Paar hat jedes Kind eine Rolle: eins sucht und zeigt, eins malt, dann wird gewechselt.",
+    "auftrag": [
+     "12 Minuten",
+     "Sucht Wörter und malt sie so, wie sie aussehen.",
+     "Zu zweit",
+     "Weg und Halt der Lehrkraft",
+     "Fertig, wenn zwei Wörter gemalt sind.",
+     "Ihr zeigt der Lehrkraft die Karten.",
+     "Fundkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt ein kurzes Wort, etwa ein Wort mit drei Buchstaben. Die Partnerin oder der Partner hilft beim Zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt zwei Wörter und eine weitere Stelle, an der dasselbe Wort steht."
+     }
+    ]
+   },
+   {
+    "phase": "Verstehensphase: Die Verkleidungsprobe",
+    "min": 12,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Paar die schwarzen Wortkarten und zwei Zeichen: Auge für „nur gekannt“, Finger für „gelesen“.\nSagt: „Legt jede Karte zu einem Zeichen. Ehrlich sein ist richtig.“\nMacht vor: liest das Wort HUT von der Tafel Laut für Laut mit dem Finger.\nFragt nach dem Sortieren: „Welches Wort kanntet ihr mit Farbe, aber nicht ohne?“",
+    "kinder": "Schauen jede Karte an, probieren zu lesen.\nLegen sie zum Auge oder zum Finger.\nSagen: „Mit Farbe wusste ich es, schwarz nicht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schwarze Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Auge und Finger"
+     }
+    ],
+    "kommentar": "Die Sortierung macht sichtbar, was die Kinder schon erlesen und was sie nur erinnern. Das ist eine Selbstauskunft, keine Prüfung.",
+    "kommentarAp": "Kein Stapel ist der gute. Die Lehrkraft lobt das Ehrlichsein genauso wie das Lesen.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt jedes Wort zum Auge oder zum Finger.",
+     "Zu zweit",
+     "Zeichen, Vormachen der Lehrkraft",
+     "Fertig, wenn alle Karten liegen.",
+     "Zwei Paare zeigen ein Wort jeder Art.",
+     "Schwarze Wortkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sortiert die drei kurzen Wörter OMA, TOR und BUS."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sortiert alle acht Wörter und sagt zu einem Auge-Wort, woran es mit Farbe zu erkennen war."
+     }
+    ]
+   },
+   {
+    "phase": "Erarbeitung: Laut für Laut",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt an der Anlauttabelle, wie man AUTO erliest: Buchstabe finden, Laut sprechen, weiterziehen. „AU, T, O: Auto.“\nSagt: „Sucht ein Wort vom Auge-Stapel. Lest es mit der Anlauttabelle Laut für Laut.“\nWer keinen Auge-Stapel hat, nimmt HORT oder MENSA.\nGeht herum und fragt: „Was heißt das Wort? Wo hast du es gesehen?“",
+    "kinder": "Sprechen die Laute mit.\nLesen ein Wort mit Finger und Tabelle, zum Beispiel „H-O-R-T“.\nSagen: „Jetzt habe ich es gelesen, auch ohne Grün.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Anlauttabelle je Paar"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schwarze Wortkarten"
+     }
+    ],
+    "kommentar": "Aus dem gekannten Wort wird ein gelesenes, und zwar mit dem Werkzeug, das die Kinder aus dem Anfangsunterricht kennen.",
+    "kommentarAp": "Das Wort, das die Kinder gewählt haben, ist ihr eigener Erfolg. Niemand liest vor der ganzen Klasse, wenn er nicht möchte.",
+    "auftrag": [
+     "12 Minuten",
+     "Lest ein Auge-Wort Laut für Laut.",
+     "Zu zweit mit der Anlauttabelle",
+     "Tabelle, Finger unter dem Wort, Lehrkraft",
+     "Fertig, wenn ein Wort gelesen ist.",
+     "Das Kind zeigt und liest es der Lehrkraft vor.",
+     "Anlauttabelle und ein Wort"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest ein Wort mit drei Buchstaben, die Lehrkraft zieht mit dem Finger mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest zwei Wörter und schreibt eines ohne Vorlage auf. Sucht ein zweites Wort mit demselben Anfang."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Buchstaben mit dem Körper",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Nennt einen Buchstaben und bittet die Paare, ihn mit beiden Körpern zu formen: „T“, „O“, „L“.",
+    "kinder": "Stellen sich zu zweit auf und formen den Buchstaben, die anderen Paare schauen.",
+    "medien": [],
+    "kommentar": "Nach konzentriertem Lesen brauchen die Kinder Bewegung. Die Buchstabenform wird dabei noch einmal gespürt.",
+    "kommentarAp": "Jedes Paar darf seine eigene Lösung finden. Gelacht wird gemeinsam, nicht über jemanden."
+   },
+   {
+    "phase": "Übungsphase: Fälschungen finden",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt ein Beispiel: „Da steht STOP. Und hier? Schaut genau.“\nGibt jedem Paar die Schilderkarten mit echten und falschen Schriftzügen, gemischt.\nSagt: „Legt zu jedem echten die Fälschung. Zeigt, welcher Buchstabe falsch ist.“\nFragt einzelne Paare: „Wie habt ihr es gemerkt?“",
+    "kinder": "Legen die Karten paarweise, vergleichen Buchstabe für Buchstabe.\nSagen: „Da steht S, O, T, P. Das T und das P sind vertauscht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schilderkarten"
+     }
+    ],
+    "kommentar": "Die Fälschungen sehen wie die Originale aus, nur die Buchstabenfolge ist falsch. So muss gelesen werden, nicht nur geschaut.",
+    "kommentarAp": "Das Fälschen ist ein Detektivspiel. Wer noch nicht lesen kann, vergleicht Buchstabenformen und hat auch Erfolg.",
+    "auftrag": [
+     "12 Minuten",
+     "Findet zu jedem Schild die Fälschung.",
+     "Zu zweit",
+     "Originalkarte daneben, Lehrkraft",
+     "Fertig, wenn alle vier Fälschungen gefunden sind.",
+     "Ihr zeigt den falschen Buchstaben.",
+     "Schilderkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Karten nebeneinander und zeigt mit dem Finger die Stelle."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennt die vertauschten Buchstaben und sagt, wie das Wort richtig heißt."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherungsphase: Unser Wörterplakat",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     5,
+     2
+    ],
+    "lehrer": "Hängt ein Plakat mit zwei Spalten auf: Auge und Finger.\nLässt jedes Paar seine Fundkarten in eine Spalte kleben und ein gelesenes Wort zeigen.\nFragt: „Kann ein Wort von links nach rechts wandern? Was braucht es dafür?“\nMacht ein Beispiel: ein Kind liest ein Auge-Wort Laut für Laut, die Karte wird umgehängt.",
+    "kinder": "Kleben die Fundkarten auf.\nJedes Kind zeigt ein Wort und liest, was es wirklich gelesen hat.\nSagen: „Wenn ich die Laute sage, habe ich es gelesen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat, Klebestift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fundkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Auge und Finger"
+     }
+    ],
+    "kommentar": "Das Plakat hält fest, dass Wörter wandern können. Es bleibt in der Klasse und wird mit jedem neuen Buchstaben ergänzt.",
+    "kommentarAp": "Jedes Kind hat einen eigenen kleinen Auftritt mit einem Wort, das es sicher kann.",
+    "auftrag": [
+     "12 Minuten",
+     "Klebt eure Wörter auf und zeigt ein gelesenes Wort.",
+     "Zu zweit, dann vor der Gruppe",
+     "Zeichen Auge und Finger",
+     "Fertig, wenn alle Fundkarten kleben.",
+     "Jedes Kind liest ein Wort.",
+     "Fundkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt ein Wort und sagt, wo es im Schulhaus steht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt, welches Wort von Auge zu Finger wandern kann und wie man es liest."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Kenne ich oder lese ich?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Zeigt noch einmal eine Verpackung und die schwarze Karte: „Wann hast du gelesen?“\nFragt: „Was machst du, wenn du ein neues Wort siehst?“\nDaumenprobe: „Ich kann ein neues Wort Laut für Laut versuchen.“\nSagt: „Schaut zu Hause auf ein Schild und fragt euch: Kenne ich es oder lese ich es?“",
+    "kinder": "Antworten: „Ich spreche die Laute und ziehe sie zusammen.“ „Bunt kenne ich es, schwarz lese ich es.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schwarze Wortkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat"
+     }
+    ],
+    "kommentar": "Die Frage aus dem Einstieg wird nun beantwortet. Der Auftrag für zu Hause führt die Beobachtung in den Alltag weiter.",
+    "kommentarAp": "Jede Antwort zählt, auch das Zeigen. Niemand wird nach Ergebnissen verglichen."
+   }
+  ],
+  "material": "3 bis 4 Verpackungen mit Schrift, 1 selbst gemaltes STOP-Schild\nJe Paar: 1 Klemmbrett, Buntstifte, Anlauttabelle\n1 Plakat, Klebestifte\nFür die Reserve: Karton, Klebeband",
+  "notizen": "Plan B\n– Lerngang nicht möglich: Schilder mit Wörtern im Klassenraum verstecken und suchen lassen.\n– Zeit knapp: Fälschungen nur mit STOP und BUS.\nErwartete Ergebnisse\n– Manche Wörter liegen beim Auge, obwohl die Kinder sie vorher sicher nannten. Das ist erwünscht.\nSicherheit\n– Nur im Schulhaus oder auf dem Hof, keine Straße. Gruppe zählen, Halt an festen Punkten.\nOrganisation\n– Wenn möglich eine zweite erwachsene Person mitnehmen.",
+  "sachanalyse": "Vom Erkennen zum Lesen\n– Günther beschreibt den Schriftspracherwerb in fünf zweistufigen Phasen, von symbolischen Anfängen bis zur automatisierten Kompetenz [[guenther86 33]]\n– Auf einer frühen Stufe erraten Kinder Wörter, indem sie sich an einzelnen Buchstaben oder Einzelheiten orientieren [[valt97 82]]\n– Beim Erkennen von Firmenzeichen nutzen Kinder Formen und auch ausgewählte Buchstaben [[scheer06 518]]\n– Deutschsprachige Kinder überwinden das logografische Lesen unter analytisch-synthetischem Unterricht rasch [[scheer06 518]]\n– Auch während das Erlesen vorherrscht, erkennen Kinder manche Wörter direkt [[scheer06 517]]\nWo ein Kind steht\n– Stufen werden nicht abgeschlossen, sie zeigen, welche Strategie gerade vorherrscht [[scheer17 77]]\n– Kinder verhalten sich je nach Zusammenhang unterschiedlichen Stufen entsprechend [[scheer06 514]]\n– Den Stand erkennt man an unbekannten Wörtern, denn Lernwörter werden auswendig gelernt [[valt97 84]]\nSchrift in der Umgebung\n– Ein Ziel in der Schuleingangsphase ist, Zeichen und Schrift in der eigenen Umgebung wiederzuerkennen [[lpdth26 24]]",
+  "lernvoraussetzungen": "Die Kinder kennen viele Buchstaben und können mit der Anlauttabelle Laute finden. Viele erkennen einige Wörter aus dem Alltag.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Buchstaben in Wörtern finden und mit der Anlauttabelle Laute zuordnen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit malen und vergleichen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "sich beim Gang an Absprachen halten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder erraten Wörter häufig nach einzelnen Buchstaben oder Einzelheiten.",
+     "b": [
+      "valt97",
+      "81–83"
+     ]
+    },
+    {
+     "t": "Manche meinen, wer ein Wort an Farbe und Form erkennt, habe es gelesen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurze Wörter und Fingerzug für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzwörter und eigenes Schreiben für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter vorsprechen und die Bedeutung zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Weg vorher abgehen und Wörter festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Den Weg abgehen, mindestens zwölf Wörter festlegen und fehlende Schilder aufhängen",
+    "tage": 3
+   },
+   {
+    "t": "Die schwarzen Wortkarten an die gefundenen Wörter anpassen und drucken",
+    "tage": 2
+   },
+   {
+    "t": "Fundkarten, Schilderkarten und Zeichenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Verpackungen und ein gemaltes STOP-Schild bereitlegen und die Namen darauf schwarz auf weißes Papier schreiben",
+    "tage": 1
+   },
+   {
+    "t": "Zweite erwachsene Person für den Gang anfragen",
+    "tage": 7
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fundkarten zum Abmalen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Mein Fundwort 1",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Mein Fundwort 2",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schwarze Wortkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "OMA",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "TOR",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "BUS",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "AUTO",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "HORT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "STOP",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "MENSA",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "AUSGANG",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Schilderkarten: echt und gefälscht",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80'><path d='M32 6H68L94 30V54L68 76H32L6 54V30Z' fill='%23c62828'/><text x='50' y='50' font-family='sans-serif' font-weight='bold' font-size='24' text-anchor='middle' fill='%23ffffff'>STOP</text></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80'><path d='M32 6H68L94 30V54L68 76H32L6 54V30Z' fill='%23c62828'/><text x='50' y='50' font-family='sans-serif' font-weight='bold' font-size='24' text-anchor='middle' fill='%23ffffff'>SOTP</text></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80'><rect x='14' y='8' width='72' height='66' rx='8' fill='%231565c0'/><text x='50' y='52' font-family='sans-serif' font-weight='bold' font-size='28' text-anchor='middle' fill='%23ffffff'>BUS</text></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80'><rect x='14' y='8' width='72' height='66' rx='8' fill='%231565c0'/><text x='50' y='52' font-family='sans-serif' font-weight='bold' font-size='28' text-anchor='middle' fill='%23ffffff'>BSU</text></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80'><rect x='6' y='18' width='88' height='46' rx='4' fill='%232e7d32'/><text x='50' y='52' font-family='sans-serif' font-weight='bold' font-size='30' text-anchor='middle' fill='%23ffffff'>AUS</text></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80'><rect x='6' y='18' width='88' height='46' rx='4' fill='%232e7d32'/><text x='50' y='52' font-family='sans-serif' font-weight='bold' font-size='30' text-anchor='middle' fill='%23ffffff'>ASU</text></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80'><path d='M22 14h56l6 62H16Z' fill='%23ffb300'/><rect x='30' y='4' width='40' height='10' fill='%236d4c41'/><text x='50' y='52' font-family='sans-serif' font-weight='bold' font-size='16' text-anchor='middle' fill='%234e342e'>KAKAO</text></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80'><path d='M22 14h56l6 62H16Z' fill='%23ffb300'/><rect x='30' y='4' width='40' height='10' fill='%236d4c41'/><text x='50' y='52' font-family='sans-serif' font-weight='bold' font-size='16' text-anchor='middle' fill='%234e342e'>KAKOA</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zeichen Auge und Finger",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "gekannt",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "gelesen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80'><path d='M42 72V46L28 56q-6 3-9-2t3-9l20-16V14q0-7 6-7t6 7v24h12q8 0 8 8v10q0 16-18 16Z' fill='none' stroke='%23222' stroke-width='4' stroke-linejoin='round'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Unser Klassenschild",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Macht ein Schild für etwas im Klassenraum, mit Bild und Wort. Schreibt das Wort einmal bunt und einmal schwarz.“",
+   "kinder": "Malen zu zweit ein Schild, etwa für die Leseecke oder den Müll, und schreiben das Wort bunt und schwarz.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Karton, Buntstifte, Klebeband"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Plakat schnell hängt. Die Kinder wenden an, dass Schrift auch ohne Farbe gelesen wird. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Schilder und Verpackungen stehen für alle Schrift, die man im Alltag zuerst an Farbe und Form erkennt. An ihnen zeigt sich der Unterschied zwischen einem gemerkten Bild und dem Lesen der Buchstaben, der bei jedem neuen Wort wiederkehrt.",
+   "gegenwart": "Erstklässlerinnen und Erstklässler erkennen Wörter auf Schildern und Verpackungen oft schon sicher, bevor sie die Buchstaben können. Viele sagen dann stolz, sie könnten lesen. Die Stunde nimmt diesen Stolz ernst und zeigt den nächsten Schritt.",
+   "zukunft": "Wer weiß, dass man ein unbekanntes Wort Laut für Laut erschließen kann, ist nicht mehr auf Gewohntes angewiesen. Darauf bauen das Lesen von Sätzen und Texten und das Rechtschreiben auf.",
+   "struktur": "Ein Wort hat eine Gestalt aus Farbe und Form und eine Reihe von Buchstaben. Ändert man die Gestalt, bleiben die Buchstaben. Ändert man die Buchstaben, ändert sich das Wort, auch wenn die Gestalt gleich bleibt.",
+   "zugang": "Ein Schild, das die Kinder kennen, wirkt plötzlich fremd, wenn es schwarz und ohne Form ist. Diese kleine Verblüffung trägt die Frage der Stunde. Fälschungen, die bunt aussehen und doch falsch geschrieben sind, stellen sie noch einmal.",
+   "reduktion": "Ausgewählt sind wenige Wörter in Großbuchstaben aus der Schule. Kleinschreibung, Sichtwortschatz als Begriff und Wörter mit schwierigen Lautverbindungen bleiben weg. Ob ein Wort erlesen oder erinnert wurde, lässt sich nicht immer sicher sagen, die Sortierung ist eine Selbstauskunft.",
+   "methodik": "Erst erleben, dann selbst suchen, dann verkleidet prüfen, dann Laut für Laut erschließen, dann Fälschungen finden. Der Wörtergang steht vor der Probe, weil die Kinder die eigenen Fundwörter im Kopf haben. Die Fälschungen kommen nach dem Erlesen, weil sie genau dieses Lesen fordern.",
+   "diff": "Alle suchen, sortieren, lesen und finden Fälschungen. Basis bearbeitet drei kurze Wörter und zeigt die Fehlerstelle. Erweitert liest mehr Wörter, schreibt eines ohne Vorlage und nennt die vertauschten Buchstaben. Entschieden wird beim Sortieren: Wer alle Karten zum Auge legt, bekommt das Erlesen mit Fingerzug.",
+   "schwierig": "Kinder behaupten zu lesen, obwohl sie erinnern: ein unbekanntes Wort mit denselben Buchstaben anbieten. Sie nennen Buchstabennamen: den Laut vorsprechen. Beim Gang laufen sie auseinander: Halt an festen Punkten und ein vereinbartes Klopfzeichen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Wörtergang im Schulhaus sorgsam zwei Wörter so, wie sie dort aussehen, abzeichnen.",
+   "Die Schülerinnen und Schüler können bei der Verkleidungsprobe mit schwarzen Wortkarten ehrlich Wörter, die nur mit Farbe und Form erkannt werden, von erlesenen Wörtern unterscheiden.",
+   "Die Schülerinnen und Schüler können mit der Anlauttabelle Laut für Laut ein Fundwort erlesen.",
+   "Die Schülerinnen und Schüler können an gefälschten Schriftzügen genau den vertauschten Buchstaben zeigen.",
+   "Die Schülerinnen und Schüler können beim Plakat an einem eigenen Beispiel beschreiben, woran man merkt, dass man ein Wort wirklich gelesen hat."
+  ]
+ },
+ "blaetter": []
+}

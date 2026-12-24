@@ -1,0 +1,685 @@
+{
+ "thema": "deutsch/lesen-lernen",
+ "titel": "Haus oder Maus? Ein Buchstabe ändert alles",
+ "kurz": "Die Kinder tauschen Buchstaben, lesen ähnliche Wörter bis zum Ende und prüfen die Bedeutung am Bild.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Ähnliche Wörter genau erlesen und ihre Bedeutung am Bild prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-14",
+    "t": "Einzellaute zu Silben und Wörtern zusammenziehen"
+   }
+  },
+  "grobziel2": "Untersuchen, wie ein getauschter Buchstabe die Bedeutung ändert",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "Bedeutungsveränderungen von Wörtern durch das Ersetzen, Hinzufügen, Weglassen und Umstellen von Lauten, Buchstaben oder Wortbausteinen untersuchen"
+   }
+  },
+  "kinderziel": "Ich lese bis zum letzten Buchstaben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim absichtlich falschen Vorlesen",
+     "mass": "durch Zeigen auf den Buchstaben",
+     "inhalt": "die Stelle, an der sich die Wörter unterscheiden,",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger unter dem Wort und zwei Bildern zur Auswahl",
+     "erw": "mit dem Satz „Da steht ein H und kein M“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Zauberkette",
+     "mass": "richtig",
+     "inhalt": "den ausgetauschten Buchstaben",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "beim Tausch am Wortanfang mit Zeigen",
+     "erw": "auch beim Tausch in der Wortmitte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Buchstabenkarten im Tandem",
+     "mass": "bis zum letzten Buchstaben genau",
+     "inhalt": "ein neues Wort aus einem alten",
+     "op": "legen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern Haus, Maus, Hose und Rose",
+     "erw": "mit Tausch in der Mitte wie bei Hand und Hund"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Blatt",
+     "mass": "sorgfältig",
+     "inhalt": "das zum Bild passende Wort",
+     "op": "ankreuzen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "in den ersten zwei Aufgaben mit Fingerführung",
+     "erw": "auch in den Quatschsätzen der dritten Aufgabe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase: Da stimmt was nicht",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt eine Kinderhose und einen Hut auf den Tisch. Zeigt die Wortkarte „Hose“.\nSagt: „Ich lese. H…, ach, das ist der Hut!“ und setzt den Hut auf.\nWartet, bis die Kinder protestieren. Fragt: „Woran seht ihr das?“\nFährt mit dem Finger unter dem Wort entlang und lautiert langsam bis zum Ende: „H, o, s, e. Hose.“\nSagt: „Heute lest ihr bis zum letzten Buchstaben. Wer nur den Anfang anschaut, rät.“",
+    "kinder": "Schauen auf die Karte und rufen „Nein, das ist die Hose!“.\nZeigen auf das o, das s und das e.\nSprechen die Laute mit und lesen „Hose“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten groß"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Kinderhose, 1 Hut"
+     }
+    ],
+    "kommentar": "Das eigene Verlesen der Lehrkraft erlaubt den Kindern, den Fehler zu finden. Sie erleben, dass Raten etwas Falsches ergibt.",
+    "kommentarAp": "Die Lehrkraft macht selbst den Fehler, kein Kind wird vorgeführt. Alle dürfen protestieren."
+   },
+   {
+    "phase": "Verstehensphase: Die Zauberkette",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Legt mit großen Magnetbuchstaben H, au, s an die Tafel, liest „Haus“ und malt ein kleines Haus daneben.\nTauscht das H gegen M: „Wer liest jetzt?“ Dann M gegen L. Die Kinder zeigen oder malen das passende Bild dazu.\nWiederholt mit „Hose“, „Rose“, „Dose“.\nFragt nach jedem Schritt: „Welcher Buchstabe hat gezaubert?“",
+    "kinder": "Lesen nacheinander „Haus“, „Maus“, „Laus“ und zeigen auf die Bilder.\nSagen: „Das M hat gezaubert.“\nLesen „Hose“, „Rose“, „Dose“ und nennen wieder den neuen Buchstaben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Magnetbuchstaben H, M, L, R, D, au, s, o, e"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten groß"
+     }
+    ],
+    "kommentar": "Nur ein Buchstabe ändert sich. Damit lenkt die Kette den Blick auf genau die Stelle, an der beim Raten hinweggeschaut wird.",
+    "kommentarAp": "Die Antworten kommen zuerst im Chor, dann von einzelnen Freiwilligen. So traut sich auch, wer unsicher ist."
+   },
+   {
+    "phase": "Erarbeitung: Wir zaubern zu zweit",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar einen Umschlag mit Buchstabenkarten und Bildkarten.\nMacht vor: Ein Kind tauscht einen Buchstaben, das andere liest und legt das Bild daneben. Dann wird gewechselt.\nGeht herum, lässt mit dem Finger unter dem Wort lesen und fragt: „Was bedeutet das Wort? Zeig es.“\nLässt am Ende das letzte Wort liegen. Das Nachbarpaar liest es und legt das Bild dazu.",
+    "kinder": "Legen „Haus“, tauschen zu „Maus“, lesen und suchen das Bild.\nWechseln die Rollen.\nLesen beim Nachbarpaar das letzte Wort und legen das passende Bild dazu.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Buchstabenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten"
+     }
+    ],
+    "kommentar": "Jedes Kind tauscht und liest. Das Bild zeigt sofort, ob das Wort bis zum Ende gelesen wurde.",
+    "kommentarAp": "Die Rollen wechseln bei jedem Wort, so muss niemand allein lange warten.",
+    "auftrag": [
+     "11 Minuten",
+     "Tausche einen Buchstaben, dein Partner liest und zeigt das Bild.",
+     "Zu zweit",
+     "Bildkarten, Lehrkraft",
+     "Fertig, wenn jedes Kind dreimal getauscht und dreimal gelesen hat.",
+     "Das Nachbarpaar liest das letzte Wort.",
+     "Buchstabenkarten und Bildkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit Haus, tauscht nur den ersten Buchstaben (M, L) und danach bei Hose (R, D)."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Tauscht auch in der Mitte: Hand wird Hund, Hose wird Hase."
+     }
+    ]
+   },
+   {
+    "phase": "Übungsphase: Genau lesen",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Teilt das Blatt „Haus oder Maus?“ aus. Zeigt an der ersten Aufgabe: „Finger unter das Wort, bis zum Ende, dann ankreuzen.“\nGeht herum, lässt bei Unsicherheit laut lesen und fragt: „Wie heißt der letzte Buchstabe?“\nKontrolliert mit den Kindern die erste Aufgabe laut.",
+    "kinder": "Lesen Wort für Wort, vergleichen mit dem Bild, kreuzen an.\nLesen die Sätze und wählen das Bild.\nStreichen im Quatschsatz das falsche Wort und schreiben das richtige.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt „Haus oder Maus?“"
+     }
+    ],
+    "kommentar": "Das Blatt übt das genaue Hinschauen allein, vom einzelnen Wort bis zum Satz. Die Sterne zeigen die Schwere.",
+    "kommentarAp": "Jedes Kind arbeitet in seinem Tempo. Wer fertig ist, darf leise ein neues Zauberwort mit den Karten legen.",
+    "auftrag": [
+     "10 Minuten",
+     "Lies genau und kreuze an.",
+     "Allein",
+     "Finger unter dem Wort, leise fragen",
+     "Fertig, wenn die erste Aufgabe und wenigstens ein Satz bearbeitet sind.",
+     "Die erste Aufgabe wird gemeinsam geprüft.",
+     "Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeitet die erste und zweite Aufgabe und liest halblaut mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet alle drei Aufgaben und erklärt leise, welcher Buchstabe das falsche Wort verraten hat."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Woran merke ich, dass ich geraten habe?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt noch einmal die Karte „Hose“ und fragt: „Ich habe Hut gesagt. Woran hätte ich es merken können?“\nSchreibt zwei Zeichen an die Tafel: Finger unter dem Wort, bis zum Ende.\nFragt: „Was hast du heute gemerkt?“\nDaumenprobe: „Ich habe bis zum letzten Buchstaben gelesen.“",
+    "kinder": "Antworten: „Weil da ein o, s und e steht.“ „Der Finger muss bis zum Ende.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten groß"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelzeichen"
+     }
+    ],
+    "kommentar": "Die Kinder fassen die Lesehandlung in eigenen Worten. Das Zeichen bleibt an der Tafel für die nächsten Lesestunden.",
+    "kommentarAp": "Die Daumenprobe ist freiwillig sichtbar. Sie zeigt der Lehrkraft, wer noch Hilfe braucht."
+   }
+  ],
+  "material": "Je Paar: 1 Umschlag mit Buchstabenkarten und Bildkarten\nJe Kind: Blatt „Haus oder Maus?“, Bleistift\nVorn: 1 Kinderhose, 1 Hut, große Magnetbuchstaben (H, M, L, R, D, au, s, o, e), Tafel",
+  "notizen": "Plan B\n– Noch nicht alle Buchstaben eingeführt: nur Haus, Maus und Laus verwenden, vom Blatt nur Aufgabe 1.\n– Zeit knapp: nur die ersten beiden Aufgaben des Blatts.\nErwartete Ergebnisse\n– Die Kinder zeigen auf die unterschiedliche Stelle und nennen den Buchstaben.\nOrganisation\n– Buchstabenkarten auf dickeres Papier drucken, pro Umschlag einen Satz. Nach der Stunde in die Umschläge zurück.",
+  "sachanalyse": "Wie Kinder Wörter erkennen\n– Zum Worterkennen führen zwei Wege: das direkte Erkennen als Sichtwort und das Erlesen Buchstabe für Buchstabe [[scheer06 515]]\n– Den Satzzusammenhang zum Erraten von Wörtern zu nutzen, hat sich als ineffizient erwiesen, weil die Korrektur Zeit kostet [[scheer06 516]]\n– Auf einer frühen Stufe erraten Kinder Wörter häufig nach dem Anfangsbuchstaben und verwechseln sie dabei [[valt97 82]]\n– Wo ein Kind steht, zeigt sich beim Lesen unbekannter Wörter, denn Lernwörter werden zunächst auswendig gelernt [[valt97 84]]\nGenau lesen und verstehen\n– Kinder lesen bekannte Texte scheinbar richtig, weil sie sie auswendig gelernt haben [[schruender13 47]]\n– Lesen braucht artikulatorisches und gedankliches Probieren, das nicht als Fehler unterbunden werden soll [[schruender13 47]]\n– Auch ein richtig ausgesprochenes Wort kann unverstanden bleiben, deshalb wird von Anfang an nach der Bedeutung gefragt [[schruender13 50]]\n– Schlecht lesende Kinder lassen sich auch durch leichte Veränderungen der Wortgestalt irritieren [[schruender13 50]]\n– Gelingt das Zusammenschleifen nicht, wird mit nur sieben bis acht Buchstaben geübt [[schruender13 51]]\n– Nimmt man den Anlaut weg oder setzt einen Laut davor, entsteht ein neues Wort, etwa aus Reis das Wort Eis [[kuespert 46]]",
+  "lernvoraussetzungen": "Die Kinder kennen die verwendeten Buchstaben und Laute und schleifen erste Silben zusammen. Die Karte „au“ ist als ein Zeichen bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Laute zu einem kurzen Wort zusammenschleifen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "ein Bild zum Wort zuordnen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder erraten Wörter häufig nach dem Anfangsbuchstaben.",
+     "b": [
+      "valt97",
+      "81–83"
+     ]
+    },
+    {
+     "t": "Manche sagen ein Wort, das sie auswendig kennen, ohne die Buchstaben zu prüfen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tausch nur am Anfang für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Tausch in der Mitte und Quatschsätze für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Gegenstände zeigen, damit die Wörter Bedeutung bekommen",
+     "art": "sprache"
+    },
+    {
+     "t": "Umschläge vorher packen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eingeführte Buchstaben prüfen; die Blattsätze brauchen weitere (z. B. T, i, w, z)",
+    "tage": 1
+   },
+   {
+    "t": "Buchstabenkarten, Bildkarten und große Wortkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "12 Umschläge packen, Blatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Kinderhose und Hut bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Buchstabenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "H",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "M",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "L",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "R",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "au",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "s",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "o",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "e",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "a",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "u",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "n",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "d",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' width='400' height='320' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 40 50 10 86 40' /><path d='M22 36V74H78V36'/><path d='M42 74V52H58V74' fill='%23d9d9d9'/><rect x='28' y='46' width='10' height='10'/><rect x='62' y='46' width='10' height='10'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='55' cy='50' rx='27' ry='17' fill='%23d9d9d9'/><circle cx='30' cy='30' r='10'/><path d='M28 42Q10 46 12 56Q22 62 36 60'/><circle cx='24' cy='48' r='2' fill='%23222'/><path d='M82 52Q98 52 94 68Q90 76 80 70'/><path d='M46 66v6M66 66v6'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='50' cy='46' rx='15' ry='22' fill='%23d9d9d9'/><circle cx='50' cy='16' r='8'/><path d='M46 10l-6-6M54 10l6-6M36 34L18 24M35 46H14M36 58L18 72M64 34l18-10M65 46h21M64 58l18 14M38 40h24M37 52h26'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' width='400' height='320' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 8H72L80 74H58L50 32L42 74H20Z' fill='%23d9d9d9'/><path d='M27 17H73M50 17V32'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' width='400' height='320' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='26' r='20' fill='%23d9d9d9'/><path d='M38 26C38 14 62 14 62 27C62 37 45 37 45 28C45 22 56 21 55 28'/><path d='M50 46V76'/><path d='M50 62C38 62 30 56 28 50C40 48 48 54 50 62Z'/><path d='M50 68C60 70 70 64 72 56C60 56 52 60 50 68Z'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' width='400' height='320' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M26 18V66C26 77 74 77 74 66V18'/><ellipse cx='50' cy='18' rx='24' ry='8' fill='%23d9d9d9'/><path d='M26 32C32 40 68 40 74 32M26 56C32 64 68 64 74 56'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M34 76V54L18 38q-4-6 2-8t12 10V16q0-7 6-7t6 7v20V10q0-7 6-7t6 7v26V14q0-7 6-7t6 7v30V26q0-6 5-6t5 7v29Q73 70 64 76Z' fill='%23d9d9d9'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 24Q50 10 70 24Q80 40 70 62Q50 76 30 62Q20 40 30 24Z'/><path d='M30 24Q10 18 14 44Q18 58 28 48' fill='%23d9d9d9'/><path d='M70 24Q90 18 86 44Q82 58 72 48' fill='%23d9d9d9'/><circle cx='41' cy='38' r='3' fill='%23222'/><circle cx='59' cy='38' r='3' fill='%23222'/><ellipse cx='50' cy='52' rx='6' ry='4' fill='%23222'/><path d='M50 56v6q-6 6-12 1M50 62q6 6 12 1'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='38' cy='22' rx='7' ry='19' fill='%23d9d9d9'/><ellipse cx='62' cy='22' rx='7' ry='19' fill='%23d9d9d9'/><circle cx='50' cy='52' r='22'/><circle cx='42' cy='47' r='2.5' fill='%23222'/><circle cx='58' cy='47' r='2.5' fill='%23222'/><path d='M46 57l4 4 4-4M50 61v5M50 66q-6 4-10 0M50 66q6 4 10 0M28 56l-14-3M28 62l-13 4M72 56l14-3M72 62l13 4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wortkarten groß",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Hose",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haus",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Maus",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Laus",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Rose",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dose",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Blitzlesen und prüfen",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Zeigt eine Wortkarte nur kurz und fragt: „Was habt ihr gelesen? Prüft.“ Zeigt die Karte dann lange und lässt die Kinder mit dem Finger in der Luft mitlesen.",
+   "kinder": "Raten zuerst, prüfen dann und lesen die Karte bis zum Ende. Merken, dass nur das Ende zeigt, ob es stimmt.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Wortkarten groß"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle mit dem Blatt früh fertig sind. Der Vergleich von Raten und Prüfen festigt den Kern. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Haus, Maus und Laus stehen für alle Wörter, die einander gleichen und doch Verschiedenes bedeuten. An ihnen wird sichtbar, was für jedes neue Wort gilt: Erst alle Buchstaben bis zum Ende sagen, was dasteht.",
+   "gegenwart": "Erstklässlerinnen und Erstklässler erkennen manches Wort an Anfang und Umriss und sagen dann schnell das falsche. Beim Vorlesen mit Erwachsenen ist das oft zu hören.",
+   "zukunft": "Genaues Lesen ist die Grundlage für das Verstehen von Sätzen und Texten. Auch das Rechtschreiben lebt davon, Buchstaben in der Reihenfolge wahrzunehmen.",
+   "struktur": "Jedes Wort besteht aus Buchstaben in fester Reihenfolge. Tauscht man einen aus, ändert sich der Laut an dieser Stelle und damit die Bedeutung. Das Bild zeigt, ob die Bedeutung stimmt.",
+   "zugang": "Die Lehrkraft setzt nach einem Blick den Hut auf, obwohl „Hose“ dasteht. Das ist so offensichtlich falsch, dass die Kinder von selbst nach dem Wort schauen. Beim Zaubern lässt sich die Veränderung mit der Hand herstellen.",
+   "reduktion": "Ausgewählt sind wenige Wörter mit den Buchstaben H, M, L, R, D, a, au, o, u, s, e, n und d. Lange Wörter, Silbengrenzen und Dehnungen bleiben weg. Welche Buchstaben wirklich sicher sind, entscheidet der Stand der Klasse, andere kommen nur in den Sätzen auf dem Blatt vor und werden dort bei Bedarf vorgelesen.",
+   "methodik": "Erst falsches Lesen erleben, dann gemeinsam zaubern, dann zu zweit, dann allein auf dem Blatt. Die Buchstabenkarten lassen das Tauschen mit den Händen geschehen, das Blatt fordert die gleiche Entscheidung ohne Hilfe eines Partners.",
+   "diff": "Alle lesen, tauschen und prüfen mit dem Bild. Basis tauscht nur am Anfang und bearbeitet zwei Blattaufgaben. Erweitert tauscht in der Mitte und bearbeitet auch die Quatschsätze. Entschieden wird beim Zaubern: Wer nach zwei Wörtern das Ende rät, bleibt beim Anfangstausch und liest mit dem Finger.",
+   "schwierig": "Kinder nennen den Buchstabennamen statt des Lauts: den Laut vorsprechen und lang ziehen. Sie raten nach dem Bild: Bild verdecken, erst lesen, dann aufdecken. Die Karte „au“ wird als zwei Buchstaben gelesen: als ein Zeichen zeigen und gemeinsam sprechen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim absichtlich falschen Vorlesen durch Zeigen auf den Buchstaben die Stelle, an der sich die Wörter unterscheiden, zeigen.",
+   "Die Schülerinnen und Schüler können in der Zauberkette richtig den ausgetauschten Buchstaben benennen.",
+   "Die Schülerinnen und Schüler können mit Buchstabenkarten im Tandem bis zum letzten Buchstaben genau ein neues Wort aus einem alten legen.",
+   "Die Schülerinnen und Schüler können auf dem Blatt sorgfältig das zum Bild passende Wort ankreuzen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Haus oder Maus? Genau lesen",
+   "s": {
+    "titel": "Haus oder Maus?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Welches Wort passt? Kreuze an.",
+     "text": "[Bild 1]\n- Maus\n+ Haus\n- Laus\n[Bild 2]\n+ Hose\n- Rose\n- Dose",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTQgNDAgNTAgMTAgODYgNDAiIC8+PHBhdGggZD0iTTIyIDM2Vjc0SDc4VjM2Ii8+PHBhdGggZD0iTTQyIDc0VjUySDU4Vjc0IiBmaWxsPSIjZDlkOWQ5Ii8+PHJlY3QgeD0iMjgiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiLz48cmVjdCB4PSI2MiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIvPjwvc3ZnPg==",
+       "ratio": 0.8
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjggOEg3Mkw4MCA3NEg1OEw1MCAzMkw0MiA3NEgyMFoiIGZpbGw9IiNkOWQ5ZDkiLz48cGF0aCBkPSJNMjcgMTdINzNNNTAgMTdWMzIiLz48L3N2Zz4=",
+       "ratio": 0.8
+      }
+     ],
+     "bh": 15,
+     "niveau": 1,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Lies. Welches Bild passt? Kreuze an.",
+     "text": "Mia hat eine Rose.\n- [Bild 2]\n+ [Bild 1]\n- [Bild 3]\nIn der Dose ist Tee.\n+ [Bild 3]\n- [Bild 2]\n- [Bild 1]",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjI2IiByPSIyMCIgZmlsbD0iI2Q5ZDlkOSIvPjxwYXRoIGQ9Ik0zOCAyNkMzOCAxNCA2MiAxNCA2MiAyN0M2MiAzNyA0NSAzNyA0NSAyOEM0NSAyMiA1NiAyMSA1NSAyOCIvPjxwYXRoIGQ9Ik01MCA0NlY3NiIvPjxwYXRoIGQ9Ik01MCA2MkMzOCA2MiAzMCA1NiAyOCA1MEM0MCA0OCA0OCA1NCA1MCA2MloiLz48cGF0aCBkPSJNNTAgNjhDNjAgNzAgNzAgNjQgNzIgNTZDNjAgNTYgNTIgNjAgNTAgNjhaIi8+PC9zdmc+",
+       "ratio": 0.8
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjggOEg3Mkw4MCA3NEg1OEw1MCAzMkw0MiA3NEgyMFoiIGZpbGw9IiNkOWQ5ZDkiLz48cGF0aCBkPSJNMjcgMTdINzNNNTAgMTdWMzIiLz48L3N2Zz4=",
+       "ratio": 0.8
+      },
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjYgMThWNjZDMjYgNzcgNzQgNzcgNzQgNjZWMTgiLz48ZWxsaXBzZSBjeD0iNTAiIGN5PSIxOCIgcng9IjI0IiByeT0iOCIgZmlsbD0iI2Q5ZDlkOSIvPjxwYXRoIGQ9Ik0yNiAzMkMzMiA0MCA2OCA0MCA3NCAzMk0yNiA1NkMzMiA2NCA2OCA2NCA3NCA1NiIvPjwvc3ZnPg==",
+       "ratio": 0.8
+      }
+     ],
+     "bh": 15,
+     "niveau": 2,
+     "typ": "auswahl"
+    },
+    {
+     "zellen": [
+      [
+       "Tom wohnt in einer Maus.",
+       "[Haus]"
+      ],
+      [
+       "Ben zieht eine Rose an.",
+       "[Hose]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 13,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 45",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Ein Wort ist falsch. Streiche es. Schreibe das richtige Wort.",
+     "niveau": 3
+    }
+   ],
+   "von": "ab:deutsch/lesen-lernen#k1"
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "thema": "sachunterricht/wasservoegel",
+ "titel": "Ein Brot für die Ente: Ist das wirklich nett?",
+ "kurz": "Die Kinder decken für Stockente, Schwan und Blässhuhn den Tisch der Natur, prüfen das Brot und gestalten ein Schild für den Teich.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am Beispiel des Entenfütterns prüfen, ob eine gut gemeinte Handlung den Wasservögeln wirklich nützt, und das eigene Verhalten am Teich begründen",
+  "grobMeta": {
+   "th": [
+    "selbst",
+    "sozial",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-s-4",
+    "t": "Verantwortungsbewusstsein für das eigene Verhalten an und in Gewässern entwickeln (BNE)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, ob Brot für die Ente wirklich nett ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Speisekarte des Vogels in der Gruppe",
+     "mass": "richtig",
+     "inhalt": "das Futter eines Wasservogels auf seinen Teller",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten und vorgelesener Speisekarte",
+     "erw": "mit dem Satz, wo der Vogel dieses Futter findet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich von Teller und Brotscheibe",
+     "mass": "in ganzen Sätzen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum Brot kein gutes Futter ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Brot ist nicht gut, denn …“",
+     "erw": "mit zwei Folgen, die auseinander entstehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf einem eigenen Schild für den Teich",
+     "mass": "verständlich",
+     "inhalt": "eine Botschaft für Teichbesucher",
+     "op": "gestalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Bild und dem ergänzten Satzanfang „… weil …“",
+     "erw": "mit einer Antwort auf den Satz „Die haben doch Hunger“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Vergleich bei der zweiten Eckenwahl",
+     "mass": "mit einem Grund",
+     "inhalt": "den eigenen Standpunkt zum Füttern",
+     "op": "begründen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf eine der drei Folgenkarten",
+     "erw": "mit dem Fall eines verletzten Vogels im Frost"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Nett oder nicht nett?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vier Ecken"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt ein blaues Tuch als Teich aus, dazu das Bild und eine Tüte mit einer Scheibe Brot. Wartet.\nErzählt: „Lina geht mit ihrem Opa zum Teich. Sie bringt den Enten Brot mit.“\nLegt in drei Ecken die Karten „nett“, „nicht nett“ und „weiß noch nicht“.\nBittet: „Geht in eure Ecke. Sagt, wenn ihr mögt, warum.“\nSchreibt die Zahl der Kinder je Ecke an die Tafel. Sagt: „Am Ende dürft ihr neu wählen.“",
+    "kinder": "Schauen, erzählen, gehen in eine Ecke. Sagen zum Beispiel: „Die Ente hat Hunger.“ „Brot ist nicht gesund.“\nMerken sich ihren Platz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Teich und Schilder"
+     },
+     {
+      "typ": "frei",
+      "name": "blaues Tuch, Brottüte, Kreide"
+     }
+    ],
+    "kommentar": "Die Frage ist offen und kommt aus dem Alltag. Die Ecken machen Meinungen sichtbar, ohne jemanden zu bewerten."
+   },
+   {
+    "phase": "Den Tisch der Natur decken",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet sechs Vierergruppen. Je zwei Gruppen bekommen Stockente, Höckerschwan oder Blässhuhn.\nGibt jeder Gruppe Speisekarte, Pappteller und acht Futterkarten.\nSagt: „Lest die Speisekarte. Legt auf den Teller nur, was euer Vogel dort liest. Der Rest bleibt daneben.“\nLiest den Basisgruppen die Karte leise vor.\nFragt an den Tischen: „Wo findet euer Vogel das? Was bleibt übrig?“",
+    "kinder": "Lesen die Speisekarte, legen Karten auf den Teller, prüfen gemeinsam.\nVergleichen mit der zweiten Gruppe desselben Vogels.\nMerken: Das Brot steht auf keiner Speisekarte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Speisekarten der Vögel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Futterkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Pappteller"
+     }
+    ],
+    "kommentar": "Die Kinder erschließen die natürliche Nahrung selbst. So wird das Brot als Fremdes sichtbar, bevor die Lehrkraft etwas erklärt.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt das Futter eures Vogels auf den Teller.",
+     "In Vierergruppen mit den Rollen Lesen, Legen, Prüfen, Berichten",
+     "Speisekarte, Bildkarten",
+     "Fertig, wenn jede Karte einen Platz hat: Teller oder daneben.",
+     "Vergleich mit der Zwillingsgruppe",
+     "Gedeckter Teller"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt die Speisekarte vorgelesen und legt die Bildkarten dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest selbst, legt und sagt zu jeder Karte, ob der Vogel sie im Wasser oder am Ufer findet."
+     }
+    ]
+   },
+   {
+    "phase": "Was macht das Brot?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Erzählen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt die Brotscheibe neben einen gedeckten Teller. Fragt: „Steht Brot auf einer Speisekarte?“\nFragt beim Blässhuhn: „Es frisst fast alles. Ist dann auch Brot gut?“\nErzählt drei Folgen und hängt je eine Karte an die Tafel: Dem Brot fehlen wichtige Stoffe. Die Vögel gewöhnen sich an Menschen und werden abhängig. Liegengebliebenes Brot macht das Wasser schlechter.\nFragt nach jeder Karte: „Was heißt das für die Ente?“",
+    "kinder": "Vergleichen und erklären: „Schlucken kann das Blässhuhn das Brot, aber es tut ihm nicht gut.“\nSagen die Folgen in eigenen Worten: „Die Ente sucht dann nicht mehr selbst.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Folgenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "eine Scheibe Brot"
+     }
+    ],
+    "kommentar": "Drei Karten ordnen das Wissen. Die Nachfrage zum Allesfresser räumt das naheliegende Gegenargument aus."
+   },
+   {
+    "phase": "Unser Schild für den Teich",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Zeichnen und Gestalten",
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt ein Beispiel für ein Schild mit Bild und Satz an der Tafel und wischt es wieder ab.\nSagt: „Malt ein Schild. Schreibt darunter: Schauen statt füttern, weil …“\nSagt zu schnellen Kindern: „Oma sagt: Die haben doch Hunger. Antworte ihr.“\nHilft mit den Folgenkarten an der Tafel.",
+    "kinder": "Malen ein Schild und ergänzen den Satz mit einem Grund.\nSchnelle Kinder antworten Oma in zwei Sätzen.\nZeigen das Schild dem Nachbarn.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Schild und Antwort"
+     }
+    ],
+    "kommentar": "Aus dem Wissen wird eine Botschaft an andere. Das Weil zwingt zur Begründung.",
+    "auftrag": [
+     "9 Minuten",
+     "Male ein Schild und begründe mit weil.",
+     "Allein, dann dem Nachbarn zeigen",
+     "Folgenkarten an der Tafel, Satzanfang",
+     "Fertig, wenn Bild und Weil-Satz da sind.",
+     "Der Nachbar sagt, ob er den Grund versteht.",
+     "Schild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt das Schild und ergänzt den Satz mit einem Wort oder diktiert den Grund."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt den Weil-Satz mit zwei Folgen und antwortet Oma."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wählst du neu?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vier Ecken",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die drei Eckenkarten wieder hin. Bittet: „Wählt neu. Ist es dieselbe Ecke?“\nFragt Kinder, die gewechselt haben: „Was hat dich umgestimmt?“\nErzählt: „Im langen Frost sitzt eine verletzte Ente im Eis fest.“ Fragt: „Was tust du?“\nSichert: „Nicht aufs Eis. Hol sofort Erwachsene.“\nSchließt: „Wer nett sein will, schaut hin und lässt den Vögeln ihr eigenes Futter.“",
+    "kinder": "Wählen neu, begründen: „Ich wusste nicht, dass Brot fehlt, was die Ente braucht.“\nZum Eis: „Ich rufe einen Erwachsenen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Teich und Schilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Zahlen an der Tafel"
+     }
+    ],
+    "kommentar": "Der Platzwechsel zeigt, dass Wissen ein Urteil ändern kann. Der Notfall verhindert die falsche Regel, man dürfe nie helfen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Schilder-Rundgang",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Galeriegang"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Lässt die Schilder auf den Tischen liegen. „Geht leise herum. Welcher Grund überzeugt euch?“",
+   "kinder": "Gehen herum, lesen Schilder und nennen danach einen Grund, der sie überzeugt.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1",
+     "name": "Schild und Antwort"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn viele früh fertig sind. Die Kinder prüfen, ob ihre Botschaften verstanden werden."
+  },
+  "dida": {
+   "exemplar": "Das Entenfüttern steht für viele gut gemeinte Eingriffe in die Natur. An ihm lässt sich lernen, erst zu fragen, was ein Tier braucht, bevor man ihm etwas gibt.",
+   "gegenwart": "Viele Kinder kennen den Teich oder den Fluss mit Enten und haben gefüttert oder gesehen, wie andere füttern. Füttern fühlt sich freundlich an. Die Stunde nimmt dieses Gefühl ernst und prüft es.",
+   "zukunft": "Die Kinder werden oft vor der Frage stehen, ob Hilfe wirklich hilft. Sie üben, ein Urteil mit Gründen zu ändern und Rücksicht am Wasser zu zeigen.",
+   "struktur": "Jeder Vogel hat eine natürliche Nahrung. Fremdes Futter wirkt dreifach: auf den Körper, auf das Verhalten und auf das Wasser. Deshalb ist Zurückhaltung die bessere Hilfe.",
+   "zugang": "Eine Brottüte am Teich und die Frage „nett oder nicht nett“ wecken Meinungen. Der gedeckte Teller macht die natürliche Nahrung anschaulich.",
+   "reduktion": "Drei bekannte Vögel und drei Folgen. Krankheiten, höhere Vogelzahlen und zertretene Ufer bleiben weg. „Wichtige Stoffe“ steht für Mineralien und Vitamine; das ist vereinfacht, aber richtig.",
+   "bildung": "Bildungsinhalt ist, Verantwortung für das eigene Handeln an Gewässern zu übernehmen: Gute Absicht reicht nicht, man muss die Folgen kennen.",
+   "lernaufgabe": "„Deckt den Tisch eures Vogels. Findet heraus, ob Brot darauf gehört, und sagt es anderen auf einem Schild.“ Die Kinder lesen, sortieren, urteilen und geben ihr Urteil weiter.",
+   "momente": "Beim Tellerdecken: Begründet das Kind mit der Speisekarte oder mit eigenem Geschmack? Beim Blässhuhn: Unterscheidet es zwischen schlucken und guttun? Beim Schild: Nennt der Weil-Satz eine Folge für den Vogel?",
+   "methodik": "Die Eckenwahl am Anfang und Ende macht Lernen sichtbar. Das Sortieren auf Tellern ist handelnd und kommt ohne lange Texte aus. Echtes Füttern findet nicht statt.",
+   "diff": "Alle decken einen Teller, hören die Folgen und gestalten ein Schild. Basis bekommt die Speisekarte vorgelesen und diktiert bei Bedarf, Erweitert verortet das Futter und antwortet Oma. Wer beim Lesen stockt, liest zu zweit.",
+   "schwierig": "Kinder, deren Familien füttern, dürfen sich nicht beschämt fühlen: Viele wissen es nicht. Beim Blässhuhn heißt „frisst alles“ nicht „alles tut gut“. Aus „nicht füttern“ darf nicht „nie helfen“ werden."
+  },
+  "material": "Lehrkraft: blaues Tuch, Papiertüte mit 1 Scheibe Brot, Magnete\nJe Gruppe (6): 1 Speisekarte, 1 Satz mit 8 Futterkarten, 1 Pappteller\nJe Kind: Blatt „Schild und Antwort“, Bleistift, Buntstifte\nTafel: Folgenkarten und Tafelbild",
+  "notizen": "Plan B\n– Kein Platz für die Ecken: Kinder zeigen mit dem Daumen hoch, quer oder runter.\n– Gruppe zu schnell: Teller mit der Zwillingsgruppe tauschen und prüfen.\nErwartetes Ergebnis\n– Stockente: Schnecken, Würmer, Larven, Samen, Gras, Wasser- und Uferpflanzen.\n– Höckerschwan: Wasser- und Uferpflanzen. Gras am Ufer gilt auch.\n– Blässhuhn: alle Karten außer Brot.\n– Brot gehört bei keinem Vogel auf den Teller.\nHinweise\n– Am Teich kann ein Fütterungsverbot gelten. Vorher prüfen.\n– Familien nicht bewerten.\nSicherheit\n– Brot bleibt in der Tüte, niemand isst davon (Allergie).\n– Niemals auf das Eis gehen, immer Erwachsene holen.",
+  "sachanalyse": "Was die drei Vögel fressen\n– Stockenten fressen Pflanzen und Wirbellose, die sie an Land und im Wasser suchen [[tpw 68]]\n– Höckerschwäne ernähren sich von Wasser- und Uferpflanzen [[tpw 64–65]]\n– Blässhühner sind Allesfresser und suchen ihre Nahrung tauchend, gründelnd und grasend [[tpw 88–89]]\nWarum Brot schadet\n– Wegen der fehlenden Mineralien und Vitamine ist Brot kein artgerechtes Futter für Enten und Schwäne [[berwvf]]\n– Enten, Schwäne und Blässhühner gewöhnen sich äußerst schnell an diese Nahrungsquelle [[berwvf]]\n– Sie werden abhängig vom Menschen [[berwvf]]\n– Nicht gefressenes Brot verschlechtert die Qualität des Wassers beträchtlich [[berwvf]]\nHelfen und Abstand\n– Bei lange anhaltendem Frost können kranke oder verletzte, unbewegliche Tiere im Eis einfrieren und brauchen dann menschliche Hilfe [[nabuwund]]\n– Wer Wasservögel an ihren Nestern stört, kann den Bruterfolg gefährden [[tpw 48]]",
+  "lernvoraussetzungen": "Die Kinder kennen Enten vom Sehen, lesen kurze Sätze und können einen Satz mit weil mündlich bilden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen oder zuhörend verstehen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen übernehmen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Grund mit weil nennen",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Enten fressen am liebsten Brot und brauchen es."
+    },
+    {
+     "t": "Wer ein Tier füttert, tut immer etwas Gutes."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Speisekarte vorlesen, Grund diktieren lassen",
+     "art": "diff"
+    },
+    {
+     "t": "Futterort bestimmen und Oma antworten",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Ufer, gründeln, abhängig mit Bild oder Geste klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Futterkarten in sechs Umschlägen richten",
+     "art": "material"
+    },
+    {
+     "t": "Ein Schild als Beispiel kurz zeigen",
+     "art": "methode"
+    },
+    {
+     "t": "Ecken und Teich vor der Stunde richten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Speisekarten, Futterkarten und Folgenkarten drucken und schneiden, je Gruppe einen Umschlag packen.",
+    "tage": 2
+   },
+   {
+    "t": "Blätter kopieren. Brottüte, blaues Tuch und Pappteller bereitlegen.",
+    "tage": 1
+   },
+   {
+    "t": "Prüfen, ob am Teich in der Nähe ein Fütterungsverbot oder ein Hinweisschild besteht.",
+    "tage": 3
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Teich und Schilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Unser Teich",
+      "r": "",
+      "bild": "bilder/sachunterricht/teich.svg"
+     },
+     {
+      "v": "nett",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "nicht nett",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "weiß noch nicht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><circle cx='32' cy='32' r='28'/><path d='M22 24q2-12 12-10q12 4 2 14q-6 4-4 10'/><circle cx='32' cy='48' r='2' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Speisekarten der Vögel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Stockente: Ich fresse Pflanzen und kleine Tiere ohne Knochen. Ich suche im Wasser und an Land.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/voegel/stockente-a.webp"
+     },
+     {
+      "v": "Höckerschwan: Ich fresse Pflanzen. Sie wachsen im Wasser und am Ufer.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/voegel/hoeckerschwan.webp"
+     },
+     {
+      "v": "Blässhuhn: Ich fresse Pflanzen und Tiere. Ich tauche, gründle und weide.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/voegel/blaesshuhn.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Futterkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schnecken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M4 52h50q8-2 6-14l-2-8' stroke-width='5'/><circle cx='28' cy='32' r='19' fill='white'/><path d='M28 32q6-2 5 5q-3 8-11 3q-6-8 2-15q10-7 17 3q5 10-3 17'/><path d='M58 30l-5-12M58 30l5-12'/></svg>"
+     },
+     {
+      "v": "Würmer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M8 46q8-22 18-8t18 2q6-10 12-18' stroke-width='9'/><path d='M8 46q8-22 18-8t18 2q6-10 12-18' stroke='silver' stroke-width='4'/></svg>"
+     },
+     {
+      "v": "Insekten-Larven",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><g fill='lightgray'><circle cx='14' cy='38' r='8'/><circle cx='24' cy='35' r='9'/><circle cx='35' cy='34' r='10'/><circle cx='47' cy='32' r='10'/></g><circle cx='50' cy='29' r='2' fill='black'/><path d='M22 44l-3 8M33 44v9M44 42l3 9M54 25l5-7'/></svg>"
+     },
+     {
+      "v": "Samen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><g fill='silver'><ellipse cx='20' cy='20' rx='7' ry='11' transform='rotate(-35 20 20)'/><ellipse cx='44' cy='18' rx='7' ry='11' transform='rotate(30 44 18)'/><ellipse cx='32' cy='38' rx='7' ry='11'/><ellipse cx='14' cy='47' rx='7' ry='11' transform='rotate(50 14 47)'/><ellipse cx='50' cy='45' rx='7' ry='11' transform='rotate(-50 50 45)'/></g></svg>"
+     },
+     {
+      "v": "Gras",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M6 56h52M14 56q0-24-8-36q16 12 16 36M28 56q-2-30 4-48q8 20 4 48M42 56q2-24 18-36q-10 16-10 36'/></svg>"
+     },
+     {
+      "v": "Wasserpflanzen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M4 14q8-6 14 0t14 0t14 0t14 0'/><path d='M32 58q-8-12 0-22t0-18M32 46q-14-2-18-12q14-2 18 12M32 36q14-2 18-12q-14-2-18 12'/></svg>"
+     },
+     {
+      "v": "Uferpflanzen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M4 54h56M20 54V14M34 54V8M48 54V22M20 36q-10-6-12-16q12 4 12 16M48 40q10-6 12-16q-12 4-12 16'/><g fill='gray'><rect x='16' y='10' width='8' height='18' rx='4'/><rect x='30' y='6' width='8' height='18' rx='4'/></g></svg>"
+     },
+     {
+      "v": "Brot",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M14 56V30q-10-4-6-14q4-10 24-10t24 10q4 10-6 14v26z' fill='lightgray'/><circle cx='24' cy='28' r='2' fill='black'/><circle cx='38' cy='38' r='3' fill='black'/><circle cx='42' cy='22' r='2' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Folgenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Dem Brot fehlen wichtige Stoffe.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M14 56V30q-10-4-6-14q4-10 24-10t24 10q4 10-6 14v26z' fill='lightgray'/><circle cx='24' cy='28' r='2' fill='black'/><circle cx='38' cy='38' r='3' fill='black'/><circle cx='42' cy='22' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Die Vögel gewöhnen sich an Menschen und werden abhängig.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/voegel/stockente-a.webp"
+     },
+     {
+      "v": "Brot im Wasser macht das Wasser schlechter.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M4 14q8-6 14 0t14 0t14 0t14 0'/><path d='M32 58q-8-12 0-22t0-18M32 46q-14-2-18-12q14-2 18 12M32 36q14-2 18-12q-14-2-18 12'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Brot für die Ente: nett?\n\nTisch der Natur: Schnecken, Würmer, Larven, Samen, Gras, Wasserpflanzen, Uferpflanzen\nNicht dabei: Brot\n\n1 Stoffe fehlen\n2 abhängig vom Menschen\n3 Wasser wird schlechter\n\nSchauen statt füttern."
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann mit der Speisekarte des Vogels in der Gruppe richtig das Futter eines Wasservogels auf seinen Teller legen.",
+   "Der Schüler kann am Vergleich von Teller und Brotscheibe in ganzen Sätzen erklären, warum Brot kein gutes Futter ist.",
+   "Der Schüler kann auf einem eigenen Schild für den Teich verständlich eine Botschaft für Teichbesucher gestalten.",
+   "Der Schüler kann nach dem Vergleich bei der zweiten Eckenwahl mit einem Grund den eigenen Standpunkt zum Füttern begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Schild und Antwort",
+   "s": {
+    "titel": "Mein Schild für den Teich",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "zeichnen",
+     "titel": "Male dein Schild.",
+     "n": 1,
+     "h": 85,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe weiter: Schauen statt füttern, weil …",
+     "loesung": "dem Brot wichtige Stoffe fehlen.",
+     "niveau": 2,
+     "z": 3,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Oma sagt: „Die Enten haben doch Hunger!“ Was antwortest du ihr?",
+     "loesung": "Sie finden eigenes Futter. Brot tut ihnen nicht gut.",
+     "niveau": 3,
+     "z": 2,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

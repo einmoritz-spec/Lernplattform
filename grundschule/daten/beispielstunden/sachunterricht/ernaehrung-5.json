@@ -1,0 +1,678 @@
+{
+ "thema": "sachunterricht/ernaehrung",
+ "titel": "Meterlang im Bauch: Wohin verschwindet mein Pausenbrot?",
+ "kurz": "Die Kinder bauen Mund, Magen und Darmwand nach, legen den Darm in wahrer Länge aus und klären, warum Nahrung zerlegt werden muss.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Weg der Nahrung durch den Körper erklären und Folgerungen für eine gesunde Lebensweise ziehen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "Zusammenhänge zwischen Lebensstil und Gesundheit erkennen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was mit meinem Pausenbrot im Körper passiert.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den fünf Stationskarten",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Weg der Nahrung durch den Körper",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der Bildkarten an die Schnur und je ein Wort",
+     "erw": "mit dem Unterschied zwischen Schlauch und den Helfern daneben, der Leber"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Nachbauen von Magen und Darmwand",
+     "mass": "genau",
+     "inhalt": "die Veränderung des Zwiebackbreis",
+     "op": "beobachten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „fest“, „weich“, „bleibt“ und „geht durch“",
+     "erw": "mit einer Vermutung, warum manches im Strumpf bleibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "mit einem „weil“-Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die Nahrung zerlegt werden muss, bevor sie ins Blut gelangt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "am Modell mit Zeigen auf Strumpf und Becher",
+     "erw": "mit dem Faltstreifen und dem Wort Oberfläche"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich von Modell und Körper",
+     "mass": "begründet",
+     "inhalt": "zwei Grenzen der Nachbauten",
+     "op": "benennen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Unser Beutel hat keine …“",
+     "erw": "mit je einer Folge für das Modell, zum Beispiel für Säure und Enzyme"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wohin geht der Bissen?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält eine Scheibe Brot hoch, nimmt sichtbar die Hand zum Mund und sagt: „Ich beiße ab. Wohin geht der Bissen? Und was davon kommt wieder heraus?“\nWartet. Teilt das Blatt aus: „Zeichne mit Bleistift deinen Weg in den Körper.“\nSammelt Vermutungen an der Tafel, ohne zu werten.\nNennt das Ziel und stellt die Forscherfrage: „Wohin verschwindet mein Pausenbrot?“",
+    "kinder": "Vermuten zum Beispiel: „In den Bauch.“ „Ins Klo.“ „Ins Blut?“\nZeichnen ihren Weg in den Umriss.\nStellen eigene Fragen: „Warum ist unten nicht mehr dasselbe wie oben?“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt Seite 1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Scheibe Brot"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Forscherfragen"
+     }
+    ],
+    "kommentar": "Die Zeichnung hält die Vorstellung vor dem Versuch fest. Sie ist am Ende der Maßstab für das Gelernte."
+   },
+   {
+    "phase": "Mund und Magen nachbauen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt je Gruppe: 2 Zwiebäcke, 1 Teelöffel Leinsamen, 1 kräftigen Gefrierbeutel, Wasser.\nMacht vor: „Die Zähne zerbrechen, die Spucke macht feucht.“ Zwieback in den Beutel brechen, 3 Esslöffel Wasser.\nSagt: „Luft heraus, fest verschließen. Dann knetet 3 Minuten. Das ist der Magen.“\nStellt den Timer.\nFragt: „Wie sah es vorher aus, wie jetzt?“",
+    "kinder": "Brechen den Zwieback, geben Wasser und Leinsamen dazu und verschließen den Beutel.\nKneten nacheinander.\nBeschreiben: „Es ist ein Brei. Die kleinen Körner sieht man noch.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Beutel, Zwieback, Leinsamen, Ess- und Teelöffel, Wasser"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Forscherauftrag 1"
+     }
+    ],
+    "kommentar": "Kneten macht die Arbeit der Magenmuskeln spürbar. Die Leinsamen dienen später als Rest, den man wiederfinden kann.",
+    "auftrag": [
+     "15 Minuten",
+     "Brecht, befeuchtet, verschließt und knetet.",
+     "In der Vierergruppe, jedes Kind knetet",
+     "Forscherauftrag 1, Lehrkraft",
+     "Fertig, wenn ein weicher Brei im Beutel ist.",
+     "Die Gruppe beschreibt vorher und nachher.",
+     "Magenmodell aus Beutel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bricht den Zwieback und knetet, nennt mit Wörtern, wie es sich anfühlt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Notiert vorher und nachher und überlegt, was dem Beutel im Vergleich zum Magen fehlt."
+     }
+    ]
+   },
+   {
+    "phase": "Die Darmwand: Was kommt durch?",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sagt: „Jetzt geht der Brei in den Dünndarm. Dort gelangt Nützliches durch die Wand ins Blut.“\nZeigt, wie das Stück Feinstrumpf über den Becher gespannt und am Rand festgehalten wird, und hilft beim Einfüllen. Die Kinder gießen 100 Milliliter Wasser dazu.\nSagt: „Drückt vorsichtig. Was tropft in den Becher? Was bleibt im Strumpf?“\nFragt: „Was hätte der Körper mit dem Rest gemacht?“",
+    "kinder": "Halten den Strumpf, drücken vorsichtig und beobachten.\nBeschreiben: „Trübes Wasser läuft durch.“ „Die Körner bleiben drin.“\nVermuten: „Der Rest wird zu Stuhl.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Feinstrumpfstücke, Becher, Wasser, Tablett"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Forscherauftrag 2"
+     }
+    ],
+    "kommentar": "Der Strumpf trennt Flüssiges von Grobem. So wird sichtbar, dass nicht alles gleich durchgeht.",
+    "auftrag": [
+     "15 Minuten",
+     "Füllt den Brei in den Strumpf und drückt vorsichtig.",
+     "In der Vierergruppe: halten, gießen, drücken, beobachten",
+     "Forscherauftrag 2",
+     "Fertig, wenn ihr sagen könnt, was durchgeht und was bleibt.",
+     "Eine Gruppe zeigt Becher und Strumpf.",
+     "Darmwandmodell"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält den Strumpf fest und zeigt auf „geht durch“ und „bleibt“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt auf, warum die Körner zurückbleiben, und was das über den Darm vermuten lässt."
+     }
+    ]
+   },
+   {
+    "phase": "Aufräumen und bewegen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Alles auf das Tablett, Hände mit Seife waschen.“\nSpielt dabei eine Verdauungsreise vor: „Kauen, schlucken, kneten, schlängeln.“",
+    "kinder": "Räumen ab, waschen die Hände.\nMachen kauen, kneten und schlängeln mit dem ganzen Körper nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Müllbeutel, Lappen, Seife"
+     }
+    ],
+    "kommentar": "Nach dem nassen Versuch braucht es Sauberkeit und Bewegung, bevor mit Schnur und Karten gearbeitet wird."
+   },
+   {
+    "phase": "Wie lang ist der Weg?",
+    "min": 22,
+    "soz": [
+     "ga",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe Wolle: „Der Dünndarm eines Erwachsenen ist 3 bis 5 Meter lang. Messt 4 Meter ab. Der Dickdarm ist 1 bis 1,5 Meter lang. Messt 1 Meter 50.“\nLässt die Fäden neben ein liegendes Kind legen.\nFragt: „Wie passt das in den Bauch? Probiert, alles in einen Kreis aus Papier zu legen.“\nVerteilt dann die fünf Stationskarten: „Wo gehört jede hin? Eine passt nicht auf die Schnur.“",
+    "kinder": "Messen mit dem Maßband, schneiden und legen die Fäden neben ein Kind.\nStaunen: „Viel länger als ich!“\nWickeln und falten den Faden in den Kreis.\nLegen die Karten an und klären, warum die Leber daneben liegt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Wolle, Maßband, Schere, A3-Papier, Papierstreifen"
+     }
+    ],
+    "kommentar": "Die echte Länge macht fraglich, wie etwas so Langes in den Bauch passt. Die Karten ordnen die Beobachtungen aus den Modellen.",
+    "auftrag": [
+     "22 Minuten",
+     "Messt die Fäden, legt sie neben ein Kind und ordnet die Karten.",
+     "In der Vierergruppe",
+     "Maßband, Stationskarten",
+     "Fertig, wenn Fäden und fünf Karten liegen.",
+     "Die Gruppe liest die Reihenfolge vor.",
+     "Verdauungsweg in wahrer Länge"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Mund, Magen, Dünndarm und Dickdarm mit den Bildkarten in die richtige Reihenfolge."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht einen glatten Streifen und einen gefalteten Streifen auf gleicher Länge und erklärt, warum Falten mehr aufnehmen können."
+     }
+    ]
+   },
+   {
+    "phase": "Modell und Körper vergleichen",
+    "min": 15,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was war wie im Körper, was nicht?“\nNotiert: Säure, Enzyme, Falten, Blut.\nErklärt: „Enzyme zerlegen die Nahrung in Zucker, Aminosäuren und Fettsäuren. Erst so kleine Teile gelangen ins Blut.“\nZeigt, dass der Strumpf nichts zerlegt.\nSagt: „Verbessert euren Umriss mit Rot und füllt die Tabelle.“",
+    "kinder": "Nennen: „Im Beutel war keine Säure.“ „Der Strumpf hat keine Falten.“\nHören das Wort Enzym und ordnen zu.\nVerbessern den Umriss und schreiben in die Tabelle.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst nach den Versuchen lässt sich sagen, was das Modell weglässt. Die Enzyme füllen die Lücke, die der Strumpf nicht zeigen kann.",
+    "auftrag": [
+     "15 Minuten",
+     "Verbessere den Umriss und schreibe in die Tabelle.",
+     "Allein, dann zu zweit vergleichen",
+     "Stationskarten, Tafelbild",
+     "Fertig, wenn Tabelle und beide Fragen ausgefüllt sind.",
+     "Partnerkontrolle, dann Gespräch",
+     "Forscherblatt Seite 2 und Umriss"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllt die Tabelle mit den Wörtern von den Karten und eine der beiden Fragen mit dem Satzanfang."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beantwortet beide Fragen mit „weil“ und die Zusatzfrage mit dem Faltstreifen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was hilft meinem Darm?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt die Vermutungen vom Anfang: „Was davon stimmt, was ändert ihr?“\nFragt: „Was hilft deinem Darm bei seiner Arbeit?“ Sammelt: gut kauen, trinken, Ballaststoffe aus Gemüse und Vollkorn.\nDaumenprobe: „Ich kann erklären, wie ein Bissen ins Blut kommt.“",
+    "kinder": "Berichten: „Ich dachte, alles geht in den Bauch. Jetzt weiß ich, dass Teile ins Blut gehen.“\nNennen Ideen für den Alltag und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit den Vermutungen"
+     }
+    ],
+    "kommentar": "Die Kinder vergleichen mit ihrer ersten Vorstellung und übertragen den Weg auf Entscheidungen beim Essen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zu viel und zu wenig Wasser",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Fragt: „Der Dickdarm holt Wasser zurück. Was passiert, wenn er zu lange Zeit hat? Was, wenn er zu wenig Zeit hat?“",
+   "kinder": "Überlegen zu zweit: „Dann wird der Stuhl hart.“ „Dann bleibt er flüssig.“\nVerbinden das mit Trinken und Ballaststoffen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Karte Dickdarm"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Aufgabe des Dickdarms an und schlagen den Bogen zum Trinken. Lohnt sich bei früh fertigen Gruppen; das Stundenziel steht ohne sie."
+  },
+  "material": "Je Gruppe (6 Gruppen): 2 Zwiebäcke, 1 Teelöffel ganze Leinsamen, 2 kräftige Gefrierbeutel (1 als Ersatz), 1 Löffel, 1 Kanne Wasser, 1 Stück neue Feinstrumpfhose (etwa 30 cm), 1 großer Becher, 1 Tablett, 1 Handtuch\nJe Gruppe: Wolle 6 m, Maßband, Schere, 1 A3-Blatt, 2 Papierstreifen (10 cm und 30 cm, etwa 2 cm breit), 5 Stationskarten\nJe Kind: Forscherblatt, Bleistift, Rotstift\n1 Scheibe Brot, Seife, Lappen",
+  "notizen": "Plan B\n– Der Strumpf reißt: Brei durch ein Sieb mit Küchenpapier drücken.\n– Zeit knapp: Die Wolle vorab zuschneiden.\nErwartetes Ergebnis\n– Trübes Wasser läuft durch den Strumpf, die Leinsamen und gröbere Stücke bleiben zurück. Manche Krümel laufen mit durch.\nSicherheit und Hygiene\n– Nichts essen, Brei ist kein Essen. Vorher und nachher Hände waschen.\n– Kinder mit Zöliakie oder Allergie: glutenfreien Zwieback nehmen, Leinsamen prüfen oder das Kind bedient die Uhr.\n– Brei und Strumpf in den Müll, Beutel nicht wiederverwenden.",
+  "sachanalyse": "Der Weg\n– Beim Essen wird die Nahrung im Mund zerkleinert und gelangt über den Magen in den Dünndarm [[iqzoel2]]\n– Verdauungsenzyme werden in den Speicheldrüsen im Mund, im Magen und in der Bauchspeicheldrüse gebildet [[iqdarm]]\n– Die Magenmuskeln kneten die Nahrung zu Brei, Salzsäure zersetzt sie und tötet Bakterien, Enzyme spalten Eiweiße [[iqmagen]]\n– Der Dünndarm ist 3 bis 5 Meter lang [[iqdarm]]\nZerlegen und aufnehmen\n– Im Dünndarm zerlegen Enzyme Kohlenhydrate, Eiweiße und Fette in Zucker, Aminosäuren und Fettsäuren [[iqdarm]]\n– Die gefaltete Innenwand hat eine sehr große Oberfläche, von dort gelangen Nährstoffe ins Blut und in alle Organe [[iqdarm]]\n– Gallensalze zerlegen große Fettkügelchen in kleine, an denen Enzyme besser wirken [[iqgalle]]\n– Über die Pfortader gelangen die Nährstoffe in die Leber, die sie verarbeitet, speichert und umbaut [[iqleber]]\nDas Ende\n– Im etwa 1 bis 1,5 Meter langen Dickdarm werden Wasser und Salze entzogen, der Rest wird zu Stuhl eingedickt [[iqdarm]]\n– Ballaststoffe sind nicht oder nur teilweise verwertbare Bestandteile der Nahrung [[dwball]]",
+  "lernvoraussetzungen": "Die Kinder kennen Mund, Bauch und Toilette aus eigener Erfahrung, können mit dem Maßband messen und in der Gruppe Aufgaben teilen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längen in Metern und Zentimetern mit dem Maßband abmessen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Beobachtungen in eigenen Worten beschreiben",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Material in der Gruppe teilen und sorgsam damit umgehen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Essen geht in den Bauch und kommt unten wieder heraus, ohne sich zu verändern."
+    },
+    {
+     "t": "Im Bauch gibt es nur den Magen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und Satzanfänge für Kinder, die noch wenig schreiben",
+     "art": "diff"
+    },
+    {
+     "t": "Faltstreifen und Zusatzfrage für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Dünndarm, Dickdarm, Enzym mit Bild an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Versuch vorher ausprobieren, Tabletts vorbereiten, Gruppen einteilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Nach Zöliakie und Allergien fragen, Elterninfo zum Versuch mit Lebensmitteln",
+    "tage": 7
+   },
+   {
+    "t": "Versuch selbst ausprobieren: Prüfen, ob trübes Wasser durch den Strumpf läuft und die Leinsamen zurückbleiben",
+    "tage": 3
+   },
+   {
+    "t": "Zwieback, Leinsamen, Beutel und Feinstrumpfhosen kaufen, Strumpfstücke zuschneiden",
+    "tage": 2
+   },
+   {
+    "t": "Stationskarten drucken und schneiden, Papierstreifen zuschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Tabletts je Gruppe packen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Forscherfragen",
+    "art": "text",
+    "text": "Wohin verschwindet mein Pausenbrot?\n1. Wohin geht der Bissen?\n2. Was bleibt im Körper?\n3. Was kommt wieder heraus?"
+   },
+   {
+    "id": "k2",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Mund: Die Zähne zerkleinern das Essen. Speicheldrüsen bilden erste Enzyme.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 30q26-20 52 0q-26 34-52 0z'/><path d='M10 30q22 6 44 0M18 26v8M26 25v10M34 25v10M42 26v8'/></svg>"
+     },
+     {
+      "v": "Magen: Muskeln kneten zu Brei. Salzsäure und Enzyme helfen beim Zerlegen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 6v14q-16 8-14 22q4 16 24 14q22-2 24-22q0-14-12-14q-6 0-8 4V6'/></svg>"
+     },
+     {
+      "v": "Dünndarm, 3 bis 5 m: Enzyme zerlegen. Nährstoffe gelangen durch die Wand ins Blut.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 14h44q8 0 8 7t-8 7H16q-8 0-8 7t8 7h36q8 0 8 7t-8 7H12'/></svg>"
+     },
+     {
+      "v": "Leber: Sie liegt daneben, speichert und verarbeitet Nährstoffe und bildet Galle.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 20q16-10 36-6q20 4 16 12q-10 8-22 10q-6 14-20 16q-12-4-10-32z'/></svg>"
+     },
+     {
+      "v": "Dickdarm, 1 bis 1,5 m: Er holt Wasser und Salze zurück. Der Rest wird Stuhl.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 56V14q0-6 6-6h24q6 0 6 6v28q0 8-10 8H30v8'/><path d='M22 56V18h20v22H30'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Forscherauftrag 1",
+    "art": "text",
+    "text": "Mund und Magen\n1. Brecht 2 Zwiebäcke in den Beutel.\n2. Gebt 1 Teelöffel Leinsamen und 3 Esslöffel Wasser dazu.\n3. Drückt die Luft heraus und verschließt den Beutel.\n4. Knetet 3 Minuten, jedes Kind einmal.\n5. Wie sah es vorher aus, wie sieht es jetzt aus?\nNicht essen!"
+   },
+   {
+    "id": "k4",
+    "name": "Forscherauftrag 2",
+    "art": "text",
+    "text": "Die Darmwand\n1. Spannt den Strumpf über den Becher.\n2. Füllt den Brei hinein.\n3. Gießt 100 Milliliter Wasser dazu.\n4. Drückt vorsichtig.\n5. Was geht durch? Was bleibt?\nNicht essen!"
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Mein Pausenbrot auf Reisen\n\nMund     Magen     Dünndarm     Dickdarm     After\n                        Leber (daneben)\n\nZerlegen (Zähne, Muskeln, Säure, Enzyme)\nKleinste Teile gelangen durch die Darmwand ins Blut.\nDer Rest wird zu Stuhl."
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Pausenbrot steht für jedes Essen. An seinem Weg lässt sich zeigen, dass der Körper aus Nahrung Stoffe gewinnt: erst zerlegen, dann aufnehmen, dann den Rest ausscheiden. Die Modelle stehen stellvertretend für Vorgänge, die man nicht sehen kann.",
+   "gegenwart": "Die Kinder essen täglich, spüren Bauchgrummeln und kennen die Toilette. Was dazwischen geschieht, ist ihnen unsichtbar und oft nur ein Wort: Bauch.",
+   "zukunft": "Wer den Weg kennt, versteht später, warum Kauen, Trinken und Ballaststoffe eine Rolle spielen. In der Sekundarstufe wird daraus die Verdauung mit Enzymen und Organen.",
+   "struktur": "Zähne und Muskeln zerkleinern, Säure und Enzyme zerlegen chemisch, die gefaltete Darmwand nimmt auf, die Leber verarbeitet, der Dickdarm holt Wasser zurück. Ohne Zerlegen gibt es keine Aufnahme, ohne große Fläche zu wenig davon.",
+   "zugang": "Die Frage, was wieder herauskommt, ist den Kindern vertraut und zugleich ungeklärt. Kneten und Drücken machen die Vorgänge handgreiflich, die wahre Länge verblüfft und stellt die Frage nach dem Platz im Bauch.",
+   "bildung": "Die Kinder erfahren den eigenen Körper als etwas, das arbeitet und nicht einfach ein Behälter ist. Sie erleben, dass man ein Modell braucht und prüfen muss, was es zeigt und was nicht.",
+   "reduktion": "Ausgewählt sind Mund, Magen, Dünndarm, Leber und Dickdarm. Speiseröhre, Bauchspeicheldrüse und Gallenblase bleiben im Gespräch knapp. Dass Brei mechanisch durch den Strumpf geht, ist eine starke Vereinfachung: Die Stunde nennt selbst, dass im Körper erst Enzyme zerlegen.",
+   "lernaufgabe": "„Baut Mund, Magen und Darmwand nach, legt den Weg in wahrer Länge aus und erklärt, wie Essen ins Blut kommt.“ Die Kinder müssen Beobachtungen, Längen und Karten zu einer Erklärung verbinden.",
+   "methodik": "Die Vermutung steht zuerst, dann die Handlung, dann die Länge, dann der Text. So haben die Kinder etwas erlebt, bevor die Karten die Fachwörter bringen. Der Modellvergleich kommt nach den Versuchen, weil man Grenzen erst nennen kann, wenn man das Modell kennt. Ein Film hätte das Fühlen und Messen ersetzt.",
+   "diff": "Alle bauen, messen und verbessern den Umriss. Basis ordnet die Bildkarten und antwortet mit Wörtern. Erweitert vergleicht die Faltstreifen, erklärt die Oberfläche und benennt Modellgrenzen mit „weil“. Die Lehrkraft entscheidet beim Legen: Wer noch unsicher ist, bekommt nur vier Karten ohne die Leber.",
+   "schwierig": "Die Kinder halten den Magen für den ganzen Verdauungsweg: die Schnur zeigen und fragen, wo der Magen ist. Der Strumpf wird für die echte Darmwand gehalten: fragen, was dort niemand zerlegt. Der Versuch wird zum Matschen: Regel „nur auf dem Tablett“ und feste Rollen.",
+   "momente": "Beim Kneten: Beschreibt das Kind die Veränderung? Beim Strumpf: Unterscheidet es Durchlass und Rest? Beim Faden: Stellt es eine Frage zum Platz? Im verbesserten Umriss: Ist eine Stelle zu sehen, an der etwas ins Blut geht?"
+  },
+  "ziele": [
+   "Der Schüler kann mit den fünf Stationskarten in der richtigen Reihenfolge den Weg der Nahrung durch den Körper beschreiben.",
+   "Der Schüler kann beim Nachbauen von Magen und Darmwand genau die Veränderung des Zwiebackbreis beobachten.",
+   "Der Schüler kann am Ende der Stunde mit einem „weil“-Satz erklären, warum die Nahrung zerlegt werden muss, bevor sie ins Blut gelangt.",
+   "Der Schüler kann beim Vergleich von Modell und Körper begründet zwei Grenzen der Nachbauten benennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Der Weg meines Bissens",
+   "s": {
+    "titel": "Wohin verschwindet mein Pausenbrot?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Zeichne mit Bleistift ein, wohin ein Bissen Brot wandert. Am Ende verbesserst du mit Rot.",
+     "loesung": "Mund, Speiseröhre, Magen, Dünndarm, Dickdarm, After. Die Leber liegt daneben.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 430' width='300' height='430' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='150' cy='54' r='46'/><path d='M132 97v19M168 97v19'/><path d='M132 116q-52 4-70 30L20 290q-4 18 12 18t20-16l30-100q10 70-8 134q-6 30-2 96M168 116q52 4 70 30l42 144q4 18-12 18t-20-16l-30-100q-10 70 8 134q6 30 2 96M72 422h156'/></svg>",
+     "ratio": 1.433,
+     "breite": 68,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Was passiert hier? Schreibe in jede Zeile Stichwörter.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Station",
+       "Was passiert hier?"
+      ],
+      [
+       "Mund",
+       "[kauen, erste Enzyme]"
+      ],
+      [
+       "Magen",
+       "[kneten, Säure, Eiweiß spalten]"
+      ],
+      [
+       "Dünndarm",
+       "[zerlegen, Nährstoffe ins Blut]"
+      ],
+      [
+       "Leber",
+       "[speichern, verarbeiten, Galle]"
+      ],
+      [
+       "Dickdarm",
+       "[Wasser und Salze zurückholen]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 14,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "38,0",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Warum muss die Nahrung ganz klein zerlegt werden, bevor sie ins Blut kann?",
+     "loesung": "Nur sehr kleine Teile gelangen durch die Darmwand ins Blut.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was macht unser Modell nicht so wie der Körper? Schreibe zwei Dinge auf.",
+     "loesung": "Keine Säure und keine Enzyme im Beutel. Der Strumpf zerlegt nichts und hat keine Falten.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Schnelle: Warum nimmt eine gefaltete Darmwand mehr auf als eine glatte? Erkläre mit deinen Papierstreifen.",
+     "loesung": "Auf demselben Stück Weg hat die gefaltete Wand viel mehr Fläche.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

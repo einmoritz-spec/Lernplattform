@@ -1,0 +1,645 @@
+{
+ "thema": "sachunterricht/vielfalt",
+ "titel": "Wer wohnt bei wem? Familien sehen ganz verschieden aus",
+ "kurz": "Mit Hinweisen setzen die Kinder erfundene Familien in Häuser, bauen eine Straße und prüfen, was in jedem Haus zählt.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Gemeinsamkeiten und Unterschiede zwischen Familien wahrnehmen und ihre Bedeutung für den Alltag reflektieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-21",
+    "t": "Gemeinsamkeiten und Unterschiede zwischen sich und anderen wahrnehmen und deren Bedeutung für den gemeinsamen Alltag reflektieren"
+   }
+  },
+  "kinderziel": "Ich finde heraus, wer in den Häusern wohnt und was in jeder Familie wichtig ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit drei Hinweisen",
+     "mass": "genau",
+     "inhalt": "die Personen eines erfundenen Hauses",
+     "op": "zusammenstellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an einem Haus mit der Zahl als Kontrolle, gemeinsam laut gelesen",
+     "erw": "und ein eigenes Haus mit drei Hinweisen erfinden, das nur eine Lösung hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Häuserstraße",
+     "mass": "in ganzen Sätzen",
+     "inhalt": "Unterschiede und Gemeinsamkeiten der Familien",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Hier wohnen …“ und „Hier kümmert sich …“",
+     "erw": "mit einem Vergleich von zwei Häusern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zum Satz von Paul",
+     "mass": "mit einem Beispiel aus der Straße",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Familie nicht immer aus Mama, Papa und Kindern bestehen muss"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf ein Haus und einen Satz",
+     "erw": "mit zwei Häusern und dem Gedanken, was in jeder Familie zählt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "mit allen Menschen, die dazugehören,",
+     "inhalt": "eine ausgedachte Familie",
+     "op": "zeichnen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Wort unter jeder Figur",
+     "erw": "mit einem Satz dazu, wer sich um wen kümmert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Sechs Häuser",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt die sechs Häuser ohne Figuren in einer Reihe in die Mitte und wartet.\nFragt: „Wer könnte in so einem Haus wohnen?“ und sammelt Antworten.\nSagt: „Die Menschen in unseren Häusern sind ausgedacht. Niemand muss von sich erzählen. Wer möchte, darf.“\nNennt das Ziel: „Heute findet ihr heraus, wer wo wohnt und was in jedem Haus wichtig ist.“",
+    "kinder": "Schauen und vermuten: „eine Mama“, „Geschwister“, „eine Oma“, „ein Hund“.\nHören die Regel und fragen nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Häuser"
+     }
+    ],
+    "kommentar": "Die leeren Häuser lassen jede Antwort zu. So stehen verschiedene Familien nebeneinander, bevor eine als „normal“ gelten kann."
+   },
+   {
+    "phase": "Hausrätsel: Wer wohnt hier?",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt an jedes Paar ein Haus, die passende Hinweiskarte und einen Umschlag mit Figuren.\nMacht am Beispiel vor: „Lest einen Satz. Legt eine Figur. Unten steht, wie viele hier wohnen. Zählt nach.“\nGeht herum und fragt: „Welcher Satz sagt dir, dass diese Figur dazugehört?“\nLässt nach 9 Minuten die zwei Paare mit demselben Haus vergleichen.",
+    "kinder": "Lesen abwechselnd einen Satz und legen dazu eine Figur ins Haus.\nZählen nach und prüfen mit der Zahl und den Punkten.\nVergleichen mit dem zweiten Paar: „Bei uns ist es genauso“ oder „Du hast eine Frau, ich eine Oma. Wir lesen noch einmal.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Hinweiskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Häuser"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Figuren"
+     }
+    ],
+    "kommentar": "Wer die Figuren selbst legt, muss jeden Satz genau lesen. Dieselbe Figur Frau kann Mama, Papas Freundin oder eine zweite Mama sein, das erzählt erst der Text.",
+    "auftrag": [
+     "9 Minuten und 3 Minuten Vergleich",
+     "Lest die Hinweise und legt die Figuren in euer Haus.",
+     "Zu zweit, abwechselnd lesen",
+     "Zahl und Punkte auf der Karte, Partnerpaar mit demselben Haus",
+     "Fertig, wenn so viele Figuren liegen, wie die Karte sagt.",
+     "Vergleich mit dem zweiten Paar",
+     "Hinweiskarte, Haus, Figuren"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt Toms, Idas oder Jonas' Haus mit zwei oder drei Personen. Liest gemeinsam, zeigt jedes Wort mit dem Finger."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt Aylins, Maries oder Felix' Haus. Wer fertig ist, schreibt auf einen Zettel ein eigenes Haus mit drei Sätzen und gibt es dem Nachbarpaar zum Legen."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Straße",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt je Haus ein Exemplar mit Figuren nebeneinander zu einer Straße.\nLässt zu jedem Haus ein Paar in zwei Sätzen erzählen: „Hier wohnen … Hier kümmert sich …“\nFragt: „Was ist von Haus zu Haus verschieden?“ und „Was findet ihr in jedem Haus?“\nHält beides in zwei Spalten an der Tafel fest.\nZeigt auf Jonas und Marie: „In beiden Häusern stehen ein Mann und eine Frau. Sind das dann dieselben Familien?“",
+    "kinder": "Stellen ihr Haus vor: „Bei Ida wohnen Oma Ruth und Ida. Oma kocht.“\nVergleichen: „Manche Häuser haben zwei Personen, manche vier.“\nFinden das Gemeinsame: „Jemand hilft“, „Jemand kümmert sich.“\nMerken: Ähnliche Figuren können ganz verschiedene Geschichten haben.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Häuser mit Figuren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Nebeneinander auf dem Boden ist keine Familie vorn oder hinten. Die Frage nach dem Gemeinsamen lenkt von der Zahl der Personen auf das Kümmern."
+   },
+   {
+    "phase": "Stimmt das, Paul?",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Teilt das Blatt aus und erklärt die Reihenfolge an der Tafel: zuerst Aufgabe 1, dann die Frage zu Paul (ganz unten), dann malen.\nLiest Pauls Satz einmal laut vor.\nZeigt auf die Straße: „Ihr dürft ein Haus als Beispiel nehmen.“\nSetzt sich zu Kindern, die nicht anfangen, und lässt sie auf ein Haus zeigen.",
+    "kinder": "Ordnen die vier Sätze den Bildern zu.\nSchreiben zu Paul zum Beispiel: „Nein. Ida hat eine Oma. Das ist auch eine Familie.“\nMalen eine ausgedachte Familie und schreiben dazu, wer dazugehört.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Familien sind verschieden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Die Straße liegt als Belegsammlung vor den Kindern. Deshalb wird aus der Meinung eine Begründung mit Beispiel.",
+    "auftrag": [
+     "12 Minuten",
+     "Ordne die Bilder zu, antworte Paul und male eine ausgedachte Familie.",
+     "Allein, leises Fragen beim Nachbarkind erlaubt",
+     "Die Häuserstraße, Satzanfang „Nein, denn bei …“",
+     "Fertig, wenn Aufgabe 1 und die Antwort an Paul stehen.",
+     "Zwei Antworten in der Reflexion",
+     "Blatt „Familien sind verschieden“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt zuerst auf ein Haus, spricht den Satz und schreibt ihn dann. Malt mit Strichfiguren und je einem Wort."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennt zwei Häuser als Beispiel und schreibt unter das Bild, wer sich um wen kümmert."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was zählt in jedem Haus?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt zwei oder drei Kinder ihre Antwort an Paul vorlesen.\nFragt: „Was braucht ein Kind zu Hause, egal wer dort wohnt?“\nZeigt auf die Spalte „Gleich“ an der Tafel.\nLässt freiwillig ein gemaltes Haus ans Ende der Straße legen.\nDaumenprobe: „Ich kann erklären, warum Familien verschieden aussehen dürfen.“",
+    "kinder": "Lesen vor: „Nein, denn Aylin hat zwei Mamas.“\nSagen: „jemand, der tröstet“, „jemand, der hilft“, „sich lieb haben“.\nLegen ihr Bild dazu, wenn sie mögen.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "gemalte Familien der Kinder"
+     }
+    ],
+    "kommentar": "Die Kinder kehren zum Ziel zurück und sagen selbst, was zählt. Die neuen Häuser zeigen, dass die Straße nicht vollständig ist."
+   }
+  ],
+  "material": "12 Umschläge: je 1 gedrucktes Haus, 1 passende Hinweiskarte und 1 Figurensatz\n12 Zettel für eigene Rätsel, Bleistifte, Buntstifte\nTafel, Kreide",
+  "notizen": "Plan B\n– Lesen fällt schwer: Die Lehrkraft liest die Hinweise der Basispaare einmal vor.\n– Zeit knapp: Aufgabe 2 (Malen) in eine freie Zeit verschieben.\nErwartetes Ergebnis\n– Häuser siehe Lösungskarte. Blatt: Mira D, Ben B, Emil A, Lina C. Paul: Nein, Familien sind verschieden; wichtig sind Liebe, Hilfe, Kümmern.\nSensibel\n– Kein Kind wird nach seiner Familie gefragt. Erzählt ein Kind von Trennung oder Tod, ruhig zuhören, nicht nachfragen, später unter vier Augen.\n– Spott über eine Familie sofort freundlich und klar stoppen.",
+  "sachanalyse": "Was alles Familie ist\n– Zu einer Familie gehören mindestens zwei Generationen, es können auch drei oder vier sein [[steinbach]]\n– Neben der Kernfamilie aus Mutter, Vater und Kind, verheiratet oder nicht, gelten auch Einelternfamilien, Stieffamilien, gleichgeschlechtliche, Adoptiv- und Pflegefamilien als Familien [[steinbach]]\n– In Deutschland sind etwa 70 Prozent der Familien mit minderjährigen Kindern Kernfamilien, etwa 15 Prozent Einelternfamilien, etwa 14 Prozent Stieffamilien [[steinbach]]\n– Einelternfamilien, Stieffamilien und Pflegefamilien kamen auch im 18. und 19. Jahrhundert häufig vor, vor allem wegen der geringen Lebenserwartung [[steinbach]]\nWas für Kinder zählt\n– Nach neueren Einschätzungen aus der Kinderpsychologie sind Geborgenheit, soziale Akzeptanz und Entwicklung für eine gesunde Kindheit bedeutsamer als die Familienform [[bietenhard18 68]]\n– Nachhaltig wichtig sind Anerkennung und Zuwendung, die Kinder in der Familie erhalten, unabhängig von ihrer Form [[bietenhard18 68]]\n– In einer ZDF-Studie schätzten sich Kinder, die bei beiden Eltern aufwachsen, häufiger als glücklich ein; auch mehr als die Hälfte der Kinder Alleinerziehender beurteilte ihr Leben als grundsätzlich glücklich [[bietenhard18 68]]\nWerte\n– Menschen unterscheiden sich in Dimensionen wie Alter, Religion und sozialer Herkunft, damit setzen sich Kinder auseinander [[lpslsa26 8]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sätze mit bekannten Wörtern und arbeiten zu zweit nach Schritten. Die Wörter für Verwandte kennen sie aus dem Alltag.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze sinnentnehmend lesen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Wörter wie Mama, Papa, Oma, Bruder verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "anderen zuhören, ohne zu bewerten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zu einer Familie gehören immer Mama, Papa und Kinder."
+    },
+    {
+     "t": "Wer gleich viele Menschen im Haus hat, hat die gleiche Familie."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Häuser mit wenigen Personen und Punktbild für Basispaare",
+     "art": "diff"
+    },
+    {
+     "t": "Eigenes Rätsel und Vergleich zweier Häuser für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Mama, Papa, Freundin, Oma, Opa vorab an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Figuren und Häuser vorher in Umschläge packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern kurz informieren: Wir sprechen über verschiedene Familien mit erfundenen Beispielen, kein Kind muss Privates erzählen.",
+    "tage": 7
+   },
+   {
+    "t": "Häuser, Hinweiskarten und 12 Figurensätze drucken und schneiden, in 12 Umschläge packen",
+    "tage": 1
+   },
+   {
+    "t": "Kurz überlegen, welche Kinder das Thema gerade belasten könnte, und mit ihnen vorab unauffällig sprechen",
+    "tage": 1
+   },
+   {
+    "t": "Arbeitsblatt für 24 Kinder kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Hinweiskarten (je Haus zweimal)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Haus von Tom\nTom hat eine Mama. Sie bringt ihn ins Bett.\nToms Schwester kann noch nicht laufen.\nHier wohnen 3:  ● ● ● ",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haus von Ida\nIda kam mit zwei Jahren zu Oma Ruth.\nOma Ruth kocht für Ida Suppe.\nHier wohnen 2:  ● ● ",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haus von Aylin\nAylin hat zwei Mamas.\nSie hat einen Bruder.\nDie Mamas packen mit den Kindern die Taschen.\nHier wohnen 4:  ● ● ● ● ",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haus von Jonas\nJonas wohnt mit Mama und Papa.\nEr hat keine Geschwister.\nPapa übt mit ihm das Lesen.\nHier wohnen 3:  ● ● ● ",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haus von Marie\nMarie lebt bei Papa und seiner Freundin Sara.\nSaras Sohn Kai wohnt auch hier.\nSara hilft Marie beim Rechnen.\nHier wohnen 4:  ● ● ● ● ",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haus von Felix\nFelix wohnt mit drei Erwachsenen.\nOpa und Oma wohnen hier.\nSein Papa schmiert ihm das Pausenbrot.\nHier wohnen 4:  ● ● ● ● ",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Häuser",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Haus von Tom",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 70L120 10l112 60'/><path d='M22 62v92h196V62'/></svg>"
+     },
+     {
+      "v": "Haus von Ida",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 70L120 10l112 60'/><path d='M22 62v92h196V62'/></svg>"
+     },
+     {
+      "v": "Haus von Aylin",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 70L120 10l112 60'/><path d='M22 62v92h196V62'/></svg>"
+     },
+     {
+      "v": "Haus von Jonas",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 70L120 10l112 60'/><path d='M22 62v92h196V62'/></svg>"
+     },
+     {
+      "v": "Haus von Marie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 70L120 10l112 60'/><path d='M22 62v92h196V62'/></svg>"
+     },
+     {
+      "v": "Haus von Felix",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8 70L120 10l112 60'/><path d='M22 62v92h196V62'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Figuren (je Paar ein Satz)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Frau",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='14' r='9'/><path d='M23 14q-4 10-3 16M41 14q4 10 3 16'/><path d='M27 25L18 48h28L37 25z'/><path d='M27 48v12M37 48v12M25 30l-10 10M39 30l10 10'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "Mann",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='14' r='9'/><path d='M24 25h16v22H24z'/><path d='M28 47v13M36 47v13M24 29l-9 14M40 29l9 14'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "Oma",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='14' r='9'/><circle cx='32' cy='3' r='4'/><circle cx='28' cy='14' r='3'/><circle cx='36' cy='14' r='3'/><path d='M31 14h2'/><path d='M27 25L18 48h28L37 25z'/><path d='M27 48v12M37 48v12M39 30l12 10M51 40v20'/></svg>"
+     },
+     {
+      "v": "Opa",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='14' r='9'/><path d='M26 18q6 6 12 0'/><circle cx='28' cy='12' r='3'/><circle cx='36' cy='12' r='3'/><path d='M31 12h2'/><path d='M24 25h16v22H24z'/><path d='M28 47v13M36 47v13M24 29l-9 14M40 29l12 11M52 40v20'/></svg>"
+     },
+     {
+      "v": "Kind",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='26' r='8'/><path d='M26 35h12v14H26z'/><path d='M28 49v11M36 49v11M26 38l-8 8M38 38l8 8M29 17q3-5 6 0'/></svg>",
+      "n": 3
+     },
+     {
+      "v": "Baby",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='30' r='10'/><path d='M22 40q-6 20 10 20t10-20'/><circle cx='28' cy='29' r='1'/><circle cx='36' cy='29' r='1'/><circle cx='32' cy='35' r='2.5'/><path d='M32 20q0-8 6-6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Straße\n\nVerschieden:          Gleich:\nwie viele              Jemand kümmert sich.\nwer                        Man gehört zusammen.\n\nPaul sagt: „Eine richtige Familie hat Mama, Papa und Kinder.“"
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen der Häuser",
+    "art": "text",
+    "text": "Tom (3): Frau, Kind, Baby\nIda (2): Oma, Kind\nAylin (4): Frau, Frau, Kind, Kind\nJonas (3): Frau, Mann, Kind\nMarie (4): Mann, Frau, Kind, Kind\nFelix (4): Oma, Opa, Mann, Kind\n\nBlatt, Aufgabe 1: Mira D, Ben B, Emil A, Lina C"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Es zieht jemand ein",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Gibt jedem Paar sein Haus zurück: „Ein neues Kind wird geboren oder Opa zieht ein. Legt eine Figur dazu oder nehmt eine weg.“\nFragt: „Was ist jetzt anders? Was bleibt gleich?“",
+   "kinder": "Verändern ihr Haus und erzählen: „Jetzt sind wir fünf. Oma kümmert sich immer noch.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Figuren"
+    },
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Häuser"
+    }
+   ],
+   "kommentar": "Familien verändern sich. Die Kinder sehen, dass dabei das Kümmern bleiben kann. Lohnt sich, wenn das Blatt früh fertig ist."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder einer zweiten Klasse erleben ganz verschiedene Haushalte, beim Spielbesuch, beim Abholen oder in Büchern. Manche wohnen an zwei Orten oder bei Großeltern. Die erfundenen Häuser erlauben, darüber zu reden, ohne dass jemand von sich erzählen muss.",
+   "zukunft": "Später vergleichen die Kinder Lebensentwürfe, Aufgabenverteilung in Familien und Vielfalt in der Gesellschaft. Dafür brauchen sie die Erfahrung, dass man Unterschiede beschreiben kann, ohne sie zu bewerten.",
+   "struktur": "Eine Familie verbindet Menschen aus mindestens zwei Generationen. Wer und wie viele dazugehören, ist offen. Gemeinsam ist, dass Erwachsene sich um Kinder kümmern. Die Form sagt nichts darüber, ob es einem Kind gut geht.",
+   "exemplar": "Die sechs Häuser stehen für die vielen Formen des Zusammenlebens. An ihnen lässt sich üben, was auch für andere Unterschiede gilt: genau hinschauen, beschreiben, das Gemeinsame suchen.",
+   "zugang": "Jedes Haus ist ein kleines Rätsel. Die Kinder wollen wissen, wer darin wohnt, und lesen deshalb genau. Die Straße macht den Vergleich sichtbar.",
+   "bildung": "Bildungsinhalt ist die Einsicht, dass Familien verschieden zusammengesetzt sind und Geborgenheit in vielen Formen möglich ist. Die Kinder erleben, dass auch ihre eigene Familie ohne Erklärung dazugehören darf.",
+   "reduktion": "Ausgewählt sind sechs Formen, darunter Kernfamilie, Einelternfamilie, Stieffamilie, zwei Mütter, Großmutter und Kind sowie drei Generationen. Zahlen, Fachbegriffe wie Regenbogenfamilie und die Gründe für Trennungen bleiben weg. Das Wohnen in einem Haus steht vereinfacht für Zusammengehören, obwohl Familie auch über mehrere Wohnungen reichen kann.",
+   "lernaufgabe": "„Lest die Hinweise und legt die richtigen Menschen in euer Haus. Was tut dort jemand für das Kind?“ Die Aufgabe verlangt genaues Lesen und führt ohne Belehrung zum Vergleich der Familien.",
+   "methodik": "Rätsel und Figuren kommen vor dem Gespräch, weil die Kinder sonst nur die eigene Familie als Maßstab hätten. Zu zweit wird abwechselnd gelesen, der Vergleich mit dem zweiten Paar sichert die Lösung ohne die Lehrkraft. Erst die Straße zeigt alle Häuser zusammen. Das Blatt prüft zuletzt jedes Kind einzeln.",
+   "diff": "Alle lesen, legen und vergleichen. Basis bekommt kleine Häuser mit zwei oder drei Personen und liest mit dem Finger mit. Erweitert bekommt Häuser mit vier Personen und erfindet ein eigenes Rätsel. Entschieden wird beim Verteilen nach der Lesesicherheit.",
+   "schwierig": "Ein Kind sagt „Zwei Mamas gibt es nicht“: ruhig auf Aylins Karte zeigen und sagen, dass es solche Familien gibt. Ein Kind legt für Sara eine Mama: Die Figur Frau bleibt richtig, nach dem Wort im Text fragen. Ein Kind erzählt Belastendes: zuhören, nicht vertiefen, später nachgehen.",
+   "momente": "Beim Legen: Begründet das Kind eine Figur mit einem Satz der Karte? Beim Straßengespräch: Sucht es das Gemeinsame oder zählt es nur? Bei Paul: Nennt es ein Haus als Beispiel, und klingt die Antwort wertschätzend?"
+  },
+  "ziele": [
+   "Der Schüler kann mit drei Hinweisen genau die Personen eines erfundenen Hauses zusammenstellen.",
+   "Der Schüler kann an der Häuserstraße in ganzen Sätzen Unterschiede und Gemeinsamkeiten der Familien beschreiben.",
+   "Der Schüler kann zum Satz von Paul mit einem Beispiel aus der Straße begründen, warum eine Familie nicht immer aus Mama, Papa und Kindern bestehen muss.",
+   "Der Schüler kann auf dem Arbeitsblatt mit allen Menschen, die dazugehören, eine ausgedachte Familie zeichnen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Familien sind verschieden",
+   "s": {
+    "titel": "Familien sind verschieden",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMjIwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTU0IiBoZWlnaHQ9IjIxMiIgcng9IjEwIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjIyIiB5PSIzNiIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QTwvdGV4dD48cGF0aCBkPSJNMTIgMTAwTDQyIDcyTDcyIDEwME0xOSA5NFYxMzJINjVWOTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNODggMTAwTDExOCA3MkwxNDggMTAwTTk1IDk0VjEzMkgxNDFWOTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI4MCIgY3k9IjEyMS45NCIgcj0iMTMuOTQwMDAwMDAwMDAwMDAxIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik02My41OTk5OTk5OTk5OTk5OTQgMTcxLjk2TDcwLjE2IDEzOS44OEw4OS44NCAxMzkuODhMOTYuNCAxNzEuOTZaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTczLjQ0IDE3MS45NlYxOTBNODYuNTYgMTcxLjk2VjE5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik01NCAxNjVIMjJNMzIgMTU3TDIyIDE2NUwzMiAxNzNNMTA2IDE2NUgxMzhNMTI4IDE1N0wxMzggMTY1TDEyOCAxNzMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSIxNjMiIHk9IjQiIHdpZHRoPSIxNjQiIGhlaWdodD0iMjEyIiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTgyIiB5PSIzNiIgZm9udC1zaXplPSIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QjwvdGV4dD48Y2lyY2xlIGN4PSIyNDUiIGN5PSI3Ny45NSIgcj0iMjIuOTUwMDAwMDAwMDAwMDAzIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0yMTguMCAxNjAuM0wyMjguOCAxMDQuOUwyNjEuMiAxMDQuOUwyNzIuMCAxNjAuM1oiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjM0LjIgMTYwLjNWMTkwTTI1NS44IDE2MC4zVjE5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjE5NiIgY3k9IjExOS40NSIgcj0iMTQuNDUwMDAwMDAwMDAwMDAxIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0xNzkuMCAxNzEuM0wxODUuOCAxMzcuOUwyMDYuMiAxMzcuOUwyMTMuMCAxNzEuM1oiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTg5LjIgMTcxLjNWMTkwTTIwMi44IDE3MS4zVjE5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjI5NCIgY3k9IjExOS40NSIgcj0iMTQuNDUwMDAwMDAwMDAwMDAxIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0yNzcuMCAxNzEuM0wyODMuOCAxMzcuOUwzMDQuMiAxMzcuOUwzMTEuMCAxNzEuM1oiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjg3LjIgMTcxLjNWMTkwTTMwMC44IDE3MS4zVjE5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHg9IjMzMyIgeT0iNCIgd2lkdGg9IjIzNCIgaGVpZ2h0PSIyMTIiIHJ4PSIxMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzNTIiIHk9IjM2IiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DPC90ZXh0PjxjaXJjbGUgY3g9IjM2MiIgY3k9Ijc3Ljk1IiByPSIyMi45NTAwMDAwMDAwMDAwMDMiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTMzNS4wIDE2MC4zTDM0NS44IDEwNC45TDM3OC4yIDEwNC45TDM4OS4wIDE2MC4zWiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zNTEuMiAxNjAuM1YxOTBNMzcyLjggMTYwLjNWMTkwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNDA4IiBjeT0iNzIuMTQiIHI9IjI0LjE0IiBmaWxsPSIjY2NjIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0zNzkuNiAxNTguNzZMMzkwLjk2IDEwMC4yOEw0MjUuMDQgMTAwLjI4TDQzNi40IDE1OC43NloiIGZpbGw9IiNjY2MiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzk2LjY0IDE1OC43NlYxOTBNNDE5LjM2IDE1OC43NlYxOTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI0NTgiIGN5PSIxMTUuMyIgcj0iMTUuMyIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNNDQwLjAgMTcwLjJMNDQ3LjIgMTM0LjZMNDY4LjggMTM0LjZMNDc2LjAgMTcwLjJaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTQ1MC44IDE3MC4yVjE5ME00NjUuMiAxNzAuMlYxOTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI1MDAiIGN5PSIxMjMuNiIgcj0iMTMuNjAwMDAwMDAwMDAwMDAxIiBmaWxsPSIjY2NjIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik00ODQuMCAxNzIuNEw0OTAuNCAxNDEuMkw1MDkuNiAxNDEuMkw1MTYuMCAxNzIuNFoiIGZpbGw9IiNjY2MiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNDkzLjYgMTcyLjRWMTkwTTUwNi40IDE3Mi40VjE5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjU0MCIgY3k9IjEzMC4yNCIgcj0iMTIuMjQiIGZpbGw9IiNjY2MiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTUyNS42IDE3NC4xNkw1MzEuMzYgMTQ2LjQ4TDU0OC42NCAxNDYuNDhMNTU0LjQgMTc0LjE2WiIgZmlsbD0iI2NjYyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik01MzQuMjQgMTc0LjE2VjE5ME01NDUuNzYgMTc0LjE2VjE5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHg9IjU3MyIgeT0iNCIgd2lkdGg9IjE0NCIgaGVpZ2h0PSIyMTIiIHJ4PSIxMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI1OTIiIHk9IjM2IiBmb250LXNpemU9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EPC90ZXh0PjxjaXJjbGUgY3g9IjYwNSIgY3k9Ijc3Ljk1IiByPSIyMi45NTAwMDAwMDAwMDAwMDMiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTU3OC4wIDE2MC4zTDU4OC44IDEwNC45TDYyMS4yIDEwNC45TDYzMi4wIDE2MC4zWiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik01OTQuMiAxNjAuM1YxOTBNNjE1LjggMTYwLjNWMTkwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNjg3IiBjeT0iNzcuOTUiIHI9IjIyLjk1MDAwMDAwMDAwMDAwMyIgZmlsbD0iI2NjYyIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNNjYwLjAgMTYwLjNMNjcwLjggMTA0LjlMNzAzLjIgMTA0LjlMNzE0LjAgMTYwLjNaIiBmaWxsPSIjY2NjIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTY3Ni4yIDE2MC4zVjE5ME02OTcuOCAxNjAuM1YxOTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI2NDYiIGN5PSIxMjMuNiIgcj0iMTMuNjAwMDAwMDAwMDAwMDAxIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik02MzAuMCAxNzIuNEw2MzYuNCAxNDEuMkw2NTUuNiAxNDEuMkw2NjIuMCAxNzIuNFoiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjM5LjYgMTcyLjRWMTkwTTY1Mi40IDE3Mi40VjE5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==",
+     "ratio": 0.3056,
+     "breite": 84,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Welches Bild passt? Schreibe den Buchstaben.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Mira: „Ich habe zwei Mamas und keine Geschwister.“",
+       "D"
+      ],
+      [
+       "Ben: „Ich wohne mit Papa und meiner Schwester.“",
+       "[B]"
+      ],
+      [
+       "Emil: „Ich wohne mal bei Mama und mal bei Papa.“",
+       "[A]"
+      ],
+      [
+       "Lina: „Mama, ihr Freund, seine zwei Jungen und ich.“",
+       "[C]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0, 18",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Male eine Familie, die oben nicht vorkommt. Sie darf ausgedacht sein. Schreibe darunter, wer dazugehört.",
+     "loesung": "Zum Beispiel: Oma, Opa und ein Kind.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 26,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Paul sagt: „Eine richtige Familie hat Mama, Papa und Kinder.“ Stimmt das? Was ist in jeder Familie wichtig?",
+     "loesung": "Nein, Familien sind verschieden. Wichtig ist, dass man sich lieb hat und sich kümmert.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:sachunterricht/vielfalt#k2"
+  }
+ ]
+}

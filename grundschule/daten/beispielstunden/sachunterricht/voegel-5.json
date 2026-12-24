@@ -1,0 +1,672 @@
+{
+ "thema": "sachunterricht/voegel",
+ "titel": "Die Fledermaus fliegt. Ist sie deshalb ein Vogel?",
+ "kurz": "Die Kinder prüfen acht Tiere mit vier Vogelzeichen und entscheiden bei Huhn und Fledermaus, was wirklich zählt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "sachunterricht/saeugetiere-am-wasser"
+ ],
+ "plan": {
+  "grobziel": "Tiere, die fliegen, mit vier Körpermerkmalen als Vogel oder Nicht-Vogel unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene Tier- und Pflanzenarten der Schul- oder Wohnumgebung unterscheiden"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, woran ich einen Vogel erkenne.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Feder, Bild und Eierschale",
+     "mass": "mit Zeigen und Worten",
+     "inhalt": "vier Merkmale der Vögel",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das Prüfzeichen",
+     "erw": "mit dem Satz „Ein Vogel hat …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den vier Prüfzeichen zu zweit",
+     "mass": "genau",
+     "inhalt": "acht Tiere in Vögel und andere Tiere",
+     "op": "sortieren"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigefinger Zeichen für Zeichen",
+     "erw": "ohne Zeichenkarten, danach Gründe nennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Fledermaus",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum Fliegen allein noch keinen Vogel macht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Sie hat keine …“",
+     "erw": "mit Fell, Milch und dem Satz „Fliegen kann auch …, aber nur Vögel haben Federn“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Alles Vögel?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt die großen Bilder Amsel, Fledermaus, Falter und Marienkäfer in die Mitte, dazu ein Bild vom Himmel (blaues Tuch).\nSchiebt alle Bilder auf das Tuch: „Alle fliegen. Sind alle Vögel?“\nLässt jedes Kind den Daumen zeigen: hoch für „alle“, runter für „nicht alle“.\nSagt: „Heute werdet ihr Vogelprüfer.“",
+    "kinder": "Schauen, zeigen mit dem Daumen und vermuten: „Der Falter ist ein Insekt“, „Die Fledermaus ist ein Vogel, sie fliegt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Große Tierbilder"
+     },
+     {
+      "typ": "frei",
+      "name": "blaues Tuch"
+     }
+    ],
+    "kommentar": "Die offene Behauptung mit der Fledermaus macht die Frage nötig. Die Vermutungen bleiben liegen und werden geprüft."
+   },
+   {
+    "phase": "Die vier Vogelzeichen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Beobachten",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt eine gekaufte Bastelfeder herumgehen: „Wie fühlt sie sich an?“\nZeigt das Amselbild groß: „Was seht ihr an ihrem Kopf und an ihrer Seite?“\nZeigt eine gewaschene, leere Eierschale vom gekochten Ei: „Klopft leise. Hart oder weich?“\nHängt die vier Zeichen an die Tafel: Feder, Schnabel, Flügel, Ei mit Schale.\nSagt: „Nur wenn ein Tier alle vier hat, ist es ein Vogel.“",
+    "kinder": "Fühlen die Feder, sagen „weich“, „leicht“. Nennen Schnabel und Flügel. Klopfen mit dem Finger auf die Schale: „Hart.“\nSprechen die vier Zeichen mit und zeigen sie am Körper: Arme für Flügel, Hand als Schnabel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bastelfedern, gewaschene Eierschale"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfzeichen groß"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Amselbild"
+     }
+    ],
+    "kommentar": "Vier Zeichen an echten Dingen und Bildern geben den Kindern eine Prüfregel, die sie ohne Lesen anwenden können."
+   },
+   {
+    "phase": "Vogel oder nicht? Wir prüfen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht an der Amsel vor: Feder? Ja, Daumen. Schnabel? Ja. Flügel? Ja. Eier? Ja. Ab in den Ring.\nGibt jedem Paar einen Wollring, die acht Tierkarten und vier kleine Zeichenkarten.\nGeht herum und fragt: „Welches Zeichen fehlt hier?“\nBei der Eidechse: „Viele Eidechsen legen Eier. Reicht das?“",
+    "kinder": "Ziehen abwechselnd eine Karte, prüfen die vier Zeichen und legen sie in den Ring oder daneben.\nSagen: „Der Marienkäfer hat Flügel, aber keine Federn. Er kommt nicht in den Ring.“\nVergleichen mit dem Nachbarpaar.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüfzeichen klein"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Wollschlaufe"
+     }
+    ],
+    "kommentar": "Das Legen in den Ring macht die Entscheidung sichtbar und veränderbar. Zu zweit wird jedes Urteil ausgesprochen.",
+    "auftrag": [
+     "10 Minuten",
+     "Prüft jedes Tier mit den vier Zeichen.",
+     "Zu zweit, abwechselnd",
+     "Zeichenkarten, Tafelbild",
+     "Fertig, wenn alle acht Karten liegen.",
+     "Nachbarpaar schaut mit, die Ringe werden verglichen",
+     "Tierkarten sortieren"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die vier Zeichenkarten in eine Reihe und zeigt bei jedem Tier Zeichen für Zeichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft ohne Zeichenkarten im Kopf und sagt zu jedem Tier daneben, welches Zeichen fehlt."
+     }
+    ]
+   },
+   {
+    "phase": "Streitfälle: Huhn und Fledermaus",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt das Huhn: „Es fliegt fast nie. Ist es trotzdem ein Vogel?“\nZeigt die Fledermaus: „Sie fliegt gut. Schaut genau: Was hat sie auf der Haut?“\nErzählt: „Sie hat Fell. Ihre Babys trinken Milch bei der Mutter.“\nFragt: „In den Ring oder daneben?“",
+    "kinder": "Antworten: „Das Huhn hat Federn, Schnabel, Flügel und legt Eier. Es ist ein Vogel.“\n„Die Fledermaus hat keine Federn und keinen Schnabel. Sie ist kein Vogel.“\nZeigen noch einmal mit dem Daumen auf die Frage vom Anfang.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Huhn und Fledermaus"
+     }
+    ],
+    "kommentar": "Die beiden Gegenfälle zeigen, dass Fliegen weder nötig noch ausreichend ist. Das lässt sich nur an den Zeichen entscheiden."
+   },
+   {
+    "phase": "Mein Vogelblatt",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt das Blatt und liest die Aufgaben vor, zeigt jeweils mit dem Finger.\nSagt: „Erst kreuzen, dann den Schnabel malen, dann die Fledermaus.“\nLässt die Kinder mit den Zeichen an der Tafel prüfen.",
+    "kinder": "Kreuzen die Vögel an, malen den fehlenden Schnabel und kreuzen bei der Fledermaus an.\nPrüfen mit den vier Zeichen an der Tafel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Ist das ein Vogel?"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfzeichen groß"
+     }
+    ],
+    "kommentar": "Jedes Kind entscheidet noch einmal allein. So wird sichtbar, wer die Regel ohne Partner anwendet.",
+    "auftrag": [
+     "8 Minuten",
+     "Kreuze alle Vögel an und male, was fehlt.",
+     "Jedes Kind für sich",
+     "Zeichen an der Tafel, Vorlesen durch die Lehrkraft",
+     "Fertig, wenn alle drei Aufgaben gemacht sind.",
+     "Zeigen an der Tafel, die Lehrkraft schaut drüber",
+     "Blatt „Ist das ein Vogel?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeitet Kreuzen und Schnabel malen, die Fledermaus beantwortet es im Gespräch mit der Lehrkraft."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt der Lehrkraft nach dem Ankreuzen zu jedem Nicht-Vogel, welches Zeichen fehlt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Vogelprüfer berichten",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Legt die vier großen Bilder vom Anfang wieder hin: „Welche dürfen auf das Vogeltuch?“\nLässt ein Kind sagen, warum die Fledermaus nicht.\nLegt die Zeichen dazu und fragt: „Woran erkennt ihr einen Vogel?“\nDaumenprobe: „Ich kann prüfen, ob ein Tier ein Vogel ist.“",
+    "kinder": "Legen die Amsel auf das Tuch und die anderen daneben.\nSagen: „Fliegen kann auch die Fledermaus, aber nur Vögel haben Federn.“\nZeigen die vier Zeichen mit dem Körper.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Große Tierbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfzeichen groß"
+     }
+    ],
+    "kommentar": "Der Rückbezug auf die erste Entscheidung zeigt den Kindern, was sie dazugelernt haben."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer bin ich?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Beschreibt ein Tier und lässt „Vogel“ (Arme flattern) oder „kein Vogel“ (Arme verschränken) zeigen: „Ich lege Eier und habe Federn, fliegen kann ich nicht. Viele von uns leben im Eis.“ (Pinguin). „Ich quake und lege Eier ohne harte Schale.“ (Frosch).",
+   "kinder": "Raten, zeigen mit den Armen und begründen kurz mit einem Zeichen.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Blätter früh fertig sind. Der Pinguin zeigt noch einmal, dass Fliegen kein Vogelzeichen ist."
+  },
+  "dida": {
+   "exemplar": "Am Vogel lernen die Kinder, dass Tiergruppen an gemeinsamen Körpermerkmalen erkannt werden und nicht an einer auffälligen Fähigkeit. Diese Regel trägt später auch für Fische, Insekten und Säugetiere.",
+   "gegenwart": "Kinder nennen oft alles Fliegende Vogel. Sie sehen Amseln auf dem Schulhof, Falter im Sommer und hören von Fledermäusen am Abendhimmel.",
+   "zukunft": "Auf der Unterscheidung bauen später die Wirbeltierklassen auf, auch die Anpassung an Lebensräume. Das Prüfen mit mehreren Merkmalen wird bei jeder Bestimmung gebraucht.",
+   "struktur": "Ein Tier gehört zur Gruppe, wenn alle Merkmale zusammen zutreffen. Die Feder trennt Vögel von allen anderen lebenden Tieren, Flügel und Eier allein tun das nicht.",
+   "zugang": "Ein Himmelstuch voller Flieger stellt die Frage, ob Fliegen reicht. Die echte Feder und die Eierschale machen die Merkmale anfassbar.",
+   "reduktion": "Ausgewählt sind vier sichtbare oder greifbare Zeichen. Gleichwarmheit und Knochenbau bleiben weg. „Ei mit harter Schale“ genügt, auch wenn man das am lebenden Tier nicht immer sieht; Kinder dürfen dafür fragen.",
+   "bildung": "Bildungsinhalt ist, dass man eine Vermutung an Merkmalen prüft statt am ersten Eindruck. Die Kinder erfahren, dass Ordnen in der Natur Regeln folgt, die man selbst anwenden kann.",
+   "lernaufgabe": "„Seid Vogelprüfer: Welches dieser acht Tiere darf in den Vogelring?“ Die Kinder müssen vier Zeichen prüfen und bei Huhn und Fledermaus gegen den ersten Eindruck entscheiden.",
+   "momente": "Beim Sortieren: Prüft das Kind mehrere Zeichen oder nur das Fliegen? Bei der Fledermaus: Nennt es Fell oder fehlende Federn? Auf dem Blatt: Malt es den Schnabel an die richtige Stelle?",
+   "methodik": "Zuerst werden die Zeichen gemeinsam festgelegt, dann erst sortiert, damit alle dieselbe Regel haben. Der Wollring ersetzt das Ankreuzen, weil er sich leicht korrigieren lässt. Das Blatt kommt nach dem Handeln, nicht davor.",
+   "diff": "Alle prüfen dieselben acht Tiere. Basis hat die vier Zeichenkarten vor sich und zeigt Zeichen für Zeichen, Erweitert prüft ohne Karten und nennt das fehlende Zeichen. Wer beim zweiten Tier nur auf das Fliegen achtet, bekommt die Zeichenkarten.",
+   "schwierig": "„Die Fledermaus fliegt, also ist sie ein Vogel“: das Fell auf dem Bild suchen und die Zeichen durchgehen. „Das Huhn fliegt nicht, also ist es keiner“: nach Federn und Schnabel fragen. „Der Falter legt Eier“: nach der Feder fragen."
+  },
+  "material": "Lehrkraft: blaues Tuch, 6 gekaufte Bastelfedern, 1 gewaschene leere Schale eines gekochten Eis, Magnete\nJe Paar (12): 1 Wollschlaufe von etwa 1 m, 1 Satz Tierkarten, 4 kleine Zeichenkarten\nJe Kind: Blatt „Ist das ein Vogel?“, Bleistift, Buntstifte",
+  "notizen": "Plan B\n– Zeit knapp: Blatt als Aufgabe für die nächste Stunde, dann nur Streitfälle und Reflexion.\n– Keine Feder: Federbild vom Prüfzeichen nutzen.\nErwartetes Ergebnis\n– In den Ring: Amsel, Ente, Specht, Huhn. Daneben: Fledermaus (Fell), Falter, Marienkäfer, Eidechse.\nSicherheit\n– Nur gekaufte, saubere Federn, keine Fundfedern. Eierschale vorher abkochen und waschen, Kinder mit Eiallergie klopfen nicht. Hände waschen.",
+  "sachanalyse": "Woran man einen Vogel erkennt\n– Vögel sind eine Klasse der Wirbeltiere, ihre herausragende Eigenschaft ist das Flugvermögen [[anlvoe 1]]\n– Federn bestehen aus Keratin, sind sehr leicht und bedecken fast den ganzen Vogelkörper [[anlvoe 2]]\n– Der hornige Schnabel ist zahnlos und je nach Ernährung sehr verschieden geformt [[spvoe]]\n– Die Vorderbeine sind zu Flügeln umgewandelt [[spvoe]]\n– Die Eier haben eine harte Kalkschale [[spvoe]]\nFliegen allein genügt nicht\n– Manche Vögel haben das Flugvermögen verloren, etwa Pinguine und Strauße [[spvoe]]\n– Flügel aus Vordergliedmaßen gibt es unter den Wirbeltieren sonst nur noch bei Fledermäusen [[anlvoe 1]]\nDie Fledermaus ist ein Säugetier\n– Ein Haarkleid haben nur die Säugetiere [[spsaeu]]\n– Säugetiere ernähren ihre Jungen mit Milch der Mutter [[spsaeu]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Vögel vom Schulhof, hören bei Bildern und Erzählungen zu und vergleichen zu zweit. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Tiere auf Bildern benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "sich beim Sortieren abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Satz mit „weil“ sprechen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was fliegt, ist ein Vogel."
+    },
+    {
+     "t": "Fledermäuse sind Vögel."
+    },
+    {
+     "t": "Ein Tier, das nicht fliegen kann, ist kein Vogel."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeichenkarten zum Mitzeigen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Prüfen ohne Karten und Gründe nennen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Feder, Schnabel, Flügel, Ei beim Zeigen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Federn und Eierschale besorgen",
+     "art": "material"
+    },
+    {
+     "t": "Das Prüfen an der Amsel vormachen",
+     "art": "methode"
+    },
+    {
+     "t": "Wollschlaufen knoten und Karten zählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Bastelfedern besorgen, ein Ei hart kochen, Schale waschen und trocknen.",
+    "tage": 2
+   },
+   {
+    "t": "Tierkarten (12 Sätze), Zeichenkarten und Blatt drucken und schneiden, 12 Wollschlaufen knoten.",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tierkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Amsel",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/amsel.webp"
+     },
+     {
+      "v": "Ente",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/hausente.webp"
+     },
+     {
+      "v": "Specht",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/buntspecht.webp"
+     },
+     {
+      "v": "Huhn",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/haushuhn.webp"
+     },
+     {
+      "v": "Fledermaus",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/saeugetiere/wasserfledermaus.webp"
+     },
+     {
+      "v": "Falter",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/zitronenfalter.webp"
+     },
+     {
+      "v": "Marienkäfer",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/marienkaefer.webp"
+     },
+     {
+      "v": "Eidechse",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M4 46Q14 52 22 42Q28 30 40 26Q48 16 56 18Q64 22 58 28Q52 32 46 32Q42 44 30 44Q20 56 4 46Z' fill='gray' stroke-width='2'/><path d='M27 36l-9-7l-5 2M38 27l-4-10l-7-2M34 43l4 10l7 1M45 33l10 5l2 7'/><circle cx='54' cy='22' r='2' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Prüfzeichen groß",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Feder",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M20 50C12 34 24 14 52 8C56 30 42 48 20 50Z' fill='white'/><path d='M10 60Q26 40 48 14M26 40l-6-6M33 32l-5-9M40 24l-3-9M28 40l12 0M35 32l13-3M42 23l9-4'/></svg>"
+     },
+     {
+      "v": "Schnabel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><circle cx='24' cy='32' r='18'/><circle cx='28' cy='26' r='3' fill='black'/><path d='M40 26l20 8l-20 8z' fill='gray'/></svg>"
+     },
+     {
+      "v": "Flügel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M6 40q14-30 52-28q-4 10-12 12q4 4 0 8q-6 4-12 4q0 6-8 8q-10 4-20-4z' fill='white'/><path d='M18 36q10-10 26-14M22 42q8-6 18-10'/></svg>"
+     },
+     {
+      "v": "Ei mit Schale",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M32 8c12 0 20 20 20 31a20 17 0 0 1-40 0c0-11 8-31 20-31z' fill='white'/><path d='M22 30q2-8 7-12'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Prüfzeichen klein",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Feder",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M20 50C12 34 24 14 52 8C56 30 42 48 20 50Z' fill='white'/><path d='M10 60Q26 40 48 14M26 40l-6-6M33 32l-5-9M40 24l-3-9M28 40l12 0M35 32l13-3M42 23l9-4'/></svg>"
+     },
+     {
+      "v": "Schnabel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><circle cx='24' cy='32' r='18'/><circle cx='28' cy='26' r='3' fill='black'/><path d='M40 26l20 8l-20 8z' fill='gray'/></svg>"
+     },
+     {
+      "v": "Flügel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M6 40q14-30 52-28q-4 10-12 12q4 4 0 8q-6 4-12 4q0 6-8 8q-10 4-20-4z' fill='white'/><path d='M18 36q10-10 26-14M22 42q8-6 18-10'/></svg>"
+     },
+     {
+      "v": "Ei mit Schale",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M32 8c12 0 20 20 20 31a20 17 0 0 1-40 0c0-11 8-31 20-31z' fill='white'/><path d='M22 30q2-8 7-12'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Große Tierbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Amsel",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/amsel.webp"
+     },
+     {
+      "v": "Fledermaus",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/saeugetiere/wasserfledermaus.webp"
+     },
+     {
+      "v": "Falter",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/zitronenfalter.webp"
+     },
+     {
+      "v": "Marienkäfer",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/marienkaefer.webp"
+     },
+     {
+      "v": "Huhn",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/haushuhn.webp"
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann an Feder, Bild und Eierschale mit Zeigen und Worten vier Merkmale der Vögel benennen.",
+   "Der Schüler kann mit den vier Prüfzeichen zu zweit genau acht Tiere in Vögel und andere Tiere sortieren.",
+   "Der Schüler kann am Beispiel der Fledermaus mit eigenen Worten begründen, warum Fliegen allein noch keinen Vogel macht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Ist das ein Vogel?",
+   "s": {
+    "titel": "Ist das ein Vogel?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Vogel: **Federn**, **Schnabel**, **Flügel**, **Eier**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Kreuze alle Vögel an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Vogel oder nicht?\n+ [Bild 1]\n- [Bild 2]\n+ [Bild 3]\n- [Bild 4]\n+ [Bild 5]\n- [Bild 6]",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "bilder/schulgarten/fibel/amsel.webp",
+       "ratio": 0.952
+      },
+      {
+       "src": "bilder/schulgarten/fibel/marienkaefer.webp",
+       "ratio": 0.882
+      },
+      {
+       "src": "bilder/sachunterricht/landwirtschaft/weissstorch.webp",
+       "ratio": 1.328
+      },
+      {
+       "src": "bilder/schulgarten/fibel/kleiner-kohlweissling.webp",
+       "ratio": 1.013
+      },
+      {
+       "src": "bilder/schulgarten/fibel/rotkehlchen.webp",
+       "ratio": 1.032
+      },
+      {
+       "src": "bilder/sachunterricht/landwirtschaft/honigbiene.webp",
+       "ratio": 0.717
+      }
+     ],
+     "bh": 18,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Was fehlt diesem Vogel? Male es dazu.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MDAgMzU1IiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjM1NSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxwYXRoIGQ9Ik0xNjUgMTY1IEw0MCAxMDUgTDYwIDE1MCBMMzAgMTcwIEwxNjAgMjE1IFoiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI1IiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGVsbGlwc2UgY3g9IjI1NSIgY3k9IjE4NSIgcng9IjExNSIgcnk9Ijg1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNSIgZmlsbD0id2hpdGUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjM0NSIgY3k9IjEwNSIgcj0iNjIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI1IiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMzYyIiBjeT0iOTIiIHI9IjkiIGZpbGw9IiMyMjIiLz48L3N2Zz4=",
+     "ratio": 0.71,
+     "breite": 31,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MDAgMzU1IiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjM1NSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxwYXRoIGQ9Ik0xNjUgMTY1IEw0MCAxMDUgTDYwIDE1MCBMMzAgMTcwIEwxNjAgMjE1IFoiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI1IiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGVsbGlwc2UgY3g9IjI1NSIgY3k9IjE4NSIgcng9IjExNSIgcnk9Ijg1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNSIgZmlsbD0id2hpdGUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjM0NSIgY3k9IjEwNSIgcj0iNjIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI1IiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMzYyIiBjeT0iOTIiIHI9IjkiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNNDAyIDkwIEw0NjUgMTEwIEw0MDIgMTMwIFoiIGZpbGw9IiM5OTkiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHBhdGggZD0iTTE4NSAxNjAgUTI4MCAxMzAgMzIwIDE5MCBRMjUwIDI0NSAxODUgMTYwIFoiIGZpbGw9IiNjY2MiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGcgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjciIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PHBhdGggZD0iTTIzMCAyNjggVjMyNSBNMjA1IDM0MCBMMjMwIDMyNSBMMjU1IDM0MCBNMjMwIDMyNSBWMzQ1Ii8+PHBhdGggZD0iTTI5NSAyNjUgVjMyNSBNMjcwIDM0MCBMMjk1IDMyNSBMMzIwIDM0MCBNMjk1IDMyNSBWMzQ1Ii8+PC9nPjwvc3ZnPg==",
+       "ratio": 0.71
+      }
+     ]
+    },
+    {
+     "anw": "Ist die Fledermaus ein Vogel? Kreuze an.",
+     "text": "[Bild 1]\n- Ja, denn sie kann fliegen.\n+ Nein, sie hat keine Federn.",
+     "nebeneinander": false,
+     "bilder": [
+      {
+       "src": "bilder/sachunterricht/tpw/saeugetiere/wasserfledermaus.webp",
+       "ratio": 0.62
+      }
+     ],
+     "bh": 28,
+     "niveau": 3,
+     "typ": "auswahl"
+    }
+   ]
+  }
+ ]
+}
