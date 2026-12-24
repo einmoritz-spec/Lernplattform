@@ -1,0 +1,413 @@
+{
+ "thema": "mathe/muster-folgen",
+ "titel": "1 + 3 + 5 + …: Wer schafft 100 ungerade Zahlen ohne zu rechnen?",
+ "kurz": "Aus Plättchenwinkeln entstehen Quadrate: Die Kinder sagen die Summe von 100 ungeraden Zahlen voraus und beweisen die Regel auf einem Plakat.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "die Struktur der Summen ungerader Zahlen am Quadratmuster erkunden, die Regel begründen und auf große Anzahlen übertragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-7",
+    "t": "auf der Grundlage des Musters die mathematische Struktur erkennen und beschreiben"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Probleme mathematisch lösen"
+  ],
+  "kinderziel": "Heute beweisen wir, wie man 100 ungerade Zahlen ohne Rechnen zusammenzählt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Plättchen in zwei Farben",
+     "mass": "richtig",
+     "inhalt": "die Summe der ersten ungeraden Zahlen als Quadrat",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bis zum Quadrat 6 mal 6 mit der Tabelle im Heft",
+     "erw": "auch die Summe 2 + 4 + 6 + 8 als Rechteck"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "ohne Rechnung am Bild des Quadrats",
+     "mass": "zutreffend",
+     "inhalt": "die Summen für 10 und 100 ungerade Zahlen",
+     "op": "vorhersagen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "für 7 und 10 Zahlen mit der Tabelle",
+     "erw": "für 100 Zahlen und rückwärts von der Summe 144"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einer Zeichnung eines Winkels",
+     "mass": "allgemeingültig",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum jeder neue Winkel zwei Plättchen mehr braucht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zählen am gelegten Winkel, dass er immer zwei Plättchen größer wird",
+     "erw": "für einen Winkel, den niemand mehr legen kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe auf einem Beweisplakat",
+     "mass": "ohne mündliche Erklärung verständlich",
+     "inhalt": "die Regel n mal n",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem gefärbten Quadrat 5 mal 5 und Zahlen an den Winkeln",
+     "erw": "mit Pfeilen und einer Zeile für eine beliebige Anzahl"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schreibt 1 + 3 + 5 + 7 + 9 + … + 199 an die Tafel.\nSagt: „Das sind die ersten 100 ungeraden Zahlen. Ich kann die Summe sofort sagen. Ihr noch nicht. Wetten?“\nLässt die ersten Summen rechnen: 1, 1 + 3, 1 + 3 + 5, bis 1 + 3 + 5 + 7 + 9, und schreibt 1, 4, 9, 16, 25 untereinander.\nFragt: „Kommt euch die Folge bekannt vor?“ Verrät nichts.",
+    "kinder": "Schauen auf die lange Rechnung.\nZweifeln: „Da muss man ewig rechnen.“\nRechnen im Kopf und nennen die Summen.\nSagen etwa: „Das sind 1 · 1, 2 · 2, 3 · 3!“ Manche zweifeln, ob es so weitergeht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Behauptung der Lehrkraft macht neugierig. Die kleinen Fälle liefern eine Vermutung, die noch kein Beweis ist. Genau diese Lücke ist die Aufgabe der Stunde."
+   },
+   {
+    "phase": "Winkel legen und vorhersagen",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Gibt je Paar Wendeplättchen und den Auftrag: „Legt jede neue Zahl so an, dass wieder ein Quadrat entsteht. Wechselt bei jeder Zahl die Farbe.“\nFragt: „Wo sitzt die neue Zahl? Wie viele kommen an jede Seite, wie viele in die Ecke?“\nLässt nach 8 Minuten die Vorhersage für 10 und 100 Zahlen ins Heft schreiben, mit einem Satz warum.\nGibt Paaren, die fertig sind, die Summe 2 + 4 + 6 + 8 oder die Frage nach der Summe 144.",
+    "kinder": "Legen 1 rot, dann 3 gelb als Winkel, dann 5 rot, bis 6 · 6.\nErklären: „An jede Seite kommt eins mehr und in die Ecke noch eins.“\nSchreiben: 10 Zahlen ergeben 100, 100 Zahlen ergeben 10 000.\nErweitert: 2 + 4 + 6 + 8 ergibt 4 · 5 = 20; zur Summe 144 gehören 12 Zahlen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 36 Wendeplättchen, Heft, Karopapier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Forscherkarten"
+     }
+    ],
+    "kommentar": "Die Winkelform macht aus der Rechnung ein Bild. Das Wechseln der Farbe hält jede Zahl sichtbar, und die Vorhersage zwingt, vom Bild auf nicht legbare Fälle zu schließen.",
+    "auftrag": [
+     "14 Minuten",
+     "Legt die Winkel und sagt die Summen für 10 und 100 Zahlen voraus.",
+     "Zu zweit",
+     "Plättchen, Tabelle „Anzahl, Summe“",
+     "Fertig, wenn beide Vorhersagen mit einem Satz im Heft stehen.",
+     "Zählt das Quadrat mit 6 Zahlen nach.",
+     "Winkelmuster"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen bis 6 mal 6 mit Plättchen und führen die Tabelle „Anzahl der Zahlen, Summe“. Vorhersage zuerst für 7 und 10 Zahlen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen 100 Zahlen voraus und bearbeiten die Forscherkarten: gerade Zahlen und die Summe 144."
+     }
+    ]
+   },
+   {
+    "phase": "Mathekonferenz mit Beweisplakat",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Setzt zwei Paare zusammen und gibt ein A3-Blatt: „Ein fremdes Kind soll ohne euch verstehen, warum es immer n mal n ist.“\nFragt nach 7 Minuten: „Gilt euer Bild auch für das 1000. Mal? Woran sieht man das?“\nLässt Gruppen die Plakate tauschen (3 Minuten): „Versteht ihr es ohne Fragen? Was fehlt?“\nLässt je nach Rückmeldung eine Sache verbessern.",
+    "kinder": "Vergleichen ihre Zeichnungen und wählen eine aus.\nErgänzen: „Jeder Winkel hat zwei Seiten, beide werden um eins länger, deshalb 2 mehr.“\nLesen das fremde Plakat still und schreiben einen Wunsch auf einen Zettel.\nVerbessern, etwa mit Pfeilen oder einer Beschriftung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 A3-Blatt, Stifte, Haftzettel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Plakat muss für sich sprechen. Daran merkt die Gruppe, ob sie nur das Ergebnis oder den Grund gezeigt hat.",
+    "auftrag": [
+     "15 Minuten",
+     "Gestaltet ein Beweisplakat.",
+     "Vierergruppe",
+     "Gelegte Quadrate, Satzanfang „Jeder neue Winkel …“",
+     "Fertig, wenn ein fremdes Kind die Regel ohne Fragen versteht.",
+     "Die Nachbargruppe liest und schreibt einen Wunsch.",
+     "Beweisplakat"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hängt zwei verschiedene Plakate nebeneinander: „Welches überzeugt auch für Zahlen, die niemand legen kann?“\nLöst die Wette auf: 100 ungerade Zahlen, 100 · 100 = 10 000.\nFragt: „Wie groß ist die Summe der ersten 30 ungeraden Zahlen? Und bei der Summe 400, wie viele Zahlen waren es?“\nLässt jedes Kind beides auf einen Zettel schreiben und einen Grund dazu.",
+    "kinder": "Vergleichen: „Hier sieht man, dass immer zwei Seiten wachsen.“\nSehen, dass ihre Vorhersage passt.\nRechnen 900 und 20.\nSchreiben, zum Beispiel: „30 Winkel machen ein Quadrat mit der Seite 30.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Plakate, je Kind ein Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die beiden Fragen prüfen die Regel in beide Richtungen und zeigen, wer sie mit dem Bild verbindet."
+   }
+  ],
+  "material": "Je Paar 36 Wendeplättchen (zwei Farben), Heft, 1 Blatt Karopapier\nJe Vierergruppe 1 A3-Blatt, 2 Farbstifte, 1 dicker Stift, Haftzettel\nJe Kind 1 Zettel\nTafel, Kreide, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Plakattausch als mündliche Rückmeldung in zwei Minuten, die Vorhersage für 100 Zahlen nur mündlich.\n– Zu wenige Plättchen: Quadrate auf Karopapier in zwei Farben ausmalen.\nErwartete Ergebnisse\n– Summen: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100. Die 100. ungerade Zahl ist 199, die Summe 10 000.\n– 30 Zahlen: 900. Summe 144: 12 Zahlen. Summe 400: 20 Zahlen.\n– Gerade Zahlen ergeben ein Rechteck: 2 + 4 + 6 + 8 = 4 · 5 = 20.\nImpulse\n– „Wo ist die 7 in eurem Quadrat?“ „Wie sieht der 100. Winkel aus?“\nOrganisation\n– 12 Paare, für das Plakat 6 Vierergruppen.",
+  "sachanalyse": "Muster entdecken und begründen\n– Figurierte Zahlen, also Zahlen als Figuren, sind besondere Folgen, die Kinder fortsetzen können [[pkbmw 3]]\n– Mathematik ist eine Tätigkeit, bei der Kinder mit Fantasie und schöpferischem Denken selbst Entdeckungen machen [[selter04 12–13]]\n– Farben und Pfeile helfen als Forschermittel, Auffälligkeiten sichtbar zu machen [[pkemhzf pkemhzf:1]]\n– Gesetzmäßigkeiten in geometrischen Mustern sollen beschrieben und fortgesetzt werden [[pkedform 4]]\nMuster in Zahlenfolgen\n– Zum Fortsetzen nimmt man Bezug auf die Abstände zwischen den Zahlen [[pkemhzf 1–3]]\n– Abstände müssen nicht gleich bleiben, etwa wenn sie sich abwechseln [[pkemhzf 1–3]]\nMaterial als Begründung\n– Wie sich beim Legen von Ergebnis zu Ergebnis etwas ändert, kann eine Eigenschaft der ganzen Reihe begründen [[pkbkzl 12]]\n– Neben dem Fortsetzen gehören Untersuchen und Abwandeln zum Umgang mit Mustern [[selter04 14]]",
+  "lernvoraussetzungen": "Die Kinder setzen Zahlenfolgen und Figurenmuster fort, kennen ungerade Zahlen und Quadratzahlen als Malaufgaben mit gleichen Faktoren und arbeiten in Mathekonferenzen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "gerade und ungerade Zahlen unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Quadratzahlen als Malaufgaben rechnen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Zeichnung beschriften",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "Rückmeldungen annehmen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder halten fünf passende Beispiele schon für einen Beweis."
+    },
+    {
+     "t": "Manche Kinder rechnen bei 100 Zahlen 100 + 100 oder nehmen 199 mal 199."
+    },
+    {
+     "t": "Manche Kinder beschreiben nur, dass es ein Quadrat wird, nicht warum."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tabelle und Legen bis 6 mal 6",
+     "art": "diff"
+    },
+    {
+     "t": "gerade Zahlen und Rückwärtsfrage",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Winkel, Ecke, Seite an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Plättchen je Paar vorher abzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Plättchen in zwei Farben richtig die Summe der ersten ungeraden Zahlen als Quadrat legen.",
+   "Der Schüler kann ohne Rechnung am Bild des Quadrats zutreffend die Summen für 10 und 100 ungerade Zahlen vorhersagen.",
+   "Der Schüler kann an einer Zeichnung eines Winkels allgemeingültig begründen, warum jeder neue Winkel zwei Plättchen mehr braucht.",
+   "Der Schüler kann in der Vierergruppe auf einem Beweisplakat ohne mündliche Erklärung verständlich die Regel n mal n darstellen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Forscherkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Legt 2 + 4 + 6 + 8. Welche Form entsteht? Gibt es eine Regel?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Summe ist 144. Wie viele ungerade Zahlen waren es?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "1 + 3 + 5 + 7 + 9 + … + 199 = ?\n\n1                  = 1  = 1 · 1\n1 + 3              = 4  = 2 · 2\n1 + 3 + 5          = 9  = 3 · 3\n1 + 3 + 5 + 7      = 16 = 4 · 4\n1 + 3 + 5 + 7 + 9  = 25 = 5 · 5\n\n100 ungerade Zahlen: 100 · 100 = 10 000\nJeder neue Winkel ist um 2 Plättchen größer als der Winkel davor."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Wendeplättchen zählen: 36 je Paar, für die Forscherkarten einige mehr",
+    "tage": 2
+   },
+   {
+    "t": "Forscherkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Lange Rechnung an die Tafel schreiben und zuklappen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Summen, die nicht bei 1 beginnen",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt an: 11 + 13 + 15 + 17 + 19. „Findet die Summe mit dem Quadrat, ohne der Reihe nach zu addieren.“\nFragt: „Welche Winkel gehören nicht dazu?“",
+   "kinder": "Zeichnen das Quadrat 10 mal 10 und streichen die ersten fünf Winkel, also das Quadrat 5 mal 5.\nRechnen 100 − 25 = 75 und prüfen durch Addieren.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Karopapier"
+    }
+   ],
+   "kommentar": "Lohnt sich nach frühem Ende der Reflexion. Die Kinder nutzen die Winkel als Teile eines Quadrats und wenden die Regel auf einen neuen Fall an."
+  },
+  "dida": {
+   "exemplar": "Die Summe der ungeraden Zahlen ist ein Fall, in dem ein Bild mehr leistet als viele Rechnungen. Ein einziger Winkel, richtig angelegt, erklärt alle Fälle zugleich. Daran lässt sich erfahren, was eine Begründung von einer Reihe passender Beispiele unterscheidet.",
+   "gegenwart": "Viertklässlerinnen und Viertklässler rechnen Quadratzahlen oft als auswendige Einmaleinsaufgaben. Dass 7 mal 7 ein Quadrat aus sieben Winkeln ist, haben sie selten gesehen. Die Wette gegen die Lehrkraft trifft außerdem ihren Ehrgeiz, schneller zu sein als langes Addieren.",
+   "zukunft": "Ab Klasse 5 werden Vermutungen mit Variablen begründet. Wer gelernt hat, an einem Bild über nicht mehr legbare Fälle zu sprechen, kann den Schritt zu „für jede Anzahl“ mitgehen.",
+   "struktur": "Jede neue ungerade Zahl ist um zwei größer als die vorige und passt als Winkel genau an das bisherige Quadrat: zwei Arme und eine Ecke. Deshalb ist nach n Zahlen ein Quadrat mit der Seitenlänge n entstanden. Anzahl der Zahlen und Seitenlänge sind dasselbe.",
+   "zugang": "Eine Rechnung bis 199 steht an der Tafel, und die Lehrkraft behauptet, das Ergebnis sofort zu wissen. Die ersten fünf Summen liefern bekannte Quadratzahlen. Ob das so bleibt, ist offen und lässt sich mit den Händen untersuchen.",
+   "reduktion": "Verzichtet wird auf Buchstabenterme als Pflicht und auf den Beweis durch Induktion. Das Winkelbild ist trotzdem allgemein gültig, weil der Aufbau bei jeder Größe derselbe ist. Gerade Zahlen und Rückwärtsfragen sind Zusatz.",
+   "methodik": "Erst rechnen, dann legen, dann für andere darstellen: Die Vermutung liegt vor dem Material, damit das Legen eine Frage beantwortet. Das Plakat ersetzt den mündlichen Bericht, weil ein stiller Leser nicht nachfragen kann. So muss die Gruppe den Grund sichtbar machen.",
+   "diff": "Alle legen Winkel, sagen voraus und arbeiten am Plakat. Basis stützt sich auf Tabelle und Quadrate bis 6 mal 6. Erweitert geht zu 100 Zahlen, geraden Zahlen und zur Summe 144. Die Lehrkraft gibt die Forscherkarten an Paare, die die Summe für 10 Zahlen nennen, ohne nachzuzählen.",
+   "schwierig": "Die neue Zahl wird als Reihe angelegt: fragen, ob noch ein Quadrat zu sehen ist, und die Plättchen um die Ecke schieben lassen. Für 100 Zahlen wird 199 mal 199 gerechnet: bei 3 Zahlen Seitenlänge und größte Zahl vergleichen. Das Plakat zeigt nur Rechnungen: die Nachbargruppe nach dem Warum fragen lassen."
+  }
+ },
+ "blaetter": []
+}

@@ -1,0 +1,831 @@
+{
+ "thema": "deutsch/maerchen",
+ "titel": "Weitergesagt: Warum es Dornröschen nicht nur einmal gibt",
+ "kurz": "Die Kinder erzählen eine Geschichte in der Kette weiter, vergleichen zwei Fassungen von Dornröschen und klären, warum Märchen sich verändern.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zwei Fassungen eines Märchens vergleichen und die Unterschiede erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "Gemeinsamkeiten und Unterschiede zwischen Textsorten herausarbeiten und in Form, Inhalt und Intention vergleichen"
+   }
+  },
+  "grobziel2": "Beim Hören einer weitererzählten Geschichte genau auf Verlorenes und Neues achten",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "selbst"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "zentrale Inhalte wiedergeben und einfache Schlussfolgerungen ziehen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum es von Dornröschen mehr als eine Geschichte gibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Weitererzählen der Ringgeschichte mit der Merkliste",
+     "mass": "sorgfältig",
+     "inhalt": "Verlorenes und Verändertes",
+     "op": "festhalten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit Häkchen bei den zehn Wörtern",
+     "erw": "mit Notizen zu neu dazugekommenen Stellen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei Anfängen von Dornröschen",
+     "mass": "mit Textstellen belegt",
+     "inhalt": "Gemeinsamkeiten und Unterschiede",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten zu Teller, Besteck, Spindel und Fee",
+     "erw": "mit einer eigenen Ordnung in „gleich“, „anders“ und „ähnlich, aber nicht gleich“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Plakat „Was bleibt, was wandert?“",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum es von einem Märchen verschiedene Fassungen gibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Beim Weitersagen …“",
+     "erw": "mit der Begründung, warum manche Teile fester sitzen als andere"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe für eine Stelle des Märchens",
+     "mass": "passend zum Verlauf",
+     "inhalt": "eine Änderung",
+     "op": "erfinden"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "durch Tauschen eines Gegenstands oder einer Figur",
+     "erw": "mit einer Änderung, die spätere Teile der Geschichte mit verändert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer hat recht?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schreibt zwei Sätze an die Tafel und liest sie vor: „Ben sagt: Bei Dornröschen waren es dreizehn weise Frauen.“ „Aylin sagt: Nein, es waren sieben Feen und dazu eine alte.“\nFragt: „Wer hat recht?“ und wartet.\nSammelt Vermutungen: falsch gemerkt, anderer Film, anderes Buch.\nZeigt das Ziel: „Wir finden heraus, wie ein Märchen zu zwei Fassungen kommt.“",
+    "kinder": "Erinnern sich und nennen ihre Fassung.\nVermuten: „Ben hat es aus einem Buch, Aylin aus dem Fernsehen.“ „Jemand hat es falsch weitergesagt.“\nNotieren die Vermutungen im Kopf und wollen sie prüfen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den zwei Sätzen"
+     }
+    ],
+    "kommentar": "Der Widerspruch macht neugierig und lenkt auf die Frage, ob eines falsch sein muss. Die Vermutungen werden stehen gelassen.",
+    "kommentarAp": "Viele Kinder kennen eine eigene Fassung. Jede wird ernst genommen, niemand wird korrigiert."
+   },
+   {
+    "phase": "Erzählkette: Die Geschichte vom Ring",
+    "min": 18,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schickt fünf freiwillige Kinder in die Leseecke: Sie setzen Kopfhörer mit leiser Musik auf und malen ein Bild.\nVerteilt an alle anderen die Merkliste und erklärt: „Ihr sagt nichts. Ihr macht nur Häkchen.“\nHolt Kind 1 und liest die Geschichte einmal vor. Kind 1 erzählt Kind 2, Kind 2 erzählt Kind 3 und so weiter.\nUnterbricht nie. Lässt Kind 5 die Geschichte für alle erzählen.\nLiest danach das Original noch einmal.",
+    "kinder": "Fünf Kinder warten mit Kopfhörern und kommen einzeln.\nDie anderen hören zu und haken in der Spalte des Erzählkindes ab, was vorkommt. Neues schreiben sie unten dazu.\nLachen, wenn die Eule zum Uhu wird oder der Name verloren geht.\nVergleichen beim zweiten Vorlesen mit ihren Häkchen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Merkliste"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die Geschichte vom Ring"
+     },
+     {
+      "typ": "frei",
+      "name": "5 Kopfhörer mit leiser Musik, Malblätter in der Leseecke"
+     }
+    ],
+    "kommentar": "Die Kinder erzeugen die Veränderung selbst und zählen sie. So ist sie kein Vorwurf an ein Kind, sondern ein beobachteter Vorgang.",
+    "kommentarAp": "Freiwillige übernehmen die Erzählrolle. Alle anderen haben eine klare Aufgabe und bleiben beteiligt.",
+    "auftrag": [
+     "18 Minuten",
+     "Hört zu und hakt ab, was vorkommt.",
+     "Jedes Kind allein, die Kette nacheinander",
+     "Merkliste mit zehn Wörtern",
+     "Fertig, wenn Kind 5 erzählt hat.",
+     "Häkchen mit dem Nachbarkind vergleichen",
+     "Merkliste „Was wandert weiter?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hakt nur die ersten sechs Wörter ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zusätzlich auf, was sich verändert hat oder neu dazukam."
+     }
+    ]
+   },
+   {
+    "phase": "Was bleibt? Was geht?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Sammelt: „Was haben alle fünf behalten?“ und zeichnet drei Spalten: fest, verändert, verschwunden.\nFragt: „Warum ist die Drei geblieben, der Name aber nicht?“\nErzählt: „So ähnlich ging es Märchen: Sie wurden lange nur erzählt, bevor die Brüder Grimm und andere sie aufschrieben.“",
+    "kinder": "Nennen Teile und ordnen sie ein, zum Beispiel: Ring und Eule fest, Säcke verändert, Federfein verschwunden.\nVermuten: „Die Drei kann man sich gut merken.“ „Den Namen kennt man nicht.“\nVerbinden mit Ben und Aylin: „Vielleicht wurde Dornröschen auch so weitergesagt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit drei Spalten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Merkliste"
+     }
+    ],
+    "kommentar": "Aus dem Versuch entsteht die Erklärung. Die Drei und die Aufgaben bleiben eher, weil sie ein Muster bilden, an dem man sich festhalten kann.",
+    "kommentarAp": "Die Kinder sprechen über ihr Ergebnis, nicht über Fehler einzelner Erzähler."
+   },
+   {
+    "phase": "Dornröschen: zwei Anfänge im Vergleich",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt Seite zwei der Merkliste aufschlagen: „Beide Texte sind kurze Nacherzählungen. Die Grimms sammelten Märchen und schrieben sie auf. Perrault schrieb Dornröschen schon 1697 auf.“\nLiest „Perrault“ und „Wandteppich“ vor und klärt.\nGeht herum und fragt: „Wo steht das?“\nRuft zwei Paare auf: „Ein Unterschied mit der Zeile.“",
+    "kinder": "Lesen zu zweit abwechselnd.\nUnterstreichen Gleiches und kreisen Unterschiede ein, zum Beispiel: Teller gegen Besteck, 13 Frauen gegen 7 Feen.\nBeschreiben ihren Unterschied mit der Textstelle.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zwei Anfänge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten: Was gehört wohin?"
+     }
+    ],
+    "kommentar": "Zwei kurze Texte nebeneinander machen den Vergleich überschaubar. Das Unterstreichen verlangt, jede Behauptung im Text zu finden.",
+    "kommentarAp": "Zu zweit sinkt die Lesehürde. Bildkarten geben unsicheren Lesern einen zweiten Zugang.",
+    "auftrag": [
+     "15 Minuten",
+     "Findet, was gleich und was anders ist.",
+     "Zu zweit",
+     "Bildkarten, Lehrkraft liest schwere Wörter",
+     "Fertig, wenn ein Unterschied aufgeschrieben ist.",
+     "Vergleich mit dem Nachbarpaar",
+     "Merkliste Seite zwei"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Bildkarten auf den passenden Text und zeigt, wo das Wort steht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Findet auch Dinge, die ähnlich und doch nicht gleich sind, und notiert sie."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Weitersagen ohne Worte",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Macht eine Bewegung vor, zum Beispiel Spinnen am Rad. Das nächste Kind in der Reihe macht sie weiter, dann das übernächste.\nFragt am Ende: „Sah es noch so aus wie am Anfang?“",
+    "kinder": "Geben die Bewegung reihum weiter.\nVergleichen Anfang und Ende und lachen.",
+    "medien": [],
+    "kommentar": "Die Pause wiederholt den Kern mit dem Körper: Beim Weitergeben verändert sich etwas.",
+    "kommentarAp": "Lockerung nach dem Lesen, ohne Sprechen und ohne Wettkampf."
+   },
+   {
+    "phase": "Plakat: Was bleibt, was wandert?",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Gibt jeder Vierergruppe die Streifen und ein Plakat mit drei Feldern: gleich, anders, unsere Erklärung.\nErklärt: „Jeder Streifen kommt in ein Feld. Sucht die Stelle im Text. In die Mitte schreibt ihr, warum es zwei Fassungen geben kann.“\nFragt an den Tischen: „Haben die Erzähler etwas vergessen, etwas Neues dazugetan oder beides?“",
+    "kinder": "Legen die Streifen und prüfen mit dem Text.\nSchreiben eine Erklärung, zum Beispiel: „Die Geschichte wurde oft erzählt. Jeder hat ein bisschen verändert, was er nicht mehr wusste.“\nÜben, die Erklärung in einem Satz zu sagen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Vergleichsstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Plakate DIN A3 mit drei Feldern, Klebestifte"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zwei Anfänge"
+     }
+    ],
+    "kommentar": "Die Streifen erzwingen Entscheidungen über jedes Detail. Die eigene Erklärung wird erst nach dem Beleg verlangt.",
+    "kommentarAp": "Das gemeinsame Legen verteilt die Verantwortung. Jedes Kind legt drei Streifen und sagt warum.",
+    "auftrag": [
+     "14 Minuten",
+     "Ordnet die Streifen und erklärt den Unterschied.",
+     "In der Vierergruppe, jedes Kind drei Streifen",
+     "Texte, Streifen",
+     "Fertig, wenn alle Streifen kleben und ein Satz dasteht.",
+     "Nachbargruppe liest die Erklärung",
+     "Plakat „Was bleibt, was wandert?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet die Streifen mit Bildzeichen ein und liest sie vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Erklärung mit einem Grund, warum Fest oder Spindel in beiden Fassungen vorkommen."
+     }
+    ]
+   },
+   {
+    "phase": "Erzählerinnen: Unsere Änderung",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Präsentation"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Sagt: „Stellt euch eine Erzählerin vor, die am Meer, in den Bergen oder in einer großen Stadt lebt. Was würde sie ändern?“\nGibt fünf Minuten Planung. Regel: Spindel oder Schlaf muss bleiben.\nLässt jede Gruppe ihre Stelle in drei bis vier Sätzen erzählen.\nFragt die Zuhörer: „Was hat sich geändert, was ist geblieben?“",
+    "kinder": "Überlegen eine Änderung, zum Beispiel: Die alte Fee kommt mit dem Boot, der Spruch nennt eine Angel.\nEin Kind erzählt, die anderen ergänzen.\nDie Zuhörer nennen Gleiches und Neues.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sprechstein"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Zwei Anfänge"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder werden selbst zu Weitererzählern und entscheiden, was fest bleibt. Damit wenden sie die Erklärung an.",
+    "kommentarAp": "Erzählen ohne Blatt, in der Gruppe getragen. Wer nicht sprechen mag, unterstützt mit Gesten.",
+    "auftrag": [
+     "14 Minuten",
+     "Erfindet eine Änderung und erzählt sie.",
+     "In der Vierergruppe",
+     "Regel: Spindel oder Schlaf bleibt",
+     "Fertig, wenn ihr sie in drei Sätzen erzählen könnt.",
+     "Zuhörer nennen Gleiches und Neues",
+     "Erzählrunde"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Tauscht einen Gegenstand oder eine Figur."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ändert so, dass sich auch ein späterer Teil der Geschichte verändern muss, und sagt welcher."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Ben und Aylin",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt noch einmal die zwei Sätze vom Anfang: „Wer hat recht?“\nFragt: „Was ist mit dem Märchen passiert, als es von Mund zu Mund ging?“\nGibt jedem einen Zettel: „Schreibe einen Satz: Von einem Märchen gibt es …, weil …“\nLiest drei Zettel vor.",
+    "kinder": "Sagen zum Beispiel: „Beide, weil es zwei Fassungen gibt.“\nSchreiben den Satz allein.\nHören die Sätze der anderen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Zettel"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den zwei Sätzen"
+     }
+    ],
+    "kommentar": "Der eigene Satz sichert das Stundenziel für jedes Kind und zeigt der Lehrkraft, wer die Ursache nennen kann.",
+    "kommentarAp": "Der Schluss kehrt zum Streit vom Anfang zurück. Er endet ohne Sieger."
+   }
+  ],
+  "material": "24 Merklisten, beidseitig mit den zwei Anfängen auf der Rückseite, 6 Plakate A3 mit drei Feldern, 6 Klebestifte, 24 Zettel\n5 Kopfhörer mit leiser Musik und Malblätter für die Wartenden, 1 Sprechstein\nFür die Reserve: 1 Ausgabe von „Kinder- und Hausmärchen“ der Brüder Grimm",
+  "notizen": "Plan B\n– Ohne Kopfhörer: Die Wartenden sitzen mit einer zweiten Aufsicht in einem Nebenraum.\n– Zeit knapp: Plakat ohne Erklärungssatz, Erklärung mündlich.\nErwartete Ergebnisse\n– Kette: Ring, Eule, Drei meist fest, Namen und Zahlen oft verändert.\n– Gleich: Königspaar, Fest, eine nicht eingeladen, Spindel, hundert Jahre.\n– Anders: 13 weise Frauen gegen 7 Feen und eine alte, Teller gegen Besteck, Turm, Wandteppich.\nOrganisation\n– Die Wartenden nur freiwillig, nie ein Kind, das ungern vorne spricht.",
+  "sachanalyse": "Märchen wandern von Mund zu Mund\n– Volksmärchen entstanden im Volk und wurden mündlich weitergegeben, Kunstmärchen haben sich Schriftsteller ausgedacht [[khm 62]]\n– Die Brüder Grimm sammelten Volksmärchen in Deutschland und schrieben sie auf [[khm 23]]\n– Märchen, Sagen und Mythen wurden mündlich überliefert, bevor man sie aufschrieb [[richter05 116]]\nDornröschen in mehreren Fassungen\n– Dornröschen eignet sich, um älteren Grundschulkindern zu zeigen, woher Märchen kommen [[richter05 122–123]]\n– Charles Perrault schrieb das Märchen schon 1697 auf, Giambattista Basile 1634 als „Sonne, Mond und Talia“ [[richter05 122–123]]\n– Ähnlichkeiten und Unterschiede führen zum Wandern der Märchen zwischen Kulturen und zum Weitererzählen [[richter05 122–123]]\nWas das Weitersagen trägt\n– Formelhaftigkeit, Wiederholung und Dreischritt machen Märchen auch ohne Schrift gut behaltbar [[abraham08 22]]\n– Zahlen wie 3 und 7 kommen oft vor [[lhmae]]\n– Erzählen knüpft an die vertraute Mündlichkeit an [[wardetzky09 320–321]]",
+  "lernvoraussetzungen": "Die Kinder kennen das Märchen Dornröschen in irgendeiner Form, können einer kurzen Geschichte folgen und in kurzen Texten Wörter wiederfinden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine kurze Geschichte mit eigenen Worten wiedergeben",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Wörter und Stellen in einem kurzen Text finden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "andere ausreden lassen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Es gibt nur eine richtige Fassung, die andere ist falsch oder aus dem Film."
+    },
+    {
+     "t": "Die Brüder Grimm haben die Märchen selbst erfunden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und gemeinsames Lesen für unsichere Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Notizen und Folgeänderung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Spindel, Fee, Spruch und Wandteppich vor dem Lesen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Wartende Kinder beschäftigen und im Blick behalten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Merklisten mit Seite zwei drucken",
+    "tage": 1
+   },
+   {
+    "t": "Vergleichsstreifen und Bildkarten drucken und schneiden, je Gruppe ein Satz",
+    "tage": 1
+   },
+   {
+    "t": "Ringgeschichte zweimal laut lesen üben",
+    "tage": 1
+   },
+   {
+    "t": "Kopfhörer mit leiser Musik besorgen, ausprobieren, ob man das Erzählen noch hört, und Leseecke vorbereiten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Die Geschichte vom Ring",
+    "art": "text",
+    "text": "Es war einmal eine Müllerin, die hatte eine Tochter namens Lene. Eines Morgens fiel der Ring der Müllerin in den tiefen Brunnen. Lene ging ihn suchen. Am Brunnen saß eine graue Eule und sprach: „Du bekommst den Ring, wenn du drei Aufgaben löst.“ Zuerst sollte Lene sieben Säcke Korn zählen. Dann sollte sie bei Nacht eine Kerze hüten, ohne einzuschlafen. Zuletzt sollte sie den Namen der Eule erraten. Eine Maus verriet ihr den Namen: Federfein. Da gab die Eule ihr den Ring, und sie lebten glücklich bis an ihr Ende.\n\nMerkwörter der Liste: Müllerin, Lene, Ring, Brunnen, graue Eule, drei Aufgaben, sieben Säcke, Kerze, Maus, Federfein."
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten: Was gehört wohin?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "zwölf goldene Teller",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><circle cx='50' cy='50' r='40'/><circle cx='50' cy='50' r='26'/></svg>"
+     },
+     {
+      "v": "ein goldenes Besteck",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><path d='M25 12 V35 Q25 45 33 45 Q41 45 41 35 V12 M33 12 V90'/><path d='M70 90 V12 Q56 25 58 55 H70'/></svg>"
+     },
+     {
+      "v": "eine Spindel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><path d='M50 6 L50 94'/><ellipse cx='50' cy='55' rx='17' ry='26'/><path d='M35 45 L65 55 M34 58 L65 69 M38 33 L63 42'/></svg>"
+     },
+     {
+      "v": "eine Fee oder weise Frau",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><circle cx='42' cy='24' r='12'/><path d='M42 36 L20 88 H64 Z'/><path d='M62 62 L86 22'/><path d='M86 10 V20 M80 22 H92 M82 16 L90 26 M90 16 L82 26'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Vergleichsstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Das Königspaar bekommt spät ein Kind.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es gibt ein großes Fest.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eine wird nicht eingeladen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Spruch nennt eine Spindel.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Tod wird zu hundert Jahren Schlaf.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es sind dreizehn weise Frauen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es fehlt ein goldener Teller.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Im fünfzehnten Jahr soll es geschehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es sind sieben Feen und eine alte.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jede Fee bekommt ein Besteck.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die alte Fee lebte lange im Turm.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eine junge Fee versteckt sich.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie geht es weiter?",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Vorlesen",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Liest aus den „Kinder- und Hausmärchen“ das Ende von Dornröschen mit dem Kuss vor. Sagt: „Perrault erzählt danach noch weiter.“\nFragt: „Was könnte bei ihm noch passieren? Was spricht dafür, was dagegen?“",
+   "kinder": "Hören zu, vermuten ein weiteres Ereignis und begründen es mit dem Märchen.\nSagen: „Vielleicht kommt eine böse Person, weil am Anfang auch eine da war.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "„Kinder- und Hausmärchen“ der Brüder Grimm, Nr. 50"
+    }
+   ],
+   "kommentar": "Die Frage zeigt, dass Fassungen auch länger oder kürzer sein können. Lohnt sich, wenn die Plakate früh fertig sind. Fehlt die Zeit, ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Dornröschen in zwei Fassungen steht für alle überlieferten Stoffe, die mehrfach erzählt wurden, von der Sage über das Volkslied bis zur Spielregel auf dem Hof. Wer die Ursache einmal erlebt hat, wundert sich nicht mehr, wenn zwei Menschen dieselbe Geschichte verschieden kennen.",
+   "gegenwart": "Viele Kinder kennen Dornröschen aus Film, Buch und Erzählung zugleich und haben erlebt, dass sich Versionen widersprechen. Auch Nachrichten auf dem Schulhof verändern sich beim Weitergeben. Die Stunde gibt dafür ein Bild, ohne jemanden zu beschuldigen.",
+   "zukunft": "Der Vergleich mit Belegen bereitet das Arbeiten mit Fassungen, Quellen und Parodien in Klasse 4 und später vor. Auch das Nachfragen, woher eine Geschichte oder eine Nachricht stammt, beginnt hier.",
+   "struktur": "Eine Geschichte hat feste und bewegliche Teile. Fest sitzt, was die Handlung trägt und sich wiederholt, beweglich sind Namen, Dinge und Zahlen am Rand. Wer erzählt, entscheidet unbewusst mit, was bleibt. Zwei niedergeschriebene Fassungen sind Momentaufnahmen davon.",
+   "zugang": "Der Streit zwischen Ben und Aylin ist für Kinder sofort verständlich und verlangt eine Erklärung. Die Erzählkette liefert sie als eigene Erfahrung, und erst danach tragen die zwei Texte die Erklärung auf echte Märchen.",
+   "reduktion": "Ausgewählt sind die Anfänge von Grimm und Perrault. Die ältere Fassung von Basile und das Schlussstück von Perrault bleiben weg. Die Vereinfachung, dass Unterschiede vom Weitersagen kommen, gilt nur teilweise: Die Schreibenden haben auch selbst gestaltet, das wird als zweite Ursache angedeutet, nicht entfaltet.",
+   "methodik": "Erst der Widerspruch, dann das selbst erzeugte Verändern, dann der Textvergleich. Umgekehrt wäre die Erklärung nur eine Behauptung der Lehrkraft. Die Merkliste hält die Klasse während der Kette tätig, das Plakat verlangt Belege, die Erzählrunde wendet die Einsicht an.",
+   "diff": "Alle hören, vergleichen und erklären. Basis hakt sechs Wörter ab, legt Bildkarten auf die Texte und tauscht beim Erfinden ein Ding. Erweitert notiert Veränderungen, ordnet ähnliche Stellen ein und plant Folgen für spätere Teile. Entschieden wird beim Lesen: Wer nach zwei Minuten noch keine Stelle gefunden hat, bekommt die Bildkarten.",
+   "schwierig": "Die Kette wird zum Gelächter über das Kind vorn: Vorher die Regel setzen, dass jede Veränderung zum Versuch gehört. Kinder nennen eine Fassung falsch: die Texte zeigen und fragen, was beide gemeinsam haben. Die Erklärung bleibt bei „vergessen“: nachfragen, was Erzähler absichtlich dazutun könnten."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Weitererzählen der Ringgeschichte mit der Merkliste sorgfältig Verlorenes und Verändertes festhalten.",
+   "Die Schülerinnen und Schüler können an zwei Anfängen von Dornröschen mit Textstellen belegt Gemeinsamkeiten und Unterschiede nennen.",
+   "Die Schülerinnen und Schüler können am Plakat „Was bleibt, was wandert?“ nachvollziehbar erklären, warum es von einem Märchen verschiedene Fassungen gibt.",
+   "Die Schülerinnen und Schüler können in der Gruppe für eine Stelle des Märchens passend zum Verlauf eine Änderung erfinden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Was wandert weiter?",
+   "s": {
+    "titel": "Was wandert weiter?",
+    "klasse": "3",
+    "lin": "3",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "anw": "Höre jedem Kind genau zu. Mache ein Häkchen, wenn das Wort vorkommt. Kommt etwas Neues dazu, schreibe es unten auf.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Kommt vor?",
+       "Kind 1",
+       "Kind 2",
+       "Kind 3",
+       "Kind 4",
+       "Kind 5"
+      ],
+      [
+       "die Müllerin",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "die Tochter Lene",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "der Ring",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "der Brunnen",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "die graue Eule",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "drei Aufgaben",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "sieben Säcke Korn",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "die Kerze",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "die Maus",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "der Name Federfein",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 11,
+     "sp": 6,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Neu dazugekommen oder verändert:",
+     "loesung": "",
+     "niveau": 0,
+     "z": 4,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "text": "Dornröschen, zweimal erzählt",
+     "stufe": "1",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "titel": "So erzählen die Brüder Grimm den Anfang",
+     "text": "Ein König und eine Königin bekamen nach langem Warten eine Tochter. Der König lud zu einem großen Fest ein. Im Reich lebten dreizehn weise Frauen. Weil er nur zwölf goldene Teller hatte, lud er eine nicht ein. Die Frauen schenkten dem Kind gute Gaben. Da trat die dreizehnte herein und rief: „Im fünfzehnten Jahr soll sich die Königstochter an einer Spindel stechen und tot umfallen.“ Die zwölfte konnte den Spruch nur mildern: nicht tot, sondern hundert Jahre Schlaf.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "So erzählt Charles Perrault 1697 den Anfang",
+     "text": "Ein König und eine Königin bekamen nach langem Warten eine Tochter. Zum Fest luden sie sieben Feen als Patinnen ein. Jede bekam ein goldenes Besteck. Eine alte Fee hatte niemand eingeladen, weil sie seit über fünfzig Jahren ihren Turm nicht verlassen hatte. Sie kam trotzdem und sagte: „Die Prinzessin wird sich mit einer Spindel in die Hand stechen und sterben.“ Eine junge Fee hatte sich hinter einem Wandteppich versteckt. Sie milderte den Spruch: nicht Tod, sondern hundert Jahre Schlaf.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Unterstreicht zu zweit in beiden Texten, was gleich ist. Kreist ein, was anders ist.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibt einen Unterschied auf. Nennt, was in beiden Texten passiert.",
+     "loesung": "Zum Beispiel: Bei den Grimms sind es dreizehn weise Frauen, bei Perrault Feen. In beiden kommt ein Spruch mit einer Spindel vor.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

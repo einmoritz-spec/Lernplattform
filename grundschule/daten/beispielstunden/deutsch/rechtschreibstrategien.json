@@ -108,19 +108,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Diktiert das Wort „Hund“ und lässt es jedes Kind auf ein Stück Papier schreiben. Schreibt danach alle Vorschläge an die Tafel: „Hund“ und „Hunt“.\nFragt: „Was sagt ihr dazu?“\nZeigt die Ampel Hören, Sehen, Denken und fragt: „Hört ihr am Ende ein d oder ein t?“ Markiert die Stolperstelle rot.",
-    "kinder": "Schreiben das Wort und vergleichen mit dem Partnerkind.\nSagen: „Ich höre ein t“, „Aber im Buch steht d“.\nZeigen die Stelle am Ende, die schwierig ist.",
+    "lehrer": "Diktiert das Wort „Hund“ und lässt es jedes Kind auf einen Zettel schreiben.\nSchreibt selbst zwei Vorschläge an die Tafel: „Hund“ und „Hunt“.\nFragt: „Was sagt ihr dazu?“\nZeigt die Ampel Hören, Sehen, Denken und fragt: „Sprecht Hund. Hört ihr am Ende ein d oder ein t?“\nMarkiert die Stelle am Ende rot und fragt: „Wie könnt ihr beweisen, was man schreibt?“",
+    "kinder": "Schreiben das Wort und vergleichen mit dem Partnerkind.\nSagen: „Ich höre ein t.“ „Man schreibt aber d.“\nZeigen die Stelle am Ende, die schwierig ist.\nVermuten, wie man es beweisen könnte.",
     "medien": [
      {
       "typ": "frei",
       "name": "kleine Zettel und Stifte"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit den Vorschlägen und der Ampel"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Das Wort, das die Kinder selbst schreiben, macht den Konflikt sichtbar: Hören allein reicht am Ende nicht. Das ist der Anlass für die neue Strategie.",
+    "kommentar": "Auch wer „Hund“ schon richtig schreibt, hört am Ende ein t. Die Frage nach dem Beweis macht aus dem gewussten Wort ein Problem, das alle angeht.",
     "kommentarAp": "Im Gespräch zählt zunächst jede begründete Antwort. Niemand wird bloßgestellt, die Zettel bleiben ohne Namen."
    },
    {
@@ -143,13 +144,9 @@
     "kinder": "Bilden die Mehrzahl und klatschen die Silben.\nRufen: „Bei Hunde höre ich das d“, „Bei Berge höre ich das g“.\nSprechen den Merksatz nach und erproben ihn an eigenen Wörtern.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafelbild: Hund, Hunde, Merksatz"
-     },
-     {
-      "typ": "thema",
-      "ref": "deutsch/rechtschreibstrategien?abschnitt=spiele",
-      "name": "Verlängerungs-Memory aus dem Thema"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Das Sprechen in Silben macht den Laut am Silbenanfang hörbar. Die Kinder entdecken das Muster an gut gewählten Wörtern, bevor sie es üben.",
@@ -171,8 +168,8 @@
      2,
      3
     ],
-    "lehrer": "Teilt Blatt 1 oder Blatt 2 aus und erklärt den Weg am ersten Wort: Verlängern, Laut hören, Buchstaben einsetzen.\nSetzt sich zu Kindern, die noch unsicher sind, und spricht mit ihnen die Mehrzahl.\nFragt: „Was hörst du beim langen Wort?“",
-    "kinder": "Schreiben zu jedem Wort die Mehrzahl und setzen den Buchstaben ein.\nVergleichen mit dem Partnerkind und begründen: „Ich schreibe g, denn Berge.“",
+    "lehrer": "Teilt Blatt 1 oder Blatt 2 aus und erklärt den Weg am ersten Wort: verlängern, Laut hören, Buchstaben einsetzen.\nSetzt sich zu Kindern, die unsicher sind, und spricht mit ihnen die Mehrzahl.\nFragt: „Was hörst du beim langen Wort?“",
+    "kinder": "Arbeiten erst allein an ihrem Blatt.\nVergleichen dann mit dem Nachbarkind und begründen: „Ich schreibe g, denn Berge.“",
     "medien": [
      {
       "typ": "blatt",
@@ -198,6 +195,16 @@
      "Fertig, wenn bei jedem Wort der richtige Buchstabe eingesetzt ist.",
      "Sprecht das verlängerte Wort gemeinsam und vergleicht.",
      "Blatt „Wort-Detektive“ oder „Profi-Detektive“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Blatt „Wort-Detektive“: sechs Nomen verlängern und einsetzen, danach ein eigenes Wort und ein Beweissatz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Blatt „Profi-Detektive“: Zusammensetzungen erst zerlegen, Verbformen über die Grundform, danach die Wörter suchen, die sich nicht verlängern lassen."
+     }
     ]
    },
    {
@@ -219,7 +226,8 @@
     "kinder": "Erklären: „Ich verlängere: viele Wälder, ich höre ein d.“\nSchätzen sich ein.\nVermuten, dass man manche Wörter auswendig lernen muss.",
     "medien": [
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k1",
       "name": "Tafelbild vom Anfang"
      }
     ],
@@ -227,8 +235,8 @@
     "kommentarAp": "Im Kreis hören die Kinder ihre Begründungen gegenseitig. Die Daumenprobe gibt allen eine Stimme."
    }
   ],
-  "material": "Für jedes Kind: kleiner Zettel, Blatt „Wort-Detektive“ (Basis) oder „Profi-Detektive“ (Erweitert)\nFür die Tafel: Ampel mit Hören, Sehen, Denken, Merksatz, rote Kreide oder Stift\nAus dem Thema der App: Verlängerungs-Memory (Spiele und Methoden)\nWerkzeug der App: Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Strategie steht im Mittelpunkt: Verlängern, um den Laut am Wortende zu prüfen. Ableiten, Doppelkonsonanten und Merkwörter folgen in eigenen Stunden.\n– Zuerst entdecken, dann üben: Das Muster wird an gut gewählten Wörtern gefunden.\n\nDifferenzierung\n– Basis: Blatt 1 mit Nomen, Mehrzahl mit „viele …“, Partnerkind, Klatschen.\n– Erweitert: Blatt 2 mit zusammengesetzten Wörtern zum Zerlegen und Verlängern und Verbformen mit der Grundform.\n– Sprache: Mehrzahlbildung mit Bildern und Gesten stützen. Kinder mit wenig Deutsch sprechen die Wörterpaare zuerst mehrmals nach.\n\nWenn die Zeit knapp wird\n– In der Übung genügen die ersten vier Wörter. Die Merkwörter werden nur kurz genannt.",
+  "material": "Je Kind: 1 kleiner Zettel, Blatt „Wort-Detektive“ oder „Profi-Detektive“\nTafel, rote Kreide\nTimer",
+  "notizen": "Plan B\n– Zeit knapp: nur die ersten vier Wörter auf Blatt 1, die Merkwörter nur nennen.\n– Alle Zettel zeigen „Hund“: trotzdem „Hunt“ anschreiben und fragen, warum jemand so schreiben könnte.\nErwartete Ergebnisse\n– Hunde, Berge, Zelte, Körbe, Wälder, Züge.\n– Handtuch (Hände), Bergweg (Berge), Waldweg (Wälder), fragt (fragen), zeigt (zeigen), schiebst (schieben).\nOrganisation\n– Die Zettel bleiben ohne Namen. Gesprochen wird natürlich, nicht mit übertriebenem d.",
   "sachanalyse": "Die schwierige Stelle finden\n– Besser als von schwierigen Wörtern spricht man von schwierigen Stellen im Wort [[naumann08 137]]\n– Zu den Grundstrategien gehören Mitsprechen, Gliedern in Silben und Wortbausteine, Verlängern und Ableiten [[lpdlsa26 17]]\n– Wer Hunt schreibt, dem hilft in der Regel das Verlängern [[betzdroll20 161–162]]\nVerlängern und zerlegen\n– Steht die schwierige Stelle mitten im Wort, wird erst zerlegt, dann der Baustein verlängert: Burgen zeigt Burgtor [[betzdroll20 78–79]]\n– Bei Verbformen wie liebst oder liebte führt die Grundform zur Lösung [[betzdroll20 78–79]]\n– Manche Wörter lassen sich nicht verlängern, etwa ab, ob, und: Sie sind Merkwörter [[betzdroll20 78]]\nUnterrichten\n– Zuerst entdecken die Kinder das Muster an gut gewählten Wörtern, dann üben sie es [[betzdroll20 17–18]]\n– In Rechtschreibgesprächen untersuchen Kinder Wörter, nennen Stolperstellen und erklären sie gemeinsam [[brose19 2]]\n– Fehler zeigen, welche Strategie ein Kind schon anwendet [[neub21 39]]",
   "lernvoraussetzungen": "Die Kinder können lauttreue Wörter schreiben, Wörter in Silben klatschen und kennen die Begriffe Einzahl und Mehrzahl. Dass man am Wortende anders hört als schreibt, ist für viele neu.",
   "lv": {
@@ -299,7 +307,136 @@
    "Die Schülerinnen und Schüler können beim gemeinsamen Rechtschreibgespräch mit eigenen Worten die schwierige Stelle im Wort „Hund“ benennen.",
    "Die Schülerinnen und Schüler können bei Nomen durch Bilden der Mehrzahl richtig den Buchstaben am Wortende bestimmen.",
    "Die Schülerinnen und Schüler können an einem Beispiel in einem Satz begründen, warum man am Ende d, g oder b schreibt."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Verlänger-Memory",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Gibt jedem Paar 12 Karten: „Deckt zwei Karten auf. Passen das kurze und das lange Wort zusammen? Dann sagt: Ich schreibe …, denn …“\nFragt danach: „Bei welchem Wort hört man den Buchstaben erst im langen Wort?“",
+   "kinder": "Decken abwechselnd zwei Karten auf.\nBehalten ein Paar nur mit dem Beweissatz, zum Beispiel: „Ich schreibe b, denn Körbe.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Memory-Karten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Blatt früh fertig ist. Der Beweissatz wird sechsmal gesprochen und festigt die Verbindung zwischen kurzem und langem Wort."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Hören – Sehen – Denken\n\nHund        Hunt\n\nHun_        die Hun-de\nBer_        die Ber-ge\nKor_        die Kör-be\n\nHörst du es am Ende nicht genau,\nverlängere das Wort.\n\nMerkwörter: ab, ob"
+   },
+   {
+    "id": "k2",
+    "name": "Memory-Karten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Hun_",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hunde",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ber_",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Berge",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kor_",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Körbe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wal_",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wälder",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zel_",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zelte",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zu_",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Züge",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Blatt 1 und Blatt 2 in der nötigen Zahl kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Memory-Karten drucken und je Paar einen Satz schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Überlegen, welches Kind mit welchem Blatt beginnt",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "„Hund“ steht für alle Wörter, bei denen man am Ende d, g oder b schreibt und t, k oder p hört. Wer an wenigen Nomen erfahren hat, dass ein verwandtes längeres Wort den Laut hörbar macht, besitzt einen Weg für sehr viele Wörter und muss sie nicht einzeln auswendig lernen.",
+   "gegenwart": "Zweitklässler schreiben Wunschzettel, Einladungen und Sätze über Tiere. Wörter wie Hund, Berg und Korb kommen darin vor, und am Ende wird nach Gehör geschrieben. Die Kinder erleben, dass Erwachsene dort etwas anderes schreiben, als sie hören.",
+   "zukunft": "Das Verlängern wird später auf Verbformen, Adjektive und Wortzusammensetzungen ausgeweitet. Es ist der erste Fall, in dem Kinder eine Schreibung durch Nachdenken über die Verwandtschaft von Wörtern begründen, und bereitet damit das Ableiten von ä und äu vor.",
+   "struktur": "Am Wortende klingen d und t gleich. Rückt der Laut an den Anfang einer neuen Silbe, wie in Hun-de, wird er unterscheidbar. Die Schreibung der kurzen Form richtet sich nach der langen. Wo es keine lange Form gibt, hilft der Weg nicht.",
+   "zugang": "Zwei Schreibweisen desselben Wortes stehen an der Tafel, und das Ohr entscheidet nicht. Dieser Widerspruch ist für alle sichtbar. Mehrzahl bilden und Silben klatschen können die Kinder bereits, so führt Bekanntes zur Lösung.",
+   "reduktion": "Geübt wird mit Nomen und ihrer Mehrzahl, weil die Probe dort mündlich leicht gelingt. Das Wort „Auslautverhärtung“ fällt nicht. Verbformen und Zusammensetzungen stehen nur im erweiterten Blatt. „Verlängern“ heißt hier vereinfacht „viele davon“, was für Nomen gilt und später erweitert wird.",
+   "methodik": "Am Anfang steht das eigene Schreiben, dann das Gespräch, erst danach der Merksatz. So suchen die Kinder die Regel an drei passenden Wörtern selbst, bevor sie sie anwenden. Die Ampel gibt dem Gespräch eine Ordnung. Geübt wird zuerst allein, damit jedes Kind selbst verlängert, und dann zu zweit, damit der Beweis ausgesprochen wird.",
+   "diff": "Alle verlängern und begründen. Basis arbeitet mit sechs einsilbigen Nomen auf Blatt 1 und darf die Mehrzahl mit „viele …“ sprechen. Erweitert zerlegt Zusammensetzungen und sucht Grundformen auf Blatt 2. Wer im Einstieg die Mehrzahl sofort als Beweis nennt, beginnt mit Blatt 2. Ein Wechsel ist während der Übung möglich.",
+   "schwierig": "Ein Kind spricht das Ende übertrieben als d und meint, es höre den Buchstaben: Die Lehrkraft spricht das Wort natürlich nach und verlangt das lange Wort. Kinder schreiben nach der Entdeckung überall d: Zelt wird mit „viele Zelte“ geprüft. Die Mehrzahl ist falsch gebildet: im Satz „Ich sehe zwei …“ erproben lassen."
+  }
  },
  "blaetter": [
   {
@@ -308,7 +445,8 @@
    "s": {
     "titel": "Wort-Detektive",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -339,6 +477,14 @@
      "z": 2,
      "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "anw": "Erkläre ein Wort vom Blatt: Ich schreibe …, denn …",
+     "loesung": "Zum Beispiel: Ich schreibe g bei Berg, denn ich höre das g in Berge.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -348,7 +494,8 @@
    "s": {
     "titel": "Profi-Detektive",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -377,6 +524,14 @@
       2
      ],
      "hinweis": true
+    },
+    {
+     "anw": "Welche zwei Wörter kannst du nicht verlängern? Schreibe sie auf: Rad, ab, Zug, ob",
+     "loesung": "ab, ob. Sie sind Merkwörter.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

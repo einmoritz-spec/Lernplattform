@@ -175,8 +175,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Verteilt je Paar zwei Pappräder, eines mit gleichmäßigen Spitzen (A), eines mit schrägen Zähnen (B), und einen Pappstreifen als Klinke mit Musterklammer.\nAuftrag: „Legt die Klinke auf das Rad und dreht in beide Richtungen. Welches Rad kann nur in eine Richtung laufen?“\nFragt nach: „Fahre mit dem Finger über den Zahn. Wo ist er steil, wo ist er flach?“\nFührt die Wörter Sperrrad und Sperrklinke ein.",
-    "kinder": "Probieren beide Räder in beide Richtungen aus und tauschen sich aus.\nErklären: „Bei Rad B rutscht die Klinke über die flache Seite. An der steilen Seite bleibt sie hängen.“\nSchreiben den Buchstaben auf das Forscherblatt und zeichnen die Richtungen ein.",
+    "lehrer": "Verteilt je Paar zwei Pappräder, eines mit gleichmäßigen Spitzen (A), eines mit schrägen Zähnen (B), und einen Pappstreifen als Klinke. Rad und Klinke stecken mit je einer Musterklammer auf einer Pappunterlage.\nAuftrag: „Haltet die Unterlage aufrecht, damit die Klinke von selbst auf das Rad fällt. Dreht in beide Richtungen. Welches Rad kann nur in eine Richtung laufen?“\nFragt nach: „Fahre mit dem Finger über den Zahn. Wo ist er steil, wo ist er flach?“\nFührt die Wörter Sperrrad und Sperrklinke ein.\nSichert am großen Modell: Ein Paar zeigt an Rad B „frei“ und „Halt“, alle vergleichen mit ihren Pfeilen.",
+    "kinder": "Probieren beide Räder in beide Richtungen aus: Ein Kind hält die Unterlage, eines dreht, dann tauschen sie.\nErklären: „Bei Rad B rutscht die Klinke über die flache Seite. An der steilen Seite bleibt sie hängen.“\nSchreiben den Buchstaben auf das Forscherblatt und zeichnen die Richtungen ein.\nEin Paar zeigt beide Richtungen vorn, die anderen verbessern ihre Pfeile.",
     "medien": [
      {
       "typ": "blatt",
@@ -184,10 +184,24 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar: Pappräder A und B, Klinke aus Pappe, Musterklammern, Pappunterlage"
+      "name": "je Paar Pappräder A und B, Klinke aus Pappe, 3 Musterklammern, Pappunterlage"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten zur Seilwinde"
      }
     ],
-    "kommentar": "Die Kinder entdecken den Kern, bevor sie bauen: Die schräge Zahnform entscheidet über die Richtung. Ohne diesen Schritt würde die Klinke nur nach Vorlage angeschraubt."
+    "kommentar": "Die Kinder entdecken den Kern, bevor sie bauen: Die schräge Zahnform entscheidet über die Richtung. Ohne diesen Schritt würde die Klinke nur nach Vorlage angeschraubt.",
+    "auftrag": [
+     "8 Minuten",
+     "Findet heraus, welches Rad mit der Klinke nur in eine Richtung läuft.",
+     "Zu zweit",
+     "Die Wörter steil und flach",
+     "Fertig, wenn Aufgabe 1 bis 3 auf dem Forscherblatt bearbeitet sind.",
+     "Ein Paar zeigt und erklärt an Rad B, die anderen vergleichen.",
+     "Forscherblatt „Warum bleibt die Last oben?“"
+    ]
    },
    {
     "phase": "Planungsphase",
@@ -204,7 +218,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt den Montageplan mit dem Bild der Seilwinde und fragt: „Welche Baugruppen braucht ihr? Was muss fest sein, was muss sich drehen?“\nZeigt am Gestell die Zweilochverschraubung und das Kontern an der Klinke.\nLässt jedes Paar die Aufgaben auf dem Montageplan verteilen und eine Zeitmarke setzen.",
+    "lehrer": "Zeigt den Montageplan mit dem Bild der Seilwinde und fragt: „Welche Baugruppen braucht ihr? Was muss fest sein, was muss sich drehen?“\nZeigt am Gestell die Zweilochverschraubung und das Kontern an der Klinke.\nZeigt an der fertigen Winde: „Die Schnur muss so herum auf die Trommel, dass das Rad beim Heben klackt und frei läuft.“\nLässt jedes Paar die Aufgaben auf dem Montageplan verteilen und eine Zeitmarke setzen.",
     "kinder": "Ordnen die Teile: fest sind Gestell, Trommel und Sperrrad auf der Achse; drehbar sind Achse und Klinke.\nVerteilen die Aufgaben, zum Beispiel Gestell und Kurbel, Trommel und Sperrrad.\nTragen ihre Namen ein.",
     "medien": [
      {
@@ -233,8 +247,8 @@
      1,
      2
     ],
-    "lehrer": "Gibt je Paar die Materialkiste und erinnert an die Zeitmarken.\nBerät mit Fragen: „Dreht sich die Achse? Sitzt das Sperrrad fest darauf? Fällt die Klinke von selbst in den Zahn?“\nHilft Paaren mit Unterstützungsbedarf mit vorgebauter Trommel samt Kurbel.\nGibt schnellen Paaren eine Rolle mit Rille für einen kleinen Ausleger.",
-    "kinder": "Montieren zuerst Gestell, dann Trommel mit Kurbel und Sperrrad, zuletzt Klinke und Seil.\nKleben die Schablonen auf Wellpappe und schneiden Sperrrad und Klinke aus.\nTesten nach jedem Schritt, ob sich die bewegten Teile drehen.\nSchnelle Paare bauen den Ausleger mit fester Rolle.",
+    "lehrer": "Gibt je Paar die Materialkiste und erinnert an die Zeitmarken.\nBerät mit Fragen: „Dreht sich die Achse? Dreht sich die Trommel mit oder rutscht die Achse durch? Sitzt das Sperrrad fest darauf? Fällt die Klinke von selbst in den Zahn?“\nHilft Paaren mit Unterstützungsbedarf mit vorgebauter Trommel samt Kurbel.\nGibt schnellen Paaren eine Rolle mit Rille für einen kleinen Ausleger.",
+    "kinder": "Montieren zuerst Gestell, dann Trommel mit Kurbel und Sperrrad, zuletzt Klinke und Seil.\nKleben die Schablonen auf Wellpappe und schneiden Sperrrad und Klinke aus.\nTesten nach jedem Schritt, ob sich die bewegten Teile drehen.\nDrehen vor dem Anknoten der Schnur am Rad und prüfen, in welche Richtung es klackt.\nSchnelle Paare bauen den Ausleger mit fester Rolle.",
     "medien": [
      {
       "typ": "blatt",
@@ -242,11 +256,16 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar: Teile aus dem Modellbaukasten (Grundplatte, Streben, Schrauben, Muttern), Rundholz als Achse, Papprolle als Trommel, Kurbel, Wellpappe, Schnur, Haken"
+      "name": "je Paar Teile aus dem Modellbaukasten, Rundholz als Achse, Papprolle, Kurbel, Wellpappe, Schnur, Haken"
      },
      {
       "typ": "frei",
       "name": "Schraubendreher und Schraubenschlüssel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten zur Seilwinde"
      },
      {
       "typ": "werkz",
@@ -256,13 +275,23 @@
     ],
     "kommentar": "Die lange Arbeitszeit gehört der Montage. Die Reihenfolge des Plans beugt dem häufigsten Problem vor, dass die Klinke montiert wird, bevor das Sperrrad richtig sitzt.",
     "auftrag": [
-     "30 Minuten",
+     "32 Minuten",
      "Baut eine Seilwinde, deren Last beim Loslassen oben bleibt.",
      "Zu zweit mit verteilten Aufgaben",
-     "Montageplan, Vorführmodell, vorgebaute Trommel bei Bedarf",
+     "Montageplan, fertige Winde zum Anschauen, vorgebaute Trommel bei Bedarf",
      "Fertig, wenn die Klinke klackt und der Beutel oben bleibt.",
      "Kurbelt den Beutel hoch und lasst vorsichtig los.",
      "Seilwinde mit Sperrvorrichtung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bauen mit vorgebauter Trommel samt Kurbel und ausgeschnittenem Sperrrad: Gestell verschrauben, Trommel einsetzen, Klinke kontern, Schnur anknoten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schneiden alle Schablonen selbst aus und bauen die ganze Winde. Wer früher fertig ist, führt die Schnur über eine Rolle an einem kleinen Ausleger."
+     }
     ]
    },
    {
@@ -280,8 +309,8 @@
      3,
      4
     ],
-    "lehrer": "Stellt die drei Prüfpunkte vor: stabil, hebt die Last, hält die Last.\nGibt schnellen Paaren ein Holzstück zum Verlängern der Kurbel.\nFragt bei Problemen: „Klackt es beim Heben? Wenn nicht: Von welcher Seite greift deine Klinke?“\nErinnert: Hand weg vom Zahnrad, nur den vorgesehenen Beutel anhängen.",
-    "kinder": "Kurbeln den Beutel hoch, lassen los und kreuzen im Prüfprotokoll an.\nSuchen bei Fehlern die Ursache, bessern nach und testen erneut.\nSchreiben auf, warum ihre Last hängen bleibt.\nSchnelle Paare verlängern die Kurbel und vergleichen, wie viel Kraft sie brauchen.",
+    "lehrer": "Stellt die drei Prüfpunkte vor: stabil, hebt die Last, hält die Last.\nGibt schnellen Paaren ein Holzstück zum Verlängern der Kurbel.\nFragt bei Problemen: „Klackt es beim Heben? Wenn nicht: Von welcher Seite greift deine Klinke?“\nZeigt das Ablassen: „Kurbel festhalten, Klinke anheben, langsam zurückdrehen.“\nErinnert: Finger weg vom Zahnrad, nur den vorgesehenen Beutel anhängen.",
+    "kinder": "Kurbeln den Beutel hoch, lassen los und kreuzen im Prüfprotokoll an.\nLassen ab: Ein Kind hält die Kurbel, das andere hebt die Klinke.\nSuchen bei Fehlern die Ursache, bessern nach und testen erneut.\nSchreiben auf, warum ihre Last hängen bleibt.\nSchnelle Paare verlängern die Kurbel und vergleichen, wie viel Kraft sie brauchen.",
     "medien": [
      {
       "typ": "blatt",
@@ -347,7 +376,7 @@
      3,
      5
     ],
-    "lehrer": "Kommt auf den Beutel vom Anfang zurück: „Was fehlte meiner Winde?“\nZeigt ein Bild von einem Turmdrehkran und fragt: „Welche Regel gilt unter einem Kran, und warum?“\nDaumenprobe: „Ich kann erklären, wie die Sperrklinke eine Last hält.“",
+    "lehrer": "Kommt auf den Beutel vom Anfang zurück: „Was fehlte meiner Winde?“\nZeigt ein Bild von einem Turmdrehkran und fragt: „Welche Regel gilt unter einem Kran, und warum?“\nZeigt das Tafelbild und lässt den Merksatz lesen und am Pappmodell zeigen.\nDaumenprobe: „Ich kann erklären, wie die Sperrklinke eine Last hält.“",
     "kinder": "Erklären mit den Wörtern Sperrrad, Zahn und Klinke, was fehlte.\nNennen Regeln: nie unter eine Last, die Baustelle ist kein Spielplatz.\nSchätzen sich ein und füllen die Aussagen zur Baustelle fertig aus.",
     "medien": [
      {
@@ -357,14 +386,19 @@
      {
       "typ": "frei",
       "name": "Bild eines Turmdrehkrans"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild zur Sperre"
      }
     ],
-    "kommentar": "Die Stunde schließt den Bogen vom Modell zur Wirklichkeit. Die Sicherheitsregel wird mit der eigenen Erfahrung vom fallenden Beutel begründet."
+    "kommentar": "Die Frage nach der Vorführwinde vom Anfang zeigt, ob die Kinder die Ursache benennen können. Die Regel unter dem Kran wird mit dem gesehenen Absturz des Beutels begründet."
    }
   ],
-  "material": "Für jedes Paar: Grundplatte, Streben, Schrauben und Muttern aus dem Modellbaukasten, Rundholz als Achse, Papprolle als Trommel, Kurbel, feste Wellpappe für Sperrrad und Klinke, Schnur mit Haken, Stoffbeutel mit zehn Holzwürfeln, Schraubzwinge, Montageplan, Forscher- und Prüfblatt\nWerkzeug: Schraubendreher, Schraubenschlüssel, Schere, Klebstoff\nFür die Erkundung: Pappräder A und B (nach dem Bild auf dem Forscherblatt), Klinken, Musterklammern\nFür schnelle Paare: Rolle mit Rille und zwei Streben für den Ausleger, Holzstück zum Verlängern der Kurbel\nFür die Lehrkraft: Vorführwinde ohne Sperre, eine fertige Winde mit Sperre, Kissen, Bild eines Turmdrehkrans\nVorher ausprobieren: Die Pappklinke greift sicher und hält den gefüllten Beutel.",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Sperrvorrichtung: Die schrägen Zähne lassen die Klinke in einer Richtung rutschen und halten in der anderen.\n– Flaschenzug und Gegengewicht bekommen eigene Stunden. Die feste Rolle ist nur eine Zusatzaufgabe.\n\nDifferenzierung\n– Basis: vorgebaute Trommel mit Kurbel, ausgeschnittenes Sperrrad, Vorführmodell zum Anschauen, Ankreuzen statt Schreiben.\n– Erweitert: Ausleger mit fester Rolle, Skizze beider Drehrichtungen, Begründung der eigenen Lösung.\n– Sprache: Wortkarten Kurbel, Trommel, Sperrrad, Klinke an der Vorführwinde.\n– Sozial: Aufgaben auf dem Montageplan mit Namen verteilen und nach der Hälfte tauschen.\n\nSicherheit\n– Nur kleine Lasten anhängen und die Winde mit der Schraubzwinge am Tisch befestigen.\n– Niemand hält Hand oder Fuß unter die Last, Finger bleiben weg vom Zahnrad.\n– Die Schnur wird nicht um Finger oder Hals gewickelt.\n\nWenn die Zeit knapp wird\n– Sperrräder und Klinken vorher zuschneiden lassen oder bereitlegen.\n– Die Präsentation mit der Prüfphase zusammenlegen: Ein Nachbarpaar schaut beim dritten Test zu.",
-  "sachanalyse": "Sperrvorrichtung\n– Lässt man die Kurbel los, würde die Last wieder herunterfallen; eine Sperrvorrichtung sichert die Last [[lpwe10 23]]\n– Ein Sperrrad mit schrägen Zähnen sitzt auf der Trommelachse, eine Sperrklinke greift in die Zähne [[wdsperr]]\n– In Hubrichtung rutscht die Klinke über die Zähne, in Gegenrichtung greift sie ein und verhindert das Weiterdrehen [[wdsperr]]\n\nSeilwinde und Fördermittel\n– Dreht man die Kurbel, wickelt sich das Seil auf die Trommel und hebt die Last [[leiwinde]]\n– Kurbel und Trommel bilden ein Wellrad: Je länger die Kurbel, desto weniger Kraft braucht man [[leiwell]]\n– Fördermittel heben, senken und schwenken Lasten oder transportieren Personen und Güter in einem begrenzten Bereich [[lpwe10 22]]\n– Modelle von Fördermitteln sind zum Beispiel Seilwinde, Bauaufzug, Kran und Seilbahn [[lpwe10 23]]\n– Eine feste Rolle ändert die Richtung der Kraft, die Kraft bleibt aber gleich groß [[lpwe10 22]]\n\nSicherheit und Geschichte\n– Unter schwebenden Lasten darf sich niemand aufhalten [[bglast]]\n– Eine Baustelle ist kein Spielplatz [[ukbau]]\n– Auf Baustellen trägt man Helm und Sicherheitsschuhe [[dguvabr]]\n– Flaschenzüge gab es schon in der Antike [[tsele]]",
+  "material": "Je Paar (12): Grundplatte, Streben, Schrauben, Muttern aus dem Modellbaukasten; Rundholz als Achse; Papprolle als Trommel; Kurbel; Wellpappe; 60 cm Schnur mit Haken; Stoffbeutel mit 10 Holzwürfeln (2 cm); Schraubzwinge\nJe Paar: Schraubendreher, Schraubenschlüssel, Schere, Klebstoff, Klebeband\nJe Paar für die Erkundung: Pappräder A und B, Klinke, 3 Musterklammern, Pappunterlage\nZusatz: 6 Rillenrollen mit je 2 Streben, 6 Holzstücke zum Verlängern der Kurbel\nLehrkraft: Vorführwinde ohne Sperre, Winde mit Sperre, Kissen, Bild eines Turmdrehkrans",
+  "notizen": "Erwartete Ergebnisse\n– Rad B läuft frei im Uhrzeigersinn und sperrt dagegen, Rad A läuft in beide Richtungen.\n– Die fertige Winde klackt beim Heben und hält den Beutel beim Loslassen.\n\nSicherheit\n– Nur den Beutel mit zehn Würfeln anhängen, Winde mit der Zwinge befestigen.\n– Niemand hält Hand oder Fuß unter die Last, Finger bleiben weg vom Zahnrad.\n– Beim Ablassen hält ein Kind die Kurbel, sonst schlägt sie zurück.\n– Die Schnur nicht um Finger oder Hals wickeln.\n\nOrganisation\n– Aufgaben mit Namen auf dem Montageplan verteilen, nach der Hälfte tauschen.\n– Winden für die nächste Stunde mit Namensschild abstellen.\n\nPlan B\n– Passt die Achse nicht, trägt ein Schuhkarton mit zwei Löchern die Winde.\n– Wird die Zeit knapp, schauen beim dritten Test die Nachbarpaare zu und die Präsentation entfällt.",
+  "sachanalyse": "Sperrvorrichtung\n– Lässt man die Kurbel los, würde die Last wieder herunterfallen; eine Sperrvorrichtung sichert die Last [[lpwe10 23]]\n– Ein Sperrrad mit schrägen Zähnen sitzt auf der Trommelachse, eine Sperrklinke greift in die Zähne [[wdsperr]]\n– In Hubrichtung rutscht die Klinke über die Zähne, in Gegenrichtung greift sie ein und verhindert das Weiterdrehen [[wdsperr]]\n\nSeilwinde und Fördermittel\n– Dreht man die Kurbel, wickelt sich das Seil auf die Trommel und hebt die Last [[leiwinde]]\n– Kurbel und Trommel bilden ein Wellrad: Je länger die Kurbel, desto weniger Kraft braucht man [[leiwell]]\n– Fördermittel heben, senken und schwenken Lasten oder transportieren Personen und Güter in einem begrenzten Bereich [[lpwe10 22]]\n– Modelle von Fördermitteln sind zum Beispiel Seilwinde, Bauaufzug, Kran und Seilbahn [[lpwe10 23]]\n– Eine feste Rolle ändert die Richtung der Kraft, die Kraft bleibt aber gleich groß [[leisr]]\n\nSicherheit und Geschichte\n– Unter schwebenden Lasten darf sich niemand aufhalten [[bglast]]\n– Eine Baustelle ist kein Spielplatz [[ukbau]]\n– Auf Baustellen trägt man Helm und Sicherheitsschuhe [[dguvabr]]\n– Flaschenzüge gab es schon in der Antike [[tsele]]",
   "lernvoraussetzungen": "Die Kinder haben schon Teile aus dem Modellbaukasten verschraubt und kennen Schraubendreher und Schraubenschlüssel. Die Arbeit zu zweit nach einem Plan ist bekannt. Die Sperrvorrichtung ist neu und wird vor dem Bauen erkundet.",
   "lv": {
    "vw": [
@@ -440,6 +474,106 @@
    "Die Schülerinnen und Schüler können am Vergleich zweier Zahnräder mit eigenen Worten begründen, warum die Sperrklinke die Last nur in eine Richtung laufen lässt.",
    "Die Schülerinnen und Schüler können anhand von drei Prüfpunkten sachlich das eigene Modell nach Stabilität, Funktion und Sicherheit beurteilen.",
    "Die Schülerinnen und Schüler können am Beispiel der Baustelle richtig Regeln für den sicheren Umgang mit Lasten benennen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten zur Seilwinde",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "die Kurbel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Trommel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Seil",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Sperrrad",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Sperrklinke",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild zur Sperre",
+    "art": "text",
+    "text": "Die Last soll oben bleiben, auch wenn wir loslassen.\n\nDie Kurbel dreht.\nDie Trommel wickelt das Seil auf.\nDie Last steigt.\n\nHeben:      Die Klinke rutscht über die flache Seite. Klack, klack.\nLoslassen:  Die Klinke stößt an die steile Seite. Das Rad steht.\n\nMerksatz: Die schrägen Zähne lassen das Rad nur in eine Richtung drehen.\n\nUnter einer Last steht niemand."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das Rad verkehrt herum",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share",
+    "Erkunden"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Dreht das Pappmodell von Rad B um, sodass die Rückseite oben ist: „Jemand hat das Sperrrad falsch herum aufgesteckt. Wohin läuft es jetzt frei? Vermutet erst, dann prüft.“\nFragt: „Was müsstet ihr an eurer Winde ändern, damit sie trotzdem hält?“",
+   "kinder": "Zeigen ihre Vermutung mit dem Finger, wenden Rad B und drehen.\nSagen: „Die steile Seite zeigt jetzt andersherum. Es sperrt in die andere Richtung.“\nSchlagen vor: die Schnur andersherum aufwickeln oder das Rad wieder wenden.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Pappmodell mit Rad B aus der Erkundung"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Prüfphase früh endet. Wer die Richtung am gewendeten Rad vorhersagt, hat Zahnform und Sperrrichtung wirklich verbunden."
+  },
+  "dida": {
+   "exemplar": "Die Seilwinde mit Sperre steht für Maschinen, die eine Bewegung in eine Richtung zulassen und in die andere verhindern. An ihr lässt sich zeigen, dass Sicherheit in ein Gerät hineinkonstruiert werden kann und nicht von der Kraft oder Aufmerksamkeit eines Menschen abhängt.",
+   "gegenwart": "Kinder der vierten Klasse sehen Kräne und Winden auf Baustellen und wissen, dass dort schwere Dinge über Köpfen hängen können. Das Klacken beim Kurbeln oder Spannen haben manche schon gehört, ohne zu wissen, was es bewirkt.",
+   "zukunft": "Zahnrad und Klinke bereiten das Arbeiten mit Getrieben vor, bei dem ebenfalls die Form der Zähne und die Drehrichtung zählen. Das Prüfen nach Stabilität, Funktion und Sicherheit und das arbeitsteilige Montieren nach Plan kommen bei jedem weiteren Modell wieder.",
+   "struktur": "Die Kurbel dreht die Achse, die Trommel dreht mit und wickelt das Seil auf, dadurch steigt die Last. Ihr Gewicht zieht zurück. Ob diese Rückdrehung gelingt, hängt allein davon ab, ob die Klinke an eine steile oder eine flache Zahnflanke stößt.",
+   "zugang": "Der Beutel, der beim Loslassen ins Kissen saust, macht das Problem sichtbar und hörbar. Die Kinder dürfen zuerst eigene Sperren vorschlagen. An zwei Papprädern, die sich nur in der Zahnform unterscheiden, wird dann fragwürdig, warum eines sperrt und das andere nicht.",
+   "reduktion": "Behandelt wird nur das Sperren. Hebelwirkung der Kurbel und feste Rolle tauchen höchstens als Zusatz auf, Flaschenzug und Gegengewicht fehlen. Die Erklärung mit steiler und flacher Seite lässt Kräfte und Winkel weg und beschreibt trotzdem richtig, wann die Klinke ausweicht und wann sie festsitzt.",
+   "methodik": "Die Erkundung liegt vor dem Bauen, weil die Kinder sonst eine Klinke nach Plan anschrauben, ohne ihre Richtung prüfen zu können. Gebaut wird zu zweit, damit eine Person halten und eine schrauben kann. Der Montageplan legt die Reihenfolge fest, lässt aber die Aufgabenteilung offen.",
+   "diff": "Alle erkunden die Räder und prüfen eine Winde an denselben drei Punkten. Basis erhält die vorgebaute Trommel mit Kurbel und das ausgeschnittene Sperrrad, Erweitert baut alles und ergänzt eine Rolle am Ausleger. Die Lehrkraft entscheidet nach etwa zehn Minuten Montage: Steht noch kein Gestell, gibt sie die vorgebaute Trommel aus.",
+   "schwierig": "Die Last saust trotz Klinke herunter: Das Rad ist gewendet oder die Schnur falsch herum gewickelt, beides am Klacken prüfen. Die Trommel steht, obwohl die Kurbel dreht: Achse und Trommel mit Klebeband verbinden. Die Klinke fällt nicht in den Zahn: Ihre Schraube etwas lösen oder die Konterung neu setzen."
+  },
+  "vorher": [
+   {
+    "t": "Modellbaukästen prüfen: Das Rundholz muss sich in den Löchern der Streben locker drehen und die Kurbel muss fest darauf sitzen.",
+    "tage": 14
+   },
+   {
+    "t": "Eine Winde ohne und eine mit Sperre bauen: Die Pappklinke muss den Beutel mit zehn Würfeln dreimal sicher halten.",
+    "tage": 7
+   },
+   {
+    "t": "Pappräder A und B und je eine Klinke nach dem Bild des Forscherblatts 12-mal zuschneiden. Prüfen: A läuft in beide Richtungen, B nur in eine.",
+    "tage": 2
+   },
+   {
+    "t": "Blätter kopieren, Wortkarten drucken, Materialkisten je Paar packen",
+    "tage": 1
+   },
+   {
+    "t": "Vorführwinde mit Schraubzwinge am Tisch befestigen, Kissen darunterlegen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -449,7 +583,8 @@
    "s": {
     "titel": "Montageplan: Seilwinde mit Sperre",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -483,7 +618,7 @@
       ],
       [
        "3",
-       "Sperrrad fest auf die Achse stecken",
+       "Sperrrad mit der bedruckten Seite nach vorn fest auf die Achse stecken",
        "",
        ""
       ],
@@ -495,7 +630,7 @@
       ],
       [
        "5",
-       "Schnur an der Trommel festknoten, Haken und Beutel anhängen",
+       "Schnur festknoten und so aufwickeln, dass das Rad beim Heben frei läuft; Haken und Beutel anhängen",
        "",
        ""
       ]
@@ -527,11 +662,12 @@
    "s": {
     "titel": "Warum bleibt die Last oben?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20520%20250%22%20width%3D%22520%22%20height%3D%22250%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cpath%20d%3D%22M130.0%2082.0%20L155.3%2062.0%20L164.1%2093.1%20L196.3%2091.8%20L185.2%20122.1%20L212.0%20140.0%20L185.2%20157.9%20L196.3%20188.2%20L164.1%20186.9%20L155.3%20218.0%20L130.0%20198.0%20L104.7%20218.0%20L95.9%20186.9%20L63.7%20188.2%20L74.8%20157.9%20L48.0%20140.0%20L74.8%20122.1%20L63.7%2091.8%20L95.9%2093.1%20L104.7%2062.0%20Z%22%20fill%3D%22%23f2d39b%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cline%20x1%3D%2235%22%20y1%3D%2244%22%20x2%3D%22130.0%22%20y2%3D%2278.0%22%20stroke%3D%22%23e5484d%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%20/%3E%3Ccircle%20cx%3D%2235%22%20cy%3D%2244%22%20r%3D%229%22%20fill%3D%22%238a94a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22140%22%20r%3D%229%22%20fill%3D%22%238a94a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22130%22%20y%3D%22240%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ERad%20A%3C/text%3E%3Cpath%20d%3D%22M392.0%2082.0%20L392.9%2056.1%20L415.4%2070.3%20L425.7%2094.3%20L441.7%2073.8%20L451.4%2098.6%20L445.8%20124.0%20L470.7%20116.8%20L464.1%20142.6%20L444.5%20159.8%20L468.9%20168.7%20L448.4%20185.6%20L422.4%20188.1%20L437.0%20209.6%20L410.4%20211.2%20L388.0%20198.0%20L387.1%20223.9%20L364.6%20209.7%20L354.3%20185.7%20L338.3%20206.2%20L328.6%20181.4%20L334.2%20156.0%20L309.3%20163.2%20L315.9%20137.4%20L335.5%20120.2%20L311.1%20111.3%20L331.6%2094.4%20L357.6%2091.9%20L343.0%2070.4%20L369.6%2068.8%20Z%22%20fill%3D%22%23f2d39b%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cline%20x1%3D%22295%22%20y1%3D%2244%22%20x2%3D%22388.4%22%20y2%3D%2280.0%22%20stroke%3D%22%23e5484d%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22295%22%20cy%3D%2244%22%20r%3D%229%22%20fill%3D%22%238a94a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22140%22%20r%3D%229%22%20fill%3D%22%238a94a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22390%22%20y%3D%22240%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ERad%20B%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20520%20250%22%20width%3D%22520%22%20height%3D%22250%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cpath%20d%3D%22M130.0%2080.0%20L134.0%2079.3%20L138.2%2077.5%20L142.9%2075.3%20L147.9%2073.4%20L152.9%2072.6%20L157.6%2073.5%20L161.5%2076.1%20L164.5%2080.2%20L166.7%2085.1%20L168.4%2090.0%20L170.1%2094.3%20L172.4%2097.6%20L175.7%2099.9%20L180.0%20101.6%20L184.9%20103.3%20L189.8%20105.5%20L193.9%20108.5%20L196.5%20112.4%20L197.4%20117.1%20L196.6%20122.1%20L194.7%20127.1%20L192.5%20131.8%20L190.7%20136.0%20L190.0%20140.0%20L190.7%20144.0%20L192.5%20148.2%20L194.7%20152.9%20L196.6%20157.9%20L197.4%20162.9%20L196.5%20167.6%20L193.9%20171.5%20L189.8%20174.5%20L184.9%20176.7%20L180.0%20178.4%20L175.7%20180.1%20L172.4%20182.4%20L170.1%20185.7%20L168.4%20190.0%20L166.7%20194.9%20L164.5%20199.8%20L161.5%20203.9%20L157.6%20206.5%20L152.9%20207.4%20L147.9%20206.6%20L142.9%20204.7%20L138.2%20202.5%20L134.0%20200.7%20L130.0%20200.0%20L126.0%20200.7%20L121.8%20202.5%20L117.1%20204.7%20L112.1%20206.6%20L107.1%20207.4%20L102.4%20206.5%20L98.5%20203.9%20L95.5%20199.8%20L93.3%20194.9%20L91.6%20190.0%20L89.9%20185.7%20L87.6%20182.4%20L84.3%20180.1%20L80.0%20178.4%20L75.1%20176.7%20L70.2%20174.5%20L66.1%20171.5%20L63.5%20167.6%20L62.6%20162.9%20L63.4%20157.9%20L65.3%20152.9%20L67.5%20148.2%20L69.3%20144.0%20L70.0%20140.0%20L69.3%20136.0%20L67.5%20131.8%20L65.3%20127.1%20L63.4%20122.1%20L62.6%20117.1%20L63.5%20112.4%20L66.1%20108.5%20L70.2%20105.5%20L75.1%20103.3%20L80.0%20101.6%20L84.3%2099.9%20L87.6%2097.6%20L89.9%2094.3%20L91.6%2090.0%20L93.3%2085.1%20L95.5%2080.2%20L98.5%2076.1%20L102.4%2073.5%20L107.1%2072.6%20L112.1%2073.4%20L117.1%2075.3%20L121.8%2077.5%20L126.0%2079.3%20Z%22%20fill%3D%22%23f2d39b%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cline%20x1%3D%2235%22%20y1%3D%2244%22%20x2%3D%22130.0%22%20y2%3D%2278.0%22%20stroke%3D%22%23e5484d%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%20/%3E%3Ccircle%20cx%3D%2235%22%20cy%3D%2244%22%20r%3D%229%22%20fill%3D%22%238a94a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22140%22%20r%3D%229%22%20fill%3D%22%238a94a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22130%22%20y%3D%22240%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ERad%20A%3C/text%3E%3Cpath%20d%3D%22M392.0%2082.0%20L392.9%2056.1%20L415.4%2070.3%20L425.7%2094.3%20L441.7%2073.8%20L451.4%2098.6%20L445.8%20124.0%20L470.7%20116.8%20L464.1%20142.6%20L444.5%20159.8%20L468.9%20168.7%20L448.4%20185.6%20L422.4%20188.1%20L437.0%20209.6%20L410.4%20211.2%20L388.0%20198.0%20L387.1%20223.9%20L364.6%20209.7%20L354.3%20185.7%20L338.3%20206.2%20L328.6%20181.4%20L334.2%20156.0%20L309.3%20163.2%20L315.9%20137.4%20L335.5%20120.2%20L311.1%20111.3%20L331.6%2094.4%20L357.6%2091.9%20L343.0%2070.4%20L369.6%2068.8%20Z%22%20fill%3D%22%23f2d39b%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cline%20x1%3D%22295%22%20y1%3D%2244%22%20x2%3D%22388.4%22%20y2%3D%2280.0%22%20stroke%3D%22%23e5484d%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22295%22%20cy%3D%2244%22%20r%3D%229%22%20fill%3D%22%238a94a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22140%22%20r%3D%229%22%20fill%3D%22%238a94a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22390%22%20y%3D%22240%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ERad%20B%3C/text%3E%3C/svg%3E",
      "ratio": 0.4808,
      "breite": 68,
      "align": "mitte",

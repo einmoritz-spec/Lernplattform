@@ -1,0 +1,512 @@
+{
+ "thema": "werken/ton",
+ "titel": "Rund oder Eierkugel? Unsere Tonmurmeln auf der Rollbahn",
+ "kurz": "Die Kinder rollen Tonkugeln zwischen den Händen, prüfen auf einer schrägen Bahn, ob sie geradeaus laufen, und verbessern sie.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ton durch Kneten und Rollen erkunden, zu Kugeln formen und ihren Lauf prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-g4",
+    "t": "ausgeführte Arbeitsschritte kontrollieren und Fehler korrigieren,"
+   }
+  },
+  "kinderziel": "Ich rolle eine Kugel so rund, dass sie geradeaus läuft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Rollen zwischen zwei flachen Händen",
+     "mass": "mit ruhigen Kreisen",
+     "inhalt": "eine Tonkugel",
+     "op": "formen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "auf dem Tisch unter einer flachen Hand",
+     "erw": "mit drei gleich großen Kugeln, die auf der Balkenwaage verglichen werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der schrägen Rollbahn",
+     "mass": "genau",
+     "inhalt": "den Lauf der eigenen Kugel",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Geradeaus oder Kurve?“ und dem Zeigen",
+     "erw": "mit der Suche nach der eckigen Stelle und gezieltem Nachrollen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Kartontor",
+     "mass": "mit den Wörtern groß, klein und rund",
+     "inhalt": "große und kleine Kugeln",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "durch Ausprobieren und Zeigen: passt oder passt nicht",
+     "erw": "mit dem Satz, warum die große Kugel stecken bleibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Rollen",
+     "mass": "gründlich",
+     "inhalt": "Tisch, Bahn und Hände",
+     "op": "säubern"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bildzeichen für Wischen und Waschen",
+     "erw": "mit dem Verschließen der Tonkiste gemeinsam mit der Lehrkraft"
+    },
+    "quelle": {
+     "id": "th26-we-g3",
+     "t": "auf Ordnung und Sauberkeit am Arbeitsplatz achten,"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer rollt am besten?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Versuch",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt auf ein schräges Brett nebeneinander einen Holzwürfel, ein Holzei und eine Holzkugel. Fragt: „Wer kommt unten an? Zeigt.“\nLässt los. Fragt: „Was habt ihr gesehen?“\nZeigt den Ton: „Daraus baut ihr heute Kugeln, die so gut rollen wie diese.“",
+    "kinder": "Zeigen auf ihre Vermutung.\nSagen: „Der Würfel bleibt. Das Ei rollt schief. Die Kugel rollt gerade.“\nNennen das Ziel nach: „Eine Kugel, die gerade rollt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 schräges Brett, Holzwürfel, Holzei, Holzkugel, 1 Tonklumpen"
+     }
+    ],
+    "kommentar": "Drei Formen machen sichtbar, worauf es ankommt. Die Holzkugel ist das Vorbild, an dem die Kinder ihr Ergebnis messen."
+   },
+   {
+    "phase": "Ton wecken",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt jedem Kind einen Tonklumpen auf eine Unterlage.\nMacht vor und lässt mitmachen: einmal schlagen, drücken, kneten, falten.\nFragt: „Wie fühlt sich der Ton an?“\nZeigt, wie man ein Stück so groß wie eine Walnuss abzupft. Rest abdecken.",
+    "kinder": "Schlagen, drücken und kneten im Takt.\nSagen Wörter: kalt, weich, nass, schwer.\nZupfen kleine Stücke ab und decken den Rest mit dem feuchten Tuch ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Tonklumpen, 1 Unterlage, je Tisch 1 feuchtes Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Arbeitszeichen für die Tafel"
+     }
+    ],
+    "kommentar": "Vor dem Formen muss der Ton in den Händen weich werden. Die abgezupfte Walnussgröße gibt allen das gleiche Maß."
+   },
+   {
+    "phase": "Kugeln rollen und prüfen",
+    "min": 12,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht vor: zwei flache Hände, die obere kreist, nicht drücken.\nZeigt die Rollbahn am Tisch: oben loslassen, nicht anschubsen.\nSagt: „Immer nur ein Kind lässt rollen, der Reihe nach. Läuft sie krumm oder bleibt liegen, rolle nach.“\nHilft beim Kreisen mit der Hand auf der Hand des Kindes, wenn es das möchte.",
+    "kinder": "Rollen in ruhigen Kreisen.\nLassen die Kugel der Reihe nach die Bahn hinunter und beobachten: gerade oder Kurve.\nDrücken Ecken weg und rollen noch einmal.\nWer wartet, rollt die nächste Kugel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Tischgruppe 1 Rollbahn, 2 Balkenwaagen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Arbeitszeichen für die Tafel"
+     }
+    ],
+    "kommentar": "Die Bahn ist ein ehrlicher Prüfer: Das Ergebnis zeigt sich sofort und das Kind weiß, was es ändern kann.",
+    "auftrag": [
+     "12 Minuten",
+     "Rolle eine Kugel und teste sie auf der Bahn.",
+     "Allein, die Bahn teilt sich der Tisch",
+     "Vormachen, Holzkugel als Vorbild",
+     "Fertig, wenn deine Kugel geradeaus läuft.",
+     "Läuft sie schief, rolle nach und teste wieder.",
+     "Tonkugeln"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rollt die Kugel auf der Unterlage unter einer flachen Hand und zeigt auf der Bahn: geradeaus oder Kurve."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rollt drei gleich große Kugeln und vergleicht je zwei auf der Balkenwaage. Sucht bei einer Kurve die eckige Stelle."
+     }
+    ]
+   },
+   {
+    "phase": "Torprobe: groß oder klein",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt ein Tor aus Karton an das Ende der Bahn (4,5 cm breit).\nLässt ein Kind je Paar eine große Kugel, so dick wie eine Mandarine, und das andere eine kleine formen.\nFragt: „Wer kommt durch? Vermutet.“",
+    "kinder": "Formen und vermuten.\nLassen beide rollen: Die kleine geht durch, die große bleibt am Tor.\nSagen: „Die ist zu groß.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Tisch 1 Kartontor, 1 Rollbahn"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Arbeitszeichen für die Tafel"
+     }
+    ],
+    "kommentar": "Die Torprobe lenkt den Blick auf die Größe und bereitet ein Spiel vor, in dem gleich große Kugeln gebraucht werden."
+   },
+   {
+    "phase": "Ablegen und Saubermachen",
+    "min": 5,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Heftet die drei Zeichen an die Tafel.\nSagt: „Wählt eure besten Kugeln, höchstens drei.“\nGibt Stäbchen für das eigene Zeichen: Punkt, Strich oder Kreuz, nur leicht eindrücken.\nVerteilt Lappen und Wassereimer. Lässt die Kugeln auf das Trockenbrett legen.",
+    "kinder": "Suchen ihre besten Kugeln aus und setzen ihr Zeichen.\nLegen sie auf das Brett.\nWischen die Unterlage mit dem Lappen, waschen die Hände und cremen sie ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Aufräumzeichen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Stäbchen; 1 Trockenbrett, Lappen, 2 Eimer mit Wasser, Seife, Hautcreme"
+     }
+    ],
+    "kommentar": "Das Zeichen sichert das Eigentum ohne Schreiben. Nass wischen gehört bei Ton von Anfang an dazu."
+   },
+   {
+    "phase": "Reflexion: Was macht eine Kugel rund?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Rollt eine gute und eine eckige Kugel noch einmal. Fragt: „Welche läuft besser? Warum?“\nFragt: „Was hast du mit deinen Händen gemacht?“\nErklärt: „Die Kugeln trocknen ein paar Tage. Dann spielen wir Murmeln, aber nur ganz sanft, sie brechen leicht.“\nLässt mit Smileys sagen: „Meine Kugel läuft gerade.“",
+    "kinder": "Antworten: „Die runde. Die hat keine Ecke.“\nZeigen die Kreisbewegung.\nHeben den Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 runde und 1 eckige Kugel, 1 Rollbahn"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Smiley: Meine Kugel läuft gerade"
+     }
+    ],
+    "kommentar": "Die Kinder benennen, was die Form verbessert hat. Der Hinweis auf das Trocknen verhindert enttäuschte Erwartungen."
+   }
+  ],
+  "material": "Je Kind: 1 Portion Ton (etwa wie eine Apfelsine), 1 Unterlage, 1 Stäbchen\nJe Tischgruppe (6): 1 Rollbahn mit Bauklotz, 1 Kartontor, 1 feuchtes Tuch, 1 Lappen\nKlasse: 2 Balkenwaagen, Trockenbrett, 2 Eimer mit Wasser, Seife, Hautcreme, bei Bedarf dünne Handschuhe\nLehrkraft: 1 Vorführbrett, Holzwürfel, Holzei, Holzkugel, 1 Tonklumpen",
+  "notizen": "Plan B\n– Rollen die Kugeln nicht, wird die Bahn höher gelegt.\n– Wird die Zeit knapp, zeigt die Lehrkraft die Torprobe für alle, und jedes Kind legt nur eine Kugel ab.\nErwartete Ergebnisse\n– Die meisten Kinder haben eine Kugel, die ohne große Kurve bis unten läuft. Ganz gerade läuft nicht jede.\nSicherheit\n– Ton und Stäbchen nicht in den Mund, nicht mit Tonfingern in die Augen fassen.\n– Offene Stellen an den Händen: Handschuhe.\n– Ton vom Boden sofort aufheben und feucht wischen, nicht fegen. Danach Hände waschen und eincremen.\nOrganisation\n– Die Kugeln trocknen mehrere Tage ohne Zugluft und werden nicht gebrannt. Mit trockenen Kugeln nur sanft am Boden rollen, nie werfen.",
+  "sachanalyse": "Der Werkstoff\n– Ton gibt es in vielen Arten, Lehm ist Ton mit Sand oder Kies [[dgk 7]]\n– Seine kleinsten Teile sind Plättchen, deren Form darüber mitentscheidet, wie gut er sich formen lässt [[dgk 7]]\n– Beim Trocknen gibt Ton Wasser ab, wird leichter, spröder und kleiner [[dgk 8]]\n– Trockene Stücke sind nur etwa so fest wie Kreide [[dgk 8]]\nKugeln formen und ausprobieren\n– Eine Handreichung lässt Kinder Ton schlagen, kneten und rollen und dann prüfen, wann eine Kugel gut rollt [[oot 32]]\n– Mit selbst geformten Kugeln lassen sich Spiele wie Murmeln oder Boccia erfinden [[oot 32]]\nSauber arbeiten\n– Möglichkeiten zum Säubern und Trocknen von Händen und Geräten werden vorsorglich eingeplant [[dgk 10]]\n– Gegen Quarzfeinstaub wird nass gereinigt statt trocken gekehrt [[nepsi]]",
+  "lernvoraussetzungen": "Die Kinder haben mit Knete schon gerollt. Ton ist kühler, schwerer und klebt an den Händen. Lesen wird nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Kugeln mit Knete oder Teig rollen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Vermutung durch Zeigen äußern",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "die Wörter rund, groß und klein verstehen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "auf ein Zeichen aufhören und aufräumen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn man fest drückt, wird die Kugel runder."
+    },
+    {
+     "t": "Alle Dinge, die rund aussehen, rollen gleich gut."
+    },
+    {
+     "t": "Die Kugel ist sofort fertig zum Spielen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Rollen auf der Unterlage für Kinder mit wenig Handkraft",
+     "art": "diff"
+    },
+    {
+     "t": "Waage und gleich große Kugeln für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter mit Gegenständen zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Ton portionieren und Rollbahnen vorher testen",
+     "art": "material"
+    },
+    {
+     "t": "Wascheimer und Trockenbrett bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Rollen zwischen zwei flachen Händen mit ruhigen Kreisen eine Tonkugel formen.",
+   "Die Schülerinnen und Schüler können auf der schrägen Rollbahn genau den Lauf der eigenen Kugel prüfen.",
+   "Die Schülerinnen und Schüler können am Kartontor mit den Wörtern groß, klein und rund große und kleine Kugeln vergleichen.",
+   "Die Schülerinnen und Schüler können nach dem Rollen gründlich Tisch, Bahn und Hände säubern."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Arbeitszeichen für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "kneten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 44q0-18 20-18t20 18q-20 14-40 0z'/><path d='M22 6v14M32 4v18M42 6v14M28 18l4 6 4-6'/></svg>"
+     },
+     {
+      "v": "rollen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 12h44M10 54h44'/><circle cx='32' cy='33' r='13'/><path d='M50 26q8 8 0 16M14 26q-8 8 0 16'/></svg>"
+     },
+     {
+      "v": "testen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 24l52 26H6z'/><circle cx='20' cy='20' r='9'/><path d='M36 22l14 7M46 21l5 8-9 2'/></svg>"
+     },
+     {
+      "v": "Tor",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 56V14h44v42M22 56V34q10-12 20 0v22'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Smiley: Meine Kugel läuft gerade",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "ja",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "noch nicht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='26'/><circle cx='23' cy='26' r='2'/><circle cx='41' cy='26' r='2'/><path d='M22 42h20'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Aufräumzeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "ablegen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 46h56v8H4z'/><circle cx='18' cy='36' r='9'/><circle cx='40' cy='36' r='9'/></svg>"
+     },
+     {
+      "v": "wischen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 40h36v14H10zM46 47h12M14 28q5-6 10 0t10 0t10 0'/></svg>"
+     },
+     {
+      "v": "waschen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Ton mit möglichst geringen Gefahrenhinweisen besorgen",
+    "tage": 14
+   },
+   {
+    "t": "Rollbahnen bauen: je ein glattes Brett (etwa 60 × 20 cm) mit Rand aus Pappstreifen, dazu Bauklötze. Tore aus Karton mit 4,5 cm Öffnung schneiden.",
+    "tage": 3
+   },
+   {
+    "t": "Ausprobieren: Rollt eine frische Tonkugel die Bahn hinunter? Sonst höher legen. Passt eine walnussgroße Kugel durch das Tor und eine mandarinengroße nicht?",
+    "tage": 2
+   },
+   {
+    "t": "Tonportionen abschneiden und feucht abdecken, Karten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Vorführbrett mit Holzwürfel, Holzei und Holzkugel bereitlegen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Kurvenkugel",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Macht mit Absicht eine Kugel, die nicht geradeaus läuft. Zeigt vorher mit dem Finger, wohin sie rollt.“\nFragt: „Was habt ihr an der Kugel verändert?“",
+   "kinder": "Drücken eine Kugel an einer Seite flach oder ziehen eine Spitze, zeigen den Weg und lassen rollen.\nSagen: „Hier ist sie platt. Darum bleibt sie liegen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Rollbahnen und der übrige Ton"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die meisten Kugeln früh getestet sind. Wer absichtlich eine Kurve baut, hat verstanden, dass die Form den Lauf bestimmt."
+  },
+  "dida": {
+   "exemplar": "Die Tonkugel steht für das Formen mit den bloßen Händen, bei dem sich das Ergebnis selbst prüfen lässt. Sie zeigt, dass eine Form nicht nur aussehen, sondern auch etwas leisten muss: hier geradeaus rollen.",
+   "gegenwart": "Bälle, Murmeln und Kugelbahnen kennen die Kinder aus dem Kinderzimmer und vom Schulhof. Kneten mit Knete oder Teig haben die meisten erlebt. Dass eine selbst gemachte Kugel eiern kann, überrascht sie.",
+   "zukunft": "Gleichmäßiges Kneten und ruhiges Rollen sind der Anfang für Würste, Daumenschale und Aufbauen. Ein Werkstück an seinem Zweck zu prüfen und zu verbessern, wird in jeder späteren Werkstunde verlangt.",
+   "struktur": "Rund ist eine Kugel, wenn sie nach allen Seiten gleich weit reicht. Jede Ecke oder platte Stelle bremst oder lenkt ab. Das Rollen in Kreisen dreht den Ton ständig, sodass alle Seiten gedrückt werden. Die Größe entscheidet, ob eine Kugel durch ein Tor passt.",
+   "zugang": "Würfel, Ei und Kugel auf einem Brett zeigen ohne ein Wort, worum es geht. Die Bahn gibt jedem Kind eine Rückmeldung, die es sehen kann, ohne zu lesen und ohne ein Urteil der Lehrkraft.",
+   "reduktion": "Nur die Kugel wird geformt, nichts wird angesetzt oder ausgehöhlt. Brennen bleibt weg. Dass Schwerpunkt und Oberfläche den Lauf beeinflussen, wird nicht benannt. Die Beobachtung „Ecke bremst“ genügt für diese Kinder und ist richtig.",
+   "methodik": "Vor dem Kugelrollen wird der Ton geknetet, weil er dann weicher ist und die Hände ihn kennen. Die Bahn steht am Tisch und nicht vorne, damit jede Kugel sofort getestet werden kann. Gerollt wird der Reihe nach, damit man den Lauf der eigenen Kugel sieht.",
+   "diff": "Alle kneten, rollen, testen, vergleichen am Tor und räumen auf. Basis rollt auf der Unterlage und antwortet durch Zeigen. Erweitert formt gleich große Kugeln mit der Waage und sucht gezielt die Fehlerstelle. Entschieden wird beim ersten Kugelrollen: Wer mit zwei Händen noch eine Wurst statt einer Kugel erhält, wechselt auf die Unterlage.",
+   "schwierig": "Aus der Kugel wird eine Wurst, weil die Hände nur hin und her reiben: Die Lehrkraft führt die Kreisbewegung. Die Kugel klebt auf der Bahn: Die Oberfläche der Kugel kurz antrocknen lassen und die Bahn trocken wischen. Ein Kind will die Kugel werfen: Es bekommt den Hinweis, dass ungebrannter Ton bricht, und rollt sie nur auf der Bahn."
+  }
+ },
+ "blaetter": []
+}

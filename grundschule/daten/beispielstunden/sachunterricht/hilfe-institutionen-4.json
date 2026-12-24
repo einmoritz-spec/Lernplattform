@@ -1,0 +1,743 @@
+{
+ "thema": "sachunterricht/hilfe-institutionen",
+ "titel": "Laterne kaputt, Buch gesucht: Wer im Ort kümmert sich?",
+ "kurz": "Die Kinder bauen einen Modellort, bringen Anliegen an die richtige Stelle und entscheiden, was bei knapper Gemeindekasse bleiben muss.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am Modellort erschließen, welche Einrichtungen der Gemeinde für welche Anliegen da sind und wie sie bezahlt werden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-24",
+    "t": "am Beispiel ausgewählter Ämter und Funktionen der Klasse, der Schule und der Gemeinde deren Bedeutung für soziales Zusammenleben verstehen, (BO)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wohin ich mit meinem Anliegen gehe und wer das bezahlt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Bauen des Hauses",
+     "mass": "zu zweit",
+     "inhalt": "eine öffentliche Einrichtung mit Schild und Zeichen",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe der Hauskarte und einem Zeichen",
+     "erw": "mit einem zusätzlichen Satz, wer diese Einrichtung bezahlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Anliegenkarten im Modellort",
+     "mass": "passend",
+     "inhalt": "jedem Anliegen eine Einrichtung",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei Anliegen mit Bildzeichen",
+     "erw": "auch bei Anliegen, für die zwei Stellen passen, mit Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Geldrunde",
+     "mass": "mit einem „weil“-Satz",
+     "inhalt": "die Auswahl bei knapper Gemeindekasse",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das muss bleiben, weil …“",
+     "erw": "mit einer Abwägung, wem die Entscheidung schadet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "in einem „Wenn …, dann“-Satz",
+     "inhalt": "eine Anlaufstelle für ein eigenes Anliegen",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Anliegen von einer Karte",
+     "erw": "mit einem selbst erdachten Anliegen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Lampe ist aus",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt einen Briefumschlag in die Mitte und liest den Brief vor.\nFragt: „Wen kann Frau Kaya fragen?“ und schreibt die Ideen als Wörter an die Tafel.\nFragt: „Kennt ihr ein Haus in unserem Ort, wo man Hilfe bekommt?“ Zeigt zwei Fotos oder Zeichnungen, zum Beispiel Rathaus und Bücherei.\nSagt: „Wir bauen heute unseren eigenen Ort und bringen die Anliegen an die richtige Stelle.“",
+    "kinder": "Hören zu.\nRaten: „Die Polizei.“ „Den Hausmeister.“ „Die Stadt.“\nNennen Einrichtungen aus dem eigenen Ort.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Brief aus dem Alltag"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Fotos von Einrichtungen aus dem Ort, 1 Briefumschlag"
+     }
+    ],
+    "kommentar": "Die kaputte Lampe ist kein Notfall. Die Frage nach der richtigen Stelle bleibt am Ende offen und wird im Modellort gelöst."
+   },
+   {
+    "phase": "Häuser bauen",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verlost zwölf Hauskarten an zwölf Paare.\nSchaut mit jedem Paar die Karte an und fragt: „Was macht man in diesem Haus?“\nZeigt an einem Karton: Tür, Namensschild, Zeichen aus Papier. Stellt den Timer auf 20 Minuten.\nFragt herumgehend: „Wer arbeitet dort? Wer braucht euer Haus?“\nLegt nebenbei mit Kreppband zwei Straßen und zwölf Plätze auf den Boden.",
+    "kinder": "Lesen die Hauskarte zu zweit.\nTeilen die Arbeit: eine Person malt das Zeichen, die andere schreibt das Schild.\nKleben Tür und Schild an den Karton.\nStellen das fertige Haus auf ihren Platz am Boden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Schuhkartons, Buntpapier, Scheren, Kleber, Stifte, Kreppband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Hauskarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wer ein Haus baut, wird zur Fachperson für diese Stelle. Das brauchen die Kinder in der nächsten Phase.",
+    "auftrag": [
+     "20 Minuten",
+     "Baut das Haus zu eurer Karte.",
+     "Zu zweit",
+     "Die Hauskarte sagt, was das Haus macht.",
+     "Fertig, wenn das Haus ein Schild, eine Tür und ein Zeichen hat.",
+     "Ein Nachbarpaar rät, was man dort tun kann.",
+     "Ein Haus für unseren Ort"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Kinder malen das Zeichen von der Hauskarte ab und schreiben den Namen ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Kinder schreiben auf die Rückseite einen Satz: „Das bezahlt …“, mit der Hilfe: die Gemeinde oder das Bundesland."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Stadtführung",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Führt die Klasse in zwei Runden langsam um den Modellort und bleibt an jedem Haus kurz stehen.\nFragt an jedem Haus das Paar: „Wie heißt es, und wofür geht man hin?“",
+    "kinder": "Gehen um den Ort und hören einander zu.\nSagen beim eigenen Haus: „Das ist die Bücherei. Hier leiht man Bücher.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Modellort am Boden"
+     }
+    ],
+    "kommentar": "Alle hören einmal, welches Haus wofür da ist. Erst damit können die Boten im nächsten Schritt gezielt losgehen."
+   },
+   {
+    "phase": "Anliegen auf den Weg bringen",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Rollenspiel",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erklärt: „Ein Kind ist das Amt und bleibt beim Haus. Das andere ist Bote, zieht eine Karte, geht zum richtigen Haus und sagt sein Anliegen.“\nZeigt es einmal vor: „Das Amt schaut auf die Hauskarte und sagt: Hier richtig, oder: Versuch es bei …“\nWechselt nach 10 Minuten die Rollen.\nFragt am Ende: „Welches Anliegen war schwer?“ und hält die Zwei-Stellen-Fälle an der Tafel fest.\nErklärt am Polizeihaus: „Die Polizei bezahlt das Bundesland, nicht die Gemeinde.“",
+    "kinder": "Ziehen eine Karte, lesen sie leise und gehen zum Haus.\nSagen: „Guten Tag, ich brauche einen Ausweis.“\nAntworten als Amt freundlich und kurz.\nLegen erledigte Karten zurück in den Korb und ziehen eine neue.\nNennen schwere Fälle: „Die Katze auf dem Dach. Ist das Feuerwehr oder Nachbarn?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Anliegenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zweistellen-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösung Anliegen"
+     },
+     {
+      "typ": "frei",
+      "name": "Modellort am Boden, 1 Korb"
+     }
+    ],
+    "kommentar": "Jedes Kind ist in jeder Minute Amt oder Bote. Die Antwort des Amtes prüft die Zuordnung sofort.",
+    "auftrag": [
+     "20 Minuten, Wechsel nach 10",
+     "Bringt die Anliegen zur richtigen Stelle.",
+     "Amt und Bote zu zweit",
+     "Hauskarte beim Amt, Bildzeichen auf den Karten",
+     "Fertig, wenn du als Bote drei Anliegen gebracht hast. Dann ziehst du weiter.",
+     "Das Amt sagt Ja oder Nein, die Lehrkraft prüft schwere Fälle.",
+     "Anliegen-Wege"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Boten dürfen ungelesene Karten zurücklegen und eine mit Bildzeichen ziehen. Sie zeigen oder sagen das Anliegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Boten bekommen zusätzlich eine Zweistellen-Karte und erklären, welche zwei Häuser helfen können."
+     }
+    ]
+   },
+   {
+    "phase": "Die Geldrunde",
+    "min": 21,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jeder Vierergruppe eine Kasse, vier Zahlerkarten, sechs Ausgabenkarten und 10 Chips.\nLiest die Zahlerkarten vor: „Jedes Kind ist ein Zahler und legt seine Chips in die Kasse.“\nSagt: „Jetzt bezahlt alles.“\nLiest dann die Nachricht: „Die große Firma zieht weg.“ Lässt 4 Chips aus der Kasse nehmen.\nFragt: „Was muss bleiben? Wofür reicht der Rest? Wem fehlt dann etwas?“\nSammelt die Entscheidungen an der Tafel und vergleicht sie.",
+    "kinder": "Legen als Zahler ihre Chips in die Kasse.\nBezahlen mit 10 Chips alle sechs Ausgaben.\nLegen die Chips der Firma zurück und entscheiden neu: Feuerwehr, Schule und Kita, Straßen müssen bleiben.\nStreiten um den letzten Chip und begründen: „Der Spielplatz, weil die Kleinen dort sind.“\nVergleichen mit den anderen Gruppen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Zahlerkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Ausgabenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Lösung Geldrunde und Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "60 Chips, 6 Schachteln als Kasse"
+     }
+    ],
+    "kommentar": "Die festen Pflichtausgaben lassen nur einen Chip frei. So wird aus dem Wunsch eine echte Entscheidung mit Folgen.",
+    "auftrag": [
+     "18 Minuten",
+     "Bezahlt alles. Dann entscheidet neu mit weniger Geld.",
+     "Vierergruppen",
+     "Satzanfänge an der Tafel: „Das muss bleiben, weil …“",
+     "Fertig, wenn alle 6 Chips liegen und ihr eure Wahl erklären könnt.",
+     "Jede Gruppe zeigt ihre Wahl.",
+     "Geldrunde"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Kind legt die Chips seines Zahlers und nennt ein Haus, das bleiben soll."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Kind erklärt, wem die Kürzung schadet, und schlägt einen Ersatz vor, zum Beispiel weniger Öffnungstage."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wenn …, dann gehe ich …",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Holt den Brief vom Anfang: „Wen fragt Frau Kaya jetzt?“\nSagt: „Jeder sagt einen Satz: Wenn …, dann gehe ich …“\nFragt: „Kostet das alles nichts?“ Daumenprobe: „Ich weiß, dass alle mitbezahlen.“",
+    "kinder": "Antworten: „Beim Rathaus oder Bauhof.“\nSagen reihum einen Satz: „Wenn ich ein Buch will, dann gehe ich in die Bücherei.“\nSagen: „Die Leute bezahlen mit Steuern.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Brief vom Anfang"
+     },
+     {
+      "typ": "frei",
+      "name": "Modellort am Boden"
+     }
+    ],
+    "kommentar": "Der Brief rundet die Stunde ab. Der Satz verbindet Anliegen und Stelle und bleibt leicht im Kopf."
+   }
+  ],
+  "material": "12 Schuhkartons, Buntpapier, 12 Scheren, Kleber, Filzstifte\n2 Rollen Kreppband für die Straßen\n60 Chips oder Knöpfe, 6 kleine Schachteln als Gemeindekasse, 1 Korb für die Anliegenkarten\n2 Fotos von Einrichtungen aus dem Ort, 1 Briefumschlag",
+  "notizen": "Plan B\n– Zeit knapp: Statt Häusern zu bauen, malen die Paare ein Hausschild. Die Geldrunde bleibt.\n– Wer früher fertig ist, erfindet eine neue Anliegenkarte für sein Haus.\nErwartete Ergebnisse\n– Zuordnungen und Geldrunde stehen auf den Lösungsblättern.\nSicherheit und Sensibles\n– Beim Rundgang und als Bote gehen, nicht rennen. Nicht auf die Kartons treten.\n– Niemand muss Erfahrungen mit Polizei oder Ämtern erzählen. Alle Anliegen sind erfunden.\n– Bei der Geldrunde fragt niemand, was zu Hause bezahlt werden kann.\nOrganisation\n– Der Ort ist ein Modell, Chips und Preise sind erfunden.",
+  "sachanalyse": "Was die Gemeinde tut\n– Zu den Gemeindeaufgaben gehören Wasser und Energie, Müllabfuhr, Straßen, Feuerwehr, Grundschulen und Kitas [[hlgem]]\n– Auch Spielplätze, Grünflächen, Schwimmbäder und der Friedhof werden von ihr unterhalten [[hlgem]]\n– In Rathaus und Ämtern arbeitet die Verwaltung, dort gibt es auch Personalausweise [[hlgem]]\n– Öffentliche Einrichtungen sind etwa Bücherei, Jugendzentrum, Bürgeramt und Museum [[lpslsa26 19]]\nWer bezahlt\n– Wichtige Einnahmen sind Grundsteuer und Gewerbesteuer, dazu ein Anteil an der Umsatzsteuer und Gebühren etwa für Wasser oder Müll [[hlgem]]\n– Bei sehr knappem Geld kann eine Gemeinde unter Umständen nur noch Pflichtaufgaben bezahlen [[hlgem]]\n– Manche Kinder meinen, was die Gemeinde anbietet, koste nichts [[hlgem]]\n– Die Polizei ist grundsätzlich Sache der Bundesländer [[hlbpol]]",
+  "lernvoraussetzungen": "Die Kinder kennen Gebäude aus dem eigenen Ort, etwa Schule und Feuerwehr. Sie lesen kurze Sätze, arbeiten zu zweit und schneiden und kleben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gebäude im eigenen Ort benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit die Arbeit teilen und Rollen wechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Polizei ist für alles zuständig, was schiefgeht."
+    },
+    {
+     "t": "Was die Gemeinde anbietet, kostet nichts."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildzeichen auf den Anliegenkarten für Kinder, die noch langsam lesen",
+     "art": "diff"
+    },
+    {
+     "t": "Zweistellen-Karten und Bezahlsatz für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Namen der Einrichtungen an der Tafel sammeln",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartons früh sammeln und Platz für den Ort frei räumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Bauen des Hauses zu zweit eine öffentliche Einrichtung mit Schild und Zeichen darstellen.",
+   "Der Schüler kann mit den Anliegenkarten im Modellort passend jedem Anliegen eine Einrichtung zuordnen.",
+   "Der Schüler kann in der Geldrunde mit einem „weil“-Satz die Auswahl bei knapper Gemeindekasse begründen.",
+   "Der Schüler kann am Ende der Stunde in einem „Wenn …, dann“-Satz eine Anlaufstelle für ein eigenes Anliegen nennen."
+  ],
+  "vorher": [
+   {
+    "t": "Eltern um 12 Schuhkartons bitten",
+    "tage": 14
+   },
+   {
+    "t": "Fotos oder Zeichnungen von zwei Einrichtungen aus dem eigenen Ort besorgen",
+    "tage": 3
+   },
+   {
+    "t": "Haus-, Anliegen-, Zahler- und Ausgabenkarten drucken und schneiden, je Gruppe 10 Chips abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Platz für den Modellort frei räumen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Brief aus dem Alltag",
+    "art": "text",
+    "text": "Liebe Klasse 2,\nvor unserem Haus ist die Straßenlampe aus. Abends ist es dort ganz dunkel.\nWen kann ich fragen?\nViele Grüße, Frau Kaya"
+   },
+   {
+    "id": "k2",
+    "name": "Hauskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Rathaus: Ausweise und Ämter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 56h44M14 56V30h36v26M10 30l22-12 22 12M32 18V6h10v6H32M28 56V44h8v12M20 38h4M40 38h4'/></svg>"
+     },
+     {
+      "v": "Bücherei: Bücher leihen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 16C24 10 14 10 8 12v40c6-2 16-2 24 4 8-6 18-6 24-4V12c-6-2-16-2-24 4zM32 16v40'/></svg>"
+     },
+     {
+      "v": "Feuerwehr: löschen und retten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 44V24h30v20M36 44V30h12l10 10v4zM10 18h30M16 24v-6M28 24v-6'/><circle cx='18' cy='48' r='6'/><circle cx='46' cy='48' r='6'/></svg>"
+     },
+     {
+      "v": "Polizei: Menschen schützen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 30q20-16 40 0l-4 14H16zM16 44q16 8 32 0M28 30l4-4 4 4-4 6z'/></svg>"
+     },
+     {
+      "v": "Grundschule: Kinder lernen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 56h48M12 56V28l20-16 20 16v28M28 56V42h8v14M26 28a6 6 0 1 0 12 0a6 6 0 1 0-12 0M32 25v3h3'/></svg>"
+     },
+     {
+      "v": "Kita: kleine Kinder",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 36h20v20H10zM34 36h20v20H34zM22 16h20v20H22z'/></svg>"
+     },
+     {
+      "v": "Schwimmbad: schwimmen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 42q6-5 13 0t13 0 13 0 13 0M6 54q6-5 13 0t13 0 13 0 13 0M24 14a6 6 0 1 0 0 .1M18 34l18-10 10 12'/></svg>"
+     },
+     {
+      "v": "Jugendzentrum: Kinder treffen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='14' cy='14' r='5'/><circle cx='50' cy='14' r='5'/><path d='M14 19v22l-6 16M14 41l6 16M14 28l12 6M50 19v22l-6 16M50 41l6 16M50 28l-12 6'/><circle cx='32' cy='36' r='5'/></svg>"
+     },
+     {
+      "v": "Museum: alte Dinge",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 22L32 8l26 14zM14 26v24M26 26v24M38 26v24M50 26v24M8 56h48M10 50h44'/></svg>"
+     },
+     {
+      "v": "Müllabfuhr: Müll abholen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 20h30v26H6zM36 30h12l10 10v6H36M12 26h18M12 34h18'/><circle cx='16' cy='50' r='6'/><circle cx='46' cy='50' r='6'/></svg>"
+     },
+     {
+      "v": "Wasserwerk: Trinkwasser",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 20h24q14 0 14 14v4M8 32h22q4 0 4 4M22 20V10M14 10h16M42 46q4 6 4 8a4 4 0 0 1-8 0q0-2 4-8z'/></svg>"
+     },
+     {
+      "v": "Bauhof: reparieren",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M44 6L20 40M38 6l12 8M20 40l-10 6 4 12 14-4-2-10zM36 56h22l-4-14H40z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Anliegenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Ich brauche einen Ausweis.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 14h52v36H6zM12 22h16v18H12zM34 24h18M34 32h18M34 40h12'/></svg>"
+     },
+     {
+      "v": "Ich will ein Buch leihen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 16C24 10 14 10 8 12v40c6-2 16-2 24 4 8-6 18-6 24-4V12c-6-2-16-2-24 4zM32 16v40'/></svg>"
+     },
+     {
+      "v": "Die Schaukel ist kaputt.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 56L18 8h28l10 48M24 8v30M40 8l-4 22M20 38h12M36 30l-2 8'/></svg>"
+     },
+     {
+      "v": "Im Weg ist ein Loch.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 30h14q4 16 14 16t14-16h14M24 24l4-8M32 22v-10M40 24l-4-8'/></svg>"
+     },
+     {
+      "v": "Unsere Mülltonne ist noch voll.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 20h36l-4 38H18zM10 20h44M24 20v-6h16v6M22 14q4-10 10-4t10 0'/></svg>"
+     },
+     {
+      "v": "Mein Fahrrad ist gestohlen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='14' cy='44' r='11'/><circle cx='50' cy='44' r='11'/><path d='M14 44l12-20h18l-12 20H14M26 24l6 20M50 44L42 16h-6M22 20h8'/></svg>"
+     },
+     {
+      "v": "Ich will schwimmen lernen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 40q6-5 13 0t13 0 13 0 13 0M6 52q6-5 13 0t13 0 13 0 13 0M38 16a6 6 0 1 0 0 .1M12 32l16-12 12 12'/></svg>"
+     },
+     {
+      "v": "Mein Bruder soll in die Kita.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 10a12 12 0 1 0 0 24a12 12 0 1 0 0-24M28 20h1M36 20h1M28 26q4 3 8 0M20 56q0-22 12-22t12 22z'/></svg>"
+     },
+     {
+      "v": "Ich komme in die Schule.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 60L18 20h28zM18 20l4-10 6 6 4-10 4 10 6-6 4 10M24 36h16'/></svg>"
+     },
+     {
+      "v": "Das Leitungswasser ist braun.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 16h26q10 0 10 10v2M8 28h24M20 16V8M14 8h12M18 40h28l-4 20H22zM22 48h20M24 54h16'/></svg>"
+     },
+     {
+      "v": "Ich will alte Werkzeuge sehen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 18l16-10 8 8-4 4 26 30-8 8-26-30-4 4z'/></svg>"
+     },
+     {
+      "v": "Ich suche Kinder zum Spielen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='36' r='20'/><path d='M12 36h40M32 16v40M18 22q14 12 28 0M18 50q14-12 28 0'/></svg>"
+     },
+     {
+      "v": "Unser Keller steht voll Wasser.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 28L32 8l24 20M14 26v32h36V26M14 40q6-5 12 0t12 0 12 0M14 50q6-5 12 0t12 0 12 0'/></svg>"
+     },
+     {
+      "v": "Ich will eine Geschichte hören.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 24h10l14-12v40L18 40H8zM42 22q8 10 0 20M50 14q16 18 0 36'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zweistellen-Karten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Eine Katze sitzt auf dem Dach.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Straßenlampe ist aus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich will nach der Schule Fußball spielen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein fremder Hund läuft herum.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Lösung Anliegen",
+    "art": "text",
+    "text": "Ausweis: Rathaus. Buch und Geschichte: Bücherei.\nSchaukel und Loch: Bauhof oder Rathaus.\nMülltonne: Müllabfuhr. Fahrrad: Polizei.\nSchwimmen: Schwimmbad. Kita: Kita oder Rathaus.\nSchule: Grundschule. Braunes Wasser: Wasserwerk.\nWerkzeuge: Museum. Spielen: Jugendzentrum. Keller: Feuerwehr.\n\nZwei Stellen\nKatze: Nachbarn oder Feuerwehr. Lampe: Rathaus oder Bauhof.\nFußball: Jugendzentrum oder Verein. Hund: Polizei oder Ordnungsamt im Rathaus.\n\nJede Lösung mit gutem Grund zählt.\nBezahlt wird im Modell von der Gemeinde, die Polizei vom Bundesland."
+   },
+   {
+    "id": "k6",
+    "name": "Zahlerkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Große Firma: Ich zahle Gewerbesteuer. Lege 4 Chips.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Familie mit Haus: Ich zahle Grundsteuer. Lege 3 Chips.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Einkaufende: Beim Einkauf zahle ich Steuer. Ein Teil geht an die Gemeinde. Lege 2 Chips.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Frau mit neuem Ausweis: Ich zahle eine Gebühr. Lege 1 Chip.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Ausgabenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Feuerwehr: 2 Chips. Muss sein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schule und Kita: 2 Chips. Muss sein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Straßen: 1 Chip. Muss sein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bücherei: 2 Chips. Halb so oft offen: 1 Chip.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schwimmbad: 2 Chips. Halb so oft offen: 1 Chip.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Spielplatz: 1 Chip.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Lösung Geldrunde und Tafelbild",
+    "art": "text",
+    "text": "Die Zahlen sind erfunden und vereinfacht.\n\n10 Chips: Feuerwehr 2, Schule und Kita 2, Straßen 1, Bücherei 2, Schwimmbad 2, Spielplatz 1.\n6 Chips: Muss sein: Feuerwehr, Schule und Kita, Straßen. Das sind 5 Chips.\nDer letzte Chip: Spielplatz, Bücherei halb oder Schwimmbad halb.\nJede der drei Wahlen ist richtig, wenn die Gruppe sie begründet.\n\nTafel: Das muss bleiben, weil …     Dann fehlt … für …"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Chip kommt zurück",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Ein neuer Laden öffnet. Die Gemeinde hat wieder einen Chip mehr. Wofür?“\nLässt zwei Vorschläge begründen und dann per Handzeichen abstimmen.\nFragt: „Wie geht es denen, die überstimmt wurden?“",
+   "kinder": "Schlagen vor: „Das Schwimmbad wieder öfter, weil man dort schwimmen lernt.“\nStimmen ab und zählen die Hände.\nÜberlegen: „Beim nächsten Geld sind die anderen dran.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Chip, Ausgabenkarten an der Tafel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen schnell entscheiden. Die Kinder erleben, dass nach dem Begründen oft abgestimmt werden muss und dass eine Mehrheit nicht alle zufrieden macht."
+  },
+  "dida": {
+   "exemplar": "Der Modellort steht für jede Gemeinde, in der Einrichtungen verschiedene Anliegen aufnehmen und aus einer gemeinsamen Kasse leben. Am Weg eines Boten lässt sich Zuständigkeit erfahren, an der Kasse die Knappheit. Beides kehrt in Klasse 3 und 4 bei Gemeinderat und Wahlen wieder.",
+   "gegenwart": "Bücherei, Spielplatz, Schwimmbad und Schule nutzen die Kinder selbst oder kennen sie vom Vorbeigehen. Dass hinter jedem Haus Menschen arbeiten und jemand dafür bezahlt, liegt nicht offen. Eine defekte Laterne oder eine volle Tonne kennen viele aus der eigenen Straße.",
+   "zukunft": "Wer weiß, dass Anliegen eine zuständige Stelle haben, traut sich später eher nachzufragen. Die Erfahrung, dass Geld nicht für alles reicht, bereitet das Verstehen von Entscheidungen im Gemeinderat vor.",
+   "struktur": "Anliegen und Einrichtung gehören über eine Aufgabe zusammen. Die Einrichtungen leben von Einnahmen vieler, und weniger Einnahmen zwingen zur Auswahl. Manches muss die Gemeinde leisten, anderes kann sie kürzen.",
+   "zugang": "Die kaputte Lampe ist ein kleiner, naher Fall, bei dem man nicht sofort weiß, wen man fragt. Gebaute Häuser und Botengänge machen Einrichtungen zu Orten, zu denen man hingeht. Die Chips lassen das Geld sichtbar schwinden.",
+   "bildung": "Bildungsinhalt ist, dass das Zusammenleben Einrichtungen braucht, die alle mittragen, und dass über ihre Ausstattung entschieden werden muss. Die Kinder erfahren, dass ein eigenes Anliegen gehört werden kann und dass Entscheidungen für manche Nachteile haben.",
+   "reduktion": "Zwölf Einrichtungen und sechs Ausgaben stehen für eine viel größere Vielfalt. Die Chips sind gleich viel wert und frei verwendbar, in Wirklichkeit sind Gebühren meist an einen Zweck gebunden, und Länder und Bund zahlen mit. Der Grundgedanke einer gemeinsamen, begrenzten Kasse bleibt richtig.",
+   "lernaufgabe": "„Bringt jedes Anliegen zur richtigen Stelle. Dann entscheidet, was bleibt, wenn das Geld knapper wird.“ Der erste Teil verlangt Zuordnen mit Begründung, der zweite ein Urteil ohne richtige Einheitslösung. Dabei müssen die Kinder an andere denken.",
+   "methodik": "Bauen kommt zuerst, weil jedes Paar dadurch eine Einrichtung genau kennt und im Botengang als Amt Auskunft geben kann. Der Rundgang verbindet beides. Die Geldrunde steht am Ende, denn erst wer die Häuser kennt, spürt, was eine Kürzung bedeutet. Ein Arbeitsblatt zum Verbinden wäre schneller, ließe aber keine Rückfrage zu.",
+   "diff": "Alle bauen, bringen Anliegen und entscheiden. Basis malt das Zeichen ab, zieht bei Bedarf eine leichtere Karte und nennt, was bleiben soll. Erweitert schreibt den Bezahlsatz, bearbeitet Zwei-Stellen-Fälle und erklärt, wem eine Kürzung schadet. Die Lehrkraft entscheidet beim Botengang, wem sie eine Zweistellen-Karte gibt.",
+   "schwierig": "Für fast alles wird die Polizei genannt: fragen, ob jemand in Gefahr ist. Beim Bauen wird nur verziert: auf Schild, Tür und Zeichen zeigen und die Restzeit nennen. „Die Gemeinde hat doch Geld“: die Kasse öffnen lassen und fragen, woher der nächste Chip kommen soll.",
+   "momente": "Als Bote: Geht das Kind gezielt zum Haus und nennt sein Anliegen verständlich? Als Amt: Begründet es „nicht bei mir“? In der Geldrunde: Nennt ein Kind jemanden, dem die Kürzung schadet, oder nur den eigenen Wunsch?"
+  }
+ },
+ "blaetter": []
+}

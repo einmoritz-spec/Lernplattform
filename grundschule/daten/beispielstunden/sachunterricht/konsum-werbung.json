@@ -114,12 +114,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt die Anzeige für fünf Sekunden und deckt sie wieder ab.\nFragt: „Was hast du dir gemerkt? Was hättest du jetzt gern?“\nZeigt die Anzeige wieder und fragt: „Wer hat diese Anzeige gemacht, und was will er von dir?“\nHält die Forscherfrage fest: Wie bringt Werbung uns dazu, etwas haben zu wollen?",
+    "lehrer": "Zeigt die vergrößerte Anzeige für fünf Sekunden und deckt sie wieder ab.\nFragt: „Was hast du dir gemerkt? Was hättest du jetzt gern?“\nZeigt die Anzeige wieder und fragt: „Wer hat diese Anzeige wohl gemacht, und was will er von dir?“\nHält die Forscherfrage fest: Wie bringt Werbung uns dazu, etwas haben zu wollen?\nSagt: „Am Ende entscheidest du, ob du kaufen würdest.“",
     "kinder": "Nennen Stern, Sammelkarte, Farben oder „Nur diese Woche“.\nSagen, was sie gern hätten, zum Beispiel „die Karte“.\nBenennen, dass etwas verkauft werden soll und für wen die Anzeige wohl ist.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Anzeige „Knusper-Sterne“ groß projiziert"
+      "name": "Anzeige „Knusper-Sterne“ auf A3"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der kurze Blick zeigt, was Werbung in Sekunden schafft: Manches bleibt hängen, Wünsche entstehen. Die Kinder erleben die Wirkung, bevor sie sie untersuchen."
@@ -139,7 +144,7 @@
      1,
      2
     ],
-    "lehrer": "Teilt das Detektivblatt aus und erklärt: Kreist in der Anzeige ein, womit sie euch lockt, und schreibt in die Tabelle, was ihr dabei wollen oder fühlen sollt.\nHängt die Tricksammlung auf: Figur, Farben, Zeitdruck, Sammeln, „Alle machen es“, Versprechen.\nFragt Paare: „Warum steht da: Nur diese Woche?“\nGibt schnellen Paaren die Sternaufgabe 5 zur Influencerin auf Seite 2.",
+    "lehrer": "Teilt das Detektivblatt aus und erklärt: „Kreist in der Anzeige ein, womit sie euch lockt. Schreibt in die Tabelle, was ihr dabei wollen oder fühlen sollt.“\nHängt die sechs Trickkarten auf und klärt jede mit einem Satz.\nFragt Paare: „Warum steht da: Nur diese Woche?“\nGibt schnellen Paaren Aufgabe 5 zur Influencerin auf Seite 2.",
     "kinder": "Schreiben zuerst allein, was verkauft wird und für wen.\nMarkieren zu zweit Stellen und benennen die Tricks, zum Beispiel „Zeitdruck: Ich denke, ich muss schnell kaufen“.\nSchnelle Paare finden weitere Tricks und bearbeiten Aufgabe 5.",
     "medien": [
      {
@@ -147,8 +152,14 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Plakat „Tricksammlung“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Trickkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfänge"
      },
      {
       "typ": "werkz",
@@ -165,6 +176,16 @@
      "Fertig, wenn zwei Tricks in der Tabelle stehen.",
      "Vergleicht eure Tabelle mit einem anderen Paar.",
      "Detektivblatt „Knusper-Sterne“, Aufgaben 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt zu Aufgabe 1 „Verkauft wird …“ und „Die Anzeige ist für …“, sucht zwei Tricks mit den Trickkarten und trägt sie ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Findet mindestens drei Tricks, schreibt zu jedem den Wunsch und bearbeitet danach Aufgabe 5 zur Influencerin."
+     }
     ]
    },
    {
@@ -182,19 +203,25 @@
      2,
      3
     ],
-    "lehrer": "Sammelt Tricks an der Tafel und fragt: „Welchen Wunsch soll er wecken?“\nZeigt die Kästchen mit den Angaben von der Packung und vom Regal und fragt: „Was verrät die Anzeige nicht?“\nFragt: „Ist die Anzeige eine Auskunft, der du allein vertrauen kannst?“ und hält fest: Werbung will, dass wir kaufen. Sie zeigt vor allem das Schöne.",
-    "kinder": "Nennen Tricks und Wünsche.\nLesen auf Seite 2 die Angaben und schreiben zu Aufgabe 3 auf, was die Anzeige verschweigt.\nVergleichen Anzeige und Packung: Zucker steht weit vorn, der Preis ist nirgends zu sehen.\nFolgern, dass man nachlesen und vergleichen muss.",
+    "lehrer": "Sammelt Tricks an der Tafel und fragt: „Welchen Wunsch soll er wecken?“\nLässt auf Seite 2 den Kasten mit den Angaben lesen. Erklärt: „Zutaten stehen nach der Menge geordnet. Was vorn steht, ist am meisten drin.“\nFragt: „Was verrät die Anzeige nicht?“ Die Paare schreiben zu Aufgabe 3.\nFragt: „Reicht die Anzeige, um gut zu entscheiden?“ und hält fest: Werbung will, dass wir kaufen. Sie zeigt vor allem das Schöne.",
+    "kinder": "Nennen Tricks und Wünsche.\nLesen die Angaben und finden den Zucker an zweiter Stelle.\nSchreiben zu Aufgabe 3 auf, was die Anzeige verschweigt, und vergleichen mit dem anderen Paar am Tisch.\nFolgern, dass man nachlesen und vergleichen muss.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild „Trick und Wunsch“"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Trickkarten"
      }
     ],
-    "kommentar": "Der Vergleich mit den Angaben auf der Packung stellt die Vorstellung in Frage, Werbung sei eine neutrale Information. Das Tafelbild ordnet Trick und Wunsch."
+    "kommentar": "Erst die Gegenüberstellung mit den Angaben macht sichtbar, was eine Anzeige weglässt. Die Regel zur Reihenfolge der Zutaten gibt den Kindern ein Werkzeug, das sie an jeder Packung benutzen können."
    },
    {
     "phase": "Reflexion",
@@ -211,19 +238,24 @@
     "tz": [
      4
     ],
-    "lehrer": "Fragt: „Kaufst du die Knusper-Sterne? Denk an die Frage: Brauche ich das wirklich, und jetzt?“\nBittet um die Antwort auf dem Blatt und lässt einige vorlesen.\nGibt eine Beobachtungsaufgabe: „Findet zu Hause eine Werbung und nennt einen Trick.“",
-    "kinder": "Schreiben ihre Entscheidung mit Begründung auf und zeigen mit dem Daumen, ob sie nun genauer hinsehen.\nLesen Begründungen vor, auch unterschiedliche.",
+    "lehrer": "Fragt: „Kaufst du die Knusper-Sterne? Denk an die Frage: Brauche ich das wirklich, und jetzt?“\nBittet um die Antwort bei Aufgabe 4 und lässt Kinder mit verschiedenen Entscheidungen vorlesen.\nGeht zurück zur Forscherfrage: „Nenne einen Trick und den Wunsch, den er weckt.“\nDaumenprobe: „Ich schaue jetzt genauer hin.“\nBietet an: „Wer mag, sucht zu Hause eine Werbung und bringt den Namen eines Tricks mit.“",
+    "kinder": "Schreiben ihre Entscheidung mit Begründung auf.\nLesen Begründungen vor, auch unterschiedliche.\nAntworten zum Beispiel: „Die Sammelkarte: Ich will alle haben.“\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Entscheidung bleibt bei den Kindern. Unterschiedliche Antworten sind erlaubt, solange der Grund stimmt. Das Zuhause wird nur freiwillig einbezogen."
    }
   ],
-  "material": "Anzeige „Knusper-Sterne“ groß zum Zeigen\nArbeitsblatt „Werbedetektive“ je Kind, Buntstifte, Satzanfänge an der Tafel\nPlakat „Tricksammlung“ mit Figur, Farben, Zeitdruck, Sammeln, „Alle machen es“, Versprechen\nTafelbild „Trick und Wunsch“, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht: Werbung ist gemacht, um Wünsche zu wecken und zum Kaufen zu bringen. Taschengeld, Weg der Ware und Nachhaltigkeit folgen in eigenen Stunden.\n– Die Anzeige, das Produkt und die Packung sind erfunden. Keine Markenvergleiche, niemand muss erzählen, was zu Hause gekauft wird.\n– Mögliche Funde in der Anzeige: lachende Sternfigur, kräftige Farben, „Nur diese Woche“, „Alle Kinder lieben sie“, Sammelkarte, „stark wie ein Held“, winzige Zeile zu den Zutaten.\n\nDifferenzierung\n– Basis: zwei Tricks, Wortspeicher, Satzanfänge, Zeigen statt Schreiben bei Aufgabe 1.\n– Erweitert: drei und mehr Tricks, Sternaufgabe zur Influencerin, Vorschlag gegen den Sammeldruck.\n– Sprache: Werbung, Zielgruppe, Zutaten und Influencerin werden mit Bild erklärt.\n\nWenn die Zeit knapp wird\n– Die Sternaufgabe zur Influencerin entfällt und wird zur Frage der nächsten Stunde.",
+  "material": "1 Anzeige auf A3\n24 Arbeitsblätter „Werbedetektive“\nBuntstifte\nKlebeband oder Magnete, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Die Influencerin wird zur Frage der nächsten Stunde, Aufgabe 6 entfällt.\n– Paare finden keine Tricks: gemeinsam auf den roten Kasten zeigen und fragen, was er mit einem macht.\nErwartete Ergebnisse\n– Figur, kräftige Farben, „Nur diese Woche“, „Alle Kinder lieben sie“, Sammelkarte, „stark wie ein Held“, winzige Zeile zu den Zutaten.\n– Nicht genannt werden Zucker, Preis und dass nur eine Karte in der Packung ist.\nOrganisation und Rücksicht\n– Anzeige, Produkt, Packung und Influencerin sind erfunden.\n– Keine Markenvergleiche. Niemand muss erzählen, was zu Hause gekauft wird.",
   "sachanalyse": "Ziel und Wirkung von Werbung\n– Werbung soll Kaufentscheidungen beeinflussen [[prsu13 36]]\n– Zu untersuchen sind Ziele, Zielgruppe und Wirkung der Werbung auf Wünsche und Käufe [[lpslsa26 29]]\n– Leitfragen: Was will die Werbung verkaufen, welche Gefühle und Wünsche soll sie wecken, würden wir es kaufen [[gvs 18]]\n– Werbung für Kinder zeigt überwiegend Lebensmittel mit viel Zucker und Fett, bunt verpackt, mit Spielzeugbeilagen oder Sammelkarten [[mle 2]]\nTricks und digitale Werbung\n– Werben Influencerinnen und Influencer gegen Geld für Produkte, muss das gleich zu Beginn deutlich erkennbar sein [[vzinflu]]\n– Zu den Werbetricks gehören persönliche Empfehlungen, Produktplatzierungen und Affiliate-Links [[vzgeld]]\nBewusst entscheiden\n– Vor dem Kauf hilft die Frage: Brauche ich das wirklich, und brauche ich es jetzt [[vzgeld]]\n– Eine bewusste Kaufentscheidung prüft, ob man etwas wirklich braucht und ob es seinen Preis wert ist [[gvs 17]]\n– Kinder lernen, Bedürfnisse von Wünschen zu unterscheiden [[prsu13 35]]",
   "lernvoraussetzungen": "Die Kinder sehen täglich Werbung und wissen, dass man Dinge mit Geld kauft. Dass Werbung absichtlich Gefühle und Wünsche anspricht, ist vielen nicht bewusst. Kurze Texte lesen und zu zweit arbeiten ist bekannt.",
   "lv": {
@@ -293,7 +325,137 @@
    "Der Schüler kann mit Hilfe der Tricksammlung nachvollziehbar Werbetricks in der Anzeige markieren.",
    "Der Schüler kann im Vergleich von Anzeige und Packungsangaben mit eigenen Worten erklären, warum Werbung keine neutrale Information ist.",
    "Der Schüler kann mit der Frage „Brauche ich das wirklich, und jetzt?“ begründet eine eigene Kaufentscheidung zu den Knusper-Sternen treffen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die ehrliche Anzeige",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Präsentation"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Stellt euch vor, ein Gesetz verlangt: Auf der Anzeige steht alles, was man vor dem Kauf wissen will. Schreibt zwei Sätze dazu.“\nWeist auf Aufgabe 6 hin und lässt zwei Paare vorlesen.\nFragt: „Würdet ihr jetzt noch gleich viel Lust haben? Warum?“",
+   "kinder": "Schreiben zu zweit zum Beispiel: „Viel Zucker. In jeder Packung ist nur eine Karte.“\nLesen vor und vergleichen die Wirkung mit der ersten Anzeige.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Entscheidung früh begründet ist. Wer die fehlenden Angaben selbst in die Anzeige schreibt, wendet den Unterschied zwischen Werbung und Auskunft an."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Trickkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28'/><circle cx='23' cy='26' r='3' fill='black'/><circle cx='41' cy='26' r='3' fill='black'/><path d='M19 40q13 14 26 0'/></svg>",
+      "v": "Figur"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:malen",
+      "v": "Farben"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:warten",
+      "v": "Zeitdruck"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:holen",
+      "v": "Sammeln"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:gruppe",
+      "v": "Alle machen es"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:sprechen",
+      "v": "Versprechen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie bringt Werbung uns dazu, etwas haben zu wollen?\n\nTrick                Wunsch\nZeitdruck            schnell kaufen\nSammelkarte          alle 12 haben\n„Alle Kinder“        dazugehören\nHeld                 stark sein\nFigur und Farben     Spaß haben\n\nAnzeige: zeigt das Schöne. Packung: sagt mehr.\nVor dem Kauf: Brauche ich das wirklich, und jetzt?"
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "r": "",
+      "bild": "",
+      "v": "Verkauft wird …"
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "Die Anzeige ist für …"
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "Ich soll denken: …"
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "Ich kaufe (nicht), weil …"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Die Anzeige (Blatt Seite 1) auf A3 vergrößern und die Aufgaben darunter abdecken",
+    "tage": 1
+   },
+   {
+    "t": "Arbeitsblatt für 24 Kinder doppelseitig kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Trickkarten und Satzanfänge drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Anzeige für die Knusper-Sterne steht für Kinderwerbung, die ein Essen mit Figur, Farbe, Sammelkarte und Eile verbindet. Die Fragen an sie, was wird verkauft, für wen und mit welchem Wunsch, passen auch auf einen Spot, ein Plakat oder ein Video.",
+   "gegenwart": "Drittklässler begegnen Werbung auf Packungen, im Fernsehen und in Videos und wünschen sich oft die Zugabe mehr als das Essen. Dass jemand diese Wünsche mit Absicht weckt, haben viele noch nicht bedacht.",
+   "zukunft": "Wer Absicht und Mittel einer Anzeige benennen kann, prüft später auch Empfehlungen in Videos, Angebote im Netz und Nachrichten, die etwas verkaufen wollen. In Klasse 4 kommen Preise, Budget und die Folgen des Kaufens dazu.",
+   "struktur": "Werbung hat einen Absender mit einem Ziel, sie wählt eine Zielgruppe und setzt Mittel ein, die Wünsche wecken. Was sie zeigt, wählt sie aus, deshalb fehlt anderes. Erst der Vergleich mit einer zweiten Quelle macht die Lücke sichtbar.",
+   "zugang": "Fünf Sekunden Anzeige genügen, damit Stern oder Karte im Kopf bleiben. Die Kinder spüren den Wunsch zuerst und untersuchen ihn dann. Die erfundene Marke erlaubt Kritik, ohne ein Lieblingsprodukt anzugreifen.",
+   "bildung": "Die Kinder erfahren, dass Bilder und Sätze gemacht werden, um sie zu etwas zu bewegen. Sie erleben sich als Leser, die nachprüfen können, und als Käufer, die trotz eines Wunsches selbst entscheiden.",
+   "reduktion": "Ausgewählt ist eine gedruckte Anzeige mit sechs Tricks. Preisbildung, Marken, Datensammeln und Kaufrecht bleiben weg. Dass Werbung auch auskunftet, wird nicht bestritten, die Stunde zeigt nur, dass sie dafür allein nicht reicht.",
+   "lernaufgabe": "„Finde heraus, womit die Anzeige dich lockt, was sie dir verschweigt, und entscheide dann.“ Jeder Fund verlangt eine Vermutung über den geweckten Wunsch. Die Entscheidung am Ende ist offen und muss begründet werden.",
+   "methodik": "Die Angaben von der Packung kommen erst nach der Trickjagd, sonst würde das Ergebnis die Untersuchung vorwegnehmen. Allein beginnen, dann zu zweit sorgt dafür, dass jedes Kind eine eigene Beobachtung mitbringt. Eine einzige gemeinsame Anzeige hält das Gespräch bei derselben Sache.",
+   "diff": "Alle benennen Produkt und Zielgruppe, finden Tricks, vergleichen und entscheiden. Die Basis sucht zwei Tricks mit Trickkarten und Satzanfängen, die Erweiterung sucht drei oder mehr, nennt die Wünsche und prüft den Fall mit der Influencerin. Wer nach vier Minuten keine Stelle eingekreist hat, bekommt eine Trickkarte und sucht gezielt danach.",
+   "schwierig": "Ein Kind sagt, Werbung lüge immer: nach einem wahren Satz in der Anzeige fragen. Ein Kind verwechselt Trick und Wunsch: fragen „Was will die Anzeige, dass du dann tust?“. Ein Kind will die Sterne unbedingt: stehen lassen und nach dem Grund fragen, die Entscheidung bleibt seine.",
+   "momente": "Beim Einkreisen: Zeigt das Kind eine bestimmte Stelle oder sagt es nur „alles ist bunt“? Bei Aufgabe 3: Nennt es etwas, das wirklich fehlt? Bei Aufgabe 4: Bezieht sich der Grund auf den eigenen Bedarf oder nur auf die Zugabe?"
+  }
  },
  "blaetter": [
   {
@@ -302,7 +464,8 @@
    "s": {
     "titel": "Werbedetektive",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -380,7 +543,7 @@
      "anw": "Vergleiche Anzeige und Packung. Was verrät die Anzeige nicht?",
      "loesung": "Die Anzeige sagt nichts vom Zucker und vom Preis. Sie zeigt nur das Schöne.",
      "niveau": 2,
-     "z": 3,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -388,15 +551,23 @@
      "anw": "Kaufst du die Knusper-Sterne? Frage dich: Brauche ich das wirklich, und jetzt?",
      "loesung": "Ich kaufe sie nicht, weil ich schon Frühstück zu Hause habe und nur die Karte haben möchte.",
      "niveau": 1,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Die Influencerin Lilo zeigt die Sterne in ihrem Video und bekommt dafür Geld. Was muss man gleich am Anfang sehen? Warum?",
+     "loesung": "Man muss deutlich sehen, dass es Werbung ist. Sonst denken Kinder, Lilo findet die Sterne einfach so gut.",
+     "niveau": 3,
      "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Die Influencerin Mia zeigt die Sterne in ihrem Video und bekommt dafür Geld. Was muss man gleich am Anfang sehen? Warum?",
-     "loesung": "Man muss deutlich sehen, dass es Werbung ist. Sonst denken Kinder, Mia findet die Sterne einfach so gut.",
-     "niveau": 3,
-     "z": 3,
+     "anw": "Die ehrliche Anzeige: Schreibe zwei Sätze, die auch auf der Anzeige stehen müssten.",
+     "loesung": "In den Knusper-Sternen ist viel Zucker. Eine Packung kostet 3,99 € und hat nur eine Sammelkarte.",
+     "niveau": 2,
+     "z": 5,
      "lin": "",
      "typ": "aufgabe"
     }

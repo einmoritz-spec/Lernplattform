@@ -1,0 +1,516 @@
+{
+ "thema": "sachunterricht/schall",
+ "titel": "Hasenohren aus Papier: Wer hört das Ticken am weitesten?",
+ "kurz": "Die Kinder bauen Ohrtrichter, gehen mit und ohne sie auf eine tickende Uhr zu und vergleichen, wo sie das Ticken zuerst hören.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "In Versuchen erfahren, was das Ohr leistet und wie eine große Ohrmuschel beim Hören hilft",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf Schall"
+   }
+  },
+  "kinderziel": "Heute baue ich mir große Ohren und prüfe, ob ich damit weiter höre.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Gehen auf die tickende Uhr zu",
+     "mass": "still und aufmerksam",
+     "inhalt": "die Stelle, an der das Ticken zu hören ist,",
+     "op": "anzeigen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Stehenbleiben, die Partnerin oder der Partner legt die Klammer",
+     "erw": "durch Stehenbleiben und Zählen der Schritte bis zur anderen Klammer"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus Tonpapier",
+     "mass": "sorgfältig",
+     "inhalt": "zwei Ohrtrichter",
+     "op": "bauen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "aus vorgeschnittenen Vierteln mit fertigen Klebestreifen und Hilfe beim Halten",
+     "erw": "ein großes und ein kleines Paar, mit einer Vermutung, welches weiter reicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den zwei Klammern",
+     "mass": "richtig",
+     "inhalt": "die Entfernung ohne und mit Trichtern",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen: Diese Klammer liegt weiter weg",
+     "erw": "mit „weiter als“ und der Zahl der Schritte dazwischen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der eigenen Trichter",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass eine größere Öffnung mehr Schall zum Ohr lenkt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Der Trichter fängt mehr Schall ein.“",
+     "erw": "mit einem Satz mit „weil“ und dem Vergleich zur Ohrmuschel"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo tickt es?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Versteckt vor der Stunde eine tickende Küchenuhr. Sagt: „Wir werden mucksmäuschenstill. Zeigt mit dem Finger dorthin, wo ihr es hört.“\nHolt die Uhr hervor und stellt sie auf einen Stuhl.\nZeigt das Hasenbild: „Warum hat der Hase wohl so große Ohren?“\nSammelt Vermutungen und lässt jedes Kind die eigene Ohrmuschel mit den Fingern nachfahren.\nSagt: „Heute bauen wir uns größere Ohren und prüfen, ob sie helfen.“",
+    "kinder": "Lauschen und zeigen.\nVermuten: „Damit er den Fuchs hört.“ „Weil er lauschen muss.“\nFahren am Rand des Ohres entlang und sagen: „Meins ist wie eine Schale.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Hasenfrage"
+     },
+     {
+      "typ": "frei",
+      "name": "1 mechanische Küchenuhr, die hörbar tickt"
+     }
+    ],
+    "kommentar": "Das Suchen mit dem Finger macht das Ohr als Fänger spürbar. Der Hase liefert die Frage, die am Ende mit den eigenen Trichtern beantwortet wird."
+   },
+   {
+    "phase": "Erste Runde: Nur mit meinen Ohren",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt die Uhr auf einen Stuhl in die Mitte einer langen Hallenwand. Klebt 12 Bahnen, die wie Sonnenstrahlen im Halbkreis auf die Uhr zulaufen, jede mit einem Anfangsstrich 8 Meter vor der Uhr.\nTeilt die Paare: A hört, B legt die Klammer. Sagt: „Geh ganz langsam. Wenn du das Ticken hörst, bleib stehen. Schau nur auf den Boden und entscheide selbst.“\nLässt zuerst alle Kinder A gehen, danach alle Kinder B. Die anderen sitzen still hinter den Anfangsstrichen.\nDie Klammern bleiben liegen.",
+    "kinder": "Kinder A gehen leise und langsam auf ihrer Bahn los und bleiben stehen.\nKinder B legen eine rote Klammer vor die Füße und setzen sich wieder.\nDann gehen die Kinder B, und die Kinder A legen ihre rote Klammer.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten Ohr und Klammer"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Bahnen aus Klebeband, 24 rote Wäscheklammern"
+     }
+    ],
+    "kommentar": "Alle Bahnen sind gleich weit von der Uhr entfernt, und jedes Kind vergleicht nur seine eigenen Klammern. Die Klammer macht aus dem Gehörten eine sichtbare Stelle am Boden.",
+    "auftrag": [
+     "9 Minuten",
+     "Geh leise auf die Uhr zu und bleib stehen, wenn du sie hörst.",
+     "Zu zweit: ein Ohr, eine Klammer",
+     "Ein Kind legt die Klammer, die Lehrkraft gibt das Zeichen",
+     "Fertig, wenn beide Kinder eine rote Klammer haben.",
+     "Die Klammer liegt am Boden und bleibt.",
+     "Erste Runde"
+    ]
+   },
+   {
+    "phase": "Ohren bauen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht einen Trichter vor: Viertelstück rollen, spitzes Ende mit kleiner Öffnung, drei Klebestreifen.\nVerteilt je Paar Zuschnitte und fertige Klebestreifen und sagt: „Ein Kind rollt, das andere klebt. Dann tauscht ihr.“\nPrüft bei jedem Kind, dass das kleine Loch offen ist.\nSagt und zeigt die Regel: „Der Trichter wird ans Ohr gehalten, nie hineingesteckt. Niemand ruft hinein.“",
+    "kinder": "Rollen, halten fest und kleben.\nHalten den Trichter hinter das Ohr, die weite Öffnung nach vorn, und lauschen.\nSprechen die Regel nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bauplan"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regelkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "48 große Zuschnitte aus Tonpapier, 24 kleine Zuschnitte, Klebestreifen, 1 Stift je Paar für den Namen"
+     }
+    ],
+    "kommentar": "Jedes Kind baut sein eigenes Paar und trägt es später selbst. Die vorgeschnittene Form sorgt dafür, dass das Bauen gelingt und die Zeit zum Ausprobieren bleibt.",
+    "auftrag": [
+     "12 Minuten",
+     "Baue zwei Ohrtrichter.",
+     "Zu zweit, einer hält, einer klebt",
+     "Bauplan mit Bildern, Lehrkraft",
+     "Fertig, wenn zwei Trichter halten und das Loch offen ist.",
+     "Probier sie am Ohr aus, ohne hineinzurufen.",
+     "Ohren bauen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt Zuschnitte mit vorgezeichneter Klebelinie und fertigen Klebestreifen und baut das große Paar."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut das große Paar und dazu ein kleines Paar und vermutet, mit welchem die Uhr weiter zu hören ist."
+     }
+    ]
+   },
+   {
+    "phase": "Zweite Runde: Mit großen Ohren",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Lässt die Kinder die Trichter mit beiden Händen halten, weite Öffnung nach vorn.\nStartet wie in Runde 1, die Partner legen blaue Klammern.\nFragt beim Zurückgehen: „Wo liegt deine blaue Klammer? Vor oder hinter der roten?“",
+    "kinder": "Gehen erneut los und bleiben stehen, wenn sie das Ticken hören.\nDie Partner legen die blaue Klammer.\nVergleichen: „Die blaue liegt weiter weg.“ Kinder mit zwei Paaren testen auch die kleinen Ohren.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 blaue Wäscheklammern, die Trichter"
+     }
+    ],
+    "kommentar": "Gleiche Uhr, gleiche Bahn, gleiche Person, nur die Ohren ändern sich. So sehen die Kinder, was die Trichter bewirken.",
+    "auftrag": [
+     "8 Minuten",
+     "Geh noch einmal los und vergleiche die Klammern.",
+     "Zu zweit mit denselben Rollen",
+     "Rote Klammer als Vergleich",
+     "Fertig, wenn jedes Kind eine blaue Klammer hat.",
+     "Zeige auf beide Klammern.",
+     "Zweite Runde"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Geht mit den großen Trichtern und zeigt, welche Klammer weiter von der Uhr liegt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Geht mit beiden Paaren, zählt die Schritte zwischen roter und blauer Klammer und prüft die eigene Vermutung."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Haben die Ohren geholfen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt alle auf die Klammern schauen: „Bei wem liegt die blaue weiter weg? Bei wem nicht?“\nFragt: „Was macht der große Trichter mit dem Ticken?“\nHält einen Trichter ans Ohr und zeigt die weite Öffnung.\nLegt das Hasenbild daneben: „Was würdest du jetzt dem Hasen sagen?“\nSagt: „Ohren sind empfindlich. Nie ins Ohr rufen, nichts hineinstecken.“\nDaumenprobe: „Ich weiß, warum die Trichter helfen.“",
+    "kinder": "Zählen die Daumen oder Finger.\nSagen: „Die Öffnung ist größer, da geht mehr hinein.“\nAntworten: „Der Hase hat große Ohren, damit er viel einfängt.“\nSprechen die Ohrenregel nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Hasenfrage"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regelkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Blick auf 24 Klammerpaare macht aus vielen Einzelversuchen ein Ergebnis. Abweichungen dürfen stehen bleiben und werden als Anlass zum Wiederholen genommen."
+   }
+  ],
+  "material": "1 laut tickende mechanische Küchenuhr, 1 Stuhl, Klebeband für 12 Bahnen, je 24 rote und blaue Wäscheklammern, Tonpapier für 48 große und 24 kleine Zuschnitte, Klebestreifen, 24 Stifte\nFür die Reserve: die Stifte der Paare",
+  "notizen": "Plan B\n– Keine Halle frei: zwei Gruppen nacheinander im Flur, die andere baut schon.\n– Uhr zu leise: ein Metronom oder eine lautere Uhr, Halbkreis kleiner.\nErwartetes Ergebnis\n– Die meisten blauen Klammern liegen weiter von der Uhr als die roten. Einzelne Ausnahmen entstehen durch Geräusche.\nSicherheit\n– Trichter nur ans Ohr halten, nie in den Gehörgang stecken.\n– Nicht in Trichter rufen oder pfeifen, auch nicht zum Spaß.\n– Langsam gehen, Blick nach vorn, keine Stolperkanten in der Bahn.\n– Kinder mit Hörgerät oder Ohrenschmerzen entscheiden selbst und dürfen Klammern legen und zählen, sie bauen und vergleichen mit.",
+  "sachanalyse": "Wie das Ohr Schall auffängt\n– Die Ohrmuschel fängt den Schall wie ein Trichter auf, der Gehörgang leitet ihn weiter [[kintsch 16]]\n– Zum Außenohr gehören Ohrmuschel, Gehörgang und Trommelfell [[kintsch 15]]\n– Das Trommelfell schwingt mit, die Gehörknöchelchen geben die Schwingung weiter [[kintsch 16]]\n– Schallwellen breiten sich kugelförmig nach allen Seiten aus [[kintsch 18–19]]\nHören bei Menschen und Tieren\n– Elefanten hören tiefere, Hunde, Delfine und Fledermäuse viel höhere Töne als wir [[kintsch 27]]\nOhren schützen\n– Abgebrochene Härchen in der Hörschnecke wachsen nicht nach [[kintsch 23]]\n– Am Ohr schützen Abstand, Ohrstöpsel und Kapselgehörschutz [[kintsch 24]]\nWas Kinder mitbringen\n– Vor allem jüngere Kinder meinen, man höre, weil ein Ton ins Ohr kommt, wissen aber wenig über den Bau des Ohres [[boeschl18 128]]",
+  "lernvoraussetzungen": "Die Kinder können still sein, langsam gehen und auf ein Zeichen stehen bleiben. Kleben mit Klebestreifen gelingt zu zweit. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "leise sein und zuhören",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "mit einem Partner etwas festhalten und kleben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "„näher“ und „weiter“ verstehen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Man hört, weil ein Ton ins Ohr kommt.",
+     "b": [
+      "boeschl18",
+      "128"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgezeichnete Zuschnitte und Hilfe beim Halten",
+     "art": "diff"
+    },
+    {
+     "t": "Zweites kleines Paar und Schritte zählen",
+     "art": "diff"
+    },
+    {
+     "t": "„näher“ und „weiter“ mit Handbewegung vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Halle buchen und Versuch ohne Kinder ausprobieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Gehen auf die tickende Uhr zu still und aufmerksam die Stelle, an der das Ticken zu hören ist, anzeigen.",
+   "Der Schüler kann aus Tonpapier sorgfältig zwei Ohrtrichter bauen.",
+   "Der Schüler kann an den zwei Klammern richtig die Entfernung ohne und mit Trichtern vergleichen.",
+   "Der Schüler kann am Beispiel der eigenen Trichter mit eigenen Worten erklären, dass eine größere Öffnung mehr Schall zum Ohr lenkt."
+  ],
+  "vorher": [
+   {
+    "t": "Turnhalle oder Aula (etwa 16 mal 8 Meter frei) für die ganze Stunde reservieren, sonst einen ruhigen langen Flur",
+    "tage": 7
+   },
+   {
+    "t": "Probelauf: Uhr in etwa 3 bis 6 m hörbar, mit Trichter am Ohr deutlich weiter; sonst andere Uhr oder ruhigeren Raum wählen",
+    "tage": 3
+   },
+   {
+    "t": "48 Viertelkreise mit 21 cm Radius und 24 mit 10 cm Radius aus Tonpapier schneiden, Spitze abschneiden",
+    "tage": 2
+   },
+   {
+    "t": "Klammern in Rot und Blau, Klebestreifen vorreißen, Karten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Hasenfrage",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Warum hat der Hase so große Ohren?",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/feldhase.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten Ohr und Klammer",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ohr",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Klammer",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bauplan",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "1 Zuschnitt nehmen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3'><path d='M14 86 L14 6 A80 80 0 0 1 94 86 Z'/><path d='M14 70 A16 16 0 0 1 30 86' stroke-dasharray='5 4'/></g></svg>"
+     },
+     {
+      "v": "2 Zum Trichter rollen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "3 Festkleben",
+      "r": "",
+      "bild": "zeichen:kleben"
+     },
+     {
+      "v": "4 Das Loch bleibt offen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nie in ein Ohr rufen",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Nichts ins Ohr stecken",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Zwei Klammern\nrot = mit meinen Ohren\nblau = mit großen Ohren\n\nDer Trichter fängt Schall ein und lenkt ihn zum Ohr."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Woher kommt das Klopfen?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind schließt die Augen. Das andere klopft ganz leise mit zwei Stiften vorn, seitlich oder hinten. Zeig, woher es kommt.“\nLässt danach mit einer Hand hinter jedem Ohr probieren: „Ist vorn jetzt leichter zu hören?“",
+   "kinder": "Zeigen mit dem Finger.\nHalten die Hände wie Muscheln und vergleichen vorn und hinten.\nSagen: „Von vorn ist es jetzt lauter.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 2 Stifte"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle früh Klammern gelegt haben. Die Hände sind die einfachste Ohrvergrößerung und zeigen zugleich, dass die Richtung der Öffnung wichtig ist. Ohne die Reserve ist das Ziel erreicht."
+  },
+  "dida": {
+   "gegenwart": "Erstklässler halten die Hand ans Ohr, wenn sie etwas nicht verstehen, und kennen Hasen, Hunde und Katzen mit beweglichen Ohren. Dass die Form des Ohres mit dem Hören zu tun hat, haben sie bisher selten überprüft.",
+   "zukunft": "Dass das Ohr Schall auffängt, bereitet den Hörvorgang vor, den die Kinder später mit Trommelfell und Schnecke beschreiben. Das faire Vergleichen mit und ohne Hilfsmittel ist ein erstes Muster für jedes spätere Experiment.",
+   "struktur": "Schall breitet sich nach allen Seiten aus, deshalb kommt an jeder Stelle nur ein Teil an. Eine größere Öffnung nimmt mehr davon auf und lenkt ihn ins Ohr. Je leiser das Ticken und je weiter weg, desto wichtiger ist diese Vergrößerung.",
+   "exemplar": "Der Papiertrichter steht für alles, was Schall sammelt, von der Ohrmuschel bis zum Hörrohr. Er eignet sich, weil die Kinder ihn selbst bauen und seine Wirkung sofort am eigenen Ohr erleben.",
+   "zugang": "Das versteckte Ticken lässt alle gemeinsam lauschen und zeigen. Die Frage nach den Hasenohren ist für Erstklässler reizvoll, und die eigenen großen Ohren machen die Antwort erlebbar, ohne ein einziges Wort lesen zu müssen.",
+   "bildung": "Bildungsinhalt ist, dass Sinnesorgane Form haben und eine Form etwas bewirkt, was man ausprobieren kann. Die Kinder erfahren, dass man eine Vermutung durch einen Vergleich prüft und dass die eigenen Ohren empfindlich und schützenswert sind.",
+   "reduktion": "Ausgewählt ist nur das Auffangen. Gehörgang, Trommelfell, Gehirn und Frequenzen bleiben weg. „Der Trichter fängt Schall ein“ vereinfacht, dass er Schall bündelt und zum Ohr lenkt. Für den Hasen wird nur vermutet, was sein großes Ohr kann.",
+   "lernaufgabe": "„Baue dir große Ohren und finde heraus, ob du damit die Uhr schon früher hörst als ohne.“ Die Aufgabe verbindet Bauen und Prüfen; die zwei Klammern geben jedem Kind sein eigenes Ergebnis zum Erzählen.",
+   "methodik": "Zuerst wird ohne Hilfsmittel gemessen, damit es einen Vergleich gibt. Alle gehen auf die Uhr zu, denn der Moment des ersten Hörens ist für Sechsjährige leichter zu merken als das Verschwinden beim Weggehen. Die Paare trennen Hören und Klammerlegen, weil beide Hände den Trichter halten. Gebaut wird in Paaren, weil einer das Papier halten muss.",
+   "diff": "Alle hören, bauen und vergleichen. Basis: vorgezeichnete Zuschnitte, ein Paar, Vergleich durch Zeigen. Erweitert: großes und kleines Paar, Vermutung, Schritte zählen. Die Lehrkraft entscheidet beim Kleben: Wer den Trichter nicht zusammenhalten kann, bekommt die Zuschnitte mit Linie und Hilfe beim Halten.",
+   "schwierig": "Ein Kind läuft mit den anderen mit, ohne selbst zu hören: auf den Boden schauen lassen und erneut gehen. Die blaue Klammer liegt näher als die rote: Ruhe prüfen und noch einmal probieren, nicht als Fehler werten. Ein Kind mit Hörgerät: vorher mit ihm klären, ob es mit oder ohne Trichter mitmacht.",
+   "momente": "Beim ersten Gehen: Bleibt das Kind aus eigenem Hören stehen? Beim Bauen: Lässt es das Loch offen? Beim Vergleich: Nennt es die blaue Klammer als die weiter entfernte, und begründet es das mit der größeren Öffnung?"
+  }
+ },
+ "blaetter": []
+}

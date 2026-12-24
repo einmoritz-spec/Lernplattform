@@ -1,0 +1,586 @@
+{
+ "thema": "mathe/zahlenraum-1000",
+ "titel": "Der Plättchen-Zaubertrick: Nenn den Unterschied, ich sehe alles",
+ "kurz": "Die Kinder verschieben ein Plättchen in der Stellenwerttafel, finden die Unterschiede 9, 90 und 99 und erklären damit einen Zaubertrick.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Änderung einer Zahl durch das Verschieben eines Plättchens vorhersagen und mit den Stellenwerten begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahleigenschaften (z. B. Teilbarkeit) und Zahlbeziehungen beschreiben und begründen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Probleme mathematisch lösen"
+  ],
+  "kinderziel": "Ich kann erklären, warum der Unterschied verrät, wohin das Plättchen gewandert ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Stellenwerttafel mit Plättchen",
+     "mass": "vollständig",
+     "inhalt": "alle Verschiebungen zwischen H, Z und E",
+     "op": "untersuchen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "zuerst nur zwischen Nachbarspalten",
+     "erw": "in geplanter Reihenfolge und begründet, dass keine fehlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Würfelmaterial",
+     "mass": "mit den Wörtern Hunderter, Zehner und Einer",
+     "inhalt": "den Unterschied von 9, 90 oder 99",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "für Nachbarspalten",
+     "erw": "auch für 99 aus zwei Schritten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für Tausender und Zehntausender",
+     "mass": "vor dem Legen",
+     "inhalt": "die Änderung einer Verschiebung",
+     "op": "vorhersagen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "zwischen Tausendern und Hundertern",
+     "erw": "zwischen beliebigen Stellen und bei zwei Plättchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vorführen für ein anderes Paar",
+     "mass": "ohne hinzusehen",
+     "inhalt": "aus dem genannten Unterschied die Verschiebung",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der eigenen Unterschiedstabelle",
+     "erw": "auswendig und mit Begründung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ich sehe es durch den Rücken",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt an der Tafel die Stellenwerttafel: 352 aus Plättchen. Dreht sich um.\n„Ein Kind schiebt ein Plättchen in eine andere Spalte und sagt nur, wie sich die Zahl ändert.“\nHört „Die Zahl ist um 90 kleiner“ und sagt: „Du hast ein Plättchen von H nach Z geschoben.“\nWiederholt zweimal mit anderen Kindern.\nFragt: „Zauberei oder kann man das herausfinden?“",
+    "kinder": "Ein Kind schiebt, die anderen rechnen mit.\nStaunen: „Woher weiß sie das?“\nVermuten: „Sie hat gespickt.“ „Jede Zahl gehört zu einer Verschiebung.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Magnetische Stellenwerttafel mit 10 Plättchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vorführen"
+     }
+    ],
+    "kommentar": "Ein Trick, der immer gelingt, verlangt eine Erklärung. Nur der Unterschied wird genannt, nicht die neue Zahl."
+   },
+   {
+    "phase": "Forschen: Alle Verschiebungen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt Blatt und Tafeln: „Start ist immer 352. Verschiebt ein Plättchen. Wie viele Möglichkeiten gibt es?“\nFragt: „Woran merkst du, dass du alle hast?“\nLässt bei Bedarf auf Unterschiede ohne Vorzeichen achten: „Was haben 90 größer und 90 kleiner gemeinsam?“",
+    "kinder": "Legen 352, verschieben ein Plättchen, schreiben die neue Zahl und den Unterschied.\nFinden sechs Wege.\nEntdecken: 9, 90, 99, jeweils größer und kleiner.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar Stellenwerttafel und 10 Plättchen"
+     }
+    ],
+    "kommentar": "Die Tabelle macht sichtbar, dass jeder der sechs Unterschiede nur einmal vorkommt. Das ist der Grund, warum der Trick geht.",
+    "auftrag": [
+     "12 Minuten",
+     "Findet alle Wege, ein Plättchen zu verschieben.",
+     "Zu zweit: eins schiebt, eins rechnet, dann Wechsel",
+     "Stellenwerttafel mit Plättchen",
+     "Fertig, wenn sechs verschiedene Zeilen stehen.",
+     "Unterschiede nachrechnen",
+     "Tabelle auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schiebt zuerst nur zwischen Nachbarspalten (H und Z, Z und E) und rechnet nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant die Reihenfolge nach der Startspalte und begründet schriftlich, warum es nicht mehr als sechs Wege geben kann."
+     }
+    ]
+   },
+   {
+    "phase": "Erklären: Was geschieht mit den Stücken?",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Warum ist es immer 90, egal welche Zahl ihr habt?“\nGibt jedem Paar Würfelmaterial.\nSammelt Erklärungen: „Aus der Platte wird eine Stange. Von 10 Stangen bleibt 1.“\nSchreibt den Merksatz an und ergänzt: „9, 90 und 99 sind durch 9 teilbar.“",
+    "kinder": "Legen eine Platte und eine Stange nebeneinander.\nErklären dem Partnerkind, dann der Klasse.\nSagen: „Es fehlen 9 Stangen, das sind 90.“\nPrüfen 99 als 90 und 9.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Platte, 2 Stangen, 2 Einer"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Merksatz"
+     }
+    ],
+    "kommentar": "Am Material sieht man, dass nur der Wert des einen Plättchens sich ändert und alle anderen bleiben. Das gilt für jede Startzahl.",
+    "auftrag": [
+     "10 Minuten",
+     "Erklärt, warum bei H nach Z immer 90 fehlen.",
+     "Erst zu zweit, dann in der Klasse",
+     "Würfelmaterial",
+     "Fertig, wenn ihr es ohne Zettel sagen könnt.",
+     "Das Nachbarkind kann es wiederholen",
+     "Erklärung auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Platte und Stange aufeinander und zählt die fehlenden Stangen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt auch, warum H nach E 99 ergibt und warum alle Unterschiede durch 9 teilbar sind."
+     }
+    ]
+   },
+   {
+    "phase": "Übertragen und vorführen",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Sagt erst voraus: Was passiert von T nach Z? Dann prüft.“\nZeigt, wie zwei Paare zusammengehen: ein Paar führt vor, eins schiebt. Danach wird getauscht.\nHört zu und fragt: „Warum weißt du es?“",
+    "kinder": "Rechnen Vorhersagen auf dem Blatt, legen zur Kontrolle.\nFühren sich den Trick gegenseitig vor, eins dreht sich um.\nSchreiben auf die Erklärkarte, warum es klappt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zauberkarten"
+     }
+    ],
+    "kommentar": "Die Vorhersage kommt vor dem Legen, so wird aus dem Muster eine Regel. Beim Vorführen muss das Kind sie anwenden.",
+    "auftrag": [
+     "9 Minuten",
+     "Sagt voraus, prüft und führt den Trick vor.",
+     "Zwei Paare zusammen",
+     "Eigene Tabelle",
+     "Fertig, wenn jedes Paar einmal gezaubert hat.",
+     "Das andere Paar kontrolliert an der Tafel",
+     "Vorhersagen und Erklärkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Führt den Trick mit der eigenen Tabelle vor, nur mit H, Z und E."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zaubert mit fünfstelligen Zahlen und prüft an Aufgabe 4, warum bei zwei Plättchen der Unterschied den Weg nicht mehr verrät."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wann versagt der Zauber?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sagt: „Ein Kind schiebt zwei Plättchen und sagt: um 99 kleiner. Kann ich dann noch zaubern?“\nSammelt beide Wege.\nLässt den Merksatz mit eigenen Worten sagen.\nDaumenprobe zum Kinderziel.",
+    "kinder": "Überlegen: „Es kann H nach E sein. Oder H nach Z und Z nach E.“\nAntworten: „Dann weiß man es nicht sicher.“\nSagen den Merksatz und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Merksatz"
+     }
+    ],
+    "kommentar": "Die Grenze des Tricks schärft, worauf er beruht: auf genau einem verschobenen Plättchen."
+   }
+  ],
+  "material": "Magnetische Stellenwerttafel mit 10 Plättchen\nJe Paar: Stellenwerttafel bis ZT, 10 Plättchen und Ersatz, 1 Hunderterplatte, 2 Zehnerstangen, 2 Einerwürfel",
+  "notizen": "Plan B\n– Zeit knapp: nur H, Z, E, Vorhersagen als Hausaufgabe.\n– Kein Würfelmaterial: Platte und Stange auf Karopapier zeichnen und schneiden.\nErwartetes Ergebnis\n– Ab 352: 262, 253, 442, 343, 451, 361.\nOrganisation\n– Die Erklärkarte darf nach Hause mitgenommen werden, um den Trick dort vorzuführen.\n– Zahlen wählen, in deren Ausgangsspalte mindestens ein Plättchen liegt.",
+  "sachanalyse": "Stellenwerte und Verschieben\n– Die Stelle einer Ziffer bestimmt, ob sie Einer, Zehner oder Hunderter zählt [[pkbkzl 3]]\n– Dieselbe Ziffer hat an einer anderen Stelle einen anderen Wert, etwa bei 540 und 504 [[pkbkzl 3]]\n– In der Stellentafel kann man Plättchen dazulegen, wegnehmen oder verschieben [[padbenz21 87–88]]\n– Alle Zahlen mit vier Plättchen zu finden vertieft das Stellenwertverständnis [[padbenz21 87–88]]\nDarstellungen verbinden\n– Würfelmaterial und Stellenwerttafel greifen die dekadische Struktur auf und werden mit dem Zahlzeichen verknüpft [[pkbor1000 1]]\n– Die Farbe der Stellenwerte hilft anfangs, später zählt allein die Position [[pkbkzl 3]]\nZur Neun\n– Bei der Neunerreihe bis 90 braucht man stets 9 Teile, weil ein Zehner dazukommt und ein Einer wegfällt [[pkbkzl 12]]",
+  "lernvoraussetzungen": "Stellenwerttafel bis Zehntausender, Subtrahieren mit drei- und vierstelligen Zahlen im Kopf oder halbschriftlich. Das Wort teilbar ist aus dem Einmaleins bekannt. Partnerarbeit ist geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen in der Stellenwerttafel legen und lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Unterschiede zwischen zwei Zahlen berechnen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "eine Vermutung begründet äußern",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein verschobenes Plättchen ändert die Zahl immer um 10."
+    },
+    {
+     "t": "Der Unterschied hängt von der Startzahl ab."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Nachbarspalten mit Material für die Basis, zwei Plättchen für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgabe für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Ein Plättchen wandert von … nach …, die Zahl wird um … größer oder kleiner.“",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfelmaterial je Paar",
+     "art": "material"
+    },
+    {
+     "t": "Vorführen nur im Flüsterton",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Stellenwerttafeln bis ZT auf A4 kopieren und Plättchen abzählen",
+    "tage": 2
+   },
+   {
+    "t": "Den Trick einmal selbst üben: aus den sechs Unterschieden sofort die Verschiebung nennen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vorführen",
+    "art": "text",
+    "text": "Start an der Tafel: 3 H, 5 Z, 2 E (352)\n\n9 kleiner: von Z nach E\n9 größer: von E nach Z\n90 kleiner: von H nach Z\n90 größer: von Z nach H\n99 kleiner: von H nach E\n99 größer: von E nach H"
+   },
+   {
+    "id": "k2",
+    "name": "Merksatz",
+    "art": "text",
+    "text": "Verschiebt man ein Plättchen, ändert sich die Zahl um den Unterschied der beiden Stellenwerte.\n10 − 1 = 9     100 − 10 = 90     100 − 1 = 99\nAlle diese Unterschiede sind durch 9 teilbar."
+   },
+   {
+    "id": "k3",
+    "name": "Zauberkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schiebe ein Plättchen.",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Sag nur: um … größer oder kleiner.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kann die Zahl um 100 wachsen?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Fragt: „Kann man durch das Verschieben eines Plättchens genau 100 mehr bekommen?“\nLässt erst vermuten, dann begründen.\nFragt: „Und mit zwei Plättchen?“",
+   "kinder": "Prüfen: 100 ist nicht durch 9 teilbar, ein Plättchen geht nicht.\nProbieren zwei Plättchen und merken, dass die Änderungen zusammen wieder durch 9 teilbar sind.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Stellenwerttafel und Plättchen"
+    }
+   ],
+   "kommentar": "Die Kinder nutzen die Teilbarkeit als Argument für etwas Unmögliches. Lohnt sich für schnelle Klassen."
+  },
+  "dida": {
+   "exemplar": "Am Verschieben eines Plättchens wird sichtbar, dass eine Zahl aus Wert und Stelle besteht. Die Frage, was eine Veränderung an der Darstellung bewirkt, lässt sich auf alle Stellen und jedes Stellenwertsystem mit Bündeln übertragen.",
+   "gegenwart": "Zaubertricks kennen die Kinder aus Büchern und vom Kindergeburtstag, und einen eigenen vorzuführen ist ein lohnendes Ziel. Stellenwerte begegnen ihnen bei Kontoständen, Einwohnerzahlen und Kilometerständen, wo eine falsche Ziffer viel ändert.",
+   "zukunft": "Aus der Teilbarkeit der Unterschiede wächst die Quersummenregel für die 9 in Klasse 5. Dass Änderungen berechnet werden können, ohne beide Zahlen auszurechnen, ist ein früher Schritt zum Arbeiten mit Termen.",
+   "struktur": "Jedes Plättchen zählt so viel wie seine Spalte. Beim Verschieben geht der alte Wert weg und der neue kommt dazu. Alle übrigen Plättchen bleiben, darum spielt die Startzahl keine Rolle. Zehn, hundert und tausend sind jeweils um eins größer als eine Neunerzahl.",
+   "zugang": "Der Trick gelingt vor den Augen der Klasse und widerspricht der Erwartung. Weil jedes Kind sofort selbst schieben kann, wird aus dem Staunen eine Forschungsfrage.",
+   "reduktion": "Nur ein Plättchen, nur ganze Zahlen. Die Quersumme und ihre Regel bleiben weg. „Durch 9 teilbar“ wird an den Ergebnissen gezeigt, nicht allgemein bewiesen. Die Begründung mit 9 Stangen ist für jede Startzahl richtig.",
+   "methodik": "Zuerst der Trick ohne Erklärung, dann eine feste Startzahl, damit die sechs Fälle vergleichbar sind. Erklärt wird mit Material, bevor Tausender dazukommen, denn die Begründung muss gesichert sein, ehe sie verallgemeinert wird. Vorgeführt wird zuletzt, weil man dafür die Regel im Kopf haben muss.",
+   "diff": "Alle finden Unterschiede und führen vor. Basis: Nachbarspalten, Material, eigene Tabelle beim Zaubern. Erweitert: Vollständigkeit begründen, fünfstellige Zahlen, zwei Plättchen. Die Lehrkraft entscheidet beim Forschen: Wer nach vier Minuten den Unterschied noch nicht rechnet, legt beide Zahlen mit Material.",
+   "schwierig": "Größer und kleiner werden vertauscht: die Richtung mit dem Finger zeigen und vorher und nachher nebeneinander schreiben. Ein Kind legt ein Plättchen dazu statt zu verschieben: Plättchen zählen, es sind immer zehn. Jemand rechnet falsch: beide Zahlen untereinander legen."
+  },
+  "ziele": [
+   "Der Schüler kann an der Stellenwerttafel mit Plättchen vollständig alle Verschiebungen zwischen H, Z und E untersuchen.",
+   "Der Schüler kann mit dem Würfelmaterial mit den Wörtern Hunderter, Zehner und Einer den Unterschied von 9, 90 oder 99 erklären.",
+   "Der Schüler kann für Tausender und Zehntausender vor dem Legen die Änderung einer Verschiebung vorhersagen.",
+   "Der Schüler kann beim Vorführen für ein anderes Paar ohne hinzusehen aus dem genannten Unterschied die Verschiebung bestimmen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zauberforschung",
+   "s": {
+    "titel": "Der Plättchen-Zaubertrick",
+    "groesse": 13,
+    "lin": "5",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Start ist immer **352**. Verschiebe genau ein Plättchen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Von … nach …",
+       "Neue Zahl",
+       "größer oder kleiner?",
+       "Unterschied"
+      ],
+      [
+       "H nach Z",
+       "[262]",
+       "[kleiner]",
+       "[90]"
+      ],
+      [
+       "H nach E",
+       "[253]",
+       "[kleiner]",
+       "[99]"
+      ],
+      [
+       "Z nach H",
+       "[442]",
+       "[größer]",
+       "[90]"
+      ],
+      [
+       "Z nach E",
+       "[343]",
+       "[kleiner]",
+       "[9]"
+      ],
+      [
+       "E nach H",
+       "[451]",
+       "[größer]",
+       "[99]"
+      ],
+      [
+       "E nach Z",
+       "[361]",
+       "[größer]",
+       "[9]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Warum sind es bei H nach Z immer 90?",
+     "loesung": "Aus 100 wird 10. Von 10 Zehnern bleibt einer, 9 Zehner fehlen. Das sind 90.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Sage voraus, dann prüfe: In 4527 wandert ein Plättchen von T nach Z.",
+     "loesung": "Die Zahl wird um 990 kleiner: 3537.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "In 32415 wandert ein Plättchen von E nach ZT. Wie ändert sich die Zahl?",
+     "loesung": "Sie wird um 9999 größer: 42414.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Die Zahl ist um 99 kleiner. Finde einen Weg mit einem und einen mit zwei Plättchen.",
+     "loesung": "Ein Plättchen von H nach E. Oder eines von H nach Z und eines von Z nach E.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Meine Erklärkarte: So geht mein Zaubertrick und darum klappt er.",
+     "loesung": "Beispiel: Sage mir den Unterschied. 90 heißt: zwischen H und Z. Jedes Plättchen zählt so viel wie seine Spalte.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

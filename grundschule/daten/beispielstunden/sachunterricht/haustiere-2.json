@@ -111,20 +111,20 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt aus den Steckbriefen des Themas nebeneinander den freundlichen und den ängstlichen Hund. Die Wörter sind abgedeckt.\nFragt: „Welchen Hund würdest du gern streicheln? Zeig auf ihn und sag, woran du schaust.“\nZeigt den drohenden Hund dazu: „Sein Schwanz ist oben. Freut er sich?“\nSagt: „Niemand muss ein Tier haben. Heute lernen wir ihre Sprache.“ Schreibt an: Was sagt der Schwanz, und was sagt der Rest?",
-    "kinder": "Schauen genau hin.\nAntworten etwa: „Den linken, der guckt nett“, „Die Ohren sind vorn.“\nVermuten, manche sagen „Ja“, andere zeigen auf den starren Blick.\nLesen die Frage gemeinsam.",
+    "lehrer": "Zeigt nebeneinander die Bilder A und B: freundlicher und ängstlicher Hund.\nFragt: „Welchen Hund würdest du gern streicheln? Zeig auf ihn und sag, woran du schaust.“\nLegt Bild C dazu, den drohenden Hund: „Sein Schwanz ist oben. Freut er sich?“\nSagt: „Niemand muss ein Tier haben. Heute lernen wir ihre Sprache.“ Schreibt an: Was sagt der Schwanz, und was sagt der Rest?",
+    "kinder": "Schauen genau hin.\nAntworten etwa: „Den linken, der guckt nett“, „Die Ohren sind vorn.“\nVermuten, manche sagen „Ja“, andere zeigen auf die Zähne.\nLesen die Frage gemeinsam.",
     "medien": [
      {
-      "typ": "thema",
-      "ref": "sachunterricht/haustiere?abschnitt=steckbriefe",
-      "name": "Steckbriefe Körpersprache Hund (freundlich, ängstlich, drohend)"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Drei Hundebilder A, B, C"
      }
     ],
-    "kommentar": "Der Vergleich lenkt den Blick auf Ohren, Blick und Körperhaltung. Der drohende Hund widerlegt früh die Regel „Schwanz oben heißt Freude“."
+    "kommentar": "Der Vergleich lenkt den Blick auf Ohren, Maul und Körperhaltung. Der drohende Hund widerlegt früh die Regel „Schwanz oben heißt Freude“."
    },
    {
     "phase": "Signale spielen und deuten",
-    "min": 15,
+    "min": 14,
     "soz": [
      "ga",
      "kl"
@@ -138,12 +138,18 @@
      1,
      2
     ],
-    "lehrer": "Macht „ängstlich“ selbst vor: klein machen, Hände als Ohren eng an den Kopf, ein Arm als Schwanz zwischen die Beine.\nVereinbart die Zeichen: offene Hand heißt „erst fragen, dann näher“, Stopp-Hand heißt „Abstand“.\nVerteilt je Gruppe sechs Signalkarten verdeckt und geht herum: „Welches Körperteil hat dir geholfen?“\nRuft nach 9 Minuten in den Kreis und lässt je Gruppe ein Signal vorspielen, alle zeigen ihr Zeichen.",
-    "kinder": "Machen die Bewegung nach.\nZeigen beide Zeichen einmal.\nEin Kind zieht, liest leise und spielt. Die anderen drei zeigen das Zeichen und raten das Gefühl. Dann ist das nächste Kind dran.\nSpielen und raten im Kreis, begründen: „Abstand, weil er knurrt.“",
+    "lehrer": "Macht „ängstlich“ selbst vor: klein machen, Hände als Ohren eng an den Kopf, ein Arm als Schwanz zwischen die Beine.\nVereinbart die Zeichen: offene Hand heißt „erst fragen, dann näher“, Stopp-Hand heißt „Abstand“.\nGibt jeder Gruppe sechs Signalkarten mit dem Bild nach oben als verdeckten Stapel und geht herum: „Welches Körperteil hat dir geholfen?“\nRuft nach 9 Minuten in den Kreis und lässt je Gruppe ein Signal vorspielen, alle zeigen ihr Zeichen.",
+    "kinder": "Machen die Bewegung nach.\nZeigen beide Zeichen einmal.\nEin Kind zieht, liest leise und spielt. Die anderen zeigen ihr Zeichen und raten das Gefühl. Dann drehen alle die Karte um und prüfen.\nSpielen und raten im Kreis, begründen: „Abstand, weil er knurrt.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Gruppe sechs Signalkarten mit Bild"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Signalkarten Hund und Katze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichenkarten „erst fragen“ und „Abstand“"
      },
      {
       "typ": "werkz",
@@ -151,15 +157,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "In der Vierergruppe spielt jedes Kind mindestens einmal, niemand wartet lange. Das Zeichen verlangt vor dem Raten eine Entscheidung, und darauf kommt es im Alltag an.",
+    "kommentar": "In der Vierergruppe spielt jedes Kind mindestens einmal. Das Handzeichen verlangt vor dem Raten eine Entscheidung, und darauf kommt es im Alltag an.",
     "auftrag": [
      "9 Minuten",
      "Spielt die Karte ohne Worte, die anderen zeigen ein Zeichen und raten.",
      "In der Vierergruppe, reihum",
      "Bild auf der Karte, Zeichen an der Tafel",
      "Fertig, wenn alle sechs Karten gespielt sind.",
-     "Nach dem Raten den Streifen aufklappen: Dort steht die Lösung.",
+     "Karte umdrehen: Hinten steht die Lösung.",
      "Sechs gedeutete Signale"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spielt nach dem Bild auf der Karte, ein Partnerkind liest den Satz leise vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest selbst, spielt ohne das Bild zu zeigen und sagt nach dem Raten, welches Körperteil entscheidend war."
+     }
     ]
    },
    {
@@ -177,28 +193,34 @@
      2,
      3
     ],
-    "lehrer": "Spielt mit einem Kind und dem Stoffhund vor: Besitzer fragen, Hand ruhig hängen lassen, warten, bis der Hund kommt.\nZeigt „Hund läuft auf mich zu“: stehen bleiben, nicht schreien, nicht fuchteln, Blick und Körper etwas abwenden.\nVerteilt je Gruppe Stofftier, Regelkarte und Situationskarten. Rollen: Kind, Besitzer, Tierführer, Aufpasser; nach jeder Karte wird gewechselt.\nFragt beim Herumgehen: „Was macht ihr, wenn der Hund zurückweicht?“",
+    "lehrer": "Spielt mit einem Kind und dem Stoffhund vor: Besitzer fragen, Hand ruhig hängen lassen, warten, bis der Hund kommt.\nZeigt „Hund läuft auf mich zu“: stehen bleiben, nicht schreien, nicht fuchteln, Blick und Körper etwas abwenden.\nVerteilt je Gruppe Stofftier, Regelkarten und Situationskarten. Rollen: Kind, Besitzer, Hundeführer, Aufpasser. Nach jeder Karte rücken alle eine Rolle weiter.\nFragt beim Herumgehen: „Was macht ihr, wenn der Hund zurückweicht?“",
     "kinder": "Sehen zu und nennen, was das Kind richtig macht.\nÜben das Stehenbleiben einmal alle am Platz.\nSpielen die vier Situationen. Der Aufpasser zeigt auf die Regelkarte, wenn etwas fehlt.\nAntworten: „Nicht hinterhergehen.“ Schnelle Gruppen erfinden eine eigene Situation mit der Katze.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Gruppe ein Stofftier, eine Regelkarte, vier Situationskarten"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regelkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Situationskarten"
      }
     ],
-    "kommentar": "Das Verhalten wird gehandelt, nicht nur gesagt. Jede Rolle kommt einmal an jedes Kind; das Stofftier erlaubt das Üben ohne Risiko und ohne Angst.",
+    "kommentar": "Das Verhalten wird gehandelt und nicht nur gesagt. Das Stofftier erlaubt Fehler ohne Risiko, und jedes Kind steht einmal in jeder Rolle.",
     "auftrag": [
      "8 Minuten",
      "Spielt die vier Situationen mit dem Stofftier.",
      "In der Vierergruppe mit wechselnden Rollen",
-     "Regelkarte",
+     "Regelkarten",
      "Fertig, wenn jedes Kind einmal das Kind gespielt hat.",
-     "Der Aufpasser vergleicht mit der Regelkarte.",
+     "Der Aufpasser vergleicht mit den Regelkarten.",
      "Vier gespielte Begegnungen"
     ]
    },
    {
     "phase": "Unser Regelplakat",
-    "min": 4,
+    "min": 5,
     "soz": [
      "ga",
      "kl"
@@ -216,10 +238,24 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Plakat, je Gruppe zwei Notizzettel, Stifte, Kleber"
+      "name": "Plakat mit drei Regeln, 12 Notizzettel, Stifte, Kleber"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Regeln stammen aus dem eben Gespielten und bleiben sichtbar in der Klasse."
+    "kommentar": "Die Regeln fassen das eben Gespielte zusammen und bleiben sichtbar in der Klasse.",
+    "auftrag": [
+     "4 Minuten",
+     "Malt ein Bild zu eurer Regel.",
+     "Zu zweit",
+     "Regel auf dem Plakat",
+     "Fertig, wenn euer Zettel klebt.",
+     "Ein anderes Paar errät die Regel am Bild.",
+     "Bild zur Regel"
+    ]
    },
    {
     "phase": "Reflexion",
@@ -236,21 +272,21 @@
      2,
      4
     ],
-    "lehrer": "Zeigt drohenden Hund und freundliche Katze: „Beide haben den Schwanz oben. Sagen sie dasselbe?“\nFragt: „Ein Hund wedelt. Eine Katze schlägt mit dem Schwanz hin und her. Zu wem darfst du?“\nLässt mit dem Daumen zeigen: „Ich weiß, was ich tue, wenn ein Hund auf mich zuläuft.“ und ein Kind vorführen.",
-    "kinder": "Vergleichen: „Der Hund guckt starr, die Katze blinzelt.“\nErklären: „Beim Hund erst fragen und auf Ohren und Körper schauen. Bei der Katze Abstand.“\nZeigen den Daumen; ein Kind bleibt ruhig stehen und dreht sich etwas weg.",
+    "lehrer": "Zeigt die Karten „drohender Hund“ und „freundliche Katze“: „Beide haben den Schwanz oben. Sagen sie dasselbe?“\nFragt: „Ein Hund wedelt. Eine Katze schlägt mit dem Schwanz hin und her. Zu wem darfst du?“\nLässt mit dem Daumen zeigen: „Ich weiß, was ich tue, wenn ein Hund auf mich zuläuft.“ Ein Kind führt es vor.",
+    "kinder": "Vergleichen: „Der Hund guckt starr, die Katze blinzelt.“\nErklären: „Beim Hund erst fragen und auf Ohren und Maul schauen. Bei der Katze Abstand.“\nZeigen den Daumen; ein Kind bleibt ruhig stehen und dreht sich etwas weg.",
     "medien": [
      {
-      "typ": "thema",
-      "ref": "sachunterricht/haustiere?abschnitt=steckbriefe",
-      "name": "Steckbriefe „Hund: drohend“ und „Katze: freundlich“"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Signalkarten 4 und 5"
      }
     ],
     "kommentar": "Der Vergleich zweier Tierarten prüft, ob die Kinder mehr als ein Merkmal beachten. Die Vorführung zeigt, ob die wichtigste Regel sitzt."
    }
   ],
-  "material": "Bilder aus den Steckbriefen „Körpersprache“ des Themas Haustiere: am Bildschirm, dazu je Gruppe ausgedruckt und auf die Signalkarten geklebt (6 Gruppen, 6 Karten: Hund freundlich, spielbereit, ängstlich, drohend; Katze freundlich, genervt)\nDie Lösung steht auf jeder Karte unten auf einem Streifen, der nach vorn umgeknickt ist.\nSignalkarte 1: „Hund. Der Körper ist locker. Die Ohren zeigen nach vorn. Der Schwanz wedelt.“ Klappstreifen: freundlich, erst fragen\nSignalkarte 2: „Hund. Der Po ist oben. Der Schwanz wedelt. Das Maul ist etwas offen.“ Klappstreifen: will spielen, erst fragen\nSignalkarte 3: „Hund. Er macht sich klein. Der Schwanz ist zwischen den Beinen. Die Ohren liegen eng an.“ Klappstreifen: ängstlich, Abstand\nSignalkarte 4: „Hund. Er guckt starr. Schwanz und Ohren stehen hoch. Er knurrt.“ Klappstreifen: droht, Abstand\nSignalkarte 5: „Katze. Der Körper ist locker. Der Schwanz steht nach oben. Sie blinzelt.“ Klappstreifen: freundlich, erst fragen\nSignalkarte 6: „Katze. Die Ohren zeigen zur Seite. Der Körper ist etwas angespannt. Der Schwanz schlägt hin und her.“ Klappstreifen: es reicht ihr, Abstand\nRegelkarte (je Gruppe), drei Bildschritte: 1 Sprechblase „Darf ich?“, 2 Hand ruhig unten, Tier kommt, 3 Stopp-Hand: nicht nachgehen\nSituationskarten (je Gruppe): 1 „Ein Hund sitzt neben seiner Besitzerin. Du willst ihn streicheln.“ 2 „Die Besitzerin sagt Nein.“ 3 „Der Hund geht rückwärts weg.“ 4 „Ein Hund läuft auf dich zu.“\nJe Gruppe ein Stofftier (am besten ein Hund), ein Stoffhund zum Vormachen, Plakat, Notizzettel, Stifte, Kleber, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Körpersprache lesen und das eigene Verhalten danach richten. Welches Tier in eine Familie passt, ist nicht Thema.\n– Freundlich heißt nie „einfach anfassen“: Vorher wird immer die Besitzerin oder der Besitzer gefragt.\n– Auch wenn die Eigentümer Ja sagen, darf das Tier selbst entscheiden, ob es kommt.\nLösungen zu den Situationen\n– 1 fragen, Hand ruhig, Hund kommen lassen. Nicht von oben oder hinten anfassen, nicht umarmen, nicht anstarren.\n– 2 nicht anfassen und weitergehen.\n– 3 nicht nachgehen.\n– 4 ruhig stehen bleiben, nicht rennen, schreien oder fuchteln, Blick und Körper etwas abwenden.\nTafelbild\n– links offene Hand: freundlich, will spielen. rechts Stopp-Hand: ängstlich, droht, Schwanz schlägt\nDifferenzierung\n– Basis: spielt die Karten nach dem Bild, die Lehrkraft oder ein Partnerkind liest vor. Nutzt beim Üben die Regelkarte.\n– Erweitert: liest selbst, nennt das entscheidende Körperteil, spielt Situation 4 ohne Karte und vergleicht Hund und Katze.\n– Alle entscheiden bei jeder Karte selbst mit dem Handzeichen.\nSicherheit\n– Keine echten Tiere im Unterricht dieser Stunde.\n– Kinder mit Angst vor Hunden dürfen zuerst den Aufpasser oder Besitzer spielen und kommen später an die Reihe.\n– Die Regeln schützen, garantieren aber nichts: Bei einem Biss oder Kratzer sofort einem Erwachsenen Bescheid sagen.\nWenn die Zeit knapp wird\n– Nur Signalkarten 1, 3, 4 und 6 spielen.\n– Das Plakat schreibt die Lehrkraft allein, die Bilder kommen später.",
-  "sachanalyse": "Hunde verstehen\n– Hunde sprechen mit dem Körper: Schwanz, Kopf, Ohren und Größe geben Hinweise [[htf 24–25]]\n– Auch ein spielbereiter Hund wedelt, erst Ohren, Maul, Blick und Haltung zeigen die Stimmung [[htf 24–25]]\n– Fremde Hunde nur mit Erlaubnis anfassen und ihnen die Kontaktaufnahme überlassen [[htf 24–25]]\n– Nicht anstarren, nicht von oben oder hinten anfassen, nicht umarmen, nicht nachgehen [[htf 24–25]]\n– Läuft ein Hund auf ein Kind zu: ruhig stehen bleiben und Blick und Körper etwas abwenden [[htf 24–25]]\nKatzen verstehen\n– Katzen sprechen vor allem lautlos mit dem Körper [[htf 50–51]]\n– Blinzeln, Kopfreiben und Nasenstupser zeigen Wohlbefinden [[htf 50–51]]\n– Schlägt der Schwanz stark hin und her, ist Abstand besser [[htf 50–51]]\n– Wer erste Abwehrsignale übersieht, bekommt die Krallen zu spüren [[htf 50–51]]",
+  "material": "7 Stoffhunde (6 Gruppen, 1 zum Vormachen)\n1 Plakat, 12 Notizzettel, 12 Stifte, 6 Klebestifte\nTimer",
+  "notizen": "Plan B\n– Zeit knapp: nur die Signalkarten 1, 3, 4 und 6 spielen; das Plakat schreibt die Lehrkraft allein.\n– Zu wenig Stoffhunde: ein anderes Stofftier spielt den Hund.\nErwartete Ergebnisse\n– Freundlich heißt nie „einfach anfassen“: Zuerst wird immer der Mensch gefragt. Auch nach einem Ja entscheidet das Tier, ob es kommt.\nSicherheit\n– Keine echten Tiere in dieser Stunde.\n– Kinder mit Angst vor Hunden spielen zuerst Aufpasser oder Besitzer.\n– Die Regeln schützen, garantieren aber nichts: Bei Biss oder Kratzer sofort einem Erwachsenen Bescheid sagen.",
+  "sachanalyse": "Hunde verstehen\n– Hunde sprechen mit dem Körper: Schwanz, Kopf, Ohren und Größe geben Hinweise [[htf 24–25]]\n– Auch ein spielbereiter Hund wedelt, erst Ohren, Maul, Blick und Haltung zeigen die Stimmung [[htf 24–25]]\n– Fremde Hunde nur mit Erlaubnis anfassen und ihnen die Kontaktaufnahme überlassen [[htf 24–25]]\n– Nicht anstarren, nicht von oben oder hinten anfassen, nicht umarmen, einem zurückweichenden Hund nicht nachgehen [[htf 24–25]]\n– Läuft ein Hund auf ein Kind zu: ruhig stehen bleiben und Blick und Körper etwas abwenden [[htf 24–25]]\nKatzen verstehen\n– Katzen sprechen vor allem lautlos mit dem Körper [[htf 50–51]]\n– Blinzeln, Kopfreiben und Nasenstupser zeigen Wohlbefinden [[htf 50–51]]\n– Schlägt der Schwanz stark hin und her, ist Abstand besser [[htf 50–51]]\n– Wer erste Abwehrsignale übersieht, bekommt die Krallen zu spüren [[htf 50–51]]",
   "lernvoraussetzungen": "Die Kinder kennen Hunde und Katzen vom Sehen und können kurze Sätze lesen. Sie haben schon einmal ohne Worte etwas vorgespielt.",
   "lv": {
    "vw": [
@@ -311,7 +347,240 @@
    "Der Schüler kann bei einem gespielten Signal richtig zwischen „erst fragen“ und „Abstand“ entscheiden.",
    "Der Schüler kann in der gespielten Begegnung mit einem Stofftier in der richtigen Reihenfolge die Regeln zum Verhalten anwenden.",
    "Der Schüler kann an den Karten „Schwanz oben“ mit einem Vergleich erklären, warum man nicht nur auf den Schwanz achten darf."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Angst und Drohen bei der Katze",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Beobachten",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    2,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar die Bilder E und F (ängstliche und drohende Katze) und dazu die Hundebilder B und C.\n„Legt zusammen, was zusammenpasst. Woran seht ihr es? Welches Zeichen zeigt ihr?“",
+   "kinder": "Legen ängstlich zu ängstlich und drohend zu drohend.\nVergleichen: „Beide machen sich klein“, „Beide gucken starr“.\nZeigen die Stopp-Hand und spielen ein Bild vor.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Vier Bilder zum Vergleichen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Begegnungen gespielt sind. Die Kinder übertragen das Lesen von Körperzeichen auf neue Bilder und merken, dass bei beiden Tierarten Angst und Drohen Abstand bedeuten."
+  },
+  "vorher": [
+   {
+    "t": "Familien nach Angst vor Hunden und Tierhaarallergien fragen, Kinder um Stofftiere bitten",
+    "tage": 7
+   },
+   {
+    "t": "Sechs Stoffhunde und einen zum Vormachen bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Signal-, Regel- und Situationskarten doppelseitig drucken, schneiden, je Gruppe in einen Umschlag legen",
+    "tage": 1
+   },
+   {
+    "t": "Plakat mit den drei Regeln vorbereiten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Drei Hundebilder A, B, C",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/hund-freundlich.webp"
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/hund-aengstlich.webp"
+     },
+     {
+      "v": "C",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/hund-drohend.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Signalkarten Hund und Katze",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Hund: Körper locker, Ohren vorn, Schwanz wedelt.",
+      "r": "freundlich: erst fragen",
+      "bild": "bilder/sachunterricht/haustiere/hund-freundlich.webp"
+     },
+     {
+      "v": "Hund: Po oben, Schwanz wedelt, Maul etwas offen.",
+      "r": "will spielen: erst fragen",
+      "bild": "bilder/sachunterricht/haustiere/hund-spielbereit.webp"
+     },
+     {
+      "v": "Hund: klein, Schwanz zwischen den Beinen, Ohren eng.",
+      "r": "ängstlich: Abstand",
+      "bild": "bilder/sachunterricht/haustiere/hund-aengstlich.webp"
+     },
+     {
+      "v": "Hund: starrer Blick, Schwanz und Ohren hoch, knurrt.",
+      "r": "droht: Abstand",
+      "bild": "bilder/sachunterricht/haustiere/hund-drohend.webp"
+     },
+     {
+      "v": "Katze: locker, Schwanz nach oben, blinzelt.",
+      "r": "freundlich: erst fragen",
+      "bild": "bilder/sachunterricht/haustiere/katze-freundlich.webp"
+     },
+     {
+      "v": "Katze: Ohren zur Seite, Schwanzspitze zuckt.",
+      "r": "genervt: Abstand",
+      "bild": "bilder/sachunterricht/haustiere/katze-genervt.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "erst fragen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Abstand",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Frage: Darf ich?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "2. Hand unten. Das Tier kommt.",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "3. Stopp: nicht nachgehen.",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Situationskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Ein Hund sitzt neben seiner Besitzerin. Du willst ihn streicheln.",
+      "r": ""
+     },
+     {
+      "v": "2. Du fragst. Die Besitzerin sagt Nein.",
+      "r": ""
+     },
+     {
+      "v": "3. Der Hund geht rückwärts weg.",
+      "r": ""
+     },
+     {
+      "v": "4. Ein Hund läuft auf dich zu.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Vier Bilder zum Vergleichen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "B",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/hund-aengstlich.webp"
+     },
+     {
+      "v": "C",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/hund-drohend.webp"
+     },
+     {
+      "v": "E",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/katze-aengstlich.webp"
+     },
+     {
+      "v": "F",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/katze-drohend.webp"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Lösungen und Tafelbild",
+    "art": "text",
+    "text": "Tafelbild\noffene Hand: erst fragen     Stopp-Hand: Abstand\nfreundlich, will spielen     ängstlich, droht, genervt\n\nSituationen\n1: fragen, Hand ruhig unten, Hund kommen lassen. Nicht von oben oder hinten anfassen, nicht umarmen, nicht anstarren.\n2: nicht anfassen, weitergehen.\n3: nicht nachgehen.\n4: ruhig stehen bleiben, nicht rennen, schreien oder fuchteln, Blick und Körper etwas abwenden.\n\nReserve\nB und E: ängstlich (klein, geduckt, Ohren angelegt). C und F: drohend (starrer Blick, knurren oder fauchen)."
+   }
+  ],
+  "dida": {
+   "exemplar": "Hund und Katze stehen für Lebewesen, die sich ohne Worte mitteilen. An zwei Arten mit unterschiedlichen Zeichen lernen die Kinder, dass man ein Tier erst ansieht und dann handelt, und dass ein einzelnes Merkmal wie der Schwanz täuschen kann.",
+   "gegenwart": "Zweitklässlern begegnen Hunde auf dem Schulweg und auf Spielplätzen, Katzen oft bei Verwandten oder Nachbarn. Sie sind auf Augenhöhe mit dem Kopf eines großen Hundes und wollen häufig sofort anfassen.",
+   "zukunft": "Genau beobachten, bevor man deutet, brauchen die Kinder später bei Tieren im Wald, auf dem Bauernhof und im Tierheim. Die Regel, vor dem Berühren zu fragen und ein Nein anzunehmen, gilt auch unter Menschen.",
+   "struktur": "Ein Gefühl des Tieres zeigt sich an mehreren Körperteilen zugleich. Daraus folgt das Verhalten des Menschen: freundliche oder spielbereite Zeichen erlauben eine Frage, Angst, Drohen und Ärger verlangen Abstand.",
+   "zugang": "Drei Hundebilder stellen vor eine Wahl, die jedes Kind sofort treffen kann. Beim drohenden Hund mit erhobenem Schwanz gerät die Alltagsregel ins Wanken, und das Spielen mit dem eigenen Körper macht die Zeichen begreifbar.",
+   "bildung": "Die Kinder erfahren, dass ein Tier eigene Gefühle und eine eigene Grenze hat, die man sehen kann. Sie erleben, dass sie durch Hinschauen und Abwarten sich selbst schützen und das Tier achten können.",
+   "reduktion": "Ausgewählt sind vier Hunde- und zwei Katzensignale mit je zwei Folgen. Unterwürfigkeit, Lautsprache im Einzelnen und Mischsignale bleiben weg. Die Zweiteilung in „erst fragen“ und „Abstand“ ist vereinfacht, führt im Zweifel aber zur vorsichtigen Entscheidung.",
+   "lernaufgabe": "„Spielt das Tier ohne Worte. Die anderen entscheiden: erst fragen oder Abstand?“ Wer spielt, muss die Zeichen genau nehmen; wer rät, muss sich vor der Auflösung festlegen und ein Körperteil als Grund finden.",
+   "methodik": "Erst werden die Zeichen gedeutet, dann in Begegnungen angewendet, weil man nur auf ein erkanntes Signal richtig reagieren kann. Rollenspiel statt Film: Die Kinder üben die Bewegung, die sie auf der Straße brauchen. Ein echter Hund bliebe unberechenbar und würde ängstliche Kinder ausschließen.",
+   "diff": "Alle spielen, raten und üben die vier Situationen. Basis spielt nach dem Bild und bekommt vorgelesen, Erweitert liest selbst, spielt ohne Bild und begründet mit einem Körperteil. Zeigt eine Gruppe bei Karte 4 die offene Hand, wird sie sofort mit ihr besprochen.",
+   "schwierig": "„Wedeln heißt immer Freude“ hält sich: Karte 4 neben Karte 1 legen und Maul und Blick vergleichen lassen. Kinder rennen beim Üben weg: das Stehenbleiben noch einmal gemeinsam machen. Albernes Bellen und Fauchen: Die Spielregel „ohne Ton, nur der Körper“ wiederholen.",
+   "momente": "Beim Raten: Zeigt das Kind sein Zeichen sofort oder wartet es auf die anderen? In der Begegnung: Fragt es vor dem Anfassen, ohne auf die Regelkarte zu schauen? In der Reflexion: Nennt es neben dem Schwanz ein zweites Merkmal?"
+  }
  },
  "blaetter": []
 }

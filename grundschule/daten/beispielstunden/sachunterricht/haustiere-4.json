@@ -1,0 +1,769 @@
+{
+ "thema": "sachunterricht/haustiere",
+ "titel": "„Süße Welpen, sofort abzuholen!“ Wem kann man trauen?",
+ "kurz": "Die Kinder prüfen eine Welpenanzeige, telefonieren mit drei Anbietern und einigen sich auf fünf Fragen, bevor ein Tier einzieht.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am Beispiel eines Welpenkaufs das Verhältnis von Mensch und Tier reflektieren und die Herkunft prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "das Verhältnis zwischen Tier und Mensch reflektieren"
+   }
+  },
+  "kinderziel": "Heute lerne ich, wie ich prüfe, woher ein Tier kommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Infokarten",
+     "mass": "in eigenen Worten",
+     "inhalt": "zwei Unterschiede zwischen Tierheim, Züchterin und Internethandel",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Infokarte und den Fragekarten",
+     "erw": "durch einen Vergleich aller drei Wege"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Telefonat",
+     "mass": "höflich",
+     "inhalt": "Fragen zur Herkunft eines Tieres",
+     "op": "stellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Fragekarten mit fertigen Sätzen",
+     "erw": "mit eigenen Nachfragen auf die Antworten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Antworten im Telefonat",
+     "mass": "genau",
+     "inhalt": "Warnzeichen für ein unsicheres Angebot",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Heben der Hand bei einer Antwort, die stutzig macht",
+     "erw": "mit Begründung zu jedem Warnzeichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Anzeige vom Anfang",
+     "mass": "mit Gründen",
+     "inhalt": "verdächtige Stellen",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Unterstreichen und ein Wort dazu",
+     "erw": "durch eine neue Anzeige, wie sie verantwortungsvoll klingt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Klassenrunde",
+     "mass": "gemeinsam",
+     "inhalt": "fünf Prüffragen für Familien",
+     "op": "vereinbaren"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Wahl der eigenen wichtigsten Frage",
+     "erw": "mit einem Grund für die Reihenfolge"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Anzeige",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Liest die Anzeige zweimal mit fröhlicher Stimme vor und hängt das Blatt an die Tafel.\n„Daumen: Würdet ihr anrufen?“ Zählt, hält Daumen und Gründe fest.\nSagt: „Heute prüfen wir, woher ein Tier kommt, bevor es einzieht. Niemand muss über Tiere zu Hause erzählen.“",
+    "kinder": "Zeigen den Daumen und nennen Gründe: „Die sind süß“, „Das ist billig“, „Parkplatz ist komisch.“\nStellen Fragen: „Wo ist denn die Mutter?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die Anzeige"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die fröhliche Stimme macht die Lockung erlebbar. Die erste Abstimmung wird am Ende wiederholt."
+   },
+   {
+    "phase": "Drei Wege zum Tier: Fragen planen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt sechs Gruppen ein und gibt jeder die drei Infokarten.\n„Drei Kinder lesen je eine Karte vor, das vierte liest die Anzeige. Dann schreibt für jeden Anbieter eine Frage auf, die ihr am Telefon stellen wollt.“\nHilft bei Lesen und Schreiben und fragt: „Woran merkst du, ob das stimmt?“\nGibt den Gruppen mit Stern die Frage: „Was würde eine gute Züchterin euch fragen?“",
+    "kinder": "Lesen reihum, klären das Wort Welpe und Tierheim.\nSchreiben Fragen in die Tabelle, zum Beispiel „Darf ich die Mutter sehen?“, „Wie alt ist er?“, „Darf ich euch besuchen?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Infokarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Wer die Fragen selbst schreibt, versteht, was sie prüfen. Die Fragekarten sichern, dass jedes Kind telefonieren kann.",
+    "auftrag": [
+     "18 Minuten",
+     "Lest die drei Infokarten und schreibt zu jedem Anbieter eine Frage.",
+     "In der Vierergruppe",
+     "Fragekarten, Lehrkraft",
+     "Fertig, wenn drei Fragen auf dem Blatt stehen.",
+     "Gruppe liest sich die Fragen vor",
+     "Blatt „Fragen am Telefon“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt je Anbieter eine fertige Fragekarte und legt sie auf den Platz im Blatt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Formuliert eigene Fragen, auch eine Gegenfrage, die ein guter Anbieter stellen würde."
+     }
+    ]
+   },
+   {
+    "phase": "Anruf wegen der Anzeige",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Lernspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt die Rollenkarten verdeckt: Anrufer und Anbieter sitzen Rücken an Rücken.\n„Drei Anrufe: erst Internethandel, dann Züchterin, dann Tierheim. Vier Minuten telefonieren, zwei Minuten prüfen. Dann rücken alle eine Rolle weiter.“\nMacht mit einem Kind kurz vor, wie man höflich fragt und nachfragt.\nKlingelt nach vier Minuten und fragt nach dem Prüfen: „Würdet ihr dort hinfahren? Daumen!“",
+    "kinder": "Die Anrufenden stellen Fragen und haken nach.\nDie Anbietenden antworten nur nach der Rollenkarte.\nDie Zählenden machen Striche für Warnzeichen, die Schreibenden halten die Antworten fest.\nVergleichen in der Gruppe und zeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Internethandel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Züchterin"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tierheim"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Rollen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Klingel oder Gong"
+     }
+    ],
+    "kommentar": "Rücken an Rücken zwingt zum genauen Zuhören. Weil die Rollenkarten verschieden antworten, muss die Gruppe prüfen statt raten.",
+    "auftrag": [
+     "22 Minuten",
+     "Telefoniert, fragt nach und zählt Warnzeichen.",
+     "In der Vierergruppe mit wechselnden Rollen",
+     "Fragekarten, Rollenkarten",
+     "Fertig nach dem dritten Anruf.",
+     "Nach jedem Anruf zählt die Gruppe die Warnzeichen.",
+     "Telefonspiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fragt mit Fragekarten und bewertet jede Antwort mit Daumen hoch oder runter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fragt bei unklaren Antworten nach und begründet, was verdächtig ist."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Welpe, Hund, Halter",
+    "min": 3,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Wörter: „Welpe“ heißt klein in die Hocke, „Hund“ heißt aufrecht stehen, „Halter“ heißt Hand an die Leine tun.",
+    "kinder": "Bewegen sich mit und lockern sich.",
+    "medien": [],
+    "kommentar": "Nach langem Sitzen und Telefonieren braucht die Klasse Bewegung, bevor wieder gelesen wird."
+   },
+   {
+    "phase": "Die Anzeige unter der Lupe",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Gibt jedem Paar das Blatt mit der Anzeige: „Unterstreicht alles, was euch misstrauisch macht, und schreibt das Warum dazu.“\nNennt nach fünf Minuten die Regel: „Ein Welpe darf erst mit über acht Wochen von der Mutter getrennt werden.“\nFragt schnelle Paare: „Wie müsste die Anzeige klingen, wenn alles gut ist?“",
+    "kinder": "Unterstreichen: 6 Wochen, Parkplatz, billig, Überraschung, schnell.\nSchreiben Gründe, zum Beispiel „Die Mutter fehlt“ oder „Zum Besuchen zu wenig Zeit“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Jetzt wenden die Kinder die Telefonerfahrung auf den Text an und nennen den Grund zu jedem Verdacht.",
+    "auftrag": [
+     "14 Minuten",
+     "Unterstreiche Verdächtiges und begründe es.",
+     "Zu zweit",
+     "Rollenkarten, Regel an der Tafel",
+     "Fertig, wenn drei Stellen begründet sind.",
+     "Partner prüft die Gründe",
+     "Aufgabe zur Anzeige"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Unterstreicht zwei Stellen und sagt dem Partner, warum."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Sternaufgabe: die Anzeige so umschreiben, wie sie verantwortungsvoll klingt."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere fünf Prüffragen",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Sammelt Fragen der Gruppen an der Tafel und ordnet Gleiches zusammen.\nFragt: „Welche fünf soll jede Familie stellen? Warum diese?“\nLässt jedes Kind drei Klebepunkte vergeben und schreibt die fünf stärksten auf.",
+    "kinder": "Nennen ihre Fragen und begründen.\nKleben Punkte.\nÜbertragen die fünf Fragen auf den Zettel zum Mitnehmen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Lösungen für die Lehrkraft"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebepunkte, 3 je Kind"
+     }
+    ],
+    "kommentar": "Die Klasse macht aus Spielerfahrungen eine Liste, die außerhalb der Schule benutzt werden kann."
+   },
+   {
+    "phase": "Reflexion: Wem kann man trauen?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Liest die Anzeige noch einmal vor: „Würdet ihr jetzt anrufen? Was sagt ihr am Telefon?“\nFragt: „Warum ist ein Tier kein Überraschungsgeschenk?“\nZeigt: „Ich traue einem Anbieter, der …“",
+    "kinder": "Vergleichen mit dem Daumen vom Anfang.\nAntworten: „Man weiß nicht, ob jemand Zeit hat“, „Sonst landet es im Tierheim.“\nErgänzen den Satz mit eigenen Wörtern.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die Anzeige"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die zweite Abstimmung macht den Zuwachs sichtbar. Der Satzanfang holt die eigene Haltung hervor."
+   }
+  ],
+  "material": "1 Klingel oder Gong, 72 Klebepunkte\nJe Kind: 1 Blatt „Anruf wegen der Anzeige“, 1 Bleistift, 1 farbiger Stift",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Anrufe (Internethandel und Züchterin), die Sternaufgabe entfällt.\n– Zu laut beim Telefonieren: eine Gruppe in den Flur setzen.\nErwartete Ergebnisse\n– Warnzeichen und Lösungen: Karte „Lösungen für die Lehrkraft“.\n– Die Züchterin besteht den Test, obwohl der Welpe erst 5 Wochen alt ist, weil sie ihn noch behält.\nSensibles\n– Niemand muss erzählen, ob es ein Tier hat oder woher es kommt. Die Rollen sind erfunden.\n– Das Internet ist nicht grundsätzlich schlecht: Wichtig ist, vorher zu besuchen, die Mutter zu sehen und sich nicht drängen zu lassen.\nOrganisation\n– Wer früher fertig ist, schreibt dem Internethandel höflich eine Absage.",
+  "sachanalyse": "Woher ein Tier kommt\n– Im Tierheim kennen die Beschäftigten Geschichte und Charakter der Tiere und helfen bei der Wahl [[htf 30–31]]\n– Gute Züchter halten wenige Tiere mit Mutter, Geschwistern und Menschen und fragen nach der Familie [[htf 30–31]]\n– Ein Welpe darf erst mit über acht Wochen vom Muttertier getrennt werden [[tschhuv2]]\n– Händler kennen ihre Tiere weniger gut [[htf 30–31]]\nLockangebote\n– Hinter billigen Sofort-Angeboten im Netz stecken manchmal Kriminelle, die Welpen sind oft krank, darum besucht man den Anbieter zuerst [[htf 23]] [[htf 31]]\n– Ein Tier ist kein Überraschungsgeschenk, viele Geschenkte landen bald im Tierheim [[htf 30–31]]\n– Ein Mikrochip mit Eintrag in einer Datenbank hilft, ein weggelaufenes Tier zurückzubringen [[htf 21]]\nWas beim Hund auch zählt\n– Ungeimpfte Straßenhunde aus dem Ausland darf man wegen der Tollwut nicht mitbringen [[htf 27]]\n– Ein Tier so zu züchten, dass es leidet, etwa mit so kurzer Schnauze, dass es schlecht Luft bekommt, ist nach dem Tierschutzgesetz verboten [[htf 29]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Texte, schreiben einfache Fragesätze und sprechen in Gruppen nach Regeln. Werbeanzeigen kennen sie aus dem Alltag.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Informationstexte sinnentnehmend lesen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Frage als Satz aufschreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in einer Rolle antworten und zuhören",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein billiger Welpe ist ein gutes Angebot."
+    },
+    {
+     "t": "Wer süße Fotos zeigt, meint es gut."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fragekarten und Vorlesehilfe für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Nachfragen und Umschreiben der Anzeige für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Welpe, Züchter, Tierheim, Impfpass am Bild klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Tische so stellen, dass Kinder Rücken an Rücken sitzen können",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an den Infokarten in eigenen Worten zwei Unterschiede zwischen Tierheim, Züchterin und Internethandel nennen.",
+   "Der Schüler kann im Telefonat höflich Fragen zur Herkunft eines Tieres stellen.",
+   "Der Schüler kann an den Antworten im Telefonat genau Warnzeichen für ein unsicheres Angebot prüfen.",
+   "Der Schüler kann an der Anzeige vom Anfang mit Gründen verdächtige Stellen begründen.",
+   "Der Schüler kann in der Klassenrunde gemeinsam fünf Prüffragen für Familien vereinbaren."
+  ],
+  "vorher": [
+   {
+    "t": "Info-, Frage- und Rollenkarten drucken, schneiden und je Gruppe in einen Umschlag legen",
+    "tage": 1
+   },
+   {
+    "t": "Anzeige groß an die Tafel schreiben oder auf A3 drucken",
+    "tage": 1
+   },
+   {
+    "t": "Blatt „Anruf wegen der Anzeige“ 24-mal drucken",
+    "tage": 1
+   },
+   {
+    "t": "Klingel und Klebepunkte bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Die Anzeige zum Vorlesen",
+    "art": "text",
+    "text": "„Goldige Welpen, erst 6 Wochen alt! Nur 150 Euro. Übergabe auf dem Parkplatz. Super als Überraschung zu Weihnachten. Schnell melden, sonst sind sie weg!“"
+   },
+   {
+    "id": "k2",
+    "name": "Infokarten: Wo bekommt man ein Tier?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Tierheim",
+      "r": "Die Leute kennen die Geschichte und den Charakter der Tiere. Sie helfen bei der Wahl. Man besucht sein Tier vorher mehrmals.",
+      "bild": ""
+     },
+     {
+      "v": "Züchterin",
+      "r": "Gute Züchter haben wenige Tiere. Mutter und Geschwister leben mit Menschen. Sie fragen, ob die Familie gut sorgen kann.",
+      "bild": ""
+     },
+     {
+      "v": "Internethandel",
+      "r": "Händler kennen ihre Tiere weniger gut. Hinter billigen Angeboten können Kriminelle stecken. Welpen sind dann oft krank.",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Darf ich die Mutter sehen?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wie alt ist der Welpe?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Darf ich euch vorher besuchen?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wo treffen wir uns?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ist der Hund geimpft und gechippt?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Was wollt ihr über uns wissen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rollenkarte Internethandel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ihr bietet im Internet an.",
+      "r": "Mutter: „Die ist gerade nicht da.“ Alter: „6 Wochen.“ Treffen: „Parkplatz, kein Besuch.“ Impfen: „Alles gut.“ Ihr fragt nichts. Sagt oft: „Schnell, sonst weg!“",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Rollenkarte Züchterin",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ihr züchtet Hunde.",
+      "r": "Mutter: „Sie liegt bei den Welpen.“ Alter: „5 Wochen. Ihr bekommt ihn erst mit über 8 Wochen.“ Besuch: „Gern, oft, hier bei uns!“ Impfen: „Vor dem Auszug, mit Chip und Impfpass.“ Ihr fragt: „Wer ist tagsüber zu Hause?“",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Rollenkarte Tierheim",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ihr arbeitet im Tierheim.",
+      "r": "Mutter: „Die kennen wir nicht.“ Alter: „Kein Welpe, etwa 2 Jahre.“ Besuch: „Kommt mehrmals ins Tierheim.“ Impfen: „Geimpft, mit Chip.“ Ihr fragt: „Habt ihr Zeit für Spaziergänge?“",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Rollen am Telefon",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich rufe an.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich antworte.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich zähle Warnzeichen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich schreibe mit.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Warnzeichen in der Anzeige: 6 Wochen (erst über 8 Wochen darf ein Welpe von der Mutter weg), billiger Preis mit Drängeln, Übergabe auf dem Parkplatz, Überraschungsgeschenk.\nIm Telefonat beim Internethandel: keine Mutter, 6 Wochen, kein Besuch, keine Rückfragen, Zeitdruck.\nVorschlag für die bessere Anzeige: „Wir geben junge Hunde ab, sie sind über 8 Wochen alt. Besucht uns und lernt die Mutter kennen. Wir möchten euch vorher kennenlernen.“\nMögliche Prüffragen: Darf ich die Mutter sehen? Wie alt ist der Welpe? Darf ich vorher besuchen? Ist er geimpft und gechippt? Was wollt ihr über uns wissen?"
+   },
+   {
+    "id": "k9",
+    "name": "Nur noch heute!",
+    "art": "text",
+    "text": "Nur noch heute! Gleich kommt ein anderer und holt ihn ab!\n\nMöglicher Satz: „Ohne Besuch bei der Mutter kaufen wir nicht. Auf Wiederhören.“"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nur noch heute!",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    3,
+    5
+   ],
+   "lehrer": "Liest vor: „Ihr seid am Telefon. Der Anbieter drängt: Nur noch heute! Gleich kommt ein anderer und holt ihn ab!“\n„Wie sagt ihr höflich und klar Nein? Spielt es zweimal und tauscht.“\nFragt: „Was hat beim Neinsagen geholfen?“",
+   "kinder": "Ein Kind drängt, das andere antwortet, zum Beispiel: „Ohne Besuch bei der Mutter kaufen wir nicht. Auf Wiederhören.“\nTauschen die Rollen.\nSagen: „Unsere Prüffragen auf dem Blatt haben geholfen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k9",
+     "name": "Nur noch heute!"
+    },
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Prüffragen früh stehen. Zeitdruck ist das Warnzeichen, dem man nur mit einem vorbereiteten Satz widersteht, und die eigene Liste wird sofort gebraucht."
+  },
+  "dida": {
+   "exemplar": "Der Welpenkauf steht für Entscheidungen, bei denen ein Lockangebot Mitgefühl und Eile ausnutzt. Woher ein Tier stammt, entscheidet darüber, wie es aufgewachsen ist, und lässt sich mit wenigen gezielten Fragen prüfen.",
+   "gegenwart": "Drittklässler sehen Tierfotos und Verkaufsanzeigen auf Bildschirmen und wünschen sich vor Weihnachten oder zum Geburtstag ein Tier. Dass hinter einem niedlichen Bild eine schlechte Haltung stehen kann, ist vielen neu.",
+   "zukunft": "Angebote prüfen, nachfragen und sich nicht drängen lassen brauchen die Kinder später beim Einkaufen im Netz und bei Nachrichten von Fremden. Die Frage nach der Herkunft kehrt bei Lebensmitteln und Nutztieren wieder.",
+   "struktur": "Ein guter Anbieter zeigt die Mutter, lässt besuchen, hält das Alter ein und fragt selbst nach. Ein unsicherer weicht aus, verlegt die Übergabe und macht Zeitdruck. Erst mehrere Zeichen zusammen ergeben ein Urteil.",
+   "zugang": "Die fröhlich vorgelesene Anzeige lockt, und die erste Abstimmung zeigt, dass viele anrufen würden. Am Telefon bekommt der Verdacht eine Stimme: Die Antworten weichen aus oder drängen, und das lässt sich zählen.",
+   "bildung": "Die Kinder erfahren, dass Menschen am Leid von Tieren verdienen können und dass Käuferinnen und Käufer mitentscheiden, ob das gelingt. Sie erleben sich als jemand, der höflich nachfragen und auch bei einem süßen Tier Nein sagen kann.",
+   "reduktion": "Ausgewählt sind drei Wege zum Hund und wenige Warnzeichen. Kaufvertrag, Papiere und Kosten bleiben weg. Die Rollen sind zugespitzt: Es gibt auch seriöse Angebote im Netz und schlechte Züchter, darum zählen die Antworten und nicht die Art des Anbieters allein.",
+   "lernaufgabe": "„Ruft an und findet heraus, wo ihr einem Menschen ein Tier abnehmen würdet und wo nicht.“ Die Kinder schreiben ihre Fragen selbst, hören die Antworten ohne Blickkontakt und müssen ihr Urteil mit Warnzeichen belegen.",
+   "methodik": "Die Infokarten kommen vor dem Telefonieren, damit die Fragen ein Ziel haben. Das Telefonspiel Rücken an Rücken ersetzt ein Gespräch über die Anzeige, weil Ausweichen und Drängeln gehört werden müssen. Die Prüffragen entstehen erst danach, aus dem, was sich bewährt hat.",
+   "diff": "Alle lesen, telefonieren in wechselnden Rollen und prüfen die Anzeige. Basis fragt mit Fragekarten, bewertet mit dem Daumen und unterstreicht zwei Stellen. Erweitert formuliert eigene Nachfragen und schreibt die Anzeige um. Wer als Anrufer verstummt, bekommt die Fragekarten in die Hand.",
+   "schwierig": "Die Anbietenden erfinden Antworten dazu: an die Rollenkarte erinnern und sie beim Zuhören mitlesen lassen. Kinder halten die Züchterin wegen „5 Wochen“ für unsicher: nachfragen, ob sie den Welpen schon abgibt. Die süße Beschreibung überstimmt die Warnzeichen: die Striche nebeneinanderlegen.",
+   "momente": "Beim Fragenschreiben: Zielt die Frage auf etwas Prüfbares? Am Telefon: Fragt das Kind bei einer ausweichenden Antwort nach? An der Anzeige: Nennt es zur unterstrichenen Stelle einen Grund? Bei der zweiten Abstimmung: Kann es sagen, was seine Meinung geändert hat?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Anruf wegen der Anzeige",
+   "s": {
+    "titel": "Anruf wegen der Anzeige",
+    "groesse": 13,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Anzeige",
+     "text": "Goldige Welpen, erst 6 Wochen alt! Nur 150 Euro. Übergabe auf dem Parkplatz. Super als Überraschung zu Weihnachten. Schnell melden, sonst sind sie weg!",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "text": "**Meine Fragen am Telefon**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Anbieter",
+       "Meine Frage",
+       "Warnzeichen (Striche)"
+      ],
+      [
+       "Internethandel",
+       "",
+       ""
+      ],
+      [
+       "Züchterin",
+       "",
+       ""
+      ],
+      [
+       "Tierheim",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 32,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Unterstreiche in der Anzeige, was verdächtig ist. Schreibe das Warum dazu.",
+     "loesung": "6 Wochen: zu jung. Parkplatz: kein Besuch, keine Mutter. Überraschung: niemand hat geplant. Schnell: Druck.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe die Anzeige so um, wie ein guter Anbieter sie schreiben würde.",
+     "loesung": "Junge Hunde, über 8 Wochen alt. Besucht uns, lernt die Mutter kennen. Wir möchten euch kennenlernen.",
+     "niveau": 3,
+     "z": 7,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Unsere fünf Prüffragen:",
+     "loesung": "Mutter sehen? Wie alt? Vorher besuchen? Geimpft und gechippt? Was wollt ihr über uns wissen?",
+     "niveau": 0,
+     "z": 10,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "So sicher kann ich einen Anbieter prüfen:",
+     "art": "smileys",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

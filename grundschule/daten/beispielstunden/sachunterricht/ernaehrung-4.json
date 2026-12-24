@@ -1,0 +1,683 @@
+{
+ "thema": "sachunterricht/ernaehrung",
+ "titel": "Chefsache Speiseplan: Welches Gericht tut uns und der Erde gut?",
+ "kurz": "Als Verpflegungsausschuss prüfen die Kinder vier Januargerichte mit fünf Fragen, verbessern sie und begründen einen Wunsch an die Schulküche.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Gerichte nach mehreren Kriterien beurteilen und Maßnahmen für das Essen in der Schule planen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "Maßnahmen zur gesunden Lebensweise (Ernährung, Bewegung) im Schul- und Klassenkontext planen und umsetzen (BNE)."
+   }
+  },
+  "kinderziel": "Heute prüfe ich Mittagsgerichte mit fünf Fragen und begründe, was wir der Küche wünschen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Prüfbogen der Gruppe",
+     "mass": "nachvollziehbar",
+     "inhalt": "zwei Mittagsgerichte nach fünf Prüffragen",
+     "op": "bewerten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "ein Gericht mit den drei Sternfragen und den Zeichen plus, Kreis oder minus",
+     "erw": "beide Gerichte mit allen fünf Fragen und je einer Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Verpflegungsausschuss",
+     "mass": "sachlich und zuhörend",
+     "inhalt": "das eigene Urteil",
+     "op": "vertreten"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Aus meiner Rolle …“",
+     "erw": "mit einer Antwort auf den Einwand einer anderen Rolle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem Gericht mit Schwächen",
+     "mass": "überlegt",
+     "inhalt": "einen Zielkonflikt",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine Plus- und eine Minusfrage",
+     "erw": "mit einem Satz aus „zwar … aber“ und einem Kompromiss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für die Schulküche",
+     "mass": "begründet mit drei Gründen",
+     "inhalt": "einen Wunsch für das Mittagessen",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorgedruckten Satzanfang und einem Grund",
+     "erw": "mit drei Gründen aus verschiedenen Prüffragen und bei Bedarf einer Gegenstimme"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Vier Gerichte, ein Tipp",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt vier Gerichtekarten an die Tafel und liest die Zutaten vor. Sagt: „Heute seid ihr der Verpflegungsausschuss. Die Schulküche möchte wissen, was wir uns im Januar wünschen.“\nLässt jedes Kind geheim auf einen Zettel A, B, C oder D schreiben und zählt die Zettel als Strichliste an die Tafel.\nFragt: „Gewinnt das Gericht mit den meisten Strichen? Was muss ein Schulessen noch können?“\nSammelt Stichworte an der Tafel.",
+    "kinder": "Schreiben ihren Buchstaben und falten den Zettel.\nSagen zum Beispiel: „Es soll satt machen.“ „Nicht so viel Müll.“ „Gesund.“ „Aus der Nähe.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gerichtekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "24 kleine Zettel"
+     }
+    ],
+    "kommentar": "Die geheime Wahl hält den ersten Geschmacksimpuls fest. Er wird später nicht abgewertet, sondern zur Angabe für die Frage, ob es vielen schmeckt."
+   },
+   {
+    "phase": "Fünf Prüffragen klären",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ordnet die Stichworte der Kinder fünf Fragen zu und ergänzt fehlende: Schmeckt es vielen? Viel Gemüse oder Pflanzliches? Passt es in den Januar? Ausgewogen? Wenig im Müll?\nKlärt jede Frage an einem Beispiel außerhalb der vier Gerichte, etwa Apfelschnitze: „plus, Kreis oder minus?“\nLegt die Zeichen fest: plus = passt, Kreis = teils, minus = passt nicht.\nSagt: „Ein Zeichen zählt nur mit Grund.“",
+    "kinder": "Ordnen ihre Stichworte einer Frage zu.\nBeurteilen das Beispiel: „Apfelschnitze sind pflanzlich, also plus.“\nWiederholen die Regel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kriterien entstehen aus den eigenen Stichworten und werden vor dem Urteil geklärt. So streiten die Gruppen nachher über Gerichte und nicht über Wörter."
+   },
+   {
+    "phase": "Gruppenprüfung mit Rollen",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Textarbeit"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Bildet 6 Vierergruppen und gibt jedem Kind eine Rolle mit Wissenskarte: Geschmack, Gesundheit, Umwelt, Küche.\nVerteilt je Gruppe zwei Gerichte: Gruppe 1 und 2: A und B, Gruppe 3 und 4: C und D, Gruppe 5: A und D, Gruppe 6: B und C.\nSagt: „Jede Rolle entscheidet ihre Fragen und nennt den Grund. Die anderen dürfen widersprechen.“\nGeht herum und fragt: „Woran macht ihr das fest? Wo passt das Gericht gut und zugleich schlecht?“\nGibt schnellen Gruppen den Stern-Auftrag zum Zielkonflikt.",
+    "kinder": "Lesen ihre Wissenskarte und die Zutaten.\nTragen Zeichen in den Prüfbogen ein und schreiben Gründe in Stichworten.\nDiskutieren, wenn zwei Rollen verschieden urteilen: „Der Milchreis schmeckt vielen, aber Erdbeeren wachsen im Januar nicht bei uns.“\nNotieren einen Zielkonflikt und eine Verbesserung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten mit Wissen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gerichtekarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Rolle hat eigenes Wissen, das die anderen brauchen. Dadurch trägt jedes Kind etwas bei, und kein Urteil kommt von einer einzelnen Stimme.",
+    "auftrag": [
+     "22 Minuten",
+     "Prüft zwei Gerichte mit fünf Fragen.",
+     "In der Vierergruppe, jedes Kind in einer Rolle",
+     "Wissenskarten, Zutaten auf den Gerichtekarten",
+     "Fertig, wenn beide Spalten Zeichen und Gründe haben.",
+     "Lest in der Gruppe eure Gründe vor.",
+     "Prüfbogen Verpflegungsausschuss"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Übernimmt die Rolle Geschmack oder Umwelt, entscheidet seine Sternfragen mit den Fragekarten, trägt die drei Sternfragen für ein Gericht in seinen Bogen ein und darf den Grund diktieren."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt alle fünf Fragen für beide Gerichte aus, schreibt den Zielkonflikt und schlägt einen Tausch bei einer Zutat vor."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Plus, Kreis, Minus",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft Aussagen: „Möhrensuppe im Januar!“ Die Kinder zeigen mit dem Körper: plus = Arme zum V, Kreis = Arme rund, minus = Hocke.\nFragt nach jeder dritten Aussage ein Kind nach dem Grund.\nWeitere Aussagen: „Erdbeeren im Januar!“ „Reste vom Teller wegwerfen!“ „Linsen in der Soße!“",
+    "kinder": "Stehen auf, bewegen sich und begründen kurz.",
+    "medien": [],
+    "kommentar": "Kurzes Aufstehen nach der langen Gruppenarbeit, die drei Zeichen werden dabei noch einmal gefestigt."
+   },
+   {
+    "phase": "Der Ausschuss tagt",
+    "min": 20,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die vier Gerichtekarten in die Mitte. Lässt je Gericht eine Gruppe berichten, die anderen Gruppen mit demselben Gericht ergänzen nur Abweichendes.\nHält zu jedem Gericht plus, Kreis, minus je Frage an der Tafel fest.\nFragt: „Wo sind wir uneinig? Liegt es am Wissen oder daran, was uns wichtiger ist?“\nFordert zum Verbessern auf: „Welche Zutat würdet ihr tauschen, damit ein Minus verschwindet?“\nAchtet darauf, dass jede Rolle zu Wort kommt.",
+    "kinder": "Berichten nach Rollen: „Aus der Sicht der Küche …“\nWidersprechen mit Grund.\nSchlagen Tausche vor: „Apfelkompott statt Erdbeeren.“ „Ofenkartoffeln statt Pommes.“ „Linsen mit Gemüse.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gerichtekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Ausschuss macht sichtbar, dass zwei gute Gründe gegeneinander stehen können. Das Verbessern zeigt, dass ein Urteil nicht nur ja oder nein heißt."
+   },
+   {
+    "phase": "Unser Wunschzettel",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt jetzt offen über die verbesserten Gerichte abstimmen. Jedes Kind hat eine Stimme.\nSagt: „Schreibt auf euren Bogen den Wunsch der Klasse mit drei Gründen. Wer anders gestimmt hat, darf eine Gegenstimme dazuschreiben. Die gehört auch zum Ausschuss.“\nSchreibt selbst den gemeinsamen Wunsch auf ein großes Blatt, während die Gruppen Gründe vorschlagen.",
+    "kinder": "Stimmen ab.\nSchreiben Wunsch und drei Gründe, einige eine Gegenstimme.\nSchlagen Gründe für das große Blatt vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 großes Blatt, dicker Stift"
+     }
+    ],
+    "kommentar": "Der Wunsch geht an echte Menschen. Darum muss er so begründet sein, dass die Küche ihn ohne Nachfragen versteht.",
+    "auftrag": [
+     "8 Minuten",
+     "Schreibt den Wunsch mit drei Gründen.",
+     "In der Gruppe, jedes Kind schreibt auf seinen Bogen",
+     "Gründe an der Tafel",
+     "Fertig, wenn drei Gründe stehen.",
+     "Ein Nachbarkind liest die Gründe.",
+     "Wunschzettel auf dem Prüfbogen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ergänzt den Satzanfang „Wir wünschen uns …, weil …“ mit dem Gericht und einem Grund von der Tafel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt drei Gründe aus verschiedenen Fragen und nennt den Nachteil, den der Wunsch in Kauf nimmt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wie haben wir entschieden?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt die Strichliste vom Anfang neben dem Ergebnis: „Hat sich etwas geändert? Warum?“\nFragt: „Kann man etwas wählen, das man selbst nicht am liebsten isst? Wann ist das schwer?“\nLässt auf einer Zielscheibe mit zwei Feldern kleben: „Ich konnte meine Meinung begründen.“ „Ich habe anderen zugehört.“\nSagt: „Den Wunsch bringen wir zur Küche. Ob sie ihn umsetzen kann, entscheidet sie.“",
+    "kinder": "Vergleichen mit ihrem ersten Zettel.\nSagen: „Ich bin bei B geblieben, aber jetzt weiß ich warum.“\nKleben ihren Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe auf Plakat, 48 Klebepunkte"
+     }
+    ],
+    "kommentar": "Der Rückblick auf den ersten Tipp zeigt den Weg vom Geschmack zum begründeten Urteil, ohne den Geschmack abzuwerten."
+   }
+  ],
+  "material": "24 kleine Zettel, 1 großes Blatt und ein dicker Stift für den gemeinsamen Wunsch, Plakat mit Zielscheibe, 48 Klebepunkte",
+  "notizen": "Plan B\n– Zeit knapp: Jede Gruppe prüft nur ein Gericht, die Bewegungspause bleibt.\n– Keine Schulküche: Der Wunsch geht an die Eltern für ein Klassenessen.\nErwartete Ergebnisse, begründet auch anders möglich\n– A: Geschmack plus, Pflanzliches minus, Januar Kreis.\n– B: Pflanzliches plus, Januar plus, Geschmack offen.\n– C: Pflanzliches plus, Januar plus, Müll Kreis.\n– D: Pflanzliches Kreis, Januar minus wegen der Erdbeeren.\nSicherheit und Organisation\n– Es wird nichts gekocht und nichts probiert.\n– Niemand muss erzählen, was zu Hause gegessen wird.\n– Fragt ein Kind nach religiösen oder gesundheitlichen Gründen, gelten sie ohne Begründung.\n– Den Wunschzettel wirklich abgeben und die Antwort mitteilen.",
+  "sachanalyse": "Ansprüche an nachhaltiges Essen\n– Nachhaltige Ernährung soll die Umwelt schonen, gesund sein, gerecht zugehen und schmecken [[boese20 49]]\n– Zu den Grundsätzen nach Karl von Koerber gehören Pflanzliches bevorzugen, regional und saisonal einkaufen, mit Verpackung und Energie sparsam umgehen und genussvoll essen [[boese20 49]]\nPflanzenbetont und aus der Nähe\n– Mehr Pflanzen und weniger tierische Produkte essen, vor allem aus der Region und passend zur Jahreszeit [[lef 55]]\n– Pflanzliches Eiweiß liefern unter anderem Hülsenfrüchte, Getreide, Nüsse und Kartoffeln [[lef 55]]\n– Bei stark verarbeiteten Ersatzprodukten lohnt ein Blick auf die Nährwertangaben [[lef 57]]\n– Gemüse verursacht viel weniger Treibhausgase als Fleisch [[mes 15]]\n– Nur so viel nehmen, wie man essen kann, denn Lebensmittel sind zu wertvoll für die Tonne [[mes 15]]\n– Heimisches Obst und Gemüse hat kürzere Transportwege [[mog 2]]\nAusgewogen und in der Schule\n– Die Ernährungspyramide sieht reichlich Gemüse, Obst und Getreide vor, Fleisch, Fisch, Ei und Hülsenfrüchte nur mäßig [[epp 1]] [[mes 6]]\n– Ein Verpflegungsausschuss kann eine Spur sein, die aus einem Ernährungsprojekt bleibt [[ptg 6]]",
+  "lernvoraussetzungen": "Die Kinder kennen die vier Gerichte oder ähnliche, können kurze Texte lesen und Gründe in Stichworten schreiben. Gruppenarbeit mit Rollen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Zutatenlisten lesen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "in einer Gruppenrolle arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gesund ist, was nicht schmeckt."
+    },
+    {
+     "t": "Ein Gericht ist entweder gut oder schlecht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sternfragen und Fragekarten mit Zeichen für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Zielkonflikt und Zutatentausch für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge „Aus meiner Rolle …“ und „zwar … aber“ anbieten",
+     "art": "sprache"
+    },
+    {
+     "t": "Schulküche vorher fragen, ob sie einen Wunsch annimmt",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit dem Prüfbogen der Gruppe nachvollziehbar zwei Mittagsgerichte nach fünf Prüffragen bewerten.",
+   "Der Schüler kann im Verpflegungsausschuss sachlich und zuhörend das eigene Urteil vertreten.",
+   "Der Schüler kann an einem Gericht mit Schwächen überlegt einen Zielkonflikt benennen.",
+   "Der Schüler kann für die Schulküche begründet mit drei Gründen einen Wunsch für das Mittagessen formulieren."
+  ],
+  "vorher": [
+   {
+    "t": "Schulküche oder Caterer fragen, ob ein Wunsch der Klasse angenommen und beantwortet wird",
+    "tage": 14
+   },
+   {
+    "t": "Gerichtekarten, Fragekarten und Rollenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Prüfbogen mit beiden Seiten 24-mal kopieren, Tafelbild vorbereiten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gerichtekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "A: Schnitzel mit Pommes. Zutaten: Schweinefleisch, Ei, Paniermehl, Kartoffeln, Öl, Ketchup",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "B: Linsenbolognese. Zutaten: Vollkornnudeln, Linsen, Möhren, Zwiebeln, Tomaten aus dem Glas",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "C: Gemüsesuppe mit Brot. Zutaten: Möhren, Kartoffeln, Lauch, Sellerie, Vollkornbrot",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "D: Milchreis mit Erdbeeren. Zutaten: Milch, Reis, Zucker, Zimt, frische Erdbeeren im Januar",
+      "r": "",
+      "bild": "zeichen:essen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1: Schmeckt es vielen?",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "2: Viel Gemüse oder Pflanzliches?",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "3: Passt es in den Januar?",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "4: Ist es ausgewogen?",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "5: Bleibt wenig im Müll?",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten mit Wissen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Geschmack (Frage 1): Schaut auf die Strichliste. Über Geschmack streiten wir nicht, jedes Kind hat seinen eigenen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gesundheit (Frage 4): Am Tag viel Gemüse und Obst, auch Getreide und Beilagen, wenig Fleisch. Hülsenfrüchte liefern Eiweiß. Süßes ist ein Extra.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Umwelt (Fragen 2 und 3): Gemüse macht viel weniger Treibhausgase als Fleisch. Im Januar wachsen hier keine Erdbeeren im Freien. Möhren und Kartoffeln sind dann aus dem Lager da.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Küche (Frage 5): Nur so viel kochen und nehmen, wie gegessen wird. Lebensmittel sind zu wertvoll für die Tonne. Was bleibt oft liegen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Verpflegungsausschuss: Was wünschen wir uns im Januar?\n\nTabelle mit den Spalten A, B, C, D und diesen Zeilen:\n1 Schmeckt es vielen?\n2 Viel Gemüse oder Pflanzliches?\n3 Passt es in den Januar?\n4 Ist es ausgewogen?\n5 Bleibt wenig im Müll?\n\nplus = passt     Kreis = teils     minus = passt nicht\nJedes Zeichen braucht einen Grund."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das fünfte Gericht",
+   "min": 10,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Erfindet ein eigenes Januargericht aus höchstens fünf Zutaten, das bei allen fünf Fragen kein Minus bekommt.“\nLässt zwei Gruppen ihre Gerichte tauschen und gegenseitig prüfen.",
+   "kinder": "Schreiben Zutaten auf die Rückseite des Bogens.\nPrüfen das Gericht der Nachbargruppe: „Bei euch ist Frage 1 offen. Wer mag Lauch?“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Fragekarten"
+    },
+    {
+     "typ": "frei",
+     "name": "Rückseite des Prüfbogens"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Wunschzettel früh steht. Selbst ein Gericht zu bauen verlangt, alle Kriterien zugleich im Blick zu halten. Für das Stundenziel wird sie nicht gebraucht."
+  },
+  "dida": {
+   "gegenwart": "Viele Viertklässler essen mittags in der Schule, im Hort oder sehen den Speiseplan dort. Sie haben eine deutliche Meinung dazu und äußern sie meist als „lecker“ oder „eklig“. Als Ausschuss erleben sie, dass man über das Essen für alle mit Gründen mitreden kann.",
+   "zukunft": "Nach mehreren Kriterien zu urteilen und Zielkonflikte auszuhalten, braucht es später bei Konsum, Klima und Verkehr wieder. Die Form des Ausschusses mit Rollen, Prüffragen und Gegenstimme lässt sich im Klassenrat weiterverwenden.",
+   "struktur": "Ein Gericht wird von fünf Ansprüchen zugleich beurteilt, die sich nicht ineinander umrechnen lassen. Was bei der Jahreszeit gut abschneidet, kann beim Geschmack schwächer sein. Eine getauschte Zutat verändert mehrere Zeichen auf einmal. Darum entscheidet am Ende eine Abwägung und keine Rechnung.",
+   "exemplar": "Das Mittagessen im Januar steht für jede Entscheidung, bei der viele Menschen mit verschiedenen Anliegen etwas Gemeinsames festlegen. Vier Gerichte mit deutlich verschiedenen Stärken machen das Abwägen nötig: Keines ist in allem am besten.",
+   "zugang": "Der geheime erste Tipp holt jedes Kind mit seinem Geschmack ab. Die Frage, ob das Gericht mit den meisten Strichen wirklich gewinnen soll, macht daraus ein Problem. Die Rollen geben auch zurückhaltenden Kindern eine Stimme, weil sie ein Wissen haben, das nur sie vortragen.",
+   "bildung": "Bildungsinhalt ist, dass Essen mit Gesundheit, Umwelt und Zusammenleben verbunden ist und dass man darüber begründet verhandeln kann. Die Kinder erfahren sich als Mitwirkende an ihrer Schule, deren Stimme zählt, auch wenn sie nicht allein entscheidet.",
+   "reduktion": "Von den Grundsätzen nachhaltiger Ernährung sind fünf Fragen ausgewählt, die man an Zutaten ablesen kann. Fairer Handel, ökologischer Anbau und Verarbeitungsgrad bleiben weg, weil die Gerichtekarten dazu nichts sagen. „Gemüse macht weniger Treibhausgase als Fleisch“ genügt ohne Zahlen.",
+   "lernaufgabe": "„Ihr seid der Verpflegungsausschuss. Welches Gericht wünschen wir uns im Januar von der Küche, und mit welchen drei Gründen?“ Die Aufgabe hat einen echten Adressaten und keine richtige Lösung. Um sie zu lösen, müssen die Kinder prüfen, streiten, verbessern und sich festlegen.",
+   "methodik": "Der Tipp steht vor den Kriterien, damit später sichtbar wird, was sich durch das Prüfen ändert. Geprüft wird in Rollen und erst danach im Kreis, weil ein Streit nur mit eigenen Gründen geführt werden kann. Jedes Gericht liegt bei drei Gruppen, so gibt es im Ausschuss Vergleich und Widerspruch. Abgestimmt wird erst nach dem Verbessern.",
+   "diff": "Alle prüfen in einer Rolle und schreiben am Wunsch mit. Basis: drei Sternfragen an einem Gericht, Fragekarten mit Zeichen, Grund diktieren, ein Grund im Wunsch. Erweitert: alle Fragen für zwei Gerichte, Zielkonflikt, Tausch und Nachteil des Wunsches. Die Lehrkraft entscheidet nach den ersten fünf Minuten der Gruppenarbeit, wer mit den Sternfragen beginnt.",
+   "schwierig": "Ein Kind wertet das Lieblingsgericht anderer ab: an die Regel erinnern, dass über Geschmack nicht gestritten wird. Gruppen setzen Zeichen ohne Grund: ein Zeichen zurückgeben und „weil“ verlangen. Beim Abstimmen ist die Mehrheit unzufrieden mit den Gründen: die Gegenstimme ausdrücklich würdigen.",
+   "momente": "In der Gruppe: Stützt ein Kind sein Zeichen auf die Zutatenliste oder auf den eigenen Geschmack? Im Ausschuss: Geht es auf einen Einwand ein? Beim Wunsch: Kommen die Gründe aus verschiedenen Fragen? Wer den Nachteil selbst nennt, hat das Abwägen verstanden."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Prüfbogen Verpflegungsausschuss",
+   "s": {
+    "titel": "Prüfbogen: Welches Gericht wünschen wir uns?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "So prüft ihr",
+     "text": "**+** passt   **o** teils   **–** passt nicht. Schreibt zu jedem Zeichen einen Grund in Stichworten.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Prüffrage",
+       "Gericht:",
+       "Gericht:"
+      ],
+      [
+       "★ 1 Schmeckt es vielen?",
+       "",
+       ""
+      ],
+      [
+       "★ 2 Viel Gemüse oder Pflanzliches?",
+       "",
+       ""
+      ],
+      [
+       "★ 3 Passt es in den Januar?",
+       "",
+       ""
+      ],
+      [
+       "4 Ist es ausgewogen?",
+       "",
+       ""
+      ],
+      [
+       "5 Bleibt wenig im Müll?",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 17,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true,
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Zielkonflikt: Ein Gericht ist zwar gut bei einer Frage, aber schlecht bei einer anderen. Schreibe den Satz.",
+     "loesung": "Beispiel: Der Milchreis schmeckt zwar vielen, aber die Erdbeeren passen nicht in den Januar.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Verbessert das Gericht: Was tauscht ihr, und welches Zeichen ändert sich?",
+     "loesung": "Beispiel: Apfelkompott statt Erdbeeren. Bei Frage 3 wird aus minus ein plus.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "art": "linie",
+     "typ": "umbruch"
+    },
+    {
+     "text": "Unser Wunschzettel an die Küche",
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "anw": "Unser Wunsch: Wir wünschen uns … Gründe: erstens …, zweitens …, drittens …",
+     "loesung": "Beispiel: Wir wünschen uns Linsenbolognese. Erstens ist sie pflanzlich, zweitens passt sie in den Januar, drittens macht sie satt.",
+     "niveau": 1,
+     "z": 7,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Meine Gegenstimme (nur wenn du anders gestimmt hast):",
+     "loesung": "Beispiel: Ich hätte lieber die Suppe, weil darin mehr Gemüse ist.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Unsere Fragen an die Küche:",
+     "loesung": "Beispiel: Wie oft gibt es Linsen? Was bleibt am häufigsten übrig?",
+     "niveau": 0,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

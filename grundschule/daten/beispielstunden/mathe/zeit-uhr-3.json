@@ -1,0 +1,660 @@
+{
+ "thema": "mathe/zeit-uhr",
+ "titel": "Ich bin der Zeiger! Unser Tag auf der Riesenuhr",
+ "kurz": "Die Kinder bauen eine Uhr auf dem Boden, spielen den kurzen Zeiger und verbinden volle Stunden mit ihrem Tageslauf.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Die volle Stunde an der Uhr mit dem eigenen Tageslauf verbinden und den kurzen Zeiger passend einstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-12",
+    "t": "im Größenbereich Zeit zwischen Zeitpunkt und Zeitspanne unterscheiden; mit Uhr und Kalender arbeiten"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, was der kurze Zeiger uns sagt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Aufbau der Bodenuhr",
+     "mass": "in der richtigen Reihenfolge und mit gleichen Abständen",
+     "inhalt": "die Zahlen von 1 bis 12 im Kreis",
+     "op": "anordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der 12, der 3, der 6 und der 9 als Ankerzahlen",
+     "erw": "durch Legen und Prüfen der Abstände mit gleich vielen Schritten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Lernuhr",
+     "mass": "richtig",
+     "inhalt": "volle Stunden mit dem kurzen Zeiger",
+     "op": "einstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an einer Uhr mit nur einem Zeiger",
+     "erw": "an einer Uhr mit zwei Zeigern, der lange bleibt auf der 12"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu Bildkarten aus dem Tageslauf",
+     "mass": "im ganzen Satz „Es ist … Uhr“",
+     "inhalt": "die volle Stunde zur Tätigkeit",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Nachsprechen mit dem Partnerkind",
+     "erw": "mit dem Hinweis, dass dieselbe Zahl am Tag zweimal gezeigt wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Blatt „Mein Tag“",
+     "mass": "genau auf die Zahl zielend",
+     "inhalt": "den kurzen Zeiger für vier Uhrzeiten",
+     "op": "einzeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Bodenuhr als Vorlage und zwei Uhrzeiten zuerst",
+     "erw": "mit allen vier Uhrzeiten und einer eigenen fünften"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Spiel auf der Bodenuhr und im Paar",
+     "mass": "geduldig und abwechselnd",
+     "inhalt": "die Rollen Zeigerkind, Rufende und Uhrsteller",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Aufforderung der Lehrkraft",
+     "erw": "indem das Kind den Rollenwechsel selbst ansagt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Uhr aus Kindern",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt in die Mitte ein Seil als Kreis und setzt alle Kinder im Halbkreis auf die Seite, auf der die 6 liegen wird. So liegt die 12 für alle oben.\n„Wir bauen eine Riesenuhr. Wer die 12 hat, legt ganz oben ab. Wer hat die 6? Die liegt genau gegenüber.“\nLegt dann 3 und 9, die übrigen folgen.\nLässt ein anderes Kind mit kleinen Schritten die Abstände prüfen.",
+    "kinder": "Legen nacheinander ihre Zahl an den Kreis, nennen sie laut.\nDie übrigen zwölf Kinder prüfen: „Die 4 liegt zu nah an der 3.“\nSchieben die Karten, bis überall gleich viel Platz ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Seil (etwa 6 m)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahlenkarten der Bodenuhr"
+     }
+    ],
+    "kommentar": "Die Anker 12, 6, 3 und 9 geben dem Kreis Halt. Die gleichen Abstände werden gesehen und mit Schritten geprüft."
+   },
+   {
+    "phase": "Ich bin der kurze Zeiger",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     3,
+     5
+    ],
+    "lehrer": "Stellt ein Kind in die Mitte, gibt ihm den Pappzeiger.\nRuft: „Um 7 Uhr klingelt der Wecker.“ Das Zeigerkind dreht sich zur 7, alle rufen „7 Uhr“ und spielen Aufstehen.\nMacht weiter mit den Tagesbildern und wechselt das Zeigerkind.\nKlatscht beim Drehen gleichmäßig von Zahl zu Zahl: „Der Zeiger geht immer gleich schnell.“",
+    "kinder": "Zeigen mit dem Pappzeiger auf die Zahl.\nRufen die Stunde und spielen pantomimisch die Tätigkeit: strecken, Tasche nehmen, essen, spielen, schlafen.\nZählen beim Klatschen die Zahlen mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 kurzer Pappzeiger (60 cm)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tagesbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Spruch zum Zeiger"
+     }
+    ],
+    "kommentar": "Der Körper erlebt, wie der Zeiger wandert. Jede Zahl bekommt eine Tätigkeit, die alle kennen."
+   },
+   {
+    "phase": "Uhr stellen zu zweit",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3,
+     5
+    ],
+    "lehrer": "Verteilt Lernuhren und je Paar die kleinen Tagesbilder verdeckt.\nMacht vor: ziehen, Zeiger stellen, „Es ist 12 Uhr. Ich esse.“\nGeht herum: „Zeig mir 3 Uhr. Wo ist der kurze Zeiger?“",
+    "kinder": "Eines zieht eine Karte, das andere stellt den Zeiger.\nBeide prüfen, das stellende Kind sagt den Satz, dann wird gewechselt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Lernuhren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Kleine Tagesbilder mit Uhrzeit"
+     }
+    ],
+    "kommentar": "Auf der Rückseite der Karte steht die Uhrzeit, so prüfen die Paare selbst. Zu zweit handelt jedes Kind oft.",
+    "auftrag": [
+     "9 Minuten",
+     "Zieht ein Bild und stellt die Uhr.",
+     "Zu zweit, immer abwechselnd",
+     "Bild umdrehen: dort steht die Uhrzeit",
+     "Fertig, wenn alle fünf Bilder einmal dran waren.",
+     "Bild umdrehen und vergleichen",
+     "Uhr stellen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Uhr mit nur einem Zeiger. Zieht ein Bild, schaut auf die Zahl hinten und stellt den Zeiger darauf."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Uhr mit zwei Zeigern, der lange bleibt auf der 12. Erst stellen, dann prüfen. Sagen: „8 Uhr gibt es am Morgen und am Abend.“"
+     }
+    ]
+   },
+   {
+    "phase": "Mein Tag auf dem Blatt",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt das Blatt und zeigt die erste Uhr an der Tafel: „Der kurze Zeiger fehlt. Wo gehört er bei 7 Uhr hin?“\n„Male in den Kasten darunter, was du um diese Zeit machst.“\nLiest die vier Uhrzeiten vor und zeigt auf die Zahlen.",
+    "kinder": "Zeichnen den kurzen Zeiger ein und malen eine Tätigkeit.\nSchauen bei Zweifeln zur Bodenuhr.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Jetzt stellt jedes Kind den Zeiger allein her. Das Bild verbindet die Stunde mit dem eigenen Tag, niemand muss davon erzählen.",
+    "auftrag": [
+     "9 Minuten",
+     "Zeichne den kurzen Zeiger und male dein Bild dazu.",
+     "Allein",
+     "Bodenuhr zum Nachschauen",
+     "Fertig, wenn vier Zeiger gezeichnet sind.",
+     "Zeigt es eurem Nachbarkind.",
+     "Blatt „Mein Tag“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet zuerst 12 Uhr und 3 Uhr, die auf der Bodenuhr zu sehen sind, dann die anderen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt auf die Rückseite eine eigene Uhr mit einer fünften Zeit."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Welche Stunde ist das?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt an der Lernuhr 3 Uhr, 9 Uhr, 12 Uhr ein: „Wie spät ist es?“\nStellt sich selbst mit dem Pappzeiger falsch auf die 4 und sagt „5 Uhr“: „Stimmt das?“\nFragt: „Was zeigt der kurze Zeiger?“\nDaumenprobe: „Ich kann die volle Stunde ablesen.“",
+    "kinder": "Rufen die Stunden.\nVerbessern: „Er zeigt auf die 4, also ist es 4 Uhr.“\nSagen: „Die Stunde.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 große Lernuhr, Pappzeiger"
+     }
+    ],
+    "kommentar": "Der absichtliche Fehler macht die Kinder zu Prüfern und zeigt, ob sie Zeigerstellung und Wort verbinden."
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zahlenkarten der Bodenuhr",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": "punkte:1"
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": "punkte:2"
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": "punkte:3"
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": "punkte:4"
+     },
+     {
+      "v": "5",
+      "r": "",
+      "bild": "punkte:5"
+     },
+     {
+      "v": "6",
+      "r": "",
+      "bild": "punkte:6"
+     },
+     {
+      "v": "7",
+      "r": "",
+      "bild": "punkte:7"
+     },
+     {
+      "v": "8",
+      "r": "",
+      "bild": "punkte:8"
+     },
+     {
+      "v": "9",
+      "r": "",
+      "bild": "punkte:9"
+     },
+     {
+      "v": "10",
+      "r": "",
+      "bild": "punkte:10"
+     },
+     {
+      "v": "11",
+      "r": "",
+      "bild": "punkte:11"
+     },
+     {
+      "v": "12",
+      "r": "",
+      "bild": "punkte:12"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tagesbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "7 Uhr: aufstehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ccircle cx='50' cy='55' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Cpath d='M50 55 V35 M50 55 H64 M20 30 L34 16 M80 30 L66 16' stroke='black' stroke-width='4' fill='none'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "8 Uhr: Schule",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cpath d='M12 45 L50 15 L88 45 M20 40 V88 H80 V40 M42 88 V64 H58 V88' fill='none' stroke='black' stroke-width='4'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "12 Uhr: Mittagessen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ccircle cx='50' cy='52' r='28' fill='none' stroke='black' stroke-width='4'/%3E%3Cpath d='M12 20 V85 M5 20 V40 H19 V20 M90 20 Q80 30 82 50 H90 V85' fill='none' stroke='black' stroke-width='4'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "3 Uhr: spielen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='black' stroke-width='4'/%3E%3Cpath d='M18 38 Q50 62 82 38 M50 16 Q34 50 50 84' fill='none' stroke='black' stroke-width='4'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "8 Uhr am Abend: schlafen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cpath d='M10 30 V85 M10 65 H90 V85 M90 65 V50 H38 V65' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='24' cy='54' r='9' fill='none' stroke='black' stroke-width='4'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Kleine Tagesbilder mit Uhrzeit",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "aufstehen",
+      "r": "7 Uhr",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ccircle cx='50' cy='55' r='30' fill='none' stroke='black' stroke-width='4'/%3E%3Cpath d='M50 55 V35 M50 55 H64 M20 30 L34 16 M80 30 L66 16' stroke='black' stroke-width='4' fill='none'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Schule",
+      "r": "8 Uhr",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cpath d='M12 45 L50 15 L88 45 M20 40 V88 H80 V40 M42 88 V64 H58 V88' fill='none' stroke='black' stroke-width='4'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Mittagessen",
+      "r": "12 Uhr",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ccircle cx='50' cy='52' r='28' fill='none' stroke='black' stroke-width='4'/%3E%3Cpath d='M12 20 V85 M5 20 V40 H19 V20 M90 20 Q80 30 82 50 H90 V85' fill='none' stroke='black' stroke-width='4'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "spielen",
+      "r": "3 Uhr",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='black' stroke-width='4'/%3E%3Cpath d='M18 38 Q50 62 82 38 M50 16 Q34 50 50 84' fill='none' stroke='black' stroke-width='4'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "schlafen am Abend",
+      "r": "8 Uhr",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cpath d='M10 30 V85 M10 65 H90 V85 M90 65 V50 H38 V65' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='24' cy='54' r='9' fill='none' stroke='black' stroke-width='4'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Spruch zum Zeiger",
+    "art": "text",
+    "text": "Der kurze Zeiger, seht nur her,\ngeht rund und rund und eilt nicht sehr.\nVon Zahl zu Zahl, so wandert er\nund sagt uns: Es ist … Uhr."
+   }
+  ],
+  "material": "1 Seil von etwa 6 m, 1 kurzer Pappzeiger (60 cm) und 1 große Lernuhr\n12 Lernuhren, davon die Hälfte mit nur einem Zeiger (Pappteller, Musterklammer, 1 Zeiger)\nBuntstifte\nFür die Reserve: 1 langer Pappzeiger (1 m)",
+  "vorher": [
+   {
+    "t": "Lernuhren aus der Sammlung holen oder aus Papptellern mit Musterklammern bauen, 6 davon nur mit kurzem Zeiger",
+    "tage": 3
+   },
+   {
+    "t": "Pappzeiger schneiden, Zahlenkarten, Tagesbilder und kleine Karten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Platz für den Seilkreis freiräumen und Blätter kopieren",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der lange Zeiger läuft mit",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Beobachten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Zeigt an der großen Lernuhr, wie der lange Zeiger einmal herumläuft, während der kurze um eine Zahl weitergeht. Zwei Kinder spielen es mit Pappzeigern: „Wer ist schneller?“",
+   "kinder": "Beschreiben: „Der lange läuft ganz rum, der kurze nur ein Stück.“ Spielen beide Zeiger von 7 bis 8 Uhr.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "große Lernuhr, 1 kurzer und 1 langer Pappzeiger"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Paare früh fertig sind. Sie bereitet die halben Stunden in Klasse 2 vor, ohne sie zu benennen."
+  },
+  "notizen": "Plan B\n– Kein Platz für den Kreis: die Uhr an die Tafel zeichnen, ein Kind zeigt mit dem Arm.\n– Zeit knapp: nur zwei Uhren auf dem Blatt.\nErwartete Ergebnisse\n– Blatt: der kurze Zeiger zeigt auf 7, 8, 12 und 3.\nSicherheit\n– Das Seil flach legen, niemand zieht daran, beim Drehen Abstand halten.\nOrganisation\n– Sitzordnung im Halbkreis auf der Seite der 6.\n– Zahlenkarten mit Punktbild helfen Kindern, die noch keine Ziffern bis 12 lesen.\n– Niemand muss sagen, wann er zu Hause aufsteht oder schläft, die Zeiten sind Beispiele.",
+  "sachanalyse": "Die Uhr als Skala\n– „13.15 Uhr“ ist keine Größe, sondern ein Zeitpunkt auf einer Skala [[pkepkgv]]\n– Kinder, die auf der gezeichneten Uhr nur Zahlen notieren, erkennen die Abstände nicht als Einheiten [[pkepkmku]]\n– Solche Kinder brauchen Messerfahrungen und sollten selbst Skalen erstellen [[pkepkmku]]\n– Manche Kinder zeichnen an der Uhr nur einen Zeiger [[pkepkmku]]\nZeiten im Alltag\n– Für die Dauer kurzer Abläufe wie Zähneputzen oder Frühstück sollen Kinder Stützpunkte aufbauen [[pkepkgv]]\n– Die Wahrnehmung der Zeit ist sehr subjektiv, deshalb braucht sie immer wieder kurze Übungen [[pkepkzeit 1]]\nWörter\n– Das Domino „Zeit“ verbindet Uhrbilder mit gesprochenen Sätzen wie „Es ist 12 Uhr.“ [[pkddomzeit pkddomzeit:1]]\n– Für Zeitpunkte braucht man andere Messgeräte als für Zeitspannen, etwa die Zeigeruhr statt der Stoppuhr [[pkepkmku]]",
+  "lernvoraussetzungen": "Die Kinder zählen bis 12 und erkennen die Ziffern meist wieder. Sie kennen Wörter wie morgens, mittags und abends. Lesen ist nicht nötig, Bilder und Ansagen tragen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Zahlen bis 12 in der Reihenfolge nennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Abstände durch Schritte vergleichen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Rolle im Spiel übernehmen",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Uhr sagt, wie lange etwas dauert."
+    },
+    {
+     "t": "Der Zeiger springt, wenn etwas passiert."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Uhr mit nur einem Zeiger und Zahl auf der Rückseite",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Zeiger und die doppelte Stunde erklären",
+     "art": "diff"
+    },
+    {
+     "t": "der Satz „Es ist … Uhr“ wird im Chor gesprochen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zahlenkarten mit Punktbild für Ziffern bis 12",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "dida": {
+   "exemplar": "Die volle Stunde ist der einfachste Fall des Uhrlesens: ein Zeiger, eine Zahl, ein Satz. An ihr zeigt sich, dass die Uhr ein Kreis mit gleichen Schritten ist, auf dem ein Zeiger den Augenblick anzeigt.",
+   "gegenwart": "Die Kinder hören täglich Sätze wie „Um 8 beginnt die Schule“ und sehen Uhren im Klassenraum. Wer vor allem Ziffernanzeigen kennt, erlebt an der runden Uhr zum ersten Mal, dass eine Zeigerstellung selbst etwas bedeutet.",
+   "zukunft": "Halbe Stunden, Viertel und Minuten bauen auf dem gleichmäßigen Kreis auf. Auch das Berechnen von Zeitspannen braucht später eine sichere Vorstellung davon, wie weit der Zeiger zwischen zwei Zahlen gegangen ist.",
+   "struktur": "Die Stellung des kurzen Zeigers legt die Stunde fest. Weil die Zahlen gleich weit auseinanderliegen, ist jeder Schritt gleich lang. Zwölf Schritte bringen den Zeiger einmal herum, ein Tag hat zwei solche Runden.",
+   "zugang": "Die Kinder werden selbst zur Uhr. Sie legen die Zahlen, drehen als Zeiger und spielen, was gerade dran ist. So hat jede Zahl eine Erfahrung, bevor sie auf dem Papier erscheint.",
+   "reduktion": "Nur volle Stunden und der kurze Zeiger. Minuten, halbe Stunden, die 24-Stunden-Zählung und Zeitspannen bleiben weg. Der lange Zeiger steht bei Erweitert still auf der 12, was für volle Stunden richtig ist.",
+   "methodik": "Erst gemeinsam die Bodenuhr, dann das Spiel, dann die kleine Uhr zu zweit, zuletzt das eigene Blatt. Von groß zu klein bleibt die Anordnung gleich. Ein Arbeitsblatt als Einstieg ließe die Abstände unbemerkt. Alle sitzen auf einer Seite des Kreises, weil Kinder gegenüber die Uhr sonst auf dem Kopf sähen.",
+   "diff": "Alle bauen mit, rufen die Stunden und zeichnen. Basis stellt mit einem Zeiger nach der Zahl auf der Rückseite. Erweitert nutzt zwei Zeiger und erklärt die doppelte 8. Die Lehrkraft gibt die Ein-Zeiger-Uhr, wenn ein Kind im Kreis die Zahl zum Zeiger noch nicht nennt.",
+   "schwierig": "Die Zahlen rutschen zusammen: die vier Anker fest liegen lassen und je zwei Karten dazwischen verteilen. Der Zeiger zeigt zwischen zwei Zahlen: „Die Spitze muss die Zahl ansehen.“ 8 Uhr abends wird für falsch gehalten: nach den zwei Tagesbildern fragen."
+  },
+  "ziele": [
+   "Der Schüler kann beim Aufbau der Bodenuhr in der richtigen Reihenfolge und mit gleichen Abständen die Zahlen von 1 bis 12 im Kreis anordnen.",
+   "Der Schüler kann an der Lernuhr richtig volle Stunden mit dem kurzen Zeiger einstellen.",
+   "Der Schüler kann zu Bildkarten aus dem Tageslauf im ganzen Satz „Es ist … Uhr“ die volle Stunde zur Tätigkeit nennen.",
+   "Der Schüler kann auf dem Blatt „Mein Tag“ genau auf die Zahl zielend den kurzen Zeiger für vier Uhrzeiten einzeichnen.",
+   "Der Schüler kann beim Spiel auf der Bodenuhr und im Paar geduldig und abwechselnd die Rollen Zeigerkind, Rufende und Uhrsteller übernehmen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Tag",
+   "s": {
+    "titel": "Mein Tag",
+    "klasse": "1",
+    "lin": "1",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "anw": "Zeichne den kurzen Zeiger.",
+     "n": 4,
+     "genau": "stunde",
+     "modus": "zeichnen",
+     "text": "digital",
+     "sprech": "",
+     "satz": false,
+     "groesse": 38,
+     "typ": "uhr",
+     "eigenAn": true,
+     "eigUhr": "7:00\n8:00\n12:00\n3:00",
+     "items": [
+      [
+       7,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       12,
+       0
+      ],
+      [
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "anw": "Male, was du um diese Zeit machst.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "7 Uhr",
+       "8 Uhr"
+      ],
+      [
+       "12 Uhr",
+       "3 Uhr"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 40,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
+    }
+   ]
+  }
+ ]
+}

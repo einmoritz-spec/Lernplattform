@@ -1,0 +1,528 @@
+{
+ "thema": "sachunterricht/berufe",
+ "titel": "Vom Korn zum Pausenbrot: Wie viele Hände braucht eine Scheibe?",
+ "kurz": "Die Kinder spielen als lebende Kette, wie aus Getreide Brot wird, erleben einen Ausfall und halten die Kette mit ihren Händen fest.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "sachunterricht/getreide-brot"
+ ],
+ "plan": {
+  "grobziel": "Am Beispiel des Brotes im Spiel erfahren, wie Berufe nacheinander arbeiten und einander brauchen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-28",
+    "t": "an ausgewählten Beispielen des Nahraums positive Folgen von Wirtschaft sowie ökonomische Probleme (z.B. Erwerbslosigkeit, Armut, Obdachlosigkeit, sozioökonomische Ungleichheiten, Mangel) analysieren und beurteilen (DB, BNE)."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wer alles arbeitet, bis ich ein Brot essen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei der ersten Frage zur Brotscheibe",
+     "mass": "mit den Fingern oder mit Worten",
+     "inhalt": "eine Vermutung zur Zahl der beteiligten Menschen",
+     "op": "äußern"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen mit den Fingern",
+     "erw": "mit dem Beispiel eines Menschen, der mitgearbeitet hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der gespielten Brotkette",
+     "mass": "mit einer passenden Bewegung",
+     "inhalt": "die Arbeit seiner Station",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich mahle.“ und der Bewegung",
+     "erw": "mit dem Satz „Ich bekomme … und gebe … weiter.“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Ausfall einer Station",
+     "mass": "an einem Beispiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum in der Kette ein Beruf den anderen braucht"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Station, die nun wartet",
+     "erw": "mit allen Stationen, die nacheinander warten müssen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den fünf Bildkarten",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Weg vom Feld bis zum Laden",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der eigenen Karte an der richtigen Stelle",
+     "erw": "mit dem ganzen kleinen Kartensatz allein und einem zusätzlichen Helfer"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Scheibe wandert",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt eine Scheibe Brot auf einem Teller herum. Jedes Kind schaut und gibt den Teller weiter.\nFragt: „Wie viele Menschen haben an dieser Scheibe gearbeitet? Zeig es mit deinen Fingern.“\nFragt drei Kinder: „Wer könnte das gewesen sein?“\nLegt die fünf großen Stationskarten verdeckt in die Mitte: „Wir finden es heraus. Wir spielen die Menschen.“",
+    "kinder": "Schauen die Scheibe an und geben den Teller vorsichtig weiter.\nZeigen mit den Fingern, zum Beispiel einen, drei oder alle zehn.\nNennen: „Der Bäcker“, „Die Frau im Laden“, „Ein Bauer“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Scheibe Brot auf einem Teller"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationskarten, verdeckt"
+     }
+    ],
+    "kommentar": "Die Scheibe kennt jedes Kind. Viele nennen nur Bäckerei oder Laden. Daran kann die Kette anknüpfen."
+   },
+   {
+    "phase": "Fünf Stationen proben",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vormachen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt jede Stationskarte und spricht den Satz dazu, zum Beispiel: „Hier ist die Mühle. Ich mahle die Körner zu Mehl.“ Sagt: „Müllerin oder Müller, das kann jeder werden.“\nTeilt fünf Gruppen ein, jede bekommt Karte und Gegenstand.\nMacht den Auftrag vor: „Zeigt eine Bewegung. Sprecht dazu euren Satz.“\nGeht von Gruppe zu Gruppe und lässt sich die Bewegung zeigen.",
+    "kinder": "Gehen zu ihrer Station.\nErfinden eine Bewegung: säen und mähen, lenken, langsam mahlen, kneten, Geld nehmen und Brot reichen.\nSprechen den Satz gemeinsam und üben zweimal.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stationssätze und Erzähltext"
+     },
+     {
+      "typ": "frei",
+      "name": "Ähren und Körner, Mörser, Knete, Brot im Korb"
+     }
+    ],
+    "kommentar": "Jede Gruppe wird für einen Beruf zuständig. Die Bewegung hält den Satz fest, ohne dass gelesen werden muss.",
+    "auftrag": [
+     "10 Minuten",
+     "Erfindet eine Bewegung zu eurem Beruf und sprecht den Satz dazu.",
+     "In fünf Gruppen",
+     "Die Lehrkraft spricht den Satz vor und macht eine Bewegung vor.",
+     "Fertig, wenn alle in der Gruppe Bewegung und Satz zweimal zusammen können.",
+     "Die Lehrkraft schaut jede Gruppe einmal an.",
+     "Station in der Brotkette"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Kind macht die Bewegung mit und sagt den kurzen Satz, zum Beispiel „Ich mahle.“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Kind sagt, was seine Station bekommt und weitergibt: „Ich bekomme Körner und gebe Mehl weiter.“"
+     }
+    ]
+   },
+   {
+    "phase": "Die Kette läuft und stockt",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt die fünf Gruppen in einer Reihe auf, das Ende zeigt zum Klassentisch.\nErzählt „Das Brot ist unterwegs“. Bei jedem Satz spielt eine Gruppe und gibt ihren Gegenstand weiter. Die nächste Gruppe legt ihn ab und zeigt ihren eigenen: aus Körnern wird Mehl, aus Teig wird Brot.\nRuft: „Die Müllerin ist krank!“ Die Gruppe Mühle setzt sich hin.\nLässt neu starten und hält bei der Mühle an: „Wer wartet jetzt? Und warum?“\nFragt: „Was können wir tun?“ Erwartet: Jemand hilft aus, eine andere Mühle mahlt.",
+    "kinder": "Spielen ihre Bewegung, sprechen ihren Satz und reichen den Gegenstand weiter.\nMerken: Nach dem Fahrer geht es nicht weiter.\nSagen: „Die Bäckerin hat kein Mehl.“ „Im Laden gibt es kein Brot.“ „Wir bekommen nichts.“\nMachen Vorschläge.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Erzähltext „Das Brot ist unterwegs“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Gegenstände der Stationen"
+     }
+    ],
+    "kommentar": "Erst der Ausfall macht die Abhängigkeit spürbar. Die Kinder sehen das Warten an den Mitschülern, nicht nur im Gespräch."
+   },
+   {
+    "phase": "Die Brotkette auf der Papierbahn",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt eine lange Papierbahn auf den Boden und zeichnet fünf leere Felder mit Pfeilen.\nFragt: „Wer kommt zuerst?“ Jede Gruppe legt ihre Karte in ihr Feld, die Klasse prüft von vorn.\nSagt: „Jedes Kind umfährt eine Hand unter seiner Karte. So sehen wir, wer mitgeholfen hat.“\nRuft Kinder, die fertig sind, zum kleinen Kartensatz.",
+    "kinder": "Legen die fünf Karten in die Reihenfolge und sprechen die Kette vom Feld bis zum Laden.\nUmfahren eine Hand, zu zweit hält ein Kind das Papier fest.\nLegen dann allein den kleinen Kartensatz und überlegen, wer noch helfen muss.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Papierbahn mit 5 Feldern, 24 Buntstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kleine Kettenkarten"
+     }
+    ],
+    "kommentar": "Die Hände machen die vielen Beteiligten sichtbar und geben jedem Kind einen eigenen Anteil am Ergebnis.",
+    "auftrag": [
+     "9 Minuten",
+     "Male deine Hand unter die Karte deiner Station.",
+     "Jedes Kind für sich, in der Stationsgruppe",
+     "Ein Nachbarkind hält das Papier fest.",
+     "Fertig, wenn deine Hand auf der Bahn ist.",
+     "Die Gruppe zählt ihre Hände.",
+     "Brotkette mit Händen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Kind legt mit der Gruppe die eigene Karte an ihren Platz, umfährt seine Hand und zeigt, wer davor und danach kommt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Kind legt danach den kleinen Kartensatz allein in die Reihenfolge und malt auf die leere Karte einen Helfer, der noch fehlt, zum Beispiel für die kaputte Mühle."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wie viele Hände?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Setzt die Klasse um die Papierbahn. Zählt mit allen die Hände, Feld für Feld.\nFragt: „Waren es wirklich nur so viele? Wer fehlt noch?“\nZeigt auf eine Karte: „Stell dir vor, diese Station fehlt. Wer muss dann warten?“\nDaumenprobe: „Ich weiß, dass an einem Brot viele Menschen arbeiten.“",
+    "kinder": "Zählen mit, soweit sie können.\nNennen weitere Helfer: „Wer den Traktor repariert“, „Wer den Ofen baut“, „Wer putzt“. Kinder mit Kettenkarten zeigen ihr Bild.\nAntworten für die genannte Station und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Papierbahn mit den Händen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kleine Kettenkarten"
+     }
+    ],
+    "kommentar": "Die Zahl 24 steht für die eigene Klasse. Die Nachfrage zeigt, dass die wirkliche Kette noch länger ist."
+   }
+  ],
+  "material": "1 Scheibe Brot auf einem Teller, 1 ganzes Brot im Korb\nÄhren oder ein Ährenbild, 1 Stoffbeutel mit etwa 2 Händen Körnern\n1 Mörser mit Stößel und 1 Handvoll Körner, 1 verschlossenes Glas Mehl\n1 Klumpen Knete als Teig\n1 Papierbahn (etwa 4 m), 24 Buntstifte, Klebeband",
+  "notizen": "Plan B\n– Zeit knapp: beim Kettenspiel nur ein Durchlauf und dann der Ausfall. Die Hände werden am nächsten Tag ergänzt.\n– Zu wenig Platz: die Kette im Sitzen rund um den Kreis spielen.\nErwartetes Ergebnis\n– Reihenfolge: Feld, Lkw, Mühle, Backstube, Laden. Auf der Bahn ist je Kind eine Hand.\n– Fehlende Helfer: wer den Traktor repariert, den Ofen baut, putzt, den Strom liefert.\nSicherheit\n– Der Mörser bleibt auf dem Tisch, Körner kommen nicht in den Mund.\n– Bei Getreideallergie (Mehlstaub) bleibt das Mehl im geschlossenen Glas.\n– Das Brot aus dem Kreis wird nicht gegessen, weil viele es angefasst haben können.\nWer früher fertig ist\n– legt mit einem Partnerkind die kleinen Karten, eines nimmt heimlich eine weg, das andere rät.",
+  "sachanalyse": "Vom Feld zum Brot\n– In den Ähren oder Rispen der Getreide sitzen die Körner, von Spelzen umhüllt [[mgt 2]] [[sas 19]]\n– Aus dem Mehl der Körner entstehen Backwaren und Nudeln [[mgt 2]] [[sas 19]]\n– Auf mehr als der Hälfte der Äcker in Deutschland wächst Getreide [[laf 6]]\n– Kinder können eine Mühle oder Bäckerei besuchen und dort zum Beispiel fragen, woher das Getreide kommt und an wen das Mehl verkauft wird [[mgt 6]]\nArbeit und Arbeitsteilung\n– Die Untersuchung beginnt bei Berufen, denen Kinder im Alltag begegnen [[lpslsa26 19]]\n– Zum Thema Arbeit gehört der Begriff der Arbeitsteilung als Grundbegriff [[prsu13 36]]\n– Schon beim gemeinsamen Vorbereiten eines Festes erfahren Kinder, was geteilte Arbeit heißt [[prsu13 33]]\n– Kein Beruf ist einem Geschlecht vorbehalten [[lpsth26 34]]",
+  "lernvoraussetzungen": "Die Kinder kennen Brot und wissen, dass man es im Laden oder beim Bäcker kauft. Sie können in einer kleinen Gruppe eine Bewegung nachmachen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Brot als Lebensmittel aus dem Alltag kennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Gruppe abwarten und gemeinsam sprechen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Bilder in eine Reihenfolge legen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Brot kommt einfach aus dem Laden."
+    },
+    {
+     "t": "Die Bäckerin macht alles allein, auch das Mehl."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurze Sätze und Bewegung statt Lesen, Zeigen ist eine gültige Antwort",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzauftrag mit kleinem Kartensatz für Kinder, die schnell sind",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Mühle, mahlen, Mehl beim Handeln wiederholen",
+     "art": "sprache"
+    },
+    {
+     "t": "Platz für die Kette im Raum frei räumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann bei der ersten Frage zur Brotscheibe mit den Fingern oder mit Worten eine Vermutung zur Zahl der beteiligten Menschen äußern.",
+   "Der Schüler kann in der gespielten Brotkette mit einer passenden Bewegung die Arbeit seiner Station darstellen.",
+   "Der Schüler kann nach dem Ausfall einer Station an einem Beispiel erklären, warum in der Kette ein Beruf den anderen braucht.",
+   "Der Schüler kann mit den fünf Bildkarten in der richtigen Reihenfolge den Weg vom Feld bis zum Laden ordnen."
+  ],
+  "vorher": [
+   {
+    "t": "Ähren oder ein Ährenbild, Körner und Mörser besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Eltern nach Allergien gegen Getreide und Mehlstaub fragen",
+    "tage": 7
+   },
+   {
+    "t": "Stationskarten, Kettenkarten und Apfelkarte drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Brot und eine Scheibe kaufen, Papierbahn mit fünf Feldern und Pfeilen vorbereiten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Feld",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/weichweizen.webp"
+     },
+     {
+      "v": "Lkw",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M3 18h36v28H3zM39 26h13l9 11v9H39z'/><circle cx='15' cy='50' r='6'/><circle cx='49' cy='50' r='6'/><path d='M45 31h6l4 6H45z'/></svg>"
+     },
+     {
+      "v": "Mühle",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 60l4-32h12l4 32zM24 28l8-10 8 10'/><path d='M32 24L12 6M32 24L52 6M32 24L14 42M32 24L50 42'/><path d='M12 6l-6 7 14 8M52 6l6 7-14 8M28 60v-9h8v9'/></svg>"
+     },
+     {
+      "v": "Backstube",
+      "r": "",
+      "bild": "bilder/sachunterricht/getreide-brot/mischbrot.webp"
+     },
+     {
+      "v": "Laden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 28v32h48V28M5 28l5-18h44l5 18'/><path d='M5 28q4.500 8 9 0 4.500 8 9 0 4.500 8 9 0 4.500 8 9 0 4.500 8 9 0 4.500 8 9 0'/><path d='M14 60V40h12v20M33 40h17v11H33z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kleine Kettenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Feld",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/weichweizen.webp"
+     },
+     {
+      "v": "Lkw",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M3 18h36v28H3zM39 26h13l9 11v9H39z'/><circle cx='15' cy='50' r='6'/><circle cx='49' cy='50' r='6'/><path d='M45 31h6l4 6H45z'/></svg>"
+     },
+     {
+      "v": "Mühle",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 60l4-32h12l4 32zM24 28l8-10 8 10'/><path d='M32 24L12 6M32 24L52 6M32 24L14 42M32 24L50 42'/><path d='M12 6l-6 7 14 8M52 6l6 7-14 8M28 60v-9h8v9'/></svg>"
+     },
+     {
+      "v": "Backstube",
+      "r": "",
+      "bild": "bilder/sachunterricht/getreide-brot/mischbrot.webp"
+     },
+     {
+      "v": "Laden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 28v32h48V28M5 28l5-18h44l5 18'/><path d='M5 28q4.500 8 9 0 4.500 8 9 0 4.500 8 9 0 4.500 8 9 0 4.500 8 9 0 4.500 8 9 0'/><path d='M14 60V40h12v20M33 40h17v11H33z'/></svg>"
+     },
+     {
+      "v": "Wer fehlt?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Stationssätze und Erzähltext",
+    "art": "text",
+    "text": "Stationssätze\nFeld: Landwirtin, Landwirt: „Ich säe und ernte Getreide.“\nLkw: Fahrerin, Fahrer: „Ich bringe die Körner zur Mühle.“\nMühle: Müllerin, Müller: „Ich mahle die Körner zu Mehl.“\nBackstube: Bäckerin, Bäcker: „Ich knete Teig und backe Brot.“\nLaden: Verkäuferin, Verkäufer: „Ich verkaufe das Brot.“\n\nDas Brot ist unterwegs\nAuf dem Feld steht das Getreide. Die Landwirtin erntet die Körner.\nDer Fahrer lädt die Säcke auf und bringt sie zur Mühle.\nDie Müllerin mahlt die Körner zu Mehl.\nDer Bäcker rührt Teig, knetet ihn und backt Brot.\nDie Verkäuferin legt das Brot in den Korb und verkauft es.\nUnd wer isst es? Wir!"
+   },
+   {
+    "id": "k4",
+    "name": "Apfelkarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Apfel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 20c-8-7-22-3-22 13 0 14 10 27 16 27 3 0 4-2 6-2s3 2 6 2c6 0 16-13 16-27 0-16-14-20-22-13z'/><path d='M32 20q0-10 6-15M36 12q8-7 14-2-6 8-14 2'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Apfelkette",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Kreisgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Legt die Apfelkarte in die Mitte: „Ein Apfel liegt im Laden. Wie ist er dahin gekommen?“\nLegt die Karten Feld, Lkw, Mühle, Backstube, Laden daneben: „Welche brauchen wir für den Apfel? Welche nicht?“\nFragt: „Der Lkw fährt heute nicht. Wer wartet?“",
+   "kinder": "Legen eine Kette: Baum, Pflücken, Lkw, Laden.\nSagen: „Die Mühle brauchen wir nicht, der Apfel wird nicht gemahlen.“\nNennen, wer ohne Lkw wartet: der Laden und wir.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Apfelkarte"
+    },
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Stationskarten"
+    }
+   ],
+   "kommentar": "Am zweiten Beispiel zeigt sich, ob die Kinder die Abhängigkeit auch ohne das gespielte Brot sehen. Lohnt sich, wenn die Hände schnell gemalt sind. Für das Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Das Brot steht für fast alles, was Kinder essen, anziehen und benutzen: Es hat einen Weg hinter sich, auf dem viele nacheinander arbeiten. An einer kurzen Kette mit fünf Stationen lässt sich erleben, was Arbeitsteilung heißt, ohne das Wort zu brauchen.",
+   "gegenwart": "Pausenbrot haben die Kinder täglich in der Dose. Die meisten haben es nur im Laden, beim Bäcker oder zu Hause auf dem Teller erlebt, sodass die Arbeit davor unsichtbar bleibt.",
+   "zukunft": "Die Vorstellung von einer Kette, in der einer auf den anderen angewiesen ist, trägt später die Wege vom Korn zum Mehl, von der Kuh zum Käse und das Nachdenken über Handel und Wirtschaft. Auch das Wort Arbeitsteilung kann dann an dieses Spiel anknüpfen.",
+   "struktur": "Jede Station nimmt etwas an, verändert oder bewegt es und gibt es weiter. Dadurch hängt jede von der davor ab, und fällt eine aus, warten alle danach. Diese Richtung, erst Feld, dann Laden, ist der Kern.",
+   "zugang": "Eine einzelne Scheibe wirft die Frage auf, wie viele Menschen daran gearbeitet haben. Antworten dürfen mit den Fingern gezeigt werden. Geprüft wird sie nicht durch Erklären, sondern indem die Kinder selbst die Menschen spielen.",
+   "bildung": "Die Kinder erfahren, dass ihr Frühstück auf der Arbeit von Menschen beruht, die sie nicht kennen. Sie erleben sich als Teil einer Gruppe, deren Station gebraucht wird, und merken am eigenen Warten, was Angewiesensein bedeutet.",
+   "reduktion": "Fünf Stationen mit je einem Beruf ersetzen den wirklichen Weg, auf dem viel mehr Menschen mitwirken. Saatgut, Trocknen, Lagern, Zwischenhandel und Geld bleiben weg. Die Vereinfachung ist richtig, weil die Reihenfolge stimmt, und die Frage „Wer fehlt noch?“ sagt offen, dass die Kette länger ist.",
+   "lernaufgabe": "„Werdet die Menschen, die für unser Brot arbeiten, und findet heraus: Was passiert, wenn eine Station fehlt?“ Der Ausfall ist nicht vorgemacht, die Kinder erleben ihn und suchen selbst nach einem Ausweg.",
+   "methodik": "Erst proben die Gruppen ihre Station, dann läuft die Kette, erst dann fällt die Mühle aus: Eine Störung ist nur spürbar, wenn der glatte Ablauf vorher bekannt ist. Die Mühle steht in der Mitte, so bleibt ein Teil der Kette tätig und ein Teil wartet sichtbar. Ein Film über die Bäckerei zeigte nur eine Station.",
+   "diff": "Alle spielen, legen ihre Karte und umfahren ihre Hand. Basis sagt den kurzen Satz und zeigt, wer wartet. Erweitert spricht vom Bekommen und Weitergeben, legt die kleine Kette allein und findet einen fehlenden Helfer. Wer beim Proben nur zuschaut, bekommt den Gegenstand in die Hand und damit eine Aufgabe.",
+   "schwierig": "Alle spielen den Bäcker: vor dem Spiel zeigt jede Gruppe noch einmal ihre Karte. Ein Kind meint, dann backt eben der Bäcker ohne Mehl: die leere Mehlschale zeigen und fragen, woraus. Das Umfahren der Hände dauert: ein Partnerkind hält das Papier, Ausmalen kommt später.",
+   "momente": "Beim Proben: Passt die Bewegung zur Arbeit der Station? Beim Ausfall: Zeigt oder nennt das Kind, wer als Nächstes wartet, und sagt es warum? Beim Legen der Karten: Beginnt es beim Feld oder beim Laden? Das zeigt, ob es den Weg oder nur den Einkauf vor Augen hat."
+  }
+ },
+ "blaetter": []
+}

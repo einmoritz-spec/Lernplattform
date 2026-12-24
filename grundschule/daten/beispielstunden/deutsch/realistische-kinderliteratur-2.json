@@ -18,16 +18,16 @@
     "t": "typische Merkmale unterschiedlicher Textsorten beschreiben und exemplarische Texte zuordnen"
    }
   },
-  "grobziel2": "Gelesenes mit eigenen Erfahrungen vergleichen",
+  "grobziel2": "Zu einem Buch auf einer Empfehlungskarte Vertrautes und Fremdes in kurzen Sätzen aufschreiben",
   "grobMeta2": {
    "th": [
     "selbst",
     "sozial"
    ],
-   "kb": "Lesen",
+   "kb": "Schreiben",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "Gelesenes mit eigenen Erfahrungen vergleichen,"
+    "id": "th26-d-10",
+    "t": "offene und an Vorgaben gebundene Schreibanlässe aufgreifen"
    }
   },
   "kinderziel": "Heute finden wir heraus, welche Geschichten bei uns passieren könnten.",
@@ -85,7 +85,7 @@
      "selbst"
     ],
     "ab": "II",
-    "kb": "Lesen",
+    "kb": "Schreiben",
     "diff": {
      "an": true,
      "basis": "mit den Satzanfängen „Das kenne ich:“ und „Das ist mir fremd:“",
@@ -108,16 +108,22 @@
     "tz": [
      1
     ],
-    "lehrer": "Liest Anfang A und danach Anfang B vor (siehe Notizen).\nFragt: „Welche Geschichte könnte bei uns passieren? Woran merkt ihr das?“\nLegt zwei Reifen so, dass sie sich überschneiden, mit den Schildern „Das könnte passieren“ und „Das kann nicht passieren“.\nZeigt auf die Mitte: „Was könnte hierhin kommen?“",
+    "lehrer": "Liest Anfang A und danach Anfang B vor.\nFragt: „Welche Geschichte könnte bei uns passieren? Woran merkt ihr das?“\nLegt zwei Reifen so, dass sie sich überschneiden, mit den Schildern „Das könnte passieren“ und „Das kann nicht passieren“.\nZeigt auf die Mitte: „Was könnte hierhin kommen?“\nNennt das Ziel: „Heute prüft ihr Bücher: Könnte das bei uns passieren?“",
     "kinder": "Hören zu.\nAntworten: „A, weil Kinder wirklich Fahrrad fahren lernen.“, „B nicht, Hamster reden nicht.“\nVermuten zur Mitte: „Ein Buch, in dem beides vorkommt.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "zwei Reifen"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zwei Anfänge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Reifenschilder"
      },
      {
       "typ": "frei",
-      "name": "zwei Schilder"
+      "name": "zwei Reifen"
      }
     ],
     "kommentar": "Die beiden Anfänge machen den Unterschied an einer einzigen Frage fest, die die Kinder später selbst anwenden. Die Mitte nimmt das starre Entweder-oder.",
@@ -137,7 +143,7 @@
      1,
      2
     ],
-    "lehrer": "Gibt jeder Vierergruppe zwei Bücher, je eine Seite ist mit einem Klebezettel markiert.\nErklärt die Rollen: Vorlesen, Zeigen, Legen, Sprechen. Beim zweiten Buch wandern die Rollen.\nSagt: „Seht euch Titelbild, Bilder und die Seite an. Legt erst, wenn ihr eine Stelle gefunden habt.“\nHilft beim Vorlesen und fragt: „Wo genau seht ihr das?“",
+    "lehrer": "Gibt jeder Vierergruppe zwei Bücher (ersatzweise eine Textkarte), je eine Seite ist mit einem Klebezettel markiert.\nErklärt die Rollen: Vorlesen, Zeigen, Legen, Sprechen. Beim zweiten Buch wandern die Rollen.\nSagt: „Seht euch Titelbild, Bilder und die Seite an. Legt erst, wenn ihr eine Stelle gefunden habt.“\nHilft beim Vorlesen und fragt: „Wo genau seht ihr das?“",
     "kinder": "Betrachten Titelbild und Bilder, lesen die markierte Seite.\nSuchen die Beweisstelle und entscheiden.\nLegen das Buch mit ihrem Gruppenzettel in einen Reifen oder in die Mitte.\nSchnelle Gruppen suchen eine zweite Stelle und notieren die Seitenzahl auf der Rückseite des Zettels.",
     "medien": [
      {
@@ -145,17 +151,23 @@
       "name": "12 Bücher mit markierter Seite"
      },
      {
-      "typ": "frei",
-      "name": "die Reifen am Boden"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ersatzkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösung der Ersatzkarten"
      },
      {
       "typ": "frei",
-      "name": "6 Gruppenzettel doppelt"
+      "name": "12 Gruppenzettel"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
     "kommentar": "Die Kinder müssen etwas zeigen und nicht nur raten. So lernen sie, am Buch hinzusehen, statt aus dem Titel zu schließen.",
@@ -168,6 +180,16 @@
      "Fertig, wenn beide Bücher liegen.",
      "Die ganze Gruppe zeigt auf dieselbe Stelle.",
      "Zwei Bücher, Gruppenzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Untersuchen ein Bilderbuch, zeigen auf ein Bild und sprechen den Satz „Das geht, weil …“ oder „Das geht nicht, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Untersuchen das Buch, in dem beides vorkommt, finden je eine Stelle für „geht“ und „geht nicht“ und begründen den Platz in der Mitte."
+     }
     ]
    },
    {
@@ -192,8 +214,9 @@
       "name": "die sortierten Bücher"
      },
      {
-      "typ": "frei",
-      "name": "Tafel: realistisch, fantastisch"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der häufige Irrtum „realistisch ist wirklich passiert“ wird an einem Buch besprochen, das die Kinder gerade selbst eingeordnet haben.",
@@ -212,8 +235,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Verteilt das Blatt und liest die Aufgaben vor.\nBittet, ein Buch aus dem Reifen „könnte passieren“ oder aus der Mitte zu wählen.\nBasis-Kinder dürfen ihr Buch holen und ein Bild zeigen, bevor sie schreiben.",
-    "kinder": "Kreuzen die vier Sätze an.\nSchreiben Titel und je einen Satz zu „Das kenne ich“ und „Das ist mir fremd“.\nErweiterte schreiben den Hunde-Satz um.",
+    "lehrer": "Verteilt das Blatt und liest die Aufgaben vor.\nBittet, ein Buch aus dem Reifen „könnte passieren“ oder aus der Mitte zu wählen.\nLässt Kinder, die noch mühsam lesen, ihr Buch holen und ein Bild zeigen, bevor sie schreiben.",
+    "kinder": "Kreuzen zu den vier Sätzen ja oder nein an.\nSchreiben Titel und je einen Satz zu „Das kenne ich“ und „Das ist mir fremd“.\nWer die Stern-drei-Aufgabe wählt, macht den Hunde-Satz möglich.",
     "medien": [
      {
       "typ": "blatt",
@@ -263,8 +286,8 @@
     "kommentarAp": "Ein leichtes Ratespiel und ein eigener Wunsch beenden die Stunde fröhlich."
    }
   ],
-  "material": "12 Bücher aus der Bücherei, meist Bilderbücher: etwa 5 aus dem Alltag, 5 mit Zauber oder sprechenden Tieren, 2 mit beidem; je eine Seite mit Klebezettel\nOder, wo ein Buch fehlt: Ersatzkarten aus den Notizen\nZwei Reifen, Schilder „Das könnte passieren“ und „Das kann nicht passieren“\n12 Gruppenzettel (je Gruppe 2) mit der Gruppennummer\nJe Kind das Blatt „Meine Empfehlungskarte“\nBasis: Bilderbücher und Satzanfänge; Erweitert: ein Buch aus der Mitte und die Umschreibeaufgabe; Werkzeug der App: Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Eine realistische Geschichte ist erfunden, könnte aber so geschehen. In der fantastischen geschieht Unmögliches.\n– Vorher jede markierte Seite selbst prüfen: Ist darauf eine Stelle, die die Zuordnung beweist?\n\nText zum Vorlesen\n– A: „Heute soll Tilda ohne Stützräder fahren. Ihre Knie zittern. Opa hält den Gepäckträger fest. ‚Nicht loslassen!‘, ruft sie.“\n– B: „Als Kemal die Schultasche öffnet, sitzt sein Hamster darin. ‚Ich komme mit‘, sagt der Hamster. ‚Ich kann nämlich rechnen.‘“\n\nErsatzkarten (statt eines fehlenden Buches, mit Lösung)\n– „Nuri ist neu in der Klasse. In der Pause steht er allein am Zaun.“ (möglich)\n– „Die Füchsin bindet ihre Schürze um. ‚Heute backe ich Brot‘, sagt sie.“ (unmöglich)\n– „Ella wackelt an ihrem Zahn. Beim Apfelessen ist er plötzlich weg.“ (möglich)\n– „Am Montag hebt Bos Ranzen ab. Er fliegt über die Turnhalle.“ (unmöglich)\n– „Oma packt ihre Tassen in eine Kiste. Mira darf die Kiste bemalen.“ (möglich)\n– „Jonas kann nicht schlafen. Da fragt sein Stoffhase: ‚Hast du auch Angst?‘“ (beides: nicht schlafen geht, ein sprechender Hase nicht)\n\nDifferenzierung\n– Basis: Bilderbücher, Satzanfang „Das geht, weil …“, Vorlesehilfe durch das Gruppenkind mit der Vorleserolle.\n– Erweitert: Buch mit beidem, zwei Stellen, den Satz „Ein Hund liest in der Schule laut vor.“ möglich machen. Mögliche Lösung: „Ein Kind liest in der Schule seinem Hund laut vor.“ oder „Ein Junge liest in der Schule laut vor.“\n– Sprache: „erfunden“, „möglich“, „unmöglich“ vorab an Beispielen klären.\n\nWenn die Zeit knapp wird\n– Jede Gruppe untersucht nur ein Buch. Die Ankreuzaufgabe wird mündlich gelöst.",
+  "material": "12 Bücher mit markierter Seite\n2 Reifen\n12 Gruppenzettel (je Gruppe 2) mit der Gruppennummer\nJe Kind das Blatt „Meine Empfehlungskarte“\nTimer",
+  "notizen": "Plan B\n– Ein Buch fehlt: die Ersatzkarten verwenden.\n– Zeit knapp: Jede Gruppe untersucht nur ein Buch, die Ankreuzaufgabe wird mündlich gelöst.\nErwartete Ergebnisse\n– Anfang A könnte passieren, Anfang B nicht.\n– Ankreuzen: Münze ja, Löffel nein, Oma ja, Bus nein.\n– Hunde-Satz: „Ein Kind liest in der Schule seinem Hund laut vor.“\nSicherheit\n– Bücher mit Trennung oder Tod nur, wenn die Lehrkraft die Klasse gut kennt. Niemand muss Eigenes erzählen.\nOrganisation\n– Rollen: Vorlesen, Zeigen, Legen, Sprechen.\n– „möglich“, „unmöglich“ und „erfunden“ vorab an Beispielen klären.",
   "sachanalyse": "Möglich oder unmöglich\n– Auch für Bilderbücher gilt: Eine Geschichte ist möglich, also realistisch, oder nach unserem Wirklichkeitsmodell nicht möglich, also fantastisch [[staiger22 18]]\n– Im erzählenden Bilderbuch mischen sich beide Ebenen auffallend häufig [[thi 222]]\n– „Realistisch“ heißt nicht „wirklich passiert“: Die Geschichte ist erfunden, könnte aber so geschehen [[kruse12 4]]\n– Kurze Textanfänge oder Buchcover lassen sich nach „könnte passieren“ und „kann nicht passieren“ ordnen und begründen [[staiger22 18]] [[thi 222]]\nWas Kinder mitbringen\n– Im Vertrauten wie im Fremden können Kinder etwas von sich wiederfinden [[kruse12 5–6]]\n– Satzanfänge wie „Ich hätte auch …“ oder „Ich würde nie …“ helfen beim Stellungnehmen [[kruse12 6]]\nBücher und Empfehlung\n– Bilderbücher greifen seit den 1980er-Jahren auch Trennung, Armut oder Tod auf [[thi 221–222]]\n– Kinder überlegen, wem ein Buch gefallen könnte, und empfehlen es [[spin10 194]]",
   "lernvoraussetzungen": "Die Kinder kennen Bücher mit Zauber und Geschichten aus dem Alltag, ohne sie so zu benennen. Sie lesen kurze Sätze, teils noch mühsam, und hören beim Vorlesen zu. Arbeit in Vierergruppen ist ihnen aus kurzen Aufgaben bekannt.",
   "lv": {
@@ -328,6 +351,135 @@
    "Die Schülerinnen und Schüler können an Titelbild und einer Buchseite richtig ein Buch einem Reifen oder der Mitte zuordnen.",
    "Die Schülerinnen und Schüler können mit einer gezeigten Stelle nachvollziehbar ihre Wahl begründen.",
    "Die Schülerinnen und Schüler können in ihrem eigenen Buch oder auf einer Karte in kurzen Sätzen Vertrautes und Fremdes benennen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Wort tauschen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Schreibt an: „Am Montag hebt Bos Ranzen ab.“ und fragt: „Tauscht nur wenige Wörter, dann könnte es passieren.“\nDreht danach um: „Oma packt ihre Tassen in eine Kiste.“ Macht den Satz unmöglich.",
+   "kinder": "Sagen zum Beispiel: „Am Montag hebt Bo seinen Ranzen hoch.“\nErfinden: „Omas Tassen packen sich selbst in die Kiste.“\nDas Partnerkind zeigt mit dem Daumen, ob der neue Satz passieren könnte.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel"
+    }
+   ],
+   "kommentar": "Am veränderten Satz wird sichtbar, welches Wort die Geschichte unmöglich macht. Die Reserve lohnt sich, wenn die Empfehlungskarten früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Zwölf Bücher stehen für die Frage, die man an jede Geschichte stellen kann: Kann das in unserer Welt geschehen? Ein Rad fahrendes Mädchen und ein rechnender Hamster zeigen die beiden Pole, ein Buch mit beidem, dass die Grenze auch mitten durch eine Geschichte gehen kann.",
+   "gegenwart": "Die Kinder kennen aus Büchern, Hörspielen und Filmen sprechende Tiere ebenso wie Geschichten vom ersten Schultag. Sie mögen oft beides, haben aber selten gefragt, was davon bei ihnen passieren könnte und warum eine erfundene Geschichte trotzdem nah wirkt.",
+   "zukunft": "Aus „könnte passieren“ werden später die Begriffe realistisch und fantastisch, mit denen Textsorten wie Märchen und Erzählung unterschieden werden. Die Empfehlungskarte ist die Vorstufe zur Buchvorstellung, bei der man Gründe aus dem Buch nennt.",
+   "struktur": "Eine Geschichte kann erfunden und trotzdem möglich sein. Entscheidend ist, ob die Ereignisse mit dem vereinbar sind, was in der Welt geschehen kann, nicht, ob sie geschehen sind. Unmögliches macht ein Buch fantastisch, auch wenn vieles daran vertraut ist.",
+   "zugang": "Zwei Anfänge, die beide harmlos beginnen, trennen sich an einem Satz: Der Hamster spricht. Diesen Bruch bemerken die Kinder sofort. Die überlappenden Reifen halten die Frage offen, wohin ein Buch gehört, in dem beides vorkommt.",
+   "reduktion": "Es geht nur um die Unterscheidung möglich oder unmöglich und um Vertrautes und Fremdes. Gattungen wie Märchen oder Sage bleiben weg. Traum und Spiel in Geschichten werden nicht gesondert behandelt; kommt so ein Fall vor, entscheidet die Frage, was im Buch wirklich geschieht.",
+   "methodik": "Echte Bücher in der Hand statt nur Satzkarten: Titelbild und Seite liefern Belege, die man zeigen kann. Die Gruppe sortiert vor dem Gespräch, damit es an ihren eigenen Entscheidungen beginnt. Die Rollen wandern beim zweiten Buch, damit nicht immer dasselbe Kind vorliest.",
+   "diff": "Alle untersuchen Bücher, zeigen eine Stelle und schreiben eine Karte. Basis: Bilderbuch, Satzanfänge, Zeigen statt Vorlesen. Erweitert: Buch mit beidem, zwei Stellen und der Umschreibesatz. Die Lehrkraft gibt das Mischbuch der Gruppe, die beim ersten Buch ihre Stelle ohne Nachfrage zeigt.",
+   "schwierig": "„Realistisch ist, was wirklich passiert ist“: fragen, ob man Tilda besuchen könnte, und auf „ausgedacht, aber möglich“ führen. „Tiere gleich unmöglich“: ein Buch zeigen, in dem ein Hund nur bellt und läuft. Eine Gruppe streitet: beide Stellen zeigen lassen, dann in die Mitte legen."
+  },
+  "vorher": [
+   {
+    "t": "12 Bücher aus der Bücherei holen: etwa 5 aus dem Alltag, 5 mit Zauber oder sprechenden Tieren, 2 mit beidem",
+    "tage": 7
+   },
+   {
+    "t": "In jedem Buch eine Seite mit Klebezettel markieren und prüfen, ob dort ein Beweis steht",
+    "tage": 2
+   },
+   {
+    "t": "Schilder, Textanfänge und Ersatzkarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zwei Anfänge",
+    "art": "text",
+    "text": "A: Heute soll Tilda ohne Stützräder fahren. Ihre Knie zittern. Opa hält den Gepäckträger fest. „Nicht loslassen!“, ruft sie.\n\nB: Als Kemal die Schultasche öffnet, sitzt sein Hamster darin. „Ich komme mit“, sagt der Hamster. „Ich kann nämlich rechnen.“"
+   },
+   {
+    "id": "k2",
+    "name": "Reifenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Das könnte passieren.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das kann nicht passieren.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ersatzkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nuri ist neu in der Klasse. In der Pause steht er allein am Zaun.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Füchsin bindet ihre Schürze um. „Heute backe ich Brot“, sagt sie.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ella wackelt an ihrem Zahn. Beim Apfelessen ist er plötzlich weg.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Am Montag hebt Bos Ranzen ab. Er fliegt über die Turnhalle.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Oma packt ihre Tassen in eine Kiste. Mira darf die Kiste bemalen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jonas kann nicht schlafen. Da fragt sein Stoffhase: „Hast du auch Angst?“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösung der Ersatzkarten",
+    "art": "text",
+    "text": "Nuri: könnte passieren.\nFüchsin: kann nicht passieren.\nElla: könnte passieren.\nBos Ranzen: kann nicht passieren.\nOmas Tassen: könnte passieren.\nJonas: beides. Nicht schlafen geht, ein sprechender Stoffhase nicht."
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "realistisch: erfunden, könnte aber passieren\nfantastisch: Unmögliches passiert"
+   }
   ]
  },
  "blaetter": [
@@ -337,7 +489,8 @@
    "s": {
     "titel": "Meine Empfehlungskarte",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -358,7 +511,7 @@
      "anw": "Das kenne ich:",
      "loesung": "Zum Beispiel: Ich habe auch Angst vor dem ersten Schultag.",
      "niveau": 1,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -366,7 +519,7 @@
      "anw": "Das ist mir fremd:",
      "loesung": "Zum Beispiel: Ich bin noch nie umgezogen.",
      "niveau": 2,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -374,7 +527,7 @@
      "anw": "Mache den Satz möglich: Ein Hund liest in der Schule laut vor.",
      "loesung": "Zum Beispiel: Ein Kind liest in der Schule seinem Hund laut vor.",
      "niveau": 3,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }

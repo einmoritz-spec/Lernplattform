@@ -1,0 +1,513 @@
+{
+ "thema": "mathe/wuerfelgebaeude",
+ "titel": "Gucken, Tuch drüber, nachbauen: Wer hat das Blitzauge?",
+ "kurz": "Die Kinder merken sich kleine Würfelgebäude mit den Augen, bauen sie nach, sammeln Merktricks und bauen nach Worten.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Einfache Würfelgebäude nach Sicht und mündlicher Beschreibung nachbauen und dabei auf die Lage der Würfel achten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "mit Körpern bauen (z. B. einfache Würfelgebäude)"
+   }
+  },
+  "amk": [
+   "Mathematisch kommunizieren",
+   "Mit mathematischen Objekten und Werkzeugen arbeiten"
+  ],
+  "kinderziel": "Heute merke ich mir Würfelhäuser mit den Augen und baue sie nach.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach kurzem Hinsehen",
+     "mass": "mit der richtigen Anzahl und an der richtigen Stelle",
+     "inhalt": "ein Gebäude aus Würfeln",
+     "op": "nachbauen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "aus drei Würfeln und mit zweimal Hinsehen",
+     "erw": "aus fünf oder sechs Würfeln, auch Kante an Kante"
+    },
+    "quelle": {
+     "id": "th26-m-17",
+     "t": "mit Körpern bauen (z. B. einfache Würfelgebäude)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleichen mit dem Vorbild",
+     "mass": "in eigenen Worten",
+     "inhalt": "einen Merktrick",
+     "op": "nennen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er auf die unterste Würfelreihe zeigt und sie zählt",
+     "erw": "mit einem Trick, der zwei Dinge verbindet, zum Beispiel Form und Anzahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Bauen nach Worten",
+     "mass": "genau",
+     "inhalt": "die Wörter „auf“ und „neben“",
+     "op": "befolgen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Handbewegung zum Wort als Hilfe",
+     "erw": "zusätzlich mit „links neben“ und „rechts neben“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "als Blitzmeister zu zweit",
+     "mass": "geduldig und ehrlich",
+     "inhalt": "sein Gebäude zeigen, verdecken und mit dem Nachbau",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zählen an den Fingern einer Hand als Zeitmaß",
+     "erw": "indem er dem Partner sagt, welcher Würfel noch anders steht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Blitzbild: Augen auf!",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sitzt so, dass alle Kinder von derselben Seite auf den Tisch schauen. Baut hinter einem Tuch die kleine Treppe (Karte „Gebäude“).\nSagt: „Hände auf den Rücken. Nur die Augen arbeiten.“ Hebt das Tuch, zählt leise bis 5, deckt ab.\n„Jetzt bauen.“ Jedes Kind hat 6 Würfel vor sich.\nDeckt auf: „Gleich? Zeig mit dem Daumen.“\nSpielt eine zweite Runde mit dem Turm mit Nachbar (4 Würfel).\nSagt danach: „Heute werdet ihr Blitzaugen. Ihr lernt, euch Gebäude zu merken.“",
+    "kinder": "Schauen still.\nBauen auf ihrem Teppichstück aus dem Kopf.\nVergleichen mit dem Vorbild und zeigen Daumen hoch, quer oder runter.\nVerbessern, was anders steht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 6 gleich große Holzwürfel"
+     },
+     {
+      "typ": "frei",
+      "name": "großes Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gebäude zum Vorbauen"
+     }
+    ],
+    "kommentar": "Ein Ritual mit festem Ablauf: schauen, verdecken, bauen, vergleichen. Die Hände auf dem Rücken verhindern, dass schon beim Schauen gebaut wird."
+   },
+   {
+    "phase": "Wie hast du dir das gemerkt?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Baut das Sofa (5 Würfel), zeigt es offen und fragt: „Wie kannst du dir das merken?“\nHängt zu jedem genannten Trick eine Zeichenkarte an die Tafel: zählen, unten schauen, Namen geben.\nSagt nach: „Du sagst: Unten liegen drei. Oben links und rechts sitzt je einer.“\nDeckt zu, alle bauen.",
+    "kinder": "Sagen zum Beispiel: „Ich zähle unten.“ „Das sieht aus wie ein Sofa.“ „Außen ist es höher.“\nProbieren beim Bauen einen Trick aus und sagen, welchen sie nehmen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "5 Würfel zum Vorbauen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 6 Würfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Merktrick-Zeichen für die Tafel"
+     }
+    ],
+    "kommentar": "Merkstrategien wie Name, Anzahl und Zerlegen werden ausgesprochen und damit für Kinder nutzbar, die bisher nur hingesehen haben [[pkcwg2 1–3]]."
+   },
+   {
+    "phase": "Du bist der Blitzmeister",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt mit einem Kind das Spiel vor: bauen hinter dem aufgestellten Buch, Buch weg, Partner zählt an den Fingern bis 5, Buch hin, Partner baut, Buch weg, vergleichen.\nZeigt die fünf Bildzeichen: bauen, schauen, zudecken, nachbauen, tauschen.\nGeht herum und fragt: „Wo passt es schon? Welcher Würfel ist anders?“\nNach 6 Minuten Klangzeichen: „Wer noch nicht Meister war, ist jetzt dran.“",
+    "kinder": "Bauen abwechselnd ein Gebäude und verdecken es.\nSchauen, bauen nach und schieben beide Gebäude nebeneinander.\nFangen mit 3 Würfeln an. Klappt es zweimal, nehmen sie einen Würfel dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 12 Würfel und ein Buch als Sichtschutz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Spielzeichen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind ist einmal Bauende und einmal Schauende. Die Würfelzahl wächst mit dem Erfolg, so bleibt die Aufgabe für jedes Paar passend.",
+    "auftrag": [
+     "12 Minuten",
+     "Baue, zeige kurz, verdecke. Dein Partnerkind baut nach.",
+     "Zu zweit, immer abwechselnd",
+     "Bildzeichen an der Tafel, Vormachen",
+     "Fertig, wenn jedes Kind zweimal Blitzmeister war.",
+     "Beide Gebäude nebeneinander schieben",
+     "Würfelspiel „Blitzauge“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut mit 3 Würfeln. Das Partnerkind darf zweimal bis 5 schauen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut mit 5 oder 6 Würfeln, auch Kante an Kante, und hilft beim Vergleichen mit Worten: „Der steht rechts.“"
+     }
+    ]
+   },
+   {
+    "phase": "Bauen nur mit den Ohren",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Erzählen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Baut verdeckt und spricht langsam: „Lege einen Würfel. Setze einen Würfel auf ihn. Lege einen Würfel neben den unteren Würfel.“ (Karte „Ansagen“).\nFragt danach: „Bei wem liegt er hier, bei wem dort? Wer hat recht?“\nZeigt zu „auf“ und „neben“ eine Handbewegung.\nDeckt auf und vergleicht.\nLässt dann ein oder zwei Kinder, die fertig sind, je ein Gebäude ansagen.",
+    "kinder": "Bauen Schritt für Schritt nach den Worten.\nMachen die Handbewegung mit und vergleichen am Ende.\nMerken: Beide Seiten sind richtig, „neben“ ist zu ungenau.\nZwei Kinder sagen ein eigenes Gebäude aus 3 oder 4 Würfeln an.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 6 Würfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ansagen zum Vorlesen"
+     }
+    ],
+    "kommentar": "Ohne Bild zählt jedes Lagewort. Weil „neben“ zwei Stellen meinen kann, liegen am Ende zwei richtige Gebäude da, und die Kinder erleben, warum man genauer sagen muss.",
+    "auftrag": [
+     "10 Minuten",
+     "Baue genau so, wie du es hörst.",
+     "Jedes Kind für sich",
+     "Handbewegungen zu „auf“ und „neben“",
+     "Fertig, wenn alle Würfel aus der Ansage liegen.",
+     "Vorbild aufdecken und vergleichen",
+     "Bauen nach Worten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut Ansage 1 und 2. Jeder Satz wird zweimal gesprochen und mit der Handbewegung gezeigt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ansage 3 mit „links neben“ und „rechts neben“; danach selbst ein Gebäude ansagen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unsere Würfelgalerie",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Galeriegang",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sagt: „Jedes Paar lässt sein bestes Gebäude stehen und gibt ihm einen Namen.“ Schreibt die Namen auf Zettel und legt sie dazu.\nFührt die Kinder leise an den Tischen entlang und bleibt an zwei Gebäuden stehen: „Wie würdest du dir dieses merken?“\nDaumenprobe: „Ich habe heute mindestens ein Gebäude aus dem Kopf nachgebaut.“",
+    "kinder": "Einigen sich auf ein Gebäude und nennen den Namen, zum Beispiel „Treppe“ oder „Stuhl“.\nGehen mit den Händen auf dem Rücken mit und nennen Merktricks.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gebäude der Paare"
+     },
+     {
+      "typ": "frei",
+      "name": "12 kleine Zettel und ein dicker Stift"
+     }
+    ],
+    "kommentar": "Der Name ist selbst ein Merktrick. Beim Rundgang wenden die Kinder die Tricks an fremden Gebäuden an."
+   }
+  ],
+  "material": "144 gleich große Holzwürfel (je Kind 6, zu zweit 12)\nLehrkraft: 6 größere Würfel zum Vorbauen, 1 Tuch, Klangzeichen, 12 Zettel, dicker Stift\nJe Paar: 1 Buch als Sichtschutz\nJe Kind: 1 Teppichfliese oder Tuch als Bauplatz",
+  "notizen": "Plan B\n– Zeitnot: In „Bauen nach Worten“ nur eine Ansage, die Galerie vom Platz aus.\n– Wer früh fertig ist, baut ein früheres Gebäude noch einmal aus der Erinnerung.\n– Fallen Würfel oft um, liegt unter jedem Bauplatz ein Tuch statt einer Fliese.\nErwartete Ergebnisse\n– Die Anzahl stimmt bald, die Stelle der Würfel oft erst beim zweiten Mal.\n– Genannte Tricks: zählen, unten zuerst, Namen geben.\n– Bei Ansage 1 liegt der dritte Würfel mal links, mal rechts.\nSicherheit\n– Würfel werden nicht geworfen und nicht in den Mund genommen.\nOrganisation\n– Beim Vorbauen schauen alle von derselben Seite. Zu zweit sitzen die Kinder nebeneinander, sonst sind links und rechts vertauscht.",
+  "sachanalyse": "Bauen aus dem Gedächtnis\n– Zum Nachbauen kann ein Würfelgebäude selbst als Vorlage dienen [[pkckbau 3]]\n– Merkhilfen beim Nachbauen sind der Name des Gebäudes, die Zahl der Würfel, das Zerlegen im Kopf und der Blick auf Höhe, Länge und Breite [[pkcwg2 1–3]]\n– Raumvorstellung heißt auch, nicht mehr Sichtbares im Kopf wieder herzustellen [[pkcgag 15]]\n– Gebäude nach Sicht und nach mündlicher Anleitung nachzubauen, ist ein Ziel des Unterrichts [[pkcwga]]\nWas ein Gebäude leicht oder schwer macht\n– Die Anforderung ändert sich mit der Zahl der Würfel und mit den Stockwerken und Reihen [[pkckbau 3]]\n– Bauregeln wie „Fläche an Fläche“ und „Kante an Kante“ machen Gebäude vergleichbar [[pkckbau 2, 8]]\nSprache beim Bauen\n– Beschreibungen nutzen Wörter wie über, unter und hinter [[pkcwga]]\n– „Daneben“ ist oft ungenau, die Stelle muss genauer genannt werden [[pkckbes 4]]",
+  "lernvoraussetzungen": "Die Kinder können mit Würfeln bauen, bis 6 zählen und kurze mündliche Anweisungen befolgen. Die Wörter auf und neben sind aus dem Alltag bekannt. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis 6 sicher abzählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einer mündlichen Anweisung Schritt für Schritt folgen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "warten, bis das Partnerkind fertig ist",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Hauptsache die Anzahl stimmt, die Stelle ist egal."
+    },
+    {
+     "t": "„Neben“ meint für jedes Kind eine andere Seite."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Würfel und zweites Hinsehen für Kinder, die beim ersten Blick nichts behalten",
+     "art": "diff"
+    },
+    {
+     "t": "Mehr Würfel, Kante an Kante und eigene Ansagen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "auf und neben immer mit Handbewegung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfel vorher in Beutel zu 6 Stück abzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "144 gleich große Würfel in 24 Beutel zu 6 Stück abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Die Gebäude der Karte „Gebäude zum Vorbauen“ einmal selbst bauen",
+    "tage": 1
+   },
+   {
+    "t": "Zettel mit Bildzeichen für die Tafel drucken und zuschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Tische so stellen, dass im Kinositz alle von einer Seite schauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gebäude zum Vorbauen",
+    "art": "text",
+    "text": "Alle Gebäude stehen in einer Reihe. Die Zahlen sagen von links nach rechts (aus Sicht der Kinder), wie viele Würfel übereinander stehen.\nKleine Treppe: 2, 1 (3 Würfel)\nTurm mit Nachbar: 3, 1 (4 Würfel)\nSofa: 2, 1, 2 (5 Würfel)\nFür schnelle Gruppen, Große Treppe: 3, 2, 1 (6 Würfel)"
+   },
+   {
+    "id": "k2",
+    "name": "Merktrick-Zeichen für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zählen",
+      "r": "",
+      "bild": "punkte:3"
+     },
+     {
+      "v": "Unten",
+      "r": "",
+      "bild": "zeichen:unten"
+     },
+     {
+      "v": "Name",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Spielzeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Bauen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Schauen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Zudecken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path d='M8 10h22q2 0 2 4v40q-2-4-6-4H8zM56 10H34q-2 0-2 4v40q2-4 6-4h18z' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round'/></svg>"
+     },
+     {
+      "v": "Nachbauen",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Tauschen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ansagen zum Vorlesen",
+    "art": "text",
+    "text": "Nach jedem Satz warten, bis alle gebaut haben.\nAnsage 1: Lege einen Würfel. Setze einen Würfel auf ihn. Lege einen Würfel neben den unteren Würfel.\n(Links und rechts sind beide richtig. Vergleicht danach: Wo liegt er bei euch?)\nAnsage 2: Lege drei Würfel nebeneinander. Setze einen Würfel auf den mittleren.\nAnsage 3 (für alle, die noch wollen): Lege zwei Würfel nebeneinander. Setze einen Würfel auf den linken. Lege einen Würfel links neben den linken. Setze noch einen Würfel auf den rechten."
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann nach kurzem Hinsehen mit der richtigen Anzahl und an der richtigen Stelle ein Gebäude aus Würfeln nachbauen.",
+   "Der Schüler kann beim Vergleichen mit dem Vorbild in eigenen Worten einen Merktrick nennen.",
+   "Der Schüler kann beim Bauen nach Worten genau die Wörter „auf“ und „neben“ befolgen.",
+   "Der Schüler kann als Blitzmeister zu zweit geduldig und ehrlich sein Gebäude zeigen, verdecken und mit dem Nachbau vergleichen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nur ein Würfel darf umziehen",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Baut vorne das Sofa aus fünf Würfeln und daneben ein Gebäude aus drei Würfeln links und je einem in der Mitte und rechts.\nSagt: „Baut das Sofa. Nehmt nur einen Würfel weg und setzt ihn woanders hin, bis es wie das zweite Haus aussieht.“",
+   "kinder": "Bauen das Sofa, betrachten das zweite Haus und setzen den oberen rechten Würfel auf den linken Turm.\nZeigen: „Nur der ist umgezogen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 5 Würfel, Vorbilder aus den großen Würfeln"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Paare sicher nachbauen. Beim Vergleich zweier Gebäude müssen sie benennen, was gleich bleibt und was wandert, und das ist mehr als Abschauen."
+  },
+  "dida": {
+   "exemplar": "Ein Gebäude nach kurzem Hinsehen nachzubauen steht für die Fähigkeit, etwas Gesehenes im Kopf festzuhalten und zu ordnen. Die Kinder merken, dass das besser geht, wenn man gliedert: unten, oben, wie viele. Diese Gliederung hilft ihnen auch beim Zahlenmerken und beim Abschreiben von Mustern.",
+   "gegenwart": "Schulanfänger bauen täglich Türme und Häuser, meist ohne Vorbild. Merkspiele mit Aufdecken und Zudecken kennen viele. Hier wird daraus ein Spiel, bei dem man gut ist, wenn man genau hinschaut und nicht wenn man schnell rät.",
+   "zukunft": "Aus dem Merken der Lage wird später das Beschreiben mit links, rechts und hinten, der Bauplan und das Drehen in der Vorstellung. Die Lagewörter brauchen die Kinder auch beim Lesen von Wegen und Plänen.",
+   "struktur": "Ein Gebäude ist durch die Zahl der Würfel und ihre Stellen bestimmt. Die unterste Reihe trägt, alles Höhere steht darauf. Ein Wort wie „auf“ legt die Stelle fest, „neben“ lässt zwei Stellen offen.",
+   "zugang": "Das Tuch macht aus dem Anschauen eine Aufgabe: Gleich ist es weg. Die Hände auf dem Rücken lenken alle Aufmerksamkeit auf die Augen. Kein Kind braucht Lesen oder Schreiben, um mitzuspielen.",
+   "reduktion": "Gebaut wird meist in einer Reihe mit höchstens sechs Würfeln, so bleibt links und rechts die einzige Lagefrage neben oben und unten. Baupläne, Ansichten und das Wort „hinten“ bleiben weg. Von derselben Seite zu schauen, erspart den Perspektivwechsel, der noch nicht Ziel ist.",
+   "methodik": "Erst die Augen, dann die Worte: Beim ersten Bauen entsteht das Problem, im Gespräch werden die Tricks benannt und im Partnerspiel angewendet. Jedes Kind ist einmal Meister und einmal Nachbauer, so warten nie 23 Kinder auf eines. Holzwürfel statt Steckwürfel, weil Fehlstellen sich sofort umlegen lassen.",
+   "diff": "Alle schauen, bauen nach und bauen nach Worten. Basis baut mit drei Würfeln und darf zweimal schauen. Erweitert nimmt fünf oder sechs Würfel, auch Kante an Kante, und sagt selbst an. Die Lehrkraft entscheidet nach der zweiten Blitzrunde: Wer die Anzahl nicht trifft, beginnt mit drei Würfeln.",
+   "schwierig": "Kinder bauen beim Schauen schon mit: Die Hände bleiben auf dem Rücken, bis das Tuch liegt. Die Anzahl stimmt, die Stelle nicht: Die unterste Reihe zuerst zeigen und dann Turm für Turm vergleichen. Links und rechts sind zu zweit vertauscht: Die Kinder setzen sich auf dieselbe Seite und bauen nebeneinander."
+  }
+ },
+ "blaetter": [],
+ "quellenThemen": [
+  "mathe/orientierung-raum"
+ ]
+}

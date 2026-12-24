@@ -18,16 +18,16 @@
     "t": "Texte verständlich formulieren"
    }
   },
-  "grobziel2": "Notizen nutzen, um einem anderen Kind eine Anleitung nachvollziehbar vorzulesen und zu erklären",
+  "grobziel2": "Eine mündlich vorgelesene Anleitung verstehen und Schritt für Schritt ausführen",
   "grobMeta2": {
    "th": [
-    "sozial",
-    "sach"
+    "sach",
+    "sozial"
    ],
-   "kb": "Sprechen",
+   "kb": "Zuhören",
    "quelle": {
-    "id": "kmk-d-sz1",
-    "t": "nutzen ihre Vorbereitungen (z. B. Notizen)"
+    "id": "th26-d-6",
+    "t": "jemanden verstehen, der etwas mündlich beschreibt oder erzählt"
    }
   },
   "kinderziel": "Heute schreiben wir einen Plan so genau, dass ein Koch-Roboter damit ein Kräuterbrot machen kann.",
@@ -74,20 +74,21 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "beim Testkochen",
-     "mass": "Schritt für Schritt und deutlich",
-     "inhalt": "einem anderen Paar den eigenen Plan",
-     "op": "vorlesen"
+     "bed": "beim Testkochen nach dem vorgelesenen Plan eines anderen Paares",
+     "mass": "Schritt für Schritt und ohne Zugaben",
+     "inhalt": "die gehörten Arbeitsschritte",
+     "op": "ausführen"
     },
     "th": [
-     "sozial"
+     "sozial",
+     "sach"
     ],
-    "ab": "I",
-    "kb": "Sprechen",
+    "ab": "II",
+    "kb": "Zuhören",
     "diff": {
      "an": true,
-     "basis": "je einen Streifen, mit dem Finger unter dem Satz",
-     "erw": "mit Nachfrage, wo das kochende Kind stockt, und einer mündlichen Erklärung"
+     "basis": "mit der Bitte „Lies noch einmal“ nach jedem Satz",
+     "erw": "mit dem Hinweis an die Lesenden, welches Wort fehlt"
     }
    },
    {
@@ -199,7 +200,7 @@
      2
     ],
     "lehrer": "Sagt: „Schneidet die Streifen auseinander, mischt sie und legt sie in die richtige Reihenfolge.“\nHängt die Satzanfänge an die Tafel: Zuerst, Danach, Dann, Nun, Anschließend, Zum Schluss.\nZeigt an einem Streifen: Erst der Satzanfang, gleich danach das Tuwort: „Zuerst wäscht man …“.\nFragt bei Zweifeln: „Geht das auch andersherum? Was passiert dann?“",
-    "kinder": "Schneiden die sechs Streifen aus und legen sie untereinander.\nSprechen die Reihenfolge und spielen sie einmal kurz mit den Händen nach.\nBasis: tragen die Satzanfänge aus dem Kasten in die freie Spalte ein.\nErweitert: schreiben die Satzanfänge vor ihre Sätze, stellen die Sätze um und suchen zwei Schritte, die man vertauschen darf. Unten bei Aufgabe 3 schreiben sie einen Satz mit „bevor“ oder „nachdem“.",
+    "kinder": "Schneiden die sechs Streifen aus, mischen sie und legen sie untereinander.\nSprechen die Reihenfolge und spielen sie einmal kurz mit den Händen nach.\nTragen die Satzanfänge ein.",
     "medien": [
      {
       "typ": "blatt",
@@ -210,8 +211,18 @@
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Satzanfänge an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lösung: die sechs Schritte"
+     },
+     {
       "typ": "frei",
-      "name": "Satzanfänge an der Tafel, je Paar 1 Schere"
+      "name": "je Paar 1 Schere"
      }
     ],
     "kommentar": "Das Verschieben der Streifen macht Reihenfolge zu etwas, das man ausprobieren kann. Die Frage nach vertauschbaren Schritten zeigt, warum manche Folgen zwingend sind.",
@@ -224,6 +235,16 @@
      "Fertig, wenn alle sechs Streifen mit Satzanfang in einer Reihe liegen.",
      "Ein Kind liest, das andere spielt mit: Stockt es irgendwo?",
      "Eure Anleitung für das Kräuterquarkbrot"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet die sechs fertigen Sätze und trägt die Satzanfänge aus dem Kasten in die freie Spalte ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ordnet die eigenen Sätze, schreibt die Satzanfänge davor, sucht zwei vertauschbare Schritte und schreibt bei Aufgabe 3 einen Satz mit „bevor“ oder „nachdem“."
+     }
     ]
    },
    {
@@ -237,10 +258,10 @@
      "Bewegungspause"
     ],
     "tz": [],
-    "lehrer": "Gibt kurze Befehlsfolgen: „Steht auf. Danach dreht ihr euch einmal. Zum Schluss setzt ihr euch.“\nLässt zwei Kinder eigene Folgen ansagen.",
-    "kinder": "Führen die Befehle steif wie Roboter in der genannten Reihenfolge aus.\nSagen eigene Folgen mit zwei oder drei Schritten an.",
+    "lehrer": "Gibt kurze Befehlsfolgen: „Steht auf. Danach dreht ihr euch einmal. Zum Schluss setzt ihr euch.“\nSagt einmal eine unmögliche Folge: „Zuerst setzt ihr euch. Vorher steht ihr auf.“ und fragt, was man zuerst tun muss.\nLässt zwei Kinder eigene Folgen ansagen.",
+    "kinder": "Führen die Befehle steif wie Roboter in der genannten Reihenfolge aus.\nMerken beim Wort „vorher“, dass der zweite Satz zuerst kommt.\nSagen eigene Folgen mit zwei oder drei Schritten an.",
     "medien": [],
-    "kommentar": "Die Bewegung wiederholt die Reihenfolge-Wörter mit dem ganzen Körper.",
+    "kommentar": "Die Kinder erleben die Reihenfolgewörter als Befehle, die man ausführen muss. Das Wort „vorher“ zeigt, dass nicht immer der zuerst gesprochene Schritt der erste ist.",
     "kommentarAp": "Nach dem konzentrierten Ordnen tut Bewegung gut, und die Kinder dürfen selbst einmal Befehle geben."
    },
    {
@@ -258,8 +279,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Lässt die Tische abwischen und teilt je Tisch Brot, Quark und Schnittlauch aus. Die Hände werden gewaschen, wenn der Plan es sagt. Fehlt das im Plan, sagt sie selbst „Stopp“, vor dem ersten Griff ans Essen.\nErklärt: „Ein Paar liest, das andere ist Robbi und kocht: jedes Kind sein eigenes Brot. Robbi tut nur, was auf dem Streifen steht. Fehlt etwas, sagt er: Stopp.“\nSagt dem lesenden Paar: „Malt an den Streifen, bei dem Robbi stockt, einen Stern und schreibt dazu, was fehlte.“\nWechselt nach 11 Minuten die Rollen und stellt den Timer neu.\nGreift nur ein, wenn es um Hygiene oder Sicherheit geht.",
-    "kinder": "Zwei Paare am Tisch tauschen die Pläne: Das eine Paar liest abwechselnd seinen eigenen Plan vor.\nDas andere Paar kocht Schritt für Schritt und spricht mit: „Ich habe gelegt. Weiter.“\nDas lesende Paar markiert Stockstellen mit einem Stern.\nDann tauschen die Paare. Die fertigen Brote bleiben auf dem Brettchen liegen.\nWer früher fertig ist, räumt Schnittlauchreste weg und deckt für das gemeinsame Essen.",
+    "lehrer": "Lässt die Tische abwischen, alle Kinder die Hände waschen und teilt je Tisch Brot, Quark und Schnittlauch aus.\nErklärt: „Ein Paar liest, das andere ist Robbi und kocht: jedes Kind sein eigenes Brot. Robbi tut nur, was auf dem Streifen steht. Fehlt etwas, sagt er: Stopp.“\nSagt dem lesenden Paar: „Malt an den Streifen, bei dem Robbi stockt, einen Stern und schreibt dazu, was fehlte.“\nWechselt nach 11 Minuten die Rollen und stellt den Timer neu.\nGreift nur ein, wenn es um Hygiene oder Sicherheit geht.",
+    "kinder": "Waschen die Hände.\nZwei Paare am Tisch tauschen die Rollen: Das eine Paar liest abwechselnd seinen eigenen Plan vor.\nDas andere Paar hört zu, kocht Schritt für Schritt und sagt nach jedem Schritt: „Weiter.“\nDas lesende Paar markiert Stockstellen mit einem Stern.\nDann tauschen die Paare. Die fertigen Brote bleiben auf dem Brettchen liegen.\nWer früher fertig ist, räumt Schnittlauchreste weg und deckt für das gemeinsame Essen.",
     "medien": [
      {
       "typ": "frei",
@@ -301,7 +322,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Streifen, 12 Blätter A4 und Klebestifte"
+      "name": "je Paar die eigenen Streifen, 1 Blatt A4, Klebestift"
      }
     ],
     "kommentar": "Überarbeiten hat hier einen Anlass, den die Kinder selbst erlebt haben. Sie ändern gezielt eine Stelle statt alles neu zu schreiben.",
@@ -343,9 +364,9 @@
     "kommentarAp": "Das gemeinsame Essen ist der Lohn der Arbeit und schafft eine ruhige Runde, in der zugehört wird."
    }
   ],
-  "material": "Lebensmittel: 30 Scheiben Brot (24 Kinder, Vorführung, Reserve), 7 Becher Quark zu je 250 g, 4 Bund Schnittlauch (vorher gewaschen und trocken getupft)\nFür Robbi: Papphelm (oder Stirnband), Brettchen, Teelöffel, 1 Scheibe Brot, 1 voller Becher Quark\n12 Probierkisten (je Paar): 1 Pappscheibe als Brot, 1 leerer ausgespülter Quarkbecher mit Deckel, 1 Teelöffel, 1 Kindermesser, 1 Kinderschere, 5 grüne Papierstreifen als Schnittlauch\nFür jedes Kind beim Kochen: Brettchen, stumpfes Kindermesser; je Tisch zusätzlich 2 Teelöffel, 2 saubere Kinderscheren, 1 Lappen\nBlatt „Schrittstreifen mit Lücke“ für die Basis-Paare, Blatt „Eigene Schrittstreifen“ für alle anderen (je Paar 1)\nJe Paar: 1 Schere, 1 leeres Blatt A4, Klebestift; Satzanfänge an der Tafel; Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Eine Anleitung gelingt, wenn alle Schritte genannt sind, in der richtigen Reihenfolge, mit treffendem Tuwort, Ding und Menge.\n– Die Sätze heißen „… man …“, weil eine Beschreibung unpersönlich formuliert wird. Auf dem Streifen beginnt der Satz mit dem Tuwort, der Satzanfang kommt später davor: „Zuerst wäscht man …“. Schreibt ein Kind „du“ oder „ich“, gilt der Inhalt.\n\nDie sechs Schritte (Lösung zum Blatt)\n– Zuerst wäscht man sich die Hände.\n– Danach legt man eine Scheibe Brot auf das Brettchen.\n– Dann gibt man zwei Löffel Quark auf das Brot.\n– Nun verstreicht man den Quark bis zum Rand.\n– Anschließend schneidet man den Schnittlauch mit der Schere klein.\n– Zum Schluss streut man die Röllchen auf den Quark.\n– Vertauschbar: Der Schnittlauch kann auch vor dem Brot geschnitten werden. Nicht vertauschbar: erst verstreichen, dann streuen. Die Hände werden immer zuerst gewaschen.\n\nAblauf beim Testkochen\n– Je Tisch zwei Paare. Nach dem ersten Durchgang tauschen sie. Das lesende Paar bleibt sitzen und fasst keine Lebensmittel an.\n– Fehlt ein Schritt ganz, sagt Robbi „Stopp“. Das lesende Paar nennt den Schritt mündlich und schreibt „fehlt“ an die Stelle.\n– Jedes Paar liest seinen eigenen Plan vor und behält seine Streifen. Die Sterne und Notizen kommen direkt darauf.\n– Bei ungerader Kinderzahl: eine Dreiergruppe, das dritte Kind markiert die Sterne.\n\nDifferenzierung\n– Basis: Blatt mit fertigen Satzteilen, nur Tuwort und Satzanfang werden ergänzt, Wortkasten in der Hand.\n– Erweitert: leeres Streifenblatt, eigene Sätze mit Menge und Werkzeug, „bevor“ oder „nachdem“, vertauschbare Schritte benennen.\n– Sprache: verstreichen, Röllchen, Brettchen vorher zeigen und vormachen. Kinder, die neu Deutsch lernen, dürfen den Handgriff zeigen und das Tuwort nachsprechen.\n\nSicherheit\n– Vorher Allergien und Unverträglichkeiten (Milch, Gluten) bei den Eltern klären. Ersatz: pflanzlicher Aufstrich, glutenfreies Brot, mit eigenem Messer und Brettchen.\n– Nur stumpfe Kindermesser und Kinderscheren, die vorher gespült wurden. Hände waschen, Haare zurückbinden, Tische abwischen.\n– Quark bis zum Testkochen kühl lagern. Löffel nicht ablecken. Reste nicht aufheben.\n– Nach den schuleigenen Regeln für Lebensmittel im Unterricht verfahren.\n\nWenn die Zeit knapp wird\n– Testkochen mit nur einer Runde: Ein Paar liest, alle vier kochen. Das andere Paar testet seinen Plan beim nächsten Frühstück.\n– Die Bewegungspause auf zwei Minuten kürzen, die Streifen nicht aufkleben.",
-  "sachanalyse": "Vorgänge beschreiben\n– Eine Beschreibung kann auch einen Vorgang vorstellen, sie steht im Präsens und wertet nicht [[lfbbes]]\n– Wichtig ist die richtige Reihenfolge: was zuerst geschieht, was danach und was gleichzeitig [[lhvor]]\n– Vertauschte Schritte können eine Beschreibung falsch machen [[lhvor]]\n– Formulierungen wie „nachdem“ und „im Anschluss an“ verbinden die Schritte [[lhvor]]\nSprache und Zweck\n– Treffende Verben machen die Schritte genau [[bbbes]]\n– Die Sprache bleibt sachlich und unpersönlich [[lhvor]]\n– Spiel- und Bastelanleitungen gehören zu den Textsorten der Schreibfunktion Darstellen [[lpdlsa26 18]]",
+  "material": "30 Scheiben Brot, 7 Becher Quark zu je 250 g, 4 Bund Schnittlauch\nFür Robbi: Papphelm, Brettchen, Teelöffel, 1 Scheibe Brot, 1 voller Becher Quark\n12 Probierkisten (je Paar 1)\nJe Kind: Brettchen, stumpfes Kindermesser; je Tisch 2 Teelöffel, 2 saubere Kinderscheren, 1 Lappen\nJe Paar: 1 Schere, 1 Blatt A4, Klebestift\nTimer",
+  "notizen": "Plan B\n– Zeit knapp: nur eine Runde Testkochen, ein Paar liest, alle vier kochen. Streifen nicht aufkleben.\n– Keine Lebensmittel möglich: mit den Probierkisten testen.\nSicherheit\n– Nur stumpfe Kindermesser und Kinderscheren. Hände waschen, Haare zurückbinden, Tische abwischen.\n– Löffel nicht ablecken. Reste nicht aufheben. Schulregeln für Lebensmittel beachten.\n– Allergiekinder bekommen eigenes Messer, Brettchen und eigenen Aufstrich.\nErwartetes Ergebnis\n– Sechs Schritte (Karte „Lösung“). Schreibt ein Kind „du“ oder „ich“, gilt der Inhalt.\nOrganisation\n– Je Tisch zwei Paare. Das lesende Paar fasst keine Lebensmittel an. Bei ungerader Zahl eine Dreiergruppe, das dritte Kind malt die Sterne.",
+  "sachanalyse": "Vorgänge beschreiben\n– Eine Beschreibung kann auch einen Vorgang vorstellen, sie steht im Präsens und wertet nicht [[lfbbes]]\n– Wichtig ist die richtige Reihenfolge: was zuerst geschieht, was danach und was gleichzeitig [[lhvor]]\n– Vertauschte Schritte können eine Beschreibung falsch machen [[lhvor]]\n– Formulierungen wie „nachdem“ und „im Anschluss an“ verbinden die Schritte [[lhvor]]\nSprache und Zweck\n– Treffende Verben gehören zu den sprachlichen Mitteln einer Beschreibung [[bbbes]]\n– Die Sprache bleibt sachlich und unpersönlich [[lhvor]]\n– Spiel- und Bastelanleitungen gehören zu den Textsorten der Schreibfunktion Darstellen [[lpdlsa26 18]]",
   "lernvoraussetzungen": "Die Kinder schreiben kurze Sätze weitgehend lautgetreu auf und kennen das Tuwort als Wortart. Sie haben eine Schere und ein Messer zum Streichen schon benutzt. Anleitungen kennen sie aus dem Alltag, haben aber noch keine selbst für andere geschrieben.",
   "lv": {
    "vw": [
@@ -416,9 +437,115 @@
   "ziele": [
    "Die Schülerinnen und Schüler können beim Ausprobieren mit leeren Küchensachen mit einem treffenden Tuwort jeden Arbeitsschritt benennen.",
    "Die Schülerinnen und Schüler können mit zerschnittenen Schrittstreifen in der richtigen Reihenfolge und mit passenden Satzanfängen die Anleitung ordnen.",
-   "Die Schülerinnen und Schüler können beim Testkochen Schritt für Schritt und deutlich einem anderen Paar den eigenen Plan vorlesen.",
+   "Die Schülerinnen und Schüler können beim Testkochen nach dem vorgelesenen Plan eines anderen Paares Schritt für Schritt und ohne Zugaben die gehörten Arbeitsschritte ausführen.",
    "Die Schülerinnen und Schüler können nach dem Testkochen an den markierten Stellen ihren Plan überarbeiten."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Robbi wäscht sich die Hände",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel",
+    "Schreiben"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Schreibt einen Plan in vier Sätzen: So wäscht sich Robbi die Hände. Dann liest ein Kind, das andere macht es stumm vor, ohne Wasser.“\nFragt: „Welcher Schritt war selbstverständlich und fehlte trotzdem?“",
+   "kinder": "Schreiben vier Schritte auf ein Blatt, zum Beispiel: Zuerst macht man die Hände nass. Dann nimmt man Seife.\nSpielen den Plan des anderen Kindes wörtlich nach und nennen, was fehlt, etwa das Abspülen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Blatt Papier und 1 Stift"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die überarbeiteten Streifen früh kleben. Die Kinder übertragen Reihenfolge und Tuwort auf einen neuen Vorgang, den sie selbst gut kennen."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Satzanfänge für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zuerst",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Danach",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dann",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nun",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anschließend",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zum Schluss",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Lösung: die sechs Schritte",
+    "art": "text",
+    "text": "Zuerst wäscht man sich die Hände.\nDanach legt man eine Scheibe Brot auf das Brettchen.\nDann gibt man zwei Löffel Quark auf das Brot.\nNun verstreicht man den Quark bis zum Rand.\nAnschließend schneidet man den Schnittlauch mit der Schere klein.\nZum Schluss streut man die Röllchen auf den Quark.\n\nVertauschbar: Der Schnittlauch kann auch vor dem Brot geschnitten werden.\nNicht vertauschbar: erst verstreichen, dann streuen. Die Hände kommen immer zuerst."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Bei den Eltern Allergien und Unverträglichkeiten (Milch, Gluten) erfragen und Ersatz besorgen",
+    "tage": 14
+   },
+   {
+    "t": "12 Probierkisten packen: Pappscheibe, leerer Quarkbecher mit Deckel, Teelöffel, Kindermesser, Kinderschere, 5 grüne Papierstreifen",
+    "tage": 2
+   },
+   {
+    "t": "Brot, Quark und Schnittlauch einkaufen, Quark kühl lagern",
+    "tage": 1
+   },
+   {
+    "t": "Blätter kopieren: „Schrittstreifen mit Lücke“ für die Basis-Paare, „Eigene Schrittstreifen“ für die übrigen, Satzanfangkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Schnittlauch waschen und trocken tupfen, Messer und Scheren spülen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Quarkbrot steht für jede Anleitung, die ein anderer ohne Rückfrage befolgen soll. Es hat wenige Schritte, klare Dinge und eine Reihenfolge, die teils zwingend und teils frei ist. Daran lässt sich zeigen, was auch bei Bastel- und Spielanleitungen gilt.",
+   "gegenwart": "Kinder in Klasse 2 streichen Brote, helfen in der Küche und erklären anderen Spiele. Dabei zeigen sie oft mit dem Finger und sagen „so“. Auf dem Papier geht das nicht, und genau das erleben sie beim Testkochen.",
+   "zukunft": "Rezepte, Versuchsanleitungen im Sachunterricht und Arbeitsabläufe im Werken bauen auf derselben Ordnung aus Schritt, Tuwort, Ding und Menge auf. Das Überarbeiten nach einer Probe ist der erste Schritt zum planvollen Überarbeiten eigener Texte.",
+   "struktur": "Ein Vorgang besteht aus Schritten in der Zeit. Jeder Schritt braucht ein Tuwort, ein Ding und oft eine Menge. Manche Schritte setzen andere voraus, etwa das Verstreichen vor dem Streuen, andere lassen sich tauschen, etwa das Schneiden des Schnittlauchs.",
+   "zugang": "Robbi stellt den ganzen Becher auf das Brot. Das ist komisch und zugleich ein Problem, das die Kinder mit Sprache lösen wollen. Danach führt das Handeln mit leeren Sachen die Wörter herbei, bevor sie geschrieben werden.",
+   "reduktion": "Ausgewählt ist ein Vorgang mit sechs Schritten ohne Herd und ohne scharfes Messer. Zutatenliste, Überschrift und Mengenangaben in Gramm bleiben weg, weil sie von der Reihenfolge ablenken würden. „Zwei Löffel“ genügt als Menge. Die Sätze mit „man“ sind für Klasse 2 eine feste Form, die noch nicht erklärt werden muss.",
+   "methodik": "Die Folge heißt tun, sagen, schreiben: Der Handgriff liefert das Tuwort, und wer ihn ausführt, bemerkt fehlende Schritte. Geschrieben wird in Zeilen, die man ausschneiden kann, damit Reihenfolge ohne Radieren änderbar bleibt. Getestet wird an einem anderen Paar, das beim Schreiben nicht dabei war. Ein Vergleich mit einer Musterlösung wäre schneller, zeigte den Kindern aber nicht, was ihre Sätze bewirken.",
+   "diff": "Alle handeln, ordnen, testen und verbessern. Basis hat sechs Sätze mit Lücken und einen Wortkasten und setzt Tuwort und Satzanfang ein. Erweitert schreibt eigene Sätze mit Menge und Werkzeug und nutzt „bevor“ oder „nachdem“. Die Zuteilung richtet sich danach, ob ein Kind einen kurzen Satz selbst verschriften kann. Ein Basis-Paar, das rasch fertig ist, ergänzt bei einem Satz eine Menge.",
+   "schwierig": "Ein Paar schreibt „Dann macht man das Brot“ und hat keinen einzelnen Schritt: Die Lehrkraft bittet, den Handgriff langsam vorzuspielen. Beim Testkochen helfen die Lesenden mit Gesten nach: Sie halten das Blatt mit beiden Händen und lesen nur vor. Kinder ärgern sich über Sterne: Ein Stern wird als Fundstelle gelobt, nicht als Fehler gezählt."
+  }
  },
  "blaetter": [
   {
@@ -426,7 +553,9 @@
    "name": "Schrittstreifen mit Lücke",
    "s": {
     "titel": "Unser Kräuterbrot-Plan",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -514,7 +643,9 @@
    "name": "Eigene Schrittstreifen",
    "s": {
     "titel": "Unser Kräuterbrot-Plan",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {

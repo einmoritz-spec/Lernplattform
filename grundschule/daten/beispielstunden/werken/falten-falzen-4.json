@@ -1,0 +1,726 @@
+{
+ "thema": "werken/falten-falzen",
+ "quellenThemen": [
+  "werken/papier-sorten"
+ ],
+ "titel": "Glatt oder störrisch? Papier hat eine geheime Richtung",
+ "kurz": "Mit Reiß-, Feucht- und Falzprobe finden die Kinder die Laufrichtung und bauen einen Tischaufsteller, dessen Falte mit den Fasern läuft.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit einfachen Proben die Laufrichtung von Papier und Karton feststellen und beim Falzen eines Werkstücks nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "einfache Experimente zum Feststellen der Materialeigenschaften von ausgewählten Papierwerkstoffen unter Anleitung durchführen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum ein Knick glatt wird und ein anderer nicht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Reißprobe und Feuchtprobe",
+     "mass": "nachvollziehbar",
+     "inhalt": "die Laufrichtung eines Papierbogens",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "durch den Riss der Zeitung und die Rolle des Kopierpapiers mit der Pfeilkarte",
+     "erw": "zusätzlich durch den Riss des Kopierpapiers und an einem unbekannten Verpackungskarton mit selbst gewählter Probe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an vier Quadraten aus Fotokarton",
+     "mass": "mit genauem Blick",
+     "inhalt": "die Falzkanten längs und quer sowie mit und ohne Rille",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „glatt“ und „rau“",
+     "erw": "mit einer Erklärung, welche Rolle die Fasern und welche die Rille spielt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Schablone oder Stahlmaßstab",
+     "mass": "passend zur Laufrichtung",
+     "inhalt": "einen Tischaufsteller",
+     "op": "anreißen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit der Pappschablone, auf der ein Pfeil steht",
+     "erw": "mit Stahlmaßstab und Winkel nach der Maßzeichnung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Aufsteller",
+     "mass": "mit einem Satz mit „weil“",
+     "inhalt": "die Lage der Falte",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Meine Falte läuft mit den Fasern, weil …“",
+     "erw": "und erklären, wie sie die Laufrichtung eines neuen Bogens herausfinden würden"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Gleiche Karte, anderer Knick",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Paar zwei gleich aussehende Karten aus Fotokarton: „Jedes Kind faltet eine Karte in der Mitte, die kurzen Kanten aufeinander, nur mit den Fingern. Dann tauscht und fahrt über den Knick.“\nFragt: „Gleiches Material, gleicher Handgriff. Warum fühlen sich die Knicke verschieden an?“\nHält die Vermutungen an der Tafel fest und deckt noch nichts auf.",
+    "kinder": "Falten, tauschen und fühlen: „Meine ist glatt, deine sperrt sich und wird zackig.“\nVermuten, zum Beispiel: „Eine ist dicker.“ „Wir haben verschieden fest gedrückt.“ „Im Karton ist etwas drin.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 2 Karten DIN A6 aus Fotokarton, eine längs, eine quer zur Laufrichtung"
+     }
+    ],
+    "kommentar": "Jedes Kind spürt den Widerspruch in den eigenen Fingern, nicht nur an zwei Karten, die herumgehen. Das macht daraus eine Frage, die die Kinder klären wollen."
+   },
+   {
+    "phase": "Reißprobe und Feuchtprobe",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt vorweg: Oben auf jeden Bogen kommt ein kleiner Kreis, damit man nach dem Reißen weiß, wo oben war.\nMacht die Reißprobe vor: einmal ein Stück von oben nach unten, einmal von links nach rechts.\nZeigt die Feuchtprobe: eine Seite kurz auf den feuchten Schwamm, nasse Seite nach unten legen, warten.\nFragt an den Tischen: „Welcher Riss ist glatt? Wie liegt die Rolle dazu?“",
+    "kinder": "Kreis malen, reißen, Ergebnis in die Tabelle schreiben.\nQuadrat anfeuchten, die Ränder stellen sich auf, die Rolle zeichnen.\nAuf den Rest jedes Bogens einen Pfeil in Laufrichtung zeichnen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 2 Stücke Zeitung, 2 Bogen Kopierpapier, 2 Quadrate Kopierpapier 10 × 10 cm"
+     },
+     {
+      "typ": "frei",
+      "name": "feuchter Schwamm auf Teller"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pfeilkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ablauf der Proben"
+     }
+    ],
+    "kommentar": "Zwei verschiedene Proben, die zum selben Pfeil führen, machen das Ergebnis glaubwürdig.",
+    "auftrag": [
+     "18 Minuten",
+     "Reißt, feuchtet an und zeichnet den Pfeil.",
+     "Zu zweit, jedes Kind reißt selbst",
+     "Ablaufkarte, Pfeilkarte, Lehrkraft",
+     "Fertig, wenn auf jedem Bogen ein Pfeil ist und die Tabelle gefüllt ist.",
+     "Vergleich mit dem Nachbarpaar",
+     "Reißprobe und Feuchtprobe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Reißt die Zeitung zweimal und macht die Feuchtprobe mit dem Kopierpapier. Die Pfeilkarte wird neben den glatten Riss und längs an die Rolle gelegt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Reißt Zeitung und Kopierpapier und macht die Feuchtprobe. Vergleicht, ob Riss und Rolle beim Kopierpapier dieselbe Richtung zeigen."
+     }
+    ]
+   },
+   {
+    "phase": "Zwischensicherung: Die Fasern haben eine Richtung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt drei Paare ihre Bögen an die Tafel halten: „Zeigt den glatten Riss und die Rolle.“\nZeichnet Fasern als viele kurze Striche in eine Richtung und nennt den Begriff Laufrichtung.\nErklärt: Beim Herstellen legen sich die Fasern meist in eine Richtung.\nLässt die zwei Karten vom Anfang hochhalten: „Was vermutet ihr jetzt?“",
+    "kinder": "Zeigen und sagen: „Entlang der Fasern reißt es glatt.“\nUnterscheiden: Riss quer zu den Fasern ist fransig.\nPrüfen die Vermutung vom Anfang: „Bei einer Karte liegt der Knick quer zu den Fasern.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "die Karten vom Einstieg"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Erst jetzt kommt der Fachbegriff, nachdem die Kinder die Sache in den Händen hatten."
+   },
+   {
+    "phase": "Falzprobe an Karton",
+    "min": 16,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die Biegeprobe: Quadrat leicht wie eine Brücke biegen, dann um eine Vierteldrehung wenden. Wo es leichter nachgibt, läuft die Biegung mit den Fasern.\nLässt auf jedes Quadrat den Pfeil zeichnen.\nMacht das Rillen vor: Stahlmaßstab anlegen, mit der Spitze des Falzbeins einmal fest entlangziehen.\nGibt die Lupen aus und fragt: „Welche Kante würdest du für etwas Schönes nehmen?“",
+    "kinder": "Bestimmen mit der Biegeprobe die Richtung und zeichnen Pfeile.\nFalzen ein Quadrat längs und eines quer, beide ohne Rille.\nRillen die beiden anderen und falzen wieder eines längs und eines quer.\nVergleichen mit der Lupe und notieren.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 4 Quadrate Fotokarton 10 × 10 cm"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Falzbein, 1 Stahlmaßstab, 1 Lupe"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Vier Quadrate, zwei Fragen: Richtung und Rille. In jedem Vergleich ändert sich nur eine Sache, deshalb lässt sich sagen, was die Kante glatter macht.",
+    "auftrag": [
+     "14 Minuten",
+     "Falzt vier Quadrate und vergleicht die Kanten.",
+     "Zu zweit, abwechselnd falzen",
+     "Vorgemachte Rille, Falzbein flach ansetzen",
+     "Fertig, wenn vier Kanten verglichen und eingetragen sind.",
+     "Lupenvergleich und Tabelle",
+     "Falzprobe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Falzt zuerst nur die beiden Quadrate ohne Rille, längs und quer, und vergleicht mit den Wörtern „glatt“ und „rau“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Falzt alle vier, legt sie nach der Glätte der Kante in eine Reihe und sagt, ob die Richtung oder die Rille mehr ausmacht."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Tischaufsteller",
+    "min": 24,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt einen fertigen Aufsteller und die Maßzeichnung: 21 cm lang, 15 cm breit, Falte in der Mitte längs, sodass zwei Flächen von 7,5 cm entstehen.\nSagt: „Erst die Richtung prüfen, dann anreißen. Die Falte läuft mit dem Pfeil.“\nGibt jedem Kind ein Quadrat Fotokarton 25 × 25 cm.\nKontrolliert vor dem Schneiden jede angerissene Linie: „Zeig mir deinen Pfeil.“",
+    "kinder": "Machen die Biegeprobe am eigenen Quadrat und zeichnen den Pfeil.\nReißen 21 × 15 cm an, die lange Seite parallel zum Pfeil, und schneiden aus.\nSchreiben den Namen groß in die untere Hälfte.\nMarkieren an beiden kurzen Seiten 7,5 cm, rillen und falzen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Quadrat Fotokarton 25 × 25 cm, Schere, Bleistift, Filzstift"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar Falzbein, Stahlmaßstab und Winkel"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Pappschablonen 21 × 15 cm mit Pfeil"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "So entsteht der Aufsteller"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das Wissen wird sofort gebraucht: Wer die Richtung nicht prüft, kann den Aufsteller nicht sauber anreißen. Schnelle Kinder prüfen den unbekannten Verpackungskarton.",
+    "auftrag": [
+     "22 Minuten",
+     "Stellt euren Aufsteller so her, dass die Falte mit den Fasern läuft.",
+     "Jedes Kind sein eigenes Stück, Kontrolle zu zweit",
+     "Schrittkarte, Schablone, Partnerkind",
+     "Fertig, wenn der Aufsteller steht und der Name lesbar ist.",
+     "Partnerkind prüft: Pfeil und Falte parallel?",
+     "Tischaufsteller"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Schablone so auf, dass ihr Pfeil und der eigene Pfeil in dieselbe Richtung zeigen, und umfährt sie."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Reißt mit Stahlmaßstab und Winkel an. Wer früher fertig ist, bestimmt die Laufrichtung eines Stücks Verpackungskarton und begründet die gewählte Probe."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wie legst du die Falte?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt alle Aufsteller auf die Tische stellen.\nFragt: „Woher weißt du, wie deine Falte liegen muss?“\nZeigt einen neuen Bogen: „Was tust du zuerst?“\nLässt den Weil-Satz auf dem Blatt schreiben und drei vorlesen.",
+    "kinder": "Zeigen Pfeil und Falte und sagen: „Meine Falte läuft mit den Fasern, weil sie so glatter wird.“\nSagen: „Ich mache erst eine Probe.“\nSchreiben den Weil-Satz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "die fertigen Aufsteller"
+     }
+    ],
+    "kommentar": "Die Frage nach dem neuen Bogen prüft, ob die Kinder die Probe als Werkzeug verstanden haben."
+   }
+  ],
+  "material": "Je Paar: 2 Karten DIN A6 aus Fotokarton (eine längs, eine quer), 2 Stücke Zeitung (etwa A4), 2 Bogen Kopierpapier A5, 2 Quadrate Kopierpapier 10 cm, 4 Quadrate Fotokarton 10 cm, 1 Teller mit feuchtem Schwamm, Falzbein, Stahlmaßstab, Winkel, Lupe, 1 quadratisches Stück Altpapier\nJe Kind: 1 Quadrat Fotokarton 25 cm, Schere, Bleistift, Filzstift\nLehrkraft: Musteraufsteller, 4 Pappschablonen 21 cm × 15 cm mit Pfeil, 6 Stücke Verpackungskarton, Lappen",
+  "notizen": "Plan B\n– Eine Probe zeigt nichts Deutliches: Das Ergebnis stehen lassen, die Probe wiederholen und eine zweite dazunehmen. Die Proben entscheiden, nicht die Lehrkraft.\n– Zeit knapp: Falzprobe nur ohne Rille, das Rillen beim Aufsteller vormachen.\nErwartete Ergebnisse\n– Längs zur Laufrichtung: glatter Riss, leichtes Falzen, glatte Kante. Quer: fransig und störrisch.\n– Die Rolle der Feuchtprobe liegt längs zur Laufrichtung.\nTypische Stellen\n– Pfeil nach dem Schneiden verloren: ihn auf das Stück zeichnen, das zum Aufsteller wird.\n– Zu viel Wasser: Das Papier liegt schlaff. Nur kurz auflegen.\n– Kante bleibt rau: Rille nachziehen, nicht fester drücken.\nSicherheit\n– Falzbein bleibt auf dem Tisch. Schere geschlossen weitergeben. Nasse Stellen sofort wischen.\nOrganisation\n– Zuschnitte je Paar in eine Schale legen. Schwämme stehen nur auf Tellern.",
+  "sachanalyse": "Die Laufrichtung\n– Beim Herstellen ordnen sich die meisten Fasern in eine Richtung, die Laufrichtung genannt wird [[zhdklauf]]\n– Mit den Fasern lässt sich Papier leicht biegen und falzen, quer zu ihnen wehrt es sich deutlich [[zhdklauf]]\n– Auf den schnellen Sieben der Papiermaschine richten sich die Fasern mehr oder weniger stark aus [[guvpap]]\nSo wird sie gefunden\n– Ein Riss in Laufrichtung läuft glatt, ein Riss quer dazu franst aus [[zhdklauf]]\n– Angefeuchtetes Papier rollt sich ein, die Rolle liegt längs zur Laufrichtung [[zhdklauf]]\n– Einseitig befeuchtetes Papier dehnt sich vor allem quer zur Laufrichtung [[guvpap]]\nFalzen und Anwenden\n– Ohne Falzen würde fester Karton an der Faltlinie brechen [[frfalz]]\n– Das Falzbein wird flach angesetzt und mehrmals kräftig über die Linie gezogen [[frfalz]]\n– Bei Büchern soll die Laufrichtung parallel zum Rücken liegen, sonst wellt sich der Buchblock [[guvpap]]\n– Erzeugnisse bis etwa 150 g je Quadratmeter heißen Papier, bis etwa 600 g Karton [[guvpap]]",
+  "lernvoraussetzungen": "Die Kinder können mit Lineal in Zentimetern messen und an einer Linie schneiden. Falzbein und Falzen sind aus früherem Arbeiten bekannt oder werden kurz vorgemacht. Vergleiche, bei denen nur eine Sache geändert wird, sind noch ungewohnt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in Zentimetern messen und eine Linie am Stahlmaßstab ziehen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "die Wörter längs und quer verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit arbeiten und Ergebnisse abwechselnd notieren",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Knick wird nur dann schlecht, wenn man nicht fest genug drückt."
+    },
+    {
+     "t": "Papier ist in alle Richtungen gleich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Pfeilkarte und Schablone für Kinder, denen Messen und Richtung zugleich zu viel sind",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Papiersorte und unbekannter Karton für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Laufrichtung, längs, quer, glatt, fransig mit Geste an der Tafel sammeln",
+     "art": "sprache"
+    },
+    {
+     "t": "Alle Zuschnitte vorher abzählen und je Paar in eine Schale legen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Alle Proben mit genau den Sorten ausprobieren: Zeitung reißt in einer Richtung sichtbar glatter, das Kopierpapierquadrat rollt sich beim Anfeuchten, die beiden Einstiegskarten fühlen sich verschieden an",
+    "tage": 5
+   },
+   {
+    "t": "Laufrichtung der Fotokartonbogen bestimmen und je Paar zwei A6-Karten längs und quer zuschneiden",
+    "tage": 3
+   },
+   {
+    "t": "Je Paar 4 Quadrate 10 cm und je Kind 1 Quadrat 25 cm aus Fotokarton zuschneiden",
+    "tage": 2
+   },
+   {
+    "t": "Pappschablonen, Musteraufsteller und Verpackungskarton bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, Schwämme anfeuchten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Pfeilkarten Laufrichtung",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Laufrichtung ⟶",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ablauf der Proben",
+    "art": "text",
+    "text": "Reißprobe\n1. Male oben auf den Bogen einen Kreis.\n2. Reiß ein Stück von oben nach unten ein.\n3. Reiß ein Stück von links nach rechts ein.\n4. Welcher Riss ist glatt? Zeichne den Pfeil so.\n\nFeuchtprobe\n1. Leg eine Seite kurz auf den Schwamm.\n2. Leg das Quadrat mit der nassen Seite nach unten.\n3. Warte und schau, wie es sich rollt."
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Laufrichtung = Richtung, in der die meisten Fasern liegen\n\nMit den Fasern: Riss glatt, Falz leicht\nQuer zu den Fasern: Riss fransig, Falz störrisch\nRolle der Feuchtprobe: längs zur Laufrichtung"
+   },
+   {
+    "id": "k4",
+    "name": "So entsteht der Aufsteller",
+    "art": "text",
+    "text": "1. Biegeprobe, dann Pfeil auf dein Quadrat.\n2. 21 cm mit dem Pfeil, 15 cm quer dazu anreißen.\n3. Ausschneiden.\n4. Name groß in die untere Hälfte.\n5. An beiden kurzen Seiten bei 7,5 cm markieren.\n6. Auf der Namensseite am Stahlmaßstab rillen.\n7. Nach hinten falten und mit dem Falzbein falzen."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Reißprobe und Feuchtprobe nachvollziehbar die Laufrichtung eines Papierbogens bestimmen.",
+   "Die Schülerinnen und Schüler können an vier Quadraten aus Fotokarton mit genauem Blick die Falzkanten längs und quer sowie mit und ohne Rille vergleichen.",
+   "Die Schülerinnen und Schüler können mit Schablone oder Stahlmaßstab passend zur Laufrichtung einen Tischaufsteller anreißen.",
+   "Die Schülerinnen und Schüler können am eigenen Aufsteller mit einem Satz mit „weil“ die Lage der Falte begründen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Erst vorhersagen, dann reißen",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar ein Blatt aus einem alten Heft, quadratisch geschnitten: „Prüft zuerst mit der Feuchtprobe oder der Biegeprobe. Zeichnet den Pfeil. Sagt dann voraus, welcher Riss glatt wird.“\nFragt: „Stimmt die Vorhersage? Was macht ihr, wenn zwei Proben verschiedenes zeigen?“",
+   "kinder": "Prüfen, zeichnen den Pfeil und sagen: „Von oben nach unten wird er glatt.“\nReißen beide Richtungen und vergleichen mit der Vorhersage.\nSagen: „Dann prüfen wir noch einmal.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 quadratisches Stück Altpapier"
+    },
+    {
+     "typ": "frei",
+     "name": "feuchter Schwamm auf Teller"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Aufsteller vor der Zeit stehen. Die Kinder nutzen die Proben, um etwas vorherzusagen, und prüfen ein Ergebnis mit einem zweiten Verfahren."
+  },
+  "dida": {
+   "exemplar": "Die Laufrichtung steht für Eigenschaften eines Werkstoffs, die man nicht sieht, aber mit einer Probe herausfinden kann. Wer so an Papier herangeht, prüft später auch bei Karton, Holz oder Stoff, bevor er anreißt. Der Tischaufsteller ist das kleinste Werkstück, an dem die Richtung der Falte über das Gelingen entscheidet.",
+   "gegenwart": "Drittklässler haben erlebt, dass sich eine Zeitung in eine Richtung sauber reißen lässt und in die andere zackig wird, oder dass Bastelbilder nach dem Kleben wellig werden. Erklärt hat es ihnen meist niemand. Namensschilder auf dem Tisch kennen sie aus Klasse und Familie.",
+   "zukunft": "Beim Buchbinden in Klasse 4 muss die Laufrichtung parallel zum Rücken liegen, sonst wellt sich der Buchblock. Beim Holz begegnet den Kindern wieder eine Faserrichtung. Das faire Vergleichen mit nur einer Änderung wird in jedem weiteren Versuch gebraucht.",
+   "struktur": "Beim Herstellen ordnen sich die meisten Fasern in eine Richtung. Davon hängt ab, wie ein Blatt reißt, sich rollt, biegt und falzt. Die Rille ist ein zweiter, unabhängiger Einfluss auf die Kante, deshalb werden Richtung und Rille getrennt geprüft.",
+   "zugang": "Zwei gleich aussehende Karten verhalten sich beim Falten verschieden, und jedes Kind spürt das selbst. Die Ursache ist unsichtbar und wird erst durch Reißen und Anfeuchten erschlossen. Am Aufsteller wird die gefundene Richtung sofort gebraucht.",
+   "reduktion": "Gesagt wird: Die meisten Fasern liegen in einer Richtung. Wie die Papiermaschine das bewirkt und warum feuchte Fasern sich quer stärker dehnen, bleibt bis auf einen Satz weg. Pappe und Flächengewicht kommen nicht vor, weil nur Papier und Karton in die Hand genommen werden.",
+   "methodik": "Die Proben beginnen an Papier, wo man den Unterschied am deutlichsten sieht, und wandern erst dann zum Karton. Der Fachbegriff kommt nach den zwei Proben, damit er etwas Erlebtes benennt. Die Kinder arbeiten zu zweit mit je eigenen Stücken, eine Vorführung am Pult würde das Fühlen an der Kante ersetzen.",
+   "diff": "Alle bestimmen eine Laufrichtung, vergleichen Kanten und bauen den Aufsteller. Basis hat Pfeilkarte, zwei Quadrate zum Falzen und die Schablone, Erweitert alle vier Quadrate, Stahlmaßstab, Winkel und Verpackungskarton. Die Lehrkraft entscheidet bei der Zwischensicherung: Wer den Pfeil noch nicht an den glatten Riss legen kann, bekommt die Schablone.",
+   "schwierig": "Kinder halten festeres Drücken für die Lösung: die quer gefalzte Karte kräftig nachstreichen und die Kante erneut vergleichen lassen. Beim Drehen des Bogens geht die Richtung verloren: vor jedem Reißen den Kreis oben malen. Anreißen quer zum Pfeil: vor dem Schneiden lässt sich die Lehrkraft Pfeil und Falte zeigen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Papier-Prüflabor",
+   "s": {
+    "titel": "Papier-Prüflabor",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Reißprobe:** Ist der Riss **glatt** oder **fransig**?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Papier",
+       "Riss von oben nach unten",
+       "Riss von links nach rechts"
+      ],
+      [
+       "Zeitung",
+       "",
+       ""
+      ],
+      [
+       "Kopierpapier",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**Feuchtprobe:** Zeichne dein Quadrat mit der Rolle. Male einen Pfeil längs der Rolle.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "**Falzprobe:** Fahre mit dem Finger über jede Kante.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Falz",
+       "So sieht die Kante aus"
+      ],
+      [
+       "längs, ohne Rille",
+       ""
+      ],
+      [
+       "quer, ohne Rille",
+       ""
+      ],
+      [
+       "längs, mit Rille",
+       ""
+      ],
+      [
+       "quer, mit Rille",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "**Merke:** Setze die Wörter ein.",
+     "text": "Die Fasern im Papier liegen meist in einer [Richtung]. Sie heißt [Laufrichtung]. Längs dazu reißt Papier [glatt], quer dazu [fransig]. Längs dazu lässt es sich [leichter] falzen. Die Rolle der Feuchtprobe liegt [längs] zur Laufrichtung.",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      1,
+      2,
+      4,
+      5,
+      0,
+      3
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 260' width='520' height='260' font-family='Arial,sans-serif'%3E%3Crect x='60' y='30' width='420' height='180' fill='%23fff' stroke='%231e2633' stroke-width='3'/%3E%3Cline x1='60' y1='120' x2='480' y2='120' stroke='%231e2633' stroke-width='2' stroke-dasharray='12 8'/%3E%3Ctext x='270' y='112' text-anchor='middle' font-size='20' fill='%231e2633'%3EFalte in der Mitte%3C/text%3E%3Cline x1='160' y1='70' x2='380' y2='70' stroke='%232d6cdf' stroke-width='4'/%3E%3Cpolygon points='380,60 405,70 380,80' fill='%232d6cdf'/%3E%3Ctext x='270' y='55' text-anchor='middle' font-size='20' fill='%232d6cdf'%3ELaufrichtung%3C/text%3E%3Ctext x='270' y='180' text-anchor='middle' font-size='22' fill='%231e2633'%3EName%3C/text%3E%3Ctext x='270' y='245' text-anchor='middle' font-size='24' fill='%231e2633'%3E21 cm%3C/text%3E%3Ctext x='30' y='125' text-anchor='middle' font-size='24' fill='%231e2633' transform='rotate(-90 30 125)'%3E15 cm%3C/text%3E%3Ctext x='505' y='75' text-anchor='middle' font-size='17' fill='%231e2633' transform='rotate(90 505 75)'%3E7,5 cm%3C/text%3E%3Ctext x='505' y='165' text-anchor='middle' font-size='17' fill='%231e2633' transform='rotate(90 505 165)'%3E7,5 cm%3C/text%3E%3C/svg%3E",
+     "ratio": 0.5,
+     "breite": 80,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "So wird dein Tischaufsteller",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "Prüfe deinen Aufsteller",
+       "ja",
+       "noch nicht"
+      ],
+      [
+       "Die Falte läuft mit den Fasern.",
+       "",
+       ""
+      ],
+      [
+       "Die Falte ist glatt.",
+       "",
+       ""
+      ],
+      [
+       "Der Name ist gut lesbar.",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Meine Falte läuft mit den Fasern, weil …",
+     "loesung": "… sich der Karton so leichter falzen lässt und die Kante glatter wird.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Schnelle: Bestimme die Laufrichtung eines Verpackungskartons. Welche Probe nimmst du? Warum?",
+     "loesung": "Zum Beispiel die Biegeprobe an einem quadratischen Stück: Karton ist zum Reißen zu fest und rollt sich nur langsam.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

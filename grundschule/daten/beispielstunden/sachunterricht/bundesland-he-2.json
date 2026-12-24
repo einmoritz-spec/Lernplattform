@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Besondere Orte der Natur und der Kultur in Hessen mit ihren Merkmalen beschreiben und in einem Audioguide darstellen",
+  "grobziel": "Besondere Orte der Natur und der Kultur in Hessen in einem Audioguide darstellen und begründen, warum sie geschützt werden sollen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "pr-geo-tb3",
-    "t": "mithilfe von Bildern, Karten, überschaubaren Zahlenangaben u.a. Vergleiche zwischen verschiedenen räumlichen Situationen anstellen"
+    "id": "th26-s-15",
+    "t": "ein Bewusstsein für den Schutz und die Pflege historischer Orte entwickeln (KB, BNE)"
    }
   },
   "kinderziel": "Heute werden wir Reiseführer und erzählen, warum ein Ort in Hessen besonders ist.",
@@ -108,7 +108,9 @@
      "Lernspiel",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
+    "tz": [
+     1
+    ],
     "lehrer": "Lässt die Kinder die Augen schließen und macht drei Geräusche: ruft „Kuckuck“, sagt „Spieglein, Spieglein an der Wand“, schlägt zwei Metalllöffel wie Schwerter aneinander.\nFragt nach jedem Geräusch: „An was für einem Ort in Hessen könnte man das hören oder sich vorstellen?“\nZeigt die drei Orte auf der Karte: Kellerwald, Grimmwelt in Kassel, Saalburg.\nSagt: „In einem Museum erzählt euch ein Audioguide, was ihr seht. Heute bauen wir einen für Hessen.“ Schreibt die Frage an: Was ist dort besonders, und warum soll es bleiben?",
     "kinder": "Hören mit geschlossenen Augen.\nVermuten, zum Beispiel „im Wald“, „im Märchen“, „bei Rittern oder Soldaten“.\nSuchen die Punkte auf der Karte.\nErzählen, wo sie schon einmal einen Audioguide gehört haben, und lesen die Frage.",
     "medien": [
@@ -117,7 +119,7 @@
       "name": "Wandkarte Hessen, zwei Metalllöffel"
      }
     ],
-    "kommentar": "Geräusche wecken Vorstellungen von Orten, bevor Namen fallen. Die Kinder erfahren zugleich, was ein Hörbeitrag braucht: Er muss ohne Bild verständlich sein."
+    "kommentar": "Geräusche rufen Vorstellungen von Orten wach, bevor Namen fallen. Die Kinder erfahren dabei, was ein Hörbeitrag leisten muss: ohne Bild verständlich sein."
    },
    {
     "phase": "Muster-Station und Auftrag",
@@ -134,12 +136,22 @@
      1,
      2
     ],
-    "lehrer": "Spricht hinter einem aufgestellten Tuch die Muster-Station Wasserkuppe (Text in den Notizen).\nFragt: „Was habt ihr über den Ort erfahren? Woran habt ihr gemerkt, wo der Beitrag anfängt und endet?“\nHängt den Bauplan an: 1 Begrüßung, 2 erste Tatsache, 3 zweite Tatsache, 4 Geräusch, 5 „Das sollte bleiben, weil …“.\nErklärt kurz: „Welterbe heißt: Ein Ort ist so besonders, dass er für die Menschen der ganzen Welt bewahrt werden soll. Die Liste führt die UNESCO.“",
+    "lehrer": "Spricht hinter einem aufgestellten Tuch die Muster-Station Wasserkuppe.\nFragt: „Was habt ihr über den Ort erfahren? Woran habt ihr gemerkt, wo der Beitrag anfängt und endet?“\nHängt den Bauplan an: 1 Begrüßung, 2 erste Tatsache, 3 zweite Tatsache, 4 Geräusch, 5 „Das sollte bleiben, weil …“.\nErklärt kurz: „Welterbe heißt: Ein Ort ist so besonders, dass er für die Menschen der ganzen Welt bewahrt werden soll. Die Liste führt die UNESCO.“",
     "kinder": "Hören die Muster-Station.\nNennen: höchster Berg, 950 Meter, in der Rhön, Begrüßung und Schlusssatz.\nZählen die fünf Teile des Bauplans mit.\nWiederholen mit eigenen Worten, was Welterbe heißt.",
     "medien": [
      {
       "typ": "frei",
       "name": "Tuch, Bauplan auf Plakat, Muster-Station"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Muster-Station"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bauplan und Tafelbild"
      }
     ],
     "kommentar": "Ein vollständiges Muster zeigt Länge und Ton besser als eine Erklärung. Es nutzt einen Ort, den keine Gruppe bearbeitet, sodass nichts abgeschrieben wird."
@@ -160,17 +172,37 @@
      2,
      4
     ],
-    "lehrer": "Lässt jede der sechs Gruppen eine Ortskarte ziehen und verteilt Rollenkärtchen A bis D.\nGibt Basiskindern die Rolle C mit Satzstreifen, stärkeren Lesern die Rolle A als Reiseleitung.\nGeht herum und fragt: „Welcher Satz sagt, was man dort sehen kann?“ und „Warum wäre es schade, wenn es den Ort nicht mehr gäbe?“\nLässt jede Gruppe ein Stationsschild malen: Ortsname und Baum für Natur oder Haus für von Menschen geschaffen.",
-    "kinder": "Lesen die Ortskarte reihum vor und klären Wörter.\nJedes Kind schreibt seinen Teil auf einen eigenen Streifen (ein bis zwei Sätze).\nEinigen sich auf ein Geräusch und den Satz mit „weil“.\nLegen die Streifen in die Reihenfolge des Bauplans. Wer fertig ist, malt das Stationsschild.",
+    "lehrer": "Lässt jede der sechs Gruppen eine Ortskarte ziehen und verteilt die Rollenkarten A bis D. Gibt Kindern, die wenig lesen, die Rolle C mit Satzstreifen, sicheren Lesern die Rolle A.\nGeht herum und fragt: „Welcher Satz sagt, was man dort sehen kann?“ und „Warum wäre es schade, wenn es den Ort nicht mehr gäbe?“\nLässt jede Gruppe eine Quizfrage für die Zuhörenden aufschreiben, die nur beantworten kann, wer gut hingehört hat.\nLässt ein Stationsschild malen: Ortsname und Baum für Natur oder Haus für von Menschen geschaffen.",
+    "kinder": "Lesen die Ortskarte reihum vor und klären Wörter.\nJedes Kind schreibt seinen Teil auf einen eigenen Streifen (ein bis zwei Sätze).\nEinigen sich auf ein Geräusch, den Satz mit „weil“ und eine Quizfrage.\nLegen die Streifen in die Reihenfolge des Bauplans und beginnen das Stationsschild.",
     "medien": [
-     {
-      "typ": "frei",
-      "name": "sechs Ortskarten, Rollenkärtchen, Satzstreifen, Schildkarton"
-     },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "Schildkarton, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ortskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Satzstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bauplan und Tafelbild"
      }
     ],
     "kommentar": "Jede Rolle hat einen eigenen Streifen, deshalb schreibt nicht nur ein Kind. Zwei belegte Tatsachen je Ort genügen; wichtig ist, dass die Kinder daraus einen Grund zum Bewahren ableiten.",
@@ -179,9 +211,19 @@
      "Lest die Ortskarte, schreibt eure Streifen und legt sie in die Reihenfolge des Bauplans.",
      "In der Vierergruppe, jedes Kind hat eine Rolle",
      "Ortskarte, Bauplan, Satzanfänge",
-     "Fertig, wenn fünf Teile in der richtigen Reihenfolge liegen.",
+     "Fertig, wenn fünf Teile in der richtigen Reihenfolge liegen und die Quizfrage steht.",
      "Lest einmal alles vor und hakt jeden Teil am Bauplan ab.",
      "Skript und Stationsschild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rolle C: liest einen Satz der Ortskarte, ergänzt den Satzstreifen und übt das Geräusch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rolle A: spricht die Begrüßung frei, erklärt bei Bedarf Welterbe und formuliert die Quizfrage der Gruppe."
+     }
     ]
    },
    {
@@ -198,8 +240,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Richtet eine Aufnahmeecke ein (Tablet, möglichst im Nebenraum mit Blickkontakt) und hängt die Reihenfolge der Gruppen an.\nRuft alle 2,5 Minuten die nächste Gruppe, startet und stoppt die Aufnahme und spielt den Anfang kurz an.\nGibt den wartenden Gruppen den Probenauftrag: flüsternd lesen, ein Kind hört zu und zeigt „langsamer“ oder „lauter“.",
-    "kinder": "Proben ihren Beitrag im Flüsterton und wechseln die Zuhörrolle.\nSprechen nacheinander ins Tablet, das Geräusch zuletzt vor dem Schlusssatz.\nWer aufgenommen hat, gestaltet das Stationsschild fertig und übt den Grund „weil …“ auswendig.",
+    "lehrer": "Richtet eine Aufnahmeecke an der offenen Tür ein, von der aus beide Räume zu sehen sind, und hängt die Reihenfolge der Gruppen an.\nRuft alle 2,5 Minuten die nächste Gruppe, startet und stoppt die Aufnahme und spielt den Anfang kurz an.\nGibt den wartenden Gruppen drei Schritte vor: flüsternd proben, Schild fertigstellen, Quizfrage an der Ortskarte prüfen.",
+    "kinder": "Proben ihren Beitrag im Flüsterton. Ein Kind hört zu und hebt die Karte „langsamer“ oder „lauter“.\nSprechen nacheinander ins Tablet, das Geräusch vor dem Schlusssatz.\nWer aufgenommen hat, stellt das Stationsschild fertig und prüft, ob die Antwort zur Quizfrage im eigenen Beitrag vorkommt.",
     "medien": [
      {
       "typ": "frei",
@@ -209,15 +251,20 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Zeichenkarten langsamer und lauter"
      }
     ],
     "kommentar": "Eine einzige Aufnahmeecke verhindert, dass sich sechs Gruppen übertönen. Proben vor der Aufnahme lohnt sich, weil das Ergebnis wirklich gehört wird.",
     "auftrag": [
      "16 Minuten",
-     "Probt euren Beitrag und nehmt ihn auf.",
+     "Probt, nehmt auf und macht Schild und Quizfrage fertig.",
      "In der Vierergruppe",
      "Zeichenkarten „langsamer“, „lauter“",
-     "Fertig, wenn die Aufnahme einmal vollständig ist.",
+     "Fertig, wenn die Aufnahme vollständig und das Schild gemalt ist.",
      "Hört den Anfang an: Versteht man jeden Namen?",
      "Hörstation von etwa einer Minute"
     ]
@@ -232,7 +279,9 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
+    "tz": [
+     1
+    ],
     "lehrer": "Sagt Orte an und macht die Bewegung vor: „Buchenwald“: Arme als Äste. „Herkules“: Muskeln zeigen. „Fossil“: ganz flach und still. „Parlament“: aufstehen und die Hand heben.",
     "kinder": "Bewegen sich zum gerufenen Wort, später ohne Vorbild.",
     "medien": [],
@@ -254,12 +303,17 @@
      3,
      4
     ],
-    "lehrer": "Spielt die sechs Aufnahmen nacheinander ab. Höraufgabe: „Merkt euch je Station ein Merkmal.“\nFragt nach jeder Station ein Kind aus einer anderen Gruppe nach dem Merkmal, lässt dann die Sprechergruppe ein Fähnchen mit Nummer an den vorbereiteten Punkt der Karte stecken.\nLässt die Gruppe ihr Schild in die Spalte „Natur“ oder „von Menschen geschaffen“ hängen.",
-    "kinder": "Hören zu und halten für jede Station einen Finger bereit.\nNennen das Merkmal, die Sprechergruppe bestätigt und steckt ihr Fähnchen.\nOrdnen zu und widersprechen, wenn nötig: „Im Bergpark stehen Bäume, aber Menschen haben ihn angelegt.“",
+    "lehrer": "Spielt die sechs Aufnahmen nacheinander ab. Höraufgabe: „Merkt euch je Station ein Merkmal.“\nLässt nach jeder Station die Sprechergruppe ihre Quizfrage stellen, ein Kind aus einer anderen Gruppe antwortet.\nLässt die Gruppe ein Fähnchen mit Nummer an den vorbereiteten Punkt der Karte stecken und ihr Schild in die Spalte „Natur“ oder „von Menschen geschaffen“ hängen.",
+    "kinder": "Hören zu und halten für jede Station einen Finger bereit.\nBeantworten die Quizfrage mit einem Merkmal, die Sprechergruppe bestätigt und steckt ihr Fähnchen.\nOrdnen zu und widersprechen, wenn nötig: „Im Bergpark stehen Bäume, aber Menschen haben ihn angelegt.“",
     "medien": [
      {
       "typ": "frei",
       "name": "Tablet mit Lautsprecher, Karte mit Fähnchen 1 bis 6, zwei Wortkarten, Stationsschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Wortkarten Natur und von Menschen geschaffen"
      }
     ],
     "kommentar": "Gemeinsames Hören nacheinander sichert Ruhe, und jede Gruppe wird gehört. Fähnchen und zwei Spalten ordnen die Orte nach Lage und Art."
@@ -285,6 +339,11 @@
      {
       "typ": "frei",
       "name": "Hefte, Satzanfang an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bauplan und Tafelbild"
      }
     ],
     "kommentar": "Jedes Kind begründet allein. Die Regel, dass nach „weil“ ein Merkmal folgen muss, hebt die Begründung über eine bloße Vorliebe.",
@@ -324,8 +383,8 @@
     "kommentar": "Die Kinder beurteilen ihren Beitrag nach der Wirkung auf Zuhörende und geben dem Produkt ein echtes Publikum."
    }
   ],
-  "material": "Wandkarte Hessen, sechs Fähnchen mit Nummern, zwei Wortkarten „Natur“ und „von Menschen geschaffen“, vorher sechs Punkte markieren: 1 Edersee mit Kellerwald, 2 Kassel (Bergpark), 3 Saalburg bei Bad Homburg, 4 Hanau, 5 Frankfurt, 6 Grube Messel bei Darmstadt\nEin Tablet oder Aufnahmegerät mit Lautsprecher, Tuch, zwei Metalllöffel, Bauplan, Zielscheibe, Klebepunkte, Timer\nJe Gruppe: eine Ortskarte, vier Rollenkärtchen, fünf Satzstreifen, Schildkarton, Stifte, Zeichenkarten „langsamer“ und „lauter“\nRollenkärtchen: A Reiseleitung (Begrüßung; Welterbe erklären, wenn der Ort dazu gehört), B erste Tatsache, C zweite Tatsache und Geräusch, D „Das sollte bleiben, weil …“\nOrtskarte 1 Kellerwald-Edersee: „Der Nationalpark schützt einen der größten zusammenhängenden Buchenwälder Mitteleuropas. Teile seiner alten Buchenwälder gehören zum Welterbe. In der Nähe liegt der Edersee.“\nOrtskarte 2 Bergpark in Kassel: „Im Bergpark stehen der Herkules und die Löwenburg. Der Park ist seit 2013 Welterbe.“\nOrtskarte 3 Saalburg: „Die Saalburg ist ein Kastell der Römer, ein befestigtes Lager. Der Limes war eine Grenze der Römer. Der Limes ist Welterbe.“\nOrtskarte 4 Brüder Grimm: „Die Brüder Grimm wurden in Hanau geboren. Sie lebten als Kinder in Steinau und später lange in Kassel. In Kassel zeigt die Grimmwelt ihr Leben und Werk.“\nOrtskarte 5 Paulskirche in Frankfurt: „In der Paulskirche tagte 1848 und 1849 das erste deutsche Parlament. Ein Parlament ist eine Versammlung, die berät und Gesetze beschließt.“\nOrtskarte 6 Grube Messel: „In der Grube Messel findet man Fossilien. Das sind Reste und Spuren von Lebewesen aus sehr alter Zeit. Die Fundstätte ist Welterbe.“\nSatzstreifen für Basiskinder: „An unserem Ort gibt es …“ und „Hört mal: …“",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Ort ist besonders, weil man an ihm etwas Bestimmtes finden kann. Dieses Merkmal trägt die Begründung zum Bewahren.\n– Städtenamen, Himmelsrichtungen und Verwaltung sind nicht Thema dieser Stunde.\nMuster-Station (hinter dem Tuch sprechen)\n– „Herzlich willkommen auf der Wasserkuppe! Ihr steht auf dem höchsten Berg Hessens. Er ist 950 Meter hoch und liegt in der Rhön. Hört mal: fffuuu, der Wind. Dieser Berg sollte so bleiben, weil er der höchste Berg Hessens ist und man ihn nirgends neu bauen kann.“\nGeräusche, die passen\n– 1 Vogelrufe und Blätterrauschen, 2 Wasserplätschern im Park, 3 marschierende Schritte, 4 „Es war einmal …“, 5 Klopfen und „Ruhe, bitte!“, 6 Pinsel und Hammer beim Ausgraben\nOrdnung der Orte\n– Natur: Kellerwald-Edersee, Grube Messel. Von Menschen geschaffen: Bergpark, Saalburg, Orte der Brüder Grimm, Paulskirche.\n– Zweifelsfälle zulassen: Im Bergpark wächst viel, aber Menschen haben ihn angelegt. Die Grube Messel zählt hier zur Natur, weil die Fossilien nicht von Menschen gemacht sind.\n– Welterbe steht auf den Karten 1, 2, 6 und beim Limes (3). Zu Grimm und Paulskirche wird dazu nichts behauptet: Bewahren lohnt sich auch ohne diesen Titel.\nDifferenzierung\n– Basis: Rolle C mit Satzstreifen, liest einen Kartensatz und macht das Geräusch. Im Heft reicht ein Satz.\n– Erweitert: Rolle A, erklärt Welterbe frei, begründet im Heft mit zwei Gründen und vergleicht zwei Orte.\n– Alle gehören zur Aufnahme und schreiben den Reisetipp.\n– Kinder, die nicht aufgenommen werden möchten, sprechen live hinter dem Tuch.\nVor der Stunde\n– Einverständnis für Tonaufnahmen nach Schulregel klären und die Aufnahmen danach nur im Unterricht nutzen.\nWenn die Zeit knapp wird\n– Ohne Aufnahme: Gruppen sprechen live hinter dem Tuch, dann entfallen 10 Minuten.\n– Die Bewegungspause und das Stationsschild kürzen, der Reisetipp bleibt.",
+  "material": "Wandkarte Hessen, 6 Fähnchen mit Nummern\n1 Tablet oder Aufnahmegerät mit Lautsprecher, 1 Tuch, 2 Metalllöffel\n1 Plakat für den Bauplan, 1 Zielscheibe, 24 Klebepunkte, Timer\nJe Gruppe: 5 Papierstreifen, 1 Schildkarton, Stifte",
+  "notizen": "Plan B\n– Ohne Aufnahmegerät sprechen die Gruppen live hinter dem Tuch, dann entfällt die Aufnahmezeit.\nErwartete Ergebnisse\n– Sechs Stationen mit je zwei Tatsachen, Geräusch und „weil“-Satz. Natur: Kellerwald-Edersee, Grube Messel. Sonst von Menschen geschaffen.\nOrganisation\n– Aufnahmen nur im Unterricht nutzen und danach löschen.\n– Kinder, die nicht aufgenommen werden möchten, sprechen live hinter dem Tuch.\n– Zu Grimm und Paulskirche wird nichts über Welterbe gesagt.\n– Wird die Zeit knapp, Bewegungspause und Stationsschild kürzen, der Reisetipp bleibt.",
   "sachanalyse": "Natur, die besonders ist\n– Der Nationalpark Kellerwald-Edersee schützt einen der größten zusammenhängenden Buchenwälder Mitteleuropas [[hesist 46–47]]\n– Der Kellerwald-Edersee gehört zum UNESCO-Welterbe [[hesist 52–53]]\n– Auch die Fossilienfundstätte Grube Messel ist UNESCO-Welterbe [[unjb21]]\n– Wald bedeckt 42 % der Landesfläche, Hessen gehört zu den waldreichsten Ländern [[hesist 46–47]]\nOrte, die von Menschen erzählen\n– Der Bergpark in Kassel mit Herkules und Löwenburg ist seit 2013 UNESCO-Welterbe [[rpks]]\n– Die Saalburg ist ein Römerkastell [[hesist 40–41]]\n– Der Limes ist UNESCO-Welterbe [[hesist 52–53]]\n– Die Brüder Grimm wurden in Hanau geboren und lebten in Steinau und Kassel, die Grimmwelt zeigt Leben und Werk [[khp26]] [[hesist 40–41]]\n– In der Paulskirche in Frankfurt tagte 1848/49 das erste deutsche Parlament [[hesist 70–71]]\nLage\n– Die Wasserkuppe in der Rhön ist mit 950 m der höchste Berg Hessens [[tihe20]]",
   "lernvoraussetzungen": "Die Kinder können kurze Sachsätze lesen, abschreiben oder umformulieren und in Vierergruppen mit festen Rollen arbeiten. Sie wissen, dass Hessen ein Bundesland ist und auf einer Karte dargestellt wird.",
   "lv": {
@@ -386,7 +445,216 @@
    "Der Schüler kann auf der Grundlage der Ortskarte für Zuhörende verständlich einen Beitrag für die Hörstation sprechen.",
    "Der Schüler kann nach dem Hören der Stationen mit einem Merkmal des Ortes begründen, warum ein gewählter Ort bewahrt werden sollte.",
    "Der Schüler kann mit den Wortkarten „Natur“ und „von Menschen geschaffen“ passend die sechs Orte ordnen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was wäre, wenn?",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Brainstorming"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Fragt jede Gruppe zu ihrem Ort: „Was könnte ihm schaden, und was könnten Besucher tun, damit er bleibt?“\nSammelt je Gruppe eine Gefahr und eine Regel und hält fest, was Vermutung ist.",
+   "kinder": "Überlegen, zum Beispiel „Im Wald: Müll liegen lassen. Regel: Auf den Wegen bleiben und Müll mitnehmen.“\nNennen eine Regel als Zusatzsatz zu ihrer Station.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Ortskarten"
+    }
+   ],
+   "kommentar": "Das Begründen wird um das Handeln erweitert: Aus „soll bleiben“ wird „was tue ich dafür“. Lohnt sich, wenn der Hörrundgang schnell geht."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Muster-Station Wasserkuppe",
+    "art": "text",
+    "text": "Hinter dem Tuch sprechen:\n„Herzlich willkommen auf der Wasserkuppe!\nIhr steht auf dem höchsten Berg Hessens.\nEr ist 950 Meter hoch und liegt in der Rhön.\nHört mal: fffuuu, der Wind.\nDas sollte bleiben, weil es in ganz Hessen keinen höheren Berg gibt.“"
+   },
+   {
+    "id": "k2",
+    "name": "Bauplan und Tafelbild",
+    "art": "text",
+    "text": "Was ist dort besonders, und warum soll es bleiben?\n\n1 Begrüßung\n2 erste Tatsache\n3 zweite Tatsache\n4 Geräusch\n5 Das sollte bleiben, weil …\n\nReisetipp: Ich besuche zuerst … . Der Ort sollte bleiben, weil es dort … .\n\nGeräusche, die passen: 1 Vogelrufe, 2 Wasserplätschern, 3 marschierende Schritte, 4 „Es war einmal …“, 5 Klopfen und „Ruhe, bitte!“, 6 Pinsel und Hammer beim Ausgraben\n\nNatur: 1 Kellerwald-Edersee, 6 Grube Messel (Fossilien sind nicht von Menschen gemacht). Von Menschen geschaffen: 2 bis 5. Zweifelsfall Bergpark: Es wächst viel, aber Menschen haben ihn angelegt."
+   },
+   {
+    "id": "k3",
+    "name": "Ortskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Kellerwald-Edersee\nDer Nationalpark schützt einen der größten zusammenhängenden Buchenwälder Mitteleuropas. Teile seiner alten Buchenwälder gehören zum Welterbe. In der Nähe liegt der Edersee.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Bergpark in Kassel\nIm Bergpark stehen der Herkules, eine große Figur hoch oben, und die Löwenburg. Der Park ist seit 2013 Welterbe.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Saalburg\nDie Saalburg ist ein Kastell der Römer, ein befestigtes Lager. Sie wurde wieder aufgebaut und ist heute ein Museum. Der Limes war eine Grenze der Römer. Er ist Welterbe.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Brüder Grimm\nDie Brüder Grimm sammelten Märchen. Sie wurden in Hanau geboren, lebten als Kinder in Steinau und einige Jahre in Kassel. Die Grimmwelt in Kassel zeigt ihr Leben und Werk.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Paulskirche in Frankfurt\nIn der Paulskirche tagte 1848 und 1849 das erste deutsche Parlament. Ein Parlament ist eine Versammlung, die berät und Gesetze beschließt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 Grube Messel\nIn der Grube Messel findet man Fossilien. Das sind Reste und Spuren von Lebewesen aus sehr alter Zeit. Die Fundstätte ist Welterbe.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "A Reiseleitung: Du begrüßt. Gehört der Ort zum Welterbe, erklärst du das Wort.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B Erste Tatsache: Du sagst, was man dort findet.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C Zweite Tatsache und Geräusch: Du sagst noch etwas und machst das Geräusch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D Schluss: Du sagst: „Das sollte bleiben, weil …“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "An unserem Ort gibt es …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hört mal: …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das sollte bleiben, weil es dort …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Zeichenkarten beim Proben",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "langsamer",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "lauter",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Wortkarten zum Ordnen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Natur",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "von Menschen geschaffen",
+      "r": "",
+      "bild": "zeichen:haus"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Einverständnis der Eltern für Tonaufnahmen nach Schulregel einholen",
+    "tage": 14
+   },
+   {
+    "t": "Karten drucken und schneiden, je Gruppe Ortskarte, Rollenkarten und Satzstreifen in einen Umschlag legen",
+    "tage": 2
+   },
+   {
+    "t": "Sechs Punkte auf der Wandkarte markieren: 1 Edersee, 2 Kassel, 3 Saalburg bei Bad Homburg, 4 Hanau, 5 Frankfurt, 6 Grube Messel bei Darmstadt",
+    "tage": 1
+   },
+   {
+    "t": "Tablet laden, Aufnahme und Lautsprecher testen, Fähnchen mit 1 bis 6 basteln",
+    "tage": 1
+   },
+   {
+    "t": "Aufnahmeecke an der Tür einrichten und Bauplan auf ein Plakat schreiben",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Sechs Orte zeigen beispielhaft, aus welchen Gründen Menschen etwas bewahren: weil dort Natur selten geworden ist, weil Spuren sehr alter Zeit liegen oder weil dort Menschen früher gelebt und etwas begonnen haben. Dieselbe Frage lässt sich danach auf eine Burg, einen Teich oder ein Denkmal am Schulort anwenden.",
+   "gegenwart": "Viele Viertklässler kennen Märchen der Brüder Grimm, haben vom Edersee oder von Kassel gehört oder waren mit der Familie in einem Museum mit Audioguide. Über die Frage, was einen Ort schützenswert macht, haben die meisten noch nicht nachgedacht.",
+   "zukunft": "Die Kinder werden später Denkmäler, Schutzgebiete und Bauvorhaben beurteilen. Dafür brauchen sie die Gewohnheit, eine Meinung an ein nachprüfbares Merkmal zu binden. Einen kurzen Beitrag für Zuhörende zu planen, hilft auch bei jedem späteren Referat.",
+   "struktur": "Ein Ort ist nicht an sich besonders, sondern durch etwas, das man an ihm findet, und durch die Menschen, die es für wichtig halten. Daraus folgt der Grund zum Bewahren. Natur und von Menschen Geschaffenes unterscheiden sich darin, wie der Ort entstanden ist, beide können geschützt werden.",
+   "zugang": "Geräusche und die Rolle des Reiseführers machen aus fremden Ortsnamen etwas, das man anderen nahebringen will. Die Frage „Was ist dort besonders, und warum soll es bleiben?“ lässt sich erst beantworten, wenn man eine Tatsache gefunden hat.",
+   "reduktion": "Je Ort werden zwei Tatsachen ausgewählt, Jahreszahlen nur, wo sie auf der Karte stehen. Die Gründe, warum die UNESCO einen Ort aufnimmt, werden auf „für alle Menschen bewahren“ verkürzt. Das ist vereinfacht, trifft aber den Gedanken. Städte, Himmelsrichtungen und Verwaltung bleiben bewusst weg.",
+   "bildung": "Die Kinder erfahren, dass ihr Land Dinge birgt, die nicht ersetzbar sind, und dass Bewahren eine Entscheidung von Menschen ist. Sie erleben, dass ihre eigene Begründung von anderen gehört und geprüft wird.",
+   "lernaufgabe": "„Baut eine Hörstation, die jemandem ohne Bild erklärt, was an eurem Ort besonders ist und warum er bleiben soll.“ Weil die Zuhörenden nichts sehen, müssen die Kinder auswählen, welche Tatsache trägt, und sie in eigene Sätze bringen.",
+   "methodik": "Das vollständige Muster steht vor dem eigenen Schreiben, weil Länge und Ton sich schwer erklären lassen. Feste Rollen sichern, dass jedes Kind einen Satz verantwortet. Eine einzige Aufnahmeecke hält die Tonqualität, und die wartenden Gruppen haben mit Proben, Schild und Quizfrage genug zu tun.",
+   "diff": "Alle gehören zur Aufnahme und schreiben den Reisetipp. Basis übernimmt Rolle C mit Satzstreifen und Geräusch, im Heft genügt ein Satz. Erweitert führt als Reiseleitung durch den Beitrag und begründet mit zwei Merkmalen und einem Vergleich. Entschieden wird beim Ziehen der Rollen nach Lesesicherheit und Sprechfreude.",
+   "schwierig": "Kinder lesen die Ortskarte nur ab: nach dem Lesen die Karte umdrehen und den Satz erzählen lassen. Sie begründen mit „weil es schön ist“: nach dem Merkmal fragen und auf der Karte unterstreichen lassen. Eine Gruppe streitet um das Geräusch: die Rolle C entscheidet, beim nächsten Mal jemand anderes.",
+   "momente": "Beim Schreiben zeigt sich, ob ein Kind eine Tatsache von der Karte auswählen kann oder den ganzen Text abschreibt. In der Quizfrage wird sichtbar, was die Gruppe für das Wichtigste hält. Beim Reisetipp erkennt man am Wort nach „weil“, ob ein Merkmal oder nur eine Vorliebe genannt wird."
+  }
  },
  "blaetter": []
 }

@@ -6,7 +6,7 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Gartenelemente mit Kletterpflanzen begründet planen",
+  "grobziel": "Für Flächen des Schulgeländes Kletterpflanzen und passende Kletterhilfen begründet auswählen",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,7 +14,7 @@
    ],
    "quelle": {
     "id": "th26-sg-2",
-    "t": "gemeinsam geplante Gartenelemente bauen und pflegen"
+    "t": "gemeinschaftliche Flächen des Schulgeländes (z. B. Vorgarten, Kübelbeete) unter ästhetischen und ökologischen Gesichtspunkten gestalten"
    }
   },
   "kinderziel": "Heute finden wir heraus, womit sich Kletterpflanzen festhalten und welche Kletterhilfe sie brauchen.",
@@ -97,12 +97,9 @@
     "kinder": "Beschreiben das Foto und vermuten: „Sie wickelt sich um etwas“, „Sie klebt fest“.\nÜberlegen, dass oben mehr Licht ist.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "großes Foto: Hopfen an der Wand (Bilder der App)"
-     },
-     {
-      "typ": "frei",
-      "name": "Tafel mit der Forscherfrage"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Foto: Hopfen"
      }
     ],
     "kommentar": "Das Foto lädt zum Vermuten ein und lässt das Vorwissen sichtbar werden. Kletterpflanzen sind „Lichtjäger“ und nutzen Stützen, statt selbst einen dicken Stamm zu bauen [[lkb 107]]."
@@ -123,20 +120,26 @@
      1,
      2
     ],
-    "lehrer": "Stellt die vier Arten an der Tafel vor: Winder, Ranker, Haftkletterer, Spreizklimmer, und macht jede Bewegung mit dem Arm vor.\nZeigt für die Winder das Foto vom Blauregen an einer Stange.\nGibt jeder Gruppe das Blatt mit den vier Fotos. Fragt: „Womit hält sich diese Pflanze fest? Woran erkennst du das?“\nNennt am Ende jeder Gruppe ein Foto und lässt sie die passende Bewegung zeigen.",
-    "kinder": "Erklären am Blauregen: „Er wickelt sich um die Stange.“\nAhmen die vier Bewegungen nach: den Arm um einen Stab wickeln, den Finger einrollen, die Handfläche ankleben, mit krummen Fingern einhaken.\nBetrachten die Fotos, lesen die Erklärungen und tragen die Namen der Kletterorgane ein.\nZeigen die Bewegung zu dem genannten Foto und erklären sie den anderen.",
+    "lehrer": "Hängt die vier Bildkarten an die Tafel: Winder, Ranker, Haftkletterer, Spreizklimmer. Macht zu jeder eine Bewegung mit dem Arm vor.\nZeigt am Foto vom Blauregen, wie sich ein Winder um die Stange dreht.\nGibt jeder Gruppe das Blatt mit den vier Fotos: „Womit hält sich diese Pflanze fest? Woran erkennst du das?“\nZeigt am Ende jeder Gruppe auf ein Foto und lässt die passende Bewegung zeigen.",
+    "kinder": "Ahmen die vier Bewegungen nach: den Arm um den Stab wickeln, den Finger einrollen, die Handfläche andrücken, mit krummen Fingern einhaken.\nBetrachten die Fotos, lesen die Erklärungen und tragen die Kletterorgane ein.\nSagen: „Die Jungfernrebe hat runde Scheiben, die kleben.“\nZeigen die Bewegung zum genannten Foto.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Foto: Blauregen an einer Stange (Bilder der App)"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vier Arten zu klettern"
      },
      {
       "typ": "frei",
-      "name": "je Gruppe ein runder Stab oder Besenstiel"
+      "name": "je Gruppe ein runder Stab"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Bewegungen verbinden das neue Wort mit dem Körper. Am Foto suchen die Kinder das Organ, das das Festhalten möglich macht [[lkb 108]].",
@@ -148,6 +151,16 @@
      "Fertig, wenn unter jedem Foto ein Wort steht.",
      "Vergleicht mit einer anderen Gruppe.",
      "Blatt „Womit hält sie sich fest?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Trägt die Wörter mit dem Wortkasten auf dem Blatt ein und macht die Bewegungen mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt an jedes Foto zusätzlich die Art (Ranker, Haftkletterer, Spreizklimmer) und erklärt der Gruppe eine Bewegung in einem Satz."
+     }
     ]
    },
    {
@@ -173,8 +186,13 @@
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Kletterhilfen"
+     },
+     {
       "typ": "frei",
-      "name": "Stab, Draht, ein Stück Gitter als Gerüst"
+      "name": "ein Stab, ein Draht, ein Stück Gitter"
      }
     ],
     "kommentar": "Jetzt wird aus dem Benennen ein Entscheiden: Die Art des Festhaltens bestimmt, welche Stütze die Pflanze braucht.",
@@ -186,6 +204,16 @@
      "Fertig, wenn vier Kreuze gesetzt sind und eine Sternaufgabe gelöst ist.",
      "Begründet einander eure Wahl.",
      "Blatt „Die richtige Kletterhilfe“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Karten der Kletterhilfen vor sich, kreuzt an und begründet mit „Die Pflanze braucht …, weil sie …“ (Aufgabe 1)."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Kreuzt ohne Karten an und plant in Aufgabe 3 eine Wand oder einen Zaun der Schule."
+     }
     ]
    },
    {
@@ -210,16 +238,17 @@
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Foto vom Hopfen an der Wand"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Foto: Hopfen"
      }
     ],
     "kommentar": "Die Rückkehr zur Forscherfrage zeigt den Lernzuwachs. Die Daumenprobe zeigt, wer am echten Zaun noch Hilfe braucht."
    }
   ],
-  "material": "Für jede Vierergruppe: Blatt „Womit hält sie sich fest?“, ein runder Stab\nFür jedes Kind: Blatt „Die richtige Kletterhilfe“\nFür die Lehrkraft: großes Foto von Hopfen an der Wand und vom Blauregen an einer Stange, Stab, Draht, ein Stück Gitter als Gerüst\nWenn möglich: eine echte Ranke, Efeu oder ein Stück Stangenbohne zum Ansehen (nur ansehen, nicht in den Mund)",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Jede Kletterpflanze hält sich auf ihre Art fest und braucht deshalb die passende Kletterhilfe.\n– Der Spaltenkletterer (Zimbelkraut) wird höchstens erwähnt, damit die vier Arten klar bleiben.\n– Ranke und Winden unterscheiden: Gurke und Kürbis greifen mit Ranken, die Stangenbohne windet sich.\n\nDifferenzierung\n– Basis: Wortspeicher, Merkkasten zum Vergleichen, Satzanfang „Die Pflanze braucht …, weil sie …“.\n– Erweitert: Organ einer der vier Arten zuordnen, Sternaufgaben 2 und 3, Plan für eine Wand der Schule.\n– Sprache: Winder, Ranker, Haftkletterer, Spreizklimmer und Kletterhilfe hängen mit Zeichen an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Gruppen zeigen nur eine Bewegung, in der Anwendung reicht Sternaufgabe 1.\n\nSicherheit\n– Pflanzenteile nicht in den Mund nehmen, nach dem Anfassen Hände waschen. Vorsicht an den Stacheln der Kletterrose.\n– Efeu und Blauregen sind giftig. Auch andere Pflanzen auf dem Schulgelände vorher auf Giftigkeit prüfen.",
-  "sachanalyse": "Warum Pflanzen klettern\n– Kletterpflanzen erobern senkrechte Strukturen und sind sehr effektive „Lichtjäger“ [[lkb 107]]\n– Sie nutzen verschiedene Kletterstrategien und wachsen meist sehr schnell [[lkb 107]]\n– Weil sie vorhandene Stützen nutzen, bauen sie viel weniger Festigungsgewebe auf als Gehölze [[lkb 107]]\nStrategien und Beispiele\n– Winder und Schlinger sind zum Beispiel Stangenbohne, Hopfen und Blauregen [[lkb 110]]\n– Blattranker und Blattstielranker sind zum Beispiel Erbse, Duftwicke und Waldrebe [[lkb 110]]\n– Haftkletterer sind zum Beispiel Efeu, Jungfernrebe und Kletterhortensie [[lkb 110]]\n– Spreizklimmer wie Kletterrose und Brombeere klettern an einem Gerüst [[lkb 110]]\nKletterorgane\n– Efeu und Kletterhortensie haben Haftwurzeln, die Jungfernrebe Haftscheiben, die Kletterrose Stacheln [[lkb 108]]\n– Die Stangenbohne braucht eine Stange, die Erbse ein Seil oder einen Draht [[lkb 110]]\n– Eine Kürbisranke rollt sich etwa 10 Minuten nach einer Berührung mit dem Finger ein [[lkb 108]]",
+  "material": "Je Vierergruppe: Blatt 1, ein runder Stab, Karten Kletterhilfen\nJe Kind: Blatt 2\nLehrkraft: ein Stab, ein Draht, ein Stück Gitter\nWenn möglich: echte Ranke oder Stangenbohne zum Ansehen",
+  "notizen": "Plan B\n– Zeit knapp: nur Aufgabe 1 auf Blatt 2, die Wandplanung wird in der Gartenstunde nachgeholt.\n– Keine echte Kletterpflanze da: die Fotos genügen.\nErwartetes Ergebnis\n– Vier Organe an vier Fotos, vier passende Kletterhilfen. Bei der Wandplanung sind viele Lösungen richtig, wenn die Begründung zur Art passt.\nOrganisation\n– Gurke und Kürbis greifen mit Ranken, die Stangenbohne windet. Bei Nachfragen so unterscheiden.\nSicherheit\n– Pflanzenteile nicht in den Mund. Efeu und Blauregen sind giftig. Nach dem Anfassen Hände waschen.\n– Vorsicht an den Stacheln der Kletterrose.",
+  "sachanalyse": "Warum Pflanzen klettern\n– Kletterpflanzen erobern senkrechte Strukturen und sind sehr effektive „Lichtjäger“ [[lkb 107]]\n– Sie nutzen verschiedene Kletterstrategien und wachsen meist sehr schnell [[lkb 107]]\n– Weil sie vorhandene Stützen nutzen, bauen sie viel weniger Festigungsgewebe auf als Gehölze [[lkb 107]]\nStrategien und Beispiele\n– Winder und Schlinger sind zum Beispiel Stangenbohne, Hopfen und Blauregen [[lkb 110]]\n– Blattranker und Blattstielranker sind zum Beispiel Erbse, Duftwicke und Waldrebe [[lkb 110]]\n– Haftkletterer sind zum Beispiel Efeu, Jungfernrebe und Kletterhortensie [[lkb 110]]\n– Spreizklimmer wie Kletterrose und Brombeere klettern an einem Gerüst [[lkb 110]]\nKletterorgane\n– Efeu und Kletterhortensie haben Haftwurzeln, die Jungfernrebe Haftscheiben, die Kletterrose Stacheln [[lkb 108]]\n– Das Zimbelkraut ist ein Spaltenkletterer an Mauern [[lkb 110]]\n– Die Stangenbohne braucht eine Stange, die Erbse ein Seil oder einen Draht [[lkb 110]]\n– Eine Kürbisranke rollt sich etwa 10 Minuten nach einer Berührung mit dem Finger ein [[lkb 108]]",
   "lernvoraussetzungen": "Die Kinder haben schon Pflanzen an Zäunen, Wänden oder Stangen gesehen. Dass Pflanzen auf unterschiedliche Weise klettern und bestimmte Organe dafür haben, ist für viele neu. Arbeiten mit Fotos in der Gruppe und ein kurzes Lesen von Erklärungen sind bekannt.",
   "lv": {
    "vw": [
@@ -286,7 +315,165 @@
    "Die Schülerinnen und Schüler können anhand der Fotos richtig die Kletterorgane von vier Pflanzen benennen.",
    "Die Schülerinnen und Schüler können mit dem eigenen Körper anschaulich vier Arten des Festhaltens darstellen.",
    "Die Schülerinnen und Schüler können am Beispiel von vier Kletterpflanzen begründet eine passende Kletterhilfe auswählen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vier Arten zu klettern",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Winder: Blauregen",
+      "r": "",
+      "bild": "bilder/schulgarten/klettern/blauregen.webp"
+     },
+     {
+      "v": "Ranker: Waldrebe",
+      "r": "",
+      "bild": "bilder/schulgarten/klettern/waldrebe.webp"
+     },
+     {
+      "v": "Haftkletterer: Jungfernrebe",
+      "r": "",
+      "bild": "bilder/schulgarten/klettern/jungfernrebe-haftscheiben.webp"
+     },
+     {
+      "v": "Spreizklimmer: Kletterrose",
+      "r": "",
+      "bild": "bilder/schulgarten/klettern/kletterrose-stachel.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Foto: Hopfen an der Wand",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Womit hält sich die Pflanze fest?",
+      "r": "",
+      "bild": "bilder/schulgarten/klettern/hopfen.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Kletterhilfen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Stange",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 4v56M20 60h24M32 50q14-6 0-12q-14-6 0-12q14-6 0-12'/></svg>"
+     },
+     {
+      "v": "Draht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 18h56M4 44h56'/><path d='M30 58q2-20 4-32q6-14 8-6q0 6-8 0'/></svg>"
+     },
+     {
+      "v": "Gerüst",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 6v54M28 6v54M46 6v54M4 16h50M4 32h50M4 48h50'/></svg>"
+     },
+     {
+      "v": "Mauer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 8h56v48H4zM4 24h56M4 40h56M22 8v16M44 8v16M14 24v16M34 24v16M52 24v16M22 40v16M44 40v16'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rätselpflanze Zimbelkraut",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wo hält sich diese Pflanze fest?",
+      "r": "",
+      "bild": "bilder/schulgarten/klettern/zimbelkraut.webp"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Womit hält sich eine Kletterpflanze fest?\n\nWinder            Stängel wickelt sich\nRanker            Ranke oder Blattstiel greift\nHaftkletterer     Haftwurzel oder Haftscheibe\nSpreizklimmer     Stachel hakt ein\n\nBlatt 1: Waldrebe Blattstielranke, Kletterrose Stacheln, Jungfernrebe Haftscheiben, Kletterhortensie Haftwurzeln.\nBlatt 2: Stangenbohne Stange, Erbse Draht, Kletterrose Gerüst, Efeu Mauer.\nZimbelkraut: ein Spaltenkletterer. Es wächst an und in Mauern."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Rätselpflanze an der Mauer",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Zeigt das Foto vom Zimbelkraut: „Keine Ranke, kein Stachel, keine Haftscheibe. Passt diese Pflanze zu einer eurer vier Arten?“\nVerrät erst nach den Vermutungen: „Sie wächst an und in Mauern und heißt Spaltenkletterer.“\nFragt: „Welche Mauer würdet ihr ihr geben, eine glatte oder eine mit Fugen?“",
+   "kinder": "Vergleichen mit den vier Karten und begründen, warum keine passt.\nVermuten: „Sie wächst in den Ritzen.“\nWählen die Mauer mit Fugen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Foto: Zimbelkraut"
+    },
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Vier Arten zu klettern"
+    }
+   ],
+   "kommentar": "Lohnt sich nach einer zügigen Anwendung. Die Kinder prüfen, ob ihre Ordnung reicht, und erweitern sie."
+  },
+  "vorher": [
+   {
+    "t": "Auf dem Schulgelände nach Kletterpflanzen suchen und auf giftige prüfen",
+    "tage": 7
+   },
+   {
+    "t": "Blätter in Farbe drucken, Fotos müssen Einzelheiten zeigen",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden, Stäbe und Gitter bereitlegen",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Die vier Kletterpflanzen stehen für verschiedene Lösungen derselben Aufgabe: ohne eigenen Stamm ans Licht kommen. Wer sie vergleicht, lernt vom Organ auf die nötige Stütze zu schließen. Das gilt für jede weitere Kletterpflanze, die später gesetzt wird.",
+   "gegenwart": "Efeu an Hauswänden, Rosen am Bogen und Bohnen an Stangen sehen die Kinder auf dem Schulweg und in Gärten. Dass diese Pflanzen sich auf ganz verschiedene Weise halten, fällt ohne Hinsehen nicht auf.",
+   "zukunft": "Später werden Kletterhilfen gebaut und Wände begrünt, dafür muss man wissen, was welche Pflanze greifen kann. Der Schluss von der Form eines Organs auf seine Aufgabe wird in der Naturkunde oft gebraucht.",
+   "struktur": "Jede Art hat ein Werkzeug: windender Spross, Ranke oder Blattstiel, Haftorgan, Stachel. Das Werkzeug legt fest, was die Stütze bieten muss, etwa etwas Dünnes zum Umgreifen oder eine Fläche zum Haften. Pflanze und Kletterhilfe müssen also zusammenpassen.",
+   "zugang": "Ein Foto vom Hopfen und die Frage, wie eine Pflanze ohne Hände nach oben kommt, lassen Vermutungen zu. Die Nahaufnahmen zeigen die Haltestellen, die man von weitem übersieht. Die Armbewegungen machen aus vier Fachwörtern vier Handlungen.",
+   "bildung": "Die Kinder erfahren, dass Pflanzen auf ihre Weise auf ihre Umgebung angewiesen sind und dass Menschen ihnen mit der passenden Stütze helfen können. Sie erleben, dass genaues Hinsehen eine Entscheidung für das eigene Schulgelände begründen kann.",
+   "reduktion": "Vier Arten werden behandelt, der Spaltenkletterer kommt nur als Rätsel vor. Unter Ranker fällt auch die Waldrebe, die mit dem Blattstiel greift. Stacheln heißen bei der Rose hier auch so, wie es umgangssprachlich und in den Unterlagen der Stunde üblich ist. Die Mauer beim Efeu steht für eine raue Fläche, an empfindlichem Putz muss man vorher fragen.",
+   "lernaufgabe": "„Womit hält sich diese Pflanze fest, und welche Kletterhilfe braucht sie darum?“ Der zweite Teil lässt sich nur beantworten, wenn das Organ gefunden ist. Bei der Wandplanung stellen die Kinder selbst die Frage, was an ihrer Schule möglich ist.",
+   "methodik": "Die Bewegungen kommen vor den Fotos, damit die Kinder am Bild nach etwas Bestimmtem suchen. In Vierergruppen wird über die Fotos gestritten, angekreuzt und begründet wird dagegen einzeln und zu zweit. Echte Pflanzen allein reichen nicht, weil nicht alle vier Arten zur selben Zeit greifbar sind.",
+   "diff": "Alle benennen die Organe, machen die Bewegungen und wählen Kletterhilfen. Basis hat Wortkasten, Bildkarten der Hilfen und einen Satzanfang. Erweitert ordnet die Art zu und plant eine Wand der Schule. Entschieden wird nach Blatt 1: Wer dort zwei oder mehr Wörter falsch setzt, arbeitet mit den Karten.",
+   "schwierig": "Alles wird für Kleben gehalten: die Kletterrose zeigen und fragen, ob der Stachel klebt. Ranken und Winden werden verwechselt: mit dem Arm den ganzen Stängel wickeln, mit dem Finger nur greifen lassen. Die Fachwörter sind lang: an der Tafel neben jedes Wort die Bewegung wiederholen.",
+   "momente": "Bei den Bewegungen zeigt sich, ob ein Kind Greifen, Kleben und Haken trennt. An den Fotos ist wichtig, ob es auf die Haltestelle zeigt. Beim Ankreuzen zählt die Begründung mit „weil“. Die Wandplanung zeigt, ob die Stütze aus der Art abgeleitet wird."
+  }
  },
  "blaetter": [
   {
@@ -294,12 +481,14 @@
    "name": "Womit hält sie sich fest? Fotos und Erklärungen",
    "s": {
     "titel": "Womit hält sie sich fest?",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
      "titel": "Vier Arten zu klettern",
-     "text": "**Winder** wickeln sich mit dem Stängel um eine Stütze.\n**Ranker** greifen mit dünnen Ranken zu.\n**Haftkletterer** halten sich mit Haftwurzeln oder Haftscheiben an der Wand fest.\n**Spreizklimmer** haken sich mit Stacheln ein.",
+     "text": "**Winder** wickeln sich mit dem Stängel um eine Stütze.\n**Ranker** greifen mit Ranken oder Blattstielen zu.\n**Haftkletterer** halten sich mit Haftwurzeln oder Haftscheiben an der Wand fest.\n**Spreizklimmer** haken sich mit Stacheln ein.",
      "stil": "info",
      "align": "links",
      "typ": "kasten"
@@ -313,9 +502,9 @@
      "n": 4,
      "items": [
       "Waldrebe",
-      "Kletterrose",
       "Jungfernrebe",
-      "Kletterhortensie"
+      "Kletterhortensie",
+      "Kletterrose"
      ],
      "fest": true,
      "pro": 2,
@@ -324,26 +513,26 @@
      "erste": false,
      "loesText": true,
      "typ": "klettern",
-     "perm": [
-      1,
-      0,
-      2,
-      3
-     ],
-     "perm2": [
-      2,
-      0,
-      3,
-      1
-     ],
      "_items": [
       "Waldrebe",
-      "Kletterrose",
       "Jungfernrebe",
-      "Kletterhortensie"
+      "Kletterhortensie",
+      "Kletterrose"
      ],
      "_n": 4,
-     "_sig": "[[\"Waldrebe\",\"Kletterrose\",\"Jungfernrebe\",\"Kletterhortensie\"],\"bild\",4,true]"
+     "_sig": "[[\"Waldrebe\",\"Jungfernrebe\",\"Kletterhortensie\",\"Kletterrose\"],\"bild\",4,true]",
+     "perm": [
+      0,
+      3,
+      2,
+      1
+     ],
+     "perm2": [
+      3,
+      0,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -353,7 +542,8 @@
    "s": {
     "titel": "Die richtige Kletterhilfe",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -424,7 +614,7 @@
      "anw": "Plane für eine Wand oder einen Zaun an unserer Schule: Welche Kletterpflanze? Welche Kletterhilfe? Warum?",
      "loesung": "Zum Beispiel: eine Kletterrose an einem Gerüst vor der Wand, sie hakt sich mit ihren Stacheln ein. Jede begründete Lösung zählt.",
      "niveau": 3,
-     "z": 4,
+     "z": 6,
      "lin": "",
      "typ": "aufgabe"
     }

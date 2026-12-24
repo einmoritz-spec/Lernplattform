@@ -111,8 +111,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt einen zugebundenen Stoffbeutel in die Mitte und wartet. Lässt ein Kind blind hineinfassen.\nFragt: „Was fühlst du? Sag noch nicht, was es ist.“\nHolt den Stein heraus und fragt: „Was kannst du noch über ihn herausfinden?“\nSagt das Ziel: „Heute wird aus so einem Ding ein Gedicht.“",
-    "kinder": "Fühlen nacheinander und beschreiben, zum Beispiel „kalt“, „glatt“, „schwer“.\nRaten den Gegenstand erst danach.\nNennen weitere Wege: ansehen, daran riechen, damit klopfen.",
+    "lehrer": "Stellt einen zugebundenen Stoffbeutel in die Mitte und wartet.\nLässt drei Kinder nacheinander blind hineinfassen und fragt: „Was fühlst du? Sag noch nicht, was es ist.“\nHolt den Stein heraus und fragt: „Was kannst du noch über ihn herausfinden?“\nSagt das Ziel: „Heute wird aus so einem Ding ein Gedicht. Ein Satz darf darin dreimal klingen.“",
+    "kinder": "Fühlen und beschreiben, zum Beispiel „kalt“, „glatt“, „schwer“.\nRaten den Gegenstand erst danach.\nNennen weitere Wege: ansehen, daran riechen, damit leise auf den Tisch klopfen.",
     "medien": [
      {
       "typ": "frei",
@@ -164,6 +164,16 @@
      "Fertig, wenn mindestens drei Zeilen gefüllt sind.",
      "Dein Partnerkind prüft ein Wort am Ding.",
      "Blatt „Mein Ding“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllt mindestens zwei Zeilen der Tabelle, „sehe“ und „fühle“. Wörter aus dem Wortspeicher darunter dürfen abgeschrieben werden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt alle fünf Zeilen mit eigenen Wörtern, auch „Ich denke an“, und malt danach das Ding mit einem besonders schönen Wort."
+     }
     ]
    },
    {
@@ -180,12 +190,22 @@
     "tz": [
      2
     ],
-    "lehrer": "Liest das Stein-Rondell vor: „Mein Stein ist kalt. Er ist grau. Er hat einen weißen Streifen. Mein Stein ist kalt. Er liegt schwer in der Hand. Er klackt auf dem Tisch. Mein Stein ist kalt. Jetzt wärme ich ihn.“\nHängt die acht Zeilen als Satzstreifen auf und fragt: „Was fällt euren Ohren auf?“\nNummeriert mit den Kindern und markiert die Zeilen 1, 4 und 7.\nVertauscht zwei andere Streifen, liest neu und fragt: „Was ändert sich? Was bleibt?“\nHängt „Er ist grau.“ an die drei Stellen (Zeile 2 wird „Mein Stein ist kalt.“) und fragt: „Welcher Satz darf bei dir dreimal klingen?“",
-    "kinder": "Hören zu und sprechen den wiederkehrenden Satz leise mit.\nStellen fest: „Ein Satz kommt dreimal.“\nVergleichen die Fassungen, zum Beispiel „Jetzt ist das Grau wichtig“ oder „Der Schluss ist anders“.\nSagen, dass der wiederholte Satz besonders im Ohr bleibt.",
+    "lehrer": "Liest das Stein-Rondell langsam vor.\nHängt die acht Streifen untereinander auf und fragt: „Was fällt euren Ohren auf?“\nSchreibt mit den Kindern die Nummern 1 bis 8 daneben und kreist 1, 4 und 7 ein.\nTauscht Zeile 5 und 6, liest neu und fragt: „Was ändert sich? Was bleibt?“\nHängt „Er ist grau.“ an die Stellen 1, 4 und 7, liest neu und fragt: „Welches Gedicht gefällt dir besser? Warum?“\nHängt die erste Fassung wieder auf: „Welcher Satz darf bei dir dreimal klingen?“",
+    "kinder": "Hören zu und sprechen den wiederkehrenden Satz leise mit.\nStellen fest: „Ein Satz kommt dreimal.“\nVergleichen die Fassungen, zum Beispiel: „Jetzt ist das Grau wichtig.“ „Kalt klingt besser, weil ich ihn am Ende wärme.“\nZeigen auf ein Wort in ihrer Tabelle, das in ihren wichtigsten Satz soll.",
     "medien": [
      {
       "typ": "frei",
-      "name": "acht Satzstreifen mit dem Stein-Rondell, zwei zusätzliche Streifen „Er ist grau.“, Magnete"
+      "name": "Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stein-Rondell zum Vorlesen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen Stein-Rondell"
      }
     ],
     "kommentar": "Die Kinder entdecken den Bauplan mit den Ohren, statt ihn erklärt zu bekommen. Das Umstellen zeigt, dass die Reihenfolge und die Wiederholung die Wirkung verändern. Daraus folgt die wichtigste Entscheidung beim eigenen Gedicht: Welcher Satz ist mir so wichtig, dass er wiederkommt?",
@@ -204,8 +224,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Gibt das Blatt „Mein Rondell“ aus und zeigt: „Zuerst deinen Lieblingssatz in Zeile 1, 4 und 7. Dann die anderen Zeilen.“\nSagt: „Es muss sich nicht reimen. Wenn du ein Wort nicht schreiben kannst, schreibe, wie du es hörst.“\nSpielt leise ruhige Musik und hilft einzelnen Kindern beim Auswählen: „Lies mir deine Wörter vor. Welches gefällt dir am besten?“",
-    "kinder": "Wählen aus ihren Wörtern und bilden kurze Sätze.\nSchreiben den Lieblingssatz dreimal und ergänzen die übrigen Zeilen.\nLesen ihr Rondell flüsternd und finden eine Überschrift.",
+    "lehrer": "Gibt das Blatt „Mein Rondell“ aus und zeigt: „Zuerst deinen wichtigsten Satz in Zeile 1, 4 und 7. Dann die anderen Zeilen.“\nSagt: „Es muss sich nicht reimen. Wenn du ein Wort nicht schreiben kannst, schreibe, wie du es hörst.“\nHilft beim Auswählen: „Lies mir deine Wörter vor. Welches gefällt dir am besten?“\nRuft nach 10 Minuten: „Lest euch zu zweit leise vor. Das Partnerkind hebt bei deinem Satz den Finger.“",
+    "kinder": "Wählen aus ihren Wörtern und bilden kurze Sätze.\nSchreiben den wichtigsten Satz dreimal und ergänzen die übrigen Zeilen.\nFinden eine Überschrift.\nLesen dem Partnerkind vor. Es hebt jedes Mal den Finger, wenn der Satz wiederkommt.",
     "medien": [
      {
       "typ": "blatt",
@@ -221,16 +241,26 @@
       "name": "Lautstärke-Anzeiger"
      }
     ],
-    "kommentar": "Die feste Form begrenzt die Aufgabe: Fünf verschiedene Sätze genügen, drei Zeilen sind schon bekannt. Rechtschreibung wird jetzt nicht korrigiert, damit die Idee Vorrang hat [[wag14]].",
+    "kommentar": "Die feste Form begrenzt die Aufgabe: Fünf verschiedene Sätze genügen, denn der wichtigste steht dreimal da. Rechtschreibung wird jetzt nicht korrigiert, damit die Idee Vorrang hat. Beim Partnervorlesen hört jedes Kind sein Gedicht einmal laut, auch wenn es später nicht im Kreis liest.",
     "kommentarAp": "Ruhe und Musik schaffen eine Schreibstimmung. Wer fertig ist, schmückt das Blatt mit der Form des Gegenstands.",
     "auftrag": [
      "13 Minuten",
      "Schreibe dein Rondell. Zeile 1, 4 und 7 sind gleich.",
-     "Allein",
+     "Allein, am Ende zu zweit vorlesen",
      "Blatt „Mein Ding“, Satzanfänge oben auf dem Blatt",
-     "Fertig, wenn alle acht Zeilen und die Überschrift dastehen.",
-     "Lies flüsternd: Hörst du deinen Satz dreimal?",
+     "Fertig, wenn acht Zeilen und die Überschrift dastehen.",
+     "Dein Partnerkind hebt dreimal den Finger.",
      "Blatt „Mein Rondell“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt kurze Sätze mit den Anfängen vom Blatt, etwa „Er ist braun.“ Auf Wunsch schreibt die Lehrkraft den wichtigsten Satz in Zeile 1 vor, das Kind schreibt ihn in Zeile 4 und 7 ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt fünf verschiedene Zeilen neben dem wiederkehrenden Satz und plant Zeile 8 so, dass sie überrascht."
+     }
     ]
    },
    {
@@ -248,8 +278,8 @@
      2,
      3
     ],
-    "lehrer": "Stellt einen „Dichterstuhl“ auf. Sagt: „Wer mag, liest vor. Den wiederkehrenden Satz sprechen wir beim letzten Mal alle mit.“\nFragt nach jedem Gedicht: „Welches Bild hattest du im Kopf?“\nFragt zum Schluss: „Warum hast du gerade diesen Satz dreimal genommen?“\nSammelt die Gedichte für eine Wand mit den Gegenständen.",
-    "kinder": "Lesen freiwillig vor und legen ihr Ding vor sich.\nSprechen die letzte Wiederholung mit und nennen, was sie gesehen oder gefühlt haben.\nBegründen ihre Wahl, zum Beispiel „Weil meine Feder wirklich so leicht ist“.",
+    "lehrer": "Stellt einen „Dichterstuhl“ auf. Sagt: „Wer mag, liest vor. Den wiederkehrenden Satz sprechen wir beim letzten Mal alle mit.“\nFragt nach jedem Gedicht: „Welches Bild hattest du im Kopf?“\nFragt zum Schluss: „Warum hast du gerade diesen Satz dreimal genommen? Was macht die Wiederholung mit ihm?“\nSammelt die Gedichte für eine Wand mit gemalten Dingen.",
+    "kinder": "Lesen freiwillig vor und legen ihr Ding vor sich.\nSprechen die letzte Wiederholung mit und nennen, was sie sich vorgestellt haben.\nBegründen ihre Wahl, zum Beispiel: „Weil meine Feder wirklich so leicht ist. Beim dritten Mal merkt man es sich.“",
     "medien": [
      {
       "typ": "frei",
@@ -265,9 +295,9 @@
    "Die Schülerinnen und Schüler können beim Umstellen der Satzstreifen an einem Beispiel die Wirkung der wiederkehrenden ersten Zeile beschreiben.",
    "Die Schülerinnen und Schüler können mit Hilfe ihrer gesammelten Wörter nach dem Bauplan mit drei gleichen Zeilen ein eigenes Rondell schreiben."
   ],
-  "material": "Für jedes Kind: Blatt „Mein Ding“, Blatt „Mein Rondell“, ein kleiner Gegenstand (Stein, Feder, Muschel, Kastanie, Zapfen, alter Schlüssel)\nFür die Klasse: Stoffbeutel als Wundertüte, acht Satzstreifen mit dem Stein-Rondell, zwei zusätzliche Streifen „Er ist grau.“, Magnete, ein Stuhl als Dichterstuhl, leise Instrumentalmusik\nWerkzeuge der App: Timer und Lautstärke-Anzeiger\nVorher: Satzstreifen schreiben, Gegenstände ohne scharfe Kanten auswählen",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht steht im Mittelpunkt: In einem Gedicht darf ein Satz wiederkommen, und dadurch wird er wichtig.\n– Das Rondell hat hier acht Zeilen. Die erste Zeile kehrt als vierte und siebte wieder. Reimen muss es sich nicht.\n\nDifferenzierung\n– Basis: Wortspeicher, Satzanfänge, sehr kurze Sätze. Die Lehrkraft schreibt auf Wunsch den Lieblingssatz vor, das Kind schreibt ihn zweimal ab.\n– Erweitert: eine Schlusszeile, die überrascht, und ein gemaltes Bild mit einem selbst erfundenen Wort.\n– Sprache: Gegenstand und Wort liegen zusammen. Wörter dürfen zuerst gesagt oder gezeigt werden.\n\nWenn die Zeit knapp wird\n– Beim Bauplan entfällt das Austauschen des wiederholten Satzes. Unfertige Rondelle werden in der nächsten freien Schreibzeit beendet.\n\nSicherheit\n– Nur saubere Gegenstände ohne scharfe Kanten verwenden. Kleine Teile bleiben auf dem Tisch.",
-  "sachanalyse": "Schreiben als Spiel mit Sprache\n– Beim Schreiben gehen Kinder kreativ und gestaltend mit Sprache um [[kmkdp22 13]]\n– Texte, Bilder oder Musik können zum Schreiben anregen [[kmkdp22 15]]\nRegeln und Würdigung\n– Beim kreativen Schreiben bleiben Rechtschreib- und Grammatikregeln zunächst außen vor [[wag14]]\n– Die entstandenen Texte werden nicht benotet [[wag14]]\n– Sie werden durch eine angemessene Präsentation gewürdigt [[wag14]]\n– Ob ein Kind seinen Text vorliest, entscheidet es selbst [[wag14]]",
+  "material": "24 kleine Dinge (je 4 Steine, Bastelfedern, Muscheln, Kastanien, Zapfen, alte Schlüssel)\n1 Stoffbeutel, Magnete, 1 Stuhl als Dichterstuhl",
+  "notizen": "Plan B\n– Zu wenig Dinge: Stifte, Radiergummis oder Büroklammern aus der Federtasche nehmen.\n– Zeit knapp: beim Bauplan den zweiten Tausch weglassen. Unfertige Rondelle in der nächsten freien Schreibzeit beenden.\nErwartete Ergebnisse\n– Acht kurze Zeilen, Zeile 1, 4 und 7 gleich, kein Reim nötig.\nSicherheit\n– Nur saubere Dinge ohne scharfe Kanten. Muscheln vorher abwaschen. Kleine Teile bleiben auf dem Tisch und kommen nicht in den Mund.\nOrganisation\n– Vorlesen ist freiwillig, benotet wird nicht. Die Dinge am Ende einsammeln.",
+  "sachanalyse": "Wiederholung im Gedicht\n– Wiederholung und bildhafter Vergleich sind Gestaltungsmittel von Gedichten [[lpdlsa26 30]]\n– Es gibt Gedichte mit und ohne Reim [[lhged]]\n– Ein Vers ist eine Zeile eines Gedichts [[dudlyr]]\nSchreiben als Spiel mit Sprache\n– Beim Schreiben gehen Kinder kreativ und gestaltend mit Sprache um [[kmkdp22 13]]\n– Texte, Bilder oder Musik können zum Schreiben anregen [[kmkdp22 15]]\nRegeln und Würdigung\n– Beim kreativen Schreiben bleiben Rechtschreib- und Grammatikregeln zunächst außen vor [[wag14]]\n– Die entstandenen Texte werden nicht benotet [[wag14]]\n– Sie werden durch eine angemessene Präsentation gewürdigt [[wag14]]\n– Ob ein Kind seinen Text vorliest, entscheidet es selbst [[wag14]]",
   "lernvoraussetzungen": "Die Kinder können kurze Sätze aufschreiben, auch wenn die Rechtschreibung noch unsicher ist. Sie kennen Wörter für Farben und Eigenschaften und können im Sitzkreis zuhören. Eine feste Gedichtform mit Wiederholung ist für viele neu.",
   "lv": {
    "vw": [
@@ -331,7 +361,110 @@
    ],
    "er": [],
    "erT": ""
-  }
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stein-Rondell zum Vorlesen",
+    "art": "text",
+    "text": "1  Mein Stein ist kalt.\n2  Er ist grau.\n3  Er hat einen weißen Streifen.\n4  Mein Stein ist kalt.\n5  Er liegt schwer in der Hand.\n6  Er klackt auf dem Tisch.\n7  Mein Stein ist kalt.\n8  Jetzt wärme ich ihn.\n\nUmhängen: erst Zeile 5 und 6 tauschen. Dann „Er ist grau.“ an die Stellen 1, 4 und 7, „Mein Stein ist kalt.“ an Stelle 2."
+   },
+   {
+    "id": "k2",
+    "name": "Satzstreifen Stein-Rondell",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mein Stein ist kalt.",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "Er ist grau.",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "Er hat einen weißen Streifen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Er liegt schwer in der Hand.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Er klackt auf dem Tisch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jetzt wärme ich ihn.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein anderer Satz wird wichtig",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Partnerkontrolle",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Lies dein Gedicht noch einmal. Aber sprich an Stelle 1, 4 und 7 jetzt deine Zeile 2.“\nFragt: „Welche Fassung behältst du? Sag: Ich behalte …, weil …“",
+   "kinder": "Lesen dem Partnerkind die neue Fassung leise vor und zeigen dabei mit dem Finger auf Zeile 2.\nEntscheiden, zum Beispiel: „Ich behalte die alte, weil ‚Meine Feder ist leicht‘ wichtiger ist.“",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b2"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die meisten Rondelle früh fertig sind. Die Kinder prüfen die Umstell-Probe von der Tafel am eigenen Text. Das Ziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "Das Rondell steht für Gedichte, die durch Wiederholung wirken, so wie viele Lieder durch ihren Kehrvers. An acht kurzen Zeilen über ein einziges Ding erfahren die Kinder: Was wiederkommt, wird wichtig. Diese Entscheidung können sie in jedem späteren Text treffen.",
+   "gegenwart": "Zweitklässler sammeln Steine, Federn und Kastanien in Jackentaschen und zeigen sie einander. Refrains kennen sie aus Liedern und singen sie zuerst mit. Beides wird hier genutzt, ohne dass ein Kind von zu Hause etwas erzählen muss.",
+   "zukunft": "Später beschreiben die Kinder genauer und setzen Wiederholungen und Satzanfänge mit Absicht ein. Das Sammeln vor dem Schreiben ist die erste Form des Schreibplans, den sie in Klasse 3 und 4 für längere Texte brauchen.",
+   "struktur": "Die Zeilen 1, 4 und 7 sind derselbe Satz und bilden das Gerüst. Die fünf anderen Zeilen geben ihm jedes Mal eine neue Umgebung, deshalb klingt er beim dritten Mal anders als beim ersten. Welcher Satz wiederholt wird, verändert, worum es im Gedicht vor allem geht.",
+   "zugang": "Die Wundertüte macht aus dem Schreiben zuerst ein Fühlen und Raten. Der Bauplan wird gehört, bevor er gezeigt wird: Die Kinder merken beim Vorlesen selbst, dass ein Satz wiederkommt. Die vertauschten Streifen machen die Frage nach dem richtigen Satz sichtbar.",
+   "reduktion": "Ausgewählt sind nur Wiederholung und Zeilenfolge. Reim, Versmaß und die Namen weiterer Gedichtformen bleiben weg. Das Rondell wird mit acht Zeilen und der festen Wiederholung in Zeile 4 und 7 gezeigt. Dass Dichter von solchen Formen auch abweichen, spielt für das erste eigene Gedicht keine Rolle.",
+   "methodik": "Erst sammelt jedes Kind Wörter zum eigenen Ding, dann untersucht die Klasse das fertige Stein-Rondell, dann wird geschrieben. So hat jedes Kind beim Zuhören schon Stoff im Kopf. Satzstreifen statt eines Tafelanschriebs erlauben das Umhängen, das ein fester Text nicht zulässt.",
+   "diff": "Alle untersuchen ein eigenes Ding und schreiben ein Rondell mit drei gleichen Zeilen. Basis hat Wortspeicher, Satzanfänge und auf Wunsch die vorgeschriebene erste Zeile. Erweitert plant eine überraschende Schlusszeile. Die Lehrkraft entscheidet am Blatt „Mein Ding“: Wer nach fünf Minuten weniger als zwei Zeilen hat, bekommt die Vorschreibhilfe.",
+   "schwierig": "Kinder reimen um jeden Preis und verlieren ihr Ding: auf das Stein-Rondell zeigen, das sich nicht reimt. Die Zeilen 4 und 7 bleiben leer oder bekommen neue Sätze: die drei Zeilen vor dem Schreiben mit dem Finger antippen. Manche halten das Abschreiben derselben Zeile für einen Fehler: die drei Streifen an der Tafel zeigen."
+  },
+  "vorher": [
+   {
+    "t": "Sechs Sorten kleiner Dinge je viermal besorgen: Stein, Bastelfeder, Muschel, Kastanie, Zapfen, alter Schlüssel",
+    "tage": 7
+   },
+   {
+    "t": "Satzstreifen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Blätter „Mein Ding“ und „Mein Rondell“ kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Stein-Rondell einmal laut lesen üben",
+    "tage": 1
+   }
+  ]
  },
  "blaetter": [
   {
@@ -340,7 +473,8 @@
    "s": {
     "titel": "Mein Ding",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -412,7 +546,8 @@
    "s": {
     "titel": "Mein Rondell",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -438,5 +573,8 @@
     }
    ]
   }
+ ],
+ "quellenThemen": [
+  "deutsch/gedichte"
  ]
 }

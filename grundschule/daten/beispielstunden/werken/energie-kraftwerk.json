@@ -26,7 +26,7 @@
      "mass": "mit eigenen Worten",
      "inhalt": "",
      "op": "beschreiben",
-     "nach": "dass durch Drehen Strom entsteht"
+     "nach": "dass durch Drehen Strom entstehen kann"
     },
     "th": [
      "sach",
@@ -37,7 +37,7 @@
     "diff": {
      "an": true,
      "basis": "mit den Wörtern drehen, Motor und leuchten",
-     "erw": "mit dem Vergleich zum Wasserrad im Kraftwerk"
+     "erw": "mit dem Vergleich zum Kraftwerk, in dem sich auch etwas dreht"
     }
    },
    {
@@ -79,8 +79,8 @@
     "daw": "erkundenT",
     "diff": {
      "an": true,
-     "basis": "mit den Antrieben Wasser und Wind zuerst",
-     "erw": "mit einer Erklärung, wie Wind oder Regen mit der Sonne zusammenhängen"
+     "basis": "mit den Anlagen, die Wasser und Wind nutzen, zuerst",
+     "erw": "mit einem Vergleich: Was haben drei Anlagen gemeinsam, was ist bei der Solarzelle anders?"
     },
     "quelle": {
      "id": "th26-we-14",
@@ -122,8 +122,8 @@
      "Unterrichtsgespräch"
     ],
     "tz": [],
-    "lehrer": "Legt ein Ladekabel mit Stecker in die Kreismitte, ohne es einzustecken, und wartet.\nFragt: „Woher kommt der Strom, der das Tablet lädt?“\nLässt die Kinder auf einen Zettel zeichnen, was sie hinter der Wand vermuten. Sammelt die Zettel an der Tafel.\nSchreibt die Forscherfrage an: Woher kommt der Strom?\nStellt klar: An der echten Steckdose wird nie etwas untersucht, 230 Volt können tödlich sein.",
-    "kinder": "Äußern Vermutungen, zum Beispiel „Aus der Steckdose“ oder „Aus einem Kraftwerk“.\nZeichnen ihre Vorstellung und erklären zwei Bilder.\nWiederholen die Regel für die Steckdose.",
+    "lehrer": "Legt ein Ladekabel mit Stecker in die Kreismitte, ohne es einzustecken, und wartet.\nFragt: „Woher kommt der Strom, der das Tablet lädt?“\nLässt die Kinder 2 Minuten lang auf einen Zettel zeichnen, was sie hinter der Wand vermuten. Sammelt die Zettel an der Tafel.\nSchreibt die Forscherfrage an: Woher kommt der Strom?\nStellt klar: „An der Steckdose untersuchen wir nie etwas. Schon dort kann der Strom töten.“",
+    "kinder": "Äußern Vermutungen, zum Beispiel „Aus der Steckdose“ oder „Aus einem Kraftwerk“.\nZeichnen ihre Vorstellung, zwei Kinder erklären ihr Bild.\nHängen ihren Zettel an die Tafel.\nWiederholen die Regel für die Steckdose.",
     "medien": [
      {
       "typ": "frei",
@@ -137,32 +137,47 @@
     "kommentar": "Die Zeichnungen holen die Vorstellung hervor, dass der Strom in der Wand beginnt. Sie bleiben hängen, damit die Kinder sie am Ende selbst verbessern können."
    },
    {
-    "phase": "Erkundung",
+    "phase": "Erkundung: Strom durch Drehen",
     "min": 9,
     "soz": [
-     "kl"
+     "ga"
     ],
-    "ort": "Halbkreis",
+    "ort": "Tischgruppen",
     "methoden": [
-     "Vormachen",
+     "Erkunden",
      "Beobachten"
     ],
     "tz": [
      1
     ],
-    "lehrer": "Zeigt einen kleinen Motor mit Lämpchen (LED) an den beiden Anschlüssen. Keine Batterie.\nFragt: „Kann die Lampe ohne Batterie leuchten? Was müsste passieren?“\nDreht die Welle schnell an und lässt einige Kinder selbst drehen.\nFragt: „Was macht den Strom?“ Führt das Wort Generator ein.\nSchlägt die Brücke: Im Kraftwerk dreht sich auch etwas, nur viel größer.",
-    "kinder": "Vermuten und beobachten: Die LED leuchtet beim Drehen.\nDrehen reihum die Welle.\nErklären: „Wenn man dreht, entsteht Strom.“",
+    "lehrer": "Zeigt einen kleinen Motor mit Lämpchen (LED) an den Anschlüssen: „Hier ist keine Batterie. Kann das Lämpchen trotzdem leuchten?“\nGibt jeder Vierergruppe ein Set: „Jedes Kind dreht einmal, die anderen schauen auf das Lämpchen.“\nFragt an den Tischen: „Wann leuchtet es? Wann bleibt es dunkel?“\nNennt danach das Wort Generator: „Ein Motor, den man von außen dreht, wird zum Generator.“\nSchlägt die Brücke: „Im Kraftwerk dreht sich auch etwas, nur viel größer.“",
+    "kinder": "Vermuten: „Nein, ohne Batterie geht nichts.“\nDrehen reihum an Rad oder Achse und beobachten die LED.\nBerichten: „Wenn ich schnell drehe, leuchtet sie.“ „Wenn keiner dreht, ist sie aus.“\nSprechen das Wort Generator nach.\nErklären: „Beim Drehen entsteht Strom.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "kleiner Gleichstrommotor mit Low-Current-LED (vorher ausprobieren)"
-     },
-     {
-      "typ": "frei",
-      "name": "Ersatz: Kurbeltaschenlampe"
+      "name": "6 kleine Motoren mit Low-Current-LED (vorher ausprobiert)"
      }
     ],
-    "kommentar": "Die Kinder erleben, dass eine Bewegung Strom erzeugen kann. Ohne diese Erfahrung bleibt das Kraftwerk ein leeres Wort auf einer Karte."
+    "kommentar": "Jedes Kind erzeugt den Strom mit der eigenen Hand. So wird das Kraftwerk später mehr als ein Wort auf einer Karte: Dort muss etwas drehen.",
+    "auftrag": [
+     "7 Minuten",
+     "Dreht und beobachtet das Lämpchen.",
+     "Zu viert, reihum",
+     "Klebepfeil für die Drehrichtung",
+     "Fertig, wenn jedes Kind einmal gedreht hat.",
+     "Sagt in der Gruppe: Wann leuchtet es?",
+     "Motor mit Lämpchen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Am Pfeil entlang drehen und sagen, wann das Lämpchen leuchtet."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich langsam, schnell und gegen den Pfeil drehen und den Unterschied beschreiben."
+     }
+    ]
    },
    {
     "phase": "Erarbeitung",
@@ -178,16 +193,17 @@
     "tz": [
      2
     ],
-    "lehrer": "Verteilt je Paar das Wegkartenblatt und zwei Scheren.\nLiest die fünf Karten einmal laut vor und klärt Höchstspannung als „sehr hohe Spannung für weite Wege“.\nGeht herum und fragt: „Wo war der Strom vorher? Warum liegt diese Karte dort?“\nZeigt danach den Weg auf dem Bild „Der Weg des Stroms“ zum Vergleich.",
-    "kinder": "Schneiden die Karten aus und legen den Weg vom Kraftwerk bis zum Haus.\nErklären einander jede Station mit einem Satz.\nVergleichen ihre Reihe mit dem Bild und tauschen bei Bedarf Karten.",
+    "lehrer": "Verteilt je Paar das Wegkartenblatt und zwei Scheren.\nLiest die fünf Karten einmal laut vor und klärt Höchstspannung als „sehr hohe Spannung für weite Wege“.\nGeht herum und fragt: „Wo war der Strom vorher? Warum liegt diese Karte dort?“\nZeigt am Ende das Bild „Der Weg des Stroms“ zum Vergleich.",
+    "kinder": "Schneiden die Karten aus und legen den Weg vom Kraftwerk bis zum Haus.\nErklären einander jede Station mit einem Satz.\nVergleichen ihre Reihe mit dem Bild und tauschen bei Bedarf Karten.\nStecken die Karten danach in einen Umschlag.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Bild „Der Weg des Stroms“ von der Themenseite der App"
+      "typ": "thema",
+      "ref": "werken/energie-kraftwerk?abschnitt=bilder",
+      "name": "Bild „Der Weg des Stroms“"
      },
      {
       "typ": "werkz",
@@ -195,9 +211,9 @@
       "name": "Timer"
      },
      {
-      "typ": "thema",
-      "ref": "werken/energie-kraftwerk?abschnitt=spiele",
-      "name": "Weg-des-Stroms-Kette"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Karten lassen sich verschieben. So können die Kinder ihre Reihenfolge ändern, ohne einen Fehler zu radieren, und müssen jede Entscheidung dem Partner erklären.",
@@ -205,10 +221,20 @@
      "10 Minuten",
      "Schneidet aus, legt den Weg und erklärt jede Karte.",
      "Zu zweit",
-     "Tippkarte auf dem Blatt, Bild an der Tafel zum Schluss",
+     "Tippkarte auf dem Blatt, Bild zum Schluss",
      "Fertig, wenn alle fünf Karten liegen und jede erklärt ist.",
-     "Vergleicht mit dem Bild „Der Weg des Stroms“.",
+     "Vergleich mit dem Bild „Der Weg des Stroms“",
      "Wegkarten: Vom Kraftwerk ins Haus"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Karte „das Kraftwerk“ als ersten Schritt hinlegen lassen und die Tippkarte unten auf dem Blatt nutzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ohne Tippkarte legen (Blattende nach hinten falten) und danach unten zu einer Station einen eigenen Satz schreiben."
+     }
     ]
    },
    {
@@ -226,15 +252,15 @@
     "tz": [
      3
     ],
-    "lehrer": "Fragt: „Im Kraftwerk dreht sich etwas. Was kann es antreiben?“\nZeigt an der Tafel das Wort Turbine mit einem einfachen Rad.\nLässt das Arbeitsblatt bearbeiten: Lückentext und Verbinden.",
-    "kinder": "Nennen Wind, Wasser und Dampf.\nFüllen den Lückentext aus und verbinden die Anlagen mit ihrem Antrieb.\nSchnelle Kinder bearbeiten die Sternaufgaben.",
+    "lehrer": "Fragt: „Im Kraftwerk dreht sich etwas. Was kann es antreiben?“\nZeichnet an die Tafel ein einfaches Rad mit Schaufeln und schreibt Turbine daneben.\nLässt das Blatt bearbeiten und liest die vier rechten Sätze beim Verbinden auf Wunsch vor.\nBespricht zwei Minuten lang: „Bei welcher Anlage dreht sich nichts?“",
+    "kinder": "Nennen Wind, Wasser und Dampf.\nFüllen den Lückentext aus und verbinden die Anlagen mit ihrem Antrieb.\nBearbeiten die Sternaufgaben, wenn sie fertig sind.\nAntworten: „Bei der Solarzelle. Sie nimmt das Sonnenlicht.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      }
     ],
-    "kommentar": "Der Lückentext sichert die Reihenfolge, das Verbinden ergänzt die Energiequellen. Die Solarzelle ist bewusst dabei, weil bei ihr nichts gedreht wird und die Kinder genau hinschauen müssen.",
+    "kommentar": "Der Lückentext sichert die Reihenfolge, das Verbinden ordnet jeder Anlage ihren Antrieb zu. Die Solarzelle ist bewusst dabei, weil bei ihr nichts gedreht wird und die Regel aus dem Motorversuch dort nicht gilt.",
     "auftrag": [
      "7 Minuten",
      "Setze die Wörter ein und verbinde die Anlagen mit ihrem Antrieb.",
@@ -259,19 +285,24 @@
     "tz": [
      4
     ],
-    "lehrer": "Hängt eine Zeichnung vom Anfang an die Tafel und fragt: „Was würdest du jetzt dazuzeichnen?“\nLässt den Satz „Der Strom kommt aus der Steckdose, aber vorher …“ beenden.\nDaumenprobe: „Ich kann den Weg des Stroms erklären.“\nGibt den Ausblick: „Nächstes Mal schauen wir, welche Energiequellen nie ausgehen.“",
-    "kinder": "Ergänzen Kraftwerk, Leitungen und Umspannwerk an der Zeichnung.\nBeenden den Satz, zum Beispiel „… war er im Kraftwerk und in den Leitungen“.\nSchätzen sich mit dem Daumen ein.",
+    "lehrer": "Hängt eine Zeichnung vom Anfang an die Tafel und fragt: „Was würdest du jetzt dazuzeichnen?“\nLegt den Satzstreifen aus: „Der Strom kommt aus der Steckdose, aber vorher …“\nDaumenprobe: „Ich kann den Weg des Stroms erklären.“\nGibt den Ausblick: „Ohne Strom gehen viele Geräte nicht. Darum lohnt es sich, sparsam zu sein.“",
+    "kinder": "Ergänzen an der Zeichnung Kraftwerk, Leitungen und Umspannwerk.\nBeenden den Satz, zum Beispiel „… war er im Kraftwerk und in den Leitungen“.\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
       "typ": "frei",
       "name": "Zeichnungen vom Einstieg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen"
      }
     ],
     "kommentar": "Die eigene erste Zeichnung zu verbessern zeigt den Lernzuwachs ohne Test. Die Daumenprobe zeigt, wer den Weg noch einmal mit den Karten legen sollte."
    }
   ],
-  "material": "Für die Lehrkraft: Ladekabel mit Stecker (nicht eingesteckt), kleiner Gleichstrommotor mit Low-Current-LED oder Kurbeltaschenlampe, großes Bild „Der Weg des Stroms“ von der Themenseite der App, Zettel für die Vermutungen\nFür jedes Paar: Wegkartenblatt, zwei Scheren, Umschlag für die Karten\nFür jedes Kind: Blatt „Woher kommt der Strom?“, Stifte\nVorher ausprobieren: Leuchtet die LED beim Drehen der Motorwelle? Polung prüfen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Gedanke zählt: Der Strom wird erzeugt und dann durch Leitungen gebracht. Die Steckdose ist nur das Ende des Weges.\n– Stromsparen und die Vor- und Nachteile der Energiequellen folgen in eigenen Stunden.\n\nDifferenzierung\n– Basis: erste Karte vorgeben, Tippkarte, Satzanfang in der Reflexion, nur die ersten zwei Antriebe verbinden.\n– Erweitert: jede Station mit eigenen Worten erklären, Sternaufgaben zum Zusammenhang von Sonne, Wind und Regen.\n– Sprache: Kraftwerk, Umspannwerk, Leitung und Turbine mit Bild an die Tafel hängen.\n\nSicherheit\n– Nie an Steckdosen, Kabeln aus der Wand oder Geräten mit Netzstecker experimentieren. In der Stunde bleibt alles ohne Netzstrom.\n– Die Erzeugung mit dem Motor ist ungefährlich, die Finger bleiben von der drehenden Welle weg.\n\nWenn die Zeit knapp wird\n– Die Lehrkraft zeigt den Motor selbst ohne Mitdrehen der Kinder, die Sternaufgaben werden zur Zusatzaufgabe der nächsten Stunde.",
+  "material": "Je Vierergruppe: 1 kleiner Motor mit Low-Current-LED an 2 Krokodilklemmen (6 Sets und 1 Ersatz)\nJe Paar: 2 Scheren, 1 Briefumschlag\nJe Kind: 1 kleiner Zettel, Stifte\nLehrkraft: 1 Ladekabel mit Stecker (nicht eingesteckt), Klebeband oder Magnete",
+  "notizen": "Plan B\n– Zu wenige Motoren: ein Motor wandert durch den Halbkreis, die anderen sagen voraus, ob die LED leuchtet.\n– Keine LED leuchtet: Handkurbelgenerator oder Fahrraddynamo mit Lampe vorführen.\n\nErwartete Ergebnisse\n– Kette: Kraftwerk, Höchstspannungsleitung, Umspannwerk, Leitungen im Ort, Haus.\n\nSicherheit\n– Nie an Steckdosen, Wandkabeln oder Geräten mit Netzstecker arbeiten.\n– Finger nicht in drehende Räder halten. Keine Batterie an die Sets anschließen.\n\nOrganisation\n– Die Motorsets vor der Erarbeitung einsammeln, damit die Scheren Platz haben.",
   "sachanalyse": "Der Weg des Stroms\n– Höchstspannung (220 oder 380 Kilovolt) bringt den Strom im Übertragungsnetz weit, über Umspannwerke kommt er in die Verteilnetze [[bmwenetz]]\n– Private Haushalte hängen am Niederspannungsnetz mit 230 oder 400 Volt [[bmwenetz]]\nWie im Kraftwerk Strom entsteht\n– Im Kohle- oder Gaskraftwerk wird mit der Verbrennungswärme Dampf erzeugt [[spenerg]]\n– Der Dampf treibt eine Turbine an [[uiuerz]]\n– Wasserkraftwerke werden vom Wasser aus Flüssen oder Stauseen angetrieben, Windanlagen vom Wind [[uiuerz]]\n– Eine Solarzelle wandelt Sonnenstrahlung direkt in elektrische Energie um [[leiee]]\n– Wind und Wasserkraft gehen auf die Sonne zurück, die ungleich erwärmt und Wasser verdunsten lässt [[uiuerz]]\nVom Motor zum Generator\n– In der Wasserkraftanlage der Handreichung dient ein Motor als Generator, angeschlossen ist eine Low-Current-LED [[swk 26]]\nSicherheit\n– Schon 230 Volt Netzspannung können tödlich sein [[suvast]]",
   "lernvoraussetzungen": "Die Kinder kennen Stecker, Steckdose und Batterie aus dem Alltag. Dass Strom erzeugt wird und durch ein Leitungsnetz kommt, ist vielen neu. Schneiden und Zuordnen nach Anleitung sind bekannt.",
   "lv": {
@@ -336,11 +367,88 @@
    "erT": ""
   },
   "ziele": [
-   "Die Schülerinnen und Schüler können am Modell mit Motor und Lämpchen mit eigenen Worten beschreiben, dass durch Drehen Strom entsteht.",
+   "Die Schülerinnen und Schüler können am Modell mit Motor und Lämpchen mit eigenen Worten beschreiben, dass durch Drehen Strom entstehen kann.",
    "Die Schülerinnen und Schüler können mit den fünf Wegkarten in der richtigen Reihenfolge den Weg des Stroms vom Kraftwerk bis zum Haus legen.",
    "Die Schülerinnen und Schüler können anhand der Beschreibungen auf dem Arbeitsblatt richtig vier Stromanlagen ihrem Antrieb zuordnen.",
    "Die Schülerinnen und Schüler können am Beispiel der gelegten Wegkarten nachvollziehbar begründen, warum der Satz „Der Strom kommt aus der Steckdose“ noch nicht alles erklärt."
-  ]
+  ],
+  "vorher": [
+   {
+    "t": "6 kleine Motoren mit Rad oder Getriebe und 6 Low-Current-LEDs mit 2 Krokodilklemmen verbinden",
+    "tage": 2
+   },
+   {
+    "t": "Jeden Motor ausprobieren: Leuchtet die LED, wenn ein Kind die Achse kräftig dreht? Drehrichtung mit einem Klebepfeil markieren. Sonst eine Handkurbel mit Generator aus der Sammlung nehmen.",
+    "tage": 2
+   },
+   {
+    "t": "Wegkartenblatt je Paar und Blatt „Woher kommt der Strom?“ je Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Bild „Der Weg des Stroms“ von der Themenseite zum Zeigen bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Woher kommt der Strom?\n\nKraftwerk → Höchstspannungsleitung → Umspannwerk → Leitungen im Ort → Haus\n\nWas dreht sich? Dampf, Wasser oder Wind drehen.\nBei der Solarzelle dreht sich nichts."
+   },
+   {
+    "id": "k2",
+    "name": "Satzstreifen für die Reflexion",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Der Strom kommt aus der Steckdose, aber vorher …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Sturm an der Leitung",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Ein Sturm hat eine Station beschädigt. Nehmt die Karte ‚die Leitungen im Ort‘ heraus.“\nFragt: „Arbeitet das Kraftwerk noch? Kommt im Haus Strom an? Begründet mit eurer Kette.“\nLässt ein Paar eine andere Karte entfernen und die anderen die Folge nennen.",
+   "kinder": "Ziehen die Karte aus der Kette und zeigen die Lücke.\nSagen: „Das Kraftwerk macht noch Strom, aber er kommt nicht bis zum Haus.“\nEntfernen eine andere Karte und erklären, was dann fehlt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Wegkarten aus dem Umschlag"
+    }
+   ],
+   "kommentar": "Die Lücke zeigt, dass jede Station für den Weg gebraucht wird. Das lohnt sich, wenn die Paare mit dem Verbinden früh fertig sind. Ohne die Reserve ist das Stundenziel trotzdem erreicht."
+  },
+  "dida": {
+   "exemplar": "Am Weg des Stroms lässt sich zeigen, dass etwas Alltägliches eine lange Vorgeschichte hat: Was aus der Wand kommt, wurde erzeugt und hergebracht. Dieselbe Frage nach Herkunft und Weg stellt sich beim Leitungswasser oder bei der Heizung. Der Motorversuch steht beispielhaft für die Erzeugung durch Bewegung.",
+   "gegenwart": "Die Kinder laden Tablets, schalten Licht an und kennen den Stecker. Was hinter der Wand geschieht, sehen sie nie. Freileitungen, Umspannwerke oder Windräder haben viele schon vom Auto aus gesehen, ohne sie mit der Steckdose zu verbinden.",
+   "zukunft": "In Klasse 4 folgen Stromkreis, Energieträger und Stromsparen. Dafür brauchen die Kinder das Bild, dass Strom erzeugt werden muss und Leitungen bis zum Gerät führen. Wer das hat, versteht später, warum Sparen und die Wahl der Energiequelle überhaupt Folgen haben.",
+   "struktur": "Zwei Beziehungen tragen die Sache. Erstens die Reihe der Stationen: Kraftwerk, weite Leitung, Umspannwerk, Leitungen im Ort, Haus, jede hängt von der davor ab. Zweitens der Antrieb: Dampf, Wasser oder Wind drehen etwas, und aus der Drehung wird Strom. Die Solarzelle kommt ohne Drehung aus.",
+   "zugang": "Das nicht eingesteckte Kabel macht die Frage fragwürdig: Es liegt da, aber woher käme der Strom? Die eigene Zeichnung legt die Vermutung offen. Anschaulich wird die Erzeugung am Motor in der Hand, der Weg an Karten, die man verschieben kann.",
+   "reduktion": "Ausgewählt sind fünf Stationen. Das erste Umspannwerk direkt am Kraftwerk, die Verteilnetze mit ihren Stufen und die Kilovolt bleiben weg, weil die Kinder dafür noch keine Vorstellung von Spannung haben. „Im Umspannwerk wird die Spannung geändert“ bleibt richtig, auch wenn es mehrere davon gibt. Vor- und Nachteile der Energieträger sind nicht Thema.",
+   "methodik": "Der Motorversuch kommt vor den Karten, damit „Kraftwerk“ schon mit Drehen verbunden ist, wenn das Wort gelegt wird. Ein Film über ein Kraftwerk wäre das Naheliegende, ließe die Kinder aber nur zuschauen. Gelegte Karten lassen sich ohne Radieren umstellen und zwingen das Paar, sich auf eine Reihenfolge zu einigen.",
+   "diff": "Alle drehen am Motor, legen den Weg und verbessern ihr Bild. Basis legt mit vorgegebener erster Karte und Tippkarte und spricht den Satz am Streifen weiter. Erweitert dreht auch rückwärts, legt ohne Tippkarte und schreibt eigene Stationssätze. Wer nach zwei Minuten noch keine zweite Karte angelegt hat, bekommt die Frage „Wo war der Strom vorher?“ und die Tippkarte.",
+   "schwierig": "Die LED bleibt dunkel: schneller drehen, Drehrichtung am Klebepfeil prüfen, sonst das Ersatzset zeigen. Kinder legen das Umspannwerk an den Anfang, weil dort „Spannung“ steht: nach der Erzeugung fragen. Aus dem Versuch wird „Strom entsteht immer durch Drehen“: an der Solarzelle auf dem Blatt das Gegenbeispiel zeigen."
+  }
  },
  "blaetter": [
   {
@@ -348,7 +456,9 @@
    "name": "Wegkarten: Vom Kraftwerk ins Haus",
    "s": {
     "titel": "Der Weg des Stroms",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -374,6 +484,14 @@
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe zu einer Station einen eigenen Satz.",
+     "loesung": "Kraftwerk: Hier entsteht Strom.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -383,7 +501,8 @@
    "s": {
     "titel": "Woher kommt der Strom?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -407,7 +526,7 @@
     },
     {
      "anw": "Wie arbeitet die Anlage? Verbinde.",
-     "text": "das Kohlekraftwerk = Dampf treibt eine Turbine an.\ndas Wasserkraftwerk = Wasser aus Flüssen oder Stauseen treibt sie an.\ndie Windenergieanlage = Der Wind treibt sie an.\ndie Solarzelle = Sie wandelt Sonnenstrahlen direkt um.",
+     "text": "das Kohlekraftwerk = Heißer Dampf dreht eine Turbine.\ndas Wasserkraftwerk = Wasser aus einem Fluss oder Stausee treibt es an.\ndie Windenergieanlage = Der Wind dreht ihre Flügel.\ndie Solarzelle = Sie wandelt Sonnenlicht direkt um.",
      "reihe": [
       2,
       0,
@@ -425,8 +544,8 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Wind und Regen gehen auf die Sonne zurück. Erkläre eines von beiden.",
-     "loesung": "Die Sonne erwärmt die Erde ungleich, so entsteht Wind. Oder: Die Sonne lässt Wasser verdunsten, das als Regen wieder fällt.",
+     "anw": "Was haben die ersten drei Anlagen gemeinsam? Was ist bei der Solarzelle anders?",
+     "loesung": "Bei den ersten drei dreht sich etwas. Bei der Solarzelle dreht sich nichts, sie braucht Licht.",
      "niveau": 3,
      "z": 2,
      "lin": "",

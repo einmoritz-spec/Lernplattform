@@ -1,0 +1,522 @@
+{
+ "thema": "schulgarten/gartenarten",
+ "titel": "Unser Wunschgarten passt in eine Obstkiste",
+ "kurz": "Eine Spielfigur zieht in eine Kiste Erde. Die Kinder bauen ihr Plätze zum Ausruhen, Spielen, Ernten und für Tiere und lösen einen Streit.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Gestaltungsideen nach eigenen Wünschen entwickeln und in einem Modellgarten darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-sg-2",
+    "t": "Gestaltungsideen nach ihren Wünschen und Bedürfnissen entwickeln"
+   }
+  },
+  "kinderziel": "Heute wünsche ich mir etwas für einen Garten und sage, wofür es da ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der Wunschkarte",
+     "mass": "mit einem Satz oder durch Zeigen",
+     "inhalt": "einen eigenen Wunsch für den Garten",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Karte und ein Wort",
+     "erw": "mit „Ich möchte …, weil …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Obstkiste",
+     "mass": "für andere erkennbar",
+     "inhalt": "einen Platz zum eigenen Wunsch",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit wenigen großen Teilen aus dem Korb",
+     "erw": "mit Wegen, auf denen die Figur jeden Platz erreicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Störfall mit Ball und Bank",
+     "mass": "gemeinsam in der Gruppe",
+     "inhalt": "eine Lösung für die beiden Plätze",
+     "op": "finden"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Verschieben eines Platzes",
+     "erw": "mit einer Hecke oder Mauer und einer Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Gartenführung",
+     "mass": "in einem Satz",
+     "inhalt": "den Zweck des eigenen Platzes",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit „Hier kann man …“",
+     "erw": "mit „Hier kann man …, dafür ist … da.“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Figur zieht ein",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt eine Obstkiste mit nichts als Erde in die Kreismitte und setzt eine kleine Spielfigur hinein. Wartet.\nErzählt: „Das ist Pim. Pim ist in seinen neuen Garten gezogen. Aber schaut mal, was er findet.“\nFragt: „Was fehlt Pim?“\nLässt Antworten sammeln und zeigt dann nacheinander die vier Wunschkarten: ausruhen, spielen, ernten, Tiere besuchen.",
+    "kinder": "Schauen und rufen leise: „Da ist nur Erde!“\nNennen: „Ein Baum“, „Eine Schaukel“, „Tomaten“, „Ein Käfer.“\nZeigen mit den Armen zu jeder Karte eine Bewegung: schlafen, Ball werfen, pflücken, Lupe halten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Obstkiste mit Erde, 1 Spielfigur"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wunschkarten groß"
+     }
+    ],
+    "kommentar": "Die leere Kiste zeigt, was fehlt, ohne dass jemand es erklärt. Die Bewegungen verbinden jedes der vier Wörter mit etwas, das Kinder ohne Lesen wiederholen können."
+   },
+   {
+    "phase": "Mein Wunsch",
+    "min": 6,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe Wunschkarten, jede Sorte zweimal: „Nimm die Karte, die du am liebsten hast. Zwei Kinder dürfen dieselbe nehmen.“\nMacht vor: „Ich möchte ausruhen, weil ich gern liege.“\nGeht herum und fragt: „Was wünschst du dir? Warum?“\nMerkt sich, welcher Wunsch in einer Gruppe fehlt.",
+    "kinder": "Wählen ihre Karte und legen sie vor sich.\nSagen der Gruppe ihren Satz oder zeigen auf die Karte: „Ich möchte Tiere besuchen.“\nÜberlegen, was sie dafür brauchen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wunschkarten je Gruppe"
+     }
+    ],
+    "kommentar": "Jedes Kind entscheidet selbst, bevor Material auf dem Tisch liegt, sonst bestimmt das schönste Stück den Wunsch. Die Karte bleibt als Merkzeichen beim Bauen liegen.",
+    "auftrag": [
+     "6 Minuten",
+     "Nimm deine Wunschkarte und sag deinen Wunsch.",
+     "In der Vierergruppe",
+     "Bilder, Vormachen der Lehrkraft",
+     "Fertig, wenn jedes Kind eine Karte hat.",
+     "Jedes sagt seinen Wunsch der Gruppe",
+     "Wunschkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Auf die Karte zeigen und ein Wort sagen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Mit „weil“ begründen."
+     }
+    ]
+   },
+   {
+    "phase": "Wir bauen unsere Wunschgärten",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Jedes Kind baut den Platz zu seiner Karte. Wer dieselbe Karte hat, baut zusammen.“\nZeigt eine Ecke: aus zwei Steinen und einem Stöckchen wird eine Bank.\nStellt die Körbe auf die Tische.\nGeht herum und fragt: „Wofür ist das da? Kommt Pim dorthin?“\nSagt nach 9 Minuten: „Habt ihr eine Bank und einen Platz zum Spielen? Wenn nicht, legt sie jetzt schnell dazu.“",
+    "kinder": "Teilen sich die Fläche, legen und stecken.\nBauen zum Beispiel: Liegewiese aus Moos, Ballplatz mit Stöckchen als Tor, Beet aus Blüten und Stöckchen, Vogeltränke aus einem Deckel.\nErklären einander, was sie bauen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Obstkiste mit Erde und 1 Korb mit Naturmaterial"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wunschkarten je Gruppe"
+     }
+    ],
+    "kommentar": "Ein eigenes Teilstück in der gemeinsamen Kiste gibt jedem Kind Verantwortung und macht Nachbarschaft unvermeidlich. Genau daraus entsteht gleich der Störfall.",
+    "auftrag": [
+     "12 Minuten",
+     "Baue den Platz zu deinem Wunsch.",
+     "Jedes Kind sein Teil in der gemeinsamen Kiste",
+     "Beispiel der Lehrkraft, Wunschkarte",
+     "Fertig, wenn Pim deinen Platz erkennt.",
+     "Zeig ihn deiner Gruppe",
+     "Wunschgarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Einen Platz aus wenigen großen Teilen legen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Danach mit Kieseln Wege legen, auf denen Pim jeden Platz erreicht, ohne durch ein Beet zu laufen."
+     }
+    ]
+   },
+   {
+    "phase": "Störfall: Der Ball fliegt zur Bank",
+    "min": 7,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Liest an der Zeige-Kiste vor: Pim legt sich auf die Bank und schläft. Daneben spielt jemand Ball. Wirft ein Papierkügelchen auf die Bank.\nFragt: „Was ist jetzt los? Was könnt ihr in eurem Garten tun, damit Pim ruhen und trotzdem jemand spielen kann?“\nWartet, bis jede Gruppe etwas ausprobiert hat, und lässt zwei Lösungen zeigen.",
+    "kinder": "Sagen: „Pim kann nicht schlafen.“\nProbieren aus: den Spielplatz weiter weg legen oder eine Hecke aus Zweigen dazwischen stecken.\nZeigen ihre Lösung und erklären: „Die Hecke hält den Ball auf.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Papierkügelchen, Zweige für Hecken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Text und Fragen zum Störfall"
+     }
+    ],
+    "kommentar": "Der Ball trifft wirklich die Bank, darum ist das Problem ohne Erklärung klar. Weil Spielen nicht verboten werden soll, müssen die Kinder räumlich denken: weiter weg oder etwas dazwischen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Bank oder den Ballplatz an eine andere Stelle legen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine Hecke oder Mauer bauen und sagen, was sie aufhält."
+     }
+    ]
+   },
+   {
+    "phase": "Gartenführung mit Pim",
+    "min": 5,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schickt je zwei Gruppen zueinander. Jede Gruppe hat ihre eigene Figur.\nSagt den Satz vor: „Hier kann man …, dafür ist … da.“\nRuft nach zweieinhalb Minuten: „Wechsel!“\nFotografiert jede Kiste.\nLässt am Ende die Körbe wegstellen und die Hände abwischen.",
+    "kinder": "Stellen Pim an ihren Platz und sagen nacheinander ihren Satz.\nDie Gäste hören zu und schauen. Dann wird getauscht.\nStellen die Körbe weg und wischen die Hände ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Figur, Kamera oder Tablet"
+     }
+    ],
+    "kommentar": "Jedes Kind spricht vor höchstens vier Zuhörern und kann dabei auf etwas Selbstgebautes zeigen. Die Figur zeigt ohne Ansage, wer gerade dran ist.",
+    "auftrag": [
+     "5 Minuten",
+     "Führe Pim zu deinem Platz und sag, wofür er da ist.",
+     "Zwei Gruppen zusammen, erst die eine, dann die andere",
+     "Satzanfang „Hier kann man …“",
+     "Fertig, wenn jedes Kind einen Platz erklärt hat.",
+     "Die Gäste zeigen mit dem Daumen, ob sie es verstanden haben",
+     "Gartenführung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagen: „Hier kann man ausruhen.“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen: „Hier kann man ausruhen, dafür ist die Bank da.“"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was wünschen wir für unseren Garten?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Holt alle Kinder in den Kreis um die Kisten und legt die vier großen Karten dazu.\nFragt: „Welchen Wunsch gibt es auf unserem Schulgelände schon? Welcher fehlt?“\nLässt jedes Kind gleichzeitig auf eine Karte zeigen: „Das wünsche ich mir für unsere Schule.“\nSpricht den Schluss vor: „Ein Garten kann zum Ausruhen, Spielen, Ernten und für Tiere da sein.“",
+    "kinder": "Nennen Orte: „Zum Ausruhen ist die Bank unter dem Baum“, „Tiere besuchen kann man an der wilden Ecke.“\nZeigen auf ihre Wunschkarte.\nSprechen den Schlusssatz mit den Bewegungen nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wunschkarten groß"
+     }
+    ],
+    "kommentar": "Der Schritt vom Modell zum eigenen Gelände zeigt, dass die Wünsche ernst gemeint sind. Der gemeinsame Satz mit Bewegungen ist das, was auch ohne Heft bleibt."
+   }
+  ],
+  "material": "7 Obstkisten, mit Papier oder Folie ausgelegt, mit 3 cm Erde (1 zum Zeigen)\n6 Körbe: Stöckchen, Zweige, Kiesel, Blätter, Blüten, Moos, Schraubdeckel\n7 Figuren, 6 Lu-Figuren aus Karton (Reserve), Papierkügelchen\nKamera oder Tablet, feuchte Tücher, Handfeger",
+  "notizen": "Plan B\n– Keine Kisten: Tabletts oder Pappdeckel mit Tonpapier statt Erde.\n– Zeit knapp: Die Gartenführung entfällt, in der Reflexion erklärt je Gruppe ein Kind einen Platz.\nSchnelle Gruppen\n– Legen Wege oder ein Schild aus Steinen vor den Lieblingsplatz.\nErwartete Ergebnisse\n– Bank oder Wiese zum Ausruhen, freie Fläche zum Spielen, Beet zum Ernten, Versteck oder Tränke für Tiere.\n– Störfall: Plätze auseinanderlegen oder Hecke, Mauer dazwischen.\nSicherheit\n– Keine Zahnstocher und spitzen Zweige, keine Beeren, keine giftigen Pflanzen.\n– Kiesel und Deckel nicht in den Mund. Offene Wunden abkleben, nach der Stunde Hände waschen.\nOrganisation\n– Nicht alle Kinder haben einen Garten. Balkon, Fensterbank und Park zählen auch. Niemand muss von zu Hause erzählen.",
+  "sachanalyse": "Wozu ein Garten da sein kann\n– Ein Garten zum Erholen bietet lauschige Winkel, Sitzplätze und Spielmöglichkeiten [[lkb 14]]\n– Kinder an Schulen mit naturnahem Gelände berichten, dass sie in ihrer „grünen Oase“ sehr zufrieden sind [[lkb 14]]\n– Teich, Insektenhotel, Hecke und Totholzstapel sind Beispiele für Lebensräume im Schulgarten [[lkb 17]]\nWünsche planen\n– Wünsche für das Gelände kann man sammeln und nach Räumen ordnen [[lkb 19]]\n– Spiel- und Ruheräume liegen besser getrennt, zum Beispiel durch Hecke oder Mauer [[lkb 19]]\n– Auf einem Geländeplan lässt sich einfärben, wo gespielt, geredet, etwas getan, Natur erlebt und mit den Sinnen entdeckt wird [[lkb 18–19]]\n– Grundschulkinder hängen an ihren Pflanzen und grenzen ihr Beet gern mit Stöcken oder Steinen ab [[lkb 16]]\n– Wer keinen Garten hat, kann Fensterbank, Balkon oder öffentlichen Raum nutzen [[lkb 163]]",
+  "lernvoraussetzungen": "Die Kinder kennen Garten, Park oder Spielplatz als Orte zum Draußensein. Lesen ist nicht nötig. In Gruppen zu bauen und abzuwechseln wird angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Wunsch in Worten oder durch Zeigen äußern",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "mit Naturmaterial legen und stecken",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich in der Gruppe einigen und Platz teilen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Garten ist nur zum Pflanzen da."
+    },
+    {
+     "t": "Alles passt nebeneinander, egal ob laut oder leise."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ein Wort oder Zeigen statt Satz für Kinder mit Sprachbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Wege und Begründungen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die vier Wörter mit Bewegungen üben",
+     "art": "sprache"
+    },
+    {
+     "t": "Kisten und Körbe vorher bestücken",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "7 Obstkisten beim Obsthändler oder von Eltern erbitten",
+    "tage": 14
+   },
+   {
+    "t": "Naturmaterial sammeln, Blüten und Blätter nur von ungiftigen Pflanzen, Moos nur aus Pflasterfugen oder dem eigenen Garten",
+    "tage": 2
+   },
+   {
+    "t": "7 Figuren für Pim und 6 kleine Lu-Figuren aus Karton bereitlegen",
+    "tage": 2
+   },
+   {
+    "t": "Wunschkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Kisten auslegen, 3 cm Erde einfüllen, Körbe bestücken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wunschkarten groß",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "ausruhen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 18h52M6 28h52M4 40h56M12 18v40M52 18v40'/></svg>"
+     },
+     {
+      "v": "spielen",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/ball.webp"
+     },
+     {
+      "v": "ernten",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/tomate.webp"
+     },
+     {
+      "v": "Tiere",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/igel.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wunschkarten je Gruppe",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "ausruhen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 18h52M6 28h52M4 40h56M12 18v40M52 18v40'/></svg>"
+     },
+     {
+      "v": "spielen",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/ball.webp"
+     },
+     {
+      "v": "ernten",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/tomate.webp"
+     },
+     {
+      "v": "Tiere",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/igel.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Text und Fragen zum Störfall",
+    "art": "text",
+    "text": "Vorlesen:\nPim ist müde. Er legt sich auf seine Bank und macht die Augen zu.\nPlopp! Da landet ein Ball neben ihm.\n\nFragen:\nWas ist jetzt los?\nWas könnt ihr in eurem Garten tun, damit Pim ruhen kann und trotzdem jemand spielen darf?"
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können anhand der Wunschkarte mit einem Satz oder durch Zeigen einen eigenen Wunsch für den Garten nennen.",
+   "Die Schülerinnen und Schüler können in der Obstkiste für andere erkennbar einen Platz zum eigenen Wunsch gestalten.",
+   "Die Schülerinnen und Schüler können beim Störfall mit Ball und Bank gemeinsam in der Gruppe eine Lösung für die beiden Plätze finden.",
+   "Die Schülerinnen und Schüler können bei der Gartenführung in einem Satz den Zweck des eigenen Platzes erklären."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Lu zieht dazu",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Stellt eine zweite Figur vor: „Das ist Lu. Lu möchte in Ruhe malen.“\nFragt: „Wo passt ihr Platz hin? Niemand soll seinen Platz verlieren, und kein Ball soll ihr Bild treffen.“",
+   "kinder": "Suchen eine ruhige Stelle, bauen mit zwei oder drei Teilen einen Maltisch und erklären: „Hier ist es leise, weil der Ball weit weg ist.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 zweite Figur aus Karton, Reste aus den Körben"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen den Störfall schnell gelöst haben. Ein neuer Wunsch muss in einen vollen Garten passen, dafür brauchen die Kinder das eben gefundene Mittel Abstand."
+  },
+  "dida": {
+   "exemplar": "Pims Kiste steht für jede Fläche, die Menschen nach Wünschen gestalten, vom Balkonkasten bis zum Schulhof. Die Kinder erfahren im Kleinen, was beim Planen immer gilt: Ein Wunsch braucht einen Platz, und Plätze haben Nachbarn.",
+   "gegenwart": "Sechsjährige verhandeln täglich darum, wo man spielen und wo man seine Ruhe haben darf, in der Klasse, im Hof und zu Hause. Ein Ball, der in die falsche Ecke fliegt, ist ihnen bekannt. Draußen haben sie Lieblingsstellen und können sagen, was sie dort tun.",
+   "zukunft": "Gestaltungsideen nach eigenen Wünschen zu entwickeln, ist der erste Schritt zum Mitplanen eines Beetes oder einer Sitzecke. Das Modell bereitet außerdem das Lesen von Plänen vor: Ein kleines Ding steht für ein großes. Abstand und Trennung brauchen die Kinder später wieder, wenn sie Flächen am Schulgelände ordnen.",
+   "struktur": "Zu jedem Wunsch gehört eine Tätigkeit, zu jeder Tätigkeit etwas im Garten, das sie möglich macht. Die Plätze teilen sich eine begrenzte Fläche. Laute und leise Tätigkeiten stören sich, Abstand oder eine Hecke lösen das, ohne eine Tätigkeit zu streichen.",
+   "zugang": "Eine Figur ist eingezogen und findet nur Erde: Das verlangt nach Abhilfe und erlaubt, Wünsche über Pim zu äußern. Gebaut wird mit den Händen, gesprochen wird zu Dingen, die man sehen kann. Lesen ist an keiner Stelle nötig.",
+   "reduktion": "Vier Zwecke in Alltagswörtern genügen. Pflanzenkunde, Pflege, Maßstab und Namen von Gartenarten bleiben weg, sie würden das Wünschen überlagern. Die Moosfläche ist keine echte Wiese und der Deckel kein Teich, aber beide zeigen richtig, wofür ein Platz da ist.",
+   "methodik": "Der Wunsch wird vor dem Bauen mit der Karte festgelegt, damit das Material ihm folgt und nicht umgekehrt. Ein gemeinsamer Garten je Gruppe statt vier eigener Schälchen erzeugt die Frage, wie die Plätze zueinander liegen. Der Störfall kommt erst, wenn gebaut ist, weil man nur etwas umlegen kann, das schon da ist. Ein gemaltes Bild ließe sich dafür nicht verschieben.",
+   "diff": "Alle wählen einen Wunsch, bauen einen Platz und erklären ihn. Die Basis legt wenige große Teile und darf mit Zeigen und einem Wort antworten. Erweitert legt Wege zu allen Plätzen, baut beim Störfall eine Hecke und begründet mit „weil“. Wer nach wenigen Minuten einen fertigen Platz hat, bekommt den Auftrag mit den Wegen.",
+   "schwierig": "Ein Kind will alle Steine für sich: Die Gruppe legt je Kind eine Handvoll vor den Platz. Die Kiste wird zur Matschlandschaft: Pim neben ein Teil setzen und fragen, wofür es da ist. Beim Störfall heißt es „Ballspielen verboten“: fragen, wo dann gespielt werden kann, und die Figur mit dem Ball dorthin tragen lassen.",
+   "bildung": "Bildungsinhalt ist, dass man die eigene Umgebung mitgestalten kann und dabei auf die Wünsche anderer trifft. Die Kinder erleben, dass ihr Wunsch gebaut und angehört wird. Sie erfahren auch, dass ein Streit um Platz eine Lösung haben kann, bei der niemand leer ausgeht.",
+   "lernaufgabe": "„Pim hat nur Erde. Baut ihm einen Garten, in dem jeder Wunsch aus eurer Gruppe einen Platz hat.“ Jedes Kind muss fragen, was es selbst möchte, das in Material übersetzen und mit den anderen die Fläche teilen. Der Ball prüft danach, ob der Garten auch im Gebrauch taugt.",
+   "momente": "Bei der Kartenwahl: Entscheidet das Kind selbst oder wartet es auf die anderen? Beim Bauen: Kann es auf die Frage „Wofür ist das?“ eine Tätigkeit nennen oder zeigen? Beim Störfall: Verschiebt es etwas oder baut etwas dazwischen, und sagt es, was damit anders wird?"
+  }
+ },
+ "blaetter": []
+}

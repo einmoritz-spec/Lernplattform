@@ -1,0 +1,616 @@
+{
+ "thema": "mathe/zahlzerlegung",
+ "titel": "Das Hochhaus der 100: Wie viele Stockwerke braucht es?",
+ "kurz": "An kleinen Zahlenhäusern entdecken die Kinder die Regel für die Stockwerke, bauen gemeinsam das Haus der 100 und prüfen ihre Tipps.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zahlbeziehungen in Zerlegungshäusern beschreiben, verallgemeinern und begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahleigenschaften (z. B. Teilbarkeit) und Zahlbeziehungen beschreiben und begründen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finde ich heraus, wie viele Stockwerke das Haus der 100 hat, ohne alle zu zählen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich der Häuser von 4, 5 und 6",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die Anzahl der Stockwerke als Regel",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zählen der Stockwerke und Zeigen auf die Dachzahl",
+     "erw": "als Regel für jede Dachzahl und mit einer Probe an 9 oder 10"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den links wohnenden Zahlen",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Haus ein Stockwerk mehr hat als seine Dachzahl"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Aufzählen der Zahlen 0 bis zur Dachzahl am kleinen Haus",
+     "erw": "ohne Material für die 100 und die 99"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Abschnitt seines Paares",
+     "mass": "lückenlos und in der richtigen Reihenfolge",
+     "inhalt": "acht Stockwerke der 100",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Rechenrahmen Perle für Perle",
+     "erw": "mit dem Blick auf die Nachbarstockwerke ohne Material"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am fertigen Hochhaus",
+     "mass": "mit passenden Beispielen",
+     "inhalt": "Tauschpaare",
+     "op": "zeigen",
+     "indem": "auf die beiden Stockwerke deutet"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an zwei selbst gesuchten Paaren",
+     "erw": "und erklärt, warum 50 + 50 keinen Partner hat"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Kleine Häuser, große Frage",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Vierergruppe die gemischten Stockwerke der 4, 5 und 6 mit den drei Dachkarten: „Welches Stockwerk gehört in welches Haus? Baut die Häuser.“\nFragt: „Wie viele Stockwerke hat jedes Haus?“\nSchreibt „4 → 5, 5 → 6, 6 → 7“ an die Tafel.\nFragt: „Wie viele Stockwerke hat das Haus der 100? Schreibt euren Tipp mit Namen auf einen Zettel.“ Sammelt die Zettel ein.",
+    "kinder": "Teilen die Karten auf, rechnen und ordnen jedes Haus so, dass die linke Zahl von 0 an wächst.\nZählen 5, 6 und 7 Stockwerke.\nJedes Kind schreibt seinen Tipp auf, zum Beispiel 99, 100 oder 101.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stockwerke der 4, 5 und 6"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Zettel"
+     }
+    ],
+    "kommentar": "Beim Sortieren haben alle Kinder Stockwerke in der Hand. Der schriftliche Tipp legt jedes Kind fest, sodass es am Ende etwas zu prüfen hat."
+   },
+   {
+    "phase": "Die Regel begründen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt am Haus der 4 auf die linken Zahlen: „Welche Zahlen dürfen hier wohnen? Kann eine fehlen oder doppelt sein?“\nFragt: „Und rechts, wie viele Möglichkeiten hat die rechte Zahl, wenn die linke feststeht?“\nFragt: „Was heißt das für die 100? Erklärt es zuerst eurem Nachbarkind.“\nHält die Regel an der Tafel fest.",
+    "kinder": "Antworten: „0, 1, 2, 3 und 4, jede genau einmal.“ „5 geht nicht, das wäre mehr als 4.“\nSchließen: „Rechts steht dann nur eine Zahl.“\nErklären zu zweit: „Links wohnen alle Zahlen von 0 bis 100, das sind 101.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Begründung hängt an der linken Zahl und braucht kein Abzählen. Das Partnergespräch bringt jedes Kind dazu, den Schluss auf die 100 selbst auszusprechen."
+   },
+   {
+    "phase": "Wir bauen das Hochhaus der 100",
+    "min": 13,
+    "soz": [
+     "pa"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt am Boden das Klebeband mit den Marken 0, 8, 16 und so weiter bis 96: „Hier wird unser Haus liegen, die 0 ganz am Anfang.“\nGibt jedem Paar eine Abschnittskarte und 8 leere Stockwerke: „Links steht das Stockwerk, rechts, was bis 100 fehlt.“\nGeht herum und fragt: „Wie verändert sich die rechte Zahl?“\nDie Karte 96 bis 100 schreibt das zuerst fertige Paar.",
+    "kinder": "Schreiben acht Stockwerke, etwa 24 + 76, 25 + 75.\nTauschen die Karten mit dem Partnerkind und prüfen: „Rechts wird immer um 1 kleiner.“\nLegen ihren Abschnitt an die passende Marke am Klebeband.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebeband, 12 Filzstifte, 2 Rechenrahmen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Leere Stockwerke"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Abschnittskarten"
+     }
+    ],
+    "kommentar": "Kein Kind müsste 101 Zeilen schreiben, zusammen entstehen sie in 13 Minuten. Beim Schreiben merken die Paare, dass sich beide Seiten gegensinnig verändern.",
+    "auftrag": [
+     "13 Minuten",
+     "Schreibt eure acht Stockwerke und baut sie ins Hochhaus ein.",
+     "Zu zweit, abwechselnd schreiben",
+     "Rechenrahmen, Nachbarstockwerk",
+     "Fertig, wenn euer Abschnitt ohne Lücke liegt.",
+     "Partnerkind prüft jedes Stockwerk",
+     "Abschnitt im Hochhaus"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Paare bauen die Stockwerke 0 bis 7 und 8 bis 15 mit dem Rechenrahmen: links die Stockwerkszahl schieben, rechts die übrigen Perlen zählen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Paare mit 80 bis 87 und 88 bis 95 arbeiten ohne Material und überlegen danach, ob im Haus der 99 ein Stockwerk ohne Tauschpartner bleibt."
+     }
+    ]
+   },
+   {
+    "phase": "Entdeckungen im Haus",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Galeriegang",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "„Sucht zu einem eurer Stockwerke den Tauschpartner, etwa 30 + 70 und 70 + 30. Ein Kind stellt sich neben das eine, eines neben das andere.“\nFragt: „Gibt es ein Stockwerk ohne Partner? Wo liegt es?“\nFragt: „Wie zählen wir schnell alle Stockwerke?“ Zeigt die Zettel mit den Tipps.",
+    "kinder": "Stellen sich neben die beiden Stockwerke, etwa 12 + 88 und 88 + 12, und wechseln zum nächsten Paar.\nFinden 50 + 50 in der Mitte ohne Partner.\nZählen geschickt: „12 Abschnitte zu 8 sind 96, dazu 5, das sind 101.“\nVergleichen mit ihrem Tipp.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "fertiges Hochhaus im Flur, Tippzettel"
+     }
+    ],
+    "kommentar": "Am langen Haus liegen Tauschpartner sichtbar gleich weit von beiden Enden entfernt. Das Zählen in Abschnitten prüft die vorher erschlossene Zahl auf einem zweiten Weg."
+   },
+   {
+    "phase": "Reflexion: Stimmt die Regel immer?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Wie viele Stockwerke hat das Haus der 25? Und das der 1000? Warum?“\nLässt die Paare mit den hohen Abschnitten zum Haus der 99 berichten.\nFragt: „Wer denkt jetzt anders als beim Tipp? Was hat dich überzeugt?“\nDaumenprobe: „Ich kann die Zahl der Stockwerke ohne Zählen sagen.“",
+    "kinder": "Antworten: „26.“ „1001, weil die 0 noch dazukommt.“\nBerichten: „Bei 99 gibt es 100 Stockwerke, alle haben einen Partner.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Tippzettel"
+     }
+    ],
+    "kommentar": "Die Übertragung auf 25 und 1000 ohne Material zeigt, dass die Regel verstanden und nicht nur abgezählt wurde."
+   }
+  ],
+  "material": "Flur mit etwa 5 m freier Länge, Klebeband, 12 Filzstifte, 2 Rechenrahmen mit 100 Perlen, 24 Zettel, Tafel",
+  "notizen": "Plan B\n– Ist kein Flur frei, liegt das Haus in zwei Spalten nebeneinander im Klassenraum.\n– Wird die Zeit knapp, baut die Klasse nur 0 bis 47 und sagt, wie es bis 100 weitergeht.\nErwartete Ergebnisse\n– Haus der 100: 101 Stockwerke, 50 Tauschpaare und 50 + 50.\n– Haus der 99: 100 Stockwerke, 50 Tauschpaare.\n– Haus der 25: 26, Haus der 1000: 1001.\nSicherheit\n– Karten auf glattem Boden rutschen. Neben den Karten gehen, nicht darauf treten.\n– Türen zum Flur offen halten und den Fluchtweg nicht zustellen.\nOrganisation\n– 12 Paare für die Abschnitte 0 bis 95, die Karte 96 bis 100 ist Zusatz.\n– Zuerst fertige Paare prüfen einen fremden Abschnitt.",
+  "sachanalyse": "Wie viele Zerlegungen\n– Zu jeder natürlichen Zahl n gibt es n + 1 Zerlegungen in zwei Teile, wenn die 0 mitzählt [[pkazz 12]]\n– Bei geraden Zahlen ist die Anzahl der Zerlegungen ungerade, bei ungeraden Zahlen gerade [[pkazz 12]]\n– Bei geraden Zahlen gibt es eine Zerlegung ohne Tauschaufgabe, etwa 3 + 3 bei der 6 [[pkazz 12]]\nOrdnung und Muster\n– Wird ein Teil um eins kleiner und der andere um eins größer, bleibt die Gesamtmenge gleich [[pkazz 4]]\n– Sortiert im Zerlegungshaus lässt sich schnell sehen, ob alle gefunden und keine doppelt sind [[pkazz 8]]\n– Teil-Ganzes-Beziehungen sind auch bei größeren Zahlen bedeutsam [[pkabk 7]]\nSchwierigkeiten\n– Zerlegungen mit der Null als Teilmenge werden manchmal nicht berücksichtigt oder fallen schwer [[pkazzh 4]]\n– Werden keine weiteren Zerlegungen gefunden, ist das Teil-Ganzes-Verständnis noch nicht gesichert oder die Strategien sind noch nicht automatisiert [[pkazzh 3]]",
+  "lernvoraussetzungen": "Die Kinder zerlegen Zahlen bis 20 sicher, rechnen bis 100 und kennen das Zerlegungshaus. Zehner und Einer sind ihnen vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zerlegungshäuser kleiner Zahlen ausfüllen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "bis 100 ergänzen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd schreiben und prüfen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Haus der 100 hat 100 Stockwerke."
+    },
+    {
+     "t": "Die Zerlegung mit der 0 zählt nicht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Rechenrahmen und niedrige Abschnitte für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Hohe Abschnitte und das Haus der 99 für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Stockwerk, Dachzahl, Tauschpartner an einem Beispiel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Flur reservieren, Grundlinie kleben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Vergleich der Häuser von 4, 5 und 6 mit eigenen Worten die Anzahl der Stockwerke als Regel beschreiben.",
+   "Der Schüler kann an den links wohnenden Zahlen nachvollziehbar begründen, warum ein Haus ein Stockwerk mehr hat als seine Dachzahl.",
+   "Der Schüler kann im Abschnitt seines Paares lückenlos und in der richtigen Reihenfolge acht Stockwerke der 100 aufschreiben.",
+   "Der Schüler kann am fertigen Hochhaus mit passenden Beispielen Tauschpaare zeigen, indem er auf die beiden Stockwerke deutet."
+  ],
+  "vorher": [
+   {
+    "t": "Flurfläche von etwa 5 m klären und freihalten",
+    "tage": 3
+   },
+   {
+    "t": "6 Sätze kleine Stockwerke, 13 Abschnittskarten und 104 leere Stockwerke drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Zwei Rechenrahmen holen",
+    "tage": 1
+   },
+   {
+    "t": "Klebeband als Grundlinie legen und bei 0, 8, 16 bis 96 eine Marke mit etwa 32 cm Abstand setzen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stockwerke der 4, 5 und 6",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "0 + 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1 + 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 + 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 + 1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 + 0",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "0 + 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1 + 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 + 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 + 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 + 1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 + 0",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "0 + 6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1 + 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 + 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 + 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 + 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 + 1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 + 0",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dach 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dach 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dach 6",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Leere Stockwerke",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 13,
+    "liste": [
+     {
+      "v": "___ + ___",
+      "r": "",
+      "bild": "",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Abschnittskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Stockwerke 0 bis 7",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stockwerke 8 bis 15",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stockwerke 16 bis 23",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stockwerke 24 bis 31",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stockwerke 32 bis 39",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stockwerke 40 bis 47",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stockwerke 48 bis 55",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stockwerke 56 bis 63",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stockwerke 64 bis 71",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stockwerke 72 bis 79",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stockwerke 80 bis 87",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stockwerke 88 bis 95",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stockwerke 96 bis 100",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Dach     Stockwerke\n   4   →   5\n   5   →   6\n   6   →   7\n 100   →  101\n\nRegel: Links wohnt jede Zahl von 0 bis zur Dachzahl genau einmal.\nEs ist immer 1 Stockwerk mehr als die Dachzahl.\n\nHaus der 100: 50 + 50 hat keinen Tauschpartner.\nHaus der 99: 100 Stockwerke, jedes hat einen Partner."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Haus gesucht",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Schreibt an: „Ein Haus hat 57 Stockwerke. Welche Zahl steht im Dach? Gibt es ein Stockwerk mit zwei gleichen Zahlen?“",
+   "kinder": "Überlegen erst allein, dann zu zweit: „Im Dach steht 56, eins weniger als die Stockwerke.“\nBegründen: „56 ist gerade, also gibt es 28 + 28.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Haus früh liegt. Die Regel wird rückwärts gebraucht und mit gerade und ungerade verbunden."
+  },
+  "dida": {
+   "exemplar": "Das Haus der 100 steht für Aussagen über viele Fälle, die man nicht mehr einzeln prüfen will. An drei kleinen Häusern wird eine Regel gefunden, begründet und dann auf eine große Zahl angewendet. Dieser Weg vom Beispiel zur begründeten Allgemeinheit gilt weit über Zerlegungen hinaus.",
+   "gegenwart": "Drittklässler rechnen inzwischen bis 1000 und halten große Zahlen leicht für unüberschaubar. Zählfragen kennen sie von Hausnummern, Seitenzahlen oder Zaunpfählen, wo man sich leicht um eins verzählt. Von 0 bis 100 sind es eben 101 Zahlen.",
+   "zukunft": "Das Mitzählen der 0 und das Zählen von Zahlen zwischen zwei Grenzen kehrt beim Zahlenstrahl, bei Zeitspannen und in der Kombinatorik wieder. Die Begründung über die linke Zahl ist eine erste Form, alle Fälle vollständig zu erfassen. In Klasse 4 wird daraus die Frage nach Zerlegungen in drei Teile.",
+   "struktur": "Jedes Stockwerk ist durch die linke Zahl eindeutig bestimmt, die rechte ergänzt zur Dachzahl. Darum gibt es so viele Stockwerke wie Zahlen von 0 bis zum Dach, also eins mehr. Tauschpartner liegen spiegelbildlich im Haus; nur bei gerader Dachzahl bleibt in der Mitte eines allein.",
+   "zugang": "Der Tipp zur 100 macht die Frage strittig: 100 liegt nahe und ist falsch. Die kleinen Häuser kann jede Gruppe legen und überblicken. Das Haus im Flur zeigt danach die Größe, die man sich vorher nur gedacht hat.",
+   "reduktion": "Betrachtet werden Zerlegungen in zwei ganze Zahlen, bei denen die Reihenfolge zählt. Die Regel wird in Worten gefasst und nicht als Term mit n geschrieben. Gerade und ungerade werden nur am einzelnen mittleren Stockwerk berührt.",
+   "methodik": "Begründet wird vor dem Bauen, damit das große Haus die Überlegung prüft und nicht ersetzt. Die Arbeit wird auf zwölf Paare verteilt, weil einzelnes Schreiben von 101 Zeilen nur Fleiß verlangen würde. Der Boden im Flur statt der Tafel erlaubt, Abschnitte zu verschieben und sich neben Partner zu stellen.",
+   "diff": "Alle ordnen die kleinen Häuser, schreiben einen Abschnitt und suchen Tauschpaare. Die Basis baut die niedrigen Abschnitte mit dem Rechenrahmen, Erweitert die hohen ohne Material mit der Frage zum Haus der 99. Die Lehrkraft teilt die Abschnitte gezielt zu und gibt den Rechenrahmen auch Paaren, die beim Ergänzen stocken.",
+   "schwierig": "Viele tippen auf 100 Stockwerke, weil sie die 0 nicht mitzählen; dann zeigt die Lehrkraft am Haus der 4 auf 0 + 4. Beim Ergänzen über den Zehner schreiben Kinder 24 + 86, das Partnerkind rechnet deshalb jedes Stockwerk nach. Manche erwarten auch zu 50 + 50 einen Partner und merken beim Tauschen, dass dasselbe Stockwerk herauskommt."
+  }
+ },
+ "blaetter": []
+}

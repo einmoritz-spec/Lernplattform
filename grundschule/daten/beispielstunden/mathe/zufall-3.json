@@ -1,0 +1,548 @@
+{
+ "thema": "mathe/zufall",
+ "titel": "Immer, manchmal oder nie? Legt ein Hund ein Ei?",
+ "kurz": "Die Kinder zeigen Sätze mit dem Körper an, packen Beutel nach geheimen Schildern und raten nach zehn Zügen, was drin ist.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Ereignisse aus dem Alltag und beim Ziehen mit immer, manchmal und nie beschreiben und Beutel danach packen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Daten und Zufall",
+   "quelle": {
+    "id": "th26-m-22",
+    "t": "einfache Zufallsexperimente (z. B. Würfeln, Münzwurf) durchführen und die Ergebnisse beschreiben"
+   }
+  },
+  "amk": [
+   "Mathematisch kommunizieren",
+   "Probleme mathematisch lösen"
+  ],
+  "kinderziel": "Heute sage ich, was immer, manchmal oder nie passiert.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu vorgesprochenen Sätzen",
+     "mass": "mit der passenden Haltung",
+     "inhalt": "„immer“, „manchmal“ oder „nie“",
+     "op": "anzeigen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem Blick auf die Figurenkarten",
+     "erw": "mit einem Grund bei strittigen Sätzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Partnerkind",
+     "mass": "mit Sprechen und Vormachen",
+     "inhalt": "einen eigenen Nie-Satz",
+     "op": "erfinden"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten in drei Reifen",
+     "erw": "dazu einen Immer-Satz und einen Manchmal-Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit fünf Steinen in Rot und Blau",
+     "mass": "passend zum geheimen Schild",
+     "inhalt": "den Beutel",
+     "op": "packen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Schild als Vorlage zum Danebenlegen",
+     "erw": "mit einer zweiten Packung, die auch zum Schild passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach zehnmal Ziehen mit Zurücklegen",
+     "mass": "mit einem Grund aus den gezogenen Steinen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "welches Schild zum Beutel gehören kann"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren",
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Plättchenreihe und die passende Haltung",
+     "erw": "mit der Antwort, ob man nach zehnmal Rot sicher sein kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Stehen, hocken, sitzen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die drei Figurenkarten und macht die Haltungen mit: stehen heißt immer, hocken heißt manchmal, sitzen heißt nie.\nLiest nacheinander die Sätze vom Satzblatt und klatscht, erst dann bewegen sich alle.\nFragt bei Uneinigkeit: „Warum stehst du? Warum sitzt du?“\nBeginnt mit „Nach Montag kommt Dienstag“, „Es schneit“, „Ein Hund legt ein Ei“.\nSagt das Ziel: „Heute packt ihr Beutel, aus denen etwas immer, manchmal oder nie kommt.“",
+    "kinder": "Machen die Haltungen nach.\nHören den Satz, warten auf das Klatschen und nehmen eine Haltung ein.\nBegründen, etwa: „Hunde kriegen Junge, keine Eier.“\nWiederholen die drei Wörter mit den Haltungen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Figurenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Sätze zum Vorlesen"
+     }
+    ],
+    "kommentar": "Die Haltungen verbinden das Wort mit einer Bewegung, die jedes Kind zeigen kann. Das Warten auf das Klatschen verhindert, dass nur abgeschaut wird."
+   },
+   {
+    "phase": "Unser Nie-Satz",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Partnerinterview"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Sagt: „Denkt euch zu zweit etwas aus, das nie passiert, und spielt es vor.“\nGibt ein Beispiel: Ein Kind ist Katze, das andere liest ihr die Zeitung vor.\nLässt drei Paare vorspielen und die anderen dazu „nie“ zeigen oder widersprechen.",
+    "kinder": "Erfinden einen Satz wie „Ein Schuh isst Suppe“ und üben die Pantomime.\nZeigen sie vor, die anderen setzen sich für „nie“ oder stehen auf, wenn sie widersprechen.\nFragen nach: „Könnte das doch mal passieren?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Figurenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Bildkarten (Basis)"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Reifen je Basisgruppe"
+     }
+    ],
+    "kommentar": "Eigene Unmöglichkeiten zu erfinden, verlangt, die Grenze zu „manchmal“ selbst zu ziehen. Das Vorspielen gibt allen ohne Schreiben eine Stimme.",
+    "auftrag": [
+     "8 Minuten",
+     "Erfindet einen Nie-Satz und spielt ihn vor.",
+     "Zu zweit",
+     "Figurenkarten als Erinnerung",
+     "Fertig, wenn beide wissen, wer was spielt.",
+     "Die Klasse setzt sich oder widerspricht.",
+     "Unser Nie-Satz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Paare sortieren sechs Bildkarten in drei Reifen. Die Lehrkraft liest jede Karte einmal vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfinden zu ihrem Nie-Satz einen Immer-Satz und einen Manchmal-Satz."
+     }
+    ]
+   },
+   {
+    "phase": "Die Beutelwerkstatt",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Erkunden"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jeder Vierergruppe leise ein Schild und fünf rote und fünf blaue Steine: „Packt fünf Steine, die zum Schild passen. Die anderen dürfen nichts sehen.“\nSchickt die Beutel zur Nachbargruppe.\nZeigt das Ziehen: Augen zu, ein Stein, Farbe mit Plättchen in die Reihe legen, Stein zurück, schütteln.\nNach zehn Zügen: „Was glaubt ihr: Kommt Rot immer, manchmal oder nie? Zeigt es mit der Haltung. Schaut erst dann in den Beutel.“",
+    "kinder": "Zählen die fünf Steine in den Beutel und prüfen noch einmal.\nZiehen zehnmal reihum, legen jede Farbe als Plättchen.\nZeigen gemeinsam ihr Urteil: stehen für immer, hocken für manchmal, sitzen für nie.\nSchauen hinein und vergleichen mit der Reihe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Stoffbeutel, 5 rote und 5 blaue Steine, 10 rote und 10 blaue Plättchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geheime Schilder"
+     }
+    ],
+    "kommentar": "Weil die Gruppe selbst packt, weiß sie, was im Beutel ist, und kann an den Plättchen sehen, was die andere daraus liest. Zurücklegen hält den Beutel gleich.",
+    "auftrag": [
+     "12 Minuten",
+     "Packt den Beutel nach dem Schild, dann zieht aus dem Beutel der Nachbarn zehnmal.",
+     "Zu viert, jedes Kind hat einen Platz: ziehen, zurücklegen, Plättchen legen, raten",
+     "Das eigene Schild verdeckt auf dem Tisch",
+     "Fertig, wenn zehn Plättchen liegen und ihr eure Haltung gezeigt habt.",
+     "In den Beutel schauen und mit der Haltung vergleichen",
+     "Beutelwerkstatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Steine zuerst neben das Bildschild, bis die Farben passen, und packt dann ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt nach dem Ziehen, ob auch eine andere Packung zu den zehn Plättchen passen könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Ist wirklich nur Rot drin?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt einen Beutel mit vier roten und einem blauen Stein, verschweigt den Inhalt.\nZieht zehnmal mit Zurücklegen, die Kinder rufen die Farbe.\nFragt: „Was ist wohl drin? Wissen wir das sicher?“\nÖffnet den Beutel und fragt: „Welches Schild bekommt er?“\nHängt mit den Kindern an drei Beutel die Schilder und stellt sie als Klassenbeutel aus.",
+    "kinder": "Zählen die roten Züge mit.\nVermuten: „Nur Rot“ oder „Auch Blau“.\nSehen den blauen Stein und sagen: „Also manchmal.“\nOrdnen die drei Schilder den Klassenbeuteln zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Beutel mit 4 roten, 1 blauen Stein, 3 Klassenbeutel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schilder für die Klassenbeutel"
+     }
+    ],
+    "kommentar": "Ein Stein von fünf Blau macht es wahrscheinlich, aber nicht sicher, dass man ihn in zehn Zügen sieht. Beide Ausgänge zeigen, dass Ziehen den Blick in den Beutel nicht ersetzt."
+   },
+   {
+    "phase": "Reflexion: Was muss in den Beutel?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Daumenprobe",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Hält einen leeren Beutel hoch: „Ich will, dass Rot nie kommt. Was packe ich ein?“ und danach „immer“ und „manchmal“.\nNimmt den Satz vom Anfang: „Ein Hund legt ein Ei“ und fragt: „Wohin gehört er? Bei welchem Satz wart ihr euch nicht einig?“\nLässt mit Daumen zeigen: „Ich weiß, was in den Beutel muss.“",
+    "kinder": "Nennen: „Nur Blau“, „Nur Rot“, „Rot und Blau“.\nOrdnen den Hundesatz bei „nie“ ein.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 leerer Beutel, rote und blaue Steine"
+     }
+    ],
+    "kommentar": "Die Rückwärtsfrage prüft, ob der Zusammenhang zwischen Inhalt und Wort verstanden ist. Daumen und Beispiele zeigen schnell, wer noch Hilfe braucht."
+   }
+  ],
+  "material": "6 Stoffbeutel für die Gruppen, 1 Vorführbeutel, 3 Klassenbeutel\nRund 90 gleich große Muggelsteine (je Gruppe 5 rote und 5 blaue, Vorführbeutel 4 rote und 1 blauer, Klassenbeutel je 5)\nJe Gruppe 10 rote und 10 blaue Plättchen, für die Basispaare je 3 Reifen oder Seile",
+  "notizen": "Plan B\n– Wenig Platz: beim Einstieg nur Daumen hoch, waagerecht, runter.\n– Eine Gruppe zieht anders als gedacht: genau besprechen, nicht korrigieren.\nErwartete Ergebnisse\n– Immer Rot: 5 rote Steine. Nie Rot: 5 blaue. Manchmal: Rot und Blau gemischt.\n– Vorführbeutel: meist kommt Blau in zehn Zügen mindestens einmal, manchmal nicht. Beides passt zum Gespräch.\nSicherheit\n– Steine sind Kleinteile, nicht in den Mund.\nOrganisation\n– Schilder: Gruppe 1 und 4 immer, 2 und 5 manchmal, 3 und 6 nie. Getauscht wird 1 mit 2, 3 mit 4, 5 mit 6.",
+  "sachanalyse": "Die Wörter\n– Alltagswörter wie immer, häufig, selten und nie sollen auch als mathematische Begriffe besprochen werden [[pkdfm16 18–20]]\n– Unmöglich heißt, dass ein Ereignis niemals eintritt, sicher, dass es auf jeden Fall eintritt [[pkdfm16 21]]\n– In der Grundschule bleibt man bei Wörtern und rechnet nicht mit Zahlenwerten [[pkddhwbasis 1]] [[pkdzzbasis 1]]\nWarum es um Kinder geht\n– Zufall steckt im Alltag der Kinder, etwa beim Glücksrad oder beim Brettspiel [[pkddhwbasis 1]]\nZiele und Stolpersteine\n– Kinder sollen Zufallsexperimente durchführen und ihre Ergebnisse übersichtlich darstellen [[pkdwzufall]]\n– Wenige Versuche halten Kinder leicht für aussagekräftig [[pkddhwbasis 3]]\n– Ein häufiges Ergebnis wird leicht für sicher, ein seltenes für unmöglich gehalten [[pkdzzbasis 2]]\n– Wie oft etwas vorkommt, zeigt sich erst bei vielen Versuchen deutlicher [[pkdfm16 29–31]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Farben Rot und Blau, können bis zehn zählen und die Wochentage nennen. Lesen wird nicht gebraucht, da alle Sätze vorgelesen werden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Farben Rot und Blau unterscheiden und bis zehn zählen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "auf ein Zeichen warten und in der Gruppe abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "einen kurzen Satz bilden und vorspielen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein seltener Fall wie Schnee im Sommer passiert nie."
+    },
+    {
+     "t": "Wenn zehnmal Rot kam, ist sicher nur Rot im Beutel."
+    },
+    {
+     "t": "Die Lieblingsfarbe kommt öfter."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten in Reifen für Kinder, denen Sätze schwerfallen",
+     "art": "diff"
+    },
+    {
+     "t": "zweite Packungen und Sicherheitsfrage für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "die Wörter immer, manchmal, nie mit Haltungen verbinden",
+     "art": "sprache"
+    },
+    {
+     "t": "Zurücklegen und Schütteln vorher üben",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Beutel und Steine besorgen; prüfen, dass sich rote und blaue Steine gleich anfühlen",
+    "tage": 7
+   },
+   {
+    "t": "Karten drucken und schneiden. Vorführbeutel mit 4 roten und 1 blauen Stein füllen, drei Klassenbeutel mit 5 roten, mit 3 roten und 2 blauen und mit 5 blauen Steinen",
+    "tage": 1
+   },
+   {
+    "t": "Tüten mit Steinen und Plättchen je Gruppe packen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geheime Schilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Rot immer",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 125' width='220' height='125'%3E%3Cpath d='M20 30 Q110 0 200 30 L185 100 Q110 125 35 100 Z' fill='white' stroke='black' stroke-width='4'/%3E%3Ccircle cx='50' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='80' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='110' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='140' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='170' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Rot manchmal",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 125' width='220' height='125'%3E%3Cpath d='M20 30 Q110 0 200 30 L185 100 Q110 125 35 100 Z' fill='white' stroke='black' stroke-width='4'/%3E%3Ccircle cx='50' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='80' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='110' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='140' cy='65' r='13' fill='%231e63d6' stroke='black' stroke-width='2'/%3E%3Ccircle cx='170' cy='65' r='13' fill='%231e63d6' stroke='black' stroke-width='2'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Rot nie",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 125' width='220' height='125'%3E%3Cpath d='M20 30 Q110 0 200 30 L185 100 Q110 125 35 100 Z' fill='white' stroke='black' stroke-width='4'/%3E%3Ccircle cx='50' cy='65' r='13' fill='%231e63d6' stroke='black' stroke-width='2'/%3E%3Ccircle cx='80' cy='65' r='13' fill='%231e63d6' stroke='black' stroke-width='2'/%3E%3Ccircle cx='110' cy='65' r='13' fill='%231e63d6' stroke='black' stroke-width='2'/%3E%3Ccircle cx='140' cy='65' r='13' fill='%231e63d6' stroke='black' stroke-width='2'/%3E%3Ccircle cx='170' cy='65' r='13' fill='%231e63d6' stroke='black' stroke-width='2'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schilder für die Klassenbeutel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "immer Rot",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 125' width='220' height='125'%3E%3Cpath d='M20 30 Q110 0 200 30 L185 100 Q110 125 35 100 Z' fill='white' stroke='black' stroke-width='4'/%3E%3Ccircle cx='50' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='80' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='110' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='140' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='170' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "manchmal Rot",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 125' width='220' height='125'%3E%3Cpath d='M20 30 Q110 0 200 30 L185 100 Q110 125 35 100 Z' fill='white' stroke='black' stroke-width='4'/%3E%3Ccircle cx='50' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='80' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='110' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='140' cy='65' r='13' fill='%23e53935' stroke='black' stroke-width='2'/%3E%3Ccircle cx='170' cy='65' r='13' fill='%231e63d6' stroke='black' stroke-width='2'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "nie Rot",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 125' width='220' height='125'%3E%3Cpath d='M20 30 Q110 0 200 30 L185 100 Q110 125 35 100 Z' fill='white' stroke='black' stroke-width='4'/%3E%3Ccircle cx='50' cy='65' r='13' fill='%231e63d6' stroke='black' stroke-width='2'/%3E%3Ccircle cx='80' cy='65' r='13' fill='%231e63d6' stroke='black' stroke-width='2'/%3E%3Ccircle cx='110' cy='65' r='13' fill='%231e63d6' stroke='black' stroke-width='2'/%3E%3Ccircle cx='140' cy='65' r='13' fill='%231e63d6' stroke='black' stroke-width='2'/%3E%3Ccircle cx='170' cy='65' r='13' fill='%231e63d6' stroke='black' stroke-width='2'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Figurenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "immer: stehen",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 130' width='100' height='130'%3E%3Ccircle cx='50' cy='20' r='14' fill='white' stroke='black' stroke-width='5'/%3E%3Cpath d='M50 34V85M50 45L25 70M50 45L75 70M50 85L32 125M50 85L68 125' fill='none' stroke='black' stroke-width='6'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "manchmal: hocken",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 130' width='100' height='130'%3E%3Ccircle cx='50' cy='55' r='14' fill='white' stroke='black' stroke-width='5'/%3E%3Cpath d='M50 69L42 98M45 78L72 88M42 98L72 100L62 125' fill='none' stroke='black' stroke-width='6'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "nie: sitzen",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 130' width='100' height='130'%3E%3Ccircle cx='50' cy='55' r='14' fill='white' stroke='black' stroke-width='5'/%3E%3Cpath d='M50 69V105M50 80L75 92M50 105H82V125M22 70V125M22 105H50' fill='none' stroke='black' stroke-width='6'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Sätze zum Vorlesen",
+    "art": "text",
+    "text": "immer: Nach Montag kommt Dienstag.\nmanchmal: Es schneit.\nnie: Ein Hund legt ein Ei.\nimmer: Nach dem Winter kommt der Frühling.\nmanchmal: Ich würfle eine Vier.\nnie: Ein Würfel zeigt eine Sieben.\nimmer: Morgens wird es hell.\nmanchmal: Nach dem Regen scheint die Sonne.\nnie: Eine Kuh fliegt mit ihren eigenen Flügeln."
+   },
+   {
+    "id": "k5",
+    "name": "Bildkarten (Basis)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Wasser ist nass.",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Die Sonne scheint.",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Der Wind weht.",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Ein Stein isst.",
+      "r": "",
+      "bild": "zeichen:stein"
+     },
+     {
+      "v": "Ein Haus läuft weg.",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Ein Baum ist eine Pflanze.",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Ratebeutel",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe einen Beutel mit zwei roten und drei blauen Steinen, ohne den Inhalt zu sagen. „Zieht fünfmal. Kann man jetzt sicher sagen, wie viele Rote drin sind?“",
+   "kinder": "Ziehen, legen Plättchen und vermuten. Sagen: „Wir wissen nur, dass Rot drin ist, wenn einmal Rot kam.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Beutel mit 2 roten und 3 blauen Steinen, Plättchen"
+    }
+   ],
+   "kommentar": "Die Kinder trennen, was die Züge sicher zeigen, von dem, was nur vermutet ist. Lohnt sich, wenn die Werkstatt schnell fertig ist."
+  },
+  "dida": {
+   "gegenwart": "„Immer muss ich“ und „nie darf ich“ sagen Kinder im Alltag ständig, meist übertrieben. Die Stunde fragt an Beispielen aus ihrer Welt, ob etwas wirklich immer oder nie passiert.",
+   "zukunft": "Aus immer, manchmal und nie werden später sicher, möglich und unmöglich, dann wahrscheinlich und unwahrscheinlich. Das Ziehen mit Zurücklegen ist die Grundform aller weiteren Zufallsversuche in der Grundschule.",
+   "struktur": "Was aus einem Beutel kommt, hängt allein davon ab, was darin liegt. Nur eine Farbe heißt immer, fehlende Farbe heißt nie, beide Farben heißt manchmal. Umgekehrt zeigen Züge nur, was drin sein muss, nicht, was fehlt.",
+   "exemplar": "Der Beutel mit zwei Farben steht für alle Zufallsgeräte, bei denen der Inhalt festgelegt ist, etwa Lostrommel oder Glücksrad. Weil die Kinder ihn selbst füllen, sehen sie die Verbindung von Ursache und Ergebnis.",
+   "zugang": "Der Körper gibt die Antwort, bevor die Sprache trägt. Der Hund, der Eier legt, bringt zum Lachen und zum Nachdenken. Das Schild bleibt geheim, deshalb will die Nachbargruppe wirklich herausfinden, was drin ist.",
+   "reduktion": "Nur zwei Farben, fünf Steine und drei Wörter. Wahrscheinlicher, gleich wahrscheinlich und Zahlen für Chancen kommen nicht vor. Manche Beispiele wie das Wetter sind nur für unsere Gegend und Jahreszeit ehrlich „manchmal“, das wird im Gespräch zugelassen.",
+   "methodik": "Erst werden die Wörter im Körper gesichert, dann im Gegenstand. Beginnt man mit dem Beutel, bleibt unklar, was die Wörter bedeuten. Die Gruppe packt und errät selbst, statt nur der Lehrkraft zuzusehen, weil erst eigene Züge die Spannung erzeugen. Der Vorführbeutel setzt am Schluss den Zweifel, ohne ihn aufzulösen.",
+   "diff": "Alle zeigen, packen und ziehen. Basis legt Bildkarten in Reifen und legt die Steine vor dem Packen neben das Schild. Erweitert erfindet Satztrios und fragt, ob eine andere Packung passt. Wer beim dritten Satz noch nachschaut statt selbst zu wählen, bekommt die Figurenkarten an den Platz.",
+   "schwierig": "Kinder schauen beim Ziehen in den Beutel: Augen schließen und Beutel hoch halten lassen. „Manchmal“ wird für seltene Dinge nicht gewählt: an Schnee im Winter erinnern. Eine Gruppe vergisst das Zurücklegen: einmal mit allen den Ablauf zählen: ziehen, legen, zurück, schütteln."
+  },
+  "ziele": [
+   "Der Schüler kann zu vorgesprochenen Sätzen mit der passenden Haltung „immer“, „manchmal“ oder „nie“ anzeigen.",
+   "Der Schüler kann mit dem Partnerkind mit Sprechen und Vormachen einen eigenen Nie-Satz erfinden.",
+   "Der Schüler kann mit fünf Steinen in Rot und Blau passend zum geheimen Schild den Beutel packen.",
+   "Der Schüler kann nach zehnmal Ziehen mit Zurücklegen mit einem Grund aus den gezogenen Steinen erklären, welches Schild zum Beutel gehören kann."
+  ]
+ },
+ "blaetter": []
+}

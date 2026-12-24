@@ -1,0 +1,802 @@
+{
+ "thema": "sachunterricht/trinken",
+ "titel": "Viel Orange auf der Flasche, wenig drin? Etiketten durchschaut",
+ "kurz": "Die Kinder raten nach dem Bild, prüfen das Kleingedruckte vier erfundener Orangengetränke an Hunderterfeldern und gestalten ehrliche Etiketten.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die eigene Getränkewahl mit Angaben auf Verpackungen prüfen und diskutieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "ihr eigenes Verhalten in Bezug auf Maßnahmen zur gesunden Lebensweise reflektieren und diskutieren (BNE)."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was wirklich in der Flasche ist, egal was vorne drauf ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an vier Packungen",
+     "mass": "nach dem ersten Eindruck",
+     "inhalt": "eine Reihenfolge nach dem Fruchtgehalt",
+     "op": "vermuten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Ordnen der Bilder",
+     "erw": "mit einem Grund aus Bild oder Werbewort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf den Hunderterfeldern",
+     "mass": "genau",
+     "inhalt": "den Fruchtanteil der vier Getränke",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Namensregeln als Hilfe",
+     "erw": "mit dem Fruchtsaft in einem Glas mit 200 ml"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der Rückseiten",
+     "mass": "mit Beleg aus dem Kleingedruckten",
+     "inhalt": "die Werbeworte",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Werbewort und der Zutatenliste",
+     "erw": "mit der Frage, ob „ohne Zuckerzusatz“ zuckerfrei bedeutet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem eigenen Etikett",
+     "mass": "passend zum Fruchtanteil",
+     "inhalt": "ein ehrliches Bild mit Angaben",
+     "op": "gestalten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Angaben aus der Tabelle",
+     "erw": "mit einem ehrlichen Werbesatz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Museumsgang",
+     "mass": "mit einer Begründung",
+     "inhalt": "die eigene Getränkewahl",
+     "op": "diskutieren"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang auf dem Klebezettel",
+     "erw": "mit einem Vorschlag zum Verdünnen und einem Gegenargument"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Welches hat am meisten Frucht?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt die vier Packungsbilder nur mit Vorderseite auf.\nFragt: „In welcher Packung steckt am meisten Orange? Ordnet.“\nLässt die Klasse mit Zahlen 1 bis 4 auf Zettel stimmen und hängt eine gemeinsame Reihenfolge auf.\nSagt: „Ihr lest gleich das Kleingedruckte. Behaltet eure Vermutung.“",
+    "kinder": "Betrachten Bild und Werbewort.\nBegründen: „D hat die größte Orange.“ „A sieht schlicht aus.“\nLegen eine Reihenfolge fest.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Packungen, Vorderseite"
+     }
+    ],
+    "kommentar": "Die großen Bilder verleiten zu einer Vermutung, die später scheitern kann. Genau das macht neugierig."
+   },
+   {
+    "phase": "Das Kleingedruckte und die Hunderterfelder",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Textarbeit"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 6 Vierergruppen und gibt jeder die vier Packungen mit Vorder- und Rückseite und die Namensregeln.\nErklärt ein Hunderterfeld: „100 Kästchen sind 100 ml.“\nFragt an den Tischen: „Wie heißt das Getränk? Wie viel Frucht ist darin?“\nLässt nach 18 Minuten eine Gruppe die Lösung an der Tafel zeigen.",
+    "kinder": "Lesen die Rückseiten und suchen den Namen.\nFärben 100, 50, 6 und 0 Kästchen und füllen die Tabelle.\nVergleichen mit der Vermutung: „C hat ja fast nichts!“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Packungen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Namensregeln"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt Seite 1"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte in Orange"
+     }
+    ],
+    "kommentar": "Das Feld macht Prozente sichtbar, ohne zu rechnen. Aus 6 Kästchen wird sichtbar, wie wenig das ist.",
+    "auftrag": [
+     "18 Minuten",
+     "Lest die Rückseiten, färbt die Felder und füllt die Tabelle.",
+     "In Vierergruppen",
+     "Namensregeln und Tafelzeichnung eines Feldes",
+     "Fertig, wenn vier Felder und vier Zeilen stimmen.",
+     "Vergleich mit der Nachbargruppe",
+     "Blatt, Aufgabe 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest Namen und Fruchtgehalt auf den Rückseiten ab, färbt danach die Felder und schreibt die Namen ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet aus, wie viel Fruchtsaft in 200 ml steckt, und begründet die Antwort."
+     }
+    ]
+   },
+   {
+    "phase": "Werbewörter und Zucker prüfen",
+    "min": 13,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Heißt ohne Zuckerzusatz, dass kein Zucker drin ist?“\nLässt die Gruppen die Werbewörter mit den Zutaten vergleichen.\nSagt: „Wer fertig ist, bearbeitet die Aufgaben 5 und 6 auf der zweiten Seite.“\nLegt Würfelzucker vor: 3 Würfel für 9 g.\nFragt: „Was hat die Zitronensäure damit zu tun?“ und erklärt: Saures lässt Süßes weniger süß schmecken.",
+    "kinder": "Suchen in den Zutaten: „In A ist nur Orangensaft.“\nAntworten: „Der Saft hat trotzdem Zucker.“\nLegen 3 Würfel neben Packung A, B und D, 2 neben C.\nVermuten: „Mehr Frucht heißt nicht weniger Zucker.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Packungen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 12 Stück Würfelzucker"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt Seite 1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Werbewort und Zutat werden direkt nebeneinandergestellt. Die Würfel machen die Angabe in Gramm greifbar.",
+    "auftrag": [
+     "13 Minuten",
+     "Prüft ein Werbewort und legt Zuckerwürfel dazu.",
+     "In Vierergruppen",
+     "Würfelzucker und die Regel 1 Würfel = 3 g",
+     "Fertig, wenn zu jeder Packung Würfel liegen.",
+     "Eine Gruppe erklärt ihr Werbewort",
+     "Rückseiten der Packungen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt die Würfel für eine Packung mit der Regel 1 Würfel = 3 g."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt Aufgabe 4 und erklärt der Gruppe, warum „ohne Zuckerzusatz“ nicht zuckerfrei ist."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Saft oder Sprudel",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft Zahlen: „100“ (ganz groß machen), „50“ (halb), „6“ (ganz klein), „0“ (hinsetzen).",
+    "kinder": "Machen die Größe zur Zahl mit dem Körper.",
+    "medien": [],
+    "kommentar": "Die vier Anteile werden mit Bewegung verankert. Danach ist wieder Konzentration nötig."
+   },
+   {
+    "phase": "Ein ehrliches Etikett",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Teilt die Packungen auf 12 Paare auf: je 3 Paare für A, B, C und D.\nSagt: „Die Orange ist so groß, wie viel Frucht drin ist.“\nFragt: „Wie zeigt ihr 6 %? Was schreibt ihr ehrlich darauf?“\nHängt die fertigen Etiketten neben die Packungsbilder.",
+    "kinder": "Entwerfen Zeichnung und Angaben.\nSchreiben einen Satz, der nicht täuscht.\nHängen ihr Etikett auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Etikett"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte, Kreppband"
+     }
+    ],
+    "kommentar": "Selbst zu gestalten zwingt zum Entscheiden, was ehrlich ist. Die Bildgröße muss zum Anteil passen.",
+    "auftrag": [
+     "18 Minuten",
+     "Zeichnet ein ehrliches Etikett.",
+     "Zu zweit",
+     "Tabelle vom Blatt und die Namensregeln",
+     "Fertig, wenn Name, Anteil, Zucker und Bild da sind.",
+     "Das Nachbarpaar prüft die Bildgröße",
+     "Unser ehrliches Etikett"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Arbeitet an Packung A oder D, wo ganz viel oder gar keine Frucht drin ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Arbeitet an B oder C, zeichnet den Anteil genau und schreibt einen ehrlichen Werbesatz."
+     }
+    ]
+   },
+   {
+    "phase": "Museumsgang",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Gibt jedem Kind zwei Klebezettel und die Satzanfänge.\nLässt die Gruppen 2 Minuten je Station wandern und zuerst schauen, dann schreiben.\nSammelt zum Schluss zwei Zettel und liest sie vor.",
+    "kinder": "Vergleichen die Etiketten mit den Originalen.\nSchreiben, was sie jetzt anders wählen oder verdünnen würden.\nKleben die Zettel dazu.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfänge"
+     },
+     {
+      "typ": "frei",
+      "name": "48 Klebezettel"
+     }
+    ],
+    "kommentar": "Beim Vergleich wird aus dem Wissen eine eigene Entscheidung. Schriftliche Zettel geben jedem Kind eine Stimme.",
+    "auftrag": [
+     "14 Minuten",
+     "Schaut euch die Etiketten an und schreibt zwei Zettel.",
+     "In Vierergruppen, Stationen im Uhrzeigersinn",
+     "Satzanfänge",
+     "Fertig, wenn zwei Zettel kleben.",
+     "Zwei Zettel werden vorgelesen",
+     "Ausstellung"
+    ]
+   },
+   {
+    "phase": "Reflexion: Sieht man es von vorn?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Hängt die Reihenfolge vom Einstieg neben die Lösung: „Was hat euch getäuscht?“\nFragt: „Woran prüft ihr beim nächsten Einkauf?“\nSagt deutlich: „Jede Getränkewahl ist erlaubt. Wer Saft mag, mischt ihn mit Wasser: 1 Teil Saft, 3 Teile Wasser.“\nDaumenprobe: „Ich finde den Fruchtanteil auf der Packung.“",
+    "kinder": "Vergleichen: „Die größte Orange war die Limo.“\nAntworten: „Auf der Rückseite, beim Namen und beim Zucker.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Vergleich mit der Vermutung zeigt den Lerngewinn. Die Wahl bleibt beim Kind, ohne Bewertung."
+   }
+  ],
+  "material": "je Gruppe (6 Gruppen): 1 Satz Packungskarten mit Rückseite, 12 Stück Würfelzucker\nBuntstifte, Kreppband, 48 Klebezettel\nAnsehbar, nicht nötig: eine leere echte Saftflasche",
+  "notizen": "Plan B\n– Zeit knapp: Museumsgang auf zwei Stationen kürzen, Aufgabe 3 mündlich.\n– Echte Packungen mitbringen ist möglich. Werte dann vorher prüfen und nicht gegeneinander ausspielen.\nErwartetes Ergebnis\n– Fruchtanteil 100, 50, 6 und 0 %. Zucker 9, 9, 6 und 9 g je 100 ml.\n– „Ohne Zuckerzusatz“ ist nicht zuckerfrei.\nSicherheit\n– Zuckerwürfel werden nicht gegessen. Nichts wird gekostet.\nOrganisation\n– Die Markennamen sind erfunden. Keine echten Marken bewerten.",
+  "sachanalyse": "Namen und Fruchtanteil\n– Mindest-Fruchtanteil: Limonade 0 %, Fruchtsaftgetränk 6 %, Fruchtnektar 25 %, Fruchtsaft 100 % [[lef 39]]\n– „100 Prozent Frucht“ heißt: Es ist nur Fruchtsaft enthalten, aber nicht zuckerfrei [[lef 39]]\n– Auch ohne zugesetzten Zucker kann der natürliche Fruchtzucker hoch sein [[lef 39]]\n– Eine Saftschorle enthält weniger Zucker als der Saft [[lef 39]]\nZucker lesen\n– Auf der Packung steht der Zucker je 100 ml unter „davon Zucker“, ein Würfel entspricht 3 g [[mwt 5]]\n– Auf der Zutatenliste hat Zucker verschiedene Namen [[mwt 5]]\n– Säure wie Zitronensäure lässt eine große Zuckermenge weniger süß schmecken [[mwt 5]]\nBewerten\n– Limonaden und Fruchtsaftgetränke zählen in der Ernährungspyramide zu den Süßigkeiten [[cdl 1]] [[sas 11]]\n– Wer weniger Zucker isst, nimmt Süße mit der Zeit wieder stärker wahr [[cdl 1]]\n– Gewohnheiten beim Trinken werden nicht bewertet, gemeinsam werden Alternativen gesucht [[mwt 3]] [[sas 11]]",
+  "lernvoraussetzungen": "Die Kinder kennen viele Getränke aus Supermarkt und Zuhause. Prozentangaben haben sie oft gesehen, aber noch nicht gedeutet. Ein Hunderterfeld kann mit kurzer Erklärung gelesen werden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "im Hunderterraum Anzahlen darstellen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Angaben aus einem Text entnehmen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eigene Vorlieben ohne Scham äußern",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was eine große Frucht auf der Packung hat, enthält viel Frucht."
+    },
+    {
+     "t": "Ohne Zuckerzusatz heißt ohne Zucker."
+    },
+    {
+     "t": "Saure Getränke haben wenig Zucker.",
+     "b": [
+      "mwt",
+      "5"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Namensregeln als Karte und zwei einfache Packungen",
+     "art": "diff"
+    },
+    {
+     "t": "Glasrechnung und Zuckerfrage für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Nektar, Fruchtgehalt, Zutaten klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Packungskarten doppelseitig drucken",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Packungskarten doppelseitig drucken und prüfen, dass die Rückseite zur Vorderseite passt",
+    "tage": 3
+   },
+   {
+    "t": "Würfelzucker besorgen und Blätter kopieren",
+    "tage": 2
+   },
+   {
+    "t": "Hunderterfeld an die Tafel zeichnen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vier erfundene Packungen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Packung A: „Goldhain“. Pur gepresst. Ohne Zuckerzusatz.",
+      "r": "Orangensaft. Fruchtgehalt 100 %. Zutaten: Orangensaft. Davon Zucker je 100 ml: 9 g.",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2254%22%20r%3D%2216%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2254%22%20r%3D%2212%22/%3E%3Cpath%20d%3D%22M50%2042V66M38%2054h23M50%2038q4-10%2016-9%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Packung B: „Sonnenkugel“. Reich an Vitamin C!",
+      "r": "Orangennektar. Fruchtgehalt 50 %. Zutaten: Orangensaft, Wasser, Zucker. Davon Zucker je 100 ml: 9 g.",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2254%22%20r%3D%2224%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2254%22%20r%3D%2217%22/%3E%3Cpath%20d%3D%22M50%2037V71M33%2054h35M50%2030q4-10%2016-9%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Packung C: „Frischefunke“. Voll fruchtig!",
+      "r": "Orangen-Fruchtsaftgetränk. Fruchtgehalt 6 %. Zutaten: Wasser, Zucker, Orangensaft, Zitronensäure, Aroma. Davon Zucker je 100 ml: 6 g.",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2254%22%20r%3D%2233%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2254%22%20r%3D%2224%22/%3E%3Cpath%20d%3D%22M50%2030V78M26%2054h48M50%2021q4-10%2016-9%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Packung D: „Zischzack“. Sommer-Power! Saftig-frisch!",
+      "r": "Limonade mit Orangengeschmack. Fruchtgehalt 0 %. Zutaten: Wasser, Zucker, Kohlensäure, Zitronensäure, Aroma, Farbstoff. Davon Zucker je 100 ml: 9 g.",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2254%22%20r%3D%2242%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2254%22%20r%3D%2230%22/%3E%3Cpath%20d%3D%22M50%2024V84M20%2054h60M50%2012q4-10%2016-9%22/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Namensregeln",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Fruchtsaft: 100 % Frucht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fruchtnektar: mindestens 25 % Frucht. Bei Orange sind es mindestens 50 %.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fruchtsaftgetränk: mindestens 6 % Frucht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Limonade: mindestens 0 % Frucht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1 Würfelzucker = 3 g Zucker.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Klebezettel-Satzanfänge",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich wähle lieber …, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich würde verdünnen: … Teil Saft und … Teile Wasser.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Am Etikett fällt mir auf: …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Frucht in 100 ml: A 100, B 50, C 6, D 0 Kästchen.\nZucker: A 9 g (3 Würfel), B 9 g (3 Würfel), C 6 g (2 Würfel), D 9 g (3 Würfel).\nGlas mit 200 ml: Fruchtsaft A 200 ml, B 100 ml, C 12 ml, D 0 ml. Würfel A 6, B 6, C 4, D 6.\n\n„Ohne Zuckerzusatz“ heißt nicht zuckerfrei: Im Saft ist Fruchtzucker.\nDie Packungen und Markennamen sind erfunden."
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Viel Orange drauf, wenig drin?\n\nDas Bild verrät den Anteil nicht.\nDer Name auf der Rückseite schon: Saft, Nektar, Fruchtsaftgetränk, Limonade.\n\nA 100 %   B 50 %   C 6 %   D 0 %\nZucker in 100 ml: A 9 g, B 9 g, C 6 g, D 9 g\n\nMehr Frucht heißt nicht: weniger Zucker."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Werbetrick und Wahrheit",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Erfindet zu Packung C einen Satz, der verlockt, aber stimmt, und einen, der alles ehrlich sagt. Das Nachbarpaar rät, welcher welcher ist.“",
+   "kinder": "Erfinden zum Beispiel „Mit echter Orange!“ und „6 % Orangensaft, Rest Wasser, Zucker und Aroma“ und erklären den Unterschied.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Packungen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Etiketten früh hängen. Die Kinder drehen den Werbetrick selbst und erkennen ihn danach leichter. Für das Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "gegenwart": "Im Supermarkt und in der Schultasche begegnen den Kindern Getränke mit großen Früchten und starken Worten. Viertklässler wählen manches selbst und lesen die Vorderseite eher als die Rückseite.",
+   "zukunft": "Wer Kleingedrucktes prüft und Anteile deutet, kann später Zutatenlisten, Prozentangaben und Werbung beurteilen. Die Hunderterfelder bereiten die Prozentvorstellung vor.",
+   "struktur": "Der Name eines Getränks legt einen Mindestanteil an Frucht fest. Das Bild auf der Packung ist frei gewählt, der Zuckergehalt hängt nicht einfach am Fruchtanteil. Erst alle drei Angaben zusammen beschreiben das Getränk.",
+   "exemplar": "Die vier Orangengetränke stehen für Lebensmittel, bei denen Gestaltung und Inhalt auseinanderliegen. Die Frage, was vorne steht und was hinten belegt ist, passt auch zu Müsli, Joghurt und Kosmetik.",
+   "zugang": "Die Kinder raten zuerst nach dem Bild und geraten in Widerspruch zur Rückseite. Felder und Würfel machen aus Zahlen Mengen, die man sehen und legen kann.",
+   "bildung": "Die Kinder erfahren, dass sie nicht glauben müssen, was eine Verpackung verspricht, sondern nachsehen können. Sie erleben sich als Verbraucher, die wählen dürfen und Gründe haben.",
+   "reduktion": "Vier erfundene Orangengetränke ersetzen echte Marken. Vitamine, Zusatzstoffe, Preise und Verpackungsmüll bleiben weg. „Mehr Frucht heißt nicht weniger Zucker“ stimmt für diese Beispiele und wird nicht als Gesetz für alle Getränke verkauft.",
+   "lernaufgabe": "„Viel Orange auf der Packung, wenig drin? Findet es heraus und zeichnet ein Etikett, das nicht täuscht.“ Die Aufgabe führt von einer Vermutung über Belege zu einer eigenen Darstellung.",
+   "methodik": "Vermuten, belegen, prüfen, gestalten, vergleichen: Die Kinder bauen das Urteil selbst auf. Ein Museumsgang ist einem Vortrag vorzuziehen, weil die Etiketten selbst sprechen und jeder zum Original zurückschauen kann. Echte Packungen wären anschaulich, aber nicht kontrollierbar.",
+   "diff": "Alle vergleichen vier Packungen und entwerfen ein Etikett. Basis: Zahlen aus den Regeln, Würfel zählen, Packung A oder D. Erweitert: Glasrechnung, Zuckerfrage, Packung B oder C. Entschieden wird nach dem ersten Feld: Wer sicher färbt, bekommt die Glasfrage.",
+   "schwierig": "Kinder lesen „Fruchtgehalt 6 %“ als sechs Orangen: am Hunderterfeld sechs Kästchen zeigen. Saft wird für zuckerfrei gehalten: auf den Fruchtzucker hinweisen. Ein Kind schämt sich für sein Lieblingsgetränk: betonen, dass niemand bewertet wird.",
+   "momente": "Beim Ordnen: Nennt das Kind das Bild als Grund? Beim Färben: Liest es Anteile als Kästchen? Bei der Zuckerfrage: Unterscheidet es zugesetzt und enthalten? Am Etikett: Passt die Fruchtgröße zum Anteil? Im Gang: Begründet es seine Wahl?"
+  },
+  "ziele": [
+   "Der Schüler kann an vier Packungen nach dem ersten Eindruck eine Reihenfolge nach dem Fruchtgehalt vermuten.",
+   "Der Schüler kann auf den Hunderterfeldern genau den Fruchtanteil der vier Getränke darstellen.",
+   "Der Schüler kann anhand der Rückseiten mit Beleg aus dem Kleingedruckten die Werbeworte prüfen.",
+   "Der Schüler kann auf dem eigenen Etikett passend zum Fruchtanteil ein ehrliches Bild mit Angaben gestalten.",
+   "Der Schüler kann beim Museumsgang mit einer Begründung die eigene Getränkewahl diskutieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Was steckt in der Packung?",
+   "s": {
+    "titel": "Was steckt in der Packung?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Jedes Kästchen ist 1 ml. Färbe in jedem Feld so viele Kästchen, wie Frucht in 100 ml steckt.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20610%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2220%22%20y%3D%2230%22%20font-family%3D%22sans-serif%22%20font-size%3D%2224%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EPackung%20A%20%28100%20ml%29%3C/text%3E%3Cpath%20stroke-width%3D%221%22%20d%3D%22M20%2040v240M20%2040h240M44%2040v240M20%2064h240M68%2040v240M20%2088h240M92%2040v240M20%20112h240M116%2040v240M20%20136h240M140%2040v240M20%20160h240M164%2040v240M20%20184h240M188%2040v240M20%20208h240M212%2040v240M20%20232h240M236%2040v240M20%20256h240M260%2040v240M20%20280h240%22/%3E%3Ctext%20x%3D%22340%22%20y%3D%2230%22%20font-family%3D%22sans-serif%22%20font-size%3D%2224%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EPackung%20B%20%28100%20ml%29%3C/text%3E%3Cpath%20stroke-width%3D%221%22%20d%3D%22M340%2040v240M340%2040h240M364%2040v240M340%2064h240M388%2040v240M340%2088h240M412%2040v240M340%20112h240M436%2040v240M340%20136h240M460%2040v240M340%20160h240M484%2040v240M340%20184h240M508%2040v240M340%20208h240M532%2040v240M340%20232h240M556%2040v240M340%20256h240M580%2040v240M340%20280h240%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%22330%22%20font-family%3D%22sans-serif%22%20font-size%3D%2224%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EPackung%20C%20%28100%20ml%29%3C/text%3E%3Cpath%20stroke-width%3D%221%22%20d%3D%22M20%20340v240M20%20340h240M44%20340v240M20%20364h240M68%20340v240M20%20388h240M92%20340v240M20%20412h240M116%20340v240M20%20436h240M140%20340v240M20%20460h240M164%20340v240M20%20484h240M188%20340v240M20%20508h240M212%20340v240M20%20532h240M236%20340v240M20%20556h240M260%20340v240M20%20580h240%22/%3E%3Ctext%20x%3D%22340%22%20y%3D%22330%22%20font-family%3D%22sans-serif%22%20font-size%3D%2224%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EPackung%20D%20%28100%20ml%29%3C/text%3E%3Cpath%20stroke-width%3D%221%22%20d%3D%22M340%20340v240M340%20340h240M364%20340v240M340%20364h240M388%20340v240M340%20388h240M412%20340v240M340%20412h240M436%20340v240M340%20436h240M460%20340v240M340%20460h240M484%20340v240M340%20484h240M508%20340v240M340%20508h240M532%20340v240M340%20532h240M556%20340v240M340%20556h240M580%20340v240M340%20580h240%22/%3E%3C/svg%3E",
+     "ratio": 0.953,
+     "breite": 75,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Trage ein, was du auf der Rückseite findest.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Packung",
+       "Name",
+       "Frucht in %",
+       "Zucker je 100 ml"
+      ],
+      [
+       "A",
+       "[Orangensaft]",
+       "[100]",
+       "[9 g]"
+      ],
+      [
+       "B",
+       "[Orangennektar]",
+       "[50]",
+       "[9 g]"
+      ],
+      [
+       "C",
+       "[Fruchtsaftgetränk]",
+       "[6]",
+       "[6 g]"
+      ],
+      [
+       "D",
+       "[Limonade]",
+       "[0]",
+       "[9 g]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Du trinkst ein Glas mit 200 ml. Wie viel Fruchtsaft steckt bei jeder Packung darin?",
+     "loesung": "A 200 ml, B 100 ml, C 12 ml, D 0 ml.",
+     "niveau": 3,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "„Ohne Zuckerzusatz“: Ist in Packung A kein Zucker? Begründe.",
+     "loesung": "Doch. Es ist der Fruchtzucker aus den Orangen, 9 g in 100 ml.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Du mischst 1 Teil Saft aus Packung A mit 3 Teilen Wasser. Wie viel Saft ist in einem Glas mit 200 ml?",
+     "loesung": "50 ml Saft und 150 ml Wasser.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe auf, woran du beim nächsten Einkauf den Fruchtanteil prüfst.",
+     "loesung": "Ich lese auf der Rückseite den Namen des Getränks und den Fruchtgehalt.",
+     "niveau": 1,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unser ehrliches Etikett",
+   "s": {
+    "titel": "Unser ehrliches Etikett",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Zeichnet ein Etikett zu eurer Packung. Die Orange ist so groß, wie viel Frucht wirklich drin ist.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Name des Getränks",
+       ""
+      ],
+      [
+       "Fruchtgehalt",
+       ""
+      ],
+      [
+       "Zucker je 100 ml",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Unsere Zeichnung:",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "h": 105,
+     "typ": "abstand"
+    },
+    {
+     "anw": "Ein Satz, der nicht täuscht:",
+     "loesung": "Zum Beispiel für Packung D: Sprudel mit Orangengeschmack, ohne Saft.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -6,15 +6,15 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Wasservögel in Bezug auf Aussehen und Lebensweise beschreiben",
+  "grobziel": "Am Beispiel von Enten und Haubentaucher untersuchen, wie Wasservögel unter Wasser an ihr Futter kommen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th15-s-4",
-    "t": "ausgewählte Vögel beschreiben in Bezug auf"
+    "id": "th26-s-2",
+    "t": "am Beispiel eines Tieres aus ihrem Nahraum dessen Lebensbedingungen untersuchen."
    }
   },
   "kinderziel": "Heute finden wir heraus, wie Enten unter Wasser an ihr Futter kommen.",
@@ -114,17 +114,18 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt das Foto der Stockente und eine Tafelskizze: Auf dem Wasser schaut nur ein Po heraus.\nWartet und fragt dann: „Was macht die Ente da?“\nSammelt Ideen und schreibt die Forscherfrage an: Wie kommen Enten an ihr Futter?",
-    "kinder": "Betrachten Foto und Skizze und vermuten, zum Beispiel „Sie sucht Essen“ oder „Sie taucht“.\nLesen die Forscherfrage gemeinsam.",
+    "lehrer": "Zeigt das Foto der Stockente und zeichnet eine Wasserlinie an die Tafel, darüber nur ein spitzes Hinterteil.\nWartet und fragt dann: „Was macht die Ente da? Was ist unter dem Wasser?“\nSammelt Ideen und schreibt die Forscherfrage an: Wie kommen Enten an ihr Futter?\nSagt: „Am Ende könnt ihr zwei Wege zeigen und erklären.“",
+    "kinder": "Betrachten Foto und Skizze und vermuten, zum Beispiel „Sie sucht Essen“ oder „Sie taucht“.\nMalen mit dem Finger in die Luft, wo der Kopf sein könnte.\nLesen die Forscherfrage gemeinsam.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafelskizze: Po der Ente über der Wasserlinie"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Foto Stockente"
      },
      {
-      "typ": "thema",
-      "ref": "sachunterricht/wasservoegel?abschnitt=bilder",
-      "name": "Foto der Stockente aus den Bildern zum Thema"
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Forscherfrage"
      }
     ],
     "kommentar": "Das Bild ist vielen Kindern vom Teich bekannt und weckt eine Frage, die sie selbst beantworten wollen."
@@ -145,20 +146,36 @@
      1,
      3
     ],
-    "lehrer": "Erklärt zwei Wörter und macht sie vor: Gründeln heißt Kopf und Brust ins Wasser, der Bürzel ragt nach oben. Tauchen heißt ganz unter Wasser.\nZeigt Fotos: Stockente (gründelt), Reiherente und Haubentaucher (beide tauchen).\nRuft Spielansagen: „Gründeln!“ oder „Tauchen!“ und fragt: „Woran sieht man den Unterschied?“",
-    "kinder": "Sprechen die Wörter nach und zeigen mit: beim Gründeln nur den Oberkörper nach unten beugen, beim Tauchen in die Hocke gehen.\nSpielen paarweise: ein Kind sagt an, eines macht vor.\nAntworten: „Beim Gründeln bleibt der Po oben. Beim Tauchen ist die ganze Ente weg.“",
+    "lehrer": "Hängt die Wortkarten auf und macht beide Wörter vor: Gründeln heißt Kopf und Brust ins Wasser, der Bürzel ragt nach oben. Tauchen heißt ganz unter Wasser.\nZeigt Fotos: Stockente (gründelt), Reiherente und Haubentaucher (tauchen).\nGibt jedem Paar die zwei Spielkarten: „Ein Kind zieht eine Karte und sagt das Wort, das andere macht es vor. Dann wird getauscht.“\nRuft zum Schluss selbst Ansagen für alle und fragt: „Woran sieht man den Unterschied?“",
+    "kinder": "Sprechen die Wörter nach und zeigen mit: beim Gründeln nur den Oberkörper nach unten beugen, beim Tauchen in die Hocke gehen.\nSpielen zu zweit: ziehen, ansagen, vormachen.\nAntworten: „Beim Gründeln bleibt der Po oben. Beim Tauchen ist die ganze Ente weg.“",
     "medien": [
      {
-      "typ": "thema",
-      "ref": "sachunterricht/wasservoegel?abschnitt=bilder",
-      "name": "Fotos von Stockente, Reiherente und Haubentaucher"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten"
      },
      {
-      "typ": "frei",
-      "name": "Wortkarten Gründeln, Tauchen, Bürzel"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fotos"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Spielkarten"
      }
     ],
-    "kommentar": "Die Bewegung macht den Unterschied mit dem Körper spürbar. Die beiden Fachwörter werden sofort an Handlung und Bild gebunden."
+    "kommentar": "Die Bewegung macht den Unterschied mit dem Körper spürbar. Die beiden Fachwörter werden sofort an Handlung und Bild gebunden.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht eine Spielkarte, zeigt das Bild und macht die Bewegung vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt ohne Karte an und baut den Vogelnamen ein: „Die Reiherente …“"
+     }
+    ]
    },
    {
     "phase": "Übung",
@@ -176,12 +193,17 @@
      2,
      3
     ],
-    "lehrer": "Stellt das Blatt vor und liest die Vogelkarten einmal laut vor.\nFragt bei Bedarf: „Verschwindet der Vogel ganz?“\nGibt schnellen Kindern die Sternaufgabe mit dem Blässhuhn.",
+    "lehrer": "Stellt das Blatt vor und liest die Vogelkarten einmal laut vor.\nFragt bei Bedarf: „Verschwindet der Vogel ganz?“\nGibt schnellen Kindern die Sternaufgabe mit dem Blässhuhn.\nLässt nach 14 Minuten die Paare vergleichen.",
     "kinder": "Verbinden die Fotos mit den Namen, lesen die Vogelkarten und ordnen die Namen in die Tabelle ein.\nMalen eine gründelnde und eine tauchende Ente.\nVergleichen mit dem Nachbarkind.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzstreifen"
      },
      {
       "typ": "werkz",
@@ -215,23 +237,30 @@
      3,
      4
     ],
-    "lehrer": "Zeigt wieder die Tafelskizze und fragt: „Was macht die Ente jetzt, und wie weißt du das?“\nFragt: „Du stehst am Teich. Wie beobachtest du, ohne die Vögel zu stören?“ und ergänzt: Brot ist kein gutes Entenfutter.\nLässt mit dem Daumen einschätzen: „Ich kann Gründeln und Tauchen unterscheiden.“",
-    "kinder": "Antworten: „Sie gründelt, weil der Po oben bleibt.“\nNennen Regeln wie „leise sein, Abstand halten, Nester in Ruhe lassen“ und zeigen den Daumen.",
+    "lehrer": "Ergänzt mit den Kindern das Tafelbild und vergleicht die Tabelle.\nZeigt wieder die Skizze vom Anfang: „Was macht die Ente, und wie weißt du das?“\nFragt: „Du stehst am Teich. Wie beobachtest du, ohne die Vögel zu stören?“, zeigt die zwei Bilder und ergänzt: Brot ist kein gutes Entenfutter.\nLässt mit dem Daumen einschätzen: „Ich kann Gründeln und Tauchen unterscheiden.“",
+    "kinder": "Nennen für jeden Vogel die Gruppe und verbessern ihr Blatt.\nAntworten: „Sie gründelt, weil der Po oben bleibt.“\nWählen „leise schauen“ und nennen Regeln: „Abstand halten, Nester in Ruhe lassen.“\nZeigen den Daumen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafelskizze"
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
      },
      {
-      "typ": "frei",
-      "name": "Satzstreifen „Am Teich sind wir leise und halten Abstand.“"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Bilder zur Teichregel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzstreifen"
      }
     ],
     "kommentar": "Die Skizze vom Anfang zeigt den Lernzuwachs. Die Regel zum Beobachten verbindet das Wissen mit dem Verhalten draußen."
    }
   ],
-  "material": "Für die Klasse: Tafelskizze der gründelnden Ente, Fotos von Stockente, Reiherente und Haubentaucher aus den Bildern zum Thema Wasservögel, Wortkarten Gründeln, Tauchen, Bürzel, Satzstreifen mit „Beim Gründeln …“ und „Beim Tauchen …“, Satzstreifen zur Teichregel, Timer\nFür das Spiel: freie Fläche, Bildkarten „Po oben“ und „ganz unter“, zwei Bilder zur Teichregel (laufen, leise schauen)\nFür jedes Kind: Blatt „Gründeln oder tauchen?“, Buntstifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Nur eine Unterscheidung: Beim Gründeln bleibt der Bürzel über Wasser, beim Tauchen verschwindet der ganze Vogel.\n– Andere Techniken wie Stoßtauchen oder Stochern kommen nicht vor, sie passen in eine Folgestunde.\n\nDifferenzierung\n– Basis: drei Vögel, Bildkarten, Satzanfänge, Malen statt langem Schreiben.\n– Erweitert: Blässhuhn als Sonderfall, das Fachwort Bürzel, eigenes Beispiel.\n– Sprache: Die Wörter werden mit Bewegung und Bild eingeführt und bleiben sichtbar.\n\nWenn die Zeit knapp wird\n– Das Malen wird Hausaufgabe, die Tabelle wird zu zweit ausgefüllt.",
+  "material": "Je Kind 1 Blatt „Gründeln oder tauchen?“, Buntstifte\n12 Sätze Spielkarten\nTafel und Kreide\nTimer\nFür die Reserve: 12 Reservekarten",
+  "notizen": "Plan B\n– Zeit knapp: Das Malen wird Hausaufgabe, die Tabelle wird zu zweit ausgefüllt.\n– Sehr unruhige Klasse: Das Spiel läuft am Platz, die Lehrkraft sagt an.\nErwartetes Ergebnis\n– Gründeln: Stockente, Blässhuhn. Tauchen: Reiherente, Haubentaucher, Blässhuhn.\n– Regel: am Teich leise sein, Abstand halten, Nester in Ruhe lassen.\nSicherheit\n– Beim Hocken und Beugen genug Abstand zu Tischkanten.\n– Bei einem Gang an den Teich nur mit Erwachsenen ans Ufer.",
   "sachanalyse": "Gründeln\n– Beim Gründeln stecken Kopf und Vorderkörper unter Wasser, der Bürzel (Schwanzansatz) ragt senkrecht nach oben [[tpw 66–71]]\n– So fressen die Gründelenten Stockente, Löffelente, Schnatterente und Krickente, auch die Ringelgans gründelt [[tpw 66–71]]\n– Die Pfeifente weidet dagegen auf Grünflächen am Ufer [[tpw 66–71]]\nTauchen\n– Beim Tauchen verschwindet der Vogel ganz unter Wasser, Tauchenten sind zum Beispiel Tafelente, Reiherente und Eiderente [[tpw 72–77]]\n– Die Eiderente taucht über 20 Meter tief nach Muscheln und Krebsen [[tpw 72–77]]\n– Der Haubentaucher verfolgt seine Beute unter Wasser, der Zwergtaucher bleibt meist nicht länger als 20 Sekunden unten [[tpw 76–81]]\nWeitere Wege zum Futter\n– Das Blässhuhn ist ein Allesfresser und sucht tauchend, gründelnd und grasend [[tpw 88–89]]\n– Die Wasseramsel läuft auch über den Gewässergrund [[tpw 112–113]]\nBeobachten und Schützen\n– Wasservögel nie an ihren Nestern stören, sonst gefährdet man den Bruterfolg [[tpw 48]] [[tpw 51–52]]\n– Brot ist kein artgerechtes Futter für Enten und Schwäne [[berwvf]]\n– Die männliche Stockente hat im Prachtkleid einen grünen Kopf mit weißem Halsring, das Weibchen ist bräunlich [[tpw 68–69]]",
   "lernvoraussetzungen": "Viele Kinder haben schon Enten am Teich gesehen oder gefüttert und kennen das Bild vom Po, der aus dem Wasser schaut. Einfache Sätze lesen und in eine Tabelle schreiben gelingt unterschiedlich sicher.",
   "lv": {
@@ -300,6 +329,201 @@
    "Der Schüler kann mit Hilfe der Vogelkarten richtig Wasservögel den Gruppen Gründeln und Tauchen zuordnen.",
    "Der Schüler kann am Bild der gründelnden Ente in ganzen Sätzen den Unterschied zwischen Gründeln und Tauchen beschreiben.",
    "Der Schüler kann im Gespräch über das Beobachten am Teich mit einem Grund eine Regel für ruhiges Beobachten nennen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten mit Bild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Gründeln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='2 0 80 74' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 30q7-5 14 0t14 0 14 0 14 0 14 0 14 0'/><path d='M22 30Q30 22 36 6Q40 16 54 18Q62 22 62 30'/><path d='M22 30Q22 48 40 50Q60 50 62 30'/><path d='M30 46Q22 52 24 58'/><circle cx='27' cy='62' r='6'/><path d='M22 65l-9 6 12-2'/><circle cx='27' cy='61' r='1.5' fill='black'/><path d='M50 16l6-8M54 19l9-4'/></svg>"
+     },
+     {
+      "v": "Tauchen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='2 8 82 56' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 30q7-5 14 0t14 0 14 0 14 0 14 0 14 0'/><ellipse cx='42' cy='50' rx='18' ry='9' transform='rotate(20 42 50)'/><circle cx='20' cy='44' r='7'/><path d='M13 45l-9 3 10 2'/><circle cx='19' cy='42' r='1.5' fill='black'/><circle cx='62' cy='22' r='2'/><circle cx='68' cy='16' r='3'/><circle cx='60' cy='11' r='2'/></svg>"
+     },
+     {
+      "v": "Bürzel: der Po der Ente",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='2 0 80 74' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 30q7-5 14 0t14 0 14 0 14 0 14 0 14 0'/><path d='M22 30Q30 22 36 6Q40 16 54 18Q62 22 62 30'/><path d='M22 30Q22 48 40 50Q60 50 62 30'/><path d='M30 46Q22 52 24 58'/><circle cx='27' cy='62' r='6'/><path d='M22 65l-9 6 12-2'/><circle cx='27' cy='61' r='1.5' fill='black'/><path d='M50 16l6-8M54 19l9-4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fotos der Wasservögel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Stockente",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/voegel/stockente-a.webp"
+     },
+     {
+      "v": "Reiherente",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/voegel/reiherente.webp"
+     },
+     {
+      "v": "Haubentaucher",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/voegel/haubentaucher.webp"
+     },
+     {
+      "v": "Blässhuhn",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/voegel/blaesshuhn.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Spielkarten für die Paare",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Po oben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='2 0 80 74' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 30q7-5 14 0t14 0 14 0 14 0 14 0 14 0'/><path d='M22 30Q30 22 36 6Q40 16 54 18Q62 22 62 30'/><path d='M22 30Q22 48 40 50Q60 50 62 30'/><path d='M30 46Q22 52 24 58'/><circle cx='27' cy='62' r='6'/><path d='M22 65l-9 6 12-2'/><circle cx='27' cy='61' r='1.5' fill='black'/><path d='M50 16l6-8M54 19l9-4'/></svg>"
+     },
+     {
+      "v": "ganz unter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='2 8 82 56' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 30q7-5 14 0t14 0 14 0 14 0 14 0 14 0'/><ellipse cx='42' cy='50' rx='18' ry='9' transform='rotate(20 42 50)'/><circle cx='20' cy='44' r='7'/><path d='M13 45l-9 3 10 2'/><circle cx='19' cy='42' r='1.5' fill='black'/><circle cx='62' cy='22' r='2'/><circle cx='68' cy='16' r='3'/><circle cx='60' cy='11' r='2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Beim Gründeln …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Beim Tauchen …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Am Teich sind wir leise und halten Abstand.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Bilder zur Teichregel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "laut rennen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "leise schauen",
+      "r": "",
+      "bild": "zeichen:leise"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie kommen Enten an ihr Futter?\n\nGründeln: Kopf und Brust unter Wasser, der Bürzel bleibt oben.\nTauchen: Der ganze Vogel ist unter Wasser.\n\nGründeln: Stockente\nTauchen: Reiherente, Haubentaucher\nBeides: Blässhuhn"
+   },
+   {
+    "id": "k7",
+    "name": "Reservekarte: Futter ganz tief",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Das Futter liegt tief unten im See. Wer kommt hin?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 8q7-5 14 0t14 0 14 0 14 0 14 0 14 0'/><path d='M2 60h84'/><path d='M10 60q8-12 16 0zM36 60q8-12 16 0z' fill='black'/><path d='M44 16v26M36 34l8 9 8-9'/><path d='M68 24q0-8 8-8t6 8q-1 5-6 7v5'/><circle cx='76' cy='44' r='1.5' fill='black'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Futter ganz tief unten",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Gibt jedem Paar die Reservekarte: „Ganz unten im tiefen See liegen Muscheln. Wer kommt hin, die Stockente oder die Reiherente? Warum?“",
+   "kinder": "Überlegen zu zweit und zeigen mit dem Arm, wie weit die Ente reicht.\nSagen: „Die Stockente steckt nur den Kopf und die Brust hinein. Die Reiherente taucht ganz unter und kommt tiefer.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k7",
+     "name": "Reservekarte"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Blatt früh fertig ist. Die Kinder wenden die Unterscheidung auf die Wassertiefe an und merken, dass verschiedene Wege an verschiedenes Futter führen."
+  },
+  "dida": {
+   "exemplar": "Gründeln und Tauchen zeigen an zwei gut sichtbaren Bewegungen, dass Tiere am selben Teich verschieden an ihr Futter kommen. Nach diesem Muster lässt sich später fragen, wie ein Reiher, ein Eisvogel oder eine Wasseramsel das macht.",
+   "gegenwart": "Enten auf dem Dorfteich oder im Stadtpark haben die meisten Kinder dieser Klasse gesehen, und viele kennen das Bild vom Po, der aus dem Wasser ragt. Oft wird darüber gelacht, selten gefragt, was darunter geschieht.",
+   "zukunft": "Genaues Beobachten einer Bewegung und das Ordnen nach einem Merkmal brauchen die Kinder beim Bestimmen von Tieren. Später verbinden sie Nahrung, Körperbau und Lebensraum zu einem Zusammenhang.",
+   "struktur": "Die Art der Futtersuche bestimmt, wie tief ein Vogel reicht. Beim Gründeln bleibt der hintere Teil oben, deshalb ist nur das Flache erreichbar. Beim Tauchen verschwindet der Körper ganz. Das Blässhuhn zeigt, dass ein Vogel auch beides kann.",
+   "zugang": "Ein Bild, auf dem fast nichts zu sehen ist, fordert zum Vermuten heraus. Das Nachmachen mit dem eigenen Oberkörper macht aus den zwei neuen Wörtern zwei deutlich verschiedene Bewegungen.",
+   "reduktion": "Nur zwei Techniken und vier Vögel kommen vor. Stoßtauchen, Seihen und Stochern bleiben weg. Dass Gründelenten auch an der Oberfläche oder an Land fressen, wird nicht vertieft, weil die Stunde eine einzige Unterscheidung sichern soll.",
+   "methodik": "Die Bewegung kommt vor dem Lesen, damit die Vogelkarten an etwas Erlebtes anschließen. Im Partnerspiel sagt und zeigt jedes Kind selbst, statt nur auf die Lehrkraft zu schauen. Die Vogelkarten verlangen einen kleinen Schluss: Wer ganz weg ist, taucht.",
+   "diff": "Alle spielen, ordnen die Vögel und malen. Basis hat die Spielkarten mit Bild und drei Vögel. Erweitert sagt mit Vogelnamen an und bearbeitet die Sternaufgabe zum Blässhuhn. Wer die Vogelkarten ohne Stocken liest, bekommt die Sternaufgabe.",
+   "schwierig": "Gründeln wird mit Tauchen verwechselt: fragen, was man von der Ente noch sieht. Die Tabelle wird nach Namen und nicht nach Verhalten gefüllt: die passende Vogelkarte noch einmal lesen lassen. Das Spiel wird wild: nur an Ort und Stelle beugen und hocken.",
+   "bildung": "Die Kinder erfahren, dass hinter einer alltäglichen Beobachtung eine Frage steckt, die man durch genaues Hinsehen klären kann. Sie erleben auch, dass Zuschauen am Teich Rücksicht verlangt.",
+   "lernaufgabe": "„Was macht die Ente unter Wasser? Findet heraus, wer nur den Kopf hineinsteckt und wer ganz verschwindet.“ Die Aufgabe geht von etwas Unsichtbarem aus und verlangt, aus Bild, Text und Bewegung selbst einen Schluss zu ziehen.",
+   "momente": "Im Partnerspiel: Zeigt das Kind beide Bewegungen richtig, ohne abzuschauen? Am Blatt: Begründet es die Zuordnung mit dem, was man vom Vogel sieht? Beim Malen: Ist bei der gründelnden Ente der Po über der Wasserlinie?"
+  },
+  "vorher": [
+   {
+    "t": "Wortkarten, Fotos, Spielkarten, Satzstreifen und Teichbilder drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Blatt „Gründeln oder tauchen?“ kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Platz für das Partnerspiel zwischen den Tischen schaffen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -309,7 +533,8 @@
    "s": {
     "titel": "Gründeln oder tauchen?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -385,30 +610,30 @@
      ],
      "abl": {
       "voegel/stockente-a": [
+       "voegel/graureiher",
        "voegel/reiherente",
-       "voegel/blaesshuhn",
        "voegel/zwergtaucher"
       ],
       "voegel/reiherente": [
-       "voegel/teichrohrsaenger",
        "voegel/rohrammer-a",
-       "voegel/lachmoewe"
+       "voegel/hoeckerschwan",
+       "voegel/blaesshuhn"
       ],
       "voegel/haubentaucher": [
-       "voegel/graugans",
-       "voegel/kormoran",
-       "voegel/teichrohrsaenger"
+       "voegel/graureiher",
+       "voegel/fischadler",
+       "voegel/blaesshuhn"
       ]
      },
      "pos": {
-      "voegel/stockente-a": 0.8327838791626375,
-      "voegel/reiherente": 0.4350552833385585,
-      "voegel/haubentaucher": 0.6785725614686876
+      "voegel/stockente-a": 0.979145065125731,
+      "voegel/reiherente": 0.5766911065093075,
+      "voegel/haubentaucher": 0.9336926067325352
      }
     },
     {
-     "titel": "Vogelkarten",
-     "text": "Die Stockente steckt nur Kopf und Brust ins Wasser.\nDie Reiherente verschwindet ganz im Wasser.\nDer Haubentaucher jagt ganz unter Wasser.",
+     "titel": "Lies und schreibe die Namen in die Tabelle",
+     "text": "Die Stockente steckt Kopf und Brust ins Wasser. Ihr Po schaut heraus.\nDie Reiherente ist plötzlich weg. Sie sucht ganz unten Futter.\nDer Haubentaucher jagt Fische. Man sieht gar nichts mehr von ihm.",
      "stil": "info",
      "align": "links",
      "typ": "kasten"
@@ -425,13 +650,17 @@
       ],
       [
        "[Blässhuhn ★]",
-       "[Haubentaucher, Blässhuhn ★]"
+       "[Haubentaucher]"
+      ],
+      [
+       "",
+       "[Blässhuhn ★]"
       ]
      ],
-     "zl": 3,
+     "zl": 4,
      "sp": 2,
      "kopf": true,
-     "zh": 12,
+     "zh": 9,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -448,7 +677,7 @@
      "zl": 1,
      "sp": 2,
      "kopf": false,
-     "zh": 32,
+     "zh": 24,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

@@ -1,0 +1,589 @@
+{
+ "thema": "mathe/umfang-flaeche",
+ "titel": "Schwan oder Haus: Was ist größer mit denselben sieben Teilen?",
+ "kurz": "Die Kinder legen ein Haus und einen Schwan mit demselben Tangram und begründen, warum ganz verschiedene Figuren gleich groß sein können.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ebene Figuren hinsichtlich des Flächeninhaltes durch Zerlegen und Zusammensetzen untersuchen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "ebene Figuren hinsichtlich des Flächeninhaltes untersuchen (z. B. Flächeninhalt mit Einheitsflächen bestimmen und vergleichen, Flächen mit gegebenem Flächeninhalt (zer-)legen)"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Probleme mathematisch lösen"
+  ],
+  "kinderziel": "Heute finden wir heraus, ob Haus und Schwan gleich viel Platz brauchen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf den Umrissen",
+     "mass": "ohne Lücken und ohne Übereinander",
+     "inhalt": "Haus und Schwan mit allen sieben Teilen",
+     "op": "auslegen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "auf Umrissen mit eingezeichneten Teillinien",
+     "erw": "auf Umrissen ohne Linien, notfalls mit einem Tipp zu den großen Dreiecken"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Auslegen beider Figuren",
+     "mass": "in einem Weil-Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum beide Figuren gleich groß sind"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „… ist so groß wie …, weil …“",
+     "erw": "mit einer Gegenprobe zu einer Figur, der ein Teil fehlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit allen sieben Teilen",
+     "mass": "eigenständig",
+     "inhalt": "eine eigene Figur",
+     "op": "legen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Verändern von Haus oder Schwan um ein oder zwei Teile",
+     "erw": "mit einer Figur, die möglichst lang und schmal ist, und einem Satz, warum sie trotzdem gleich groß ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einzelnen Teilen",
+     "mass": "durch Übereinanderlegen",
+     "inhalt": "",
+     "op": "überprüfen",
+     "nach": "ob zwei kleine Dreiecke so groß sind wie das Quadrat"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "am Quadrat und den zwei kleinen Dreiecken mit Hilfe des Partnerkindes",
+     "erw": "selbstständig auch am Parallelogramm und am mittleren Dreieck"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer braucht mehr Platz?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt die beiden Umrisse groß und ohne Linien an die Tafel: Haus und Schwan. Wartet.\nFragt: „Welche Figur braucht mehr Platz auf dem Tisch?“\nSammelt die Vermutungen mit je einem Strich bei Haus, Schwan oder gleich.\nZeigt die sieben Teile: „Damit prüfen wir das.“\nNennt das Ziel: „Heute finden wir heraus, ob Haus und Schwan gleich viel Platz brauchen.“",
+    "kinder": "Schauen die Umrisse an.\nVermuten: „Der Schwan, weil er so hoch ist.“ „Das Haus, weil es dick ist.“\nZeigen ihre Wahl mit einem Finger: eins Haus, zwei Schwan, drei gleich.\nBenennen Dreiecke, Quadrat und das schiefe Viereck.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 große Umrisse auf Plakatpapier, 1 großes Tangram"
+     }
+    ],
+    "kommentar": "Ein hohes, schmales Tier und ein breites Haus verleiten zu verschiedenen Urteilen. Die Striche bleiben stehen, damit die Kinder am Ende ihre eigene Vermutung prüfen."
+   },
+   {
+    "phase": "Bearbeitung: Auslegen",
+    "min": 16,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt: Jedes Teil wird ganz auf den Umriss gelegt, kein Teil bleibt übrig, keines liegt doppelt. Das schiefe Viereck darf man auch umdrehen.\nVerteilt je Paar ein Tangram und Blatt „Haus und Schwan mit Linien“ (Basis) oder „ohne Linien“ (Erweitert).\nGibt das Ziel vor: Kind A legt das Haus, Kind B hilft, dann umgekehrt beim Schwan.\nGibt Paaren ohne Linien nach 6 Minuten den Tipp: „Die zwei großen Dreiecke bilden das Dach.“ Wer dann noch feststeckt, bekommt das Blatt mit Linien.",
+    "kinder": "Schauen zu und sagen die Regel nach.\nHolen ihr Material und suchen die großen Teile zuerst.\nLegen das Haus, räumen die Teile ab und legen dann den Schwan mit denselben Teilen.\nRufen die Lehrkraft, wenn nichts passt, und erhalten einen Tipp.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 ausgeschnittenes Tangram im Umschlag"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild und Tipps"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Dieselben sieben Teile wandern vom Haus zum Schwan. Das Abräumen zwischen den Figuren macht sichtbar, dass nichts dazukommt und nichts wegfällt.",
+    "auftrag": [
+     "16 Minuten",
+     "Lege das Haus aus, dann den Schwan.",
+     "Zu zweit, abwechselnd legen",
+     "Linien auf dem Blatt oder Tipp zum Dach",
+     "Fertig, wenn Haus und Schwan vollständig sind.",
+     "Partnerkind schaut: keine Lücke, nichts übereinander.",
+     "Haus und Schwan legen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Blatt „Haus und Schwan“ mit Teillinien: jedes Teil auf sein Feld legen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Blatt „Haus und Schwan für Profis“ ohne Linien. Nach 6 Minuten Tipp zum Dach, wer dann feststeckt, wechselt zum Blatt mit Linien."
+     }
+    ]
+   },
+   {
+    "phase": "Vertiefung: Eigene Figur und kleine Probe",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Legt nun eine eigene Figur. Alle sieben Teile, die Teile berühren sich.“\nGibt jedem Paar, das fertig ist, die Prüffrage: „Sind zwei kleine Dreiecke so groß wie das Quadrat? Legt sie übereinander.“\nGeht herum und fragt: „Ist deine Figur größer oder kleiner als das Haus?“",
+    "kinder": "Legen eigene Figuren, zum Beispiel ein Boot oder eine Kerze.\nLegen die zwei kleinen Dreiecke auf das Quadrat und sehen: Sie passen genau.\nAntworten: „Gleich, denn wir haben dieselben Teile.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Tangrams"
+     }
+    ],
+    "kommentar": "Die eigene Figur überträgt die Entdeckung auf jede Form. Die Probe mit den kleinen Dreiecken zeigt Flächengleichheit auch bei zwei verschiedenen Teilen.",
+    "auftrag": [
+     "8 Minuten",
+     "Legt eine eigene Figur mit allen Teilen.",
+     "Zu zweit",
+     "Haus oder Schwan als Startpunkt verändern",
+     "Fertig, wenn die Figur aus 7 Teilen besteht.",
+     "Zählt gemeinsam die Teile nach.",
+     "Eigene Figur und Probe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Haus oder Schwan verändern, indem ein oder zwei Teile umgelegt werden. Zwei kleine Dreiecke auf das Quadrat legen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine möglichst lange, schmale Figur legen. Die kleinen Dreiecke auch auf das Parallelogramm und das mittlere Dreieck legen."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Ausstellungsschilder",
+    "min": 7,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Schreiben",
+     "Galeriegang"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jedem Kind ein Schild und liest den Satz vor: „Meine Figur ist so groß wie das Haus, weil …“\nLässt die eigenen Figuren auf den Tischen liegen und die Schilder danebenlegen.\nFührt im Galeriegang: „Seht euch zwei Figuren an. Sind sie gleich groß? Woran seht ihr das?“",
+    "kinder": "Ergänzen den Satz, zum Beispiel „… weil sie alle 7 Teile hat.“\nGehen leise herum, lesen zwei Schilder und zählen die Teile nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schilder zum Ausfüllen"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Stifte, die gelegten Figuren"
+     }
+    ],
+    "kommentar": "Der Satz verlangt das Warum in Kinderworten. Beim Rundgang prüfen die Kinder fremde Figuren und sehen, dass die Form sehr verschieden sein kann."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Kehrt zu den Strichen vom Anfang zurück: „Wer hatte recht?“\nLegt eine Figur aus sechs Teilen (ein kleines Dreieck fehlt) neben ein vollständiges Haus: „Auch so groß?“\nFragt: „Eine Figur ist sehr lang. Ist sie deshalb größer?“\nLässt mit dem Daumen zeigen: „Ich kann erklären, warum zwei Figuren gleich groß sind.“",
+    "kinder": "Antworten: „Gleich, denn dieselben Teile.“\nSagen: „Nein, da fehlt ein Dreieck, die Figur ist kleiner.“\nAntworten: „Nein, wenn alle Teile da sind, ist sie genauso groß.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 gelegtes Haus und 1 Figur, der ein kleines Dreieck fehlt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Gegenprobe mit dem fehlenden Teil zeigt, dass „alle Teile gleich“ der Grund ist und nicht die Form. Die lange Figur räumt den Irrtum vom Anfang aus."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 1 Tangram aus Karton, vorher aus der Vorlage geschnitten (6 Ausdrucke, je 2 Tangrams), in einem Umschlag\nBlätter „Haus und Schwan mit Linien“ für Basispaare, „ohne Linien“ für Erweitertpaare und einige Ersatzblätter mit Linien. Alle Blätter in 100 % drucken\nLehrkraft: großes Tangram, 2 Umrisse auf Plakatpapier, eine Figur aus sechs Teilen\n24 Stifte",
+  "notizen": "Organisation\n– Gezählt und gemessen wird in der Stunde nicht. Sprache: „so groß wie“, „mehr Platz“, „dieselben Teile“.\n– Druckt man nicht in 100 %, passen Tangram und Umrisse nicht zueinander.\nErwartete Ergebnisse\n– Haus: die zwei großen Dreiecke bilden das Dach. Andere richtige Lagen sind möglich.\n– Zwei kleine Dreiecke decken das Quadrat genau.\nPlan B\n– Zeit knapp: eigene Figur ohne Teilevergleich, der Galeriegang entfällt, zwei Kinder lesen ihren Satz vor.\nSicherheit\n– Die Teile sind fertig ausgeschnitten, im Unterricht wird keine Schere gebraucht.",
+  "sachanalyse": "Flächen vergleichen\n– Flächen lassen sich zu flächengleichen Figuren zusammensetzen, etwa durch Falten oder Zerschneiden [[pkcwfl]]\n– Zerlegt man Flächen in vergleichbare Teilfiguren, kann man sie vergleichen [[pkcwfl]]\n– Erste Erfahrungen wie das Zerlegen mit dem Tangram gehören in die Grundschule [[mskfl 21]]\n\nGröße und Form\n– Der Flächeninhalt sagt, wie groß eine Fläche ist, aber nichts über ihre Form [[lisumgm 8]]\n– Kinder urteilen manchmal nach der Form, zum Beispiel gilt ihnen eine lange, schmale Fläche als nicht groß [[mskfl 23]]\n\nWege zum Vergleich\n– Neben dem Aufeinanderlegen kann man Figuren auslegen, falten oder zerschneiden [[lisarf]]\n– Als Stufen bieten sich direktes Vergleichen, Zerlegen und erst dann Auslegen mit Einheitsquadraten an [[pkcwfl]]\n– Für Flächen gibt es in der Regel kein Messgerät wie Zollstock oder Waage, der Begriff bleibt leicht abstrakt [[mskfl 21]]",
+  "lernvoraussetzungen": "Die Kinder kennen Dreieck und Viereck, haben schon Formen gelegt und gepuzzelt und können kurze Sätze schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Teile drehen und wenden, bis sie passen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Dreieck und Quadrat benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "einen Satz mit „weil“ aufschreiben",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder halten die hohe oder lange Figur für größer, weil sie weiter reicht.",
+     "b": [
+      "mskfl",
+      "23"
+     ]
+    },
+    {
+     "t": "Manche Kinder glauben, die Größe ändere sich, sobald die Teile anders liegen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Blatt mit Teillinien für Basispaare",
+     "art": "diff"
+    },
+    {
+     "t": "Umrisse ohne Linien und Tipp zum Dach für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang für das Schild an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Tangrams ausschneiden und je Paar in einen Umschlag legen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann auf den Umrissen ohne Lücken und ohne Übereinander Haus und Schwan mit allen sieben Teilen auslegen.",
+   "Der Schüler kann nach dem Auslegen beider Figuren in einem Weil-Satz begründen, warum beide Figuren gleich groß sind.",
+   "Der Schüler kann mit allen sieben Teilen eigenständig eine eigene Figur legen.",
+   "Der Schüler kann an einzelnen Teilen durch Übereinanderlegen überprüfen, ob zwei kleine Dreiecke so groß sind wie das Quadrat."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schilder zum Ausfüllen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Meine Figur ist so groß wie das Haus, weil\n\n____________________\n\n____________________",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild und Tipps",
+    "art": "text",
+    "text": "Haus oder Schwan: Wer braucht mehr Platz?\n\nHaus ___     Schwan ___     gleich ___\n\nTipp zum Haus: Die zwei großen Dreiecke bilden das Dach.\nPasst ein Teil nicht, darf man das schiefe Viereck umdrehen.\n\nMerksatz: Aus denselben Teilen gelegt heißt gleich groß.\n\nWert der Teile in kleinen Dreiecken (Reserve):\ngroßes Dreieck 4, mittleres 2, Quadrat 2, Parallelogramm 2, kleines Dreieck 1. Zusammen 16."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie viele kleine Dreiecke?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Setzt zwei Paare zusammen, so haben sie vier kleine Dreiecke: „Wie viele kleine Dreiecke braucht man für jedes Teil? Legt sie darauf.“\nFragt zum Schluss: „Wie viele sind das für das ganze Haus?“",
+   "kinder": "Legen kleine Dreiecke auf jedes Teil: großes Dreieck 4, mittleres Dreieck, Quadrat und Parallelogramm je 2.\nZählen zusammen: 4 und 4 und 2 und 2 und 2 und 1 und 1 sind 16.\nSagen: „Der Schwan ist auch 16 kleine Dreiecke groß, es sind dieselben Teile.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "2 Tangrams je Gruppe"
+    },
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Werte der Teile"
+    }
+   ],
+   "kommentar": "Aus dem Vergleich „gleich groß“ wird eine Zahl mit einer Einheit. Das bereitet das Messen vor. Lohnt sich für Klassen, die früh eigene Figuren gelegt haben."
+  },
+  "dida": {
+   "gegenwart": "Zweitklässler legen und puzzeln gern und streiten, wer das größere Bild gebaut hat. Meist gewinnt, was höher oder länger aussieht. Mit dem Tangram können sie diesen Eindruck an eigenen Figuren überprüfen.",
+   "zukunft": "Zerlegen und neu Zusammensetzen ist der Weg, auf dem die Kinder später Flächen von zusammengesetzten Figuren bestimmen. Die Einsicht, dass Umlegen die Größe nicht ändert, trägt auch das Messen mit Einheitsquadraten.",
+   "struktur": "Zwei Figuren sind gleich groß, wenn sie aus denselben Teilen ohne Lücke und ohne Übereinander bestehen. Die Lage der Teile bestimmt die Form, aber nicht die Größe. Fehlt ein Teil, ist die Figur kleiner.",
+   "exemplar": "Haus und Schwan stehen für alle Figuren, die man durch Umlegen ineinander verwandeln kann. Sie sind gewählt, weil sie sehr verschieden aussehen: breit mit Dach und hoch mit langem Hals.",
+   "zugang": "Die Frage, ob Haus oder Schwan mehr Platz braucht, entscheidet jedes Kind zuerst nach dem Blick. Die sieben Teile in der Hand machen die Prüfung möglich, ohne zu rechnen oder zu messen. Wer beide Figuren mit demselben Satz Teile legt, erlebt die Antwort.",
+   "reduktion": "Verglichen wird nur durch Zerlegen und Zusammensetzen. Zahlen, Einheiten und Umfang bleiben weg, das Wort Flächeninhalt ersetzt „so groß wie“ und „mehr Platz“. Die Teile sind vorgeschnitten, damit ungenaues Schneiden die Gleichheit nicht verfälscht.",
+   "methodik": "Beide Figuren nacheinander mit einem einzigen Tangram je Paar zu legen ist Absicht: Niemand kann meinen, für den Schwan seien andere oder mehr Teile nötig. Erst nach dem Auslegen kommt die eigene Figur, die die Entdeckung überträgt. Das Schild verlangt die Begründung schriftlich, die Gegenprobe in der Reflexion prüft, ob „dieselben Teile“ wirklich verstanden ist.",
+   "diff": "Alle legen beide Figuren und ergänzen den Satz. Basis hat das Blatt mit Teillinien und verändert für die eigene Figur nur ein oder zwei Teile. Erweitert legt ohne Linien, baut eine lange schmale Figur und vergleicht einzelne Teile. Die Lehrkraft gibt das Linienblatt, sobald ein Paar nach dem Tipp zum Dach nicht weiterkommt.",
+   "schwierig": "Das schiefe Viereck passt nicht: Es umdrehen lassen. Ein Kind hält den hohen Schwan für größer: Beide Male die Teile einzeln zählen und dieselben wiedererkennen lassen. Teile liegen übereinander: Mit dem Finger über die Figur streichen und die Kante suchen."
+  },
+  "vorher": [
+   {
+    "t": "Tangrams auf Karton drucken, ausschneiden und je Paar in einen Umschlag legen",
+    "tage": 3
+   },
+   {
+    "t": "Haus und Schwan selbst einmal mit den geschnittenen Teilen auslegen",
+    "tage": 2
+   },
+   {
+    "t": "Blätter in 100 % drucken, 2 Umrisse auf Plakatpapier zeichnen, Schilder schneiden",
+    "tage": 1
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Haus und Schwan mit Linien",
+   "s": {
+    "titel": "Haus und Schwan",
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "text": "Lege das **Haus** mit allen 7 Teilen aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 596' width='720' height='596'%3E%3Cpolygon points='360,15 77,298 360,298' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='643,298 360,15 360,298' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='360,439 219,581 501,581' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='219,581 360,439 219,439' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='501,581 360,439 360,298 501,439' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='360,298 501,439 501,298' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='219,439 360,439 360,298 219,298' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpath d='M360,15L77,298M77,298L219,298M596,251L643,298M549,204L596,251M549,204L407,62M360,15L407,62M501,298L643,298M219,581L501,581M219,581L219,298M501,581L501,298' stroke='%23111' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E",
+     "ratio": 0.8273,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "text": "Lege den **Schwan** mit allen 7 Teilen aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 730' width='720' height='730'%3E%3Cpolygon points='210,115 310,215 410,115 310,15' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='110,215 310,215 210,115' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='110,215 110,415 310,215' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='210,715 610,715 410,515' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='110,615 110,415 210,315 210,515' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='210,315 210,715 410,515' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='210,715 210,515 110,615' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpath d='M410,115L210,315M410,115L310,15M310,15L110,215M110,215L110,615M210,715L610,715M610,715L210,315M110,615L210,715' stroke='%23111' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E",
+     "ratio": 1.0139,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Haus und Schwan ohne Linien",
+   "s": {
+    "titel": "Haus und Schwan für Profis",
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "text": "Lege das **Haus** mit allen 7 Teilen aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 596' width='720' height='596'%3E%3Cpolygon points='360,15 77,298 360,298' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='643,298 360,15 360,298' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='360,439 219,581 501,581' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='219,581 360,439 219,439' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='501,581 360,439 360,298 501,439' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='360,298 501,439 501,298' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='219,439 360,439 360,298 219,298' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpath d='M360,15L77,298M77,298L219,298M596,251L643,298M549,204L596,251M549,204L407,62M360,15L407,62M501,298L643,298M219,581L501,581M219,581L219,298M501,581L501,298' stroke='%23111' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E",
+     "ratio": 0.8273,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "text": "Lege den **Schwan** mit allen 7 Teilen aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 730' width='720' height='730'%3E%3Cpolygon points='210,115 310,215 410,115 310,15' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='110,215 310,215 210,115' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='110,215 110,415 310,215' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='210,715 610,715 410,515' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='110,615 110,415 210,315 210,515' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='210,315 210,715 410,515' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='210,715 210,515 110,615' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpath d='M410,115L210,315M410,115L310,15M310,15L110,215M110,215L110,615M210,715L610,715M610,715L210,315M110,615L210,715' stroke='%23111' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E",
+     "ratio": 1.0139,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Tangram-Vorlage",
+   "s": {
+    "titel": "Tangram zum Ausschneiden",
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "text": "Auf Karton drucken, an den Linien zerschneiden.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 830' width='720' height='830'%3E%3Cpolygon points='560,5 160,5 360,205' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='160,5 160,405 360,205' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='160,405 360,405 260,305' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='260,305 360,405 460,305 360,205' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='460,305 460,105 360,205' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='560,405 560,205 360,405' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='460,305 460,105 560,5 560,205' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpath d='M560,5L160,5M160,5L160,405M160,405L560,405M560,405L560,5' stroke='%23111' stroke-width='6' stroke-linecap='round'/%3E%3Cpolygon points='560,425 160,425 360,625' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='160,425 160,825 360,625' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='160,825 360,825 260,725' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='260,725 360,825 460,725 360,625' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='460,725 460,525 360,625' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='560,825 560,625 360,825' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='460,725 460,525 560,425 560,625' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpath d='M560,425L160,425M160,425L160,825M160,825L560,825M560,825L560,425' stroke='%23111' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E",
+     "ratio": 1.1528,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  }
+ ]
+}

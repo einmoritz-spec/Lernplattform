@@ -115,12 +115,22 @@
      "Stummer Impuls"
     ],
     "tz": [],
-    "lehrer": "Stellt eine zugebundene Kiste in die Mitte und klopft darauf.\nLiest vor: „In der Kiste liegt der Werkstattschlüssel. Wer ihn bekommt, darf im Werkraum arbeiten. Die Kiste öffnet sich nur mit einem Wort. Sechs Rätsel verraten je einen Buchstaben.“\nZeigt die sechs Stationen, verteilt Pläne und Klebezettel und erklärt die Rollen.",
+    "lehrer": "Stellt eine zugebundene Kiste in die Mitte und klopft darauf.\nLiest die Kistengeschichte vor.\nZeigt die sechs Stationen, verteilt Pläne und Klebezettel und erklärt die Rollen.",
     "kinder": "Schauen und raten, was in der Kiste ist.\nHören die Regel: „Gehen, nicht rennen. Nur anschauen, nichts anfassen außer den Karten.“\nVerteilen in der Vierergruppe: Vorleser, Zeiger, Antwortprüfer, Zeitwächter.",
     "medien": [
      {
       "typ": "frei",
       "name": "Kiste mit Pappschlüssel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Kistengeschichte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
      }
     ],
     "kommentar": "Das Ziel des Rätselwegs ist von Anfang an sichtbar. Die Rollen geben jedem Kind an jeder Station eine Aufgabe."
@@ -171,6 +181,16 @@
      "Fertig, wenn alle sechs Kästchen voll sind.",
      "Ergibt sich ein sinnvolles Wort?",
      "Plan und Lösungswort"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Setzt die vier Zeichen als Klebezettel in den Plan. Das Vorlesekind liest die Karte, an Station 3 wird am Bild gezeigt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet die Zeichen selbst, begründet, warum die anderen Antworten gefährlich sind, und beginnt eine eigene Rätselkarte."
+     }
     ]
    },
    {
@@ -193,6 +213,11 @@
      {
       "typ": "frei",
       "name": "Kiste, Pappschlüssel, Blatt b2 groß"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen der Rätsel"
      }
     ],
     "kommentar": "Jede Antwort wird mit Grund gesichert. So bleibt kein falsches Wissen stehen, auch wenn eine Gruppe geraten hat."
@@ -248,8 +273,8 @@
     "kommentar": "Der eigene Satz macht aus der Regel eine begründete Haltung. Die Kinderrätsel zeigen, was schon sicher verstanden ist."
    }
   ],
-  "material": "Je Kind: Blatt „Unser Sicherheitsplan“ (vorher Wände, Türen und Tische in den Rahmen der Vorlage einzeichnen, dann kopieren), Bleistift\nBasis: vier Klebezettel mit den Zeichen (grüner Pfeil, grünes Kreuz, rotes F, grünes T); Erweitert: grüner und roter Stift\nSechs Stationen mit je einer Rätselkarte aus Blatt b2; Station 3 zusätzlich das Fehlerbild; Station 1 grünes Fluchtwegzeichen; Station 2 am echten Verbandkasten\nKiste mit Band, ein Pappschlüssel (etwa 30 cm)\nTimer, Fluchtplan der Schule",
-  "notizen": "Didaktischer Schwerpunkt\n– Wissen, wo etwas ist und was man tut: vorher, bei einem Unfall, danach. Umgang mit Schere und Werkzeug ist Thema der anderen Stunde.\n– Die Werkraumordnung der Schule aushängen und am Ende darauf zeigen.\nLösungen und Aufbau\n– Station 1 S, 2 I, 3 C, 4 H, 5 E, 6 R: zusammen SICHER.\n– Stationen im Uhrzeigersinn stellen. Gruppe 1 beginnt an Station 1, Gruppe 2 an Station 2 und so weiter.\n– Gibt es kein Notfalltelefon im Raum, sagt Station 2, wo das nächste ist; das Zeichen kommt an den Türrand.\n– Fehlerbild: offene Schere, die über den Tischrand ragt; offene umgekippte Flasche; Ranzen vor der Fluchtwegtür.\nDifferenzierung\n– Basis: Zeichen als Klebezettel, Vorleser der Gruppe, das Fehlerbild statt langer Texte, Satzanfang.\n– Erweitert: Zeichen selbst zeichnen, falsche Antworten begründen und eine eigene Rätselkarte schreiben.\nSicherheit\n– Vor der Stunde prüfen: Fluchtweg frei, Werkzeuge und Maschinen weggeschlossen.\n– An den Stationen wird nur geschaut. Feuerlöscher und Verbandkasten werden nicht geöffnet.\n– Den Fluchtweg nur mit angekündigter Übung gehen und die Schulleitung vorher informieren.\nWenn die Zeit knapp wird\n– Die eigene Rätselkarte als Hausaufgabe, den Fluchtweg nur bis zur Werkraumtür gehen.",
+  "material": "Je Kind: Blatt „Unser Sicherheitsplan“, Bleistift\nBasis: je Kind 4 Klebezettel mit Zeichen; Erweitert: grüner und roter Stift\nSechs Stationen mit je 1 Rätselkarte, Station 3 mit dem Fehlerbild, Station 1 am grünen Fluchtwegzeichen, Station 2 am Verbandkasten\n1 Kiste mit Band, 1 Pappschlüssel (etwa 30 cm), Timer, Fluchtplan der Schule, ausgehängte Werkraumordnung",
+  "notizen": "Erwartete Ergebnisse\n– Die Buchstaben ergeben SICHER.\n– Auf dem Plan stehen Fluchtweg, Verbandkasten, Feuerlöscher und Notfalltelefon dort, wo sie wirklich sind.\n\nSicherheit\n– An den Stationen wird nur geschaut. Feuerlöscher und Verbandkasten werden nicht geöffnet.\n– Der Gang zum Sammelplatz ist als Übung angekündigt.\n\nOrganisation\n– Gruppe 1 beginnt an Station 1, Gruppe 2 an Station 2 und so weiter.\n– Fehlt das Notfalltelefon oder der Feuerlöscher im Raum, steht auf der Karte, wo das nächste ist. Das Zeichen kommt an den Türrand.\n\nPlan B\n– Wird die Zeit knapp, gehen alle den Fluchtweg nur bis zur Werkraumtür. Die eigene Rätselkarte wird Hausaufgabe.",
   "sachanalyse": "Vorher wissen\n– Die Kinder kennen Löscheinrichtungen, Fluchtwege und den Standort von Verbandkasten und Notfalltelefon, unterwiesen wird zu Beginn jedes Halbjahres [[kmbwte 1, 2]]\n– Löschgeräte und Verbandkästen müssen griffbereit sein und regelmäßig geprüft werden [[risu]]\n– Fluchtwege und Einrichtungen zur Brandbekämpfung werden freigehalten [[swk 36]]\nWährend und nach der Arbeit\n– Schmuck und Schals werden abgelegt, Kordeln gesichert und lange Haare zusammengebunden, damit sich nichts in Maschinen verfängt [[risu]] [[kmbwte 2, 3]]\n– Holzstaub wird aufgesaugt, nur Späne und grobe Stücke werden gekehrt, Staub darf nicht abgeblasen werden [[risu]] [[kmbwte 2, 3]]\n– Eine österreichische Beispielordnung verlangt, eine Verletzung sofort den Lehrkräften zu melden [[oot 33]]\nWenn etwas passiert\n– Auch kleinere Unfälle werden mit Grund, Hergang und Art der Verletzung in einem Verbandbuch festgehalten [[ukbdok]]\n– Der Eintrag kann später ein Hinweis auf den Unfallzusammenhang sein [[ukbdok]]",
   "lernvoraussetzungen": "Die Kinder waren schon im Werkraum oder kennen ihn vom Zeigen. Regeln zum Verhalten im Schulhaus und bei Alarm sind ihnen bekannt. Einen Raum als Plan von oben zu lesen, haben sie im Unterricht geübt.",
   "lv": {
@@ -311,7 +336,107 @@
    "Die Schülerinnen und Schüler können an den Rätselkarten mit einem Grund sicheres Verhalten vor, bei und nach der Arbeit auswählen.",
    "Die Schülerinnen und Schüler können mit dem Werkraumplan vollständig die Sicherheitsorte eintragen.",
    "Die Schülerinnen und Schüler können am Beispiel des Unfalls und des Fluchtwegs in eigenen Sätzen begründen, warum man Unfälle sofort meldet und den Fluchtweg frei hält."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Kistengeschichte",
+    "art": "text",
+    "text": "In der Kiste liegt der Werkstattschlüssel.\nWer ihn bekommt, darf im Werkraum arbeiten.\nDie Kiste öffnet sich nur mit einem Wort.\nSechs Rätsel verraten je einen Buchstaben."
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Vorleser",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zeiger",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Prüfer",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zeitwächter",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen der Rätsel",
+    "art": "text",
+    "text": "Station 1: S. Der Fluchtweg bleibt immer frei.\nStation 2: I. Die Orte muss man schon vorher kennen.\nStation 3: C. Drei Fehler: offene Schere über der Tischkante, umgekippte offene Flasche, Ranzen vor der Fluchtwegtür.\nStation 4: H. Eng anliegende Kleidung, Haare zusammen, Schal und Kette ab.\nStation 5: E. Staub aufsaugen, nur Späne und grobe Stücke kehren.\nStation 6: R. Sofort der Lehrkraft Bescheid sagen.\nLösungswort: SICHER"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Schulleitung über die Übung zum Fluchtweg informieren",
+    "tage": 7
+   },
+   {
+    "t": "Wände, Türen und Tische in den Rahmen des Sicherheitsplans einzeichnen und dann kopieren",
+    "tage": 3
+   },
+   {
+    "t": "Kiste mit Band und Pappschlüssel herstellen",
+    "tage": 2
+   },
+   {
+    "t": "Rätselkarten ausschneiden, Rollenkarten drucken, Klebezettel mit den vier Zeichen vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Prüfen: Fluchtweg frei, Werkzeuge und Maschinen weggeschlossen",
+    "tage": 0
+   },
+   {
+    "t": "Sechs Stationen im Uhrzeigersinn aufbauen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Alarm mitten in der Arbeit",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Rollenspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Erzählt: „Du schleifst gerade ein Brett. Der Alarm geht los. Was tust du mit dem Werkstück, dem Werkzeug und deinem Ranzen?“\nLässt jede Gruppe die Reihenfolge ohne Werkzeug vorspielen und begründen.",
+   "kinder": "Beraten und spielen: Werkzeug ablegen, alles liegen lassen, ohne Ranzen ruhig hinausgehen.\nBegründen: „Suchen und Packen kostet Zeit und versperrt den Weg.“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Kiste schnell offen ist. Die Regeln aus den Rätseln werden auf eine Lage angewendet, in der man rasch entscheiden muss."
+  },
+  "dida": {
+   "exemplar": "Der Werkraum mit Fluchtweg, Verbandkasten, Löscher und Telefon zeigt, was in jedem Raum gilt: Vor der Arbeit weiß man, wo Hilfe ist, und was den Weg nach draußen versperren kann. Die Rätsel bündeln das auf Entscheidungen vor, bei und nach der Arbeit.",
+   "gegenwart": "Drittklässler kennen Feueralarm und grüne Schilder im Schulhaus, haben aber selten geprüft, wo der nächste Verbandkasten hängt. Kleine Splitter oder Schnitte verschweigen manche, weil sie weiterarbeiten möchten.",
+   "zukunft": "Die Belehrung kehrt jedes Halbjahr wieder und wird in Klasse 4 um Maschinenregeln erweitert. Wer die Orte und den Meldeweg kennt, kann sie auch in Turnhalle und Küche auf neue Schilder übertragen.",
+   "struktur": "Die Regeln hängen an drei Zeitpunkten: vorher Orte kennen und Kleidung prüfen, während der Arbeit Staub und Ordnung beachten, im Unfall sofort melden. Der freie Fluchtweg gehört zu allen dreien. Jeder Buchstabe steht für eine dieser Entscheidungen.",
+   "zugang": "Eine zugebundene Kiste mit dem Schlüssel zum Werkraum stellt die Frage, was man dafür wissen muss. An den echten Gegenständen und am Fehlerbild wird die Gefahr sichtbar, die in einer Regelliste abstrakt bliebe.",
+   "reduktion": "Es geht um Orte, Kleidung, Staub, Ordnung und Melden. Werkzeuggriffe, Strom und Gefahrstoffe fehlen. Löscher und Verbandkasten werden nur gefunden, nicht bedient: Löschen und Versorgen übernehmen Erwachsene.",
+   "methodik": "Sechs Stationen für sechs Vierergruppen halten alle in Bewegung, die Rollen verhindern, dass ein Kind allein liest und entscheidet. Die Auflösung im Halbkreis folgt, weil ein richtiger Buchstabe auch geraten sein kann. Erst danach wird der Weg gegangen, den die Kinder vorher im Plan gezeichnet haben.",
+   "diff": "Alle lösen sechs Rätsel, tragen die Orte ein und gehen den Fluchtweg. Die Basis hat Klebezettel, Vorlesekind und Satzanfang, Erweitert zeichnet selbst, widerlegt die falschen Antworten und schreibt eine eigene Karte. Setzt eine Gruppe die Zeichen an die falsche Stelle, schickt die Lehrkraft den Zeiger noch einmal zum Gegenstand.",
+   "schwierig": "Die Gruppen raten das Lösungswort und lesen die Karten nicht mehr: In der Auflösung zu jedem Buchstaben den Grund verlangen. Kinder drehen den Plan falsch herum: Die Tür als Startpunkt zeigen. Beim Gang zum Sammelplatz wird gerannt oder geredet: Anhalten und die Regel wiederholen lassen."
+  }
  },
  "blaetter": [
   {
@@ -320,7 +445,8 @@
    "s": {
     "titel": "Unser Sicherheitsplan",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -381,7 +507,9 @@
    "name": "Sechs Rätselkarten zum Zerschneiden",
    "s": {
     "titel": "Rätselkarten",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {

@@ -14,8 +14,8 @@
    ],
    "leitidee": "Zahl und Operation",
    "quelle": {
-    "id": "th10-m-2",
-    "t": "Zahlen in einem anderen Zahlensystem lesen und darstellen (z. B. römische Zahlen)"
+    "id": "th26-m-2",
+    "t": "das dezimale Stellenwertsystem verständig nutzen (Bündelungs- und Stellenwertprinzip, Funktion der Null)"
    }
   },
   "amk": [
@@ -133,12 +133,22 @@
     "tz": [
      4
     ],
-    "lehrer": "Erzählt „Die Rechnung der Händlerin“ (Text in den Notizen) und schreibt LXXIII und LXV an die Tafel, dazu die Zeichenkarte I = 1, V = 5, X = 10, L = 50, C = 100.\nSagt: „Zählt zusammen. Ihr dürft nur römische Zeichen schreiben, keine unserer Ziffern.“\nFragt nach 3 Minuten: „Was war mühsam?“ Sammelt an der Tafel.\nLegt einen Knopf auf eine gezeichnete Linie: „So haben Rechenmeister gearbeitet. Das probieren wir.“",
+    "lehrer": "Erzählt „Die Rechnung der Händlerin“ und schreibt LXXIII und LXV an die Tafel, dazu die Zeichenkarte I = 1, V = 5, X = 10, L = 50, C = 100.\nSagt: „Zählt zusammen. Ihr dürft nur römische Zeichen schreiben, keine unserer Ziffern.“\nFragt nach 3 Minuten: „Was war mühsam?“ Sammelt an der Tafel.\nLegt einen Knopf auf eine gezeichnete Linie: „So haben Rechenmeister gearbeitet. Das probieren wir.“",
     "kinder": "Hören zu.\nVersuchen es zu zweit, zum Beispiel durch Aneinanderhängen: LLXXXVIII.\nNennen: „Man muss viele Zeichen sortieren“, „Aus zwei L wird ein C“.\nSchauen auf die Linie und vermuten, was der Knopf zählt.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die Rechnung der Händlerin"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarte Tafel"
+     },
+     {
       "typ": "frei",
-      "name": "Tafel, Zeichenkarte, je Paar ein Zettel"
+      "name": "je Paar 1 Zettel"
      }
     ],
     "kommentar": "Die Kinder spüren zuerst die Mühe, für die das Rechentuch eine Lösung ist. Die Zeichen stehen an der Tafel, damit niemand am Lesen der Zahlen scheitert."
@@ -163,8 +173,18 @@
     "kinder": "Ziehen vier Linien auf Packpapier und beschriften sie mit 1, 10, 100, 1000.\nAntworten: „50.“\nLegen LXXIII als 1 Stein bei 50, 2 auf der Zehnerlinie, 3 auf der Einerlinie, ebenso LXV, und schieben zusammen.\nTauschen 2 Steine bei 50 gegen 1 auf der Hunderterlinie und lesen 138.\nRechnen 103 + 14, tauschen 5 Einer gegen 1 Stein bei 5 und lesen 117.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "So liegt das Rechentuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tauschkarten (Basis)"
+     },
+     {
       "typ": "frei",
-      "name": "je Paar Packpapier, Lineal, dicker Stift, 25 Knöpfe, Tauschkarten für Paare mit Unterstützung"
+      "name": "je Paar Packpapier, Lineal, dicker Stift, 25 Knöpfe"
      }
     ],
     "kommentar": "Die beiden Aufgaben sind so gewählt, dass jede eine Tauschregel erzwingt: erst zwei im Zwischenraum, dann fünf auf der Linie. So werden die Regeln am Material gefunden.",
@@ -176,6 +196,16 @@
      "Fertig, wenn 138 und 117 liegen und zwei Regeln notiert sind.",
      "Zählt den Wert vor und nach dem Tausch: Er muss gleich sein.",
      "Rechentuch und Regelzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beschriftet jede Linie und jeden Zwischenraum mit dem Wert und legt die Tauschkarten neben das Tuch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beschriftet nur die Linien, legt 103 + 14 ohne Hilfe und sagt voraus, wann man zum ersten Mal tauschen muss."
+     }
     ]
    },
    {
@@ -193,12 +223,17 @@
      2,
      3
     ],
-    "lehrer": "Legt ein großes Rechentuch in die Mitte und lässt ein Paar 73 + 65 nachlegen.\nFragt: „Darfst du diese Knöpfe wegnehmen? Ändert sich dann die Zahl?“\nHält zwei Regeln auf der Tafel fest und zeichnet zu jeder ein Bild.\nFragt: „Kennt ihr so ein Tauschen schon?“",
+    "lehrer": "Legt ein großes Rechentuch in die Mitte und lässt ein Paar 73 + 65 nachlegen.\nFragt: „Darfst du diese Knöpfe wegnehmen? Ändert sich dann die Zahl?“\nHält die zwei Regeln an der Tafel fest und zeichnet zu jeder ein Bild.\nFragt: „Kennt ihr so ein Tauschen schon?“",
     "kinder": "Ein Paar legt vor, die anderen prüfen.\nErklären: „Zwei Fünfziger sind 100. Der eine Stein oben ist genauso viel.“\nFormulieren: „5 Steine auf einer Linie werden 1 Stein im Zwischenraum darüber. 2 Steine im Zwischenraum werden 1 Stein auf der nächsten Linie.“\nAntworten: „Das ist wie Bündeln bei Zehnern.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Regeltafel"
+     },
+     {
       "typ": "frei",
-      "name": "großes Rechentuch, große Knöpfe, Tafel"
+      "name": "großes Rechentuch, große Knöpfe"
      }
     ],
     "kommentar": "Die gemeinsame Regeltafel sichert den Tausch, bevor längere Rechnungen beginnen. Der Vergleich mit dem Bündeln bindet das fremde Werkzeug an das eigene Stellenwertwissen."
@@ -240,13 +275,23 @@
     "kinder": "Nutzen 138 und 117 und legen beide zusammen, oder legen alle vier Zahlen nebeneinander.\nTauschen und lesen 255 = CCLV ab.\nRechnen die Meisterkarte: 126 + 203 + 158 + 117 = 604 = DCIV.\nErfinden eine Minusaufgabe, zum Beispiel 62 − 17 = 45, und tauschen dafür einen Stein in kleinere um.\nPrüfen beim Nachbarpaar.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Meisterkarte (Erweitert)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tauschkarten (Basis)"
+     },
+     {
       "typ": "frei",
-      "name": "Rechentuch, Knöpfe, Meisterkarte"
+      "name": "Rechentuch, Knöpfe, je Paar 1 Zettel"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
     "kommentar": "Alle lösen die Aufgabe mit den vier Säcken. Die Meisterkarte verlangt den Stein für 500 und das Zurücktauschen, also die Regel rückwärts.",
@@ -258,6 +303,16 @@
      "Fertig, wenn das Ergebnis in beiden Schreibweisen auf eurem Zettel steht.",
      "Ein Nachbarpaar legt nach und liest ab.",
      "Ergebniszettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt erst 73 und 65, tauscht, und legt dann die 103 und die 14 nacheinander dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt alle vier Zahlen auf einmal und bearbeitet dann die Meisterkarte."
+     }
     ]
    },
    {
@@ -275,15 +330,35 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt 255 auf das große Tuch und schreibt daneben CCLV und 255. Fragt: „Womit rechnest du am liebsten? Was schreibst du am schnellsten?“\nLiest die Karte „Florenz“ vor (Text in den Notizen) und gibt jeder Gruppe einen Zettel mit der Zahl 10: „Verändert sie nachträglich. Geht das auch mit X?“\nFragt: „Warum könnte das Verbot gemacht worden sein? Warum haben Kaufleute die neuen Ziffern trotzdem benutzt?“\nFragt zum Vergleich: „Legt 103. Was zeigt bei den Knöpfen, dass keine Zehner da sind?“",
+    "lehrer": "Legt 255 auf das große Tuch und schreibt daneben CCLV und 255. Fragt: „Womit rechnest du am liebsten? Was schreibst du am schnellsten?“\nLiest die Karte „Florenz“ vor und gibt jeder Gruppe einen Zettel mit der Zahl 10: „Verändert sie nachträglich. Geht das auch mit X?“\nFragt: „Warum könnte das Verbot gemacht worden sein? Warum haben Kaufleute die neuen Ziffern trotzdem benutzt?“\nFragt zum Vergleich: „Legt 103. Was zeigt bei den Knöpfen, dass keine Zehner da sind?“",
     "kinder": "Vergleichen: „Legen geht leicht, 255 ist am kürzesten.“\nHängen zum Beispiel eine 0 an (100) oder setzen eine 1 davor (110). Probieren es mit X (XX, XI) und merken: Mit einer 0 wird aus 10 gleich 100.\nAntworten: „Man konnte leicht fälschen.“ „Mit den Ziffern kann man besser rechnen und Bücher führen.“\nZeigen: „Die Zehnerlinie bleibt leer. Bei 103 brauchen wir dafür die 0.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Karte Florenz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Wortkarten (Basis)"
+     },
+     {
       "typ": "frei",
-      "name": "großes Rechentuch, je Gruppe ein Zettel mit der Zahl 10, Karte „Florenz“"
+      "name": "großes Rechentuch, je Gruppe ein Zettel mit der Zahl 10"
      }
     ],
-    "kommentar": "Die Kinder urteilen aus eigener Erfahrung mit allen drei Darstellungen. Die leere Linie bei 103 zeigt, was die Null in der Schrift leisten muss."
+    "kommentar": "Die Kinder urteilen aus eigener Erfahrung mit allen drei Darstellungen. Die leere Linie bei 103 zeigt, was die Null in der Schrift leisten muss.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet die Wortkarten „schreiben“, „rechnen“ und „fälschen“ der Schreibweise zu, bei der es leicht geht, und sagt dazu einen Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht, was auf den Linien und was in unseren Ziffern zeigt, dass eine Stelle leer ist."
+     }
+    ]
    },
    {
     "phase": "Reflexion",
@@ -305,6 +380,11 @@
     "kinder": "Tauschen: zwei Fünfer werden ein Zehner, dann liegen 6 Zehner: 5 davon werden 1 Stein bei 50. Zahl: 60.\nSchreiben 60 und, wer mag, LX.\nAntworten reihum in einem Satz.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k9",
+      "name": "Lösungen"
+     },
+     {
       "typ": "frei",
       "name": "Tafelskizze, je Kind ein Zettel"
      }
@@ -312,8 +392,8 @@
     "kommentar": "Die Aufgabe braucht beide Tauschregeln hintereinander und zeigt, wer sie anwenden kann."
    }
   ],
-  "material": "Je Paar: Packpapier (etwa A3 quer), Lineal, dicker Stift, 25 flache Knöpfe oder Plättchen, 2 Zettel\nLehrkraft: großes Rechentuch mit denselben Linien, etwa 25 große Knöpfe\nTauschkarten (Basis, 6 Stück): Karte 1 „5 Steine auf einer Linie = 1 Stein im Zwischenraum darüber“ mit Skizze, Karte 2 „2 Steine im Zwischenraum = 1 Stein auf der nächsten Linie“ mit Skizze\nMeisterkarte (Erweitert, 6 Stück): „Vier Säcke: 126, 203, 158, 117 Münzen. Wie viele sind es? Erfindet danach eine Minusaufgabe, bei der ihr zurücktauschen müsst.“\nTafel: Zeichenkarte I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, Regeltafel\nGruppengespräch: je Gruppe ein Zettel mit der Zahl 10, Karte „Florenz“, für die Basis die Wortkarten „schreiben“, „rechnen“, „fälschen“\nReflexion: je Kind ein Zettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Zum Rechnen legte man Steine auf Linien und schrieb erst das Ergebnis auf. Addieren heißt zusammenschieben und gleichwertig tauschen.\n– Schreibregeln der römischen Zahlen sind hier nicht Thema.\nText zum Vorlesen „Die Rechnung der Händlerin“\n– „Stell dir vor, du bist Händlerin auf einem Markt vor vielen hundert Jahren. Aus zwei Säcken hast du Münzen gezählt: LXXIII und LXV. Abends willst du wissen, wie viele es zusammen sind. Unsere Ziffern kennst du nicht.“\nKarte „Florenz“\n– „Im Jahr 1299 verboten die Behörden in Florenz den Kaufleuten, die neuen Ziffern in ihre Bücher zu schreiben. Ein Grund: Sie ließen sich leichter fälschen.“\nSo liegt das Rechentuch\n– Von unten: Einerlinie (1), Zwischenraum (5), Zehnerlinie (10), Zwischenraum (50), Hunderterlinie (100), Zwischenraum (500), Tausenderlinie (1000). Linien mindestens 6 cm auseinander.\nLösungen\n– 73: 1 Stein bei 50, 2 Zehner, 3 Einer. 65: 1 bei 50, 1 Zehner, 1 bei 5. 73 + 65 = 138.\n– 103 + 14 = 117. Einer: 3 + 4 = 7, also 1 Stein bei 5 und 2 Einer.\n– Händlerin: 255 = CCLV. Meisterkarte: 604 = DCIV. Beispiel Minus: 62 − 17 = 45. Den Stein bei 50 in 5 Zehner tauschen, einen Zehner in 2 Steine bei 5, dann wegnehmen.\n– Reflexion: 5 Zehner und 2 Fünfer ergeben 60 (LX).\nDifferenzierung\n– Basis: Linien mit Zahlen beschriftet, Tauschkarten, zwei Zahlen bis 100 (73 und 65), dann schrittweise die weiteren Säcke.\n– Erweitert: Meisterkarte mit vier Zahlen über 100 und Minusaufgabe, Vergleich mit dem Bündeln.\n– Alle bauen das Tuch, legen, tauschen und sprechen über die Ziffern.\nWenn die Zeit knapp wird\n– Die Lehrkraft bringt vorgezeichnete Tücher mit, die Aufgabe 103 + 14 wird gemeinsam gelegt.\n– Die Fälschprobe entfällt, die Karte „Florenz“ wird nur vorgelesen.",
+  "material": "Je Paar: Packpapier (etwa A3 quer), Lineal, dicker Stift, 25 flache Knöpfe, 2 Zettel\nLehrkraft: großes Rechentuch, 25 große Knöpfe\nJe Gruppe: 1 Zettel mit der Zahl 10\nJe Kind: 1 Zettel, Timer",
+  "notizen": "Plan B\n– Wird die Zeit knapp, bringt die Lehrkraft vorgezeichnete Tücher mit, die Fälschprobe entfällt.\n– Knöpfe rollen weg: Pappplättchen nehmen.\nErwartete Ergebnisse\n– 138, 117, 255, Meisterkarte 604.\n– Fälschprobe: aus 10 wird mit einer angehängten 0 die 100. Auch römische Zahlen lassen sich ergänzen, aus X wird XI oder XX. Der Wert wächst dort aber weniger stark.\nSicherheit\n– Knöpfe sind Kleinteile und bleiben auf dem Tisch.\nOrganisation\n– Zu zweit: ein Kind legt, eines prüft, nach jeder Aufgabe wird gewechselt.",
   "sachanalyse": "Rechnen auf Linien\n– Beim Rechnen auf Linien liegen auf der ersten Linie die Einer-Rechensteine, auf der nächsten die Zehner und so weiter [[adfrz]]\n– Ein Zwischenraum zählt fünf Einheiten der unteren Linie, 5 Steine der Einerlinie werden durch 1 Stein darüber ersetzt [[adfrz]]\n– Adam Ries wurde mit seinen Rechenbüchern durch besonders anschauliche Darstellungen bekannt [[adfrz]]\n– Bei 73, 65, 103 und 14 legt man die Zahlen nebeneinander, fasst zusammen, tauscht und liest 255 ab [[adfrz]]\nRechenbrett\n– Beim Abakus stellen Mittelreihen eine fünf, fünfzig und so weiter dar [[adfrz]]\n– Bis in die Renaissance blieb der Abakus das gängigste Verfahren, auch weil Leute ohne Lese- und Schreibkenntnisse damit rechnen konnten [[adfrz]]\nWechsel zu unseren Ziffern\n– Bis ins 13. Jahrhundert schrieb man in abendländischen Handschriften Zahlen ausschließlich römisch [[adfrz]]\n– Null und Stellenwertsystem wurden im 12. Jahrhundert durch arabische Rechenlehren verbreitet [[adfrz]]\n– 1299 verboten die Behörden in Florenz den Kaufleuten die neuen Ziffern in ihren Büchern, weil sie leichter zu fälschen waren [[adfrz]]\n– Der endgültige Durchbruch gelang mit dem Buchdruck [[adfrz]]",
   "lernvoraussetzungen": "Die Kinder kennen das Bündeln in Einer, Zehner, Hunderter und addieren schriftlich oder halbschriftlich. Römische Zahlzeichen haben manche schon auf Uhren gesehen.",
   "lv": {
@@ -385,6 +465,156 @@
    "Der Schüler kann durch Zusammenschieben und Umtauschen der Steine regelgerecht mehrere Zahlen addieren.",
    "Der Schüler kann am Beispiel eines Tauschs mit eigenen Worten erklären, warum sich beim Tauschen der Wert der Zahl nicht ändert.",
    "Der Schüler kann am Vergleich von Rechentuch, römischer Schreibweise und unseren Ziffern begründet zu der Frage, was sich wozu gut eignet, Stellung nehmen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Verdoppeln auf den Linien",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Legt 138. Die Händlerin bekommt noch einmal so viele Münzen. Verdoppelt mit den Steinen, ohne zu rechnen und zu schreiben.“\nFragt: „Auf welcher Linie müsst ihr zuerst tauschen? Warum fangt ihr am besten unten an?“",
+   "kinder": "Legen zu jedem Stein einen zweiten.\nTauschen von unten nach oben und lesen 276.\nErklären: „Wenn man unten anfängt, kommen oben Steine dazu, die man danach gleich mittauscht.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rechentuch und 25 Knöpfe je Paar"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Paare oder vor der Reflexion. Beim Verdoppeln folgen mehrere Tausche aufeinander, die Reihenfolge wird dadurch selbst zur Frage."
+  },
+  "dida": {
+   "exemplar": "Das Rechentuch steht für jedes Rechnen mit gebündelten Werten: Steine liegen auf Plätzen, und genug Steine eines Platzes werden gegen einen höherwertigen getauscht. Dieselbe Idee steckt im Übertrag. Hier geschieht sie sichtbar und lässt sich zurücknehmen.",
+   "gegenwart": "Viertklässler rechnen schriftlich und schreiben Überträge oft als bloße Vorschrift. Tauschen kennen sie von Münzen und Scheinen. Mit den Steinen auf Linien sehen sie, was ein Übertrag mit der Menge macht.",
+   "zukunft": "Das Wechseln zwischen Darstellungen und das Bündeln tragen später große Zahlen, Kommazahlen und andere Zahlsysteme. Der Blick in die Geschichte zeigt, dass Verfahren erfunden wurden und sich aus Gründen durchsetzen.",
+   "struktur": "Ein Stein ist so viel wert wie sein Platz. Die Linien bedeuten 1, 10, 100 und 1000, die Zwischenräume 5, 50 und 500. Fünf Steine einer Linie sind ein Stein darüber, zwei im Zwischenraum ein Stein auf der nächsten Linie. Die Summe bleibt dabei gleich.",
+   "zugang": "Zwei römische Zahlen ohne unsere Ziffern zu addieren, ist mühsam. Aus dieser Mühe entsteht die Frage, wie Kaufleute das geschafft haben. Ein gezeichnetes Tuch und Knöpfe genügen, um es selbst zu tun.",
+   "reduktion": "Nur Addition steht im Mittelpunkt, Zurücktauschen für Minus ist eine Zugabe. Die Schreibregeln der römischen Zahlen werden nicht geübt, die Zeichen stehen an der Tafel. Die Geschichte ist auf wenige belegte Punkte gekürzt. Das Verbot in Florenz steht für Vorbehalte gegen die neuen Ziffern, nicht für deren ganze Geschichte.",
+   "methodik": "Vor dem Werkzeug steht die Mühe mit den Zeichen, sonst wäre das Tuch nur ein Spiel. Die Paare bauen es selbst, weil die Werte beim Zeichnen der Linien festgelegt werden müssen. Die Regeltafel kommt vor der langen Rechnung, damit niemand mit falschen Tauschen weiterarbeitet. Das Urteil über die Schreibweisen steht am Ende, wenn alle drei benutzt wurden.",
+   "diff": "Alle bauen ein Tuch, addieren durch Tauschen und urteilen über die Schreibweisen. Basis hat beschriftete Linien, Tauschkarten und beginnt mit zwei Zahlen. Erweitert legt vier Zahlen auf einmal, rechnet die Meisterkarte bis 604 und tauscht zurück. Die Meisterkarte bekommt, wer 138 und 117 ohne Nachfragen abgelesen hat.",
+   "schwierig": "Ein Stein im Zwischenraum wird als 1 gelesen: die Linie darunter zeigen und fragen, wie viele ihrer Steine er ersetzt. Beim Tauschen bleiben die alten Steine liegen: erst wegnehmen, dann legen lassen. Fünf Steine werden als zu wenige angesehen: den Wert vorher und nachher nennen lassen."
+  },
+  "vorher": [
+   {
+    "t": "Packpapier zuschneiden und je Paar 25 Knöpfe in einen Becher zählen",
+    "tage": 2
+   },
+   {
+    "t": "Karten und Texte drucken, Tauschkarten und Meisterkarten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Großes Rechentuch mit vier Linien vorbereiten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Die Rechnung der Händlerin",
+    "art": "text",
+    "text": "Stell dir vor, du bist Händlerin auf einem Markt vor vielen hundert Jahren.\nAus zwei Säcken hast du Münzen gezählt: LXXIII und LXV.\nAbends willst du wissen, wie viele es zusammen sind.\nUnsere Ziffern kennst du nicht."
+   },
+   {
+    "id": "k2",
+    "name": "Zeichenkarte Tafel",
+    "art": "text",
+    "text": "I = 1    V = 5    X = 10    L = 50    C = 100    D = 500"
+   },
+   {
+    "id": "k3",
+    "name": "So liegt das Rechentuch",
+    "art": "text",
+    "text": "Von unten nach oben:\nEinerlinie 1\nZwischenraum 5\nZehnerlinie 10\nZwischenraum 50\nHunderterlinie 100\nZwischenraum 500\nTausenderlinie 1000\nDie Linien liegen mindestens 6 cm auseinander."
+   },
+   {
+    "id": "k4",
+    "name": "Tauschkarten (Basis)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "5 Steine auf einer Linie:\n1 Stein im Zwischenraum darüber",
+      "r": ""
+     },
+     {
+      "v": "2 Steine in einem Zwischenraum:\n1 Stein auf der Linie darüber",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Regeltafel",
+    "art": "text",
+    "text": "5 Steine auf einer Linie werden 1 Stein im Zwischenraum darüber.\n2 Steine in einem Zwischenraum werden 1 Stein auf der nächsten Linie.\nDer Wert bleibt gleich."
+   },
+   {
+    "id": "k6",
+    "name": "Meisterkarte (Erweitert)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Vier Säcke: 126, 203, 158 und 117 Münzen.\nWie viele sind es?\nErfindet dann eine Minusaufgabe, bei der ihr zurücktauschen müsst.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Karte Florenz",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Im Jahr 1299 verboten die Behörden in Florenz den Kaufleuten die neuen Ziffern in ihren Büchern. Ein Grund: Sie ließen sich leichter fälschen.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Wortkarten (Basis)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "schreiben",
+      "r": ""
+     },
+     {
+      "v": "rechnen",
+      "r": ""
+     },
+     {
+      "v": "fälschen",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k9",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "73 + 65 = 138\n103 + 14 = 117\n73 + 65 + 103 + 14 = 255 = CCLV\n126 + 203 + 158 + 117 = 604 = DCIV\nBeispiel Minus: 62 − 17 = 45. Den Stein bei 50 in 5 Zehner tauschen, einen Zehner in 2 Steine bei 5.\nVerdoppeln: 138 und 138 sind 276.\nReflexion: 5 Zehner und 2 Fünfer sind 60 (LX)."
+   }
   ]
  },
  "blaetter": []

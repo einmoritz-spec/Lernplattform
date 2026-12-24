@@ -124,11 +124,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "großer bespannter Papprahmen mit Nadel"
+      "name": "großer bespannter Papprahmen mit Nadel, Stoppuhr"
      },
      {
-      "typ": "frei",
-      "name": "Stoppuhr"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die gezählte Mühe schafft den Bedarf für eine Erfindung. Die erste Zeit an der Tafel ist der Vergleichswert für später."
@@ -155,8 +156,9 @@
       "name": "je Gruppe 2 bespannte Rahmen, 1 Lineal, 2 Holzstäbe, 12 Fadenschlaufen, 4 Wäscheklammern"
      },
      {
-      "typ": "frei",
-      "name": "Tippkarten 1 und 2"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tippkarten"
      },
      {
       "typ": "werkz",
@@ -173,6 +175,16 @@
      "Fertig, wenn sich eine Öffnung bildet und eure Skizze da ist.",
      "Eine lange Webnadel muss in einem Zug hindurchpassen.",
      "Erfindung und Skizze"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Probiert mit Lineal und den Fäden mit rotem Punkt, erst mit der Hand, dann mit dem Stab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht nach der ersten Lösung auch einen Weg, die anderen Fäden zu heben, zum Beispiel mit Schlaufen an einem Stab."
+     }
     ]
    },
    {
@@ -190,7 +202,7 @@
      1,
      3
     ],
-    "lehrer": "Bittet drei Gruppen mit verschiedenen Lösungen, ihre Erfindung vorzuführen.\nFragt jeweils: „Welche Fäden gehen hoch? Passt die lange Nadel in einem Zug durch?“\nBenennt: „Diese Öffnung heißt Fach.“\nZeichnet eine Skizze eines Trittwebstuhls: „Hier hebt man die Fäden mit den Füßen, und ein Schiffchen trägt das Garn durch das Fach.“\nFragt: „Was ist wie bei eurer Erfindung?“\nMacht den Webstab vor: einfädeln, hochstellen, Nadel in einem Zug durch, flach legen, anschlagen, Rückreihe mit derselben Nadel Faden für Faden.",
+    "lehrer": "Bittet drei Gruppen mit verschiedenen Lösungen, ihre Erfindung vorzuführen.\nFragt jeweils: „Welche Fäden gehen hoch? Passt die lange Nadel in einem Zug durch?“\nBenennt: „Diese Öffnung heißt Fach.“\nZeigt die Karte zum Trittwebstuhl: „Hier hebt man die Fäden mit den Füßen, und ein Schiffchen trägt das Garn durch das Fach.“\nFragt: „Was ist wie bei eurer Erfindung?“\nMacht den Webstab vor: einfädeln, hochstellen, Nadel in einem Zug durch, flach legen, anschlagen, Rückreihe mit derselben Nadel Faden für Faden.",
     "kinder": "Führen vor und erklären: „Der Stab hebt jeden zweiten Faden.“\nPrüfen, ob die Nadel durchpasst.\nSprechen „Fach“ nach.\nVergleichen: „Unser Stab macht, was beim Webstuhl die Füße machen.“\nSagen beim Vormachen: „Die Rückreihe muss anders herum sein, die macht die Nadel Faden für Faden.“",
     "medien": [
      {
@@ -199,11 +211,17 @@
      },
      {
       "typ": "frei",
-      "name": "Tafelskizze Trittwebstuhl"
+      "name": "großer Rahmen, Lineal, lange Webnadel"
      },
      {
-      "typ": "frei",
-      "name": "großer Rahmen, Lineal, lange Webnadel"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Trittwebstuhl"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der Vergleich mit dem Trittwebstuhl zeigt, dass die Kinder ein Prinzip nachgefunden haben, das Weber nutzen. Das Vormachen sichert, dass alle eine funktionierende Lösung mitnehmen."
@@ -232,7 +250,7 @@
      },
      {
       "typ": "frei",
-      "name": "3 Stoppuhren"
+      "name": "6 Stoppuhren"
      },
      {
       "typ": "frei",
@@ -248,6 +266,16 @@
      "Fertig, wenn mindestens sechs Reihen stehen und beide Zeiten notiert sind.",
      "Fahrt an einem Kettfaden entlang: Der Schuss liegt abwechselnd oben und unten.",
      "Gewebestreifen und zwei Zeiten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Webt mit dickem Garn, Lineal und rotem Punkt am Rahmen. Ein Kind stellt den Stab, eines führt die Nadel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Knotet sechs Schlaufen um die anderen Fäden und einen Stab und webt so auch die Rückreihe mit einem Fach."
+     }
     ]
    },
    {
@@ -273,14 +301,19 @@
      {
       "typ": "frei",
       "name": "Werkheft oder Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Skizze und Sätze halten die Erfindung fest. Die Frage nach dem Nächsten lässt die offene Stelle, die Rückreihe, als neues Problem stehen."
    }
   ],
-  "material": "Vorher: 12 Papprahmen (doppelte Wellpappe, 20 cm × 28 cm; oben und unten 12 Kerben im Abstand von 1 cm) und 1 größeren Vorführrahmen (etwa 40 cm × 56 cm, Kerben im Abstand von 2 cm) mit festem Kettgarn bespannen: 12 für die Paare, der große zum Vorführen; bei jedem zweiten Faden oben ein roter Punkt auf dem Rahmen\nErfinderkiste je Gruppe (6): 1 Lineal (30 cm), 2 Holzstäbe, 12 Fadenschlaufen (etwa 20 cm), 4 Wäscheklammern\nJe Paar: Webstab (flaches Lineal, etwa 3 cm breit), 1 lange flache stumpfe Webnadel (etwa 2 cm × 15 cm, Holz oder feste Pappe mit Loch) mit dickem Garn, sie ist zugleich das Schiffchen, Gabel, Klebeband, Zettel\nBasis: Lineal als Webstab, dickes Garn, rote Punkte. Erweitert: zusätzlich 1 Holzstab und 6 gleich lange Schlaufen als Schlaufenstab.\nTippkarten 1 und 2 (je 6), 3 Stoppuhren, Werkhefte, Tafelskizze Trittwebstuhl",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Hebt man jeden zweiten Kettfaden zugleich, entsteht ein Fach, und der Schuss geht in einem Zug hindurch.\n– Die Bindung wird nicht neu entdeckt, sondern das Gerät verbessert. Verknoten und Abnehmen folgen in der nächsten Stunde.\n\nVorher ausprobieren\n– Lineal in jeden zweiten Faden einfädeln und hochkant stellen: Die Webnadel muss hindurchpassen, ohne dass sich der Rahmen stark biegt.\n– Schlaufenstab: Schlaufen um die anderen Fäden, zwischen Webstelle und flach liegendem Lineal, gleich lang. Beim Hochziehen muss eine zweite Öffnung entstehen.\n– Eine Hin- und eine Rückreihe selbst weben und stoppen.\n\nTippkarten\n– Tipp 1: „Zeigt auf alle Fäden, die hoch sollen. Was haben sie gemeinsam?“\n– Tipp 2: „Fädelt das Lineal drüber und drunter durch die Kette. Was passiert, wenn ihr es auf die schmale Seite stellt?“\n\nTafelbild\n– Wettfrage mit der ersten Zeit. Wörter: Kette, Schuss, Fach.\n– Skizze Trittwebstuhl: Rahmen, gehobene Fäden, Schiffchen im Fach, zwei Pedale.\n– Merksatz: Ein Fach hebt viele Kettfäden auf einmal.\n\nDifferenzierung\n– Basis: Lineal, dickes Garn, rote Punkte, Satzanfang. Sie erfinden in der Gruppe mit und weben selbst.\n– Erweitert: Schlaufenstab für die Gegenreihe, Begründung zur Rückreihe.\n– Früher fertig: die Farbe wechseln, die Fadenenden 2 bis 3 cm überlappen.\n\nSicherheit\n– Nur stumpfe Nadeln. Nadeln stecken nach Gebrauch im Rahmenrand.\n– Stäbe bleiben flach am Tisch und zeigen nicht auf andere.\n– Die Rahmen schneidet die Lehrkraft vorher zu.\n\nWenn die Zeit knapp wird\n– Nur zwei Gruppen stellen vor.\n– Die Zeit stoppt ein Paar für alle am großen Rahmen.",
-  "sachanalyse": "Das Fach\n– Am Webstuhl wird ein Teil der Kettfäden angehoben [[dmwebs]]\n– So entsteht ein Zwischenraum, das Fach, durch das der Schuss in einem Zug geht [[dmwebs]]\n\nDer Trittwebstuhl\n– Am Trittwebstuhl hebt und senkt man die Fäden mit den Füßen [[dmtritt]]\n– Ein Webschiffchen trägt das Garn durch das Fach [[dmtritt]]\n– Die Lade schlägt das Garn an [[dmtritt]]\n\nWeben in der Schule\n– In Österreich sollen Kinder in der 4. Schulstufe mit verschiedenen Materialien weben [[oot 22]]\n– Die dortige Ausstattung für vier Unterrichtsjahre nennt 16 Webrahmen und 16 Webnadeln [[oot 47]]",
+  "material": "Erfinderkiste je Gruppe (6): 1 Lineal (30 cm), 2 Holzstäbe, 12 Fadenschlaufen (etwa 20 cm), 4 Wäscheklammern\nJe Paar (12): 1 bespannter Rahmen, Webstab (flaches Lineal, etwa 3 cm breit), 1 lange flache stumpfe Webnadel (etwa 2 × 15 cm) mit dickem Garn, Gabel, Klebeband, Zettel\nErweitert: je 1 Holzstab und 6 gleich lange Schlaufen\nLehrkraft: großer Vorführrahmen mit Nadel, 6 Stoppuhren, Werkhefte",
+  "notizen": "Erwartete Ergebnisse\n– Lineal in jedem zweiten Faden, hochkant gestellt: Es entsteht ein Fach.\n– Die Hinreihe geht mit dem Stab schneller als die Rückreihe Faden für Faden.\n\nPlan B\n– Findet keine Gruppe ein Fach: Die Lehrkraft fädelt das Lineal am großen Rahmen ein, die Gruppen erklären, was es tut.\n– Wird es knapp: nur zwei Gruppen stellen vor, ein Paar stoppt für alle am großen Rahmen.\n\nSicherheit\n– Nur stumpfe Nadeln, nach Gebrauch in den Rahmenrand stecken.\n– Stäbe bleiben flach am Tisch und zeigen nicht auf andere.\n– Die Rahmen schneidet die Lehrkraft vorher zu.\n\nOrganisation\n– Wer früher fertig ist, wechselt die Farbe, die Fadenenden überlappen 2 bis 3 cm.",
+  "sachanalyse": "Das Fach\n– Am Webstuhl wird ein Teil der Kettfäden angehoben [[dmwebs]]\n– Durch das so entstehende Fach läuft der Schuss in einem einzigen Zug [[dmwebs]]\n– Ohne Fachbildung, wie auf selbst gebauten Rahmen, wird der Schuss Faden für Faden mit der Webnadel geführt [[lpwe10 13]]\nBindung und Schrittfolge\n– In der Leinwandbindung heben und senken sich die Kettfäden immer im Wechsel [[dmjacq]]\n– Erst wird die Kette gespannt, dann eingewebt und am Ende verknotet [[lpwe26 13]]\nDer Trittwebstuhl\n– Am Trittwebstuhl hebt und senkt man die Fäden mit den Füßen [[dmtritt]]\n– Ein Webschiffchen trägt das Garn durch das Fach [[dmtritt]]\n– Die Lade schlägt das Garn an [[dmtritt]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass beim Weben ein Faden abwechselnd über und unter andere Fäden geführt wird, und haben schon mit einer Webnadel oder mit Papierstreifen gewebt. Sie können in einer Gruppe Ideen ausprobieren und Sekunden an einer Stoppuhr ablesen.",
   "lv": {
    "vw": [
@@ -335,7 +368,7 @@
      "art": "sprache"
     },
     {
-     "t": "Alle Rahmen vorher bespannen",
+     "t": "Alle Rahmen vorher bespannen, Erfinderkisten je Gruppe packen",
      "art": "orga"
     }
    ],
@@ -347,7 +380,112 @@
    "Die Schülerinnen und Schüler können mit Webstab und Webnadel im Wechsel und mit richtiger Ober- und Unterlage ein Stück Gewebe weben.",
    "Die Schülerinnen und Schüler können am eigenen Rahmen mit den Wörtern Kette, Schuss und Fach erklären, warum der Schuss durch das Fach in einem Zug geht.",
    "Die Schülerinnen und Schüler können mit den gemessenen Zeiten mit zwei Zahlen den Nutzen der eigenen Erfindung beurteilen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tippkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Tipp 1: Zeigt auf alle Fäden, die hoch sollen. Was haben sie gemeinsam?",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Tipp 2: Fädelt das Lineal drüber und drunter durch die Kette. Stellt es auf die schmale Seite.",
+      "r": "",
+      "bild": "zeichen:bauen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Trittwebstuhl",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Trittwebstuhl: Die Füße heben die Fäden, das Schiffchen läuft durch das Fach.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 8v50M60 8v50M4 8h56' /><path d='M8 36L40 20L56 36' /><path d='M8 36h48'/><path d='M26 32q6-5 16 0q-6 5-16 0z' fill='black'/><path d='M14 58h12M38 58h12' stroke-width='6'/><path d='M20 58L30 24M44 58L40 24' stroke-dasharray='3 4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Eine Reihe mit der Nadel:  ___ Sekunden\n\nKette  =  längs\nSchuss  =  quer\nFach  =  Öffnung für den Schuss\n\nEin Fach hebt viele Kettfäden auf einmal."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Anderes Fach, anderes Muster",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Das Lineal liegt jetzt anders: zwei Fäden drüber, zwei drunter. Vermutet, wie die Reihe aussieht. Dann webt eine Reihe und vergleicht.“\nFragt: „Wer bestimmt das Muster, die Nadel oder das Fach?“",
+   "kinder": "Zeichnen ihre Vermutung.\nFädeln das Lineal neu ein, stellen es hoch und schieben die Nadel in einem Zug durch.\nSagen: „Das Fach entscheidet, welche Fäden vorne liegen. Jetzt sind es immer zwei.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Rahmen mit Webstab und Nadel, Zettel"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Paare. Die Kinder ändern die Fachbildung und sehen die Folge sofort, so wird das Fach als Ursache des Musters fassbar."
+  },
+  "vorher": [
+   {
+    "t": "12 Papprahmen aus doppelter Wellpappe (20 × 28 cm, oben und unten 12 Kerben im Abstand von 1 cm) und 1 Vorführrahmen (etwa 40 × 56 cm, Kerben alle 2 cm) zuschneiden",
+    "tage": 7
+   },
+   {
+    "t": "Lineal in jeden zweiten Faden einfädeln und hochkant stellen: Die Webnadel muss hindurchpassen, ohne dass sich der Rahmen stark biegt",
+    "tage": 5
+   },
+   {
+    "t": "Schlaufenstab probieren: Schlaufen um die anderen Fäden zwischen Webstelle und flachem Lineal, gleich lang. Beim Hochziehen entsteht eine zweite Öffnung",
+    "tage": 5
+   },
+   {
+    "t": "Eine Hin- und eine Rückreihe selbst weben und stoppen",
+    "tage": 5
+   },
+   {
+    "t": "Alle Rahmen mit festem Kettgarn bespannen, bei jedem zweiten Faden oben einen roten Punkt auf den Rahmen malen",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken, Erfinderkisten packen",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Webstab ist eine Erfindung im Kleinen: Ein Teil erledigt viele gleiche Handgriffe auf einmal. An ihm wird sichtbar, wie ein Gerät aus der Beobachtung einer mühsamen Arbeit entsteht. Das Fach ist derselbe Gedanke, der auch hinter dem Trittwebstuhl steht.",
+   "gegenwart": "Viertklässler erleben ständig Geräte, die eine Arbeit beschleunigen, vom Spitzer bis zur Waschmaschine, und fragen selten, wie sie das tun. Beim Weben mit der Nadel merken sie die Mühe an jeder Reihe. Der Wunsch nach Abkürzung ist ihnen vertraut.",
+   "zukunft": "Wer selbst eine Mühe beschreibt, eine Lösung probiert und ihren Nutzen misst, arbeitet so wie später beim Konstruieren und beim Versuch in Sachfächern. Die Begriffe Kette, Schuss und Fach helfen, industrielles Weben und andere Maschinen zu verstehen, die das Prinzip vervielfachen.",
+   "struktur": "Die Bindung verlangt, dass abwechselnde Fäden in abwechselnden Reihen oben liegen. Ein Stab hebt alle Fäden einer Sorte zugleich und schafft so die Öffnung für den Schuss, für die Gegenreihe fehlt diese Öffnung zunächst. Zeit, Fach und Bindung hängen so zusammen.",
+   "zugang": "Die gestoppte Reihe mit der Nadel macht die Frage nach der Abkürzung dringlich. In der Werkstatt dürfen die Kinder mit Stäben, Schlaufen und Klammern suchen, ohne dass eine Lösung vorgegeben ist. Der Vergleich der Zeiten zeigt, ob sich die Idee lohnt.",
+   "reduktion": "Ausgewählt sind das Fach mit dem Webstab, der Vergleich mit dem Trittwebstuhl und die Zeitmessung. Schäfte, Litzen und das Verknoten bleiben weg. Die Messung zweier Reihen ist grob und hängt von den Händen ab, für die Frage „schneller oder nicht“ reicht sie.",
+   "methodik": "Das Gerät wird vor der Vorführung selbst gesucht, sonst wäre nur Nachmachen übrig. Tippkarten kommen erst nach einigen Minuten, damit eigene Ideen Platz haben. Der Erfinderkongress stellt verschiedene Wege nebeneinander, erst danach macht die Lehrkraft den Webstab vor, damit alle mit einer funktionierenden Lösung weben.",
+   "diff": "Alle suchen mit, weben mit dem Webstab und messen. Basis hat dickes Garn, Lineal, rote Punkte und den Satzanfang. Erweitert baut den Schlaufenstab für die Gegenreihe und begründet, warum die Rückreihe langsam ist. Die Lehrkraft entscheidet, wenn ein Paar beim Einfädeln der roten Punkte noch Hilfe braucht oder sie ohne Fehler schafft.",
+   "schwierig": "Die Gruppe hebt einzelne Fäden mit den Fingern und hält das für die Lösung: fragen, ob eine lange Nadel in einem Zug durchgeht. Das Lineal liegt unter allen Fäden: mit dem Finger jeden zweiten zeigen lassen. Die Rahmen biegen sich beim Hochstellen: weniger steil stellen oder den Rahmen festhalten."
+  }
  },
  "blaetter": []
 }

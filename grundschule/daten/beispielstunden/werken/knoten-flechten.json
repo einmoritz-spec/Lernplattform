@@ -124,15 +124,15 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt ein Stoffsäckchen herum, darin liegt ein fertiges dickes Zopfband. Erst fühlen, noch nicht schauen.\nFragt: „Was fühlst du? Wie könnte das gemacht sein?“\nHolt das Band heraus: „Wie viele Fäden findest du? Zieh sie unten ein wenig auseinander.“\nNennt das Ziel: „Heute flechtet jedes Kind selbst ein Zopfband.“",
-    "kinder": "Fühlen und vermuten, zum Beispiel „Das ist ein Seil“ oder „Das sind Haare“.\nZählen am offenen Ende drei Stränge.\nErzählen, wo sie Geflochtenes kennen: Haare, Körbe, Hefezopf.",
+    "lehrer": "Gibt jeder Vierergruppe einen Stoffbeutel mit einem dicken Zopfband: „Alle fassen nacheinander hinein. Erst fühlen, noch nicht schauen.“\nFragt: „Was fühlst du? Wie könnte das gemacht sein?“\nLässt die Bänder herausholen: „Wie viele Fäden findet ihr? Zieht sie unten ein wenig auseinander.“\nNennt das Ziel: „Heute flechtet jedes Kind selbst ein Zopfband. Und ihr findet die Regel dafür heraus.“",
+    "kinder": "Fühlen reihum in der Gruppe und vermuten, zum Beispiel „Das ist ein Seil“ oder „Das sind Haare“.\nZählen am offenen Ende drei Stränge.\nErzählen, wo sie Geflochtenes kennen: Haare, Körbe, Hefezopf.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Stoffsäckchen mit einem fertigen Zopfband aus drei Farben"
+      "name": "6 Stoffbeutel mit je einem Zopfband aus drei Farben"
      }
     ],
-    "kommentar": "Die Hände arbeiten vor den Augen: Wer zuerst nur fühlt, achtet auf den Aufbau. Die offene Frage lässt die Vorerfahrungen vom Haareflechten einfließen, ohne dass schon jemand die Regel verraten muss."
+    "kommentar": "Wer zuerst nur fühlt, achtet auf den Aufbau statt auf die Farben. Mit einem Beutel je Gruppe fühlt jedes Kind nach kurzer Zeit, und die Vorerfahrung vom Haareflechten kommt ins Gespräch, ohne dass schon jemand die Regel verraten muss."
    },
    {
     "phase": "Erkundung",
@@ -149,23 +149,38 @@
     "tz": [
      1
     ],
-    "lehrer": "Knotet drei breite Stoffbänder (rot, gelb, blau) an eine Stuhllehne. Drei Kinder halten je ein Ende, das sind die Stränge.\nMacht den ersten Zug vor: Das linke Kind geht in die Mitte. Fragt: „Wer steht jetzt außen? Wer ist als Nächstes dran?“\nLässt ein viertes Kind die Ansagen geben und spricht die Regel vor: „Außen in die Mitte. Einmal links, einmal rechts.“\nJede Gruppe probiert es kurz mit eigenen Bändern.",
-    "kinder": "Laufen als Stränge: Das äußere Kind geht mit seinem Band zwischen die beiden anderen. Das Band darf dabei nicht losgelassen werden.\nSagen an: „Jetzt Blau von rechts in die Mitte.“\nBetrachten das entstandene Muster auf den Bändern.\nWechseln in der Gruppe die Rollen und sprechen die Regel mit.",
+    "lehrer": "Bindet drei breite Stoffbänder (rot, gelb, blau) an eine Stuhllehne. Drei Kinder halten je ein Ende, das sind die Stränge. Alle stehen nebeneinander und schauen zum Stuhl.\nMacht den ersten Zug vor: Das linke Kind steigt mit seinem Band über das Band des mittleren Kindes und stellt sich in die Mitte. Das mittlere Kind hält tief und rückt nach außen.\nFragt: „Wer steht jetzt außen? Wer ist als Nächstes dran?“\nSpricht die Regel vor: „Außen in die Mitte. Einmal links, einmal rechts.“\nLässt jede Gruppe an ihrem Stuhl vier bis sechs Züge machen. Das vierte Kind sagt an.",
+    "kinder": "Schauen beim ersten Zug auf die Füße und auf das Band, das oben liegt.\nLaufen in der Gruppe als Stränge: Das äußere Kind geht mit seinem Band über das mittlere Band in die Mitte.\nSagen an: „Jetzt Blau von rechts in die Mitte.“\nBetrachten das Muster am Stuhl, lösen die Bänder und tauschen die Rollen, wenn Zeit ist.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Vierergruppe drei breite Stoffbänder in Rot, Gelb und Blau, ein Stuhl"
+      "name": "6 Stühle mit je drei Stoffbändern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Flechtregel"
      }
     ],
-    "kommentar": "Beim Menschenzopf wird die Regel mit dem ganzen Körper erlebt und hörbar gemacht. Große Bänder zeigen, was am kleinen Faden schwer zu sehen ist: Der äußere Strang wandert über den mittleren. Die Bewegung ersetzt eine eigene Pause.",
+    "kommentar": "Am Körper wird sichtbar, was am dünnen Faden schwer zu sehen ist: Nach jedem Zug steht ein anderes Kind außen. Weil die Ansage laut gesprochen wird, hören alle vier denselben Wechsel von links und rechts.",
     "auftrag": [
      "8 Minuten",
      "Flechtet den Menschenzopf und sagt jeden Schritt an.",
      "Zu viert: drei Stränge, ein Ansagekind",
-     "Merksatz an der Tafel",
-     "Fertig, wenn jedes Kind einmal angesagt hat.",
+     "Regelsatz an der Tafel",
+     "Fertig, wenn ihr vier Züge geschafft habt und am Stuhl ein Muster liegt.",
      "Schaut auf das Band: Liegen die Farben abwechselnd?",
      "Menschenzopf mit drei Stoffbändern"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Läuft zuerst als Strang mit und zeigt nach jedem Zug, wer jetzt außen steht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Gibt als viertes Kind die Ansagen und sagt vor jedem Zug auch schon den übernächsten an."
+     }
     ]
    },
    {
@@ -182,7 +197,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt die Flechtkarte groß. Fragt zu den Bildern: „Was passiert von einem Bild zum nächsten?“\nWiederholt den Überhandknoten: Schlaufe legen, Ende durchstecken, festziehen.\nFragt: „Warum brauchen wir oben und unten einen Knoten?“\nKlärt den Arbeitsplatz: Klemmbrett, drei Stränge, Schere bleibt am Materialtisch.",
+    "lehrer": "Zeigt die Flechtkarte groß. Fragt zu den Bildern: „Was passiert von einem Bild zum nächsten?“\nWiederholt den Überhandknoten: Schlaufe legen, Ende durchstecken, festziehen.\nFragt: „Warum brauchen wir oben und unten einen Knoten?“\nHängt die Wortkarten an die Tafel und klärt den Platz: Klemmbrett, drei Stränge, Schere bleibt am Materialtisch.",
     "kinder": "Ordnen die Schritte: Knoten, links in die Mitte, rechts in die Mitte, immer weiter, Knoten.\nBegründen: „Sonst geht alles wieder auf.“\nZeigen den Überhandknoten an einer Schnur.\nWählen drei Farben und legen die Stränge nebeneinander.",
     "medien": [
      {
@@ -191,12 +206,17 @@
      },
      {
       "typ": "frei",
-      "name": "Schnur zum Vormachen, breite Stoffbänder aus der Erkundung"
+      "name": "Schnur zum Vormachen des Knotens"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten fürs Flechten"
      },
      {
       "typ": "werkz",
       "ref": "ablauf",
-      "name": "Ablauf: Knoten, flechten, Knoten"
+      "name": "Ablauf"
      }
     ],
     "kommentar": "Wer die Schritte vorher mit eigenen Worten ordnet, kann später selbst nachsehen und wartet nicht auf die Lehrkraft. Die Frage nach den Knoten macht ihre Aufgabe klar: Sie halten die Stränge zusammen."
@@ -216,8 +236,8 @@
      2,
      3
     ],
-    "lehrer": "Klemmt jedem Kind die Stränge am Klemmbrett fest oder hilft beim ersten Knoten.\nGeht herum und fragt: „Welcher Strang ist jetzt außen? War zuletzt links oder rechts dran?“\nRät: „Zieh nach jedem Schritt ein bisschen nach, nicht zu fest.“\nBei Fehlern zeigt sie die Stelle und lässt das Kind selbst zurückflechten.\nSchnelle Kinder bearbeiten den Flechtforscher auf dem zweiten Blatt.",
-    "kinder": "Machen den Überhandknoten über alle drei Stränge und befestigen ihn am Klemmbrett.\nFlechten abwechselnd von links und rechts und sprechen leise mit.\nLegen bei einer Pause den Finger auf den letzten Schritt.\nMachen am Ende einen Überhandknoten und schneiden mit Hilfe die Enden gleich lang.",
+    "lehrer": "Hilft beim ersten Knoten und klemmt die Stränge oben am Klemmbrett fest.\nGeht herum und fragt: „Welcher Strang ist jetzt außen? War zuletzt links oder rechts dran?“\nRät: „Zieh nach jedem Schritt ein bisschen nach, nicht zu fest.“\nBei Fehlern zeigt sie die Stelle und lässt das Kind selbst zurückflechten.\nWer fertig ist, bekommt das Blatt „Mein Zopfband“ und bearbeitet den Flechtforscher.",
+    "kinder": "Machen den Überhandknoten über alle drei Stränge und befestigen ihn am Klemmbrett.\nFlechten abwechselnd von links und rechts und sprechen leise mit.\nLegen bei einer Pause den Finger auf den letzten Schritt.\nMachen am Ende einen Überhandknoten und lassen sich beim Schneiden der Enden helfen.",
     "medien": [
      {
       "typ": "blatt",
@@ -225,12 +245,16 @@
      },
      {
       "typ": "frei",
-      "name": "je Kind drei Stränge (etwa 60 cm, dicke Wolle oder Stoffstreifen), ein Klemmbrett, Scheren am Materialtisch"
+      "name": "je Kind 3 Stränge (etwa 60 cm), 1 Klemmbrett"
      },
      {
       "typ": "thema",
       "ref": "werken/knoten-flechten?abschnitt=ideen",
-      "name": "Ideen zum Flechten aus dem Thema"
+      "name": "Ideen zum Flechten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
      },
      {
       "typ": "werkz",
@@ -238,15 +262,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Das Flechten ist der Kern und bekommt die meiste Zeit, denn die Handbewegung wird erst durch viele Wiederholungen sicher. Das Klemmbrett hält den Anfang fest, so bleiben beide Hände frei. Zurückflechten statt neu beginnen zeigt, dass Fehler reparierbar sind.",
+    "kommentar": "Die Bewegung wird erst durch viele Wiederholungen sicher, deshalb bekommt das Flechten die meiste Zeit. Das Klemmbrett hält den Anfang fest, so sind beide Hände frei. Zurückflechten statt neu beginnen zeigt, dass ein Fehler an einer Stelle liegt.",
     "auftrag": [
      "25 Minuten",
      "Flechtet euer Zopfband mit einem Knoten oben und unten.",
-     "Jedes Kind flicht selbst, das Nachbarkind hält oder spricht mit.",
+     "Jedes Kind flicht selbst, das Nachbarkind hilft mit der Regel.",
      "Flechtkarte, Klemmbrett, Regel „außen in die Mitte“",
      "Fertig, wenn der untere Knoten fest ist.",
      "Streiche über den Zopf und suche Lücken.",
      "Zopfband aus drei Strängen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Flicht mit drei breiten Stoffstreifen. Das Nachbarkind spricht die Regel mit, der Anfangsknoten ist auf Wunsch schon gebunden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt je Strang drei Wollfäden in verschiedenen Farben zusammen, flicht und bearbeitet danach den Flechtforscher auf dem Blatt."
+     }
     ]
    },
    {
@@ -263,12 +297,17 @@
     "tz": [
      4
     ],
-    "lehrer": "Erklärt die drei Prüfpunkte: Knoten fest, Flechtung gleichmäßig, Ende hält.\nGibt den Satzanfang „An meinem Band ist gut …, weil …“.\nLässt Reste in die Restekiste legen, damit sie noch einmal verwendet werden können.",
-    "kinder": "Ziehen vorsichtig an den Knoten und streichen über den Zopf.\nKreuzen die Prüfpunkte an und lassen das Nachbarkind gegenprüfen.\nFüllen den Merksatz aus.\nRäumen auf und sortieren lange Reste in die Kiste.",
+    "lehrer": "Erklärt die drei Prüfpunkte am Tafelbild: Knoten fest, Zopf gleich breit, links und rechts abgewechselt.\nGibt den Satzanfang „An meinem Band ist gut …, weil …“.\nGeht herum und fragt: „Zeig mir die Stelle, an der du das siehst.“\nLässt Reste in die Restekiste legen.",
+    "kinder": "Ziehen vorsichtig an den Knoten und streichen über den Zopf.\nKreuzen die Prüfpunkte an und lassen das Nachbarkind gegenprüfen.\nFüllen den Lückentext zur Regel aus.\nRäumen auf und legen lange Reste in die Kiste.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Flechtregel"
      },
      {
       "typ": "frei",
@@ -280,8 +319,8 @@
      "8 Minuten",
      "Prüft die Bänder und füllt die Prüfkarte aus.",
      "Erst allein, dann mit dem Nachbarkind",
-     "Prüfpunkte auf dem Blatt, Zopfband vom Einstieg zum Vergleichen",
-     "Fertig, wenn alle Prüfpunkte angekreuzt sind und der Merksatz voll ist.",
+     "Prüfpunkte auf dem Blatt und an der Tafel",
+     "Fertig, wenn alle Prüfpunkte angekreuzt sind und die Lücken gefüllt sind.",
      "Das Nachbarkind zieht am Knoten und sagt, was es sieht.",
      "Prüfkarte zum Zopfband"
     ]
@@ -299,15 +338,15 @@
     "tz": [
      4
     ],
-    "lehrer": "Lässt die Bänder auf den Plätzen liegen, jeweils mit Namensschild.\nImpuls: „Suche ein Band, bei dem die Flechtung gleichmäßig ist. Sag dem Kind, woran du das siehst.“",
-    "kinder": "Gehen leise herum und betrachten die Bänder.\nGeben eine Rückmeldung mit Grund, zum Beispiel „Bei dir sieht jede Stelle gleich breit aus“.",
+    "lehrer": "Lässt jedes Band mit Namensschild am Platz liegen.\nImpuls: „Suche ein Band, das überall gleich breit ist. Sag dem Kind, woran du das siehst.“\nAchtet darauf, dass jedes Kind eine Rückmeldung bekommt: „Schau zuerst zu deinem Nachbarplatz.“",
+    "kinder": "Gehen leise herum und betrachten die Bänder.\nGeben zuerst dem Kind am Nachbarplatz und dann einem weiteren eine Rückmeldung mit Grund, zum Beispiel „Bei dir sieht jede Stelle gleich breit aus“.",
     "medien": [
      {
       "typ": "frei",
       "name": "fertige Zopfbänder mit Namensschildern"
      }
     ],
-    "kommentar": "Alle Werkstücke werden gesehen. Die Rückmeldung mit Grund übt, genau hinzuschauen, und würdigt auch eigene Farbideen."
+    "kommentar": "Die Rückmeldung mit Grund zwingt zum genauen Hinschauen auf die Stellen des Zopfes. Die feste erste Station beim Nachbarn sorgt dafür, dass kein Band übersehen wird."
    },
    {
     "phase": "Reflexion",
@@ -324,20 +363,20 @@
      1,
      4
     ],
-    "lehrer": "Zeigt drei Bänder und eine halb geflochtene Vorlage und fragt: „Welcher Strang ist jetzt dran? Woher weißt du das?“\nDaumenprobe: „Ich kann ohne Karte weiterflechten.“\nGibt einen Ausblick: „Aus zwei Fäden können wir auch eine Schnur drehen. Das probieren wir beim nächsten Mal.“",
-    "kinder": "Antworten mit der Regel: „Zuletzt war links, jetzt kommt der rechte äußere Strang in die Mitte.“\nZeigen mit dem Daumen, wie sicher sie sind.\nSagen, was beim Flechten schwierig war und was geholfen hat.",
+    "lehrer": "Zeigt das halb geflochtene Band und fragt: „Welcher Strang ist jetzt dran? Woher weißt du das?“\nLegt drei Vorzeigebänder daneben: „Bei welchem wurde zweimal dieselbe Seite genommen?“ Ein Band hat diesen Fehler absichtlich.\nDaumenprobe: „Ich kann ohne Karte weiterflechten.“\nFragt zum Abschluss: „Wo würde dein Band halten müssen, wenn du es benutzt?“",
+    "kinder": "Antworten mit der Regel: „Zuletzt war links, jetzt kommt der rechte äußere Strang in die Mitte.“\nSuchen die ungleiche Stelle und erklären sie.\nZeigen mit dem Daumen, wie sicher sie sind.\nNennen Verwendungen: Armband, Lesezeichen, Band am Ranzen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "ein halb geflochtenes Band"
+      "name": "1 halb geflochtenes Band, 3 Vorzeigebänder, davon eines mit Fehler"
      }
     ],
-    "kommentar": "Das Weiterflechten an einer fremden Stelle zeigt, ob die Regel verstanden wurde und nicht nur nachgemacht. Die Daumenprobe zeigt, wem beim nächsten Mal noch ein Partner helfen soll."
+    "kommentar": "Das Weiterflechten an einer fremden Stelle zeigt, ob ein Kind die Regel anwendet oder nur nachgemacht hat. Die Daumenprobe zeigt, wer beim nächsten Flechten noch ein Partnerkind braucht."
    }
   ],
-  "material": "Für jedes Kind: drei Stränge aus dicker Wolle oder Stoffstreifen, etwa 60 cm lang, in drei Farben, ein Klemmbrett, Flechtkarte und Prüfkarte; für Erweitert zusätzlich dünnere Wollfäden in mehreren Farben (drei je Strang)\nFür jede Vierergruppe: drei breite Stoffbänder in Rot, Gelb und Blau (je etwa 1,5 m) und ein Stuhl\nFür die Lehrkraft: Stoffsäckchen mit fertigem Zopfband, Schnur zum Vormachen des Knotens, Scheren am Materialtisch, Restekiste, Namensschilder, ein halb geflochtenes Band für die Reflexion\nVorher ausprobieren: Passt die Stranglänge zur Zeit? Für das Zopfband reichen etwa 30 cm Flechtung.",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Regel: Der äußere Strang kommt in die Mitte, abwechselnd von links und rechts. Knoten sind hier nur das Werkzeug, um Anfang und Ende zu sichern.\n– Kordel drehen, Schleife und Fadenlegen folgen in eigenen Stunden.\n\nDifferenzierung\n– Basis: breite Stoffstreifen in drei Farben, Klemmbrett, Partnerkind spricht die Regel mit, Merksatz mit Wortspeicher.\n– Erweitert: mehrere dünne Wollfäden je Strang in verschiedenen Farben, Flechtforscher mit Farbfolge.\n– Sprache: die Wörter Strang, außen, Mitte, links, rechts und Knoten mit Gegenstand an die Tafel hängen.\n– Motorik: Wer den Knoten noch nicht schafft, bekommt einen vorbereiteten Anfangsknoten und übt den zweiten mit Hilfe.\n\nSicherheit\n– Bänder und Schnüre werden nicht um den Hals gelegt.\n– Beim Menschenzopf langsam gehen und das Band locker halten. Scheren bleiben am Materialtisch.\n\nWenn die Zeit knapp wird\n– Den Galeriegang auf den eigenen Gruppentisch beschränken und den Flechtforscher weglassen.",
-  "sachanalyse": "Flechten\n– Beim Flechten werden Stränge aus biegsamem Material ineinandergeschlungen [[fhnwfl]]\n– Anders als beim Weben treffen die Fäden dabei nicht rechtwinklig aufeinander [[fhnwfl]]\n– In der Grundform braucht man zum Flechten kein Werkzeug [[fhnwfl]]\nDer Dreier-Zopf\n– Die drei Stränge liegen auf gleicher Höhe und werden oben verknotet, dann wandert abwechselnd der linke und der rechte äußere Strang zur Mitte, am Ende wird wieder verknotet [[webbri]]\n– Zu zweit geht es leichter: Ein Kind hält oberhalb des Knotens fest, das andere flicht [[webbri]]\nKnoten\n– Der Überhandknoten dient zum Anbinden oder Festknoten und mit zwei Fäden zur Fadenverlängerung [[lpwe10 14]]\n– Der Endknoten gehört zum Vorbereiten des Fadens beim Nähen [[lpwe26 13]]\nGeflochtenes in Alltag und Geschichte\n– Geflochten werden nicht nur Haare, sondern zum Beispiel auch Körbe, Matten, Seile, Ledergürtel und Hefezöpfe [[fhnwfl]]\n– Flechten gilt als eines der ältesten Handwerke, schon Umhang und Schuhe von „Ötzi“ waren teilweise geflochten [[fhnwfl]]",
+  "material": "Je Kind: 3 Stränge aus dicker Wolle oder Stoffstreifen (etwa 60 cm, drei Farben), 1 Klemmbrett, 1 Namensschild; für Erweitert 9 dünnere Wollfäden (3 je Strang); für Basis breite Stoffstreifen\nJe Vierergruppe (6): 3 breite Stoffbänder rot, gelb, blau (etwa 1,5 m), 1 Stuhl, 1 Stoffbeutel mit Zopfband\nReserve: je Paar 3 weitere Stränge\nLehrkraft: 3 Vorzeigebänder (eines mit Fehler), 1 halb geflochtenes Band, Schnur, Scheren am Materialtisch, Restekiste",
+  "notizen": "Plan B\n– Gelingt der Menschenzopf nicht, führt die Lehrkraft ihn mit einer Gruppe in der Mitte vor, die anderen sagen an.\n– Wird die Zeit knapp, entfällt der Flechtforscher, und der Galeriegang bleibt am Gruppentisch.\nErwartete Ergebnisse\n– Zopfband mit etwa 20 bis 30 cm Flechtung und zwei Knoten.\n– Flechtforscher: Nach sechs Zügen liegen die Farben wieder wie am Anfang.\nSicherheit\n– Bänder und Schnüre kommen nicht um den Hals oder um Finger.\n– Beim Menschenzopf langsam gehen, das Band locker halten, nicht rennen.\n– Scheren bleiben am Materialtisch.\nOrganisation\n– Stränge vorher abzählen und bündeln, sechs Stühle mit genug Platz aufstellen.",
+  "sachanalyse": "Flechten\n– Beim Flechten werden Stränge aus biegsamem Material ineinandergeschlungen [[fhnwfl]]\n– Anders als beim Weben treffen die Fäden dabei nicht rechtwinklig aufeinander [[fhnwfl]]\n– In der Grundform braucht man zum Flechten kein Werkzeug [[fhnwfl]]\nDer Dreier-Zopf\n– Die drei Stränge liegen auf gleicher Höhe und werden oben verknotet, dann wandert abwechselnd der linke und der rechte äußere Strang zur Mitte, am Ende wird wieder verknotet [[webbri]]\n– Zu zweit geht es leichter: Ein Kind hält oberhalb des Knotens fest, das andere flicht [[webbri]]\nKnoten\n– Der Überhandknoten dient zum Anbinden oder Festknoten und mit zwei Fäden zur Fadenverlängerung [[lpwe10 14]]\n– Eine österreichische Handreichung sieht das Flechten in der 2. Schulstufe vor, mit „weben, flechten“ als Bewertungskriterium [[oot 18, 19, 40]]\nGeflochtenes in Alltag und Geschichte\n– Geflochten werden nicht nur Haare, sondern zum Beispiel auch Körbe, Matten, Seile, Ledergürtel und Hefezöpfe [[fhnwfl]]\n– Flechten gilt als eines der ältesten Handwerke, schon Umhang und Schuhe von „Ötzi“ waren teilweise geflochten [[fhnwfl]]",
   "lernvoraussetzungen": "Die Kinder kennen Zöpfe aus dem Alltag und haben Fäden schon verknotet. Die Flechtregel als Abfolge mit links und rechts und das selbstständige Weiterflechten sind neu. Links und rechts werden in der Stunde mit Bändern und Zeigen gestützt.",
   "lv": {
    "vw": [
@@ -408,7 +447,117 @@
    "Die Schülerinnen und Schüler können mit Hilfe der Flechtkarte in der richtigen Reihenfolge die Arbeitsschritte vom ersten bis zum letzten Knoten erklären.",
    "Die Schülerinnen und Schüler können mit drei Strängen weitgehend selbstständig ein Zopfband mit einem Überhandknoten am Anfang und am Ende flechten.",
    "Die Schülerinnen und Schüler können mit Hilfe der Prüfkarte nach festen Prüfpunkten das eigene Zopfband einschätzen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten fürs Flechten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "der Strang",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M26 6q14 13 0 26t0 26M38 6q14 13 0 26t0 26'/></svg>"
+     },
+     {
+      "v": "außen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 10v44M10 10v44M54 10v44'/><circle cx='10' cy='32' r='6' fill='black'/><circle cx='54' cy='32' r='6' fill='black'/></svg>"
+     },
+     {
+      "v": "die Mitte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 10v44M10 10v44M54 10v44'/><circle cx='32' cy='32' r='7' fill='black'/></svg>"
+     },
+     {
+      "v": "links",
+      "r": "",
+      "bild": "zeichen:links"
+     },
+     {
+      "v": "der Knoten",
+      "r": "",
+      "bild": "bilder/werken/ueberhandknoten-foto.webp"
+     },
+     {
+      "v": "rechts",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild Flechtregel",
+    "art": "text",
+    "text": "Außen in die Mitte.\nEinmal links, einmal rechts.\n\nKnoten oben, dann flechten, Knoten unten.\n\nIst mein Band gut?\n1. Knoten fest\n2. überall gleich breit\n3. links und rechts abgewechselt\n\nAn meinem Band ist gut …, weil …"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Selbst ein Zopfband flechten: Wie viele Stoffstreifen und wie viel Zeit braucht es für etwa 30 cm Zopf? Stranglänge danach festlegen.",
+    "tage": 7
+   },
+   {
+    "t": "Alte T-Shirts oder Stoffreste in drei Farben sammeln und 3 breite Bänder je Gruppe (etwa 1,5 m) zuschneiden",
+    "tage": 7
+   },
+   {
+    "t": "Stränge für die Kinder auf etwa 60 cm schneiden und je Kind drei Farben bündeln",
+    "tage": 2
+   },
+   {
+    "t": "6 Zopfbänder flechten und in 6 Stoffbeutel stecken, dazu 3 Vorzeigebänder (bei einem absichtlich zweimal dieselbe Seite) und 1 halb geflochtenes Band für die Reflexion",
+    "tage": 2
+   },
+   {
+    "t": "Wortkarten drucken, Blätter kopieren, für Kinder mit Unterstützung Anfangsknoten binden",
+    "tage": 1
+   },
+   {
+    "t": "In jeder Ecke einen Stuhl mit drei Stoffbändern vorbereiten",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Regel ohne Augen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Gibt jedem Paar drei neue Stränge mit Anfangsknoten: „Ein Kind flicht mit geschlossenen Augen. Das andere sagt nur, welche Seite dran ist. Nach vier Zügen wird getauscht.“\nFragt danach: „Woran haben deine Finger den äußeren Strang gefunden?“",
+   "kinder": "Halten die Stränge, tasten nach dem äußeren Strang und legen ihn in die Mitte.\nSagen links oder rechts an und prüfen die vier Züge mit den Augen.\nBeschreiben: „Ich zähle drei Fäden mit den Fingern ab.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 3 Stränge mit Anfangsknoten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die meisten Bänder früh geprüft sind. Ohne Augenkontrolle müssen die Kinder wissen, welche Seite dran ist und wo außen liegt, und wenden so die Regel an."
+  },
+  "dida": {
+   "exemplar": "Der Dreier-Zopf steht für alle Verfahren, bei denen aus mehreren schwachen, biegsamen Strängen ein Band wird. An ihm lässt sich zeigen, dass eine einzige, immer wiederholte Regel ein regelmäßiges Muster erzeugt. Mit nur drei Strängen bleibt diese Regel für Zweitklässler überschaubar.",
+   "gegenwart": "Viele Kinder tragen Zöpfe oder sehen sie beim Geschwisterkind, kennen Hefezopf und geflochtene Körbe. Gemacht haben die meisten den Zopf noch nie selbst, weil jemand anderes die Haare flicht. Das fertige Band können sie am Ranzen oder als Lesezeichen benutzen.",
+   "zukunft": "Wer außen, Mitte und den Wechsel der Seiten sicher verfolgt, kann später mit vier Strängen flechten, weben und eine Anleitung mit festen Schrittfolgen lesen. Das Prüfen an festen Merkmalen kehrt bei jedem weiteren Werkstück wieder.",
+   "struktur": "Die Stellung der Stränge ändert sich mit jedem Zug: Der bewegte äußere Strang wird zum mittleren, der mittlere rückt nach außen. Darum muss die Seite wechseln, sonst wandert derselbe Strang nur hin und her. Die beiden Knoten halten fest, was die Regel erzeugt hat.",
+   "zugang": "Der Beutel macht neugierig auf den Aufbau, bevor er zu sehen ist. Im Menschenzopf wird die Regel zu einem Weg, den ein Kind selbst geht. Erst dann wandert dieselbe Regel in die Finger.",
+   "reduktion": "Ausgewählt ist der flache Zopf aus drei Strängen mit je einem Knoten oben und unten. Vierer-Zopf, Rundflechten und Kordel bleiben weg. Dass der bewegte Strang immer über den mittleren geht, wird gezeigt und vorgemacht, aber nicht als eigene Regel gelernt. Das ist richtig, weil es sich beim Halten am Klemmbrett von selbst ergibt, solange die Stränge flach bleiben.",
+   "methodik": "Die Regel wird zuerst mit großen Bändern in der Gruppe erlebt, statt sie nur an der Flechtkarte vorzulesen, weil eine Bildfolge allein den Platzwechsel nicht zeigt. Danach flicht jedes Kind ein eigenes Band, damit alle Finger üben und keines nur hält. Die Prüfpunkte kommen erst nach dem Flechten, damit sie auf ein wirkliches Band bezogen sind.",
+   "diff": "Alle flechten ein Band mit zwei Knoten und prüfen es an drei Punkten. Basis arbeitet mit breiten Stoffstreifen, einem Partnerkind als Ansage und auf Wunsch fertigem Anfangsknoten. Erweitert führt je Strang drei Wollfäden und verfolgt die Farben im Flechtforscher. Entschieden wird nach den ersten vier Zügen im Menschenzopf und am Klemmbrett: Wer zögert, welcher Strang außen ist, beginnt breit.",
+   "schwierig": "Ein Kind nimmt zweimal dieselbe Seite: Es legt den Finger auf den letzten bewegten Strang und sagt die andere Seite an, dann wird bis dorthin zurückgeflochten. Die Stränge verdrehen sich: Es streicht nach jedem zweiten Zug alle drei bis unten glatt. Der Zopf wird zu fest und krumm: Die Lehrkraft lässt an einem lockeren Vorzeigeband fühlen und den nächsten Zug nur sanft nachziehen."
+  }
  },
  "blaetter": [
   {
@@ -416,7 +565,9 @@
    "name": "Flechtkarte: So wird dein Zopf",
    "s": {
     "titel": "So flechtest du",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -459,7 +610,8 @@
    "s": {
     "titel": "Mein Zopfband",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

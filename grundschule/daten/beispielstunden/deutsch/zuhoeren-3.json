@@ -1,0 +1,527 @@
+{
+ "thema": "deutsch/zuhoeren",
+ "titel": "Unter dem Stuhl oder auf dem Stuhl? Hören und genau nachlegen",
+ "kurz": "Zu zweit beschreiben die Kinder hinter einer Sichtwand ein Zimmer, legen nach, fragen nach und finden das Wort, an dem es schiefging.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Eine mündliche Beschreibung genau anhören und durch Legen umsetzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "jemanden verstehen, der etwas mündlich beschreibt oder erzählt"
+   }
+  },
+  "grobziel2": "Verstehen und Nichtverstehen beim Zuhören zum Ausdruck bringen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-3",
+    "t": "auf Gehörtes/Gesehenes reagieren und Verstehen bzw. Nichtverstehen zum Ausdruck bringen (verbal oder gestischmimisch)"
+   }
+  },
+  "kinderziel": "Heute höre ich auf die kleinen Wörter und frage nach, wenn ich unsicher bin.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Zimmerplan",
+     "mass": "genau",
+     "inhalt": "die Bildkärtchen nach den gehörten Sätzen",
+     "op": "legen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Kärtchen und den Wörtern „auf“, „unter“ und „neben“",
+     "erw": "mit sechs Kärtchen und Sätzen mit zwei Angaben, mit „nicht“ oder mit „zuerst“ und „danach“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei Unsicherheit",
+     "mass": "mit einer genauen Frage",
+     "inhalt": "nach dem unklaren Wort",
+     "op": "fragen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Meinst du …?“",
+     "erw": "mit einer eigenen Frage, die zwei Möglichkeiten nennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Sprechende",
+     "mass": "deutlich und der Reihe nach",
+     "inhalt": "die Lage jedes Kärtchens",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem kurzen Satz je Kärtchen",
+     "erw": "mit zwei Angaben in einem Satz, etwa „unter dem Tisch, rechts vom Ball“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleichen der beiden Zimmer",
+     "mass": "begründet",
+     "inhalt": "das Wort, an dem es schiefging,",
+     "op": "benennen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das falsch gelegte Kärtchen und Sagen des Wortes",
+     "erw": "mit einem Tipp, wie der Satz genauer wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Die Katze und der Tisch",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt Zimmerplan, Katze und Ball. Erklärt: „Legt erst, wenn der Satz zu Ende ist.“\nSagt einmal, langsam: „Lege den Ball unter das Bett.“\nDann: „Lege die Katze nicht auf den Tisch, sondern unter den Tisch.“\nSagt noch: „Lege den Ball unter den Stuhl.“\nLässt vergleichen: „Wo ist eure Katze? Wer hat sie zuerst auf den Tisch gelegt? Warum passiert das?“",
+    "kinder": "Legen erst nach dem letzten Wort.\nZeigen ihre Pläne hoch.\nStellen fest: „Die Katze muss unter den Tisch.“ und „Ich habe bei Tisch schon losgelegt, dabei kam noch sondern.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Sätze zum Vorsprechen"
+     }
+    ],
+    "kommentar": "Bei „nicht auf, sondern unter“ führt das frühe Loslegen zum Fehler. So erleben die Kinder sofort, warum man bis zum Ende hören muss.",
+    "kommentarAp": "Alle handeln gleich zu Beginn mit eigenem Material. Unterschiede sind Anlass zum Gespräch, nicht zum Tadel."
+   },
+   {
+    "phase": "Erarbeitung: So läuft das Spiel",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt eine Schultasche als Sichtwand zwischen sich und ein Kind.\nLegt heimlich und sagt: „Der Ball ist beim Tisch.“\nLässt das Kind legen, dann beide Pläne zeigen.\nFragt: „Woran lag es? Was hättest du fragen können?“\nHeftet die Wortkarten an die Tafel, auch „Meinst du …?“, und zeigt jede Lage mit dem Ball am Plan.\nErklärt: „Hinter heißt: Das Kärtchen guckt nur halb hervor.“",
+    "kinder": "Sehen den Unterschied und erklären: „Beim Tisch ist zu ungenau. Unter oder neben?“\nDas Kind probt: „Meinst du unter dem Tisch oder neben dem Tisch?“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Lage"
+     },
+     {
+      "typ": "frei",
+      "name": "Schultasche als Sichtwand"
+     }
+    ],
+    "kommentar": "Die absichtlich ungenaue Beschreibung macht deutlich, warum Nachfragen nötig ist und kein Zeichen von Unaufmerksamkeit.",
+    "kommentarAp": "Die Lehrkraft macht den Fehler selbst. So wird Nachfragen zum erwünschten Verhalten."
+   },
+   {
+    "phase": "Übung: Mein Zimmer, dein Zimmer, erste Runde",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Bildet Paare mit Tasche dazwischen. „A legt heimlich und beschreibt, B legt nach. Erst am Ende Tasche weg.“\nSichert die Ruhe mit der Lautstärke-Ampel.\nHört bei einzelnen Paaren zu und fragt B: „Was hast du gehört? Was willst du fragen?“",
+    "kinder": "A legt 3 oder 6 Kärtchen und beschreibt Satz für Satz.\nB legt und fragt nach: „Meinst du auf dem Regal ganz oben?“\nTasche weg, vergleichen: „Der Teddy ist falsch. Du hast neben gesagt, ich habe auf gehört.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Lage"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Schultaschen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Die Sichtwand zwingt zum Verständigen nur mit Worten. Der Vergleich am Ende ist eine Kontrolle ohne Lehrkraft.",
+    "kommentarAp": "Zu zweit traut sich auch ein stilles Kind zu fragen. Fehler gehören beiden: dem Sprechenden und dem Hörenden.",
+    "auftrag": [
+     "11 Minuten",
+     "Beschreibe dein Zimmer. Dein Partnerkind legt nach und darf fragen.",
+     "Zu zweit, mit Sichtwand",
+     "Wortkarten, „Meinst du …?“",
+     "Fertig, wenn ihr verglichen und das schwere Wort gefunden habt.",
+     "Beide Pläne nebeneinander",
+     "Zimmer nachbauen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nutzt Katze, Ball und Buch und die Wörter auf, unter, neben. Je Kärtchen ein Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nutzt alle sechs Kärtchen, zwei Angaben je Satz, „links vom“, „nicht“, „zuerst“ und „danach“."
+     }
+    ]
+   },
+   {
+    "phase": "Übung: Rollentausch",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Jetzt beschreibt B. Sagt vorher eurem Partnerkind, worauf ihr hören wollt.“\nFordert schnelle Paare auf: „Wer fertig ist, spielt eine Runde mit einem Satz mit ‚nicht‘.“\nNotiert gehörte Stolperwörter.",
+    "kinder": "B legt und beschreibt, A legt nach und fragt.\nVergleichen und suchen wieder das Wort.\nSchreiben ihr Stolperwort auf eine Wortkarte.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Schultaschen, 24 leere Zettel"
+     }
+    ],
+    "kommentar": "Der Vorsatz richtet das Hören auf die kritischen Wörter. Der Rollentausch macht Sprechen und Hören erfahrbar.",
+    "kommentarAp": "Der Wechsel hält die Spannung und gibt jedem Kind beide Rollen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "B beschreibt mit Katze, Ball und Buch, ein Satz je Kärtchen. A darf mit „Meinst du …?“ fragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "B beschreibt alle sechs Kärtchen mit zwei Angaben und baut mindestens einen Satz mit „nicht“ ein."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Die wichtigen kleinen Wörter",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sammelt die Zettel in der Mitte: „Welches Wort hat bei euch etwas verändert?“\nErfindet mit der Klasse Handzeichen für auf, unter, neben, hinter, nicht.\nSagt drei Sätze, die Kinder zeigen mit.\nFragt: „Wann ist Nachfragen klug?“",
+    "kinder": "Nennen: „Bei mir war es ‚nicht‘.“\nMachen die Zeichen vor und nach.\nAntworten: „Wenn man es nicht sicher weiß.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Sätze für die Handzeichen"
+     },
+     {
+      "typ": "frei",
+      "name": "Zettel aus der zweiten Runde"
+     }
+    ],
+    "kommentar": "Die Handzeichen verankern die Wörter und lassen sich bei späteren Arbeitsaufträgen wieder nutzen.",
+    "kommentarAp": "Jedes Kind kann mit einem Zeichen antworten, auch ohne zu sprechen."
+   }
+  ],
+  "material": "12 Schultaschen oder Ordner als Sichtwand\n24 leere Zettel, Stifte\n24 Umschläge mit je 3 Kärtchen und 24 weitere für Schuh, Teddy, Tasse",
+  "notizen": "Organisation\n– Paare vorher festlegen. Kinder, die schwer hören, sitzen am Rand mit wenig Lärm und sehen den Mund des Partnerkinds.\n– Gelegt wird nur auf dem eigenen Plan, die Sichtwand bleibt bis zum Vergleich.\nPlan B\n– Zeit knapp: In der zweiten Runde nur drei Kärtchen.\n– Ein Paar ist früh fertig: „Quatschzimmer“ bauen, etwa die Katze auf dem Regal und den Schuh im Bett.\nErwartete Ergebnisse\n– Stolperwörter sind oft nicht, neben, hinter, links und rechts.\n– Verschiedene Plätze unter demselben Möbelstück sind alle richtig.",
+  "sachanalyse": "Verstehen sichern\n– Manche Kinder sind gewohnt, Gesprochenes nur teilweise zu verstehen und mit Bruchstücken auszukommen [[sks 50]]\n– Einzelne Arbeitsschritte lassen sich konkret erfragen, um das Verstehen abzusichern [[sks 69]]\n– Repair-Strategien sind das, was man tut, wenn eine Passage nicht verstanden wurde, und lassen sich fördern [[sks 38]]\nHören und Beschreiben\n– Auditive Wahrnehmung heißt, Gehörtes zu erfassen, zu ordnen, zu deuten, zu verarbeiten und wiederzugeben [[sks 57]]\n– Beim Bilddiktat beschreibt ein Kind, das andere malt, am Ende wird verglichen [[sks 76]]\n– Anweisungen werden erst gegeben, wenn es ruhig ist [[sks 42]]\n– Kurze, häufig wiederkehrende Übungen mit Ruhezeiten sind besser als lange [[sks 58]]\n– Bei AVWS ist das Verstehen von Sprache bei Störgeräuschen erschwert [[sks 83]]",
+  "lernvoraussetzungen": "Die Kinder verstehen die gängigen Lagewörter unterschiedlich sicher und können zu zweit nach Regeln spielen. „Links“ und „rechts“ sind noch nicht bei allen gefestigt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Satz bis zum Ende anhören",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Lagewörter in einem Satz verwenden",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd sprechen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer nachfragt, hat nicht aufgepasst."
+    },
+    {
+     "t": "Das Partnerkind sieht schon, was ich meine."
+    },
+    {
+     "t": "Manche antworten mit „ja“, obwohl sie nicht alles verstanden haben.",
+     "b": [
+      "sks",
+      "50"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit drei Kärtchen und drei Wörtern",
+     "art": "diff"
+    },
+    {
+     "t": "Sichere nutzen „nicht“ und zwei Angaben",
+     "art": "diff"
+    },
+    {
+     "t": "Lagewörter vorab am Plan zeigen, „Meinst du …?“ an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Sitzpartner festlegen, Kärtchen in Umschläge sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Zimmerplan 24-mal kopieren, Wortkarten drucken",
+    "tage": 2
+   },
+   {
+    "t": "Unteren Streifen abschneiden und zerschneiden: je Kind Katze, Ball, Buch in einen Umschlag, Schuh, Teddy, Tasse in einen zweiten",
+    "tage": 1
+   },
+   {
+    "t": "Tafelpfeile für links und rechts anbringen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten Lage",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "auf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='500' height='500' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='18' y='26' width='28' height='22'/><circle cx='32' cy='17' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "unter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='500' height='500' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='18' y='26' width='28' height='22'/><circle cx='32' cy='55' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "neben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='500' height='500' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='18' y='26' width='28' height='22'/><circle cx='56' cy='39' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "hinter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='500' height='500' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='18' y='26' width='28' height='22'/><circle cx='44' cy='24' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "nicht",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Meinst du …?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Sätze zum Vorsprechen",
+    "art": "text",
+    "text": "Phase 1, jeden Satz nur einmal:\n1. Lege den Ball unter das Bett.\n2. Lege die Katze nicht auf den Tisch, sondern unter den Tisch.\n3. Lege den Ball unter den Stuhl.\n\nPhase 2, mit Absicht ungenau:\n„Der Ball ist beim Tisch.“\nMusterfrage: „Meinst du unter dem Tisch oder neben dem Tisch?“\n\nReflexion, mit Handzeichen:\n„Der Ball ist auf dem Stuhl.“\n„Die Katze ist unter dem Bett.“\n„Die Tasse ist nicht auf dem Tisch.“"
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können auf dem Zimmerplan genau die Bildkärtchen nach den gehörten Sätzen legen.",
+   "Die Schülerinnen und Schüler können bei Unsicherheit mit einer genauen Frage nach dem unklaren Wort fragen.",
+   "Die Schülerinnen und Schüler können als Sprechende deutlich und der Reihe nach die Lage jedes Kärtchens beschreiben.",
+   "Die Schülerinnen und Schüler können beim Vergleichen der beiden Zimmer begründet das Wort, an dem es schiefging, benennen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der schwerste Satz",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Erfindet zu zweit den schwersten Satz für die Klasse. Er darf höchstens zwei Kärtchen haben und soll ein Wort enthalten, bei dem man gut hinhören muss.“\nLässt zwei bis drei Paare ihren Satz einmal vorsprechen, alle legen, das Paar kontrolliert.",
+   "kinder": "Denken sich einen Satz aus, zum Beispiel „Lege die Tasse nicht unter, sondern auf den Stuhl.“\nAlle legen und fragen bei Bedarf „Meinst du …?“.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn beide Runden fertig sind. Wer einen schweren Satz baut, muss genau wissen, welche Wörter beim Hören entscheiden.",
+   "kommentarAp": "Die Klasse probiert den Satz eines Paares, Fehler gehören zum Spiel."
+  },
+  "dida": {
+   "exemplar": "Das Zimmer mit Katze und Ball steht für alle Aufträge, bei denen ein kleines Wort bestimmt, was zu tun ist. Wer hier erlebt, dass auf statt unter alles ändert, hat einen Grund, bei Arbeitsaufträgen genau hinzuhören.",
+   "gegenwart": "Die Kinder hören täglich Sätze wie „neben den Ranzen“ oder „nicht ins Heft“. Oft reagieren sie auf das erste bekannte Wort und merken den Irrtum erst, wenn andere etwas anderes tun.",
+   "zukunft": "Genaue Lagewörter braucht man beim Wegbeschreiben, beim Bauen nach Anleitung und in Mathe beim Beschreiben von Lagen. Nachfragen wird zum Werkzeug, das in jedem späteren Gespräch trägt.",
+   "struktur": "Ein Satz zur Lage nennt ein Ding, ein Verhältnis und einen Bezugspunkt. Fehlt eines oder ist es ungenau, gibt es mehrere richtige Pläne. Das Nachfragen zielt auf genau das fehlende Stück.",
+   "zugang": "Alle legen denselben Satz und halten die Pläne hoch. Liegt die Katze verschieden, fragt sich die Klasse sofort, wer richtig gehört hat. Das Ergebnis ist zu sehen, niemand muss es lesen.",
+   "reduktion": "Es gibt vier Möbel, sechs Dinge und wenige Lagewörter. „Vor“ und räumliche Tiefe bleiben weg, „hinter“ wird als halb verdeckt vereinbart. Links und rechts sind am Plan beschriftet, damit nicht die Orientierung am eigenen Körper geprüft wird.",
+   "methodik": "Die Sichtwand nimmt Zeigen und Abschauen weg, so bleibt nur die Sprache. Ein gezeichneter Auftrag würde das Hören umgehen. Erst hört die Klasse gemeinsam, dann wird die Nachfrage an einem absichtlich ungenauen Satz geübt, dann wechseln im Paar beide Rollen.",
+   "diff": "Alle legen, beschreiben, fragen und suchen das schwierige Wort. Basis: drei Kärtchen und auf, unter, neben mit Wortkarten. Erweitert: sechs Kärtchen, zwei Angaben, nicht und eine Reihenfolge. Wer in der Aktivierung zwei von drei Sätzen falsch legt, beginnt mit drei Kärtchen.",
+   "schwierig": "Ein Kind zeigt hinter der Tasche mit dem Finger: an die Regel erinnern und die Hände flach hinlegen lassen. Die Paare streiten, wer schuld ist: gemeinsam nach dem Wort suchen und fragen, wie der Satz genauer wird. Niemand fragt nach: beim Herumgehen selbst einen ungenauen Satz sagen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zimmerplan mit Kärtchen",
+   "s": {
+    "titel": "Mein Zimmer",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Höre genau. Lege die Bilder an ihren Platz.",
+     "loesung": "Die Lösung ist das Zimmer des Partnerkinds.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 520' width='600' height='520'><rect x='3' y='3' width='594' height='514' stroke='black' stroke-width='3' fill='white'/><path d='M5 240H595M5 495H595' stroke='black' stroke-width='10' fill='none'/><path d='M35 65V240M275 100V240' stroke='black' stroke-width='10' fill='none'/><rect x='35' y='100' width='240' height='38' stroke='black' stroke-width='3' fill='white'/><rect x='45' y='70' width='60' height='30' stroke='black' stroke-width='3' fill='white'/><rect x='430' y='30' width='140' height='210' stroke='black' stroke-width='3' fill='white'/><path d='M430 100H570M430 170H570' stroke='black' stroke-width='10' fill='none'/><rect x='45' y='350' width='250' height='24' stroke='black' stroke-width='3' fill='white'/><path d='M62 374V495M278 374V495' stroke='black' stroke-width='10' fill='none'/><path d='M390 290V495M500 390V495M390 390H505' stroke='black' stroke-width='10' fill='none'/><text x='40' y='50' font-family='Arial' font-size='28'>links</text><text x='415' y='50' font-family='Arial' font-size='28' text-anchor='end'>rechts</text></svg>",
+     "ratio": 0.867,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 120' width='600' height='120'><rect x='1' y='1' width='98' height='118' fill='white' stroke='black' stroke-width='1' stroke-dasharray='5 4'/><g transform='translate(8 6) scale(.84)'><circle cx='50' cy='62' r='28' stroke='black' stroke-width='4' fill='white'/><path d='M27 47L25 18L45 36M55 36L75 18L73 47' stroke='black' stroke-width='4' fill='white'/><circle cx='40' cy='58' r='4'/><circle cx='60' cy='58' r='4'/><path d='M42 75h16' stroke='black' stroke-width='3'/></g><text x='50' y='110' font-family='Arial' font-size='17' text-anchor='middle'>Katze</text><rect x='101' y='1' width='98' height='118' fill='white' stroke='black' stroke-width='1' stroke-dasharray='5 4'/><g transform='translate(108 6) scale(.84)'><circle cx='50' cy='50' r='38' stroke='black' stroke-width='4' fill='white'/><path d='M12 50H88M50 12Q25 50 50 88Q75 50 50 12' stroke='black' stroke-width='4' fill='none'/></g><text x='150' y='110' font-family='Arial' font-size='17' text-anchor='middle'>Ball</text><rect x='201' y='1' width='98' height='118' fill='white' stroke='black' stroke-width='1' stroke-dasharray='5 4'/><g transform='translate(208 6) scale(.84)'><rect x='22' y='15' width='56' height='70' stroke='black' stroke-width='4' fill='white'/><path d='M34 15V85' stroke='black' stroke-width='5'/></g><text x='250' y='110' font-family='Arial' font-size='17' text-anchor='middle'>Buch</text><rect x='301' y='1' width='98' height='118' fill='white' stroke='black' stroke-width='1' stroke-dasharray='5 4'/><g transform='translate(308 6) scale(.84)'><path d='M15 35H45L52 55Q85 58 88 75H15Z' stroke='black' stroke-width='4' fill='white'/></g><text x='350' y='110' font-family='Arial' font-size='17' text-anchor='middle'>Schuh</text><rect x='401' y='1' width='98' height='118' fill='white' stroke='black' stroke-width='1' stroke-dasharray='5 4'/><g transform='translate(408 6) scale(.84)'><circle cx='30' cy='22' r='11' stroke='black' stroke-width='4' fill='white'/><circle cx='70' cy='22' r='11' stroke='black' stroke-width='4' fill='white'/><circle cx='50' cy='38' r='22' stroke='black' stroke-width='4' fill='white'/><ellipse cx='50' cy='76' rx='26' ry='22' stroke='black' stroke-width='4' fill='white'/><circle cx='42' cy='36' r='3'/><circle cx='58' cy='36' r='3'/></g><text x='450' y='110' font-family='Arial' font-size='17' text-anchor='middle'>Teddy</text><rect x='501' y='1' width='98' height='118' fill='white' stroke='black' stroke-width='1' stroke-dasharray='5 4'/><g transform='translate(508 6) scale(.84)'><path d='M22 30H68V78H22Z' stroke='black' stroke-width='4' fill='white'/><path d='M68 40q22 2 18 17t-18 12' stroke='black' stroke-width='5' fill='none'/></g><text x='550' y='110' font-family='Arial' font-size='17' text-anchor='middle'>Tasse</text></svg>",
+     "ratio": 0.2,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Hier abschneiden: Katze, Ball, Buch, Schuh, Teddy, Tasse",
+     "typ": "bild"
+    }
+   ]
+  }
+ ]
+}

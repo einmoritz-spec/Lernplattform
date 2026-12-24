@@ -1,0 +1,544 @@
+{
+ "thema": "schulgarten/lebensraeume-biotope",
+ "titel": "Klopf, klopf, wer wohnt denn hier? Besuch unter Brett und Stein",
+ "kurz": "Die Kinder klopfen an, heben behutsam Bretter an, schauen, wer darunter wohnt, decken wieder zu und bauen selbst ein Versteckbild.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "schulgarten/nuetzlinge"
+ ],
+ "plan": {
+  "grobziel": "Tiere des Gartens in ihrem Versteck beobachten, benennen und rücksichtsvoll behandeln",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "im Garten lebende Wildtiere erkennen und benennen"
+   }
+  },
+  "kinderziel": "Heute besuche ich Tiere in ihrem Versteck und mache es wieder zu.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Besuch am Versteck",
+     "mass": "leise und vorsichtig",
+     "inhalt": "die Besuchsregeln",
+     "op": "einhalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Regelkarten als Erinnerung",
+     "erw": "als Regelwart der Gruppe, der die Regeln zeigt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "unter Brett oder Stein",
+     "mass": "mit dem passenden Namen",
+     "inhalt": "gefundene Tiere wie Schnecke, Spinne oder Assel",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die passende Tierkarte",
+     "erw": "mit Namen und der Angabe keine, sechs, acht oder viele Beine"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Besuch",
+     "mass": "in einem Satz",
+     "inhalt": "den Ort unter dem Brett",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Dort war es …“",
+     "erw": "im Vergleich mit dem Stein, warum dort mehr oder weniger los war"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Rinde, Laub und Steinen",
+     "mass": "passend für die Tiere",
+     "inhalt": "ein Versteckbild",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Dach und einem Tier",
+     "erw": "mit zwei Plätzen und einer Erklärung, was feucht und dunkel bleibt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Unter der Decke",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erzählen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt, wer sich darunter verstecken mag. Niemand muss. Wer will, macht sich klein, die anderen halten die Ecken des großen dünnen Tuchs darüber.\nFragt leise: „Wie ist es bei euch? Wie fühlt es sich an?“\nHebt mit den Helfern langsam an: „Jetzt kommt Licht. Was würde ein kleines Tier jetzt tun?“\nTauscht die Gruppen.\nSagt: „Unter unseren Brettern wohnen vielleicht Tiere. Heute besuchen wir sie.“",
+    "kinder": "Kauern unter dem Tuch und sagen: „Dunkel“, „still“, „warm.“\nAntworten: „Es erschreckt sich“, „Es läuft weg“, „Es versteckt sich.“\nTauschen die Rollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 großes dünnes Betttuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Text zum Einstieg"
+     }
+    ],
+    "kommentar": "Die Kinder spüren den Wechsel von Dunkel zu Hell am eigenen Körper und verstehen, warum man beim Besuch vorsichtig ist."
+   },
+   {
+    "phase": "Unsere Besuchsregeln",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt eine Regelkarte nach der anderen und macht sie an einem Übungsbrett vor: leise, anklopfen, langsam heben, nur gucken, wieder zudecken.\nFragt: „Warum klopfen wir wohl an?“",
+    "kinder": "Machen jede Regel mit: den Finger an den Mund, zweimal klopfen, zu zweit langsam heben, Hände auf den Rücken, Brett zurücklegen.\nSagen: „Damit die Tiere nicht erschrecken.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Übungsbrett"
+     }
+    ],
+    "kommentar": "Die Regeln werden mit Bewegungen eingeübt, bevor echte Tiere darunter sind. Ohne Lesen merkt sich jedes Kind die Reihenfolge."
+   },
+   {
+    "phase": "Wir besuchen die Verstecke",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Begleitet die sechs Gruppen von Brett zu Brett. Die zwei Steine hebt nur die Lehrkraft an.\nFragt: „Wen seht ihr? Keine Beine, sechs, acht oder ganz viele?“\nLässt neben dem Versteck fühlen: „Ist die Erde feucht oder trocken?“\nZeigt eine Assel kurz in der Becherlupe und setzt sie wieder ab.\nErinnert: „Jedes Brett wird nur zweimal angehoben. Schnecken setzen wir kurz daneben, dann legt ihr das Brett sanft zurück.“",
+    "kinder": "Klopfen an, heben zu zweit langsam, schauen. Dann ist das andere Paar einmal dran.\nNennen Tiere und zeigen die Beinekarte.\nFühlen neben dem Versteck: „Feucht.“\nSetzen Schnecken vorsichtig zur Seite, decken zu und lassen sie zurückkriechen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Bretter und 2 flache Steine, seit 2 Wochen ausgelegt, 3 Becherlupen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tierkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Beinekarten"
+     }
+    ],
+    "kommentar": "Die Beinezahl ist ein Merkmal, das Erstklässler selbst sehen und auf einer Bildkarte wiederfinden. So wird aus Schauen Benennen, auch ohne den Tiernamen zu kennen.",
+    "auftrag": [
+     "12 Minuten",
+     "Besucht euer Versteck nach den fünf Regeln.",
+     "In der Vierergruppe, zwei heben, alle schauen, dann Wechsel",
+     "Regelkarten, Tierkarten, Lehrkraft",
+     "Fertig, wenn euer Versteck wieder zugedeckt ist.",
+     "Brett liegt wie vorher",
+     "Tierbesuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Tier zeigen, die passende Tierkarte suchen und eine Besuchsregel vormachen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Am Stein bei der Lehrkraft mitschauen und vergleichen, wo mehr Tiere waren."
+     }
+    ]
+   },
+   {
+    "phase": "Was haben wir gesehen?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sitzt mit den Kindern auf dem Tuch.\nFragt: „Wen habt ihr gesehen? Wie war es dort?“\nLegt die genannten Tierkarten in die Mitte.\nFasst zusammen: „Unter Brettern und Steinen ist es dunkel und oft feucht. Darum wohnen dort gern kleine Tiere.“",
+    "kinder": "Antworten: „Ich habe eine Assel gesehen. Dort war es dunkel und feucht.“\nLegen Tierkarten in die Mitte.\nErweitert: „Unter dem Stein waren mehr Tiere, weil es dort feuchter war.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tierkarten"
+     }
+    ],
+    "kommentar": "Der gleiche Satzrahmen gibt Sicherheit. Die Karten in der Mitte zeigen, was die ganze Klasse gefunden hat."
+   },
+   {
+    "phase": "Wir bauen Versteckbilder",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt ein Beispiel: ein Stück Rinde als Dach, Laub darunter, ein Stein daneben, eine Tierkarte hineingelegt.\nFragt an den Gruppen: „Wo wird es hier dunkel und feucht? Wo kann das Tier hinein?“",
+    "kinder": "Legen aus Rinde, Laub und Steinen ein Versteck auf ein Tuch.\nSetzen die Tierkarten hinein und erklären ihrem Nachbarkind, wo welches Tier sitzt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Stoffbeutel mit Rinde, Laub, Steinchen, 1 kleines Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tierkarten"
+     }
+    ],
+    "kommentar": "Das eigene Versteckbild verlangt, das Gesehene auf neue Weise anzuwenden.",
+    "auftrag": [
+     "8 Minuten",
+     "Baut ein Versteck für die Tiere, die ihr gesehen habt.",
+     "In der Vierergruppe",
+     "Beispiel der Lehrkraft, Tierkarten",
+     "Fertig, wenn jedes Tier einen Platz hat.",
+     "Zeigt es der Nachbargruppe",
+     "Versteckbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Dach aus Rinde legen und eine Tierkarte darunter setzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Plätze bauen und zeigen, welcher feuchter und dunkler bleibt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Sind alle wieder zu Hause?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Daumenprobe",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Geht mit allen an den Brettern vorbei: „Liegt jedes wieder wie vorher?“\nFragt: „Welche Regel war heute am wichtigsten?“\nDaumenprobe: „Ich habe die Tiere leise besucht.“\nSchließt: „Wir sind nur zu Besuch. Die Bretter bleiben liegen.“\nSchickt die Gruppen zum Händewaschen.",
+    "kinder": "Prüfen die Bretter mit den Augen, nicht mit den Füßen.\nNennen: „Wieder zudecken“, „leise sein.“\nZeigen mit dem Daumen.\nWaschen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bretter, Steine, Waschgelegenheit"
+     }
+    ],
+    "kommentar": "Der Rundgang prüft die wichtigste Regel und beendet den Besuch mit Verantwortung für die Tiere."
+   }
+  ],
+  "material": "6 leichte, splitterfreie Bretter (etwa 30 × 40 cm) und 2 flache Steine, 1 Übungsbrett\n3 Becherlupen, 1 großes dünnes Betttuch, je Gruppe 1 Beutel mit Rinde, Laub und Steinchen und 1 kleines Tuch\nWaschgelegenheit, feuchte Tücher, 1 Gießkanne",
+  "notizen": "Plan B\n– Keine Tiere da: Die leeren Stellen befühlen. Ist es zu trocken, gießen und nach einer Woche wiederkommen.\n– Zeit knapp: Jede Gruppe baut das Versteckbild nur mit Rinde und einer Karte.\n– Früher fertig: Einen Weg aus Steinchen zum Versteck legen.\nErwartete Ergebnisse\n– Häufig: Asseln, Schnecken, Spinnen, Regenwürmer, Ohrwürmer, Ameisen.\n– Satz: „Dort war es dunkel und feucht.“\nSicherheit\n– Vorher auf Ameisennester, Wespen, Scherben und Hundekot prüfen. Steine hebt nur die Lehrkraft.\n– Nichts in den Mund, keine Finger unter das angehobene Brett. Danach Hände waschen.\n– Kinder mit Angst schauen mit Abstand.\nOrganisation\n– Die Bretter bleiben liegen und werden bei Trockenheit gegossen.",
+  "sachanalyse": "Wo sich kleine Tiere verstecken\n– Steinhaufen, Reisig, Totholz, Staudenbeete und Mulch bieten Spinnen Verstecke [[lkbm 3.2]]\n– Ein Laubhaufen ist ein einfaches Winterquartier für Igel und andere Tiere [[gaf 70]]\n– Viele Spinnen- und Insektenarten sind auf abgestorbenes Holz angewiesen [[lkb 78–79]]\n– Rotkehlchen, Igel und Spitzmäuse nutzen stehendes oder liegendes totes Holz [[lkb 78–79]]\n– Spinnen sind wichtige Räuber [[lkbm 3.2]]\nRücksicht beim Untersuchen\n– Wer einen Lebensraum untersucht, geht äußerst behutsam vor, um nichts zu zerstören [[lkbm 3.2]] [[lkb 79]]\n– Lupen und einfache Bestimmungshilfen helfen beim Benennen [[lkbm 3.2]] [[lkb 79]]\n– Lebensräume brauchen Pflege und Respekt vor den Lebewesen [[lkb 78]]",
+  "lernvoraussetzungen": "Die Kinder kennen Tiere wie Schnecke und Spinne. Zählen bis 10 gelingt. Lesen ist nicht nötig, Regeln werden vorgemacht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "leise sein und auf ein Zeichen warten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Schnecke und Spinne beim Namen kennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Naturmaterial zu einem Bild legen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Unter Brettern und Steinen ist nichts los, das ist nur Dreck."
+    },
+    {
+     "t": "Tiere darf man zum Anschauen mitnehmen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeigen auf Tierkarten statt Benennen für Kinder mit Sprachbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Vergleich am Stein für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter dunkel, feucht, Versteck beim Handeln sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Bretter früh auslegen und am Vortag prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "6 Bretter und 2 flache Steine an ruhigen, schattigen Stellen auf feuchten Boden legen, bei Trockenheit gießen",
+    "tage": 14
+   },
+   {
+    "t": "Vorsichtig nachschauen, ob unter den Verstecken Tiere sind; sonst an eine feuchtere Stelle legen",
+    "tage": 5
+   },
+   {
+    "t": "Beutel mit Rinde und Laub packen, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Verstecke kurz auf Ameisennester, Wespen, Scherben und Hundekot prüfen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Text zum Einstieg",
+    "art": "text",
+    "text": "Es ist dunkel. Es ist still. Niemand sieht euch.\nSo wohnt manches kleine Tier unter einem Brett.\nWird es plötzlich hell, dann erschrickt es."
+   },
+   {
+    "id": "k2",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Leise sein",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "2. Anklopfen",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "3. Langsam zu zweit heben",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "4. Nur gucken",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "5. Wieder zudecken",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tierkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Assel",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/assel.webp"
+     },
+     {
+      "v": "Schnecke",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/schnecke.webp"
+     },
+     {
+      "v": "Spinne",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/spinne.webp"
+     },
+     {
+      "v": "Regenwurm",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/regenwurm.webp"
+     },
+     {
+      "v": "Ohrwurm",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/ohrwurm.webp"
+     },
+     {
+      "v": "anderes Tier",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Beinekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "keine Beine",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='#1d2433' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M6 52c12-18 24 14 38 0s24-20 36-8 14 2 14-4'/></svg>"
+     },
+     {
+      "v": "6 Beine",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='#1d2433' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='50' cy='40' rx='14' ry='22'/><path d='M36 28L14 16'/><path d='M36 40L12 40'/><path d='M36 52L14 66'/><path d='M64 28L86 16'/><path d='M64 40L88 40'/><path d='M64 52L86 66'/></svg>"
+     },
+     {
+      "v": "8 Beine",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='#1d2433' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='40' r='12'/><path d='M40 34L14 12'/><path d='M38 39L8 30'/><path d='M38 44L8 54'/><path d='M42 50L18 72'/><path d='M60 34L86 12'/><path d='M62 39L92 30'/><path d='M62 44L92 54'/><path d='M58 50L82 72'/></svg>"
+     },
+     {
+      "v": "viele Beine",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='#1d2433' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='50' cy='40' rx='42' ry='14'/><path d='M20 53L16 68'/><path d='M31 53L27 68'/><path d='M42 53L38 68'/><path d='M53 53L49 68'/><path d='M64 53L60 68'/><path d='M75 53L71 68'/><path d='M20 27L16 12'/><path d='M31 27L27 12'/><path d='M42 27L38 12'/><path d='M53 27L49 12'/><path d='M64 27L60 12'/><path d='M75 27L71 12'/></svg>"
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Besuch am Versteck leise und vorsichtig die Besuchsregeln einhalten.",
+   "Die Schülerinnen und Schüler können unter Brett oder Stein mit dem passenden Namen gefundene Tiere wie Schnecke, Spinne oder Assel benennen.",
+   "Die Schülerinnen und Schüler können nach dem Besuch in einem Satz den Ort unter dem Brett beschreiben.",
+   "Die Schülerinnen und Schüler können mit Rinde, Laub und Steinen passend für die Tiere ein Versteckbild gestalten."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo würde die Assel wohnen?",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Führt jede Gruppe zu zwei Stellen: einen sonnigen Platz am Weg und den Boden unter einem Strauch oder Laub.\nSagt: „Legt die flache Hand hin. Wo würde unsere Assel lieber wohnen? Stellt euch dorthin.“\nFragt: „Warum dort?“",
+   "kinder": "Fühlen beide Stellen mit der Hand.\nStellen sich zu einer Stelle und sagen: „Hier ist es feucht und dunkel.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 sonnige und 1 schattige Stelle im Garten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Versteckbilder früh fertig sind. Die Kinder nutzen das Gefühlte, um einen neuen Ort zu beurteilen, ohne weitere Tiere zu stören."
+  },
+  "dida": {
+   "exemplar": "Das Brett im Gras steht für alle kleinen Verstecke im Garten, vom Stein bis zum Laubhaufen. An ihm erfahren die Kinder, dass Tiere an bestimmten Orten wohnen und dass man sie dort besuchen kann, ohne sie mitzunehmen.",
+   "gegenwart": "Erstklässler drehen Steine um, rufen über eine Assel und lassen den Stein daneben liegen. Manche sammeln Schnecken in Eimern. Beides geschieht aus Neugier und kann dem Tier schaden.",
+   "zukunft": "Die Besuchsregeln gelten später bei jeder Untersuchung an Totholz, Teich und Wiese. Das Unterscheiden nach Beinen ist ein erster Schritt zum Bestimmen mit Merkmalen.",
+   "struktur": "Unter dem Brett ist es dunkel und oft feucht, deshalb halten sich dort Tiere auf. Wer das Brett hebt, ändert Licht und Feuchte. Darum braucht der Besuch Ruhe, Kürze und das Zurücklegen.",
+   "zugang": "Unter dem großen Tuch spüren die Kinder selbst Dunkelheit und das plötzliche Licht. Danach ist die Neugier auf die Bretter groß, und die Vorsicht hat einen Grund.",
+   "bildung": "Die Kinder erfahren, dass dicht neben ihnen andere Lebewesen mit eigenen Bedürfnissen wohnen. Sie erleben, dass sie selbst entscheiden, ob ein Besuch für ein Tier gut ausgeht.",
+   "reduktion": "Verglichen wird nur, ob ein Tier keine, sechs, acht oder viele Beine hat, dazu dunkel und feucht. Gruppennamen, Ernährung und Entwicklung bleiben weg. Dass alle Verstecke feucht sind, gilt nicht immer, für Brett und Stein auf der Erde trifft es meist zu.",
+   "lernaufgabe": "„Besuche die Tiere unter dem Brett so, dass sie morgen noch gern dort wohnen.“ Die Kinder müssen Regeln einhalten, genau hinsehen und am Ende selbst ein Versteck bauen, das zu dem Gesehenen passt.",
+   "methodik": "Erst das Erlebnis unter dem Tuch, dann das Üben am leeren Brett, dann der Besuch: So ist jede Handlung geklärt, bevor ein Tier betroffen ist. Echte Verstecke ersetzen Bilderbuchtiere, weil man Feuchte und Bewegung erleben muss.",
+   "diff": "Alle klopfen an, schauen und decken zu. Basis zeigt auf die Tierkarte und macht eine Regel vor. Erweitert nennt Namen und Beinezahl und vergleicht am Stein bei der Lehrkraft. Gewählt wird nach dem Üben der Regeln: Wer sie sicher zeigt, wird Regelwart.",
+   "schwierig": "Ein Kind greift nach dem Tier: Die Regel „nur gucken“ mit Händen auf dem Rücken wiederholen. Ein Kind ekelt sich: Es schaut mit Abstand und hält die Regelkarte. Alle drängen an ein Brett: Die Gruppe kniet an den vier Seiten, jede Seite ein Kind.",
+   "momente": "Beim Anklopfen und Heben zeigt sich, ob die Regeln ohne Erinnerung gelingen. An der Beinekarte wird sichtbar, ob ein Kind wirklich gezählt hat. Im Versteckbild sieht man, ob dunkel und feucht mitgedacht sind."
+  }
+ },
+ "blaetter": []
+}

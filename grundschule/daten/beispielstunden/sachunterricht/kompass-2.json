@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Himmelsrichtungen in der Natur mit Hilfe des Schattens bestimmen",
+  "grobziel": "Himmelsrichtungen mit dem Schatten eines Stabes bestimmen und mit dem Kompass prüfen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th15-s-15",
-    "t": "Himmelsrichtungen in der Natur bestimmen"
+    "id": "th26-s-17",
+    "t": "Himmelsrichtungen mit Hilfe von analogen (z. B. Kompass) und/oder digitalen Hilfsmitteln bestimmen und zur Orientierung im Raum nutzen."
    }
   },
   "kinderziel": "Heute fragen wir den Schatten, wo Norden ist.",
@@ -35,7 +35,7 @@
     "diff": {
      "an": true,
      "basis": "mit fester Aufgabe und dem Aufkleben der Schnüre nebeneinander",
-     "erw": "mit zusätzlich gemessener Länge in Zentimetern und einer Vorhersage für die nächste Messung"
+     "erw": "mit einer begründeten Vorhersage für die nächste Messung"
     }
    },
    {
@@ -115,12 +115,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt die Klasse im Halbkreis um den ersten Stab, zeigt stumm auf den Schatten und wartet.\nFragt: „Wo ist dieser Schatten in einer Stunde? Zeigt mit dem Fuß auf die Stelle.“\nErinnert: „Wir schauen nie in die Sonne. Uns reicht der Schatten.“\nMacht vor: Schattenspitze mit Kreide markieren, Strich vom Stabfuß zur Spitze ziehen, Schnur genau so lang abschneiden, Uhrzeit auf ein Klebeband schreiben und an die Schnur kleben.\nLässt jede Gruppe ihren Stab übernehmen, die erste Messung machen und den Vermutungsstein legen.",
-    "kinder": "Sehen den Schatten an und vermuten, zum Beispiel „Er bleibt da“ oder „Er wandert nach rechts“.\nMarkieren in ihrer Gruppe die erste Spitze und ziehen den Strich.\nSchneiden die Schnur ab und beschriften sie mit der Uhrzeit.\nLegen einen Stein dorthin, wo sie die Spitze in einer Stunde erwarten.",
+    "lehrer": "Stellt die Klasse im Halbkreis um den ersten Stab, zeigt stumm auf den Schatten und wartet.\nFragt: „Wo ist dieser Schatten in einer Stunde? Zeigt mit dem Fuß auf die Stelle.“\nErinnert: „Wir schauen nie in die Sonne. Uns reicht der Schatten.“\nMacht vor: Schattenspitze mit Kreide markieren, Strich vom Stabfuß zur Spitze ziehen, Schnur genau so lang abschneiden, Uhrzeit auf ein Klebeband schreiben und an die Schnur kleben, den Strich mit dem Zollstock messen.\nLässt jede Gruppe ihren Stab übernehmen, die erste Messung machen und den Vermutungsstein legen.",
+    "kinder": "Sehen den Schatten an und vermuten, zum Beispiel „Er bleibt da“ oder „Er wandert nach rechts“.\nMarkieren in ihrer Gruppe die erste Spitze und ziehen den Strich.\nSchneiden die Schnur ab, beschriften sie mit der Uhrzeit und tragen die Länge ins Protokoll ein.\nLegen einen Stein dorthin, wo sie die Spitze in einer Stunde erwarten.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe: Stab im Eimer mit Sand, Kreide, Schnur, Schere, Klebeband, Vermutungsstein"
+      "name": "je Gruppe 1 Stab im Eimer mit Sand, Kreide, Schnur, Schere, Klebeband, Zollstock, 1 Stein"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Aufgabenkarten"
      },
      {
       "typ": "blatt",
@@ -157,16 +162,21 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Stäbe, Kreide, Schnüre, Klebeband, Vermutungssteine"
+      "name": "Stäbe, Kreide, Schnüre, Klebeband, Zollstöcke, Steine"
      },
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Profikarte mit Vorhersage"
+     },
+     {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "Timer 6 Minuten"
      }
     ],
     "kommentar": "Kurze Gänge mit festem Ablauf halten den Aufwand klein. Erst mehrere Punkte zeigen ein Muster: Der Schatten wandert in eine Richtung und ändert dabei seine Länge, und die Vermutungen werden besser.",
@@ -178,6 +188,16 @@
      "Fertig, wenn die neue Schnur mit Uhrzeit bei den anderen liegt.",
      "Prüft, ob der Stab noch im Kreidekreis steht.",
      "Messgänge zwei bis vier"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Markiert, misst und trägt ein. Den Stein legt die Gruppe gemeinsam."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt vor jedem Gang auf die Profikarte, wie lang der nächste Schatten sein wird, und begründet es."
+     }
     ]
    },
    {
@@ -197,12 +217,22 @@
      2,
      3
     ],
-    "lehrer": "Lässt die fünfte Messung machen und die Schnüre nach Uhrzeit nebeneinander auf ein Plakat kleben, die Enden mit dem Knoten an einer Linie.\nFragt: „Welche Schnur ist die kürzeste? Um welche Uhrzeit war das?“\nSagt erst danach: „Wenn der Schatten am Mittag am kürzesten ist, zeigt er nach Norden. Die Sonne steht dann im Süden.“\nLässt den kürzesten Strich dick nachziehen und „N“ an die Spitze schreiben.\nFragt: „Wo sind dann Süden, Osten und Westen?“ Erinnert an „Nie Ohne Seife Waschen“ im Uhrzeigersinn.",
+    "lehrer": "Lässt die fünfte Messung machen und die Schnüre nach Uhrzeit nebeneinander auf ein Plakat kleben, jede mit einem Ende an derselben Linie.\nFragt: „Welche Schnur ist die kürzeste? Um welche Uhrzeit war das?“\nSagt erst danach: „Wenn der Schatten am Mittag am kürzesten ist, zeigt er nach Norden. Die Sonne steht dann im Süden.“\nLässt den kürzesten Strich dick nachziehen und „N“ an die Spitze schreiben.\nFragt: „Wo sind dann Süden, Osten und Westen?“ Erinnert an „Nie Ohne Seife Waschen“ im Uhrzeigersinn.",
     "kinder": "Messen zum fünften Mal und kleben die Schnüre auf.\nZeigen die kürzeste Schnur und nennen die Uhrzeit.\nZiehen den Nordstrich nach und beschriften ihn.\nStellen sich auf den Stabfuß, Blick nach Norden: rechts ist Osten, links Westen, hinten Süden. Schreiben die Buchstaben an.\nErklären, zum Beispiel „Am Morgen stand die Sonne im Osten, darum lag der Schatten auf der anderen Seite.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Plakate je Gruppe, Klebstoff, Kreide, Richtungskarten"
+      "name": "je Gruppe 1 Plakat A1, Klebstoff, Kreide"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Richtungskarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Merkspruch für die Tafel"
      },
      {
       "typ": "blatt",
@@ -218,6 +248,16 @@
      "Fertig, wenn N, O, S und W auf dem Boden stehen.",
      "Stellt euch auf den Stabfuß und zeigt der Nachbargruppe eure Richtungen.",
      "Schattenuhr mit Richtungen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Richtungskarte so auf den Boden, dass N an der Spitze des kürzesten Strichs liegt, und schreibt die Buchstaben mit Kreide an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Richtungen ohne Karte an, ergänzt die Richtungen dazwischen und sagt, wie genau fünf Messungen den Mittag treffen."
+     }
     ]
    },
    {
@@ -274,15 +314,21 @@
     "kinder": "Antworten: „Dort, wo die Sonne morgens steht, ist Osten. Mein Schatten zeigt dann ungefähr nach Westen.“\nZeigen ihre Einschätzung.\nSagen ihren Satz oder geben weiter.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Smiley-Karten"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Smileys"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild zum Nachlesen"
      }
     ],
     "kommentar": "Die neue Lage verlangt, den Zusammenhang von Sonnenstand und Richtung anzuwenden. Die Einschätzung zeigt, wer noch Hilfe beim Ablesen braucht."
    }
   ],
-  "material": "Ein sonniger Tag und ein Stück befestigter Schulhof, das bis in den Nachmittag ohne Gebäudeschatten ist. Zwischen den Stäben etwa 4 m Abstand, nach Norden viel Platz.\nJe Gruppe (6): 1 gerader Holzstab, etwa 50 cm sichtbar (im Winterhalbjahr 30 cm), mit Korken oben, fest im Eimer mit Sand; Kreide; Paketschnur (etwa 15 m); Schere; Klebeband zum Beschriften; 1 Vermutungsstein; 1 Kompass; 1 Plakat (A1) und Klebstoff; 1 Zollstock\nRichtungskarte (Basis, je Gruppe 1): Kreuz mit „N, O, S, W“ und darunter „Nie Ohne Seife Waschen“, N wird an das Ende des Nordstrichs gelegt\nAufgabenkarte (je Gruppe): „Spitze markieren. Schnur abnehmen. Uhrzeit ankleben. Protokoll schreiben.“\nJe Kind: 1 Schattenprotokoll (Blatt b1), Klemmbrett, Stift\nBasis: Schnüre aufkleben und vergleichen, Richtungskarte. Erweitert: Profikarte „Miss die Länge in cm. Lege vor jeder Messung eine Vorhersage fest und begründe sie.“",
-  "notizen": "Didaktischer Schwerpunkt\n– Der Schatten wandert mit der Sonne. Mittags ist er am kürzesten und zeigt nach Norden.\n– Kein Kompass am Anfang: Die Richtung wird erst aus dem Schatten erschlossen und dann mit dem Kompass geprüft.\nZeitplan über den Tag\n– Sommerzeit: Messungen um 10, 11, 12, 13 und 14 Uhr. Winterzeit: um 9, 10, 11, 12 und 13 Uhr.\n– Der Mittag der Sonne liegt in Thüringen etwa bei 13.15 Uhr (Sommerzeit) oder 12.15 Uhr (Winterzeit). Die Messungen müssen davor und danach liegen.\n– Die Minuten der Stunde verteilen sich über den Vormittag und Mittag. Dazwischen läuft anderer Unterricht: Klassenraumplan und Aufsicht vorher absprechen.\n– Die Phase „Letzter Strich und Nordstrich“ beginnt mit der fünften Messung.\n– Endet der Unterricht vor der letzten Messung, die Stunde in die Winterzeit legen oder den Nachmittag mit dem Hort absprechen.\nVor der Stunde\n– Am Vortag prüfen, wo den ganzen Messzeitraum Sonne ist.\n– Stabfuß jedes Eimers mit einem Kreidekreis umranden. So kann er zurückgestellt werden.\nErwartete Ergebnisse\n– Die Spitze wandert von der Westseite über Norden zur Ostseite. Am Vormittag wird der Schatten kürzer, am Nachmittag wieder länger.\n– Kürzeste Schnur: die Messung um 13 Uhr (Sommerzeit) oder 12 Uhr (Winterzeit).\n– Sind zwei Schnüre fast gleich lang, liegt Norden zwischen den beiden Strichen.\n– Der Kompass zeigt fast, aber selten ganz genau in dieselbe Richtung. Bei großem Unterschied liegt vielleicht Metall im Boden: an anderer Stelle prüfen.\nWetter\n– Fehlt eine Messung wegen Wolken, bleibt die Lücke. Ist es mittags bedeckt, den Nordstrich an einem anderen Tag bestimmen.\n– Bei Regen die Stunde verschieben.\nTafelbild (am nächsten Tag zum Nachlesen)\n– Unsere Schattenuhr: Morgens lang, mittags kurz, nachmittags lang. Mittags zeigt der Schatten nach Norden. Die Sonne steht dann im Süden.\nDifferenzierung\n– Basis: Schnüre aufkleben, Richtungskarte, im Protokoll Aufgabe mit einem Stern.\n– Erweitert: Profikarte mit Zentimetern und Vorhersage, Zwischenrichtungen, Aufgabe mit drei Sternen.\n– Alle markieren, schneiden und beschriften im Wechsel.\nSicherheit\n– Nie in die Sonne schauen, auch nicht durch Sonnenbrille oder Glas.\n– Stäbe nur mit Korken, im Eimer lassen, nicht damit herumlaufen.\n– Sonnenschutz und Trinken an heißen Tagen.\nWenn die Zeit knapp wird\n– Nur jede zweite Gruppe legt den Kompass auf, die anderen schauen zu. Das Protokoll wird im Klassenraum fertig.",
+  "material": "Ein Stück befestigter Schulhof, bis zum Nachmittag ohne Gebäudeschatten, etwa 4 m zwischen den Stäben\nJe Gruppe (6): 1 Holzstab (etwa 50 cm sichtbar, im Winterhalbjahr 30 cm) mit Korken im Eimer mit Sand, Kreide, etwa 15 m Paketschnur, Schere, Klebeband, 1 Stein, 1 Kompass, 1 Plakat A1, Klebstoff, 1 Zollstock\nJe Kind: Protokoll, Klemmbrett, Stift",
+  "notizen": "Messzeiten\n– Sommerzeit: 10, 11, 12, 13 und 14 Uhr. Winterzeit: 9, 10, 11, 12 und 13 Uhr.\n– Die Sonne steht in Thüringen etwa um 13.15 Uhr (Sommerzeit) oder 12.15 Uhr (Winterzeit) am höchsten.\n– Zwischen den Gängen läuft anderer Unterricht. Endet der Unterricht vor der letzten Messung, mit dem Hort absprechen.\nErwartete Ergebnisse\n– Die Spitze wandert von Westen über Norden nach Osten. Der Schatten wird erst kürzer, dann länger.\n– Kürzeste Schnur: 13 Uhr (Sommerzeit) oder 12 Uhr (Winterzeit). Sind zwei fast gleich, liegt Norden dazwischen.\n– Der Kompass stimmt ungefähr. Bei großem Unterschied an anderer Stelle prüfen (Metall im Boden).\nPlan B\n– Wolken bei einer Messung: Lücke lassen. Mittags bedeckt: Nordstrich an einem anderen Tag. Regen: verschieben.\n– Zeit knapp: nur jede zweite Gruppe legt den Kompass auf.\nSicherheit\n– Nie in die Sonne schauen, auch nicht durch Sonnenbrille oder Glas.\n– Stäbe mit Korken im Eimer lassen, nicht damit herumlaufen. Sonnenschutz und Trinken.",
   "sachanalyse": "Sonne und Himmelsrichtungen\n– Die Sonne geht im Osten auf, steht in Deutschland mittags im Süden und geht im Westen unter [[rlpkar]]\n– Merkspruch dazu: Im Osten geht die Sonne auf, im Süden nimmt sie ihren Lauf, im Westen wird sie untergehn, im Norden ist sie nie zu sehn [[rlpkar]]\n– Die vier Haupthimmelsrichtungen folgen im Uhrzeigersinn dem Merkspruch Nie Ohne Seife Waschen [[wissob]]\nZeit und Richtung an der Sonne ablesen\n– Bei einer Sonnenuhr wirft ein Stab einen Schatten, an dessen Lage man die Uhrzeit abliest [[klxuhr]]\n– Die Sonnenuhr funktioniert nur am Tag und ohne Wolken [[klxuhr]]\n– Mit einer Zeigeruhr: Stundenzeiger zur Sonne richten, Süden liegt in der Mitte zwischen ihm und der 12 [[rlpkar]]\n– In der Sommerzeit liegt Süden in der Mitte zwischen Stundenzeiger und 1 [[rlpkar]]\nWeitere Orientierungshilfen\n– Sonnenstand und markante Punkte sind natürliche, Kompass und mobile Navigation technische Orientierungsmittel [[lpslsa26 24]]\n– Moos an der Nordseite ist kein verlässlicher Wegweiser, es hängt von Feuchtigkeit, Schatten und Untergrund ab [[wdnatur]]\n– Frei stehende Bäume wachsen durch den Westwind oft nach Osten geneigt [[uhbaum]]",
   "lernvoraussetzungen": "Die Haupthimmelsrichtungen und der Kompass sind den Kindern meist aus früheren Stunden bekannt. Dass Schatten im Tageslauf Ort und Länge ändern, haben viele bemerkt, aber nicht gemessen. Längen vergleichen und volle Stunden ablesen wird vorausgesetzt.",
   "lv": {
@@ -353,7 +399,168 @@
    "Der Schüler kann anhand der nebeneinandergelegten Schnüre richtig den kürzesten Schatten des Tages bestimmen.",
    "Der Schüler kann mit Hilfe des kürzesten Schattenstrichs sicher Norden, Osten, Süden und Westen auf dem Schulhof festlegen.",
    "Der Schüler kann am Beispiel der eigenen Schattenuhr nachvollziehbar begründen, wann die Schattenuhr hilft und wann nicht."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gilt unsere Uhr auch in vier Wochen?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Beobachten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Lässt jede Gruppe an die Spitzen ihrer Striche die Uhrzeit schreiben und den Stabfuß einkreisen.\nFragt: „Stellt ihr den Stab in vier Wochen genau hierher: Sind die Striche dann gleich lang?“\nLässt die Vermutung mit Grund aufschreiben und plant eine Probemessung.",
+   "kinder": "Beschriften die Striche.\nVermuten, zum Beispiel: „Die Sonne steht dann anders hoch, also ist der Schatten anders lang.“\nSchreiben die Vermutung auf die Rückseite des Protokolls.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Kreide, die Protokolle"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Richtungen früh stehen. Die Kinder erfahren, dass eine selbst gebaute Uhr Grenzen hat, die man durch Messen prüfen kann. Das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "vorher": [
+   {
+    "t": "Wetterbericht beachten und einen sonnigen Tag wählen; Messzeiten, Aufsicht und Klassenraumplan mit den Kolleginnen absprechen",
+    "tage": 7
+   },
+   {
+    "t": "Am Vortag prüfen, wo auf dem Hof den ganzen Messzeitraum Sonne ist",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Stäbe mit Korken in Eimer mit Sand stecken, Schnur und Kreide bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Protokoll je Kind kopieren, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Stabfuß jedes Eimers mit einem Kreidekreis umranden",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Aufgabenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Spitze markieren",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Schnur abschneiden",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     },
+     {
+      "v": "Uhrzeit ankleben",
+      "r": "",
+      "bild": "zeichen:kleben"
+     },
+     {
+      "v": "Messen und eintragen",
+      "r": "",
+      "bild": "zeichen:messen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Profikarte (Erweitert)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Meine Vorhersage: Der nächste Schatten ist … cm lang, weil …",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Richtungskarte (Basis)",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Nie Ohne Seife Waschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' font-family='sans-serif' font-weight='bold' text-anchor='middle'><path d='M50 24V76M24 50H76' stroke='black' stroke-width='3' fill='none'/><text x='50' y='18' font-size='18'>N</text><text x='88' y='56' font-size='18'>O</text><text x='50' y='96' font-size='18'>S</text><text x='12' y='56' font-size='18'>W</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Merkspruch",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nie Ohne Seife Waschen: N, O, S, W im Uhrzeigersinn",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Smileys",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Das kann ich",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "Noch nicht sicher",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild am nächsten Tag",
+    "art": "text",
+    "text": "Unsere Schattenuhr:\nMorgens ist der Schatten lang, mittags kurz, nachmittags wieder lang.\nMittags zeigt er nach Norden.\nDie Sonne steht dann im Süden."
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Stock im Eimer steht für jede Orientierung an der Sonne. An ihm lässt sich zeigen, wie man aus wiederholtem Beobachten einer Veränderung eine Richtung erschließt, die man vorher nicht kannte, und wie man das Ergebnis mit einem zweiten Mittel prüft.",
+   "gegenwart": "Die Kinder merken, dass ihr Schatten morgens lang ist und dass der Sitzplatz in der Pause einmal sonnig, einmal schattig liegt. Gemessen haben das die wenigsten. Der eigene Schulhof macht aus dieser Ahnung etwas, das man nachprüfen kann.",
+   "zukunft": "Aus dem Tageslauf des Schattens wachsen später Sonnenuhr, Tag und Nacht und die Jahreszeiten. Das Vorgehen, eine Vermutung festzulegen und durch Messreihen zu prüfen, wird in jedem weiteren Versuch gebraucht.",
+   "struktur": "Die Sonne wandert von Osten über Süden nach Westen, der Schatten liegt ihr gegenüber und wandert von Westen über Norden nach Osten. Je höher die Sonne, desto kürzer der Schatten. Darum ist der kürzeste Schatten zugleich der Mittagsschatten und zeigt nach Norden.",
+   "zugang": "Der Stein, den jede Gruppe auf die erwartete Stelle legt, macht aus Zuschauen eine Wette mit sich selbst. Eine Stunde später liegt der Schatten woanders, und die Kinder wollen wissen, wohin er weiterwandert.",
+   "bildung": "Die Kinder erfahren, dass sich am Himmel und am Boden etwas regelmäßig verändert und dass sie diese Regel selbst finden können. Sie erleben, dass eine falsche Vermutung der Anfang einer besseren ist.",
+   "reduktion": "Fünf Messungen ersetzen einen lückenlosen Verlauf, darum trifft der kürzeste Strich den Mittag nur ungefähr. Die Drehung der Erde wird nicht erklärt, es bleibt bei „die Sonne wandert“, wie man es von der Erde aus sieht. Die Uhrzeit dient nur als Etikett der Messung.",
+   "lernaufgabe": "„Markiert jede Stunde die Spitze eures Schattens und legt vorher einen Stein dorthin, wo ihr sie erwartet. Wo ist Norden?“ Die letzte Frage lässt sich erst beantworten, wenn die Reihe vollständig ist und die Gruppe die Längen vergleicht.",
+   "methodik": "Die Richtung wird zuerst aus dem Schatten erschlossen und erst dann mit dem Kompass geprüft, sonst gäbe es nichts zu entdecken. Schnüre statt nur Zahlen machen die Längen auf einen Blick vergleichbar. Kurze Gänge mit gleichem Ablauf lassen den übrigen Vormittag frei.",
+   "diff": "Alle markieren, schneiden, messen und vergleichen, die Aufgaben wechseln. Basis: Schnüre nebeneinander vergleichen, Richtungskarte. Erweitert: begründete Vorhersage, Richtungen dazwischen. Die Lehrkraft entscheidet beim zweiten Gang: Wer den Stein ohne Überlegung legt, erklärt zuerst, wohin der Schatten bisher gewandert ist.",
+   "schwierig": "Der Eimer wird verrückt: auf den Kreidekreis zurückstellen. Kinder halten den kürzesten Schatten für den letzten: die Schnüre nebeneinander anschauen. „Norden ist oben“: sich auf den Stabfuß stellen und in Richtung des kurzen Strichs zeigen lassen.",
+   "momente": "Beim zweiten Gang: Legt das Kind den Stein in Richtung der bisherigen Bewegung? Beim Schnurvergleich: Liest es die kürzeste Länge ab und nennt die Uhrzeit dazu? Bei der Wolkenfrage: Begründet es, dass ohne Sonne kein Schatten entsteht, und nennt ein anderes Mittel?"
+  }
  },
  "blaetter": [
   {
@@ -362,7 +569,8 @@
    "s": {
     "titel": "Unser Schattenprotokoll",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

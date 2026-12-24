@@ -1,0 +1,456 @@
+{
+ "thema": "mathe/schriftliche-division",
+ "titel": "7 Kekse, 3 Bären: Ist gleich viel immer gerecht?",
+ "kurz": "Die Kinder verteilen Pappkekse reihum, streiten über den übrigen Keks und über ungleich große Kekse und halten ihre Lösung im Bild fest.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "mathe/division"
+ ],
+ "plan": {
+  "grobziel": "Dinge durch Verteilen Stück für Stück teilen und eine eigene Lösung für den Rest begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Darstellungswechsel vornehmen (z. B. von einer Handlungssituation in eine bildhafte Darstellung oder symbolische Notation und umgekehrt)"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute verteile ich Kekse und überlege, was gerecht ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Pappkeksen und drei Bärentellern",
+     "mass": "reihum und vollständig",
+     "inhalt": "Kekse an alle Bären",
+     "op": "verteilen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an zwei Bären, mit Vergleich durch Nebeneinanderlegen",
+     "erw": "an vier Bären mit 11 Keksen und einer Vorhersage zum Rest"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor jeder neuen Runde",
+     "mass": "durch Zeigen auf die Kekse und die Bären",
+     "inhalt": "",
+     "op": "prüfen",
+     "nach": "ob es noch einmal für alle reicht"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Abzählen je ein Keks für jeden Bären",
+     "erw": "mit dem Satz „Es reicht, weil noch … da sind.“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gesprächskreis zu drei Bärenfällen",
+     "mass": "mit einem eigenen Grund",
+     "inhalt": "eine Meinung dazu, was gerecht ist,",
+     "op": "äußern"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren",
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich finde das gerecht, weil …“",
+     "erw": "mit einer Antwort auf die Meinung eines anderen Kindes"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Bilderblatt mit drei Tellern",
+     "mass": "passend zur eigenen Entscheidung",
+     "inhalt": "die Verteilung der sieben Kekse",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Aufkleben der Pappkekse",
+     "erw": "mit einem diktierten Satz mit „weil“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Fünf für Bär Balu",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Setzt drei Stoffbären in die Mitte und legt wortlos 7 Pappkekse dazu: 5 vor Balu, 1 vor Mimi, 1 vor Brummel.\nWartet und fragt nur: „Was denkt ihr?“\nSchreibt kein Urteil an, sondern gibt jedem, der spricht, den Gesprächsstein.\nSagt: „Heute verteilen wir Kekse und überlegen: Was ist gerecht?“",
+    "kinder": "Schauen und reagieren, etwa: „Balu hat viel mehr!“\nHalten den Stein und sagen ihren Grund: „Die anderen kriegen nur einen.“\nManche meinen: „Vielleicht ist Balu der größte.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Stoffbären, 7 große Pappkekse, 1 Gesprächsstein"
+     }
+    ],
+    "kommentar": "Die schiefe Verteilung reizt zum Widerspruch, ohne eine Lösung vorzugeben. Auch die Ausrede mit dem großen Bären darf stehen, sie wird später wieder aufgegriffen."
+   },
+   {
+    "phase": "Wir sind die Bären",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt 8 Dreiergruppen ein: Jedes Kind sitzt hinter einem Bärenschild.\nZeigt mit zwei Kindern: Vor jeder Runde fragt der Keksbäcker „Reicht es noch für alle?“ Dann gibt er jedem genau einen.\nLegt nacheinander 9, 7 und 10 Kekse in die Mitte und gibt jeweils ein Klangzeichen.\nFragt beim Herumgehen: „Zeig mir, warum es nicht mehr reicht.“\nLässt die Gruppen den übrigen Keks in die Mitte legen und nicht entscheiden.",
+    "kinder": "Wechseln sich als Keksbäcker ab, je Keksberg ein anderes Kind.\nSagen vor jeder Runde: „Es reicht“ oder „Es reicht nicht.“\nZählen nach: bei 9 Keksen hat jeder 3, bei 7 jeder 2 und 1 übrig, bei 10 jeder 3 und 1 übrig.\nZeigen auf den übrigen Keks: „Für drei reicht einer nicht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bärenschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Pappkekse"
+     },
+     {
+      "typ": "frei",
+      "name": "Klangschale"
+     }
+    ],
+    "kommentar": "Die Frage vor jeder Runde macht die Bedingung zum Weitergeben ausdrücklich. Drei verschiedene Keksberge zeigen, dass die Regel nicht an einer Zahl hängt.",
+    "auftrag": [
+     "11 Minuten",
+     "Verteilt die Kekse reihum, solange es für alle reicht.",
+     "Zu dritt, der Keksbäcker wechselt bei jedem Berg",
+     "Bärenschilder, Lehrkraft",
+     "Fertig, wenn kein Keks mehr für alle reicht.",
+     "Alle Bären zählen ihre Kekse",
+     "Kekse für die Bären"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spielt mit zwei Bärenschildern und 8, 5 und 7 Keksen. Jeder Bär legt seine Kekse in eine Reihe, die Reihen liegen untereinander."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt nach dem dritten Berg 11 Kekse und ein viertes Schild: Erst sagen, wie viele übrig bleiben, dann verteilen."
+     }
+    ]
+   },
+   {
+    "phase": "Gerecht oder nicht? Die Bären-Fälle",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Philosophisches Gespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fall 1: Zeigt 7 Kekse, jeder Bär hat 2, einer liegt übrig. „Was machen wir mit dem?“\nFall 2: Jeder Bär bekommt 2 Kekse, Brummels Kekse sind winzig. „Jeder hat zwei. Ist das gerecht?“\nFall 3: „Mimi hat heute nicht gefrühstückt. Darf sie den übrigen Keks haben?“\nHilft mit Rückfragen: „Warum?“, „Wer sieht das anders?“, „Was müsste man wissen?“\nFasst zusammen: „Gleich viele kann man zählen. Ob es gerecht ist, überlegen wir gemeinsam.“",
+    "kinder": "Schlagen vor: liegen lassen, in drei Stücke reißen, für morgen aufheben, einem geben.\nSagen zum Beispiel: „Zwei kleine sind weniger zum Essen.“\nStimmen zu oder widersprechen: „Aber Mimi hat Hunger.“ „Dann ist Balu traurig.“\nWiederholen den Satz: „Zählen kann man, gerecht muss man überlegen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 3 Stoffbären, 4 große und 2 kleine Papierkekse, 1 Extrakeks zum Reißen, Gesprächsstein"
+     }
+    ],
+    "kommentar": "Die drei Fälle trennen, was sich abzählen lässt, von dem, was begründet werden muss. Keine Antwort wird als richtig bestätigt, gute Gründe werden wiederholt."
+   },
+   {
+    "phase": "So würde ich es machen",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das Bilderblatt mit drei Tellern und sagt: „Die Bären haben 7 Kekse. Klebe oder male, wie du sie verteilst. Male den übrigen Keks dorthin, wo er bei dir hinkommt.“\nGeht herum und lässt sich den Grund erzählen, schreibt ihn bei Bedarf unter das Bild.",
+    "kinder": "Kleben oder malen die Kekse auf die Teller.\nStreichen, reißen oder malen den übrigen Keks, zum Beispiel in drei Teile.\nErzählen den Grund.\nHängen das Blatt ans Plakat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 A4-Blatt mit drei großen Kreisen, Klebestift, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Pappkekse"
+     }
+    ],
+    "kommentar": "Jedes Kind muss sich für eine Lösung entscheiden und sie sichtbar machen. Das Diktieren trennt das Begründen vom Schreiben.",
+    "auftrag": [
+     "8 Minuten",
+     "Verteile 7 Kekse an drei Bären, so wie du es gerecht findest.",
+     "Jedes Kind für sich",
+     "Pappkekse zum Probieren, Lehrkraft schreibt mit",
+     "Fertig, wenn kein Keks ohne Platz ist.",
+     "Dem Nachbarkind den Grund erzählen",
+     "Mein Bärenbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt sechs Pappkekse auf drei vorgemalte Teller und legt den siebten dorthin, wo er hin soll."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt die Verteilung selbst und diktiert oder schreibt einen Satz mit „weil“."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Gerechtigkeitsplakat",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Galeriegang",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt das Plakat „So finden wir es gerecht“ in die Mitte, die Blätter daran.\nFragt: „Auf welchen Bildern hat jeder Bär gleich viele Kekse?“ und „Wo ist der siebte Keks gelandet?“\nNimmt 8 Kekse und fragt: „Reicht es für drei Bären noch einmal, wenn jeder schon zwei hat?“\nBlitzlicht: „Gerecht ist für mich, wenn …“",
+    "kinder": "Vergleichen: Auf vielen Bildern hat jeder Bär zwei Kekse, der siebte liegt jedes Mal anders. Wer anders verteilt hat, nennt seinen Grund.\nPrüfen an den acht Keksen: „Nein, zwei sind übrig, drei Bären wollen.“\nBeenden den Satz mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat „So finden wir es gerecht“, 8 große Pappkekse, die Kinderblätter"
+     }
+    ],
+    "kommentar": "Das Plakat zeigt Gemeinsames und Unterschiede nebeneinander. Die Probe mit acht Keksen holt die zählbare Frage noch einmal zurück."
+   }
+  ],
+  "material": "Lehrkraft: 3 Stoffbären, 8 große Pappkekse (10 cm), 2 kleine Pappkekse (4 cm), 1 Gesprächsstein, Klangschale, Plakat „So finden wir es gerecht“\nJe Kind: 1 A4-Blatt mit drei großen Kreisen als Teller, Klebestift, Stifte",
+  "notizen": "Plan B\n– Gespräch stockt: eine Meinung eines Bären vorspielen („Ich bin der Größte, ich nehme fünf.“) und widersprechen lassen.\n– Zeit knapp: beim Verteilen nur die Berge 9 und 7.\nErwartete Ergebnisse\n– 9 Kekse: jeder 3. 7 Kekse: jeder 2, 1 übrig. 10 Kekse: jeder 3, 1 übrig. 11 Kekse an 4 Bären: jeder 2, 3 übrig.\n– Basis mit 2 Bären: 8 gibt 4, 5 gibt 2 und 1 übrig, 7 gibt 3 und 1 übrig.\nSicherheit\n– Nur Kekse aus Pappe. Echte Lebensmittel würden das Gespräch auf das Essen lenken und bringen Allergiefragen.\nOrganisation\n– Bei 25 oder 26 Kindern gibt es Vierergruppen mit einem Kind, das prüft.",
+  "sachanalyse": "Verteilen und gleich viel\n– Beim Verteilen ist bekannt, an wie viele ausgeteilt wird, gesucht ist der Anteil jedes Einzelnen [[pkarsv 24]]\n– Mathematisch gerecht geteilt ist, wenn alle die gleiche Anzahl erhalten; wie groß die einzelnen Stücke sind, spielt dafür keine Rolle [[pkemhdvw]]\n– Kinder führen solche Handlungen zuerst selbst aus, in Alltagssituationen und mit gleichartigen Dingen [[pka1d1 1]]\nWenn es nicht aufgeht\n– Alltagssituationen wie 14 Äpfel für 3 Kinder lassen sich nicht ohne Rest verteilen [[pkemhdvw]]\nWohin das später führt\n– Auch beim schriftlichen Teilen wird an jeder Stelle so oft wie möglich verteilt, also das größte passende Vielfache gesucht [[pkbsr 6]]\n– Bleibt am Ende einer schriftlichen Rechnung etwas übrig, wird es als Rest hinter das Ergebnis geschrieben [[pkemhdivw]]\n– Ist ein Rest größer als die Zahl, durch die geteilt wird, wurde noch nicht so oft verteilt, wie möglich war [[kirsd 7]] [[pkemhdiv4 1–4]]\n– Beim Verteilen von 6 Hundertern auf 4 bleiben 2 Hunderter, die in Zehner umgetauscht weiterverteilt werden [[pkbsmdm 5–6]]",
+  "lernvoraussetzungen": "Die Kinder zählen sicher bis 12, können sich in einer Dreiergruppe abwechseln und im Kreis einander zuhören. Lesen und Schreiben werden nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis 12 zählen und Mengen eins zu eins zuordnen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Meinung sagen und andere ausreden lassen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "mit Klebestift und Stift ein Bild gestalten",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer zuerst zugreift, darf mehr haben."
+    },
+    {
+     "t": "Gleich viele Kekse sind immer gerecht, auch wenn sie verschieden groß sind."
+    },
+    {
+     "t": "Ein übriger Keks muss unbedingt noch an einen Bären gehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Bären und Reihen zum Vergleichen für unsichere Zählkinder",
+     "art": "diff"
+    },
+    {
+     "t": "vier Bären mit Vorhersage für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Ich finde das gerecht, weil …“ vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Gesprächsstein und Melderegel vorher einüben",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Bärenschilder und Pappkekse drucken und schneiden, große und kleine Kekse ausschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Bilderblätter mit drei Kreisen kopieren, Plakat beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Kekse je Gruppe in Briefumschläge zählen: 12 Stück",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bärenschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Balu",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 115' width='120' height='115'%3E%3Ccircle cx='25' cy='25' r='18' fill='%23c99562' stroke='black' stroke-width='4'/%3E%3Ccircle cx='95' cy='25' r='18' fill='%23c99562' stroke='black' stroke-width='4'/%3E%3Ccircle cx='60' cy='65' r='46' fill='%23c99562' stroke='black' stroke-width='4'/%3E%3Ccircle cx='43' cy='55' r='6' fill='black'/%3E%3Ccircle cx='77' cy='55' r='6' fill='black'/%3E%3Cellipse cx='60' cy='82' rx='22' ry='17' fill='%23f3ddc0' stroke='black' stroke-width='3'/%3E%3Ccircle cx='60' cy='74' r='7' fill='black'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Mimi",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 115' width='120' height='115'%3E%3Ccircle cx='25' cy='25' r='18' fill='%23c99562' stroke='black' stroke-width='4'/%3E%3Ccircle cx='95' cy='25' r='18' fill='%23c99562' stroke='black' stroke-width='4'/%3E%3Ccircle cx='60' cy='65' r='46' fill='%23c99562' stroke='black' stroke-width='4'/%3E%3Ccircle cx='43' cy='55' r='6' fill='black'/%3E%3Ccircle cx='77' cy='55' r='6' fill='black'/%3E%3Cellipse cx='60' cy='82' rx='22' ry='17' fill='%23f3ddc0' stroke='black' stroke-width='3'/%3E%3Ccircle cx='60' cy='74' r='7' fill='black'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Brummel",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 115' width='120' height='115'%3E%3Ccircle cx='25' cy='25' r='18' fill='%23c99562' stroke='black' stroke-width='4'/%3E%3Ccircle cx='95' cy='25' r='18' fill='%23c99562' stroke='black' stroke-width='4'/%3E%3Ccircle cx='60' cy='65' r='46' fill='%23c99562' stroke='black' stroke-width='4'/%3E%3Ccircle cx='43' cy='55' r='6' fill='black'/%3E%3Ccircle cx='77' cy='55' r='6' fill='black'/%3E%3Cellipse cx='60' cy='82' rx='22' ry='17' fill='%23f3ddc0' stroke='black' stroke-width='3'/%3E%3Ccircle cx='60' cy='74' r='7' fill='black'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Pappkekse",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%23e8c58a' stroke='black' stroke-width='4'/%3E%3Ccircle cx='34' cy='38' r='7' fill='%235a3a1a'/%3E%3Ccircle cx='64' cy='34' r='7' fill='%235a3a1a'/%3E%3Ccircle cx='52' cy='66' r='7' fill='%235a3a1a'/%3E%3C/svg%3E",
+      "n": 12
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein vierter Gast",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Ein vierter Bär klopft an. Alle Kekse sind schon verteilt. Was jetzt?“ Lässt die Gruppen handeln.",
+   "kinder": "Sammeln die Kekse ein und verteilen neu oder geben ab. Sagen, ob nun jeder weniger hat und ob etwas übrig bleibt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe die Bärenschilder, ein leeres Blatt als viertes Schild, die Kekse"
+    }
+   ],
+   "kommentar": "Die Kinder erleben, dass mehr Gäste kleinere Anteile bedeuten, und entscheiden wieder, was gerecht ist. Lohnt sich, wenn die Bilder früh fertig sind."
+  },
+  "dida": {
+   "gegenwart": "„Das ist ungerecht!“ hört man bei Erstklässlern täglich, beim Kuchen, beim Spielen und beim Aufstellen. Meist steht dahinter nur ein Gefühl. Die Stunde gibt ihnen Gründe und ein Mittel zum Nachprüfen, das Abzählen.",
+   "zukunft": "Die Frage, ob es noch einmal für alle reicht, ist später die Frage nach dem größten Vielfachen und nach dem Rest. Das Begründen einer Meinung und das Antworten auf andere braucht jedes weitere Gespräch im Unterricht.",
+   "struktur": "Verteilt wird, solange der Vorrat mindestens so groß ist wie die Zahl der Bären. Was dann liegt, ist kleiner als diese Zahl. Gleiche Anzahl ist eine feststellbare Eigenschaft, Gerechtigkeit ist eine Bewertung, die weitere Gründe wie Größe oder Hunger heranziehen kann.",
+   "exemplar": "Drei Bären und sieben Kekse stehen für jede Lage, in der eine Menge an mehrere gehen soll und nicht aufgeht. Sieben ist klein genug zum Überblicken und lässt genau ein Stück übrig, um das sich streiten lässt.",
+   "zugang": "Stoffbären erlauben, über Ungerechtigkeit zu sprechen, ohne dass ein Kind selbst betroffen ist. Die sichtbar schiefe Verteilung am Anfang fordert Widerspruch heraus, und das eigene Spiel als Bär macht den Anteil spürbar.",
+   "reduktion": "Weder das Geteiltzeichen noch das Wort Rest kommen vor; gesprochen wird von „übrig“. Gebrochene Kekse werden nicht benannt oder gerechnet. Dass Mathematik unter „gerecht“ nur die gleiche Anzahl versteht, wird nicht behauptet, sondern als eine Möglichkeit zum Prüfen genutzt.",
+   "methodik": "Vor dem Gespräch wird gehandelt, damit alle erlebt haben, dass ein Keks übrig bleibt. Ein Gespräch ohne diese Erfahrung bliebe bei wenigen Redekindern. Das Gespräch steht im Kreis mit Stein statt in Gruppen, weil Erstklässler eine Lehrkraft brauchen, die Gründe wiederholt und aufeinander bezieht. Das Bild danach hält jede einzelne Entscheidung fest.",
+   "diff": "Alle verteilen, reden mit und machen ein Bild. Basis spielt mit zwei Bären, legt Reihen und klebt auf vorgemalte Teller. Erweitert verteilt an vier Bären, sagt den Rest vorher und begründet schriftlich oder diktiert. Wer beim ersten Keksberg zwei auf einmal gibt, wechselt zur Zweierfassung.",
+   "schwierig": "Kinder streiten darum, welcher Bär sie sein dürfen: Schilder vorher hinlegen. Ein Kind nimmt sich Kekse außer der Reihe: die Frage „Reicht es noch für alle?“ gemeinsam sprechen. Im Gespräch setzt sich eine Meinung durch: nach Gegengründen fragen und selbst den Standpunkt eines Bären einnehmen."
+  },
+  "ziele": [
+   "Der Schüler kann mit Pappkeksen und drei Bärentellern reihum und vollständig Kekse an alle Bären verteilen.",
+   "Der Schüler kann vor jeder neuen Runde durch Zeigen auf die Kekse und die Bären prüfen, ob es noch einmal für alle reicht.",
+   "Der Schüler kann im Gesprächskreis zu drei Bärenfällen mit einem eigenen Grund eine Meinung dazu, was gerecht ist, äußern.",
+   "Der Schüler kann auf dem Bilderblatt mit drei Tellern passend zur eigenen Entscheidung die Verteilung der sieben Kekse darstellen."
+  ]
+ },
+ "blaetter": []
+}

@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Die Schaltung eines einfachen Stromkreises je nach Verwendungszweck mit Lampe in einem Spiel aufbauen",
+  "grobziel": "Den Aufbau und die Funktionsweise eines einfachen Stromkreises an einem selbst gebauten Geschicklichkeitsspiel erkunden und beschreiben",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th10-we-26",
-    "t": "die Schaltung eines einfachen Stromkreises mit Schalter und je nach Verwendungszweck mit Lampe, Summer oder Motor aufbauen"
+    "id": "th26-we-14",
+    "t": "einen einfachen Stromkreis erkunden (Spannungsquelle, Schalter, Leitungen, Glühlampe/LED, Motor), dessen Aufbau und Funktionsweise beschreiben (DS),"
    }
   },
   "kinderziel": "Heute baue ich ein Spiel, bei dem die Lampe leuchtet, wenn ich den Draht berühre.",
@@ -144,7 +144,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar Prüfkreis, 8 Prüfdinge, zwei Sortierfelder"
+      "name": "je Paar Prüfkreis und 8 Prüfdinge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sortierfelder und Bildschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild und erwartete Ergebnisse"
      }
     ],
     "kommentar": "Die Einteilung liefert die Regel für den Bau: Schlaufe und Draht müssen aus Metall sein, die Ruhefelder dürfen nicht leiten.",
@@ -152,7 +162,7 @@
      "10 Minuten für das Prüfen",
      "Vermutet, prüft und sortiert alle acht Dinge.",
      "Zu zweit, abwechselnd klemmen",
-     "Vorgemachter Prüfkreis, Bildschild „leuchtet“ und „dunkel“",
+     "Vorgemachter Prüfkreis, Bildschilder",
      "Fertig, wenn alle acht Dinge in einem Feld liegen.",
      "Bei Zweifel noch einmal mit festem Kontakt prüfen.",
      "Leiter und Nichtleiter"
@@ -174,12 +184,22 @@
      2,
      3
     ],
-    "lehrer": "Zeigt das Anschlussbild (Notizen) und baut am Muster nach: Pluspol an Lampe, Lampe an Schlaufe, Minuspol an Draht.\nFragt: „Wo ist der Kreis unterbrochen, wenn niemand berührt?“\nVerteilt die Baukisten; gibt Draht und Schlaufe vorgeschnitten aus.\nFragt an den Tischen: „Fahr mit dem Finger vom Pluspol bis zum Minuspol.“\nHilft bei Wackelkontakten: Klemme am blanken Metall?",
+    "lehrer": "Zeigt das Anschlussbild und baut es am Muster nach: kurzer Pol an die Lampe, Lampe an die Schlaufe, langer Pol an den Draht.\nFragt: „Wo ist der Kreis unterbrochen, wenn niemand berührt?“\nVerteilt die Baukisten; Draht und Schlaufe sind vorgeschnitten.\nSagt: „Euer Prüfkreis wird zum Spiel: Eine freie Klemme kommt an die Schlaufe, die andere an den Draht.“\nFragt an den Tischen: „Fahr mit dem Finger vom einen Pol zum anderen.“\nHilft bei Wackelkontakten: Klemme am blanken Metall?",
     "kinder": "Zeigen die Unterbrechung zwischen Schlaufe und Draht.\nBiegen die Strecke, stecken die Enden durch die Pappe und kleben sie unten fest, schieben die Schlaufe auf, bevor das zweite Ende befestigt wird.\nSchließen Batterie, Lampe, Schlaufe und Draht an und prüfen: Berührung, leuchtet.\nUmkleben die beiden unteren Drahtstücke mit Isolierband als Start- und Ruhefeld.\nSichere Paare zeichnen den Schaltplan und setzen den Hauptschalter ein.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar Baukiste, Anschlussbild an der Tafel, Mustergerät"
+      "name": "je Paar Baukiste mit Draht, Pappe, Isolierband; Mustergerät"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Anschlussbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fehlerkarte"
      }
     ],
     "kommentar": "Beim Bauen wird jedes Bauteil in den Kreis eingefügt. Die Fingerprobe am fertigen Gerät hält die Erklärung wach, und die Fehlersuche folgt dem Stromweg.",
@@ -187,10 +207,20 @@
      "30 Minuten nach dem Vormachen",
      "Baut euer Spiel und prüft es.",
      "Zu zweit, ein Kind biegt, eines schließt an, dann Tausch",
-     "Anschlussbild, Muster, Karte „So suchst du den Fehler“",
+     "Anschlussbild, Muster, Fehlerkarte",
      "Fertig, wenn die Lampe nur bei Berührung leuchtet und am Start dunkel bleibt.",
      "Funktionsprobe: dreimal berühren, dreimal ruhen lassen.",
      "Heißer Draht"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nutzt den fertigen Prüfkreis und hängt nur die zwei freien Klemmen an Schlaufe und Draht. Nennt den Stromweg mit den Wortkarten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut den Hauptschalter mit dem vierten Kabel ein und zeichnet den Schaltplan mit Schaltzeichen."
+     }
     ]
    },
    {
@@ -214,7 +244,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "die 12 Spiele, je Kind eine Prüfkarte, Stoppuhr freiwillig"
+      "name": "die 12 Spiele"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten Stromweg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Prüfkarte für die Spielmesse"
      },
      {
       "typ": "werkz",
@@ -253,14 +293,19 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Exit-Zettel, Bleistift"
+      "name": "24 Exit-Zettel, Bleistifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild und erwartete Ergebnisse"
      }
     ],
     "kommentar": "Die Gedankenfrage verbindet Isolierung und geschlossenen Kreis. Der Zettel zeigt, wer den Grund noch nicht nennt."
    }
   ],
-  "material": "Je Paar (12): Flachbatterie 4,5 V, Glühlampe (3,5 bis 4,5 V) mit Fassung, 3 Kabel mit Krokodilklemmen, blanker Draht ohne Lackschicht (1,5 mm dick): etwa 50 cm für die Strecke und 15 cm für die Schlaufe, Wellpappe doppelt oder Holzbrett mit zwei vorgebohrten Löchern (30 × 20 cm), Isolierband, Klebeband\nJe Paar zum Prüfen: 8 Dinge (Münze, Büroklammer, Alufolie, Schlüssel ohne Lackierung, Holzstäbchen, Kunststofflöffel, Radiergummi, Papierstreifen), 2 Sortierfelder „leitet“ und „leitet nicht“, dazu 2 Bildschilder (Lampe leuchtet, Lampe dunkel)\nPrüfkreis je Paar: Batterie, Lampe und 3 Kabel so zusammenklemmen, dass zwei Klemmen frei bleiben\nJe Paar 4 Wortkarten: Batterie, Lampe, Schlaufe, Draht\nErweitert: 1 Schalter, 1 Kabel mehr, Zettel für den Schaltplan, Schaltzeichen-Karte\nPrüfkarte (A6): „Lampe leuchtet beim Berühren: ja / nein. Start und Ziel bleiben dunkel: ja / nein. Mein Tipp: …“\nFehlerkarte „So suchst du den Fehler“: „1 Klemmen am blanken Metall? 2 Lampe festgedreht? 3 Batterie frisch? 4 Draht wirklich unlackiert?“\nLehrkraft: Mustergerät, Seitenschneider, Ersatzlampen, Ersatzbatterien, Exit-Zettel\nVorher: ein Gerät genau so bauen; die Lampe muss bei Berührung hell leuchten und am Isolierband dunkel bleiben; alle acht Prüfdinge testen (bei lackiertem Schlüssel oder Draht bleibt die Lampe dunkel); Drahtstücke zuschneiden und die Enden zu kleinen Ösen biegen; 12 Prüfkreise zusammenklemmen",
-  "notizen": "Didaktischer Schwerpunkt\n– Berührt die Metallschlaufe den blanken Draht, schließt sie den Stromkreis wie ein Schalter. Die Isolierung an Start und Ziel hält ihn offen.\n– Gebaut und erklärt wird, nicht nach Geschick bewertet.\n\nAnschlussbild (an die Tafel)\n– Kabel 1: Batteriepol kurz an die Fassung.\n– Kabel 2: zweiter Anschluss der Fassung an die Schlaufe.\n– Kabel 3: Batteriepol lang an ein Ende des Drahtes.\n– Mit Hauptschalter: Schalter zwischen Batterie und Fassung, dafür das vierte Kabel.\n– Die Schlaufe liegt ringsum um den Draht.\n– Schaltzeichen-Karte: Batterie = ein langer dünner und ein kurzer dicker Strich, Lampe = Kreis mit Kreuz, Leitung = gerade Linie, Schalter = Linie mit schräg abstehendem Stück. Schlaufe und Draht zeichnet man wie einen Schalter.\n\nErwartete Ergebnisse Prüfkreis\n– Leiten: Münze, Büroklammer, Alufolie, Schlüssel.\n– Leiten nicht: Holz, Kunststoff, Radiergummi, Papier.\n\nAufbau der Strecke\n– Ein Ende durch die Pappe stecken und unten festkleben, Schlaufe auffädeln, dann das zweite Ende befestigen.\n– Ein Stück Draht unten bleibt frei für die Klemme.\n– Start und Ziel: 3 cm Isolierband um den Draht. Dort liegt die Schlaufe zur Ruhe.\n\nDifferenzierung\n– Basis: Kabel mit Klemmen liegen bereit, Anschlussbild, Wortkarten, Prüfkarte zum Ankreuzen.\n– Erweitert: Schaltplan zeichnen, Hauptschalter einbauen, Verbesserungsvorschlag.\n– Alle biegen, klemmen und erklären.\n\nSicherheit\n– Nur die Flachbatterie, niemals Steckdose.\n– Pole nicht direkt verbinden: Kabel und Batterie werden heiß. Die Lampe immer im Kreis lassen; nach dem Spielen eine Klemme lösen.\n– Drahtenden zu Ösen biegen, beim Biegen Abstand zum Nachbarkind. Nur die Lehrkraft schneidet Draht.\n\nWenn die Zeit knapp wird\n– Die Drahtstrecken vorbiegen lassen oder nur eine Biegung verlangen.\n– Beim Prüfen auf sechs Dinge kürzen.",
+  "material": "Je Paar (12): Flachbatterie 4,5 V, Glühlampe (3,5 bis 4,5 V) mit Fassung, 3 Klemmkabel, blanker Draht 1,5 mm (50 cm Strecke, 15 cm Schlaufe), doppelte Wellpappe oder Brett mit 2 Löchern (30 × 20 cm), Isolierband, Klebeband\nZum Prüfen je Paar: Münze, Büroklammer, Alufolie, Schlüssel ohne Lack, Holzstäbchen, Kunststofflöffel, Radiergummi, Papierstreifen\nErweitert: 1 Schalter, 1 viertes Kabel, Papier für den Schaltplan\nLehrkraft: Mustergerät, Seitenschneider, Ersatzlampen, Ersatzbatterien, 24 Exit-Zettel",
+  "notizen": "Plan B\n– Zeit knapp: Strecken vorbiegen lassen oder nur eine Biegung verlangen, sechs statt acht Dinge prüfen.\n– Gerät bleibt dunkel: Fehlerkarte Schritt für Schritt, dann mit dem Muster vergleichen.\nAufbau der Strecke\n– Ein Ende durch die Pappe stecken und unten festkleben, Schlaufe auffädeln, dann das zweite Ende befestigen.\n– Ein Stück Draht unten bleibt frei für die Klemme. Start und Ziel: 3 cm Isolierband um den Draht.\n– Die Schlaufe liegt ringsum um den Draht.\nSicherheit\n– Nur die Flachbatterie, niemals Steckdose. Die Pole nie direkt verbinden.\n– Nach dem Spielen eine Klemme lösen.\n– Drahtenden zu Ösen biegen, beim Biegen Abstand zum Nachbarkind. Nur die Lehrkraft schneidet Draht.",
   "sachanalyse": "Spiel und Stromkreis\n– Der Heiße Draht ist ein Geschicklichkeitsspiel, mit dem der Stromkreis ein Werkstück lebendig macht [[lpwe10 26]]\n– Ein Schalter unterbricht den Stromfluss, nur im geschlossenen Kreis funktioniert die Schaltung [[bfstrom]]\nLeiter und Nichtleiter\n– Metalle leiten meist, Kunststoff und Holz verhindern den Stromfluss [[bfstrom]] [[swk 23]]\n– Büroklammer, Münze, Alufolie und Schlüssel sind Beispiele für Leiter aus Metall [[scilu 4]]\n– Getestet wird mit Leitungsdrähten, Glühlampe, Fassung und Flachbatterie [[swk 23]]\n– Aus den Ergebnissen folgen Schlüsse, etwa zu Kunststoffhüllen bei Kabeln und Werkzeugen [[swk 20, 23–24, 40, 43]]\nSchaltplan und Differenzieren\n– Mit Schaltzeichen lassen sich Schaltungen übersichtlich zeichnen [[suprasy]]\n– Sichere Kinder wählen Bauteile selbst und entwickeln einen Schaltplan, unsichere nutzen Baukastenteile [[swk 24]]\nSicherheit\n– Verbindet ein Draht die Batteriepole ohne Verbraucher, können Kabel heiß werden [[nawiein]] [[scilu 1]]\n– Beschädigte Kabel und Geräte werden nicht benutzt [[dshweb]]",
   "lernvoraussetzungen": "Die Kinder haben schon eine Lampe mit einer Batterie zum Leuchten gebracht und kennen die Wörter Batterie, Lampe und Kabel. Sie arbeiten zu zweit.",
   "lv": {
@@ -333,7 +378,167 @@
    "Die Schülerinnen und Schüler können zu zweit nach dem Anschlussbild funktionstüchtig ein Geschicklichkeitsspiel aus Draht, Schlaufe, Batterie und Lämpchen bauen.",
    "Die Schülerinnen und Schüler können mit dem Finger am eigenen Spiel in der Reihenfolge des Stromwegs den geschlossenen Stromkreis beim Berühren erklären.",
    "Die Schülerinnen und Schüler können beim Testen der Spiele anderer Paare an zwei Merkmalen die Funktion und die Ruhefelder beurteilen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Anschlussbild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Berührung: Lampe an",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-8 -2 336 180' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='70' width='90' height='55' rx='5'/><text x='55' y='103' font-family='Arial' font-size='17' text-anchor='middle' fill='black' stroke='none'>Batterie</text><text x='10' y='64' font-family='Arial' font-size='17' text-anchor='middle' fill='black' stroke='none'>kurz</text><text x='97' y='66' font-family='Arial' font-size='17' text-anchor='middle' fill='black' stroke='none'>lang</text><path d='M30 70V22H135'/><circle cx='150' cy='22' r='15'/><path d='M140 12l20 20M160 12l-20 20'/><text x='150' y='56' font-family='Arial' font-size='17' text-anchor='middle' fill='black' stroke='none'>Lampe</text><path d='M165 22H250V98'/><circle cx='250' cy='115' r='17'/><text x='293' y='106' font-family='Arial' font-size='17' text-anchor='middle' fill='black' stroke='none'>Schlaufe</text><path d='M80 70V52H115V150H140'/><path d='M140 150V115q20-30 40 0t40 0t40 0t40 0V150' stroke-width='5'/><text x='215' y='170' font-family='Arial' font-size='17' text-anchor='middle' fill='black' stroke='none'>blanker Draht</text><text x='80' y='16' font-family='Arial' font-size='17' text-anchor='middle' fill='black' stroke='none'>Kabel 1</text><text x='210' y='16' font-family='Arial' font-size='17' text-anchor='middle' fill='black' stroke='none'>Kabel 2</text><text x='75' y='154' font-family='Arial' font-size='17' text-anchor='middle' fill='black' stroke='none'>Kabel 3</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Sortierfelder und Bildschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "leitet",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='26' r='14'/><path d='M27 40v8h10v-8M32 4v4M10 26H6M58 26h-4M15 9l4 4M49 9l-4 4'/></svg>"
+     },
+     {
+      "v": "leitet nicht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='26' r='14'/><path d='M27 40v8h10v-8M10 8l44 44'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wortkarten Stromweg",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Batterie",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lampe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schlaufe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Draht",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fehlerkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "So suchst du den Fehler: 1 Klemmen am blanken Metall? 2 Lampe festgedreht? 3 Batterie frisch? 4 Draht ohne Lack?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Prüfkarte für die Spielmesse",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Lampe an beim Berühren: ja / nein. Start und Ziel dunkel: ja / nein. Mein Tipp: ______",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild und erwartete Ergebnisse",
+    "art": "text",
+    "text": "Kabel 1: Batteriepol kurz an die Fassung.\nKabel 2: zweiter Anschluss der Fassung an die Schlaufe.\nKabel 3: Batteriepol lang an ein Ende des Drahtes.\n\nLeiten: Münze, Büroklammer, Alufolie, Schlüssel.\nLeiten nicht: Holzstäbchen, Kunststofflöffel, Radiergummi, Papierstreifen.\n\nMerksatz: Die Lampe leuchtet, wenn Schlaufe und Draht sich berühren, weil der Stromkreis dann geschlossen ist."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Leuchtet es oder nicht?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Nennt nacheinander drei Änderungen: „Ein Stück Isolierband mitten auf den Draht. Die Klemme auf die bunte Hülle. Die Lampe eine halbe Drehung lockern.“\nSagt: „Erst vorhersagen und begründen, dann ausprobieren und wieder richtig zusammenbauen.“",
+   "kinder": "Sagen zu jeder Änderung voraus, ob und wo die Lampe noch leuchtet, und prüfen es am eigenen Spiel.\nBegründen: „Am Isolierband ist es dunkel, weil dort kein Metall das Metall berührt.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die eigenen Spiele, je Paar etwas Isolierband"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Spielmesse früher endet. Die Vorhersage zwingt, den Kreis in Gedanken abzufahren, bevor die Hände prüfen."
+  },
+  "vorher": [
+   {
+    "t": "Flachbatterien, Lämpchen, Fassungen, Klemmkabel, blanken Draht ohne Lack und Pappen für 12 Paare besorgen",
+    "tage": 14
+   },
+   {
+    "t": "Ein Gerät genau so bauen: Die Lampe muss beim Berühren hell leuchten und am Isolierband dunkel bleiben",
+    "tage": 7
+   },
+   {
+    "t": "Alle acht Prüfdinge testen; lackierte Schlüssel oder Drähte austauschen",
+    "tage": 2
+   },
+   {
+    "t": "Draht zuschneiden, Enden zu Ösen biegen, je Pappe zwei Löcher bohren",
+    "tage": 2
+   },
+   {
+    "t": "12 Prüfkreise zusammenklemmen, Karten drucken",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Am Heißen Draht wird ein Stromkreis sichtbar, dessen Schalter die Kinder selbst sind: Berühren schließt, Loslassen öffnet. Das steht für jede Taste und jeden Kontakt, bei dem zwei Metallteile einander berühren müssen, damit etwas geschieht.",
+   "gegenwart": "Geschicklichkeitsspiele mit Signal kennen Drittklässlerinnen und Drittklässler von Schulfesten, und Klingelknöpfe drücken sie täglich. Dass dabei nur ein Weg geschlossen wird, liegt verborgen; beim selbst gebauten Spiel liegt er offen auf dem Tisch.",
+   "zukunft": "Die Unterscheidung leitender und nicht leitender Stoffe und der Gedanke des geschlossenen Kreises tragen später das Lesen von Schaltplänen, das Bauen von Signalanlagen und den sicheren Umgang mit Kabeln und Werkzeugen.",
+   "struktur": "Batterie, Lampe, Schlaufe und Draht liegen in einem Weg hintereinander, der zwischen Schlaufe und Draht offen ist. Berühren sich beide Metalle, ist der Kreis geschlossen und die Lampe leuchtet. Das Isolierband an Start und Ziel hält die Lücke offen, weil es nicht leitet.",
+   "zugang": "Das Mustergerät leuchtet mal und mal nicht, obwohl sich an Batterie und Lampe nichts ändert. Die Kinder wollen das Spiel selbst haben, und um es zu bauen, müssen sie wissen, aus welchem Material Schlaufe und Ruhefelder sein dürfen.",
+   "reduktion": "Gebaut wird ein Kreis mit Lampe, die Berührung ersetzt den Schalter. Spannung, Widerstand und Summer bleiben weg. „Metalle leiten meist“ wird an acht Dingen geprüft und als Regel mit Ausnahmen offen gelassen, etwa bei lackiertem Metall, dessen Oberfläche nicht leitet.",
+   "methodik": "Die Materialprobe liegt vor dem Bau, weil sie begründet, was an die Schlaufe darf, und weil der Prüfkreis danach zum Spiel wird: Zwei freie Klemmen wandern an Schlaufe und Draht. So baut kein Paar bei null, und die neue Aufgabe ist sichtbar nur ein Schritt. Die Spielmesse verlangt von jedem Kind eine Erklärung am eigenen Gerät.",
+   "diff": "Alle prüfen, bauen, spielen und erklären. Basis: fertiger Prüfkreis, Anschlussbild, Wortkarten, Prüfkarte zum Ankreuzen. Erweitert: Hauptschalter, Schaltplan, Vorschlag zur Verbesserung an das Bauteam. Die Lehrkraft gibt den Schalter aus, sobald ein Paar beim Fingerfahren den Weg lückenlos von Pol zu Pol zeigt.",
+   "schwierig": "Die Lampe leuchtet immer: Die Schlaufe berührt den Draht am Start ohne Isolierband, also dort nachkleben. Die Lampe leuchtet nie: Fehlerkarte abarbeiten lassen, nicht selbst reparieren. Kinder sagen „Der Strom kommt aus dem Draht“: den ganzen Weg mit dem Finger von Pol zu Pol fahren lassen und fragen, wo die Batterie dabei bleibt."
+  }
  },
  "blaetter": []
 }

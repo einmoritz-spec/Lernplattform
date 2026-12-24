@@ -1,0 +1,679 @@
+{
+ "thema": "deutsch/schreibprozess",
+ "titel": "Drei schreiben gleichzeitig eine Geschichte: Passt das zusammen?",
+ "kurz": "Autorenteams erleben, was ohne Plan passiert, planen gemeinsam und schreiben drei Teile, die zu einem Leporello zusammenwachsen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "deutsch/erzaehlung-schreiben"
+ ],
+ "plan": {
+  "grobziel": "Eine Erzählung mit geordneten Stichwörtern planen und nach dem Plan schreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "Texte logisch strukturieren"
+   }
+  },
+  "grobziel2": "In Autorenteams eine Schreibidee entwickeln und sich über Änderungen einigen",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "in verschiedenen Schreibanlässen eine Schreibidee selbstständig oder mit anderen entwickeln (z. B. in Autorenteams)"
+   }
+  },
+  "kinderziel": "Heute planen wir so, dass drei Teile zu einer Geschichte zusammenpassen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu dem Schreibanlass „ein einzelner Handschuh im Schnee“",
+     "mass": "gemeinsam",
+     "inhalt": "Ideen",
+     "op": "sammeln"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildern und drei Fragekarten",
+     "erw": "mit Ideen für eine Überraschung, die später aufgelöst wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Planblatt",
+     "mass": "mit Stichwörtern in einer sinnvollen Reihenfolge",
+     "inhalt": "den roten Faden der Geschichte",
+     "op": "festlegen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Feld „Wer?“ und „Wo?“",
+     "erw": "mit den Feldern, womit Anfang und Mitte enden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem gemeinsamen Plan",
+     "mass": "verständlich und passend zum Teil davor",
+     "inhalt": "den eigenen Teil",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Satzanfängen für den Anfang",
+     "erw": "mit einer Überraschung in der Mitte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim lauten Zusammenlesen",
+     "mass": "an mindestens zwei Stellen",
+     "inhalt": "Brüche zwischen den Teilen",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit der Prüfliste Punkt für Punkt",
+     "erw": "mit einem Überleitungssatz, der zwei Teile verbindet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Probe ohne Plan",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt einen einzelnen Handschuh auf ein weißes Tuch: „Er liegt im Schnee. Wessen Geschichte ist das?“\nBittet drei Kinder, gleichzeitig auf getrennte Zettel zu schreiben: je ein Satz als Anfang, Mitte und Schluss. Sie dürfen nicht reden.\nLiest die drei Sätze hintereinander vor.\nFragt: „Warum passt das nicht? Was hätten die drei vorher wissen müssen?“",
+    "kinder": "Drei Kinder schreiben. Die anderen überlegen leise ihren eigenen Anfang.\nLachen, wenn der Handschuh erst weiß, dann rot ist und eine andere Figur auftritt.\nSagen: „Sie müssen wissen, wer die Person ist, wo sie ist und was passiert.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Handschuh, 1 weißes Tuch, 3 Zettel"
+     }
+    ],
+    "kommentar": "Das Scheitern ohne Plan ist offensichtlich. Die Kinder nennen die Planfelder selbst, bevor sie sie auf dem Blatt sehen.",
+    "kommentarAp": "Die Probe ist ein Spiel, die Sätze dürfen nicht passen. Keiner blamiert sich."
+   },
+   {
+    "phase": "Ideen sammeln und Plan festlegen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Brainstorming",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Bildet acht Dreierteams. Gibt jedem Team ein A3-Blatt für eine Ideensammlung mit dem Handschuh in der Mitte: fünf Minuten, alle Ideen, keine wird gestrichen.\nZeigt danach das Planblatt und erklärt: „Jetzt wählt ihr. Feld 6 und 7 sagen, wo jeder Teil aufhört.“\nMacht ein Beispiel: „Anfang endet damit, dass Mia den Handschuh aufhebt.“\nGeht herum und fragt: „Kann der Schluss das Problem lösen?“",
+    "kinder": "Schreiben reihum Ideen an das Blatt.\nEinigen sich auf Figur, Ort, Problem und Lösung.\nSchreiben den Plan jeder auf sein Blatt und prüfen: „Haben alle dasselbe?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "8 Blätter A3 mit einem Handschuh in der Mitte"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Planblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fragekarten zum Planen"
+     }
+    ],
+    "kommentar": "Die Entscheidungen fallen vor dem ersten Satz. Die Endpunkte der Teile sind der rote Faden, an dem die drei Texte zusammenpassen können.",
+    "kommentarAp": "Jedes Kind bringt Ideen ein, bevor gewählt wird. Die Einigung übt Kompromisse.",
+    "auftrag": [
+     "18 Minuten",
+     "Sammelt Ideen und legt euren Plan fest.",
+     "Im Dreierteam",
+     "Fragekarten, Beispiel an der Tafel",
+     "Fertig, wenn alle sieben Felder ausgefüllt sind.",
+     "Ein Kind liest den Plan vor, die anderen vergleichen",
+     "Ideenblatt und Planblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt den Teil Anfang und trägt vor allem Wer und Wo bei."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt die Mitte und schlägt eine Überraschung vor, die im Schluss aufgelöst werden kann."
+     },
+     {
+      "n": "Dritte Rolle",
+      "t": "Bekommt den Teil Schluss und achtet darauf, dass die Lösung zum Problem passt."
+     }
+    ]
+   },
+   {
+    "phase": "Schreibzeit: Jeder seinen Teil",
+    "min": 20,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Jetzt schreibt jeder nur seinen Teil, nach dem Plan, ohne die anderen zu fragen.“\nLegt für Kinder, die stocken, die Satzanfänge hin.\nGeht herum und fragt: „Steht in deinem Teil eines der zwei Wörter?“\nSagt nach 15 Minuten: „Lies deinen Text leise und prüfe die zwei Wörter.“",
+    "kinder": "Schreiben ihren Teil auf Seite zwei.\nStreichen oder ergänzen, was nicht zum Plan passt.\nSchnelle Kinder schreiben eine Überschrift oder ein Bild für ihre Seite.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Teil"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfänge"
+     }
+    ],
+    "kommentar": "Das getrennte Schreiben macht sichtbar, ob der Plan genug festlegt. Wer nur den Plan hat, muss ihn auch benutzen.",
+    "kommentarAp": "Ruhige Einzelzeit, jedes Kind trägt eine eigene Verantwortung für die gemeinsame Geschichte.",
+    "auftrag": [
+     "20 Minuten",
+     "Schreibe deinen Teil nach dem Plan.",
+     "Allein",
+     "Planblatt, Satzanfänge",
+     "Fertig, wenn dein Teil endet, wie im Plan steht.",
+     "Selbst lesen, Wörter abhaken",
+     "Teil Anfang, Mitte oder Schluss"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt den Anfang mit Satzanfängen in drei bis vier Sätzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Mitte mit einer Überraschung und mindestens fünf Sätzen."
+     },
+     {
+      "n": "Dritte Rolle",
+      "t": "Schreibt den Schluss: Er löst das Problem und eine Überraschung aus der Mitte so, wie es im Plan steht."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Handschuh wandert",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Spielt mit dem Handschuh: Wer ihn fängt, zeigt eine Bewegung aus seiner Geschichte, ohne Worte.\nRuft Teams auf.",
+    "kinder": "Werfen und fangen den Handschuh, zeigen Bewegungen wie suchen, frieren oder finden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "der Handschuh"
+     }
+    ],
+    "kommentar": "Nach langem Schreiben lockert die Bewegung und hält die Geschichten im Kopf.",
+    "kommentarAp": "Kurz und freiwillig, ohne Sprechen."
+   },
+   {
+    "phase": "Zusammenlegen: Wo knirscht es?",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erklärt: „Legt die drei Seiten nebeneinander. Jeder liest seinen Teil laut. Dann prüft ihr die Liste und markiert jede Stelle, an der es nicht passt.“\nMacht an einem Beispiel vor: „Er hob ihn auf. Sie nimmt ihn mit.“ Fragt: „Was stimmt nicht?“\nBesucht die Teams und fragt: „Wer ändert was?“",
+    "kinder": "Lesen nacheinander.\nFinden Brüche, zum Beispiel: Name wechselt, Ort springt, aus „ging“ wird „geht“.\nÄndern nur an den Nahtstellen, streichen und schreiben neu.\nLesen die ganze Geschichte noch einmal.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Alle drei Seiten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Team ein Markierstift"
+     }
+    ],
+    "kommentar": "Hier wird überarbeitet, was der Plan nicht vorab klären konnte. Die Liste lenkt auf vier konkrete Bruchstellen statt auf „gut“ oder „schlecht“.",
+    "kommentarAp": "Die Kritik gilt der Naht, nicht dem Kind. Jedes Teammitglied hat eine Stelle, die es ändert.",
+    "auftrag": [
+     "17 Minuten",
+     "Findet die Nahtstellen und bessert sie aus.",
+     "Im Dreierteam, laut lesen",
+     "Prüfliste auf Seite zwei",
+     "Fertig, wenn zwei Stellen geändert sind oder alle vier Punkte stimmen.",
+     "Ganze Geschichte noch einmal vorlesen",
+     "Überarbeitete Geschichte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft Name und Ort mit der Liste."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft die Zeitform und schreibt einen Überleitungssatz zwischen zwei Teilen."
+     }
+    ]
+   },
+   {
+    "phase": "Leporello kleben und zeigen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Präsentation"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Verteilt Pappstreifen: „Klebt die drei Seiten nebeneinander und faltet. Vorne kommt die Überschrift.“\nStellt die Leporellos auf den Tischen auf. Jedes Team besucht zwei andere.",
+    "kinder": "Kleben, falten, schreiben die Überschrift.\nLesen zwei fremde Geschichten und sagen einem Team eine Stelle, die gut verbunden ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "8 Pappstreifen oder Tonpapier, Klebestifte, Stifte"
+     }
+    ],
+    "kommentar": "Ein echtes Buch für die Leseecke gibt dem Überarbeiten einen Leser. Fremde Teams sehen, ob es als ein Ganzes wirkt.",
+    "kommentarAp": "Das Zeigen ist freiwillig und lobend. Jedes Kind sieht sein Stück im Ganzen.",
+    "auftrag": [
+     "12 Minuten",
+     "Klebt und lest.",
+     "Im Team, dann an Stationen",
+     "Vorbild an der Tafel",
+     "Fertig, wenn das Leporello steht und zwei fremde gelesen sind.",
+     "Eine gute Stelle sagen",
+     "Leporello für die Leseecke"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was hätte im Plan stehen sollen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Liest eine Geschichte vor und fragt: „Wo merkt man, dass drei geschrieben haben?“\nFragt: „Was stand nicht im Plan und hätte hineingehört?“ Schreibt Antworten als neue Planfelder auf.\nZeichnet eine Zielscheibe: „Wie gut hat euer Plan geholfen?“",
+    "kinder": "Nennen Stellen, zum Beispiel die Kleidung oder die Jahreszeit.\nSchlagen neue Felder vor: „Wie die Figur aussieht“, „Wann es passiert“.\nSetzen einen Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit Zielscheibe, Klebepunkte"
+     }
+    ],
+    "kommentar": "Die Lücken im eigenen Plan werden zum Wissen für das nächste Schreiben. Das Lernen wird an der Sache benannt.",
+    "kommentarAp": "Die Fehler zeigen, was am Plan zu verbessern ist, nicht wer schlecht geschrieben hat."
+   }
+  ],
+  "material": "1 einzelner Handschuh, 1 weißes Tuch, 3 Zettel, 8 Blätter A3, 24 Planblätter (beidseitig), 8 Pappstreifen oder Tonpapier, 8 Markierstifte, Klebestifte, Klebepunkte",
+  "notizen": "Plan B\n– Team zu zweit: ein Kind schreibt Anfang und Mitte.\n– Zeit knapp: Leporello erst am nächsten Tag, die Reflexion bleibt.\nErwartete Ergebnisse\n– Häufige Brüche: wechselnder Name, Jetzt-Zeit neben Vergangenheit, zwei Lösungen.\nOrganisation\n– Stifte für die Nahtstellen in einer anderen Farbe.\n– Rechtschreibung erst beim Leporello ansehen.",
+  "sachanalyse": "Planen und Schreiben\n– Planen heißt Ideen sammeln und ordnen, Wörter sammeln, an Leser denken und das Ziel klären [[kmkdp22 14–15]]\n– Kinder machen den Aufbau einer Erzählung vor dem Schreiben sichtbar [[lpdlsa26 27]]\n– Eine Erzählung hat Einleitung, Hauptteil und Schluss [[lpdth26 28]]\n– Ein roter Faden mit den Merkmalen der Geschichte macht die Spannungskurve sichtbar [[iqshld]]\n– Erzählt wird meist im Präteritum [[gsg 43]]\nÜberarbeiten\n– Beim Überarbeiten liest man den Entwurf laut und vergleicht ihn mit den Planungsnotizen [[kmkdp22 16]]\n– Schreibkonferenz und Textlupe sind Formen, gemeinsam zu überarbeiten [[kmkdp22 15]]\n– Der fertige Text wird zum Veröffentlichen passend gestaltet [[lpdlsa26 18]]",
+  "lernvoraussetzungen": "Die Kinder können eine kurze Geschichte in zusammenhängenden Sätzen schreiben, mit Partnern sprechen und in einem Dreierteam Aufgaben verteilen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mehrere Sätze zu einem Anlass schreiben",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Stichwörter statt ganzer Sätze notieren",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander sprechen und sich einigen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ohne Planung losschreiben führt dazu, dass der Text den roten Faden verliert."
+    },
+    {
+     "t": "Überarbeiten heißt nur Rechtschreibfehler verbessern."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Anfang mit Satzanfängen für unsichere Schreiber",
+     "art": "diff"
+    },
+    {
+     "t": "Überraschung und Überleitung für starke Schreiber",
+     "art": "diff"
+    },
+    {
+     "t": "Vergangenheitsform mit Beispielpaaren an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Teams vorher zusammenstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Dreierteams festlegen und Rollen vorab überlegen",
+    "tage": 1
+   },
+   {
+    "t": "Planblätter beidseitig drucken, A3-Blätter mit Handschuh vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Einen einzelnen Handschuh und ein weißes Tuch bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fragekarten zum Planen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Wer findet den Handschuh?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Wo liegt er?",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Was geht schief?",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Wie wird es gut?",
+      "r": "",
+      "bild": "zeichen:ja"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Eines Morgens entdeckte …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mitten im Schnee lag …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Plötzlich merkte …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Da fiel ihr etwas ein: …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zuerst glaubte er, dass …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Am Ende war allen klar: …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Planfeld mehr",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Ihr dürft in euren Plan ein achtes Feld schreiben. Welches hätte eine Naht verhindert? Ändert daraufhin eine Stelle.“",
+   "kinder": "Überlegen im Team ein Feld, zum Beispiel Tageszeit oder Farbe des Handschuhs, ergänzen es und ändern eine Stelle.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1",
+     "name": "Planblatt"
+    }
+   ],
+   "kommentar": "Die Kinder verbessern ihr Werkzeug selbst. Lohnt sich für Teams, die früh fertig sind. Fehlt die Zeit, ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Die Dreiergeschichte steht für jedes Schreiben, bei dem Teile zusammenpassen müssen: Kapitel eines Klassenbuchs, ein gemeinsamer Bericht oder ein Drehbuch. Auch ein Kind, das allein schreibt, muss seinen Anfang und sein Ende so verbinden.",
+   "gegenwart": "Drittklässler kennen Geschichten aus Büchern und Serien und merken sofort, wenn ein Name oder Ort plötzlich wechselt. Ein eigenes Buch für die Leseecke mit Freunden ist für sie ein ernster Anlass.",
+   "zukunft": "Planen mit Stichwörtern und Überarbeiten nach Kriterien wachsen in Klasse 4 zu selbstständigen Schreibplänen und in der Sekundarstufe zu Gliederungen. Gemeinsames Schreiben kommt auch beim digitalen Schreiben wieder.",
+   "struktur": "Die drei Teile hängen über die Endpunkte zusammen: Womit der Anfang aufhört, womit die Mitte beginnt. Figur, Ort, Problem und Lösung gelten für alle. Je genauer diese Beziehungen vorab festliegen, desto weniger Brüche entstehen beim getrennten Schreiben.",
+   "zugang": "Die missglückte Probe ist komisch und klar, sie macht den Plan zur Lösung eines eigenen Problems. Der einzelne Handschuh gibt eine Lücke, die nach einer Erklärung verlangt, ohne eine Richtung vorzugeben.",
+   "reduktion": "Ausgewählt sind die Planfelder, die für den Zusammenhang nötig sind. Sprachliche Gestaltung wie wörtliche Rede und Rechtschreibung bleibt am Rand. Der Aufbau in drei Teile vereinfacht die Erzählung, Höhepunkt und Spannungskurve werden nicht als Begriffe eingeführt.",
+   "methodik": "Erst scheitern, dann planen, dann getrennt schreiben. Das getrennte Schreiben ist Absicht: Nur so zeigt sich, was der Plan leisten muss. Überarbeitet wird an den Nähten, weil dort die Ursache liegt. Das Leporello gibt dem Ergebnis einen Leser.",
+   "diff": "Alle planen, schreiben und überarbeiten. Basis schreibt den Anfang mit Satzanfängen. Erweitert schreibt die Mitte mit Überraschung und bei Bedarf einen Überleitungssatz, die dritte Rolle den Schluss. Entschieden wird nach der Ideensammlung: Wer sich beim Formulieren schwertut, bekommt den Anfang.",
+   "schwierig": "Ein Team streitet um die Figur: jedes Kind nennt einen Vorschlag, dann wird gewürfelt. Ein Kind schreibt weiter als sein Teil reicht: auf Feld 6 oder 7 zeigen. Die Teams finden keine Brüche: laut lesen lassen und nur den Namen in allen drei Texten unterstreichen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zu dem Schreibanlass „ein einzelner Handschuh im Schnee“ gemeinsam Ideen sammeln.",
+   "Die Schülerinnen und Schüler können auf dem Planblatt mit Stichwörtern in einer sinnvollen Reihenfolge den roten Faden der Geschichte festlegen.",
+   "Die Schülerinnen und Schüler können nach dem gemeinsamen Plan verständlich und passend zum Teil davor den eigenen Teil schreiben.",
+   "Die Schülerinnen und Schüler können beim lauten Zusammenlesen an mindestens zwei Stellen Brüche zwischen den Teilen überarbeiten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Plan und mein Teil",
+   "s": {
+    "titel": "Unser Plan und mein Teil",
+    "klasse": "3",
+    "lin": "3",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "anw": "Füllt den Plan zusammen aus. Jedes Kind schreibt ihn auf sein Blatt. Nur Stichwörter. Ihr erzählt in der Vergangenheit.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Planfeld",
+       "Unsere Stichwörter"
+      ],
+      [
+       "1  Wer? (Name)",
+       ""
+      ],
+      [
+       "2 Wo?",
+       ""
+      ],
+      [
+       "3  Problem",
+       ""
+      ],
+      [
+       "4  Lösung",
+       ""
+      ],
+      [
+       "5  Zwei Wörter, die in jedem Teil vorkommen",
+       ""
+      ],
+      [
+       "6  Anfang endet damit, dass …",
+       ""
+      ],
+      [
+       "7  Mitte endet damit, dass …",
+       ""
+      ]
+     ],
+     "zl": 8,
+     "sp": 2,
+     "kopf": true,
+     "zh": 22,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mein Teil ist (ankreuzen): Anfang ○  Mitte ○  Schluss ○",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Schreibe deinen Teil. Schau dabei nur auf den Plan.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 10,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Zusatz für die Mitte: Baue eine Überraschung ein, die der Schluss auflösen kann.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "titel": "Nahtstellen prüfen",
+     "text": "○ Heißt die Figur überall gleich?\n○ Spielt es am selben Ort?\n○ Steht alles in der Vergangenheit?\n○ Passt der erste Satz zum letzten Satz davor?",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  }
+ ]
+}

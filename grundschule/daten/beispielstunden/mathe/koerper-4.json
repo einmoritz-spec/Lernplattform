@@ -1,0 +1,682 @@
+{
+ "thema": "mathe/koerper",
+ "titel": "Große Schachtel, viel drin? Wir füllen sie mit Würfeln",
+ "kurz": "Schätzwette mit vier Schachteln: Weil die Würfel nicht reichen, finden die Kinder die Rechnung Bodenschicht mal Schichten und bauen Quader aus 36 Würfeln.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Rauminhalt von Quadern mit Einheitswürfeln bestimmen, als Schichtenrechnung beschreiben und vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "von ebenen Figuren und Körpern den Umfang, Flächeninhalt sowie das Volumen bestimmen (z. B. Flächeninhalt mit Einheitsflächen, Rauminhalt von Würfeln und Quadern mit Einheitswürfeln, den Umfang von Flächen durch Messen) und miteinander vergleichen"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Ich finde heraus, wie viele Würfel in eine Schachtel passen, auch wenn meine Würfel nicht reichen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Messen durch bloßes Ansehen",
+     "mass": "mit einer festgelegten Reihenfolge",
+     "inhalt": "vier Schachteln nach ihrem vermuteten Inhalt",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Schachteln vor sich",
+     "erw": "und dabei nennen, worauf er beim Schätzen achtet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit zu wenigen Zentimeterwürfeln",
+     "mass": "durch Bodenschicht und Höhensäule",
+     "inhalt": "den Rauminhalt einer Schachtel",
+     "op": "ermitteln"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er die Schichten nacheinander legt und zählt",
+     "erw": "indem er nur eine Reihe, eine Spalte und eine Säule legt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Schachtel",
+     "mass": "mit den Wörtern Bodenschicht und Schichten",
+     "inhalt": "die Rechnung zum Rauminhalt",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „In eine Schicht passen … Würfel, es sind … Schichten.“",
+     "erw": "für eine Schachtel, die er auf eine andere Seite legt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Zentimeterwürfeln",
+     "mass": "genau",
+     "inhalt": "zwei verschieden aussehende Quader aus 36 Würfeln",
+     "op": "bauen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Schichten zu 12 und zu 18 Würfeln als Start",
+     "erw": "und möglichst alle Quader finden und den mit der kleinsten Oberfläche bestimmen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Gruppe",
+     "mass": "mit verteilten Aufgaben",
+     "inhalt": "die Messwerte auf dem Rechenzettel",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Nachzählen der Bodenschicht",
+     "erw": "durch eine Kontrollrechnung mit anderen Schichten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Schätzwette",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt vier offene Schachteln mit den Buchstaben A bis D nebeneinander. Wartet.\nFragt: „In welche passt am meisten? Ordnet sie von Platz 1 bis Platz 4.“\nLässt still auf dem Rechenzettel eintragen, dann zwei Tipps begründen.\nSagt: „Wir klären das mit Würfeln, die alle gleich groß sind. Jeder hat eine Kante von 1 cm.“",
+    "kinder": "Betrachten die Schachteln von allen Seiten.\nTragen ihre Plätze ein.\nBegründen: „A, weil sie so breit ist.“ „B, weil sie so hoch ist.“\nVermuten, wie man es prüfen kann: mit Sand, Reis oder Würfeln.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schachteln A, B, C, D (vorderer Satz)"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Wer sich schriftlich festlegt, hat später einen eigenen Irrtum zu klären. Die Formen sind so gewählt, dass Breite und Höhe in verschiedene Richtungen täuschen."
+   },
+   {
+    "phase": "Erarbeitung I: Eine Schachtel ganz füllen",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     5
+    ],
+    "lehrer": "Gibt jeder Gruppe Schachtel E und eine Schale mit 60 Würfeln: „Füllt E randvoll und ohne Lücken. Wie viele sind es? Findet einen Weg, bei dem ihr nicht einzeln zählen müsst.“\nVerteilt die Aufgaben Legen, Zählen, Notieren, Prüfen.\nFragt: „Was ist in jeder Schicht gleich?“",
+    "kinder": "Legen den Boden aus, stapeln Schichten.\nZählen: „12 in einer Schicht, 3 Schichten, 36.“\nTragen in der Zeile E ein und prüfen durch Ausschütten in Zehnerreihen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Schachtel E und 60 Zentimeterwürfel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "In E passen alle Würfel. So wird die Schicht als wiederkehrende Einheit erlebt, bevor sie als Abkürzung gebraucht wird.",
+    "auftrag": [
+     "13 Minuten",
+     "Füllt Schachtel E und findet, wie viele Würfel darin sind.",
+     "In der Vierergruppe mit verteilten Aufgaben",
+     "Würfel in Reihen legen",
+     "Fertig, wenn die Zeile E ausgefüllt ist.",
+     "Ausschütten und in Zehnern nachzählen",
+     "Zeile E auf dem Rechenzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Schicht für Schicht und zählt jede Schicht neu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zählt nur die erste Schicht, sagt voraus, wie viele es am Ende sind, und füllt dann zur Kontrolle."
+     }
+    ]
+   },
+   {
+    "phase": "Problem: Die Würfel reichen nicht",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe eine der Schachteln B, C oder D: „Füllt sie.“ Wartet, bis die Würfel ausgehen.\nFragt: „Ihr habt 60 Würfel. Wie bekommt ihr es trotzdem heraus?“\nSammelt Vorschläge, lässt ein Kind den Trick an C vorführen: Boden legen, eine Säule bis zum Rand, rechnen.\nSchreibt an: Bodenschicht · Anzahl der Schichten = Würfel.",
+    "kinder": "Merken: „Es fehlen Würfel.“\nÜberlegen allein, dann zu zweit.\nSchlagen vor: „Nur den Boden legen und dann schauen, wie hoch.“\nRechnen 25 · 4 = 100 und erklären, was 25 und was 4 bedeutet.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 60 Würfel und eine der Schachteln B, C oder D"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Mangel ist geplant. Er macht die Multiplikation zur Lösung eines echten Problems und nicht zur vorgegebenen Formel."
+   },
+   {
+    "phase": "Messwerkstatt: Vier Schachteln berechnen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3,
+     5
+    ],
+    "lehrer": "Stellt alle acht Schachteln (A bis D doppelt) in die Mitte: „Berechnet alle vier. Wer fertig ist, tauscht seine Schachtel in der Mitte. Ist die nächste gerade unterwegs, rechnet ihr zur Kontrolle nach.“\nFragt an den Tischen: „Woher weißt du, dass es in jeder Schicht gleich viele sind?“\nAchtet darauf, dass die Säule bis zum Rand reicht.",
+    "kinder": "Holen eine Schachtel, legen die Bodenschicht, bauen eine Säule in eine Ecke, rechnen und tragen ein.\nEin Kind prüft durch eine zweite Rechnung oder durch Nachzählen.\nTauschen die Schachtel und wiederholen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schachteln A bis D doppelt, je Gruppe 60 Würfel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Vier verschiedene Formen zeigen, dass derselbe Weg immer trägt. A passt noch ganz mit dem Boden, B verlangt eine hohe Säule.",
+    "auftrag": [
+     "20 Minuten",
+     "Berechnet für A, B, C und D, wie viele Würfel hineinpassen.",
+     "In der Vierergruppe: legen, Säule bauen, rechnen, prüfen; bei jeder Schachtel reihum tauschen",
+     "Tafelbild mit der Rechnung",
+     "Fertig, wenn vier Zeilen ausgefüllt sind.",
+     "Kontrollrechnung oder Nachzählen",
+     "Rechenzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt bei A und D die ganze Bodenschicht und eine Säule. Malt die Schicht auf Karopapier, wenn die Würfel für die nächste Schachtel gebraucht werden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt nur eine Reihe, eine Spalte und eine Säule und rechnet die Bodenschicht selbst aus. Prüft B, indem die Schachtel auf die Seite gelegt wird."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Quader mit dem Körper",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Zeigt mit den Händen eine flache, breite Schachtel. Jetzt eine hohe, schmale. Jetzt einen großen Würfel.“",
+    "kinder": "Stehen auf, breiten die Arme aus, strecken sich, hocken sich und zeigen die drei Formen.",
+    "medien": [],
+    "kommentar": "Nach langem Arbeiten am Tisch. Länge, Breite und Höhe werden noch einmal mit dem Körper gezeigt."
+   },
+   {
+    "phase": "Sicherung: Das Regal der Wahrheit",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Lässt je eine Gruppe eine Schachtel mit Schild „Boden · Schichten = Würfel“ ins Regal stellen, von der größten zur kleinsten Zahl.\nFragt: „Wo hat euer Tipp nicht gestimmt? Welche Schachtel hat getäuscht?“\nFasst zusammen: „Es zählt nicht, wie breit oder wie hoch allein. Es zählen alle drei Richtungen.“",
+    "kinder": "Schreiben die Schilder, ordnen B 108, C 100, D 72, A 54.\nVergleichen mit ihren Tipps und tragen die Plätze nach.\nSagen: „A sieht groß aus, aber sie hat nur eine Schicht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Regal oder Tisch, Schachteln A bis D"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das Regal stellt den Vergleich vor alle. Die Begründung an A und B trennt Aussehen und Rauminhalt."
+   },
+   {
+    "phase": "Vertiefung: 36 Würfel, verschiedene Quader",
+    "min": 16,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe 12 Würfel dazu, sodass jedes Paar 36 hat. Zeigt Schachtel E: „Hier sind 36 Würfel drin. Baut zwei andere Quader aus genau 36 Würfeln.“\nFragt: „Woran seht ihr, dass zwei Quader wirklich verschieden sind und nicht nur gedreht?“\nSammelt die Funde an der Tafel.",
+    "kinder": "Bauen einen Quader, notieren Länge, Breite, Höhe, bauen ihn um.\nSagen: „2 lang, 3 breit, 6 hoch.“\nStreichen gedrehte Doppelgänger.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 36 Zentimeterwürfel, Karopapier"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Alle Quader aus 36 Würfeln"
+     }
+    ],
+    "kommentar": "Nun ist der Inhalt fest und die Form offen. Das ist die Umkehrung der Messaufgabe und festigt die Schichtenvorstellung.",
+    "auftrag": [
+     "16 Minuten",
+     "Baut zwei verschiedene Quader aus 36 Würfeln und schreibt die Maße auf.",
+     "Zu zweit, nacheinander mit denselben Würfeln",
+     "36 Würfel abzählen, Schichten zu 12 oder 18",
+     "Fertig, wenn zwei Quader notiert sind.",
+     "Partnerkind rechnet die Würfelzahl nach",
+     "Aufgabe auf dem Rechenzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit einer Schicht aus 12 oder 18 Würfeln und stapelt, bis 36 erreicht sind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht alle Quader mit Malaufgaben aus drei Zahlen. Zählt dann an zwei Funden die Kästchen auf allen sechs Flächen: Welcher braucht am wenigsten Karton?"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was verrät die Rechnung?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Zeigt zwei Gebäude: 6 · 6 · 1 und 3 · 3 · 4. Fragt: „Wo passt mehr hinein?“\nLässt den Satz vom Anfang ergänzen: „Beim Schätzen achte ich jetzt auf …“\nDaumenprobe zum Kinderziel.",
+    "kinder": "Rechnen im Kopf: beide 36.\nSagen: „Ich achte auf alle drei Richtungen.“ oder „Ich rechne erst eine Schicht.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zweimal 36 Würfel als Gebäude 6 · 6 · 1 und 3 · 3 · 4"
+     }
+    ],
+    "kommentar": "Zwei sehr verschiedene Formen mit gleichem Inhalt prüfen, ob die Kinder rechnen statt nach dem Aussehen zu urteilen."
+   }
+  ],
+  "material": "6 Gruppen: je 1 Schale mit 60 Zentimeterwürfeln, 1 Beutel mit 12 weiteren, und 1 Schachtel E (innen 4 · 3 · 3 cm)\nSchachteln A (9 · 6 · 1), B (3 · 3 · 12), C (5 · 5 · 4), D (12 · 3 · 2) je zweimal, offen, innen 1 mm größer als angegeben, Maße in cm\nKaropapier, Regal oder freier Tisch, Tonkarton und Klebeband für die Schachteln",
+  "notizen": "Plan B\n– Zu wenige Zentimeterwürfel: in Sechsergruppen arbeiten oder Schachtel C nur vorn zeigen.\n– Zeit knapp: bei den 36ern nur ein neuer Quader je Paar.\nErwartetes Ergebnis\n– A 54, B 108, C 100, D 72, E 36. Regal: B, C, D, A.\nOrganisation\n– Würfelschalen mit Rand verwenden, am Ende je Gruppe in Zehnerreihen nachzählen.",
+  "sachanalyse": "Rauminhalt und Einheitswürfel\n– Kinder sollen Körper mit Einheitswürfeln ausmessen und ihre Rauminhalte auf dieser Grundlage vergleichen [[pkcwgk]]\n– Körper beschreiben Kinder mit passenden Ausdrücken wie Ecke, Kante und rechtwinklig [[pkcwgk]]\nQuader und Würfel\n– Ein Quader hat 8 Ecken, 12 Kanten und 6 rechteckige Flächen, gegenüberliegende sind gleich groß [[pkkoerp]]\n– Beim Würfel sind alle 6 Flächen Quadrate [[pkcwgws 2]]\n– Jeder Würfel ist ein Quader, solche Beziehungen sollen Kinder erklären können [[pkcwgk]]\nHandelnd lernen\n– Herstellen, Vergleichen und Bauen mit Körpern samt passenden Plänen erschließen ihre Eigenschaften [[pkcwko]]\n– Beim Bauen mit Körpern helfen Fragen, die nach dem Warum der Form fragen [[pkcwg1 2]]\n– Als Hilfe dienen echte Körper und das Zählen von Flächen am Modell [[pkcwgws pkcwgws:1]] [[pkcwg1 1–2]]",
+  "lernvoraussetzungen": "Malnehmen mit zweistelligen und einstelligen Zahlen gelingt. Quader und Würfel sind bekannt. Zentimeter als Länge ist vertraut. In Vierergruppen mit Aufgaben zu arbeiten ist geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Aufgaben wie 25 · 4 und 36 · 2 rechnen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Quader und Würfel benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Aufgaben in der Gruppe verteilen",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die höchste oder die breiteste Schachtel hat den größten Inhalt."
+    },
+    {
+     "t": "Zum Rauminhalt zählen nur die Würfel, die man von außen sieht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schichtweise legen für die Basis, Rechnen aus drei Reihen für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatz kleinste Oberfläche für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Bodenschicht, Schicht, Rauminhalt an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Schachteln mit genauen Innenmaßen falten",
+     "art": "material"
+    },
+    {
+     "t": "Würfelschalen abzählen und am Ende zurückzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Schachteln A bis D je zweimal und 6 Schachteln E aus Tonkarton falten: innen je Kante 1 mm Zugabe, Buchstaben außen",
+    "tage": 7
+   },
+   {
+    "t": "Jede Schachtel mit Zentimeterwürfeln probefüllen: Die angegebene Zahl muss genau hineinpassen.",
+    "tage": 5
+   },
+   {
+    "t": "Zentimeterwürfel besorgen (mindestens 432): 6 Schalen zu je 60 und 6 Beutel zu je 12 abzählen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie viel passt hinein?\n\n1. Boden auslegen: Würfel in einer Schicht\n2. Säule bis zum Rand: Anzahl der Schichten\n\nBodenschicht · Schichten = Würfel\nC: 25 · 4 = 100"
+   },
+   {
+    "id": "k2",
+    "name": "Schilder fürs Regal",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Schachtel A: ____ · ____ = ____ Würfel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schachtel B: ____ · ____ = ____ Würfel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schachtel C: ____ · ____ = ____ Würfel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schachtel D: ____ · ____ = ____ Würfel",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Alle Quader aus 36 Würfeln",
+    "art": "text",
+    "text": "Länge · Breite · Höhe (Karton in Kästchen)\n1 · 1 · 36 (146)\n1 · 2 · 18 (112)\n1 · 3 · 12 (102)\n1 · 4 · 9 (98)\n1 · 6 · 6 (96)\n2 · 2 · 9 (80)\n2 · 3 · 6 (72)\n3 · 3 · 4 (66, am wenigsten)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Schachtel verdoppeln",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Fragt: „Schachtel E wird doppelt so hoch. Wie viele Würfel passen jetzt hinein? Und wenn sie auch noch doppelt so lang wird?“\nLässt erst vermuten, dann mit Zeichnung oder Rechnung begründen.",
+   "kinder": "Vermuten. Manche sagen bei der zweiten Frage, es kämen nur noch einmal 36 dazu.\nRechnen 8 · 3 · 6 = 144 und sagen: „Die Zahl wurde zweimal verdoppelt.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Schachtel E, Karopapier"
+    }
+   ],
+   "kommentar": "Sie zeigt, dass jede Richtung für sich auf den Rauminhalt wirkt. Lohnt sich, wenn die 36er früh gefunden sind."
+  },
+  "dida": {
+   "exemplar": "Am Quader wird sichtbar, wie man eine Größe bestimmt, die man nicht an einer Strecke ablesen kann: Man wählt eine Einheit, füllt lückenlos und fasst gleiche Schichten zusammen. Derselbe Gedanke trägt beim Flächeninhalt mit Einheitsquadraten.",
+   "gegenwart": "Viertklässler packen Schultaschen, stapeln Kisten und wählen beim Einkaufen zwischen hohen und flachen Packungen. Dass die größere Packung nicht mehr enthalten muss, ist eine Erfahrung, die sie nachprüfen können.",
+   "zukunft": "Aus der Schichtenrechnung entsteht später die Formel Länge mal Breite mal Höhe und die Umrechnung in Kubikdezimeter und Liter. Die Frage nach dem wenigsten Karton führt zur Oberfläche.",
+   "struktur": "Der Rauminhalt hängt von drei Längen zugleich ab. Eine Schicht ist selbst ein Feld aus Reihen, der Quader eine Wiederholung dieser Schicht. Gleiche Würfelzahlen lassen sehr verschiedene Formen zu, und verschiedene Formen brauchen verschieden viel Karton.",
+   "zugang": "Eine Wette, die jedes Kind schriftlich abgibt, und eine Schale mit 60 Würfeln, die für die großen Schachteln nicht reicht. Das erzeugt die Frage nach einem klügeren Weg als dem Auslegen. Alle können mitmachen, auch wer nur zählt.",
+   "reduktion": "Gemessen wird nur in Würfeln mit 1 cm Kante, die Schachtelmaße sind ganze Zahlen. Kubikzentimeter als Schreibweise, Liter und Formeln mit Buchstaben bleiben weg. Die Kartonwand wird als dünn angenommen, deshalb wird innen gemessen.",
+   "methodik": "Zuerst passt alles in eine Schachtel, damit die Schicht als Einheit erfahren ist. Erst dann kommt der Mangel. Eine vorgegebene Formel würde das Problem vorwegnehmen. Vierergruppen mit Aufgaben verteilen Legen und Prüfen, weil ein Kind allein mit 60 Würfeln und vier Schachteln nicht fertig würde.",
+   "diff": "Alle füllen E und berechnen A bis D. Basis: ganze Bodenschichten legen, bei den 36ern mit Schichten zu 12 oder 18 beginnen. Erweitert: nur drei Reihen legen, alle Quader suchen und den Karton vergleichen. Die Lehrkraft entscheidet nach Zeile E: Wer die Schichtzahl noch einzeln zählt, legt weiter ganze Schichten.",
+   "schwierig": "Die Säule wird mit dem Bodenwürfel doppelt oder nicht mitgezählt: Säule daneben stellen und vom Boden aus abzählen. Addiert wird statt malgenommen: die Schichten einzeln übereinander legen lassen. Gedrehte Quader gelten als neu: den Körper kippen und die drei Zahlen ordnen."
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Messen durch bloßes Ansehen mit einer festgelegten Reihenfolge vier Schachteln nach ihrem vermuteten Inhalt ordnen.",
+   "Der Schüler kann mit zu wenigen Zentimeterwürfeln durch Bodenschicht und Höhensäule den Rauminhalt einer Schachtel ermitteln.",
+   "Der Schüler kann an der Schachtel mit den Wörtern Bodenschicht und Schichten die Rechnung zum Rauminhalt erklären.",
+   "Der Schüler kann mit Zentimeterwürfeln genau zwei verschieden aussehende Quader aus 36 Würfeln bauen.",
+   "Der Schüler kann in der Gruppe mit verteilten Aufgaben die Messwerte auf dem Rechenzettel prüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Rechenzettel",
+   "s": {
+    "titel": "Wie viel passt hinein?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Schachtel",
+       "Mein Tipp: Platz",
+       "Würfel in einer Schicht",
+       "Anzahl der Schichten",
+       "Würfel insgesamt"
+      ],
+      [
+       "E (Probe)",
+       "",
+       "[12]",
+       "[3]",
+       "[36]"
+      ],
+      [
+       "A",
+       "",
+       "[54]",
+       "[1]",
+       "[54]"
+      ],
+      [
+       "B",
+       "",
+       "[9]",
+       "[12]",
+       "[108]"
+      ],
+      [
+       "C",
+       "",
+       "[25]",
+       "[4]",
+       "[100]"
+      ],
+      [
+       "D",
+       "",
+       "[36]",
+       "[2]",
+       "[72]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 5,
+     "kopf": true,
+     "zh": 13,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Ordne nach dem Rechnen: Welche Schachtel hat Platz 1, 2, 3 und 4? Welche hat dich getäuscht?",
+     "loesung": "Platz 1: B, Platz 2: C, Platz 3: D, Platz 4: A.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Baue zwei verschiedene Quader aus 36 Würfeln. Schreibe: lang · breit · hoch.",
+     "loesung": "Zum Beispiel 2 · 3 · 6 und 3 · 3 · 4.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Finde möglichst alle Quader aus 36 Würfeln. Welcher braucht am wenigsten Karton?",
+     "loesung": "1·1·36, 1·2·18, 1·3·12, 1·4·9, 1·6·6, 2·2·9, 2·3·6, 3·3·4. Am wenigsten Karton braucht 3·3·4 mit 66 Kästchen.",
+     "niveau": 3,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

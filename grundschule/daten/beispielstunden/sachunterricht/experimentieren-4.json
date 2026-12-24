@@ -1,0 +1,595 @@
+{
+ "thema": "sachunterricht/experimentieren",
+ "titel": "Große Maus oder kleine Maus? Baue die Falle, die es verrät",
+ "kurz": "Die Kinder prüfen, welches Tor verrät, welche Maus da war, spielen verdeckt, übertragen auf einen Stab und bauen eine eigene Rätselfalle.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zu einem Rätsel eine Frage durch einen Versuch klären und beurteilen, welcher Versuch die Frage beantwortet",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "aus Phänomenen sinnvolle Fragen ableiten und die Bedeutung des Experimentierens für das Erforschen von naturwissenschaftlichen Zusammenhängen erkennen (BO)"
+   }
+  },
+  "kinderziel": "Heute baue ich eine Falle, die mir verrät, welche Maus da war.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Ausprobieren an den zwei Häuschen",
+     "mass": "mit einem Grund",
+     "inhalt": "das Tor für den Käse",
+     "op": "auswählen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf ein Tor und den Satzanfang „Ich nehme das Tor, weil …“",
+     "erw": "mit einer Vorhersage für beide Mäuse"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Türkarten und Papiermäusen",
+     "mass": "genau",
+     "inhalt": "für jedes Tor, ob der Käse weg ist oder noch da ist,",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit beiden Mäusen an beiden Toren und den Karten „weg“ und „noch da“",
+     "erw": "zuerst im Kopf und dann an den Türkarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Geheimspiel",
+     "mass": "richtig",
+     "inhalt": "",
+     "op": "sagen",
+     "nach": "was er nach dem Versuch sicher weiß und was nicht"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Jetzt weiß ich …“ oder „Ich weiß es noch nicht“",
+     "erw": "mit einem Grund, warum ein Tor nichts verrät"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des großen Tores",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Test nichts verrät, wenn immer dasselbe passiert"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Beide Mäuse passen durch, darum …“",
+     "erw": "an zwei Beispielen, der Maus und dem Stab im Sack"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Schere und Tonkarton zu zweit",
+     "mass": "funktionstüchtig",
+     "inhalt": "einen eigenen Rätseltest",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Dingen aus der Kiste und einem Tor nach dem Vorbild",
+     "erw": "mit drei Größen und möglichst wenigen Versuchen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer war am Käse?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt die beiden Häuschen in die Mitte, legt ein gelbes Stück Papier als Käse daneben und liest die Geschichte vor.\nFragt: „In welches Haus legst du den Käse, damit du morgen weißt, welche Maus da war?“\nLässt jedes Kind mit dem Finger auf ein Haus zeigen und hält fest, wie viele welches wählen.",
+    "kinder": "Hören zu und wiederholen die Regel: „Es ist nur eine Maus da. Passt sie durch, holt sie den Käse.“\nZeigen auf ein Haus und sagen: „Ich nehme das große, da kommt jede Maus rein.“ Oder: „Das kleine.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geschichte vom Käse"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Häuschen (Schuhkartons) mit kleinem und großem Tor, gelbes Papierstück, 1 große und 1 kleine Papiermaus"
+     }
+    ],
+    "kommentar": "Die Regel der Geschichte legt fest, was der Test voraussetzt. Viele wählen zunächst das große Tor, weil die Maus den Käse bekommen soll. Darüber lohnt sich der Streit."
+   },
+   {
+    "phase": "Ausprobieren: Was verrät welches Tor?",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt je Paar zwei Türkarten, eine große und eine kleine Maus und den gelben Käse.\nSagt: „Stellt euch vor, in eurem Haus war die kleine Maus. Was ist am Morgen mit dem Käse? Und bei der großen?“\nLässt danach die Tabelle auf dem Blatt ausfüllen.\nFragt: „Bei welchem Tor sieht der Morgen verschieden aus?“",
+    "kinder": "Schieben jede Maus durch jedes Tor. Passt sie durch, nehmen sie den Käse weg.\nFüllen die vier Felder der Tabelle aus.\nStellen fest: „Beim großen Tor ist der Käse immer weg. Beim kleinen ist er einmal weg und einmal da.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Karten „weg“ und „noch da“"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Meine Mäusefalle"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 2 Türkarten, 2 Papiermäuse, 1 Stück Käse aus Papier"
+     }
+    ],
+    "kommentar": "Alle vier Fälle stehen nebeneinander in einer Tabelle. So wird sichtbar, ob sich das Ergebnis je nach Maus ändert.",
+    "auftrag": [
+     "6 Minuten",
+     "Schiebt beide Mäuse durch beide Tore und füllt die Tabelle aus.",
+     "Zu zweit",
+     "Türkarten und Karten „weg“ und „noch da“",
+     "Fertig, wenn alle vier Felder ausgefüllt sind.",
+     "Mit dem Nachbarpaar vergleichen",
+     "Tabelle auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beide Mäuse an beiden Toren ausprobieren und nach jedem Versuch die Karte „weg“ oder „noch da“ dazulegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die vier Felder erst im Kopf ausfüllen und dann an den Türkarten prüfen."
+     }
+    ]
+   },
+   {
+    "phase": "Geheimspiel: Nur ein Tor!",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erklärt und spielt eine Runde mit einem Kind vor: „Eine Maus ist versteckt. Du darfst nur ein Tor hinstellen. Dann schaust du nur auf den Käse.“\nStellt ein Buch als Sichtwand auf.\nGeht herum und fragt: „Was weißt du jetzt sicher? Woher?“\nHält nach sechs Minuten an und fragt: „Wer hat das große Tor gewählt? Was hast du erfahren?“",
+    "kinder": "Spielen: Das eine Kind versteckt eine Maus, das andere stellt ein Tor auf. Hinter der Sichtwand bleibt der Käse liegen oder verschwindet, die Maus kommt zurück in die Hand.\nSagen: „Der Käse ist noch da. Es war die große.“ Oder beim großen Tor: „Ich weiß es nicht.“\nTauschen nach jeder Runde.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Spielregel Geheimspiel"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Buch als Sichtwand"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Aufgabe 1: Welches Tor verrät es?"
+     }
+    ],
+    "kommentar": "Mit nur einem Versuch zählt die Wahl des Tores. Wer das große nimmt, merkt selbst, dass er am Ende nichts weiß.",
+    "auftrag": [
+     "9 Minuten",
+     "Findet mit nur einem Tor heraus, welche Maus versteckt war. Schreibt dann Aufgabe 1.",
+     "Zu zweit, abwechselnd",
+     "Spielregel an der Tafel",
+     "Fertig, wenn jedes Kind zweimal geraten hat.",
+     "Versteckte Maus zeigen",
+     "Geheimspiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spielen mit zwei Mäusen und zwei Toren. Nach dem Spiel die Tabelle anschauen dürfen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielen mit drei Mäusen (klein, mittel, groß) und drei Toren und höchstens zwei Versuchen."
+     }
+    ]
+   },
+   {
+    "phase": "Übertragen: Der Stab im Sack",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hält einen Stoffsack hoch: „Darin steckt ein langer oder ein kurzer Stab. Ich habe eine kurze und eine lange Kiste. In welche soll ich ihn legen, damit ihr es erfahrt?“\nLässt jedes Paar kurz flüstern und zwei Paare begründen.\nTestet beide Vorschläge hinter der Tafel und sagt nur: „Der Deckel geht zu“ oder „Der Deckel bleibt offen“.\nFragt: „Was ist hier das große Tor?“",
+    "kinder": "Flüstern und entscheiden.\nBegründen: „In die kurze Kiste. Geht der Deckel nicht zu, ist es der lange Stab.“\nErkennen wieder: „Die lange Kiste ist wie das große Tor. Da geht der Deckel immer zu.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Stoffsack, 1 Stab von 18 cm oder 7 cm, 1 schmale Kiste 10 cm lang mit Deckel, 1 schmale Kiste 22 cm lang mit Deckel"
+     }
+    ],
+    "kommentar": "Ein anderes Material mit demselben Gedanken prüft, ob die Kinder die Regel übertragen oder nur die Mäuse gemerkt haben."
+   },
+   {
+    "phase": "Meine Rätselfalle",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Zeigt am Beispiel, wie ein Tor entsteht: kleines Ding an den unteren Rand stellen, umfahren, zwei Schnitte nach oben, Klappe abschneiden.\nBittet jedes Paar, zwei Dinge gleicher Art in klein und groß zu wählen.\nRuft nach sechs Minuten zum Tausch: „Prüft die Falle des anderen Paares: Verrät sie etwas?“",
+    "kinder": "Wählen zum Beispiel zwei Bausteine, schneiden das Tor und testen beide Dinge.\nSchreiben ihr Rätsel auf das Blatt.\nTauschen mit dem Nachbarpaar, spielen eine Runde und sagen: „Eure Falle verrät es“ oder „Bei euch passen beide durch“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Streifen Tonkarton (A5 längs), 1 Schere, 1 Bleistift, Dinge aus der Kiste"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Rätsel"
+     }
+    ],
+    "kommentar": "Beim Bauen muss das Paar die Größe des Tores selbst so wählen, dass nur eines passt. Das andere Paar merkt sofort, ob das gelungen ist.",
+    "auftrag": [
+     "10 Minuten",
+     "Baut eine Falle für zwei Dinge und lasst sie vom Nachbarpaar prüfen.",
+     "Zu zweit, dann zu viert",
+     "Vorbild an der Tafel, Schere",
+     "Fertig, wenn das andere Paar das Rätsel gelöst hat.",
+     "Das andere Paar sagt, ob die Falle etwas verrät.",
+     "Mein Rätsel auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Tor nach dem Vorbild um das kleinere Ding zeichnen und schneiden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Für drei Größen zwei Tore bauen und aufschreiben, welches zuerst kommt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was macht einen Test gut?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt noch einmal die beiden Häuschen hin und fragt: „Wohin legt ihr den Käse jetzt? Warum?“\nSchreibt mit den Kindern den Merksatz an: „Ein guter Test verrät etwas. Je nach Antwort passiert etwas anderes.“\nFragt: „Welche Falle aus der Klasse hat gut verraten?“\nDaumenprobe: „Ich kann einen guten Test erkennen.“",
+    "kinder": "Wählen das kleine Haus und begründen: „Dann sehe ich am Käse, wer da war.“\nSprechen den Merksatz nach.\nNennen eine Falle und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Häuschen"
+     }
+    ],
+    "kommentar": "Die Frage vom Anfang wird mit neuem Wissen noch einmal beantwortet. Der Unterschied zur ersten Wahl ist der sichtbare Lernschritt."
+   }
+  ],
+  "material": "Lehrkraft: 2 Schuhkartons als Häuschen (Tor 4 × 4 cm und 12 × 12 cm), 1 kleine und 1 große Papiermaus, gelbes Papier, 1 Stoffsack, 2 Stäbe (7 cm und 18 cm), 2 schmale Kisten mit Deckel (10 cm und 22 cm innen lang)\nJe Paar (12 Paare): 2 Türkarten aus Pappe (Tor 3 × 3 cm und 7 × 7 cm), 1 Papiermaus 2,5 cm breit und 1 Papiermaus 6 cm breit, 1 Käsestück aus Papier, 1 Buch, 1 Streifen Tonkarton, 1 Schere\nFür Erweitert (etwa 6 Paare): 1 Tor 5 × 5 cm, 1 Maus 4,5 cm breit\nKiste mit Paaren von Dingen in zwei Größen (Bausteine, Steine, Knöpfe, Korken), je Sorte mindestens 4 Paare",
+  "notizen": "Plan B\n– Zeit knapp: das Tor für die Rätselfalle schon vorgeschnitten ausgeben, die Kinder wählen nur, welches passt.\n– Schneiden gelingt nicht: Zwei Bücher als Torpfosten im passenden Abstand aufstellen.\nErwartete Ergebnisse\n– Kleines Tor: kleine Maus, Käse weg. Große Maus, Käse noch da.\n– Großes Tor: Käse immer weg.\n– Kurze Kiste: nur der kurze Stab erlaubt den geschlossenen Deckel.\n– Drei Mäuse: mittleres Tor zuerst. Käse noch da heißt groß. Käse weg: kleines Tor, dann klein oder mittel.\nSicherheit\n– Scheren nur am Platz benutzen. Stab nicht zum Fechten, er bleibt bei der Lehrkraft.",
+  "sachanalyse": "Schlüssige Tests\n– Um zu erfahren, ob eine große oder eine kleine Maus den Käse holt, wählen über 60 % der Erstklässler die Falle mit der kleinen Öffnung [[leuch17 49]]\n– Fast alle Zweitklässler wählten in dieser Studie den schlüssigen Test und begründeten ihn. Geprüft wurde eine einfache Tatsachenannahme, keine Ursache [[sodkoe11 23]]\n– Sind Belege leicht zu gewinnen und ist die Annahme klar prüfbar, schlagen auch jüngere Kinder einen Test vor [[sodkoe11 31–32]]\nDenken mit Wenn und Dann\n– Schlussfolgern mit Wenn und Dann ist für das Experimentieren und das Deuten von Beobachtungen unverzichtbar [[leuch17 46]]\n– Wie schwer ein Schluss fällt, hängt auch vom Inhalt und von der Darbietung ab [[leuch17 46]]\nWo es schwer wird\n– Von den Zweitklässlern konnte nur etwa ein Viertel Ergebnisse nennen, die gegen eine Annahme sprächen [[sodkoe11 24]]\n– Zuerst soll gesichert werden, dass Kinder beurteilen können, ob Ergebnisse zu einer Vermutung passen [[sodkoe11 32]]\n– Das Planen des eigenen Vorgehens gelingt Drei- bis Sechsjährigen wegen des noch kleinen Arbeitsgedächtnisses weniger gut [[leuch17 48]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sätze und schreiben einzelne Wörter. Sie können mit der Schere an einer Linie schneiden und zu zweit abwechseln. Vergleiche wie größer und kleiner gelingen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Größen vergleichen und sagen, ob etwas durch eine Öffnung passt",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "ein Spiel mit festen Rollen zu zweit spielen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "an einer vorgezeichneten Linie schneiden",
+     "kb": "methode",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das große Tor ist am besten, weil dann sicher eine Maus den Käse holt."
+    },
+    {
+     "t": "Ein Versuch ist gelungen, wenn etwas passiert.",
+     "b": [
+      "leuch17",
+      "49"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Karten „weg“ und „noch da“ und zwei Größen für Kinder, die noch Handlungshilfe brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Drei Größen mit höchstens zwei Versuchen für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Jetzt weiß ich …“ an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Türkarten und Mäuse vor der Stunde schneiden",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "24 Türkarten aus Pappe mit Tor 3 × 3 cm oder 7 × 7 cm am unteren Rand schneiden, seitliche Kanten zum Stehen umknicken",
+    "tage": 3
+   },
+   {
+    "t": "Papiermäuse aus Pappe ausschneiden (je Paar 2,5 cm und 6 cm breit, für Erweitert 4,5 cm) und prüfen, ob sie durch die richtigen Tore passen",
+    "tage": 2
+   },
+   {
+    "t": "Häuschen, Stoffsack, Stäbe und zwei Kisten vorbereiten und mit beiden Stäben den Deckel ausprobieren",
+    "tage": 1
+   },
+   {
+    "t": "Blatt kopieren und Karten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Karten weg und noch da",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "weg",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M10 52h44' /%3E%3Cpath d='M22 34h20v18H22z' stroke-dasharray='4 5'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "noch da",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M10 52h44'/%3E%3Cpath d='M18 52V36l28-12v28z'/%3E%3Ccircle cx='28' cy='43' r='3'/%3E%3Ccircle cx='39' cy='36' r='3'/%3E%3C/g%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Spielregel Geheimspiel",
+    "art": "text",
+    "text": "Geheimspiel\n1. Stellt ein Buch als Sichtwand auf.\n2. Kind A versteckt heimlich eine Maus.\n3. Kind B stellt ein Tor mit Käse hinter das Buch. Nur ein Tor!\n4. Kind A schiebt seine Maus zum Tor. Passt sie durch, nimmt A den Käse weg. Dann nimmt A die Maus wieder in die Hand.\n5. Das Buch geht weg. B schaut nur auf den Käse und sagt: „Jetzt weiß ich …“ oder „Ich weiß es noch nicht.“\n6. Tauschen."
+   },
+   {
+    "id": "k3",
+    "name": "Geschichte vom Käse",
+    "art": "text",
+    "text": "Am Abend lag ein Stück Käse in der Küche. Am Morgen war es fort.\nIn der Wand wohnt eine Maus. Niemand hat sie je gesehen. Sie ist entweder groß oder klein.\nEs ist nur eine Maus. Passt sie durch ein Tor, holt sie den Käse.\nHeute Abend legen wir neuen Käse in ein Häuschen. Wir haben ein Haus mit kleinem Tor und ein Haus mit großem Tor.\nIn welches legst du den Käse, damit du morgen weißt, welche Maus da war?"
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Ein guter Test verrät etwas.\nJe nach Antwort passiert etwas anderes.\n\nkleines Tor, kleine Maus: Käse weg\nkleines Tor, große Maus: Käse noch da\n\ngroßes Tor, kleine Maus: Käse weg\ngroßes Tor, große Maus: Käse weg"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kommt es durch den Briefschlitz?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Schneidet in einen Karton einen Schlitz und hält ein dünnes Heft und ein dickes Buch in einem Beutel: „Eins davon ist drin. Der Schlitz ist 1 cm hoch. Verrät er, welches? Und wenn er 8 cm hoch wäre?“\nFragt nach einer Begründung.",
+   "kinder": "Überlegen zu zweit und sagen: „Der schmale Schlitz verrät es. Durch den hohen passen beide.“\nPrüfen mit dem Karton.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Karton mit Schlitz 1 cm, 1 dünnes Heft, 1 dickes Buch, 1 Beutel"
+    }
+   ],
+   "kommentar": "Die Regel wird ohne neue Erklärung auf eine dritte Lage angewendet. Sie lohnt sich, wenn das Bauen schnell geht. Ohne sie fehlt nichts zum Ziel."
+  },
+  "dida": {
+   "gegenwart": "Kinder kennen das Rätseln: Welche Hand hält den Stein, wer war an der Keksdose, was steckt im Päckchen? Sie raten gern und merken selten, dass manche Fragen nichts verraten. Mäuse und Käse sind ihnen aus Geschichten vertraut, die Tore können sie selbst schneiden.",
+   "zukunft": "Wer in Klasse 2 fragt, ob ein Test überhaupt etwas zeigen kann, plant später faire Versuche und liest Ergebnisse kritisch. In Klasse 3 und 4 kommt hinzu, mehrere Bedingungen zu bedenken. Den Kern, dass Antworten sich unterscheiden müssen, legt diese Stunde.",
+   "struktur": "Zwischen der Frage, dem Versuch und dem Ergebnis besteht eine Abhängigkeit: Das Ergebnis beantwortet die Frage nur, wenn verschiedene Antworten zu verschiedenen Beobachtungen führen. Beim kleinen Tor ist das so, beim großen nicht. Die Regel der Geschichte, dass die Maus den Käse holt, wenn sie passt, ist die Voraussetzung.",
+   "exemplar": "Die Mäusefalle steht für jeden Test, bei dem man aus dem Ergebnis auf etwas Verborgenes schließt, vom Deckel über der Stablänge bis zur Frage, ob ein Schlüssel passt. Wenige Teile zeigen den Gedanken ohne Rechnen und ohne Fachwörter.",
+   "zugang": "Die Geschichte gibt dem Test einen Zweck und eine Spannung: Wer es wissen will, muss richtig fragen. Die Intuition, dem großen Tor zu folgen, weil dort sicher etwas passiert, wird im Spiel enttäuscht. Aus dieser Enttäuschung entsteht die Frage, was am Tor anders ist.",
+   "bildung": "Bildungsinhalt ist, dass man die Welt nicht durch bloßes Tun erfährt, sondern durch geschicktes Fragen. Die Kinder erleben sich als Menschen, die einen Versuch selbst erfinden und prüfen können, ob er taugt. Sie dürfen sagen: Das weiß ich noch nicht.",
+   "reduktion": "Weggelassen sind Messen, Protokoll und mehrere veränderliche Bedingungen. Die Maus holt den Käse sicher, wenn sie passt: Diese Vereinfachung macht den Schluss eindeutig und wird den Kindern offen als Spielregel gesagt. Mit echten Tieren wäre das nicht garantiert. Für Erweitert kommt nur eine dritte Größe hinzu.",
+   "lernaufgabe": "„Finde mit nur einem Tor heraus, welche Maus da war.“ Die Beschränkung auf einen Versuch zwingt zum Nachdenken vor dem Handeln. Das Kind muss vorwegnehmen, was bei jeder Maus passieren würde, sich entscheiden und am Käse selbst ablesen, ob die Wahl etwas taugt.",
+   "methodik": "Erst werden alle vier Fälle offen ausprobiert, dann wird verdeckt gespielt. So ist die Tabelle beim Raten schon Erfahrung. Partnerspiel statt Lehrerversuch lässt jedes Kind selbst schließen. Das neue Material beim Stab prüft die Übertragung, bevor gebaut wird, und das Tauschen am Ende gibt der eigenen Falle eine echte Prüfstelle.",
+   "diff": "Alle wählen ein Tor, spielen und bauen. Basis legt nach jedem Versuch die Karte „weg“ oder „noch da“ und baut ein Tor nach Vorbild. Erweitert sagt die Felder vorher an, spielt mit drei Mäusen in höchstens zwei Versuchen und baut zwei Tore. Entschieden wird nach der Tabelle: Wer die vier Felder sicher und ohne Mäuse begründet, bekommt die dritte Maus.",
+   "schwierig": "Ein Kind wählt das große Tor und rät trotzdem richtig: nachfragen, woher es das weiß, und an die Tabelle führen. Die Maus wird schräg durchgequetscht: Regel erinnern, sie geht nur aufrecht durch. Das gebaute Tor ist zu groß: mit dem Paar die Kante mit Klebestreifen verkleinern.",
+   "momente": "Beim Ausfüllen zeigt sich, ob ein Kind beide Fälle pro Tor denkt. Im Geheimspiel ist zu hören, ob es beim großen Tor „ich weiß es nicht“ sagt oder rät. Beim Stab im Sack wird sichtbar, ob es die kurze Kiste begründet. An der fremden Falle zeigt sich, ob es sie nach dem Kriterium prüft oder nur nach dem Aussehen."
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Ausprobieren an den zwei Häuschen mit einem Grund das Tor für den Käse auswählen.",
+   "Der Schüler kann mit Türkarten und Papiermäusen genau für jedes Tor, ob der Käse weg ist oder noch da ist, prüfen.",
+   "Der Schüler kann im Geheimspiel richtig sagen, was er nach dem Versuch sicher weiß und was nicht.",
+   "Der Schüler kann am Beispiel des großen Tores in eigenen Worten begründen, warum ein Test nichts verrät, wenn immer dasselbe passiert.",
+   "Der Schüler kann mit Schere und Tonkarton zu zweit funktionstüchtig einen eigenen Rätseltest bauen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Mäusefalle",
+   "s": {
+    "titel": "Welche Maus war da?",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Passt die Maus durch das Tor, holt sie den Käse.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Schreibe: weg oder noch da",
+       "kleines Tor",
+       "großes Tor"
+      ],
+      [
+       "Die kleine Maus war da.",
+       "[weg]",
+       "[weg]"
+      ],
+      [
+       "Die große Maus war da.",
+       "[noch da]",
+       "[weg]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Welches Tor verrät es? Schreibe auf, warum.",
+     "loesung": "Das kleine Tor. Der Käse ist nur weg, wenn die kleine Maus da war.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mein Rätsel: Was war es? Was ist klein, was ist groß? Welches Tor baue ich?",
+     "loesung": "Beispiel: ein kleiner oder ein großer Stein. Mein Tor ist so groß, dass nur der kleine Stein passt.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Drei Mäuse: klein, mittel, groß. Drei Tore. Wie findest du es mit zwei Versuchen heraus?",
+     "loesung": "Zuerst das mittlere Tor. Käse noch da: die große Maus. Käse weg: dann das kleine Tor. Weg heißt klein, noch da heißt mittel.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

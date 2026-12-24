@@ -14,7 +14,7 @@
    ],
    "quelle": {
     "id": "th26-s-1",
-    "t": "körperliche Gemeinsamkeiten und Unterschiede zwischen Menschen vergleichen in Bezug auf:"
+    "t": "körperliche Gemeinsamkeiten und Unterschiede zwischen Menschen vergleichen in Bezug auf: Körperteile, Aufbau des Gebisses, Funktion der Zähne."
    }
   },
   "kinderziel": "Heute finden wir heraus, welcher Zahn was tut.",
@@ -116,7 +116,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "eine große Möhre"
+      "name": "1 große Möhre"
      }
     ],
     "kommentar": "Die ungewohnte Art zu beißen weckt die Erfahrung, dass nicht jeder Zahn dasselbe tut. Zahnlücken werden als normales Zeichen des Wachsens besprochen."
@@ -137,8 +137,8 @@
      2,
      3
     ],
-    "lehrer": "Teilt Handspiegel und je ein Stück Möhre aus.\nStellt den Auftrag vor und zeigt am Gebissbild die drei Zahnarten.\nGeht herum und fragt: „Welcher Zahn hat die schmale Kante?“ „Wo wandert das Stück beim Kauen hin?“",
-    "kinder": "Betrachten im Spiegel ihre Zähne und zählen auf Wunsch.\nBeißen ab und kauen, beobachten, welche Zähne arbeiten, und tragen Form und Aufgabe in die Tabelle ein.",
+    "lehrer": "Teilt Spiegel und je ein Stück Möhre aus.\nStellt den Auftrag vor und zeigt am Gebissbild die drei Zahnarten.\nGeht herum und fragt: „Welcher Zahn hat die schmale Kante?“, „Wo wandert das Stück beim Kauen hin?“",
+    "kinder": "Schauen im Spiegel ihre Zähne an.\nBeißen ab und kauen, beobachten, welche Zähne arbeiten.\nTragen Form und Aufgabe in die Tabelle ein und zeigen sich gegenseitig die Zähne.",
     "medien": [
      {
       "typ": "blatt",
@@ -146,7 +146,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Kind: Handspiegel, gewaschenes Möhren- oder Gurkenstück"
+      "name": "je Kind 1 Handspiegel und 1 gewaschenes Möhren- oder Gurkenstück"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahnartkarten"
      },
      {
       "typ": "werkz",
@@ -163,6 +168,16 @@
      "Fertig, wenn alle drei Zahnarten in der Tabelle beschrieben sind.",
      "Vergleicht eure Tabellen und zeigt euch die Zähne.",
      "Zahnforscherblatt „Jeder Zahn hat seine Aufgabe“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Zahnartkarten neben das Blatt, vergleicht jede mit dem eigenen Zahn und schreibt ein Wort vom Wortspeicher in die Tabelle. Das Partnerkind schaut beim Abbeißen mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vermutet zuerst, welche Zähne beißen und welche kauen, prüft dann mit dem Spiegel und zählt die Zähne oben und unten."
+     }
     ]
    },
    {
@@ -180,19 +195,34 @@
      1,
      3
     ],
-    "lehrer": "Hängt das Gebissbild auf und ordnet Werkzeuge zu: „Was arbeitet wie ein Messer, was wie ein Mörser?“\nSchreibt an: Schneidezähne und Eckzähne beißen ab. Backenzähne zerkauen.\nErklärt kurz: Ab etwa sechs Jahren fallen die Milchzähne aus, weil Zähne nicht mitwachsen. Die neuen bleiben.",
+    "lehrer": "Hängt das Gebissbild auf und zeigt Messer und Mörser: „Was arbeitet im Mund wie ein Messer, was wie ein Mörser?“\nHeftet zu jeder Zahnartkarte die Wortkarten zu Form und Aufgabe.\nSchreibt an: Schneidezähne und Eckzähne beißen ab. Backenzähne zerkauen.\nErklärt kurz: „Ab etwa sechs Jahren fallen Milchzähne aus, weil Zähne nicht mitwachsen. Die neuen bleiben.“",
     "kinder": "Nennen ihre Ergebnisse, zeigen die Zähne im Bild und am eigenen Mund.\nOrdnen die Werkzeuge zu und begründen mit der Form: schmal, spitz, breit.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Gebissbild (Bild der App) groß an der Tafel"
+      "name": "Gebissbild groß an der Tafel"
      },
      {
       "typ": "frei",
-      "name": "Messer aus Pappe, Mörser mit Stößel"
+      "name": "1 Messer aus Pappe, 1 Mörser mit Stößel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten Form und Aufgabe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahnartkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Werkzeuge machen aus der Beobachtung eine Regel zur Form und Aufgabe. Der Hinweis auf den Zahnwechsel nimmt Sorgen um lockere Zähne auf."
+    "kommentar": "Messer und Mörser machen aus der Beobachtung eine Regel: Die Form passt zur Aufgabe. Der kurze Hinweis zum Zahnwechsel nimmt die Sorge um lockere Zähne auf."
    },
    {
     "phase": "Übung",
@@ -216,6 +246,11 @@
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfang"
      }
     ],
     "kommentar": "Die Lücken sichern die Fachwörter. Die Sternaufgabe mit den fehlenden Vorderzähnen verlangt, Form und Aufgabe auf eine Alltagssituation zu übertragen.",
@@ -227,6 +262,16 @@
      "Fertig, wenn der Text voll ist und eine Sternaufgabe gelöst ist.",
      "Lest euch die Sätze vor.",
      "Blatt „Meine Zähne“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Setzt die Wörter in die Lücken und löst die Aufgabe mit einem Stern: einen Zahn zum Kauen malen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Setzt die Wörter ein und erklärt, warum Mia mit ihrer Zahnlücke schlecht abbeißen kann. Wer noch Zeit hat, überlegt, was sie essen kann."
+     }
     ]
    },
    {
@@ -254,8 +299,8 @@
     "kommentar": "Die Antwort auf die Eingangsfrage zeigt den Lernzuwachs. Die kurze Erinnerung verbindet die Zahnformen mit der Pflege, die eine eigene Stunde bekommt."
    }
   ],
-  "material": "Für jedes Kind: Handspiegel, ein gewaschenes Möhren- oder Gurkenstück, Zahnforscherblatt, Blatt „Meine Zähne“\nFür die Lehrkraft: große Möhre, Gebissbild (Bild der App), Messer aus Pappe, Mörser mit Stößel, Bildkarten Schneidezahn, Eckzahn, Backenzahn, Bild eines Gebisses mit Lücke\nVorher: Allergien und lockere Zähne abfragen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht lautet: Die Form eines Zahns passt zu seiner Aufgabe. Putztechnik und Karies folgen in eigenen Stunden.\n– Zahnlücken sind ein normales Zeichen des Wachsens und werden wertschätzend besprochen.\n\nErwartete Tabelle im Zahnforscherblatt\n– Schneidezahn: schmale Kante, beißt Stücke ab.\n– Eckzahn: spitz, hilft beim Abbeißen.\n– Backenzahn: breit, zerkaut die Nahrung.\n\nDifferenzierung\n– Basis: Partnerkind hilft, Wortspeicher, Bildkarten, Satzanfang.\n– Erweitert: Zähne oben und unten zählen, Werkzeug zuordnen, Vorschlag für ein Kind mit Lücke.\n– Sprache: Die Wörter Schneidezahn, Eckzahn, Backenzahn, schmal, spitz, breit, abbeißen und kauen hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Das Zählen entfällt. In der Übung reicht der Lückentext.\n\nSicherheit\n– Vorab Allergien erfragen. Die Stücke sind gewaschen, die Hände vor dem Essen gewaschen.\n– Kinder mit lockeren oder schmerzenden Zähnen beißen nicht ab, sondern beobachten beim Partnerkind.\n– Spiegel nicht in den Mund stecken. Sorge vor dem Zahnarzt ernst nehmen.",
+  "material": "Je Kind: 1 Handspiegel, 1 gewaschenes Möhren- oder Gurkenstück\n1 große Möhre, 1 Messer aus Pappe, 1 Mörser mit Stößel\nGebissbild der App für die Tafel, Magnete, Timer",
+  "notizen": "Plan B\n– Zeit knapp: das Zählen entfällt, in der Übung reicht der Lückentext.\n– Zu wenige Spiegel: zu zweit nacheinander, das Partnerkind schaut zu.\nErwartete Tabelle\n– Schneidezahn: schmale Kante, beißt Stücke ab.\n– Eckzahn: spitz, hilft beim Abbeißen.\n– Backenzahn: breit, zerkaut die Nahrung.\nSicherheit\n– Hände vor dem Essen waschen.\n– Kinder mit lockeren oder schmerzenden Zähnen beißen nicht ab, sondern beobachten beim Partnerkind.\n– Spiegel nicht in den Mund stecken.\nSensibles\n– Zahnlücken sind ein normales Zeichen des Wachsens. Niemand muss seine Zähne zeigen.\n– Sorge vor dem Zahnarzt ernst nehmen.",
   "sachanalyse": "Zahnformen und Aufgaben\n– Schneidezähne haben eine schmale Kante, Eckzähne enden spitz, mit ihnen beißt man Stücke ab, Backenzähne sind breit [[iqgeb]]\n– Mit den Backenzähnen zerkaut man die Nahrung [[bzgm18 5]]\n– Zähne sind weder Nussknacker noch Flaschenöffner [[bzgm18 3]] [[bzgm18 5]]\n\nGebiss und Zahnwechsel\n– Das Milchgebiss hat 20 Milchzähne [[kzgeb]]\n– Das bleibende Gebiss hat 32 Zähne mit den Weisheitszähnen, ohne sie 28 [[iqgeb]]\n– Ab etwa 6 Jahren beginnt der Zahnwechsel, weil Zähne nicht mitwachsen [[iqgeb]]\n– Die Wurzeln der Milchzähne lösen sich nach und nach auf, die Milchzähne fallen aus und die bleibenden rücken nach [[kzgeb]]\n– Milchzähne halten den Platz für die bleibenden Zähne frei [[kgmil]]\n\nAufbau eines Zahns\n– Der Zahnschmelz ist die härteste Substanz im Körper und wächst nicht nach [[kzbau]]\n– Die Zahnkrone ist der sichtbare Teil, die Zahnwurzel steckt im Kieferknochen [[iqzah]]\n\nPflege\n– Karies entsteht, wenn Bakterien im Zahnbelag Zucker in Säure umwandeln [[iqkar]]\n– Mindestens zweimal täglich mit Fluorid-Zahnpasta putzen und wenig Süßes essen [[iqkar]]\n– Bis zum Ende der zweiten Klasse putzen Erwachsene nach [[bzelt]]",
   "lernvoraussetzungen": "Die Kinder haben Erfahrungen mit Wackelzähnen und dem Zähneputzen und kennen den Zahnarztbesuch. Sie lesen kurze Wörter und schreiben einzelne Wörter. Partnerarbeit mit Spiegel wird in der Stunde angeleitet.",
   "lv": {
@@ -300,7 +345,7 @@
    ],
    "kons": [
     {
-     "t": "Wortspeicher, Bildkarten und Satzanfang bereitstellen",
+     "t": "Wortspeicher, Zahnartkarten und Satzanfang bereitstellen",
      "art": "diff"
     },
     {
@@ -324,7 +369,167 @@
    "Der Schüler kann beim Abbeißen und Kauen eines Möhrenstücks genau die Arbeit der einzelnen Zähne beobachten.",
    "Der Schüler kann mit Hilfe des Zahnforscherblattes in eigenen Worten die Form und die Aufgabe jeder Zahnart beschreiben.",
    "Der Schüler kann am Beispiel eines Kindes mit fehlenden Schneidezähnen mit eigenen Worten begründen, warum ihm das Abbeißen schwerfällt."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Katze und Pferd",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Zeigt die zwei Tierkarten: „Die Katze fängt Mäuse. Das Pferd frisst Gras und Heu. Wer braucht lange spitze Zähne, wer breite? Warum?“",
+   "kinder": "Vermuten zu zweit und begründen mit der Form, zum Beispiel: „Die Katze hat spitze Zähne zum Festhalten. Das Pferd braucht breite Zähne, weil es viel kauen muss.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Tierkarten"
+    }
+   ],
+   "kommentar": "Die Regel von der Form und der Aufgabe wird an Gebissen geprüft, die die Kinder nicht im Spiegel sehen. Lohnt sich, wenn der Lückentext früh fertig ist. Für das Stundenziel ist sie nicht nötig."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zahnartkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 13,
+    "liste": [
+     {
+      "v": "Schneidezahn",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M17 8h30l-4 24q-2 6-4 12l-4 14q-3 5-6 0l-4-14q-2-6-4-12z'/><path d='M20 32q12 6 24 0'/></svg>"
+     },
+     {
+      "v": "Eckzahn",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 5q12 9 15 17l-6 14-5 21q-4 6-8 0l-5-21-6-14q3-8 15-17z'/><path d='M23 35q9 6 18 0'/></svg>"
+     },
+     {
+      "v": "Backenzahn",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 12q6-7 11 1 5-7 11 0 6-7 11 0 5-8 11-1 4 12-4 24l-4 21q-4 6-7-1l-4-13h-6l-4 13q-3 7-7 1l-4-21q-8-12-4-24z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten Form und Aufgabe",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "schmale Kante",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "spitz",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "breit",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "beißt ab",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "zerkaut",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfang",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Das Abbeißen ist schwer, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tierkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Katze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 8l12 12q10-5 20 0l12-12 0 24q0 24-22 26Q10 56 10 32z'/><path d='M22 30h3M39 30h3M24 42q8 6 16 0M27 45l2 8 2-7M37 45l-2 8-2-7'/></svg>"
+     },
+     {
+      "v": "Pferd",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 6l6 14q14-2 18 12l10 16q2 8-8 9-8 1-12-9l-10-6q-10 8-10 18M20 6q-6 8-4 18-8 8-9 20'/><circle cx='34' cy='30' r='2'/><path d='M49 50h2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Wozu sind unsere Zähne verschieden?\n\nSchneidezahn   schmale Kante   beißt ab\nEckzahn        spitz           beißt ab\nBackenzahn     breit           zerkaut\n\nDie Form passt zur Aufgabe."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Eltern nach Allergien fragen und Kinder mit lockeren oder schmerzenden Zähnen vormerken",
+    "tage": 7
+   },
+   {
+    "t": "Handspiegel besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Blätter und Karten drucken, Messer aus Pappe schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Möhren oder Gurken waschen und in Stücke schneiden",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die drei Zahnarten zeigen an einem Stück des eigenen Körpers, dass Form und Aufgabe zusammengehören. Diese Frage „Warum ist das so geformt?“ lässt sich später an Schnäbel, Pfoten oder Werkzeuge stellen.",
+   "gegenwart": "Viele Zweitklässler haben gerade Wackelzähne oder Lücken und merken beim Frühstück, dass das Abbeißen anders geht. Die Zunge ertastet ständig Zähne, die Kinder selten angeschaut haben.",
+   "zukunft": "Die Namen der Zahnarten werden beim Zahnwechsel, bei der Zahnpflege und beim Vergleich mit Tiergebissen wieder gebraucht. Am eigenen Körper beobachten und das Gesehene in eine Tabelle bringen, ist eine Arbeitsweise, die in Klasse 3 weitergeführt wird.",
+   "struktur": "Die Form bestimmt, was ein Zahn gut kann: die schmale Kante schneidet, die Spitze greift ein, die breite Fläche zerreibt. Die Stelle im Mund gehört dazu, denn vorne wird abgebissen und erst danach weiter hinten gekaut.",
+   "zugang": "Die absurde Ansage, nur mit den hinteren Zähnen in eine Möhre zu beißen, erzeugt Widerspruch aus Erfahrung. Mit Spiegel und eigenem Stück kann jedes Kind diesen Widerspruch sofort prüfen.",
+   "bildung": "Die Kinder erfahren, dass ihr Körper sinnvoll gebaut ist und sich verändert. Sie lernen, an sich selbst genau hinzuschauen, und erleben, dass eine Lücke zum Wachsen gehört und kein Makel ist.",
+   "reduktion": "Behandelt werden drei Zahnarten, ohne vordere und hintere Backenzähne zu trennen. Aufbau, Wurzeln, Karies und Putzen bleiben weg. Dass Eckzähne beim Abbeißen helfen, ist vereinfacht und reicht, um sie von den breiten Backenzähnen zu unterscheiden.",
+   "lernaufgabe": "„Beißt ab, kaut und schaut im Spiegel: Welcher Zahn macht was, und woran sieht man das?“ Die Antwort steht zunächst in keinem Buch auf dem Tisch, die Kinder gewinnen sie aus dem eigenen Mund.",
+   "methodik": "Erst wird gebissen und geschaut, dann kommen Werkzeugvergleich und Merksatz: So erklären die Kinder etwas, das sie schon gespürt haben. Zu zweit sieht eines beim anderen, was im eigenen Spiegel schwer zu erkennen ist. Ein Gebissmodell allein hätte das Kauen nicht spürbar gemacht.",
+   "diff": "Alle beißen, beobachten und füllen Tabelle und Lückentext aus. Basis hat Zahnartkarten, Wortspeicher und Partnerkind. Erweitert vermutet vorher, zählt die Zähne und überträgt auf Mia. Wer nach drei Minuten noch kein Feld gefüllt hat, legt zuerst die Karte Schneidezahn an den eigenen Vorderzahn.",
+   "schwierig": "Eckzahn und Schneidezahn werden verwechselt: mit der Zunge die Spitze suchen lassen. Die Möhre ist gekaut, bevor hingeschaut wurde: ein zweites kleines Stück geben und langsam kauen lassen. Kinder mit Lücken meinen, ihnen fehle eine Zahnart: am Gebissbild zeigen, wo der neue Zahn kommt.",
+   "momente": "Beim Kauen: Beschreibt das Kind, dass das Stück nach hinten wandert? In der Tabelle: Passt die Aufgabe zur beschriebenen Form? Beim Satz über Mia: Nennt es die fehlenden Schneidezähne als Grund oder nur, dass eine Lücke da ist?"
+  }
  },
  "blaetter": [
   {
@@ -333,7 +538,8 @@
    "s": {
     "titel": "Jeder Zahn hat seine Aufgabe",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -402,12 +608,13 @@
    "s": {
     "titel": "Meine Zähne",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
      "anw": "Setze die Wörter ein.",
-     "text": "Die [Schneidezähne] haben eine schmale Kante. Die [Eckzähne] sind spitz. Mit ihnen beiße ich [ab]. Die [Backenzähne] sind breit. Mit ihnen [kaue] ich.",
+     "text": "Die [Schneidezähne] haben eine schmale Kante. Die [Eckzähne] sind spitz. Mit ihnen und den Schneidezähnen beiße ich [ab]. Die [Backenzähne] sind breit. Mit ihnen [kaue] ich.",
      "speicher": true,
      "laenge": "gleich",
      "reihe": [
@@ -425,8 +632,8 @@
      "typ": "lueckentext"
     },
     {
-     "anw": "Male eine Zahnlücke oder einen Wackelzahn.",
-     "loesung": "",
+     "anw": "Male den Zahn, mit dem du Brot kaust.",
+     "loesung": "Ein breiter Backenzahn.",
      "niveau": 1,
      "z": 0,
      "lin": "",

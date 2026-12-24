@@ -1,0 +1,780 @@
+{
+ "thema": "werken/konstruktionen",
+ "quellenThemen": [
+  "werken/praesentieren-bewerten"
+ ],
+ "titel": "Die günstigste Brücke, die trägt: Jede Schraube kostet",
+ "kurz": "Als Ingenieurbüro planen, rechnen, bauen und testen die Kinder eine Brücke und urteilen, welche Lösung Tragen und Sparen am besten verbindet.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Eine Brücke aus Baukastenteilen mit Streben und Überlappungen so konstruieren, dass sie mit wenig Material eine Last trägt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-11",
+    "t": "spezifische Baugruppen im Hinblick auf die Stabilität, Funktionalität und Sicherheit montieren"
+   }
+  },
+  "kinderziel": "Heute baue ich mit meiner Gruppe eine Brücke, die trägt und wenig kostet.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Preisliste und Budget",
+     "mass": "rechnerisch richtig",
+     "inhalt": "die Kosten ihres Brückenplans",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit der vorgerechneten Grundform und nur den zusätzlichen Teilen",
+     "erw": "für zwei verschiedene Versteifungen mit Vergleich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "arbeitsteilig in der Dreiergruppe",
+     "mass": "mit fest verschraubten Überlappungen und Streben",
+     "inhalt": "eine Brücke mit 30 cm Spannweite",
+     "op": "montieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "nach dem Bild der Grundform, nur die Versteifung selbst geplant",
+     "erw": "nach der eigenen Skizze der ganzen Brücke"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "durch eine Belastungsprobe mit 1 kg",
+     "mass": "auf den Millimeter",
+     "inhalt": "die Durchbiegung der Brücke",
+     "op": "messen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit verteilten Aufgaben: ein Kind legt auf, eines liest ab",
+     "erw": "und daraus die schwächste Stelle bestimmen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Brückenkonferenz",
+     "mass": "mit Kosten und Messwert",
+     "inhalt": "ihr Urteil über die beste Brücke",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Am besten ist …, weil …“",
+     "erw": "mit einem selbst gewählten zweiten Maßstab und dem Nachweis durch ein eingespartes Teil"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Auftrag: Eine Brücke mit Preisschild",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest den Auftrag der Gemeinde vor (Karte „Der Auftrag“).\nSpannt zwei Bücherstapel im Abstand von 30 cm und legt die Musterbrücke ohne Versteifung darauf, dann das 1-kg-Päckchen in die Mitte.\nZeigt die Durchbiegung am Lineal.\nStellt die Preisliste vor und fragt: „Was wäre eine gute Brücke?“",
+    "kinder": "Beobachten das Durchhängen und sagen: „Sie biegt sich in der Mitte.“\nSchlagen Maßstäbe vor: hält, billig, sieht gut aus.\nEinigen sich: Sie muss tragen, darf höchstens 5 mm nachgeben und soll wenig kosten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Der Auftrag"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Preisliste"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Musterbrücke ohne Versteifung, 2 Bücherstapel, 1 kg Mehl, Lineal"
+     }
+    ],
+    "kommentar": "Die Kinder sehen das Problem, bevor sie es lösen. Die Maßstäbe stehen vor dem Bauen fest."
+   },
+   {
+    "phase": "Planen und rechnen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt acht Dreiergruppen ein und erklärt die drei Ämter (Karte „Unsere Ämter“).\nLässt zuerst die Grundform nachrechnen und vergleicht an der Tafel: 39 Taler.\nFragt: „Wo ist die Brücke am schwächsten? Was könnte dort helfen?“\nPrüft jede Skizze: „Reicht euer Geld auch noch für eine Verbesserung?“",
+    "kinder": "Rechnen die Grundform.\nSkizzieren von der Seite, wo Streben oder ein zweiter Träger sitzen.\nZählen Teile, rechnen Kosten und vergleichen mit 90 Talern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Unsere Ämter"
+     }
+    ],
+    "kommentar": "Die Preisliste macht Material knapp, und das Rechnen zwingt zum Planen, bevor die Hände greifen. Die vorgerechnete Grundform gibt jeder Gruppe einen sicheren Ausgangspunkt.",
+    "auftrag": [
+     "12 Minuten",
+     "Plant eine Brücke, die trägt, und rechnet ihre Kosten aus.",
+     "Dreiergruppe, jedes Kind rechnet mit",
+     "Preisliste, Bauhilfe, Grundform mit Lösung",
+     "Fertig, wenn Skizze und Rechnung stimmen und höchstens 90 Taler ergeben.",
+     "Ein Kind einer Nachbargruppe rechnet nach",
+     "Plan und Bestellschein"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt die Grundform vom Blatt „Bauhilfe“ und plant nur, wo Streben dazukommen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet eine eigene Brücke und vergleicht zwei Versteifungen nach Preis, bevor die Gruppe eine wählt."
+     }
+    ]
+   },
+   {
+    "phase": "Einkaufen und Bauen",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt an der Materialtheke nach Bestellschein aus und nimmt nicht gebrauchte Teile zurück (Geld zurück).\nAchtet auf zwei Schrauben an jeder Überlappung und zeigt bei Bedarf: eine Hand hält die Mutter mit dem Schlüssel, die andere dreht.\nFragt an den Tischen: „Welches Teil steht schräg? Was würde ohne passieren?“\nSagt nach 20 Minuten an, wie viel Zeit bleibt.",
+    "kinder": "Kind A holt die Teile, B und C richten den Platz ein.\nA baut die Querstücke, B die linke Seite, C die rechte Seite, dann werden die Teile verschraubt.\nZiehen alle Muttern fest und prüfen, ob etwas wackelt.\nÄndern den Bestellschein, wenn sie umplanen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Metallbaukasten oder abgezählte Teile, 1 Schraubendreher, 2 Schraubenschlüssel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Unsere Ämter"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind baut eine eigene Baugruppe und schraubt selbst. Das Zusammenfügen erzwingt Absprachen.",
+    "auftrag": [
+     "28 Minuten",
+     "Baut eure Brücke nach Plan.",
+     "Dreiergruppe mit je einer Baugruppe",
+     "Bauhilfe, Skizze, Lehrkraft",
+     "Fertig, wenn alle Schrauben fest sind und die Brücke 36 cm lang ist.",
+     "Probedrücken mit der Hand",
+     "Brückenbau"
+    ]
+   },
+   {
+    "phase": "Belastungstest und Nachbessern",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt jede Gruppe an ihrem Platz zwei gleich hohe Bücherstapel mit 30 cm Abstand bauen.\nZeigt das Messen: Höhe der Brückenmitte ohne Last, dann mit 1 kg. Der Unterschied ist die Durchbiegung.\nFragt: „Gibt sie mehr als 5 mm nach? Wo würdet ihr ändern?“\nGibt für die Verbesserung noch einmal Teile aus, wenn Geld übrig ist.",
+    "kinder": "Messen ohne Last, legen das Päckchen vorsichtig auf, messen wieder und rechnen.\nSuchen die schwache Stelle durch leichtes Drücken.\nBessern einmal nach, rechnen neu ab und messen noch einmal.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Bücherstapel, Lineal, 1 kg Mehl oder Zucker in der Tüte"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "So wird gemessen"
+     }
+    ],
+    "kommentar": "Der Messwert ersetzt das Gefühl „hält schon“. Eine zweite Runde zeigt, ob die Änderung wirklich half.",
+    "auftrag": [
+     "15 Minuten",
+     "Testet, messt, verbessert einmal und messt wieder.",
+     "Dreiergruppe, Rollen beim Messen wechseln",
+     "Messkarte",
+     "Fertig, wenn zwei Messungen und die Kosten eingetragen sind.",
+     "Gruppe liest die Messwerte laut vor",
+     "Testprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Misst mit der Messkarte, ein Kind legt auf, eines liest ab, eines schreibt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Entfernt danach ein Teil, misst erneut und entscheidet, ob es gebraucht wurde."
+     }
+    ]
+   },
+   {
+    "phase": "Brückenkonferenz",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Trägt für jede Gruppe Kosten und Durchbiegung in die Tafeltabelle ein.\nLässt zuerst alle Brücken streichen, die mehr als 5 mm nachgeben oder mehr als 90 Taler kosten.\nFragt: „Welche der übrigen ist die beste? Nach welchem Maßstab?“\nHält fest, dass verschiedene Maßstäbe verschiedene Sieger ergeben können.\nLässt zwei Gruppen ihre Streben zeigen.",
+    "kinder": "Nennen Kosten und Messwert.\nPrüfen, welche Brücken den Auftrag erfüllen.\nVergleichen: „Gruppe 3 ist billiger, Gruppe 6 biegt sich weniger.“\nBegründen ihre Wahl und zeigen an der Brücke, wo die Verstärkung sitzt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 8 Brücken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafeltabelle"
+     }
+    ],
+    "kommentar": "Erst die Grenzen des Auftrags, dann der Vergleich: Ohne vereinbarten Maßstab gibt es keine beste Brücke. Diese Erfahrung trägt jedes spätere Bewerten eines Modells.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nennt Kosten und Messwert der eigenen Brücke und sagt, ob sie den Auftrag erfüllt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählt einen zweiten Maßstab und zeigt, dass dann eine andere Brücke vorn liegen kann."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was war sein Geld wert?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Welches Teil war jeden Taler wert? Auf welches würdet ihr verzichten?“\nLässt den Urteilssatz schreiben.\nKlärt, wie die Kästen wieder sortiert werden.",
+    "kinder": "Schreiben ihr Urteil mit Grund.\nNennen Teile: „Die schrägen Streben haben am meisten geholfen.“\nDemontieren und sortieren in den Kasten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Baukästen"
+     }
+    ],
+    "kommentar": "Der Satz zwingt zur Abwägung von Nutzen und Preis. Das Sortieren gehört zur Arbeit am Baukasten."
+   }
+  ],
+  "material": "Je Gruppe (8 Gruppen): Baukasten mit mindestens 8 langen Lochstreifen (etwa 20 cm), 12 kurzen (etwa 10 cm) und 30 Schrauben mit Muttern, 1 Schraubendreher, 2 Schraubenschlüssel, 2 gleich hohe Bücherstapel (etwa 15 cm), Lineal, 1 kg Mehl oder Zucker in einer zugeklebten Tüte\nLehrkraft: Musterbrücke in Grundform, Tafeltabelle, Ersatzschrauben, Schalen für die Teile",
+  "notizen": "Erwartete Ergebnisse\n– Die Grundform allein biegt sich deutlich mehr als 5 mm.\n– Versteifte Brücken mit Streben und oberem Träger kosten mehr, biegen sich weniger.\n– Rechnung Grundform: 20 + 9 + 10 = 39 Taler.\n\nPlan B\n– Schafft keine Gruppe 5 mm: gemeinsam die Grenze auf 10 mm setzen und im Gespräch begründen.\n– Wird die Zeit knapp: kein Nachbessern, die Verbesserung nur beschreiben.\n\nSicherheit\n– Teile nicht in den Mund, Schraubendreher liegen auf dem Tisch, scharfe Kanten beachten.\n– Last nur auflegen, nicht fallen lassen. Füße nicht unter die Stapel.\n\nOrganisation\n– Frühe Gruppen sparen ein Teil ein oder skizzieren eine billigere Brücke.",
+  "sachanalyse": "Stabil konstruieren\n– Ein- und Zweilochverschraubung werden durch Belastung miteinander verglichen [[lpwe10 19]]\n– Die Viereckskonstruktion wird durch eine Strebe stabilisiert [[lpwe26 16]]\n– An Stationen lässt sich untersuchen, wie Profile, Bauweisen und Schraubverbindungen die Stabilität bestimmen [[swk 15]]\nVom Problem zum Modell\n– Beim Konstruieren wird ein technisches Problem gelöst und es entsteht ein funktionsfähiges Modell [[swk 5]]\n– Dazu gehört, mehrere Lösungen zu finden, zu vergleichen, zu testen und zu verbessern [[swk 37]]\n– Nach der Montage prüft man das Modell an den Anforderungen und korrigiert es bei Bedarf [[lpwe10 19]]\n– Bekannte Objekte wie die Brücke werden im Modell gestaltet, dabei nennen die Kinder die Anforderungen an die Stabilität [[lpwe10 18]]\nBewerten\n– In der Handreichung werden die Bewertungskriterien schon vor dem Fertigen festgelegt [[swk 7, 11, 15, 20, 27]]\n– Zu den Kriterien für Modelle gehören Stabilität und Funktionalität [[lpwe26 21–22]]",
+  "lernvoraussetzungen": "Die Kinder können Schraube und Mutter mit Schraubendreher und Schlüssel verbinden und haben schon mit Streben gearbeitet. Sie multiplizieren und addieren sicher bis 100. In Dreiergruppen Aufgaben zu teilen gelingt mit klaren Ämtern.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Schrauben mit Schraubendreher und Schlüssel festziehen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "wissen, dass Streben Vierecke stabil machen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "im Kopf bis 100 rechnen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Aufgaben in der Gruppe absprechen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Mehr Material macht eine Brücke immer besser."
+    },
+    {
+     "t": "Die Brücke mit den meisten Teilen gewinnt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Grundform als Bild und vorgerechnete Kosten für Kinder, die beim Planen Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Teil einsparen und Entwürfe vergleichen für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Spannweite, Überlappung, Strebe, Durchbiegung an der Brücke zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Teile je Gruppe in Schalen, Materialtheke mit Preisliste",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Mit dem eigenen Baukasten ausprobieren: Die Grundform muss sich mit 1 kg deutlich mehr als 5 mm biegen, eine verstärkte Brücke für höchstens 90 Taler muss unter 5 mm bleiben. Sonst Gewicht oder Grenze ändern",
+    "tage": 7
+   },
+   {
+    "t": "Teile in allen 8 Kästen zählen, fehlende Schrauben ergänzen",
+    "tage": 3
+   },
+   {
+    "t": "8 Päckchen zu 1 kg und 16 gleich hohe Bücherstapel bereitstellen",
+    "tage": 1
+   },
+   {
+    "t": "Karten und Blätter drucken, Musterbrücke zusammenschrauben",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Der Auftrag",
+    "art": "text",
+    "text": "Liebes Ingenieurbüro,\nüber unseren Bach führt kein Weg mehr. Wir brauchen eine Brücke, die 30 cm überspannt und 1 kg trägt. Sie darf sich höchstens 5 mm durchbiegen. Unser Geld ist knapp: höchstens 90 Taler. Schickt uns eure beste Brücke mit Rechnung.\nDie Gemeinde Bachdorf"
+   },
+   {
+    "id": "k2",
+    "name": "Preisliste",
+    "art": "text",
+    "text": "Langer Lochstreifen (etwa 20 cm): 5 Taler\nKurzer Lochstreifen, für Strebe oder Querstück (etwa 10 cm): 3 Taler\nSchraube mit Mutter: 1 Taler\nZurückgegebene Teile werden erstattet."
+   },
+   {
+    "id": "k3",
+    "name": "Unsere Ämter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Kind A: Einkauf. Holt die Teile nach Bestellschein. Baut die Querstücke.",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Kind B: Linker Träger. Baut ihn. Liest beim Test das Lineal ab.",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Kind C: Rechter Träger. Baut ihn. Legt beim Test die Last auf.",
+      "r": "",
+      "bild": "zeichen:bauen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "So wird gemessen",
+    "art": "text",
+    "text": "1. Brücke auf zwei Stapel legen, Abstand 30 cm.\n2. Lineal unter die Mitte stellen und die Höhe ablesen.\n3. 1 kg vorsichtig auf die Mitte legen.\n4. Noch einmal ablesen.\n5. Durchbiegung = Höhe ohne Last minus Höhe mit Last."
+   },
+   {
+    "id": "k5",
+    "name": "Tafeltabelle",
+    "art": "text",
+    "text": "Gruppe   |   Kosten (Taler)   |   Durchbiegung (mm)   |   höchstens 5 mm?\n1 bis 8 untereinander\n\nAuftrag erfüllt: höchstens 5 mm und höchstens 90 Taler\nMaßstäbe: am billigsten unter den erfüllten, am wenigsten Durchbiegung, klügste Lösung"
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Preisliste und Budget rechnerisch richtig die Kosten ihres Brückenplans berechnen.",
+   "Die Schülerinnen und Schüler können arbeitsteilig in der Dreiergruppe mit fest verschraubten Überlappungen und Streben eine Brücke mit 30 cm Spannweite montieren.",
+   "Die Schülerinnen und Schüler können durch eine Belastungsprobe mit 1 kg auf den Millimeter die Durchbiegung der Brücke messen.",
+   "Die Schülerinnen und Schüler können in der Brückenkonferenz mit Kosten und Messwert ihr Urteil über die beste Brücke begründen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo hilft die Strebe am meisten?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Stellt jeder Gruppe die Aufgabe: „Versetzt genau eine Strebe an eine andere Stelle. Vermutet zuerst: Biegt sich die Brücke dann mehr oder weniger? Messt nach.“\nLässt zwei Gruppen ihr Ergebnis nennen.",
+   "kinder": "Zeigen auf die Strebe, die sie versetzen, und nennen ihre Vermutung.\nBauen um, messen mit dem gleichen Kilogramm und vergleichen die Werte.\nSagen: „Mehr in der Mitte hat mehr geholfen“ oder „Es machte kaum einen Unterschied, weil …“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die gebauten Brücken, 1 kg Mehl, Lineal, Messkarte"
+    }
+   ],
+   "kommentar": "Lohnt sich für Gruppen, die früh fertig sind. Bei gleichen Kosten ändert sich nur die Lage eines Teils, so wird sichtbar, dass nicht nur die Menge zählt."
+  },
+  "dida": {
+   "exemplar": "Die Brücke mit Preisschild steht für eine Lage, die jedes technische Bauen kennt: Eine Forderung nach Tragen steht gegen eine nach Sparen. Die Kinder müssen beide messen, abwägen und entscheiden. An Messwert und Rechnung zeigt sich, dass „gut“ erst mit einem Maßstab einen Sinn bekommt.",
+   "gegenwart": "Viertklässler kennen Baustellen, Brücken über Bäche oder Straßen und Sparen beim eigenen Taschengeld. Dass ein Bauwerk etwas kosten darf und trotzdem halten muss, ist ihnen einsichtig, die Abwägung selbst haben sie selten durchgerechnet. Die Gemeinde Bachdorf gibt dem Auftrag einen Anlass.",
+   "zukunft": "Der Sachunterricht und später Technik und Mathematik greifen Messen, Kosten und Bewerten nach Kriterien wieder auf. Wer jetzt eine Verbesserung als Änderung mit Messung prüft, lernt eine Arbeitsweise, die bei Fördermodellen und Versuchen gebraucht wird.",
+   "struktur": "Tragfähigkeit hängt von Überlappung, Streben und oberem Träger ab, die Kosten von der Zahl der Teile. Beides steht in Spannung: Jedes zusätzliche Teil kann die Durchbiegung senken und hebt den Preis. Messwert, Kosten und Auftrag zusammen ergeben erst ein Urteil.",
+   "zugang": "Die Musterbrücke hängt vor aller Augen durch, das Problem ist damit sichtbar und messbar. Die Preisliste macht aus dem Bauen eine Aufgabe mit Zahlen. Jede Gruppe will wissen, ob ihre eigene Lösung besser hält, und prüft das selbst.",
+   "reduktion": "Ausgewählt sind Überlappung, Strebe, oberer Träger, Durchbiegung bei 1 kg und ein Preis. Kräfteverlauf, Zug und Druck, Material und Sicherheitsfaktor bleiben weg. Die Messung auf den Millimeter mit dem Lineal ist grob, genügt aber für den Vergleich, weil die Unterschiede zwischen Grundform und Versteifung deutlich sind.",
+   "methodik": "Die Kriterien stehen vor dem Bauen, damit die Brückenkonferenz nach ihnen urteilen kann. In der Dreiergruppe hat jedes Kind einen Träger oder die Querstücke, sonst schraubt nur eines. Der zweite Test nach dem Nachbessern verlangt, die Wirkung einer Änderung zu belegen, statt sie zu vermuten.",
+   "diff": "Alle rechnen die Grundform, bauen, messen und urteilen. Basis baut nach dem Bild der Grundform, plant nur die Versteifung und liest die Werte mit der Messkarte ab. Erweitert entwirft eine eigene Brücke, vergleicht zwei Versteifungen und spart ein Teil ein. Die Lehrkraft gibt die Grundform vor, wenn eine Gruppe nach fünf Minuten noch keine Skizze hat.",
+   "schwierig": "An der Überlappung sitzt nur eine Schraube und die Brücke klappt durch: auf das Gelenk zeigen und nach der zweiten fragen. Der Preis wird erst nach dem Bauen gerechnet: den Bestellschein vor der Ausgabe prüfen. Gemessen wird an verschiedenen Stellen: Lineal immer unter die Mitte, Werte sofort notieren."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Ingenieurbüro Brückenbau",
+   "s": {
+    "titel": "Ingenieurbüro Brückenbau",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Auftrag",
+     "text": "Überspannt **30 cm**. Die Brücke trägt **1 kg** und gibt höchstens **5 mm** nach. Budget: **90 Taler**.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "text": "**Unser Plan:** Skizziert die Brücke von der Seite.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 60,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "**Rechnung:** Zuerst die Grundform, dann eure Brücke.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Teil (Preis)",
+       "Grundform",
+       "ganze Brücke: Anzahl",
+       "Taler"
+      ],
+      [
+       "langer Streifen (5)",
+       "4 Stück: [20]",
+       "",
+       ""
+      ],
+      [
+       "kurzer Streifen (3)",
+       "3 Stück: [9]",
+       "",
+       ""
+      ],
+      [
+       "Schraube (1)",
+       "10 Stück: [10]",
+       "",
+       ""
+      ],
+      [
+       "zusammen",
+       "[39]",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "text": "**Testprotokoll**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Messung",
+       "1. Test",
+       "nach dem Nachbessern"
+      ],
+      [
+       "Höhe ohne Last (mm)",
+       "",
+       ""
+      ],
+      [
+       "Höhe mit 1 kg (mm)",
+       "",
+       ""
+      ],
+      [
+       "Durchbiegung (mm)",
+       "",
+       ""
+      ],
+      [
+       "Kosten (Taler)",
+       "",
+       ""
+      ],
+      [
+       "höchstens 5 mm? ja/nein",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Beispiel: Ohne Last 150 mm, mit Last 136 mm. Wie groß ist die Durchbiegung? Trägt die Brücke den Auftrag?",
+     "loesung": "150 mm minus 136 mm = 14 mm. Das sind mehr als 5 mm, die Brücke muss verstärkt werden.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Unser Urteil: Am besten ist die Brücke der Gruppe …, weil …",
+     "loesung": "Zum Beispiel: … weil sie höchstens 5 mm nachgibt und dabei am wenigsten kostet.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Schnelle: Nehmt ein Teil weg und messt noch einmal. War es nötig? Wie viel habt ihr gespart?",
+     "loesung": "Zum Beispiel: Ohne eine kurze Strebe und zwei Schrauben sparen wir 5 Taler. Bleibt es bei höchstens 5 mm, war das Teil nicht nötig.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Bauhilfe Grundform",
+   "s": {
+    "titel": "Bauhilfe: die Grundform",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Baut zuerst die Grundform. Die langen Streifen **überlappen** in der Mitte und bekommen **zwei** Schrauben.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 245' width='600' height='245' font-family='Arial,sans-serif'><rect x='80' y='30' width='22' height='160' fill='%23ffe2a8' stroke='%231e2633' stroke-width='2'/><rect x='289' y='30' width='22' height='160' fill='%23ffe2a8' stroke='%231e2633' stroke-width='2'/><rect x='498' y='30' width='22' height='160' fill='%23ffe2a8' stroke='%231e2633' stroke-width='2'/><rect x='40' y='40' width='290' height='22' fill='%23cfe0ff' stroke='%231e2633' stroke-width='2'/><rect x='270' y='40' width='290' height='22' fill='%23e8efff' fill-opacity='0.7' stroke='%231e2633' stroke-width='2'/><rect x='40' y='160' width='290' height='22' fill='%23cfe0ff' stroke='%231e2633' stroke-width='2'/><rect x='270' y='160' width='290' height='22' fill='%23e8efff' fill-opacity='0.7' stroke='%231e2633' stroke-width='2'/><circle cx='276' cy='51' r='7' fill='%231e2633'/><circle cx='324' cy='51' r='7' fill='%231e2633'/><circle cx='276' cy='171' r='7' fill='%231e2633'/><circle cx='324' cy='171' r='7' fill='%231e2633'/><circle cx='91' cy='51' r='7' fill='%231e2633'/><circle cx='91' cy='171' r='7' fill='%231e2633'/><circle cx='300' cy='51' r='7' fill='%231e2633'/><circle cx='300' cy='171' r='7' fill='%231e2633'/><circle cx='509' cy='51' r='7' fill='%231e2633'/><circle cx='509' cy='171' r='7' fill='%231e2633'/><text x='300' y='230' text-anchor='middle' font-size='22' fill='%231e2633'>Grundform von oben: 4 lange, 3 kurze Streifen, 10 Schrauben</text></svg>",
+     "ratio": 0.41,
+     "breite": 85,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "text": "**Plant die Versteifung:** Zeichnet Streben und einen oberen Träger ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 230' width='600' height='230' font-family='Arial,sans-serif'><rect x='40' y='160' width='520' height='14' fill='%23cfe0ff' stroke='%231e2633' stroke-width='2'/><rect x='0' y='174' width='90' height='40' fill='%23d5d9e0'/><rect x='510' y='174' width='90' height='40' fill='%23d5d9e0'/><text x='300' y='24' text-anchor='middle' font-size='20' fill='%231e2633'>Seitenansicht: Wo kommen deine Streben hin?</text></svg>",
+     "ratio": 0.38,
+     "breite": 85,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "zusätzlich",
+       "lange",
+       "kurze",
+       "Schrauben"
+      ],
+      [
+       "Anzahl",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

@@ -14,7 +14,7 @@
    ],
    "quelle": {
     "id": "th26-s-5",
-    "t": "ihr eigenes Verhalten in Bezug auf Maßnahmen zur gesunden Lebensweise reflektieren und diskutieren (BNE)."
+    "t": "ihr eigenes Verhalten in Bezug auf Maßnahmen zur gesunden Lebensweise reflektieren und diskutieren (BNE)"
    }
   },
   "kinderziel": "Heute prüfen wir, ob unsere Ranzen gut für unseren Rücken sind.",
@@ -139,16 +139,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Verteilt Schnur mit Endknoten, 8 Wirbelstücke und 7 Filzscheiben.\nSagt: „Fädelt zuerst nur die Wirbelstücke auf und biegt die Säule. Dann legt zwischen je zwei Wirbelstücke eine Scheibe.“\nFragt: „Was ändert sich beim Biegen und beim Zusammendrücken?“\nKlebt „Wirbel“ und „Bandscheibe“ an ein großes Modell und nennt: 7 Halswirbel, 12 Brustwirbel, 5 Lendenwirbel, darunter Kreuz- und Steißbein.\nSagt: „Unser Modell hat nur 8 Wirbel.“",
+    "lehrer": "Verteilt Schnur mit Endknoten, 8 Wirbelstücke und 7 Filzscheiben.\nSagt: „Fädelt zuerst nur die Wirbelstücke auf, haltet die Schnur straff und biegt die Säule. Dann legt zwischen je zwei Wirbelstücke eine Scheibe.“\nFragt: „Was ändert sich beim Biegen und beim Zusammendrücken?“\nKlebt „Wirbel“ und „Bandscheibe“ an ein großes Modell und nennt: 7 Halswirbel, 12 Brustwirbel, 5 Lendenwirbel, darunter Kreuz- und Steißbein.\nSagt: „Unser Modell hat nur 8 Wirbel.“",
     "kinder": "Teilen die Aufgaben: fädeln, halten, drücken, berichten.\nBauen erst ohne, dann mit Scheiben.\nBeschreiben: „Ohne klappert es hart, mit ist es weich dazwischen.“\nZeigen am Modell Wirbel und Bandscheibe und rechnen: 7 + 12 + 5 = 24.\nVergleichen: „Ein echter Rücken hat viel mehr Teile.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe 1 Schnur, 8 Wirbelstücke, 7 Filzscheiben, 2 Wortkarten"
+      "name": "je Gruppe 1 Schnur, 8 Wirbelstücke, 7 Filzscheiben, großes Vorführmodell"
      },
      {
-      "typ": "frei",
-      "name": "großes Vorführmodell"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten Wirbelsäule"
      }
     ],
     "kommentar": "Der Vergleich ohne und mit Scheiben macht die Aufgabe der Bandscheiben greifbar. Das Modell erklärt, warum die Wirbelsäule zugleich stützt und beweglich ist.",
@@ -197,7 +198,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Erklärt die Grenze: „Der Ranzen soll höchstens 10 % des Körpergewichts wiegen. Wer 30 kg wiegt: 30 durch 10, also 3 kg.“\nSagt: „Niemand wird gewogen. Jedes Team rechnet mit seinem Beispielkind.“\nMacht das Wiegen an der Kofferwaage vor und liest 0,1 kg als 100 g.\nTeilt je zwei Teams eine Waage zu und gibt dem wartenden Team den Auftrag: „Schaut in euren Ranzen und schreibt auf, was ihr heute nicht braucht. Nehmt noch nichts heraus.“",
+    "lehrer": "Erklärt die Grenze: „Der Ranzen soll höchstens 10 % des Körpergewichts wiegen. Wer 30 kg wiegt: 30 durch 10, also 3 kg.“\nSagt: „Niemand wird gewogen. Jedes Team rechnet mit seinem Beispielkind. Wer das eigene Gewicht kennt, kann zu Hause nachrechnen.“\nMacht das Wiegen an der Kofferwaage vor und liest 0,1 kg als 100 g.\nTeilt je zwei Teams eine Waage zu und gibt dem wartenden Team den Auftrag: „Schaut in eure Ranzen und schreibt auf, was ihr heute nicht braucht. Nehmt noch nichts heraus.“",
     "kinder": "Rechnen die Grenze ihres Beispielkindes aus oder lesen sie auf der Karte.\nVerteilen: Ranzen hängen, ablesen, eintragen, und wechseln reihum.\nWiegen jeden Ranzen und tragen ihn auf dem eigenen Prüfbogen ein.\nSchreiben vor oder nach dem Wiegen auf, was heute nicht gebraucht wird. Privates bleibt im Ranzen.\nErweitert rechnet die Grenze und beginnt, sobald der eigene Ranzen gewogen ist, die Packliste.",
     "medien": [
      {
@@ -209,8 +210,13 @@
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Beispielkind-Karten"
+     },
+     {
       "typ": "frei",
-      "name": "3 Kofferwaagen, 6 Beispielkind-Karten"
+      "name": "3 Kofferwaagen"
      }
     ],
     "kommentar": "Die Waage macht aus „schwer“ eine Zahl, die Grenze eines Beispielkindes schützt das Körpergewicht der Kinder. Zwei Teams je Waage und die Sortieraufgabe verhindern Warten.",
@@ -222,6 +228,16 @@
      "Fertig, wenn alle vier Ranzen gewogen und eingetragen sind.",
      "Lest die Anzeige zu zweit ab.",
      "Prüfbogen oben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Grenze auf der Rückseite der Beispielkind-Karte, wiegt und trägt ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet die Grenze zuerst selbst und prüft sie auf der Rückseite. Beginnt danach das Blatt „Packliste“."
+     }
     ]
    },
    {
@@ -281,12 +297,13 @@
     "tz": [
      3
     ],
-    "lehrer": "Bittet jedes Team um einen Befund: „Das haben wir herausgenommen oder verändert.“\nSchreibt an die Tafel: leicht packen, auf beide Schultern, Oberkante an den Schultern, Sitzen prüfen, jeden Tag bewegen.\nFragt: „Was hilft, wenn man nichts herausnehmen kann?“\nLässt ein Erweitert-Team seine Packliste vorstellen.",
+    "lehrer": "Bittet jedes Team um einen Befund: „Das haben wir herausgenommen oder verändert.“\nEntwickelt an der Tafel die Regeln „Gut für den Rücken“.\nFragt: „Was hilft, wenn man nichts herausnehmen kann?“\nLässt ein Erweitert-Team seine Packliste vorstellen.",
     "kinder": "Berichten je Team in zwei Sätzen.\nNennen Beispiele zu jedem Tafelpunkt.\nSchlagen vor: „Bücher in der Schule lassen, mit der Lehrerin sprechen.“\nErklären, was sie in der Schule lassen und wie viel Gramm das spart.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafel"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Die Befunde werden zu gemeinsamen Regeln. Die Frage nach Dingen, die man nicht allein ändern kann, zeigt, wer Verantwortung mittragen muss."
@@ -317,8 +334,8 @@
     "kommentar": "Ein eigener Vorsatz mit Grund verbindet die Prüfung mit dem Alltag. Der Wiederholungstermin macht ihn überprüfbar."
    }
   ],
-  "material": "Am Vortag ankündigen: Ranzen so mitbringen wie immer, nicht aufräumen\nJe Kind: Blatt „Prüfbogen“, eigener Ranzen (ohne Ranzen: ein Ersatzranzen der Klasse); Erweitert: Blatt „Packliste“\nJe Gruppe (6): Schnur (etwa 50 cm, Endknoten), 8 Wirbelstücke (Garnrollen, große Holzperlen oder gelochte Korkscheiben), 7 weiche Filzscheiben (mindestens 5 mm, mit Loch), Wortkarten „Wirbel“ und „Bandscheibe“, 1 Lineal\n3 Kofferwaagen (Anzeige in 100-g-Schritten), 12 Scheren, Klebestreifen\n6 Beispielkind-Karten: Team 1 und 4: „30 kg, Grenze 3 kg“; Team 2 und 5: „34 kg, Grenze 3 kg 400 g“; Team 3 und 6: „38 kg, Grenze 3 kg 800 g“. Die Grenze steht auf der Rückseite, Erweitert rechnet zuerst selbst.\nLehrkraft: schwerer Beispielranzen, großes Wirbelsäulenmodell\nVorher ausprobieren: Das Modell muss sich mit den eigenen Teilen auffädeln und biegen lassen, die Waagen müssen einen an der Trageschlaufe hängenden Ranzen anzeigen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Stunde prüft den eigenen Alltag. Muskeln als Gegenspieler sind eine eigene Stunde.\n– 10 % ist eine Faustregel zum Prüfen. Kein Kind und kein Elternhaus wird bewertet.\n– Körpergewicht wird nie erfragt. Wer seines kennt, kann zu Hause allein rechnen.\n– Das Modell hat 8 Wirbel, die echte Wirbelsäule 24 Wirbel und dazu Kreuz- und Steißbein.\nTafelbild\n– Überschrift: Gut für den Rücken\n– leicht packen: höchstens 10 % (Körpergewicht durch 10)\n– auf dem Rücken, auf beiden Schultern, Oberkante an den Schultern, Gurte mindestens 4 cm\n– am Platz: Füße auf den Boden, Ellenbogen auf Tischhöhe, Lehne nutzen\n– jeden Tag bewegen, langes Sitzen unterbrechen\nDifferenzierung\n– Basis: Grenze von der Karte ablesen, Prüfbogen mit Partnerhilfe, Satzanfang für den Vorsatz.\n– Erweitert: Grenze selbst berechnen, Blatt „Packliste“ (drei Sterne: Lösung finden und nachrechnen).\n– Lösungen der Packliste: 3400 g; 4700 g; 400 g zu viel; zum Beispiel Deutschbuch in der Schule lassen (3200 g). Eine halb gefüllte Flasche allein spart nur etwa 300 g und reicht nicht.\n– Kinder mit Rollstuhl, Korsett oder Rückenproblemen prüfen ihren Sitzplatz oder ihre Tasche, so wie es für sie passt. Niemand muss den Ranzen aufsetzen.\nSicherheit\n– Ranzen beim Wiegen nur knapp über dem Tisch hängen, Füße frei halten.\n– Ranzen nicht schwingen, Schnur nicht um Finger oder Hals wickeln.\n– Fremde Ranzen nur mit Erlaubnis öffnen. Schmerzen im Rücken den Eltern sagen.\nWenn die Zeit knapp wird\n– Modell nur mit Scheiben bauen, Prüfbericht auf drei Teams kürzen.",
+  "material": "Je Kind: Blatt „Prüfbogen“, eigener Ranzen (sonst ein Ersatzranzen); Erweitert: Blatt „Packliste“\nJe Gruppe (6): Schnur 50 cm mit Endknoten, 8 Wirbelstücke (Garnrollen oder große Holzperlen), 7 Filzscheiben mit Loch, 1 Lineal\n3 Kofferwaagen (100-g-Schritte), 12 Scheren, Klebeband\n1 voller Beispielranzen, 1 großes Wirbelsäulenmodell",
+  "notizen": "Plan B\n– Zeit knapp: Modell nur mit Scheiben bauen, Prüfbericht auf drei Teams kürzen.\n– Nur eine Waage: Während des Umpackens weiter wiegen.\nErwartete Ergebnisse\n– Viele Ranzen lassen sich um einige hundert Gramm leichter packen. Manche bleiben über der Grenze.\nSicherheit\n– Ranzen nur knapp über dem Tisch wiegen, Füße frei halten. Nicht schwingen.\n– Schnur nicht um Finger oder Hals wickeln.\nOrganisation und Umgang\n– Körpergewicht wird nie erfragt. Kein Kind und kein Elternhaus wird bewertet.\n– Fremde Ranzen nur mit Erlaubnis öffnen.\n– Kinder mit Rollstuhl, Korsett oder Rückenproblemen prüfen Sitzplatz oder Tasche, wie es für sie passt.\n– Wer über Rückenschmerzen klagt, spricht mit den Eltern.",
   "sachanalyse": "Ranzen und Sitzen\n– Ein Schulranzen soll höchstens 10 % des Körpergewichts wiegen und auf dem Rücken statt über einer Schulter getragen werden [[bzgahalt 3–4]]\n– Die Gurte sind mindestens 4 cm breit, die Oberkante schließt mit den Schultern ab [[bzgahalt 3–4]]\n– Gut sitzt man, wenn die Füße ganz auf dem Boden stehen, die Ellenbogen etwa auf Tischhöhe sind und die Lehne den Rücken stützt [[bzgahalt 4]]\n– Gedehnt wird langsam und ohne Wippen [[bzgahalt 4]]\nDie Wirbelsäule\n– Sie hält den Körper aufrecht und verbindet Kopf, Brustkorb, Becken, Schultern, Arme und Beine [[iqws]]\n– Sie hat 7 Halswirbel, 12 Brustwirbel und 5 Lendenwirbel, dazu Kreuz- und Steißbein [[bzgahalt 5, 7]]\n– Bandscheiben zwischen den Wirbeln wirken wie Stoßdämpfer und machen die Wirbelsäule beweglich [[bzgahalt 5, 7]]\n– Bei Kindern bestehen Kreuz- und Steißbein noch aus mehreren Wirbelknochen, die erst nach und nach zusammenwachsen [[iqws]]\nGesundheit\n– Haltungsschäden entstehen zum Beispiel durch einseitige Belastung [[bzgahalt 3]]\n– Sich jeden Tag bewegen und langes Sitzen unterbrechen ist wichtig [[bzgahalt 17]]",
   "lernvoraussetzungen": "Die Kinder kennen Kilogramm und Gramm und können durch 10 teilen. Sie wissen, dass Knochen den Körper stützen. Wie schwer ihr Ranzen ist, wissen die meisten nicht. Arbeiten in Teams ist bekannt.",
   "lv": {
@@ -358,7 +375,7 @@
    ],
    "kons": [
     {
-     "t": "Grenze auf der Rückseite der Beispielkind-Karte und Bildzeichen an der Tafel",
+     "t": "Grenze auf der Rückseite der Beispielkind-Karte und Satzanfang für den Vorsatz",
      "art": "diff"
     },
     {
@@ -382,7 +399,124 @@
    "Der Schüler kann mit Kofferwaage und Beispielkind-Karte auf 100 Gramm genau das Gewicht des eigenen Ranzens mit der Zehn-Prozent-Grenze vergleichen.",
    "Der Schüler kann mit dem Prüfbogen im Prüfteam an mindestens drei Punkten den eigenen Ranzen und seine Trageweise prüfen.",
    "Der Schüler kann am Ende der Stunde begründet einen Vorsatz für den eigenen Rücken formulieren."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Richtig heben",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Vormachen",
+    "Beobachten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Stellt einen Ranzen auf den Boden und hebt ihn zweimal: einmal mit rundem Rücken und gestreckten Beinen, einmal aus der Hocke, den Ranzen nah am Körper.\nFragt: „Was ist anders? Was macht mein Rücken?“\nSagt: „Probiert nur die zweite Art. Der Partner schaut von der Seite.“",
+   "kinder": "Beschreiben den Unterschied: „Beim zweiten Mal gehst du in die Knie.“\nHeben ihren Ranzen aus der Hocke, das Partnerkind gibt eine Rückmeldung.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 eigener, umgepackter Ranzen"
+    }
+   ],
+   "kommentar": "Zum Tragen kommt das Aufheben, das den Rücken jeden Tag mehrmals trifft. Lohnt sich, wenn die Prüfteams früh fertig sind."
+  },
+  "vorher": [
+   {
+    "t": "Ranzen-Tag ankündigen: Die Kinder bringen ihren Ranzen wie immer mit und räumen nicht vorher auf",
+    "tage": 1
+   },
+   {
+    "t": "Das Wirbelsäulen-Modell mit den eigenen Teilen ausprobieren und 6 Sätze in Beutel packen",
+    "tage": 3
+   },
+   {
+    "t": "3 Kofferwaagen leihen und prüfen, ob ein hängender Ranzen angezeigt wird",
+    "tage": 5
+   },
+   {
+    "t": "Beispielkind- und Wortkarten drucken und schneiden, Grenze auf die Rückseite",
+    "tage": 1
+   },
+   {
+    "t": "Einen vollen Beispielranzen ohne Privates packen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Beispielkind-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Unser Beispielkind wiegt 30 kg.\nWie schwer darf sein Ranzen höchstens sein?",
+      "r": "3 kg",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Unser Beispielkind wiegt 34 kg.\nWie schwer darf sein Ranzen höchstens sein?",
+      "r": "3 kg 400 g",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Unser Beispielkind wiegt 38 kg.\nWie schwer darf sein Ranzen höchstens sein?",
+      "r": "3 kg 800 g",
+      "bild": "",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten Wirbelsäule",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wirbel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bandscheibe",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Gut für den Rücken\n\nleicht packen: höchstens 10 % (Körpergewicht durch 10)\nauf dem Rücken, auf beiden Schultern, Oberkante an den Schultern, Gurte mindestens 4 cm\nam Platz: Füße auf den Boden, Ellenbogen auf Tischhöhe, Lehne nutzen\njeden Tag bewegen, langes Sitzen unterbrechen\n\nWirbelsäule: 7 + 12 + 5 = 24 Wirbel, dazu Kreuz- und Steißbein\n\nPackliste: 3400 g; 4700 g; 400 g zu viel; zum Beispiel bleibt das Deutschbuch in der Schule (3200 g). Die Flasche halb zu füllen spart nur etwa 300 g und reicht nicht."
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Ranzen steht für alle Lasten, die ein Kind regelmäßig trägt, der Sitzplatz für die Haltung über viele Stunden. An beiden lässt sich zeigen, wie man eine Faustregel am eigenen Alltag prüft und daraus etwas ändert.",
+   "gegenwart": "Die Kinder tragen ihren Ranzen an jedem Schultag und sitzen lange am selben Platz. Ob etwas darin unnötig ist, haben viele noch nie nachgesehen.",
+   "zukunft": "Grenzwert, Messen und Vergleichen kehren beim Verkehr, bei Lärm und beim Verbrauch wieder. Die Haltung beim Sitzen, Heben und Tragen wird mit längeren Schultagen und schwereren Büchern wichtiger.",
+   "struktur": "Die Wirbelsäule besteht aus vielen Wirbeln mit Bandscheiben dazwischen und ist deshalb zugleich stützend und beweglich. Last, Trageweise und Sitzhaltung wirken auf sie ein. Geändert werden kann das Gepackte, das Tragen und der Platz.",
+   "zugang": "Ein prall gefüllter Ranzen und das Tasten im eigenen Nacken stellen die Frage ohne Vortrag. Die Kofferwaage gibt eine Zahl, die man beim Umpacken sinken sieht.",
+   "bildung": "Bildungsinhalt ist, dass Gesundheit auch von kleinen, wiederholten Entscheidungen abhängt, die man selbst oder mit Erwachsenen ändern kann. Die Kinder erfahren sich als Prüfende ihres Alltags und lernen, was nicht in ihrer Hand liegt, zur Sprache zu bringen.",
+   "reduktion": "Ausgewählt sind Last, Gurte und Sitzplatz. Muskeln, Fehlhaltungen mit Namen und Sportarten fehlen. Die 10 Prozent werden an Beispielkindern gerechnet, damit niemand sein Gewicht nennen muss; für das eigene Kind ist das nur ein Anhaltspunkt.",
+   "lernaufgabe": "„Ist dein Ranzen gut für deinen Rücken? Prüfe, ändere und prüfe noch einmal.“ Die Frage lässt sich erst durch Wiegen, Messen und Zusehen beantworten und endet in einer Handlung am eigenen Gegenstand.",
+   "methodik": "Das Modell kommt vor der Waage, damit die Kinder wissen, was geschützt werden soll. An den Stationen arbeiten je zwei Teams mit einer Waage, das wartende sortiert schon. Ein Merkblatt mit Regeln wäre schneller, führte aber zu keiner Änderung am Ranzen.",
+   "diff": "Alle bauen, wiegen, packen um und fassen einen Vorsatz. Basis liest die Grenze von der Kartenrückseite und nutzt den Satzanfang. Erweitert rechnet selbst, bearbeitet die Packliste und schlägt Verbesserungen vor. Wer beim Durchteilen stockt, bekommt sofort die Rückseite.",
+   "schwierig": "Kinder vergleichen Ranzengewichte als Wettbewerb: auf die Grenze und auf das eigene Vorher verweisen. Kilogramm und Gramm werden vermischt: an der Anzeige 3,4 als 3 kg 400 g lesen. Ein alter Ranzen fällt durch: betonen, dass die Plakette „geprüft“ heißt und Gurte zu Hause besprochen werden.",
+   "momente": "Am Modell zeigt sich, ob ein Kind die Aufgabe der Scheiben beschreibt oder nur Perlen auffädelt. Beim Umpacken wird sichtbar, ob es begründet entscheidet, was bleibt. Der Vorsatz zeigt, ob der Grund zum Geprüften passt."
+  }
  },
  "blaetter": [
   {
@@ -391,7 +525,8 @@
    "s": {
     "titel": "Ranzen-TÜV: Prüfbogen",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -443,7 +578,7 @@
        "noch nicht"
       ],
       [
-       "Er wiegt höchstens so viel wie die Grenze.",
+       "Er wiegt nicht mehr als die Grenze unseres Beispielkindes.",
        "",
        ""
       ],
@@ -513,7 +648,8 @@
    "s": {
     "titel": "Ein schwerer Tag: Was bleibt hier?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

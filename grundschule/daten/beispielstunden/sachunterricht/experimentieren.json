@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Vermutungen mit einem fairen Versuch prüfen und diskutieren",
+  "grobziel": "Unter Anleitung einen fairen Versuch planen, durchführen und am Messergebnis die eigene Vermutung prüfen",
   "grobMeta": {
    "th": [
     "methode",
     "sozial"
    ],
    "quelle": {
-    "id": "th15-s-13",
-    "t": "Vermutungen der Mitschüler prüfen und diskutieren"
+    "id": "th26-s-8",
+    "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
    }
   },
   "kinderziel": "Heute prüfen wir eine Vermutung so, dass der Versuch fair ist: Wir ändern nur eine Sache.",
@@ -139,6 +139,11 @@
      {
       "typ": "frei",
       "name": "zwei Bretter oder Pappen, Bücher, ein großes und ein kleines Spielzeugauto"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten"
      }
     ],
     "kommentar": "Ein Versuch, der sichtbar unfair ist, weckt Widerspruch. Die Kinder finden die Regel selbst, bevor sie benannt wird."
@@ -165,6 +170,11 @@
      {
       "typ": "frei",
       "name": "Tafel mit Forscherfrage und Fairness-Regel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Vorher sichtbar gemachte Regeln entlasten beim Planen. Kinder wenden die Regel selten von selbst an, mit direkter Anleitung lässt sie sich aber lernen [[sodkoe11 23]]."
@@ -185,7 +195,7 @@
      3,
      5
     ],
-    "lehrer": "Verteilt die Fragekarten: Höhe (ein Buch oder drei Bücher), Gewicht (ohne oder mit Knete), Boden (Fußboden oder Teppich). Schnelle Gruppen dürfen eine eigene Frage finden.\nBespricht die Rollen und lässt jede Gruppe erst den Plan zeigen, bevor sie Material holt.\nFragt während der Arbeit: „Was ändert ihr? Was bleibt gleich? Wie oft messt ihr?“",
+    "lehrer": "Verteilt je Gruppe eine Fragekarte: Höhe, Gewicht oder Boden, jede an zwei Gruppen.\nBespricht die Rollenkarten und lässt jede Gruppe erst den Plan zeigen, bevor sie Material holt.\nFragt während der Arbeit: „Was ändert ihr? Was bleibt gleich? Wie oft messt ihr?“",
     "kinder": "Schreiben Frage, Vermutung und Plan auf das Blatt und zeigen ihn vor.\nMessen dreimal mit Einstellung A und dreimal mit Einstellung B, das Auto wird nur losgelassen.\nTragen die Werte in die Tabelle ein und vergleichen mit der Vermutung.",
     "medien": [
      {
@@ -200,6 +210,16 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
      }
     ],
     "kommentar": "Jede Gruppe ändert eine andere Sache, so entstehen echte Fragen mit unterschiedlichem Anspruch. Die Plankontrolle vor dem Material verhindert blindes Ausprobieren. Dreimal messen zeigt, dass einzelne Werte schwanken.",
@@ -211,6 +231,16 @@
      "Fertig, wenn alle sechs Messwerte stehen und die Antwort geschrieben ist.",
      "Prüft mit der Fairness-Regel: Haben wir nur eine Sache geändert?",
      "Blatt „Unser fairer Versuch“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hat die Fragekarte mit beiden Einstellungen (am besten Höhe), setzt eine Klebemarke am Rampenende und misst dreimal je Einstellung. Ein Partnerkind liest den Wert mit ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Findet eine eigene Frage oder eine dritte Einstellung, begründet die Vermutung und prüft, ob die Messwerte so nah beieinander liegen, dass man nichts Sicheres sagen kann."
+     }
     ]
    },
    {
@@ -227,8 +257,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Bittet drei Gruppen mit verschiedenen Fragen, ihr Ergebnis mit Versuchsaufbau vorzustellen.\nImpulse: „War der Versuch fair? Was ist gleich, was ist anders? Gilt das auch bei einem anderen Auto?“\nBewertet ein überraschendes Ergebnis nicht, sondern fragt: „Was müssten wir noch einmal prüfen?“\nSchreibt die Ergebnisse als „Das haben wir herausgefunden“ an die Tafel.",
-    "kinder": "Zeigen ihren Aufbau und nennen Werte, zum Beispiel „Mit drei Büchern war das Auto viel weiter“.\nPrüfen die Fairness der anderen Gruppen und nennen, was noch offen ist.\nÄußern, ob ihre Vermutung gestimmt hat oder nicht.",
+    "lehrer": "Lässt zuerst die beiden Gruppen mit derselben Frage ihre Werte vergleichen: „Habt ihr dasselbe gefunden? Woran kann es liegen, wenn nicht?“\nBittet dann je Frage eine Gruppe, ihr Ergebnis mit Aufbau vorzustellen. Die Partnergruppe ergänzt.\nImpulse: „War der Versuch fair? Was ist gleich, was ist anders? Gilt das auch bei einem anderen Auto?“\nBewertet ein überraschendes Ergebnis nicht, sondern fragt: „Was müssten wir noch einmal prüfen?“\nSchreibt „Das haben wir herausgefunden“ an die Tafel.",
+    "kinder": "Legen die Blätter nebeneinander und vergleichen die Werte.\nZeigen ihren Aufbau und nennen Werte, zum Beispiel „Mit drei Büchern war das Auto jedes Mal weiter“.\nPrüfen die Fairness der anderen und nennen, was noch offen ist.\nSagen, ob ihre Vermutung gestimmt hat.",
     "medien": [
      {
       "typ": "blatt",
@@ -302,8 +332,8 @@
     "kommentar": "Der Blick auf das Vorgehen macht die Arbeitsweise bewusst, die auch bei anderen Fragen nützt. Die Daumenprobe zeigt, wer in der nächsten Stunde Hilfe braucht."
    }
   ],
-  "material": "Je Gruppe (4 Kinder): ein Spielzeugauto, eine Pappe oder ein Brett als Rampe (etwa 50 cm), drei gleich dicke Bücher, Maßband, Klebeband für die Marken am Rampenende und am Haltepunkt, Knete, ein Stück Teppich, Rollenkarten, Fragekarte, Bildkarten zu Auto, Rampe und Anschieben\nFür die Lehrkraft: ein großes und ein kleines Auto, zwei Rampen\nVorher ausprobieren: Ob das Auto bei der gewählten Höhe im Raum genug Platz zum Ausrollen hat.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Stunde übt eine einzige Regel: Beim fairen Versuch ändert sich nur eine Sache. Das Auto ist nur der Anlass, Reibung und Schwerkraft werden nicht erklärt.\n– Vermutungen werden nicht früh bewertet, sie müssen sich an den Messwerten bewähren [[hart13 13]].\n\nDifferenzierung\n– Basis: Fragekarte mit beiden Einstellungen, Rollenkarten, Satzanfänge, Gruppe Höhe (deutliches Ergebnis).\n– Erweitert: eigene Frage, dritte Einstellung, Frage nach der Genauigkeit der Messwerte.\n– Gruppe Gewicht kann nur kleine Unterschiede sehen. Das ist gewollt und ein guter Anlass, über mehrmaliges Messen zu sprechen.\n\nSicherheit\n– Gearbeitet wird am Boden in festen Bahnen, Laufwege bleiben frei.\n– Die Autos werden nur losgelassen, nicht geworfen oder geschoben.\n\nWenn die Zeit knapp wird\n– Zwei Messungen je Einstellung reichen, die Übung beginnt mit den zwei ersten Fällen.",
+  "material": "Je Gruppe (6): 1 Spielzeugauto, 1 Pappe oder Brett (etwa 50 cm), 3 gleich dicke Bücher, Maßband (mindestens 3 m), Klebeband, Knete, 1 Stück Teppich\nLehrkraft: 1 großes und 1 kleines Auto, 2 Rampen",
+  "notizen": "Plan B\n– Zeit knapp: zwei Messungen je Einstellung, in der Übung nur die ersten zwei Fälle.\n– Zu wenig Platz: im Flur messen oder die Rampe flacher stellen.\nErwartete Ergebnisse\n– Höhe: höhere Rampe, meist deutlich weiter.\n– Gewicht: oft kaum ein Unterschied.\n– Boden: auf Teppich kürzer. Das Teppichstück liegt direkt am Rampenende.\nSicherheit\n– Gearbeitet wird in festen Bahnen am Boden, Laufwege bleiben frei.\n– Autos nur loslassen, nicht werfen oder schieben.\nOrganisation\n– Vermutungen nicht früh bewerten. Die Messwerte entscheiden.",
   "sachanalyse": "Experimentieren als Arbeitsweise\n– Beim Experimentieren steht am Anfang eine echte Frage oder Vermutung der Kinder, es folgen Planen, Ausführen, Beobachten und Beantworten [[hart13 5]]\n– Eine echte Hypothese ist bei Schülerexperimenten nicht nötig, wohl aber Vermutungen und Überlegungen, wie man sie prüft [[hart13 5]]\n– Hartinger u. a. unterscheiden Laborieren, Versuche durchführen, Experimentieren und Explorieren [[hart13 4–5]]\n\nVariablenkontrolle\n– Zwischen zwei Durchgängen wird nur eine Variable verändert, alle anderen bleiben gleich [[leuch17 48–49]]\n– Nach Inhelder und Piaget setzen Sieben- bis Neunjährige die Strategie beim Spielzeugauto auf der schiefen Ebene nicht von selbst ein [[leuch17 49]]\n– Spontan angewendet wird die Strategie im Grundschulalter von etwa 35 %, mit direkter Instruktion lässt sie sich mit wenig Zeitaufwand trainieren [[sodkoe11 23]]\n– Vorgegebene Versuche gezielt verändern zu lassen macht die eine geänderte Bedingung deutlich [[hart13 13]]\n\nVermutung und Ergebnis\n– Ergebnisse, die der Ausgangsvorstellung widersprechen, werden oft nicht bemerkt. Das Bemerken ist Voraussetzung für einen begrifflichen Wandel [[sodkoe11 22]]\n– Passt ein Ergebnis nicht zur Vermutung, muss die Vorstellung verändert werden [[leuch17 49–50]]\n– Die Lehrkraft moderiert, fordert Begründungen ein und teilt Äußerungen nicht früh in richtig und falsch [[hart13 13]]\n– Gemeint ist mit aktivem Lernen die geistige Auseinandersetzung mit der Sache, nicht bloßes Tätigsein [[kleickm12 7]]",
   "lernvoraussetzungen": "Die Kinder haben schon Versuche nach Anleitung durchgeführt und können Längen mit dem Maßband messen. Selbst zu planen und dabei nur eine Sache zu verändern, ist für die meisten neu. Arbeiten in Gruppen mit Rollen ist angebahnt.",
   "lv": {
@@ -381,6 +411,149 @@
    "Der Schüler kann mit dem Maßband vom Ende der Rampe aus die Rollweite eines Spielzeugautos in Zentimetern messen.",
    "Der Schüler kann anhand der Messwerte ehrlich die eigene Vermutung mit dem Ergebnis vergleichen.",
    "Der Schüler kann in der Forschergruppe zuverlässig eine feste Aufgabe als Starter, Messer, Schreiber oder Prüfer übernehmen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten Unfairer Versuch",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Auto",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 52h6M34 52h32M86 52h6M8 52v-12l16-4 12-14h30l12 14 14 4v12'/><circle cx='24' cy='54' r='9'/><circle cx='76' cy='54' r='9'/></svg>"
+     },
+     {
+      "v": "Rampe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 68h84M12 68V24l66 44'/><path d='M12 36h-6M12 50h-6'/></svg>"
+     },
+     {
+      "v": "Anschieben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 40h30M10 28h22M10 52h22'/><path d='M46 56h44v-12h-10l-8-12h-18l-8 12'/><circle cx='58' cy='60' r='6'/><circle cx='80' cy='60' r='6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Höhe: Rollt das Auto weiter, wenn die Rampe höher ist? A: ein Buch. B: drei Bücher.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gewicht: Rollt das Auto weiter, wenn es schwerer ist? A: ohne Knete. B: mit Knete.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Boden: Rollt das Auto auf jedem Boden gleich weit? A: Fußboden. B: Teppich.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eigene Frage: Was wollt ihr ändern? Schreibt A und B auf. Alles andere bleibt gleich.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Starter: setzt das Auto oben an die Marke und lässt nur los.",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Messer: misst vom Ende der Rampe bis zum Auto.",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Schreiber: trägt jeden Wert in die Tabelle ein.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Prüfer: fragt vor jedem Start: Ist nur eine Sache anders?",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wovon hängt ab, wie weit ein Auto rollt?\n\nFairer Versuch: Wir ändern nur eine Sache. Alles andere bleibt gleich.\n\nWir ändern nur …          Gleich bleibt …\n\nMeine Vermutung stimmt (nicht), weil …\n\nDas haben wir herausgefunden:\nHöhe: …\nGewicht: …\nBoden: …\n\nWas haben wir herausgefunden? Wie? Was fehlt noch?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Knappes Ergebnis",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Schreibt ausgedachte Werte an: A: 82 cm, 95 cm, 88 cm. B: 90 cm, 84 cm, 97 cm.\nErklärt: „Eine Gruppe hat so gemessen und sagt: Mit B rollt das Auto weiter. Glaubt ihr das?“\nFragt: „Wie müssten die Werte aussehen, damit ihr sicher wärt?“",
+   "kinder": "Vergleichen die Werte zu zweit, nicht nur die ersten.\nSagen zum Beispiel: „Manchmal ist A weiter, manchmal B. Das ist zu knapp.“\nErfinden drei Werte je Einstellung, bei denen der Unterschied klar ist, und schlagen vor, öfter zu messen.",
+   "medien": [],
+   "kommentar": "Die Kinder lernen, dass nicht jeder Unterschied etwas beweist. Das trifft vor allem Gruppen zum Gewicht. Lohnt sich, wenn das Blatt „Fair oder unfair?“ früh fertig ist."
+  },
+  "dida": {
+   "exemplar": "Das Auto auf der Rampe steht für jede Frage, bei der man wissen will, wovon etwas abhängt. Nur eine Sache ändern, mehrmals messen, vergleichen: Dieser Weg passt auch zu Pflanzen, die verschieden stehen, oder zu schmelzendem Eis.",
+   "gegenwart": "Viertklässler vergleichen ständig: wer weiter springt, welches Auto oder welcher Ball besser rollt. Sie erleben Streit darüber, ob ein Wettkampf fair war, und kennen Werbung, die mit einem Vergleich überzeugen will.",
+   "zukunft": "Die Kontrolle der Bedingungen wird in weiterführenden Fächern bei fast jedem Versuch vorausgesetzt. Wer früh Messwerte als Belege behandelt, kann später Diagramme und Behauptungen aus Medien prüfen.",
+   "struktur": "Ein Ergebnis lässt sich nur dann einer Ursache zuschreiben, wenn sich sonst nichts geändert hat. Weil einzelne Messungen schwanken, braucht der Vergleich mehrere Werte. Vermutung, Plan, Messung und Schluss hängen so aneinander.",
+   "zugang": "Ein offensichtlich geschummelter Vergleich, laut als bewiesen verkündet, fordert Widerspruch heraus. Die Kinder formulieren die Regel zuerst als Vorwurf und wenden sie dann auf den eigenen Versuch an.",
+   "bildung": "Die Kinder erfahren, dass man eine Behauptung über die Welt prüfen kann und dass dafür Regeln gelten, die für alle gleich sind. Sie erleben sich als Menschen, die Einspruch erheben und die eigene Vermutung ehrlich aufgeben dürfen.",
+   "reduktion": "Reibung und Schwerkraft werden nicht erklärt, es zählt nur, was sich ändert. Drei vorgegebene Einflüsse genügen. Dass beim Gewicht der Unterschied sehr klein ausfallen kann, bleibt als offenes Ergebnis stehen und wird nicht glattgebügelt.",
+   "lernaufgabe": "„Plant einen Versuch zu eurer Frage, bei dem ihr nur eine Sache ändert, und entscheidet mit euren Messwerten, ob eure Vermutung stimmt.“ Die Kinder legen selbst fest, was gleich bleibt, und müssen am Ende vor anderen begründen, warum man ihnen glauben kann.",
+   "methodik": "Zuerst wird ein unfairer Versuch angegriffen, dann geplant: Die Regel entsteht aus dem Fehler. Jede Frage liegt bei zwei Gruppen, so gibt es in der Sicherung einen echten Vergleich. Der Plan wird vor dem Material gezeigt, weil Gruppen mit Auto in der Hand sonst sofort losrollen.",
+   "diff": "Alle planen, messen und entscheiden über Fairness. Basis hat die Fragekarte mit beiden Einstellungen und Rollenkarten. Erweitert wählt eine eigene Frage oder dritte Einstellung. Die Lehrkraft entscheidet beim Plan: Wer „gleich bleibt“ selbst mit zwei Dingen füllt, darf erweitern.",
+   "schwierig": "Das Auto wird geschubst: an die Marke führen und nur loslassen lassen. Die Pappe rutscht: oben und unten festkleben. Eine Gruppe will den Wert passend machen: fragen, was der Zettel erzählen soll, und den echten Wert stehen lassen.",
+   "momente": "Beim Einwand gegen die Vorführung zeigt sich, ob ein Kind eine oder beide Unterschiede nennt. Beim Plan ist zu lesen, ob „gleich bleibt“ gefüllt wird. In der Sicherung zeigt sich, ob es mit mehreren Werten oder nur mit dem besten argumentiert."
+  },
+  "vorher": [
+   {
+    "t": "Mit Auto, Pappe und Büchern ausprobieren: Bei ein und drei Büchern muss das Auto deutlich verschieden weit rollen und im Raum ausrollen können",
+    "tage": 7
+   },
+   {
+    "t": "Je Gruppe Auto, Pappe, drei gleich dicke Bücher, Maßband (mindestens 3 m), Knete, Teppichstück zusammenstellen",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden, beide Blätter für 24 Kinder kopieren",
+    "tage": 1
+   },
+   {
+    "t": "6 Bahnen am Boden mit Klebeband markieren",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -390,7 +563,8 @@
    "s": {
     "titel": "Unser fairer Versuch",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -496,7 +670,8 @@
    "s": {
     "titel": "Fair oder unfair?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -509,7 +684,7 @@
      "anw": "Wähle einen unfairen Versuch von oben. Was musst du ändern?",
      "loesung": "Zum Beispiel beim Boden: Auf beiden Böden das gleiche Auto verwenden. Dann ändert sich nur der Boden.",
      "niveau": 2,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -517,7 +692,7 @@
      "anw": "Schmilzt ein Eiswürfel am Fenster schneller als im Schrank? Plane einen fairen Versuch.",
      "loesung": "Zwei gleich große Eiswürfel in gleichen Schalen. Nur der Ort ist verschieden. Gleichzeitig beginnen und die Zeit messen.",
      "niveau": 3,
-     "z": 3,
+     "z": 5,
      "lin": "",
      "typ": "aufgabe"
     }

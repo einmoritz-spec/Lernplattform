@@ -117,13 +117,20 @@
      "Erzählen",
      "Vormachen"
     ],
-    "tz": [],
-    "lehrer": "Stellt den Zaun aus Karton in die Mitte und die drei Figuren dahinter. Die kleine Figur sieht man kaum.\nErzählt „Am Zirkuszaun“ (Notizen).\nPrüft mit den Kindern: „Wessen Augen schauen über den Zaun?“\nLegt drei gleiche Kisten daneben und sagt: „Es gibt genau drei. Verteilt sie noch nicht laut. Denkt nach.“",
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt den Zaun aus Karton in die Mitte und die drei Figuren dahinter. Die kleine Figur sieht man kaum.\nErzählt „Am Zirkuszaun“ .\nPrüft mit den Kindern: „Wessen Augen schauen über den Zaun?“\nLegt drei gleiche Kisten daneben und sagt: „Es gibt genau drei. Verteilt sie noch nicht laut. Denkt nach.“",
     "kinder": "Hören zu.\nStellen fest: „Tarek sieht schon, Jette und Nuri nicht.“\nÜberlegen still, wohin sie die Kisten stellen würden.",
     "medien": [
      {
       "typ": "frei",
       "name": "Zaun aus Karton (30 cm), 3 Pappfiguren (40, 30, 20 cm), 3 gleich große Kisten (je 10 cm)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geschichte"
      }
     ],
     "kommentar": "Die Geschichte macht aus der abstrakten Frage nach Gerechtigkeit ein Problem, das man sehen und anfassen kann. Die Denkzeit verhindert, dass die schnellste Stimme die Lösung vorgibt."
@@ -148,6 +155,16 @@
      {
       "typ": "frei",
       "name": "12 Legeblätter mit 36 Figurenstreifen und 36 Kistenkärtchen, Zusatzkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zusatzkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösung"
      }
     ],
     "kommentar": "Jedes Paar handelt selbst, statt einem Modell zuzusehen. Die Zahlen sind so gewählt, dass nur die Verteilung nach Bedarf alle sehen lässt, „jedem eine“ aber trotzdem gerecht klingt. Daraus entsteht die Streitfrage.",
@@ -159,6 +176,16 @@
      "Fertig, wenn ihr einen Grund nennen könnt.",
      "Prüft: Wessen Augen sind über der Zaunlinie?",
      "Kisten legen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Kisten, schiebt die Figuren nach oben und schaut nach jedem Versuch, wessen Augen über der Zaunlinie sind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht mit „jedem eine Kiste“ und bearbeitet die Zusatzkarte."
+     }
     ]
    },
    {
@@ -180,6 +207,11 @@
      {
       "typ": "frei",
       "name": "große Figuren, Kisten, Redestein, Plakat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortspeicher"
      }
     ],
     "kommentar": "Beide Antworten bekommen Platz und werden an derselben Probe gemessen. So erarbeiten die Kinder selbst den Unterschied zwischen dem Gleichen und dem, was zum Mitmachen nötig ist."
@@ -201,8 +233,9 @@
     "kinder": "Lesen oder hören die Fallkarte und verteilen die Rollen.\nSpielen: „Das ist unfair, ich will auch eine Rampe!“ und antworten „Ole braucht sie, damit er hineinkommt. Du kommst auch so hinein.“\nTauschen die Rollen.\nZeigen ihr Spiel der zweiten Gruppe und prüfen, ob ein Grund genannt wird.\nWer fertig ist, liest die Zusatzfrage.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "8 Fallkarten (4 Fälle doppelt)"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fallkarten"
      },
      {
       "typ": "werkz",
@@ -219,6 +252,16 @@
      "Fertig, wenn jedes Kind einmal erklärt hat.",
      "Die zweite Gruppe prüft: Kam ein Grund vor?",
      "Rollenspiel zum Fall"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spielt das fragende Kind und das Kind mit Hilfe und erklärt mit dem Satz auf dem Streifen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt ohne Satzstreifen und nennt nach dem Spiel etwas, das alle gleich bekommen sollen."
+     }
     ]
    },
    {
@@ -241,15 +284,20 @@
     "kinder": "Ergänzen den Satz allein.\nLegen ihre Karte ins Gedankenbild, zum Beispiel „… alle mitmachen können“ oder „… jeder gleich viel bekommt“.\nNennen einen Gedanken, der neu ist.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Gedankenkarten"
+     },
+     {
       "typ": "frei",
-      "name": "24 Gedankenkarten, großes Plakat"
+      "name": "großes Plakat"
      }
     ],
     "kommentar": "Jedes Kind kommt zu einem eigenen Urteil und darf auch bei „gleich viel“ bleiben. Das Gedankenbild hält die Vielfalt der Antworten fest und kann in späteren Stunden ergänzt werden."
    }
   ],
-  "material": "Lehrkraft: Zaun aus Karton (30 cm hoch), 3 Pappfiguren mit Augen oben (Tarek 40 cm, Jette 30 cm, Nuri 20 cm), 3 Kisten oder Schuhkartons (je 10 cm hoch), Redestein, Plakat\nJe Paar (12): 1 Legeblatt A4 mit Bodenlinie unten und Zaunlinie genau 6 cm darüber; 3 Figurenstreifen mit Augen ganz oben (Tarek 8 cm, Jette 6 cm, Nuri 4 cm); 3 Kistenkärtchen 2 mal 2 cm\nZusatzkarte (Erweitert): „Gibt es noch eine Verteilung, bei der alle zuschauen können? Und wann sollen alle genau das Gleiche bekommen?“\n8 Fallkarten, jeder Fall zweimal, mit kleiner Zeichnung:\n– A: „Ole sitzt im Rollstuhl. An der Treppe zur Turnhalle wird eine Rampe gebaut.“\n– B: „Kim sieht die Tafel nur unscharf. Kim bekommt eine Brille und einen Platz vorn.“\n– C: „Samiras Arm ist im Gips. Sie bekommt beim Schreiben mehr Zeit.“\n– D: „Deniz ist neu und spricht noch wenig Deutsch. Er bekommt Bildkarten.“\nJede Fallkarte unten: „… braucht das, damit … mitmachen kann.“\n24 Gedankenkarten „Gerecht ist, wenn …“; Wortspeicher an der Tafel: gleich, brauchen, mitmachen, teilen, helfen, alle\nBasis: Legeblatt, Fallkarte mit Bild, Satzanfänge. Erweitert: zusätzlich die Zusatzkarte.",
-  "notizen": "Didaktischer Schwerpunkt\n– Gleich behandeln und gerecht behandeln sind nicht immer dasselbe: Manche brauchen etwas anderes, um mitmachen zu können.\n– Offenes Nachdenken: „Jedem eine“ nicht als dumm abtun. Es ist oft richtig, zum Beispiel bei der Stimme bei einer Abstimmung.\nText zum Vorlesen: Am Zirkuszaun\n– „Heute probt der Zirkus auf der Wiese. Ringsum steht ein Bretterzaun. Tarek, Jette und Nuri wollen zuschauen. Tarek ist groß und schaut schon drüber. Jette sieht nur Bretter. Nuri sieht auch nur Bretter, und zwar viel weiter unten. Am Zaun liegen drei Kisten.“\nLösung des Legebilds\n– Jedem eine Kiste: Tarek und Jette sehen, Nuri nicht.\n– Tarek keine, Jette eine, Nuri zwei: Alle sehen. Mit drei Kisten ist das die einzige Verteilung, bei der alle sehen.\n– Gleich hoch wie der Zaun heißt: Die Augen sind noch verdeckt.\nMögliche Antworten zu den Gegenbeispielen\n– Alle bekommen dasselbe: jede Stimme bei der Klassenwahl, die Einladung zum Ausflug, die Zeit in der Hofpause.\nDifferenzierung\n– Basis: mit Figuren zeigen statt erklären, Satzanfang, Gedankenkarte malen.\n– Erweitert: Zusatzkarte, im Gespräch auf den Grund eines anderen Kindes antworten, Gegenbeispiel.\nSensibler Umgang\n– Keine Kinder der Klasse als Beispiel nennen. Berichte über eigene Hilfen sind freiwillig.\n– Trägt ein Kind der Klasse selbst eine Brille oder einen Gips, wählt es seine Rolle selbst.\n– Ablehnende Sätze wie „Das ist trotzdem unfair“ ernst nehmen und nach dem Grund fragen.\nWenn die Zeit knapp wird\n– Das Zeigen vor der zweiten Gruppe entfällt. Die Gedankenkarten werden nur gemalt oder mit einem Wort beschriftet.",
+  "material": "Zaun aus Karton, 3 Pappfiguren, 3 Kisten oder Schuhkartons, Redestein, großes Plakat\nJe Paar: Legeblatt A4, 3 Figurenstreifen, 3 Kistenkärtchen",
+  "notizen": "Plan B\n– Zeit knapp: das Zeigen vor der zweiten Gruppe entfällt, die Gedankenkarten werden nur gemalt oder mit einem Wort beschriftet.\n– Kein Karton: Zaun und Figuren an die Tafel zeichnen, Kisten als Haftzettel.\nErwartete Ergebnisse\n– Lösung zum Legebild auf dem eigenen Blatt. „Gleich viel“ darf als Gedanke stehen bleiben.\nOrganisation\n– Keine Kinder der Klasse als Beispiel. Berichte über eigene Hilfen sind freiwillig.\n– Sätze wie „Das ist trotzdem unfair“ ernst nehmen und nach dem Grund fragen.",
   "sachanalyse": "Dazugehören\n– Inklusion heißt, dass alle dazugehören können [[hlink]]\n– Niemand soll in Schule, Arbeit oder Freizeit benachteiligt sein [[hlink]]\n– In der Schule lernen Kinder mit und ohne Behinderung gemeinsam in einer Klasse [[bpbau]]\n\nBarrierefreiheit\n– Menschen mit Behinderung sollen Gebäude, Verkehrsmittel, Geräte und Informationen ohne besondere Erschwernis und grundsätzlich ohne fremde Hilfe nutzen können [[bgg4]]\n– Hilfsmittel dürfen sie dabei benutzen [[bgg4]]\n\nWerte und Rechte\n– Niemand darf wegen seiner Behinderung benachteiligt werden [[gg3]]\n– Die Würde jedes Menschen ist unantastbar [[gg13]]\n– Gleichheit, Respekt und Solidarität gehören zu den Werten demokratischen Zusammenlebens [[lpslsa26 28]]",
   "lernvoraussetzungen": "Die Kinder kennen aus dem Alltag Streit darüber, ob etwas gerecht ist, etwa beim Teilen. Sie haben Gesprächsregeln im Kreis angebahnt und können zu zweit etwas ausprobieren.",
   "lv": {
@@ -322,6 +370,171 @@
    "Der Schüler kann im Kreisgespräch in verständlichen Sätzen die eigene Meinung zur Verteilung begründen.",
    "Der Schüler kann an einem Beispiel aus der Schule in eigenen Worten erklären, warum eine Hilfe für ein Kind nicht unfair für die anderen ist.",
    "Der Schüler kann auf einer eigenen Gedankenkarte mit Wort oder Bild einen Satz „Gerecht ist, wenn …“ ergänzen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geschichte „Am Zirkuszaun“",
+    "art": "text",
+    "text": "Heute probt der Zirkus auf der Wiese. Ringsum steht ein Bretterzaun.\nTarek, Jette und Nuri wollen zuschauen.\nTarek ist groß und schaut schon drüber.\nJette sieht nur Bretter.\nNuri sieht auch nur Bretter, und zwar viel weiter unten.\nAm Zaun liegen drei Kisten."
+   },
+   {
+    "id": "k2",
+    "name": "Fallkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Ole sitzt im Rollstuhl. An der Treppe wird eine Rampe gebaut.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='42' cy='56' r='18'/><circle cx='44' cy='14' r='7'/><path d='M42 24v22h20l10 20h8M42 32h18'/></svg>"
+     },
+     {
+      "v": "Kim sieht die Tafel unscharf. Kim bekommt eine Brille und sitzt vorn.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='28' cy='42' r='17'/><circle cx='72' cy='42' r='17'/><path d='M45 40q5-5 10 0M11 40l-6-10M89 40l6-10'/></svg>"
+     },
+     {
+      "v": "Samiras Arm ist im Gips. Sie bekommt beim Schreiben mehr Zeit.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='16' r='9'/><path d='M50 26v30M50 56l-12 20M50 56l12 20M50 34l-22 14'/><path d='M50 34l20 14-18 8' stroke-width='9'/></svg>"
+     },
+     {
+      "v": "Deniz ist neu und spricht wenig Deutsch. Er bekommt Bildkarten.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 10h72v60H14z'/><circle cx='34' cy='30' r='8'/><path d='M54 24l24 20M54 44h24M22 60l16-14 14 14'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zusatzkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Gibt es noch eine Verteilung, bei der alle sehen? Wann sollen alle genau das Gleiche bekommen?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wortspeicher",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "gleich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "brauchen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "mitmachen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "teilen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "helfen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "… braucht das, damit … mitmachen kann.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Gedankenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Gerecht ist, wenn …",
+      "r": "",
+      "bild": "malen",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Lösung zum Legebild (nur Lehrkraft)",
+    "art": "text",
+    "text": "Jedem eine Kiste: Tarek und Jette sehen, Nuri nicht.\nTarek keine, Jette eine, Nuri zwei: Alle sehen. Mit drei Kisten ist das die einzige Verteilung, bei der alle sehen.\nAugen genau auf Zaunhöhe heißt: Die Augen sind noch verdeckt.\n\nAlle bekommen dasselbe zum Beispiel bei: jeder Stimme bei der Klassenwahl, der Einladung zum Ausflug, der Hofpause."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Fangen mit Gips",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Erzählt: „Unsere Gruppe will Fangen spielen. Ein Kind hat einen Gips am Bein und kann nicht rennen. Wie ändert ihr das Spiel, damit alle mitmachen?“\nFragt: „Ist die neue Regel für die anderen unfair?“",
+   "kinder": "Erfinden in der Dreiergruppe eine Regel, zum Beispiel „Alle dürfen nur gehen“ oder „Das Kind ruft, wen es fangen lässt“.\nPrüfen: Macht das Spiel noch allen Spaß, und kann jedes Kind gewinnen?",
+   "medien": [],
+   "kommentar": "Aus dem Erklären wird Gestalten: Die Kinder verändern eine Regel für alle, statt nur einem Kind etwas zu geben. Lohnt sich, wenn die Rollenspiele schnell gehen."
+  },
+  "dida": {
+   "exemplar": "Die drei Kinder am Zaun stehen für alle Lagen, in denen gleiche Gaben ungleiche Möglichkeiten lassen. Brille, Rampe oder mehr Zeit beim Schreiben folgen demselben Gedanken.",
+   "gegenwart": "Zweitklässler streiten täglich darum, ob etwas gerecht ist: beim Verteilen, beim Drankommen, bei Ausnahmen für einzelne. „Warum darf die das und ich nicht?“ ist eine Frage, die sie selbst stellen.",
+   "zukunft": "Barrierefreiheit, Kinderrechte und das Zusammenleben in Gemeinde und Staat greifen die Frage wieder auf. Wer Bedarf und Gleichheit unterscheiden kann, versteht später, warum Regeln Ausnahmen kennen.",
+   "struktur": "Gerechtigkeit lässt sich an verschiedenen Maßstäben messen: alle gleich viel oder jedes so viel, wie es zum Mitmachen braucht. Welcher passt, hängt davon ab, was erreicht werden soll, hier: dass alle sehen.",
+   "zugang": "Eine Figur sieht schon, zwei nicht, und es gibt genau drei Kisten. Das Problem lässt sich anfassen und am Ergebnis prüfen: Schaut ein Kopf über die Linie oder nicht?",
+   "bildung": "Die Kinder erfahren, dass über Gerechtigkeit mit Gründen gestritten werden kann und dass man seine Meinung ändern darf. Sie erleben, dass Hilfe für ein Kind niemandem etwas wegnehmen muss.",
+   "reduktion": "Ein Zaun, drei Größen, drei Kisten. Knappheit, Verdienst und Verabredungen als weitere Maßstäbe bleiben weg. „Gleich“ und „gerecht“ werden nicht definiert, sondern an diesem Fall unterschieden. Offen bleibt, dass gleiche Verteilung oft richtig ist.",
+   "lernaufgabe": "„Verteilt die drei Kisten so, wie ihr es gerecht findet, und merkt euch euren Grund.“ Die Aufgabe hat zwei naheliegende Antworten. Weil sie verschiedene Folgen am Zaun haben, müssen die Kinder sagen, worauf es ihnen ankommt.",
+   "methodik": "Erst handelt jedes Paar mit eigenem Legebild, dann wird gesprochen, sonst folgt die Klasse der ersten Stimme. Zaun und Figuren statt eines Textes, weil die Probe mit den Augen für alle gleich ist. Die Fälle aus der Schule folgen dem Streitgespräch und prüfen, ob der Gedanke übertragen wird.",
+   "diff": "Alle legen, sprechen, spielen und schreiben oder malen einen Gedanken. Basis prüft durch Ausprobieren und nutzt Satzanfänge. Erweitert vergleicht Verteilungen und nennt ein Gegenbeispiel. Die Lehrkraft gibt die Zusatzkarte, sobald ein Paar seine Lösung mit den Augenhöhen begründet.",
+   "schwierig": "„Jedem eine, sonst ist es unfair“: nicht abtun, sondern fragen, was Nuri dann sieht. „Tarek bekommt ja nichts“: fragen, was ihm fehlt. Im Rollenspiel wird ein Kind wegen seiner Hilfe geärgert: stoppen, Rolle ablegen lassen, über die Figur statt über Kinder sprechen.",
+   "momente": "Am Legebild zeigt sich, ob ein Paar nach dem Ergebnis prüft oder nur abzählt. Im Kreis ist zu hören, ob ein Kind auf einen Grund antwortet. Im Spiel zeigt sich, ob die Erklärung „damit … mitmachen kann“ einen Zweck nennt."
+  },
+  "vorher": [
+   {
+    "t": "Zaun (30 cm), Pappfiguren (40, 30, 20 cm, Augen ganz oben) und 3 Kisten (10 cm) bauen und ausprobieren",
+    "tage": 5
+   },
+   {
+    "t": "12 Legeblätter zeichnen (Zaunlinie 6 cm über dem Boden), Figurenstreifen (8, 6, 4 cm) und Kistenkärtchen (2 × 2 cm) schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Fallkarten, Zusatzkarten, Wortstreifen und Gedankenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Gruppen zu dritt überlegen, Kinder mit eigener Hilfe die Rolle selbst wählen lassen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": []

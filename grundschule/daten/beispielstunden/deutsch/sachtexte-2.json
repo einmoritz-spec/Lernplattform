@@ -12,22 +12,22 @@
     "sach",
     "methode"
    ],
-   "kb": "Lesen",
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "Gebrauchstexte unter Anleitung lesen, verstehen und danach handeln, z. B. Bastelanleitungen, Notizen, Postkarten, kleine Briefe, Lückentexte"
+    "id": "th26-d-mediennutzen",
+    "t": "komplexe Arbeits- und Gebrauchsanweisungen (z. B. Rezepte, Spielregeln, Handlungsanweisungen) lesen, die zentralen Schritte erschließen und danach handeln"
    }
   },
-  "grobziel2": "Mit einem anleitenden Text handelnd arbeiten und ihn durch einen eigenen Tipp verbessern",
+  "grobziel2": "Einen Hinweis zu einer Anleitung verständlich für andere Leser formulieren",
   "grobMeta2": {
    "th": [
     "methode",
     "sozial"
    ],
-   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "kb": "Schreiben",
    "quelle": {
-    "id": "th26-d-mediennutzen",
-    "t": "mit Texten unterschiedlicher Textsorten handlungs- und produktionsorientiert arbeiten"
+    "id": "th26-d-10",
+    "t": "adressatengerecht formulieren"
    }
   },
   "kinderziel": "Heute falten wir eine Katze, und nur der Text sagt uns, wie.",
@@ -65,7 +65,7 @@
      "selbst"
     ],
     "ab": "II",
-    "kb": "Lesen",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
     "diff": {
      "an": true,
      "basis": "ein Schritt nach dem anderen, fertige Schritte abdecken",
@@ -109,7 +109,7 @@
      "sach"
     ],
     "ab": "III",
-    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "kb": "Schreiben",
     "diff": {
      "an": true,
      "basis": "mit dem Satzanfang „Achtung bei Schritt …“ und einem Wort aus dem Wortspeicher",
@@ -126,7 +126,7 @@
     ],
     "ort": "Halbkreis",
     "methoden": [
-     "Stummer Impuls",
+     "Brainstorming",
      "Unterrichtsgespräch"
     ],
     "tz": [
@@ -142,6 +142,11 @@
      {
       "typ": "frei",
       "name": "zugeklapptes Anleitungsblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild: Fragen, Satzanfang, Wortspeicher"
      }
     ],
     "kommentar": "Das fertige Ergebnis gibt dem Lesen ein Ziel. Die Kinder wissen vorab, wozu sie jedes Wort brauchen, und bringen ihre Erwartungen an eine Anleitung mit.",
@@ -162,7 +167,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt Blatt A an die meisten, Blatt B an die sicheren Leser aus. Erklärt das Wort Knick an einem Papier.\nSagt: „Lies erst allein. Unterstreiche ein Wort, das dir sagt, welches Bild passt.“\nLässt zu zweit vergleichen: „Welches Wort hat euch geholfen?“ Bei Uneinigkeit: beide lesen den Schritt laut.\nGeht herum. Sagt Blatt-B-Kindern: „Erst ordnen, dann die Bilder aufklappen.“",
+    "lehrer": "Teilt Blatt A an die meisten, Blatt B an die sicheren Leser aus und lässt nur mit einem Kind vom selben Blatt vergleichen. Erklärt das Wort Knick an einem Papier.\nSagt: „Lies erst allein. Unterstreiche ein Wort, das dir sagt, welches Bild passt.“\nLässt zu zweit vergleichen: „Welches Wort hat euch geholfen?“ Bei Uneinigkeit: beide lesen den Schritt laut.\nGeht herum. Sagt Blatt-B-Kindern: „Erst ordnen, dann die Bilder aufklappen.“",
     "kinder": "Sehen sich die Überschrift und die Bilder an.\nLesen und schreiben Buchstaben (Blatt A) oder Zahlen (Blatt B) und unterstreichen Wörter wie „linke“, „oben“, „um“.\nVergleichen mit dem Nachbarkind und begründen mit dem Wort.\nBlatt B prüft danach mit den Bildern und verbessert.",
     "medien": [
      {
@@ -174,6 +179,11 @@
       "typ": "blatt",
       "ref": "b2",
       "name": "Faltkatze B"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "So geht die Katze und Lösungen"
      }
     ],
     "kommentar": "Vor dem Falten wird geklärt, was jeder Satz meint. Wer Bild und Text vergleicht, merkt Missverständnisse, solange noch nichts geknickt ist.",
@@ -186,6 +196,16 @@
      "Fertig, wenn alle fünf Schritte einen Buchstaben oder eine Zahl haben.",
      "Ihr vergleicht zu zweit und lest bei Streit den Satz laut.",
      "Ordnet Text und Bild."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt Blatt A: Die Schritte stehen in der richtigen Reihenfolge, zu jedem wird der Bildbuchstabe geschrieben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt Blatt B, knickt die Bilder nach hinten, nummeriert die Schritte und klappt erst dann die Bilder zum Prüfen auf."
+     }
     ]
    },
    {
@@ -264,10 +284,6 @@
       "typ": "blatt",
       "ref": "b2",
       "name": "Faltkatze B"
-     },
-     {
-      "typ": "frei",
-      "name": "Tafel mit Fragen und Wortspeicher"
      }
     ],
     "kommentar": "Der Fehler wird zum Material: Wer die Stelle findet, hat den Text genau mit dem Ergebnis abgeglichen. Der Tipp ergänzt die Anleitung für andere Leser.",
@@ -313,9 +329,9 @@
     "kommentarAp": "Die Katzen werden gezeigt, ohne sie zu bewerten. Jeder Tipp, der vorgelesen wird, ist eine Anerkennung."
    }
   ],
-  "material": "Je Kind: Blatt „Faltkatze A“ (Basis, etwa 18 Kinder) oder „Faltkatze B“ (Erweitert, etwa 6 Kinder), 2 Blätter weißes oder farbiges Faltpapier 15 mal 15 cm (48 Stück, dazu 10 Reserve)\nBleistift, Buntstifte; 1 fertige Faltkatze; Blatt A vergrößert (A3); Klebestreifen\nTafel: „Wie hast du gestockt?“, Satzanfang „Achtung bei Schritt …!“, Wortspeicher Ecke, Spitze, Mitte, links, rechts, sonst\nWerkzeug der App: Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Anleitung liest man Schritt für Schritt, gleicht mit dem Bild ab und prüft am Ergebnis.\n– Die Katze vorher selbst einmal genau nach Blatt A falten. Beim Kopieren darauf achten, dass die Bilder gut zu erkennen sind.\nSo geht die Katze\n– Ecke auf Ecke zum Dreieck (lange Kante unten). Obere Spitze (beide Lagen) bis zur Mitte der unteren Kante. Linke und rechte Ecke ab diesem Punkt schräg nach oben, sodass zwei Ohren über die obere Kante schauen. Umdrehen und Gesicht malen.\nLösungen\n– Blatt A: Schritt 1 Bild B, Schritt 2 Bild D, Schritt 3 Bild A, Schritt 4 Bild E, Schritt 5 Bild C\n– Blatt B, Reihenfolge der Zeilen von oben: 4, 2, 5, 1, 3\n– Bild E zeigt den Stand vor Schritt 4, Bild C die fertige Katze.\nDifferenzierung\n– Basis (Blatt A): Schritte sind schon in der richtigen Reihenfolge, ein Bild je Schritt; fertige Schritte mit einem Papierstreifen abdecken.\n– Erweitert (Blatt B): erst ohne Bilder ordnen; später einem Kind einen Schritt nur mit Worten erklären.\n– Sprache: Ecke, Spitze, Kante und Knick vorab am Papier zeigen. Wer motorisch Mühe hat, bekommt ein größeres Papier (20 mal 20 cm).\nWenn die Zeit knapp wird\n– Gesicht zu Hause malen; der Warnhinweis wird nur mündlich gesagt.",
-  "sachanalyse": "Anleitungen als Sachtexte\n– Instruierende Sachtexte wie die Spielanleitung unterscheidet man von informierenden und regulierenden Texten [[kmkdp22 18]]\n– Kinder schreiben auch selbst Anleitungen und Rezepte [[kmkdp22 15]]\n– Ein Beispiel ist die Faltanleitung „Eine Katze falten“ mit Textabschnitten zu den Bildern [[rsl rsl:2]]\n– Zu solchen Texten passt die Frage nach der Textart: Anleitung, Anzeige oder Rezept [[rsl 18–21, 28–29]]\nLesen in Schritten\n– Vor dem Lesen helfen Überschrift, Erwartungen, Bilder und Fragen an den Text [[lpdth26 25]]\n– Während des Lesens markieren Kinder Schlüsselwörter, gliedern Sinnabschnitte und klären unbekannte Wörter [[lpdth26 25]]\n– Abbildungen helfen, sich in einem Text zu orientieren [[lpdlsa26 28]]\nWeiterarbeiten\n– Inhalte aus Sachtexten lassen sich in eine andere Textform überführen [[lpdlsa26 30]]",
+  "material": "Je Kind: Blatt „Faltkatze A“ (etwa 18 Kinder) oder „Faltkatze B“ (etwa 6 Kinder)\n60 Blätter Faltpapier 15 mal 15 cm, 5 Blätter 20 mal 20 cm\nJe Kind Bleistift und Buntstifte\n1 fertige Faltkatze, Blatt A vergrößert (A3), Klebestreifen\nTimer der App",
+  "notizen": "Plan B\n– Zeit knapp: Gesicht später malen, den Tipp nur mündlich sagen.\n– Viele stocken am selben Schritt: kurz anhalten, den Satz gemeinsam lesen und jedes Wort mit dem Finger am Papier zeigen, ohne vorzufalten.\nErwartete Ergebnisse\n– Häufige Fehler: nur eine Spitze in Schritt 2, Knick in Schritt 3 nicht ab der Mitte.\nOrganisation\n– Wer motorisch Mühe hat, bekommt das größere Papier.\n– Verknickte Katzen nicht wegwerfen, sie werden beim Vergleichen gebraucht.",
+  "sachanalyse": "Anleitungen als Sachtexte\n– Instruierende Sachtexte wie die Spielanleitung unterscheidet man von informierenden und regulierenden Texten [[kmkdp22 18]]\n– Kinder schreiben auch selbst Anleitungen und Rezepte [[kmkdp22 15]]\n– Ein Beispiel ist die Faltanleitung „Eine Katze falten“ mit Textabschnitten zu den Bildern [[rsl rsl:2]]\n– Zu solchen Texten passt die Frage nach der Textart: Anleitung, Anzeige oder Rezept [[rsl 18–21, 28–29]]\nLesen in Schritten\n– Vor dem Lesen helfen Überschrift, Erwartungen, Bilder und Fragen an den Text [[lpdth26 25]]\n– Während des Lesens markieren Kinder Schlüsselwörter, gliedern Sinnabschnitte und schlagen unbekannte Wörter nach [[lpdth26 25]]\n– Abbildungen helfen, sich in einem Text zu orientieren [[lpdlsa26 28]]\nWeiterarbeiten\n– Inhalte aus Sachtexten lassen sich in eine andere Textform überführen [[lpdlsa26 30]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sätze mit Verstehen, noch nicht alle flüssig. Ecke auf Ecke falten und den Knick mit dem Finger glattstreichen kennen sie aus dem Werken. Links, rechts, oben und unten verwenden sie mit gelegentlichen Verwechslungen.",
   "lv": {
    "vw": [
@@ -387,7 +403,72 @@
    "Die Schülerinnen und Schüler können nur mit Text und Bildern Schritt für Schritt eine Faltkatze falten.",
    "Die Schülerinnen und Schüler können im Vergleich mit einem Partnerkind genau die Stelle, an der das Falten schwierig war, benennen.",
    "Die Schülerinnen und Schüler können zur schwierigsten Stelle hilfreich für andere Leser einen Warnhinweis schreiben."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild: Fragen, Satzanfang, Wortspeicher",
+    "art": "text",
+    "text": "In einer Anleitung steht:\nwas ich brauche · die Reihenfolge · wohin ich falte\n\nBei welchem Schritt hast du gestockt?\nWelches Wort war schwer?\n\nAchtung bei Schritt … !\nEcke · Spitze · Mitte · links · rechts · sonst"
+   },
+   {
+    "id": "k2",
+    "name": "So geht die Katze und Lösungen",
+    "art": "text",
+    "text": "Papier so legen, dass eine Ecke zu dir zeigt.\n1. Untere Ecke auf obere Ecke: Dreieck, lange Kante unten.\n2. Beide oberen Spitzen nach unten bis zur unteren Kante.\n3. Linke Ecke schräg nach oben, Knick ab der Mitte der unteren Kante. Das Ohr schaut oben heraus.\n4. Rechte Ecke genauso.\n5. Umdrehen und Gesicht malen.\n\nBlatt A: 1 B, 2 D, 3 A, 4 E, 5 C\nBlatt B, Zeilen von oben: 4, 2, 5, 1, 3\nBild E zeigt den Stand vor Schritt 4, Bild C die fertige Katze."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Die Katze selbst genau nach Blatt A falten und die fertige Katze aufheben",
+    "tage": 2
+   },
+   {
+    "t": "Blätter kopieren und prüfen, ob die Faltbilder gut zu erkennen sind; Blatt A auf A3 vergrößern",
+    "tage": 1
+   },
+   {
+    "t": "Quadratisches Faltpapier abzählen, auch einige Blätter 20 mal 20 cm",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Blind falten nach Ansage",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Ein Kind liest einen Schritt vor, das andere faltet mit neuem Papier und sieht das Blatt nicht. Dann tauscht ihr.“",
+   "kinder": "Lesen Schritt für Schritt vor und warten, bis gefaltet ist.\nDas faltende Kind fragt nach, wenn ein Wort nicht reicht.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Blatt Faltpapier"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Tipp früh geschrieben ist. Ohne Bilder zeigt sich, ob die Wörter allein genügen.",
+   "kommentarAp": "Beide haben eine Rolle und sind aufeinander angewiesen."
+  },
+  "dida": {
+   "exemplar": "Die Faltanleitung steht für alle Texte, nach denen man handelt, wie Rezept oder Spielregel. Ihre Schritte lassen sich nicht vertauschen, und am Ergebnis zeigt sich sofort, ob richtig gelesen wurde.",
+   "gegenwart": "Kinder dieser Klasse bauen nach Bildplänen, backen mit und lernen Spielregeln meist durch Zuschauen. Den Satz daneben überspringen sie oft. Bei der Katze reicht das Bild nicht, weil es nicht zeigt, wo ein Knick beginnt.",
+   "zukunft": "Ab Klasse 3 folgen Versuchsanleitungen und Rezepte mit mehr Schritten und Mengen. Die Gewohnheit, einen Schritt zu lesen, auszuführen und zu vergleichen, trägt dort weiter.",
+   "struktur": "Jeder Schritt nennt, was bewegt wird und wohin. Die Reihenfolge ist zwingend, weil jeder Schritt die Form vom vorigen braucht. Wörter wie „linke“, „beide“ und „genauso“ entscheiden über das Ergebnis.",
+   "zugang": "Eine fertige Katze steht auf dem Tisch und die Lehrkraft verrät nichts. Der Wunsch, selbst eine zu haben, führt in den Text. Beim Falten spüren die Kinder an den Ohren, ob sie ein Wort richtig verstanden haben.",
+   "reduktion": "Die Anleitung hat fünf Schritte und kurze Sätze. Materialliste, Faltzeichen und Fachwörter des Faltens bleiben weg. Das ist vertretbar, weil nur ein Papier gebraucht wird und die Bilder die Knicklinien zeigen.",
+   "methodik": "Text und Bild werden zugeordnet, bevor gefaltet wird, denn ein falscher Knick lässt sich schwer zurücknehmen. Gefaltet wird allein, damit niemand einfach nachahmt. Die Lehrkraft verweist bei Fragen auf den Satz und faltet nicht vor.",
+   "diff": "Alle falten nach dem Text und schreiben einen Tipp. Basis hat Blatt A mit geordneten Schritten und darf fertige Schritte abdecken. Erweitert hat Blatt B und ordnet zuerst ohne Bilder. Die Lehrkraft teilt Blatt B an Kinder aus, die kurze Aufträge ohne Vorlesen erledigen, und klappt bei Bedarf die Bilder früher auf.",
+   "schwierig": "In Schritt 2 wird nur eine Lage gefaltet: den Satz noch einmal lesen und auf „beide“ zeigen lassen. Der Knick in Schritt 3 beginnt am Rand: die Mitte der unteren Kante mit dem Finger suchen lassen. Ein Kind will aufgeben: neues Papier geben und bei dem letzten Schritt weitermachen, der gelungen war."
+  }
  },
  "blaetter": [
   {
@@ -396,7 +477,8 @@
    "s": {
     "titel": "So faltest du die Katze",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -420,7 +502,7 @@
       ],
       [
        "2",
-       "Falte die obere Spitze nach unten bis zur Kante.",
+       "Falte beide oberen Spitzen zusammen nach unten bis zur Kante.",
        "[D]"
       ],
       [
@@ -452,7 +534,7 @@
     {
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMzAwIj48c3R5bGU+LnB7c3Ryb2tlOiMyMjI7c3Ryb2tlLXdpZHRoOjIuMjtzdHJva2UtbGluZWpvaW46cm91bmR9LmR7c3Ryb2tlOiMyMjI7c3Ryb2tlLXdpZHRoOjI7c3Ryb2tlLWRhc2hhcnJheTo2IDR9Lnd7c3Ryb2tlOiMyMjI7c3Ryb2tlLXdpZHRoOjEuNH10ZXh0e2ZvbnQ6Ym9sZCAyMnB4IEFyaWFsfXJlY3R7ZmlsbDpub25lO3N0cm9rZTojOTk5fTwvc3R5bGU+PHJlY3QgeD0iMTIiIHk9IjMiIHdpZHRoPSIyMDYiIGhlaWdodD0iMTQ0IiByeD0iOCIvPjx0ZXh0IHg9IjIyIiB5PSIyNyI+QTwvdGV4dD48cG9seWdvbiBwb2ludHM9IjMzLDExMiAxOTcsMTEyIDE1Niw3MSA3NCw3MSIgZmlsbD0iI2ZmZTNiMCIgY2xhc3M9InAiLz48cG9seWdvbiBwb2ludHM9Ijc0LDcxIDE1Niw3MSAxMTUsMTEyIiBmaWxsPSIjZmZmM2RjIiBjbGFzcz0icCIvPjxsaW5lIHgxPSIxMTUiIHkxPSIxMTIiIHgyPSI2MyIgeTI9IjgyIiBjbGFzcz0iZCIvPjxwYXRoIGQ9Ik0zNyAxMDhRMzMgNTAgNzIgNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFkNWZiZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBvbHlnb24gcG9pbnRzPSI3Miw0MiA2MSwzOSA2Myw0OSIgZmlsbD0iIzFkNWZiZiIvPjxyZWN0IHg9IjIyNyIgeT0iMyIgd2lkdGg9IjIwNiIgaGVpZ2h0PSIxNDQiIHJ4PSI4Ii8+PHRleHQgeD0iMjM3IiB5PSIyNyI+QjwvdGV4dD48cG9seWdvbiBwb2ludHM9IjI3Miw3NiAzMzAsMTggMzg4LDc2IDMzMCwxMzQiIGZpbGw9IiNmZmUzYjAiIGNsYXNzPSJwIi8+PGxpbmUgeDE9IjI3MiIgeTE9Ijc2IiB4Mj0iMzg4IiB5Mj0iNzYiIGNsYXNzPSJkIi8+PHBhdGggZD0iTTMzMCAxMjhRMzcxIDc2IDMzMyAyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQ1ZmJmIiBzdHJva2Utd2lkdGg9IjMiLz48cG9seWdvbiBwb2ludHM9IjMzMywyNyAzMzUsMzggMzQzLDMyIiBmaWxsPSIjMWQ1ZmJmIi8+PHJlY3QgeD0iNDQyIiB5PSIzIiB3aWR0aD0iMjA2IiBoZWlnaHQ9IjE0NCIgcng9IjgiLz48dGV4dCB4PSI0NTIiIHk9IjI3Ij5DPC90ZXh0Pjxwb2x5Z29uIHBvaW50cz0iNTQ1LDExMiA0OTMsODIgNTA0LDQxIDUyMSw3MSA1NjksNzEgNTg2LDQxIDU5Nyw4MiIgZmlsbD0iI2ZmZTNiMCIgY2xhc3M9InAiLz48Y2lyY2xlIGN4PSI1MjciIGN5PSI4NCIgcj0iNSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjU2MyIgY3k9Ijg0IiByPSI1IiBmaWxsPSIjMjIyIi8+PHBvbHlnb24gcG9pbnRzPSI1MzksOTUgNTUxLDk1IDU0NSwxMDEiIGZpbGw9IiNlODgiIGNsYXNzPSJwIi8+PGxpbmUgeDE9IjUzNyIgeTE9IjEwMSIgeDI9IjUxMSIgeTI9Ijk2IiBjbGFzcz0idyIvPjxsaW5lIHgxPSI1MzciIHkxPSIxMDEiIHgyPSI1MTEiIHkyPSIxMDEiIGNsYXNzPSJ3Ii8+PGxpbmUgeDE9IjUzNyIgeTE9IjEwMSIgeDI9IjUxMSIgeTI9IjEwNyIgY2xhc3M9InciLz48bGluZSB4MT0iNTUzIiB5MT0iMTAxIiB4Mj0iNTc5IiB5Mj0iOTYiIGNsYXNzPSJ3Ii8+PGxpbmUgeDE9IjU1MyIgeTE9IjEwMSIgeDI9IjU3OSIgeTI9IjEwMSIgY2xhc3M9InciLz48bGluZSB4MT0iNTUzIiB5MT0iMTAxIiB4Mj0iNTc5IiB5Mj0iMTA3IiBjbGFzcz0idyIvPjxyZWN0IHg9IjExOSIgeT0iMTUzIiB3aWR0aD0iMjA2IiBoZWlnaHQ9IjE0NCIgcng9IjgiLz48dGV4dCB4PSIxMjkiIHk9IjE3NyI+RDwvdGV4dD48cG9seWdvbiBwb2ludHM9IjE0MCwyNjIgMzA0LDI2MiAyMjIsMTgwIiBmaWxsPSIjZmZlM2IwIiBjbGFzcz0icCIvPjxsaW5lIHgxPSIxODEiIHkxPSIyMjEiIHgyPSIyNjMiIHkyPSIyMjEiIGNsYXNzPSJkIi8+PHBhdGggZD0iTTIyMiAxODJRMjY3IDIxMyAyMjYgMjU3IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDVmYmYiIHN0cm9rZS13aWR0aD0iMyIvPjxwb2x5Z29uIHBvaW50cz0iMjI2LDI1NyAyMzYsMjUzIDIyOSwyNDYiIGZpbGw9IiMxZDVmYmYiLz48cmVjdCB4PSIzMzUiIHk9IjE1MyIgd2lkdGg9IjIwNiIgaGVpZ2h0PSIxNDQiIHJ4PSI4Ii8+PHRleHQgeD0iMzQ1IiB5PSIxNzciPkU8L3RleHQ+PHBvbHlnb24gcG9pbnRzPSI0MzgsMjYyIDUyMCwyNjIgNDc5LDIyMSAzOTcsMjIxIDM4NiwyMzIiIGZpbGw9IiNmZmUzYjAiIGNsYXNzPSJwIi8+PHBvbHlnb24gcG9pbnRzPSIzOTcsMjIxIDQ3OSwyMjEgNDM4LDI2MiIgZmlsbD0iI2ZmZjNkYyIgY2xhc3M9InAiLz48cG9seWdvbiBwb2ludHM9IjQzOCwyNjIgMzk3LDE5MSAzODYsMjMyIiBmaWxsPSIjZmZmM2RjIiBjbGFzcz0icCIvPjxsaW5lIHgxPSI0MzgiIHkxPSIyNjIiIHgyPSI0OTAiIHkyPSIyMzIiIGNsYXNzPSJkIi8+PHBhdGggZD0iTTUxNiAyNThRNTIwIDIwMCA0ODEgMTkyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDVmYmYiIHN0cm9rZS13aWR0aD0iMyIvPjxwb2x5Z29uIHBvaW50cz0iNDgxLDE5MiA0OTAsMTk5IDQ5MiwxODkiIGZpbGw9IiMxZDVmYmYiLz48L3N2Zz4=",
      "ratio": 0.45454545454545453,
-     "breite": 100,
+     "breite": 92,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -460,9 +542,9 @@
     },
     {
      "anw": "Schreibe einen Tipp: Achtung bei Schritt … !",
-     "loesung": "Beispiel: Achtung bei Schritt 3! Fang den Knick genau in der Mitte an, sonst wird ein Ohr zu klein.",
+     "loesung": "Achtung bei 3! Knick ab der Mitte.",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -474,7 +556,8 @@
    "s": {
     "titel": "Die Katze: Bringe die Schritte in Ordnung",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -496,7 +579,7 @@
       ],
       [
        "[2]",
-       "Falte die obere Spitze nach unten bis zur Kante."
+       "Falte beide oberen Spitzen zusammen nach unten bis zur Kante."
       ],
       [
        "[5]",
@@ -524,7 +607,7 @@
     {
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMzAwIj48c3R5bGU+LnB7c3Ryb2tlOiMyMjI7c3Ryb2tlLXdpZHRoOjIuMjtzdHJva2UtbGluZWpvaW46cm91bmR9LmR7c3Ryb2tlOiMyMjI7c3Ryb2tlLXdpZHRoOjI7c3Ryb2tlLWRhc2hhcnJheTo2IDR9Lnd7c3Ryb2tlOiMyMjI7c3Ryb2tlLXdpZHRoOjEuNH10ZXh0e2ZvbnQ6Ym9sZCAyMnB4IEFyaWFsfXJlY3R7ZmlsbDpub25lO3N0cm9rZTojOTk5fTwvc3R5bGU+PHJlY3QgeD0iMTIiIHk9IjMiIHdpZHRoPSIyMDYiIGhlaWdodD0iMTQ0IiByeD0iOCIvPjx0ZXh0IHg9IjIyIiB5PSIyNyI+QTwvdGV4dD48cG9seWdvbiBwb2ludHM9IjMzLDExMiAxOTcsMTEyIDE1Niw3MSA3NCw3MSIgZmlsbD0iI2ZmZTNiMCIgY2xhc3M9InAiLz48cG9seWdvbiBwb2ludHM9Ijc0LDcxIDE1Niw3MSAxMTUsMTEyIiBmaWxsPSIjZmZmM2RjIiBjbGFzcz0icCIvPjxsaW5lIHgxPSIxMTUiIHkxPSIxMTIiIHgyPSI2MyIgeTI9IjgyIiBjbGFzcz0iZCIvPjxwYXRoIGQ9Ik0zNyAxMDhRMzMgNTAgNzIgNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFkNWZiZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBvbHlnb24gcG9pbnRzPSI3Miw0MiA2MSwzOSA2Myw0OSIgZmlsbD0iIzFkNWZiZiIvPjxyZWN0IHg9IjIyNyIgeT0iMyIgd2lkdGg9IjIwNiIgaGVpZ2h0PSIxNDQiIHJ4PSI4Ii8+PHRleHQgeD0iMjM3IiB5PSIyNyI+QjwvdGV4dD48cG9seWdvbiBwb2ludHM9IjI3Miw3NiAzMzAsMTggMzg4LDc2IDMzMCwxMzQiIGZpbGw9IiNmZmUzYjAiIGNsYXNzPSJwIi8+PGxpbmUgeDE9IjI3MiIgeTE9Ijc2IiB4Mj0iMzg4IiB5Mj0iNzYiIGNsYXNzPSJkIi8+PHBhdGggZD0iTTMzMCAxMjhRMzcxIDc2IDMzMyAyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQ1ZmJmIiBzdHJva2Utd2lkdGg9IjMiLz48cG9seWdvbiBwb2ludHM9IjMzMywyNyAzMzUsMzggMzQzLDMyIiBmaWxsPSIjMWQ1ZmJmIi8+PHJlY3QgeD0iNDQyIiB5PSIzIiB3aWR0aD0iMjA2IiBoZWlnaHQ9IjE0NCIgcng9IjgiLz48dGV4dCB4PSI0NTIiIHk9IjI3Ij5DPC90ZXh0Pjxwb2x5Z29uIHBvaW50cz0iNTQ1LDExMiA0OTMsODIgNTA0LDQxIDUyMSw3MSA1NjksNzEgNTg2LDQxIDU5Nyw4MiIgZmlsbD0iI2ZmZTNiMCIgY2xhc3M9InAiLz48Y2lyY2xlIGN4PSI1MjciIGN5PSI4NCIgcj0iNSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjU2MyIgY3k9Ijg0IiByPSI1IiBmaWxsPSIjMjIyIi8+PHBvbHlnb24gcG9pbnRzPSI1MzksOTUgNTUxLDk1IDU0NSwxMDEiIGZpbGw9IiNlODgiIGNsYXNzPSJwIi8+PGxpbmUgeDE9IjUzNyIgeTE9IjEwMSIgeDI9IjUxMSIgeTI9Ijk2IiBjbGFzcz0idyIvPjxsaW5lIHgxPSI1MzciIHkxPSIxMDEiIHgyPSI1MTEiIHkyPSIxMDEiIGNsYXNzPSJ3Ii8+PGxpbmUgeDE9IjUzNyIgeTE9IjEwMSIgeDI9IjUxMSIgeTI9IjEwNyIgY2xhc3M9InciLz48bGluZSB4MT0iNTUzIiB5MT0iMTAxIiB4Mj0iNTc5IiB5Mj0iOTYiIGNsYXNzPSJ3Ii8+PGxpbmUgeDE9IjU1MyIgeTE9IjEwMSIgeDI9IjU3OSIgeTI9IjEwMSIgY2xhc3M9InciLz48bGluZSB4MT0iNTUzIiB5MT0iMTAxIiB4Mj0iNTc5IiB5Mj0iMTA3IiBjbGFzcz0idyIvPjxyZWN0IHg9IjExOSIgeT0iMTUzIiB3aWR0aD0iMjA2IiBoZWlnaHQ9IjE0NCIgcng9IjgiLz48dGV4dCB4PSIxMjkiIHk9IjE3NyI+RDwvdGV4dD48cG9seWdvbiBwb2ludHM9IjE0MCwyNjIgMzA0LDI2MiAyMjIsMTgwIiBmaWxsPSIjZmZlM2IwIiBjbGFzcz0icCIvPjxsaW5lIHgxPSIxODEiIHkxPSIyMjEiIHgyPSIyNjMiIHkyPSIyMjEiIGNsYXNzPSJkIi8+PHBhdGggZD0iTTIyMiAxODJRMjY3IDIxMyAyMjYgMjU3IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDVmYmYiIHN0cm9rZS13aWR0aD0iMyIvPjxwb2x5Z29uIHBvaW50cz0iMjI2LDI1NyAyMzYsMjUzIDIyOSwyNDYiIGZpbGw9IiMxZDVmYmYiLz48cmVjdCB4PSIzMzUiIHk9IjE1MyIgd2lkdGg9IjIwNiIgaGVpZ2h0PSIxNDQiIHJ4PSI4Ii8+PHRleHQgeD0iMzQ1IiB5PSIxNzciPkU8L3RleHQ+PHBvbHlnb24gcG9pbnRzPSI0MzgsMjYyIDUyMCwyNjIgNDc5LDIyMSAzOTcsMjIxIDM4NiwyMzIiIGZpbGw9IiNmZmUzYjAiIGNsYXNzPSJwIi8+PHBvbHlnb24gcG9pbnRzPSIzOTcsMjIxIDQ3OSwyMjEgNDM4LDI2MiIgZmlsbD0iI2ZmZjNkYyIgY2xhc3M9InAiLz48cG9seWdvbiBwb2ludHM9IjQzOCwyNjIgMzk3LDE5MSAzODYsMjMyIiBmaWxsPSIjZmZmM2RjIiBjbGFzcz0icCIvPjxsaW5lIHgxPSI0MzgiIHkxPSIyNjIiIHgyPSI0OTAiIHkyPSIyMzIiIGNsYXNzPSJkIi8+PHBhdGggZD0iTTUxNiAyNThRNTIwIDIwMCA0ODEgMTkyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDVmYmYiIHN0cm9rZS13aWR0aD0iMyIvPjxwb2x5Z29uIHBvaW50cz0iNDgxLDE5MiA0OTAsMTk5IDQ5MiwxODkiIGZpbGw9IiMxZDVmYmYiLz48L3N2Zz4=",
      "ratio": 0.45454545454545453,
-     "breite": 100,
+     "breite": 92,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -532,9 +615,9 @@
     },
     {
      "anw": "Schreibe einen Tipp: Achtung bei Schritt … !",
-     "loesung": "Beispiel: Achtung bei Schritt 3! Fang den Knick genau in der Mitte an, sonst wird ein Ohr zu klein.",
+     "loesung": "Achtung bei 3! Knick ab der Mitte.",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }

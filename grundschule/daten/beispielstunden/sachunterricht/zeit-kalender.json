@@ -115,7 +115,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt eine Sanduhr verdeckt in die Mitte und sagt: „Schließt die Augen. Hebt leise die Hand, wenn ihr meint, dass eine Minute vorbei ist.“\nSagt: „Wer möchte, zählt leise in ruhigem Takt mit.“\nStoppt mit der Stoppuhr mit und merkt sich, wann die Hände hochgehen.\nÖffnet die Runde: „Waren alle gleich? Was glaubt ihr, woran liegt das?“",
+    "lehrer": "Stellt eine Sanduhr verdeckt in die Mitte und sagt: „Schließt die Augen. Hebt leise die Hand, wenn ihr meint, dass eine Minute vorbei ist. Wer möchte, zählt leise in ruhigem Takt mit.“\nStoppt mit und merkt sich, wann die erste und die letzte Hand hochgeht.\nBricht spätestens nach zwei Minuten ab und nennt die Zeiten: „Die erste Hand war nach … Sekunden oben, die letzte nach … Sekunden. Eine Minute sind 60 Sekunden.“\nFragt: „Woran liegt es, dass ihr so verschieden wart?“",
     "kinder": "Sitzen still mit geschlossenen Augen und heben die Hand.\nStaunen über die Unterschiede und äußern Vermutungen, zum Beispiel „Ich habe zu schnell gezählt“ oder „Mir war langweilig“.",
     "medien": [
      {
@@ -123,7 +123,7 @@
       "name": "verdeckte Sanduhr (1 Minute) und Stoppuhr"
      }
     ],
-    "kommentar": "Die Kinder erleben das Problem zuerst selbst: Für Zeit haben wir kein eigenes Sinnesorgan [[taenzer14 11]]. Die große Streuung der Handzeichen macht neugierig auf die Forscherfrage."
+    "kommentar": "Die Kinder erleben das Problem zuerst selbst und hören dann die gemessenen Zeiten. Die große Streuung der Handzeichen führt zur Forscherfrage, ohne einzelne Kinder zu nennen."
    },
    {
     "phase": "Erarbeitung",
@@ -139,8 +139,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Schreibt die Forscherfrage an: Ist eine Minute immer gleich lang?\nErklärt die zwei Runden mit der Sanduhr: erst still warten und nichts tun, dann ein Bild malen. Nach jeder Runde legt das Kind kurze oder lange Stöckchen zu seinem Gefühl.\nFragt nach: „Wann war die Minute länger? Was zeigt die Sanduhr?“",
-    "kinder": "Drehen die Sanduhr, warten still und legen oder zeichnen danach ein kurzes oder langes Stöckchen.\nMalen in der zweiten Runde und tragen ein.\nVergleichen mit dem Partnerkind: Das Gefühl kann verschieden sein, die Sanduhr läuft beide Male gleich.\nSchreiben den Satz zu Aufgabe 2. Wer schnell ist, löst Aufgabe 3 oder 4.",
+    "lehrer": "Schreibt die Forscherfrage an: Ist eine Minute immer gleich lang?\nErklärt die zwei Runden mit der Sanduhr: erst still warten und nichts tun, dann ein Bild malen. Nach jeder Runde legt jedes Kind ein kurzes oder ein langes Stöckchen zu seinem Gefühl und zeichnet es ins Blatt.\nSagt nach der zweiten Runde: „Legt eure beiden Stöckchen nebeneinander. Welche Minute war für euch länger?“\nFragt: „Was zeigt die Sanduhr?“",
+    "kinder": "Drehen die Sanduhr, warten still und legen danach ihr Stöckchen.\nMalen in der zweiten Runde, legen wieder ein Stöckchen und zeichnen beide ins Blatt.\nVergleichen mit dem Partnerkind: Die Gefühle können verschieden sein, die Sanduhr läuft beide Male gleich.\nSchreiben den Satz zu Aufgabe 2. Wer schnell ist, löst Aufgabe 3 oder 4.",
     "medien": [
      {
       "typ": "blatt",
@@ -148,22 +148,33 @@
      },
      {
       "typ": "frei",
-      "name": "Sanduhren für eine Minute, für jedes Paar eine"
+      "name": "je Paar Sanduhr, Stöckchen, Zeichenblatt, Buntstifte"
      },
      {
-      "typ": "frei",
-      "name": "je Paar kurze und lange Stöckchen, Zeichenblatt, Buntstifte"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten länger, kürzer, gleich"
      }
     ],
     "kommentar": "Derselbe Zeitraum fühlt sich beim Warten und beim Tun meist unterschiedlich an, und auch zwischen den Kindern gibt es Unterschiede. Das Stöckchen macht das Gefühl sichtbar und vergleichbar.",
     "auftrag": [
      "17 Minuten",
      "Dreht die Sanduhr, erst still warten, dann malen. Zeichnet nach jeder Runde euer Stöckchen.",
-     "Zu zweit mit dem Partnerkind",
+     "Zu zweit, jedes Kind legt sein eigenes Stöckchen",
      "Sanduhr, Stöckchen, Wortkarten „länger“, „kürzer“, „gleich“",
      "Fertig, wenn beide Runden auf dem Blatt stehen und Aufgabe 2 gelöst ist. Schnelle lösen Aufgabe 3 oder 4.",
      "Vergleicht eure Stöckchen und erklärt euch den Unterschied.",
      "Blatt „Eine Minute: lang oder kurz?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Stöckchen und zeigt beim Vergleichen auf die Wortkarte länger, kürzer oder gleich. Aufgabe 2 darf mit einem Wort beantwortet werden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst Aufgabe 3 oder 4 und begründet, warum die Sanduhr etwas anderes zeigt als das Gefühl."
+     }
     ]
    },
    {
@@ -181,15 +192,21 @@
      2,
      3
     ],
-    "lehrer": "Sammelt: „Bei wem war die Warte-Minute länger? Bei wem die Mal-Minute?“\nSchreibt an: Die gemessene Zeit ist für alle gleich. Die gefühlte Zeit kann verschieden sein.\nFragt: „Stellt euch vor, jeder kommt nach seinem Gefühl zur Pause. Was passiert?“",
-    "kinder": "Berichten ihre Eindrücke ohne richtig oder falsch.\nNennen Folgen, zum Beispiel „Dann kommen manche zu spät“, und finden: Darum richten wir uns nach der Uhr.",
+    "lehrer": "Sammelt: „Bei wem war die Warte-Minute länger? Bei wem die Mal-Minute? Bei wem waren sie gleich?“\nSchreibt an: Die gemessene Zeit ist für alle gleich. Die gefühlte Zeit kann verschieden sein.\nLegt den Streifen „Wir brauchen die Uhr, damit …“ hin und fragt: „Stellt euch vor, jeder kommt nach seinem Gefühl aus der Pause. Was passiert?“",
+    "kinder": "Berichten ihre Eindrücke ohne richtig oder falsch.\nNennen Folgen, zum Beispiel „Dann kommen manche zu spät“, und beenden den Satz: „Wir brauchen die Uhr, damit alle gleichzeitig anfangen.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafelbild: gemessene Zeit und gefühlte Zeit mit zwei Bildern"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfang"
      }
     ],
-    "kommentar": "Die Unterscheidung von gemessener, erlebter und vereinbarter Zeit [[taenzer14 44, 48]] wird in Kindersprache aufgebaut. Bewusst wird Kindern der Unterschied bis zum Ende von Klasse 4 [[taenzer14 58]], darum bleibt es beim Erleben und Vergleichen."
+    "kommentar": "Gemessene und gefühlte Zeit werden in Kindersprache nebeneinandergestellt. Weil Kindern dieser Unterschied erst nach und nach bewusst wird, bleibt es beim Erleben und Vergleichen, und das Pausenbeispiel gibt ihm einen Nutzen."
    },
    {
     "phase": "Übung",
@@ -205,7 +222,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt, wie die Stoppuhr startet und stoppt, und teilt das Messblatt aus.\nErinnert: Erst schätzen, dann messen.",
+    "lehrer": "Zeigt, wie die Stoppuhr startet und stoppt, und teilt das Messblatt aus.\nSagt: „Sucht euch zwei Zeilen aus. Erst schätzen, dann messen. Ein Kind tut es, das andere stoppt, dann tauscht ihr.“\nSagt: „Beim Stehen auf einem Bein hört ihr nach 60 Sekunden auf.“",
     "kinder": "Schätzen, führen die Tätigkeit aus und messen abwechselnd mit der Stoppuhr.\nStaunen, wo die Schätzung weit danebenlag.",
     "medien": [
      {
@@ -214,7 +231,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar eine Stoppuhr"
+      "name": "je Paar Stoppuhr, ein Blatt Papier zum Falten"
      },
      {
       "typ": "werkz",
@@ -231,6 +248,16 @@
      "Fertig, wenn zwei Tätigkeiten geschätzt und gemessen sind.",
      "Vergleicht Schätzung und Messung im Paar.",
      "Blatt „Schätzen und messen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Misst zwei Tätigkeiten und liest die Sekunden auf der großen Anzeige ab, die Lehrkraft hilft beim Stoppen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ergänzt eine eigene Tätigkeit und vergleicht, wo die Schätzung am weitesten danebenlag."
+     }
     ]
    },
    {
@@ -258,9 +285,9 @@
     "kommentar": "Die Sanduhr vom Anfang schließt den Bogen. Kinder, die von zu Hause erzählen, entscheiden selbst, was sie sagen."
    }
   ],
-  "material": "Für die Lehrkraft: Stoppuhr, verdeckte Sanduhr für eine Minute, Tafelbild, Wortkarten „länger“, „kürzer“, „gleich“, Streifen mit dem Satzanfang „Wir brauchen die Uhr, damit …“\nFür jedes Paar: Sanduhr für eine Minute, Stoppuhr mit großer Anzeige, kurze und lange Stöckchen, Zeichenblatt und Buntstifte\nFür jedes Kind: Blatt „Eine Minute: lang oder kurz?“ und Blatt „Schätzen und messen“\nVorher prüfen, ob alle Sanduhren ungefähr eine Minute laufen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern ist ein Erlebnis: Die Minute auf der Sanduhr bleibt gleich, das Gefühl ändert sich. Uhr lesen gehört nicht in diese Stunde.\n– Die gemeinsame Zeit wird als Vereinbarung sichtbar, ohne Pünktlichkeit als Tadel zu verwenden.\n\nDifferenzierung\n– Basis: Wortkarten „länger“, „kürzer“, „gleich“, Stöckchen statt Schreiben, Satzanfang zum Erklären, zwei Tätigkeiten messen.\n– Erweitert: Begründung zum Unterschied, eigene Tätigkeit messen, Aufgabe mit zwei Sternen.\n– Die Kinder dürfen Stöckchen zeichnen oder legen.\n– Sprache: Wörter Sekunde, Minute, Sanduhr, Stoppuhr mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Übung mit der Stoppuhr wird zur Hausaufgabe oder zum Einstieg der nächsten Stunde.",
-  "sachanalyse": "Zeit wahrnehmen und erleben\n– Für Zeit haben wir kein eigenes Sinnesorgan, wir brauchen Hilfen wie Linie, Kreis, Zeichen und Symbole [[taenzer14 11]]\n– Dass Zeit vergeht, merken wir nur daran, dass sich etwas verändert [[taenzer14 164]]\n– Ein spannender Film vergeht wie im Flug, Warten dauert lange; Stützpunkte wie Zähneputzen, große Pause oder Schulstunde helfen [[pkepkgv]]\n– In der Erinnerung wirkt ein Tag voller Erlebnisse lang, langweilige Zeit schrumpft zusammen [[taenzer14 11–12, 46]]\nGemessene, erlebte und vereinbarte Zeit\n– Man unterscheidet gemessene Zeit, erlebte Zeit und vereinbarte Zeit, nach der sich alle richten, etwa Schulbeginn oder Fahrpläne [[taenzer14 44, 48]]\n– Wer etwas gemeinsam machen will, muss sich auf eine Zeit einigen und sich daran halten [[taenzer14 14]]\n– Sekunde, Minute, Stunde und Woche haben Menschen festgelegt [[taenzer14 164]]\n– Sekunde, Minute, Stunde: 60 Sekunden sind 1 Minute, 60 Minuten 1 Stunde [[pkddomzeit 1–2]]\n– Zeit kann man mit Sanduhr, Stoppuhr und Wecker messen [[taenzer14 144, 152]]\nWas Kinder mitbringen\n– Wie weit ein Kind ist, hängt mehr von seinen Erfahrungen als vom Alter ab [[taenzer14 33]]\n– Mit 7 und 8 Jahren schätzten Kinder in einer Studie Dauern bis zu einer Stunde schon ziemlich genau [[taenzer14 32]]\n– Bis zum Ende von Klasse 4 wird Kindern bewusst, dass gemessene und erlebte Zeit nicht dasselbe sind [[taenzer14 58]]",
+  "material": "Für die Lehrkraft: 1 Stoppuhr, 1 verdeckte Sanduhr (1 Minute), Kreide\nJe Paar: 1 Sanduhr (1 Minute), 1 Stoppuhr mit großer Anzeige, je 4 kurze und 4 lange Stöckchen, 1 Zeichenblatt, Buntstifte, 1 Blatt Papier zum Falten\nJe Kind: Blatt „Eine Minute: lang oder kurz?“ und Blatt „Schätzen und messen“",
+  "notizen": "Plan B\n– Fehlen Sanduhren, stoppt die Lehrkraft für alle die Minute an einer Stoppuhr, die verdeckt liegt.\nErwartete Ergebnisse\n– Beim Warten kommt vielen die Minute länger vor, andere erleben es umgekehrt oder gleich. Jede Antwort gilt.\nSicherheit\n– Auf einem Bein nur auf freiem Boden stehen, Stöckchen bleiben auf dem Tisch.\nOrganisation\n– Die Schätzungen beim Einstieg werden nie einem Kind zugeordnet.\n– Wer Schuhe ohne Schnürsenkel trägt, wählt eine andere Zeile.\n– Wird die Zeit knapp, misst jedes Paar nur eine Tätigkeit.",
+  "sachanalyse": "Gemessene, erlebte und vereinbarte Zeit\n– Man unterscheidet gemessene Zeit, erlebte Zeit und vereinbarte Zeit, nach der sich alle richten, etwa Schulbeginn oder Fahrpläne [[taenzer14 44, 48]]\n– Wer etwas gemeinsam machen will, muss sich auf eine Zeit einigen und sich daran halten [[taenzer14 14]]\n– Sekunde, Minute, Stunde und Woche haben Menschen festgelegt [[taenzer14 164]]\n– Sekunde, Minute, Stunde: 60 Sekunden sind 1 Minute, 60 Minuten 1 Stunde [[pkddomzeit 1–2]]\n– Zeit kann man mit Sanduhr, Stoppuhr und Wecker messen [[taenzer14 144, 152]]\nZeit wahrnehmen und erleben\n– Für Zeit haben wir kein eigenes Sinnesorgan, wir brauchen Hilfen wie Linie, Kreis, Zeichen und Symbole [[taenzer14 11]]\n– Dass Zeit vergeht, merken wir nur daran, dass sich etwas verändert [[taenzer14 164]]\n– Ein spannender Film vergeht wie im Flug, Warten dauert lange; Stützpunkte wie Zähneputzen, große Pause oder Schulstunde helfen [[pkepkgv]]\n– In der Erinnerung wirkt ein Tag voller Erlebnisse lang, langweilige Zeit schrumpft zusammen [[taenzer14 11–12, 46]]\nWas Kinder mitbringen\n– Wie weit ein Kind ist, hängt mehr von seinen Erfahrungen als vom Alter ab [[taenzer14 33]]\n– Mit 7 und 8 Jahren schätzten Kinder in einer Studie Dauern bis zu einer Stunde schon ziemlich genau [[taenzer14 32]]\n– Bis zum Ende von Klasse 4 wird Kindern bewusst, dass gemessene und erlebte Zeit nicht dasselbe sind [[taenzer14 58]]",
   "lernvoraussetzungen": "Die Kinder kennen Wörter wie schnell, langsam, lange und kurz aus dem Alltag. Sie haben Uhren gesehen und wissen, dass man mit ihnen Zeit angibt. Zahlen bis 100 lesen sie sicher. Partnerarbeit mit kurzen Aufträgen ist geübt.",
   "lv": {
    "vw": [
@@ -326,7 +353,108 @@
    "Der Schüler kann anhand der eigenen Eintragungen beim Warten und beim Malen mit eigenen Worten die gefühlte mit der gemessenen Zeit vergleichen.",
    "Der Schüler kann an einem Beispiel aus dem Schulalltag verständlich erklären, warum sich alle nach der gemessenen Zeit richten.",
    "Der Schüler kann mit Hilfe der Stoppuhr im Wechsel mit dem Partnerkind die Dauer kurzer Tätigkeiten messen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Hilft der Takt?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Erkunden",
+    "Blitzlicht"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Wir probieren die Minute noch einmal. Diesmal klopfe ich leise einen ruhigen Takt, und ihr zählt im Kopf mit.“\nFragt danach: „War deine Schätzung jetzt näher an der Minute? Warum?“",
+   "kinder": "Schließen die Augen, zählen mit dem Takt und heben bei 60 die Hand.\nVergleichen mit dem ersten Mal: „Mit dem Takt war ich näher dran.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Stoppuhr, Sanduhr"
+    }
+   ],
+   "kommentar": "Die Kinder erfahren, dass ein gleichmäßiger Takt beim Messen hilft, so wie ihn auch Uhren geben. Lohnt sich, wenn alle mit dem Messblatt früh fertig sind."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "länger",
+      "r": "",
+      "bild": "zeichen:plus"
+     },
+     {
+      "v": "kürzer",
+      "r": "",
+      "bild": "zeichen:minus"
+     },
+     {
+      "v": "gleich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 24h44M10 40h44'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Ist eine Minute immer gleich lang?\n\nGemessene Zeit (Sanduhr):     immer gleich\nGefühlte Zeit (ich):          kann verschieden sein\n\nWarten:  … länger, kürzer, gleich\nMalen:   … länger, kürzer, gleich"
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfang",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Wir brauchen die Uhr, damit …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Zwölf Sanduhren für eine Minute und zwölf Stoppuhren ausleihen",
+    "tage": 7
+   },
+   {
+    "t": "Alle Sanduhren mit der Stoppuhr prüfen, ob sie ungefähr eine Minute laufen",
+    "tage": 2
+   },
+   {
+    "t": "Kurze und lange Stöckchen abzählen, Blätter kopieren, Wortkarten schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Minute auf der Sanduhr steht für jede gemessene Zeitspanne. An ihr zeigt sich ein Gegensatz, der auch für Stunden und Ferienwochen gilt: Das Messgerät läuft gleichmäßig, das Erleben nicht. Daraus erklärt sich, warum Menschen Uhren brauchen.",
+   "gegenwart": "Zweitklässler klagen, dass Warten beim Zahnarzt ewig dauert und die Pause viel zu kurz war. Sie hören täglich „noch fünf Minuten“, ohne eine Vorstellung davon zu haben, wie lang das ist.",
+   "zukunft": "Wer eine Vorstellung von der Minute hat, kann später Arbeitszeiten einteilen und Zeitspannen an der Uhr berechnen. Die Unterscheidung von gemessener und erlebter Zeit wird in höheren Klassen an Tagesplänen und Wartezeiten wieder aufgegriffen.",
+   "struktur": "Die gemessene Zeit hängt am gleichmäßigen Vorgang im Gerät, die erlebte Zeit daran, was man gerade tut und worauf man achtet. Damit sich Menschen verabreden können, halten sie sich an die erste.",
+   "zugang": "Das Heben der Hand mit geschlossenen Augen erzeugt eine Überraschung: Alle sollten dieselbe Minute meinen und tun es nicht. Das Stöckchen macht ein Gefühl zu etwas, das man anfassen und vergleichen kann.",
+   "reduktion": "Ausgewählt sind eine Minute und kurze Tätigkeiten. Uhrzeiten, Zeiger und das Umrechnen von Sekunden bleiben weg. Gefühlte Zeit wird nur als länger, kürzer oder gleich erfasst; das ist grob, aber für den Vergleich ausreichend.",
+   "bildung": "Die Kinder erfahren, dass ihr Gefühl wirklich ist und trotzdem vom Messgerät abweichen kann. Keines hat falsch gefühlt. Sie lernen, dass man für das Gemeinsame eine Zeit braucht, die für alle gleich ist.",
+   "lernaufgabe": "„Ist eine Minute immer gleich lang? Erst wartet ihr, dann malt ihr, beide Male läuft die Sanduhr.“ Die Kinder müssen ihr Gefühl festhalten und dem Gerät gegenüberstellen. Der scheinbare Widerspruch verlangt eine eigene Erklärung.",
+   "methodik": "Das Erlebnis mit geschlossenen Augen steht vor jeder Erklärung. Danach wiederholen Paare denselben Zeitraum mit verschiedenen Tätigkeiten, weil nur dann der Unterschied auf die Tätigkeit zurückgeführt werden kann. Das Messen mit der Stoppuhr kommt erst, wenn klar ist, wozu ein Gerät gut ist.",
+   "diff": "Alle schätzen, legen Stöckchen und messen. Basis antwortet mit Wortkarten und dem Satzanfang und misst zwei Tätigkeiten. Erweitert begründet den Unterschied, nennt ein eigenes Beispiel aus dem Schulalltag und misst eine selbst gewählte Tätigkeit. Entschieden wird nach Aufgabe 2: Wer schreibt, bekommt Aufgabe 3, wer noch zögert, erzählt.",
+   "schwierig": "Kinder öffnen beim Schätzen die Augen oder richten sich nach den anderen: vorher ansagen, dass jede Zeit gilt, und beim Heben nicht kommentieren. Ein Kind sagt, die Sanduhr sei beim Warten langsamer gelaufen: zwei Sanduhren gleichzeitig drehen und vergleichen. Die Stoppuhr zeigt Zehntel: nur die Sekunden vor dem Komma lesen lassen.",
+   "momente": "Beim Vergleich der Stöckchen zeigt sich, ob ein Kind sein Gefühl und die Sanduhr auseinanderhält. In Aufgabe 3 wird sichtbar, ob es die Tätigkeit oder die Aufmerksamkeit als Grund nennt. Beim Pausenbeispiel erkennt man, ob es das gemeinsame Richten nach der Uhr begründen kann."
+  }
  },
  "blaetter": [
   {
@@ -334,7 +462,9 @@
    "name": "Eine Minute: lang oder kurz?",
    "s": {
     "titel": "Eine Minute: lang oder kurz?",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -371,8 +501,8 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Welche Minute kam dir länger vor? Schreibe den Satz zu Ende: Länger kam mir die Minute vor beim …",
-     "loesung": "Zum Beispiel: Beim Warten.",
+     "anw": "Welche Minute kam dir länger vor? Schreibe: Länger war sie beim … . Oder: Beide waren gleich.",
+     "loesung": "Jede eigene Antwort gilt.",
      "niveau": 1,
      "z": 1,
      "lin": "",
@@ -380,7 +510,7 @@
     },
     {
      "anw": "Die Sanduhr lief beide Male gleich lang. Warum fühlt es sich verschieden an?",
-     "loesung": "Beim Warten passiert wenig. Man achtet auf die Zeit, sie scheint langsam.",
+     "loesung": "Beim Warten achtet man auf die Zeit.",
      "niveau": 2,
      "z": 1,
      "lin": "",
@@ -388,7 +518,7 @@
     },
     {
      "anw": "Warum richten sich in der Schule alle nach der Uhr? Nenne ein Beispiel.",
-     "loesung": "Damit alle gleichzeitig zur Pause gehen und niemand warten muss.",
+     "loesung": "Damit alle zusammen anfangen.",
      "niveau": 3,
      "z": 1,
      "lin": "",
@@ -401,7 +531,9 @@
    "name": "Schätzen und messen",
    "s": {
     "titel": "Schätzen und messen",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {

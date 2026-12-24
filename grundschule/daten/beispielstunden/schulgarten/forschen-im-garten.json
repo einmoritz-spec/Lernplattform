@@ -1,7 +1,7 @@
 {
  "thema": "schulgarten/forschen-im-garten",
  "titel": "Schneiden oder lassen? Wir planen einen fairen Versuch",
- "kurz": "Die Kinder streiten um das Basilikum, planen in Gruppen einen Versuch mit Kontrollpflanze, setzen ihn an und leiten eine Gärtnerregel ab.",
+ "kurz": "Die Kinder streiten um das Basilikum, planen in Gruppen einen Versuch mit Kontrollpflanze, setzen ihn an und formulieren eine vorläufige Gärtnerregel.",
  "klasse": "4",
  "dauer": 90,
  "funktion": "Erarbeitung",
@@ -76,8 +76,8 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit der festen Rolle im Team und der vorgemachten Schnittstelle",
-     "erw": "mit dem Anfertigen eines Steckschilds und einer Zählung der Blattpaare"
+     "basis": "mit der festen Rolle von der Rollenkarte und der vorgemachten Schnittstelle",
+     "erw": "mit einem Steckschild und der Zählung der Seitentriebe vor dem Schneiden"
     }
    },
    {
@@ -85,7 +85,7 @@
      "subj": "Die Schülerinnen und Schüler",
      "bed": "am Beispiel der beiden Vorführpflanzen",
      "mass": "in zwei bis drei Sätzen",
-     "inhalt": "eine Gärtnerregel",
+     "inhalt": "eine vorläufige Gärtnerregel",
      "op": "ableiten"
     },
     "th": [
@@ -118,19 +118,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt einen Topf Basilikum auf den Tisch und erzählt: „Mia möchte die Spitzen abschneiden. Ben ruft: Halt, dann hat die Pflanze doch weniger Blätter!“\nFragt: „Wer hat recht?“ und lässt beide Meinungen begründen.\nSchreibt die Forscherfrage an: Was passiert, wenn man beim Basilikum die Spitze regelmäßig abschneidet?\nSagt: „Wir streiten nicht weiter, wir prüfen.“",
+    "lehrer": "Stellt einen Topf Basilikum auf den Tisch und heftet die Bilder von Mia und Ben an: „Mia möchte die Spitzen abschneiden. Ben ruft: Halt, dann hat die Pflanze doch weniger Blätter!“\nFragt: „Wer hat recht?“ und lässt beide Meinungen begründen.\nSchreibt die Forscherfrage an: Was passiert, wenn man beim Basilikum die Spitze regelmäßig abschneidet?\nSagt: „Wir streiten nicht weiter, wir prüfen.“",
     "kinder": "Stellen sich auf Mias oder Bens Seite und begründen.\nÜberlegen, wie man herausfinden könnte, wer recht hat, zum Beispiel „Ausprobieren“.\nLesen die Forscherfrage.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Topf Basilikum"
+      "name": "1 Topf Basilikum"
      },
      {
-      "typ": "frei",
-      "name": "Sprechblasen von Mia und Ben an der Tafel"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Mia und Ben für die Tafel"
      }
     ],
-    "kommentar": "Die beiden Meinungen greifen eine naheliegende Vorstellung auf: Abschneiden mache eine Pflanze kleiner. Der Streit erzeugt einen echten Prüfbedarf. Frage nicht sofort beantworten, sondern selbst klären [[lkb 148]]."
+    "kommentar": "Beide Meinungen klingen vernünftig. Erst dieser Widerspruch macht aus einer Gartenarbeit eine Frage, die man prüfen muss."
    },
    {
     "phase": "Vermuten",
@@ -146,19 +147,25 @@
     "tz": [
      1
     ],
-    "lehrer": "Verteilt den Forscherbogen und lässt erst allein vermuten, dann zu zweit begründen.\nBietet bei Bedarf zwei Möglichkeiten zur Wahl an: „Die Pflanze bleibt kleiner“ oder „Die Pflanze wird buschiger“.\nSammelt zwei bis drei Vermutungen an der Tafel, ohne sie zu bewerten.",
-    "kinder": "Schreiben ihre Vermutung mit „weil“ auf und vergleichen sie mit dem Nachbarkind.",
+    "lehrer": "Verteilt den Forscherbogen und lässt erst allein, dann zu zweit vermuten.\nSchreibt den Satzanfang „Ich vermute, dass …, weil …“ an.\nBietet bei Bedarf zwei Möglichkeiten an: „Die Pflanze bleibt kleiner“ oder „Die Pflanze wird buschiger“.\nSammelt zwei bis drei Vermutungen an der Tafel, ohne sie zu bewerten.",
+    "kinder": "Schreiben allein ihre Vermutung mit „weil“ auf.\nLesen sie dem Nachbarkind vor und fragen nach: „Woran würdest du das sehen?“\nNennen ihre Vermutung für die Tafel.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
-     },
-     {
-      "typ": "frei",
-      "name": "Satzanfang „Ich vermute, dass …, weil …“ an der Tafel"
      }
     ],
-    "kommentar": "Jedes Kind legt sich fest, bevor es etwas sieht. So wird später sichtbar, ob sich die Vermutung bestätigt oder nicht."
+    "kommentar": "Wer sich vorher festlegt, schaut später gezielt hin. Die Frage nach dem Sichtbaren führt schon auf das, was im Tagebuch gezählt wird.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählen eine der zwei Möglichkeiten und ergänzen den Satz mit „weil“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben zusätzlich auf, was man an der Pflanze zählen oder sehen müsste, damit die Vermutung stimmt."
+     }
+    ]
    },
    {
     "phase": "Versuch planen",
@@ -175,8 +182,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Fragt: „Wie prüfen wir das gerecht?“ und zeigt zwei Pflanzen in verschiedenen Töpfen, eine am Fenster, eine im Schrank.\nLässt den Fehler finden und entwickelt zwei Regeln: Nur eine Sache ist anders. Eine Pflanze bleibt als Kontrolle.\nVerteilt die Planungstabelle und geht zu den Gruppen: „Was muss bei beiden gleich sein?“",
-    "kinder": "Entdecken, dass sich im Beispiel zwei Dinge unterscheiden.\nFüllen in der Gruppe die Planungstabelle aus: gleich sind Topf, Erde, Licht, Wasser, anders ist nur das Schneiden.\nBestimmen, welche Pflanze die Kontrolle ist, und lösen die Zusatzaufgabe.",
+    "lehrer": "Fragt: „Wie prüfen wir das gerecht?“ und zeigt das falsche Beispiel: eine große, geschnittene Pflanze für das Fenster, eine kleine, ungeschnittene für den Schrank.\nLässt den Fehler finden und entwickelt zwei Regeln: Nur eine Sache ist anders. Eine Pflanze bleibt ohne Schnitt als Kontrolle.\nVerteilt das Blatt „Planen wie Forscher“ und die Wortkarten und fragt in den Gruppen: „Was muss bei beiden gleich sein? Wie viel Wasser bekommt jede?“",
+    "kinder": "Entdecken, dass sich im Beispiel mehr als eine Sache unterscheidet: Platz, Größe und Schnitt.\nFüllen in der Gruppe die Planungstabelle aus: gleich sind Topf und Erde, Platz und Licht, Wassermenge. Anders ist nur das Schneiden.\nBestimmen die Kontrollpflanze und lösen die weiteren Aufgaben.",
     "medien": [
      {
       "typ": "blatt",
@@ -184,14 +191,15 @@
      },
      {
       "typ": "frei",
-      "name": "zwei Pflanzen in verschiedenen Töpfen"
+      "name": "2 verschieden große Basilikumpflanzen in verschiedenen Töpfen"
      },
      {
-      "typ": "frei",
-      "name": "Wortkarten gleich, anders, Kontrolle"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten zum Planen"
      }
     ],
-    "kommentar": "Das Verändern nur eines Faktors ist im Garten die größte Schwierigkeit [[lkbm 5.1]] [[lkb 149–150]]. Ein fehlerhaftes Beispiel macht die Regel anschaulich, bevor die Gruppen selbst planen.",
+    "kommentar": "Am falschen Beispiel sehen die Kinder, was ein unfairer Versuch anrichtet: Man weiß hinterher nicht, woran es lag. Die Tabelle zwingt dazu, jede Bedingung einzeln zu entscheiden.",
     "auftrag": [
      "15 Minuten",
      "Plant euren Versuch in der Tabelle und benennt die Kontrolle.",
@@ -200,6 +208,16 @@
      "Fertig, wenn die Tabelle voll ist und die Kontrollpflanze bestimmt ist.",
      "Vergleicht euren Plan mit einer Nachbargruppe.",
      "Blatt „Planen wie Forscher“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllen die Tabelle mit den Wortkarten gleich, anders, Kontrolle und lösen Aufgabe 1 und 2."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Planen in Aufgabe 3 selbst einen Düngerversuch und erklären ihn einer anderen Gruppe."
+     }
     ]
    },
    {
@@ -216,8 +234,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt, wo man die Spitze abschneidet: über einem Blattpaar, mit der Schere oder mit den Fingern.\nVerteilt je Gruppe zwei Töpfe Basilikum und Schilder.\nAchtet darauf, dass nur eine Pflanze geschnitten wird und beide an denselben Platz kommen.\nBittet, die Schilder gegen Verwechslung zu befestigen.",
-    "kinder": "Zählen bei beiden Pflanzen die Blattpaare und tragen sie ein.\nSchneiden bei Pflanze B die Spitze ab, Pflanze A bleibt unverändert.\nSchreiben ein Steckschild mit Gruppe, Datum und „A Kontrolle“ oder „B geschnitten“ und stellen beide Töpfe nebeneinander.",
+    "lehrer": "Verteilt die Rollenkarten.\nMacht vor: Bei B wird die Spitze knapp über einem Blattpaar mit der Schere abgeschnitten, mindestens zwei Blattpaare bleiben stehen.\nZeigt, was ein Seitentrieb ist, und gibt jeder Gruppe zwei möglichst gleiche Pflanzen.\nPrüft vor dem Schnitt, ob beide Spalten „heute“ ausgefüllt sind, und danach, ob beide Töpfe am selben Platz stehen.",
+    "kinder": "Zählen bei beiden Pflanzen die Seitentriebe und tragen „heute“ ins Tagebuch ein.\nSchneiden bei B die Spitze ab, A bleibt unverändert.\nSchreiben zwei Steckschilder mit Gruppe, Datum und „A Kontrolle“ oder „B geschnitten“.\nMessen für beide Töpfe gleich viel Wasser ab, gießen und stellen sie nebeneinander.",
     "medien": [
      {
       "typ": "blatt",
@@ -225,7 +243,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: zwei gleich große Töpfe Basilikum, zwei Steckschilder, wasserfester Stift, Kinderschere"
+      "name": "je Gruppe 2 Basilikumpflanzen, 2 Steckschilder, wasserfester Stift, Kinderschere, Messbecher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
      },
      {
       "typ": "werkz",
@@ -233,20 +256,38 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Kinder handeln nach ihrem eigenen Plan. Beschriftung und geschützter Platz verhindern, dass der Versuch gestört wird [[lkbm 5.1]] [[lkb 149–150]].",
+    "kommentar": "Die Kinder führen aus, was sie selbst festgelegt haben. Gezählt wird vor dem Schnitt, sonst fehlt später der Ausgangswert.",
     "auftrag": [
      "18 Minuten",
-     "Schneidet nur Pflanze B und beschriftet beide Töpfe.",
-     "In der Vierergruppe: schneiden, zählen, Schild schreiben, gießen",
-     "Vorgemachtes Beispiel, Blatt „Unser Versuchstagebuch“",
-     "Fertig, wenn beide Schilder stehen und die Blattpaare eingetragen sind.",
-     "Kontrolliert mit eurem Plan, ob nur eine Sache anders ist.",
+     "Zählt, schneidet nur Pflanze B und beschriftet beide Töpfe.",
+     "In der Vierergruppe mit Rollenkarten",
+     "Vorgemachter Schnitt, euer Planungsblatt",
+     "Fertig, wenn beide Schilder stehen und die Zeile „heute“ ausgefüllt ist.",
+     "Vergleicht mit eurem Plan: Ist wirklich nur eine Sache anders?",
      "Zwei Töpfe Basilikum mit Steckschildern"
+    ],
+    "teile": [
+     {
+      "n": "Zähler",
+      "t": "Zählt die Seitentriebe an A und B und trägt sie ein."
+     },
+     {
+      "n": "Gärtner",
+      "t": "Schneidet bei B die Spitze ab. Nur dieses Kind hat die Schere."
+     },
+     {
+      "n": "Schreiber",
+      "t": "Schreibt die beiden Steckschilder."
+     },
+     {
+      "n": "Gießer",
+      "t": "Misst für jeden Topf gleich viel Wasser ab und gießt."
+     }
     ]
    },
    {
     "phase": "Vorführpflanzen vergleichen",
-    "min": 20,
+    "min": 18,
     "soz": [
      "kl",
      "ea"
@@ -259,8 +300,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt zwei Töpfe, die vor einigen Wochen angesetzt wurden: eine Pflanze regelmäßig geschnitten, eine nicht.\nFragt: „Was ist anders? Wer hat nun recht, Mia oder Ben?“ und lässt nur Gesehenes sagen.\nErklärt kurz: Aus der Spitze kommen Stoffe, die die Seitentriebe bremsen. Schneidet man sie ab, wachsen mehr Seitentriebe.\nLässt die Gärtnerregel formulieren.",
-    "kinder": "Vergleichen die Vorführpflanzen, zum Beispiel „Die geschnittene ist buschiger“ oder „Die andere hat Blüten“.\nVergleichen mit ihrer Vermutung und begründen, warum die Kontrolle wichtig war.\nSchreiben ihre Gärtnerregel in den Forscherbogen.",
+    "lehrer": "Stellt an zwei Tischen je ein Vorführpaar auf, das vor einigen Wochen angesetzt wurde, und teilt die Klasse in zwei Hälften.\nSagt: „Schaut erst und sagt nur, was ihr seht. Zählt die Seitentriebe.“\nSammelt im Halbkreis: „Was ist anders? Wessen Vermutung passt, Mias oder Bens?“\nErklärt kurz: „In der Spitze entsteht ein Stoff, der die Seitentriebe bremst. Ist die Spitze weg, treiben sie aus.“\nLässt die vorläufige Gärtnerregel schreiben: „Gilt sie auch für unsere Pflanzen? Das prüfen wir.“",
+    "kinder": "Betrachten das Vorführpaar, zählen die Seitentriebe und vergleichen.\nBerichten, zum Beispiel „Die geschnittene ist buschiger“, „Die andere ist höher“ oder „Die andere hat Blüten“.\nVergleichen mit ihrer Vermutung.\nSchreiben die Gärtnerregel in den Forscherbogen und beantworten die Frage zur Kontrollpflanze.",
     "medien": [
      {
       "typ": "blatt",
@@ -268,19 +309,24 @@
      },
      {
       "typ": "frei",
-      "name": "zwei Vorführpflanzen, vor vier bis sechs Wochen angesetzt"
-     },
-     {
-      "typ": "thema",
-      "ref": "schulgarten/forschen-im-garten?abschnitt=versuche",
-      "name": "Versuch „Basilikum schneiden“"
+      "name": "2 Vorführpaare Basilikum, vor 4 bis 6 Wochen angesetzt"
      }
     ],
-    "kommentar": "Die eigenen Pflanzen brauchen Wochen. Die vorbereiteten Töpfe liefern ein Ergebnis noch heute. Bei Unklarheit wird ehrlich gesagt, dass erst die eigenen Töpfe weiter Auskunft geben."
+    "kommentar": "Die eigenen Pflanzen brauchen Wochen. Die Vorführpaare geben heute einen Befund, und die Regel bleibt ausdrücklich vorläufig, bis sechs eigene Versuche dazukommen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben die Regel mit dem Lückensatz „Wenn man die Spitze regelmäßig abschneidet, …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklären zusätzlich, warum man ohne die zweite Pflanze nichts sagen könnte."
+     }
+    ]
    },
    {
     "phase": "Reflexion",
-    "min": 8,
+    "min": 10,
     "soz": [
      "kl"
     ],
@@ -293,8 +339,8 @@
      2,
      4
     ],
-    "lehrer": "Fragt: „Was hätte uns gefehlt, wenn wir nur eine Pflanze geschnitten hätten?“\nLässt jedes Kind auf einen Zettel schreiben: „Ein fairer Versuch braucht …“\nVerabredet den Gießdienst und die Beobachtungstermine.",
-    "kinder": "Antworten, zum Beispiel „Ohne die zweite wissen wir nicht, ob es am Schneiden lag“.\nSchreiben ihren Satz auf und nennen, wer diese Woche gießt.",
+    "lehrer": "Fragt: „Was hätte uns gefehlt, wenn wir nur eine Pflanze geschnitten hätten?“\nLässt jedes Kind auf einen Zettel schreiben: „Ein fairer Versuch braucht …“\nZeigt das Versuchstagebuch und verabredet: jede Woche zählen, alle zwei Wochen bei B nachschneiden, Gießdienst mit Messbecher.",
+    "kinder": "Antworten, zum Beispiel „Ohne die zweite wissen wir nicht, ob es am Schneiden lag“.\nSchreiben ihren Satz und lesen einige vor.\nTragen den Gieß- und Zähldienst in den Klassenkalender ein.",
     "medien": [
      {
       "typ": "blatt",
@@ -302,15 +348,15 @@
      },
      {
       "typ": "frei",
-      "name": "kleine Zettel"
+      "name": "24 kleine Zettel, Klassenkalender"
      }
     ],
-    "kommentar": "Der Satz zeigt, ob der Gedanke der Kontrolle angekommen ist. Die Termine sichern, dass der Versuch bis zum Ergebnis weitergeführt wird."
+    "kommentar": "Der eigene Satz zeigt, ob der Gedanke der Kontrolle angekommen ist. Die festen Termine entscheiden, ob aus dem Ansetzen wirklich ein Versuch wird."
    }
   ],
-  "material": "Für jede Vierergruppe: zwei gleich große Töpfe Basilikum in gleicher Erde, zwei Steckschilder, wasserfester Stift, Kinderschere, Gießkanne, Forscherbogen, Blatt „Planen wie Forscher“, Versuchstagebuch\nFür die Lehrkraft: Topf Basilikum für den Einstieg, zwei Pflanzen in verschiedenen Töpfen für das fehlerhafte Beispiel, Sprechblasen „Mia“ und „Ben“, Wortkarten gleich, anders, Kontrolle, kleine Zettel, Timer\nVier bis sechs Wochen vorher: zwei Vorführpflanzen ansetzen, eine regelmäßig schneiden, die andere nicht\nDazu: ein heller, geschützter Fensterplatz",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit: einen fairen Versuch planen, bei dem nur eine Sache verändert wird und eine Kontrollpflanze danebensteht. Die Erklärung mit Pflanzenhormonen bleibt kurz.\n– Vor der Stunde unbedingt die Vorführpflanzen ansetzen. Gelingt das nicht, wird die Sicherung mit den Vermutungen und dem Versuchsplan geführt und das Ergebnis in vier Wochen nachgeholt.\n\nDifferenzierung\n– Basis: Satzanfänge, Wortkarten, Tabelle mit vorgegebenen Zeilen, Lückensatz für die Gärtnerregel, feste Rolle im Team.\n– Erweitert: Fehler in einem fremden Plan erklären, eigenen Versuch mit Dünger planen, Blattpaare zählen und vergleichen.\n– Sprache: Die Wörter Kontrolle, Vermutung, Beobachtung, Ergebnis, Seitentrieb mit Zeichnung an der Tafel.\n\nWenn die Zeit knapp wird\n– Die dritte Aufgabe im Planungsblatt wird Zusatz oder Hausaufgabe.\n\nSicherheit\n– Scheren mit runder Spitze benutzen und zum Weitergeben am geschlossenen Blatt halten.\n– Aus den Versuchstöpfen wird nicht probiert. Nach dem Arbeiten Hände waschen.",
-  "sachanalyse": "Wie Forscher vorgehen\n– Erkenntnisse gewinnt man durch Beobachten, Vergleichen und Experimentieren [[lkb 148]]\n– Eine Vermutung wird geprüft, indem man zwei gleiche Pflanzen vergleicht: eine wird behandelt, die andere dient als Kontrolle [[lkb 148]]\n– Alles andere bleibt gleich: Erde, Dünger, Licht und Standort [[lkb 148]]\n– Zur Auswertung gehört auch eine Fehlerdiskussion [[lkb 148]]\n– Nur ein Faktor darf verändert werden, das ist im Garten die größte Schwierigkeit [[lkbm 5.1]] [[lkb 149–150]]\n– Versuche werden gut geschützt und genau beschriftet, weil Schnecken, Vögel, Unwetter oder andere Benutzer sie stören können [[lkbm 5.1]] [[lkb 149–150]]\nWarum man Basilikum schneidet\n– An der Sprossspitze entstehen die meisten Wuchsstoffe, sie unterdrücken die Seitentriebe [[lkb 146–147]]\n– Schneidet man die Spitze ab, verzweigt sich die Pflanze [[lkb 146–147]]\n– Regelmäßiges Zurückschneiden bringt viele Blätter zum Ernten, ohne Schnitt blüht das Basilikum und bildet keine neuen Blätter mehr [[lkb 146–147]]\nKinder und Pflanzen\n– Je mehr Kinder selbst mit Pflanzen tun, desto besser gefällt ihnen der Unterricht [[lkb 140–141]]",
+  "material": "Je Vierergruppe: 2 gleiche Basilikumpflanzen, 2 Steckschilder, 1 wasserfester Stift, 1 Kinderschere, 1 Messbecher, Wasser\nLehrkraft: 1 Topf für den Einstieg, 2 ungleiche Pflanzen für das falsche Beispiel, 2 Vorführpaare, 24 Zettel, Timer, Klassenkalender",
+  "notizen": "Plan B\n– Vorführpaare ohne deutlichen Unterschied: Das sagen. Die Regel bleibt eine Vermutung, bis die eigenen Töpfe Auskunft geben.\n– Zeit knapp: Aufgabe 3 auf dem Planungsblatt wird Zusatz.\nErwartetes Ergebnis\n– B verzweigt sich und wird buschig, A wächst eher in die Höhe und kann Blüten bilden. Das dauert einige Wochen.\n– Einzelne Paare können abweichen. Darum am Ende alle sechs Gruppen vergleichen.\nOrganisation\n– Nachschneiden bei B: über einem Blattpaar, wenn ein Trieb drei Blattpaare hat.\nSicherheit\n– Schere mit runder Spitze, nur das Gärtnerkind schneidet. Aus den Versuchstöpfen wird nicht probiert. Danach Hände waschen.",
+  "sachanalyse": "Wie Forscher vorgehen\n– Erkenntnisse gewinnt man durch Beobachten, Vergleichen und Experimentieren [[lkb 148]]\n– Eine Vermutung wird geprüft, indem man zwei gleiche Pflanzen vergleicht: eine wird behandelt, die andere dient als Kontrolle [[lkb 148]]\n– Alles andere bleibt gleich: Erde, Dünger, Licht und Standort [[lkb 148]]\n– Zur Auswertung gehört auch eine Fehlerdiskussion [[lkb 148]]\n– Nur ein Faktor darf verändert werden, das ist im Garten die größte Schwierigkeit [[lkbm 5.1]] [[lkb 149–150]]\n– Versuche werden gut geschützt und genau beschriftet, weil Schnecken, Vögel, Unwetter oder andere Benutzer sie stören können [[lkbm 5.1]] [[lkb 149–150]]\n– Besonders geeignet sind Pflanzen aus Stecklingen, weil sie genetisch gleich sind [[lkbm 5.1]] [[lkb 149–150]]\nWarum man Basilikum schneidet\n– An der Sprossspitze entstehen die meisten Wuchsstoffe, sie unterdrücken die Seitentriebe [[lkb 146–147]]\n– Schneidet man die Spitze ab, verzweigt sich die Pflanze [[lkb 146–147]]\n– Regelmäßiges Zurückschneiden bringt viele Blätter zum Ernten, ohne Schnitt blüht das Basilikum und bildet keine neuen Blätter mehr [[lkb 146–147]]\nKinder und Pflanzen\n– Je mehr Kinder selbst mit Pflanzen tun, desto besser gefällt ihnen der Unterricht [[lkb 140–141]]",
   "lernvoraussetzungen": "Die Kinder haben Vermutungen schon geäußert und kurze Versuche nach Anleitung durchgeführt. Einen eigenen Versuch mit Kontrolle zu planen ist für viele neu. Arbeiten mit Schere und Pflanze sowie Arbeitsteilung in der Gruppe sind aus dem Schulgarten bekannt.",
   "lv": {
    "vw": [
@@ -392,8 +438,176 @@
    "Die Schülerinnen und Schüler können zum Streit um das Basilikum mit Begründung eine Vermutung zur Forscherfrage aufstellen.",
    "Die Schülerinnen und Schüler können mit Hilfe der Planungstabelle fair einen Versuch mit Kontrollpflanze planen.",
    "Die Schülerinnen und Schüler können nach dem eigenen Plan sorgfältig zwei Basilikumpflanzen für den Vergleich vorbereiten.",
-   "Die Schülerinnen und Schüler können am Beispiel der beiden Vorführpflanzen in zwei bis drei Sätzen eine Gärtnerregel ableiten."
-  ]
+   "Die Schülerinnen und Schüler können am Beispiel der beiden Vorführpflanzen in zwei bis drei Sätzen eine vorläufige Gärtnerregel ableiten."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Mia und Ben für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mia: Schneiden!",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     },
+     {
+      "v": "Ben: Halt!",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten zum Planen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "gleich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "anders",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kontrolle",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Zähler",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Gärtner",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     },
+     {
+      "v": "Schreiber",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Gießer",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fremde Versuche",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Lea prüft Dünger. Topf A: Dünger, am Fenster. Topf B: kein Dünger, im Flur.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ali prüft Licht. Topf A: hell, viel Wasser. Topf B: dunkel, wenig Wasser.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nora prüft Wasser. Topf A: große Pflanze, gießen. Topf B: kleine Pflanze, nicht gießen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tim prüft die Erde. Er hat nur einen Topf mit neuer Erde.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Aus Stecklingen oder Saat Basilikum ziehen: je Gruppe 2 möglichst gleiche Töpfe mit nur einem Stängel und 3 bis 4 Blattpaaren, dazu 2 Ersatz. Töpfe aus dem Handel mit vielen Stängeln vorher teilen.",
+    "tage": 56
+   },
+   {
+    "t": "2 Vorführpaare ansetzen und bei je einer Pflanze jede Woche die Spitzen abschneiden",
+    "tage": 42
+   },
+   {
+    "t": "Hellen, warmen, geschützten Platz für alle 12 Töpfe klären",
+    "tage": 7
+   },
+   {
+    "t": "Vorführpaare ansehen: Sieht man den Unterschied deutlich? Sonst ein Foto eines früheren Versuchs bereitlegen.",
+    "tage": 3
+   },
+   {
+    "t": "Blätter drucken, Karten schneiden, das falsche Beispiel (zwei ungleiche Pflanzen) bereitstellen",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Versuchspolizei",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Gibt jedem Paar eine Karte mit einem fremden Versuch: „Findet, was nicht fair ist, und repariert den Plan mit einem Satz.“\nSammelt zwei Reparaturen und fragt: „Welche Sache soll hier eigentlich geprüft werden?“",
+   "kinder": "Lesen die Karte, nennen die zweite veränderte Sache und schreiben die Reparatur auf die Rückseite.\nAntworten zum Beispiel „Beide müssen gleich viel Wasser bekommen“.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Fremde Versuche"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Töpfe früh stehen. Die Regel wird auf neue Fragen übertragen, bei denen nicht mehr das Schneiden geprüft wird."
+  },
+  "dida": {
+   "exemplar": "Der Basilikumschnitt steht für jede gärtnerische Maßnahme, deren Wirkung man nicht sofort sieht. An ihm lässt sich zeigen, wie man eine Gärtnerregel prüft, statt sie nur zu glauben. Derselbe Plan passt später zu Dünger, Gießen oder Mulch.",
+   "gegenwart": "Kinder dieser Klasse kennen Basilikum als Topf aus der Küche, der oft rasch kahl wird. Im Schulgarten haben sie schon Kräuter geerntet, ohne zu wissen, was die Schnittstelle mit dem Weiterwachsen zu tun hat.",
+   "zukunft": "Der Gedanke, nur eine Bedingung zu ändern und eine Kontrolle danebenzustellen, trägt alle späteren Versuche, auch in der weiterführenden Schule. Wer versteht, dass ein Schnitt das Wachstum lenkt, hat eine Grundlage für Ausgeizen und Obstbaumschnitt.",
+   "struktur": "Die Stunde verbindet eine Ursache (Spitze weg), eine Wirkung (Seitentriebe treiben aus) und eine Folge für das Gärtnern (mehr Blätter zum Ernten). Ob die Ursache wirklich die Ursache ist, zeigt nur der Vergleich mit der Kontrolle unter sonst gleichen Bedingungen.",
+   "zugang": "Der Streit zwischen Mia und Ben lässt jedes Kind Partei ergreifen, denn beide Ansichten leuchten ein. Fragwürdig wird die Sache, weil Abschneiden mehr Blätter bringen soll. Anschaulich wird sie an den Vorführpaaren, an denen man Seitentriebe zählen kann.",
+   "bildung": "Die Kinder erfahren, dass man Regeln im Garten prüfen kann und dass ein Eingriff anders wirken kann, als man erwartet. Sie erleben sich als Menschen, die eine Frage mit einem eigenen Plan beantworten und dabei auch Wochen warten müssen.",
+   "reduktion": "Verändert wird nur der Schnitt. Die Wuchsstoffe bleiben bei einem Satz: Ein Stoff aus der Spitze bremst die Seitentriebe. Die Namen der Hormone und ihr Zusammenspiel fehlen. Die Vereinfachung bleibt richtig, weil sie die Richtung der Wirkung korrekt wiedergibt.",
+   "lernaufgabe": "„Plant und setzt einen Versuch an, der zeigt, was das Abschneiden der Spitze beim Basilikum bewirkt. Er muss so gerecht sein, dass auch Ben das Ergebnis glauben müsste.“ Die Gruppe muss selbst entscheiden, was gleich bleibt und was gezählt wird.",
+   "methodik": "Erst vermuten, dann an einem falschen Beispiel die Regeln gewinnen, dann selbst planen: So haben die Regeln einen Anlass. Ein bloßes Nacharbeiten der Versuchsanleitung würde die Kontrolle zu einem Arbeitsschritt ohne Sinn machen. Die Vorführpaare kommen erst nach dem Ansetzen, damit sie den eigenen Plan nicht vorwegnehmen.",
+   "diff": "Alle vermuten, planen, setzen an und formulieren eine Regel. Die Basis stützt sich auf zwei Wahlmöglichkeiten, Wortkarten, die vorbereitete Tabelle und den Lückensatz. Erweiterte Kinder planen den Düngerversuch und begründen die Kontrolle. Entschieden wird beim Planen: Wer bei „Wasser“ nicht weiß, was gleich heißt, bekommt die Wortkarten.",
+   "schwierig": "Gruppen wollen beide Pflanzen schneiden, weil beide schön werden sollen: an die Frage erinnern und fragen, womit man dann vergleicht. Die zwei Töpfe sehen schon am Anfang verschieden aus: tauschen oder den Unterschied ins Tagebuch schreiben. Kinder lesen am Vorführpaar ab, dass die eigene Vermutung falsch war: Auch eine widerlegte Vermutung war nützlich.",
+   "momente": "Beim falschen Beispiel: Nennt das Kind nur eine Störung oder alle? Beim Planen: Kann es sagen, warum Pflanze A nicht geschnitten wird? Am Ende zeigt der Zettelsatz, ob „Kontrolle“ als Vergleich verstanden ist oder nur als Wort."
+  }
  },
  "blaetter": [
   {
@@ -402,7 +616,8 @@
    "s": {
     "titel": "Schneiden oder lassen?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -447,7 +662,8 @@
    "s": {
     "titel": "Planen wie Forscher",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -468,7 +684,7 @@
        "[gleich]"
       ],
       [
-       "Wasser",
+       "Wassermenge",
        "[gleich]",
        "[gleich]"
       ],
@@ -525,11 +741,12 @@
    "s": {
     "titel": "Unser Versuchstagebuch",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
-     "text": "Schaut jede Woche nach. **A** ist die Kontrolle, **B** wird immer wieder geschnitten.",
+     "text": "Schaut jede Woche nach. **A** ist die Kontrolle. Bei **B** schneidet ihr die Spitze immer wieder ab. Ein Seitentrieb ist ein kleiner neuer Trieb in der Ecke zwischen Blatt und Stängel.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -539,8 +756,8 @@
      "zellen": [
       [
        "Datum",
-       "Blattpaare A",
-       "Blattpaare B",
+       "Seitentriebe A",
+       "Seitentriebe B",
        "Blüten bei A?",
        "Blüten bei B?"
       ],
@@ -592,7 +809,7 @@
     },
     {
      "anw": "Vergleiche nach vier Wochen A und B. Was hat sich verändert?",
-     "loesung": "Zum Beispiel: B hat mehr Seitentriebe und Blätter, A hat eher Blüten.",
+     "loesung": "Zum Beispiel: B hat mehr Seitentriebe und ist buschiger, A ist höher und bekommt eher Blüten.",
      "niveau": 2,
      "z": 3,
      "lin": "",

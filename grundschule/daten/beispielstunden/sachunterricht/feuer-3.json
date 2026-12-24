@@ -1,0 +1,581 @@
+{
+ "thema": "sachunterricht/feuer",
+ "titel": "Warm, hell und gefährlich: Ist das Feuer unser Freund?",
+ "kurz": "Vor einer echten Kerze philosophieren die Kinder über Freund und Feind, ordnen Feuerbilder und üben, was sie mit einem gefundenen Feuerzeug tun.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Am Beispiel Feuer Nutzen und Gefahr unterscheiden und umsichtiges Verhalten mit Feuerzeug und Streichholz beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-6",
+    "t": "die Bedeutung umsichtigen Handelns für das gemeinsame Wohlergehen verstehen (BNE)."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wann Feuer uns hilft und wann es gefährlich ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der brennenden Kerze im Glas",
+     "mass": "mit eigenen Worten",
+     "inhalt": "zwei Dinge, die er mit Augen, Ohren oder Nase wahrnimmt,",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf Auge, Ohr oder Nase und einem Wort",
+     "erw": "mit zwei ganzen Sätzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gesprächskreis",
+     "mass": "mit einem Grund",
+     "inhalt": "die Frage, ob Feuer ein Freund ist,",
+     "op": "beantworten"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen des Steins auf Ja, Nein oder Beides und ein Wort dazu",
+     "erw": "mit einem Satz mit „weil“, der beide Seiten nennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Feuerbildern der Vierergruppe",
+     "mass": "richtig",
+     "inhalt": "Bilder von nützlichem und gefährlichem Feuer",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei eindeutigen Bildern Geburtstagskerze und brennendes Haus",
+     "erw": "mit der Zusatzkarte „Kerze am Vorhang“ und der Erklärung, warum dieselbe Kerze gefährlich wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Spiel mit der Bildkarte Feuerzeug",
+     "mass": "sicher",
+     "inhalt": "das richtige Verhalten bei einem gefundenen Feuerzeug",
+     "op": "vorführen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "als finderndes Kind mit den Worten „Liegen lassen, Hilfe holen“",
+     "erw": "auch als erwachsene Person, die lobt und erklärt, warum das richtig war"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Flamme im Glas",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt vorher die Regel fest: „Alle bleiben auf ihrem Platz. Nur ich bin bei der Flamme.“\nStellt das Glas mit der Kerze auf die feuerfeste Platte in die Mitte und zündet sie an. Wartet eine halbe Minute.\nFragt nacheinander: „Was sehen deine Augen? Was hören deine Ohren? Was riecht deine Nase?“ Zeigt dabei auf Auge, Ohr und Nase.\nBläst die Kerze aus: „Riecht ihr jetzt etwas? Seht ihr etwas?“\nFragt: „Wo habt ihr Feuer schon einmal warm auf der Haut gespürt?“",
+    "kinder": "Setzen sich mit gefalteten Händen in den Kreis und schauen still.\nSagen zum Beispiel: „Es ist gelb“, „Es wackelt“, „Man hört fast nichts“.\nBeobachten die dünne Rauchfahne und sagen: „Jetzt stinkt es“, „Da ist Rauch“.\nErzählen: „Am Ofen“, „Beim Lagerfeuer“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Kerze im hohen Glas auf einer Steinplatte"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Langstielfeuerzeug (bleibt bei der Lehrkraft)"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Becher Wasser"
+     }
+    ],
+    "kommentar": "Die stille Beobachtung schafft Ruhe und Respekt vor der Flamme. Der Rauch nach dem Ausblasen ist sicher zu sehen und zu riechen."
+   },
+   {
+    "phase": "Ist das Feuer ein Freund?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Philosophisches Gespräch",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt die drei Karten „Ja“, „Nein“, „Beides“ in die Mitte und liest sie vor.\nStellt die Frage: „Ist das Feuer ein Freund?“ Gibt eine halbe Minute zum stillen Nachdenken.\nLässt je vier Kinder zugleich ihren Stein legen.\nGibt den Redestein weiter: „Warum liegt dein Stein dort?“ Fragt nach: „Gilt das immer?“ Hört etwa sechs Gründe und wertet keinen ab.",
+    "kinder": "Denken still nach und legen ihren Stein auf eine Karte.\nBegründen: „Beim Grillen hilft es“, „Es kann mich verbrennen“, „Beides, weil es warm macht und wehtun kann“.\nHören einander zu und dürfen widersprechen: „Aber wenn keiner aufpasst …“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Antwortkarten Ja, Nein, Beides"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Muggelsteine"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Redestein"
+     }
+    ],
+    "kommentar": "Erst legt sich jedes Kind fest, dann wird gesprochen. So hat auch ein stilles Kind eine Meinung, auf die es später zurückkommen kann."
+   },
+   {
+    "phase": "Freund oder Feind: Bilder ordnen",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erklärt mit zwei Tellern: lachendes Gesicht heißt Freund, trauriges Gesicht heißt Feind. Legt die Karte „Brandfleck“ vor und denkt laut vor.\nVerteilt je Gruppe sechs Bildkarten. Gibt die Karte „Kerze am Vorhang“ an ein Kind, das schon gut begründet.\nFragt an den Tischen: „Warum liegt das hier? Passt es auch auf den anderen Teller?“\nLässt zwei Gruppen ein Bild zeigen, das zwischen den Tellern liegt.",
+    "kinder": "Nehmen reihum eine Karte, sagen, was darauf ist, und legen sie auf einen Teller oder dazwischen.\nEinigen sich: „Der Ofen ist ein Freund, aber man darf ihn nicht anfassen.“\nZeigen ihr Zwischenbild und begründen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Feuerbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zusatzkarte Kerze am Vorhang"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Pappteller (lachendes und trauriges Gesicht)"
+     }
+    ],
+    "kommentar": "Der Platz zwischen den Tellern macht sichtbar, dass nicht das Feuer gut oder böse ist, sondern dass es darauf ankommt, wo und wie es brennt.",
+    "auftrag": [
+     "5 Minuten",
+     "Legt jedes Bild zum lachenden oder traurigen Gesicht.",
+     "In der Vierergruppe, reihum eine Karte",
+     "Teller mit Gesichtern, Lehrkraft",
+     "Fertig, wenn alle Bilder liegen und jeder einmal gesprochen hat.",
+     "Zwei Gruppen zeigen ein Bild.",
+     "Bildkarten „Freund oder Feind“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zuerst die Geburtstagskerze und das brennende Haus. Beide Bilder sind eindeutig. Sagt dazu: „hilft“ oder „schadet“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt die Zusatzkarte „Kerze am Vorhang“, vergleicht sie mit der Geburtstagskerze und sagt, was die Kerze gefährlich macht."
+     }
+    ]
+   },
+   {
+    "phase": "Finger weg: Das Feuerzeug auf dem Sofa",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die große Bildkarte „Feuerzeug“ auf einen Stuhl: „Das ist unser Sofa. Du findest das. Was machst du?“\nSpielt mit einem Kind vor: nicht anfassen, zu einer erwachsenen Person gehen, sagen: „Da liegt ein Feuerzeug.“\nSpricht den Merkspruch vor: „Liegen lassen, Bescheid sagen.“ Ergänzt: „Brennt schon etwas, gehst du weg und rufst laut. Erwachsene rufen die 112.“\nGibt jedem Paar eine kleine Feuerzeugkarte für den Stuhl, lässt alle Paare gleichzeitig spielen und dann tauschen.",
+    "kinder": "Schauen beim Vorspielen zu und sprechen den Merkspruch nach, mit Stoppzeichen der Hand.\nSpielen zu zweit: Ein Kind findet die Karte, das andere ist die erwachsene Person. Dann wechseln sie.\nZwei Paare spielen vor, die Klasse zeigt mit dem Daumen, ob das Kind die Karte angefasst hat.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Feuerzeugkarten und Merkbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Feuerzeugkarte für jedes Paar"
+     }
+    ],
+    "kommentar": "Ein Verhalten, das im Ernstfall gelingen soll, wird getan und nicht nur besprochen. Echte Feuerzeuge bleiben aus dem Spiel.",
+    "auftrag": [
+     "4 Minuten",
+     "Spielt: Du findest ein Feuerzeug.",
+     "Zu zweit, dann Rollentausch",
+     "Merkbilder an der Tafel",
+     "Fertig, wenn jedes Kind einmal gefunden hat.",
+     "Zwei Paare spielen vor.",
+     "Rollenspiel „Liegen lassen, Bescheid sagen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ist zuerst das Kind, das findet. Zeigt auf die beiden Merkbilder und sagt den Merkspruch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ist zuerst die erwachsene Person, fragt „Hast du es angefasst?“ und erklärt, warum Liegenlassen richtig ist."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Feuerbild für die große Flamme",
+    "min": 7,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt das große Plakat: eine Flamme, links das lachende, rechts das traurige Gesicht.\nVerteilt je Kind eine kleine Papierflamme: „Male, wo ein Feuer hilft oder wo es schadet.“\nGeht herum, lässt sich das Bild erzählen und schreibt auf Wunsch ein Wort darunter.\nWer fertig ist, klebt auf und erzählt dem Nachbarkind.",
+    "kinder": "Malen ein eigenes Feuerbild, zum Beispiel Herd, Fackel, verbrannte Pfanne.\nEntscheiden, auf welche Seite es gehört, und kleben es dort auf.\nErzählen: „Mein Feuer ist ein Freund, weil es die Suppe kocht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Papierflammen (etwa A6)"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte, Klebestifte"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Plakat A1 mit großer Flamme"
+     }
+    ],
+    "kommentar": "Jedes Kind überträgt die Unterscheidung auf eine eigene Erfahrung und muss sich für eine Seite entscheiden.",
+    "auftrag": [
+     "7 Minuten",
+     "Male ein Feuer und klebe es auf die richtige Seite.",
+     "Jedes Kind für sich",
+     "Bildkarten an der Tafel",
+     "Fertig, wenn dein Bild klebt.",
+     "Dem Nachbarkind erzählen",
+     "Feuerbild für das Klassenplakat"
+    ]
+   },
+   {
+    "phase": "Reflexion: Würdest du deinen Stein anders legen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt das Plakat in den Kreis und zeigt auf ein Bild links und eines rechts.\nFragt noch einmal: „Ist das Feuer ein Freund? Würdest du deinen Stein anders legen?“\nZeigt die Feuerzeugkarte: „Und wem gehört das?“ Alle zeigen auf das Merkbild mit der erwachsenen Person.\nDaumenprobe: „Ich weiß, was ich tue, wenn ich ein Feuerzeug finde.“",
+    "kinder": "Legen ihren Stein noch einmal und sagen, ob sie bei ihrer Meinung bleiben.\nSagen: „Freund, wenn ein Erwachsener aufpasst. Feind, wenn keiner aufpasst.“\nSprechen gemeinsam: „Liegen lassen, Bescheid sagen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Antwortkarten Ja, Nein, Beides"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Feuerzeugkarten und Merkbilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat mit den Feuerbildern"
+     }
+    ],
+    "kommentar": "Der zweite Stein macht das Weiterdenken sichtbar. Der Merkspruch steht am Ende, damit er als Letztes im Ohr bleibt."
+   }
+  ],
+  "material": "1 Kerze im hohen Glas, 1 feuerfeste Steinplatte, 1 Langstielfeuerzeug nur für die Lehrkraft, 1 Becher Wasser\n24 Muggelsteine, 1 Redestein\nJe Gruppe (6 Gruppen): 2 Pappteller mit lachendem und traurigem Gesicht\n1 Plakat A1 mit großer Flamme, 24 Papierflammen (etwa A6), Buntstifte, Klebestifte",
+  "notizen": "Plan B\n– Kerze darf im Raum nicht brennen: Foto oder Video einer Kerzenflamme zeigen, Sinne aus der Erinnerung nennen.\n– Zeit knapp: Die Feuerbilder malen die Kinder später in einer freien Zeit.\nErwartete Ergebnisse\n– Freund: Ofen, Geburtstagskerze, Lagerfeuer. Feind: Brandfleck, brennendes Haus, meist auch Rauch. Begründete Zwischenlagen gelten.\nSicherheit\n– Die Kerze brennt nur im Einstieg und nie unbeaufsichtigt. Abstand zur Flamme mindestens 1,5 Meter.\n– Kein echtes Feuerzeug in Kinderhand, auch kein leeres.\n– Hat ein Kind einen Brand erlebt, darf es schweigen oder neben der Lehrkraft sitzen. Niemand muss erzählen.",
+  "sachanalyse": "Feuer wahrnehmen\n– Feuer zeigt sich als Licht, als Wärme und an den Spuren wie Asche, Brandflecken und Rauch [[lfr 17]]\n– Augen sehen Flammen und Rauch, die Nase riecht den Rauch, die Haut spürt Wärme, die Ohren hören das Knistern [[lfr 63]] [[lfr 65]]\nFreund und Feind\n– Menschen nutzen Feuer für Licht, Wärme, Kochen und Schutz vor Tieren, es bringt aber auch Gefahren [[lfr 17]]\n– Feuer kann Verbrennungen und Blasen auf der Haut verursachen und die Augen schädigen [[lfr 66]]\n– Brandrauch ist noch gefährlicher als die Flammen selbst [[lfr 80]]\n– Bei einem brennenden Papierkorb brennt nach etwa 40 Sekunden der Vorhang, nach etwa einer Minute wird der Rauch immer dichter [[lfr 78–79]]\nSicher handeln\n– Zu offenem Feuer gehören eine feuerfeste Unterlage, ein sicherer Stand der Kerze und Löschmittel [[lfr 41]]\n– Im Brandfall holt man Erwachsene zu Hilfe oder ruft die Feuerwehr unter 112 [[lfr 111]]",
+  "lernvoraussetzungen": "Die Kinder kennen Kerzen und haben Erfahrungen mit Feuer aus dem Alltag. Sie können im Sitzkreis bleiben und einander kurz zuhören. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Augen, Ohren und Nase als Sinne benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "im Kreis abwarten, bis der Redestein kommt",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine kleine Szene zu zweit nachspielen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Feuer ist immer böse."
+    },
+    {
+     "t": "Eine kleine Flamme kann nicht gefährlich werden."
+    },
+    {
+     "t": "Mit dem Feuerzeug darf ich spielen, wenn ich vorsichtig bin."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Eindeutige Bilder und Antworten durch Legen für Kinder, die wenig sprechen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzkarte und Erwachsenenrolle für Kinder, die sicher begründen",
+     "art": "diff"
+    },
+    {
+     "t": "Freund, Feind und Bescheid sagen mit Gesten begleiten",
+     "art": "sprache"
+    },
+    {
+     "t": "Kerze vorher im Klassenraum ausprobieren, Rauchmelder beachten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Mit der Schulleitung klären, ob eine Kerze im Klassenraum brennen darf, und prüfen, ob der Rauch beim Ausblasen den Rauchmelder auslöst",
+    "tage": 7
+   },
+   {
+    "t": "Karten drucken und schneiden (12 kleine Feuerzeugkarten), Plakat mit großer Flamme zeichnen, 24 Papierflammen ausschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Kerze, Steinplatte, Glas und Wasserbecher bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Antwortkarten Ja, Nein, Beides",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ja",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Nein",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Beides",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='30' cy='50' r='22'/%3E%3Cpath d='M20 50l8 8 14-16'/%3E%3Ccircle cx='72' cy='50' r='22'/%3E%3Cpath d='M63 41l18 18M81 41L63 59'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Feuerbilder Freund oder Feind",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ofen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='22' y='30' width='56' height='56' rx='4'/%3E%3Crect x='32' y='44' width='36' height='30'/%3E%3Cpath d='M28 86v8M72 86v8M45 30V8h12v22'/%3E%3Cpath d='M50 72c-7.199999999999999 -1.2 -8.4 -9.6 -3.5999999999999996 -15.6c0.6 4.2 3.0 4.8 3.5999999999999996 3.5999999999999996c-1.2 -6.0 1.2 -9.6 4.2 -12.0c-0.6 7.199999999999999 6.6 10.2 5.3999999999999995 16.8c-0.6 4.8 -4.8 7.199999999999999 -9.6 7.199999999999999z'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Geburtstagskerze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 90h64V62H18z'/%3E%3Cpath d='M18 72q8 8 16 0t16 0 16 0 16 0'/%3E%3Cpath d='M50 62V38'/%3E%3Cpath d='M50 37c-6.0 -1.0 -7.0 -8.0 -3.0 -13.0c0.5 3.5 2.5 4.0 3.0 3.0c-1.0 -5.0 1.0 -8.0 3.5 -10.0c-0.5 6.0 5.5 8.5 4.5 14.0c-0.5 4.0 -4.0 6.0 -8.0 6.0z'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Lagerfeuer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M50 68c-15.600000000000001 -2.6 -18.2 -20.8 -7.800000000000001 -33.800000000000004c1.3 9.1 6.5 10.4 7.800000000000001 7.800000000000001c-2.6 -13.0 2.6 -20.8 9.1 -26.0c-1.3 15.600000000000001 14.3 22.1 11.700000000000001 36.4c-1.3 10.4 -10.4 15.600000000000001 -20.8 15.600000000000001z'/%3E%3Cpath d='M22 76l52 14M78 76L26 90'/%3E%3Ccircle cx='12' cy='88' r='6'/%3E%3Ccircle cx='88' cy='88' r='6'/%3E%3Ccircle cx='50' cy='94' r='5'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Brandfleck",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 20h52v34H6z'/><path fill='black' d='M24 30l6 3 5-5 2 7 8 1-6 6 4 6-9-1-3 6-4-6-8 3 3-8-5-4 8-2z'/></svg>"
+     },
+     {
+      "v": "Rauch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 58h44'/><path d='M20 52c-8-8 8-12 0-20s8-12 0-22'/><path d='M34 52c-10-10 10-14 0-26s10-12 2-22'/><path d='M48 52c-8-8 8-12 0-20s8-12 0-20'/></svg>"
+     },
+     {
+      "v": "Das Haus brennt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 92V48L50 22l34 26v44z'/%3E%3Crect x='42' y='70' width='16' height='22'/%3E%3Crect x='24' y='56' width='16' height='14'/%3E%3Crect x='62' y='56' width='16' height='14'/%3E%3Cpath d='M32 66c-8.399999999999999 -1.4 -9.799999999999999 -11.2 -4.199999999999999 -18.2c0.7 4.8999999999999995 3.5 5.6 4.199999999999999 4.199999999999999c-1.4 -7.0 1.4 -11.2 4.8999999999999995 -14.0c-0.7 8.399999999999999 7.699999999999999 11.899999999999999 6.3 19.599999999999998c-0.7 5.6 -5.6 8.399999999999999 -11.2 8.399999999999999z'/%3E%3Cpath d='M70 66c-8.399999999999999 -1.4 -9.799999999999999 -11.2 -4.199999999999999 -18.2c0.7 4.8999999999999995 3.5 5.6 4.199999999999999 4.199999999999999c-1.4 -7.0 1.4 -11.2 4.8999999999999995 -14.0c-0.7 8.399999999999999 7.699999999999999 11.899999999999999 6.3 19.599999999999998c-0.7 5.6 -5.6 8.399999999999999 -11.2 8.399999999999999z'/%3E%3Cpath d='M52 30c-9.600000000000001 -1.6 -11.200000000000001 -12.8 -4.800000000000001 -20.8c0.8 5.6000000000000005 4.0 6.4 4.800000000000001 4.800000000000001c-1.6 -8.0 1.6 -12.8 5.6000000000000005 -16.0c-0.8 9.600000000000001 8.8 13.600000000000001 7.2 22.400000000000002c-0.8 6.4 -6.4 9.600000000000001 -12.8 9.600000000000001z'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zusatzkarte Kerze am Vorhang",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Kerze am Vorhang",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 90h84M40 90V66h12v24'/%3E%3Cpath d='M46 65c-7.199999999999999 -1.2 -8.4 -9.6 -3.5999999999999996 -15.6c0.6 4.2 3.0 4.8 3.5999999999999996 3.5999999999999996c-1.2 -6.0 1.2 -9.6 4.2 -12.0c-0.6 7.199999999999999 6.6 10.2 5.3999999999999995 16.8c-0.6 4.8 -4.8 7.199999999999999 -9.6 7.199999999999999z'/%3E%3Cpath d='M56 8h34M58 8q8 20-2 42t2 38M70 8q8 20-2 42t2 38M84 8v80'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Feuerzeugkarten und Merkbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Feuerzeug",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='34' y='38' width='30' height='54' rx='5'/%3E%3Crect x='34' y='26' width='30' height='12'/%3E%3Ccircle cx='42' cy='24' r='7'/%3E%3Cpath d='M54 26v-8h10v8'/%3E%3C/svg%3E",
+      "n": 2
+     },
+     {
+      "v": "Liegen lassen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='50' r='44'/%3E%3Cpath d='M36 64V34a5 5 0 0 1 10 0v14V28a5 5 0 0 1 10 0v20V32a5 5 0 0 1 10 0v34q0 14-16 14t-18-10l-8-14q4-6 12 6'/%3E%3Cpath d='M19 19l62 62' stroke-width='5'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Bescheid sagen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='36' cy='20' r='10'/%3E%3Cpath d='M36 30v34M36 40L20 54M36 40l20 6M36 64L24 92M36 64l12 28'/%3E%3Ccircle cx='72' cy='46' r='8'/%3E%3Cpath d='M72 54v22M72 62l-16-16M72 76l-8 16M72 76l8 16'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Feuerzeugkarte für jedes Paar",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Feuerzeug",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='34' y='38' width='30' height='54' rx='5'/%3E%3Crect x='34' y='26' width='30' height='12'/%3E%3Ccircle cx='42' cy='24' r='7'/%3E%3Cpath d='M54 26v-8h10v8'/%3E%3C/svg%3E"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mit welchem Sinn merke ich es?",
+   "min": 4,
+   "soz": [
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Sagt nacheinander vier Sätze: „Es knistert.“ „Es riecht verbrannt.“ „Es flackert hell.“ „Meine Haut wird heiß.“\nFragt nach jedem: „Womit merkst du das? Und was tust du, wenn du allein bist?“",
+   "kinder": "Zeigen auf Ohr, Nase, Auge oder Arm.\nSagen zum Satz „Es riecht verbrannt“: „Sofort Bescheid sagen.“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Bilder früh kleben. Die Kinder verbinden die Sinne mit einer Handlung: Wer etwas Verbranntes riecht, sagt Bescheid."
+  },
+  "dida": {
+   "exemplar": "Das Feuer ist ein Beispiel für Dinge, die nützen und schaden können, je nachdem, wie Menschen mit ihnen umgehen. An ihm lässt sich früh üben, nicht vorschnell „gut“ oder „böse“ zu sagen, sondern nach den Umständen zu fragen. Strom, Wasser oder ein scharfes Messer lassen sich später genauso befragen.",
+   "gegenwart": "Erstklässler erleben Geburtstagskerzen, Adventskerzen, Grill und Ofen, oft als etwas Schönes. Zugleich liegen zu Hause Feuerzeuge in Reichweite. Die Stunde setzt an beidem an: an der Freude an der Flamme und an dem Moment, in dem ein Kind allein etwas findet.",
+   "zukunft": "Aus der Haltung dieser Stunde wachsen später der Umgang mit dem Streichholz unter Aufsicht, das Verhalten bei Rauch und die Frage, was ein Feuer zum Brennen braucht. Auch das Abwägen zweier Seiten an einer Sache wird in vielen Themen wieder gebraucht.",
+   "struktur": "Dasselbe Feuer hat zwei Wirkungen. Ob es hilft oder schadet, hängt davon ab, wo es brennt und ob ein Erwachsener darauf achtet. Aus dieser Abhängigkeit folgt die Regel für Kinder: Werkzeuge, die Feuer machen, bleiben in Erwachsenenhand.",
+   "zugang": "Eine echte Flamme im Glas zieht alle in den Bann und lässt sich ohne Vorwissen beschreiben. Die Frage, ob dieses schöne Licht ein Freund ist, hat keine schnelle Antwort und bringt die Kinder zum Begründen. Stein, Teller und Spiel machen jede Entscheidung sichtbar, ohne Schrift.",
+   "reduktion": "Ausgewählt sind Wahrnehmung, Nutzen, Gefahr und eine einzige Regel. Verbrennungsdreieck, Löschen, Fluchtwege und Notruf im Einzelnen bleiben weg. Dass der Rauch besonders gefährlich ist, wird nur am Bild genannt. Die Vereinfachung „Feuerzeug nur in Erwachsenenhand“ gilt für dieses Alter ohne Einschränkung.",
+   "methodik": "Zuerst wird geschaut, dann geurteilt, dann an Bildern geprüft und erst danach gehandelt. Das philosophische Gespräch steht vor dem Sortieren, damit die Kinder eigene Gründe suchen, ehe Bilder sie nahelegen. Ein Film über einen Brand würde Angst in den Vordergrund rücken. Die Kerze zeigt auch das Schöne.",
+   "diff": "Alle beobachten, legen ihren Stein, ordnen, spielen und malen. Basis hat die zwei eindeutigen Bilder und ist zuerst das findende Kind. Erweitert hat zusätzlich die Vorhangkarte und spielt zuerst die erwachsene Person. Entschieden wird im Kreis: Wer mit „weil“ begründet, bekommt die Zusatzkarte.",
+   "schwierig": "Kinder erzählen lange von eigenen Erlebnissen: freundlich danken und zur Frage zurückführen. Ein Kind sagt, es dürfe zu Hause das Feuerzeug benutzen: nicht streiten, sondern sagen, dass in der Schule und allein die Regel gilt. Die Gruppe streitet über ein Bild: Es darf zwischen den Tellern bleiben.",
+   "bildung": "Bildungsinhalt ist, dass eine nützliche Sache Aufmerksamkeit und Verantwortung verlangt. Die Kinder erfahren, dass sie selbst etwas für die Sicherheit aller tun können, gerade indem sie etwas nicht anfassen und Bescheid sagen.",
+   "lernaufgabe": "„Ist das Feuer ein Freund? Lege deinen Stein und sag, warum.“ Die Frage ist offen, jedes Kind kann aus eigener Erfahrung antworten. Sie führt zum Nachdenken über Bedingungen, weil beide Antworten stimmen können, und am Ende zur Frage, was ich selbst tun muss.",
+   "momente": "Beim zweiten Stein zeigt sich, ob ein Kind eine Bedingung nennt wie „wenn jemand aufpasst“. Beim Sortieren: Sieht es im Ofen nur den Nutzen oder auch die heiße Tür? Im Spiel: Geht die Hand zur Karte, oder sucht das Kind sofort die erwachsene Person?"
+  },
+  "ziele": [
+   "Der Schüler kann an der brennenden Kerze im Glas mit eigenen Worten zwei Dinge, die er mit Augen, Ohren oder Nase wahrnimmt, nennen.",
+   "Der Schüler kann im Gesprächskreis mit einem Grund die Frage, ob Feuer ein Freund ist, beantworten.",
+   "Der Schüler kann an den Feuerbildern der Vierergruppe richtig Bilder von nützlichem und gefährlichem Feuer zuordnen.",
+   "Der Schüler kann im Spiel mit der Bildkarte Feuerzeug sicher das richtige Verhalten bei einem gefundenen Feuerzeug vorführen."
+  ]
+ },
+ "blaetter": []
+}

@@ -15,7 +15,7 @@
    "leitidee": "Zahl und Operation",
    "quelle": {
     "id": "th26-m-3",
-    "t": "Darstellungswechsel vornehmen"
+    "t": "Darstellungswechsel vornehmen (z. B. von einer Handlungssituation in eine bildhafte Darstellung oder symbolische Notation und umgekehrt)"
    }
   },
   "amk": [
@@ -64,7 +64,7 @@
     "diff": {
      "an": true,
      "basis": "mit dem Satzstreifen „Ich sehe … Gruppen. In jeder sind …“",
-     "erw": "mit Mal und Plus oder Minus, zum Beispiel 4 · 6 + 3"
+     "erw": "mit Malaufgabe und Plus oder Minus, zum Beispiel 4 · 6 = 24 und 24 + 3 = 27"
     }
    },
    {
@@ -154,6 +154,11 @@
      {
       "typ": "frei",
       "name": "6 kleine Teller, 34 Kastanien, ein 10er-Eierkarton"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Gruppenwörter"
      }
     ],
     "kommentar": "Dieselbe Gesamtzahl auf beiden Seiten lenkt den Blick weg vom Ergebnis auf die Gruppen. Manche Kinder ordnen sonst alles mit 12 Dingen der Aufgabe 3 · 4 zu [[pkarsv 26]]."
@@ -181,16 +186,22 @@
      },
      {
       "typ": "frei",
-      "name": "je nach Kind: Suchkarte oder Anbaukarte"
+      "name": "Klangzeichen"
      },
      {
-      "typ": "frei",
-      "name": "Klangzeichen"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Suchkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Anbaukarte"
      }
     ],
     "kommentar": "Die Kinder sehen Malaufgaben, bevor sie rechnen, und zwar dort, wo sie wirklich vorkommen [[gallin12 17]]. Die Aufgabe bleibt weg, damit später andere daran rätseln können.",
     "auftrag": [
-     "14 Minuten Suchen",
+     "14 Minuten",
      "Sucht mit der Malbrille und skizziert drei Funde.",
      "Mit dem Partnerkind, abwechselnd zeigen und zeichnen",
      "Suchkarte oder Anbaukarte",
@@ -215,20 +226,27 @@
      1,
      2
     ],
-    "lehrer": "Zeigt eine Musterseite: oben die große Skizze und der Fundort, unten eine aufgeklebte Haftnotiz als Klappe.\nSchreibt an: „Unter der Klappe: … …er und … · … = …“\nSagt: „Jedes Kind nimmt einen Fund aus eurem Zettel.“\nGeht herum und fragt: „Wie viele Gruppen? Wie viele in jeder? Welche Zahl im Satz meint was?“",
-    "kinder": "Wählen je einen Fund und zeichnen ihn groß auf eine Seite.\nSchreiben unter die Klappe zum Beispiel „3 Vierer, 3 · 4 = 12“.\nTauschen mit dem Partnerkind, ohne die Klappe zu heben: Es rät und prüft dann.\nWer mit der Anbaukarte arbeitet, schreibt zum Beispiel „4 Sechser und 3 einzelne, 4 · 6 + 3 = 27“.\nFrühfertige gestalten eine zweite Seite aus dem dritten Fund.",
+    "lehrer": "Zeigt eine Musterseite: oben die große Skizze und der Fundort, unten eine aufgeklebte Haftnotiz als Klappe.\nSchreibt an: „Unter der Klappe: … …er und … · … = …“\nSagt: „Jedes Kind nimmt einen anderen Fund von eurem Zettel.“\nGeht herum und fragt: „Wie viele Gruppen? Wie viele in jeder? Welche Zahl im Satz meint was?“",
+    "kinder": "Wählen je einen eigenen Fund und zeichnen ihn groß auf eine Seite.\nSchreiben unter die Klappe zum Beispiel „3 Vierer, 3 · 4 = 12“.\nTauschen mit dem Partnerkind, ohne die Klappe zu heben: Es rät und prüft dann.\nFrühfertige gestalten eine zweite Seite aus dem dritten Fund.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind: ein A4-Blatt, eine große Haftnotiz; Buntstifte"
+      "name": "je Kind ein A4-Blatt, eine große Haftnotiz, Buntstifte"
      },
      {
-      "typ": "frei",
-      "name": "Satzstreifen und Anbaukarten"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzstreifen"
      },
      {
-      "typ": "frei",
-      "name": "Musterseite"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Anbaukarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Musterseite und Lösungen"
      },
      {
       "typ": "werkz",
@@ -245,6 +263,16 @@
      "Fertig, wenn die Klappe beschriftet ist und dein Partnerkind geraten hat.",
      "Partnerkind vergleicht Skizze und Aufgabe.",
      "Meine Seite für das Mal-Rätselbuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen den Satzstreifen neben ihre Seite, kreisen in der Skizze jede Gruppe ein und schreiben unter die Klappe zuerst „3 Vierer“, dann 3 · 4."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Arbeiten mit der Anbaukarte und schreiben zum Beispiel: 4 Sechser und 3 einzelne, 4 · 6 = 24, 24 + 3 = 27."
+     }
     ]
    },
    {
@@ -325,6 +353,11 @@
      {
       "typ": "frei",
       "name": "Tafel, Hefte, eine Rätselseite"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Funde werden auf zwei Sätze verdichtet, die für jede neue Situation gelten: gleich große Gruppen, und bei Reihen zwei Blickrichtungen."
@@ -349,14 +382,14 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Tafel, Heftstreifen oder Ringe für das Buch"
+      "name": "Tafel, Schnellhefter oder zwei Ringe für das Rätselbuch"
      }
     ],
     "kommentar": "Drei neue Bilder zeigen, ob die Kinder die Bedingung „gleich groß“ anwenden. Das gemeinsame Buch gibt den eigenen Funden einen dauerhaften Platz."
    }
   ],
-  "material": "Einstieg: 6 kleine Teller, 34 Kastanien oder Muggelsteine (24 für die Teller, 10 für den Eierkarton), ein leerer 10er-Eierkarton\nJe Paar (12): Klemmbrett, Fundzettel (A4 quer mit drei Feldern, darunter „Fundort:“), Bleistift\nJe Kind: ein A4-Blatt, eine große Haftnotiz als Klappe (dazu Reserve), Buntstifte, Heft\nBasis: Suchkarte „Suche Dinge, die in Päckchen stehen. Kreise jede Gruppe ein.“ und Satzstreifen „Ich sehe … Gruppen. In jeder sind …“\nErweitert: Anbaukarte „Suche Gruppen, bei denen etwas übrig ist oder fehlt. Findest du nichts, zeichne 1 bis 4 einzelne Dinge dazu oder streiche eines weg.“\nMusterseite, zwei Stühle als Grenze, Klangzeichen, Timer, Schnellhefter oder zwei Ringe für das Rätselbuch",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Malaufgabe passt nur, wenn alle Gruppen gleich groß sind. Das Ergebnis ist heute Nebensache.\n– Die erste Zahl zählt die Gruppen, die zweite sagt, wie viele in jeder sind: 3 Vierer ist 3 · 4.\n– Reihen und Spalten darf man in beide Richtungen sehen. Bei anderen Funden gilt die Gruppe, die das Kind zeigen kann.\nMusterseite (vorher zeichnen)\n– Oben: ein Fenster mit 2 Reihen zu je 3 Scheiben, darunter „Fundort: Klassenraum“.\n– Unter der Haftnotiz: „2 Dreier und 2 · 3 = 6“.\nVorher prüfen\n– Einmal durch den Flur gehen: Gibt es mindestens zehn Fundorte? Sonst selbst welche aufstellen, zum Beispiel 3 Stühle (3 Vierer Beine), 2 Reihen mit je 4 Büchern, 4 Becher mit je 5 Stiften.\nTafelbild\n– Überschrift: Wann passt eine Malaufgabe?\n– Skizze: Teller mit 4, 4, 4 (ja) und mit 5, 4, 3 (nein)\n– Merksatz: Eine Malaufgabe passt, wenn alle Gruppen gleich groß sind. In Reihen und Spalten siehst du auch die Tauschaufgabe.\nDifferenzierung\n– Basis: Suchkarte für Päckchen, Kreise um jede Gruppe in der Skizze, Satzstreifen; unter der Klappe zuerst „3 Vierer“, dann 3 · 4.\n– Erweitert: Anbaukarte; Beispiele: 4 Sechser und 3 einzelne: 4 · 6 + 3 = 27. 3 Fünfer, einer fehlt: 3 · 5 − 1 = 14.\n– Alle suchen, zeichnen und lösen Rätsel. Die Karten bekommt, wer sie braucht.\n– Sprache: Die Wörter Gruppe, Reihe, Zweier, Dreier, Vierer, Fünfer hängen mit Punktebild an der Tafel.\nSicherheit\n– Feste Grenze in Sichtweite, keine Treppen, nicht klettern, nicht rennen. Türen und Fenster bleiben, wie sie sind.\n– Den Lerngang vorher den Nachbarklassen ankündigen.\nWenn die Zeit knapp wird\n– Statt Lerngang nur im Klassenraum suchen (10 Minuten).\n– Die Bewegungspause entfällt, die Rätselrunde endet nach vier Seiten je Paar. Heftzeichnung in der nächsten Stunde.",
+  "material": "6 kleine Teller, 34 Kastanien, 1 leerer 10er-Eierkarton\nJe Paar (12): Klemmbrett, Fundzettel, Bleistift\nJe Kind: A4-Blatt, große Haftnotiz und Reserve, Buntstifte, Heft\nFür die Reserve: 144 Kastanien oder Muggelsteine\n2 Stühle als Grenze, Klangzeichen, Timer, Schnellhefter oder 2 Ringe",
+  "notizen": "Plan B\n– Flur nicht nutzbar: 10 Minuten nur im Klassenraum suchen.\n– Zeit knapp: Die Bewegungspause entfällt, die Rätselrunde endet nach vier Seiten je Paar, die Heftzeichnung folgt in der nächsten Stunde.\nErwartete Ergebnisse\n– Fensterscheiben, Haken, Fliesen, Schrankfächer, Stuhlbeine.\n– Bei Funden ohne Reihen gilt die Gruppe, die das Kind zeigen kann.\nSicherheit\n– Feste Grenze in Sichtweite, keine Treppen, nicht klettern, nicht rennen. Türen und Fenster bleiben, wie sie sind.",
   "sachanalyse": "Malaufgaben in der Umgebung\n– Mit der Malbrille suchen Kinder Dinge in 2er- bis 5er-Paketen, zeichnen sie und schreiben eine Malaufgabe dazu [[gallin12 17]]\n– Malaufgaben lassen sich schon lange vor dem systematischen Einmaleins sehen [[gallin12 17]]\n– Verpackungen wie Eierkartons oder Pralinenschachteln haben eine multiplikative Struktur [[pkarsv 25]]\nGruppen, Reihen, Tauschaufgaben\n– Rechteckige Anordnungen machen die Rechteckstruktur besprechbar und lassen Tauschaufgaben sehen [[pkarsv 25]]\n– Zur Multiplikation gehören die Vorstellungen Wiederholen, Zusammenfassen und Vergleichen [[pkarsv 24]]\n– Beim Zusammenfassen werden gleich große Anzahlen gruppiert und ihre Gesamtzahl ermittelt [[pkarsv 24]]\n– Ein Unterrichtsziel ist, in gleich großen Gruppen zu denken und die Gruppensprache zu verwenden [[pkaw100mv]]\n– Handlung, Bild, Sprache und Mathesprache werden fortlaufend miteinander vernetzt [[pkaw100mv]]\nMögliche Schwierigkeiten\n– Manche Kinder ordnen alle Darstellungen mit 12 Dingen der Aufgabe 3 · 4 zu, egal wie sie angeordnet sind [[pkarsv 26]]\n– Manche achten nur auf einzelne Teile, etwa darauf, dass mehrmals die 4 zu sehen ist [[pkarsv 26]]",
   "lernvoraussetzungen": "Die Kinder haben Malaufgaben als gleich große Gruppen schon gelegt und kennen das Malzeichen. Skizzieren mit Punkten und Kästchen, Partnerarbeit und Regeln für das Arbeiten auf dem Flur werden vorausgesetzt.",
   "lv": {
@@ -432,7 +465,148 @@
    "Der Schüler kann am Beispiel gleich und ungleich belegter Teller nachvollziehbar begründen, warum eine Malaufgabe nur zu gleich großen Gruppen passt.",
    "Der Schüler kann durch Drehen einer Rätselseite mit Reihen und Spalten richtig die Aufgabe und die Tauschaufgabe zeigen.",
    "Der Schüler kann bei der Rätselrunde rücksichtsvoll die Lösung eines anderen Paares prüfen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Suchkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Suche Päckchen. Kreise jede Gruppe ein.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Anbaukarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Etwas übrig oder zu wenig? Sonst male dazu oder streiche.",
+      "r": "",
+      "bild": "zeichen:plus"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich sehe … Gruppen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "In jeder sind …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Gruppenwörter",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "der Zweier",
+      "r": "",
+      "bild": "punkte:2"
+     },
+     {
+      "v": "der Dreier",
+      "r": "",
+      "bild": "punkte:3"
+     },
+     {
+      "v": "der Vierer",
+      "r": "",
+      "bild": "punkte:4"
+     },
+     {
+      "v": "der Fünfer",
+      "r": "",
+      "bild": "punkte:5"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Musterseite, Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Musterseite (A4)\nOben: ein Fenster mit 2 Reihen zu je 3 Scheiben\nDarunter: Fundort: Klassenraum\nUnter der Klappe: 2 Dreier. 2 · 3 = 6\n\nTafelbild\nWann passt eine Malaufgabe?\n4  4  4   ja\n5  4  3   nein\nEine Malaufgabe passt, wenn alle Gruppen gleich groß sind.\nIn Reihen und Spalten siehst du auch die Tauschaufgabe.\n\nAnbaukarte, Beispiele\n4 Sechser und 3 einzelne: 4 · 6 = 24, 24 + 3 = 27\n3 Fünfer, einer fehlt: 3 · 5 = 15, 15 − 1 = 14\n\nBewegungspause bei 24 Kindern\n4 Sechser, 6 Vierer, 4 Fünfer und 4 übrig"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: 12 Kastanien, viele Malaufgaben",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Gibt jedem Paar 12 Kastanien: „Legt gleich große Gruppen. Wie viele verschiedene Malaufgaben findet ihr?“\nFragt am Ende: „Warum gehen keine Fünfer?“",
+   "kinder": "Legen und notieren zum Beispiel 2 Sechser, 6 Zweier, 3 Vierer, 4 Dreier, 1 Zwölfer und 12 Einer.\nSagen: „Bei Fünfern bleiben zwei übrig.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 12 Kastanien oder Muggelsteine"
+    }
+   ],
+   "kommentar": "Jetzt ist die Gesamtzahl vorgegeben und die Gruppen werden gesucht. So zeigt sich, dass zu einer Zahl mehrere Malaufgaben gehören. Lohnt sich, wenn die Rätselrunde früh endet."
+  },
+  "vorher": [
+   {
+    "t": "Einmal durch den Flur gehen: Gibt es mindestens zehn Fundorte? Sonst Stühle, Bücher oder Becher in gleich großen Gruppen aufstellen.",
+    "tage": 2
+   },
+   {
+    "t": "Nachbarklassen den Lerngang ankündigen",
+    "tage": 1
+   },
+   {
+    "t": "12 Fundzettel (A4 quer, drei Felder, darunter „Fundort:“) und eine Musterseite zeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Fensterscheiben, Haken und Stuhlbeine stehen für die Frage, die man an jede Menge richten kann: Sind hier Gruppen, und sind sie gleich groß? Wer das am Schulhaus prüft, hat den Kern der Malaufgabe, noch bevor es um Ergebnisse geht.",
+   "gegenwart": "Die Kinder laufen täglich an Garderobenhaken, Fliesen und Fensterreihen vorbei, ohne darin Gruppen zu sehen. Auch Getränkekästen, Eierschachteln und Tablettenstreifen zu Hause sind so gebaut und lassen sich nach der Stunde anders anschauen.",
+   "zukunft": "Das Sehen in Gruppen trägt später das Dividieren, weil Aufteilen dieselbe Struktur rückwärts liest. Gedrehte Reihenbilder bereiten Tauschaufgaben und in Klasse 4 den Flächeninhalt aus Reihen und Spalten vor.",
+   "struktur": "Eine Malaufgabe besteht aus zwei Angaben mit verschiedener Bedeutung: wie viele Gruppen und wie viele in jeder. Beide gelten nur, wenn die Gruppen gleich groß sind. In Reihen und Spalten lassen sich die Rollen tauschen, ohne dass ein Ding dazukommt.",
+   "zugang": "Zwei Tellerreihen mit je 12 Kastanien sehen gleich viel aus, aber nur eine erlaubt eine Malaufgabe. Dieser Widerspruch gibt dem Suchen ein Prüfkriterium. Die Malbrille aus Daumen und Zeigefingern macht daraus einen Auftrag für den Blick.",
+   "reduktion": "Das Ergebnis spielt eine Nebenrolle, große Anzahlen dürfen gezählt werden. Vergleichssituationen wie „dreimal so viele“ bleiben weg, weil man sie nicht im Schulhaus findet. Funde mit Rest gehören nur in die Anbaukarte und werden in zwei Schritten gerechnet, weil Punkt vor Strich noch nicht behandelt ist.",
+   "methodik": "Die Teller kommen vor dem Lerngang, damit die Kinder draußen mit einer Prüffrage unterwegs sind statt Dinge zu sammeln. Skizziert wird ohne Aufgabe, denn erst die Klappe im Klassenraum macht daraus ein Rätsel für andere. Die Rätselrunde mit 24 Seiten vermeidet, dass ein Paar auf die Präsentation eines anderen wartet.",
+   "diff": "Alle suchen, zeichnen eine Seite und lösen Rätsel. Basis: Suchkarte, Satzstreifen und Gruppen einkreisen. Erweitert: Anbaukarte mit Plus oder Minus. Die Karten werden nach dem Einstieg verteilt und gewechselt, wenn ein Kind beim ersten Fund schon ohne Zögern Gruppenzahl und Größe nennt.",
+   "schwierig": "Ein Kind zeichnet ungleiche Gruppen und schreibt trotzdem eine Malaufgabe: jede Gruppe einkreisen und zählen lassen. Beim Skizzieren werden Fenstergriffe ausgemalt: eine Zeitgrenze nennen und nur Kästchen oder Punkte zulassen. Die erste und zweite Zahl werden verwechselt: den Satz „3 Vierer“ sprechen, bevor geschrieben wird."
+  }
  },
  "blaetter": []
 }

@@ -1,0 +1,695 @@
+{
+ "thema": "deutsch/bilderbuch",
+ "titel": "Wie malt man Angst, ohne ein Gesicht zu zeigen?",
+ "kurz": "Die Kinder entdecken Bildtricks in Büchern, gestalten ein Gefühl aus Reißpapier ohne Gesicht und prüfen beim Museumsgang, ob es ankommt.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einfache gestalterische Mittel in Bilderbüchern untersuchen und deren Wirkung beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "einfache stilistische Mittel erkennen und deren Wirkung beschreiben (z. B. Wiederholung, Vergleich, wörtliche Rede)"
+   }
+  },
+  "grobziel2": "Eigene Gedanken und Meinungen zur Wirkung von Bildern entwickeln und äußern",
+  "grobMeta2": {
+   "th": [
+    "selbst",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-mediennutzen",
+    "t": "eigene Gedanken und Meinungen zu Texten und Medien entwickeln und äußern"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie Bilder Gefühle zeigen, auch ohne Gesicht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei Bildern derselben Figur",
+     "mass": "mit Wörtern für Größe, Platz und Farbe",
+     "inhalt": "die unterschiedliche Wirkung",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten „groß, klein, Mitte, Rand, hell, dunkel“ auf die Stelle zeigen und einen Satz sagen",
+     "erw": "die Wirkung beschreiben und sagen, was sich ändert, wenn man nur ein Mittel tauscht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Durchsuchen von Bilderbüchern",
+     "mass": "genau",
+     "inhalt": "je eine ängstliche und eine fröhliche Bildstelle mit ihren Bildtricks",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "die Stelle finden, mit der Trick-Karte vergleichen und auf Größe und Farbe zeigen",
+     "erw": "auch Linien und Platz auf der Seite benennen und eine Stelle finden, an der der Text das Gefühl nicht nennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit gerissenem Papier und Kreide",
+     "mass": "ohne Gesichtszüge",
+     "inhalt": "ein vorgegebenes Gefühl zum Satz „Lio steht im Flur.“",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit drei vorgeschnittenen Figuren und zwei Farbfamilien auf dem Blatt schieben, dann eine Lösung kleben",
+     "erw": "auf zwei aufeinanderfolgenden Seiten zeigen, wie die Angst wächst"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Museumsgang",
+     "mass": "mit Hinweis auf einen Bildtrick",
+     "inhalt": "das vermutete Gefühl eines fremden Bildes",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich glaube, Lio ist …, weil Lio … ist.“",
+     "erw": "zusätzlich sagen, welcher zweite Bildtrick das Gefühl noch verstärkt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Mal Lio",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt wortlos Bild A auf: eine große Figur ohne Gesicht mitten auf gelbem Papier. Wartet zehn Sekunden.\nHängt Bild B daneben: dieselbe Figur, winzig, unten in der Ecke eines dunkelblauen Blattes, darüber drei schwarze Zackenformen.\nFragt: „Beide Male ist es Lio. Wie geht es Lio hier und wie dort?“ Lässt kurz mit dem Nachbarkind murmeln.\nHakt nach: „Lio hat kein Gesicht. Woran siehst du das trotzdem?“ Schreibt jede Beobachtung als ein Wort unter das Bild.\nDeckt die Stundenfrage auf: „Wie malt man Angst, ohne ein Gesicht zu zeigen?“",
+    "kinder": "Schauen still.\nMurmeln und melden sich: „In A ist Lio mutig.“, „In B hat Lio Angst.“\nBegründen: „Weil Lio so klein ist.“, „Weil es oben spitz ist und drückt.“, „Gelb ist warm.“\nLesen die Frage und vermuten, mit welchen Mitteln das gehen kann.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bild A und Bild B, Bauplan"
+     },
+     {
+      "typ": "frei",
+      "name": "Bild A und Bild B auf A3"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Zwei Bilder, die sich nur in Größe, Platz, Farbe und Formen unterscheiden, zeigen sofort, dass diese Mittel erzählen. Das Gesicht fällt als Erklärung weg.",
+    "kommentarAp": "Jede Vermutung wird angeschrieben und nicht bewertet. Auch Kinder, die wenig sagen, können auf eine Stelle zeigen."
+   },
+   {
+    "phase": "Forschen: Bildtricks in Büchern",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Vierergruppe zwei Bilderbücher, zwei Haftstreifen, eine Trick-Karte und den Forscherzettel.\nZeigt die Trick-Karte: „Wie groß? Wo auf der Seite? Welche Farben? Rund oder zackig?“\nVerteilt Ämter: ein Kind blättert, eins klebt, eins schreibt, eins berichtet.\nFragt beim Herumgehen: „Steht das Gefühl auch im Text? Oder erzählt es nur das Bild?“",
+    "kinder": "Hören die Aufgabe und verteilen die Ämter.\nBlättern, halten an, suchen eine Stelle, an der jemand Angst hat, und eine, an der jemand fröhlich ist.\nKleben die Haftstreifen ein, vergleichen die beiden Stellen mit der Trick-Karte und notieren je zwei Tricks.\nWer früher fertig ist, sucht eine einsame Stelle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe zwei Bilderbücher aus der Bücherei, 2 Haftstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Trick-Karte"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder prüfen an echten Büchern, ob die Mittel aus dem Einstieg auch bei anderen Künstlerinnen und Künstlern vorkommen. Die vier Fragen lenken den Blick, ohne eine Checkliste für jede Seite zu verlangen.",
+    "kommentarAp": "Feste Ämter geben jedem Kind etwas zu tun. Die Bücher dürfen ruhig geblättert werden, das Staunen ist erwünscht.",
+    "auftrag": [
+     "18 Minuten",
+     "Sucht eine ängstliche und eine fröhliche Stelle und schreibt zu jeder zwei Bildtricks auf.",
+     "In der Vierergruppe mit festen Ämtern",
+     "Trick-Karte",
+     "Fertig, wenn zwei Streifen kleben und der Zettel vier Tricks hat.",
+     "Das Berichtskind zeigt die Stelle, die anderen prüfen, ob man den Trick sieht.",
+     "Zwei Bücher und ein Forscherzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sucht die Stellen, legt die Trick-Karte daneben und zeigt auf Größe und Farbe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft zusätzlich Linien und Platz und sucht eine Stelle, an der der Text das Gefühl nicht nennt."
+     }
+    ]
+   },
+   {
+    "phase": "Sammeln: Unsere Trick-Tafel",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Ruft die Gruppen nacheinander auf: „Zeigt eine Stelle und nennt einen Trick, der noch nicht an der Tafel steht.“\nOrdnet die Antworten in vier Spalten: Größe, Platz, Farbe, Linien.\nFragt bei Widersprüchen: „Hier ist es dunkel und trotzdem gemütlich. Wie kommt das?“\nFasst zusammen: „Ein Trick allein entscheidet selten. Sie arbeiten zusammen.“",
+    "kinder": "Halten die aufgeschlagene Stelle hoch und zeigen den Trick.\nSagen, in welche Spalte er gehört.\nVermuten: „Weil eine Lampe an ist und alles rund ist.“\nWiederholen den Satz mit einem eigenen Beispiel aus dem Buch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die aufgeschlagenen Bücher"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit vier Spalten"
+     }
+    ],
+    "kommentar": "Die Tafel wird zum Werkzeugkasten für die eigene Gestaltung. Gegenbeispiele verhindern Regeln wie „Dunkel heißt immer Angst“.",
+    "kommentarAp": "Jede Gruppe kommt mit genau einem Beitrag dran, so bleibt es kurz und niemand geht leer aus."
+   },
+   {
+    "phase": "Bewegungspause: Lebende Bilder",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt an: „Mach dich so groß wie ein mutiges Bild.“ Dann: „So klein wie ein ängstliches.“\nLässt an den Rand des Platzes treten: „So steht jemand, der einsam ist.“\nSchließt mit: „Schüttelt alles aus.“",
+    "kinder": "Stehen auf und machen sich groß und breit.\nKauern sich klein zusammen und rücken an den Rand.\nSchütteln Arme und Beine aus und setzen sich.",
+    "medien": [],
+    "kommentar": "Größe und Platz werden mit dem eigenen Körper erlebt, bevor sie auf das Papier kommen.",
+    "kommentarAp": "Die kurze Bewegung trennt das Forschen vom Gestalten und sorgt für neue Konzentration."
+   },
+   {
+    "phase": "Atelier: Lio steht im Flur",
+    "min": 28,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schreibt an: „Lio steht im Flur.“ und sagt: „Der Satz verrät kein Gefühl. Das macht euer Bild. Regel: kein Gesicht.“\nMacht eine Minute lang das Reißen vor und zeigt, dass erst gelegt und dann geklebt wird.\nLässt verdeckt eine Gefühlskarte ziehen und gibt die Karte „Die Angst wächst“ an die Kinder mit zwei Blättern.\nFragt am Platz: „Wo steht dein Lio? Was passiert, wenn du ihn verschiebst?“ Kündigt nach 20 Minuten das Kleben an.",
+    "kinder": "Lesen den Satz und hören die Regel.\nSehen beim Reißen zu.\nZiehen eine Karte und halten sie geheim.\nReißen Lio aus schwarzem Papier, probieren Größe und Platz aus, legen Formen und Kreidelinien.\nKleben, schreiben die Nummer auf die Rückseite und legen die Karte verdeckt darunter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind A3-Blatt, Tonpapierreste, schwarzes Papier, Kreide, Klebestift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gefühlskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Reißen erlaubt keine feinen Gesichter und zwingt, das Gefühl über Größe, Platz, Farbe und Formen auszudrücken. Das Verschieben vor dem Kleben macht die Wirkung prüfbar.",
+    "kommentarAp": "Das geheime Gefühl macht neugierig auf den Museumsgang. Es gibt nicht die eine richtige Lösung, das entlastet beim Gestalten.",
+    "auftrag": [
+     "28 Minuten",
+     "Gestaltet Lio im Flur so, dass man das Gefühl ohne Gesicht sieht.",
+     "Allein, leises Fragen beim Nachbarkind ist erlaubt",
+     "Trick-Tafel, für Basis drei Figuren und zwei Farbstapel",
+     "Fertig, wenn alles klebt und die Nummer auf der Rückseite steht.",
+     "Halte dein Bild am ausgestreckten Arm: Sieht man das Gefühl noch?",
+     "Ein Bild zum Satz „Lio steht im Flur.“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schiebt drei vorgeschnittene Figuren (18, 10 und 4 cm) und Papierstücke aus zwei Farbfamilien auf dem Blatt, bis das Gefühl sichtbar ist, und klebt dann."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt zwei Blätter und die Karte „Die Angst wächst“: Von Seite zu Seite wird Lio kleiner oder die Formen kommen näher."
+     }
+    ]
+   },
+   {
+    "phase": "Museumsgang: Welches Gefühl ist das?",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die Bilder nach Nummern im Kreis aus und gibt jedem Kind drei Haftzettel.\nErklärt: „Geh zu den drei Nummern nach deiner. Schreib ein Gefühl und einen Trick. Nach 24 kommt wieder 1.“\nKlingelt alle drei Minuten zum Weitergehen.\nLässt am Ende jedes Kind seine Zettel still lesen und mit der Karte vergleichen.",
+    "kinder": "Legen ihr Bild auf den Platz mit ihrer Nummer.\nBesuchen drei Bilder, schreiben zum Beispiel „einsam: ganz am Rand“ und kleben den Zettel neben das Bild.\nWechseln beim Klingeln.\nVergleichen die drei Vermutungen mit ihrer Karte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die fertigen Bilder mit Nummern, je Kind drei Haftzettel, Klingel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortkarten"
+     }
+    ],
+    "kommentar": "Weil alle gleichzeitig wandern und feste Nummern besuchen, bekommt jedes Bild genau drei Rückmeldungen. Die Zettel zeigen, ob die Mittel bei anderen ankommen.",
+    "kommentarAp": "Niemand muss sein Bild vor allen erklären. Jedes Kind erhält Aufmerksamkeit für seine Arbeit.",
+    "auftrag": [
+     "12 Minuten",
+     "Schau jedes Bild erst still an, dann schreib Gefühl und Bildtrick auf.",
+     "Allein, drei Bilder mit den Nummern nach deiner",
+     "Trick-Tafel und Satzanfang „Ich glaube …, weil …“",
+     "Fertig, wenn drei Zettel kleben.",
+     "Am Ende deckt jedes Kind seine Karte auf und vergleicht.",
+     "Drei Haftzettel"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Bei wem haben die Gäste etwas anderes gesehen als du wolltest? Woran lag das?“\nLegt ein solches Bild in die Mitte, wenn das Kind das möchte, und lässt einen Trick verschieben.\nBittet um einen Satz reihum: „Ein Bild zeigt Angst, wenn …“\nVerweist auf die Stundenfrage und lädt ein, beim nächsten Buch auf die Figur ohne ihr Gesicht zu achten.",
+    "kinder": "Berichten: „Ich wollte mutig, sie haben einsam geschrieben, weil so viel leer ist.“\nSchlagen eine Änderung vor und beobachten die Wirkung.\nErgänzen den Satz, zum Beispiel „… die Figur ganz klein in der Ecke steht.“\nHängen ihre Bilder unter die Trick-Tafel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Bilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit vier Spalten"
+     }
+    ],
+    "kommentar": "Abweichende Vermutungen sind der beste Anlass, die Wirkung eines Mittels zu prüfen. Die Bilder unter der Trick-Tafel sichern das Ergebnis sichtbar.",
+    "kommentarAp": "Ein Missverständnis zeigt nicht, dass ein Bild schlecht ist. Jedes Kind sagt nur so viel, wie es mag."
+   }
+  ],
+  "material": "Bild A und Bild B (A3), Magnete\n12 Bilderbücher aus der Bücherei, 12 Haftstreifen\nBlatt „Forscherzettel“ je Gruppe einmal\nJe Kind 1 A3-Blatt (Erweitert 2), Tonpapierreste in warmen und dunklen Farben, schwarzes Papier, Kreide, Klebestift\nFür Basis je Kind 3 vorgeschnittene Figuren und 2 Farbstapel\n72 Haftzettel, Zahlen 1 bis 24, Klingel oder Triangel\nTafel",
+  "notizen": "Keine festen Regeln aufstellen. Immer fragen: „Was siehst du und wie wirkt es hier?“\n\nErwartete Ergebnisse\n– Bild A wirkt mutig oder froh, Bild B ängstlich oder bedroht.\n– Tricks: Größe, Platz, Farbe, Linien. Im Bild zählt meist das Zusammenspiel.\n\nPlan B\n– Zu wenige passende Bücher: Zwei Gruppen teilen sich ein Buchpaar und tauschen nach der Hälfte.\n– Kreide verschmiert: nur Papier legen.\n\nWenn die Zeit knapp wird\n– Forschen auf 14 Minuten kürzen, nur die ängstliche Stelle.\n– Beim Museumsgang nur zwei Bilder.\n\nOrganisation\n– Gefühlskarten: ohne Kinder mit zwei Blättern mehr Karten mutig, ängstlich und einsam verwenden.\n– Niemand muss von eigener Angst erzählen. Gesprochen wird über Lio.",
+  "sachanalyse": "Was Bilder erzählen\n– Zur bildlichen Seite eines Bilderbuchs gehören Linie, Farbe, Fläche, Raum, Perspektive, Bildausschnitt und Technik [[staiger22 6–11]]\n– Eine Figur wird im Bild durch Mimik, Gestik und Kleidung gekennzeichnet, im Text durch Rede oder Erzählerkommentar, beides kann sich ergänzen oder widersprechen [[staiger22 7]]\n– Bilder zeigen Räumliches und Konkretes und werden zuerst als Ganzes, dann in Teilen wahrgenommen [[staiger22 16–17]]\n– Sprache eignet sich besser für Zeitverläufe, abstrakte Begriffe und Gedanken [[staiger22 16–17]]\n– Ein Ort im Bild kann Kulisse sein, eine Figur kennzeichnen oder mit Werten aufgeladen sein, etwa der Wald als Ort der Gefahr [[staiger22 18–22]]\nGefühle deuten\n– Der Vergleich von Text und Bild führt bis zur Frage, wie beide die Angst einer Figur zeigen [[spin10 219–220]]\n– So kann das Verstehen bis ins Symbolische gehen, etwa wenn runde und zackige Linien gedeutet werden [[spin10 219–220]]\nUntersuchen und Gestalten\n– Die Kategorien der Analyse sind ein Werkzeugkasten, eine klare Frage entscheidet, welche gebraucht werden [[staiger22 8]]\n– Bilderbücher laden ein, Bilder in Ruhe wahrzunehmen, neugierig und kritisch zu betrachten und eigene Zugänge zu finden [[thi 227–228]]\n– Die Arbeit mit ihnen lässt sich mit Malen und Zeichnen verbinden [[thi 227–228]]\n– Das gemeinsame Anschauen ist für Kinder auch eine frühe gefühlsmäßige Erfahrung [[thi 227]]",
+  "lernvoraussetzungen": "Die Kinder haben schon viele Bilderbücher angesehen und benennen Gefühle wie Freude, Angst und Traurigkeit. Sie erkennen Gefühle bisher vor allem am Gesicht und am Text. Reißen, Legen und Kleben sind ihnen vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gefühle mit passenden Wörtern benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "t": "in einem Buch gezielt blättern und eine Stelle markieren",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf Ämter einlassen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gefühle erkennt man nur am Gesicht."
+    },
+    {
+     "t": "Eine dunkle Farbe bedeutet immer etwas Schlimmes."
+    },
+    {
+     "t": "Ein Bild ist nur gelungen, wenn es schön und genau gezeichnet ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgeschnittene Figuren und Farbstapel für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Doppelseite „Die Angst wächst“ für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten zu Größe, Platz, Farbe und Linie mit Zeichnung",
+     "art": "sprache"
+    },
+    {
+     "t": "Bücher ausleihen und Bild A und B vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an zwei Bildern derselben Figur mit Wörtern für Größe, Platz und Farbe die unterschiedliche Wirkung beschreiben.",
+   "Die Schülerinnen und Schüler können beim Durchsuchen von Bilderbüchern genau je eine ängstliche und eine fröhliche Bildstelle mit ihren Bildtricks benennen.",
+   "Die Schülerinnen und Schüler können mit gerissenem Papier und Kreide ohne Gesichtszüge ein vorgegebenes Gefühl zum Satz „Lio steht im Flur.“ darstellen.",
+   "Die Schülerinnen und Schüler können beim Museumsgang mit Hinweis auf einen Bildtrick das vermutete Gefühl eines fremden Bildes benennen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nur ein Trick ändert sich",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Gibt jedem Paar ein gelbes und ein blaues Blatt und eine lose Lio-Figur.\nSagt: „Ein Kind verändert genau eine Sache: Größe, Platz oder Farbe. Das andere sagt, was sich am Gefühl ändert.“\nFragt danach: „Welcher Trick hat am meisten verändert?“",
+   "kinder": "Legen die Figur mitten auf Gelb und verändern dann nur eines.\nSagen zum Beispiel: „Jetzt steht Lio am Rand, da wirkt Lio allein.“\nTauschen die Rollen und vergleichen ihre Eindrücke.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar ein gelbes und ein dunkelblaues Blatt, eine lose Lio-Figur"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Museumsgang früh endet. Wird nur eine Sache geändert, lässt sich die Wirkung diesem Mittel zuschreiben, was mit den fertigen, geklebten Bildern nicht geht."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bauplan Bild A und B",
+    "art": "text",
+    "text": "Lio: Kopf als Kreis, Körper als Dreieck, zwei Beine, aus schwarzem Papier, ohne Gesicht.\n\nBild A: gelbes A3-Blatt quer. Lio etwa 18 cm hoch, in der Mitte.\n\nBild B: dunkelblaues A3-Blatt quer. Lio etwa 4 cm hoch, unten links. Von oben drei lange schwarze Zacken."
+   },
+   {
+    "id": "k2",
+    "name": "Trick-Karte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wie groß? Wo? Welche Farben? Rund oder zackig?",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Gefühlskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "mutig",
+      "r": "",
+      "bild": "",
+      "n": 6
+     },
+     {
+      "v": "ängstlich",
+      "r": "",
+      "bild": "",
+      "n": 6
+     },
+     {
+      "v": "einsam",
+      "r": "",
+      "bild": "",
+      "n": 6
+     },
+     {
+      "v": "Die Angst wächst",
+      "r": "",
+      "bild": "",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "groß",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='10' width='44' height='44'/></svg>"
+     },
+     {
+      "v": "klein",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='26' y='26' width='12' height='12'/></svg>"
+     },
+     {
+      "v": "Mitte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='10' width='52' height='44'/><circle cx='32' cy='32' r='7' fill='black'/></svg>"
+     },
+     {
+      "v": "Rand",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='10' width='52' height='44'/><circle cx='15' cy='45' r='7' fill='black'/></svg>"
+     },
+     {
+      "v": "hell",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "dunkel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='10' width='44' height='44' fill='black'/></svg>"
+     },
+     {
+      "v": "rund",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='22'/></svg>"
+     },
+     {
+      "v": "zackig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 46L16 18l10 28 10-28 10 28 12-28'/></svg>"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "12 Bilderbücher mit verschiedenen Zeichenstilen ausleihen",
+    "tage": 7
+   },
+   {
+    "t": "Bücher durchblättern: Jede Gruppe braucht je eine ängstliche und eine fröhliche Stelle",
+    "tage": 3
+   },
+   {
+    "t": "Bild A und Bild B nach dem Bauplan anfertigen",
+    "tage": 2
+   },
+   {
+    "t": "Figuren für Basis vorschneiden, Tonpapier nach warm und dunkel sortieren, Karten schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Ein Gefühl ohne Gesicht darzustellen, zwingt dazu, die übrigen Mittel eines Bildes wirklich zu nutzen. Was die Kinder an Lio erproben, nämlich Größe, Platz, Farbe und Linie, finden sie an jeder anderen Bilderbuchfigur wieder. Die Figur ist bewusst so arm gezeichnet, dass nichts anderes erklären kann, wie sie wirkt.",
+   "gegenwart": "Die Kinder kennen Gefühle wie Angst oder Einsamkeit und lesen sie bei Figuren zuerst am Mund und an den Augen ab. Dunkle Zimmer oder ein langer Flur sind vielen vertraut. Sie erfahren, dass ein Bild solche Stimmungen auch ohne Gesicht auslösen kann.",
+   "zukunft": "Wer fragt, mit welchem Mittel eine Wirkung entsteht, kann später auch Wortwahl in Texten, Einstellungen im Film und Gestaltung in Werbung untersuchen. Die Frage nach Wirkung und Beleg bleibt dieselbe.",
+   "struktur": "Vier Mittel bestimmen den Eindruck: wie groß die Figur ist, wo sie steht, welche Farben und welche Formen sie umgeben. Sie wirken zusammen und können sich verstärken oder ausgleichen. Deshalb gibt es keine feste Zuordnung wie dunkel gleich Angst, sondern nur eine Wirkung in diesem Bild.",
+   "zugang": "Zwei Bilder derselben Figur, die sich nur in diesen Mitteln unterscheiden, machen den Unterschied unübersehbar. Weil das Gesicht fehlt, müssen die Kinder woanders suchen. Die Frage „Wie malt man Angst, ohne ein Gesicht zu zeigen?“ führt direkt ins eigene Gestalten.",
+   "reduktion": "Von den Mitteln eines Bildes sind vier ausgewählt, die man benennen und selbst mit Papier herstellen kann. Perspektive, Technik und Bildfolge bleiben weg. Dass Farbe und Form allein selten entscheiden, wird ausdrücklich gesagt. So ist die Vereinfachung auf vier Fragen noch richtig.",
+   "methodik": "Erst untersuchen die Kinder fremde Bücher, dann gestalten sie selbst. So haben sie beim Reißen Beispiele im Kopf. Gerissenes Papier statt Stift verhindert, dass doch ein Gesicht gezeichnet wird. Das geheime Gefühl macht den Museumsgang zu einer echten Prüfung, ob die Mittel bei anderen ankommen.",
+   "diff": "Alle gestalten ein Gefühl und deuten drei fremde Bilder. Basis schiebt vorgeschnittene Figuren und wählt zwischen zwei Farbfamilien, Wortkarten helfen beim Sprechen. Erweitert zeigt auf zwei Seiten, wie die Angst wächst. Die Lehrkraft entscheidet beim Forschen: Wer nach zehn Minuten nur Gesichter beschreibt, bekommt die Trick-Karte Frage für Frage gestellt.",
+   "schwierig": "Kinder malen doch ein Gesicht: an die Regel erinnern und fragen, was man stattdessen verschieben kann. Kinder sagen nur „traurig, weil dunkel“: dasselbe Dunkel an einer gemütlichen Stelle zeigen. Ein Kind ist enttäuscht, weil die Gäste etwas anderes sehen: Das ist Anlass, einen Trick zu prüfen, kein Fehler."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherzettel",
+   "s": {
+    "titel": "Forscherzettel: Bildtricks",
+    "groesse": 14,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Sucht in euren Büchern eine ängstliche und eine fröhliche Stelle. Füllt die Tabelle aus.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Angst",
+       "Freude"
+      ],
+      [
+       "Buch",
+       "",
+       ""
+      ],
+      [
+       "Seite",
+       "",
+       ""
+      ],
+      [
+       "★ Größe und Platz",
+       "",
+       ""
+      ],
+      [
+       "★ Farbe",
+       "",
+       ""
+      ],
+      [
+       "★★ Linien",
+       "",
+       ""
+      ],
+      [
+       "★★★ Steht das Gefühl im Text?",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 22,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true,
+     "senk": "mitte"
+    },
+    {
+     "anw": "Welcher Trick hat bei euch am stärksten gewirkt? Warum?",
+     "loesung": "Zum Beispiel: Die Größe, weil die kleine Figur neben allem anderen hilflos wirkt.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

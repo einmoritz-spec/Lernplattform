@@ -1,0 +1,492 @@
+{
+ "thema": "sachunterricht/fische",
+ "titel": "Flossen statt Arme: Ein echter Fisch und ich im Vergleich",
+ "kurz": "Die Kinder untersuchen eine Forelle, vergleichen ihren Körper mit dem eigenen und entdecken Flossen, Schuppen und Kiemen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Am Körper eines Fisches und am eigenen Körper untersuchen, wie ein Tier für das Leben im Wasser gebaut ist",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "am Beispiel eines Tieres aus ihrem Nahraum dessen Lebensbedingungen untersuchen"
+   }
+  },
+  "kinderziel": "Heute schaue ich mir einen echten Fisch an und finde heraus, was er hat und ich nicht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am echten Fisch",
+     "mass": "mit dem Finger richtig",
+     "inhalt": "Augen, Maul und Flossen",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Auge, Maul und einer Flosse und dem passenden Körperteil bei sich",
+     "erw": "mit Schuppen und Kiemendeckel dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich mit dem eigenen Körper",
+     "mass": "in einem Satz mit „Ich“ und „Der Fisch“",
+     "inhalt": "einen Unterschied",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen an sich und am Fisch mit dem Wort „Flosse“",
+     "erw": "mit zwei Unterschieden und dem Wort „aber“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am angehobenen Kiemendeckel",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass der Fisch im Wasser mit Kiemen atmet"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Fisch atmet mit …“",
+     "erw": "und dazu begründen, warum ein Mensch unter Wasser nicht so atmen kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Untersuchen in der Gruppe",
+     "mass": "behutsam und nur mit Handschuh",
+     "inhalt": "mit dem toten Fisch",
+     "op": "umgehen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Schauen mit der Lupe, ohne anfassen zu müssen",
+     "erw": "und dabei die anderen an die Regeln erinnern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was liegt unter dem Tuch?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt ein Tablett mit Tuch in die Mitte und wartet.\nLässt Ja-Nein-Fragen stellen und nickt oder schüttelt den Kopf.\nDeckt auf, spricht die Sätze vom Blatt „Rätsel“ und nennt die drei Regeln mit Zeichen: Handschuh an, Fisch bleibt auf dem Tablett, Hände weg vom Gesicht.\nFragt: „Der Fisch lebt im Wasser, du an Land. Sieht man das am Körper?“",
+    "kinder": "Schauen und raten: „Kann man es essen?“ „Hat es Beine?“\nAntworten nach dem Aufdecken frei, wer mag: „Der glänzt.“ „Den kenne ich vom Laden.“\nMachen die drei Zeichen nach.\nVermuten: „Er hat Flossen zum Schwimmen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 ganze Forelle auf einem Tablett, Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rätsel und Suchrufe"
+     }
+    ],
+    "kommentar": "Das Raten bündelt die Aufmerksamkeit, bevor der tote Fisch zu sehen ist. Die klare Ansage, woher er kommt, nimmt Schrecken und Ekel die Spitze."
+   },
+   {
+    "phase": "Fisch-Forscher: erst am Fisch, dann an mir",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Gibt jeder Vierergruppe ein Tablett mit Forelle, 2 Lupen und Handschuhen.\nRuft die sieben Suchrufe einzeln, wartet jedes Mal, bis in allen Gruppen ein Finger zeigt. Das Zeigen geht reihum.\nFragt an den Tischen: „Was hat der Fisch, wo du einen Arm hast?“\nNach den Rufen: „Schaut mit der Lupe auf die Haut. Wer mag, streicht mit einem Finger darüber.“",
+    "kinder": "Ziehen Handschuhe an, wenn sie anfassen wollen.\nZeigen reihum am Fisch, alle zeigen danach an sich.\nSagen: „Hier ist eine Flosse. Ich habe da meinen Arm.“\nSchauen mit der Lupe und beschreiben: „Ganz kleine Plättchen.“ „Glitschig.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Forelle auf Tablett, 2 Lupen, Einmalhandschuhe in Kindergröße"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rätsel und Suchrufe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der immer gleiche Ablauf „am Fisch, dann an mir“ macht den Vergleich zum Ritual, das ohne Lesen auskommt.",
+    "auftrag": [
+     "11 Minuten",
+     "Höre den Ruf, zeige erst am Fisch, dann an dir.",
+     "In der Vierergruppe, der Zeigefinger wandert reihum",
+     "Die Lehrkraft macht jeden Ruf vor",
+     "Fertig, wenn alle sieben Rufe gezeigt sind.",
+     "Die Gruppe nickt, wenn die Stelle stimmt",
+     "Untersuchung am echten Fisch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt am Fisch und an sich Auge, Maul und eine Flosse und darf dabei nur schauen. Das Kind mit dem Zeigefinger bekommt die Zeigekarte „Flosse“ oder „Auge“ neben das Tablett."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt nach jedem Ruf einen Satz „Ich habe …, der Fisch hat …“ und sucht mit der Lupe Schuppen und den Rand des Kiemendeckels."
+     }
+    ]
+   },
+   {
+    "phase": "Wie atmet der Fisch?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt zuerst Handschuhe in den Müllbeutel werfen und alle die Hände mit Seife waschen.\nLegt die Hand auf die Brust: „Atme ein und aus. Was bewegt sich?“\nHebt an einer Forelle den Kiemendeckel und geht damit an allen vorbei.\nSagt: „Das sind die Kiemen. Mit ihnen holt der Fisch aus dem Wasser, was er zum Atmen braucht. Es heißt Sauerstoff.“\nFragt: „Warum kannst du unter Wasser nicht so atmen?“",
+    "kinder": "Waschen die Hände.\nSpüren, wie sich die Brust hebt.\nSchauen unter den Deckel: „Rot!“ „Wie Fransen.“\nSprechen nach: „Kiemen.“\nAntworten: „Ich habe keine Kiemen. Ich brauche Luft von oben.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Forelle mit Kiemen, Müllbeutel, Seife"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeigekarten Fisch"
+     }
+    ],
+    "kommentar": "Der eigene Atem ist spürbar und gibt dem verborgenen Organ des Fisches ein Gegenstück. Erst nach dem Waschen sitzen alle wieder dicht zusammen."
+   },
+   {
+    "phase": "Bewegung: Schwimmen wie die Forelle",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt nacheinander die vier Bewegungsrufe und macht mit.\nFragt nach jedem Ruf: „Womit macht das der Fisch? Womit machst du das sonst?“",
+    "kinder": "Schwingen die Hüfte, bremsen und drehen mit den Händen.\nAntworten: „Mit dem Schwanz.“ „Ich nehme meine Beine.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bewegungsrufe"
+     }
+    ],
+    "kommentar": "Am eigenen Körper merken die Kinder, was ohne Beine und Arme zum Fortkommen übrig bleibt."
+   },
+   {
+    "phase": "Unsere sechs Riesenforellen",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Schiebt die Forellen zum Nachschauen an das Tischende, angefasst werden sie nicht mehr.\nLegt jeder Gruppe einen großen Fischumriss ohne Auge und Flossen hin, dazu vorgeschnittene Flossen, Kleber, Stifte und ein Stempelkissen.\nVerteilt die Aufgaben mit Zeigen: Kind 1 Auge und Maul, Kind 2 Kiemendeckel, Kind 3 Rücken- und Schwanzflosse, Kind 4 die Flossen unten.\nSagt: „Wer fertig ist, stempelt Schuppen mit dem Finger.“\nFragt: „Wo saß die Flosse bei eurer Forelle? Schaut noch einmal hin.“",
+    "kinder": "Lassen die Forelle liegen.\nMalen, kleben und vergleichen mit der Zeigekarte.\nStempeln Schuppen in Reihen auf den Rumpf.\nSchauen auf das Vorführbild und rücken Flossen zurecht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Fischumriss (A2), 5 Papierflossen, Kleber, Buntstifte, Stempelkissen mit abwaschbarer Farbe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeigekarten Fisch"
+     }
+    ],
+    "kommentar": "Jedes Kind hat ein eigenes Körperteil und muss sich erinnern, wo es sitzt. Die Schuppen füllen die Wartezeit sinnvoll.",
+    "auftrag": [
+     "9 Minuten",
+     "Baut euren Fisch fertig: jedes Kind sein Teil.",
+     "In der Vierergruppe mit verteilten Aufgaben",
+     "Zeigekarten auf dem Tisch",
+     "Fertig, wenn Auge, Maul, Kiemendeckel und alle Flossen da sind.",
+     "Vergleich mit der Zeigekarte",
+     "Plakat „Riesenforelle“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Übernimmt Auge und Maul oder die Rückenflosse und klebt mit Blick auf die Zeigekarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Übernimmt den Kiemendeckel oder die Flossenpaare unten und kontrolliert am Ende, ob am Fisch etwas fehlt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Ich und der Fisch",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt die sechs Fische in die Mitte legen und zeigt auf das Tafelbild.\nLässt zuerst jedes Kind seinem Nachbarn einen Satz sagen: „Ich habe …, der Fisch hat …“\nGibt dann den Sprechstein an sechs Kinder, je Gruppe eines.\nHält die Zeigekarte „Kiemen“ hoch: „Wozu braucht er sie?“\nDaumenprobe: „Ich kann erklären, womit der Fisch atmet.“",
+    "kinder": "Legen ihre Fische ab.\nSagen dem Nachbarkind ihren Satz.\nSagen: „Ich habe Beine, der Fisch hat Flossen.“\nAntworten: „Zum Atmen im Wasser.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeigekarten Fisch"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Sprechstein"
+     }
+    ],
+    "kommentar": "Der feste Satzbau sichert den Vergleich sprachlich. Die Daumen zeigen, wer beim Atmen noch Hilfe braucht."
+   }
+  ],
+  "material": "7 ganze Forellen mit Kiemen (ausgenommen ist möglich): 6 für die Gruppen, 1 für Lehrkraft und Einstieg\n6 Gruppentabletts, 1 Tablett mit Tuch, Kühltasche mit Kühlakkus\n12 Lupen, 30 Paar Einmalhandschuhe in Kindergröße (latexfrei), Müllbeutel, Seife, Tischreiniger\n6 Fischumrisse (A2), 30 Papierflossen, 6 Klebestifte, Buntstifte, 3 Stempelkissen mit abwaschbarer Farbe\n1 Sprechstein\nFür die Reserve: nichts zusätzlich",
+  "notizen": "Plan B\n– Keine echten Fische möglich: große Fischfotos aus dem Arten-Browser des Themas und eine Fischpuppe oder Zeichnung. Kiemen dann an der Zeigekarte zeigen.\n– Zeit knapp: nur Kopf und Flossen ankleben, Schuppen in der nächsten freien Zeit.\nErwartete Ergebnisse\n– Flossen statt Arme und Beine, Schuppen auf der Haut, Kiemen unter dem Deckel, Augen ohne Lid, keine äußeren Ohren.\nSicherheit\n– Bei Fischallergie kein Kontakt und eigener Platz mit Abstand, nur die Zeigekarte.\n– Fische bis zur Stunde kühlen, danach nicht essen, im verschlossenen Beutel entsorgen. Tische reinigen, Hände mit Seife waschen.\nOrganisation\n– Zweite Person hilft beim Austeilen und Einsammeln. Wer sich ekelt, schaut von seinem Platz aus und zeigt mit einem Holzstäbchen.",
+  "sachanalyse": "Atmen im Wasser\n– Fische holen den Sauerstoff, den sie zum Leben brauchen, mit den Kiemen aus dem Wasser [[tpw 9]]\n– Kaltes Wasser kann mehr Sauerstoff binden als warmes, Sauerstoff ist für Wassertiere ein kostbares Gut [[tpw 8–9]]\nDie Forelle auf dem Tisch\n– Im Handel ist meist die Regenbogenforelle aus der Zucht, heimisch ist die Bachforelle [[gwf 50–51]]\n– Die Regenbogenforelle hat auf den silbrigen Seiten ein violett schillerndes Band [[tpw 132–133]]\n– Die Bachforelle trägt rote und schwarze Flecken [[tpw 130–131]]\nHaut und Körper\n– Nicht jeder Karpfen ist voll beschuppt: Der Spiegelkarpfen hat wenige große Schuppen, der Lederkarpfen meist keine [[tpw 134–135]]\n– Fische sind wechselwarm, ihr Körper ist so warm wie das Wasser [[tpw 14]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Namen der eigenen Körperteile. Lesen und Schreiben sind nicht nötig. Zuhören auf einen Ruf und Zeigen gelingen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eigene Körperteile wie Auge, Mund, Arm und Bein benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "auf ein Zeichen hin zuhören und warten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "mit Lupe und Finger genau hinschauen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Fisch atmet mit der Nase wie ich."
+    },
+    {
+     "t": "Die Flossen sind einfach die Arme des Fisches."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeigekarten und Nur-Schauen für Kinder, die nicht anfassen mögen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzbau und Lupensuche für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Flosse, Schuppe, Kieme zeigen und im Chor sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Fischallergien bei den Eltern erfragen, Fische am selben Tag holen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern nach Fischallergien und Einwänden fragen, für Kinder ohne Anfassen einen Platz planen",
+    "tage": 14
+   },
+   {
+    "t": "Beim Fischhändler 7 ganze Forellen mit Kiemen bestellen",
+    "tage": 7
+   },
+   {
+    "t": "6 Fischumrisse auf A2 zeichnen, 30 Flossen ausschneiden, Zeigekarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Forellen abholen, kalt stellen und prüfen, ob sich der Kiemendeckel gut anheben lässt",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeigekarten Fisch",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "Flosse",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M30 65 C55 25 120 25 160 60 C120 100 55 105 30 65 Z'/><path d='M160 60 L192 35 L184 62 L192 92 Z' fill='gray'/><path d='M80 37 L105 14 L122 39 Z' fill='gray'/><path d='M90 90 L104 112 L112 92 Z' fill='gray'/><path d='M75 72 L100 82 L78 88 Z' fill='gray'/><circle cx='50' cy='55' r='7' fill='none'/><circle cx='50' cy='55' r='2' fill='black'/><path d='M31 68 L46 72'/><path d='M66 42 C78 55 78 75 66 90' stroke-width='3'/><path d='M92 45 C101 48 101 56 92 59' stroke-width='2'/><path d='M108 45 C117 48 117 56 108 59' stroke-width='2'/><path d='M124 47 C133 50 133 58 124 61' stroke-width='2'/><path d='M100 59 C109 62 109 70 100 73' stroke-width='2'/><path d='M116 59 C125 62 125 70 116 73' stroke-width='2'/><path d='M132 59 C141 62 141 70 132 73' stroke-width='2'/></svg>"
+     },
+     {
+      "v": "Schuppen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M30 65 C55 25 120 25 160 60 C120 100 55 105 30 65 Z'/><path d='M160 60 L192 35 L184 62 L192 92 Z' fill='none'/><path d='M80 37 L105 14 L122 39 Z' fill='none'/><path d='M90 90 L104 112 L112 92 Z' fill='none'/><path d='M75 72 L100 82 L78 88 Z' fill='none'/><circle cx='50' cy='55' r='7' fill='none'/><circle cx='50' cy='55' r='2' fill='black'/><path d='M31 68 L46 72'/><path d='M66 42 C78 55 78 75 66 90' stroke-width='3'/><path d='M92 45 C101 48 101 56 92 59' stroke-width='5'/><path d='M108 45 C117 48 117 56 108 59' stroke-width='5'/><path d='M124 47 C133 50 133 58 124 61' stroke-width='5'/><path d='M100 59 C109 62 109 70 100 73' stroke-width='5'/><path d='M116 59 C125 62 125 70 116 73' stroke-width='5'/><path d='M132 59 C141 62 141 70 132 73' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "Kiemen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M30 65 C55 25 120 25 160 60 C120 100 55 105 30 65 Z'/><path d='M160 60 L192 35 L184 62 L192 92 Z' fill='none'/><path d='M80 37 L105 14 L122 39 Z' fill='none'/><path d='M90 90 L104 112 L112 92 Z' fill='none'/><path d='M75 72 L100 82 L78 88 Z' fill='none'/><circle cx='50' cy='55' r='7' fill='none'/><circle cx='50' cy='55' r='2' fill='black'/><path d='M31 68 L46 72'/><path d='M66 42 C78 55 78 75 66 90' stroke-width='8'/><path d='M92 45 C101 48 101 56 92 59' stroke-width='2'/><path d='M108 45 C117 48 117 56 108 59' stroke-width='2'/><path d='M124 47 C133 50 133 58 124 61' stroke-width='2'/><path d='M100 59 C109 62 109 70 100 73' stroke-width='2'/><path d='M116 59 C125 62 125 70 116 73' stroke-width='2'/><path d='M132 59 C141 62 141 70 132 73' stroke-width='2'/></svg>"
+     },
+     {
+      "v": "Auge",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M30 65 C55 25 120 25 160 60 C120 100 55 105 30 65 Z'/><path d='M160 60 L192 35 L184 62 L192 92 Z' fill='none'/><path d='M80 37 L105 14 L122 39 Z' fill='none'/><path d='M90 90 L104 112 L112 92 Z' fill='none'/><path d='M75 72 L100 82 L78 88 Z' fill='none'/><circle cx='50' cy='55' r='8' fill='black'/><circle cx='50' cy='55' r='17' stroke-width='6'/><path d='M31 68 L46 72'/><path d='M66 42 C78 55 78 75 66 90' stroke-width='3'/><path d='M92 45 C101 48 101 56 92 59' stroke-width='2'/><path d='M108 45 C117 48 117 56 108 59' stroke-width='2'/><path d='M124 47 C133 50 133 58 124 61' stroke-width='2'/><path d='M100 59 C109 62 109 70 100 73' stroke-width='2'/><path d='M116 59 C125 62 125 70 116 73' stroke-width='2'/><path d='M132 59 C141 62 141 70 132 73' stroke-width='2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rätsel und Suchrufe",
+    "art": "text",
+    "text": "Vor dem Aufdecken:\n„Unter dem Tuch liegt etwas, das du erraten sollst. Frage so, dass ich nur Ja oder Nein sagen kann.“\n\nBeim Aufdecken:\n„Das ist eine Forelle. Sie ist schon tot. Sie kommt aus dem Laden, Menschen essen sie. Darum gehen wir behutsam mit ihr um. Niemand muss sie anfassen.“\n\nSuchrufe, immer erst am Fisch, dann an dir:\n1. Auge! Kann der Fisch es zumachen? (Nein, er hat kein Lid.)\n2. Maul! Und bei dir? (Mund)\n3. Nase! (Kleine Löcher vorn am Kopf. Der Fisch riecht damit, er atmet damit nicht.)\n4. Ohr! (Außen ist keines zu sehen.)\n5. Arme! (Vorn sitzen zwei Flossen.)\n6. Beine! (Weiter hinten sitzen zwei Flossen.)\n7. Was hat der Fisch noch, das du nicht hast? (Schwanzflosse, Rückenflosse, Schuppen)"
+   },
+   {
+    "id": "k3",
+    "name": "Bewegungsrufe",
+    "art": "text",
+    "text": "Alle stehen am Platz, eine Armlänge Abstand.\n1. „Arme an den Körper! Schwimm nur mit dem Schwanz.“ (Hüfte hin und her)\n2. „Deine Hände sind die Brustflossen. Stell sie auf: Du bremst.“\n3. „Nur eine Flosse abspreizen: Du drehst.“\n4. „Alle Flossen still: Du ruhst im Wasser.“"
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Ich und der Fisch\n\nIch: Arme und Beine   |   Fisch: Flossen\nIch: Haut   |   Fisch: Schuppen\nIch: Lunge   |   Fisch: Kiemen\n\n(Zu jeder Zeile das Zeigebild oder eine schnelle Zeichnung hängen.)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Fisch oder ich?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Ruft Sätze: „Ich habe Kiemen.“ „Ich habe Knie.“ „Ich habe Schuppen.“ „Ich kann die Augen zumachen.“ „Ich schwimme mit dem Schwanz.“\nFragt nach zwei Runden: „Wer erfindet einen Ruf?“",
+   "kinder": "Machen bei Fisch-Sätzen Flossenhände, bei Menschen-Sätzen klopfen sie auf die eigenen Knie.\nErfinden eigene Rufe: „Ich habe Finger.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Tafelbild"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Fische früh fertig sind: Die Kinder ordnen die Merkmale schnell und ohne Vorlage zu. Das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "gegenwart": "Viele Erstklässler kennen Fische aus dem Aquarium, aus dem Bilderbuch oder als Essen. Dass das Tier auf dem Teller Augen, Maul und Flossen hat, haben nicht alle aus der Nähe gesehen.",
+   "zukunft": "Der Blick auf Körperteile und ihre Aufgabe trägt später das Vergleichen von Tiergruppen und die Frage, wie Tiere an ihren Lebensraum angepasst sind. Auch das behutsame Untersuchen wird bei Schnecken, Federn oder Knochen wieder gebraucht.",
+   "struktur": "Lebensraum und Körperbau gehören zusammen: Im Wasser helfen Flossen beim Vorwärtskommen und Lenken, Kiemen beim Atmen. Der eigene Körper ist das Gegenstück, an dem sich jedes Merkmal des Fisches erst als Besonderheit zeigt.",
+   "exemplar": "Die Forelle steht für die Fische überhaupt: An ihr sind Flossen, Schuppen und Kiemen gut zu sehen, und sie ist leicht zu bekommen. Dass nicht jeder Fisch so aussieht, bleibt für spätere Jahre.",
+   "zugang": "Ein echter Fisch unter dem Tuch ist fragwürdig und unmittelbar. Die Kinder kommen über Schauen, Zeigen und eigenes Bewegen hinein, ohne ein Wort lesen zu müssen. Wer nicht anfassen will, nimmt genauso teil.",
+   "bildung": "Die Kinder erfahren, dass Tiere so gebaut sind, dass sie dort leben können, wo sie leben. Über sich selbst erfahren sie, dass ihr Körper für das Land gemacht ist, und dass man einem toten Tier mit Achtung begegnet.",
+   "reduktion": "Ausgewählt sind Flossen, Schuppen, Kiemen und die Sinnesöffnungen am Kopf. Innere Organe, Schwimmblase und Fortpflanzung bleiben weg. „Sauerstoff holen“ ist vereinfacht, stimmt aber: Die Kiemen nehmen den im Wasser gelösten Sauerstoff auf.",
+   "lernaufgabe": "„Der Fisch lebt im Wasser, du an Land. Was hat er, was du nicht hast? Zeig es am Fisch und an dir.“ Die Frage lässt sich nur durch eigenes Hinschauen beantworten und führt von selbst zu der Frage nach dem Atmen.",
+   "methodik": "Erst wird am Gegenstand verglichen, dann erklärt: Die Kiemen kommen an die Reihe, wenn alle Augen und Maul schon gefunden haben. Gruppenfische statt eines einzigen Klassenfisches vermeiden, dass zwanzig Kinder warten. Ein Arbeitsblatt würde hier den Blick vom echten Tier abziehen.",
+   "diff": "Alle zeigen, vergleichen und bauen mit. Basis: nur schauen, wenige Merkmale, Zeigekarte daneben, Auge oder Rückenflosse beim Bauen. Erweitert: Vergleichssatz, Lupensuche, Kiemendeckel und Kontrolle des Gruppenfisches. Entschieden wird beim ersten Suchruf: Wer zögert, bekommt die Zeigekarte.",
+   "schwierig": "Ein Kind ekelt sich oder ist traurig: Platz mit Abstand anbieten, das Gefühl ernst nehmen und die Zeigekarte geben. „Er atmet mit der Nase“: die Nasenlöcher zeigen, vom Riechen sprechen und den Kiemendeckel heben. Kinder spielen mit dem Fisch: Regelzeichen, Tablett kurz abdecken.",
+   "momente": "Beim Zeigen: Findet das Kind die passende Stelle am eigenen Körper oder rät es? Beim Bauen: Sitzen die Flossen an Rücken, Seite und Ende? In der Runde: Nennt es beide Seiten des Vergleichs?"
+  },
+  "ziele": [
+   "Der Schüler kann am echten Fisch mit dem Finger richtig Augen, Maul und Flossen zeigen.",
+   "Der Schüler kann beim Vergleich mit dem eigenen Körper in einem Satz mit „Ich“ und „Der Fisch“ einen Unterschied benennen.",
+   "Der Schüler kann am angehobenen Kiemendeckel mit eigenen Worten erklären, dass der Fisch im Wasser mit Kiemen atmet.",
+   "Der Schüler kann beim Untersuchen in der Gruppe behutsam und nur mit Handschuh mit dem toten Fisch umgehen."
+  ]
+ },
+ "blaetter": []
+}

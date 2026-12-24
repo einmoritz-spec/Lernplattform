@@ -1,0 +1,618 @@
+{
+ "thema": "sachunterricht/gewaesser-erkunden",
+ "titel": "Was muss alles mit ans Wasser?",
+ "kurz": "Mit kleinen Pannen, Anprobe und Kim-Spiel packen die Kinder den Forscherrucksack und begründen, wozu jedes Ding am Wasser gut ist.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Die eigene Ausrüstung und eine Verhaltensregel für den Besuch an einem Gewässer begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-4",
+    "t": "Verantwortungsbewusstsein für das eigene Verhalten an und in Gewässern entwickeln (BNE)"
+   }
+  },
+  "kinderziel": "Heute packen wir unseren Forscherrucksack und wissen, warum.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei den kleinen Pannen am Tisch",
+     "mass": "passend",
+     "inhalt": "zu jeder Panne ein Ding aus der Ausrüstung",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und Benennen des Dings",
+     "erw": "mit einer zweiten Aufgabe desselben Dings"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem gewählten Ding in der Hand",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man es am Wasser braucht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich brauche …, weil …“",
+     "erw": "mit einem Satz, was ohne das Ding passieren würde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Fotos und drei Reifen",
+     "mass": "nachvollziehbar",
+     "inhalt": "die Dinge nach „für mich“, „zum Entdecken“ und „für Tiere und Ufer“",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem eigenen Foto in einen Reifen",
+     "erw": "auch bei Dingen, die in zwei Reifen passen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "selbstständig",
+     "inhalt": "eine Regel für den eigenen Ausflug ans Wasser",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "eine Regel nachsprechen und mit dem Zeichen zeigen",
+     "erw": "eine eigene Regel mit Grund sagen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Ich bin fertig! Kommt ihr mit?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt einen Rucksack und erzählt: „Ich gehe an den Teich. Ich habe schon gepackt!“\nHolt nacheinander ein Stofftier, einen Wecker und einen Federball heraus und freut sich: „Jetzt kann ich forschen!“\nFragt: „Kommt ihr so mit mir mit?“ und wartet.\nFragt: „Was fehlt mir?“ und malt für jede Idee ein kleines Zeichen an die Tafel.\nSagt: „Heute packen wir den Forscherrucksack. Jedes Ding muss etwas können.“",
+    "kinder": "Schauen zu und lachen.\nRufen: „Nein!“\nSagen Ideen: „Eine Lupe“, „Stiefel“, „Essen“.\nZeigen das Zeichen für „Ich denke nach“ und flüstern ihrem Nachbarn eine Idee.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rucksack mit Stofftier, Wecker, Federball"
+     }
+    ],
+    "kommentar": "Der falsch gepackte Rucksack macht Lust, es besser zu machen, und zeigt ohne Lesen, dass ein Ding eine Aufgabe haben muss."
+   },
+   {
+    "phase": "Kleine Pannen am Teich",
+    "min": 11,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt 15 Dinge auf den Tisch: 12 nützliche und die drei Spaßdinge. Benennt jedes mit den Kindern.\nGibt jedem Paar ein Punktkärtchen.\nErzählt eine Panne nach der anderen (Pannengeschichten): „Flüstert zuerst zu zweit, was hilft. Dann hebe ich eine Punktkarte.“\nDas aufgerufene Paar holt das Ding und sagt: „Wir brauchen …, weil …“\nStellt jedes richtig geholte Ding neben den Rucksack.",
+    "kinder": "Schauen die Dinge an und nennen die Namen.\nZählen die Punkte auf ihrem Kärtchen.\nFlüstern bei jeder Panne zu zweit.\nHolen das Ding und sagen den Satz, etwa „Wir brauchen den Hut, weil die Sonne heiß ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tisch mit 12 Ausrüstungsdingen und 3 Spaßdingen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pannengeschichten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Punktkärtchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sternkärtchen"
+     }
+    ],
+    "kommentar": "Die Dinge werden aus einem Problem heraus gewählt. Weil erst alle flüstern und dann ein Paar holt, denkt jedes Kind bei jeder Panne mit.",
+    "auftrag": [
+     "11 Minuten",
+     "Findet das Ding, das bei der Panne hilft.",
+     "Zu zweit",
+     "Die Dinge auf dem Tisch, die erste Panne wird vorgemacht",
+     "Fertig, wenn alle zwölf Pannen gelöst sind.",
+     "Daumen der anderen: Passt das Ding?",
+     "Ein Ding holen und sagen: Wir brauchen …, weil …"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Holt das Ding und zeigt, wozu es dient. Der Satz wird mit der Lehrkraft gemeinsam gesprochen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Paare mit Sternkärtchen nennen eine zweite Aufgabe des Dings, etwa: Der Müllbeutel hält auch Sachen trocken."
+     }
+    ]
+   },
+   {
+    "phase": "Ankleideprobe",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bittet ein Kind nach vorn: „Unser Forscherkind geht gleich los.“\nLässt Teams nacheinander von oben nach unten ein Kleidungsstück oder ein Ding anziehen oder umhängen.\nFragt: „Ist der Kopf geschützt? Sind die Beine geschützt? Sind die Füße trocken?“\nSagt: „Alle stehen auf und prüfen sich selbst: Hut, lange Hose, Stiefel.“",
+    "kinder": "Ein Kind wird ausgestattet: Sonnenhut, lange Hose darüber, Stiefel, Fernglas um den Hals, Lupe in die Hand.\nSchauen genau und sagen „Hut ist da“, „Stiefel fehlen“.\nStehen auf, zeigen an sich selbst Kopf, Beine und Füße.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sonnenhut, weite lange Hose, Stiefel in Kindergröße, Fernglas, Becherlupe"
+     }
+    ],
+    "kommentar": "Das Prüfen von Kopf bis Fuß gibt eine Reihenfolge, die sich die Kinder leicht merken. Es ist zugleich eine Bewegungsphase, in der alle mitprüfen."
+   },
+   {
+    "phase": "Was fehlt? Kim-Spiel",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt 6 Dinge auf ein Tuch, alle schauen und zählen leise mit.\nSagt: „Augen zu.“ Nimmt ein Ding weg.\nFragt: „Was fehlt? Was geht jetzt nicht mehr?“\nSpielt drei Runden, jedes Mal mit 6 Dingen. Weg sind nacheinander Müllbeutel, Pflaster, weiße Schale.",
+    "kinder": "Schauen still.\nSchließen die Augen.\nFlüstern dem Nachbarkind die Antwort zu, eines sagt sie laut: „Der Müllbeutel fehlt. Jetzt können wir keinen Müll mitnehmen.“\nSagen in der dritten Runde auch, wo das Tier dann kein Wasser hätte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 12 Dinge, Tuch"
+     }
+    ],
+    "kommentar": "Erst wenn etwas fehlt, muss man seine Aufgabe nennen. Sechs Dinge lassen sich in Klasse 1 überblicken, so geht es um den Zweck und nicht um das Merken."
+   },
+   {
+    "phase": "Für mich, zum Entdecken, für Tiere und Ufer",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt drei Reifen mit den Zeichenkarten: Kopf (für mich), Auge (zum Entdecken), Herz (für Tiere und Ufer).\nGibt jedem Paar eine Fotokarte: „Schaut euer Foto an. In welchen Reifen? Sagt, warum.“\nLegt das erste Foto selbst und spricht den Satz vor.\nFragt bei Streit: „Kann es in zwei Reifen passen?“ und schiebt die Reifen ein Stück übereinander.",
+    "kinder": "Schauen ihr Foto an und flüstern.\nLegen nacheinander ihr Foto in einen Reifen und sagen einen Satz.\nDie anderen zeigen mit dem Daumen, ob sie es auch so legen würden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Reifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Fotokarten"
+     }
+    ],
+    "kommentar": "Die Dinge aus der Hörgeschichte werden noch einmal nach ihrem Zweck sortiert. So bleibt: Ausrüstung schützt mich, hilft beim Entdecken oder schützt Tiere und Ufer.",
+    "auftrag": [
+     "8 Minuten",
+     "Lege dein Foto in den passenden Reifen und sage warum.",
+     "Zu zweit",
+     "Die drei Zeichen am Reifen",
+     "Fertig, wenn alle zwölf Fotos liegen.",
+     "Die Lehrkraft geht die Reifen mit den Kindern durch.",
+     "Fotokarte in einen Reifen legen"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Hält den gepackten Rucksack hoch: „Einer fehlt noch. Er passt in keinen Rucksack und muss trotzdem mit ans Wasser. Wer?“\nSagt: „Ein großer Mensch. Kinder gehen nie allein ans Wasser.“\nZeigt auf die drei Reifen: „Welche Regel nimmst du mit?“ und gibt das Wort mit dem Stofftier weiter.\nLässt vorher jedes Kind seine Regel dem Nachbarkind sagen.\nDaumenprobe: „Ich weiß, was ich einpacke und warum.“\nFotografiert die Reifen als Packliste.",
+    "kinder": "Raten: „Die Lehrerin!“, „Meine Oma!“\nSprechen nach: „Nie allein ans Wasser.“\nSagen die Regel leise dem Nachbarkind, einige laut: „Stiefel an“, „Tiere vorsichtig anfassen“, „Müll mitnehmen“.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rucksack, Stofftier als Sprechtier, Reifen mit Fotos"
+     }
+    ],
+    "kommentar": "Die wichtigste Sicherheitsregel kommt als Rätsel und wird so behalten. Jedes Kind sagt am Ende etwas, was es selbst tun will."
+   }
+  ],
+  "material": "1 Rucksack; 3 Spaßdinge: Stofftier, Wecker, Federball\n12 Ausrüstungsdinge: Becherlupe, Küchensieb, weiße Schale, weicher Pinsel, Gummistiefel in Kindergröße, Sonnenhut, Sitzkissen, Pflasterpäckchen, großer Müllbeutel, Fernglas, Handtuch, weite lange Hose\n3 Reifen, 1 Tuch, Tafel und Kreide",
+  "notizen": "Plan B\n– Zeit knapp: nur acht Pannen spielen (1, 2, 3, 4, 5, 7, 8, 10) und das Kim-Spiel auf zwei Runden kürzen.\n– Keine Reifen: drei Kreise aus Seil legen.\nErwartete Zuordnung\n– Für mich: Hut, Stiefel, Sitzkissen, Pflaster, Handtuch, lange Hose.\n– Zum Entdecken: Becherlupe, Sieb, Fernglas.\n– Für Tiere und Ufer: Müllbeutel, weiße Schale, Pinsel.\n– Andere Zuordnungen gelten mit Begründung, etwa das Sieb bei „für die Tiere“, weil es sanft ist.\nSicherheit\n– Am echten Wasser nur mit Erwachsenen und an flachen Ufern.\n– Beim Ankleiden niemandem etwas über den Kopf ziehen, nichts um den Hals knoten.\nOrganisation\n– Gefangen wird nicht. Die Packliste bleibt als Foto in der Klasse.",
+  "sachanalyse": "Was zum Ausflug gehört\n– Zum Entdecken dienen Lupe oder Becherlupe, Kescher oder feines Sieb, flache Schale, Fernglas und Pinsel [[tpw 46]]\n– Für den Körper braucht man passende Kleidung und Schuhe, Handtuch, Sonnenschutz und eine wasserfeste Sitzunterlage [[tpw 46]]\n– Für kleine Notfälle gehören Pflaster, Desinfektions- und Insektenschutzmittel dazu [[tpw 46]]\n– Gegen Mücken helfen lange Kleidung und für Kinder geeignete Schutzmittel [[gwf 77]]\n– Ein großer Müllbeutel wiegt fast nichts, schützt Sachen vor Regen und nimmt Müll vom Ufer mit [[tpw 50]]\nSchonend mit Tieren\n– Mit dem Pinsel lassen sich Tiere behutsam von Steinen streifen [[tpw 48]]\n– Vor dem weißen Boden einer Schale sind die Tiere gut zu erkennen [[tpw 48]]\n– Ein Fernglas mit 8- bis 10-facher Vergrößerung zeigt scheue Tiere aus großer Entfernung [[tpw 51]]\nSicher am Ufer\n– Ins Wasser geht man am besten mit Stiefeln oder wasserfesten Sandalen [[tpw 46–48]] [[tpw 48]]\n– Geeignet sind flache Ufer, an denen man auch mit Kindern ohne Gefahr stehen kann [[tpw 46–48]] [[tpw 48]]\n– Kinder schätzen Gefahren am Wasser oft noch nicht richtig ein und spielen dort nie ohne Aufsicht [[tpw 46–48]] [[tpw 48]]",
+  "lernvoraussetzungen": "Die Kinder waren meist schon an einem Teich, Bach oder See und kennen Dinge wie Stiefel, Sonnenhut und Pflaster aus dem Alltag. Dass Forschen am Wasser besondere Dinge braucht und auch Tiere und Ufer schützen soll, ist vielen neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gegenstände aus dem Alltag benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "zuhören und eine kurze Geschichte verstehen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit leise beraten und abwechselnd sprechen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Am Wasser braucht man nur, was Spaß macht, zum Beispiel Spielsachen."
+    },
+    {
+     "t": "Ein Müllbeutel gehört nicht zum Forschen."
+    },
+    {
+     "t": "Am flachen Ufer kann man auch allein spielen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis holt und zeigt Dinge, der Begründungssatz wird vorgesprochen",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert-Teams mit Sternkärtchen nennen zwei Aufgaben",
+     "art": "diff"
+    },
+    {
+     "t": "Namen der Dinge gemeinsam sprechen, Satzmuster „Ich brauche …, weil …“ wiederholen",
+     "art": "sprache"
+    },
+    {
+     "t": "Dinge vorher sammeln und fotografieren, Reifen bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann bei den kleinen Pannen am Tisch passend zu jeder Panne ein Ding aus der Ausrüstung auswählen.",
+   "Der Schüler kann mit dem gewählten Ding in der Hand mit eigenen Worten begründen, warum man es am Wasser braucht.",
+   "Der Schüler kann mit den Fotos und drei Reifen nachvollziehbar die Dinge nach „für mich“, „zum Entdecken“ und „für Tiere und Ufer“ ordnen.",
+   "Der Schüler kann am Ende der Stunde selbstständig eine Regel für den eigenen Ausflug ans Wasser nennen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wir erfinden eine Panne",
+   "min": 5,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Rollenspiel",
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Macht es vor: tut, als ob die Hände nass wären, und schüttelt sie. „Was hilft mir?“\nSagt: „Jetzt ihr. Sucht zu zweit ein Ding aus und spielt ohne Worte, wann man es braucht.“",
+   "kinder": "Überlegen zu zweit eine neue Panne und spielen sie vor.\nDie anderen raten das Ding und sagen: „Du brauchst …, weil …“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die 12 Ausrüstungsdinge"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Sortieren schnell geht. Die Kinder denken jetzt vom Ding zur Situation und zeigen, ob sie den Zweck auch ohne vorgegebene Geschichte finden."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Pannengeschichten",
+    "art": "text",
+    "text": "1. „Die Sonne brennt auf deinen Kopf.“ (Sonnenhut)\n2. „Das flache Ufer ist matschig. Du gehst mit einem Erwachsenen ein Stück ins Wasser.“ (Stiefel)\n3. „Auf dem Stein krabbelt etwas Winziges.“ (Becherlupe)\n4. „Du willst ein kleines Tier vorsichtig aus dem Wasser holen.“ (Sieb)\n5. „Das Tier im Sieb braucht sofort wieder Wasser.“ (weiße Schale)\n6. „Ein weiches Tier klebt am Stein. Deine Finger sind zu grob.“ (Pinsel)\n7. „Weit drüben sitzt eine Ente. Du darfst nicht näher ran.“ (Fernglas)\n8. „Du willst still sitzen, aber der Boden ist feucht.“ (Sitzkissen)\n9. „Du hast dir den Finger aufgeschürft.“ (Pflaster, ein Erwachsener klebt es)\n10. „Jemand hat eine Tüte am Ufer liegen lassen.“ (Müllbeutel)\n11. „Deine Hände sind nass.“ (Handtuch)\n12. „Am Abend surren Mücken um deine Beine.“ (lange Hose)"
+   },
+   {
+    "id": "k2",
+    "name": "Punktkärtchen für die Paare",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "punkte:1"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "punkte:2"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "punkte:3"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "punkte:4"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "punkte:5"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "punkte:6"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "punkte:7"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "punkte:8"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "punkte:9"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "punkte:10"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "punkte:11"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "punkte:12"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sternkärtchen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "noch eine Aufgabe",
+      "r": "",
+      "bild": "zeichen:gut"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zeichenkarten für die Reifen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "für mich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"%3E%3Ccircle cx=\"100\" cy=\"60\" r=\"45\"/%3E%3Ccircle cx=\"84\" cy=\"50\" r=\"4\" fill=\"black\"/%3E%3Ccircle cx=\"116\" cy=\"50\" r=\"4\" fill=\"black\"/%3E%3Cpath d=\"M82 80 Q100 92 118 80\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "zum Entdecken",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "für Tiere und Ufer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"%3E%3Cpath d=\"M100 105 C40 65 45 15 75 15 C90 15 100 28 100 38 C100 28 110 15 125 15 C155 15 160 65 100 105 Z\"/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Fotokarten zum Aufkleben",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Becherlupe",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Sieb",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Schale",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Pinsel",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Stiefel",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Sonnenhut",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Sitzkissen",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Pflaster",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Müllbeutel",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Fernglas",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Handtuch",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "lange Hose",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "12 Ausrüstungsdinge und 3 Spaßdinge sammeln, Stiefel in Kindergröße ausleihen",
+    "tage": 7
+   },
+   {
+    "t": "Die 12 Dinge fotografieren, Fotos in die Fotokarten kleben",
+    "tage": 3
+   },
+   {
+    "t": "Punktkärtchen, Sternkärtchen und Zeichenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Rucksack mit den Spaßdingen packen, 3 Reifen und Tuch bereitlegen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Packen für den Teich steht für die Vorbereitung jeder Erkundung draußen: Man fragt, was der Ort von einem verlangt und was man den Lebewesen schuldet. Die gleiche Frage stellt sich vor dem Waldtag oder dem Wiesengang.",
+   "gegenwart": "Erstklässler packen täglich ihren Ranzen, meist nach Ansage von Erwachsenen. Am See oder Teich waren viele schon dabei, ohne selbst zu überlegen, was mitmuss. Hier dürfen sie einen offensichtlich falsch gepackten Rucksack verbessern.",
+   "zukunft": "Aus „Wir brauchen den Hut, weil“ wird später das Begründen von Regeln und das Planen eines Vorhabens. Die drei Gruppen Selbstschutz, Entdecken und Schonen kehren bei jedem Unterrichtsgang wieder.",
+   "struktur": "Jedes Ding gehört zu einer Schwierigkeit, die am Wasser auftreten kann, und jede Schwierigkeit betrifft die Person, das Forschen oder die Tiere und das Ufer. Manche Dinge passen mehrfach. Ein Erwachsener gehört dazu, obwohl er kein Ding ist.",
+   "zugang": "Stofftier, Wecker und Federball im Forscherrucksack sind sofort komisch und lösen Widerspruch aus. Wer widerspricht, muss sagen, was stattdessen fehlt. Die echten Gegenstände lassen sich greifen und anziehen, gelesen wird nichts.",
+   "bildung": "Die Kinder erfahren, dass man an einem Gewässer auf sich und auf andere Lebewesen achten muss und dass Gegenstände dabei helfen. Über sich selbst erfahren sie, dass sie nicht nur mitgehen, sondern mitverantworten, ob der Ausflug gut wird.",
+   "reduktion": "Aus der Ausrüstung sind zwölf anschauliche Dinge gewählt. Bestimmungsbuch, Kamera, Notizblock und Gezeitenkalender fehlen, weil Erstklässler damit noch nichts anfangen. „Zum Entdecken“ und „für die Tiere“ überschneiden sich, etwa beim Sieb. Das bleibt sichtbar, wenn zwei Reifen übereinanderliegen.",
+   "lernaufgabe": "„Der Rucksack ist falsch gepackt. Packt ihn so, dass wir am Teich gut forschen können, und sagt bei jedem Ding, warum.“ Die Pannen geben dazu immer eine neue Lage vor, in der das passende Ding nicht abgelesen, sondern erschlossen werden muss.",
+   "methodik": "Die Pannen kommen vor dem Sortieren, weil ein Erstklässler ein Ding erst in einer Lage benennen kann, bevor er es einer Gruppe zuordnet. Gesprochen wird stets zuerst zu zweit. Ein Arbeitsblatt zum Ankreuzen würde das Begründen ersetzen, das hier das Ziel ist.",
+   "diff": "Alle raten, holen und sortieren. Basis holt und zeigt, der Satz wird gemeinsam gesprochen. Erweitert bekommt ein Sternkärtchen und nennt eine zweite Aufgabe des Dings. Die Lehrkraft gibt das Kärtchen den Paaren, die schon beim ersten Flüstern ganze Begründungen bilden.",
+   "schwierig": "Kinder nennen ein Ding, ohne es zu begründen: nachfragen „Was geht ohne das nicht?“. Beim Sortieren wird nach Farbe oder Größe gelegt: auf das Zeichen am Reifen zeigen und den Satz vorsprechen. Einige halten das flache Ufer für ungefährlich: die Rätselfigur des großen Menschen noch einmal aufgreifen.",
+   "momente": "Bei den Pannen: Wählt das Paar das Ding wegen der Lage oder weil es gefällt? Beim Sortieren: Passt der gesprochene Grund zum Reifen? In der Schlussrunde: Ist die genannte Regel etwas, das das Kind selbst tun kann?"
+  }
+ },
+ "blaetter": []
+}

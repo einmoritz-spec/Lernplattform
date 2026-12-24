@@ -1,0 +1,444 @@
+{
+ "thema": "mathe/teilbarkeit",
+ "titel": "24 Lebkuchen, 18 Nüsse: Wie viele gleiche Tüten gehen?",
+ "kurz": "Die Gruppen suchen alle Tütenzahlen, bei denen Lebkuchen und Nüsse ohne Rest aufgehen, und schreiben Angebote an die Besteller.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "mathe/division"
+ ],
+ "plan": {
+  "grobziel": "Zwei Mengen auf gleiche Tüten verteilen und alle möglichen Tütenzahlen mit Malaufgaben und Resten begründet finden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-4",
+    "t": "Bearbeitungshilfen wie Markieren und Unterstreichen sowie geeignete Heurismen (z. B. systematisches Probieren, Erstellen einer Skizze oder Tabelle) nutzen"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute packen wir zwei Sorten so ein, dass nichts übrig bleibt, und finden alle Möglichkeiten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Malaufgaben oder Plättchen",
+     "mass": "vollständig",
+     "inhalt": "die Tütenzahlen für 18 Nüsse",
+     "op": "finden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Probleme mathematisch lösen",
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er 18 Plättchen auf 1 bis 8 Becher verteilt und 9 und 18 mit einer Malaufgabe ergänzt",
+     "erw": "indem er zuerst die Malaufgaben zu 18 sucht und dann probiert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in einer selbst angelegten Tabelle",
+     "mass": "systematisch",
+     "inhalt": "für 24 Lebkuchen und 18 Nüsse die Tütenzahlen",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Plättchen und Bechern bis 8 Tüten",
+     "erw": "ohne Plättchen und mit dem Grund, warum er bei 18 Tüten aufhören darf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Angebotszettel",
+     "mass": "übersichtlich",
+     "inhalt": "alle gemeinsamen Tütenzahlen mit dem Inhalt je Tüte",
+     "op": "angeben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Angeboten aus den markierten Zeilen",
+     "erw": "mit zusätzlich 30 Mandarinen in jedem Angebot"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "gegenüber den Bestellern mit dem Rest",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum vier Tüten nicht gehen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „4 Tüten gehen nicht, weil … übrig bleiben“",
+     "erw": "mit einer zweiten Mengenpaarung, für die nur eine Tüte geht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Bestellung",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest die Bestellung vor und zeigt 24 Lebkuchenkarten und 18 Nusskarten an der Tafel.\nFragt: „Was heißt ‚alle Tüten gleich‘?“ Lässt ein Beispiel prüfen: 2 Tüten, 12 und 9.\nStellt nur die Nüsse hin: „Auf 5 Tüten: Geht das?“\nSchreibt an: 18 = 5 · 3 + 3.\nSagt: „Die Besteller wollen alle Angebote sehen. Findet ihr sie alle?“",
+    "kinder": "Wiederholen: „Jede Tüte hat gleich viele Lebkuchen und gleich viele Nüsse, nichts bleibt übrig.“\nProbieren an den Karten: 5 Tüten mit je 3, 3 Nüsse bleiben übrig.\nSagen: „Wir müssen alle Zahlen prüfen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bestellbrief"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Nuss- und Lebkuchenkarten"
+     }
+    ],
+    "kommentar": "Die Bedingung „nichts bleibt übrig“ ist der Kern. Sie wird an einer Zahl mit Rest erlebt, bevor die Kinder beide Mengen gleichzeitig prüfen."
+   },
+   {
+    "phase": "Alle Möglichkeiten suchen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe ein A3-Blatt. Lässt eine Tabelle zeichnen: Tütenzahl, Lebkuchen je Tüte, Nüsse je Tüte.\nFragt beim Herumgehen: „Welche Tütenzahlen habt ihr schon? Fehlt eine dazwischen?“\nHinweis bei Bedarf: „Sucht Malaufgaben zu 24.“\nFragt schnelle Gruppen: „Warum braucht ihr nicht weiter als 18 Tüten?“",
+    "kinder": "Legen die Tabelle an und teilen die Arbeit: eine Person prüft 24, eine 18, eine schreibt, eine prüft nach.\nSchreiben Malaufgaben wie 2 · 12 und 2 · 9, bei 4 nur 4 · 6 für 24, für 18 bleiben 2 übrig.\nMarkieren die Zeilen, in denen beides aufgeht: 1, 2, 3 und 6.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 A3-Blatt, 1 dicker Stift"
+     },
+     {
+      "typ": "frei",
+      "name": "Plättchen und Becher für Gruppen, die sie brauchen"
+     }
+    ],
+    "kommentar": "Die Tabelle zwingt, beide Bedingungen nebeneinander zu sehen. Wer systematisch von 1 an prüft, verliert keine Möglichkeit.",
+    "auftrag": [
+     "15 Minuten",
+     "Findet alle Tütenzahlen, bei denen bei Lebkuchen und Nüssen nichts übrig bleibt.",
+     "In der Vierergruppe",
+     "Plättchen und Becher, Malaufgaben",
+     "Fertig, wenn jede Zahl geprüft und markiert ist.",
+     "Zweite Person rechnet nach",
+     "Tabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "24 rote und 18 blaue Plättchen auf 1 bis 8 Becher verteilen und in der Tabelle ankreuzen, ob etwas übrig bleibt. Ab 9 Tüten mit Malaufgaben weiterfragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet mit Malaufgaben und prüft zusätzlich 30 Mandarinen. Sucht danach zwei Mengen, für die nur eine Tüte geht, zum Beispiel 8 und 15."
+     }
+    ]
+   },
+   {
+    "phase": "Angebote schreiben",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt das Muster für den Angebotszettel an die Tafel: „Angebot 1: ___ Tüten mit je ___ Lebkuchen und ___ Nüssen.“\nLässt für jede markierte Zeile ein Angebot schreiben.\nFragt: „Welches Angebot würdet ihr nehmen und warum?“\nHört bei schwachen Gruppen mit: „Lest mir euer Angebot vor.“",
+    "kinder": "Schreiben vier Angebote: 1 Tüte mit 24 und 18, 2 Tüten mit 12 und 9, 3 Tüten mit 8 und 6, 6 Tüten mit 4 und 3.\nEinigen sich auf ein Lieblingsangebot und finden einen Grund.\nErweiterte Gruppen ergänzen 30 Mandarinen: 30, 15, 10, 5 je Tüte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Muster für das Angebot"
+     }
+    ],
+    "kommentar": "Aus den Zahlen der Tabelle wird eine verständliche Nachricht. Dabei zeigt sich, ob die Tütenzahl mit dem richtigen Inhalt verbunden ist.",
+    "auftrag": [
+     "8 Minuten",
+     "Schreibt zu jeder markierten Zeile ein Angebot.",
+     "In der Vierergruppe, reihum schreiben",
+     "Muster an der Tafel",
+     "Fertig, wenn vier Angebote da stehen.",
+     "Vorlesen in der Gruppe",
+     "Angebotszettel"
+    ]
+   },
+   {
+    "phase": "Die Besteller fragen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Spielt die Bestellerin. Zwei Gruppen lesen ihre Angebote vor.\nFragt: „Warum nicht 4 Tüten?“ und „Warum nicht 9 Tüten? Die Nüsse gehen doch auf.“\nLässt die anderen Gruppen ergänzen.\nSchreibt an: Gemeinsam: 1, 2, 3, 6.",
+    "kinder": "Lesen vor und antworten: „Bei 4 Tüten bleiben 2 Nüsse übrig.“ „Bei 9 Tüten geht 18, aber bei 24 bleiben 6 Lebkuchen übrig.“\nPrüfen die Angebote der anderen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gruppenblätter"
+     }
+    ],
+    "kommentar": "Die Rückfragen verlangen den Rest als Beweis. Die 9 zeigt, dass eine Menge allein nicht reicht."
+   },
+   {
+    "phase": "Reflexion: Was muss eine Zahl können?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Was muss eine Tütenzahl können, damit sie taugt?“ Sammelt Sätze an der Tafel.\nZeigt das Mengenpaar 8 und 15: „Wie viele Angebote gibt es?“\nLässt zu zweit beraten und auflösen: nur eine Tüte.\nDaumenprobe: „Ich kann prüfen, ob eine Tütenzahl passt.“",
+    "kinder": "Formulieren: „Sie muss beide Mengen ohne Rest teilen.“\nPrüfen 8 und 15: 2, 3, 4 und 5 Tüten gehen nicht für beide.\nErklären mit dem Rest und zeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Der Merksatz kommt von den Kindern. Das Paar mit nur einer Lösung prüft, ob sie ihn anwenden."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Paar gesucht",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Fragt: „Findet zwei Mengen, für die genau die Tütenzahlen 1, 2 und 4 gehen. Prüft mit Malaufgaben.“",
+   "kinder": "Probieren, zum Beispiel 8 und 12: Teiler 1, 2, 4. Oder 4 und 8. Erklären, warum 3 nicht geht.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Heft, Plättchen"
+    }
+   ],
+   "kommentar": "Die Kinder arbeiten die Frage rückwärts und müssen beide Teilerlisten im Blick behalten. Lohnt sich, wenn die Angebote früh geschrieben sind."
+  },
+  "material": "Je Gruppe (6): 1 A3-Blatt, 1 dicker Stift\nFür die Basisgruppen je Gruppe: 24 rote und 18 blaue Plättchen, 8 Becher\nLehrkraft: Nuss- und Lebkuchenkarten mit Magneten, Bestellbrief, Tafel",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Angebote je Gruppe schreiben, die übrigen mündlich.\n– Gruppe hängt: mit 2, 3 und 4 Tüten beginnen und die Liste danach ergänzen.\nErwartetes Ergebnis\n– 24 Lebkuchen: 1, 2, 3, 4, 6, 8, 12, 24. 18 Nüsse: 1, 2, 3, 6, 9, 18. Gemeinsam: 1, 2, 3, 6 Tüten mit 24/18, 12/9, 8/6, 4/3.\n– 30 Mandarinen (1, 2, 3, 5, 6, 10, 15, 30) lassen alle vier Angebote zu: 30, 15, 10, 5 je Tüte.\nOrganisation\n– Keine echten Nüsse oder Lebkuchen wegen Allergien, nur Karten und Plättchen.",
+  "sachanalyse": "Ohne Rest verteilen\n– Bei 18 Walnüssen gibt es sechs Netzgrößen ohne Rest, mit 5 Stück bleiben Nüsse übrig [[padbue15 16–17]]\n– Die Fragen, ob eine Division aufgeht und ob es eine passende Malaufgabe gibt, sind gleichwertig [[padbue15 17]]\n– Teilt eine Zahl eine andere, ist diese ein Vielfaches der ersten [[padbue15 41]]\n– Für 6 lassen sich die Regeln für 2 und 3 verbinden [[padbue15 120]]\nDivision handelnd und als Umkehrung\n– Beim Verteilen ist die Anzahl der Gruppen bekannt und ihre Größe gesucht [[pkarsv 24]]\n– Aufteil- und Verteilhandlungen sollen die Kinder selbst ausführen [[pka1d1 1]]\n– Passende Malaufgaben lösen Divisionsaufgaben, etwa 24 : 8 = 3, weil 3 · 8 = 24 [[pka1d1 1]]\n– Division lässt sich nicht vertauschen [[pkarsv 28]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Malaufgaben des kleinen Einmaleins, teilen mit und ohne Rest und können eine Tabelle mit drei Spalten zeichnen. In der Gruppe Aufgaben zu verteilen ist eingeübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Malaufgaben zu 18 und 24 finden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "bei einer Division den Rest angeben",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "eine Tabelle anlegen und in Zeilen lesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander rechnen, schreiben und prüfen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Geht eine Menge auf, geht auch die andere auf."
+    },
+    {
+     "t": "Die Tütenzahl muss zu den 24 und zu den 18 einzeln passen, egal ob beides gleichzeitig geht."
+    },
+    {
+     "t": "Mehr Mengen bedeuten immer weniger Möglichkeiten."
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Plättchen und Becher als Probe für Gruppen, die noch nicht sicher teilen"
+    },
+    {
+     "art": "diff",
+     "t": "Mandarinen und die Suche nach Mengen mit nur einer Tüte für schnelle Gruppen"
+    },
+    {
+     "art": "sprache",
+     "t": "Satz „Bei … Tüten bleiben … übrig“ an der Tafel"
+    },
+    {
+     "art": "material",
+     "t": "A3-Blätter für die Tabelle"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "24 Lebkuchenkarten und 18 Nusskarten drucken und mit Magneten versehen",
+    "tage": 1
+   },
+   {
+    "t": "A3-Blätter, Plättchen und Becher für die Basisgruppen bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bestellbrief",
+    "art": "text",
+    "text": "Liebe Klasse 3,\nwir möchten 24 Lebkuchen und 18 Nüsse in Tüten packen.\nIn jeder Tüte sollen gleich viele Lebkuchen und gleich viele Nüsse sein.\nEs darf nichts übrig bleiben.\nWelche Möglichkeiten gibt es? Schickt uns alle Angebote.\nEure Besteller"
+   },
+   {
+    "id": "k2",
+    "name": "Nuss- und Lebkuchenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Lebkuchen",
+      "r": "",
+      "bild": "",
+      "n": 24
+     },
+     {
+      "v": "Nuss",
+      "r": "",
+      "bild": "",
+      "n": 18
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Muster für das Angebot",
+    "art": "text",
+    "text": "Unser Angebot:\nAngebot ___: ___ Tüten mit je ___ Lebkuchen und ___ Nüssen.\nNicht möglich sind zum Beispiel ___ Tüten, weil ___ übrig bleiben.\nUnser Liebling ist Angebot ___, weil ___."
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Packen zweier Sorten steht für alle Fälle, in denen mehrere Mengen gleichzeitig aufgehen sollen: Teams aus Jungen und Mädchen, Blumensträuße aus zwei Blumenarten. Es ist die erste Begegnung mit gemeinsamen Teilern, ohne den Begriff zu nennen.",
+   "gegenwart": "Drittklässler packen Geschenktüten oder teilen Süßigkeiten auf und erleben, dass bei zwei Sorten eine Verteilung oft für die eine passt und für die andere nicht. Ein Bestellbrief macht aus diesem Ärger eine Aufgabe mit Auftraggeber.",
+   "zukunft": "Wer weiß, dass eine Zahl beide Mengen teilen muss, kann später Brüche kürzen und gemeinsame Teiler finden. Die selbst angelegte Tabelle wird in Sachaufgaben der Klasse 4 gebraucht.",
+   "struktur": "Eine Tütenzahl taugt nur, wenn sie beide Mengen ohne Rest teilt. Jede Menge hat ihre eigene Liste. Die Lösung ist der Schnitt beider Listen, und zu jeder Zahl der Liste gehört ein Inhalt je Tüte. Eine weitere Sorte kann die Liste verkleinern oder gleich lassen, aber nie verlängern.",
+   "zugang": "Der Bestellbrief mit zwei Bedingungen, die man erst lesen und wiederholen muss, weckt die Frage nach allen Angeboten. Das Gegenbeispiel mit 5 Tüten zeigt, was „nicht geht“ bedeutet, bevor gesucht wird.",
+   "reduktion": "Nur zwei Mengen bis 24 mit Teilern bis 6 in der Lösung. Die Fachbegriffe größter gemeinsamer Teiler und Primfaktoren fehlen. Tüten mit 1 gelten als Angebot, weil sie die Bedingung erfüllen, und werden im Gespräch nicht ausgeschlossen.",
+   "methodik": "Die Gruppe zeichnet die Tabelle selbst, statt sie vorgedruckt zu bekommen, weil gerade das Festlegen der Zeilen das systematische Vorgehen ist. Erst suchen, dann schreiben, dann befragt werden: Jede Stufe prüft die vorige. Echte Lebensmittel wären zu aufwendig und wegen Allergien ungünstig.",
+   "diff": "Alle suchen, schreiben und begründen. Basis: Plättchen und Becher bis 8 und Ankreuzen. Erweitert: Malaufgaben, 30 Mandarinen dazu und Mengenpaare mit nur einer Lösung. Die Lehrkraft entscheidet nach der Demonstration mit den Nüssen, wer die Becher bekommt.",
+   "schwierig": "Kinder prüfen nur eine Menge und markieren zu viel: mit dem Finger beide Spalten nachfahren lassen. Zeilen werden ausgelassen: die Tütenzahlen der Reihe nach vorsprechen. Bei 9 Tüten halten manche das Angebot für gut: die Lebkuchen zählen lassen."
+  },
+  "ziele": [
+   "Der Schüler kann mit Malaufgaben oder Plättchen vollständig die Tütenzahlen für 18 Nüsse finden.",
+   "Der Schüler kann in einer selbst angelegten Tabelle systematisch für 24 Lebkuchen und 18 Nüsse die Tütenzahlen prüfen.",
+   "Der Schüler kann auf dem Angebotszettel übersichtlich alle gemeinsamen Tütenzahlen mit dem Inhalt je Tüte angeben.",
+   "Der Schüler kann gegenüber den Bestellern mit dem Rest nachvollziehbar begründen, warum vier Tüten nicht gehen."
+  ]
+ },
+ "blaetter": []
+}

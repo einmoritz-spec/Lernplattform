@@ -109,12 +109,17 @@
      "Brainstorming"
     ],
     "tz": [],
-    "lehrer": "Lässt die Handpuppe Fredi mit einem Tuch um die Backe auftreten und erzählt „Fredi hat Zahnweh“ (Text in den Notizen).\nFragt: „Warum tut Fredi der Zahn weh? Was meinst du?“ Malt zu jeder Vermutung ein kleines Bild an die Tafel.\nSagt: „Heute seid ihr die Praxis Backenzahn. Ihr findet heraus, was passiert ist, übt das Putzen und gebt Fredi Tipps.“",
+    "lehrer": "Lässt die Handpuppe Fredi mit einem Tuch um die Backe auftreten und erzählt „Fredi hat Zahnweh“ (Vorlesetext).\nFragt: „Warum tut Fredi der Zahn weh? Was meinst du?“ Malt zu jeder Vermutung ein kleines Bild an die Tafel.\nSagt: „Heute seid ihr die Praxis Backenzahn. Ihr findet heraus, was passiert ist, übt das Putzen und gebt Fredi Tipps.“",
     "kinder": "Hören zu und schauen auf Fredi.\nVermuten etwa: „Zu viel Süßes.“ „Nicht geputzt.“ „Ein Loch.“\nSprechen nach: „Praxis Backenzahn“.",
     "medien": [
      {
       "typ": "frei",
       "name": "Handpuppe Fredi mit Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vorlesetexte"
      }
     ],
     "kommentar": "Über eine Figur sprechen Kinder leichter als über eigene Zahnschmerzen oder Angst vor dem Zahnarzt."
@@ -140,10 +145,30 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "großer Zahn an der Tafel, 4 große Bildkarten, je Paar 4 kleine Bildkarten"
+      "name": "großer Zahn an der Tafel, Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Bildkarten Säure"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Kleine Bildkarten je Paar"
      }
     ],
-    "kommentar": "Die Säure ist unsichtbar. Eine feste Bildreihe macht aus „Süßes ist schlecht“ eine Erklärung, die Erstklässler nacherzählen können."
+    "kommentar": "Die Säure ist unsichtbar. Eine feste Bildreihe macht aus „Süßes ist schlecht“ eine Erklärung, die Erstklässler nacherzählen können.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die vier Karten in die Reihe und sagt zu jeder Karte ihr Wort."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erzählt die Reihe in ganzen Sätzen und zeigt, an welcher Karte Putzen hilft und an welcher das Essen und Trinken."
+     }
+    ]
    },
    {
     "phase": "KAI vormachen",
@@ -164,7 +189,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Eierkarton, Knete, 1 Zahnbürste nur für das Modell, 3 große Karten K, A, I"
+      "name": "1 Eierkarton, Knete, 1 Zahnbürste nur für das Modell"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Große KAI-Karten"
      }
     ],
     "kommentar": "Am Modell sehen alle gleichzeitig, welche Fläche gemeint ist. Die drei Buchstaben geben die Reihenfolge, die man beim Putzen im Kopf behalten kann."
@@ -188,7 +218,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe Eierkarton, Knete, Modellbürste, Karten K A I, 3 Rollenschilder, 3 Handspiegel"
+      "name": "je Gruppe 1 Eierkarton, Knete, 1 Modellbürste, 3 Handspiegel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "KAI-Karten je Gruppe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Rollenschilder"
      },
      {
       "typ": "werkz",
@@ -205,6 +245,20 @@
      "Fertig, wenn jedes Kind einmal geputzt hat.",
      "Die Assistenz prüft: Alle drei Flächen dran und kein Belag mehr?",
      "Modell-Putzen"
+    ],
+    "teile": [
+     {
+      "n": "Zahnärztin",
+      "t": "Putzt das Modell in der Reihenfolge K, A, I und sagt, welche Fläche dran ist."
+     },
+     {
+      "n": "Assistenz",
+      "t": "Hält das Modell, zeigt die passende Karte und drückt neue Knete an."
+     },
+     {
+      "n": "Patient",
+      "t": "Schaut in den eigenen Spiegel und zeigt dieselbe Fläche bei sich."
+     }
     ]
    },
    {
@@ -239,12 +293,28 @@
      1,
      3
     ],
-    "lehrer": "Liest die Fälle vor (Notizen). Jede Gruppe legt das Fallbild vor sich. Pro Fall 3 Minuten.\nSagt: „Zahnärztin sagt einen Rat, Assistenz sucht die Tipp-Karte, Patient sagt: Das mache ich.“ Nach jedem Fall rücken die Rollen weiter.\nFragt zu Fall 2: „Warum ist Wasser besser als Limo den ganzen Tag?“\nSammelt je Fall einen Rat im Plenum ein.",
+    "lehrer": "Liest nacheinander die drei Fälle vor. Jede Gruppe legt das Fallbild vor sich. Pro Fall 3 Minuten.\nSagt: „Zahnärztin sagt einen Rat, Assistenz sucht die Tipp-Karte, Patient sagt: Das mache ich.“ Nach jedem Fall rücken die Rollen weiter.\nFragt zu Aylin: „Warum ist Wasser besser als Limo den ganzen Tag?“\nSammelt zum Schluss je Fall einen Rat im Kreis ein.",
     "kinder": "Hören den Fall und legen das Bild hin.\nRaten: „Vor dem Schlafen kein Bonbon und noch putzen.“ „Zum Durst Wasser.“ „Auch innen und oben putzen.“\nBegründen mit der Säure: „Sonst bleibt der Zucker auf dem Belag.“\nEine Gruppe je Fall sagt ihren Rat für alle.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Gruppe 3 Fallbilder, 4 Tipp-Karten, Warum-Karte"
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Fallbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Tipp-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k9",
+      "name": "Warum-Karte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vorlesetexte"
      },
      {
       "typ": "werkz",
@@ -261,6 +331,16 @@
      "Fertig, wenn zu jedem Fall ein Tipp ausgesucht ist.",
      "Die Praxis stellt ihren Rat vor, andere sagen: passt oder passt nicht.",
      "Fallkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sucht zum Fall die passende Tipp-Karte und sagt den Rat mit einem Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet den Rat mit der Säure und nutzt die Warum-Karte, zum Beispiel: „Die Limo ist Zucker, daraus wird Säure.“"
+     }
     ]
    },
    {
@@ -278,12 +358,17 @@
     "tz": [
      4
     ],
-    "lehrer": "Faltet mit den Kindern ein Blatt in drei Spalten und schreibt K, A, I an die Tafel, dazu Sonne und Mond.\nSagt: „Male in jede Spalte, wie du diese Fläche putzt. Male Sonne und Mond: morgens und abends. Male einen Tipp für Fredi.“\nSchreibt jedem Kind unten hin: „Bitte putzt nach!“ oder stempelt den Satz.\nWer früher fertig ist, malt ein zahnfreundliches Frühstück auf die Rückseite.",
+    "lehrer": "Teilt die Blätter aus, auf denen unten „Bitte putzt nach!“ steht. Faltet sie mit den Kindern in drei Spalten und schreibt K, A, I an die Tafel, dazu Sonne und Mond.\nSagt: „Male in jede Spalte, wie du diese Fläche putzt. Male Sonne und Mond: morgens und abends. Male einen Tipp für Fredi.“\nLiest den Satz unten vor: „Das ist für die Großen zu Hause.“\nWer früher fertig ist, malt ein zahnfreundliches Frühstück auf die Rückseite.",
     "kinder": "Falten und schreiben oder spuren K, A, I.\nMalen die drei Flächen und den Tipp.\nErklären dem Partnerkind ihr Rezept von K bis I.\nNehmen das Rezept mit nach Hause.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind 1 weißes A4-Blatt, Buntstifte, Stempel oder Stift"
+      "name": "je Kind 1 vorbereitetes Blatt, Buntstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Große KAI-Karten"
      }
     ],
     "kommentar": "Das Bild braucht kaum Schrift. Zu Hause erinnert es an die Reihenfolge und daran, dass Erwachsene nachputzen.",
@@ -295,6 +380,16 @@
      "Fertig, wenn drei Spalten, Sonne, Mond und Tipp da sind.",
      "Das Partnerkind prüft: Sind alle drei Flächen da?",
      "Putz-Rezept"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt nach den großen KAI-Karten an der Tafel drei Bilder, Sonne, Mond und einen Tipp."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt ohne hinzuschauen und zeichnet neben den Tipp, warum er hilft, zum Beispiel einen Tropfen für die Säure."
+     }
     ]
    },
    {
@@ -318,14 +413,24 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Handpuppe, Smiley-Bild an der Tafel"
+      "name": "Handpuppe Fredi"
+     },
+     {
+      "typ": "karten",
+      "ref": "k10",
+      "name": "Gesichter zum Zeigen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k11",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Fredi schließt den Bogen: Die Kinder sind nun die, die erklären. Die Smileys zeigen, wo nachgeübt werden muss."
    }
   ],
-  "material": "Lehrkraft: Handpuppe Fredi mit Tuch, großer Zahn an der Tafel, 4 große Bildkarten (Zahn mit gelben Punkten „Belag“, Bonbon, Tropfen „Säure“, Zahn mit Loch), 3 große Karten K, A, I, Smiley-Bild\nJe Paar (12): 4 kleine Bildkarten wie oben\nJe Dreiergruppe (8): 1 Zehner-Eierkarton (umgedreht: 2 Reihen mit je 5 Höckern), Knete in dünnen Krümeln, 1 Zahnbürste nur für das Modell, 3 kleine Karten K, A, I (mit Bild der Putzbewegung), 3 Rollenschilder (Zahnärztin, Assistenz, Patient), 3 Handspiegel, 3 Fallbilder, 4 Tipp-Karten (Zahnbürste, Wasserglas, Mond ohne Bonbon, K A I), 1 Warum-Karte\nJe Kind: 1 weißes A4-Blatt, Buntstifte\nVorher ausprobieren: Die Knete muss sich mit der trockenen Bürste in etwa einer Minute weitgehend lösen. Bleibt sie kleben, die Höcker stattdessen mit Kreide anmalen und abreiben.",
-  "notizen": "Didaktischer Schwerpunkt\n– Belag und Zucker ergeben Säure; Putzen und Esspausen schützen. Zahnarten und ihre Aufgaben sind Thema der anderen Beispielstunde.\n– Erstklässler lesen wenig: Alles läuft über Bilder, Vorlesen und Vormachen.\nText zum Vorlesen (frei erzählen)\n– „Das ist Fredi. Fredi lutscht jeden Abend im Bett noch ein Bonbon. Die Zahnbürste bleibt oft im Becher. Heute Morgen sagt Fredi: Aua, mein Backenzahn!“\nFälle zum Vorlesen (Bild dazu zeichnen)\n– Fall 1: „Tom lutscht im Bett noch ein Bonbon und schläft ein.“ Rat: Vor dem Schlafen putzen, danach kein Bonbon mehr.\n– Fall 2: „Aylin trinkt den ganzen Tag immer wieder Limo.“ Rat: Wasser trinken, Süßes nur zu den Mahlzeiten, Esspausen.\n– Fall 3: „Jonas putzt nur vorne.“ Rat: Kauflächen, Außenflächen und Innenflächen putzen.\n– Warum-Karte (Bild Tropfen): „Sag, was die Säure mit dem Zahn macht.“\nTafelbild\n– Belag + Zucker, daraus Säure, Säure greift den Zahn an. Darunter: K, A, I, Sonne und Mond, Wasserglas.\nDifferenzierung\n– Basis: Karten K A I, Tipp-Karten, Wörter nachsprechen. Erweitert: ohne Karten putzen, Warum-Karte beim Beraten, Warum-Zeichnung im Rezept. Alle übernehmen jede Rolle.\nSicherheit und Sensibles\n– Die Modellbürste kommt nie in den Mund. Spiegel nicht in den Mund stecken. Knete nicht in den Mund, Hände danach waschen.\n– Niemand zeigt oder erzählt, was er nicht möchte. Kein Vorführen von Zahnlücken oder Löchern, Angst vor dem Zahnarzt ernst nehmen.\nWenn die Zeit knapp wird\n– Nur zwei Fälle beraten (Fall 1 und 3). Das Rezept nur mit K, A, I, der Tipp wird mündlich genannt.",
+  "material": "Handpuppe Fredi mit Tuch, Zeichnung eines großen Zahns, Magnete\nJe Dreiergruppe (8): 1 Zehner-Eierkarton, etwas Knete, 1 Zahnbürste nur für das Modell, 3 Handspiegel\nFür das Vormachen: 1 Eierkarton, Knete, 1 Modellbürste\nJe Kind: 1 A4-Blatt, Buntstifte; Timer",
+  "notizen": "Plan B\n– Zeit knapp: nur Tom und Jonas beraten. Auf dem Rezept nur K, A, I, der Tipp wird gesagt.\n– Knete bleibt kleben: Höcker mit Kreide anmalen.\nErwartete Ergebnisse\n– Reihe: Belag, Zucker, Säure, Loch.\n– Tom: putzen und kein Bonbon im Bett. Aylin: Wasser. Jonas: K, A, I.\nSicherheit\n– Die Modellbürste kommt nie in den Mund. Spiegel und Knete nicht in den Mund, Hände danach waschen.\nSensibles\n– Niemand zeigt oder erzählt, was er nicht möchte. Zahnlücken und Löcher werden nicht vorgeführt.\n– Angst vor dem Zahnarzt ernst nehmen. Nicht jedes Kind hat abends Hilfe, darum nur freiwillig fragen.",
   "sachanalyse": "Was den Zahn angreift\n– Bakterien im Zahnbelag wandeln Zucker in Säure um, die den Zahn angreift [[iqkar]]\n– Bei Karies wird der Zahn durch Säuren entkalkt, entscheidend sind bakterienreiche Beläge [[skkar]]\n– Eine Zahnfleischentzündung entsteht meist durch Zahnbelag und Zahnstein [[bzmun]]\nPutzen\n– Kauflächen werden mit kurzen Bewegungen hin und her geputzt, Außenflächen bei geschlossenen Zähnen in Kreisen von der Mitte nach außen, Innenflächen in kleinen Kreisen von Rot nach Weiß [[kgkai]]\n– Bis zum Ende der zweiten Klasse putzen Erwachsene nach [[bzelt]]\n– Sobald die ersten bleibenden Zähne da sind, eignet sich Junior- oder Erwachsenenzahnpasta [[bzflu]]\nErnährung\n– Zähne brauchen Esspausen, und vor dem Einschlafen wird kein Bonbon mehr gelutscht [[mes 18]]\n– Wasser spült die Zähne sauber, Süßes und Limo nur ganz selten [[mes 18]]",
   "lernvoraussetzungen": "Die Kinder putzen zu Hause ihre Zähne, meist mit Hilfe, und haben oft schon von Löchern gehört. Manche haben gerade Zahnlücken oder Angst vor dem Zahnarzt. Lesen können sie erst wenig. Arbeiten zu dritt mit Rollenschildern sollte angeleitet werden.",
   "lv": {
@@ -399,7 +504,363 @@
    "Der Schüler kann am Eierkarton-Gebiss vollständig die Putzschritte Kauflächen, Außenflächen und Innenflächen ausführen.",
    "Der Schüler kann zu drei Fällen aus der Praxis mit einem passenden Tipp einen Rat für gesunde Zähne geben.",
    "Der Schüler kann auf dem eigenen Putz-Rezept in Bildern die Reihenfolge beim Putzen und einen Tipp darstellen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Fredis Tag",
+   "min": 8,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Kreisgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Legt die Tageskarten in eine Reihe: aufstehen, Frühstück, Pause, Mittag, Nachmittag, Abend, Bett.\nSagt: „Wo gehört die Zahnbürste hin? Wo das Wasser? Wo darf ein Bonbon hin, und wo auf keinen Fall?“\nFragt: „Warum braucht der Zahn Pausen?“",
+   "kinder": "Legen Bürste, Wasserglas und Bonbon an die Tageskarten.\nSagen zum Beispiel: „Die Bürste nach dem Frühstück und am Abend.“ „Kein Bonbon im Bett.“ „Sonst macht der Belag immer wieder Säure.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k12",
+     "name": "Tageskarten Fredi"
+    },
+    {
+     "typ": "karten",
+     "ref": "k8",
+     "name": "Tipp-Karten"
+    },
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Karte Zucker"
+    }
+   ],
+   "kommentar": "Die einzelnen Tipps werden zu einem ganzen Tag zusammengesetzt, dabei wird die Esspause sichtbar. Lohnt sich, wenn die Rezepte früh fertig sind. Für das Stundenziel ist sie nicht nötig."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vorlesetexte",
+    "art": "text",
+    "text": "Fredi\n„Das ist Fredi. Fredi lutscht jeden Abend im Bett noch ein Bonbon. Die Zahnbürste bleibt oft im Becher. Heute Morgen sagt Fredi: Aua, mein Backenzahn!“\n\nFall 1\n„Tom lutscht im Bett noch ein Bonbon und schläft ein.“\nRat: Vor dem Schlafen putzen, danach kein Bonbon mehr.\n\nFall 2\n„Aylin trinkt den ganzen Tag immer wieder Limo.“\nRat: Wasser trinken, Süßes nur zu den Mahlzeiten, Pausen für die Zähne.\n\nFall 3\n„Jonas putzt nur vorne.“\nRat: Kauflächen, Außenflächen und Innenflächen putzen.\n\nWarum-Karte\n„Sag, was die Säure mit dem Zahn macht.“"
+   },
+   {
+    "id": "k2",
+    "name": "Große Bildkarten Säure",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Belag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 14q8-9 18-2 10-7 18 2 5 10-3 22l-4 20q-4 6-7-1l-4-12-4 12q-3 7-7 1l-4-20q-8-12-3-22z'/><circle cx='23' cy='22' r='2'/><circle cx='33' cy='28' r='2'/><circle cx='42' cy='21' r='2'/><circle cx='28' cy='34' r='2'/><circle cx='39' cy='35' r='2'/></svg>"
+     },
+     {
+      "v": "Zucker",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='14'/><path d='M19 27L6 18v22l13-4M45 27l13-9v22l-13-4M26 22q10 6 12 20'/></svg>"
+     },
+     {
+      "v": "Säure",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6q18 24 18 34a18 18 0 0 1-36 0q0-10 18-34z'/><path d='M24 42q1 7 8 8'/></svg>"
+     },
+     {
+      "v": "Loch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 14q8-9 18-2 10-7 18 2 5 10-3 22l-4 20q-4 6-7-1l-4-12-4 12q-3 7-7 1l-4-20q-8-12-3-22z'/><circle cx='34' cy='27' r='9' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Kleine Bildkarten Säure",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Belag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 14q8-9 18-2 10-7 18 2 5 10-3 22l-4 20q-4 6-7-1l-4-12-4 12q-3 7-7 1l-4-20q-8-12-3-22z'/><circle cx='23' cy='22' r='2'/><circle cx='33' cy='28' r='2'/><circle cx='42' cy='21' r='2'/><circle cx='28' cy='34' r='2'/><circle cx='39' cy='35' r='2'/></svg>"
+     },
+     {
+      "v": "Zucker",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='14'/><path d='M19 27L6 18v22l13-4M45 27l13-9v22l-13-4M26 22q10 6 12 20'/></svg>"
+     },
+     {
+      "v": "Säure",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6q18 24 18 34a18 18 0 0 1-36 0q0-10 18-34z'/><path d='M24 42q1 7 8 8'/></svg>"
+     },
+     {
+      "v": "Loch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 14q8-9 18-2 10-7 18 2 5 10-3 22l-4 20q-4 6-7-1l-4-12-4 12q-3 7-7 1l-4-20q-8-12-3-22z'/><circle cx='34' cy='27' r='9' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Große KAI-Karten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "K",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 6h22M10 6v8M16 6v8M22 6v8M28 6v8M32 9h24'/><path d='M14 26h36M20 20l-6 6 6 6M44 20l6 6-6 6'/><path d='M8 58V42q4-6 8 0 4-6 8 0 4-6 8 0 4-6 8 0 4-6 8 0 4-6 8 0v16z'/></svg>"
+     },
+     {
+      "v": "A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 22h24v20H20zM20 32h24M28 22v20M36 22v20'/><path d='M58 32a26 26 0 1 1-8-19'/><path d='M50 4v10H40'/></svg>"
+     },
+     {
+      "v": "I",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 54Q10 10 32 10t22 44'/><path d='M20 54q0-32 12-32t12 32'/><circle cx='32' cy='42' r='6'/><path d='M36 34l3 5-6 1'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "KAI-Karten je Gruppe",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "K",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 6h22M10 6v8M16 6v8M22 6v8M28 6v8M32 9h24'/><path d='M14 26h36M20 20l-6 6 6 6M44 20l6 6-6 6'/><path d='M8 58V42q4-6 8 0 4-6 8 0 4-6 8 0 4-6 8 0 4-6 8 0 4-6 8 0v16z'/></svg>"
+     },
+     {
+      "v": "A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 22h24v20H20zM20 32h24M28 22v20M36 22v20'/><path d='M58 32a26 26 0 1 1-8-19'/><path d='M50 4v10H40'/></svg>"
+     },
+     {
+      "v": "I",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 54Q10 10 32 10t22 44'/><path d='M20 54q0-32 12-32t12 32'/><circle cx='32' cy='42' r='6'/><path d='M36 34l3 5-6 1'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Rollenschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Zahnärztin",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 40h38q6 0 14-12M10 40v-10M16 40v-10M22 40v-10M28 40v-10'/><path d='M6 46h38'/></svg>"
+     },
+     {
+      "v": "Assistenz",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Patient",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Fallbilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Tom",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 20v34M6 42h52v12M58 42V30q0-4-4-4H28v16'/><circle cx='17' cy='34' r='7'/><circle cx='46' cy='12' r='6'/><path d='M40 12l-7-5v10zM52 12l7-5v10z'/></svg>"
+     },
+     {
+      "v": "Aylin",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M26 6h12v10l6 10v30H20V26l6-10zM20 34h24M20 46h24'/><circle cx='29' cy='40' r='2'/><circle cx='37' cy='38' r='2'/></svg>"
+     },
+     {
+      "v": "Jonas",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M2 20h60v24H2zM12 20v24M22 20v24M32 20v24M42 20v24M52 20v24'/><circle cx='7' cy='28' r='1.5'/><circle cx='17' cy='36' r='1.5'/><circle cx='47' cy='28' r='1.5'/><circle cx='57' cy='36' r='1.5'/><circle cx='7' cy='38' r='1.5'/><circle cx='57' cy='27' r='1.5'/><path d='M32 4v10M20 8l4 8M44 8l-4 8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Tipp-Karten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "putzen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 40h38q6 0 14-12M10 40v-10M16 40v-10M22 40v-10M28 40v-10'/><path d='M6 46h38'/></svg>"
+     },
+     {
+      "v": "Wasser",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 10l4 46h20l4-46z'/><path d='M20 24q6-5 12 0t12 0'/></svg>"
+     },
+     {
+      "v": "kein Bonbon",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M26 8a24 24 0 1 0 28 34A20 20 0 0 1 26 8z'/><circle cx='46' cy='18' r='7'/><path d='M38 26L54 10'/></svg>"
+     },
+     {
+      "v": "K A I",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 6h22M10 6v8M16 6v8M22 6v8M28 6v8M32 9h24'/><path d='M14 26h36M20 20l-6 6 6 6M44 20l6 6-6 6'/><path d='M8 58V42q4-6 8 0 4-6 8 0 4-6 8 0 4-6 8 0 4-6 8 0 4-6 8 0v16z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k9",
+    "name": "Warum-Karte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Warum?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6q18 24 18 34a18 18 0 0 1-36 0q0-10 18-34z'/><path d='M24 42q1 7 8 8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k10",
+    "name": "Gesichter zum Zeigen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ja",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='26'/><circle cx='23' cy='25' r='2'/><circle cx='41' cy='25' r='2'/><path d='M20 40q12 12 24 0'/></svg>"
+     },
+     {
+      "v": "Geht so",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='26'/><circle cx='23' cy='25' r='2'/><circle cx='41' cy='25' r='2'/><path d='M21 44h22'/></svg>"
+     },
+     {
+      "v": "Noch nicht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='26'/><circle cx='23' cy='25' r='2'/><circle cx='41' cy='25' r='2'/><path d='M20 48q12-12 24 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k11",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Belag und Zucker: Daraus wird Säure. Die Säure greift den Zahn an.\n\nK   A   I\n(Sonne) morgens      (Mond) abends\n(Glas) Wasser für den Durst"
+   },
+   {
+    "id": "k12",
+    "name": "Tageskarten Fredi",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "aufstehen",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Frühstück",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Pause",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Mittag",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Nachmittag",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Abend",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Bett",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 20v34M6 42h52v12M58 42V30q0-4-4-4H28v16'/><circle cx='17' cy='34' r='7'/><circle cx='46' cy='12' r='6'/><path d='M40 12l-7-5v10zM52 12l7-5v10z'/></svg>"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Handpuppe mit Tuch bereitlegen, Eierkartons sammeln, Modellbürsten besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Ausprobieren: Die Knete muss sich mit der trockenen Bürste in etwa einer Minute weitgehend lösen. Sonst die Höcker mit Kreide anmalen und abreiben.",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden, je Dreiergruppe in einen Umschlag",
+    "tage": 1
+   },
+   {
+    "t": "24 weiße A4-Blätter unten mit „Bitte putzt nach!“ beschriften",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Am Weg von Belag und Zucker zur Säure sehen die Kinder, dass ein Schaden eine Ursachenkette hat, die man an mehreren Stellen unterbrechen kann. Dieser Gedanke gilt auch für Händewaschen oder Sonnenschutz.",
+   "gegenwart": "Erstklässler putzen täglich, meist weil es verlangt wird, und viele haben gerade die ersten bleibenden Zähne oder kennen jemanden mit einem Loch. Warum geputzt wird, hat ihnen oft niemand so erklärt, dass sie es weitersagen können.",
+   "zukunft": "Die bleibenden Zähne müssen ein Leben lang halten, und die Gewohnheiten dafür entstehen jetzt. Die Säure als unsichtbare Ursache kommt später beim Versuch mit Essig und in der Ernährung wieder.",
+   "struktur": "Drei Dinge wirken zusammen: Belag mit Bakterien, Zucker und Zeit ohne Pause oder Putzen. Putzen nimmt den Belag weg, Wasser und Esspausen nehmen den Nachschub. KAI ordnet das Putzen so, dass keine Fläche vergessen wird.",
+   "zugang": "Fredi hat die Zahnschmerzen, sodass kein Kind über eigene sprechen muss. Der Eierkarton macht aus den eigenen, schwer sichtbaren Zähnen große Höcker, auf denen man den Belag sieht und wegputzen kann.",
+   "bildung": "Die Kinder erfahren, dass sie selbst etwas für ihren Körper tun können und dass es dafür Gründe gibt. Als Praxisteam erleben sie sich als Ratgebende, nicht als Ermahnte, und dürfen trotzdem Hilfe beim Nachputzen annehmen.",
+   "reduktion": "Bakterien, Zucker und Säure werden als Bildkette erzählt. Fluorid, Zahnschmelz, Entkalken und Zahnfleischentzündung bleiben weg. Dass ein Loch erst entsteht, wenn die Säure immer wieder wirkt, wird nur über die Esspausen angebahnt, die Kette stimmt dennoch.",
+   "lernaufgabe": "„Seid die Praxis Backenzahn: Findet heraus, warum Fredi Zahnweh hat, und gebt ihm Rat, den er zu Hause befolgen kann.“ Die Kinder brauchen dafür die Ursache und die Putzfolge zugleich und müssen beides in eigenen Worten weitergeben.",
+   "methodik": "Die Ursache kommt vor der Technik, damit das Putzen einen Zweck hat. Geübt wird am Modell in Rollen: Am Waschbecken könnten nicht 24 Kinder zugleich putzen, und im Mund sähe niemand, ob alle Flächen erreicht sind. Das gemalte Rezept sichert ohne Schrift und geht mit nach Hause.",
+   "diff": "Alle legen die Säurekette, übernehmen jede Rolle, beraten und malen. Basis nutzt Karten, sagt einzelne Wörter und kurze Räte. Erweitert erzählt in Sätzen, begründet mit der Säure und malt das Warum ins Rezept. Wer die Kette beim ersten Legen richtig erzählt, bekommt beim Beraten die Warum-Karte.",
+   "schwierig": "„Ein Bonbon macht sofort ein Loch“: erklären, dass die Säure immer wieder kommen muss, und auf das Wasser und die Pausen zeigen. Beim Putzen wird nur geschrubbt: die Hand kurz führen und im Kreis mitsprechen. In der Gruppe will jeder putzen: die Rollenschilder wandern nach jedem Signal.",
+   "momente": "Beim Nachlegen: Sagt das Kind, was der Zucker mit dem Belag zu tun hat? Beim Modell: Erreicht es ohne Aufforderung die Innenseite? Beim Beraten: Passt der Rat zum Fall oder ruft es immer „putzen“? Im Rezept zeigt die dritte Spalte, ob die Innenflächen mitgedacht werden."
+  }
  },
  "blaetter": []
 }

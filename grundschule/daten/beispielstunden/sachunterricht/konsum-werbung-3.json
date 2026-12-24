@@ -1,0 +1,548 @@
+{
+ "thema": "sachunterricht/konsum-werbung",
+ "titel": "Braucht das jeder? Oder wünsche nur ich es mir?",
+ "kurz": "Die Kinder legen Dinge aus einem Koffer in zwei Reifen, streiten über Schal und Kissen und hängen eigene Wünsche an einen Baum.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "An Alltagsdingen eigene Wünsche und Bedürfnisse aller Menschen unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-25",
+    "t": "den Unterschied zwischen Wünschen und Bedürfnissen erkennen,"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was jeder braucht und was ich mir nur wünsche.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Gegenständen und Bildkarten",
+     "mass": "richtig",
+     "inhalt": "Dinge, die jeder Mensch braucht,",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den acht eindeutigen Karten",
+     "erw": "auch bei Brille, Buch und Fahrrad und mit „für wen“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch am Reifen",
+     "mass": "mit einem Grund",
+     "inhalt": "ein Ding dem Reifen „braucht jeder“ oder „hätte ich gern“",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das brauche ich, weil …“",
+     "erw": "und erklärt, warum die Meinung bei einem Streitfall anders sein kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Wunschbaum",
+     "mass": "mit eigenen Worten",
+     "inhalt": "bei einem Wunsch",
+     "op": "erklären",
+     "nach": "ob man ihn für Geld bekommen kann"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das Bild und ein Wort wie „kaufen“ oder „nicht kaufen“",
+     "erw": "in einem Satz, ob der Wunsch Geld kostet und was er für ein anderes Kind bedeutet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der geheimnisvolle Koffer",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erzählkreis"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt einen zugeklappten Koffer in die Mitte, wartet, öffnet ihn langsam.\nNimmt die Trinkflasche heraus: „Was ist das? Was macht man damit?“\nNimmt nach und nach Apfel, Schal, Kissen, Spielauto und Glitzerstift heraus.\nFragt: „Manches davon braucht jeder Mensch. Manches ist nur schön. Was glaubt ihr?“",
+    "kinder": "Raten, was im Koffer ist, und benennen die Dinge.\nSagen: „Trinken braucht man.“ „Den Stift will ich haben.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Koffer mit Trinkflasche, Apfel, Schal, kleinem Kissen, Spielauto, Glitzerstift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Fragen für das Gespräch"
+     }
+    ],
+    "kommentar": "Echte Gegenstände sind für Sechsjährige greifbarer als Wörter. Die offene Vermutung weckt Streit, der im nächsten Schritt geklärt wird."
+   },
+   {
+    "phase": "Zwei Reifen: braucht jeder oder hätte ich gern",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Philosophisches Gespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt den blauen und den gelben Reifen mit den Schildern hin: „Blau: braucht jeder. Gelb: hätte ich gern.“\nLegt die Trinkflasche vor und spricht: „Könntest du eine Woche ohne Wasser leben?“\nLässt vor jedem Ding kurz mit dem Nachbarkind flüstern. Dann legt ein Kind das Ding und begründet mit „weil“, die anderen zeigen Daumen.\nBeim Apfel: „Muss es ein Apfel sein?“ Beim Schal: „Und im Sommer?“ Beim Kissen: „Braucht man das Kissen oder das Schlafen?“\nErlaubt, ein Ding zwischen die Reifen zu legen.",
+    "kinder": "Flüstern mit dem Nachbarkind.\nLegen ein Ding und sagen: „Das brauche ich, weil …“\nSagen: „Essen braucht man. Es muss aber kein Apfel sein.“\nStreiten über Schal und Kissen und dürfen ihre Meinung ändern.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "blauer und gelber Reifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Reifenschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Fragen"
+     }
+    ],
+    "kommentar": "Das Gespräch lebt von den Streitfällen. Der Platz zwischen den Reifen zeigt, dass nicht alles eindeutig ist, und nimmt den Druck, richtig liegen zu müssen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Wasser oder Apfel und sagt: „Das brauche ich, weil …“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt, für wen der Schal oder das Kissen anders zu sehen sein könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Zu zweit: Unsere Karten sortieren",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar zwei Blätter mit den Zeichen Haus und Pinsel und die Bildkarten.\nMacht vor: Karte nehmen, sagen, was man sieht, gemeinsam entscheiden.\nGeht herum und fragt: „Braucht das jeder Mensch? Warum liegt die Puppe da?“",
+    "kinder": "Sortieren abwechselnd. Die eine Person legt, die andere nickt oder schüttelt den Kopf und sagt warum.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Streitfälle"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 2 Blätter: Haus und Pinsel"
+     }
+    ],
+    "kommentar": "Zu zweit muss sich jedes Kind entscheiden und die Entscheidung dem Partner erklären. Die Streitfallkarten halten schnelle Paare beim Denken.",
+    "auftrag": [
+     "8 Minuten",
+     "Legt jede Karte zum Haus oder zum Pinsel.",
+     "Zu zweit, abwechselnd",
+     "Bildkarten, die Reifen als Vorbild",
+     "Fertig, wenn alle Karten liegen.",
+     "Ein anderes Paar schaut und fragt bei einer Karte nach",
+     "Sortierkarten „Brauchen oder gern haben“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Acht Karten, die leicht zu entscheiden sind: Wasser, Apfel, Schal, Zuhause, Schlaf, Ball, Puppe, Spielauto."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nach den acht Karten die Streitfälle Brille, Buch und Fahrrad mit der Frage „Für wen?“ und eine Erklärung."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Wunsch am Wunschbaum",
+    "min": 11,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Male einen Wunsch auf dein Blatt. Es kann etwas sein, das man kaufen kann. Oder etwas, das man nicht kaufen kann.“\nNach 6 Minuten ruft sie zum gezeichneten Baum und stellt die Frage: „Welcher Wunsch kostet nichts?“\nLässt die Kinder das Blatt an den Baum kleben. Wünsche ohne Preis bekommen ein rotes Band.\nZeigt am Ende auf das Haus: „Und was davon braucht jeder?“",
+    "kinder": "Malen ihren Wunsch.\nKleben ihr Blatt an den Baum und sagen: „Ich wünsche mir, mit jemandem zu bauen.“\nUnterscheiden: kostet etwas oder kostet nichts.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wunschblätter"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat mit gezeichnetem Baum, Buntstifte, Klebestift, rote Bänder oder rote Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Malen lässt jedem Kind Zeit für einen eigenen Wunsch, ohne schreiben zu müssen. Die Frage nach dem Preis öffnet den Blick dafür, dass nicht jeder Wunsch mit Geld zu tun hat.",
+    "auftrag": [
+     "11 Minuten",
+     "Male einen Wunsch und hänge ihn auf.",
+     "Allein, dann am Baum mit der Klasse",
+     "Wunschblatt, Beispiele von der Lehrkraft",
+     "Fertig, wenn das Blatt am Baum klebt.",
+     "Zeige auf dein Blatt und sag den Wunsch",
+     "Wunschblatt „Mein Wunsch“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt den Wunsch und nennt ihn am Baum."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt zusätzlich, ob man den Wunsch kaufen kann und warum er für ein anderes Kind vielleicht kein Wunsch ist."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was braucht jeder?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Zeigt Haus und Baum nebeneinander: „Nenne ein Ding aus dem Haus.“\nFragt: „Ist ein Wunsch schlecht?“ und hört zu, ohne zu urteilen.\nDaumenprobe: „Ich kann sagen, was jeder braucht.“\nSagt: „Wünsche darf man haben. Manche Wünsche sind kostenlos.“",
+    "kinder": "Antworten: „Wasser.“ „Schlafen.“ „Nein, ein Wunsch ist nicht schlecht.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Blick auf Haus und Baum sichert den Unterschied ohne Schrift. Die Frage, ob Wünschen schlecht ist, verhindert, dass Kinder sich für ihre Wünsche schämen."
+   }
+  ],
+  "material": "Koffer mit Trinkflasche, Apfel, Schal, kleinem Kissen, Spielauto und Glitzerstift\nBlauer und gelber Reifen\nJe Paar 2 Blätter (eines mit Haus, eines mit Pinsel bemalt)\nPlakat mit gezeichnetem Baum, Buntstifte, Klebestift, rote Bänder oder Klebepunkte\nFür die Reserve: 12 Blätter mit einer gemalten Insel",
+  "notizen": "Plan B\n– Zeit knapp: Die Streitfälle weglassen und nur vier Wünsche am Baum besprechen.\n– Unruhe im Kreis: Jedes Kind bekommt eine Bildkarte und legt sie auf Zeichen.\nErwartetes Ergebnis\n– Zum Haus: Wasser, Essen, Schlaf, Kleidung, Zuhause. Spielzeug ist ein Wunsch.\n– Am Baum dürfen Wünsche mit und ohne Preis nebeneinander hängen.\nSicherheit und Rücksicht\n– Niemand muss sagen, was er zu Hause hat oder nicht hat. Wünsche werden nicht verglichen oder bewertet.\n– Allergien beim Apfel beachten: Er bleibt ein Anschauungsstück.",
+  "sachanalyse": "Wunsch und Bedürfnis\n– Ein Wunsch ist etwas, das man gern hätte, aber nicht unbedingt braucht, etwa neues Spielzeug [[gvs 7]]\n– Ein Bedürfnis braucht man wirklich zum Leben [[gvs 7]]\n– Dazu zählen Essen, Wasser, Schlaf, Kleidung und ein Zuhause [[gvs 7]]\nKinder als Einkaufende\n– Kinder kaufen selbst, beeinflussen Käufe anderer und werden selbst beeinflusst [[prsu13 35]]\n– Sie lernen, Bedürfnisse von Wünschen zu trennen [[prsu13 35]]\n– Sie überlegen, ob Ausgeben, Sparen oder Leihen besser ist [[prsu13 33]]\nVor dem Ausgeben\n– Eine bewusste Entscheidung fragt, ob man etwas wirklich braucht und ob es den Preis wert ist [[gvs 17]]\n– Man kann prüfen, ob man schon etwas Ähnliches zu Hause hat [[gvs gvs:1]]",
+  "lernvoraussetzungen": "Die Kinder kennen Alltagsdinge wie Trinkflasche, Jacke und Spielzeug und können „Ich will“ und „Ich brauche“ sprechen, ohne sie schon zu unterscheiden. Lesen ist nicht nötig, Malen gelingt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Dinge benennen und im Kreis zuhören",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "den Satz „Ich brauche …“ nachsprechen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "warten, bis man an der Reihe ist",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was ich sehr gern will, brauche ich auch."
+    },
+    {
+     "t": "Was Geld kostet, ist wichtiger als etwas, das nichts kostet."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Acht eindeutige Bildkarten für Unsichere",
+     "art": "diff"
+    },
+    {
+     "t": "Streitfälle mit „Für wen?“ für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Das brauche ich, weil …“ vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Reifen, Koffer und Baum vorher bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Koffer mit den sechs Dingen packen und zwei Reifen besorgen",
+    "tage": 2
+   },
+   {
+    "t": "Baum auf ein Plakat zeichnen, Karten drucken und schneiden, Wunschblätter zuschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Blätter je Paar mit Haus und Pinsel bemalen",
+    "tage": 1
+   },
+   {
+    "t": "12 Blätter mit einer gemalten Insel für die Reserve vorbereiten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten für die Paare",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Wasser",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/glas.webp"
+     },
+     {
+      "v": "Apfel",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/apfel.webp"
+     },
+     {
+      "v": "warmer Schal",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/schal.webp"
+     },
+     {
+      "v": "Zuhause",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/haus.webp"
+     },
+     {
+      "v": "Schlaf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 80V35M10 65h80v15M90 80V65M20 65V52h22v13M46 65V55h44v10'/></svg>"
+     },
+     {
+      "v": "Ball",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/ball.webp"
+     },
+     {
+      "v": "Puppe",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/puppe.webp"
+     },
+     {
+      "v": "Spielauto",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 70V55l15-5 12-18h30l12 18 11 5v15zM40 40v12h30'/><circle cx='28' cy='72' r='9'/><circle cx='72' cy='72' r='9'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Streitfälle",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Brille",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/brille.webp"
+     },
+     {
+      "v": "Buch",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/buch.webp"
+     },
+     {
+      "v": "Fahrrad",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='24' cy='68' r='18'/><circle cx='76' cy='68' r='18'/><path d='M24 68l18-30h24l10 30M42 38l12 30h-30M54 68l12-30M38 32h12M66 38l-3-10h10'/></svg>"
+     },
+     {
+      "v": "Für wen?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Reifenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Das braucht jeder",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Das hätte ich gern",
+      "r": "",
+      "bild": "zeichen:malen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wunschblätter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Mein Wunsch",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Fragen für das Gespräch",
+    "art": "text",
+    "text": "Koffer auf: „Was ist das? Könntest du eine Woche ohne das sein?“\nReifen: Blau heißt „braucht jeder“, gelb heißt „hätte ich gern“.\nSatz zum Nachsprechen: „Das brauche ich, weil …“\nApfel: „Muss es ein Apfel sein?“ Er steht für Essen.\nStreitfall Schal: „Und im Sommer?“\nStreitfall Kissen: „Braucht man das Kissen oder den Schlaf?“\nStreitfall Brille: „Braucht sie jeder? Braucht sie jemand?“\nWunschbaum: „Welcher Wunsch kostet nichts?“ Beispiele zum Anstoßen: zusammen bauen, eine Freundin oder einen Freund finden, zusammen Fangen spielen."
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Links: Haus „Das braucht jeder“: Essen, Trinken, Schlaf, Kleidung, Zuhause.\nRechts: Wunschbaum mit den gemalten Wünschen. Rotes Band: kostet kein Geld."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nur drei Dinge auf die Insel",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Legt jedem Paar ein Blatt mit einer gemalten Insel hin: „Ihr bleibt eine Woche auf der Insel. Schlafen könnt ihr dort immer, die Karte Schlaf bleibt weg. Ihr dürft nur drei Karten mitnehmen.“\nFragt danach: „Was habt ihr zuerst genommen? Warum?“",
+   "kinder": "Wählen drei Karten aus ihren Bildkarten, legen sie auf die Insel und erklären die Wahl.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Blatt mit Insel"
+    },
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Bildkarten"
+    }
+   ],
+   "kommentar": "Die Knappheit zwingt zum Entscheiden. Lohnt sich, wenn die Paare schnell sortiert haben. Die Antwort zeigt, ob Wasser und Essen vor Spielzeug kommen."
+  },
+  "dida": {
+   "gegenwart": "Erstklässler sagen täglich „Ich will das haben“, beim Bäcker, beim Werbeplakat, beim Spielzeug der Freundin. Sie erleben, dass Erwachsene mal ja, mal nein sagen, kennen aber den Unterschied noch nicht in Worten.",
+   "zukunft": "Wer brauchen und wünschen trennen kann, versteht später, warum Geld eingeteilt werden muss, warum Werbung Wünsche weckt und warum man vor dem Kauf nachfragt. Auch das Begründen mit „weil“ wird in vielen Gesprächen gebraucht.",
+   "struktur": "Ein Bedürfnis ist für alle Menschen gleich, ein Wunsch ist bei jedem anders. Ein Ding kann je nach Person und Lage die Seite wechseln, die Jacke im Winter, die Brille für ein Kind, das schlecht sieht. Geld spielt dabei nur eine Nebenrolle.",
+   "exemplar": "Die sechs Dinge aus dem Koffer stehen für alle Dinge im Alltag. An ihnen übt man die Frage „Braucht das jeder, oder wünsche ich es nur?“, die auf Essen, Kleidung und Spielzeug passt.",
+   "zugang": "Der verschlossene Koffer macht neugierig, die Reifen geben dem Urteil einen Ort. Wer nichts sagen möchte, kann ein Ding legen. Wer streiten will, findet im Schal und im Kissen Fälle, die nicht glatt aufgehen.",
+   "bildung": "Die Kinder erfahren, dass Menschen Gleiches zum Leben brauchen und Verschiedenes wünschen. Sie erleben sich als jemand, dessen Wunsch ernst genommen wird und der trotzdem fragen darf, ob er ihn wirklich braucht.",
+   "reduktion": "Ausgewählt sind fünf Grundbedürfnisse, die ein Kind benennen kann. Sicherheit, Liebe oder Bildung werden nicht als eigene Gruppen geführt, obwohl sie auftauchen dürfen. Preise, Geld und Werbung bleiben weg, damit die eine Unterscheidung deutlich wird.",
+   "lernaufgabe": "„Leg die Dinge dahin, wo sie hingehören: Braucht das jeder, oder hätte ich es nur gern?“ Die Kinder müssen urteilen und begründen. Am Schal und am Kissen merken sie, dass die Frage nach dem „jeder“ nachgefragt werden muss.",
+   "methodik": "Zuerst im Kreis mit echten Dingen, weil Sechsjährige Gegenstände eher beurteilen als Wörter. Erst danach sortieren die Paare Bilder, dann malt jedes allein. Ein Gespräch ersetzt das Arbeitsblatt, weil Begründen Sprache braucht und nicht Kreuze.",
+   "diff": "Alle legen, sortieren und malen. Basis hat acht eindeutige Karten und den Satzanfang. Erweitert hat zusätzlich die Streitfälle mit der Frage „Für wen?“. Die Lehrkraft sieht beim Sortieren, wer noch zögert, und bleibt dort, während die anderen die Streitfälle bearbeiten.",
+   "schwierig": "Ein Kind legt alles zu „braucht“: mit „Eine Woche ohne?“ nachfragen. Zwei streiten hart über das Kissen: den Platz zwischen den Reifen anbieten und beide Gründe wiederholen. Ein Kind nennt einen sehr teuren Wunsch: ohne Wertung am Baum aufhängen.",
+   "momente": "Am Reifen: Begründet das Kind mit dem Leben oder nur mit „mag ich“? Beim Sortieren: Kann es eine Karte gegenüber dem Partner verteidigen? Am Baum: Sieht es selbst, dass sein Wunsch ohne Geld sein kann?"
+  },
+  "ziele": [
+   "Der Schüler kann an Gegenständen und Bildkarten richtig Dinge, die jeder Mensch braucht, auswählen.",
+   "Der Schüler kann im Gespräch am Reifen mit einem Grund ein Ding dem Reifen „braucht jeder“ oder „hätte ich gern“ zuordnen.",
+   "Der Schüler kann am Wunschbaum mit eigenen Worten bei einem Wunsch erklären, ob man ihn für Geld bekommen kann."
+  ]
+ },
+ "blaetter": []
+}

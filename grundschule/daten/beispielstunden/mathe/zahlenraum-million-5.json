@@ -1,0 +1,693 @@
+{
+ "thema": "mathe/zahlenraum-million",
+ "titel": "„Rund 300 Kinder“: Wie viele waren es wirklich?",
+ "kurz": "Als Zeitungsredaktion finden die Kinder heraus, welche Zahlen hinter „rund 300“ stecken können, und schreiben Meldungen mit Faktenkasten.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Sachangemessen Näherungswerte bilden und deuten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-4",
+    "t": "sachangemessen Überschlags- und Näherungswerte (auch auf der Basis von Rundungsregeln) bilden und nutzen"
+   }
+  },
+  "amk": [
+   "Mathematisch modellieren",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, welche Zahlen sich hinter „rund“ verstecken.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Zahlenstrahl",
+     "mass": "vollständig",
+     "inhalt": "die kleinste und die größte Zahl zu einer gerundeten Angabe",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei „rund 40“ auf Zehner gerundet",
+     "erw": "bei „rund 300“ auf Hunderter und auf Zehner gerundet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei Meldungen aus dem Alltag",
+     "mass": "mit einem Grund",
+     "inhalt": "zwischen genauer und ungefährer Angabe",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei den ersten vier Meldungen mit mündlichem Grund",
+     "erw": "bei allen Meldungen und mit je einem eigenen Beispiel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der eigenen Zeitungsmeldung",
+     "mass": "richtig",
+     "inhalt": "eine genaue Zahl als Angabe mit „rund“",
+     "op": "wiedergeben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einer Meldungskarte",
+     "erw": "mit einer selbst gewählten Zahl und einer Begründung für die Rundungsstelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Nachbarpaar",
+     "mass": "sachlich",
+     "inhalt": "die Angaben im Faktenkasten",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen der Zahlen am Zahlenstrahl",
+     "erw": "durch Nennen der nächsten Zahl außerhalb des Bereichs"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Schlagzeile",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vorlesen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt die Schlagzeile an: „Rund 300 Kinder beim Sportfest“.\nLässt drei Kinder die Behauptungen vorlesen: „Es waren 297.“ „Nein, 340.“ „Ich zählte 251.“\nFragt: „Wer kann recht haben?“ Gibt Zeit zum Flüstern.\nSchreibt die Meinungen an, ohne zu entscheiden, und nennt das Ziel: „Wir finden heraus, was hinter rund steckt.“",
+    "kinder": "Überlegen zu zweit: „Nur 297, das ist am nächsten.“ „Vielleicht alle.“\nStimmen ab und geben einen Grund an.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schlagzeile und Behauptungen"
+     }
+    ],
+    "kommentar": "Drei weit auseinanderliegende Zahlen erzeugen Streit. Er lässt sich nur klären, wenn man weiß, worauf gerundet wurde."
+   },
+   {
+    "phase": "Wer passt in „rund 300“?",
+    "min": 12,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt den Redaktionsbogen aus: „Die Zeitung rundet auf Hunderter. Löst zuerst die Aufgaben 1 und 2: Malt alle passenden Zahlen an.“\nFragt bei Paaren: „Was ist mit 250? Und mit 350?“\nZeichnet danach den Rechenstrich von 200 bis 400 und lässt ein Paar den Bereich markieren.\nFragt: „Und wenn auf Zehner gerundet wurde?“",
+    "kinder": "Markieren am Strahl und prüfen die Ränder: „250 wird zu 300, 350 schon zu 400.“\nHalten fest: kleinste Zahl 250, größte 349.\nVergleichen: „Auf Zehner passt nur 295 bis 304.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "farbige Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Vom gerundeten Wert rückwärts zum Bereich zu denken, zeigt, was eine Näherung verschweigt. An den Randzahlen wird die Rundungsregel geprüft.",
+    "auftrag": [
+     "12 Minuten",
+     "Finde alle Zahlen, die zur Meldung passen.",
+     "Zu zweit",
+     "Zahlenstrahl, Regel „ab 5 aufrunden“",
+     "Fertig, wenn kleinste und größte Zahl feststehen.",
+     "Vergleich am Rechenstrich",
+     "Redaktionsbogen, Aufgaben 1 bis 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnen mit Aufgabe 1: „rund 40“ am Strahl von 30 bis 50, jede Zahl ist eingezeichnet."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeiten Aufgabe 3 und erklären, warum „rund 300“ auf Zehner und auf Hunderter Verschiedenes bedeutet."
+     }
+    ]
+   },
+   {
+    "phase": "Genau oder ungefähr?",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Darf die Zeitung schreiben: ‚Unsere neue Telefonnummer ist rund 500‘?“\nLässt die Tabelle auf dem Bogen ausfüllen.\nBespricht zwei strittige Zeilen: „Wer braucht diese Zahl und wofür?“",
+    "kinder": "Lachen und erklären: „Dann ruft man falsch an.“\nEntscheiden bei jeder Meldung und schreiben einen Grund.\nSagen: „Beim Wechselgeld muss es genau sein, bei Bäumen im Wald reicht ungefähr.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Kinder prüfen, wozu eine Zahl gebraucht wird. So wird Runden zu einer Entscheidung und bleibt nicht nur ein Verfahren.",
+    "auftrag": [
+     "8 Minuten",
+     "Entscheidet: genau oder ungefähr? Schreibt einen Grund.",
+     "Zu zweit",
+     "Beispiel Telefonnummer",
+     "Fertig, wenn jede Zeile ausgefüllt ist.",
+     "Zwei Zeilen im Gespräch",
+     "Tabelle „Genau oder ungefähr“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeiten die ersten vier Zeilen und sagen den Grund mündlich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeiten alle Zeilen und finden je ein eigenes Beispiel."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Zeitungsseite",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Teilt die Seite „Unsere Meldung“ und die Meldungskarten aus.\nSagt: „Schreibt eine kurze Meldung mit ‚rund‘. In den Faktenkasten kommen genaue Zahl, Rundungsstelle, gerundete Zahl, kleinste und größte mögliche Zahl.“\nNach 8 Minuten: „Tauscht mit dem Nachbarpaar und prüft die Ränder.“",
+    "kinder": "Schreiben zum Beispiel: „Rund 500 Runden beim Sponsorenlauf!“\nFüllen den Faktenkasten aus: 468, Hunderter, 500, 450, 549.\nPrüfen beim Nachbarpaar: „Ist 549 noch rund 500? Und 550?“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Meldungskarten"
+     }
+    ],
+    "kommentar": "Im eigenen Text wird die Näherung gebildet und im Faktenkasten rückwärts gedeutet. Das Nachbarpaar prüft die Ränder wie eine Redaktion vor dem Druck.",
+    "auftrag": [
+     "11 Minuten",
+     "Schreibt eine Meldung und füllt den Faktenkasten aus.",
+     "Zu zweit, dann Tausch mit einem Paar",
+     "Zahlenstrahl auf dem Redaktionsbogen",
+     "Fertig, wenn das Nachbarpaar geprüft hat.",
+     "Faktenprüfung durch das Nachbarpaar",
+     "Seite „Unsere Meldung“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nehmen eine Meldungskarte und runden auf Hunderter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählen eine eigene Zahl bis 1000, entscheiden zwischen Zehner und Hunderter und begründen die Wahl."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was verrät „rund“?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt zwei Paare ihre Schlagzeile lesen, die anderen nennen eine mögliche genaue Zahl.\nKehrt zum Einstieg zurück: „297, 340, 251: Wer kann recht haben?“ Ergänzt: „Und 351?“\nFragt: „Was würdest du die Zeitung fragen?“",
+    "kinder": "Nennen mögliche Zahlen und prüfen sie am Bereich.\nSagen: „Auf Hunderter gerundet können alle drei stimmen, 351 nicht.“\nFragen zurück: „Habt ihr auf Zehner oder auf Hunderter gerundet?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schlagzeile und Behauptungen"
+     },
+     {
+      "typ": "frei",
+      "name": "fertige Zeitungsseiten"
+     }
+    ],
+    "kommentar": "Die Ausgangsfrage wird beantwortet. Die Rückfrage an die Zeitung zeigt, dass zu einer runden Zahl die Rundungsstelle gehört."
+   }
+  ],
+  "material": "Je Kind: Redaktionsbogen, 1 farbiger Stift, Bleistift\nJe Paar: Seite „Unsere Meldung“\nLehrkraft: Tafel für den Rechenstrich, 4 Magnete",
+  "notizen": "Plan B\n– Ist der Faktenkasten zu schwer, die Zahl 468 gemeinsam durchspielen.\n– Wird der Bereich nur nach unten oder bis 350 gedacht, die Randzahlen 249, 250, 349 und 350 einzeln runden lassen.\n\nErwartete Ergebnisse\n– „Rund 300“: auf Hunderter 250 bis 349, auf Zehner 295 bis 304.\n– Im Faktenkasten passen die gerundete Zahl und beide Ränder zur Rundungsstelle.\n\nOrganisation\n– 12 Paare, jede der 4 Meldungskarten liegt dreimal vor. Nachbarpaare mit verschiedenen Karten setzen.\n– Frühe Paare schreiben eine zweite Meldung, in der eine genaue Zahl nötig ist.\n\nWenn die Zeit knapp wird\n– Die Meldung besteht nur aus der Überschrift, der Faktenkasten bleibt.",
+  "sachanalyse": "Runden\n– Beim schematischen Runden wird ab 5 aufgerundet und bis 4 abgerundet [[pkemhuew]]\n– Im Alltag ist eine genaue Zahl nicht immer nötig, möglich oder sinnvoll [[pkemhuew]]\n– Fehler entstehen zum Beispiel durch falsch angewandte Rundungsregeln [[pkemhuew]]\n– Sachsituationen lassen sich begründet sortieren: Überschlag genügt oder genaue Rechnung nötig [[pkepkueu]]\nOrientierung im Zahlenraum\n– Zur Orientierung gehören die Nachbarzehner und Nachbarhunderter einer Zahl [[pkbormio 1]]\n– Am leeren Zahlenstrahl lassen sich Abstände nur ungenau ermitteln [[pkbkzs 2]]\n– Orientierungszahlen wie Mitte, Anfangs- und Endzahl helfen beim Einordnen [[pkbkzs 2]]\n– Nachbarzahlen über einen Stellenwertübergang werden mitunter nicht oder falsch notiert [[pkbor1000 7]]",
+  "lernvoraussetzungen": "Die Kinder orientieren sich im Zahlenraum bis 1000, lesen den Zahlenstrahl und haben das Runden auf Zehner und Hunderter kennengelernt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 1000 am Zahlenstrahl finden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf Zehner und Hunderter runden",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit einen kurzen Text schreiben",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Rund 300 heißt fast genau 300."
+    },
+    {
+     "t": "Zu einer gerundeten Zahl gehören nur Zahlen, die kleiner sind."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zahlenstrahl mit jeder Zahl und Meldungskarten für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Vergleich der Rundungsstellen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter rund, ungefähr, genau, mindestens, höchstens anschreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Blätter und Karten vorher sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Zahlenstrahl vollständig die kleinste und die größte Zahl zu einer gerundeten Angabe bestimmen.",
+   "Der Schüler kann bei Meldungen aus dem Alltag mit einem Grund zwischen genauer und ungefährer Angabe unterscheiden.",
+   "Der Schüler kann in der eigenen Zeitungsmeldung richtig eine genaue Zahl als Angabe mit „rund“ wiedergeben.",
+   "Der Schüler kann mit dem Nachbarpaar sachlich die Angaben im Faktenkasten prüfen."
+  ],
+  "vorher": [
+   {
+    "t": "Redaktionsbogen und Seite „Unsere Meldung“ kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Schlagzeile, Behauptungen und Meldungskarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schlagzeile und Behauptungen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Rund 300 Kinder beim Sportfest",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es waren 297.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nein, 340.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich zählte 251.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Auf Hunderter gerundet 300: 250 bis 349\nAuf Zehner gerundet 300: 295 bis 304\nAuf Zehner gerundet 40: 35 bis 44\nRegel: Bis 4 abrunden, ab 5 aufrunden.\n\nGenau: Telefonnummer, Wechselgeld, Hausnummer\nUngefähr: Zuschauer, Kilometer bis zum Meer, Bäume im Wald\n\nMeldungskarten:\n468: rund 500 (450 bis 549)\n735: rund 700 (650 bis 749)\n614: rund 600 (550 bis 649)\n889: rund 900 (850 bis 949)\n\nReserve: Auf Hunderter gerundet nicht sicher (bis 349). Auf Zehner gerundet sicher (bis 304)."
+   },
+   {
+    "id": "k3",
+    "name": "Meldungskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Sponsorenlauf: 468 Runden gelaufen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Herbstaktion: 735 Kastanien gesammelt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schulfest: 614 Besucher",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lesewoche: 889 Seiten gelesen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Passen sicher alle hinein?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Schreibt an: „In die Turnhalle dürfen 320 Kinder. Die Zeitung schreibt: Rund 300 Kinder kommen.“ Fragt: „Passen sicher alle hinein?“\nErgänzt danach: „Jetzt wurde auf Zehner gerundet. Was ändert sich?“",
+   "kinder": "Prüfen die größte mögliche Zahl: „Auf Hunderter gerundet können es 349 sein. Das ist nicht sicher.“\nBeim zweiten Mal: „Auf Zehner gerundet sind es höchstens 304. Alle passen hinein.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel und Kreide"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Zeitungsseiten früh fertig sind. Der Bereich wird jetzt für eine Entscheidung gebraucht, und die Rundungsstelle entscheidet mit."
+  },
+  "dida": {
+   "exemplar": "„Rund 300“ steht für jede gerundete Angabe: Sie nennt einen Wert und verschweigt, welche Zahl genau dahintersteht. Wer den Bereich von 250 bis 349 bestimmen kann, weiß, was eine solche Meldung sagt und was nicht. Der Vergleich mit dem Runden auf Zehner zeigt, dass dieselben Ziffern verschieden genau sein können.",
+   "gegenwart": "Drittklässler hören „ungefähr eine halbe Stunde“, „rund 20 Euro“ oder „etwa 100 Gäste“ und streiten, ob das stimmt. In der Schule erleben sie Sportfest, Sponsorenlauf und Sammelaktionen, über deren Ergebnisse berichtet wird. Dass eine Zeitung rundet, halten viele zunächst für einen Fehler.",
+   "zukunft": "Das Rückwärtsdenken vom gerundeten Wert braucht man später bei Messwerten, die immer nur so genau sind wie die kleinste Einheit. Beim Lesen von Diagrammen und Einwohnerzahlen in Klasse 4 hilft es, gerundete Größen nicht wörtlich zu nehmen. Auch der Überschlag beim Rechnen baut auf diesem Verständnis auf.",
+   "struktur": "Zu jeder gerundeten Zahl gehören zwei Ränder, die von der Rundungsstelle abhängen: Beim Runden auf Hunderter reicht der Bereich 50 nach unten und 49 nach oben, beim Runden auf Zehner nur 5 nach unten und 4 nach oben. Die Regel ab 5 aufrunden legt fest, wem die Mitte gehört. Ob man genau oder ungefähr angibt, hängt davon ab, wozu die Zahl gebraucht wird.",
+   "zugang": "Drei Behauptungen zu einer einzigen Schlagzeile machen den Widerspruch hörbar. Am Strahl wird jede mögliche Zahl angemalt, der Bereich bekommt so eine sichtbare Länge. Die Rolle der Redaktion gibt einen Grund, die eigene Angabe prüfen zu lassen.",
+   "reduktion": "Gerundet werden nur ganze Zahlen bis 1000 auf Zehner und Hunderter, damit die Ränder überschaubar bleiben. Das geschickte Runden und das Rechnen mit Näherungswerten bleiben weg. Dass 349 die größte Zahl ist, gilt, weil hier gezählte Kinder, Runden und Kastanien gemeint sind, die nur ganzzahlig vorkommen.",
+   "methodik": "Die Ränder werden zuerst zu zweit am Strahl gefunden und erst dann an der Tafel geklärt, weil gerade der Streit um 250 und 350 die Regel nötig macht. Die eigene Meldung folgt nach dem Sortieren, damit die Kinder wissen, dass nicht jede Zahl gerundet werden darf. Geprüft wird durch ein anderes Paar, das die Ränder neu nachrechnen muss.",
+   "diff": "Alle bestimmen mindestens einen Bereich, entscheiden bei Meldungen und schreiben eine eigene. Die Basis beginnt mit „rund 40“, bearbeitet vier Zeilen der Tabelle und nimmt eine Meldungskarte. Erweitert vergleicht Zehner und Hunderter, wählt eine eigene Zahl und begründet die Rundungsstelle. Die Lehrkraft entscheidet an Aufgabe 1: Wer 35 und 44 sicher findet, geht sofort zu Aufgabe 3 weiter.",
+   "schwierig": "Viele Kinder denken den Bereich nur unterhalb von 300; dann wird 340 gerundet und das Ergebnis angeschaut. Andere nehmen 350 noch mit, hier hilft die Regel an genau dieser Zahl. Im Faktenkasten wird die Rundungsstelle mit der gerundeten Zahl verwechselt, deshalb sagt das Paar erst „auf Hunderter“ und schreibt dann die 500."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Redaktionsbogen",
+   "s": {
+    "titel": "Redaktionsbogen",
+    "groesse": 13,
+    "klasse": "3",
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "„Rund 40“, auf Zehner gerundet. Male alle passenden Zahlen an.",
+     "loesung": "35 bis 44",
+     "niveau": 1,
+     "z": 0,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNzAiPjxsaW5lIHgxPSIyMCIgeTE9IjMwIiB4Mj0iNjIwIiB5Mj0iMzAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwLjAiIHkxPSIyMCIgeDI9IjIwLjAiIHkyPSI0MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyMC4wIiB5PSI2MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPjMwPC90ZXh0PjxsaW5lIHgxPSI1MC4wIiB5MT0iMjQiIHgyPSI1MC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjgwLjAiIHkxPSIyNCIgeDI9IjgwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMTEwLjAiIHkxPSIyNCIgeDI9IjExMC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjE0MC4wIiB5MT0iMjQiIHgyPSIxNDAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSIxNzAuMCIgeTE9IjIwIiB4Mj0iMTcwLjAiIHkyPSI0MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxNzAuMCIgeT0iNjAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj4zNTwvdGV4dD48bGluZSB4MT0iMjAwLjAiIHkxPSIyNCIgeDI9IjIwMC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjIzMC4wIiB5MT0iMjQiIHgyPSIyMzAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSIyNjAuMCIgeTE9IjI0IiB4Mj0iMjYwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMjkwLjAiIHkxPSIyNCIgeDI9IjI5MC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjMyMC4wIiB5MT0iMjAiIHgyPSIzMjAuMCIgeTI9IjQwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyMC4wIiB5PSI2MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPjQwPC90ZXh0PjxsaW5lIHgxPSIzNTAuMCIgeTE9IjI0IiB4Mj0iMzUwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzgwLjAiIHkxPSIyNCIgeDI9IjM4MC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjQxMC4wIiB5MT0iMjQiIHgyPSI0MTAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSI0NDAuMCIgeTE9IjI0IiB4Mj0iNDQwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iNDcwLjAiIHkxPSIyMCIgeDI9IjQ3MC4wIiB5Mj0iNDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNDcwLjAiIHk9IjYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+NDU8L3RleHQ+PGxpbmUgeDE9IjUwMC4wIiB5MT0iMjQiIHgyPSI1MDAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSI1MzAuMCIgeTE9IjI0IiB4Mj0iNTMwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iNTYwLjAiIHkxPSIyNCIgeDI9IjU2MC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjU5MC4wIiB5MT0iMjQiIHgyPSI1OTAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSI2MjAuMCIgeTE9IjIwIiB4Mj0iNjIwLjAiIHkyPSI0MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2MjAuMCIgeT0iNjAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj41MDwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.11,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "„Rund 300“, auf Hunderter gerundet. Male den Bereich an. Kleinste und größte Zahl?",
+     "loesung": "Kleinste Zahl 250, größte Zahl 349",
+     "niveau": 2,
+     "z": 1,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNzAiPjxsaW5lIHgxPSIyMCIgeTE9IjMwIiB4Mj0iNjIwIiB5Mj0iMzAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwLjAiIHkxPSIyMCIgeDI9IjIwLjAiIHkyPSI0MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyMC4wIiB5PSI2MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPjIwMDwvdGV4dD48bGluZSB4MT0iNTAuMCIgeTE9IjI0IiB4Mj0iNTAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSI4MC4wIiB5MT0iMjQiIHgyPSI4MC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjExMC4wIiB5MT0iMjQiIHgyPSIxMTAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSIxNDAuMCIgeTE9IjI0IiB4Mj0iMTQwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMTcwLjAiIHkxPSIyMCIgeDI9IjE3MC4wIiB5Mj0iNDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTcwLjAiIHk9IjYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+MjUwPC90ZXh0PjxsaW5lIHgxPSIyMDAuMCIgeTE9IjI0IiB4Mj0iMjAwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMjMwLjAiIHkxPSIyNCIgeDI9IjIzMC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjI2MC4wIiB5MT0iMjQiIHgyPSIyNjAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSIyOTAuMCIgeTE9IjI0IiB4Mj0iMjkwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzIwLjAiIHkxPSIyMCIgeDI9IjMyMC4wIiB5Mj0iNDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzIwLjAiIHk9IjYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+MzAwPC90ZXh0PjxsaW5lIHgxPSIzNTAuMCIgeTE9IjI0IiB4Mj0iMzUwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzgwLjAiIHkxPSIyNCIgeDI9IjM4MC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjQxMC4wIiB5MT0iMjQiIHgyPSI0MTAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSI0NDAuMCIgeTE9IjI0IiB4Mj0iNDQwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iNDcwLjAiIHkxPSIyMCIgeDI9IjQ3MC4wIiB5Mj0iNDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNDcwLjAiIHk9IjYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+MzUwPC90ZXh0PjxsaW5lIHgxPSI1MDAuMCIgeTE9IjI0IiB4Mj0iNTAwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iNTMwLjAiIHkxPSIyNCIgeDI9IjUzMC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjU2MC4wIiB5MT0iMjQiIHgyPSI1NjAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSI1OTAuMCIgeTE9IjI0IiB4Mj0iNTkwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iNjIwLjAiIHkxPSIyMCIgeDI9IjYyMC4wIiB5Mj0iNDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNjIwLjAiIHk9IjYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+NDAwPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.11,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Und „rund 300“, wenn auf Zehner gerundet wurde?",
+     "loesung": "295 bis 304",
+     "niveau": 3,
+     "z": 1,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum ist das ein Unterschied?",
+     "loesung": "Beim Hunderter passen mehr Zahlen dazu.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "**Genau oder ungefähr?** Trage ein und schreibe einen Grund.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Meldung",
+       "genau oder ungefähr?",
+       "Warum?"
+      ],
+      [
+       "Telefonnummer der Schule",
+       "[genau]",
+       ""
+      ],
+      [
+       "Zuschauer im Stadion",
+       "[ungefähr]",
+       ""
+      ],
+      [
+       "Wechselgeld an der Kasse",
+       "[genau]",
+       ""
+      ],
+      [
+       "Bäume im Wald",
+       "[ungefähr]",
+       ""
+      ],
+      [
+       "Hausnummer von Familie Kurz",
+       "[genau]",
+       ""
+      ],
+      [
+       "Kilometer bis zum Meer",
+       "[ungefähr]",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 7,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unsere Meldung",
+   "s": {
+    "titel": "Unsere Meldung",
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe eine Überschrift mit dem Wort „rund“.",
+     "loesung": "Zum Beispiel: Rund 500 Laufrunden beim Sponsorenlauf!",
+     "niveau": 1,
+     "z": 1,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe zwei oder drei Sätze dazu.",
+     "loesung": "Zum Beispiel: Beim Sponsorenlauf waren alle mit dabei. Zusammen schafften sie rund 500 Runden.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "**Faktenkasten**",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Angabe",
+       "Zahl"
+      ],
+      [
+       "Genaue Zahl",
+       "[468]"
+      ],
+      [
+       "Wir runden auf (Zehner oder Hunderter)",
+       "[Hunderter]"
+      ],
+      [
+       "Gerundete Zahl",
+       "[500]"
+      ],
+      [
+       "Kleinste mögliche Zahl",
+       "[450]"
+      ],
+      [
+       "Größte mögliche Zahl",
+       "[549]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Geprüft vom Nachbarpaar. Stimmt alles? Was habt ihr geändert?",
+     "loesung": "Eigene Antwort",
+     "niveau": 2,
+     "z": 1,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

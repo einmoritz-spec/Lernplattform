@@ -1,0 +1,446 @@
+{
+ "thema": "werken/naehen-sticken",
+ "quellenThemen": [
+  "werken/knoten-flechten"
+ ],
+ "titel": "Die Schnürsenkel-Raupe taucht ab und wieder auf",
+ "kurz": "Erst kriecht ein Seil durch Reifen, dann ein Schnürsenkel durch Löcher: immer abwechselnd rauf und runter, nie um den Rand herum.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Einen Faden abwechselnd von unten und von oben durch Löcher führen, den Weg kontrollieren und Fehler korrigieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-5",
+    "t": "ausgeführte Arbeitsschritte kontrollieren und Fehler korrigieren"
+   }
+  },
+  "kinderziel": "Heute fädle ich wie eine Raupe: rauf, runter, rauf, runter.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Reifenspiel",
+     "mass": "passend",
+     "inhalt": "die Richtung des Seils mit „rauf“ und „runter“",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit Mitsprechen im Chor und Zeigen",
+     "erw": "allein als Ansage für das Seilkind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Lochstreifen",
+     "mass": "Loch für Loch ohne Auslassen",
+     "inhalt": "den Schnürsenkel abwechselnd durch acht Löcher",
+     "op": "fädeln"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit blauen und roten Ringen um die Löcher",
+     "erw": "danach an einer Form mit zwölf Löchern ohne Farbringe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der großen Fehlerkarte",
+     "mass": "genau",
+     "inhalt": "den falschen Weg der Schnur um den Rand",
+     "op": "korrigieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die falsche Stelle",
+     "erw": "durch Zurückfädeln und richtiges Weiterfädeln"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der eigenen Fädelkarte",
+     "mass": "mit Zeigen auf Vorderseite und Rückseite",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass hinter jeder Lücke der Faden läuft"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Hinten ist …“",
+     "erw": "warum vorne immer eine Lücke bleibt und wie eine zweite Farbe sie schließt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Riesenraupe",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt sechs Kinder in eine Reihe, jedes hält einen Reifen flach vor sich: „Das sind sechs Löcher.“\nRuft ein Oben-Kind und ein Unten-Kind. Das Seil ist die Raupe.\nSpricht vor: „Rauf!“ Das Unten-Kind schiebt das Seil von unten durch den ersten Reifen. „Runter!“ Das Oben-Kind steckt es von oben durch den zweiten.\nLässt nach jeder Runde fragen: „Wo läuft die Raupe zwischen zwei Löchern?“\nSpielt drei Runden mit neuen Kindern.",
+    "kinder": "Halten die Reifen ruhig in Hüfthöhe.\nFühren das Seil abwechselnd von unten und von oben durch.\nAlle anderen sprechen im Chor: „Rauf, runter, rauf, runter.“\nSehen: Einmal liegt das Seil oben, einmal unten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Reifen, 1 Seil (etwa 8 m)"
+     }
+    ],
+    "kommentar": "Der Weg des Fadens wird erst groß und mit dem ganzen Körper erlebt. Das Sprechen gibt den Takt für das spätere Fädeln. Drei Runden mit je acht Kindern bringen jedes Kind einmal an die Reifen oder das Seil."
+   },
+   {
+    "phase": "Die kleine Raupe auf dem Streifen",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt einen Streifen und den Schnürsenkel mit dickem Knoten: „Die Raupe kommt von hinten. Rauf!“\nMacht drei Löcher langsam vor und spricht mit.\nTeilt Streifen und Senkel aus.\nHilft beim Start: „Ist dein Knoten hinten?“",
+    "kinder": "Schauen zu und sprechen mit.\nStecken die Spitze von hinten durch das Loch beim Wort „Start“, sagen „rauf“ und ziehen, bis der Knoten anstößt.\nFädeln weiter bis zum achten Loch und flüstern dabei „rauf, runter“.\nWer fertig ist, fädelt rückwärts wieder aus und noch einmal.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Schnürsenkel mit dickem Knoten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lochstreifen"
+     }
+    ],
+    "kommentar": "Der gerade Streifen lässt nur eine Entscheidung offen: von welcher Seite kommt die Spitze. Die Farbringe helfen beim Takt.",
+    "auftrag": [
+     "7 Minuten",
+     "Fädle die Raupe durch alle acht Löcher.",
+     "Jedes Kind für sich, das Nachbarkind darf zeigen",
+     "Sprechen: rauf, runter. Blauer Ring rauf, roter Ring runter.",
+     "Fertig, wenn die Raupe durch das letzte Loch gekrochen ist.",
+     "Streifen umdrehen und auf Stellen am Rand schauen",
+     "Lochstreifen"
+    ]
+   },
+   {
+    "phase": "Die Raupe hat sich verlaufen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt die große Fehlerkarte in die Mitte: Bei Loch 5 läuft die Schnur hinten um die Kante nach vorn und geht von vorne ins Loch. Wartet.\nFragt: „Was ist hier passiert?“\nLässt ein Kind zurückfädeln und ein zweites richtig weiterfädeln.",
+    "kinder": "Schauen genau und zeigen auf die Stelle.\nSagen: „Die Schnur geht außen rum.“\nZiehen die Schnur zurück bis vor den Fehler und fädeln von hinten durch Loch 5.\nAlle sprechen leise mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 große Fehlerkarte mit dicker Schnur"
+     }
+    ],
+    "kommentar": "Das Umwickeln des Randes ist der naheliegende Fehler. Er wird gemeinsam an einem fremden Stück gefunden, bevor er beim eigenen Werk auftritt."
+   },
+   {
+    "phase": "Meine Fädelform",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt Berg, Haus und Herz: „Such dir eine Form aus. Start ist bei dem Wort.“\nGibt Kindern, die noch Hilfe brauchen, den Berg mit Farbringen.\nFragt beim Herumgehen: „Zeig mir, wo die Raupe jetzt ist.“\nSagt nach 8 Minuten: „Zeigt eurem Nachbarkind vorne und hinten.“",
+    "kinder": "Ziehen die Raupe aus dem Streifen heraus, wählen eine Karte und fädeln von hinten los.\nPrüfen nach einigen Löchern selbst, ob die Schnur irgendwo über den Rand läuft.\nZeigen dem Nachbarkind beide Seiten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schnürsenkel, dünne Wolle in zweiter Farbe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fädelformen"
+     }
+    ],
+    "kommentar": "Die eigene Form überträgt die Regel auf Kurven und Ecken. Geschlossene Formen mit zwölf Löchern lassen sich in einer zweiten Runde ganz umranden.",
+    "auftrag": [
+     "10 Minuten",
+     "Fädle deine Form, immer abwechselnd.",
+     "Jedes Kind für sich, am Ende zu zweit",
+     "Sprechen und bei Bedarf der Berg mit Farbringen",
+     "Fertig, wenn die Raupe einmal am Ende angekommen ist.",
+     "Das Nachbarkind schaut nach Stellen am Rand",
+     "Fädelbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Karte Berg mit acht Löchern und Farbringen fädeln."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Haus oder Herz mit zwölf Löchern fädeln. Danach mit der zweiten Farbe beim zweiten Loch von hinten beginnen und jede Lücke schließen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Vorne und hinten",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählkreis",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Hält ein Fädelbild mit Lücken hoch: „Ich sehe Lücken. Ist die Schnur da weg?“\nDreht das Bild erst nach den Vermutungen um.\nLässt jedes Kind sein Bild wenden und auf eine Stelle zeigen.\nDaumenprobe: „Ich kann rauf und runter fädeln.“",
+    "kinder": "Vermuten: „Die ist hinten.“\nSehen die Rückseite und vergleichen.\nZeigen an ihrem Bild: „Hier ist vorne eine Lücke, hinten ist der Faden.“\nSprechen noch einmal den Takt und zeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Fädelbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Rückseite macht den unsichtbaren Teil des Weges sichtbar. Darauf baut später jeder Stich auf."
+   }
+  ],
+  "material": "6 Reifen, 1 Seil (etwa 8 m), 1 große Fehlerkarte mit dicker Schnur\nJe Kind: 1 Schnürsenkel (etwa 90 cm) mit dickem Knoten, dazu 4 Ersatz\nDünne Wolle in zweiter Farbe mit Klebestreifen-Spitze\nZum Vorbereiten: Lochzange, Locheisen mit Hammer und Holzbrett (nur Lehrkraft)\nReserve: je Paar 1 Pappstück mit 6 Löchern in zwei Reihen und 1 Senkel",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Reifenrunden. Die Fädelform wird später beendet.\n– Senkelspitze franst aus: mit Klebestreifen fest umwickeln.\n– Ein Kind kommt nicht weiter: ein Finger der Lehrkraft zeigt das nächste Loch, das Kind fädelt selbst.\nErwartetes Ergebnis\n– Vorne Faden und Lücke im Wechsel, nirgends läuft er über den Rand.\nSicherheit\n– Seil und Senkel kommen nicht um den Hals. Die Reifen bleiben in Hüfthöhe.\nOrganisation\n– Immer mit „rauf“ beginnen, damit der Knoten hinten liegt.\n– Keine Nadel und keine Stichnamen.\n– Frühe Kinder helfen mit Worten, nicht mit den Händen.",
+  "sachanalyse": "Fädeln als Vorstufe des Nähens\n– Zum Verbinden durch Nähen eignet sich ein einfacher Handstich, etwa der Vorstich [[lpwe26 13]]\n– Beim Fädeln, Einfädeln und Sticken steuern und kontrollieren die Kinder ihre feinen Handbewegungen [[oot 12]]\n– Eine Lernaufgabe für die 1. Klasse verbindet Fäden erkunden, einfädeln, sticken, knoten und formen [[oot 12]]\n– Fädelspiele in der 1. Klasse nutzen Filz, Woll- und Garnreste und Holzperlen [[oot 11]]\n– Für die 2. Schulstufe ist der Umgang mit Nadel und Faden unter Anleitung genannt [[oot 18, 19]]\nWie es beim Nähen weitergeht\n– Vor dem Nähen wird der Faden zugeschnitten, eingefädelt und mit einem Endknoten versehen [[lpwe26 13]]\n– Anfang und Ende des Fadens werden beim Nähen vernäht oder verstochen [[lpwe26 13]]",
+  "lernvoraussetzungen": "Die Kinder können einen Reifen ruhig halten, die Wörter oben, unten, vorne und hinten verstehen und einen Gegenstand mit zwei Händen führen. Lesen ist nicht nötig, das Startwort wird gezeigt und gesprochen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "oben und unten, vorne und hinten unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "eine Spitze durch ein Loch stecken und auf der anderen Seite ziehen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "nach einem Fehler zurückgehen und neu beginnen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Faden kann auch außen um die Kante ins nächste Loch."
+    },
+    {
+     "t": "Wo vorne eine Lücke ist, ist kein Faden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Farbringe und kurze offene Form für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Farbrunde an geschlossenen Formen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "rauf und runter immer zur Handlung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten auf festen Karton drucken und vorher lochen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Lochstreifen und Fädelformen auf 160-g-Papier drucken, auf Karton kleben und ausschneiden",
+    "tage": 4
+   },
+   {
+    "t": "Vorher an einem Stück prüfen: Der Senkel muss zweimal durch ein Loch passen.",
+    "tage": 4
+   },
+   {
+    "t": "Alle Ringe lochen, rund 500 Löcher, am besten mit Helfern. Löcher in der Kartenmitte mit dem Locheisen auf einem Holzbrett schlagen.",
+    "tage": 3
+   },
+   {
+    "t": "Fehlerkarte bauen: A4-Karton mit 8 Löchern in einer Reihe, dicke Schnur durch 1 bis 4 richtig, dann hinten um die Kante und von vorn in Loch 5",
+    "tage": 2
+   },
+   {
+    "t": "28 Schnürsenkel an einem Ende dick verknoten",
+    "tage": 2
+   },
+   {
+    "t": "6 Reifen und das Seil aus der Turnhalle holen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Lochstreifen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "rauf, runter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' width='200' height='60'%3E%3Crect x='2' y='2' width='196' height='56' fill='none' stroke='black'/%3E%3Ccircle cx='16' cy='38' r='9' fill='white' stroke='%231f5fbf' stroke-width='5'/%3E%3Ccircle cx='40' cy='38' r='9' fill='white' stroke='%23c8281e' stroke-width='5' stroke-dasharray='6 4'/%3E%3Ccircle cx='64' cy='38' r='9' fill='white' stroke='%231f5fbf' stroke-width='5'/%3E%3Ccircle cx='88' cy='38' r='9' fill='white' stroke='%23c8281e' stroke-width='5' stroke-dasharray='6 4'/%3E%3Ccircle cx='112' cy='38' r='9' fill='white' stroke='%231f5fbf' stroke-width='5'/%3E%3Ccircle cx='136' cy='38' r='9' fill='white' stroke='%23c8281e' stroke-width='5' stroke-dasharray='6 4'/%3E%3Ccircle cx='160' cy='38' r='9' fill='white' stroke='%231f5fbf' stroke-width='5'/%3E%3Ccircle cx='184' cy='38' r='9' fill='white' stroke='%23c8281e' stroke-width='5' stroke-dasharray='6 4'/%3E%3Ctext x='16' y='22' font-size='13' text-anchor='middle' font-family='sans-serif'%3EStart%3C/text%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fädelformen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 10,
+    "liste": [
+     {
+      "v": "Berg",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200'%3E%3Ccircle cx='18' cy='165' r='9' fill='white' stroke='%231f5fbf' stroke-width='5'/%3E%3Ccircle cx='41' cy='128' r='9' fill='white' stroke='%23c8281e' stroke-width='5' stroke-dasharray='6 4'/%3E%3Ccircle cx='64' cy='91' r='9' fill='white' stroke='%231f5fbf' stroke-width='5'/%3E%3Ccircle cx='87' cy='54' r='9' fill='white' stroke='%23c8281e' stroke-width='5' stroke-dasharray='6 4'/%3E%3Ccircle cx='113' cy='54' r='9' fill='white' stroke='%231f5fbf' stroke-width='5'/%3E%3Ccircle cx='136' cy='91' r='9' fill='white' stroke='%23c8281e' stroke-width='5' stroke-dasharray='6 4'/%3E%3Ccircle cx='159' cy='128' r='9' fill='white' stroke='%231f5fbf' stroke-width='5'/%3E%3Ccircle cx='182' cy='165' r='9' fill='white' stroke='%23c8281e' stroke-width='5' stroke-dasharray='6 4'/%3E%3Ctext x='18' y='149' font-size='13' text-anchor='middle' font-family='sans-serif'%3EStart%3C/text%3E%3C/svg%3E"
+     },
+     {
+      "v": "Haus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200'%3E%3Ccircle cx='100' cy='30' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='130' cy='58' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='160' cy='86' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='160' cy='128' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='160' cy='172' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='130' cy='172' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='100' cy='172' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='70' cy='172' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='40' cy='172' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='40' cy='128' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='40' cy='86' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='70' cy='58' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ctext x='100' y='14' font-size='13' text-anchor='middle' font-family='sans-serif'%3EStart%3C/text%3E%3C/svg%3E"
+     },
+     {
+      "v": "Herz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200'%3E%3Ccircle cx='100' cy='62' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='125' cy='36' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='160' cy='36' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='182' cy='66' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='166' cy='108' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='136' cy='142' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='100' cy='172' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='64' cy='142' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='34' cy='108' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='18' cy='66' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='40' cy='36' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='75' cy='36' r='9' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ctext x='100' y='90' font-size='13' text-anchor='middle' font-family='sans-serif'%3EStart%3C/text%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Bild eines Streifens von vorne und von hinten\nvorne: Faden, Lücke, Faden, Lücke\nhinten: dort, wo vorne die Lücke ist, läuft der Faden\nrauf, runter, rauf, runter\nNie um den Rand."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Reifenspiel passend die Richtung des Seils mit „rauf“ und „runter“ benennen.",
+   "Die Schülerinnen und Schüler können auf dem Lochstreifen Loch für Loch ohne Auslassen den Schnürsenkel abwechselnd durch acht Löcher fädeln.",
+   "Die Schülerinnen und Schüler können an der großen Fehlerkarte genau den falschen Weg der Schnur um den Rand korrigieren.",
+   "Die Schülerinnen und Schüler können an der eigenen Fädelkarte mit Zeigen auf Vorderseite und Rückseite erklären, dass hinter jeder Lücke der Faden läuft."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Raupe blind geraten",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Beobachten"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind hält sein Fädelbild so, dass nur die Vorderseite zu sehen ist. Das andere legt den Finger auf eine Lücke und sagt: Faden hinten oder kein Faden? Dann dreht ihr um und prüft.“\nTauscht nach drei Lücken die Rollen an.",
+   "kinder": "Tippen auf eine Lücke, sagen „hinten ist Faden“, drehen die Karte um und prüfen. Dann wechseln sie.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Fädelbilder"
+    }
+   ],
+   "kommentar": "Die Kinder sagen die verdeckte Seite voraus und prüfen sie gleich. Das geht über das bloße Sehen der Rückseite hinaus und lohnt sich, wenn viele Formen fertig sind."
+  },
+  "dida": {
+   "exemplar": "Der Wechsel von unten und oben ist die Grundbewegung, mit der ein Faden eine Fläche durchdringt. Er steckt im Vorstich, beim Sticken und im Weben. An ihm lässt sich auch erfahren, dass ein Werkstück eine Rückseite hat, auf der ebenfalls etwas geschieht.",
+   "gegenwart": "Schuhe mit Schnürsenkeln, Fädelspiele und Perlenketten kennen viele aus Kindergarten und Zuhause. Manche können noch keinen Senkel durch ein Loch ziehen, andere binden schon Schleifen.",
+   "zukunft": "Wer sicher rauf und runter fädelt, hat für den Vorstich mit der Nadel nur noch den Umgang mit Spitze und Öhr zu lernen. Die Regel vom Rand hilft später beim Sticken auf Stoff.",
+   "struktur": "Jedes Loch wird von der Seite betreten, auf der der Faden gerade liegt, und auf der anderen verlassen. Darum liegt vorne abwechselnd Faden und Lücke, und hinten genau umgekehrt. Wer außen um den Rand geht, wechselt die Seite ohne Loch und bringt die Folge durcheinander.",
+   "zugang": "Zuerst kriecht ein dickes Seil als Raupe durch Reifen, die Kinder sehen oben und unten mit dem ganzen Körper. Dasselbe Bild trägt dann die kleine Senkelraupe und gibt der Bewegung eine Sprache: rauf, runter.",
+   "reduktion": "Weggelassen sind Nadel, Einfädeln, Knoten und Stichnamen. Die Löcher sind vorgegeben und groß. Damit bleibt allein der Fadenweg, und der entspricht genau dem eines Vorstichs.",
+   "methodik": "Die Folge führt vom großen Körperraum zum geraden Streifen und erst dann zur Form, damit jedes Mal nur eine Schwierigkeit dazukommt. Der Fehler wird an einer fremden Karte gezeigt, bevor die Formen beginnen, weil Kinder ihn dort ohne Verlegenheit benennen. Das Mitsprechen ersetzt eine geschriebene Anleitung.",
+   "diff": "Alle spielen mit, fädeln den Streifen, prüfen und zeigen beide Seiten. Basis fädelt den Berg mit Farbringen, Erweitert Haus oder Herz und eine zweite Farbe. Wer am Streifen ein Loch auslässt oder außen herumgeht, bekommt den Berg.",
+   "schwierig": "Die Senkelspitze kommt wieder von derselben Seite: auf den Knoten hinten zeigen und fragen, wo die Raupe gerade sitzt. Ein Loch wird ausgelassen: zurückfädeln und die Ringe mit dem Finger abzählen. Ein Kind dreht die Karte ständig um und verliert die Richtung: die Karte mit einer Hand flach vor dem Bauch halten lassen."
+  }
+ },
+ "blaetter": []
+}

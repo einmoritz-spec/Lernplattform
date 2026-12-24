@@ -1,0 +1,733 @@
+{
+ "thema": "sachunterricht/zeit-kalender",
+ "titel": "Eine Stunde vor, eine zurück: Soll die Zeitumstellung bleiben?",
+ "kurz": "Die Kinder verschieben die helle Zeit am Zeitstrahl, führen ein Streitgespräch in Rollen und entscheiden begründet über die Zeitumstellung.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Zeiteinteilung als menschliche Vereinbarung an der Zeitumstellung begründet beurteilen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-12",
+    "t": "verstehen, dass unsere Zeiteinteilung und unsere Zeitmessgeräte menschliche Erfindungen sind"
+   }
+  },
+  "kinderziel": "Heute streiten wir fair, ob die Uhr weiter umgestellt werden soll.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Zeitstrahl",
+     "mass": "an zwei Tagen richtig",
+     "inhalt": "",
+     "op": "zeigen",
+     "nach": "dass die Umstellung die Uhrzeiten verschiebt und die helle Zeit gleich lang bleibt"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem ausgeschnittenen Streifen für den Dezember",
+     "erw": "für beide Jahreszeiten und mit der Rechnung der Stunden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vorbereiten der Rolle",
+     "mass": "passend zur Person",
+     "inhalt": "zwei Gründe für oder gegen die Umstellung",
+     "op": "auswählen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "aus den Argumentkarten",
+     "erw": "mit eigenen Gründen und einem Gegenargument"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Sätzen aus dem Streitgespräch",
+     "mass": "sicher",
+     "inhalt": "Tatsachen von Meinungen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei klaren Beispielen auf dem Blatt",
+     "erw": "auch beim Moderieren in jedem Redebeitrag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei der zweiten Abstimmung",
+     "mass": "mit einem Grund",
+     "inhalt": "ein eigenes Urteil zur Zeitumstellung",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich bin dafür oder dagegen, weil …“",
+     "erw": "mit einem Abwägen: Was verliert, wer anders entscheidet?"
+    },
+    "quelle": {
+     "id": "th26-s-12",
+     "t": "verstehen, dass unsere Zeiteinteilung und unsere Zeitmessgeräte menschliche Erfindungen sind"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Stunde weg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt eine große Uhr auf 2 Uhr und schiebt den Zeiger ohne Worte auf 3 Uhr.\nFragt: „Wann macht man das?“ Ergänzt: letzter Sonntag im März, im Oktober zurück.\nFragt: „Scheint die Sonne dadurch länger?“ Sammelt Vermutungen.\nSchreibt die Frage an: Soll die Zeitumstellung bleiben? Lässt still die erste Wahl auf dem Blatt notieren, ohne Kommentar.",
+    "kinder": "Erklären, was sie sehen: „Die Zeit wird vorgestellt.“\nVermuten: „Ja, abends ist es länger hell.“ „Nein, die Sonne macht, was sie will.“\nNotieren ihre erste Wahl: behalten, immer Sommerzeit oder immer Winterzeit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 große Lernuhr"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die stumme Handlung macht aus der bekannten Umstellung eine Frage. Die erste Wahl wird nicht bewertet und ist später der Vergleich."
+   },
+   {
+    "phase": "Am Zeitstrahl verschieben",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt Zeitstrahl-Blatt und Scheren. Sagt: „Die gelben Streifen zeigen die helle Zeit. Legt sie auf die Zeile und malt nach.“\nGibt das Rechenmodell: Im Dezember mit Winterzeit ist es von 8 bis 16 Uhr hell, im Juni mit Sommerzeit von 5 bis 21 Uhr.\nFragt: „Was ändert sich, wenn die Uhr vorgestellt wird? Was bleibt?“",
+    "kinder": "Schneiden die Streifen aus und schieben sie auf die passenden Uhrzeiten.\nSehen: Mit Sommerzeit rutscht alles eine Stunde nach rechts, die Länge bleibt.\nAntworten auf die Fragen und prüfen: Ist es im Dezember mit Sommerzeit um 8 Uhr noch dunkel?",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Scheren, gelbe Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Faktenblatt"
+     }
+    ],
+    "kommentar": "Das Verschieben macht den Kern mit den Händen erfahrbar: Die Uhr ist eine Vereinbarung, die Helligkeit richtet sich nach der Sonne.",
+    "auftrag": [
+     "13 Minuten",
+     "Legt die Streifen auf die Zeitstrahlen, malt sie nach und beantwortet die Fragen.",
+     "Zu zweit, ein Kind legt, eines malt, dann Wechsel",
+     "Rechenmodell, Faktenblatt",
+     "Fertig, wenn alle vier Zeilen ausgemalt und zwei Fragen beantwortet sind.",
+     "Vergleicht mit dem Nachbarpaar.",
+     "Zeitstrahl-Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zuerst nur Dezember: Winterzeit legen, dann eine Stunde nach rechts schieben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle vier Zeilen und die Frage: Bei welcher Regel wäre es morgens um 8 Uhr am längsten dunkel?"
+     }
+    ]
+   },
+   {
+    "phase": "Wer findet was? Rollen vorbereiten",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet 8 Gruppen zu 3, jede Rolle zweimal. Verteilt Rollenkarte, Argumentkarten und Faktenblatt.\nSagt: „Diese Personen sind ausgedacht. Ihr sprecht für sie, auch wenn ihr privat anders denkt.“\nFordert: zwei Gründe, ein Fakt, eine mögliche Antwort auf Widerspruch.\nSucht unter den Ratgebern zwei Kinder, die moderieren wollen, und gibt ihnen die Moderationskarte.",
+    "kinder": "Lesen die Rollenkarte, wählen zwei passende Gründe und einen Fakt.\nEin Kind wird Sprecher, die anderen sind Berater und üben mit.\nMarkieren jeden Satz mit T oder M.\nDie Moderatoren üben Eröffnung und Nachfrage.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten (ausgedachte Personen)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Argumentkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Moderationskarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Faktenblatt"
+     }
+    ],
+    "kommentar": "Ausgedachte Rollen schützen davor, die eigene Familie verteidigen zu müssen, und zwingen dazu, fremde Gründe ernst zu nehmen.",
+    "auftrag": [
+     "15 Minuten",
+     "Bereitet eure Person vor: zwei Gründe und eine Tatsache.",
+     "Dreiergruppe: Sprecher, Ratgeber, Prüfer",
+     "Argumentkarten, Faktenblatt",
+     "Fertig, wenn der Sprecher zwei Gründe in eigenen Worten sagen kann.",
+     "Der Prüfer fragt: Tatsache oder Meinung?",
+     "Rollenvorbereitung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aus den Argumentkarten zwei passende für die Person wählen und in eigenen Worten sagen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eigene Gründe finden, ein Gegenargument vorbereiten oder die Moderation übernehmen."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt an: „Stellt euch als Uhr auf: Arme sind Zeiger. Zeigt 8 Uhr, dann eine Stunde vor, dann eine Stunde zurück.“",
+    "kinder": "Stehen auf und zeigen die Uhrzeiten mit den Armen.",
+    "medien": [],
+    "kommentar": "Die Bewegung lockert vor dem Streitgespräch und wiederholt nebenbei das Vor und Zurück."
+   },
+   {
+    "phase": "Streitgespräch",
+    "min": 22,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt vier Stühle und einen für die Moderation in die Mitte. Gibt die Sanduhr (1 Minute) ans Moderationskind.\nRunde 1: je ein Sprecher pro Rolle, Runde 2: die vier anderen.\nSagt den Zuhörenden: „Hebt die Karte Tatsache oder Meinung, wenn die Moderation fragt. Merkt euch das stärkste Argument.“\nGreift nur ein, wenn jemand die Person statt das Argument angreift.",
+    "kinder": "Sprechen für ihre Person, hören zu und antworten.\nDie Moderation fragt nach Tatsache oder Meinung.\nDie Zuhörenden heben die Karte und notieren je Runde ein starkes Argument.\nZwischen den Runden tauschen sie kurz mit dem Sitznachbarn aus, was noch fehlt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Moderationskarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichen Tatsache und Meinung"
+     },
+     {
+      "typ": "frei",
+      "name": "Sanduhr 1 Minute, 5 Stühle"
+     }
+    ],
+    "kommentar": "Die Redezeit mit Sanduhr gibt jedem Gehör. Die Karten halten alle Zuhörenden beteiligt und üben die wichtige Unterscheidung.",
+    "auftrag": [
+     "20 Minuten",
+     "Führt ein Streitgespräch, hört zu und prüft Tatsache oder Meinung.",
+     "Zwei Runden mit je vier Sprechern und einer Moderation, alle anderen als Prüfer",
+     "Moderationskarte, Sanduhr",
+     "Fertig, wenn beide Runden gesprochen haben.",
+     "Die Moderation fasst zusammen.",
+     "Streitgespräch zur Zeitumstellung"
+    ]
+   },
+   {
+    "phase": "Zweite Wahl und Plakat",
+    "min": 12,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt das Blatt „Meine Meinung“ ausfüllen: Tatsache oder Meinung, dann die zweite Wahl mit Grund.\nSammelt je Spalte die stärksten Gründe auf dem Plakat.\nLässt Klebepunkte zur ersten und zweiten Wahl kleben.",
+    "kinder": "Ordnen die Sätze zu und schreiben ihre zweite Wahl mit Begründung.\nNennen Gründe für das Plakat.\nKleben zwei Punkte, einen für jede Wahl.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Plakat und Lösungen"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Plakat, Klebepunkte in zwei Farben"
+     }
+    ],
+    "kommentar": "Schreiben vor dem Kleben verhindert, dass die Kinder nur der Mehrheit folgen. Zwei Farben zeigen, ob sich Meinungen bewegt haben.",
+    "auftrag": [
+     "10 Minuten",
+     "Entscheide noch einmal und begründe deine Wahl.",
+     "Jedes Kind für sich",
+     "Faktenblatt, Argumentkarten, Plakat",
+     "Fertig, wenn zweite Wahl und Grund aufgeschrieben sind.",
+     "Vergleiche mit deiner ersten Wahl.",
+     "Blatt „Meine Meinung“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Satzanfang „Ich bin für …, weil …“ und ein Grund."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Gründe und ein Satz, was man durch die eigene Wahl verliert."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer hat die Meinung geändert?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Vergleicht die Klebepunkte: „Was hat sich geändert?“\nFragt freiwillige Kinder: „Welcher Grund hat dich umgestimmt oder bestärkt?“\nFragt: „Welche Zeit richtet sich nach der Natur und welche haben Menschen vereinbart?“\nSagt, dass die Frage auch bei Erwachsenen offen ist.",
+    "kinder": "Erzählen: „Ich habe gewechselt, weil …“ oder „Ich bleibe dabei, weil …“\nUnterscheiden: „Tag und Jahr kommen von der Natur. Die Uhrzeit haben Menschen vereinbart.“\nKleben auf der Zielscheibe: „Ich konnte Tatsache und Meinung trennen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Plakat mit beiden Abstimmungen"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe mit Klebepunkten"
+     }
+    ],
+    "kommentar": "Ein Wechsel der Meinung wird als Gewinn besprochen. Der Schluss führt zum Kern zurück: Uhrzeiten sind Vereinbarungen."
+   }
+  ],
+  "material": "1 große Lernuhr, 1 Sanduhr (1 Minute), 5 Stühle für die Mitte\nJe Paar: 1 Schere, 1 gelber Stift\nFür die Klasse: 1 Plakat mit drei Spalten, Klebepunkte in zwei Farben, 1 Zielscheibe",
+  "notizen": "Plan B\n– Kommt kein Streitgespräch in Gang, liest die Moderation je Rolle den ersten Satz der Rollenkarte vor und die Klasse antwortet darauf.\nErwartete Ergebnisse\n– Zeitstrahl: Dezember 8 bis 16 Uhr (Winterzeit) und 9 bis 17 Uhr (Sommerzeit), Juni 4 bis 20 Uhr und 5 bis 21 Uhr. Die Länge bleibt 8 oder 16 Stunden.\n– Die Uhrzeiten sind gerundet und vom Ort abhängig.\nOrganisation\n– Die Lehrkraft vertritt keine eigene Meinung. Alle drei Lösungen werden gleich ernst genommen.\n– Wird die Zeit knapp, nur eine Gesprächsrunde; die übrigen Sprecher ergänzen je einen Satz.\n– Früh Fertige überlegen am Zeitstrahl, was bei immer Winterzeit im Juni um 4 Uhr wäre.",
+  "sachanalyse": "Die Regel\n– Am letzten Sonntag im März stellt man die Uhr eine Stunde vor, am letzten Sonntag im Oktober wieder zurück [[ptbsom]]\n– Das EU-Parlament stimmte 2019 für die Abschaffung der Umstellung, umgesetzt ist sie noch nicht (Stand 2025) [[epzeit]]\nVereinbarte und natürliche Zeit\n– Vereinbarte Zeit ist die, nach der sich alle richten, etwa beim Schulbeginn oder bei Fahrplänen [[taenzer14 44, 48]]\n– Kinder sollen Pünktlichkeit schätzen lernen und dürfen auch fragen, ob eine Zeitregel wirklich nötig ist [[taenzer14 14]]\n– Sekunde, Minute, Stunde und Woche haben Menschen festgelegt [[taenzer14 164]]\n– Die Erde dreht sich und dadurch entstehen Tag und Nacht [[taenzer14 164]]\n– Zu Sommeranfang scheint die Sonne bei uns rund 16 Stunden, zu Winteranfang nur rund 8 [[taenzer14 165]]\n– Auf der Erde ist nicht überall gleichzeitig Mittag [[wissonn]]\nMenschen und ihre Uhr\n– Manche Menschen sind früh munter, andere erst abends [[taenzer14 52]]\n– Wie wichtig Pünktlichkeit genommen wird, ist nicht überall auf der Welt gleich [[taenzer14 49]]",
+  "lernvoraussetzungen": "Die Kinder lesen die Uhr sicher, haben die Zeitumstellung zu Hause erlebt und können Zeitspannen in vollen Stunden berechnen. Gesprächsregeln wie ausreden lassen sind vertraut, das Streiten in Rollen ist für manche neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zeitspannen in vollen Stunden berechnen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Texte lesen und einen Grund in eigenen Worten wiedergeben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "andere ausreden lassen und auf Widerspruch ruhig reagieren",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Durch die Sommerzeit scheint die Sonne länger."
+    },
+    {
+     "t": "Die Uhrzeit ist von der Natur vorgegeben."
+    },
+    {
+     "t": "Was ich besser finde, ist auch eine Tatsache."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Argumentkarten, Streifen und Satzanfang für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Moderation und Verluste abwägen für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Tatsache, Meinung, Grund, vorstellen, zurückstellen mit Beispielen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Stuhlkreis mit Mitte vorbereiten, Karten in Gruppenumschläge sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Zeitstrahl an zwei Tagen richtig zeigen, dass die Umstellung die Uhrzeiten verschiebt und die helle Zeit gleich lang bleibt.",
+   "Der Schüler kann beim Vorbereiten der Rolle passend zur Person zwei Gründe für oder gegen die Umstellung auswählen.",
+   "Der Schüler kann an Sätzen aus dem Streitgespräch sicher Tatsachen von Meinungen unterscheiden.",
+   "Der Schüler kann bei der zweiten Abstimmung mit einem Grund ein eigenes Urteil zur Zeitumstellung formulieren."
+  ],
+  "vorher": [
+   {
+    "t": "Karten, Blätter und Faktenblatt (8-mal) drucken, Rollen- und Argumentkarten je Gruppe in Umschläge legen",
+    "tage": 2
+   },
+   {
+    "t": "Nachsehen, ob sich am Stand der EU zur Zeitumstellung etwas geändert hat, und das Faktenblatt anpassen",
+    "tage": 3
+   },
+   {
+    "t": "Plakat mit drei Spalten zeichnen, Lernuhr und Sanduhr bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Stühle in der Mitte aufstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten (ausgedachte Personen)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Fußball-Kind Mika: „Ich trainiere nach den Hausaufgaben. Abends will ich noch Licht auf dem Platz haben.“",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Frühaufsteherin Frau Berg: „Ich fange früh an zu arbeiten. Ich mag es, wenn es beim Aufstehen schon hell ist.“",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Langschläfer Jonas: „Morgens bin ich müde. Mich stört, wenn an einem Tag im März plötzlich eine Stunde fehlt.“",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Busplaner Herr Öz: „Ich plane Fahrpläne für viele Orte. Am wichtigsten ist mir, dass alle dieselbe Zeit benutzen.“",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Argumentkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Mit Sommerzeit ist es abends länger hell.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mit Winterzeit ist es im Winter morgens früher hell.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zweimal im Jahr umstellen ist lästig. Man muss an alle Uhren denken.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nach dem Umstellen im März fehlt nachts eine Stunde.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mit Umstellung hat man im Sommer lange Abende und im Winter frühere Helligkeit.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Alle müssen sich auf dieselbe Zeit einigen, sonst passen Termine nicht zusammen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Immer Sommerzeit hieße: Im Dezember geht die Sonne erst gegen 9 Uhr auf.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Immer Winterzeit hieße: Im Juni geht die Sonne schon gegen 4 Uhr auf.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Moderationskarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Eröffne: „Soll die Zeitumstellung bleiben?“ Jede Person hat eine Minute. Sanduhr umdrehen.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Frage nach: „Ist das eine Tatsache oder deine Meinung? Woher weißt du das?“",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Fasse zum Schluss zusammen: „Dafür sprach … Dagegen sprach …“",
+      "r": "",
+      "bild": "zeichen:ja"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zeichen Tatsache und Meinung",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Tatsache",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Meinung",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Faktenblatt",
+    "art": "text",
+    "text": "Gesichert:\nAm letzten Sonntag im März wird die Uhr eine Stunde vorgestellt, am letzten Sonntag im Oktober wieder zurück.\nDie Sonne scheint dadurch nicht länger. Nur die Uhrzeiten verschieben sich.\nDas EU-Parlament stimmte 2019 für die Abschaffung. Umgesetzt ist sie noch nicht (Stand 2025).\nZu Sommeranfang scheint die Sonne bei uns rund 16 Stunden, zu Winteranfang rund 8 Stunden.\nRechenmodell für diese Stunde: Dezember, Winterzeit: hell von 8 bis 16 Uhr. Juni, Sommerzeit: hell von 5 bis 21 Uhr.\n\nMeinung (nur was jemand findet):\nWas schöner, besser oder schlimmer ist, zum Beispiel lange Abende oder helle Morgen."
+   },
+   {
+    "id": "k6",
+    "name": "Plakat und Lösungen",
+    "art": "text",
+    "text": "Plakat: Soll die Zeitumstellung bleiben?\nDrei Spalten: Umstellung behalten / immer Sommerzeit / immer Winterzeit\nIn jeder Spalte: stärkstes Argument dafür, stärkstes Argument dagegen.\nUnten: Abstimmung 1 und Abstimmung 2 mit Klebepunkten.\n\nZeitstrahl: Dezember Winterzeit 8 bis 16 Uhr, Sommerzeit 9 bis 17 Uhr. Juni Winterzeit 4 bis 20 Uhr, Sommerzeit 5 bis 21 Uhr. Die Länge bleibt 8 oder 16 Stunden.\nTatsache oder Meinung: 1 T, 2 M, 3 T, 4 M, 5 T, 6 M."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nur unser Ort stellt nicht um",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Stellt euch vor, alle stellen Ende März die Uhr vor, nur unser Ort nicht. Der Bus aus der Nachbarstadt kommt dort um 8 Uhr los und braucht 10 Minuten. Wie spät ist es bei uns, wenn er ankommt?“\nFragt: „Was müsste man dann verabreden?“",
+   "kinder": "Rechnen: Um 8 Uhr in der Nachbarstadt ist es bei uns erst 7 Uhr, der Bus kommt um 7:10 Uhr unserer Zeit.\nNennen Folgen, zum Beispiel „Alle müssten zwei Uhrzeiten merken“, und folgern: Es braucht eine gemeinsame Regel.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Lernuhr"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen die Verschiebung auf eine neue Lage und merken, dass eine Zeitregel nur gemeinsam funktioniert. Lohnt sich, wenn die zweite Wahl schnell getroffen ist."
+  },
+  "dida": {
+   "exemplar": "Die Zeitumstellung zeigt an einem Fall, den alle erleben, dass Uhrzeiten von Menschen festgesetzt und änderbar sind. Dieselbe Prüfung passt auf andere Regeln: Wer hat sie gemacht, was bewirkt sie, wen trifft eine Änderung?",
+   "gegenwart": "Viertklässler merken zweimal im Jahr, dass sie plötzlich müde sind oder es abends anders hell ist, und hören Erwachsene darüber schimpfen. Häufig übernehmen sie deren Meinung, ohne zu wissen, was sich überhaupt verschiebt.",
+   "zukunft": "Zeitzonen, Fahrpläne über Ländergrenzen und politische Entscheidungen werden später verständlicher, wenn Uhrzeit und Sonnenstand unterschieden sind. Tatsache und Meinung zu trennen, wird bei jeder strittigen Frage gebraucht.",
+   "struktur": "Die Drehung der Erde bestimmt, wann es hell ist; Menschen bestimmen, welche Zahl die Uhr dann zeigt. Eine Umstellung ändert nur die Zuordnung. Welche Zuordnung besser ist, hängt davon ab, was jemand morgens und abends tut.",
+   "zugang": "Der stumm vorgestellte Zeiger und die Frage, ob die Sonne dadurch länger scheint, führen auf einen verbreiteten Irrtum. Die Streifen zum Schieben machen ihn prüfbar, bevor gestritten wird.",
+   "reduktion": "Gerechnet wird mit zwei Tagen und gerundeten, ganzen Stunden. Energie, Gesundheitsforschung und Gesetzgebung bleiben weg, weil sich dazu in der Stunde nichts Belastbares prüfen lässt. Von der Entscheidung der EU wird nur der Stand genannt.",
+   "bildung": "Die Kinder erfahren, dass man über Regeln des Zusammenlebens streiten darf, wenn man Gründe nennt und zuhört. Sie erleben, dass ihre Meinung sich ändern kann, ohne dass jemand verliert.",
+   "lernaufgabe": "„Soll die Zeitumstellung bleiben? Prüft erst, was sie verschiebt, und entscheidet dann mit Gründen.“ Die Frage ist offen und auch unter Erwachsenen strittig, deshalb kann kein Kind die richtige Antwort erraten.",
+   "methodik": "Die erste Wahl steht vor allen Fakten, damit eine Veränderung sichtbar werden kann. Der Zeitstrahl kommt vor den Rollen, sonst streitet die Klasse über falsche Voraussetzungen. Zwei Runden mit vier Sprechern sind geordneter als eine freie Diskussion mit 24 Kindern, die Karten halten die Zuhörenden beteiligt.",
+   "diff": "Alle arbeiten am Zeitstrahl, gehören zu einer Rolle und wählen zweimal. Basis legt zuerst nur den Dezemberstreifen, nutzt Argumentkarten und den Satzanfang. Erweitert bearbeitet alle vier Zeilen, bereitet ein Gegenargument vor oder moderiert. Zur Moderation werden Kinder gewählt, die bei anderen nachfragen und warten können.",
+   "schwierig": "Kinder sagen, mit Sommerzeit scheine die Sonne länger: beide Streifen übereinanderlegen. Sprecher verteidigen die eigene Familie: an die ausgedachte Person erinnern und deren Satz vorlesen lassen. Tatsache und Meinung verschwimmen: fragen, ob man es nachprüfen kann oder ob jemand es schön findet.",
+   "momente": "Am Zeitstrahl zeigt sich, ob ein Kind Verschieben und Verlängern unterscheidet. In den Rollen wird sichtbar, ob es einen Grund aus der Sicht der Person wählt. In der zweiten Wahl erkennt man, ob der Grund zur Entscheidung passt und ob ein Nachteil mitgedacht wird."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zeitstrahl: hell mit und ohne Sommerzeit",
+   "s": {
+    "titel": "Wann ist es hell?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 780' width='1000' height='780' font-family='sans-serif' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 60V74' stroke-width='3'/%3E%3Ctext x='20' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E0%3C/text%3E%3Cpath d='M60 60V74' stroke-width='3'/%3E%3Cpath d='M100 60V74' stroke-width='3'/%3E%3Ctext x='100' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E2%3C/text%3E%3Cpath d='M140 60V74' stroke-width='3'/%3E%3Cpath d='M180 60V74' stroke-width='3'/%3E%3Ctext x='180' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E4%3C/text%3E%3Cpath d='M220 60V74' stroke-width='3'/%3E%3Cpath d='M260 60V74' stroke-width='3'/%3E%3Ctext x='260' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E6%3C/text%3E%3Cpath d='M300 60V74' stroke-width='3'/%3E%3Cpath d='M340 60V74' stroke-width='3'/%3E%3Ctext x='340' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E8%3C/text%3E%3Cpath d='M380 60V74' stroke-width='3'/%3E%3Cpath d='M420 60V74' stroke-width='3'/%3E%3Ctext x='420' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E10%3C/text%3E%3Cpath d='M460 60V74' stroke-width='3'/%3E%3Cpath d='M500 60V74' stroke-width='3'/%3E%3Ctext x='500' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E12%3C/text%3E%3Cpath d='M540 60V74' stroke-width='3'/%3E%3Cpath d='M580 60V74' stroke-width='3'/%3E%3Ctext x='580' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E14%3C/text%3E%3Cpath d='M620 60V74' stroke-width='3'/%3E%3Cpath d='M660 60V74' stroke-width='3'/%3E%3Ctext x='660' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E16%3C/text%3E%3Cpath d='M700 60V74' stroke-width='3'/%3E%3Cpath d='M740 60V74' stroke-width='3'/%3E%3Ctext x='740' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E18%3C/text%3E%3Cpath d='M780 60V74' stroke-width='3'/%3E%3Cpath d='M820 60V74' stroke-width='3'/%3E%3Ctext x='820' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E20%3C/text%3E%3Cpath d='M860 60V74' stroke-width='3'/%3E%3Cpath d='M900 60V74' stroke-width='3'/%3E%3Ctext x='900' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E22%3C/text%3E%3Cpath d='M940 60V74' stroke-width='3'/%3E%3Cpath d='M980 60V74' stroke-width='3'/%3E%3Ctext x='980' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E24%3C/text%3E%3Cpath d='M20 74H980'/%3E%3Cpath d='M340 74V540' stroke-dasharray='10 10' stroke-width='3'/%3E%3Ctext x='348' y='100' font-size='22' fill='%23222' stroke='none'%3ESchulbeginn 8 Uhr%3C/text%3E%3Ctext x='20' y='136' font-size='26' fill='%23222' stroke='none'%3EDezember, Winterzeit%3C/text%3E%3Crect x='20' y='150' width='960' height='60'/%3E%3Ctext x='20' y='246' font-size='26' fill='%23222' stroke='none'%3EDezember, Sommerzeit%3C/text%3E%3Crect x='20' y='260' width='960' height='60'/%3E%3Ctext x='20' y='356' font-size='26' fill='%23222' stroke='none'%3EJuni, Winterzeit%3C/text%3E%3Crect x='20' y='370' width='960' height='60'/%3E%3Ctext x='20' y='466' font-size='26' fill='%23222' stroke='none'%3EJuni, Sommerzeit%3C/text%3E%3Crect x='20' y='480' width='960' height='60'/%3E%3Cpath d='M20 575H980' stroke-dasharray='16 12' stroke-width='3'/%3E%3Ctext x='20' y='610' font-size='24' fill='%23222' stroke='none'%3EZum Ausschneiden und Verschieben:%3C/text%3E%3Crect x='20' y='630' width='320' height='56' fill='%23f9e79f'/%3E%3Ctext x='180' y='667' font-size='26' fill='%23222' stroke='none' text-anchor='middle'%3EDezember: 8 Stunden%3C/text%3E%3Crect x='20' y='705' width='640' height='56' fill='%23f9e79f'/%3E%3Ctext x='340' y='742' font-size='26' fill='%23222' stroke='none' text-anchor='middle'%3EJuni: 16 Stunden hell%3C/text%3E%3C/svg%3E",
+     "ratio": 0.78,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Was ändert sich durch die Sommerzeit? Was bleibt gleich?",
+     "loesung": "Die Uhrzeiten verschieben sich um eine Stunde. Wie lange es hell ist, bleibt gleich.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ist es im Dezember mit Sommerzeit um 8 Uhr schon hell?",
+     "loesung": "Nein. Die Sonne geht erst um 9 Uhr auf.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Meine Meinung zur Zeitumstellung",
+   "s": {
+    "titel": "Meine Meinung zur Zeitumstellung",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Meine erste Wahl: behalten, immer Sommerzeit oder immer Winterzeit?",
+     "loesung": "eigene Wahl",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Tatsache oder Meinung? Kreuze an.",
+     "text": "1. Im März stellt man die Uhr eine Stunde vor.\n+ Tatsache\n- Meinung\n2. Lange helle Abende sind das Schönste.\n- Tatsache\n+ Meinung\n3. Das EU-Parlament stimmte 2019 für die Abschaffung.\n+ Tatsache\n- Meinung\n4. Die Umstellung ist lästig.\n- Tatsache\n+ Meinung\n5. Durch die Umstellung scheint die Sonne nicht länger.\n+ Tatsache\n- Meinung\n6. Dunkle Morgen sind schlimmer als dunkle Abende.\n- Tatsache\n+ Meinung",
+     "nebeneinander": true,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Meine zweite Wahl und mein Grund:",
+     "loesung": "Zum Beispiel: Ich bin für die Umstellung, weil wir lange Sommerabende und hellere Wintermorgen haben.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was verliert man bei deiner Wahl?",
+     "loesung": "Zum Beispiel: Man muss zweimal im Jahr umstellen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -115,12 +115,13 @@
     "tz": [
      2
     ],
-    "lehrer": "Erzählt: „Stellt euch vor, morgen baut jemand unseren Schulhof um. Niemand fragt euch.“ Fragt: „Wie findet ihr das?“\nHängt zwei Karten auf: „spielen und sich erholen“ und „mitreden bei allem, was mich betrifft“. Liest beide vor. Neben der ersten Karte ist ein Ball gemalt, neben der zweiten eine Sprechblase.\nFragt: „Was hat die erste Karte mit dem Schulhof zu tun? Und die zweite?“\nSchreibt „Ich habe das Recht, …“ an die Tafel und fragt: „Wo merkt ihr in der Schule, dass ihr mitreden dürft?“\nNennt das Vorhaben: Wir prüfen den Schulhof und machen einen Vorschlag an die Schulleitung.",
+    "lehrer": "Erzählt: „Stellt euch vor, morgen baut jemand unseren Schulhof um. Niemand fragt euch.“ Fragt: „Wie findet ihr das?“\nHängt zwei Karten auf: „spielen und sich erholen“ und „mitreden bei allem, was mich betrifft“. Liest beide vor. Fragt: „Was hat die erste Karte mit dem Schulhof zu tun? Und die zweite?“\nSchreibt „Ich habe das Recht, …“ an die Tafel und fragt: „Wo merkt ihr in der Schule, dass ihr mitreden dürft?“\nNennt das Vorhaben: Wir prüfen den Schulhof und machen einen Vorschlag an die Schulleitung.",
     "kinder": "Hören zu und äußern sich: „Das wäre unfair.“ „Vielleicht fehlt dann die Kletterecke.“\nLesen die Karten mit.\nAntworten: „Auf dem Schulhof spielen wir.“ „Wir dürfen sagen, was wir denken.“\nBeginnen mit „Ich habe das Recht, …“ und nennen Beispiele, etwa den Klassenrat.\nNennen erste Lieblings- und Ärgerorte.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "zwei große Rechtekarten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zwei große Rechtekarten"
      }
     ],
     "kommentar": "Die erfundene Umbau-Ansage macht aus zwei Rechten eine eigene Sache. Die Kinder spüren, warum Mitreden zum Spielen gehört, und das Prüfen hat einen echten Empfänger."
@@ -141,15 +142,20 @@
      1,
      2
     ],
-    "lehrer": "Fragt: „Woran merkt man, dass man an einem Ort gut spielen und sich erholen kann?“\nLässt jede Gruppe zwei Ideen nennen und ordnet sie an der Tafel unter drei Fragen: Kommt man sicher hin? Ist für verschiedene Kinder etwas da? Kann man sich ausruhen?\nVereinbart mit der Klasse die Punkte: 2 heißt ja, 1 heißt teils, 0 heißt nein.\nKlärt die Regeln für draußen und zeigt die drei Orte auf einer Skizze.",
+    "lehrer": "Fragt: „Woran merkt man, dass man an einem Ort gut spielen und sich erholen kann?“\nLässt jede Gruppe zwei Ideen nennen und ordnet sie unter drei Fragekarten: „Kommt man sicher hin?“ „Ist für verschiedene Kinder etwas da?“ „Kann man sich ausruhen?“\nVereinbart die Punkte: 2 heißt ja, 1 heißt teils, 0 heißt nein.\nKlärt die Regeln für draußen und zeigt die drei Orte auf der Skizze.",
     "kinder": "Sammeln in der Gruppe: „Da ist eine Bank.“ „Man muss nicht an den Autos vorbei.“\nNennen ihre Ideen und finden die passende Frage.\nPrüfen an einem Beispiel: „Eine Bank in der prallen Sonne ist nur ein Punkt.“\nWiederholen die Regeln und suchen ihren Ort auf der Skizze.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Tafel, Skizze des Schulhofs mit Orten A, B und C"
+      "name": "Tafel mit Skizze des Schulhofs, Orte A, B und C"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Drei Prüffragen für die Tafel"
      }
     ],
-    "kommentar": "Gemeinsame Fragen und eine feste Punkteregel machen die Urteile später vergleichbar. Weil die Ideen der Kinder in die Fragen eingehen, sind es ihre Kriterien."
+    "kommentar": "Gemeinsame Fragen und eine feste Punkteregel machen die Urteile später vergleichbar. Die Ideen der Kinder werden den Fragen zugeordnet, so wissen sie, was hinter jeder Frage steckt."
    },
    {
     "phase": "Lerngang: Schulhof-Check",
@@ -165,27 +171,52 @@
     "tz": [
      1
     ],
-    "lehrer": "Geht mit der Klasse hinaus und stellt sich so, dass alle drei Orte im Blick sind.\nSchickt je zwei Gruppen an Ort A, B und C. Die Partnergruppen arbeiten getrennt und sprechen noch nicht miteinander.\nFragt bei den Gruppen: „Welches Kind würde hier nichts finden?“ und „Wo ist euer Beweis?“\nGibt nach 15 Minuten das Zeichen zum Zurückgehen.",
-    "kinder": "Gehen zu ihrem Ort und verteilen die Aufgaben: Vorleser, Zeit, Weg-Prüfer, Ausruh-Prüfer.\nJedes Kind probiert selbst, zeigt zuerst allein mit den Fingern 0, 1 oder 2, dann einigt sich die Gruppe.\nZeichnen zu jeder Frage einen Beleg und kreisen die Punkte ein.\nErweitert-Kinder prüfen mit der Perspektivkarte: Kommt ein Rollstuhl hin? Findet ein Kleinkind etwas?\nWer fertig ist, zeichnet eine Idee an den Rand. Alle gehen gemeinsam zurück.",
+    "lehrer": "Geht mit der Klasse hinaus und stellt sich so, dass alle drei Orte im Blick sind.\nSchickt je zwei Gruppen an Ort A, B und C. Die Partnergruppen prüfen getrennt und vergleichen noch nicht.\nFragt bei den Gruppen: „Welches Kind würde hier nichts finden?“ und „Wo ist euer Beweis?“\nGibt nach 15 Minuten das Zeichen zum Zurückgehen.",
+    "kinder": "Gehen zu ihrem Ort und ziehen die Rollenkarten.\nProbieren den Ort selbst aus, zeigen zuerst allein mit den Fingern 0, 1 oder 2, dann einigt sich die Gruppe.\nZeichnen zu jeder Frage einen Beweis und kreisen die Punkte ein.\nWer fertig ist, zeichnet eine Idee an den Rand. Alle gehen gemeinsam zurück.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Punktekarten für Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Perspektivkarten"
+     },
+     {
       "typ": "frei",
-      "name": "Klemmbretter, Stifte, Perspektivkarten"
+      "name": "je Kind Klemmbrett und Stift, Erste-Hilfe-Tasche"
      }
     ],
     "kommentar": "Jedes Kind urteilt zuerst selbst, damit nicht die lauteste Stimme die Punkte bestimmt. Zwei Gruppen je Ort erzeugen echte Unterschiede, über die man reden kann. Der Weg nach draußen ist zugleich Bewegung.",
     "auftrag": [
      "15 Minuten am Ort, 7 Minuten Wege",
-     "Prüft euren Ort mit den drei Fragen.",
-     "In der Vierergruppe",
-     "Prüfbogen mit Bildfragen, Perspektivkarte",
-     "Fertig, wenn zu jeder Frage ein Beleg gezeichnet und eine Punktzahl eingekreist ist.",
-     "Jede Punktzahl hat einen Beleg.",
-     "Prüfbogen"
+     "Ausprobieren, Punkte geben, Beweis zeichnen",
+     "Vierergruppe mit Rollenkarten",
+     "Prüfbogen, Punktekarten, Perspektivkarte",
+     "Fertig, wenn zu jeder Frage ein Beweis und eine Punktzahl da sind.",
+     "Jede Punktzahl hat einen Beweis.",
+     "Prüfbogen „Schulhof-Check“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nutzt die Punktekarten zum Zeigen und zeichnet zu jeder Frage ein Bild als Beweis."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft zusätzlich mit der Perspektivkarte: Kommt ein Rollstuhl hin? Findet ein Kleinkind etwas? Das Ergebnis steht bei Aufgabe 2 auf dem Bogen."
+     }
     ]
    },
    {
@@ -234,15 +265,20 @@
      4
     ],
     "lehrer": "Fragt: „Was ist an eurem Ort die eine wichtigste Verbesserung?“ und „Wer kann darüber entscheiden?“\nSammelt: Schulleitung, Hausmeister, Schulträger der Gemeinde, Kinder selbst (zum Beispiel Regeln für die Spielzeiten).\nTeilt je Gruppe ein Vorschlagsblatt aus und stellt die Prüffrage an die Tafel: Nützt das auch anderen Kindern?\nLiest nach 15 Minuten mit den Gruppen quer: Jede Gruppe liest ihren Vorschlag der Partnergruppe vom selben Ort vor.",
-    "kinder": "Wählen eine Verbesserung und stimmen ab, wenn sie sich nicht einigen.\nÜberlegen, wer zuständig ist.\nBasis füllt die Satzanfänge aus und zeichnet, Erweitert schreibt die Begründung und prüft den Vorschlag für Rollstuhl und Kleinkind.\nLesen vor, die Partnergruppe nennt ein Lob und eine Frage. Die Gruppe verbessert.",
+    "kinder": "Wählen eine Verbesserung und stimmen ab, wenn sie sich nicht einigen.\nÜberlegen, wer zuständig ist.\nTeilen sich die Arbeit: ein Kind schreibt, eines zeichnet, eines prüft die Frage „Nützt das auch anderen?“, eines liest vor.\nLesen vor, die Partnergruppe nennt ein Lob und eine Frage. Die Gruppe verbessert.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Prüffrage für die Tafel"
+     },
+     {
       "typ": "frei",
-      "name": "je Gruppe ein Vorschlagsblatt"
+      "name": "je Gruppe 1 Vorschlagsblatt"
      }
     ],
     "kommentar": "Aus dem Urteil wird Beteiligung. Die Frage nach der Zuständigkeit verhindert Wunschzettel ohne Empfänger, die Gegenlesung sichert Verständlichkeit.",
@@ -254,6 +290,16 @@
      "Fertig, wenn Vorschlag, Grund, Empfänger und Zeichnung auf dem Blatt stehen.",
      "Partnergruppe fragt nach, ob man den Vorschlag versteht.",
      "Vorschlagsblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spricht und schreibt mit den drei Satzanfängen („Wir schlagen vor“, „weil“, „Entscheiden kann“) und zeichnet, wie es aussehen soll."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Formuliert die Begründung aus dem Prüfbogen und prüft den Vorschlag für ein Kind im Rollstuhl und ein Kleinkind (Aufgabe 4)."
+     }
     ]
    },
    {
@@ -276,15 +322,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "die Vorschlagsblätter"
+      "name": "die sechs Vorschlagsblätter"
      }
     ],
     "kommentar": "Beteiligung ohne Rückmeldung enttäuscht. Die Kinder klären, was Mitbestimmen heißt und was nicht, und kennen den nächsten Schritt."
    }
   ],
-  "material": "Je Kind: Prüfbogen „Schulhof-Check“, Stift, Klemmbrett oder feste Unterlage\nJe Gruppe (6 Gruppen): 1 Blatt „Unser Vorschlag“\nFür Basis-Kinder: neben jede Prüffrage ein gezeichnetes Bildzeichen geklebt (Weg, zwei verschiedene Kinder, Bank), dazu eine Gesichterkarte: froh = 2, mittel = 1, traurig = 0\nPerspektivkarten (Erweitert), 6 Stück: „Du sitzt im Rollstuhl. Kommst du hin? Kommst du ran?“ auf der Rückseite „Du bist drei Jahre alt. Was findest du hier? Was ist zu hoch?“\nZwei große Karten: „spielen und sich erholen“ und „mitreden bei allem, was mich betrifft“, daneben je ein Bildzeichen (Ball, Sprechblase)\nSkizze des Schulhofs mit drei Orten A, B, C, Tafeltabelle, Timer\nVorher: Schulleitung fragen, ob sie die Vorschläge annimmt und bis wann sie antwortet. Drei Orte wählen, die man von einem Platz aus sieht. Hofzeit so legen, dass keine andere Klasse Pause hat.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht: Ob Kinder an einem Ort ihr Recht auf Spiel und Erholung leben können, lässt sich prüfen, und sie dürfen dazu ihre Meinung sagen.\n– Wunsch und Recht zu unterscheiden war Thema der anderen Beispielstunde.\n– Ein Recht auf Mitreden ist kein Recht, alles zu bekommen.\nAblauf draußen\n– Regeln: Am eigenen Ort bleiben, nicht klettern, was nicht erlaubt ist, beim Zeichen kommen.\n– Alle drei Orte bleiben im Blick der Lehrkraft. Ein Spielplatz außerhalb der Schule nur mit zweiter Aufsichtsperson und nach den Regeln der Schule.\n– Bei Regen: Pausenhalle, Flur mit Sitzecke und Klassenraum als Orte A, B, C.\nErwartete Urteile\n– Hängt vom Hof ab. Wichtig ist der Grund, nicht die Punktzahl.\n– Lösungssatz Vorschlag zum Beispiel: „Wir schlagen vor, eine zweite Bank in den Schatten zu stellen, weil man sich sonst nicht ausruhen kann. Das entscheidet die Schulleitung.“\nDifferenzierung\n– Basis: Bildzeichen zu den drei Fragen und eine Gesichterkarte zum Zeigen, Vorschlag mit Satzanfängen und Zeichnung.\n– Erweitert: Perspektivkarte draußen, Sternaufgabe auf dem Bogen, beim Vorschlag Begründung und Prüfung für andere Kinder.\n– Alle prüfen, geben Punkte und stimmen ab.\nSensibel umgehen\n– Beim Perspektivwechsel wird nicht vorgespielt, wie ein Kind mit Behinderung ist. Es geht um Wege, Stufen und Erreichbarkeit. Kinder mit Behinderung in der Klasse entscheiden selbst, ob sie davon erzählen.\nSicherheit\n– Aufsichtspflicht: Vor dem Lerngang zählen, nach dem Lerngang wieder. Erste-Hilfe-Tasche mitnehmen.\nWenn die Zeit knapp wird\n– Nur zwei Orte mit je drei Gruppen prüfen. Die Vorschläge nur als Zeichnung mit einem Satz.",
-  "sachanalyse": "Rechte hinter dem Check\n– Kinder haben das Recht, zu spielen, sich zu erholen und künstlerisch tätig zu sein [[mkr 2]]\n– Kinder dürfen bei allen Fragen, die sie betreffen, sich informieren, mitbestimmen und sagen, was sie denken [[mkr 2]]\n– Kinder mit Behinderung haben das Recht auf besondere Fürsorge und Förderung, damit sie aktiv am Leben teilnehmen können [[mkr 2]]\nOrte prüfen und mitreden\n– Beim Kinderstadtplan tragen Kinder Spielplätze, Bolz- und Sportplätze und Schulwege ein und fragen, wie kinderfreundlich die Gemeinde ist [[mkr 10]]\n– Dabei wird auch gefragt, ob die Schulwege sicher sind und ob Kinder gefragt werden [[mkr 10]]\n– Mitbestimmen lässt sich auch im Klassenrat [[mkr 9]]\nGerechtigkeit bei Unterschieden\n– Befragte Kinder und Jugendliche nannten als Maßstäbe, was jemand braucht, dass alle gleich behandelt werden und was jemand geleistet hat [[biethand18 285]]\n– Manche Vorteile und Nachteile hängen an Dingen, für die niemand etwas kann, etwa einer Behinderung, andere lassen sich ändern [[kleepar20 162]]",
+  "material": "6 Klemmbretter oder feste Unterlagen je Gruppe, für jedes Kind 1 Stift\nTafel mit Skizze des Schulhofs, Tafeltabelle, Timer\nErste-Hilfe-Tasche",
+  "notizen": "Plan B\n– Regen: Pausenhalle, Flur mit Sitzecke und Klassenraum als Orte A, B, C.\n– Zeit knapp: nur zwei Orte mit je drei Gruppen, Vorschlag als Zeichnung mit einem Satz.\nErwartete Ergebnisse\n– Die Urteile hängen vom Hof ab. Es zählt der Grund, nicht die Punktzahl.\n– Zum Beispiel: „Wir schlagen vor, eine zweite Bank in den Schatten zu stellen, weil man sich sonst nicht ausruhen kann. Das entscheidet die Schulleitung.“\nOrganisation und Sicherheit\n– Am eigenen Ort bleiben, nichts Verbotenes erklettern, beim Zeichen kommen.\n– Vor und nach dem Lerngang zählen. Orte außerhalb der Schule nur mit zweiter Aufsicht.\nSensibel umgehen\n– Beim Perspektivwechsel wird nichts vorgespielt. Es geht um Wege, Stufen und Erreichbarkeit. Kinder mit Behinderung entscheiden selbst, ob sie davon erzählen.",
+  "sachanalyse": "Rechte hinter dem Check\n– Kinder haben das Recht, zu spielen, sich zu erholen und künstlerisch tätig zu sein [[mkr 2]]\n– Kinder dürfen bei allen Fragen, die sie betreffen, sich informieren, mitbestimmen und sagen, was sie denken [[mkr 2]]\n– Kinder mit Behinderung haben das Recht auf besondere Fürsorge und Förderung, damit sie aktiv am Leben teilnehmen können [[mkr 2]]\nOrte prüfen und mitreden\n– Beim Kinderstadtplan tragen Kinder Spielplätze, Bolz- und Sportplätze und Schulwege ein und fragen, wie kinderfreundlich die Gemeinde ist [[mkr 10]]\n– Dabei wird auch gefragt, ob die Schulwege sicher sind und ob Kinder gefragt werden [[mkr 10]]\n– Mitbestimmen lässt sich auch im Klassenrat [[mkr 9]]\nGerechtigkeit bei Unterschieden\n– Befragte Kinder und Jugendliche nannten als Maßstäbe, was jemand braucht, dass alle gleich behandelt werden und was jemand geleistet hat [[biethand18 285]]\n– Bei sozialer Ungleichheit spielen Dinge eine Rolle, für die niemand etwas kann, etwa eine Behinderung, und Dinge, die sich ändern lassen, etwa Bildung oder Beruf [[kleepar20 162]]",
   "lernvoraussetzungen": "Die Kinder haben Kinderrechte schon einmal kennengelernt und können in einer Gruppe arbeiten, abstimmen und kurze Sätze schreiben. Einen Ort nach eigenen Fragen zu prüfen und das Urteil gegenüber anderen zu vertreten, ist für viele neu.",
   "lv": {
    "vw": [
@@ -356,7 +402,209 @@
    "Der Schüler kann vor dem Lerngang an den Rechten auf Spiel und Mitbestimmung nachvollziehbar mit eigenen Worten erklären, warum Kinder bei ihrem Schulhof mitreden dürfen.",
    "Der Schüler kann im Vergleich zweier Gruppen, die denselben Ort geprüft haben, sachlich das eigene Urteil begründen.",
    "Der Schüler kann in der Gruppe auf dem Vorschlagsblatt verständlich und umsetzbar einen Vorschlag an eine zuständige Stelle formulieren."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Schulleitung fragt zurück",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Rollenspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Spielt die Schulleitung und legt jeder Gruppe eine Rückfrage hin: „Was kostet das?“ „Wer kümmert sich darum?“ „Wem nimmt es Platz weg?“\nSagt: „Antwortet in zwei Sätzen. Ändert euren Vorschlag, wenn die Antwort euch nicht überzeugt.“",
+   "kinder": "Lesen die Rückfrage, überlegen gemeinsam und antworten, zum Beispiel: „Die Bank nimmt wenig Platz weg, weil sie an der Mauer steht.“\nErgänzen oder ändern den Vorschlag.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k7",
+     "name": "Rückfragen der Schulleitung"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gegenlesung früh fertig ist. Ein Vorschlag wird erst stark, wenn er einem Einwand standhält. Das Ziel der Stunde ist auch ohne die Rückfrage erreicht."
+  },
+  "vorher": [
+   {
+    "t": "Schulleitung fragen, ob sie die Vorschläge annimmt und bis wann sie antwortet",
+    "tage": 7
+   },
+   {
+    "t": "Drei Orte wählen, die man von einem Platz aus sieht, Skizze vorbereiten, Hofzeit ohne andere Pause klären",
+    "tage": 3
+   },
+   {
+    "t": "Prüfbogen je Kind und je Gruppe ein Vorschlagsblatt kopieren, Karten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rechtekarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "spielen und sich erholen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "mitreden bei allem, was mich betrifft",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Prüffragen für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kommt man sicher hin?",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Ist für alle etwas da?",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "Kann man sich ausruhen?",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten für draußen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Vorleser: liest die Frage",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Zeitwache: schaut zur Uhr",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Weg-Prüfer: geht den Weg",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Spiel-Prüfer: probiert aus",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Punktekarten (Basis)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "2 = ja",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "1 = teils",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "0 = nein",
+      "r": "",
+      "bild": "zeichen:schlecht"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Perspektivkarten (Erweitert)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Du sitzt im Rollstuhl. Kommst du hin? Kommst du ran?",
+      "r": ""
+     },
+     {
+      "v": "Du bist drei Jahre alt. Was findest du hier? Was ist zu hoch?",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild Vorschlagswerkstatt",
+    "art": "text",
+    "text": "Nützt das auch anderen Kindern?\n\nWir schlagen vor, …\n… weil …\nEntscheiden kann das …\n\nSchulleitung · Hausmeister · Gemeinde · wir Kinder selbst"
+   },
+   {
+    "id": "k7",
+    "name": "Rückfragen der Schulleitung",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Was kostet das?",
+      "r": ""
+     },
+     {
+      "v": "Wer kümmert sich darum?",
+      "r": ""
+     },
+     {
+      "v": "Wem nimmt es Platz weg?",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Ein einzelner Ort auf dem Schulhof steht für alle Räume, die Erwachsene für Kinder planen. An ihm lässt sich zeigen, dass ein Recht wie Spielen eine überprüfbare Seite hat: Man kommt hin oder nicht, es gibt etwas für verschiedene Kinder oder nicht.",
+   "gegenwart": "Den Hof nutzen Viertklässlerinnen und Viertklässler jeden Tag, sie kennen Lieblingsplätze und Ärgerstellen genau. Gefragt, wie er sein soll, werden sie selten. Hier haben sie mehr Wissen als die Erwachsenen und bekommen einen Weg, es vorzubringen.",
+   "zukunft": "Prüfen, begründen, Zuständige finden und einen Vorschlag einreichen ist der Ablauf jeder Beteiligung, vom Klassenrat bis zur Gemeinde. Die Kinder können ihn später auf Schulweg oder Spielplatz übertragen und dabei mit Ablehnung rechnen.",
+   "struktur": "Ob ein Ort ein Recht erfüllt, hängt davon ab, wer ihn nutzt. Eine Stufe stört ein Kind, das rennt, wenig, ein Kind im Rollstuhl sehr. Urteile werden vergleichbar durch gemeinsame Fragen und eine Punkteregel. Mitreden heißt gehört werden, nicht alles bekommen.",
+   "zugang": "Die erfundene Ansage, der Hof werde ohne Rückfrage umgebaut, lässt das Recht auf Mitreden als Verlust spüren. Danach wird draußen mit dem eigenen Körper geprüft. Dass zwei Gruppen denselben Ort verschieden bewerten, macht das Urteil fragwürdig.",
+   "bildung": "Die Kinder erleben, dass ihre Wahrnehmung eines Ortes etwas zählt, wenn sie begründet ist, und dass sie nicht für alle spricht. Ziel ist, das eigene Interesse vertreten und dabei Kinder mitdenken zu können, denen derselbe Ort nicht offensteht.",
+   "reduktion": "Aus der Konvention werden nur Spiel und Mitbestimmung genutzt. Drei Prüffragen ersetzen eine ganze Raumanalyse, Kosten, Vorschriften und Zuständigkeiten im Detail bleiben weg. Die Punkte 0 bis 2 sind grob, reichen aber, um Unterschiede sichtbar zu machen.",
+   "lernaufgabe": "„Prüft euren Ort: Kommt man sicher hin, ist für verschiedene Kinder etwas da, kann man sich ausruhen? Macht dann der Schulleitung einen begründeten Vorschlag.“ Die Aufgabe hat einen wirklichen Empfänger und verlangt Erkunden, Urteilen und Entscheiden.",
+   "methodik": "Die Fragen werden vor dem Hinausgehen aus den Ideen der Kinder gebildet, damit draußen alle dasselbe prüfen. Jeder Ort bekommt zwei Gruppen, weil erst der Unterschied ein Gespräch nötig macht. Ein Fragebogen am Platz würde nur Erinnerung abfragen. Die Frage nach der Zuständigkeit steht vor dem Schreiben, damit kein Wunschzettel entsteht.",
+   "diff": "Alle prüfen, geben Punkte und stimmen ab. Basis: Punktekarten, Zeichnung als Beweis, drei Satzanfänge. Erweitert: Perspektivkarte draußen, Begründung und Prüfung für andere Kinder. Die Lehrkraft entscheidet am Ort: Wer die Frage nicht in eigenen Worten wiederholen kann, bekommt die Punktekarten und ein Beispiel.",
+   "schwierig": "„Mir gefällt es, also ist es für alle gut“: nach einem Kind fragen, das nicht klettern kann. Die lauteste Stimme bestimmt die Punkte: erst zeigen alle gleichzeitig mit den Fingern. Unrealistische Wünsche wie ein Schwimmbad: fragen, wer das entscheidet und was davon jetzt ginge.",
+   "momente": "Am Ort: Nennt das Kind etwas Sichtbares als Beweis oder nur ein Gefühl? In der Urteilsrunde: Ändert oder hält es seine Punktzahl mit einem Grund? Beim Vorschlag: Denkt es von selbst an ein Kind, für das der Ort anders ist?"
+  }
  },
  "blaetter": [
   {
@@ -365,7 +613,8 @@
    "s": {
     "titel": "Schulhof-Check: Unser Ort ____",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -433,7 +682,8 @@
    "s": {
     "titel": "Unser Vorschlag für den Schulhof",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

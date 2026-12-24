@@ -109,7 +109,7 @@
     "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
     "diff": {
      "an": true,
-     "basis": "mit dem Satzanfang „Gut war …“ und einem Smiley",
+     "basis": "mit einem Kreuz auf dem Bogen und dem Satzanfang „Gut war …“",
      "erw": "mit dem Satzanfang „Gut war … Noch besser wäre …“"
     }
    }
@@ -133,15 +133,17 @@
     "kinder": "Hören zu und vergleichen die beiden Vorträge.\nNennen die Unterschiede: „Beim zweiten Mal warst du wütend“, „Du hast am Punkt angehalten“.\nProbieren „Halt!“ auf drei Arten.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Satzstreifen mit den Sätzen der Maus"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Sätze der Maus"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit Stimm-Werkzeugen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stimm-Werkzeuge"
      }
     ],
-    "kommentar": "Der direkte Vergleich macht hörbar, was Betonung für das Verstehen bedeutet. Leseanfänger lesen oft eintönig Wort für Wort [[lsb 9]].",
+    "kommentar": "Der direkte Vergleich macht hörbar, was Betonung für das Verstehen ausmacht, bevor die Kinder selbst üben.",
     "kommentarAp": "Das Spielen von Stimmen weckt Lust. Niemand muss zuerst allein vor allen lesen."
    },
    {
@@ -159,7 +161,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Teilt das Skript aus und liest den ganzen Text einmal als Modell vor, die Kinder lesen mit dem Finger mit.\nZeigt an einem Satz die Zeichen: Strich nach dem Satz für die Pause, Unterstreichen für das betonte Wort.\nFragt: „Wo würdet ihr bei ‚Klein, aber hungrig!‘ betonen?“\nVerteilt die Rollen in Vierergruppen: Die Sterne zeigen, wie lang die Sätze sind.",
+    "lehrer": "Teilt das Skript aus und liest den ganzen Text einmal als Modell vor, die Kinder lesen mit dem Finger mit.\nZeigt an einem Satz die Zeichen: senkrechter Strich für die Pause, Linie unter das betonte Wort.\nFragt: „Wo würdet ihr bei ‚Klein, aber hungrig!‘ betonen?“\nBildet Vierergruppen und lässt die Rollen verteilen: Die Sterne zeigen, wie lang die Sätze sind.",
     "kinder": "Lesen leise mit und suchen ihre Rolle.\nMarkieren an einem Beispielsatz zu zweit und begründen ihre Wahl.\nWählen in der Gruppe eine Rolle aus: ein, zwei oder drei Sterne.",
     "medien": [
      {
@@ -172,7 +174,7 @@
       "name": "Gruppen bilden"
      }
     ],
-    "kommentar": "Das Modell der Lehrkraft zeigt den Klang, bevor die Kinder üben. Die Zeichen machen die Sprechweise sichtbar und wiederholbar [[spin10 197–198]].",
+    "kommentar": "Das Vorbild gibt den Klang des ganzen Stücks, die zwei Zeichen halten eine Entscheidung fest, die man beim nächsten Lesen wiederfindet.",
     "kommentarAp": "Die Sterne lassen die Kinder selbst wählen. Wer sich unsicher fühlt, nimmt ohne Erklärung die kurze Rolle."
    },
    {
@@ -191,8 +193,8 @@
      1,
      2
     ],
-    "lehrer": "Erklärt die Schritte auf dem Übepass: allein halblaut lesen, dann mit dem Partnerkind gleichzeitig wie zwei Lautsprecher.\nStellt den Lautstärke-Anzeiger auf Flüsterton.\nLiest bei unsicheren Kindern leise mit und fragt: „Wo machst du eine Pause? Zeig es mir.“",
-    "kinder": "Lesen die eigene Rolle drei- bis viermal halblaut und markieren Pause und betonte Wörter.\nLesen dann zu zweit gleichzeitig und helfen sich beim Stocken.\nHaken die Schritte auf dem Übepass ab.",
+    "lehrer": "Sagt: „Sucht euch ein Kind aus einer anderen Gruppe, das dieselbe Rolle hat.“\nErklärt die Schritte auf dem Übepass: allein halblaut lesen, dann zu zweit gleichzeitig wie zwei Lautsprecher.\nStellt den Lautstärke-Anzeiger auf Flüsterton.\nLiest bei unsicheren Kindern leise mit und fragt: „Wo machst du eine Pause? Zeig es mir.“",
+    "kinder": "Finden ihr Rollenkind: Maus zu Maus, Igel zu Igel, Erzähler zu Erzähler.\nLesen die eigene Rolle drei- bis viermal halblaut und markieren Pause und betonte Wörter.\nLesen dann zu zweit gleichzeitig und helfen sich beim Stocken.\nHaken die Schritte auf dem Übepass ab.",
     "medien": [
      {
       "typ": "blatt",
@@ -213,16 +215,26 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Wiederholtes halblautes Lesen mit Partner gehört zu den Lautleseverfahren, die Genauigkeit und Tempo fördern [[lsb 11]] [[lsb lsb:2]].",
+    "kommentar": "Zwei Kinder mit derselben Rolle können wirklich gleichzeitig lesen. Wer stockt, hört die andere Stimme und kommt wieder hinein.",
     "kommentarAp": "Die Partnerin oder der Partner ist Helfer, kein Prüfer. Gleichzeitiges Lesen nimmt die Angst vor Fehlern.",
     "auftrag": [
      "18 Minuten",
-     "Lies deine Rolle drei- bis viermal halblaut, markiere sie und lies dann mit dem Partnerkind.",
-     "Allein, dann zu zweit",
+     "Lies deine Rolle drei- bis viermal halblaut, markiere sie und lies dann mit deinem Rollenkind.",
+     "Allein, dann zu zweit mit derselben Rolle",
      "Zeichen an der Tafel, Vorsprechen durch die Lehrkraft",
      "Fertig, wenn alle Schritte bis zum Gleichklang abgehakt sind.",
-     "Das Partnerkind hört, ob die Zeichen zu hören sind.",
+     "Das Rollenkind hört, ob die Zeichen zu hören sind.",
      "Skript und Übepass"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Maus (ein Stern): liest mit dem Finger, setzt Striche für die Pause und unterstreicht, was laut sein soll."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Igel und Erzähler (zwei und drei Sterne): wählen zusätzlich eine Sprechweise wie frech oder geheimnisvoll und schreiben sie klein an den Rand."
+     }
     ]
    },
    {
@@ -239,7 +251,7 @@
     "lehrer": "Lässt alle aufstehen und ruft: „Sag Halt wie eine winzige Maus! Wie ein müder Igel! Wie ein Riese!“",
     "kinder": "Stehen auf, sprechen und bewegen sich passend dazu.\nSchütteln Arme und Schultern aus.",
     "medien": [],
-    "kommentar": "Die Pause lockert und lädt die Stimme neu auf. Sie greift das Ziel der Stunde auf.",
+    "kommentar": "Die Stimme wird an drei Figuren ausprobiert, ohne dass Text gelesen werden muss. So ist sie für die Proben gelockert.",
     "kommentarAp": "Alle machen gleichzeitig mit, niemand steht allein im Mittelpunkt."
    },
    {
@@ -273,7 +285,7 @@
       "name": "roter Apfel oder roter Ball als Requisite"
      }
     ],
-    "kommentar": "Im Lesetheater wird mehrfach gelesen, ohne dass es eintönig wird, und die Gruppe übt bis zum gemeinsamen Vortrag [[lsb lsb:7]].",
+    "kommentar": "Im Zusammenspiel wird derselbe Text noch mehrmals gelesen, nun mit Einsätzen. Die Kinder hören, ob ihre Stimme zur Antwort der anderen Figur passt.",
     "kommentarAp": "Jedes Kind trägt Verantwortung für eine Figur. Die Gruppe lobt, bevor sie verbessert.",
     "auftrag": [
      "18 Minuten",
@@ -300,8 +312,8 @@
      3,
      4
     ],
-    "lehrer": "Lädt zwei bis drei Gruppen nach vorn und vereinbart: Zuhören ohne Zwischenrufe.\nGibt jeder Zuhörergruppe einen Auftrag: Maus, Igel, Erzähler.\nFragt nach jedem Vortrag: „Woran habt ihr gehört, wie sich die Maus fühlt?“",
-    "kinder": "Lesen ihr Theater vor.\nHören auf eine Figur und geben eine Rückmeldung mit dem Satzanfang.\nÜbrige Gruppen lesen später oder in der nächsten Stunde.",
+    "lehrer": "Setzt je zwei Gruppen zusammen. „Erst liest die eine Gruppe, die andere hört. Dann tauscht ihr.“ Jedes zuhörende Kind achtet auf eine Figur.\nLädt danach ein bis zwei Gruppen ein, die möchten, vor der ganzen Klasse zu lesen.\nFragt: „Woran habt ihr gehört, wie sich die Maus fühlt?“",
+    "kinder": "Lesen ihr Theater der Nachbargruppe vor. Die Zuhörenden sagen mit „Gut war …“, was sie bei ihrer Figur gehört haben.\nWer mag, liest mit der Gruppe vor der Klasse.\nAntworten, zum Beispiel „Bei ‚Halt!‘ war die Stimme ganz hoch und laut.“",
     "medien": [
      {
       "typ": "blatt",
@@ -316,7 +328,7 @@
       "name": "roter Apfel oder roter Ball"
      }
     ],
-    "kommentar": "Ein Publikum gibt dem Üben einen Sinn. Zuhöraufträge halten die ganze Klasse beteiligt.",
+    "kommentar": "Jede Gruppe bekommt Zuhörende, ohne dass alle nacheinander vor der Klasse stehen. Der Figurenauftrag lenkt das Hören auf die Stimme.",
     "kommentarAp": "Vortragen ist freiwillig. Auch eine Gruppe, die nur eine Szene zeigt, bekommt Applaus."
    },
    {
@@ -338,20 +350,21 @@
     "kinder": "Nennen ein Werkzeug und eine Stelle.\nVergleichen den Klang mit dem Anfang.\nSchätzen sich ein und sagen, was sie beim nächsten Mal üben.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafel mit Stimm-Werkzeugen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stimm-Werkzeuge"
      },
      {
       "typ": "blatt",
       "ref": "b2"
      }
     ],
-    "kommentar": "Der Vergleich mit dem Anfang macht den Zuwachs hörbar. Das eigene Ziel für das nächste Mal unterstützt das Weiterüben.",
+    "kommentar": "Derselbe Satz wie zu Beginn macht den Zuwachs hörbar. Jedes Kind nennt ein Werkzeug und eine Stelle und hat so ein Ziel fürs Weiterüben.",
     "kommentarAp": "Jedes Kind nennt nur, was es selbst gelernt hat. Ein Stimm-Wort genügt."
    }
   ],
-  "material": "Für jedes Kind: Skript „Der Apfel unter dem Baum“ und Übepass mit Rückmeldebogen, ein Bleistift\nFür die Lehrkraft: Satzstreifen mit den Sätzen der Maus, Tafel mit den Stimm-Werkzeugen, roter Apfel oder roter Ball\nWerkzeuge der App: Gruppen bilden, Lautstärke, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein kurzer Text wird mehrfach gelesen, jedes Mal mit einem neuen Ziel: erst genau, dann mit Pause, dann mit Stimme.\n– Vorher klären, welche Kinder sich vor Publikum fürchten, und ihnen eine kurze Rolle oder eine kleine Zuhörergruppe geben.\n\nDifferenzierung\n– Basis: Rolle Maus (ein Stern), Mitlesen mit dem Finger, Zeichen nur für Pause und laut.\n– Erweitert: Rollen der Erzähler (drei Sterne), zusätzlich Mimik, Gestik und Blick ins Publikum.\n– Sprache: Die Wörter raschelt, hungrig, zuerst, rollt vorher mit Geste zeigen.\n– Lesetandems so bilden, dass ein sichereres Kind ein unsicheres begleitet.\n\nWenn die Zeit knapp wird\n– Nur eine Gruppe trägt vor, die anderen lesen am nächsten Tag. Die Probe dauert dann nur einen Durchgang.",
+  "material": "24 Skripte „Der Apfel unter dem Baum“ und 24 Übepässe, Bleistifte\n1 roter Apfel oder roter Ball\nTimer, Lautstärke-Anzeige",
+  "notizen": "Plan B\n– Zeit knapp: Jede Gruppe liest nur den Nachbarn vor, das Vorlesen vor der Klasse entfällt.\n– Kind fehlt: Die Lehrkraft oder ein Kind aus der Gruppe übernimmt die zweite Erzählerrolle.\nErwartete Ergebnisse\n– Pause nach den Sätzen, betontes „Halt!“, hörbarer Unterschied zwischen Igel und Maus.\nOrganisation\n– Vorher überlegen, wer sich vor Zuhörenden fürchtet. Diese Kinder bekommen die Maus und eine freundliche Nachbargruppe.\n– Sprache: raschelt, hungrig, guckt und davon vorher mit Gesten zeigen.",
   "sachanalyse": "Flüssig lesen\n– Flüssiges Lesen heißt, automatisiert, schnell, korrekt und gestaltend zu lesen, es hat eine Brückenfunktion zum Leseverstehen [[lsb 7]]\n– Leseflüssigkeit umfasst Lesegeschwindigkeit, Genauigkeit, Automatisierung und Prosodie [[lsb 7]]\n– Prosodie meint betontes und sinngestaltendes Lesen mit Tonhöhe, Satzmelodie, Tempo und Pausen [[lsb 9]]\n– Leseanfänger lesen oft monoton Wort für Wort und finden keine Sinneinheiten [[lsb 9]]\nÜben\n– In Lautleseverfahren lesen Kinder Texte halblaut und mehrfach, meist gemeinsam [[lsb 11]]\n– Beim Mono- und Stereolesen lesen Kinder erst allein, dann im Gleichklang, geben Rückmeldung und bereiten den Vortrag vor [[lsb lsb:2]]\n– Verfahren mit festen Abläufen können Kinder zunehmend selbstständig durchführen [[lsb 22]]\n– Lautleseverfahren wirken besser, wenn die Textschwierigkeit zum Kind passt [[lsb 15]]\nVorlesen und Lesetheater\n– Unvorbereitetes Reihum-Lesen bringt wenig, besser ist vorbereitetes Vorlesen mit Zeichen für Betonung und Pausen [[spin10 197–198]]\n– Beim szenischen Lesen teilen sich Kinder einen Text und setzen Stimme, Mimik und Gestik ein, das entlastet viele gegenüber dem Einzelvortrag [[spin10 200]]\n– Im Lesetheater liest die Gruppe mehrfach, gibt sich Rückmeldung und übt, bis alle dem Vortrag zustimmen [[lsb lsb:7]]",
   "lernvoraussetzungen": "Die Kinder können kurze Sätze erlesen, kennen Punkt, Fragezeichen und Ausrufezeichen und haben in kleinen Gruppen schon zusammengearbeitet. Betontes Vorlesen ist noch ungeübt.",
   "lv": {
@@ -426,7 +439,95 @@
    "Die Schülerinnen und Schüler können mit Hilfe der Zeichen für Pause und Betonung an passenden Stellen die eigene Rolle kennzeichnen.",
    "Die Schülerinnen und Schüler können beim Lesetheater in der Gruppe mit passender Stimme und deutlich die eigene Rolle vortragen.",
    "Die Schülerinnen und Schüler können mit Hilfe des Rückmeldebogens freundlich und genau einem Kind eine Rückmeldung zum Vorlesen geben."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Sätze der Maus",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Halt! Der Apfel gehört mir!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Klein, aber hungrig!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nein, du zuerst!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wir suchen ihn zusammen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild Stimm-Werkzeuge",
+    "art": "text",
+    "text": "Unsere Stimm-Werkzeuge\n\nPause      |\nbetont     ____\nlaut       leise\nhoch       tief\nschnell    langsam\n\nGut war …\nNoch besser wäre …"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Skript und Übepass für 24 Kinder drucken",
+    "tage": 1
+   },
+   {
+    "t": "Satzstreifen drucken und schneiden, das Stimmen-Beispiel zweimal üben",
+    "tage": 1
+   },
+   {
+    "t": "Vierergruppen und eine Reserve-Rolle für fehlende Kinder planen",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stimmungen raten",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Vorlesen"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Lies einen Satz aus deiner Rolle heimlich ängstlich, wütend oder müde. Dein Partnerkind rät und sagt, woran es das gehört hat.“\nFragt danach: „Welche Stimmung passt wirklich zu dem Satz?“",
+   "kinder": "Lesen denselben Satz in einer gewählten Stimmung, raten und begründen, zum Beispiel „Müde, weil du langsam warst.“\nEntscheiden, welche Stimmung zur Stelle im Stück passt.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Gruppen früh fertig sind. Die Kinder trennen Stimmmittel und Stimmung und prüfen, was zum Text passt."
+  },
+  "dida": {
+   "exemplar": "Ein Streit zwischen Igel und Maus lässt sich nur verstehen, wenn man hört, wer spricht und in welcher Laune. An diesem kurzen Stück erfahren die Kinder, dass Betonung und Pause zum Sinn eines Textes gehören. Das gilt bei jedem Dialog, den sie später lesen.",
+   "gegenwart": "Zweitklässler haben das Erlesen gerade so weit, dass viele noch Wort an Wort reihen. Sie kennen aber aus dem Spiel mit Figuren und aus Hörgeschichten genau, wie eine freche oder ängstliche Stimme klingt. Die Stunde holt dieses Können in das Lesen hinein.",
+   "zukunft": "Flüssiges, sinngestaltendes Lesen ist die Grundlage dafür, ab Klasse 3 längere Texte zu verstehen und für andere vorzulesen. Die Zeichen für Pause und Betonung werden später beim Vortrag von Gedichten und bei eigenen Referaten wieder gebraucht.",
+   "struktur": "Die Satzzeichen geben Hinweise auf Pause und Stimme, der Inhalt entscheidet über die Betonung. Erst wenn die Wörter ohne großes Stocken gelingen, ist Aufmerksamkeit für den Ausdruck frei. Umgekehrt zeigt die Betonung, ob der Satz verstanden ist.",
+   "zugang": "Die zwei Arten, denselben Satz der Maus zu lesen, fragen von selbst: Warum klingt nur eine wie eine Maus? Der Apfel in der Hand macht klar, worum gestritten wird. Die kurzen Ausrufe laden zum Nachsprechen ein, bevor jemand einen langen Satz lesen muss.",
+   "reduktion": "Von der Gestaltung werden Pause, betontes Wort und Figurenstimme geübt, Satzmelodie und Blick bleiben Zugabe. Der Text ist als Gespräch geschrieben, damit die Rollen klar sind. Dass ein Strich immer eine Pause und ein unterstrichenes Wort immer laut bedeutet, ist vereinfacht: Betonen kann man auch durch langsames oder leises Sprechen, was die Sicheren ausprobieren.",
+   "methodik": "Vor der Probe in der Rollengruppe üben die Kinder mit einem Kind, das dieselben Sätze hat. Würden sie gleich zu viert beginnen, läse jedes nur wenige Zeilen und wartete sonst. Geprobt wird als Lesetheater ohne Auswendiglernen, weil das Lesen geübt werden soll.",
+   "diff": "Alle üben eine Rolle, markieren sie und lesen sie der Nachbargruppe vor. Die Maus hat kurze Sätze, der Igel mittlere, die Erzähler lange. Die Lehrkraft hört in der Einzelphase jede Rolle einmal und tauscht, wenn ein Kind nach zwei Durchgängen noch bei jedem Wort stockt oder ein kurzer Text ohne jede Mühe gelingt.",
+   "schwierig": "Kinder lesen mit Stimme, aber zu schnell; die Lehrkraft zählt beim Strich leise bis zwei. Beim Gleichklang läuft ein Kind davon; beide legen den Finger unter dieselbe Zeile. In der Gruppe wird der Einsatz verpasst; alle zeigen beim Zuhören mit dem Finger auf die Sprecherspalte."
+  }
  },
  "blaetter": [
   {
@@ -435,7 +536,8 @@
    "s": {
     "titel": "Der Apfel unter dem Baum",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -500,7 +602,7 @@
      "zl": 14,
      "sp": 2,
      "kopf": true,
-     "zh": 9,
+     "zh": 13,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
@@ -516,7 +618,8 @@
    "s": {
     "titel": "Mein Übepass",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -588,10 +691,10 @@
      "anw": "Rückmeldung: Mein Partnerkind kreuzt an."
     },
     {
-     "anw": "Das war gut. Das übe ich noch.",
+     "anw": "Schreibe auf: Das war gut. Das übe ich noch.",
      "loesung": "Zum Beispiel: Du hast laut „Halt!“ gerufen. Ich übe die Pause nach dem Punkt.",
      "niveau": 0,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

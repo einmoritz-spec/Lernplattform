@@ -120,7 +120,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "12 Monatsschilder, große Karte mit Fragezeichen"
+      "name": "große Karte mit Fragezeichen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Monatsschilder"
      }
     ],
     "kommentar": "Das Durcheinander macht den Zweck der Ordnung spürbar. Die Kinder dürfen mit dem eigenen Monat beginnen, den viele schon kennen."
@@ -139,19 +144,25 @@
     "tz": [
      1
     ],
-    "lehrer": "Sagt den Monatsreim (Notizen) zweimal langsam vor, die Kinder klopfen mit.\nVerteilt je ein Schild an 12 Kinder: „Legt euch so in den Kreis, dass der Reim stimmt. Start ist Januar.“\nDie anderen sprechen mit und prüfen.\nFragt am Ende: „Wir sind beim Dezember. Was kommt jetzt?“",
+    "lehrer": "Sagt den Monatsreim zweimal langsam vor, die Kinder klopfen bei jedem Monatsnamen mit.\nVerteilt je ein Schild an 12 Kinder: „Legt euch so in den Kreis, dass der Reim stimmt. Start ist Januar.“\nDie anderen sprechen mit und prüfen.\nFragt am Ende: „Wir sind beim Dezember. Was kommt jetzt?“",
     "kinder": "Sprechen den Reim mit.\n12 Kinder legen ihre Schilder nacheinander im Uhrzeigersinn.\nDie anderen rufen leise „stimmt“ oder „tauschen“.\nAntworten: „Wieder Januar!“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "12 Monatsschilder mit Bild"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Monatsschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Monatsreim"
      }
     ],
     "kommentar": "Sprechen, Legen und Prüfen verbinden die Reihenfolge. Der Schritt vom Dezember zum Januar wird nicht gesagt, sondern gefunden."
    },
    {
     "phase": "Ich stehe an meinem Monat",
-    "min": 13,
+    "min": 12,
     "soz": [
      "kl"
     ],
@@ -168,12 +179,22 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Geburtstagskarten, gelbe Sonne"
+      "name": "gelbe Sonne"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geburtstagskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Monatsschilder"
      }
     ],
     "kommentar": "Jedes Kind hat eine Stelle im Jahr und handelt selbst. Die wandernde Sonne gibt der Reihenfolge eine Richtung.",
     "auftrag": [
-     "13 Minuten",
+     "12 Minuten",
      "Stellt euch an euren Monat und gebt die Sonne weiter.",
      "Alle im Kreis",
      "Monatsschilder, Nachbarkinder",
@@ -184,7 +205,7 @@
    },
    {
     "phase": "Kalenderscheibe kleben",
-    "min": 9,
+    "min": 10,
     "soz": [
      "pa",
      "kl"
@@ -197,23 +218,38 @@
      2,
      4
     ],
-    "lehrer": "Legt die große Kreisscheibe mit zwölf beschrifteten Feldern in die Mitte.\nRuft immer drei Monate zum Kleben auf. Gibt dazu die Festkarten aus.\nLegt 4 Tücher für die Jahreszeiten an den Rand.\nSagt: „Bei manchen Festen ändert sich der Monat. Ihre Karte trägt einen Pfeil.“",
-    "kinder": "Kleben ihre Karte in das Feld ihres Monats, zu zweit hilft eins dem anderen.\nDie anderen legen Festkarten zu den Monaten und Tücher zu den Jahreszeiten oder malen auf einen Zettel ein Bild ihrer Jahreszeit.\nWer möchte, sagt, welches Fest zu Hause gefeiert wird.",
+    "lehrer": "Legt die große Kreisscheibe mit zwölf beschrifteten Feldern in die Mitte.\nRuft immer drei Monate zum Kleben auf. Gibt den Wartenden die Festkarten und die Jahreszeitentücher.\nSagt: „Bei manchen Festen ändert sich der Monat. Ihre Karte trägt einen Pfeil.“",
+    "kinder": "Kleben ihre Geburtstagskarte in das Feld ihres Monats, ein Partnerkind hilft.\nDie Wartenden legen Festkarten zu den Monaten und Tücher an den Rand oder malen auf einen Zettel ein Bild ihrer Jahreszeit.\nWer möchte, sagt, welches Fest zu Hause gefeiert wird.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Tapetenscheibe (etwa 1 m), Kleber, 8 Festkarten, 4 Tücher"
+      "name": "Kreisscheibe, Kleber, 4 Tücher, Zettel, Buntstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Festkarten"
      }
     ],
     "kommentar": "Die Scheibe bleibt im Raum und wird im Jahr weiterbenutzt. Feste verschiedener Familien stehen gleichberechtigt nebeneinander, Erzählen ist freiwillig.",
     "auftrag": [
-     "9 Minuten",
+     "10 Minuten",
      "Klebt eure Karte in euren Monat und legt Feste und Jahreszeiten dazu.",
      "Zu zweit",
      "Farben der Jahreszeiten",
      "Fertig, wenn alle Karten kleben.",
      "Die Klasse prüft: Steht jede Karte im richtigen Feld?",
      "Geburtstagskalender"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt die eigene Karte mit Hilfe der Randfarbe ein und zeigt das Feld."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennt Monat davor und danach und legt Festkarten und Jahreszeitentuch dazu."
+     }
     ]
    },
    {
@@ -237,14 +273,19 @@
      {
       "typ": "frei",
       "name": "Kalenderscheibe, Sonne"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Monatsreim"
      }
     ],
     "kommentar": "Die runde Form wird zuletzt begründet: Der Kalender ist rund, weil sich das Jahr wiederholt."
    }
   ],
-  "material": "12 Monatsschilder (A5) mit Wort und Bild: Januar Schneeflocke, Februar Handschuh, März Knospe, April Regenschirm, Mai Blume, Juni Sonne, Juli Badesee, August Eis, September Apfel, Oktober Blatt, November Laterne, Dezember Kerze; Rand in der Farbe der Jahreszeit (Winter blau, Frühling grün, Sommer gelb, Herbst orange)\n1 große Karte mit Fragezeichen, 1 gelbe Sonne aus Pappe\nJe Kind eine Geburtstagskarte (A7) mit Name, Monat, Tag und Platz für ein Gesicht, Rand in der Jahreszeitenfarbe; 3 Ersatzkarten\n1 Kreis aus zwei zusammengeklebten Tapetenbahnen (etwa 1 m Durchmesser) mit 12 Feldern, Januar oben, im Uhrzeigersinn beschriftet\n8 Festkarten (Wortlaut in den Notizen), Kleber, 4 Tücher in den Jahreszeitenfarben, leere Zettel, Buntstifte\nVorher: Geburtstage aus der Klassenliste übertragen und die Festmonate dieses Jahres nachschlagen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Monate folgen immer gleich und beginnen nach dem Dezember neu. Uhr und Datumsschreibweise kommen nicht vor.\n– Jahreszeiten werden hier nach ganzen Monaten eingeteilt: Dezember bis Februar Winter, März bis Mai Frühling, Juni bis August Sommer, September bis November Herbst.\nMonatsreim\n– „Januar, Februar, März, April,\n– die Monate stehen niemals still.\n– Mai, Juni, Juli, August,\n– zum Draußensein haben wir Lust.\n– September, Oktober, November, Dezember,\n– dann klopft schon wieder der Januar.“\nFestkarten (Bild dazu malen)\n– „Neujahr“ (Januar), „Ostern“ mit Pfeil (März oder April)\n– „Ramadanfest“ mit Pfeil (Monat dieses Jahres nachschlagen, er wandert durch das Jahr)\n– „Chanukka“ (meist Dezember), „Weihnachten“ (Dezember)\n– 3 leere Karten für Feste aus den Familien der Klasse\nSonnenrunde\n– Ein Kind ohne Karte bekommt eine selbst gewählte Stelle. Wer Geburtstag nicht feiert, ordnet den Geburtstag trotzdem ein, ohne ein Fest nennen zu müssen.\n– Haben zwei Kinder am selben Tag, stehen sie nebeneinander und geben die Sonne gemeinsam weiter.\n– Ein leerer Monat bleibt stehen: „Niemand hat im … Geburtstag, die Sonne geht weiter.“\nFür Schnelle\n– Vom heutigen Monat bis zum Geburtstagsmonat an den Fingern zählen. Monatslängen an den Knöcheln prüfen: Knöchel 31 Tage, Lücke 30, Februar 28 oder 29.\nDifferenzierung\n– Basis: Schild mit Bild und Farbe, eigene Karte, Reim mitsprechen, Nachbarkinder als Hilfe.\n– Erweitert: eigene Schilder ab dem Geburtstagsmonat legen, Monate zählen, Knöcheltrick, Grund für die runde Form.\nWenn die Zeit knapp wird\n– Tücher und Festkarten erst am nächsten Tag dazulegen, die Geburtstagskarten aber kleben.",
-  "sachanalyse": "Ordnung im Jahr\n– Kalender, Jahreskreis und Geburtstagskalender sind Werkzeuge, um Zeit zu ordnen [[lpslsa26 20]]\n– In den Kalender kommen wiederkehrende Ereignisse wie Geburtstage, Ferien und Feiertage verschiedener Religionen [[taenzer14 149]]\n– Festtage wie Neujahr, Ostern, Ramadanfest, Chanukka und Weihnachten geben im Kalender Orientierung [[nrwik26]] [[lpsth15 18]]\n– Die Jahreszeiten sind Frühling, Sommer, Herbst und Winter [[taenzer14 146]]\n– Ein Jahr hängt damit zusammen, dass die Erde die Sonne umrundet [[taenzer14 165]]\n– An den Knöcheln der Faust lässt sich die Monatslänge abzählen [[webkal]]\nWas Kinder mitbringen\n– Mit 5 Jahren können viele Kinder Bilder eines Tagesablaufs ordnen, mit 7 Jahren auch Wochentage und Monate [[taenzer14 33]]\n– In einer Befragung dachten Kinder in Klasse 1 vor allem an den heutigen Tag, in Klasse 2 schon bis zu einem Jahr voraus [[taenzer14 34]]\n– Für die Zeit brauchen wir Hilfen wie Linie, Kreis, Zeichen und Symbole [[taenzer14 11]]",
+  "material": "1 große Karte mit Fragezeichen, 1 gelbe Sonne aus Pappe\n1 Kreisscheibe aus Tapete (etwa 1 m) mit 12 Feldern\n4 Tücher in den Jahreszeitenfarben, 1 Kleber je Paar, leere Zettel, Buntstifte",
+  "notizen": "Plan B\n– Fehlt der Platz im Kreis, hängen die Monatsschilder als Ring an der Tafel, die Kinder stellen sich davor auf.\nErwartete Ergebnisse\n– Januar bis Dezember im Uhrzeigersinn, nach Dezember folgt Januar. Winter: Dezember bis Februar, Frühling: März bis Mai, Sommer: Juni bis August, Herbst: September bis November.\nOrganisation\n– Ein Kind ohne Karte wählt eine Stelle. Wer Geburtstag nicht feiert, ordnet ihn trotzdem ein, ohne ein Fest zu nennen.\n– Zwei Kinder mit demselben Tag stehen nebeneinander und geben die Sonne gemeinsam weiter.\n– Bei leerem Monat heißt es: „Niemand hat im … Geburtstag, die Sonne geht weiter.“\n– Schnelle zählen an den Fingern die Monate bis zum eigenen Geburtstag.\n– Wird die Zeit knapp, kommen Tücher und Festkarten am nächsten Tag dazu.",
+  "sachanalyse": "Ordnung im Jahr\n– Kalender, Jahreskreis und Geburtstagskalender sind Werkzeuge, um Zeit zu ordnen [[lpslsa26 20]]\n– In den Kalender kommen wiederkehrende Ereignisse wie Geburtstage, Ferien und Feiertage verschiedener Religionen [[taenzer14 149]]\n– Festtage wie Neujahr, Ostern, Ramadanfest, Chanukka und Weihnachten geben im Kalender Orientierung [[nrwik26]] [[lpsth15 18]]\n– Die Jahreszeiten sind Frühling, Sommer, Herbst und Winter [[taenzer14 146]]\n– Ein Jahr hängt damit zusammen, dass die Erde die Sonne umrundet [[taenzer14 165]]\nWas Kinder mitbringen\n– Mit 5 Jahren können viele Kinder Bilder eines Tagesablaufs ordnen, mit 7 Jahren auch Wochentage und Monate [[taenzer14 33]]\n– In einer Befragung dachten Kinder in Klasse 1 vor allem an den heutigen Tag, in Klasse 2 schon bis zu einem Jahr voraus [[taenzer14 34]]\n– Für die Zeit brauchen wir Hilfen wie Linie, Kreis, Zeichen und Symbole [[taenzer14 11]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass sie einmal im Jahr Geburtstag haben, und viele kennen einzelne Monatsnamen. Sie können im Kreis warten, etwas weitergeben und eine Karte aufkleben. Zahlen am Datum werden mit Hilfe gelesen.",
   "lv": {
    "vw": [
@@ -287,7 +328,7 @@
      "art": "diff"
     },
     {
-     "t": "Zählauftrag und Knöcheltrick für schnelle Kinder",
+     "t": "Zählauftrag und Nachbarmonate für schnelle Kinder",
      "art": "diff"
     },
     {
@@ -307,7 +348,203 @@
    "Der Schüler kann mit der Geburtstagskarte richtig den eigenen Platz im Jahreskreis zeigen.",
    "Der Schüler kann beim Wandern der Sonne mit dem Monatsnamen das Kind mit dem nächsten Geburtstag benennen.",
    "Der Schüler kann am fertigen Geburtstagskalender mit eigenen Worten erklären, dass nach dem Dezember wieder der Januar kommt."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welcher Monat fehlt?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Lässt die Kinder die Augen schließen, nimmt ein Monatsschild aus dem Kreis und schiebt die Lücke zu.\nFragt: „Welcher Monat fehlt, und zwischen welchen gehört er?“",
+   "kinder": "Sprechen den Reim leise, finden den fehlenden Monat und legen das Schild zurück: „Der Mai fehlt. Er kommt nach dem April.“\nEin Kind darf das nächste Schild wegnehmen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Monatsschilder"
+    },
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Monatsreim"
+    }
+   ],
+   "kommentar": "Die Kinder benutzen Vorgänger und Nachfolger im Kreis. Lohnt sich, wenn die Kalenderscheibe früh fertig ist."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Monatsschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Januar",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v52M10 19l44 26M54 19L10 45M26 10l6 6 6-6M26 54l6-6 6 6'/></svg>"
+     },
+     {
+      "v": "Februar",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 56V30q0-6 5-6t5 6v-16q0-6 5-6t5 6v4q0-5 5-5t5 5v18l6-6q5-3 7 2L44 56z'/><path d='M18 48h28'/></svg>"
+     },
+     {
+      "v": "März",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 58V30'/><path d='M32 32q-14-6-8-20 8 4 8 10 0-6 8-10 6 14-8 20z'/><path d='M32 48q-12 2-16-10 12-2 16 10zM32 48q12 2 16-10-12-2-16 10z'/></svg>"
+     },
+     {
+      "v": "April",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 32q26-44 52 0-6-6-13 0-6-6-13 0-6-6-13 0-6-6-13 0zM32 32v20q0 8-8 6'/></svg>"
+     },
+     {
+      "v": "Mai",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='22' r='6'/><circle cx='32' cy='9' r='7'/><circle cx='45' cy='22' r='7'/><circle cx='32' cy='35' r='7'/><circle cx='19' cy='22' r='7'/><path d='M32 42v18M32 54q10 0 12-8'/></svg>"
+     },
+     {
+      "v": "Juni",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Juli",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='22' cy='18' r='7'/><path d='M14 34l16-6 14 10M4 44q7-7 14 0t14 0 14 0 14 0M4 56q7-7 14 0t14 0 14 0 14 0'/></svg>"
+     },
+     {
+      "v": "August",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 28l12 32 12-32z'/><path d='M18 28q-4-12 10-12 4-14 18-4 12 2 2 16z'/></svg>"
+     },
+     {
+      "v": "September",
+      "r": "",
+      "bild": "bilder/sachunterricht/obst-gemuese/zeichnungen/apfel.webp"
+     },
+     {
+      "v": "Oktober",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6q22 14 14 34-6 10-14 10t-14-10q-8-20 14-34zM32 16v44M32 30l10-8M32 40l-10-8'/></svg>"
+     },
+     {
+      "v": "November",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 4v8M20 18h24l-4-6H24zM20 18v28h24V18M18 52h28l-2-6H20z'/><path d='M32 26q8 10 0 16-8-6 0-16z'/></svg>"
+     },
+     {
+      "v": "Dezember",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 58V28h20v30zM32 28v-6'/><path d='M32 4q10 12 0 18-10-6 0-18z'/><path d='M14 58h36'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Monatsreim",
+    "art": "text",
+    "text": "Januar, Februar: kalt und weiß,\nMärz und April: es bricht das Eis.\nMai und Juni: die Wiese blüht,\nJuli, August: die Sonne glüht.\nSeptember, Oktober: der Apfel fällt,\nNovember, Dezember: dunkel die Welt.\nDann ruft der Januar: Juchhei,\nich bin schon wieder mit dabei!"
+   },
+   {
+    "id": "k3",
+    "name": "Geburtstagskarte (Name und Tag einschreiben)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Name:\nTag:",
+      "r": "",
+      "bild": "malen",
+      "n": 27
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Festkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Neujahr: Januar",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v52M10 19l44 26M54 19L10 45M26 10l6 6 6-6M26 54l6-6 6 6'/></svg>"
+     },
+     {
+      "v": "Ostern ↔ März, April",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6q20 20 20 34a20 18 0 0 1-40 0Q12 26 32 6zM13 36l8 6 11-8 11 8 8-6'/></svg>"
+     },
+     {
+      "v": "Ramadanfest ↔",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 8a26 26 0 1 0 16 40A22 22 0 0 1 40 8z'/></svg>"
+     },
+     {
+      "v": "Chanukka: Dezember",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 18v38M20 58h24M8 24q0 22 24 22t24-22M16 24q0 14 16 14t16-14M24 24q0 6 8 6t8-6M8 18v-6M16 18v-6M24 18v-6M32 12V6M40 18v-6M48 18v-6M56 18v-6'/></svg>"
+     },
+     {
+      "v": "Weihnachten: Dezember",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 4L16 24h8L12 42h10L8 52h48L42 42h10L40 24h8zM32 52v10'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "malen",
+      "n": 3
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Geburtstage aus der Klassenliste auf die Geburtstagskarten schreiben, Rand in der Jahreszeitenfarbe anmalen, drei Ersatzkarten bereithalten",
+    "tage": 3
+   },
+   {
+    "t": "Nachschlagen, in welchen Monaten in diesem Jahr Ostern, Ramadanfest und Chanukka liegen",
+    "tage": 3
+   },
+   {
+    "t": "Zwei Tapetenbahnen zu einem Kreis von etwa 1 m kleben und zwölf Felder mit Monatsnamen beschriften, Januar oben, im Uhrzeigersinn",
+    "tage": 2
+   },
+   {
+    "t": "Monatsschilder und Festkarten drucken, Ränder in der Jahreszeitenfarbe anmalen (Winter blau, Frühling grün, Sommer gelb, Herbst orange)",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Die zwölf Monate zeigen eine Ordnung, die sich wiederholt, wie auch die Wochentage und die Jahreszeiten. Am eigenen Geburtstag erleben die Kinder, dass ein Ereignis in dieser Ordnung einen festen Platz hat und jedes Jahr wiederkehrt.",
+   "gegenwart": "Erstklässler warten auf ihren Geburtstag und fragen, wie oft sie noch schlafen müssen. Viele kennen einzelne Monatsnamen, meist den eigenen, aber nicht deren Reihenfolge.",
+   "zukunft": "Auf dem Jahreskreis bauen Datum, Kalender und Stundenplan auf. Später werden Vorgänge in der Natur den Monaten zugeordnet und lineare Zeit wie das eigene Leben vom wiederkehrenden Jahr unterschieden.",
+   "struktur": "Jeder Monat hat genau einen Vorgänger und einen Nachfolger, auch der Dezember: Auf ihn folgt wieder der Januar. Deshalb ist der Kreis die passende Form. Jahreszeiten fassen je drei Monate zusammen.",
+   "zugang": "Die Frage „Wer hat nach mir Geburtstag?“ lässt sich mit einem Haufen Schilder nicht beantworten. Das macht die Ordnung nötig. Weil jedes Kind selbst im Kreis steht, wird die Reihenfolge zu einem Weg von Kind zu Kind.",
+   "reduktion": "Nur die Reihenfolge der Monate und die Wiederkehr werden erarbeitet. Datum, Monatslängen und der Grund für das Jahr bleiben weg. Die Jahreszeiten nach ganzen Monaten einzuteilen ist vereinfacht, entspricht aber der üblichen Einteilung im Kalender.",
+   "bildung": "Die Kinder erfahren, dass Zeit geordnet werden kann und dass sie darin vorkommen. Sie sehen, dass andere Kinder und Familien eigene wichtige Tage haben, die im selben Kalender nebeneinander stehen.",
+   "lernaufgabe": "„Findet euren Platz im Jahr und gebt die Sonne immer zu dem Kind, das als Nächstes Geburtstag hat.“ Dabei muss jedes Kind vergleichen, wer vor und wer nach ihm kommt, und am Jahresende entscheiden, wie es weitergeht.",
+   "methodik": "Erst wird der Kreis mit zwölf Schildern gelegt, dann betreten ihn alle, erst danach wird geklebt. So ist die Ordnung mit dem Körper erfahren, bevor sie als Bild festgehalten wird. Ein gedruckter Kalender in Reihen würde die Wiederkehr verbergen.",
+   "diff": "Alle stehen am eigenen Monat und geben die Sonne weiter. Basis nutzt Bild und Randfarbe und die Nachbarkinder. Erweitert zählt Monate bis zum Geburtstag und nennt Nachbarmonat und Jahreszeit. Wer beim Aufstellen sucht, bekommt von der Lehrkraft das Bild des Monats gezeigt.",
+   "schwierig": "Kinder glauben, wer älter ist, komme zuerst: auf den Monat zeigen und fragen, was im Kalender früher kommt. Beim Dezember stockt die Runde: den Reim bis zum Januar weitersprechen und die Sonne selbst zurücktragen lassen. Mehrere Kinder eines Monats drängeln: die Tageszahlen nebeneinanderhalten, die kleine beginnt.",
+   "momente": "Beim Legen zeigt sich, ob ein Kind den nächsten Monat aus dem Reim ableitet. In der Sonnenrunde wird sichtbar, ob es das nächste Geburtstagskind sucht oder nur den Nachbarn nimmt. Die Antwort am Dezemberfeld zeigt, ob das Jahr als Kreis verstanden ist."
+  }
  },
  "blaetter": []
 }

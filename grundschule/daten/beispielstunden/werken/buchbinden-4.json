@@ -1,0 +1,582 @@
+{
+ "thema": "werken/buchbinden",
+ "titel": "Ein Mantel für die Pappe: Wir beziehen unser Klemmbrett",
+ "kurz": "Die Kinder ordnen sechs Arbeitsschritte, beziehen eine Pappe mit Papier und machen daraus ein Klemmbrett für Stunden im Freien.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beim Beziehen einer Pappe die Arbeitsschritte in logischer Reihenfolge sachgerecht ausführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "die Arbeitsschritte in logischer Reihenfolge sachgerecht ausführen,"
+   }
+  },
+  "kinderziel": "Heute beziehe ich eine Pappe so, dass alles glatt ist und keine Ecke nackt bleibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsplan",
+     "mass": "in ausführbarer Reihenfolge",
+     "inhalt": "die sechs Schritte beim Beziehen",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit den gelegten Schrittkarten als Vorlage",
+     "erw": "mit einem Grund, warum die Ecken vor dem Kleister geschnitten werden"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "Arbeitsschritte in Schriftform oder durch Bildsymbole ordnen/festlegen,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Stahlmaßstab, Bleistift und Schere",
+     "mass": "unter Anleitung genau am Riss",
+     "inhalt": "das Bezugspapier",
+     "op": "zuschneiden"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgeschnittenem Papier und vorgezeichneten Eckschnitten",
+     "erw": "mit selbst angezeichnetem Rand von 2 cm und selbst geplanten Ecken"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Kleister und Falzbein",
+     "mass": "Schritt für Schritt und glatt",
+     "inhalt": "die Pappe",
+     "op": "beziehen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Partnerkind, das beim Anlegen an die Linien hilft",
+     "erw": "mit eigener Kontrolle auf Blasen und nackte Ecken"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am fertigen Brett",
+     "mass": "mit zwei Prüffragen",
+     "inhalt": "das eigene Werkstück",
+     "op": "beurteilen"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf eine gelungene Stelle und dem Daumen",
+     "erw": "mit einem Tipp, wie eine Blase oder nackte Ecke vermieden wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Bretter im Vergleich",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Beobachten",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt zwei Schreibunterlagen nebeneinander: eine mit Blasen und grauen Ecken, eine glatt bezogen. Wartet.\nGibt beide herum: „Fahre mit dem Finger über Fläche und Ecken. Was ist anders?“\nSchreibt die zwei Prüffragen an die Tafel: „Ist die Fläche glatt?“ und „Sind alle Ecken bedeckt?“\nSagt: „Heute baut jedes Kind ein Klemmbrett für unsere Stunden draußen.“",
+    "kinder": "Schauen und fühlen: „Da sind Beulen.“ „Hier sieht man die Pappe.“ „Das andere ist glatt.“\nVermuten: „Zu wenig Kleister“, „zu wenig Papier“, „nicht gestrichen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 schlecht und 1 gut bezogene Pappe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Prüffragen"
+     }
+    ],
+    "kommentar": "Aus dem Vergleich entstehen die beiden Kriterien, die am Ende am eigenen Brett wieder gebraucht werden."
+   },
+   {
+    "phase": "Planen: Was kommt wann?",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Paar die sechs Schrittkarten: „Legt die Karten in die Reihenfolge, in der ihr arbeiten würdet.“\nLässt danach ein Paar seine Karten an die Tafel heften und begründen. Fragt: „Was passiert, wenn erst der Kleister kommt und dann die Ecken abgeschnitten werden?“\nGibt das Blatt aus: „Schreibt die Zahlen in die Kreise.“",
+    "kinder": "Legen die Karten, streiten und tauschen.\nBegründen: „Nasses Papier reißt beim Schneiden.“ „Die Pappe braucht zuerst Kleister unter sich.“\nNummerieren jedes für sich und vergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösung Arbeitsplan"
+     }
+    ],
+    "kommentar": "Erst handelnd legen, dann schreiben. Ob die kurzen oder langen Seiten zuerst kommen, ist eine Regel, die die Ecken sauber macht; sie wird gezeigt, nicht erraten.",
+    "auftrag": [
+     "10 Minuten",
+     "Legt die sechs Karten in die Reihenfolge. Nummeriert dann euer Blatt.",
+     "Zu zweit",
+     "Bilder auf den Karten, Falzbein und Pappe zum Anschauen",
+     "Fertig, wenn alle sechs Kreise eine Zahl haben.",
+     "Ein Paar heftet seine Karten an die Tafel",
+     "Arbeitsplan"
+    ]
+   },
+   {
+    "phase": "Zuschneiden",
+    "min": 18,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht vor: Pappe mitten auf die Rückseite des Papiers legen, Rand messen, mit dem Maßstab bei 0 anlegen.\nZeigt an den Ecken: eine schräge Linie, etwa 3 mm vor der Pappenecke, so bleibt die Ecke später bedeckt.\nZeigt, wie die Schere am Tisch liegt und mit dem Griff voran gereicht wird.\nGeht herum, prüft vor jedem Schnitt die Linien.",
+    "kinder": "Holen Pappe und Papier.\nSchneiden das Papier und die vier Ecken ab.\nZeigen der Lehrkraft die Linien vor dem Schneiden. Wer fertig ist, schreibt seinen Namen auf die Innenseite und hilft beim Halten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pappen, Bezugspapier, Stahlmaßstäbe, Bleistifte, Scheren"
+     }
+    ],
+    "kommentar": "Der Rand von 2 cm ist die Stelle, an der sich Messen lohnt. Vorgezeichnete Linien nehmen die Messaufgabe, nicht das Schneiden.",
+    "auftrag": [
+     "15 Minuten",
+     "Schneide dein Papier und die vier Ecken zu.",
+     "Jedes Kind für sich, Partnerkind prüft",
+     "Vormachen, Schrittkarte 1 und 2",
+     "Fertig, wenn Papier und Ecken geschnitten sind.",
+     "Lege die Pappe auf: Ist rundum ein Rand zu sehen?",
+     "Zuschneiden"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Papier ist schon auf 21 × 29 cm geschnitten, die Pappenlage und die Ecken sind vorgezeichnet. Nur die Ecken abschneiden und die Pappe probeweise anlegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vom größeren Bogen (24 × 32 cm) ausgehen: Pappe auflegen, umfahren, ringsum 2 cm mit dem Stahlmaßstab anzeichnen, Ecken selbst planen."
+     }
+    ]
+   },
+   {
+    "phase": "Kleistern und beziehen",
+    "min": 25,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt die Schritte 3 bis 6 an einem Brett: Kleister von der Mitte nach außen dünn auftragen, Pappe in die Linien setzen, umdrehen, unter einem Schutzblatt mit dem Tuch von der Mitte nach außen streichen.\nZeigt: zuerst die langen, dann die kurzen Seiten hochklappen, Ecken mit dem Falzbein andrücken.\nZeigt zum Schluss das Innenblatt (Spiegel) und legt das Brett flach auf Backpapier.",
+    "kinder": "Arbeiten in ihrem Tempo nach den Karten und haken ab.\nHalten sich gegenseitig das Papier fest.\nKleben das Spiegelpapier auf die Innenseite und streichen es glatt.\nLegen das Brett flach auf Backpapier. Wer früher fertig ist, räumt Pinsel und Kleister weg.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kleister in Schraubgläsern, Pinsel, Lappen, Falzbeine, Spiegelpapier, Backpapier, Zeitung"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das Streichen von der Mitte nach außen schiebt die Luft an den Rand. Der Spiegel zieht von der anderen Seite und hält das Brett gerade.",
+    "auftrag": [
+     "20 Minuten",
+     "Beziehe deine Pappe nach deinem Plan.",
+     "Zu zweit, jedes am eigenen Brett",
+     "Arbeitsplan, Vormachbrett, Partnerkind",
+     "Fertig, wenn alle Seiten eingeschlagen sind und der Spiegel klebt.",
+     "Mit dem Finger über Fläche und Ecken fahren",
+     "Pappe beziehen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Pappe mit Partnerkind in die vorgezeichneten Linien setzen. Nach jedem Schritt kurz zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Selbst prüfen: Blasen sofort zum Rand streichen, offene Ecken mit dem Falzbein nachdrücken. Danach dem Nachbarkind das Einschlagen zeigen, ohne es für das Kind zu tun."
+     }
+    ]
+   },
+   {
+    "phase": "Aufräumen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt Ämter ein: Gläser schließen, Pinsel auswaschen, Zeitung einrollen, Tische wischen.\nPrüft die Plätze. Die nassen Bretter bleiben flach auf Backpapier in der Tischmitte liegen.",
+    "kinder": "Verschließen Gläser, waschen Pinsel und Hände, wischen den Tisch.\nRäumen alles bis auf das eigene Brett weg.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Eimer mit Wasser, Lappen"
+     }
+    ],
+    "kommentar": "Feste Ämter halten das Aufräumen kurz. So bleiben die nassen Bretter unberührt, bis sie gemeinsam angeschaut sind."
+   },
+   {
+    "phase": "Reflexion: Unsere Prüffragen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Geht mit den Kindern leise von Tisch zu Tisch und zeigt auf die zwei Prüffragen an der Tafel.\nFragt: „Wo ist es gut gelungen? Was würdest du beim nächsten Mal anders machen?“\nLässt jedes Kind zu seiner Fläche und zu seinen Ecken den Daumen zeigen: oben, Mitte oder unten.\nStapelt zum Schluss die Bretter abwechselnd mit Backpapier und Zeitung, obenauf Bücher: „Morgen kommt die Klammer dran.“",
+    "kinder": "Zeigen eine gelungene Stelle.\nSagen zum Beispiel: „Meine Ecke ist offen, ich habe zu nah abgeschnitten.“\nZeigen mit dem Daumen: oben, Mitte oder unten.\nReichen ihr Brett flach zum Stapel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Kinderbretter, Backpapier, Zeitung, schwere Bücher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Prüffragen"
+     }
+    ],
+    "kommentar": "Die Kriterien vom Anfang sind jetzt am eigenen Werk geprüft. Fehler werden als Ursache benannt, nicht als Versagen."
+   }
+  ],
+  "material": "Je Kind: Graupappe 17 × 25 cm (2 mm), Bezugspapier (Basis 21 × 29 cm, Erweitert 24 × 32 cm), Spiegelpapier 16 × 24 cm, Zeitung, 1 Foldback-Klammer 51 mm\nJe Paar: 1 Glas Kleister, 2 Pinsel, 2 Falzbeine, 2 Scheren, 2 Stahlmaßstäbe, Lappen\nLehrkraft: 1 gut und 1 schlecht bezogene Pappe, 5 Ersatzbogen, Backpapier, schwere Bücher\nReserve: je Paar 1 falsch bezogenes Probestück",
+  "notizen": "Plan B\n– Zeit knapp: den Spiegel in der nächsten Stunde kleben, das Brett aber schon jetzt zwischen Zeitung unter Gewicht legen.\n– Wölbt sich ein Brett trotz Pressen, hilft meist eine zweite Nacht unter Gewicht.\nErwartetes Ergebnis\n– Glatte Fläche, rundum 2 cm Einschlag, alle Ecken bedeckt.\nSicherheit\n– Scheren mit dem Griff voran weitergeben. Kleister ohne Zusätze, Hände waschen.\n– Verschütteten Kleister sofort wischen, er ist rutschig.\nOrganisation\n– Bretter bis zum nächsten Tag unter dem Bücherstapel lassen. Dann klemmt jedes Kind die Klammer oben in der Mitte fest und legt ein A5-Blatt darunter.",
+  "sachanalyse": "Pappe beziehen\n– Beim Beziehen wird eine Pappe mit Papier überzogen, zum Beispiel mit Kleisterpapier [[guvpap]]\n– Rund um die Pappe steht etwa 2 cm Papier zum Umschlagen über, die Ecken werden schräg mit etwa 3 mm Abstand zur Ecke geschnitten [[upb 8]]\n– Das Papier wird von innen nach außen glattgestrichen, damit keine Blasen bleiben [[upb 8]]\n– Die Laufrichtung muss bei Büchern parallel zum Rücken liegen, sonst wird der Buchblock durch die Leimfeuchte wellig [[guvpap]]\n– Zuletzt werden die Kanten sauber angedrückt, die überstehenden Taschen mit dem Finger an die Pappe gedrückt [[upb 8]]\nWerkzeug und Genauigkeit\n– Zur Papierverarbeitung gehören Stahlmaßstab, Falzbein, Schere und Handhebelschere [[lpwe26 10]]\n– Vor dem Ausschneiden wird geprüft, ob ein Umriss rechte Winkel hat [[upb 6]]\nHilfen für unsichere Kinder\n– Buchseiten dürfen vorab mit der Maschine zugeschnitten werden, wenn die Schere noch nicht sicher geführt wird [[upb 10]]\n– Ohne Dekorpapier kann ein Pappdeckel auch bemalt oder beklebt werden [[upb 10]]",
+  "lernvoraussetzungen": "Die Kinder haben mit Schere und Klebestift gearbeitet und kennen cm am Lineal. Ein Bezug mit Kleister ist neu. Kurze Sätze auf Karten können sie lesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Folge von Bildern ordnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit dem Lineal ganze cm ablesen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind absprechen, wer hält",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Viel Kleister klebt besser."
+    },
+    {
+     "t": "Die Pappe wird mit Kleister bestrichen, nicht das Papier."
+    },
+    {
+     "t": "Schwierigkeit: Blasen unter dem Papier, wenn nicht von innen nach außen gestrichen wird.",
+     "b": [
+      "upb",
+      "8"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgezeichnete Linien und Eckschnitte für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Selbst anzeichnen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Schrittkarten mit Bild und kurzem Satz",
+     "art": "material"
+    },
+    {
+     "t": "Vorher ein Probebrett beziehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können auf dem Arbeitsplan in ausführbarer Reihenfolge die sechs Schritte beim Beziehen ordnen.",
+   "Die Schülerinnen und Schüler können mit Stahlmaßstab, Bleistift und Schere unter Anleitung genau am Riss das Bezugspapier zuschneiden.",
+   "Die Schülerinnen und Schüler können mit Kleister und Falzbein Schritt für Schritt und glatt die Pappe beziehen.",
+   "Die Schülerinnen und Schüler können am fertigen Brett mit zwei Prüffragen das eigene Werkstück beurteilen."
+  ],
+  "vorher": [
+   {
+    "t": "Ein Probebrett mit genau diesem Papier und Kleister beziehen: Das Papier darf nicht durchweichen, das Brett muss nach einer Nacht gerade sein.",
+    "tage": 3
+   },
+   {
+    "t": "26 Pappen (17 × 25 cm, lange Seite in Laufrichtung) und Spiegel zuschneiden",
+    "tage": 2
+   },
+   {
+    "t": "12 kleine Probestücke für die Reserve beziehen, mit Blase, offener Ecke oder ohne Spiegel, und trocknen lassen",
+    "tage": 3
+   },
+   {
+    "t": "Basis-Bögen 21 × 29 cm schneiden und Pappenlage und Ecken darauf vorzeichnen",
+    "tage": 2
+   },
+   {
+    "t": "Kleister nach Packung anrühren und quellen lassen",
+    "tage": 1
+   },
+   {
+    "t": "Schrittkarten drucken und schneiden, ein gut und ein schlecht bezogenes Brett bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Foldback-Klammern und A5-Blätter für den nächsten Tag bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schrittkarten für Paare",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Papier zuschneiden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' font-family='Arial'><rect x='90' y='14' width='120' height='176' fill='%23f6dfa8' stroke='%23333' stroke-width='2'/><rect x='108' y='32' width='84' height='140' fill='none' stroke='%23333' stroke-width='2' stroke-dasharray='7 5'/><g stroke='%23222' stroke-width='4' fill='none'><circle cx='232' cy='150' r='9'/><circle cx='232' cy='174' r='9'/><path d='M240 155 L280 176 M240 169 L280 148'/></g></svg>"
+     },
+     {
+      "v": "Ecken abschneiden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' font-family='Arial'><polygon points='108,14 192,14 210,32 210,172 192,190 108,190 90,172 90,32' fill='%23f6dfa8' stroke='%23333' stroke-width='2'/><path d='M90 32 V14 H108 M192 14 H210 V32 M210 172 V190 H192 M108 190 H90 V172' stroke='%23999' stroke-dasharray='4 4' fill='none' stroke-width='2'/><g stroke='%23222' stroke-width='4' fill='none'><circle cx='234' cy='16' r='9'/><circle cx='234' cy='40' r='9'/><path d='M242 21 L282 42 M242 35 L282 14'/></g></svg>"
+     },
+     {
+      "v": "Kleister auf das Papier",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' font-family='Arial'><polygon points='108,14 192,14 210,32 210,172 192,190 108,190 90,172 90,32' fill='%23f6dfa8' stroke='%23333' stroke-width='2'/><g stroke='%237aa9d8' stroke-width='7' fill='none' stroke-linecap='round'><path d='M110 55 h80 M110 95 h80 M110 135 h80'/></g><g transform='rotate(35 235 120)'><rect x='228' y='60' width='14' height='70' fill='%23b5763a'/><rect x='222' y='130' width='26' height='28' fill='%23444'/></g></svg>"
+     },
+     {
+      "v": "Auflegen, glatt streichen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' font-family='Arial'><polygon points='108,14 192,14 210,32 210,172 192,190 108,190 90,172 90,32' fill='%23f6dfa8' stroke='%23333' stroke-width='2'/><rect x='108' y='32' width='84' height='140' fill='%23b9b2a6' stroke='%23333' stroke-width='2'/><g stroke='%23c0392b' stroke-width='3' fill='none'><path d='M150 102 L120 52 M150 102 L180 52 M150 102 L120 152 M150 102 L180 152'/></g><g fill='%23c0392b'><circle cx='120' cy='52' r='5'/><circle cx='180' cy='52' r='5'/><circle cx='120' cy='152' r='5'/><circle cx='180' cy='152' r='5'/></g></svg>"
+     },
+     {
+      "v": "Lange Seiten einschlagen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' font-family='Arial'><rect x='108' y='14' width='84' height='176' fill='%23f6dfa8' stroke='%23333' stroke-width='2'/><rect x='108' y='32' width='84' height='140' fill='%23b9b2a6' stroke='%23333' stroke-width='2'/><rect x='108' y='32' width='18' height='140' fill='%23f6dfa8' stroke='%23333' stroke-width='2'/><rect x='174' y='32' width='18' height='140' fill='%23f6dfa8' stroke='%23333' stroke-width='2'/><path d='M45 102 H108 M255 102 H192' stroke='%23c0392b' stroke-width='4'/><path d='M118 102 l-12 -8 v16 z M182 102 l12 -8 v16 z' fill='%23c0392b'/></svg>"
+     },
+     {
+      "v": "Kurze Seiten einschlagen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' font-family='Arial'><rect x='108' y='32' width='84' height='140' fill='%23b9b2a6' stroke='%23333' stroke-width='2'/><rect x='90' y='32' width='18' height='140' fill='%23f6dfa8' stroke='%23333' stroke-width='2'/><rect x='192' y='32' width='18' height='140' fill='%23f6dfa8' stroke='%23333' stroke-width='2'/><rect x='100' y='32' width='100' height='18' fill='%23f6dfa8' stroke='%23333' stroke-width='2'/><rect x='100' y='154' width='100' height='18' fill='%23f6dfa8' stroke='%23333' stroke-width='2'/><path d='M150 4 v40 M150 200 v-40' stroke='%23c0392b' stroke-width='4'/><path d='M150 54 l-8 -12 h16 z M150 150 l-8 12 h16 z' fill='%23c0392b'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild: Unsere Prüffragen",
+    "art": "text",
+    "text": "Unser Klemmbrett ist gelungen, wenn …\n\n1. Ist die Fläche glatt?\n2. Sind alle Ecken bedeckt?\n\nStreichen: von der Mitte nach außen.\nEinschlagen: erst lange, dann kurze Seiten."
+   },
+   {
+    "id": "k3",
+    "name": "Lösung Arbeitsplan",
+    "art": "text",
+    "text": "1 Papier zuschneiden\n2 Ecken schräg abschneiden\n3 Kleister auf das Papier\n4 Pappe auflegen und glatt streichen\n5 Lange Seiten einschlagen\n6 Kurze Seiten einschlagen\nDanach: Spiegel innen aufkleben, pressen, am nächsten Tag Klammer anbringen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was ging hier schief?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar ein absichtlich falsch bezogenes, trockenes Probestück: mit Blase, offener Ecke oder verzogener Pappe. „Bei welchem Schritt ist der Fehler entstanden? Was hätte geholfen?“\nSammelt zwei Antworten an den Schrittkarten der Tafel.",
+   "kinder": "Fühlen und schauen, legen den Finger auf die Schrittkarte und erklären, zum Beispiel: „Die Ecke wurde zu nah abgeschnitten, das war Schritt 2.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 falsch bezogenes Probestück"
+    },
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Schrittkarten"
+    }
+   ],
+   "kommentar": "Die Kinder führen einen Fehler auf den Schritt zurück, in dem er entsteht, und nutzen dafür die Reihenfolge rückwärts. Sie lohnt sich, wenn die Plätze früh sauber sind."
+  },
+  "dida": {
+   "exemplar": "Am Klemmbrett zeigt sich, dass bei vielen Werkstücken die Reihenfolge der Schritte über das Ergebnis entscheidet: Was geschnitten werden muss, kommt vor dem Nassen, was verdeckt wird, vor dem Deckenden. Außerdem wird aus schlichter Pappe durch einen Bezug ein haltbarer Gegenstand.",
+   "gegenwart": "Für Beobachtungen auf dem Schulhof oder im Wald fehlt Kindern draußen eine feste Schreibunterlage. Bezogene Pappen begegnen ihnen an Buchdeckeln, Schachteln und Kalendern.",
+   "zukunft": "Zuschneiden mit Rand, Kleistern und Einschlagen sind genau die Schritte, mit denen in Klasse 4 ein Buchdeckel bezogen wird. Das Planen nach Schrittkarten setzt sich in jeder längeren Werkaufgabe fort.",
+   "struktur": "Pappe, Bezug und Spiegel wirken aufeinander: Feuchtes Papier dehnt sich und zieht beim Trocknen, der Spiegel zieht von der anderen Seite dagegen. Der Rand bestimmt, ob die Kanten bedeckt sind, der schräge Eckschnitt, ob sich dort nichts staut. Jeder Schritt schafft die Bedingung für den nächsten.",
+   "zugang": "Zwei Pappen nebeneinander, eine beulig mit grauen Ecken, eine glatt, lassen die Kinder mit den Fingern die Kriterien finden. Das Ziel, ein eigenes Brett für draußen, macht die Sorgfalt einsichtig.",
+   "reduktion": "Bezogen wird nur eine flache Pappe, ohne Rücken, Gelenk und Leinen. Die Laufrichtung stellt die Lehrkraft beim Zuschneiden sicher und spricht sie nicht als eigenes Thema an. Die Regel „erst lange, dann kurze Seiten“ ist eine bewährte Festlegung, nicht die einzige Möglichkeit.",
+   "methodik": "Die Kinder ordnen die Schritte selbst, bevor sie die richtige Folge sehen, weil ein umgelegter Schritt im Kopf billiger ist als auf nassem Papier. Beim Beziehen arbeiten sie nebeneinander zu zweit, jedes am eigenen Brett, damit zum Anlegen vier Hände bereit sind. Der Vergleich am Ende nutzt dieselben zwei Fragen wie der Anfang.",
+   "diff": "Alle ordnen den Plan, schneiden, kleistern und schlagen ein. Basis arbeitet mit vorgeschnittenem, vorgezeichnetem Bogen, Erweitert zeichnet Rand und Ecken selbst an. Wer beim Vormachen des Messens den Maßstab nicht bei 0 anlegt, erhält den vorgezeichneten Bogen.",
+   "schwierig": "Die Ecke wird zu nah an der Pappe abgeschnitten: vor dem Schnitt mit dem Finger die 3 mm zeigen lassen, sonst Ersatzbogen geben. Zu viel Kleister quillt an den Rändern heraus: dünn auftragen und den Überschuss mit dem Lappen abnehmen. Eine Blase bleibt: sofort unter dem Schutzblatt zum Rand streichen, solange das Papier nass ist."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Arbeitsplan Klemmbrett",
+   "s": {
+    "titel": "Mein Plan für das Klemmbrett",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Was kommt zuerst? Schreibe 1 bis 6 in die Kreise.",
+     "modus": "ordnen",
+     "anzahl": 6,
+     "sp": 2,
+     "zl": 0,
+     "ueber": false,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20232%22%20width%3D%22300%22%20height%3D%22232%22%20font-family%3D%22Arial%22%3E%3Crect%20x%3D%2290%22%20y%3D%2214%22%20width%3D%22120%22%20height%3D%22176%22%20fill%3D%22%23f6dfa8%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22108%22%20y%3D%2232%22%20width%3D%2284%22%20height%3D%22140%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cg%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20fill%3D%22none%22%3E%3Ccircle%20cx%3D%22232%22%20cy%3D%22150%22%20r%3D%229%22/%3E%3Ccircle%20cx%3D%22232%22%20cy%3D%22174%22%20r%3D%229%22/%3E%3Cpath%20d%3D%22M240%20155%20L280%20176%20M240%20169%20L280%20148%22/%3E%3C/g%3E%3Ctext%20x%3D%22150%22%20y%3D%22224%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%3EPapier%20zuschneiden%3C/text%3E%3C/svg%3E",
+       "ratio": 0.773
+      },
+      {
+       "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20232%22%20width%3D%22300%22%20height%3D%22232%22%20font-family%3D%22Arial%22%3E%3Cpolygon%20points%3D%22108%2C14%20192%2C14%20210%2C32%20210%2C172%20192%2C190%20108%2C190%2090%2C172%2090%2C32%22%20fill%3D%22%23f6dfa8%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M90%2032%20V14%20H108%20M192%2014%20H210%20V32%20M210%20172%20V190%20H192%20M108%20190%20H90%20V172%22%20stroke%3D%22%23999%22%20stroke-dasharray%3D%224%204%22%20fill%3D%22none%22%20stroke-width%3D%222%22/%3E%3Cg%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20fill%3D%22none%22%3E%3Ccircle%20cx%3D%22234%22%20cy%3D%2216%22%20r%3D%229%22/%3E%3Ccircle%20cx%3D%22234%22%20cy%3D%2240%22%20r%3D%229%22/%3E%3Cpath%20d%3D%22M242%2021%20L282%2042%20M242%2035%20L282%2014%22/%3E%3C/g%3E%3Ctext%20x%3D%22150%22%20y%3D%22224%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%3EEcken%20schr%C3%A4g%20abschneiden%3C/text%3E%3C/svg%3E",
+       "ratio": 0.773
+      },
+      {
+       "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20232%22%20width%3D%22300%22%20height%3D%22232%22%20font-family%3D%22Arial%22%3E%3Cpolygon%20points%3D%22108%2C14%20192%2C14%20210%2C32%20210%2C172%20192%2C190%20108%2C190%2090%2C172%2090%2C32%22%20fill%3D%22%23f6dfa8%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Cg%20stroke%3D%22%237aa9d8%22%20stroke-width%3D%227%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M110%2055%20h80%20M110%2095%20h80%20M110%20135%20h80%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate%2835%20235%20120%29%22%3E%3Crect%20x%3D%22228%22%20y%3D%2260%22%20width%3D%2214%22%20height%3D%2270%22%20fill%3D%22%23b5763a%22/%3E%3Crect%20x%3D%22222%22%20y%3D%22130%22%20width%3D%2226%22%20height%3D%2228%22%20fill%3D%22%23444%22/%3E%3C/g%3E%3Ctext%20x%3D%22150%22%20y%3D%22224%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%3EKleister%20auf%20das%20Papier%3C/text%3E%3C/svg%3E",
+       "ratio": 0.773
+      },
+      {
+       "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20232%22%20width%3D%22300%22%20height%3D%22232%22%20font-family%3D%22Arial%22%3E%3Cpolygon%20points%3D%22108%2C14%20192%2C14%20210%2C32%20210%2C172%20192%2C190%20108%2C190%2090%2C172%2090%2C32%22%20fill%3D%22%23f6dfa8%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22108%22%20y%3D%2232%22%20width%3D%2284%22%20height%3D%22140%22%20fill%3D%22%23b9b2a6%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Cg%20stroke%3D%22%23c0392b%22%20stroke-width%3D%223%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M150%20102%20L120%2052%20M150%20102%20L180%2052%20M150%20102%20L120%20152%20M150%20102%20L180%20152%22/%3E%3C/g%3E%3Cg%20fill%3D%22%23c0392b%22%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%2252%22%20r%3D%225%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%2252%22%20r%3D%225%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22152%22%20r%3D%225%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%22152%22%20r%3D%225%22/%3E%3C/g%3E%3Ctext%20x%3D%22150%22%20y%3D%22224%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%3EPappe%20auflegen%2C%20glatt%20streichen%3C/text%3E%3C/svg%3E",
+       "ratio": 0.773
+      },
+      {
+       "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20232%22%20width%3D%22300%22%20height%3D%22232%22%20font-family%3D%22Arial%22%3E%3Crect%20x%3D%22108%22%20y%3D%2214%22%20width%3D%2284%22%20height%3D%22176%22%20fill%3D%22%23f6dfa8%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22108%22%20y%3D%2232%22%20width%3D%2284%22%20height%3D%22140%22%20fill%3D%22%23b9b2a6%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22108%22%20y%3D%2232%22%20width%3D%2218%22%20height%3D%22140%22%20fill%3D%22%23f6dfa8%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22174%22%20y%3D%2232%22%20width%3D%2218%22%20height%3D%22140%22%20fill%3D%22%23f6dfa8%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M45%20102%20H108%20M255%20102%20H192%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M118%20102%20l-12%20-8%20v16%20z%20M182%20102%20l12%20-8%20v16%20z%22%20fill%3D%22%23c0392b%22/%3E%3Ctext%20x%3D%22150%22%20y%3D%22224%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%3ELange%20Seiten%20einschlagen%3C/text%3E%3C/svg%3E",
+       "ratio": 0.773
+      },
+      {
+       "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20232%22%20width%3D%22300%22%20height%3D%22232%22%20font-family%3D%22Arial%22%3E%3Crect%20x%3D%22108%22%20y%3D%2232%22%20width%3D%2284%22%20height%3D%22140%22%20fill%3D%22%23b9b2a6%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2290%22%20y%3D%2232%22%20width%3D%2218%22%20height%3D%22140%22%20fill%3D%22%23f6dfa8%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22192%22%20y%3D%2232%22%20width%3D%2218%22%20height%3D%22140%22%20fill%3D%22%23f6dfa8%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22100%22%20y%3D%2232%22%20width%3D%22100%22%20height%3D%2218%22%20fill%3D%22%23f6dfa8%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22100%22%20y%3D%22154%22%20width%3D%22100%22%20height%3D%2218%22%20fill%3D%22%23f6dfa8%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M150%204%20v40%20M150%20200%20v-40%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M150%2054%20l-8%20-12%20h16%20z%20M150%20150%20l-8%2012%20h16%20z%22%20fill%3D%22%23c0392b%22/%3E%3Ctext%20x%3D%22150%22%20y%3D%22224%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%3EKurze%20Seiten%20einschlagen%3C/text%3E%3C/svg%3E",
+       "ratio": 0.773
+      }
+     ],
+     "wortspeicher": "",
+     "typ": "bildergeschichte",
+     "reihe": [
+      3,
+      0,
+      5,
+      2,
+      1,
+      4
+     ]
+    },
+    {
+     "text": "Hake beim Arbeiten ab:\n☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ 5   ☐ 6",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    }
+   ]
+  }
+ ]
+}

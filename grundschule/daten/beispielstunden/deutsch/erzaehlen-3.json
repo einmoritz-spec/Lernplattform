@@ -1,0 +1,488 @@
+{
+ "thema": "deutsch/erzaehlen",
+ "titel": "Du warst nicht dabei! Dreimal erzählt, jedes Mal klarer",
+ "kurz": "Im Doppelkreis erzählen die Kinder einen kleinen Moment dreimal vor neuen Zuhörern und bauen ein, was nachgefragt wurde.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Ein eigenes Erlebnis für jemanden, der nicht dabei war, verständlich erzählen und dabei überarbeiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "in überschaubaren Situationen sinnvoll strukturiert sowie adressatenbezogen formulieren"
+   }
+  },
+  "grobziel2": "Beim Zuhören Unklarheiten bemerken und durch gezieltes Nachfragen klären",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "bei (inhaltlichem oder akustischem) Unverständnis nachfragen bzw. Medium mehrmals hören"
+   }
+  },
+  "kinderziel": "Ich erzähle so, dass mich auch jemand versteht, der nicht dabei war.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Erzählen eines Partnerkindes",
+     "mass": "mit gezielten Fragen",
+     "inhalt": "unklare Personen, Orte und Abläufe",
+     "op": "erfragen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Fragekarten „Wer?“, „Wo?“ und „Was dann?“",
+     "erw": "ohne Karten mit Fragen, die an eine Antwort anknüpfen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit drei Fingern als Merkhilfe",
+     "mass": "in der Reihenfolge Anfang, Mitte, Ende",
+     "inhalt": "einen kleinen Moment",
+     "op": "erzählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit je einem Satz zu jedem Finger, erlebt oder ausgedacht",
+     "erw": "mit einem genauen Detail zu jedem Finger"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der zweiten und dritten Runde",
+     "mass": "durch Einbauen der erfragten Angaben",
+     "inhalt": "die eigene Erzählung",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mindestens eine erfragte Angabe einbauen",
+     "erw": "dieselbe Sache passend für zwei verschiedene Zuhörer erzählen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Abschlussgespräch",
+     "mass": "an einem eigenen Beispiel",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Erzählung für Zuhörende, die nicht dabei waren, mehr Angaben braucht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Neu dazu kam …, weil mein Partner gefragt hat.“",
+     "erw": "am Unterschied zwischen der Fassung für die Oma und für den besten Freund"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Die Geschichte, die keiner versteht",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt ohne Vorwarnung und sehr aufgeregt die wirre Fassung.\nFragt: „Habt ihr alles verstanden? Was wollt ihr wissen?“ Beantwortet jede Frage knapp und schreibt das Fragewort an die Tafel.\nErzählt danach die klare Fassung und fragt: „Was habe ich eingebaut?“\nNennt das Ziel: „Ihr erzählt gleich dreimal, jedes Mal jemandem, der nicht dabei war.“",
+    "kinder": "Lachen oder stutzen und fragen: „Wer hat geguckt?“, „Welches Ding?“, „Wo war das?“, „Warum ist er weggerannt?“\nHören die klare Fassung.\nNennen: „den Namen“, „den Garten“, „dass es ein Hausschuh war“, „was zuerst kam“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wirr und klar"
+     }
+    ],
+    "kommentar": "Die Kinder spüren die Lücke zuerst selbst. Ihre Fragen werden zum Werkzeug für die Partnerrunden.",
+    "kommentarAp": "Ein komischer Auftritt der Lehrkraft lockert und erlaubt, dass Erzählen auch misslingen darf."
+   },
+   {
+    "phase": "Planungsphase: Mein kleiner Moment an drei Fingern",
+    "min": 6,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Wählt einen kleinen Moment, der ein paar Minuten gedauert hat. Er muss nicht aufregend sein. Ausgedacht ist erlaubt.“\nZeigt an der Tafel drei Ideen: etwas verloren, ein Tier getroffen, etwas ist umgekippt.\nMacht vor: Daumen „Anfang: Der Schuh stand vor der Tür“, Zeigefinger „Mitte: Bello rennt damit weg“, Mittelfinger „Ende: Er liegt im Salatbeet“.\nGibt eine stille Minute, dann flüstern die Kinder ihre drei Finger dem Nachbarn.",
+    "kinder": "Denken still nach und tippen nacheinander drei Finger an.\nFlüstern zu jedem Finger ein paar Wörter.\nWer keine Idee hat, nimmt eine der drei Tafelideen oder erfindet etwas.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Drei Finger halten die Reihenfolge, ohne dass ein Text entsteht, den die Kinder ablesen oder auswendig sagen.",
+    "kommentarAp": "Niemand muss Privates erzählen. Die stille Minute gibt auch langsamen Kindern Vorsprung.",
+    "auftrag": [
+     "6 Minuten",
+     "Such dir einen Moment und lege Anfang, Mitte und Ende auf drei Finger.",
+     "Erst allein, dann flüsternd mit dem Nachbarn",
+     "Tafelideen",
+     "Fertig, wenn du zu jedem Finger etwas sagen kannst.",
+     "Nachbarkind hört die drei Stichworte",
+     "Drei-Finger-Plan"
+    ]
+   },
+   {
+    "phase": "Erzählphase 1: Fragt alles, was unklar ist",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kugellager"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt den Doppelkreis: innen 12 Stühle nach außen, außen 12 Stühle nach innen.\nSagt: „Erst erzählt innen, außen hört zu und fragt. Beim Klang tauscht ihr die Aufgabe.“\nSteuert: je 1 Minute erzählen, 2 Minuten fragen und antworten, Klangschale, Wechsel.\nHört mit, notiert zwei gute Nachfragen für die Reflexion.",
+    "kinder": "Erzählen den Moment an drei Fingern.\nFragen als Zuhörende: „Wer ist Ben?“, „Wo genau?“, „Was hast du dann gemacht?“\nMerken sich, was gefragt wurde.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Klangschale, 24 Stühle im Doppelkreis"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst die Fragen des Gegenübers zeigen, was der erzählenden Person selbst klar war und anderen nicht.",
+    "kommentarAp": "Der feste Klang gibt Sicherheit. Zwölf Paare sprechen gleichzeitig, niemand muss vor allen reden.",
+    "auftrag": [
+     "8 Minuten",
+     "Erzähle deinen Moment. Dann darf dein Gegenüber alles fragen.",
+     "Mit dem Kind gegenüber",
+     "Fragekarten, drei Finger",
+     "Fertig, wenn beide erzählt und gefragt haben.",
+     "Der Erzähler merkt sich eine Frage",
+     "Kugellager Runde 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält beim Zuhören die drei Fragekarten und zeigt auf die passende, bevor es fragt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fragt ohne Karten und knüpft an: „Du hast Garten gesagt. Wessen Garten?“"
+     }
+    ]
+   },
+   {
+    "phase": "Erzählphase 2 und 3: Neu erzählt vor neuen Ohren",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kugellager"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Außen rückt drei Plätze nach rechts. Überlegt kurz: Was wurde gefragt? Baut es ein, bevor wieder jemand fragen muss.“\nRunde 2: je anderthalb Minuten erzählen, anderthalb Minuten fragen, dann tauschen innen und außen.\nLässt außen noch einmal fünf Plätze rücken.\nRunde 3: je 2 Minuten erzählen. Nach jedem Erzählen sagt das Gegenüber: „Ich habe verstanden: …“ oder stellt eine letzte Frage.\nGibt den Erweiterten ihre Karte „Für wen erzählst du?“.",
+    "kinder": "Tippen die Finger an und ergänzen: „Ben, das ist mein Cousin, …“\nStellen neue Fragen oder sagen: „Jetzt ist alles klar.“\nFassen in Runde 3 in einem Satz zusammen, was sie verstanden haben.\nWer früh fertig ist, fragt: „Wie sah das aus?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Für wen erzählst du?"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim zweiten und dritten Erzählen steht der Inhalt schon fest, die Aufmerksamkeit ist frei für das, was fehlte. Das neue Gegenüber macht die Wiederholung sinnvoll.",
+    "kommentarAp": "Niemand muss sich verbessern lassen. Gefragt wird aus Interesse, und wer fertig ist, darf weiterfragen.",
+    "auftrag": [
+     "14 Minuten",
+     "Erzähle deinen Moment noch zweimal und baue ein, was gefragt wurde.",
+     "Mit wechselnden Partnern im Doppelkreis",
+     "Drei Finger, Fragekarten",
+     "Fertig nach drei Runden.",
+     "Gegenüber sagt, was es verstanden hat",
+     "Kugellager Runde 2 und 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut eine erfragte Angabe ein. Die Fragekarten bleiben beim Zuhören in der Hand."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erzählt in Runde 2 für die Oma, die die Schule nicht kennt, in Runde 3 für den besten Freund, der alle Kinder kennt (Karte)."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was kam dazu, was flog raus?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bittet ein freiwilliges Kind, seine dritte Fassung zu erzählen.\nFragt das Kind: „Was kam neu dazu? Was hast du weggelassen?“\nFragt die Erweiterten: „Was war für die Oma anders als für den Freund?“\nHält fest: „Wer nicht dabei war, braucht: Wer, wo, was zuerst.“\nBlitzlicht: „Meine Erzählung ist besser geworden, weil …“",
+    "kinder": "Hören das Beispiel.\nNennen: „Ich habe gesagt, wer Ben ist.“, „Das mit dem Frühstück war unwichtig.“\nVergleichen: „Der Oma musste ich erklären, was der Hort ist.“\nSagen reihum einen Halbsatz oder geben das Wort weiter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Vergleich von erster und dritter Fassung macht den Zuwachs an einem Beispiel sichtbar und begründbar.",
+    "kommentarAp": "Nur wer mag, erzählt vor allen. Weitergeben ist erlaubt."
+   }
+  ],
+  "material": "24 Stühle für den Doppelkreis (oder Platz zum Stehen)\n1 Klangschale\nTimer",
+  "notizen": "Plan B\n– Zeit knapp: In Runde 3 erzählt nur der Innenkreis, außen sagt, was es verstanden hat. Danach 1 Minute umgekehrt.\nErwartete Ergebnisse\n– In der dritten Fassung sind Personen und Ort genannt, die Reihenfolge stimmt.\n– Die Erzählungen werden oft länger. Kürzer ist auch gut, wenn Unwichtiges wegfällt.\nOrganisation\n– Erst drei, dann fünf Plätze rücken ergibt bei 12 Paaren jedes Mal ein neues Gegenüber.\n– Ungerade Zahl: ein Dreierplatz, zwei Kinder erzählen nacheinander.\n– Wer nichts Privates erzählen möchte, erzählt Ausgedachtes. Kinder mit wenig Deutsch dürfen zeigen und vormachen.",
+  "sachanalyse": "Erzählen für ein Gegenüber\n– Wer Personen und Orte einführt, die andere nicht kennen, beachtet deren Vorwissen [[sks 38]]\n– Zum roten Faden gehört auch, beim Thema zu bleiben [[sks 38]]\n– Satzverbindungen wie Bindewörter und Fürwörter halten die Teile einer Erzählung zusammen [[sks 38]]\n– Beobachten lässt sich, ob ein Kind seine Angaben auf das Gegenüber abstimmt [[sks 91]]\n– Zum Erzählen gehört auch, Folgerungen zu erkennen [[sks 11]]\nWas Kinder mitbringen\n– Manchmal schätzen Kinder falsch ein, was ihr Gegenüber schon weiß [[sks 11]]\n– Gerade der Anfang, wer und wo, gelingt jüngeren Kindern oft erst durch Nachfragen [[dehn15 15–16]]\nErzählen ermutigen\n– Was Kinder erzählen, ist grundsätzlich erzählwürdig, ein „Na und?“ würgt das Weitererzählen ab [[dehn15 14]]\n– Weil in der Schule immer auch bewertet wird, muss das Eigene geschützt bleiben [[dehn15 12–13]]\n– Schriftliches Erzählen gelingt oft differenzierter als mündliches, vermutlich durch weniger Gesprächsdruck und mehr Planungszeit [[dehn15 20–21]]",
+  "lernvoraussetzungen": "Die Kinder können ein Erlebnis in einigen Sätzen erzählen und kennen Fragewörter. Partnerarbeit mit Klangzeichen ist eingeführt, der Doppelkreis wird angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein kurzes Erlebnis in einigen Sätzen erzählen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "W-Fragen an ein Gegenüber stellen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf ein Klangzeichen den Platz wechseln",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was ich selbst vor Augen habe, weiß mein Gegenüber auch."
+    },
+    {
+     "t": "Eine Nachfrage heißt, dass ich schlecht erzählt habe."
+    },
+    {
+     "t": "Beim zweiten Mal muss ich wortgleich erzählen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fragekarten für unsichere Zuhörer, freies Anknüpfen für sichere",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Zuhörerrollen für Kinder, die schon klar erzählen",
+     "art": "diff"
+    },
+    {
+     "t": "Doppelkreis vor der Stunde oder in der Pause stellen",
+     "art": "orga"
+    },
+    {
+     "t": "Fragewörter an der Tafel sichtbar",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Fragekarten und die Karten „Für wen erzählst du?“ drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Die wirre und die klare Fassung zweimal laut üben",
+    "tage": 1
+   },
+   {
+    "t": "Platz für den Doppelkreis räumen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wirr und klar",
+    "art": "text",
+    "text": "Wirr (schnell, ohne Pause):\n„Und dann ist der da hin und das Ding war weg! Der hat so geguckt! Und ich hinterher, und da lag es, voll mit dem Grünzeug!“\n\nKlar:\n„Gestern Nachmittag habe ich meine Hausschuhe vor die Gartentür gestellt. Bello, der Hund von nebenan, hat sich den linken geschnappt. Er hat mich kurz angeguckt und ist mit dem Schuh durch die Lücke im Zaun gerannt. Ich lief auf Socken hinterher. Gefunden habe ich den Schuh im Salatbeet. Er war nass, voller Erde und Salatblätter.“\n\nDie Geschichte ist erfunden."
+   },
+   {
+    "id": "k2",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Wer?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Wo?",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Was dann?",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Für wen erzählst du?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Runde 2: Dein Gegenüber ist jetzt eine Oma. Sie kennt eure Schule nicht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Runde 3: Dein Gegenüber ist jetzt dein bester Freund. Er kennt alle Kinder und Räume.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Du warst nicht dabei!\n\nDaumen: Anfang\nZeigefinger: Mitte\nMittelfinger: Ende\n\nIdeen: etwas verloren, ein Tier getroffen, etwas ist umgekippt\n\nWer nicht dabei war, fragt: Wer? Wo? Wann? Was dann? Wie sah es aus?"
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Erzählen eines Partnerkindes mit gezielten Fragen unklare Personen, Orte und Abläufe erfragen.",
+   "Die Schülerinnen und Schüler können mit drei Fingern als Merkhilfe in der Reihenfolge Anfang, Mitte, Ende einen kleinen Moment erzählen.",
+   "Die Schülerinnen und Schüler können in der zweiten und dritten Runde durch Einbauen der erfragten Angaben die eigene Erzählung überarbeiten.",
+   "Die Schülerinnen und Schüler können im Abschlussgespräch an einem eigenen Beispiel begründen, warum eine Erzählung für Zuhörende, die nicht dabei waren, mehr Angaben braucht."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zurückerzählt",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Erzählen",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Jetzt erzählt das Gegenüber deine Geschichte in der Du-Form zurück. Du hörst nur zu. Was ist angekommen, was fehlt, was ist anders geworden?“\nFragt danach: „Lag es am Erzählen oder am Zuhören?“",
+   "kinder": "Außen erzählt die gehörte Geschichte zurück: „Du hast …“. Innen ergänzt oder berichtigt, zum Beispiel „Es war nicht mein Bruder, es war mein Cousin.“ Danach tauschen sie.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die dritte Runde schnell ging. Die erzählende Person prüft, ob ihre Angaben wirklich verstanden wurden. Weitererzählt wird nur im Paar."
+  },
+  "dida": {
+   "exemplar": "Wer von etwas erzählt, das nur er erlebt hat, muss ersetzen, was das Gegenüber nicht sieht: Namen, Ort, Reihenfolge. Am kleinen Moment mit dem Hausschuh oder dem eigenen Sturz ist das überschaubar. Dasselbe gilt, wenn jemand einen Streit schildert, den Weg erklärt oder am Telefon berichtet.",
+   "gegenwart": "Drittklässler erzählen zu Hause vom Schultag und auf dem Schulhof vom Wochenende und ernten oft ein „Hä, wer?“. Sie meinen dann, das Gegenüber höre nicht richtig zu. Die Stunde zeigt, dass Nachfragen auf eine Lücke weisen, die man schließen kann.",
+   "zukunft": "Die erfragten Angaben sind dieselben, die später in der Einleitung eines Erlebnistextes, in einem Bericht oder in einer Vorgangsbeschreibung gebraucht werden. Das Überarbeiten nach Rückfragen ist der Kern der Schreibkonferenz, hier noch mündlich und ohne Schreibaufwand.",
+   "struktur": "Verständlich ist eine Erzählung nicht an sich, sondern für jemanden: Je weniger das Gegenüber weiß, desto mehr muss gesagt werden. Die Nachfrage deckt die Lücke auf, die nächste Fassung schließt sie. Anfang, Mitte und Ende ordnen das Geschehen, die Fragewörter ergänzen, was zum Verstehen noch fehlt.",
+   "zugang": "Die wirre Fassung reizt zum Unterbrechen, weil die Lehrkraft aufgeregt ist und niemand weiß, worum es geht. Aus den Zwischenrufen entsteht die Fragenliste. Der eigene Moment darf winzig sein, so findet jedes Kind in einer Minute etwas.",
+   "reduktion": "Geübt wird allein die Verständlichkeit für ein Gegenüber. Spannung, Stimme und Ausschmückung bleiben bewusst beiseite, sonst ginge die Aufmerksamkeit dorthin. Die drei Finger sind gröber als jedes Erzählmodell, genügen aber für ein Geschehen von wenigen Minuten.",
+   "methodik": "Der Doppelkreis gibt jedem Kind dreimal Redezeit und jedes Mal ein Gegenüber, das die Geschichte nicht kennt. Feste Partner würden beim zweiten Mal schon alles wissen, dann gäbe es keinen Grund zu erklären. Aufgeschrieben wird nichts, weil die Kinder sonst beim Wiederholen am ersten Wortlaut hängen.",
+   "diff": "Alle erzählen dreimal und fragen. Die Basis hält drei Fragekarten und baut mindestens eine erfragte Angabe ein, auch mit kurzen Sätzen. Wer schon klar erzählt, fragt anknüpfend und passt die Geschichte an Oma oder Freund an. Die Lehrkraft gibt die Karte „Für wen erzählst du?“ aus, wenn ein Kind in Runde 1 ohne Rückfrage verstanden wurde.",
+   "schwierig": "Zuhörende fragen nicht, sondern nicken; dann gilt: erst eine Frage, dann Wechsel. Ein Kind nimmt Nachfragen als Kritik; die Lehrkraft sagt, dass gefragt wird, weil es interessiert. Manche sagen die erste Fassung wortgleich auf; sie nennen vor der Runde eine Sache, die neu hinein kommt."
+  }
+ },
+ "blaetter": []
+}

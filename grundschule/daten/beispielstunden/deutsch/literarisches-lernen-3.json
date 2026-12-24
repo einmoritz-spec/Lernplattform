@@ -1,0 +1,510 @@
+{
+ "thema": "deutsch/literarisches-lernen",
+ "titel": "Klopf, klopf, ist noch Platz? Eine Geschichte, die wiederkommt",
+ "kurz": "Die Kinder sprechen den Kehrreim mit, hören, wann er einmal anders klingt, und erfinden in Gruppen einen neuen Gast für Igels Höhle.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Eine vorgelesene Geschichte mit Wiederholungen mitsprechen und szenisch weiterführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "einfache stilistische Mittel erkennen und deren Wirkung beschreiben"
+   }
+  },
+  "grobziel2": "Eine Figur im gemeinsamen Spiel mit Stimme, Geräusch und Bewegung darstellen",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "Rollen im szenischen Spiel gestalten"
+   }
+  },
+  "kinderziel": "Heute hören wir, was in einer Geschichte wiederkommt und wann es plötzlich anders ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorlesen",
+     "mass": "an der richtigen Stelle",
+     "inhalt": "den Kehrreim",
+     "op": "mitsprechen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit Klopfen auf den Boden und dem Satz „Komm rein, wir rücken!“",
+     "erw": "beide Sätze auswendig, auch mit veränderter Stimme für jeden Gast"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Auftritt des Bären",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Unterschied zu den Gästen davor",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Höhle und „Jetzt sagt Igel Ohje.“",
+     "erw": "mit dem Grund, warum der Bär die Reihe unterbricht: „Er ist zu groß.“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "hörbar und passend",
+     "inhalt": "einen neuen Gast mit Geräusch und Gang",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "als Bewohner der Höhle mit Klopfen und Kehrreim",
+     "erw": "als neuer Gast mit eigenem Geräusch und der Entscheidung, was Igel antwortet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "mit einem Beispiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "woher man beim Zuhören ahnt, was gleich kommt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "durch Vormachen des Klopfens vor einem neuen Gast",
+     "erw": "in einem Satz mit „weil“, zum Beispiel „Weil es immer so war.“"
+    }
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Ein Seil von etwa 6 Metern und die Tierkarten bereitlegen, Bildkarten ausschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Die Geschichte mit Pausen zweimal laut lesen und den Bären mit tieferer Stimme üben",
+    "tage": 1
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Regen und Höhle",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Vorlesen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt das Seil als Höhle auf den Boden und setzt die Igelkarte hinein. Trommelt leise mit den Fingern.\nFragt: „Was hört ihr? Wo würde sich Igel verstecken?“\nStellt das Ziel vor: „In dieser Geschichte kommt etwas immer wieder. Hört genau hin.“\nLiest bis zum Hasen vor (Karte „Geschichte“) und gibt den Kindern, die Igel, Maus und Hase spielen, die Tierkarten.\nKlopft bei jedem Gast zweimal auf den Boden und wartet vor der Antwort.",
+    "kinder": "Trommeln mit und sagen: „Regen!“\nKinder mit Igel-, Maus- und Hasenkarte treten ans Seil und setzen sich hinein.\nKlopfen beim zweiten Gast schon mit.\nSprechen einzelne Wörter nach: „Komm rein!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seil als Höhle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten der Geschichte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Geschichte"
+     }
+    ],
+    "kommentar": "Die Höhle auf dem Boden macht den Platzmangel später sichtbar. Schon beim zweiten Gast bilden sich die Erwartung und der Wortlaut ein.",
+    "kommentarAp": "Das Trommeln ist ein ruhiges Anfangsritual, an dem alle teilhaben. Die Plätze in der Höhle gehen nacheinander an verschiedene Kinder."
+   },
+   {
+    "phase": "Weiter geht's: Wir ahnen es",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt vor dem Fuchs: „Was wird Igel gleich sagen? Wer weiß es?“\nLiest den Fuchsteil und lässt alle beide Sätze sprechen: Klopfer fragt, Höhle antwortet.\nVariiert die Stimme: leise, fröhlich, wie eine Maus.\nFragt: „Woher habt ihr gewusst, was kommt?“",
+    "kinder": "Rufen: „Komm rein, wir rücken!“\nDie Hälfte klopft und fragt, die andere antwortet mit Igel.\nRücken am Seil näher zusammen.\nSagen: „Weil das vorher auch so war.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seil als Höhle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten der Geschichte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Geschichte"
+     }
+    ],
+    "kommentar": "Vorhersagen machen die Regelmäßigkeit bewusst, ohne ein Fachwort zu brauchen. Der Wechsel der Stimme hält die Wiederholung lebendig.",
+    "kommentarAp": "Zwei Gruppen mit fester Aufgabe: Alle sind drin, niemand muss allein sprechen."
+   },
+   {
+    "phase": "Der Bär: Ohje!",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Liest mit tiefer Stimme: „Stampf, stampf.“ Macht eine lange Pause vor Igels Antwort und liest dann: „Ohje.“\nFragt: „Hat Igel das vorher gesagt? Was ist jetzt anders?“\nLässt vermuten und das Ergebnis ausprobieren: ein Bärenkind stellt sich ans Seil.\nFragt: „Was könnten die Tiere tun?“ und lässt zwei Ideen spielen: enger rücken oder alle ziehen unter eine große Tanne um.\nLiest den passenden Schluss von der Karte.",
+    "kinder": "Stellen still fest, dass der Kehrreim nicht kommt, und sagen: „Ohje!“\nVergleichen: „Vorher hat er ‚Komm rein‘ gesagt.“\nSpielen den Bären, rücken zusammen oder ziehen um.\nHören den Schluss.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seil als Höhle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten der Geschichte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Geschichte"
+     }
+    ],
+    "kommentar": "Die Pause vor „Ohje“ lässt den Bruch spüren, bevor er erklärt wird. Das Ausprobieren zeigt, warum die Reihe stoppt: Die Höhle ist zu klein.",
+    "kommentarAp": "Das Bärenspiel darf laut und lustig sein, der Schluss ist friedlich. So wird aus Spannung kein Schreck."
+   },
+   {
+    "phase": "Wir erfinden einen neuen Gast",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet vier Gruppen zu je sechs Kindern in den vier Ecken. Jede Ecke hat ein Stück Seil und eine Gastkarte.\nSagt: „Euer Gast klopft. Macht sein Geräusch und seinen Gang. Entscheidet: Was sagt Igel?“\nGeht von Gruppe zu Gruppe und lässt einmal vorsprechen.\nWer früh fertig ist, malt mit dem Finger die Höhle für den nächsten Gast in die Luft und denkt sich noch einen aus.",
+    "kinder": "Wählen mit der Karte den Gast: Frosch, Ente, Eule oder Eichhörnchen.\nÜben Geräusch und Gang: „Quak, platsch.“\nSpielen: Gast klopft, Höhle antwortet.\nBegründen die Antwort: „Der Frosch ist klein, er passt noch rein.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 kurze Seile"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gastkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Ecken mit Platz"
+     }
+    ],
+    "kommentar": "Die Kinder benutzen das gehörte Muster selbst und entscheiden, ob es gilt oder gebrochen wird. So bauen sie den Text weiter, ohne zu schreiben.",
+    "kommentarAp": "Sechs Kinder pro Ecke sind überschaubar. Der Gast ist die aufregende Rolle, die Höhlenbewohner sprechen gemeinsam.",
+    "auftrag": [
+     "9 Minuten",
+     "üben und spielen",
+     "zu sechst",
+     "Gastkarten und Kehrreim",
+     "Euer Gast kann klopfen und bekommt eine Antwort",
+     "Die Lehrkraft hört einmal zu",
+     "Erfindet einen neuen Gast."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bewohner der Höhle: zusammen klopfen und den Kehrreim sprechen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Der neue Gast: eigenes Geräusch, Gang und die Entscheidung, was Igel antwortet, mit Grund."
+     }
+    ]
+   },
+   {
+    "phase": "Vorführen: Die lange Geschichte",
+    "min": 7,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest zum Anfang: „Plitsch, platsch. Es regnet immer noch.“ Ruft die Gruppen nacheinander ins Seil.\nBittet die Zuschauenden: „Vor der Antwort die Hand auf den Mund, wenn ihr sie ahnt.“\nSagt nach jedem Auftritt kurz: „Komm rein oder Ohje? Wieder etwas Neues!“",
+    "kinder": "Jede Gruppe tritt nacheinander auf, ihr Gast klopft mit Geräusch.\nDie Klasse ahnt die Antwort und klopft leise mit.\nKlatschen am Ende für die ganze lange Geschichte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seil als Höhle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gastkarten"
+     }
+    ],
+    "kommentar": "Vier Auftritte nacheinander ergeben eine neue, lange Geschichte nach demselben Muster. Das Ahnen mit der Hand prüft, ob alle die Regel haben.",
+    "kommentarAp": "Alle Gruppen gehören zur selben Geschichte, das stiftet Zusammenhalt. Die Zuschauenden haben eine leise Aufgabe."
+   },
+   {
+    "phase": "Reflexion: Wann war es anders?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Woher habt ihr gewusst, was kommt? Wann war es anders?“\nKlopft zweimal und sagt nichts. Wartet, was die Kinder tun.\nZeigt drei Gesichter an der Tafel: „Zeig auf das Gesicht: So gut konnte ich mitsprechen.“",
+    "kinder": "Sagen: „Immer klopf, klopf!“ und „Beim Bären hat er Ohje gesagt.“\nAntworten auf das Klopfen: „Komm rein, wir rücken!“\nZeigen auf das passende Gesicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit drei Smileys"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten der Geschichte"
+     }
+    ],
+    "kommentar": "Das stumme Klopfen zeigt, dass die Kinder die Antwort schon im Ohr haben. Die Frage nach dem Bären holt die Einsicht noch einmal in Worte.",
+    "kommentarAp": "Die Kinder dürfen ehrlich sagen, wie es ging. Das Gesicht ersetzt lange Antworten."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine leise Geschichte",
+   "min": 4,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Sagt: „Jetzt klopft ihr zu zweit auf den Tisch. Ein Kind ist der Gast, eins Igel. Sprecht ganz leise wie Mäuse.“",
+   "kinder": "Klopfen auf den Tisch, fragen flüsternd „ist noch Platz?“ und antworten „Komm rein, wir rücken!“ oder „Ohje“.\nTauschen die Rollen.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Auftritte schnell waren. Jedes Kind spricht dann beide Sätze selbst, auch die stillen."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tierkarten der Geschichte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Igel",
+      "bild": "bilder/schulgarten/fibel/igel.webp"
+     },
+     {
+      "v": "Maus",
+      "bild": "bilder/sachunterricht/landwirtschaft/feldmaus.webp"
+     },
+     {
+      "v": "Hase",
+      "bild": "bilder/sachunterricht/landwirtschaft/feldhase.webp"
+     },
+     {
+      "v": "Fuchs",
+      "bild": "bilder/sachunterricht/wald/rotfuchs.webp"
+     },
+     {
+      "v": "Bär",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='none' stroke='black' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'><circle cx='55' cy='50' r='24'/><circle cx='145' cy='50' r='24'/><circle cx='100' cy='105' r='68'/><ellipse cx='100' cy='130' rx='34' ry='26'/><path d='M100 128 L100 144 M84 150 Q100 160 116 150'/></g><g fill='black'><circle cx='75' cy='90' r='8'/><circle cx='125' cy='90' r='8'/><ellipse cx='100' cy='119' rx='13' ry='9'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Geschichte",
+    "art": "text",
+    "text": "Es regnet. Plitsch, platsch. Igel sitzt trocken in seiner Höhle.\nDa kommt Maus. Trippel, trippel.\n„Klopf, klopf, ist noch Platz?“\n„Komm rein, wir rücken!“\n\nPlitsch, platsch. Da kommt Hase. Hopp, hopp.\n„Klopf, klopf, ist noch Platz?“\n„Komm rein, wir rücken!“\n\nPlitsch, platsch. Da kommt Fuchs. Schleich, schleich. „Ich tu keinem was, ich bin nur nass“, sagt er.\n„Klopf, klopf, ist noch Platz?“\n„Komm rein, wir rücken!“\n\nPlitsch, platsch. Der Wind pfeift. Da kommt Bär. Stampf, stampf. Die Erde wackelt.\n„KLOPF, KLOPF, ist noch Platz?“\nIgel schaut den Bären an. Er schaut in die Höhle. Dann sagt er:\n„Ohje.“\n\nSchluss A (enger rücken): „Dann rücken wir ganz, ganz eng.“ Maus setzt sich auf Hases Ohr. Fuchs zieht den Schwanz ein. Und der Bär passt hinein.\nSchluss B (umziehen): „Kommt, wir gehen unter die große Tanne.“ Alle laufen los. Unter der Tanne ist Platz für alle. Sogar für den Bären."
+   },
+   {
+    "id": "k3",
+    "name": "Gastkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Frosch",
+      "bild": "bilder/sachunterricht/tpw/amphibien/europaeischer-laubfrosch.webp"
+     },
+     {
+      "v": "Ente",
+      "bild": "bilder/sachunterricht/landwirtschaft/hausente.webp"
+     },
+     {
+      "v": "Eule",
+      "bild": "bilder/sachunterricht/wald/waldkauz.webp"
+     },
+     {
+      "v": "Eichhörnchen",
+      "bild": "bilder/sachunterricht/wald/eichhoernchen.webp"
+     }
+    ]
+   }
+  ],
+  "sachanalyse": "Was Wiederholung im Text leistet\n– Kinder im Grundschulalter sind offen für Wiederholung, Reihung und Gegensatz in Liedern, Bilderbüchern und Geschichten [[spin06ll 9]]\n– Entscheidend ist, die Wirkung einer sprachlichen Gestaltung zu erleben, nicht sie zu benennen [[spin06ll 9]]\n– Feste Formeln und Wiederholungen helfen beim Verarbeiten eines Textes ohne Schrift [[abraham08 21–22]]\nHören als Zugang\n– Zum literarischen Lernen gehören Hören und Sehen, es beginnt vor dem Lesenlernen [[spin06ll 6–7]]\n– Beim Vorlesen lassen Pausen und Tempo Vorstellungen entstehen [[spin06ll 16]]\n– Kinder wissen oft mehr, als sie erklären können [[spin06ll 16]]\nErfahrung und Erwartung\n– Eine ästhetische Erfahrung beginnt oft dort, wo etwas Unerwartetes eine Erwartung durchkreuzt [[duncker99 11–12]]\n– Eindrücke werden auch in Bewegung und Szene verarbeitet, dabei entstehen neue Bedeutungen [[duncker99 12–15]]",
+  "material": "1 Seil (etwa 6 Meter), 4 kurze Seile (je 3 Meter), Tafel mit drei Gesichtern",
+  "notizen": "Plan B\n– Viel Unruhe: Die Höhle bleibt an der Tafel, die Tierkarten werden dort angeheftet, die Kinder klopfen am Platz.\n– Zeit knapp: Zwei Gruppen führen vor, die anderen am nächsten Tag.\nErwartete Ergebnisse\n– Der Kehrreim wird nach dem zweiten Gast mitgesprochen.\n– Unterschied: Beim Bären sagt Igel „Ohje“, weil er zu groß ist.\n– Neue Gäste: Frosch oder Ente passen hinein, ein großer Gast führt zu „Ohje“.\nOrganisation\n– Regel fürs Spiel: Am Seil nur sitzen oder hocken, niemand zieht am Seil.\n– Vier Ecken vor der Stunde frei räumen.",
+  "lernvoraussetzungen": "Die Kinder können einer kurzen Geschichte zuhören, in der Gruppe im Wechsel sprechen und sich zusammen bewegen. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer vorgelesenen Geschichte einige Minuten folgen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Sätze im Chor nachsprechen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "sich mit anderen auf engem Raum vorsichtig bewegen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder erwarten auch beim Bären den Kehrreim und sprechen ihn weiter."
+    },
+    {
+     "t": "Manche Kinder erklären den Bruch mit „Der Bär ist böse“ statt mit seiner Größe."
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Die Bewohnerrolle mit gemeinsamem Kehrreim für unsichere Kinder"
+    },
+    {
+     "art": "diff",
+     "t": "Die Gastrolle mit Entscheidung und Begründung für sichere Kinder"
+    },
+    {
+     "art": "sprache",
+     "t": "„rücken“ vormachen: zusammenrutschen, damit Platz entsteht"
+    },
+    {
+     "art": "orga",
+     "t": "Klares Stoppzeichen vor dem Spielen vereinbaren"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "dida": {
+   "exemplar": "Die Geschichte steht für viele Texte, die von Wiederholung leben: Märchen mit dreimal derselben Frage, Lieder mit Refrain, Bilderbücher mit Kettenmuster. Wer hier erlebt hat, wie eine Erwartung entsteht und bricht, hat das Werkzeug für alle diese Texte.",
+   "gegenwart": "Die Kinder kennen Refrains aus Liedern, Abzählreime vom Spielen und Vorlesegeschichten, bei denen sie mitsprechen, sobald sie den Satz kennen. Auch „Darf ich mitspielen?“ und die Antwort darauf gehören zum Alltag jeder ersten Klasse.",
+   "zukunft": "In Klasse 2 und 3 untersuchen die Kinder, warum ein Gedicht klingt oder ein Märchen dreimal dasselbe tut. Dafür brauchen sie zuerst die Erfahrung am eigenen Ohr. Auch das freie Weiterschreiben nach einem Muster wird hier mündlich vorbereitet.",
+   "struktur": "Drei Beziehungen machen die Sache aus: Die wiederholten Sätze wecken eine Erwartung, die Erwartung lässt mitsprechen, und die Abweichung beim Bären lenkt die Aufmerksamkeit auf das Neue. Ohne die Wiederholung davor hätte „Ohje“ keine Wirkung.",
+   "zugang": "Die Höhle aus Seil, der Regen auf den Fingern und das Klopfen auf den Boden machen die Geschichte mit dem Körper erlebbar. Fragwürdig wird sie in der Pause vor „Ohje“: Die Kinder sind sicher, was kommt, und irren sich.",
+   "reduktion": "Es geht nur um Wiederholung und Bruch, nicht um Reim, Metapher oder die Deutung des Bären. Das Fachwort Kehrreim bleibt der Lehrkraft, die Kinder sagen „der Satz, der wiederkommt“. Der eigene kurze Text ist auf wenige Wörter pro Gast reduziert, damit ihn alle im Ohr behalten.",
+   "methodik": "Zuerst hören und mitklopfen, dann vorhersagen, erst danach der Bruch. Würde der Bär früher auftreten, gäbe es noch keine Erwartung. Die Gruppen erfinden erst nach dem gemeinsamen Spiel, weil sie das Muster dann verlässlich kennen. Gemalt oder gelesen wird nicht, damit der Klang im Mittelpunkt bleibt.",
+   "diff": "Alle klopfen, sprechen den Kehrreim und hören den Unterschied. Basis: als Höhlenbewohner im Chor mit klarem Satz. Erweitert: als neuer Gast mit Geräusch, Gang und der Entscheidung über Igels Antwort. Die Lehrkraft verteilt die Gastrolle an Kinder, die beim Fuchs schon ohne Vorsprechen geantwortet haben.",
+   "schwierig": "Kinder drängen alle in die kleine Höhle: Plätze vorher begrenzen, sonst kommentiert Igel „Ohje“. Ein Gast wird beliebig laut: Stoppzeichen und leiser Neustart. Beim Bären wird trotzdem „Komm rein“ gerufen: das als Beweis nehmen, dass der Satz schon sitzt, und dann fragen, was Igel wirklich sagt."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vorlesen an der richtigen Stelle den Kehrreim mitsprechen.",
+   "Die Schülerinnen und Schüler können beim Auftritt des Bären mit eigenen Worten den Unterschied zu den Gästen davor beschreiben.",
+   "Die Schülerinnen und Schüler können in der Gruppe hörbar und passend einen neuen Gast mit Geräusch und Gang darstellen.",
+   "Die Schülerinnen und Schüler können am Ende der Stunde mit einem Beispiel erklären, woher man beim Zuhören ahnt, was gleich kommt."
+  ]
+ },
+ "blaetter": []
+}

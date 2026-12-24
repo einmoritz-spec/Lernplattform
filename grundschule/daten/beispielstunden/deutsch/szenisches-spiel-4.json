@@ -1,0 +1,580 @@
+{
+ "thema": "deutsch/szenisches-spiel",
+ "titel": "Stopp, Ben! Was flüstern deine zwei Stimmen im Kopf?",
+ "kurz": "Ben hat Emil etwas versprochen, da lockt eine Einladung. Die Kinder spielen, befragen die Figuren und entwickeln eigene Schlüsse.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein Rollenspiel planen und argumentierend einsetzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "Redebeiträge (z. B. Vorträge, Gedichte, Buchvorstellungen, Rollenspiele, Interviews, Tonaufnahmen, Podcasts, Erklärvideos) planen und funktionsangemessen vortragen bzw. aufnehmen (erzählend, erklärend, informierend, argumentierend, präsentierend)"
+   }
+  },
+  "grobziel2": "Eine Geschichte mit Gestik und Mimik szenisch umsetzen und die Sicht einer Figur übernehmen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-praesentieren",
+    "t": "Texte szenisch umsetzen und mit Hilfe von Gestik und Mimik wirksam gestalten (z. B. bei Lesungen und Aufführungen mitwirken)"
+   }
+  },
+  "kinderziel": "Heute spiele ich Ben, Emil oder Jonas und überlege, was eine faire Entscheidung ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Rolle von Ben, Emil oder Jonas",
+     "mass": "nachvollziehbar",
+     "inhalt": "Gedanken und Beweggründe der Figur",
+     "op": "aussprechen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang auf der Gedankenkarte",
+     "erw": "spontan auf Nachfragen und in der Ich-Form auch mit Zweifeln"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach Stegreifspiel und Befragung",
+     "mass": "mit Gründen für beide Seiten",
+     "inhalt": "die Entscheidung der Figur",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Grund aus der Geschichte",
+     "erw": "mit den Folgen für Emil, Jonas und Ben selbst"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in ihrer Gruppe",
+     "mass": "geplant und bewusst gestaltet",
+     "inhalt": "einen Schluss mit einem Satz an Emil",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "als Ben, Emil oder Jonas mit Stichwort",
+     "erw": "als Spielleitung, die Stopps setzt und Folgen erfragt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuschauen",
+     "mass": "mit einer Begründung",
+     "inhalt": "",
+     "op": "einschätzen",
+     "nach": "ob ein Schluss fair und wahrscheinlich ist"
+    },
+    "th": [
+     "selbst",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit „fair“ oder „nicht fair“ und einem Grund",
+     "erw": "mit dem Unterschied zwischen fair und wahrscheinlich"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Einladungen, eine Uhrzeit",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest den Text „Mittwoch um drei“ vor und hält beim letzten Satz an.\nSagt: „Keiner muss von sich erzählen. Wir denken über Ben nach.“\nFragt: „Worin steckt Ben? Was steht auf dem Spiel?“\nSammelt an der Tafel zwei Spalten: „Zu Jonas“ und „Bei Emil bleiben“.",
+    "kinder": "Hören zu.\nBeschreiben die Lage: „Er hat es Emil versprochen.“, „Jonas will er nicht absagen.“\nNennen erste Gründe und was passieren könnte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Text: Mittwoch um drei"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Entscheidung ist offen und hat auf beiden Seiten etwas Gutes. Das lädt zum Spielen und Begründen ein.",
+    "kommentarAp": "Die Schutzregel zu Beginn macht klar, dass es um eine Figur geht und niemand Privates preisgeben muss."
+   },
+   {
+    "phase": "Stegreifspiel und die Stimmen im Kopf",
+    "min": 18,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Bestimmt zwei Freiwillige als Ben und Emil: „Mittwochfrüh. Emil fragt: Bleibt es bei drei? Spielt ohne Probe.“\nRuft nach etwa einer Minute „Stopp!“.\nSagt: „Ben hört zwei Stimmen. Wer mag, stellt sich hinter ihn und spricht eine.“\nTeilt Gedankenkarten aus und erinnert: „Ich spreche als Ben.“\nLässt drei Runden mit neuen Paaren spielen. Fragt nach jeder: „Welche Stimme war am stärksten?“",
+    "kinder": "Zwei Kinder spielen aus dem Stegreif, zum Beispiel mit Ausrede oder Ehrlichkeit.\nAndere treten hinter Ben und sagen: „Geh hin, weil Jonas sonst nie wieder fragt.“ oder „Bleib, weil Emil sich nicht allein traut.“\nBen antwortet nicht, er hört zu.\nNennen die stärkste Stimme und begründen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gedankenkarten"
+     }
+    ],
+    "kommentar": "Das Hilfs-Ich bringt das Innere der Figur nach außen und macht beide Seiten hörbar. Drei Runden zeigen verschiedene Bens.",
+    "kommentarAp": "Mitmachen ist freiwillig. Wer noch nicht sprechen will, darf mit einem Zeichen die Seite wählen."
+   },
+   {
+    "phase": "Heißer Stuhl: Fragt Ben, Emil und Jonas",
+    "min": 15,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Partnerinterview",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt Paare 2 Minuten Fragen an eine der drei Figuren sammeln: „Fragt nach Gründen, nicht nach Ja und Nein.“\nSetzt nacheinander drei Kinder auf den heißen Stuhl, je 4 Minuten: Ben, Emil, Jonas.\nSagt: „Du antwortest in der Ich-Form.“\nUnterbricht bei Angriffen: „Wir befragen die Figur, nicht das Kind.“\nBeendet jede Runde mit dem Rollenende: „Du bist jetzt wieder du.“",
+    "kinder": "Sammeln Fragen wie „Was befürchtest du?“, „Warum ist Mittwoch so wichtig?“\nBefragen die Figur.\nDie Befragten antworten als Ben, Emil oder Jonas.\nStreifen am Ende die Rolle ab und setzen sich zurück.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Stuhl in der Mitte"
+     }
+    ],
+    "kommentar": "Fragen und Antworten in der Ich-Form machen Beweggründe deutlich, die im Text nicht stehen.",
+    "kommentarAp": "Das feste Ende der Rolle schützt die Spielenden. Jedes Paar hat eine eigene Frage."
+   },
+   {
+    "phase": "Bewegungspause: Zwei Wege",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Geht langsam wie Ben, der zum Fest unterwegs ist.“ Danach: „Jetzt wie Ben, der bei Emil bleibt.“\nFragt leise: „Wie fühlt sich jeder Weg an?“",
+    "kinder": "Gehen um ihren Tisch, erst mit Vorfreude, dann mit schlechtem Gewissen oder Ruhe.\nSagen ein Wort.",
+    "medien": [],
+    "kommentar": "Die Haltung macht die innere Lage spürbar und lockert vor der Gruppenarbeit.",
+    "kommentarAp": "Kurzes Aufstehen nach langem Zuhören."
+   },
+   {
+    "phase": "Gruppen entwickeln ihren Schluss",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet 6 Vierergruppen mit Rollenkarten.\nSagt: „Spielt, wie es weitergeht. Ben muss Emil einen Satz wirklich sagen. Schreibt ihn auf den Streifen.“\nMacht vor, wie die Spielleitung stoppt: „Stopp. Was passiert, wenn Emil das erfährt?“\nGeht herum, fragt: „Ist euer Schluss fair? Ist er wahrscheinlich?“\nSagt nach 14 Minuten: „Noch eine Probe, dann ist die Szene fertig.“",
+    "kinder": "Verteilen die Rollen und reden kurz über den Schluss.\nSpielen aus dem Stegreif, halten bei „Stopp“ an.\nÄndern, wenn die Ausrede Folgen hat.\nSchreiben Bens Satz auf und proben die Szene zweimal.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rollenkarten für die Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Satzstreifen für Bens Satz"
+     },
+     {
+      "typ": "frei",
+      "name": "Filzstifte"
+     }
+    ],
+    "kommentar": "Die Gruppe muss sich entscheiden und den Schluss begründen. Der aufgeschriebene Satz hält die Entscheidung fest.",
+    "kommentarAp": "Jedes Kind hat eine Rolle mit eigenem Auftrag. Unterschiedliche Schlüsse sind ausdrücklich erwünscht.",
+    "auftrag": [
+     "20 Minuten",
+     "Entwickelt und probt euren Schluss.",
+     "Vierergruppe mit vier Rollen",
+     "Rollenkarten, Fragen der Spielleitung",
+     "Fertig, wenn Bens Satz auf dem Streifen steht und die Szene zweimal geprobt ist.",
+     "Die Spielleitung stoppt und fragt nach Folgen",
+     "Szene mit Schluss"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ben, Emil und Jonas: Spielen ihre Rolle mit Stichwort und dürfen die Gedankenkarte benutzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielleitung: Setzt Stopps, befragt eine überzeugende Ausrede auf ihre Folgen und entscheidet mit der Gruppe über den Satz."
+     }
+    ]
+   },
+   {
+    "phase": "Vorspielen und vergleichen",
+    "min": 16,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Zuschauer, ihr achtet auf zwei Dinge: fair und wahrscheinlich.“\nZeichnet ein Kreuz an die Tafel mit „fair“ oben und „wahrscheinlich“ rechts.\nLässt jede Gruppe spielen und den Satz vorlesen (höchstens 2 Minuten).\nHängt je Gruppe eine Nummer an die Stelle, die die Klasse vorschlägt, und fragt: „Warum dort?“\nLässt zum Schluss vergleichen: „Welche zwei Schlüsse liegen weit auseinander?“",
+    "kinder": "Spielen ihren Schluss.\nZuschauende begründen: „Es ist fair, weil Ben ehrlich ist.“\nStreiten über Positionen im Kreuz.\nStellen fest, dass ein fairer Schluss nicht immer der wahrscheinlichste ist.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Satzstreifen für Bens Satz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild: Fair und wahrscheinlich"
+     }
+    ],
+    "kommentar": "Die zwei Achsen trennen Wünschen von Erwarten. So wird das Urteil begründet und nicht nur Geschmack.",
+    "kommentarAp": "Jede Gruppe kommt dran. Applaus und eine Frage sind Rückmeldung genug."
+   },
+   {
+    "phase": "Reflexion: Was habe ich als Figur entdeckt?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Wann wart ihr eurer Figur am nächsten?“\nFragt: „Würde Ben anders handeln, wenn Emil stärker wäre?“\nTeilt Zettel aus: „Schreibt für euch: Ben hätte … sollen, weil …“\nSammelt nur, was Kinder geben möchten.",
+    "kinder": "Berichten aus dem Spiel: „Als Emil hätte ich mich verraten gefühlt.“\nÜberlegen zur Frage.\nSchreiben ihr Urteil.\nGeben freiwillig ab.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Zettel: Mein Urteil"
+     }
+    ],
+    "kommentar": "Das eigene Urteil nach dem Spiel zeigt, ob der Blickwechsel den Gedanken verändert hat.",
+    "kommentarAp": "Das schriftliche Urteil schützt leise Kinder und Unentschlossene."
+   }
+  ],
+  "material": "1 Stuhl für die Mitte\n6 Klebezettel mit den Zahlen 1 bis 6, Filzstifte\nTafel oder Plakat für das Achsenkreuz",
+  "notizen": "Plan B\n– Meldet sich niemand zum Spielen, spielt die Lehrkraft Emil und ein Kind liest Bens Sätze von Karten.\n– Wird die Zeit knapp: nur zwei Figuren auf dem heißen Stuhl, beim Vorspielen nur drei Gruppen, die anderen lesen ihren Satz vor.\nErwartete Ergebnisse\n– Schlüsse wie: Ben sagt Jonas ab. Ben fragt Jonas, ob er später kommen darf. Ben verlegt das Üben und sagt Emil ehrlich warum. Ben erfindet eine Ausrede, die herauskommt.\n– Keine Auflösung vorgeben. Verschiedene Schlüsse sind richtig, wenn sie begründet sind.\nSchnelle Gruppen\n– Sie proben ein zweites Ende und vergleichen.\nSchutz\n– Es geht um eine erfundene Lage, niemand erzählt von eigenen Freundschaften. Jede Rolle endet mit einem Satz. Bei Spott sofort unterbrechen: „Wir befragen die Figur.“",
+  "sachanalyse": "Die szenische Interpretation\n– Sie dient dem tieferen Verstehen eines Textes und ist auf den Prozess gerichtet, nicht auf eine Aufführung [[spin10 230]]\n– Sie geht vor allem auf Ingo Scheller zurück, Dagmar Grenz hat den Ansatz für die Grundschule umgesetzt [[spin10 231]]\nVerfahren\n– Nach einem Stopp spricht die Figur aus, was sie denkt, oder andere treten hinter sie und sprechen ihre Argumente [[spin10 231–235]]\n– Beim Rolleninterview beantwortet eine Figur Fragen, etwa auf dem heißen Stuhl im Sitzkreis [[spin10 231–235]]\n– Für ein fiktives Interview werden vorher mögliche Fragen gesammelt [[sks 76]]\nLehrerrolle und Lernen\n– Die Lehrkraft leitet stark an, ohne eine fertige Spielidee vorzugeben, und sorgt für das Nachdenken danach [[spin10 236]]\n– Kinder sollen nach und nach selbst szenische Zugänge zu einem Text finden [[spin10 236]]\n– Mit passenden W-Fragen lassen sich in Rollenspielen auch Nebensätze hervorlocken [[sks 62–64, 73]]",
+  "lernvoraussetzungen": "Die Kinder kennen das Spielen kurzer Szenen und Gesprächsregeln für das Zuhören. Sie begründen Meinungen mit „weil“.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich in eine Figur hineinversetzen und in der Ich-Form sprechen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Regeln im Spiel einhalten und andere nicht auslachen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Es gibt nur eine richtige Entscheidung."
+    },
+    {
+     "t": "Wer eine Ausrede spielt, findet Lügen gut."
+    },
+    {
+     "t": "Die Figur ist dasselbe Kind, das sie spielt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Gedankenkarten mit Satzanfang für zurückhaltende Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Spielleitung mit Folgefragen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter fair, wahrscheinlich, Ausrede an der Tafel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Stopp-Regel und Rollenende vorher vereinbaren",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Gesprächsregel „Wir befragen die Figur, nicht das Kind“ mit der Klasse vereinbaren",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Text „Mittwoch um drei“ einmal laut üben",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Text: Mittwoch um drei",
+    "art": "text",
+    "text": "Mittwoch um drei\n\nMontag, große Pause. Emil sagt leise: „Ben, hilfst du mir am Mittwoch um drei beim Referat? Am Freitag muss ich vor allen sprechen. Allein traue ich mich nicht.“ Ben nickt. „Versprochen.“\n\nDienstag. Jonas kommt. Mit Jonas wollen alle befreundet sein. „Am Mittwoch um drei feiern wir bei mir. Du kommst doch, oder?“ So eine Einladung hat Ben noch nie bekommen.\n\nBen denkt an Emil. Dann an die anderen bei Jonas. Er schluckt. „Ich sag dir morgen Bescheid“, sagt er.\n\nHeute ist Mittwoch. Emil wartet vor dem Klassenraum und fragt: „Bleibt es bei drei?“"
+   },
+   {
+    "id": "k2",
+    "name": "Gedankenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Zu Jonas, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zu Emil, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Was befürchtest du?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Was ist dir am wichtigsten?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Was denkst du über die anderen beiden?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Was wäre, wenn du Nein sagst?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rollenkarten für die Gruppen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ben: Du musst dich entscheiden. Sage Emil einen ehrlichen oder ausweichenden Satz.",
+      "bild": "zeichen:fragen",
+      "r": ""
+     },
+     {
+      "v": "Emil: Du freust dich auf Mittwoch. Du hast Angst vor Freitag.",
+      "bild": "zeichen:sprechen",
+      "r": ""
+     },
+     {
+      "v": "Jonas: Du möchtest, dass Ben kommt. Du weißt nichts von Emil.",
+      "bild": "zeichen:gruppe",
+      "r": ""
+     },
+     {
+      "v": "Spielleitung: Ruf „Stopp“. Frag: Was passiert, wenn das herauskommt?",
+      "bild": "zeichen:warten",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Satzstreifen für Bens Satz",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Ben sagt zu Emil: „ ……………………………………… “",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild: Fair und wahrscheinlich",
+    "art": "text",
+    "text": "Mittwoch um drei\n\nZu Jonas          Bei Emil bleiben\n(Gründe sammeln)    (Gründe sammeln)\n\nAchsenkreuz\nsenkrecht: fair (oben) bis unfair (unten)\nwaagerecht: unwahrscheinlich (links) bis wahrscheinlich (rechts)\nJe Gruppe ein Klebezettel mit der Gruppennummer."
+   },
+   {
+    "id": "k7",
+    "name": "Zettel: Mein Urteil",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Ben hätte ………………… sollen,\nweil …………………\n\nAls Figur habe ich entdeckt: …………………",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können in der Rolle von Ben, Emil oder Jonas nachvollziehbar Gedanken und Beweggründe der Figur aussprechen.",
+   "Die Schülerinnen und Schüler können nach Stegreifspiel und Befragung mit Gründen für beide Seiten die Entscheidung der Figur beurteilen.",
+   "Die Schülerinnen und Schüler können in ihrer Gruppe geplant und bewusst gestaltet einen Schluss mit einem Satz an Emil spielen.",
+   "Die Schülerinnen und Schüler können beim Zuschauen mit einer Begründung einschätzen, ob ein Schluss fair und wahrscheinlich ist."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Satz, drei Klänge",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Nimm euren Satz an Emil. Sprich ihn dreimal: entschuldigend, fest entschlossen und ausweichend. Dein Partnerkind rät.“\nFragt: „Bei welchem Klang glaubt Emil dir?“",
+   "kinder": "Sprechen Bens Satz in drei Weisen mit passender Haltung.\nRaten und begründen: „Du hast auf den Boden geschaut, das klang ausweichend.“",
+   "medien": [],
+   "kommentar": "Die Kinder erfahren, dass derselbe Wortlaut je nach Stimme und Blick ehrlich oder ausweichend wirkt. Lohnt sich, wenn das Vorspielen früh endet. Die Ziele sind auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Bens Lage steht für Entscheidungen, bei denen auf beiden Seiten etwas Gutes liegt und jemand enttäuscht werden kann. Am Versprechen und an der Einladung üben die Kinder, eine Figur von innen zu befragen, bevor sie über sie urteilen.",
+   "gegenwart": "Viertklässler verabreden sich selbst und erleben, dass zwei Zusagen zusammenfallen oder eine Gruppe reizvoller ist als ein einzelnes Kind. Über eine erfundene Figur können sie darüber reden, ohne von sich zu erzählen.",
+   "zukunft": "Die Sicht einer Figur einzunehmen, brauchen die Kinder beim Deuten längerer Erzählungen und Dramen in den weiterführenden Schulen. Gründe für zwei Seiten abzuwägen, ist die Grundlage des Erörterns.",
+   "struktur": "Was Ben tut, hängt davon ab, was er befürchtet und erhofft und was er über die anderen weiß. Jonas weiß nichts von Emil, Emil nichts von der Einladung. Erst dieses ungleiche Wissen macht eine Ausrede möglich und ihre Folgen spannend.",
+   "zugang": "Die Geschichte bricht genau bei Emils Frage ab. Die Antwort steht noch aus, deshalb muss sie jemand geben. Die Stimmen hinter Ben machen das Hin und Her hörbar, das sonst niemand sieht.",
+   "reduktion": "Die Geschichte hat drei Figuren, einen Konflikt und ein offenes Ende. Vorgeschichte und Nebenfiguren fehlen, damit die Gründe überschaubar bleiben. Fair und wahrscheinlich sind als einzige Maßstäbe gewählt. Das vereinfacht ein moralisches Urteil, trennt aber zuverlässig Wunsch und Erwartung.",
+   "methodik": "Erst spielen wenige und viele leihen Gedanken, dann wird befragt, danach entwickeln alle in Gruppen einen Schluss. So wächst das Material, bevor jede Gruppe sich festlegt. Eine Diskussion im Stuhlkreis führte schnell zu dem, was man sagen sollte. Die Rolle erlaubt auch den unbequemen Gedanken.",
+   "diff": "Alle sammeln Gründe, spielen in der Gruppe und schreiben ein Urteil. Basis: Gedankenkarte mit Satzanfang und eine Spielrolle mit Stichwort. Erweitert: Spielleitung, die stoppt und nach Folgen fragt, und spontane Antworten auf dem heißen Stuhl. Entschieden wird im Stegreifspiel: Wer als Hilfs-Ich eigene Gründe nennt, kann die Leitung übernehmen.",
+   "schwierig": "Die Klasse ruft die brave Lösung und ist fertig: fragen, was Ben dabei verliert und ob er es wirklich täte. Ein Kind wird wegen seiner Rolle angegriffen: unterbrechen und die Rolle abstreifen lassen. Die Gruppe redet nur über den Schluss: nach zwei Minuten muss gespielt werden."
+  }
+ },
+ "blaetter": []
+}

@@ -1,0 +1,691 @@
+{
+ "thema": "sachunterricht/stoffe",
+ "quellenThemen": [
+  "sachunterricht/magnetismus",
+  "sachunterricht/wasser"
+ ],
+ "titel": "Alles in einem Eimer: Wie holen wir Salz, Sand und Eisen zurück?",
+ "kurz": "Vierergruppen planen begründet, wie sie ein Gemisch mit Magnet, Sieb, Wasser, Filter und Verdunsten trennen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Unter Anleitung das Trennen eines Gemisches planen und durchführen und dabei Eigenschaften der Stoffe nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
+   }
+  },
+  "kinderziel": "Wir holen aus einem Durcheinander jeden Stoff einzeln zurück.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Mischung aus dem Eimer",
+     "mass": "richtig",
+     "inhalt": "die Eigenschaften, in denen sich die Stoffe unterscheiden,",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Hinweiskarten",
+     "erw": "mit den Wörtern „löslich“, „magnetisch“ und „schwimmt“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Werkzeugkarten in der Gruppe",
+     "mass": "begründet",
+     "inhalt": "die Reihenfolge der Trennschritte",
+     "op": "planen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Hinweiskarten an den Werkzeugen",
+     "erw": "ohne Hinweise und mit dem zusätzlichen Kork"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem eigenen Trennplan",
+     "mass": "sorgsam",
+     "inhalt": "die Trennschritte",
+     "op": "durchführen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "Schritt für Schritt mit Abhaken",
+     "erw": "und dabei den Plan nachvollziehbar ändern, wenn ein Schritt nicht klappt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Salzwasser",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass das Salz im Wasser gelöst und nicht verschwunden ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das Salz ist …“",
+     "erw": "und vorhersagen, was in der Schale nach einigen Tagen zurückbleibt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der umgekippte Eimer",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt die Geschichte und schüttet vor den Augen der Kinder Sand, Salz, Kiesel und Büroklammern in eine Schüssel. Rührt um.\nFragt: „Was seht ihr noch? Was könnt ihr nicht mehr sehen?“\nSammelt Ideen: „Wie holt man das alles zurück?“\nSagt das Ziel: „Heute schreibt ihr ein Rezept, das funktioniert.“",
+    "kinder": "Schauen zu und hören.\nSagen: „Die Steine sieht man noch, das Salz kaum.“\nSchlagen vor: „Mit der Hand rauslesen.“ „Ein Magnet.“ „Sieben.“\nÜberlegen: „Beim Salz geht das nicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Schüssel, Sand, Salz, Kiesel, Büroklammern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Erzählung zum Anfang"
+     }
+    ],
+    "kommentar": "Das Mischen vor aller Augen macht sichtbar, dass nichts verschwindet. Beim Salz versagt das Auslesen, damit entsteht das eigentliche Problem."
+   },
+   {
+    "phase": "Werkzeuge und Eigenschaften",
+    "min": 12,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt nacheinander Sieb, Magnet, Wasser, Filtertüte und flache Schale.\nFragt je Werkzeug: „Welchen Unterschied zwischen den Stoffen nutzt es?“\nSchreibt die Eigenschaftswörter an die Tafel, ohne die Reihenfolge zu verraten.\nFragt zum Wasser: „Was geschieht mit Salz, was mit Sand?“ und lässt vermuten.",
+    "kinder": "Besprechen zu zweit.\nSagen: „Der Magnet nutzt, dass Klammern aus Eisen sind.“ „Das Sieb nutzt die Größe.“\nVermuten: „Salz löst sich auf.“ „Salz schmilzt.“\nHören den Unterschied zwischen lösen und schmelzen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sieb, Magnet im Beutel, Glas Wasser, Filtertüte, dunkle Schale"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst die Eigenschaften, dann der Plan: So können die Gruppen jeden Schritt begründen. „Schmelzen“ wird hier gleich richtiggestellt, denn beim Lösen braucht es Wasser."
+   },
+   {
+    "phase": "Trennplan schmieden",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 6 Vierergruppen und gibt Werkzeugkarten und Trennplan.\nSagt: „Legt die Karten in eine Reihenfolge. Schreibt erst dann. Zu jedem Schritt gehört ein Weil.“\nFragt an den Tischen: „Was passiert, wenn ihr das Wasser zuerst zugebt? Was, wenn der Filter vorne kommt?“\nGibt das Material erst aus, wenn die Gruppe einen Schritt begründen kann.",
+    "kinder": "Legen Karten, tauschen sie um und streiten.\nSagen: „Erst der Magnet, dann werden die Klammern nicht nass.“\nSchreiben den Plan.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Werkzeugkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Hinweiskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zusatzkarte Kork"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Karten lassen sich umlegen, bevor etwas geschrieben oder gegossen wird. Die Begründung vor der Materialausgabe verhindert blindes Probieren.",
+    "auftrag": [
+     "15 Minuten",
+     "Ordnet die Werkzeuge und begründet jeden Schritt.",
+     "In der Vierergruppe, jedes Kind erklärt einen Schritt",
+     "Werkzeugkarten, Hinweiskarten, Tafel",
+     "Fertig, wenn jeder Schritt ein Weil hat.",
+     "Ein Kind erklärt der Lehrkraft den Plan",
+     "Trennplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet Werkzeugkarten mit den Hinweiskarten und füllt die Zeilen nacheinander aus. Die Mischung hat Sand, Salz, Kiesel und Büroklammern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant ohne Hinweiskarten und baut einen zusätzlichen Schritt für die Korkstücke ein."
+     }
+    ]
+   },
+   {
+    "phase": "Knobelwerkstatt: Trennen",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe das Tablett und erinnert: „Nichts probieren. Erst lesen, was der Plan sagt.“\nBeobachtet: Wird richtig gerührt, wird langsam gefiltert?\nFragt bei Fehlern nicht vor: „Was ist passiert? Was ändert ihr am Plan?“\nLässt 2 Esslöffel Salzwasser in die flache Schale geben, mit dem Gruppennamen, und stellt sie auf die Heizung.\nLässt Wasser aufwischen und die Fundstücke zählen.",
+    "kinder": "Arbeiten nach dem Plan, haken ab.\nÄndern Schritte, wenn etwas schiefgeht.\nWarten beim Filtern und beobachten: „Unten kommt klares Wasser.“\nZählen Büroklammern und Kiesel nach.\nStellen die Schale auf die Heizung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Tablett mit Mischung, Magnet im Beutel, grobes Sieb, 2 Becher, Trichter mit Filtertüte, 1 Löffel, 150 ml lauwarmes Wasser, flache dunkle Schale"
+     },
+     {
+      "typ": "frei",
+      "name": "Erweitert: zusätzlich 6 Korkstücke"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Neue Mischung für schnelle Gruppen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Gruppen prüfen den eigenen Plan am Material. Ein misslungener Schritt ist hier eine Information, die zum Umplanen führt.",
+    "auftrag": [
+     "30 Minuten",
+     "Trennt die Mischung nach eurem Plan und hakt ab.",
+     "In der Vierergruppe mit Rollen: Magnet, Sieb, Wasser, Filter",
+     "Trennplan, Hinweiskarten",
+     "Fertig, wenn Klammern, Kiesel und Sand einzeln liegen und das Salzwasser auf der Heizung steht.",
+     "Zählt Klammern und Kiesel nach",
+     "Trennversuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Arbeitet Schritt für Schritt mit den Hinweiskarten neben den Werkzeugen. Wer fertig ist, spült den Sand noch einmal durch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Trennt auch den Kork ab. Wer früh fertig ist, bearbeitet die Karte mit der neuen Mischung."
+     }
+    ]
+   },
+   {
+    "phase": "Rezeptvergleich",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt die Pläne auf die Tische legen und bittet jede Gruppe, einen anderen Plan zu lesen.\nFragt: „Welche Reihenfolge spart Arbeit? Welcher Schritt ging schief und wie habt ihr ihn geändert?“\nHält die gemeinsamen Schritte an der Tafel fest.",
+    "kinder": "Lesen einen fremden Plan.\nSagen: „Wir haben erst gesiebt, die Klammern waren dann bei den Kieseln.“\nNennen Gründe: „Erst Magnet, das geht schnell und bleibt trocken.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösung: ein mögliches Rezept"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Mehrere gelungene Wege zeigen, dass nicht eine Reihenfolge richtig ist, sondern die, die sich begründen lässt."
+   },
+   {
+    "phase": "Reflexion: Wo ist das Salz?",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hält die Schale mit Salzwasser hoch: „Seht ihr das Salz? Ist es weg?“\nLässt jedes Kind eine Vermutung auf den Trennplan schreiben.\nFragt: „Schmilzt das Salz oder löst es sich?“\nVerabredet: „In drei Tagen schauen wir in die Schalen.“\nDaumenprobe: „Ich kann erklären, warum wir das Wasser verdunsten lassen.“",
+    "kinder": "Antworten: „Es ist im Wasser, nur ganz klein verteilt.“\nSchreiben ihre Vermutung.\nSagen: „Es löst sich, es braucht Wasser dazu.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine Schale Salzwasser"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die offene Schale hält die Frage über die Stunde hinaus offen. Die geschriebene Vermutung lässt sich später prüfen."
+   }
+  ],
+  "material": "Vorführen: 1 Schüssel, Sand, Salz, Kiesel, Büroklammern\nje Gruppe (6): Tablett, 3 Esslöffel Spielsand, 1 Esslöffel feines Speisesalz, 10 Kiesel (1 bis 2 cm), 10 Büroklammern aus Stahl, Magnet im Gefrierbeutel, Sandkastensieb (Löcher etwa 3 bis 5 mm), 2 Becher, Trichter, 2 Filtertüten, Löffel, Becher mit 150 ml lauwarmem Wasser, flache dunkle Schale, Klebeschild\nfür 2 Gruppen zusätzlich je 6 Korkstücke (etwa 1 cm)\nLappen, Zeitungspapier, Heizung oder Fensterbank",
+  "notizen": "Plan B\n– Sand fällt nicht durch das Sieb: feuchten Sand trocknen oder ein gröberes Sieb nehmen.\n– Zeit knapp: nach dem Filtern stoppen, die Lehrkraft stellt eine Schale auf die Heizung.\nErwartete Ergebnisse\n– Siehe Lösungskarte. Nach einigen Tagen liegen weiße Kristalle in den Schalen.\nSicherheit\n– Nichts probieren, auch kein Salz. Hände weg von den Augen.\n– Magnete und Büroklammern nie in den Mund. Verschluckt ein Kind einen Magneten, sofort 112 rufen. Keine winzigen Kugelmagnete verwenden.\n– Verschüttetes Wasser sofort aufwischen.\nOrganisation\n– Material je Gruppe auf Tabletts packen, Magnete am Ende zählen.",
+  "sachanalyse": "Trennen Schritt für Schritt\n– Ein Gemisch aus Salz, Sand und Eisen lässt sich trennen: Wasser löst das Salz, ein Magnet holt das Eisen, der Filter hält den Sand zurück, beim Verdunsten bleibt das Salz [[koelntr]]\n– Grobe und feine Bestandteile lassen sich sieben, setzt sich Schmutz am Boden ab, kann man das Wasser darüber abgießen [[skfschmutz]]\nDie genutzten Eigenschaften\n– Magnete ziehen Eisen, Nickel und Kobalt an und Dinge, die diese enthalten, zum Beispiel Stahl [[leiin]]\n– Holz, Kork, Pappe und Kunststoff werden nicht angezogen [[moelmg 32–33]]\n– Materialien unterscheiden sich unter anderem in ihrer Löslichkeit [[lpslsa26 18]]\n– Wie schnell Wasser verdunstet, hängt auch von der Größe der Oberfläche ab [[langesch17 28]]\nWas Kinder mitbringen\n– Lösen wird oft mit Schmelzen verwechselt [[hadenfeldt18 108]]\n– Manche meinen, ein gelöster Stoff sei verschwunden oder zu Wasser geworden [[hadenfeldt18 108]]",
+  "lernvoraussetzungen": "Die Kinder kennen Sieb und Magnet aus dem Alltag, wissen, dass Zucker oder Salz im Wasser nicht mehr zu sehen sind, und können in Gruppen nach einem Plan arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Magnet und Sieb im Alltag benutzen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Vermutung aufschreiben",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen übernehmen und warten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Salz ist im Wasser geschmolzen oder verschwunden.",
+     "b": [
+      "hadenfeldt18",
+      "108"
+     ]
+    },
+    {
+     "t": "Alle Metalle sind magnetisch."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Hinweiskarten und Mischung ohne Kork",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzschritt mit Kork und zweite Mischung im Kopf",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter lösen, filtern, verdunsten mit Handbewegung",
+     "art": "sprache"
+    },
+    {
+     "t": "Sieb, Sand und Trockendauer vorher ausprobieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Ausprobieren: Sand und Salz müssen durch das Sieb fallen, Kiesel und Kork liegen bleiben, der Magnet muss die Klammern holen und 2 Esslöffel Salzwasser müssen in der Schale in 2 bis 3 Tagen trocknen.",
+    "tage": 7
+   },
+   {
+    "t": "Kiesel waschen, Korken zerschneiden, Mischungen in 6 Becher füllen (2 davon mit Kork)",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, Trennplan je Gruppe kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Lauwarmes Wasser bereitstellen und Zeitungspapier auslegen",
+    "tage": 0
+   },
+   {
+    "t": "Einen Termin 3 Tage später zum Anschauen der Schalen eintragen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Werkzeugkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Sieb",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Magnet im Beutel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wasser und Löffel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Filtertüte im Trichter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "flache dunkle Schale",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Hinweiskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Magnet: Er zieht Dinge aus Eisen an.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sieb: Was größer ist als die Löcher, bleibt liegen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wasser: Manche Stoffe lösen sich darin.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Filter: Er hält feste Körnchen zurück, das Wasser läuft durch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schale: Wasser verdunstet. Gelöstes bleibt zurück.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zusatzkarte Kork",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Jetzt liegen auch Korkstücke in eurer Mischung. Baut einen passenden Schritt in euren Plan ein. Worin unterscheidet sich Kork von Kieseln?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Neue Mischung für schnelle Gruppen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Eisennägel, Holzspäne und Zucker liegen durcheinander. Erfindet im Kopf ein Rezept: Welcher Schritt holt was heraus und warum?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Erzählung zum Anfang",
+    "art": "text",
+    "text": "„Der Hausmeister hat auf dem Schulhof den Eimer für den Winterdienst umgekippt. Darin waren Streusalz, Sand und Kieselsteine. Dann ist ihm noch eine Dose Büroklammern hineingefallen. Alles liegt durcheinander. Er braucht jedes einzeln zurück. Schafft ihr das?“\n(Zur Sicherheit: Unser Salz ist sauberes Kochsalz, kein echtes Streusalz.)"
+   },
+   {
+    "id": "k6",
+    "name": "Lösung: ein mögliches Rezept",
+    "art": "text",
+    "text": "1. Magnet: Büroklammern kommen heraus, weil sie aus Eisen (Stahl) sind.\n2. Sieb: Kiesel bleiben liegen, weil sie größer als die Löcher sind. Sand und Salz fallen durch.\n3. Wasser zugeben und umrühren: Das Salz löst sich, der Sand nicht.\n4. Filtern: Der Sand bleibt im Filter, das Salzwasser läuft durch.\n5. Flache Schale auf die Heizung: Das Wasser verdunstet, das Salz bleibt.\nMit Kork: Beim Sieben bleibt er bei den Kieseln. Beides ins Wasser legen: Der Kork schwimmt und lässt sich abschöpfen.\nAuch anders möglich: erst sieben, dann Magnet. Nicht sinnvoll: vor dem Wasser filtern oder die Schale vor dem Filtern aufstellen.\n\nReserve: Der Magnet holt die Nägel. Im Wasser löst sich der Zucker, die Holzspäne schwimmen und werden abgeschöpft. Verdunstet das Wasser, bleibt der Zucker zurück, oft erst als klebriger Sirup."
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wir holen alles zurück\n\nWorin unterscheiden sich die Stoffe?\nmagnetisch: Büroklammern\ngroß: Kiesel\nlöslich: Salz\nnicht löslich: Sand\nschwimmt: Kork\n\nDas Salz ist nicht weg. Es ist im Wasser gelöst."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Rezept im Kopf",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Gibt jedem Paar die Aufgabe mit den Nägeln, Spänen und dem Zucker.\nSagt: „Ihr habt kein Material. Erklärt euch das Rezept.“\nFragt: „Welcher Schritt ist neu, welcher bleibt?“",
+   "kinder": "Planen mündlich: „Magnet für die Nägel. Wasser, dann schwimmen die Späne oben. Der Zucker löst sich.“\nVergleichen mit dem eigenen Trennplan.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Neue Mischung für schnelle Gruppen"
+    }
+   ],
+   "kommentar": "Lohnt sich bei schnellen Klassen: Die Kinder übertragen die Regel auf neue Stoffe, ohne Material nachzulegen. Das Stundenziel ist ohne sie erreicht."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder sieben im Sandkasten, sammeln Büroklammern mit dem Magneten und lösen Zucker im Tee. Dass man daraus ein Verfahren bauen kann, erleben sie beim Mülltrennen, ohne es so zu nennen.",
+   "zukunft": "Stoffe nach ihren Eigenschaften zu trennen trägt später die Trinkwasseraufbereitung, das Recycling und die Chemie der höheren Klassen. Auch das Planen einer Reihenfolge und das Ändern des Plans werden weiter gebraucht.",
+   "struktur": "Jeder Trennschritt nutzt genau eine Eigenschaft, in der sich ein Stoff vom Rest unterscheidet. Die Reihenfolge hängt davon ab, was der vorige Schritt übrig lässt. Erst filtern und dann eindampfen, weil sonst Sand und Salz beisammen bleiben.",
+   "exemplar": "Die vier Stoffe des Eimers stehen für die häufigsten Trennideen: Magnetismus, Korngröße, Löslichkeit und Verdunsten. Wer sie ordnen kann, findet auch bei neuen Mischungen einen Ansatz.",
+   "zugang": "Ein alltägliches Missgeschick gibt dem Trennen einen Zweck. Das Salz, das im Wasser verschwindet, ist die Stelle, an der das Auslesen nicht reicht und neues Denken nötig wird.",
+   "bildung": "Die Kinder erfahren, dass sich Ordnung aus Durcheinander gewinnen lässt, wenn man Eigenschaften kennt, und dass scheinbar Verschwundenes noch da ist. Sie erleben, dass ein geänderter Plan kein Scheitern ist.",
+   "reduktion": "Teilchen und Sättigung bleiben weg. „Lösen“ heißt: nicht mehr sichtbar, aber da. Statt Streusalz wird reines Speisesalz genommen, weil Zusätze nicht geschluckt oder untersucht werden sollen.",
+   "lernaufgabe": "„Der Eimer ist umgekippt. Bringt jeden Stoff einzeln zurück und schreibt ein Rezept, nach dem es eine andere Gruppe auch kann.“ Die Aufgabe lässt mehrere Wege zu und verlangt für jeden eine Begründung.",
+   "methodik": "Erst Eigenschaften sammeln, dann planen, dann handeln: So bleibt das Material ein Prüfstein für Gedanken und wird nicht zum Spielzeug. Karten zum Legen statt sofortigen Schreibens erlauben Umstellen. Ein Demonstrationsversuch allein würde das Planen abnehmen.",
+   "diff": "Alle planen, trennen und vergleichen. Basis: Hinweiskarten und vier Stoffe. Erweitert: ohne Hinweise, zusätzlich Kork und eine zweite Mischung im Kopf. Entschieden wird beim Planen: Wer nach fünf Minuten keinen begründeten ersten Schritt hat, bekommt die Hinweiskarten.",
+   "schwierig": "Die Gruppe schüttet sofort Wasser auf alles: Plan zeigen lassen, erst den ersten Schritt ausführen. Filtern dauert: eine Rolle zählt inzwischen Klammern. „Das Salz ist geschmolzen“: fragen, ob etwas heiß geworden ist.",
+   "momente": "Beim Planen: Begründet das Kind mit einer Eigenschaft oder nur mit „das geht“? Beim Filtern: Sagt es voraus, was im Filter bleibt? Am Ende: Erwartet es Salz in der Schale oder nichts?"
+  },
+  "ziele": [
+   "Der Schüler kann an der Mischung aus dem Eimer richtig die Eigenschaften, in denen sich die Stoffe unterscheiden, benennen.",
+   "Der Schüler kann mit den Werkzeugkarten in der Gruppe begründet die Reihenfolge der Trennschritte planen.",
+   "Der Schüler kann nach dem eigenen Trennplan sorgsam die Trennschritte durchführen.",
+   "Der Schüler kann am Salzwasser mit eigenen Worten erklären, dass das Salz im Wasser gelöst und nicht verschwunden ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Trennplan",
+   "s": {
+    "titel": "Unser Trennplan",
+    "groesse": 14,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Sand, Salz, Kiesel und Büroklammern liegen durcheinander. Plant die Schritte, dann trennt und hakt ab.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Schritt",
+       "Werkzeug",
+       "Das kommt heraus",
+       "Weil der Stoff …",
+       "erledigt"
+      ],
+      [
+       "1",
+       "[Magnet]",
+       "[Klammern]",
+       "[magnetisch ist]",
+       ""
+      ],
+      [
+       "2",
+       "[Sieb]",
+       "[Kiesel]",
+       "[zu groß ist]",
+       ""
+      ],
+      [
+       "3",
+       "[Wasser]",
+       "[noch nichts]",
+       "[sich löst]",
+       ""
+      ],
+      [
+       "4",
+       "[Filter]",
+       "[Sand]",
+       "[sich nicht löst]",
+       ""
+      ],
+      [
+       "5",
+       "[Schale]",
+       "[Salz]",
+       "[nicht verdunstet]",
+       ""
+      ],
+      [
+       "Kork nach …",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 5,
+     "kopf": true,
+     "zh": 15,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Vermutung: Wo ist das Salz, wenn man es nicht mehr sieht?",
+     "loesung": "Es ist im Wasser gelöst. Verdunstet das Wasser, bleibt es zurück.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Nach einigen Tagen sehe ich in der Schale:",
+     "loesung": "Weiße Salzkristalle. Das Wasser ist verdunstet.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

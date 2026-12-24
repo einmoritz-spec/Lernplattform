@@ -110,7 +110,7 @@
   "phasen": [
    {
     "phase": "Einstieg",
-    "min": 6,
+    "min": 7,
     "soz": [
      "kl"
     ],
@@ -127,14 +127,14 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "zwei Schuhe mit Schnürsenkeln"
+      "name": "2 Schuhe mit Schnürsenkeln"
      }
     ],
-    "kommentar": "Der Zug am Schuh zeigt in Sekunden, warum sich die Mühe lohnt: Die Schleife ist kein Schmuck allein, sie löst ein Alltagsproblem."
+    "kommentar": "Ein Zug am Schuh zeigt sofort, was die Schleife kann und der Doppelknoten nicht. Damit hat das Üben einen Zweck, den jedes Kind vom Ausziehen her kennt."
    },
    {
     "phase": "Vormachen in vier Schritten",
-    "min": 8,
+    "min": 9,
     "soz": [
      "kl"
     ],
@@ -147,19 +147,29 @@
      2,
      3
     ],
-    "lehrer": "Gibt jedem Kind ein Schleifenbrett (rotes und blaues Schnurende).\nMacht am großen Brett Schritt 1 und 2 vor und spricht die Verse (siehe Notizen). Alle machen mit und ziehen fest.\nZeigt Schritt 3 und 4 zweimal langsam, mit dem Rücken zu den Kindern, damit rechts und links gleich sind.\nHängt die vier Schrittbilder an die Tafel.",
+    "lehrer": "Gibt jedem Kind ein Schleifenbrett: „Dreht es so, dass Rot links liegt.“\nMacht am großen Brett Schritt 1 und 2 vor und spricht die Verse. Alle machen mit und ziehen fest.\nZeigt Schritt 3 und 4 zweimal langsam, mit dem Rücken zu den Kindern, damit rechts und links gleich sind.\nHeftet die vier Schrittbilder nebeneinander an die Tafel: „Kreuz, durch, Ohren, Schleife.“",
     "kinder": "Legen das Brett vor sich, die Löcher quer, Rot links.\nKreuzen, schlüpfen durch und ziehen fest: der Überhandknoten.\nSchauen zu, sprechen die Verse mit und formen zwei Ohren in der Luft.",
     "medien": [
      {
       "typ": "frei",
-      "name": "24 Schleifenbretter, großes Brett, vier Schrittbilder"
+      "name": "24 Schleifenbretter, 1 großes Brett"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittbilder zur Schleife"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sprechverse beim Vormachen"
      }
     ],
     "kommentar": "Gleiche Farbe, gleiche Blickrichtung und feste Sprechverse entlasten das Gedächtnis. Der erste Knoten gelingt allen und trägt den zweiten."
    },
    {
     "phase": "Übezeit mit Lehrkindern",
-    "min": 14,
+    "min": 12,
     "soz": [
      "ea",
      "pa"
@@ -174,12 +184,17 @@
      3,
      4
     ],
-    "lehrer": "Spiel: „Schleifenschule“. Wer eine Schleife gebunden und mit einem Zug geöffnet hat, zeigt sie der Lehrkraft, noch einmal allein, und bekommt eine Lehrkind-Klammer an den Pulli.\nRegel für Lehrkinder: „Hände auf den Rücken. Du sagst und zeigst am eigenen Brett, das andere Kind bindet.“\nSitzt bei den Kindern, die noch kein Ohr halten können, und steckt die Wäscheklammer auf den ersten Knoten.",
-    "kinder": "Üben am eigenen Brett, immer wieder auf und zu.\nMelden sich, wenn die Schleife hält und aufgeht.\nLehrkinder helfen mit Worten einem Kind am Nachbartisch.\nWer sicher ist und niemanden zum Helfen findet, bindet mit geschlossenen Augen oder am Schuh.",
+    "lehrer": "Spielt „Schleifenschule“: Wer eine Schleife gebunden und mit einem Zug geöffnet hat, zeigt es noch einmal allein der Lehrkraft und bekommt eine Lehrkind-Klammer an den Pulli. Sobald vier Lehrkinder da sind, dürfen auch sie prüfen und klammern.\nErklärt die Regel für Lehrkinder: „Hände auf den Rücken. Du sagst und zeigst am eigenen Brett, das andere Kind bindet.“\nSitzt bei den Kindern, die noch kein Ohr halten können, und steckt die Wäscheklammer auf den ersten Knoten.",
+    "kinder": "Üben am eigenen Brett, immer wieder auf und zu.\nMelden sich, wenn die Schleife hält und aufgeht.\nLehrkinder helfen mit Worten einem Kind am Nachbarplatz.\nWer sicher ist und niemanden zum Helfen findet, bindet mit geschlossenen Augen oder am Schuh.",
     "medien": [
      {
       "typ": "frei",
       "name": "Schleifenbretter, etwa 12 Wäscheklammern, 24 Lehrkind-Klammern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittbilder zur Schleife"
      },
      {
       "typ": "werkz",
@@ -187,15 +202,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Kinder, die es können, vervielfachen die Hilfe. Die Regel mit den Händen auf dem Rücken sorgt dafür, dass das andere Kind selbst bindet und das Lehrkind genau beschreiben muss.",
+    "kommentar": "Lehrkinder vervielfachen die Hilfe, sodass niemand lange mit erhobener Hand wartet. Die Hände auf dem Rücken sorgen dafür, dass das andere Kind selbst bindet und das Lehrkind genau beschreiben muss.",
     "auftrag": [
-     "14 Minuten",
+     "12 Minuten",
      "Bindet die Schleife und zieht sie wieder auf.",
      "Allein, Lehrkinder helfen",
      "Schrittbilder, Sprechvers, Wäscheklammer",
-     "Fertig, wenn die Schleife dreimal gelingt.",
+     "Fertig, wenn die Schleife dreimal hintereinander gelingt.",
      "Zieht an einem Ende: Geht die Schleife auf?",
      "Schleife am Brett"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Übt am Brett mit dicker Kordel: erst Knoten und ein Ohr, dann das zweite. Die Wäscheklammer hält den ersten Knoten, beim letzten Zug hält jemand ein Ohr mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wird Lehrkind und erklärt alle vier Schritte. Danach bindet es am Schuh oder an der Schürze hinter dem Rücken, ein Partnerkind schaut nach."
+     }
     ]
    },
    {
@@ -213,15 +238,24 @@
      2,
      3
     ],
-    "lehrer": "Gibt jedem Kind ein leeres Schächtelchen, eine Kordel (1 m) und eine Papiernuss oder einen Zettel mit gemalter Überraschung.\n„Legt die Kordel unter das Päckchen und bindet oben Knoten und Schleife. Dann tauscht: Das andere Kind darf nur an einem Ende ziehen.“\nFragt: „Ging es mit einem Zug auf? Wenn nicht, woran lag es?“\nGibt jedem Kind den Schleifen-Ausweis und stempelt, was schon klappt.",
+    "lehrer": "Gibt jedem Kind ein leeres Schächtelchen, eine Kordel (1 m) und einen Zettel mit gemalter Überraschung.\n„Legt die Kordel unter das Päckchen und bindet oben Knoten und Schleife. Dann tauscht: Das andere Kind darf nur an einem Ende ziehen.“\nFragt: „Ging es mit einem Zug auf? Wenn nicht, woran lag es?“\nGibt jedem Kind den Schleifen-Ausweis und stempelt, was schon klappt: Knoten, Schleife, Aufgehen.",
     "kinder": "Legen den Zettel in das Päckchen und binden es zu.\nZiehen beim Partnerkind an einem Ende.\nSagen: „Auf!“ oder „Das Ohr ist durchgerutscht.“ und binden noch einmal.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind Schächtelchen, Kordel, Zettel, Ausweis, ein Stempel"
+      "name": "je Kind 1 Schächtelchen, 1 Kordel (1 m), 1 Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schleifen-Ausweis"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Stempel"
      }
     ],
-    "kommentar": "Am Päckchen zeigt sich die Schleife unter echten Bedingungen: ohne Brett, um einen Gegenstand, mit sofortiger Probe durch ein anderes Kind.",
+    "kommentar": "Am Päckchen fehlt das Brett, das die Enden bisher festgehalten hat. Ob die Schleife auch so gelingt, prüft das Partnerkind sofort mit einem Zug.",
     "auftrag": [
      "8 Minuten",
      "Bindet euer Päckchen zu und lasst es öffnen.",
@@ -252,15 +286,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "drei vorbereitete Bretter"
+      "name": "3 vorbereitete Bretter: Knoten, Schleife, Doppelknoten"
      }
     ],
     "kommentar": "Die Einschätzung getrennt nach Knoten und Schleife macht den Fortschritt auch für die Kinder sichtbar, die noch nicht fertig sind."
    }
   ],
-  "material": "Schleifenbretter (24 und ein großes): feste Pappe 15 cm × 20 cm, in der Mitte zwei Löcher im Abstand von 3 cm; je ein rotes und ein blaues Schnürsenkelstück (40 cm), von hinten durchgefädelt und hinten verknotet\nBasis: etwa 8 zusätzliche Bretter mit dicker Kordel (etwa 5 mm) in Rot und Blau, dazu eine Wäscheklammer\nErweitert: eigener Schuh mit Schnürsenkeln oder Malschürze; wer keinen Schnürschuh hat, bekommt einen mitgebrachten Schuh\nJe Kind: ein leeres Schächtelchen (etwa 10 cm × 7 cm × 3 cm), 1 m Kordel, ein Zettel, ein Schleifen-Ausweis, eine Lehrkind-Klammer (bunte Wäscheklammer)\nSchleifen-Ausweis (Karte A7): „Schleifen-Ausweis von ______“, darunter drei Kreise zum Stempeln: „Knoten“, „Schleife“, „mit einem Zug auf“\nVier Schrittbilder (A4, von der Lehrkraft gezeichnet, Rot und Blau): 1 die Enden gekreuzt, Rot oben; 2 Rot unten durchgesteckt, festgezogen; 3 zwei Ohren; 4 Ohren gekreuzt, rotes Ohr oben, unten durchgesteckt\nLehrkraft: zwei Schuhe, drei Bretter für die Reflexion (Knoten, Schleife, Doppelknoten), Stempel",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Weg für alle: erst der Überhandknoten, dann derselbe Knoten noch einmal mit zwei Ohren. Wer schon anders eine Schleife bindet, darf dabei bleiben.\n– Geflochten und gedreht wird in anderen Stunden.\nSprechverse (selbst erfunden, beim Vormachen mitsprechen)\n– Schritt 1: „Rot und Blau, die kreuzen sich, Rot liegt oben, sicherlich.“\n– Schritt 2: „Rot schlüpft unten durch das Tor, zieh, dann kommt es oben vor.“\n– Schritt 3: „Rot ein Ohr und Blau ein Ohr, halt sie fest und heb sie vor.“\n– Schritt 4: „Ohren kreuzen, Rot liegt oben, durch und ziehen, gut gebunden.“\nTipp für die Lehrkraft\n– Liegt beide Male Rot oben, sitzt die Schleife gerade. Steht sie quer, war beim zweiten Mal Blau oben: aufziehen und neu binden.\n– Rutscht ein Ohr durch, waren die Ohren zu kurz: daumenlang und dicht am Knoten halten.\nDifferenzierung\n– Basis: dicke Kordel, erst nur Überhandknoten und ein Ohr, dann das zweite. Die Wäscheklammer hält den ersten Knoten, ein Kind oder die Lehrkraft hält beim letzten Zug ein Ohr mit. Das Ziel bleibt die ganze Schleife.\n– Erweitert: Schuh oder Schürze hinter dem Rücken (ein Partnerkind schaut nach), Augen zu, als Lehrkind alle vier Schritte erklären.\n– Linkshänder dürfen spiegeln: Dann liegt beide Male Blau oben.\nSicherheit\n– Schnüre und Kordeln nicht um Hals, Finger oder andere Kinder wickeln. Am Ende werden alle Schnüre eingesammelt und gezählt.\n– Schuhe zum Üben auf den Tisch nur mit einer Unterlage.\nVorher ausprobieren\n– Selbst an einem Brett binden: Die Schleife muss mit einem Zug an einem Ende aufgehen. Der erste Knoten bleibt dabei liegen.\nWenn die Zeit knapp wird\n– Das Päckchen nur am Brett üben lassen oder in die nächste Stunde legen.",
-  "sachanalyse": "Der Überhandknoten\n– Der Überhandknoten ist ein einfacher Knoten und dient zum Anbinden oder Festknoten [[lpwe10 14]]\n– Mit zwei Fäden dient er zur Verlängerung eines Fadens [[lpwe10 14]]\n– Als Endknoten gehört er beim Nähen zum Vorbereiten des Fadens [[lpwe26 13]]\nKnoten im Unterricht\n– In der österreichischen Handreichung gehören Knoten, Schnurdrehen und Wickeln in die 1. Schulstufe, ein Kriterium heißt „wickeln, einen Knoten binden“ [[oot 16, 38]]\n– In der österreichischen Handreichung sollen Kinder beim Drehen von Schnüren und beim Fädeln ihre Motorik kontrollieren und steuern [[oot 11]]\n– Zum Erkunden von Fäden gehört dort auch, sie zu messen, über Körpermaße zu vergleichen, zu schneiden und zu knoten [[oot 28]]",
+  "material": "Je Kind: 1 Schleifenbrett (Basis: dicke Kordel), 1 Schächtelchen, 1 Kordel (1 m), 1 Zettel, 1 Lehrkind-Klammer\nEtwa 12 Wäscheklammern, 1 großes Brett, 1 Stempel\nErweitert: eigener Schuh mit Schnürsenkeln oder Malschürze, dazu 2 mitgebrachte Schuhe\nLehrkraft: 2 Schuhe zum Zeigen, 3 Reflexionsbretter, 1 Brett mit quer stehender Schleife",
+  "notizen": "Plan B\n– Gelingt vielen der zweite Knoten nicht, üben alle weiter am Brett, das Päckchen folgt in der nächsten Stunde.\n– Fehlen Schächtelchen, wird die Schleife um die eigene Trinkflasche gebunden.\nErwartete Ergebnisse\n– Fast alle binden den Überhandknoten, ein Teil die ganze Schleife allein, die übrigen mit Klammer oder einem helfenden Finger.\nSicherheit\n– Schnüre nicht um Hals, Finger oder andere Kinder wickeln. Am Ende alle Schnüre einsammeln und zählen.\n– Schuhe nur mit Unterlage auf den Tisch.\nOrganisation\n– Linkshändige Kinder nebeneinander setzen oder links außen, damit die Arme sich nicht stören.",
+  "sachanalyse": "Der Überhandknoten\n– Der Überhandknoten ist ein einfacher Knoten und dient zum Anbinden oder Festknoten [[lpwe10 14]]\n– Mit zwei Fäden dient er zur Verlängerung eines Fadens [[lpwe10 14]]\n– Als Endknoten gehört er beim Nähen zum Vorbereiten des Fadens [[lpwe26 13]]\nKnoten im Unterricht\n– In der österreichischen Handreichung gehören Knoten, Schnurdrehen und Wickeln in die 1. Schulstufe, ein Kriterium heißt „wickeln, einen Knoten binden“ [[oot 16, 38]]\n– In der österreichischen Handreichung sollen Kinder beim Drehen von Schnüren und beim Fädeln ihre Motorik kontrollieren und steuern [[oot 11]]\n– Zum Erkunden von Fäden gehört dort auch, sie zu messen, über Körpermaße zu vergleichen, zu schneiden und zu knoten [[oot 28]]\n– Dieselbe Lernaufgabe lässt Kinder eigene Werkstücke erarbeiten und dabei Material nachhaltig einsetzen und richtig entsorgen [[oot 28]]\n– Zum Fadenbild gehören dort auch Werkraumordnung und Sicherheitsbestimmungen [[oot 11]]",
   "lernvoraussetzungen": "Die Kinder können Schnur greifen und festziehen. Viele tragen Schuhe mit Klettverschluss und haben noch keine Schleife gebunden, einige können es schon.",
   "lv": {
    "vw": [
@@ -322,7 +356,118 @@
    "Die Schülerinnen und Schüler können an Schleifenbrett und zweifarbiger Schnur fest einen Überhandknoten binden.",
    "Die Schülerinnen und Schüler können Schritt für Schritt haltbar und leicht lösbar eine Schleife aus zwei Ohren binden.",
    "Die Schülerinnen und Schüler können als Lehrkind oder beim Üben mit dem Nachbarkind ohne die fremde Schnur anzufassen einen Schritt der Schleife erklären."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schrittbilder zur Schleife",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Kreuz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 76' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='42' cy='68' r='4' fill='black'/><circle cx='78' cy='68' r='4' fill='black'/><path d='M78 68C76 40 50 32 26 10' stroke='white' stroke-width='11'/><path d='M78 68C76 40 50 32 26 10' stroke='blue' stroke-width='6'/><path d='M42 68C44 40 70 32 94 10' stroke='white' stroke-width='11'/><path d='M42 68C44 40 70 32 94 10' stroke='red' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "2 Durch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 76' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='42' cy='68' r='4' fill='black'/><circle cx='78' cy='68' r='4' fill='black'/><path d='M78 68C78 58 48 62 48 52C48 44 72 46 72 36C72 28 50 22 12 20' stroke='white' stroke-width='11'/><path d='M78 68C78 58 48 62 48 52C48 44 72 46 72 36C72 28 50 22 12 20' stroke='blue' stroke-width='6'/><path d='M42 68C42 58 72 62 72 52C72 44 48 46 48 36C48 28 70 22 108 20' stroke='white' stroke-width='11'/><path d='M42 68C42 58 72 62 72 52C72 44 48 46 48 36C48 28 70 22 108 20' stroke='red' stroke-width='6'/><path d='M70 42C72 40 72 38 72 36C72 34 71 32 70 31' stroke='blue' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "3 Ohren",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 76' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='42' cy='68' r='4' fill='black'/><circle cx='78' cy='68' r='4' fill='black'/><path d='M78 68C74 58 60 54 58 48C50 30 20 4 14 20C10 36 40 46 58 48' stroke='white' stroke-width='11'/><path d='M78 68C74 58 60 54 58 48C50 30 20 4 14 20C10 36 40 46 58 48' stroke='blue' stroke-width='6'/><path d='M42 68C46 58 60 54 62 48C70 30 100 4 106 20C110 36 80 46 62 48' stroke='white' stroke-width='11'/><path d='M42 68C46 58 60 54 62 48C70 30 100 4 106 20C110 36 80 46 62 48' stroke='red' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "4 Schleife",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 76' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='42' cy='68' r='4' fill='black'/><circle cx='78' cy='68' r='4' fill='black'/><path d='M78 68C74 58 62 50 60 40C42 16 8 16 10 36C14 52 42 48 60 40L84 66' stroke='white' stroke-width='11'/><path d='M78 68C74 58 62 50 60 40C42 16 8 16 10 36C14 52 42 48 60 40L84 66' stroke='blue' stroke-width='6'/><path d='M42 68C46 58 58 50 60 40C78 16 112 16 110 36C106 52 78 48 60 40L36 66' stroke='white' stroke-width='11'/><path d='M42 68C46 58 58 50 60 40C78 16 112 16 110 36C106 52 78 48 60 40L36 66' stroke='red' stroke-width='6'/><circle cx='60' cy='40' r='6' fill='red'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schleifen-Ausweis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Schleifen-Ausweis",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='20' cy='62' r='15'/><circle cx='60' cy='62' r='15'/><circle cx='100' cy='62' r='15'/><path d='M8 22q12-16 16 0t-10 4q6-14 18-4' /><path d='M60 22c-18-20-24 6 0 0c24 6 18-20 0 0l-10 16M60 22l10 16'/><path d='M90 24h12M102 24l-6-6M102 24l-6 6M108 14v20'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sprechverse beim Vormachen",
+    "art": "text",
+    "text": "Schritt 1: Rot und Blau, die kreuzen sich, Rot liegt oben, sicherlich.\nSchritt 2: Rot schlüpft unten durch das Tor, zieh, dann kommt es oben vor.\nSchritt 3: Rot ein Ohr und Blau ein Ohr, halt sie fest und heb sie vor.\nSchritt 4: Ohren kreuzen, Rot liegt oben, durch und ziehen, gut gebunden.\n\nTipp: Liegt beide Male Rot oben, sitzt die Schleife gerade. Steht sie quer, war beim zweiten Mal Blau oben."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Selbst am Brett binden und prüfen: Zieht man an einem Ende, muss die Schleife aufgehen. Die Sprechverse dabei mitsprechen.",
+    "tage": 7
+   },
+   {
+    "t": "Eltern um leere Schächtelchen (etwa 10 × 7 × 3 cm) und einen Schnürschuh zum Üben bitten",
+    "tage": 14
+   },
+   {
+    "t": "32 Schleifenbretter und 1 großes bauen: feste Pappe 15 × 20 cm, zwei Löcher 3 cm auseinander, ein rotes und ein blaues Schnurstück (40 cm) durchfädeln und hinten verknoten. Davon 8 Bretter mit dicker Kordel (etwa 5 mm) für Basis.",
+    "tage": 3
+   },
+   {
+    "t": "Schrittbilder und 24 Ausweise drucken, Zettel mit gemalter Überraschung vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Drei Reflexionsbretter binden: nur Knoten, Schleife, Doppelknoten. Dazu 1 Brett mit quer stehender Schleife für die Reserve.",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gerade oder quer?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Zeigt zwei Schleifen am Brett: eine liegt gerade, eine steht quer. „Schaut genau: Was ist anders? Probiert es aus.“\nGibt den Hinweis: „Achtet beim zweiten Kreuz darauf, welche Farbe oben liegt.“\nFragt: „Sagt eurem Nachbarpaar den Trick in einem Satz.“",
+   "kinder": "Binden einmal mit Rot oben und einmal mit Blau oben.\nVergleichen die beiden Schleifen.\nSagen: „Zweimal Rot oben, dann liegt sie gerade.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Brett mit quer stehender Schleife, die Bretter der Kinder"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Päckchen früh wieder offen sind. Die Kinder finden heraus, dass die Lage der zweiten Kreuzung die Form bestimmt, und bekommen eine eigene Prüfregel."
+  },
+  "dida": {
+   "exemplar": "Die Schleife steht für Verbindungen, die halten sollen und trotzdem ohne Werkzeug wieder aufgehen. Sie baut auf dem Überhandknoten auf: erst mit den Enden, dann mit zwei Ohren. An ihr lässt sich zeigen, dass die Art zu binden darüber entscheidet, wie leicht man etwas löst.",
+   "gegenwart": "Schnürschuhe, Schürze, Kapuzenband und Geschenke begegnen Erstklässlern täglich, und oft bindet noch ein Erwachsener. Viele tragen Klettschuhe. Die Schleife selbst zu können, macht beim Umziehen unabhängig.",
+   "zukunft": "Kreuzen, durchstecken und festziehen kehren beim Flechten, beim Kordeldrehen mit Endknoten und später beim Nähen wieder. Die Schrittfolge nach Bildern ist eine erste Arbeitsanleitung, wie sie im Werken immer wieder gebraucht wird.",
+   "struktur": "Ein Zug am Ende wirkt nur, weil beim zweiten Knoten nicht die Enden, sondern zwei Ohren durchgesteckt wurden: Zieht man, rutscht das Ohr zurück. Die Lage der beiden Kreuzungen bestimmt, ob die Schleife gerade oder quer sitzt. Der erste Knoten trägt den zweiten.",
+   "zugang": "Zwei Schuhe mit verschiedenen Knoten werfen die Frage auf, welcher schneller aufgeht. Zwei Schnurfarben machen sichtbar, was oben und was unten liegt. Feste Verse geben jedem Schritt ein Wort, das die Hände führt.",
+   "reduktion": "Gelehrt wird ein einziger Weg mit zwei Ohren. Der Weg, bei dem ein Ende um ein Ohr gewickelt wird, bleibt weg, damit nicht zwei Bewegungsfolgen durcheinandergeraten. Kinder, die ihn schon sicher beherrschen, dürfen dabei bleiben. Am Brett ist die Aufgabe einfacher als am Fuß, der Ablauf der Hände ist aber derselbe.",
+   "methodik": "Alle beginnen gleichzeitig am Brett, weil man dort die Schnur von oben sieht und nicht vorgebeugt sitzen muss. Vorgemacht wird mit dem Rücken zu den Kindern, damit niemand spiegeln muss. Die Übezeit läuft mit Lehrkindern statt in einer Warteschlange bei der Lehrkraft, denn Schleifenlernen braucht viele Versuche und schnelle Rückmeldung.",
+   "diff": "Alle üben Knoten und Schleife und schnüren ein Päckchen. Basis hat dicke Kordel, eine Wäscheklammer als dritte Hand und baut die Schleife Ohr für Ohr auf. Erweitert erklärt als Lehrkind und bindet ohne Sicht. Entschieden wird nach dem gemeinsamen Vormachen: Wer den ersten Knoten noch nicht allein festzieht, bekommt das Brett mit dicker Kordel.",
+   "schwierig": "Ein Ohr rutscht durch: Das Kind macht die Ohren daumenlang und hält sie dicht am Knoten. Die Schleife steht quer: Es schaut beim zweiten Kreuz, dass wieder Rot oben liegt. Linkshändige Kinder verwirrt das Vormachen: Sie dürfen spiegeln, dann liegt beide Male Blau oben."
+  }
  },
  "blaetter": []
 }

@@ -128,7 +128,7 @@
     "soz": [
      "kl"
     ],
-    "ort": "Sitzkreis",
+    "ort": "Kinositz",
     "methoden": [
      "Stummer Impuls",
      "Kreisgespräch"
@@ -136,15 +136,15 @@
     "tz": [
      4
     ],
-    "lehrer": "Stellt eine Kiste in die Mitte und gibt einem Kind einen Teddy. Sagt: „Stell den Teddy neben die Kiste.“\nBittet ein zweites Kind: „Mach es genauso.“ Dreht es so, dass es den Teddy auf die andere Seite stellt.\nFragt: „Beide Teddys stehen neben der Kiste. Was fehlt in meinem Satz?“\nSchreibt die Forscherfrage mit Zeichen an: Wie sage ich genau, wo etwas ist?",
-    "kinder": "Stellen den Teddy auf eine Seite der Kiste.\nSehen, dass zwei verschiedene Plätze richtig sind.\nSchlagen vor: „Du musst links oder rechts sagen.“",
+    "lehrer": "Setzt die Kinder so, dass alle in dieselbe Richtung auf die Kiste schauen.\nGibt einem Kind einen Teddy: „Stell den Teddy neben die Kiste.“\nGibt einem zweiten Kind den anderen Teddy: „Stell deinen auch neben die Kiste, aber an einen anderen Platz.“\nFragt: „Beide Teddys sitzen neben der Kiste. Ich meine nur einen. Wie erfahrt ihr, welchen?“\nSagt: „Heute sagt ihr so genau, wo etwas liegt, dass ein anderes Kind es nachbauen kann.“",
+    "kinder": "Schauen alle von derselben Seite auf die Kiste.\nDas erste Kind stellt den Teddy auf eine Seite.\nDas zweite Kind stellt seinen auf die andere Seite.\nSchlagen vor: „Du musst links oder rechts sagen.“ oder zeigen mit der Hand.\nHören das Ziel.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Kiste und zwei Teddys"
+      "name": "1 Kiste und 2 Teddys"
      }
     ],
-    "kommentar": "Zwei richtige Lösungen zu einem Satz machen erfahrbar, warum die genaue Sprache gebraucht wird. „Daneben“ bleibt für sich allein ungenau [[pkckbes 4]]."
+    "kommentar": "Zwei richtige Plätze zu einem Satz machen spürbar, dass „neben“ zu wenig verrät. Der Wunsch nach einem genaueren Wort kommt so von den Kindern."
    },
    {
     "phase": "Erarbeitungsphase",
@@ -152,7 +152,7 @@
     "soz": [
      "kl"
     ],
-    "ort": "Halbkreis",
+    "ort": "am Platz",
     "methoden": [
      "Vormachen",
      "Lernspiel"
@@ -160,19 +160,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Heftet die Wortkarten an die Tafel und zeigt jedes Wort mit zwei Würfeln. Legt den Kindern ein Armband um die linke Hand.\nGibt Anweisungen, alle schauen dabei in dieselbe Richtung: „Stell den roten Würfel rechts neben den blauen.“ „Leg den gelben zwischen die beiden.“ „Stell den grünen über den gelben.“\nLässt danach Kinder die Anweisungen geben.",
-    "kinder": "Zeigen mit der Hand, wo links und rechts ist.\nStellen ihre Würfel nach Anweisung auf und vergleichen mit dem Nachbarkind.\nGeben selbst Anweisungen mit den Wörtern von den Karten.",
+    "lehrer": "Lässt jedes Kind das Armband an die linke Hand ziehen und geht kontrollierend durch die Reihen.\nHängt die Bildkarten an und zeigt jedes Wort mit zwei großen Würfeln. Steht dabei mit dem Rücken zu den Kindern.\nSagt an: „Stell den blauen Würfel vor dich. Stell den roten rechts neben den blauen. Lass eine Lücke.“\n„Stell den gelben zwischen die beiden.“ „Stell den grünen über den gelben.“\nLässt danach drei Kinder je eine Anweisung geben.",
+    "kinder": "Ziehen das Armband an und heben die linke Hand.\nSprechen jedes Wort mit und zeigen die Richtung.\nStellen die Würfel auf und vergleichen nach jedem Schritt mit dem Nachbarkind.\nGeben selbst Anweisungen mit den Wörtern von den Karten.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lagewörter für die Tafel"
      },
      {
       "typ": "frei",
-      "name": "je Kind: 4 Würfel in Rot, Blau, Gelb und Grün, ein Armband"
+      "name": "je Kind 4 Würfel in Rot, Blau, Gelb, Grün und 1 Armband"
      }
     ],
-    "kommentar": "Die Wörter werden sofort mit einer Handlung verbunden [[pkckbes 6]]. Alle schauen in dieselbe Richtung, damit links und rechts für alle gleich sind."
+    "kommentar": "Jedes Wort bekommt sofort eine Handlung und ein Bild. Weil alle Kinder und die Lehrkraft in dieselbe Richtung schauen, ist links für alle dieselbe Seite."
    },
    {
     "phase": "Arbeitsphase",
@@ -188,32 +189,48 @@
      1,
      2
     ],
-    "lehrer": "Zeigt das Spiel vor: „Die Architektin sieht die Karte, der Baumeister baut. Ihr sitzt nebeneinander, dazwischen steht ein Sichtschutz.“\nErinnert: „Sag zuerst, wie viele Würfel es sind.“\nGeht herum und fragt: „Links oder rechts neben welchem Würfel?“",
-    "kinder": "Ziehen eine Karte und beschreiben Würfel für Würfel.\nBauen nach und fragen nach, wenn etwas unklar ist.\nNehmen den Sichtschutz weg und vergleichen. Danach werden die Rollen getauscht.",
+    "lehrer": "Zeigt das Spiel mit einem Kind vor. Beide sitzen nebeneinander, dazwischen steht das Buch.\nErklärt an den Spielschritten: sagen, bauen, prüfen, tauschen.\nErinnert: „Sag zuerst, wie viele Würfel es sind.“\nGeht herum und fragt: „Links oder rechts neben welchem Würfel?“",
+    "kinder": "Schauen beim Vorspielen zu und zeigen die Spielschritte nach.\nZiehen eine Karte und beschreiben Würfel für Würfel.\nBauen nach und fragen nach, wenn etwas unklar ist.\nNehmen das Buch weg, vergleichen Bau und Karte und tauschen.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bauplankarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Spielschritte"
      },
      {
       "typ": "frei",
-      "name": "je Paar: die Würfel beider Kinder und je ein zweiter roter und grüner Würfel, ein Buch als Sichtschutz"
+      "name": "je Paar die Würfel beider Kinder und 1 Buch als Sichtschutz"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "Zeit fürs Bauen (13 Minuten)"
      }
     ],
-    "kommentar": "Beim Vergleichen sehen die Kinder sofort, ob ihre Beschreibung genau genug war [[pkckbes 5]]. Sie sitzen nebeneinander, damit links und rechts für beide dasselbe bedeuten. Erwartete Schwierigkeit: Links und rechts werden verwechselt. Dann hilft das Armband.",
+    "kommentar": "Ob die Beschreibung genau genug war, zeigt der Vergleich von Bau und Karte, nicht die Lehrkraft. Nebeneinander sitzend meinen beide mit links dieselbe Seite.",
     "auftrag": [
      "13 Minuten",
-     "Beschreibe die Karte, dein Partnerkind baut nach, dann vergleicht ihr.",
+     "Beschreibe die Karte, dein Partnerkind baut nach.",
      "Zu zweit, nebeneinander, mit Sichtschutz",
-     "Wortkarten an der Tafel, Armband an der linken Hand",
-     "Fertig, wenn jedes Kind zweimal Architekt war.",
+     "Bildkarten an der Tafel, Armband an der linken Hand",
+     "Fertig, wenn jedes Kind zweimal beschrieben hat.",
      "Sichtschutz weg und Karte mit dem Bau vergleichen.",
      "Spiel „Architekt und Baumeister“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht Karten mit einem Stern (drei Würfel in einer Reihe). Das Kind beschreibt mit dem Satz „Der … Würfel steht links neben dem …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zieht Karten mit zwei und drei Sternen. Nennt zuerst die Anzahl und sagt zuerst, danach, zuletzt."
+     }
     ]
    },
    {
@@ -230,27 +247,37 @@
     "tz": [
      3
     ],
-    "lehrer": "Verteilt das Blatt und liest jeden Satz vor.\nBietet Formenplättchen zum Nachlegen an.",
-    "kinder": "Hören den Satz, zeigen die Formen mit dem Finger und kreuzen an.\nMalen bei der zweiten Aufgabe die passende Form auf die Linie.\nSchnelle Kinder sagen dem Nachbarkind einen eigenen Satz zum Bild.",
+    "lehrer": "Verteilt das Blatt und liest die vier Sätze der ersten Aufgabe einzeln und zweimal vor.\nZeigt für jede Antwort, wo „richtig“ und „falsch“ stehen.\nLiest dann die Fragen der zweiten Aufgabe und den Malauftrag vor.\nBittet schnelle Kinder, dem Nachbarkind leise einen eigenen Satz zum Bild zu sagen.",
+    "kinder": "Hören jeden Satz, zeigen die Formen mit dem Finger und kreuzen an.\nSuchen die richtige Spalte.\nMalen die Formen auf die Linien und in das Feld.\nPrüfen den Satz des Partnerkindes am Bild: richtig oder falsch?",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b3"
+      "ref": "b1"
      },
      {
       "typ": "frei",
-      "name": "Formenplättchen: Kreis, Quadrat, Dreieck, Stern"
+      "name": "Formenplättchen: je Kind Kreis, Quadrat, Dreieck, Stern"
      }
     ],
-    "kommentar": "Die Kinder übertragen die Wörter vom Bauen auf ein Bild. Das Vorlesen sorgt dafür, dass nicht das Lesen, sondern die Lage geprüft wird.",
+    "kommentar": "Die Wörter müssen nun an einem flachen Bild tragen, wo niemand mehr etwas anfassen und verschieben kann. Das Vorlesen sorgt dafür, dass die Lage geprüft wird und nicht das Lesen.",
     "auftrag": [
      "5 Minuten",
      "Höre den Satz, schau auf das Bild und kreuze an.",
      "Allein",
-     "Formenplättchen, die Lehrkraft liest vor",
-     "Fertig, wenn alle vier Sätze angekreuzt sind.",
-     "Vergleiche mit der Tafel.",
+     "Formenplättchen zum Nachlegen, alles wird vorgelesen",
+     "Fertig, wenn Aufgabe 1 angekreuzt ist. Aufgabe 2 und 3 gehen danach.",
+     "Vergleiche mit dem Bild an der Tafel.",
      "Blatt „Wo liegt was?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die vier Formen zuerst mit Plättchen wie im Bild nach, zeigt und kreuzt dann Aufgabe 1 und 2 an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt auch Aufgabe 3 und erfindet einen eigenen Satz, den das Nachbarkind prüft."
+     }
     ]
    },
    {
@@ -268,19 +295,19 @@
      2,
      4
     ],
-    "lehrer": "Holt Kiste und Teddy zurück: „Sag mir jetzt genau, wo der Teddy sitzt.“\nLässt zwei Kinder sich gegenübersetzen und fragt: „Zeigt beide auf die linke Seite der Kiste. Was passiert?“\nDaumenprobe: „Ich kann so beschreiben, dass ein anderes Kind nachbauen kann.“",
-    "kinder": "Sagen zum Beispiel: „Der Teddy sitzt rechts neben der Kiste.“\nBemerken, dass die Kinder gegenüber auf verschiedene Seiten zeigen.\nSchätzen sich mit dem Daumen ein.",
+    "lehrer": "Holt Kiste und Teddy zurück, setzt den Teddy um und schaut selbst weg: „Sag mir so genau, wo er sitzt, dass ich ihn nicht sehen muss.“\nSetzt zwei Kinder einander gegenüber an die Kiste: „Zeigt beide nach links. Was passiert?“\nDaumenprobe: „Ich kann so beschreiben, dass ein anderes Kind nachbauen kann.“",
+    "kinder": "Sagen zum Beispiel: „Der Teddy sitzt rechts neben der Kiste.“\nBemerken, dass die beiden auf verschiedene Seiten zeigen.\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Kiste und Teddy"
+      "name": "1 Kiste und 1 Teddy"
      }
     ],
-    "kommentar": "Die Rückkehr zur ersten Frage zeigt den Zuwachs. Der Blick von gegenüber öffnet die nächste Frage, wie andere Personen den Raum sehen."
+    "kommentar": "Am Satz vom Anfang merken die Kinder, was sie dazugelernt haben. Der Blick von gegenüber zeigt eine Grenze und öffnet die nächste Frage."
    }
   ],
-  "material": "Je Kind: 4 Würfel (Rot, Blau, Gelb, Grün), Armband für die linke Hand, Blatt „Wo liegt was?“\nJe Paar: Bauplankarten ausgeschnitten, ein zweiter roter und ein zweiter grüner Würfel, ein Buch als Sichtschutz\nFür die Lehrkraft: Kiste, zwei Teddys, Wortkarten ausgedruckt, Formenplättchen\nTimer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit: genau sagen, wo etwas ist, mit links neben, rechts neben, über, unter und zwischen.\n– Die Kinder handeln zuerst selbst, dann beschreiben sie, dann erst arbeiten sie mit einem Bild.\n– Perspektivwechsel wird nur angebahnt.\n\nDifferenzierung\n– Basis: Karten mit einem Stern (drei Würfel in einer Reihe), Armband, Satzmuster.\n– Erweitert: Karten mit zwei und drei Sternen (Würfel übereinander), eigene Bauten beschreiben, gegenübersitzen.\n– Sprache: Jedes Lagewort hängt mit einer kleinen Skizze an der Tafel, die Farbwörter bekommen an der Tafel Farbpunkte.\n\nWenn die Zeit knapp wird\n– Die Übung wird in die nächste Stunde verschoben, das Spiel und die Reflexion bleiben.",
+  "material": "1 Kiste, 2 Teddys\n2 große Würfel zum Zeigen\nJe Kind: 4 Würfel (Rot, Blau, Gelb, Grün), 1 Armband, Formenplättchen (Kreis, Quadrat, Dreieck, Stern), Blatt „Wo liegt was?“\nJe Paar: 1 Buch als Sichtschutz",
+  "notizen": "Plan B\n– Keine vier Farben vorhanden: Würfel mit Klebepunkten in den vier Farben kennzeichnen.\n– Zeit knapp: Die Übung mit dem Blatt wandert in die nächste Stunde, Spiel und Reflexion bleiben.\nErwartetes Ergebnis\n– Blatt, Aufgabe 1: richtig, falsch, richtig, falsch. Aufgabe 2: Kreis, Stern, Dreieck.\n– Aufgabe 3: Dreieck links neben dem Quadrat, Kreis über dem Quadrat.\nOrganisation\n– Für die Karten mit drei Sternen braucht ein Paar zwei rote oder zwei grüne Würfel. Beide Würfelsätze des Paares liegen deshalb in der Tischmitte.",
   "sachanalyse": "Lagebeziehungen beschreiben\n– Lagebeziehungen müssen verstanden und auch sprachlich ausgedrückt werden: auf, unter, links neben, rechts neben, vor, hinter, zwischen [[pkckbes 6]]\n– „Daneben“ reicht oft nicht, es muss gesagt werden, links oder rechts neben welchem Gegenstand [[pkckbes 6]]\n– Die Präpositionen werden mit Handlungen verknüpft und durch Bilder und farbige Würfel verdeutlicht [[pkckbes 6]]\n– Bauanleitungen sind unvollständig, wenn Gesamtzahl, Platz des ersten Würfels oder die Reihenfolge fehlen [[pkckbes 4]]\nRaumvorstellung\n– Das räumliche Vorstellungsvermögen umfasst Raumwahrnehmung, Raumvorstellung und räumliches Denken [[pkcgag 14]]\n– Die räumliche Orientierung ist die Fähigkeit, sich selbst gedanklich richtig in eine Situation einzuordnen und sich im Raum zurechtzufinden [[pkcsom 2]]\n– Räumliche Beziehungen wie darüber und darunter werden bei unbewegten Objekten vorgestellt und beschrieben, die Person steht außerhalb [[pkcsom 2]]\n– Zwischen 7 und 13 Jahren entwickelt sich die Raumvorstellung besonders stark [[pkcsom 1]]\nIdeen für den Unterricht\n– Kinder nehmen ihre eigene Lage im Raum wahr und verändern sie nach Anweisung [[pkcwrv]]",
   "lernvoraussetzungen": "Die Kinder kennen die Farbwörter und die Formen Kreis, Quadrat, Dreieck und Stern und verwenden oben und unten im Alltag. Links und rechts sind bei vielen noch unsicher. Lange Sätze lesen sie noch nicht selbst.",
   "lv": {
@@ -354,66 +381,177 @@
    "Der Schüler kann beim Spiel Architekt und Baumeister genau und vollständig die Lage der Würfel beschreiben.",
    "Der Schüler kann anhand eines Bildes mit vier Formen richtig Sätze zur Lage der Formen prüfen.",
    "Der Schüler kann am Beispiel von zwei Plätzen neben der Kiste mit eigenen Worten erklären, warum das Wort „neben“ allein nicht genügt."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Lagewörter für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "links neben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 150' font-family='Arial,sans-serif'><rect x='115' y='40' width='70' height='70' rx='6' fill='%23c9ced4' stroke='%231d2733' stroke-width='3'/><rect x='35' y='40' width='70' height='70' rx='6' fill='%23f08a80' stroke='%231d2733' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "rechts neben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 150' font-family='Arial,sans-serif'><rect x='35' y='40' width='70' height='70' rx='6' fill='%23c9ced4' stroke='%231d2733' stroke-width='3'/><rect x='115' y='40' width='70' height='70' rx='6' fill='%23f08a80' stroke='%231d2733' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "zwischen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 150' font-family='Arial,sans-serif'><rect x='2' y='40' width='70' height='70' rx='6' fill='%23c9ced4' stroke='%231d2733' stroke-width='3'/><rect x='148' y='40' width='70' height='70' rx='6' fill='%23c9ced4' stroke='%231d2733' stroke-width='3'/><rect x='75' y='40' width='70' height='70' rx='6' fill='%23f08a80' stroke='%231d2733' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "über",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 150' font-family='Arial,sans-serif'><rect x='75' y='78' width='70' height='70' rx='6' fill='%23c9ced4' stroke='%231d2733' stroke-width='3'/><rect x='75' y='2' width='70' height='70' rx='6' fill='%23f08a80' stroke='%231d2733' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "unter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 150' font-family='Arial,sans-serif'><rect x='75' y='2' width='70' height='70' rx='6' fill='%23c9ced4' stroke='%231d2733' stroke-width='3'/><rect x='75' y='78' width='70' height='70' rx='6' fill='%23f08a80' stroke='%231d2733' stroke-width='3'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bauplankarten (farbig drucken)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "★",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 152' font-family='Arial,sans-serif'><line x1='0' y1='148' x2='220' y2='148' stroke='%231d2733' stroke-width='4'/><rect x='5' y='76' width='70' height='70' rx='6' fill='%23f08a80' stroke='%231d2733' stroke-width='3'/><text x='40' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>rot</text><rect x='75' y='76' width='70' height='70' rx='6' fill='%238db8ee' stroke='%231d2733' stroke-width='3'/><text x='110' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>blau</text><rect x='145' y='76' width='70' height='70' rx='6' fill='%23ffd75e' stroke='%231d2733' stroke-width='3'/><text x='180' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>gelb</text></svg>"
+     },
+     {
+      "v": "★",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 152' font-family='Arial,sans-serif'><line x1='0' y1='148' x2='220' y2='148' stroke='%231d2733' stroke-width='4'/><rect x='5' y='76' width='70' height='70' rx='6' fill='%2393d29a' stroke='%231d2733' stroke-width='3'/><text x='40' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>grün</text><rect x='75' y='76' width='70' height='70' rx='6' fill='%23f08a80' stroke='%231d2733' stroke-width='3'/><text x='110' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>rot</text><rect x='145' y='76' width='70' height='70' rx='6' fill='%238db8ee' stroke='%231d2733' stroke-width='3'/><text x='180' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>blau</text></svg>"
+     },
+     {
+      "v": "★★",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 152' font-family='Arial,sans-serif'><line x1='0' y1='148' x2='220' y2='148' stroke='%231d2733' stroke-width='4'/><rect x='5' y='76' width='70' height='70' rx='6' fill='%238db8ee' stroke='%231d2733' stroke-width='3'/><text x='40' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>blau</text><rect x='75' y='76' width='70' height='70' rx='6' fill='%23ffd75e' stroke='%231d2733' stroke-width='3'/><text x='110' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>gelb</text><rect x='145' y='76' width='70' height='70' rx='6' fill='%2393d29a' stroke='%231d2733' stroke-width='3'/><text x='180' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>grün</text><rect x='75' y='4' width='70' height='70' rx='6' fill='%23f08a80' stroke='%231d2733' stroke-width='3'/><text x='110' y='47' font-size='22' text-anchor='middle' fill='%231d2733'>rot</text></svg>"
+     },
+     {
+      "v": "★★",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 152' font-family='Arial,sans-serif'><line x1='0' y1='148' x2='220' y2='148' stroke='%231d2733' stroke-width='4'/><rect x='5' y='76' width='70' height='70' rx='6' fill='%23ffd75e' stroke='%231d2733' stroke-width='3'/><text x='40' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>gelb</text><rect x='75' y='76' width='70' height='70' rx='6' fill='%2393d29a' stroke='%231d2733' stroke-width='3'/><text x='110' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>grün</text><rect x='145' y='76' width='70' height='70' rx='6' fill='%23f08a80' stroke='%231d2733' stroke-width='3'/><text x='180' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>rot</text><rect x='5' y='4' width='70' height='70' rx='6' fill='%238db8ee' stroke='%231d2733' stroke-width='3'/><text x='40' y='47' font-size='22' text-anchor='middle' fill='%231d2733'>blau</text></svg>"
+     },
+     {
+      "v": "★★★",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 152' font-family='Arial,sans-serif'><line x1='0' y1='148' x2='220' y2='148' stroke='%231d2733' stroke-width='4'/><rect x='5' y='76' width='70' height='70' rx='6' fill='%23f08a80' stroke='%231d2733' stroke-width='3'/><text x='40' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>rot</text><rect x='75' y='76' width='70' height='70' rx='6' fill='%238db8ee' stroke='%231d2733' stroke-width='3'/><text x='110' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>blau</text><rect x='145' y='76' width='70' height='70' rx='6' fill='%2393d29a' stroke='%231d2733' stroke-width='3'/><text x='180' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>grün</text><rect x='75' y='4' width='70' height='70' rx='6' fill='%23ffd75e' stroke='%231d2733' stroke-width='3'/><text x='110' y='47' font-size='22' text-anchor='middle' fill='%231d2733'>gelb</text><rect x='145' y='4' width='70' height='70' rx='6' fill='%23f08a80' stroke='%231d2733' stroke-width='3'/><text x='180' y='47' font-size='22' text-anchor='middle' fill='%231d2733'>rot</text></svg>"
+     },
+     {
+      "v": "★★★",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 152' font-family='Arial,sans-serif'><line x1='0' y1='148' x2='220' y2='148' stroke='%231d2733' stroke-width='4'/><rect x='5' y='76' width='70' height='70' rx='6' fill='%2393d29a' stroke='%231d2733' stroke-width='3'/><text x='40' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>grün</text><rect x='75' y='76' width='70' height='70' rx='6' fill='%238db8ee' stroke='%231d2733' stroke-width='3'/><text x='110' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>blau</text><rect x='145' y='76' width='70' height='70' rx='6' fill='%23f08a80' stroke='%231d2733' stroke-width='3'/><text x='180' y='119' font-size='22' text-anchor='middle' fill='%231d2733'>rot</text><rect x='5' y='4' width='70' height='70' rx='6' fill='%23ffd75e' stroke='%231d2733' stroke-width='3'/><text x='40' y='47' font-size='22' text-anchor='middle' fill='%231d2733'>gelb</text><rect x='145' y='4' width='70' height='70' rx='6' fill='%2393d29a' stroke='%231d2733' stroke-width='3'/><text x='180' y='47' font-size='22' text-anchor='middle' fill='%231d2733'>grün</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Spielschritte für das Partnerspiel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 sagen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "2 bauen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "3 prüfen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "4 tauschen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was hat sich bewegt?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Zeigt es einmal vor: „Baut eine Reihe aus drei Würfeln. Ein Kind macht die Augen zu, das andere versetzt genau einen Würfel.“\nFragt: „Wo war er vorher? Wo ist er jetzt?“",
+   "kinder": "Bauen die Reihe, schließen die Augen und schauen wieder.\nSagen zum Beispiel: „Der gelbe war rechts neben dem blauen. Jetzt ist er über dem roten.“\nStellen den Würfel zurück und tauschen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar die Würfel beider Kinder"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Paare zweimal gebaut haben. Die Kinder müssen die alte Lage aus der Erinnerung beschreiben, also ohne sie zu sehen."
+  },
+  "dida": {
+   "exemplar": "Die fünf Lagewörter am Würfelbau stehen für eine Grundform mathematischer Sprache: Eine Angabe braucht immer eine Beziehung und einen Bezugsgegenstand. „Links neben dem blauen“ ist genau, „da“ ist es nicht. Dieselbe Forderung stellt sich später bei Bauplänen, Zahlenfeldern und Wegbeschreibungen.",
+   "gegenwart": "Erstklässler hören täglich Sätze wie „Dein Heft liegt unter dem Ranzen“ oder „Stell dich zwischen Ali und Mia“, wobei die Namen nur Beispiele sind. Meist hilft ein Fingerzeig, deshalb fallen ungenaue Wörter kaum auf. Hinter dem Sichtschutz hilft kein Zeigen mehr, und das Wort muss allein tragen.",
+   "zukunft": "Auf den Lagewörtern bauen Wege, Pläne und Ansichten in Klasse 2 bis 4 auf, ebenso das Lesen von Bauplänen. Auch die Orientierung an Zahlenstrahl und Hundertertafel braucht „links von“, „zwischen“ und „unter“. Der Blick von gegenüber in der Reflexion bereitet den Perspektivwechsel vor.",
+   "struktur": "Jede Lageangabe besteht aus drei Teilen: dem gesuchten Gegenstand, der Beziehung und dem Bezugsgegenstand. Links neben und rechts neben, über und unter sind jeweils Umkehrungen voneinander. Links und rechts hängen zusätzlich davon ab, wohin der Betrachter schaut, über und unter nicht.",
+   "zugang": "Der Satz „Stell den Teddy neben die Kiste“ lässt zwei Lösungen zu und wird dadurch fragwürdig. Anschaulich wird die Sache an Würfeln, die jedes Kind selbst setzen und verschieben kann. Lesen ist nirgends nötig, denn die Wortkarten tragen ein Bild und alle Aufträge werden gesprochen.",
+   "reduktion": "Ausgewählt sind fünf Lagewörter und höchstens fünf Würfel in zwei Ebenen. Vor und hinter bleiben weg, weil verdeckte Würfel auf einem flachen Bauplan nicht zu sehen sind. Der Perspektivwechsel wird nur am Ende gezeigt: Während des Bauens schauen alle gleich, denn sonst überlagern sich zwei Schwierigkeiten.",
+   "methodik": "Erst handeln alle nach Ansage, dann sprechen sie selbst, erst danach prüfen sie Sätze am Bild. Beim naheliegenden Gegenübersitzen am Tisch würde links für die beiden Verschiedenes bedeuten, deshalb sitzen sie nebeneinander mit Sichtschutz. Ein Arbeitsblatt am Anfang käme zu früh, weil die Wörter noch keine Handlung hätten.",
+   "diff": "Alle bauen nach Ansage, beschreiben und prüfen Sätze. Die Basis beschreibt Karten mit einem Stern, nutzt Armband, Satzmuster und Plättchen. Erweitert beschreibt Karten mit zwei und drei Sternen und erfindet eigene Sätze. Gewechselt wird, sobald ein Paar eine Ein-Stern-Karte ohne Nachfragen richtig nachgebaut hat.",
+   "schwierig": "Links und rechts werden verwechselt: auf das Armband zeigen und den Satz noch einmal mit Handbewegung sagen lassen. Ein Kind zeigt über den Sichtschutz, statt zu sprechen: Hände auf die Knie, nur der Mund arbeitet. Die Beschreibung bleibt bei „daneben“: Das Partnerkind setzt den Würfel absichtlich auf die andere Seite und fragt nach."
+  },
+  "vorher": [
+   {
+    "t": "Je Kind 4 Würfel (Rot, Blau, Gelb, Grün) in Dosen abzählen, Armbänder bereitlegen",
+    "tage": 2
+   },
+   {
+    "t": "Lagewörter, Spielschritte und Bauplankarten farbig drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Blatt „Wo liegt was?“ 26-mal kopieren, Formenplättchen abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Tische so stellen, dass in der Erarbeitung alle Kinder nach vorn schauen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
   {
    "id": "b1",
-   "name": "Bauplankarten: Architekt und Baumeister",
-   "s": {
-    "titel": "Bauplankarten",
-    "groesse": 15,
-    "kopf": {
-     "name": false,
-     "datum": false,
-     "klasse": false,
-     "nr": false
-    },
-    "seitenzahl": false
-   },
-   "bs": [
-    {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22600%22%20height%3D%22660%22%20viewBox%3D%220%200%20600%20660%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22296%22%20height%3D%22216%22%20fill%3D%22none%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%221.5%22%20stroke-dasharray%3D%227%205%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%2230%22%20font-size%3D%2222%22%20fill%3D%22%23c38b00%22%3E%E2%98%85%3C/text%3E%3Cline%20x1%3D%2232%22%20y1%3D%22186%22%20x2%3D%22268%22%20y2%3D%22186%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2242%22%20y%3D%22114%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%23f08a80%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2277%22%20y%3D%22157%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Erot%3C/text%3E%3Crect%20x%3D%22114%22%20y%3D%22114%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%238db8ee%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22149%22%20y%3D%22157%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Eblau%3C/text%3E%3Crect%20x%3D%22186%22%20y%3D%22114%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%23ffd75e%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22221%22%20y%3D%22157%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Egelb%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%22208%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3ETisch%3C/text%3E%3Crect%20x%3D%22302%22%20y%3D%222%22%20width%3D%22296%22%20height%3D%22216%22%20fill%3D%22none%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%221.5%22%20stroke-dasharray%3D%227%205%22/%3E%3Ctext%20x%3D%22314%22%20y%3D%2230%22%20font-size%3D%2222%22%20fill%3D%22%23c38b00%22%3E%E2%98%85%3C/text%3E%3Cline%20x1%3D%22332%22%20y1%3D%22186%22%20x2%3D%22568%22%20y2%3D%22186%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22342%22%20y%3D%22114%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%2393d29a%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22377%22%20y%3D%22157%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Egr%C3%BCn%3C/text%3E%3Crect%20x%3D%22414%22%20y%3D%22114%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%23f08a80%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22449%22%20y%3D%22157%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Erot%3C/text%3E%3Crect%20x%3D%22486%22%20y%3D%22114%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%238db8ee%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22521%22%20y%3D%22157%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Eblau%3C/text%3E%3Ctext%20x%3D%22450%22%20y%3D%22208%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3ETisch%3C/text%3E%3Crect%20x%3D%222%22%20y%3D%22222%22%20width%3D%22296%22%20height%3D%22216%22%20fill%3D%22none%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%221.5%22%20stroke-dasharray%3D%227%205%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%22250%22%20font-size%3D%2222%22%20fill%3D%22%23c38b00%22%3E%E2%98%85%E2%98%85%3C/text%3E%3Cline%20x1%3D%2232%22%20y1%3D%22406%22%20x2%3D%22268%22%20y2%3D%22406%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2242%22%20y%3D%22334%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%238db8ee%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2277%22%20y%3D%22377%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Eblau%3C/text%3E%3Crect%20x%3D%22114%22%20y%3D%22334%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%23ffd75e%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22149%22%20y%3D%22377%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Egelb%3C/text%3E%3Crect%20x%3D%22186%22%20y%3D%22334%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%2393d29a%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22221%22%20y%3D%22377%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Egr%C3%BCn%3C/text%3E%3Crect%20x%3D%22114%22%20y%3D%22262%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%23f08a80%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22149%22%20y%3D%22305%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Erot%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%22428%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3ETisch%3C/text%3E%3Crect%20x%3D%22302%22%20y%3D%22222%22%20width%3D%22296%22%20height%3D%22216%22%20fill%3D%22none%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%221.5%22%20stroke-dasharray%3D%227%205%22/%3E%3Ctext%20x%3D%22314%22%20y%3D%22250%22%20font-size%3D%2222%22%20fill%3D%22%23c38b00%22%3E%E2%98%85%E2%98%85%3C/text%3E%3Cline%20x1%3D%22332%22%20y1%3D%22406%22%20x2%3D%22568%22%20y2%3D%22406%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22342%22%20y%3D%22334%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%23ffd75e%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22377%22%20y%3D%22377%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Egelb%3C/text%3E%3Crect%20x%3D%22414%22%20y%3D%22334%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%2393d29a%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22449%22%20y%3D%22377%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Egr%C3%BCn%3C/text%3E%3Crect%20x%3D%22486%22%20y%3D%22334%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%23f08a80%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22521%22%20y%3D%22377%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Erot%3C/text%3E%3Crect%20x%3D%22342%22%20y%3D%22262%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%238db8ee%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22377%22%20y%3D%22305%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Eblau%3C/text%3E%3Ctext%20x%3D%22450%22%20y%3D%22428%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3ETisch%3C/text%3E%3Crect%20x%3D%222%22%20y%3D%22442%22%20width%3D%22296%22%20height%3D%22216%22%20fill%3D%22none%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%221.5%22%20stroke-dasharray%3D%227%205%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%22470%22%20font-size%3D%2222%22%20fill%3D%22%23c38b00%22%3E%E2%98%85%E2%98%85%E2%98%85%3C/text%3E%3Cline%20x1%3D%2232%22%20y1%3D%22626%22%20x2%3D%22268%22%20y2%3D%22626%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2242%22%20y%3D%22554%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%23f08a80%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2277%22%20y%3D%22597%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Erot%3C/text%3E%3Crect%20x%3D%22114%22%20y%3D%22554%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%238db8ee%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22149%22%20y%3D%22597%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Eblau%3C/text%3E%3Crect%20x%3D%22114%22%20y%3D%22482%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%23ffd75e%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22149%22%20y%3D%22525%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Egelb%3C/text%3E%3Crect%20x%3D%22186%22%20y%3D%22554%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%2393d29a%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22221%22%20y%3D%22597%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Egr%C3%BCn%3C/text%3E%3Crect%20x%3D%22186%22%20y%3D%22482%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%23f08a80%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22221%22%20y%3D%22525%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Erot%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%22648%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3ETisch%3C/text%3E%3Crect%20x%3D%22302%22%20y%3D%22442%22%20width%3D%22296%22%20height%3D%22216%22%20fill%3D%22none%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%221.5%22%20stroke-dasharray%3D%227%205%22/%3E%3Ctext%20x%3D%22314%22%20y%3D%22470%22%20font-size%3D%2222%22%20fill%3D%22%23c38b00%22%3E%E2%98%85%E2%98%85%E2%98%85%3C/text%3E%3Cline%20x1%3D%22332%22%20y1%3D%22626%22%20x2%3D%22568%22%20y2%3D%22626%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22342%22%20y%3D%22554%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%2393d29a%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22377%22%20y%3D%22597%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Egr%C3%BCn%3C/text%3E%3Crect%20x%3D%22342%22%20y%3D%22482%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%23ffd75e%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22377%22%20y%3D%22525%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Egelb%3C/text%3E%3Crect%20x%3D%22414%22%20y%3D%22554%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%238db8ee%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22449%22%20y%3D%22597%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Eblau%3C/text%3E%3Crect%20x%3D%22486%22%20y%3D%22554%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%23f08a80%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22521%22%20y%3D%22597%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Erot%3C/text%3E%3Crect%20x%3D%22486%22%20y%3D%22482%22%20width%3D%2270%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%2393d29a%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22521%22%20y%3D%22525%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3Egr%C3%BCn%3C/text%3E%3Ctext%20x%3D%22450%22%20y%3D%22648%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3ETisch%3C/text%3E%3C/svg%3E",
-     "ratio": 1.1,
-     "breite": 100,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "",
-     "typ": "bild"
-    }
-   ]
-  },
-  {
-   "id": "b2",
-   "name": "Tafel: Lagewörter",
-   "s": {
-    "titel": "Wörter für die Tafel",
-    "groesse": 16,
-    "kopf": {
-     "name": false,
-     "datum": false,
-     "klasse": false,
-     "nr": false
-    },
-    "seitenzahl": false
-   },
-   "bs": [
-    {
-     "woerter": "links neben, rechts neben, zwischen, über, unter, der rote Würfel, der blaue Würfel, der gelbe Würfel, der grüne Würfel",
-     "art": "karte",
-     "proZeile": 2,
-     "artikel": false,
-     "groesse": 3,
-     "typ": "wortkarten"
-    }
-   ]
-  },
-  {
-   "id": "b3",
    "name": "Wo liegt was?",
    "s": {
     "titel": "Wo liegt was?",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -493,7 +631,7 @@
      "anw": "Male ein Quadrat. Male links neben das Quadrat ein Dreieck und über das Quadrat einen Kreis.",
      "loesung": "Dreieck links neben dem Quadrat, Kreis über dem Quadrat.",
      "niveau": 3,
-     "z": 4,
+     "z": 5,
      "lin": "k7",
      "typ": "aufgabe"
     }

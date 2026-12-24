@@ -1,0 +1,733 @@
+{
+ "thema": "werken/messen-anreissen",
+ "titel": "Möbel fürs Wichtelzimmer: Gebaut wird nach Bestellzettel",
+ "kurz": "Paare bestellen Möbel mit Maßen in Zentimetern, reißen die Bestellung des anderen Paares auf Karton an und prüfen die gelieferten Teile.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit dem Stahlmaßstab in Zentimetern unter Anleitung messen und nach Auftrag anreißen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "unter Verwendung eines Stahlmaßstabs (in cm-Einheiten) unter Anleitung messen und anreißen,"
+   }
+  },
+  "kinderziel": "Heute baue ich genau das, was auf dem Bestellzettel steht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Stahlmaßstab",
+     "mass": "von der Null aus in ganzen Zentimetern",
+     "inhalt": "gerade Strecken",
+     "op": "messen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit rot markierter Null am Maßstab",
+     "erw": "mit Schätzen vor dem Messen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Karton von der geraden Kante aus",
+     "mass": "mit zwei Markierungen und einer Linie",
+     "inhalt": "ein bestelltes Maß",
+     "op": "anreißen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "auf einem Streifen mit fester Breite nur die Länge",
+     "erw": "ein Rechteck mit Länge und Breite"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Bestellzettel",
+     "mass": "so eindeutig mit Zahl und Einheit",
+     "inhalt": "ein Teil für das Zimmer",
+     "op": "bestellen",
+     "nach": "dass ein anderes Paar es ohne Nachfragen bauen kann"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit der selbst gewählten Länge bei fester Breite",
+     "erw": "mit Länge, Breite und einer Skizze mit Maßzahlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Teilen des anderen Paares",
+     "mass": "durch Nachmessen ehrlich",
+     "inhalt": "die bestellten Maße",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vergleich der gemessenen mit der bestellten Länge",
+     "erw": "mit der Angabe, um wie viel Zentimeter es abweicht, und dem vermuteten Fehler"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Teppich passt nicht",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt einen Schuhkarton und eine kleine Figur in die Mitte: „Hier wohnt Wichtel Willi.“\nSpielt: „Ich habe einen Teppich bestellt, so ungefähr so groß.“ Zeigt mit den Händen und legt einen viel zu großen Teppich in den Karton.\nFragt: „Was ist schiefgegangen? Was muss auf einem Bestellzettel stehen?“\nSchreibt an: Zahl und cm.\nNennt das Ziel: „Ihr seid Kunden und Werkstatt. Was bestellt wird, soll genau passen.“",
+    "kinder": "Sehen, dass der Teppich überstehen und knicken muss.\nSagen: „Du hast nicht gesagt, wie groß“, „Man muss messen“, „Eine Zahl“.\nNennen, was auf den Zettel gehört: was, wie lang, wie breit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Schuhkarton, 1 Figur, 1 viel zu großes Pappstück"
+     }
+    ],
+    "kommentar": "Der Fehler zeigt ohne Erklärung, wozu Maße da sind. Der Auftrag an ein anderes Paar gibt dem Messen einen Empfänger."
+   },
+   {
+    "phase": "Vormachen: Null, zwei Punkte, eine Linie",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt einen Karton mit gerader Ecke unter die Dokumentenkamera oder ans große Lineal.\nFragt: „Wo ist die Null? Ist sie ganz am Ende?“ und markiert sie rot.\nLegt die Null genau an die untere Kante, setzt bei 8 cm links einen Punkt und rechts einen Punkt, verbindet sie.\nMacht absichtlich einen Fehler: Legt bei einem Lineal mit Rand den Anfang statt der Null an. „Wird es gleich lang?“\nReißt 12 cm von der linken Kante genauso an.",
+    "kinder": "Zeigen die Null an ihrem eigenen Maßstab.\nSprechen mit: „Null an die Kante, Punkt, Punkt, Linie.“\nEntdecken den Fehler: „Die Null liegt nicht an.“\nErklären, warum zwei Punkte nötig sind: „Sonst wird die Linie schief.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schritte zum Anreißen"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Stahlmaßstab, 1 Karton mit gerader Ecke, roter Folienstift"
+     }
+    ],
+    "kommentar": "Der absichtliche Fehler macht die häufigste Falle sichtbar. Der Sprechsatz begleitet später jedes Anreißen."
+   },
+   {
+    "phase": "Probestück: Jedes Kind misst und reißt an",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt Zettel, Stahlmaßstab und je einen Probekarton aus.\nSagt: „Messt zuerst die drei Striche. Dann reißt ihr auf eurem Karton eine Linie bei 10 cm an.“\nGeht herum und prüft bei jedem Kind, wo die Null liegt.\nBittet das Nachbarkind nachzumessen.",
+    "kinder": "Messen die Striche und schreiben die Länge auf.\nReißen die Linie bei 10 cm an.\nMessen beim Nachbarkind nach und sagen: „Passt“ oder „Miss noch einmal mit mir.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Bestellzettel, Striche messen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Stahlmaßstab, 1 Probekarton, 1 Bleistift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schritte zum Anreißen"
+     }
+    ],
+    "kommentar": "Bevor eine Bestellung davon abhängt, übt jedes Kind den Griff allein. Wer unsicher ist, fällt hier auf und bekommt Hilfe.",
+    "auftrag": [
+     "12 Minuten",
+     "Miss die drei Striche und reiße 10 cm an.",
+     "Allein, dann prüft das Nachbarkind",
+     "Schrittstreifen, rote Null",
+     "Fertig, wenn drei Zahlen und eine Linie da sind",
+     "Nachmessen durch das Nachbarkind",
+     "Probestück"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt den Maßstab mit rot markierter Null und misst jeden Strich mit dem Nachbarkind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schätzt vor dem Messen jede Länge und schreibt die Schätzung klein daneben."
+     }
+    ]
+   },
+   {
+    "phase": "Werkstatt Runde 1: Teppich und Matratze",
+    "min": 22,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Bildet Vierergruppen aus zwei Paaren derselben Stufe. Paar 1 bestellt den Teppich, Paar 2 die Matratze, die Maße stehen auf dem Zettel.\nLässt die Zettel tauschen: Jedes Paar baut, was das andere bestellt hat.\nSagt: „Ein Kind reißt die Breite an, das andere die Länge. Dann schneidet ihr.“\nStellt beim Herumgehen nur Fragen: „Wo liegt deine Null? Wo ist dein zweiter Punkt?“\nErklärt das Zurückgeben: Passt es nicht, geht das Teil mit der gemessenen Zahl zurück und wird neu gebaut.",
+    "kinder": "Lesen den Zettel des anderen Paares, reißen an, schneiden aus und bringen das Teil zurück.\nDie Besteller messen nach, tragen die Zahl ein und kleben eine Karte „passt“ oder „noch einmal“ dazu.\nBauen bei Bedarf neu.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Bestellzettel, Runde 1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Kartonstücke, 2 Scheren, 2 Stahlmaßstäbe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Karten passt und noch einmal"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schritte zum Anreißen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen Bestellzettel"
+     }
+    ],
+    "kommentar": "Beide Paare sind gleichzeitig Kunde und Werkstatt, niemand wartet. Der Rückweg mit Zahl macht den Fehler zur Information.",
+    "auftrag": [
+     "22 Minuten",
+     "Baut das Teil, das euch das andere Paar bestellt hat.",
+     "Zu zweit, ein Kind Breite, ein Kind Länge",
+     "Schrittstreifen am Tisch",
+     "Fertig, wenn das Teil die Karte „passt“ hat",
+     "Das Besteller-Paar misst nach",
+     "Runde 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt Kartonstreifen, die schon 8 cm oder 5 cm breit sind, und reißt nur die Länge an. Die zwei Punkte setzt je ein Kind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt ein großes Kartonstück mit einer Ecke und reißt Länge und Breite an."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wie lang ist das?",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft Längen: „10 cm!“, „30 cm!“, „1 Meter!“. Zeigt danach am Lineal oder Meterstab zum Vergleich.",
+    "kinder": "Stehen auf, zeigen die Länge mit den Händen und korrigieren sich beim Vergleich.\nRecken und lockern sich.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Meterstab"
+     }
+    ],
+    "kommentar": "Die Pause lockert die Hände und stützt das Gefühl für Längen."
+   },
+   {
+    "phase": "Werkstatt Runde 2: Tisch und Bild",
+    "min": 18,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Jetzt bestimmt ihr. Paar 1 bestellt die Tischplatte, Paar 2 das Bild. Schreibt die Zahl in die Spalte mit cm.“\nSchaut auf die Zettel, bevor getauscht wird: „Kann die Werkstatt damit bauen?“\nTauscht die Rollen beim Anreißen: Wer die Breite hatte, macht jetzt die Länge.\nFür Fertige: ein Stuhlsitz als Zusatzbestellung.",
+    "kinder": "Wählen eine Länge, füllen den Zettel aus und tauschen ihn.\nBauen, liefern und prüfen wie in Runde 1.\nMalen auf das Bild ein Motiv.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Bestellzettel, Runde 2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Kartonstücke, 4 Korken als Tischbeine, Klebstoff"
+     }
+    ],
+    "kommentar": "Die eigene Zahl macht das Kind verantwortlich für eine eindeutige Bestellung. Der Rollentausch gibt beiden beide Schritte.",
+    "auftrag": [
+     "18 Minuten",
+     "Bestellt ein Teil und baut das Teil des anderen Paares.",
+     "Zu zweit, Rollen getauscht",
+     "Schrittstreifen, Zettel aus Runde 1",
+     "Fertig, wenn Tisch und Bild geprüft sind",
+     "Nachmessen durch das Besteller-Paar",
+     "Runde 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt die Länge von 5 bis 12 cm, die Breite ist vorgegeben, gebaut wird auf 6 cm oder 4 cm breiten Streifen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählt Länge und Breite, zeichnet das Teil mit beiden Maßen in das leere Feld und gibt die Skizze mit."
+     }
+    ]
+   },
+   {
+    "phase": "Zimmer einrichten und zeigen",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation",
+     "Galeriegang"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt die Schuhkartons aus: „Richtet Willis Zimmer ein. Die Matratze darf nicht überstehen.“\nSchickt nach vier Minuten je ein Paar pro Gruppe auf den Rundgang.\nBittet: „Nennt an einem fremden Zimmer eine Sache, die gut passt.“",
+    "kinder": "Kleben die Teile ein und stellen die Figur dazu.\nZeigen beim Rundgang: „Unser Teppich ist 12 cm lang.“ Das bleibende Paar erklärt.\nNennen eine gelungene Stelle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Schuhkarton, 1 Figur, Klebstoff"
+     }
+    ],
+    "kommentar": "Das Zimmer führt alle Teile zu einem Ergebnis zusammen. Beim Zeigen werden die Maße noch einmal ausgesprochen."
+   },
+   {
+    "phase": "Reflexion: Warum hat es gepasst?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Holt ein Teil mit der Karte „noch einmal“ oder den falschen Teppich vom Anfang: „Was kann beim Bauen passiert sein?“\nFragt: „Wie muss ein Bestellzettel sein, damit die Werkstatt nicht nachfragen muss?“\nLässt den Sprechsatz wiederholen.\nDaumenprobe: „Ich kann von der Null aus messen.“",
+    "kinder": "Vermuten: „Die Null lag nicht an der Kante“, „Nur ein Punkt“, „Falsch gelesen“.\nSagen: „Was, wie lang, wie breit, und cm.“\nSprechen: „Null an die Kante, Punkt, Punkt, Linie.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schritte zum Anreißen"
+     }
+    ],
+    "kommentar": "Die Ursachen werden benannt, ohne ein Paar bloßzustellen. Der Sprechsatz bleibt als Merkhilfe."
+   }
+  ],
+  "material": "Je Kind: 1 Stahlmaßstab (30 cm), 1 Bleistift, 1 Probekarton (etwa 15 × 10 cm, eine gerade Ecke)\nJe Gruppe (6 Gruppen): 2 Scheren, 6 dünne Kartonstücke (etwa 18 × 15 cm, mit gerader Ecke), 4 Korken, 1 Schuhkarton, 1 kleine Figur, Klebstoff\nBasisgruppen: Kartonstreifen 8, 6, 5 und 4 cm breit, je etwa 18 cm lang\nLehrkraft: 1 Schuhkarton, 1 Figur, 1 viel zu großes Pappstück, Dokumentenkamera oder Tafellineal, 1 Lineal mit Rand vor der Null, 1 Meterstab, roter Folienstift",
+  "notizen": "Erwartete Ergebnisse\n– Die Striche sind 6, 9 und 12 cm lang.\n– Ein Teil passt, wenn die Kante den bestellten Zentimeterstrich trifft, höchstens eine Bleistiftbreite daneben.\n\nSicherheit\n– Scheren geschlossen und mit dem Griff voran weitergeben. Stahlmaßstäbe liegen flach, niemand ficht damit.\n\nOrganisation\n– Beide Paare einer Gruppe haben dieselbe Stufe, damit jede Bestellung baubar ist.\n– Wer früher fertig ist, bestellt beim anderen Paar einen Stuhlsitz.\n\nPlan B\n– Wird die Zeit knapp: In Runde 2 nur die Tischplatte bestellen und bauen.\n– Fehlen Schuhkartons, wird das Zimmer als Rechteck auf ein A3-Blatt gezeichnet.",
+  "sachanalyse": "Messen mit dem Stahlmaßstab\n– In der Schuleingangsphase messen und reißen die Kinder unter Anleitung in ganzen Zentimetern an [[lpwe26 11]]\n– Angelegt wird das Lineal sorgfältig am Nullpunkt [[lihhwz]]\n– Der Stahlmaßstab ist ein Werkzeug zum Messen und zum Anreißen [[swk 39, 43]]\n– In den Arbeitsabläufen der Handreichung kommt das Messen und Anreißen gleich zu Beginn [[swk 22, 31, 33]]\n– Ein häufiger Fehler ist, von der Kante des Lineals statt vom Nullpunkt aus zu messen [[lihhwz]]\nPrüfen\n– Ob ein Maß stimmt, prüft man, indem man mit dem Stahlmaßstab nachmisst [[lpwe10 10]]\n– Bei einer Arbeit nach Anleitung soll regelmäßig überprüft werden, ob richtig gearbeitet wurde [[swk 12]]\n– Die Handreichung prüft beim Wasserrad den Anriss, bevor gesägt wird [[swk 22]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Zentimeter vom Messen mit dem Lineal und lesen Zahlen bis 20 sicher. Sie können mit der Schere auf einer geraden Linie schneiden und zu zweit eine Aufgabe teilen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längen bis 20 cm am Lineal ablesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zwei Punkte mit dem Lineal gerade verbinden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Rückmeldung annehmen und neu beginnen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gemessen wird ab dem Ende des Lineals.",
+     "b": [
+      "lihhwz"
+     ]
+    },
+    {
+     "t": "Ein Punkt genügt, um die Linie zu zeichnen."
+    },
+    {
+     "t": "„Groß“ oder „so lang“ reicht als Bestellung."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Streifen mit fester Breite und rote Null für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Skizze und Zusatzbestellung für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Sprechsatz „Null an die Kante, Punkt, Punkt, Linie“",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartonecken und Streifen vorher zuschneiden und prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern um Schuhkartons und dünnen Karton bitten",
+    "tage": 14
+   },
+   {
+    "t": "Kartonstücke mit gerader Ecke und Streifen zuschneiden, Ecken mit dem Anschlagwinkel prüfen",
+    "tage": 2
+   },
+   {
+    "t": "Ein Lineal mit Rand vor der Null für das Vormachen heraussuchen",
+    "tage": 2
+   },
+   {
+    "t": "Zettel in Originalgröße drucken und nachmessen: Die Striche müssen 6, 9 und 12 cm lang sein",
+    "tage": 1
+   },
+   {
+    "t": "Karten schneiden und Gruppen aus Paaren gleicher Stufe einteilen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schritte zum Anreißen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Null genau an die gerade Kante legen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Beim Maß einen Punkt machen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Weiter rechts noch einen Punkt machen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Beide Punkte zu einer Linie verbinden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Von der anderen Kante genauso anreißen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Auf der Linie ausschneiden.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Passt oder noch einmal",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "passt",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "noch einmal",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen Bestellzettel",
+    "art": "text",
+    "text": "Striche messen: a) 6 cm, b) 9 cm, c) 12 cm.\nRunde 1: Teppich 12 cm lang und 8 cm breit, Matratze 9 cm lang und 5 cm breit.\nRunde 2: Die Besteller wählen die Länge. Ein Teil passt, wenn die Kante den bestellten Zentimeterstrich trifft, höchstens eine Bleistiftbreite daneben."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit dem Stahlmaßstab von der Null aus in ganzen Zentimetern gerade Strecken messen.",
+   "Die Schülerinnen und Schüler können auf dem Karton von der geraden Kante aus mit zwei Markierungen und einer Linie ein bestelltes Maß anreißen.",
+   "Die Schülerinnen und Schüler können auf dem Bestellzettel so eindeutig mit Zahl und Einheit ein Teil für das Zimmer bestellen, dass ein anderes Paar es ohne Nachfragen bauen kann.",
+   "Die Schülerinnen und Schüler können an den Teilen des anderen Paares durch Nachmessen ehrlich die bestellten Maße prüfen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Lieferung ohne cm",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Liest einen Zettel vor: „Ich bestelle ein Regalbrett. Lang: 8. Breit: ein bisschen.“\nFragt: „Was kann die Werkstatt bauen, was nicht? Schreibt den Zettel so um, dass niemand fragen muss.“",
+   "kinder": "Sagen: „8 was?“, „Ein bisschen kann man nicht messen.“\nSchreiben zu zweit: „Regalbrett, 8 cm lang, 3 cm breit“, und zeichnen die Länge auf.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Kartonrest, Bleistift, Stahlmaßstab"
+    }
+   ],
+   "kommentar": "Passt, wenn Runde 2 früh fertig ist. Die Kinder begründen an einem fremden Zettel, warum Zahl und Einheit beide nötig sind."
+  },
+  "dida": {
+   "exemplar": "Die Wichtelmöbel stehen für jeden Auftrag, bei dem einer misst und ein anderer baut. Zahl, Einheit und ein Anfang an der Null machen aus einem Wunsch eine Angabe, nach der man arbeiten kann.",
+   "gegenwart": "Kinder der zweiten Klasse sagen oft, etwas sei so groß, und zeigen dazu mit den Händen. Beim Basteln für Puppen oder Figuren merken sie, dass ein Teil übersteht. Das Zimmer im Schuhkarton bietet dafür einen Ort, der ihnen vertraut ist.",
+   "zukunft": "Aus dem Anreißen in ganzen Zentimetern wird in Klasse 4 das Arbeiten in Millimetern nach technischer Skizze. Der Bestellzettel ist eine Vorform der Stückliste, aus der man abliest, welches Teil wie groß sein muss.",
+   "struktur": "Ein Maß gilt nur von der Null aus, und eine gerade Linie braucht zwei Punkte mit demselben Abstand zur Kante. Die gerade Kartonecke dient als Bezugskante. Stimmt eines davon nicht, merkt es das bestellende Paar beim Nachmessen.",
+   "zugang": "Der viel zu große Teppich, den die Lehrkraft so ungefähr bestellt hat, liegt geknickt im Karton. Die Kinder wollen sagen, was schiefging. Als Kunde und Werkstatt zugleich erleben sie, ob ihre eigene Angabe verstanden wird.",
+   "reduktion": "Es gibt nur ganze Zentimeter und Rechtecke. Der Anschlagwinkel fehlt, weil die Kartonstücke schon rechtwinklige Ecken haben. Die Linie durch zwei Punkte ist dann parallel zur Kante, sofern beide Punkte richtig gemessen sind.",
+   "methodik": "Vor der ersten Bestellung reißt jedes Kind allein ein Probestück an, damit Fehler beim Messen nicht erst im Teil des anderen Paares auftauchen. Die Vierergruppe aus zwei Paaren sorgt dafür, dass beide gleichzeitig bestellen und bauen. Eine Warteschlange an einer gemeinsamen Werkstatt entsteht so nicht.",
+   "diff": "Alle messen, reißen an, liefern und prüfen. Die Basis arbeitet auf Streifen fester Breite und misst nur die Länge, Erweitert misst Länge und Breite und zeichnet eine Skizze mit Maßzahlen. Die Einteilung ändert die Lehrkraft nach dem Probestück, wenn dort die Null noch nicht sicher angelegt wird.",
+   "schwierig": "Kinder legen den Anfang des Maßstabs statt der Null an: Die Null mit dem Finger suchen und rot markieren. Sie setzen nur einen Punkt und ziehen die Linie nach Augenmaß: Am Sprechsatz den zweiten Punkt einfordern. Beim Ausschneiden verschwindet der Strich im Verschnitt: Genau auf der Linie schneiden."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Bestellzettel",
+   "s": {
+    "titel": "Bestellzettel für das Wichtelzimmer",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Finde die Null. Miss die Striche.",
+     "modus": "messen",
+     "genau": "cm",
+     "n": 3,
+     "items": [
+      60,
+      90,
+      120
+     ],
+     "typ": "messen",
+     "eigenAn": true,
+     "eigMess": "6, 9, 12"
+    },
+    {
+     "text": "**Runde 1**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Was?",
+       "lang (cm)",
+       "breit (cm)",
+       "gemessen",
+       "passt?"
+      ],
+      [
+       "Teppich",
+       "12",
+       "8",
+       "",
+       ""
+      ],
+      [
+       "Matratze",
+       "9",
+       "5",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "**Runde 2: Ihr bestellt selbst.** Lang: 5 bis 12 cm.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Was?",
+       "lang (cm)",
+       "breit (cm)",
+       "gemessen",
+       "passt?"
+      ],
+      [
+       "Tischplatte",
+       "",
+       "6",
+       "",
+       ""
+      ],
+      [
+       "Bild",
+       "",
+       "4",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "**Für Profis:** Wählt auch die Breite. Zeichnet das Teil und schreibt beide Maße dazu.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 22,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

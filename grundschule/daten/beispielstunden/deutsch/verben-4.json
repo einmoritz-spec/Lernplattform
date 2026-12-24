@@ -1,0 +1,692 @@
+{
+ "thema": "deutsch/verben",
+ "titel": "Zeitkapsel: Was wird bis zum Sommer geschehen?",
+ "kurz": "Die Kinder sortieren Sätze über die Zukunft nach Termin, Vorsatz und Vermutung und schreiben einen Brief, den sie erst im Sommer öffnen.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Über Zukünftiges im Präsens oder Futur sprechen und die Wahl der Zeitform begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "Verben in ausgewählte Tempusformen setzen"
+   }
+  },
+  "grobziel2": "Einen Brief an sich selbst verständlich und geordnet mit passenden Verbformen schreiben",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "Texte verständlich und strukturiert formulieren"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie man über die Zukunft spricht, und schreibe an mein späteres Ich.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Sortierblatt",
+     "mass": "richtig",
+     "inhalt": "Sätze über die Zukunft nach Termin, Vorsatz und Vermutung",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Beispielsätzen von der Tafel und den Signalwörtern",
+     "erw": "mit der Begründung, welche Wörter im Satz den Ausschlag geben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in den Sätzen des Sortierblatts",
+     "mass": "vollständig",
+     "inhalt": "alle Verbteile",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Hinweis auf „werden“ und die Grundform",
+     "erw": "auch bei Sätzen, in denen die Verbteile weit auseinander stehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Brief an sich selbst",
+     "mass": "passend",
+     "inhalt": "je einen Termin, einen Vorsatz und eine Vermutung",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzbausteinen und den Verbkarten",
+     "erw": "mit einem Gedanken einmal im Präsens und einmal im Futur"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem eigenen Satz im Partnergespräch",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "ob der Satz sicher oder nur vermutet klingt"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das klingt sicher, weil …“",
+     "erw": "mit einem Vergleich der Wirkung beider Fassungen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Drei Sätze, drei Meinungen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt drei Streifen an die Tafel: „Morgen habe ich Training.“, „Ich werde jeden Tag üben.“, „Er wird wohl krank sein.“\nFragt: „Geht es um die Zukunft? Was will der Sprecher jeweils?“\nMarkiert „wohl“ und fragt: „Ist er jetzt krank oder erst später?“\nSchreibt die drei Namen darüber: Termin, Vorsatz, Vermutung.",
+    "kinder": "Lesen und überlegen zu zweit.\nSagen: „Das erste ist verabredet.“, „Beim zweiten nimmt sich jemand etwas vor.“, „Beim dritten weiß man es nicht.“\nEntdecken, dass der dritte Satz über jetzt spricht, obwohl „wird“ dasteht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Satzstreifen"
+     }
+    ],
+    "kommentar": "Drei Sätze mit verschiedener Absicht zeigen, dass Zeitform und Zeit nicht dasselbe sind. Der dritte Satz ist die Überraschung der Stunde.",
+    "kommentarAp": "Jede Vermutung darf stehen bleiben, bis die Gruppe selbst geprüft hat."
+   },
+   {
+    "phase": "Sortieren: Termin, Vorsatz, Vermutung?",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt das Sortierblatt aus und klärt „Termin“ und „Vorsatz“ an je einem Beispiel.\nBittet: „Schreibt beide Verbteile in die mittlere Spalte.“\nGeht herum und fragt: „Woran seht ihr, dass es unsicher ist?“\nBittet schnelle Paare, unter das Blatt einen eigenen Satz je Gruppe zu schreiben.",
+    "kinder": "Lesen Satz für Satz, entscheiden gemeinsam und tragen T, V oder M ein.\nSchreiben die Verbteile heraus, zum Beispiel „werde, lesen“.\nVergleichen mit dem Nachbarpaar und klären Unterschiede.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Satzstreifen"
+     }
+    ],
+    "kommentar": "Zwölf Sätze mit Signalwörtern wie „morgen“, „wohl“ oder „jeden Tag“ lenken auf Sinn und Form zugleich. Die Verbteile zeigen, wann das Futur aus zwei Teilen besteht.",
+    "kommentarAp": "Zu zweit darf man unsicher sein. Unterschiedliche Lösungen werden mit den Signalwörtern geklärt.",
+    "auftrag": [
+     "11 Minuten",
+     "Ordnet jeden Satz ein und schreibt die Verbteile auf.",
+     "Zu zweit",
+     "Streifen an der Tafel als Beispiele",
+     "Fertig, wenn alle zwölf Zeilen gefüllt sind.",
+     "Vergleich mit dem Nachbarpaar",
+     "Blatt „Termin, Vorsatz oder Vermutung?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet die Sätze 1 bis 8 ein. Bei jedem Satz mit „werde“, „werden“ oder „wird“ suchen sie den zweiten Teil am Satzende."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ordnet alle zwölf Sätze ein und unterstreicht in jedem das Wort, das den Ausschlag gibt."
+     }
+    ]
+   },
+   {
+    "phase": "Briefe an das spätere Ich",
+    "min": 15,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt das Briefblatt: „Der Brief bleibt zu bis kurz vor den Sommerferien. Niemand liest ihn, wenn du es nicht willst. Du darfst auch an eine erfundene Figur schreiben.“\nNennt die drei Pflichtsätze: ein Termin, ein Vorsatz, eine Vermutung.\nLegt Verbkarten und Satzbausteine bereit und berät einzeln.",
+    "kinder": "Schreiben: „Liebes Ich, im Juni fahre ich …“, „Ich werde …“, „Vielleicht wirst du …“\nPrüfen am Ende, ob alle drei Arten vorkommen, und unterstreichen die Verben.\nWer früh fertig ist, malt eine kleine Zeichnung dazu.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Verbkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzbausteine"
+     }
+    ],
+    "kommentar": "Der Brief hat einen echten Zweck und lädt zum Vergleich im Sommer ein. So werden die Formen sinnvoll gewählt.",
+    "kommentarAp": "Persönliches schreibt nur, wer mag. Die Zusicherung der Vertraulichkeit macht das Schreiben leichter.",
+    "auftrag": [
+     "14 Minuten",
+     "Schreibe deinem späteren Ich.",
+     "Allein",
+     "Satzbausteine, Verbkarten",
+     "Fertig, wenn ein Termin, ein Vorsatz und eine Vermutung darin stehen.",
+     "Unterstreiche die Verben und prüfe selbst",
+     "Briefblatt „Zeitkapsel“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt drei Sätze mit den Satzbausteinen „Im … werde ich …“, „Ich werde …“, „Vielleicht werde ich …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt einen Gedanken in Präsens und in Futur, zum Beispiel „Ich fahre“ und „Ich werde fahren“, und notiert, was besser passt."
+     }
+    ]
+   },
+   {
+    "phase": "Satzprobe und Versiegeln",
+    "min": 5,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerinterview"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Bittet: „Such einen Satz aus, den du zeigen magst.“\nStellt die Frage: „Klingt das sicher oder vermutet? Woran liegt das?“\nVerteilt Umschläge und Klebepunkte und schreibt das Öffnungsdatum an die Tafel.",
+    "kinder": "Lesen dem Partnerkind genau einen Satz vor.\nAntworten: „Das klingt vermutet, weil ‚vielleicht‘ drin steht.“\nStecken den Brief in den Umschlag, schreiben den Namen und das Datum darauf und verschließen ihn.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Umschlag und Klebepunkt"
+     }
+    ],
+    "kommentar": "Die Probe an einem eigenen Satz prüft, ob Sinn und Form zusammenpassen. Das Versiegeln schließt den Schreibauftrag ab.",
+    "kommentarAp": "Nur ein ausgewählter Satz wird gezeigt. Das schützt Persönliches und lässt dennoch ein Gespräch zu.",
+    "auftrag": [
+     "5 Minuten",
+     "Lies einen Satz vor und begründe seinen Klang.",
+     "Zu zweit",
+     "Satzanfang an der Tafel",
+     "Fertig, wenn beide dran waren und die Umschläge zu sind.",
+     "Partnerkind nickt oder fragt nach",
+     "Ein Satz aus dem Brief"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Welche Zeitform habt ihr für Termine benutzt, welche für Vermutungen?“\nHält den Satz „Er wird wohl krank sein.“ hoch: „Was war daran besonders?“\nLässt auf einen Zettel schreiben: „Morgen … ich …“ und „Vielleicht … es …“ ergänzen.",
+    "kinder": "Nennen Beispiele: „Beim Termin geht auch die Gegenwart mit ‚morgen‘.“\nErklären: „Er ist vielleicht jetzt krank, nicht erst später.“\nErgänzen und geben den Zettel ab.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Satzstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel"
+     }
+    ],
+    "kommentar": "Die Frage nach dem dritten Satz greift die Überraschung auf. Die Lückensätze zeigen, ob die Übertragung gelingt.",
+    "kommentarAp": "Jedes Kind füllt still für sich aus. So muss niemand vor allen antworten."
+   }
+  ],
+  "material": "je Kind 1 Umschlag, 1 Klebepunkt, 1 Zettel\nTafel, Magnete\n1 Sammelkiste für die versiegelten Briefe",
+  "notizen": "Plan B\n– Wird die Zeit knapp, entfällt der Vergleich mit dem Nachbarpaar. Der Brief wird zu Hause beendet und vor dem Versiegeln mitgebracht.\n\nErwartete Ergebnisse\n– Die Lösungen stehen auf dem Lösungsblatt. Wo zwei Deutungen möglich sind, gilt eine Begründung mit einem Wort aus dem Satz.\n– Die Gruppen sind nicht an eine Zeitform gebunden. „Er wird wohl krank sein“ handelt von jetzt.\n\nOrganisation\n– Der Brief ist privat. Die Lehrkraft liest und bewertet ihn nicht. Die Kiste bleibt verschlossen bis zum Öffnungstag.",
+  "sachanalyse": "Über Zukünftiges sprechen\n– Es gibt die Zeitstufen früher, jetzt und später mit passenden Zeitformen, später etwa ich werde malen [[gsg 40]]\n– Mit Zeitangaben wie morgen oder nächstes Jahr kann auch das Präsens Zukünftiges ausdrücken [[gsg 41]]\n– Das Futur drückt aus, was noch nicht stattgefunden hat [[gsg 47]]\nAbsicht und Vermutung\n– Mit dem Futur lässt sich auch eine Vermutung oder Absicht äußern, etwa: Sicher werden viele Eltern kommen [[gsg 47]]\nWie das Futur gebaut ist\n– Das Futur ist zusammengesetzt und wird mit dem Hilfsverb werden gebildet [[gsg 47]]\n– Die Formen von werden richten sich nach der Person, wie ich werde malen und du wirst malen [[gsg 47]]",
+  "lernvoraussetzungen": "Die Kinder bestimmen Verben und Personalformen, kennen Präsens, Präteritum und Perfekt und schreiben kurze persönliche Texte.",
+  "lv": {
+   "vw": [
+    {
+     "t": "das Verb in einem Satz finden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einen kurzen Brief mit Anrede schreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einem Partnerkind zuhören und nachfragen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jeder Satz über morgen muss „werden“ haben."
+    },
+    {
+     "t": "„Wird“ zeigt immer die Zukunft, auch bei „Er wird wohl krank sein“."
+    },
+    {
+     "t": "Der zweite Verbteil am Satzende wird übersehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzbausteine und Verbkarten für Kinder, die mehr Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Doppelfassungen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Signalwörter wie morgen, wohl, vielleicht an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Umschläge bereitlegen und Öffnungsdatum klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Umschläge, Klebepunkte und Sammelkiste besorgen",
+    "tage": 3
+   },
+   {
+    "t": "Öffnungsdatum vor den Sommerferien festlegen und im Klassenkalender eintragen",
+    "tage": 1
+   },
+   {
+    "t": "Sortierblatt und Briefblatt kopieren, Karten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Morgen habe ich Training.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich werde jeden Tag üben.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Er wird wohl krank sein.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Verbkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "lernen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "üben",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "fahren",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "reisen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "lesen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schwimmen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wachsen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "spielen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "besuchen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "helfen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "malen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "finden",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzbausteine",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Im Juni werde ich …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich werde …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vielleicht werde ich …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Du wirst sicher …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können auf dem Sortierblatt richtig Sätze über die Zukunft nach Termin, Vorsatz und Vermutung ordnen.",
+   "Die Schülerinnen und Schüler können in den Sätzen des Sortierblatts vollständig alle Verbteile bestimmen.",
+   "Die Schülerinnen und Schüler können im Brief an sich selbst passend je einen Termin, einen Vorsatz und eine Vermutung schreiben.",
+   "Die Schülerinnen und Schüler können an einem eigenen Satz im Partnergespräch mit eigenen Worten erklären, ob der Satz sicher oder nur vermutet klingt."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Wort ändert alles",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Schreibt „Morgen fahren wir in den Zoo.“ an die Tafel: „Macht daraus eine Vermutung. Dann einen Vorsatz. Ändert so wenig wie möglich.“\nLässt zwei Paare ihre Sätze vorlesen, die anderen raten die Art und nennen das Wort, das sie verraten hat.",
+   "kinder": "Verändern den Satz, zum Beispiel: „Morgen werden wir wohl in den Zoo fahren.“ und „Ich werde morgen im Zoo nicht drängeln.“\nErfinden danach einen eigenen Ausgangssatz für das Nachbarpaar.\nBegründen: „Wegen ‚wohl‘ ist es nicht mehr sicher.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Satzstreifen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Briefe früh zugeklebt sind. Wer einen Satz gezielt umfärbt, sieht, dass oft ein kleines Wort und nicht allein die Zeitform über die Wirkung entscheidet."
+  },
+  "dida": {
+   "exemplar": "Die Sätze über Training, Üben und Kranksein stehen dafür, dass eine Verbform mehr leisten kann, als eine Zeit anzugeben. Am Futur lässt sich das gut zeigen, weil dieselbe Form mit „werden“ einen Plan, eine Absicht oder ein Raten ausdrücken kann.",
+   "gegenwart": "Viertklässler verabreden sich im Präsens: „Ich komme um drei.“ Gleichzeitig beschäftigt sie, was nach den Sommerferien auf der neuen Schule sein wird. Vorsätze und Vermutungen darüber haben sie im Kopf und oft auf der Zunge.",
+   "zukunft": "Später werden Vermutung und Tatsache in Versuchsprotokollen und Argumentationen auseinandergehalten. Das Futur mit „werden“ ist außerdem die Grundlage, um in weiterführenden Klassen Futur II und das Passiv mit „werden“ zu unterscheiden.",
+   "struktur": "Zeitstufe und Zeitform sind nicht dasselbe. Später kann im Präsens mit Zeitangabe oder im Futur stehen. Das Futur kann auch über jetzt vermuten, wie bei „Er wird wohl krank sein“. Signalwörter wie „wohl“, „morgen“ oder „jeden Tag“ und die Sprechabsicht entscheiden gemeinsam über die Wirkung.",
+   "zugang": "Der Satz mit „wohl“ passt nicht in die Erwartung, dass „wird“ immer Zukunft bedeutet. An diesem Widerspruch beginnt das Untersuchen. Der Brief, der erst vor den Sommerferien geöffnet wird, gibt dem Schreiben über Zukünftiges einen wirklichen Anlass.",
+   "reduktion": "Die drei Gruppen Termin, Vorsatz und Vermutung ordnen nur häufige Verwendungen. Befehle, Versprechen und Futur II bleiben weg. Manche Sätze lassen zwei Deutungen zu. Das wird nicht geglättet, sondern als Beleg genutzt, dass der Zusammenhang mitentscheidet.",
+   "methodik": "Sortiert wird vor dem Schreiben, damit die drei Absichten beim Brief als Auswahl bereitstehen. Zu zweit müssen die Kinder sich auf eine Deutung einigen und sie begründen. Der Brief wird allein geschrieben, weil er privat ist. Darum zeigt jedes Kind nur einen selbst gewählten Satz und nicht den ganzen Text.",
+   "diff": "Alle sortieren, schreiben einen Brief mit drei Satzarten und prüfen einen Satz. Basis ordnet acht Sätze und hat Satzbausteine und Verbkarten. Erweitert ordnet zwölf Sätze, nennt das entscheidende Wort und schreibt einen Gedanken in beiden Formen. Stockt ein Kind nach drei Minuten am Briefanfang, legt die Lehrkraft ihm den Baustein „Im Juni werde ich …“ hin.",
+   "schwierig": "Kinder halten jeden Satz mit „werden“ für eine Vermutung: Die Lehrkraft fragt, ob der Sprecher raten muss oder es selbst bestimmt. Der zweite Verbteil am Satzende wird übersehen: Sie lässt den Satz mit dem Finger bis zum Punkt lesen. Ein Kind mag nichts über sich schreiben: Es darf an eine erfundene Figur schreiben."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Termin, Vorsatz oder Vermutung?",
+   "s": {
+    "titel": "Termin, Vorsatz oder Vermutung?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "T = Termin, V = Vorsatz, M = Vermutung. Schreibe alle Verbteile auf und trage den Buchstaben ein.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Satz",
+       "Verbteile",
+       "T, V, M"
+      ],
+      [
+       "1. Morgen schreiben wir ein Diktat.",
+       "[schreiben]",
+       "[T]"
+      ],
+      [
+       "2. Ich werde jeden Abend lesen.",
+       "[werde, lesen]",
+       "[V]"
+      ],
+      [
+       "3. Er wird wohl krank sein.",
+       "[wird, sein]",
+       "[M]"
+      ],
+      [
+       "4. Nächste Woche beginnt der Schwimmkurs.",
+       "[beginnt]",
+       "[T]"
+      ],
+      [
+       "5. Wir werden besser zuhören.",
+       "[werden, zuhören]",
+       "[V]"
+      ],
+      [
+       "6. Morgen wird es sicher regnen.",
+       "[wird, regnen]",
+       "[M]"
+      ],
+      [
+       "7. Am Freitag werden wir ins Museum fahren.",
+       "[werden, fahren]",
+       "[T]"
+      ],
+      [
+       "8. Ich übe ab jetzt jeden Tag das Einmaleins.",
+       "[übe]",
+       "[V]"
+      ],
+      [
+       "9. Das wird wohl Tante Lia sein.",
+       "[wird, sein]",
+       "[M]"
+      ],
+      [
+       "10. In den Ferien besuche ich Oma.",
+       "[besuche]",
+       "[T]"
+      ],
+      [
+       "11. Ich werde mein Zimmer aufräumen.",
+       "[werde, aufräumen]",
+       "[V]"
+      ],
+      [
+       "12. Der Hund wird Hunger haben.",
+       "[wird, haben]",
+       "[M]"
+      ]
+     ],
+     "zl": 13,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Für Schnelle: Schreibe je einen eigenen Satz für T, V und M.",
+     "loesung": "Zum Beispiel: Am Montag kommt der Fotograf. Ich werde pünktlich sein. Er wird wohl lachen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Zeitkapsel: Brief an mich",
+   "s": {
+    "titel": "Zeitkapsel: Brief an mich",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe deinem späteren Ich: einen Termin, einen Vorsatz, eine Vermutung.",
+     "loesung": "Zum Beispiel: Liebes Ich, im Juni fahre ich ins Schullandheim. Ich werde öfter lesen. Vielleicht wirst du größer sein.",
+     "niveau": 0,
+     "z": 18,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Prüfe: Unterstreiche alle Verbteile.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

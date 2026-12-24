@@ -48,7 +48,7 @@
     "kb": "Schreiben",
     "diff": {
      "an": true,
-     "basis": "mit der Silbenkarte und dem Gummiband zum Dehnen oder Schnippen",
+     "basis": "mit der Silbenkarte und dem Gummiband zum Dehnen oder Antippen",
      "erw": "ohne Silbenkarte, auch bei Formen wie „du wusstest“"
     }
    },
@@ -135,8 +135,9 @@
     "kinder": "Lesen den Satz, stutzen bei den verwandten Wörtern.\nVermuten: „Die gehören zusammen und sehen verschieden aus.“ „Beim Fluss klingt das u kurz.“\nSprechen „fließt“ lang und „Fluss“ kurz, zeigen mit den Händen.\nFormulieren die Forscherfrage.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafelsatz „Der Fluss fließt, das Floß schwimmt.“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelsatz"
      }
     ],
     "kommentar": "Der Satz bringt drei verwandte Wörter mit drei Schreibungen zusammen. Der Zweifel „Druckfehler?“ macht die Vermutung prüfbar.",
@@ -157,24 +158,31 @@
      1,
      2
     ],
-    "lehrer": "Gibt jeder Vierergruppe eine Familie (4 Karten) und jedem Kind den Forscherbogen.\nZeigt an „Fluss“: „Gummiband lang ziehen beim langen Selbstlaut, kurz schnippen beim kurzen.“\nSagt: „Sprecht, tragt ein, sucht: Was bleibt gleich, was ändert sich? Schreibt eure Regel aufs Plakat.“\nGeht herum und fragt: „Ist der Selbstlaut kurz oder lang? Woran hört ihr das?“",
-    "kinder": "Legen die Karten aus, sprechen jede Form laut.\nDehnen oder schnippen und tragen kurz, lang oder Zwielaut ein.\nZum Beispiel: „gießen lang, ß. Guss kurz, ss.“\nSchreiben auf das Plakat: „Nach kurzem Selbstlaut steht ss, nach langem oder Zwielaut ß.“\nSchnelle Gruppen prüfen die Grenzfallkarte.",
+    "lehrer": "Gibt jeder Vierergruppe eine Familie (4 Karten) und jedem Kind den Forscherbogen.\nZeigt an „Fluss“: „Beim langen Selbstlaut das Gummiband langsam dehnen, beim kurzen nur kurz antippen. Gummibänder werden nicht geschossen.“\nSagt: „Sprecht, tragt ein, sucht: Was bleibt gleich, was ändert sich? Schreibt eure Regel aufs Plakat.“\nGeht herum und fragt: „Ist der Selbstlaut kurz oder lang? Woran hört ihr das?“",
+    "kinder": "Legen die Karten aus, sprechen jede Form laut.\nDehnen das Band oder tippen es kurz an und tragen kurz, lang oder Zwielaut ein.\nZum Beispiel: „gießen lang, ß. Guss kurz, ss.“\nSchreiben auf das Plakat: „Nach kurzem Selbstlaut steht ss, nach langem oder Zwielaut ß.“\nSchnelle Gruppen prüfen die Grenzfallkarte.",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Familienkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Silbenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Grenzfallkarten"
+     },
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "blatt",
-      "ref": "b2"
-     },
-     {
       "typ": "frei",
       "name": "6 Plakate A3, Filzstifte, je Gruppe ein Gummiband"
-     },
-     {
-      "typ": "frei",
-      "name": "Silbenkarten (Basis) und Grenzfallkarte (Erweitert)"
      },
      {
       "typ": "werkz",
@@ -189,9 +197,19 @@
      "Sprecht, ordnet, vergleicht und schreibt eure Regel.",
      "Vierergruppe",
      "Gummiband, Silbenkarte, Forscherbogen",
-     "Plakat mit Familie und Regel ist fertig.",
-     "Sprecht die Regel und prüft jede Karte.",
-     "Erforscht eure Wortfamilie."
+     "Fertig, wenn das Plakat die Familie und die Regel zeigt.",
+     "Sprecht die Regel und prüft jede Karte daran.",
+     "Eure Wortfamilie und der Forscherbogen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spricht die Formen mit Silbenkarte und Gummiband und beginnt die Regel mit „Nach kurzem Selbstlaut schreiben wir …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spricht ohne Silbenkarte, prüft die Grenzfallkarte (du wusstest, er weiß, die Wüste) und schreibt dazu eine zweite Regel auf die Rückseite des Plakats."
+     }
     ]
    },
    {
@@ -208,16 +226,17 @@
     "tz": [
      3
     ],
-    "lehrer": "Setzt je zwei Gruppen zusammen (1 mit 3, 2 mit 4, 5 mit 6).\nSagt: „Lest die fremde Regel. Prüft sie an eurer Familie. Passt sie? Wo nicht?“\nHört zu und fragt: „Welches Wort ist euer Beweis?“\nSammelt einen gemeinsamen Satz an der Tafel.",
+    "lehrer": "Setzt je zwei Gruppen zusammen (1 mit 3, 2 mit 4, 5 mit 6).\nSagt: „Lest die fremde Regel. Prüft sie an eurer Familie. Passt sie? Wo nicht?“\nHört zu und fragt: „Welches Wort ist euer Beweis?“\nHält den gemeinsamen Satz an der Tafel fest: „Ändert sich der Selbstlaut, wechseln ß und ss.“",
     "kinder": "Lesen das fremde Plakat.\nPrüfen an eigenen Wörtern: „Unser ‚biss‘ hat auch ss, i ist kurz.“\nErgänzen mit Klebezettel „Passt“ oder „Ergänzt:“.\nEinigen sich: „Weil sich der Selbstlaut ändert, wechseln ß und ss.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Klebezettel"
+      "name": "Plakate der Gruppen, Klebezettel"
      },
      {
-      "typ": "frei",
-      "name": "Plakate der Gruppen"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Regel muss an einer zweiten Familie standhalten, sonst bleibt sie ein Einzelfall. So entsteht eine verallgemeinerte Einsicht.",
@@ -242,7 +261,12 @@
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b2"
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Beim Verlängern muss die Form derselben Zeit gewählt werden. Sonst führt „reißen“ in die Irre.",
@@ -273,20 +297,20 @@
      2,
      4
     ],
-    "lehrer": "Teilt Zettel aus: „Schreibe: er goss. Welche Form verlängerst du? Ein Satz als Grund.“\nSammelt ein.\nFragt: „Was war heute neu für euch?“\nSagt: „Morgen prüfen wir eure Regel an „wissen“ und „weiß“ noch einmal.“",
+    "lehrer": "Teilt Zettel aus: „Schreibe: er goss. Welche Form verlängerst du? Ein Satz als Grund.“\nSammelt ein.\nFragt: „Was war heute neu für euch?“\nSagt: „Morgen prüfen wir eure Regel noch einmal an „wissen“ und „weiß“.“",
     "kinder": "Schreiben: „er goss, sie gossen. o ist kurz, also ss.“\nLegen den Zettel ab.\nSagen zum Beispiel: „Eine Familie kann verschiedene s haben.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Zettel"
+      "name": "je Kind ein kleiner Zettel"
      }
     ],
     "kommentar": "Das Ticket zeigt, ob die passende Form gewählt wird. Die Einsicht über den Wechsel steht noch am Ende im Mund der Kinder.",
     "kommentarAp": "Ein Satz genügt. Ohne Note, damit auch Unsichere ehrlich schreiben."
    }
   ],
-  "material": "Tafelsatz „Der Fluss fließt, das Floß schwimmt.“\n6 Familiensätze zu 4 Karten aus Blatt 1 (ausschneiden, je Gruppe eine Familie)\nJe Kind Blatt 2 (Forscherbogen)\n6 Plakate A3, Filzstifte, 6 Gummibänder, Klebezettel, Zettel für das Exit-Ticket\nBasis: je 1 Silbenkarte zur Familie (Texte in den Notizen); Erweitert: 3 Grenzfallkarten „du wusstest“, „er weiß“, „die Wüste“\nWerkzeug der App: Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ändert sich im Wortstamm die Länge des Selbstlauts, wechseln ß und ss. Jede Form wird nach ihrem eigenen Klang geschrieben.\n– Die Regel gilt für das stimmlose s. Das summende s (Rose) kommt in dieser Stunde nicht vor.\n\nFamilien und erwartete Regel\n– 1 fließen: lang ß; floss, Fluss kurz ss; Floß lang ß.\n– 2 gießen: lang ß; goss, Guss kurz ss; Gießkanne lang ß.\n– 3 beißen: Zwielaut ß; biss, Biss, gebissen kurz ss.\n– 4 wissen: kurz ss; weiß Zwielaut ß; wusste, gewusst kurz ss.\n– 5 reißen: Zwielaut ß; riss, Riss, gerissen kurz ss.\n– 6 genießen: lang ß; genoss, Genuss kurz ss; sie genießt lang ß.\n\nSilbenkarten (Basis)\n– 1: flie-ßen, sie flos-sen, die Flüs-se, die Flö-ße. 2: gie-ßen, sie gos-sen, die Güs-se. 3: bei-ßen, sie bis-sen, die Bis-se.\n– 4: wis-sen, sie wuss-ten. 5: rei-ßen, sie ris-sen, die Ris-se. 6: ge-nie-ßen, sie ge-nos-sen, die Ge-nüs-se.\n\nGrenzfälle (Erweitert)\n– du wusstest: ss gehört zum Stamm wuss, „test“ ist die Endung. er weiß: Zwielaut, darum ß. die Wüste: Im Stamm folgt ein t, darum nur s.\n\nDifferenzierung\n– Basis: Silbenkarte, Gummiband, Satzanfang. Bei der Anwendung zwei Formen zur Wahl.\n– Erweitert: Grenzfallkarte, Begründung zu „er aß“.\n– Sprache: Vorher „Zwielaut“ an „au, ei“ zeigen. Vergangenheitsformen in Sätzen sprechen.\n\nWenn die Zeit knapp wird\n– Nur 4 Familien (1 bis 4); die Konferenz mit je einem Austausch.\n– Den Lückentext in die nächste Stunde schieben, „er riss“ mündlich.",
+  "material": "Je Kind das Blatt „Unsere Wortfamilie“\n6 Plakate A3, Filzstifte, 6 Gummibänder, Klebezettel\nJe Kind ein kleiner Zettel für das Exit-Ticket",
+  "notizen": "Die Regel gilt für das stimmlose s. Das summende s (Rose) kommt in dieser Stunde nicht vor.\n\nErwartete Ergebnisse\n– Jede Gruppe findet in ihrer Familie ss nach kurzem und ß nach langem Selbstlaut oder Zwielaut. Die Lösungen je Familie stehen beim Tafelbild.\n\nPlan B\n– Eine Gruppe hört die Länge nicht: Wörter gemeinsam mit Gummiband sprechen, nur zwei Formen vergleichen.\n\nWenn die Zeit knapp wird\n– Nur die Familien 1 bis 4 vergeben, je zwei Gruppen dieselbe. Den Lückentext in die nächste Stunde schieben.\n\nSicherheit\n– Gummibänder nur dehnen, nicht schießen, nicht ins Gesicht.",
   "sachanalyse": "Wechsel im Wortstamm\n– In manchen Wortstämmen ändert sich die Länge des Selbstlauts, deshalb wechseln ß und ss: fließen, er floss, der Fluss, das Floß [[rdrreg]]\n– Auch bei wissen, er weiß, er wusste wechselt die Schreibung im Stamm [[rdrreg]]\n– Zum Verlängern braucht man die passende Form: riss gehört zu rissen, nicht zu reißen [[betzdroll20 71]]\nGleicher Stamm, feste Schreibung\n– Morpheme, die kleinsten Bausteine mit Bedeutung, werden möglichst gleich geschrieben, damit man sie schnell erfasst [[hgr 10]]\n– Folgt im Stamm auf das stimmlose s ein weiterer Konsonant, steht auch nach langem Vokal nur s: Wüste, Geister [[rdrreg]] [[betzdroll20 68–69]]\nForschen und Sprechen\n– Wechsel wie fließen und flossen zu sammeln hilft zu begründen, wann ß und wann ss steht [[betzdroll20 71]]\n– Für Kinder ohne hörbaren Unterschied hilft es, einsilbige und zweisilbige Formen einer Familie zusammenzustellen [[betzdroll20 71]]\n– Im Rechtschreibgespräch begründen Kinder in der Gruppe, warum man Wörter so schreibt [[mueller14 11]]\n– Zum Grundwortschatz mit ss gehören essen, lassen, müssen, Schloss und Wasser [[hgr 49]]",
   "lernvoraussetzungen": "Die Kinder unterscheiden kurze und lange Selbstlaute in geübten Wörtern und kennen Zwielaute. Die Regel für ss nach kurzem und ß nach langem Selbstlaut ist schon einmal behandelt worden. Sie bilden die Vergangenheit häufiger Verben.",
   "lv": {
@@ -359,35 +383,276 @@
    "Die Schülerinnen und Schüler können in der eigenen Regel in verständlichen Sätzen den Wechsel von ß und ss erklären.",
    "Die Schülerinnen und Schüler können in der Gruppenkonferenz mit Beispielen aus der eigenen Familie die Regel einer anderen Gruppe prüfen.",
    "Die Schülerinnen und Schüler können bei Formen wie „er riss“ richtig die passende Form zum Verlängern auswählen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Wechsel in die andere Richtung",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Tafelbild entwickeln"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schreibt „essen“ und „lassen“ an: „Bildet die Vergangenheit. Was passiert mit dem s?“\nFragt: „Gilt eure Regel auch in diese Richtung?“",
+   "kinder": "Bilden „er aß, sie aßen“ und „er ließ, sie ließen“.\nSprechen kurz und lang nach und stellen fest: „Erst kurz mit ss, dann lang mit ß.“\nPrüfen die Regel vom Plakat daran.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Lücken schnell gefüllt sind. In den Gruppen wurde der Stamm meist kurz, hier wird er lang. So zeigt sich, dass die Regel am Klang hängt und nicht an einer Richtung."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelsatz",
+    "art": "text",
+    "text": "Der Fluss fließt, das Floß schwimmt.\n\nDruckfehler? Fluss, fließt, Floß"
+   },
+   {
+    "id": "k2",
+    "name": "Familienkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "fließen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "er floss",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Fluss",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Floß",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gießen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "er goss",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Guss",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Gießkanne",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "beißen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "er biss",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Biss",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gebissen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wissen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "er weiß",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "er wusste",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gewusst",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "reißen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "er riss",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Riss",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gerissen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "genießen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "er genoss",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Genuss",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "sie genießt",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Silbenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "flie-ßen, sie flos-sen, die Flüs-se, die Flö-ße",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gie-ßen, sie gos-sen, die Güs-se",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "bei-ßen, sie bis-sen, die Bis-se",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wis-sen, sie wuss-ten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "rei-ßen, sie ris-sen, die Ris-se",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ge-nie-ßen, sie ge-nos-sen, die Ge-nüs-se",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Grenzfallkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "du wusstest",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "er weiß",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Wüste",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Ändert sich der Selbstlaut, wechseln ß und ss.\nNach kurzem Selbstlaut: ss. Nach langem Selbstlaut oder Zwielaut: ß.\n\n1 fließen (lang ß), er floss, der Fluss (kurz ss), das Floß (lang ß)\n2 gießen (lang ß), er goss, der Guss (kurz ss), die Gießkanne (lang ß)\n3 beißen (Zwielaut ß), er biss, der Biss, gebissen (kurz ss)\n4 wissen (kurz ss), er weiß (Zwielaut ß), er wusste, gewusst (kurz ss)\n5 reißen (Zwielaut ß), er riss, der Riss, gerissen (kurz ss)\n6 genießen (lang ß), er genoss, der Genuss (kurz ss), sie genießt (lang ß)\n\nGrenzfälle: du wusstest: ss gehört zum Stamm wuss, „test“ ist die Endung. er weiß: Zwielaut, darum ß. die Wüste: Im Stamm folgt ein t, darum nur s."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Familienkarten, Silbenkarten und Grenzfallkarten drucken und schneiden, je Familie in einen Umschlag legen",
+    "tage": 2
+   },
+   {
+    "t": "Blätter kopieren, Plakate und Gummibänder bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Tafelsatz anschreiben und zudecken, sechs Gruppen festlegen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Fließen, floss, Floß sind eng verwandt und doch verschieden geschrieben. An solchen Familien zeigt sich, dass die s-Schreibung dem Klang der einzelnen Form folgt, auch wenn der Stamm sonst möglichst gleich bleibt. Sechs Familien erlauben es, die Beobachtung zu verallgemeinern.",
+   "gegenwart": "Die Kinder schreiben Vergangenheitsformen, wenn sie von Erlebtem erzählen, und stolpern bei goss, biss oder aß. Dass verwandte Wörter gleich geschrieben werden, haben viele als Hilfe gelernt. Hier erfahren sie, wo diese Hilfe endet.",
+   "zukunft": "Die passende Form zum Verlängern zu wählen und den Stammvokal zu prüfen, brauchen die Kinder später bei allen starken Verben. Eine Regel selbst zu formulieren und an fremden Beispielen zu prüfen, ist eine Arbeitsweise für jede weitere Rechtschreibfrage.",
+   "struktur": "In einer Familie bleibt die Bedeutung verwandt, der Selbstlaut kann seine Länge ändern. Von der Länge hängt ab, ob ss oder ß steht. Folgt im Stamm noch ein Mitlaut, gilt keins von beiden. Wer eine Form verlängert, muss in derselben Zeit bleiben.",
+   "zugang": "Der Satz mit Fluss, fließt und Floß sieht wie ein Fehler aus und lässt sich doch nicht verbessern. Dieser Widerspruch zur Gleichschreibung verwandter Wörter führt direkt zur Forscherfrage. Das Gummiband macht die Länge sichtbar.",
+   "reduktion": "Behandelt wird nur das stimmlose s im Wechsel von ß und ss. Das summende s, das und dass und die Endung -nis bleiben weg. „Länge des Selbstlauts“ steht für einen Unterschied, der auch den Klang betrifft, und reicht für die Entscheidung in allen gewählten Wörtern.",
+   "methodik": "Jede Gruppe hat nur eine Familie, damit sie gründlich vergleichen kann. Die Konferenz mit einer zweiten Gruppe verhindert, dass die Regel an der eigenen Familie hängen bleibt. Erst danach wird die Verlängerungsfalle gestellt, weil sie die Regel schon voraussetzt.",
+   "diff": "Alle untersuchen eine Familie und wenden die Regel an. Basis hat Silbenkarte, Gummiband und Satzanfang und wählt beim Verlängern zwischen zwei Formen. Erweitert prüft Grenzfälle und begründet „er aß“. Die Lehrkraft entscheidet an der ersten Zeile des Bogens: Ist die Länge falsch eingetragen, kommt die Silbenkarte dazu.",
+   "schwierig": "Kinder schreiben Fluss mit ß, weil es von fließen kommt: die beiden Selbstlaute nacheinander sprechen lassen. Beim Verlängern wird „reißen“ für „riss“ gewählt: fragen „Wann ist das passiert?“. Die Gruppe schreibt nur Beispiele aufs Plakat: nach dem Satzanfang „Nach kurzem Selbstlaut“ fragen."
+  }
  },
  "blaetter": [
   {
    "id": "b1",
-   "name": "Familienkarten",
-   "s": {
-    "titel": "Familienkarten zum Ausschneiden",
-    "groesse": 14,
-    "lin": "4"
-   },
-   "bs": [
-    {
-     "woerter": "fließen, er floss, der Fluss, das Floß, gießen, er goss, der Guss, die Gießkanne, beißen, er biss, der Biss, gebissen, wissen, er weiß, er wusste, gewusst, reißen, er riss, der Riss, gerissen, genießen, er genoss, der Genuss, sie genießt",
-     "art": "karte",
-     "proZeile": 4,
-     "artikel": false,
-     "groesse": 2,
-     "typ": "wortkarten"
-    }
-   ]
-  },
-  {
-   "id": "b2",
    "name": "Forscherbogen: Eine Familie",
    "s": {
     "titel": "Unsere Wortfamilie",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -433,7 +698,7 @@
      "anw": "Unsere Regel: Wann schreiben wir ß, wann ss?",
      "loesung": "Nach kurzem Selbstlaut ss, nach langem Selbstlaut oder Zwielaut ß. Ändert sich der Selbstlaut, wechselt die Schreibung.",
      "niveau": 2,
-     "z": 3,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -462,6 +727,14 @@
      "loesung": "Mit „sie aßen“, denn es ist dieselbe Zeit. Das a ist lang, darum ß.",
      "niveau": 3,
      "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe zu eurer Familie einen Satz, in dem ß und ss vorkommen.",
+     "loesung": "Zum Beispiel: Ich gieße die Blumen, gestern goss Ben sie.",
+     "niveau": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

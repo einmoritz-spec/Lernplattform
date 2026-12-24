@@ -128,8 +128,9 @@
     "kinder": "Geben Befehle und merken, dass „Tanz mal“ zu ungenau ist.\nSchlagen genaue Befehle vor, zum Beispiel „Klatsche einmal“.\nMachen die vier Befehle mit den Armen und Füßen nach.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "vier große Befehlskarten an der Tafel: klatschen, stampfen, hüpfen, drehen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Befehlskarten an der Tafel"
      }
     ],
     "kommentar": "Der Roboter, der nichts versteht, macht sofort erlebbar, dass Befehle eindeutig und ausführbar sein müssen."
@@ -154,8 +155,9 @@
     "kinder": "Nennen die Reihenfolge und sagen, wo sie beginnt.\nDrei Kinder spielen die Rollen vor, die anderen achten auf den ersten Fehler.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "große Befehlskarten am Boden, Startmarke"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Befehlskarten am Boden mit Startkarte"
      }
     ],
     "kommentar": "Ein vorgemachtes Beispiel entlastet: Die Kinder sehen, dass das ganze Programm vor dem Loslaufen liegt und jede Rolle eine Aufgabe hat."
@@ -176,12 +178,13 @@
      2,
      4
     ],
-    "lehrer": "Verteilt je Dreiergruppe die Karten zum Ausschneiden.\nGeht herum und fragt: „Womit beginnt dein Programm? Was macht der Roboter als Nächstes?“\nGeht ein Roboter beim Drehen vom Platz: „Drehen heißt nicht gehen. Du bleibst auf deinem Platz.“\nSchnelle Gruppen bauen eine Falle ein, die die anderen finden.",
-    "kinder": "Legen ein Programm mit vier bis sechs Karten.\nTesten: Testerin liest, Roboter tanzt. Bei einem falschen Schritt sagen sie „Stopp“, ändern die Karten und testen erneut.\nTauschen die Rollen zweimal.",
+    "lehrer": "Verteilt je Dreiergruppe einen Umschlag mit Befehlskarten.\nGeht herum und fragt: „Womit beginnt dein Programm? Was macht der Roboter als Nächstes?“\nGeht ein Roboter beim Drehen vom Platz: „Drehen heißt nicht gehen. Du bleibst auf deinem Platz.“",
+    "kinder": "Legen ein Programm mit vier bis sechs Karten von links nach rechts.\nTesten: Die Testerin liest, der Roboter tanzt. Bei einem falschen Schritt sagen sie „Stopp“, ändern die Karten und testen erneut.\nTauschen die Rollen zweimal.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Befehlskarten"
      },
      {
       "typ": "werkz",
@@ -191,18 +194,28 @@
      {
       "typ": "thema",
       "ref": "werken/roboterspiel-algorithmen?abschnitt=spiele",
-      "name": "Tanz-Algorithmus"
+      "name": "Spiele zum Thema"
      }
     ],
     "kommentar": "Die Karten bleiben liegen, so sehen die Kinder den geplanten Ablauf und suchen den Fehler an einer bestimmten Stelle, statt nur zu raten.",
     "auftrag": [
      "14 Minuten",
-     "Schneidet die Karten aus, legt ein Programm und tanzt es.",
+     "Legt ein Tanzprogramm und tanzt es.",
      "In der Dreiergruppe, jedes Kind jede Rolle",
      "Vier Karten an der Tafel als Muster",
      "Fertig, wenn jedes Kind einmal Roboter war.",
      "Die Testerin schiebt jede richtig getanzte Karte ein Stück nach unten.",
-     "Befehlskarten zum Ausschneiden"
+     "Getestetes Tanzprogramm"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt nur drei Karten. Die Testerin zeigt beim Lesen auf jede Karte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt sechs Karten mit einer Wiederholung oder baut einen Fehler ein, den die Nachbargruppe finden soll."
+     }
     ]
    },
    {
@@ -220,7 +233,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Legt die Reihe klatschen, hüpfen, klatschen, hüpfen, klatschen, hüpfen aus.\nFragt: „Wie können wir das kürzer legen? Was passiert immer wieder?“\nZeigt die Karte „wiederhole“ und schreibt die Zahl 3 hinein. Spricht: „Wiederhole dreimal: klatschen, hüpfen.“\nZählt mit den Kindern mit den Fingern, damit keine Runde fehlt oder doppelt ist.\nLässt die Sternaufgaben auf dem Blatt bearbeiten.",
+    "lehrer": "Legt die Reihe klatschen, hüpfen, klatschen, hüpfen, klatschen, hüpfen aus.\nFragt: „Wie können wir das kürzer legen? Was passiert immer wieder?“\nZeigt die Karte „wiederhole“ und schreibt die Zahl 3 hinein. Spricht: „Wiederhole dreimal: klatschen, hüpfen.“\nZählt mit den Kindern mit den Fingern, damit keine Runde fehlt oder doppelt ist.\nLässt die Aufgaben 1 und 2 auf dem Blatt bearbeiten. Aufgabe 3 ist für Schnelle.",
     "kinder": "Entdecken das Paar, das sich wiederholt.\nZählen die Runden mit den Fingern und schreiben die Zahl ein.",
     "medien": [
      {
@@ -228,8 +241,14 @@
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Karte „wiederhole“ groß"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Befehlskarten und „wiederhole“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Wiederholungen werden aus eigenen Karten entdeckt, bevor sie benannt werden. Das Zählen mit den Fingern beugt dem Fehler vor, einmal zu oft zu wiederholen."
@@ -254,14 +273,14 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Befehlskarten und Programm der Gruppe"
+      "name": "das Programm einer Gruppe"
      }
     ],
     "kommentar": "Das gemeinsame Tanzen zeigt, ob das Programm eindeutig ist. Die Alltagsfrage verbindet die Schleife mit bekannten Abläufen."
    }
   ],
-  "material": "Für die Lehrkraft: große Befehlskarten (klatschen, stampfen, hüpfen, drehen, wiederhole), Startmarke\nFür jede Dreiergruppe: ein Kartenblatt, Schere, Umschlag\nFür jedes Kind: Blatt „Unser Tanz-Roboter“, Bleistift\nFreier Platz am Boden oder im Gang, eventuell Stuhlkreis zur Seite räumen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt stehen genaue Befehle in fester Reihenfolge und die erste Schleife mit Zahl. Bedingungen und Flussdiagramme folgen später.\n\nDifferenzierung\n– Basis: nur drei Befehle, Startmarke, Testerin zeigt auf die Karte, Zählen mit den Fingern.\n– Erweitert: Paare aus zwei Befehlen wiederholen, eigene Falle für die Nachbargruppe.\n– Sprache: Befehl, Programm, wiederholen und Reihenfolge mit Bildkarte an der Tafel.\n– Kinder, die nicht tanzen möchten, sind Testerin oder Programmiererin.\n\nSicherheit\n– Genügend Abstand zwischen den Gruppen, Stühle und Taschen aus dem Weg räumen, beim Drehen auf der Stelle bleiben.\n\nWenn die Zeit knapp wird\n– Die Karten vorher ausschneiden lassen oder selbst vorbereiten und die Sternaufgabe mit dem eigenen Programm in die nächste Stunde verschieben.",
+  "material": "Je Dreiergruppe: 1 Umschlag mit Befehlskarten\nJedes Kind: 1 Bleistift\nTafel oder Magnetwand\nFreier Platz am Boden oder im Flur",
+  "notizen": "Plan B\n– Ist wenig Platz, tanzt immer nur eine halbe Klasse, die andere prüft an den Karten mit.\n– Wird die Zeit knapp, entfällt Aufgabe 3, die Schleife wird gemeinsam an den großen Karten gezeigt.\n– Kinder, die nicht tanzen möchten, sind Testerin oder Programmierkind.\n\nErwartete Ergebnisse\n– Aufgabe 1: Er hüpft.\n– Aufgabe 2: wiederhole 3-mal: klatschen, hüpfen.\n\nSicherheit\n– Abstand zwischen den Gruppen, Stühle und Taschen aus dem Weg, beim Drehen auf dem Platz bleiben, nicht auf Karten treten und rutschen.\n\nOrganisation\n– Nach dem Signal legt jede Gruppe ihre Karten zurück in den Umschlag.",
   "sachanalyse": "Algorithmus\n– Ein Algorithmus ist eine ausführbare Vorschrift mit eindeutigen Schritten, die nach endlicher Zeit ein Ergebnis liefert [[giprim]]\n– Spielregeln und Bauanleitungen sind Algorithmen aus dem Alltag der Kinder [[giprim]]\n– An jeder Anleitung lässt sich prüfen, ob jeder Schritt ausführbar und eindeutig ist [[giprim]]\nRoboterspiel\n– Ein Kind ist Roboter, eines legt das Programm, ein drittes liest als Testerin vor und achtet auf Fehler [[csukr]]\n– Gedreht wird auf der Stelle, der Drehbefehl bringt den Roboter in kein neues Feld [[csukr]]\n– Beim ersten falschen Schritt wird gestoppt, das Programm geändert und erneut getestet [[csukr]]\nWiederholungen\n– Eine Schleife führt Anweisungen mehrfach hintereinander aus [[pkedform 5]]\n– Die Frage, wie sich mehrere gleiche Befehle zusammenfassen lassen, führt ohne Bildschirm zur Schleife [[skfrob]]\n– Eine Sequenz sind Befehle, die nacheinander ausgeführt werden [[pkedform 5]]",
   "lernvoraussetzungen": "Die Kinder folgen einfachen mündlichen Anweisungen, unterscheiden rechts und links noch nicht immer sicher und kennen Zahlen bis 10. Programmieren ist neu.",
   "lv": {
@@ -323,43 +342,157 @@
    "Die Schülerinnen und Schüler können in der Rolle des Roboters ganz genau die Befehle eines Programms ausführen.",
    "Die Schülerinnen und Schüler können am Beispiel eines Programms mit gleichen Schritten richtig gleiche Befehle mit „wiederhole“ zusammenfassen.",
    "Die Schülerinnen und Schüler können in der Dreiergruppe mit festen Rollen durch genaues Vergleichen den ersten falschen Befehl im Ablauf finden."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Befehlskarten für die Dreiergruppen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "klatschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='24' cy='38' rx='9' ry='19' transform='rotate(30 24 38)'/><ellipse cx='40' cy='38' rx='9' ry='19' transform='rotate(-30 40 38)'/><path d='M32 12V3M18 15l-6-7M46 15l6-7'/></svg>",
+      "n": 4
+     },
+     {
+      "v": "stampfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 4h18v34h14q8 0 8 9v4H20z'/><path d='M8 60h16M34 60h16'/></svg>",
+      "n": 4
+     },
+     {
+      "v": "hüpfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='10' r='7'/><path d='M32 17v20M32 24l-14-10M32 24l14-10M32 37l-12 12M32 37l12 12M14 61q18-10 36 0'/></svg>",
+      "n": 4
+     },
+     {
+      "v": "drehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 10a22 22 0 1 1-22 22'/><path d='M22 3l11 7l-11 8'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "wiederhole",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 30q22-30 44 0'/><path d='M54 14v17H38'/><path d='M14 56h20'/></svg>",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Große Befehlskarten für Tafel und Boden",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "klatschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='24' cy='38' rx='9' ry='19' transform='rotate(30 24 38)'/><ellipse cx='40' cy='38' rx='9' ry='19' transform='rotate(-30 40 38)'/><path d='M32 12V3M18 15l-6-7M46 15l6-7'/></svg>",
+      "n": 3
+     },
+     {
+      "v": "stampfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 4h18v34h14q8 0 8 9v4H20z'/><path d='M8 60h16M34 60h16'/></svg>"
+     },
+     {
+      "v": "hüpfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='10' r='7'/><path d='M32 17v20M32 24l-14-10M32 24l14-10M32 37l-12 12M32 37l12 12M14 61q18-10 36 0'/></svg>",
+      "n": 3
+     },
+     {
+      "v": "drehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 10a22 22 0 1 1-22 22'/><path d='M22 3l11 7l-11 8'/></svg>"
+     },
+     {
+      "v": "wiederhole",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 30q22-30 44 0'/><path d='M54 14v17H38'/><path d='M14 56h20'/></svg>"
+     },
+     {
+      "v": "Start",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Befehl: klatschen, stampfen, hüpfen, drehen\nProgramm: Befehle der Reihe nach, von links nach rechts\n\nklatschen hüpfen klatschen hüpfen klatschen hüpfen\nwiederhole 3-mal: klatschen, hüpfen\n\ndrehen = ein Viertel nach rechts, auf dem Platz"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Programm-Rätsel rückwärts",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Tanzt selbst stumm: stampfen, drehen, stampfen, drehen.\nAuftrag: „Legt mit Karten das Programm, das ich im Kopf hatte. Geht es auch kürzer?“\nDanach tanzt ein Kind eines Paares, das andere legt.",
+   "kinder": "Legen die vier Karten in der gesehenen Reihenfolge.\nKürzen: wiederhole 2-mal: stampfen, drehen.\nPrüfen, indem sie das eigene Programm nachtanzen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Befehlskarten der Gruppe"
+    }
+   ],
+   "kommentar": "Die Richtung wird umgedreht: Aus Bewegungen entsteht ein Programm, und die Wiederholung muss im Ablauf selbst gefunden werden. Lohnt sich, wenn alle das Blatt fertig haben. Das Ziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "gegenwart": "Tanzschritte zu Liedern, Klatschspiele in der Pause und Spielregeln kennen die Kinder als Abläufe, die man in fester Folge tut. Sprachassistenten und Spielzeuge, die nur bestimmte Kommandos annehmen, sind vielen begegnet. Dass „mach mal“ für eine Maschine nicht reicht, ist dabei selten bewusst geworden.",
+   "zukunft": "Befehl, Reihenfolge und Wiederholung sind die ersten Bausteine jeder Programmierung und tauchen in grafischen Umgebungen wieder auf. Das Testen Befehl für Befehl ist die Vorform der Fehlersuche, und die gezählte Wiederholung bereitet Bedingungen und Flussdiagramme vor.",
+   "struktur": "Ein Programm ist eine geordnete Folge eindeutiger Befehle. Die Ausführung hängt allein von Karten und Reihenfolge ab, nicht von der Absicht des Programmierkinds. Wiederholen sich Befehle regelmäßig, lässt sich die Folge durch eine Anzahl ersetzen, ohne dass sich der Tanz ändert.",
+   "exemplar": "Der Tanz steht für jeden Ablauf, den jemand anderes ausführen soll: Er muss aus bekannten Befehlen bestehen und vollständig vorliegen. Bewegungen eignen sich, weil jeder Fehler sofort sichtbar und hörbar ist.",
+   "zugang": "Die Lehrkraft versagt als Roboter an der Bitte „Tanz mal“ und zwingt zum genauen Sagen. Gespielt wird mit dem ganzen Körper, und jede Karte zeigt neben dem Wort ein Bild, sodass auch langsame Leser mitarbeiten.",
+   "reduktion": "Es gibt vier Befehle und nur eine Drehrichtung, damit rechts und links nicht zum Hindernis werden. Ein Bodenraster mit Wegen, Bedingungen und Ereignisse bleiben weg. „Wiederhole“ wird nur mit fester Zahl benutzt, was eine richtige, wenn auch die einfachste Schleife ist.",
+   "methodik": "Erst Befehle rufen, dann ein Programm sehen, dann selbst legen: So ist klar, dass das Programm vor der Bewegung fertig liegt. Die Schleife kommt erst nach dem eigenen Testen, weil das Zusammenfassen nur Sinn hat, wenn die lange Kartenreihe schon mühsam war. Dreiergruppen geben jedem Kind eine Handlung, und die Karten werden vorher geschnitten, damit die Zeit ins Programmieren geht.",
+   "diff": "Alle legen, tanzen, testen und lernen „wiederhole“ kennen. Basis arbeitet mit drei Karten und zählt die Runden an den Fingern. Erweitert baut Wiederholungen aus zwei Befehlen oder eine Fehlerfalle. Die Lehrkraft entscheidet beim ersten Testlauf: Verliert die Gruppe die Stelle, kürzt sie auf drei Karten.",
+   "schwierig": "Der Roboter tanzt aus dem Gedächtnis voraus: Die Testerin deckt die nächsten Karten mit der Hand ab. Die Wiederholung wird einmal zu oft ausgeführt: nach jeder Runde einen Finger heben und bei der Zahl stoppen. Beim Drehen wandert das Kind: ein Blatt als Standplatz unter die Füße legen."
+  },
+  "vorher": [
+   {
+    "t": "Befehlskarten für 8 Gruppen drucken, schneiden und in Umschläge stecken",
+    "tage": 1
+   },
+   {
+    "t": "Große Befehlskarten drucken und das Blatt für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Freien Platz für 8 Gruppen schaffen, Taschen wegräumen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
-  {
-   "id": "b1",
-   "name": "Befehlskarten zum Ausschneiden",
-   "s": {
-    "titel": "Unsere Roboter-Befehle",
-    "groesse": 16
-   },
-   "bs": [
-    {
-     "anw": "Schneidet die Karten aus.",
-     "loesung": "",
-     "niveau": 0,
-     "z": 0,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20588%20468%22%20width%3D%22588%22%20height%3D%22468%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cg%20transform%3D%22translate%2858%2C46%29%20rotate%2828%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2886%2C46%29%20rotate%28-28%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cline%20x1%3D%2272%22%20y1%3D%2216%22%20x2%3D%2272%22%20y2%3D%226%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2254%22%20y1%3D%2218%22%20x2%3D%2246%22%20y2%3D%2210%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2290%22%20y1%3D%2218%22%20x2%3D%2298%22%20y2%3D%2210%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2272%22%20y%3D%22100%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eklatschen%3C/text%3E%3Crect%20x%3D%22150%22%20y%3D%222%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cg%20transform%3D%22translate%28206%2C46%29%20rotate%2828%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28234%2C46%29%20rotate%28-28%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cline%20x1%3D%22220%22%20y1%3D%2216%22%20x2%3D%22220%22%20y2%3D%226%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22202%22%20y1%3D%2218%22%20x2%3D%22194%22%20y2%3D%2210%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22238%22%20y1%3D%2218%22%20x2%3D%22246%22%20y2%3D%2210%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22220%22%20y%3D%22100%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eklatschen%3C/text%3E%3Crect%20x%3D%22298%22%20y%3D%222%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cg%20transform%3D%22translate%28354%2C46%29%20rotate%2828%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28382%2C46%29%20rotate%28-28%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cline%20x1%3D%22368%22%20y1%3D%2216%22%20x2%3D%22368%22%20y2%3D%226%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22350%22%20y1%3D%2218%22%20x2%3D%22342%22%20y2%3D%2210%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22386%22%20y1%3D%2218%22%20x2%3D%22394%22%20y2%3D%2210%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22368%22%20y%3D%22100%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eklatschen%3C/text%3E%3Crect%20x%3D%22446%22%20y%3D%222%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cg%20transform%3D%22translate%28502%2C46%29%20rotate%2828%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28530%2C46%29%20rotate%28-28%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cline%20x1%3D%22516%22%20y1%3D%2216%22%20x2%3D%22516%22%20y2%3D%226%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22498%22%20y1%3D%2218%22%20x2%3D%22490%22%20y2%3D%2210%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22534%22%20y1%3D%2218%22%20x2%3D%22542%22%20y2%3D%2210%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22516%22%20y%3D%22100%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eklatschen%3C/text%3E%3Crect%20x%3D%222%22%20y%3D%22120%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cpath%20d%3D%22M54%20130%20H76%20V168%20H100%20Q106%20182%2094%20184%20H54%20Z%22%20fill%3D%22%23c98a4b%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2238%22%20y1%3D%22194%22%20x2%3D%2260%22%20y2%3D%22194%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2272%22%20y1%3D%22194%22%20x2%3D%2294%22%20y2%3D%22194%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22104%22%20y1%3D%22194%22%20x2%3D%22116%22%20y2%3D%22186%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2272%22%20y%3D%22218%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Estampfen%3C/text%3E%3Crect%20x%3D%22150%22%20y%3D%22120%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cpath%20d%3D%22M202%20130%20H224%20V168%20H248%20Q254%20182%20242%20184%20H202%20Z%22%20fill%3D%22%23c98a4b%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22186%22%20y1%3D%22194%22%20x2%3D%22208%22%20y2%3D%22194%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22220%22%20y1%3D%22194%22%20x2%3D%22242%22%20y2%3D%22194%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22252%22%20y1%3D%22194%22%20x2%3D%22264%22%20y2%3D%22186%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22220%22%20y%3D%22218%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Estampfen%3C/text%3E%3Crect%20x%3D%22298%22%20y%3D%22120%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cpath%20d%3D%22M350%20130%20H372%20V168%20H396%20Q402%20182%20390%20184%20H350%20Z%22%20fill%3D%22%23c98a4b%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22334%22%20y1%3D%22194%22%20x2%3D%22356%22%20y2%3D%22194%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22368%22%20y1%3D%22194%22%20x2%3D%22390%22%20y2%3D%22194%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22400%22%20y1%3D%22194%22%20x2%3D%22412%22%20y2%3D%22186%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22368%22%20y%3D%22218%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Estampfen%3C/text%3E%3Crect%20x%3D%22446%22%20y%3D%22120%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cpath%20d%3D%22M498%20130%20H520%20V168%20H544%20Q550%20182%20538%20184%20H498%20Z%22%20fill%3D%22%23c98a4b%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22482%22%20y1%3D%22194%22%20x2%3D%22504%22%20y2%3D%22194%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22516%22%20y1%3D%22194%22%20x2%3D%22538%22%20y2%3D%22194%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22548%22%20y1%3D%22194%22%20x2%3D%22560%22%20y2%3D%22186%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22516%22%20y%3D%22218%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Estampfen%3C/text%3E%3Crect%20x%3D%222%22%20y%3D%22238%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%22256%22%20r%3D%2210%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%2272%22%20y1%3D%22266%22%20x2%3D%2272%22%20y2%3D%22286%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2272%22%20y1%3D%22272%22%20x2%3D%2254%22%20y2%3D%22258%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2272%22%20y1%3D%22272%22%20x2%3D%2290%22%20y2%3D%22258%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2272%22%20y1%3D%22286%22%20x2%3D%2258%22%20y2%3D%22298%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2272%22%20y1%3D%22286%22%20x2%3D%2286%22%20y2%3D%22298%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M50%20316%20Q72%20304%2094%20316%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2272%22%20y%3D%22336%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eh%C3%BCpfen%3C/text%3E%3Crect%20x%3D%22150%22%20y%3D%22238%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Ccircle%20cx%3D%22220%22%20cy%3D%22256%22%20r%3D%2210%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22220%22%20y1%3D%22266%22%20x2%3D%22220%22%20y2%3D%22286%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22220%22%20y1%3D%22272%22%20x2%3D%22202%22%20y2%3D%22258%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22220%22%20y1%3D%22272%22%20x2%3D%22238%22%20y2%3D%22258%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22220%22%20y1%3D%22286%22%20x2%3D%22206%22%20y2%3D%22298%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22220%22%20y1%3D%22286%22%20x2%3D%22234%22%20y2%3D%22298%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M198%20316%20Q220%20304%20242%20316%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22220%22%20y%3D%22336%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eh%C3%BCpfen%3C/text%3E%3Crect%20x%3D%22298%22%20y%3D%22238%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Ccircle%20cx%3D%22368%22%20cy%3D%22256%22%20r%3D%2210%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22368%22%20y1%3D%22266%22%20x2%3D%22368%22%20y2%3D%22286%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22368%22%20y1%3D%22272%22%20x2%3D%22350%22%20y2%3D%22258%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22368%22%20y1%3D%22272%22%20x2%3D%22386%22%20y2%3D%22258%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22368%22%20y1%3D%22286%22%20x2%3D%22354%22%20y2%3D%22298%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22368%22%20y1%3D%22286%22%20x2%3D%22382%22%20y2%3D%22298%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M346%20316%20Q368%20304%20390%20316%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22368%22%20y%3D%22336%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eh%C3%BCpfen%3C/text%3E%3Crect%20x%3D%22446%22%20y%3D%22238%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Ccircle%20cx%3D%22516%22%20cy%3D%22256%22%20r%3D%2210%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22516%22%20y1%3D%22266%22%20x2%3D%22516%22%20y2%3D%22286%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22516%22%20y1%3D%22272%22%20x2%3D%22498%22%20y2%3D%22258%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22516%22%20y1%3D%22272%22%20x2%3D%22534%22%20y2%3D%22258%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22516%22%20y1%3D%22286%22%20x2%3D%22502%22%20y2%3D%22298%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22516%22%20y1%3D%22286%22%20x2%3D%22530%22%20y2%3D%22298%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M494%20316%20Q516%20304%20538%20316%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22516%22%20y%3D%22336%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eh%C3%BCpfen%3C/text%3E%3Crect%20x%3D%222%22%20y%3D%22356%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cpath%20d%3D%22M46%20404%20A26%2026%200%201%201%2076%20427%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%227%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M60%20422%20L80%20414%20L80%20437%20Z%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2272%22%20y%3D%22454%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Edrehen%3C/text%3E%3Crect%20x%3D%22150%22%20y%3D%22356%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cpath%20d%3D%22M194%20404%20A26%2026%200%201%201%20224%20427%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%227%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M208%20422%20L228%20414%20L228%20437%20Z%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22220%22%20y%3D%22454%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Edrehen%3C/text%3E%3Crect%20x%3D%22298%22%20y%3D%22356%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cpath%20d%3D%22M340%20394%20Q368%20360%20396%20394%22%20fill%3D%22none%22%20stroke%3D%22%23e0523a%22%20stroke-width%3D%227%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M385%20386%20L405%20381%20L400%20404%20Z%22%20fill%3D%22%23e0523a%22%20stroke%3D%22%23e0523a%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22368%22%20y%3D%22424%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2222%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3E___-mal%3C/text%3E%3Ctext%20x%3D%22368%22%20y%3D%22454%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Ewiederhole%3C/text%3E%3Crect%20x%3D%22446%22%20y%3D%22356%22%20width%3D%22140%22%20height%3D%22110%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%227%205%22/%3E%3Cpath%20d%3D%22M488%20394%20Q516%20360%20544%20394%22%20fill%3D%22none%22%20stroke%3D%22%23e0523a%22%20stroke-width%3D%227%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M533%20386%20L553%20381%20L548%20404%20Z%22%20fill%3D%22%23e0523a%22%20stroke%3D%22%23e0523a%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22516%22%20y%3D%22424%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2222%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3E___-mal%3C/text%3E%3Ctext%20x%3D%22516%22%20y%3D%22454%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Ewiederhole%3C/text%3E%3C/svg%3E",
-     "ratio": 0.7959,
-     "breite": 100,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "",
-     "typ": "bild"
-    }
-   ]
-  },
   {
    "id": "b2",
    "name": "Unser Tanzprogramm",
    "s": {
     "titel": "Unser Tanz-Roboter",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -371,7 +504,7 @@
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20106%22%20width%3D%22400%22%20height%3D%22106%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2294%22%20height%3D%22100%22%20rx%3D%228%22%20fill%3D%22%23f4f7ff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22translate%2849%2C40%29%20scale%280.62%29%22%3E%3Cpath%20d%3D%22M-18%20-34%20H4%20V4%20H28%20Q34%2018%2022%2020%20H-18%20Z%22%20fill%3D%22%23c98a4b%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22-34%22%20y1%3D%2230%22%20x2%3D%22-12%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%2230%22%20x2%3D%2222%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2232%22%20y1%3D%2230%22%20x2%3D%2244%22%20y2%3D%2222%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ctext%20x%3D%2249%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Estampfen%3C/text%3E%3Crect%20x%3D%22102%22%20y%3D%222%22%20width%3D%2294%22%20height%3D%22100%22%20rx%3D%228%22%20fill%3D%22%23f4f7ff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22translate%28149%2C40%29%20scale%280.62%29%22%3E%3Cg%20transform%3D%22translate%28-14%2C0%29%20rotate%2828%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2814%2C0%29%20rotate%28-28%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cline%20x1%3D%220%22%20y1%3D%22-30%22%20x2%3D%220%22%20y2%3D%22-40%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22-18%22%20y1%3D%22-28%22%20x2%3D%22-26%22%20y2%3D%22-36%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2218%22%20y1%3D%22-28%22%20x2%3D%2226%22%20y2%3D%22-36%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ctext%20x%3D%22149%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eklatschen%3C/text%3E%3Crect%20x%3D%22202%22%20y%3D%222%22%20width%3D%2294%22%20height%3D%22100%22%20rx%3D%228%22%20fill%3D%22%23f4f7ff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22translate%28249%2C40%29%20scale%280.62%29%22%3E%3Ccircle%20cx%3D%220%22%20cy%3D%22-26%22%20r%3D%2210%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%22-16%22%20x2%3D%220%22%20y2%3D%224%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%22-10%22%20x2%3D%22-18%22%20y2%3D%22-24%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%22-10%22%20x2%3D%2218%22%20y2%3D%22-24%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%224%22%20x2%3D%22-14%22%20y2%3D%2216%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%224%22%20x2%3D%2214%22%20y2%3D%2216%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M-22%2034%20Q0%2022%2022%2034%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ctext%20x%3D%22249%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eh%C3%BCpfen%3C/text%3E%3Crect%20x%3D%22302%22%20y%3D%222%22%20width%3D%2294%22%20height%3D%22100%22%20rx%3D%228%22%20fill%3D%22%23f4f7ff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22translate%28349%2C40%29%20scale%280.62%29%22%3E%3Cpath%20d%3D%22M-26%204%20A26%2026%200%201%201%204%2027%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%227%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M-12%2022%20L8%2014%20L8%2037%20Z%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ctext%20x%3D%22349%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Edrehen%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 106' width='400' height='106'%3E%3Crect x='2' y='2' width='94' height='100' rx='8' fill='%23f4f7ff' stroke='%231e2633' stroke-width='2'/%3E%3Cg transform='translate(49,40) scale(0.62)'%3E%3Cpath d='M-18 -34 H4 V4 H28 Q34 18 22 20 H-18 Z' fill='%23c98a4b' stroke='%231e2633' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cline x1='-34' y1='30' x2='-12' y2='30' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='0' y1='30' x2='22' y2='30' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='32' y1='30' x2='44' y2='22' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='49' y='80' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' fill='%231e2633' font-weight='bold'%3Estampfen%3C/text%3E%3Crect x='102' y='2' width='94' height='100' rx='8' fill='%23f4f7ff' stroke='%231e2633' stroke-width='2'/%3E%3Cg transform='translate(149,40) scale(0.62)'%3E%3Cg transform='translate(-14,0) rotate(28)'%3E%3Crect x='-11' y='-20' width='22' height='42' rx='11' fill='%23f9c79a' stroke='%231e2633' stroke-width='2'/%3E%3C/g%3E%3Cg transform='translate(14,0) rotate(-28)'%3E%3Crect x='-11' y='-20' width='22' height='42' rx='11' fill='%23f9c79a' stroke='%231e2633' stroke-width='2'/%3E%3C/g%3E%3Cline x1='0' y1='-30' x2='0' y2='-40' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='-18' y1='-28' x2='-26' y2='-36' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='18' y1='-28' x2='26' y2='-36' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='149' y='80' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' fill='%231e2633' font-weight='bold'%3Eklatschen%3C/text%3E%3Crect x='202' y='2' width='94' height='100' rx='8' fill='%23f4f7ff' stroke='%231e2633' stroke-width='2'/%3E%3Cg transform='translate(249,40) scale(0.62)'%3E%3Ccircle cx='0' cy='-26' r='10' fill='%23f9c79a' stroke='%231e2633' stroke-width='2'/%3E%3Cline x1='0' y1='-16' x2='0' y2='4' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='-10' x2='-18' y2='-24' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='-10' x2='18' y2='-24' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='4' x2='-14' y2='16' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='4' x2='14' y2='16' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M-22 34 Q0 22 22 34' fill='none' stroke='%232d6cdf' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='249' y='80' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' fill='%231e2633' font-weight='bold'%3Ehüpfen%3C/text%3E%3Crect x='302' y='2' width='94' height='100' rx='8' fill='%23f4f7ff' stroke='%231e2633' stroke-width='2'/%3E%3Cg transform='translate(349,40) scale(0.62)'%3E%3Cpath d='M-26 4 A26 26 0 1 1 4 27' fill='none' stroke='%232d6cdf' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M-12 22 L8 14 L8 37 Z' fill='%232d6cdf' stroke='%232d6cdf' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='349' y='80' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' fill='%231e2633' font-weight='bold'%3Edrehen%3C/text%3E%3C/svg%3E",
      "ratio": 0.265,
      "breite": 66,
      "align": "mitte",
@@ -384,7 +517,7 @@
      "typ": "linie"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20106%22%20width%3D%22600%22%20height%3D%22106%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2294%22%20height%3D%22100%22%20rx%3D%228%22%20fill%3D%22%23f4f7ff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22translate%2849%2C40%29%20scale%280.62%29%22%3E%3Cg%20transform%3D%22translate%28-14%2C0%29%20rotate%2828%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2814%2C0%29%20rotate%28-28%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cline%20x1%3D%220%22%20y1%3D%22-30%22%20x2%3D%220%22%20y2%3D%22-40%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22-18%22%20y1%3D%22-28%22%20x2%3D%22-26%22%20y2%3D%22-36%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2218%22%20y1%3D%22-28%22%20x2%3D%2226%22%20y2%3D%22-36%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ctext%20x%3D%2249%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eklatschen%3C/text%3E%3Crect%20x%3D%22102%22%20y%3D%222%22%20width%3D%2294%22%20height%3D%22100%22%20rx%3D%228%22%20fill%3D%22%23f4f7ff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22translate%28149%2C40%29%20scale%280.62%29%22%3E%3Ccircle%20cx%3D%220%22%20cy%3D%22-26%22%20r%3D%2210%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%22-16%22%20x2%3D%220%22%20y2%3D%224%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%22-10%22%20x2%3D%22-18%22%20y2%3D%22-24%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%22-10%22%20x2%3D%2218%22%20y2%3D%22-24%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%224%22%20x2%3D%22-14%22%20y2%3D%2216%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%224%22%20x2%3D%2214%22%20y2%3D%2216%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M-22%2034%20Q0%2022%2022%2034%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ctext%20x%3D%22149%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eh%C3%BCpfen%3C/text%3E%3Crect%20x%3D%22202%22%20y%3D%222%22%20width%3D%2294%22%20height%3D%22100%22%20rx%3D%228%22%20fill%3D%22%23f4f7ff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22translate%28249%2C40%29%20scale%280.62%29%22%3E%3Cg%20transform%3D%22translate%28-14%2C0%29%20rotate%2828%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2814%2C0%29%20rotate%28-28%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cline%20x1%3D%220%22%20y1%3D%22-30%22%20x2%3D%220%22%20y2%3D%22-40%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22-18%22%20y1%3D%22-28%22%20x2%3D%22-26%22%20y2%3D%22-36%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2218%22%20y1%3D%22-28%22%20x2%3D%2226%22%20y2%3D%22-36%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ctext%20x%3D%22249%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eklatschen%3C/text%3E%3Crect%20x%3D%22302%22%20y%3D%222%22%20width%3D%2294%22%20height%3D%22100%22%20rx%3D%228%22%20fill%3D%22%23f4f7ff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22translate%28349%2C40%29%20scale%280.62%29%22%3E%3Ccircle%20cx%3D%220%22%20cy%3D%22-26%22%20r%3D%2210%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%22-16%22%20x2%3D%220%22%20y2%3D%224%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%22-10%22%20x2%3D%22-18%22%20y2%3D%22-24%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%22-10%22%20x2%3D%2218%22%20y2%3D%22-24%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%224%22%20x2%3D%22-14%22%20y2%3D%2216%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%224%22%20x2%3D%2214%22%20y2%3D%2216%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M-22%2034%20Q0%2022%2022%2034%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ctext%20x%3D%22349%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eh%C3%BCpfen%3C/text%3E%3Crect%20x%3D%22402%22%20y%3D%222%22%20width%3D%2294%22%20height%3D%22100%22%20rx%3D%228%22%20fill%3D%22%23f4f7ff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22translate%28449%2C40%29%20scale%280.62%29%22%3E%3Cg%20transform%3D%22translate%28-14%2C0%29%20rotate%2828%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2814%2C0%29%20rotate%28-28%29%22%3E%3Crect%20x%3D%22-11%22%20y%3D%22-20%22%20width%3D%2222%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Cline%20x1%3D%220%22%20y1%3D%22-30%22%20x2%3D%220%22%20y2%3D%22-40%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22-18%22%20y1%3D%22-28%22%20x2%3D%22-26%22%20y2%3D%22-36%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2218%22%20y1%3D%22-28%22%20x2%3D%2226%22%20y2%3D%22-36%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ctext%20x%3D%22449%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eklatschen%3C/text%3E%3Crect%20x%3D%22502%22%20y%3D%222%22%20width%3D%2294%22%20height%3D%22100%22%20rx%3D%228%22%20fill%3D%22%23f4f7ff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22translate%28549%2C40%29%20scale%280.62%29%22%3E%3Ccircle%20cx%3D%220%22%20cy%3D%22-26%22%20r%3D%2210%22%20fill%3D%22%23f9c79a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%22-16%22%20x2%3D%220%22%20y2%3D%224%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%22-10%22%20x2%3D%22-18%22%20y2%3D%22-24%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%22-10%22%20x2%3D%2218%22%20y2%3D%22-24%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%224%22%20x2%3D%22-14%22%20y2%3D%2216%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%220%22%20y1%3D%224%22%20x2%3D%2214%22%20y2%3D%2216%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M-22%2034%20Q0%2022%2022%2034%22%20fill%3D%22none%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ctext%20x%3D%22549%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eh%C3%BCpfen%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 106' width='600' height='106'%3E%3Crect x='2' y='2' width='94' height='100' rx='8' fill='%23f4f7ff' stroke='%231e2633' stroke-width='2'/%3E%3Cg transform='translate(49,40) scale(0.62)'%3E%3Cg transform='translate(-14,0) rotate(28)'%3E%3Crect x='-11' y='-20' width='22' height='42' rx='11' fill='%23f9c79a' stroke='%231e2633' stroke-width='2'/%3E%3C/g%3E%3Cg transform='translate(14,0) rotate(-28)'%3E%3Crect x='-11' y='-20' width='22' height='42' rx='11' fill='%23f9c79a' stroke='%231e2633' stroke-width='2'/%3E%3C/g%3E%3Cline x1='0' y1='-30' x2='0' y2='-40' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='-18' y1='-28' x2='-26' y2='-36' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='18' y1='-28' x2='26' y2='-36' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='49' y='80' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' fill='%231e2633' font-weight='bold'%3Eklatschen%3C/text%3E%3Crect x='102' y='2' width='94' height='100' rx='8' fill='%23f4f7ff' stroke='%231e2633' stroke-width='2'/%3E%3Cg transform='translate(149,40) scale(0.62)'%3E%3Ccircle cx='0' cy='-26' r='10' fill='%23f9c79a' stroke='%231e2633' stroke-width='2'/%3E%3Cline x1='0' y1='-16' x2='0' y2='4' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='-10' x2='-18' y2='-24' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='-10' x2='18' y2='-24' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='4' x2='-14' y2='16' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='4' x2='14' y2='16' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M-22 34 Q0 22 22 34' fill='none' stroke='%232d6cdf' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='149' y='80' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' fill='%231e2633' font-weight='bold'%3Ehüpfen%3C/text%3E%3Crect x='202' y='2' width='94' height='100' rx='8' fill='%23f4f7ff' stroke='%231e2633' stroke-width='2'/%3E%3Cg transform='translate(249,40) scale(0.62)'%3E%3Cg transform='translate(-14,0) rotate(28)'%3E%3Crect x='-11' y='-20' width='22' height='42' rx='11' fill='%23f9c79a' stroke='%231e2633' stroke-width='2'/%3E%3C/g%3E%3Cg transform='translate(14,0) rotate(-28)'%3E%3Crect x='-11' y='-20' width='22' height='42' rx='11' fill='%23f9c79a' stroke='%231e2633' stroke-width='2'/%3E%3C/g%3E%3Cline x1='0' y1='-30' x2='0' y2='-40' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='-18' y1='-28' x2='-26' y2='-36' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='18' y1='-28' x2='26' y2='-36' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='249' y='80' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' fill='%231e2633' font-weight='bold'%3Eklatschen%3C/text%3E%3Crect x='302' y='2' width='94' height='100' rx='8' fill='%23f4f7ff' stroke='%231e2633' stroke-width='2'/%3E%3Cg transform='translate(349,40) scale(0.62)'%3E%3Ccircle cx='0' cy='-26' r='10' fill='%23f9c79a' stroke='%231e2633' stroke-width='2'/%3E%3Cline x1='0' y1='-16' x2='0' y2='4' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='-10' x2='-18' y2='-24' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='-10' x2='18' y2='-24' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='4' x2='-14' y2='16' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='4' x2='14' y2='16' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M-22 34 Q0 22 22 34' fill='none' stroke='%232d6cdf' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='349' y='80' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' fill='%231e2633' font-weight='bold'%3Ehüpfen%3C/text%3E%3Crect x='402' y='2' width='94' height='100' rx='8' fill='%23f4f7ff' stroke='%231e2633' stroke-width='2'/%3E%3Cg transform='translate(449,40) scale(0.62)'%3E%3Cg transform='translate(-14,0) rotate(28)'%3E%3Crect x='-11' y='-20' width='22' height='42' rx='11' fill='%23f9c79a' stroke='%231e2633' stroke-width='2'/%3E%3C/g%3E%3Cg transform='translate(14,0) rotate(-28)'%3E%3Crect x='-11' y='-20' width='22' height='42' rx='11' fill='%23f9c79a' stroke='%231e2633' stroke-width='2'/%3E%3C/g%3E%3Cline x1='0' y1='-30' x2='0' y2='-40' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='-18' y1='-28' x2='-26' y2='-36' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='18' y1='-28' x2='26' y2='-36' stroke='%231e2633' stroke-width='3' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='449' y='80' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' fill='%231e2633' font-weight='bold'%3Eklatschen%3C/text%3E%3Crect x='502' y='2' width='94' height='100' rx='8' fill='%23f4f7ff' stroke='%231e2633' stroke-width='2'/%3E%3Cg transform='translate(549,40) scale(0.62)'%3E%3Ccircle cx='0' cy='-26' r='10' fill='%23f9c79a' stroke='%231e2633' stroke-width='2'/%3E%3Cline x1='0' y1='-16' x2='0' y2='4' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='-10' x2='-18' y2='-24' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='-10' x2='18' y2='-24' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='4' x2='-14' y2='16' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='0' y1='4' x2='14' y2='16' stroke='%231e2633' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M-22 34 Q0 22 22 34' fill='none' stroke='%232d6cdf' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/g%3E%3Ctext x='549' y='80' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' fill='%231e2633' font-weight='bold'%3Ehüpfen%3C/text%3E%3C/svg%3E",
      "ratio": 0.1767,
      "breite": 100,
      "align": "mitte",
@@ -402,9 +535,9 @@
     },
     {
      "anw": "Erfindet ein eigenes Tanzprogramm mit „wiederhole“. Legt es mit Karten und schreibt es auf.",
-     "loesung": "Zum Beispiel: Wiederhole 2-mal: stampfen, stampfen, drehen. Danach hüpfen.",
+     "loesung": "Zum Beispiel: Wiederhole 2-mal: stampfen, drehen.",
      "niveau": 3,
-     "z": 3,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }

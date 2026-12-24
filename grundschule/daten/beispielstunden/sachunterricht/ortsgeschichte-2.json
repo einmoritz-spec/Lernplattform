@@ -112,16 +112,18 @@
      "Think-Pair-Share",
      "Brainstorming"
     ],
-    "tz": [],
+    "tz": [
+     4
+    ],
     "lehrer": "Gibt jedem Paar Kopien eines alten und eines neuen Bildes derselben Stelle im Ort: „Findet in drei Minuten, was gleich blieb und was anders ist.“\nSammelt die Funde am großen Bild.\nFragt: „Was zeigen die Bilder nicht? Was möchtet ihr wissen?“ und schreibt die Fragen an.\nStellt den Gast vor, der gleich kommt: „Er oder sie kennt diese Stelle von früher. Wir fragen nach, und wir prüfen, was wir hören.“",
     "kinder": "Suchen zu zweit und kreisen ein.\nNennen: „Das Haus steht noch.“ „Da war ein anderes Schild.“ „Die Straße sieht anders aus.“\nFragen zum Beispiel: „Was konnte man dort kaufen?“ „Wie laut war es?“\nHören zu.",
     "medien": [
      {
       "typ": "frei",
-      "name": "ein altes und ein neues Bild derselben Stelle (vorher besorgt), Beamer"
+      "name": "1 altes und 1 neues Bild derselben Stelle, je Paar eine Kopie, groß am Beamer"
      }
     ],
-    "kommentar": "Der Vergleich führt von selbst zu Dingen, die kein Bild zeigt. Dafür braucht es einen Menschen, der erzählt. So hat jede Frage einen Anlass."
+    "kommentar": "Was die Bilder nicht zeigen, etwa Geräusche, Preise oder Gewohnheiten, wird zum Grund für das Gespräch. Die Fragen stammen so aus dem eigenen Vergleich."
    },
    {
     "phase": "Fragenwerkstatt",
@@ -144,9 +146,14 @@
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Themenkarten mit Beispielfrage"
      }
     ],
-    "kommentar": "Offene Fragen entstehen nicht von selbst. Üben vor dem Gast nimmt Aufregung und verhindert, dass nur Ja und Nein zurückkommt.",
+    "kommentar": "Die Probe „Geht das mit Ja oder Nein?“ kann jede Gruppe selbst anwenden. Das Üben am Partnerkind zeigt, ob eine Frage ins Erzählen führt, bevor der Gast da ist.",
     "auftrag": [
      "18 Minuten",
      "Schreibt zwei offene Fragen zu eurem Thema und übt sie.",
@@ -155,6 +162,16 @@
      "Fertig, wenn zwei Fragen dastehen und jede Aufgabe verteilt ist.",
      "Prüft: Kann man nur Ja oder Nein sagen? Dann ändern.",
      "Fragebogen oben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählen die Frage von der Themenkarte oder einen Frageanfang vom Bogen, üben das Vorlesen und übernehmen Zeit oder Fragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Formulieren eine eigene Frage, überlegen zwei mögliche Antworten und bereiten dazu je eine Nachfrage vor."
+     }
     ]
    },
    {
@@ -168,10 +185,10 @@
      "Bewegungspause"
     ],
     "tz": [],
-    "lehrer": "Ruft abwechselnd „früher“ und „heute“ mit einer Tätigkeit: „Heute: tippen!“ „Früher oder heute: zu Fuß gehen!“",
-    "kinder": "Spielen die Tätigkeit auf der Stelle. Bei Dingen, die es früher und heute gab, klatschen sie zweimal.",
+    "lehrer": "Sagt: „Gleich müsst ihr lange zuhören. Bewegt euch vorher.“\nRuft Tätigkeiten: „Zu Fuß gehen!“ „Auf einem Bildschirm tippen!“ „Einkaufen!“\nSagt: „Gab es das schon, als der Gast klein war, dann klatscht zweimal. Seid ihr unsicher, legt die Hände auf den Kopf.“",
+    "kinder": "Spielen die Tätigkeit auf der Stelle.\nEntscheiden mit Klatschen oder mit den Händen auf dem Kopf.\nMerken sich eine Tätigkeit, bei der sie unsicher waren.",
     "medien": [],
-    "kommentar": "Kurze Lockerung vor dem langen Zuhören, die zugleich daran erinnert, dass manches gleich geblieben ist."
+    "kommentar": "Die Pause liegt vor dem längsten Zuhören. Das Zeichen für Unsicherheit macht nebenbei weitere Fragen an den Gast sichtbar."
    },
    {
     "phase": "Besuch: Fragen und zuhören",
@@ -193,23 +210,33 @@
     "kinder": "Begrüßen den Gast.\nEine Gruppe fragt, fragt nach und notiert in Stichwörtern. Das Zeitkind hebt nach zweieinhalb Minuten das Schild „1 Minute“.\nDie anderen hören zu und schreiben oder malen in die Zeile „Das hat mich überrascht“.\nBedanken sich gemeinsam.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Gast aus dem Ort, Stuhl und Wasserglas"
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeitschild und Nachfrage"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ersatzbericht, falls der Gast absagt"
      },
      {
       "typ": "frei",
-      "name": "ein Schild „1 Minute“ je Zeitkind"
+      "name": "Stuhl und Glas Wasser für den Gast"
      }
     ],
-    "kommentar": "Jede Gruppe hat einen festen Abschnitt, die anderen haben einen Hörauftrag. So sind alle 24 beteiligt, und der Gast wird nicht durcheinander befragt.",
+    "kommentar": "Jede Gruppe verantwortet ein Thema und hört bei den anderen mit einem eigenen Auftrag zu. Die Rückfrage „Stimmt das so?“ zeigt, dass beim Mitschreiben etwas verrutschen kann.",
     "auftrag": [
      "25 Minuten",
-     "Stellt eure Fragen, fragt nach und notiert.",
-     "Nacheinander gruppenweise, alle hören zu",
-     "Fragebogen, Satzstreifen",
+     "Stellt eure Fragen, fragt nach und notiert Stichwörter.",
+     "Gruppe für Gruppe, alle anderen hören zu",
+     "Fragebogen, Streifen „Wann ungefähr war das?“",
      "Fertig, wenn alle sechs Themen gefragt sind.",
      "Die Gruppe liest dem Gast ein Stichwort vor: „Stimmt das so?“",
-     "Interview"
+     "Befragung des Gastes"
     ]
    },
    {
@@ -228,15 +255,24 @@
      3,
      4
     ],
-    "lehrer": "Gibt jeder Gruppe zwei Karten A4: „früher“ und „heute“, dazu Kopien der Bilder und, wenn vorhanden, einen alten Plan oder eine Chronik-Seite.\nErklärt die Zeichen: Mund heißt erzählt, Auge heißt auf Bild oder Plan zu sehen, Fragezeichen heißt noch zu prüfen.\nFragt an den Tischen: „Woher wisst ihr das? Könnt ihr darauf zeigen?“\nHängt die Kartenpaare in zwei Spalten auf und führt einen kurzen Rundgang durch.",
-    "kinder": "Wählen eine Veränderung zu ihrem Thema.\nMalen und schreiben auf die zwei Karten.\nVergleichen mit Bild oder Plan und kleben das passende Zeichen auf.\nBearbeiten dann die Sternaufgaben auf dem Bogen.\nGehen an der Wand entlang und suchen je ein Fragezeichen.",
+    "lehrer": "Gibt jeder Gruppe zwei Blätter mit den Überschriften „früher“ und „heute“, die Bildkopien und, wenn vorhanden, einen alten Plan oder eine Seite aus einer Chronik.\nErklärt die Zeichen: Mund heißt erzählt, Auge heißt auf Bild oder Plan zu sehen, Fragezeichen heißt noch zu prüfen.\nFragt an den Tischen: „Woher wisst ihr das? Könnt ihr darauf zeigen?“\nHängt die Blattpaare in zwei Spalten auf und führt einen kurzen Rundgang durch.",
+    "kinder": "Wählen eine Veränderung zu ihrem Thema.\nEin Paar gestaltet „früher“, das andere „heute“.\nPrüfen jede Aussage und kleben das passende Zeichen daneben.\nSchnelle bearbeiten die Sternaufgaben auf dem Bogen.\nGehen an der Wand entlang und suchen je ein Fragezeichen.",
     "medien": [
      {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichen für die Erzählwand"
+     },
+     {
       "typ": "frei",
-      "name": "12 Karten A4, Zeichen aus Papier, Bildkopien, Stifte, Klebestifte"
+      "name": "je Gruppe 2 Blätter A4, Bildkopien, Filzstifte, Kreppband"
      }
     ],
-    "kommentar": "Die Zeichen machen sichtbar, worauf sich eine Aussage stützt. Ein Fragezeichen ist kein Fehler, sondern ein Forschungsauftrag.",
+    "kommentar": "Jede Aussage braucht ein Zeichen, deshalb muss die Gruppe bei jeder klären, woher sie sie hat. Ein Fragezeichen ist kein Fehler, sondern ein Forschungsauftrag.",
     "auftrag": [
      "23 Minuten",
      "Stellt eine Veränderung auf zwei Karten dar und gebt ihr ein Zeichen.",
@@ -245,6 +281,16 @@
      "Fertig, wenn beide Karten hängen und jede Aussage ein Zeichen hat.",
      "Zeigt auf das Bild oder sagt: Das haben wir nur gehört.",
      "Erzählwand"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnen ihr Blatt und schreiben ein Wort dazu. Sie wählen zwischen Mund und Auge und zeigen bei Auge auf die Stelle im Bild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben zwei Sätze dazu, was sich verändert hat und was blieb. Sie vergleichen eine erzählte Aussage mit Bild, Plan oder Chronik (Aufgabe 4)."
+     }
     ]
    },
    {
@@ -269,12 +315,12 @@
       "name": "die Erzählwand, 24 Klebezettel"
      }
     ],
-    "kommentar": "Die Kinder erfahren, dass eine Erinnerung wertvoll ist und trotzdem mit einer zweiten Quelle verglichen werden kann, ohne dem Gast zu misstrauen."
+    "kommentar": "Die Frage nach dem Irren kommt erst, wenn der Gast gegangen ist. So prüfen die Kinder Aussagen und nicht die Person."
    }
   ],
-  "material": "1 Gast aus dem Ort, der die ausgewählte Stelle seit vielen Jahren kennt\n1 altes und 1 neues Bild derselben Stelle, groß zum Zeigen und 12 mal als Kopie (je Paar eine, später für die Gruppen); wenn vorhanden alter Plan oder eine Seite aus einer Chronik\n24 Fragebögen „Wir fragen nach“\n6 Themenkarten: Einkaufen, Schule, Schulweg, Spielen, Arbeit, Wohnen und Plätze\n6 Schilder „1 Minute“, 1 Satzstreifen „Wann ungefähr war das?“\n12 Karten A4 (je 6 „früher“ und „heute“), je 12 Zeichen Mund, Auge und Fragezeichen, Stifte, Klebestifte, 24 Klebezettel\nBeamer\nVorher: Gast einladen, Themen mit ihm besprechen, Bilder beschaffen, Regeln der Schule für externe Gäste und Einverständnis für Fotos klären",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Mensch erzählt, was er erlebt hat. Das zeigt Dinge, die kein Bild zeigt. Manches lässt sich mit einer zweiten Quelle vergleichen.\n– Nicht sagen, der Gast „irre sich“. Sagen: „Das können wir noch prüfen.“\n– Auch ein Bild zeigt nur einen Augenblick und nicht alles.\nVor dem Besuch\n– Dem Gast die sechs Themen nennen und fragen, worüber er nicht sprechen möchte. Belastende Erlebnisse nicht gezielt erfragen.\n– Gast erst zur 33. Minute bitten.\n– Kein Bildpaar zu finden: ein altes Foto des Gastes und ein neues Foto der Stelle.\nFragebeispiele je Thema\n– Einkaufen: „Erzählen Sie uns, wo Sie als Kind eingekauft haben.“\n– Schule: „Wie war ein Schultag bei Ihnen?“\n– Schulweg: „Wie sind Sie zur Schule gekommen?“\n– Spielen: „Wo und was haben Sie draußen gespielt?“\n– Arbeit: „Wo haben die Leute hier gearbeitet?“\n– Wohnen und Plätze: „Was stand früher dort, wo heute etwas Neues ist?“\nWenn der Gast absagt\n– Termin verschieben. Nur ersatzweise diesen erfundenen Bericht vorlesen und so benennen: „Frau Berger erzählt: Als ich acht war, gab es an der Ecke einen kleinen Laden. Die Milch habe ich in einer Kanne geholt. Heute ist dort ein Friseur.“\nDifferenzierung\n– Basis: liest eine Frage der Gruppe vom Bogen oder spricht sie nach, hält die Antwort als Bild fest (Aufgabe mit einem Stern), übernimmt Zeit oder Fragen.\n– Erweitert: übernimmt die Nachfrage, vergleicht eine Aussage mit Bild, Plan oder Chronik (Aufgabe mit drei Sternen).\n– Kinder, die erst kurz im Ort leben, dürfen vergleichen, wie es an ihrem früheren Wohnort aussieht.\nTafelbild\n– zwei Spalten „früher“ und „heute“, darüber die Zeichenerklärung: Mund = erzählt, Auge = zu sehen, Fragezeichen = noch zu prüfen\nSicherheit\n– Gast wird an der Schule empfangen, die Lehrkraft bleibt die ganze Zeit dabei.\n– Aufnahmen nur mit Einverständnis des Gastes, Kinder nur nach den Regeln der Schule fotografieren.\nWenn die Zeit knapp wird\n– Gruppen auf 3 Minuten begrenzen, an der Wand nur die Karte „früher“ gestalten.",
-  "sachanalyse": "Wandel des Ortes\n– Mithilfe von Spuren, Schrift-, Karten- und Bildquellen beschreiben Kinder, wie sich ihr Wohnort verändert hat [[prsu13 55]]\n– Die Leitfrage lautet: Wo und wie verändert sich unser Ort? [[krautter16 121]]\n– In Innenstädten gibt es mehr Ketten statt inhabergeführter Läden, ein verändertes Angebot und Leerstände [[krautter16 118–119]]\n– Im Stadtbild fallen Wachstum und Schrumpfung auf, auch in kleineren Städten und zum Teil in Dörfern [[krautter16 119]]\n– Auch der Verkehr ändert sich, etwa durch neue Radwege oder bessere Angebote bei Bus und Bahn [[krautter16 119]]\nFragen und vergleichen\n– Erinnerungen von Eltern und Großeltern sind eine Quelle vor Ort [[denkakt 16]]\n– Bei Bildpaaren kann man fragen, was gleich blieb, was sich verändert hat und was schnell oder langsam ging [[krautter16 122]]\n– Anwohner kann man fragen, warum Menschen zuziehen oder Häuser leer stehen [[krautter16 122–123]]\n– Kinder setzen alte Gebäude oder Geräte leicht mit der früheren Wirklichkeit gleich, als zeigten sie direkt, wie es war [[kuebler18 243]]",
+  "material": "1 Gast aus dem Ort\n1 altes und 1 neues Bild derselben Stelle, groß und 12-mal als Kopie; wenn vorhanden alter Plan oder Chronikseite\n24 Bögen „Wir fragen nach“\n12 Blätter A4, Filzstifte, Kreppband, 24 Klebezettel\nBeamer, Stuhl und Glas Wasser für den Gast",
+  "notizen": "Plan B\n– Gast sagt ab: Termin verschieben, nur ersatzweise den erfundenen Bericht nutzen und so benennen.\n– Kein Bildpaar: ein altes Foto des Gastes und ein neues Foto der Stelle.\n– Zeit knapp: je Gruppe 3 Minuten, an der Wand nur das Blatt „früher“.\nErwartete Ergebnisse\n– Hängen je Thema zwei Blätter, etwa: früher ein Laden an der Ecke (erzählt), heute ein anderes Schild (zu sehen).\n– Mindestens eine Aussage trägt ein Fragezeichen.\nSicherheit und Schutz\n– Gast an der Schule empfangen, die Lehrkraft bleibt dabei.\n– Aufnahmen nur mit Einverständnis, Kinder nur nach den Regeln der Schule fotografieren.\nOrganisation\n– Nie sagen, der Gast irre sich, sondern: „Das können wir noch prüfen.“\n– Kinder, die erst kurz hier leben, dürfen mit ihrem früheren Wohnort vergleichen.",
+  "sachanalyse": "Erinnerungen und Fragen\n– Erinnerungen von Eltern und Großeltern sind eine Quelle vor Ort [[denkakt 16]]\n– Anwohner kann man fragen, warum Menschen zuziehen oder Häuser leer stehen [[krautter16 122–123]]\n– Bei Bildpaaren kann man fragen, was gleich blieb, was sich verändert hat und was schnell oder langsam ging [[krautter16 122]]\n– Kinder setzen alte Gebäude oder Geräte leicht mit der früheren Wirklichkeit gleich, als zeigten sie direkt, wie es war [[kuebler18 243]]\nWandel des Ortes\n– Mithilfe von Spuren, Schrift-, Karten- und Bildquellen beschreiben Kinder, wie sich ihr Wohnort verändert hat [[prsu13 55]]\n– Die Leitfrage lautet: Wo und wie verändert sich unser Ort? [[krautter16 121]]\n– In Innenstädten zeigt sich der Wandel an mehr Ketten statt inhabergeführter Läden, verändertem Angebot und leeren Geschäften [[krautter16 118–119]]\n– Im Stadtbild fallen Wachstum und Schrumpfung auf, auch in kleineren Städten und zum Teil in Dörfern [[krautter16 119]]\n– Auch der Verkehr ändert sich, etwa durch neue Radwege oder bessere Angebote bei Bus und Bahn [[krautter16 119]]",
   "lernvoraussetzungen": "Die Kinder können früher und heute unterscheiden und kennen einige Stellen ihres Ortes. Ein Gespräch mit einem fremden Gast vorzubereiten und dabei nachzufragen, ist für viele neu. Arbeiten in Vierergruppen mit verteilten Aufgaben und Notieren in Stichwörtern sind bekannt.",
   "lv": {
    "vw": [
@@ -340,6 +386,154 @@
    "Der Schüler kann im Gespräch mit dem Gast höflich und deutlich die vorbereiteten Fragen stellen.",
    "Der Schüler kann aus dem Erzählten in Stichwörtern eine Veränderung zwischen früher und heute darstellen.",
    "Der Schüler kann an der Erzählwand begründet jede Aussage als erzählt, sichtbar oder noch zu prüfen kennzeichnen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Erinnerungen, ein Platz",
+   "min": 8,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Diese zwei Sätze habe ich mir ausgedacht.“ Liest vor und schreibt an:\nHerr A.: „Auf dem Platz war es immer laut und voll.“\nFrau B.: „Auf dem Platz war es still.“\nFragt: „Kann beides stimmen? Findet zwei Gründe.“\nDann: „Wie hättet ihr unseren Gast fragen müssen, um so etwas zu klären?“",
+   "kinder": "Überlegen zu zweit: verschiedene Tageszeiten, Markttag und Sonntag, verschiedene Jahre, ein Kind empfindet Lärm anders als ein Erwachsener.\nSchlagen Nachfragen vor: „Wann war das?“ „An welchem Tag?“ „Wie alt waren Sie?“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Erzählwand früh hängt. Die Kinder sehen, dass zwei ehrliche Erinnerungen verschieden sein können und dass genaues Nachfragen hilft."
+  },
+  "dida": {
+   "exemplar": "Die eine Stelle mit altem und neuem Bild steht für jeden Ort, an dem sich Läden, Verkehr oder Nutzung geändert haben. An ihr lernen die Kinder, wie man von einem Menschen etwas über früher erfährt und wie weit diese Auskunft reicht.",
+   "gegenwart": "Die Kinder hören zu Hause Sätze wie „Als ich klein war“ und erleben selbst, dass ein Geschäft schließt oder eine Baustelle entsteht. Selten fragen sie nach, meist bleibt es bei dem einen Satz.",
+   "zukunft": "Offene Fragen und Nachfragen brauchen die Kinder bei jeder Befragung, auch bei Umfragen im Sachunterricht. Die Kennzeichen erzählt, sichtbar und zu prüfen bereiten den Umgang mit Quellen in Geschichte und Medien vor.",
+   "struktur": "Veränderung wird erst durch den Vergleich zweier Zeitpunkte sichtbar. Ein Bild hält einen Augenblick fest, ein Mensch erzählt Abläufe, Gründe und Gefühle aus seiner Sicht. Beides ergänzt sich, und je mehr unabhängige Hinweise übereinstimmen, desto sicherer wird eine Aussage.",
+   "zugang": "Zwei Bilder derselben Stelle werfen die Frage auf, was dazwischen geschah und wie es sich dort angefühlt hat. Der Gast ist die Antwort, die kein Buch geben kann, und er kann auf Nachfragen reagieren.",
+   "bildung": "Die Kinder erfahren, dass Menschen in ihrem Ort etwas erlebt haben, das sonst verloren ginge, und dass Zuhören Wissen schafft. Sie erleben sich als Fragende, die eine Erinnerung achten und trotzdem prüfen dürfen.",
+   "reduktion": "Befragt wird nur ein Mensch zu einer Stelle und sechs Alltagsthemen. Politische und belastende Erlebnisse werden nicht gezielt erfragt. „Zeitzeuge“ und „Quelle“ werden nicht vertieft, die drei Zeichen reichen. Eine einzelne Erinnerung gilt nicht für alle, dieser Vorbehalt bleibt als Fragezeichen sichtbar.",
+   "lernaufgabe": "„Was war an dieser Stelle früher anders? Fragt nach, und zeigt dann, was ihr gehört habt, was ihr sehen könnt und was ihr noch prüfen müsst.“ Die Fragen entstehen aus dem Bildvergleich, und die Zeichen verlangen bei jeder Aussage eine eigene Entscheidung.",
+   "methodik": "Die Fragen werden vor dem Besuch geschrieben und geübt, weil ein Gespräch mit 24 Kindern sonst bei wenigen Lauten bleibt. Gefragt wird gruppenweise nach Themen und nicht reihum, damit Nachfragen am selben Gegenstand möglich sind. Die Erzählwand folgt sofort, solange die Antworten frisch sind.",
+   "diff": "Alle fragen mit, halten eine Veränderung fest und kennzeichnen sie. Basis: eine vorbereitete Frage vorlesen, Bild mit einem Wort, Zeichen Mund oder Auge. Erweitert: eigene Frage mit Nachfrage, zwei Sätze, Vergleich mit zweiter Quelle. Die Lehrkraft entscheidet in der Fragenwerkstatt: Wer die Beispielfrage sicher vorliest, formuliert eine eigene.",
+   "schwierig": "Fragen lassen sich mit Ja beantworten: mit „Wie war …?“ umbauen lassen. Die Gruppe liest ihre Frage ab und hört die Antwort nicht: das Zeitkind oder ein zweites Kind stellt die Nachfrage. Eine Aussage des Gastes passt nicht zum Bild: Fragezeichen setzen und nach Jahr oder Anlass fragen, ohne den Gast zu berichtigen.",
+   "momente": "Beim Üben zeigt sich, ob ein Kind eine geschlossene Frage selbst öffnet. Während der Befragung ist zu sehen, ob eine Nachfrage an die Antwort anknüpft oder nur abgelesen wird. An der Erzählwand verrät die Wahl des Zeichens, ob das Kind Gehörtes und Gesehenes auseinanderhält."
+  },
+  "vorher": [
+   {
+    "t": "Gast einladen, der die Stelle seit vielen Jahren kennt; Themen nennen und fragen, worüber er nicht sprechen möchte",
+    "tage": 21
+   },
+   {
+    "t": "Regeln der Schule für Gäste klären und wegen Fotos oder Aufnahmen nachfragen",
+    "tage": 14
+   },
+   {
+    "t": "Altes und neues Bild derselben Stelle besorgen, wenn möglich auch Plan oder Chronikseite",
+    "tage": 10
+   },
+   {
+    "t": "Bogen und Bildkopien vervielfältigen, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Stuhlkreis planen und den Gast für die 33. Minute bitten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Themenkarten mit Beispielfrage",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Einkaufen: „Wo haben Sie als Kind eingekauft?“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schule: „Wie war ein Schultag bei Ihnen?“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schulweg: „Wie sind Sie zur Schule gekommen?“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Spielen: „Was haben Sie draußen gespielt?“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Arbeit: „Wo haben die Leute hier gearbeitet?“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wohnen und Plätze: „Was stand hier früher?“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeitschild und Nachfrage",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Noch 1 Minute",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "„Wann ungefähr war das?“",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zeichen für die Erzählwand",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "erzählt",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "zu sehen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "noch prüfen",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ersatzbericht und Lösung",
+    "art": "text",
+    "text": "Nur wenn der Gast absagt und kein neuer Termin möglich ist. Den Kindern sagen: „Diesen Bericht habe ich mir ausgedacht.“\n\n„Frau Berger erzählt: Als ich acht war, gab es an der Ecke einen kleinen Laden. Die Milch habe ich in einer Kanne geholt. Heute ist dort ein Friseur.“\n\nLösung für die Erzählwand:\nLaden an der Ecke: erzählt, noch prüfen.\nFriseur heute: zu sehen, wenn das neue Bild ihn zeigt."
+   }
   ]
  },
  "blaetter": [
@@ -349,7 +543,8 @@
    "s": {
     "titel": "Wir fragen nach: Wie war es früher bei uns?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -416,8 +611,8 @@
      "anw": "Male, was der Gast erzählt hat. Schreibe ein Wort dazu.",
      "loesung": "Beispiel: ein kleiner Laden mit Theke, darunter „Bäcker“",
      "niveau": 1,
-     "z": 3,
-     "lin": "",
+     "z": 2,
+     "lin": "0",
      "typ": "aufgabe"
     },
     {

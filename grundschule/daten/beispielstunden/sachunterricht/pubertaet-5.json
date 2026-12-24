@@ -1,0 +1,662 @@
+{
+ "thema": "sachunterricht/pubertaet",
+ "titel": "Eben noch gelacht, jetzt knallt die Tür: Gefühle auf Achterbahn",
+ "kurz": "An der erfundenen Figur Toni spielen die Kinder schnelle Stimmungswechsel nach, ordnen sie an einer Achterbahn und erproben Bremsen, die helfen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "sachunterricht/mein-koerper"
+ ],
+ "plan": {
+  "grobziel": "Seelische Veränderungen auf dem Weg zum Erwachsenwerden darstellen und hilfreiche Wege zum Umgang mit starken Gefühlen beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-1",
+    "t": "Fortpflanzung, Wachstum und Veränderung des Menschen in verschiedenen Lebensabschnitten (von Geburt bis Tod) erklären."
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, warum Gefühle manchmal Achterbahn fahren und was dann hilft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Gruppe mit einer Szenenkarte",
+     "mass": "deutlich",
+     "inhalt": "ein Gefühl der erfundenen Figur Toni als Standbild",
+     "op": "darstellen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Haltung und einer Gefühlswortkarte",
+     "erw": "mit zwei Personen und dem Blickwinkel einer zweiten Figur"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Standbild einer anderen Gruppe",
+     "mass": "mit passenden Wörtern",
+     "inhalt": "ein Gefühl und einen Gedanken der Figur",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Wählen einer Gefühlswortkarte",
+     "erw": "mit zwei möglichen Gefühlen und einem Grund"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Achterbahn an der Tafel",
+     "mass": "mit einem Beispiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass schnell wechselnde Gefühle normal sind, aber nicht jedes Verhalten in Ordnung ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Das Gefühl ist okay, aber …“",
+     "erw": "mit dem Unterschied zwischen Gefühl und Verhalten und einem eigenen Beispiel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit einer Bremsenkarte",
+     "mass": "passend",
+     "inhalt": "eine Hilfe für Toni im zweiten Standbild",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Bremse, die die Gruppe zieht",
+     "erw": "mit selbst gewählter Bremse und einem Satz, der nicht verletzt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "verdeckt auf dem eigenen Zettel",
+     "mass": "ehrlich und nur für sich",
+     "inhalt": "etwas, das beim Aufgewühltsein helfen könnte,",
+     "op": "notieren"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen auf der Hilfekarte",
+     "erw": "mit eigenen Worten und einer Person des Vertrauens"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Unsere Regeln für heute",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Erzählen"
+    ],
+    "tz": [],
+    "lehrer": "Sagt: „Heute geht es um Gefühle, die schnell wechseln. Wir sprechen über eine erfundene Figur, nicht über euch.“\nVereinbart mit den Kindern die Regeln vom Regelblatt und hängt sie auf. Fragt: „Was braucht ihr, damit ihr mitmachen könnt?“\nFragt: „Wart ihr schon einmal erst fröhlich und bald darauf wütend? Ihr müsst nichts erzählen.“",
+    "kinder": "Hören zu und wiederholen die Regeln.\nSchlagen eine Ergänzung vor, zum Beispiel „Wir lachen nicht über Standbilder“.\nNicken oder melden sich kurz mit einem Beispiel aus Büchern oder Filmen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Regelblatt"
+     }
+    ],
+    "kommentar": "Die Figur schafft Abstand. So können Kinder über Gefühle sprechen, ohne sich selbst preiszugeben."
+   },
+   {
+    "phase": "Tonis Tag",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Liest die Geschichte von Toni vor und macht nach jeder Station kurz Pause.\nFragt: „Zählt an den Fingern: Wie viele verschiedene Stimmungen hat Toni heute?“\nStellt die Gefühlswörter an die Tafel.",
+    "kinder": "Hören zu und zählen an den Fingern.\nAntworten, zum Beispiel: „Fünf.“ oder „Sechs, am Ende weiß Toni es nicht.“\nSchauen sich die Gefühlswörter an und sagen, welche sie kennen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tonis Tag"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gefühlswörter"
+     }
+    ],
+    "kommentar": "Die Geschichte liefert die Situationen und hält sie bewusst offen: Die Gefühle werden gleich in den Gruppen gedeutet."
+   },
+   {
+    "phase": "Standbilder bauen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet fünf Gruppen (4 oder 5 Kinder). Gibt jeder Gruppe eine Szenenkarte.\nSagt: „Baut ein Bild ohne Bewegung. Eine Person ist Toni. Überlegt: Was fühlt Toni, was denkt Toni?“\nZeigt, wie ein Standbild einfriert. Geht herum und fragt: „Woran sieht man das Gefühl? An den Schultern, am Blick?“",
+    "kinder": "Lesen die Szenenkarte und verteilen die Rollen.\nProben die Haltung und das Gesicht, ohne sich zu berühren, außer alle sind einverstanden.\nSuchen ein Gefühlswort und einen Gedanken für Toni.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Szenenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gefühlswörter"
+     }
+    ],
+    "kommentar": "Mit dem Körper gestalten die Kinder, was Worte schwer fassen. Die Gruppe verhandelt, welches Gefühl passt.",
+    "auftrag": [
+     "14 Minuten",
+     "Baut zu eurer Szene ein Standbild.",
+     "In der Gruppe, eine Person spielt Toni",
+     "Szenenkarte, Gefühlswörter",
+     "Fertig, wenn ihr Gefühl und Gedanken gewählt habt und 10 Zählzeiten still stehen könnt.",
+     "Probt vor der Nachbargruppe.",
+     "Standbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Toni oder eine stille Nebenrolle: Haltung zeigen, ein Gefühlswort wählen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zweite Figur (Mutter, Schwester Lea oder Freundin Nele) und deren Sicht: Was denkt diese Person über Toni?"
+     }
+    ]
+   },
+   {
+    "phase": "Bilder zeigen und deuten",
+    "min": 16,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Standbild",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt die Gruppen in der Reihenfolge der Geschichte auftreten.\nSagt: „Alle zählen bis drei, dann friert das Bild ein.“\nFragt die Zuschauer: „Was fühlt Toni? Was könnte Toni denken?“\nDanach darf die Gruppe verraten, was gemeint war. Andere Deutungen bleiben stehen.",
+    "kinder": "Zeigen ihr Bild.\nBenennen: „Toni ist unsicher.“ „Toni denkt: Alle schauen mich an.“\nVergleichen Deutung und Absicht und sagen, ob mehrere Gefühle passen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Szenenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gefühlswörter"
+     }
+    ],
+    "kommentar": "Wer deutet, muss genau hinsehen. Dass mehrere Deutungen gelten, zeigt: Gefühle kann man von außen nur vermuten."
+   },
+   {
+    "phase": "Die Gefühls-Achterbahn",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Philosophisches Gespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Befestigt ein Seil mit Magneten oder Klebeband als Wellenlinie an der Tafel: oben gut, unten schwer.\nLässt jede Gruppe ihre Szenenkarte mit einer Klammer hoch oder tief hängen und den Platz begründen.\nFragt: „Kann man sagen: Dieses Gefühl ist falsch?“ und dann „Ist auch alles erlaubt, was man im Gefühl tut?“\nSchreibt den Merksatz: Gefühle dürfen da sein. Nicht jedes Verhalten ist okay.",
+    "kinder": "Hängen die Karten an die Linie und begründen.\nÜberlegen: „Das Gefühl kann man nicht verbieten.“ „Aber die Tür knallen ist blöd für die Schwester.“\nSchreiben den Merksatz ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seil, 5 Wäscheklammern, Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Szenenkarten"
+     }
+    ],
+    "kommentar": "Höhe und Tiefe machen die Schwankung sichtbar. Die Trennung von Gefühl und Verhalten ist der Kern der Stunde."
+   },
+   {
+    "phase": "Bremsen für Toni",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erklärt: „Eine Bremse hält die Achterbahn nicht an, sie macht sie langsamer.“\nLegt die Bremsenkarten aus. Jede Gruppe wählt oder zieht eine.\nSagt: „Baut ein zweites Standbild: Was passiert, wenn Toni die Bremse zieht? Dazu ein Satz, den jemand sagt und der nicht verletzt.“\nNach 8 Minuten zeigen die Gruppen, je 2 Minuten. Fragt: „Hilft das? Für wen auch nicht?“",
+    "kinder": "Wählen eine Bremse, zum Beispiel „Ich darf allein sein“, „Ich bewege mich“, „Ich erzähle es jemandem“.\nProben das Bild und den Satz, etwa „Magst du kurz allein sein? Ich warte.“\nZeigen ihr Bild und sagen, was ihnen an der Bremse gefällt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bremsenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Szenenkarten"
+     }
+    ],
+    "kommentar": "Die Kinder erproben Hilfen, statt sie nur zu nennen. Dass eine Bremse nicht für jeden passt, gehört dazu.",
+    "auftrag": [
+     "18 Minuten",
+     "Zeigt, wie eine Bremse Toni helfen kann.",
+     "In derselben Gruppe",
+     "Bremsenkarten, Satzanfang „Magst du …?“",
+     "Fertig, wenn ein Bild mit Bremse und Satz steht.",
+     "Fragt die Zuschauer, ob die Bremse zu Toni passt.",
+     "Zweites Standbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht die Bremsenkarte und spielt Toni beim Ausprobieren der Bremse."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielt die zweite Figur und erfindet den Satz, der nicht verletzt."
+     }
+    ]
+   },
+   {
+    "phase": "Meine Hilfe, nur für mich",
+    "min": 6,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Lehrervortrag"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Teilt die Hilfekarten aus.\nSagt: „Es gibt die Nummer gegen Kummer: 116 111. Ihr könnt dort kostenlos anrufen und müsst euren Namen nicht sagen. Ihr könnt auch zu mir kommen.“\nSagt: „Kreuzt an oder schreibt auf, was euch helfen könnte. Faltet die Karte. Niemand sammelt sie ein.“",
+    "kinder": "Lesen die Karte.\nKreuzen an oder schreiben für sich.\nFalten die Karte und stecken sie ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Hilfekarte"
+     }
+    ],
+    "kommentar": "Der eigene Zettel bleibt privat. So trauen sich auch stille Kinder, ehrlich zu sein.",
+    "auftrag": [
+     "6 Minuten",
+     "Halte für dich fest, was dir helfen könnte.",
+     "Jedes Kind für sich",
+     "Vorschläge auf der Karte",
+     "Fertig, wenn die Karte gefaltet ist.",
+     "Keine: Die Karte bleibt privat.",
+     "Hilfekarte"
+    ]
+   },
+   {
+    "phase": "Reflexion: Ein Satz zum Mitnehmen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt auf die Achterbahn: „Welche Bremse würdet ihr Toni empfehlen?“\nLässt reihum einen Satz sagen, wer mag: „Wenn jemand anders sehr wütend ist, kann ich …“\nZielscheibe: „Ich kann einem anderen helfen, ohne zu verletzen.“\nBedankt sich und bietet ein Gespräch unter vier Augen an.\nStellt die Fragenbox hin: „Fragen ohne Namen dürft ihr hier einwerfen.“",
+    "kinder": "Empfehlen eine Bremse mit Grund.\nSagen: „… ihn kurz allein lassen“, „… später fragen“.\nSetzen den Punkt auf die Zielscheibe.\nWer mag, wirft eine Frage in die Box.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Achterbahn an der Tafel, Zielscheibe, Fragenbox"
+     }
+    ],
+    "kommentar": "Der Blick auf andere führt vom Erklären zum Handeln. Das Gesprächsangebot sorgt für Kinder, die mehr Bedarf haben."
+   }
+  ],
+  "sachanalyse": "Gefühle in der Pubertät\n– Stimmungen können schwanken, plötzliche Ausbrüche der Gefühle gehören dazu [[iqpu]]\n– Gesteuert werden die Veränderungen von Botenstoffen und Hormonen [[gbpu]]\n– Manche Kinder fragen sich, ob bei ihnen alles normal ist [[bioel]]\n– Die Pubertät beginnt bei Mädchen etwa um das 9., bei Jungen um das 11. Lebensjahr, bei manchen früher oder später [[iqpu]]\n– Pickel bekommen fast alle irgendwann [[iqak]]\nHilfe und Rahmen\n– Unter 116 111 erreichen Kinder die Nummer gegen Kummer, anonym und ohne Kosten [[ngk]]\n– Vor persönlichen Gesprächen werden Regeln vereinbart: zuhören, nicht auslachen, nichts weitererzählen [[bzgm29 11]]\n– Fragen ohne Namen lassen sich in eine Box werfen [[bzgm29 12]]",
+  "material": "Regelblatt, 1 Seil (etwa 3 m), 5 Wäscheklammern, Magnete oder Klebeband, Tafel, Kreide, Zielscheibe, 1 Box für Fragen, Stifte",
+  "notizen": "Plan B\n– Ein Kind will nicht spielen: Es wird Spielleitung und zählt die zehn Zählzeiten oder hält die Karte.\n– Die Zeit wird knapp: Bremsen nur in drei Gruppen zeigen, die anderen nennen ihre Bremse.\nErwartete Ergebnisse\n– Mehrere Gefühle passen oft zu einer Szene. Gefühl und Verhalten werden getrennt: Wut ist erlaubt, Schreien und Türknallen verletzen.\nSicherheit und Schutz\n– Gespielt wird nur Toni. Kein Kind muss eigene Erlebnisse erzählen. Jeder darf Stopp sagen.\n– Erzählt ein Kind von Gewalt, Angst oder Selbstverletzung: ruhig zuhören, nicht versprechen, alles geheim zu halten, nach dem Schutzplan handeln.\nOrganisation\n– Stühle vor den Standbildern zur Seite räumen.\n– Offene Fragen aus der Box in einer späteren Stunde beantworten.",
+  "lernvoraussetzungen": "Die Kinder kennen Gefühlswörter wie froh, wütend und traurig, können eine kurze Geschichte verfolgen und in Gruppen etwas planen. Standbilder kennen manche aus dem Deutschunterricht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gefühle mit Wörtern benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen verteilen und eine Haltung halten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "eine Regel beim Gespräch einhalten",
+     "kb": "selbst",
+     "tz": [
+      3,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer so oft die Stimmung wechselt, ist komisch."
+    },
+    {
+     "t": "Wütend sein ist verboten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Haltung und Wortkarte für Kinder, die ungern sprechen",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Sicht und eigener Satz für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Gefühlswörter sichtbar an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Eltern über Thema und Ziel informieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern über Inhalt und Ziel der Stunde informieren",
+    "tage": 14
+   },
+   {
+    "t": "Schutzplan der Schule und Ansprechpersonen für Kinder klären, die belastet sind",
+    "tage": 7
+   },
+   {
+    "t": "Szenen-, Wort-, Bremsen- und Hilfekarten drucken und schneiden, Seil bereitlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Szenenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Am Morgen lobt die Lehrerin Tonis Plakat vor der Klasse.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2. Im Spiegel entdeckt Toni einen großen Pickel auf der Nase.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3. Toni will das Handy behalten, die Mutter nimmt es beim Essen weg.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4. Toni und Freundin Nele lachen so sehr, dass sie kaum Luft bekommen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5. Schwester Lea fragt: „Warum bist du so komisch?“ Toni knallt die Zimmertür zu.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gefühlswörter",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "stolz",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "froh",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "unsicher",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "traurig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wütend",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "genervt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "albern",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "beschämt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "einsam",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "erleichtert",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bremsenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "Ich darf kurz allein sein.",
+      "r": "",
+      "bild": "zeichen:allein"
+     },
+     {
+      "v": "Ich bewege mich, zum Beispiel laufen oder hüpfen.",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Ich erzähle es jemandem, dem ich vertraue.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Ich atme langsam ein und aus und zähle bis zehn.",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tonis Tag",
+    "art": "text",
+    "text": "Toni ist zehn Jahre alt. Am Morgen lobt die Lehrerin Tonis Plakat vor der ganzen Klasse. Toni strahlt und wird ganz groß.\nZu Hause schaut Toni in den Spiegel. Auf der Nase ist ein Pickel. „Alle werden ihn sehen“, denkt Toni und will gar nicht mehr hinaus.\nBeim Essen will Toni schnell noch eine Nachricht schreiben. Die Mutter nimmt das Handy. Toni schreit: „Du verstehst gar nichts!“\nEine Stunde später kommt Nele. Die beiden erzählen und lachen, bis sie sich auf dem Boden kugeln.\nAm Abend fragt Lea, warum Toni so komisch ist. Toni schreit: „Lass mich!“ und knallt die Tür zu. Dann sitzt Toni auf dem Bett und weiß selbst nicht, warum."
+   },
+   {
+    "id": "k5",
+    "name": "Regelblatt",
+    "art": "text",
+    "text": "Unsere Regeln:\n1. Wir hören einander zu.\n2. Niemand wird ausgelacht.\n3. Wir sprechen über Toni, nicht über andere Kinder.\n4. Persönliches wird nicht weitererzählt.\n5. Jeder darf Stopp sagen."
+   },
+   {
+    "id": "k6",
+    "name": "Hilfekarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mir hilft vielleicht:\n☐ allein sein\n☐ mich bewegen\n☐ mit jemandem reden\n☐ langsam atmen\n☐ ______\nKummer-Telefon: 116 111",
+      "r": "",
+      "bild": "",
+      "n": 24
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann in der Gruppe mit einer Szenenkarte deutlich ein Gefühl der erfundenen Figur Toni als Standbild darstellen.",
+   "Der Schüler kann am Standbild einer anderen Gruppe mit passenden Wörtern ein Gefühl und einen Gedanken der Figur benennen.",
+   "Der Schüler kann an der Achterbahn an der Tafel mit einem Beispiel erklären, dass schnell wechselnde Gefühle normal sind, aber nicht jedes Verhalten in Ordnung ist.",
+   "Der Schüler kann mit einer Bremsenkarte passend eine Hilfe für Toni im zweiten Standbild darstellen.",
+   "Der Schüler kann verdeckt auf dem eigenen Zettel ehrlich und nur für sich etwas, das beim Aufgewühltsein helfen könnte, notieren."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Toni hilft Nele",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Erzählt: „Am nächsten Tag ist Nele sehr gereizt und schimpft auf Toni. Toni kennt das Gefühl. Was tut Toni?“\nSagt: „Spielt zu zweit einen kurzen Dialog: ein Satz von Nele, ein Satz von Toni.“\nFragt danach: „Was lässt Nele die Wahl?“",
+   "kinder": "Spielen zu zweit den Dialog.\nProbieren Sätze wie „Willst du reden oder erst allein sein?“\nZwei Paare spielen vor.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Bremsen schnell gezeigt sind. Der Seitenwechsel zeigt, dass dasselbe Gefühl auch die anderen trifft und dass man Hilfe anbietet, ohne sie aufzuzwingen."
+  },
+  "dida": {
+   "exemplar": "Tonis Tag steht für das Auf und Ab, das viele beim Älterwerden erleben: Ein kleiner Anlass löst ein großes Gefühl aus. An fünf Szenen lässt sich untersuchen, was ein Gefühl zeigt, was es auslöst und was man damit tun kann.",
+   "gegenwart": "Drittklässler kennen Streit um Handy oder Spielzeit, Scham wegen des Aussehens und Lachanfälle mit Freunden. Sie werden oft gefragt, warum sie „so komisch“ sind, und wissen dann keine Antwort.",
+   "zukunft": "Wer Gefühl und Verhalten trennt, kann später Konflikte klären und Hilfe suchen, bevor etwas eskaliert. Die Trennung und die Idee der Bremse tragen in den Stunden zur Pubertät und zur seelischen Gesundheit weiter.",
+   "struktur": "Ein Anlass, ein Gedanke, ein Gefühl und ein Verhalten folgen aufeinander. Der Körper verändert sich und Gefühle schwanken stärker, aber das Verhalten bleibt beeinflussbar. Bremsen setzen zwischen Gefühl und Handlung an.",
+   "zugang": "Im Standbild müssen die Kinder sich auf eine Haltung einigen und nicht bloß ein Wort sagen. Dass niemand von sich spielt, sondern immer Toni, macht es möglich, auch peinliche oder wütende Momente zu zeigen.",
+   "bildung": "Die Kinder erfahren, dass starke Gefühle weder Schande noch Ausrede sind. Sie erleben, dass sie selbst etwas tun können und dass auch die Menschen um sie herum von ihrem Verhalten betroffen sind.",
+   "reduktion": "Ausgewählt sind fünf Alltagsszenen und vier Bremsen. Körperliche Veränderungen und die Wirkung von Hormonen werden nur erwähnt, weil die Kinder sie an Toni nicht beobachten können. Seelische Krisen bleiben ausdrücklich außen vor und gehören in ein Gespräch unter vier Augen.",
+   "lernaufgabe": "„Baut ein Standbild: Was fühlt Toni, was denkt Toni? Zeigt dann, wie eine Bremse hilft.“ Die erste Hälfte verlangt, ein Gefühl aus einer Situation zu erschließen, die zweite, eine Hilfe zu erproben und auf andere Menschen zu achten.",
+   "methodik": "Erst gestalten, dann deuten, dann ordnen: Die Zuschauer raten das Gefühl, bevor die Gruppe es verrät, sodass mehrere Deutungen stehen bleiben. Die Achterbahn an der Tafel sammelt die Szenen in einem Bild. Eine Gesprächsrunde über eigene Gefühle wäre kürzer, würde aber Kinder unter Druck setzen.",
+   "diff": "Alle bauen ein Standbild, deuten andere und füllen die Hilfekarte. Basis zeigt eine Haltung und wählt ein Gefühlswort. Erweitert spielt eine zweite Figur und erfindet den Satz, der nicht verletzt. Wer beim Proben nur zuschaut, bekommt die Rolle der Spielleitung mit den Zählzeiten.",
+   "schwierig": "Die Gruppe albert im Standbild: an die Regel erinnern und zehn Zählzeiten still halten lassen. Kinder sagen „Wut ist verboten“: nach Tonis Gefühl und dann nach dem Türknallen fragen. Ein Kind erkennt sich in einer Szene wieder und wird still: nicht ansprechen, nach der Stunde ein Gespräch anbieten.",
+   "momente": "Beim Deuten zeigt sich, ob ein Kind aus der Haltung auf ein Gefühl und einen Gedanken schließt. Am Merksatz wird sichtbar, ob es Gefühl und Verhalten trennt. Bei der Bremse zeigt der gewählte Satz, ob es die Wahl des anderen achtet."
+  }
+ },
+ "blaetter": []
+}

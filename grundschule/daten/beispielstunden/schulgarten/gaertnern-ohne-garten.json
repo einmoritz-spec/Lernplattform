@@ -17,15 +17,15 @@
     "t": "den Lern- und Lebensraum Schule gärtnerisch gestalten (z. B. mit Zimmerpflanzen)"
    }
   },
-  "kinderziel": "Heute bauen wir unseren eigenen kleinen Garten und finden heraus, warum er ein Loch braucht.",
+  "kinderziel": "Heute bauen wir unseren kleinen Garten und finden heraus, warum er unten ein Loch braucht.",
   "zieleMeta": [
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "anhand der zwei Becher",
-     "mass": "in einem Satz",
-     "inhalt": "eine Vermutung zum Gießwasser",
-     "op": "formulieren"
+     "bed": "vor den zwei Bechern",
+     "mass": "in einem Satz oder durch Zeigen",
+     "inhalt": "den Weg des Gießwassers",
+     "op": "vermuten"
     },
     "th": [
      "methode"
@@ -33,8 +33,8 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit dem Satzanfang „Ich vermute, das Wasser …“ und dem Zeigen am Becher",
-     "erw": "mit einer Begründung, was das Loch bewirkt"
+     "basis": "durch Zeigen am Becher, wo das Wasser bleiben wird",
+     "erw": "mit einem Grund, warum es unten herauskommt oder nicht"
     }
    },
    {
@@ -59,9 +59,9 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "mit Hilfe der Pflanzkarte",
+     "bed": "mit den Bildkarten",
      "mass": "in der richtigen Reihenfolge",
-     "inhalt": "eine Getränketüte mit Radieschensamen",
+     "inhalt": "eine Getränketüte mit Radieschen",
      "op": "bepflanzen"
     },
     "th": [
@@ -71,18 +71,18 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit dem Helferkind an der Seite und den Bildern zu jedem Schritt",
-     "erw": "mit dem selbst beschrifteten Schild und der Hilfe für ein anderes Kind"
+     "basis": "Karte für Karte mit dem Partnerkind",
+     "erw": "nach einmaligem Zeigen allein, mit selbst geschriebenem Namen auf dem Schild"
     }
    },
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "am Beispiel der eigenen Pflanztüte",
+     "bed": "an der eigenen Pflanztüte",
      "mass": "mit eigenen Worten",
      "inhalt": "",
      "op": "begründen",
-     "nach": "warum ein Pflanzgefäß Löcher im Boden braucht"
+     "nach": "warum ein Pflanzgefäß unten ein Loch braucht"
     },
     "th": [
      "sach"
@@ -90,14 +90,14 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "mit dem Schnittbild und dem Satz „Ohne Loch steht das Wasser in der Tüte.“",
-     "erw": "mit dem Regen-Fall: warum man trotzdem nachfühlen und gießen muss"
+     "basis": "mit dem Satz „Sonst bleibt das Wasser drin.“ und Zeigen am Loch",
+     "erw": "mit dem Grund, dass die Wurzeln auch Luft brauchen"
     }
    }
   ],
   "phasen": [
    {
-    "phase": "Einstieg",
+    "phase": "Einstieg: Ein Garten ohne Beet?",
     "min": 10,
     "soz": [
      "kl"
@@ -107,32 +107,30 @@
      "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
-    "lehrer": "Stellt eine leere Milchtüte, ein Tütchen Radieschensamen und eine Schale Erde in die Mitte und wartet.\nFragt: „Wir haben hier kein Beet. Kann trotzdem etwas wachsen?“\nSammelt die Ideen und zeigt das Foto der Pflanztüten: „Was siehst du?“\nNennt das Ziel: „Heute bekommt jedes Kind seinen eigenen kleinen Garten.“",
-    "kinder": "Betrachten die Dinge und äußern Ideen, zum Beispiel „Da muss Erde rein“ oder „Man kann die Tüte aufschneiden“.\nBeschreiben das Foto: In alten Milchtüten wachsen Pflanzen.\nSagen, was sie selbst schon einmal gesät haben.",
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt eine leere Getränketüte, ein Tütchen Radieschensamen und eine Schale Erde in die Mitte und wartet.\nFragt: „Wir haben hier kein Beet. Kann trotzdem etwas wachsen?“\nSammelt die Ideen und zeigt das Foto mit Pflanzen in Getränkepackungen: „Was siehst du?“\nSagt das Ziel: „Heute bekommt jedes Kind seinen eigenen kleinen Garten. Und wir gießen ihn so, dass es ihm gut geht.“",
+    "kinder": "Betrachten die Dinge und äußern Ideen, zum Beispiel „Da muss Erde rein“ oder „Man kann die Tüte aufschneiden“.\nBeschreiben das Foto: In alten Packungen wachsen Pflanzen.\nSagen, was sie selbst schon gesät haben.",
     "medien": [
      {
       "typ": "frei",
-      "name": "leere Milchtüte, Samentütchen Radieschen, Schale mit Erde"
-     },
-     {
-      "typ": "frei",
-      "name": "großes Foto: Pflanzen in Getränkepackungen (Themenseite, Abschnitt Ideen)"
+      "name": "leere Getränketüte, Samentütchen Radieschen, Schale mit Erde"
      },
      {
       "typ": "thema",
       "ref": "schulgarten/gaertnern-ohne-garten?abschnitt=ideen",
-      "name": "Ideen der App: Pflanzen in Getränkeverpackungen"
+      "name": "Foto: Pflanzen in Getränkepackungen"
      }
     ],
-    "kommentar": "Der Gegensatz zwischen Müll und Garten weckt Neugier. Das Foto zeigt, dass Gärtnern auch ohne Beet geht [[lkb 69]]."
+    "kommentar": "Der Müll in der Mitte passt nicht zum Wort Garten. Diese Spannung führt zur Frage, was ein Gefäß für Pflanzen können muss."
    },
    {
-    "phase": "Vermuten und Gießen",
-    "min": 17,
+    "phase": "Vermuten und Gießen: Wo bleibt das Wasser?",
+    "min": 12,
     "soz": [
-     "kl",
-     "pa"
+     "pa",
+     "kl"
     ],
     "ort": "Halbkreis",
     "methoden": [
@@ -143,35 +141,19 @@
      1,
      2
     ],
-    "lehrer": "Zeigt zwei gleiche durchsichtige Becher mit gleich viel Erde. In den Boden von Becher 1 sind Löcher gestochen, Becher 2 ist ganz. Beide stehen in einer flachen Schale.\nFragt: „Ich gieße in beide gleich viel Wasser. Wo ist das Wasser danach?“\nLässt vermuten, gießt dann langsam beide Becher.\nFragt: „Was ist bei Becher 1 anders als bei Becher 2?“\nErklärt das Wort: „Steht das Wasser lange in der Erde, sagt man Staunässe. Die Wurzeln brauchen auch Luft.“",
-    "kinder": "Vermuten mit dem Nachbarkind, zum Beispiel „Ich vermute, das Wasser läuft unten raus.“\nBeobachten beide Becher von der Seite.\nBeschreiben: „Bei Becher 1 läuft Wasser in die Schale. Bei Becher 2 bleibt es drin.“\nSprechen das Wort Staunässe nach und zeigen, wo das Wasser stehen bleibt.",
+    "lehrer": "Stellt zwei durchsichtige Becher mit gleich viel Erde auf einen niedrigen Tisch in flache Schalen. Becher 1 hat Löcher, Becher 2 nicht.\nFragt: „Ich gieße in beide gleich viel. Wo ist das Wasser danach?“\nLässt mit dem Nachbarkind vermuten und zeigen, gießt dann langsam beide Becher.\nReicht nach etwa 2 Minuten beide Schalen hoch: „Was ist bei Becher 1 anders als bei Becher 2?“",
+    "kinder": "Vermuten mit dem Nachbarkind, zum Beispiel „Ich glaube, unten läuft es raus.“\nSchauen von der Seite zu.\nBeschreiben: „Bei dem mit Loch ist Wasser in der Schale. Bei dem anderen bleibt es drin.“\nZeigen, wo das Wasser stehen bleibt.",
     "medien": [
      {
       "typ": "frei",
-      "name": "zwei durchsichtige Becher (einer mit Löchern), Erde, Messbecher mit Wasser, zwei flache Schalen"
+      "name": "2 durchsichtige Becher (einer mit Löchern), Erde, Messbecher mit Wasser, 2 flache Schalen"
      }
     ],
-    "kommentar": "Der direkte Vergleich macht das Loch als Ursache sichtbar, ohne viele Worte. Nur das Loch ist verschieden, alles andere ist gleich."
+    "kommentar": "Nur das Loch ist verschieden, alles andere ist gleich. So können schon Erstklässler den Unterschied dem Loch zuschreiben."
    },
    {
-    "phase": "Bewegungspause",
-    "min": 5,
-    "soz": [
-     "kl"
-    ],
-    "ort": "am Platz",
-    "methoden": [
-     "Bewegungspause"
-    ],
-    "tz": [],
-    "lehrer": "Erzählt: „Du bist eine Wurzel. Du wächst in lockerer Erde, dann kommt viel Wasser und bleibt stehen.“",
-    "kinder": "Strecken Arme und Beine als Wurzeln aus, halten bei „viel Wasser“ kurz still und schütteln sich, wenn das Wasser abläuft.",
-    "medien": [],
-    "kommentar": "Die Pause lockert und verankert, dass Wurzeln Platz und Luft brauchen."
-   },
-   {
-    "phase": "Pflanztüte bauen",
-    "min": 30,
+    "phase": "Pflanztüte Teil 1: Loch, Holz, Erde",
+    "min": 12,
     "soz": [
      "ea",
      "pa"
@@ -184,41 +166,124 @@
     "tz": [
      3
     ],
-    "lehrer": "Macht die Schritte einmal langsam vor und hängt die Bildkarten dazu auf.\nTeilt jedem Kind eine vorbereitete Tüte mit Löchern aus und bittet: „Zeig mir zuerst deine Löcher.“\nHilft beim Einfüllen und fragt: „Wie tief kommt der Samen? Etwa so tief, wie dein Fingernagel lang ist, rund 1 Zentimeter.“",
-    "kinder": "Prüfen die Löcher im Boden.\nFüllen eine Handvoll Holzhäcksel ein, dann Erde bis kurz unter den Rand, und drücken sie leicht an.\nStecken drei Radieschensamen etwa 1 cm tief und decken sie zu.\nGießen über der Schale, bis unten Wasser herausläuft.\nSchreiben oder malen ihren Namen auf das Schild.",
+    "lehrer": "Legt die Pflanzkarten Loch, Holz und Erde groß in die Mitte und macht die drei Schritte langsam vor.\nVerteilt die Tüten und bittet: „Zeig deinem Partnerkind zuerst deine Löcher.“\nHilft beim Einfüllen und fragt: „Wozu ist das Loch da?“",
+    "kinder": "Schauen durch ihre Löcher.\nFüllen eine Handvoll Holzhäcksel ein.\nFüllen Erde bis zwei Finger breit unter den Rand und drücken sie leicht an.\nSagen: „Damit das Wasser raus kann.“",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pflanzkarten"
      },
      {
       "typ": "frei",
-      "name": "je Kind: Getränkekarton (oben offen, Löcher im Boden), Holzhäcksel, torffreie Erde, drei Radieschensamen, Schild"
-     },
-     {
-      "typ": "frei",
-      "name": "Gießkanne, flache Schalen, Schaufeln, Tischunterlage, Lappen"
-     },
-     {
-      "typ": "werkz",
-      "ref": "timer",
-      "name": "Timer"
+      "name": "je Kind eine vorbereitete Getränketüte; je Tisch Schale mit Holzhäckseln, Wanne mit Erde, 2 Schaufeln, Unterlage"
      }
     ],
-    "kommentar": "Jedes Kind baut ein eigenes Gefäß und ist später für seine Pflanzen verantwortlich. Die Reihenfolge folgt dem Vorgehen beim Bepflanzen: Löcher, Drainage, Erde, gründlich wässern [[lkb 74]]. In ein sehr kleines Gefäß passen zwei Radieschen [[lkb 70]].",
+    "kommentar": "Jedes Kind baut ein eigenes Gefäß und prüft zuerst das Loch, auf das es später ankommt. Drei Schritte sind für diese Klasse überschaubar.",
     "auftrag": [
-     "25 Minuten",
-     "Baue deine Pflanztüte Schritt für Schritt und gieße sie.",
-     "Allein, ein Partnerkind hilft beim Halten",
-     "Bildkarten an der Tafel, Pflanzkarte auf dem Blatt",
-     "Fertig, wenn alle Kästchen auf der Pflanzkarte angekreuzt sind.",
-     "Dein Partnerkind schaut: Kommt unten Wasser heraus?",
-     "Pflanztüte mit Radieschen"
+     "12 Minuten",
+     "Baue deine Tüte: Loch, Holz, Erde.",
+     "Allein, das Partnerkind hält die Tüte",
+     "Pflanzkarten mit Bild auf dem Tisch",
+     "Fertig, wenn die Erde zwei Finger unter dem Rand ist.",
+     "Partnerkind hält zwei Finger an den Rand.",
+     "Pflanztüte Teil 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt jede Pflanzkarte erst neben die Tüte und dreht sie um, wenn der Schritt geschafft ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt nach dem ersten Zeigen ohne Karten und erklärt dem Partnerkind, was das Holz unten soll: Es lässt Wasser durch."
+     }
     ]
    },
    {
-    "phase": "Sicherung",
-    "min": 20,
+    "phase": "Bewegungspause: Wurzeln",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erzählt: „Du bist eine Wurzel. Du wächst durch lockere Erde. Da kommt viel Wasser und bleibt stehen. Nun kommt ein Loch, das Wasser läuft ab.“",
+    "kinder": "Strecken Arme und Beine als Wurzeln aus.\nHalten bei „Wasser bleibt stehen“ die Luft kurz an und werden ganz still.\nAtmen beim Ablaufen aus und strecken sich weiter.",
+    "medien": [],
+    "kommentar": "Das Anhalten und Ausatmen spielt nach, dass Wurzeln Luft brauchen. Darauf kann die Begründung später zurückgreifen."
+   },
+   {
+    "phase": "Pflanztüte Teil 2: Samen, Wasser, Schild",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt die Karten Samen, Wasser, Schild.\nSagt: „Der Samen kommt so tief, wie dein Fingernagel lang ist.“ Zeigt 1 Zentimeter.\nGibt jedem Kind drei Samen in die Hand.\nFragt beim Gießen: „Was siehst du unter deiner Tüte?“",
+    "kinder": "Drücken drei kleine Löcher in die Erde, legen je einen Samen hinein und decken zu.\nGießen langsam in der Schale, bis unten Wasser herauskommt.\nSchreiben oder malen ihren Namen auf das Schild und stecken es hinein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pflanzkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Radieschensamen, 6 kleine Gießkannen, je Kind eine flache Schale, Schild und Stift"
+     }
+    ],
+    "kommentar": "Das Wasser in der eigenen Schale wiederholt den Versuch am eigenen Gefäß. Drei Samen sichern, dass wahrscheinlich jedes Kind etwas keimen sieht.",
+    "auftrag": [
+     "12 Minuten",
+     "Säe drei Samen, gieße und stecke dein Schild.",
+     "Allein, das Partnerkind hält die Tüte",
+     "Pflanzkarten mit Bild",
+     "Fertig, wenn Wasser in der Schale steht und das Schild steckt.",
+     "Partnerkind schaut in die Schale.",
+     "Fertige Pflanztüte"
+    ]
+   },
+   {
+    "phase": "Aufräumen und abtropfen",
+    "min": 7,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt Aufräumdienste je Tisch: Erde fegen, Schaufeln, Lappen, Schalen.\nSagt: „Nach 5 Minuten schütten wir das Wasser aus der Schale. Warum wohl?“\nAlle waschen die Hände.",
+    "kinder": "Räumen ihren Tisch auf.\nSchütten das Wasser aus der Schale in den Eimer.\nAntworten: „Sonst steht die Tüte im Wasser.“\nWaschen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Eimer für Restwasser, Handfeger, Lappen"
+     }
+    ],
+    "kommentar": "Das Ausschütten überträgt den Versuch: Auch eine Schale voll Wasser lässt das Wasser nicht fort."
+   },
+   {
+    "phase": "Sicherung: In meine Tüte hineingeschaut",
+    "min": 12,
     "soz": [
      "kl",
      "ea"
@@ -231,12 +296,52 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt das Schnittbild groß und fragt: „Was liegt ganz unten? Was darüber? Wo ist das Loch?“\nBeschriftet gemeinsam an der Tafel.\nFragt: „Warum braucht deine Tüte ein Loch?“\nStellt die Sternaufgaben vor und liest sie vor.",
-    "kinder": "Nennen Samen, Erde, Holz und Loch und zeigen sie an ihrer Tüte.\nErklären: „Damit das Wasser herauslaufen kann. Die Wurzeln brauchen Luft.“\nBeschriften das Schnittbild und lösen mindestens eine Sternaufgabe.",
+    "lehrer": "Zeichnet oder hängt das Schnittbild groß auf und fragt: „Was liegt ganz unten? Was darüber? Wo ist das Loch?“\nBeschriftet gemeinsam: Samen, Erde, Holz, Loch.\nFragt: „Warum braucht deine Tüte ein Loch?“\nVerteilt das Blatt und zeigt Aufgabe für Aufgabe.",
+    "kinder": "Nennen Samen, Erde, Holz und Loch und zeigen sie an ihrer Tüte.\nErklären: „Damit das Wasser raus kann. Die Wurzeln brauchen Luft.“\nSchreiben die Wörter an das Schnittbild.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen und Tafelbild"
+     }
+    ],
+    "kommentar": "Das Schnittbild ordnet, was die Hände gerade getan haben. Wer die Wörter nur abschreibt, zeigt sie zusätzlich an der eigenen Tüte.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt die Wörter von der Tafel ab und zeigt jedes an der eigenen Tüte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt dem Partnerkind, was ohne Loch in der Tüte passieren würde und was das für die Wurzeln heißt."
+     }
+    ]
+   },
+   {
+    "phase": "Fühlprobe: Wann braucht die Tüte Wasser?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt jedem Tisch drei Becher mit trockener, feuchter und nasser Erde hin, dazu die Fühlkarten.\nSagt: „Fühlt mit dem Finger. Welche Karte gehört zu welchem Becher? Welche Erde braucht Wasser?“\nVerteilt das Gießblatt und zeigt, wo man ankreuzt.\nFragt: „Draußen hat es geregnet. Fühlst du trotzdem?“",
+    "kinder": "Stecken nacheinander einen Finger in jeden Becher.\nLegen die Karten trocken, feucht, nass dazu.\nSagen: „Nur die trockene braucht Wasser.“\nÜberlegen zum Regen: „Ja, in die kleine Tüte kommt wenig.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fühlkarten"
      },
      {
       "typ": "blatt",
@@ -244,13 +349,22 @@
      },
      {
       "typ": "frei",
-      "name": "Schnittbild groß an der Tafel"
+      "name": "je Tisch 3 Becher mit trockener, feuchter und nasser Erde, Tuch für die Finger"
      }
     ],
-    "kommentar": "Das Schnittbild ordnet, was die Kinder gerade mit den Händen getan haben. Die Frage nach dem Warum verbindet Handlung und Einsicht."
+    "kommentar": "Ohne Fühlen gießen Kinder leicht jeden Tag. Die drei Becher geben dem Finger einen Vergleich, den sie am Fensterbrett brauchen.",
+    "auftrag": [
+     "12 Minuten",
+     "Fühle drei Becher und lege die Karten dazu.",
+     "Zu viert am Tisch",
+     "Fühlkarten mit Bild",
+     "Fertig, wenn jedes Kind alle drei gefühlt hat.",
+     "Die Lehrkraft fühlt mit jeder Gruppe nach.",
+     "Sortierte Fühlkarten und Gießblatt"
+    ]
    },
    {
-    "phase": "Reflexion",
+    "phase": "Reflexion: Unser Garten zieht ein",
     "min": 8,
     "soz": [
      "kl"
@@ -263,25 +377,21 @@
     "tz": [
      4
     ],
-    "lehrer": "Fragt: „Kann nun etwas wachsen ohne Beet? Und warum hat deine Tüte ein Loch?“\nLässt mit dem Daumen zeigen: „Ich weiß, wie ich morgen nach meiner Tüte schaue.“\nZeigt die Fensterbank und das Gießblatt: „Ab morgen fühlst du mit dem Finger nach.“",
-    "kinder": "Antworten in einem Satz und zeigen ihre Tüte.\nSchätzen sich mit dem Daumen ein.\nLassen die Tüten abtropfen, stellen sie in die flachen Schalen auf die Fensterbank und schütten Wasser aus, das in der Schale steht.",
+    "lehrer": "Zeigt die Getränketüte vom Anfang und eine bepflanzte Tüte: „Kann etwas wachsen ohne Beet?“\nFragt: „Warum hat deine Tüte unten ein Loch?“\nDaumenprobe: „Ich weiß, wie ich morgen nachfühle.“\nStellt mit den Kindern die Tüten in flachen Schalen auf die Fensterbank.",
+    "kinder": "Antworten in einem Satz und zeigen ihr Loch.\nSchätzen sich mit dem Daumen ein.\nStellen die abgetropfte Tüte an ihren Platz.",
     "medien": [
-     {
-      "typ": "blatt",
-      "ref": "b2"
-     },
      {
       "typ": "frei",
       "name": "Fensterbank mit flachen Schalen"
      }
     ],
-    "kommentar": "Die Frage vom Anfang wird beantwortet. Der Ausblick gibt den Kindern eine Aufgabe, die sie in den nächsten Wochen selbst erfüllen können."
+    "kommentar": "Die Ausgangsfrage wird mit dem eigenen Gefäß beantwortet. Der Platz auf der Fensterbank macht daraus eine Aufgabe für die nächsten Wochen."
    }
   ],
-  "material": "Für jedes Kind: ein sauberer Getränkekarton, oben offen, mit drei bis vier Löchern im Boden (vorher von der Lehrkraft gestochen), eine Handvoll Holzhäcksel, torffreie Erde, drei Radieschensamen, Schild, Stift, flache Schale\nFür die Vorführung: zwei gleiche durchsichtige Becher (einer mit Löchern), Erde, Messbecher, Wasser, zwei flache Schalen\nDazu: kleine Schaufeln, Gießkannen, Unterlagen, Lappen, Bildkarten mit den Pflanzschritten, Foto der Pflanztüten, Arbeitsblätter, großes Schnittbild der Pflanztüte für die Tafel, Timer\nZeitpunkt: ab März, auf einer hellen Fensterbank",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine einzige Einsicht: Ein Pflanzgefäß braucht unten Löcher, damit überflüssiges Wasser ablaufen kann.\n– Gärtnern geht auch ohne Beet. Die Kinder bauen ein Gefäß selbst und pflegen es.\n– Drei Samen statt zwei, falls einer nicht keimt. Später bleiben höchstens zwei Pflanzen stehen.\n\nDifferenzierung\n– Basis: Pflanzkarte mit Bildkarten, Partnerkind, Sternaufgabe 1 zum Malen.\n– Erweitert: Schild selbst schreiben, helfen, Sternaufgaben 2 und 3, Regen-Fall begründen.\n– Sprache: Wörter Samen, Erde, Holz, Loch, gießen und Wasser hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Schild erst in der nächsten Stunde, in der Sicherung nur Sternaufgabe 1.\n\nSicherheit\n– Löcher und Schnitt an der Tüte macht die Lehrkraft vorher, Kinder stechen nicht selbst.\n– Nur unbehandeltes Saatgut, torffreie Erde. Nach dem Pflanzen Hände waschen.\n– Nach dem Gießen Wasser aus den Schalen schütten, damit die Tüten nicht darin stehen.\n– Verschüttetes Wasser sofort aufwischen. Allergien gegen Erde oder Pflanzen vorher erfragen.",
-  "sachanalyse": "Gärtnern ohne Beet\n– Gärtnern ohne Garten ist im Prinzip an jeder Schule möglich [[lkb 69]]\n– Es kann auf der Fensterbank im Klassenzimmer beginnen, zum Beispiel mit Basilikum, Bohnen oder Gurken [[lkbm 2.1]]\n– Als sehr kleine Gefäße unter 3 Litern (XS) eignen sich Milchtüte, Dose oder Getränkekarton, darin wachsen zum Beispiel 2 Radieschen [[lkb 70]]\nDas Gefäß richtig bepflanzen\n– Zuerst wird geprüft, ob das Gefäß am Boden genug Öffnungen für den Wasserablauf hat [[lkb 74]]\n– Die meisten Pflanzen vertragen keine Staunässe, ihre Wurzeln brauchen gute Belüftung [[lkb 74]]\n– Unten kommt zur Drainage eine wasserdurchlässige Schicht, zum Beispiel Holzhäcksel [[lkb 74]]\n– Nach dem Befüllen wird ausgiebig gewässert, bis unten Wasser herausläuft [[lkb 74]]\nSäen und Pflegen\n– Radieschen heißen auch „Monatsrettiche“, weil sie etwa einen Monat zum Wachsen brauchen [[lkbm 2.3]]\n– Die Samen werden etwa 1 cm tief gesteckt [[lkbm 2.3]]\n– Auch nach Regen muss man gießen, weil die kleine Oberfläche eines Gefäßes wenig Wasser abbekommt [[lkb 75]]\n– Töpfe in Schalen mit Wasser zu stellen hilft nicht, die Wurzeln bekommen Sauerstoffmangel [[lkb 76]]",
-  "lernvoraussetzungen": "Die Kinder kennen Pflanzen aus dem Alltag und haben schon einmal gegossen. Dass Wurzeln auch Luft brauchen und dass Wasser im Gefäß ablaufen muss, ist für viele neu. Das Arbeiten mit Erde und Wasser nach Bildkarten wird in dieser Stunde angeleitet.",
+  "material": "Je Kind: 1 Getränkekarton (1 l, oben offen, 3 bis 4 Löcher), 1 flache Schale, 3 Radieschensamen (unbehandelt), 1 Schild, Stift\nJe Tisch (6): Wanne torffreie Erde, Schale Holzhäcksel, 2 Schaufeln, 1 kleine Gießkanne, Unterlage, Lappen, 3 Becher Fühlerde\nVorführung: 2 durchsichtige Becher (einer mit Löchern), Messbecher, Wasser, 2 flache Schalen; Schale mit Erde, Samentütchen, leere Tüte\nReserve: Sieb, Schüssel, Blumentopf, Eimer, Gummistiefel\nEimer für Restwasser, Handfeger, Timer, Schnittbild für die Tafel",
+  "notizen": "Plan B\n– Man sieht das Wasser im Becher ohne Loch nicht: Die Schale daneben zeigt den Unterschied. Zur Not beide Becher mit Kies statt Erde füllen.\n– Zeit knapp: Die Fühlprobe wandert zum ersten Gießtag, Gießblatt dort austeilen.\nErwartetes Ergebnis\n– Nach einigen Tagen keimen die Radieschen. In der warmen Klasse werden sie schnell lang und dünn. Darum hell stellen und ab April tagsüber nach draußen.\n– Nach dem Keimen höchstens zwei Pflanzen stehen lassen. Ob Knollen wachsen, ist in einer so kleinen Tüte nicht sicher.\nSicherheit\n– Löcher und Schnitte macht nur die Lehrkraft, scharfe Kanten abkleben.\n– Nichts in den Mund, Hände waschen. Verschüttetes Wasser sofort wischen.\nOrganisation\n– Zwei Kinder je Woche schauen, ob Wasser in den Schalen steht.",
+  "sachanalyse": "Das Gefäß richtig bepflanzen\n– Zuerst wird geprüft, ob das Gefäß am Boden genug Öffnungen für den Wasserablauf hat [[lkb 74]]\n– Die meisten Pflanzen vertragen keine Staunässe, ihre Wurzeln brauchen gute Belüftung [[lkb 74]]\n– Unten kommt zur Drainage und Durchlüftung eine wasserdurchlässige Schicht, zum Beispiel Holzhäcksel [[lkb 74]]\n– Nach dem Befüllen wird ausgiebig gewässert, bis unten Wasser herausläuft [[lkb 74]]\nGärtnern ohne Beet\n– Gärtnern ohne Garten ist im Prinzip an jeder Schule möglich [[lkb 69]]\n– Es kann auf der Fensterbank im Klassenzimmer beginnen, zum Beispiel mit Basilikum, Bohnen oder Gurken [[lkbm 2.1]]\n– Als sehr kleine Gefäße unter 3 Litern (XS) eignen sich Milchtüte, Dose oder Getränkekarton, darin wachsen zum Beispiel 2 Radieschen [[lkb 70]]\nSäen und Pflegen\n– Radieschen heißen auch „Monatsrettiche“, weil sie etwa einen Monat zum Wachsen brauchen [[lkbm 2.3]]\n– Die Samen werden etwa 1 cm tief gesteckt [[lkbm 2.3]]\n– Auch nach Regen muss man gießen, weil die kleine Oberfläche eines Gefäßes wenig Wasser abbekommt [[lkb 75]]\n– Töpfe in Schalen mit Wasser zu stellen hilft nicht, die Wurzeln bekommen Sauerstoffmangel [[lkb 76]]",
+  "lernvoraussetzungen": "Die Kinder kennen Pflanzen aus dem Alltag und haben schon einmal gegossen. Dass Wurzeln auch Luft brauchen und Wasser aus dem Gefäß ablaufen muss, ist für viele neu. Lesen ist nicht nötig, die Schritte liegen als Bildkarten bereit.",
   "lv": {
    "vw": [
     {
@@ -351,116 +461,226 @@
    "erT": ""
   },
   "ziele": [
-   "Die Schülerinnen und Schüler können anhand der zwei Becher in einem Satz eine Vermutung zum Gießwasser formulieren.",
+   "Die Schülerinnen und Schüler können vor den zwei Bechern in einem Satz oder durch Zeigen den Weg des Gießwassers vermuten.",
    "Die Schülerinnen und Schüler können beim Gießen der zwei Becher genau den Unterschied zwischen dem Becher mit Loch und dem Becher ohne Loch beschreiben.",
-   "Die Schülerinnen und Schüler können mit Hilfe der Pflanzkarte in der richtigen Reihenfolge eine Getränketüte mit Radieschensamen bepflanzen.",
-   "Die Schülerinnen und Schüler können am Beispiel der eigenen Pflanztüte mit eigenen Worten begründen, warum ein Pflanzgefäß Löcher im Boden braucht."
-  ]
+   "Die Schülerinnen und Schüler können mit den Bildkarten in der richtigen Reihenfolge eine Getränketüte mit Radieschen bepflanzen.",
+   "Die Schülerinnen und Schüler können an der eigenen Pflanztüte mit eigenen Worten begründen, warum ein Pflanzgefäß unten ein Loch braucht."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Pflanzkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "Loch",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Holz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='34' width='22' height='12' rx='2' transform='rotate(-18 17 40)'/><rect x='34' y='30' width='22' height='12' rx='2' transform='rotate(22 45 36)'/><rect x='20' y='46' width='22' height='12' rx='2' transform='rotate(6 31 52)'/><rect x='22' y='12' width='22' height='12' rx='2' transform='rotate(35 33 18)'/></svg>"
+     },
+     {
+      "v": "Erde",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 52 Q20 14 32 14 Q44 14 60 52 Z'/><path d='M22 42h1M34 30h1M42 44h1M30 46h1M28 32h1' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "Samen",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Wasser",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Schild",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fühlkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "trocken",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "feucht",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "nass",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen und Tafelbild",
+    "art": "text",
+    "text": "Gießversuch:\nBecher mit Loch: Wasser läuft unten heraus.\nBecher ohne Loch: Wasser bleibt unten stehen.\n\nSchnittbild von oben nach unten: Samen, Erde, Holz, Loch.\n\nFühlprobe:\ntrocken: Krümel fallen vom Finger. Gießen.\nfeucht: Finger fühlt kühl, etwas Erde klebt. Nicht gießen.\nnass: Wasser glänzt, Finger wird nass. Nicht gießen, Wasser ablaufen lassen.\n\nTafelsatz: Das Loch lässt das Wasser raus."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Elternbrief: je Kind einen sauberen Getränkekarton (1 Liter) mitbringen, 6 Ersatzkartons sammeln",
+    "tage": 14
+   },
+   {
+    "t": "Unbehandelte Radieschensamen, torffreie Erde (etwa 20 Liter), Holzhäcksel und Holzschilder besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Allergien gegen Erde, Pflanzen oder Holz bei den Familien erfragen",
+    "tage": 7
+   },
+   {
+    "t": "Gießversuch ausprobieren: Becher halb mit leicht feuchter Erde, mehrere 5-mm-Löcher, so viel Wasser, dass es nach etwa 2 Minuten unten herausläuft und im anderen Becher sichtbar steht",
+    "tage": 3
+   },
+   {
+    "t": "In jede Getränketüte oben den Deckel abschneiden und unten 3 bis 4 Löcher stechen",
+    "tage": 1
+   },
+   {
+    "t": "Pflanzkarten und Fühlkarten drucken und schneiden, Arbeitsblätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Je Tischgruppe 3 Becher mit trockener, feuchter und nasser Erde füllen und Tische abdecken",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Braucht dieses Gefäß ein Loch?",
+   "min": 7,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Zeigt nacheinander Sieb, Schüssel, Blumentopf mit Loch, Eimer, altes Gummistiefelchen.\nFragt jedes Mal: „Schon ein Loch, braucht ein Loch oder hält gar keine Erde?“\nHält beim Sieb inne: „Hier läuft alles raus. Auch die Erde. Was hilft?“",
+   "kinder": "Zeigen mit den Händen: Daumen hoch für „hat ein Loch“, Faust für „braucht eins“.\nBegründen an zwei Gefäßen mit „damit“ oder „sonst“.\nSchlagen für das Sieb vor: „ein Stück Stoff oder Pappe hineinlegen“.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Sieb, Schüssel, Blumentopf, Eimer, Gummistiefel"
+    }
+   ],
+   "kommentar": "Sie lohnt sich, wenn das Fühlen schnell ging. Die Kinder wenden die Begründung auf fremde Gefäße an und merken, dass das Loch Wasser hinauslassen und die Erde halten soll."
+  },
+  "dida": {
+   "exemplar": "An der Getränketüte lernen die Kinder eine Regel, die für jedes Pflanzgefäß gilt: Überschüssiges Wasser muss unten hinaus. Wer das am durchsichtigen Becher gesehen und an der eigenen Tüte geprüft hat, kann auch Eimer, Kiste oder Stiefel beurteilen. Das Radieschen liefert dazu den Ernstfall, weil danach wirklich gegossen werden muss.",
+   "gegenwart": "Sechsjährige gießen gern und oft reichlich, weil Gießen für sie Kümmern bedeutet. Zu Hause sehen sie Blumentöpfe auf Untersetzern, in denen Wasser steht. Die leere Getränketüte kennen sie vom Frühstück und erleben, dass daraus ihr eigener Garten wird.",
+   "zukunft": "Beim Kartoffeleimer, beim Balkonkasten und bei Zimmerpflanzen kommt dieselbe Frage nach Ablauf und Staunässe wieder. Später unterscheiden die Kinder Gefäße nach ihrer Größe und planen, wie oft gegossen wird. Das Fühlen mit dem Finger bleibt die einfachste Prüfung vor jedem Gießen.",
+   "struktur": "Gefäß, Erde, Wasser und Wurzel hängen zusammen. Wasser sickert durch die Erde nach unten. Gibt es ein Loch, läuft der Überschuss ab und in der Erde bleibt Platz für Luft. Ohne Loch sammelt sich das Wasser unten und die Wurzeln bekommen zu wenig Luft. Die Holzschicht hält den Ablauf frei.",
+   "zugang": "Fragwürdig wird die Sache durch den Widerspruch: Ein Loch macht Behälter sonst unbrauchbar, hier muss eines hinein. Zwei Becher zeigen den Unterschied sichtbar und ohne Lesen. Danach wird dieselbe Beobachtung an der eigenen Tüte wiederholt.",
+   "bildung": "Die Kinder erfahren, dass eine Pflanze im Gefäß ganz auf den Menschen angewiesen ist, der es baut und gießt. Gut gemeint ist nicht immer gut, denn auch zu viel Wasser schadet. Sie erleben außerdem, dass man aus einer weggeworfenen Packung etwas Lebendiges machen kann.",
+   "reduktion": "Behandelt wird nur der Wasserablauf, ergänzt um die Fühlprobe als Regel fürs Gießen. Dünger, Gefäßgrößen, Licht und Keimbedingungen bleiben weg. „Die Wurzeln brauchen Luft“ vereinfacht die Wurzelatmung und ist richtig, weil in nasser Erde tatsächlich die Luft fehlt. Das Wort Staunässe nennt die Lehrkraft höchstens nebenbei.",
+   "lernaufgabe": "„Baue deiner Pflanze eine Tüte, in der sie nicht ertrinkt, und sag, warum sie unten ein Loch hat.“ Die Aufgabe zwingt dazu, das Loch zu prüfen, den Versuch auf die eigene Tüte zu übertragen und eine Begründung zu finden. Die Kinder handeln an einem Gefäß, für das sie danach selbst sorgen.",
+   "methodik": "Erst vermuten, dann gießen: So hat jedes Kind eine Erwartung, die der Becher bestätigt oder widerlegt. Das Bauen ist in zwei Teile zerlegt, weil sechs Schritte am Stück für Schulanfänger zu viel sind. Bildkarten statt einer geschriebenen Anleitung, damit niemand lesen muss. Ein bloßes Vormachen an einer Tüte für alle wäre schneller, dann fehlte aber jedem Kind die eigene Verantwortung.",
+   "diff": "Alle prüfen die Löcher, bauen eine Tüte, säen und fühlen die drei Becher. Die Basis hat die Pflanzkarten zum Umdrehen neben sich und schreibt am Schnittbild ab. Die Erweiterung arbeitet ohne Karten und erklärt, was ohne Loch passiert. Entscheidend ist nach Teil 1, ob ein Kind die drei Schritte ohne Nachfragen geschafft hat.",
+   "schwierig": "Manche Kinder halten das Loch für einen Schaden und wollen es zukleben. Dann gießt man eine Probe über der Schale und fragt, wohin das Wasser ohne Loch ginge. Erde landet auf dem Tisch, darum steht jede Tüte beim Füllen in ihrer Schale. Manche gießen, bis die Samen aufschwimmen, deshalb gibt die Lehrkraft die Gießkanne mit wenig Wasser aus.",
+   "momente": "Beim Gießversuch zeigt sich, wer den Unterschied auf das Loch bezieht oder nur sagt, ein Becher sei nasser. Beim ersten Bauschritt zeigt sich, ob ein Kind die Löcher von selbst prüft. In der Fühlprobe verrät die Antwort auf „Welche braucht Wasser?“, ob feucht schon als genug gilt."
+  }
  },
  "blaetter": [
   {
    "id": "b1",
-   "name": "Pflanzkarte und Schnittbild: Meine Pflanztüte",
+   "name": "Schnittbild: Meine Pflanztüte",
    "s": {
     "titel": "Meine Pflanztüte",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
-     "zellen": [
-      [
-       "Schritt",
-       "Das mache ich",
-       "fertig"
-      ],
-      [
-       "1",
-       "Ich sehe die Löcher unten.",
-       "☐"
-      ],
-      [
-       "2",
-       "Ich fülle Holz ein.",
-       "☐"
-      ],
-      [
-       "3",
-       "Ich fülle Erde ein.",
-       "☐"
-      ],
-      [
-       "4",
-       "Ich stecke 3 Samen.",
-       "☐"
-      ],
-      [
-       "5",
-       "Ich gieße, bis unten Wasser kommt.",
-       "☐"
-      ]
-     ],
-     "zl": 6,
-     "sp": 3,
-     "kopf": true,
-     "zh": 11,
-     "align": "links",
-     "breiten": "inhalt",
-     "linien": "alle",
-     "farbe": "gruen",
-     "typ": "tabelle"
-    },
-    {
-     "anw": "So sieht es in der Tüte aus. Schreibe die Wörter an die Linien.",
+     "anw": "So sieht es in deiner Tüte aus. Schreibe die Wörter dazu.",
      "bildart": "eigen",
      "pkte": "Samen | 35 | 29\nErde | 68 | 55\nHolz | 30 | 87\nLoch | 50 | 92.5",
      "modus": "wort",
      "ratio": 0.75,
      "typ": "beschriften",
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20400%22%20width%3D%22300%22%20height%3D%22400%22%3E%3Cpath%20d%3D%22M55%2030%20L245%2030%20L245%20370%20L55%20370%20Z%22%20fill%3D%22%23ffffff%22/%3E%3Crect%20x%3D%2257%22%20y%3D%22100%22%20width%3D%22186%22%20height%3D%22225%22%20fill%3D%22%238a6240%22/%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%22135%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22180%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22150%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22170%22%20cy%3D%22230%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22260%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22215%22%20cy%3D%22280%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22300%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%2275%22%20cy%3D%22210%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22225%22%20cy%3D%22215%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%22130%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22105%22%20cy%3D%22160%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%22190%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22125%22%20cy%3D%22245%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22255%22%20r%3D%224%22%20fill%3D%22%235d3f27%22/%3E%3Cellipse%20cx%3D%22105%22%20cy%3D%22116%22%20rx%3D%229%22%20ry%3D%226%22%20fill%3D%22%23d98b3a%22%20stroke%3D%22%235a3010%22%20stroke-width%3D%222%22/%3E%3Cellipse%20cx%3D%22150%22%20cy%3D%22116%22%20rx%3D%229%22%20ry%3D%226%22%20fill%3D%22%23d98b3a%22%20stroke%3D%22%235a3010%22%20stroke-width%3D%222%22/%3E%3Cellipse%20cx%3D%22195%22%20cy%3D%22116%22%20rx%3D%229%22%20ry%3D%226%22%20fill%3D%22%23d98b3a%22%20stroke%3D%22%235a3010%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2257%22%20y%3D%22325%22%20width%3D%22186%22%20height%3D%2243%22%20fill%3D%22%23f1dcae%22/%3E%3Crect%20x%3D%2262%22%20y%3D%22332%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%2815%2072%20337%29%22/%3E%3Crect%20x%3D%2292%22%20y%3D%22345%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-20%20102%20350%29%22/%3E%3Crect%20x%3D%22120%22%20y%3D%22330%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%2830%20130%20335%29%22/%3E%3Crect%20x%3D%22150%22%20y%3D%22348%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-10%20160%20353%29%22/%3E%3Crect%20x%3D%22180%22%20y%3D%22333%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%2825%20190%20338%29%22/%3E%3Crect%20x%3D%22212%22%20y%3D%22345%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-25%20222%20350%29%22/%3E%3Crect%20x%3D%2275%22%20y%3D%22352%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%285%2085%20357%29%22/%3E%3Crect%20x%3D%22135%22%20y%3D%22352%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%2840%20145%20357%29%22/%3E%3Crect%20x%3D%22195%22%20y%3D%22354%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%280%20205%20359%29%22/%3E%3Crect%20x%3D%22225%22%20y%3D%22330%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-35%20235%20335%29%22/%3E%3Crect%20x%3D%22108%22%20y%3D%22336%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-5%20118%20341%29%22/%3E%3Crect%20x%3D%22165%22%20y%3D%22336%22%20width%3D%2220%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23c8964f%22%20stroke%3D%22%237d5424%22%20stroke-width%3D%222%22%20transform%3D%22rotate%28-40%20175%20341%29%22/%3E%3Cpath%20d%3D%22M55%2030%20L55%20370%20L130%20370%20M170%20370%20L245%20370%20L245%2030%22%20fill%3D%22none%22%20stroke%3D%22%231f4f8a%22%20stroke-width%3D%227%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E",
-     "lin": "4"
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400' width='300' height='400'%3E%3Crect x='57' y='100' width='186' height='225' fill='%238a6240'/%3E%3Crect x='57' y='325' width='186' height='43' fill='%23f1dcae'/%3E%3Cg stroke='%235d3f27' stroke-width='8' stroke-linecap='round'%3E%3Cpath d='M80 135h0M120 180h0M200 150h0M170 230h0M95 260h0M215 280h0M140 300h0M75 210h0M225 215h0M105 160h0M190 190h0M125 245h0'/%3E%3C/g%3E%3Cg fill='%23d98b3a' stroke='%235a3010' stroke-width='2'%3E%3Cellipse cx='105' cy='116' rx='9' ry='6'/%3E%3Cellipse cx='150' cy='116' rx='9' ry='6'/%3E%3Cellipse cx='195' cy='116' rx='9' ry='6'/%3E%3C/g%3E%3Cg stroke='%23b07a34' stroke-width='10' stroke-linecap='round'%3E%3Cpath d='M66 336l14 5M94 354l14-6M124 334l12 8M154 355l14-3M182 334l12 8M214 352l14-6M78 357h13M138 357l10-8M197 359h14M226 336l12-8M112 343l12-1M168 346l8-10'/%3E%3C/g%3E%3Cpath d='M55 30V370H130M170 370H245V30' fill='none' stroke='%231f4f8a' stroke-width='7'/%3E%3C/svg%3E",
+     "lin": "1"
+    },
+    {
+     "anw": "Male in deine Tüte oben, was in ein paar Wochen wachsen soll.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
   {
    "id": "b2",
-   "name": "Sternaufgaben und mein Gießblatt",
+   "name": "Gießblatt: Meine Tüte",
    "s": {
-    "titel": "Wasser für meine Tüte",
+    "titel": "Meine Tüte",
     "groesse": 16,
+    "klasse": "1",
     "lin": "1"
    },
    "bs": [
     {
-     "anw": "Die Tüte hat ein Loch. Wohin läuft das Wasser? Male es.",
-     "loesung": "Wasser tropft unten in die Schale.",
-     "niveau": 1,
-     "z": 2,
-     "lin": "0",
-     "typ": "aufgabe"
-    },
-    {
-     "anw": "Warum braucht die Tüte ein Loch?",
-     "loesung": "Sonst steht das Wasser. Die Wurzeln brauchen Luft.",
-     "niveau": 2,
-     "z": 1,
+     "anw": "Welche Tüte ist gut? Male einen Kreis darum.",
+     "loesung": "Die rechte Tüte",
+     "niveau": 0,
+     "z": 0,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Deine Tüte steht draußen. Es hat geregnet. Musst du trotzdem nachfühlen? Sag, warum.",
-     "loesung": "Ja. In die kleine Tüte fällt wenig Regen.",
-     "niveau": 3,
-     "z": 1,
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 205'%3E%3Cpath d='M30 20 L30 170 L130 170 L130 20' fill='none' stroke='%231f4f8a' stroke-width='5'/%3E%3Crect x='33' y='60' width='94' height='108' fill='%23c9a27e'/%3E%3Cpath d='M50 95q8-6 16 0t16 0t16 0' stroke='%232b6cb0' stroke-width='4' fill='none'/%3E%3Cpath d='M52 130q8-6 16 0t16 0t16 0' stroke='%232b6cb0' stroke-width='4' fill='none'/%3E%3Cpath d='M210 20 L210 170 L310 170 L310 20' fill='none' stroke='%231f4f8a' stroke-width='5'/%3E%3Crect x='213' y='60' width='94' height='108' fill='%23c9a27e'/%3E%3Cpath d='M230 95q8-6 16 0t16 0t16 0' stroke='%232b6cb0' stroke-width='4' fill='none'/%3E%3Cpath d='M232 130q8-6 16 0t16 0t16 0' stroke='%232b6cb0' stroke-width='4' fill='none'/%3E%3Crect x='250' y='166' width='20' height='9' fill='%23ffffff'/%3E%3Cpath d='M260 180 q-7 11 0 15 q7-4 0-15z' fill='%232b6cb0'/%3E%3C/svg%3E",
+     "ratio": 0.6029411764705882,
+     "breite": 62,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Fühle jeden Tag. Kreuze an.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Fühle jeden Tag mit dem Finger. Ist die Erde trocken, dann gieße.",
-     "art": "frei",
-     "n": 5,
-     "tage": "wochentage",
-     "eigenSp": "Tag, trocken?, gegossen?",
-     "typ": "beobachtung"
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 250' fill='none' stroke='%23222' stroke-width='1.5' font-family='sans-serif' font-size='20'%3E%3Crect x='5' y='5' width='350' height='240'/%3E%3Cpath d='M85 5V245M220 5V245'/%3E%3Cpath d='M5 45H355'/%3E%3Ctext x='30' y='72' fill='%23222' stroke='none'%3EMo%3C/text%3E%3Crect x='140' y='54' width='22' height='22'/%3E%3Crect x='276' y='54' width='22' height='22'/%3E%3Cpath d='M5 85H355'/%3E%3Ctext x='30' y='112' fill='%23222' stroke='none'%3EDi%3C/text%3E%3Crect x='140' y='94' width='22' height='22'/%3E%3Crect x='276' y='94' width='22' height='22'/%3E%3Cpath d='M5 125H355'/%3E%3Ctext x='30' y='152' fill='%23222' stroke='none'%3EMi%3C/text%3E%3Crect x='140' y='134' width='22' height='22'/%3E%3Crect x='276' y='134' width='22' height='22'/%3E%3Cpath d='M5 165H355'/%3E%3Ctext x='30' y='192' fill='%23222' stroke='none'%3EDo%3C/text%3E%3Crect x='140' y='174' width='22' height='22'/%3E%3Crect x='276' y='174' width='22' height='22'/%3E%3Cpath d='M5 205H355'/%3E%3Ctext x='30' y='232' fill='%23222' stroke='none'%3EFr%3C/text%3E%3Crect x='140' y='214' width='22' height='22'/%3E%3Crect x='276' y='214' width='22' height='22'/%3E%3Cpath d='M141 5 V26 a7 7 0 0 0 14 0 V5' stroke-width='3'/%3E%3Cpath d='M120 36 q14-6 28 0 t30 0' stroke-width='3'/%3E%3Cpath d='M262 18 h24 v22 h-24z M286 26 q14-2 16-14 M262 24 q-12 4 0 12' stroke-width='3'/%3E%3Cpath d='M310 20 q-4 7 0 9 q4-2 0-9' stroke='%232b6cb0' stroke-width='3'/%3E%3C/svg%3E",
+     "ratio": 0.6944444444444444,
+     "breite": 78,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   }

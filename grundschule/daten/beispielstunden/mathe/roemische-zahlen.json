@@ -14,8 +14,8 @@
    ],
    "leitidee": "Zahl und Operation",
    "quelle": {
-    "id": "th10-m-2",
-    "t": "Zahlen in einem anderen Zahlensystem lesen und darstellen (z. B. römische Zahlen)"
+    "id": "th26-m-2",
+    "t": "Zahldarstellungen zueinander in Beziehung setzen und Darstellungswechsel vornehmen"
    }
   },
   "amk": [
@@ -140,7 +140,7 @@
      },
      {
       "typ": "frei",
-      "name": "großes Zifferblatt mit römischen Zahlen"
+      "name": "großes Zifferblatt: die Uhr vom Forscherblatt vergrößert"
      }
     ],
     "kommentar": "Die Uhr ist ein vertrauter Ort für römische Zahlen. Die Kinder kennen die Plätze auf dem Zifferblatt und können die Zeichen dadurch selbst entschlüsseln, statt sie nur gesagt zu bekommen."
@@ -161,21 +161,22 @@
      2,
      3
     ],
-    "lehrer": "Verteilt Forscherblatt und Zeichenkarten. Sagt: „Lest die Uhr und schreibt unsere Zahlen dazu. Vergleicht dann Paare wie VI und IV.“\nFragt beim Herumgehen: „Was macht das kleine Zeichen hinten? Was macht es vorne?“\nZeigt bei Schwierigkeiten VI neben IV mit Karten und lässt die Kinder die Karten tauschen.\nGibt schnellen Paaren den Auftrag, XL und LX selbst zu legen.",
-    "kinder": "Schreiben die Zahlen zu IV, VI, IX und XI auf.\nLegen Zahlen mit den Karten und tauschen die Zeichen: VI wird zu IV, XI zu IX.\nVergleichen: „Hinten dazu, vorne weg.“\nLegen für 40 und 60 XL und LX.",
+    "lehrer": "Verteilt Forscherblatt und Zeichenkarten. Sagt: „Lest die Zahlen von der Uhr und schreibt unsere Zahlen dazu. Vergleicht dann Paare wie VI und IV.“\nFragt beim Herumgehen: „Was macht das kleine Zeichen hinten? Was macht es vorne?“\nLegt bei Schwierigkeiten VI neben IV und lässt die Kinder die zwei Karten tauschen.\nGibt schnellen Paaren den Auftrag, XL und XC zu legen und zu erklären.",
+    "kinder": "Schreiben die Zahlen zu IV, VI, IX und XI auf.\nLegen Zahlen mit den Karten und tauschen die Zeichen: VI wird zu IV, XI zu IX.\nSagen: „Hinten dazu, vorne weg.“\nLegen XL und LX und rechnen 40 und 60.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
     "kommentar": "Die Kinder entdecken die Regel durch Gegenüberstellen: Die gleichen Zeichen ergeben je nach Reihenfolge verschiedene Zahlen [[hemmerz]]. Das Tauschen der Karten macht den Unterschied greifbar.",
@@ -187,6 +188,16 @@
      "Fertig, wenn alle Zahlen dastehen, eine eigene Zahl gelegt ist und eure Regel aufgeschrieben ist.",
      "Vergleicht mit dem Nachbarpaar.",
      "Forscherblatt „Der Trick der Römer“ und Zeichenkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nutzt nur die Karten I, V und X, liest mit dem Finger auf der Uhr und bleibt bei Zahlen bis 20."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt nach dem Blatt mit L und C die Zahlen 40, 90 und 94 und erklärt, warum IC nicht geht."
+     }
     ]
    },
    {
@@ -204,7 +215,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Setzt je zwei Paare zusammen: „Lest euch eure Regeln vor und einigt euch.“\nSammelt an der Tafel: Gleiche und kleinere Zeichen hinten werden addiert. Ein kleineres Zeichen vorne wird abgezogen.\nErgänzt: I darf nur vor V und X stehen, nie mehr als drei gleiche Zeichen.",
+    "lehrer": "Setzt je zwei Paare zusammen: „Lest euch eure Regeln vor und einigt euch.“\nSammelt an der Tafel: Gleiche oder kleinere Zeichen hinten werden dazugezählt. Ein kleineres Zeichen vorne wird abgezogen.\nErgänzt: Vorn stehen dürfen nur I, X und C, und zwar vor den zwei nächstgrößeren Zeichen. Nie mehr als drei gleiche Zeichen hintereinander.",
     "kinder": "Vergleichen ihre Regeln und prüfen sie an XIV, XVI und XXIX.\nLesen den Merksatz laut.",
     "medien": [
      {
@@ -212,8 +223,9 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit Regel und Zeichenwerten I = 1, V = 5, X = 10, L = 50, C = 100"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Regeln"
      }
     ],
     "kommentar": "Die Regel kommt erst nach der Entdeckung an die Tafel. So ist sie die Zusammenfassung der eigenen Beobachtungen. Die Zusatzregeln verhindern typische Fehler wie IC für 99 [[hemmerz]]."
@@ -242,7 +254,12 @@
      },
      {
       "typ": "frei",
-      "name": "Lösungsblatt zur Selbstkontrolle"
+      "name": "Lösungsblatt zum Übungsblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
      }
     ],
     "kommentar": "Mit den Sternstufen arbeiten alle im passenden Zahlenraum: bis 20, bis 100 und zu den Regelgrenzen.",
@@ -254,6 +271,16 @@
      "Fertig, wenn eine Stufe vollständig ist.",
      "Vergleiche mit dem Lösungsblatt.",
      "Übungsblatt „Römische Zahlen mit Sternen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Löst Aufgabe 1 (ein Stern) und legt jede Zahl zuerst mit den Karten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst Aufgabe 2 und dann Aufgabe 3 oder 4 ohne Karten."
+     }
     ]
    },
    {
@@ -272,24 +299,25 @@
      4,
      2
     ],
-    "lehrer": "Schreibt II und 11 nebeneinander: „Beide Male zweimal dasselbe Zeichen. Warum ist II zwei, aber 11 elf?“\nGibt Denkzeit, dann Austausch im Paar.\nLässt legen: eine 1 in die Zehnerspalte und eine 1 in die Einerspalte.\nLässt mit dem Daumen einschätzen: „Ich kann eine römische Zahl erklären.“",
+    "lehrer": "Schreibt II und 11 nebeneinander: „Beide Male zweimal dasselbe Zeichen. Warum ist II zwei, aber 11 elf?“\nGibt Denkzeit, dann Austausch im Paar.\nLässt ein Kind eine 1 in die Zehnerspalte und eine 1 in die Einerspalte legen.\nLässt mit dem Daumen einschätzen: „Ich kann eine römische Zahl erklären.“",
     "kinder": "Vergleichen und erklären: „Bei uns zählt die Stelle. Die linke 1 ist ein Zehner. Bei den Römern ist I immer 1.“\nLegen die Stellenwerttafel und schätzen sich ein.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Stellenwerttafel Z E an der Tafel mit zwei Ziffernkarten 1"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Regeln"
      },
      {
       "typ": "frei",
-      "name": "Zeichenkarten I und I"
+      "name": "Stellenwerttafel Z E an der Tafel mit zwei Ziffernkarten 1"
      }
     ],
     "kommentar": "Der Vergleich zeigt, was unser Zahlensystem besonders macht: Wer die Systeme vergleicht, versteht das eigene Stellenwertsystem besser [[maaaeg]]."
    }
   ],
-  "material": "Je Paar: Forscherblatt, Zeichenkarten I, I, I, V, X, X, X, L und Zusatzkarten C, V, I, X (vorher ausschneiden)\nJe Kind: Übungsblatt mit Sternstufen\nFür die Tafel: großes römisches Zifferblatt (Forscherblatt vergrößert zeigen), Stellenwerttafel Z E, Satzanfang „Steht das kleine Zeichen vorne, dann …“, Lösungsblatt",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Römische Zeichen haben feste Werte, sie werden addiert, außer ein kleineres steht vorne. Unsere Ziffern dagegen bekommen ihren Wert durch die Stelle.\n– Die Kinder entschlüsseln die Zeichen an der Uhr selbst, erklärt wird erst danach.\n\nDifferenzierung\n– Basis: Zifferblatt, Karten I, V, X, Zahlen bis 20, Satzanfang für die Regel.\n– Erweitert: Karten L und C, Zahlen bis 100 und die Fehlerfrage zu IC.\n– Sprache: Die Wörter Zeichen, addieren, abziehen, voranstellen hängen mit Beispiel an der Tafel.\n\nWenn die Zeit knapp wird\n– In der Übung reicht eine Aufgabenreihe.\n– Die Reflexion bleibt.",
-  "sachanalyse": "Zeichen und Werte\n– Die Zeichen stehen für I = 1, V = 5, X = 10, L = 50, C = 100, D = 500 und M = 1000 [[adfrz]]\n– Die Zeichen stehen nach absteigendem Wert, ihre Werte werden addiert, zum Beispiel XVI = 16 [[hemmerz]]\n– I, X und C dürfen vor dem nächst- oder übernächstgrößeren Zeichen stehen, dann wird abgezogen: IV = 4, IX = 9, XL = 40 [[hemmerz]]\n– Nie folgen mehr als drei gleiche Zeichen aufeinander, nur M darf beliebig oft stehen [[hemmerz]]\n– Auf Zifferblättern steht oft IIII statt IV, weil IIII lange üblich war und dem Zählen entspricht [[duhvier]]\nRömisch und unsere Zahlen\n– Die frühen römischen Zahlen waren wie die ägyptischen ein additives System zur Basis zehn und kein Stellenwertsystem [[maaaeg]]\n– Wer ein solches System mit unserem vergleicht, versteht unser Stellenwertsystem besser [[maaaeg]]\n– Das römische System ist zum Rechnen unpraktisch, deshalb wurde auf dem Abakus gerechnet [[adfrz]]\n– Unsere Ziffern setzten sich durch, weil sie sich besser zum Rechnen und für die Buchführung eignen [[adfrz]]\nVerständnisschwierigkeiten\n– Beim Wechsel zu unseren Ziffern waren vor allem die Idee des Stellenwertes und die Bedeutung der Null schwer zu verstehen [[adfrz]]",
+  "material": "Je Paar: 1 Satz Zeichenkarten, Forscherblatt\nJe Kind: Übungsblatt mit Sternstufen\nTafel: großes Zifferblatt, Stellenwerttafel Z E, 2 Ziffernkarten 1\nLösungsblatt zum Übungsblatt, Timer",
+  "notizen": "Plan B\n– Ist keine Zeit zum Schneiden, schreiben die Paare die zwölf Zeichen selbst auf Zettel.\n– Wird die Zeit knapp, reicht in der Übung eine Aufgabe. Die Reflexion bleibt.\nErwartete Ergebnisse\n– Uhr: 4 Uhr. IV = 4, VI = 6, IX = 9, XI = 11, XL = 40, LX = 60.\n– Basis bis 20, Erweitert: 40 = XL, 90 = XC, 94 = XCIV.\nOrganisation\n– Auf vielen echten Uhren steht IIII statt IV. Das darf ein Kind berichten und ist richtig beobachtet.",
+  "sachanalyse": "Zeichen und Werte\n– Die Zeichen stehen für I = 1, V = 5, X = 10, L = 50, C = 100, D = 500 und M = 1000 [[adfrz]]\n– Die Zeichen stehen nach absteigendem Wert, ihre Werte werden addiert, zum Beispiel XVI = 16 [[hemmerz]]\n– I, X und C dürfen vor dem nächst- oder übernächstgrößeren Zeichen stehen, dann wird abgezogen: IV = 4, IX = 9, XL = 40 [[hemmerz]]\n– Nie folgen mehr als drei gleiche Zeichen aufeinander, nur M darf beliebig oft stehen [[hemmerz]]\n– Auf Zifferblättern steht oft IIII statt IV, weil IIII lange üblich war und dem Zählen entspricht [[duhvier]]\nRömisch und unsere Zahlen\n– Die frühen römischen Zahlen waren wie die ägyptischen ein additives System zur Basis zehn und kein Stellenwertsystem [[maaaeg]]\n– Wer ein solches System mit unserem vergleicht, versteht unser Stellenwertsystem besser [[maaaeg]]\n– Das römische System ist zum Rechnen unpraktisch, deshalb wurde auf dem Abakus gerechnet [[adfrz]]\n– Unsere Ziffern setzten sich in den Rechenstuben der Kaufleute durch, weil sie sich besser zum Rechnen und für die Buchführung eignen [[adfrz]]\nVerständnisschwierigkeiten\n– Beim Wechsel zu unseren Ziffern waren vor allem die Idee des Stellenwertes und die Bedeutung der Null schwer zu verstehen [[adfrz]]",
   "lernvoraussetzungen": "Die Kinder kennen den Zahlenraum bis 100, die Uhr mit zwölf Stunden und die Stellenwerte Zehner und Einer. Römische Zeichen kennen manche von Uhren oder Büchern.",
   "lv": {
    "vw": [
@@ -375,6 +403,99 @@
    "Der Schüler kann durch den Vergleich von Zahlenpaaren wie VI und IV in eigenen Worten die Regel zum Addieren und Abziehen formulieren.",
    "Der Schüler kann mit den Zeichenkarten regelgerecht Zahlen bis 100 in römischen Zeichen legen.",
    "Der Schüler kann am Beispiel II und 11 nachvollziehbar erklären, warum bei unseren Ziffern die Stelle den Wert bestimmt."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Drei Karten, wie viele Zahlen?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Nehmt genau die Karten L, X und I. Legt alle Zahlen, die nach den Regeln erlaubt sind, und benutzt jedes Mal alle drei.“\nFragt: „Woher wisst ihr, dass ihr alle habt? Warum geht IXL nicht?“",
+   "kinder": "Legen LXI, XLI und LIX und schreiben 61, 41 und 59.\nPrüfen die anderen Reihenfolgen: „I darf nicht vor L und nicht vor X, wenn danach L kommt.“\nOrdnen die Zahlen nach der Größe.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Zeichenkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Paare oder wenn die Übung früh endet. Alle Reihenfolgen zu prüfen zwingt dazu, die Regel auch als Verbot anzuwenden."
+  },
+  "dida": {
+   "exemplar": "Die römischen Zahlen stehen für eine Schreibweise, in der Zeichen feste Werte haben und zusammengerechnet werden. An ihnen sieht man, dass Zahl und Schreibweise zweierlei sind. Erst durch dieses Gegenbild fällt auf, was bei unseren Ziffern die Stelle leistet.",
+   "gegenwart": "Drittklässler sehen römische Zahlen auf Zifferblättern, an alten Gebäuden und vor Buchkapiteln, oft ohne sie lesen zu können. Die Uhr ist der Ort, an dem sie den Wert jedes Zeichens aus der Lage erschließen können.",
+   "zukunft": "Jahreszahlen an Bauwerken und Namen von Herrschern begegnen den Kindern in Sachunterricht und Geschichte. Der Vergleich der Systeme stützt das Verständnis des Stellenwerts, auf dem große Zahlen und schriftliche Verfahren aufbauen.",
+   "struktur": "Jedes Zeichen hat einen festen Wert. Die Reihenfolge entscheidet nur, ob ein kleineres Zeichen dazugezählt oder abgezogen wird. Abziehen ist auf I, X und C vor den beiden nächstgrößeren Zeichen beschränkt. Eine Null und eine Stelle gibt es nicht.",
+   "zugang": "Auf dem Zifferblatt weiß man aus der Lage, welche Zahl wo steht. So werden unbekannte Zeichen zu einem Rätsel mit bekannter Lösung. Die Frage nach dem Trick entsteht an IV und VI, die aus denselben Zeichen bestehen.",
+   "reduktion": "Gearbeitet wird mit I, V, X, L und C bis 100. D und M stehen nur in der Liste an der Tafel. Die Abzugsregel wird als kurze Verbotsregel gegeben, ihre Geschichte bleibt weg. IIII auf Uhren wird als übliche Ausnahme benannt, nicht als Fehler.",
+   "methodik": "Die Kinder entschlüsseln vor jeder Erklärung. Karten lassen sich umstellen, geschriebene Zeichen nicht, deshalb wird der Unterschied von VI und IV durch Tauschen erlebt. Die Regel wird erst in der Vierergruppe verglichen und dann an die Tafel geschrieben. Das Übungsblatt mit Sternen folgt, wenn die Regel gemeinsam feststeht.",
+   "diff": "Alle lesen die Uhr, legen Zahlen und erklären die Regel. Basis bleibt mit I, V und X bei Zahlen bis 20 und hat den Satzanfang. Erweitert legt mit L und C und begründet, warum IC nicht geht. Wer auf dem Forscherblatt IV als 6 liest, bekommt vor der Übung noch einmal die zwei Karten zum Tauschen.",
+   "schwierig": "Alles wird addiert, IV gilt als 6: die Uhr danebenlegen und fragen, welche Zahl vor V steht. 99 wird als IC geschrieben: in 90 und 9 zerlegen lassen, XC und IX. Die Reflexion gerät zur Frage, was 11 heißt: die zwei Einsen in die Stellenwerttafel legen und den Wert jeder Spalte sagen lassen."
+  },
+  "vorher": [
+   {
+    "t": "Zeichenkarten drucken, schneiden und je Paar in eine Tüte stecken",
+    "tage": 1
+   },
+   {
+    "t": "Zifferblatt vergrößert drucken und Lösungsblatt zum Übungsblatt drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ctext x='50' y='80' font-family='serif' font-size='88' text-anchor='middle'%3EI%3C/text%3E%3C/svg%3E",
+      "r": "",
+      "n": 4
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ctext x='50' y='80' font-family='serif' font-size='88' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E",
+      "r": "",
+      "n": 2
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ctext x='50' y='80' font-family='serif' font-size='88' text-anchor='middle'%3EX%3C/text%3E%3C/svg%3E",
+      "r": "",
+      "n": 4
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ctext x='50' y='80' font-family='serif' font-size='88' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E",
+      "r": "",
+      "n": 1
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ctext x='50' y='80' font-family='serif' font-size='88' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E",
+      "r": "",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild Regeln",
+    "art": "text",
+    "text": "I = 1    V = 5    X = 10    L = 50    C = 100    D = 500    M = 1000\n\nKleineres Zeichen hinten: dazuzählen. VI = 6\nKleineres Zeichen vorne: abziehen. IV = 4\nVorn stehen dürfen nur: I vor V und X, X vor L und C, C vor D und M.\nNie mehr als drei gleiche Zeichen hintereinander.\n\nSatzanfang: Steht das kleine Zeichen vorne, dann …\n\nII = 2, aber 11 = 1 Zehner und 1 Einer"
+   }
   ]
  },
  "blaetter": [
@@ -384,7 +505,8 @@
    "s": {
     "titel": "Der Trick der Römer",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -457,45 +579,13 @@
    ]
   },
   {
-   "id": "b2",
-   "name": "Zeichenkarten zum Ausschneiden",
-   "s": {
-    "titel": "Zeichenkarten",
-    "groesse": 15,
-    "kopf": {
-     "name": false,
-     "datum": false,
-     "klasse": false,
-     "nr": false
-    },
-    "seitenzahl": false
-   },
-   "bs": [
-    {
-     "woerter": "I, I, I, V, X, X, X, L",
-     "art": "karte",
-     "proZeile": 4,
-     "artikel": false,
-     "groesse": 4,
-     "typ": "wortkarten"
-    },
-    {
-     "woerter": "C, V, I, X",
-     "art": "karte",
-     "proZeile": 4,
-     "artikel": false,
-     "groesse": 4,
-     "typ": "wortkarten"
-    }
-   ]
-  },
-  {
    "id": "b3",
    "name": "Übungsblatt: Römische Zahlen mit Sternen",
    "s": {
     "titel": "Römische Zahlen mit Sternen",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

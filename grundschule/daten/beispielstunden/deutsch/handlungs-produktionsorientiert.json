@@ -14,7 +14,7 @@
    ],
    "kb": "Lesen",
    "quelle": {
-    "id": "th10-d-6",
+    "id": "th26-d-15",
     "t": "Texte ergänzen"
    }
   },
@@ -26,8 +26,8 @@
    ],
    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "kmk-d-tm3",
-    "t": "nehmen die Perspektive einer literarischen Figur ein und grenzen sich von einer literarischen Figur ab"
+    "id": "th26-d-mediennutzen",
+    "t": "die Perspektiven der handelnden Figuren übernehmen"
    }
   },
   "kinderziel": "Heute geben wir Ben Gedanken und finden heraus, was er wirklich will.",
@@ -156,8 +156,9 @@
       "name": "Ball"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit den zwei Spalten"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der Widerspruch zwischen Worten und Körper zeigt die Grundfrage der Stunde ohne Text: Was eine Figur sagt, muss nicht das sein, was sie denkt.",
@@ -177,12 +178,13 @@
     "tz": [
      1
     ],
-    "lehrer": "Liest „Keine Lust“ bis zur Frage von Jule vor und hält an: „Was könnte Ben jetzt antworten?“\nLiest den letzten Satz und wartet. Fragt: „Was hat sich für dich gerade verändert?“",
-    "kinder": "Hören zu, sammeln mögliche Antworten, zum Beispiel „Ich bin müde.“\nReagieren auf den Schluss: „Sein Schuh ist kaputt!“",
+    "lehrer": "Liest „Keine Lust“ bis zur Frage von Jule (Zeile 9) vor und hält an: „Was könnte Ben jetzt antworten?“\nLiest den letzten Satz und wartet. Fragt: „Was hat sich für dich gerade verändert?“\nSagt: „Der Text verrät nicht, was Ben denkt. Das findet ihr heute heraus.“",
+    "kinder": "Hören zu, sammeln mögliche Antworten, zum Beispiel „Ich bin müde.“\nReagieren auf den Schluss, zum Beispiel „Sein Schuh ist kaputt!“ oder „Vielleicht schämt er sich.“\nHören die Aufgabe der Stunde.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Geschichte für die Lehrkraft"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geschichte zum Vorlesen"
      }
     ],
     "kommentar": "Der Halt vor dem Schluss lässt Vermutungen entstehen. Der letzte Satz erklärt das Verhalten nicht, legt aber eine Spur, die die Kinder selbst verbinden müssen.",
@@ -201,17 +203,23 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt das Blatt „Keine Lust“ aus: „Findet mit zwei Farben heraus, was Ben sagt und was er tut.“\nFragt beim Herumgehen: „Passt das zu keine Lust?“",
-    "kinder": "Lesen den Text noch einmal, markieren zu zweit und suchen Widersprüche, zum Beispiel „Er springt auf, obwohl er keine Lust hat.“",
+    "lehrer": "Teilt das Blatt „Keine Lust“ aus: „Findet mit zwei Farben heraus, was Ben sagt und was er tut.“\nMarkiert mit den Basiskindern die erste Stelle gemeinsam.\nFragt beim Herumgehen: „Passt das zu keine Lust?“\nLässt am Ende zwei Paare je eine Stelle mit Zeilennummer nennen und sammelt sie an der Tafel.",
+    "kinder": "Lesen den Text noch einmal, markieren zu zweit und suchen Widersprüche, zum Beispiel „Er sagt Keine Lust, aber er springt auf.“\nNennen Stellen: „Zeile 3, Zeile 8.“",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1"
+      "ref": "b1",
+      "name": "Keine Lust"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Kinder trennen zunächst, was der Text zeigt. Ohne diese Grundlage würden die Gedanken der Figur beliebig.",
@@ -224,6 +232,16 @@
      "Fertig, wenn alle Stellen markiert sind.",
      "Vergleicht mit dem Nachbarpaar.",
      "Blatt „Keine Lust“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Markieren zu zweit, die Lehrkraft setzt sich zuerst zu ihnen: erst die Zeile „Keine Lust“, dann Aufgabe 1 und 2. Aufgabe 3 wird mündlich beantwortet."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei Aufgaben schriftlich und zusätzlich überlegen, was Jule von alldem sehen konnte."
+     }
     ]
    },
    {
@@ -241,8 +259,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Stellt das Blatt „Was Ben denkt“ vor: „Ben sagt wenig. Du gibst ihm Gedanken, wie in einer Denkblase im Comic. Sie müssen zu dem passen, was er tut.“\nLässt die erste Stelle erst leise mit dem Nachbarkind sprechen.\nFragt Schnelle: „Welche Zeile gibt dir den Hinweis?“",
-    "kinder": "Besprechen die erste Stelle zu zweit, schreiben dann allein in der Ich-Form zu drei Stellen.",
+    "lehrer": "Stellt das Blatt „Was Ben denkt“ vor: „Ben sagt wenig. Du gibst ihm Gedanken, wie in einer Denkblase im Comic. Sie müssen zu dem passen, was er tut.“\nLässt die erste Stelle erst leise mit dem Nachbarkind sprechen.\nFragt Schnelle: „Welche Zeile gibt dir den Hinweis?“\nLässt drei Kinder je einen Gedanken vorlesen und fragt: „Passt er zu dem, was Ben tut?“",
+    "kinder": "Besprechen die erste Stelle zu zweit und schreiben dann allein in der Ich-Form zu drei Stellen.\nLesen einen Gedanken vor und prüfen gemeinsam, ob er zur Handlung passt.",
     "medien": [
      {
       "typ": "blatt",
@@ -263,6 +281,16 @@
      "Fertig, wenn zu allen drei Stellen Gedanken stehen.",
      "Lies einen Gedanken dem Nachbarkind vor.",
      "Blatt „Was Ben denkt“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sprechen jede Stelle zuerst mit dem Nachbarkind, dann schreiben sie zu jeder Stelle mindestens einen Satz mit „Ich …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben zu jeder Stelle Gedanken und Gefühle und setzen die Zeilennummer eines Hinweises dazu."
+     }
     ]
    },
    {
@@ -295,7 +323,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Erklärt: „Ein innerer Monolog ist, was jemand in seinem Kopf spricht. Schreibe als Ben auf der Bank.“\nZeigt die Satzanfänge und die Prüftabelle: „Damit prüft ihr später.“\nHilft bei Stockungen mit der Frage: „Was denkt Ben, wenn Murat danebenschießt?“",
+    "lehrer": "Erklärt: „Ein innerer Monolog ist das, was jemand in seinem Kopf spricht. Schreibe als Ben auf der Bank.“\nSchreibt das Wort Monolog an und zeigt die Satzanfänge und die Prüftabelle: „Damit prüft ihr später.“\nHilft bei Stockungen mit der Frage: „Was denkt Ben, wenn Murat danebenschießt?“",
     "kinder": "Schreiben mindestens fünf Sätze (mit Hilfe mindestens drei) in der Ich-Form und nutzen bei Bedarf die Satzanfänge. Schnelle schreiben Jules Sicht.",
     "medien": [
      {
@@ -322,6 +350,16 @@
      "Fertig, wenn du fünf Sätze, mit Hilfe drei, geschrieben hast.",
      "Prüfe deinen Text mit der Tabelle.",
      "Blatt „Ben auf der Bank“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben mindestens drei Sätze mit den Satzanfängen und nehmen einen Gedanken vom zweiten Blatt als ersten Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben mindestens fünf Sätze ohne Satzanfänge und danach, was Jule denkt. Jule weiß nur, was sie sehen und hören kann."
+     }
     ]
    },
    {
@@ -339,8 +377,8 @@
      4,
      5
     ],
-    "lehrer": "Bildet Dreiergruppen und erklärt: „Ein Kind liest, die anderen prüfen mit der Tabelle und sagen, was gut passt.“\nFordert: „Sagt, welche Zeile den Gedanken stützt.“\nLässt danach einen Satz im Text verbessern.",
-    "kinder": "Lesen ihre Texte vor, kreuzen in der Tabelle an und geben eine Rückmeldung, zum Beispiel „Gut finde ich, dass Ben sich um den Schuh sorgt. Das steht in der letzten Zeile.“\nÄndern bei Bedarf einen Satz.",
+    "lehrer": "Bildet Dreiergruppen und erklärt: „Ein Kind liest vor und gibt sein Blatt an ein anderes Kind. Das kreuzt in der Tabelle an. Das dritte Kind sagt zuerst, was gut passt.“\nFordert: „Sagt, welche Zeile den Gedanken stützt.“\nGibt nach je drei Minuten ein Zeichen zum Wechsel.\nLässt zum Schluss einen Satz im Text verbessern.",
+    "kinder": "Lesen ihren Text vor, kreuzen beim vorlesenden Kind an und geben eine Rückmeldung, zum Beispiel „Gut finde ich, dass Ben sich wegen seines Schuhs schämt. Das steht in der letzten Zeile.“\nÄndern bei Bedarf einen Satz.",
     "medien": [
      {
       "typ": "blatt",
@@ -352,15 +390,15 @@
       "name": "Gruppen bilden"
      }
     ],
-    "kommentar": "Die Rückbindung an den Text verhindert, dass eigene Ideen die Geschichte überdecken. Jeder Text findet Zuhörer.",
+    "kommentar": "Die Rückbindung an den Text verhindert, dass eigene Ideen die Geschichte überdecken. Das Blatt wandert zum zuhörenden Kind, damit das vorlesende Kind nicht selbst über sich urteilt.",
     "kommentarAp": "Die Dreiergruppe ist geschützt und jedes Kind kommt dran. Die Rückmeldung beginnt mit etwas Gelungenem.",
     "auftrag": [
      "10 Minuten",
      "Lest vor, prüft mit der Tabelle und verbessert einen Satz.",
-     "In der Dreiergruppe",
+     "In der Dreiergruppe, je Text drei Minuten",
      "Prüftabelle, Satzanfang „Gut finde ich …“",
      "Fertig, wenn jedes Kind vorgelesen und eine Rückmeldung bekommen hat.",
-     "Kreuzt in der Tabelle an.",
+     "Ein Kind kreuzt in der Tabelle des vorlesenden Kindes an.",
      "Blatt „Ben auf der Bank“"
     ]
    },
@@ -382,16 +420,17 @@
     "kinder": "Lesen vor, nennen Stellen und sagen zum Beispiel „Beim Schreiben habe ich gemerkt, dass er sich schämt.“\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafel mit den zwei Spalten"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Rückkehr zum Text und zum Anfang klärt, was das Schreiben am Verstehen verändert hat. Das unterscheidet die Aufgabe von bloßer Beschäftigung.",
+    "kommentar": "Die Rückkehr zur Frage vom Anfang klärt, was das Schreiben am Verstehen verändert hat. Ohne diesen Schritt bliebe offen, ob die Texte zur Geschichte passen.",
     "kommentarAp": "Vorlesen ist freiwillig. So bleibt die Runde sicher und die Kinder erfahren Wertschätzung für ihre Texte."
    }
   ],
-  "material": "Für jedes Kind: Blätter „Keine Lust“, „Was Ben denkt“ und „Ben auf der Bank“, ein blauer und ein grüner Stift\nFür die Lehrkraft: Ball, Geschichte „Keine Lust“ (eigens für diese Stunde geschrieben), Timer, Gruppenbildung\nTafel: Spalten „sagt“ und „denkt“, Wörter Gully, Sohle, Monolog",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder füllen Leerstellen: Sie geben einer Figur Gedanken, die der Text nicht nennt, und prüfen sie am Text.\n– Die Verfahren bauen aufeinander auf: markieren, Gedanken zu drei Stellen, innerer Monolog, Rückbindung.\n– Es gibt nicht den einen richtigen Text. Wichtig ist, dass die Gedanken zu Verhalten und Schluss passen.\n\nDifferenzierung\n– Basis: Markieren zu zweit, Gedanken nach mündlichem Vorsprechen, drei Sätze mit Satzanfängen.\n– Erweitert: Zeilennummer als Beleg, Gefühle begründen, Jules Sicht mit begrenztem Wissen.\n– Sprache: Gully und Sohle werden an der Tafel gezeichnet oder an einem Schuh gezeigt.\n– Rückzug möglich: Niemand muss von eigener Scham erzählen, es geht um Ben.\n\nWenn die Zeit knapp wird\n– Die dritte Stelle wird gestrichen, der Monolog beginnt früher.",
+  "material": "1 Ball\nJe Kind: die Blätter „Keine Lust“, „Was Ben denkt“ und „Ben auf der Bank“, 1 blauer und 1 grüner Stift\nTimer und Gruppenbildung der App",
+  "notizen": "Plan B\n– Zeit knapp: Die dritte Denkblase streichen, der Monolog beginnt früher.\n– Die Geschichte löst zu viel Gerede aus: Vermutungen an der Tafel sammeln und auf das Blatt verweisen.\nErwartete Ergebnisse\n– Ben sagt „Keine Lust“, schaut aber zum Tor und springt auf. Die Sohle ist lose. Denkbar ist Scham oder Angst, ausgelacht zu werden.\n– Jeder Grund gilt, der zu Verhalten und Schluss passt.\nOrganisation\n– Gully zeichnen, Sohle an einem Schuh zeigen.\n– Niemand muss von eigener Scham erzählen. Es geht um Ben.\n– Wer nicht vorlesen mag, lässt ein Gruppenkind lesen.",
   "sachanalyse": "Handeln und produzieren mit Literatur\n– Kinder lesen und analysieren nicht nur, sondern werden selbst in literarischen und ästhetischen Ausdrucksformen tätig [[spin06hpo 247]]\n– Wer selbst einen inneren Monolog einer Figur erfindet, setzt sich besonders intensiv mit ihrer Innenwelt auseinander [[spin06hpo 252–253]]\n– Es geht nicht um das gleiche Ergebnis für alle, sondern um unterschiedliche Verarbeitungsweisen [[spin06hpo 252–253]]\nTextproduktive Verfahren\n– Sie fordern mehr Kreativität als operative Verfahren und fördern die Vorstellungsbildung [[spin10 222]]\n– Für die Grundschule eignet sich der innere Monolog, für Jüngere als „Stell dir vor, du bist …“ oder als Denkblasen [[spin10 224–227]]\n– Der Vergleich untereinander und mit dem Original kann das Verstehen vertiefen [[spin10 228]]\n– Damit jeder Text Leser findet, kann man tauschen oder in Gruppen lesen [[spin10 228]]\nGrenzen\n– Verfahren werden in der Praxis teils ohne Blick auf Text und Ziel eingesetzt [[spin06hpo 255–257]]\n– Eigene Projektionen können den Text überdecken [[spin06hpo 255–257]]\n– Die meisten Autoren halten eine Rückbindung an den Ausgangstext für nötig [[spin06hpo 255–257]]\n– Sinnvoll sind solche Wege, wenn sie über Motivation zu tieferem Verstehen führen [[richter05 123]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Texte selbstständig und kennen wörtliche Rede. Sie haben schon Sätze in der Ich-Form geschrieben. Dass man einer Figur Gedanken geben kann, die nicht im Text stehen, ist für viele neu.",
   "lv": {
@@ -465,7 +504,75 @@
    "Die Schülerinnen und Schüler können mit Hilfe der Satzanfänge zur Geschichte passend einen inneren Monolog von Ben auf der Bank verfassen.",
    "Die Schülerinnen und Schüler können mit Hilfe der Prüftabelle genau am Text prüfen, ob die Gedanken zur Figur passen.",
    "Die Schülerinnen und Schüler können in der Dreiergruppe freundlich und konkret zum Text eines anderen Kindes eine Rückmeldung geben."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was antwortet Ben jetzt?",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schreibt an: Jule: „Warum wolltest du nicht?“\nSagt: „Spielt zu zweit zwei Antworten von Ben. Eine, in der er die Wahrheit versteckt. Eine, in der er sich traut. Was muss passiert sein, damit er sich traut?“\nLässt zwei Paare vorspielen und fragt: „Welche Antwort passt besser zum Ende der Geschichte?“",
+   "kinder": "Spielen die Antworten, zum Beispiel „War mir zu langweilig.“ und „Mein Schuh ist kaputt. Ich kann so nicht rennen.“\nBegründen, was Ben Mut machen könnte, zum Beispiel dass Jule allein mit ihm spricht.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Tafelbild"
+    }
+   ],
+   "kommentar": "Die Kinder unterscheiden noch einmal zwischen dem, was Ben denkt, und dem, was er sagt. Die Reserve lohnt sich, wenn die Dreiergruppen früh fertig sind. Ohne sie ist das Stundenziel erreicht."
+  },
+  "vorher": [
+   {
+    "t": "Die drei Blätter für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Geschichte „Keine Lust“ zweimal laut üben, mit der Pause vor dem letzten Satz",
+    "tage": 1
+   },
+   {
+    "t": "Acht Dreiergruppen festlegen, in jeder ein sicher lesendes Kind",
+    "tage": 1
+   },
+   {
+    "t": "Einen Ball bereitlegen und das Tafelbild vorzeichnen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geschichte zum Vorlesen",
+    "art": "text",
+    "text": "Keine Lust\n\nIn der großen Pause stellen sich alle am Tor auf.\nJule und Murat wählen die Mannschaften.\nBen steht an der Mauer und bindet seinen Schuh. Er bindet ihn sehr lange.\n„Ben, spielst du mit?“, ruft Jule.\n„Keine Lust“, sagt Ben.\nEr dreht sich weg und tritt gegen einen Stein. Der Stein rollt bis zum Gully.\nDann setzt er sich auf die Bank. Von dort kann man das Tor gut sehen.\nAls Murat danebenschießt, springt Ben auf. Schnell setzt er sich wieder.\nNach der Pause fragt Jule: „Warum wolltest du nicht?“\nBen schaut auf seine Schuhe. Vorn an seinem linken Schuh hat sich die Sohle gelöst.\n\nBis zur Frage von Jule lesen, anhalten, erst dann den letzten Satz."
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was jemand sagt     Was jemand denkt\n„Keine Lust“          ?\n\nTextstellen: Zeile …\n\nWörter: der Gully, die Sohle, der Monolog\n\nSpäter für die Reserve:\nJule: „Warum wolltest du nicht?“"
+   }
+  ],
+  "dida": {
+   "exemplar": "Ben steht für viele Figuren, die etwas anderes sagen, als sie wollen. An ihm lernen die Kinder, dass eine Geschichte Gefühle oft nur über Handlungen zeigt. Wer das einmal bemerkt hat, kann auch in anderen Texten nach Gedanken suchen, die nicht dastehen.",
+   "gegenwart": "Kinder in Klasse 3 kennen Sätze wie „Keine Lust“ aus der Pause, von anderen und von sich selbst. Sie wissen, dass dahinter manchmal Ärger oder Angst steckt, sprechen aber selten darüber. Die erfundene Figur erlaubt das, ohne dass jemand über sich reden muss.",
+   "zukunft": "Zwischen Gesagtem, Getanem und Gedachtem zu unterscheiden, wird in Klasse 4 und später für Figurenbeschreibungen und Deutungen gebraucht. Auch der Beleg mit Zeilennummer beginnt hier als einfache Gewohnheit.",
+   "struktur": "Die Geschichte sagt Bens Gedanken nicht. Sie gibt nur Worte, Handlungen und am Ende die lose Sohle. Die Gedanken sind deshalb erschlossen und hängen an diesen Spuren. Ein Gedanke, der keiner Spur widerspricht, ist möglich. Einer, der ihnen widerspricht, passt nicht.",
+   "zugang": "Der Widerspruch zwischen dem Satz „Keine Lust“ und dem heimlichen Blick zum Ball wird vorgespielt, bevor gelesen wird. Die zurückgehaltene letzte Zeile macht aus dem Text ein kleines Rätsel. Die Denkblase ist aus Comics bekannt.",
+   "reduktion": "Der Text ist kurz und eigens so gebaut, dass Verhalten und Worte sich sichtbar widersprechen. Feinheiten wie erlebte Rede oder ein wechselnder Erzähler fehlen. Innerer Monolog heißt hier vereinfacht „was jemand im Kopf spricht“. Das trifft die Ich-Form und die Innensicht.",
+   "methodik": "Erst markieren, dann drei Denkblasen, dann der zusammenhängende Monolog: So steht vor jedem Schreibschritt Material bereit. Ein sofortiger Monolog würde schreibschwache Kinder leer ausgehen lassen. Die Prüftabelle kommt erst nach dem Schreiben zum Einsatz, liegt aber vorher offen, damit die Kriterien bekannt sind.",
+   "diff": "Alle geben Ben Gedanken und prüfen sie am Text. Basis spricht zuerst mit dem Nachbarkind und schreibt mit Satzanfängen mindestens drei Sätze. Erweitert belegt mit Zeilennummern und schreibt zusätzlich aus Jules begrenzter Sicht. Die Lehrkraft entscheidet nach der ersten Denkblase: Wer nach drei Minuten nichts hat, spricht den Gedanken zuerst vor.",
+   "schwierig": "Kinder erfinden eine neue Vorgeschichte, die nicht zum Text passt: Die Lehrkraft fragt nach der Zeile, die das zeigt. Kinder schreiben in der Er-Form: Sie legen die Hand an die Stirn und sprechen den Satz als Ben. Alle schreiben nur „Mein Schuh ist kaputt“: Die Frage „Und was fühlt er dabei?“ öffnet weitere Sätze."
+  }
  },
  "blaetter": [
   {
@@ -474,7 +581,8 @@
    "s": {
     "titel": "Keine Lust",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -516,7 +624,8 @@
    "s": {
     "titel": "Was Ben denkt",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -551,7 +660,8 @@
    "s": {
     "titel": "Ben auf der Bank",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

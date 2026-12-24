@@ -1,0 +1,596 @@
+{
+ "thema": "sachunterricht/strom",
+ "titel": "Braucht das Strom? Mit Klebepunkten durch unser Klassenzimmer",
+ "kurz": "Die Kinder markieren Dinge mit Klebepunkten, klären Streitfälle und ordnen Geräte nach Steckdose oder Batterie und nach dem, was sie tun.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Geräte aus dem Alltag danach unterscheiden, ob sie Strom brauchen, woher er kommt und was sie damit tun",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-11",
+    "t": "ausgewählte technische Geräte aus ihrem Alltag funktional unterscheiden"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welche Dinge Strom brauchen und was sie damit machen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Rundgang mit Klebepunkten",
+     "mass": "vorsichtig",
+     "inhalt": "Dinge, die Strom brauchen, und Dinge ohne Strom",
+     "op": "markieren"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit grünen und roten Punkten an gut sichtbaren Dingen",
+     "erw": "zusätzlich mit gelben Punkten an Streitfällen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den gelben Streitfällen",
+     "mass": "mit einem Zeichen als Beweis",
+     "inhalt": "",
+     "op": "zeigen",
+     "nach": "woran man sieht, dass ein Gerät Strom braucht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf Kabel oder Batteriefach",
+     "erw": "und nennt ein Gerät, bei dem beides vorkommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Bildkarten",
+     "mass": "richtig",
+     "inhalt": "Geräte nach Steckdose oder Batterie und nach ihrer Wirkung",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Ablagen „Stecker“ und „Batterie“",
+     "erw": "und zu jeder Wirkung zusätzlich ein Ding ohne Strom"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Abschlussrunde",
+     "mass": "sicher",
+     "inhalt": "die Regel zur Steckdose mit Geste",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Nachsprechen mit Stopp-Hand",
+     "erw": "und erklärt einem Kind, warum die Regel gilt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zweimal rühren",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt einen Schneebesen und einen Handrührer mit hochgebundenem Kabel in die Mitte. Der Stecker bleibt unbenutzt.\nRührt mit dem Schneebesen in einer leeren Schüssel: „Was bewegt hier?“\nHält den Handrührer daneben: „Und hier?“\nFragt: „Was ist anders?“ und zeigt Kabel und Stecker.\nLegt die Auftragskarten aus und spricht die Regel: „Wir schauen. Stecker, Kabel und Steckdose fassen wir nie an.“",
+    "kinder": "Antworten: „Die Hand.“, „Der braucht Strom.“\nZeigen auf das Kabel.\nZeigen die Stopp-Hand und sprechen die Regel nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Schneebesen, 1 Handrührer mit hochgebundenem Kabel, 1 leere Schüssel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Auftragskarten"
+     }
+    ],
+    "kommentar": "Zwei Dinge für dieselbe Tätigkeit zeigen den Unterschied, ohne dass jemand lesen muss."
+   },
+   {
+    "phase": "Punktejagd im Raum",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lerngang",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar 4 grüne, 4 rote und 2 gelbe Punkte.\nSpricht: „Grün: braucht Strom. Rot: braucht keinen. Gelb: Wir sind nicht sicher.“\nMacht an zwei Dingen vor: ein Buch rot, die Lampe am Tisch grün.\nSagt: „Der Punkt kommt auf das Ding, nie auf Stecker oder Kabel.“\nGeht mit und fragt einzelne Paare: „Warum grün?“",
+    "kinder": "Gehen zu zweit durch das Klassenzimmer und den abgesprochenen Flurabschnitt.\nKleben Punkte und sagen dem Partnerkind: „Das hat eine Batterie“, „Das geht von selbst“.\nKommen nach dem Klang zurück in den Kreis.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 4 grüne, 4 rote, 2 gelbe Klebepunkte"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Klangschale"
+     }
+    ],
+    "kommentar": "Die Kinder untersuchen Dinge dort, wo sie stehen. Gelb erlaubt Unsicherheit und gibt der nächsten Phase ihren Stoff.",
+    "auftrag": [
+     "11 Minuten",
+     "Klebt Punkte auf Dinge.",
+     "Zu zweit, abwechselnd kleben",
+     "Vorgemachtes Beispiel, Punktekarte",
+     "Fertig, wenn die Punkte verklebt sind",
+     "Gemeinsamer Rundgang zu den gelben Punkten",
+     "Punktejagd"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt grüne und rote Punkte auf Dinge, die das Partnerkind zeigt, und zeigt dazu auf Kabel oder Batteriefach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht mit allen Punkten auch schwierige Dinge: Wanduhr, Tafel, Fenstergriff, Heizkörper, Taschenrechner."
+     }
+    ]
+   },
+   {
+    "phase": "Gelbe Fälle: Woran sieht man es?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Geht mit allen zu drei bis vier gelben Punkten.\nFragt jedes Mal: „Seht ihr ein Kabel? Ein Fach für Batterien? Macht es allein etwas?“\nZeigt ein leeres Batteriefach und zwei Batterien und erklärt: „Batterien sind Strom zum Mitnehmen.“\nSagt: „Batterien nicht aufmachen und nicht in den Mund.“\nWechselt gelb gegen grün oder rot.",
+    "kinder": "Suchen Zeichen und zeigen sie.\nVermuten beim Heizkörper: „Warm, aber kein Kabel.“\nEntscheiden mit Daumen und kleben den neuen Punkt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Gerät mit offenem, leerem Batteriefach, 2 Batterien"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichen für Strom"
+     }
+    ],
+    "kommentar": "Streitfälle erzwingen Gründe. Das Kabel und das Batteriefach werden zum Merkmal, das jedes Kind selbst prüfen kann."
+   },
+   {
+    "phase": "Woher? Und was macht es?",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jeder Vierergruppe zwei Ablagen, „Stecker“ und „Batterie“, acht Gerätekarten und acht Wirkungskarten, jede Wirkung zweimal.\nMacht vor: Toaster zum Stecker, Flamme daneben, „Er macht warm“.\nSagt: „Erst sortieren, dann ein Wirkungsbild dazulegen.“\nGeht herum und fragt: „Woran siehst du das? Macht er noch etwas?“",
+    "kinder": "Sortieren reihum je eine Karte und sprechen: „Die Taschenlampe hat eine Batterie und macht Licht.“\nLegen zum Handrührer das Rad.\nStreiten beim Toaster mit dem Partner und zeigen auf den Stecker.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Ablagebögen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gerätekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wirkungskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Ablagen und Karten ohne Strom"
+     }
+    ],
+    "kommentar": "Zwei Ordnungen an denselben Karten trennen Herkunft und Wirkung. Die Bildkarten brauchen kein Lesen.",
+    "auftrag": [
+     "9 Minuten",
+     "Ordnet die Karten: Stecker oder Batterie, und was macht es?",
+     "In der Vierergruppe, reihum",
+     "Beispiel vom Lehrer, Bilder auf den Karten",
+     "Fertig, wenn jede Karte ein Wirkungsbild hat",
+     "Die Nachbargruppe schaut mit",
+     "Gerätekarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sortiert die acht Geräte nach Stecker oder Batterie."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt zu jeder Wirkung zusätzlich eine Karte „ohne Strom“ dazu: Kerze, Wärmflasche, Schneebesen, Glocke."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Stecker-Versprechen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Zeigt zwei Karten: „Was macht das Gerät? Woher kommt der Strom?“\nLegt Toaster und Spielzeugauto nebeneinander und fragt: „Womit dürft ihr allein spielen? Wann holt ihr einen Erwachsenen?“\nSpricht vor: „Steckdose ist tabu. Ich frage immer einen Erwachsenen.“\nZeigt die Stopp-Hand, alle sprechen mit.\nZeigt noch einmal Schneebesen und Rührer: „Wer braucht Strom?“\nDaumenprobe zum Kinderziel.",
+    "kinder": "Antworten in ganzen Sätzen: „Der Toaster hat einen Stecker und macht warm.“\nSprechen das Versprechen mit Stopp-Hand.\nZeigen mit dem Daumen.\nSagen: „Mit dem Auto spiele ich. Beim Toaster frage ich.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gerätekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Regel steht am Ende und wird mit einer Geste verankert, damit sie auch ohne Text behalten wird."
+   }
+  ],
+  "material": "1 Schneebesen, 1 Handrührer (Kabel mit Band hochgebunden), 1 Schüssel, 1 Klangschale\nJe Paar (12 Paare): 4 grüne, 4 rote, 2 gelbe Klebepunkte\n1 Gerät mit leerem Batteriefach, 2 Batterien\nJe Gruppe (6 Gruppen): 2 Bögen A4 als Ablagen, Kartensätze (Geräte, Wirkungen, Ablagebilder), für Erweitert Karten ohne Strom",
+  "notizen": "Plan B\n– Wenig Geräte im Raum: Vorher eine Station mit Wecker, Taschenlampe, Radio und Spielzeugauto aufbauen.\n– Flur nicht verfügbar: nur Klassenzimmer.\nErwartetes Ergebnis\n– Grün: Lampen, Bildschirm, Tablet. Rot: Buch, Stuhl, Schere. Gelb oft Wanduhr, Heizkörper, Tafel.\nSicherheit\n– Stecker, Kabel, Steckdosen und Verteilerleisten werden weder berührt noch beklebt. Den Raum vorher auf defekte Kabel prüfen.\n– Batterien nur zeigen. Keine Knopfzellen mitbringen.\nOrganisation\n– Punkte am Ende wieder abziehen, am besten gleich mit zwei Helfern.",
+  "sachanalyse": "Geräte mit Strom erkennen\n– Kinder können Geräte kennzeichnen, woran man sie erkennt und was Strom bewirken kann: Wärme, Licht, Bewegung, Geräusche [[skfspur 1–2]]\n– Fragt man, was Strom kann, fehlt oft die Wärmewirkung [[moeller18 168]]\n– Im Verbraucher wird die übertragene Energie in andere Energieformen umgewandelt [[leies]]\n– Eine Batterie liefert Strom für kleine Geräte [[nawistrom]]\n– Nur etwa 5 % der Energie einer Glühlampe werden zu Licht, etwa 95 % zu Wärme [[nawistrom]]\nSicherheit\n– Nie etwas in die Steckdose stecken [[vdekind]]\n– Elektrogeräte nie mit nassen Händen anfassen und keine mit beschädigtem Kabel benutzen [[dshweb]]\n– Batterien nie öffnen oder erhitzen [[scilu 1]]\n– Auch scheinbar leere Knopfzellen gehören außer Reichweite von Kindern [[bfrknopf]]",
+  "lernvoraussetzungen": "Die Kinder kennen Lampen, Spielzeug und Küchengeräte aus dem Alltag. Sie können Bildkarten sortieren und zu zweit gehen, ohne andere zu stören. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bekannte Geräte im Klassenraum benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "sich leise im Raum bewegen und auf ein Zeichen zurückkommen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Karten nach einem Merkmal sortieren",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was sich bewegt, braucht Strom."
+    },
+    {
+     "t": "Ohne Kabel braucht ein Gerät keinen Strom."
+    },
+    {
+     "t": "Strom macht vor allem Licht, an Wärme denken Kinder kaum.",
+     "b": [
+      "moeller18",
+      "168"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ablagen mit Bild statt Schrift und ein Partnerkind beim Kleben",
+     "art": "diff"
+    },
+    {
+     "t": "Dinge ohne Strom zu jeder Wirkung für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Sätze mit „macht“ vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Flur und Klassenraum vorher auf Gefahrstellen prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Klassenraum und Flurstück auf kaputte Stecker oder lose Kabel prüfen und Kollegen über den Rundgang informieren",
+    "tage": 2
+   },
+   {
+    "t": "Handrührer mit hochgebundenem Kabel, Schneebesen, Gerät mit leerem Batteriefach und Batterien bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Kartensätze sechsmal drucken und schneiden, Punkte für jedes Paar abzählen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "schauen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "nicht anfassen",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichen für Strom",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Stecker und Kabel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 105 h110 q30 0 30 -20'/><rect x='170' y='62' width='20' height='22' rx='4'/><path d='M175 62 v-12 M185 62 v-12'/></svg>"
+     },
+     {
+      "v": "Batterie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='45' width='130' height='50' rx='6'/><path d='M160 60 h12 v20 h-12 M55 70 h25 M67 58 v24 M110 70 h25'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Gerätekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Stehlampe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M55 20 h50 l18 42 h-86 z M80 62 v55 M55 120 h50'/><path d='M105 120 h30 M150 105 q30 0 30 -20'/><rect x='170' y='62' width='20' height='22' rx='4'/><path d='M175 62 v-12 M185 62 v-12'/></svg>"
+     },
+     {
+      "v": "Taschenlampe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 40 l40 14 h80 v34 h-80 l-40 14 z'/><rect x='80' y='62' width='34' height='18' rx='2'/><path d='M114 67 h5 v8 h-5'/><path d='M86 71 h8 M103 71 h6 M106 68 v6' stroke-width='2'/><path d='M22 50 l-16 -8 M22 71 h-18 M22 92 l-16 8'/></svg>"
+     },
+     {
+      "v": "Toaster",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='55' width='110' height='65' rx='14'/><path d='M55 55 v-28 h24 v28 M92 55 v-28 h24 v28 M140 75 h8'/><path d='M150 105 q30 0 30 -20'/><rect x='170' y='62' width='20' height='22' rx='4'/><path d='M175 62 v-12 M185 62 v-12'/></svg>"
+     },
+     {
+      "v": "Wasserkocher",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M45 40 h75 l10 85 h-95 z M120 50 q35 0 8 45 M45 50 l-18 -12'/><path d='M65 25 q-8 -8 0 -16 M95 25 q-8 -8 0 -16'/><path d='M150 105 q30 0 30 -20'/><rect x='170' y='62' width='20' height='22' rx='4'/><path d='M175 62 v-12 M185 62 v-12'/></svg>"
+     },
+     {
+      "v": "Handrührer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M35 30 h90 q25 0 25 30 h-25 l-8 -10 h-82 z'/><path d='M60 50 v25 M95 50 v25'/><ellipse cx='60' cy='98' rx='12' ry='24'/><ellipse cx='95' cy='98' rx='12' ry='24'/><path d='M150 105 q30 0 30 -20'/><rect x='170' y='62' width='20' height='22' rx='4'/><path d='M175 62 v-12 M185 62 v-12'/></svg>"
+     },
+     {
+      "v": "Spielzeugauto",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 85 h140 v-22 h-30 l-20 -25 h-50 l-20 25 h-20 z'/><circle cx='65' cy='100' r='17'/><circle cx='140' cy='100' r='17'/><rect x='80' y='56' width='34' height='18' rx='2'/><path d='M114 61 h5 v8 h-5'/><path d='M86 65 h8 M103 65 h6 M106 62 v6' stroke-width='2'/></svg>"
+     },
+     {
+      "v": "Küchenradio",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='50' width='120' height='75' rx='8'/><circle cx='65' cy='88' r='22'/><path d='M105 70 h30 M105 85 h30 M50 50 l70 -35'/><path d='M150 105 q30 0 30 -20'/><rect x='170' y='62' width='20' height='22' rx='4'/><path d='M175 62 v-12 M185 62 v-12'/></svg>"
+     },
+     {
+      "v": "Spieltelefon",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='55' y='20' width='80' height='118' rx='14'/><rect x='68' y='32' width='54' height='34'/><circle cx='75' cy='78' r='4'/><circle cx='75' cy='93' r='4'/><circle cx='95' cy='78' r='4'/><circle cx='95' cy='93' r='4'/><circle cx='115' cy='78' r='4'/><circle cx='115' cy='93' r='4'/><rect x='80' y='108' width='34' height='18' rx='2'/><path d='M114 113 h5 v8 h-5'/><path d='M86 117 h8 M103 117 h6 M106 114 v6' stroke-width='2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wirkungskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Licht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='100' cy='55' r='32'/><path d='M86 84 v22 h28 v-22 M88 114 h24'/><path d='M100 8 v8 M52 20 l8 8 M148 20 l-8 8 M42 56 h14 M144 56 h14'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "Wärme",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M100 15 q45 50 30 82 q-8 28 -30 28 q-22 0 -30 -28 q-10 -30 12 -48 q0 22 12 24 q-8 -30 6 -58z'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "Bewegung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='100' cy='70' r='50'/><circle cx='100' cy='70' r='8'/><path d='M100 20 v100 M50 70 h100 M65 35 l70 70 M135 35 l-70 70'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "Ton",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M80 105 V30 l55 -12 v75'/><ellipse cx='67' cy='107' rx='15' ry='11' fill='%23222'/><ellipse cx='122' cy='95' rx='15' ry='11' fill='%23222'/></svg>",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Ablagen und Karten ohne Strom",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Stecker",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 105 h110 q30 0 30 -20'/><rect x='170' y='62' width='20' height='22' rx='4'/><path d='M175 62 v-12 M185 62 v-12'/></svg>"
+     },
+     {
+      "v": "Batterie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='45' width='130' height='50' rx='6'/><path d='M160 60 h12 v20 h-12'/></svg>"
+     },
+     {
+      "v": "ohne Strom: Kerze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='80' y='55' width='40' height='70'/><path d='M100 55 v-10 M100 45 q-14 -14 0 -32 q14 18 0 32'/></svg>"
+     },
+     {
+      "v": "ohne Strom: Wärmflasche",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='55' y='35' width='90' height='95' rx='20'/><path d='M85 35 v-20 h30 v20 M70 70 h60 M70 95 h60'/></svg>"
+     },
+     {
+      "v": "ohne Strom: Schneebesen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M100 10 v55 M100 65 q-40 25 0 65 q40 -40 0 -65 M100 65 q-15 30 0 65 q15 -35 0 -65'/></svg>"
+     },
+     {
+      "v": "ohne Strom: Glocke",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 105 q0 -85 40 -85 q40 0 40 85 z M45 105 h110'/><circle cx='100' cy='120' r='10'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Braucht es Strom?\ngrün: ja          rot: nein          gelb: wir prüfen\n\nStecker und Kabel oder Batterie\nLicht, Wärme, Bewegung, Ton\n\nSteckdose ist tabu. Ich frage immer einen Erwachsenen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mein Gerät raten",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Ein Kind nimmt eine Gerätekarte und verrät sie nicht. Es macht das Gerät nach, ohne Worte. Das andere rät und sagt, was es macht und woher der Strom kommt.“",
+   "kinder": "Spielen abwechselnd Föhn, Rührer oder Radio nach und antworten: „Ein Radio, es macht Töne, es hat einen Stecker.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Gerätekarten"
+    }
+   ],
+   "kommentar": "Die beiden Merkmale werden ohne Karten abgerufen. Lohnt sich, wenn die Gruppen früh fertig sortiert haben."
+  },
+  "dida": {
+   "gegenwart": "Schon beim Aufstehen begegnen Erstklässlern Lampe, Zahnbürste, Radio und Toaster. Sie bedienen manches selbst und wissen oft nicht, was davon mit der Steckdose verbunden ist.",
+   "zukunft": "Die Frage, woher die Energie kommt und was ein Gerät daraus macht, trägt später den Stromkreis, die Energiewandlung und den sparsamen Umgang. Die Steckdosenregel begleitet alle weiteren Stunden.",
+   "struktur": "Ein Gerät braucht eine Stromquelle und bewirkt etwas: Licht, Wärme, Bewegung oder Ton. Quelle und Wirkung sind voneinander unabhängig, denn Licht gibt es aus Batterie und Steckdose.",
+   "exemplar": "Die acht Geräte stehen für die vielen Elektrodinge im Haushalt. Wer an ihnen Kabel und Batteriefach prüft, kann auch unbekannte Geräte einordnen.",
+   "zugang": "Schneebesen und Handrührer tun dasselbe und sind doch verschieden. Aus diesem Vergleich entsteht die Frage, die die Kinder dann an echten Dingen des Raums prüfen.",
+   "bildung": "Die Kinder erfahren, dass Technik Arbeit abnimmt und dafür eine Quelle braucht. Sie erleben sich als jemand, der genau hinschaut und Gefahren respektiert, statt überall anzufassen.",
+   "reduktion": "Ausgewählt sind Herkunft und Wirkung. Stromkreis, Spannung und Leiter bleiben weg, weil sie für Klasse 1 unsichtbar sind. Der Akku zählt vereinfacht zur Batterie, denn er ist eine wieder aufladbare Stromquelle zum Mitnehmen.",
+   "lernaufgabe": "„Welche Dinge hier brauchen Strom? Klebt Punkte und zeigt, woran ihr es erkennt.“ Die Aufgabe führt ins eigene Untersuchen, und die gelben Punkte zeigen, dass Unsicherheit ein Grund zum Nachsehen ist.",
+   "methodik": "Erst wird gesammelt, dann geklärt, erst danach geordnet: So kommen die Merkmale aus Fällen, die die Kinder selbst gewählt haben. Die Paare bewegen sich im Raum, die Vierergruppen arbeiten mit Bildern. Die Regel zur Steckdose steht vor dem Rundgang und noch einmal am Schluss.",
+   "diff": "Alle markieren, klären Streitfälle und ordnen Karten. Basis klebt an den Dingen, die das Partnerkind zeigt, und sortiert nur nach Stecker oder Batterie. Erweitert sucht schwierige Fälle und legt zu jeder Wirkung ein Ding ohne Strom dazu.",
+   "schwierig": "Alles, was sich bewegt, gilt als Strom: Schere und Tür gemeinsam prüfen und fragen, wer sie bewegt. Kinder kleben an Steckdosen: die Stopp-Hand zeigen und den Punkt versetzen. Die Heizung wärmt ohne Kabel und bleibt gelb: als offene Frage aufschreiben.",
+   "momente": "Beim Kleben: Schaut das Kind nach einem Kabel oder folgt es dem Partner? Bei den gelben Fällen: Nennt es ein Zeichen als Grund? Beim Sortieren: Unterscheidet es Herkunft und Wirkung? Die Stopp-Hand zeigt, ob die Regel sitzt."
+  },
+  "ziele": [
+   "Der Schüler kann beim Rundgang mit Klebepunkten vorsichtig Dinge, die Strom brauchen, und Dinge ohne Strom markieren.",
+   "Der Schüler kann an den gelben Streitfällen mit einem Zeichen als Beweis zeigen, woran man sieht, dass ein Gerät Strom braucht.",
+   "Der Schüler kann mit den Bildkarten richtig Geräte nach Steckdose oder Batterie und nach ihrer Wirkung ordnen.",
+   "Der Schüler kann in der Abschlussrunde sicher die Regel zur Steckdose mit Geste nennen."
+  ]
+ },
+ "blaetter": []
+}

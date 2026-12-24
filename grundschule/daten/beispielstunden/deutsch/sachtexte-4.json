@@ -1,0 +1,810 @@
+{
+ "thema": "deutsch/sachtexte",
+ "titel": "Von der Blüte zum Apfel: Unser Sachtext wird ein Legefilm",
+ "kurz": "Vierergruppen gliedern einen Sachtext, planen eigene Sprechsätze, filmen ihn in Legetechnik und prüfen mit einer Nachbargruppe, was ankommt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Einem Sachtext gezielt Informationen entnehmen und Abschnitte mit Teilüberschriften gliedern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-15",
+    "t": "Teilüberschriften bilden"
+   }
+  },
+  "grobziel2": "Ausgewählte Inhalte eines Sachtextes als Erklärfilm planen und aufnehmen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "Redebeiträge (z. B. Vorträge, Gedichte, Buchvorstellungen, Rollenspiele, Interviews, Tonaufnahmen, Podcasts, Erklärvideos) planen und funktionsangemessen vortragen bzw. aufnehmen (erzählend, erklärend, informierend, argumentierend, präsentierend)"
+   }
+  },
+  "kinderziel": "Heute erkläre ich in unserem Film so, dass andere den Weg zum Apfel verstehen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Sachtext",
+     "mass": "selbstständig",
+     "inhalt": "zu jedem Abschnitt Schlüsselwörter und eine Teilüberschrift",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit Wahlkarten, die je Abschnitt Überschrift und drei Wörter anbieten",
+     "erw": "ohne Karten und mit einer Begründung für die Wahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Drehplan",
+     "mass": "mit eigenen Worten",
+     "inhalt": "zu jedem Feld höchstens zwei Sprechsätze",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Schlüsselwörtern der Karte als Gerüst",
+     "erw": "mit Ergänzungen aus einem Sachbuch und einem Jahreskreis als Schaubild"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Legen und Aufnehmen",
+     "mass": "zuverlässig",
+     "inhalt": "die eigene Rolle in der Gruppe",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "beim Legen oder Sprechen mit Stichwortzettel",
+     "erw": "beim Faktencheck mit dem Text oder beim Führen der Kamera"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Film der anderen Gruppe",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den dargestellten Ablauf",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit fünf kleinen Bildern",
+     "erw": "mit Pfeilen, Fachwörtern und einem Verbesserungstipp"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Film",
+     "mass": "begründet",
+     "inhalt": "eine Stelle, die Zuschauende nicht verstanden haben,",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Hinweis der Nachbargruppe",
+     "erw": "durch Vergleich mit dem Sachtext und Änderung von Bild oder Satz"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Zweimal dieselbe Erklärung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt „Vom Korn zum Brot“ vor: zuerst mit vielen Zetteln, der Hand im Bild und einem langen Satz.\nLegt dann dasselbe noch einmal ruhig: Korn, Mehl, Teig, Brot, je ein kurzer Satz, ein Fachwort sichtbar.\nFragt: „Was hat beim zweiten Mal geholfen? Was hat abgelenkt?“\nHält die Regeln an der Tafel fest.",
+    "kinder": "Vergleichen: „Beim ersten Mal wusste ich nicht, wohin ich schauen soll.“\nNennen Regeln: ein Gedanke je Bild, kurze Sätze, Hände raus, Fachwort zeigen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Musterlegen „Vom Korn zum Brot“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Regeln, Satzstarter und Lösungen"
+     }
+    ],
+    "kommentar": "Die Kinder leiten die Kriterien selbst ab. Das Beispiel hat ein anderes Thema, damit nichts vorweggenommen wird.",
+    "kommentarAp": "Die missglückte Fassung darf komisch sein. Das nimmt die Angst, selbst etwas Unfertiges zu zeigen."
+   },
+   {
+    "phase": "Verstehensphase: Fünf Abschnitte, fünf Überschriften",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt Blatt 1 aus. „Zuerst liest jedes Kind allein und unterstreicht. Dann einigt ihr euch auf Überschriften.“\nKlärt bei Bedarf Narbe, Bestäubung, Befruchtung am Bild.\nFragt Gruppen: „Ist Bestäubung dasselbe wie Befruchtung? Wo steht das?“",
+    "kinder": "Lesen, unterstreichen und vergleichen.\nSchlagen Überschriften vor, zum Beispiel „Die Biene als Botin“, und schreiben sie in den Drehplan.\nBelegen: „Bestäubung ist das Abstreifen in Abschnitt 3, Befruchtung kommt erst in Abschnitt 4.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wahlkarten zu den Abschnitten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Regeln, Satzstarter und Lösungen"
+     }
+    ],
+    "kommentar": "Nur wer Bestäubung und Befruchtung trennt, kann den Ablauf richtig legen. Die Überschrift verdichtet jeden Abschnitt.",
+    "kommentarAp": "Erst allein, dann gemeinsam: Langsame Leser haben ihre Zeit, alle bringen etwas in die Gruppe.",
+    "auftrag": [
+     "14 Minuten",
+     "Lies, unterstreiche und findet Überschriften.",
+     "Erst allein, dann zu viert",
+     "Wahlkarten, Bilder an der Tafel",
+     "Fertig, wenn fünf Überschriften im Plan stehen.",
+     "Vergleicht mit dem Text: Passt jede Überschrift?",
+     "Blatt „Von der Blüte zum Apfel“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt je Abschnitt aus der Wahlkarte eine Überschrift und unterstreicht die drei genannten Wörter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Findet Überschriften selbst und vergleicht eine Aussage mit dem Sachbuch."
+     }
+    ]
+   },
+   {
+    "phase": "Planungsphase: Der Drehplan",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die Tabelle: „Jedes Kind plant ein Feld von 1 bis 4. Feld 5 plant ihr gemeinsam.“\nSagt: „Legt das Textblatt umgedreht zur Seite, sprecht euren Satz, schreibt ihn dann auf.“\nPrüft bei jeder Gruppe einen Satz: „Sind das eure Worte?“",
+    "kinder": "Schreiben ihre Sätze, lesen sie vor und verbessern gemeinsam.\nÜbertragen die Felder der anderen ins eigene Blatt nur in Stichwörtern.\nStreichen zu lange Sätze.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wahlkarten zu den Abschnitten"
+     },
+     {
+      "typ": "frei",
+      "name": "Sachbuch über Obstbäume"
+     }
+    ],
+    "kommentar": "Das Abdecken verhindert Abschreiben und zeigt sofort, was noch nicht verstanden ist.",
+    "kommentarAp": "Das eigene Feld gibt jedem Kind Verantwortung für einen Teil des Films.",
+    "auftrag": [
+     "14 Minuten",
+     "Plant Bild und höchstens zwei Sätze für jedes Feld.",
+     "Zu viert, jedes Kind ein Feld, Feld 5 gemeinsam",
+     "Text, Überschriften, Wahlkarten",
+     "Fertig, wenn alle fünf Zeilen gefüllt sind.",
+     "Lest den Plan als Film laut vor.",
+     "Drehplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut die Sätze aus den Schlüsselwörtern der Wahlkarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ergänzt aus dem Sachbuch und zeichnet einen Jahreskreis mit vier Jahreszeiten als Schlussbild."
+     }
+    ]
+   },
+   {
+    "phase": "Werkphase: Figuren und Probe",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt Figurenkarten, Scheren und ein braunes oder blaues Tonpapier als Grund.\nVergibt Rollen: Legen, Sprechen, Kamera, Faktencheck. „Zwei dürfen legen und sprechen abwechselnd.“\nFordert zwei Proben mit Stoppuhr: „Höchstens 90 Sekunden.“",
+    "kinder": "Schneiden Figuren aus und zeichnen fehlende selbst.\nProben: Legen, Sprechen, Zeit nehmen.\nDas Faktencheck-Kind hält den Text daneben und ruft „Halt“, wenn etwas nicht stimmt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Tonpapiere, Scheren, Stoppuhren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Figuren zum Ausschneiden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Beim Proben fällt auf, wo Bild und Satz nicht zusammenpassen. Der Faktencheck hält den Text im Spiel.",
+    "kommentarAp": "Klare Rollen verhindern, dass ein Kind alles macht. Alle haben vorher ein Feld geplant.",
+    "auftrag": [
+     "18 Minuten",
+     "Bastelt die Figuren und probt den Film zweimal.",
+     "Zu viert mit Rollen",
+     "Drehplan, Rollenkarten",
+     "Fertig, wenn eine Probe ohne Halt unter 90 Sekunden bleibt.",
+     "Faktencheck am Text",
+     "Figuren und Probe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen und Sprechen mit dem Stichwortzettel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Faktencheck am Text, Kamera und Jahreskreis als Schlussbild."
+     }
+    ]
+   },
+   {
+    "phase": "Präsentationsphase: Film ab",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Präsentation",
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt je Gruppe ein Tablet in eine Halterung in Klassenraum, Nebenraum und Flur.\nErinnert: „Nur Hände und Figuren im Bild.“\nLässt in zwei Runden aufnehmen: Gruppen 1 bis 3 filmen, 4 bis 6 proben leise, dann Wechsel.\nHilft beim ersten Abspielen.",
+    "kinder": "Legen und sprechen in einem Durchgang.\nSehen sich die Aufnahme an und entscheiden: behalten oder einmal neu.\nNennen im Abspann: „Nach dem Sachtext ‚Von der Blüte zum Apfel‘ aus dem Unterricht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Tablets mit Halterung oder Bücherstapel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Ein Durchgang ohne Schnitt reicht. Das Ansehen zeigt der Gruppe selbst, was zu leise oder verdeckt ist.",
+    "kommentarAp": "Aufgeregte Kinder dürfen einmal wiederholen. Ohne Gesichter im Bild fällt das Sprechen leichter."
+   },
+   {
+    "phase": "Anschlussphase: Prüfen lassen und verbessern",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Bildet Gruppenpaare. „Schaut den Film, legt das Gerät weg und zeichnet den Ablauf.“\n„Vergleicht: Wo fehlt etwas? Liegt es am Zuschauen oder am Film?“\nLässt eine Stelle verbessern: neu legen oder Satz ändern.",
+    "kinder": "Schauen, zeichnen und vergleichen.\nSagen zum Beispiel: „Die Befruchtung haben wir nicht gesehen.“\nÄndern Bild oder Satz und nehmen die Stelle neu auf oder spielen sie vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tablets"
+     }
+    ],
+    "kommentar": "Das gezeichnete Gedächtnisbild ist eine ehrliche Prüfung des Films. Daraus folgt eine gezielte Überarbeitung.",
+    "kommentarAp": "Die Rückmeldung betrifft den Film, nicht die Kinder. Jede Gruppe gibt und bekommt sie."
+   },
+   {
+    "phase": "Reflexion: Was macht eine Erklärung gut?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Zeigt einen Ausschnitt, wenn die Gruppe einverstanden ist.\nFragt: „Was musstet ihr weglassen? Warum?“\nFragt: „Was habt ihr erst beim Erklären verstanden?“\nBlitzlicht: „Beim nächsten Erklären achte ich auf …“",
+    "kinder": "Berichten: „Die Schuppen haben wir weggelassen, sonst wäre es zu lang.“\nNennen Aha-Momente, etwa den Unterschied von Bestäubung und Befruchtung.\nFormulieren je einen Vorsatz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Regeln, Satzstarter und Lösungen"
+     }
+    ],
+    "kommentar": "Auswählen und Weglassen werden als Leistung sichtbar und auf spätere Vorträge übertragen.",
+    "kommentarAp": "Jedes Kind sagt einen Satz. Der Vorsatz richtet den Blick nach vorn."
+   }
+  ],
+  "material": "Je Kind: Blatt „Von der Blüte zum Apfel“ (2 Seiten, einseitig), Bleistift\n6 Tablets mit Kamera und Halterung\n6 Tonpapiere A3, Scheren, Stifte, 6 Stoppuhren\n1 bis 2 Sachbücher über Obstbäume\nFür das Musterlegen: lose Zettel",
+  "notizen": "Plan B\n– Ohne Tablets: Jede Gruppe trägt den Legefilm vor der Nachbargruppe live vor.\n– Zeit knapp: Verbesserung nur besprechen. Figuren grob ausreißen statt ausschneiden.\nErwartete Ergebnisse\n– Fünf Bilder in richtiger Folge. Häufig fehlt die Befruchtung oder wird mit der Bestäubung verwechselt.\nSicherheit und Datenschutz\n– Nur Hände und Figuren filmen. Auch Stimmen bleiben auf den Schulgeräten, Weitergabe nur mit Einwilligung.\n– Kabel nicht quer durch den Raum legen.\nOrganisation\n– Gruppen 1 bis 3 filmen zuerst, 4 bis 6 proben leise, dann Wechsel.",
+  "sachanalyse": "Sachtexte verstehen und gliedern\n– Während des Lesens unterstreichen Kinder Schlüsselwörter, gliedern Sinnabschnitte und bilden Teilüberschriften [[lpdth26 25]]\n– Absätze, Zwischenüberschriften und Abbildungen helfen bei der Orientierung [[lpdlsa26 28]]\n– Nach dem Lesen erstellen Kinder Schaubilder und prüfen Aussagen [[lpdth26 25]]\nUmformen und Verantworten\n– Inhalte eines Sachtextes werden in eine andere Textform überführt, das Eigentum an Texten wird geachtet [[lpdlsa26 30]]\n– Zum Suchen dienen auch Zeitschriften, Podcasts und die Bibliothek [[lpdlsa26 29]]\n– Kinder prüfen, wie verlässlich eine Information ist [[lpdlsa26 29]]\n– Zu den Sachtexten gehört auch das Sachbuch [[lpdlsa26 20]]",
+  "lernvoraussetzungen": "Die Kinder lesen Sachtexte selbstständig und kennen das Unterstreichen. Sie haben in Gruppen mit Rollen gearbeitet und ein Tablet zum Filmen bedient. Teile der Blüte sind aus dem Sachunterricht bekannt oder werden am Bild geklärt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Text von einer Seite sinnentnehmend lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Rollen in der Gruppe absprechen und einhalten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "mit dem Tablet filmen und ansehen",
+     "kb": "methode",
+     "tz": [
+      3,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bestäubung und Befruchtung sind dasselbe."
+    },
+    {
+     "t": "Ein guter Film muss alles enthalten, was im Text steht."
+    },
+    {
+     "t": "Der Apfel wächst aus den Blütenblättern."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wahlkarten mit Überschriften und Schlüsselwörtern",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Quelle und Jahreskreis für Sichere",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter an Bildkarten sichtbar halten",
+     "art": "sprache"
+    },
+    {
+     "t": "Geräte laden, Aufnahmeorte klären, Einwilligungen prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Sachbücher über Obstbäume in der Bücherei ausleihen",
+    "tage": 7
+   },
+   {
+    "t": "Aufnahmeorte klären: Klassenraum, Nebenraum, Flur, und wer dort Aufsicht hat",
+    "tage": 3
+   },
+   {
+    "t": "Einwilligungen für Tonaufnahmen prüfen",
+    "tage": 3
+   },
+   {
+    "t": "„Vom Korn zum Brot“ einmal selbst legen",
+    "tage": 2
+   },
+   {
+    "t": "Blatt 24-mal einseitig drucken, damit die Textseite beim Planen weggelegt werden kann",
+    "tage": 1
+   },
+   {
+    "t": "Figuren-, Wahl- und Rollenkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Tablets laden und Halterungen testen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Musterlegen „Vom Korn zum Brot“",
+    "art": "text",
+    "text": "Erste Fassung (mit Absicht schlecht): viele lose Zettel, die Hand bleibt im Bild.\n„Also da ist so ein Korn und das wird dann irgendwie gemahlen und dann kommt Wasser dazu und noch Hefe und Salz und dann muss man kneten und warten und backen und dann ist es Brot.“\n\nZweite Fassung, je Bild ein Satz:\nKorn: „Am Anfang steht das Getreidekorn.“\nMehl: „In der Mühle wird es zu Mehl gemahlen.“\nTeig: „Mehl, Wasser, Salz und Hefe werden zu Teig.“\nBrot: „Im Ofen wird aus dem Teig Brot.“\nFachwort auf einem Zettel: mahlen"
+   },
+   {
+    "id": "k3",
+    "name": "Figuren zum Ausschneiden",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ast",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' width='200' height='160'><path d='M5 100Q100 70 195 90M80 85Q90 50 120 35M140 80Q160 110 175 130' stroke='black' stroke-width='12' fill='none'/></svg>"
+     },
+     {
+      "v": "Knospe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' width='200' height='160'><path d='M100 150V95' stroke='black' stroke-width='7'/><path d='M100 30Q140 70 100 100Q60 70 100 30Z' fill='white' stroke='black' stroke-width='4'/><path d='M100 100Q70 95 72 70M100 100Q130 95 128 70' stroke='black' stroke-width='4' fill='none'/></svg>"
+     },
+     {
+      "v": "Blüte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' width='200' height='160'><ellipse cx='100' cy='42' rx='24' ry='34' fill='white' stroke='black' stroke-width='4' transform='rotate(0 100 80)'/><ellipse cx='100' cy='42' rx='24' ry='34' fill='white' stroke='black' stroke-width='4' transform='rotate(72 100 80)'/><ellipse cx='100' cy='42' rx='24' ry='34' fill='white' stroke='black' stroke-width='4' transform='rotate(144 100 80)'/><ellipse cx='100' cy='42' rx='24' ry='34' fill='white' stroke='black' stroke-width='4' transform='rotate(216 100 80)'/><ellipse cx='100' cy='42' rx='24' ry='34' fill='white' stroke='black' stroke-width='4' transform='rotate(288 100 80)'/><circle cx='100' cy='80' r='14' fill='black'/></svg>"
+     },
+     {
+      "v": "Biene",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' width='200' height='160'><ellipse cx='100' cy='95' rx='50' ry='32' fill='white' stroke='black' stroke-width='4'/><path d='M90 64V126M115 66V124' stroke='black' stroke-width='12'/><circle cx='42' cy='88' r='18' fill='black'/><ellipse cx='95' cy='48' rx='22' ry='28' fill='white' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "Pollen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' width='200' height='160'><circle cx='50' cy='60' r='13' fill='white' stroke='black' stroke-width='4'/><circle cx='95' cy='45' r='13' fill='white' stroke='black' stroke-width='4'/><circle cx='140' cy='70' r='13' fill='white' stroke='black' stroke-width='4'/><circle cx='70' cy='105' r='13' fill='white' stroke='black' stroke-width='4'/><circle cx='120' cy='110' r='13' fill='white' stroke='black' stroke-width='4'/></svg>"
+     },
+     {
+      "v": "junger Apfel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' width='200' height='160'><path d='M100 20V55' stroke='black' stroke-width='6'/><circle cx='100' cy='85' r='30' fill='white' stroke='black' stroke-width='4'/><path d='M90 115l10 15l10-15' stroke='black' stroke-width='4' fill='none'/></svg>"
+     },
+     {
+      "v": "reifer Apfel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' width='200' height='160'><path d='M100 40Q190 10 165 105Q140 165 100 140Q60 165 35 105Q10 10 100 40ZM100 40Q98 20 115 8' fill='white' stroke='black' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "Apfel mit Kernen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' width='200' height='160'><circle cx='100' cy='80' r='70' fill='white' stroke='black' stroke-width='5'/><ellipse cx='100' cy='52' rx='8' ry='18' fill='black' transform='rotate(0 100 80)'/><ellipse cx='100' cy='52' rx='8' ry='18' fill='black' transform='rotate(72 100 80)'/><ellipse cx='100' cy='52' rx='8' ry='18' fill='black' transform='rotate(144 100 80)'/><ellipse cx='100' cy='52' rx='8' ry='18' fill='black' transform='rotate(216 100 80)'/><ellipse cx='100' cy='52' rx='8' ry='18' fill='black' transform='rotate(288 100 80)'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Legen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sprechen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kamera und Zeit",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Faktencheck am Text",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wahlkarten zu den Abschnitten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "1: Knospen im Winter\noder: Der Baum ist tot\nWinter, Knospen, Schuppen"
+     },
+     {
+      "v": "2: Die Blüte öffnet sich\noder: Die Ernte\nFrühling, Blütenblätter, Pollen"
+     },
+     {
+      "v": "3: Bienen bringen Pollen\noder: Bienen bauen Waben\nBienen, Narbe, Bestäubung"
+     },
+     {
+      "v": "4: Aus Blüte wird Frucht\noder: Der Herbst kommt\nBefruchtung, Blütenboden"
+     },
+     {
+      "v": "5: Der Apfel wird reif\noder: Die Knospe\nFruchtfleisch, Kerne, reif"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Regeln, Satzstarter und Lösungen",
+    "art": "text",
+    "text": "Regeln für den Legefilm (an die Tafel):\nein Gedanke je Bild · kurze Sätze · Hände raus · Fachwort zeigen\n\nÜberschriften, zum Beispiel:\n1 Knospen im Winter\n2 Der Baum blüht\n3 Bienen bestäuben\n4 Befruchtung und junge Frucht\n5 Der Apfel reift\n\nBestäubung: Pollen gelangt auf die Narbe (Abschnitt 3).\nBefruchtung: geschieht danach in der Samenanlage (Abschnitt 4)."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können im Sachtext selbstständig zu jedem Abschnitt Schlüsselwörter und eine Teilüberschrift bestimmen.",
+   "Die Schülerinnen und Schüler können im Drehplan mit eigenen Worten zu jedem Feld höchstens zwei Sprechsätze formulieren.",
+   "Die Schülerinnen und Schüler können beim Legen und Aufnehmen zuverlässig die eigene Rolle in der Gruppe übernehmen.",
+   "Die Schülerinnen und Schüler können nach dem Film der anderen Gruppe in der richtigen Reihenfolge den dargestellten Ablauf zeichnen.",
+   "Die Schülerinnen und Schüler können am eigenen Film begründet eine Stelle, die Zuschauende nicht verstanden haben, überarbeiten."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Satz stimmt nicht",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Liest drei Sätze vor: „Die Biene befruchtet die Blüte beim Trinken.“ „Aus den Blütenblättern wird der Apfel.“ „Die Knospen entstehen erst, wenn es warm wird.“\nSagt: „Prüft jeden Satz am Text und verbessert ihn. Nennt den Abschnitt.“",
+   "kinder": "Suchen die Stelle und verbessern: Die Biene bestäubt, befruchtet wird später (3 und 4). Das Fruchtfleisch entsteht aus dem Blütenboden (5). Die Knospen sitzen schon im Winter am Zweig (1).",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Filme früh fertig sind. An falschen Sätzen zeigt sich, ob die schwierigen Zusammenhänge verstanden sind.",
+   "kommentarAp": "Die Gruppe streitet über Sätze und nicht über Personen."
+  },
+  "dida": {
+   "exemplar": "Der Weg von der Knospe zum Apfel steht für Sachtexte über Abläufe: Jeder Abschnitt ist eine Station, die auf der vorigen aufbaut. Wer das an einem Ablauf gliedern und erklären kann, kann es auch beim Frosch oder beim Brot.",
+   "gegenwart": "Viertklässler sehen Erklärvideos und wissen, ob sie danach etwas verstanden haben. Dass hinter jedem Film eine Auswahl aus Quellen steckt, sehen sie dabei nicht. Äpfel kennen alle, die Befruchtung darin kaum jemand.",
+   "zukunft": "Teilüberschriften und eigene Sätze sind die Grundlage für Referat, Plakat und Lernzettel an der weiterführenden Schule. Die Angabe der Quelle im Abspann wird dort zur Pflicht.",
+   "struktur": "Jahreszeit und Entwicklungsschritt laufen nebeneinander. Die Bestäubung ist Voraussetzung der Befruchtung, diese Voraussetzung dafür, dass der Blütenboden zur Frucht wächst. Die Überschrift bündelt je Abschnitt genau einen Schritt.",
+   "zugang": "Zwei Legevorträge zum Brot, ein wirrer und ein ruhiger, lassen die Kinder selbst benennen, was Erklären gelingen lässt. Die beweglichen Figuren machen aus dem Text einen Ablauf, den man anfassen und umstellen kann.",
+   "reduktion": "Der Text hat fünf Abschnitte und wenige Fachwörter. Zellvorgänge, Vermehrung durch Veredeln und Schädlinge fehlen. „Ein Schlauch wächst zu den Samenanlagen“ ist vereinfacht, aber richtig und reicht, um Bestäubung und Befruchtung zu trennen.",
+   "methodik": "Gegliedert wird vor dem Planen, damit jedes Kind einen abgeschlossenen Teil übernehmen kann. Die Sätze entstehen bei weggelegtem Text, so zeigt sich, was verstanden ist. Gefilmt wird ohne Schnitt, weil Schneiden Zeit kostet und nichts zum Textverstehen beiträgt. Die Nachbargruppe zeichnet aus dem Gedächtnis und liefert damit einen Befund statt eines Lobs.",
+   "diff": "Alle gliedern, planen ein Feld, übernehmen eine Rolle und prüfen einen Film. Basis hat die Wahlkarten mit Überschrift und Stichwörtern. Erweitert arbeitet ohne Karten, zieht ein Sachbuch heran und übernimmt Faktencheck oder Kamera. Die Lehrkraft gibt die Wahlkarten an Kinder, die nach dem ersten Abschnitt noch nichts unterstrichen haben.",
+   "schwierig": "Bestäubung und Befruchtung verschmelzen: die Gruppe beide Stellen im Text zeigen lassen und fragen, was dazwischen wächst. Sätze werden abgeschrieben: Blatt umdrehen und erst erzählen lassen. Ein Kind bestimmt alles: auf die Rollenkarten verweisen, Legen und Sprechen wechseln nach der ersten Probe."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Sachtext und Drehplan",
+   "s": {
+    "titel": "Von der Blüte zum Apfel",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Lies den ganzen Text. Unterstreiche je Abschnitt höchstens drei Schlüsselwörter.",
+     "loesung": "1 Knospen. 2 Blüte, Pollen. 3 Bienen, Bestäubung. 4 Befruchtung. 5 Fruchtfleisch, Kerne.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "**1** Im Winter ist der Apfelbaum kahl. An seinen Zweigen sitzen aber schon Knospen. Feste Schuppen schützen sie vor der Kälte. Darin stecken winzige, noch gefaltete Blätter und Blüten.",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "**2** Im Frühling wird es warm. Die Knospen brechen auf. Im April oder Mai blüht der Baum weiß und rosa. Jede Apfelblüte hat fünf Blütenblätter. In der Mitte sitzen die Staubblätter mit dem Pollen und der Stempel mit der Narbe.",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "**3** Bienen suchen in den Blüten Nektar und Pollen. Dabei bleiben Pollenkörner an ihrem Haarkleid hängen. In der nächsten Blüte streifen sie Körner an der Narbe ab. Das heißt Bestäubung. Die meisten Apfelbäume brauchen dafür Pollen von einer anderen Apfelsorte.",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "**4** Vom Pollenkorn wächst ein feiner Schlauch bis zu den Samenanlagen. Dort findet die Befruchtung statt. Die Blütenblätter fallen ab. Der Blütenboden unter der Blüte wird langsam dicker. Im Juni wirft der Baum manche kleinen Äpfel wieder ab.",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "**5** Den Sommer über wachsen die übrigen Äpfel. Aus dem verdickten Blütenboden wird das Fruchtfleisch. Innen entsteht das Kerngehäuse mit den Samen, den Kernen. Je nach Sorte sind die Äpfel zwischen Spätsommer und Herbst reif.",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Drehplan: Gib jedem Feld eine Teilüberschrift. Plane, was ihr legt und was ihr sagt. Höchstens zwei eigene Sätze je Feld.",
+     "loesung": "Zum Beispiel: 1 Knospen im Winter, 2 Der Baum blüht, 3 Bienenbesuch, 4 Aus Blüte wird Frucht, 5 Reife Äpfel.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Feld: Teilüberschrift",
+       "Das legen wir",
+       "Das sagen wir",
+       "Fachwort"
+      ],
+      [
+       "1",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 26,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Nach dem Zuschauen: Zeichne den Ablauf im Film der anderen Gruppe aus dem Gedächtnis.",
+     "loesung": "Knospe, Blüte, Biene, junger Apfel, reifer Apfel.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ]
+     ],
+     "zl": 1,
+     "sp": 5,
+     "kopf": false,
+     "zh": 34,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
+    }
+   ]
+  }
+ ]
+}

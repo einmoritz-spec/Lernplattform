@@ -1,0 +1,611 @@
+{
+ "thema": "deutsch/doppelkonsonant-dehnung",
+ "titel": "Zinnsoldat oder Wackelpudding? Wir spüren die Selbstlaute",
+ "kurz": "Mit Spiegel und Körper spüren die Kinder, ob ein Selbstlaut gespannt oder locker klingt und wie das aus einem Wort ein anderes macht.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Ähnlich klingende Selbstlaute in Wortpaaren beim Hören unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-5",
+    "t": "ähnlich klingende Laute unterscheiden"
+   }
+  },
+  "grobziel2": "Durch das Austauschen eines Lautes die Bedeutung von Wörtern untersuchen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "Bedeutungsveränderungen von Wörtern durch das Ersetzen, Hinzufügen, Weglassen und Umstellen von Lauten, Buchstaben oder Wortbausteinen untersuchen"
+   }
+  },
+  "kinderziel": "Heute spüre ich mit meinem Mund, ob ein Wort fest oder locker klingt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorsprechen von Wortpaaren",
+     "mass": "durch die passende Körperhaltung",
+     "inhalt": "gespannte und lockere Selbstlaute",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "bei Ofen und offen, Beet und Bett mit Vorsprechen und Vormachen",
+     "erw": "bei allen vier Paaren und bei Riese und Risse ohne Vormachen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Mundspiegel",
+     "mass": "mit eigenen Worten oder Gesten",
+     "inhalt": "ihre Mundstellung bei zwei ähnlichen Wörtern",
+     "op": "beschreiben"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf Lippen und Mund",
+     "erw": "mit den Wörtern „fest“ und „locker“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Sortieren der Bildkarten",
+     "mass": "gemeinsam mit dem Partnerkind",
+     "inhalt": "die Wörter den Figuren Zinnsoldat und Wackelpudding",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Karten zu o und e",
+     "erw": "mit allen acht Karten und den Zusatzkarten Riese und Risse"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem Wortpaar",
+     "mass": "mit einem eigenen Satz",
+     "inhalt": "",
+     "op": "zeigen",
+     "nach": "dass ein anderer Selbstlaut ein anderes Wort ergibt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen der beiden Bildkarten und Nachsprechen eines Satzes",
+     "erw": "mit einem selbst erfundenen Quatschsatz zu beiden Wörtern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase: Kuchen in den offen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die großen Bildkarten Ofen und offene Tür in die Mitte und erzählt mit ernstem Gesicht: „Ich habe gebacken. Ich schiebe den Kuchen in den Ofen.“\nErzählt noch einmal: „Ich schiebe den Kuchen in den offen.“ Wartet, bis jemand lacht oder widerspricht.\nFragt: „Die zwei Wörter klingen fast gleich. Was ist anders?“\nSpricht beide Wörter in normalem Tempo, ohne sie zu dehnen.\nSagt das Ziel: „Heute spüren wir mit dem Mund, was anders ist.“",
+    "kinder": "Lachen und verbessern: „Das heißt Ofen!“\nZeigen auf die passende Karte.\nVermuten zum Beispiel: „Das O klingt anders.“ „Das eine ist eine Tür.“\nSprechen „Ofen“ und „offen“ leise nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Karten"
+     }
+    ],
+    "kommentar": "Der falsche Satz macht hörbar, dass ein kleiner Klangunterschied den Sinn ändert. Ohne Buchstaben richten alle die Aufmerksamkeit auf das Ohr.",
+    "kommentarAp": "Ein Erzählanlass zum Lachen im Kreis. Jedes Kind darf verbessern, ohne etwas lesen zu müssen."
+   },
+   {
+    "phase": "Erarbeitungsphase: Was macht mein Mund?",
+    "min": 9,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Paar einen Spiegel und macht vor: „Sagt ‚Ofen‘ und bleibt beim O stehen. Schaut auf die Lippen. Jetzt ‚offen‘.“\nFragt: „Wann sind die Lippen eng und fest? Wann ist der Mund weiter und locker?“\nWiederholt das mit „Beet“ und „Bett“: „Wann zieht sich der Mund breit wie beim Lächeln?“\nZeigt die Figurenkarten: „Fester Mund heißt Zinnsoldat, der steht stramm. Lockerer Mund heißt Wackelpudding.“\nMacht beide Haltungen vor und alle machen sie nach.",
+    "kinder": "Sprechen die Wörter abwechselnd in den Spiegel, das Partnerkind schaut mit.\nBeschreiben: „Bei Ofen ist mein Mund klein und rund.“ „Bei offen geht er weiter auf.“\nSagen zu Beet: „Die Lippen ziehen fest nach außen.“ Zu Bett: „Der Mund hängt lockerer.“\nStehen stramm wie der Zinnsoldat und wackeln wie der Pudding.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 bruchsichere Handspiegel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Karten"
+     }
+    ],
+    "kommentar": "Der Unterschied liegt in Mundöffnung und Spannung, nicht in der Dauer. Der Spiegel macht sichtbar, was beim Hören allein flüchtig bleibt. Darum spricht niemand die Laute künstlich lang.",
+    "kommentarAp": "Zu zweit mit einem Spiegel wird genau hingeschaut. Die zwei Figuren geben den schwierigen Begriffen ein Bild.",
+    "auftrag": [
+     "5 Minuten",
+     "Schau beim Sprechen auf deinen Mund.",
+     "Zu zweit mit einem Spiegel",
+     "Vorbild der Lehrkraft, Spiegel",
+     "Fertig, wenn beide Kinder alle vier Wörter gesprochen haben.",
+     "Zeig deinem Partnerkind: fest oder locker?",
+     "Ofen, offen, Beet, Bett"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spricht jedes Wort nach der Lehrkraft oder dem Partnerkind und zeigt auf die Lippen: eng oder weit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt zu jedem Wortpaar einen Satz mit „fest“ und „locker“ und prüft zusätzlich Riese und Risse."
+     }
+    ]
+   },
+   {
+    "phase": "Übungsphase: Strammstehen oder wackeln",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Ich sage ein Wort. Ihr hört zu, sprecht es nach und werdet Zinnsoldat oder Wackelpudding.“\nRuft zuerst die Paare nacheinander: Ofen, offen, Beet, Bett, schief, Schiff, fühlen, füllen, und zeigt nach jedem Wort die Bildkarte.\nRuft dann gemischt nach der Spielfolge.\nBaut Sätze ein: „Ich fühle den Sand.“ „Ich fülle den Eimer.“\nLässt zwei Kinder selbst ein Wort von der Karte rufen.",
+    "kinder": "Stehen auf, hören, sprechen das Wort nach und nehmen die Haltung ein.\nSchauen sich um und vergleichen. Bei verschiedenen Haltungen sprechen alle noch einmal und prüfen mit der Hand am Mund.\nRufen als Spielleitung ein Wort und prüfen die Klasse.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Spielfolge und Sätze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Karten"
+     }
+    ],
+    "kommentar": "Erst sprechen, dann bewegen: So hört und spürt jedes Kind den eigenen Laut. Uneinigkeit ist erwünscht, weil sie zum genauen Nachsprechen führt.",
+    "kommentarAp": "Die Bewegung ersetzt eine Pause und lässt alle gleichzeitig antworten. Niemand scheidet aus.",
+    "auftrag": [
+     "9 Minuten",
+     "Hör das Wort, sprich es nach und zeig die Haltung.",
+     "Alle im Halbkreis",
+     "Figurenkarten an der Tafel",
+     "Fertig, wenn die Spielfolge durch ist.",
+     "Alle schauen auf die Haltungen und sprechen bei Streit noch einmal.",
+     "Zinnsoldat oder Wackelpudding"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Macht mit Ofen, offen, Beet und Bett mit und schaut bei Bedarf auf das Vorbild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Steht mit dem Rücken zum Vorbild, entscheidet allein und darf die Spielleitung übernehmen."
+     }
+    ]
+   },
+   {
+    "phase": "Anwendungsphase: Bilder sortieren",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Verteilt an jedes Paar die zwei Figurenkarten und die Bildkarten, gemischt und verdeckt.\nMacht eine Karte vor: aufdecken, Wort sagen, Haltung im Sitzen (gerade oder wacklige Schultern), Karte unter die Figur legen.\nGeht herum, lässt sich Karten vorsprechen und fragt: „Wie ist dein Mund dabei?“\nBenennt bei Bedarf das Bild: „Das ist ein schiefer Turm.“\nGibt schnellen Paaren die Karten Riese und Risse.",
+    "kinder": "Decken abwechselnd eine Karte auf, sagen das Wort, setzen sich dazu gerade oder wacklig hin.\nLegen die Karte unter Zinnsoldat (Ofen, Beet, schief, fühlen) oder Wackelpudding (offen, Bett, Schiff, füllen).\nPrüfen: Das Partnerkind spricht das Wort auch.\nSchnelle Paare: Eines sagt mit geschlossenen Augen ein Wort, das andere zeigt die Haltung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten für die Paare"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Figurenkarten für die Paare"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zusatzkarten Riese und Risse"
+     }
+    ],
+    "kommentar": "Jetzt entscheiden die Kinder ohne Vorsprechen der Lehrkraft. Die Bilder halten das Wort fest, ohne dass gelesen werden muss.",
+    "kommentarAp": "Abwechselndes Aufdecken sichert jedem Kind die Hälfte der Entscheidungen.",
+    "auftrag": [
+     "12 Minuten",
+     "Sprich das Wort und leg das Bild zur richtigen Figur.",
+     "Zu zweit, abwechselnd",
+     "Figurenkarten, Spiegel, Lehrkraft",
+     "Fertig, wenn alle Karten liegen.",
+     "Das Partnerkind spricht nach und nickt.",
+     "Bildkarten sortieren"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt nur die vier Karten Ofen, offen, Beet, Bett. Die Lehrkraft spricht sie beim Austeilen einmal vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt alle acht Karten und dazu Riese und Risse und erfindet zu einem Paar einen Quatschsatz."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Klangplakat",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt das Plakat mit Zinnsoldat links und Wackelpudding rechts in die Mitte.\nRuft acht Paare mit je einer Karte auf: Wort sagen, alle machen die Haltung, Karte aufkleben.\nBittet die anderen vier Paare um einen Satz mit beiden Wörtern eines Paares, hilft mit: „Der Ofen steht offen.“\nFragt: „Was passiert, wenn aus Ofen offen wird? Was macht der Mund, und was bedeutet das Wort dann?“\nDaumenprobe: „Ich kann spüren, ob mein Mund fest oder locker ist.“",
+    "kinder": "Kleben das Bild auf und sprechen das Wort noch einmal.\nSagen Sätze wie „Im Beet steht ein Bett.“\nAntworten: „Der Mund geht weiter auf. Dann ist es kein Ofen mehr, sondern etwas ist offen.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat, Klebestift, 1 Satz Bildkarten fürs Plakat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Figurenkarten"
+     }
+    ],
+    "kommentar": "Das Plakat bleibt als Erinnerung hängen. Die letzte Frage verbindet Mundgefühl und Bedeutung und bereitet spätere Rechtschreibung vor, ohne sie vorwegzunehmen.",
+    "kommentarAp": "Alle Paare tragen zum Schluss etwas bei, mit Karte oder Satz."
+   }
+  ],
+  "material": "12 bruchsichere Handspiegel\n1 Plakat (A2), Klebestift\nPlatz zum Stehen im Halbkreis",
+  "notizen": "Plan B\n– Ohne Spiegel schauen sich die Partnerkinder gegenseitig auf den Mund.\n– Unruhe beim Bewegungsspiel: Haltungen nur mit den Schultern im Sitzen.\nErwartete Ergebnisse\n– Zinnsoldat: Ofen, Beet, schief, fühlen, Riese. Wackelpudding: offen, Bett, Schiff, füllen, Risse.\n– „Lang“ und „kurz“ muss niemand sagen. Wörter nie künstlich dehnen. Die Figurennamen sind nur Namen, ihre Laute werden nicht untersucht.\n– Paare mit a fehlen, weil sich dort vor allem die Dauer ändert.\nOrganisation\n– Sprechen Kinder ein Wort mundartlich oder durch eine andere Erstsprache anders, hören alle gemeinsam die Standardaussprache. Es wird nicht wie ein Fehler verbessert.\n– Wird die Zeit knapp, nur die vier Paare der Reihe nach rufen und beim Plakat selbst kleben.",
+  "sachanalyse": "Zwei Klänge für einen Buchstaben\n– Bei Paaren wie Ofen und offen oder Hüte und Hütte entscheidet, ob der Selbstlaut lang oder kurz klingt [[ssf 19]]\n– Gemeint ist nicht die Dauer: Den Vokalen in Ofen und Sonne entsprechen verschiedene Klangfarben [[hgr 9]]\n– Kinder sollten auf Kieferöffnung, Zungenlage und gespannte oder ungespannte Lippen achten [[hgr 9]]\n– Gummibänder, die auf die Länge der Laute lenken, sind deshalb ungeeignet [[hgr 9]]\nHören und spätere Schrift\n– Das Ohr hört in Hütte nur ein t. Der zweite Buchstabe ist ein Zeichen für das Lesen [[betzdroll20 51]]\n– Übertrieben getrennte Silben helfen nur denen, die die Schreibung schon kennen [[betzdroll20 52–53]]\n– Sprechsilben kann man hören und klatschen, für die Rechtschreibung nützen sie nur begrenzt [[hgr 57]]\n– Die Schrift markiert die Vokalqualität der betonten Silbe vor allem für die Lesenden [[hgr 9]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Selbstlaute vom Hören und spielen gern mit Reimen und Wörtern. Lesen ist nicht nötig. Arbeit zu zweit wird mit klaren Schritten angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein vorgesprochenes Wort genau nachsprechen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Bilder einem Wort zuordnen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich mit einem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zwei fast gleich klingende Wörter werden für dasselbe Wort gehalten."
+    },
+    {
+     "t": "Laut und Leise wird mit gespannt und locker verwechselt."
+    },
+    {
+     "t": "Manche Kinder dehnen den Laut, statt auf den Mund zu achten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vier Karten und Vorsprechen für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzpaar Riese und Risse und Spielleitung für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Bildwörter schiefer Turm, Beet und füllen vorab mit Gesten klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Spiegel ausleihen und Karten je Paar in Umschläge sortieren",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vorsprechen von Wortpaaren durch die passende Körperhaltung gespannte und lockere Selbstlaute unterscheiden.",
+   "Die Schülerinnen und Schüler können vor dem Mundspiegel mit eigenen Worten oder Gesten ihre Mundstellung bei zwei ähnlichen Wörtern beschreiben.",
+   "Die Schülerinnen und Schüler können beim Sortieren der Bildkarten gemeinsam mit dem Partnerkind die Wörter den Figuren Zinnsoldat und Wackelpudding zuordnen.",
+   "Die Schülerinnen und Schüler können an einem Wortpaar mit einem eigenen Satz zeigen, dass ein anderer Selbstlaut ein anderes Wort ergibt."
+  ],
+  "vorher": [
+   {
+    "t": "Alle Kartensätze drucken, schneiden und je Paar in einen Umschlag legen (Basis-Paare: nur Ofen, offen, Beet, Bett)",
+    "tage": 1
+   },
+   {
+    "t": "Plakat mit den beiden Figurenkarten links und rechts vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Selbst vor dem Spiegel die vier Wortpaare sprechen und die Mundstellung beobachten",
+    "tage": 2
+   },
+   {
+    "t": "12 bruchsichere Spiegel ausleihen",
+    "tage": 3
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Karten für den Kreis",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ofen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='15' y='15' width='70' height='72' rx='4'/><rect x='25' y='42' width='50' height='36'/><path d='M30 37h40'/><circle cx='30' cy='26' r='4'/><circle cx='50' cy='26' r='4'/><circle cx='70' cy='26' r='4'/></g></svg>"
+     },
+     {
+      "v": "offen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M25 90V10h50v80'/><path d='M25 10l32 12v78L25 90z'/><circle cx='49' cy='56' r='3'/><path d='M12 90h76'/></g></svg>"
+     },
+     {
+      "v": "Beet",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 62h84l-8 26H16z'/><path d='M24 62V40M24 46c-8 0-12-4-12-10 8 0 12 4 12 10M24 40c0-8 4-12 12-12 0 8-4 12-12 12M50 62V32M76 62V44'/><circle cx='50' cy='24' r='9'/><circle cx='76' cy='36' r='9'/></g></svg>"
+     },
+     {
+      "v": "Bett",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 28v58M90 50v36M10 64h80M10 76h80'/><path d='M16 64V52h22v12'/><path d='M38 64c4-14 20-14 30-12l22 2v10'/></g></svg>"
+     },
+     {
+      "v": "schief",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='rotate(16 50 88)'><rect x='36' y='14' width='28' height='74'/><path d='M36 32h28M36 50h28M36 68h28M34 14l16-9 16 9'/></g><path d='M10 90h80'/></g></svg>"
+     },
+     {
+      "v": "Schiff",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 62h84L76 84H24z'/><path d='M50 62V12M50 16l30 38H50M46 22L22 54h24'/><path d='M6 92q8-6 16 0t16 0t16 0t16 0t16 0'/></g></svg>"
+     },
+     {
+      "v": "fühlen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M38 52V20a6 6 0 0 1 12 0v24V14a6 6 0 0 1 12 0v30V20a6 6 0 0 1 12 0v40c0 18-9 28-22 28-12 0-18-7-30-28a6 6 0 0 1 10-6l6 8'/><path d='M14 14q6 6 0 12M22 8q9 10 0 24'/></g></svg>"
+     },
+     {
+      "v": "füllen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 14h32l-4 30H20z' transform='rotate(38 30 30)'/><path d='M55 38q8 8 8 24'/><path d='M46 56h36l-5 34H51z'/><path d='M49 72h31'/></g></svg>"
+     },
+     {
+      "v": "Zinnsoldat",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M36 24V6h28v18'/><circle cx='50' cy='32' r='9'/><path d='M38 42h24v28H38zM34 44v28M66 44v28M45 70v24M55 70v24M40 94h8M52 94h8'/></g></svg>"
+     },
+     {
+      "v": "Wackelpudding",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 76q2-44 28-44t28 44z'/><path d='M12 76h76M14 84h72'/><path d='M10 40q8 8 0 16t0 16M90 40q-8 8 0 16t0 16M40 24q5-6 10 0t10 0'/><circle cx='42' cy='54' r='2'/><circle cx='58' cy='54' r='2'/><path d='M44 63q6 5 12 0'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten für die Paare",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 13,
+    "liste": [
+     {
+      "v": "Ofen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='15' y='15' width='70' height='72' rx='4'/><rect x='25' y='42' width='50' height='36'/><path d='M30 37h40'/><circle cx='30' cy='26' r='4'/><circle cx='50' cy='26' r='4'/><circle cx='70' cy='26' r='4'/></g></svg>"
+     },
+     {
+      "v": "offen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M25 90V10h50v80'/><path d='M25 10l32 12v78L25 90z'/><circle cx='49' cy='56' r='3'/><path d='M12 90h76'/></g></svg>"
+     },
+     {
+      "v": "Beet",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 62h84l-8 26H16z'/><path d='M24 62V40M24 46c-8 0-12-4-12-10 8 0 12 4 12 10M24 40c0-8 4-12 12-12 0 8-4 12-12 12M50 62V32M76 62V44'/><circle cx='50' cy='24' r='9'/><circle cx='76' cy='36' r='9'/></g></svg>"
+     },
+     {
+      "v": "Bett",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 28v58M90 50v36M10 64h80M10 76h80'/><path d='M16 64V52h22v12'/><path d='M38 64c4-14 20-14 30-12l22 2v10'/></g></svg>"
+     },
+     {
+      "v": "schief",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='rotate(16 50 88)'><rect x='36' y='14' width='28' height='74'/><path d='M36 32h28M36 50h28M36 68h28M34 14l16-9 16 9'/></g><path d='M10 90h80'/></g></svg>"
+     },
+     {
+      "v": "Schiff",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 62h84L76 84H24z'/><path d='M50 62V12M50 16l30 38H50M46 22L22 54h24'/><path d='M6 92q8-6 16 0t16 0t16 0t16 0t16 0'/></g></svg>"
+     },
+     {
+      "v": "fühlen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M38 52V20a6 6 0 0 1 12 0v24V14a6 6 0 0 1 12 0v30V20a6 6 0 0 1 12 0v40c0 18-9 28-22 28-12 0-18-7-30-28a6 6 0 0 1 10-6l6 8'/><path d='M14 14q6 6 0 12M22 8q9 10 0 24'/></g></svg>"
+     },
+     {
+      "v": "füllen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 14h32l-4 30H20z' transform='rotate(38 30 30)'/><path d='M55 38q8 8 8 24'/><path d='M46 56h36l-5 34H51z'/><path d='M49 72h31'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Figurenkarten für die Paare",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 13,
+    "liste": [
+     {
+      "v": "Zinnsoldat",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M36 24V6h28v18'/><circle cx='50' cy='32' r='9'/><path d='M38 42h24v28H38zM34 44v28M66 44v28M45 70v24M55 70v24M40 94h8M52 94h8'/></g></svg>"
+     },
+     {
+      "v": "Wackelpudding",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 76q2-44 28-44t28 44z'/><path d='M12 76h76M14 84h72'/><path d='M10 40q8 8 0 16t0 16M90 40q-8 8 0 16t0 16M40 24q5-6 10 0t10 0'/><circle cx='42' cy='54' r='2'/><circle cx='58' cy='54' r='2'/><path d='M44 63q6 5 12 0'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zusatzkarten Riese und Risse",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "Riese",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='42' cy='24' r='14'/><path d='M42 38v26M16 48l26-6 26 6M42 64L26 92M42 64l16 28'/><circle cx='84' cy='80' r='3'/><path d='M84 83v7M80 86h8M84 90l-3 3M84 90l3 3'/></g></svg>"
+     },
+     {
+      "v": "Risse",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='14' y='14' width='72' height='72'/><path d='M50 14l-8 18 14 12-12 16 8 10-6 16M42 32L28 40M44 60l18 6 4 12'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Spielfolge und Sätze",
+    "art": "text",
+    "text": "Erste Runde, paarweise:\nOfen (stramm), offen (wackeln)\nBeet (stramm), Bett (wackeln)\nschief (stramm), Schiff (wackeln)\nfühlen (stramm), füllen (wackeln)\n\nZweite Runde, gemischt:\nBett, schief, offen, fühlen, Schiff, Beet, füllen, Ofen\n\nSätze (gefragt ist das Wort mit „fühl“, „füll“, „schief“ oder „Schiff“):\nIch fühle den Sand. (stramm)\nIch fülle den Eimer. (wackeln)\nDer Turm ist schief. (stramm)\nDas Schiff ist groß. (wackeln)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Flüsterpost mit dem Mund",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Macht vor: Ohne Stimme nur mit dem Mund „Ofen“ formen.\nSagt: „Ein Kind zieht eine Karte und formt das Wort stumm. Das andere schaut auf den Mund und zeigt das passende Bild.“\nLegt nur Paare aus, die sich am Mund gut unterscheiden: Ofen und offen, Beet und Bett.",
+   "kinder": "Formen abwechselnd stumm ein Wort.\nDas Partnerkind rät und spricht das Wort laut.\nSagen, woran sie es gesehen haben: „Der Mund war ganz rund und eng.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Bildkarten Ofen, offen, Beet, Bett"
+    }
+   ],
+   "kommentar": "Ohne Stimme bleibt nur die Mundstellung, also genau das Merkmal der Stunde. Lohnt sich, wenn das Sortieren früh fertig ist. Bleibt sie aus, fehlt für das Ziel nichts."
+  },
+  "dida": {
+   "exemplar": "Ofen und offen stehen für die Einsicht, dass derselbe Selbstlautbuchstabe zwei Klänge haben kann und dass dieser Klang allein ein anderes Wort macht. Vier Paare mit o, e, i und ü zeigen, dass es nicht um ein einzelnes Wort geht.",
+   "gegenwart": "Erstklässler verwechseln beim Zuhören Beet und Bett oder wundern sich beim ersten Schreiben, dass zwei Wörter gleich aussehen sollen. Beim Reimen und bei Quatschwörtern spielen sie schon mit Klängen, ohne den Mund dabei zu beachten.",
+   "zukunft": "Ab Klasse 2 hängt an diesem Unterschied, ob ein Mitlaut verdoppelt wird und wann ie steht. Wer dann in den Mund hineinspüren kann, braucht keine künstlich gedehnten Silben. Auch beim Lesen hilft es, ein Wort mit beiden Klängen auszuprobieren.",
+   "struktur": "Gespannter oder lockerer Mund führt zu einem anderen Klang, und der andere Klang führt zu einer anderen Bedeutung. Diese Kette ist der Gegenstand. Die Länge des Lauts läuft nur nebenher und wird deshalb nicht zum Merkmal gemacht.",
+   "zugang": "Der Satz vom Kuchen, der in den offen geschoben wird, ist falsch auf eine Art, die Kinder sofort hören und lustig finden. Spiegel, Zinnsoldat und Wackelpudding machen dann aus einem flüchtigen Klang etwas, das man sehen und mit dem ganzen Körper nachmachen kann.",
+   "reduktion": "Es kommen keine Buchstaben und keine Fachwörter vor. Statt gespannt und ungespannt heißt es fest und locker. Laute mit a fehlen, weil man den Unterschied dort kaum am Mund spürt. Die Vereinfachung bleibt richtig, denn bei den gewählten Paaren ändern sich tatsächlich Lippen oder Mundöffnung.",
+   "methodik": "Zuerst hören alle den Unterschied in einer Geschichte, dann spüren sie ihn, dann antworten alle gleichzeitig mit dem Körper und erst zuletzt entscheiden die Paare ohne Vorbild. Buchstaben wären der naheliegende Weg, würden aber den Blick vom Mund auf das Papier lenken, das viele noch nicht sicher lesen.",
+   "diff": "Alle sprechen, bewegen sich und sortieren. Basis: die vier Karten zu o und e, Vorsprechen beim Austeilen, Zeigen statt Beschreiben. Erweitert: alle acht Karten und Riese und Risse, Spielleitung, Quatschsatz. Entschieden wird im Bewegungsspiel: Wer erst nach den anderen die Haltung einnimmt, bekommt vier Karten.",
+   "schwierig": "Kinder halten laut für fest und leise für locker: dasselbe Wort einmal flüstern und einmal rufen, der Mund bleibt gleich geformt. Sie dehnen den Laut bei offen: das Wort im normalen Satz sprechen lassen. Ein Bild wird falsch benannt: das Wort sagen und erst dann sortieren."
+  }
+ },
+ "blaetter": []
+}

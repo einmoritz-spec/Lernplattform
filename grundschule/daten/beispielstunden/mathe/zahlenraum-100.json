@@ -42,8 +42,8 @@
     ],
     "diff": {
      "an": true,
-     "basis": "mit der Zehnerschablone, auf die jedes Stäbchen einzeln gelegt wird, und einem Säckchen mit 34 Stäbchen",
-     "erw": "mit einem Säckchen mit 60 Stäbchen und der Vorhersage, wie viele Bündel es werden"
+     "basis": "mit der Zehnerschablone, auf die jedes Stäbchen einzeln gelegt wird, und zuerst dem Säckchen mit 34 Stäbchen",
+     "erw": "mit dem Säckchen mit 60 Stäbchen und der Vorhersage, wie viele Bündel es werden"
     }
    },
    {
@@ -127,8 +127,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt ein Glas mit 63 Holzstäbchen in die Mitte, ohne etwas zu sagen, und kippt die Stäbchen ungeordnet aus.\nFragt: „Wie viele sind es wohl?“ Sammelt Schätzungen an der Tafel.\nBittet ein Kind, einzeln laut zu zählen, und unterbricht nach etwa 30 mit einer Zwischenfrage.\nFragt: „Wie kann man so zählen, dass niemand durcheinanderkommt und wir nachprüfen können?“",
-    "kinder": "Äußern ihre Schätzungen, zum Beispiel „ungefähr 50“ oder „mehr als 100“.\nVerfolgen das Zählen und erleben, wie das Kind nach der Störung nicht mehr sicher weiß, wo es war.\nSchlagen Ideen vor: immer zwei, immer fünf, immer zehn zusammenlegen.",
+    "lehrer": "Stellt ein Glas mit 63 Holzstäbchen in die Mitte und kippt sie ungeordnet aus, ohne etwas zu sagen.\nFragt: „Wie viele sind es wohl?“ Sammelt Schätzungen an der Tafel.\nBittet ein Kind, einzeln laut zu zählen, und fragt es nach etwa 30 nach seinem Lieblingsessen. Sagt vorher: „Ich störe dich gleich mit Absicht.“\nFragt: „Wie kann man so zählen, dass niemand durcheinanderkommt und wir nachprüfen können?“",
+    "kinder": "Schätzen, zum Beispiel „ungefähr 50“ oder „mehr als 100“.\nVerfolgen das Zählen und erleben, wie nach der Störung die Stelle verloren ist.\nSchlagen vor: immer zwei, immer fünf oder immer zehn zusammenlegen.",
     "medien": [
      {
       "typ": "frei",
@@ -139,7 +139,7 @@
       "name": "Tafel für die Schätzungen"
      }
     ],
-    "kommentar": "Das Schätzen und das mühsame Einzelzählen machen den Nutzen des Bündelns erfahrbar [[padbenz21 75]]. Die Ideen der Kinder mit anderen Bündelgrößen werden ernst genommen und erst danach auf Zehner festgelegt [[padbenz21 75–76]]."
+    "kommentar": "Die angekündigte Störung stellt niemanden bloß und zeigt, warum Einzelzählen unsicher ist. Alle Vorschläge zur Bündelgröße werden gesammelt, bevor die Klasse sich auf zehn einigt."
    },
    {
     "phase": "Hinführung",
@@ -156,19 +156,30 @@
      1,
      2
     ],
-    "lehrer": "Vereinbart mit den Kindern: „Wir bündeln immer 10.“ Zählt 10 Stäbchen auf die Zehnerschablone und bindet sie mit einem Gummiring.\nFragt: „Wie viele Bündel werden aus diesem Haufen? Was bleibt übrig?“\nLegt mit Kindern die 6 Bündel und 3 einzelne Stäbchen aus und schreibt: 6 Zehner 3 Einer, dann 6Z 3E, dann 63.",
-    "kinder": "Zählen beim Bündeln laut mit und nennen nach jedem Bündel die Anzahl: „ein Zehner, zwei Zehner …“\nBestätigen: 6 Bündel und 3 einzelne.\nVergleichen die drei Schreibweisen und sagen, wofür die 6 und die 3 stehen.",
+    "lehrer": "Vereinbart: „Wir bündeln immer 10.“ Legt 10 Stäbchen auf die Zehnerschablone und bindet sie mit einem Gummiring.\nLässt Kinder weiterbündeln und fragt: „Wie viele Bündel werden es? Was bleibt übrig?“\nSchreibt neben 6 Bündel und 3 Stäbchen untereinander: 6 Zehner 3 Einer, 6Z 3E, Tafel mit Z und E, 63.\nZeigt das Zeichenbild: „Ein Strich ist ein Bündel, ein Punkt ist ein einzelnes Stäbchen.“ Malt 6 Striche und 3 Punkte.\nMacht die drei Aufgaben der Gruppe vor und zeigt die Rollenkarten.",
+    "kinder": "Zählen beim Bündeln laut mit: „ein Zehner, zwei Zehner …“\nNennen 6 Bündel und 3 einzelne.\nVergleichen die Schreibweisen und sagen, wofür die 6 und die 3 stehen.\nZeigen bei jedem Strich auf ein Bündel.\nSprechen nach, was jede Rolle tut.",
     "medien": [
      {
       "typ": "frei",
       "name": "Zehnerschablone, Gummiringe, Stäbchen"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit „6 Zehner 3 Einer, 6Z 3E, 63“"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
      }
     ],
-    "kommentar": "Die drei Schreibweisen nebeneinander zeigen, dass erst bei 63 vereinbart ist, welche Stelle die Zehner zeigt [[padbenz21 77–78]]. Das gemeinsame Sprechen ist wichtig, weil Handeln allein nicht reicht [[pkabk 9]]."
+    "kommentar": "Die Schreibweisen entstehen nacheinander am selben Haufen. So bleibt sichtbar, was jede Ziffer in 63 abkürzt. Das Strich-Punkt-Bild wird hier eingeführt, weil die Kinder es am Ende selbst zeichnen."
    },
    {
     "phase": "Erarbeitung",
@@ -186,8 +197,8 @@
      2,
      4
     ],
-    "lehrer": "Erklärt den Auftrag und zeigt die Rollen: Bündeln, Nachzählen, Aufschreiben. Gibt jeder Gruppe ein Säckchen und später das nächste.\nGeht herum und fragt: „Woran siehst du, dass das Bündel voll ist? Wie viele Zehner sind es? Wie heißt die Zahl?“\nLenkt Gruppen, die einzeln zählen, zurück: „Lege erst zehn zusammen und zähle dann die Bündel.“",
-    "kinder": "Verteilen die Rollen und bündeln den Inhalt des Säckchens auf der Schablone.\nZählen Zehnerbündel und einzelne Stäbchen, füllen die Tabelle aus und prüfen ein Bündel noch einmal.\nWechseln das Säckchen und die Rollen. Schnelle Gruppen nehmen das Säckchen mit 60 Stäbchen und sagen vorher voraus, wie viele Bündel es werden.",
+    "lehrer": "Gibt jeder Dreiergruppe Rollenkarten, Schablone, Ringe, Blatt und ein Säckchen. Stärkere Gruppen bekommen C oder D.\nGeht herum und fragt: „Woran siehst du, dass das Bündel voll ist? Wie viele Zehner sind es? Wie heißt die Zahl?“\nSagt Gruppen, die einzeln zählen: „Lege erst zehn zusammen und zähle dann die Bündel.“\nLässt nach dem ersten Säckchen die Ringe lösen und die Nachbargruppe tauschen: A mit B, C mit D. Die zweiten Bündel bleiben gebunden.",
+    "kinder": "Verteilen die Rollen und bündeln auf der Schablone.\nZählen Bündel und einzelne Stäbchen, tragen sie ein und zählen ein Bündel nach.\nLösen die Ringe, tauschen Säckchen und Rollen und bündeln noch einmal.\nWer fertig ist, bearbeitet die beiden Aufgaben unter der Tabelle.",
     "medien": [
      {
       "typ": "blatt",
@@ -195,7 +206,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe ein Säckchen mit 34, 47, 52 oder 60 Holzstäbchen, Gummiringe, Zehnerschablone"
+      "name": "je Gruppe 1 Säckchen (A bis D), Gummiringe, Zehnerschablone"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
      },
      {
       "typ": "werkz",
@@ -203,15 +219,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Kinder bündeln selbst und sprechen dabei. Die vier Mengen sind so gewählt, dass 47 und später 74 verglichen werden können und 60 ohne einzelne Stäbchen bleibt. Erwartete Schwierigkeit: Manche zählen die Stäbchen aus dem Bündel noch einmal einzeln.",
+    "kommentar": "Drei Aufgaben für drei Kinder lassen niemanden zuschauen. Das Nachzählen eines Bündels macht den Fehler „neun oder elf im Ring“ für die Kinder selbst auffindbar. 60 ist dabei, damit ein Säckchen ohne Einzelne vorkommt.",
     "auftrag": [
      "20 Minuten",
-     "Bündelt die Stäbchen immer zu zehnt und schreibt auf, wie viele es sind.",
-     "In der Tischgruppe mit drei Aufgaben: Bündeln, Nachzählen, Aufschreiben",
-     "Zehnerschablone, Rollenkarten, Beispiel 6 Zehner 3 Einer an der Tafel",
+     "Bündelt immer zehn Stäbchen und schreibt auf, wie viele es sind.",
+     "In der Dreiergruppe: Bündeln, Nachzählen, Aufschreiben",
+     "Zehnerschablone, Rollenkarten, Beispiel an der Tafel",
      "Fertig, wenn zwei Säckchen in der Tabelle stehen.",
      "Ein anderes Kind zählt ein Bündel nach.",
      "Blatt „Bündeln und aufschreiben“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt jedes Stäbchen auf ein Feld der Schablone, bindet erst bei vollem Feld und schreibt Zehner und Einer in die Tabelle. Beginnt mit Säckchen A oder B."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor dem Öffnen des zweiten Säckchens, wie viele Bündel es werden, prüft die Vorhersage und zerlegt die Zahl auf dem Blatt."
+     }
     ]
    },
    {
@@ -247,19 +273,35 @@
      2,
      3
     ],
-    "lehrer": "Lässt jede Gruppe ihre Ergebnisse nennen und trägt sie in eine große Stellenwerttafel ein.\nLegt 4 Bündel und 7 Stäbchen neben 7 Bündel und 4 Stäbchen und fragt: „Beide Male stehen eine 4 und eine 7. Warum ist es nicht dasselbe?“\nZeigt 60 und fragt: „Warum steht hinten eine 0?“\nSpricht die Zahlwörter langsam: „sieben-und-vierzig: zuerst hören wir die 7, geschrieben steht zuerst die 4.“\nSchreibt den Merksatz an.",
-    "kinder": "Nennen Zehner und Einer jeder Menge und erklären: „Bei 47 steht die 4 an der Zehnerstelle, sie bedeutet 4 Bündel.“\nErklären die Null: „Es sind 6 Zehner und kein Einer.“\nSprechen die Zahlen und zeigen dabei auf die Stellen. Kinder mit anderen Familiensprachen erzählen, wie sie 47 sagen.",
+    "lehrer": "Lässt die Gruppen ihre Ergebnisse nennen und trägt sie in die Stellenwerttafel ein.\nLegt 4 Bündel und 7 Stäbchen neben 7 Bündel und 4 Stäbchen: „Beide Male siehst du eine 4 und eine 7. Warum ist es nicht dasselbe?“\nZeigt auf Säckchen D: „Warum steht bei 60 hinten eine 0?“\nSpricht langsam „sieben-und-vierzig“: „Zuerst hörst du die 7, geschrieben steht zuerst die 4.“\nSchreibt den Merksatz an.",
+    "kinder": "Nennen Zehner und Einer jeder Menge.\nErklären an den Bündeln: „Bei 47 heißt die 4: vier Bündel. Bei 74 heißt sie: vier Stäbchen.“\nErklären die Null: „Es sind 6 Zehner und kein Einer.“\nSprechen die Zahlen und zeigen auf die Stellen. Wer mag, sagt 47 in seiner Familiensprache.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b3"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zahlkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      },
      {
       "typ": "frei",
       "name": "gebündelte Stäbchen aus den Gruppen"
      }
     ],
-    "kommentar": "Die Inversion der Zahlwörter führt oft dazu, dass Zehner und Einer vertauscht werden [[padbenz21 82]]. Deshalb wird sie ausdrücklich gezeigt, besonders für Kinder mit Familiensprachen ohne Inversion [[padbenz21 82–83]]."
+    "kommentar": "Zwei Haufen mit denselben Ziffern liegen nebeneinander, deshalb muss die Antwort von der Stelle sprechen. Das Zahlwort wird erst jetzt dazugenommen, wenn die Bedeutung der Stellen am Material klar ist.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt den Satz „47 und 74 sind verschieden, weil …“ und zeigt dabei auf die Bündel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennt ein eigenes Paar mit vertauschten Ziffern, etwa 25 und 52, und sagt, welche Zahl mehr Bündel hat."
+     }
+    ]
    },
    {
     "phase": "Übung",
@@ -293,11 +335,21 @@
     "auftrag": [
      "12 Minuten",
      "Löse Aufgabe 1 und 2 und wähle danach Aufgabe 3 oder 4.",
-     "Zuerst allein, dann liest ihr euch zu zweit die Zahlen vor.",
+     "Zuerst allein, dann lest ihr euch zu zweit die Zahlen vor.",
      "Stäbchenbündel, Merksatz an der Tafel",
      "Fertig, wenn Aufgabe 1 und 2 ausgefüllt sind und Aufgabe 3 oder 4 gelöst ist.",
      "Vergleiche mit deinem Nachbarkind.",
      "Blatt „Zehner und Einer“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt jede Zahl aus Aufgabe 1 und 2 mit Bündeln nach, bevor er oder sie schreibt, und wählt Aufgabe 3."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Arbeitet ohne Material, löst Aufgabe 4 und erfindet danach ein eigenes Zahlenrätsel für das Partnerkind."
+     }
     ]
    },
    {
@@ -315,23 +367,23 @@
      2,
      3
     ],
-    "lehrer": "Zeigt wieder das Glas mit den Stäbchen, jetzt 6 Bündel und 3 einzelne: „Wie lange brauchst du jetzt zum Zählen?“\nGibt jedem Kind den Zettel mit der Aufgabe: „Zeichne 35 und 53 mit Strichen und Punkten.“\nLässt die Kinder reihum einen Satz sagen: „Gebündelt habe ich …“",
-    "kinder": "Nennen ihren Zählweg: „Zehn, zwanzig, dreißig … sechzig, einundsechzig, zweiundsechzig, dreiundsechzig.“\nZeichnen 35 und 53 und beschreiben den Unterschied.\nSagen, was beim Bündeln geholfen hat.",
+    "lehrer": "Zeigt 6 Bündel und 3 Stäbchen: „Wie lange brauchst du jetzt zum Zählen?“\nGibt jedem Kind einen Zettel: „Zeichne 35 und 53 mit Strichen und Punkten.“\nSammelt die Zettel ein und zeigt zwei Zeichnungen ohne Namen.\nFragt: „Gebündelt habe ich heute, weil …“",
+    "kinder": "Zählen: „zehn, zwanzig … sechzig, einundsechzig, zweiundsechzig, dreiundsechzig.“\nZeichnen 3 Striche und 5 Punkte, dann 5 Striche und 3 Punkte.\nBeschreiben den Unterschied.\nBeenden den Satz, zum Beispiel: „weil man dann schneller zählt und nachsehen kann.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Glas mit 6 Bündeln und 3 Stäbchen"
+      "name": "6 Bündel und 3 Stäbchen"
      },
      {
       "typ": "frei",
-      "name": "Zettel für die Zeichnung von 35 und 53"
+      "name": "je Kind 1 kleiner Zettel"
      }
     ],
-    "kommentar": "Die Zeichnung zu 35 und 53 zeigt für jedes Kind, ob es die Stellen unterscheidet. Die Zettel entscheiden, wer in der nächsten Stunde noch mit Material arbeitet."
+    "kommentar": "Die Zeichnung zeigt bei jedem einzelnen Kind, ob es die Stellen unterscheidet. Die Zettel entscheiden, wer in der nächsten Stunde noch mit Material arbeitet."
    }
   ],
-  "material": "Für die Mitte: Glas mit 63 Holzstäbchen, Zehnerschablone, Gummiringe\nFür jede Tischgruppe: ein Säckchen mit 34, 47, 52 oder 60 Holzstäbchen, beschriftet mit A, B, C und D in dieser Reihenfolge (zum Tauschen), Gummiringe, Zehnerschablone, Blatt „Bündeln und aufschreiben“\nFür die Übung: Blatt „Zehner und Einer“\nFür die Tafel: Blatt „Tafelkarten“ ausdrucken, große Stellenwerttafel\nFür die Reflexion: kleine Zettel\nAußerdem: Timer\nRollenkarten mit Bild: Bündeln, Nachzählen, Aufschreiben",
-  "notizen": "Didaktischer Schwerpunkt\n– Zehn Einer sind ein Zehner. Wie viele Zehner und wie viele Einer es sind, sagt die Schreibweise der Zahl.\n– Die Kinder bündeln selbst und sprechen über das Bündeln, bevor sie nur noch Ziffern schreiben.\n\nDifferenzierung\n– Basis: Zehnerschablone, kleinste Menge, Rollenkarten, Schreibweise 3 Z und 4 E, Bündel zum Nachlegen.\n– Erweitert: Menge 60 mit Vorhersage, Zahlwort und Zerlegung, eigene vertauschte Zahlenpaare, Sternaufgaben auf dem Übungsblatt.\n– Sprache: Wörter Zehner, Einer, bündeln mit Bild an der Tafel; Zahlen in zwei Schritten sprechen (vierzig und sieben).\n\nSicherheit\n– Holzstäbchen ohne Splitter verwenden, Gummiringe werden nicht geschossen.\n\nWenn die Zeit knapp wird\n– Jede Gruppe bündelt nur ein Säckchen, die Sternaufgaben entfallen oder werden zur Einstiegsaufgabe der nächsten Stunde.",
+  "material": "Für die Mitte: 1 Glas mit 63 Holzstäbchen, 1 Zehnerschablone, Gummiringe\nFür 8 Dreiergruppen: je 1 Säckchen mit Stäbchen (A bis D, je zweimal, zusammen 386 Stäbchen), 6 Gummiringe, 1 Zehnerschablone\nFür die Übung: Stäbchenbündel aus den Gruppen\nFür die Reflexion: 24 kleine Zettel\n1 Timer",
+  "notizen": "Plan B\n– Wird die Zeit knapp, bündelt jede Gruppe nur ein Säckchen. Aufgabe 3 und 4 entfallen dann.\n– Fehlen Stäbchen, gehen Strohhalmstücke oder Zahnstocher ohne Spitze.\nErwartete Ergebnisse\n– A: 3 Zehner 4 Einer. B: 4 Zehner 7 Einer. C: 5 Zehner 2 Einer. D: 6 Zehner 0 Einer.\n– Reserve: 53.\nOrganisation\n– Gruppen mit A und B sowie C und D sitzen nebeneinander und tauschen.\n– Rest bei anderer Kinderzahl: Zweiergruppen, ein Kind bündelt und schreibt.\nSicherheit\n– Stäbchen ohne Splitter und Spitzen verwenden. Gummiringe werden nicht geschossen.",
   "sachanalyse": "Die Idee des Zehnersystems\n– Mit den zehn Ziffern 0 bis 9 lassen sich beliebig große Zahlen darstellen; drei Ideen sind zentral: fortgesetzte Bündelung, Stellenwert und Zahlenwert [[pkarsv 30]]\n– Zehn gleiche Einheiten werden zu einem neuen Bündel zusammengefasst, bis keines mehr voll wird [[pkarsv 30]]\n– Die Stelle einer Ziffer bestimmt ihren Stellenwert, die Ziffer selbst nennt die Anzahl der Bündel [[pkarsv 30]]\n– Eine Zahl lässt sich verschieden zerlegen, zum Beispiel ist 24 dasselbe wie 20 und 4 oder 2 Zehner und 4 Einer [[pkarsv 30]]\nBündeln im Unterricht\n– Bündeln und Entbündeln werden am Material handelnd erarbeitet; über die Handlung muss gemeinsam nachgedacht und gesprochen werden [[pkabk 9]]\n– Die Notation führt von „6 Zehner 3 Einer“ über 6Z 3E und die Stellentafel zur Zahl 63 [[padbenz21 77–78]]\n– Anfangs sind auch Zweier-, Dreier- oder Sechserbündel möglich, die Zehnerbündelung rückt später in den Mittelpunkt [[padbenz21 75–76]]\nSprechen und Schreiben\n– Bei zweistelligen Zahlwörtern wird im Deutschen die Einerstelle zuerst gesprochen, außer bei reinen Zehnerzahlen, elf und zwölf [[padbenz21 82]]\n– Ein typischer Fehler ist das Vertauschen von Zehnern und Einern, etwa 43 als „vierunddreißig“ [[padbenz21 82]]\n– Besonders betroffen sind Kinder, deren Herkunftssprache keine Inversion kennt [[padbenz21 82–83]]\nArbeitsmittel\n– Die Stellentafel lässt sich über die ganze Schulzeit nutzen, mit Plättchen können Zahlen gelegt und verändert werden [[padbenz21 78–82]]\n– Darstellungen werden vernetzt und verglichen: Warum passt das, was ist gleich, was verschieden [[pkarsv 32]]",
   "lernvoraussetzungen": "Die Kinder zählen sicher bis 100 weiter und legen Mengen bis 20 mit Zehnern und Einern. Sie schreiben Ziffern und kennen Mengen bis 100 aus dem Alltag. Dass eine Ziffer je nach Stelle zehnmal so viel bedeutet, ist für viele noch nicht gesichert.",
   "lv": {
@@ -404,6 +456,149 @@
    "Der Schüler kann mit Hilfe der Bündeltabelle richtig die Anzahl der Zehner und Einer als zweistellige Zahl notieren.",
    "Der Schüler kann durch den Vergleich der Zahlen 47 und 74 mit Bündeln mit den Wörtern Zehner und Einer begründen, warum die Stelle einer Ziffer ihren Wert bestimmt.",
    "Der Schüler kann bei der Arbeit in der Tischgruppe verlässlich die Aufgaben Bündeln, Prüfen und Aufschreiben mit den anderen Kindern aufteilen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zu viele Einzelne",
+   "min": 8,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Erkunden",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Legt 4 Bündel und 13 einzelne Stäbchen in die Mitte.\nSagt: „Ein Kind schreibt 4 Zehner und 13 Einer als 413. Hat es recht?“\nLässt die Nachbarn kurz beraten und fragt: „Was könnt ihr mit den 13 Stäbchen tun?“",
+   "kinder": "Beraten: „413 ist viel zu viel.“\nEin Kind bündelt noch einmal zehn, alle finden 5 Zehner und 3 Einer, also 53.\nBegründen: „An jeder Stelle steht nur eine Ziffer. Zehn Einer werden ein Zehner.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "4 Zehnerbündel, 13 Stäbchen, 1 Gummiring"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Übung früh fertig ist. Sie zeigt, warum man erst fertig bündeln muss, bevor man die Ziffern schreibt."
+  },
+  "dida": {
+   "exemplar": "63 Stäbchen im Glas stehen für jede Anzahl, die zum Einzelzählen zu groß ist. An ihnen zeigt sich die Grundidee unseres Zahlensystems: Zehn Gleiche werden eine neue Einheit, und die Stelle sagt, welche Einheit gemeint ist. Wer das an 63 und 47 verstanden hat, liest auch größere Zahlen nach derselben Regel.",
+   "gegenwart": "Zweitklässlerinnen und Zweitklässler begegnen zweistelligen Zahlen als Hausnummern, Seitenzahlen, Preise und beim Sammeln. Viele sprechen diese Zahlen sicher aus, ohne sagen zu können, was die beiden Ziffern bedeuten. Beim Glas voller Stäbchen merken sie, dass sie eine große Menge noch nicht sicher bestimmen können.",
+   "zukunft": "Der Übertrag beim Addieren und das Entbündeln beim Subtrahieren sind dieselbe Handlung wie das Binden und Lösen eines Gummirings. In Klasse 3 wird aus zehn Zehnern ein Hunderter. Die Null bei 60 bereitet Zahlen wie 405 vor.",
+   "struktur": "Drei Dinge hängen aneinander: die Menge, die Bündelung zu zehnt und die Schreibweise mit zwei Stellen. Die Menge bleibt gleich, ob sie lose oder gebündelt liegt. Die Schreibweise hängt von der Bündelung ab, denn erst wenn weniger als zehn Einzelne übrig sind, passt jede Anzahl in eine Ziffer.",
+   "zugang": "Das Zählen wird absichtlich gestört, sodass die Klasse selbst nach einem Ausweg sucht. Holzstäbchen lassen sich wirklich zusammenbinden und wieder lösen, anders als eine fertige Zehnerstange. Fragwürdig wird die Schreibweise durch 47 und 74: gleiche Ziffern, deutlich verschiedene Haufen.",
+   "reduktion": "Gearbeitet wird nur mit Zehnern und Einern bis 74, der Hunderter und das Entbündeln beim Rechnen bleiben weg. Andere Bündelgrößen dürfen als Vorschlag genannt werden, dann vereinbart die Klasse die Zehn. Das ist keine Verfälschung, denn unsere Schreibweise beruht genau auf dieser Vereinbarung. Die Sprechweise der Zahlwörter wird nur kurz angesprochen.",
+   "methodik": "Zuerst wird gemeinsam gebündelt, damit die Gruppen wissen, wann ein Bündel voll ist. Dreiergruppen passen zu den drei Aufgaben, eine Vierergruppe hätte ein zuschauendes Kind. Stäbchen und Ringe werden dem fertigen Zehnerblock vorgezogen, weil die Kinder die Einheit Zehn erst selbst herstellen sollen. Die Stellenwerttafel kommt nach dem Legen, nicht davor.",
+   "diff": "Alle bündeln, schreiben Zehner, Einer und Zahl und zeichnen am Ende 35 und 53. Basis arbeitet mit der Schablone und legt in der Übung jede Zahl nach. Erweitert sagt Bündelzahlen voraus und löst das Rätsel ohne Material. Wer in der Gruppenarbeit ein Bündel noch einmal einzeln durchzählt, bekommt beim zweiten Säckchen weiter die Schablone und die Frage „Wie viele sind in einem Ring?“.",
+   "schwierig": "Manche Kinder zählen nach dem Binden alle Stäbchen wieder einzeln: Dann wird auf ein Bündel gezeigt und gefragt, wie viele darin sind und ob man sie noch zählen muss. Zehner und Einer werden beim Schreiben vertauscht: Das Kind legt die Zahl und zeigt zuerst auf die Bündel. Bei 60 fehlt leicht die Null: Die Zahl 6 wird danebengelegt und mit 60 verglichen."
+  },
+  "vorher": [
+   {
+    "t": "Acht Säckchen füllen und beschriften: je zwei mit A 34, B 47, C 52 und D 60 Holzstäbchen",
+    "tage": 2
+   },
+   {
+    "t": "63 Stäbchen in ein Glas zählen und 8 Zehnerschablonen (Blatt mit 10 Feldern) zeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Rollenkarten, Wortkarten und Zahlkarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Bündeln",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Nachzählen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Aufschreiben",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten für die Tafel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zehner",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 98 120' fill='none' stroke='black' stroke-width='6' stroke-linecap='round'%3E%3Cpath d='M8 6v108'/%3E%3Cpath d='M17 6v108'/%3E%3Cpath d='M26 6v108'/%3E%3Cpath d='M35 6v108'/%3E%3Cpath d='M44 6v108'/%3E%3Cpath d='M53 6v108'/%3E%3Cpath d='M62 6v108'/%3E%3Cpath d='M71 6v108'/%3E%3Cpath d='M80 6v108'/%3E%3Cpath d='M89 6v108'/%3E%3Cpath d='M3 60h92' stroke-width='10'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Einer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 98 120' fill='none' stroke='black' stroke-width='6' stroke-linecap='round'%3E%3Cpath d='M49 6v108'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "bündeln",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "die Null",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 98 120' fill='none' stroke='black' stroke-width='6' stroke-linecap='round'%3E%3Cellipse cx='49' cy='60' rx='34' ry='52'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zahlkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "47",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "74",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "60",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "63",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Zehner    Einer    Zahl\n  6         3       63\n\n6 Zehner 3 Einer\n6Z 3E\n63\n\nEin Strich ist ein Bündel. Ein Punkt ist ein Stäbchen.\n\nMerke:\n10 Einer sind 1 Zehner.\nLinks stehen die Zehner, rechts die Einer.\n47: 4 Zehner und 7 Einer\n74: 7 Zehner und 4 Einer"
+   }
   ]
  },
  "blaetter": [
@@ -412,8 +607,9 @@
    "name": "Bündeln und aufschreiben",
    "s": {
     "titel": "Bündeln und aufschreiben",
-    "groesse": 15,
-    "lin": "2"
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -466,7 +662,7 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 12,
+     "zh": 13,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -475,16 +671,16 @@
      "kopfSp": true
     },
     {
-     "anw": "Säckchen D hat keine einzelnen Stäbchen. Was schreibt ihr bei den Einern? Warum?",
-     "loesung": "Bei den Einern steht 0. Es sind 6 Zehner und kein Einer.",
+     "anw": "6 Bündel und kein einzelnes Stäbchen. Was schreibt ihr bei den Einern? Warum?",
+     "loesung": "Die 0. Es ist kein Einer da.",
      "niveau": 1,
      "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Schreibe eine eurer Zahlen als Wort und zerlege sie.",
-     "loesung": "zum Beispiel: siebenundvierzig, 47 = 40 + 7",
+     "anw": "Schreibt eine eurer Zahlen als Wort. Zerlegt sie.",
+     "loesung": "siebenundvierzig, 47 = 40 + 7",
      "niveau": 2,
      "z": 1,
      "lin": "",
@@ -497,8 +693,9 @@
    "name": "Zehner und Einer",
    "s": {
     "titel": "Zehner und Einer",
-    "groesse": 15,
-    "lin": "2"
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -566,53 +763,11 @@
     },
     {
      "anw": "Die Zahl hat 5 Zehner. Sie hat 3 Einer weniger als Zehner. Wie heißt sie?",
-     "loesung": "52, denn 5 Zehner und 2 Einer.",
+     "loesung": "52, denn 2 Einer sind 3 weniger als 5.",
      "niveau": 3,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
-    }
-   ]
-  },
-  {
-   "id": "b3",
-   "name": "Tafelkarten: Zehner und Einer",
-   "s": {
-    "titel": "Karten für die Tafel",
-    "groesse": 16,
-    "kopf": {
-     "name": false,
-     "datum": false,
-     "klasse": false,
-     "nr": false
-    },
-    "seitenzahl": false
-   },
-   "bs": [
-    {
-     "woerter": "Zehner, Einer, bündeln, die Null",
-     "art": "karte",
-     "proZeile": 2,
-     "artikel": false,
-     "groesse": 3,
-     "typ": "wortkarten"
-    },
-    {
-     "woerter": "47, 74, 60, 63",
-     "art": "karte",
-     "proZeile": 4,
-     "artikel": false,
-     "groesse": 4,
-     "typ": "wortkarten"
-    },
-    {
-     "titel": "Merke",
-     "text": "**10 Einer** sind **1 Zehner**. Die Zahl zeigt links die Zehner und rechts die Einer.",
-     "beispiel": "47: 4 Zehner und 7 Einer\n74: 7 Zehner und 4 Einer",
-     "symbol": "merken",
-     "farbe": "gelb",
-     "hoehe": "inhalt",
-     "typ": "merkplakat"
     }
    ]
   }

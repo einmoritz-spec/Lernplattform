@@ -1,0 +1,803 @@
+{
+ "thema": "deutsch/fabeln-sagen",
+ "quellenThemen": [
+  "deutsch/literarisches-lernen"
+ ],
+ "titel": "Was macht der Fuchs, wenn …? Unser Fabeltier-Spiel",
+ "kurz": "Die Kinder erfinden ein Kartenspiel: Tier und Lage ziehen und mit der Eigenschaft des Fabeltiers begründen, was geschieht.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Fabeltiere an ihren festen Eigenschaften beschreiben und damit ihr Verhalten in neuen Lagen begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "typische Merkmale unterschiedlicher Textsorten beschreiben und exemplarische Texte zuordnen"
+   }
+  },
+  "grobziel2": "Zu gezogenen Karten kurze Geschichten verständlich erzählen und begründen",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "Geschichten nach- und weitererzählen"
+   }
+  },
+  "kinderziel": "Heute erfinden wir ein Spiel und sagen voraus, was ein Fabeltier tut.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach drei kurzen Fabeln",
+     "mass": "treffend",
+     "inhalt": "jedem Fabeltier eine Eigenschaft",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten der sechs Tiere und zwei Eigenschaftswörtern zur Wahl",
+     "erw": "mit eigener Formulierung und einer Stelle aus der Fabel als Beweis"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf eigenen Karten",
+     "mass": "lesbar",
+     "inhalt": "eine Tierkarte und eine Lagekarte",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Hase …“ und einer Lage aus den Bildkarten",
+     "erw": "mit einem frei geschriebenen Satz und einer selbst erfundenen Lage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Spielrunde",
+     "mass": "stimmig",
+     "inhalt": "zu Tier und Lage eine kurze Fortsetzung",
+     "op": "erzählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit der Eigenschaftskarte daneben und dem Satzanfang „Der Fuchs …, weil er schlau ist.“",
+     "erw": "mit zwei Tieren in einer Lage und einem Satz „Daraus merken wir uns …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "fair mit dem Wort „weil“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "ob eine erzählte Fortsetzung zum Tier passt"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Eigenschaftskarte und „Das passt, weil …“",
+     "erw": "mit einem freundlichen Gegenvorschlag, wenn etwas nicht passt"
+    }
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Karten drucken und schneiden: 12 leere Tierkarten, 12 leere Lagekarten, 6 Sätze Spielkarten, 12 Bonuskarten",
+    "tage": 2
+   },
+   {
+    "t": "Die drei kurzen Fabeln zweimal laut zum freien Erzählen üben",
+    "tage": 1
+   },
+   {
+    "t": "Je Gruppe 20 Muggelsteine in einen Becher füllen und die Kartensätze in Umschläge packen",
+    "tage": 1
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Drei kurze Fabeln",
+    "min": 14,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die Bildkarten von Fuchs und Rabe in die Mitte und erzählt die erste Fabel (Karte „Drei Fabeln“).\nFragt nach jedem Tier: „Wie ist der Fuchs? Was hat er getan, dass du das sagst?“\nErzählt ebenso „Hase und Schildkröte“ und „Ameise und Grille“.\nSchreibt je Tier das Eigenschaftswort unter das Bild an der Tafel.\nStellt die Rätselfrage: „Der Fuchs sieht eine Krähe mit einer Brezel. Was tut er wohl? Woher wisst ihr das?“\nNennt das Ziel: „Wir bauen ein Spiel, in dem ihr genau das vorhersagt.“",
+    "kinder": "Hören zu und zeigen nach jeder Fabel auf das Tier, das gemeint ist.\nSagen: „Er ist schlau, weil er den Raben lobt.“\nSammeln Wörter: schlau, eitel, angeberisch, geduldig, fleißig, sorglos.\nSagen den Trick des Fuchses voraus: „Er lobt die Krähe!“\nAntworten: „Weil der Fuchs immer schlau ist.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Drei Fabeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tierbilder für die Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Vorhersage am Ende ist der Kern der Stunde im Kleinen. Sie zeigt, dass die Eigenschaft mehr verrät als eine einzelne Geschichte.",
+    "kommentarAp": "Drei Geschichten in Ich-kann-mitraten-Länge halten alle bei der Sache. Das Zeigen auf die Bilder gibt stillen Kindern eine Antwortmöglichkeit."
+   },
+   {
+    "phase": "Unsere Tierkarten",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar eine leere Tierkarte und teilt jedes der sechs Tiere zwei Paaren zu.\nZeigt an der Tafel, wie die Karte aussieht: oben das Tier malen, unten ein Satz.\nSagt: „Schreibt, wie das Tier ist. Nehmt ein Wort von der Tafel oder ein eigenes.“\nGeht herum und fragt: „Aus welcher Geschichte weißt du das?“\nSchnelle Paare bekommen eine zweite leere Karte.",
+    "kinder": "Malen ihr Tier und schreiben darunter zum Beispiel „Die Ameise ist fleißig.“\nBeantworten die Nachfrage: „Weil sie den ganzen Sommer Körner sammelt.“\nLesen sich den Satz gegenseitig vor und prüfen den großen Anfang und den Punkt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Leere Tierkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Eigenschaftskarten"
+     }
+    ],
+    "kommentar": "Jedes Paar legt sich auf eine Eigenschaft fest und muss sie auf die Geschichte zurückführen können. Damit ist die Karte mehr als ein Ausmalbild.",
+    "kommentarAp": "Zu zweit teilen sich die Kinder Malen und Schreiben. Die Karte gehört ihnen und kommt später wirklich ins Spiel.",
+    "auftrag": [
+     "12 Minuten",
+     "malen und schreiben",
+     "zu zweit",
+     "Tafelwörter und Eigenschaftskarten",
+     "Tier gemalt, ein Satz mit Punkt",
+     "Partnerkind liest den Satz laut",
+     "Macht eine Tierkarte zu eurem Tier."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bildkarte des Tieres danebenlegen und aus zwei Eigenschaftskarten wählen. Satz: „Der Hase …“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Einen eigenen Satz schreiben und eine Stelle aus der Fabel dazu erzählen."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Lagekarten",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Brainstorming",
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt eine Lagekarte und fragt: „Kann jedes Tier hier etwas tun?“ Prüft mit „Es ist Montag.“ und „Ein Apfel hängt sehr hoch.“\nSagt: „Erfindet eine Lage, in der das Tier etwas tun muss.“\nLegt die Lage-Bildkarten als Ideen auf die Tische.\nSammelt die fertigen Karten ein und liest drei vor.",
+    "kinder": "Entscheiden: „Am Montag passiert nichts, beim Apfel muss man sich etwas einfallen lassen.“\nDenken sich zum Beispiel aus: „Ein Fluss ist im Weg.“, „Ein Freund hat Hunger.“\nSchreiben ihre Lage als Satz und malen ein kleines Zeichen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Leere Lagekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lagen als Ideen"
+     }
+    ],
+    "kommentar": "Die Prüffrage sortiert Lagen aus, an denen sich keine Eigenschaft zeigen kann. So werden die Kinder zu Spielerfindern, nicht nur zu Abschreibern.",
+    "kommentarAp": "Eigene Ideen auf Karten machen neugierig auf das Spiel. Wem nichts einfällt, der darf eine Bildkarte abschreiben.",
+    "auftrag": [
+     "10 Minuten",
+     "ausdenken und schreiben",
+     "zu zweit",
+     "Bildkarten mit Lagen",
+     "Eine Lage als Satz auf der Karte",
+     "Prüffrage: Kann das Tier hier etwas tun?",
+     "Schreibt eine Lagekarte."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Bildkarte auswählen und den Satz abschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine eigene Lage erfinden, bei Zeit eine zweite."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Tiere erstarren",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Nennt ein Tier, alle bewegen sich wie das Tier in der Fabel. Auf Klatschen erstarren sie.\nFragt zweimal: „Zeigt mir die Eigenschaft, nicht nur das Tier.“",
+    "kinder": "Schleichen wie der schlaue Fuchs, stolzieren wie der eitle Rabe, trippeln unermüdlich wie die Schildkröte und erstarren.",
+    "medien": [],
+    "kommentar": "Der Körper zeigt die Eigenschaft noch einmal und bereitet das Erzählen im Spiel vor.",
+    "kommentarAp": "Nach zwanzig Minuten Schreiben brauchen alle Bewegung. Niemand muss dabei etwas sagen."
+   },
+   {
+    "phase": "So geht das Spiel: Proberunde",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Spielt mit zwei Kindern eine Runde vor (Regeln auf der Karte „Spielregeln“): Tier ziehen, Lage ziehen, kurz überlegen, erzählen.\nErzählt absichtlich unpassend: „Die Ameise legt sich schlafen.“ Fragt: „Gibt es dafür einen Stein? Warum nicht?“\nErzählt passend mit „weil“ und lässt den Stein vergeben.\nWiederholt mit einem Kind als Erzähler und lässt die Regel nachsprechen.",
+    "kinder": "Schauen zu und rufen: „Die Ameise ist fleißig, das passt nicht!“\nBegründen: „Sie würde Vorräte holen, weil sie fleißig ist.“\nEin Kind zieht, denkt und erzählt zwei Sätze.\nSprechen die Regel nach: Stein nur mit „weil“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Spielregeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Spielkarten (ein Satz)"
+     }
+    ],
+    "kommentar": "Die absichtlich falsche Runde macht den Maßstab sichtbar, bevor die Gruppen ihn selbst anlegen müssen.",
+    "kommentarAp": "Ein Witz der Lehrkraft lockert auf und zeigt, dass Widerspruch erwünscht ist."
+   },
+   {
+    "phase": "Spielzeit in Vierergruppen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bildet sechs Gruppen aus je zwei Paaren. Jede Gruppe bekommt einen Umschlag mit Spielkarten und 20 Steinen und legt ihre eigenen Karten dazu.\nGeht herum und hört bei jeder Gruppe zwei Runden zu: „Wo ist das ‚weil‘?“\nSchlägt Streitfälle als Frage an die Gruppe zurück: „Was weiß die Geschichte über dieses Tier?“\nStellt nach 17 Minuten den Timer auf drei Minuten: „Merkt euch eure beste Runde.“",
+    "kinder": "Mischen die Karten und legen zwei Stapel.\nZiehen reihum ein Tier und eine Lage, denken kurz und erzählen.\nDie anderen sagen „passt, weil …“ und geben einen Stein oder machen einen Vorschlag.\nLegen die Karten unter den Stapel und spielen weiter.\nJedes Kind kommt etwa vier Mal an die Reihe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Spielkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Eigene Tierkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Eigene Lagekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Spielregeln"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 20 Muggelsteine"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "In der Vierergruppe erzählt jedes Kind oft und bekommt sofort eine Rückmeldung mit Grund. Dieselbe Eigenschaft wird in immer neuen Lagen angewendet.",
+    "kommentarAp": "Steine statt Punkte auf einer Liste: Jede gelungene Idee wird gleich gewürdigt, ohne Sieger auszurufen.",
+    "auftrag": [
+     "20 Minuten",
+     "ziehen, erzählen, begründen",
+     "zu viert",
+     "Spielregeln und Eigenschaftskarten",
+     "Jedes Kind hat mindestens dreimal erzählt",
+     "Die Gruppe vergibt Steine nur bei „weil“",
+     "Spielt „Tier trifft Lage“."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Eigenschaftskarte liegt neben dem Tier. Ein Satz genügt: „Der Rabe singt, weil er gern Lob hört.“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Tierkarten in eine Lage bringen und mit „Daraus merken wir uns …“ enden."
+     }
+    ]
+   },
+   {
+    "phase": "Die Bonuskarte: unsere beste Runde",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jedem Paar eine Bonuskarte und schreibt an: „1. Was tut das Tier? 2. Warum?“\nSagt: „Schreibt eure beste Runde in zwei Sätzen.“\nHilft beim Wort „weil“ und bei großen Anfängen.\nLässt je zwei Paare die Karten tauschen und vorlesen.",
+    "kinder": "Erinnern sich und schreiben zum Beispiel „Der Fuchs lobt den Koch. Er ist schlau und will den Kuchen.“\nLesen die fremde Karte und raten vor dem Vorlesen des zweiten Satzes, warum das Tier so handelt.\nLegen alle Karten in die Spielekiste.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k9",
+      "name": "Bonuskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Spielekiste"
+     }
+    ],
+    "kommentar": "Aus dem mündlichen Erzählen wird ein kleiner Text mit Handlung und Grund. Die Karte vergrößert das Spiel für spätere Runden.",
+    "kommentarAp": "Die Karte wird Teil eines Klassenspiels. Das lohnt die Mühe beim Schreiben.",
+    "auftrag": [
+     "12 Minuten",
+     "schreiben und tauschen",
+     "zu zweit",
+     "Satzanfänge an der Tafel",
+     "Zwei Sätze auf der Karte",
+     "Das Nachbarpaar liest und rät den Grund",
+     "Schreibt eure beste Runde auf."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Satz mit dem Anfang „Der Fuchs …“ oder ein Bild mit zwei Wörtern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Sätze und ein dritter mit „Daraus merken wir uns …“."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Müssen Tiere immer so sein?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Liest eine Bonuskarte vor und fragt: „Hättet ihr das vorhersagen können? Wie?“\nZeigt das Bild vom Fuchs: „Sind echte Füchse auch immer schlau?“\nFragt: „Und wenn in einer Fabel der Fuchs einmal dumm ist, was wäre dann?“\nLässt jedes Kind reihum sagen: „Mein Lieblingstier ist …, es ist …“\nSagt: „In vielen Fabeln hat ein Tier immer dieselbe Eigenschaft, darum konntet ihr raten. Menschen können sich ändern.“",
+    "kinder": "Erklären: „Weil wir wissen, wie der Fuchs ist.“\nUnterscheiden: „Im Wald weiß man das nicht, das ist nur in Geschichten so.“\nÜberlegen: „Dann wäre es eine Überraschung.“\nSagen ihren Satz im Blitzlicht oder geben weiter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k9",
+      "name": "Bonuskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tierbilder"
+     }
+    ],
+    "kommentar": "Die Reflexion begrenzt die Einsicht richtig: Die festen Eigenschaften gehören zur Fabel, nicht zum echten Tier und nicht zu Menschen.",
+    "kommentarAp": "Der letzte Satz entlastet Kinder, die sich in einem Tier wiedererkannt haben."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rätseltier",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Dreht das Spiel um: „Ein Kind zieht heimlich ein Tier, erzählt nur, was es tut. Die anderen raten, wer es ist, und sagen, woran.“",
+   "kinder": "Erzählen zum Beispiel: „Ich sammle schon im Sommer.“\nRaten: „Die Ameise, weil sie fleißig ist.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k8",
+     "name": "Spielkarten: nur die Tierkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Bonuskarten früh fertig sind. Vom Verhalten auf die Eigenschaft zu schließen, ist die Umkehrung des Kerns und prüft ihn von der anderen Seite."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Drei Fabeln",
+    "art": "text",
+    "text": "Fuchs und Rabe\nDer Rabe sitzt auf einem Baum und hat Käse im Schnabel. Der Fuchs will den Käse. Er sagt: „Du hast so schöne Federn. Bestimmt singst du auch schön.“ Der Rabe freut sich über das Lob und singt. Der Käse fällt. Der Fuchs schnappt ihn.\n\nHase und Schildkröte\nDer Hase lacht: „Du bist so langsam! Ich bin viel schneller.“ Sie laufen um die Wette. Der Hase ist weit vorn und legt sich zum Schlafen. Die Schildkröte geht Schritt für Schritt und hört nicht auf. Als der Hase aufwacht, ist sie schon am Ziel.\n\nAmeise und Grille\nDen ganzen Sommer trägt die Ameise Körner nach Hause. Die Grille singt und lacht: „Morgen ist auch noch ein Tag.“ Im Winter hat die Ameise genug zu essen. Die Grille hat nichts und klopft bei ihr an."
+   },
+   {
+    "id": "k2",
+    "name": "Tierbilder für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Fuchs",
+      "bild": "bilder/sachunterricht/wald/rotfuchs.webp"
+     },
+     {
+      "v": "Rabe",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='black'><path d='M20 150 L60 118 C62 90 90 78 120 82 C122 50 160 40 172 66 L198 58 L175 76 L196 88 L170 86 C172 130 145 155 105 150 L78 140 L40 165 Z'/><path d='M100 148 L96 182 L82 186 L112 186 L104 182 L109 148 Z M125 145 L128 182 L114 186 L146 186 L136 182 L134 144 Z'/></g><circle cx='153' cy='66' r='5' fill='white'/></svg>"
+     },
+     {
+      "v": "Hase",
+      "bild": "bilder/sachunterricht/landwirtschaft/feldhase.webp"
+     },
+     {
+      "v": "Schildkröte",
+      "bild": "bilder/sachunterricht/haustiere/landschildkroete.webp"
+     },
+     {
+      "v": "Ameise",
+      "bild": "bilder/sachunterricht/wald/waldameise.webp"
+     },
+     {
+      "v": "Grille",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='none' stroke='black' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='95' cy='115' rx='62' ry='26'/><circle cx='165' cy='98' r='22'/><path d='M172 78 C170 40 120 20 80 30 M182 82 C195 50 185 25 160 15'/><path d='M70 100 L40 55 L18 165 M110 138 L100 172 M140 134 L152 172'/><path d='M55 108 C80 95 120 95 140 108'/></g><circle cx='172' cy='94' r='5' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Leere Tierkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Fuchs\n\n_______________",
+      "bild": "malen"
+     },
+     {
+      "v": "Rabe\n\n_______________",
+      "bild": "malen"
+     },
+     {
+      "v": "Hase\n\n_______________",
+      "bild": "malen"
+     },
+     {
+      "v": "Schildkröte\n\n_______________",
+      "bild": "malen"
+     },
+     {
+      "v": "Ameise\n\n_______________",
+      "bild": "malen"
+     },
+     {
+      "v": "Grille\n\n_______________",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Eigenschaftskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "schlau"
+     },
+     {
+      "v": "hört gern Lob"
+     },
+     {
+      "v": "gibt an"
+     },
+     {
+      "v": "gibt nicht auf"
+     },
+     {
+      "v": "ist fleißig"
+     },
+     {
+      "v": "denkt nicht an morgen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Leere Lagekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Lage:\n\n_______________",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Lagen als Ideen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ein Apfel hängt sehr hoch.",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Der erste Schnee fällt.",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Jemand bittet um Hilfe.",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Alle machen ein Wettrennen.",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Jemand sagt: „Du bist der Beste!“",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Eine schwere Kiste muss ins Haus.",
+      "bild": "zeichen:haus"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Spielregeln",
+    "art": "text",
+    "text": "1. Alle Tierkarten auf einen Stapel, alle Lagekarten auf den anderen.\n2. Ein Kind zieht ein Tier und eine Lage und liest beides vor.\n3. Zehn Sekunden still denken.\n4. Erzählen: Was tut das Tier? Warum?\n5. Die anderen sagen: „Passt, weil …“ Dann gibt es einen Stein.\n6. Passt es nicht, hilft ein Kind mit einem Vorschlag.\n7. Karten unter den Stapel legen. Das nächste Kind ist dran."
+   },
+   {
+    "id": "k8",
+    "name": "Spielkarten: Tiere und Lagen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Fuchs",
+      "bild": "bilder/sachunterricht/wald/rotfuchs.webp"
+     },
+     {
+      "v": "Rabe",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='black'><path d='M20 150 L60 118 C62 90 90 78 120 82 C122 50 160 40 172 66 L198 58 L175 76 L196 88 L170 86 C172 130 145 155 105 150 L78 140 L40 165 Z'/><path d='M100 148 L96 182 L82 186 L112 186 L104 182 L109 148 Z M125 145 L128 182 L114 186 L146 186 L136 182 L134 144 Z'/></g><circle cx='153' cy='66' r='5' fill='white'/></svg>"
+     },
+     {
+      "v": "Hase",
+      "bild": "bilder/sachunterricht/landwirtschaft/feldhase.webp"
+     },
+     {
+      "v": "Schildkröte",
+      "bild": "bilder/sachunterricht/haustiere/landschildkroete.webp"
+     },
+     {
+      "v": "Ameise",
+      "bild": "bilder/sachunterricht/wald/waldameise.webp"
+     },
+     {
+      "v": "Grille",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='none' stroke='black' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='95' cy='115' rx='62' ry='26'/><circle cx='165' cy='98' r='22'/><path d='M172 78 C170 40 120 20 80 30 M182 82 C195 50 185 25 160 15'/><path d='M70 100 L40 55 L18 165 M110 138 L100 172 M140 134 L152 172'/><path d='M55 108 C80 95 120 95 140 108'/></g><circle cx='172' cy='94' r='5' fill='black'/></svg>"
+     },
+     {
+      "v": "Ein Apfel hängt sehr hoch.",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Der erste Schnee fällt.",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Jemand bittet um Hilfe.",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Alle machen ein Wettrennen.",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Jemand sagt: „Du bist der Beste!“",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Eine schwere Kiste muss ins Haus.",
+      "bild": "zeichen:haus"
+     }
+    ]
+   },
+   {
+    "id": "k9",
+    "name": "Bonuskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "★ Unsere beste Runde\n\n_______________\n\n_______________"
+     }
+    ]
+   }
+  ],
+  "sachanalyse": "Eigenschaften als Kern\n– Tiere in Fabeln haben festgelegte Wesenszüge, der Esel etwa steht für Dummheit, der Fuchs für Schläue [[lfbfab]]\n– Weil Fabeltiere wie Menschen reden und handeln, kann man an ihnen menschliches Verhalten betrachten [[khm 62, 65–66]]\n– Fabeln sind kurze Texte, aus denen man etwas für sich mitnehmen kann [[khm 62, 65–66]]\nAlte und neue Fabeln\n– Äsop in Griechenland und La Fontaine in Frankreich sind bekannte Fabeldichter [[khm 63]] [[spfab]]\n– Schon Lessing wollte, dass Schüler nach überlieferten Fabeln selbst neue erfinden [[spin06hpo 248]]\n– Vermenschlichte Tiere eignen sich, um über Erfundenes und Wirkliches zu sprechen [[spin06ll 10–11]]\nLernen an Beispielen\n– Kinder bilden Vorstellungen von Gattungen an typischen Beispielen und verbinden den Begriff mit diesen [[spin06ll 13]]\n– Kinder können oft mehr, als sie erklären können, deshalb lohnt das Gestalten nach Mustern mit anschließendem Nachdenken [[spin06ll 16]]",
+  "material": "Je Gruppe 20 Muggelsteine im Becher (6 Gruppen), Buntstifte, Bleistifte, 1 Spielekiste, 1 Timer",
+  "notizen": "Plan B\n– Schreiben dauert lange: Lagen abschreiben lassen, Bonuskarte nur ein Satz.\n– Gruppe streitet: Die Regel „Stein nur mit weil“ vorlesen, die Lehrkraft entscheidet einmal.\nErwartete Ergebnisse\n– Fuchs schlau, Rabe hört gern Lob, Hase gibt an, Schildkröte gibt nicht auf, Ameise fleißig, Grille sorglos.\n– Beispiel: „Die Grille sieht den ersten Schnee. Sie klopft bei der Ameise an, weil sie nichts gesammelt hat.“\nOrganisation\n– Paare vorher festlegen, je zwei Paare bilden eine Gruppe.\n– Spielkarten auf festem Papier drucken, die eigenen Karten werden vor der Spielzeit zurückgegeben.",
+  "lernvoraussetzungen": "Die Kinder schreiben kurze Sätze mit Punkt, lesen einfache Kartensätze und können in einer Vierergruppe reihum spielen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer kurzen Erzählung zuhören und die Figuren benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen kurzen Satz aufschreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "warten, bis man an der Reihe ist, und andere ausreden lassen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder nennen statt der Eigenschaft das Geschehen: „Der Fuchs ist der mit dem Käse.“"
+    },
+    {
+     "t": "Kinder übertragen Wissen über echte Tiere oder Filme auf das Fabeltier."
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Eigenschaftskarten und Satzanfänge für Kinder mit wenig Sprache"
+    },
+    {
+     "art": "diff",
+     "t": "Zweites Tier und Merksatz für sichere Kinder"
+    },
+    {
+     "art": "material",
+     "t": "Bildkarten an jedem Tisch, damit niemand auf Lesen allein angewiesen ist"
+    },
+    {
+     "art": "sprache",
+     "t": "Wörter „eitel“, „sorglos“, „Lage“ beim Erzählen erklären"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "dida": {
+   "exemplar": "Die sechs Tiere zeigen, wie viele Fabeln gebaut sind: Ein Tier steht für eine Eigenschaft, und aus ihr folgt, was es tut. Wer das an Fuchs, Rabe oder Ameise erfahren hat, kann beim nächsten Fabeltier selbst fragen, wofür es steht.",
+   "gegenwart": "Die Kinder kennen den schlauen Fuchs aus Bilderbüchern und Filmen und spielen gern Sammel- und Ratespiele. Angeben, Durchhalten und sich auf morgen vorbereiten sind Dinge, die ihnen auf dem Schulhof und zu Hause jeden Tag begegnen.",
+   "zukunft": "In Klasse 3 wird die Lehre einer Fabel formuliert und werden eigene Fabeln geschrieben. Dafür braucht es Figuren, deren Verhalten sich aus einer Eigenschaft ergibt. Das Begründen mit „weil“ tragen die Kinder in jedes Gespräch über Figuren weiter.",
+   "struktur": "Eigenschaft und Lage wirken zusammen: Dieselbe Lage führt bei verschiedenen Tieren zu verschiedenem Verhalten, und dasselbe Tier zeigt in verschiedenen Lagen dieselbe Eigenschaft. Das Spiel macht beide Richtungen durch zwei Kartenstapel sichtbar.",
+   "zugang": "Die Frage „Was tut der Fuchs, wenn …?“ macht die Kinder zu Wahrsagern, deren Vorhersage überprüfbar ist. Drei sehr kurze Fabeln liefern das Wissen dafür. Das Spiel, das sie selbst herstellen, gibt dem Schreiben einen Zweck.",
+   "reduktion": "Jedes Tier bekommt genau eine Eigenschaft, obwohl Fabeln Figuren auch anders zeigen können. Die Lehre wird nur von sicheren Kindern als Merksatz gefasst. Dichter und Gattungsvergleich bleiben weg. Die Vereinfachung trägt, weil die Reflexion sagt, dass sie für Fabeln gilt und nicht für echte Tiere oder Menschen.",
+   "methodik": "Erst hören und vorhersagen, dann Karten herstellen, dann spielen und zuletzt aufschreiben. Die Karten entstehen vor dem Spiel, weil jedes Paar so eine Eigenschaft durchdacht hat. Geschrieben wird die Bonuskarte erst nach dem mündlichen Erzählen, damit der Satz schon im Kopf ist. Ein Arbeitsblatt würde jedes Kind nur einmal antworten lassen.",
+   "diff": "Alle stellen Karten her und erzählen im Spiel. Basis: Bild- und Eigenschaftskarte liegen beim Tier, ein Satz genügt. Erweitert: zwei Tiere in einer Lage und ein Merksatz. Die Lehrkraft entscheidet bei der ersten Spielrunde: Wer flüssig mit „weil“ begründet, bekommt die zweite Tierkarte dazu.",
+   "schwierig": "Ein Kind erzählt eine wilde Geschichte ohne Bezug zum Tier: nach dem „weil“ fragen und auf die Eigenschaftskarte zeigen. Streit um den Stein: Die Gruppe sucht gemeinsam einen passenden Vorschlag. Ein Kind sagt „Füchse sind nicht schlau“: zwischen Fabelfuchs und Waldfuchs unterscheiden."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach drei kurzen Fabeln treffend jedem Fabeltier eine Eigenschaft zuordnen.",
+   "Die Schülerinnen und Schüler können auf eigenen Karten lesbar eine Tierkarte und eine Lagekarte gestalten.",
+   "Die Schülerinnen und Schüler können in der Spielrunde stimmig zu Tier und Lage eine kurze Fortsetzung erzählen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe fair mit dem Wort „weil“ begründen, ob eine erzählte Fortsetzung zum Tier passt."
+  ]
+ },
+ "blaetter": []
+}

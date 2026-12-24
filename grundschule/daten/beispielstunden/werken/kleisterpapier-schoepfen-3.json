@@ -1,0 +1,553 @@
+{
+ "thema": "werken/kleisterpapier-schoepfen",
+ "titel": "Aufklappen und staunen: zwei Muster aus einer Farbschicht",
+ "kurz": "Zu zweit mustern die Kinder Kleisterfarbe, ziehen einen Abzug und entdecken, dass er das Muster seitenverkehrt zeigt.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beim Kleisterpapier mit dem Abzug die Arbeitsschritte in fester Folge ausführen und Original und Abzug vergleichen",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "die Arbeitsschritte in logischer Reihenfolge sachgerecht ausführen,"
+   }
+  },
+  "kinderziel": "Heute mache ich aus einem Muster zwei und schaue, was sich umdreht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach den sechs Schrittkarten",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "zu zweit ein Muster in Kleisterfarbe und seinen Abzug",
+     "op": "herstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Farbe und den Schrittkarten auf dem Tisch",
+     "erw": "mit zwei Farben und einem vorher geplanten Muster"
+    },
+    "daw": "ausfuehren"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den nebeneinander gelegten Blättern",
+     "mass": "genau",
+     "inhalt": "Original und Abzug",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an der Richtung eines großen Pfeils",
+     "erw": "an mehreren Formen und an den Farben"
+    },
+    "daw": "praesentieren"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Blattpaar",
+     "mass": "mit Zeigen und den Wörtern rechts und links",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass der Abzug das Muster seitenverkehrt zeigt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Hier zeigt der Pfeil nach …“",
+     "erw": "auch, wie man planen muss, damit ein Buchstabe im Abzug richtig herum steht"
+    },
+    "daw": "praesentieren"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Rollentausch",
+     "mass": "zuverlässig",
+     "inhalt": "die eigene Aufgabe als Maler oder Abzieher",
+     "op": "übernehmen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Rollenkarte in der Hand",
+     "erw": "und dem Partner einen Schritt mit Worten erklären"
+    },
+    "daw": "ausfuehren"
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der verdrehte Buchstabe",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Streicht gelbe Kleisterfarbe auf ein Blatt und zieht mit dem Finger ein großes L hinein.\nLegt ein angefeuchtetes Blatt darauf, streicht mit der flachen Hand darüber und zieht es an einer Ecke ab.\nDreht beide Blätter zur Klasse und wartet.\nFragt: „Was ist mit dem L passiert?“\nSammelt Vermutungen und schreibt sie an.",
+    "kinder": "Schauen beim Vormachen zu.\nRufen: „Das ist verkehrt herum!“\nZeigen mit dem Arm, wohin der kurze Strich beim Original und beim Abzug zeigt.\nVermuten: „Weil das Blatt umgedreht wurde.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Blätter, gelbe Kleisterfarbe, nasser Schwamm, Zeitung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Ein L hat oben und unten, rechts und links deutlich verschieden. So fällt die Spiegelung jedem Kind auf."
+   },
+   {
+    "phase": "Planung: Sechs Schritte",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar die sechs Schrittkarten durcheinander: „Legt sie so, wie ich es gemacht habe.“\nGeht herum und fragt: „Warum wird das zweite Blatt vorher feucht gemacht?“\nLässt ein Paar die Reihenfolge vorlesen und klärt am Gegenstand die Wörter „Original“ und „Abzug“.\nVerteilt die Rollenkarten Maler und Abzieher: „Nach der ersten Runde wird getauscht.“",
+    "kinder": "Legen die Karten in eine Reihe und lesen sie sich vor.\nVermuten: „Damit die Farbe hängen bleibt.“\nVergleichen ihre Reihe mit dem vorgelesenen Ablauf und tauschen falsche Karten.\nZiehen je eine Rollenkarte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Wer die Folge selbst gelegt hat, fragt beim Arbeiten weniger. Die Nummern erlauben die Selbstkontrolle, die Karten bleiben als Hilfe auf dem Tisch.",
+    "auftrag": [
+     "8 Minuten",
+     "Legt die sechs Karten in die richtige Reihenfolge.",
+     "Zu zweit",
+     "Vorgemachter Ablauf, Zahlen auf den Karten",
+     "Fertig, wenn alle sechs Karten in einer Reihe liegen und jedes Kind eine Rolle hat.",
+     "Ein Paar liest vor, alle vergleichen.",
+     "Schrittfolge und Rollen"
+    ]
+   },
+   {
+    "phase": "Druckwerkstatt: Runde 1",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Kontrolliert die Plätze: Zeitung, nasser Schwamm, je ein Becher Gelb und Blau, Gabel und Korken.\nSagt: „Maler: Blatt bestreichen und ein Muster mit Pfeil ziehen. Abzieher: zweites Blatt feucht wischen, auflegen, streichen, abziehen.“\nZeigt, wie man aufklappt: an der rechten Kante liegen lassen und wie eine Buchseite umschlagen.\nHilft beim Abheben: „An einer Ecke anfassen, langsam.“\nSchickt die fertigen Blattpaare mit den Namen zum Trockenplatz.",
+    "kinder": "Maler streichen Gelb auf die eine Hälfte, Blau auf die andere und ziehen ein Muster mit Pfeil.\nAbzieher feuchten an, legen auf, streichen sanft und klappen das Blatt auf.\nLegen beide Blätter Kante an Kante vor sich.\nSchreiben ihre Namen auf den trockenen Rand.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar: 4 Blätter A5 (120 g/m²), Kleisterfarbe Gelb und Blau, 2 Pinsel, Gabel, Korken, Schwamm, Schale mit Wasser"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Jedes Kind hat eine klare Aufgabe. Wo sich Gelb und Blau mischen, entsteht Grün und lädt zum Hinschauen ein.",
+    "auftrag": [
+     "20 Minuten",
+     "Macht ein Muster mit Pfeil und zieht es ab.",
+     "Zu zweit mit den Rollen Maler und Abzieher",
+     "Schrittkarten, Lehrkraft beim Abheben",
+     "Fertig, wenn Original und Abzug nebeneinander liegen.",
+     "Schaut nach: Wohin zeigt der Pfeil?",
+     "Kleisterfarbe mustern und abziehen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nur eine Farbe und eine große Form: ein dicker Pfeil über das halbe Blatt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Farben. Vorher planen: An der rechten Blattkante eine halbe Form malen, sodass sie mit dem Abzug daneben ein ganzes Bild ergibt, zum Beispiel ein halbes Herz."
+     }
+    ]
+   },
+   {
+    "phase": "Stopp und vergleichen",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt drei Blattpaare auf einen Tisch in die Mitte, die noch nass sind, und lässt die Klasse herumstehen.\nFragt: „Wohin zeigt der Pfeil hier, wohin dort?“\nZeigt ein erweitertes Paar mit halber Form: „Wie wurde aus zwei Hälften ein Bild?“\nFragt: „Wo ist Grün entstanden? Warum?“\nErklärt mit den Händen: Zwei Blätter, die aufeinander liegen, klappen wie ein Buch auf.\nHält die Sätze an der Tafel fest.",
+    "kinder": "Stellen sich um den Tisch.\nZeigen mit dem Arm die Pfeilrichtung.\nSagen: „Beim Abzug ist links, was beim Original rechts ist.“\nBeschreiben die halbe Form.\nKlappen die eigenen Hände auf und zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 ausgewählte nasse Blattpaare"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Handbewegung des Aufklappens macht anschaulich, warum die Seiten vertauscht sind."
+   },
+   {
+    "phase": "Druckwerkstatt: Runde 2 mit Rollentausch",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Sagt: „Tauscht die Rollenkarten. Jetzt plant der neue Maler vorher: Wohin soll der Pfeil im Abzug zeigen?“\nFragt bei jedem Paar vor dem Abziehen nach der Vermutung.\nSammelt die Blätter auf dem Trockenplatz.\nKündigt 5 Minuten vor Schluss das Aufräumen an.",
+    "kinder": "Tauschen die Karten.\nZeigen vor dem Abziehen mit dem Finger in die erwartete Richtung.\nMustern, ziehen ab und prüfen die Vermutung.\nLegen die Blätter aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Material wie in Runde 1, je Paar die Ersatzblätter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "In der zweiten Runde wird die Spiegelung vorhergesagt. So wendet jedes Kind die Entdeckung an.",
+    "auftrag": [
+     "18 Minuten",
+     "Sagt zuerst, wohin der Pfeil zeigen wird, und zieht dann ab.",
+     "Zu zweit mit getauschten Rollen",
+     "Schrittkarten, Blätter aus Runde 1",
+     "Fertig, wenn das zweite Blattpaar trocknet.",
+     "Partnerkind prüft die Vermutung",
+     "Zweiter Abzug"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Den Pfeil wieder groß und dick. Vorher mit dem Finger zeigen, wohin er im Abzug geht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Den Anfangsbuchstaben so malen, dass er im Abzug richtig herum erscheint. Er muss dafür im Original verkehrt stehen. Sieht er gespiegelt gleich aus wie A oder H, nimm den zweiten Buchstaben."
+     }
+    ]
+   },
+   {
+    "phase": "Aufräumen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt Ämter in jeder Tischgruppe: Pinsel und Gabeln waschen, Zeitungen falten, Tische wischen, Hände und Becher.\nPrüft die Tische, bevor die Gruppe sich setzt.\nLegt ein Tuch auf den Weg zum Waschbecken.",
+    "kinder": "Erledigen ihr Amt.\nTragen Wasser und Becher zu zweit.\nSetzen sich, wenn der Tisch sauber ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Eimer mit Wasser, Lappen, Tücher"
+     }
+    ],
+    "kommentar": "Feste Ämter verhindern Gedränge am Waschbecken und gehören zum Arbeiten mit Kleister dazu."
+   },
+   {
+    "phase": "Reflexion: Was dreht sich um?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schreibt an: „Beim Abzug ist …“\nBittet Paare, ein eigenes Blattpaar zu zeigen und den Satz zu beenden.\nFragt: „Ein Stempel soll ein F drucken. Wie muss das F auf dem Stempel aussehen?“\nDaumenprobe: „Ich kann erklären, warum der Abzug verkehrt herum ist.“\nKündigt an: „Wenn alles trocken ist, wird daraus eine Doppelkarte.“",
+    "kinder": "Zeigen ihr Blattpaar und sprechen den Satz: „Beim Abzug ist rechts und links vertauscht.“\nVermuten: „Das F muss auch verkehrt herum sein.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 bis 3 Blattpaare"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Stempelfrage überträgt das Gelernte auf einen neuen Fall und zeigt, wer es durchschaut hat."
+   }
+  ],
+  "material": "Je Paar (12): 4 Blätter Zeichenpapier A5 (120 g/m²) und 2 Ersatz, 2 Becher Kleisterfarbe (Gelb, Blau), 2 breite Pinsel, 1 Gabel, 1 Korken, 1 Schwamm, Schale mit Wasser, Zeitung, 1 Handspiegel (Reserve)\nLehrkraft: Tapetenkleister ohne Kunstharzzusätze, Gouache oder Abtönfarbe, Malkittel, Lappen, Eimer, Trockenplatz für etwa 50 Blätter A5",
+  "notizen": "Plan B\n– Zeigt der Abzug kaum Farbe: Farbschicht dicker auftragen, zweites Blatt weniger nass, länger streichen.\n– Zeit knapp: In Runde 2 macht jedes Paar nur ein Blattpaar.\nErwartete Ergebnisse\n– Der Abzug zeigt das Muster seitenverkehrt und oft blasser. Gelb und Blau mischen sich an der Grenze zu Grün.\nSicherheit\n– Kleister nicht in Mund und Augen. Nasse Böden sofort wischen. Malkittel anziehen.\nOrganisation\n– Jedes Blatt bekommt vor dem Trocknen einen Namen.\n– Nach dem Trocknen Original und Abzug nebeneinander auf Karton kleben, das ergibt eine Doppelkarte.",
+  "sachanalyse": "Kleisterpapier und Abzug\n– Wer einen Abzug machen will, legt ein feuchtes Blatt auf die gefärbte Fläche, drückt leicht an und zieht es ab [[krauter20]]\n– Erst kommt die Kleisterfarbe aufs Papier, dann wird ein Muster hineingezogen [[krauter20]]\n– Zum Trocknen werden die Bogen ausgelegt oder aufgehängt [[krauter20]]\n– Das Verfahren ist alt und liefert buntes Papier für Bücher, Mappen und Schachteln [[lpwe10 11]]\nMaterial\n– Der Tapetenkleister enthält keine Kunstharzzusätze, ist dick angerührt und gequollen, die Farbe wird hineingerührt [[lpwe10 11]]\n– Gemustert wird unter anderem mit Kamm, Gabel, Fingern und Korken [[lpwe10 11]]\n– Gearbeitet wird auf Zeitung als Unterlage mit festem Papier [[lpwe10 11]]\n– Fertiges Papier taugt für Karten, Collagen und Umschläge [[frkleist]]",
+  "lernvoraussetzungen": "Die Kinder kennen Pinsel und Schwamm und haben schon mit Farbe gearbeitet. Rechts und links sind im Alltag bekannt, noch nicht immer sicher. Kurze Sätze können sie lesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "rechts und links am eigenen Körper zeigen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Arbeitsschritte mit Bildkarten ordnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind Material teilen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Muster auf dem Abzug sieht genauso aus wie auf dem Original."
+    },
+    {
+     "t": "Die Farbe wandert ganz auf das zweite Blatt und das erste ist leer."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Eine Farbe und ein großer Pfeil für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Halbform und Buchstabe für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Original, Abzug, rechts und links beim Zeigen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kleister am Vortag anrühren und den Abzug ausprobieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach den sechs Schrittkarten in der richtigen Reihenfolge zu zweit ein Muster in Kleisterfarbe und seinen Abzug herstellen.",
+   "Die Schülerinnen und Schüler können an den nebeneinander gelegten Blättern genau Original und Abzug vergleichen.",
+   "Die Schülerinnen und Schüler können am eigenen Blattpaar mit Zeigen und den Wörtern rechts und links erklären, dass der Abzug das Muster seitenverkehrt zeigt.",
+   "Die Schülerinnen und Schüler können beim Rollentausch zuverlässig die eigene Aufgabe als Maler oder Abzieher übernehmen."
+  ],
+  "vorher": [
+   {
+    "t": "Tapetenkleister ohne Kunstharzzusätze dick anrühren, quellen lassen und in zwei Bechern je Paar mit Farbe mischen",
+    "tage": 1
+   },
+   {
+    "t": "Einen Abzug ausprobieren: Das zweite Blatt muss nach dem Abziehen das Muster deutlich zeigen. Sonst Kleister dicker oder Blatt feuchter machen.",
+    "tage": 3
+   },
+   {
+    "t": "Zeichenpapier auf A5 zuschneiden, Schrittkarten und Rollenkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Malkittel ankündigen, Trockenplatz mit Zeitung auslegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Original und Abzug\n\nOriginal:  →        Abzug:  ←\n\nBeim Abzug ist rechts und links vertauscht.\n\nWie ein Buch: Die Blätter lagen aufeinander und werden aufgeklappt."
+   },
+   {
+    "id": "k2",
+    "name": "Schrittkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "1 Farbe streichen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 30h34v26H6z'/><path d='M22 34l18-22M40 12l10-8 8 8-8 10M20 36c-6 2-8 8-6 14 8 0 14-4 14-12z'/></svg>"
+     },
+     {
+      "v": "2 Muster ziehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 8h48v48H8z'/><path d='M14 20q6-7 12 0t12 0 12 0M14 32q6-7 12 0t12 0 12 0M14 44q6-7 12 0t12 0 12 0'/></svg>"
+     },
+     {
+      "v": "3 Blatt 2 anfeuchten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 36h44v22H10zM20 8q8 10 0 14q-8-4 0-14zM38 8q8 10 0 14q-8-4 0-14z'/></svg>"
+     },
+     {
+      "v": "4 Auflegen und streichen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 46h48v12H8zM14 34h36v8H14zM32 8v20M24 20l8 8 8-8'/></svg>"
+     },
+     {
+      "v": "5 Langsam abziehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 44h40v14H8zM48 44l8-20-32 8-6 12M40 18l14-10M46 6h9v9'/></svg>"
+     },
+     {
+      "v": "6 Trocknen lassen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 46h52M12 46l8-14h32l-8 14'/><circle cx='20' cy='14' r='6'/><path d='M20 3v2M31 14h-2M9 14h2M28 6l-2 2M12 6l2 2M44 24q-4-4 0-8t0-8M52 24q-4-4 0-8t0-8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Maler",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 30h34v26H6z'/><path d='M22 34l18-22M40 12l10-8 8 8-8 10M20 36c-6 2-8 8-6 14 8 0 14-4 14-12z'/></svg>"
+     },
+     {
+      "v": "Abzieher",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 44h40v14H8zM48 44l8-20-32 8-6 12M40 18l14-10M46 6h9v9'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Spiegelprobe",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Gibt je Paar einen Handspiegel: „Stellt den Spiegel neben euer Original. Vergleicht das Spiegelbild mit dem Abzug.“\nFragt: „Was ist gleich? Findet ihr auch etwas, das anders ist?“",
+   "kinder": "Stellen den Spiegel senkrecht an die Kante des Originals, ohne die Farbe zu berühren.\nVergleichen: „Im Spiegel zeigt der Pfeil auch in die andere Richtung.“\nNennen Unterschiede: „Beim Abzug ist die Farbe blasser.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "12 Handspiegel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn beide Runden fertig sind. Der Spiegel ist ein zweites Mittel für dieselbe Umkehrung und erlaubt, die Entdeckung ohne neues Drucken zu prüfen."
+  },
+  "dida": {
+   "exemplar": "Der Abzug ist der einfachste Druck: Eine Fläche gibt ihr Bild an eine zweite weiter, und dabei vertauschen sich rechts und links. Dieselbe Beziehung gilt für jeden Stempel und jeden Druckstock, so dass das Blattpaar für das Drucken überhaupt steht.",
+   "gegenwart": "Zweitklässlerinnen und Zweitklässler stempeln, klatschen beim Malen Blätter zusammen und sehen ihre Sohlenabdrücke. Dass dabei etwas seitenverkehrt wird, fällt meist erst bei Buchstaben auf, und Rechts und Links sind für viele noch nicht sicher.",
+   "zukunft": "Die Überlegung „Wie muss es auf der Druckfläche aussehen?“ kehrt beim Stempeln und Drucken wieder und stützt die Achsenspiegelung im Geometrieunterricht. Das Arbeiten in zwei Rollen nach einer festen Schrittfolge wird in jeder Werkaufgabe gebraucht.",
+   "struktur": "Original und Abzug liegen Farbseite auf Farbseite; beim Aufklappen dreht sich das zweite Blatt um. Deshalb liegt, was rechts war, nun links, während oben oben bleibt. Damit überhaupt Farbe übergeht, müssen die Kleisterfarbe noch feucht und das zweite Blatt angefeuchtet sein.",
+   "zugang": "Das L beim Vormachen sieht nach dem Abziehen falsch aus, und das widerspricht der Erwartung, ein Abdruck sehe aus wie das Original. Die Kinder klären die Frage mit den eigenen Händen: Sie klappen Blätter und Handflächen auf und zeigen mit dem Arm die Pfeilrichtung.",
+   "reduktion": "Untersucht wird nur die Seitenvertauschung an großen Formen mit zwei Farben. Fachwörter wie Spiegelachse oder Druckstock bleiben weg, und die Farbmischung wird bemerkt, aber nicht erforscht. „Rechts und links vertauscht“ beschreibt genau das, was beim seitlichen Aufklappen geschieht.",
+   "methodik": "Zuerst wird gedruckt und gestaunt, dann erklärt, und in der zweiten Runde muss vorhergesagt werden. Ohne diese Vorhersage bliebe offen, ob ein Kind die Umkehrung nur wiedererkennt oder auch nutzen kann. Das Stoppen an nassen Blattpaaren legt die Beobachtung aller auf dieselben drei Beispiele.",
+   "diff": "Alle übernehmen beide Rollen und vergleichen ein Blattpaar. Basis: eine Farbe, ein dicker Pfeil, Zeigen und Satzanfang. Erweitert: halbe Form, die sich mit dem Abzug ergänzt, und ein Buchstabe, der im Abzug richtig erscheinen soll. Die Lehrkraft gibt den Buchstabenauftrag, wenn ein Paar die Pfeilrichtung vorher richtig gezeigt hat.",
+   "schwierig": "Der Abzug wird verschoben und verschmiert: erst an zwei Ecken auflegen, nach dem Loslassen nur noch streichen. Kinder sagen „auf dem Kopf“ statt seitenverkehrt: die Blätter nebeneinander legen und Ober- und Unterkante zeigen lassen. Rechts und links werden verwechselt: die Seiten mit Gegenständen im Raum benennen, etwa Fenster und Tür."
+  }
+ },
+ "blaetter": []
+}

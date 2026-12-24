@@ -6,7 +6,7 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Haferflocken aus Körnern herstellen und als Maßnahme zur gesunden Ernährung ein Müsli mit Obst zubereiten",
+  "grobziel": "Im Klassenkontext ein Müsli aus selbst gequetschten Flocken und Obst als Maßnahme zur gesunden Ernährung planen und zubereiten",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,8 +14,8 @@
     "selbst"
    ],
    "quelle": {
-    "id": "th15-s-2",
-    "t": "Maßnahmen zur gesunden Ernährung beschreiben"
+    "id": "th26-s-5",
+    "t": "Maßnahmen zur gesunden Lebensweise (Ernährung, Bewegung) im Schul- und Klassenkontext planen und umsetzen (BNE)"
    }
   },
   "kinderziel": "Heute machen wir selbst Haferflocken und daraus unser Müsli.",
@@ -101,7 +101,7 @@
   "phasen": [
    {
     "phase": "Einstieg: Was steckt im Säckchen?",
-    "min": 10,
+    "min": 12,
     "soz": [
      "kl",
      "ga"
@@ -119,14 +119,14 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Fühlsäckchen, Haferrispe, eine Haferflocke"
+      "name": "6 Fühlsäckchen, Haferrispe, 1 Haferflocke"
      }
     ],
     "kommentar": "Erst fühlen, dann sehen: So bekommt das Korn Aufmerksamkeit, bevor die Flocke auftaucht. Die Vermutungen zeigen, ob die Kinder die Flocke überhaupt mit dem Korn verbinden."
    },
    {
     "phase": "Körner erforschen",
-    "min": 10,
+    "min": 12,
     "soz": [
      "pa",
      "kl"
@@ -144,33 +144,36 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar Schälchen, Lupe, trockene und eingeweichte Körner; Bildkarten"
+      "name": "je Paar Schälchen, Lupe, trockene und eingeweichte Körner"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortbilder rund, flach, hart, weich"
      }
     ],
     "kommentar": "Nur weiche Körner werden gekaut, harte Körner wären für Wackelzähne ungeeignet. Die Ideen der Kinder führen direkt zum Quetschen."
    },
    {
-    "phase": "Flocken machen",
-    "min": 22,
+    "phase": "Flocken machen: walzen und quetschen",
+    "min": 12,
     "soz": [
      "pa",
      "ga"
     ],
     "ort": "an Stationen",
     "methoden": [
-     "Lernwerkstatt",
-     "Aufgaben bearbeiten"
+     "Vormachen",
+     "Lernwerkstatt"
     ],
     "tz": [
      2,
      1
     ],
-    "lehrer": "Zeigt das Walzen mit den eingeweichten Körnern auf dem Brett und die Flockenquetsche mit trockenen Körnern.\nRuft die Gruppen nacheinander für je gut 3 Minuten an die Quetsche: Jedes Kind dreht selbst 1 Esslöffel Körner durch.\nFragt an den Tischen: „Sieht deine gewalzte Flocke aus wie die aus der Quetsche?“\nHilft beim Aufkleben mit Klebestreifen: ein trockenes Korn und eine Flocke aus der Quetsche. Nasse gewalzte Körner würden schimmeln.",
-    "kinder": "An den Tischen walzen die Paare eingeweichte Körner mit dem Nudelholz platt, abwechselnd halten und rollen.\nAn der Quetsche dreht jedes Kind und fängt seine Flocken im eigenen Becher mit Namen auf.\nKleben Korn und Flocke auf das Korn-Flocken-Blatt und schreiben oder zeichnen dazu.\nWer fertig ist, ordnet die Bildkarten Rispe, Korn, Quetsche, Flocke oder sortiert gemischte Körner und Flocken.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Flockenquetsche, je Paar Brett, Nudelholz und eingeweichte Körner, Becher mit Namen, Korn-Flocken-Blätter, Bildkarten"
+      "name": "Flockenquetsche, je Paar Brett, Nudelholz und eingeweichte Körner, Becher mit Namen"
      },
      {
       "typ": "werkz",
@@ -178,16 +181,100 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Verwandlung geschieht in der eigenen Hand. Während eine Gruppe an der Quetsche dreht, walzen die anderen, so steht niemand an. Die gewalzten Körner werden nicht gegessen.",
+    "lehrer": "Zeigt das Walzen mit den eingeweichten Körnern auf dem Brett und die Quetsche mit trockenen Körnern.\nRuft die Gruppen 1 bis 3 nacheinander für 4 Minuten an die Quetsche: Jedes Kind dreht 1 Esslöffel Körner durch.\nFragt an den Tischen: „Was passiert mit dem Korn, wenn du drückst?“",
+    "kinder": "Walzen zu zweit eingeweichte Körner platt, abwechselnd halten und rollen.\nAn der Quetsche dreht jedes Kind und fängt seine Flocken im Becher mit Namen auf.\nSagen: „Es wird breit und dünn.“",
+    "kommentar": "Am Nudelholz spüren die Kinder, dass Druck die Form verändert, an der Quetsche sehen sie dasselbe mit trockenem Korn. Solange eine Gruppe dreht, haben die anderen ein eigenes Werkzeug.",
     "auftrag": [
-     "22 Minuten",
-     "Walzt Körner, dreht an der Quetsche und klebt Korn und Flocke auf.",
+     "12 Minuten",
+     "Walzt Körner und dreht an der Quetsche.",
      "Zu zweit am Tisch, gruppenweise an der Quetsche",
-     "Vormachen, Bildkarten",
-     "Fertig, wenn Korn und Flocke aufgeklebt sind und dein Becher Flocken hat.",
-     "Zeigt euch Korn und Flocke: Was ist anders?",
-     "Korn-Flocken-Blatt und Flockenbecher"
+     "Vormachen, Timer",
+     "Fertig, wenn ihr eine platte Flocke gemacht habt.",
+     "Zeigt euch die platte Flocke.",
+     "Körner walzen"
+    ],
+    "teile": [
+     {
+      "n": "Gruppen 1 bis 3",
+      "t": "Kommen nacheinander an die Quetsche und walzen davor oder danach am Tisch."
+     },
+     {
+      "n": "Gruppen 4 bis 6",
+      "t": "Walzen am Tisch und kommen in der nächsten Phase an die Quetsche."
+     }
     ]
+   },
+   {
+    "phase": "Korn und Flocke aufkleben und ordnen",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Reihenfolgekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebestreifen, Flockenquetsche"
+     }
+    ],
+    "lehrer": "Holt die Gruppen 4 bis 6 nacheinander für je 3 Minuten an die Quetsche.\nHilft beim Aufkleben mit Klebestreifen: ein trockenes Korn und eine Flocke aus der Quetsche.\nFragt: „Was ist am Korn anders als an der Flocke?“",
+    "kinder": "Kleben Korn und Flocke in die zwei Kästen.\nOrdnen zu zweit die Karten Rispe, Korn, Quetsche, Flocke.\nSagen: „Das Korn ist dick und hart, die Flocke ist flach.“",
+    "kommentar": "Das echte Korn und die echte Flocke nebeneinander machen den Vergleich greifbar und bleiben als Beleg. Gewalzte Körner sind nass und würden auf dem Blatt schimmeln.",
+    "auftrag": [
+     "10 Minuten",
+     "Klebt Korn und Flocke auf und ordnet die Karten.",
+     "Jedes Kind sein Blatt, Karten zu zweit",
+     "Vormachen, Wortbilder an der Tafel",
+     "Fertig, wenn beides klebt und die Karten liegen.",
+     "Fahrt mit dem Finger die Reihe entlang und erzählt.",
+     "Blatt „Korn und Flocke“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt Korn und Flocke auf und zeigt auf das passende Wortbild: hart, rund oder flach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt die vier Karten ohne Vorlage und erzählt zu jeder einen Satz."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Vom Korn zur Flocke",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "medien": [],
+    "lehrer": "Sagt an: „Du bist ein Korn: ganz klein und rund. Die Walze kommt. Jetzt bist du eine Flocke: breit und flach.“",
+    "kinder": "Machen sich klein und rund, dann breit mit ausgestreckten Armen.",
+    "kommentar": "Die Verwandlung wird mit dem Körper wiederholt, bevor geputzt und gegessen wird."
    },
    {
     "phase": "Aufräumen und Hände waschen",
@@ -214,7 +301,7 @@
    },
    {
     "phase": "Mein Müsli",
-    "min": 18,
+    "min": 12,
     "soz": [
      "ea",
      "ga"
@@ -228,28 +315,48 @@
      3,
      4
     ],
-    "lehrer": "Zeigt den Krallengriff und schneidet eine Banane vor.\nFüllt jedem Kind 2 Esslöffel gekaufte Flocken zu den eigenen und 3 Löffel Joghurt ins Schälchen.\nSagt: „Probiert einen Löffel, bevor das Obst hineinkommt.“\nFragt Erweitert an der Karte: „Was steht in diesem Müsli, was in deinem nicht steht?“",
-    "kinder": "Schneiden zu viert Banane und Apfelviertel in Stücke, jedes Kind für sich.\nProbieren den ersten Löffel und zeigen „süß“ oder „nicht süß“.\nGeben so viel Obst dazu, wie sie mögen, und rühren um.\nErweitert liest mit der Karte „Sternenknusper“ Haferflocken, Zucker, Honig, Rosinen und kreist ein, was süß macht.",
+    "lehrer": "Zeigt den Krallengriff und schneidet eine Banane vor.\nFüllt jedem Kind 2 Esslöffel gekaufte Flocken zu den eigenen und 3 Löffel Joghurt ins Schälchen.\nSagt: „Probiert einen Löffel, bevor das Obst hineinkommt.“",
+    "kinder": "Schneiden an ihrem Brettchen Banane oder Apfelviertel in Stücke.\nProbieren den ersten Löffel und zeigen „süß“ oder „nicht süß“.\nGeben so viel Obst dazu, wie sie mögen, und rühren um.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Obstkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Müslikarte „Sternenknusper“"
+     },
+     {
       "typ": "frei",
-      "name": "Flocken, Joghurt, Bananen, Apfelviertel, Kindermesser, Brettchen, Schälchen, Löffel, Obstkarten, Karte „Sternenknusper“"
+      "name": "Flocken, Joghurt, Obst, Kindermesser, Brettchen, Schälchen"
      }
     ],
     "kommentar": "Der erste Löffel ohne Obst ist der Vergleich. Jedes Kind entscheidet selbst, wie viel Obst hineinkommt, und hat so die Süße in der Hand.",
     "auftrag": [
-     "18 Minuten",
+     "12 Minuten",
      "Schneidet Obst und mischt euer Müsli.",
      "Jedes Kind sein Schälchen, Brett und Messer in der Vierergruppe",
      "Vormachen, Obstkarten",
      "Fertig, wenn Flocken, Joghurt und Obst gemischt sind.",
      "Zeigt eurem Nachbarkind, was in eurem Müsli ist.",
      "Eigenes Müsli"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt mit der Obstkarte Banane oder Apfel und schneidet mit Banane, weil sie weich ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest mit der Karte „Sternenknusper“ Haferflocken, Zucker, Honig, Rosinen und kreist ein, was süß macht."
+     }
     ]
    },
    {
     "phase": "Schmausen und erzählen",
-    "min": 14,
+    "min": 12,
     "soz": [
      "kl"
     ],
@@ -261,12 +368,17 @@
     "tz": [
      4
     ],
-    "lehrer": "Lässt in Ruhe essen und fragt nach dem zweiten Löffel: „Wie schmeckt es jetzt? Was hat das verändert?“\nLiest „Brei am Morgen“ vor (Text in den Notizen).\nFragt: „Was war in dem Brei früher? Was ist in eurem Müsli?“\nLässt die Schälchen in eine Wanne stellen.",
+    "lehrer": "Lässt in Ruhe essen und fragt nach dem zweiten Löffel: „Wie schmeckt es jetzt? Was hat das verändert?“\nLiest „Brei am Morgen“ vor.\nFragt: „Was war in dem Brei früher? Was ist in eurem Müsli?“\nLässt die Schälchen in eine Wanne stellen.",
     "kinder": "Essen und vergleichen: „Mit Banane ist es süß.“\nHören zu.\nAntworten: „Gerste. Bei uns Hafer und Obst.“\nRäumen ihr Geschirr weg.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Brei am Morgen"
+     },
+     {
       "typ": "frei",
-      "name": "die Müslischälchen, Wanne"
+      "name": "Wanne"
      }
     ],
     "kommentar": "Das Gespräch läuft beim Essen, die Kinder haben den Geschmack gerade im Mund. Die Geschichte zeigt, dass Menschen Getreide schon sehr lange so essen."
@@ -290,16 +402,26 @@
     "kinder": "Ordnen die Karten.\nSagen: „Ein plattgedrücktes Haferkorn.“\nAntworten: „Mehr Obst dazu.“\nZeigen den Daumen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "4 große Bildkarten, die Korn-Flocken-Blätter"
+      "typ": "karten",
+      "ref": "k6",
+      "name": "große Karten Rispe, Korn, Quetsche, Flocke"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Die Reihenfolge und der eine Satz sichern den Kern. Das Blatt mit echtem Korn und echter Flocke bleibt als Beleg im Ordner."
    }
   ],
-  "material": "Lebensmittel für 24 Kinder: 800 g Nackthafer in Speisequalität (400 g trocken für die Quetsche, 400 g am Vortag im Kühlschrank eingeweicht), 750 g gekaufte Haferflocken, 2 kg Naturjoghurt, 8 Bananen, 6 Äpfel; Ersatz ohne Milch für betroffene Kinder\n1 Flockenquetsche (besser 2); ohne Quetsche ein Mörser, dann entsteht eher Schrot: vorher ausprobieren\nJe Paar: 1 Brett, 1 Nudelholz oder dicker runder Holzstab, 1 Lupe, 1 Schälchen\nJe Kind: Becher mit Namen, Schälchen, Löffel, Brettchen, Kindermesser; 3 Esslöffel für die Lehrkraft, Wanne, Lappen, Seife, Handtücher\n6 Fühlsäckchen mit je einer Handvoll Körner und 1 Haferrispe (oder gedruckt als Bild, falls keine Rispe zu bekommen ist)\nKorn-Flocken-Blatt (A5) je Kind: oben zwei große Kästen mit den Wörtern „Korn“ und „Flocke“, unten eine Schreiblinie „So ist die Flocke: …“; Klebestreifen\nBildkarten an der Tafel: rund, flach, hart, weich (mit Zeichnung). Je Paar am Tisch für Schnelle und Erweitert: Rispe, Korn, Quetsche, Flocke. Dieselben 4 groß für den Kreis\nObstkarten (Basis): je eine mit Banane und Apfel. Karte „Sternenknusper“ (Erweitert, erfundenes Müsli), je Tisch eine, groß geschrieben: „Haferflocken, Zucker, Honig, Rosinen“",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Haferflocke ist ein gequetschtes Haferkorn. Beim eigenen Müsli bestimmt man die Süße selbst.\n– Vollkorn, Brotsorten und Zutatenvergleich von Brot sind eine andere Stunde.\nVorbereitung\n– Nackthafer nehmen: Er hat keine festen Spelzen mehr um das Korn. Anderer Hafer eignet sich nicht.\n– Quetsche vorher mit dem eigenen Hafer prüfen: Kommen flache Flocken heraus, und schafft ein Kind die Kurbel?\n– Äpfel erst kurz vorher vierteln und entkernen (Erwachsene).\n– Wenn möglich eine zweite erwachsene Person an die Quetsche setzen.\nText zum Vorlesen: Brei am Morgen\n– „Vor mehr als 2000 Jahren wachte in Griechenland ein Mädchen auf. Wir nennen es Dafni. Es hatte Hunger. Die Mutter rührte in einem Topf. Darin war Brei aus zerkleinerter Gerste. Dafni pustete und löffelte. Gerste ist ein Getreide, so wie euer Hafer. Menschen essen Getreide also schon sehr lange zum Frühstück.“\nTafelbild\n– Überschrift: Vom Korn zur Flocke\n– Zeichnungen in einer Reihe: Rispe, Korn, Quetsche, Flocke\n– Satz: Eine Haferflocke ist ein plattgedrücktes Haferkorn.\nDifferenzierung\n– Basis: dreht die Quetsche, sortiert Körner und Flocken in zwei Schälchen, wählt Obst mit der Obstkarte, klebt Korn und Flocke auf.\n– Erweitert: legt die vier Bildkarten und erzählt die Verwandlung in Sätzen, vergleicht die Karte „Sternenknusper“ mit dem eigenen Müsli (Zucker und Honig kommen dazu, Obst fehlt außer Rosinen).\n– Alle quetschen, walzen und machen ihr Müsli.\nSicherheit\n– Vorher schriftlich Allergien und Unverträglichkeiten erfragen (Hafer, Gluten, Milch, Obst). Betroffene Kinder bekommen Ersatz oder fühlen und riechen nur. Bei Zöliakie auch nicht quetschen oder walzen, sondern Bildkarten ordnen.\n– Niemand muss probieren. Nur weiche Körner kauen.\n– Quetsche nur unter Aufsicht, Finger nie in den Trichter.\n– Messer am Platz lassen, Krallengriff. Joghurt bis zum Gebrauch kühlen.\n– Gewalzte Körner nicht essen, sie lagen auf den Brettern.\nWenn die Zeit knapp wird\n– Nur trockene Körner quetschen, das Walzen zeigt die Lehrkraft. Die Geschichte beim Frühstück am nächsten Tag lesen.",
-  "sachanalyse": "Vom Hafer zur Flocke\n– Zu den häufigsten Getreidearten gehört neben Weizen, Roggen und Gerste auch der Hafer [[mgt 2]]\n– Die Körner sitzen in Ähren oder Rispen und sind von Spelzen umhüllt [[mgt 2]]\n– Mit einer Flockenquetsche werden Flocken direkt aus trockenem Hafer gemacht, ersatzweise wird er im Mörser gestampft [[sas 16–17]]\n– Nackthafer kann man auch über Nacht einweichen und mit dem Nudelholz plattwalzen [[mgt 5]]\nMüsli selbst gemischt\n– Wer sein Müsli aus Flocken, Obst und Joghurt selbst mischt, hat die Zuckermenge im Griff [[sas 17]]\n– Bei fertigen Mischungen zeigt das Zutatenverzeichnis, wie viel Zucker darin ist [[sas 17]]\n– Stark gezuckertes Fertigmüsli zählt in der Ernährungspyramide nicht als Getreideportion, sondern zu den Süßigkeiten [[sas 17]]\nFrühstück mit Geschichte\n– Schon vor über 2.000 Jahren aßen Menschen im antiken Griechenland morgens Brei aus Gerstenschrot [[lef 11]]\n– Das Wort Müsli kommt vom schweizerischen „Muesli“ und bedeutet „kleines Mus“ [[lef 11]]",
+  "material": "800 g Nackthafer in Speisequalität (400 g trocken, 400 g eingeweicht), 750 g Haferflocken, 2 kg Naturjoghurt, 8 Bananen, 6 Äpfel, Ersatz ohne Milch\n1 Flockenquetsche (besser 2)\nJe Paar: 1 Brett, 1 Nudelholz oder runder Holzstab, 1 Lupe, 1 Schälchen\nJe Kind: Becher mit Namen, Schälchen, Löffel, Brettchen, Kindermesser\n6 Fühlsäckchen mit Körnern, 1 Haferrispe, Klebestreifen, Wanne, Lappen, Seife, Handtücher",
+  "notizen": "Plan B\n– Keine Quetsche: Körner im Mörser stampfen, es entsteht eher Schrot. Vorher ausprobieren.\n– Keine Haferrispe: ein Bild zeigen.\n– Zeit knapp: Nur trockene Körner quetschen, das Walzen zeigt die Lehrkraft. Die Geschichte am nächsten Tag beim Frühstück lesen.\nErwartete Ergebnisse\n– Korn: klein, hart. Flocke: breit, flach. Mit Obst schmeckt das Müsli süßer.\nSicherheit\n– Nur weiche Körner kauen, niemand muss probieren. Betroffene Kinder bekommen Ersatz. Bei Zöliakie nicht quetschen oder walzen, sondern Karten ordnen.\n– Finger nie in den Trichter der Quetsche. Messer am Platz, Krallengriff.\n– Gewalzte Körner nicht essen.\nOrganisation\n– Nackthafer hat keine festen Spelzen. Anderer Hafer eignet sich nicht.",
+  "sachanalyse": "Vom Hafer zur Flocke\n– Zu den häufigsten Getreidearten gehört neben Weizen, Roggen und Gerste auch der Hafer [[mgt 2]]\n– Die Körner sitzen in Ähren oder Rispen und sind von Spelzen umhüllt [[mgt 2]]\n– Mit einer Flockenquetsche werden Flocken direkt aus trockenem Hafer gemacht, ersatzweise wird er im Mörser gestampft [[sas 16–17]]\n– Nackthafer kann man auch über Nacht einweichen und mit dem Nudelholz plattwalzen [[mgt 5]]\nMüsli selbst gemischt\n– Wer sein Müsli aus Vollkornflocken, Obst und Joghurt selbst mischt, hat die Zuckermenge im Griff [[sas 17]]\n– Bei fertigen Mischungen zeigt das Zutatenverzeichnis, wie viel Zucker darin ist [[sas 17]]\n– Stark gezuckertes Fertigmüsli zählt in der Ernährungspyramide nicht als Getreideportion, sondern zu den Süßigkeiten [[sas 17]]\nFrühstück mit Geschichte\n– Schon vor über 2.000 Jahren aßen Menschen im antiken Griechenland morgens Brei aus Gerstenschrot [[lef 11]]\n– Das Wort Müsli kommt vom schweizerischen „Muesli“ und bedeutet „kleines Mus“ [[lef 11]]",
   "lernvoraussetzungen": "Die Kinder kennen Haferflocken oder Müsli vom Frühstück, den Weg vom Korn zur Flocke meist nicht. Händewaschen vor dem Essen und Arbeiten zu zweit sind bekannt, das Schneiden mit dem Kindermesser wird gezeigt.",
   "lv": {
    "vw": [
@@ -359,7 +481,273 @@
    "Der Schüler kann mit Flockenquetsche und Nudelholz mit eigener Kraft Haferflocken aus Körnern herstellen.",
    "Der Schüler kann nach den gezeigten Hygieneschritten sauber und sicher ein Müsli aus Flocken, Joghurt und Obst zubereiten.",
    "Der Schüler kann beim Probieren vor und nach dem Obst mit eigenen Worten beschreiben, wie sich die Süße durch das Obst verändert."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Trocken gegen eingeweicht",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Gibt jedem Paar ein trockenes und ein eingeweichtes Korn: „Walzt beide. Welches wird eine Flocke?“\nFragt: „Warum haben wir die Körner für das Nudelholz ins Wasser gelegt?“",
+   "kinder": "Walzen beide Körner und vergleichen.\nSagen zum Beispiel: „Das trockene springt weg oder bricht. Das nasse wird platt.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 trockenes und 1 eingeweichtes Korn, Brett, Nudelholz"
+    }
+   ],
+   "kommentar": "Die Kinder erfahren, dass nicht nur der Druck zählt, sondern auch, wie weich das Korn ist. Damit wird klar, warum die Quetsche mehr kann als das Nudelholz. Lohnt sich, wenn das Müsli früh aufgegessen ist."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortbilder für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "rund",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2230%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "flach",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2260%22%20rx%3D%2240%22%20ry%3D%228%22/%3E%3Cpath%20d%3D%22M50%2014v28M40%2032l10%2012l10-12%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "hart",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%2080L30%2044L54%2030L80%2046L86%2080z%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "weich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M22%2066a16%2016%200%200%201%206-30a20%2020%200%200%201%2036-6a18%2018%200%200%201%2018%2030a14%2014%200%200%201-12%2016H32a14%2014%200%200%201-10-10z%22/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Reihenfolgekarten je Paar",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Rispe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M46%2094C48%2060%2050%2036%2062%2010M50%2056L32%2040M52%2044l20-10M48%2070L30%2062M51%2064l20-4%22/%3E%3Cellipse%20cx%3D%2228%22%20cy%3D%2244%22%20rx%3D%225%22%20ry%3D%2211%22/%3E%3Cellipse%20cx%3D%2276%22%20cy%3D%2238%22%20rx%3D%225%22%20ry%3D%2211%22/%3E%3Cellipse%20cx%3D%2226%22%20cy%3D%2268%22%20rx%3D%225%22%20ry%3D%2211%22/%3E%3Cellipse%20cx%3D%2274%22%20cy%3D%2266%22%20rx%3D%225%22%20ry%3D%2211%22/%3E%3Cellipse%20cx%3D%2262%22%20cy%3D%2214%22%20rx%3D%225%22%20ry%3D%2211%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Korn",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2250%22%20rx%3D%2220%22%20ry%3D%2236%22/%3E%3Cpath%20d%3D%22M50%2022v56%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Quetsche",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M24%2014h52L60%2040H40z%22/%3E%3Ccircle%20cx%3D%2236%22%20cy%3D%2254%22%20r%3D%2214%22/%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%2254%22%20r%3D%2214%22/%3E%3Cpath%20d%3D%22M78%2054h14v-14M34%2082h32l6%2010H28z%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Flocke",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M16%2052C14%2034%2034%2030%2050%2032c22-2%2036%208%2034%2022c-2%2016-20%2018-38%2016C28%2072%2018%2066%2016%2052z%22/%3E%3Cpath%20d%3D%22M28%2052h44%22/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Obstkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Banane",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%2026c2%2036%2030%2058%2066%2046c4-2%204-8-1-9c-26%202-46-12-54-40c-4-6-11-3-11%203z%22/%3E%3Cpath%20d%3D%22M22%2024l-4-10%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Apfel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M50%2032c-12-12-34-6-34%2018c0%2022%2016%2040%2034%2034c18%206%2034-12%2034-34c0-24-22-30-34-18z%22/%3E%3Cpath%20d%3D%22M50%2032c0-10%204-16%2010-20%22/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Müslikarte „Sternenknusper“ (erfunden)",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Sternenknusper: Haferflocken, Zucker, Honig, Rosinen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Brei am Morgen",
+    "art": "text",
+    "text": "„Vor mehr als 2000 Jahren wachte in Griechenland ein Mädchen auf. Wir nennen es Dafni. Es hatte Hunger. Die Mutter rührte in einem Topf. Darin war Brei aus zerkleinerter Gerste. Dafni pustete und löffelte. Gerste ist ein Getreide, so wie euer Hafer. Menschen essen Getreide also schon sehr lange zum Frühstück.“"
+   },
+   {
+    "id": "k6",
+    "name": "Große Karten für Kreis und Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Rispe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M46%2094C48%2060%2050%2036%2062%2010M50%2056L32%2040M52%2044l20-10M48%2070L30%2062M51%2064l20-4%22/%3E%3Cellipse%20cx%3D%2228%22%20cy%3D%2244%22%20rx%3D%225%22%20ry%3D%2211%22/%3E%3Cellipse%20cx%3D%2276%22%20cy%3D%2238%22%20rx%3D%225%22%20ry%3D%2211%22/%3E%3Cellipse%20cx%3D%2226%22%20cy%3D%2268%22%20rx%3D%225%22%20ry%3D%2211%22/%3E%3Cellipse%20cx%3D%2274%22%20cy%3D%2266%22%20rx%3D%225%22%20ry%3D%2211%22/%3E%3Cellipse%20cx%3D%2262%22%20cy%3D%2214%22%20rx%3D%225%22%20ry%3D%2211%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Korn",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2250%22%20rx%3D%2220%22%20ry%3D%2236%22/%3E%3Cpath%20d%3D%22M50%2022v56%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Quetsche",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M24%2014h52L60%2040H40z%22/%3E%3Ccircle%20cx%3D%2236%22%20cy%3D%2254%22%20r%3D%2214%22/%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%2254%22%20r%3D%2214%22/%3E%3Cpath%20d%3D%22M78%2054h14v-14M34%2082h32l6%2010H28z%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Flocke",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M16%2052C14%2034%2034%2030%2050%2032c22-2%2036%208%2034%2022c-2%2016-20%2018-38%2016C28%2072%2018%2066%2016%2052z%22/%3E%3Cpath%20d%3D%22M28%2052h44%22/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Vom Korn zur Flocke\n\nRispe, Korn, Quetsche, Flocke\n\nEine Haferflocke ist ein plattgedrücktes Haferkorn."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Schriftlich Allergien und Unverträglichkeiten erfragen (Hafer, Gluten, Milch, Obst) und Ersatz planen",
+    "tage": 10
+   },
+   {
+    "t": "Nackthafer besorgen und die Flockenquetsche mit diesem Hafer prüfen: Kommen flache Flocken heraus, und schafft ein Kind die Kurbel?",
+    "tage": 5
+   },
+   {
+    "t": "Wenn möglich eine zweite erwachsene Person für die Quetsche anfragen",
+    "tage": 7
+   },
+   {
+    "t": "400 g Nackthafer im Kühlschrank einweichen, Karten drucken, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Äpfel vierteln und entkernen, Joghurt kühlen, Flocken und Körner je Paar richten",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Vom Haferkorn zur Flocke dauert es nur einen Druck. Daran erleben Kinder, dass Lebensmittel aus der Packung einmal Teile einer Pflanze waren und verarbeitet wurden. Beim Müsli zeigt sich, dass Zubereiten selbst entscheiden heißt, was hineinkommt.",
+   "gegenwart": "Viele Erstklässler kennen Haferflocken oder Müsli vom Frühstück, oft aus bunten Packungen. Dass eine Flocke ein gedrücktes Korn ist, hat kaum ein Kind gesehen. Obst schneiden und sich selbst etwas zubereiten dürfen sie zu Hause unterschiedlich oft.",
+   "zukunft": "Wer einmal selbst gequetscht hat, kann später Mehl, Schrot und Flocken als Formen desselben Korns ordnen. Die Erfahrung mit dem ersten Löffel ohne Obst bereitet das Lesen von Zuckerangaben auf Packungen vor.",
+   "struktur": "Das Korn behält seine Stoffe und ändert seine Form durch Druck, weiches Korn leichter als hartes. Beim Müsli hängt der Geschmack davon ab, was dazukommt. Obst bringt Süße, ohne dass Zucker hineingeschüttet wird.",
+   "zugang": "Die verschlossenen Säckchen lassen erst fühlen und dann sehen. Eine Flocke neben einem Korn wirft die Frage auf, ob beides zusammengehört. Die Antwort kommt nicht durch Erzählen, sondern aus der Kurbel und dem Nudelholz.",
+   "bildung": "Die Kinder erfahren, dass sie mit eigener Kraft und eigenem Werkzeug aus einem harten Korn etwas Essbares machen können. Sie erleben sich als jemanden, der für sein Frühstück sorgt und selbst abschmeckt.",
+   "reduktion": "Ausgewählt ist nur Hafer und nur der Schritt vom Korn zur Flocke. Spelzen, Dämpfen in der Fabrik und Nährstoffe bleiben weg. Nackthafer ersetzt den üblichen Hafer, der erst geschält werden müsste. Dass Obst süß macht, genügt ohne das Wort Fruchtzucker.",
+   "lernaufgabe": "„Macht aus euren Körnern Flocken und daraus euer Müsli, so süß, wie ihr es mögt.“ Die Kinder müssen herausfinden, wie man ein hartes Korn flach bekommt, und beim Abschmecken selbst entscheiden. Beides hat ein sichtbares und essbares Ergebnis.",
+   "methodik": "Erst untersuchen, dann verwandeln, dann essen: Der Vergleich von Korn und Flocke steht, bevor Joghurt und Obst die Aufmerksamkeit übernehmen. Die Quetschzeit ist auf zwei Phasen verteilt, damit keine Arbeitsphase länger als 12 Minuten dauert. Ein Film aus der Flockenfabrik zeigte mehr Schritte, ließe aber die Hände leer.",
+   "diff": "Alle walzen, quetschen, kleben und mischen. Basis arbeitet mit Wortbildern und Obstkarten, Erweitert legt die Reihenfolge frei, erzählt und vergleicht die Müslikarte mit dem eigenen Schälchen. Wer beim Kleben die Karten schon richtig gelegt hat, bekommt die Müslikarte.",
+   "schwierig": "Körner springen beim Walzen weg: nur eingeweichte nehmen und die Walze langsam aufsetzen. Kinder halten die Flocke für etwas anderes als das Korn: eines vor ihren Augen quetschen. Obst wird nicht gemocht: kleine Menge wählen oder nur beschreiben, ohne Zwang.",
+   "momente": "Beim Fühlen: Welche Wörter findet das Kind? Beim Walzen: Sagt es vorher, was passieren wird? Beim Ordnen: Setzt es die Quetsche zwischen Korn und Flocke? Beim zweiten Löffel: Führt es die Süße auf das Obst zurück?"
+  }
  },
- "blaetter": []
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Korn und Flocke",
+   "s": {
+    "titel": "Korn und Flocke",
+    "groesse": 16,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Klebe auf.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Korn",
+       "Flocke"
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": true,
+     "zh": 42,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Male dein Müsli.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 95,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
 }

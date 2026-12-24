@@ -1,0 +1,692 @@
+{
+ "thema": "schulgarten/saatgut-vermehrung",
+ "titel": "Aus einer mach viele: Wie reich beschenkt uns eine Bohne?",
+ "kurz": "Die Kinder pulen trockene Bohnenpflanzen, bündeln die Ernte in Zehnern und zahlen ihre beste Bohne in die Bohnenbank der Klasse ein.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "schulgarten/kraeuter-wildpflanzen"
+ ],
+ "plan": {
+  "grobziel": "trockene Bohnen als Saatgut gewinnen, zählen, auswählen und richtig lagern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "grobkörniges Saatgut gewinnen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie viele Bohnen aus einer Bohne werden, und heben Saatgut auf.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an trockenen Bohnenpflanzen",
+     "mass": "sorgfältig und ohne Bohnen zu verlieren",
+     "inhalt": "die Hülsen öffnen und alle Bohnen",
+     "op": "sammeln"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "Hülse für Hülse gemeinsam mit dem Partnerkind",
+     "erw": "und dabei heile und beschädigte Bohnen schon trennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Schälchen für je zehn Bohnen",
+     "mass": "richtig",
+     "inhalt": "die eigene Ernte in Zehnern und Einern",
+     "op": "zählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zehnerfeld als Unterlage",
+     "erw": "und berechnen, wie viele Kinder je fünf Bohnen säen könnten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Aussuchen der Saatbohne",
+     "mass": "nach den drei Merkmalen heil, prall und trocken",
+     "inhalt": "eine geeignete Bohne",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Bildkarte der Merkmale",
+     "erw": "mit Begründung, warum eine Bohne mit Loch nicht geeignet ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der eigenen Pflanze",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie aus einer Bohne viele neue Samen werden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Aus einer Bohne wurden …“",
+     "erw": "mit dem Weg Bohne, Pflanze, Blüte, Hülse, Bohnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Bohnen der Klasse",
+     "mass": "zuverlässig",
+     "inhalt": "die Regel, rohe Bohnen nicht in den Mund zu nehmen,",
+     "op": "einhalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Erinnerung durch das Warnzeichen am Tisch",
+     "erw": "und andere freundlich erinnern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Bohne, wie viele?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Legt eine einzige Bohne auf die offene Hand. Daneben steht eine trockene Bohnenpflanze hinter einem Tuch.\nSagt: „Im Frühling kam so eine Bohne in die Erde.“ Zieht das Tuch weg. Fragt: „Wie viele Bohnen stecken wohl darin?“\nLässt jedes Kind eine Zahl auf das Blatt schreiben und vergleicht ein paar Tipps.\nZeigt das Warnzeichen: „Rohe Bohnen sind giftig. Keine Bohne in den Mund.“",
+    "kinder": "Betrachten Bohne und Pflanze.\nSchätzen und schreiben ihre Zahl auf, zum Beispiel „15“, „40“.\nNennen ihre Tipps und wie sie darauf kommen.\nWiederholen die Regel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Bohne, 1 trockene Bohnenpflanze, Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Warnzeichen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Schätzung macht die Menge wichtig, die gleich gezählt wird. Die Sicherheitsregel kommt vor dem ersten Anfassen."
+   },
+   {
+    "phase": "Ernten und pulen",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Verteilt je Paar eine Pflanze, ein großes Tuch und eine Schale. Macht an einer Hülse vor: schütteln und horchen, mit dem Daumen öffnen.\nGeht herum und fragt: „Was hört ihr beim Schütteln?“, „Wie sieht die Bohne innen aus?“\nErinnert an die Regel, wenn jemand etwas zum Mund führt.",
+    "kinder": "Hören zu.\nEin Kind hält die Pflanze, eines pflückt Hülsen. Dann öffnen beide Hülsen über der Schale.\nAntworten: „Es raschelt.“, „Die liegen wie in einem Bett.“\nLassen die Bohnen in der Schale.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Bohnenpflanzen, 12 Tücher, 12 Schalen, 12 Eimerchen für leere Hülsen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Warnzeichen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Pulen braucht Zeit und Feingefühl. Die Kinder erleben, wie viele Bohnen eine einzige Pflanze hervorbringt.",
+    "auftrag": [
+     "22 Minuten",
+     "Pflückt alle Hülsen und holt alle Bohnen heraus.",
+     "Zu zweit",
+     "Vormachen, Warnzeichen",
+     "Fertig, wenn keine Hülse mehr voll ist.",
+     "Prüft, ob noch Bohnen auf dem Tuch liegen.",
+     "Bohnenernte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Öffnen Hülse für Hülse über der Schale, das Partnerkind hält die Pflanze."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legen heile und beschädigte Bohnen beim Pulen gleich in zwei Schalenhälften."
+     }
+    ]
+   },
+   {
+    "phase": "Bündeln und zählen",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt: „Zehn Bohnen kommen in ein Förmchen.“ Teilt Papierförmchen aus.\nSagt: „Zählt eure Förmchen und die übrigen Bohnen. Tragt Zehner und Einer ein.“\nFragt Paare mit vielen Bohnen: „Wie viele Kinder könnten je fünf Bohnen säen?“\nErklärt: Sind es mehr als 100, kommen 10 Förmchen zusammen als ein Hunderter.",
+    "kinder": "Legen je zehn Bohnen in ein Förmchen.\nKontrollieren die Förmchen gegenseitig und tragen ein, zum Beispiel 4 Zehner 7 Einer, also 47.\nRechnen: 47 reicht für 9 Kinder, 2 bleiben.\nSchreiben: „Aus 1 Bohne wurden 47 Bohnen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 12 Papierförmchen; Zehnerfeld auf Papier (Basis)"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Das Bündeln zu Zehnern macht die große Zahl übersichtlich und festigt den Zahlenraum. Jedes Kind sieht die Vervielfachung an der eigenen Zählung.",
+    "auftrag": [
+     "18 Minuten",
+     "Zählt eure Bohnen in Zehnern und schreibt die Zahl auf.",
+     "Zu zweit",
+     "Zehnerfeld, Förmchen",
+     "Fertig, wenn die Zahl auf dem Blatt steht.",
+     "Das Partnerkind zählt ein Förmchen nach.",
+     "Zählblatt"
+    ]
+   },
+   {
+    "phase": "Welche heben wir auf?",
+    "min": 15,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt die Aufgabe: „Nächstes Jahr säen wir 8 Löcher mit je 3 Bohnen. Wie viele brauchen wir?“\nLässt rechnen: 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 = 24. „Jedes Kind sucht eine Bohne.“\nZeigt eine heile, eine angeknabberte, eine weiche und eine geschrumpfte Bohne. Fragt: „Welche darf mit? Warum?“\nLässt jedes Kind eine Bohne auswählen und ankreuzen.",
+    "kinder": "Rechnen und antworten: „24“.\nSehen die vier Bohnen an.\nEinigen sich auf die Merkmale heil, prall, ganz trocken.\nSuchen erst allein, prüfen dann die Bohne des Partners und kreuzen an.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Merkmalkarte Saatbohne"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Vergleichsbohnen (heil, mit Loch, weich, schrumpelig)"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Auswählen heißt genau hinsehen. Die schlechten Vergleichsbohnen geben eine Begründung, die die Kinder selbst finden können."
+   },
+   {
+    "phase": "Bohnenbank",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt ein Glas mit Schild auf. Ruft die Kinder tischweise: Jedes legt seine Bohne hinein.\nZählt mit allen in Zehnern bis 24 und schreibt Sorte, Erntejahr und Anzahl aufs Schild.\nFragt: „Wo ist es kühl, trocken und mäusesicher?“ Sucht mit den Kindern den Platz.",
+    "kinder": "Legen ihre Bohne ins Glas.\nZählen mit und malen später das Glas auf Seite 2.\nSchlagen Plätze vor: „im Schrank, nicht an der Heizung, mit Deckel“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Schraubglas mit Deckel, Etikett, Stift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Das Einzahlen macht den Kreislauf greifbar: Aus der Ernte wird die Aussaat des nächsten Jahres."
+   },
+   {
+    "phase": "Aus einer wurden viele",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Hefteintrag"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt Bildkarten Bohne, Pflanze, Blüte, Hülse, Bohnen durcheinander. Lässt ordnen und dann auf Seite 2 des Blattes schreiben.\nSchreibt den Satz an die Tafel: „Aus 1 Bohne werden viele Bohnen.“ Liest die drei Zählungen mit den größten Zahlen vor.",
+    "kinder": "Ordnen die Karten zu einem Kreis.\nErklären den Weg und schreiben die Stationen auf Seite 2 in den Kreis.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Kreislaufkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die eigene Zählung wird in den Lebenskreis eingeordnet. So versteht man, woher das Saatgut kommt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt den Schätzzettel: „War eure Zahl zu klein oder zu groß?“\nFragt: „Was passiert mit den Bohnen, wenn wir sie in ein nasses Glas legen?“\nLässt Daumen zeigen: „Ich weiß, welche Bohne ich aufhebe.“ Räumt Bohnen und Hülsen ein, alle waschen die Hände.",
+    "kinder": "Vergleichen Schätzung und Ergebnis.\nAntworten: „Sie werden schimmelig oder keimen.“\nZeigen den Daumen, waschen die Hände.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Eimer mit Deckel für die übrigen Bohnen"
+     }
+    ],
+    "kommentar": "Die Frage nach dem nassen Glas sichert, warum trocken gelagert wird. Kinder nehmen keine Bohnen mit nach Hause."
+   }
+  ],
+  "material": "12 trockene Buschbohnenpflanzen einer samenfesten Sorte (Ersatz: 12 Beutel trockene Hülsen), 12 Tücher, 12 Schalen, 12 Eimerchen\n150 Papierförmchen, 12 Zehnerfelder (Basis), 4 Vergleichsbohnen, 1 Schraubglas mit Etikett\n1 Eimer mit Deckel, je Gruppe 1 Dose und Küchentuch (Reserve)",
+  "notizen": "Plan B\n– Zeit knapp: Die Kreislaufkarten weglassen, ★★★ später rechnen.\n– Keine Pflanzen: Beutel mit trockenen Hülsen austeilen, die Pflanze nur zeigen.\nErwartete Ergebnisse\n– Die Zahl hängt von der Pflanze ab, oft einige Dutzend. Die Zahlen in den Beispielen sind nur Beispiele.\nSicherheit\n– Rohe Bohnen sind giftig: nichts in Mund, Nase oder Ohren. Hände waschen, keine Bohnen mit nach Hause.\n– Heruntergefallene Bohnen sofort einsammeln.\nOrganisation\n– Bohnen nur ganz trocken ins Glas. Im Zweifel erst zwei Wochen offen nachtrocknen und dann verschließen.",
+  "sachanalyse": "Aus der Blüte die neue Bohne\n– Aus Samen wird eine Keimpflanze, daraus die Pflanze mit Blüte und Frucht mit neuen Samen [[lkb 51]]\n– In der Frucht entstehen ein oder viele Samen [[lkb 51]]\n– Jeder Same enthält einen Embryo, einen Nährstoffvorrat und eine Samenschale [[lkb 51]]\nBohnen aufheben und lagern\n– Fast trockene Hülsen werden luftig auf einer flachen Schale ausgebreitet [[lkb 52]]\n– Trockene Samen werden mit Erntejahr und Sorte beschriftet und kühl, trocken und tiersicher aufbewahrt [[lkb 52]]\n– Zum Vermehren eignen sich nur samenfeste Sorten, keine F1-Hybriden [[lkb 52]]\n– Gartenbohnen der Sorte Saxa haben sich zum Selbstgewinnen von Saatgut bewährt [[lkb 52]]\n– Ob Saatgut noch keimt, zeigt eine Keimprobe, am besten zwei Wochen vor der Aussaat [[lkb 53]]\nSicher arbeiten\n– Rohe Bohnenkerne sind giftig [[lkb 115–116]]",
+  "lernvoraussetzungen": "Die Kinder kennen Bohnen als Gemüse und Samen, haben aber meist noch keine eigene Saatguternte erlebt. Sie können in Zehnern bündeln und bis 100 zählen, kurze Sätze schreiben und zu zweit arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in Zehnern bündeln und Zahlen bis 100 schreiben",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit den Fingern vorsichtig Hülsen öffnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Sicherheitsregel hören und befolgen",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Aus einer Bohne wächst wieder genau eine Bohne."
+    },
+    {
+     "t": "Jede Bohne aus der Hülse ist gut zum Säen."
+    },
+    {
+     "t": "Saatgut kann man nur im Geschäft kaufen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zehnerfeld und Merkmalkarte als Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Rechenaufgabe mit Fünfergruppen und Begründen für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Hülse, Saatgut, prall, trocken, Zehner an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Pflanzen rechtzeitig trocknen, Warnzeichen vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an trockenen Bohnenpflanzen sorgfältig und ohne Bohnen zu verlieren die Hülsen öffnen und alle Bohnen sammeln.",
+   "Die Schülerinnen und Schüler können mit Schälchen für je zehn Bohnen richtig die eigene Ernte in Zehnern und Einern zählen.",
+   "Die Schülerinnen und Schüler können beim Aussuchen der Saatbohne nach den drei Merkmalen heil, prall und trocken eine geeignete Bohne auswählen.",
+   "Die Schülerinnen und Schüler können am Beispiel der eigenen Pflanze mit eigenen Worten erklären, wie aus einer Bohne viele neue Samen werden.",
+   "Die Schülerinnen und Schüler können mit den Bohnen der Klasse zuverlässig die Regel, rohe Bohnen nicht in den Mund zu nehmen, einhalten."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Kreislaufkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Bohne",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 14 Q48 6 52 30 Q56 54 34 54 Q14 54 24 36 Q28 28 18 26 Q8 20 18 14 Z'/></svg>"
+     },
+     {
+      "v": "Pflanze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 58 V22 M32 40 Q14 40 12 24 Q28 24 32 40 M32 32 Q50 30 52 14 Q36 14 32 32 M20 58 H44'/></svg>"
+     },
+     {
+      "v": "Blüte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='7'/><circle cx='32' cy='16' r='9'/><circle cx='47' cy='27' r='9'/><circle cx='41' cy='45' r='9'/><circle cx='23' cy='45' r='9'/><circle cx='17' cy='27' r='9'/></svg>"
+     },
+     {
+      "v": "Hülse",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 40 Q30 6 60 18 Q38 56 6 40 Z'/><circle cx='20' cy='35' r='4'/><circle cx='32' cy='31' r='4'/><circle cx='44' cy='27' r='4'/></svg>"
+     },
+     {
+      "v": "viele Bohnen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='16' cy='18' rx='8' ry='6'/><ellipse cx='42' cy='14' rx='8' ry='6'/><ellipse cx='50' cy='36' rx='8' ry='6'/><ellipse cx='26' cy='34' rx='8' ry='6'/><ellipse cx='14' cy='50' rx='8' ry='6'/><ellipse cx='40' cy='52' rx='8' ry='6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Merkmalkarte Saatbohne",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "heil",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "prall",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "trocken",
+      "r": "",
+      "bild": "zeichen:sonne"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Warnzeichen für die Tische",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Nicht in den Mund",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Beispiel: 4 Zehner und 7 Einer sind 47 Bohnen. Aus 1 Bohne wurden 47 Bohnen.\n8 Löcher mit je 3 Bohnen: 24 Bohnen.\nGut zum Aufheben: heil, prall, ganz trocken.\nLagern: kühl und trocken, mit Deckel, nicht an der Heizung.\nBei 47 Bohnen: 9 Kinder säen je 5 Bohnen, 2 bleiben übrig.\nReserve: Keimprobe, 10 Bohnen zwischen feuchtem Tuch. Wie viele keimen, zeigt sich nach etwa einer Woche."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Trockene Buschbohnenpflanzen einer samenfesten Sorte (z. B. Saxa) im Sommer unabgeerntet lassen und luftig aufhängen; Ersatz: Beutel mit trockenen Hülsen",
+    "tage": 60
+   },
+   {
+    "t": "Probeweise eine Hülse öffnen und prüfen, ob die Bohnen hart sind (Fingernagel hinterlässt keine Delle)",
+    "tage": 7
+   },
+   {
+    "t": "Allergien gegen Hülsenfrüchte erfragen",
+    "tage": 7
+   },
+   {
+    "t": "Vergleichsbohne über Nacht in Wasser legen, eine Bohne anbohren, eine schrumpelige suchen",
+    "tage": 1
+   },
+   {
+    "t": "Schälchen, Warnzeichen, Karten und Blätter vorbereiten",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Keimt unsere Bohne wirklich?",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Fragt: „Woher wissen wir im Frühling, ob die Bohnen noch keimen?“\nZeigt: 10 übrige Bohnen zwischen ein feuchtes Tuch in eine Dose legen, Deckel locker.\nLässt jede Gruppe vermuten, wie viele keimen, und das Schild schreiben.",
+   "kinder": "Legen zehn Bohnen auf das feuchte Tuch und decken sie zu.\nVermuten, zum Beispiel „8“.\nSchreiben Vermutung und Datum auf das Schild.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Dose, Küchentuch, Wasser, Schild"
+    },
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Lösungen"
+    }
+   ],
+   "kommentar": "Sie lohnt sich, wenn der Kreislauf früh steht. Die Keimprobe macht aus dem Glaubenssatz „Die Bohne ist gut“ eine prüfbare Vermutung."
+  },
+  "dida": {
+   "exemplar": "Die Buschbohne zeigt, wie aus einem Samen eine Pflanze mit vielen neuen Samen wird, und wie Menschen daraus die Aussaat des nächsten Jahres gewinnen. Ihre großen, gut sichtbaren Samen machen denselben Kreislauf fassbar, den man an feinen Samen nur ahnt.",
+   "gegenwart": "Zweitklässler essen Bohnen und kennen Säen aus der Klasse, aber die eigene Ernte als Saatgut ist ihnen neu. Sie bündeln bereits in Zehnern und staunen, wie schnell aus einer Bohne eine Menge wird. Eine Regel zum Schutz, rohe Bohnen nicht zu essen, betrifft sie unmittelbar.",
+   "zukunft": "Das Aufheben von Saatgut ist der Anfang der Selbstversorgung und führt zur Frage nach Sorten und Züchtung. Das Bündeln zu Zehnern und Hundertern bleibt das Werkzeug für große Anzahlen. Und die Keimprobe ist die erste Form, eine Vermutung zum Saatgut zu prüfen.",
+   "struktur": "Eine Bohne wird zur Pflanze, die Blüten und Hülsen trägt, und in jeder Hülse liegen neue Samen. Heile, pralle und trockene Samen können wieder keimen, beschädigte oder feuchte oft nicht. Lagerung bei trockener Kühle erhält die Samen, Feuchte und Wärme verderben sie.",
+   "zugang": "Die eine Bohne auf der Hand neben der versteckten Pflanze macht eine Schätzung nötig, die niemand sicher weiß. Beim Pulen rascheln die Hülsen, die Bohnen liegen wie in Betten. Das Auswählen für die Bohnenbank macht aus der Ernte eine Verantwortung.",
+   "bildung": "Die Kinder erfahren, dass Nahrung und neue Pflanze dieselbe Sache sein können und dass, was man nicht aufisst, im nächsten Jahr wieder wächst. Sie erleben sich als Teil einer Kette, für die man etwas sorgfältig aufheben muss.",
+   "reduktion": "Von Befruchtung und Keimung bleiben die Stationen Bohne, Pflanze, Blüte, Hülse und neue Bohnen. Sortenrecht und F1 werden nicht behandelt, weil eine samenfeste Sorte verwendet wird. Die Regel heil, prall, trocken ist eine grobe Auslese und genügt für die Aussaat in der Schule.",
+   "lernaufgabe": "„Wie viele neue Bohnen sind aus einer geworden, und welche heben wir für nächstes Jahr auf?“ Die Frage verbindet Zählen und Auswählen mit einem Ziel, das die Kinder selbst einlösen können, wenn die Bohnen im Frühjahr gesät werden.",
+   "methodik": "Erst schätzen, dann pulen und bündeln: So hat die Zahl eine Bedeutung. Paararbeit hält beide Kinder beschäftigt, eins hält, eins öffnet. Ein Bild vom Kreislauf hätte dasselbe gesagt, ließe aber die eigene Ernte weg, die ihn glaubhaft macht.",
+   "diff": "Alle pulen, zählen und legen eine Bohne ins Glas. Die Basis zählt auf dem Zehnerfeld und wählt mit der Merkmalkarte. Die Erweiterung trennt schon beim Pulen, rechnet die Sätze mit fünf Bohnen und begründet die Auswahl. Die Lehrkraft entscheidet am ersten Förmchen, ob ein Paar ohne Zehnerfeld auskommt.",
+   "schwierig": "Die Kinder verlieren beim Zählen den Überblick, dann bleiben volle Förmchen in einer Reihe stehen. Manche halten jede Bohne für gut. Die angebohrte und die weiche Vergleichsbohne widerlegen das. Bohnen werden in den Mund genommen: Die Lehrkraft erinnert ruhig an das Warnzeichen.",
+   "momente": "Beim Bündeln zeigt sich, ob ein Kind Zehner und Einer trennt oder alles einzeln zählt. Bei der Auswahl wird sichtbar, ob es ein Merkmal nennt oder nach Farbe wählt. Beim Ordnen der Karten zeigt sich, ob es die Bohne am Ende mit der Bohne am Anfang verbindet."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Bohnenzettel",
+   "s": {
+    "titel": "Mein Bohnenzettel",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Ich schätze:** So viele Bohnen sind in unserer Pflanze: ........",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Zehner",
+       "Einer",
+       "zusammen"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 14,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Aus 1 Bohne wurden … Bohnen.",
+     "loesung": "Beispiel: Aus 1 Bohne wurden 47 Bohnen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welche Bohne hebst du auf? Kreuze an.",
+     "text": "Welche Bohne ist gut zum Aufheben?\n+ Sie ist heil und prall.\n- Sie hat ein Loch.\n- Sie ist noch weich.\nWo lagern wir sie?\n+ kühl und trocken\n- auf der Heizung\n- im nassen Glas",
+     "nebeneinander": true,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Warum nimmst du keine Bohne in den Mund?",
+     "loesung": "Rohe Bohnen sind giftig.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Schreibe die Stationen der Bohne in die Kästchen.",
+     "vorlage": "eigen",
+     "modus": "beschriften",
+     "wortspeicher": true,
+     "mitte": true,
+     "farbig": true,
+     "farbe": "salbei",
+     "mix": [],
+     "lin": "2",
+     "typ": "kreislauf",
+     "eigenSt": "Bohne säen, junge Pflanze, Blüte, Hülse, viele Bohnen",
+     "titelText": "Leben der Bohne"
+    },
+    {
+     "anw": "Male deine Bohne im Glas. Schreibe das Erntejahr dazu.",
+     "loesung": "Glas mit Bohne und Etikett mit Sorte, Jahr und Anzahl",
+     "niveau": 0,
+     "z": 9,
+     "lin": "0",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wie viele Kinder können je 5 Bohnen säen?",
+     "loesung": "Bei 47 Bohnen: 9 Kinder, 2 Bohnen bleiben übrig.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

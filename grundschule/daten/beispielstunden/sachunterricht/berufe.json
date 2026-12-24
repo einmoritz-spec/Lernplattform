@@ -64,7 +64,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "mit den Gründen Zeit, Können und Gerechtigkeit",
+     "bed": "mit den Gründen Zeit, Können und Mögen",
      "mass": "verständlich",
      "inhalt": "",
      "op": "begründen",
@@ -77,15 +77,15 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit den vorgegebenen Kürzeln und dem Satzanfang „Das macht … , weil …“",
+     "basis": "mit den Zeichen Z, K, M und dem Satzanfang „Das macht …, weil …“",
      "erw": "mit einem eigenen Satz, der zwei Gründe verbindet"
     }
    },
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "beim Vergleich zweier Familienpläne",
-     "mass": "an mindestens einem Grund",
+     "bed": "beim Vergleich zweier Familienpläne mit Blick auf Zeit und Anzahl der Aufgaben",
+     "mass": "begründet",
      "inhalt": "die Verteilung einer anderen Gruppe",
      "op": "beurteilen"
     },
@@ -121,14 +121,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Wäschekorb mit Wäsche, Brotdose, Geldbeutel"
+      "name": "Wäschekorb mit Wäsche, Brotdose, leerer Geldbeutel"
      },
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k1",
       "name": "Schilder „Arbeit für Geld“ und „Arbeit zu Hause“"
      }
     ],
-    "kommentar": "Der Einstieg greift die Vorstellung auf, nur bezahlte Arbeit sei richtige Arbeit, und stellt sie mit greifbaren Dingen in Frage. Über die Schilder wird die Unterscheidung für alle sichtbar, ohne dass ein Kind von der eigenen Familie erzählen muss."
+    "kommentar": "Die Frage „Wer bekommt dafür Geld?“ bringt die Vorstellung ins Wackeln, nur bezahlte Arbeit sei richtige Arbeit. Die Beispiele kommen von Dingen in der Mitte, sodass kein Kind von der eigenen Familie erzählen muss."
    },
    {
     "phase": "Erarbeitung",
@@ -146,8 +147,8 @@
      2,
      3
     ],
-    "lehrer": "Stellt Familie Sommer vor und liest die vier Angaben vor. Fragt: „Welche Arbeit von Mama und Papa wird bezahlt?“ und „Wer hat wann Zeit?“\nZeigt an einer Zeile, wie der Plan ausgefüllt wird: Name hinschreiben, dann die Gründe einkreisen: Zeit, Können, gerecht.\nGeht herum, liest bei Bedarf Wörter vor und fragt: „Kann Ben das wirklich schon allein?“ und „Wer hat in eurem Plan die meisten Aufgaben?“",
-    "kinder": "Nennen die Arbeit im Krankenhaus und in der Bäckerei als bezahlte Arbeit.\nLesen die Angaben zur Familie, sprechen ab, wer welche Aufgabe übernimmt, und schreiben den Namen in den Plan.\nKreisen die Gründe ein und zählen am Ende, wie viele Aufgaben jede Person hat.\nÄndern den Plan, wenn eine Person deutlich mehr macht als die anderen.\nSchnelle Paare überlegen, was passiert, wenn Mama später kommt.",
+    "lehrer": "Stellt Familie Sommer vor und liest die Angaben oben auf dem Blatt vor. Fragt: „Welche Arbeit von Mama und Papa wird bezahlt?“ und „Wer ist wann zu Hause?“\nZeigt an einer Zeile, wie der Plan geht: Name hinschreiben, dann Z, K oder M einkreisen.\nSagt: „Am Ende zählt ihr, wie viele Aufgaben jede Person hat. Erst dann entscheidet ihr, ob es gerecht ist.“\nGeht herum, liest Wörter vor und fragt: „Kann Ben das wirklich schon allein?“, „Papa steht sehr früh auf. Was bedeutet das für seinen Nachmittag?“",
+    "kinder": "Nennen die Arbeit im Krankenhaus und in der Bäckerei als bezahlte Arbeit.\nSprechen ab, wer welche Aufgabe übernimmt, schreiben den Namen und kreisen einen Grund ein.\nZählen die Aufgaben je Person und tragen die Zahlen unter der Tabelle ein.\nÄndern den Plan, wenn eine Person deutlich mehr macht und dafür nicht mehr Zeit hat.",
     "medien": [
      {
       "typ": "blatt",
@@ -159,15 +160,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Eine erfundene Familie schützt die Kinder, deren Zuhause anders aussieht, und liefert trotzdem eine lebensnahe Aufgabe. Die drei Gründe machen aus dem Bauchgefühl „gerecht“ etwas Überprüfbares. Das Zählen der Aufgaben bringt die Belastung in den Blick.",
+    "kommentar": "Die drei Gründe Zeit, Können und Mögen machen aus „Ich finde das gerecht“ eine prüfbare Entscheidung. Weil erst danach gezählt wird, ist „gerecht“ ein Urteil über den ganzen Plan und nicht ein Wort, das man neben jede Zeile schreibt.",
     "auftrag": [
      "18 Minuten",
-     "Verteilt die Aufgaben und kreist bei jeder den Grund ein.",
-     "Mit dem Nachbarkind",
-     "Kürzel mit Erklärung oben auf dem Plan, Lehrkraft liest vor",
-     "Fertig, wenn bei jeder Aufgabe ohne Stern ein Name und ein Grund stehen.",
-     "Zählt die Aufgaben jeder Person und prüft: Ist das gerecht?",
+     "Verteilt die Aufgaben, kreist je einen Grund ein und zählt.",
+     "Mit dem Nachbarkind, jedes Kind schreibt auf sein Blatt",
+     "Zeichen Z, K, M oben auf dem Blatt, Lehrkraft liest vor",
+     "Fertig, wenn bei jeder Aufgabe ohne Stern ein Name und ein Grund stehen und gezählt ist.",
+     "Prüft mit den Zahlen: Ist das gerecht?",
      "Familienplan „Familie Sommer“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Verteilt die sechs Aufgaben ohne Stern, kreist den Grund ein und zählt die Aufgaben je Person."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Verteilt alle acht Aufgaben und schreibt unten auf, was sich ändert, wenn Mama erst um 19 Uhr kommt."
+     }
     ]
    },
    {
@@ -185,19 +196,25 @@
      3,
      4
     ],
-    "lehrer": "Lässt zwei Paare mit unterschiedlichen Plänen vorstellen und fragt: „Warum habt ihr das so entschieden?“\nFragt die anderen: „Zeigt mit dem Daumen: Ist der Plan gerecht?“\nHält an der Tafel fest: Zu Hause ist viel zu tun. Das ist auch Arbeit. Gerecht verteilen heißt: auf Zeit, Können und Belastung achten.",
-    "kinder": "Stellen ihren Plan vor und begründen mit dem Satzanfang „Das macht …, weil …“.\nZeigen Daumen und erklären, was sie anders verteilen würden.\nEntdecken, dass verschiedene Pläne gerecht sein können, wenn die Gründe stimmen.",
+    "lehrer": "Legt zwei Pläne mit verschiedenen Lösungen unter die Dokumentenkamera und fragt die Paare: „Warum habt ihr das so entschieden?“\nFragt die anderen: „Ist der Plan gerecht? Daumen hoch, quer oder runter. Nennt Zeit oder Anzahl.“\nHeftet die Karten Zeit, Können, Mögen an die Tafel und hält fest: „Zu Hause ist viel zu tun. Das ist auch Arbeit. Gerecht heißt: Wir schauen, wer Zeit hat, wer es kann und ob niemand viel zu viel tragen muss.“",
+    "kinder": "Stellen ihren Plan vor und begründen mit „Das macht …, weil …“.\nZeigen den Daumen und sagen, was sie anders verteilen würden, zum Beispiel „Mama hat zu viel, sie kommt erst um 17 Uhr“.\nMerken, dass zwei verschiedene Pläne gerecht sein können, wenn die Gründe stimmen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "zwei ausgefüllte Familienpläne unter der Dokumentenkamera"
+      "name": "2 ausgefüllte Pläne, Dokumentenkamera"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild „Zeit, Können, Belastung“"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfänge"
      }
     ],
-    "kommentar": "Der Vergleich zeigt, dass es nicht die eine richtige Lösung gibt, wohl aber gute und schwache Gründe. Die Kinder beurteilen die Verteilung anhand der Kriterien und nicht anhand der Person, die vorstellt."
+    "kommentar": "Zwei verschiedene Pläne nebeneinander zeigen, dass nicht die Lösung zählt, sondern wie sie begründet ist. Die Daumen lenken das Urteil auf den Plan und weg von den Kindern, die ihn vorstellen."
    },
    {
     "phase": "Reflexion",
@@ -214,23 +231,19 @@
      1,
      4
     ],
-    "lehrer": "Zeigt wieder den Wäschekorb und fragt: „Ist das Arbeit?“\nLässt den Satz beenden: „Ab heute weiß ich, …“\nLässt die Selbsteinschätzung auf dem Blatt ankreuzen und kündigt an: Bald geht es um Berufe in unserem Ort.",
-    "kinder": "Beantworten die Frage mit „Ja, weil …“ und beenden den Satz.\nSchätzen sich mit den Smileys auf dem Blatt ein.",
+    "lehrer": "Zeigt wieder den Wäschekorb und fragt: „Ist Wäsche waschen Arbeit? Bekommt man dafür Geld?“\nLässt den Satz beenden: „Ab heute weiß ich, …“\nDaumenprobe: „Ich kann sagen, warum jemand eine Aufgabe übernimmt.“",
+    "kinder": "Antworten: „Ja, das ist Arbeit, auch ohne Geld.“\nBeenden den Satz, zum Beispiel „… dass Ben auch schon helfen kann“.\nZeigen mit dem Daumen.",
     "medien": [
-     {
-      "typ": "blatt",
-      "ref": "b1"
-     },
      {
       "typ": "frei",
       "name": "Wäschekorb"
      }
     ],
-    "kommentar": "Dieselbe Frage wie zu Beginn macht den Lernzuwachs hörbar. Die Selbsteinschätzung zeigt, wer das Begründen noch üben muss."
+    "kommentar": "Dieselbe Frage wie am Anfang lässt hören, ob sich die Antwort geändert hat. Die Selbsteinschätzung zeigt, wer das Begründen noch üben muss."
    }
   ],
-  "material": "Wäschekorb mit etwas Wäsche, Brotdose, leerer Geldbeutel\nSchilder „Arbeit für Geld“ und „Arbeit zu Hause“\nArbeitsblatt „Familienplan Familie Sommer“ je Kind, zwei Exemplare zum Vorstellen, Stifte, Dokumentenkamera, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Einsicht: Auch die Arbeit zu Hause ist Arbeit, und man kann mit Gründen beurteilen, ob sie gerecht verteilt ist. Berufe, Arbeitslosigkeit und Ehrenamt folgen in eigenen Stunden.\n– Alle Kinder arbeiten an derselben erfundenen Familie. Wer mag, kann in der Reflexion von zu Hause erzählen, gefragt wird danach niemand. Familienformen und Berufe der Eltern werden nicht bewertet.\n– Möglicher Plan zur Orientierung: Papa kocht und kauft ein, weil er ab 13 Uhr Zeit hat, und holt Ben ab. Mama putzt am Wochenende das Bad. Lena deckt den Tisch und gießt die Blumen. Ben räumt Schuhe auf. Andere Lösungen mit guten Gründen gelten ebenso.\n\nDifferenzierung\n– Basis: sechs Aufgaben ohne Stern, Gründe als Kürzel einkreisen, Satzanfang beim Vorstellen, die Lehrkraft liest vor.\n– Erweitert: alle acht Aufgaben, einen Satz mit „weil“ schreiben und den Plan für einen Tag ändern, an dem Mama erst um 19 Uhr kommt.\n– Sprache: Die Wörter Haushalt, gerecht, bezahlt und Aufgabe hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Sternaufgabe entfällt, und nur ein Paar stellt vor.",
+  "material": "1 Wäschekorb mit etwas Wäsche, 1 Brotdose, 1 leerer Geldbeutel\nDokumentenkamera, Magnete, Stifte, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Sternaufgaben weglassen, nur ein Paar stellt vor.\n– Ohne Dokumentenkamera: Namen zweier Paare in zwei Spalten an die Tafel schreiben.\nErwartetes Ergebnis\n– Zum Beispiel: Papa kocht, kauft ein und holt Ben ab, weil er ab 13 Uhr Zeit hat. Mama putzt am Wochenende das Bad. Lena deckt den Tisch und gießt die Blumen. Ben räumt Schuhe auf. Wäsche hängt Mama oder Papa mit Lena auf.\n– Andere Lösungen mit guten Gründen gelten ebenso.\nOrganisation\n– Niemand wird nach der eigenen Familie gefragt. Wer erzählen mag, darf das. Familienformen und Berufe der Eltern werden nicht bewertet.",
   "sachanalyse": "Formen von Arbeit\n– Kinder unterscheiden verschiedene Formen von Arbeit [[prsu13 36]]\n– Auch unbezahlte Arbeit zählt: Zur Untersuchung gehört, wie die Aufgaben in der Familie verteilt sind und ob das gerecht ist [[lpsth26 33]] [[prsu13 36]]\nArbeit teilen\n– Arbeitsteilung ist ein Grundbegriff des Themas Arbeit [[prsu13 36]]\n– Kinder erleben Arbeitsteilung, wenn sie zum Beispiel ein Klassenfest vorbereiten [[prsu13 33]]\n– Auch beim Verteilen von Diensten in der Klasse erleben Kinder Arbeitsteilung [[lpslsa26 19]]\nBerufe und Vorstellungen\n– Kinder erkunden Berufe aus ihrem Alltag [[lpslsa26 19]]\n– Wie Kinder über Arbeit und Arbeitslosigkeit denken, hängt eng mit ihrer Lebenswelt zusammen [[gafner18 183]]\n– Berufe stehen allen offen, und Kinder denken über Vorstellungen von „Männer-“ und „Frauenberufen“ nach [[lpsth26 34]]",
   "lernvoraussetzungen": "Die Kinder kennen Aufgaben im Haushalt aus ihrem Alltag und wissen, dass Erwachsene oft zur Arbeit gehen. Dass Tätigkeiten ohne Lohn auch Arbeit sind, ist nicht allen bewusst. Kurze Sätze zu lesen und mit einem Partnerkind zu arbeiten, ist bekannt.",
   "lv": {
@@ -281,7 +294,7 @@
      "art": "diff"
     },
     {
-     "t": "Kürzel Z, K und G mit kurzer Erklärung und Satzanfang an der Tafel",
+     "t": "Zeichen Z, K und M mit kurzer Erklärung und Satzanfang an der Tafel",
      "art": "diff"
     },
     {
@@ -299,9 +312,149 @@
   "ziele": [
    "Der Schüler kann an Beispielen aus dem Alltag einer Familie richtig bezahlte und unbezahlte Arbeit unterscheiden.",
    "Der Schüler kann mit Hilfe des Familienplans nachvollziehbar acht Aufgaben im Haushalt auf die vier Personen verteilen.",
-   "Der Schüler kann mit den Gründen Zeit, Können und Gerechtigkeit verständlich begründen, warum eine Person eine Aufgabe übernimmt.",
-   "Der Schüler kann beim Vergleich zweier Familienpläne an mindestens einem Grund die Verteilung einer anderen Gruppe beurteilen."
-  ]
+   "Der Schüler kann mit den Gründen Zeit, Können und Mögen verständlich begründen, warum eine Person eine Aufgabe übernimmt.",
+   "Der Schüler kann beim Vergleich zweier Familienpläne mit Blick auf Zeit und Anzahl der Aufgaben begründet die Verteilung einer anderen Gruppe beurteilen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Lena will kochen",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Liest die Karte vor: „Lena sagt: Ich will auch einmal das Abendessen machen.“\nFragt: „Was kann Lena schon übernehmen? Wer muss dabei sein? Was gibt sie dafür ab?“",
+   "kinder": "Überlegen zu zweit, zum Beispiel: „Sie wäscht das Gemüse, Papa schneidet und kocht.“ „Dann deckt Ben den Tisch.“\nBegründen mit Mögen und Können.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Karte „Lena will kochen“"
+    }
+   ],
+   "kommentar": "Hier stoßen Mögen und Können aufeinander: Wer etwas gern tun will, kann es vielleicht erst mit Hilfe. Lohnt sich, wenn die Pläne schnell besprochen sind. Ohne die Reserve fehlt für das Stundenziel nichts."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schilder Arbeit",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Arbeit für Geld",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Arbeit zu Hause",
+      "r": "",
+      "bild": "zeichen:haus"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zeit",
+      "r": "",
+      "bild": "uhr:1:00"
+     },
+     {
+      "v": "Können",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "Mögen",
+      "r": "",
+      "bild": "zeichen:ja"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Das macht …, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich finde das gerecht, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich würde ändern: …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lena will kochen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Lena sagt: „Ich will auch einmal das Abendessen machen.“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Familienplan drucken, je Kind ein Blatt",
+    "tage": 1
+   },
+   {
+    "t": "Schilder, Wortkarten und Satzanfänge drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Wäschekorb, Brotdose und Geldbeutel mitbringen, Dokumentenkamera testen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Familie Sommer steht für jede Gemeinschaft, in der Arbeit anfällt, die niemand bezahlt und die trotzdem jemand tun muss. An acht Aufgaben lässt sich üben, was auch für Klassendienste und Gruppenarbeit gilt: Eine Verteilung braucht Gründe und kann geprüft werden.",
+   "gegenwart": "Tisch decken, Schuhe aufräumen oder Blumen gießen kennen Zweitklässler als eigene Aufgaben, oft verbunden mit der Klage „Immer ich“. Die Stunde gibt ihnen dafür Wörter, mit denen sie mehr sagen können als „Das ist unfair“.",
+   "zukunft": "Die Unterscheidung von bezahlter und unbezahlter Arbeit wird gebraucht, wenn später Berufe und Ehrenamt untersucht werden. Das Urteilen nach benannten Gründen ist die Grundlage für jede spätere Bewertung im Sachunterricht.",
+   "struktur": "Drei Größen hängen zusammen: die Aufgaben, die anfallen, die Personen mit ihrer Zeit und ihrem Können, und die Menge, die bei jeder Person landet. Gerecht ist deshalb nicht dasselbe wie gleich viel, denn wer wenig Zeit hat oder erst vier ist, kann weniger tragen.",
+   "zugang": "Der Wäschekorb und der leere Geldbeutel machen die Frage sichtbar, ob Arbeit ohne Geld Arbeit ist. Eine erfundene Familie mit Uhrzeiten lässt die Kinder entscheiden und streiten, ohne dass jemand Privates preisgeben muss.",
+   "bildung": "Die Kinder erfahren, dass der Alltag auf Arbeit beruht, die leicht übersehen wird, und dass ihre Verteilung nicht feststeht, sondern ausgehandelt werden kann. Sie erleben sich als Menschen, die dabei mitreden und ihre Meinung begründen können.",
+   "reduktion": "Die Familie hat nur vier Personen, feste Uhrzeiten und acht Aufgaben. Geldsorgen, getrennte Eltern und Berufe mit Schichtdienst bleiben weg, weil sie das Verteilen überladen würden. Von vielen Kriterien bleiben Zeit, Können, Mögen und die Menge der Aufgaben, das reicht, um eine Verteilung zu prüfen.",
+   "lernaufgabe": "„Verteilt die Arbeit bei Familie Sommer so, dass ihr es gerecht findet, und zeigt mit Gründen und Zahlen, warum.“ Die Aufgabe hat keine einzige richtige Lösung. Darum müssen die Paare aushandeln, und der Vergleich der Pläne wird nötig.",
+   "methodik": "Nach der offenen Frage mit Gegenständen entscheiden die Kinder zu zweit, denn gemeinsames Verteilen zwingt zum Aussprechen der Gründe. Erst wird zugeordnet, dann gezählt, dann geurteilt: In dieser Reihenfolge stützt sich das Urteil auf etwas Sichtbares. Ein Gespräch ohne Plan wäre schneller bei „Alle helfen gleich viel“ stehen geblieben.",
+   "diff": "Alle planen für dieselbe Familie, zählen und urteilen. Basis hat sechs Aufgaben, die Zeichen Z, K, M und Satzanfänge. Erweitert verteilt acht Aufgaben und reagiert auf die späte Heimkehr der Mutter. Wer nach fünf Minuten erst eine Zeile hat, bekommt die Zeiten von Mama und Papa noch einmal vorgelesen und beginnt mit Ben und Lena.",
+   "schwierig": "Kinder verteilen nach „Mama macht das immer“: nachfragen, wer laut Blatt Zeit hat. Ben bekommt alles oder nichts: fragen, was ein Vierjähriger wirklich kann. Gerecht wird mit gleich viel gleichgesetzt: den Plan mit Mamas später Heimkehr zeigen und fragen, ob gleich viel dann noch passt.",
+   "momente": "Beim Verteilen: Nennt das Kind einen Grund aus den Angaben oder nur eine Gewohnheit? Beim Zählen: Ändert es den Plan, wenn eine Person viel mehr hat? Beim Daumenurteil: Sagt es, worauf es schaut, etwa auf Mamas Zeit? Daran zeigt sich, ob aus Meinen ein Beurteilen wird."
+  }
  },
  "blaetter": [
   {
@@ -310,12 +463,13 @@
    "s": {
     "titel": "Familie Sommer verteilt die Arbeit",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
      "titel": "Das ist Familie Sommer",
-     "text": "**Mama** arbeitet im Krankenhaus. Sie kommt um 17 Uhr.\n**Papa** backt früh in der Bäckerei. Um 13 Uhr ist er zu Hause.\n**Lena** ist 8 Jahre alt. **Ben** ist 4 Jahre alt.\nWarum? **Z** = hat Zeit · **K** = kann das · **G** = ist gerecht",
+     "text": "**Mama** arbeitet im Krankenhaus. Sie kommt um 17 Uhr.\n**Papa** backt früh in der Bäckerei. Um 13 Uhr ist er zu Hause.\n**Lena** ist 8 Jahre alt. **Ben** ist 4 Jahre alt.\nWarum? **Z** = hat Zeit · **K** = kann das · **M** = mag das",
      "stil": "info",
      "align": "links",
      "typ": "kasten"
@@ -330,48 +484,48 @@
       [
        "Abendessen kochen",
        "[Papa]",
-       "Z  K  G"
+       "Z  K  M"
       ],
       [
        "Einkaufen",
        "[Papa]",
-       "Z  K  G"
+       "Z  K  M"
       ],
       [
        "Wäsche aufhängen",
        "[Mama]",
-       "Z  K  G"
+       "Z  K  M"
       ],
       [
        "Tisch decken",
        "[Lena]",
-       "Z  K  G"
+       "Z  K  M"
       ],
       [
        "Blumen gießen",
        "[Lena]",
-       "Z  K  G"
+       "Z  K  M"
       ],
       [
        "Schuhe aufräumen",
        "[Ben]",
-       "Z  K  G"
+       "Z  K  M"
       ],
       [
        "★ Bad putzen",
        "[Mama]",
-       "Z  K  G"
+       "Z  K  M"
       ],
       [
        "★ Ben aus der Kita holen",
        "[Papa]",
-       "Z  K  G"
+       "Z  K  M"
       ]
      ],
      "zl": 9,
      "sp": 3,
      "kopf": true,
-     "zh": 8,
+     "zh": 6,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -379,17 +533,19 @@
      "typ": "tabelle"
     },
     {
+     "text": "**Zählt die Aufgaben:** Mama …   Papa …   Lena …   Ben …",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "anw": "Mama kommt heute erst um 19 Uhr. Was ändert ihr? Schreibe einen Satz.",
      "loesung": "Zum Beispiel: Papa übernimmt Mamas Aufgaben am Abend, weil er ab 13 Uhr zu Hause ist.",
-     "niveau": 2,
+     "niveau": 3,
      "z": 2,
      "lin": "",
      "typ": "aufgabe"
-    },
-    {
-     "text": "Ich kann meine Gründe sagen:",
-     "art": "smileys",
-     "typ": "selbst"
     }
    ]
   }

@@ -1,0 +1,676 @@
+{
+ "thema": "mathe/halbschriftlich",
+ "titel": "Ein großer Satz oder viele Hüpfer? Wege auf dem Zahlenband",
+ "kurz": "Als Frösche hüpfen, legen und malen die Kinder verschiedene Wege zum selben Ziel und merken: Ein großer Sprung lässt sich in kleinere teilen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "mathe/einspluseins"
+ ],
+ "plan": {
+  "grobziel": "Verschiedene Wege zum selben Ziel auf dem Zahlenband beschreiben und vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "verschiedene Rechenwege beschreiben und miteinander vergleichen"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute finde ich viele Wege, wie der Frosch zum selben Platz hüpfen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Zahlenband",
+     "mass": "genau",
+     "inhalt": "einen Sprung um eine vorgegebene Weite",
+     "op": "ausführen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "in Einerschritten mit Zählen, Start und Weite bis 10",
+     "erw": "auch über die 10 hinaus und mit größeren Teilsprüngen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Frosch und Wollfäden",
+     "mass": "selbstständig",
+     "inhalt": "zwei verschiedene Wege zum selben Ziel",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Plättchen in zwei Farben, die den Sprung in zwei Teile teilen",
+     "erw": "mit dem Finden aller Wege, die die Weite in zwei Sprünge teilen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des eigenen Weges",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum der Frosch bei derselben Zahl landet"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen der Bögen und den Satz „Erst …, dann …“",
+     "erw": "mit dem Vergleich zweier Wege: „Beide Male fünf weiter“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem eigenen Bildstreifen",
+     "mass": "nachvollziehbar",
+     "inhalt": "den Lieblingsweg in Bögen",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Bögen nach gelegten Plättchen",
+     "erw": "mit einem Halt auf der 10 und einem zweiten Weg in anderer Farbe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Frosch will zur 9",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt das große Zahlenband von 0 bis 15 in die Mitte und liest die Froschgeschichte vor.\nBittet ein Kind: „Du bist der Frosch. Start ist die 3. Hüpfe sechs weiter, immer eins.“\nLässt alle bei jedem Hüpfer klatschen und zählen.\nFragt: „Auf welcher Zahl sitzt du? Wie oft bist du gehüpft?“\nNennt das Ziel: „Wir suchen heute viele Wege, wie Fridolin zu seiner Freundin kommt.“",
+    "kinder": "Hören zu. Ein Kind hüpft sechsmal um ein Feld.\nKlatschen und zählen mit: „1, 2, 3, 4, 5, 6.“\nAntworten: „Er sitzt auf der 9. Sechsmal. Das dauert.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Froschgeschichte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Großes Zahlenband"
+     }
+    ],
+    "kommentar": "Das lange Hüpfen in Einern macht spürbar, warum man größere Sprünge sucht."
+   },
+   {
+    "phase": "Geht es schneller und doch zur 9?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Fragt: „Kann der Frosch schneller sein und trotzdem bei der 9 ankommen?“\nLässt Vorschläge erst mit den Fingern zeigen, dann hüpfen: 3 und 3, dann 5 und 1, dann 2, 2 und 2.\nLegt für jeden Sprung einen Wollfaden als Bogen neben das Band, jeden Weg in einer anderen Farbe.\nLegt zu jedem Weg sechs Wendeplättchen in Farbgruppen und fragt: „Wo seht ihr die Sprünge?“",
+    "kinder": "Zeigen mit zwei Händen, zum Beispiel drei Finger und drei Finger.\nEinzelne Kinder hüpfen, die anderen prüfen: „Er ist auf der 9.“\nSagen: „Die Sprünge sind anders, aber zusammen sind es immer sechs.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wollfäden in drei Farben, 18 Wendeplättchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Großes Zahlenband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Wege zum Nachsehen"
+     }
+    ],
+    "kommentar": "Bögen und Plättchen zeigen dasselbe zweimal. So wird die Zerlegung der 6 sichtbar, ohne eine Rechnung zu schreiben."
+   },
+   {
+    "phase": "Frosch und Fadenleger",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Macht mit einem Kind vor: Karte ziehen, Frosch auf die Startzahl, so weit hüpfen wie Punkte da sind, bei jedem Sprung einen Faden legen, Rollen tauschen.\nSagt: „Dieselbe Karte zweimal. Der zweite Weg muss anders sein.“\nGeht herum und fragt: „Zeig mir beide Wege. Wo landet der Frosch?“",
+    "kinder": "Ziehen eine Startkarte.\nEin Kind lässt den Frosch hüpfen, das andere legt die Bögen auf eine Seite des Bandes.\nDann suchen sie mit vertauschten Rollen einen zweiten Weg zur selben Zahl und legen ihn auf die andere Seite.\nZeigen beide Wege dem Nachbarpaar.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar Tischband, Frosch, Wollfäden, Wendeplättchen, 1 Holzstäbchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Startkarten (Basis)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Startkarten (Erweitert)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Wege zum Nachsehen"
+     }
+    ],
+    "kommentar": "Jedes Kind hat abwechselnd eine Aufgabe in der Hand. Der zweite Weg zwingt zum Zerlegen statt zum Nachmachen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Karten mit Ziel bis 10. Zuerst so viele Plättchen legen, wie der Frosch weit muss, sie in zwei Farben teilen und dann so hüpfen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Karten über die 10. Die Plättchen in eine Reihe legen und das Holzstäbchen an immer neuen Stellen dazwischenschieben. Jede Teilung hüpfen und ansagen."
+     }
+    ],
+    "auftrag": [
+     "12 Minuten",
+     "Lasst den Frosch auf zwei verschiedenen Wegen zur selben Zahl hüpfen.",
+     "Zu zweit, Frosch und Fadenleger, dann Tausch",
+     "Auftragskarten mit Bildzeichen, Wendeplättchen",
+     "Fertig, wenn zwei verschiedene Wege liegen.",
+     "Das Nachbarpaar hüpft einen eurer Wege nach.",
+     "Startkarte mit Frosch und Wollfäden"
+    ]
+   },
+   {
+    "phase": "Der Halt auf der 10 und mein Weg",
+    "min": 9,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt den Frosch auf die 8 und sagt: „Fünf weiter. Ein schlauer Frosch macht eine Pause auf der 10. Wie weit ist es bis dahin? Was bleibt?“\nLässt 2 und 3 hüpfen und legt fünf Plättchen: zwei rote, drei blaue.\nTeilt die Bildstreifen aus: „Male deinen liebsten Weg von der 8 fünf Felder weiter. Es muss nicht über die Pause auf der 10 gehen.“",
+    "kinder": "Antworten: „Bis zur 10 sind es zwei, dann noch drei. Er landet auf der 13.“\nJedes Kind malt Bögen auf seinen Streifen. Manche legen zuerst fünf Plättchen und teilen sie.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Buntstifte, je Kind 5 Wendeplättchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Großes Zahlenband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Bildstreifen 8 bis 13"
+     }
+    ],
+    "kommentar": "Der Halt auf der 10 wird als ein guter Weg gezeigt, nicht verlangt. Beim eigenen Streifen muss jedes Kind allein entscheiden, wo es unterbricht, und hinterlässt etwas, das man vergleichen kann.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zuerst 5 Plättchen in zwei Farben legen, dann zwei Bögen malen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Einen Weg mit Halt auf der 10 und einen zweiten in anderer Farbe malen."
+     }
+    ],
+    "auftrag": [
+     "5 Minuten",
+     "Male deinen Weg: Starte bei der 8 und hüpfe fünf weiter.",
+     "Jedes Kind für sich",
+     "Zahlenband am Boden, Plättchen",
+     "Fertig, wenn die Bögen bei der 13 ankommen.",
+     "Mit dem Finger die Bögen nachfahren und zählen",
+     "Bildstreifen"
+    ]
+   },
+   {
+    "phase": "Reflexion: Unsere Froschwege",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt die Streifen in die Mitte und lässt Kinder gleiche Wege zueinander legen.\nBittet drei Kinder: „Erzähl deinen Weg. Erst …, dann …“\nFragt: „Die Bögen sehen verschieden aus. Warum landen alle Frösche auf der 13?“\nDaumenprobe: „Ich kann einen Sprung in kleinere Sprünge teilen.“\nKlebt die Streifen als Wandbild auf ein Plakat.",
+    "kinder": "Ordnen die Streifen.\nErzählen: „Erst zwei bis zur 10, dann drei.“\nAntworten: „Weil alle zusammen fünf weit gehüpft sind.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "fertige Bildstreifen, 1 Plakat, Klebepunkte"
+     }
+    ],
+    "kommentar": "Liegen gleiche Wege beieinander, sieht man, wie viele verschiedene es gibt. Die Warum-Frage holt in Worte, was alle gemeinsam haben: Die Sprünge sind zusammen immer gleich weit."
+   }
+  ],
+  "material": "12 Tischbänder 0 bis 15\n12 Spielfrösche oder grüne Figuren, 1 größerer Frosch für vorne\n96 Wollfäden (15 cm), lange Fäden in drei Farben für den Kreis\n150 Wendeplättchen, 12 Holzstäbchen\nBuntstifte, 1 Plakat, Klebepunkte",
+  "vorher": [
+   {
+    "t": "12 Tischbänder aus Kartonstreifen beschriften: 0 bis 15, Abstand 6 cm",
+    "tage": 2
+   },
+   {
+    "t": "Großes Zahlenband, Startkarten, Auftragskarten und Bildstreifen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Je Paar eine Schale packen: Frosch, 8 Wollfäden von etwa 15 cm, 10 Wendeplättchen, 1 Holzstäbchen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Froschgeschichte",
+    "art": "text",
+    "text": "Das ist Fridolin. Er sitzt auf der Seerose Nummer 3.\nSechs Felder weiter wartet seine Freundin.\nFridolin hüpft ein Feld. Noch eins. Und noch eins.\nDas dauert ihm viel zu lange.\nHelft ihr ihm?"
+   },
+   {
+    "id": "k2",
+    "name": "Großes Zahlenband",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "0",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "7",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "8",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "9",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "10",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "11",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "12",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "13",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "14",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "15",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Startkarten (Basis)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150' font-family='sans-serif' text-anchor='middle'%3E%3Ctext x='100' y='68' font-size='76' font-weight='bold'%3E2%3C/text%3E%3Ccircle cx='40' cy='98' r='11'/%3E%3Ccircle cx='70' cy='98' r='11'/%3E%3Ccircle cx='100' cy='98' r='11'/%3E%3Ccircle cx='130' cy='98' r='11'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150' font-family='sans-serif' text-anchor='middle'%3E%3Ctext x='100' y='68' font-size='76' font-weight='bold'%3E3%3C/text%3E%3Ccircle cx='40' cy='98' r='11'/%3E%3Ccircle cx='70' cy='98' r='11'/%3E%3Ccircle cx='100' cy='98' r='11'/%3E%3Ccircle cx='130' cy='98' r='11'/%3E%3Ccircle cx='160' cy='98' r='11'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150' font-family='sans-serif' text-anchor='middle'%3E%3Ctext x='100' y='68' font-size='76' font-weight='bold'%3E4%3C/text%3E%3Ccircle cx='40' cy='98' r='11'/%3E%3Ccircle cx='70' cy='98' r='11'/%3E%3Ccircle cx='100' cy='98' r='11'/%3E%3Ccircle cx='130' cy='98' r='11'/%3E%3Ccircle cx='160' cy='98' r='11'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150' font-family='sans-serif' text-anchor='middle'%3E%3Ctext x='100' y='68' font-size='76' font-weight='bold'%3E5%3C/text%3E%3Ccircle cx='40' cy='98' r='11'/%3E%3Ccircle cx='70' cy='98' r='11'/%3E%3Ccircle cx='100' cy='98' r='11'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150' font-family='sans-serif' text-anchor='middle'%3E%3Ctext x='100' y='68' font-size='76' font-weight='bold'%3E1%3C/text%3E%3Ccircle cx='40' cy='98' r='11'/%3E%3Ccircle cx='70' cy='98' r='11'/%3E%3Ccircle cx='100' cy='98' r='11'/%3E%3Ccircle cx='130' cy='98' r='11'/%3E%3Ccircle cx='160' cy='98' r='11'/%3E%3Ccircle cx='40' cy='128' r='11'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150' font-family='sans-serif' text-anchor='middle'%3E%3Ctext x='100' y='68' font-size='76' font-weight='bold'%3E4%3C/text%3E%3Ccircle cx='40' cy='98' r='11'/%3E%3Ccircle cx='70' cy='98' r='11'/%3E%3Ccircle cx='100' cy='98' r='11'/%3E%3Ccircle cx='130' cy='98' r='11'/%3E%3Ccircle cx='160' cy='98' r='11'/%3E%3Ccircle cx='40' cy='128' r='11'/%3E%3C/svg%3E",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Startkarten (Erweitert)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150' font-family='sans-serif' text-anchor='middle'%3E%3Ctext x='100' y='68' font-size='76' font-weight='bold'%3E8%3C/text%3E%3Ccircle cx='40' cy='98' r='11'/%3E%3Ccircle cx='70' cy='98' r='11'/%3E%3Ccircle cx='100' cy='98' r='11'/%3E%3Ccircle cx='130' cy='98' r='11'/%3E%3Ccircle cx='160' cy='98' r='11'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150' font-family='sans-serif' text-anchor='middle'%3E%3Ctext x='100' y='68' font-size='76' font-weight='bold'%3E7%3C/text%3E%3Ccircle cx='40' cy='98' r='11'/%3E%3Ccircle cx='70' cy='98' r='11'/%3E%3Ccircle cx='100' cy='98' r='11'/%3E%3Ccircle cx='130' cy='98' r='11'/%3E%3Ccircle cx='160' cy='98' r='11'/%3E%3Ccircle cx='40' cy='128' r='11'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150' font-family='sans-serif' text-anchor='middle'%3E%3Ctext x='100' y='68' font-size='76' font-weight='bold'%3E9%3C/text%3E%3Ccircle cx='40' cy='98' r='11'/%3E%3Ccircle cx='70' cy='98' r='11'/%3E%3Ccircle cx='100' cy='98' r='11'/%3E%3Ccircle cx='130' cy='98' r='11'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150' font-family='sans-serif' text-anchor='middle'%3E%3Ctext x='100' y='68' font-size='76' font-weight='bold'%3E6%3C/text%3E%3Ccircle cx='40' cy='98' r='11'/%3E%3Ccircle cx='70' cy='98' r='11'/%3E%3Ccircle cx='100' cy='98' r='11'/%3E%3Ccircle cx='130' cy='98' r='11'/%3E%3Ccircle cx='160' cy='98' r='11'/%3E%3Ccircle cx='40' cy='128' r='11'/%3E%3Ccircle cx='70' cy='128' r='11'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150' font-family='sans-serif' text-anchor='middle'%3E%3Ctext x='100' y='68' font-size='76' font-weight='bold'%3E5%3C/text%3E%3Ccircle cx='40' cy='98' r='11'/%3E%3Ccircle cx='70' cy='98' r='11'/%3E%3Ccircle cx='100' cy='98' r='11'/%3E%3Ccircle cx='130' cy='98' r='11'/%3E%3Ccircle cx='160' cy='98' r='11'/%3E%3Ccircle cx='40' cy='128' r='11'/%3E%3Ccircle cx='70' cy='128' r='11'/%3E%3Ccircle cx='100' cy='128' r='11'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150' font-family='sans-serif' text-anchor='middle'%3E%3Ctext x='100' y='68' font-size='76' font-weight='bold'%3E8%3C/text%3E%3Ccircle cx='40' cy='98' r='11'/%3E%3Ccircle cx='70' cy='98' r='11'/%3E%3Ccircle cx='100' cy='98' r='11'/%3E%3Ccircle cx='130' cy='98' r='11'/%3E%3Ccircle cx='160' cy='98' r='11'/%3E%3Ccircle cx='40' cy='128' r='11'/%3E%3Ccircle cx='70' cy='128' r='11'/%3E%3C/svg%3E",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "zu zweit",
+      "bild": "zeichen:zuzweit",
+      "r": ""
+     },
+     {
+      "v": "hüpfen",
+      "bild": "zeichen:bewegen",
+      "r": ""
+     },
+     {
+      "v": "Fäden legen",
+      "bild": "zeichen:bauen",
+      "r": ""
+     },
+     {
+      "v": "tauschen",
+      "bild": "zeichen:tauschen",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Bildstreifen 8 bis 13",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 26,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 200' width='380' height='200' font-family='sans-serif' font-size='30' text-anchor='middle'%3E%3Cpath d='M20 150H360' stroke='black' stroke-width='3' fill='none'/%3E%3Cpath d='M40 138V162' stroke='black' stroke-width='3'/%3E%3Ctext x='40' y='192'%3E8%3C/text%3E%3Cpath d='M100 138V162' stroke='black' stroke-width='3'/%3E%3Ctext x='100' y='192'%3E9%3C/text%3E%3Cpath d='M160 138V162' stroke='black' stroke-width='3'/%3E%3Ctext x='160' y='192'%3E10%3C/text%3E%3Cpath d='M220 138V162' stroke='black' stroke-width='3'/%3E%3Ctext x='220' y='192'%3E11%3C/text%3E%3Cpath d='M280 138V162' stroke='black' stroke-width='3'/%3E%3Ctext x='280' y='192'%3E12%3C/text%3E%3Cpath d='M340 138V162' stroke='black' stroke-width='3'/%3E%3Ctext x='340' y='192'%3E13%3C/text%3E%3Ccircle cx='40' cy='150' r='9'/%3E%3C/svg%3E",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Wege zum Nachsehen",
+    "art": "text",
+    "text": "Einstieg: von der 3 sechs weiter bis zur 9. Wege: 3 und 3, 5 und 1, 2 und 2 und 2.\nStartkarten Basis enden auf: 6, 8, 9, 8, 7, 10.\nStartkarten Erweitert enden auf: 13, 13, 13, 13, 13, 15.\nBildstreifen: von der 8 fünf weiter bis zur 13. Wege zum Beispiel 2 und 3, 1 und 4, 3 und 2, 5 in einem Sprung."
+   }
+  ],
+  "sachanalyse": "Einen Sprung zerlegen\n– Halbschriftliches Rechnen heißt vor allem, eine Aufgabe in leichtere Teilaufgaben zu zerlegen [[pkbhsadd 1]]\n– Beim schrittweisen Rechnen wird nur eine Zahl zerlegt, die Teile müssen nicht den Stellenwerten folgen [[pkbhr 6]]\n– Beim Plus und Minus ist jedes Teilergebnis der Start für den nächsten Schritt, am Rechenstrich sieht man die Schritte als Bögen [[pkbhr 7]]\n– Beim Zehnerstopp wird 7 + 6 als 7 + 3 und dann noch 3 gerechnet [[pkarsv 38]]\nWas Kinder mitbringen\n– Zählend zu rechnen ist am Schulanfang normal, soll sich aber nicht deutlich über den Anfang des 2. Schuljahres hinaus verfestigen [[pkarsv 38]]\n– Am Material kann dieselbe Plusaufgabe auf ganz verschiedene Weise gelöst werden [[pkarsv 36]]\nUnterricht\n– Zuerst kommen die eigenen Wege der Kinder zur Sprache und werden dann verglichen, kein Trick wird vorgeschrieben [[mrdk 16]]\n– Strategien werden mit passendem Material anschaulich erarbeitet [[pkbhr 2]]",
+  "lernvoraussetzungen": "Die Kinder zählen sicher bis 15, finden Zahlen auf einem Zahlenband und kennen Wendeplättchen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf dem Zahlenband vorwärts weiterzählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine kleine Menge in zwei Teile teilen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Beim Hüpfen wird das Startfeld als erster Sprung mitgezählt."
+    },
+    {
+     "t": "Wer anders hüpft, muss woanders ankommen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Plättchen zum Teilen und kleine Zahlen für Kinder, die noch zählend rechnen",
+     "art": "diff"
+    },
+    {
+     "t": "Alle Zerlegungen und Zehnerübergang für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Start, Sprung, weiter, erst und dann beim Handeln vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Frösche, Fäden und Bänder je Paar in einer Schale bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "notizen": "Plan B\n– Kein Platz für das große Band: Kreidefelder auf dem Flur oder ein Tischband an der Tafel.\n– Wird die Zeit knapp, den Lieblingsweg nur legen und im Kreis zeigen, das Plakat entsteht später.\nErwartet\n– Die meisten finden schnell einen zweiten Weg. Das Erklären gelingt oft nur mit Zeigen.\nSicherheit\n– Die Zahlenkarten am Boden festkleben, damit beim Hüpfen nichts wegrutscht.\nOrganisation\n– Vor dem ersten Hüpfen ausdrücklich zeigen: Auf der Startzahl sitzen ist noch kein Sprung.",
+  "ziele": [
+   "Der Schüler kann auf dem Zahlenband genau einen Sprung um eine vorgegebene Weite ausführen.",
+   "Der Schüler kann mit Frosch und Wollfäden selbstständig zwei verschiedene Wege zum selben Ziel legen.",
+   "Der Schüler kann am Beispiel des eigenen Weges mit eigenen Worten erklären, warum der Frosch bei derselben Zahl landet.",
+   "Der Schüler kann auf dem eigenen Bildstreifen nachvollziehbar den Lieblingsweg in Bögen zeichnen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie weit noch?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Fridolin startet auf der 8 und will zur 13. Ein Kind legt den ersten Bogen, wie es will. Das andere legt den Rest.“\nFragt bei einzelnen Paaren: „Wie weit war der erste Sprung? Wie weit musst du noch?“",
+   "kinder": "Ein Kind legt zum Beispiel einen Bogen von der 8 zur 9, das andere einen von der 9 zur 13.\nSagen: „Erst eins, dann vier.“\nTauschen und beginnen mit einem anderen ersten Bogen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tischband, Wollfäden, Frosch"
+    }
+   ],
+   "kommentar": "Zum ersten Teil muss der passende zweite gefunden werden, das geht über das bloße Nachhüpfen hinaus. Die Reserve lohnt sich, wenn die Bildstreifen schnell fertig sind. Ohne sie ist das Ziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Sechs Felder in einem Zug oder in zwei Teilen zu gehen steht für das Zerlegen überhaupt: Eine Menge darf geteilt werden, ohne dass sich das Ergebnis ändert. Später wird daraus schrittweises Rechnen, hier ist es noch ein Weg auf dem Boden.",
+   "gegenwart": "Die Kinder rücken in Würfelspielen Felder vor, hüpfen über Platten auf dem Schulhof und nehmen auf der Treppe zwei Stufen auf einmal. Dass man dabei verschieden springen und doch gleich weit kommen kann, haben sie erlebt, aber kaum besprochen.",
+   "zukunft": "Wer Sprünge teilen kann, kann beim Rechnen über die 10 einen Halt einlegen und muss nicht mehr einzeln weiterzählen. Die gelegten Bögen werden in Klasse 2 zum Rechenstrich.",
+   "struktur": "Start, Weite und Ziel hängen fest zusammen. Frei ist nur, wie die Weite in Teile zerlegt wird. Alle Zerlegungen führen deshalb zum selben Ziel, und ein längerer erster Sprung bedeutet einen kürzeren zweiten.",
+   "zugang": "Die Kinder hüpfen selbst und spüren, dass sechs einzelne Sprünge lange dauern. Der Wunsch, schneller zu sein, führt zum Zerlegen, und die bunten Fäden halten die flüchtige Bewegung fest.",
+   "reduktion": "Es gibt nur Vorwärtssprünge und keine Rechenzeichen oder Namen für Strategien. Gezählt werden die Sprünge und Felder, nicht die Zahlen, auf denen man steht. Der Zehnerhalt wird angeboten, aber nicht geübt.",
+   "methodik": "Zuerst hüpft ein Kind groß für alle sichtbar, dann jedes Paar klein auf dem Tisch, erst danach wird gemalt. Zwei feste Rollen geben beiden Kindern zu tun, der Tausch kommt nach jedem Weg. Plättchen stehen neben den Fäden, weil sich an ihnen die Teilung verschieben lässt, ohne neu zu hüpfen.",
+   "diff": "Alle hüpfen, legen zwei Wege, malen einen und erzählen ihn. Basis hat Karten bis 10 und teilt zuerst die Plättchen, Erweitert geht über die 10 und sucht mit dem Holzstäbchen weitere Teilungen. Wer beim ersten Kartenzug das Startfeld mitzählt, bleibt bei den Basiskarten und zählt laut mit den Hüpfern.",
+   "schwierig": "Das Startfeld wird als erster Sprung gezählt: Frosch auf das Feld setzen, erst beim Ankommen auf dem nächsten „eins“ sagen. Der zweite Weg ist der erste in umgekehrter Folge: als anderer Weg gelten lassen und nach einem dritten fragen. Ein Kind legt die Fäden ohne Zusammenhang: Jeder Faden beginnt dort, wo der vorige endet."
+  }
+ },
+ "blaetter": []
+}

@@ -1,0 +1,715 @@
+{
+ "thema": "werken/konstruktionen",
+ "titel": "Auf Dreiecksjagd im Ort: Wo stecken Streben?",
+ "kurz": "Auf einem Lerngang suchen und skizzieren die Kinder Streben an Bauwerken und prüfen am Pappmodell, was ohne sie passiert.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Streben an Bauwerken der Umgebung finden, skizzierend belegen und ihre Wirkung am Modell erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-11",
+    "t": "im Hinblick auf die Stabilität, Funktionalität und Sicherheit geeignete konstruktive Lösungen erkennen und benennen"
+   }
+  },
+  "kinderziel": "Heute finde ich draußen Streben und erkläre, warum sie ein Bauwerk fest machen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Bauwerken in der Schulumgebung",
+     "mass": "aus sicherem Abstand",
+     "inhalt": "Träger, Ständer und Streben",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit der Wortkarte mit Bild zu jedem Begriff",
+     "erw": "und ihre Aufgabe im Bauwerk dazu sagen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Skizzenblatt",
+     "mass": "vereinfacht und in der richtigen Lage",
+     "inhalt": "die gefundenen Balken und Stangen",
+     "op": "skizzieren"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "in einen vorgezeichneten Umriss nur die schrägen Teile in Rot",
+     "erw": "frei und mit einer Beschriftung der drei Bauteile"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem Nachbau aus Pappstreifen",
+     "mass": "durch Drücken",
+     "inhalt": "die Wirkung einer Strebe",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Viereck mit und ohne schrägen Streifen",
+     "erw": "mit der Frage, ob auch eine zweite Lage der Strebe wirkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für die Fundkarte",
+     "mass": "mit einem Grund",
+     "inhalt": "die Stabilität einer Fundstelle",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ohne die Strebe würde …“",
+     "erw": "und eine Stelle ohne Strebe mit einem eigenen Vorschlag verbessern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wackelt oder hält?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Stellt ein großes Viereck aus Pappstreifen senkrecht auf den Tisch, hält die untere Leiste fest und drückt oben von der Seite: Es kippt zur Raute.\nFragt: „Was müsste passieren, damit es stehen bleibt?“ Lässt ein Kind den langen Streifen schräg anhalten.\nBefestigt ihn mit zwei Musterklammern und drückt noch einmal.\nHängt an die drei Lagen die Wortkarten Träger, Ständer und Strebe.\nSagt: „Heute suchen wir Streben im Ort.“",
+    "kinder": "Beobachten und sagen voraus: „Das fällt schief.“\nSchlagen Stellen für den schrägen Streifen vor und probieren eine aus.\nZeigen mit dem Arm: waagerecht, senkrecht, schräg und sagen die Wörter dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Pappstreifen und 1 schräger Streifen, groß, mit 6 Musterklammern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Bauteile"
+     }
+    ],
+    "kommentar": "Der Unterschied ist sofort zu sehen und zu spüren. Die Armbewegung verankert die Lage, auf die die Kinder draußen achten."
+   },
+   {
+    "phase": "Unser Beobachtungsleitfaden",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Fragt: „Worauf achtet ihr, wenn ihr vor einem Zaun oder Mast steht?“\nSammelt Antworten und ordnet sie zu drei Fragen: Was liegt? Was steht? Was läuft schräg?\nMacht an der Tafel eine vereinfachte Skizze vor: nur Linien, keine Nägel, keine Maserung.\nErklärt die Lerngangregeln (Karte „Regeln unterwegs“) und teilt die Vierergruppen ein.",
+    "kinder": "Nennen Beobachtungspunkte und einigen sich auf die drei Fragen.\nZeichnen mit dem Finger in die Luft, wie die Skizze aussehen kann.\nWiederholen die Regeln in eigenen Worten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Dreiecksjagd im Ort"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regeln unterwegs"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder bauen den Leitfaden mit. So schauen sie draußen gezielt und zeichnen nicht alles ab.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Wortkarten zu einer Skizze an der Tafel: liegt, steht, schräg."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Überlegt eine vierte Frage, zum Beispiel wozu das schräge Teil dient."
+     }
+    ]
+   },
+   {
+    "phase": "Lerngang: Drei Fundstellen",
+    "min": 35,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Lerngang",
+     "Beobachten",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Führt die ganze Klasse auf dem erprobten Weg zu drei Fundstellen, je etwa 9 Minuten.\nLässt an jeder Stelle zuerst alle schauen und die schrägen Teile mit dem Finger in der Luft nachfahren.\nRuft dann zum Zeichnen auf und geht von Gruppe zu Gruppe: „Wo liegt ein Träger? Was stützt hier?“\nZeigt auf ein Teil, das nicht schräg ist, und fragt: „Ist das eine Strebe?“\nBittet die zweite erwachsene Person, am Ende der Gruppe zu bleiben, und zählt vor jedem Weitergehen die Kinder.",
+    "kinder": "Gehen zu zweit hintereinander.\nFahren die Streben in der Luft nach und zeichnen dann an jeder Stelle ihre Skizze.\nVergleichen in der Vierergruppe: „Hast du die Strebe auch so gezeichnet?“\nNennen die Bauteile mit den neuen Wörtern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind Klemmbrett und Bleistift, roter Buntstift"
+     },
+     {
+      "typ": "frei",
+      "name": "Warnwesten"
+     },
+     {
+      "typ": "frei",
+      "name": "Fotos der Fundstellen als Plan B"
+     }
+    ],
+    "kommentar": "Echte Bauwerke zeigen, wozu Streben da sind. Erst schauen und in der Luft nachfahren entlastet das Zeichnen.",
+    "auftrag": [
+     "35 Minuten",
+     "Findet an jeder Stelle, was liegt, steht und schräg läuft, und zeichnet es.",
+     "Jedes Kind zeichnet, Vergleich in der Vierergruppe",
+     "Leitfaden, Wortkarten, Lehrkraft",
+     "Fertig, wenn an jeder Stelle eine Skizze mit roten Streben steht.",
+     "Vergleich mit dem Nachbarkind vor dem Weitergehen",
+     "Dreiecksjagd"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet in den vorgezeichneten Umriss auf dem Umrissblatt nur die schrägen Teile mit Rot ein und fährt sie vorher in der Luft nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet frei auf dem Skizzenblatt, beschriftet Träger, Ständer, Strebe und sagt zu jedem Teil, was es tut."
+     }
+    ]
+   },
+   {
+    "phase": "Nachbauen und Drücken",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jedem Paar einen Beutel Pappstreifen: „Baut das Viereck, das ihr gesehen habt. Drückt an einer Ecke.“\nFragt: „Und jetzt mit Strebe? Und wenn ihr nur drei Streifen nehmt?“\nLässt das Ergebnis in die Tabelle auf der Rückseite eintragen.",
+    "kinder": "Stecken Viereck, dann Viereck mit Strebe, dann Dreieck.\nDrücken vorsichtig, beschreiben und kreuzen an: wackelt oder fest.\nSagen: „Die Strebe macht aus einem Viereck zwei Dreiecke.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 2 Streifen 18 cm, 2 Streifen 14 cm, 1 Streifen 22 cm, 6 Musterklammern"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Dreiecksjagd im Ort"
+     }
+    ],
+    "kommentar": "Draußen darf niemand eine Strebe entfernen. Am Pappmodell lässt sich genau das tun und vergleichen, was mit und ohne schräges Teil geschieht.",
+    "auftrag": [
+     "10 Minuten",
+     "Baut nach, drückt und entscheidet: Wackelt es?",
+     "Zu zweit, abwechselnd stecken und drücken",
+     "Lochabstände passen genau, Hilfe von der Lehrkraft",
+     "Fertig, wenn drei Zeilen angekreuzt sind.",
+     "Nachbarpaar drückt nach",
+     "Wackeltest"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut das Viereck und legt den langen Streifen als Strebe an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft zusätzlich, ob die andere Schräge genauso fest macht, und sagt warum."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Fundkarte",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Galeriegang",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Gibt jeder Vierergruppe einen Bogen für eine Fundstelle. Je zwei Gruppen haben dieselbe.\nSagt: „Wählt die klarste Skizze, zeichnet sie groß und markiert die Streben rot.“\nBegleitet mit der Frage: „Was passiert ohne diese Strebe?“\nLässt die Gruppe mit derselben Fundstelle prüfen und klebt die Bögen auf den Ortsplan.",
+    "kinder": "Einigen sich, teilen auf: zeichnen, rot nachfahren, beschriften, Satz schreiben.\nSchreiben unter die Skizze: „Ohne die Strebe würde …“\nPrüfen die Zeichnung der zweiten Gruppe und geben eine Rückmeldung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Bogen DIN A3, Filzstifte, Klebestift"
+     },
+     {
+      "typ": "frei",
+      "name": "Packpapier mit grobem Ortsplan"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Zwei Gruppen zur selben Stelle vergleichen ihre Sicht. Jedes Kind hat eine Aufgabe am Bogen.",
+    "auftrag": [
+     "14 Minuten",
+     "Zeichnet eure Fundstelle groß und begründet, warum die Strebe wichtig ist.",
+     "Vierergruppe mit verteilten Aufgaben",
+     "Eigene Skizzen, Wortkarten",
+     "Fertig, wenn Skizze, Beschriftung und Satz auf dem Bogen stehen.",
+     "Die Gruppe mit derselben Stelle prüft",
+     "Fundkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fahren die Streben rot nach und ergänzen den Satzanfang."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnen eine Stelle ohne Strebe dazu, tragen ihre Lösung in Blau ein und begründen sie."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Warum gerade schräg?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Steht mit dem Ortsplan vorn: „Wo habt ihr die meisten Streben gefunden? Warum dort?“\nDrückt noch einmal das große Viereck: „Was tut die Strebe? Warum reicht ein gerader Streifen nicht?“\nFragt: „Wo könnte zu Hause oder auf dem Weg noch eine sein?“\nLässt auf der Zielscheibe einschätzen: „Ich kann Streben finden und erklären.“",
+    "kinder": "Antworten: „Am hohen Mast, weil er sonst kippt.“\nErklären: „Die Strebe macht Dreiecke, die bleiben in ihrer Form.“\nNennen Regale, Leitern, Brücken.\nSetzen ihren Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "der fertige Ortsplan, großes Pappviereck, Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Die Frage nach dem Warum führt von den Fundstellen zur Regel. Die Zielscheibe fragt nach Finden und Erklären, weil beides verschieden schwer ist."
+   }
+  ],
+  "material": "Je Kind (24): Klemmbrett, Bleistift, roter und blauer Buntstift\nJe Paar (12): 2 Pappstreifen 18 cm (Lochabstand 16 cm), 2 mit 14 cm (Abstand 12 cm), 1 mit 22 cm (Abstand 20 cm), 6 Musterklammern, im Beutel\nJe Gruppe (6): 1 Bogen DIN A3, Filzstifte, Klebestift\nLehrkraft: großes Viereck aus 2 Pappstreifen 64 cm und 2 mit 44 cm (Lochabstände 60 und 40 cm), 1 Strebe 76 cm (Lochabstand 72 cm), Musterklammern, Packpapier mit Ortsplan, Warnwesten, Erste-Hilfe-Tasche, Fotos der Fundstellen",
+  "notizen": "Erwartete Ergebnisse\n– Viereck: wackelt. Viereck mit Strebe: fest. Dreieck: fest.\n– Die andere Schräge macht das Viereck genauso fest.\n\nPlan B bei Regen\n– Die Fotos groß zeigen und genauso erkunden, der Wackeltest bleibt.\n\nSicherheit\n– Zweite erwachsene Person, Warnwesten, zu zweit gehen, nur auf Gehweg und Schulgelände.\n– Nichts beklettern, anfassen oder wackeln. Baugerüst und Mast nur aus Abstand. Fremde Grundstücke nur mit Erlaubnis.\n\nOrganisation\n– Wird es knapp: nur zwei Fundstellen, die Fundkarte entsteht in der nächsten Stunde.",
+  "sachanalyse": "Fachwerk und Strebe\n– Träger und Ständer halten erst dann stabil zusammen, wenn mindestens eine Strebe sie verbindet [[swk 16]]\n– Am Fachwerkhaus lassen sich die Begriffe Träger, Ständer und Strebe erklären [[swk 16]]\n– Die Dreieckskonstruktion gilt als wesentliches Kennzeichen stabiler Bauweisen [[lpwe10 19]]\nBauwerke erkunden\n– Zum Erkunden taugen Bauwerke, Maschinen, Anlagen und technische Denkmale aus der Lebenswirklichkeit [[swk 6]]\n– Zum Einstieg sucht man aktiv stabile Konstruktionen in der Umgebung wie Türme, Brücken oder Baukräne [[swk 15]]\n– Leitfragen richten den Blick darauf, wozu die Balken dienen und wie sie liegen [[swk 16]]\nSkizzieren und Auswerten\n– Beim Erkundungsgang werden die Teile mit ihrer Lage skizziert, als Hilfe dienen kariertes Papier oder eine Skizzenvorlage [[swk 16]]\n– Die Ergebnisse werden ausgewertet, präsentiert und ausgestellt [[swk 16]]\n– Spielgeräte auf Spielplätzen enthalten viele technische Elemente zum Untersuchen [[swk 10]]",
+  "lernvoraussetzungen": "Die Kinder kennen Viereck und Dreieck und haben schon mit Baukasten oder Streifen gebaut. Sie können in der Gruppe im Straßenverkehr mit Begleitung gehen. Freies Skizzieren nach der Natur ist noch ungewohnt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Viereck und Dreieck unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "einfache Linien nach Vorlage zeichnen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Regeln für den Unterrichtsgang einhalten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Je dicker die Balken, desto fester, die schrägen Teile sind nur Schmuck."
+    },
+    {
+     "t": "Eine Strebe wirkt an jeder Stelle gleich, auch wenn sie nur zwei Punkte derselben Seite verbindet."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgezeichnete Umrisse für Kinder, denen das freie Skizzieren schwerfällt",
+     "art": "diff"
+    },
+    {
+     "t": "Verbesserungsvorschlag mit Begründung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Träger, Ständer, Strebe mit Armbewegung und Bildkarte sichern",
+     "art": "sprache"
+    },
+    {
+     "t": "Zweite Aufsichtsperson anfragen, Weg und Fundstellen vorher ablaufen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Den Weg ablaufen und drei Fundstellen mit sichtbaren Streben wählen, zum Beispiel Tor, Klettergerüst, Unterstand oder Mast, und jede fotografieren",
+    "tage": 7
+   },
+   {
+    "t": "Zweite Begleitperson anfragen und den Unterrichtsgang bei der Schulleitung melden",
+    "tage": 7
+   },
+   {
+    "t": "Erlaubnis einholen, falls eine Fundstelle auf fremdem Grundstück liegt",
+    "tage": 7
+   },
+   {
+    "t": "Umrissblatt mit den Fundstellen vergleichen und bei Bedarf von Hand anpassen",
+    "tage": 3
+   },
+   {
+    "t": "Pappstreifen lochen, je Paar einen Beutel packen, Wackeltest selbst durchführen",
+    "tage": 2
+   },
+   {
+    "t": "Ortsplan grob auf Packpapier zeichnen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten Bauteile",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Träger: liegt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 14h44v40H10z' stroke='#999'/><path d='M8 14h48' stroke-width='8'/></svg>"
+     },
+     {
+      "v": "Ständer: steht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 14h44v40H10z' stroke='#999'/><path d='M10 12v44' stroke-width='8'/></svg>"
+     },
+     {
+      "v": "Strebe: schräg",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 14h44v40H10z' stroke='#999'/><path d='M10 54L54 14' stroke-width='8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Regeln unterwegs",
+    "art": "text",
+    "text": "1. Wir gehen zu zweit und bleiben zwischen den Erwachsenen.\n2. Wir klettern nicht und rütteln an nichts.\n3. Wir schauen aus Abstand.\n4. Zum Zeichnen kommen alle zusammen."
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unser Beobachtungsleitfaden\nWas liegt?          Träger\nWas steht?          Ständer\nWas läuft schräg?     Strebe\n\nViereck            wackelt\nViereck + Strebe     zwei Dreiecke, fest"
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können an Bauwerken in der Schulumgebung aus sicherem Abstand Träger, Ständer und Streben benennen.",
+   "Die Schülerinnen und Schüler können auf dem Skizzenblatt vereinfacht und in der richtigen Lage die gefundenen Balken und Stangen skizzieren.",
+   "Die Schülerinnen und Schüler können an einem Nachbau aus Pappstreifen durch Drücken die Wirkung einer Strebe prüfen.",
+   "Die Schülerinnen und Schüler können für die Fundkarte mit einem Grund die Stabilität einer Fundstelle beurteilen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo fehlt die Strebe?",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Zeichnet an die Tafel ein Regal aus zwei senkrechten Brettern und drei Böden ohne Rückwand: „Es wackelt seitlich. Wo setzt ihr eine Strebe an, und wie viele braucht ihr? Begründet.“\nLässt danach ein Paar am großen Pappviereck vormachen.",
+   "kinder": "Zeichnen ihre Stelle auf einen Zettel.\nBegründen: „Schräg von unten links nach oben rechts entstehen zwei Dreiecke. Dann kann das Regal nicht zur Seite kippen.“\nStreiten, ob eine Strebe für das ganze Regal reicht, und prüfen an den Feldern.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Zettel, Tafelzeichnung eines Regals"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Fundkarten früh fertig sind. Am Regal müssen die Kinder die Regel auf ein Ding anwenden, das sie nicht gesehen haben, und über mehrere Felder nachdenken."
+  },
+  "dida": {
+   "exemplar": "Die Strebe an Tor, Mast oder Unterstand steht für das, was Bauwerke in Form hält: Aus beweglichen Vierecken werden Dreiecke. Wer das an einer Fundstelle belegt, kann es an Fachwerkhaus, Gerüst oder Fahrradrahmen wiederfinden. Der Lerngang zeigt, dass dieser Grundsatz nicht nur im Baukasten gilt.",
+   "gegenwart": "Schräge Latten am Gartentor und gekreuzte Stangen am Baugerüst sehen Drittklässler auf dem Schulweg, meist ohne sie zu beachten. Manche halten sie für Schmuck oder für eine Reparatur. Die Stunde gibt ihnen einen Grund, genau hinzuschauen und nachzufragen.",
+   "zukunft": "In Klasse 4 bauen die Kinder Brücken und Kräne, bei denen Streben neben Zweilochverschraubungen die Last tragen. Sachzeichnungen, die nur Lage und Richtung zeigen, und das Begründen am Modell sind dafür nötig. Auch in der Sekundarstufe kehrt das Dreieck in Fachwerken wieder.",
+   "struktur": "Träger liegen, Ständer stehen, und erst eine Strebe verbindet beide so, dass das Feld nicht mehr zur Raute kippen kann. Entscheidend ist, dass die Strebe schräg zwei Seiten verbindet, die sonst gegeneinander wandern. Ein gerade eingesetztes Teil parallel zu einer Seite ändert daran nichts.",
+   "zugang": "Das kippende Pappviereck stellt vor dem Gang die Frage, die draußen an echten Bauwerken beantwortet werden muss. Die Armbewegungen für liegend, stehend und schräg machen die Begriffe zu einer Handlung. Das Nachbauen am Platz prüft, was an der Fundstelle niemand ausprobieren darf.",
+   "reduktion": "Ausgewählt sind die drei Lagen und die Wirkung einer Strebe. Kräfte, Knicken von Stäben und Material bleiben weg, ebenso die Frage, ob eine Strebe auf Zug oder Druck belastet wird. Der Satz „Die Strebe macht das Bauwerk fest“ meint nur das Verschieben des Feldes, mehr behauptet das Pappmodell nicht.",
+   "methodik": "Erst der Leitfaden am Platz, dann der Gang: So schauen die Kinder draußen nach drei bestimmten Lagen und zeichnen nicht alles ab. Die Vierergruppe vergleicht die Skizzen am Ort, solange das Bauwerk noch zu sehen ist. Zwei Gruppen je Fundstelle schaffen für die Fundkarte eine zweite Sicht.",
+   "diff": "Alle skizzieren an drei Stellen und machen den Wackeltest. Basis ergänzt nur die schrägen Teile in vorgezeichnete Umrisse und nutzt den Satzanfang. Erweitert zeichnet frei, beschriftet und schlägt eine Verbesserung vor. Die Lehrkraft gibt das Umrissblatt, wenn ein Kind an der ersten Stelle vor allem Außenlinien abzeichnet.",
+   "schwierig": "Kinder zeichnen jedes Brett und verlieren die Lage aus dem Blick: auf die drei Fragen zeigen und nur diese Linien verlangen. Ein schräges Dach oder ein schräger Ast wird Strebe genannt: fragen, welche zwei Teile es verbindet und was ohne es geschähe. An der Fundstelle ist es laut, deshalb Ansagen erst, wenn alle zusammenstehen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Dreiecksjagd",
+   "s": {
+    "titel": "Dreiecksjagd im Ort",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Unser Beobachtungsleitfaden",
+     "text": "Was **liegt**? (Träger) Was **steht**? (Ständer) Was läuft **schräg**? (Strebe) Die Streben malst du **rot** nach.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Fundstelle 1:"
+      ],
+      [
+       "Fundstelle 2:"
+      ],
+      [
+       "Fundstelle 3:"
+      ]
+     ],
+     "zl": 3,
+     "sp": 1,
+     "kopf": false,
+     "zh": 62,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "text": "**Nachbauen und drücken:** Kreuze an.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Aus Pappstreifen gebaut",
+       "wackelt",
+       "fest"
+      ],
+      [
+       "Viereck",
+       "",
+       ""
+      ],
+      [
+       "Viereck mit Strebe",
+       "",
+       ""
+      ],
+      [
+       "Dreieck",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Unsere Fundstelle: Ohne die Strebe würde …",
+     "loesung": "… das Viereck zur schiefen Form kippen, weil sich die Ecken drehen können.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Schnelle: Wo hast du ein Viereck ohne Strebe gesehen? Zeichne es, male deine Strebe blau und begründe.",
+     "loesung": "Zum Beispiel ein Gestell ohne schräges Teil. Eine Strebe von Ecke zu Ecke teilt es in zwei Dreiecke.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 55,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Umrisse (Basis)",
+   "s": {
+    "titel": "Wo sind die Streben?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Schau das Bauwerk an. Male die **schrägen Teile rot** in den Umriss. Sieht es anders aus, zeichne Linien dazu.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 245' width='600' height='245' font-family='Arial,sans-serif'><g stroke='%238a93a3' stroke-width='6' fill='none'><rect x='20' y='70' width='180' height='120'/><line x1='0' y1='200' x2='220' y2='200'/></g><text x='110' y='232' text-anchor='middle' font-size='22' fill='%231e2633'>Tor oder Zaunfeld</text><g stroke='%238a93a3' stroke-width='6' fill='none'><rect x='260' y='20' width='90' height='180'/><line x1='260' y1='80' x2='350' y2='80'/><line x1='260' y1='140' x2='350' y2='140'/></g><text x='305' y='232' text-anchor='middle' font-size='22' fill='%231e2633'>Mast, Gerüst</text><g stroke='%238a93a3' stroke-width='6' fill='none'><rect x='400' y='80' width='180' height='120'/><line x1='490' y1='80' x2='490' y2='200'/></g><text x='490' y='232' text-anchor='middle' font-size='22' fill='%231e2633'>Unterstand</text></svg>",
+     "ratio": 0.41,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "Fundstelle",
+       "Hat eine Strebe?"
+      ],
+      [
+       "1:",
+       ""
+      ],
+      [
+       "2:",
+       ""
+      ],
+      [
+       "3:",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Die Strebe macht das Bauwerk …",
+     "loesung": "… fest.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

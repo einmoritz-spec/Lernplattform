@@ -1,0 +1,822 @@
+{
+ "thema": "sachunterricht/schwimmen-sinken",
+ "titel": "Erst wiegen, dann wetten: Welche Dose geht unter?",
+ "kurz": "Die Kinder wiegen gleich große Dosen, finden eine Regel, prüfen sie an einer großen Überraschungsdose und erklären das Ei im Salzwasser.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit Waage und Versuchen die Dichte als Ursache für Schwimmen, Schweben und Sinken untersuchen und auf Salzwasser übertragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "mit Hilfe geeigneter Versuche oder Experimente physikalische Prinzipien des Schwimmens, Schwebens und Sinkens (Dichte, Verdrängung, Auftrieb) verstehen"
+   }
+  },
+  "kinderziel": "Heute sage ich mit Waage und Wasserdose voraus, was schwimmt und was sinkt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Anfassen an sechs gleich großen Dosen",
+     "mass": "mit einem Grund",
+     "inhalt": "eine Vorhersage zum Schwimmen und Sinken",
+     "op": "aufstellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Ankreuzen von „schwimmt“ oder „sinkt“ und einem Stichwort",
+     "erw": "mit einem Grund, der den Inhalt schon mit Wasser vergleicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Küchenwaage oder Balkenwaage",
+     "mass": "genau",
+     "inhalt": "jede Dose mit der Wasserdose",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Balkenwaage und den Wörtern „leichter“ oder „schwerer“",
+     "erw": "mit dem Gewicht in Gramm und dem Unterschied zur Wasserdose"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den gewogenen Dosen",
+     "mass": "in einem Wenn-dann-Satz",
+     "inhalt": "eine Regel zum Schwimmen und Sinken",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzgerüst „Wenn die Dose … ist als die Wasserdose, dann …“",
+     "erw": "ohne Gerüst und mit den Wörtern „gleich viel Wasser“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der großen Überraschungsdose",
+     "mass": "mit dem Vergleich zur gleich großen Wasserdose",
+     "inhalt": "die Vorhersage",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Regel an der Tafel und dem Vergleich zweier Zahlen",
+     "erw": "indem er erklärt, warum die kleine Wasserdose hier nicht als Vergleich taugt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ei in Salzwasser und Leitungswasser",
+     "mass": "mit den Gewichten der beiden Becher",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum das Ei im Salzwasser oben bleibt"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Gleich viel Salzwasser ist … als Leitungswasser“",
+     "erw": "mit der Übertragung auf das Schwimmen im Meer"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Sechs gleiche Dosen",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt sechs gleiche Dosen nebeneinander, jede mit Schild, und füllt das Becken mit Wasser. Sagt: „Niemand fasst an. Welche geht unter?“\nLässt die Gruppen auf dem Blatt ankreuzen und je ein Stichwort dazuschreiben.\nSammelt die Tipps für die Münzendose und die Wasserdose an der Tafel.\nFragt: „Was müsstest du wissen, um sicher zu sein?“",
+    "kinder": "Sehen die Dosen und lesen die Schilder.\nTippen in der Gruppe und schreiben einen Grund: „Münzen sind schwer.“\nSchlagen vor: „Wiegen!“, „Ausprobieren!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 gleiche Dosen mit Schildern, großes Becken mit Wasser, Handtuch"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Vorhersage-Blatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Dosenschilder"
+     }
+    ],
+    "kommentar": "Gleiche Dosen nehmen Größe und Form als Erklärung weg. Die Kinder merken, dass Sehen allein nicht reicht."
+   },
+   {
+    "phase": "Wiegen und neu tippen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe die sechs Dosen und eine Küchenwaage, zwei Gruppen zusätzlich die Balkenwaage.\nSagt: „Die Wasserdose ist unser Vergleich. Schreibt das Gewicht und tippt danach neu.“\nGeht herum und fragt: „Welche Dose überrascht euch?“\nLässt trocken arbeiten: Noch nichts geht ins Wasser.",
+    "kinder": "Wiegen oder vergleichen reihum jede Dose.\nSchreiben Gramm oder „leichter“ und „schwerer“ in die Tabelle.\nTippen ein zweites Mal und streiten über die Münzen- und die Reisdose.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Spalte Gewicht"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 6 Dosen und 1 Küchenwaage, 2 Balkenwaagen"
+     }
+    ],
+    "kommentar": "Das zweite Tippen folgt auf eine Messung. So wird sichtbar, ob eine Zahl die Vorhersage ändert.",
+    "auftrag": [
+     "14 Minuten",
+     "Vergleicht jede Dose mit der Wasserdose und tippt neu.",
+     "In der Vierergruppe mit Rollenkarten",
+     "Rollenkarten, Vergleichsdose",
+     "Fertig, wenn alle sechs Zeilen ausgefüllt sind.",
+     "Waagenmeister zweier Gruppen vergleichen zwei Werte",
+     "Tabelle 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit der Balkenwaage jede Dose gegen die Wasserdose legen und „leichter“ oder „schwerer“ schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Mit der Küchenwaage wiegen, Gramm notieren und den Unterschied zur Wasserdose ausrechnen."
+     }
+    ]
+   },
+   {
+    "phase": "Ins Becken: Die Regel finden",
+    "min": 16,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt jede Gruppe ihre Dosen einzeln ins Becken setzen: „Deckel fest, ganz hineinsetzen, loslassen.“\nSagt: „Schaut auch, wie tief die Wasserdose sitzt.“\nFragt: „Was haben alle sinkenden Dosen gemeinsam?“\nSammelt Sätze und hält die beste Fassung an der Tafel fest. Führt das Wort Dichte ein: „So schwer ist etwas bei gleicher Größe.“",
+    "kinder": "Testen und tragen das Ergebnis ein.\nStellen fest, dass die Wasserdose fast ganz untertaucht.\nFormulieren zu zweit eine Regel und vergleichen: „Die Dosen, die sinken, sind alle schwerer als die Wasserdose.“\nSchreiben die Regel auf das Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Ergebnis und Regel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Erwartung"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Wanne mit Wasser, Handtuch"
+     }
+    ],
+    "kommentar": "Die Regel entsteht aus sechs Fällen an gleich großen Dosen. Erst danach erhält die Beziehung den Namen Dichte.",
+    "auftrag": [
+     "10 Minuten",
+     "Testet eure Dosen und schreibt eine Regel.",
+     "In der Vierergruppe",
+     "Tabelle mit Gewichten, Satzgerüst an der Tafel",
+     "Fertig, wenn die Regel zu allen sechs Dosen passt.",
+     "Regel an allen Zeilen prüfen",
+     "Becken-Versuch und Regel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Satzgerüst „Wenn die Dose … ist als die Wasserdose, dann …“ ergänzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Regel so schreiben, dass sie auch für andere Dosengrößen gilt."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Oben, unten, knapp",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Nennt Dosen: „Dose mit Watte“, „Dose mit Sand“, „Wasserdose“. Zeigt dazu: hoch strecken für schwimmt, hocken für sinkt, halb in die Hocke für schwimmt ganz tief.",
+    "kinder": "Bewegen sich passend. Beim dritten Durchgang rufen sie den Grund dazu, zum Beispiel: „Sinkt, weil schwerer als gleich viel Wasser.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche"
+     }
+    ],
+    "kommentar": "Die Ergebnisse werden im Bewegen wiederholt, und die knappe Lage der Wasserdose bekommt eine eigene Haltung."
+   },
+   {
+    "phase": "Turnier: Die Überraschungsdosen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Wiegt vor allen die Dosen X und Y und die große Dose Z, dann die kleine und die große Wasserdose und schreibt die Zahlen an die Tafel.\nSagt: „Jede Gruppe tippt und begründet. Ein Punkt gibt es nur mit richtigem Grund.“\nBei Dose Z fragt er: „Mit welcher Wasserdose vergleicht ihr?“\nSetzt die Dosen danach ins Becken.",
+    "kinder": "Entscheiden in der Gruppe und schreiben Tipp und Grund.\nSagen bei Dose Z zum Beispiel: „Sie ist schwerer als die kleine Wasserdose, aber leichter als die große.“\nSehen Dose Z schwimmen und zählen ihre Punkte.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Tabelle 2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Turnierregeln"
+     },
+     {
+      "typ": "frei",
+      "name": "Dosen X, Y und Z, große Wasserdose, Küchenwaage, Becken"
+     }
+    ],
+    "kommentar": "Dose Z ist schwerer als die kleine Wasserdose und schwimmt doch. Wer nur das Gewicht vergleicht, liegt falsch, und genau dieser Irrtum wird jetzt besprochen."
+   },
+   {
+    "phase": "Das Ei im Salzwasser",
+    "min": 23,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     5,
+     3
+    ],
+    "lehrer": "Legt ein hart gekochtes Ei in Leitungswasser: „Es sinkt. Muss das so bleiben?“\nGibt jeder Gruppe zwei Becher mit Strich bei 250 ml: einen mit Leitungswasser, einen mit Salzwasser.\nSagt: „Wiegt beide. Dann sagt voraus, was das Ei tut.“\nLässt das Ei erst danach mit einem Löffel hineinlegen.\nFragt am Ende: „Warum hilft hier unsere Regel?“",
+    "kinder": "Wiegen beide Becher, nachdem die Waage mit leerem Becher auf null gestellt ist.\nStellen fest: Das Salzwasser ist schwerer, etwa 280 g statt 250 g.\nVermuten und testen. Sehen das Ei im Salzwasser oben.\nErklären: „Gleich viel Salzwasser ist schwerer. Darum ist das Ei jetzt leichter als gleich viel Flüssigkeit.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Tabelle 3 und Erklärung"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Becher mit Strich bei 250 ml, 1 hart gekochtes Ei, 1 Löffel, Küchenwaage; 2 Liter vorbereitetes Salzwasser"
+     }
+    ],
+    "kommentar": "Dieselbe Regel wird von der anderen Seite gebraucht: Nicht der Körper ändert sich, sondern das Wasser. Das Wiegen zeigt vorher, warum.",
+    "auftrag": [
+     "15 Minuten",
+     "Wiegt gleich viel Wasser und Salzwasser und sagt voraus, was das Ei tut.",
+     "In der Vierergruppe",
+     "Regel an der Tafel, Lehrkraft",
+     "Fertig, wenn Ergebnis und Erklärung auf dem Blatt stehen.",
+     "Erklärung dem Nachbarn vorlesen",
+     "Versuch mit dem Ei"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die beiden Gewichte eintragen und den Satz „Salzwasser ist bei gleicher Menge …“ ergänzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich erklären, warum man im Meer leichter schwimmt und warum ein Stahlschiff oben bleibt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was verrät die Waage?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Zeigt noch einmal die Tipps zu Münzen- und Wasserdose: „Was würdest du jetzt ändern?“\nLässt drei Kinder ihre Regel vorlesen.\nGibt einen Zettel: „Ein Stein wiegt 300 g, gleich viel Wasser 100 g. Was passiert?“\nSammelt die Zettel ein.",
+    "kinder": "Vergleichen ihre ersten Tipps mit den Ergebnissen.\nLesen die Regel vor.\nSchreiben: „Er sinkt, weil er schwerer ist als gleich viel Wasser.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Zettel zeigt, ob jedes Kind die Regel allein auf einen neuen Fall anwendet, und gibt der Lehrkraft Hinweise für die nächste Stunde."
+   }
+  ],
+  "material": "Je Gruppe (6): 6 gleiche Schraubdosen aus Kunststoff (etwa 100 ml) mit Watte, Styroporkugeln, Reis (halb voll), Sand, Münzen und Wasser; 1 Küchenwaage, 1 Wanne, Handtuch, 2 Becher mit Strich bei 250 ml, 1 hart gekochtes Ei, 1 Löffel\n2 Balkenwaagen\nLehrkraft: Becken, Dosen X (etwa 60 g), Y (etwa 160 g), Z (große Dose, etwa 250 ml, auf 150 g gefüllt), große Wasserdose (250 ml, voll), 2 Liter Salzwasser (400 g Salz in 2 Liter Wasser), 24 Zettel\nFür die Reserve: 1 Ei, 1 Becher Salzwasser, 1 Kanne Leitungswasser, 1 Löffel",
+  "notizen": "Plan B\n– Nur drei Dosensätze: je zwei Gruppen teilen sich einen Satz, eine wiegt, eine testet.\n– Zeit knapp: nur zwei Überraschungsdosen, Dose Z auf jeden Fall.\n– Ei bleibt im Salzwasser unten: mehr Salz einrühren.\nErwartete Ergebnisse\n– Watte etwa 20 g, Styropor etwa 20 g, Reis etwa 60 g: schwimmt. Wasser etwa 115 g: schwimmt knapp. Sand etwa 170 g, Münzen etwa 200 g: sinkt. Große Wasserdose etwa 270 g.\n– X schwimmt, Y sinkt, Z schwimmt.\n– 250 ml Leitungswasser etwa 250 g, Salzwasser etwa 280 g.\nSicherheit\n– Keine rohen Eier. Salzwasser nicht trinken, Hände nach dem Versuch waschen. Wasser auf dem Boden sofort wischen. Waagen trocken halten.",
+  "sachanalyse": "Dichte\n– Dichte sagt, wie schwer ein Stoff bei gleicher Größe ist [[leist]]\n– Ist die Dichte eines Körpers kleiner als die von Wasser, schwimmt er, ist sie größer, sinkt er, ist sie gleich, schwebt er [[dlrsalz]] [[moelsw 20]]\n– Gleich große Würfel aus verschiedenen Stoffen lassen sich wiegen und mit gleich viel Wasser vergleichen [[moelsw 20]]\n– Ein Stahlschiff ist mit der Luft im Rumpf im Mittel leichter als gleich viel Wasser [[leist]]\nSalzwasser und Ei\n– Salz macht Wasser dichter, darum fällt das Schwimmen im Meer leichter, umso mehr, je salziger es ist [[dlrsalz]] [[moelsw 20]]\n– Ältere Eier haben eine größere Luftkammer und schwimmen manchmal schon ohne Salz [[rpbwei]]\nVorstellungen\n– Viele Kinder nehmen an, dass schwere Körper mehr Wasser verdrängen als leichte [[moelsw 21]]\n– Widersprüche zu „schwere Dinge sinken“ deuten Kinder oft so um, dass die Vorstellung bleibt [[sodkoe11 22]]\n– Die meisten Acht- bis Zwölfjährigen sagen, dass auch eine Styroporkugel etwas wiegt [[leuch17 51]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Waage und das Gramm aus dem Rechnen und haben Schwimmen und Sinken an Alltagsdingen erlebt. Sie können in Rollen arbeiten, eine Tabelle ausfüllen und einen Wenn-dann-Satz bilden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit der Küchenwaage in Gramm wiegen und ablesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Vermutungen äußern und mit dem Ergebnis vergleichen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Gewichte bis 1000 g vergleichen",
+     "kb": "sach",
+     "tz": [
+      2,
+      5
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben teilen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Schwere Dinge sinken, leichte schwimmen.",
+     "b": [
+      "sodkoe11",
+      "22"
+     ]
+    },
+    {
+     "t": "Zwei Dosen gleicher Größe müssen sich gleich verhalten."
+    },
+    {
+     "t": "Im Salzwasser wird das Ei leichter."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Balkenwaage und Satzgerüst für Kinder, die mit Zahlen unsicher sind",
+     "art": "diff"
+    },
+    {
+     "t": "Unterschiede rechnen und Stahlschiff erklären für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter „gleich viel“ und „Dichte“ an der Tafel sichern",
+     "art": "sprache"
+    },
+    {
+     "t": "Dosen am Vortag füllen, Deckel mit Klebeband sichern",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "6 Sätze Dosen füllen, Deckel mit Klebeband sichern und probieren: Die Wasserdose soll fast ganz eintauchen, Watte, Styropor und Reis schwimmen, Sand und Münzen sinken",
+    "tage": 5
+   },
+   {
+    "t": "Überraschungsdosen X bis Z und die große Wasserdose füllen, wiegen und im Becken testen: Dose Z muss schwimmen",
+    "tage": 4
+   },
+   {
+    "t": "Mit den Eiern und dem Salzwasser ausprobieren: Ei sinkt in Leitungswasser und schwimmt im Salzwasser",
+    "tage": 3
+   },
+   {
+    "t": "Küchenwaagen und Balkenwaagen ausleihen und Batterien prüfen",
+    "tage": 3
+   },
+   {
+    "t": "Eier hart kochen und abkühlen lassen, Salzwasser ansetzen, Becher mit Strich versehen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Dosenschilder",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "Watte",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Styroporkugeln",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reis",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sand",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Münzen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wasser",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Waagenmeister: Du wiegst oder vergleichst.",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Schreiber: Du trägst ein.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Prüfer: Du liest den Wert nach und fragst nach dem Grund.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Tester: Du setzt die Dose ins Wasser.",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Turnierregeln",
+    "art": "text",
+    "text": "1. Die Lehrkraft wiegt die Dose und die Wasserdosen.\n2. Die Gruppe berät eine Minute.\n3. Sie schreibt: „Die Dose schwimmt (sinkt), weil …“\n4. Ein Punkt: Tipp richtig und im Grund steht der Vergleich mit gleich viel Wasser.\n5. Die Dose kommt erst nach allen Tipps ins Becken."
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Erwartung",
+    "art": "text",
+    "text": "Schwimmt oder sinkt?\nDose sinkt, wenn sie schwerer ist als gleich viel Wasser.\nDose schwimmt, wenn sie leichter ist als gleich viel Wasser.\nSo schwer bei gleicher Größe heißt: Dichte.\n\nSalzwasser ist bei gleicher Menge schwerer als Leitungswasser.\nDarum trägt es mehr.\n\nDose Z: schwerer als die kleine, leichter als die große Wasserdose: schwimmt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das Ei in der Mitte",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Mathekonferenz"
+   ],
+   "tz": [
+    5
+   ],
+   "lehrer": "Gibt einer Gruppe einen Becher Salzwasser mit Ei und eine Kanne Leitungswasser: „Könnt ihr erreichen, dass das Ei in der Mitte schwebt?“\nRät: „Gießt langsam dazu und rührt sachte.“\nFragt: „Was ist jetzt gleich schwer?“",
+   "kinder": "Gießen löffelweise Leitungswasser dazu und beobachten das Ei.\nSagen: „Wenn es schwebt, ist gleich viel Flüssigkeit so schwer wie das Ei.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Ei, 1 Becher Salzwasser, 1 Kanne Wasser, 1 Löffel"
+    }
+   ],
+   "kommentar": "Das Schweben ist der dritte Fall der Regel und verlangt feines Verdünnen. Es lohnt sich für schnelle Gruppen. Genaues Schweben gelingt selten, ein langsames Sinken genügt als Gesprächsanlass."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder haben Flaschen, Bälle und Steine ins Wasser fallen sehen und oft die Regel „schwer sinkt“ erlebt. Sie kennen Küchenwaagen und Grammangaben aus der Küche und dem Rechnen. Vom Urlaub am Meer wissen manche, dass man dort leichter oben bleibt.",
+   "zukunft": "In der Sekundarstufe wird Dichte als Masse je Volumen berechnet, und der Auftrieb wird als Kraft beschrieben. Wer schon „gleich viel“ als Vergleichsgröße mitbringt, kann Formeln sinnvoll füllen. Die Arbeitsweise Vorhersagen, Messen, Prüfen trägt durch alle Sachfächer.",
+   "struktur": "Ob etwas schwimmt, hängt vom Verhältnis zweier Gewichte bei gleicher Größe ab: dem des Körpers und dem der Flüssigkeit. Ändert man die Dose, ändert sich das eine, ändert man das Wasser mit Salz, das andere. Die große Dose zeigt, dass gleiche Größe zur Regel gehört.",
+   "exemplar": "Die Dosen stehen für alle Körper, deren Inhalt man nicht sieht, vom Schiff bis zur Flaschenpost. Weil Form und Hülle gleich sind, bleibt nur das Gewicht zu vergleichen, und die Beziehung Dichte wird an wenigen Fällen beispielhaft erfahrbar.",
+   "zugang": "Die gleich aussehenden Dosen fordern zum Raten heraus und zeigen, dass Aussehen nichts sagt. Eine Waage macht Unsichtbares messbar. Das Ei, das sinkt und dann oben bleibt, ohne sich zu ändern, ist eine überraschende Frage nach dem Wasser.",
+   "bildung": "Die Kinder erfahren, dass man Naturvorgänge durch Messen vorhersagen kann und eine Regel so lange gilt, wie sie jeden neuen Fall besteht. Sie erleben sich als Forschende, die ihren ersten Tipp ohne Gesichtsverlust berichtigen und im Team mit Gründen streiten.",
+   "reduktion": "Die Dichte wird nicht berechnet, sondern als Vergleich mit gleich viel Wasser gefasst. Die Wand der Dose wird vernachlässigt, weil die Wasserdose als Vergleich dieselbe Hülle hat. Die Auftriebskraft wird nicht erklärt. Dass die Regel bei hohlen Körpern über die mittlere Dichte gilt, wird nur beim Stahlschiff angedeutet.",
+   "lernaufgabe": "„Sagt voraus, welche Dose sinkt, bevor sie nass wird, und begründet es.“ Die Kinder müssen entscheiden, was sie messen, womit sie vergleichen und wann ihr Grund trägt. Die große Dose verlangt, die eigene Regel zu verbessern, statt sie nur anzuwenden.",
+   "methodik": "Erst tippen, dann wiegen, dann testen: So wird der Nutzen der Messung erlebt. Alle Gruppen haben eigene Dosen, damit kein Warten entsteht, die Überraschungsdosen prüft dagegen die ganze Klasse gemeinsam, weil eine Dose genügt und das Begründen vor allen lohnt. Das Ei folgt erst, wenn die Regel steht.",
+   "diff": "Alle tippen, vergleichen und wenden die Regel an. Basis nutzt die Balkenwaage und ein Satzgerüst, Erweitert wiegt in Gramm, rechnet Unterschiede und erklärt Meer und Stahlschiff. Entschieden wird beim ersten Wiegen: Wer die Waage sicher abliest und null stellt, arbeitet mit Gramm.",
+   "schwierig": "Kinder vergleichen Dose Z mit der kleinen Wasserdose: nach der Größe fragen und die große Dose danebenstellen. Sie meinen, das Ei werde im Salzwasser leichter: beide Eigewichte wiegen lassen und auf die Becher zeigen. Die Wasserdose sinkt wegen Luftblasen oder Füllung: vorher testen und Ergebnis als knapp besprechen.",
+   "momente": "Beim zweiten Tippen zeigt sich, ob eine Zahl die Meinung ändert. Beim Formulieren der Regel wird hörbar, ob ein Kind „gleich viel“ mitdenkt. An Dose Z ist zu beobachten, welche Wasserdose es wählt. Die Zettel am Ende zeigen, ob die Regel ohne Versuch angewendet wird."
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Anfassen an sechs gleich großen Dosen mit einem Grund eine Vorhersage zum Schwimmen und Sinken aufstellen.",
+   "Der Schüler kann mit Küchenwaage oder Balkenwaage genau jede Dose mit der Wasserdose vergleichen.",
+   "Der Schüler kann an den gewogenen Dosen in einem Wenn-dann-Satz eine Regel zum Schwimmen und Sinken formulieren.",
+   "Der Schüler kann an der großen Überraschungsdose mit dem Vergleich zur gleich großen Wasserdose die Vorhersage begründen.",
+   "Der Schüler kann am Ei in Salzwasser und Leitungswasser mit den Gewichten der beiden Becher erklären, warum das Ei im Salzwasser oben bleibt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Vorhersage- und Messblatt",
+   "s": {
+    "titel": "Erst wiegen, dann wetten",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Unsere sechs Dosen",
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "zellen": [
+      [
+       "Dose",
+       "1. Tipp ohne Anfassen",
+       "Gramm oder leichter / schwerer als die Wasserdose",
+       "2. Tipp",
+       "Ergebnis"
+      ],
+      [
+       "Watte",
+       "",
+       "",
+       "",
+       "[schwimmt]"
+      ],
+      [
+       "Styropor",
+       "",
+       "",
+       "",
+       "[schwimmt]"
+      ],
+      [
+       "Reis",
+       "",
+       "",
+       "",
+       "[schwimmt]"
+      ],
+      [
+       "Sand",
+       "",
+       "",
+       "",
+       "[sinkt]"
+      ],
+      [
+       "Münzen",
+       "",
+       "",
+       "",
+       "[sinkt]"
+      ],
+      [
+       "Wasser",
+       "",
+       "",
+       "",
+       "[schwimmt knapp]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 5,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Unsere Regel: Wann sinkt eine Dose?",
+     "loesung": "Eine Dose sinkt, wenn sie schwerer ist als gleich viel Wasser. Ist sie leichter, schwimmt sie.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Turnier mit Überraschungsdosen",
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "zellen": [
+      [
+       "Dose",
+       "Gramm",
+       "Gleich große Wasserdose in Gramm",
+       "Unser Tipp und Grund",
+       "Ergebnis"
+      ],
+      [
+       "X",
+       "",
+       "",
+       "",
+       "[schwimmt]"
+      ],
+      [
+       "Y",
+       "",
+       "",
+       "",
+       "[sinkt]"
+      ],
+      [
+       "Z (groß)",
+       "",
+       "",
+       "",
+       "[schwimmt]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 5,
+     "kopf": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "text": "Das Ei",
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "zellen": [
+      [
+       "Je 250 ml",
+       "Gewicht in g",
+       "Tipp für das Ei",
+       "Ergebnis"
+      ],
+      [
+       "Leitungswasser",
+       "",
+       "",
+       "[sinkt]"
+      ],
+      [
+       "Salzwasser",
+       "",
+       "",
+       "[schwimmt]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Erkläre mit unserer Regel: Warum bleibt das Ei im Salzwasser oben?",
+     "loesung": "Gleich viel Salzwasser ist schwerer als Leitungswasser. Das Ei ist jetzt leichter als gleich viel Flüssigkeit.",
+     "niveau": 2,
+     "z": 6,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum schwimmt man im Meer leichter? Warum sinkt ein Schiff aus Stahl nicht?",
+     "loesung": "Meerwasser ist salzig und darum dichter. Ein Stahlschiff ist hohl: Mit der Luft darin ist es leichter als gleich viel Wasser.",
+     "niveau": 3,
+     "z": 9,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "So sicher bin ich mit unserer Regel:",
+     "art": "ampel",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

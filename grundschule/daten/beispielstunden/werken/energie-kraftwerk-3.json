@@ -1,0 +1,492 @@
+{
+ "thema": "werken/energie-kraftwerk",
+ "titel": "Kurbeln oder Stecker? Wir probieren aus, was Kraft braucht",
+ "kurz": "Die Kinder probieren Handgeräte aus, legen zu jedem das passende Steckdosengerät und üben, was an Stecker und Steckdose nur Erwachsene tun.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Einfache Geräte erproben und beschreiben, ob sie mit Muskelkraft oder mit Strom arbeiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-11",
+    "t": "die Aufgabe und Einsatzmöglichkeiten einfacher technischer Realobjekte beschreiben"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welche Geräte meine Kraft brauchen und welche Strom.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den vier Probierplätzen",
+     "mass": "mit eigenen Worten oder durch Vormachen",
+     "inhalt": "bei Handgeräten den Einsatz der eigenen Muskeln",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den Arm, der gearbeitet hat",
+     "erw": "mit einem Satz: „Ich drehe, dann rührt der Besen.“"
+    },
+    "daw": "erkundenT"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den zwölf Gerätekarten",
+     "mass": "richtig",
+     "inhalt": "Handgeräte und Steckdosengeräte mit gleicher Aufgabe",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Geräten, die vorher ausprobiert wurden",
+     "erw": "mit den Paaren, die niemand in der Hand hatte, und einem selbst gefundenen Paar"
+    },
+    "daw": "erkundenT"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Stopp-Spiel",
+     "mass": "sicher",
+     "inhalt": "durch gekreuzte Arme",
+     "op": "zeigen",
+     "nach": "was an Stecker, Kabel und Steckdose nichts für Kinder ist"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "nach dem Vorbild der Lehrkraft bei Stecker und Steckdose",
+     "erw": "und dazu sagen, wen man dann holt"
+    },
+    "daw": "praesentierenT"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Abschlusskreis",
+     "mass": "mit einem eigenen Satz",
+     "inhalt": "eine Arbeit ohne Strom",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Gerät in der Hand oder auf der Karte",
+     "erw": "und sagen, was man dafür selbst tun muss"
+    },
+    "daw": "praesentierenT"
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Fühlsack",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt zwei Stoffbeutel mit je einem Schneebesen in den Kreis: „Fühle, aber verrate nichts.“\nHolt einen Schneebesen heraus und legt die Karte „Mixer“ daneben.\nFragt: „Beide können rühren. Wer von beiden macht dich müde?“\nZeigt die zwei Zeichenkarten: „Die Hand heißt: Meine Muskeln arbeiten. Der Stecker heißt: Es braucht Strom.“",
+    "kinder": "Fühlen reihum und behalten ihre Idee für sich.\nRaten: „Ein Besen zum Rühren!“\nAntworten: „Der Schneebesen, da muss ich selbst drehen.“\nSprechen die zwei Zeichen mit Bewegung nach: Arm anspannen, Stecker in die Luft zeigen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Stoffbeutel mit je 1 Schneebesen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Karte „Mixer“"
+     }
+    ],
+    "kommentar": "Der Vergleich von zwei Geräten mit derselben Aufgabe lenkt den Blick auf die Frage, wer arbeitet."
+   },
+   {
+    "phase": "Ausprobieren mit den Händen",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt jeden Platz kurz vor: Schaum rühren, Schnipsel fegen, nassen Lappen auswringen und aufhängen, Stift spitzen.\nTeilt 8 Dreiergruppen ein. Jeden Platz gibt es zweimal.\nSagt: „Ein Kind arbeitet, zwei zählen langsam bis 10. Dann ist das nächste dran.“\nSchlägt alle 2 Minuten den Gong und zeigt mit dem Arm, wohin es weitergeht.\nFragt an den Plätzen: „Was musst du tun, damit etwas passiert? Was merkt dein Arm?“\nSchließt mit der Frage: „Zeigt mir: Wo hat euer Arm am meisten gearbeitet?“",
+    "kinder": "Schauen beim Vormachen zu.\nGehen zu dritt an ihren ersten Platz.\nDrehen, fegen, wringen und spitzen abwechselnd und zählen für die anderen.\nWechseln beim Gong im Kreis.\nSagen zum Beispiel: „Ich muss fest drehen. Wenn ich aufhöre, hört der Besen auch auf.“\nZeigen am Schluss auf den Platz, an dem es am anstrengendsten war.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Rührbesen mit Handkurbel, 2 Handfeger mit Schaufel, 2 kurze Leinen mit Klammern, 2 Handspitzer"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong"
+     }
+    ],
+    "kommentar": "Jedes Kind spürt die Anstrengung selbst. Das Zählen begrenzt die Zeit am Gerät und hält die beiden Wartenden beschäftigt.",
+    "auftrag": [
+     "11 Minuten",
+     "Probiere jedes Gerät aus und spüre, was dein Arm tut.",
+     "Zu dritt, abwechselnd",
+     "Vormachen der Lehrkraft, Zählen bis 10",
+     "Fertig, wenn ihr an vier Plätzen wart.",
+     "Arm zeigen: Wo war es anstrengend?",
+     "Vier Probierplätze"
+    ]
+   },
+   {
+    "phase": "Paare finden und vorspielen",
+    "min": 11,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt zwei Reifen in die Mitte, in jeden eine Zeichenkarte.\nGibt jedem Zweierpaar eine Gerätekarte: „Sucht das Paar, dessen Gerät dasselbe schafft wie eures.“\nRuft die sechs Vierergruppen nacheinander auf: „Spielt vor. Erst mit der Hand, dann mit Strom. Sprecht nicht, macht nur Geräusche.“\nLässt raten und die Karten in die Reifen legen.\nFragt bei jedem Paar: „Was ist gleich? Was ist anders?“",
+    "kinder": "Schauen ihre Karte an und suchen im Raum das passende Paar.\nSetzen sich zu viert.\nZwei spielen das Handgerät, zwei das Steckdosengerät und summen dazu.\nRaten und legen die Karten in die Reifen.\nSagen: „Beide machen sauber. Der Staubsauger braucht Strom.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gerätekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Gymnastikreifen"
+     }
+    ],
+    "kommentar": "Beim Vorspielen wird der Unterschied im Körper sichtbar: Das eine Kind arbeitet, das andere summt und wartet.",
+    "auftrag": [
+     "11 Minuten",
+     "Findet das passende Paar und spielt euer Gerät vor.",
+     "Zu zweit, dann zu viert",
+     "Bild auf der Karte, Hilfe durch die Lehrkraft",
+     "Fertig, wenn eure Karten in den Reifen liegen.",
+     "Die Klasse rät und prüft",
+     "Geräte-Paare"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt Karten mit Geräten vom Ausprobieren und ihre Partner: Schneebesen, Mixer, Handfeger, Staubsauger, Leine, Trockner, Handspitzer, E-Spitzer."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt Fächer, Ventilator, Handpresse oder Saftpresse. Wer fertig ist, flüstert sich ein eigenes Paar aus und spielt es als Zugabe."
+     }
+    ]
+   },
+   {
+    "phase": "Stopp-Spiel: Stecker und Steckdose",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt auf eine Steckdose, ohne sie zu berühren: „Hier kommt der Strom heraus. Er kann dich töten. Stecker und Steckdose sind für Erwachsene.“\nErklärt: „Darfst du das selbst, tippst du dir auf die Schulter. Ist das nichts für dich, kreuzt du die Arme.“\nLiest die Sätze der Liste „Stopp-Spiel“ vor.\nFragt nach jedem gekreuzten Arm: „Was machst du stattdessen?“",
+    "kinder": "Stehen am Platz und hören zu.\nTippen auf die Schulter oder kreuzen die Arme.\nAntworten: „Ich hole Mama, Papa oder die Lehrerin.“\nMelden sich, wenn sie etwas nicht sicher wissen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stopp-Spiel"
+     }
+    ],
+    "kommentar": "Die Regel wird als feste Bewegung geübt und nicht nur gehört. Fehler im Spiel werden sofort und ohne Bloßstellen geklärt."
+   },
+   {
+    "phase": "Reflexion: Das geht auch ohne Strom",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die sauberen Geräte vom Ausprobieren zu den Karten in die Reifen: „Unser Museum ist fertig.“\nBittet reihum: „Sage eine Arbeit, die auch ohne Strom geht.“\nFragt: „Warum nimmt man manchmal trotzdem den Stecker?“\nDaumenprobe: „Ich weiß, wer an die Steckdose geht.“",
+    "kinder": "Schauen die Ausstellung an.\nSagen reihum einen Satz, zum Beispiel: „Wäsche trocknet auch auf der Leine.“\nVermuten: „Es geht schneller“ und „Man wird nicht so müde.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Geräte, Karten und Reifen als Ausstellung"
+     }
+    ],
+    "kommentar": "Jedes Kind nennt ein eigenes Beispiel. So zeigt sich, wer den Gedanken auf ein Gerät übertragen kann."
+   }
+  ],
+  "material": "2 Rührbesen mit Handkurbel, 2 tiefe Schüsseln mit Wasser und je 1 Tropfen Spülmittel\n2 Handfeger mit Kehrschaufel, Papierschnipsel\n2 Schüsseln mit je 1 nassen Lappen, 2 kurze Leinen mit 4 Klammern\n2 Handspitzer mit Dose, 6 Bleistifte\n2 Stoffbeutel mit je 1 Schneebesen, 2 Gymnastikreifen, Gong, 4 Handtücher",
+  "notizen": "Plan B\n– Geräte fehlen: Fächer, Handpresse oder Stempel als Probierplatz nehmen.\n– Zeit knapp: Nur drei Gruppen vorspielen lassen, die anderen legen ihre Karten direkt.\n\nErwartete Ergebnisse\n– Paare: Schneebesen und Mixer, Handfeger und Staubsauger, Leine und Trockner, Handspitzer und E-Spitzer, Fächer und Ventilator, Handpresse und Saftpresse.\n\nSicherheit\n– Kein Gerät mit Stecker und kein Kabel in Kinderhand. Elektrische Geräte gibt es nur als Bild.\n– Wasserpfützen sofort wischen. Spitzer mit geschlossener Dose.\n\nOrganisation\n– Vor dem Lauf zwischen den Plätzen klare Laufrichtung zeigen.",
+  "sachanalyse": "Geräte und Netzstrom\n– Netzstrom mit 230 Volt kann einen Menschen töten [[suvast]]\n– Private Haushalte sind an das Niederspannungsnetz mit 230 oder 400 Volt angeschlossen [[bmwenetz]]\n– Die Handreichung sieht vor dem Arbeiten mit Strom eine Belehrung über Schutzmaßnahmen vor und lässt nur die Schülerstromversorgung zu [[swk 20]]\nStrom sparen\n– Wer Wäsche an der Luft trocknen lässt, spart Strom [[vzgeld]]\n– Wird ein Gerät nicht gebraucht, kann man seinen Stecker ziehen [[vzgeld]]\n– Ein Gerät im Stand-by ist nicht ganz aus und verbraucht weiter Strom [[vzstrom]]\nWas etwas antreibt\n– Bei einer Windenergieanlage ist der Wind der Antrieb [[uiuerz]]\n– Im Kraftwerk mit Verbrennung treibt Dampf eine Turbine an [[uiuerz]]",
+  "lernvoraussetzungen": "Die Kinder kennen viele Haushaltsgeräte aus dem Alltag, haben aber selten darauf geachtet, was sie antreibt. Lesen ist nicht nötig. Zählen bis 10 gelingt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Geräte aus dem Haushalt wiedererkennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "in einer Dreiergruppe abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Tätigkeit mit dem Körper vorspielen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Strom kommt nur aus der Steckdose, Batterien haben damit nichts zu tun."
+    },
+    {
+     "t": "Ein Gerät ohne Kabel braucht keinen Strom."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bekannte Gerätepaare für Kinder, die noch Sicherheit brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Unbekannte Paare und eigene Beispiele für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Gerätenamen beim Handeln vorsprechen und wiederholen",
+     "art": "sprache"
+    },
+    {
+     "t": "Probierplätze vor der Stunde aufbauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an den vier Probierplätzen mit eigenen Worten oder durch Vormachen bei Handgeräten den Einsatz der eigenen Muskeln beschreiben.",
+   "Die Schülerinnen und Schüler können mit den zwölf Gerätekarten richtig Handgeräte und Steckdosengeräte mit gleicher Aufgabe zuordnen.",
+   "Die Schülerinnen und Schüler können im Stopp-Spiel sicher durch gekreuzte Arme zeigen, was an Stecker, Kabel und Steckdose nichts für Kinder ist.",
+   "Die Schülerinnen und Schüler können im Abschlusskreis mit einem eigenen Satz eine Arbeit ohne Strom nennen."
+  ],
+  "vorher": [
+   {
+    "t": "Rührbesen mit Handkurbel, Handfeger, Leinen und Spitzer sammeln (Aushang an die Eltern)",
+    "tage": 14
+   },
+   {
+    "t": "Zeichenkarten und Gerätekarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Jedes Gerät selbst testen: Macht der Rührbesen mit Kurbel in 10 Umdrehungen Schaum?",
+    "tage": 1
+   },
+   {
+    "t": "Acht Probierplätze aufbauen, je Gerät zwei",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zwei Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Hand",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M38 86V62L20 46q-6-9 2-11t16 10V16q0-7 6-7t6 7v24V9q0-7 6-7t6 7v31V14q0-7 6-7t6 7v30V26q0-7 6-7t6 7v32q0 20-14 28z' fill='#fde68a'/></svg>"
+     },
+     {
+      "v": "Stecker",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 76q20 12 30-8t18-22'/><path d='M46 24l30 30 14-10q8-16-6-30t-28-4z' fill='#94a3b8'/><path d='M76 16l18-14M90 30l18-14' stroke-width='7'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gerätekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Schneebesen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 82L42 50' stroke-width='9'/><path d='M42 50C50 12 104 2 112 8S108 70 70 58Q52 52 42 50ZM42 50C62 30 92 14 112 8M42 50C74 46 98 30 112 8'/></svg>"
+     },
+     {
+      "v": "Mixer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='20' y='8' width='62' height='34' rx='14' fill='#cbd5e1'/><path d='M34 8q17-10 36 0'/><path d='M38 42v22M62 42v22'/><ellipse cx='38' cy='72' rx='9' ry='11'/><ellipse cx='62' cy='72' rx='9' ry='11'/><path d='M82 28q14 2 14 14t10 12'/><rect x='102' y='48' width='13' height='12' rx='2' fill='#1e2633'/><path d='M115 51h7M115 57h7'/></svg>"
+     },
+     {
+      "v": "Handfeger",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 14L56 36' stroke-width='10'/><rect x='50' y='30' width='46' height='18' rx='6' transform='rotate(22 73 39)' fill='#c98a4b'/><path d='M55 50l-10 26M66 54l-8 28M77 59l-6 28M88 63l-3 24M96 66l2 20'/><path d='M8 82h6M22 76h5M28 86h6'/></svg>"
+     },
+     {
+      "v": "Staubsauger",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='74' cy='60' rx='30' ry='20' fill='#e0523a'/><circle cx='62' cy='80' r='7' fill='#1e2633'/><circle cx='92' cy='78' r='7' fill='#1e2633'/><path d='M48 52C28 40 36 8 18 14L12 66' stroke-width='5'/><path d='M3 68h26v10H3z' fill='#cbd5e1'/><path d='M100 52q18-6 12-28'/><rect x='104' y='10' width='13' height='13' fill='#1e2633'/><path d='M107 10V3M114 10V3'/></svg>"
+     },
+     {
+      "v": "Leine",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 88V8M112 88V8M8 18Q60 32 112 18'/><path d='M24 23l-8 12 8 5 3-4v28h24V38l4 4 8-6-10-12q-9 7-18 0z' fill='#fde68a'/><path d='M72 26h14v30l8 8-8 8-14-12z' fill='#93c5fd'/><path d='M30 18v10M46 20v10M76 20v10M84 20v10' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "Trockner",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='18' y='6' width='68' height='78' rx='5' fill='#f1f5f9'/><path d='M18 24h68'/><circle cx='30' cy='15' r='3'/><circle cx='42' cy='15' r='3'/><circle cx='52' cy='54' r='22' fill='#cbd5e1'/><path d='M40 56q6-10 12 0t12 0'/><path d='M86 42q14 2 14 14t10 12'/><rect x='106' y='62' width='13' height='12' rx='2' fill='#1e2633'/><path d='M119 65h7M119 71h7'/></svg>"
+     },
+     {
+      "v": "Handspitzer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 30h46l8 40H20z' fill='#cbd5e1'/><circle cx='52' cy='50' r='8' fill='#1e2633'/><path d='M58 44L96 12l10 10-40 30z' fill='#fde68a'/><path d='M58 44l8 8-12 3z' fill='#c98a4b'/><path d='M22 16q14-12 30-2M46 8l6 6-8 3'/></svg>"
+     },
+     {
+      "v": "E-Spitzer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='22' y='34' width='60' height='50' rx='10' fill='#93c5fd'/><circle cx='52' cy='50' r='8' fill='#1e2633'/><path d='M46 48V6h12v42' fill='#fde68a'/><path d='M32 72h40'/><path d='M82 46q14 2 14 14t10 12'/><rect x='102' y='66' width='13' height='12' rx='2' fill='#1e2633'/><path d='M115 69h7M115 75h7'/></svg>"
+     },
+     {
+      "v": "Fächer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 82L8 36Q60-18 112 36Z' fill='#fde68a'/><path d='M60 82L28 18M60 82L60 9M60 82L92 18'/><circle cx='60' cy='82' r='5' fill='#1e2633'/></svg>"
+     },
+     {
+      "v": "Ventilator",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='48' cy='34' r='30'/><path d='M48 34c-4-30 24-24 0 0 28-10 22 22 0 0 6 28-30 22 0 0-30 8-26-22 0 0' fill='#93c5fd'/><circle cx='48' cy='34' r='5' fill='#1e2633'/><path d='M48 64v18M26 84h46' stroke-width='5'/><path d='M62 50q14 2 14 14t10 12'/><rect x='82' y='70' width='13' height='12' rx='2' fill='#1e2633'/><path d='M95 73h7M95 79h7'/></svg>"
+     },
+     {
+      "v": "Handpresse",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 56h76l-8 24H30z' fill='#cbd5e1'/><path d='M38 56q4-26 22-30 18 4 22 30z' fill='#e2e8f0'/><path d='M60 26v30M48 34l4 22M72 34l-4 22'/><path d='M34 22a26 16 0 0152 0z' fill='#fbbf24' transform='translate(0 -2)'/><path d='M94 14q14 10 6 26M100 40l-6-6M100 40l5-8'/></svg>"
+     },
+     {
+      "v": "Saftpresse",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='#1e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M24 44h54l-6 40H30z' fill='#cbd5e1'/><path d='M20 44h62'/><path d='M36 44q3-20 15-24 12 4 15 24z' fill='#fbbf24'/><path d='M51 20v24'/><circle cx='51' cy='66' r='6' fill='#1e2633'/><path d='M76 48q14 2 14 14t10 12'/><rect x='96' y='68' width='13' height='12' rx='2' fill='#1e2633'/><path d='M109 71h7M109 77h7'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Stopp-Spiel",
+    "art": "text",
+    "text": "Schulter tippen = Das darf ich. Arme kreuzen = Das ist nichts für mich.\n1. Mit dem Schneebesen rühren. (Schulter)\n2. Den Stecker vom Mixer in die Steckdose stecken. (Arme)\n3. Den Boden mit dem Handfeger fegen. (Schulter)\n4. Den Stecker aus der Steckdose ziehen. (Arme)\n5. Etwas in die Steckdose stecken, zum Beispiel einen Stift. (Arme, das darf niemand)\n6. Ein kaputtes Kabel anfassen. (Arme, sofort Bescheid sagen)\n7. Einen Socken auf die Leine hängen. (Schulter)\n8. Den Föhn anfassen, wenn die Hände nass sind. (Arme, das darf niemand)\n9. Einen Bleistift mit dem Handspitzer spitzen. (Schulter)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Strom ist weg",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Rollenspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Stellt euch vor, heute gibt es keinen Strom.“\nRuft nacheinander Aufgaben: „Ihr wollt nasse Haare trocknen. Ihr wollt Saft. Euch ist warm. Ihr wollt Schnipsel wegmachen.“\nFragt nach jeder: „Was nimmst du? Wer arbeitet jetzt?“",
+   "kinder": "Spielen vor: rubbeln mit dem Handtuch, pressen, fächeln, fegen.\nSagen zum Beispiel: „Ich nehme den Fächer. Mein Arm arbeitet.“",
+   "medien": [],
+   "kommentar": "Die Aufgabe bleibt, nur der Antrieb wechselt. Das lohnt sich, wenn das Stopp-Spiel schnell geht, und hilft vor allem Kindern, die beim Vorspielen nur geraten haben. Für das Stundenziel ist es nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Schneebesen und Mixer lösen dieselbe Aufgabe mit verschiedenem Antrieb. An solchen Paaren lässt sich für jedes Gerät fragen, was es tut und wer oder was dabei arbeitet. Die Frage gilt ebenso für Roller und E-Roller oder Handsäge und Motorsäge.",
+   "gegenwart": "Zu Hause erleben die Kinder vor allem Geräte, die man nur einschaltet. Dass Rühren, Saugen oder Trocknen Arbeit ist, merken sie dabei nicht. Kurbel, Besen und Wäscheleine kennen manche nur vom Zusehen.",
+   "zukunft": "Wer weiß, dass etwas antreiben muss, kann später fragen, woher der Strom kommt und warum man ihn nicht verschwenden soll. Die Regel an Stecker und Steckdose ist eine Grundlage für jedes spätere Arbeiten mit Batterie und Stromkreis.",
+   "struktur": "Jedes Gerät hat eine Aufgabe und einen Antrieb. Die Aufgabe verbindet zwei Karten zu einem Paar, der Antrieb trennt sie in die beiden Reifen. Beim Handgerät hört die Wirkung auf, sobald die Hand aufhört. Beim Steckdosengerät übernimmt der Strom diese Arbeit.",
+   "zugang": "Der verdeckte Schneebesen weckt die Neugier, die Frage „Wer macht dich müde?“ kann jedes Kind aus dem eigenen Körper beantworten. Anschaulich wird der Unterschied beim Selbermachen und beim Vorspielen. Lesen muss niemand, alle Karten haben Zeichnungen.",
+   "reduktion": "Unterschieden werden nur „meine Muskeln“ und „Strom aus der Steckdose“. Akku und Batterie bleiben weg und werden auf Nachfrage als gespeicherter Strom erklärt. Andere Antriebe wie Wind oder Wasser kommen nicht vor. Die Stecker-Regel ist bewusst strenger als der Alltag: ganz für Erwachsene.",
+   "methodik": "Erst wird mit echten Handgeräten gearbeitet, dann kommen die Karten, damit „Muskelkraft“ eine gespürte Erfahrung ist. Elektrische Geräte erscheinen nur als Bild, aus Sicherheit. Ein Arbeitsblatt zum Verbinden läge nahe, ließe aber weder Handeln noch Sprechen zu.",
+   "diff": "Alle probieren, spielen vor und zeigen die Stopp-Geste. Basis bekommt Karten zu Geräten, die vorher in der Hand waren, und darf zeigen statt sprechen. Erweitert bekommt die unbekannten Paare und erfindet ein eigenes. Die Zuteilung richtet sich danach, wer beim Ausprobieren schon in Sätzen erzählt hat.",
+   "schwierig": "Ein Kind findet sein Partnerpaar nicht: die Aufgabe vormachen lassen und fragen, wer dasselbe tut. Kinder halten Kurbel oder Akku für Strom: auf den Stecker zeigen und fragen, wer arbeitet. Beim Stopp-Spiel wird nur nachgemacht: eine kurze Pause vor der Geste lassen und erst auf ein Zeichen zeigen."
+  }
+ },
+ "blaetter": []
+}

@@ -1,0 +1,740 @@
+{
+ "thema": "sachunterricht/hebel",
+ "titel": "Eine Scheibe besiegt zwei: die Wippen-Knobelei",
+ "kurz": "Die Kinder vermuten und prüfen an einer Lineal-Wippe, welche Seite sinkt, und erfinden Wippenrätsel für ihre Nachbarn.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit Vermutungen und Versuchen an der Wippe unter Anleitung untersuchen, wann eine Seite sinkt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wann die leichtere Seite der Wippe gewinnt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Lineal-Wippe",
+     "mass": "vor jedem Versuch",
+     "inhalt": "eine Vermutung zur sinkenden Seite",
+     "op": "nennen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf „links“, „rechts“ oder „gerade“",
+     "erw": "mit einem Grund, der Anzahl oder Platz nennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Lineal-Wippe",
+     "mass": "sorgfältig",
+     "inhalt": "die Vermutungen zu fünf Aufgaben",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Aufgaben zur sinkenden Seite und höchstens drei Scheiben",
+     "erw": "mit allen fünf Aufgaben und der Zusatzaufgabe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Wippenblatt",
+     "mass": "lösbar",
+     "inhalt": "ein eigenes Wippenrätsel",
+     "op": "erfinden"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Welche Seite geht runter?“",
+     "erw": "mit der Frage „Wohin muss die andere Seite?“ und zwei Lösungen bei der Zusatzaufgabe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Bild vom kleinen und großen Kind",
+     "mass": "mit den Wörtern „weiter von der Mitte“",
+     "inhalt": "das Ergebnis der Wippen-Knobelei",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das kleine Kind sitzt …“",
+     "erw": "mit dem Zusammenspiel von Gewicht und Platz an einem eigenen Beispiel"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Kann das sein?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt das Wippenbild an die Tafel: Ein kleines Kind sitzt unten, ein großes oben. Wartet.\nFragt: „Kann das sein?“ Lässt erst zu zweit flüstern, dann berichten.\nHält die Vermutungen fest und schreibt die Forscherfrage: Wann gewinnt das kleine Kind?",
+    "kinder": "Schauen und äußern sich: „Nein, der Große ist schwerer“, „Doch, wenn er vorn sitzt.“\nErzählen vom Spielplatz, zum Beispiel: „Ich musste nach vorn rutschen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wippenbild"
+     }
+    ],
+    "kommentar": "Das Bild widerspricht der Erwartung „schwer geht immer runter“. Die Wippe kennen viele, die Frage nach dem Platz stellt sich erst hier."
+   },
+   {
+    "phase": "Die Tischwippe kennenlernen",
+    "min": 7,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt die Wippe: Bleistift festgeklebt, Lineal mit der Mitte darauf, vier Plätze auf jeder Seite, gezählt von der Mitte aus.\nMacht den Ablauf mit den vier Ablaufkarten vor: „Ein Kind hält beide Enden fest. Das andere legt. Dann sagt jeder eine Vermutung. Erst dann loslassen.“\nLässt jedes Paar zuerst je eine Scheibe auf Platz 2 legen: „Was passiert?“",
+    "kinder": "Holen die Wippe und legen das leere Lineal so auf, dass es liegen bleibt.\nÜben Halten, Legen, Vermuten, Loslassen.\nSehen: Mit gleich viel auf gleichen Plätzen bleibt die Wippe gerade.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar Lineal-Wippe und 8 Scheiben"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ablaufkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Platzstreifen"
+     }
+    ],
+    "kommentar": "Die feste Reihenfolge verhindert, dass nur herumprobiert wird. Beim ersten Versuch erfahren alle, was „gerade“ heißt."
+   },
+   {
+    "phase": "Knobeln: Welcher Platz gewinnt?",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Liest die erste Aufgabe mit den Kindern und stellt dann frei.\nGeht herum und fragt: „Was hast du vermutet? Was ist passiert?“\nVerweist Paare, die fertig sind, auf Aufgabe 3: zwei verschiedene Lösungen finden.\nLässt wackelige Wippen neu ausrichten: erst leer prüfen.",
+    "kinder": "Legen die Aufgaben aus dem Blatt nach, sagen ihre Vermutung und kreuzen sie an oder schreiben die Platznummer.\nLassen los, prüfen und tragen das Ergebnis ein.\nTauschen bei jeder Aufgabe Halter und Leger.\nSchnelle Paare suchen zwei Lösungen mit anderen Plätzen oder Stapeln.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar Wippe und 8 Scheiben"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ablaufkarten"
+     }
+    ],
+    "kommentar": "Die Aufgaben wachsen von gleich viel auf gleichem Platz zu einer Scheibe gegen zwei oder drei. So wird sichtbar, dass der Platz zählt, ohne dass gerechnet werden muss.",
+    "auftrag": [
+     "14 Minuten",
+     "Vermutet, legt und prüft die Aufgaben 1 und 2.",
+     "Zu zweit: Halter und Leger",
+     "Wippe, Ablauf an der Tafel, Lehrkraft",
+     "Fertig, wenn bei jeder Aufgabe das Ergebnis steht.",
+     "Vergleicht mit dem Nachbarpaar",
+     "Blatt „Wippen-Knobelei“, Seite 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen Aufgabe 1 mit höchstens drei Scheiben nach, zeigen ihre Vermutung und kreuzen an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Lösen Aufgabe 1 und 2 und suchen in Aufgabe 3 zwei verschiedene Lösungen."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Wippenrätsel",
+    "min": 10,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt an der Tafel ein Beispiel: links 2 Scheiben auf Platz 1, rechts 1 Scheibe auf Platz 2. „Welche Frage kann man dazu stellen?“\nLässt jedes Paar ein Rätsel legen, prüfen und ins Blatt zeichnen.\nGibt das Zeichen zum Tauschen: Das Nachbarpaar vermutet und legt nach.",
+    "kinder": "Erfinden ein Rätsel, probieren es selbst aus und zeichnen die Scheiben als Kreise in die Wippe.\nLassen das Nachbarpaar raten und prüfen gemeinsam.\nSagen, ob das Rätsel schwer war und warum.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar Wippe und 8 Scheiben"
+     }
+    ],
+    "kommentar": "Wer ein Rätsel stellt, muss die Lösung selbst geprüft haben. Das Nachbarpaar liefert eine echte Rückmeldung.",
+    "auftrag": [
+     "10 Minuten",
+     "Erfindet ein Wippenrätsel für eure Nachbarn.",
+     "Zu zweit, dann mit dem Nachbarpaar",
+     "Beispiel an der Tafel",
+     "Fertig, wenn Rätsel gezeichnet und von den Nachbarn geprüft ist.",
+     "Nachbarpaar legt nach",
+     "Blatt „Wippen-Knobelei“, Seite 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fragen: „Welche Seite geht runter?“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fragen: „Wohin muss die Scheibe, damit die Wippe gerade bleibt?“"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wann gewinnt das kleine Kind?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt wieder das Bild: „Wann gewinnt das kleine Kind?“\nLässt ein Paar unter der Dokumentenkamera zeigen, wie eine Scheibe gegen zwei gewinnt.\nSchreibt den Satz aus dem Tafelbild an.\nDaumenprobe: „Ich kann vorher sagen, welche Seite sinkt.“",
+    "kinder": "Erklären: „Wenn das große Kind nah an der Mitte sitzt und das kleine ganz außen.“\nZeigen es mit der Wippe.\nSprechen den Satz nach und ergänzen ihn auf dem Blatt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine Lineal-Wippe zum Vorführen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wippenbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Bild macht den Lernzuwachs hörbar. „Weit genug“ hält fest, dass nicht jeder Platz außen reicht."
+   }
+  ],
+  "material": "Je Paar (12): 1 Holzlineal 30 cm mit Platzstreifen, 1 sechseckiger Bleistift, Klebeband, 8 gleiche Unterlegscheiben (etwa 3 cm breit)\nJe Kind: Blatt „Wippen-Knobelei“\nLehrkraft: Dokumentenkamera, 1 Lineal-Wippe",
+  "notizen": "Plan B\n– Zeit knapp: Aufgabe 1 c und Aufgabe 3 entfallen, das Rätsel wird nur gelegt.\n– Wippe wackelt: leer neu auflegen, Bleistift nachkleben.\nLösungen\n– Aufgabe 1: a) gerade, b) links, c) rechts.\n– Aufgabe 2: a) Platz 4, b) Platz 1.\n– Aufgabe 3 (links 2 auf Platz 3): rechts 3 auf Platz 2, oder 1 auf Platz 4 und 1 auf Platz 2, oder 6 auf Platz 1.\n– Für die Lehrkraft: Anzahl mal Platznummer ist auf beiden Seiten gleich.\nSicherheit\n– Scheiben nicht werfen und nicht in den Mund nehmen. Lineal nie als Katapult benutzen.",
+  "sachanalyse": "Gleichgewicht an der Wippe\n– Ob eine Wippe im Gleichgewicht ist, hängt vom Gewicht und vom Abstand zur Mitte ab [[moelkg 24]]\n– Ein leichtes Kind weit außen kann ein schweres Kind nahe der Mitte ausgleichen [[moelkg 24]]\n– Je länger der Hebelarm, desto weniger Gewicht ist nötig [[moelkg 24]]\nDie Wippe als Hebel\n– Die Wippe ist ein zweiseitiger Hebel, die beiden Arme liegen auf verschiedenen Seiten des Drehpunkts [[moelkg 44]]\n– Am zweiseitigen Hebel lassen sich die beiden Arme leichter unterscheiden, darum kommt er zuerst [[moelkg 45]]\n– Kraft mal Kraftarm ist im Gleichgewicht so groß wie Last mal Lastarm [[leihe]]\nWas Kinder mitbringen\n– Von der Wippe wissen Kinder, dass das schwerere Kind nach vorn rutschen muss [[moelkg 49]]\n– Bei Kraft denken viele an etwas, das man hat, sie wirkt aber zwischen zwei Dingen [[moelkg 49]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Wippe vom Spielplatz, zählen sicher und können links und rechts unterscheiden. Vermuten vor dem Prüfen ist aus Versuchen bekannt oder wird hier angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "links und rechts sicher unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Scheiben vorsichtig auf eine Marke legen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit Aufgaben abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das schwerere Kind ist immer unten, egal wo es sitzt.",
+     "b": [
+      "moelkg",
+      "49"
+     ]
+    },
+    {
+     "t": "Ganz außen gewinnt man immer."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Aufgaben mit wenigen Scheiben als sichere Grundlage",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzaufgabe mit zwei Lösungen für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Mitte, Platz, links, rechts, gerade an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Wippen vorher bauen und mit den Scheiben prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an der Lineal-Wippe vor jedem Versuch eine Vermutung zur sinkenden Seite nennen.",
+   "Der Schüler kann an der Lineal-Wippe sorgfältig die Vermutungen zu fünf Aufgaben prüfen.",
+   "Der Schüler kann auf dem Wippenblatt lösbar ein eigenes Wippenrätsel erfinden.",
+   "Der Schüler kann am Bild vom kleinen und großen Kind mit den Wörtern „weiter von der Mitte“ das Ergebnis der Wippen-Knobelei erklären."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Plätze gegen einen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Legt links eine Scheibe auf Platz 1 und eine auf Platz 3. Rechts habt ihr zwei Scheiben. Beide müssen auf denselben Platz. Auf welchen? Vermutet zuerst.“\nFragt danach: „Warum gerade dieser Platz?“",
+   "kinder": "Vermuten, legen die zwei Scheiben übereinander und prüfen: Bei Platz 2 bleibt die Wippe gerade.\nSagen: „Eine ist näher, eine weiter weg. Zusammen ist es wie zweimal in der Mitte dazwischen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar Wippe und 8 Scheiben"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Rätsel früh getauscht sind. Zum ersten Mal wirken zwei Abstände auf einer Seite zusammen, die Kinder müssen Anzahl und Platz gleichzeitig beachten."
+  },
+  "vorher": [
+   {
+    "t": "12 Lineal-Wippen mit genau diesen Scheiben prüfen: leer und gleich belegt bleiben sie liegen, 1 Scheibe auf Platz 4 gegen 1 auf Platz 3 kippt sichtbar",
+    "tage": 7
+   },
+   {
+    "t": "Platzstreifen kleben: Strich bei 15 cm, Plätze 1 bis 4 im Abstand von 3 cm nach beiden Seiten",
+    "tage": 2
+   },
+   {
+    "t": "Wippenbild, Ablaufkarten und Tafelbild drucken, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Je Paar ein Tütchen mit 8 Scheiben, Bleistift und Klebeband packen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ablaufkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Halten",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "2 Legen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "3 Vermuten",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "4 Loslassen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wippenbild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kann das sein?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 -10 130 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 44L122 20'/><path d='M52 64l12-32 12 32z'/><path d='M2 66h124'/><circle cx='14' cy='28' r='6'/><path d='M14 34v8'/><circle cx='80' cy='9' r='10'/><path d='M80 19v10'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Platzstreifen",
+    "art": "text",
+    "text": "Auf jedes Lineal einen Papierstreifen kleben.\nMitte: Strich bei 15 cm.\nLinks:  Platz 1 bei 12 cm, Platz 2 bei 9 cm, Platz 3 bei 6 cm, Platz 4 bei 3 cm.\nRechts: Platz 1 bei 18 cm, Platz 2 bei 21 cm, Platz 3 bei 24 cm, Platz 4 bei 27 cm.\nDer Bleistift wird flach auf den Tisch geklebt, das Lineal liegt nur darauf."
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wann gewinnt das kleine Kind?\n\nHalten.  Legen.  Vermuten.  Loslassen.\n\nDas kleine Kind gewinnt,\nwenn es weit genug von der Mitte weg sitzt."
+   }
+  ],
+  "dida": {
+   "exemplar": "An der kleinen Wippe zeigt sich eine Regel, die auch an der Balkenwaage und am Mobile gilt: Es zählt, wie viel auf einer Seite liegt und wie weit weg. Die Kinder lernen an einem vertrauten Spielgerät, dass zwei Merkmale gemeinsam über ein Ergebnis entscheiden.",
+   "gegenwart": "Zweitklässler wippen auf dem Spielplatz und kennen den Ärger, wenn ein schweres Kind unten sitzen bleibt. Viele haben schon erlebt, dass Rutschen auf dem Brett etwas ändert, ohne erklären zu können, warum.",
+   "zukunft": "Das Vermuten vor dem Loslassen ist die Grundform des Experimentierens in allen späteren Versuchen. Der Zusammenhang von Gewicht und Abstand wird in Klasse 3 zum Drehpunkt und Kraftarm und in Mathematik zum Vergleich von Produkten.",
+   "struktur": "Jede Seite wirkt durch Anzahl und Abstand. Gleich viele Scheiben auf gleichen Plätzen halten die Waage. Mehr Abstand kann weniger Gewicht ausgleichen. Die Mitte bleibt fest, sie ist der Bezugspunkt, von dem aus beide Seiten gezählt werden.",
+   "zugang": "Das Bild mit dem kleinen Kind unten widerspricht dem, was die Kinder erwarten. Die Lineal-Wippe macht die Frage handhabbar: Jedes Paar kann Plätze abzählen, Scheiben legen und sofort sehen, ob die Vermutung stimmt.",
+   "reduktion": "Gerechnet wird nicht, Plätze werden nur gezählt. Fachwörter wie Hebelarm kommen nicht vor. Die Scheiben ersetzen Kinder, das Lineal das Brett. Der Satz lautet „weit genug weg“ und nicht „weiter außen gewinnt“, damit er auch bei viel Gewicht auf der anderen Seite richtig bleibt.",
+   "bildung": "Die Kinder erfahren, dass ein überraschendes Ergebnis einen Grund hat, den man durch Probieren mit System findet. Sie erleben, dass Kleinsein nicht Unterlegensein heißt, wenn man weiß, worauf es ankommt.",
+   "lernaufgabe": "„Vermute, welche Seite sinkt, und prüfe. Erfinde dann ein Rätsel für deine Nachbarn.“ Vermuten zwingt, sich vor dem Ergebnis festzulegen. Das eigene Rätsel verlangt, selbst Anzahl und Platz zu wählen und das Ergebnis vorher zu kennen.",
+   "methodik": "Zuerst wird nur gleich gegen gleich gelegt, damit „gerade“ als Vergleichswert feststeht. Dann folgen Aufgaben, in denen sich jeweils mehr unterscheidet. Das Loslassen kommt zuletzt, weil ein festgehaltenes Lineal die Vermutung offen lässt. Eine große Wippe im Raum wäre eindrücklich, aber nur zwei Kinder könnten handeln.",
+   "diff": "Alle halten, legen und vermuten im Wechsel. Basis arbeitet mit höchstens drei Scheiben und zeigt die Vermutung. Erweitert bestimmt Plätze und sucht zwei Lösungen. Die Lehrkraft entscheidet nach Aufgabe 1a: Wer dort sicher „gerade“ voraussagt, geht zu Aufgabe 2 weiter.",
+   "schwierig": "Kinder zählen die Plätze vom Ende statt von der Mitte: mit dem Finger bei der Mitte beginnen lassen. Sie lassen los, bevor vermutet wurde: das haltende Kind gibt erst nach beiden Vermutungen frei. „Außen gewinnt immer“: eine Scheibe außen gegen drei auf Platz 2 legen lassen.",
+   "momente": "Beim Vermuten ist zu hören, ob ein Kind nur die Anzahl nennt oder auch den Platz. Beim Rätsel zeigt sich, ob es gezielt eine überraschende Belegung wählt. In der Reflexion wird sichtbar, ob „weit von der Mitte“ fällt und ob das Kind es an der Wippe zeigen kann."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wippen-Knobelei",
+   "s": {
+    "titel": "Wippen-Knobelei",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Welche Seite geht runter? Kreuze an, dann prüfe.",
+     "loesung": "a) gerade, b) links, c) rechts.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "links liegt",
+       "rechts liegt",
+       "links",
+       "gerade",
+       "rechts"
+      ],
+      [
+       "a)",
+       "1 auf Platz 2",
+       "1 auf Platz 2",
+       "",
+       "[X]",
+       ""
+      ],
+      [
+       "b)",
+       "1 auf Platz 4",
+       "1 auf Platz 2",
+       "[X]",
+       "",
+       ""
+      ],
+      [
+       "c)",
+       "1 auf Platz 4",
+       "2 auf Platz 3",
+       "",
+       "",
+       "[X]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 6,
+     "kopf": true,
+     "zh": 10,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wohin muss die rechte Scheibe, damit die Wippe gerade bleibt?",
+     "loesung": "a) Platz 4, b) Platz 1.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "links liegt",
+       "rechts liegt",
+       "Platz"
+      ],
+      [
+       "a)",
+       "2 auf Platz 2",
+       "1 Scheibe",
+       "[4]"
+      ],
+      [
+       "b)",
+       "1 auf Platz 3",
+       "3 Scheiben",
+       "[1]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schnelle: Links liegen 2 auf Platz 3. Finde rechts zwei Lösungen. Nicht 2 auf Platz 3!",
+     "loesung": "Zum Beispiel: 3 auf Platz 2. Oder 1 auf Platz 4 und 1 auf Platz 2. Auch 6 auf Platz 1 geht.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "4",
+       "3",
+       "2",
+       "1",
+       "Mitte",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      [
+       "",
+       "● ●",
+       "",
+       "",
+       "▲",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 9,
+     "kopf": true,
+     "zh": 14,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "zellen": [
+      [
+       "4",
+       "3",
+       "2",
+       "1",
+       "Mitte",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      [
+       "",
+       "● ●",
+       "",
+       "",
+       "▲",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 9,
+     "kopf": true,
+     "zh": 14,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Unser Rätsel: Zeichne die Scheiben als Kreise in die Wippe.",
+     "loesung": "Eigenes Rätsel.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "4",
+       "3",
+       "2",
+       "1",
+       "Mitte",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "▲",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 9,
+     "kopf": true,
+     "zh": 30,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Unsere Frage an die Nachbarn:",
+     "loesung": "Zum Beispiel: Welche Seite geht runter?",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Das kleine Kind gewinnt, wenn …",
+     "loesung": "… es weit genug von der Mitte weg sitzt.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

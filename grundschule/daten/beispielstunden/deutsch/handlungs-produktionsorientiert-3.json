@@ -1,0 +1,562 @@
+{
+ "thema": "deutsch/handlungs-produktionsorientiert",
+ "titel": "Ein fünfter Musikant: Wer kommt noch mit nach Bremen?",
+ "kurz": "Die Kinder erfinden zu den Bremer Stadtmusikanten ein fünftes Tier, malen es, spielen die Begegnung am Weg und setzen es in den Tierturm am Fenster ein.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein gehörtes Märchen um eine selbst erfundene Figur erweitern und die Begegnung szenisch spielen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-mediennutzen",
+    "t": "mit Texten unterschiedlicher Textsorten handlungs- und produktionsorientiert arbeiten"
+   }
+  },
+  "grobziel2": "Zum Märchen mündlich weitererzählen, wie die neue Figur dazukommt",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "Geschichten nach- und weitererzählen"
+   }
+  },
+  "kinderziel": "Heute erfinden wir ein fünftes Tier und spielen, wie es mitkommt.",
+  "zieleMeta": [
+   {
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Hören an den Bildkarten",
+     "mass": "richtig",
+     "inhalt": "den Grund",
+     "op": "nennen",
+     "nach": "warum die vier Tiere fortgehen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das Tier und die passende Karte",
+     "erw": "für alle vier Tiere in eigenen Worten"
+    }
+   },
+   {
+    "kb": "Sprechen",
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einem gemalten fünften Tier",
+     "mass": "passend zum Märchen",
+     "inhalt": "",
+     "op": "erfinden",
+     "nach": "warum dieses Tier nicht bleiben kann und was es kann"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Tier aus den Beispielkarten",
+     "erw": "mit einem eigenen Tier und einem eigenen Grund"
+    }
+   },
+   {
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Spiel am Weg",
+     "mass": "der Reihe nach",
+     "inhalt": "die Begegnung mit dem Esel",
+     "op": "spielen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich kann …“",
+     "erw": "mit Frage und Antwort und einer eigenen Stimme"
+    }
+   },
+   {
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am großen Tierturm",
+     "mass": "mit einem Grund",
+     "inhalt": "den Platz des neuen Tieres am Fenster",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen: oben oder unten",
+     "erw": "mit „weil“ und dem Vergleich zu einem anderen Tier"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Märchen hören: Vier gehen fort",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die Bilder von Esel, Hund, Katze und Hahn und erzählt „Die Bremer Stadtmusikanten“ frei.\nHält bei jedem neuen Tier kurz an: „Warum will es nicht bleiben?“\nErzählt zu Ende und legt die vier Tiere an der Tafel zu einem Turm übereinander.",
+    "kinder": "Hören zu.\nNennen die Gründe: „Der Esel ist alt.“ „Der Hahn soll in die Suppe.“\nSchauen auf den Turm und nennen die Tiere von unten nach oben.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Erzähltext „Die Bremer Stadtmusikanten“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vier Tiere"
+     }
+    ],
+    "kommentar": "Die wiederholte Frage beim Erzählen holt das Muster heraus, nach dem die Kinder später selbst erfinden. Der Turm an der Tafel bleibt als Bild stehen.",
+    "kommentarAp": "Zuhören im Kreis braucht kein Lesen. Die kurzen Zwischenfragen geben jedem Kind eine Gelegenheit, ein Wort beizutragen."
+   },
+   {
+    "phase": "Das Muster: Jeder hat einen Grund",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt drei Zeichenkarten hin: Uhr für „alt“, Topf für „Gefahr“, Hand für „Komm mit“.\nFragt: „Was ist bei allen gleich?“\nSagt: „Unterwegs könnte noch jemand am Weg sitzen.“",
+    "kinder": "Ordnen die Tiere den Karten zu.\nSagen: „Alle können nicht bleiben. Der Esel nimmt sie mit.“\nVermuten, wer noch kommen könnte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichen für Grund und Einladung"
+     }
+    ],
+    "kommentar": "Die drei Zeichen sind das Gerüst zum Erfinden: Grund, Weg, Einladung. Ohne sie bliebe die neue Figur ein beliebiges Tier.",
+    "kommentarAp": "Drei Zeichen statt Erklärungen entlasten Kinder mit wenig Deutsch. Sie können auch zeigen."
+   },
+   {
+    "phase": "Mein fünftes Tier",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt leere Tierkarten und Beispielbilder und sagt zu jedem den Grund: Die Kuh gibt keine Milch, die Ziege ist zu alt, die Ente soll in den Topf.\nSagt: „Mal dein Tier. Überlege: Warum muss es fort? Was kann es?“\nGeht herum, lässt jedes Kind beides flüstern.",
+    "kinder": "Wählen oder erfinden ein Tier und malen es groß.\nFlüstern: „Meine Kuh gibt keine Milch mehr. Sie kann laut muhen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Malkarten fünftes Tier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Beispieltiere"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Beim Malen entsteht die Figur, bevor sie sprechen muss. Die zwei Fragen halten die Erfindung an das Märchen gebunden.",
+    "auftrag": [
+     "10 Minuten",
+     "Male dein Tier und sage, warum es fortgeht.",
+     "Allein, flüstern mit dem Nachbarkind",
+     "Beispieltiere, Zeichenkarten",
+     "Fertig, wenn dein Tier gemalt ist und du einen Grund weißt.",
+     "Sage den Grund deinem Nachbarkind.",
+     "Mein fünftes Tier"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt ein Beispieltier und sagt nur, was es kann."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet ein eigenes Tier mit eigenem Grund und überlegt sich sein Geräusch."
+     }
+    ],
+    "kommentarAp": "Jedes Kind hat eine eigene Aufgabe und Zeit zum Überlegen. Flüstern schützt vor dem Sprechen vor allen."
+   },
+   {
+    "phase": "Am Weg: Komm mit!",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht mit einem Kind vor: Sie ist der Esel, das Kind sitzt am Weg und klagt. Sie fragt: „Was kannst du?“ und lädt ein: „Komm mit, wir gehen nach Bremen.“\nBildet Vierergruppen mit Eselsband und lässt den Esel nach jeder Begegnung wechseln.\nHilft mit den Satzanfängen.",
+    "kinder": "Ein Kind ist Esel und geht den Weg.\nDie anderen sitzen als ihr Tier am Weg und sagen ihren Grund.\nDer Esel fragt und lädt ein, das Tier geht hinter ihm her.\nDann ist ein anderes Kind der Esel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "die gemalten Tiere"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Satzanfänge"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Stirnbänder für die Esel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die feste Folge aus Klage, Frage und Einladung trägt auch zögernde Kinder. Im Gehen hinter dem Esel wächst die Gruppe sichtbar.",
+    "auftrag": [
+     "10 Minuten",
+     "Sitz am Weg, sag deinen Grund und geh mit.",
+     "In der Vierergruppe, jedes Kind einmal Esel",
+     "Satzanfänge mit Zeichen",
+     "Fertig, wenn jedes Kind einmal Esel und einmal Tier war.",
+     "Die Gruppe zählt ihre Tiere im Zug.",
+     "Begegnung am Weg"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt „Ich kann …“ und macht das Geräusch dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielt auch den Esel mit eigener Frage und eigener Einladung."
+     }
+    ],
+    "kommentarAp": "Nach dem Sitzen kommt Bewegung. Kleine Gruppen geben Sicherheit, die feste Satzfolge hilft Zögernden."
+   },
+   {
+    "phase": "Reflexion: Wohin im Turm?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt nacheinander einige Kinder ihr Tier am Tafelturm anbringen und fragt: „Oben oder unten? Warum?“\nFragt: „Was hätten die Räuber gedacht?“\nAlle Tiere machen zum Schluss gemeinsam ihre Musik, auf ein Zeichen still.",
+    "kinder": "Hängen ihr Tier an den Turm: „Die Kuh muss unten stehen, sie ist schwer.“\nStimmen zu oder widersprechen.\nMachen gemeinsam ihr Geräusch und hören auf das Zeichen auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Magnete, der Tierturm an der Tafel"
+     }
+    ],
+    "kommentar": "Die Platzfrage verlangt, die neue Figur mit den alten zu vergleichen. Das gemeinsame Geräusch nimmt den Höhepunkt des Märchens auf.",
+    "kommentarAp": "Zum Schluss wird die Arbeit sichtbar gewürdigt. Das Stoppzeichen führt aus dem Lauten zurück in die Ruhe."
+   }
+  ],
+  "material": "Je Kind: Buntstifte\n6 Stirnbänder mit Eselsohren, Magnete, freie Fläche für 6 Wege",
+  "notizen": "Plan B\n– Kein Platz zum Gehen: Der Esel geht um den Gruppentisch.\n– Zeit knapp: Nur drei Kinder hängen ihr Tier an den Turm.\nErwartete Ergebnisse\n– Gründe zu den Beispieltieren vorsagen: Kuh gibt keine Milch, Ziege ist zu alt, Ente soll in den Topf.\n– Jedes Tier gilt, wenn es einen Grund und etwas hat, das es kann. Ein kleines Tier steht oben, ein schweres unten.\nSicherheit\n– Niemand stellt sich auf ein anderes Kind, der Turm entsteht nur an der Tafel. Im Spiel nicht schubsen.\nOrganisation\n– Wer nicht sprechen mag, zeigt sein Bild und geht mit, das Partnerkind sagt den Satz.\n– Ein Tier soll in den Topf: ruhig bleiben, das Tier entkommt ja.",
+  "sachanalyse": "Weitererzählen und hineinschreiben\n– Für die Grundschule eignet es sich, nach dem Muster eines Textes einen eigenen zu gestalten [[spin10 224–227]]\n– Kinder können dabei mehr übernehmen, als sie benennen können [[spin10 224–227]]\n– In Bildern zu den Bremern lässt sich eine Aussonderung der Alten lesen, die gemeinsam neu anfangen [[richter05 124–130]]\nSpielen und Verstehen\n– Eigenes Tun ermöglicht intensiveres Lernen als bloße Belehrung [[spin06hpo 252–253]]\n– Spinner betont die Rolle der Vorstellungskraft und das Verstehen des Fremden [[spin06hpo 254–255]]\n– Haas will sinnliche und gefühlsmäßige Zugänge stärken und auch langsamere Kinder einbeziehen [[spin06hpo 254–255]]\nGrenzen\n– Ein Verfahren ohne Blick auf Text und Ziel wird beliebig [[spin06hpo 255–257]]",
+  "lernvoraussetzungen": "Die Kinder hören gern Geschichten, kennen den Sitzkreis und sprechen kurze Sätze vor der Gruppe, teils noch zögernd. Lesen und Schreiben werden nicht gebraucht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer erzählten Geschichte mehrere Minuten zuhören",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Tiere benennen und malen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe abwechselnd spielen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Märchenfigur darf man nicht dazuerfinden."
+    },
+    {
+     "t": "Die Reihenfolge der Tiere im Turm ist beliebig."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Beispieltiere für Kinder ohne Idee",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Einladung und Begründung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge mit Zeichen vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stirnbänder und Fläche vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Hören an den Bildkarten richtig den Grund nennen, warum die vier Tiere fortgehen.",
+   "Die Schülerinnen und Schüler können mit einem gemalten fünften Tier passend zum Märchen erfinden, warum dieses Tier nicht bleiben kann und was es kann.",
+   "Die Schülerinnen und Schüler können im Spiel am Weg der Reihe nach die Begegnung mit dem Esel spielen.",
+   "Die Schülerinnen und Schüler können am großen Tierturm mit einem Grund den Platz des neuen Tieres am Fenster begründen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vier Tiere",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Esel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='40' cy='50' rx='18' ry='24'/><path d='M28 30L16 4q14 2 20 22M52 30L64 4q-14 2-20 22'/><circle cx='33' cy='44' r='2' fill='black'/><circle cx='47' cy='44' r='2' fill='black'/><ellipse cx='40' cy='64' rx='10' ry='7'/></svg>"
+     },
+     {
+      "v": "Hund",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='40' cy='42' r='22'/><path d='M22 30q-16 4-10 28q10 0 12-18M58 30q16 4 10 28q-10 0-12-18'/><circle cx='32' cy='38' r='2' fill='black'/><circle cx='48' cy='38' r='2' fill='black'/><ellipse cx='40' cy='50' rx='5' ry='4' fill='black'/></svg>"
+     },
+     {
+      "v": "Katze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='40' cy='46' r='22'/><path d='M22 34L18 10l18 15M58 34l4-24l-18 15M30 52H10M30 56l-18 8M50 52h20M50 56l18 8'/><circle cx='32' cy='42' r='2' fill='black'/><circle cx='48' cy='42' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Hahn",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='40' cy='44' r='20'/><path d='M30 26q-2-16 8-10q2-14 10-4q12-6 6 14M60 40l14 6l-14 8M50 62q-2 14 8 10'/><circle cx='46' cy='40' r='2' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichen für Grund und Einladung",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "alt",
+      "r": "",
+      "bild": "uhr:11:55"
+     },
+     {
+      "v": "Gefahr",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 30h52v30q0 10-10 10H24q-10 0-10-10zM8 30h64M30 20q-6-6 0-12M50 20q-6-6 0-12'/></svg>"
+     },
+     {
+      "v": "Komm mit!",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Erzähltext „Die Bremer Stadtmusikanten“",
+    "art": "text",
+    "text": "Frei erzählen, die Sätze sind ein Gerüst. Nach den Brüdern Grimm, gekürzt.\n\nHof: Ein Esel hat beim Müller jahrelang Säcke zur Mühle getragen. Nun ist er alt, und der Müller will ihn nicht mehr füttern. Der Esel läuft fort. Er will Stadtmusikant in Bremen werden.\nWeg: Unterwegs liegt ein alter Jagdhund am Wegrand. Er kann nicht mehr jagen. Dann treffen sie eine Katze, die keine Mäuse mehr fängt. Auf einem Tor kräht ein Hahn, weil er in die Suppe soll. Alle gehen mit.\nWald: Es wird Nacht. Der Esel und der Hund legen sich unter einen großen Baum. Die Katze klettert in die Äste, der Hahn fliegt bis in den Wipfel. Von dort sieht er ein Licht.\nHaus: Sie schauen durch das Fenster. Räuber sitzen am gedeckten Tisch. Der Esel stellt die Vorderfüße auf das Fensterbrett, der Hund springt auf den Esel, die Katze klettert auf den Hund, der Hahn fliegt auf die Katze. Alle machen zugleich ihre Musik und stürzen durch das Fenster. Die Räuber fliehen.\nHaus, Nacht: Der Esel legt sich auf den Mist, der Hund hinter die Tür, die Katze an den Herd, der Hahn auf den Balken. Ein Räuber kommt zurück. Die Katze kratzt, der Hund beißt, der Esel tritt, der Hahn kräht. Der Räuber läuft fort. Den Tieren gefällt es so gut, dass sie bleiben."
+   },
+   {
+    "id": "k4",
+    "name": "Malkarten fünftes Tier",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Mein Tier",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Beispieltiere",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kuh",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 70' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='22' y='16' width='36' height='42' rx='16'/><path d='M22 22Q8 22 6 8M58 22q14 0 16-14M22 30L8 36M58 30l14 6'/><ellipse cx='40' cy='52' rx='16' ry='10'/><circle cx='33' cy='30' r='2' fill='black'/><circle cx='47' cy='30' r='2' fill='black'/><circle cx='34' cy='52' r='2' fill='black'/><circle cx='46' cy='52' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Ziege",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 70' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M26 22h28l-6 34H32zM30 22Q20 2 8 8M50 22Q60 2 72 8M26 28L10 34M54 28l16 6M36 56l4 12l4-12'/><circle cx='34' cy='32' r='2' fill='black'/><circle cx='46' cy='32' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Ente",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 70' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='30' cy='20' r='13'/><path d='M18 20L4 24l15 5M28 32q-6 30 26 30q22 0 22-24q-14 8-34 0'/><circle cx='28' cy='16' r='2' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Ich muss fort.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Ich kann …",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "Komm mit!",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Räuber kommt zurück",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „In der Nacht schleicht ein Räuber zurück. Die Katze kratzt, der Hund beißt. Was tut dein Tier?“\nSpielt selbst leise den Räuber.",
+   "kinder": "Überlegen und zeigen ohne Berühren, was ihr Tier tut, zum Beispiel muhen oder flattern.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "freie Fläche"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Turm früh steht. Die Kinder führen ihre Figur an einer weiteren Stelle der Handlung fort.",
+   "kommentarAp": "Kurzes Spiel ohne Berühren, das auch stille Kinder durch Bewegungen mitmachen lässt."
+  },
+  "vorher": [
+   {
+    "t": "Märchen einmal laut frei erzählen üben",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, je Kind eine Malkarte",
+    "tage": 1
+   },
+   {
+    "t": "6 Stirnbänder aus Papier mit Eselsohren vorbereiten",
+    "tage": 2
+   },
+   {
+    "t": "Fläche für den Weg klären, Stoppzeichen festlegen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Bremer Stadtmusikanten reihen Begegnungen aneinander, die alle gleich gebaut sind. An solchen Kettenmärchen lässt sich ein Muster erkennen und selbst weiterführen. Die erfundene fünfte Figur zeigt, ob das Muster verstanden ist.",
+   "gegenwart": "Erstklässler spielen gern Tiere und erfinden beim Spielen neue Mitspieler. Dazugehören und mitgenommen werden kennen sie vom Schulhof, wenn jemand fragt, ob er mitspielen darf.",
+   "zukunft": "Nach dem Muster eines Textes Neues zu erfinden, kehrt beim Schreiben eigener Geschichten und Fortsetzungen wieder. Auch das Begründen einer Figur durch ihren Anlass braucht man dabei.",
+   "struktur": "Jedes Tier hat einen Grund zu gehen, trifft den Zug, wird eingeladen und bekommt am Fenster seinen Platz. Die Reihenfolge der Größe bestimmt, wer unten steht. Wer ein neues Tier erfindet, muss diese Schritte erfüllen.",
+   "zugang": "Die Frage, wer noch am Weg sitzen könnte, öffnet das Märchen. Das eigene Bild macht die Figur greifbar. Strittig wird der Platz im Turm, denn nicht jedes Tier passt oben.",
+   "reduktion": "Die Gespräche des Märchens werden auf Grund, Frage und Einladung verkürzt. Was die Räuber denken, wird nur gestreift. Dass ein Tier auf dem anderen steht, ist Spiel und wird nur an der Tafel gelegt, nicht geturnt.",
+   "methodik": "Erst wird erzählt, dann das Muster benannt, dann gemalt, gespielt und zum Schluss eingeordnet. Geschrieben wird nicht, weil Erstklässler ihre Erfindung sagen können. Das Spiel findet in kleinen Gruppen statt, damit jedes Kind spricht. Ein Arbeitsblatt zum Ausmalen der vier Tiere ließe keinen Platz für eine eigene Figur.",
+   "diff": "Alle malen ein Tier und gehen im Spiel mit. Basis nimmt ein Beispieltier und sagt „Ich kann …“. Erweitert erfindet Tier und Grund selbst, spielt den Esel und begründet den Platz mit „weil“. Die Lehrkraft entscheidet beim Malen: Wer Grund und Fähigkeit schon flüstert, bekommt den Auftrag mit dem eigenen Geräusch.",
+   "schwierig": "Ein Kind erfindet eine Figur ohne Grund: mit den Zeichenkarten fragen, warum sie nicht zu Hause bleibt. Mehrere wählen dasselbe Tier: beide gelten lassen und nach verschiedenen Gründen fragen. Das Geräusch wird laut und lang: ein festes Stoppzeichen vorher üben."
+  }
+ },
+ "blaetter": [],
+ "quellenThemen": [
+  "deutsch/maerchen"
+ ]
+}

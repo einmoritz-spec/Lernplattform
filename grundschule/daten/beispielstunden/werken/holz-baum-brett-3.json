@@ -1,0 +1,406 @@
+{
+ "thema": "werken/holz-baum-brett",
+ "titel": "Aus Krümeln wird ein Brett: Wir pressen Sägespäne",
+ "kurz": "Die Kinder suchen Späne in einer Spanplatte, mischen sie mit Kleister und pressen daraus ein eigenes Plättchen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Sägespäne als Holzrest erkunden und zu einem eigenen Spanplättchen verarbeiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-1",
+    "t": "nachhaltiger, sparsamer Umgang mit Papierwerkstoffen und weiteren Materialien, Recycling"
+   }
+  },
+  "kinderziel": "Heute mache ich aus Sägespänen wieder etwas Festes.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Sägespänen und an einer Spanplatte",
+     "mass": "durch Zeigen und mit eigenen Worten",
+     "inhalt": "die Späne in der Platte",
+     "op": "entdecken"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen mit dem Finger an einem rauen Stück der Platte",
+     "erw": "mit einem Vergleich zu einem Stück gewachsenem Holz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Spänen und Kleister",
+     "mass": "so lange, bis nichts mehr lose abfällt,",
+     "inhalt": "einen Kloß",
+     "op": "mischen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit 8 Löffeln Spänen und 4 Löffeln Kleister und Hilfe beim Rühren",
+     "erw": "mit einer feinen und einer groben Mischung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit beiden Händen, Folie und Brettchen",
+     "mass": "fest und gleichmäßig",
+     "inhalt": "ein Spanplättchen",
+     "op": "pressen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zählen bis 20 als Hilfe beim Drücken",
+     "erw": "mit Kontrolle, ob das Plättchen überall gleich dick ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den getrockneten Probeplättchen",
+     "mass": "mit einem Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum Pressen aus losen Krümeln eine feste Platte macht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das gedrückte Plättchen …“",
+     "erw": "mit einer Vermutung, was feine oder grobe Späne ändern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was liegt unter der Säge?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sägt vor den Kindern ein Stück von einem Brett ab, das in der Zwinge steckt. Die Kinder sitzen zwei Schritte entfernt.\nHebt das Papier mit den Spänen hoch: „Was ist das? Woher kommt es?“\nFragt: „Ist das noch Holz? Wegwerfen oder behalten?“\nSagt: „Heute machen wir aus Krümeln wieder etwas Festes.“",
+    "kinder": "Schauen und hören zu.\nAntworten: „Sägemehl“, „vom Holz“, „Das riecht nach Holz.“\nEntscheiden mit Daumen: behalten oder wegwerfen, und sagen, warum.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Handsäge, 1 Brettstück, Schraubzwinge, Papierbogen"
+     }
+    ],
+    "kommentar": "Die Kinder sehen den Rest entstehen. Damit ist klar, dass Späne Holz sind."
+   },
+   {
+    "phase": "Forschen: Wo sind die Krümel?",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt je Gruppe eine Schale mit Spänen, ein Stück Spanplatte mit sauberer, rauer Kante, ein Stück Brett und zwei Lupen.\nSagt: „Fühlt, riecht, schaut. Zeigt mir: Wo ist in der Platte ein Krümel?“\nFragt: „Wie sieht das Brett aus? Wie die Platte?“\nSagt den Satz vor: „Die Platte ist aus Spänen gemacht.“",
+    "kinder": "Reiben Späne zwischen den Fingern, ohne sie ins Gesicht zu pusten.\nSuchen mit der Lupe an der Kante und zeigen Stückchen.\nVergleichen: „Das Brett hat Streifen, die Platte hat Punkte und Stückchen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Spänenschale, Spanplattenstück, Brettstück, 2 Lupen"
+     }
+    ],
+    "kommentar": "Der Vergleich mit dem Brett macht die Krümel sichtbar. Nur hingucken reicht nicht, die Finger prüfen mit.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Späne in der Kante zeigen und das Wort „Späne“ sagen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Brett und Platte nebeneinander legen und zwei Unterschiede nennen."
+     }
+    ]
+   },
+   {
+    "phase": "Mischen und pressen",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die Bildfolge an jeden Tisch und macht langsam vor: 8 Löffel Späne und 4 Löffel Kleister in den Becher, rühren, bis alles zusammenklebt. Dann in den Deckel mit Folie füllen, Folie zuklappen, Brettchen auflegen.\nSagt: „Erst drückst du deinen Deckel, dein Partnerkind hält ihn fest und zählt bis 20. Dann wird getauscht.“\nKlebt jedem Kind einen Namenszettel an den Deckel.",
+    "kinder": "Zählen die Löffel ab, rühren und kneten mit dem Löffel.\nFüllen die Mischung in den Deckel, streichen sie glatt und klappen die Folie darüber.\nDrücken mit beiden Händen auf das Brettchen, während das Partnerkind festhält und laut zählt.\nTauschen die Rollen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildfolge zum Mischen und Pressen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Becher, 1 Löffel, 1 Deckel, Folie; je Paar 1 Brettchen"
+     }
+    ],
+    "kommentar": "Feste Löffelzahlen verhindern zu nasse Mischungen. Beim Drücken spüren die Kinder, dass die Masse fester und flacher wird.",
+    "auftrag": [
+     "12 Minuten",
+     "Mische Späne und Kleister und presse dein Plättchen.",
+     "Mischen allein, Drücken zu zweit",
+     "Bildfolge, Vormachen",
+     "Fertig, wenn dein Plättchen im Deckel flach und fest liegt.",
+     "Drücke mit einem Finger: Bleibt kaum eine Delle?",
+     "Spanplättchen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "8 Löffel grobe Späne und 4 Löffel Kleister zu einem Plättchen verarbeiten. Gerührt wird zuerst mit der Lehrkraft oder dem Partnerkind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei dünnere Plättchen machen, eines aus feinem Sägemehl, eines aus groben Spänen, je 4 Löffel Späne und 2 Löffel Kleister, in zwei Deckel."
+     }
+    ]
+   },
+   {
+    "phase": "Aufräumen und zum Trocknen stellen",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt die Ämter an: Deckel zum Trockenplatz tragen, Becher stapeln, Tisch mit feuchtem Tuch wischen, Späne fegen.\nTrägt mit den Kindern die Deckel waagerecht auf das Brett am Fenster.",
+    "kinder": "Tragen den eigenen Deckel mit zwei Händen.\nWaschen die Hände, wischen und fegen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Trockenbrett am Fenster, Eimer, feuchte Lappen, Handfeger"
+     }
+    ],
+    "kommentar": "Die Trocknung braucht Tage. Ein fester Platz schützt die Arbeit."
+   },
+   {
+    "phase": "Reflexion: Fest gepresst oder locker gelegt?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Beobachten",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt zwei vorbereitete, trockene Plättchen: A fest gepresst, B nur locker eingefüllt. Gibt beide herum: „Vorsichtig anfassen, ganz leicht biegen.“\nFragt: „Welches bleibt ganz? Was haben wir bei A anders gemacht?“\nKommt auf die Frage vom Anfang zurück: „Sind die Krümel noch Holz? Was ist aus ihnen geworden?“\nSagt: „Wenn eure trocken sind, prüfen wir sie auch.“",
+    "kinder": "Fühlen und vergleichen: „Bei B bröselt etwas ab.“ „A ist fest.“\nAntworten: „Weil A gedrückt wurde.“\nSagen: „Die Krümel sind noch Holz. Daraus ist wieder eine Platte geworden.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 trockene Probeplättchen A und B"
+     }
+    ],
+    "kommentar": "Das Ergebnis liegt schon vor, weil die eigenen Plättchen noch nass sind. Die Vermutung wird später am eigenen geprüft."
+   }
+  ],
+  "material": "Lehrkraft: Handsäge, 1 Brettstück, Schraubzwinge, Papierbogen; 2 trockene Probeplättchen A (gepresst) und B (locker)\nJe Gruppe: Schale Späne, Spanplattenrest mit abgeklebten Ecken, Brettstück, 2 Lupen; für die Reserve 1 Korb mit Rinde, Stein, Plastikdeckel, Alufolie\nZusammen: etwa 4 Liter unbehandelte Kleintierstreu, 1 Liter feines Sägemehl, 2 Liter dick angerührter Kleister ohne Kunstharzzusatz\nJe Kind: 1 Becher, 1 Esslöffel, 1 Deckel (etwa 10 cm; Erweitert 2), Frischhaltefolie, Namenszettel; je Paar 1 Brettchen, das in den Deckel passt",
+  "notizen": "Sicherheit\n– Nur unbehandelte Späne. Keine Spanplatten sägen oder schleifen, ihr Staub enthält Leim.\n– Gesägt wird nur von der Lehrkraft.\n– Kinder mit Stauballergie nehmen nur angefeuchtete Späne und tragen bei Hautproblemen Handschuhe.\n– Späne nicht pusten. Kleister nicht in den Mund, danach Hände waschen.\nOrganisation\n– Nach zwei Tagen an der Folie vorsichtig aus dem Deckel heben, auf ein Gitter legen und täglich wenden.\n– Riecht ein Plättchen muffig oder zeigt Flecken, wird es weggeworfen.\nErwartete Ergebnisse\n– Die Plättchen sind fest, aber zerbrechlicher als eine gekaufte Spanplatte.\nPlan B\n– Zeit knapp: Forschen auf 6 Minuten kürzen, nur eine Mischung je Kind.",
+  "sachanalyse": "Späne sind auch Holz\n– Auch Reste werden im Sägewerk genutzt: Rinde, Späne und Sägemehl stecken zum Beispiel in Spanplatten [[wb 39]]\n– Spanplatten haben kleinere Späne, die nicht in eine Richtung zeigen, OSB-Platten lange, ausgerichtete Späne [[urwfho]]\n– Holzwerkstoffe entstehen auch aus Abfällen der Holzindustrie [[urwfho]]\nHolz als Rohstoff\n– Holz wird für Möbel, Häuser, Werkzeuge und Instrumente genutzt [[wf 78]]\n– Auch Papier besteht aus Holzfasern, die man Zellulose nennt [[wf 78]]\n– Im Wald soll nur so viel Holz entnommen werden, wie wieder nachwächst [[wf 17]]\n– Im Holz wird der Kohlenstoff aus der Luft gespeichert [[wf 79]]\nNass und trocken\n– Holz quillt bei Nässe und schrumpft beim Trocknen [[wb 20]]\n– Vollholz ist Schnittholz aus dem Stamm [[urwfho]]",
+  "lernvoraussetzungen": "Die Kinder kennen Holz aus dem Alltag und haben schon geknetet. Lesen ist nicht nötig, die Bildfolge und das Vormachen reichen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Löffel bis vier abzählen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "beim Vormachen zuschauen und nachmachen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Sägemehl ist Müll und kein Holz mehr."
+    },
+    {
+     "t": "Schwierigkeit: Zu viel Kleister macht die Masse nass und das Plättchen trocknet schlecht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ein Plättchen mit abgezählten Löffeln für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Mischungen und eine Vermutung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Säge, Späne, pressen beim Handeln wiederholen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kleister am Vortag anrühren, Deckel vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an Sägespänen und an einer Spanplatte durch Zeigen und mit eigenen Worten die Späne in der Platte entdecken.",
+   "Die Schülerinnen und Schüler können mit Spänen und Kleister so lange, bis nichts mehr lose abfällt, einen Kloß mischen.",
+   "Die Schülerinnen und Schüler können mit beiden Händen, Folie und Brettchen fest und gleichmäßig ein Spanplättchen pressen.",
+   "Die Schülerinnen und Schüler können an den getrockneten Probeplättchen mit einem Satz begründen, warum Pressen aus losen Krümeln eine feste Platte macht."
+  ],
+  "vorher": [
+   {
+    "t": "Plättchen mit genau diesen Spänen und diesem Kleister ausprobieren: Die Masse muss zusammenhalten, ohne zu tropfen, und nach dem Trocknen fest sein. Sonst Kleistermenge ändern.",
+    "tage": 14
+   },
+   {
+    "t": "Probeplättchen A (mit Brettchen gepresst) und B (locker eingefüllt) herstellen und trocknen. A muss spürbar fester sein als B.",
+    "tage": 10
+   },
+   {
+    "t": "Kleister nach Packung dick anrühren",
+    "tage": 1
+   },
+   {
+    "t": "Deckel, Folie und Brettchen bereitlegen, Ecken der Spanplattenreste abkleben, Bildfolge drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildfolge zum Mischen und Pressen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "8 Löffel Späne",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20130%22%20width%3D%22200%22%20height%3D%22130%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%3E%3Cpath%20d%3D%22M32%2035L46%2060%22%20stroke-width%3D%224%22/%3E%3Cellipse%20cx%3D%2222%22%20cy%3D%2230%22%20rx%3D%2216%22%20ry%3D%2212%22%20fill%3D%22%23d9a55b%22/%3E%3Cpath%20d%3D%22M78%2035L92%2060%22%20stroke-width%3D%224%22/%3E%3Cellipse%20cx%3D%2268%22%20cy%3D%2230%22%20rx%3D%2216%22%20ry%3D%2212%22%20fill%3D%22%23d9a55b%22/%3E%3Cpath%20d%3D%22M124%2035L138%2060%22%20stroke-width%3D%224%22/%3E%3Cellipse%20cx%3D%22114%22%20cy%3D%2230%22%20rx%3D%2216%22%20ry%3D%2212%22%20fill%3D%22%23d9a55b%22/%3E%3Cpath%20d%3D%22M170%2035L184%2060%22%20stroke-width%3D%224%22/%3E%3Cellipse%20cx%3D%22160%22%20cy%3D%2230%22%20rx%3D%2216%22%20ry%3D%2212%22%20fill%3D%22%23d9a55b%22/%3E%3Cpath%20d%3D%22M32%2090L46%20115%22%20stroke-width%3D%224%22/%3E%3Cellipse%20cx%3D%2222%22%20cy%3D%2285%22%20rx%3D%2216%22%20ry%3D%2212%22%20fill%3D%22%23d9a55b%22/%3E%3Cpath%20d%3D%22M78%2090L92%20115%22%20stroke-width%3D%224%22/%3E%3Cellipse%20cx%3D%2268%22%20cy%3D%2285%22%20rx%3D%2216%22%20ry%3D%2212%22%20fill%3D%22%23d9a55b%22/%3E%3Cpath%20d%3D%22M124%2090L138%20115%22%20stroke-width%3D%224%22/%3E%3Cellipse%20cx%3D%22114%22%20cy%3D%2285%22%20rx%3D%2216%22%20ry%3D%2212%22%20fill%3D%22%23d9a55b%22/%3E%3Cpath%20d%3D%22M170%2090L184%20115%22%20stroke-width%3D%224%22/%3E%3Cellipse%20cx%3D%22160%22%20cy%3D%2285%22%20rx%3D%2216%22%20ry%3D%2212%22%20fill%3D%22%23d9a55b%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "4 Löffel Kleister",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20130%22%20width%3D%22200%22%20height%3D%22130%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%3E%3Cpath%20d%3D%22M32%2035L46%2060%22%20stroke-width%3D%224%22/%3E%3Cellipse%20cx%3D%2222%22%20cy%3D%2230%22%20rx%3D%2216%22%20ry%3D%2212%22%20fill%3D%22%23dfeaf5%22/%3E%3Cpath%20d%3D%22M78%2035L92%2060%22%20stroke-width%3D%224%22/%3E%3Cellipse%20cx%3D%2268%22%20cy%3D%2230%22%20rx%3D%2216%22%20ry%3D%2212%22%20fill%3D%22%23dfeaf5%22/%3E%3Cpath%20d%3D%22M124%2035L138%2060%22%20stroke-width%3D%224%22/%3E%3Cellipse%20cx%3D%22114%22%20cy%3D%2230%22%20rx%3D%2216%22%20ry%3D%2212%22%20fill%3D%22%23dfeaf5%22/%3E%3Cpath%20d%3D%22M170%2035L184%2060%22%20stroke-width%3D%224%22/%3E%3Cellipse%20cx%3D%22160%22%20cy%3D%2230%22%20rx%3D%2216%22%20ry%3D%2212%22%20fill%3D%22%23dfeaf5%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "rühren",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20130%22%20width%3D%22200%22%20height%3D%22130%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%3E%3Cpath%20d%3D%22M55%2050L65%20120H135L145%2050Z%22%20fill%3D%22%23f3d9a4%22/%3E%3Cpath%20d%3D%22M120%2010L95%2090%22%20stroke-width%3D%227%22/%3E%3Cpath%20d%3D%22M75%2032q25%20-14%2050%200%22%20/%3E%3C/svg%3E"
+     },
+     {
+      "v": "drücken bis 20",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20130%22%20width%3D%22200%22%20height%3D%22130%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%3E%3Cellipse%20cx%3D%22100%22%20cy%3D%22112%22%20rx%3D%2270%22%20ry%3D%2212%22%20fill%3D%22%23c9c9c9%22/%3E%3Crect%20x%3D%2250%22%20y%3D%2282%22%20width%3D%22100%22%20height%3D%2222%22%20fill%3D%22%23f3d9a4%22/%3E%3Cpath%20d%3D%22M70%2010v55m-12%20-14l12%2016l12%20-16M130%2010v55m-12%20-14l12%2016l12%20-16%22%20stroke-width%3D%226%22/%3E%3C/svg%3E"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was darf in die neue Platte?",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Kreisgespräch",
+    "Erkunden"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe einen Korb mit Sägespänen, einem Stück Rinde, einem kleinen Stein, einem Plastikdeckel und einem Stück Alufolie.\nFragt: „Aus welchen Resten kann eine Holzplatte werden? Legt sie auf den Papierbogen.“",
+   "kinder": "Fühlen und sortieren: Späne und Rinde kommen auf den Bogen, Stein, Plastik und Folie bleiben im Korb.\nSagen: „Das kommt vom Baum.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Korb mit Spänen, Rinde, Stein, Plastikdeckel, Alufolie und 1 Papierbogen"
+    }
+   ],
+   "kommentar": "Die Kinder prüfen an neuen Dingen, woran man einen Holzrest erkennt. Lohnt sich, wenn das Aufräumen schnell ging."
+  },
+  "dida": {
+   "exemplar": "Das selbst gepresste Plättchen steht dafür, dass Reste zu neuem Werkstoff werden können. Am Holz lässt sich das besonders gut zeigen, weil die Späne in der fertigen Platte noch zu sehen sind.",
+   "gegenwart": "Die Kinder sitzen an Tischen und vor Regalen, deren Inneres oft aus Spänen besteht, ohne es zu wissen. Sägemehl und Kleintierstreu kennen viele von zu Hause, halten die Krümel aber eher für Abfall als für Holz.",
+   "zukunft": "In Klasse 3 und 4 werden Vollholz und Holzwerkstoffe unterschieden. Wer einmal selbst gepresst hat, kann dann an eine eigene Erfahrung anknüpfen, warum es Platten aus Teilen gibt. Auch der sparsame Umgang mit Material beginnt mit der Frage, was aus einem Rest noch werden kann.",
+   "struktur": "Ein Brett besteht aus dem gewachsenen Holz, eine Spanplatte aus zerkleinertem Holz, das etwas Klebendes zusammenhält. Drei Dinge wirken zusammen: Späne als Material, Kleister als Bindung und Druck, der die Teile aneinanderbringt.",
+   "zugang": "Vor den Augen der Kinder fällt beim Sägen ein Rest an. Die Frage „wegwerfen oder behalten?“ kann jedes Kind beantworten und macht neugierig, was man damit anfangen könnte. Danach führen Hände und Nase weiter, Lesen ist nirgends nötig.",
+   "reduktion": "Echte Spanplatten werden mit Kunstharz unter Hitze und sehr hohem Druck hergestellt. Das bleibt weg. Kleister und Handdruck zeigen denselben Grundgedanken mit Mitteln, die für Sechsjährige ungefährlich sind.",
+   "methodik": "Vormachen kommt vor dem eigenen Tun, weil Kinder der Klasse 1 eine Folge von Handgriffen sicherer sehen als hören. Gemischt wird allein, gedrückt mit Partner, damit jedes Kind sein eigenes Werkstück hat und beim Pressen nicht wegrutscht. Die Reflexion nutzt getrocknete Proben, denn die eigenen sind noch nass und ließen sich nicht prüfen.",
+   "diff": "Alle forschen, mischen und pressen. Basis macht ein Plättchen aus groben Spänen mit abgezählten Löffeln. Erweitert vergleicht fein und grob in zwei Deckeln und vermutet, was besser hält. Wer beim Rühren noch lose Krümel im Becher hat, bekommt von der Lehrkraft einen halben Löffel Kleister dazu.",
+   "schwierig": "Die Masse ist zu nass: einen Löffel Späne nachgeben. Kinder drücken nur kurz oder nur in der Mitte: das Zählen bis 20 laut mitsprechen und das Brettchen flach auflegen lassen. Die Krümel in der Kante werden nicht gefunden: Lupe und Finger gemeinsam an eine grobe Stelle führen."
+  }
+ },
+ "blaetter": []
+}

@@ -1,0 +1,783 @@
+{
+ "thema": "werken/fasern-faeden",
+ "quellenThemen": [
+  "werken/weben"
+ ],
+ "titel": "Loch im Sack? Wir weben den Stoff wieder zu",
+ "kurz": "Die Kinder untersuchen den Bauplan von Jute und T-Shirt, spannen Kette und Schuss über ein Loch und prüfen, ob ihr gestopfter Flicken hält.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine textile Fläche in sachgemäßer Schrittfolge weben und damit ein Loch im Gewebe haltbar stopfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-we-5",
+    "t": "eine textile Fläche weben und dabei die sachgemäße Schrittfolge einhalten (Spannen der Kettfäden, Einweben der Schussfäden und Verknoten der Kettfäden)."
+   }
+  },
+  "kinderziel": "Heute mache ich ein Loch im Stoff mit eigenen Fäden wieder zu.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Zugprobe und Lupe",
+     "mass": "an zwei Stoffproben richtig",
+     "inhalt": "den Aufbau von Gewebe und Gestrick",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "an Jute und T-Shirt mit den Wörtern „dehnt sich“ und „dehnt sich kaum“",
+     "erw": "an Jute, T-Shirt und einem Stück Filz mit Fachwörtern und Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Schrittstreifen",
+     "mass": "zu zweit in sinnvoller Reihenfolge",
+     "inhalt": "die Arbeitsschritte beim Stopfen",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit fünf Streifen, der erste liegt schon",
+     "erw": "mit allen sechs Streifen und einer Begründung für die Reihenfolge von Kette und Schuss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit stumpfer Nadel und Wollfaden",
+     "mass": "abwechselnd drüber und drunter",
+     "inhalt": "ein Loch im Jutegewebe",
+     "op": "stopfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "auf dem Pappfenster mit schon gespannten Längsfäden",
+     "erw": "frei in der Hand, mit beiden Fadenarten selbst gespannt und dem Karomuster vorher gezeichnet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Flicken",
+     "mass": "mit den Wörtern Kette und Schuss",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum Stopfen ein kleines Weben ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Stopfen ist kleines Weben, weil …“",
+     "erw": "mit dem Zusatz, warum sich ein Loch im Gestrick so nur schlecht flicken lässt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wegwerfen oder retten?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vier Ecken",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Hält wortlos eine Jeans mit Loch am Knie hoch, dann einen Kartoffelsack mit Loch.\nBenennt vier Ecken: wegwerfen, flicken lassen, selbst flicken, so lassen. „Stellt euch hin und nennt einen Grund.“\nSammelt Gründe an der Tafel.\nStellt die Werkaufgabe: „Heute macht ihr ein Loch im Gewebe wieder zu. Womit muss man den Stoff dafür nachbauen?“",
+    "kinder": "Gehen in eine Ecke und begründen, zum Beispiel „Das war teuer“, „Das sieht komisch aus“, „Die ist meine Lieblingshose“.\nVermuten: „Man klebt etwas drauf“, „Man näht es zu“, „Man muss neue Fäden machen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Jeans mit Loch, 1 alter Sack mit Loch"
+     }
+    ],
+    "kommentar": "Die eigene Entscheidung macht die Reparatur zu einer echten Frage. Keine Ecke ist falsch, auch nicht das Wegwerfen mit Grund."
+   },
+   {
+    "phase": "Den Bauplan untersuchen",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt je Paar Jute, ein Stück T-Shirt, eine Lupe und den Reparaturbogen aus.\nMacht vor, wie man sacht zieht und am Juterand einen Faden herauszieht.\nFragt beim Herumgehen: „Was bleibt übrig, wenn du Längs- und Querfäden ziehst?“\nKlärt an der Tafel: Längsfäden heißen Kette, Querfäden Schuss. „Welchen Bauplan hat unser Sack? Also müssen wir weben.“",
+    "kinder": "Ziehen, dehnen und betrachten beide Stoffe, lösen Fäden aus der Jute.\nFüllen die Stofftabelle aus und beschriften die Zeichnung.\nZeigen Kette und Schuss an der eigenen Jute.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Reparaturbogen, Seite 1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Juterest, 1 T-Shirt-Streifen, 1 Lupe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst der Bauplan erklärt, warum das Loch mit zwei Fadenrichtungen geschlossen wird. Der Vergleich mit dem Gestrick schärft den Blick.",
+    "auftrag": [
+     "14 Minuten",
+     "Ziehe an beiden Stoffen, schau mit der Lupe und trage ein.",
+     "Zu zweit, abwechselnd ziehen und schauen",
+     "Vormachen der Lehrkraft, Tafelbild",
+     "Fertig, wenn Tabelle und Zeichnung beschriftet sind",
+     "Vergleich mit dem Nachbarpaar",
+     "Stoffuntersuchung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vergleicht Jute und T-Shirt und sagt „dehnt sich“ oder „dehnt sich kaum“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Untersucht zusätzlich ein Stück Filz: Findet ihr dort Fäden?"
+     }
+    ]
+   },
+   {
+    "phase": "Vormachen und Arbeitsplan legen",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt den Paaren die Schrittstreifen durcheinander: „Schaut zu und legt dann die Reihenfolge.“\nStopft groß an einem Stück Sackleinen mit dicker Schnur: drei Längsfäden vom heilen Stoff über das Loch ins heile Stück, dann zwei Querreihen drüber und drunter, die zweite versetzt.\nNennt die Nadelregel: „Die Nadel ist in der Hand oder steckt im Stoff. Sie liegt nie auf dem Stuhl.“\nLässt zwei Paare ihre Reihenfolge vorlesen.",
+    "kinder": "Schauen zu und zeigen mit dem Finger den Weg der Nadel mit.\nLegen die Streifen in eine Reihenfolge und sagen, warum die Längsfäden zuerst kommen: „Sonst haben die Querfäden nichts zum Durchweben.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittstreifen Stopfen"
+     },
+     {
+      "typ": "frei",
+      "name": "1 großes Sackleinen mit Loch, dicke Schnur, 1 große Stopfnadel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stopfanleitung"
+     }
+    ],
+    "kommentar": "Am großen Modell ist der versetzte Weg von weitem sichtbar. Wer den Plan selbst legt, kann ihn später als Kontrolle nutzen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt fünf Streifen, der erste liegt schon. Zeigt am Modell, an welcher Stelle der Nadelweg zum Streifen passt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt alle sechs Streifen und begründet, warum die Längsfäden vor den Querfäden kommen."
+     }
+    ]
+   },
+   {
+    "phase": "Kette: Längsfäden spannen",
+    "min": 14,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt Jutestücke mit Loch, stumpfe Nadeln und 60 cm helle Wolle aus.\nZeigt am Platz noch einmal den Anfang: 1 cm vor dem Loch beginnen, ein paar Jutefäden auf und ab, über das Loch, drüben wieder ein Stück auf und ab, wenden, etwa 4 mm daneben zurück.\nSagt: „Nicht straff ziehen. An jeder Wende bleibt eine kleine Schlinge.“\nHilft beim Einfädeln und prüft die Abstände.",
+    "kinder": "Fädeln ein und spannen etwa sieben Längsfäden über das Loch.\nKontrollieren mit dem Nachbarkind: Reichen alle Fäden ins heile Gewebe? Liegen sie dicht genug?",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Jutestück mit Loch, 1 stumpfe Stopfnadel, 60 cm helle Wolle, 1 Schere am Tisch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittstreifen Stopfen"
+     }
+    ],
+    "kommentar": "Die Verankerung im heilen Stoff entscheidet, ob der Flicken hält. Die Kontrolle kommt, bevor gewebt wird, denn jetzt lässt sich noch korrigieren.",
+    "auftrag": [
+     "14 Minuten",
+     "Spanne die Längsfäden über das Loch.",
+     "Jedes Kind am eigenen Stück, Kontrolle zu zweit",
+     "Schrittstreifen, Lehrkraft beim Einfädeln",
+     "Fertig, wenn das Loch mit Längsfäden überspannt ist",
+     "Partnerblick: ins heile Gewebe verankert?",
+     "Kette spannen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Arbeitet auf dem Pappfenster, auf dem fünf Längsfäden schon gespannt sind, und spannt die letzten zwei selbst."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spannt alle Längsfäden frei in der Hand und zeichnet danach das Muster im Gitter des Bogens."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Drüber und drunter",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Lässt die Nadeln in den Stoff stecken und alle aufstehen.\nRuft: „Drüber“ (Arme hoch), „drunter“ (in die Hocke), erst langsam, dann mit Wechsel der Anfangsbewegung. Lockert zum Schluss Hände und Schultern.",
+    "kinder": "Bewegen sich im Wechsel und merken: Die nächste Reihe beginnt mit dem Gegenteil.\nSchütteln die Finger aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Freiraum am Platz"
+     }
+    ],
+    "kommentar": "Die Hände brauchen eine Pause. Der Wechsel im Körper bereitet die versetzte nächste Reihe vor."
+   },
+   {
+    "phase": "Schuss: Querfäden einweben",
+    "min": 23,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt 60 cm dunkle Wolle aus. Zeigt: seitlich im heilen Stoff beginnen, dann abwechselnd über und unter jeden Längsfaden, drüben ins heile Stück.\n„Die nächste Reihe macht es genau umgekehrt. Schiebe jede Reihe mit der Nadelspitze an die vorige.“\nFragt: „Zeig mir eine Stelle, an der zwei Reihen gleich laufen.“ Hilft, nur diese Reihe zurückzuziehen.\nZeigt Fertigen das Vernähen: zwei Zentimeter ins heile Gewebe zurückweben, Rest kurz abschneiden.",
+    "kinder": "Weben Reihe für Reihe, schieben an und prüfen den Wechsel.\nZiehen eine falsche Reihe zurück und weben sie neu.\nWer fertig ist, vernäht und hilft beim Einfädeln, ohne die fremde Nadel zu führen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 60 cm dunkle Wolle"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Reparaturbogen, Gitter für Profis"
+     }
+    ],
+    "kommentar": "Das ist die längste Übungszeit, in der die Schrittfolge zur Fertigkeit wird. Fehler lassen sich reihenweise berichtigen und gelten als normal.",
+    "auftrag": [
+     "23 Minuten",
+     "Webe die Querfäden abwechselnd drüber und drunter.",
+     "Jedes Kind für sich, Hilfe beim Nachbarkind holen",
+     "Großes Modell vorn, Schrittstreifen",
+     "Fertig, wenn das Loch zu ist und das Ende vernäht",
+     "Lichtprobe am Fenster",
+     "Loch zuweben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Webt auf dem Pappfenster. Eine Wäscheklammer markiert, ob die Reihe oben oder unten beginnt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht den fertigen Flicken mit der eigenen Zeichnung im Gitter."
+     }
+    ]
+   },
+   {
+    "phase": "Prüfen: Hält der Flicken?",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerkontrolle",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Ruft zum Prüfen: Nadeln in die Nadeldose, Stück für Stück zählen.\nMacht vor: sacht in beide Richtungen ziehen und gegen das Fenster halten.\nBittet, auf Seite 2 die Prüfpunkte gemeinsam anzukreuzen und den Satz allein zu schreiben.",
+    "kinder": "Geben die Nadeln ab.\nPrüfen den Flicken des Partnerkindes und zeigen eine gelungene und eine offene Stelle.\nSchreiben den Satz „Stopfen ist kleines Weben, weil …“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Reparaturbogen, Seite 2"
+     },
+     {
+      "typ": "frei",
+      "name": "Nadeldose"
+     }
+    ],
+    "kommentar": "Zugprobe und Licht zeigen ehrlich, ob die Reparatur trägt. Der eigene Satz verbindet Handwerk und Bauplan.",
+    "auftrag": [
+     "9 Minuten",
+     "Prüft die Flicken und schreibt den Satz.",
+     "Zu zweit prüfen, allein schreiben",
+     "Prüfpunkte auf dem Bogen",
+     "Fertig, wenn alle Kreuze und der Satz stehen",
+     "Partnerkind unterschreibt neben der Tabelle",
+     "Flicken prüfen"
+    ]
+   },
+   {
+    "phase": "Reflexion: Heil ist heil?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die Flicken auf ein Tuch und lässt drei Kinder ihren Satz vorlesen.\nZeigt noch einmal die Jeans: „Würdest du jetzt anders entscheiden? Wann lohnt sich Flicken, wann nicht?“\nDehnt das T-Shirt: „Klappt unser Weben auch hier?“\nDaumenprobe: „Ich kann ein kleines Loch im Gewebe stopfen.“",
+    "kinder": "Lesen vor und zeigen am Flicken Kette und Schuss.\nUrteilen, zum Beispiel „Bei der Lieblingshose lohnt es sich“, „Bei einem sehr großen Loch nimmt man besser einen Aufnäher“.\nVermuten, dass der starre Flicken sich im dehnbaren Stoff nicht mitbewegt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die fertigen Flicken, die Jeans, 1 T-Shirt"
+     }
+    ],
+    "kommentar": "Die Rückkehr zur Abstimmung zeigt, ob sich das Urteil durch eigenes Können verändert hat. Auch „wegwerfen“ darf mit Grund bleiben."
+   }
+  ],
+  "material": "1 Jeans mit Loch, 1 alter Jute- oder Kartoffelsack mit Loch\nJe Kind: 1 Stück grobe Jute (etwa 15 × 15 cm) mit ausgeschnittenem Loch (3 × 3 cm), 1 stumpfe Stopfnadel mit großem Öhr, je 60 cm dicke helle und dunkle Wolle\nBasis: etwa 8 Pappfenster (Rahmen außen 18 × 18 cm) mit aufgeklebter Jute\nJe Paar: 1 Juterest, 1 T-Shirt-Streifen, 1 Lupe\n6 Filzreste, 6 Scheren, 8 Wäscheklammern, 1 Nadeldose\nVorführmodell: großes Stück Sackleinen mit Loch, dicke Schnur, große Stopfnadel",
+  "notizen": "Plan B\n– Geht die Nadel schwer durch die Jute, gröberes Gewebe oder dünnere Wolle nehmen.\n– Wer mit dem Einfädeln nicht zurechtkommt, legt den Faden doppelt um die Nadelspitze, faltet ihn eng und schiebt die Falte durchs Öhr.\nErwartete Ergebnisse\n– Jute dehnt sich kaum und zeigt gekreuzte Fäden, das T-Shirt dehnt sich und zeigt Maschen.\n– Das Muster aus heller Kette und dunklem Schuss ist ein Schachbrett.\nSicherheit\n– Nur stumpfe Nadeln. Sie sind in der Hand oder stecken im Stoff, beim Aufstehen bleiben sie im Stoff.\n– Nadeln beim Austeilen und Einsammeln zählen.\n– Bei Reizung durch Wolle oder Jutestaub Baumwollgarn nehmen und Hände waschen.\nOrganisation\n– Wird die Zeit knapp, genügen fünf Reihen, die Jeansfrage wird nur mündlich beantwortet.\n– Wer früh fertig ist, stopft ein zweites Loch.",
+  "sachanalyse": "Aufbau eines Gewebes\n– Gewebte Stoffe bestehen aus Fäden, die sich im rechten Winkel kreuzen [[dmwebs]]\n– Dabei liegen die Kettfäden in Längsrichtung und die Schussfäden quer dazu [[braunsd]]\n– Die einfachste Verkreuzung ist die Leinwandbindung: Die Kettfäden werden nur abwechselnd gehoben und gesenkt [[dmjacq]]\n– Nicht jeder Stoff ist ein Gewebe [[dmwebs]]\nWeben ohne Webstuhl\n– Beim Stopfweben entsteht kein Fach, die Nadel führt den Schuss Faden für Faden über und unter die Kette [[lpwe10 13]]\n– Erst wird die Kette gespannt, dann der Schuss eingewebt [[lpwe26 13]]\nTextilarbeit im 4. Schuljahr\n– Eine Handreichung aus Oberösterreich sieht für die 4. Schulstufe das Weben mit verschiedenen Materialien vor [[oot 22]]\n– Dieselbe Handreichung nennt schon für die 2. Schulstufe, gewebte und gestrickte Flächen zu erkennen [[oot 38, 40]]",
+  "lernvoraussetzungen": "Die Kinder können eine Nadel mit großem Öhr einfädeln oder mit Hilfe lernen. Weben mit Papier oder auf dem Rahmen ist vielen bekannt. Sie können eine Arbeitsfolge lesen und selbst kontrollieren.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Fäden am Gewebe mit den Fingern greifen und herausziehen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Regel drüber und drunter anwenden",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "sorgsam mit Nadel und Schere umgehen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jeder Stoff ist gewebt.",
+     "b": [
+      "dmwebs"
+     ]
+    },
+    {
+     "t": "Ein Loch schließt man, indem man die Ränder zusammenzieht."
+    },
+    {
+     "t": "Querfäden allein würden das Loch schon schließen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Pappfenster mit vorgespannten Fäden für Kinder mit feinmotorischen Schwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Muster vorhersagen und zweites Loch für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Kette, Schuss, Gewebe, Gestrick an der Tafel mit Zeichnung",
+     "art": "sprache"
+    },
+    {
+     "t": "Löcher vorher ausschneiden, Nadeln abzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Grobe Jute, dicke Wolle und stumpfe Stopfnadeln besorgen",
+    "tage": 14
+   },
+   {
+    "t": "Selbst einen Probeflicken stopfen: Die Nadel muss durch die Jute gehen und das Loch in etwa 30 Minuten zu sein",
+    "tage": 7
+   },
+   {
+    "t": "Eine Jeans mit Loch und einen alten Sack besorgen",
+    "tage": 7
+   },
+   {
+    "t": "28 Jutestücke schneiden, je ein Loch 3 × 3 cm fadengerade ausschneiden",
+    "tage": 2
+   },
+   {
+    "t": "8 Pappfenster bekleben und je fünf Längsfäden spannen",
+    "tage": 1
+   },
+   {
+    "t": "Wolle auf 60 cm zuschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Schrittstreifen und Schadenskarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schrittstreifen Stopfen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Den Faden einfädeln.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1 cm vor dem Loch im heilen Stoff beginnen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Längsfäden dicht nebeneinander über das Loch spannen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Querfäden abwechselnd drüber und drunter führen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jede neue Reihe umgekehrt weben und anschieben.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Fadenende ins heile Gewebe zurückweben.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unser Sack ist ein Gewebe.\nKette = Längsfäden (schon gespannt)\nSchuss = Querfäden (werden eingewebt)\nDrüber, drunter. Nächste Reihe: umgekehrt.\n\nStopfen ist kleines Weben."
+   },
+   {
+    "id": "k3",
+    "name": "Stopfanleitung für die Lehrkraft",
+    "art": "text",
+    "text": "Kette: 1 cm vor dem Loch einstechen, drei bis vier Jutefäden abwechselnd auf und ab. Über das Loch, auf der anderen Seite wieder 1 cm auf und ab. Wenden, etwa 4 mm daneben zurück, dabei versetzt stechen. An jeder Wende eine kleine Schlinge lassen.\nSchuss: Seitlich 1 cm neben dem Loch beginnen. Am Loch abwechselnd über und unter jeden Längsfaden. Nächste Reihe umgekehrt. Jede Reihe mit der Nadelspitze anschieben.\nEnde: 2 cm ins heile Gewebe zurückweben, Rest kurz abschneiden.\nSchrittfolge wie auf den Streifen: einfädeln, beginnen, Längsfäden, Querfäden, umgekehrt weben, Ende zurückweben."
+   },
+   {
+    "id": "k4",
+    "name": "Schadensfälle für die Reserve",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Jeans: ein kleines Loch am Knie",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stoffbeutel: ein Riss so lang wie deine Hand",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wollsocke: ein Loch an der Ferse",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Zugprobe und Lupe an zwei Stoffproben richtig den Aufbau von Gewebe und Gestrick vergleichen.",
+   "Die Schülerinnen und Schüler können mit den Schrittstreifen zu zweit in sinnvoller Reihenfolge die Arbeitsschritte beim Stopfen ordnen.",
+   "Die Schülerinnen und Schüler können mit stumpfer Nadel und Wollfaden abwechselnd drüber und drunter ein Loch im Jutegewebe stopfen.",
+   "Die Schülerinnen und Schüler können am eigenen Flicken mit den Wörtern Kette und Schuss begründen, warum Stopfen ein kleines Weben ist."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stopfen, Flicken oder anders?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt jeder Vierergruppe drei Schadensfälle auf Karten: „Wo reicht Stopfen? Wo braucht ihr etwas anderes? Begründet mit dem Bauplan des Stoffes.“\nFragt danach: „Was ist bei der Socke anders als beim Sack?“",
+   "kinder": "Ordnen die drei Karten zu „stopfen“, „Flicken aufnähen“ oder „wir sind unsicher“.\nBegründen, zum Beispiel: „Die Socke ist gestrickt und dehnt sich, unser Flicken bleibt steif.“\nVergleichen mit der Nachbargruppe.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Schadensfälle für die Reserve"
+    }
+   ],
+   "kommentar": "Das eben Gelernte trifft auf Fälle, die nicht genau passen. Die Kinder müssen Stoffaufbau und Größe des Schadens prüfen, statt das Stopfen überall anzuwenden. Lohnt sich, wenn alle Flicken geprüft sind."
+  },
+  "dida": {
+   "exemplar": "Das Stopfen eines Loches zeigt an einer Handarbeit, wie ein Gewebe entsteht: Zuerst liegt die Kette, dann kreuzt der Schuss sie abwechselnd. Wer das auf neun Quadratzentimetern gemacht hat, hat die Leinwandbindung selbst gebaut. Zugleich steht es für das Reparieren als Alternative zum Wegwerfen.",
+   "gegenwart": "Ein Loch in der Lieblingshose oder im Beutel kennen die Kinder, meistens wird es überklebt, von Erwachsenen geflickt oder das Teil verschwindet. Dass sie selbst etwas retten können, haben viele noch nicht erlebt. Viele haben schon Papierstreifen verwebt und erkennen den Wechsel wieder.",
+   "zukunft": "Kette, Schuss und das abwechselnde Drüber und Drunter tragen das Weben auf dem Rahmen. Einfädeln, Verankern im heilen Stoff und Vernähen werden beim Nähen und Sticken wieder gebraucht. Die Frage, wann sich eine Reparatur lohnt, begleitet jedes spätere Konsumurteil.",
+   "struktur": "Der Flicken hält nur, weil zwei Fadenrichtungen sich gegenseitig festhalten und beide im heilen Gewebe verankert sind. Fehlt die Kette, hat der Schuss nichts zum Kreuzen. Fehlt die Verankerung, zieht sich der Flicken heraus. Der Vergleich mit dem Gestrick zeigt, dass die Reparatur zum Bauplan des Stoffes passen muss.",
+   "zugang": "Eine echte Jeans mit Loch verlangt eine Entscheidung, bevor gearbeitet wird. Die grobe Jute macht jeden einzelnen Faden mit bloßem Auge sichtbar, so dass man den Bauplan ziehen und zählen kann. Der helle und der dunkle Faden zeigen am eigenen Flicken, welche Richtung welche ist.",
+   "reduktion": "Gestopft wird nur ein kleines, gerade ausgeschnittenes Loch in einem groben Leinwandgewebe. Maschenstopfen, Aufnäher und andere Bindungen bleiben weg. Die Kettfäden werden hier nicht verknotet wie am Webrahmen, sondern im heilen Stoff durchgewebt. Die Schrittfolge Kette, Schuss, Sichern bleibt dieselbe.",
+   "methodik": "Vor dem Arbeiten werden Stoffe zerlegt und die Schrittstreifen gelegt, damit die Regel schon bekannt ist, wenn die Finger mit der Nadel beschäftigt sind. Vorgemacht wird mit dicker Schnur an grobem Sackleinen, weil der Wechsel sonst von weitem nicht zu sehen wäre. Zwischen Kette und Schuss liegt die Kontrolle, denn danach lässt sich kaum noch etwas richten.",
+   "diff": "Alle untersuchen, ordnen, stopfen und prüfen. Basis hat ein Pappfenster mit fünf vorgespannten Längsfäden und eine Wäscheklammer als Merkzeichen. Erweitert spannt frei, sagt das Muster im Gitter voraus und untersucht Filz. Die Lehrkraft gibt das Pappfenster, wenn ein Kind nach fünf Minuten noch keinen Längsfaden verankert hat.",
+   "schwierig": "Der Faden wird zu straff gezogen und die Jute wellt sich: Faden lockern und an jeder Wende eine kleine Schlinge lassen. Zwei Reihen laufen gleich: nur diese Reihe zurückziehen und mit dem Finger den Anfang „unten oder oben“ klären. Die Nadel fährt durch den Faden statt drüber oder drunter: stumpfe Spitze zeigen und die Nadel flach führen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Reparaturbogen",
+   "s": {
+    "titel": "Reparaturbogen: Loch im Sack",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Zwei Stoffe, zwei Baupläne.** Ziehe sacht an jedem Stoff. Schau dann mit der Lupe.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Stoff",
+       "Dehnt er sich?",
+       "Unter der Lupe siehst du",
+       "Gewebe oder Gestrick?"
+      ],
+      [
+       "Jute",
+       "[kaum]",
+       "[gekreuzte Fäden]",
+       "[Gewebe]"
+      ],
+      [
+       "T-Shirt",
+       "[deutlich]",
+       "[Schlingen, die Maschen]",
+       "[Gestrick]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 170' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M36 44h164v14H36zM36 72h164v14H36zM36 100h164v14H36zM36 128h164v14H36z' fill='%235b7fa6' stroke='none'/><path d='M50 28h16v132h-16zM80 28h16v132h-16zM110 28h16v132h-16zM140 28h16v132h-16zM170 28h16v132h-16z' fill='%23e6c48f' stroke-width='1.5'/><path d='M50 44h16v14h-16zM110 44h16v14h-16zM170 44h16v14h-16zM80 72h16v14h-16zM140 72h16v14h-16zM50 100h16v14h-16zM110 100h16v14h-16zM170 100h16v14h-16zM80 128h16v14h-16zM140 128h16v14h-16z' fill='%235b7fa6' stroke-width='1.5'/><g fill='%231e2633' stroke='none' font-size='20'><text x='112' y='20'>A</text><text x='12' y='108'>B</text></g></svg>",
+     "ratio": 0.7083333333333334,
+     "breite": 38,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Welche Fäden sind A, welche sind B? Schreibe Kette und Schuss.",
+     "loesung": "A: Kette (Längsfäden). B: Schuss (Querfäden).",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "**Für Profis:** Die Längsfäden sind hell, die Querfäden dunkel. Male im Gitter, welches Muster entsteht.",
+     "loesung": "Ein Schachbrett: Helle und dunkle Kästchen wechseln in jeder Reihe und in jeder Spalte.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 182 182' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><rect x='1' y='1' width='180' height='180' stroke-width='2'/><path d='M31 1v180M1 31h180' stroke-width='1'/><path d='M61 1v180M1 61h180' stroke-width='1'/><path d='M91 1v180M1 91h180' stroke-width='1'/><path d='M121 1v180M1 121h180' stroke-width='1'/><path d='M151 1v180M1 151h180' stroke-width='1'/></svg>",
+     "ratio": 1,
+     "breite": 26,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "text": "**Prüfe deinen Flicken.** Ein anderes Kind prüft mit. Kreuzt an.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Prüfpunkt",
+       "ja",
+       "noch nicht"
+      ],
+      [
+       "Die Längsfäden reichen oben und unten ins heile Gewebe.",
+       "",
+       ""
+      ],
+      [
+       "Die Querfäden laufen abwechselnd drüber und drunter.",
+       "",
+       ""
+      ],
+      [
+       "Gegen das Licht ist kein großes Loch mehr zu sehen.",
+       "",
+       ""
+      ],
+      [
+       "Beim sachten Ziehen löst sich nichts.",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Stopfen ist kleines Weben, weil …",
+     "loesung": "Beispiel: … ich zuerst Längsfäden als Kette spanne und dann den Schuss abwechselnd darüber und darunter führe.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Die Jeans hat ein Loch am Knie. Flicken oder nicht? Entscheide und nenne zwei Gründe.",
+     "loesung": "Beispiel: Ich flicke sie, weil es meine Lieblingshose ist und weil ich so keinen neuen Stoff brauche. Auch eine andere Entscheidung mit Gründen ist richtig.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "So gut gelingt mir das Stopfen:",
+     "art": "smileys",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

@@ -18,7 +18,7 @@
     "t": "Satzglieder ermitteln (z. B. Umstellprobe, Frageprobe)"
    }
   },
-  "grobziel2": "Eigene Texte durch Umstellen von Satzgliedern sprachlich abwechslungsreich überarbeiten",
+  "grobziel2": "Eigene Texte durch Umstellen von Satzgliedern mit verschiedenen Satzanfängen überarbeiten",
   "grobMeta2": {
    "th": [
     "sach",
@@ -26,8 +26,8 @@
    ],
    "kb": "Schreiben",
    "quelle": {
-    "id": "th10-d-10",
-    "t": "sprachliche Operationen nutzen"
+    "id": "th26-d-10",
+    "t": "sprachgestalterische Mittel (z. B. wörtliche Rede, unterschiedliche Satzanfänge) ausdruckverstärkend einsetzen"
    }
   },
   "kinderziel": "Heute finden wir heraus, welche Wörter in einem Satz zusammengehören, und schreiben damit schönere Texte.",
@@ -147,12 +147,13 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt sechs Kindern je eine große Wortkarte zum Satz „Mia liest am Abend ein Buch.“ und lässt sie in dieser Reihenfolge aufstellen.\nStellt „Abend“ allein an den Anfang und fragt: „Ist das noch ein Satz?“\nFragt: „Wer muss mit Abend mitgehen, damit der Satz wieder passt?“",
+    "lehrer": "Gibt sechs Kindern je eine große Wortkarte zum Satz „Mia liest am Abend ein Buch.“ und lässt sie so aufstellen.\nStellt „Abend“ allein an den Anfang und fragt: „Ist das noch ein Satz?“\nFragt: „Wer muss mit Abend mitgehen, damit der Satz wieder passt?“\nNennt das Ziel: „Heute finden wir heraus, welche Wörter zusammengehören.“",
     "kinder": "Lesen den Satz vor.\nSagen: „Das klingt falsch“, „Am muss mit“.\nLassen „am Abend“ gemeinsam an den Anfang gehen und lesen: „Am Abend liest Mia ein Buch.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "sechs große Wortkarten: Mia, liest, am, Abend, ein, Buch"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten für den Einstieg"
      },
      {
       "typ": "frei",
@@ -177,8 +178,8 @@
      1,
      2
     ],
-    "lehrer": "Teilt Blatt 1 aus: Die Karten ausschneiden und zuerst den ersten Satz legen.\nBeschreibt die Probe: „Legt um. Lest laut. Ergibt es noch Sinn?“\nGeht herum und fragt: „Welche Karten bleiben immer zusammen?“\nRegt an, zusammengehörige Karten mit einer Büroklammer zu verbinden.",
-    "kinder": "Schneiden die Karten aus und legen den Satz.\nStellen um, lesen laut und verwerfen sinnlose Folgen.\nVerbinden Karten, die zusammenbleiben, zum Beispiel „ein“, „spannendes“ und „Buch“.\nNotieren zwei neue Sätze auf der Rückseite oder im Heft.",
+    "lehrer": "Teilt Blatt 1 aus: „Schneidet die Karten von Satz 1 aus und legt den Satz.“\nBeschreibt die Probe: „Legt um. Lest laut. Ergibt es noch Sinn? Heißt es noch dasselbe?“\nSagt: „Am neuen Satzanfang denkt ihr euch den Großbuchstaben.“\nGeht herum und fragt: „Welche Karten bleiben immer zusammen?“\nGibt Büroklammern zum Verbinden.",
+    "kinder": "Schneiden die Karten aus und legen den Satz.\nStellen um, lesen laut und verwerfen Folgen ohne Sinn und Fragen.\nKlammern zusammen, was zusammenbleibt, zum Beispiel „ein“, „spannendes“, „Buch“.\nSchreiben zwei neue Stellungen ins Heft.\nSchnelle Paare legen Satz 2.",
     "medien": [
      {
       "typ": "blatt",
@@ -197,13 +198,23 @@
     "kommentar": "Das Legen und laute Lesen ist die Umstellprobe in der Hand. Die Büroklammer hält die Entdeckung fest, ohne dass schon Fachwörter nötig sind.",
     "kommentarAp": "Ein Kind legt, eines liest, dann wird getauscht. So sind beide beteiligt.",
     "auftrag": [
-     "15 Minuten",
+     "20 Minuten",
      "Legt, stellt um, lest laut und klammert zusammen, was zusammenbleibt.",
-     "Zu zweit",
+     "Zu zweit, ein Kind legt, eins liest, dann tauschen",
      "Büroklammern und lautes Lesen",
-     "Fertig, wenn ihr einen Satz zweimal umgestellt und geklammert habt.",
+     "Fertig, wenn Satz 1 zweimal umgestellt, geklammert und im Heft notiert ist.",
      "Vergleicht eure Klammern mit einem anderen Paar.",
      "Blatt 1 „Satzkarten“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Satz 1 und probiert, „am Abend“ an den Anfang zu schieben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt auch Satz 2, sucht alle Aussagesätze, die möglich sind, und prüft, welches Wort nie allein wandern kann."
+     }
     ]
    },
    {
@@ -222,12 +233,17 @@
      3,
      4
     ],
-    "lehrer": "Lässt zwei Paare ihre Klammern zeigen.\nSchreibt an die Tafel den Merksatz: „Was beim Umstellen zusammenbleibt, ist ein Satzglied.“\nUmkreist in zwei umgestellten Sätzen „liest“ rot und fragt: „Wo steht dieses Wort jedes Mal?“\nFragt: „Warum ist am Abend ein Satzglied?“",
-    "kinder": "Zeigen ihre umgestellten Sätze.\nStellen fest: „Liest steht immer an zweiter Stelle.“ Lernen die Namen Satzglied und Prädikat.\nAntworten: „Weil am und Abend nur zusammen Sinn ergeben und gemeinsam wandern.“",
+    "lehrer": "Lässt zwei Paare ihre Klammern zeigen.\nSchreibt den Merksatz an: „Was beim Umstellen zusammenbleibt, ist ein Satzglied.“\nHält zwei umgestellte Sätze an der Tafel fest und lässt „liest“ rot einkreisen: „Wo steht dieses Wort jedes Mal?“\nNennt den Namen Prädikat.\nFragt: „Warum ist am Abend ein Satzglied?“",
+    "kinder": "Zeigen ihre umgestellten Sätze.\nStellen fest: „Liest steht immer an zweiter Stelle.“\nBegründen: „Am und Abend gehen nur zusammen, allein ergibt der Satz keinen Sinn.“",
     "medien": [
      {
       "typ": "frei",
       "name": "Tafel mit Merksatz und zwei Sätzen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Begriffe kommen erst nach der Erfahrung. Das Prädikat bleibt an zweiter Stelle, auch wenn andere Glieder wandern.",
@@ -246,15 +262,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt vier Gruppen als „Satzglieder“ eines Satzes auf und ruft: „Am Abend nach vorn!“",
-    "kinder": "Stehen auf, wechseln als Satzglied die Stelle und sprechen den neuen Satz.",
+    "lehrer": "Gibt vier Gruppen je eine Karte: „Tom“, „spielt“, „nach der Schule“, „im Hof“, und stellt sie als Satz auf.\nRuft: „Nach der Schule nach vorn!“, dann „Im Hof nach vorn!“\nFragt jedes Mal: „Wer muss sich noch bewegen?“",
+    "kinder": "Stehen als Satzglied in der Reihe.\nDie gerufene Gruppe geht nach vorn, alle beraten, wer Platz macht, sodass „spielt“ an zweiter Stelle bleibt.\nSprechen den neuen Satz im Chor.",
     "medien": [
      {
       "typ": "frei",
       "name": "freie Fläche vor der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzglieder für die Bewegungspause"
      }
     ],
-    "kommentar": "Die Kinder erleben den Wechsel der Plätze noch einmal am eigenen Körper.",
+    "kommentar": "Die Gruppen müssen selbst herausfinden, wer den Platz tauscht. So wird die zweite Stelle des Prädikats angewendet und nicht nur beobachtet.",
     "kommentarAp": "Die Pause holt die Kinder aus dem Sitzen und hält beim Thema."
    },
    {
@@ -273,7 +294,7 @@
      2,
      3
     ],
-    "lehrer": "Stellt die beiden Aufgaben von Blatt 2 vor und erinnert: „Umstellen und laut lesen.“\nSetzt sich zu unsicheren Kindern und legt mit Wortkarten nach.\nFragt: „Wo steht das Prädikat in deinem neuen Satz?“",
+    "lehrer": "Stellt die Aufgaben von Blatt 2 vor und erinnert: „Umstellen und laut lesen.“\nSetzt sich zu unsicheren Kindern und legt mit Wortkarten nach.\nFragt: „Wo steht das Prädikat in deinem neuen Satz?“",
     "kinder": "Trennen die Satzglieder mit Strichen und schreiben umgestellte Sätze.\nMarkieren das Prädikat rot.\nVergleichen mit dem Nachbarkind.",
     "medien": [
      {
@@ -284,6 +305,11 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Trennstriche zeigen, ob die Kinder ganze Wortgruppen sehen oder einzelne Wörter abtrennen. Das Umstellen bestätigt die Grenze.",
@@ -322,16 +348,26 @@
       "ref": "b3"
      }
     ],
-    "kommentar": "Die Umstellprobe wird zum Werkzeug beim Schreiben. Das Ziel ist ein besserer Text, nicht nur das Bestimmen.",
+    "kommentar": "Die Umstellprobe wird zum Werkzeug beim Schreiben. Aufgabe 3 verlangt ein Urteil: Nicht jeder Satz muss umgestellt werden, der Text soll gut klingen.",
     "kommentarAp": "Die Kinder sehen den Nutzen für ihre eigenen Texte. Ihre Fassungen werden gewürdigt, mehrere Lösungen sind richtig.",
     "auftrag": [
-     "14 Minuten",
+     "19 Minuten",
      "Schreibe die Sätze so um, dass sie verschieden anfangen.",
      "Zuerst allein, dann mit dem Nachbarkind",
      "Satzanfänge: Am Morgen, Danach, Am Nachmittag, Am Abend",
      "Fertig, wenn mindestens zwei Sätze anders anfangen.",
-     "Lest euch die Texte vor.",
+     "Lest euch die Texte vor und zeigt das Verb.",
      "Blatt 3 „Pauls Tag“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1: zwei Sätze mit den Satzanfängen „Am Morgen“ und „Danach“ neu schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgabe 2 und 3: den ganzen Text neu schreiben und begründen, welcher Satz mit Paul beginnen darf."
+     }
     ]
    },
    {
@@ -349,12 +385,13 @@
      4,
      5
     ],
-    "lehrer": "Fragt: „Wie findest du heraus, was zusammengehört?“\nZeigt „Der kleine Hund bellt laut.“ und fragt nach den Satzgliedern.\nLässt mit Smileys einschätzen: „Ich kann die Umstellprobe.“\nGibt einen Ausblick: „Nächstes Mal fragen wir nach den Satzgliedern mit Wer und Was.“",
-    "kinder": "Erklären: „Ich stelle um und lese laut.“\nStellen um: „Laut bellt der kleine Hund.“\nSchätzen sich ein und nennen, was schwer war.",
+    "lehrer": "Fragt: „Wie findest du heraus, was zusammengehört?“\nHängt „Der kleine Hund bellt laut.“ an: „Zeigt mit den Händen, wo ihr trennt.“\nFragt: „Warum nicht zwischen Der und kleine?“\nLässt mit Smileys einschätzen: „Ich kann die Umstellprobe.“\nGibt den Ausblick auf die Frage nach dem Namen der Satzglieder.",
+    "kinder": "Erklären: „Ich stelle um und lese laut.“\nTrennen: „Der kleine Hund | bellt | laut.“ und stellen um: „Laut bellt der kleine Hund.“\nBegründen: „Der kleine Hund geht immer zusammen.“\nSchätzen sich ein und nennen, was schwer war.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Satzstreifen „Der kleine Hund bellt laut.“"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satz für die Reflexion"
      },
      {
       "typ": "frei",
@@ -365,8 +402,8 @@
     "kommentarAp": "Jede Stimme zählt, auch ein „noch nicht sicher“ wird freundlich angenommen."
    }
   ],
-  "material": "Sechs große Wortkarten für den Einstieg, Satzstreifen für die Reflexion, Smiley-Karten\nFür jedes Paar: Blatt 1 „Satzkarten“, Schere, Büroklammern\nFür jedes Kind: Blatt 2 „Satzglieder-Werkstatt“, Blatt 3 „Pauls Tag“\nWerkzeug der App: Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Methode: umstellen und laut lesen. Subjekt und Objekt werden erst in den folgenden Stunden benannt.\n– Die Probe wird gleich zum Schreiben genutzt.\n\nDifferenzierung\n– Basis: nur der erste Satz auf Blatt 1, auf Blatt 2 die Trennaufgabe, auf Blatt 3 zwei Sätze mit Satzanfängen.\n– Erweitert: zweiter Satz mit mehreren Stellungen, Umstellaufgabe mit Sternen, alle Sätze auf Blatt 3 und Begründung.\n– Sprache: Die Wörter Satz, Satzglied, umstellen und Prädikat hängen sichtbar. Lautes Vorlesen hilft beim Prüfen.\n\nWenn die Zeit knapp wird\n– Die Bewegungspause verkürzen. Die Überarbeitung von Pauls Text kann zur Hausaufgabe oder in die nächste Stunde.\n\nSicherheit\n– Schere nur zum Ausschneiden benutzen und geschlossen mit dem Griff voran weitergeben.",
+  "material": "Je Paar: Blatt 1, 2 Scheren, etwa 6 Büroklammern\nJe Kind: Blatt 2, Blatt 3, Heft, Stift, Rotstift\nSmiley-Karten, Timer; für die Reserve Notizzettel",
+  "notizen": "Plan B\n– Das Schneiden dauert: Nur Satz 1 schneiden, Satz 2 bleibt mündlich.\n– Zeit knapp: Bewegungspause nur mit einem Ruf; Pauls Tag nach zwei Sätzen beenden.\nErwartete Ergebnisse\n– Siehe „Lösungen“. Bei Pauls Tag sind viele Fassungen richtig.\n– Die meisten Paare finden „am Abend“ und „ein spannendes Buch“. Manche trennen „spannendes“ ab: laut vorlesen lassen.\nSicherheit\n– Schere nur zum Schneiden, geschlossen mit dem Griff voran weitergeben.\nOrganisation\n– Paare vorher festlegen, eine sichere Leserin oder ein sicherer Leser je Paar.",
   "sachanalyse": "Satzglieder und Umstellprobe\n– Ein Satz besteht aus Satzgliedern. Ein Satzglied kann ein einzelnes Wort oder eine Wortgruppe sein [[gsg 85]]\n– Satzglieder lassen sich umstellen, ohne dass sich der Sinn verändert. So findet man sie mit der Umstellprobe [[gsg 85]]\n– Beispiel: Aus „Das Eichhörnchen sammelt im Herbst viele Nüsse“ wird „Im Herbst sammelt das Eichhörnchen viele Nüsse“ [[gsg 85]]\nDas Prädikat\n– Das Prädikat wird immer mit einem Verb gebildet [[gsg 87]]\n– Im Aussagesatz steht es immer an zweiter Stelle, auch wenn man Satzglieder umstellt [[gsg 88]]\n– Es kann aus mehreren Teilen bestehen. Dann rutscht ein Teil ans Satzende, man spricht von einer Satzklammer [[gsg 89]]\nEinordnung der anderen Satzglieder\n– Nach dem Subjekt fragt man mit wer oder was [[gsg 90]]\n– Objekte ergänzen den Satz, sie stehen je nach Verb im 2., 3. oder 4. Fall [[gsg 93]]\n– Ort, Zeit, Grund sowie Art und Weise werden durch adverbiale Bestimmungen angegeben [[gsg 100]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sätze flüssig, kennen die Satzschlusszeichen und unterscheiden Nomen und Verb. Mit Wortkarten haben sie schon Sätze gelegt. Den Begriff Satzglied kennen sie noch nicht.",
   "lv": {
@@ -436,6 +473,153 @@
    "Die Schülerinnen und Schüler können an umgestellten Sätzen sicher das Prädikat an zweiter Stelle zeigen.",
    "Die Schülerinnen und Schüler können an zwei Beispielsätzen mit eigenen Worten begründen, warum „am Abend“ ein einziges Satzglied ist.",
    "Die Schülerinnen und Schüler können beim Überarbeiten eines kurzen Textes abwechslungsreich die Satzanfänge durch Umstellen verändern."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten für den Einstieg",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mia",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "liest",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "am",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Abend",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ein",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Buch",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzglieder für die Bewegungspause",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Tom",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "spielt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "nach der Schule",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "im Hof",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was beim Umstellen zusammenbleibt, ist ein Satzglied.\n\nAm Abend | liest | Mia | ein Buch.\nMia | liest | am Abend | ein Buch.\n\n„liest“ ist das Prädikat.\nIm Aussagesatz steht es an zweiter Stelle.\n\nDer Satzanfang wird großgeschrieben."
+   },
+   {
+    "id": "k4",
+    "name": "Satz für die Reflexion",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Der kleine Hund bellt laut.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Blatt 1: Mia | liest | am Abend | ein spannendes Buch.\nDer Gärtner | gießt | am Morgen | die Blumen.\n\nBlatt 2, Aufgabe 1:\nLena | füttert | am Morgen | die Hühner.\nDer alte Bauer | holt | frische Eier.\nIm Stall | schläft | eine Katze.\nNach der Schule | spielen | die Kinder | im Garten.\nAufgabe 2, zum Beispiel: Im Wald bauen die Kinder eine Hütte. Am Sonntag backt Oma einen Kuchen.\n\nBlatt 3: mehrere Fassungen sind richtig. Das Verb steht an zweiter Stelle."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der zweiteilige Chef",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Schreibt an: „Mia hat am Abend ein Buch gelesen.“\nSagt: „Schreibt die Wörter auf Zettel und stellt um. Was macht das Verb diesmal?“",
+   "kinder": "Legen und stellen um: „Am Abend hat Mia ein Buch gelesen.“\nBeschreiben: „hat bleibt an zweiter Stelle, gelesen bleibt ganz hinten.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Notizzettel, Stift"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Überarbeitung früh fertig ist. Die Kinder stoßen auf ein Prädikat aus zwei Teilen und prüfen daran, ob ihre Regel von der zweiten Stelle noch gilt."
+  },
+  "dida": {
+   "exemplar": "An „Mia liest am Abend ein spannendes Buch“ lässt sich zeigen, was für jeden deutschen Aussagesatz gilt: Manche Wörter wandern nur gemeinsam, und das Verb hält seinen Platz. Wer das an zwei Sätzen mit den Händen erfahren hat, kann jeden eigenen Satz ebenso prüfen.",
+   "gegenwart": "In Geschichten einer dritten Klasse kann jeder Satz mit demselben Namen oder mit „Dann“ beginnen. Beim Vorlesen fällt das Eintönige auf, offen bleibt aber, was sie außer dem ersten Wort noch verschieben dürfen.",
+   "zukunft": "Auf der Umstellprobe bauen Frageprobe und Fachwörter auf, mit denen Subjekt, Objekte und Angaben benannt werden. Beim Überarbeiten und im Englischunterricht, wo die Stellung anders ist, hilft es zu wissen, dass ein Satz aus verschiebbaren Gruppen besteht.",
+   "struktur": "Ein Satzglied ist, was sich nur als Ganzes verschieben lässt. Es kann ein Wort sein wie Mia oder eine Gruppe wie ein spannendes Buch. Das Prädikat bleibt im Aussagesatz an zweiter Stelle, deshalb zieht jedes Glied, das nach vorn rückt, ein anderes hinter das Verb.",
+   "zugang": "„Abend liest Mia am ein Buch“ klingt falsch, und jedes Kind hört das. Aus diesem Ohrenurteil entsteht die Frage, was zusammengehört. Karten in der Hand, Büroklammern und der eigene Körper in der Pause machen das Zusammenwandern sichtbar.",
+   "reduktion": "Ausgewählt sind die Umstellprobe und die Namen Satzglied und Prädikat. Subjekt, Objekt und Angaben bleiben unbenannt. Fragesätze werden beim Legen verworfen, damit die zweite Stelle gilt. Dass sich beim Umstellen die Betonung verschiebt, der Sinn aber bleibt, genügt hier; feine Unterschiede werden nicht zerlegt.",
+   "methodik": "Die Probe kommt vor dem Begriff, weil das Wort Satzglied sonst leer bleibt. Zu zweit, weil ein Kind legt und das andere hört, ob es noch ein Satz ist. Getrennt wird erst auf Blatt 2 mit Strichen, wenn die Kinder das Umlegen im Kopf machen können. Am Ende steht das Schreiben, damit die Probe nicht bloß eine Übung zum Bestimmen bleibt.",
+   "diff": "Alle legen Satz 1, trennen Sätze und schreiben mindestens zwei Sätze von Pauls Tag um. Basis bleibt bei Satz 1, trennt und erhält zwei Satzanfänge. Erweitert legt Satz 2, schreibt eigene Sätze und den ganzen Text und begründet. Wer auf Blatt 2 nach dem ersten Satz einzelne Wörter abtrennt, legt den nächsten noch einmal mit Zetteln.",
+   "schwierig": "Artikel und Nomen werden getrennt: die Karte „Der“ allein nach vorn schieben und vorlesen lassen. Kinder stellen zur Frage um: „Liest Mia am Abend ein Buch?“ gelten lassen als Satz und bitten, einen Erzählsatz zu bilden. Beim Umschreiben steht „Am Morgen Paul frühstückt“: auf das Verb an der zweiten Stelle zeigen."
+  },
+  "vorher": [
+   {
+    "t": "Blätter 1 bis 3 für jedes Kind drucken (Blatt 1 je Paar)",
+    "tage": 1
+   },
+   {
+    "t": "Große Wortkarten und Satzstreifen drucken",
+    "tage": 1
+   },
+   {
+    "t": "Scheren, Büroklammern und Smiley-Karten abzählen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -444,7 +628,9 @@
    "name": "Satzkarten",
    "s": {
     "titel": "Satzkarten zum Umlegen",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -485,7 +671,8 @@
    "s": {
     "titel": "Satzglieder-Werkstatt",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -523,6 +710,14 @@
       "Die Kinder {S} | bauen {P} | im Wald {O} | eine Hütte {A}.",
       "Oma {S} | backt {P} | am Sonntag {Z} | einen Kuchen {A}."
      ]
+    },
+    {
+     "anw": "Schreibe einen eigenen Satz mit vier Satzgliedern. Stelle ihn zweimal um.",
+     "loesung": "Zum Beispiel: Ben liest am Abend im Bett. Am Abend liest Ben im Bett. Im Bett liest Ben am Abend.",
+     "niveau": 3,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -532,7 +727,8 @@
    "s": {
     "titel": "Pauls Tag",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

@@ -1,0 +1,883 @@
+{
+ "thema": "mathe/ebene-figuren",
+ "titel": "Ist ein Quadrat auch ein Rechteck? Die Klasse streitet",
+ "kurz": "Die Kinder prüfen acht Vierecke, ordnen sie in zwei Schnurkreise und belegen mit Gegenbeispielen, was für jedes Quadrat gilt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beziehungen zwischen Quadrat, Rechteck und Raute anhand ihrer Eigenschaften beschreiben, begründen und in einem Familienbild ordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "Beziehungen zwischen ebenen Figuren beschreiben, begründen und systematisieren"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute kläre ich mit Beweisen, ob ein Quadrat auch ein Rechteck ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Gruppe",
+     "mass": "vollständig",
+     "inhalt": "die Bedingungen für Rechteck, Quadrat und Raute auf einem Ausweis",
+     "op": "festhalten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Satzstreifen zur Auswahl, die er richtig zuordnet",
+     "erw": "mit eigenen Sätzen, so knapp, dass nichts doppelt gesagt wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Faltwinkel und Lineal",
+     "mass": "sorgfältig",
+     "inhalt": "an Vierecken rechte Winkel und gleich lange Seiten",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an den Karten A, B, C und E, die gerade oder klar liegen",
+     "erw": "an den schräg liegenden Karten D, G, F und H"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in zwei sich überschneidenden Schnurkreisen",
+     "mass": "nach den geprüften Eigenschaften",
+     "inhalt": "die Vierecke",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Häkchen aus der Prüftabelle",
+     "erw": "und zusätzlich eine selbst erfundene Figur, die in keinen Kreis gehört"
+    },
+    "quelle": {
+     "id": "th26-m-17",
+     "t": "Beziehungen zwischen ebenen Figuren beschreiben, begründen und systematisieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei Sätzen mit „jedes“ mit den Eigenschaften aus den Ausweisen oder mit einem Gegenbeispiel",
+     "mass": "schlüssig",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "ob sie stimmen oder nicht"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er bei falschen Sätzen eine Karte als Gegenbeispiel zeigt und den Satzanfang „Karte … zeigt …“ nutzt",
+     "erw": "für beide Richtungen, mit einer Begründung aus den Eigenschaften und einem eigenen „jedes“-Satz über Parallelogramme"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Vier Ecken",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vier Ecken",
+     "Brainstorming"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt an: „Ein Quadrat ist ein Rechteck.“\nBenennt die vier Ecken des Raums: stimmt, stimmt nicht, kommt darauf an, weiß noch nicht.\nBittet aus jeder Ecke ein Argument und schreibt es wortgetreu mit.\nZählt die Ecken und notiert die Zahlen. Gibt keine Antwort.",
+    "kinder": "Stellen sich in eine Ecke.\nBegründen, zum Beispiel: „Ein Quadrat sieht anders aus.“ oder „Es hat auch vier Ecken und gerade Seiten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Eckenschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Eckenschilder"
+     }
+    ],
+    "kommentar": "Jedes Kind legt sich fest. Die wörtlich notierten Argumente sind später prüfbar."
+   },
+   {
+    "phase": "Ausweise schreiben",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe ein Placemat-Blatt: „Was muss eine Figur haben, damit sie Rechteck heißen darf? Erst jedes Kind für sich, dann in die Mitte.“\nDann dasselbe kurz für Quadrat und Raute.\nSammelt je Ausweis einen Satz und hängt die Ausweise an die Tafel. Korrigiert mit der Karte „Ausweise“.",
+    "kinder": "Schreiben eigene Bedingungen in ihr Feld.\nEinigen sich in der Mitte.\nVergleichen mit den anderen Gruppen, zum Beispiel: „Unser Rechteck braucht vier rechte Winkel.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Placemat-Blatt (A3)"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Plakatstreifen für die Ausweise"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen für den Ausweis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ausweise (Lösung)"
+     }
+    ],
+    "kommentar": "Der Ausweis macht aus dem Gefühl „sieht aus wie“ eine prüfbare Bedingung. Sichtbare Eigenschaften statt Aussehen sind der Weg zum Begriff.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreibt, was Rechteck, Quadrat und Raute haben müssen.",
+     "Zu viert mit Placemat",
+     "Satzstreifen, Lehrkraft",
+     "Fertig, wenn in der Mitte zu jeder Figur Bedingungen stehen.",
+     "Vergleich mit den Ausweisen an der Tafel",
+     "Ausweise"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sucht aus den Satzstreifen die passenden aus und legt sie zum Figurennamen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Formuliert selbst und streicht Bedingungen, die schon in anderen stecken."
+     }
+    ]
+   },
+   {
+    "phase": "Werkbank: Figuren prüfen",
+    "min": 20,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt das Falten eines rechten Winkels: ein Papier zweimal falten.\nVerteilt je Gruppe die acht Karten, jedes Kind nimmt zwei und schneidet sie aus.\nSagt: „Legt den Faltwinkel an jede Ecke. Messt jede Seite. Erst dann kreuzt an.“\nGeht herum und fragt bei D: „Sieht schief aus. Was sagt der Faltwinkel?“",
+    "kinder": "Schneiden ihre zwei Karten aus und falten einen Faltwinkel.\nPrüfen die eigenen Karten, tragen Ja oder Nein in die Prüftabelle ein, tauschen die Karten im Uhrzeigersinn, bis jedes Kind alle acht kennt.\nStaunen bei D und G: Auch schräge Figuren haben rechte Winkel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Blatt Schmierpapier für den Faltwinkel, 1 Lineal"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die gedrehten Figuren D und G brechen das Bild, ein Quadrat müsse gerade liegen. Messen ersetzt das Schätzen.",
+    "auftrag": [
+     "20 Minuten",
+     "Prüfe jede Karte auf rechte Winkel und gleich lange Seiten.",
+     "Erst allein, dann vergleicht ihr in der Vierergruppe",
+     "Faltwinkel, Lineal, Ausweise an der Tafel",
+     "Fertig, wenn die Tabelle ausgefüllt ist.",
+     "Abweichungen gemeinsam nachmessen",
+     "Prüftabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit den Karten A, B, C und E und trägt Ja oder Nein ein. Die anderen Karten folgen beim Tauschen mit Hilfe des Gruppenkinds."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beginnt mit D, F, G und H, schreibt den Namen dazu und erklärt beim Tauschen, wie man an schrägen Figuren den Faltwinkel anlegt."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Ich bin ein Rechteck",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft: „Zu viert: Stellt euch so, dass ihr die Ecken eines Rechtecks seid. Jetzt eines Quadrats.“",
+    "kinder": "Stellen sich auf und prüfen mit Schritten die Seitenlängen.",
+    "medien": [],
+    "kommentar": "Die Eigenschaften werden mit dem ganzen Körper hergestellt."
+   },
+   {
+    "phase": "Zwei Schnurkreise: Wohin mit dem Quadrat?",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt an jede Gruppe zwei Wollschnüre und die Schilder „vier rechte Winkel“ und „vier gleich lange Seiten“.\nSagt: „Jede Karte gehört an genau eine Stelle. Legt die Schnüre so, dass das möglich ist.“\nWartet, bis die Gruppen beim Quadrat stocken. Fragt: „Muss ein Kreis wirklich getrennt vom anderen liegen?“",
+    "kinder": "Ordnen die acht Karten ein.\nStreiten bei A und D und schieben die Kreise übereinander.\nKleben die Karten auf ein A3-Blatt und zeichnen die Kreise nach: das Familienbild.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Wollschnüre (etwa 1,5 m), 1 A3-Blatt, Klebestift"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Schilder für die Kreise"
+     }
+    ],
+    "kommentar": "Erst der Zwang „genau eine Stelle“ führt zur Überschneidung. Die Kinder erfinden die Schnittmenge selbst.",
+    "auftrag": [
+     "15 Minuten",
+     "Ordnet alle acht Karten in zwei Kreise ein und klebt das Familienbild.",
+     "In der Vierergruppe",
+     "Prüftabellen, Schilder",
+     "Fertig, wenn alle Karten kleben und die Kreise gezeichnet sind.",
+     "Mit einer Nachbargruppe vergleichen",
+     "Familienbild der Vierecke"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die zwei Häkchen der Karte vor und legt sie in den passenden Bereich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet eine neue Figur, die in keinen Kreis gehört, und eine, die in die Mitte gehört."
+     }
+    ]
+   },
+   {
+    "phase": "Streitgespräch mit Beweispflicht",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hängt ein Familienbild auf und wiederholt: „Ein Quadrat ist ein Rechteck.“\nFragt: „Reicht eine Karte, um zu zeigen, dass das für jedes Quadrat gilt?“ Wartet auf Zweifel.\nRegel an der Tafel: „Stimmt für jedes: Begründe mit dem Ausweis. Stimmt nicht: Eine Karte als Gegenbeispiel genügt.“\nFragt: „Und ist jedes Rechteck ein Quadrat?“\nStimmt neu ab und vergleicht mit den Zahlen vom Anfang.",
+    "kinder": "Überlegen: „Eine Karte zeigt nur ein Quadrat.“\nBegründen mit dem Ausweis: „Jedes Quadrat hat vier rechte Winkel. Mehr braucht ein Rechteck nicht.“ A dient als Beispiel.\nWiderlegen: „B ist ein Rechteck, aber kein Quadrat.“\nÄndern ihre Meinung und sagen, was sie überzeugt hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Familienbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Satzanfänge für das Streitgespräch"
+     }
+    ],
+    "kommentar": "Ein Gegenbeispiel widerlegt einen „jedes“-Satz sofort, ein Beispiel bestätigt ihn aber nicht. Diesen Unterschied erleben die Kinder am selben Satzpaar."
+   },
+   {
+    "phase": "Urteile allein",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verweist auf die Sätze auf dem Urteilsblatt: „Entscheide. Stimmt der Satz, begründe mit den Eigenschaften. Stimmt er nicht, nenne eine Karte.“\nHängt nach 8 Minuten die Lösung auf.",
+    "kinder": "Kreuzen an und schreiben die Begründung oder das Gegenbeispiel.\nVergleichen mit der Lösung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösung zum Urteilsblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Ausweis Parallelogramm"
+     }
+    ],
+    "kommentar": "Die vier Sätze prüfen beide Richtungen. Allein am Platz zeigt sich, wer begründen und widerlegen auseinanderhält.",
+    "auftrag": [
+     "10 Minuten",
+     "Entscheide bei jedem Satz und begründe oder widerlege ihn.",
+     "Jedes Kind für sich",
+     "Familienbild, Ausweise",
+     "Fertig, wenn vier Sätze entschieden sind.",
+     "Lösung an der Tafel",
+     "Urteilsblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Entscheidet die ersten drei Sätze, nennt bei falschen die Karte und spricht beim ersten Satz die Eigenschaften dem Nachbarkind vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet alle vier Sätze schriftlich und erfindet einen eigenen „jedes“-Satz über Parallelogramme."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was gilt jetzt?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Liest die ersten Argumente vor: „Welches hält noch?“\nVerteilt Zettel: „Vervollständige: Jedes Quadrat ist ein …, aber nicht jedes … ist ein …“",
+    "kinder": "Streichen oder bestätigen Argumente.\nSchreiben ihren Satz und geben ihn beim Hinausgehen ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Zettel"
+     }
+    ],
+    "kommentar": "Der Satz zeigt jeder Lehrkraft in einer Minute, wer beide Richtungen auseinanderhält."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Placemat-Blatt A3, 1 weiteres A3-Blatt, 2 Wollschnüre, 1 Klebestift, 1 Schere\nJe Kind: 1 Schmierpapier, 1 Lineal, 1 Zettel\nLehrkraft: 4 Eckenschilder, 3 Plakatstreifen\nReserve je Gruppe: 4 gelochte Pappstreifen (15 cm), 4 Musterklammern",
+  "notizen": "Fachliches\n– D ist ein gedrehtes Quadrat, G ein gedrehtes Rechteck, C eine Raute ohne rechte Winkel, H ein Drachen, F hat nur zwei rechte Winkel.\nSchnelle Gruppen\n– Zeichnen ein Trapez und überlegen, ob es in einen Kreis passt.\nWenn die Zeit knapp wird\n– Die Bewegungspause verkürzen, beim Urteilsblatt nur die ersten drei Sätze.",
+  "sachanalyse": "Figuren und ihre Eigenschaften\n– Kinder sollen die Eigenschaften von Grundformen untersuchen und beschreiben, etwa rechte Winkel, parallele Seiten und gleiche Seitenlängen [[pkcwfi]]\n– Beziehungen zwischen Formen zu verstehen, gehört ebenfalls zu den Zielen [[pkcwfi]]\n– Beim Beschreiben sollen Begriffe wie Rechteck, Quadrat, Seite, Ecke und parallel fachgerecht verwendet werden [[pkcwfo]]\n– Kinder sollen geometrische Formen nach ihren Eigenschaften sortieren [[pkcwfo]]\nWie Begriffe entstehen\n– Am Anfang nehmen Kinder Grundformen oft als Ganzes wahr [[pkcwef]]\n– Durch Untersuchen, Beschreiben und Vergleichen kann ein geometrisches Begriffsverständnis wachsen [[pkcwef]]\nRechte Winkel und Papier\n– Rechte Winkel kann man mit dem Geodreieck messen und zeichnen [[mrdk 273, 275]]\n– Parallelen können senkrecht, waagerecht oder schräg liegen, die Ausrichtung ist egal [[mrdk 273, 275]]\n– Auf Karopapier lassen sich Rechtecke leicht zeichnen, Rauten dagegen schwer [[pkepkze]]",
+  "lernvoraussetzungen": "Die Kinder benennen Dreieck, Viereck, Rechteck und Quadrat, kennen den rechten Winkel aus früherem Falten und messen mit dem Lineal in Zentimetern und Millimetern.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Seiten mit dem Lineal messen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen rechten Winkel mit dem Faltwinkel prüfen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "im Gespräch auf andere Argumente eingehen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Quadrat ist kein Rechteck, weil es anders aussieht."
+    },
+    {
+     "t": "Eine gedrehte Figur ist kein Quadrat, sondern eine Raute."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzstreifen und gerade Karten für Kinder mit Unsicherheit beim Messen",
+     "art": "diff"
+    },
+    {
+     "t": "Parallelogramm, eigene Figuren und allgemeine Sätze für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "jedes, nicht jedes und manche an Beispielen aus der Klasse klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten auf festem Papier, damit sie öfter gelegt werden können",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Blatt b1 je Gruppe einmal kopieren, auf Karton wenn möglich",
+    "tage": 2
+   },
+   {
+    "t": "Blatt b2 je Kind kopieren",
+    "tage": 2
+   },
+   {
+    "t": "Die acht Karten selbst mit Faltwinkel und Lineal prüfen",
+    "tage": 2
+   },
+   {
+    "t": "Wollschnüre zuschneiden und Eckenschilder aufhängen",
+    "tage": 0
+   },
+   {
+    "t": "Für die Reserve 24 Pappstreifen schneiden und an beiden Enden lochen",
+    "tage": 2
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Eckenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "stimmt",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "stimmt nicht",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "kommt darauf an",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "weiß noch nicht",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzstreifen für den Ausweis",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich habe vier Ecken und vier Seiten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Alle vier Winkel sind rechte Winkel.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Alle vier Seiten sind gleich lang.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich darf nicht schief liegen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich bin länger als breit.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ausweise (Lösung)",
+    "art": "text",
+    "text": "Rechteck: Viereck mit vier rechten Winkeln.\nQuadrat: Viereck mit vier rechten Winkeln und vier gleich langen Seiten.\nRaute: Viereck mit vier gleich langen Seiten.\nDie Streifen ‚Ich darf nicht schief liegen‘ und ‚Ich bin länger als breit‘ gehören zu keinem Ausweis."
+   },
+   {
+    "id": "k4",
+    "name": "Schilder für die Kreise",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "vier rechte Winkel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "vier gleich lange Seiten",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Satzanfänge für das Streitgespräch",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Das gilt für jedes, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte … zeigt, dass …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich widerspreche, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Gegenbeispiel ist …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich habe meine Meinung geändert, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Lösung zum Urteilsblatt",
+    "art": "text",
+    "text": "Prüftabelle: A ja, ja (Quadrat). B ja, nein (Rechteck). C nein, ja (Raute). D ja, ja (Quadrat). E nein, nein (Parallelogramm). F nein, nein (Trapez). G ja, nein (Rechteck). H nein, nein (Drachen).\nSätze:\n1. stimmt: Jedes Quadrat hat vier Ecken und vier rechte Winkel. Mehr braucht ein Rechteck nicht. Beispiel A.\n2. stimmt nicht: B (oder G) ist ein Rechteck mit ungleich langen Seiten.\n3. stimmt nicht: C ist eine Raute ohne rechte Winkel.\n4. stimmt: Jedes Quadrat hat vier gleich lange Seiten. Mehr braucht eine Raute nicht. Beispiel D."
+   },
+   {
+    "id": "k7",
+    "name": "Ausweis Parallelogramm",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Parallelogramm: Gegenüberliegende Seiten sind parallel.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann in der Gruppe vollständig die Bedingungen für Rechteck, Quadrat und Raute auf einem Ausweis festhalten.",
+   "Der Schüler kann mit Faltwinkel und Lineal sorgfältig an Vierecken rechte Winkel und gleich lange Seiten prüfen.",
+   "Der Schüler kann in zwei sich überschneidenden Schnurkreisen nach den geprüften Eigenschaften die Vierecke einordnen.",
+   "Der Schüler kann bei Sätzen mit „jedes“ mit den Eigenschaften aus den Ausweisen oder mit einem Gegenbeispiel schlüssig begründen, ob sie stimmen oder nicht."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das wackelige Viereck",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe vier gleich lange Pappstreifen, an den Enden gelocht, und vier Musterklammern: „Baut ein Viereck und drückt an einer Ecke.“\nFragt: „Ist es immer eine Raute? Wann ist es ein Quadrat? Was muss dafür nur an einer Ecke stimmen?“",
+   "kinder": "Verschieben das Gelenkviereck und legen den Faltwinkel an.\nStellen fest: „Es bleibt immer eine Raute. Ist eine Ecke rechtwinklig, sind es alle, dann ist es ein Quadrat.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 4 gelochte Pappstreifen (15 cm) und 4 Musterklammern"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Urteilsblatt früh fertig ist. Am beweglichen Modell entsteht aus jeder Raute durch eine einzige Bedingung das Quadrat."
+  },
+  "dida": {
+   "exemplar": "Die Frage, ob ein Quadrat ein Rechteck ist, zeigt, wie Mathematik Begriffe ordnet: nach Bedingungen, die erfüllt sein müssen, und nicht nach dem Aussehen. Ein Fall erfüllt mehr Bedingungen als verlangt und gehört trotzdem dazu. Dieselbe Ordnung findet sich später bei Zahlen, Körpern und Lebewesen.",
+   "gegenwart": "Viertklässler sagen im Alltag zu Fenstern Rechteck und zu Fliesen Quadrat, als schlösse das eine das andere aus. Die Vorstellung ist aus dem Sprachgebrauch verständlich, denn man nennt meist den genaueren Namen. Genau diese Gewohnheit wird im Streit sichtbar und geprüft.",
+   "zukunft": "Ab Klasse 5 werden Vierecke systematisch geordnet und Sätze bewiesen. Die Erfahrung, dass ein Gegenbeispiel genügt und ein Beispiel nicht beweist, ist dafür grundlegend. Auch der rechte Winkel als prüfbare Größe bereitet das Messen von Winkeln vor.",
+   "struktur": "Ein Rechteck verlangt vier rechte Winkel, eine Raute vier gleich lange Seiten, ein Quadrat beides. Deshalb liegen die Quadrate in der Überschneidung der zwei Kreise. Die Umkehrung eines wahren „jedes“-Satzes muss nicht wahr sein, und die Lage einer Figur spielt in keiner Bedingung eine Rolle.",
+   "zugang": "Die Vier Ecken zwingen zu einer Meinung, bevor etwas geklärt ist. Acht Karten mit zwei schräg liegenden Fällen machen das Aussehen verdächtig, Faltwinkel und Lineal liefern Befunde. Die zwei Schnüre stellen dann die Frage, wohin eine Karte mit beiden Eigenschaften gehört.",
+   "reduktion": "Geordnet wird nur nach rechten Winkeln und gleich langen Seiten. Parallelität, Trapez und Drachen erscheinen nur als Figuren außerhalb beider Kreise. Die Messung mit Faltwinkel und Lineal ist ungenau, die Karten sind aber so gezeichnet, dass die Befunde eindeutig ausfallen.",
+   "methodik": "Die Ausweise entstehen vor dem Messen, damit die Kinder wissen, wonach sie suchen. Die Schnurkreise folgen erst auf die Tabelle: Wer beide Häkchen kennt, merkt selbst, dass zwei getrennte Kreise nicht reichen. Ein fertiges Schaubild an der Tafel hätte diese Stelle vorweggenommen.",
+   "diff": "Alle prüfen acht Karten, legen das Familienbild und urteilen. Die Basis beginnt mit den klar liegenden Karten und wählt Ausweissätze aus Streifen, Erweitert beginnt mit den schrägen Karten, formuliert selbst und nimmt das Parallelogramm dazu. Die Lehrkraft teilt nach dem Placemat zu: Wer keine eigene Bedingung nennt, bekommt die Streifen.",
+   "schwierig": "Die gedrehten Figuren D und G werden nach Augenmaß beurteilt: Die Lehrkraft dreht die Karte, bis eine Seite unten liegt, und lässt erneut messen. Zwei getrennte Kreise bleiben liegen: Frage, ob Karte A wirklich nur in einen gehört. Aus „jedes Quadrat ist ein Rechteck“ wird die Umkehrung geschlossen: Karte B hochhalten und beide Sätze nebeneinander lesen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Figurenkarten",
+   "s": {
+    "titel": "Figurenkarten",
+    "groesse": 14,
+    "klasse": "4",
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "Schneidet die acht Karten an den gestrichelten Linien aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='400' viewBox='0 0 180 100' font-family='Arial, sans-serif'%3E%3Cpath d='M1 1h44v48h-44zM46 1h44v48h-44zM91 1h44v48h-44zM136 1h44v48h-44zM1 50h44v48h-44zM46 50h44v48h-44zM91 50h44v48h-44zM136 50h44v48h-44z' fill='none' stroke='%23777' stroke-width='.35' stroke-dasharray='2'/%3E%3Cpath d='M11 16L35 16L35 40L11 40zM50 16L86 16L86 34L50 34zM113 10L125 28L113 46L101 28zM152 16L170 22L164 40L146 34zM17 65L41 65L29 83L5 83zM50 65L68 65L80 83L50 83zM95 71L107 59L131 83L119 95zM158 59L170 71L158 95L146 71z' fill='%23cfe0f7' stroke='%23111' stroke-width='.8'/%3E%3Ctext x='3' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EA%3C/text%3E%3Ctext x='48' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EB%3C/text%3E%3Ctext x='93' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EC%3C/text%3E%3Ctext x='138' y='8' font-size='6' text-anchor='start' font-weight='bold'%3ED%3C/text%3E%3Ctext x='3' y='57' font-size='6' text-anchor='start' font-weight='bold'%3EE%3C/text%3E%3Ctext x='48' y='57' font-size='6' text-anchor='start' font-weight='bold'%3EF%3C/text%3E%3Ctext x='93' y='57' font-size='6' text-anchor='start' font-weight='bold'%3EG%3C/text%3E%3Ctext x='138' y='57' font-size='6' text-anchor='start' font-weight='bold'%3EH%3C/text%3E%3C/svg%3E",
+     "ratio": 0.5556,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Prüftabelle und Urteile",
+   "s": {
+    "titel": "Wer gehört zu wem?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Prüftabelle:** Prüfe mit Faltwinkel und Lineal.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Karte",
+       "4 rechte Winkel?",
+       "4 gleiche Seiten?",
+       "Name (Quadrat, Rechteck, Raute, keins)"
+      ],
+      [
+       "A",
+       "",
+       "",
+       ""
+      ],
+      [
+       "B",
+       "",
+       "",
+       ""
+      ],
+      [
+       "C",
+       "",
+       "",
+       ""
+      ],
+      [
+       "D",
+       "",
+       "",
+       ""
+      ],
+      [
+       "E",
+       "",
+       "",
+       ""
+      ],
+      [
+       "F",
+       "",
+       "",
+       ""
+      ],
+      [
+       "G",
+       "",
+       "",
+       ""
+      ],
+      [
+       "H",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 9,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "h": 4,
+     "typ": "abstand"
+    },
+    {
+     "text": "**Urteile:** Kreuze an. Stimmt: Begründe mit den Eigenschaften. Stimmt nicht: Nenne eine Karte.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Satz",
+       "stimmt",
+       "stimmt nicht",
+       "Begründung oder Gegenbeispiel"
+      ],
+      [
+       "Jedes Quadrat ist ein Rechteck.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Jedes Rechteck ist ein Quadrat.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Jede Raute ist ein Quadrat.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Jedes Quadrat ist eine Raute.",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ],
+ "quellenThemen": [
+  "mathe/geodreieck-zirkel"
+ ]
+}

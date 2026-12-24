@@ -1,0 +1,491 @@
+{
+ "thema": "mathe/hohlmasse",
+ "titel": "Passt das da rein? Der große Überlauf-Versuch",
+ "kurz": "Die Kinder gießen Wasser zwischen Turm, Becher und Schüssel um und ordnen die Gefäße danach, wie viel hineinpasst.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Gefäße durch Umfüllen von Wasser danach vergleichen, wie viel hineinpasst",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-12",
+    "t": "das Grundprinzip des Messens anwenden"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mit mathematischen Objekten und Werkzeugen arbeiten"
+  ],
+  "kinderziel": "Heute finde ich mit Wasser heraus, wo mehr hineinpasst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Gießen",
+     "mass": "mit einem Körperzeichen",
+     "inhalt": "das Gefäß mit dem größeren Fassungsvermögen",
+     "op": "vermuten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf Turm oder Schüssel",
+     "erw": "mit einem gesprochenen „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Umfüllen von Wasser in der Vierergruppe",
+     "mass": "sorgsam",
+     "inhalt": "zwei Gefäße",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Turm und Schüssel und einem Trichter zum Gießen",
+     "erw": "mit dem Rätselgefäß, in das genau so viel passt wie in den Becher"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Wäscheklammern der Gruppe",
+     "mass": "richtig",
+     "inhalt": "drei Gefäße von wenig nach viel",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er die Klammern an jedem Gefäß abzählt und das Gefäß auf die Bildreihe stellt",
+     "erw": "indem er zusätzlich das Rätselgefäß an der passenden Stelle einordnet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Turm und Schüssel",
+     "mass": "mit eigenen Worten in einem Satz mit „weil“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum in das niedrige Gefäß mehr Wasser passt als in das hohe"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren",
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Da passt mehr rein, weil …“ und dem Zeigen am Gefäß",
+     "erw": "mit den Wörtern „höher“ und „mehr“ und einem eigenen Beispiel"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Turm oder Schüssel?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt den hohen schmalen Becher mit rotem Band (den „Turm“) und die flache Schüssel mit gelbem Band in die Mitte. Wartet.\nSagt: „Turm und Schüssel streiten. Jeder sagt: In mich passt mehr! Wer hat recht?“\nZeigt drei Zeichen vor: groß strecken heißt Turm, Arme breit heißt Schüssel, Hände auf den Kopf heißt gleich viel.\nZählt „eins, zwei, drei“, alle zeigen gleichzeitig. Fragt drei Kinder: „Warum denkst du das?“\nSagt: „Raten reicht nicht. Heute fragen wir das Wasser.“",
+    "kinder": "Schauen und benennen: „hoch“, „dünn“, „flach“, „breit“.\nZeigen bei „drei“ ihr Körperzeichen.\nBegründen, zum Beispiel: „Der Turm, weil er größer ist.“ Oder: „Die Schüssel ist dicker.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Turm mit rotem Band, 1 Schüssel mit gelbem Band"
+     }
+    ],
+    "kommentar": "Die hohe Form verführt zum Turm. Weil sich jedes Kind körperlich festlegt, wird das Gießen später zur Antwort auf die eigene Vermutung."
+   },
+   {
+    "phase": "Vormachen: Voll, gießen, schauen, Klammer",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Nimmt eine Tasse und einen kleinen Eimer in eine Wanne. Legt die vier Ritualkarten in eine Reihe.\nSpricht bei jeder Karte und macht es vor: „Voll: bis ganz oben.“ „Gießen: langsam, über der Wanne.“ „Schauen: Läuft es über? Oder ist noch Platz?“ „Klammer: an das Gefäß, in das mehr passt.“\nLässt die Kinder mitsprechen. Klärt: „Es ist noch Platz. Wohin kommt die Klammer?“\nMacht es umgekehrt: gießt den vollen Eimer in die Tasse. „Es läuft über. Wohin jetzt?“",
+    "kinder": "Sprechen die vier Wörter mit und machen die Handbewegung dazu.\nZeigen bei „Platz“ auf den Eimer, der die Klammer bekommt.\nSehen das Überlaufen und erklären: „In die Tasse passt nicht alles rein. Der Eimer bekommt die Klammer.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ritualkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Tasse, 1 kleiner Eimer, 1 Wanne, 1 Klammer"
+     }
+    ],
+    "kommentar": "Die schwierige Stelle ist, das Überlaufen und den freien Platz richtig zu deuten. Beides wird einmal gesehen und gesprochen, bevor die Gruppen allein arbeiten."
+   },
+   {
+    "phase": "Versuch: Das Wasser entscheidet",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe die Wanne mit Turm, Becher, Schüssel, Schöpfbecher, Wasserkrug und drei Klammern. Legt Versuchskarte 1 hin.\nZeigt die Rollen an den Fingern: Halten, Füllen, Gießen, Klammern. Nach jeder Karte rückt jede Rolle ein Kind weiter.\nGeht herum und fragt: „Welches habt ihr voll gemacht? Was ist beim Gießen passiert? Wer bekommt die Klammer?“\nGießt Wasser aus der Wanne zurück in den Krug, wenn er leer ist.",
+    "kinder": "Karte 1: Füllen die Schüssel und gießen in den Turm. Es läuft über, die Schüssel bekommt eine Klammer.\nKarte 2: Füllen den Turm und gießen in den Becher. Es ist noch Platz, der Becher bekommt eine Klammer.\nKarte 3: Füllen den Becher und gießen in die Schüssel. Es ist noch Platz, die Schüssel bekommt ihre zweite Klammer.\nSagen nach jedem Gießen: „Es läuft über“ oder „Da ist noch Platz“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Versuchskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Wanne mit 3 Gefäßen, Schöpfbecher, Krug, 3 Klammern, 2 Lappen"
+     }
+    ],
+    "kommentar": "Die Bildkarten ersetzen das Lesen. Beide Ausgänge kommen vor, sodass niemand mechanisch immer dem zweiten Gefäß die Klammer gibt.",
+    "auftrag": [
+     "12 Minuten",
+     "Voll machen, gießen, schauen, Klammer anstecken.",
+     "In der Vierergruppe, jedes Kind hat eine Aufgabe",
+     "Versuchskarten mit Bildern, Lehrkraft",
+     "Fertig, wenn alle drei Karten gegossen sind.",
+     "Die Klammern zeigen es.",
+     "Versuch mit Turm, Becher und Schüssel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kinder, die noch unsicher gießen, übernehmen bei Karte 1 das Gießen von der Schüssel in den Turm mit dem Trichter. So sehen sie den Unterschied ohne viel zu verschütten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ist die Gruppe mit drei Karten fertig, holt sie das Rätselgefäß (grünes Band) und prüft durch Gießen, welches Gefäß genau so viel fasst."
+     }
+    ]
+   },
+   {
+    "phase": "Die Gefäßreihe",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Galeriegang"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt jeder Gruppe die Reihenkarten hin: ein kleiner Tropfen links, ein voller Eimer rechts.\nSagt: „Zählt die Klammern. Stellt die Gefäße von wenig nach viel.“\nGeht herum, lässt erklären: „Warum steht der Turm ganz links?“\nFotografiert jede Reihe. Lässt die Gruppen einmal im Uhrzeigersinn zur Nachbarreihe gehen: „Steht sie wie eure?“",
+    "kinder": "Zählen die Klammern: Schüssel zwei, Becher eine, Turm keine.\nStellen Turm, Becher, Schüssel in eine Reihe.\nRätselgruppen stellen das grüne Gefäß neben den Becher.\nGehen zur Nachbargruppe, vergleichen und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Reihenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Gefäße und Klammern aus dem Versuch, Kamera"
+     }
+    ],
+    "kommentar": "Aus drei Einzelvergleichen wird eine Ordnung. Die Klammern halten die Ergebnisse fest, ohne dass ein Kind schreiben muss.",
+    "auftrag": [
+     "10 Minuten",
+     "Stellt die Gefäße von wenig nach viel.",
+     "In der Vierergruppe",
+     "Klammern zählen, Reihenkarten",
+     "Fertig, wenn alle Gefäße stehen.",
+     "Vergleich mit der Nachbargruppe",
+     "Gefäßreihe"
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer hatte recht?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Stellt Turm und Schüssel wieder in die Mitte: „Wisst ihr noch euer Zeichen?“\nFüllt den Turm und gießt langsam in die Schüssel. Hält vorher an: „Läuft es über?“\nFragt: „Der Turm ist höher. Warum passt trotzdem mehr in die Schüssel?“\nHilft mit dem Satzanfang: „In die Schüssel passt mehr, weil …“\nStellt zum Schluss die Fotos aus und macht die Daumenprobe: „Ich kann mit Wasser prüfen, wo mehr hineinpasst.“",
+    "kinder": "Erinnern sich an ihre Vermutung und sagen: „Ich dachte Turm.“\nSagen voraus: „Da ist noch Platz.“\nBegründen: „weil noch Platz war“, „weil sie so breit ist“.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Turm, Schüssel, Wanne, Wasser"
+     }
+    ],
+    "kommentar": "Der Rückbezug auf das Körperzeichen macht das Umlernen sichtbar. Der Satz mit „weil“ greift auf das Gesehene zurück und nicht auf die Höhe."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Tasse oder Brotdose?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Hält eine hohe Trinkflasche ohne Skala und eine Brotdose hoch. „Zeigt euer Zeichen: Wo passt mehr rein?“\nLässt ein Kind voll machen und eines gießen.\nFragt: „Was sagt das Wasser?“",
+   "kinder": "Zeigen die Vermutung mit dem Körper, gießen und deuten: Platz oder Überlaufen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Trinkflasche mit weiter Öffnung, 1 Brotdose, Wanne, Wasser"
+    }
+   ],
+   "kommentar": "Überträgt das Ritual auf Gefäße aus dem Alltag, deren Ergebnis die Lehrkraft vorher nicht angekündigt hat. Lohnt sich, wenn die Gruppen schnell gegossen haben."
+  },
+  "material": "Je Gruppe (6 Gruppen): 1 Wanne, 1 Turm (schlankes hohes Kunststoffglas, etwa 300 ml, rotes Band), 1 Becher (Joghurtbecher 500 ml, blaues Band), 1 flache Schüssel (etwa 800 ml, gelbes Band), 1 Schöpfbecher, 1 Trichter, 1 Krug mit 2 l Wasser, 3 Wäscheklammern, 2 Lappen\nJe Gruppe zusätzlich: 1 Rätselgefäß mit grünem Band, das genau so viel fasst wie der Becher (abgeschnittene 1-l-Plastikflasche)\nLehrkraft: Tasse, kleiner Eimer, Wanne, 1 Klammer, Kamera\nFür jedes Kind: Schürze oder altes Hemd\nReserve: 1 Trinkflasche mit weiter Öffnung, 1 Brotdose",
+  "notizen": "Plan B\n– Zeit knapp: Karte 3 entfällt nicht. Dafür den Rundgang streichen.\n– Wenig Platz oder Sorge vor Nässe: draußen auf dem Hof gießen.\n– Überschwemmte Wanne: eine Minute Pause, Hände auf den Rücken, Wasser zurückschütten.\nErwartetes Ergebnis\n– Turm fasst am wenigsten, die Schüssel am meisten, obwohl sie am niedrigsten ist. Das Rätselgefäß gehört neben den Becher.\nSicherheit\n– Nur Kunststoffgefäße. Verschüttetes Wasser sofort wischen, Rutschgefahr. Wasser nicht trinken.",
+  "sachanalyse": "Was verglichen wird\n– Wie viel in ein Gefäß hineinpasst, wird mit Hohlmaßen beschrieben [[ptbsi]]\n– Ob die Menge beim Umgießen gleich bleibt, können viele Kinder in Klasse 1 noch nicht erkennen, Versuche bieten ihnen trotzdem wichtige Erfahrungen mit dem Volumen [[pkepkums 1]]\n– Zwei Gefäße nebeneinanderzustellen und das Umschütten rückgängig zu machen, hilft beim Begründen [[pkepkums 1]]\nStolperstellen\n– Höhere Gefäße werden automatisch für größer gehalten, beim Umschütten werden wohl alle drei Möglichkeiten genannt [[pkepkums 1]]\n– Manche achten nur darauf, wie hoch das Wasser steht [[pkepkums 1–2]]\nZugang\n– Kleine Versuche in Gruppen, etwa wie oft ein kleines Gefäß in ein größeres passt, bauen Vorstellungen auf [[pkdkdsexp pkdkdsexp:1]]\n– Umschüttversuche dürfen so oft wiederholt werden, wie die Kinder es brauchen [[pkepkums 1]]",
+  "lernvoraussetzungen": "Die Kinder haben beim Baden, Spielen und Trinken Wasser umgefüllt und kennen die Wörter voll und leer. Lesen und Zahlen sind nicht nötig, nur Zählen bis 3. Gießen aus kleinen Bechern gelingt den meisten, braucht aber Übung.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Wörter voll, leer und mehr verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Wasser aus einem Becher in ein Gefäß gießen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe eine feste Aufgabe übernehmen und weitergeben",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das höhere Gefäß fasst mehr.",
+     "b": [
+      "pkepkums",
+      "1"
+     ]
+    },
+    {
+     "t": "Wo das Wasser höher steht, ist mehr Wasser.",
+     "b": [
+      "pkepkums",
+      "1–2"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Trichter und klare Gießrichtung für unsichere Kinder"
+    },
+    {
+     "art": "diff",
+     "t": "Rätselgefäß für schnelle Gruppen"
+    },
+    {
+     "art": "sprache",
+     "t": "„voll, gießen, schauen, Klammer“, „läuft über“, „noch Platz“ mit Geste sprechen"
+    },
+    {
+     "art": "orga",
+     "t": "Gefäße vorher ausmessen, Wannen und Lappen bereitstellen"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Je Gruppe 3 Gefäße besorgen und mit dem Messbecher prüfen: Turm etwa 300 ml, Becher etwa 500 ml, Schüssel etwa 800 ml, randvoll gemessen. Der Turm muss das höchste, die Schüssel das niedrigste sein.",
+    "tage": 7
+   },
+   {
+    "t": "6 Rätselgefäße zuschneiden: genau der randvolle Becher muss sie randvoll füllen. Schnittkante mit Klebeband sichern.",
+    "tage": 3
+   },
+   {
+    "t": "Reserve ausprobieren: Trinkflasche und Brotdose müssen sich um mindestens 200 ml unterscheiden, der Ausgang soll nicht auf den ersten Blick klar sein",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken, farbige Bänder ankleben, Eltern an Wechselkleidung erinnern",
+    "tage": 1
+   },
+   {
+    "t": "Wannen aufstellen und Krüge füllen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ritualkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 voll",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80'><path d='M38 16L44 72H76L82 16Z' fill='%239fd0ef' stroke='%23111' stroke-width='2.5'/><path d='M38 16q11 -7 22 0t22 0' fill='%239fd0ef' stroke='%23111' stroke-width='2.5'/></svg>"
+     },
+     {
+      "v": "2 gießen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "3 schauen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "4 Klammer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80'><path d='M50 6L66 74M70 6L54 74' fill='none' stroke='%23111' stroke-width='7' stroke-linecap='round'/><circle cx='60' cy='38' r='7' fill='none' stroke='%23111' stroke-width='2.5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Versuchskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80'><path d='M6 50Q10 72 20 72H38Q48 72 52 50' fill='%239fd0ef' stroke='%23111' stroke-width='2.5'/><rect x='15' y='59' width='28' height='7' fill='%23f2c200'/><path d='M60 30Q69 14 78 30M78 30l-7 -3M78 30l1 -8' fill='none' stroke='%23111' stroke-width='2.5'/><path d='M88 8V72H106V8' fill='%23ffffff' stroke='%23111' stroke-width='2.5'/><rect x='88' y='38' width='18' height='9' fill='%23d9402f'/></svg>"
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80'><path d='M14 8V72H32V8' fill='%239fd0ef' stroke='%23111' stroke-width='2.5'/><rect x='14' y='38' width='18' height='9' fill='%23d9402f'/><path d='M46 30Q55 14 64 30M64 30l-7 -3M64 30l1 -8' fill='none' stroke='%23111' stroke-width='2.5'/><path d='M74 26L78 72H102L106 26' fill='%23ffffff' stroke='%23111' stroke-width='2.5'/><rect x='77' y='46' width='26' height='9' fill='%232b62c9'/></svg>"
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80'><path d='M8 26L12 72H36L40 26' fill='%239fd0ef' stroke='%23111' stroke-width='2.5'/><rect x='11' y='46' width='26' height='9' fill='%232b62c9'/><path d='M48 30Q57 14 66 30M66 30l-7 -3M66 30l1 -8' fill='none' stroke='%23111' stroke-width='2.5'/><path d='M68 50Q72 72 82 72H100Q110 72 114 50' fill='%23ffffff' stroke='%23111' stroke-width='2.5'/><rect x='77' y='59' width='28' height='7' fill='%23f2c200'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Reihenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "wenig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80'><path d='M60 30C52 42 48 48 48 54a12 12 0 0 0 24 0C72 48 68 42 60 30Z' fill='%239fd0ef' stroke='%23111' stroke-width='2.5'/></svg>"
+     },
+     {
+      "v": "viel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80'><path d='M30 22L40 74H80L90 22Z' fill='%239fd0ef' stroke='%23111' stroke-width='2.5'/><path d='M30 22Q60 -8 90 22' fill='none' stroke='%23111' stroke-width='2.5'/></svg>"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Turm und Schüssel stehen für jeden Vergleich, bei dem das Auge täuscht. Wer erlebt, dass die Höhe allein nicht entscheidet, hat den Gedanken, der jedem Messen vorausgeht: Man muss die Dinge an etwas Gemeinsamem prüfen, hier am selben Wasser.",
+   "gegenwart": "Beim Einschenken am Frühstückstisch streiten Sechsjährige darum, wer das vollere Glas hat, und beim Spielen in der Wanne füllen sie ständig um. Die Frage „Wo ist mehr drin?“ ist ihre eigene, nur haben sie bisher meist nach der Höhe entschieden.",
+   "zukunft": "Aus dem direkten Vergleich wird später das Auszählen mit Bechern und dann das Messen mit Liter und Milliliter. Die Reihe aus drei Gefäßen legt außerdem das Ordnen an, das die Kinder auch bei Längen und Gewichten brauchen.",
+   "struktur": "Drei Beziehungen tragen die Stunde: Läuft es über, fasst das erste Gefäß mehr. Bleibt Platz, fasst das zweite mehr. Ist es genau voll, fassen beide gleich viel. Höhe und Breite wirken gemeinsam, keine der beiden entscheidet allein.",
+   "zugang": "Der Streit zweier Gefäße gibt dem Vergleich eine Stimme. Die Vermutung mit dem ganzen Körper verlangt weder Wortschatz noch Schrift. Dass der hohe Turm verliert, ist die Überraschung, die die Kinder zum zweiten Hinsehen bringt.",
+   "reduktion": "Es gibt keine Zahlen, keine Skala und keine Einheit. Verglichen werden nur Gefäße, die mindestens 200 ml auseinanderliegen, damit verschüttetes Wasser das Ergebnis nicht kippt. Dass dieselbe Menge in jeder Form gleich bleibt, wird nicht behauptet, sondern bleibt eine Erfahrung für spätere Stunden.",
+   "methodik": "Das Ritual mit vier Bildkarten wird an fremden Gefäßen vorgemacht, damit das Ergebnis des eigentlichen Streits offen bleibt. Die Gießrichtung steht auf den Versuchskarten fest, weil Erstklässler beim freien Wählen Ergebnisse nicht mehr zuordnen könnten. Klammern statt Strichliste halten fest, wer gewonnen hat, und ergeben beim Zählen die Reihe.",
+   "diff": "Alle gießen, deuten und ordnen. Basis: Gießen mit Trichter am deutlichsten Paar, Ordnen durch Klammerzählen. Erweitert: Rätselgefäß, das anders aussieht und doch so viel fasst wie der Becher. Die Lehrkraft entscheidet nach Karte 1: Wer viel verschüttet, bekommt den Trichter.",
+   "schwierig": "Ein Kind gibt die Klammer beim Überlaufen an das falsche Gefäß: noch einmal fragen „Hat alles hineingepasst?“ und das Restwasser in der Hand zeigen lassen. Ein Gefäß ist nicht randvoll: gemeinsam nachschöpfen, bis es oben glänzt. Ein Kind bleibt bei „höher ist mehr“: es selbst den Turm in die Schüssel gießen lassen."
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Gießen mit einem Körperzeichen das Gefäß mit dem größeren Fassungsvermögen vermuten.",
+   "Der Schüler kann durch Umfüllen von Wasser in der Vierergruppe sorgsam zwei Gefäße vergleichen.",
+   "Der Schüler kann mit den Wäscheklammern der Gruppe richtig drei Gefäße von wenig nach viel ordnen.",
+   "Der Schüler kann an Turm und Schüssel mit eigenen Worten in einem Satz mit „weil“ begründen, warum in das niedrige Gefäß mehr Wasser passt als in das hohe."
+  ]
+ },
+ "blaetter": []
+}

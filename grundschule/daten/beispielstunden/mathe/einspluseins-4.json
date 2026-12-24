@@ -1,0 +1,470 @@
+{
+ "thema": "mathe/einspluseins",
+ "titel": "Der Würfelturm-Trick: Ich sehe, was du nicht siehst",
+ "kurz": "Die Kinder durchschauen einen Zaubertrick mit Würfeltürmen, begründen ihn mit den Siebener-Paaren und führen ihn selbst vor.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Eine Gesetzmäßigkeit beim Würfelturm beschreiben, begründen und anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-7",
+    "t": "Muster beschreiben, begründen und selbst entwickeln"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute lüften wir das Geheimnis eines Würfeltricks.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an selbst gebauten Zweiertürmen",
+     "mass": "genau",
+     "inhalt": "die obere Zahl und die Summe der verdeckten Augen in einer Tabelle",
+     "op": "notieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit drei Türmen und lauten Ansagen zu zweit",
+     "erw": "mit fünf Türmen und einer Vermutung zum Zusammenhang"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Würfel",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die verdeckten Augen im Zweierturm zusammen 14 minus die obere Zahl sind"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Paaren gegenüberliegender Seiten, die zusammen 7 ergeben",
+     "erw": "ohne Würfel in der Hand mit der Rechnung 7 + 7 minus obere Zahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei Zweier- und Dreiertürmen",
+     "mass": "richtig",
+     "inhalt": "die verdeckte Augensumme aus der oberen Zahl",
+     "op": "vorhersagen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei Zweiertürmen durch Ergänzen bis 14 am Zwanzigerfeld",
+     "erw": "bei Türmen aus vier und fünf Würfeln mit einer Regel in Worten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vorführen zu zweit",
+     "mass": "verständlich",
+     "inhalt": "den Zaubertrick",
+     "op": "erklären"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "als Zauberkind mit der Zauberkarte",
+     "erw": "als Erklärkind mit eigenen Worten und auf Nachfragen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Zaubershow",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vormachen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bittet ein Kind, zwei Würfel zu einem Turm zu stapeln, und schaut dabei weg.\nWirft einen kurzen Blick auf die oberste Zahl und sagt feierlich: „Die verdeckten Augen sind zusammen …“\nLässt das Kind den Turm öffnen und laut nachrechnen. Wiederholt das zweimal.\nFragt: „Kann ich durch Würfel sehen? Oder steckt Mathematik dahinter?“",
+    "kinder": "Stapeln, dann zählen sie beim Öffnen die drei verdeckten Flächen zusammen.\nStaunen und vermuten: „Sie hat sich die Würfel gemerkt“ oder „Das geht immer mit der oberen Zahl“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 große Würfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zauberkarte"
+     }
+    ],
+    "kommentar": "Der verblüffende Treffer erzeugt die Frage, die die ganze Stunde trägt. Das Nachrechnen beim Öffnen klärt, welche Flächen als verdeckt gelten."
+   },
+   {
+    "phase": "Türme bauen und Spuren sammeln",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt das Öffnen: oberen Würfel abheben, seine Unterseite lesen, dann Ober- und Unterseite des unteren Würfels lesen.\nZeichnet eine Tabelle an: „oben“ und „verdeckt zusammen“.\nSagt: „Baut viele Türme und sammelt Spuren.“\nSchreibt nach einigen Minuten Funde der Paare an die Tafel, zum Beispiel 1 und 13, 2 und 12, 5 und 9.",
+    "kinder": "Ein Kind baut, das andere liest die verdeckten Seiten, gemeinsam addieren sie.\nTragen jeden Turm in die Tabelle im Heft ein und wechseln die Rollen.\nVermuten: „Wenn oben 1 mehr ist, ist verdeckt 1 weniger.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 3 Würfel, Heft, Bleistift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Drei Summanden werden hier echtes Werkzeug. Die gesammelten Paare machen sichtbar, dass oben und verdeckt immer zusammen 14 ergeben.",
+    "auftrag": [
+     "9 Minuten",
+     "Baut Zweiertürme und notiert oben und verdeckt.",
+     "Zu zweit, Bauen und Lesen im Wechsel",
+     "Tabelle an der Tafel",
+     "Fertig, wenn mindestens drei Türme eingetragen sind.",
+     "Partnerkind rechnet nach",
+     "Zweiertürme"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Drei Türme. Die verdeckten Seiten werden nacheinander mit Plättchen im Zwanzigerfeld gelegt und dann gezählt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fünf oder mehr Türme, dann einen Satz zum Zusammenhang schreiben: „Oben und verdeckt …“"
+     }
+    ]
+   },
+   {
+    "phase": "Das Geheimnis am Würfel",
+    "min": 11,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Oben und verdeckt ergeben zusammen immer 14. Warum? Untersucht einen Würfel: Was liegt sich gegenüber?“\nSammelt: 1 und 6, 2 und 5, 3 und 4.\nHält einen Zweierturm hoch und fragt: „Wie viele Paare stecken darin? Welche Fläche davon seht ihr?“\nHält die Rechnung fest: 7 + 7 = 14, 14 minus die obere Zahl.",
+    "kinder": "Drehen den Würfel und prüfen alle drei Paare.\nErklären: „Jeder Würfel hat oben und unten zusammen 7. Zwei Würfel sind 14. Nur die oberste Fläche ist nicht verdeckt.“\nRechnen für neue obere Zahlen: oben 3, also 11.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Würfel zum Untersuchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Erst die feste Summe 7 macht aus der Beobachtung eine Begründung. Das Zählen der Paare im Turm trägt auch auf höhere Türme.",
+    "auftrag": [
+     "5 Minuten zu zweit, dann Gespräch",
+     "Untersucht, was sich am Würfel gegenüberliegt.",
+     "Zu zweit",
+     "Würfel, Frage an der Tafel",
+     "Fertig, wenn ihr alle drei Paare kennt und die 14 erklären könnt.",
+     "Ein Paar erklärt am großen Würfel",
+     "Würfel untersuchen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen die obere Zahl rot ins Zwanzigerfeld und füllen blau bis 14 auf. Die blauen Plättchen zeigen die verdeckten Augen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklären ohne Würfel in der Hand, warum die Seitenflächen für den Trick keine Rolle spielen."
+     }
+    ]
+   },
+   {
+    "phase": "Höhere Türme und eigene Vorführung",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Und ein Turm aus drei Würfeln? Sagt erst voraus, öffnet dann.“\nTeilt die Rollenkarten aus: Ein Kind zaubert, eines erklärt. Zwei Paare bilden eine Vierergruppe und sind füreinander Publikum.\nAchtet darauf: Erklärt wird erst, wenn das Publikum geraten hat.",
+    "kinder": "Sagen für den Dreierturm voraus: 21 minus oben, und prüfen durch Öffnen.\nFühren den Trick der anderen Gruppe vor. Das Erklärkind zeigt die Siebener-Paare am Würfel.\nWechseln die Rollen und schreiben einen Zauberzettel für zu Hause.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zauberkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 3 Würfel, je Kind ein Zettel"
+     }
+    ],
+    "kommentar": "Vorführen verlangt, die Regel im Kopf anzuwenden und in Worte zu fassen. Das Publikum prüft durch Öffnen, die Rückmeldung kommt aus der Sache.",
+    "auftrag": [
+     "10 Minuten",
+     "Sagt voraus, prüft und führt vor.",
+     "Zwei Paare als Vierergruppe",
+     "Zauberkarte, Tafelbild",
+     "Fertig, wenn jedes Kind einmal gezaubert oder erklärt und den Zettel geschrieben hat.",
+     "Turm öffnen und nachrechnen",
+     "Zaubervorführung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zaubern mit dem Zweierturm und rechnen mit dem Zwanzigerfeld bis 14. Auf dem Zauberzettel steht „14 minus oben“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen auch Türme aus vier und fünf Würfeln voraus (Würfel vom Nachbarpaar leihen) und schreiben eine Regel für jede Höhe auf."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Kein Zauber, sondern …",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stapelt einen Viererturm und zeigt nur die obere Zahl 2: „Was sagt ihr jetzt? Warum?“\nFragt: „Was bleibt bei jedem Würfel gleich?“\nLässt auf einen Zettel schreiben: „Oben liegt 4, zwei Würfel. Verdeckt sind …, weil …“",
+    "kinder": "Rechnen: 4 mal 7 ist 28, minus 2 sind 26.\nAntworten: „Oben und unten sind immer 7.“\nSchreiben den Exit-Zettel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 große Würfel, je Kind 1 Zettel"
+     }
+    ],
+    "kommentar": "Die neue Turmhöhe zeigt, ob die Kinder die Struktur übertragen. Der Zettel gibt der Lehrkraft Auskunft über jedes Kind."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 3 Würfel mit Augen, 1 Zwanzigerfeld mit Plättchen in zwei Farben für Basispaare\nLehrkraft: 4 große Würfel\nJe Kind: Heft, Bleistift, 2 kleine Zettel",
+  "notizen": "Plan B\n– Findet die Klasse die Siebener-Paare nicht, einen großen Würfel reihum drehen und jede Fläche mit ihrer Gegenfläche anschreiben.\n– Wird die Zeit knapp, den Dreierturm nur gemeinsam an der Tafel voraussagen; der Zauberzettel wird Hausaufgabe.\nErwartete Ergebnisse\n– Zweierturm: verdeckt = 14 minus oben, also 8 bis 13.\n– Dreierturm: 21 minus oben; Viererturm mit oben 2: 26.\nOrganisation\n– Würfel erst auf ein Zeichen anfassen, beim Gespräch in die Tischmitte legen.\n– Beim Einstieg schaut die Lehrkraft während des Bauens weg und wirft nur einen Blick auf die obere Zahl.",
+  "sachanalyse": "Würfel und Summen\n– Beim Würfelraten werden die Augen von drei Würfeln zuerst geschickt addiert [[wittm90 157, 159]]\n– Danach nennt die Lehrkraft nur die Summe verdeckter Würfel, die Kinder finden die Augenzahlen durch Fragen und Rechnen [[wittm90 157, 159]]\n– Bei drei Summanden ergeben zwei geschickt zuerst 10, dann wird daraus eine einprägsame Kernaufgabe [[pkagah 1]]\nErgänzen und Umkehren\n– Beim Ergänzen wird ein Unterschied dynamisch bestimmt [[pkarsv 24]]\n– Die Subtraktion ist die Umkehroperation der Addition, gezieltes Umkehren nutzt Zahlzusammenhänge [[pkagsh 1]]\nÜben mit Sinn\n– Ergebnisse lassen sich aus beherrschten Aufgaben ableiten [[pkarsv 38]]\n– Beim produktiven Üben arbeiten Kinder in größeren Sinnzusammenhängen nach ihren Möglichkeiten [[wittm90 157, 159, 161]]\n– Die Rückmeldung kommt dabei oft aus der Sache selbst [[wittm90 157, 159, 161]]",
+  "lernvoraussetzungen": "Die Kinder rechnen bis 20 sicher, kennen die Würfelbilder und können eine Tabelle mit zwei Spalten führen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "drei Zahlen addieren",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "von einer Zahl bis 14 ergänzen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit Rollen tauschen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die verdeckten Augen kann man nur durch Nachschauen wissen."
+    },
+    {
+     "t": "Es kommt auf alle sichtbaren Seiten des Turms an."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zweiertürme und Zwanzigerfeld für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Höhere Türme und eine allgemeine Regel für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter verdeckt, gegenüber, oben am Würfel zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfel vorher auf Gegenseiten mit Summe 7 prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an selbst gebauten Zweiertürmen genau die obere Zahl und die Summe der verdeckten Augen in einer Tabelle notieren.",
+   "Der Schüler kann am Würfel nachvollziehbar begründen, warum die verdeckten Augen im Zweierturm zusammen 14 minus die obere Zahl sind.",
+   "Der Schüler kann bei Zweier- und Dreiertürmen richtig die verdeckte Augensumme aus der oberen Zahl vorhersagen.",
+   "Der Schüler kann beim Vorführen zu zweit verständlich den Zaubertrick erklären."
+  ],
+  "vorher": [
+   {
+    "t": "Alle Würfel prüfen: Gegenüberliegende Seiten müssen zusammen 7 ergeben, andere aussortieren",
+    "tage": 2
+   },
+   {
+    "t": "Rollenkarten drucken und schneiden, Zauberkarte sechsmal drucken",
+    "tage": 1
+   },
+   {
+    "t": "Den Trick einmal selbst mit Zweier- und Viererturm durchspielen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zauberkarte",
+    "art": "text",
+    "text": "So geht der Trick:\n1. „Baue einen Turm aus zwei Würfeln. Ich schaue weg.“\n2. Schau nur kurz auf die obere Zahl.\n3. Rechne im Kopf: 14 minus die obere Zahl.\n4. „Die verdeckten Augen sind zusammen …“\n5. „Öffne den Turm und rechne nach.“\nVerrate das Geheimnis erst, wenn geraten wurde."
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "oben | verdeckt zusammen\n1 | 13\n2 | 12\n3 | 11\n4 | 10\n5 | 9\n6 | 8\n\nGegenüber liegen: 1 und 6, 2 und 5, 3 und 4 (immer 7)\n2 Würfel: 7 + 7 = 14, verdeckt = 14 minus oben\n3 Würfel: verdeckt = 21 minus oben\n4 Würfel: verdeckt = 28 minus oben\n5 Würfel: verdeckt = 35 minus oben\nRegel: Anzahl der Würfel mal 7, minus die obere Zahl"
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich zaubere",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Ich erkläre",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rückwärts gezaubert",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt an: „Verdeckt sind zusammen 31. Wie viele Würfel hat der Turm, und was liegt oben? Höchstens 6 Würfel.“\nFragt: „Geht auch eine andere Höhe? Warum nicht?“\nDanach stellen sich die Paare eigene Rückwärtsrätsel.",
+   "kinder": "Suchen die nächste Siebenerzahl über 31: 35 sind 5 Würfel, 35 minus 31 ist 4, oben liegt die 4.\nBegründen, dass bei 6 Würfeln oben 11 liegen müsste und es keine 11 gibt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar Heft, große Würfel zum Nachbauen"
+    }
+   ],
+   "kommentar": "Die Regel wird umgekehrt: aus der Summe werden Turmhöhe und obere Zahl erschlossen. Das fordert Paare, die sicher vorhersagen, und zeigt, warum die Lösung eindeutig ist."
+  },
+  "dida": {
+   "exemplar": "Der Würfelturm zeigt, dass hinter einem verblüffenden Ergebnis eine Beziehung stehen kann, die man begründen kann. Die Kinder erleben den Weg vom Sammeln einzelner Fälle zu einem Grund, der für alle Fälle gilt. Die feste Summe der Gegenseiten ist dafür klein genug, um sie am Würfel selbst zu prüfen.",
+   "gegenwart": "Würfel kennen die Kinder aus Brettspielen, die Seiten gegenüber haben die wenigsten je verglichen. Zaubertricks reizen sie, weil sie selbst wissen wollen, wie es geht, und ihn zu Hause vorführen können.",
+   "zukunft": "Eine feste Größe zu finden und damit eine unbekannte zu berechnen, ist der Kern vieler späterer Aufgaben bis zur Gleichung. Die Regel „Anzahl mal 7 minus oben“ bereitet darauf vor, eine Rechnung für beliebige Fälle in Worte zu fassen. Am Würfelnetz taucht die Lage der Gegenseiten wieder auf.",
+   "struktur": "Jeder Würfel trägt oben und unten zusammen 7 Augen. Ein Turm hat so viele solcher Paare wie Würfel, sichtbar ist davon nur die oberste Fläche. Die Seitenflächen gehören nicht zu den verdeckten Augen und spielen für die Summe keine Rolle.",
+   "zugang": "Die Lehrkraft nennt eine Zahl, die sie scheinbar nicht wissen kann, und das Kind prüft selbst nach. So entsteht die Frage nach dem Grund, ohne dass jemand sie stellen muss. Antworten lassen sich jederzeit durch Öffnen des Turms überprüfen.",
+   "reduktion": "Gebaut wird mit gewöhnlichen Spielwürfeln, deren Gegenseiten zusammen 7 ergeben. Als verdeckt zählen nur die waagerechten Berührflächen und die Unterseite am Tisch. Der Term wird in Worten und mit Zahlen geschrieben, ein Buchstabe für die obere Zahl kommt nicht vor.",
+   "methodik": "Die Kinder sammeln erst Zahlenpaare, bevor sie den Würfel untersuchen, denn die immer gleiche 14 gibt der Untersuchung ein Ziel. Die Vorführung steht nach der Begründung, sonst würde der Trick nur nachgesprochen. Mit Rollen für Zaubern und Erklären muss die Regel angewendet und gesagt werden.",
+   "diff": "Alle bauen Türme, finden die Gegenseiten und treten in einer Rolle auf. Die Basis legt die verdeckten Augen mit Plättchen und ergänzt bis 14. Die Erweiterung begründet ohne Würfel in der Hand und überträgt auf vier und fünf Würfel. Die Lehrkraft schaut in die Tabellen: Wer beim dritten Turm noch jede Fläche einzeln zählt und sich vertut, bekommt das Zwanzigerfeld.",
+   "schwierig": "Seitenflächen werden mitgezählt: beim Öffnen nur die Flächen antippen lassen, die vorher aufeinander oder auf dem Tisch lagen. Die unterste Fläche wird vergessen: den unteren Würfel als Letztes kippen. Aus zwei Fällen wird sofort eine Regel: mit einem neuen Turm prüfen und nach dem Grund am Würfel fragen."
+  }
+ },
+ "blaetter": []
+}

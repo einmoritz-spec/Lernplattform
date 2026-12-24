@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Mit Flussmodellen untersuchen, wie eine Aue vor Hochwasser schützt, und eine Schutzmaßnahme begründen",
+  "grobziel": "Am Flussmodell die Bedeutung einer Aue für Menschen untersuchen und eine Schutzmaßnahme begründen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th15-s-6",
-    "t": "Maßnahmen zum Schutz der Natur begründen"
+    "id": "th26-s-4",
+    "t": "die Bedeutung des Ökosystems Gewässer für Tiere, Pflanzen und Menschen verstehen (BNE)."
    }
   },
   "kinderziel": "Heute finden wir heraus, wie ein Fluss mit Platz ein Dorf schützen kann.",
@@ -112,12 +112,22 @@
      "Unterrichtsgespräch"
     ],
     "tz": [],
-    "lehrer": "Stellt ein Paar Gummistiefel und einen leeren Eimer in die Mitte und liest „Nacht in Weidenbrück“ vor (Text in den Notizen).\nFragt: „In Toms Haus ist kein Wasserhahn kaputt. Woher kommt das Wasser in seinem Keller?“\nSammelt Vermutungen an der Tafel, etwa „viel Regen“, „Schnee ist geschmolzen“, „der Fluss ist zu voll“.\nErgänzt: Besonders hoch steht ein Fluss, wenn Schneeschmelze und starker Regen zusammenkommen.\nSchreibt die Forscherfrage an: Wohin mit dem Wasser, wenn der Fluss zu voll wird?",
+    "lehrer": "Stellt ein Paar Gummistiefel und einen leeren Eimer in die Mitte und liest „Nacht in Weidenbrück“ vor.\nFragt: „In Toms Haus ist kein Wasserhahn kaputt. Woher kommt das Wasser in seinem Keller?“\nSammelt Vermutungen an der Tafel, etwa „viel Regen“, „Schnee ist geschmolzen“, „der Fluss ist zu voll“.\nErgänzt: „Besonders viel Wasser führt ein Fluss, wenn Schneeschmelze und starker Regen zusammenkommen.“\nSchreibt die Forscherfrage an und sagt das Ziel: „Am Ende gebt ihr dem Dorf einen Rat.“",
     "kinder": "Hören zu.\nVermuten und knüpfen an eigene Erlebnisse an, wenn sie möchten.\nNennen Regen, Schnee und Fluss.\nLesen die Forscherfrage laut.",
     "medien": [
      {
       "typ": "frei",
-      "name": "ein Paar Gummistiefel, ein Eimer, Tafel"
+      "name": "1 Paar Gummistiefel, 1 Eimer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vorlesetext: Nacht in Weidenbrück"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Ein nasser Keller ist ein greifbarer Anlass. Die Geschichte ist ausgedacht, damit kein Kind über eigene Schäden sprechen muss."
@@ -142,7 +152,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "zwei Tafelskizzen, Rollenkarten"
+      "name": "zwei Tafelskizzen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
      }
     ],
     "kommentar": "Die Vermutung liegt vor dem Bauen fest. Die Regeln für den fairen Vergleich stammen aus dem Gespräch, deshalb achten die Kinder beim Gießen eher darauf."
@@ -160,12 +175,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt je Team eine Wanne mit feuchtem Sand und die Baukarte A oder B.\nZeigt an einer Probewanne: Ein Ende liegt auf einem Buch, mit dem Löffelstiel entsteht eine Rinne von oben nach unten.\nFragt an den Tischen: „Wo liegt das Dorf? Ist es bei beiden gleich weit von der Quelle weg?“\nPrüft vor dem Start jede Wanne: Rinne 3 Finger breit, Häuser direkt am Rand, unten noch eine Handbreit Platz.",
-    "kinder": "Streichen den Sand glatt und ziehen die Rinne nach der Baukarte.\nTeam B drückt die Aue flach (so groß wie eine Postkarte oder etwas größer) und legt drei trockene Schwammstücke hinein.\nSetzen fünf Steinchen als Häuser an die markierte Stelle.\nVergleichen mit dem anderen Team den Abstand von der Quelle zum Dorf. Wer fertig ist, liest die Rollenkarte und übt das Stoppen.",
+    "lehrer": "Gibt je Team eine Wanne mit feuchtem Sand und die Baukarte A oder B.\nZeigt an einer Probewanne: Ein Ende liegt auf einem Buch, mit dem Löffelstiel entsteht eine Rinne von oben nach unten. Unten bleibt eine Handbreit frei, dort sammelt sich das Wasser.\nFragt an den Tischen: „Liegt das Dorf bei beiden Wannen gleich weit vom oberen Rand?“\nPrüft vor dem Start jede Wanne: Rinne, Häuser, freier Rand unten.",
+    "kinder": "Streichen den Sand glatt und ziehen die Rinne nach der Baukarte.\nTeam B drückt die Aue flach (so groß wie eine Postkarte oder größer) und legt drei trockene Schwammstücke hinein.\nSetzen fünf Steinchen als Häuser an die Stelle.\nMessen mit dem Team nebenan nach, ob das Dorf gleich weit vom oberen Rand liegt. Wer fertig ist, liest die Rollenkarte und übt das Stoppen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe zwei Wannen mit Sand, Bücher, Löffel, Steinchen, Schwammstücke, Baukarten"
+      "name": "je Gruppe 2 Wannen mit Sand, Bücher, Löffel, Steinchen, Schwammstücke"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Baukarten A und B"
      },
      {
       "typ": "werkz",
@@ -180,8 +200,18 @@
      "Im Dreierteam, das andere Team der Gruppe baut den zweiten Fluss",
      "Baukarte, Probewanne",
      "Fertig, wenn Rinne, Dorf und bei B die Aue stimmen.",
-     "Vergleicht: Ist der Weg zum Dorf in beiden Wannen gleich lang?",
+     "Vergleicht: Liegt das Dorf gleich weit vom oberen Rand?",
      "Flussmodell A oder B"
+    ],
+    "teile": [
+     {
+      "n": "Team A",
+      "t": "Baut den geraden Fluss nach Baukarte A."
+     },
+     {
+      "n": "Team B",
+      "t": "Baut den Fluss mit zwei Bögen, Aue und Schwämmen nach Baukarte B."
+     }
     ]
    },
    {
@@ -199,7 +229,7 @@
      1,
      2
     ],
-    "lehrer": "Verteilt je Gruppe einen Lochbecher, einen Messbecher mit 500 ml Wasser und eine Stoppuhr.\nSagt an: „Erst gießt Team A, Team B schaut mit. Dann umgekehrt. Alles auf einmal in den Lochbecher, dann nicht mehr nachhelfen.“\nFragt: „Was macht das Wasser an der Aue? Wann kommt es unten wieder heraus?“\nGibt Zusatzkarten „Wehr“ an Gruppen, die fertig sind.",
+    "lehrer": "Verteilt je Gruppe einen Becher mit Loch, einen Messbecher mit 500 ml Wasser und eine Stoppuhr.\nSagt an: „Erst gießt Team A, Team B schaut mit. Dann umgekehrt. Alles auf einmal in den Lochbecher, dann nicht mehr nachhelfen.“\nFragt: „Was macht das Wasser an der Aue? Wann kommt es unten wieder heraus?“\nGibt Zusatzkarten „Wehr“ an Gruppen, die fertig sind.",
     "kinder": "Gießer hält den Lochbecher über die Quelle und füllt das Wasser ein.\nStopper misst, bis das Wasser das erste Haus berührt. Häuserwächter zählt nach einer Minute die nassen Häuser.\nDas andere Team beobachtet und kontrolliert die Regeln.\nAlle tragen Sekunden und Häuser in die Tabelle auf dem Blatt ein.\nSchnelle Gruppen legen mit der Zusatzkarte ein Hölzchen als Wehr quer in Rinne B und überlegen, wie ein Fisch vorbeikäme.",
     "medien": [
      {
@@ -208,10 +238,20 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe Lochbecher, Messbecher, Stoppuhr, Zusatzkarte „Wehr“"
+      "name": "je Gruppe Becher mit Loch, Messbecher, Stoppuhr"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zusatzkarte Wehr"
      }
     ],
-    "kommentar": "Nacheinander gießen verdoppelt die Beobachter: Jedes Kind sieht beide Flüsse aus der Nähe. Der Lochbecher sorgt dafür, dass das Wasser in beiden Wannen gleich schnell ankommt.",
+    "kommentar": "Nacheinander gießen verdoppelt die Beobachter: Jedes Kind sieht beide Flüsse aus der Nähe. Der Becher mit Loch lässt das Wasser in beiden Wannen gleich schnell hineinlaufen.",
     "auftrag": [
      "15 Minuten",
      "Gießt nacheinander und messt, was beim Dorf passiert.",
@@ -220,6 +260,16 @@
      "Fertig, wenn beide Spalten der Tabelle ausgefüllt sind.",
      "Fragt euch: War alles gleich? Sonst notiert, was anders war.",
      "Versuch und Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Jedes Kind behält die eine Aufgabe seiner Rollenkarte und trägt die Werte ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schnelle Gruppen legen mit der Zusatzkarte ein Wehr in Rinne B und bauen eine Umgehung."
+     }
     ]
    },
    {
@@ -241,7 +291,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Tafel, ein Schwamm aus dem Modell, ein Glas"
+      "name": "1 Schwamm aus einem Modell, 1 Glas"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Erst viele Werte nebeneinander zeigen, ob ein Unterschied Zufall ist. Das ausgedrückte Wasser macht das Zurückhalten sichtbar."
@@ -267,6 +322,16 @@
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Satzanfänge für die Empfehlung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Erwartete Ergebnisse und Lösungen"
      }
     ],
     "kommentar": "Die Empfehlung verlangt, das Modellergebnis auf eine neue Lage zu übertragen. Beraten zu zweit entlastet, das Schreiben bleibt Sache jedes Kindes.",
@@ -278,6 +343,16 @@
      "Fertig, wenn Lückentext und Empfehlung mit „weil“ dastehen.",
      "Partnerkind prüft: Ist eine Beobachtung genannt?",
      "Aufgaben 2 und 3, Sternaufgabe 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgaben 1 bis 3. Sie nutzen die Satzanfänge und den Lückentext als Wortspeicher."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich ein Grund gegen einen anderen Vorschlag und die Sternaufgabe 4 zum Wehr."
+     }
     ]
    },
    {
@@ -300,14 +375,19 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "die Modelle, Tafel"
+      "name": "die Modelle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Modellkritik gehört zum Versuch: Die Kinder sollen das Ergebnis nutzen, ohne die Sandwanne für den Fluss zu halten."
    }
   ],
-  "material": "Je Gruppe (4 Gruppen zu 6): 2 flache Kunststoffwannen (etwa 40 mal 60 cm), feuchter Spielsand 3 bis 4 cm hoch (etwa 5 kg je Wanne), 2 gleich dicke Bücher in Tüten als Unterlage, 2 Löffel, 10 Steinchen (je 5 als Häuser), 3 trockene Schwammstücke (je etwa 5 mal 7 cm), 1 Lochbecher (500-ml-Becher mit einem Loch von etwa 8 mm im Boden), 1 Messbecher, 1 Eimer mit Wasser, 1 Stoppuhr, Lappen\nBaukarte A: „Zieh eine gerade Rinne, 3 Finger breit und 1 Finger tief, von oben nach unten. Setze 5 Häuser direkt an den Rand, eine Handbreit über dem unteren Ende.“\nBaukarte B: „Zieh eine Rinne mit 2 Bögen, 3 Finger breit und 1 Finger tief. Drücke vor dem Dorf eine flache Aue (so groß wie eine Postkarte) neben die Rinne, etwas tiefer als das Ufer, mit Öffnung zur Rinne. Lege 3 Schwämme hinein. Setze 5 Häuser wie in Modell A.“\nRollenkarten je Team: „Gießer: Halte den Lochbecher über die Quelle und gieße 500 ml auf einmal hinein.“ „Stopper: Starte beim Gießen. Stoppe, wenn Wasser das erste Haus berührt. Berührt nach 1 Minute kein Haus, schreibe: kein Haus.“ „Häuserwächter: Zähle nach 1 Minute die Häuser, die Wasser berührt.“\nZusatzkarte „Wehr“ (Erweitert, 4 Stück, je 1 Hölzchen): „Lege das Hölzchen quer in die Rinne. Das ist ein Wehr. Wie kommt eine Forelle flussaufwärts vorbei? Baut eine Umgehung als Fischtreppe.“\nBlatt „Unser Flussversuch“ für jedes Kind, Gummistiefel, Eimer, Glas\nVorher ausprobieren: Beide Modelle mit dem eigenen Sand bauen und gießen. Klappen muss: In A berührt Wasser die Häuser, in B kommt es deutlich später oder an weniger Häuser. Bleibt in A alles in der Rinne, das Loch auf etwa 12 mm vergrößern oder die Rinne nur einen halben Finger tief ziehen. Ist B nicht langsamer, die Aue größer oder die Schräge flacher machen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Fluss mit Platz zum Ausufern hält einen Teil des Hochwassers zurück und gibt ihn später ab.\n– Flussabschnitte und Fischregionen sind nicht Thema.\n– Modell B ändert zwei Dinge zugleich (Bögen und Aue). Es steht für „Fluss mit Platz“, nicht für einen Beweis, was allein die Bögen bewirken.\nText zum Vorlesen: Nacht in Weidenbrück\n– „Drei Tage hat es geregnet. In den Bergen ist auch noch der Schnee geschmolzen. Mitten in der Nacht wacht Tom auf. Unten plätschert es. Er leuchtet die Kellertreppe hinunter: Die Gummistiefel schwimmen. Draußen ist der Fluss so voll wie noch nie. ‚Wohin soll das ganze Wasser bloß?‘, fragt Mama.“\nTafelbild\n– Frage: Wohin mit dem Wasser, wenn der Fluss zu voll wird?\n– Tabelle: Gruppe 1 bis 4, je Sekunden A und B, nasse Häuser A und B\n– Merksatz: Eine Aue hält Wasser zurück und gibt es nach und nach ab. Das schützt Orte weiter unten.\n– Satzanfänge: Ich empfehle Vorschlag …, weil … / Im Versuch habe ich gesehen, dass …\nErwartete Ergebnisse\n– Meist kommt das Wasser in B später an. Weicht eine Gruppe ab, gemeinsam nach der Ursache suchen (Rinne, Schräge, Sand), nicht den Wert ändern.\n– Empfehlung A (Wiese darf überschwemmt werden). B leitet das Wasser schnell zum Dorf und zu den Orten darunter. C verhindert keine Schäden. Zu A darf ein Kind anmerken, dass die Wiese jemandem gehört und dann nass wird: ein guter Einwand.\n– Wehr: Es versperrt den Weg zu den Laichplätzen. Eine Fischtreppe bietet kleine Stufen zum Vorbeischwimmen und hilft teilweise.\nDifferenzierung\n– Basis: Rollenkarte mit einer Aufgabe, Satzanfänge, Lückentext als Wortspeicher; Aufgabe 1 bis 3.\n– Erweitert: Zusatzkarte „Wehr“ am Modell, Sternaufgabe 4, Grund gegen einen anderen Vorschlag.\n– Alle gießen, messen oder zählen und schreiben eine Empfehlung.\nSicherheit\n– Sauberen Spielsand nehmen, Wunden abkleben, nach dem Versuch Hände waschen.\n– Wasser und Sand auf dem Boden sofort aufwischen, Rutschgefahr. Volle Wannen nicht tragen.\n– Sand nie in den Abfluss schütten.\n– Wurde ein Kind selbst von Hochwasser getroffen, vorher allein fragen, ob es erzählen mag.\nWenn die Zeit knapp wird\n– Wannen vorab mit Rinne vorbereiten lassen (10 Minuten gespart), Zusatzkarte weglassen.",
+  "material": "Je Gruppe (4 Gruppen zu 6): 2 flache Wannen (etwa 30 × 40 cm), je etwa 6 kg feuchter Spielsand, 2 Bücher in Tüten, 2 Löffel, 10 Steinchen, 3 trockene Schwammstücke (etwa 5 × 7 cm), 1 Lochbecher (Becher mit Loch), 1 Messbecher, 1 Eimer Wasser, 1 Stoppuhr, Lappen, 1 Hölzchen\nBlatt für jedes Kind\n1 Paar Gummistiefel, 1 Eimer, 1 Glas",
+  "notizen": "Plan B\n– Zeit knapp: Wannen mit Rinne vorab vorbereiten (spart etwa 10 Minuten), Zusatzkarte weglassen.\n– Kein Sandversuch möglich: ein Modellpaar vorn vorführen, die Gruppen messen und zählen reihum.\nErwartetes Ergebnis\n– Meist kommt das Wasser in B später an. Empfehlung A, Einzelheiten auf der Lösungskarte.\nSicherheit\n– Sauberen Spielsand nehmen, Wunden abkleben, danach Hände waschen.\n– Verschüttetes sofort aufwischen. Volle Wannen nicht tragen. Sand nie in den Abfluss.\n– War ein Kind selbst von Hochwasser betroffen, vorher allein fragen, ob es erzählen mag.\nOrganisation\n– Aufräumen nach der Stunde als Dienst verteilen.",
   "sachanalyse": "Wann ein Fluss zu voll wird\n– Die Wassermenge schwankt im Jahr stark und hängt von Niederschlägen und Schneeschmelze ab [[tpw 31]]\n– Fällt die Schneeschmelze mit starkem Regen zusammen, gibt es besonders viel Wasser: Hochwasser [[tpw 31]]\n– Bei Gewitterregen können Bergbäche in wenigen Minuten zu reißenden Wildbächen werden und Dörfer überschwemmen [[tpw 31–32]]\n– Bei Hochwasser führt das Wasser Ton und Sand mit und färbt sich braun [[tpw 28]]\nDem Wasser Platz lassen\n– Überschwemmungsbereiche halten bei Hochwasser einen Teil des Wassers zurück und geben ihn nur nach und nach ab [[tpw 32]]\n– Dadurch werden Hochwasserspitzen schwächer, und die Gefahr für Orte flussabwärts sinkt [[tpw 32]]\n– Begradigte Flüsse und Deiche haben viele Auen zerstört; heute werden Auen wiederhergestellt [[gwf 61]]\n– Auen nehmen bei Hochwasser Wasser auf und sind Lebensraum für über 12.000 Arten [[gwf 61]]\nVerbaute Flüsse\n– Flüsse in Mitteleuropa sind verbaut, begradigt und vielerorts durch Staustufen unterbrochen [[tpw 25]]\n– Wehre und Kraftwerke versperren wandernden Fischen oft den Weg; Fischtreppen helfen teilweise [[tpw 25–26]]",
   "lernvoraussetzungen": "Die Kinder kennen Bäche oder Flüsse aus der Umgebung oder von Bildern und haben vom Hochwasser gehört. Versuche in der Gruppe mit festen Rollen und Eintragen in eine Tabelle sind bekannt, der faire Vergleich wird gemeinsam geklärt.",
   "lv": {
@@ -370,6 +450,193 @@
    "Der Schüler kann anhand der gemessenen Sekunden und der nassen Häuser mit Bezug auf beide Modelle die Ergebnisse der zwei Flussmodelle vergleichen.",
    "Der Schüler kann für das ausgedachte Dorf Weidenbrück mit einer Beobachtung aus dem eigenen Versuch eine Empfehlung zum Schutz vor Hochwasser begründen.",
    "Der Schüler kann mit Blick auf das eigene Sandmodell an einem Beispiel Unterschiede zwischen dem Modell und einem echten Fluss benennen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vorlesetext: Nacht in Weidenbrück",
+    "art": "text",
+    "text": "Drei Tage hat es geregnet. In den Bergen ist auch noch der Schnee geschmolzen.\nMitten in der Nacht wacht Tom auf. Unten plätschert es.\nEr leuchtet die Kellertreppe hinunter: Die Gummistiefel schwimmen.\nDraußen ist der Fluss so voll wie noch nie.\n„Wohin soll das ganze Wasser bloß?“, fragt Mama."
+   },
+   {
+    "id": "k2",
+    "name": "Baukarten A und B",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "A: Zieht eine gerade Rinne, 3 Finger breit, 1 Finger tief. Unten eine Handbreit ohne Sand. Setzt 5 Häuser an den Rand, eine Handbreit über dem Sandende.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B: Rinne mit 2 Bögen, 3 Finger breit, 1 Finger tief. Vor dem Dorf eine flache Aue, offen zur Rinne, mit 3 Schwämmen. Unten und Häuser wie bei A.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Gießer: Halte den Becher mit Loch oben über die Rinne. Gieße 500 ml auf einmal hinein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stopper: Starte beim Gießen. Stoppe, wenn das Wasser beim ersten Haus ankommt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Häuserwächter: Zähle nach 1 Minute die Häuser, die nass geworden sind.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zusatzkarte Wehr",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Legt ein Hölzchen quer in die Rinne. Das ist ein Wehr. Wie kommt eine Forelle flussaufwärts vorbei? Baut eine kleine Umgehung.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Satzanfänge für die Empfehlung",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Ich empfehle Vorschlag …, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Im Versuch habe ich gesehen, dass …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gegen Vorschlag … spricht, dass …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Erwartete Ergebnisse und Lösungen",
+    "art": "text",
+    "text": "Meist kommt das Wasser in B später an. Weicht eine Gruppe ab, gemeinsam die Ursache suchen (Rinne, Schräge, Sand). Werte nicht ändern.\nEmpfehlung: A. Die Wiese hält Wasser zurück. B leitet es schneller zum Dorf und zu den Orten darunter. C verhindert keine Schäden.\nGuter Einwand zu A: Die Wiese gehört jemandem und wird dann nass.\nWehr: Es versperrt den Weg zu den Laichplätzen. Eine Fischtreppe hilft manchen Fischen."
+   },
+   {
+    "id": "k8",
+    "name": "Die Bäuerin fragt (erfunden)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Frau Kaya gehört die Wiese. Sie fragt: Warum soll gerade mein Land nass werden? Was bekomme ich dafür?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Haus in Unterdorf, flussabwärts, hatte oft Wasser im Keller. Herr Lenz bittet: Lasst den Fluss oben ausufern.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wohin mit dem Wasser, wenn der Fluss zu voll wird?\n\nSekunden: Gruppe | A | B\n1 |     |\n2 |     |\n3 |     |\n4 |     |\nNasse Häuser: Gruppe | A | B\n1 |     |\n2 |     |\n3 |     |\n4 |     |\n\nEine Aue hält Wasser zurück und gibt es nach und nach ab.\nDas schützt Orte weiter unten."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wem gehört die Wiese?",
+   "min": 8,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Rollenspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Gibt je Paar die zwei Karten: „Frau Kaya gehört die Wiese. Herr Lenz wohnt weiter unten. Beide sind erfunden. Spielt ihr Gespräch.“\nFragt danach: „Was wäre gerecht?“",
+   "kinder": "Sprechen eine Minute lang als Frau Kaya und Herr Lenz, dann tauschen sie.\nSchlagen vor: „Die anderen helfen beim Aufräumen“, „Sie bekommt Geld“, „Dort wächst nur Gras, das die Nässe verträgt“.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k8",
+     "name": "Die Bäuerin fragt (erfunden)"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Empfehlungen früh stehen. Der Rat an das Dorf trifft nun auf jemanden, der einen Nachteil hat, und die Kinder müssen ihre Begründung gegen ein ernstes Gegeninteresse halten."
+  },
+  "dida": {
+   "exemplar": "Die Aue vor Weidenbrück steht für eine Art, mit Naturgefahren umzugehen: dem Wasser Raum geben, statt es nur schnell wegzuleiten. An ihr lässt sich zeigen, dass ein Eingriff an einer Stelle Folgen weiter flussabwärts hat.",
+   "gegenwart": "Bilder von überschwemmten Straßen kennen viele Kinder aus den Nachrichten, manche auch vom eigenen Ort. Sie hören dann von Sandsäcken und Pumpen, seltener davon, was vorher hätte Platz schaffen können. Die Frage nach dem Keller von Tom holt diese Sorge in eine Geschichte, die niemanden persönlich trifft.",
+   "zukunft": "Der faire Vergleich mit gleicher Wassermenge ist die Grundform jedes späteren Versuchs. Und wer einmal erlebt hat, dass Schutz für die einen Platz von anderen braucht, kann später Planungsfragen mit mehreren Interessen beurteilen.",
+   "struktur": "Wie voll der Fluss ist, hängt von Regen und Schneeschmelze ab. Wie schnell die Flut unten ankommt, hängt davon ab, wie viel Wasser unterwegs zurückgehalten wird. Eine Aue hält einen Teil fest und gibt ihn später ab, dadurch wird die Spitze flacher und der Ort darunter ist weniger gefährdet.",
+   "zugang": "Die schwimmenden Gummistiefel machen aus „Hochwasser“ eine Lage, die eine Antwort verlangt. Im Sandmodell sehen die Kinder das Wasser ankommen, zählen nasse Häuser und drücken am Ende den Schwamm aus, in dem das zurückgehaltene Wasser steckt.",
+   "bildung": "Bildungsinhalt ist, dass Menschen Flüsse verändern und damit mitbestimmen, wie gefährlich Hochwasser wird. Die Kinder erfahren, dass man eine Empfehlung mit eigenen Beobachtungen begründen kann und dass auch eine gute Lösung jemandem etwas abverlangt.",
+   "reduktion": "Ausgewählt ist allein das Zurückhalten in der Fläche. Versickern, Deiche, Rückhaltebecken und Wetterursachen im Einzelnen bleiben weg. Modell B ändert Bögen und Aue zugleich und steht deshalb für „Fluss mit Platz“, nicht für einen Beweis, was die Bögen allein bewirken. Die Kinder hören, dass eine Aue die Spitze abschwächt, aber nicht jedes Hochwasser verhindert.",
+   "lernaufgabe": "„Weidenbrück will euren Rat: Welcher Vorschlag schützt das Dorf? Begründet mit dem, was ihr beim Gießen gesehen habt.“ Die Kinder können die Antwort nicht nachschlagen, sondern müssen ihre Messwerte auf einen Ort übertragen, den es im Versuch nur ähnlich gibt.",
+   "methodik": "Die Vermutung wird vor dem Bauen mit den Fingern gezeigt, sonst wird sie dem Ergebnis angepasst. Zwei Teams bauen die beiden Flüsse nebeneinander und gießen nacheinander, damit beide Modelle von allen aus der Nähe gesehen werden. Die Werte aller vier Gruppen kommen an die Tafel, bevor gedeutet wird, weil eine einzelne Sandwanne zufällig abweichen kann.",
+   "diff": "Alle bauen, gießen oder messen oder zählen und schreiben eine Empfehlung. Basis hält an einer Rollenkarte fest und nutzt Satzanfänge und Lückentext. Erweitert baut ein Wehr mit Umgehung, begründet auch gegen einen Vorschlag und bearbeitet die Sternaufgabe. Die Lehrkraft gibt die Wehrkarte erst, wenn beide Spalten der Tabelle ausgefüllt sind.",
+   "schwierig": "Das Wasser versickert oder bricht durch den Sand: Rinne nachdrücken, Sand etwas nasser nehmen und das Ergebnis als misslungenen Durchgang benennen. Kinder werten den Versuch als Wettkampf ihrer Teams: daran erinnern, dass die Flüsse verglichen werden. Die Meinung „schnell weg ist am sichersten“ wird mit der Frage geprüft, wer weiter unten wohnt.",
+   "momente": "Beim Bauen: Achtet ein Kind von sich aus darauf, dass das Dorf gleich weit oben liegt? Beim Auswerten: Erklärt es eine Abweichung mit dem Modell statt mit einem Fehler der anderen? In der Empfehlung: Steht eine eigene Beobachtung im Satz und nicht nur „Auen sind gut“?"
+  },
+  "vorher": [
+   {
+    "t": "Vorher ausprobieren: Beide Modelle mit dem eigenen Sand bauen und gießen. In B muss das Wasser mindestens 3 Sekunden später beim Dorf sein oder weniger Häuser nass machen. Sonst Aue größer oder Schräge flacher machen. Werden in A keine Häuser nass, Rinne nur einen halben Finger tief ziehen oder Loch auf 12 mm vergrößern.",
+    "tage": 7
+   },
+   {
+    "t": "8 Wannen, Spielsand und 4 Stoppuhren besorgen",
+    "tage": 7
+   },
+   {
+    "t": "4 Becher mit einem Loch von etwa 8 mm im Boden vorbereiten",
+    "tage": 2
+   },
+   {
+    "t": "Bau-, Rollen-, Zusatz- und Satzkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Sand anfeuchten, Wannen und Eimer mit Wasser auf die Tische stellen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -379,7 +646,8 @@
    "s": {
     "titel": "Wohin mit dem Wasser?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

@@ -18,16 +18,16 @@
     "t": "adressatengerecht formulieren"
    }
   },
-  "grobziel2": "Mit Blick auf Adressaten und Ziele situationsangemessen informieren und beschreiben",
+  "grobziel2": "Informationen in einer Beschreibung finden und am Text belegen",
   "grobMeta2": {
    "th": [
     "sach",
     "sozial"
    ],
-   "kb": "Sprechen",
+   "kb": "Lesen",
    "quelle": {
-    "id": "kmk-d-sz1",
-    "t": "informieren: berichten, beschreiben"
+    "id": "th26-d-15",
+    "t": "Informationen finden und diese mit Textstellen belegen"
    }
   },
   "kinderziel": "Heute beschreiben wir so genau, dass ein anderes Kind den richtigen Rucksack findet.",
@@ -84,7 +84,7 @@
      "sozial"
     ],
     "ab": "III",
-    "kb": "Sprechen",
+    "kb": "Lesen",
     "diff": {
      "an": true,
      "basis": "mit der Frage „Passt noch ein anderer Rucksack?“",
@@ -111,8 +111,12 @@
     "kinder": "Zeigen die passenden Rucksäcke und zählen: A, B, C, D und E sind blau.\nStellen fest: „Er muss mehr sagen.“ und „Schön findet jeder etwas anderes.“\nWiederholen die Frage der Stunde mit eigenen Worten.",
     "medien": [
      {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
       "typ": "frei",
-      "name": "Bild der sechs Rucksäcke, groß projiziert"
+      "name": "Blatt „Im Fundbüro“ mit Dokumentenkamera oder auf A3 vergrößert"
      }
     ],
     "kommentar": "Tims Meldung scheitert sichtbar: Fünf Rucksäcke passen. So erleben die Kinder, wozu eine genaue Beschreibung da ist, bevor eine Regel genannt wird.",
@@ -141,11 +145,16 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Merkmalkarten"
+     },
+     {
       "typ": "frei",
-      "name": "Merkmalkarten Form, Farbe, Muster, Tasche, Anhänger, Magnete"
+      "name": "5 Magnete"
      }
     ],
-    "kommentar": "Die Merkmale werden aus dem Vergleich gewonnen. Die Reihenfolge vom Gesamteindruck zu den Einzelheiten hilft gegen ungeordnetes Aufzählen [[lfbbes]]. Die Karten bleiben als Gliederung für das Schreiben hängen.",
+    "kommentar": "Die Merkmale werden aus dem Vergleich gewonnen und nicht vorgegeben. Die Reihenfolge vom Ganzen zu den Einzelheiten gibt dem Schreiben danach ein Gerüst, das gegen ungeordnetes Aufzählen hilft.",
     "kommentarAp": "Zu zweit zu suchen nimmt den Druck. Jedes Kind kann zeigen, auch wenn ihm ein Wort fehlt.",
     "auftrag": [
      "5 Minuten",
@@ -170,8 +179,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Gibt das Blatt „Meine Suchmeldung“ aus: „Wähle heimlich einen Rucksack. Schreibe so, dass dein Partnerkind genau diesen findet. Den Buchstaben verrätst du nicht.“\nErinnert an die Reihenfolge an der Tafel.\nHilft mit Fragen: „Welche Form hat er? Was hängt an der Seite?“",
-    "kinder": "Wählen einen Rucksack und schreiben den Buchstaben klein auf die Rückseite.\nBeschreiben ihn in ganzen Sätzen, vom Ganzen zu den Einzelheiten.\nHaken die fünf Merkmale ab.",
+    "lehrer": "Gibt das Blatt „Meine Suchmeldung“ aus: „Wähle heimlich einen Rucksack. Schreibe so, dass dein Partnerkind genau diesen findet. Den Buchstaben verrätst du nicht.“\nErinnert an die Reihenfolge an der Tafel und an die fünf Kästchen.\nHilft mit Fragen: „Welche Form hat er? Was hängt an der Seite?“\nPrüft bei schnellen Kindern, ob wirklich alle fünf Merkmale dastehen, bevor sie zu Aufgabe 2 wechseln.",
+    "kinder": "Wählen einen Rucksack und schreiben den Buchstaben klein auf die Rückseite.\nBeschreiben ihn in ganzen Sätzen, vom Ganzen zu den Einzelheiten.\nHaken die fünf Kästchen ab.\nSchnelle Kinder beschreiben danach ihr eigenes Federmäppchen.",
     "medien": [
      {
       "typ": "blatt",
@@ -180,6 +189,11 @@
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Merkmalkarten an der Tafel"
      },
      {
       "typ": "werkz",
@@ -197,6 +211,16 @@
      "Fertig, wenn zu allen fünf Merkmalen ein Satz dasteht.",
      "Hake die fünf Kästchen ab.",
      "Blatt „Meine Suchmeldung“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt mit den Satzanfängen aus dem Kasten je Merkmal einen kurzen Satz. Wer stockt, sagt den Satz zuerst leise der Lehrkraft."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wechselt die Satzanfänge, bildet Wörter wie „Sternanhänger“ und bearbeitet danach Aufgabe 2 mit Material und Anfühlen."
+     }
     ]
    },
    {
@@ -212,8 +236,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Sagt: „Tauscht die Meldungen. Legt den Finger auf den Rucksack, den ihr findet. Passen noch zwei, fehlt ein Merkmal.“\nMacht an einem Beispiel vor, wie man ein Merkmal nachträgt.\nGeht herum und fragt: „Welcher Satz hat dir geholfen?“",
-    "kinder": "Lesen die Meldung des Partnerkindes und zeigen auf einen Rucksack.\nVergleichen mit dem geheimen Buchstaben.\nErgänzen gemeinsam, was noch gefehlt hat.",
+    "lehrer": "Sagt: „Tauscht die Meldungen. Die Rückseite bleibt unten. Legt den Finger auf den Rucksack, den ihr findet. Passen noch zwei, fehlt ein Merkmal.“\nMacht an einem Satz an der Tafel vor, wie man ein Merkmal nachträgt.\nGeht herum und fragt: „Welcher Satz hat dir geholfen? Zeig ihn im Text.“",
+    "kinder": "Lesen die Meldung des Partnerkindes und zeigen auf einen Rucksack.\nNennen den Satz, an dem sie sich entschieden haben, und drehen erst dann das Blatt um.\nErgänzen gemeinsam, was noch gefehlt hat.",
     "medien": [
      {
       "typ": "blatt",
@@ -228,7 +252,7 @@
     "kommentarAp": "Die Kinder arbeiten als Team: Ein Fehlgriff ist ein Hinweis zum Text und keine Niederlage.",
     "auftrag": [
      "7 Minuten",
-     "Finde den Rucksack und gib einen Tipp.",
+     "Finde den Rucksack, zeig den entscheidenden Satz und gib einen Tipp.",
      "Zu zweit",
      "Die Frage: Passt noch ein anderer Rucksack?",
      "Fertig, wenn beide Rucksäcke gefunden sind.",
@@ -256,16 +280,21 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Bild der sechs Rucksäcke, Merkmalkarten an der Tafel"
+      "name": "Bild der sechs Rucksäcke (Blatt „Im Fundbüro“ vergrößert)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Merkmalkarten an der Tafel"
      }
     ],
     "kommentar": "Der Rat an Tim bündelt die Kriterien in Kindersprache. Die Frage nach anderen Anlässen überträgt sie auf den Alltag.",
     "kommentarAp": "Vorgelesen wird nur, was Kinder freigeben. Die Klasse würdigt jede Meldung, indem sie sucht."
    }
   ],
-  "material": "Für jedes Kind: Blatt „Im Fundbüro“, Blatt „Meine Suchmeldung“, eigenes Federmäppchen für Aufgabe 2 der Suchmeldung\nFür die Klasse: Bild der sechs Rucksäcke zum Projizieren, fünf Merkmalkarten (Form, Farbe, Muster, Tasche, Anhänger), Magnete\nWerkzeug der App: Timer\nVorher: Blätter möglichst in Farbe drucken. Bei Schwarz-Weiß die Rucksäcke A bis E blau und F gelb ausmalen lassen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Genauigkeit für einen Leser: Nur wer alle unterscheidenden Merkmale nennt, wird richtig verstanden.\n– Sachlich und im Präsens gehört dazu. Personen- und Wegbeschreibung sind eigene Stunden.\n\nDifferenzierung\n– Basis: Satzanfänge, Wortspeicher, Merkmalkarten mit Bild, ein Satz je Merkmal. Die Meldung darf vorher mündlich erprobt werden.\n– Erweitert: abwechslungsreiche Satzanfänge, zusammengesetzte Wörter und die Beschreibung des eigenen Federmäppchens mit Material und Anfühlen.\n– Sprache: Die Merkmalwörter hängen mit Zeichnung an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Merkmale im Gespräch sammeln, ohne sie aufschreiben zu lassen. Aufgabe 2 auf dem Blatt „Meine Suchmeldung“ wird Hausaufgabe.",
-  "sachanalyse": "Was eine Beschreibung leistet\n– Eine Beschreibung stellt etwas, zum Beispiel einen Gegenstand, ohne persönliche Wertung und im Präsens vor [[lfbbes]]\n– Sie ist sachlich und will informieren [[bbbes]]\n– Eine Gegenstandsbeschreibung gibt Form, Farbe und Muster genau an, auch wie sich der Gegenstand anfühlt [[dudauf]]\n– Zuerst kommt der Gesamteindruck, danach folgen die Einzelheiten [[lfbbes]]\nSprachliche Mittel\n– Fachwörter, anschauliche Adjektive und Vergleiche machen die Beschreibung genau [[lfbbes]]\n– Dazu gehören auch treffende Verben [[bbbes]]\n– Die Sprache bleibt sachlich und unpersönlich [[lhvor]]\nEinordnung\n– Beschreiben gehört wie Informieren und Anleiten zur Schreibfunktion Darstellen [[lpdlsa26 18]]",
+  "material": "Je Kind: Blatt „Im Fundbüro“, Blatt „Meine Suchmeldung“, eigenes Federmäppchen\nFür die Tafel: Blatt „Im Fundbüro“ groß (A3 oder Dokumentenkamera), 5 Magnete\nTimer",
+  "notizen": "Plan B\n– Zeit knapp: Merkmale nur im Gespräch sammeln, Aufgabe 2 auf dem Blatt „Meine Suchmeldung“ als Hausaufgabe.\n– Keine Farbe verfügbar: Farben ansagen und ausmalen lassen, dafür 3 Minuten vom Einstieg nehmen.\nErwartete Ergebnisse\n– Fünf Merkmale: Form, Farbe, Muster, Tasche, Anhänger.\n– Beispiel zu C: Gesucht wird ein blauer Rucksack. Er ist oben rund. Er hat weiße Punkte. Vorne sitzt eine eckige Tasche. An der Seite hängt ein Stern.\nOrganisation\n– Partnerkinder sitzen nebeneinander. Der Buchstabe steht auf der Rückseite der Meldung.",
+  "sachanalyse": "Was eine Beschreibung leistet\n– Eine Beschreibung stellt etwas, zum Beispiel einen Gegenstand, ohne persönliche Wertung und im Präsens vor [[lfbbes]]\n– Sie ist sachlich und will informieren [[bbbes]]\n– Eine Gegenstandsbeschreibung gibt Form, Farbe und Muster genau an, auch wie sich der Gegenstand anfühlt [[dudauf]]\n– Zuerst kommt der Gesamteindruck, danach folgen die Einzelheiten [[lfbbes]]\nSprachliche Mittel\n– Zu den sprachlichen Mitteln gehören Fachwörter, anschauliche Adjektive und Vergleiche [[lfbbes]]\n– Dazu gehören auch treffende Verben [[bbbes]]\n– Die Sprache bleibt sachlich und unpersönlich [[lhvor]]\nEinordnung\n– Beschreiben gehört wie Informieren und Anleiten zur Schreibfunktion Darstellen [[lpdlsa26 18]]",
   "lernvoraussetzungen": "Die Kinder können kurze ganze Sätze schreiben und kennen Wörter für Farben und Formen. Sie haben schon einmal mit einem Partnerkind Texte getauscht. Nach festen Merkmalen und in einer Reihenfolge zu beschreiben, ist für viele neu.",
   "lv": {
    "vw": [
@@ -334,7 +363,105 @@
    "Die Schülerinnen und Schüler können anhand der sechs Rucksäcke im Fundbüro mit passenden Beispielen die Merkmale, in denen sich ähnliche Dinge unterscheiden, benennen.",
    "Die Schülerinnen und Schüler können mit Hilfe des Wortspeichers sachlich, im Präsens und in geordneter Reihenfolge eine Suchmeldung zu einem ausgewählten Rucksack schreiben.",
    "Die Schülerinnen und Schüler können beim Suchen mit der Meldung eines Partnerkindes mit Begründung am Text die Genauigkeit der Beschreibung prüfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie wenig reicht?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Die Dame vom Fundbüro hat wenig Zeit. Findet zu jedem Rucksack die kürzeste Meldung, die nur auf ihn passt.“\nFragt danach: „Bei welchem Rucksack braucht ihr am meisten Wörter? Warum?“",
+   "kinder": "Prüfen Merkmal für Merkmal am Bild, zum Beispiel: „Herz“ passt nur auf B, „gelb“ nur auf F.\nEntdecken: Bei A reicht kein einzelnes Merkmal, weil jedes seiner Merkmale auch bei anderen Rucksäcken vorkommt.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Lösung: kürzeste Meldungen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn beide Rucksäcke schnell gefunden sind. Die Kinder sehen, dass nicht die Länge eine Meldung genau macht, sondern die Angaben, in denen sich die Dinge unterscheiden."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Merkmalkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Form",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='18' cy='32' r='13'/><rect x='36' y='19' width='22' height='26'/></svg>"
+     },
+     {
+      "v": "Farbe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8C24 22 17 30 17 40a15 15 0 0 0 30 0c0-10-7-18-15-32z'/></svg>"
+     },
+     {
+      "v": "Muster",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='10' width='48' height='44'/><path d='M8 24h48M8 34h48'/><circle cx='18' cy='45' r='2'/><circle cx='32' cy='45' r='2'/><circle cx='46' cy='45' r='2'/></svg>"
+     },
+     {
+      "v": "Tasche",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 58V24a18 18 0 0 1 36 0v34z'/><rect x='22' y='34' width='20' height='16'/></svg>"
+     },
+     {
+      "v": "Anhänger",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 6l14 22'/><path d='M36 28l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Lösungen zum Fundbüro",
+    "art": "text",
+    "text": "Tims Meldung „blau“ passt auf A, B, C, D und E.\n\nReihenfolge an der Tafel:\nerst das Ganze: Rucksack, Form, Farbe\ndann die Einzelheiten: Muster, Tasche, Anhänger\n\nKürzeste Meldungen für die Reserve:\nB: Anhänger ist ein Herz.\nC: Er ist gepunktet.\nD: Er ist oben eckig.\nE: Die Tasche ist oval.\nF: Er ist gelb.\nA braucht alle fünf Angaben: oben rund, blau, gestreift, eckige Tasche, Stern."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Blätter in Farbe kopieren. Bei Schwarz-Weiß die Rucksäcke A bis E blau und F gelb ausmalen lassen.",
+    "tage": 1
+   },
+   {
+    "t": "Merkmalkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Partnerpaare festlegen und in jedem Paar ein Kind als „Finder zuerst“ bestimmen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Suchmeldung steht für jede Beschreibung, nach der ein anderer etwas finden oder wiedererkennen soll. An sechs fast gleichen Rucksäcken lässt sich zeigen, was überall gilt: Genau ist, was den Gegenstand von ähnlichen unterscheidet. Ein Werturteil unterscheidet nichts.",
+   "gegenwart": "Kinder der dritten Klasse suchen Turnbeutel, Jacken und Trinkflaschen in der Fundkiste der Schule. Sie sagen dann oft nur die Farbe und wundern sich, dass niemand hilft. Die Stunde greift genau diese Lage auf.",
+   "zukunft": "Die Ordnung vom Ganzen zu den Einzelheiten wird später bei Tier-, Personen- und Bildbeschreibungen wieder gebraucht. Auch im Sachunterricht zählt, Merkmale zu nennen, die andere nachprüfen können. Die Gewohnheit, den eigenen Text mit den Augen eines Lesers zu prüfen, trägt jede Überarbeitung.",
+   "struktur": "Drei Dinge hängen zusammen: die Menge ähnlicher Gegenstände, die Merkmale und der Leser. Welche Angabe nötig ist, hängt davon ab, was in der Menge sonst noch vorkommt. Darum braucht Rucksack A alle fünf Angaben, während bei F die Farbe genügt.",
+   "zugang": "Tims Satz scheitert vor den Augen der Klasse, weil fünf Rucksäcke passen. Aus diesem Misserfolg entsteht die Frage, was fehlt. Das Rätsel ist mit Zeigen lösbar und darum für jedes Kind offen, auch wenn ihm Fachwörter fehlen.",
+   "reduktion": "Die Rucksäcke unterscheiden sich in genau fünf Merkmalen mit je zwei Ausprägungen. Größe, Material und Anfühlen bleiben im Kern weg, weil man sie an einem Bild nicht prüfen kann. Sie kommen erst am eigenen Federmäppchen dazu. „Form, Farbe, Muster, Tasche, Anhänger“ ist kein allgemeines Schema, sondern passt zu diesen Dingen.",
+   "methodik": "Erst vergleichen, dann schreiben: Wer die Unterschiede selbst gefunden hat, weiß beim Schreiben, wozu jeder Satz dient. Geschrieben wird allein, damit jedes Kind einen eigenen Text hat, den ein anderes prüfen kann. Die Rückmeldung läuft über das Suchen statt über ein Lob, weil am gefundenen oder verfehlten Rucksack sichtbar wird, ob die Angaben reichen. Ein Ratespiel mit mündlichen Hinweisen wäre schneller, ließe aber Nachfragen zu und würde Lücken verdecken.",
+   "diff": "Alle vergleichen dieselben Bilder und schreiben eine Meldung mit fünf Merkmalen. Basis hat Satzanfänge, Wortspeicher und Merkmalkarten mit Zeichnung. Erweitert wechselt die Satzanfänge, bildet zusammengesetzte Wörter und beschreibt das Federmäppchen mit Material und Anfühlen. Entschieden wird nach drei Minuten Schreibzeit: Steht noch kein Satz da, spricht die Lehrkraft den ersten mit dem Kind mündlich.",
+   "schwierig": "Kinder nennen nur Farbe und Anhänger, weil sie selbst wissen, was sie meinen: Die Lehrkraft lässt das Partnerkind auf alle passenden Rucksäcke zeigen. Wörter wie „schön“ rutschen in den Text: mit der Frage „Kann man darauf zeigen?“ prüfen. Der Buchstabe wird zu früh verraten: Die Meldung bleibt beim Tausch mit der Schrift nach oben liegen."
+  }
  },
  "blaetter": [
   {
@@ -343,7 +470,8 @@
    "s": {
     "titel": "Im Fundbüro",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -379,7 +507,8 @@
    "s": {
     "titel": "Meine Suchmeldung",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

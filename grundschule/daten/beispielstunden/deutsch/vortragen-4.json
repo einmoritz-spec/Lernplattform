@@ -1,0 +1,626 @@
+{
+ "thema": "deutsch/vortragen",
+ "titel": "„Guten Abend, hier ist das Wetter!“ Wir gehen auf Sendung",
+ "kurz": "Dreierteams machen aus Wetterdaten einen geordneten Bericht, senden ihn aus dem Pappfernseher, und das Publikum zieht sich passend an.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Informationen in verständlicher Reihenfolge mit Hilfen vortragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "visuelle Erzählhilfen nutzen"
+   }
+  },
+  "grobziel2": "Aus einem gehörten Bericht Schlüsse ziehen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "zentrale Inhalte wiedergeben und einfache Schlussfolgerungen ziehen"
+   }
+  },
+  "kinderziel": "Heute machen wir eine Wettersendung: Erst heute, dann morgen, dann ein Tipp.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Hören einer Mustersendung",
+     "mass": "richtig",
+     "inhalt": "die Teile Begrüßung, heute, morgen, Tipp und Abschied",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit fünf Bildkarten die gehörte Reihenfolge legen",
+     "erw": "die Reihenfolge begründen und einen eigenen Übergangssatz sagen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Sendung",
+     "mass": "zusammenhängend und gut hörbar",
+     "inhalt": "ihren Teil des Wetterberichts",
+     "op": "vortragen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Heute wird es …“ und zwei Wettersymbolen",
+     "erw": "mit den Temperaturen für drei Orte, einem Vergleich und einer Antwort auf eine Zuschauerfrage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Zeigekind",
+     "mass": "passend zum gesprochenen Satz",
+     "inhalt": "auf das Wettersymbol",
+     "op": "zeigen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "auf eines der zwei Symbole der eigenen Karte zeigen",
+     "erw": "auch auf den Ort auf der Karte zeigen, der gerade genannt wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Zuschauende",
+     "mass": "genau",
+     "inhalt": "das Gehörte mit Kleidungsbewegungen",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "das Wetter „heute“ spielen",
+     "erw": "heute und morgen unterscheiden und nachfragen, wenn etwas nicht passt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Sendung nachbauen",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt sich hinter den Pappfernseher: „Heute Abend sende ich. Hört genau hin, danach baut ihr meine Sendung nach.“\nSpricht die Mustersendung, dann noch ein zweites Mal.\nGibt je Paar die fünf Bildkarten durcheinander: „Legt sie so, wie ihr sie gehört habt.“\nOrdnet mit den Kindern an der Tafel, schreibt die fünf Wörter dazu und fragt: „Warum kommt der Tipp erst nach morgen?“",
+    "kinder": "Hören zu, manche ziehen schon beim Wort Mütze die Schultern hoch.\nLegen zu zweit die Karten: Begrüßung, heute, morgen, Tipp, Abschied.\nBegründen: „Den Tipp versteht man erst, wenn man das Wetter kennt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pappfernseher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Sendungskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Mustersendung"
+     }
+    ],
+    "kommentar": "Die Kinder hören eine gelungene Sendung und holen den Bauplan selbst heraus. Die gelegten Karten werden zum Gerüst für jeden eigenen Bericht.",
+    "kommentarAp": "Die Rolle der Fernsehsprecherin weckt Lust aufs eigene Senden. Beim Legen zu zweit muss sich niemand allein erinnern."
+   },
+   {
+    "phase": "Redaktion: Unsere Wetterkarte",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Bildet acht Dreierteams und gibt jedem eine Datenkarte, ein A3-Blatt mit den Feldern heute und morgen und Stifte.\nZeigt: „Malt das Zeichen für das Wetter in das Feld und schreibt die Gradzahl dazu.“\nTeilt die Teile zu: Kind A Begrüßung und heute, Kind B morgen, Kind C Tipp und Abschied.\nGibt Kind A die Satzanfang-Karte, Kind B die Orte-Karte.\nFragt: „Welcher Tipp passt: Mütze, Schirm, Schal, Sonnenhut, Drachen oder drinnen bleiben?“",
+    "kinder": "Lesen die Datenkarte gemeinsam.\nMalen zwei Symbole und eine Tipp-Figur.\nÜben ihren Satz leise: „Heute wird es sonnig, vier Grad.“\nEinigen sich auf den Tipp.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Datenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfang-Karte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Orte-Karte"
+     },
+     {
+      "typ": "frei",
+      "name": "je Team 1 A3-Blatt mit zwei Feldern, Stifte"
+     }
+    ],
+    "kommentar": "Die Wetterkarte ist die Gedächtnisstütze: Man muss nichts auswendig lernen und nichts ablesen, sondern auf sein Symbol zeigen und sprechen.",
+    "kommentarAp": "Jedes Kind weiß, welcher Teil seiner ist. Malen beruhigt vor dem Sprechen.",
+    "auftrag": [
+     "15 Minuten",
+     "Malt eure Wetterkarte und verteilt die drei Teile.",
+     "Im Dreierteam",
+     "Datenkarte, Satzanfang-Karte, Orte-Karte",
+     "Fertig, wenn beide Felder gefüllt sind und jedes Kind seinen Teil kennt.",
+     "Erzählt euch gegenseitig, was auf der Karte steht.",
+     "Eine Wetterkarte"
+    ],
+    "teile": [
+     {
+      "n": "Kind A (Basis)",
+      "t": "Begrüßung und heute: liest die Satzanfänge von der Karte und malt das Zeichen für heute."
+     },
+     {
+      "n": "Kind B (Erweitert)",
+      "t": "Morgen: nennt Erfurt, Jena und Gera von der Orte-Karte und vergleicht mit heute."
+     },
+     {
+      "n": "Kind C",
+      "t": "Tipp und Abschied: wählt den Tipp, malt ihn auf den Rand und sagt, warum er passt."
+     }
+    ]
+   },
+   {
+    "phase": "Probe: Sprechen, Zeigen, Regie",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Führt mit einem Team die drei Aufgaben vor: Sprecher redet, Zeiger zeigt mit dem Stab, Regie gibt Zeichen.\nErklärt: „Bei jedem Teil wechseln die Aufgaben. Wer spricht, sagt seinen eigenen Teil.“\nZeigt die Zeichen für lauter (Hand am Ohr) und langsamer (flache Hand senkt sich).\nLässt den ganzen Bericht zweimal durchproben und gibt jedem Team einen Tipp: „Schau in die Kamera.“",
+    "kinder": "Sehen beim Vorführen zu.\nSprechen, zeigen und geben Regiezeichen und wechseln bei jedem Teil.\nProben zweimal den ganzen Bericht.\nÄndern etwas: langsamer, lauter, zum Publikum schauen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Team 1 Lineal als Zeigestab, Wetterblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Regiezeichen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeige"
+     }
+    ],
+    "kommentar": "Zwei Durchgänge festigen den Aufbau. Die Regie lehrt, auf Lautstärke und Tempo zu achten, ohne dass die Lehrkraft alle zugleich hören muss.",
+    "kommentarAp": "Die Aufgaben wechseln, so steht jedes Kind einmal vorn. Daumenzeichen sind leise und freundlich.",
+    "auftrag": [
+     "14 Minuten",
+     "Übt euren Bericht zweimal mit den drei Aufgaben.",
+     "Im Dreierteam",
+     "Regiezeichen an der Tafel",
+     "Fertig, wenn ihr den Bericht einmal ohne Stocken geschafft habt.",
+     "Die Regie zeigt Daumen hoch für laut und langsam.",
+     "Euer geübter Wetterbericht"
+    ]
+   },
+   {
+    "phase": "Generalprobe vor dem Nachbarteam",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Setzt je zwei Teams zusammen: „Ein Team sendet, das andere sagt danach: Was ziehen wir morgen an?“\nFragt herum: „Hat die Antwort gestimmt? Was müsst ihr deutlicher sagen?“",
+    "kinder": "Ein Team sendet, das andere hört und zieht sich pantomimisch an.\nPasst die Kleidung nicht, fragt es nach: „Wie viel Grad waren das?“\nDas sendende Team ändert eine Stelle. Dann wird getauscht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wetterblätter"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Probe vor Zuhörern, die die Werte nicht kennen, zeigt Lücken, die beim Üben im Team niemand bemerkt. Sie lassen sich vor der Sendung noch schließen.",
+    "kommentarAp": "Vier andere Kinder sind ein kleines, vertrautes Publikum vor dem Auftritt.",
+    "auftrag": [
+     "8 Minuten",
+     "Sendet für das Nachbarteam und hört ihm zu.",
+     "Zwei Teams",
+     "Wetterblatt und Zeigestab",
+     "Fertig, wenn beide Teams einmal gesendet haben.",
+     "Das andere Team spielt, was man morgen anzieht.",
+     "Euer Wetterbericht"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wetter machen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Ruft Wetter aus und zeigt die Bewegung: „Sonne!“ (Arme weit), „Regen!“ (Finger trommeln), „Wind!“ (hin und her), „Schnee!“ (langsam sinken).\nRuft am Ende: „Es wird ruhig.“",
+    "kinder": "Machen die Bewegungen mit.\nSetzen sich leise.",
+    "medien": [],
+    "kommentar": "Die Kinder festigen die Wetterwörter mit dem Körper und erholen sich vor der Sendung.",
+    "kommentarAp": "Kurz, fröhlich, ohne Leistung."
+   },
+   {
+    "phase": "Auf Sendung",
+    "min": 28,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Zählt „drei, zwei, eins“ und kündigt das Team an.\nBittet das Publikum: „Zieht euch nach dem Bericht passend an, ohne Sachen: Mütze, Schal, Schirm, Sonnenhut.“\nFragt, wenn ein Kind falsch spielt: „Was hast du gehört? Frag nach.“\nFragt ein Kind aus dem Publikum nach einem Wunsch und einem Lob: „Das war gut. Nächstes Mal …“\nLässt nach dem Erweitert-Teil eine Zuschauerfrage zu.",
+    "kinder": "Treten vor und senden hinter dem Pappfernseher.\nDie Zuschauenden spielen: Mütze aufsetzen, Schirm aufspannen.\nFragen nach: „Bitte noch einmal, wird es morgen kalt?“\nGeben Lob und Wunsch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pappfernseher, Wetterblätter"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Publikum zeigt mit dem Körper, ob es verstanden hat. So bekommt das Team sofort eine Rückmeldung zur Sache.",
+    "kommentarAp": "Acht Teams mit je drei Minuten geben jedem Kind seinen Auftritt. Das Mitspielen hält das Publikum wach."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Fragt: „Wann wusstet ihr genau, was ihr anziehen sollt?“\nFragt: „Was hat eure Reihenfolge euch leicht gemacht?“\nHält fest: „Erst heute, dann morgen, dann der Tipp. Schau die Zuschauer an.“\nLässt mit Daumen einschätzen: „Ich habe laut und langsam gesprochen.“",
+    "kinder": "Nennen Sätze, die geholfen haben.\nSagen: „Wir haben nichts vergessen.“\nWiederholen den Merksatz.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Sendungskarten"
+     }
+    ],
+    "kommentar": "Die Kinder verbinden das Gelingen mit Aufbau und Sprechweise. Der Merksatz ist auf andere Berichte übertragbar.",
+    "kommentarAp": "Die Daumen geben Ruhe für die Selbsteinschätzung. Jede Einschätzung ist erlaubt."
+   }
+  ],
+  "material": "1 Pappfernseher (großer Karton mit Fensterausschnitt)\nJe Team: 1 A3-Blatt mit den Feldern heute und morgen, Stifte, 1 Lineal als Zeigestab\n1 Zettel „Eilmeldung: Sturm“\nTafel, Timer",
+  "notizen": "Plan B\n– Wird die Zeit knapp, entfällt die Generalprobe oder die Sendung läuft in zwei Stunden.\n– Fehlt der Karton, stellen sich die Teams hinter zwei Stühle.\nErwartete Ergebnisse\n– Acht Sendungen mit Begrüßung, heute, morgen, Tipp und Abschied.\nSicherheit\n– Das Fenster schneidet nur die Lehrkraft vorher aus. Der Zeigestab bleibt unten, wenn niemand zeigt.\nRücksicht\n– Ein stotterndes Kind darf seinen Teil vorher in Ruhe aufnehmen und abspielen. Niemand muss vor die Klasse, die Regie oder das Zeigen reichen.\nOrganisation\n– Bei 23 Kindern übernimmt ein Kind zwei Teile, bei 25 spricht ein Team zu viert.",
+  "sachanalyse": "Informieren mit Aufbau\n– Informationen sollen zusammenhängend und in Sätzen vor einer Gruppe wiedergegeben werden [[sks 38–39]]\n– Sprechbeiträge lassen sich schon in Klasse 1/2 passend zur Situation planen [[sks 14]]\n– Beim Vorbereiten hilft eine Gliederung mit Anfang, Mitte und Schluss und der Gedanke, was die Zuhörenden schon wissen [[sks 38–39]]\nStimme, Körper und Zuschauer\n– Zum Präsentieren gehören Blickkontakt und eine passende Lautstärke und ein passendes Tempo [[sks 38–39]]\n– Mimik und Gestik sollen richtig gedeutet und eingesetzt werden [[sks 38–39]]\nRollen und Ritual\n– Ein Zeigerkind zeigt während des Sprechens auf das Beschriebene [[sks 77]]\n– Wiederkehrende Sprechanlässe wie ein Kalender-Dienst müssen nicht jedes Mal neu begründet werden [[sks 53]]\n– Bei Stottern kann eine Aufnahme in ruhiger Lage erstellt und abgespielt werden [[sks 82]]",
+  "lernvoraussetzungen": "Die Kinder kennen Wettersymbole aus dem Alltag und lesen kurze Sätze. Sie haben in kleinen Gruppen gearbeitet und zeigen beim Erzählen auf Bilder. Die Zahlen bis 100 sind ihnen vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Wettersymbole benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "im Team Aufgaben teilen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Reihenfolge ist egal, wenn alles gesagt wird."
+    },
+    {
+     "t": "Wer vor anderen spricht, schaut auf den Boden."
+    },
+    {
+     "t": "Zuschauen heißt nur still sitzen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfang-Karte für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Orte-Karte mit Vergleich und Frage für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Wetterwörter mit Bildern an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Karton vorbereiten und Datenkarten beschriften",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Hören einer Mustersendung richtig die Teile Begrüßung, heute, morgen, Tipp und Abschied ordnen.",
+   "Die Schülerinnen und Schüler können in der Sendung zusammenhängend und gut hörbar ihren Teil des Wetterberichts vortragen.",
+   "Die Schülerinnen und Schüler können als Zeigekind passend zum gesprochenen Satz auf das Wettersymbol zeigen.",
+   "Die Schülerinnen und Schüler können als Zuschauende genau das Gehörte mit Kleidungsbewegungen darstellen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eilmeldung",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Kommt mit einem Zettel: „Eilmeldung! Morgen kommt Sturm statt eurem Wetter.“\nSagt: „Baut die Meldung in eure Sendung ein. Wo passt sie hin, und welcher Tipp gilt jetzt?“",
+   "kinder": "Ändern den Teil morgen und den Tipp, zum Beispiel: „Achtung, morgen wird es stürmisch. Lasst den Schirm zu Hause und bleibt weg von Bäumen.“\nSenden die neue Fassung am Tisch.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Zettel „Eilmeldung: Sturm“"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Sendungen gelaufen sind. Die Kinder müssen eine neue Information an die richtige Stelle setzen und prüfen, ob der Tipp noch passt."
+  },
+  "vorher": [
+   {
+    "t": "Großen Karton besorgen und ein Bildschirmfenster ausschneiden",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden: Sendungskarten 12 Sätze, Daten-, Satzanfang- und Orte-Karten",
+    "tage": 1
+   },
+   {
+    "t": "8 A3-Blätter mit den Feldern heute und morgen vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Mustersendung einmal laut proben, acht Teams festlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Sendungskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Hallo",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 58V38l-9-12 5-4 8 9V12a3.500 3.500 0 017 0v16V9a3.500 3.500 0 017 0v19V13a3.500 3.500 0 017 0v19V20a3.500 3.500 0 017 0v22q0 16-16 16z'/><path d='M5 14q3-7 9-9M7 21q1-3 3-5'/></svg>"
+     },
+     {
+      "v": "heute",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "morgen",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Tipp",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 44q0-28 20-28t20 28M8 44h48v10H8z'/><circle cx='32' cy='11' r='5'/></svg>"
+     },
+     {
+      "v": "Abschied",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 58V8h28v50M10 58h44'/><circle cx='37' cy='34' r='2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Datenkarten (ausgedacht)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Team 1\nheute: Sonne 4 Grad\nmorgen: Schnee 1 Grad\nJena 2, Gera 0",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Team 2\nheute: Regen 8 Grad\nmorgen: Wind 11 Grad\nJena 12, Gera 9",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Team 3\nheute: Schnee 0 Grad\nmorgen: Sonne 3 Grad\nJena 5, Gera 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Team 4\nheute: Wind 12 Grad\nmorgen: Regen 9 Grad\nJena 10, Gera 8",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Team 5\nheute: Nebel 6 Grad\nmorgen: Sonne 14 Grad\nJena 15, Gera 13",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Team 6\nheute: Sonne 25 Grad\nmorgen: Gewitter 21 Grad\nJena 22, Gera 20",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Team 7\nheute: Wolken 10 Grad\nmorgen: Regen 7 Grad\nJena 8, Gera 6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Team 8\nheute: Sonne 18 Grad\nmorgen: Wolken 15 Grad\nJena 16, Gera 14",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfang-Karte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "„Guten Abend, hier ist das Wetter. Heute wird es …, … Grad.“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Orte-Karte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "„Morgen wird es in Erfurt …, … Grad. In Jena sind es …, in Gera … Grad. Es ist wärmer / kälter als heute.“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Mustersendung",
+    "art": "text",
+    "text": "(ausgedachtes Wetter)\n\n„Guten Abend, hier ist das Wetter.\nHeute ist es sonnig und kühl, sechs Grad.\nMorgen fällt Schnee. Es wird ein Grad.\nUnser Tipp: Setzt eine Mütze auf!\nAuf Wiedersehen und bis morgen!“"
+   },
+   {
+    "id": "k6",
+    "name": "Regiezeichen",
+    "art": "text",
+    "text": "Hand am Ohr:              lauter\nFlache Hand senkt sich:   langsamer\nDaumen hoch:              gut"
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Wetterbericht steht für jedes Informieren mit fester Reihenfolge: Jemand braucht die Angaben, um etwas zu entscheiden. Am Wetter ist das unmittelbar prüfbar, denn wer verstanden hat, weiß, was er anzieht. Dieselbe Ordnung tragen Durchsagen und Berichte über Ausflüge.",
+   "gegenwart": "Die Kinder werden morgens nach dem Wetter angezogen und haben Wettervorhersagen im Fernsehen oder auf dem Telefon der Eltern gesehen. Ansagen kennen sie aus dem Schulhaus. Dass hinter einer guten Ansage eine Reihenfolge steckt, fällt ihnen selten auf.",
+   "zukunft": "Aus Bildkarte und Zeichen werden in Klasse 3 Stichwortzettel und in Klasse 4 selbst gegliederte Berichte. Das Weiterdenken von der Angabe zur Folge kehrt beim Lesen von Sachtexten und Tabellen wieder.",
+   "struktur": "Die Teile hängen voneinander ab: Die Begrüßung öffnet die Aufmerksamkeit, heute schafft den Vergleichspunkt, morgen ist die Neuigkeit und der Tipp folgt aus ihr. Vertauscht man Tipp und Wetter, fehlt dem Zuhörer der Grund.",
+   "zugang": "Eine Mustersendung wird nachgebaut, die Kinder finden die Ordnung mit den Händen. Der Pappfernseher gibt eine Rolle, hinter der sich auch Zurückhaltende zeigen. Das Publikum antwortet mit dem Körper, das verlangt kein Lesen.",
+   "reduktion": "Berichtet werden zwei Tage, ein Wetterzeichen, eine Gradzahl und ein Tipp. Wahrscheinlichkeiten, Windrichtung und Höchst- und Tiefstwerte fehlen. Eine Gradzahl für den ganzen Tag ist vereinfacht und für den Zweck richtig genug, weil sie nur die Kleidung begründen soll. Alle Werte sind ausgedacht.",
+   "methodik": "Nach dem Nachbauen malt jedes Team sein Blatt, das beim Sprechen als Stütze dient, ohne dass abgelesen wird. Die Generalprobe vor einem zweiten Team liegt vor der Sendung, damit Unklares noch geändert werden kann. Acht Teams senden nacheinander. Die Wartenden haben mit dem Anziehspiel einen Hörauftrag.",
+   "diff": "Alle malen, sprechen ihren Teil, zeigen, führen Regie und spielen als Publikum mit. Kind A stützt sich auf die Satzanfang-Karte. Kind B nennt drei Orte und vergleicht die Temperaturen. Die Lehrkraft verteilt A, B und C selbst: Wer beim Lesen noch stockt, übernimmt A, wer die Zahlen sicher liest, B.",
+   "schwierig": "Teams lesen vom Datenkärtchen ab: Kärtchen nach der Redaktion einsammeln, nur das gemalte Blatt bleibt. Kind C hat vor der Sendung wenig zu tun: es übt den Tipp mit Begründung und führt zuerst Regie. Das Publikum spielt falsch: nicht korrigieren, sondern nachfragen lassen."
+  }
+ },
+ "blaetter": []
+}

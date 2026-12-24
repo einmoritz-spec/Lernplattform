@@ -14,7 +14,7 @@
    ],
    "leitidee": "Größen und Messen",
    "quelle": {
-    "id": "th10-m-11",
+    "id": "th26-m-13",
     "t": "wichtige Bezugsgrößen aus der Erfahrungswelt beim Lösen von Sach- und Problemaufgaben anwenden und zur Kontrolle von Ergebnissen nutzen"
    }
   },
@@ -180,7 +180,8 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k1",
       "name": "Tipp-Karten"
      }
     ],
@@ -201,8 +202,8 @@
      1,
      2
     ],
-    "lehrer": "Macht an der Wand vor: Fersen an die Wand, Buch flach und gerade auf die Schulter, Klebestreifen an die Unterkante, dann vom Boden mit der 0 messen.\nSagt: „Messen lassen ist freiwillig. Wir vergleichen keine Kinder miteinander.“\nGibt jedem Team einen Platz an der Wand und fragt: „Wo fängt euer Band an? Was lest ihr oben ab?“\nVerrät die Raumhöhe (vorher gemessen), sobald ein Team sagt, wofür es sie braucht.",
-    "kinder": "Messen im Team Schulterhöhen. Rollen: stehen, Buch halten, ablesen, aufschreiben; nach jeder Messung wird gewechselt.\nSchreiben die Werte in die Tabelle, ordnen sie und nehmen einen Wert aus der Mitte.\nRunden auf volle 10 cm, zum Beispiel 106 cm auf 110 cm.\nBasis-Kinder halten das 1-m-Band daneben: „Bis zur Schulter ist es ungefähr 1 m.“\nErweiterte messen auch die Körpergröße und rechnen den Unterschied aus.",
+    "lehrer": "Macht an der Wand vor: Fersen an die Wand, Buch flach und gerade auf die Schulter, Klebestreifen an die Unterkante, dann vom Boden mit der 0 messen.\nSagt: „Messen lassen ist freiwillig. Wir vergleichen keine Kinder miteinander.“\nVerteilt die Rollenkarten und gibt jedem Team einen Platz an der Wand und fragt: „Wo fängt euer Band an? Was lest ihr oben ab?“\nVerrät die Raumhöhe (vorher gemessen), sobald ein Team sagt, wofür es sie braucht.",
+    "kinder": "Messen im Team Schulterhöhen. Rollen: stehen, Buch halten, ablesen, aufschreiben; nach jeder Messung wird gewechselt.\nSchreiben die Werte in die Tabelle, ordnen sie und nehmen einen Wert aus der Mitte.\nRunden auf volle 10 cm, zum Beispiel 106 cm auf 110 cm.",
     "medien": [
      {
       "typ": "blatt",
@@ -216,6 +217,11 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
      }
     ],
     "kommentar": "Jedes Kind hat beim Messen eine Aufgabe. Ein mittlerer, gerundeter Wert steht für alle 24 Kinder und macht die Rechnung möglich.",
@@ -227,6 +233,16 @@
      "Fertig, wenn ein gerundeter Wert feststeht.",
      "Zwei Kinder lesen jede Zahl ab.",
      "Forscherbogen, Aufgaben 2 und 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält das 1-m-Band neben das gemessene Kind, sagt „ungefähr 1 m bis zur Schulter“ und rechnet im nächsten Schritt mit 1 m."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Misst Schulterhöhe und Körpergröße und berechnet den Unterschied für den Kopf des obersten Kindes."
+     }
     ]
    },
    {
@@ -247,7 +263,7 @@
      4
     ],
     "lehrer": "Fragt: „Wie rechnet ihr 24-mal, ohne 24 Zahlen untereinanderzuschreiben?“\nHilft mit dem Zerlegen: erst 24-mal den ganzen Meter, dann 24-mal die restlichen Zentimeter.\nFragt beim Vergleich: „In welcher Einheit ist das Haus, in welcher euer Turm?“\nVerteilt Plakate und verlangt drei Teile: Messwert, Rechnung, Urteil.",
-    "kinder": "Rechnen zuerst allein auf dem Bogen, dann vergleichen sie im Team.\nBasis: 24 · 1 m = 24 m und malen 8 Stockwerke an.\nErweitert: 24 · 1 m = 24 m, 24 · 10 cm = 240 cm, zusammen 26 m 40 cm, dazu der Kopf oben mit etwa 30 cm: 26 m 70 cm.\nSchreiben das Urteil: „Die Behauptung stimmt. 20 Stockwerke sind etwa 60 m, unser Turm ist viel niedriger.“\nFrühfertige rechnen, wie viele Klassen man für 60 m bräuchte.",
+    "kinder": "Rechnen zuerst allein auf dem Bogen, dann vergleichen sie im Team.\nZeichnen Turm und Haus nebeneinander.\nSchreiben das Urteil: „Die Behauptung stimmt. 20 Stockwerke sind etwa 60 m, unser Turm ist viel niedriger.“\nFrühfertige rechnen, wie viele Klassen wie ihre man für 60 m bräuchte.",
     "medien": [
      {
       "typ": "blatt",
@@ -272,6 +288,16 @@
      "Fertig, wenn Messwert, Rechnung und Urteil auf dem Plakat stehen.",
      "Ein Kind liest die Rechnung vor, die anderen rechnen mit.",
      "Forscherbogen und Plakat"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rechnet 24 · 1 m = 24 m und malt 8 Stockwerke an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet 24 m und 24 · 10 cm = 2 m 40 cm, zusammen 26 m 40 cm, mit dem Kopf oben etwa 26 m 70 cm."
+     }
     ]
    },
    {
@@ -346,19 +372,19 @@
      3,
      5
     ],
-    "lehrer": "Fragt: „Ein Kind sagt: Liegend wären wir länger als ein Fußballfeld. Stimmt das? Schreibe Ja oder Nein und einen Grund.“\nLiest ein paar Zettel vor, ohne Namen.\nGeht zu den Vermutungen vom Anfang zurück: „Was hat euch überzeugt?“",
-    "kinder": "Schreiben zum Beispiel: „Nein. 24 Kinder sind etwa 32 m lang, ein Fußballfeld etwa 100 m.“\nSagen, welche Messung oder Rechnung ihre Vermutung geändert hat.",
+    "lehrer": "Fragt: „Neben der Schule soll ein Haus mit 10 Stockwerken stehen. Wäre unser Turm höher? Schreibe Ja oder Nein und eine Rechnung.“\nLiest ein paar Zettel ohne Namen vor.\nGeht zu den Vermutungen vom Anfang zurück: „Was hat euch überzeugt?“",
+    "kinder": "Schreiben zum Beispiel: „Nein. 10 · 3 m = 30 m. Unser Turm ist etwa 27 m hoch.“\nHören die Antworten und vergleichen die Rechnungen.\nSagen, welche Messung oder Rechnung ihre Vermutung geändert hat.",
     "medien": [
      {
       "typ": "frei",
       "name": "kleine Zettel"
      }
     ],
-    "kommentar": "Die neue Behauptung zeigt, ob die Kinder dasselbe Vorgehen übertragen: Teillänge, Anzahl, Vergleichslänge."
+    "kommentar": "Das neue Haus liegt nah an der Turmhöhe. Raten hilft nicht, die Kinder müssen wieder Teillänge, Anzahl und Vergleichslänge zusammenbringen."
    }
   ],
-  "material": "Je Kind: Forscherbogen „Höher als ein Hochhaus?“\nJe Team (6): 1 Maßband (150 cm) oder Zollstock, 1 Papierstreifen von genau 1 m, 1 festes Buch, Kreppband, 1 Blatt A3, dicke Stifte\nBasis: 1-m-Band in der Hand und Stockwerksstreifen auf dem Bogen; Erweitert: Körpergröße und Schulterhöhe messen, Stern-Aufgabe\n3 Tipp-Karten: „Wie hoch ist ein Zimmer? Die Tür ist etwa 2 m hoch.“\nVorher messen: Raumhöhe des Klassenzimmers (eine erwachsene Person, gegebenenfalls Hausmeister fragen)\nKleine Zettel, ein leeres Blatt für das Tipp-Plakat, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine große Länge wird aus einer gemessenen Teillänge, einer Anzahl und einer Vergleichslänge erschlossen.\n– Gefragt ist ein Urteil, keine zentimetergenaue Zahl. Gerundete Werte sind erwünscht.\n– Klassengröße anpassen: Alle Zahlen gelten für 24 Kinder.\nErwartete Rechnungen (Messwerte sind Beispiele)\n– Ein Stockwerk: Zimmer und Decke, gerundet 3 m. 20 Stockwerke: 20 · 3 m = 60 m.\n– Basis: 24 · 1 m = 24 m. Das sind 8 Stockwerke.\n– Mit Schulterhöhe 110 cm: 24 m + 24 · 10 cm = 24 m + 2 m 40 cm = 26 m 40 cm. Mit dem Kopf oben etwa 26 m 70 cm.\n– Selbst mit 150 cm für jedes Kind wären es nur 36 m. Die Behauptung stimmt.\n– Liegend: 24 · 135 cm = 24 m + 840 cm = 32 m 40 cm. Ein Fußballplatz steht für etwa 100 m.\n– 60 m erreicht man erst mit 3 Klassen wie unserer.\nDifferenzierung\n– Basis: 1-m-Band, jedes Kind zählt 1 m, Stockwerke anmalen.\n– Erweitert: Schulterhöhe und Körpergröße trennen, Kopf mitrechnen, Stern-Aufgabe zum Fußballfeld.\n– Alle messen, urteilen und erklären in der Konferenz.\nSicherheit\n– Kein echtes Aufeinanderstellen, kein Steigen auf Möbel oder Leitern.\n– Körpermaße sind persönlich: freiwillig messen, keine Rangfolge, keine Liste mit Namen an der Tafel. Wer nicht gemessen werden möchte, hält das Buch oder liest ab. Misst sich niemand im Team, nimmt es 1 m.\nWenn die Zeit knapp wird\n– Jedes Team misst nur zwei Kinder. Die Stern-Aufgabe entfällt.\n– Plakate werden nur als Bogen gezeigt, die Konferenz bleibt.",
+  "material": "Je Team (6): 1 Maßband (150 cm) oder Zollstock, 1 Papierstreifen von genau 1 m, 1 festes Buch, Kreppband, 1 Blatt A3, dicke Stifte\nFür die Klasse: kleine Zettel, 1 leeres Blatt für das Tipp-Plakat, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Jedes Team misst nur zwei Kinder, die Stern-Aufgabe entfällt.\nErwartete Ergebnisse (Messwerte als Beispiel, 24 Kinder)\n– 20 Stockwerke: 20 · 3 m = 60 m.\n– Basis: 24 m, das sind 8 Stockwerke.\n– Schulterhöhe 110 cm: 26 m 40 cm, mit Kopf etwa 26 m 70 cm.\n– Selbst mit 150 cm je Kind nur 36 m: Die Behauptung stimmt.\n– Liegend: 24 · 135 cm = 32 m 40 cm, weniger als ein Fußballplatz.\nSicherheit\n– Kein Aufeinanderstellen, kein Steigen auf Möbel.\nOrganisation\n– Messen ist freiwillig, keine Rangfolge, keine Namenliste an der Tafel. Misst sich niemand, rechnet das Team mit 1 m. Bei anderer Klassengröße alle Zahlen anpassen.",
   "sachanalyse": "Vergleichen mit Stützpunkten\n– Stützpunktvorstellungen sind alltagstaugliche gedankliche Bilder aus eigenen Messerfahrungen [[pkemila4]]\n– Ein großer Schritt steht für etwa 1 m, die Tür für 2 m, ein Fußballplatz für 100 m [[pkemila4]]\n– Schätzen ist gedankliches Vergleichen mit eingeprägten Stützpunkten und etwas anderes als Raten [[pkepkmk]]\nRechnen mit Längen\n– Beim Malnehmen einer Länge mit einer Zahl bleibt das Ergebnis eine Länge [[pkemila3]]\n– Längen mit verschiedenen Einheiten werden vor dem Addieren in eine gemeinsame Einheit umgerechnet [[pkemila3]]\n– 1 m ist genauso lang wie 100 cm [[pkemila5]]\n– Je größer die Einheit, desto kleiner die Maßzahl [[pkemila5]]\nBehauptungen prüfen\n– Die Hochhaus-Aufgabe lässt mehrere Lösungswege zu, Maßbänder helfen beim nötigen Messen [[pkdkdsstart pkdkdsstart:1]]\n– Ein Tipp-Plakat hält Hilfen fest, etwa genau lesen, Wichtiges unterstreichen und zeichnen [[pkdkdsup1 2–3]]\n– Ein typischer Fehler ist, nur die Maßzahlen zu verrechnen und die Einheiten nicht zu beachten [[pkemila2]]",
   "lernvoraussetzungen": "Die Kinder kennen Meter und Zentimeter und haben mit dem Maßband oder Lineal gemessen. Malaufgaben mit 24 werden durch Zerlegen gelöst. Arbeiten in Vierergruppen mit Rollen ist bekannt.",
   "lv": {
@@ -431,6 +457,107 @@
    "Der Schüler kann durch den Vergleich mit 20 Stockwerken begründet die Behauptung beurteilen.",
    "Der Schüler kann auf einem Plakat verständlich den eigenen Rechenweg darstellen.",
    "Der Schüler kann in der Mathekonferenz mit bekannten Vergleichslängen sachlich das Ergebnis eines anderen Teams prüfen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tipp-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wie hoch ist ein Zimmer? Die Tür ist etwa 2 m hoch.",
+      "r": "",
+      "bild": "zeichen:fragen",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich stehe an der Wand.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich halte das Buch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich lese ab.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich schreibe auf.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Unsere eigene Behauptung",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    3,
+    5
+   ],
+   "lehrer": "Sagt: „Erfindet eine eigene Behauptung mit Längen aus unserem Raum, die man nicht einfach nachmessen kann. Gebt sie dem Nachbarteam.“\nBietet den Anfang an: „Alle unsere Hefte hintereinander sind länger als …“",
+   "kinder": "Erfinden eine Behauptung, zum Beispiel „24 Matheheften hintereinander reichen länger als der Flur“.\nDas Nachbarteam sagt, was es messen muss, rechnet und urteilt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "leere Zettel, Maßbänder, Matheheft"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Konferenz früh fertig ist. Wer selbst eine Behauptung erfindet, muss überlegen, welche Teillänge und welche Anzahl sie prüfbar machen."
+  },
+  "dida": {
+   "exemplar": "Der Kinderturm steht für alle Längen, die man nicht abmessen kann: die Höhe eines Baums, die Länge einer Menschenkette, der Stapel aller Schulbücher. Immer misst man ein Stück, zählt, wie oft es vorkommt, und vergleicht mit etwas Bekanntem.",
+   "gegenwart": "Drittklässler sagen gern „höher als ein Hochhaus“ oder „hundert Meter weit“. Solche Sätze hören sie auch in Sachbüchern und Videos und nehmen sie meist hin, weil ihnen ein Weg zum Nachprüfen fehlt.",
+   "zukunft": "Mit Näherungswerten und Überschlag prüfen die Kinder später jedes Ergebnis von Sachaufgaben. Das Rechnen mit m und cm bereitet die Kommaschreibweise vor.",
+   "struktur": "Die Turmhöhe ergibt sich aus Teillänge mal Anzahl, dazu der Kopf ganz oben. Entscheidend ist, welche Teillänge zählt: nicht die Körpergröße, sondern die Höhe bis zur Schulter. Das Urteil hängt nur vom Größenvergleich ab, nicht vom genauen Zentimeter.",
+   "zugang": "Die Behauptung klingt für viele falsch, denn 24 Kinder wirken riesig. Weil niemand den Turm bauen darf, bleibt nur der Weg über Messen und Rechnen. An der Wand messen die Kinder ein Stück davon selbst.",
+   "reduktion": "Ein mittlerer, auf volle 10 cm gerundeter Wert steht für alle 24 Kinder, obwohl sie verschieden groß sind. Das ist zulässig, weil der Abstand zu 60 m so groß ist, dass einige Meter Unterschied nichts ändern. Das Stockwerk wird mit 3 m angesetzt.",
+   "methodik": "Die Kinder planen vor dem Messen, damit sie wissen, warum sie die Schulter und nicht den Scheitel messen. Die Mathekonferenz stellt verschiedene Messwerte nebeneinander und zeigt, dass das Urteil trotzdem gleich ausfällt. Eine vorgerechnete Lösung an der Tafel würde diese Erfahrung nehmen.",
+   "diff": "Alle messen, urteilen und erklären. Basis: 1 m je Kind, 1-m-Band in der Hand, Stockwerke anmalen. Erweitert: Schulter und Körpergröße trennen, Kopf mitrechnen, Stern-Aufgabe zum Liegen. Wer beim Forscherplan die Körpergröße mal 24 nehmen will und das auf Nachfrage nicht ändert, erhält zuerst die Skizze an der Wand.",
+   "schwierig": "Kinder zählen die ganze Körpergröße: zwei Kinder nebeneinander zeigen lassen, wo die Füße des oberen wären. 240 cm werden als 240 m gelesen: am Meterband 2 m 40 cm zeigen. Ein Kind will nicht gemessen werden: Es hält das Buch oder liest ab, ohne Nachfrage."
+  },
+  "vorher": [
+   {
+    "t": "Raumhöhe messen oder beim Hausmeister erfragen",
+    "tage": 3
+   },
+   {
+    "t": "6 Papierstreifen von genau 1 m schneiden, Maßbänder und Bücher sammeln",
+    "tage": 1
+   },
+   {
+    "t": "Forscherbögen, Tipp-Karten und Rollenkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "6 Messplätze an freien Wänden festlegen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -440,7 +567,8 @@
    "s": {
     "titel": "Höher als ein Hochhaus?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -569,10 +697,18 @@
      "typ": "tabelle"
     },
     {
+     "anw": "Zeichnet euren Turm und das Haus mit 20 Stockwerken nebeneinander. Schreibt beide Höhen dazu.",
+     "loesung": "Das Haus ist etwa 60 m hoch, der Turm nur etwa 27 m. Er ist weniger als halb so hoch.",
+     "niveau": 0,
+     "z": 7,
+     "lin": "0",
+     "typ": "aufgabe"
+    },
+    {
      "anw": "Unser Urteil: Die Behauptung stimmt oder stimmt nicht, weil …",
      "loesung": "Sie stimmt. 20 Stockwerke sind etwa 60 m. Unser Turm ist nur 8 bis 9 Stockwerke hoch.",
      "niveau": 0,
-     "z": 3,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     },

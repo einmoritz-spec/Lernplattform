@@ -124,10 +124,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind ein Zettel A6, Stifte, drei Schilder, Magnete"
+      "name": "24 Zettel A6, Stifte, Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schilder zum Sortieren"
      }
     ],
-    "kommentar": "Die Kinder legen ihre eigene Vorstellung offen, bevor jemand über Männer- und Frauenberufe spricht. Die Bilder bleiben hängen und werden am Ende neu betrachtet."
+    "kommentar": "Die Kinder legen ihre eigene Vorstellung offen, bevor jemand von Männer- und Frauenberufen spricht. Die Bilder bleiben hängen und werden am Ende mit den gesammelten Anforderungen verglichen."
    },
    {
     "phase": "Fragen proben",
@@ -144,16 +149,32 @@
      1,
      2
     ],
-    "lehrer": "Stellt die Gäste vor, ohne schon alles zu verraten, zum Beispiel Hausmeisterin und Küchenkraft. Verteilt den Interviewbogen und je Gruppe eine der sechs Fragekarten, einen Wortstreifen und eine Nachfragekarte.\nFragt: „Wonach fragen wir nicht?“ Ergänzt: nicht nach Geld, Alter oder Familie. „Niemand muss antworten.“\nMacht vor, wie eine Frage klingt: ansehen, laut sprechen, „Sie“ sagen, am Ende „Danke“.\nLässt in der Gruppe die Rollen verteilen und zweimal proben. Ein Kind spielt den Gast und darf sich eine Antwort ausdenken, die anderen üben, dazu ein Stichwort zu notieren. Jedes Kind sagt die Frage einmal.",
-    "kinder": "Lesen den Bogen und ihre Fragekarte.\nNennen Tabus, zum Beispiel „Nicht fragen, wie viel man verdient“.\nHören und schauen zu.\nLegen fest: Kind 1 fragt Gast A, Kind 2 fragt Gast B, Kind 3 stellt jeweils die Nachfrage, Kind 4 sagt Danke. Proben ihre Frage.",
+    "lehrer": "Stellt die zwei Gäste vor, ohne schon alles zu verraten. Verteilt den Interviewbogen und je Gruppe eine Fragekarte.\nFragt: „Wonach fragen wir nicht?“ Ergänzt: nicht nach Geld, Alter oder Familie. „Niemand muss antworten.“\nMacht vor, wie eine Frage klingt: ansehen, laut sprechen, „Sie“ sagen, am Ende „Danke“.\nLässt die Rollen verteilen und zweimal proben. Ein Kind spielt den Gast und darf sich eine Antwort ausdenken.",
+    "kinder": "Lesen den Bogen und ihre Fragekarte.\nNennen, was man nicht fragt, zum Beispiel „Nicht fragen, wie viel man verdient“.\nHören und schauen zu.\nVerteilen die vier Rollen und proben. Alle üben dabei, zur ausgedachten Antwort ein Stichwort zu notieren.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "6 Fragekarten, Wortstreifen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Nachfragen"
      }
     ],
     "kommentar": "Jede Gruppe verantwortet genau eine Frage. Das Proben nimmt die Scheu vor Erwachsenen, und die Tabus schützen die Gäste.",
@@ -161,10 +182,24 @@
      "12 Minuten",
      "Verteilt die Rollen und übt eure Frage zweimal.",
      "In der Vierergruppe",
-     "Fragekarte, Vormachen",
-     "Fertig, wenn alle die Frage einmal gesagt haben und Kind 1 und Kind 2 sie flüssig sagen.",
+     "Fragekarte, Rollenkarten, Vormachen",
+     "Fertig, wenn alle die Frage einmal gesagt haben und Kind 1 und Kind 2 sie ohne Stocken sagen.",
      "Kind 4 prüft: Blick, Lautstärke, „Sie“.",
      "Gruppenfrage"
+    ],
+    "teile": [
+     {
+      "n": "Kind 1 und 2",
+      "t": "Kind 1 fragt Gast A, Kind 2 fragt Gast B. Sie dürfen die Frage von der Karte ablesen."
+     },
+     {
+      "n": "Kind 3",
+      "t": "Stellt bei beiden Gästen die Nachfrage. Zur Hilfe liegt die Karte „Nachfragen“ bereit."
+     },
+     {
+      "n": "Kind 4",
+      "t": "Prüft beim Proben Blick, Lautstärke und „Sie“ und bedankt sich bei beiden Gästen."
+     }
     ]
    },
    {
@@ -192,15 +227,20 @@
      },
      {
       "typ": "frei",
-      "name": "zwei Gäste mit je einem Arbeitsmittel"
+      "name": "2 Gäste mit je 1 Arbeitsmittel"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortstreifen"
      }
     ],
-    "kommentar": "Echte Personen liefern Antworten, die kein Buch kennt. Weil alle mitschreiben, hört auch die Gruppe zu, die gerade nicht fragt. Gleiche Fragen an beide machen die Berufe vergleichbar.",
+    "kommentar": "Weil alle mitschreiben, hört auch die Gruppe zu, die gerade nicht fragt. Gleiche Fragen an beide Gäste machen die zwei Berufe später vergleichbar.",
     "auftrag": [
      "2 mal 11 Minuten",
      "Stellt eure Frage und notiert alle Antworten.",
@@ -209,6 +249,16 @@
      "Fertig, wenn in jeder Zeile etwas steht.",
      "Vergleicht in den Wechselminuten mit dem Nachbarkind.",
      "Interviewbogen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt je Antwort ein kleines Bild in das Feld oder schreibt ein Wort vom Wortstreifen ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt eigene Stichworte. Kind 3 knüpft mit der Nachfrage an das an, was der Gast gerade gesagt hat."
+     }
     ]
    },
    {
@@ -241,8 +291,8 @@
      2,
      3
     ],
-    "lehrer": "Verteilt die Teile: Gruppen 1 bis 3 arbeiten zu Gast A, Gruppen 4 bis 6 zu Gast B. Je Beruf: „Das sind die Aufgaben“, „Damit arbeitet man“, „Das muss man können“.\nVerteilt je Gruppe ein A3-Blatt mit dieser Überschrift und je Kind ein Kärtchen A6.\nFragt beim Herumgehen: „Woher wisst ihr das?“ und „Braucht man dafür Kraft, Geduld, Rechnen oder Freundlichkeit?“\nWer sein Kärtchen fertig hat, löst die Sternaufgabe unten auf dem Bogen: die beiden Berufe vergleichen.",
-    "kinder": "Lesen die passenden Zeilen im Bogen: Aufgaben (morgens, anstrengend, zusammen), Arbeitsmittel (Womit), Können (können, gelernt).\nJedes Kind zeichnet und beschriftet ein eigenes Kärtchen, alle vier werden vorher abgesprochen und dann aufgeklebt.\nZeigen auf eine Zeile im Bogen: „Das hat der Gast gesagt.“\nWer früh fertig ist, schreibt den Vergleich auf den Bogen. Am Ende übt die Gruppe, wer welches Kärtchen erklärt.",
+    "lehrer": "Verteilt die Teile: Gruppen 1 bis 3 arbeiten zu Gast A, Gruppen 4 bis 6 zu Gast B. Je Beruf: „Das sind die Aufgaben“, „Damit arbeitet man“, „Das muss man können“.\nGibt je Gruppe ein A3-Blatt mit dieser Überschrift und je Kind ein Kärtchen.\nFragt beim Herumgehen: „Woher wisst ihr das?“ und „Was davon ist anstrengend?“",
+    "kinder": "Lesen die passenden Zeilen im Bogen: Aufgaben (Fragen 1, 4, 6), Arbeitsmittel (Frage 2), Können (Fragen 3, 5).\nSprechen ab, wer was aufs Kärtchen bringt, zeichnen und schreiben, kleben alle vier auf.\nZeigen auf eine Zeile im Bogen: „Das hat der Gast gesagt.“\nÜben, wer welches Kärtchen erklärt.",
     "medien": [
      {
       "typ": "blatt",
@@ -250,7 +300,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe A3-Blatt, 4 Kärtchen, Kleber, Stifte"
+      "name": "6 Blätter A3, 24 Kärtchen A6, 6 Klebestifte, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Überschriften für die Plakatteile"
      }
     ],
     "kommentar": "Die Stichworte werden geordnet: Aufgaben, Arbeitsmittel und Können werden unterschieden. Ein Kärtchen je Kind sorgt dafür, dass niemand nur zuschaut.",
@@ -262,6 +317,16 @@
      "Fertig, wenn vier Kärtchen beschriftet aufgeklebt sind.",
      "Prüft: Steht jedes Kärtchen so in einem eurer Bögen?",
      "Plakatteil"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet ein Kärtchen und beschriftet es mit einem Wort."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt auf das Kärtchen einen Satz mit „weil“, zum Beispiel: „Man muss gut zuhören, weil …“. Wer fertig ist, füllt das Vergleichsfeld auf dem Bogen aus."
+     }
     ]
    },
    {
@@ -282,7 +347,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "die sechs Plakatteile, Klebeband"
+      "name": "die 6 Plakatteile, Klebeband"
      },
      {
       "typ": "werkz",
@@ -307,19 +372,24 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt auf die Anfangsbilder und die Plakate. Fragt: „Kann diesen Beruf jeder lernen, der es will und übt? Schaut auf ‚Das muss man können‘. Steht da ‚Mann‘ oder ‚Frau‘?“\nGibt 1 Minute zum Besprechen und lässt Gründe nennen.\nFragt: „Reicht Wollen allein?“\nDaumenprobe: „Würdet ihr euer erstes Bild heute anders malen? Ihr dürft, müsst aber nicht.“ Kündigt an, dass die Gäste die Plakate als Dank bekommen.",
-    "kinder": "Lesen die Kärtchen noch einmal.\nSprechen zu zweit und begründen: „Das kann jeder lernen, der gut zuhört und übt.“\nAntworten: „Nein, man muss auch üben und eine Ausbildung machen.“\nZeigen den Daumen, wer mag, sagt warum.",
+    "lehrer": "Zeigt auf die Anfangsbilder und die Plakate. Fragt: „Schaut auf ‚Das muss man können‘. Steht da irgendwo, dass man ein Mann oder eine Frau sein muss?“\nGibt 1 Minute zum Besprechen: „Wer kann so einen Beruf lernen?“\nFragt: „Reicht es, dass man ihn will?“\nFragt, ohne dass jemand antworten muss: „Würdet ihr euer erstes Bild heute anders malen?“ Kündigt an, dass die Gäste die Plakate als Dank bekommen.",
+    "kinder": "Lesen die Kärtchen noch einmal.\nSprechen zu zweit und begründen: „Das kann jeder lernen, der gut zuhört und übt.“\nAntworten: „Nein, man muss üben und eine Ausbildung machen.“\nZeigen den Daumen, wer mag, sagt warum.",
     "medien": [
      {
       "typ": "frei",
       "name": "Anfangsbilder, beide Plakate"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Das Urteil stützt sich auf gesammelte Anforderungen statt auf Gewohnheit. Die Nachfrage zum Wollen weitet den Blick auf Lernen und Ausbildung."
+    "kommentar": "Das Urteil stützt sich auf die gesammelten Anforderungen statt auf die Gewohnheit. Die Nachfrage zum Wollen weitet den Blick auf Lernen und Ausbildung."
    }
   ],
-  "material": "Zwei Gäste aus der Schule (zum Beispiel Hausmeisterei, Sekretariat, Küche), jeder mit einem Arbeitsmittel, je 11 Minuten\nJe Kind: Interviewbogen, 1 Zettel A6 zum Malen, 1 Kärtchen A6 fürs Plakat, Stifte\nJe Gruppe (6): 1 Fragekarte, 1 A3-Blatt, Kleber\nFragekarten: 1 „Was tun Sie morgens als Erstes?“ · 2 „Womit arbeiten Sie?“ · 3 „Was muss man in Ihrem Beruf gut können?“ · 4 „Was ist an Ihrer Arbeit anstrengend?“ · 5 „Wie haben Sie Ihren Beruf gelernt?“ · 6 „Mit wem arbeiten Sie zusammen?“\nWortstreifen (Basis, je Gruppe 1): aufschließen, putzen, kochen, telefonieren, Computer, Schlüssel, Topf, Werkzeug, rechnen, zuhören, Geduld, Kraft, früh, laut, Ausbildung, Team\nNachfragekarte (Erweitert, je Gruppe 1): „Können Sie ein Beispiel erzählen?“ · „Was passiert, wenn das einmal nicht klappt?“ · „Wann haben Sie das gelernt?“\nLehrkraft: Schilder „Frau“, „Mann“, „nicht zu erkennen“, 6 Überschriften für die A3-Blätter, Magnete, Klebeband, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Hinter einem Beruf stehen Aufgaben, Arbeitsmittel und Fähigkeiten, die man lernen kann. Daran wird die Vorstellung von Männer- und Frauenberufen geprüft.\n– Haus- und Familienarbeit, Ehrenamt und Arbeitslosigkeit sind hier nicht Thema.\nVorher klären\n– Zwei Gäste und deren Zeiten absprechen, Schulleitung informieren. Die sechs Fragen vorab geben. Gäste nicht danach auswählen, was sie „beweisen“ sollen.\n– Keine Fragen nach Verdienst, Alter oder Familie. Fragt ein Kind nach dem Geld, freundlich erklären: Das ist privat.\n– Fällt ein Gast aus, übernimmt die Lehrkraft Gast B und wird zu ihrem eigenen Beruf befragt.\n– Berufe der Eltern nicht abfragen oder bewerten. Kein Foto ohne Einwilligung.\nMalauftrag und Auswertung\n– Die Aufgabe wörtlich so stellen, ohne „ein Mann“ oder „eine Frau“ zu sagen.\n– Das Ergebnis ist offen. Sind alle Bilder gemischt, fragen: „Woher kennt ihr das? Gibt es auch Leute, die anders denken?“\nTafel\n– Forscherfrage: Was muss man in einem Beruf können, und wer kann das lernen?\n– Merksatz: Jeder Beruf hat Aufgaben, Arbeitsmittel und Können. Lernen kann man ihn als Frau und als Mann.\nDifferenzierung\n– Basis: Fragekarte ablesen (Kind 1 oder 2), Wortstreifen zum Abschreiben, Zeichnen statt Schreiben, Satzanfang „Das kann jeder lernen, der …“.\n– Erweitert: Nachfragekarte und die Rolle der Nachfrage (Kind 3), Sternfeld zum Vergleich, Kärtchen mit „weil“-Satz.\n– Alle fragen, notieren und kleben ein eigenes Kärtchen.\nSicherheit\n– Mitgebrachtes Werkzeug zeigt nur der Gast. Scharfe oder elektrische Geräte bleiben bei ihm.\nWenn die Zeit knapp wird\n– Jeder Gast bekommt nur die Fragen 1 bis 4, beim Plakat reichen Zeichnung und ein Wort.",
+  "material": "2 Gäste aus der Schule, jeder mit 1 Arbeitsmittel\n24 Zettel A6, 24 Kärtchen A6, 6 Blätter A3\n6 Klebestifte, Stifte, Magnete, Klebeband, Timer",
+  "notizen": "Plan B\n– Fällt ein Gast aus, wird die Lehrkraft an seiner Stelle zum eigenen Beruf befragt.\n– Zeit knapp: je Gast nur die Fragen 1 bis 4, auf dem Plakat reichen Zeichnung und ein Wort.\nMalauftrag\n– Wörtlich „Jemand repariert eine Heizung“ und „Jemand pflegt einen kranken Menschen“ sagen, ohne Mann oder Frau zu nennen.\n– Sind die Bilder gemischt, fragen: „Gibt es Leute, die anders denken? Woher kennt ihr das?“\nSicherheit und Sensibles\n– Werkzeug zeigt nur der Gast. Scharfe oder elektrische Geräte bleiben bei ihm.\n– Berufe der Eltern nicht abfragen oder bewerten. Kein Foto ohne Einwilligung.\n– Fragt ein Kind nach dem Verdienst, freundlich sagen: Das ist privat.",
   "sachanalyse": "Berufe beschreiben\n– Kinder beschreiben Arbeitsplätze und Berufe nach Merkmalen, die sie auswählen [[prsu13 36]]\n– Mögliche Merkmale sind das nötige Können, die Belastung durch die Arbeitszeit und der Verdienst [[lpsth26 33]]\n– Ausgangspunkt sind Berufe aus dem Alltag der Kinder [[lpslsa26 19]]\nBerufe stehen offen\n– Berufe sind für alle offen, Kinder denken über Vorstellungen von „Männer-“ und „Frauenberufen“ nach [[lpsth26 34]]\n– Solche Zuschreibungen begegnen Kindern im Alltag und in Medien [[lpslsa26 23]]\nWas Kinder mitbringen\n– Viele Kinder wissen schon einiges über die Tätigkeiten in ihrem Traumberuf, und die meisten rechnen nicht mehr mit einem einzigen Beruf fürs Leben [[gafner18 183–184]]\n– In derselben Studie träumten Mädchen, anders als Jungen, auch von geschlechtsuntypischen Berufen wie Feuerwehrfrau [[gafner18 184]]\n– In Befragungen italienischer Kinder hing die Berufswahl für viele im frühen Schulalter allein am Wollen, nicht an Leistung oder Abschlüssen [[gafner18 180]]",
   "lernvoraussetzungen": "Die Kinder kennen Berufe aus ihrem Alltag und wissen, dass Menschen dafür verschiedene Dinge tun. Das Arbeiten in Vierergruppen mit Rollen und das Notieren einzelner Wörter sind bekannt. Ein Gespräch mit fremden Erwachsenen vor der Klasse ist für manche ungewohnt.",
   "lv": {
@@ -385,7 +455,270 @@
    "Der Schüler kann mit dem Interviewbogen knapp die Antworten von zwei Personen in Stichworten oder Zeichnungen festhalten.",
    "Der Schüler kann am Plakatteil der Gruppe sachlich richtig Aufgaben, Arbeitsmittel oder nötiges Können eines Berufs darstellen.",
    "Der Schüler kann vor den Anfangsbildern mit einem Beispiel aus Befragung oder Alltag begründen, warum ein Beruf nicht davon abhängt, ob man ein Mädchen oder ein Junge ist."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stimmt das?",
+   "min": 8,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Hängt nacheinander die zwei Behauptungen an die Tafel: „Nur Männer können eine Heizung reparieren.“ „Nur Frauen können gut Kranke pflegen.“\nFragt: „Was muss man dafür können? Braucht man dafür ein Mann oder eine Frau zu sein?“",
+   "kinder": "Nennen zu zweit, was man dafür können muss, zum Beispiel Werkzeug benutzen, genau hinschauen, geduldig sein.\nPrüfen die Behauptung: „Das kann man lernen, egal ob Mann oder Frau.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k7",
+     "name": "Behauptungen"
+    }
+   ],
+   "kommentar": "Die Kinder wenden das Vorgehen vom Plakat auf die beiden Berufe aus den Anfangsbildern an, zu denen kein Gast Auskunft gab. Lohnt sich, wenn das Vorstellen schnell geht. Für das Stundenziel ist sie nicht nötig."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schilder zum Sortieren",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Frau",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mann",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "nicht zu erkennen",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Was tun Sie morgens als Erstes?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Womit arbeiten Sie?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Was muss man in Ihrem Beruf gut können?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Was ist an Ihrer Arbeit anstrengend?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Wie haben Sie Ihren Beruf gelernt?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 Mit wem arbeiten Sie zusammen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Kind 1: fragt Gast A",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Kind 2: fragt Gast B",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Kind 3: fragt nach",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Kind 4: sagt Danke",
+      "r": "",
+      "bild": "zeichen:gut"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wortstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "aufschließen, putzen, kochen, telefonieren",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Computer, Schlüssel, Topf, Werkzeug",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "rechnen, zuhören, Geduld, Kraft",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "früh, laut, Ausbildung, Team",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Nachfragen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "„Können Sie ein Beispiel erzählen?“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "„Was passiert, wenn das einmal nicht klappt?“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "„Wann haben Sie das gelernt?“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Überschriften für die Plakatteile",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Das sind die Aufgaben",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Damit arbeitet man",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Das muss man können",
+      "r": "",
+      "bild": "",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Behauptungen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "„Nur Männer können eine Heizung reparieren.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "„Nur Frauen können gut Kranke pflegen.“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was muss man in einem Beruf können, und wer kann das lernen?\n\nAufgaben          Arbeitsmittel          Können\n\nMerksatz:\nJeder Beruf hat Aufgaben, Arbeitsmittel und Können.\nLernen kann man ihn als Frau und als Mann."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Zwei Berufstätige aus der Schule anfragen, je 11 Minuten, mit einem Arbeitsmittel. Schulleitung informieren.",
+    "tage": 14
+   },
+   {
+    "t": "Den Gästen die sechs Fragen geben und sagen: keine Fragen nach Geld, Alter oder Familie",
+    "tage": 7
+   },
+   {
+    "t": "Interviewbogen, Fragekarten, Rollenkarten, Wortstreifen und Überschriften drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Zettel, Kärtchen, A3-Blätter, Kleber bereitlegen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Zwei Menschen aus dem Schulhaus stehen für die Frage, was hinter jeder Berufsbezeichnung steckt: Tätigkeiten, Arbeitsmittel, Können und Belastungen. Wer diese vier Blickrichtungen einmal selbst erfragt hat, kann sie an jeden anderen Beruf anlegen.",
+   "gegenwart": "Die Gäste begegnen den Kindern jeden Tag im Flur oder bei der Essensausgabe, ohne dass viele wissen, was diese Menschen morgens als Erstes tun. Zugleich kennen Drittklässler Sprüche darüber, was Männer oder Frauen besser können.",
+   "zukunft": "Fragen vorbereiten, Antworten in Stichworten sichern und vergleichen ist das Handwerk jeder späteren Erkundung. Die Prüfung von Zuschreibungen an Anforderungen bereitet darauf vor, eigene Berufswünsche nicht vorschnell zu verwerfen.",
+   "struktur": "Ein Beruf lässt sich als Zusammenhang beschreiben: Die Aufgaben bestimmen, welche Arbeitsmittel und welches Können nötig sind, und Können wird durch Ausbildung und Übung erworben. Das Geschlecht kommt in dieser Kette nirgends vor, und genau das sollen die Kinder selbst sehen.",
+   "zugang": "Die gemalten Bilder holen die Vorstellungen aus den Köpfen, ohne sie vorher zu benennen. Echte Gäste mit einem Gegenstand in der Hand machen den Beruf greifbar und geben den Fragen einen Adressaten.",
+   "bildung": "Die Kinder erfahren, dass hinter dem, was in der Schule selbstverständlich funktioniert, Menschen mit erlerntem Können stehen. Sie merken an sich selbst, dass sie Bilder mitbringen, und dass man solche Bilder prüfen und ändern darf.",
+   "reduktion": "Untersucht werden zwei Berufe mit sechs festen Fragen. Verdienst, Arbeitsmarkt und Arbeitslosigkeit bleiben weg, Geld wird nicht erfragt, weil es die Gäste in Verlegenheit bringt. Dass zwei Gäste nicht für alle Menschen eines Berufs sprechen, bleibt als Grenze offen ausgesprochen.",
+   "lernaufgabe": "„Findet als Reporter heraus, was man in diesen beiden Berufen tut und können muss, und zeigt es so auf einem Plakat, dass andere es verstehen. Prüft dann: Wer kann das lernen?“ Das Plakat als Geschenk an die Gäste verlangt, genau zuzuhören und nur Gehörtes darzustellen.",
+   "methodik": "Die Fragen stehen vorher fest und werden geprobt, weil Drittklässler im Gespräch mit Erwachsenen sonst verstummen oder alle dasselbe fragen. Die Befragung geht dem Plakat voraus, damit nur Gehörtes darauf kommt. Ein Film über Berufe könnte keine Nachfrage beantworten.",
+   "diff": "Alle fragen oder prüfen, notieren und gestalten ein eigenes Kärtchen. Basis hat die Frage zum Ablesen, den Wortstreifen und darf zeichnen. Erweitert stellt die Nachfrage, vergleicht die Berufe und begründet mit „weil“. Wer nach der ersten Antwort noch nichts notiert hat, bekommt den Auftrag, nur ein Bild zu malen.",
+   "schwierig": "Die Gäste passen genau zum Klischee: sagen, dass zwei Menschen nicht zeigen, wer einen Beruf lernen kann, und nach Gegenbeispielen aus Alltag oder Medien fragen. Kinder schreiben ganze Sätze mit und verpassen die Antwort: ein Wort genügt. Antworten werden auf dem Plakat ausgeschmückt: auf die Zeile im Bogen zeigen lassen.",
+   "momente": "Bei der Befragung: Bezieht sich die Nachfrage auf die Antwort oder wird nur abgelesen? Beim Plakat: Ordnet das Kind eine Antwort richtig unter Aufgaben, Arbeitsmittel oder Können ein? In der Reflexion: Begründet es mit dem, was man lernen kann, oder mit dem, was es gewohnt ist?"
+  }
  },
  "blaetter": [
   {
@@ -394,7 +727,8 @@
    "s": {
     "titel": "Wir befragen zwei Berufe",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

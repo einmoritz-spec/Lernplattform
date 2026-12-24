@@ -107,7 +107,7 @@
   "phasen": [
    {
     "phase": "Wir sind ein Wagen",
-    "min": 15,
+    "min": 12,
     "soz": [
      "pa",
      "kl"
@@ -120,19 +120,19 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt zwei Strecken mit je einer Ecke aus Stühlen und sagt: „Ihr seid ein Wagen. Ein Kind ist vorn, eins hinten, beide halten die zwei Stäbe fest.“\nRegel für Runde 1: „Eure Fußspitzen zeigen immer nach vorn zur Wand. Ihr dürft nicht drehen. Stopp vor den Stühlen.“\nLässt je Strecke ein Paar nach dem anderen gehen (6 Paare je Strecke).\nFragt: „Wo ist euer Wagen stehen geblieben?“\nRegel für Runde 2: „Jetzt darf das vordere Kind die Füße drehen und den Weg wählen. Das hintere geht hinterher.“\nFragt: „Was war jetzt anders? Wer hat sich gedreht?“",
-    "kinder": "Stellen sich zu zweit hintereinander auf und fassen die Stäbe.\nGehen gerade los, ohne die Füße zu drehen.\nBleiben vor der Ecke stehen. Wartende Paare zählen die Schritte bis zum Stopp.\nAntworten: „Wir kommen nicht um die Ecke.“\nGehen die zweite Runde, das vordere Kind dreht.\nAntworten: „Vorne hat sich gedreht, dann ging es um die Ecke.“\nWer in Runde 1 vorn war, ist in Runde 2 hinten.",
+    "lehrer": "Zeigt drei Strecken mit je einer Ecke aus Stühlen: „Ihr seid ein Wagen. Ein Kind ist vorn, eins hinten, beide halten die zwei Stäbe fest.“\nRegel für Runde 1: „Eure Füße zeigen an den Stäben entlang nach vorn. Ihr geht nur vorwärts, nie seitwärts. Stopp vor den Stühlen.“\nLässt an jeder Strecke ein Paar nach dem anderen gehen, vier Paare je Strecke.\nFragt: „Wo ist euer Wagen stehen geblieben?“\nRegel für Runde 2: „Jetzt darf das vordere Kind die Füße drehen. Das hintere schaut an den Stäben entlang und geht mit.“\nFragt: „Was war jetzt anders? Wer hat sich gedreht?“",
+    "kinder": "Stellen sich zu zweit hintereinander auf und fassen die Stäbe.\nGehen geradeaus los.\nBleiben vor der Ecke stehen. Wartende Paare schauen auf die Füße und zeigen mit dem Arm, wohin der Wagen fährt.\nAntworten: „Wir kommen nicht um die Ecke.“\nGehen die zweite Runde, das vordere Kind dreht. Wer vorn war, ist jetzt hinten.\nAntworten: „Vorne hat sich gedreht, dann ging es um die Ecke.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "4 Gymnastikstäbe oder Besenstiele mit glatten Enden"
+      "name": "6 Gymnastikstäbe mit glatten Enden"
      },
      {
       "typ": "frei",
-      "name": "4 bis 6 Stühle für zwei Ecken"
+      "name": "6 bis 9 Stühle für drei Ecken"
      }
     ],
-    "kommentar": "Die Kinder spüren den Unterschied am eigenen Körper, bevor ein Fachwort fällt. Das feste Vorderkind entspricht der starren Achse, das drehende der Lenkachse."
+    "kommentar": "Die Kinder spüren den Unterschied am eigenen Körper, bevor ein Fachwort fällt. Das feste Vorderkind entspricht der festen Achse, das drehende der Lenkachse."
    },
    {
     "phase": "Vom Körper zum Wagen",
@@ -149,16 +149,17 @@
      1,
      4
     ],
-    "lehrer": "Stellt einen Bollerwagen oder Handwagen in die Mitte und zieht wortlos die Deichsel nach links und rechts.\nFragt: „Was bewegt sich mit?“\nBenennt: „Die Stange zum Ziehen heißt Deichsel. Vorn schwenkt die ganze Achse mit beiden Rädern um einen Zapfen. So etwas heißt Lenkung, diese Art Drehschemellenkung.“\nFragt: „Welches Kind im Spiel war unsere Lenkung?“\nStellt die Forscherfrage an die Tafel: „Wie bekommt unser Pappwagen eine Lenkung?“",
-    "kinder": "Beobachten die Vorderräder.\nAntworten: „Die Räder vorn drehen mit.“\nSprechen die Wörter Deichsel und Lenkung nach und klatschen die Silben.\nAntworten: „Das Kind vorn.“\nNennen erste Ideen, zum Beispiel „Die Achse darf nicht festgeklebt sein“.",
+    "lehrer": "Stellt einen Bollerwagen oder Handwagen in die Mitte und zieht wortlos die Deichsel nach links und rechts.\nFragt: „Was bewegt sich mit?“\nBenennt und legt je eine Wortkarte an das Teil: „Die Stange zum Ziehen heißt Deichsel. Vorn schwenkt die ganze Achse mit beiden Rädern um einen Zapfen. So etwas heißt Lenkung.“\nFragt: „Welches Kind im Spiel war unsere Lenkung?“\nStellt die Forscherfrage: „Wie bekommt unser Pappwagen eine Lenkung?“",
+    "kinder": "Beobachten die Vorderräder.\nAntworten: „Die Räder vorn drehen mit.“\nSprechen Deichsel und Lenkung nach und klatschen die Silben.\nAntworten: „Das Kind vorn.“\nNennen erste Ideen, zum Beispiel „Die Achse darf nicht festgeklebt sein“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Bollerwagen oder Handwagen (ersatzweise großes Bild)"
+      "name": "Bollerwagen oder Handwagen"
      },
      {
-      "typ": "frei",
-      "name": "Wortkarten Rad, Achse, Lenkung, Deichsel, Zapfen, Drehschemel"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten zum Wagen"
      }
     ],
     "kommentar": "Ein echtes Fahrzeug zeigt, dass das Spiel etwas Technisches abbildet. Die Wörter kommen erst, wenn die Kinder die Sache gesehen haben."
@@ -176,41 +177,45 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt Wagen und Einzelteil: „Das ist der Rahmen mit den Hinterrädern. Das ist der Drehschemel mit den Vorderrädern.“\nMacht vor: Drehschemel unter den Rahmen halten, Klammer 1 durch das rote Loch von unten, Beine oben flach auseinanderbiegen. Klammer 2 genauso durch das blaue Loch.\nFädelt die Schnur von unten durch das vordere Loch, bis der Knoten hält.\nFragt: „Lässt sich die Vorderachse jetzt drehen?“ und lässt ein Kind probieren.\nSagt die Rollen an: „Ein Kind hält, ein Kind steckt. Danach wird getauscht.“",
-    "kinder": "Nennen Rahmen, Räder und Achsen.\nSchauen zu und zeigen auf das rote und das blaue Loch.\nEin Kind probiert: „Nein, der Schemel ist fest.“\nWiederholen die Schritte: rot, blau, Schnur.\nKlären, wer zuerst hält.",
+    "lehrer": "Zeigt Wagen und Einzelteile: „Das ist der Rahmen mit den Hinterrädern. Das ist der Drehschemel mit den Vorderrädern.“\nMacht vor: Drehschemel unter den Rahmen halten, Klammer 1 von unten durch die roten Löcher, Beine oben flach auseinanderbiegen. Klammer 2 ebenso durch die blauen Löcher.\nFädelt die Schnur von unten durch das vordere Loch, bis der Knoten hält.\nHängt die drei Bauschritte als Bildkarten an die Tafel: rot, blau, Schnur.\nSagt die Rollen an: „Ein Kind hält, ein Kind steckt. Dann wird getauscht.“",
+    "kinder": "Nennen Rahmen, Räder und Achsen.\nSchauen zu und zeigen auf die roten und blauen Löcher.\nEin Kind probiert die Vorderachse: „Sie ist fest.“\nWiederholen die Schritte mit den Bildkarten: rot, blau, Schnur.\nKlären, wer zuerst hält.",
     "medien": [
      {
       "typ": "frei",
-      "name": "ein Wagenbausatz zum Vormachen"
+      "name": "1 Wagenbausatz zum Vormachen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bauschritte"
      }
     ],
     "kommentar": "Die feste Fassung wird mit Absicht gebaut: Erst wer erlebt, dass zwei Klammern die Achse sperren, weiß später, warum eine genügt."
    },
    {
-    "phase": "Prüfrunde 1: feste Vorderachse",
-    "min": 16,
+    "phase": "Bauen mit zwei Klammern",
+    "min": 12,
     "soz": [
      "pa"
     ],
     "ort": "Tischgruppen",
     "methoden": [
-     "Aufgaben bearbeiten",
-     "Versuch"
+     "Aufgaben bearbeiten"
     ],
     "tz": [
-     1,
      2
     ],
-    "lehrer": "Gibt jedem Paar eine Schale mit dem Bausatz.\nHilft beim Biegen der Klammerbeine und prüft: „Sitzen beide Klammern?“\nSchickt je 3 Paare an eine Klebeband-Kurve: „Gebt dem Wagen am Start einen kleinen Schubs. Danach zieht ihn an der Schnur durch die Kurve. Schaut auf die Vorderräder.“\nFragt: „Wohin rollt er? Wohin zeigen die Räder, wenn du ziehst?“\nGibt wartenden Paaren den Auftrag, einen Fahrer auf einen kleinen Zettel zu malen.",
-    "kinder": "Bauen: rot, blau, Schnur.\nSchubsen den Wagen an: Er rollt geradeaus aus der Kurve hinaus.\nZiehen ihn: Die Vorderräder bleiben gerade und rutschen in der Kurve schräg mit.\nSagen sich gegenseitig: „Unser Wagen fährt nur geradeaus.“\nJedes Kind schubst einmal und zieht einmal.",
+    "lehrer": "Gibt jedem Paar eine Schale mit dem Bausatz.\nHilft beim Biegen der Klammerbeine und prüft: „Sitzen beide Klammern flach?“\nBittet fertige Paare: „Malt auf einen Zettel einen Fahrer für euren Wagen.“",
+    "kinder": "Bauen nach den Bildkarten: rot, blau, Schnur. Jedes Kind steckt eine Klammer.\nPrüfen mit dem Finger, ob die Klammern flach sind.\nMalen den Fahrer und legen ihn auf den Wagen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar ein Wagenbausatz"
+      "name": "je Paar 1 Wagenbausatz"
      },
      {
-      "typ": "frei",
-      "name": "4 Kurvenstrecken aus Klebeband"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bauschritte"
      },
      {
       "typ": "werkz",
@@ -218,20 +223,54 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die eigene Erfahrung mit dem festen Modell ist die Vergleichsgrundlage. Ohne sie bliebe der Umbau ein bloßes Nachmachen.",
+    "kommentar": "Beim eigenen Bauen spüren die Kinder, wie fest zwei Klammern den Schemel halten. Jedes Kind steckt eine Klammer und weiß dadurch beim Umbau, wo sie sitzt.",
     "auftrag": [
-     "14 Minuten",
-     "Baut den Wagen mit beiden Klammern und prüft ihn in der Kurve.",
-     "Zu zweit, jedes Kind hält und steckt",
-     "Vormach-Wagen, rotes und blaues Loch",
-     "Fertig, wenn jedes Kind einmal geschubst und einmal gezogen hat.",
-     "Sagt eurem Nachbarpaar, wohin der Wagen gefahren ist.",
+     "10 Minuten",
+     "Baut den Wagen mit zwei Klammern.",
+     "Zu zweit, jedes Kind steckt eine Klammer.",
+     "Vormach-Wagen und Bildkarten",
+     "Fertig, wenn beide Klammern flach sind und die Schnur hält.",
+     "Zeigt eurem Nachbarpaar beide Klammern.",
      "Pappwagen mit fester Vorderachse"
     ]
    },
    {
+    "phase": "Prüfrunde: Kommt er um die Ecke?",
+    "min": 8,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schickt je drei Paare an eine Klebeband-Kurve: „Gebt dem Wagen am Start einen kleinen Schubs. Danach zieht ihn an der Schnur durch die Kurve. Schaut auf die Vorderräder.“\nFragt: „Wohin rollt er? Wohin zeigen die Räder, wenn du ziehst?“\nHält einen Wagen hoch: „Wer kann in einem Satz sagen, wie er fährt?“",
+    "kinder": "Schubsen den Wagen an: Er rollt geradeaus aus der Kurve hinaus.\nZiehen ihn: Die Vorderräder bleiben gerade und rutschen in der Kurve schräg mit.\nSagen: „Der feste Wagen fährt nur geradeaus.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Kurven aus Klebeband"
+     }
+    ],
+    "kommentar": "Die eigene Erfahrung mit dem festen Modell ist die Vergleichsgrundlage. Ohne sie bliebe der Umbau ein bloßes Nachmachen.",
+    "auftrag": [
+     "7 Minuten",
+     "Schubst den Wagen und zieht ihn durch die Kurve.",
+     "Zu zweit, jedes Kind schubst und zieht einmal.",
+     "Die Lehrkraft zeigt den Start.",
+     "Fertig, wenn beide gefahren sind.",
+     "Sagt dem Nachbarpaar, wohin der Wagen fuhr.",
+     "Beobachtung zur festen Achse"
+    ]
+   },
+   {
     "phase": "Umbauen: eine Klammer weniger",
-    "min": 18,
+    "min": 12,
     "soz": [
      "pa"
     ],
@@ -241,11 +280,10 @@
      "Versuch"
     ],
     "tz": [
-     2,
-     3
+     2
     ],
-    "lehrer": "Holt die Kinder kurz zusammen: „Eine Klammer muss raus, damit ihr lenken könnt. Welche? Probiert es.“\nLässt die Paare selbst entscheiden. Wer die rote zieht, kann den Schemel auch um das blaue Loch drehen. Für den Vergleich tauscht das Paar, sodass am Ende alle die rote Klammer haben.\nFragt: „Stößt ein Rad am Rahmen an? Lässt sich der Schemel mit einem Finger drehen?“\nAn der Kurve: „Stellt den Schemel ein wenig schräg und schubst. Und jetzt zieht.“\nGibt schnellen Paaren den Deichselstreifen und den Auftrag zum Rückwärtsschieben.",
-    "kinder": "Ziehen eine Klammer heraus, meist zuerst zum Ausprobieren.\nLassen am Ende die rote Klammer stecken und nehmen die blaue heraus.\nBiegen die Beine so, dass sich der Schemel drehen lässt.\nStellen schräg und schubsen: Der Wagen fährt einen Bogen.\nZiehen: Die Vorderräder zeigen dorthin, wohin die Schnur zieht.\nSchnelle Paare stecken die Deichsel an, ziehen und schieben rückwärts und erzählen, was schwerer geht.",
+    "lehrer": "Holt die Kinder kurz zusammen: „Eine Klammer muss raus, damit ihr lenken könnt. Probiert, was dann geht.“\nBittet danach: „Bei allen bleibt am Ende die rote Klammer.“\nFragt am Tisch: „Stößt ein Rad am Rahmen an? Lässt sich der Schemel mit einem Finger drehen?“\nGibt schnellen Paaren den Deichselstreifen und klebt ihn mit ihnen fest unter den Drehschemel.",
+    "kinder": "Ziehen eine Klammer heraus und drehen den Schemel.\nStecken am Ende die rote Klammer und nehmen die blaue heraus.\nBiegen die Beine so, dass sich der Schemel drehen lässt und trotzdem schräg stehen bleibt.\nZeigen dem Nachbarpaar, was sich dreht.",
     "medien": [
      {
       "typ": "frei",
@@ -253,66 +291,111 @@
      },
      {
       "typ": "frei",
-      "name": "Kurvenstrecken"
-     },
-     {
-      "typ": "frei",
-      "name": "je schnellem Paar ein Deichselstreifen"
+      "name": "je schnellem Paar 1 Deichselstreifen"
      }
     ],
-    "kommentar": "Das Wegnehmen einer Klammer macht den Drehpunkt zur Entdeckung: Zwei Befestigungen sperren, eine Befestigung lässt drehen. Die schräg gestellte Achse zeigt, dass die Räder die Richtung bestimmen.",
+    "kommentar": "Das Wegnehmen einer Klammer macht den Drehpunkt zur Entdeckung: Zwei Befestigungen sperren, eine lässt drehen.",
     "auftrag": [
-     "16 Minuten",
-     "Macht die Vorderachse drehbar und fahrt durch die Kurve.",
-     "Zu zweit, abwechselnd an der Schnur",
-     "Ein Finger-Test: Der Schemel muss sich leicht drehen.",
-     "Fertig, wenn der Wagen mit jedem Kind einmal durch die Kurve gefahren ist.",
+     "10 Minuten",
+     "Macht die Vorderachse drehbar.",
+     "Zu zweit, jedes Kind probiert den Schemel.",
+     "Ein Finger-Test: Er muss sich leicht drehen.",
+     "Fertig, wenn nur die rote Klammer steckt und der Schemel sich dreht.",
      "Zeigt einem anderen Paar, was sich dreht.",
      "Lenkbarer Pappwagen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Der Wagen behält die Zugschnur. Das Paar dreht den Schemel mit dem Finger und zeigt die Klammer."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Paar klebt statt der Schnur eine Deichsel aus Pappstreifen fest unter den Drehschemel und erprobt Ziehen und Rückwärtsschieben."
+     }
     ]
    },
    {
-    "phase": "Parcours und Vorführung",
-    "min": 18,
+    "phase": "Lenk-Parcours",
+    "min": 12,
     "soz": [
-     "ga",
-     "kl"
+     "ga"
     ],
     "ort": "an Stationen",
     "methoden": [
-     "Präsentation",
-     "Unterrichtsgespräch"
+     "Versuch",
+     "Beobachten"
     ],
     "tz": [
-     3,
-     4
+     1,
+     3
     ],
-    "lehrer": "Stellt die Garage an den Rundkurs. Je Kurve stehen 3 Paare.\nErklärt: „Ein Paar fährt, ein Paar schaut und fragt: Was dreht sich bei euch? Das dritte macht sich bereit.“\nSignal nach je 3 Minuten: Die Rollen wechseln.\nRuft danach in den Halbkreis und bittet zwei Paare, eines mit Schnur und eines mit Deichsel, ihre Wagen zu zeigen.\nFragt: „Zeig die Lenkung. Was passiert, wenn du sie nach links drehst?“",
-    "kinder": "Fahren, fragen und warten im Wechsel.\nZeigen auf Schemel und Klammer: „Das hier dreht sich. Das ist unsere Lenkung.“\nBeobachten die anderen Wagen und nennen etwas, das gelungen ist.\nZeigen: „Nach links gedreht, fährt er nach links.“\nDeichselpaare berichten vom Rückwärtsschieben.",
+    "lehrer": "Schickt je drei Paare an eine Kurve: „Erst den Schemel schräg stellen und schubsen. Dann durch die Kurve ziehen.“\nErklärt: „Ein Paar fährt, ein Paar fragt: Was dreht sich bei euch? Das dritte macht sich bereit.“\nGibt nach je 3 Minuten ein Zeichen zum Wechseln.\nStellt den Schuhkarton als Garage hinter die letzte Kurve.",
+    "kinder": "Stellen den Schemel schräg und schubsen: Der Wagen fährt einen Bogen.\nZiehen ihn: Die Vorderräder zeigen dorthin, wohin die Schnur zieht.\nFragen und antworten: „Das hier dreht sich.“\nFahren in die Garage. Deichselpaare schieben auch rückwärts.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Kurvenstrecken als Rundkurs"
+      "name": "4 Kurven als Rundkurs"
      },
      {
       "typ": "frei",
-      "name": "ein Schuhkarton als Garage"
+      "name": "1 Schuhkarton als Garage"
      },
      {
-      "typ": "werkz",
-      "ref": "timer",
-      "name": "Timer"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Forscherfrage für die Zuschauer"
      }
     ],
-    "kommentar": "Jedes Paar ist dreimal in einer anderen Rolle und muss am eigenen Modell zeigen und sprechen. Die Fragen der Zuschauenden lenken den Blick auf die Funktion statt auf das Aussehen.",
+    "kommentar": "Jedes Paar ist einmal Fahrer und einmal Fragender und muss am Modell zeigen und sprechen. Die schräg gestellte Achse zeigt, dass die Vorderräder die Richtung bestimmen.",
     "auftrag": [
-     "9 Minuten im Parcours",
-     "Fahrt, zeigt und fragt.",
+     "10 Minuten",
+     "Fahrt, fragt und zeigt.",
      "Drei Paare an jeder Kurve",
-     "Frage an der Tafel: Was dreht sich?",
+     "Bildkarte: Was dreht sich?",
      "Fertig, wenn euer Paar gefahren ist und gefragt hat.",
      "Das Zuschauerpaar zeigt mit dem Daumen, ob es die Lenkung gesehen hat.",
-     "Vorführung des Wagens"
+     "Fahrt mit Lenkung"
+    ]
+   },
+   {
+    "phase": "Zeigen und festhalten",
+    "min": 11,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     1
+    ],
+    "lehrer": "Bittet zwei Paare, eines mit Schnur und eines mit Deichsel: „Zeig die Lenkung. Was passiert, wenn du nach links drehst?“\nZeichnet das Tafelbild: links zwei Klammern, rechts eine.\nGibt jedem Kind ein Blatt Papier: „Male deinen Wagen. Male rot, was sich dreht.“",
+    "kinder": "Zeigen Schemel und Klammer: „Nach links gedreht, fährt er nach links.“\nDeichselpaare berichten vom Rückwärtsschieben.\nVergleichen die beiden Bilder an der Tafel mit ihrem Wagen.\nMalen den Wagen und färben den Drehschemel oder die Klammer rot.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Blätter Papier und rote Stifte"
+     }
+    ],
+    "kommentar": "Jedes Kind hält für sich fest, welches Teil sich dreht. An den Bildern sieht die Lehrkraft, wer die Lenkung schon findet und wer sie noch einmal am Modell zeigen sollte.",
+    "auftrag": [
+     "6 Minuten",
+     "Male deinen Wagen und male rot, was sich dreht.",
+     "Allein",
+     "Der eigene Wagen steht vor dir.",
+     "Fertig, wenn etwas rot ist.",
+     "Zeige dein Bild dem Partnerkind.",
+     "Bild vom lenkbaren Wagen"
     ]
    },
    {
@@ -327,22 +410,21 @@
      "Daumenprobe"
     ],
     "tz": [
-     4,
-     1
+     4
     ],
     "lehrer": "Legt einen festen und einen lenkbaren Wagen nebeneinander.\nFragt: „Welchen nimmst du für den Weg um die Ecke zur Garage? Warum?“\nFragt: „Wo lenkst du selbst im Alltag?“\nDaumenprobe: „Ich kann zeigen, wie unsere Lenkung gebaut ist.“\nSagt: „Beim Auto drehen die Vorderräder einzeln. Schaut beim nächsten Parkplatz hin.“",
-    "kinder": "Wählen und begründen: „Den lenkbaren, weil man die Achse drehen kann und er dann um die Ecke fährt.“\nNennen Roller, Fahrrad, Dreirad oder Bollerwagen und zeigen die Lenkbewegung.\nZeigen mit dem Daumen, wie sicher sie sind.\nMerken sich den Beobachtungsauftrag.",
+    "kinder": "Wählen und begründen: „Den lenkbaren. Ich brauche die Lenkung, weil er sonst nicht um die Ecke kommt.“\nNennen Roller, Fahrrad, Dreirad oder Bollerwagen und zeigen die Lenkbewegung.\nZeigen mit dem Daumen, wie sicher sie sind.\nMerken sich den Beobachtungsauftrag.",
     "medien": [
      {
       "typ": "frei",
-      "name": "ein fester und ein lenkbarer Wagen"
+      "name": "1 fester und 1 lenkbarer Wagen"
      }
     ],
     "kommentar": "Der Vergleich nebeneinander sichert die Einsicht an zwei Dingen, die sich nur in einer Klammer unterscheiden."
    }
   ],
-  "material": "Je Paar (12 Paare, 2 Ersatz):\n– Rahmen aus Wellpappe 5 cm × 18 cm, Löcher (5 mm) bei 3 cm (rot) und 4,5 cm (blau) von vorn\n– Hinterachse schon angeklebt: Pappstück 5 cm × 4 cm, darunter Trinkhalm (10 cm), Holzspieß (13 cm, ohne Spitzen), 2 Holzräder (etwa 4 cm), Achse 3 cm vor dem hinteren Ende des Rahmens\n– Drehschemel: Pappstück 5 cm breit, 6,5 cm lang, mit Achse wie hinten; von vorn gemessen: Schnurloch 0,5 cm, Halm 2 cm, rotes Loch 4 cm, blaues Loch 5,5 cm\n– 2 Musterklammern, 1 Zugschnur (40 cm) mit dickem Knoten am Ende\n– für schnelle Paare: Deichsel aus 2 aufeinandergeklebten Pappstreifen (2 cm × 15 cm) mit Loch und 1 zusätzliche Musterklammer\nBasis fährt mit der Schnur, Erweitert tauscht sie gegen die Deichsel.\nFür alle: 4 Gymnastikstäbe, 6 Stühle, Klebeband, 4 Viertelkreis-Kurven (Bahn 30 cm breit, Radius etwa 60 cm), vorher so im Kreis geklebt, dass sie zusammen einen Rundkurs ergeben, Schuhkarton als Garage, Bollerwagen oder Bild davon, Wortkarten, Zettel und Stifte\nVorher: einen Wagen bauen und ausprobieren (siehe Notizen)",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Wer die Richtung ändern will, braucht eine Lenkung. Bei uns dreht sich die Vorderachse um eine Klammer.\n– Hier geht es nur ums Lenken. Die Achsen sind deshalb fertig vorbereitet.\n\nVorher ausprobieren (ein Musterwagen)\n– Mit zwei Klammern rollt er nach dem Schubs geradeaus.\n– Mit nur der roten Klammer lässt sich der Schemel mit einem Finger drehen und bleibt beim Schubsen schräg stehen; dann fährt der Wagen einen Bogen.\n– Beim Schwenken nach beiden Seiten stößt kein Rad an den Rahmen. Sonst den Rahmen vorn schmaler schneiden.\n– Beim Ziehen folgt der lenkbare Wagen der Schnur ohne zu kippen. Deichsel einmal rückwärts schieben, um die Beobachtung zu kennen.\n\nTafelbild\n– Überschrift: Wie kommt der Wagen um die Ecke?\n– Links: zwei Klammern, Achse fest, geradeaus. Rechts: eine Klammer, Achse dreht sich, um die Kurve. Je eine kleine Zeichnung.\n– Merksatz: Mit einer Lenkung kann ein Wagen die Richtung ändern.\n\nDifferenzierung\n– Basis: markierte Löcher, Schnur mit Knoten, Satzanfang „Der feste Wagen fährt …“, Zeigen statt Fachwort ist erlaubt.\n– Erweitert: Deichsel mit der dritten Klammer durch das Schnurloch befestigen, ziehen und rückwärts schieben, Beobachtung erzählen. Jede genaue Beobachtung zählt.\n– Früher fertig: Fahrerhaus aus einer kleinen Schachtel auf die hintere Hälfte kleben. Die Klammern bleiben frei.\n– Motorik: Klammerbeine vorbiegen, Partnerkind hält den Schemel.\n– Wagenspiel: Kinder, die nicht mitgehen können oder möchten, geben das Startzeichen und beschreiben, wo der Wagen stehen bleibt; am Modell machen sie alles mit.\n– Ungerade Zahl: ein Dreierteam, das dritte Kind fährt zuerst.\n\nSicherheit\n– Spieße vorher kürzen und die Enden glatt schleifen.\n– Stäbe auf Hüfthöhe halten, nicht schwingen, im Schritttempo gehen. Abstand zwischen den Paaren.\n– Klammerbeine flach biegen, sie sind spitz genug zum Kratzen.\n– Kurvenstrecken am Rand, damit niemand über Wagen oder Schnüre stolpert.\n\nWenn die Zeit knapp wird\n– Die Deichsel weglassen.\n– Statt Rundkurs fahren alle in ihrer Kurve und zwei Paare zeigen vorn.",
+  "material": "Je Paar (12 Paare und 2 Ersatz): Rahmen aus Wellpappe 5 × 18 cm mit Hinterachse (Pappstück 5 × 4 cm, Trinkhalm, Holzspieß, 2 Räder etwa 4 cm), Löcher 3 cm (rot) und 4,5 cm (blau) von vorn\nDrehschemel 5 × 6,5 cm mit gleicher Achse; von vorn: Schnurloch 0,5 cm, Halm 2 cm, rotes Loch 3 cm, blaues Loch 4,5 cm\n2 Musterklammern, 1 Zugschnur (40 cm) mit dickem Knoten\n7 Deichselstreifen (doppelte Pappe, 2 × 15 cm), Klebeband\n6 Gymnastikstäbe, 6 bis 9 Stühle, 1 Schuhkarton, 1 Bollerwagen, Papier, rote Stifte",
+  "notizen": "Erwartete Ergebnisse\n– Feste Achse: Der Wagen rollt geradeaus, beim Ziehen rutschen die Vorderräder mit.\n– Eine Klammer: Der Schemel dreht sich, der Wagen folgt der Schnur.\n\nSicherheit\n– Spieße gekürzt und glatt geschliffen. Stäbe auf Hüfthöhe halten, Schritttempo.\n– Klammerbeine flach biegen, sie können kratzen.\n– Schnüre nicht um Hals oder Finger wickeln.\n\nOrganisation\n– Ungerade Zahl: ein Dreierteam, das dritte Kind fährt zuerst.\n– Wer nicht mitgehen kann oder möchte, gibt im Wagenspiel das Startzeichen.\n– Wagen mit Namen versehen.\n\nPlan B\n– Stößt ein Rad am Rahmen an: Rahmen vorn schmaler schneiden.\n– Kein Bollerwagen: großes Foto zeigen und am Vormach-Wagen ziehen.\n– Zeit knapp: Deichsel weglassen.",
   "sachanalyse": "Lenkung und Richtung\n– Die Kinder vergleichen in einer Probefahrt ein Fahrzeug mit starrer und eines mit drehbarer Vorderachse: Wer die Richtung ändern will, braucht eine Lenkung [[lpwe10 21]]\n– Lenkbare Modelle mit einem einfach gelagerten Drehgelenk sind zum Beispiel Seifenkiste, Handwagen, Anhänger, Tretroller oder Dreirad [[lpwe10 21]]\n– Gelenkverbindungen am Modell werden durch Kontern der Muttern gesichert [[lpwe10 22]]\n\nDrehschemel und Deichsel\n– Bei der Drehschemellenkung schwenkt die ganze Vorderachse samt Rädern um einen Zapfen [[mbdreh]]\n– So wurden Kutschen gelenkt [[mbdreh]]\n– Vermutlich konnten schon die Römer Vorderräder und Deichsel drehen [[wdwagen]]\n– An der Deichsel wird ein Wagen gezogen und gelenkt [[dwdsdei]]\n\nLenkung beim Auto\n– Beim Auto sind die Vorderräder einzeln drehbar gelagert, das heißt Achsschenkellenkung [[dmacks]]\n– Ein Patent dafür gab es schon 1818 [[dmacks]]",
   "lernvoraussetzungen": "Die Kinder kennen Fahrzeuge zum Ziehen und Schieben und haben Erfahrung damit, um Ecken zu gehen. Sie können zu zweit etwas halten und stecken. Musterklammern und das Prüfen eines Modells werden in der Stunde angeleitet. Lesen ist nicht nötig.",
   "lv": {
@@ -411,6 +493,157 @@
    "Die Schülerinnen und Schüler können am vorbereiteten Pappwagen so, dass sich der Drehschemel mit einem Finger schwenken lässt, die Vorderachse mit einer Musterklammer drehbar befestigen.",
    "Die Schülerinnen und Schüler können beim Fahren durch die Klebeband-Kurve genau am eigenen Wagen das Teil, das sich beim Lenken dreht, zeigen.",
    "Die Schülerinnen und Schüler können im Gespräch am Ende mit einem Weil-Satz begründen, warum ein Fahrzeug eine Lenkung braucht."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Lenken mit dem Hinterkind",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Rollenspiel",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Holt ein Paar mit zwei Stäben nach vorn: „Jetzt darf nur das hintere Kind die Füße drehen. Vermutet: Kommt der Wagen um die Ecke?“\nFragt nach dem Versuch: „Wohin ist das Hinterteil gegangen?“",
+   "kinder": "Vermuten und zeigen mit dem Arm.\nSehen, dass das hintere Kind nach außen schwenken muss und dabei leicht an die Stühle gerät.\nSagen: „Vorne lenken ist leichter. Hinten schwenkt es aus.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "2 Gymnastikstäbe, die Ecke aus Stühlen"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen die Idee der drehbaren Achse auf das andere Ende und prüfen eine Vermutung mit dem Körper. Lohnt sich nach einer zügigen Vorstellung. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Am Pappwagen mit Drehschemel wird eine Frage geklärt, die für jedes Fahrzeug ohne Schiene gilt: Wodurch ändert es die Richtung? Die Antwort „ein Teil mit Rädern lässt sich drehen“ findet sich bei Bollerwagen, Dreirad und Roller wieder, auch wenn die Teile dort anders aussehen.",
+   "gegenwart": "Erstklässler lenken Roller, Laufrad oder Fahrrad, ohne darüber nachzudenken. Sie ziehen Bollerwagen und schieben Einkaufswagen, die manchmal nicht um die Ecke wollen. Die Stunde macht aus dieser Handbewegung etwas, das man anschauen und bauen kann.",
+   "zukunft": "Drehpunkt und Lenkung tauchen in Klasse 3 und 4 bei Modellen für Transport und Förderung wieder auf, etwa beim Vergleich mit der Lenkung eines Autos. Bewegliche und feste Verbindungen braucht auch das Schrauben mit dem Metallbaukasten.",
+   "struktur": "Zwei Befestigungen halten den Drehschemel fest, eine einzige lässt ihn drehen. Die Stellung der Vorderräder bestimmt, wohin der Wagen rollt. Die Zugschnur oder Deichsel dreht den Schemel in die Zugrichtung. Aus diesen drei Beziehungen ergibt sich, warum der umgebaute Wagen um die Ecke kommt.",
+   "zugang": "Im Wagenspiel bleibt jedes Paar vor der Ecke stehen und erlebt das Problem mit dem eigenen Körper. Der Bollerwagen zeigt danach, dass ein echtes Fahrzeug es gelöst hat. Der Umbau am eigenen Modell ist mit einem Handgriff zu schaffen: eine Klammer weniger.",
+   "reduktion": "Gezeigt wird nur die Drehschemellenkung, weil ihr Drehpunkt mit einer Klammer sichtbar wird. Die einzeln gelagerten Vorderräder eines Autos werden nur als Beobachtungsauftrag genannt. Hinterachse und Lager sind vorbereitet. Dass die Räder in der Kurve verschieden schnell laufen, bleibt weg; am kleinen Modell mit drehenden Achsen fällt es kaum auf.",
+   "methodik": "Spiel, echter Wagen, Modell: Jeder Schritt wird abstrakter, und jedes Kind kann den nächsten auf den vorigen beziehen. Erst wird absichtlich die feste Achse gebaut und geprüft, damit der Umbau eine Verbesserung ist und keine Vorgabe. Die Schritte hängen als Bilder an der Tafel, weil Erstklässler keine Anleitung lesen sollen. Keine Phase dauert länger als zwölf Minuten.",
+   "diff": "Alle bauen, prüfen und lösen eine Klammer. Basis fährt mit der Zugschnur und zeigt die Lenkung mit dem Finger. Erweitert klebt eine Deichsel an, schiebt rückwärts und erzählt, was schwerer geht. Die Deichsel bekommt ein Paar, dessen Schemel sich vor Ende der Umbauzeit frei dreht; wer dann noch biegt, bleibt bei der Schnur.",
+   "schwierig": "Der Schemel klemmt: Die Klammerbeine sind zu fest gebogen; etwas lockern. Der Schemel schlackert und dreht beim Schubsen weg: Beine etwas fester drücken. Ein Kind erklärt, der Wagen fahre um die Ecke, weil man stärker zieht: beide Modelle nebeneinander gleich sanft schubsen lassen und auf die Vorderräder zeigen."
+  },
+  "vorher": [
+   {
+    "t": "Einen Musterwagen bauen und prüfen: Mit zwei Klammern rollt er geradeaus. Mit nur der roten lässt sich der Schemel mit einem Finger drehen, bleibt beim Schubsen schräg stehen und der Wagen fährt einen Bogen.",
+    "tage": 7
+   },
+   {
+    "t": "Bollerwagen oder Handwagen ausleihen",
+    "tage": 7
+   },
+   {
+    "t": "14 Bausätze zuschneiden, Löcher stechen, Löcher rot und blau umranden, Hinterachsen ankleben, Knoten in die Schnüre machen",
+    "tage": 4
+   },
+   {
+    "t": "7 Deichselstreifen aus je zwei Pappstreifen kleben",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, Bausätze in Schalen legen",
+    "tage": 1
+   },
+   {
+    "t": "Drei Ecken aus Stühlen stellen und vier Viertelkreis-Kurven (30 cm breit, Radius etwa 60 cm) als Rundkurs kleben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten zum Wagen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Rad",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='22'/><circle cx='32' cy='32' r='4'/><path d='M32 10v18M32 36v18M10 32h18M36 32h18'/></svg>"
+     },
+     {
+      "v": "Achse",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 32h44'/><rect x='3' y='14' width='9' height='36' rx='3'/><rect x='52' y='14' width='9' height='36' rx='3'/></svg>"
+     },
+     {
+      "v": "Deichsel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='30' y='20' width='28' height='24'/><path d='M30 32H6M6 24v16'/><circle cx='36' cy='50' r='5'/><circle cx='52' cy='50' r='5'/></svg>"
+     },
+     {
+      "v": "Lenkung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 26l36 12'/><path d='M10 14l10 26M44 26l10 26' stroke-width='6'/><circle cx='32' cy='32' r='4'/><path d='M20 8q14-6 26 4M46 12l0-8M46 12l-8 0'/></svg>"
+     },
+     {
+      "v": "Zapfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8v36M22 44h20M14 52h36'/><path d='M46 20q8 8 0 16M46 36l8-1M46 36l1-8'/></svg>"
+     },
+     {
+      "v": "Drehschemel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='22' y='12' width='20' height='36'/><path d='M8 24h48'/><rect x='4' y='14' width='7' height='20'/><rect x='53' y='14' width='7' height='20'/><circle cx='32' cy='38' r='3'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bauschritte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "rot",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='24' fill='#d93025'/><circle cx='32' cy='32' r='5' fill='white'/></svg>"
+     },
+     {
+      "v": "blau",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='24' fill='#1a5fd0'/><circle cx='32' cy='32' r='5' fill='white'/></svg>"
+     },
+     {
+      "v": "Schnur",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 54c6-20 16 4 24-16s14-10 22-28'/><circle cx='9' cy='53' r='5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Forscherfrage für die Zuschauer",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Was dreht sich?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie kommt der Wagen um die Ecke?\n\nzwei Klammern          eine Klammer\nAchse fest             Achse dreht sich\ngeradeaus              um die Kurve\n\n(Unter jede Spalte eine kleine Zeichnung.)\n\nMit einer Lenkung kann ein Wagen die Richtung ändern."
+   }
   ]
  },
  "blaetter": []

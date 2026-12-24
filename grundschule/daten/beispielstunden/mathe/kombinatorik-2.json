@@ -131,13 +131,30 @@
      "Rollenspiel",
      "Kreisgespräch"
     ],
-    "tz": [],
-    "lehrer": "Lässt zwei Kinder den Eis-Streit vorlesen (Text in den Notizen).\nFragt: „Wer hat recht, Mila oder Yusuf?“ Die Klasse stellt sich links zu „dasselbe Eis“ oder rechts zu „verschiedenes Eis“, wer unsicher ist, bleibt in der Mitte.\nFragt aus jeder Ecke ein Kind: „Warum?“\nHält fest: „Vielleicht kommt es darauf an, worin das Eis ist.“ Zeigt Becher und Waffel und nennt die vier Sorten.",
-    "kinder": "Lesen den Streit mit verteilten Rollen oder hören zu.\nStellen sich auf und bleiben bei ihrer Meinung oder wechseln.\nBegründen: „Es sind dieselben Kugeln.“ „In der Waffel ist eine oben, die schmeckst du zuerst.“\nVermuten, wie viele Becher und wie viele Waffeln möglich sind.",
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt zwei Kinder den Eis-Streit vorlesen.\nFragt: „Wer hat recht, Mila oder Yusuf?“ Die Klasse stellt sich zum Schild „dasselbe Eis“ oder „verschiedenes Eis“, wer unsicher ist, zu „kommt darauf an“.\nFragt aus jeder Ecke ein Kind: „Warum?“\nHält fest: „Vielleicht kommt es darauf an, worin das Eis ist.“ Zeigt Becher und Waffel und hängt die vier Sortenschilder an.\nSagt das Ziel: „Wir finden alle Paare und klären den Streit.“",
+    "kinder": "Lesen den Streit mit verteilten Rollen oder hören zu.\nStellen sich auf und bleiben bei ihrer Meinung oder wechseln.\nBegründen: „Es sind dieselben Kugeln.“ „In der Waffel ist eine oben, die schmeckst du zuerst.“\nVermuten, wie viele Becher und wie viele Waffeln möglich sind.\nHören das Ziel.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Eis-Streit"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sortenschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Meinungsschilder"
+     },
+     {
       "typ": "frei",
-      "name": "2 Sprechzettel, Waffeltüte und Becher, 2 Papierkugeln in Braun und Gelb"
+      "name": "Waffeltüte, Becher, je 1 Papierkugel braun und gelb"
      }
     ],
     "kommentar": "Der Streit macht die verschwiegene Bedingung zur Frage der Stunde. Sich im Raum zu entscheiden, legt jedes Kind auf eine Vermutung fest, die es später prüfen kann."
@@ -157,12 +174,17 @@
      1,
      2
     ],
-    "lehrer": "Teilt die Parteien ein: 4 Paare „Becher“, 5 Paare „Waffel“ mit vier Sorten, 3 Paare mit drei Sorten für beides.\nZeigt, wie ein Zettel aussieht: Becher mit zwei Punkten nebeneinander, Waffel mit zwei Punkten übereinander.\nSagt an: „Findet alle. Zwei verschiedene Sorten. Ordnet so, dass ihr zeigen könnt: Es fehlt nichts.“\nFragt am Tisch: „Sind diese zwei Zettel wirklich verschieden?“ und „Mit welcher Sorte hast du angefangen?“\nGibt schnellen Paaren die Zusatzfrage mit zwei gleichen Kugeln.",
+    "lehrer": "Teilt die Parteien ein und nennt jedem Paar seine Aufgabe.\nZeigt, wie ein Zettel aussieht: Becher mit zwei Punkten nebeneinander, Waffel mit zwei Punkten übereinander.\nSagt an: „Findet alle. Zwei verschiedene Sorten. Ordnet so, dass ihr zeigen könnt: Es fehlt nichts.“\nFragt am Tisch: „Sind diese zwei Zettel wirklich verschieden?“ und „Mit welcher Sorte hast du angefangen?“\nGibt schnellen Paaren die Zusatzfrage mit zwei gleichen Kugeln.",
     "kinder": "Kleben je Möglichkeit zwei Punkte auf einen Zettel.\nPrüfen auf Doppelte und ordnen, zum Beispiel nach der unteren Kugel.\nBecher-Paare streichen: „Den drehe ich nur um, das ist derselbe Becher.“\nWaffel-Paare stellen fest: „Jede Sorte ist dreimal unten.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar: 40 kleine Zettel, Klebepunkte in Braun, Gelb, Rot, Grün"
+      "name": "je Paar 40 kleine Zettel, Klebepunkte oder Buntstifte in 4 Farben"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tippkarte (Basis)"
      },
      {
       "typ": "werkz",
@@ -175,10 +197,28 @@
      "12 Minuten",
      "Findet alle Möglichkeiten und ordnet sie.",
      "Zu zweit: abwechselnd kleben und prüfen",
-     "Sortenschild an der Tafel, Tippkarte „Halte eine Kugel fest“",
+     "Sortenschilder, Tippkarte „Halte eine Sorte fest“",
      "Fertig, wenn ihr erklären könnt, warum nichts fehlt.",
      "Das Nachbarpaar der gleichen Partei sucht Doppelte.",
      "Becher oder Waffeln mit zwei Kugeln"
+    ],
+    "teile": [
+     {
+      "n": "Becher",
+      "t": "4 Paare finden alle Becher mit zwei verschiedenen von vier Sorten."
+     },
+     {
+      "n": "Waffel",
+      "t": "5 Paare finden alle Waffeln mit zwei verschiedenen von vier Sorten."
+     },
+     {
+      "n": "Basis",
+      "t": "3 Paare nehmen nur Schoko, Vanille und Erdbeere und legen erst alle Becher, dann alle Waffeln."
+     },
+     {
+      "n": "Zusatz",
+      "t": "Schnelle Paare erlauben zwei gleiche Kugeln und zählen neu."
+     }
     ]
    },
    {
@@ -202,6 +242,11 @@
      {
       "typ": "frei",
       "name": "Plakat mit den Spalten „Becher“ und „Waffel“, Klebestreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Lösungen und Merksatz"
      }
     ],
     "kommentar": "Erst das Nebeneinanderlegen zeigt den Faktor zwei, statt ihn nur aus zwei Zahlen abzulesen. Der Merksatz beantwortet den Streit und nennt die Bedingung."
@@ -220,12 +265,22 @@
     "tz": [
      4
     ],
-    "lehrer": "Verteilt das Blatt und sagt: „Mache zuerst den Tausch-Test: Tausche die zwei. Ist es etwas anderes?“\nLässt die Würfelaufgabe und den Stern für schnelle Kinder.",
+    "lehrer": "Hängt das Schild „Tausch-Test“ an, verteilt das Blatt und sagt: „Macht zuerst den Tausch-Test: Tauscht die zwei. Ist es etwas anderes?“\nWeist schnelle Kinder auf die Sternaufgabe hin.",
     "kinder": "Entscheiden bei jedem Fall, ob die Reihenfolge zählt, und tragen die Anzahl ein.\nVergleichen mit dem Nachbarkind und klären Unterschiede am Tausch-Test.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tausch-Test"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Ziffernzettel"
      }
     ],
     "kommentar": "Die neuen Fälle sehen anders aus als das Eis. Der Tausch-Test ist eine Frage, die bei allen trägt. Die Würfelaufgabe zeigt mit zwei Farben, dass 1 und 3 und 3 und 1 verschiedene Würfe sind [[pkdgsup2 1–2]].",
@@ -237,6 +292,16 @@
      "Fertig, wenn die Tabelle und ein Weil-Satz dastehen.",
      "Vergleiche mit dem Nachbarkind.",
      "Blatt „Zählt die Reihenfolge?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bearbeitet die Tabelle mit den Ziffernzetteln oder mit vier Kindern, die die Fälle nachspielen, und schreibt dann den Weil-Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet auch Aufgabe 3 mit dem Zahlenschloss, bei dem Ziffern doppelt vorkommen dürfen."
+     }
     ]
    },
    {
@@ -260,13 +325,18 @@
      {
       "typ": "frei",
       "name": "Vergleichsplakat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Meinungsschilder"
      }
     ],
     "kommentar": "Der zweite Stellungsgang macht den Lernweg sichtbar. Die zwei Blitzfälle zeigen, wer die Frage schon ohne Material stellen kann."
    }
   ],
-  "material": "Einstieg: 2 Sprechzettel, 1 Waffeltüte oder Papiertüte, 1 Becher, je 1 Papierkugel braun und gelb\nJe Paar: 40 Zettel (etwa A7), Klebepunkte oder Buntstifte: Schoko braun, Vanille gelb, Erdbeere rot, Waldmeister grün (je Farbe 8 Punkte, dazu eine Reserve)\n3 Basis-Paare: nur Braun, Gelb, Rot; Tippkarte „Halte eine Kugel fest“\nTafel: Sortenschild mit den vier Farben, Plakat A1 mit den Spalten „Becher“ und „Waffel“, Klebestreifen, Karte „Tausch-Test“\nJe Kind: Blatt „Zählt die Reihenfolge?“, 4 Ziffernzettel 1 bis 4; Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Vor dem Zählen muss geklärt sein, ob die Reihenfolge zählt. Davon hängt die Anzahl ab.\n– Beide Streitkinder haben recht, aber in verschiedenen Situationen. Das am Ende deutlich sagen.\n– Die Malrechnung darf kommen, sie ersetzt die Begründung an den Zetteln nicht.\n\nText zum Vorlesen: der Eis-Streit\n– Mila: „Ich hatte unten Schoko und oben Vanille.“\n– Yusuf: „Ich hatte unten Vanille und oben Schoko. Wir hatten also verschiedenes Eis.“\n– Mila: „Quatsch. Schoko und Vanille ist Schoko und Vanille. Das ist dasselbe Eis.“\n\nLösungen\n– Becher, 4 Sorten, zwei verschiedene: SV, SE, SW, VE, VW, EW, also 6.\n– Waffel (unten zuerst): SV, SE, SW, VS, VE, VW, ES, EV, EW, WS, WV, WE, also 12.\n– 3 Sorten: 3 Becher, 6 Waffeln.\n– Mit zwei gleichen Kugeln: 10 Becher (6 + 4), 16 Waffeln (12 + 4). Nicht doppelt so viele, weil man SS, VV, EE und WW beim Umdrehen nicht ändern kann.\n\nDifferenzierung\n– Basis: drei Sorten, Becher und Waffel selbst legen und die Waffeln neben ihren Becher kleben.\n– Mitte: vier Sorten, eine Partei.\n– Erweitert: zwei gleiche Kugeln erlauben und den Unterschied zu „doppelt“ erklären. Auf dem Blatt die Sternaufgabe.\n– Früher fertig: Sternaufgabe oder einen eigenen Fall erfinden, bei dem die Reihenfolge nicht zählt.\n\nOrganisation\n– Klebepunkte vorher in Streifen schneiden. Ohne Punkte genügen Buntstifte.\n– Echtes Eis ist nicht nötig. Die Sorten sind nur Farben.\n\nWenn die Zeit knapp wird\n– Nur die ersten zwei Zeilen der Tabelle bearbeiten, der Rest folgt in der nächsten Stunde.",
+  "material": "Einstieg: 1 Waffeltüte oder Papiertüte, 1 Becher, je 1 Papierkugel braun und gelb\nJe Paar (12 Paare): 40 Zettel (A7), Klebepunkte oder Buntstifte in Braun, Gelb, Rot, Grün\nJe Kind: Blatt „Zählt die Reihenfolge?“\nPlakat A1, Klebestreifen, Timer\nReserve: ein fünfter Stift",
+  "notizen": "Plan B\n– Ohne Klebepunkte mit Buntstiften malen.\n– Wird die Zeit knapp, nur die ersten zwei Zeilen der Tabelle bearbeiten, der Rest folgt in der nächsten Stunde.\nErwartete Ergebnisse\n– 6 Becher und 12 Waffeln bei vier Sorten, 3 und 6 bei drei Sorten.\n– Blatt: 6, 12, 12, 6. Summe 4 mit zwei Würfeln: 3 Würfe. Zahlenschloss mit doppelten Ziffern: 16.\nOrganisation\n– Echtes Eis ist nicht nötig, die Sorten sind nur Farben.\n– Die Malrechnung darf kommen, sie ersetzt die Begründung an den Zetteln nicht.\n– Am Ende deutlich sagen: Beide Streitkinder haben recht, aber in verschiedenen Situationen.",
   "sachanalyse": "Die Bedingung entscheidet\n– Wo die Reihenfolge wichtig ist, spricht man von Anordnungsproblemen, sonst von Auswahlproblemen [[pkdfm16 28]]\n– Ob „Eins und Drei“ dasselbe ist wie „Drei und Eins“, hängt davon ab, ob die Reihenfolge wichtig ist [[pkdfm16 24]] [[pkdgsup2 2]]\n– Würfelkarten in zwei Farben machen beim Würfeln mit zwei Würfeln den Unterschied sichtbar [[pkdgsup2 1–2]]\nDarstellen und ordnen\n– Tabellen, Listen, Zeichnungen, Baumdiagramme und Rechnungen sind mögliche Lösungswege [[pkdfm16 25]]\n– Gefundene Möglichkeiten werden sortiert, die Ordnung wird festgehalten, zum Beispiel auf einem Plakat [[pkdwkombi]]\n– Kinder beschreiben ihr Vorgehen und übertragen es auf andere Aufgaben [[pkdwkombi]]\nLernen mit Kombinatorik\n– Durch solche Aufgaben lernen Kinder, Anzahlen systematisch zu ermitteln [[pkdwwahr]]",
   "lernvoraussetzungen": "Die Kinder können zu zweit mit Material arbeiten, haben Möglichkeiten schon durch Probieren gesucht und beherrschen kleine Malaufgaben. Kurze Sachsituationen lesen sie selbstständig.",
   "lv": {
@@ -337,7 +407,185 @@
    "Der Schüler kann an der eigenen Ordnung nachvollziehbar begründen, warum keine Möglichkeit fehlt.",
    "Der Schüler kann am Vergleichsplakat in eigenen Worten erklären, warum es doppelt so viele Waffeln wie Becher gibt.",
    "Der Schüler kann bei neuen Situationen mit einem Weil-Satz entscheiden, ob die Reihenfolge zählt."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Der Eis-Streit (2 Rollen)",
+    "art": "text",
+    "text": "Mila: „Ich hatte unten Schoko und oben Vanille.“\nYusuf: „Ich hatte unten Vanille und oben Schoko. Wir hatten also verschiedenes Eis.“\nMila: „Quatsch. Schoko und Vanille ist Schoko und Vanille. Das ist dasselbe Eis.“"
+   },
+   {
+    "id": "k2",
+    "name": "Sortenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Schoko",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%236d4128' stroke='%23222' stroke-width='4'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Vanille",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23ffe066' stroke='%23222' stroke-width='4'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Erdbeere",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23e53935' stroke='%23222' stroke-width='4'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Waldmeister",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%2343a047' stroke='%23222' stroke-width='4'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Meinungsschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "dasselbe Eis",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "verschiedenes Eis",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "kommt darauf an",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tippkarte Halte fest",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Halte unten eine Sorte fest. Was passt oben dazu?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tausch-Test",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Tausch-Test: Tausche die beiden. Ist es dann etwas anderes?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Ziffernzettel",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Lösungen und Merksatz",
+    "art": "text",
+    "text": "Becher, 4 Sorten, zwei verschiedene: SV, SE, SW, VE, VW, EW = 6\nWaffel, unten zuerst: SV, SE, SW, VS, VE, VW, ES, EV, EW, WS, WV, WE = 12\n3 Sorten: 3 Becher, 6 Waffeln\nMit zwei gleichen Kugeln: 10 Becher (6 + 4), 16 Waffeln (12 + 4)\nNicht doppelt so viele, weil sich SS, VV, EE und WW beim Umdrehen nicht ändern.\n\nMerksatz:\nIm Becher zählt die Reihenfolge nicht. In der Waffel zählt sie.\nVor dem Zählen fragen: Zählt die Reihenfolge?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Fünf Sorten vorhersagen",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Es kommt Zitrone dazu. Sagt vorher, wie viele Becher und wie viele Waffeln es jetzt gibt, ohne alle Zettel neu zu legen.“\nFragt: „Welche Zettel kommen nur dazu?“",
+   "kinder": "Überlegen am Plakat: Zitrone passt zu jeder der vier alten Sorten.\nSagen: „6 und 4 sind 10 Becher. In der Waffel kann Zitrone unten oder oben sein, also 12 und 8 sind 20.“\nPrüfen mit den neuen Zetteln.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zettel, gelbgrüner Stift"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Merksatz früh steht. Die Kinder rechnen vom alten Fall zum neuen und nutzen dabei wieder, ob die Reihenfolge zählt."
+  },
+  "vorher": [
+   {
+    "t": "Sprechzettel, Schilder, Tippkarten und Ziffernzettel drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Blatt 24-mal kopieren, Plakat mit zwei Spalten vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Klebepunkte in Streifen schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Becher und Waffel stehen für die Frage, die jede Zählaufgabe mit Auswahl entscheidet: Ist Vertauschtes dasselbe? Am selben Eis mit denselben vier Sorten ergeben sich 6 oder 12, so wird die Bedingung selbst zum Gegenstand.",
+   "gegenwart": "Viertklässler kennen Eis in Becher und Waffel und streiten bei Teams, Reihenfolgen und Codes darum, ob etwas „dasselbe“ ist. Handschlag, Rennen und Zahlenschloss aus dem Blatt kommen in ihrem Alltag vor.",
+   "zukunft": "Die Unterscheidung von Anordnen und Auswählen begleitet die Kombinatorik in den weiterführenden Schulen. Bei Zufallsversuchen mit zwei Würfeln hängt die Gewinnchance daran, ob 1 und 3 und 3 und 1 getrennt gezählt werden.",
+   "struktur": "Zählt die Reihenfolge, gibt es bei vier Sorten 4 · 3 Paare. Zählt sie nicht, fallen je zwei davon zusammen, also 6. Gleiche Kugeln lassen sich nicht vertauschen und durchbrechen deshalb das Verdoppeln.",
+   "zugang": "Zwei Kinder streiten, und beide haben gute Gründe. Die Klasse muss sich im Raum festlegen. Was fehlt, ist eine Angabe, die niemand genannt hat: worin das Eis liegt.",
+   "reduktion": "Gewählt werden zunächst zwei verschiedene aus vier Sorten, gleiche Kugeln kommen nur als Zusatz. Die Wörter Variation und Kombination werden nicht eingeführt, es heißt „Die Reihenfolge zählt“. Die Waffel wird so verstanden, dass oben und unten einen Unterschied machen.",
+   "methodik": "Die Paare bearbeiten Becher oder Waffel getrennt, damit beim Zusammenlegen ein Vergleich entsteht, den keines allein hat. Eigene Zettel werden dem fertigen Schema vorgezogen, weil man sie verschieben und nebeneinanderlegen kann. Erst nach dem Plakat kommt das Blatt mit neuen Situationen, sonst wäre der Tausch-Test eine leere Regel.",
+   "diff": "Alle finden Paare, prüfen auf Doppelte und entscheiden am Blatt. Die Basis arbeitet mit drei Sorten und legt beide Fälle selbst, Erweitert nimmt gleiche Kugeln und das Schloss mit doppelten Ziffern. Die Lehrkraft gibt drei Sorten, wenn ein Paar in früheren Aufgaben noch ungeordnet gesucht hat.",
+   "schwierig": "Becher-Paare legen beide Reihenfolgen: an zwei Zetteln mit den Papierkugeln im Becher schütteln. Waffel-Paare streichen Vertauschtes: fragen, welche Kugel man zuerst schleckt. Beim Handschlag werden 12 gezählt: zwei Kinder geben sich die Hand und prüfen, ob das zwei Handschläge sind."
+  }
  },
  "blaetter": [
   {
@@ -346,7 +594,8 @@
    "s": {
     "titel": "Zählt die Reihenfolge?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

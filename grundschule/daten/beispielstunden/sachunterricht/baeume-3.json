@@ -1,0 +1,533 @@
+{
+ "thema": "sachunterricht/baeume",
+ "titel": "Blind erkannt: Findest du deinen Baumstamm wieder?",
+ "kurz": "Die Kinder ertasten mit geschlossenen Augen einen Stamm, finden ihn wieder und bringen seine Rinde als Abdruck in die Galerie.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ausgewählte Baumstämme mit den Sinnen erkunden und an ihrer Rinde unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-3",
+    "t": "Laub- und Nadelbäume anhand ausgewählter Merkmale unterscheiden"
+   }
+  },
+  "kinderziel": "Heute finde ich meinen Baum mit den Händen wieder.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Befühlen von zwei Rindenstücken",
+     "mass": "mit mindestens einem passenden Wort",
+     "inhalt": "den Unterschied zwischen den beiden Stücken",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „glatt“ und „rau“ und den zwei Bildzeichen",
+     "erw": "mit eigenen weiteren Wörtern, zum Beispiel „rissig“ oder „schuppig“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Führen mit geschlossenen Augen",
+     "mass": "nur durch Tasten und Hinsehen",
+     "inhalt": "den eigenen Baumstamm",
+     "op": "wiederfinden"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "zwischen zwei sehr verschiedenen Stämmen",
+     "erw": "zwischen vier Stämmen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Führen des Partnerkindes",
+     "mass": "behutsam",
+     "inhalt": "die Regeln zum Gehen und Halten",
+     "op": "einhalten"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Führhaltung Hand in Hand",
+     "erw": "mit der Führhaltung Hand auf der Schulter und leisen Ansagen wie „Stopp“ und „Stufe“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Rindengalerie",
+     "mass": "mit einem Merkmal zum Fühlen oder Sehen",
+     "inhalt": "den eigenen Baum",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Meine Rinde ist …“ und Zeigen auf den Abdruck",
+     "erw": "als Rätsel, ohne auf den Abdruck oder das Foto zu zeigen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was steckt im Säckchen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt zwei Stoffsäckchen in die Mitte, in jedem ein Rindenstück vom Boden, eines glatt, eines rau. Wartet.\nLässt die Säckchen reihum gehen: „Nur fühlen, nicht schauen. Sag ein Wort.“\nLegt zu jedem Wort eines von zwei Bildzeichen: gerader Strich für „glatt“, Zackenlinie für „rau“.\nZieht die Stücke heraus: „Das ist Rinde, die Haut vom Baumstamm. Könnt ihr einen Baum an seiner Rinde wiedererkennen?“\nSagt das Ziel: „Heute findet ihr euren Baum mit den Händen wieder.“",
+    "kinder": "Fühlen in beiden Säckchen und sagen ein Wort, zum Beispiel „glatt“, „kratzig“, „hart“, „kalt“.\nZeigen beim Zuhören das Zeichen mit dem Finger in die Luft.\nVermuten: „Ja, weil die verschieden sind“ oder „Nein, die sehen alle gleich aus.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Stoffsäckchen, je ein Rindenstück (glatt, rau)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fühlzeichen"
+     }
+    ],
+    "kommentar": "Ohne Hinsehen richtet sich die ganze Aufmerksamkeit auf die Finger. Die Wörter, die hier gesammelt werden, braucht jedes Kind nachher am Stamm."
+   },
+   {
+    "phase": "Hinaus zu den Bäumen: So führen wir",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Geht mit der Klasse zu den vier markierten Stämmen. Zeigt auf die Startlinie.\nMacht mit einem Kind vor: Hand halten, kleine Schritte, „Stopp“ sagen, die Hände des Kindes an den Stamm legen.\nNennt drei Regeln und lässt sie nachsprechen: „Langsam gehen. Nie loslassen. Nichts vom Baum abreißen.“\nSagt: „Wer die Augen nicht schließen mag, schaut auf seine Füße.“",
+    "kinder": "Stellen sich paarweise an die Startlinie.\nSchauen beim Vormachen zu und sagen, was das führende Kind richtig macht.\nSprechen die drei Regeln mit den Fingern zählend nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Stämme mit Farbschnur (rot, blau, gelb, grün)"
+     },
+     {
+      "typ": "frei",
+      "name": "Seil als Startlinie"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Vier Stämme"
+     }
+    ],
+    "kommentar": "Einmal sehen wirkt bei Erstklässlern mehr als viele Worte. Die Wahl, auf die Füße zu schauen, nimmt ängstlichen Kindern den Druck."
+   },
+   {
+    "phase": "Blind zum Baum",
+    "min": 12,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt 12 Paare in zwei Wellen. Welle 1 spielt, Welle 2 sind Baumwächter: je drei Kinder stehen bei einem Stamm.\nFlüstert jedem führenden Kind eine Schnurfarbe zu, sodass sich die Paare auf alle vier Stämme verteilen.\nSagt: „Führt euer Kind zum Baum. Es fühlt. Führt es zurück. Augen auf: Welcher war es?“\nFragt am Stamm leise: „Was spürst du unter den Fingern?“\nRuft nach etwa 2,5 Minuten „Tausch!“, nach 5 Minuten wechseln die Wellen.",
+    "kinder": "Ein Kind führt, das andere schließt die Augen und fühlt mit beiden Händen.\nGehen zurück zur Startlinie, das Kind öffnet die Augen, zeigt auf einen Stamm und prüft durch Fühlen.\nTauschen die Rollen.\nBaumwächter stehen still neben ihrem Stamm, halten Zweige zur Seite und flüstern „richtig“ oder „fühl noch einmal“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Stämme mit Farbschnur"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Tücher als Augenbinden (freiwillig)"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Wiederfinden prüft, ob die Finger sich etwas gemerkt haben. Die Wächter geben dem wartenden Teil eine Aufgabe und halten die Wege frei.",
+    "auftrag": [
+     "5 Minuten je Welle",
+     "Führt euer Kind, lasst es fühlen, sucht den Baum wieder.",
+     "Zu zweit, die andere Welle passt am Baum auf.",
+     "Lehrkraft macht es vor, drei Regeln",
+     "Fertig, wenn jedes Kind einmal gefühlt und gefunden hat.",
+     "Noch einmal am Stamm fühlen",
+     "„Blind zum Baum“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wird zu einem von zwei sehr verschiedenen Stämmen geführt, glatt oder rissig. Geführt wird Hand in Hand."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht unter allen vier Stämmen. Geführt wird mit der Hand auf der Schulter und mit Ansagen wie „Stopp“ und „Stufe“."
+     }
+    ]
+   },
+   {
+    "phase": "Rindenabdruck: Mein Baum aufs Papier",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt: Papier an den Stamm, Wachsmalstift quer halten, fest reiben.\nSchickt jedes Kind zu dem Baum, den es wiedergefunden hat. Höchstens sechs Kinder je Stamm, sie stehen rundherum.\nKlebt auf jedes Blatt einen Punkt in der Farbe der Schnur und sagt den Baumnamen: „Deiner ist eine Birke.“\nFragt: „Sieht dein Abdruck so aus, wie es sich angefühlt hat?“\nSammelt am Ende die Blätter ein und zählt sie: Jedes Kind hat eines.",
+    "kinder": "Ein Kind hält das Papier, das andere reibt. Dann wird getauscht.\nSprechen den Baumnamen nach und suchen ihren Abdruck am Stamm wieder.\nSchnelle Paare reiben ein zweites Blatt an einem Stamm mit anderer Farbe und vergleichen.\nBringen ihre Blätter hinein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "30 Blätter Papier (A5)"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Wachsmalstifte ohne Papierhülle"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebepunkte rot, blau, gelb, grün"
+     }
+    ],
+    "kommentar": "Der Abdruck macht aus dem Gefühl etwas Sichtbares, das mit ins Zimmer kommt. Der Farbpunkt verbindet Blatt und Stamm, ohne dass jemand lesen muss.",
+    "auftrag": [
+     "10 Minuten",
+     "Reibe die Rinde deines Baums auf das Papier.",
+     "Zu zweit: halten und reiben",
+     "Die Lehrkraft zeigt es am Stamm",
+     "Fertig, wenn dein Blatt einen Abdruck und einen Farbpunkt hat.",
+     "Vergleiche Abdruck und Stamm",
+     "„Mein Rindenabdruck“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Reibt den eigenen Baum und zeigt am Stamm die Stelle."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Reibt zusätzlich einen Stamm mit anderer Farbe und sagt, welcher Abdruck mehr Linien hat."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unsere Rindengalerie",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die vier Fotos mit Farbpunkt in die Mitte. Jedes Kind legt seinen Abdruck zum Foto mit der gleichen Farbe.\nNennt zu jedem Foto den Baumnamen, alle sprechen ihn nach.\nFragt: „Was sieht oder fühlt man bei diesem Baum?“\nLässt drei bis vier Kinder ein Rätsel stellen.\nZeigt das Foto der Birke: „Kann man Weiß fühlen?“\nDaumenprobe: „Ich finde meinen Baum an der Rinde wieder.“",
+    "kinder": "Ordnen ihre Abdrücke zu den Fotos.\nSprechen die Namen nach.\nSagen einen Satz: „Meine Rinde ist rau.“ oder stellen ein Rätsel.\nSagen: „Weiß sieht man. Rau fühlt man.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Fotos der Stämme mit Farbpunkt"
+     },
+     {
+      "typ": "frei",
+      "name": "die Rindenabdrücke"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rätselkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fühlzeichen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rätsel"
+     }
+    ],
+    "kommentar": "In der Galerie liegen gleiche Muster nebeneinander. Die Frage zur weißen Rinde trennt Fühlen und Sehen und zeigt, warum man beide Sinne braucht.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt „Meine Rinde ist …“ und zeigt dazu das Fühlzeichen und den eigenen Abdruck."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Stellt mit der Rätselkarte ein Rätsel und beschreibt, ohne zu zeigen."
+     }
+    ]
+   }
+  ],
+  "material": "2 Stoffsäckchen mit je 1 Rindenstück vom Boden (glatt, rau)\n4 Farbschnüre (rot, blau, gelb, grün), 4 Fotos der Stämme, Seil\n12 Tücher als Augenbinden, Timer\n30 Blätter Papier A5, 12 Wachsmalstifte ohne Hülle, Klebepunkte in vier Farben, 2 Klemmbretter",
+  "notizen": "Plan B\n– Zeit knapp: Jedes Kind reibt nur einen Abdruck, die Rätsel entfallen.\n– Regen: Abdrücke entfallen, die Galerie wird mit den Fotos und den Rindenstücken besprochen.\n– Fehlt einer der Bäume: einen Stamm nehmen, der sich deutlich anders anfühlt.\nErwartete Ergebnisse\n– Glatt und rissig werden sicher unterschieden. Zwei raue Stämme werden leicht verwechselt.\n– Baumnamen werden nachgesprochen, aber nicht abgefragt.\nSicherheit\n– Niemand muss die Augen schließen.\n– Keine Rinde vom lebenden Baum lösen. Bei Raupennestern an Eichen einen anderen Baum nehmen.\n– Danach Hände waschen, an das Absuchen nach Zecken erinnern.\nOrganisation\n– Die Stämme höchstens etwa zehn Schritte von der Startlinie entfernt.",
+  "sachanalyse": "Rinde als Merkmal\n– Die Rotbuche hat eine glatte, silbergraue Rinde [[wf 17]]\n– An ihrer weißen Rinde lässt sich die Birke erkennen [[wf 15]]\n– Bei der Stieleiche ist die Rinde rissig [[wf 24–25]]\n– Die Rinde der Vogelkirsche ist quer gestreift [[wb 7–78]]\n– Die Buche hat nur eine dünne Rinde, die leicht Sonnenbrand bekommt [[wb 7–78]]\nDer Baum als Lebewesen\n– Ein Baum wächst jedes Jahr nicht nur in die Höhe, sondern auch in die Dicke [[wf 31]]\n– Auf einer alten Stieleiche und um sie herum finden über 1000 Tier- und Pflanzenarten Lebensraum [[wf 24–25]]\nWas Kinder mitbringen\n– Bäume halten Kinder seltener für lebendig als krautige Pflanzen [[schrenk18 89]]\n– Viele Kinder rechnen Bäume zunächst nicht zu den Pflanzen [[schrenk18 94]]\n– Kinder vergleichen den Baum gern mit dem Menschen, etwa Harz mit Tränen [[schrenk18 96]]",
+  "lernvoraussetzungen": "Die Kinder kennen Bäume aus der Umgebung und das Wort Baum. Baumarten kennen sie kaum. Zu zweit nach einfachen Regeln zu handeln, wird in dieser Stunde angeleitet. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einem Partnerkind vertrauen und es vorsichtig führen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Eigenschaftswörter wie hart und weich verwenden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "eine kurze Regel nachsprechen und befolgen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Bäume sehen gleich aus, die Stämme sind einfach braun."
+    },
+    {
+     "t": "Ein Baum ist nur an seinen Blättern zu erkennen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei sehr verschiedene Stämme für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Vier Stämme und Rätsel ohne Zeigen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter mit Bildzeichen statt Schrift",
+     "art": "sprache"
+    },
+    {
+     "t": "Gelände und Eichen vorher prüfen, Stämme markieren und fotografieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Befühlen von zwei Rindenstücken mit mindestens einem passenden Wort den Unterschied zwischen den beiden Stücken benennen.",
+   "Der Schüler kann nach dem Führen mit geschlossenen Augen nur durch Tasten und Hinsehen den eigenen Baumstamm wiederfinden.",
+   "Der Schüler kann beim Führen des Partnerkindes behutsam die Regeln zum Gehen und Halten einhalten.",
+   "Der Schüler kann an der Rindengalerie mit einem Merkmal zum Fühlen oder Sehen den eigenen Baum beschreiben."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fühlzeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "glatt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 32h48'/></svg>"
+     },
+     {
+      "v": "rau",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 40l8-18 9 20 9-22 9 22 9-20 8 16'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Langsam",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Festhalten",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Nichts abreißen",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rätselkarte: nicht zeigen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Rätsel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M26 58V18q0-7 6-7t6 7v20l12 3q6 2 5 9l-3 8M26 40l-9 4q-5 4 0 9l9 5'/><path d='M8 8l48 48' stroke-width='6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fühlzeichen zum Zeigen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "glatt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 32h48'/></svg>"
+     },
+     {
+      "v": "rau",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 40l8-18 9 20 9-22 9 22 9-20 8 16'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Rätsel und vier Stämme",
+    "art": "text",
+    "text": "Vier Stämme: am besten Birke (weiß), Buche (glatt, silbergrau), Eiche (rissig) und ein vierter, der sich deutlich anders anfühlt, zum Beispiel Linde oder Ahorn.\n\nRätsel, falls Kinder keines wissen:\n„Mein Baum ist weiß. Welcher ist es?“ (Birke)\n„Mein Baum ist glatt und grau.“ (Buche)\n„Mein Baum hat tiefe Ritzen.“ (Eiche)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wessen Abdruck ist das?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Legt die vier Fotos weit auseinander. Hält einen Abdruck hoch und verdeckt den Farbpunkt mit dem Daumen.\n„Zu welchem Baum gehört er? Stell dich dorthin und sag, was du siehst.“",
+   "kinder": "Gehen zum passenden Foto.\nSagen zum Beispiel: „Da sind lange Ritzen, wie bei der Eiche.“\nPrüfen am Farbpunkt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "4 Fotos der Stämme, 3 Rindenabdrücke"
+    }
+   ],
+   "kommentar": "Jetzt führt nur das Auge zum Baum, und das Merkmal muss ausgesprochen werden. Das lohnt sich, wenn die Galerie früh besprochen ist."
+  },
+  "dida": {
+   "exemplar": "An der Rinde lernen die Kinder, dass Lebewesen derselben Gruppe sich im Äußeren unterscheiden und dass man sie daran wiedererkennt. Dieses Vorgehen trägt später für Blätter, Früchte und Tiere: erst wahrnehmen, dann ein Merkmal benennen.",
+   "gegenwart": "Erstklässler lehnen sich an Stämme, verstecken sich dahinter und pulen an Rinde. Die Bäume auf dem Gelände kennen sie als Treffpunkte, meist ohne sie zu unterscheiden. Nach der Stunde gibt es dort „meinen Baum“.",
+   "zukunft": "Das Unterscheiden mit den Sinnen ist der Anfang des Bestimmens. In Klasse 2 kommen Blatt und Frucht als Merkmale dazu. Auch das behutsame Führen und das Vertrauen zu einem Partnerkind werden bei jedem Gang nach draußen gebraucht.",
+   "struktur": "Stamm und Rinde gehören zum Baum wie ein Kennzeichen. Rinde kann man fühlen und sehen. Manches, wie glatt oder rissig, geht mit beiden Sinnen, die Farbe nur mit den Augen. Wiedererkennen gelingt, wenn sich die Stämme in mindestens einem Merkmal unterscheiden.",
+   "zugang": "Ohne Augen wird aus einem bekannten Baum ein Rätsel. Die Aufgabe braucht weder Lesen noch Fachwörter, nur Hände. Ob man richtig liegt, sagt der Baum selbst, wenn man ihn noch einmal anfasst.",
+   "bildung": "Die Kinder erfahren, dass ein Baum ein einzelnes Lebewesen mit eigenem Aussehen ist und nicht nur Kulisse. Sie erleben, dass ihre Hände verlässlich etwas herausfinden und dass ein anderes Kind sie sicher führen kann.",
+   "reduktion": "Nur die Rinde zählt, und nur vier sehr verschiedene Stämme. Blätter, Wuchsform und der Aufbau der Rinde bleiben weg. „Jeder Baum hat seine Rinde“ ist vereinfacht: Junge und alte Bäume einer Art sehen verschieden aus, darum werden hier nur diese vier Stämme verglichen.",
+   "lernaufgabe": "„Finde den Baum wieder, den du mit geschlossenen Augen gefühlt hast.“ Die Aufgabe stellt ihre Frage selbst: Woran merke ich, dass er es ist? Das Kind muss sich ein Merkmal merken und es beim Prüfen gezielt suchen.",
+   "methodik": "Vor dem Gang werden Wörter am Säckchen gesammelt, damit draußen Sprache da ist. Geführt wird in zwei Wellen, weil vier Stämme nicht für zwölf Paare zugleich reichen und die Wartenden als Wächter gebraucht werden. Der Abdruck kommt nach dem Fühlen, sonst würden die Kinder nur ein Bild suchen.",
+   "diff": "Alle führen, fühlen und reiben. Basis: zwei sehr verschiedene Stämme, Fühlzeichen zum Zeigen, fester Satzanfang. Erweitert: vier Stämme, Ansagen beim Führen, Rätsel ohne Zeigen, zweiter Abdruck. Die Lehrkraft entscheidet am Säckchen: Wer kein Wort findet oder unsicher führt, beginnt mit zwei Stämmen.",
+   "schwierig": "Ein Kind will die Augen nicht schließen: auf die Füße schauen lassen, gefühlt wird dann mit den Händen hinter dem Rücken am Stamm. Kinder raten den Baum: vor der Antwort noch einmal fühlen lassen. Der Abdruck wird schwarz und zeigt nichts: Stift flacher halten und leichter reiben.",
+   "momente": "Beim Säckchen: Trifft das Wort etwas Fühlbares? Beim Wiederfinden: Geht das Kind gezielt zu einem Stamm und prüft es mit den Fingern? Beim Führen: Wartet es, bis das andere bereit ist? In der Galerie: Nennt es ein Merkmal oder nur die Farbe des Punktes?"
+  },
+  "vorher": [
+   {
+    "t": "Vier Stämme mit deutlich verschiedener Rinde auf ebenem Gelände wählen und mit geschlossenen Augen selbst prüfen",
+    "tage": 7
+   },
+   {
+    "t": "Gelände auf Stolperstellen, Äste in Augenhöhe, Scherben und Hundekot prüfen, Eichen auf Raupennester",
+    "tage": 7
+   },
+   {
+    "t": "Jeden Stamm fotografieren, Foto in A4 mit Farbpunkt drucken. Zwei Rindenstücke vom Boden sammeln",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken, Farbschnüre anbinden, Seil als Startlinie legen",
+    "tage": 0
+   }
+  ]
+ },
+ "blaetter": []
+}

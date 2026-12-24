@@ -1,0 +1,561 @@
+{
+ "thema": "werken/kleisterpapier-schoepfen",
+ "titel": "Erst gegen das Licht sichtbar: unser eigenes Wasserzeichen",
+ "kurz": "Die Kinder biegen ein Zeichen aus Draht, befestigen es auf dem Sieb, schöpfen ihr Blatt und erklären, warum das Zeichen hell erscheint.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "werken/papier-sorten"
+ ],
+ "plan": {
+  "grobziel": "Beim Schöpfen von Papier eigene Gestaltungsideen für ein Wasserzeichen umsetzen und seine Wirkung aus dem Aufbau des Siebs erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "im gestalterischen Prozess kreativ eigene Ideen umsetzen"
+   }
+  },
+  "kinderziel": "Heute mache ich ein Papier mit einem Zeichen, das man erst gegen das Licht sieht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "aus weichem Draht",
+     "mass": "höchstens 4 cm groß und ganz flach",
+     "inhalt": "ein eigenes Zeichen",
+     "op": "biegen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nach einer Vorlage mit Stern, Kreis oder Herz",
+     "erw": "als eigenen Anfangsbuchstaben oder eigenen Entwurf"
+    },
+    "daw": "planen"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Bütte",
+     "mass": "mit waagerecht gehaltenem Sieb",
+     "inhalt": "ein Blatt mit Wasserzeichen",
+     "op": "schöpfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe der Schrittkarte am Platz",
+     "erw": "und ein zweites Blatt ohne Hilfe"
+    },
+    "daw": "ausfuehren"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Bildkarten aus der Papiermühle",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Schritte der Papiermacher",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Karten: schöpfen, abtropfen, gautschen, pressen",
+     "erw": "mit allen sechs Karten und dem eigenen Ablauf daneben"
+    },
+    "daw": "planen"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am getrockneten Musterblatt und am eigenen Sieb",
+     "mass": "mit den Wörtern Draht, Fasern und dünn",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die Form des Drahtes im Blatt hell erscheint"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Wo der Draht liegt, …“",
+     "erw": "auch, warum das Zeichen von der Rückseite verkehrt herum erscheint"
+    },
+    "daw": "praesentieren"
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Geheimnis im Blatt",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Reicht ein geschöpftes Blatt herum, auf dem man kaum etwas sieht.\nHält es dann an das Fenster: Ein heller Stern erscheint. Wartet.\nFragt: „Der Stern ist nicht gemalt. Wie ist er hineingekommen?“\nSchreibt die Frage an und sammelt Vermutungen darunter.\nZeigt Draht und Sieb: „Heute baut ihr euer eigenes Zeichen.“",
+    "kinder": "Schauen das Blatt an und sagen: „Da ist nichts.“\nRufen am Fenster: „Ein Stern!“\nVermuten: „Gedrückt“, „Draht“, „Da ist weniger Papier.“\nBefühlen das Blatt und das Sieb.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 getrocknetes Musterblatt mit Stern, 1 Sieb mit Drahtstern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Zeichen erscheint erst am Fenster. Diese Überraschung wirft die Frage nach der Ursache auf."
+   },
+   {
+    "phase": "Zeichen entwerfen und biegen",
+    "min": 15,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Kind ein Drahtstück von 25 cm und Papier.\nSagt: „Zeichne mit dem Lineal ein Quadrat, 4 Zentimeter lang und breit. Dein Zeichen muss hineinpassen.“\nMacht vor: Draht auf der Zeichnung entlang biegen, Enden zu kleinen Ösen umlegen.\nPrüft mit den Kindern: „Liegt alles flach auf dem Tisch? Steht keine Spitze hoch?“\nHilft beim Entwirren enger Formen.",
+    "kinder": "Messen und zeichnen das Quadrat.\nZeichnen die Form hinein.\nBiegen den Draht darauf nach.\nLegen die Enden zu Ösen um.\nLassen das Partnerkind mit dem Finger prüfen, ob etwas pikst.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Drahtstücke (25 cm), 4 Zangen, Lineale, Bleistifte, Papier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Formvorlagen im 4-cm-Quadrat"
+     }
+    ],
+    "kommentar": "Die Größe ist begrenzt, damit die Form gut ins Blatt passt. Ein flacher Draht verletzt weder Kind noch Filz.",
+    "auftrag": [
+     "15 Minuten",
+     "Entwirf ein Zeichen und biege es aus Draht.",
+     "Jedes Kind für sich, Prüfen mit dem Partnerkind",
+     "Formvorlagen, Ösen-Muster",
+     "Fertig, wenn der Draht flach liegt und nichts pikst.",
+     "Partnerkind streicht über den Draht",
+     "Drahtzeichen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine vorgezeichnete Form nachbiegen: Stern, Kreis oder Herz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Den Anfangsbuchstaben oder eine eigene Form entwerfen. Vorher überlegen, ob sie überall zusammenhängt."
+     }
+    ]
+   },
+   {
+    "phase": "Vormachen am Sieb",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bindet ein Zeichen mit zwei kurzen Fäden auf das Sieb.\nSetzt den Deckel auf, taucht das Sieb in die Bütte, hebt es waagerecht heraus und lässt abtropfen.\nNimmt den Deckel ab, stürzt das Sieb auf den feuchten Filz (Gautschen) und hebt es an.\nBenennt jeden Schritt laut.\nFragt: „Was passiert, wenn ich das Sieb schräg herausziehe?“",
+    "kinder": "Schauen zu und sprechen die Wörter Bütte, Deckel, gautschen nach.\nVermuten: „Dann wird eine Seite dick und eine dünn.“\nStellen Rückfragen zum Festbinden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Bütte mit dünnem Faserbrei, Sieb mit Deckel, Filz, 2 Fäden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schrittkarten Schöpfen"
+     }
+    ],
+    "kommentar": "Ein vollständiger Durchgang mit allen Fachwörtern erspart an sechs Bütten viele Nachfragen."
+   },
+   {
+    "phase": "Werkstatt: Jedem sein Blatt",
+    "min": 38,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt sechs Vierergruppen ein. Jede hat eine Bütte und zwei Siebe.\nRegelt: „Während zwei schöpfen, binden zwei ihr Zeichen auf. Wer wartet, ordnet die Papiermühlen-Karten.“\nHilft beim Gautschen und legt Filz und Pressbrett bereit.\nStreut bei Bedarf Fasern nach und rührt um.\nLässt jedes Blatt mit einem Namenszettel auf den Filz legen.",
+    "kinder": "Binden das Zeichen auf, schöpfen, lassen abtropfen, gautschen und lösen das Zeichen wieder ab.\nWechseln sich am Sieb ab.\nOrdnen die Karten und lesen sie sich vor.\nSchöpfen ein zweites Blatt, wenn alle eines haben.\nPressen den Stapel mit dem Brett.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: 1 Wanne, 2 Siebe mit Deckel, Filze, Pressbrett, Bindfäden, Namenszettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schrittkarten Schöpfen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bildfolge Papiermühle"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zwei Siebe je Wanne halten die Wartezeit kurz. Die Kartenaufgabe verbindet den eigenen Ablauf mit dem alten Handwerk.",
+    "auftrag": [
+     "38 Minuten",
+     "Binde dein Zeichen auf und schöpfe dein Blatt.",
+     "Vierergruppe, zwei schöpfen, zwei binden auf",
+     "Schrittkarten, Lehrkraft beim Gautschen",
+     "Fertig, wenn jedes Kind ein Blatt auf dem Filz hat.",
+     "Gruppe zählt ihre Blätter mit Namenszettel",
+     "Blatt mit Wasserzeichen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit der Schrittkarte am Platz arbeiten und beim Gautschen zu zweit halten. Danach vier Karten ordnen: schöpfen, abtropfen, gautschen, pressen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ohne Karte schöpfen, ein zweites Blatt machen und alle sechs Karten ordnen. Vermutung aufschreiben, von welcher Seite der Buchstabe richtig zu lesen sein wird."
+     }
+    ]
+   },
+   {
+    "phase": "Aufräumen und auslegen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Vergibt Ämter: Siebe spülen, Filze mit Blättern flach auf Zeitung legen, Tische wischen.\nSagt: „Der Brei kommt nicht in den Abfluss. Wir gießen ihn durch ein Sieb.“",
+    "kinder": "Spülen, legen die Blätter aus, wischen.\nTragen die Wannen zu zweit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zeitung, Lappen, 1 grobes Küchensieb für die Reste"
+     }
+    ],
+    "kommentar": "Breireste verstopfen Abflüsse. Das Aussieben ist Teil verantwortlichen Arbeitens."
+   },
+   {
+    "phase": "Reflexion: Wo der Draht lag",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal das Musterblatt am Fenster und daneben das Sieb mit Stern.\nFragt: „Warum ist es genau dort hell?“\nHört Erklärungen und fragt nach: „Was liegt an dieser Stelle weniger?“\nLässt ein Paar die Mühlenkarten in Reihe legen.\nTeilt Zettel aus: „Erkläre in zwei Sätzen, warum man dein Zeichen sieht.“",
+    "kinder": "Vergleichen Blatt und Sieb.\nErklären: „Auf dem Draht bleiben weniger Fasern liegen. Dort ist das Papier dünn und lässt mehr Licht durch.“\nLegen die Karten.\nSchreiben zwei Sätze.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Musterblatt, Sieb mit Drahtstern, 24 Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bildfolge Papiermühle"
+     }
+    ],
+    "kommentar": "Die eigenen Sätze zeigen, ob Ursache und Wirkung verbunden werden. Das eigene Blatt wird trocken am Fenster geprüft."
+   }
+  ],
+  "material": "Je Kind: 25 cm weicher Basteldraht (etwa 1 mm), Lineal, 1 Zettel\nJe Gruppe (6): Wanne mit dünnem Faserbrei, 2 Schöpfrahmen mit Sieb und Deckel (etwa A5), 8 feuchte Filze oder Tücher, 2 Pressbretter, 8 Fäden, Zeitung\nLehrkraft: Altpapier zum Einweichen (zum Beispiel Kopierpapier), Mixer, 4 Zangen, Musterblatt mit Drahtstern, grobes Küchensieb, Lappen, 36 Stücke Butterbrotpapier",
+  "notizen": "Plan B\n– Reißt das Blatt am Draht: mehr Brei in die Wanne, Draht flacher drücken.\n– Zeit knapp: kein zweites Blatt, die Bildfolge erst in der Reflexion gemeinsam legen.\nErwartete Ergebnisse\n– Von der Seite, die am Sieb lag, ist ein Buchstabe seitenverkehrt, von der anderen Seite richtig herum.\nAm nächsten Tag\n– Trockene Blätter ans Fenster halten, umdrehen und die Vermutung prüfen (10 Minuten).\nSicherheit\n– Drahtenden zu Ösen biegen. Den Mixer bedienen nur Erwachsene, weit weg vom Wasser. Verschüttetes Wasser sofort wischen.\nOrganisation\n– Der Brei kommt nicht in den Abfluss.",
+  "sachanalyse": "So arbeiteten die Papiermacher\n– Die Fasern schwimmen in viel Wasser in einem Bottich, der Bütte heißt [[dmpapier]]\n– Die Form ist ein Holzrahmen mit Metallsieb, mit dem Fasern und Wasser geschöpft werden [[dmpapier]]\n– Ein Deckel, der auf der Form liegt, hält den Brei am Rand [[dmpapier]]\n– Durch das Sieb fließt das Wasser ab, die Fasern bleiben als Blatt zurück [[dmpapier]]\n– Gautschen heißt, das Blatt auf feuchten Filz zu drücken, danach wird der Stapel gepresst [[dmpapier]]\nWerkstoff und Nutzen\n– Schöpfen von Papier ist Recycling [[lpwe26 10]]\n– Rohstoff für Papier ist vor allem Holz, außerdem wird Altpapier verwendet [[guvpap]]\n– Mit jedem Recycling werden die Fasern kürzer [[lwfpap]]",
+  "lernvoraussetzungen": "Die Kinder haben Papier aus dem Alltag in der Hand und wissen, dass man Altpapier wiederverwerten kann. Sie lesen kurze Texte und arbeiten in der Gruppe nach Schritten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Arbeitsschritte in der Reihenfolge ausführen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "mit Draht und Zange vorsichtig umgehen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Wörter wie Faser, Sieb und Filz verstehen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Zeichen wird nach dem Schöpfen in das nasse Blatt gedrückt."
+    },
+    {
+     "t": "Am Draht ist mehr Papier, darum sieht man ihn."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorlagen und Schrittkarten für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Entwürfe, zweites Blatt und Seitenfrage für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter beim Vormachen nennen und anschreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Brei, Siebe und ein getrocknetes Musterblatt vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können aus weichem Draht höchstens 4 cm groß und ganz flach ein eigenes Zeichen biegen.",
+   "Die Schülerinnen und Schüler können an der Bütte mit waagerecht gehaltenem Sieb ein Blatt mit Wasserzeichen schöpfen.",
+   "Die Schülerinnen und Schüler können mit den Bildkarten aus der Papiermühle in der richtigen Reihenfolge die Schritte der Papiermacher ordnen.",
+   "Die Schülerinnen und Schüler können am getrockneten Musterblatt und am eigenen Sieb mit den Wörtern Draht, Fasern und dünn erklären, warum die Form des Drahtes im Blatt hell erscheint."
+  ],
+  "vorher": [
+   {
+    "t": "12 Schöpfrahmen mit Deckel (etwa A5) beschaffen oder aus Bilderrahmen und Fliegengitter bauen",
+    "tage": 14
+   },
+   {
+    "t": "Ein Musterblatt mit Drahtstern schöpfen und trocknen: Gegen das Fenster muss der Stern deutlich heller sein. Sonst dünneren Brei oder dickeren Draht nehmen.",
+    "tage": 7
+   },
+   {
+    "t": "Altpapier in Stücke reißen und über Nacht einweichen",
+    "tage": 1
+   },
+   {
+    "t": "Brei pürieren, dünn in 6 Wannen verteilen, Filze anfeuchten, Karten drucken",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Warum sieht man das Zeichen erst am Fenster?\n\nDraht auf dem Sieb → dort bleiben weniger Fasern → das Papier ist dort dünn → mehr Licht kommt durch"
+   },
+   {
+    "id": "k2",
+    "name": "Formvorlagen im 4-cm-Quadrat",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Stern",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='6' width='52' height='52' stroke-dasharray='4 4' stroke-width='2'/><path d='M32 12l5 14h15l-12 9 5 15-13-9-13 9 5-15-12-9h15z'/></svg>"
+     },
+     {
+      "v": "Kreis",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='6' width='52' height='52' stroke-dasharray='4 4' stroke-width='2'/><circle cx='32' cy='32' r='20'/></svg>"
+     },
+     {
+      "v": "Herz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='6' width='52' height='52' stroke-dasharray='4 4' stroke-width='2'/><path d='M32 52C8 36 10 14 22 14c6 0 10 6 10 10c0-4 4-10 10-10c12 0 14 22-10 38z'/></svg>"
+     },
+     {
+      "v": "Eigenes Zeichen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='6' width='52' height='52' stroke-dasharray='4 4' stroke-width='2'/><path d='M20 48l24-24 6-8-8 6-24 24-4 6z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Schrittkarten Schöpfen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Zeichen aufbinden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 14h48v36H8zM32 20l4 9h9l-7 6 3 9-9-5-9 5 3-9-7-6h9zM14 14v8M50 42v8'/></svg>"
+     },
+     {
+      "v": "2 Deckel auf, eintauchen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 12h44v28H10zM18 12v28M26 12v28M34 12v28M42 12v28M6 48q7-5 13 0t13 0 13 0 13 0'/></svg>"
+     },
+     {
+      "v": "3 Waagerecht heben, abtropfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 12h48v10H8zM16 12v10M24 12v10M32 12v10M40 12v10M48 12v10M18 30q6 8 0 11q-6-3 0-11zM32 42q6 8 0 11q-6-3 0-11zM46 30q6 8 0 11q-6-3 0-11z'/></svg>"
+     },
+     {
+      "v": "4 Deckel ab, gautschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 48h48v10H8zM16 34h32v12H16zM22 34v12M32 34v12M42 34v12M32 8v18M24 20l8 8 8-8'/></svg>"
+     },
+     {
+      "v": "5 Sieb ab, Zeichen lösen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 44h44v14H10zM14 22h36v12H14zM32 16V6M26 10l6-6 6 6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Bildfolge Papiermühle",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Fasern schwimmen in der Bütte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 24l5 32h38l5-32zM12 34q7-4 13 0t13 0 13 0M20 44h6M34 49h6M40 41h5'/></svg>"
+     },
+     {
+      "v": "Schöpfen mit der Form",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 12h44v28H10zM18 12v28M26 12v28M34 12v28M42 12v28M6 48q7-5 13 0t13 0 13 0 13 0'/></svg>"
+     },
+     {
+      "v": "Der Deckel hält den Brei",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 14h48v16H8zM15 18h34v8H15zM8 42h48v16H8zM16 42v16M24 42v16M32 42v16M40 42v16M48 42v16M32 31v8M28 35l4 4 4-4'/></svg>"
+     },
+     {
+      "v": "Abtropfen: Wasser läuft ab",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 12h48v10H8zM16 12v10M24 12v10M32 12v10M40 12v10M48 12v10M18 30q6 8 0 11q-6-3 0-11zM32 42q6 8 0 11q-6-3 0-11zM46 30q6 8 0 11q-6-3 0-11z'/></svg>"
+     },
+     {
+      "v": "Gautschen auf den Filz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 48h48v10H8zM16 34h32v12H16zM22 34v12M32 34v12M42 34v12M32 8v18M24 20l8 8 8-8'/></svg>"
+     },
+     {
+      "v": "Den Stapel pressen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 24h48v8H8zM8 44h48v8H8zM12 36h40M12 40h40M22 6v14M18 16l4 5 4-5M42 6v14M38 16l4 5 4-5'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine, zwei, drei Lagen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt je Paar drei gleiche Stücke Butterbrotpapier: „Haltet eine Lage, zwei Lagen und drei Lagen nebeneinander ans Fenster. Was seht ihr?“\nFragt: „Was hat das mit eurem Wasserzeichen zu tun?“",
+   "kinder": "Halten die Stücke ans Fenster und ordnen sie von hell nach dunkel.\nSagen: „Je mehr Papier, desto weniger Licht kommt durch. Am Draht ist weniger, darum ist es dort hell.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 3 Stücke Butterbrotpapier (etwa 10 × 10 cm)"
+    }
+   ],
+   "kommentar": "Lohnt sich, weil das eigene Blatt noch nass ist. Die Kinder prüfen die entscheidende Beziehung zwischen Dicke und Helligkeit sofort mit eigenen Augen."
+  },
+  "dida": {
+   "exemplar": "Am Wasserzeichen wird sichtbar, dass sich eine Wirkung aus dem Bau eines Werkzeugs erklären lässt: Was auf dem Sieb liegt, verändert das Blatt, das darauf entsteht. Dieses Denken von der Vorrichtung zum Ergebnis steht für viele Fertigungsverfahren.",
+   "gegenwart": "Zeichen in Papier begegnen Drittklässlerinnen und Drittklässlern auf Geldscheinen und Urkunden, meist ohne dass sie je danach geschaut haben. Eigene Erkennungszeichen wie Initialen, Sterne oder Vereinssymbole beschäftigen sie ohnehin.",
+   "zukunft": "Wer erklärt hat, warum eine dünne Stelle hell erscheint, kann später Lichtdurchlässigkeit als Werkstoffeigenschaft prüfen und Papiersorten begründet unterscheiden. Das Biegen nach einer Zeichnung bereitet das Arbeiten nach Skizze mit Maßangabe vor.",
+   "struktur": "Der Draht liegt erhöht auf dem Sieb, darüber bleibt beim Ablaufen weniger Faserbrei liegen, das Blatt wird dort dünner und lässt mehr Licht durch. Form und Flachheit des Drahtes bestimmen, wie klar das Zeichen erscheint. Die Blickseite bestimmt, ob es seitenrichtig oder verkehrt ist.",
+   "zugang": "Ein Blatt, auf dem scheinbar nichts ist, zeigt am Fenster plötzlich einen Stern. Dass er weder gemalt noch geprägt aussieht, reizt zur Erklärung. Mit dem Sieb in der Hand können die Kinder den Draht als Ursache entdecken, bevor sie ihr eigenes Zeichen biegen.",
+   "reduktion": "Gearbeitet wird mit einem kleinen Drahtzeichen auf einem Sieb. Schattenwasserzeichen mit verschiedenen Grautönen und die Fertigung in der Papierfabrik bleiben weg. „Weniger Fasern, dünner, heller“ ist die vereinfachte Kette, die für das Drahtzeichen zutrifft und am Blatt geprüft werden kann.",
+   "methodik": "Das Staunen kommt vor dem Bauen, damit die Kinder beim Biegen schon wissen, wofür Größe und flacher Draht wichtig sind. Ein Durchgang wird ganz vorgemacht, weil Deckel, Abtropfen und Gautschen in einer festen Folge stehen. Die Papiermühlen-Karten füllen die Wartezeit am Sieb mit Stoff zur Sache.",
+   "diff": "Alle biegen ein Zeichen, schöpfen ein Blatt und erklären es schriftlich oder mit Satzanfang. Basis: Formvorlage, Schrittkarten, vier Mühlenkarten. Erweitert: eigener Buchstabe, zweites Blatt ohne Karten, sechs Mühlenkarten und Vermutung zur Blickseite. Wessen Draht beim Partnercheck flach liegt und nicht zusammenhängt, bekommt Hilfe vor dem Aufbinden.",
+   "schwierig": "Der Draht verbiegt sich oder steht hoch: auf dem Tisch mit dem Daumen flach drücken lassen. Das Zeichen rutscht auf dem Sieb: an zwei Stellen mit Faden festbinden. Kinder erklären, am Draht sei mehr Papier: Musterblatt ans Fenster halten und fragen, ob mehr Lagen heller oder dunkler sind."
+  }
+ },
+ "blaetter": []
+}

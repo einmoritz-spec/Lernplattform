@@ -1,0 +1,591 @@
+{
+ "thema": "mathe/schriftliche-division",
+ "titel": "Wie oft passt die 5? Rückwärtsspringen bis zur Null",
+ "kurz": "Die Kinder springen auf großen Zahlenstrahlen rückwärts, zählen, wie oft eine Zahl passt, und zeichnen die Sprünge als Bögen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "mathe/division"
+ ],
+ "plan": {
+  "grobziel": "Aufteilen als wiederholtes Zurückspringen am Zahlenstrahl deuten und mit Malaufgaben prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Zusammenhänge zwischen den Operationen beim Rechnen erkennen und nutzen (z. B. Tausch- oder Umkehraufgaben)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute springe ich rückwärts und finde, wie oft eine Zahl passt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Zahlenstrahl auf dem Boden",
+     "mass": "in gleich großen Sprüngen",
+     "inhalt": "von der großen Zahl bis zur Null zurück",
+     "op": "springen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "in Zweier- und Fünfersprüngen bis 20",
+     "erw": "mit einem Riesensprung aus zehn Dreiern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus den gezählten Sprüngen",
+     "mass": "mit dem Satz „Die … passt … mal“",
+     "inhalt": "die Geteiltaufgabe",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf die Sprungsteine",
+     "erw": "mit dem Vergleich mit der Malaufgabe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der passenden Malaufgabe",
+     "mass": "selbstständig",
+     "inhalt": "jedes Ergebnis",
+     "op": "überprüfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Einmaleins-Reihe auf dem Streifen",
+     "erw": "auch bei Aufgaben, die nicht aufgehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Springen der Aufgabe 38 geteilt durch 5",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum man am Ende nicht mehr springen darf"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen der übrigen drei Felder",
+     "erw": "mit dem Vergleich zu 40 geteilt durch 5"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wie viele Sprünge bis zur Null?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt ein Kind auf die 20 eines Strahls von 0 bis 40.\nFragt: „Sie springt immer 4 Felder zurück. Wie oft muss sie springen, bis sie bei 0 ist? Zeigt eine Zahl mit den Fingern.“\nLässt springen, legt an jedem Landeplatz einen Stein und zählt laut.\nSagt: „Man schreibt 20 : 4 = 5 und spricht: Die 4 passt 5-mal in die 20.“\nZiel: „Heute finden wir durch Rückwärtsspringen, wie oft eine Zahl passt.“",
+    "kinder": "Schätzen mit den Fingern.\nZählen die Sprünge mit: „Eins, zwei, drei, vier, fünf.“\nSehen fünf Steine auf 16, 12, 8, 4, 0.\nSprechen den Satz nach und ergänzen: „Weil fünf Vierer 20 sind.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Zahlenstrahl 0 bis 40 aus Kreide oder Klebeband, Felder 15 cm, 5 Steine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Sprungkarten"
+     }
+    ],
+    "kommentar": "Das Schätzen macht neugierig auf das Zählen. Die Steine bleiben als Bild der Sprünge liegen, sodass die Fünf sichtbar und nicht nur gehört ist."
+   },
+   {
+    "phase": "Sprungtrainer auf dem Schulhof",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Teilt 8 Dreiergruppen auf 4 Strahle: Je Strahl wechseln sich zwei Gruppen ab.\nZeigt die Rollen: Springer, Steinleger, Rufer, der die Sprünge zählt und am Ende den Satz sagt.\nSagt: „Nach jeder Aufgabe wechseln die Rollen, die andere Gruppe prüft mit Mal.“\nFragt an den Strahlen: „Wie viele Steine liegen? Was bedeutet das für die Geteiltaufgabe?“",
+    "kinder": "Ziehen eine Sprungkarte, der Springer stellt sich auf die große Zahl.\nSpringen oder machen große Schritte zurück, der Steinleger markiert jede Landung.\nDer Rufer sagt: „Die 5 passt 7-mal in die 35, 35 : 5 = 7.“\nDie wartende Gruppe sagt die Malaufgabe: „7 · 5 = 35.“\nSammeln die Steine wieder ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Zahlenstrahle 0 bis 40, je Strahl 10 Steine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Sprungkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Einmaleins-Streifen"
+     }
+    ],
+    "kommentar": "Jedes Kind hat eine Aufgabe und eine wartende Gruppe prüft. So entsteht zu jeder Sprungfolge gleich die Umkehraufgabe.",
+    "auftrag": [
+     "14 Minuten",
+     "Springt von der Zahl auf der Karte rückwärts bis 0 und zählt.",
+     "Zu dritt, zwei Gruppen je Strahl",
+     "Einmaleins-Streifen, Kinder der anderen Gruppe",
+     "Fertig nach den vier Karten.",
+     "Die andere Gruppe nennt die Malaufgabe.",
+     "Sprungtrainer"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt die Karten mit Stern: 12 : 2, 20 : 5, 16 : 2, 15 : 5. Der Einmaleins-Streifen der Zweier und Fünfer liegt am Strahl."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nimmt die Karten mit zwei Sternen und löst 39 : 3: erst ein Riesensprung aus zehn Dreiern, dann einzelne."
+     }
+    ]
+   },
+   {
+    "phase": "Überraschung: 38 : 5",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt ein Kind auf die 38: „Springe in Fünfern. Wo landest du, und darfst du noch springen?“\nLässt erst zu zweit flüstern, dann springen.\nStellt die Steine hin und fragt: „Wie viele Felder sind noch übrig? Warum nicht noch ein Sprung?“\nFragt: „Von welcher Zahl wäre man genau auf 0 gekommen?“",
+    "kinder": "Vermuten: „Bei 3“ oder „Bei 0“.\nZählen 7 Sprünge und stehen auf der 3.\nSagen: „Für 5 braucht man 5 Felder, es sind nur noch 3.“\nNennen 35 oder 40.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Zahlenstrahl, 7 Steine"
+     }
+    ],
+    "kommentar": "Die Aufgabe bricht die Erwartung, immer bei 0 anzukommen. Der Vergleich mit 35 und 40 macht deutlich, dass das Übrige kleiner als der Sprung ist."
+   },
+   {
+    "phase": "Am Platz: Sprünge als Bögen",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Zeigt am Tafelbild, wie ein Sprung als Bogen aussieht.\nSagt: „Malt Bögen, zählt sie und prüft mit Mal.“\nSetzt sich zu Kindern, die Felder statt Sprünge zählen: „Wo ist dein Bogen zu Ende?“",
+    "kinder": "Zeichnen von rechts nach links Bögen auf den Zahlenstrahl.\nZählen die Bögen und schreiben die Rechnung.\nVergleichen mit dem Partnerkind und rechnen die Malaufgabe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Einmaleins-Streifen"
+     }
+    ],
+    "kommentar": "Der Bogen ist die gezeichnete Form des Sprungs. Die Kinder wechseln vom Körper zum Bild und behalten dieselbe Frage: Wie oft passt es?",
+    "auftrag": [
+     "10 Minuten",
+     "Male Bögen, zähle sie und prüfe mit der Malaufgabe.",
+     "Erst allein, dann mit dem Partnerkind",
+     "Bogen an der Tafel, Einmaleins-Streifen",
+     "Fertig nach Aufgabe 1 und 2",
+     "Partnerkind rechnet die Malaufgabe.",
+     "Blatt „Sprungkarte“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Löst Aufgabe 1 und 2, darf den Einmaleins-Streifen neben den Strahl legen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst alle Aufgaben bis zum Riesensprung und erfindet eine eigene Sprungaufgabe mit Rest."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Passt oder bleibt übrig?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Exit-Ticket",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt drei Aufgaben an der Tafel: 24 : 3, 25 : 3, 30 : 3.\nFragt: „Bei welcher landet man nicht auf der 0? Woran seht ihr das?“\nSammelt Sätze: „Die 3 passt … mal, weil …“\nLässt auf einen Zettel schreiben: 15 : 5 = __. Dann Daumenprobe: „Ich kann erklären, was die Bögen bedeuten.“",
+    "kinder": "Prüfen an der Dreierreihe: 24 und 30 sind dabei, 25 nicht.\nSagen: „Die 3 passt 8-mal in die 25, 1 bleibt übrig.“\nSchreiben 3 auf den Zettel und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die drei Aufgaben lassen sich im Kopf entscheiden. Wer die Reihe nutzt, hat den Sprung als Vielfaches verstanden."
+   }
+  ],
+  "material": "4 Zahlenstrahle 0 bis 40 (Kreide oder Kreppband, je 6 m, Felder 15 cm, Zahlen groß daneben)\n40 flache Steine oder Bierdeckel als Sprungmarken\nJe Kind: Blatt „Sprungkarte“, Bleistift",
+  "notizen": "Plan B\n– Regen: Strahle im Flur oder in der Turnhalle kleben; notfalls zwei Strahle und Gruppen zu sechst.\n– Sprung von 5 Feldern zu weit: große Schritte statt Sprünge.\nErwartete Ergebnisse\n– 20 : 4 = 5, 35 : 5 = 7, 24 : 3 = 8, 18 : 2 = 9, 30 : 5 = 6, 38 : 5: 7 Sprünge, 3 übrig.\n– Basis: 12 : 2 = 6, 20 : 5 = 4, 16 : 2 = 8, 15 : 5 = 3. Erweitert: 39 : 3 = 13, 36 : 4 = 9.\nSicherheit\n– Nur auf trockenem, ebenem Boden springen, Schuhe zu. Steine flach legen, nicht werfen. Kein Drängeln an den Strahlen.\nOrganisation\n– Draußen vorher Treffpunkt und Zeichen zum Zurückkommen vereinbaren.",
+  "sachanalyse": "Teilen als Passen\n– Beim Aufteilen ist die Größe der Gruppe bekannt, gesucht wird, wie viele Gruppen entstehen [[pkarsv 24]]\n– Kinder sprechen dabei in Gruppensprache, zum Beispiel „Drei Fünfer passen in die 15“ [[pkaw100dv]]\n– 24 : 8 lässt sich als wiederholtes Abziehen lösen, bis die Null erreicht ist: 24 − 8 − 8 − 8 [[pka1d1 1]]\nVom Springen zum Rechnen\n– Mit der Umkehraufgabe lässt sich prüfen, ob das Ergebnis stimmt: 3 · 8 = 24 [[pka1d1 1]]\n– Wiederholtes Abziehen ist bei großen Zahlen mühsam und fehleranfällig, darum sollen später geschicktere Wege folgen [[pka1d1 1]]\nSpäter im Verfahren\n– Auch beim schriftlichen Teilen wird an jeder Stelle gefragt, welches größte Vielfache noch passt [[pkbsr 6]]\n– Eine Liste der Vielfachen, etwa 7, 14, 21, hilft beim ersten Zugang [[pkemhdiv2 3]]\n– Am Ende kann ein Rest bleiben, der nicht mehr durch den Teiler teilbar ist und eigens notiert wird [[pkemhdivw]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Zahlenstrahl bis 40, das Rückwärtszählen in Schritten und die Einmaleinsreihen von 2, 3 und 5 in Teilen. Geteiltaufgaben sind noch neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "am Zahlenstrahl vorwärts und rückwärts in Schritten zählen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Reihen von 2 und 5 nennen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in Rollen arbeiten und sich abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Felder statt der Sprünge werden gezählt."
+    },
+    {
+     "t": "Am Ende muss man immer bei 0 ankommen.",
+     "b": [
+      "pka1d1",
+      "1"
+     ]
+    },
+    {
+     "t": "Der erste Stein liegt schon auf der Startzahl und wird mitgezählt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Karten mit Stern und Einmaleins-Streifen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Riesensprünge und eigene Aufgaben für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satz „Die … passt … mal“ als Sprechmuster",
+     "art": "sprache"
+    },
+    {
+     "t": "Strahle vorher zeichnen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Schulhof oder Flur als Sprungfläche klären, Kreide oder Kreppband besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Sprungkarten und Blatt drucken, Steine sammeln",
+    "tage": 1
+   },
+   {
+    "t": "Vier Strahle von 0 bis 40 mit 15-cm-Feldern aufmalen und eine Probesprungfolge testen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Sprungkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "35 : 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "24 : 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "18 : 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "30 : 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "★\n12 : 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "★\n20 : 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "★\n16 : 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "★\n15 : 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "★★\n39 : 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "★★\n36 : 4",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie oft passt die Zahl?\n\n20 : 4 = 5, denn 5 · 4 = 20.\nSprünge: 20, 16, 12, 8, 4, 0\n\n38 : 5: 7 Sprünge, 3 bleiben übrig.\n\nReflexion: 24 : 3 = 8 ; 25 : 3: 8 Sprünge, 1 bleibt übrig ; 30 : 3 = 10"
+   },
+   {
+    "id": "k3",
+    "name": "Einmaleins-Streifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Zweier: 2 4 6 8 10 12 14 16 18 20",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dreier: 3 6 9 12 15 18 21 24 27 30",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vierer: 4 8 12 16 20 24 28 32 36 40",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fünfer: 5 10 15 20 25 30 35 40",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Sprungrätsel",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Denkt euch eine Aufgabe aus: Sagt nur den Sprung und die Zahl der Sprünge. Das Partnerkind findet die große Zahl.“",
+   "kinder": "Sagen zum Beispiel: „Dreier, 6 Sprünge.“ Das Partnerkind nennt 18 und prüft am Zahlenstrahl auf dem Blatt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "das Blatt „Sprungkarte“"
+    }
+   ],
+   "kommentar": "Die Umkehrung zeigt, dass Malnehmen und Teilen zusammengehören. Lohnt sich für Paare, die früh fertig sind."
+  },
+  "dida": {
+   "gegenwart": "Rückwärts hüpfen kennen die Zweitklässler von Treppen und Hüpfspielen. Die Frage, wie oft etwas passt, stellen sie, wenn sie Gruppen für ein Spiel bilden oder Stifte in Fächer legen, rechnen sie aber noch nicht.",
+   "zukunft": "Wie oft passt die Fünf ist die Frage, die später beim Teilen mit Rest und beim schriftlichen Verfahren an jeder Stelle neu gestellt wird. Der Riesensprung ist der Anfang des Rechnens mit Zehnern und Teilergebnissen.",
+   "struktur": "Teilen durch eine Zahl kann als wiederholtes Wegnehmen gleicher Schritte gedacht werden. Die Anzahl der Schritte ist das Ergebnis, die Schrittlänge der Teiler. Bleibt weniger als ein Schritt, ist das der Rest. Malnehmen kehrt den Weg um.",
+   "exemplar": "Das Rückwärtsspringen steht für alle Aufteilsituationen, in denen gleich große Portionen aus einer Menge genommen werden. Am Strahl wird sichtbar, was sonst im Kopf bleibt: die gleich langen Schritte und das Übrige.",
+   "zugang": "Die Kinder bewegen sich und tippen vorher. Der Körper liefert den Sprung, die Steine das Gedächtnis. Die Aufgabe 38 : 5 stellt die eingeübte Erwartung infrage und macht daraus ein Gesprächsthema.",
+   "reduktion": "Geteilt wird durch 2 bis 5, die Zahlen reichen bis 40. Schriftliche Form, Stellenwerte und die Schreibweise mit R bleiben weg. Gesagt wird „bleiben übrig“. Das Verteilen an Personen kommt nicht vor, damit die Vorstellung des Aufteilens klar bleibt.",
+   "methodik": "Erst wird gesprungen, dann gezeichnet, dann gerechnet. Arbeitete man sofort am Blatt, zählten viele Striche statt Sprünge. Die Arbeit in Dreiergruppen mit wartender Prüfgruppe hält alle 24 Kinder beteiligt, obwohl es nur vier Strahle gibt. Draußen ist nötig, weil ein Sprung von fünf Feldern Platz braucht.",
+   "diff": "Alle springen, sagen die Aufgabe und zeichnen Bögen. Basis erhält Karten mit kleinen Zahlen, den Einmaleins-Streifen und zwei Blattaufgaben ohne Riesensprung. Erweitert macht Riesensprünge und erfindet Aufgaben mit Rest. Wer beim ersten Durchgang Felder statt Sprünge zählt, springt noch einmal mit Stein nach jedem Sprung.",
+   "schwierig": "Die Startzahl wird als erster Sprung gezählt: Steine erst bei der Landung legen. Ein Kind springt ungleich weit: die Schrittlänge mit den Fingern abzählen lassen. Bei 38 : 5 wird ein achter Sprung unter die Null gemacht: auf dem Boden zeigen, dass der Strahl dort endet."
+  },
+  "ziele": [
+   "Der Schüler kann am Zahlenstrahl auf dem Boden in gleich großen Sprüngen von der großen Zahl bis zur Null zurück springen.",
+   "Der Schüler kann aus den gezählten Sprüngen mit dem Satz „Die … passt … mal“ die Geteiltaufgabe nennen.",
+   "Der Schüler kann mit der passenden Malaufgabe selbstständig jedes Ergebnis überprüfen.",
+   "Der Schüler kann beim Springen der Aufgabe 38 geteilt durch 5 mit eigenen Worten erklären, warum man am Ende nicht mehr springen darf."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Sprungkarte",
+   "s": {
+    "titel": "Meine Sprungkarte",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "16 : 4. Springe in Vierern zurück.",
+     "loesung": "4 Sprünge: 16 : 4 = 4, denn 4 · 4 = 16.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 104' width='660' height='104'%3E%3Cpath d='M18 76H642M18.0 68v16M49.2 68v16M80.4 68v16M111.6 68v16M142.8 68v16M174.0 68v16M205.2 68v16M236.4 68v16M267.6 68v16M298.8 68v16M330.0 68v16M361.2 68v16M392.4 68v16M423.6 68v16M454.8 68v16M486.0 68v16M517.2 68v16M548.4 68v16M579.6 68v16M610.8 68v16M642.0 68v16' stroke='black' fill='none'/%3E%3Cg font-size='15' text-anchor='middle'%3E%3Ctext x='18.0' y='100'%3E0%3C/text%3E%3Ctext x='49.2' y='100'%3E1%3C/text%3E%3Ctext x='80.4' y='100'%3E2%3C/text%3E%3Ctext x='111.6' y='100'%3E3%3C/text%3E%3Ctext x='142.8' y='100'%3E4%3C/text%3E%3Ctext x='174.0' y='100'%3E5%3C/text%3E%3Ctext x='205.2' y='100'%3E6%3C/text%3E%3Ctext x='236.4' y='100'%3E7%3C/text%3E%3Ctext x='267.6' y='100'%3E8%3C/text%3E%3Ctext x='298.8' y='100'%3E9%3C/text%3E%3Ctext x='330.0' y='100'%3E10%3C/text%3E%3Ctext x='361.2' y='100'%3E11%3C/text%3E%3Ctext x='392.4' y='100'%3E12%3C/text%3E%3Ctext x='423.6' y='100'%3E13%3C/text%3E%3Ctext x='454.8' y='100'%3E14%3C/text%3E%3Ctext x='486.0' y='100'%3E15%3C/text%3E%3Ctext x='517.2' y='100'%3E16%3C/text%3E%3Ctext x='548.4' y='100'%3E17%3C/text%3E%3Ctext x='579.6' y='100'%3E18%3C/text%3E%3Ctext x='610.8' y='100'%3E19%3C/text%3E%3Ctext x='642.0' y='100'%3E20%3C/text%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.158,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "23 : 5. Was bleibt übrig?",
+     "loesung": "4 Sprünge, 3 bleiben übrig, denn 4 · 5 = 20.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 104' width='660' height='104'%3E%3Cpath d='M18 76H642M18.0 68v16M38.8 68v16M59.6 68v16M80.4 68v16M101.2 68v16M122.0 68v16M142.8 68v16M163.6 68v16M184.4 68v16M205.2 68v16M226.0 68v16M246.8 68v16M267.6 68v16M288.4 68v16M309.2 68v16M330.0 68v16M350.8 68v16M371.6 68v16M392.4 68v16M413.2 68v16M434.0 68v16M454.8 68v16M475.6 68v16M496.4 68v16M517.2 68v16M538.0 68v16M558.8 68v16M579.6 68v16M600.4 68v16M621.2 68v16M642.0 68v16' stroke='black' fill='none'/%3E%3Cg font-size='12' text-anchor='middle'%3E%3Ctext x='18.0' y='100'%3E0%3C/text%3E%3Ctext x='38.8' y='100'%3E1%3C/text%3E%3Ctext x='59.6' y='100'%3E2%3C/text%3E%3Ctext x='80.4' y='100'%3E3%3C/text%3E%3Ctext x='101.2' y='100'%3E4%3C/text%3E%3Ctext x='122.0' y='100'%3E5%3C/text%3E%3Ctext x='142.8' y='100'%3E6%3C/text%3E%3Ctext x='163.6' y='100'%3E7%3C/text%3E%3Ctext x='184.4' y='100'%3E8%3C/text%3E%3Ctext x='205.2' y='100'%3E9%3C/text%3E%3Ctext x='226.0' y='100'%3E10%3C/text%3E%3Ctext x='246.8' y='100'%3E11%3C/text%3E%3Ctext x='267.6' y='100'%3E12%3C/text%3E%3Ctext x='288.4' y='100'%3E13%3C/text%3E%3Ctext x='309.2' y='100'%3E14%3C/text%3E%3Ctext x='330.0' y='100'%3E15%3C/text%3E%3Ctext x='350.8' y='100'%3E16%3C/text%3E%3Ctext x='371.6' y='100'%3E17%3C/text%3E%3Ctext x='392.4' y='100'%3E18%3C/text%3E%3Ctext x='413.2' y='100'%3E19%3C/text%3E%3Ctext x='434.0' y='100'%3E20%3C/text%3E%3Ctext x='454.8' y='100'%3E21%3C/text%3E%3Ctext x='475.6' y='100'%3E22%3C/text%3E%3Ctext x='496.4' y='100'%3E23%3C/text%3E%3Ctext x='517.2' y='100'%3E24%3C/text%3E%3Ctext x='538.0' y='100'%3E25%3C/text%3E%3Ctext x='558.8' y='100'%3E26%3C/text%3E%3Ctext x='579.6' y='100'%3E27%3C/text%3E%3Ctext x='600.4' y='100'%3E28%3C/text%3E%3Ctext x='621.2' y='100'%3E29%3C/text%3E%3Ctext x='642.0' y='100'%3E30%3C/text%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.158,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "39 : 3. Mache zuerst einen Riesensprung: 10 Dreier.",
+     "loesung": "Riesensprung bis 9, dann 3 Sprünge. 39 : 3 = 13, denn 13 · 3 = 39.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 104' width='660' height='104'%3E%3Cpath d='M18 76H642M18.0 68v16M33.6 72v8M49.2 72v8M64.8 72v8M80.4 72v8M96.0 68v16M111.6 72v8M127.2 72v8M142.8 72v8M158.4 72v8M174.0 68v16M189.6 72v8M205.2 72v8M220.8 72v8M236.4 72v8M252.0 68v16M267.6 72v8M283.2 72v8M298.8 72v8M314.4 72v8M330.0 68v16M345.6 72v8M361.2 72v8M376.8 72v8M392.4 72v8M408.0 68v16M423.6 72v8M439.2 72v8M454.8 72v8M470.4 72v8M486.0 68v16M501.6 72v8M517.2 72v8M532.8 72v8M548.4 72v8M564.0 68v16M579.6 72v8M595.2 72v8M610.8 72v8M626.4 68v16M642.0 68v16' stroke='black' fill='none'/%3E%3Cg font-size='12' text-anchor='middle'%3E%3Ctext x='18.0' y='100'%3E0%3C/text%3E%3Ctext x='96.0' y='100'%3E5%3C/text%3E%3Ctext x='174.0' y='100'%3E10%3C/text%3E%3Ctext x='252.0' y='100'%3E15%3C/text%3E%3Ctext x='330.0' y='100'%3E20%3C/text%3E%3Ctext x='408.0' y='100'%3E25%3C/text%3E%3Ctext x='486.0' y='100'%3E30%3C/text%3E%3Ctext x='564.0' y='100'%3E35%3C/text%3E%3Ctext x='626.4' y='100'%3E39%3C/text%3E%3Ctext x='642.0' y='100'%3E40%3C/text%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.158,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  }
+ ]
+}

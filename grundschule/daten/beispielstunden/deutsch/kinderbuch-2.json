@@ -133,20 +133,22 @@
      1,
      3
     ],
-    "lehrer": "Liest den Mustertext vor (siehe Notizen).\nLegt die Musterkarte LATERNE in die Mitte, liest sie vor und fragt: „Was steht auf der Karte, was steht nicht darauf?“\nSchreibt vor den Augen der Kinder die Karte SCHLÜSSEL.\nSpannt einen Faden zwischen beiden und fragt: „Welcher Satz passt zu diesem Faden?“\nKündigt an: „So ein Lexikon bekommt heute unser Buch.“",
+    "lehrer": "Liest den Mustertext vor.\nLegt die Musterkarte LATERNE in die Mitte, liest sie vor und fragt: „Was steht auf der Karte, was steht nicht darauf?“\nSchreibt vor den Augen der Kinder mit ihnen die Karte SCHLÜSSEL (die gedruckte zweite Karte dient als Vergleich).\nSpannt einen Faden zwischen beiden und fragt: „Welcher Satz passt zu diesem Faden?“\nSagt: „Ein solches Lexikon bekommt heute unser Buch. Wer weiß am Ende, was mit wem zusammenhängt?“",
     "kinder": "Hören zu.\nNennen: Name, Erklärung in wenigen Sätzen, Seite, Verweis. Nicht darauf: die ganze Geschichte.\nDiktieren Sätze für die Karte Schlüssel.\nSagen zum Beispiel: „Die Laterne hängt mit dem Schlüssel zusammen, weil der Schlüssel an ihrem Griff hing.“",
     "medien": [
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k1",
       "name": "Mustertext"
      },
      {
-      "typ": "frei",
-      "name": "zwei Musterkarten"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Musterkarten"
      },
      {
       "typ": "frei",
-      "name": "ein Wollfaden"
+      "name": "1 Wollfaden, 1 leere Karteikarte"
      }
     ],
     "kommentar": "Am winzigen Mustertext wird die Textsorte Lexikonartikel sichtbar, ohne Inhalte des Klassenbuchs vorwegzunehmen. Der Faden zeigt schon das Ziel: Zusammenhänge benennen.",
@@ -167,12 +169,13 @@
     "tz": [
      1
     ],
-    "lehrer": "Fragt: „Wer oder was ist bisher wichtig? Ein Mensch oder Tier, ein Ort, ein Ding, ein Gefühl oder Streit?“\nOrdnet Zurufe an der Tafel in vier Spalten mit den Kartenfarben.\nLässt auf 12 Stichwörter einigen (4 Figuren, 3 Orte, 3 Dinge, 2 Gefühle oder Streit) und teilt jedem Paar eines zu: blaue Karten an Basis-Paare, rote an Erweitert-Paare.",
-    "kinder": "Sammeln zu zweit drei Stichwörter.\nRufen sie zu und entscheiden, was sich ähnelt oder nur einmal vorkommt.\nNehmen ihre Karte und sagen dem Nachbarpaar, was darauf kommen könnte.",
+    "lehrer": "Fragt: „Wer oder was ist bisher wichtig? Ein Mensch oder Tier, ein Ort, ein Ding, ein Gefühl oder Streit?“\nOrdnet Zurufe an der Tafel in vier Spalten mit den Kartenfarben.\nLässt auf 12 Stichwörter einigen (4 Figuren, 3 Orte, 3 Dinge, 2 Gefühle oder Streit) und teilt jedem Paar eines zu: blaue Karten an Basis-Paare, rote an Erweitert-Paare.\nSagt den Basis- und Erweitert-Paaren leise, warum ihre Karte zu ihnen passt.",
+    "kinder": "Sammeln zu zweit drei Stichwörter.\nRufen sie zu und entscheiden, was sich ähnelt oder nur einmal vorkommt.\nNehmen ihre Karte und sagen dem Nachbarpaar, was darauf kommen könnte.\nLegen die Karte vor sich und holen das Buch.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafel mit vier farbigen Spalten"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      },
      {
       "typ": "frei",
@@ -197,20 +200,17 @@
      1,
      2
     ],
-    "lehrer": "Schreibt das Kartenmuster an: Stichwort, Erklärung, Seite, „Siehe auch“.\nVerlangt: „Sucht zuerst die Stelle, dann schreibt. Höchstens drei Sätze.“\nErst mit Bleistift auf den Schmierzettel, dann auf die Karte.\nFragt beim Herumgehen: „Wo steht das? Gehört das wirklich zu eurem Stichwort?“\nGibt schnellen Paaren eine Fragezeichenkarte: „Was wollt ihr noch wissen?“",
-    "kinder": "Blättern im gelesenen Teil, legen Klebezettel an Belegstellen.\nSchreiben zuerst den Entwurf, dann die Karte: ein Kind schreibt, das andere diktiert und prüft, dann Wechsel.\nBlau: Zeichnung, ein Satz mit Seite und ein „Siehe auch“. Gelb und grün: bis drei Sätze. Rot: drei Sätze und drei Verweise.\nNotieren auf der Fragezeichenkarte eine offene Frage.",
+    "lehrer": "Zeigt das Kartenmuster.\nVerlangt: „Sucht zuerst die Stelle, dann schreibt. Höchstens drei Sätze.“\nErst mit Bleistift auf den Schmierzettel, dann auf die Karte.\nFragt beim Herumgehen: „Wo steht das? Gehört das wirklich zu eurem Stichwort?“\nGibt schnellen Paaren eine Fragezeichenkarte: „Was wollt ihr noch wissen?“",
+    "kinder": "Blättern im gelesenen Teil und legen Klebezettel an die Belegstellen.\nSchreiben zuerst den Entwurf, dann die Karte: Ein Kind schreibt, das andere diktiert und prüft, dann wird gewechselt.\nSchreiben die Seitenzahl und bei „Siehe auch“ eine andere Karte dazu.\nNotieren auf der Fragezeichenkarte eine offene Frage.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Kind das Klassenbuch"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Kartenmuster"
      },
      {
       "typ": "frei",
-      "name": "Schmierzettel, Klebezettel"
-     },
-     {
-      "typ": "frei",
-      "name": "Karteikarten, Fragezeichenkarten"
+      "name": "Klassenbuch je Kind, Schmierzettel, Klebezettel, Fragezeichenkarten"
      },
      {
       "typ": "werkz",
@@ -228,6 +228,20 @@
      "Fertig, wenn Stichwort, Erklärung und Seite auf der Karte stehen.",
      "Lest euch die Karte vor und schlagt die Seite noch einmal auf.",
      "Buch, Karte, Schmierzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis (blau)",
+      "t": "Drei Paare erklären ein Ding: Zeichnung, ein Satz, Seite, ein Verweis. Die Lehrkraft klebt beim Austeilen mit ihnen einen Zettel an die passende Stelle."
+     },
+     {
+      "n": "Mitte (gelb, grün)",
+      "t": "Sieben Paare erklären Figuren und Orte in bis zu drei Sätzen mit Seite und mindestens einem Verweis."
+     },
+     {
+      "n": "Erweitert (rot)",
+      "t": "Zwei Paare erklären ein Gefühl oder einen Streit in drei Sätzen mit Stellen aus verschiedenen Kapiteln und mindestens drei Verweisen."
+     }
     ]
    },
    {
@@ -244,12 +258,17 @@
      4,
      2
     ],
-    "lehrer": "Setzt je zwei Paare zusammen und hängt die Prüfliste auf.\nSagt: „Prüft mit dem Finger im Buch. Sagt zuerst, was gelungen ist.“\nAchtet darauf, dass nichts aus späteren Kapiteln auf den Karten steht.\nLässt danach jedes Paar seine Karte verbessern.",
-    "kinder": "Tauschen Karten, schlagen die Seite auf und gehen die Prüfliste durch.\nNennen Gelungenes und einen Vorschlag.\nVerbessern die eigene Karte und lesen sie noch einmal laut.",
+    "lehrer": "Setzt je zwei Paare zusammen und verteilt die Prüfliste.\nSagt: „Prüft mit dem Finger im Buch. Sagt zuerst, was gelungen ist.“\nAchtet darauf, dass nichts aus späteren Kapiteln auf den Karten steht.\nLässt danach jedes Paar seine Karte verbessern.",
+    "kinder": "Tauschen Karten, schlagen die Seite auf und gehen die Prüfliste durch.\nNennen zuerst Gelungenes, dann einen Vorschlag.\nVerbessern die eigene Karte und lesen sie noch einmal halblaut.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüfliste"
+     },
+     {
       "typ": "frei",
-      "name": "Prüfliste an der Tafel"
+      "name": "Karten und Bücher"
      }
     ],
     "kommentar": "Das Prüfen am Buch macht Belegen zur Gewohnheit. Fremde Karten lassen Lücken sichtbar werden, die man bei der eigenen übersieht.",
@@ -302,8 +321,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Hängt Packpapier auf und lässt die Paare ihre Karte vorlesen und anheften, Figuren in die Mitte.\nRuft danach jedes Paar auf: „Spannt einen Faden zu einer anderen Karte und sagt den Satz dazu.“\nFragt die anderen: „Steht das so im Buch? Gibt es noch einen Grund?“\nLässt Rot-Paare bis zu drei Fäden spannen.\nHängt die Fragezeichenkarten an den Rand.",
-    "kinder": "Lesen vor und heften an.\nSpannen den Faden und sagen zum Beispiel: „… hat Angst vor …, weil auf Seite … steht, dass …“\nZeigen Daumen und ergänzen.\nLesen die offenen Fragen und vermuten.",
+    "lehrer": "Hängt Packpapier auf. Lässt jedes Paar Stichwort und ersten Satz vorlesen und die Karte anheften, Figuren in die Mitte (etwa 5 Minuten).\nRuft danach reihum jedes Paar auf: „Spannt einen Faden zu einer anderen Karte und sagt den Satz dazu.“\nFragt die anderen: „Steht das so im Buch? Gibt es noch einen Grund?“\nLässt die roten Paare zum Schluss bis zu drei Fäden spannen.\nHängt die Fragezeichenkarten an den Rand.",
+    "kinder": "Lesen vor und heften an.\nSpannen den Faden, befestigen ihn mit Klebestreifen an beiden Karten und sagen zum Beispiel: „… hat Angst vor …, weil auf Seite … steht, dass …“\nZeigen mit dem Daumen, ob sie zustimmen, und ergänzen.\nLesen die offenen Fragen und vermuten.",
     "medien": [
      {
       "typ": "frei",
@@ -311,7 +330,12 @@
      },
      {
       "typ": "frei",
-      "name": "12 Wollfäden und 12 Ersatzfäden"
+      "name": "24 Wollfäden (12 davon als Ersatz)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzstreifen"
      }
     ],
     "kommentar": "Der Faden allein sagt nichts, erst der Satz macht die Beziehung klar. So werden Figuren, Orte und Dinge als Geflecht sichtbar.",
@@ -349,8 +373,8 @@
     "kommentarAp": "Der Ausblick macht neugierig auf das Weiterlesen und zeigt, dass das Lexikon weiterwächst."
    }
   ],
-  "material": "Die Klassenlektüre für jedes Kind, gemeinsam gelesen bis etwa zur Hälfte\nMustertext (Notizen), zwei Musterkarten, ein Wollfaden\n12 Karteikarten A5: 4 gelbe (Figur), 3 grüne (Ort), 3 blaue (Ding, für Basis), 2 rote (Gefühl oder Streit, für Erweitert)\n6 weiße Fragezeichenkarten, Schmierzettel, Klebezettel, je Kind ein Klebezettel für die Reflexion, Stifte\nEtwa 3 Meter Packpapier, Klebestreifen, 24 Wollfäden zu je etwa 1,5 m\nPrüfliste und Kartenmuster an der Tafel; Werkzeug der App: Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Figuren, Orte und Dinge hängen zusammen, und das kann man knapp erklären und am Buch belegen.\n– Vorher: Buch bis zur Hälfte lesen, 12 mögliche Stichwörter mit Seiten selbst notieren.\n\nText zum Vorlesen (Mustertext, Seite 1)\n– „Ada findet auf dem Dachboden eine alte Laterne. An ihrem Griff hängt ein kleiner Schlüssel. Opa Milan wird ganz still, als er ihn sieht. ‚Der gehört zu meiner Kiste‘, sagt er leise. ‚Die habe ich seit zehn Jahren nicht geöffnet.‘ Ada möchte wissen, was darin ist.“\n\nKarten\n– Musterkarte LATERNE: „Die Laterne ist alt und steht auf dem Dachboden. Ada findet sie dort. An ihrem Griff hängt ein Schlüssel. Seite 1. Siehe auch: Schlüssel.“\n– Karte SCHLÜSSEL (gemeinsam, Vorschlag): „Der Schlüssel ist klein. Er passt zu Opas Kiste. Ada findet ihn an der Laterne. Seite 1. Siehe auch: Laterne, Opa Milan.“\n\nPrüfliste\n– 1. Steht das auf der angegebenen Seite?\n– 2. Sind es höchstens drei Sätze?\n– 3. Gibt es „Siehe auch“, und passt es?\n– 4. Ist nichts aus Kapiteln dabei, die noch nicht gelesen sind?\n\nDifferenzierung\n– Basis: blaue Karte zu einem Ding, Zeichnung, ein Satz, Seite, ein „Siehe auch“; die Lehrkraft legt beim Austeilen mit dem Paar einen Klebezettel an die passende Stelle.\n– Erweitert: rote Karte zu Gefühl oder Streit mit mindestens drei Verweisen und bis zu drei Fäden.\n– Paare mit ähnlichem Lesestand bilden. Bei ungerader Zahl eine Dreiergruppe.\n\nWenn die Zeit knapp wird\n– Bewegungspause kürzen, die Redaktionsrunde nur mit Fragen 1 und 2. Restliche Fäden folgen in der nächsten Lesestunde.",
+  "material": "Klassenlektüre je Kind\n12 Karteikarten A5: 4 gelbe, 3 grüne, 3 blaue, 2 rote, 1 leere Karte für das Muster\n6 weiße Fragezeichenkarten, Schmierzettel, Klebezettel, Stifte\n3 Meter Packpapier, Klebestreifen, 25 Wollfäden zu je etwa 1,5 m",
+  "notizen": "Plan B\n– Zeit knapp: Bewegungspause kürzen, in der Redaktionsrunde nur die Fragen 1 und 2. Restliche Fäden folgen in der nächsten Lesestunde.\n– Weniger oder mehr Kinder: Stichwörter an die Zahl der Paare anpassen, bei ungerader Zahl eine Dreiergruppe.\nErwartete Ergebnisse\n– Eine Wand mit etwa 12 belegten Karten, mindestens 12 Fäden mit gesprochenem Grund und einigen offenen Fragen.\nOrganisation\n– Die Wand bleibt hängen und wächst mit der Lektüre weiter.\n– Vor dem Fädenspannen den Halbkreis so stellen, dass alle die Wand sehen.",
   "sachanalyse": "Ein Lexikon zum Buch\n– Figuren, wichtige Gegenstände und Orte werden auf Karteikarten knapp erklärt und verweisen aufeinander [[spin10 227]]\n– Figurenplakate sammeln während des Lesens alles, was man über eine Figur erfährt [[spin10 227]]\nLiterarisch lernen\n– Untersucht werden Figuren und ihre Beziehungen, Ort, Zeit, Aufbau und Handlungsschritte [[lpdlsa26 30]]\n– Eigene Deutungen werden mit Textstellen belegt und im literarischen Gespräch ausgetauscht [[kmkdp22 19]]\n– Kinder vergleichen Gelesenes mit eigenen Erfahrungen [[lpdth26 25]]\nLesen und Austausch\n– Kinder berichten über Leseerfahrungen und lesen gemeinsam eine Ganzschrift [[kmkdp22 18–19]]\n– Im Lesetagebuch notieren Kinder Eindrücke, Gedanken, Fragen und Meinungen [[spin10 193]]\n– Das Lesebegleitheft mit vorgegebenen Blättern birgt die Gefahr, dass Lesen zum Abarbeiten wird [[spin10 195]]",
   "lernvoraussetzungen": "Die Kinder lesen altersgemäße Kapitel selbstständig oder mit Unterstützung und können Figuren nennen. Sie haben die Lektüre bis zu diesem Punkt gemeinsam gelesen. Nachschlagen auf einer Seite mit Seitenzahl ist ihnen vertraut.",
   "lv": {
@@ -413,7 +437,132 @@
    "Die Schülerinnen und Schüler können mit einer Seitenzahl genau die Angaben ihrer Karte am Buch belegen.",
    "Die Schülerinnen und Schüler können beim Spannen eines Fadens in einem ganzen Satz eine Verbindung zwischen zwei Karten begründen.",
    "Die Schülerinnen und Schüler können mit der Prüfliste freundlich und am Text die Karte eines anderen Paares prüfen."
-  ]
+  ],
+  "vorher": [
+   {
+    "t": "Die Klassenlektüre bis etwa zur Hälfte gemeinsam lesen",
+    "tage": 14
+   },
+   {
+    "t": "12 mögliche Stichwörter mit Seitenzahlen notieren (4 Figuren, 3 Orte, 3 Dinge, 2 Gefühle oder Streit)",
+    "tage": 3
+   },
+   {
+    "t": "Karteikarten in vier Farben, 24 Wollfäden und 3 Meter Packpapier besorgen",
+    "tage": 3
+   },
+   {
+    "t": "Musterkarten, Prüflisten und Satzstreifen drucken und schneiden, Kartenmuster vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Paare mit ähnlichem Lesestand und sechs Vierergruppen festlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Mustertext zum Vorlesen",
+    "art": "text",
+    "text": "Ada findet auf dem Dachboden eine alte Laterne. An ihrem Griff hängt ein kleiner Schlüssel. Opa Milan wird ganz still, als er ihn sieht. „Der gehört zu meiner Kiste“, sagt er leise. „Die habe ich seit zehn Jahren nicht geöffnet.“ Ada möchte wissen, was darin ist.\n\n(Erfundener Übungstext, Seite 1)"
+   },
+   {
+    "id": "k2",
+    "name": "Musterkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "LATERNE\nDie Laterne ist alt. Ada findet sie auf dem Dachboden. An ihrem Griff hängt ein Schlüssel.\nSeite 1\nSiehe auch: Schlüssel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "SCHLÜSSEL\nDer Schlüssel ist klein. Er gehört zu Opas Kiste. Ada findet ihn an der Laterne.\nSeite 1\nSiehe auch: Laterne, Opa Milan",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Prüfliste",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Steht es auf der Seite?\n2. Höchstens drei Sätze?\n3. Passt „Siehe auch“?\n4. Nichts aus späteren Kapiteln?",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzstreifen zum Faden",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "… hängt mit … zusammen, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Auf Seite … steht, dass …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild: Kartenmuster",
+    "art": "text",
+    "text": "STICHWORT\nErklärung in höchstens drei Sätzen\nSeite …\nSiehe auch: …\n\nSpalten für die Sammlung:\nFigur (gelb)    Ort (grün)    Ding (blau)    Gefühl oder Streit (rot)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Fadenweg",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Erzählen"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Zeigt auf zwei Karten ohne gemeinsamen Faden: „Kommt man an den Fäden von hier nach dort? Erzählt den Weg und sagt bei jedem Schritt, warum.“\nLässt zwei Paare ihren Weg an der Wand zeigen.",
+   "kinder": "Suchen zu zweit einen Weg über zwei oder drei Fäden und sagen Satz für Satz die Verbindung, zum Beispiel: „Von der Laterne geht es zum Schlüssel, weil er an ihr hing. Vom Schlüssel zu Opa, weil er seine Kiste öffnet.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Lexikonwand"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Fäden früh hängen. Die Kinder verketten mehrere Beziehungen und merken, dass eine Geschichte über Umwege zusammenhält. Das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "gegenwart": "Viele Kinder kennen aus Spielen, Comics und Sammelheften Übersichten über Figuren, Orte und Gegenstände. Beim Lesen eines langen Buches verlieren sie dagegen leicht den Faden: Wer war das noch? Ein eigenes Lexikon hilft ihnen mitten in der laufenden Lektüre.",
+   "zukunft": "Wer eine Angabe mit Seite belegt und Beziehungen benennt, hat das Werkzeug für jede spätere Textdeutung. Das knappe Erklären auf einer Karte übt zugleich die Form, die in Lexika und Sachtexten begegnet.",
+   "struktur": "Eine Ganzschrift ist ein Geflecht: Figuren handeln an Orten, Dinge lösen Handlungen aus, Gefühle erklären, warum jemand etwas tut. Keine Karte erklärt sich allein. Erst der Verweis und der gesprochene Satz am Faden machen aus zwölf Einträgen eine Geschichte.",
+   "exemplar": "Die ausgewählten Stichwörter stehen für die Frage, die sich an jedes längere Buch stellen lässt: Was ist hier wichtig und womit hängt es zusammen? Das Verfahren lässt sich auf die nächste Lektüre übertragen.",
+   "zugang": "Die erfundene Laterne zeigt in wenigen Sätzen, was eine Karte leisten soll, ohne etwas aus dem Klassenbuch vorwegzunehmen. Der erste Faden macht sofort sichtbar, dass eine Verbindung einen Grund braucht. Danach arbeiten alle an dem Buch, das sie gerade lesen.",
+   "reduktion": "Ausgewählt sind vier Kartenarten und höchstens drei Sätze je Karte. Alphabetische Ordnung, Fachbegriffe wie Figurenkonstellation und die Deutung des ganzen Buches bleiben weg. Weil erst die Hälfte gelesen ist, sind alle Einträge vorläufig. Das zeigen die Fragezeichenkarten offen.",
+   "methodik": "Die Klasse einigt sich zuerst auf die Stichwörter, damit keine Karte doppelt entsteht. Geprüft wird durch ein anderes Paar am Buch, weil man eigene Lücken selten sieht. Die Fäden kommen erst, wenn die Karten richtig sind. Eine gemeinsame Wand statt einzelner Hefte zeigt, dass jede Karte auf andere angewiesen ist.",
+   "diff": "Alle Paare schreiben eine belegte Karte und spannen einen Faden. Basis hat eine blaue Karte, einen Klebezettel an der Stelle und den Satzstreifen. Erweitert hat eine rote Karte, sucht Stellen aus zwei Kapiteln und spannt bis zu drei Fäden. Zugeteilt wird nach dem Lesestand. Die Lehrkraft tauscht die Karte, wenn ein Paar nach fünf Minuten keine Stelle findet.",
+   "schwierig": "Die Karte wird zur Nacherzählung: auf die drei Sätze verweisen und fragen, was man zum Stichwort unbedingt wissen muss. Ein Faden heißt nur „die kennen sich“: nachfragen, woran man das merkt und wo es steht. Jemand hat weitergelesen: die Information auf einen Zettel schreiben und verdeckt für später aufheben."
+  }
  },
  "blaetter": []
 }

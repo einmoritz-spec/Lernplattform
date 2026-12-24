@@ -1,0 +1,718 @@
+{
+ "thema": "sachunterricht/konsum-werbung",
+ "titel": "„Bitte, bitte!“ an der Kasse: Warum liegt das genau hier?",
+ "kurz": "Im Stuhl-Supermarkt kaufen Familien nach Zettel ein, erleben die Kassenzone, erfinden ein gutes Ende und finden ihren Stoppsatz.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beim Einkaufen eigene Wünsche an der Kasse bemerken und bewusst entscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-25",
+    "t": "sich ihre eigenen Bedürfnisse beim Kaufen bewusst machen."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum ich an der Kasse etwas will, und finde meinen Stoppsatz.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Stuhl-Supermarkt",
+     "mass": "richtig",
+     "inhalt": "Waren, die man an der Kasse findet,",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der Riegel und Sticker an die Kasse",
+     "erw": "mit dem Vergleich zu Waren in den Regalen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Einkaufsspiel",
+     "mass": "mit eigenen Worten",
+     "inhalt": "an der Kassenzone",
+     "op": "erklären",
+     "nach": "warum man dort plötzlich etwas haben will"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich warte und sehe es“",
+     "erw": "in der Rolle der Ladenleitung mit einer Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Spielstopp",
+     "mass": "ohne Schimpfen",
+     "inhalt": "ein gutes Ende für die Familie",
+     "op": "vorspielen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem vorgegebenen Stoppsatz",
+     "erw": "mit einem selbst erfundenen Satz und einer Antwort der Eltern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Blatt",
+     "mass": "in einem eigenen Satz",
+     "inhalt": "den persönlichen Stoppsatz",
+     "op": "festhalten"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Stoppsatz, der abgeschrieben wird",
+     "erw": "mit einem eigenen Satz und einer Begründung für die neue Kasse"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wie kam der Riegel in den Wagen?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest die Geschichte von Mia vor und hält dann inne.\nFragt: „Was ist passiert? Kennst du das auch?“\nHört zu, ohne zu bewerten. Sagt: „Jeder will manchmal etwas, das nicht geplant war.“\nStellt die Leitfrage an die Tafel: „Warum liegt das genau an der Kasse?“",
+    "kinder": "Erzählen, was Mia erlebt hat. Vermuten: „Weil man da warten muss.“ „Weil man die Sachen sieht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geschichte"
+     }
+    ],
+    "kommentar": "Mia liefert einen Fall, über den die Kinder reden können, ohne von sich sprechen zu müssen. Die Frage nach dem Ort lenkt vom Kind auf den Laden."
+   },
+   {
+    "phase": "Unser Stuhl-Supermarkt",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt aus Stühlen zwei Regale mit Gang und am Ende die Kasse auf und zeigt: „Hier ist unser Laden.“\nGibt jeder Gruppe einen Satz Warenkarten: „Legt jede Karte dorthin, wo ihr sie aus dem Laden kennt.“\nLässt jede Gruppe eine Karte begründen: „Wo habt ihr den Riegel hingelegt? Warum?“\nSammelt: Wo liegt viel doppelt?",
+    "kinder": "Legen die Karten auf Stühle und an die Kasse. Vergleichen: „Kaugummi haben alle an die Kasse gelegt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "10 Stühle, 1 Tisch als Kasse, Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Warenkarten"
+     }
+    ],
+    "kommentar": "Die Kinder holen ihr Wissen aus echten Läden hervor, bevor sie es spielen. Dass viele Gruppen dieselben Dinge an die Kasse legen, macht die Frage sichtbar."
+   },
+   {
+    "phase": "Familien kaufen ein",
+    "min": 18,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt je Gruppe die Rollen ziehen. Erklärt: „Eine Familie kauft Brot, Milch und Äpfel. Die anderen schauen zu.“\nSpricht die Kassenregel: „An der Kasse müsst ihr lange warten. Die Kasse zählt langsam bis 20.“\nGibt den Zuschauern die Zeichen: „Hebt die Karte, wenn jemand ‚Ich will!‘ sagt.“\nStellt für jede Familie 4 Minuten ein. Fragt danach: „Wann kam das Ich will?“",
+    "kinder": "Spielen der Reihe nach: Die Familie sucht die Dinge vom Zettel, stellt sich an, die Kinder quengeln beim Warten an der Kasse.\nDie Zuschauer heben ihr Zeichen und sagen, was sie gesehen haben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stuhl-Supermarkt, Körbe oder Beutel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Stoppsätze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Frage an die Ladenleitung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Zeichen für die Zuschauer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Wartezeit wird erlebt: Wer wartet, schaut. Die Zuschauer haben eine Aufgabe und sammeln die Augenblicke, in denen der Wunsch plötzlich kommt.",
+    "auftrag": [
+     "18 Minuten",
+     "Kauft nach dem Zettel ein und schaut, wann jemand etwas anderes will.",
+     "Familien nacheinander, die anderen schauen",
+     "Rollenkarten, Stoppsatz-Karten",
+     "Fertig, wenn alle vier Familien an der Kasse waren.",
+     "Die Zuschauer nennen, was sie gesehen haben",
+     "Rollenspiel „Einkauf an der Kasse“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Kind spielt Kind 1 oder 2 und hat eine Stoppsatz-Karte, die es am Ende liest."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ein Kind spielt die Ladenleitung und erklärt am Ende mit der Frage auf der Karte, warum die Sachen an der Kasse liegen."
+     }
+    ]
+   },
+   {
+    "phase": "Spielstopp in der Quengelzone",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Erzählt: „Stopp! Das Kind ruft ‚Ich will!‘. Wie geht es gut weiter?“\nGibt jeder Gruppe 6 Minuten, ein gutes Ende zu erfinden, ohne Schimpfen und ohne Tränen.\nLässt jede Gruppe 2 Minuten vorspielen.\nSchreibt die Ideen auf: „Zettel“, „Wunschzettel“, „Später fragen“, „Brauche ich das jetzt?“\nFragt: „Welche Idee hilft dir?“",
+    "kinder": "Überlegen in der Gruppe ein Ende, spielen es und sagen ihren Stoppsatz.\nVergleichen: „Bei uns hat Papa gefragt: Steht das auf dem Zettel?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Stoppsätze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Ein gutes Ende zu erfinden verlangt eine eigene Lösung statt eines Verbots. Mehrere Endungen zeigen, dass es verschiedene Wege gibt.",
+    "auftrag": [
+     "18 Minuten",
+     "Erfindet ein gutes Ende und spielt es vor.",
+     "In der Familiengruppe",
+     "Stoppsatz-Karten, Ideen an der Tafel",
+     "Fertig, wenn ein Ende mit Stoppsatz geprobt ist.",
+     "Die anderen sagen, ob das Kind es schaffen kann",
+     "Rollenspiel „Gutes Ende“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt einen Stoppsatz von der Karte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet einen eigenen Stoppsatz und lässt die Eltern antworten."
+     }
+    ]
+   },
+   {
+    "phase": "Kasse umbauen und mein Stoppsatz",
+    "min": 20,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Teilt das Blatt aus. Lässt erst den Zettel abhaken und malen: „Was wolltest du an der Kasse?“\nFragt: „Was würdest du an die Kasse legen, damit es gut ist?“\nErklärt das Feld für den Stoppsatz: „Schreibe deinen Satz.“ Zeigt die Stoppsatz-Karten als Vorbild.\nGeht zu jedem Kind und fragt: „Wann brauchst du den Satz?“\nLässt drei Kinder die umgebaute Kasse zeigen.",
+    "kinder": "Haken ab, malen und schreiben. Überlegen, ob die Kasse Äpfel, Nichts oder Spiele haben soll.\nSchneiden die Stoppsatz-Karte aus und nehmen sie mit.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Scheren, Buntstifte"
+     }
+    ],
+    "kommentar": "Erst handeln, dann schreiben: Jetzt wissen die Kinder, warum sie einen Satz brauchen. Die umgebaute Kasse zeigt, dass Menschen Läden gestalten.",
+    "auftrag": [
+     "20 Minuten",
+     "Male deine Kasse und schreibe deinen Satz.",
+     "Allein, dann kurz in der Klasse zeigen",
+     "Stoppsatz-Karten, Tafel",
+     "Fertig, wenn ein Satz auf der Karte steht.",
+     "Lies den Satz deinem Nachbarkind vor",
+     "Blatt „Mein Einkauf und mein Stoppsatz“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hakt den Zettel ab, malt und schreibt einen Satz ab oder spricht ihn und schreibt ihn auf."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt die neue Kasse und schreibt zum Sternchen-Feld, warum sie so besser ist."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was sage ich an der Kasse?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Wir sind wieder an der Kasse.“ Zeigt auf den Stuhl mit den Riegeln.\nLässt jedes Kind seinen Satz laut sagen.\nFragt: „Warum liegt das hier?“ und „Wann hilft der Zettel?“\nSagt: „Du darfst dir etwas wünschen. Du entscheidest, wann.“",
+    "kinder": "Sagen ihren Satz, antworten: „Weil man wartet und hinsieht.“ „Der Zettel erinnert mich.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Satz wird mit dem eigenen Mund gesprochen, so bleibt er eher im Kopf. Die Antwort auf die Leitfrage sichert den Zusammenhang von Ort und Wunsch."
+   }
+  ],
+  "material": "10 Stühle, 1 Tisch als Kasse, Klebeband, 4 Körbe oder Beutel\n24 Scheren, Buntstifte, Timer\nFür die Reserve: 12 Blätter A5",
+  "notizen": "Plan B\n– Zeit knapp: Nur zwei Familien spielen lassen, die anderen als Ladenleitung und Zuschauer.\n– Unruhe: Stoppzeichen, dann eine Familie nach der anderen.\nErwartetes Ergebnis\n– An die Kasse kommen vor allem Riegel, Kaugummi, Sticker, Gummibärchen.\n– Stoppsätze wie „Brauche ich das jetzt?“ oder „Das kommt auf meinen Wunschzettel.“\nSicherheit und Rücksicht\n– Stühle stehen fest, niemand klettert darauf.\n– Kein Kind muss erzählen, was zu Hause gekauft wird. Geld wird nicht verglichen.",
+  "sachanalyse": "Die Kasse als Ort\n– Kaugummi, Schokoriegel, Gummibärchen und Getränke stehen in der Abteilung und zusätzlich in der Kassenzone, auf Sondertischen und mit Plakaten [[mle 8]]\n– Man kann fragen, was sich ändert, wenn im Kassenraum keine Süßigkeiten stehen [[mle 8]]\n– Im Rollenspiel zur Quengelzone erfinden Gruppen ein Ende und suchen Ideen gegen die Versuchungen [[mle 7]]\nKinder und Werbung\n– Kinder entscheiden beim Einkauf mit und haben oft eigenes Geld [[mle 2]]\n– Werbung für Kinder zeigt oft Lebensmittel mit viel Zucker und Fett, bunt verpackt und mit Beilagen [[mle 2]]\nGut entscheiden\n– Eine Einkaufsliste hilft vor dem Einkauf [[gvs 26]]\n– Bei Angeboten fragt man, ob es wirklich günstiger ist und ob man es überhaupt braucht [[gvs 27]]\n– Vor dem Kauf hilft die Frage, ob man etwas wirklich braucht und ob man es jetzt braucht [[vzgeld]]",
+  "lernvoraussetzungen": "Die Kinder waren schon beim Einkaufen dabei und kennen Regale und Kasse. Sie lesen kurze Sätze, schreiben einen Satz mit Satzanfang und spielen Rollen in der Gruppe.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Waren im Supermarkt benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in einer Rolle sprechen und warten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einen kurzen Satz abschreiben",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Süßigkeiten liegen zufällig an der Kasse."
+    },
+    {
+     "t": "Wenn ich etwas sofort will, muss ich es auch bekommen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Stoppsatz-Karten als Vorbild",
+     "art": "diff"
+    },
+    {
+     "t": "Rolle Ladenleitung mit Begründungsfrage",
+     "art": "diff"
+    },
+    {
+     "t": "Kurze Sätze mit Zeichen auf Karten",
+     "art": "sprache"
+    },
+    {
+     "t": "Laden vor der Stunde in einer freien Ecke aufbauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Raum klären: Platz für zwei Stuhlreihen und eine Kasse",
+    "tage": 2
+   },
+   {
+    "t": "Warenkarten, Rollenkarten und Stoppsätze drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Arbeitsblatt für 24 Kinder kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geschichte zum Vorlesen",
+    "art": "text",
+    "text": "Mia geht mit Papa einkaufen. Auf dem Zettel stehen Brot, Milch und Äpfel.\nSie holen alles. An der Kasse ist eine lange Schlange. Mia wartet und schaut.\nDa liegen Riegel, Kaugummi und Sticker. „Bitte, bitte, Papa!“, ruft Mia.\nAm Ende sind im Wagen Brot, Milch, Äpfel, ein Riegel und Sticker.\nZu Hause fragt Mama: „Das stand doch gar nicht auf dem Zettel. Wie kam das?“"
+   },
+   {
+    "id": "k2",
+    "name": "Warenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Brot",
+      "r": "",
+      "bild": "bilder/sachunterricht/getreide-brot/mischbrot.webp"
+     },
+     {
+      "v": "Milch",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/milch.webp"
+     },
+     {
+      "v": "Äpfel",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/apfel.webp"
+     },
+     {
+      "v": "Nudeln",
+      "r": "",
+      "bild": "bilder/sachunterricht/getreide-brot/nudeln.webp"
+     },
+     {
+      "v": "Kaugummi",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M25 20h50v60H25zM25 34h50M25 66h50M40 46h20v8H40z'/></svg>"
+     },
+     {
+      "v": "Sticker",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 14l10 22 24 3-18 17 5 24-21-12-21 12 5-24-18-17 24-3z'/></svg>"
+     },
+     {
+      "v": "Schokoriegel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 35l8 6-8 8 8 8-8 8h80l-8-8 8-8-8-8 8-6zM34 38v24M66 38v24'/></svg>"
+     },
+     {
+      "v": "Gummibärchen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='36' cy='22' r='7'/><circle cx='64' cy='22' r='7'/><circle cx='50' cy='32' r='16'/><path d='M38 46c-14 6-20 14-12 20l8-4v14c-8 8 2 18 12 8h8c10 10 20 0 12-8V62l8 4c8-6 2-14-12-20z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten für die Familie",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Elternteil 1",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Elternteil 2",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Kind 1",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Kind 2",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Kasse",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Ladenleitung",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Stoppsätze zum Anschauen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Das kommt auf meinen Wunschzettel.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Brauche ich das jetzt?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Das steht nicht auf dem Zettel.",
+      "r": "",
+      "bild": "zeichen:lesen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Frage an die Ladenleitung",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Warum liegen Riegel und Sticker genau an der Kasse? Erkläre.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Zeichen für die Zuschauer",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Ich will!",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild und erwartete Antworten",
+    "art": "text",
+    "text": "An der Kasse\nWir warten. Wir sehen Süßes. Plötzlich wollen wir es.\n\nWas hilft? Zettel. Stoppsatz. Erst fragen: Brauche ich das jetzt?\n\nLadenleitung (mögliche Antwort): „Hier warten alle. Wer wartet, schaut hin. Dann kauft man eher etwas dazu.“\n\nBeim Einkaufsspiel stehen die Regale mit Brot, Milch, Äpfeln und Nudeln im Gang, Riegel, Kaugummi, Sticker und Gummibärchen an der Kasse."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Werbung für den Apfel",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Präsentation"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „An der Kasse sollen auch Äpfel gut aussehen. Malt ein Schild, das Lust auf Äpfel macht.“\nFragt danach: „Womit lockt euer Schild?“",
+   "kinder": "Malen zu zweit ein buntes Apfelschild mit lustigem Namen und zeigen es.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "12 Blätter A5, Buntstifte"
+    }
+   ],
+   "kommentar": "Die Kinder benutzen selbst die Mittel, die an der Kasse wirken. Lohnt sich, wenn die Blätter früh fertig sind, und zeigt, dass man auch für Gesundes werben kann."
+  },
+  "dida": {
+   "gegenwart": "Zweitklässler stehen oft mit Erwachsenen an der Kasse und sehen auf Augenhöhe Riegel und Sammelkarten. Sie kennen das Quengeln und den Ärger danach, haben aber selten überlegt, dass jemand die Ware dort hingestellt hat.",
+   "zukunft": "Wer versteht, dass ein Ort das Wollen mitbestimmt, erkennt später auch Sondertische, Werbebanner und Vorschläge auf dem Bildschirm. Der eigene Stoppsatz ist ein erstes Werkzeug für den Umgang mit dem eigenen Geld.",
+   "struktur": "Warten, Sehen und Wollen hängen zusammen: An der Kasse steht man still, die Ware ist nah und klein genug zum Greifen. Wer vorher einen Plan hat, kann das Wollen von der Entscheidung trennen.",
+   "exemplar": "Die Kasse steht für alle Orte, an denen Kaufen leicht gemacht wird. Am Riegel lässt sich zeigen, was auch für Sticker, Getränke oder ein Spiel am Eingang gilt.",
+   "zugang": "Die Geschichte von Mia holt den Ärger her, den viele kennen. Beim Spiel im Stuhlladen erleben die Kinder das Warten selbst, die Zuschauer sehen den Augenblick, in dem das Wollen kommt.",
+   "bildung": "Die Kinder erfahren, dass ihre Wünsche nicht immer aus ihnen allein kommen, sondern auch von der Umgebung geweckt werden. Sie erleben sich als jemand, der innehalten und entscheiden darf, ohne dass Wünschen verboten wird.",
+   "reduktion": "Ausgewählt ist die Kassenzone. Preise, Rechnen, Werbung im Fernsehen und Nachhaltigkeit bleiben weg. Dass Läden Waren bewusst platzieren, wird ohne Verkaufspsychologie gesagt: Wer wartet, schaut hin. Das ist vereinfacht, aber zutreffend.",
+   "lernaufgabe": "„Baue die Kasse um und finde deinen eigenen Stoppsatz. Wann hilft er dir?“ Die Aufgabe verbindet den Ort mit dem eigenen Handeln. Die Kinder entscheiden, was gut liegen soll und was sie sich sagen wollen.",
+   "methodik": "Erst wird gelegt, was man kennt, dann gespielt, dann angehalten und erst danach geschrieben. Ein Lückentext über Werbetricks hätte das Erleben übersprungen. Die Zuschauer brauchen die Zeichen, damit sie nicht nur warten, die Ladenleitung macht die Absicht hinter dem Regal sichtbar.",
+   "diff": "Alle legen, spielen oder beobachten und schreiben einen Satz. Basis spielt ein Kind mit Stoppsatz-Karte und schreibt ihn ab. Erweitert spielt die Ladenleitung mit Begründungsfrage und beantwortet das Sternchen-Feld. Die Lehrkraft entscheidet nach dem Aufbau, wer welche Rolle bekommt.",
+   "schwierig": "Ein Kind quengelt übertrieben laut: Stoppzeichen geben und an die Spielregel erinnern. Ein Kind sagt „Bei uns darf ich das immer“: ohne Wertung stehen lassen. Das gute Ende wird zum Verbot: fragen, was das Kind selbst sagen kann.",
+   "momente": "Beim Aufbau: Legt das Kind Süßes an die Kasse, weil es das so kennt? Beim Spiel: Sieht es den Augenblick des Wollens? Beim Stoppsatz: Ist er für sein eigenes Erleben formuliert oder nur abgeschrieben? Das zeigt, ob die Einsicht angekommen ist."
+  },
+  "ziele": [
+   "Der Schüler kann am Stuhl-Supermarkt richtig Waren, die man an der Kasse findet, zeigen.",
+   "Der Schüler kann im Einkaufsspiel mit eigenen Worten an der Kassenzone erklären, warum man dort plötzlich etwas haben will.",
+   "Der Schüler kann nach dem Spielstopp ohne Schimpfen ein gutes Ende für die Familie vorspielen.",
+   "Der Schüler kann auf dem Blatt in einem eigenen Satz den persönlichen Stoppsatz festhalten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Einkauf und mein Stoppsatz",
+   "s": {
+    "titel": "Mein Einkauf und mein Stoppsatz",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Mein Zettel",
+       "Im Wagen"
+      ],
+      [
+       "Brot",
+       ""
+      ],
+      [
+       "Milch",
+       ""
+      ],
+      [
+       "Äpfel",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Hake ab, was im Wagen ist."
+    },
+    {
+     "anw": "Male: Das wollte ich an der Kasse haben.",
+     "loesung": "Zum Beispiel: ein Riegel oder Sticker.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "0",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Baue die Kasse um. Male, was dort liegen soll.",
+     "loesung": "Zum Beispiel: Äpfel, ein Buch zum Anschauen oder gar nichts.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "0",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum ist deine Kasse besser?",
+     "loesung": "Zum Beispiel: Beim Warten will ich nicht so viel Süßes.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "art": "schere",
+     "typ": "linie"
+    },
+    {
+     "titel": "",
+     "text": "**Meine Stoppsatz-Karte.** An der Kasse sage ich mir:",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "z": 1,
+     "lin": "2",
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
+    }
+   ]
+  }
+ ]
+}

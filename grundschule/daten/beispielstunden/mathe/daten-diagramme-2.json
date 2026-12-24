@@ -14,8 +14,8 @@
    ],
    "leitidee": "Daten und Zufall",
    "quelle": {
-    "id": "th26-m-21",
-    "t": "erhobene Daten unterschiedlich darstellen (z. B. mit digitalen Mathematikwerkzeugen)"
+    "id": "th26-m-23",
+    "t": "Darstellungen von Daten interpretieren und kritisch reflektieren"
    }
   },
   "amk": [
@@ -138,6 +138,11 @@
      {
       "typ": "frei",
       "name": "Papierstreifen zum Abdecken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Plakat"
      }
     ],
     "kommentar": "Zuerst wirkt das Bild, dann erst die Zahl. Die Kinder erleben selbst, dass ihr Auge auf die Säulenhöhe hereingefallen ist, und haben damit eine Frage."
@@ -171,6 +176,11 @@
      {
       "typ": "frei",
       "name": "Lineal"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Der direkte Vergleich trennt die Zahl vom Eindruck. Das Abschneiden der Streifen zeigt handelnd, was eine Achse ab 10 mit den Säulen macht.",
@@ -214,7 +224,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Bildet 6 Gruppen zu viert und erklärt: „Ihr seid eine Werbeagentur. Eure Kundschaft will gut aussehen.“\nVerteilt die Auftragskarten: A an Gruppe 1 und 4, B an 2 und 5, C an 3 und 6. Karte A geht an Gruppen, die mehr Hilfe brauchen.\nTeilt den Agentur-Bogen: ein Paar bekommt die Seite „ehrlich“, ein Paar die Seite „trickreich“.\nFragt: „Wo muss eure Achse beginnen, damit die kleine Säule winzig wird?“\nGibt schnellen Gruppen die Sternkarte.",
+    "lehrer": "Bildet 6 Gruppen zu viert: „Ihr seid eine Werbeagentur. Eure Kundschaft will gut aussehen.“\nVerteilt die Auftragskarten: A an Gruppe 1 und 4, B an 2 und 5, C an 3 und 6. Karte A geht an Gruppen, die mehr Hilfe brauchen.\nTeilt den Agentur-Bogen: ein Paar bekommt die Seite „ehrlich“, ein Paar die Seite „trickreich“.\nFragt: „Wo muss eure Achse beginnen, damit die kleine Säule winzig wird?“\nGibt schnellen Gruppen die Sternkarte.",
     "kinder": "Lesen ihre Karte und klären, wer welche Seite zeichnet.\nPaar 1 zeichnet mit Achse ab 0 in Zweierschritten, Paar 2 wählt den Beginn der Trick-Achse und zeichnet in Einerschritten.\nPrüfen gegenseitig: Stimmen beide Zahlen mit der Karte überein?\nSchreiben gemeinsam Schlagzeile und Trick.\nSterngruppen zeichnen auf Karopapier ein drittes Diagramm mit ungleichen Abständen.",
     "medien": [
      {
@@ -233,6 +243,16 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sternkarten"
      }
     ],
     "kommentar": "Wer selbst schummelt, durchschaut den Trick. Die zwei Paare arbeiten gleichzeitig an denselben Zahlen, so hat jedes Kind eine Aufgabe und den Vergleich direkt vor sich.",
@@ -240,10 +260,28 @@
      "25 Minuten",
      "Zeichnet zu eurer Karte ein ehrliches und ein trickreiches Diagramm und erfindet eine Schlagzeile.",
      "Zwei Paare in der Vierergruppe",
-     "Auftragskarte, Blatt 1 als Vorbild, Kästchenstreifen",
+     "Auftragskarte, Blatt „Haushoch gewonnen?“ als Vorbild, Kästchenstreifen",
      "Fertig, wenn beide Diagramme beschriftet sind und die Schlagzeile steht.",
      "Die Paare prüfen die Zahlen des anderen Paares.",
      "Agentur-Bogen"
+    ],
+    "teile": [
+     {
+      "n": "Paar ehrlich",
+      "t": "Zeichnet auf der ersten Seite des Agentur-Bogens: Achse ab 0, ein Kästchen sind 2. Prüft danach die Zahlen des anderen Paares."
+     },
+     {
+      "n": "Paar trickreich",
+      "t": "Zeichnet auf der zweiten Seite: Die Achse beginnt knapp unter der kleinen Zahl, ein Kästchen ist 1. Schreibt mit dem anderen Paar Schlagzeile und Trick."
+     },
+     {
+      "n": "Basis",
+      "t": "Karte A mit Kästchenstreifen: Für „ehrlich“ die Streifen mit 11 und 10 Kästchen aufkleben, für „trickreich“ von den Streifen mit 22 und 20 unten 19 Kästchen abschneiden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sternkarte: drittes Diagramm mit ungleichen Abständen auf Karopapier, danach die Tricks zweier Gruppen vergleichen."
+     }
     ]
    },
    {
@@ -260,7 +298,7 @@
      3,
      4
     ],
-    "lehrer": "Lässt auf jeden Tisch nur das Trick-Diagramm mit Schlagzeile legen, der Trickteil ist nach hinten gefaltet. Das ehrliche Blatt liegt umgedreht daneben.\nStellt die Tische in der Folge 1, 2, 3, 4, 5, 6 auf. Jede Gruppe geht zweimal einen Tisch weiter und sieht so die beiden anderen Karten.\nSagt: „Erst den Trick nennen, dann eine faire Schlagzeile auf den Zettel, dann das ehrliche Blatt umdrehen.“\nGibt nach 5 Minuten das Zeichen zum Wechseln.",
+    "lehrer": "Lässt auf jedem Tisch nur das Trick-Diagramm mit Schlagzeile sichtbar liegen, der Trickteil ist nach hinten gefaltet. Das ehrliche Blatt liegt umgedreht daneben.\nStellt die Tische in der Folge 1 bis 6 auf. Jede Gruppe geht zweimal einen Tisch weiter und sieht so die beiden anderen Karten.\nSagt: „Erst den Trick nennen, dann eine faire Schlagzeile auf den Zettel, dann das ehrliche Blatt umdrehen.“\nGibt nach 6 Minuten das Zeichen zum Wechseln.",
     "kinder": "Suchen am fremden Diagramm den Trick und erklären ihn einander.\nSchreiben eine faire Schlagzeile, zum Beispiel „Apfelsaft: 2 Becher mehr als Kirschsaft“.\nDecken das ehrliche Diagramm auf und vergleichen.\nLesen am eigenen Tisch die Zettel der anderen.",
     "medien": [
      {
@@ -275,6 +313,11 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Satzanfänge"
      }
     ],
     "kommentar": "Die Kinder wechseln die Seite: Nun sind sie Leserinnen und Leser, die nicht hereinfallen wollen. Weil die Lösung verdeckt danebenliegt, prüfen sie sich selbst.",
@@ -308,6 +351,11 @@
      {
       "typ": "frei",
       "name": "Tafel mit der Liste „Darauf achte ich“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Aus den Beispielen wird eine Prüfregel, die auch außerhalb der Klasse gilt. Die Liste stammt von den Kindern und wird von allen abgeschrieben."
@@ -338,8 +386,8 @@
     "kommentar": "Das letzte Beispiel ist bewusst ehrlich: Kritisch lesen heißt prüfen und nicht jedem Diagramm misstrauen. Die Zettel zeigen, wer die Achse wirklich ansieht."
    }
   ],
-  "material": "1 großes Plakat „Zoo schlägt Burg haushoch!“ mit Papierstreifen über den Achsenzahlen\n24-mal Blatt „Haushoch gewonnen?“\n6-mal Agentur-Bogen, einseitig gedruckt, damit die zwei Seiten auf zwei Paare verteilt werden können\nAuftragskarten A, B, C je zweimal und 3 Sternkarten (Wortlaut in den Notizen)\nBasis: je 8 Kästchenstreifen (1 cm) mit 13 und mit 11 Kästchen für das Nachprüfen; für die Karte-A-Gruppen dazu je 2 Streifen mit 22, 20, 11 und 10 Kästchen; 8 Scheren\nKaropapier, Lineale, Farbstifte, 12 Klebezettel, 24 kleine Zettel, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Gleiche Zahlen wirken verschieden, je nachdem, wo die Hochachse beginnt und wie sie eingeteilt ist.\n– Nichts wird neu erhoben. Die Kinder prüfen Darstellungen und verändern sie absichtlich.\n\nPlakat\n– Überschrift „Zoo schlägt Burg haushoch!“. Achse mit 10, 11, 12, 13, 14, unten 10. Säule Zoo bis 13, Säule Burg bis 11. Die Abstimmung ist erfunden.\n\nAuftragskarten (je zweimal abschreiben)\n– A: „Saftstand: 22 Becher Apfelsaft, 20 Becher Kirschsaft verkauft. Der Apfelsaft soll wie ein Riesensieger aussehen.“\n– B: „Lesenacht: Klasse 4a las 36 Kapitel, Klasse 4c las 30 Kapitel. Die 4a will riesig dastehen.“\n– C: „Sporttag: Team Rot lief 48 Runden, Team Blau 44 Runden. Team Rot will haushoch gewinnen.“\n– Stern: „Zeichnet ein drittes Diagramm. Unten steht 0. Das erste Kästchen reicht bis zur Zahl, die um 1 kleiner ist als eure kleine Zahl. Danach ist jedes Kästchen 1. Was passiert? Warum?“\n\nLösungen\n– Ehrlich (ein Kästchen sind 2): A 11 und 10 Kästchen, B 18 und 15, C 24 und 22.\n– Trick, wenn die Achse 1 unter der kleinen Zahl beginnt: A ab 19: 3 und 1 Kästchen. B ab 29: 7 und 1. C ab 43: 5 und 1.\n– Faire Schlagzeilen: „2 Becher mehr Apfelsaft“, „4a las 6 Kapitel mehr“, „Team Rot lief 4 Runden mehr“.\n– Stern, Karte A: 4 und 2 Kästchen. Es sieht doppelt so viel aus, obwohl unten 0 steht.\n\nDifferenzierung\n– Basis: Karte A, Kästchenstreifen (13/11, später 11/10 für ehrlich und 22/20 zum Abschneiden von 19), Satzanfänge.\n– Erweitert: Sternkarte mit ungleichen Abständen, Tricks zweier Gruppen vergleichen.\n– Früher fertig: zur eigenen Karte eine zweite, ehrliche Schlagzeile schreiben.\n\nSicherheit\n– Scheren nur sitzend benutzen. Beim Museumsgang Stühle an die Tische schieben.\n\nWenn die Zeit knapp wird\n– Beim Museumsgang nur einen Tisch weitergehen. Sternkarte entfällt.",
+  "material": "1 großes Plakat mit Papierstreifen\n24-mal Blatt „Haushoch gewonnen?“, 6-mal Agentur-Bogen (einseitig)\nKästchenstreifen (1 cm), 8 Scheren\nKaropapier, Lineale, je Gruppe 2 Farbstifte\n12 Klebezettel, 24 kleine Zettel, Timer",
+  "notizen": "Plan B\n– Wenn die Zeit knapp wird: beim Museumsgang nur einen Tisch weitergehen, Sternkarte entfällt.\n– Fehlt das große Plakat, wird die linke Zeichnung vom Blatt „Haushoch gewonnen?“ groß an die Tafel übertragen.\n\nErwartete Ergebnisse\n– Zoo 13, Burg 11, Unterschied 2. Alle Zahlen der Gruppen stehen bei den Lösungen.\n– Als Prüffragen kommen Achsenbeginn, Abstände und echte Zahlen.\n\nSicherheit\n– Scheren nur sitzend benutzen. Beim Museumsgang Stühle an die Tische schieben.\n\nOrganisation\n– Früher fertige Kinder schreiben zur eigenen Karte eine faire Schlagzeile.",
   "sachanalyse": "Irreführende Diagramme\n– Das Manipulieren von Diagrammen soll im Verlauf mit allen Kindern besprochen werden [[pkdmanip pkdmanip:1]]\n– In den Medien finden sich teilweise irreführende Diagramme [[pkdmanip pkdmanip:1]]\n– Ursachen sind ein kleiner Ausschnitt der Hochachse, ein Beginn nicht bei 0 oder wechselnde Abstände an der Achse [[pkdmanip pkdmanip:1]]\nDarstellen und Skalieren\n– Beim Zeichnen muss eine sinnvolle Skalierung gefunden und jeder Wert richtig eingetragen werden [[pkdcheck pkdcheck:1]]\n– Schwer wird die Skala vor allem, wenn sie nicht in Einerschritten eingeteilt ist oder eine Säule zwischen zwei Hilfslinien endet [[pkdkolesen 2]]\n– Darstellungsformen werden verglichen und ihre Vor- und Nachteile besprochen [[pkdwsammeln]]\nLesen und Urteilen\n– Zum Lesen gehört die Frage, was dargestellt ist und warum diese Darstellung gewählt wurde [[pkdfm15 21]]\n– Prüfbare Aussagen werden daraufhin untersucht, ob sie stimmen [[pkddiakds pkddiakds:1]]",
   "lernvoraussetzungen": "Die Kinder können Werte aus einem Säulendiagramm ablesen und einfache Säulendiagramme zeichnen. Unterschiede zweier Zahlen berechnen sie sicher. Dass man über die Einteilung einer Achse selbst entscheidet, ist für viele neu.",
   "lv": {
@@ -409,7 +457,139 @@
    "Der Schüler kann zu den Zahlen einer Auftragskarte mit passender Einteilung ein ehrliches und ein trickreiches Säulendiagramm zeichnen.",
    "Der Schüler kann beim Museumsgang nachvollziehbar erklären, warum ein Diagramm mit richtigen Zahlen täuschen kann.",
    "Der Schüler kann zu einem fremden Diagramm sachlich und mit den richtigen Zahlen eine faire Schlagzeile formulieren."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Plakat abzeichnen",
+    "art": "text",
+    "text": "Überschrift: Zoo schlägt Burg haushoch!\nSenkrechte Achse von unten nach oben: 10, 11, 12, 13, 14 (ganz unten 10)\nSäule Zoo bis 13, Säule Burg bis 11\nEtwa 1 m hoch zeichnen. Die Abstimmung ist erfunden."
+   },
+   {
+    "id": "k2",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A: Saftstand. 22 Becher Apfelsaft und 20 Becher Kirschsaft verkauft. Apfelsaft soll wie ein Riesensieger aussehen.",
+      "n": 2
+     },
+     {
+      "v": "B: Lesenacht. Die 4a las 36 Kapitel, die 4c las 30 Kapitel. Die 4a will riesig dastehen.",
+      "n": 2
+     },
+     {
+      "v": "C: Sporttag. Team Rot lief 48 Runden, Team Blau 44 Runden. Team Rot will haushoch gewinnen.",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sternkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zeichnet ein drittes Diagramm. Unten steht 0. Das erste Kästchen reicht bis 1 unter eure kleine Zahl. Danach ist jedes Kästchen 1. Was passiert?",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Blatt „Haushoch gewonnen?“: Zoo 13, Burg 11, Unterschied 2.\n\nEhrlich (ein Kästchen sind 2): A 11 und 10, B 18 und 15, C 24 und 22 Kästchen.\nTrick (Achse beginnt 1 unter der kleinen Zahl): A ab 19: 3 und 1. B ab 29: 7 und 1. C ab 43: 5 und 1.\nFaire Schlagzeilen: „2 Becher mehr Apfelsaft“, „4a las 6 Kapitel mehr“, „Team Rot lief 4 Runden mehr“.\nStern: A 4 und 2, B 8 und 2, C 6 und 2 Kästchen. Es sieht viel größer aus, obwohl unten 0 steht."
+   },
+   {
+    "id": "k5",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Es sieht so aus, als ob …"
+     },
+     {
+      "v": "Aber an der Achse …"
+     },
+     {
+      "v": "… hat … mehr als …"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Kann ein Bild schummeln, obwohl die Zahlen stimmen?\n\nDarauf achte ich:\n1. Wo fängt die Achse an?\n2. Sind die Abstände gleich viel wert?\n3. Welche Zahlen stehen wirklich da?\n\nNeue Frage: Achse ab 0 in Zweierschritten, Hund 12, Katze 6.\n„Doppelt so viele wollen den Hund!“ Ist das ein Trick?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Schrumpfen statt aufblasen",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt an: „Diesmal ist eure Kundschaft die kleinere Seite, etwa der Kirschsaft. Der Unterschied soll winzig aussehen.“\nGibt Karopapier und fragt: „Was macht ihr mit der Achse?“\nLässt zwei Paare ihre Bilder neben das Trick-Diagramm halten.",
+   "kinder": "Zeichnen mit den Zahlen ihrer Karte eine Achse in Zehnerschritten oder bis 100.\nSehen, dass beide Säulen fast gleich flach werden.\nErklären: „Die Achse geht viel weiter als nötig, darum sieht man den Unterschied kaum.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Karopapier und Lineale"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Gruppen früh vom Museumsgang zurück sind. Die Kinder drehen den Trick um und sehen, dass auch eine Achse ab 0 einen Eindruck steuern kann."
+  },
+  "vorher": [
+   {
+    "t": "Großes Plakat zeichnen und die Achsenzahlen mit einem Papierstreifen abdecken",
+    "tage": 2
+   },
+   {
+    "t": "Auftragskarten, Sternkarten und Satzstreifen drucken",
+    "tage": 2
+   },
+   {
+    "t": "Kästchenstreifen mit 1-cm-Kästchen zuschneiden: je 8-mal 13 und 11 Kästchen, dazu je 2-mal 22, 20, 11 und 10",
+    "tage": 1
+   },
+   {
+    "t": "Blatt „Haushoch gewonnen?“ 24-mal und Agentur-Bogen 6-mal einseitig kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Gruppentische in der Reihenfolge 1 bis 6 stellen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Plakat mit Zoo und Burg steht für den häufigsten Trick an Säulendiagrammen: Eine Achse, die nicht bei 0 beginnt, macht aus einem kleinen Unterschied einen großen Eindruck. Wer das einmal selbst gebaut hat, hat eine Prüffrage für Bilder mit ganz anderen Zahlen.",
+   "gegenwart": "Viertklässler sehen Diagramme in Werbung, Spielen und Kindernachrichten und vergleichen oft nur, welche Säule höher ist. Die Stunde nimmt genau diesen ersten Blick ernst und stellt ihm das Ablesen der Zahlen gegenüber.",
+   "zukunft": "In der weiterführenden Schule und als Zeitungsleser werden sie Diagramme beurteilen, die sie nicht selbst gezeichnet haben. Dafür brauchen sie die Gewohnheit, zuerst Achsenbeginn und Einteilung zu lesen und erst dann zu urteilen.",
+   "struktur": "Die Höhe einer Säule entsteht aus zwei Dingen: dem Wert und der Achse. Bleiben die Werte gleich und wandert der Achsenbeginn nach oben, schrumpft die kleine Säule viel stärker als die große, der Unterschied in Kästchen kann sich sogar kaum ändern. Deshalb lügt keine Zahl und das Bild führt trotzdem in die Irre.",
+   "zugang": "Zuerst hängt das Plakat ohne Achsenzahlen da, die Kinder legen sich auf eine Schätzung fest. Beim Abziehen des Streifens prallt „dreimal so viele“ auf „2 Stimmen“. Aus dem eigenen Irrtum entsteht die Frage, die die Stunde trägt.",
+   "reduktion": "Betrachtet werden nur Säulendiagramme mit zwei Werten, als Tricks nur abgeschnittene und ungleich geteilte Achsen. Verzerrte Bildsymbole, Prozente und Ausschnitte aus Zeitreihen bleiben weg. Die Aussage „Achse ab 0 und gleiche Schritte“ ist als erste Prüfregel richtig, die Reserve zeigt, dass auch eine zu lange Achse wirken kann.",
+   "methodik": "Die Kinder werden vom Opfer des Tricks zu seinen Herstellern und dann zu Prüfern: Erst wer selbst einen Achsenbeginn wählen muss, merkt, wie viel damit entschieden wird. Zwei Paare zeichnen gleichzeitig dieselben Zahlen, damit Vergleich und Zahlenkontrolle in der Gruppe liegen. Beim Museumsgang liegt das ehrliche Blatt verdeckt daneben und dient als Selbstkontrolle.",
+   "diff": "Alle lesen das Plakat, zeichnen in ihrem Paar ein Diagramm und prüfen zwei fremde. Basis arbeitet mit Karte A und Kästchenstreifen, die man wirklich abschneidet. Erweitert baut mit der Sternkarte ungleiche Abstände; die Lehrkraft entscheidet nach dem ersten Blatt: Wer die Säulen ab 0 ohne Streifen zeichnet, braucht sie auch in der Gruppe nicht.",
+   "schwierig": "Manche Kinder halten das ehrliche Diagramm für falsch, weil es „nicht wie ein Sieg“ aussieht; dann werden beide Zahlen noch einmal gelesen. Beim Trickblatt tragen manche trotz verschobener Achse 22 Kästchen ein; die Lehrkraft lässt zuerst die Zahlen an die Striche schreiben. Beim Exit-Beispiel wittern manche überall einen Trick und prüfen dann gemeinsam die 0 und die Schritte."
+  }
  },
  "blaetter": [
   {
@@ -418,7 +598,8 @@
    "s": {
     "titel": "Haushoch gewonnen?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -477,7 +658,8 @@
    "s": {
     "titel": "Unsere Werbeagentur",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

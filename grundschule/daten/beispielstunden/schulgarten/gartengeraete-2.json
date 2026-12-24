@@ -76,7 +76,7 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit der Umrisszeichnung des Geräts und der Wortkarte",
+     "basis": "mit der Bildvorlage zum Nachzeichnen und dem vorgegebenen Wort",
      "erw": "mit eigenem Piktogramm und einem Warnzeichen für Zinken oder Kanten"
     }
    },
@@ -121,6 +121,11 @@
      {
       "typ": "frei",
       "name": "2 Pflanzschaufeln (rostig, gepflegt), Tuch, Kalenderblatt Oktober"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Erzähltext"
      }
     ],
     "kommentar": "Der echte Gegensatz zeigt ohne Worte, was Vernachlässigung bewirkt. Aus der Beobachtung ergeben sich die drei Aufgaben der Stunde, sodass die Kinder wissen, wozu sie arbeiten."
@@ -140,12 +145,17 @@
      1,
      4
     ],
-    "lehrer": "Zeigt an einem Rechen: flach auf die Plane legen, Zinken zum Boden, ein Kind hält den Stiel, eines bürstet.\nFragt: „Was wäre, wenn die Zinken nach oben zeigen?“\nNennt die Regeln: Handschuhe an. Nur Geräte von unserem Platz. Keine Scheren, Sägen oder scharfen Klingen. Geräte tragen mit der Spitze nach unten.\nVerteilt Teams und Prüfkarten.",
+    "lehrer": "Zeigt an einem Rechen: flach auf die Plane legen, Zinken zum Boden, ein Kind hält den Stiel, eines bürstet.\nFragt: „Was wäre, wenn die Zinken nach oben zeigen?“\nNennt die Regeln: Handschuhe an. Nur Geräte von unserem Platz. Keine Scheren, Sägen oder scharfen Klingen. Geräte mit der Spitze nach unten tragen.\nVerteilt Teams und Prüfkarten und liest die vier Punkte mit allen.",
     "kinder": "Sagen: „Jemand tritt darauf und der Stiel schlägt an den Kopf.“\nWiederholen die Regeln und zeigen mit der Hand „Spitze nach unten“.\nGehen in Vierergruppen: Jede Gruppe hat zwei Handgeräte und ein Stielgerät; zwei Kinder putzen je ein Handgerät, zwei gemeinsam das Stielgerät.",
     "medien": [
      {
       "typ": "frei",
-      "name": "1 Rechen, Plane, je Team 1 Prüfkarte"
+      "name": "1 Rechen, Plane, Handschuhe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfkarte"
      }
     ],
     "kommentar": "Vor der Praxis wird die Haltung für jedes Gerät einmal sichtbar vorgemacht. Die festen Aufgaben verhindern Gedränge und Wartezeiten an wenigen Werkzeugen."
@@ -170,9 +180,14 @@
      {
       "typ": "frei",
       "name": "6 Pflanzschaufeln, 6 Handgrubber, 2 Rechen, 2 Schaufeln, 1 Grabegabel, 1 Laubbesen; 12 Bürsten, 6 Handfeger, 6 Holzspatel, Lappen, Plane"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfkarte"
      }
     ],
-    "kommentar": "Reinigen ist mit allen Sinnen erfahrbar und hat ein sichtbares Ergebnis. Die Nachbarkontrolle schärft das Kriterium „auch Ecken und Unterseite“.",
+    "kommentar": "Das Ergebnis ist sofort sichtbar, deshalb können die Kinder ihre Arbeit selbst beurteilen. Die Nachbarkontrolle schärft den Blick für Rückseite und Ecken, die beim schnellen Bürsten vergessen werden.",
     "auftrag": [
      "22 Minuten",
      "Reinigt eure drei Geräte, bis keine Erde mehr haftet.",
@@ -181,6 +196,16 @@
      "Fertig, wenn alle vier Punkte bei jedem Gerät stimmen.",
      "Nachbarteam schaut mit der Prüfkarte nach.",
      "Saubere Geräte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Putzt ein Handgerät allein und geht dabei die Prüfkarte Punkt für Punkt durch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Putzt zu zweit das Stielgerät und prüft, ob Stiel und Metall fest verbunden sind."
+     }
     ]
    },
    {
@@ -203,10 +228,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Speiseöl, 6 alte Lappen, Küchenpapier, Blechdose mit Deckel"
+      "name": "Speiseöl, 6 alte Lappen, Küchenpapier, Blechdose mit etwas Wasser und Deckel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Der Zweck des Öls wird beim Tun besprochen. Wenig Öl an der richtigen Stelle ist eine echte Gärtnerregel, die Kinder überprüfen können.",
+    "kommentar": "Die Frage nach dem Griff zwingt dazu, den Zweck des Öls zu nennen: Es gehört dorthin, wo etwas rosten kann. So entsteht die Begründung beim Tun und nicht erst am Ende.",
     "auftrag": [
      "10 Minuten",
      "Ölt die Metallteile dünn ein.",
@@ -232,12 +262,27 @@
      3,
      4
     ],
-    "lehrer": "Zeigt die Wand mit den Haken und zwei Beispiele für Schilder: eines nur mit Wort, eines mit Umriss und Wort.\nFragt: „Welches findest du schneller? Was hilft, wenn jemand noch nicht gut liest?“\nGibt Karton und Stifte: je Gerät ein Schild.\nFragt: „Wohin zeigen die Zinken des Rechens?“\nHängt mit den Teams die Schilder an; schwere Geräte hängt die Lehrkraft selbst auf.",
-    "kinder": "Vergleichen: „Das mit Bild finde ich sofort.“\nDrei Kinder gestalten je ein Schild, das vierte zeichnet auf der Planskizze ein, wo jedes Gerät hängt.\nErweitert: schreiben eine Pflegeregel: nach jeder Arbeit, im Oktober, einmal im Jahr.\nHängen die leichten Geräte unter die Schilder, Zinken und Kanten zur Wand.",
+    "lehrer": "Zeigt die Wand mit den Haken und zwei Beispielschilder: eines nur mit Wort, eines mit Bild und Wort.\nFragt: „Welches findest du schneller? Was hilft, wenn jemand noch nicht gut liest?“\nGibt je Team Karton, Stifte, die Bildvorlagen und die Planskizze aus.\nFragt: „Wohin zeigen die Zinken des Rechens?“\nHängt mit den Teams die Schilder an. Schwere Geräte hängt nur die Lehrkraft auf.",
+    "kinder": "Vergleichen: „Das mit Bild finde ich sofort.“\nDrei Kinder gestalten je ein Schild, das vierte zeichnet auf der Planskizze ein, wo jedes Gerät hängt.\nBesprechen: „Die schweren Geräte nach unten.“\nHängen mit der Lehrkraft die Schilder an und die leichten Geräte darunter, Zinken und Kanten zur Wand.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Team 3 Karten A5, Stifte, Schnur oder Klettband, 1 Planskizze, Wortkarten; Hakenleiste"
+      "name": "je Team 3 Karten aus festem Karton, dicke Stifte, Schnur oder Klettband; Hakenleiste, 2 Beispielschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bildvorlagen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Planskizze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Hinweiskarte"
      }
     ],
     "kommentar": "Bild und Wort zusammen machen die Ordnung für alle lesbar. Beim Planen überlegen die Kinder die Sicherheit mit, bevor etwas hängt.",
@@ -245,10 +290,20 @@
      "20 Minuten",
      "Gestaltet für jedes Gerät ein Schild und plant seinen Platz.",
      "In der Vierergruppe, jedes Kind eine Aufgabe",
-     "Umrisszeichnung, Wortkarten, Beispielschild",
+     "Bildvorlagen, Planskizze, Beispielschild",
      "Fertig, wenn drei Schilder an ihrem Platz sind.",
      "Aus drei Schritten Abstand lesbar?",
      "Schilder und Geräteordnung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Bildvorlage unter den Karton, zeichnet den Umriss nach und schreibt das Wort von der Vorlage ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet ein eigenes Zeichen mit Warnhinweis für Zinken oder Kanten und schreibt mit der Hinweiskarte eine Pflegeregel zu drei Zeitpunkten mit je einem Grund."
+     }
     ]
    },
    {
@@ -266,12 +321,12 @@
      4,
      3
     ],
-    "lehrer": "Nimmt die Geräte wieder ab und legt die drei Geräte jedes Teams nebeneinander auf die Plane, nie übereinander.\nSagt: „Jetzt räumt ein anderes Team zurück. Ohne Fragen, nur mit den Schildern.“\nBeobachtet und zählt: „Wie viele Geräte hingen beim ersten Versuch richtig?“\nKlärt Stolperstellen: „Welches Schild war unklar? Wie machen wir es besser?“",
+    "lehrer": "Lässt jedes Team seine drei Geräte abhängen und nebeneinander auf die Plane legen, nie übereinander. Die Schilder bleiben hängen.\nSagt: „Jetzt räumt ein anderes Team zurück. Ohne Fragen, nur mit den Schildern.“\nBeobachtet und zählt: „Wie viele Geräte hingen beim ersten Versuch richtig?“\nKlärt Stolperstellen: „Welches Schild war unklar? Wie machen wir es besser?“",
     "kinder": "Team 1 räumt die Geräte von Team 2, Team 2 die von Team 3 und so weiter, Team 6 die von Team 1.\nTragen mit der Spitze nach unten und hängen Zinken zur Wand. Das Stielgerät hängen zwei Kinder gemeinsam auf, bei schweren Geräten hilft die Lehrkraft.\nBesprechen mit dem Erstellerteam, zum Beispiel: „Beim Handgrubber haben wir das Bild nicht erkannt.“\nBessern das Schild nach.",
     "medien": [
      {
       "typ": "frei",
-      "name": "die 18 Geräte, Schilder, Stifte zum Nachbessern"
+      "name": "die 18 Geräte, Schilder, Stifte zum Nachbessern, Plane"
      }
     ],
     "kommentar": "Die Probe durch fremde Kinder zeigt ehrlich, ob die Schilder verständlich sind. Das Nachbessern macht aus einem Fehler einen Arbeitsschritt.",
@@ -300,19 +355,24 @@
      2,
      4
     ],
-    "lehrer": "Versammelt alle vor der fertigen Wand.\nZeigt noch einmal die rostige Schaufel: „Was hätte sie gebraucht?“\nFragt: „Was muss ein Kind tun, das nach dir die Schaufel benutzt?“\nBlitzlicht: „Ein Satz: Gut finde ich an unserer Ordnung …“\nHängt die Pflegeregel der erweiterten Gruppe daneben und liest sie vor.",
+    "lehrer": "Versammelt alle vor der fertigen Wand.\nZeigt noch einmal die rostige Schaufel: „Was hätte sie gebraucht?“\nFragt: „Was muss ein Kind tun, das nach dir die Schaufel benutzt?“\nBlitzlicht: „Gut finde ich an unserer Ordnung …“\nLässt eine Pflegeregel der erweiterten Kinder vorlesen und neben das Tafelbild hängen.",
     "kinder": "Antworten: „Abbürsten, trocknen und im Herbst ölen.“\nSagen: „Sauber machen und an den Platz mit dem Schild hängen.“\nSagen reihum einen Satz oder geben weiter.\nStimmen der Regel zu oder ergänzen sie.",
     "medien": [
      {
       "typ": "frei",
-      "name": "die rostige Schaufel, fertige Gerätewand, Pflegeregel"
+      "name": "die rostige Schaufel, fertige Gerätewand"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die rostige Schaufel schließt den Kreis zum Anfang. Die Frage nach dem nächsten Kind macht die Pflege zu einer gemeinsamen Verantwortung."
    }
   ],
-  "material": "Für die Klasse (6 Teams zu 4 Kindern), nur Geräte ohne scharfe Klingen:\n– 6 Pflanzschaufeln, 6 Handgrubber, 2 Rechen, 2 Schaufeln, 1 Grabegabel, 1 Laubbesen (in Kindergröße); jedes Team bekommt 2 Handgeräte und 1 Stielgerät\n– 24 Paar Arbeitshandschuhe, 12 Bürsten, 6 Handfeger, 6 Holzspatel, alte Lappen, Küchenpapier, Plane\n– Speiseöl, 6 Ölläppchen, Blechdose mit Deckel und etwas Wasser darin\n– 18 Karten A5 aus festem Karton und 4 Ersatz, dicke Stifte, Schnur oder Klettband\n– Wand mit Haken oder Leiste in Kinderhöhe (vorher anbringen lassen)\nJe Team: Prüfkarte „Vorderseite, Rückseite, Ecken, trocken“, Planskizze der Wand, Wortkarten mit den drei Gerätenamen und Umrissblatt (Basis), Hinweiskarte (Erweitert): „Einmal im Jahr schraubt ein Erwachsener Scherenklingen ab, schärft und fettet sie.“\nLehrkraft: rostige und gepflegte Pflanzschaufel, Kalenderblatt Oktober, 2 Beispielschilder, 1 Rechen zum Vormachen",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Wer Geräte sauber, geschützt und am beschilderten Platz aufbewahrt, hat lange sichere Werkzeuge.\n– Tragen und Benennen sind nicht das Hauptziel, sie werden vorausgesetzt und nebenbei wiederholt.\n– Die Stunde passt an das Ende der Gartenzeit im Oktober.\nVorher\n– Geräte durchsehen: Splitter, lockere Stiele, scharfe Kanten aussortieren. Scheren, Sägen, Messer und frisch geschärfte Hacken wegschließen.\n– Haken an der Wand prüfen. Ohne Wand: Stellplätze entlang einer Mauer mit Kreide markieren, Geräte flach ablegen.\n– Stielgeräte nicht lose anlehnen, sondern an Haken hängen oder flach legen.\nTafelbild oder Plakat\n– Überschrift: So bleiben unsere Geräte heil\n– 1 Abbürsten. 2 Trocknen. 3 Metall vor dem Winter dünn ölen. 4 An den Platz mit Bild und Wort.\n– Zinken und Kanten zur Wand oder zum Boden.\nErwartete Pflegeregel (Erweitert)\n– Nach jeder Arbeit: gründlich reinigen, damit nichts anhaftet.\n– Im Oktober: mit wenig Speiseöl abreiben, damit nichts rostet.\n– Einmal im Jahr: Scherenklingen abschrauben, schärfen und fetten. Das macht ein Erwachsener.\nDifferenzierung\n– Basis: kleines Handgerät reinigen, Umrissblatt und Wortkarte für das Schild, Satzanfang „Wir ölen, damit …“.\n– Erweitert: Stielverbindung prüfen, eigenes Piktogramm mit Warnzeichen, Pflegeregel schreiben, Vorschlag an das andere Team.\n– Alle reinigen, ölen, gestalten und räumen auf.\nSicherheit\n– Stabile Schuhe und robuste Kleidung. Lehrkraft bleibt bei den Teams, Abstand zwischen den Teams mindestens zwei Meter.\n– Geräte werden so abgelegt, dass niemand darauf tritt: nie mit Zinken nach oben [[lkb 22]].\n– Ölige Lappen nie im Haufen liegen lassen: In die Dose mit Wasser, die Lehrkraft entsorgt sie. Öltücher können sich selbst entzünden.\n– Verschüttetes Öl sofort aufwischen, Rutschgefahr. Nach dem Arbeiten Hände waschen.\nWenn die Zeit knapp wird\n– Nur die Handgeräte ölen, die Stielgeräte später.\n– Die Aufräumprobe auf zwei Teams beschränken, die anderen schauen zu und nennen Unklarheiten.",
+  "material": "Für 6 Teams, nur Geräte ohne scharfe Klingen: 6 Pflanzschaufeln, 6 Handgrubber, 2 Rechen, 2 Schaufeln, 1 Grabegabel, 1 Laubbesen (Kindergröße)\n24 Paar Arbeitshandschuhe, 12 Bürsten, 6 Handfeger, 6 Holzspatel, alte Lappen, Küchenpapier, Plane\nSpeiseöl, 6 Öllappen, Blechdose mit Deckel und etwas Wasser\n18 Karten aus festem Karton und 4 Ersatz, dicke Stifte, Schnur oder Klettband, Hakenleiste\nLehrkraft: rostige und gepflegte Pflanzschaufel, Kalenderblatt Oktober, 2 Beispielschilder, 1 Rechen\nFür die Reserve: 6 Gießkannen",
+  "notizen": "Plan B\n– Ohne Hakenwand: Stellplätze entlang einer Mauer mit Kreide markieren, Schilder davorlegen, Geräte flach ablegen.\n– Zeit knapp: nur die Handgeräte ölen. Aufräumprobe mit zwei Teams, die anderen nennen Unklarheiten.\nErwartete Pflegeregel\n– Nach jeder Arbeit reinigen, im Oktober dünn ölen, einmal im Jahr schärft ein Erwachsener die Scheren.\nSicherheit\n– Feste Schuhe, robuste Kleidung. Zwischen den Teams mindestens zwei Meter.\n– Nie Zinken nach oben, Stielgeräte nicht lose anlehnen.\n– Ölige Lappen nie auf einem Haufen liegen lassen, sie können sich selbst entzünden: in die Dose mit Wasser, die Lehrkraft entsorgt sie.\n– Verschüttetes Öl sofort aufwischen. Hände waschen.\nOrganisation\n– Die Stunde passt ans Ende der Gartenzeit im Oktober.",
   "sachanalyse": "Reinigen und schützen\n– Nach dem Gebrauch werden Geräte gründlich gereinigt, Bürste und Handfeger liegen dafür bereit [[lkb 32]]\n– Zum Saisonende im Oktober reibt man die Geräte mit leicht in Speiseöl getränktem Tuch ab, das verhindert Rost [[lkb 32]]\n– Scherenklingen werden einmal im Jahr abgeschraubt, geschärft und gefettet [[lkb 32]]\n– Nasse Handschuhe werden vor dem Wegräumen getrocknet [[lkb 31]]\nOrdnung mit Bild und Wort\n– Aufhängungen mit Wort und Bild (Piktogramme) halten auch bei großen Gruppen Ordnung [[lkb 32]]\n– Die Schulgartenordnung soll auf den sicheren Umgang mit Geräten verweisen [[lkb 22]]\nWinter im Garten\n– Zum Winterfestmachen gehören das Reinigen der Werkzeuge und das Leeren von Wasserbehältern und Regentonnen [[gaf 51]]\n– Geräte müssen robust sein, trotzdem wird ihre Stabilität oft überschätzt [[lkb 31]]",
   "lernvoraussetzungen": "Die Kinder haben mit kleinen Gartengeräten schon gearbeitet und kennen die häufigsten Namen. Gepflegt und sortiert haben sie Geräte meist noch nicht gezielt. Arbeiten in Teams draußen ist bekannt.",
   "lv": {
@@ -361,11 +421,11 @@
    ],
    "kons": [
     {
-     "t": "Umrissblatt, Wortkarten und Satzanfang bereitlegen",
+     "t": "Bildvorlage mit Wort und Satzanfang für Kinder, die Hilfe brauchen",
      "art": "diff"
     },
     {
-     "t": "Pflegeregel und Piktogramm mit Warnzeichen für schnelle Kinder",
+     "t": "Hinweiskarte, Pflegeregel und Warnzeichen für sichere Kinder",
      "art": "diff"
     },
     {
@@ -389,6 +449,166 @@
    "Die Schülerinnen und Schüler können am Vergleich eines rostigen und eines gepflegten Geräts mit eigenen Worten begründen, warum man Geräte vor dem Winter reinigt und leicht einölt.",
    "Die Schülerinnen und Schüler können für den Platz eines Geräts gut erkennbar ein Schild mit Bild und Wort gestalten.",
    "Die Schülerinnen und Schüler können beim Planen der Aufhängung und bei der Aufräumprobe sicher den Platz und die Richtung jedes Geräts prüfen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Erzähltext zum Einstieg",
+    "art": "text",
+    "text": "Frau Yildiz will im Frühling säen.\nSie greift in den Schuppen und zieht diese Schaufel heraus.\n(Rostige, verkrustete Schaufel hochhalten.)"
+   },
+   {
+    "id": "k2",
+    "name": "Prüfkarte Reinigen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Vorderseite sauber?\nRückseite sauber?\nEcken und Zwischenräume sauber?\nAlles trocken?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bildvorlagen für die Schilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "der Handgrubber",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='16 2 68 96' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'><path d='M42 6h16v34H42z'/><path d='M50 40v18M50 58c-20 2-30 12-28 22s10 12 14 6M50 58c0 16-2 26 0 32 2 4 8 4 10-1M50 58c20 2 30 12 28 22s-8 12-13 7'/></svg>"
+     },
+     {
+      "v": "die Pflanzschaufel",
+      "r": "",
+      "bild": "bilder/schulgarten/geraete/pflanzschaufel.webp"
+     },
+     {
+      "v": "der Rechen",
+      "r": "",
+      "bild": "bilder/schulgarten/geraete/harke.webp"
+     },
+     {
+      "v": "die Schaufel",
+      "r": "",
+      "bild": "bilder/schulgarten/geraete/schaufel.webp"
+     },
+     {
+      "v": "die Grabegabel",
+      "r": "",
+      "bild": "bilder/schulgarten/geraete/grabegabel.webp"
+     },
+     {
+      "v": "der Laubbesen",
+      "r": "",
+      "bild": "bilder/schulgarten/geraete/laubbesen.webp"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Planskizze: unsere Gerätewand",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wo hängt welches Gerät?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 8 200 124' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 16h192M20 16v12M80 16v12M140 16v12'/><path d='M14 32h24v80H14zM74 32h24v80H74zM134 32h24v80h-24z' stroke-dasharray='6 6'/><path d='M4 124h192'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Hinweiskarte: Wann pflegen?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Nach jeder Arbeit: gründlich reinigen.\nIm Oktober: mit wenig Speiseöl abreiben.\nEinmal im Jahr: Ein Erwachsener schärft und fettet die Scheren.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "So bleiben unsere Geräte heil\n1  Abbürsten.\n2  Trocknen.\n3  Metall vor dem Winter dünn ölen.\n4  An den Platz mit Bild und Wort.\nZinken und Kanten zur Wand oder zum Boden.\n\nSatzanfang: Wir ölen, damit …"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Gießkanne im Winter",
+   "min": 8,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2
+   ],
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "6 Gießkannen mit etwas Wasser"
+    }
+   ],
+   "lehrer": "Stellt jedem Team eine Gießkanne mit etwas Wasser hin: „Sie soll mit in den Winter. Reicht es, sie sauber zu machen?“\nLässt erst jedes Kind still überlegen, dann das Team.\nFragt: „Was kann der Frost mit Wasser in der Kanne anstellen?“\nErklärt: „Wasserbehälter und Regentonnen werden vor dem Winter geleert, damit der Frost sie nicht beschädigt.“",
+   "kinder": "Vermuten zum Beispiel: „Das Wasser wird zu Eis und die Kanne geht kaputt.“\nEinigen sich im Team auf einen Satz.\nLeeren die Kanne über einem Beet und stellen sie umgedreht an ihren Platz.",
+   "kommentar": "Lohnt sich, wenn die Aufräumprobe schnell gelingt. Die Kinder übertragen das Schützen vor dem Winter auf einen Gegenstand, bei dem nicht Rost, sondern Frost die Gefahr ist."
+  },
+  "dida": {
+   "exemplar": "Die rostige Pflanzschaufel steht für alles, was draußen gebraucht wird und ohne Pflege Schaden nimmt, vom Fahrrad bis zum Werkzeug im Keller. An ihr lässt sich der Zusammenhang von Schmutz, Nässe und Schaden sehen, ohne ihn chemisch erklären zu müssen.",
+   "gegenwart": "Drittklässlerinnen und Drittklässler haben im Schulgarten mit den Geräten gearbeitet und erleben, dass man ein bestimmtes Gerät sucht und nicht findet oder ein verschmutztes in die Hand bekommt. Die Ordnung, die sie jetzt bauen, benutzen sie selbst in jeder folgenden Gartenstunde.",
+   "zukunft": "Geräte pflegen gehört ab jetzt ans Ende jeder Gartenarbeit. Darauf baut in Klasse 4 auf, Geräte selbstständig auszuwählen, zu pflegen und für die Gruppe Verantwortung zu übernehmen.",
+   "struktur": "Drei Dinge hängen zusammen: Haftende Erde und Nässe schaden dem Metall, ein dünner Ölfilm schützt es vor Rost, und ein beschilderter Platz sorgt dafür, dass das gepflegte Gerät wiedergefunden wird und niemanden gefährdet. Fehlt ein Schritt, verlieren die anderen an Wert.",
+   "zugang": "Der Vergleich zweier gleicher Schaufeln wirft die Frage auf, was mit der einen passiert ist. Die Kinder kommen über Bürsten, Wischen und Ölen ins Handeln. Ob ihre Schilder taugen, erfahren sie, wenn fremde Kinder danach aufräumen.",
+   "bildung": "Die Kinder erleben, dass Dinge, die allen gehören, nur halten, wenn jemand für sie sorgt. Sie erfahren sich als Personen, deren Arbeit dem nächsten Kind nützt, und lernen, eine eigene Lösung an der Wirkung auf andere zu messen.",
+   "reduktion": "Behandelt werden Reinigen, Trocknen, Ölen und Aufbewahren. Schärfen und Fetten wird nur genannt, weil es Sache von Erwachsenen ist. Wie Rost chemisch entsteht, bleibt weg: Für diese Klasse genügt die richtige Vereinfachung, dass Öl das Metall vor Rost schützt.",
+   "lernaufgabe": "„Macht eure Geräte fit für den Winter und baut eine Ordnung, nach der ein anderes Team ohne zu fragen aufräumen kann.“ Die zweite Hälfte der Aufgabe stellt ein Kriterium, das die Gruppe nicht selbst zurechtbiegen kann. Sie muss überlegen, was jemand Fremdes auf dem Schild sieht.",
+   "methodik": "Erst wird gereinigt, dann geölt, denn Öl auf Erde schützt nichts. Die Schilder entstehen nach der Arbeit am Gerät, weil die Kinder dessen Form dann genau kennen. Statt eines Arbeitsblatts gibt es die Aufräumprobe, die zeigt, was ein ausgefülltes Blatt nicht zeigen könnte.",
+   "diff": "Alle reinigen, ölen, gestalten und räumen auf. Die Basis hat ein Handgerät, die Prüfkarte und die Bildvorlage mit Wort zum Nachzeichnen. Erweitert nimmt das Stielgerät, die Hinweiskarte und schreibt eine begründete Pflegeregel. Beim Austeilen der Schilder entscheidet die Lehrkraft, wer die Vorlage braucht: Wer beim Putzen die Karte nicht selbst lesen konnte, bekommt sie.",
+   "schwierig": "Kinder ölen reichlich und auch den Griff: Am trockenen Griff mit dem Finger prüfen lassen und Überschuss abwischen. Ein Team wird viel früher fertig als die anderen: Es prüft mit der Karte die Geräte des Nachbarteams. In der Aufräumprobe wird gefragt statt gelesen: Zurück zum Schild schicken und den unklaren Punkt danach gemeinsam ändern.",
+   "momente": "Beim Reinigen: Dreht das Kind das Gerät von selbst um oder erst nach einem Blick auf die Prüfkarte? Beim Ölen: Begründet es, warum der Griff trocken bleibt? Bei der Aufräumprobe: Sagt das Team nur „Das Schild ist schlecht“ oder nennt es, was man darauf nicht erkennt?"
+  },
+  "vorher": [
+   {
+    "t": "Geräte durchsehen: Splitter, lockere Stiele und scharfe Kanten aussortieren, Scheren, Sägen, Messer und frisch geschärfte Hacken wegschließen",
+    "tage": 7
+   },
+   {
+    "t": "Hakenleiste in Kinderhöhe anbringen lassen und prüfen",
+    "tage": 7
+   },
+   {
+    "t": "Eine rostige Pflanzschaufel besorgen, sonst eine alte mit nasser Erde verkrusten und trocknen lassen",
+    "tage": 3
+   },
+   {
+    "t": "Prüfkarten, Bildvorlagen, Planskizzen und Hinweiskarten drucken und schneiden, zwei Beispielschilder basteln",
+    "tage": 1
+   },
+   {
+    "t": "Plane ausbreiten, Geräte und Putzzeug je Team zusammenstellen, etwas Erde an die Geräte bringen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": []

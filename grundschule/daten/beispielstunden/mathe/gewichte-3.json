@@ -1,0 +1,524 @@
+{
+ "thema": "mathe/gewichte",
+ "titel": "Runter heißt schwer: Wir bauen Waagen aus Kleiderbügeln",
+ "kurz": "Die Kinder spüren mit den Armen, was schwerer ist, bauen eine Bügelwaage und ordnen drei Dinge von leicht nach schwer.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Gewichte mit einer selbst gebauten Waage nach dem Grundprinzip des Messens vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-12",
+    "t": "das Grundprinzip des Messens anwenden"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute baue ich eine Waage und finde heraus, was schwerer ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Kleiderbügelwaage",
+     "mass": "richtig",
+     "inhalt": "bei zwei Dingen das schwerere",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit zwei sehr verschieden schweren Dingen wie Stein und Schwamm",
+     "erw": "mit zwei ähnlich schweren Dingen wie Apfel und Kartoffel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Blick auf die Waage",
+     "mass": "mit den Wörtern „schwerer als“ oder „leichter als“",
+     "inhalt": "das Ergebnis des Wiegens",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Bildkarte und das Nachsprechen des Satzes",
+     "erw": "in einem ganzen eigenen Satz, auch mit „genauso schwer wie“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch mehrmaliges Wiegen",
+     "mass": "richtig",
+     "inhalt": "drei Dinge von leicht nach schwer",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Stein, Apfel und Schwamm und dem Legestreifen",
+     "erw": "mit vier Dingen und der Suche nach etwas genauso Schwerem"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "zuverlässig",
+     "inhalt": "die eigene Aufgabe an der Waage",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Rollenkarte in der Hand",
+     "erw": "und dabei ein anderes Kind an den Satz erinnern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Unsere Arme sind eine Waage",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt sich mit ausgestreckten Armen hin und nimmt in eine Hand einen Stein, in die andere einen Luftballon. Lässt den Stein-Arm sinken: „Was macht mein Arm? Warum?“\nLässt alle aufstehen und ruft: „Stein links!“, „Stein rechts!“, „Zwei gleiche Bälle!“ (Text „Arme-Waage“).\nGibt zwei Kindern je ein Ding in jede Hand und fragt die anderen: „Was zeigt die Waage?“\nHält Ballon und Kartoffel hoch: „Was ist größer? Was ist schwerer? Zeigt.“",
+    "kinder": "Sagen zum Beispiel: „Der Stein zieht runter, der ist schwer.“\nStehen auf und kippen die Arme: Die schwere Seite sinkt, bei gleichen Bällen bleiben beide Arme waagerecht.\nZeigen mit den Armen nach, was das Kind in der Mitte spürt.\nVermuten: „Der Ballon ist größer, die Kartoffel ist schwerer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 faustgroßer Stein, 1 Luftballon, 1 Kartoffel, 2 gleiche Bälle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ansagen zur Arme-Waage"
+     }
+    ],
+    "kommentar": "Der eigene Körper macht die Regel spürbar, bevor ein Gerät da ist: Schwer zieht nach unten. Ballon und Kartoffel stören die Vermutung, dass groß auch schwer heißt."
+   },
+   {
+    "phase": "Waage bauen und prüfen",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt an einer Waage drei Schritte: Bügel an den Stock hängen, links und rechts je einen Beutel an das Bügelende, Henkel mit Klebeband festkleben.\nGibt jeder Gruppe die Rollenkarten und erklärt sie mit dem Bild.\nFragt an den Gruppen: „Nichts drin. Hängt euer Bügel gerade?“ Hängt er schief, lässt sie den Beutel ein Stück verschieben.",
+    "kinder": "Schauen zu und zeigen die drei Schritte mit den Händen nach.\nNehmen je eine Rollenkarte.\nHängen Bügel und Beutel auf, warten, bis die Waage still ist, und zeigen mit beiden Händen waagerecht: „Gerade!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: 1 Bügel, 2 gleiche Beutel, Klebeband, 1 Stock über zwei Stuhllehnen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Die leere, gerade Waage ist der Vergleichspunkt. Erst wenn die Kinder ihn selbst hergestellt haben, bedeutet ein Kippen etwas.",
+    "auftrag": [
+     "9 Minuten",
+     "Baut eure Waage und prüft, ob sie leer gerade hängt.",
+     "In der Vierergruppe, jedes Kind mit seiner Rollenkarte",
+     "Vorgemachte Waage am Lehrertisch",
+     "Fertig, wenn der leere Bügel gerade hängt.",
+     "Lehrkraft schaut bei jeder Gruppe auf den Bügel",
+     "Kleiderbügelwaage bauen"
+    ]
+   },
+   {
+    "phase": "Erst die Hände, dann die Waage",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Stellt jeder Gruppe den Korb hin und sagt: „Erst fühlen die Hände, dann prüft die Waage.“\nRuft die Paare nacheinander auf und zeigt die Dinge dazu: Apfel und Schere, Stein und Schwamm, Ballon und Kartoffel, Apfel und Schwamm.\nGibt nach jedem Paar den Gong: „Rollenkarten weitergeben.“\nFragt: „Was habt ihr gefühlt? Was zeigt die Waage? Sag den Satz.“",
+    "kinder": "Ein Kind wiegt in den Händen, eines zeigt seine Vermutung, eines legt die Dinge in die Beutel, eines sagt den Satz.\nLassen die Waage los und warten, bis sie still ist.\nSagen: „Die Seite mit dem Stein ist unten. Der Stein ist schwerer als der Schwamm.“\nGeben nach jedem Gong die Karte nach rechts.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Korb mit Apfel, Schere, Stein, Schwamm, Luftballon, Kartoffel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzkarten mit Waagenbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong"
+     }
+    ],
+    "kommentar": "Vier Paare mit deutlichem Unterschied sichern, dass die Waage eindeutig antwortet. Bei vier Paaren hat jedes Kind jede Rolle einmal.",
+    "auftrag": [
+     "12 Minuten",
+     "Ratet mit den Händen und prüft dann mit der Waage.",
+     "In der Vierergruppe, Rollen wandern beim Gong",
+     "Satzkarten mit Waagenbild",
+     "Fertig, wenn vier Paare gewogen sind.",
+     "Die Waage zeigt, ob die Vermutung stimmt",
+     "Vier Paare: schwerer oder leichter?"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt auf die untere Seite und auf die passende Satzkarte, spricht den Satz nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wiegt danach Apfel und Kartoffel und sagt den ganzen Satz selbst."
+     }
+    ]
+   },
+   {
+    "phase": "Knobeln: Drei Dinge in eine Reihe",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt Stein, Apfel und Schere bereit und den Streifen mit „leicht“ und „schwer“: „Legt die drei Dinge in eine Reihe. Die Waage darf nur zwei Dinge auf einmal vergleichen.“\nFragt: „Wie oft habt ihr gewogen? Braucht ihr noch ein Mal?“\nBittet eine Gruppe, ihre Reihe zu zeigen und zu begründen.",
+    "kinder": "Wiegen zwei Dinge, legen sie in der Reihenfolge auf den Streifen und prüfen dann das dritte.\nEntdecken: Manchmal reichen zwei Wiegungen, manchmal braucht man eine dritte.\nZeigen: „Die Schere ist am leichtesten, der Stein am schwersten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Stein, Apfel, Schere, dazu 2 gleiche Klebestifte, 4 gleiche Bausteine, 1 Schwamm"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Legestreifen leicht und schwer"
+     }
+    ],
+    "kommentar": "Beim Ordnen müssen zwei Vergleiche verbunden werden. Das ist der erste Schritt zum Messen: Ein Ding steht zwischen zwei anderen.",
+    "auftrag": [
+     "10 Minuten",
+     "Legt drei Dinge von leicht nach schwer.",
+     "In der Vierergruppe",
+     "Legestreifen und Waage",
+     "Fertig, wenn drei Dinge in der Reihe liegen und ihr sie geprüft habt.",
+     "Nachbarpaare in der Reihe noch einmal wiegen",
+     "Stein, Apfel, Schere ordnen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet Stein, Apfel und Schwamm. Hier sind die Unterschiede sehr groß."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ordnet Stein, Apfel, Schere und Schwamm und sucht dann zwei Dinge, bei denen die Waage gerade bleibt, zum Beispiel die Klebestifte."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was sagt die Waage?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt die drei Satzkarten mit den Waagenbildern und fragt: „Welches Bild passt zu Stein und Schwamm?“\nZeigt eine Waage mit zwei zugebundenen Beuteln. In einem liegt der Stein, im anderen der Schwamm: „In welchem Beutel ist der Stein? Woher weißt du das?“\nFragt: „Ist das größere Ding immer das schwerere?“\nDaumenprobe: „Ich kann sagen, was die Waage zeigt.“",
+    "kinder": "Zeigen auf das passende Bild und sprechen den Satz.\nZeigen auf den unteren Beutel: „Der Stein ist da, die Seite ist unten.“\nAntworten: „Nein, der Ballon war groß und leicht.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzkarten mit Waagenbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Waage, 2 Beutel mit Tuch verdeckt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Beim verdeckten Beutel schließen die Kinder rückwärts von der Stellung der Waage auf den Inhalt. So wird die Regel zum Werkzeug."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Kleiderbügel, 2 gleiche Stoffbeutel oder Plastiktüten mit Henkel, Klebeband, 1 Stock oder Besenstiel über zwei Stuhllehnen, 1 Korb mit 1 Apfel, 1 Schere, 1 faustgroßen Stein, 1 trockenen Schwamm, 1 aufgeblasenen Luftballon (latexfrei), 1 Kartoffel, 2 gleichen Klebestiften, 4 gleichen Bausteinen\nLehrkraft: 1 Stein, 1 latexfreien Luftballon, 1 Kartoffel, 2 gleiche Bälle, 1 vorgebaute Waage mit Tuch, Gong\nReserve: je Gruppe 1 Stück Knete",
+  "notizen": "Plan B\n– Zu wenige Bügel: Zwei Gruppen teilen sich eine Waage und wechseln nach jedem Paar.\n– Zeit knapp: Ballon und Kartoffel nur vorführen, geordnet werden Stein, Apfel und Schwamm.\nErwartete Ergebnisse\n– Schwerer sind jeweils: Apfel (gegen Schere), Stein (gegen Schwamm), Kartoffel (gegen Ballon), Apfel (gegen Schwamm).\n– Reihe von leicht nach schwer: Schwamm, Schere, Apfel, Stein.\nSicherheit\n– Steine nur legen. Der Stock liegt fest auf den Lehnen und ist mit Klebeband gesichert, niemand setzt sich auf diese Stühle.\n– Bei Latexallergie nur latexfreie Ballons oder ein Wasserball. Keine Nüsse in den Körben.\nOrganisation\n– Sechs Vierergruppen. Früh Fertige suchen ein Ding, das schwerer ist als der Apfel.",
+  "sachanalyse": "Gewicht fühlen und vergleichen\n– Vom Volumen eines Gegenstandes lässt sich nicht allein auf sein Gewicht schließen, deshalb sind Erfahrungen mit den Händen wichtig [[pkepkgv]]\n– Kinder sollen immer wieder Gewichte von Gegenständen miteinander vergleichen und auswiegen [[pkepkgew 1]]\n– Zum Vergleichen eignen sich Dinge, die Kinder oft in der Hand halten [[pkepkgew 1]]\n– Beim Vergleichen mit den Händen sind ähnliche Gewichte sinnvoll, weil sich dann das Nachwiegen lohnt [[pkepkgew 1]]\nDie Balkenwaage\n– Durch Messungen werden Vermutungen über eine Größe geprüft [[pkdwgm]]\n– Das Messprinzip lässt sich an der Balkenwaage erklären: Gleich schwere Wägestücke werden aufgelegt, bis Gleichgewicht herrscht [[pkepkmk]]\n– Die Funktionsweise von Tafel- und Balkenwaagen soll im Unterricht besprochen werden, auch im Unterschied zur Digitalwaage [[pkepkgew 1]]\nSprache\n– Die Wendungen leichter als, genauso schwer wie und schwerer als werden an Bildern von Balkenwaagen geübt [[pkddomgew pkddomgew:1]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Wörter schwer und leicht aus dem Alltag. Sie können zu viert mit Gegenständen arbeiten. Lesen und Zahlen sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Wörter schwer und leicht verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Vermutung durch Zeigen äußern",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe auf den Gong hin eine Karte weitergeben",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das größere Ding ist auch das schwerere."
+    },
+    {
+     "t": "Die Seite, die oben ist, hat mehr Gewicht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Deutlich verschiedene Dinge und Satzkarten mit Bild für Kinder, die noch wenig sprechen",
+     "art": "diff"
+    },
+    {
+     "t": "Vier Dinge ordnen und Gleichschweres suchen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Satzmuster mit „schwerer als“ und „leichter als“ im Chor sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Waagen vorher bauen und mit den Körbdingen testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an der Kleiderbügelwaage richtig bei zwei Dingen das schwerere zeigen.",
+   "Der Schüler kann beim Blick auf die Waage mit den Wörtern „schwerer als“ oder „leichter als“ das Ergebnis des Wiegens beschreiben.",
+   "Der Schüler kann durch mehrmaliges Wiegen richtig drei Dinge von leicht nach schwer ordnen.",
+   "Der Schüler kann in der Vierergruppe zuverlässig die eigene Aufgabe an der Waage übernehmen."
+  ],
+  "vorher": [
+   {
+    "t": "Eine Waage probebauen: Sie muss leer gerade hängen und bei Apfel gegen Schere und bei Schere gegen Schwamm deutlich kippen.",
+    "tage": 5
+   },
+   {
+    "t": "Kleiderbügel, Beutel und Stöcke für 6 Gruppen besorgen, Eltern um Bügel bitten",
+    "tage": 7
+   },
+   {
+    "t": "6 Körbe mit den Dingen packen und die Karten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ansagen zur Arme-Waage",
+    "art": "text",
+    "text": "„Ich bin eine Waage. Meine Arme sind gerade.“\n„Jetzt habe ich links einen Stein.“ (linker Arm sinkt)\n„Jetzt habe ich rechts einen Stein.“\n„Jetzt sind in beiden Händen gleiche Bälle.“ (beide Arme gerade)\n„Jetzt ist links der Ballon und rechts die Kartoffel.“\nRegel zum Mitsprechen: „Schwer geht runter, leicht geht rauf.“"
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Fühlen",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Zeigen",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Legen",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Sagen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzkarten mit Waagenbild",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "… ist schwerer als …",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><path d='M60 8 L60 30 M20 46 L100 18 M20 46 L20 60 M100 18 L100 32'/><path d='M8 60 h24 l-4 14 h-16 z M88 32 h24 l-4 14 h-16 z'/><circle cx='60' cy='8' r='4'/></g></svg>"
+     },
+     {
+      "v": "… ist leichter als …",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><path d='M60 8 L60 30 M20 18 L100 46 M20 18 L20 32 M100 46 L100 60'/><path d='M8 32 h24 l-4 14 h-16 z M88 60 h24 l-4 14 h-16 z'/><circle cx='60' cy='8' r='4'/></g></svg>"
+     },
+     {
+      "v": "… ist genauso schwer wie …",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><path d='M60 8 L60 30 M20 32 L100 32 M20 32 L20 46 M100 32 L100 46'/><path d='M8 46 h24 l-4 14 h-16 z M88 46 h24 l-4 14 h-16 z'/><circle cx='60' cy='8' r='4'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Legestreifen leicht und schwer",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "leicht  ▸  ▸  ▸  ▸  ▸  schwer",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Waage\n\nBild 1: Bügel gerade, beide Beutel leer\nBild 2: Stein-Seite unten, Schwamm-Seite oben\n\nMerkspruch mit Bild: Schwer geht runter, leicht geht rauf."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Genauso schwer aus Knete",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Erkunden"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Gibt jeder Gruppe Knete: „Macht eine Kugel, die genauso schwer ist wie die Kartoffel. Die Waage sagt, wann ihr fertig seid.“\nFragt: „Die Waage ist schief. Gebt ihr Knete dazu oder nehmt ihr welche weg?“",
+   "kinder": "Schätzen mit den Händen, hängen Kartoffel und Kugel ein und warten.\nGeben Knete dazu oder nehmen welche weg, bis der Bügel gerade hängt.\nSagen: „Die Kugel ist genauso schwer wie die Kartoffel.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Stück Knete, die Kartoffel, die Waage"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Reihen früh liegen. Die Kinder stellen Gleichgewicht selbst her und müssen dafür aus der Schräglage ablesen, was fehlt."
+  },
+  "dida": {
+   "gegenwart": "Kinder in Klasse 1 merken beim Tragen von Ranzen, Einkaufstasche oder Geschwisterkind, dass manches schwer ist. Auf der Wippe erleben sie, dass die schwerere Seite unten ist. Sie sagen „schwer“ und „leicht“, vergleichen aber selten zwei Dinge gezielt.",
+   "zukunft": "Wer zwei Dinge an der Waage vergleichen und drei ordnen kann, kann später mit lauter gleichen Stücken messen und dann Gramm und Kilogramm verstehen. Die Sätze mit „schwerer als“ werden beim Vergleichen aller Größen gebraucht.",
+   "struktur": "Die Stellung der Waage zeigt die Beziehung zwischen zwei Dingen: unten schwerer, oben leichter, gerade gleich schwer. Wird die Beziehung umgedreht gesprochen, wechselt das Wort. Aus zwei Vergleichen lässt sich manchmal ein dritter schließen.",
+   "exemplar": "Die Bügelwaage steht für das Vergleichen ohne Zahlen, mit dem jedes Messen beginnt. Ein Gerät gibt eine Antwort, die vom eigenen Eindruck unabhängig ist. Dasselbe geschieht später beim Messen von Längen mit einem Lineal.",
+   "zugang": "Die eigenen Arme werden zur Waage und kippen mit. So wird „schwer geht runter“ erst gespürt und dann gesehen. Der große, leichte Ballon neben der Kartoffel macht fraglich, ob man dem Auge trauen kann.",
+   "reduktion": "Ausgewählt ist allein der Vergleich zweier Dinge und das Ordnen von dreien. Zahlen, Einheiten und Ablesen bleiben weg. „Schwerer“ statt „größere Masse“ ist für Kinder richtig, weil beide Dinge am selben Ort hängen. Die Hebellänge wird nicht besprochen, deshalb hängen die Beutel immer ganz außen am Bügel.",
+   "methodik": "Erst fühlen die Hände, dann prüft die Waage, damit jede Wiegung eine Vermutung beantwortet. Die Kinder bauen die Waage selbst und stellen sie leer gerade ein, sonst wäre ein schiefer Bügel kein Zeichen für Gewicht. Vier Rollen und vier Paare sorgen dafür, dass niemand nur zuschaut. Die Sätze werden an der Waage gesprochen, nicht abgelesen.",
+   "diff": "Alle bauen, wiegen und übernehmen jede Rolle. Basis zeigt auf die untere Seite, spricht den Satz nach und ordnet drei sehr verschiedene Dinge. Erweitert sagt eigene Sätze, ordnet vier Dinge und sucht Gleichschweres. Die Lehrkraft hört beim zweiten Paar zu: Wer den Satz schon frei sagt, bekommt danach Apfel und Kartoffel.",
+   "schwierig": "„Oben ist schwerer“: beide Dinge in die ausgestreckten Hände geben und die Arme sinken lassen. Die Waage wird angestoßen: Hände auf den Rücken, bis sie still ist. Beim Ordnen werden nur zwei Dinge gewogen und das dritte geraten: fragen, mit wem das dritte noch nicht auf der Waage war."
+  }
+ },
+ "blaetter": []
+}

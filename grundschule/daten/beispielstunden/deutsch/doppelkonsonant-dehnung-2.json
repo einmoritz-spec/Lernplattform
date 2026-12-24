@@ -132,16 +132,13 @@
     "kinder": "Lauschen und sagen: „Überall ein langes i.“\nLegen die Kärtchen in die Lücken und lesen die Wörter.\nVermuten: „ie, weil ich das oft sehe.“\nKreuzen auf dem Blatt ihre Vermutung an.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "drei Wortkarten Br_f, T_ger, _m"
-     },
-     {
-      "typ": "frei",
-      "name": "Kärtchen ie, i, ih"
-     },
-     {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lückenwörter und Kärtchen"
      }
     ],
     "kommentar": "Eine offene Vermutung macht aus der Rechtschreibregel eine Frage, die die Kinder selbst prüfen wollen.",
@@ -166,15 +163,17 @@
     "kinder": "Vergleichen die beiden Wörter und machen die Zeichen nach.\nZeigen bei Wiese, Tier, Igel, vier lang, bei Kiste, Ring, Milch, Pinsel kurz.\nNennen zu zweit ein eigenes Wort mit langem i.\nSchauen zu und wiederholen die Schritte: hören, Streifen, Strich.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "drei fertige Streifen die, sie, wie"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Streifen die, sie, wie"
      },
      {
-      "typ": "frei",
-      "name": "ein leerer Streifen und die Tabelle vom Forscherblatt"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Hörkarte"
      }
     ],
-    "kommentar": "Ohne sicheres Hören landen Wörter wie Kiste in der Sammlung. Die Probe und die vorgemachte Notiz entlasten die Forscherphase.",
+    "kommentar": "Wer kurz und lang verwechselt, sammelt Kiste mit. Die kurze Probe und die vorgemachte Notiz sorgen dafür, dass die spätere Zählung stimmt.",
     "kommentarAp": "Alle antworten gleichzeitig mit Gesten, niemand steht allein mit einer falschen Antwort da."
    },
    {
@@ -192,41 +191,49 @@
      1,
      2
     ],
-    "lehrer": "Gibt jedem Paar ein Buch, zwei Seiten sind mit Klebezetteln markiert, dazu 10 Streifen und einen dicken Stift.\nSetzt sich zuerst zu den Basis-Paaren (eine Seite) und prüft ihre ersten drei Wörter: „Sprich es. Ist das i lang?“\nGibt fertigen Paaren die Forscherkarte Sonderfälle.\nSagt bei Minute 18: „Legt am Vierertisch eure Streifen zusammen. Doppelte kommen in den Umschlag.“",
-    "kinder": "Kind A liest Satz für Satz leise vor, Kind B hört auf das lange i. Nach einer Seite (Basis: nach der halben Seite) tauschen sie.\nSchreiben jedes neue Wort groß auf einen Streifen und machen in der Tabelle einen Strich bei ie, i oder ih.\nLegen am Vierertisch doppelte Streifen übereinander und prüfen gemeinsam Zweifelsfälle.",
+    "lehrer": "Gibt jedem Paar ein Buch, zwei Seiten sind mit Klebezetteln markiert, dazu 10 weiße und 2 gelbe Streifen und einen dicken Stift: „Die gelben sind nur für Wörter mit i oder ih.“\nSetzt sich zuerst zu den Basis-Paaren (eine Seite) und prüft ihre ersten drei Wörter: „Sprich es. Ist das i lang?“\nGibt fertigen Paaren die Forscherkarte Sonderfälle.\nSagt bei Minute 18: „Legt am Vierertisch eure Streifen zusammen. Doppelte kommen in den Umschlag.“",
+    "kinder": "Kind A liest Satz für Satz leise vor, Kind B hört auf das lange i. Nach einer Seite (Basis: nach der halben Seite) tauschen sie.\nSchreiben jedes neue Wort groß auf einen Streifen, Wörter mit i oder ih auch dann, wenn die weißen Streifen schon voll sind, und machen in der Tabelle einen Strich bei ie, i oder ih.\nLegen am Vierertisch doppelte Streifen übereinander und prüfen gemeinsam Zweifelsfälle.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar ein Buch mit zwei markierten Seiten"
-     },
-     {
-      "typ": "frei",
-      "name": "je Paar 10 Papierstreifen und ein dicker Stift"
-     },
-     {
-      "typ": "frei",
-      "name": "Forscherkarte Sonderfälle"
-     },
-     {
-      "typ": "frei",
-      "name": "je Vierertisch ein Umschlag"
+      "name": "je Paar 1 Buch, 10 Streifen und 2 farbige Reservestreifen, 1 Stift"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Forscherkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Zweifelsfälle"
      }
     ],
-    "kommentar": "Die Kinder gewinnen ihre Daten selbst an echtem Text. Die Grenze von 10 Streifen je Paar hält die spätere Sammlung überschaubar.",
+    "kommentar": "Die Kinder gewinnen die Daten selbst an echtem Text. Die gelben Streifen verhindern, dass häufige ie-Wörter alle Plätze belegen und die seltenen Schreibungen fehlen.",
     "kommentarAp": "Feste Rollen mit Tausch geben beiden Kindern Arbeit. Der Vergleich am Vierertisch bringt Bewegung in die Ergebnisse, bevor sie öffentlich werden.",
     "auftrag": [
      "18 Minuten suchen, 4 Minuten vergleichen",
-     "Sucht Wörter mit langem i, schreibt Streifen und macht Striche.",
+     "Lesen, hören, Streifen schreiben, Strich machen",
      "Zu zweit, dann am Vierertisch",
      "Hörzeichen Biene und Birne, die Lehrkraft",
-     "Fertig, wenn beide Seiten durchsucht oder 10 Streifen voll sind.",
+     "Fertig, wenn eure Seiten durchsucht sind oder die Streifen voll sind.",
      "Am Vierertisch jedes Wort laut sprechen",
-     "Buch, Streifen, Tabelle auf dem Forscherblatt"
+     "Sucht Wörter mit langem i."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine markierte Seite, Hörkarte Biene und Birne. Die ersten drei Wörter werden mit der Lehrkraft geprüft, nach einer halben Seite tauschen die Rollen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei markierte Seiten. Wer fertig ist, bearbeitet zu zweit die Forscherkarte Sonderfälle."
+     }
     ]
    },
    {
@@ -251,18 +258,24 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Tafel mit den Spaltenschildern ie, i, ih und dem Kasten „Sonderfall“"
-     },
-     {
-      "typ": "frei",
-      "name": "Klebestreifen"
+      "name": "Tafel, Klebestreifen"
      },
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Spaltenschilder und Streifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Zweifelsfälle"
      }
     ],
-    "kommentar": "Aus Streifen wird ein Säulendiagramm, an dem das Verhältnis ohne Prozentrechnung sichtbar ist. Der Ruf „haben wir“ macht aus dem Warten ein Vergleichen.",
+    "kommentar": "Aus den Streifen entstehen Säulen, an deren Höhe man das Verhältnis ohne Prozentrechnung abliest. Der Ruf „haben wir“ hält die Wartenden beim Vergleichen.",
     "kommentarAp": "Jeder Tisch trägt zum gemeinsamen Ergebnis bei. Das Aufstehen und Kleben ist zugleich die Bewegung nach der stillen Suche."
    },
    {
@@ -285,14 +298,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Wortkarten, 6 Blätter A4, Buntstifte"
+      "name": "6 Blätter A4, 1 Plakatbogen, Buntstifte"
      },
      {
-      "typ": "frei",
-      "name": "Plakatbogen „Unsere Merkwörter mit i und ih“"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Wortkarten für die Werkstatt"
      }
     ],
-    "kommentar": "Merkwörter werden durch eigenes Bild oder Spruch und durch Schreiben aus dem Gedächtnis gesichert, nicht durch Regelsuche.",
+    "kommentar": "Die kleinen Säulen folgen keiner Regel, die Kinder dieser Klasse nutzen könnten. Darum werden sie mit Bild oder Spruch verbunden und verdeckt aufgeschrieben.",
     "kommentarAp": "Eigene Sprüche dürfen albern sein, das hilft beim Behalten und gibt auch zurückhaltenden Kindern eine Idee zum Zeigen.",
     "auftrag": [
      "20 Minuten",
@@ -324,15 +338,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "die Säulen an der Tafel, das Merkwort-Plakat"
+      "name": "Säulen an der Tafel, Merkwort-Plakat"
      }
     ],
-    "kommentar": "Die Grenze des Befunds wird ausgesprochen: ie ist der erste Versuch, aber keine Regel ohne Ausnahme.",
+    "kommentar": "Die Vermutung vom Anfang wird an den eigenen Daten geprüft. Gleichzeitig wird die Grenze ausgesprochen: ie ist der erste Versuch, nicht die einzige Schreibung.",
     "kommentarAp": "Die Kinder sehen, was sie selbst herausgefunden haben. Der Daumen zeigt, wer weiter üben muss."
    }
   ],
-  "material": "Drei Wortkarten „Br_f“, „T_ger“, „_m“; Kärtchen ie, i, ih; drei fertige Streifen „die“, „sie“, „wie“\nJe Paar ein Buch aus Klasse oder Bücherei (Lesebuch oder Kinderbuch) mit zwei markierten Seiten, für Basis-Paare eine Seite; 10 Streifen (etwa 20 mal 4 cm), 1 dicker Stift\nForscherkarten Sonderfälle für Erweitert (Text in den Notizen), Hörkarte „Biene, Birne“ mit beiden Bildern für Basis\nJe Kind das Forscherblatt; 6 Umschläge für Doppelte\nTafel: Spaltenschilder ie, i, ih und Kasten „Sonderfall“, Klebestreifen\n6 Wortkarten: „mir, dir, wir“, „Tiger“, „Igel“, „Kino“, „ihm, ihn“, „ihr“; 6 Blätter A4; Plakatbogen; Buntstifte; Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Das lange i wird meistens ie geschrieben, Wörter mit i oder ih sind wenige und werden gemerkt.\n– Die Kinder zählen verschiedene Wörter, nicht jedes Vorkommen. Ihre Zahlen sind deshalb nicht mit Prozentwerten aus der Forschung zu vergleichen; es zählt der deutliche Abstand der ie-Säule.\n– Vorher ausprobieren: Auf den markierten Seiten müssen zusammen mindestens 8 verschiedene ie-Wörter stehen (ohne die, sie, wie) und mindestens eines mit i oder ih.\n\nText der Forscherkarte Sonderfälle\n– Sprich: sieht, zieht, ihm, ihr, Tiger. Überall ein langes i. Wie sieht es geschrieben aus?\n– Bilde zu „sieht“ und „zieht“ die Grundform. Wo hörst oder siehst du das h wieder?\n– Geht das auch bei „ihm“? Was machst du dann?\n– Lösung: se-hen und zie-hen, das h gehört zur Grundform und trennt die Silben; „sieht“ und „zieht“ kommen in die ie-Säule. „ihm“ und „ihr“ lassen sich so nicht erklären, sie sind Merkwörter. „Tiger“ hat nur i.\n\nZweifelsfälle beim Sammeln\n– „vierzehn“, „vierzig“: ie geschrieben, aber meist kurz gesprochen. In den Kasten „Sonderfall“.\n– „Familie“: Das lange i steckt in „mi“ und wird nur i geschrieben. Das ie am Ende ist kein langes i, denn man spricht i und e. Kasten „Sonderfall“.\n– „sieht“, „zieht“: ie-Säule.\n– Namen aus den Büchern werden nicht gesammelt.\n\nDifferenzierung\n– Basis: eine markierte Seite, Hörkarte „Biene, Birne“, die ersten drei Wörter mit der Lehrkraft; in der Werkstatt Karte „mir, dir, wir“.\n– Erweitert: zwei Seiten, Forscherkarte Sonderfälle, in der Werkstatt Karte „ihm, ihn“ oder „ihr“ mit Erklärung zu „sieht“.\n– Sprache: Biene, Birne, Tiger, Igel mit Bildern klären. Wer die Länge noch schwer hört, arbeitet mit dem Partnerkind, das vorspricht.\n\nWenn die Zeit knapp wird\n– Beim Verdeckt-Schreiben reicht ein Wort, die anderen kommen in die Wochenplanarbeit.\n– In der Auswertung klebt jeder Tisch höchstens fünf neue Wörter.",
+  "material": "Je Paar 1 Buch mit 2 markierten Seiten, 10 weiße und 2 gelbe Streifen, 1 dicker Stift\nJe Kind das Forscherblatt\n6 Umschläge für doppelte Streifen, Klebestreifen\n6 Blätter A4, 1 Plakatbogen „Unsere Merkwörter mit i und ih“, Buntstifte",
+  "notizen": "Plan B\n– Stehen in einem Buch kaum Wörter mit i oder ih, liegen drei Sätze bereit: „Gib mir den Ball. Ihr geht zum Kino. Der Tiger frisst ihm nichts weg.“\n– Fehlt die Zeit, klebt jeder Tisch höchstens fünf neue Wörter und schreibt verdeckt nur ein Merkwort.\nErwartete Ergebnisse\n– Die ie-Säule ist deutlich höher als die beiden anderen. Die Kinder zählen verschiedene Wörter, ihre Zahlen sind deshalb nicht mit Prozentangaben aus der Forschung zu vergleichen.\n– Reserve: Wiese, Zwiebel, Brief mit ie, dir mit i, ihr mit ih.\nOrganisation\n– Basis-Paare in der Werkstatt an der Karte „mir, dir, wir“, sichere Gruppen an „ihm, ihn“ oder „ihr“ mit Erklärung zu „sieht“.\n– Wer die Länge schwer hört, arbeitet mit einem Partnerkind, das vorspricht.",
   "sachanalyse": "Wie das lange i geschrieben wird\n– Etwa 83 % der Fälle mit langem i werden ie geschrieben, etwa 14 % ih wie in ihm, ihn, ihr, nur etwa 3 % einfach i wie in Fibel [[betzdroll20 58–59]]\n– Eine andere Zählung nennt für ie etwa 75 % der Wörter [[gutzmann14 6]]\n– Der lange Vokal i wird in der Regel als ie geschrieben, andere lange Vokale werden meist gar nicht markiert [[hgr 9]]\n– Im Unterricht kommt ie zuerst, am besten im Vergleich von Biene und Birne; Igel ist als erstes Wort ungünstig, weil es eine Ausnahme ist [[betzdroll20 59]]\nAusnahmen und Merkwörter\n– Zu den Ausnahmen gehören mir, dir, wir und Fremdwörter wie Maschine [[betzdroll20 59–60]]\n– Wörter wie wir, dir, Tiger, Biber, Igel und Kino haben ein langes i ohne e und werden auswendig gelernt [[gwb 204, 207]]\n– Fremdwörter, Funktionswörter und Ausnahmen werden als Merkwörter gelernt [[hgr 11]]\nFehler und das h\n– Schreibungen wie zimlich zeigen ein vergessenes ie; dann hilft der Hinweis, dass das lange i meist ie geschrieben wird [[hgr 19]]\n– Das silbentrennende h wie in sehen lässt sich über die Grundform erschließen, anders als das Dehnungs-h [[hgr 9]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Texte selbstständig und schreiben Wörter ab. Lange und kurze Selbstlaute haben sie schon gehört, die Schreibungen ie, i und ih kennen sie aus Wörtern, aber noch nicht im Vergleich.",
   "lv": {
@@ -409,7 +423,211 @@
    "Die Schülerinnen und Schüler können auf Buchseiten zu zweit sorgfältig Wörter mit langem i nach ie, i und ih ordnen.",
    "Die Schülerinnen und Schüler können an den drei Wortsäulen der Klasse in einem eigenen Satz beschreiben, welche Schreibung des langen i am häufigsten vorkommt.",
    "Die Schülerinnen und Schüler können mit einem selbst erfundenen Spruch oder Bild richtig ein Merkwort ohne ie einprägen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Lückenwörter für die Mitte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Br_f",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "T_ger",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "_m",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ie",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "i",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ih",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schreibstreifen und Schilder für die Säulen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "die",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "sie",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wie",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ie",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "i",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ih",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sonderfall",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Hörkarte Biene und Birne",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Biene: lang",
+      "r": "",
+      "bild": "bilder/sachunterricht/bienen/honigbiene-lavendel.webp"
+     },
+     {
+      "v": "Birne: kurz",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/birne.webp"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Forscherkarte Sonderfälle",
+    "art": "text",
+    "text": "1. Sprich: sieht, zieht, ihm, ihr, Tiger. Überall ein langes i. Wie sieht es geschrieben aus?\n2. Bilde zu „sieht“ und „zieht“ die Grundform. Wo siehst du das h wieder?\n3. Geht das auch bei „ihm“? Was machst du dann?\n\nLösung: se-hen und zie-hen, das h gehört zur Grundform und trennt die Silben. „sieht“ und „zieht“ kommen in die ie-Säule. „ihm“ und „ihr“ lassen sich so nicht erklären, es sind Merkwörter. „Tiger“ hat nur i."
+   },
+   {
+    "id": "k5",
+    "name": "Wortkarten für die Werkstatt",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "mir, dir, wir",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tiger",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Igel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kino",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ihm, ihn",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ihr",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Zweifelsfälle beim Sammeln",
+    "art": "text",
+    "text": "vierzehn, vierzig: mit ie geschrieben, aber meist kurz gesprochen. In den Kasten „Sonderfall“.\nFamilie: Das lange i steckt in „mi“ und wird nur i geschrieben. Das ie am Ende spricht man als i und e. Kasten „Sonderfall“.\nsieht, zieht: ie-Säule.\nNamen aus den Büchern werden nicht gesammelt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Wort für die Säule",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Jetzt kommen Wörter, die nicht in euren Büchern standen. Schreibt jedes so, wie ihr es zuerst probieren würdet.“\nDiktiert: Wiese, Zwiebel, Brief, dir, ihr.\nFragt: „Bei welchem Wort hat der erste Versuch nicht gereicht?“",
+   "kinder": "Schreiben die fünf Wörter auf die Rückseite.\nPrüfen mit dem Nachbarkind an Säulen und Merkwort-Plakat.\nSagen: „Bei dir und ihr braucht man kein e, das muss ich wissen.“",
+   "medien": [],
+   "kommentar": "Die Kinder wenden den Befund auf neue Wörter an und erleben, wann er trägt und wann nicht. Lohnt sich, wenn die Werkstatt früher fertig ist. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "vorher": [
+   {
+    "t": "Je Paar ein Lese- oder Kinderbuch wählen, zwei Seiten mit Klebezetteln markieren und prüfen: zusammen mindestens 8 verschiedene ie-Wörter (ohne die, sie, wie) und mindestens eines mit i oder ih",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden, Streifen zuschneiden (etwa 20 mal 4 cm), davon ein Teil gelb",
+    "tage": 1
+   },
+   {
+    "t": "Spaltenschilder unten an die Tafel kleben, darüber Platz für die Säulen lassen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Das lange i steht für Laute, die auf mehrere Arten geschrieben werden, von denen eine weit vorn liegt. An ihm lernen die Kinder ein Vorgehen: sammeln, zählen, die häufigste Schreibung zuerst probieren und die seltenen Wörter einzeln merken. Dasselbe Vorgehen trägt später bei v und f.",
+   "gegenwart": "Wörter wie spielen, viel, lieb, Tier oder wir stehen in fast jedem Text, den Drittklässler schreiben. Gerade weil sie so oft vorkommen, fällt ein vergessenes e oder ein überflüssiges e im eigenen Heft immer wieder auf.",
+   "zukunft": "Die Kinder brauchen die Unterscheidung von erstem Versuch und Merkwort für alle weiteren Rechtschreibfragen. Das Zählen und Darstellen in Säulen kehrt in Mathematik bei Diagrammen wieder. Das h in sieht bereitet das Arbeiten mit der Grundform vor.",
+   "struktur": "Ein gehörter Laut entspricht hier nicht nur einer Schreibung. Die Häufigkeit entscheidet, was man zuerst probiert, sagt aber nichts über das einzelne Wort. Darum gehören Regelvorschlag und Merkwortliste zusammen: Das eine trägt die große Säule, das andere die kleinen.",
+   "zugang": "Die Frage, welche Schreibung gewinnt, macht aus der Rechtschreibung einen Wettbewerb, dessen Ausgang noch offen ist. Die Kinder setzen auf eine Vermutung und prüfen sie an Büchern, die sie kennen. Die wachsenden Säulen zeigen das Ergebnis ohne eine einzige Erklärung der Lehrkraft.",
+   "reduktion": "Betrachtet werden nur ie, i und ih im Wortinneren und am Wortanfang. ieh wird über die Grundform in die ie-Säule gerechnet, Endungen wie in Familie kommen in den Sonderfall. Prozentzahlen bleiben weg. Dass die Bücherzählung die Verhältnisse nur ungefähr abbildet, reicht für die Entscheidung, ie zuerst zu probieren.",
+   "methodik": "Die Vermutung steht vor der Suche, damit die Zählung eine Frage beantwortet. Gesammelt wird in echten Büchern und nicht auf einer vorbereiteten Wortliste, weil eine Liste das Ergebnis schon enthielte. Die Streifen lassen Doppelte wegsortieren, was eine Strichliste an der Tafel nicht könnte.",
+   "diff": "Alle suchen, kleben und finden mit einem Spruch ein Merkwort. Basis: eine Seite, Hörkarte Biene und Birne, die ersten drei Wörter gemeinsam geprüft, Satzanfang für den Befund. Erweitert: zwei Seiten und die Forscherkarte Sonderfälle. Entschieden wird in der Hörprobe: Wer die Zeichen verzögert zeigt, arbeitet mit Basis-Material.",
+   "schwierig": "Kinder sammeln jedes Wort mit den Buchstaben ie oder auch Kiste und Milch: laut sprechen und mit dem Zeichen für lang oder kurz prüfen. Sie zählen dasselbe Wort mehrfach: Streifen übereinanderlegen. Nach der Auswertung heißt es „immer ie“: auf Tiger und mir an der Tafel zeigen."
+  }
  },
  "blaetter": [
   {
@@ -418,7 +636,8 @@
    "s": {
     "titel": "Forscherblatt: ie, i oder ih?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

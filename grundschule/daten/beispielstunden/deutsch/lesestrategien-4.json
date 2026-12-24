@@ -1,0 +1,724 @@
+{
+ "thema": "deutsch/lesestrategien",
+ "titel": "Halt, Stolperstelle! Was tun, wenn ich etwas nicht verstehe?",
+ "kurz": "Die Kinder markieren beim Lesen, was sie nicht verstehen, probieren drei Hilfen aus und nehmen sie als Lesezeichen mit.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Beim Lesen merken, wo etwas unklar bleibt, und die Stelle mit einer passenden Hilfe klären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-15",
+    "t": "zum Verständnis wiederholend lesen"
+   }
+  },
+  "grobziel2": "Sich mit einem Partnerkind über unklare Stellen verständigen und die hilfreiche Strategie nennen",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-3",
+    "t": "auf Gehörtes/Gesehenes reagieren und Verstehen bzw. Nichtverstehen zum Ausdruck bringen (verbal oder gestischmimisch)"
+   }
+  },
+  "kinderziel": "Ich merke, wenn ich etwas nicht verstehe, und ich weiß, was ich dann tun kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim ersten Lesen der sechs Sätze",
+     "mass": "mit einem Steinchen",
+     "inhalt": "jede Stelle, die sie nicht verstehen,",
+     "op": "markieren"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "in den Sätzen mit Silbenpunkten",
+     "erw": "auch bei Wörtern, die sie lesen, aber nicht erklären können"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit",
+     "mass": "passend zur Stolperstelle",
+     "inhalt": "eine der drei Hilfen",
+     "op": "ausprobieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit „Lies noch einmal“ und „Zerlege das Wort“ und der Bildkarte zum Kobel",
+     "erw": "mit den Nachbarsätzen die Bedeutung erschließen und im Wörterbuch prüfen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Austausch mit dem Partnerkind",
+     "mass": "an einem eigenen Stolperwort",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "welche Hilfe geklappt hat und welche nicht"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mir hat geholfen …“",
+     "erw": "mit einer Begründung, warum diese Hilfe zu dem Wort passte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim neuen Absatz",
+     "mass": "selbstständig und mit dem Lesezeichen",
+     "inhalt": "eine passende Hilfe",
+     "op": "anwenden"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger auf der Hilfe, die gerade benutzt wird",
+     "erw": "und dem Partnerkind ein Wort aus dem Absatz erklären"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Ich stolpere laut",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Liest den Eulentext laut vor und denkt dabei laut (Text „Lautes Denken“).\nStoppt bei jedem Stolperwort mit der Hand in der Luft: „Halt! Das verstehe ich noch nicht.“\nProbiert sichtbar je eine Hilfe aus: noch einmal lesen, zerlegen, fragen.\nMalt für jede Hilfe ein Zeichen an die Tafel.\nFragt: „Was habe ich gemacht, statt einfach weiterzulesen?“",
+    "kinder": "Hören und schauen zu.\nHeben die Hand, wenn die Lehrkraft stolpert.\nSagen: „Du hast das Wort geteilt.“, „Du hast nochmal gelesen.“, „Du hast uns gefragt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lautes Denken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder sehen, dass auch geübte Leser stocken und was dann geschieht. Der andere Text verrät nichts vom Blatt.",
+    "kommentarAp": "Wenn die Lehrkraft offen stolpert, wird Nichtverstehen normal statt peinlich."
+   },
+   {
+    "phase": "Verstehensphase 1: Meine Steinchen",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt die Blätter aus (Basis oder Erweitert, äußerlich gleich aufgebaut) und je Kind 6 Steinchen.\nSagt: „Lies Satz für Satz. Wo du stolperst, legst du ein Steinchen in die erste Spalte. Du musst noch nichts lösen.“\nBeobachtet, wer keine Steine legt, und fragt leise: „Was ist ein Kobel?“",
+    "kinder": "Lesen leise, manche mit Flüsterstimme.\nLegen bei unklaren Sätzen einen Stein.\nWer fertig ist, liest die Sätze noch einmal und schaut, ob ein Stein dazukommt oder wegkann.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Muggelsteine"
+     }
+    ],
+    "kommentar": "Erst nur merken, dann helfen: So wird die Überwachung des Verstehens als eigener Schritt geübt.",
+    "kommentarAp": "Steine legen ist still und sichtbar, niemand muss sagen, dass er etwas nicht weiß.",
+    "auftrag": [
+     "8 Minuten",
+     "Lies die sechs Sätze und lege bei jeder Stolperstelle einen Stein.",
+     "Allein, mit Flüsterstimme",
+     "Steinchen, Silbenpunkte bei Basis",
+     "Fertig, wenn du alle sechs Sätze gelesen hast.",
+     "Zweites Lesen",
+     "Blatt Teil 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest Blatt Basis mit Silbenpunkten und hat die Bildkarte „Kobel“ verdeckt neben sich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest Blatt Erweitert ohne Punkte und legt auch bei Wörtern einen Stein, die es nicht erklären könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Verstehensphase 2: Zu zweit über den Stein",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lerntempoduett",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Zeigt euch eure Steine. Wählt ein Stolperwort und probiert eine Hilfe. Hat sie geklappt? Kreist ein.“\nZeigt die drei Zeichen an der Tafel.\nHilft nicht sofort mit der Antwort, sondern fragt: „Welche Hilfe hast du schon probiert?“\nStellt Wörterbücher bereit.",
+    "kinder": "Zeigen ihre Steine und vergleichen.\nZerlegen „Winter-vorrat“ und „Tast-haare“, lesen den Kobel-Satz und den nächsten noch einmal.\nFragen das Partnerkind, dann die Lehrkraft.\nSchreiben das Wort in die Tabelle und kreisen die Hilfe ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bildkarte Kobel"
+     },
+     {
+      "typ": "frei",
+      "name": "Wörterbücher"
+     }
+    ],
+    "kommentar": "Nicht jede Hilfe passt zu jedem Wort. Das Vergleichen zu zweit macht diese Wahl zum Thema.",
+    "kommentarAp": "Zwei Kinder klären gemeinsam, das entlastet schwache Leser.",
+    "auftrag": [
+     "11 Minuten",
+     "Wählt ein Stolperwort, probiert eine Hilfe und kreist die Hilfe ein, die geklappt hat.",
+     "Zu zweit",
+     "Drei Zeichen an der Tafel, Bildkarte Kobel, Wörterbuch",
+     "Fertig, wenn zwei Stolperwörter in der Tabelle stehen.",
+     "Partnerkind hört die Erklärung",
+     "Stolperwort-Tabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nutzt „Lies noch einmal“ und „Zerlege das Wort“. Bleibt „Kobel“ unklar, deckt es die Bildkarte auf."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erschließt Kobel aus den Nachbarsätzen, prüft im Wörterbuch und schreibt die Erklärung auf."
+     }
+    ]
+   },
+   {
+    "phase": "Anschlussphase: Lesezeichen und neuer Absatz",
+    "min": 11,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Lerntempoduett"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sammelt an der Tafel zwei Beispiele aus den Paaren.\nTeilt die Lesezeichen aus: „Male bei deiner Lieblingshilfe einen Stern.“\nSagt: „Jetzt lest ihr den neuen Absatz unten. Lesezeichen daneben. Stolperst du, zeigst du auf die Hilfe und probierst sie.“\nGeht herum und fragt: „Welche Hilfe benutzt du gerade?“",
+    "kinder": "Nennen Beispiele.\nMalen den Stern und verzieren den Rand.\nLesen den Absatz über die Winterruhe, legen bei Bedarf Steine und zeigen auf die Hilfe.\nErklären dem Partnerkind ein Wort, zum Beispiel „Geruchssinn“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lesezeichen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Am frischen Text zeigt sich, ob die Hilfen schon ohne Vorgabe genutzt werden.",
+    "kommentarAp": "Das eigene Lesezeichen bleibt im Buch und erinnert über die Stunde hinaus.",
+    "auftrag": [
+     "11 Minuten",
+     "Gestalte dein Lesezeichen und lies den neuen Absatz mit deiner Hilfe.",
+     "Allein, dann zu zweit",
+     "Lesezeichen",
+     "Fertig, wenn der Absatz gelesen und ein Wort erklärt ist.",
+     "Partnerkind hört das erklärte Wort",
+     "Lesezeichen und neuer Absatz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die kurzen Sätze mit Silbenpunkten und zeigt beim Stolpern auf die Hilfe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest ohne Punkte, erklärt „Geruchssinn“ oder „Haselsträucher“ aus den Wortteilen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Meine beste Hilfe",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Welches Wort hat euch gestoppt, und was hat geholfen?“\nSammelt je ein Beispiel zu jeder Hilfe.\nFragt: „Was ist, wenn die erste Hilfe nicht klappt?“\nDaumenprobe: „Ich merke jetzt, wenn ich etwas nicht verstehe.“",
+    "kinder": "Berichten: „Tasthaare habe ich zerlegt.“, „Beim Kobel half der zweite Satz.“\nSagen: „Dann nehme ich die nächste.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lesezeichen"
+     }
+    ],
+    "kommentar": "Die Reihe „erst eine, dann die nächste Hilfe“ wird als Regel festgehalten.",
+    "kommentarAp": "Auch ein noch ungeklärtes Wort darf genannt werden. Es kommt auf einen Zettel und wird morgen geklärt."
+   }
+  ],
+  "material": "Je Kind 6 Muggelsteine, Buntstifte, 1 Bleistift\n6 Wörterbücher für die Grundschule\nBasis: Blatt mit Silbenpunkten und 1 Bildkarte Kobel. Erweitert: Blatt ohne Punkte und Wörterbuch",
+  "notizen": "Plan B\n– Wird die Zeit knapp: nur ein Stolperwort in die Tabelle, den neuen Absatz in der nächsten Stunde lesen.\n– Kein Wörterbuch enthält „Kobel“: die Bildkarte zeigen.\nErwartetes Ergebnis\n– Je Kind zwei Stolperwörter mit eingekreister Hilfe, zum Beispiel „Tasthaare“ und „zerlegen“.\nOrganisation\n– Kinder, die noch stockend erlesen, lesen satzweise abwechselnd mit einem Lesepartner.\n– Ungeklärte Wörter auf einem Zettel sammeln und am nächsten Tag klären.\n– Schnelle Kinder suchen im neuen Absatz ein Wort, das ein anderes Kind nicht kennen könnte, und erklären es.",
+  "sachanalyse": "Verstehen überwachen\n– Fragen an den Text helfen auch dabei, das eigene Verstehen zu überwachen [[lsb 44, 45]]\n– Beim Klären werden unbekannte Wörter und unverstandene Stellen gegenseitig erklärt, notfalls nachgeschlagen [[lsb 44, 45]]\n– Unsichere Leserinnen und Leser brauchen für die Strategien viel Zeit [[lsb 44, 45]]\n– Der Nutzen einer Strategie soll mit den Kindern besprochen werden [[lsb 11]]\nWörter erschließen\n– Zu den Strategien mit Wortschatz gehört die Frage, ob man das Wort oder Teile davon kennt [[hellm12 28–29]]\n– Auch „Was könnte das Wort bedeuten?“ gehört zu den Strategien vor, beim und nach dem Lesen [[hellm12 28–29]]\n– Ist ein Wortschatz klein, leiden Worterkennung und Textverständnis [[hellm12 28–29]]\n– Sind zu viele Wörter unbekannt, wird ein Text nicht oder nur eingeschränkt verstanden [[lsb 6]]\nVoraussetzung Leseflüssigkeit\n– Wer noch nicht flüssig liest, braucht zuerst Förderung der Leseflüssigkeit [[lsb 5]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sätze selbstständig, kennen zusammengesetzte Wörter und arbeiten mit einem Partnerkind. Ein Wörterbuch ist angebahnt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze selbstständig lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "zusammengesetzte Wörter in Teile zerlegen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer etwas nicht versteht, liest schlecht."
+    },
+    {
+     "t": "Wenn man ein Wort vorlesen kann, hat man es verstanden."
+    },
+    {
+     "t": "Bei einem unbekannten Wort liest man einfach weiter."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Silbenpunkte und Bildkarte für unsichere Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Nachbarsätze und Wörterbuch für sichere Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Blätter äußerlich gleich aufgebaut, damit keine Gruppe auffällt",
+     "art": "material"
+    },
+    {
+     "t": "Stolperwörter nachher an der Wortwand sammeln",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Prüfen, ob die Grundschulwörterbücher „Kobel“ enthalten; sonst die Erklärung „Nest des Eichhörnchens“ auf eine Karte schreiben",
+    "tage": 2
+   },
+   {
+    "t": "Blätter Basis und Erweitert kopieren, Lesezeichen und Bildkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Steinchen in Beutel zu je 6 abzählen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Lautes Denken",
+    "art": "text",
+    "text": "Die Eule ist nachtaktiv. Sie hat ein sehr feines Gehör. In der Nacht würgt sie Gewölle aus.\n\nSo denke ich laut:\n„Nachtaktiv. Halt! Ich zerlege das Wort: Nacht und aktiv. Sie ist in der Nacht munter.“\n„Gehör. Ich lese noch einmal: ein feines Gehör. Hören steckt darin. Sie hört sehr gut.“\n„Gewölle. Zerlegen hilft nicht, noch einmal lesen auch nicht. Ich frage jemanden. Ein Gewölle ist ein Ballen aus Haaren und Knochen, den die Eule nicht verdauen kann.“"
+   },
+   {
+    "id": "k2",
+    "name": "Lesezeichen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Stolperst du? 1. Lies noch einmal. 2. Zerlege das Wort. 3. Frag jemanden.",
+      "r": "",
+      "bild": "zeichen:lesen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bildkarte Kobel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Kobel: das Nest des Eichhörnchens",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20120%20100%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.5%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20d%3D%27M8%2098%20L12%204%20M28%2098%20L26%2070%20M26%2056%20L28%204%20M26%2070%20L112%2066%20M26%2056%20L40%2062%27/%3E%3Cellipse%20cx%3D%2770%27%20cy%3D%2742%27%20rx%3D%2730%27%20ry%3D%2724%27/%3E%3Cellipse%20cx%3D%2770%27%20cy%3D%2746%27%20rx%3D%279%27%20ry%3D%2710%27/%3E%3Cpath%20d%3D%27M46%2032%20l16%20-8%20M54%2026%20l22%202%20M78%2024%20l14%2014%20M44%2046%20l12%2014%20M86%2052%20l10%20-12%20M58%2062%20l22%204%20M46%2054%20l16%206%20M82%2030%20l-10%20-10%20M92%2034%20l10%20-6%20M42%2038%20l-9%202%20M62%2018%20l8%208%27/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Halt, Stolperstelle!\n\n1. Lies noch einmal (auch den nächsten Satz).\n2. Zerlege das Wort.\n3. Frag jemanden oder schlag nach.\n\nKlappt eine Hilfe nicht, nimm die nächste."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim ersten Lesen der sechs Sätze mit einem Steinchen jede Stelle, die sie nicht verstehen, markieren.",
+   "Die Schülerinnen und Schüler können zu zweit passend zur Stolperstelle eine der drei Hilfen ausprobieren.",
+   "Die Schülerinnen und Schüler können im Austausch mit dem Partnerkind an einem eigenen Stolperwort erklären, welche Hilfe geklappt hat und welche nicht.",
+   "Die Schülerinnen und Schüler können beim neuen Absatz selbstständig und mit dem Lesezeichen eine passende Hilfe anwenden."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stolperwort-Rätsel",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Such in den Sätzen ein Wort, das du jetzt erklären kannst. Sag nur die Erklärung. Dein Partnerkind findet das Wort mit dem Finger.“\nMacht einmal vor: „Damit spürt das Tier, was ganz nah ist.“",
+   "kinder": "Erklären abwechselnd ein Wort, zum Beispiel: „Das ist das Nest vom Eichhörnchen.“\nDas Partnerkind zeigt auf „Kobel“ und liest den Satz dazu vor.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "blatt",
+     "ref": "b2"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn ein Paar den neuen Absatz früh gelesen hat. Wer ein Wort mit eigenen Worten erklärt, zeigt, dass es geklärt ist und nicht nur vorgelesen wurde. Das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "Die Stolperstelle im Eichhörnchentext steht für jeden Moment, in dem ein Kind zwar alle Wörter vorlesen kann, aber nicht weiß, was gemeint ist. Wer das bemerkt und eine Hilfe wählt, kann dieselben drei Schritte bei einer Rechenaufgabe, einer Bastelanleitung oder einer Einladung nutzen.",
+   "gegenwart": "Kinder der zweiten Klasse lesen erste kurze Texte allein und sind froh, wenn sie am Ende angekommen sind. Nachfragen wirkt auf manche wie ein Eingeständnis, nicht gut lesen zu können. Die Stunde macht das Stolpern zur erwünschten Entdeckung.",
+   "zukunft": "Die Überwachung des eigenen Verstehens ist die Grundlage für das Klären beim gemeinsamen Lesen in Klasse 3 und 4. Aus den drei Hilfen des Lesezeichens werden später das Nachschlagen, das Erschließen aus dem Zusammenhang und das Markieren offener Fragen.",
+   "struktur": "Zuerst muss die Unklarheit auffallen, dann wird eine Hilfe gewählt, dann wird geprüft, ob sie genützt hat. Welche Hilfe passt, hängt vom Wort ab: Zusammensetzungen wie „Wintervorrat“ lassen sich zerlegen, „Kobel“ erschließt sich aus den Sätzen oder durch Fragen.",
+   "zugang": "Die Lehrkraft stolpert selbst an einem Eulentext und zeigt damit, dass Nichtverstehen auch Erwachsenen passiert. Das Steinchen auf dem Satz macht den unsichtbaren Moment greifbar und verlangt kein Sprechen. Das Eichhörnchen kennen die Kinder, die Wörter über sein Leben nur zum Teil.",
+   "reduktion": "Ausgewählt sind drei Hilfen: noch einmal lesen, zerlegen, fragen oder nachschlagen. Vorwissen, Bilder und Überschriften als Hilfen bleiben weg, damit die Wahl überschaubar bleibt. Die sechs Sätze enthalten wenige schwere Wörter, alles andere ist so einfach, dass die Stolperstellen auffallen.",
+   "methodik": "Markieren und Klären sind getrennt, weil Kinder sonst beim ersten fremden Wort sofort rufen und den Rest nicht mehr prüfen. Erst danach arbeiten zwei zusammen, denn eine Hilfe zu benennen gelingt im Gespräch leichter als allein. Der neue Absatz am Ende ist unbekannt, damit sich zeigt, ob das Lesezeichen ohne Vorbild benutzt wird.",
+   "diff": "Alle legen Steine, probieren Hilfen und lesen den neuen Absatz. Basis hat Silbenpunkte und bei Bedarf die Bildkarte zum Kobel. Erweitert liest ohne Punkte, erschließt aus Nachbarsätzen und prüft im Wörterbuch. Die Lehrkraft entscheidet vorab nach der Lesesicherheit und tauscht in der ersten Lesephase das Blatt, wenn ein Kind nach dem zweiten Satz noch silbenweise stockt.",
+   "schwierig": "Ein Kind legt keinen Stein, weil es nichts zugeben will: leise ein Wort erfragen und das Stolpern loben. Ein Kind legt auf jeden Satz einen Stein: mit ihm den ersten Satz gemeinsam lesen und nur ein Wort auswählen. Paare holen sofort die Lehrkraft: nach der schon probierten Hilfe fragen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Stolperstellen Basis",
+   "s": {
+    "titel": "Halt, Stolperstelle! ●",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Lies Satz für Satz. Lege auf jede Stolperstelle ein Steinchen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Stein",
+       "Satz"
+      ],
+      [
+       "",
+       "Das Eich·hörn·chen baut hoch im Baum ei·nen Ko·bel."
+      ],
+      [
+       "",
+       "Er ist rund wie ein Ball und in·nen weich."
+      ],
+      [
+       "",
+       "Im Herbst legt das Tier ei·nen Win·ter·vor·rat an."
+      ],
+      [
+       "",
+       "Es ver·steckt Nüs·se und Ei·cheln im Bo·den."
+      ],
+      [
+       "",
+       "Mit sei·nen Tast·haa·ren spürt es, was ganz nah ist."
+      ],
+      [
+       "",
+       "Der bu·schi·ge Schwanz hilft ihm, die Ba·lan·ce zu hal·ten."
+      ]
+     ],
+     "zl": 7,
+     "sp": 2,
+     "kopf": true,
+     "zh": 13,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "Schreibe zwei Stolperwörter auf. Kreise die Hilfe ein, die geklappt hat.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Mein Stolperwort",
+       "Geholfen hat"
+      ],
+      [
+       "",
+       "nochmal lesen · zerlegen · fragen"
+      ],
+      [
+       "",
+       "nochmal lesen · zerlegen · fragen"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "titel": "Neuer Absatz: Lies mit deinem Lesezeichen",
+     "text": "Im Win·ter hält das Eich·hörn·chen Win·ter·ru·he. Es schläft viel. Ab und zu wacht es auf und sucht sei·ne Ver·ste·cke. Da·bei hilft ihm sein Ge·ruchs·sinn. Man·che Nüs·se fin·det es nicht wie·der. Dar·aus kön·nen neu·e Ha·sel·sträu·cher wach·sen.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Stolperstellen Erweitert",
+   "s": {
+    "titel": "Halt, Stolperstelle! ●●",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Lies Satz für Satz. Lege auf jede Stolperstelle ein Steinchen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Stein",
+       "Satz"
+      ],
+      [
+       "",
+       "Das Eichhörnchen baut hoch im Baum einen Kobel."
+      ],
+      [
+       "",
+       "Er ist rund wie ein Ball und innen weich."
+      ],
+      [
+       "",
+       "Im Herbst legt das Tier einen Wintervorrat an."
+      ],
+      [
+       "",
+       "Es versteckt Nüsse und Eicheln im Boden."
+      ],
+      [
+       "",
+       "Mit seinen Tasthaaren spürt es, was ganz nah ist."
+      ],
+      [
+       "",
+       "Der buschige Schwanz hilft ihm, die Balance zu halten."
+      ]
+     ],
+     "zl": 7,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "Schreibe zwei Stolperwörter auf. Kreise die Hilfe ein, die geklappt hat.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Mein Stolperwort",
+       "Geholfen hat"
+      ],
+      [
+       "",
+       "nochmal lesen · zerlegen · fragen"
+      ],
+      [
+       "",
+       "nochmal lesen · zerlegen · fragen"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Was ist ein Kobel? Erkläre mit den Sätzen. Prüfe im Wörterbuch.",
+     "loesung": "Ein Kobel ist das Nest eines Eichhörnchens.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "titel": "Neuer Absatz: Lies mit deinem Lesezeichen",
+     "text": "Im Winter hält das Eichhörnchen Winterruhe. Es schläft viel. Ab und zu wacht es auf und sucht seine Verstecke. Dabei hilft ihm sein Geruchssinn. Manche Nüsse findet es nicht wieder. Daraus können neue Haselsträucher wachsen.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  }
+ ]
+}

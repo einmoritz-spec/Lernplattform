@@ -127,12 +127,17 @@
     "tz": [
      3
     ],
-    "lehrer": "Legt Hut, Schal, Schuh, Buch, Ball und Seife in die Kreismitte und lässt jedes Ding einmal benennen.\nSpricht mit Roboterstimme einzelne Laute mit kleinen Pausen: „H – u – t“.\nFragt: „Welches Ding hat das Radio gemeint? Wartet, bis ich die Hand hebe.“\nSpielt weiter: Sch – u, B – a – ll, B – u – ch, Sch – a – l, S – ei – f – e.\nNennt das Ziel: „Heute seid ihr das Radio. Ihr findet jeden Laut in einem Wort.“",
+    "lehrer": "Legt Hut, Schal, Schuh, Buch, Ball und Seife in die Kreismitte und lässt jedes Ding einmal benennen.\nSpricht mit Roboterstimme einzelne Laute mit kleinen Pausen: „H … u … t“.\nFragt: „Welches Ding hat das Radio gemeint? Wartet, bis ich die Hand hebe.“\nSpielt weiter: Sch … u, B … a … ll, B … u … ch, Sch … a … l, S … ei … f … e.\nNennt das Ziel: „Heute seid ihr das Radio. Ihr findet jeden Laut in einem Wort.“",
     "kinder": "Benennen: Hut, Schal, Schuh, Buch, Ball, Seife.\nLauschen, sprechen beim Handzeichen leise „Hut“ und zeigen auf das Ding.\nEin Kind holt es und sagt, was es gehört hat.\nMerken bei Schuh und Schal: Beide fangen gleich an, erst die nächsten Laute entscheiden.",
     "medien": [
      {
       "typ": "frei",
       "name": "Hut, Schal, Schuh, Buch, Ball, Seife"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Roboterwörter"
      }
     ],
     "kommentar": "Das Zusammenziehen einzelner Laute macht hörbar, dass ein Wort aus Teilen in fester Reihenfolge besteht. Schuh und Schal zwingen, bis zum Ende zuzuhören.",
@@ -140,7 +145,7 @@
    },
    {
     "phase": "Vormachen: Sprecher und Trainer",
-    "min": 7,
+    "min": 8,
     "soz": [
      "kl"
     ],
@@ -169,7 +174,7 @@
    },
    {
     "phase": "Partnerarbeit: Laute legen",
-    "min": 15,
+    "min": 12,
     "soz": [
      "pa"
     ],
@@ -182,8 +187,8 @@
      1,
      2
     ],
-    "lehrer": "Verteilt je Paar 10 Steine, das passende Blatt und die Anlauttabelle. Liest die acht Bildnamen der beiden Blätter einmal vor.\nGibt die Rollen: Sprecher dehnt und legt, Trainer tippt mit. Nach jedem Bild wird getauscht.\nSagt den Profis: „Legt die Steine zuerst neben das Blatt. Prüft dann in den Kästchen.“\nGeht herum: „Sprich noch einmal ganz langsam. Wo wackelt dein Mund das nächste Mal?“\nNimmt Buchstaben an, wie das Kind sie hört. Verbessert keine Rechtschreibung.\nZeigt fertigen Paaren den Rahmen unten auf dem Blatt für das Lauträtsel.",
-    "kinder": "Wählen ein Bild, sprechen das Wort gedehnt und legen für jeden Laut einen Stein in ein Kästchen.\nDie Profis legen zuerst neben dem Blatt und prüfen dann in den sechs Kästchen.\nDer Trainer tippt jeden Stein an und spricht den Laut mit.\nSchieben die Steine einzeln herunter und schreiben die Buchstaben, die sie kennen, auf die Linien.\nWer fertig ist, malt unten ein eigenes Ding in den Rahmen und darunter für jeden Laut einen Punkt.",
+    "lehrer": "Verteilt je Paar 10 Steine und die Anlauttabelle, jedem Kind sein Blatt. Liest die Bildnamen einmal vor.\nMacht die Rollen vor: Der Sprecher dehnt und legt auf seinem Blatt, der Trainer tippt mit. Danach schreiben beide die Buchstaben auf ihr eigenes Blatt. Beim nächsten Bild wird getauscht.\nGeht herum: „Sprich noch einmal ganz langsam. Was macht dein Mund als Nächstes?“\nNimmt die Buchstaben an, wie das Kind sie hört. Verbessert keine Rechtschreibung.\nZeigt fertigen Paaren den Rahmen unten auf dem Blatt für das Lauträtsel.",
+    "kinder": "Wählen ein Bild, sprechen das Wort gedehnt und legen für jeden Laut einen Stein.\nDer Trainer tippt jeden Stein an und spricht den Laut mit.\nSchieben die Steine herunter und schreiben die Buchstaben, die sie kennen, auf die Linien.\nTauschen die Rollen beim nächsten Bild.\nWer fertig ist, malt unten ein eigenes Ding und darunter für jeden Laut einen Punkt.",
     "medien": [
      {
       "typ": "blatt",
@@ -206,23 +211,38 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lösungen und Zauberwörter"
      }
     ],
     "kommentar": "Das Schieben eines Steins je Laut macht Flüchtiges zählbar. Die Buchstaben kommen erst danach, damit das Hören nicht vom Schreiben verdrängt wird.",
     "kommentarAp": "Feste Rollen mit Wechsel geben beiden Kindern gleich viel zu tun. Das Lauträtsel ist eine Einladung für Schnelle und kein Zusatzpensum.",
     "auftrag": [
-     "15 Minuten",
+     "12 Minuten",
      "Sprecht ein Bild langsam, legt je Laut einen Stein und schreibt dann die Buchstaben.",
      "Zu zweit als Sprecher und Trainer, nach jedem Bild tauschen",
      "Anlauttabelle, Partnerkind",
      "Fertig, wenn unter euren vier Bildern Buchstaben stehen.",
      "Der Trainer tippt jeden Stein und spricht mit.",
      "Eure vier Bilder auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Blatt „Laute legen: Start“: Schaf, Fisch, Sonne, Eule. Die Kästchenzahl ist vorgegeben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Blatt „Laute legen: Profis“: Die Steine zuerst neben das Blatt legen, dann in den sechs Kästchen prüfen. Nicht alle Kästchen werden gebraucht."
+     }
     ]
    },
    {
     "phase": "Zauberrunde: Ein Stein geht weg",
-    "min": 8,
+    "min": 10,
     "soz": [
      "kl",
      "pa"
@@ -236,16 +256,31 @@
      2,
      4
     ],
-    "lehrer": "Sagt: „Jetzt wird gezaubert. Legt Reis.“\nFragt dann: „Nehmt den ersten Stein weg. Was bleibt übrig?“\nWiederholt mit Maus. Gibt den Paaren mit Blatt „Profis“ zusätzlich Brot und Glocke. Fragt sie: „Findet ihr selbst ein Zauberwort?“\nDreht um: „Legt aus. Schiebt vorn einen Stein für /h/ dazu.“",
-    "kinder": "Legen drei Steine für R, ei, s.\nSchieben den ersten weg, tippen die übrigen und rufen: „Eis!“\nBei Maus: „aus!“ Profis finden „rot“ und „Locke“ und probieren ein eigenes Zauberwort.\nLegen aus und h davor: „Haus!“ Zeigen den neuen Stein.",
+    "lehrer": "Sagt: „Jetzt wird gezaubert. Legt Reis.“\nFragt dann: „Nehmt den ersten Stein weg. Was bleibt übrig?“\nWiederholt mit Maus. Gibt den Paaren mit Blatt „Profis“ dazu Brot und Glocke.\nDreht um: „Legt aus. Schiebt vorn einen Stein für /h/ dazu.“",
+    "kinder": "Legen drei Steine für R, ei, s.\nSchieben den ersten weg, tippen die übrigen und rufen: „Eis!“\nBei Maus: „aus!“\nLegen aus und h davor: „Haus!“ Zeigen den neuen Stein.",
     "medien": [
      {
       "typ": "frei",
       "name": "Steine der Paare"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lösungen und Zauberwörter"
      }
     ],
     "kommentar": "Wegnehmen und Dazulegen verändert das Wort sichtbar. So erleben die Kinder, dass jeder einzelne Laut zählt.",
-    "kommentarAp": "Das Zaubern bringt Tempo und Lachen nach der genauen Arbeit. Jedes Paar handelt mit, niemand muss allein antworten."
+    "kommentarAp": "Das Zaubern bringt Tempo und Lachen nach der genauen Arbeit. Jedes Paar handelt mit, niemand muss allein antworten.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zaubern mit Reis und Maus, mit Steinen: den ersten Stein wegnehmen und den Rest sprechen. Zum Schluss aus und h davor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Brot und Glocke. Danach ein eigenes Zauberwort suchen und dem Nachbarpaar vorlegen."
+     }
+    ]
    },
    {
     "phase": "Reflexion",
@@ -278,8 +313,8 @@
     "kommentarAp": "Die eigenen Bilder der Kinder werden zum Spielmaterial und damit gewürdigt. Gibt es noch keine, malt die Lehrkraft Kuh und Ameise an die Tafel."
    }
   ],
-  "material": "Für vorn: Hut, Schal, Schuh, Buch, Ball, Seife; 4 große Steine oder Magnete; Tafel\nJe Kind Basis: Blatt „Laute legen: Start“ (Schaf, Fisch, Sonne, Eule; so viele Kästchen wie Laute)\nJe Kind Erweitert: Blatt „Laute legen: Profis“ (Tasse, Puppe, Wolke, Rakete; immer sechs Kästchen)\nJe Paar: 10 kleine Steine oder Papierkügelchen (höchstens 1 cm, damit sie in die Kästchen passen), 1 Anlauttabelle\nAuf jedem Blatt unten ein Rahmen für das eigene Lauträtsel; Smiley-Karten\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ein Wort besteht aus mehreren Lauten in fester Reihenfolge, die man gedehnt sprechend alle finden kann.\n– Gesprochen wird immer der Laut, nie der Buchstabenname.\n– Gezählt wird, was man hört. Sagt ein Kind bei Sonne vier Laute, ist das richtig, auch wenn das Wort fünf Buchstaben hat.\n\nLösungen\n– Start: Schaf: Sch, a, f (3). Fisch: F, i, sch (3). Sonne: S, o, n, e (4, geschrieben mit nn). Eule: Eu, l, e (3).\n– Profis: Wolke: W, o, l, k, e (5). Tasse: T, a, s, e (4). Puppe: P, u, p, e (4). Rakete: R, a, k, e, t, e (6).\n– Zaubern: Reis wird Eis, Maus wird aus, Brot wird rot, Glocke wird Locke, aus wird mit h vorn Haus.\n– Kuh hat zwei Laute (K, u), Ameise fünf (A, m, ei, s, e).\n\nDifferenzierung\n– Paare mit gleichem Blatt bilden.\n– Basis: Kästchenzahl ist vorgegeben, Wörter mit vielen Dauerlauten, Zaubern mit Reis, Maus und aus.\n– Erweitert: erst neben dem Blatt legen, dann in sechs Kästchen prüfen; Zaubern auch mit Brot und Glocke, eigenes Zauberwort erfinden.\n– Sprache: Alle Dinge und Bildnamen vorab gemeinsam sprechen. Bei einer anderen Erstsprache zuerst das deutsche Wort zum Bild klären.\n– Ein Kind ohne Buchstabenkenntnis legt nur die Steine. Das Lernziel erreicht es trotzdem.\n– Bei 23 Kindern bildet sich eine Dreiergruppe: ein Sprecher, zwei Trainer, reihum.\n\nWenn die Zeit knapp wird\n– Nur zwei Bilder legen und die Zauberrunde auf Reis und Maus kürzen.\n\nSicherheit\n– Steine und Kügelchen gehören nicht in Mund, Nase oder Ohr. Vorher ansagen und am Ende einsammeln.",
+  "material": "Für vorn: Hut, Schal, Schuh, Buch, Ball, Seife; 4 große Steine oder Magnete; Tafel\nBasis je Kind: Blatt „Laute legen: Start“; Erweitert je Kind: Blatt „Laute legen: Profis“\nJe Paar: 10 kleine Steine oder Papierkügelchen (höchstens 1 cm), 1 Anlauttabelle\nSmiley-Karten; Werkzeuge der App: Timer, Lautstärke-Anzeige",
+  "notizen": "Plan B\n– Zeit knapp: Nur zwei Bilder legen und die Zauberrunde auf Reis und Maus kürzen.\n– Gibt es noch keine Lauträtsel, malt die Lehrkraft Kuh und Ameise an die Tafel.\nErwartete Ergebnisse\n– Gezählt wird, was man hört. Vier Steine bei Sonne sind richtig, auch wenn das Wort fünf Buchstaben hat.\n– Lösungen stehen auf der Lösungskarte.\nOrganisation\n– Bei 24 Kindern 12 Paare. Bei ungerader Zahl eine Dreiergruppe: ein Sprecher, zwei Trainer, reihum.\n– Ein Kind ohne Buchstabenkenntnis legt nur die Steine.\n– Bei einer anderen Erstsprache zuerst das deutsche Wort zum Bild klären.\nSicherheit\n– Steine und Kügelchen gehören nicht in Mund, Nase oder Ohr. Vorher ansagen, am Ende einsammeln.",
   "sachanalyse": "Laute legen\n– Beim Legen spricht man deutlich und gedehnt, legt für jeden Laut einen Stein, tippt und spricht mit und prüft noch einmal, gut zu zweit mit Trainerrolle [[forster 49–51]]\n– Beim Roboterradio spricht die Lehrkraft ein Wort Laut für Laut, die Kinder suchen das passende Bild [[senbjs05 14]]\n– Laute zu einem Wort zu verbinden ist eine eigene, anspruchsvolle Leistung [[senbjs05 13]]\n– Laute lassen sich wegzaubern und dazuzaubern: Aus Reis wird Eis [[kuespert 46]]\nWörter auswählen\n– Kurze Wörter, in denen sich Vokale und Konsonanten abwechseln, sind leichter als Wörter mit Häufungen [[forster 61]]\n– Leicht sind lange Vokale, Doppellaute und Dauerlaute, schwer sind kurze Vokale und Verschlusslaute [[senbjs05 18]]\n– Es zählt, was man hört: Bei Ofen hören Kinder am Ende oft nur Ofn und haben damit recht [[forster 62]]\n– Manche Kinder halten Kuh für ein längeres Wort als Piepvögelchen, weil die Kuh größer ist [[forster 39]]\nWeg zum Schreiben\n– Die phonologische Bewusstheit entwickelt sich in der Regel von großen zu kleinen Einheiten, folgt aber keiner strengen Stufenfolge [[schnitzler13 6–8]]\n– Skelettschreibungen wie MS für Maus sind eine Stufe des Schreibens [[valt97 80]]",
   "lernvoraussetzungen": "Die Kinder sprechen Wörter deutlich nach und hören bei vielen Wörtern den ersten Laut. Sie kennen die Anlauttabelle und einige Buchstaben. Ganze Wörter vollständig in Laute zu zerlegen ist für viele neu. Kurze Partnerarbeit ist bekannt.",
   "lv": {
@@ -345,7 +380,67 @@
    "Die Schülerinnen und Schüler können mit Legesteinen genau für jeden gehörten Laut einen Stein legen.",
    "Die Schülerinnen und Schüler können aus einzeln vorgesprochenen Lauten richtig das gesuchte Wort zusammensetzen.",
    "Die Schülerinnen und Schüler können an den gelegten Steinen anschaulich zeigen, wie aus einem Wort ein neues wird, wenn ein Laut wegfällt."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Roboterwörter",
+    "art": "text",
+    "text": "Drei Punkte heißen: kurze Pause.\nH … u … t\nSch … u\nB … a … ll\nB … u … ch\nSch … a … l\nS … ei … f … e\n\nImmer Laute sprechen, keine Buchstabennamen."
+   },
+   {
+    "id": "k2",
+    "name": "Lösungen und Zauberwörter",
+    "art": "text",
+    "text": "Start: Sch-a-f (3), F-i-sch (3), S-o-nn-e (4), Eu-l-e (3)\nProfis: T-a-ss-e (4), P-u-pp-e (4), W-o-l-k-e (5), R-a-k-e-t-e (6)\nZaubern: Reis wird Eis. Maus wird aus. Brot wird rot. Glocke wird Locke. aus mit h vorn wird Haus.\nVergleich: K-u (2), A-m-ei-s-e (5)"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Blätter „Start“ und „Profis“ kopieren und Paare mit gleichem Blatt festlegen",
+    "tage": 2
+   },
+   {
+    "t": "Je Paar 10 kleine Steine in einen Becher zählen",
+    "tage": 1
+   },
+   {
+    "t": "Hut, Schal, Schuh, Buch, Ball und Seife unter ein Tuch legen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Steine klopfen rückwärts",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Legt für „Ei“ und „Schaf“ Steine an die Tafel.\nSagt: „Ein Kind legt heimlich Steine für ein Ding aus dem Kreis. Das andere zählt und rät, welches es sein kann. Dann wird gemeinsam gesprochen und getippt.“\nFragt: „Passt auch ein anderes Ding zu so vielen Steinen?“",
+   "kinder": "Legen zum Beispiel zwei Steine für Schuh oder drei für Ball.\nRaten, sprechen das Wort gedehnt und tippen mit.\nStellen fest, dass mehrere Wörter gleich viele Laute haben können.",
+   "medien": [],
+   "kommentar": "Die Kinder gehen den umgekehrten Weg: von der Anzahl der Laute zum Wort. Lohnt sich, wenn ein Paar mit seinen vier Bildern früh fertig ist.",
+   "kommentarAp": "Das Raten ist ein Spiel unter zweien, niemand steht vor der Klasse."
+  },
+  "dida": {
+   "exemplar": "An acht kurzen Wörtern zeigt sich, was für jedes Wort gilt: Es besteht aus Lauten in fester Reihenfolge, und Buchstaben halten diese Reihenfolge fest. Der Stein steht für den Laut, noch bevor das Kind den passenden Buchstaben kennt.",
+   "gegenwart": "Die Kinder schreiben gerade ihre ersten Wörter. Dabei fallen leicht Laute weg, weil ein Wort beim normalen Sprechen in einem Zug vorbeigeht. Mit den Steinen können sie jetzt selbst nachprüfen, ob etwas fehlt.",
+   "zukunft": "Wer alle Laute in Reihenfolge findet, kommt von Skelettschreibungen zu vollständigen lautgetreuen Wörtern. Das Zusammenziehen aus dem Roboterradio ist zugleich der Kern des ersten Erlesens. Rechtschreibmuster wie doppelte Mitlaute setzen später darauf auf.",
+   "struktur": "Die Zahl der Steine hängt an den gehörten Lauten, nicht an den Buchstaben und nicht an der Größe des Dings. Wird ein Stein weggenommen oder dazugelegt, entsteht ein anderes Wort. An dieser Abhängigkeit wird der einzelne Laut als Baustein sichtbar.",
+   "zugang": "Das Roboterradio macht aus dem zerlegten Wort ein Rätsel, das alle lösen wollen. Danach wechseln die Kinder die Seite und zerlegen selbst. Das Zaubern zeigt mit einem Handgriff, dass ein einziger Laut das Wort verändert.",
+   "reduktion": "Verwendet werden kurze Wörter mit Vokalen und vielen dehnbaren Lauten, erst die Profis bekommen Wörter mit Verschlusslauten. Silben, Lautarten und Fachbegriffe bleiben weg. Dass nn oder pp nur ein Stein ist, wird als Hörtatsache behandelt und nicht als Rechtschreibregel erklärt.",
+   "methodik": "Vor der Partnerarbeit steht ein absichtlicher Fehler bei „Schal“, damit sch nicht mit drei Steinen gelegt wird. Sprecher und Trainer verteilen Sprechen und Prüfen auf zwei Kinder, die sich nach jedem Bild abwechseln. Steine lassen sich verschieben und nachzählen, ein geschriebener Fehlversuch müsste radiert werden.",
+   "diff": "Alle legen, tippen und zaubern. Basis: Blatt „Start“ mit passender Kästchenzahl und Reis, Maus, aus. Erweitert: Blatt „Profis“ mit sechs Kästchen, dazu Brot, Glocke und ein eigenes Zauberwort. Zugeteilt wird nach dem Anlauthören der letzten Stunden, gewechselt wird, sobald ein Paar sein erstes Bild ohne Hilfe richtig legt.",
+   "schwierig": "Das Kind legt einen Stein je Silbe: noch einmal ganz langsam sprechen und bei jeder Mundbewegung anhalten. Es zählt Buchstaben statt Laute: auf den Mund hören, „Wie viele hörst du?“. Das Paar legt gleichzeitig und redet durcheinander: eine Hand auf den Rücken, nur der Sprecher schiebt."
+  }
  },
  "blaetter": [
   {
@@ -353,7 +448,9 @@
    "name": "Laute legen: Start",
    "s": {
     "titel": "Laute legen: Start",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -406,7 +503,9 @@
    "name": "Laute legen: Profis",
    "s": {
     "titel": "Laute legen: Profis",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {

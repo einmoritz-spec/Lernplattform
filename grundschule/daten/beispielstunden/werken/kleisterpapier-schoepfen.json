@@ -1,12 +1,12 @@
 {
  "thema": "werken/kleisterpapier-schoepfen",
  "titel": "Spurenforscher im Kleister: Wer hat die Wellen gemacht?",
- "kurz": "Die Kinder vermuten und erproben, welche Spur Kamm, Finger, Korken und Schwamm hinterlassen, und gestalten ihr eigenes Kleisterpapier.",
+ "kurz": "Die Kinder vermuten und erproben, welche Spur Kamm, Finger, Korken und Schwamm hinterlassen, und mustern ihr eigenes Kleisterpapier.",
  "klasse": "1",
  "dauer": 90,
  "funktion": "Einführung",
  "plan": {
-  "grobziel": "Beim Herstellen von Kleisterpapier die Arbeitsschritte sachgerecht ausführen und die Mittel zum Mustern nutzen",
+  "grobziel": "Beim Herstellen von Kleisterpapier die Mittel zum Mustern sachgerecht nutzen und die Arbeitsschritte in sinnvoller Folge ausführen",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,7 +14,7 @@
    ],
    "quelle": {
     "id": "th26-we-2",
-    "t": "beim Herstellen von Kleisterpapier"
+    "t": "die Mittel zum Mustern nutzen,"
    }
   },
   "kinderziel": "Heute finde ich heraus, welches Werkzeug welche Spur macht, und mustere mein eigenes Papier.",
@@ -46,7 +46,7 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "mit Hilfe der Sätze auf „Mein Plan“",
+     "bed": "mit Hilfe der fünf Schrittbilder",
      "mass": "in der richtigen Reihenfolge",
      "inhalt": "die Arbeitsschritte für das Kleisterpapier",
      "op": "ordnen"
@@ -58,8 +58,8 @@
     "daw": "planen",
     "diff": {
      "an": true,
-     "basis": "mit dem Zeigen an echten Gegenständen",
-     "erw": "mit einer Begründung, warum das Muster vor dem Trocknen kommt"
+     "basis": "durch Zeigen auf die passenden echten Gegenstände",
+     "erw": "mit einem Grund, warum das Muster vor dem Trocknen kommt"
     },
     "quelle": {
      "id": "th10-we-2",
@@ -119,7 +119,7 @@
   "phasen": [
    {
     "phase": "Einstieg",
-    "min": 10,
+    "min": 9,
     "soz": [
      "kl"
     ],
@@ -129,19 +129,24 @@
      "Kreisgespräch"
     ],
     "tz": [],
-    "lehrer": "Legt eine mit Kleisterpapier bezogene Mappe und drei Bogen mit verschiedenen Mustern in die Mitte.\nWartet und fragt dann: „Was siehst du? Womit könnte das gemalt sein?“\nFährt mit dem Finger eine Spur nach: „War das ein Pinsel?“\nNennt das Ziel: „Heute macht jedes Kind solches Papier und wird Spurenforscher.“",
+    "lehrer": "Legt eine mit Kleisterpapier bezogene Mappe und drei Bogen mit verschiedenen Mustern in die Mitte.\nWartet und fragt dann: „Was siehst du? Womit könnte das gemacht sein?“\nFährt mit dem Finger eine Spur nach: „War das ein Pinsel?“\nNennt das Ziel: „Heute macht jedes Kind solches Papier. Und ihr werdet Spurenforscher.“",
     "kinder": "Betrachten und befühlen die Mappe und die Bogen.\nBeschreiben: „Da sind Wellen“, „Das sind Punkte“.\nVermuten: „Mit dem Kamm“, „Mit dem Finger“, „Gedruckt“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "eine bezogene Mappe, drei Bogen Kleisterpapier mit Kamm-, Schwamm- und Fingerspuren"
+      "name": "1 mit Kleisterpapier bezogene Mappe, 3 Bogen mit Kamm-, Schwamm- und Fingerspuren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Werkzeugbilder"
      }
     ],
     "kommentar": "Echte Stücke zeigen, wozu das Papier gebraucht wird. Die Vermutungen werden noch nicht bewertet, denn die Kinder prüfen sie gleich selbst."
    },
    {
     "phase": "Vermutungsphase",
-    "min": 8,
+    "min": 9,
     "soz": [
      "ea",
      "pa"
@@ -154,32 +159,37 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt Kamm, Finger, Korken und Schwamm einzeln und benennt sie.\nLiest die Spalten der Spurenkarte vor und fragt: „Welche Spur macht der Kamm? Zeichne, was du denkst.“",
-    "kinder": "Zeichnen für jedes Werkzeug eine vermutete Spur in die linke Spalte.\nZeigen ihre Zeichnung dem Nachbarkind und sagen: „Ich denke, der Kamm macht Linien.“",
+    "lehrer": "Zeigt Kamm, Finger, Korken und Schwamm einzeln, legt das passende Werkzeugbild daneben und benennt sie.\nErklärt die Spalten mit den Zeichen: Denkblase heißt „So denke ich“, Auge heißt „So war es“.\nFragt: „Welche Spur macht der Kamm? Male nur in die Spalte mit der Denkblase.“",
+    "kinder": "Fassen die Werkzeuge an und sagen ihre Namen.\nMalen für jedes Werkzeug eine vermutete Spur in die Spalte mit der Denkblase.\nZeigen dem Nachbarkind eine Zeile und sagen: „Ich denke, der Kamm macht Linien.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Werkzeugbilder"
+     },
+     {
       "typ": "frei",
-      "name": "Kamm, Korken, Schwamm zum Zeigen"
+      "name": "Kamm, Korken und Schwamm zum Anfassen"
      }
     ],
-    "kommentar": "Wer vorher zeichnet, schaut beim Ausprobieren genauer hin und kann vergleichen. Zeichnen statt Schreiben entlastet Schulanfängerinnen und Schulanfänger.",
+    "kommentar": "Wer sich vorher festlegt, schaut beim Ausprobieren auf etwas Bestimmtes. Malen statt Schreiben hält die Vermutung auch ohne Schrift fest.",
     "auftrag": [
-     "6 Minuten",
-     "Zeichne, welche Spur jedes Werkzeug macht.",
+     "7 Minuten",
+     "Male, welche Spur jedes Werkzeug macht.",
      "Erst allein, dann mit dem Nachbarkind",
      "Werkzeuge liegen zum Ansehen in der Mitte",
      "Fertig, wenn in jeder Zeile eine Vermutung ist.",
      "Zeige deine Zeichnung dem Nachbarkind.",
-     "Spurenkarte, Spalte „So denke ich“"
+     "Spurenkarte, Spalte mit der Denkblase"
     ]
    },
    {
-    "phase": "Erkundung",
-    "min": 20,
+    "phase": "Erkundung: Werkzeuge ziehen Spuren",
+    "min": 12,
     "soz": [
      "ga"
     ],
@@ -191,16 +201,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Verteilt je Kind eine Probefläche aus festem Papier mit dick angerührter Kleisterfarbe und je Tisch die Werkzeuge.\nMacht vor: ein Zug mit dem Kamm, dann alles mit der flachen Hand glatt streichen und neu beginnen.\nGeht herum und fragt: „Was passiert mit der Farbe unter dem Zinken?“\nErinnert: „Erst ausprobieren, dann mit sauberen Händen zeichnen.“",
-    "kinder": "Ziehen mit jedem Werkzeug eine Spur und streichen die Fläche wieder glatt.\nBeschreiben: „Der Kamm schiebt die Farbe weg, da wird es hell.“\nZeichnen nach dem Händewaschen die echte Spur in die rechte Spalte.\nVergleichen Vermutung und Beobachtung.",
+    "lehrer": "Verteilt je Kind eine Probefläche mit dick angerührter Kleisterfarbe und je Tisch die Werkzeuge. Die Spurenkarten liegen auf einem trockenen Stuhl.\nMacht vor: ein Zug mit dem Kamm, dann alles mit der flachen Hand glatt streichen und neu beginnen.\nGeht herum und fragt: „Was passiert mit der Farbe unter den Zinken?“",
+    "kinder": "Ziehen oder tupfen mit jedem Werkzeug eine Spur und streichen die Fläche wieder glatt.\nBeschreiben: „Der Kamm schiebt die Farbe weg, da wird es hell.“\nZeigen dem Nachbarkind ihre Lieblingsspur und lassen sie nachmachen.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
-     },
-     {
       "typ": "frei",
-      "name": "je Kind: Probefläche mit Kleisterfarbe; je Tisch: Kämme, Korken, Schwämme, Zeitung, Lappen, Wasserschüssel"
+      "name": "je Kind 1 Probefläche aus glattem, festem Karton mit Kleisterfarbe; je Tisch Kämme, Korken, Schwämme, Lappen, Wasserschüssel"
      },
      {
       "typ": "werkz",
@@ -208,20 +214,68 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Der Kleister bleibt eine Weile feucht und kann immer wieder glatt gestrichen werden. So gibt es keine misslungenen Versuche, und die Kinder sehen den Zusammenhang zwischen Werkzeug und Spur.",
+    "kommentar": "Die feuchte Kleisterfarbe lässt sich glatt streichen und neu mustern. So gibt es keine misslungenen Versuche, und dasselbe Werkzeug kann mehrmals geprüft werden.",
     "auftrag": [
-     "18 Minuten",
-     "Probiere jedes Werkzeug aus und zeichne seine Spur.",
+     "11 Minuten",
+     "Probiere jedes Werkzeug aus und schau dir die Spur an.",
      "In der Tischgruppe, jedes Kind an seiner Fläche",
      "Vorgemachter Zug, Lappen, Werkzeuge in der Mitte",
-     "Fertig, wenn alle vier Spuren gezeichnet sind.",
-     "Vergleiche beide Spalten.",
-     "Probefläche und Spurenkarte"
+     "Fertig, wenn du alle vier Werkzeuge ausprobiert hast.",
+     "Zeige dem Nachbarkind eine Spur.",
+     "Probefläche"
+    ]
+   },
+   {
+    "phase": "Spuren festhalten und vergleichen",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Beobachten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt die Hände waschen und die Spurenkarten holen.\nMacht jede Spur noch einmal auf einer eigenen Probefläche vor und hält sie hoch: „Male in die Spalte mit dem Auge, was du siehst.“\nFragt: „Wo war deine Vermutung anders? Was ist beim Korken passiert?“",
+    "kinder": "Waschen die Hände.\nMalen zu jedem Werkzeug die echte Spur in die Spalte mit dem Auge.\nVergleichen mit dem Nachbarkind beide Spalten und sagen: „Ich dachte Striche, es sind Kreise.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Probefläche der Lehrkraft zum Nachprüfen"
+     }
+    ],
+    "kommentar": "Die Spuren sind jetzt auf Papier gesichert, auch wenn die Probeflächen verschmiert werden. Der Vergleich beider Spalten macht sichtbar, was neu gelernt wurde.",
+    "auftrag": [
+     "7 Minuten",
+     "Male die echte Spur und vergleiche.",
+     "Erst allein, dann mit dem Nachbarkind",
+     "Probefläche zum Nachsehen",
+     "Fertig, wenn beide Spalten gefüllt sind.",
+     "Zeige deinem Nachbarkind einen Unterschied.",
+     "Spurenkarte, Spalte mit dem Auge"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt zu Kamm und Fingern und sagt „Linien“ oder „Flecken“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft zusätzlich ein fünftes Werkzeug (Wellpappe): erst sagen, welche Spur kommt, dann probieren."
+     }
     ]
    },
    {
     "phase": "Planungsphase",
-    "min": 10,
+    "min": 9,
     "soz": [
      "kl"
     ],
@@ -233,32 +287,42 @@
     "tz": [
      2
     ],
-    "lehrer": "Legt Zeitung, Kleisterfarbe, Kamm, Waschschüssel und Trockenplatz als Gegenstände durcheinander hin.\nFragt: „Was kommt zuerst? Was danach?“\nLiest die Sätze auf „Mein Plan“ langsam vor.",
-    "kinder": "Legen die Gegenstände in eine Reihe und sagen zu jedem einen Satz.\nNummerieren die Sätze auf dem Blatt.\nWählen ein Werkzeug und zeichnen ihr Muster als kleinen Plan.",
+    "lehrer": "Legt Zeitung, Kleisterfarbe, Kamm, Waschschüssel und die fünf Schrittbilder durcheinander in die Mitte.\nFragt: „Was kommt zuerst? Was danach?“\nLässt die Bilder in eine Reihe legen und spricht zu jedem einen Satz mit.\nZeigt das Blatt „Mein Plan“: „Schreibe die Zahlen. Dann male das Muster, das auf deinen Bogen soll.“",
+    "kinder": "Legen die Schrittbilder und die Gegenstände in eine Reihe und sagen: „Erst die Zeitung, dann die Farbe.“\nSchreiben die Zahlen 1 bis 5 unter die Bilder auf ihrem Blatt.\nWählen ein Werkzeug und malen ihr Muster als kleinen Plan.",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Reihenfolge zum Nachsehen"
+     },
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
       "typ": "frei",
-      "name": "Zeitung, Kleisterfarbe, Kamm, Schüssel, Trockenplatz als Gegenstände"
+      "name": "Zeitung, Becher Kleisterfarbe, Kamm, Schüssel und ein freies Stück Boden als Trockenplatz"
      }
     ],
-    "kommentar": "Die Reihenfolge wird erst an Dingen gelegt und dann gelesen. Der kleine Plan verhindert, dass auf dem großen Bogen alle Werkzeuge durcheinander benutzt werden.",
+    "kommentar": "Die Reihenfolge entsteht an Bildern und Dingen, niemand muss lesen. Der gemalte Plan verhindert, dass auf dem Bogen alle Werkzeuge durcheinander benutzt werden.",
     "auftrag": [
-     "8 Minuten",
-     "Nummeriere die Schritte und zeichne dein Muster.",
+     "6 Minuten",
+     "Schreibe die Zahlen und male dein Muster.",
      "Gemeinsam im Halbkreis, dann allein",
-     "Gegenstände in der Reihe, Lehrkraft liest vor",
-     "Fertig, wenn alle Sätze eine Zahl haben und dein Plan gezeichnet ist.",
-     "Vergleiche mit den Gegenständen.",
+     "Schrittbilder liegen in der Reihe",
+     "Fertig, wenn fünf Zahlen dastehen und dein Plan gemalt ist.",
+     "Vergleiche mit der Bildreihe am Boden.",
      "Mein Plan"
     ]
    },
    {
-    "phase": "Arbeitsphase",
-    "min": 24,
+    "phase": "Mustern: Mein Bogen",
+    "min": 12,
     "soz": [
      "ea"
     ],
@@ -270,8 +334,8 @@
      2,
      3
     ],
-    "lehrer": "Gibt jedem Kind einen Bogen mit Namen auf der Rückseite.\nHilft beim gleichmäßigen Auftragen der Kleisterfarbe bis zum Rand.\nFragt beim Mustern: „Was steht in deinem Plan?“\nOrganisiert das flache Auslegen zum Trocknen und das Aufräumen.",
-    "kinder": "Legen Zeitung aus, ziehen den Malkittel an und tragen die Kleisterfarbe auf.\nZiehen ihr Muster nach dem Plan, streichen bei Bedarf glatt und beginnen neu.\nLegen den Bogen mit Hilfe flach zum Trocknen.\nWaschen Werkzeuge und Hände und wischen den Tisch.",
+    "lehrer": "Gibt jedem Kind einen Bogen mit Namen auf der Rückseite.\nHilft beim gleichmäßigen Aufstreichen der Kleisterfarbe bis zum Rand.\nFragt beim Mustern: „Was steht in deinem Plan? Sieht man dein Muster überall?“",
+    "kinder": "Ziehen den Malkittel an und streichen die Kleisterfarbe auf den Bogen.\nZiehen ihr Muster nach dem Plan.\nStreichen bei Bedarf glatt und beginnen neu.",
     "medien": [
      {
       "typ": "blatt",
@@ -279,7 +343,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Kind: Zeichenpapier (etwa 120 g/m²), Pinsel, Malkittel; dick angerührte Kleisterfarbe, Werkzeuge, Trockenplatz"
+      "name": "je Kind 1 Bogen Zeichenpapier (120 g/m², A4), Pinsel oder Schwamm, Malkittel; Kleisterfarbe und Werkzeuge"
      },
      {
       "typ": "werkz",
@@ -287,20 +351,67 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Kinder dürfen ihre Idee selbst verwirklichen. Das Aufräumen gehört zur Werkaufgabe und bekommt feste Zeit, damit es nicht in die Reflexion rutscht.",
+    "kommentar": "Eine kurze, ruhige Arbeitszeit nur für das Muster. Der Plan liegt daneben und kann mit dem Ergebnis verglichen werden.",
     "auftrag": [
-     "22 Minuten",
-     "Gestalte dein Kleisterpapier und räume auf.",
-     "Allein, beim Wegtragen zu zweit",
+     "10 Minuten",
+     "Streiche Farbe auf und ziehe dein Muster.",
+     "Allein an deinem Platz",
      "Mein Plan, Werkzeuge in der Mitte",
-     "Fertig, wenn der Bogen flach liegt und dein Platz sauber ist.",
-     "Schau: Ist das Muster deutlich und bis zum Rand?",
+     "Fertig, wenn das Muster bis zum Rand geht.",
+     "Halte deinen Plan neben den Bogen.",
      "Eigener Bogen Bezugspapier"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Farbe, Muster mit den Fingern über die ganze Fläche."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Werkzeuge in einer Reihe, die sich wiederholt, zum Beispiel Kamm, Korken, Kamm, Korken."
+     }
     ]
    },
    {
-    "phase": "Präsentationsphase",
+    "phase": "Trocknen legen und aufräumen",
     "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die Bilder „Trocknen“ und „Waschen“.\nGibt jedem Kind ein Amt: Bogen zu zweit flach wegtragen, Werkzeuge waschen, Zeitung falten, Tisch wischen.\nPrüft die Tische und den Boden auf Kleisterreste.",
+    "kinder": "Tragen den Bogen zu zweit flach zum Trockenplatz.\nErledigen ihr Amt.\nWaschen die Hände und setzen sich in den Halbkreis um die Bogen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittbilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Eimer mit Wasser, Lappen, Handtücher, Trockenplatz"
+     }
+    ],
+    "kommentar": "Die letzten beiden Schrittbilder werden jetzt getan und nicht nur genannt. Feste Ämter verhindern Gedränge am Waschbecken.",
+    "auftrag": [
+     "10 Minuten",
+     "Lege deinen Bogen trocken und mache dein Amt.",
+     "In der Tischgruppe, Bogen zu zweit",
+     "Schrittbilder, Ämter",
+     "Fertig, wenn Bogen flach liegt und der Tisch sauber ist.",
+     "Die Lehrkraft schaut den Tisch an.",
+     "Trockenplatz und sauberer Tisch"
+    ]
+   },
+   {
+    "phase": "Spurenraten an den nassen Bogen",
+    "min": 11,
     "soz": [
      "kl"
     ],
@@ -312,15 +423,39 @@
     "tz": [
      4
     ],
-    "lehrer": "Spielt das Muster-Raten: „Zeige auf eine Spur. Wer weiß, welches Werkzeug das war?“\nLässt die Vermutung am Probeblatt nachprüfen.\nFragt nach dem Grund: „Woran siehst du das?“",
-    "kinder": "Gehen leise um die Trockenfläche, ohne die Bogen zu berühren.\nRaten: „Das war der Kamm, weil die Linien nebeneinander laufen.“\nPrüfen auf einer Probefläche nach und würdigen die Ideen der anderen.",
+    "lehrer": "Legt die vier Werkzeugbilder neben den Trockenplatz.\nSpielt Spurenraten: „Ich zeige auf eine Spur. Wer weiß, welches Werkzeug das war?“\nFragt nach dem Grund: „Woran siehst du das?“\nLässt bei Streit auf der frischen Probefläche nachprüfen.\nWählt Bogen aller Tischgruppen aus.",
+    "kinder": "Stehen um die Bogen, ohne sie zu berühren.\nRaten: „Das war der Kamm, weil die Linien nebeneinander laufen.“\nLegen das Werkzeugbild zur Spur.\nEin Kind prüft auf der Probefläche nach, die anderen vergleichen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "die nassen Bogen auf der Trockenfläche, eine Probefläche mit Werkzeugen"
+      "name": "die nassen Bogen am Trockenplatz, 1 frische Probefläche mit Werkzeugen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Werkzeugbilder"
      }
     ],
-    "kommentar": "Das Muster-Raten dreht die Erkundung um: Von der Spur wird auf das Werkzeug geschlossen. Dabei werden alle Bogen beachtet."
+    "kommentar": "Das Muster-Raten dreht die Erkundung um: Von der Spur wird auf das Werkzeug geschlossen. Dabei werden alle Bogen beachtet.",
+    "auftrag": [
+     "11 Minuten",
+     "Errate das Werkzeug und sage, woran du es siehst.",
+     "Alle gemeinsam an den Bogen",
+     "Werkzeugbilder, Probefläche",
+     "Fertig, wenn zu jedem Werkzeug eine Spur gefunden ist.",
+     "Nachprüfen auf der Probefläche",
+     "Spuren den Werkzeugen zuordnen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt auf das Werkzeugbild und sagt: „Das war der Kamm.“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht einen Bogen mit zwei Werkzeugen und sagt: „Ich sehe …, darum war es …“"
+     }
+    ]
    },
    {
     "phase": "Reflexion",
@@ -337,8 +472,8 @@
      3,
      4
     ],
-    "lehrer": "Zeigt noch einmal die Mappe vom Anfang: „Womit ist sie gemacht?“\nFragt: „Was willst du beim nächsten Mal anders machen?“\nGibt den Ausblick: „Wenn alles trocken ist, können wir damit etwas beziehen.“",
-    "kinder": "Nennen Werkzeug und Spur: „Die Wolken sind vom Schwamm.“\nKreuzen auf dem Plan einen Smiley an.\nSagen, was gut geklappt hat.",
+    "lehrer": "Zeigt noch einmal die Mappe vom Anfang: „Womit ist sie gemustert? Kannst du es jetzt sagen?“\nBittet jedes Kind, seinen Bogen mit dem Plan zu vergleichen: „Ist es so geworden, wie du wolltest?“\nLässt den Smiley ankreuzen und fragt: „Was willst du beim nächsten Mal anders machen?“\nGibt den Ausblick: „Wenn alles trocken ist, können wir damit etwas beziehen.“",
+    "kinder": "Nennen Werkzeug und Spur: „Die Wolken sind vom Schwamm.“\nVergleichen Plan und Bogen und kreuzen einen Smiley an.\nSagen einen Wunsch für das nächste Mal.",
     "medien": [
      {
       "typ": "blatt",
@@ -352,10 +487,10 @@
     "kommentar": "Die Kinder erleben, dass sie nun selbst erklären können, was am Anfang ein Rätsel war. Der Ausblick gibt dem Bogen einen Zweck."
    }
   ],
-  "material": "Für jedes Kind: Bogen festes Zeichenpapier (etwa 120 g/m²), Probefläche, Pinsel oder Schwamm, Malkittel, Spurenkarte und Mein Plan\nFür jede Tischgruppe: dick angerührter, gequollener Tapetenkleister (Methylcellulose, ohne Kunstharzzusätze) mit Gouache oder Abtönfarbe, Kämme, Korken, Schwämme, Zeitung, Lappen, Wasserschüssel\nFür Schnelle: Bürste oder Wellpappe als fünftes Werkzeug, angefeuchtete Blätter für einen Abzug\nFür die Lehrkraft: bezogene Mappe, drei fertige Musterbogen, Trockenfläche am Boden oder auf Tischen, Gegenstände zum Legen der Schrittfolge\nVorher: Kleister rechtzeitig anrühren und quellen lassen, die Dicke an einem Probestreifen testen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Jedes Werkzeug hinterlässt eine eigene Spur. Wer das weiß, kann sein Muster planen.\n– Das Schöpfen von Papier gehört in eine eigene Stunde.\n\nDifferenzierung\n– Basis: eine Farbe, vorbereiteter Kleister, großflächige Muster mit den Fingern.\n– Erweitert: eine Reihe, die sich wiederholt, ein Abzug auf einem angefeuchteten Blatt oder ein selbst gebautes Musterwerkzeug.\n– Lesen: Die Sätze auf „Mein Plan“ werden vorgelesen und mit Gegenständen gestützt.\n\nSicherheit\n– Nur Kleister ohne Kunstharzzusätze. Kleister und Farbe nicht in den Mund oder in die Augen bringen.\n– Kleisterreste auf dem Boden sofort aufwischen, sonst wird es rutschig.\n\nWenn die Zeit knapp wird\n– Nur drei Werkzeuge erproben und die Aufgabe für Schnelle weglassen.",
+  "material": "Je Kind: 1 Bogen Zeichenpapier A4 (etwa 120 g/m²), 1 Probefläche aus glattem Karton, Pinsel oder Schwamm, Malkittel\nJe Tischgruppe: etwa 0,5 l angerührter Tapetenkleister ohne Kunstharzzusätze mit Gouache oder Abtönfarbe, 4 Kämme, 4 Korken, 4 Schwämme, 1 Streifen Wellpappe, Zeitung, Lappen, Wasserschüssel, Handtuch\nLehrkraft: bezogene Mappe, 3 Musterbogen, 1 Schachtel, 1 Heft, Trockenplatz für 24 Bogen",
+  "notizen": "Plan B\n– Dauert das Erkunden länger: nur Kamm, Finger und Korken prüfen.\n– Ist der Kleister zu dünn und die Spur läuft zu: angerührten dickeren Kleister untermischen.\n– Kein Platz am Boden: Bogen auf Tischen im Flur trocknen lassen.\nErwartete Spuren\n– Kamm: viele Linien nebeneinander. Finger: breite Bahnen. Korken: Kreise oder Punkte. Schwamm: fleckige Wolken.\nSicherheit\n– Nur Kleister ohne Kunstharzzusätze. Nicht in Mund oder Augen bringen, nach der Arbeit Hände waschen.\n– Kleister auf dem Boden sofort aufwischen, sonst wird es rutschig.\nOrganisation\n– Die Spurenkarten liegen beim Erkunden trocken abseits.\n– Das Schöpfen von Papier ist eine eigene Stunde.",
   "sachanalyse": "Kleisterpapier\n– Kleisterpapier ist ein altes Verfahren, um farbiges Papier für Bücher, Mappen und Schachteln herzustellen [[lpwe10 11]]\n– Es dient als farbiges Bezugspapier, das Kinder mit verschiedenen Mitteln mustern [[lpwe10 11]]\nMaterial und Werkzeuge\n– Gebraucht werden dick angerührter, gequollener Tapetenkleister ohne Kunstharzzusätze, in den Farbe gemischt wird, und festes Papier [[lpwe10 11]]\n– Zum Mustern eignen sich zum Beispiel Kämme, Finger, Korken, Schwamm, Bürste und Wellpappe [[lpwe10 11]]\nArbeitsweise und Verwendung\n– Zuerst wird die Kleisterfarbe aufgetragen, dann werden Muster hineingezogen, etwa Linien mit dem Kamm oder Wolken mit dem Schwamm [[krauter20]]\n– Für einen Abzug drückt man ein angefeuchtetes Blatt leicht auf die gefärbte Fläche und zieht es wieder ab [[krauter20]]\n– Das fertige Papier trocknet flach ausgelegt [[frkleist]]\n– Es eignet sich danach zum Beispiel für Collagen, Karten, Umschläge oder Bucheinbände [[frkleist]]",
-  "lernvoraussetzungen": "Die Kinder haben mit Pinsel und Farbe gemalt und kennen Kleber aus dem Alltag. Kleisterfarbe und das Mustern mit Werkzeugen sind neu. Lesen ist noch wenig geübt, darum werden Sätze vorgelesen und mit Gegenständen gestützt.",
+  "lernvoraussetzungen": "Die Kinder haben mit Pinsel und Farbe gemalt und kennen Kleber aus dem Alltag. Kleisterfarbe und das Mustern mit Werkzeugen sind neu. Lesen ist nicht nötig, Aufträge kommen mündlich und mit Bildern.",
   "lv": {
    "vw": [
     {
@@ -367,14 +502,14 @@
      ]
     },
     {
-     "t": "etwas Gesehenes zeichnen",
+     "t": "etwas Gesehenes malen",
      "kb": "methode",
      "tz": [
       1
      ]
     },
     {
-     "t": "kurze Sätze mit Hilfe lesen und nach Reihenfolge ordnen",
+     "t": "Bilder in eine Reihenfolge bringen und die Zahlen 1 bis 5 schreiben",
      "kb": "methode",
      "tz": [
       2
@@ -423,10 +558,139 @@
   },
   "ziele": [
    "Die Schülerinnen und Schüler können auf einer Probefläche mit Kleisterfarbe neugierig und genau die Spuren von vier Werkzeugen vergleichen.",
-   "Die Schülerinnen und Schüler können mit Hilfe der Sätze auf „Mein Plan“ in der richtigen Reihenfolge die Arbeitsschritte für das Kleisterpapier ordnen.",
+   "Die Schülerinnen und Schüler können mit Hilfe der fünf Schrittbilder in der richtigen Reihenfolge die Arbeitsschritte für das Kleisterpapier ordnen.",
    "Die Schülerinnen und Schüler können mit einem selbst gewählten Werkzeug gut sichtbar ein Muster auf einem eigenen Bogen Bezugspapier gestalten.",
    "Die Schülerinnen und Schüler können an den Bogen der Klasse mit einem Grund erklären, welches Werkzeug eine Spur gemacht hat."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schrittbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zeitung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 10h38v44H10zM48 20h8v30a4 4 0 0 1-8 4M16 18h26M16 26h12M16 32h12M16 38h12M16 44h26M32 26h10v12H32z'/></svg>"
+     },
+     {
+      "v": "Farbe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 30h34v26H6z'/><path d='M22 34l18-22M40 12l10-8 8 8-8 10M20 36c-6 2-8 8-6 14 8 0 14-4 14-12z'/></svg>"
+     },
+     {
+      "v": "Muster",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 8h48v48H8z'/><path d='M14 20q6-7 12 0t12 0 12 0M14 32q6-7 12 0t12 0 12 0M14 44q6-7 12 0t12 0 12 0'/></svg>"
+     },
+     {
+      "v": "Trocknen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 46h52M12 46l8-14h32l-8 14'/><circle cx='20' cy='14' r='6'/><path d='M20 3v2M31 14h-2M9 14h2M28 6l-2 2M12 6l2 2M44 24q-4-4 0-8t0-8M52 24q-4-4 0-8t0-8'/></svg>"
+     },
+     {
+      "v": "Waschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 14h24a8 8 0 0 1 8 8v4M32 14V8M26 8h12M40 30v4M36 34v3M44 34v3M10 46c8-8 16-6 22-2h12c4 0 4 6 0 6H32M10 56l14-2h22l12-8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Werkzeugbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kamm",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 16h48v12H8zM12 28v22M20 28v22M28 28v22M36 28v22M44 28v22M52 28v22'/></svg>"
+     },
+     {
+      "v": "Finger",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M24 58V14a7 7 0 0 1 14 0v24l12 4c5 2 6 5 5 9l-2 7M24 38l-8 6c-3 3-1 6 2 9l6 5'/></svg>"
+     },
+     {
+      "v": "Korken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='14' rx='16' ry='6'/><path d='M16 14l2 38c4 8 24 8 28 0l2-38M24 28l4 2M36 40l4 2M26 46l3 1'/></svg>"
+     },
+     {
+      "v": "Schwamm",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='18' width='48' height='30' rx='9'/><circle cx='20' cy='28' r='3'/><circle cx='34' cy='38' r='4'/><circle cx='44' cy='27' r='2.5'/><circle cx='22' cy='41' r='2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Reihenfolge zum Nachsehen",
+    "art": "text",
+    "text": "Schrittbilder und Lösung zu „Mein Plan“:\n1 Zeitung auslegen\n2 Kleisterfarbe aufstreichen\n3 Muster hineinziehen\n4 Bogen flach zum Trocknen legen\n5 Werkzeuge und Hände waschen\n\nZahlen auf dem Blatt von links nach rechts: 4, 1, 5, 2, 3\nMusterreihe für Schnelle: Kamm, Korken"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welches Papier passt wozu?",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Stellt eine kleine Schachtel, ein Heft und eine große Mappe neben die Musterbogen vom Einstieg: „Wir wollen das bekleben. Welches Muster passt zur kleinen Schachtel? Warum?“\nHält den Bogen an den Gegenstand, damit man sieht, wie viel vom Muster Platz hat.",
+   "kinder": "Zeigen auf einen Bogen und begründen: „Die kleinen Punkte, weil auf die Schachtel nicht viel passt.“\nPrüfen durch Anhalten und ändern ihre Wahl, wenn nötig.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 kleine Schachtel, 1 Heft, 1 Mappe und die 3 Musterbogen vom Einstieg"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Aufräumen schneller ging. Die Kinder verbinden das Muster mit dem Zweck als Bezugspapier."
+  },
+  "vorher": [
+   {
+    "t": "Tapetenkleister ohne Kunstharzzusätze (Methylcellulose) dick anrühren und quellen lassen",
+    "tage": 1
+   },
+   {
+    "t": "Auf einem Probestreifen testen: Die Kammspur muss stehen bleiben und darf nicht zulaufen. Sonst Kleister nachdicken.",
+    "tage": 1
+   },
+   {
+    "t": "Eine Mappe beziehen und 3 Musterbogen mit Kamm, Schwamm und Fingern anfertigen",
+    "tage": 7
+   },
+   {
+    "t": "Schrittbilder und Werkzeugbilder drucken, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Malkittel ankündigen, Trockenplatz mit Zeitung auslegen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "An vier Werkzeugen wird ein Zusammenhang erfahrbar, der für jedes Mustern gilt: Die Form dessen, was die Farbe berührt, bestimmt die Spur. Wer das weiß, kann später jedes neue Ding als Werkzeug prüfen und ein Muster planen statt es dem Zufall zu überlassen.",
+   "gegenwart": "Spuren kennen Schulanfängerinnen und Schulanfänger von Schuhen im Matsch, von Reifen im Schnee und von den eigenen Händen am Fenster. Mit Mustern beklebte Schachteln, Hefte und Geschenkpapier begegnen ihnen täglich, meist ohne dass sie fragen, wie das Muster entstanden ist.",
+   "zukunft": "Das Bezugspapier lässt sich später zum Beziehen von Mappen und Heften verwenden. Die kleine Folge aus vermuten, ausprobieren und vergleichen und der gemalte Plan vor der Arbeit kehren beim Werken in jeder Klasse wieder.",
+   "struktur": "Werkzeug, Bewegung und Farbschicht gehören zusammen: Der Kamm schiebt beim Ziehen Farbe weg und hinterlässt helle Linien, der Korken drückt beim Tupfen Kreise ein. Die Kleisterfarbe bleibt eine Weile feucht und muss dick genug sein, damit eine Spur stehen bleibt. Erst danach wird getrocknet.",
+   "zugang": "Am Anfang liegen fertige Stücke, deren Entstehung die Kinder nicht sehen konnten. Die Frage „Womit war das?“ lässt sich mit Zeigen beantworten und später selbst prüfen. Alle Arbeitsaufträge kommen mündlich, mit Werkzeugbildern und Zeichen für Denken und Sehen.",
+   "reduktion": "Ausgewählt sind vier Werkzeuge, eine oder zwei Farben und das Mustern durch Ziehen und Tupfen. Abzug, Farbmischung und Beziehen bleiben weg. Dass auch Druck, Tempo und Kleisterdicke die Spur verändern, wird nicht untersucht, weil die Kinder sonst mehrere Dinge zugleich vergleichen müssten.",
+   "methodik": "Erkunden und Festhalten sind getrennt, weil Kinder mit Kleisterhänden nicht malen können und sonst das Blatt wichtiger wird als die Spur. Die Reihenfolge wird mit Bildern gelegt und nicht gelesen. Das Spurenraten steht am Ende, weil die Kinder dabei den umgekehrten Weg gehen: von der Spur zum Werkzeug.",
+   "diff": "Alle prüfen vier Werkzeuge und mustern einen eigenen Bogen. Basis: Kamm und Finger, eine Farbe, Zeigen und kurze Sätze. Erweitert: ein fünftes Werkzeug mit Vorhersage, eine sich wiederholende Reihe, Begründung beim Raten. Die Lehrkraft entscheidet beim Erkunden: Wer alle vier Spuren sicher benennt, bekommt die Wellpappe.",
+   "schwierig": "Die Kinder rühren mit den Werkzeugen, bis alles eine Fläche ist: die Hand führen und „ein Zug, dann anschauen“ sagen. Beim Malen der Vermutung zeichnen Kinder das Werkzeug statt der Spur: am Schwamm vormachen, was eine Spur ist. Ein Bogen reißt, weil er zu nass ist: neuen Bogen geben und die Farbe dünner auftragen lassen."
+  }
  },
  "blaetter": [
   {
@@ -434,11 +698,13 @@
    "name": "Spurenkarte",
    "s": {
     "titel": "Welche Spur?",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
-     "anw": "Zeichne: Welche Spur macht das Werkzeug?",
+     "anw": "So denke ich. So war es.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -446,42 +712,13 @@
      "typ": "aufgabe"
     },
     {
-     "zellen": [
-      [
-       "Werkzeug",
-       "So denke ich",
-       "So war es"
-      ],
-      [
-       "Kamm",
-       "",
-       ""
-      ],
-      [
-       "Finger",
-       "",
-       ""
-      ],
-      [
-       "Korken",
-       "",
-       ""
-      ],
-      [
-       "Schwamm",
-       "",
-       ""
-      ]
-     ],
-     "zl": 5,
-     "sp": 3,
-     "kopf": true,
-     "zh": 36,
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 606 606' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><path d='M0 0v600'/><path d='M200 0v600'/><path d='M400 0v600'/><path d='M600 0v600'/><path d='M0 0h600'/><path d='M0 80h600'/><path d='M0 210h600'/><path d='M0 340h600'/><path d='M0 470h600'/><path d='M0 600h600'/><g transform='translate(68 8) scale(1)' stroke-width='2.60'></g><g transform='translate(268 8) scale(1)' stroke-width='2.60'><path d='M16 40c-10 0-12-14-2-17c-2-11 14-15 20-8c10-7 24 1 18 11c10 3 8 16-3 15c-4 8-18 8-22 2c-4 3-10 2-11-3z'/><circle cx='16' cy='50' r='4'/><circle cx='9' cy='59' r='2.5'/></g><g transform='translate(468 8) scale(1)' stroke-width='2.60'><path d='M4 32q28-30 56 0q-28 30-56 0z'/><circle cx='32' cy='32' r='8'/></g><g transform='translate(52 83) scale(1.5)' stroke-width='1.73'><path d='M8 16h48v12H8zM12 28v22M20 28v22M28 28v22M36 28v22M44 28v22M52 28v22'/></g><g transform='translate(52 213) scale(1.5)' stroke-width='1.73'><path d='M24 58V14a7 7 0 0 1 14 0v24l12 4c5 2 6 5 5 9l-2 7M24 38l-8 6c-3 3-1 6 2 9l6 5'/></g><g transform='translate(52 343) scale(1.5)' stroke-width='1.73'><ellipse cx='32' cy='14' rx='16' ry='6'/><path d='M16 14l2 38c4 8 24 8 28 0l2-38M24 28l4 2M36 40l4 2M26 46l3 1'/></g><g transform='translate(52 473) scale(1.5)' stroke-width='1.73'><rect x='8' y='18' width='48' height='30' rx='9'/><circle cx='20' cy='28' r='3'/><circle cx='34' cy='38' r='4'/><circle cx='44' cy='27' r='2.5'/><circle cx='22' cy='41' r='2'/></g><text x='100' y='205' font-family='Arial' font-size='22' text-anchor='middle' fill='black' stroke='none'>Kamm</text><text x='100' y='335' font-family='Arial' font-size='22' text-anchor='middle' fill='black' stroke='none'>Finger</text><text x='100' y='465' font-family='Arial' font-size='22' text-anchor='middle' fill='black' stroke='none'>Korken</text><text x='100' y='595' font-family='Arial' font-size='22' text-anchor='middle' fill='black' stroke='none'>Schwamm</text><g transform='translate(70 8) scale(1)' stroke-width='2.60'><path d='M12 52l8-2 32-32-6-6-32 32zM40 18l6 6'/></g></svg>",
+     "ratio": 1,
+     "breite": 92,
      "align": "mitte",
-     "breiten": "gleich",
-     "linien": "alle",
-     "farbe": "grau",
-     "typ": "tabelle"
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -491,21 +728,26 @@
    "s": {
     "titel": "Mein Plan",
     "groesse": 16,
-    "lin": "2"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {
-     "anw": "Was kommt zuerst? Nummeriere.",
-     "geschichte": "eigen",
-     "text": "Ich lege Zeitung aus.\nIch streiche Kleisterfarbe auf.\nIch ziehe ein Muster.\nIch lege das Papier flach hin.\nIch wasche meine Hände.",
-     "typ": "ordnen",
-     "reihe": [
-      3,
-      0,
-      4,
-      1,
-      2
-     ]
+     "anw": "Was kommt zuerst? Schreibe 1 bis 5.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 -3 604 156' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='0' width='112' height='150' rx='8'/><g transform='translate(28 14) scale(1)' stroke-width='2.60'><path d='M6 46h52M12 46l8-14h32l-8 14'/><circle cx='20' cy='14' r='6'/><path d='M20 3v2M31 14h-2M9 14h2M28 6l-2 2M12 6l2 2M44 24q-4-4 0-8t0-8M52 24q-4-4 0-8t0-8'/></g><circle cx='60' cy='115' r='18'/><rect x='124' y='0' width='112' height='150' rx='8'/><g transform='translate(148 14) scale(1)' stroke-width='2.60'><path d='M10 10h38v44H10zM48 20h8v30a4 4 0 0 1-8 4M16 18h26M16 26h12M16 32h12M16 38h12M16 44h26M32 26h10v12H32z'/></g><circle cx='180' cy='115' r='18'/><rect x='244' y='0' width='112' height='150' rx='8'/><g transform='translate(268 14) scale(1)' stroke-width='2.60'><path d='M8 14h24a8 8 0 0 1 8 8v4M32 14V8M26 8h12M40 30v4M36 34v3M44 34v3M10 46c8-8 16-6 22-2h12c4 0 4 6 0 6H32M10 56l14-2h22l12-8'/></g><circle cx='300' cy='115' r='18'/><rect x='364' y='0' width='112' height='150' rx='8'/><g transform='translate(388 14) scale(1)' stroke-width='2.60'><path d='M6 30h34v26H6z'/><path d='M22 34l18-22M40 12l10-8 8 8-8 10M20 36c-6 2-8 8-6 14 8 0 14-4 14-12z'/></g><circle cx='420' cy='115' r='18'/><rect x='484' y='0' width='112' height='150' rx='8'/><g transform='translate(508 14) scale(1)' stroke-width='2.60'><path d='M8 8h48v48H8z'/><path d='M14 20q6-7 12 0t12 0 12 0M14 32q6-7 12 0t12 0 12 0M14 44q6-7 12 0t12 0 12 0'/></g><circle cx='540' cy='115' r='18'/></svg>",
+     "ratio": 0.26,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
      "anw": "Zeichne dein Muster.",
@@ -524,7 +766,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 60,
+     "zh": 62,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -532,7 +774,7 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Für Schnelle: Ein Muster, das sich wiederholt. Zeichne weiter.",
+     "anw": "Für Schnelle: Wie geht es weiter?",
      "loesung": "",
      "niveau": 3,
      "z": 0,
@@ -540,36 +782,16 @@
      "typ": "aufgabe"
     },
     {
-     "zellen": [
-      [
-       "Kamm",
-       "Korken",
-       "Kamm",
-       "Korken",
-       "[Kamm]",
-       "[Korken]"
-      ],
-      [
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
-      ]
-     ],
-     "zl": 2,
-     "sp": 6,
-     "kopf": true,
-     "zh": 13,
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 -3 602 116' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='0' width='94' height='110' rx='6'/><rect x='103' y='0' width='94' height='110' rx='6'/><rect x='203' y='0' width='94' height='110' rx='6'/><rect x='303' y='0' width='94' height='110' rx='6'/><rect x='403' y='0' width='94' height='110' rx='6'/><rect x='503' y='0' width='94' height='110' rx='6'/><g transform='translate(18 8) scale(1)' stroke-width='2.60'><path d='M8 16h48v12H8zM12 28v22M20 28v22M28 28v22M36 28v22M44 28v22M52 28v22'/></g><g transform='translate(118 8) scale(1)' stroke-width='2.60'><ellipse cx='32' cy='14' rx='16' ry='6'/><path d='M16 14l2 38c4 8 24 8 28 0l2-38M24 28l4 2M36 40l4 2M26 46l3 1'/></g><g transform='translate(218 8) scale(1)' stroke-width='2.60'><path d='M8 16h48v12H8zM12 28v22M20 28v22M28 28v22M36 28v22M44 28v22M52 28v22'/></g><g transform='translate(318 8) scale(1)' stroke-width='2.60'><ellipse cx='32' cy='14' rx='16' ry='6'/><path d='M16 14l2 38c4 8 24 8 28 0l2-38M24 28l4 2M36 40l4 2M26 46l3 1'/></g></svg>",
+     "ratio": 0.19,
+     "breite": 100,
      "align": "mitte",
-     "breiten": "gleich",
-     "linien": "alle",
-     "farbe": "grau",
-     "typ": "tabelle"
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "text": "So gut ist mein Papier gelungen:",
+     "text": "So gefällt mir mein Papier:",
      "art": "smileys",
      "typ": "selbst"
     }

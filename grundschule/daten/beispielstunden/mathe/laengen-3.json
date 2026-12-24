@@ -1,0 +1,484 @@
+{
+ "thema": "mathe/laengen",
+ "titel": "Passt das Regal durch die Tür? Wir dürfen es nicht tragen!",
+ "kurz": "Die Kinder vergleichen Möbel, die sich nicht nebeneinanderstellen lassen, mit einer Schnur und entdecken die Regeln für einen fairen Vergleich.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Größen vergleichen und ordnen (Geldwert, Länge und Zeitdauer)",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-11",
+    "t": "Größen vergleichen und ordnen (Geldwert, Länge und Zeitdauer)"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, was länger ist, auch wenn wir es nicht nebeneinanderstellen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich zweier Stifte",
+     "mass": "fair",
+     "inhalt": "beide an derselben Linie",
+     "op": "anlegen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem Buch als Anschlag, an das beide Stifte stoßen",
+     "erw": "mit der Erklärung an das Partnerkind, was beim Schummeln passiert ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit einer Schnur oder einem Stab",
+     "mass": "genau",
+     "inhalt": "die Länge eines Möbelstücks abnehmen und an einem zweiten",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem festen Stab und einer Wäscheklammer als Marke",
+     "erw": "mit drei Schnüren, die am Ende der Größe nach geordnet werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zum geprüften Paar von Möbeln",
+     "mass": "mit den Wörtern länger, kürzer oder genauso lang",
+     "inhalt": "das Ergebnis",
+     "op": "mitteilen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf das Möbelstück und dem Satzanfang „… ist länger als …“",
+     "erw": "mit einem Satz über drei Höhen, zum Beispiel „Das Fensterbrett ist am höchsten.“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei verschiedenen Ergebnissen",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum eine durchhängende oder verschobene Schnur ein falsches Ergebnis gibt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Vormachen, wie die Schnur durchhängt oder falsch beginnt",
+     "erw": "mit einer eigenen Regel für die anderen Kinder"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der geschummelte Stift",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält zwei fast gleich lange Stifte hoch. Schiebt den kürzeren weit nach oben und sagt: „Mein Stift ist länger als deiner!“\nFragt: „Ist das gerecht? Was muss ich ändern?“\nStellt beide Stifte auf den Tisch: „Gleicher Anfang!“ Führt ein Handzeichen dafür ein: zwei Hände nebeneinander auf eine Linie.",
+    "kinder": "Schauen die Stifte an.\nRufen: „Du hast geschummelt!“ und erklären, dass einer höher gehalten wird.\nMachen das Handzeichen nach und sagen: „Gleicher Anfang.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Stifte, die sich nur wenig unterscheiden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
+     }
+    ],
+    "kommentar": "Das Schummeln kennen die Kinder vom Größenvergleich. So steht die wichtigste Messregel am Anfang, bevor eine Schnur ins Spiel kommt."
+   },
+   {
+    "phase": "Problem: Passt das Regal?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erzählt: „Unser Regal soll in den Gruppenraum. Es ist voll und schwer. Wir können es nur gerade schieben, nicht tragen und nicht kippen. Passt es durch die Tür?“\nSammelt Ideen und nimmt jede an.\nZeigt eine Schnur und fragt: „Wie könnte die uns helfen?“\nLässt zwei Kinder die Regalbreite abnehmen: ein Kind hält den Anfang an die Kante, eines zieht straff und setzt eine Klammer ans Ende.\nLässt die Schnur zur Tür tragen. Führt die Handzeichen ein: straff (Hände auseinanderziehen), Klammer (Finger zusammendrücken).",
+    "kinder": "Hören zu und schätzen mit dem Daumen: passt oder passt nicht.\nSchlagen vor: Arme ausbreiten, Schritte, Bücher, Schnur.\nSagen: „Wir halten die Schnur ans Regal und dann an die Tür.“\nZwei Kinder messen ab, alle anderen kontrollieren Anfang und Straffheit.\nHalten die Schnur in die Tür und urteilen: Ist Platz übrig, passt das Regal.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein Regal oder Möbelstück, das knapp passt"
+     },
+     {
+      "typ": "frei",
+      "name": "eine Schnur von 2 m"
+     },
+     {
+      "typ": "frei",
+      "name": "eine Wäscheklammer"
+     }
+    ],
+    "kommentar": "Weil das Regal nicht bewegt werden kann, braucht es etwas Drittes, das wandert. Das ist der Kern des indirekten Vergleichs, ganz ohne Zahlen."
+   },
+   {
+    "phase": "Erarbeitung: Prüfaufträge",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt die Bildkarten und liest sie vor: A „Tisch oder Tür: Was ist breiter?“ B „Stuhl oder Tisch: Was ist höher?“ C „Fensterbrett oder Tisch: Was ist länger?“ D „Schrank oder Tür: Was ist breiter?“ E „Stuhl oder Tisch: Was ist breiter?“ Zeigt auf die roten Striche: „Das messt ihr.“\nVerteilt je Paar eine Schnur, eine Klammer und eine Karte.\nErklärt: erst auf der Karte das vermutete Ding einkreisen, dann messen, dann einen Haken an das richtige machen.\nGeht herum und fragt: „Wo fängt deine Schnur an? Ist sie straff?“",
+    "kinder": "Hören die Aufträge und fahren mit dem Finger den roten Strich nach.\nKreisen ein, was sie vermuten.\nMessen zu zweit: Ein Kind hält den Anfang, eines zieht und klammert. Dann halten sie die Schnur an das zweite Ding und machen den Haken.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Schnur (2 m) und 1 Klammer, für 3 Paare 1 Stab von etwa 1 m"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten A bis E"
+     },
+     {
+      "typ": "frei",
+      "name": "Stifte"
+     }
+    ],
+    "kommentar": "Die Aufträge lassen mehrere Paare gleichzeitig handeln. Verschiedene Möbel verlangen, den Anfang jedes Mal neu zu suchen. Die Vermutung davor macht das Messen spannend.",
+    "auftrag": [
+     "12 Minuten",
+     "Tippe, miss mit der Schnur, mache den Haken.",
+     "Zu zweit, abwechselnd halten und ziehen",
+     "Handzeichen: gleicher Anfang, straff, Klammer",
+     "Fertig, wenn zwei Karten einen Haken haben.",
+     "Ein anderes Paar misst eine Karte nach.",
+     "Vergleicht zwei Möbel mit der Schnur."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Drei Paare nehmen Stab und Klammer und die Karten B oder E: Stab an das Möbel halten, Klammer ans Ende, an das zweite Möbel tragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nach zwei Karten: drei Schnüre für die Höhe von Stuhl, Tisch und Fensterbrett von einem Klebestrich aus legen und der Größe nach ordnen."
+     }
+    ]
+   },
+   {
+    "phase": "Präsentation: Schnüre am Strich",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Klebt einen Strich auf den Boden. Bittet drei Paare mit Schnur, die Breite desselben Tisches noch einmal abzunehmen und vom Strich aus zu legen.\nFragt: „Alle haben denselben Tisch gemessen. Sind die Schnüre gleich lang?“\nLegt selbst eine Schnur in Wellen dazu: „Meine reicht nicht so weit. Ist mein Tisch kürzer?“\nLässt mit den Armen zeigen: „länger“, „kürzer“, „genauso lang“.",
+    "kinder": "Drei Paare messen den Tisch und legen ihre Schnüre nebeneinander, Anfang am Strich.\nSehen Unterschiede und suchen Gründe: nicht straff, Klammer verrutscht, an der falschen Kante angefangen.\nWidersprechen: „Du musst sie gerade ziehen!“\nStehen auf und zeigen die Wörter mit den Armen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein Klebestreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "die Schnüre der Paare"
+     }
+    ],
+    "kommentar": "Derselbe Tisch muss gleich lange Schnüre ergeben. Abweichungen sind deshalb ein echter Anlass, die Regeln zu begründen. Das Zeigen mit den Armen gibt Bewegung."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Du willst wissen, ob das Sofa bei Oma an die andere Wand passt. Was machst du?“\nLässt die drei Regeln mit den Handzeichen sagen.\nLiest vor: „Ich habe die Schnur durchhängen lassen. Stimmt mein Ergebnis?“\nLegt drei Smileys aus: „Das Messen mit der Schnur konnte ich gut, ging so, noch nicht.“",
+    "kinder": "Antworten: „Schnur an das Sofa halten, Klammer dran, an die Wand halten.“\nMachen die Zeichen und sprechen: gleicher Anfang, straff, markieren.\nSchütteln den Kopf und erklären es.\nLegen ihren Muggelstein zu einem Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Smileykarten"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Muggelsteine"
+     }
+    ],
+    "kommentar": "Die neue Situation zu Hause prüft, ob die Kinder das Verfahren übertragen. Die Smileys zeigen, wem beim nächsten Mal Hilfe gut tut."
+   }
+  ],
+  "material": "Je Paar (12): 1 Schnur von etwa 2 m (nicht dehnbar), 1 Wäscheklammer, 1 Stift. Für 3 Basispaare zusätzlich 1 Stab von etwa 1 m\nErweitert: je Paar 2 weitere Schnüre (etwa 4 Paare)\nLehrkraft: 2 Stifte, 1 Regal oder anderes Möbelstück, Klebestreifen, 3 Smileykarten, 24 Muggelsteine",
+  "notizen": "Plan B\n– Kein passendes Regal: ein Tisch und eine mit zwei Stühlen markierte Lücke.\n– Zeit knapp: nur eine Karte je Paar, zwei Schnüre statt drei in der Präsentation.\nErwartete Ergebnisse\n– Die Antworten hängen von den Möbeln ab: vorher selbst prüfen und notieren.\nSicherheit\n– Schnüre nicht um Hals oder Körper wickeln und nicht durch den Raum spannen. Stab nur flach oder senkrecht am Möbel führen, nicht damit herumlaufen.\nOrganisation\n– An der Tür messen höchstens zwei Paare zugleich (Karten A und D sind nur je zweimal da). Ein Schrank oder eine zweite Tür entlastet.",
+  "sachanalyse": "Messen ist Vergleichen\n– Messen heißt feststellen, wie oft eine gewählte Einheit in eine Länge passt, und ist mehr als bloßes Zählen [[pkemila2]] [[pkepkmk]]\n– Zur Länge sollen tragfähige Vorstellungen aufgebaut werden, Größen sollen verglichen, geordnet und gemessen werden [[pkdwgroessen]]\n– Kinder bringen zum Größenbereich Längen schon einiges an Vorwissen mit, deshalb beginnt man gern damit [[pkemila4]] [[pkepkgv]] [[pkepkgvu]]\n\nWörter und Bilder\n– Die Wörter „länger als“, „gleich lang“ und „kürzer als“ lassen sich an Stiften mit Bildern üben [[pkddomlaengen 1–2]] [[pkddomlaengen pkddomlaengen:1]]\n– Zum Messen gehört auch, Messregeln wie das Anlegen ohne Zwischenräume und ohne Überlappen zu beachten [[pkemila2]]\n\nWohin es führt\n– Ein Kind soll später eine zum Ding passende Maßeinheit zum Messen auswählen können [[pkdwmessen]]\n– Nicht genormte Einheiten wie Handspannen können einen Rest nicht durch feinere Einheiten erfassen [[pkemila2]]",
+  "lernvoraussetzungen": "Die Kinder vergleichen Gegenstände schon nach Augenmaß und verwenden Wörter wie groß, klein, lang und kurz. Lesen, Schreiben und Maßeinheiten werden nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "zwei Gegenstände direkt nebeneinander vergleichen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Wörter länger und kürzer in eigenen Sätzen gebrauchen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit ein Ding halten und gemeinsam handeln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "vor dem Prüfen eine Vermutung sagen",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder vergleichen nur die Enden und achten nicht darauf, wo die Dinge beginnen."
+    },
+    {
+     "t": "Manche Kinder halten die Schnur locker oder schneiden sie nach Augenmaß zu, das Ergebnis erscheint ihnen trotzdem richtig."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Stab mit Klammer für Paare, denen die Schnur entgleitet",
+     "art": "diff"
+    },
+    {
+     "t": "Drei Schnüre zum Ordnen für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „… ist länger als …“ mit Geste vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Schnüre und Klammern je Paar vorher abzählen und bündeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Vergleich zweier Stifte fair beide an derselben Linie anlegen.",
+   "Der Schüler kann mit einer Schnur oder einem Stab genau die Länge eines Möbelstücks abnehmen und an einem zweiten prüfen.",
+   "Der Schüler kann zum geprüften Paar von Möbeln mit den Wörtern länger, kürzer oder genauso lang das Ergebnis mitteilen.",
+   "Der Schüler kann an zwei verschiedenen Ergebnissen nachvollziehbar erklären, warum eine durchhängende oder verschobene Schnur ein falsches Ergebnis gibt."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten Prüfaufträge",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='%231d2733' stroke-width='2.5'><path d='M8 40h48M12 40v30M52 40v30'/><path stroke='%23e5484d' stroke-width='3' d='M8 28h48M8 24v8M56 24v8'/><path d='M76 72v-62h32v62'/><circle cx='101' cy='44' r='2'/><path stroke='%23e5484d' stroke-width='3' d='M76 77h32M76 73v8M108 73v8'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='%231d2733' stroke-width='2.5'><path d='M18 18v52M18 46h26v24'/><path stroke='%23e5484d' stroke-width='3' d='M8 18v52M4 18h8M4 70h8'/><path d='M64 40h48M68 40v30M108 40v30'/><path stroke='%23e5484d' stroke-width='3' d='M56 40v30M52 40h8M52 70h8'/></svg>",
+      "n": 4
+     },
+     {
+      "v": "C",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='%231d2733' stroke-width='2.5'><path d='M6 40h48M10 40v30M50 40v30'/><path stroke='%23e5484d' stroke-width='3' d='M6 28h48M6 24v8M54 24v8'/><path d='M68 10h44v34h-44zM90 10v34M64 48h52'/><path stroke='%23e5484d' stroke-width='3' d='M64 58h52M64 54v8M116 54v8'/></svg>",
+      "n": 3
+     },
+     {
+      "v": "D",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='%231d2733' stroke-width='2.5'><path d='M12 16h36v56h-36zM30 16v56M26 42v6M34 42v6'/><path stroke='%23e5484d' stroke-width='3' d='M12 8h36M12 4v8M48 4v8'/><path d='M76 72v-62h32v62'/><circle cx='101' cy='44' r='2'/><path stroke='%23e5484d' stroke-width='3' d='M76 77h32M76 73v8M108 73v8'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "E",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='%231d2733' stroke-width='2.5'><path d='M18 18v52M18 46h26v24'/><path stroke='%23e5484d' stroke-width='3' d='M18 77h26M18 73v8M44 73v8'/><path d='M62 40h50M66 40v30M108 40v30'/><path stroke='%23e5484d' stroke-width='3' d='M62 28h50M62 24v8M112 24v8'/></svg>",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "gleicher Anfang",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "straff",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "markieren",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Passt der Ranzen ins Fach?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Zeigt auf ein Regalfach oder das Fach unter dem Tisch: „Passt euer Ranzen hinein? Ihr dürft ihn erst hineinstellen, wenn ihr mit der Schnur geprüft habt.“",
+   "kinder": "Nehmen die Höhe des Ranzens mit der Schnur ab, halten sie an das Fach und sagen: „Der Ranzen ist höher.“ oder „Er passt.“\nStellen ihn zur Probe hinein.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Schnur und 1 Klammer, Ranzen, Regalfächer"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Karten früh fertig sind. Das Hineinstellen zeigt sofort, ob der Vergleich mit der Schnur gestimmt hat."
+  },
+  "dida": {
+   "exemplar": "Das Regal, das nicht getragen werden kann, steht für alle Vergleiche über eine Entfernung: Passt das Bett ins Zimmer, die Kiste ins Auto? Ein drittes Ding nimmt die Länge mit. Aus ihm wird später die Einheit und das Lineal.",
+   "gegenwart": "Erstklässler vergleichen ständig ihre Größe, ihre Türme und Stifte und streiten, wenn einer auf Zehenspitzen steht. Dass man auch Dinge vergleichen kann, die weit auseinander stehen, haben sie meist nur bei Erwachsenen mit dem Maßband gesehen.",
+   "zukunft": "Wer eine Schnur als Stellvertreter nutzt, kann später einen Stab mehrmals anlegen und zählen. Die Regeln vom gleichen Anfang und der straffen Schnur werden beim Lineal zum Anlegen an der 0.",
+   "struktur": "Zwei Längen werden über eine dritte verbunden: Ist die Schnur genauso lang wie das Regal und kürzer als die Tür breit ist, dann ist auch das Regal schmaler als die Tür. Das gilt nur, wenn Anfang, Spannung und Marke stimmen.",
+   "zugang": "Das Schummeln mit den Stiften ruft Widerspruch hervor, weil jedes Kind das aus eigenem Streit kennt. Das Regal darf nicht getragen werden, damit reicht Hinschauen nicht und die Schnur bekommt eine Aufgabe.",
+   "reduktion": "Es gibt keine Zahlen und keine Maßeinheit. Verglichen werden nur Breite, Höhe und Länge gerader Möbel, die Bildkarten markieren die Strecke rot. Dass das Regal auch tief ist und man es drehen könnte, bleibt weg.",
+   "methodik": "Erst der Streit mit zwei Stiften, dann das große gemeinsame Problem, dann Aufträge zu zweit: Die Regeln sind schon benannt, bevor jedes Paar allein handelt. Bildkarten ersetzen geschriebene Aufträge. Zum Schluss liegen Schnüre desselben Tisches nebeneinander, weil Fehler nur so sichtbar werden.",
+   "diff": "Alle vermuten, nehmen eine Länge ab und vergleichen. Basis: ein Stab, der nicht durchhängen kann, an Möbeln unter 1 m. Erweitert: drei Höhen ordnen. Die Lehrkraft gibt den Stab, wenn ein Paar beim Vormachen die Schnur nicht straff halten kann.",
+   "schwierig": "Die Schnur hängt durch: beide ziehen lassen, bis man sie zupfen kann. Die Klammer rutscht: ein Knoten mit dem Daumen an der Marke, das Partnerkind hält mit fest. Ein Kind misst die Höhe statt der Breite: den roten Strich auf der Karte am Möbel nachfahren lassen."
+  },
+  "vorher": [
+   {
+    "t": "Selbst messen: Das Regal soll knapp durch die Tür passen. Sonst eine Lücke aus zwei Stühlen stellen.",
+    "tage": 3
+   },
+   {
+    "t": "Alle Möbel der Karten prüfen: kürzer als 2 m, für die Basis kürzer als 1 m, und der Unterschied ist deutlich",
+    "tage": 2
+   },
+   {
+    "t": "12 Schnüre zu 2 m und Ersatzschnüre schneiden, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Klebestrich auf den Boden kleben",
+    "tage": 0
+   }
+  ]
+ },
+ "blaetter": []
+}

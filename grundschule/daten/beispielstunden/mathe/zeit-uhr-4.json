@@ -1,0 +1,666 @@
+{
+ "thema": "mathe/zeit-uhr",
+ "titel": "Drei Jahre verschlafen? Faktencheck rund um die Zeit",
+ "kurz": "Die Kinder prüfen Behauptungen über Zeitdauern mit Annahmen und Umrechnungen, streiten darüber und erfinden eigene Fragen.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Behauptungen über Zeitdauern mit begründeten Annahmen und Umrechnungen prüfen und dabei mit Größen in Sachaufgaben rechnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-13",
+    "t": "mit Größen in Sach- und Problemaufgaben rechnen"
+   }
+  },
+  "amk": [
+   "Mathematisch modellieren",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute prüfe ich Behauptungen über Zeit und begründe mein Urteil.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu einer Behauptung über Zeit",
+     "mass": "mit einem Grund",
+     "inhalt": "sinnvolle Annahmen",
+     "op": "festlegen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem vorgegebenen Wert wie 10 Stunden Schlaf je Nacht",
+     "erw": "mit zwei verschiedenen Werten und dem Vergleich der Ergebnisse"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Einheitentafel oder aus dem Gedächtnis",
+     "mass": "richtig",
+     "inhalt": "Zeitangaben in eine gemeinsame Einheit",
+     "op": "umrechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Tafel und Behauptungen in Stunden, Minuten oder Sekunden",
+     "erw": "über mehrere Stufen bis zu Tagen und Jahren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Streitgespräch",
+     "mass": "mit Rechnung und Annahme",
+     "inhalt": "ein Urteil über eine Behauptung",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzstartern und einem Ergebnis",
+     "erw": "mit dem Hinweis, unter welcher Annahme das Urteil kippt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei der Gegenprüfung",
+     "mass": "sachlich",
+     "inhalt": "die Annahmen und die Rechnung einer anderen Gruppe",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Prüffragen",
+     "erw": "mit einem eigenen Gegenwert und dessen Folge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf einer Karteikarte",
+     "mass": "mit einer Lösung auf der Rückseite",
+     "inhalt": "eine eigene Frage zum Nachrechnen",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "nach dem Muster „Ein … hat mehr als …“",
+     "erw": "mit einer Frage, die eine Annahme braucht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Positionslinie",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Klebt eine Linie auf den Boden, an einem Ende „stimmt“, am anderen „stimmt nicht“.\nLiest vor: „Drei Jahre deines Lebens hast du schon verschlafen.“\nBittet: „Stellt euch hin, wo ihr steht.“\nFragt zwei Kinder an den Enden: „Was müssten wir wissen, um sicher zu sein?“\nSchreibt „Annahme“ an: „Etwas, das wir schätzen und dann festlegen.“",
+    "kinder": "Stellen sich auf die Linie.\nSagen: „Wie lange ich schlafe.“ „Wie alt ich bin.“\nMerken sich ihren Platz mit einem Klebepunkt an der Linie.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kreppband, Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Behauptungen"
+     }
+    ],
+    "kommentar": "Alle legen sich fest, bevor gerechnet wird. So hat das Prüfen am Ende einen Bezug und die Frage nach den Annahmen kommt von den Kindern."
+   },
+   {
+    "phase": "Faktencheck in sechs Gruppen",
+    "min": 26,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Teilt jeder Gruppe eine Behauptung A bis F zu.\nSagt: „Schreibt zuerst auf, was ihr annehmt. Rechnet dann alles in dieselbe Einheit um. Erst dann entscheidet ihr.“\nZeigt die Einheitentafel als Hilfe.\nGeht herum: „Woher habt ihr diese Zahl?“ „Welche Einheit nehmt ihr?“",
+    "kinder": "Klären, was die Behauptung genau sagt.\nLegen Annahmen fest oder schlagen Angaben nach, etwa die Länge eines Jahres in Wochen.\nRechnen schriftlich, kontrollieren mit Überschlag und schreiben ein Plakat mit Annahme, Rechnung, Urteil.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Plakate, dicke Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Behauptungen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Einheitentafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Sechs verschiedene Behauptungen geben jeder Gruppe ein eigenes Problem. Das Plakat zwingt dazu, Annahme und Rechnung zu trennen.",
+    "auftrag": [
+     "26 Minuten",
+     "Prüft eure Behauptung und schreibt ein Plakat.",
+     "In der Vierergruppe",
+     "Einheitentafel, Nachschlagen",
+     "Fertig, wenn Annahme, Rechnung und Urteil auf dem Plakat stehen.",
+     "Überschlag mit runden Zahlen",
+     "Faktencheck"
+    ],
+    "teile": [
+     {
+      "n": "Basis (Gruppen B und C)",
+      "t": "Behauptungen mit allen Zahlen. Die Einheitentafel liegt aus, die Kinder rechnen Schritt für Schritt."
+     },
+     {
+      "n": "Erweitert (Gruppen A, D, F)",
+      "t": "Rechnen mit zwei verschiedenen Annahmen oder großen Zahlen und prüfen, ab wann das Urteil kippt."
+     },
+     {
+      "n": "Gruppe E",
+      "t": "Prüft die Sendung, ändert dann den Text so, dass er stimmt."
+     }
+    ]
+   },
+   {
+    "phase": "Gegenprüfung: Stimmt eure Annahme?",
+    "min": 22,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Galeriegang",
+     "Gruppentausch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt die Plakate reihum wandern, je 4 Minuten: A zu B, B zu C und so weiter.\nHängt die drei Prüffragen aus: „Ist die Annahme sinnvoll? Ist die Einheit gleich? Stimmt die Rechnung?“\nHält danach eine Runde ab: „Wo widersprecht ihr?“",
+    "kinder": "Lesen das fremde Plakat, rechnen an einer Stelle nach.\nSchreiben eine Anmerkung auf einen Zettel: „Wir glauben die Annahme nicht, weil …“\nVerteidigen oder ändern ihr Ergebnis.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Plakate, Klebezettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüffragen und Satzstarter"
+     }
+    ],
+    "kommentar": "Die fremde Gruppe sieht Annahmen, die man selbst für selbstverständlich hielt. Aus der Behauptung wird ein Gespräch über Gründe."
+   },
+   {
+    "phase": "Streitgespräch und neue Linie",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt die Gruppen A, B und E ihr Urteil in zwei Sätzen vortragen.\nStellt die Linie vom Anfang wieder auf: „Drei Jahre Schlaf: Wo steht ihr jetzt?“\nFragt: „Wer hat die Meinung geändert und warum?“",
+    "kinder": "Tragen vor: „Wir nehmen 10 Stunden an, darum …“\nStellen sich neu auf und vergleichen mit dem Klebepunkt.\nBegründen den Wechsel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Positionslinie, Plakate"
+     }
+    ],
+    "kommentar": "Die neue Aufstellung macht sichtbar, dass Rechnen die Meinung ändern kann. Die Einschränkung durch Annahmen bleibt dabei hörbar."
+   },
+   {
+    "phase": "Eigene Frage für die Kartei",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     5
+    ],
+    "lehrer": "Verteilt Karteikarten: „Erfindet eine Frage, die man nachrechnen kann. Vorn die Behauptung, hinten Rechnung und Urteil.“\nZeigt ein Muster: „Eine Woche hat mehr als 10 000 Minuten.“",
+    "kinder": "Schreiben eine Behauptung, rechnen auf der Rückseite, tauschen mit dem Nachbarkind.\nLösen dessen Frage und vergleichen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Karteikarten DIN A6"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Einheitentafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Muster für eine Fragenkarte"
+     }
+    ],
+    "kommentar": "Eine eigene Frage verlangt, Zahlen so zu wählen, dass man nicht sofort sieht, ob sie stimmt. Die Kartei bleibt für spätere Kopfrechenzeiten.",
+    "auftrag": [
+     "12 Minuten",
+     "Erfinde eine nachrechenbare Behauptung mit Lösung.",
+     "Allein, dann mit dem Nachbarkind",
+     "Einheitentafel, Muster an der Tafel",
+     "Fertig, wenn Vorder- und Rückseite ausgefüllt sind.",
+     "Das Nachbarkind rechnet nach.",
+     "Fragenkartei"
+    ]
+   },
+   {
+    "phase": "Reflexion: Wann glaube ich eine Zahl?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Zielscheibe",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was hast du heute getan, bevor du geurteilt hast?“\nFragt: „Wo bei dir im Alltag hörst du Zahlen, die du prüfen könntest?“\nZeigt die Zielscheibe: Annahme, Umrechnen, Urteil.",
+    "kinder": "Nennen Schritte: annehmen, umrechnen, vergleichen.\nKleben Punkte auf die Zielscheibe.\nNennen Beispiele: Werbung, Schlagzeilen, „Ich habe das schon tausendmal gesagt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder formulieren die Prüfschritte selbst. Das Alltagsbeispiel überträgt sie auf Aussagen außerhalb des Unterrichts."
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Behauptungen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "A: Drei Jahre deines Lebens hast du schon verschlafen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B: Ein Monat hat mehr als 1000 Stunden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C: 36 000 Sekunden sind mehr als 6 Stunden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D: Eine Million Sekunden sind weniger als zwei Wochen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E: Jede Woche eine Folge: nach 10 Jahren 1000 Folgen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F: Du warst schon mehr als 1000 Stunden in der Schule.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Einheitentafel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 min = 60 s\n1 h = 60 min = 3600 s",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1 Tag = 24 h\n1 Woche = 7 Tage = 168 h",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1 Jahr = 52 Wochen und 1 Tag\n1 Jahr = 365 Tage (ohne Schaltjahr)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1 Monat hat 28, 29, 30 oder 31 Tage",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Prüffragen und Satzstarter",
+    "art": "text",
+    "text": "Prüffragen:\n1. Ist die Annahme sinnvoll?\n2. Wurde in dieselbe Einheit umgerechnet?\n3. Stimmt die Rechnung im Überschlag?\n\nSatzstarter:\nWir nehmen an, dass …\nUmgerechnet sind das …\nDarum stimmt die Behauptung, wenn …\nWir glauben eure Annahme nicht, weil …"
+   },
+   {
+    "id": "k4",
+    "name": "Muster für eine Fragenkarte",
+    "art": "text",
+    "text": "Vorn: Eine Woche hat mehr als 10 000 Minuten.\nHinten: 7 Tage mal 24 Stunden sind 168 Stunden. 168 mal 60 sind 10 080 Minuten. Das stimmt, aber nur knapp."
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "A: Mit 10 Stunden Schlaf und 10 Jahren: 10 mal 365 = 3650 Stunden im Jahr, in 10 Jahren 36 500 Stunden. Das sind etwa 1521 Tage, mehr als 4 Jahre. Auch bei 8 Stunden und 9 Jahren sind es 26 280 Stunden, also 1095 Tage, genau 3 Jahre. Stimmt.\nB: 31 mal 24 = 744 Stunden. Stimmt nicht.\nC: 36 000 s = 600 min = 10 h. Stimmt.\nD: 2 Wochen = 14 mal 24 mal 3600 = 1 209 600 s. Eine Million ist weniger. Stimmt. (1 000 000 s sind 11 Tage, 13 Stunden, 46 Minuten und 40 Sekunden.)\nE: 10 mal 52 = 520 Folgen. Stimmt nicht. Richtig wäre: nach 20 Jahren mehr als 1000 Folgen (20 mal 52 = 1040).\nF: Annahme 5 Stunden je Schultag und 190 Schultage: 950 Stunden im Jahr. In gut drei Schuljahren sind es weit über 1000. Stimmt."
+   }
+  ],
+  "material": "Kreppband für die Positionslinie, 48 Klebepunkte\n6 Plakate, dicke Stifte, Klebezettel\n24 Karteikarten DIN A6 und 1 Kasten für die Kartei\n1 Jahreskalender zum Nachschlagen und, wenn vorhanden, 1 Lexikon oder Tablet\nZielscheibe an der Tafel",
+  "vorher": [
+   {
+    "t": "Behauptungen, Einheitentafel und Prüffragen drucken, Blatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Jahreskalender und Nachschlagemöglichkeit bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Positionslinie mit den Enden „stimmt“ und „stimmt nicht“ kleben",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kippt das Urteil?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Fragt: „Wie wenig dürftet ihr schlafen, damit ein zehnjähriges Kind noch keine drei Jahre verschlafen hat? Probiert Stundenzahlen aus.“",
+   "kinder": "Probieren 7 Stunden: 7 mal 365 mal 10 sind 25 550 Stunden, das sind etwa 1065 Tage, weniger als 1095. Schließen: Ab etwa 7 Stunden und 12 Minuten sind es drei Jahre.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Einheitentafel"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Gruppen. Sie zeigt, dass eine Annahme ein Urteil umkehren kann, und führt zum Grenzwert."
+  },
+  "notizen": "Plan B\n– Zeit knapp: Gegenprüfung nur mit einem Wechsel, Kartenfrage als Hausaufgabe.\n– Gruppen kommen nicht zum Urteil: gemeinsam B vorrechnen, dann weiter.\nErwartete Ergebnisse\n– A wahr mit üblichen Annahmen, B falsch, C wahr, D wahr, E falsch, F wahr mit Annahmen. Rechnungen auf der Lösungskarte.\nOrganisation\n– Niemand muss sein Alter oder seine Schlafenszeit nennen, die Gruppe darf mit einem ausgedachten Kind rechnen.\n– Basisgruppen früh die Einheitentafel geben, Gruppe E die Zusatzfrage.",
+  "sachanalyse": "Behauptungen prüfen\n– Als „Kann das stimmen?“ eignen sich Sätze wie „Ein Monat hat mehr als 1000 Stunden“ oder der Schlaf von drei Jahren [[pkepkzeit 1]]\n– Manche Kinder deuten die Frage anders, etwa als Geschmacksurteil, erst die Zahlen liefern ein stichhaltiges Argument [[pkdkdszeit 3–4]]\n– Ein falscher Zeitungstext lässt sich so ändern, dass er stimmt [[pkdkdszeit 4]]\n– Fehlendes Wissen wie die Zahl der Wochen kann man nachschlagen [[pkdkdszeit 2]]\nEinheiten\n– 1 min hat 60 s, 1 h hat 60 min und ein Tag 24 h [[ptbsi]]\n– Ein Jahr hat 52 Wochen [[pkdkdszeit 3]]\n– Zeit ist nicht im Zehnersystem aufgebaut: 1 h 30 min sind nicht 1,30 h [[pkdwmessen]]\n– Zum Messen wählt man die Einheit passend zur Situation und setzt Einheiten in Beziehung [[pkdwrechnen]] [[pkdwmessen]]",
+  "lernvoraussetzungen": "Die Kinder kennen Sekunde, Minute, Stunde, Tag, Woche und Jahr und können schriftlich multiplizieren und dividieren oder halbschriftlich sicher rechnen. Sie arbeiten selbstständig in Vierergruppen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zeiteinheiten und ihre Beziehungen nennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mehrstellige Zahlen multiplizieren",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Schätzung begründen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "fremde Ergebnisse höflich prüfen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Stunde hat 100 Minuten."
+    },
+    {
+     "t": "Eine große Zahl wie eine Million Sekunden muss viele Jahre dauern."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Behauptungen mit allen Zahlen und Einheitentafel für zwei Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Grenzwert suchen und Annahmen variieren",
+     "art": "diff"
+    },
+    {
+     "t": "Satzstarter zum Annehmen und Widersprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen mit fester Behauptung und Plakat vorbereitet",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "dida": {
+   "exemplar": "Sechs kurze Sätze stehen für alle Zahlenaussagen, die überzeugend klingen. An ihnen lässt sich üben, was man braucht: eine Annahme treffen, in eine gemeinsame Einheit bringen und erst dann urteilen.",
+   "gegenwart": "Viertklässler hören Zahlen in Werbung, Nachrichten und Gesprächen, etwa „schon tausendmal“ oder „jahrelang“. Die Frage nach dem eigenen Schlaf trifft sie selbst und lädt zum Nachrechnen ein.",
+   "zukunft": "Modellieren mit Annahmen kommt in Sachaufgaben der weiterführenden Schule wieder, ebenso das Umrechnen in andere Einheiten. Auch kritisches Prüfen von Angaben in Medien baut darauf.",
+   "struktur": "Jede Behauptung hat Ausgangswerte, eine Kette von Umrechnungen und einen Vergleich. Ändert man eine Annahme, ändert sich das Ergebnis und vielleicht das Urteil. Die Umrechnungszahlen 60, 24 und 7 hängen nicht am Zehnersystem.",
+   "zugang": "Die Positionslinie macht aus einer Aussage eine Meinung, die man verteidigen oder ändern muss. Die Kinder müssen sich festlegen, bevor sie rechnen.",
+   "reduktion": "Geschätzt wird mit runden Werten, Schaltjahre bleiben unberücksichtigt, ein Jahr hat 365 Tage. Das ist für die Urteile unschädlich, weil die Abstände groß genug sind. Behauptungen, die zum Ausprobieren am eigenen Körper reizen, bleiben weg.",
+   "methodik": "Erst festlegen, dann rechnen, dann fremdes Rechnen prüfen. Verschiedene Behauptungen in Gruppen halten das Gespräch spannend, weil keine die Lösung der anderen kennt. Ein Arbeitsblatt für alle mit derselben Aufgabe würde das Streiten nehmen.",
+   "diff": "Alle prüfen und urteilen. Basisgruppen bekommen Behauptungen mit festen Zahlen und die Einheitentafel. Erweitert rechnet mit zwei Annahmen und sucht den Kipppunkt. Die Lehrkraft verteilt die Behauptungen nach ihrer Kenntnis der Rechensicherheit, Gruppe E prüft besonders sprachsicher.",
+   "schwierig": "Einheiten werden gemischt, etwa Sekunden mit Stunden verglichen: an der Tafel beide Angaben nebeneinander schreiben. 100 Minuten für eine Stunde: Lernuhr zeigen. Gruppen streiten um die richtige Schlafenszeit: beide Werte rechnen und vergleichen."
+  },
+  "ziele": [
+   "Der Schüler kann zu einer Behauptung über Zeit mit einem Grund sinnvolle Annahmen festlegen.",
+   "Der Schüler kann mit der Einheitentafel oder aus dem Gedächtnis richtig Zeitangaben in eine gemeinsame Einheit umrechnen.",
+   "Der Schüler kann im Streitgespräch mit Rechnung und Annahme ein Urteil über eine Behauptung begründen.",
+   "Der Schüler kann bei der Gegenprüfung sachlich die Annahmen und die Rechnung einer anderen Gruppe prüfen.",
+   "Der Schüler kann auf einer Karteikarte mit einer Lösung auf der Rückseite eine eigene Frage zum Nachrechnen formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Faktencheck",
+   "s": {
+    "titel": "Faktencheck Zeit",
+    "klasse": "4",
+    "lin": "4",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "anw": "Unsere Behauptung (A bis F):",
+     "loesung": "eine der sechs Behauptungen",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Unsere Annahmen. Wir schreiben auch, warum sie sinnvoll sind.",
+     "loesung": "zum Beispiel: 10 Stunden Schlaf je Nacht, ich bin 10 Jahre alt.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wir rechnen alles in dieselbe Einheit um. Notiere jeden Schritt.",
+     "loesung": "Beispiel: 10 · 365 = 3650 Stunden im Jahr, in 10 Jahren 36 500 Stunden.",
+     "niveau": 0,
+     "z": 8,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Unser Urteil",
+       "stimmt",
+       "stimmt nicht",
+       "kommt auf die Annahme an"
+      ],
+      [
+       "Kreuze an",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Was hat die Prüfgruppe angemerkt? Was ändern wir, was bleibt?",
+     "loesung": "eigene Antwort mit einem Grund",
+     "niveau": 0,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Entwurf für meine Fragenkarte: „Kann das stimmen?“",
+     "loesung": "eigene Frage und Rechnung",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Meine Lösung zur eigenen Frage. Rechne Schritt für Schritt.",
+     "loesung": "eigene Rechnung mit Urteil",
+     "niveau": 0,
+     "z": 10,
+     "lin": "k5",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

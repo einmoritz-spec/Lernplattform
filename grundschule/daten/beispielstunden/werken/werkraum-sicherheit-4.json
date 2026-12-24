@@ -1,0 +1,731 @@
+{
+ "thema": "werken/werkraum-sicherheit",
+ "titel": "Handschuhe verboten? Experten erklären die seltsamsten Regeln",
+ "kurz": "Im Gruppenpuzzle finden die Kinder heraus, welche Gefahr hinter vier Werkraumregeln steckt, lehren einander und entscheiden neue Fälle.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Werkraumregeln aus der Gefahr, vor der sie schützen, begründen und auf neue Fälle anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-we-9",
+    "t": "Arbeitsregeln und sicherheitsrelevante Maßnahmen beim Umgang mit Werkzeugen beachten (BO)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum es die Regeln im Werkraum gibt, und erkläre es anderen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Quellenkarte der Expertengruppe",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die Gefahr, vor der eine Werkraumregel schützt,",
+     "op": "herausarbeiten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit kurzer Karte und Satzgerüst",
+     "erw": "mit ausführlicher Karte und eigener Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der gemischten Stammgruppe",
+     "mass": "verständlich und ohne Gefahr",
+     "inhalt": "die eigene Regel mit Schild und Vormachen",
+     "op": "lehren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Schild und einem Satz",
+     "erw": "mit Vormachen und einer Rückfrage an die Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei neuen Fällen",
+     "mass": "mit Begründung",
+     "inhalt": "das richtige Verhalten",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "bei zwei Fällen mit der Regel als Stütze",
+     "erw": "bei drei Fällen und mit selbst hergeleitetem Grund"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich aller vier Regeln",
+     "mass": "an einem Beispiel",
+     "inhalt": "den gemeinsamen Sinn der Regeln",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wort „schützen“",
+     "erw": "mit dem Gedanken, dass Regeln auch andere Kinder schützen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Handschuhe verboten?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Vier Ecken"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest vor: „An der Bohrmaschine schützen Handschuhe die Hände.“ Die Kinder stellen sich zu „stimmt“, „stimmt nicht“, „weiß nicht“, „kommt darauf an“.\nFragt je Ecke nach einem Grund.\nFührt dann vor: Im Bohrfutter des Handbohrers steckt statt eines Bohrers ein Rundholz. Daran ist ein Wollfaden mit Klebeband befestigt. Langsam kurbeln, der Faden wickelt sich auf.\nFragt: „Stellt euch vor, der Faden hängt an deinem Handschuh.“\nSagt: „Die Bohrmaschine dreht viel schneller als meine Kurbel. Deshalb sind Handschuhe dort verboten. Heute findet ihr heraus, warum Regeln so sind.“",
+    "kinder": "Gehen in eine Ecke und begründen.\nSehen, wie der Faden gezogen wird.\nSagen: „Dann zieht es die Hand mit.“\nSetzen sich in die Expertengruppen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handbohrer, Rundholz, Wollfaden, Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Ecken-Schilder"
+     }
+    ],
+    "kommentar": "Die Überraschung widerlegt eine verbreitete Annahme und macht die Suche nach Gründen nötig."
+   },
+   {
+    "phase": "Expertengruppen: Warum gibt es die Regel?",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Textarbeit"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt vier Gruppen zu sechs Kindern ein und gibt jeder ihre Quellenkarte.\nStellt das Material zum Zeigen dazu.\nFragt nach: „Was kann genau passieren? Wer wird verletzt?“\nAchtet darauf, dass jedes Kind den Satz mit „damit“ auf sein Schild schreibt.\nKontrolliert vor dem Wechsel, dass jedes Kind die Regel in einem Satz sagen kann.",
+    "kinder": "Lesen die Karte, klären Wörter, beantworten die drei Fragen und üben das Zeigen.\nZeichnen und beschriften ihr Schild.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Quellenkarten kurz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Quellenkarten ganz"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Aushang-Ordnung"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Gründe stecken in kurzen Quellen, die Kinder müssen sie selbst herausholen.",
+    "auftrag": [
+     "22 Minuten",
+     "Findet heraus, wovor eure Regel schützt, und übt das Erklären.",
+     "Sechsergruppe, in zwei Dreierteams",
+     "Quellenkarte, Satzgerüst",
+     "Fertig, wenn Blatt und Schild ausgefüllt sind und jeder den Satz sagen kann.",
+     "Probevortrag in der Gruppe",
+     "Expertenblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kurze Karte, Satzgerüst „Die Regel schützt davor, dass …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ganze Karte, zusätzlich die Aushang-Ordnung auf eine Regel ohne Grund prüfen."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Sicher oder nicht?",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft kurze Lagen: „Ich sauge den Staub auf.“ „Ich puste die Späne weg.“ „Ich binde die Haare zusammen.“ „Ich lege die Säge mit lockerem Griff zurück.“\nBittet: Bei sicher hoch strecken, bei unsicher in die Hocke gehen.\nLässt dann die Experten ihr Zeige-Ding holen und in die Stammgruppen gehen.",
+    "kinder": "Strecken sich oder gehen in die Hocke und schauen, ob die anderen gleich entscheiden.\nHolen ihr Zeige-Ding und ihr Schild und wechseln ruhig den Platz.",
+    "medien": [],
+    "kommentar": "Nach langem Sitzen kommen die Kinder in Bewegung und wechseln ohne Gedränge. Die Lagen halten die Frage nach der Gefahr wach."
+   },
+   {
+    "phase": "Stammgruppen: Jeder lehrt seine Regel",
+    "min": 24,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Bildet sechs Gruppen, in jeder sitzt genau ein Kind aus jeder Expertengruppe.\nRegel: „Jeder hat 5 Minuten: Regel sagen, Gefahr nennen, zeigen. Die anderen stellen eine Frage und schreiben die Regel in die Tabelle.“\nSignalisiert die Wechsel. Die Gruppe Holzstaub zeigt ihr Saugen als Pantomime.\nFragt am Ende: „Was haben alle vier Regeln gemeinsam?“",
+    "kinder": "Erklären nacheinander mit Schild, zeigen ohne Werkzeug unter Spannung.\nTragen die Regeln in die Tabelle ein.\nAntworten: „Alle schützen vor Verletzung, auch die anderen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind sein Zeige-Ding: Haarband, Schraubzwinge mit Brettchen oder Cutter-Modell"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind ist einmal Lehrkraft und muss seine Sache verstanden haben.",
+    "auftrag": [
+     "24 Minuten",
+     "Erklärt euch die vier Regeln.",
+     "Stammgruppe mit vier Experten",
+     "Schild, Sprechzeit mit Signal",
+     "Fertig, wenn die Tabelle voll ist.",
+     "Jede Regel bekommt eine Rückfrage",
+     "Stammgruppe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Erklärt mit Schild und einem Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt mit Vormachen und stellt den anderen eine Frage zum Grund."
+     }
+    ]
+   },
+   {
+    "phase": "Neue Fälle entscheiden",
+    "min": 20,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt die Fälle auf dem Blatt erst allein, dann zu zweit bearbeiten.\nBespricht zwei Fälle mit Streitfrage: „Ist am Basteltisch ohne Maschine der Schal auch ein Problem?“\nSchnelle Kinder malen die besten Schilder groß und hängen sie neben die Werkraumordnung.",
+    "kinder": "Entscheiden und begründen.\nStreiten mit Gründen.\nSchnelle Kinder gestalten die Schilder für den Aushang.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Aushang-Ordnung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Lösungen Neue Fälle"
+     }
+    ],
+    "kommentar": "Neue Lagen zeigen, ob der Grund verstanden wurde und nicht nur der Satz.",
+    "auftrag": [
+     "20 Minuten",
+     "Entscheide, was in den neuen Fällen richtig ist.",
+     "Allein, dann zu zweit",
+     "Aushang-Ordnung, Regeltabelle",
+     "Fertig, wenn drei Fälle mit „weil“ beantwortet sind.",
+     "Partnervergleich",
+     "Neue Fälle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Fälle mit Blick auf die Regeltabelle."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei Fälle und die Sternaufgabe."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Regeln mit Grund",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt noch einmal den Satz vom Anfang. Wer die Meinung geändert hat, erklärt warum.\nLässt auf einen Zettel schreiben: „Eine Regel, die ich jetzt verstehe, weil …“",
+    "kinder": "Begründen: „Der Handschuh kann sich verfangen.“\nSchreiben ihren Zettel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel, Werkraumordnung"
+     }
+    ],
+    "kommentar": "Der Rückbezug zeigt, wie sich die Vermutung durch Gründe verändert hat."
+   }
+  ],
+  "material": "Lehrkraft: 1 Handbohrer mit Kurbel, 1 Rundholz, Wollfaden, Klebeband, 4 Kopien der Werkraumordnung, 1 Staubsauger zum Zeigen\nZeige-Dinge: 6 Haarbänder, 6 Schraubzwingen mit Brettchen, 6 Cutter-Modelle aus Pappe (kein echtes Messer), 1 Schutzbrille, 1 Tuch und 1 Kordel\nJe Kind: Blatt „Warum-Schild und Regelwissen“, Stifte, 1 Zettel",
+  "notizen": "Erwartete Ergebnisse\n– Bohrmaschine: etwas verfängt sich. Staub: kommt in Augen und Nase. Einspannen: das Werkstück rutscht. Klinge und Mängel: jemand verletzt sich.\n– Der gemeinsame Sinn: Regeln schützen mich und andere.\n\nSicherheit\n– Den Handbohrer bedient nur die Lehrkraft, ohne Bohrer im Futter. Die Kinder stehen einen Meter entfernt.\n– Kein echtes Messer und keine Bohrmaschine in Kinderhand. Schraubzwingen nur am Brettchen schließen, nicht am Finger.\n\nOrganisation\n– Expertengruppen zu sechst, je Zweierpaar eine Karte. Stammgruppen zu viert.\n– Fehlt ein Kind, übernimmt ein zweites Kind der Stammgruppe die Karte mit.\n\nPlan B\n– Wickelt der Faden nicht auf, wird er mit den Fingern um das drehende Rundholz geführt oder das Aufwickeln an einer Garnrolle gezeigt.\n– Wird die Zeit knapp, werden die neuen Fälle mündlich besprochen.",
+  "sachanalyse": "Belehrung und Gefahren\n– Kinder werden regelmäßig und aktenkundig belehrt, in jedem Werkraum hängt eine Werkraumordnung [[swk 35]]\n– Handschuhe und Accessoires haben an der Bohrmaschine nichts zu suchen, lange Haare werden zusammengebunden [[dguvbo]]\n– Holzstaub wird aufgesaugt, nur Späne und grobe Stücke werden gekehrt, Abblasen ist verboten [[risu]] [[kmbwte 2, 3]]\nSicher arbeiten\n– Material und Werkstücke werden sorgfältig eingespannt [[swk 36]]\n– Beschädigte Werkzeuge und Gefahren werden sofort gemeldet [[swk 36]]\n– Die sehr scharfe Cutterklinge muss nach Gebrauch eingezogen werden, Kinder brauchen dafür Aufsicht und Extrabelehrung [[swk 41–43]]\n– Bis Klasse 4 sind nur Tätigkeiten mit geringer Gefährdung erlaubt [[risu]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Werkraumregeln vom Hören, können kurze Sachtexte lesen und haben in Gruppen gearbeitet. Ein Gruppenpuzzle wird in Schritten erklärt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Sachtext lesen und das Wichtige finden",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "vor anderen kurz erklären",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Werkraumregeln wiedererkennen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Handschuhe schützen immer, auch an der Bohrmaschine."
+    },
+    {
+     "t": "Holzstaub kann man einfach wegpusten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurze Karten mit Satzgerüst für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Aushang-Ordnung auswerten für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Spindel, einspannen, Klinge, Mängel, aufsaugen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppenzettel mit Zahlen und Farben vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit der Quellenkarte der Expertengruppe mit eigenen Worten die Gefahr, vor der eine Werkraumregel schützt, herausarbeiten.",
+   "Die Schülerinnen und Schüler können in der gemischten Stammgruppe verständlich und ohne Gefahr die eigene Regel mit Schild und Vormachen lehren.",
+   "Die Schülerinnen und Schüler können bei neuen Fällen mit Begründung das richtige Verhalten auswählen.",
+   "Die Schülerinnen und Schüler können beim Vergleich aller vier Regeln an einem Beispiel den gemeinsamen Sinn der Regeln benennen."
+  ],
+  "vorher": [
+   {
+    "t": "Den Versuch mit dem Faden ausprobieren: Rundholz ins Bohrfutter spannen, der befestigte Faden muss sich beim Kurbeln sichtbar aufwickeln",
+    "tage": 3
+   },
+   {
+    "t": "6 Cutter-Modelle aus Pappe basteln",
+    "tage": 2
+   },
+   {
+    "t": "6 Haarbänder und 6 kleine Schraubzwingen mit Brettchen zusammenstellen",
+    "tage": 2
+   },
+   {
+    "t": "Quellenkarten drucken, Experten- und Stammgruppen mit Zahlen und Farben einteilen",
+    "tage": 1
+   },
+   {
+    "t": "Die vier Ecken mit den Schildern markieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Quellenkarten kurz",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Bohrmaschine: Der Bohrer dreht sehr schnell. Lose Dinge verfangen sich. Darum keine Handschuhe, kein Schmuck, Haare zusammen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Holzstaub: Er ist sehr fein. Wer pustet, wirbelt ihn in Augen und Nase. Darum wird er aufgesaugt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Einspannen: Ein festgespanntes Werkstück rutscht nicht weg. Beide Hände sind frei für das Werkzeug.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Klinge und Mängel: Eine offene Klinge schneidet jeden, der hinfasst. Darum Klinge einziehen und Schäden melden.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Quellenkarten ganz",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Bohrmaschine: Schutzbrille und eng anliegende Kleidung tragen. Haare zusammenbinden. Keine Handschuhe, kein Schmuck. Das Bohrfutter hat eine Schutzklappe. Späne erst wegsaugen, wenn der Bohrer stillsteht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Holzstaub: Beim Sägen und Schleifen entsteht Staub. Er darf nicht abgeblasen und nicht aufgekehrt werden. Ein geeigneter Staubsauger saugt ihn auf. Nur Späne und grobe Stücke werden gekehrt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Einspannen: Werkstücke kommen in Schraubstock, Zwinge oder Sägelade. So kann nichts wegrutschen. Man sägt und feilt vom Körper weg. Die Haltehand bleibt hinter dem Werkzeug.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Klinge und Mängel: Der Cutter ist sehr scharf. Nach Gebrauch wird die Klinge eingezogen. Kinder brauchen Aufsicht und Belehrung. Werkzeug vor der Arbeit prüfen, Schäden sofort sagen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Ecken-Schilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Stimmt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stimmt nicht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Weiß nicht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kommt darauf an",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Aushang-Ordnung",
+    "art": "text",
+    "text": "Werkraum nur mit Lehrkraft betreten.\nEng anliegende Kleidung tragen.\nFluchtwege freihalten.\nMaschinen nur nach Einweisung.\nAnleitung lesen, bei Unklarheiten vorher fragen.\nNicht rennen, nicht schreien, nichts werfen.\nGetränke nur in gut verschließbaren Behältern.\nNach der Arbeit Hände waschen und lüften."
+   },
+   {
+    "id": "k7",
+    "name": "Lösungen und neue Fälle",
+    "art": "text",
+    "text": "Schal: ablegen. Er kann in Klebstoff hängen oder etwas mitreißen, an Maschinen kann er sich verfangen.\nKette: ablegen und Abstand, Zuschauen nur mit Schutzbrille.\nSäge: nicht benutzen, sofort melden.\nStammgruppentabelle: Bohrmaschine: etwas verfängt sich. Staub: man atmet ihn ein oder bekommt ihn ins Auge. Einspannen: das Werkstück rutscht und die Hand wird getroffen. Klinge und Mängel: das nächste Kind verletzt sich.\nSternaufgabe, zum Beispiel: Nicht rennen, weil jemand ein spitzes Werkzeug tragen kann.\nNach dem Schleifen Hände waschen, damit kein Staub in die Augen kommt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Regel ohne Grund?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Zeigt die Regel „Getränke nur in gut verschließbaren Behältern“: „Kein Experte hat sie erklärt. Wen oder was schützt sie?“\nFragt weiter: „Erfindet eine Lage, in der die Regel wichtig wird.“",
+   "kinder": "Vermuten: „Die Flasche kippt um, der Boden wird rutschig oder das Werkstück nass.“\nErzählen eine kurze Lage und schlagen ein Warum-Schild dazu vor.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Aushang-Ordnung"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die neuen Fälle früh fertig sind. Die Kinder leiten einen Grund selbst her, statt ihn von einer Karte zu lesen."
+  },
+  "dida": {
+   "exemplar": "Die vier Regeln stehen für vier Arten von Gefahr: etwas dreht sich und zieht mit, etwas fliegt in die Luft, etwas rutscht weg, etwas schneidet. Wer nach der Gefahr fragt, kann auch eine unbekannte Regel an einem neuen Werkzeug deuten.",
+   "gegenwart": "Viertklässler kennen Verbote aus Werkraum, Sporthalle und Verkehr und halten manche für Schikane. Dass ein Handschuh schützt, gilt ihnen als sicher. An dieser Überzeugung lässt sich zeigen, dass ein Schutz am falschen Ort zur Gefahr wird.",
+   "zukunft": "In der weiterführenden Schule arbeiten die Kinder selbst an Maschinen und bekommen Belehrungen mit vielen Regeln. Wer den Grund kennt, behält sie und erkennt Lagen, die keine Regel nennt.",
+   "struktur": "Jede Regel verbindet eine Eigenschaft des Werkzeugs oder Werkstoffs mit einem Schaden und einer Gegenmaßnahme. Der drehende Bohrer verlangt anliegende Dinge, der feine Staub das Saugen, die Kraft beim Sägen das Einspannen, die Klinge das Einziehen.",
+   "zugang": "Die Behauptung mit den Handschuhen stellt die Klasse in vier Ecken. Der Faden, der sich um das drehende Rundholz wickelt, widerspricht der Erwartung vieler, ohne jemanden zu gefährden. Danach wollen die Kinder wissen, was hinter den anderen Regeln steckt.",
+   "reduktion": "Ausgewählt sind vier Regeln mit gut erklärbarem Grund. Strom, Kleber und Brandschutz fehlen. Die Kurbel dreht viel langsamer als eine Maschine: Sie zeigt das Aufwickeln richtig, nicht aber die Kraft und das Tempo, was die Lehrkraft ausspricht.",
+   "methodik": "Im Gruppenpuzzle muss jedes Kind eine Regel weitergeben, die in seiner Stammgruppe sonst niemand kennt. Die neuen Fälle kommen erst danach, weil sie mehrere Gründe zugleich verlangen. Ein Lehrervortrag über alle Regeln ließe offen, ob ein Kind den Grund selbst formulieren kann.",
+   "diff": "Alle lehren eine Regel und entscheiden neue Fälle. Die Basis liest die kurze Karte mit Satzgerüst und bearbeitet zwei Fälle, Erweitert liest die ganze Karte, prüft den Aushang und löst die Sternaufgabe. Wer vor dem Wechsel den Satz mit „damit“ nicht sagen kann, übt ihn mit seinem Zweierpartner und geht gemeinsam mit ihm in eine Gruppe.",
+   "schwierig": "Kinder geben die Regel wieder, aber nicht die Gefahr: Nachfragen, wer wie verletzt wird. Sie übertragen das Handschuhverbot auf jede Arbeit: Am Aushang und an den Fällen klären, dass es um drehende Maschinen geht. In der Stammgruppe liest ein Kind nur vom Blatt ab: Die Karte umdrehen und am Zeige-Ding erklären lassen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Expertenblatt Werkraumregeln",
+   "s": {
+    "titel": "Warum-Schild und Regelwissen",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "In der Expertengruppe",
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "anw": "Unsere Regel:",
+     "loesung": "",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Das kann ohne die Regel passieren:",
+     "loesung": "",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "So schützt die Regel:",
+     "loesung": "Die Regel schützt davor, dass …",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "So zeigen wir es ohne Gefahr:",
+     "loesung": "",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mein Warum-Schild: Male ein Zeichen und schreibe einen Satz mit „damit“.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "text": "In der Stammgruppe",
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "zellen": [
+      [
+       "Regel",
+       "Sie schützt davor, dass …"
+      ],
+      [
+       "An der Bohrmaschine",
+       "[etwas sich verfängt]"
+      ],
+      [
+       "Holzstaub",
+       "[man Staub einatmet]"
+      ],
+      [
+       "Werkstück",
+       "[die Hand getroffen wird]"
+      ],
+      [
+       "Klinge und Mängel",
+       "[sich das nächste Kind verletzt]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "Neue Fälle",
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "anw": "Jonas trägt am Basteltisch einen langen Schal. Was sagst du ihm und warum?",
+     "loesung": "Schal ablegen: Er kann in den Klebstoff hängen, etwas mitreißen oder sich verfangen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mila hat eine lange Kette um und will beim Bohren an der Tischbohrmaschine zuschauen. Und jetzt?",
+     "loesung": "Kette ablegen und Abstand halten: Sie kann sich in der Bohrspindel verfangen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Im Regal liegt eine Säge mit wackligem Griff. Was tust du?",
+     "loesung": "Nicht benutzen, sofort der Lehrkraft melden. Sonst verletzt sich das nächste Kind.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Stern: Suche in der Aushang-Ordnung eine Regel, deren Grund nicht dabei steht. Erkläre ihn selbst.",
+     "loesung": "Zum Beispiel: Nicht rennen, weil jemand ein spitzes Werkzeug trägt.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

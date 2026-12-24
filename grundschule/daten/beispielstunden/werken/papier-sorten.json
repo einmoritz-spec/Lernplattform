@@ -122,13 +122,15 @@
      "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
-    "lehrer": "Stellt ein Namensschild aus Seidenpapier auf den Tisch. Es fällt in sich zusammen. Wartet.\nFragt: „Was ist hier passiert? Was würdest du nehmen?“\nZeigt ein dickes Stück Pappe und fragt: „Und damit?“ Nennt das Ziel: „Heute werden wir Material-Prüfer und finden heraus, woraus ein gutes Tischkärtchen sein muss.“",
-    "kinder": "Beschreiben: „Es ist zu dünn“, „Es knickt um“.\nÄußern Vermutungen, zum Beispiel „Dickes Papier“, „Karton“, und zur Pappe „Die lässt sich kaum falten“.",
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt ein Namensschild aus Seidenpapier auf den Tisch. Es fällt in sich zusammen. Wartet.\nFragt: „Was ist hier passiert? Was würdest du nehmen?“\nZeigt ein dickes Stück Pappe und fragt: „Und damit?“\nNennt das Ziel: „Heute werdet ihr Material-Prüfer. Ihr findet heraus, woraus ein gutes Tischkärtchen sein muss.“",
+    "kinder": "Schauen zu.\nBeschreiben: „Es ist zu dünn“, „Es knickt um“.\nÄußern Vermutungen, zum Beispiel „Dickes Papier“ oder „Karton“, und zur Pappe: „Die lässt sich kaum falten.“\nSagen mit eigenen Worten, was sie heute herausfinden wollen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Namensschild aus Seidenpapier, ein dickes Stück Pappe"
+      "name": "1 Namensschild aus Seidenpapier, 1 dickes Stück Pappe"
      }
     ],
     "kommentar": "Das einstürzende Schild macht das Problem sichtbar: Nicht jedes Papier passt zu jedem Zweck. Die Kinder wissen, wofür sie forschen."
@@ -150,17 +152,13 @@
     "kinder": "Hören mit geschlossenen Augen und benennen den Klang.\nSprechen die Wörter nach und zeigen mit den Händen: biegen, zurückfedern, steif bleiben.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Prüfwörter"
+     },
+     {
       "typ": "frei",
       "name": "Zeitungspapier, Tonkarton, Graupappe"
-     },
-     {
-      "typ": "frei",
-      "name": "Wortkarten an der Tafel"
-     },
-     {
-      "typ": "thema",
-      "ref": "werken/papier-sorten?abschnitt=spiele",
-      "name": "Klangkonzert: Papier, Karton und Pappe"
      }
     ],
     "kommentar": "Die Proben werden vorgemacht, bevor die Kinder selbst prüfen, damit niemand reißt oder kräftig knickt. Die Wörter werden mit Bewegung verknüpft."
@@ -180,8 +178,8 @@
      1,
      2
     ],
-    "lehrer": "Verteilt je Tisch eine Schachtel mit den Proben A bis F (ohne Namen).\nErklärt die Rollen: Eine hört, eine biegt, eine schreibt, eine liest vor. Nach jeder Probe wechseln die Rollen.\nFragt beim Herumgehen: „Woran hörst du das? Federt es wirklich zurück?“\nSchnelle Gruppen erhalten die Wellpappe zum Biegen längs und quer.",
-    "kinder": "Prüfen jede Probe mit dem Ohr und mit den Händen, ohne zu reißen.\nTragen in die Forschertabelle ein, wie die Probe klingt, wie sie sich biegt und was sie ist.\nEinigen sich, bevor etwas aufgeschrieben wird.",
+    "lehrer": "Verteilt je Tisch eine Schachtel mit den Proben A bis F ohne Namen und eine Forschertabelle.\nErklärt die Rollen: Ein Kind hört, eins biegt, eins schreibt, eins liest vor. Nach jeder Probe rücken die Rollen weiter.\nFragt beim Herumgehen: „Woran hörst du das? Federt es wirklich zurück?“\nGibt schnellen Gruppen die Wellpappe zum Biegen längs und quer.",
+    "kinder": "Prüfen jede Probe mit dem Ohr und mit den Händen, ohne zu reißen.\nTragen in die Forschertabelle ein, wie die Probe klingt, wie sie sich biegt und was sie ist.\nEinigen sich, bevor etwas aufgeschrieben wird.\nWechseln nach jeder Probe die Rolle.",
     "medien": [
      {
       "typ": "blatt",
@@ -189,11 +187,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe eine Schachtel mit A Zeitungspapier, B Tonkarton, C Graupappe, D Kopierpapier, E Postkarte, F dicke Buchbinderpappe"
-     },
-     {
-      "typ": "frei",
-      "name": "Wellpappe für schnelle Gruppen"
+      "name": "je Gruppe 1 Probenschachtel A bis F und 1 Stück Wellpappe G"
      },
      {
       "typ": "werkz",
@@ -204,12 +198,22 @@
     "kommentar": "Proben ohne Namen zwingen zum genauen Prüfen statt zum Ablesen. Die Rollen sorgen dafür, dass jedes Kind hört, fühlt und spricht.",
     "auftrag": [
      "18 Minuten",
-     "Prüft die Proben A bis F mit Ohr und Händen und füllt die Forschertabelle aus.",
-     "In der Tischgruppe mit festen Aufgaben, die wechseln",
+     "Prüft die Proben mit Ohr und Händen und füllt die Forschertabelle aus.",
+     "In der Tischgruppe mit Aufgaben, die wechseln",
      "Wortkarten an der Tafel, Tipp auf dem Blatt",
-     "Fertig, wenn alle sechs Zeilen ausgefüllt sind.",
-     "Die Gruppe prüft eine Probe noch einmal, wenn ihr euch nicht einig seid.",
+     "Fertig, wenn eure Zeilen ausgefüllt sind.",
+     "Prüft eine Probe noch einmal, wenn ihr euch nicht einig seid.",
      "Forschertabelle „Raschelt, federt oder klopft?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe prüft zuerst A, B und C, die sich deutlich unterscheiden. Die Wortkarten mit Zeichen liegen am Tisch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe prüft alle sechs Proben, biegt die Wellpappe längs und quer und klärt, warum die kleine Postkarte kein Papier ist."
+     }
     ]
    },
    {
@@ -226,23 +230,29 @@
     "tz": [
      2
     ],
-    "lehrer": "Stellt drei Ablagen mit den Schildern Papier, Karton und Pappe auf.\nLässt je eine Gruppe eine Probe einordnen und den Grund nennen. Fragt bei E: „Die Postkarte ist klein und dünn. Warum liegt sie nicht beim Papier?“\nLässt gleich große Stücke von jeder Gruppe in der Hand vergleichen und entwickelt den Merksatz: Papier ist leicht, Karton ist schwerer, Pappe ist am schwersten.",
-    "kinder": "Legen die Proben in die Ablagen und begründen mit Klang und Biegen, zum Beispiel „E federt zurück, das ist Karton“.\nVergleichen gleich große Stücke in der Hand und sagen den Merksatz mit eigenen Worten.",
+    "lehrer": "Stellt drei Ablagen mit den Schildern Papier, Karton und Pappe auf.\nLässt je eine Gruppe eine Probe einordnen und den Grund nennen. Fragt bei E: „Die Postkarte ist klein. Warum liegt sie nicht beim Papier?“\nGibt jeder Gruppe drei gleich große Stücke: „Legt sie nacheinander auf die flache Hand. Was merkt ihr?“\nSchreibt den Merksatz an die Tafel: Papier ist leicht, Karton ist schwerer, Pappe ist am schwersten.",
+    "kinder": "Legen die Proben in die Ablagen und begründen mit Klang und Biegen, zum Beispiel „E federt zurück, das ist Karton“.\nVergleichen bei den anderen Gruppen mit ihrer Tabelle.\nWiegen die gleich großen Stücke in der Hand.\nSagen den Merksatz mit eigenen Worten.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "drei Ablagen mit Schildern"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schilder für die Ablagen"
      },
      {
       "typ": "frei",
-      "name": "gleich große Stücke Papier, Karton und Pappe"
+      "name": "je Gruppe 3 gleich große Stücke (A5) Papier, Karton, Pappe"
      },
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Das Gewicht je Fläche ist das eigentliche Unterscheidungsmerkmal. Die Kinder erfahren es am gleich großen Stück, ohne Zahlen rechnen zu müssen."
+    "kommentar": "Entscheidend ist, wie schwer ein gleich großes Stück ist. Die Kinder erfahren das mit der Hand, ohne mit Gramm und Quadratmetern rechnen zu müssen."
    },
    {
     "phase": "Bewegungspause",
@@ -254,11 +264,13 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
+    "tz": [
+     1
+    ],
     "lehrer": "Ruft ein Wort: „Rascheln!“ (mit den Fingern flattern), „Federn!“ (in die Knie und hoch), „Klopfen!“ (auf den Oberschenkel).",
-    "kinder": "Machen die Bewegung mit und rufen das Werkstoffwort dazu: Papier, Karton, Pappe.",
+    "kinder": "Machen die Bewegung mit und rufen das Werkstoffwort dazu: Papier, Karton, Pappe.\nDenken dabei an den Klang und das Biegen.",
     "medien": [],
-    "kommentar": "Die Bewegungen wiederholen die Merkmale noch einmal und lockern vor der feinen Arbeit die Hände."
+    "kommentar": "Zu jedem Werkstoff gehört eine Bewegung, die sein Merkmal nachahmt. Das festigt die neuen Wörter und lockert vor der feinen Arbeit die Hände."
    },
    {
     "phase": "Anwenden",
@@ -276,8 +288,8 @@
      3,
      4
     ],
-    "lehrer": "Fragt: „Welches Material nimmst du für dein Tischkärtchen? Warum?“ Legt Papier, Karton und Pappe bereit.\nMacht das Falten am Karton vor: Linie anzeichnen, mit dem Falzbein nachziehen, umklappen.\nHilft beim Anzeichnen, lässt das Kärtchen testen: „Bleibt es stehen, wenn du pustest?“",
-    "kinder": "Wählen ein Material, schreiben oder sagen ihren Grund und falten das Kärtchen.\nSchreiben ihren Namen darauf und verzieren es.\nStellen es auf, prüfen mit dem Nachbarkind, ob es steht, und ändern bei Bedarf das Material.",
+    "lehrer": "Fragt: „Welches Material nimmst du für dein Tischkärtchen? Warum?“\nMacht das Falten am Karton vor: Linie in der Mitte anzeichnen, am Lineal mit dem Falzbein nachziehen, umklappen.\nNennt die Prüfung: „Stell das Kärtchen hin und puste vorsichtig. Bleibt es stehen?“\nHilft beim Anzeichnen und fragt: „Warum hast du dieses Material genommen?“",
+    "kinder": "Wählen ein Material und sagen dem Nachbarkind den Grund.\nZeichnen die Linie an, ziehen sie nach und falten.\nSchreiben ihren Namen darauf, pusten und ändern bei Bedarf das Material.\nSchreiben den Grund auf das Blatt und verzieren das Kärtchen.",
     "medien": [
      {
       "typ": "blatt",
@@ -285,12 +297,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Kind ein Streifen Papier, Karton und Pappe (10 cm × 20 cm), Falzbein, Bleistift, Lineal, Stifte"
-     },
-     {
-      "typ": "thema",
-      "ref": "werken/papier-sorten?abschnitt=versuche",
-      "name": "Papierwerkstatt: Papierarten vergleichen"
+      "name": "je Kind 1 Streifen Zeitungspapier, Tonkarton, Graupappe (10 × 20 cm), Falzbein, Bleistift, Lineal, Stifte"
      }
     ],
     "kommentar": "Erst beim Herstellen zeigt sich, ob das Wissen trägt: Zu dünn fällt um, zu dick lässt sich nicht falten. Das Scheitern ist erlaubt und führt zum besseren Material.",
@@ -298,10 +305,20 @@
      "20 Minuten",
      "Wählt ein Material, begründet die Wahl und baut ein Tischkärtchen, das steht.",
      "Jedes Kind selbst, das Nachbarkind prüft mit",
-     "Vormachen am Lehrertisch, Faltlinie vorgezeichnet",
+     "Vormachen am Lehrertisch",
      "Fertig, wenn das Kärtchen allein steht und dein Name darauf ist.",
      "Puste vorsichtig: Bleibt es stehen?",
      "Blatt „Was nehme ich wofür?“ und dein Tischkärtchen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wahl zwischen Zeitungspapier und Karton, die Faltlinie ist vorgezeichnet. Der Grund wird mit „Ich nehme …, weil …“ gesagt oder geschrieben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wahl aus allen drei Streifen, Faltlinie selbst in der Mitte messen, auf dem Blatt auch Aufgabe 3 zur Pappe."
+     }
     ]
    },
    {
@@ -319,24 +336,20 @@
      2,
      3
     ],
-    "lehrer": "Lässt die Kärtchen aufstellen und fragt: „Was hat bei dir funktioniert? Was nicht?“\nZeigt noch einmal das Schild aus Seidenpapier: „Was rätst du?“\nDaumenprobe: „Ich kann Papier, Karton und Pappe unterscheiden.“\nAusblick: Beim nächsten Mal forschen wir, wie aus Holz Papier wird.",
-    "kinder": "Nennen ihr Material und den Grund, zum Beispiel „Karton, weil er federt und steht“.\nGeben dem Seidenpapier-Schild einen Rat und zeigen die Daumenprobe.",
+    "lehrer": "Lässt die Kärtchen aufstellen und fragt: „Was hat bei dir funktioniert? Was nicht?“\nZeigt noch einmal das Schild aus Seidenpapier: „Was rätst du?“\nDaumenprobe: „Ich kann Papier, Karton und Pappe unterscheiden.“\nHält zur Kontrolle zwei unbekannte Stücke hoch: „Was ist was?“",
+    "kinder": "Stellen die Kärtchen auf und nennen Material und Grund, zum Beispiel „Karton, weil er federt und steht“.\nGeben dem Seidenpapier-Schild einen Rat.\nZeigen mit dem Daumen.\nOrdnen die zwei Stücke ein und begründen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "die fertigen Tischkärtchen"
-     },
-     {
-      "typ": "frei",
-      "name": "Namensschild aus Seidenpapier"
+      "name": "die fertigen Tischkärtchen, Schild aus Seidenpapier, 2 neue Stücke"
      }
     ],
-    "kommentar": "Die Rückkehr zum Problem vom Anfang zeigt, dass die Kinder es jetzt lösen können. Die Daumenprobe zeigt, wer noch üben muss."
+    "kommentar": "Die Rückkehr zum Problem vom Anfang zeigt, dass die Kinder es jetzt lösen können. Die zwei neuen Stücke zeigen besser als der Daumen, ob sie die Einteilung übertragen."
    }
   ],
-  "material": "Je Tischgruppe eine Schachtel mit den Proben A Zeitungspapier, B Tonkarton, C Graupappe, D Kopierpapier, E Postkarte, F dicke Buchbinderpappe (alle etwa postkartengroß, mit Buchstaben, ohne Namen), G ein Stück Wellpappe\nJe Kind: je ein Streifen Papier, Karton und Pappe (10 cm × 20 cm), Falzbein, Bleistift, Lineal, Stifte, Forschertabelle und Blatt „Was nehme ich wofür?“\nFür die Lehrkraft: Namensschild aus Seidenpapier, Pappstück, drei Ablagen mit Schildern, Wortkarten raschelt, dumpf, klopft, biegt, federt, steif\nVorher ausprobieren: Klingen und biegen sich die Proben deutlich verschieden?",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht steht im Mittelpunkt: Papier, Karton und Pappe sind verschieden schwer und dick, und darum passt nicht jedes zu jedem Zweck.\n– Die Herstellung aus Holz und die Laufrichtung sind nicht Inhalt dieser Stunde.\n\nDifferenzierung\n– Basis: nur die Proben A, B und C, Wortkarten mit Zeichen, Ankreuzen oder Zeigen statt Schreiben, vorgezeichnete Faltlinie.\n– Erweitert: Wellpappe längs und quer biegen, begründen, warum die Postkarte Karton ist, Faltlinie selbst messen.\n– Sprache: die sechs Prüfwörter bleiben mit Bewegung sichtbar.\n– Motorik: Wer schwer falzt, bekommt eine rutschfeste Unterlage und Hilfe beim Halten.\n\nSicherheit\n– Das Falzbein liegt flach auf dem Tisch und wird nicht auf andere gerichtet.\n– Proben nicht an die Ohren stecken, sondern nur daneben bewegen.\n\nWenn die Zeit knapp wird\n– Nur die Proben A bis C und E prüfen lassen, die Verzierung weglassen.",
-  "sachanalyse": "Papier, Karton und Pappe\n– Unterschieden wird nach dem Gewicht je Fläche, dem Flächengewicht in Gramm pro Quadratmeter [[guvpap]]\n– Bis etwa 150 g/m² heißt ein Erzeugnis Papier, zwischen 150 und 600 g/m² Karton, darüber Pappe [[guvpap]]\n– Papier, Karton und Pappe werden gleichgesetzt, obwohl sie sich im Gewicht je Fläche unterscheiden [[guvpap]]\n\nRohstoff\n– Rohstoff ist vorrangig Holz, seltener Stroh, bei besonderen Festigkeitsanforderungen auch Lumpen, außerdem wird Altpapier verwendet [[guvpap]]\n– Bei jedem Recycling werden die Fasern kürzer, deshalb braucht der Kreislauf immer auch frische Fasern [[lwfpap]]\n\nLaufrichtung\n– Auf den Sieben der Papiermaschine richten sich die Fasern in Laufrichtung aus, deshalb verhält sich Maschinenpapier längs anders als quer [[guvpap]]\n– Wird Papier auf einer Seite befeuchtet, dehnt es sich stark quer zur Laufrichtung [[guvpap]]\n\nErkunden im Unterricht\n– Papierarten werden geschnitten, gerissen und geknüllt, und die Eigenschaften werden beschrieben [[oot 30–31]]\n– Für die 2. Schulstufe: Papiersorten benennen, Papier falten, knüllen, reißen und dabei beobachten [[oot 18, 40]]",
+  "material": "Je Tischgruppe (6): 1 Schachtel mit A Zeitungspapier, B Tonkarton, C Graupappe, D Kopierpapier, E Postkarte, F Buchbinderpappe (etwa postkartengroß, nur Buchstaben) und G Wellpappe, je 1 Stück Papier, Karton, Pappe in A5\nJe Kind: je 1 Streifen Zeitungspapier, Tonkarton, Graupappe (10 × 20 cm), Falzbein, Bleistift, Lineal, Stifte\nLehrkraft: Namensschild aus Seidenpapier, 1 Pappstück, 3 Ablagen, 2 neue Stücke zum Raten",
+  "notizen": "Erwartete Ergebnisse\n– A und D: raschelt, biegt leicht, Papier. B und E: dumpf, federt, Karton. C und F: klopft, steif, Pappe.\n– Wellpappe: In eine Richtung lässt sie sich leicht biegen, in die andere schwer.\n– Tischkärtchen: Karton steht und lässt sich falten.\n\nSicherheit\n– Proben nur neben dem Ohr bewegen, nichts ins Ohr stecken.\n– Falzbein flach auf den Tisch legen.\n\nOrganisation\n– Eine Forschertabelle je Gruppe, nach jeder Probe wechselt das schreibende Kind.\n– Wer schwer falzt: rutschfeste Unterlage, Nachbarkind hält das Lineal.\n\nPlan B\n– Klingen die Proben nicht verschieden genug: die Biegeprobe und den Handvergleich entscheiden lassen.\n– Zeit knapp: nur A, B, C und E prüfen, Verzierung weglassen.",
+  "sachanalyse": "Papier, Karton und Pappe\n– Unterschieden wird nach dem Gewicht je Fläche, dem Flächengewicht in Gramm pro Quadratmeter [[guvpap]]\n– Bis etwa 150 g/m² heißt ein Erzeugnis Papier, zwischen 150 und 600 g/m² Karton, darüber Pappe [[guvpap]]\n– Häufig werden Papier, Karton und Pappe gleichgesetzt, sie unterscheiden sich aber im Gewicht je Fläche [[guvpap]]\nRohstoff\n– Rohstoff ist vorrangig Holz, seltener Stroh, bei besonderen Festigkeitsanforderungen auch Lumpen, außerdem wird Altpapier verwendet [[guvpap]]\n– Bei jedem Recycling werden die Fasern kürzer, deshalb braucht der Kreislauf immer auch frische Fasern [[lwfpap]]\nLaufrichtung\n– Auf den Sieben der Papiermaschine richten sich die Fasern in Laufrichtung aus, deshalb verhält sich Maschinenpapier längs anders als quer [[guvpap]]\n– Wird Papier auf einer Seite befeuchtet, dehnt es sich stark quer zur Laufrichtung [[guvpap]]\nErkunden im Unterricht\n– Papierarten werden geschnitten, gerissen und geknüllt, und die Eigenschaften werden beschrieben [[oot 30–31]]\n– Österreich beschreibt für die 2. Schulstufe: Papiersorten benennen, Papier falten, knüllen, reißen und dabei beobachten [[oot 18, 40]]",
   "lernvoraussetzungen": "Die Kinder kennen Papier aus dem Alltag und haben schon geschnitten und gefaltet. Die Begriffe Karton und Pappe verwenden manche nur ungefähr. Das Prüfen mit Ohr und Händen und das Festhalten in einer Tabelle werden angeleitet.",
   "lv": {
    "vw": [
@@ -408,6 +421,136 @@
    "Die Schülerinnen und Schüler können anhand der Prüfergebnisse richtig die Proben den Gruppen Papier, Karton und Pappe zuordnen.",
    "Die Schülerinnen und Schüler können mit Blick auf den Zweck begründet das passende Material für ein Tischkärtchen, das stehen soll, auswählen.",
    "Die Schülerinnen und Schüler können mit dem Falzbein standfest ein Tischkärtchen falten."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Kleiderbügel-Waage",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Hängt an beide Enden eines Kleiderbügels mit Wäscheklammern je ein gleich großes Stück Pappe und Papier: „Was passiert, wenn ich loslasse?“\nDann: „Wie viele Papierblätter braucht ihr, bis der Bügel gerade hängt? Schätzt erst.“",
+   "kinder": "Sagen voraus, welche Seite sinkt.\nHängen Blatt für Blatt dazu, zählen und vergleichen mit ihrer Schätzung.\nSagen: „Ein Stück Pappe ist so schwer wie viele Blätter Papier.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Kleiderbügel, Wäscheklammern, 1 Stück Graupappe A5, 15 Blätter Kopierpapier A5"
+    }
+   ],
+   "kommentar": "Die Waage macht sichtbar, was die Hand nur ungefähr spürt, und liefert eine Zahl dazu. Lohnt sich, wenn die Kärtchen früh stehen. Für das Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "exemplar": "An sechs Proben wird geübt, einen Werkstoff vor der Verwendung zu prüfen und nach Merkmalen zu ordnen. Das gilt später für Holz, Stoff und Metall genauso. Papier, Karton und Pappe eignen sich dafür, weil Kinder die Unterschiede ohne Werkzeug hören und fühlen können.",
+   "gegenwart": "Die Kinder haben Schulhefte, Müslischachteln und Umzugskartons in der Hand gehabt und nennen oft alles Feste „Pappe“. Beim Basteln erleben sie, dass etwas umknickt oder sich nicht falten lässt, ohne zu wissen, dass das am gewählten Material liegt.",
+   "zukunft": "Wer die drei Werkstoffe unterscheidet, kann später beim Falten, Falzen, Beziehen von Pappe und Buchbinden das passende Material wählen. Die Frage „Wofür soll es taugen, und was muss es dafür können?“ begleitet jede Werkaufgabe.",
+   "struktur": "Je schwerer ein gleich großes Stück ist, desto dicker und steifer ist es meist. Daran hängen Klang und Biegeverhalten. Aus dem Verhalten folgt die Eignung: Was steif steht, lässt sich schwerer falten. Für das Tischkärtchen braucht man beides, Stehen und Falten, deshalb liegt die gute Wahl in der Mitte.",
+   "zugang": "Ein Namensschild, das sofort zusammensinkt, ist ein Problem, das jedes Kind sieht. Die Proben ohne Namen machen neugierig, weil man sie nur durch Hören und Biegen erkennt. Am eigenen Kärtchen zeigt sich, ob das Urteil stimmt.",
+   "reduktion": "Grammzahlen je Quadratmeter bleiben weg; verglichen wird das Gewicht gleich großer Stücke mit der Hand. Die Grenzen zwischen den Gruppen sind im Handel nicht scharf, deshalb werden nur deutliche Vertreter gewählt. Klang und Biegen sind Hinweise und keine Messung, führen bei diesen Proben aber zum richtigen Ergebnis. Herstellung und Laufrichtung sind nicht Thema.",
+   "methodik": "Die Proben werden einmal vorgemacht, damit niemand reißt oder knickt und alle dieselben Wörter benutzen. Geforscht wird in Gruppen mit wandernden Rollen, weil eine Schachtel je Tisch reicht und so jedes Kind hört, biegt und schreibt. Erst nach dem Ordnen wird gebaut: Das Kärtchen ist die Anwendung, an der die Wahl geprüft wird.",
+   "diff": "Alle prüfen Proben, ordnen sie und falten ein Kärtchen. Basis beginnt mit den drei deutlichen Proben, zeigt die Wörter auf den Karten und faltet an einer vorgezeichneten Linie. Erweitert prüft alle sechs und die Wellpappe, misst selbst und begründet, warum die Pappe nicht passt. Wer beim Eintragen der ersten Zeile stockt, bekommt die Wortkarten zum Abschreiben an den Platz.",
+   "schwierig": "Ein Kind knickt die Probe durch: daran erinnern, dass nur vorsichtig gebogen wird, und eine Ersatzprobe geben. Die Postkarte wird wegen ihrer Größe zum Papier gelegt: neben ein gleich großes Stück Kopierpapier halten und beide biegen lassen. Das Zeitungskärtchen bleibt ohne Pusten knapp stehen: das Pusten als Prüfung wiederholen."
+  },
+  "vorher": [
+   {
+    "t": "Proben besorgen und prüfen: Tonkarton etwa 220 g, Graupappe 1,5 mm, Buchbinderpappe 2 mm. Sie müssen deutlich verschieden klingen und sich verschieden biegen.",
+    "tage": 7
+   },
+   {
+    "t": "Ein Tischkärtchen aus Zeitungspapier und eines aus Tonkarton falten und das Pusten ausprobieren",
+    "tage": 3
+   },
+   {
+    "t": "6 Probenschachteln mit A bis F und Wellpappe G bestücken, Streifen und gleich große Stücke zuschneiden",
+    "tage": 2
+   },
+   {
+    "t": "Wortkarten und Schilder drucken, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Ein Namensschild aus Seidenpapier falten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Prüfwörter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "raschelt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 10h24l10 10v34H16z'/><path d='M8 20q-4 8 0 16M57 28q4 8 0 16'/></svg>"
+     },
+     {
+      "v": "dumpf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 24v16h10l12 10V14L22 24z'/><path d='M42 26q5 6 0 12'/></svg>"
+     },
+     {
+      "v": "klopft",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='40' width='48' height='10'/><path d='M22 30l-4-8M32 28v-10M42 30l4-8'/></svg>"
+     },
+     {
+      "v": "biegt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 50q4-36 46-38'/><path d='M48 6l8 6-7 8'/></svg>"
+     },
+     {
+      "v": "federt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 48q22-4 44-28'/><path d='M14 20q18-12 36-2M42 12l8 6-9 4'/></svg>"
+     },
+     {
+      "v": "steif",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='28' width='44' height='10'/><path d='M32 8v14M26 16l6 6 6-6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schilder für die Ablagen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Papier",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 8h24l10 10v38H16z'/><path d='M40 8v10h10'/></svg>"
+     },
+     {
+      "v": "Karton",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 24l20-10 20 10v26l-20 8-20-8z'/><path d='M12 24l20 8 20-8M32 32v26'/></svg>"
+     },
+     {
+      "v": "Pappe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 24h48v18H8z'/><path d='M8 30h48M8 36h48'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Papier          Karton          Pappe\n\nraschelt        klingt dumpf    klopft\nbiegt leicht    federt          bleibt steif\n\nPapier ist leicht, Karton ist schwerer,\nPappe ist am schwersten.\n(Gemeint sind gleich große Stücke.)"
+   }
   ]
  },
  "blaetter": [
@@ -417,7 +560,8 @@
    "s": {
     "titel": "Raschelt, federt oder klopft?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -499,7 +643,8 @@
    "s": {
     "titel": "Was nehme ich wofür?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

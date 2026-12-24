@@ -118,7 +118,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt eine leere Stempelkarte: „Draußen warten sechs Posten. Wer findet sie nur mit dem Plan?“\nHeftet den großen Geländeplan an und fragt: „Was erkennt ihr? Was seht ihr, wenn ihr aus dem Fenster schaut?“\nKlärt Grenzen, Treffpunkt und Signal: zweimal pfeifen heißt sofort zurück.\nLässt die Paare drei Kästchen ins Heft zeichnen und teilt je Paar einen Plan aus.",
+    "lehrer": "Zeigt drei leere Kästchen: „Draußen warten sechs Posten. Jedes Paar findet drei davon nur mit dem Plan.“\nHeftet den großen Geländeplan an und fragt: „Was erkennt ihr? Was davon seht ihr aus dem Fenster?“\nKlärt Grenzen, Treffpunkt und Signal: Zweimal pfeifen heißt sofort zurück.\nLässt jedes Kind drei Kästchen ins Heft zeichnen und teilt je Paar einen Plan aus.",
     "kinder": "Vermuten und freuen sich.\nNennen: „Das ist das Schulhaus.“ „Da ist das Tor.“\nWiederholen Signal, Grenze und Treffpunkt.\nZeichnen die Stempelkarte und schreiben ihre Namen dazu.",
     "medien": [
      {
@@ -126,7 +126,7 @@
       "name": "Stempelkarte, großer Geländeplan, je Paar ein Plan"
      }
     ],
-    "kommentar": "Ein klares Ziel und feste Regeln vor der Tür sorgen dafür, dass draußen gesucht und nicht gefragt wird."
+    "kommentar": "Ziel und Regeln sind geklärt, bevor die Tür aufgeht. Am Fenster verbinden die Kinder zum ersten Mal Zeichen auf dem Plan mit Dingen, die sie kennen."
    },
    {
     "phase": "Den Plan passend drehen",
@@ -142,15 +142,19 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt sich mit den Kindern an den Startpunkt und dreht den großen Plan absichtlich falsch: „Das Tor ist auf dem Plan hinter mir. Stimmt das?“\nLässt die Paare ihren Plan so drehen, dass Tor und Gebäude liegen wie vor ihnen, und den Standort mit dem Daumen festhalten.\nPrüft bei jedem Paar mit der Frage: „Zeig auf dem Plan und dann in echt: Wo ist der Baum?“\nGibt den Paaren mit Kompass kurz die Nadel: „Die rote Spitze zeigt nach Norden. Der Nordpfeil auf dem Plan soll in dieselbe Richtung zeigen.“",
+    "lehrer": "Stellt sich mit allen an den Startpunkt und hält den großen Plan absichtlich falsch: „Auf meinem Plan ist das Tor hinter mir. Stimmt das?“\nLässt die Paare ihren Plan so drehen, dass Tor und Gebäude liegen wie vor ihnen, und den Standort mit dem Daumen festhalten.\nPrüft bei jedem Paar: „Zeig auf dem Plan und dann in echt: Wo ist der große Baum?“\nZeigt sicheren Paaren den Kompass: „Die markierte Spitze der Nadel zeigt nach Norden. Dreht euch so, dass der Nordpfeil auf dem Plan dorthin zeigt.“",
     "kinder": "Rufen „Nein!“ und zeigen die richtige Richtung.\nDrehen den Plan, halten den Daumen auf den Startpunkt.\nZeigen erst auf den Plan, dann in das Gelände.\nLegen den Kompass auf den Plan, drehen und vergleichen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Pläne, 3 Kompasse"
+      "name": "großer Geländeplan, je Paar ein Plan, 3 Kompasse"
+     },
+     {
+      "typ": "frei",
+      "name": "Nur als Zusatz: Kompass nicht neben Metallzäunen benutzen"
      }
     ],
-    "kommentar": "Das Ausrichten ist die Grundlage jeder Suche. Wer den Plan passend dreht, muss rechts und links nicht im Kopf umrechnen."
+    "kommentar": "Ist der Plan ausgerichtet, liegt links auf dem Papier auch links im Gelände. Die Kinder müssen dann nichts im Kopf umdrehen, und genau das wird bei jedem Paar einzeln geprüft."
    },
    {
     "phase": "Runde 1: drei Posten finden",
@@ -167,12 +171,22 @@
      1,
      2
     ],
-    "lehrer": "Gibt jedem Paar die Reihenfolge seiner drei Posten (Tabelle in den Notizen).\nSchickt alle los und steht selbst gut sichtbar in der Mitte.\nFragt Paare, die suchen: „Wo seid ihr gerade auf dem Plan? Was steht neben euch?“ und zeigt den Posten nie selbst.\nRuft nach 18 Minuten mit dem Pfiff zurück und schaut die Stempel in den Heften an.",
-    "kinder": "Lesen ihre Reihenfolge und suchen den ersten Buchstaben auf dem Plan.\nDrehen den Plan bei jeder Richtungsänderung mit, gehen zum Posten und stempeln.\nAntworten: „Wir sind bei der Bank, der Posten ist hinter dem Schuppen.“\nKommen zum Treffpunkt und zählen drei Stempel.",
+    "lehrer": "Gibt jedem Paar seinen Laufzettel mit drei Posten.\nSchickt alle los und steht selbst gut sichtbar in der Mitte, die zweite erwachsene Person an den Posten hinter den Ecken.\nFragt suchende Paare: „Wo seid ihr gerade auf dem Plan? Was steht neben euch?“ und zeigt den Posten nie selbst.\nRuft nach spätestens 18 Minuten mit dem Pfiff zurück, zählt die Kinder und schaut die Zeichen in den Heften an.",
+    "kinder": "Lesen ihren Laufzettel und suchen den ersten Buchstaben auf dem Plan.\nDrehen den Plan bei jeder Richtungsänderung mit, gehen zum Posten und malen das Zeichen ins Kästchen oder stempeln.\nAntworten: „Wir sind bei der Bank, der Posten ist hinter dem Schuppen.“\nKommen zum Treffpunkt und zählen drei Zeichen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Posten mit Stempel oder Zeichenkarte, Pläne"
+      "name": "6 Posten mit Schild, Pläne, Klemmbretter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Laufzettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Postenschilder"
      },
      {
       "typ": "werkz",
@@ -180,15 +194,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Posten der Lehrkraft geben eine sichere Rückmeldung: Der Stempel zeigt, ob der Plan richtig gelesen wurde.",
+    "kommentar": "Das Zeichen am Posten kennt man nur, wenn man dort war. So bekommt jedes Paar eine eindeutige Rückmeldung, ob es den Plan richtig gelesen hat, ohne die Lehrkraft zu fragen.",
     "auftrag": [
      "18 Minuten",
-     "Findet eure drei Posten in der Reihenfolge und stempelt.",
+     "Findet eure drei Posten in der Reihenfolge und holt die Zeichen.",
      "Zu zweit, immer zusammen",
-     "Plan, Fotos auf dem Basisplan, Lehrkraft in der Mitte",
-     "Fertig, wenn drei Stempel im Heft sind und ihr am Treffpunkt steht.",
-     "Vergleicht eure Stempel mit einem Paar, das dieselben Posten hatte.",
+     "Plan, Laufzettel, Lehrkraft in der Mitte",
+     "Fertig, wenn drei Zeichen im Heft sind und ihr am Treffpunkt steht.",
+     "Vergleicht eure Zeichen mit einem Paar, das dieselben Posten hatte.",
      "Posten A bis F"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Paare 1 bis 4: Plan mit Fotos der Landmarken, Posten A, B und C in Sichtweite."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Paare 5 bis 12: Posten D, E und F hinter Ecken, auf Wunsch mit Kompass."
+     }
     ]
    },
    {
@@ -205,23 +229,43 @@
      2,
      3
     ],
-    "lehrer": "Gibt jedem Paar eine nummerierte Wäscheklammer und einen frischen Plan.\nSagt die Versteckregeln an und schickt ungerade Paare in Hälfte 1, gerade Paare in Hälfte 2 (mit Kreide oder Hütchen geteilt).\nKontrolliert nach dem Verstecken, ob der Punkt auf dem Plan zur Stelle passt: „Zeig mir erst den Punkt, dann die Klammer.“\nGibt Profipaaren die Satzkarte mit Kompass.",
-    "kinder": "Hören die Regeln.\nSuchen ein Versteck, merken sich die Stelle mit zwei Landmarken und setzen einen dicken Punkt.\nZeigen Punkt und Klammer.\nSchreiben dazu einen Satz mit einer Himmelsrichtung.",
+    "lehrer": "Gibt jedem Paar eine nummerierte Wäscheklammer und einen frischen Plan.\nLiest die Versteckregeln vor. Die ungeraden Paare gehen in Hälfte 1, die geraden in Hälfte 2, die Grenze ist mit Kreide oder Hütchen markiert.\nKontrolliert nach dem Verstecken: „Zeig mir erst den Punkt, dann die Klammer.“",
+    "kinder": "Hören die Regeln.\nSuchen ein Versteck, merken sich die Stelle mit zwei Landmarken und setzen einen dicken Punkt auf den frischen Plan. Dazu schreiben sie die Nummer der Klammer.\nZeigen Punkt und Klammer.",
     "medien": [
      {
       "typ": "frei",
-      "name": "12 Klammern mit Nummern, je Paar ein zweiter Plan, Kreide"
+      "name": "12 nummerierte Klammern, je Paar ein zweiter Plan, Kreide oder Hütchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Versteckregeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzkarte Himmelsrichtung"
      }
     ],
-    "kommentar": "Beim Verstecken wandert der Weg vom Gelände auf den Plan. Das ist die Gegenrichtung zum Suchen und deckt Fehler im Lesen auf.",
+    "kommentar": "Beim Verstecken geht der Weg andersherum, vom Gelände auf den Plan. Ein falsch gesetzter Punkt fällt bei der Kontrolle auf und lässt sich noch mit den beiden Landmarken verbessern.",
     "auftrag": [
      "12 Minuten",
      "Versteckt die Klammer und zeichnet den Punkt ein.",
      "Zu zweit in eurer Hälfte",
-     "Plan, Regeln, Satzkarte",
-     "Fertig, wenn Klammer versteckt und Punkt gemalt ist.",
-     "Schaut vom Punkt aus: Welche zwei Dinge stehen daneben?",
+     "Versteckregeln, Plan",
+     "Fertig, wenn die Klammer versteckt und der Punkt gemalt ist.",
+     "Schaut vom Versteck aus: Welche zwei Dinge stehen daneben?",
      "Versteck"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Verstecken die Klammer neben einer großen Landmarke wie Baum, Bank oder Tor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben mit der Satzkarte dazu, in welcher Himmelsrichtung vom Schulhaus die Klammer liegt."
+     }
     ]
    },
    {
@@ -239,12 +283,12 @@
      2,
      3
     ],
-    "lehrer": "Lässt die Pläne tauschen: Paar 1 mit Paar 2, 3 mit 4 und so weiter.\nLässt nacheinander suchen: Zuerst sucht Paar 1, 3, 5 und so weiter, das Partnerpaar geht mit. Nach 8 Minuten wird gewechselt.\nErlaubt in jeder Runde nach 4 Minuten die Hilfe: Das versteckende Paar darf „warm“ oder „kalt“ rufen.\nFragt beim Finden: „Was auf dem Plan hat euch geholfen?“",
-    "kinder": "Geben den Plan dem Partnerpaar.\nEin Paar dreht den Plan, sucht die Landmarken um den Punkt und holt die Klammer. Das Partnerpaar begleitet es. Dann wird gewechselt.\nSagen dem anderen Paar einen Tipp: „Der Punkt hat genau am Tor geholfen.“",
+    "lehrer": "Lässt die Pläne mit dem Punkt tauschen: Paar 1 mit Paar 2, Paar 3 mit Paar 4 und so weiter.\nLässt nacheinander suchen: Erst suchen die ungeraden Paare, ihr Partnerpaar geht mit. Nach 8 Minuten wird gewechselt.\nErlaubt nach 4 Minuten die Hilfe „warm“ oder „kalt“.\nFragt beim Finden: „Was auf dem Plan hat euch geholfen?“",
+    "kinder": "Geben den Plan dem Partnerpaar.\nDas suchende Paar dreht den Plan, sucht die Landmarken um den Punkt und findet die Klammer. Das Paar, das versteckt hat, geht leise mit und hilft erst nach 4 Minuten. Dann wird gewechselt.\nGeben eine Rückmeldung: „Euer Punkt war genau, das Tor hat geholfen.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Pläne der Partnerpaare"
+      "name": "Pläne mit Punkt"
      },
      {
       "typ": "werkz",
@@ -279,15 +323,30 @@
      1,
      4
     ],
-    "lehrer": "Holt alle herein, hängt den großen Plan auf und fragt: „Was hat beim Finden geholfen?“\nSortiert die Antworten zu drei Tipps: Plan ausrichten, Landmarke suchen, Weg mit dem Finger mitgehen.\nZeigt ein verdrehtes Beispiel: Plan liegt quer. „Welchen Tipp braucht dieses Paar?“\nLässt die drei Tipps unter die Stempelkarte schreiben.",
-    "kinder": "Berichten: „Wir haben erst den Baum gesucht.“\nOrdnen ihre Erfahrung zu.\nSagen: „Erst den Plan drehen.“\nSchreiben die Tipps ab; wer will, malt eine Landmarke dazu.",
+    "lehrer": "Holt alle herein, hängt den großen Plan auf und fragt: „Was hat beim Finden geholfen?“\nSortiert die Antworten zu drei Tipps: Plan ausrichten, Landmarke suchen, Weg mit dem Finger mitgehen.\nHält den Plan quer und fragt: „Welchen Tipp braucht dieses Paar?“\nLässt die Tipps unter die drei Kästchen schreiben, mit dem Satzanfang „Uns hat geholfen …“ für das eigene Erlebnis.",
+    "kinder": "Berichten: „Wir haben zuerst den Baum gesucht.“\nOrdnen ihre Erfahrung einem Tipp zu.\nSagen: „Erst den Plan drehen.“\nSchreiben die Tipps ab und ergänzen einen eigenen Satz.",
     "medien": [
      {
       "typ": "frei",
       "name": "großer Plan, Tafel, Hefte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Aus vielen Einzelerlebnissen werden drei übertragbare Strategien, die beim nächsten Ausflug wieder gebraucht werden."
+    "kommentar": "Aus vielen Einzelerlebnissen werden drei übertragbare Strategien, die beim nächsten Ausflug wieder gebraucht werden.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben die drei Tipps in Stichwörtern ab und ergänzen den Satzanfang „Uns hat geholfen …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben zu dem Tipp, der ihnen geholfen hat, warum er beim Suchen nützt."
+     }
+    ]
    },
    {
     "phase": "Reflexion",
@@ -304,7 +363,7 @@
      3,
      4
     ],
-    "lehrer": "Fragt: „Wo würdet ihr einen Punkt eintragen, damit ihn jemand leicht findet?“\nFragt: „Bei welchem Versteck hätte ein Kompass geholfen?“\nLässt mit dem Daumen zeigen: „Ich drehe den Plan beim nächsten Mal zuerst.“\nSchließt: „Auch auf einem Ausflug hilft: erst schauen, dann gehen.“",
+    "lehrer": "Fragt: „Wo würdet ihr einen Punkt setzen, damit ihn jemand leicht findet? Warum dort?“\nFragt: „Bei welchem Versteck hätte ein Kompass geholfen?“\nLässt mit dem Daumen zeigen: „Ich drehe den Plan beim nächsten Mal zuerst.“\nSchließt: „Auch auf einem Ausflug hilft: erst den Plan drehen, dann gehen.“",
     "kinder": "Antworten etwa: „Neben etwas Großem, das man sofort sieht.“\nErzählen ihre Fälle.\nZeigen den Daumen.\nHören zu.",
     "medien": [
      {
@@ -312,11 +371,11 @@
       "name": "großer Plan"
      }
     ],
-    "kommentar": "Die Frage nach gut auffindbaren Stellen überträgt die Landmarken auf neue Orte."
+    "kommentar": "Die Kinder wechseln vom Erlebten zur Planung neuer Verstecke und müssen dafür sagen, was eine gute Landmarke ausmacht."
    }
   ],
-  "material": "Je Paar: 2 Kopien des Geländeplans (A4), 1 Klemmbrett, 1 Bleistift, 1 nummerierte Wäscheklammer (1 bis 12, in verschiedenen Farben), 1 Heft\n4 Basispläne: derselbe Plan mit aufgeklebten Fotos von 3 bis 4 Landmarken\n3 Kompasse, 3 Profi-Satzkarten\n6 Posten: Schild A bis F, je ein Stempel mit Kissen oder ein Zeichen zum Abmalen (Stern, Kreis, Dreieck, Haus, Herz, Blitz)\nGroßer Geländeplan für die Klasse (Plakat), 1 Trillerpfeife, Kreide oder Hütchen, Warnwesten falls vorhanden\nEigenen Plan zeichnen: Schulhaus, Tor, Zäune, Wege, Bäume und Bänke von oben, ein Nordpfeil; Kopie auf A4; Posten A bis F mit Buchstaben eingetragen\nZweite erwachsene Person empfohlen",
-  "notizen": "Didaktischer Schwerpunkt\n– Den Plan selbst zeichnen die Kinder nicht. Er wird draußen benutzt.\n– Drei Strategien: ausrichten, Landmarke suchen, mit dem Finger mitgehen.\nPlan vorbereiten\n– A, B und C liegen in Sichtweite vom Start, D, E und F hinter Ecken. Jeder Posten steht neben einer Landmarke.\n– Einen Tag vorher mit dem Plan selbst ablaufen.\nReihenfolge der Posten\n– Basispaare 1 bis 4: ABC, BCA, CAB, ACB.\n– Paare 5 bis 12: DEF, EFD, FDE, DFE, FED, EDF, DEF, EFD.\n– Zeichen an den Posten: A Stern, B Kreis, C Dreieck, D Haus, E Herz, F Blitz.\nVersteckregeln\n– Nur in eurer Hälfte und in den Grenzen.\n– Die Klammer ist zu sehen, ohne etwas hochzuheben. Nicht höher als eure Schultern.\n– Nicht in Büschen mit Dornen, nicht an Menschen, nicht in Abflüssen.\nProfi-Satzkarte\n– „Unsere Klammer liegt ___ vom Schulhaus. (Norden, Süden, Osten, Westen)“\nTafelbild\n– So finden wir Orte: 1. Plan passend drehen. 2. Große Landmarke suchen. 3. Weg mit dem Finger mitgehen.\nDifferenzierung\n– Basis: Plan mit Landmarkenfotos, Posten in Sichtweite, Versteck neben einer großen Landmarke.\n– Erweitert: Plan mit Nordpfeil und Kompass, Posten außer Sichtweite, Satz mit Himmelsrichtung.\nSicherheit\n– Gelände vorher abgehen: keine Straße, keine Parkplätze, keine Baustelle im Suchgebiet.\n– Paare bleiben immer zusammen. Treffpunkt und Pfiff vor dem Start üben. Anzahl der Kinder nach jeder Runde zählen.\n– Bei Nässe oder Glätte nur auf befestigten Flächen.\nWenn die Zeit knapp wird\n– Runde 1 nur mit zwei Posten. Die Finde-Tipps werden mündlich gesammelt.",
+  "material": "Je Paar: 2 Geländepläne (A4), 1 Klemmbrett, 1 Bleistift, 1 nummerierte Wäscheklammer, je Kind 1 Heft\n4 Geländepläne mit Fotos der Landmarken (für die Basispaare anstelle eines einfachen Plans)\n1 großer Geländeplan, 3 Kompasse\n6 Posten mit Schild, dazu je ein Stempel mit Kissen (sonst wird das Zeichen abgemalt)\n1 Trillerpfeife, Kreide oder Hütchen, Warnwesten falls vorhanden",
+  "notizen": "Plan B\n– Regen oder Glätte: dasselbe im Schulhaus mit einem Etagenplan.\n– Zeit knapp: Runde 1 mit zwei Posten, die Finde-Tipps nur mündlich.\nErwartete Ergebnisse\n– Fast alle Paare finden in Runde 1 drei Posten. Beim eigenen Punkt liegen Fehler meist am nicht gedrehten Plan.\nSicherheit\n– Paare bleiben immer zusammen. Treffpunkt und Pfiff vor dem Start üben, nach jeder Runde die Kinder zählen.\n– Nur innerhalb der Grenzen, bei Nässe nur auf befestigten Flächen.\nOrganisation\n– Am Ende alle 12 Klammern einsammeln.",
   "sachanalyse": "Sich im Gelände orientieren\n– Wer die Karte nach dem Gelände ausrichtet, findet sich besser zurecht [[adaraum18 201]]\n– Im Gelände helfen Kindern vor allem Straßennamen und Landmarken [[adaraum18 201]]\n– Auf dem Ortsplan suchen die meisten zuerst einen bekannten Ort und finden von dort aus weitere [[adaraum18 204]]\n– Draußen Orte von der Karte suchen und Gesehenes auf der Karte zeigen, beides wird aufgebaut, geübt und angewendet [[adaraum18 207]]\n– Kinder orientieren sich an natürlichen Zeichen und mit technischen Hilfen wie dem Kompass [[lpslsa26 24]]\nNorden\n– Auf den meisten Karten ist oben Norden [[lglkar 3]]\n– Das ist eine Vereinbarung, auch eine nach Süden ausgerichtete Karte ist nicht falsch [[huetterm98 32]]\n– Ein Nordpfeil gibt an, wie eine Karte ausgerichtet ist [[esrinord]]\n– Windrose und Kompass führt man am besten im Gelände mit Karte in der Hand ein [[huetterm98 32]]\nNach der Suche\n– Offene Orientierungsaufgaben lassen verschiedene Wege zu, danach tauscht man die Strategien aus [[adaraum18 200]]",
   "lernvoraussetzungen": "Die Kinder kennen ihr Schulgelände aus dem Alltag und haben schon Pläne von kleinen Räumen gesehen. Rechts, links, vor und hinter sind bekannt. Paararbeit draußen mit festen Grenzen muss geübt sein.",
   "lv": {
@@ -391,7 +450,222 @@
    "Der Schüler kann mithilfe von Landmarken sicher festgelegte Orte auf dem Plan und im Gelände finden.",
    "Der Schüler kann für ein anderes Paar lagerichtig eine selbst gewählte Stelle einzeichnen.",
    "Der Schüler kann nach der eigenen Suche mit eigenen Worten beschreiben, was beim Finden eines Ortes mit dem Plan geholfen hat."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Versteck nur mit Worten",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Denkt euch ein neues Versteck auf dem Plan. Zeigt es nicht. Beschreibt es eurem Partnerpaar mit zwei Landmarken.“\nFragt danach: „Welches Wort hat gefehlt?“",
+   "kinder": "Beschreiben zum Beispiel: „Zwischen dem Tor und der Bank, näher am Tor.“\nDas Partnerpaar legt den Finger auf den Plan, dann wird verglichen und getauscht.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar ein Plan"
+    }
+   ],
+   "kommentar": "Ohne hinzulaufen zeigt sich, ob Landmarken auch als Wörter tragen. Lohnt sich, wenn beide Suchrunden früh fertig sind."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Laufzettel (Paarnummer: Posten)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1: A B C",
+      "r": ""
+     },
+     {
+      "v": "2: B C A",
+      "r": ""
+     },
+     {
+      "v": "3: C A B",
+      "r": ""
+     },
+     {
+      "v": "4: A C B",
+      "r": ""
+     },
+     {
+      "v": "5: D E F",
+      "r": ""
+     },
+     {
+      "v": "6: E F D",
+      "r": ""
+     },
+     {
+      "v": "7: F D E",
+      "r": ""
+     },
+     {
+      "v": "8: D F E",
+      "r": ""
+     },
+     {
+      "v": "9: F E D",
+      "r": ""
+     },
+     {
+      "v": "10: E D F",
+      "r": ""
+     },
+     {
+      "v": "11: D E F",
+      "r": ""
+     },
+     {
+      "v": "12: E F D",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Postenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Posten A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M50 6L62 38H95L68 58L79 92L50 71L21 92L32 58L5 38H38Z'/></svg>"
+     },
+     {
+      "v": "Posten B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='50' r='44'/></svg>"
+     },
+     {
+      "v": "Posten C",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M50 8L95 90H5Z'/></svg>"
+     },
+     {
+      "v": "Posten D",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Posten E",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M50 90C20 68 6 52 6 32C6 8 40 4 50 28C60 4 94 8 94 32C94 52 80 68 50 90Z'/></svg>"
+     },
+     {
+      "v": "Posten F",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M60 5L20 55H48L38 95L82 40H52Z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Versteckregeln",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Nur in eurer Hälfte und in den Grenzen.",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Die Klammer ist zu sehen, ohne etwas hochzuheben.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Nicht höher als eure Schultern.",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "Nicht in Dornen, an Menschen oder in Abflüsse.",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzkarte Himmelsrichtung",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Unsere Klammer liegt ___ vom Schulhaus.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "So finden wir Orte\n1. Den Plan passend drehen.\n2. Eine große Landmarke suchen.\n3. Den Weg mit dem Finger mitgehen.\n\nZeichen an den Posten: A Stern, B Kreis, C Dreieck, D Haus, E Herz, F Blitz."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Geländeplan zeichnen: Schulhaus, Tor, Zäune, Wege, Bäume und Bänke von oben, Nordpfeil, Posten A bis F. A, B, C in Sichtweite vom Start, D, E, F hinter Ecken, jeder neben einer Landmarke",
+    "tage": 7
+   },
+   {
+    "t": "Zweite erwachsene Person für die Stunde anfragen",
+    "tage": 7
+   },
+   {
+    "t": "Gelände mit dem Plan ablaufen: keine Straße, kein Parkplatz, keine Baustelle im Suchgebiet, Nordpfeil mit dem Kompass prüfen",
+    "tage": 2
+   },
+   {
+    "t": "24 Pläne kopieren, auf 4 davon für die Basispaare Fotos von drei bis vier Landmarken kleben, großen Plan als Plakat anfertigen",
+    "tage": 2
+   },
+   {
+    "t": "Laufzettel, Postenschilder und Regelkarten drucken, Klammern von 1 bis 12 beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Posten aufstellen und das Suchgebiet in zwei Hälften teilen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Schulgelände steht für jeden Ort, an dem man sich mit einem Plan zurechtfindet, etwa Zoo, Freibad oder Wanderparkplatz. Ausrichten, Landmarke suchen und den Weg verfolgen sind überall dieselben Handgriffe.",
+   "gegenwart": "Drittklässler sehen Pläne an Haltestellen, in Freizeitparks und auf dem Handy der Eltern, wo sich die Ansicht oft von selbst mitdreht. Einen Papierplan selbst zum Gelände zu drehen, wird ihnen dort abgenommen.",
+   "zukunft": "Wer den Plan sicher ausrichtet, kann später mit Kompass eine Karte einnorden und Wege auf Ortsplänen und Wanderkarten planen. Auch beim Radfahren in fremder Umgebung beginnt die Orientierung mit dem eigenen Standort.",
+   "struktur": "Plan und Gelände passen nur zusammen, wenn Standort und Blickrichtung geklärt sind. Landmarken sind die festen Punkte, die es in beiden gibt. Ein Ziel findet man über seine Lage zu solchen Punkten, nicht über die Richtung allein.",
+   "zugang": "Die Posten mit unbekannten Zeichen machen neugierig, und der falsch gehaltene Plan stellt sofort in Frage, ob Ansehen genügt. Das eigene Versteck gibt den Kindern einen Grund, sehr genau zu zeichnen, weil andere danach suchen.",
+   "reduktion": "Ausgewählt ist das Benutzen eines fertigen Plans auf bekanntem Gelände. Maßstab, Legende und das Zeichnen des Plans bleiben weg. Der Kompass kommt nur als Zusatz vor, weil auf kurzen Wegen die Landmarken genügen.",
+   "bildung": "Die Kinder erfahren, dass sie sich mit einem Plan selbst helfen können, ohne hinter anderen herzulaufen. Sie übernehmen Verantwortung füreinander, weil ihr Versteck für ein anderes Paar auffindbar und gefahrlos sein muss.",
+   "lernaufgabe": "„Versteckt eure Klammer so, dass euer Partnerpaar sie nur mit dem Punkt auf dem Plan findet.“ Die Aufgabe zwingt, vom Suchenden her zu denken: Welche Dinge stehen daneben, und sind sie auf dem Plan? Ob es gelungen ist, zeigt die Suche.",
+   "methodik": "Erst wird das Ausrichten gemeinsam geübt, dann suchen die Paare Posten mit sicherer Lösung, und erst danach verstecken sie selbst. Ein eigenes Versteck zu Beginn hätte Fehler im Punkt und Fehler beim Lesen vermischt. Gearbeitet wird zu zweit, damit ein Kind den Plan hält und das andere nach Landmarken schaut, und niemand allein draußen ist.",
+   "diff": "Alle richten den Plan aus, suchen, verstecken und finden. Die Basispaare haben Fotos der Landmarken, Posten in Sichtweite und ein Versteck an einer großen Landmarke. Die anderen suchen um Ecken und geben eine Himmelsrichtung an. Nach dem Ausrichten entscheidet die Lehrkraft: Wer den Baum nicht sofort auf dem Plan zeigt, bekommt den Fotoplan.",
+   "schwierig": "Ein Paar dreht sich mit dem Plan, statt den Plan zu drehen: stehen bleiben lassen, das Tor ansehen und nur das Papier bewegen. Der Punkt sitzt neben der falschen Bank: beide Landmarken vom Versteck aus nennen lassen und auf dem Plan suchen. Ein Paar rennt anderen nach: nach der eigenen Reihenfolge auf dem Laufzettel fragen.",
+   "momente": "Am Startpunkt: Dreht das Kind den Plan oder sich selbst? Beim Suchen: Nennt es eine Landmarke, wenn es nach seinem Standort gefragt wird? Beim Verstecken: Prüft es den Punkt an zwei Dingen? In der Runde: Erklärt es, warum der Tipp geholfen hat?"
+  }
  },
  "blaetter": []
 }

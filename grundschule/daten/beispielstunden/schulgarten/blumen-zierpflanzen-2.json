@@ -144,7 +144,16 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Küchenzwiebeln, 12 Teller, 1 Tulpenzwiebel, Messer nur für die Lehrkraft, Heft, Wortkarten"
+      "name": "6 Küchenzwiebeln, 12 Teller, 1 Tulpenzwiebel, Messer nur für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "Heft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Wortkarten Haut, Schale, Zwiebelboden"
      }
     ],
     "kommentar": "Selbst untersuchen macht das Speicherorgan greifbar. Die Küchenzwiebel ist groß und billig, die Tulpenzwiebel wird nur vorgeführt, weil ihr Saft die Haut reizen kann.",
@@ -178,7 +187,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Becher mit Abzugsloch, Erde, Zwiebeln, Schrittkarten, Handschuhe, dunkles Papier, Schilder"
+      "name": "Becher mit Abzugsloch, Untersetzer, Erde, Zwiebeln, Handschuhe, dunkles Papier, Schilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Schrittkarte mit Bildern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Schrittkarte nur mit Wörtern"
      }
     ],
     "kommentar": "Jedes Kind pflanzt selbst und sieht später durch die Becherwand, was unter der Erde geschieht. Die Striche am Becher entlasten beim Abmessen.",
@@ -190,6 +209,16 @@
      "Fertig, wenn Papierhülle und Schild am Becher sind.",
      "Ein Kind am Tisch prüft: Spitze oben, Schild mit Name.",
      "Zwiebelbecher pflanzen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Arbeitet nach der Schrittkarte mit Bildern und füllt genau bis zu den Strichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Arbeitet nach der Schrittkarte nur mit Wörtern und prüft danach am Tisch bei anderen: Spitze oben?"
+     }
     ]
    },
    {
@@ -223,12 +252,23 @@
     "tz": [
      3
     ],
-    "lehrer": "Gibt jedem Paar die vier Karten A bis D (Wortlaut in den Notizen), gemischt.\nSagt: „Legt die Karten im Kreis, denn ein Jahr fängt immer wieder an.“\nGibt schnellen Paaren die Karten E und F und die Dahlienkarte.\nFragt an den Tischen: „Was passiert unter der Erde, wenn oben nichts zu sehen ist?“\nLässt zwei Paare ihren Kreis beschreiben und heftet die Karten groß an die Tafel.",
+    "lehrer": "Gibt jedem Paar die vier Karten A bis D, gemischt.\nSagt: „Legt die Karten im Kreis, denn ein Jahr fängt immer wieder an.“\nGibt schnellen Paaren die Zusatzkarten.\nFragt an den Tischen: „Was passiert unter der Erde, wenn oben nichts zu sehen ist?“\nLässt zwei Paare erzählen und heftet die großen Karten im Kreis an die Tafel.",
     "kinder": "Lesen die Karten einander vor und suchen die Karte für den Herbst.\nLegen A, B, C, D im Kreis und prüfen mit dem Nachbarpaar.\nFügen die Brutzwiebeln ein und erklären, warum eine Dahlie im Winter nicht draußen bleibt.\nAntworten zur Frage an den Tischen: „Die Tulpenzwiebel bleibt im Boden und übersteht den Winter.“\nZeigen den Kreis an der Tafel und erzählen: „Im Herbst …, im Winter …, im Frühling …“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "12 Sätze Karten A bis D, 6 Zusatzsätze E, F und Dahlienkarte, große Karten für die Tafel"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Karten A bis D"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zusatzkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Große Karten für die Tafel"
      }
     ],
     "kommentar": "Die Kreisform zeigt, dass die Zwiebel Jahr für Jahr wiederkommen kann. Die Zusatzkarten erweitern, ohne die Basis zu verlassen.",
@@ -240,6 +280,16 @@
      "Fertig, wenn ihr den Kreis einmal erzählen könnt.",
      "Das Nachbarpaar hört zu und zeigt auf die Karten.",
      "Jahreslauf der Zwiebel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt A bis D im Kreis und erzählt ihn mit den Bildern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fügt nach D die Karten E und F ein und erklärt mit der Dahlienkarte, was bei ihr anders ist."
+     }
     ]
    },
    {
@@ -255,12 +305,22 @@
     "tz": [
      4
     ],
-    "lehrer": "Schreibt an die Tafel: „Die Zwiebel speichert … Darum stecke ich sie im …“\nLässt die fehlenden Wörter sammeln: Vorrat, Herbst.\nSagt: „Schreibe oder male darunter, was du zuerst an deinem Becher erwartest.“",
-    "kinder": "Nennen die fehlenden Wörter.\nSchreiben den Satz unter ihre Zeichnung.\nMalen oder schreiben ihre Vermutung, etwa „eine Wurzel“ oder „eine grüne Spitze“.",
+    "lehrer": "Schreibt an die Tafel: „Die Zwiebel hat einen … Ich stecke sie im …, damit sie früh blüht.“\nLässt die Wörter sammeln: Vorrat, Herbst.\nNennt das neue Wort: „Wer so früh im Jahr blüht, heißt Frühblüher. Welche kennt ihr aus unserem Garten?“\nSagt: „Male darunter, was du zuerst an deinem Becher erwartest.“",
+    "kinder": "Nennen die fehlenden Wörter.\nSprechen „Frühblüher“ und nennen zum Beispiel Schneeglöckchen, Krokus, Narzisse.\nSchreiben den Satz unter ihre Zeichnung.\nMalen ihre Vermutung, etwa eine Wurzel oder eine grüne Spitze.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Heft, Tafel"
+      "name": "Heft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Wortkarten Vorrat, Herbst, Frühblüher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der Satz sichert die Einsicht, die Vermutung gibt jedem Kind einen Grund, später wieder nachzusehen.",
@@ -268,7 +328,7 @@
      "5 Minuten",
      "Ergänze den Satz und halte deine Vermutung fest.",
      "Allein",
-     "Wortkarten Vorrat und Herbst",
+     "Wortkarten Vorrat, Herbst und Frühblüher",
      "Fertig, wenn Satz und Vermutung im Heft stehen.",
      "Das Partnerkind liest den Satz leise vor.",
      "Merksatz und Vermutung"
@@ -288,7 +348,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Stellt die Becher in die Mitte und fragt wieder: „Warum pflanzen wir jetzt, obwohl es kalt wird?“\nHält die Dahlienknolle hoch: „Darf sie in einen Becher nach draußen?“\nFragt: „Was hat beim Pflanzen gut geklappt, was war knifflig?“ Smileys zeigen lassen.\nVerabredet: Jede Woche schaut ein Zwiebeldienst unter die Papierhülle und prüft die Erde.",
+    "lehrer": "Stellt die Becher in die Mitte und fragt wieder: „Warum pflanzen wir jetzt, obwohl es kalt wird?“\nHält die Dahlienknolle hoch: „Darf sie in einen Becher nach draußen?“\nFragt: „Was hat beim Pflanzen gut geklappt, was war knifflig?“ Smileys zeigen lassen.\nSagt: „Im Frühling setzen wir die Becher ins Schulbeet.“\nVerabredet: Jede Woche schaut ein Zwiebeldienst unter die Papierhülle und prüft die Erde.",
     "kinder": "Antworten: „Die Tulpe hat ihren Vorrat in der Zwiebel und ist im Frühling früh da.“\nErklären: „Die Dahlie verträgt den Winter draußen nicht.“\nZeigen ein Smiley und sagen, etwa „Die Spitze nach oben war leicht“.\nMelden sich für den Zwiebeldienst.",
     "medien": [
      {
@@ -299,8 +359,8 @@
     "kommentar": "Die Ausgangsfrage wird beantwortet, die Kinder behalten eine Aufgabe bis zum Frühling."
    }
   ],
-  "material": "Für jedes Kind: 1 Tulpenzwiebel, 1 durchsichtiger Becher (0,5 l) mit einem vorgestochenen Loch im Boden und zwei Strichen (4 cm und 12 cm vom Boden), Untersetzer, 1 Paar Handschuhe, 1 Blatt dunkles Papier mit Klebestreifen, Klebeschild, Heft\nAußerdem 3 Ersatzzwiebeln und etwa 12 Liter torffreie Erde, 6 Esslöffel oder kleine Schaufeln, 6 kleine Gießkannen, Unterlagen\nZum Untersuchen: 6 Küchenzwiebeln (von der Lehrkraft längs halbiert), 12 Teller, 1 Tulpenzwiebel zum Vorführen, Küchenmesser (nur Lehrkraft)\nFühlsäcke: 4 Stoffbeutel mit Küchenzwiebel, Tulpenzwiebel, Krokusknolle, Dahlienknolle\nKarten: 12 Sätze A bis D, 6 Zusatzsätze E, F und Dahlienkarte, 1 großer Satz A bis F für die Tafel, 12 Schrittkarten (je Tisch eine mit Bildern und eine nur mit Wörtern), Wortkarten Haut, Schale, Zwiebelboden, Vorrat, Herbst, Smileykarten\nZeitpunkt: Oktober oder November; kühler, frostfreier, dunkler Raum für die Becher",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die Zwiebel bringt ihren Vorrat mit. Darum kann die Pflanze früh im Jahr blühen und kommt schon im Herbst in die Erde.\n– Vorher ausprobieren: Eine Tulpenzwiebel längs halbieren. In der Mitte sollte ein heller Trieb zu sehen sein, sonst andere Sorte oder größere Zwiebel wählen.\n– Wurzeln an der Becherwand sind erst nach einigen Wochen zu erwarten. Vorher mit zwei eigenen Bechern prüfen, ob man sie sieht. Nichts versprechen.\n\nKarten (je ein kleines Bild dazu malen)\n– A: „Herbst: Die Zwiebel kommt in die Erde.“\n– B: „Winter: Die Zwiebel bleibt im Boden.“\n– C: „Frühling: Blätter und Blüte wachsen aus der Zwiebel.“\n– D: „Nach der Blüte: Die Blätter werden gelb und welk.“\n– E: „In der Erde liegen jetzt große Zwiebeln und kleine Brutzwiebeln.“ (nach D)\n– F: „Aus einer Brutzwiebel wird meist erst nach mehr als 3 Jahren eine blühende Tulpe.“\n– Dahlienkarte: „Die Dahlie übersteht den Winter draußen nicht. Sie wird im Herbst ausgegraben, kühl und ohne Frost aufbewahrt und Anfang Mai gepflanzt.“\n– Lösung Kreis: A, B, C, D und wieder von vorn. E und F zweigen nach D ab.\n\nSchrittkarte\n– 1 Fülle Erde bis zum unteren Strich. 2 Setze die Zwiebel an die Wand, Spitze nach oben. 3 Fülle Erde bis zum oberen Strich. 4 Gieße, bis unten etwas Wasser kommt. 5 Papier herum, Schild mit Name und Datum.\n\nDifferenzierung\n– Basis: Schrittkarte mit Bildern, Karten A bis D, Wortkarten zum Abschreiben, Satzanfang in der Reflexion.\n– Erweitert: Schrittkarte nur mit Wörtern, Helfen am Tisch, Karten E, F und Dahlienkarte, Vergleich Dahlie und Tulpe.\n– Früher fertig: Eine zweite Zeichnung der Tulpenzwiebel aus der Vorführung mit Trieb anfertigen.\n\nSicherheit\n– Blumenzwiebeln werden nicht gegessen und nicht in den Mund genommen. Narzissen gehören wegen ihrer Giftigkeit nicht in die Kinderhände.\n– Nur mit Handschuhen pflanzen, danach Hände waschen. Tulpenzwiebeln können die Haut reizen, Allergien vorher erfragen.\n– Nur die Lehrkraft schneidet. Zwiebelsaft brennt in den Augen: nicht ins Gesicht fassen.\n\nDanach\n– Becher kühl, frostfrei und dunkel stellen, die Erde wöchentlich prüfen und leicht feucht halten. Sobald Spitzen kommen, hell stellen oder ins Beet setzen.\n\nWenn die Zeit knapp wird\n– Die Küchenzwiebel nur anschauen und nicht zeichnen, dafür ein Teil gemeinsam an der Tafel beschriften.\n– Die Karten E und F nur mündlich erzählen.",
+  "material": "Je Kind: 1 Tulpenzwiebel, 1 durchsichtiger Becher (0,5 l) mit Loch im Boden und zwei Strichen (4 cm und 12 cm), Untersetzer, Handschuhe, dunkles Papier mit Klebestreifen, Schild, Heft\n3 Ersatzzwiebeln, etwa 12 Liter torffreie Erde, 6 Schaufeln, 6 kleine Gießkannen, Unterlagen\n6 Küchenzwiebeln, 12 Teller, 1 Tulpenzwiebel zum Vorführen, Küchenmesser (nur Lehrkraft)\n4 Stoffbeutel mit je Küchenzwiebel, Tulpenzwiebel, Krokusknolle, Dahlienknolle\nSmileykarten",
+  "notizen": "Plan B\n– Zeit knapp: Küchenzwiebel nur ansehen und an der Tafel beschriften, E und F mündlich.\nErwartetes Ergebnis\n– Innen dicke Schalen um eine Mitte, unten der Zwiebelboden.\n– Wurzeln an der Becherwand erst nach Wochen. Eine Blüte im Becher ist möglich, aber nicht sicher. Nichts versprechen.\nNach der Stunde\n– Becher kühl, frostfrei und dunkel stellen, Erde wöchentlich prüfen und nur leicht feucht halten. Mit den Spitzen hell stellen oder auspflanzen.\nSicherheit\n– Zwiebeln nicht essen. Narzissenzwiebeln nicht in Kinderhände.\n– Mit Handschuhen pflanzen, danach Hände waschen. Tulpenzwiebeln können die Haut reizen.\n– Nur die Lehrkraft schneidet. Nicht ins Gesicht fassen.",
   "sachanalyse": "Zwiebeln und Knollen\n– Manche Pflanzen haben Zwiebeln oder Knollen als Speicherorgane, mit denen sie im Boden überwintern [[lkb 113–114]]\n– Frühblüher werden schon im Herbst gesteckt, damit sie früh blühen und Insekten eine erste Nahrung bieten [[lkb 113–114]]\n– Traubenhyazinthe, Märzenbecher, Frühlings-Krokus, Gelbe Narzisse, Schneeglöckchen und Gesners Tulpe sind winterharte Zwiebelpflanzen mit Pflanzzeit im Herbst [[lkb 115]]\n– Stauden treiben nach dem Winter immer wieder aus einer Zwiebel, einem Wurzelstock oder einem anderen Speicher aus und müssen nicht neu gesät werden [[gaf 32]]\nDie Dahlie als Gegenbeispiel\n– Dahlien überstehen den Winter im Freiland nicht und werden erst Anfang Mai gepflanzt [[lkb 114]]\n– Nach dem Abblühen gräbt man sie im Herbst aus und bewahrt sie kühl, aber frostfrei auf [[lkb 114]]\nFrühblüher vermehren\n– Tulpen, Narzissen und Traubenhyazinthen gräbt man aus, wenn die Blätter nach der Blüte gelb oder welk sind [[lkb 54]]\n– Dann findet man große Ersatzzwiebeln und kleine Brutzwiebeln [[lkb 54]]\n– Aus kleinen Brutzwiebeln werden meist erst nach mehr als drei Jahren wieder blühende Pflanzen [[lkb 54]]",
   "lernvoraussetzungen": "Die Kinder kennen Küchenzwiebeln aus dem Alltag und haben Frühlingsblumen gesehen. Sie können eine Folge von Handlungsschritten nachmachen, mit Erde umgehen und eine einfache Zeichnung anfertigen.",
   "lv": {
@@ -365,7 +425,297 @@
    "Die Schülerinnen und Schüler können nach der Schrittkarte mit der Spitze nach oben eine Tulpenzwiebel in einen Becher pflanzen.",
    "Die Schülerinnen und Schüler können mit Bildkarten im Kreis in der richtigen Reihenfolge den Jahreslauf einer Frühblüherzwiebel legen.",
    "Die Schülerinnen und Schüler können im Abschlussgespräch mit dem Wort Vorrat begründen, warum eine Tulpe schon im Frühling blühen kann und deshalb im Herbst gesteckt wird."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Jahreslauf A bis D",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "A Herbst: Zwiebel in die Erde",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 30h56'/><ellipse cx='32' cy='44' rx='11' ry='12'/><path d='M32 32v-6M26 56l-3 5M32 56v6M38 56l3 5'/><path d='M32 6v18M26 18l6 7 6-7'/></svg>"
+     },
+     {
+      "v": "B Winter: Zwiebel bleibt im Boden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 30h56'/><ellipse cx='32' cy='44' rx='11' ry='12'/><path d='M32 32v-6M26 56l-3 5M32 56v6M38 56l3 5'/><path d='M16 8v12M10 14h12M46 6v12M40 12h12'/></svg>"
+     },
+     {
+      "v": "C Frühling: Blätter und Blüte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 40h56'/><ellipse cx='32' cy='52' rx='9' ry='9'/><path d='M32 43V20M32 36q-12-2-14-16q12 2 14 16M32 36q12-2 14-16q-12 2-14 16'/><path d='M25 20q-2-14 7-6q9-8 7 6z' fill='%23e2554b'/></svg>"
+     },
+     {
+      "v": "D Danach: Blätter werden gelb",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 40h56'/><ellipse cx='32' cy='52' rx='9' ry='9'/><path d='M32 43q-6-14-24-8M32 43q6-14 24-8M32 43v-10' stroke='%23b8960c'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zusatzkarten E, F und Dahlie",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "E Unten: neue kleine Zwiebeln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 30h56'/><ellipse cx='30' cy='46' rx='12' ry='13'/><ellipse cx='50' cy='50' rx='6' ry='7'/><ellipse cx='11' cy='51' rx='5' ry='6'/><path d='M30 33v-5'/></svg>"
+     },
+     {
+      "v": "F Klein: blüht erst nach Jahren",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 30h56'/><ellipse cx='32' cy='48' rx='6' ry='7'/><path d='M32 41q-2-10-10-20'/></svg>"
+     },
+     {
+      "v": "Dahlie: im Herbst aus der Erde",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 30h56M32 22V6M26 12l6-7 6 7'/><path d='M32 30q-22 8-20 28q10 6 16-24zM32 30q22 8 20 28q-10 6-16-24zM32 30q-9 18 0 32q9-14 0-32z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Jahreslauf groß für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A Herbst: Zwiebel in die Erde",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 30h56'/><ellipse cx='32' cy='44' rx='11' ry='12'/><path d='M32 32v-6M26 56l-3 5M32 56v6M38 56l3 5'/><path d='M32 6v18M26 18l6 7 6-7'/></svg>"
+     },
+     {
+      "v": "B Winter: Zwiebel bleibt im Boden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 30h56'/><ellipse cx='32' cy='44' rx='11' ry='12'/><path d='M32 32v-6M26 56l-3 5M32 56v6M38 56l3 5'/><path d='M16 8v12M10 14h12M46 6v12M40 12h12'/></svg>"
+     },
+     {
+      "v": "C Frühling: Blätter und Blüte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 40h56'/><ellipse cx='32' cy='52' rx='9' ry='9'/><path d='M32 43V20M32 36q-12-2-14-16q12 2 14 16M32 36q12-2 14-16q-12 2-14 16'/><path d='M25 20q-2-14 7-6q9-8 7 6z' fill='%23e2554b'/></svg>"
+     },
+     {
+      "v": "D Danach: Blätter werden gelb",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 40h56'/><ellipse cx='32' cy='52' rx='9' ry='9'/><path d='M32 43q-6-14-24-8M32 43q6-14 24-8M32 43v-10' stroke='%23b8960c'/></svg>"
+     },
+     {
+      "v": "E Unten: neue kleine Zwiebeln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 30h56'/><ellipse cx='30' cy='46' rx='12' ry='13'/><ellipse cx='50' cy='50' rx='6' ry='7'/><ellipse cx='11' cy='51' rx='5' ry='6'/><path d='M30 33v-5'/></svg>"
+     },
+     {
+      "v": "F Klein: blüht erst nach Jahren",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 30h56'/><ellipse cx='32' cy='48' rx='6' ry='7'/><path d='M32 41q-2-10-10-20'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Schrittkarte mit Bildern",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Erde bis Strich unten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M14 8l6 50h24l6-50M18 46h28'/><path d='M22 52h20M24 57h16'/></svg>"
+     },
+     {
+      "v": "2 Zwiebel an die Wand, Spitze oben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M14 8l6 50h24l6-50M18 46h28'/><path d='M25 46q-8-8 0-14l0-8l1 8q8 6 0 14'/></svg>"
+     },
+     {
+      "v": "3 Erde bis Strich oben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M14 8l6 50h24l6-50'/><path d='M17 22h30M22 32h20M24 44h16'/></svg>"
+     },
+     {
+      "v": "4 Gießen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "5 Papier herum, Schild dran",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M14 8l6 50h24l6-50'/><path d='M17 30h30v18H19z' fill='%23999'/><path d='M24 14h16v10H24z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Schrittkarte nur mit Wörtern",
+    "art": "text",
+    "text": "1 Fülle Erde bis zum unteren Strich.\n2 Setze die Zwiebel an die Wand, Spitze nach oben.\n3 Fülle Erde bis zum oberen Strich.\n4 Gieße, bis unten etwas Wasser kommt.\n5 Wickle das Papier herum. Schild mit Name und Datum."
+   },
+   {
+    "id": "k6",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Haut",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schale",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zwiebelboden",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vorrat",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Herbst",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Frühblüher",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Draußen oder ins Haus?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Tulpe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='40' rx='14' ry='16'/><path d='M32 24V10M24 55l-3 6M32 56v7M40 55l3 6'/></svg>"
+     },
+     {
+      "v": "Narzisse",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='40' rx='14' ry='16'/><path d='M32 24V10M24 55l-3 6M32 56v7M40 55l3 6'/></svg>"
+     },
+     {
+      "v": "Schneeglöckchen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='40' rx='14' ry='16'/><path d='M32 24V10M24 55l-3 6M32 56v7M40 55l3 6'/></svg>"
+     },
+     {
+      "v": "Krokus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='40' rx='14' ry='16'/><path d='M32 24V10M24 55l-3 6M32 56v7M40 55l3 6'/></svg>"
+     },
+     {
+      "v": "Dahlie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 20V6M32 20q-22 14-20 36q10 8 16-30zM32 20q22 14 20 36q-10 8-16-30zM32 20q-10 24 0 42q10-18 0-42z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Die Zwiebel hat einen Vorrat.\nIch stecke sie im Herbst, damit sie früh blüht.\nDie Tulpe ist ein Frühblüher.\n\nJahreslauf: A, B, C, D und wieder von vorn. E und F zweigen nach D ab.\nDraußen bleiben: Tulpe, Narzisse, Schneeglöckchen, Krokus.\nIm Herbst ausgraben, kühl und ohne Frost aufbewahren: Dahlie."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Draußen oder ins Haus?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar fünf Pflanzenkarten und zwei Plätze auf dem Tisch: „bleibt im Winter in der Erde“ und „kommt ins Haus“.\nFragt: „Warum liegt die Dahlie nicht bei den anderen?“",
+   "kinder": "Sortieren und begründen: „Die Tulpe übersteht den Winter im Boden. Die Dahlie nicht.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k7",
+     "name": "Draußen oder ins Haus?"
+    },
+    {
+     "typ": "karten",
+     "ref": "k8",
+     "name": "Lösungen"
+    }
+   ],
+   "kommentar": "Lohnt sich nach einem zügigen Jahreslauf. Die Kinder übertragen das Überwintern auf weitere Frühblüher und prüfen die Ausnahme."
+  },
+  "vorher": [
+   {
+    "t": "Termin auf Oktober oder November legen und einen kühlen, frostfreien, dunklen Platz für 24 Becher klären",
+    "tage": 28
+   },
+   {
+    "t": "Eine Tulpenzwiebel längs halbieren: Ist innen ein heller Trieb zu sehen? Sonst größere Zwiebeln wählen",
+    "tage": 14
+   },
+   {
+    "t": "Allergien und Hautempfindlichkeit erfragen",
+    "tage": 7
+   },
+   {
+    "t": "Becher vorstechen und mit zwei Strichen versehen, Materialkisten je Tisch packen",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, Fühlbeutel füllen",
+    "tage": 1
+   },
+   {
+    "t": "Küchenzwiebeln längs halbieren",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Tulpenzwiebel steht für Pflanzen, die mit einem Vorrat unter der Erde überwintern und daraus neu austreiben. Was die Kinder an ihr sehen, gilt ähnlich für Narzisse, Traubenhyazinthe oder Schneeglöckchen. Sie ist groß genug zum Anfassen und zeigt nach Monaten ein sichtbares Ergebnis.",
+   "gegenwart": "Küchenzwiebeln kennen die Kinder aus dem Essen, Tulpen aus Vasen und Vorgärten. Dass beides ähnlich gebaut ist, überrascht sie. Im Herbst werden vielerorts Blumenzwiebeln verkauft, während draußen alles zu verwelken scheint.",
+   "zukunft": "Der Vorrat in der Zwiebel bereitet das Verständnis von Speicherorganen wie Kartoffel oder Möhre vor. Der Jahreslauf im Kreis ist das Muster für spätere Kreisläufe vom Samen bis zum Samen. Das Beobachten über Wochen übt, was beim Dokumentieren der Pflanzenentwicklung gebraucht wird.",
+   "struktur": "Die Zwiebel besteht aus Haut, dicken Schalen und Boden, aus dem die Wurzeln wachsen. Der Vorrat in den Schalen erlaubt den frühen Austrieb. Damit die Pflanze im Frühling bereit ist, muss die Zwiebel im Herbst in die Erde. Bau, Zeitpunkt und Jahreslauf erklären sich also gegenseitig.",
+   "zugang": "Das Fühlen im Beutel stellt die Frage, was aus diesen harten runden Dingen werden soll. Der Schnitt durch die Zwiebel zeigt das Innere, das sonst verborgen ist. Der Becher mit Sichtfenster hält offen, was unter der Erde weiter geschieht.",
+   "bildung": "Die Kinder erfahren, dass im Herbst schon der nächste Frühling vorbereitet wird, auch wenn man wochenlang nichts sieht. Sie erleben, dass ihr eigenes Tun eine Folge hat, auf die sie warten und für die sie sorgen müssen.",
+   "reduktion": "Die Zwiebel wird als Speicher mit Schalen beschrieben. Dass die Schalen umgebildete Blätter sind, bleibt weg, weil es für die Frage nach dem frühen Blühen nichts ändert. Die Küchenzwiebel vertritt die Tulpenzwiebel, beide sind gleich im Grundbau, aber nicht in jeder Einzelheit. Die Kältezeit, die viele Frühblüher brauchen, wird nicht erklärt, der kühle Standort sorgt praktisch dafür.",
+   "lernaufgabe": "„Findet heraus, was in einer Zwiebel steckt, und pflanzt euren eigenen Frühling.“ Die Frage, warum gerade jetzt gepflanzt wird, bleibt vom Fühlkreis bis zum Schluss offen. Antworten lässt sie sich nur mit dem, was die Kinder an der Zwiebel gesehen haben.",
+   "methodik": "Untersucht wird vor dem Pflanzen, damit die Kinder wissen, was sie in die Erde setzen und warum die Spitze oben sein muss. Geschnitten wird die Küchenzwiebel, weil die Tulpenzwiebel die Haut reizen kann. Jedes Kind pflanzt einen eigenen Becher statt einer Gruppenschale, so kann es später seine Vermutung selbst prüfen. Der Jahreslauf folgt nach dem Pflanzen und ordnet ein, was der Becher noch nicht zeigt.",
+   "diff": "Alle untersuchen, pflanzen und legen den Jahreslauf von vier Karten. Basis hat Wortkarten zum Abschreiben, die Bild-Schrittkarte und in der Reflexion einen Satzanfang. Erweitert liest die Wörter-Schrittkarte, hilft am Tisch und bekommt E, F und die Dahlie. Entschieden wird beim Zeichnen: Wer sicher beschriftet, liest beim Pflanzen ohne Bilder.",
+   "schwierig": "Die Zwiebel wird verkehrt herum eingesetzt: vor dem Zuschütten auf die Spitze zeigen lassen. Kinder halten die Tulpenzwiebel für eine Küchenzwiebel: beide nebeneinander legen und nach der erwarteten Pflanze fragen. Enttäuschung, weil nichts passiert: den Kreis zeigen und fragen, wo die Zwiebel gerade steht.",
+   "momente": "Beim Zeichnen zeigt sich, ob ein Kind Schalen und Boden an der echten Zwiebel findet. Beim Pflanzen ist wichtig, ob es die Spitze begründet ausrichtet. Beim Kreis wird hörbar, ob der Winter als Zeit im Boden gedacht wird. Im Satz mit dem Vorrat zeigt sich, ob frühes Blühen und Pflanzzeit verbunden sind."
+  }
  },
  "blaetter": []
 }

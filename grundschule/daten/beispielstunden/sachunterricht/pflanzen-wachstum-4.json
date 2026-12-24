@@ -1,0 +1,665 @@
+{
+ "thema": "sachunterricht/pflanzen-wachstum",
+ "titel": "Noch gut oder schon zu alt? Unser Prüflabor für Samentüten",
+ "kurz": "Die Kinder zählen Keimproben aus, berechnen, wie viele Samen man säen muss, und geben Samentüten ein Prüfsiegel.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Die Keimfähigkeit von Saatgut in Versuchen prüfen, dokumentieren und für das Säen auswerten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "den Lebenszyklus ausgewählter Tiere und Pflanzen beobachten und dokumentieren,"
+   }
+  },
+  "kinderziel": "Heute prüfe ich Samen und rechne aus, wie viele ich säen muss.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Keimprobe mit zehn Samen",
+     "mass": "genau",
+     "inhalt": "die Zahl der gekeimten Samen",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zehnerfeld und einem Plättchen je Keimling",
+     "erw": "durch Zählen und Vergleichen zweier Proben derselben Sorte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus dem Ergebnis einer Keimprobe",
+     "mass": "richtig",
+     "inhalt": "die nötige Zahl der Samen für eine gewünschte Zahl Pflanzen",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Zehnerpäckchen auf dem Zehnerfeld",
+     "erw": "auch wenn die Zahl nicht glatt aufgeht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach den Regeln für eine faire Probe",
+     "mass": "sorgfältig",
+     "inhalt": "eine neue Keimprobe",
+     "op": "ansetzen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildschritten",
+     "erw": "mit eigener Erklärung, warum Wärme und Feuchtigkeit gleich sein sollen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Prüfsiegel",
+     "mass": "begründet",
+     "inhalt": "eine Empfehlung zum Saatgut",
+     "op": "geben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Kreis um „gut“, „dicht säen“ oder „neu kaufen“",
+     "erw": "mit zwei Gründen aus Keimzahl und Tütenangabe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Können wir die noch verschenken?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Stellt eine Kiste mit alten und neuen Samentüten (Radieschen, Kresse, Erbse) in die Mitte.\nFragt: „Eine Familie möchte Samen von uns. Dürfen wir ihr diese Tüten geben?“\nSammelt Ideen: Datum lesen, aufmachen, ansehen, ausprobieren.\nZeigt die Schälchen, die vor einer Woche angesetzt wurden, noch zugedeckt.\nSchreibt die Forscherfrage an: „Wie viele von zehn Samen keimen?“",
+    "kinder": "Schauen in die Kiste und lesen die Daten.\nAntworten etwa „Das Datum ist vorbei, also nein“, „Man muss es testen“.\nNennen Wege zum Prüfen.\nStaunen und vermuten, wie viele gekeimt sind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kiste mit Samentüten, 7 zugedeckte Schälchen"
+     }
+    ],
+    "kommentar": "Das Weiterverschenken gibt der Zählung einen Zweck. Die Kinder merken, dass das Datum allein nicht reicht."
+   },
+   {
+    "phase": "Die Proben auszählen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Gruppe ein Schälchen mit Buchstabe A bis F und die dazugehörige Tüte.\nErklärt: „Gekeimt ist ein Samen, wenn eine kleine Wurzel zu sehen ist.“\nLässt mit Zahnstochern sortieren: gekeimt links, nicht gekeimt rechts.\nGeht herum und fragt: „Seid ihr sicher? Zählt noch einmal.“\nSammelt alle Zahlen an der Tafel in einer Tabelle: Sorte, Datum auf der Tüte, gekeimt von 10.\nFragt: „Passt das Datum zur Keimzahl?“",
+    "kinder": "Nehmen Schälchen und Tüte.\nBesprechen, woran man das Keimen erkennt.\nSortieren und zählen gemeinsam, ein Kind trägt ein.\nZählen nach.\nLesen ihre Zahlen vor.\nVergleichen und stellen fest, dass es nicht immer passt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Schälchen A bis G mit passender Tüte, Lupen, Zahnstocher, je Gruppe 1 Zehnerfeld mit 10 Plättchen"
+     }
+    ],
+    "kommentar": "Echte Zählungen liefern die Daten. Der Vergleich mit dem Datum erschüttert die Annahme, dass alte Tüten nichts mehr taugen.",
+    "auftrag": [
+     "18 Minuten",
+     "Zählt, wie viele Samen gekeimt sind.",
+     "Vierergruppe: ein Kind zählt, eines prüft, eines schreibt, eines liest die Tüte",
+     "Zehnerfeld, Lupe",
+     "Fertig, wenn die Zahl zweimal gleich gezählt ist.",
+     "Zweites Zählen durch die Prüferin oder den Prüfer",
+     "Probe A bis F"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt für jeden gekeimten Samen ein Plättchen ins Zehnerfeld und liest die Zahl ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Geht zusätzlich an den Tisch mit Probe G (dieselbe Sorte wie Probe A), zählt dort, vergleicht beide und überlegt, warum die Zahlen verschieden sein können."
+     }
+    ]
+   },
+   {
+    "phase": "Vom Zählen zum Säen",
+    "min": 17,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt die Frage: „Die Probe zeigt 7 von 10. Wir wollen 28 Pflanzen. Wie viele Samen säen wir?“\nLässt erst allein rechnen, dann mit dem Partnerkind vergleichen.\nSammelt Wege an der Tafel, auch mit Zehnerpäckchen.\nSagt: „Die Probe sagt etwa voraus, nicht genau.“\nZeigt die Aufgaben auf dem Blatt.",
+    "kinder": "Hören die Frage.\nRechnen.\nErklären: „10 Samen geben 7 Pflanzen, 40 Samen geben 28.“\nNennen, warum es auch 27 oder 29 sein können.\nLösen die Aufgaben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rechenbild Zehnerpäckchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
+     },
+     {
+      "typ": "frei",
+      "name": "Zehnerfeld und Plättchen"
+     }
+    ],
+    "kommentar": "Die Zehnerpäckchen knüpfen an das Vervielfachen an und brauchen keine Prozentrechnung. Das Wort „etwa“ hält die Unsicherheit fest.",
+    "auftrag": [
+     "17 Minuten",
+     "Rechne, wie viele Samen du säen musst.",
+     "Erst allein, dann zu zweit",
+     "Rechenbild, Zehnerfeld",
+     "Fertig, wenn Aufgabe 2 gelöst ist.",
+     "Partnerkind rechnet rückwärts.",
+     "Rechenaufgaben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Zehnerpäckchen mit dem Rechenbild und löst Aufgabe 1 und 2."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst zusätzlich die ⭐⭐⭐-Aufgabe, bei der die Zahl nicht glatt aufgeht, und erklärt das Aufrunden."
+     }
+    ]
+   },
+   {
+    "phase": "Eine neue Probe ansetzen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Vormachen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Was muss gleich sein, damit man zwei Tüten vergleichen kann?“\nMacht am Schälchen vor: Zellstoff feucht, Samen nicht unter Wasser, Deckel, Datum und Sorte.\nGibt jeder Gruppe eine neue Tüte.\nWeist auf die Tüte hin: „Braucht diese Sorte Licht oder Dunkelheit?“\nGeht herum, prüft die Feuchte mit dem Finger und räumt die Schälchen an den gemeinsamen Platz.",
+    "kinder": "Nennen „gleich viele Samen, gleich feucht, gleich warm“.\nSchauen zu.\nNehmen die Tüte.\nLesen die Angaben und ordnen ihr Schälchen an.\nZählen zehn Samen ab, befeuchten, beschriften und stellen ab.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildschritte Keimprobe"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Schälchen mit Deckel, Zellstoff, Sprühflasche, neue Samentüten, Schilder"
+     }
+    ],
+    "kommentar": "Das eigene Ansetzen macht aus den Prüfern Forschende. Die Angaben auf der Tüte zeigen, dass verschiedene Sorten verschiedene Bedingungen brauchen.",
+    "auftrag": [
+     "15 Minuten",
+     "Setzt eine Probe mit zehn Samen an.",
+     "Vierergruppe",
+     "Bildschritte, Angaben auf der Tüte",
+     "Fertig, wenn Schälchen beschriftet steht.",
+     "Eine andere Gruppe zählt die Samen nach.",
+     "Neue Keimprobe"
+    ]
+   },
+   {
+    "phase": "Unser Prüfsiegel",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Heftet die Klassenregel an die Tafel: 8 bis 10 gut, 5 bis 7 dicht säen, 0 bis 4 neues Saatgut besorgen.\nVerteilt die leeren Siegel; jede Gruppe nimmt die Zahl ihrer Probe A bis F.\nFragt: „Was muss eine Familie noch wissen?“\nHilft beim Formulieren der Empfehlung.\nLässt die Siegel auf die Tüten kleben.",
+    "kinder": "Lesen die Regel.\nNehmen Siegel und Zahl.\nAntworten „Wann geprüft wurde, ob warm, hell oder dunkel“.\nSchreiben eine Empfehlung mit Grund.\nKleben das Siegel auf die Tüte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüfsiegel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Klassenregel"
+     },
+     {
+      "typ": "frei",
+      "name": "Kleber, Stifte"
+     }
+    ],
+    "kommentar": "Die Empfehlung verbindet Zahl, Bedingung und Nutzen für andere. Die Regel ist eine Abmachung der Klasse, keine Naturregel.",
+    "auftrag": [
+     "20 Minuten",
+     "Füllt ein Siegel aus und klebt es auf die Tüte.",
+     "Vierergruppe",
+     "Klassenregel, Blatt",
+     "Fertig, wenn Zahl, Datum und Empfehlung drauf sind.",
+     "Eine andere Gruppe liest und fragt nach dem Grund.",
+     "Prüfsiegel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Trägt Keimzahl und Datum ein und kreist gut, dicht säen oder neu kaufen ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Empfehlung in ganzen Sätzen mit zwei Gründen und erklärt, warum eine einzelne Probe unsicher ist."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Trauen wir unserer Probe?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt die Tüten mit Siegeln in die Mitte.\nFragt: „Welche verschenken wir, welche nicht?“\nZeigt die Zahlen von Probe A und G: „Gleiche Sorte, gleiche Tüte. Warum sind die Zahlen vielleicht verschieden? Ist eine falsch?“\nFragt: „Warum nimmt man zehn Samen und nicht nur zwei?“\nLässt auf der Zielscheibe einschätzen: „Ich kann ausrechnen, wie viele ich säen muss.“\nKündigt an: „In einer Woche zählen wir die neuen Proben.“",
+    "kinder": "Zeigen auf die Tüten.\nEntscheiden mit Zahl und Regel.\nAntworten „Nein, zehn Samen sind wenig, das kann Zufall sein.“\nAntworten „Bei zwei weiß man fast nichts.“\nSetzen einen Punkt.\nMerken sich den Termin.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "beklebte Samentüten, Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Die Streitfrage lenkt auf die Grenzen der Stichprobe. Der Termin zeigt, dass eine Prüfung Zeit braucht."
+   }
+  ],
+  "material": "6 Samentüten für die Proben (Radieschen, Kresse, Erbse, je eine alte und eine neue) und 6 neue Tüten zum Ansetzen\n13 Schälchen mit Deckel (7 Proben, 6 neue), Zellstoff, 1 Sprühflasche, 6 Schilder\nJe Gruppe (6 Gruppen): Lupe, Zahnstocher, Zehnerfeld, 10 Plättchen\nJe Kind: Prüfprotokoll\nKleber, Stifte",
+  "notizen": "Plan B\n– Eine Probe keimt gar nicht oder schimmelt: Die Zahl trotzdem nennen und die Tüte als „neu prüfen“ markieren.\n– Zeit knapp: Die neue Probe nur am Lehrertisch zeigen und in der nächsten Stunde ansetzen.\nErwartete Ergebnisse\n– Zahlen zwischen 0 und 10; alte Tüten oft, aber nicht immer schwächer.\n– Blatt: 40 Samen, 50 Samen, 5 Päckchen.\nSicherheit\n– Kein gebeiztes oder gefärbtes Saatgut. Samen nicht essen. Nach dem Zählen Hände waschen. Schimmelige Proben zugedeckt wegwerfen.\nOrganisation\n– Die neuen Proben nach ein oder zwei Wochen in 10 Minuten auszählen und das Siegel ergänzen.",
+  "sachanalyse": "Keimprobe\n– Bei einer Keimprobe kommen zehn Samen in ein Schälchen mit Zellstoff [[lkb 33]]\n– Die Samen liegen im, aber nicht unter Wasser [[lkb 33]]\n– Dunkelkeimer stehen dunkel, die anderen mäßig hell bei Zimmertemperatur [[lkb 33]]\n– Nach ein oder zwei Wochen prüft und notiert man das Ergebnis [[lkb 33]]\n– Keimt das Saatgut schlecht, muss man dichter säen oder neues beschaffen [[lkb 33]]\nSaatgut\n– Samen haben ein Verfallsdatum, das nur selten mit dem auf der Tüte übereinstimmt [[lkbm 1.10]]\n– Ob Saatgut noch keimt, zeigt eine Keimprobe [[lkbm 1.10]]\n– Angaben zu Temperatur und Erdbedeckung stehen auf den Samentüten [[lkb 32]]\nDanach im Garten\n– Ein Schild mit Aussaatdatum hilft, weil Arten verschieden schnell keimen [[lkb 33, 35–36]]\n– Lichtkeimer bleiben unbedeckt, andere Samen etwa fingerdick mit Erde bedeckt [[lkb 33, 35–36]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Begriffe Samen und Keimen, rechnen sicher mit Zehnerzahlen und können in der Gruppe arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Malreihen für 6 und 7 anwenden",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "genau zählen und Ergebnisse in einer Tabelle notieren",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Auftrag in der Gruppe verteilen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ist das Datum abgelaufen, keimt nichts mehr."
+    },
+    {
+     "t": "Samen sind nicht lebendig."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zehnerfeld und Plättchen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Probe und Aufrunden für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter gekeimt, Keimprobe, Empfehlung an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Proben eine Woche vorher ansetzen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann in der Keimprobe mit zehn Samen genau die Zahl der gekeimten Samen bestimmen.",
+   "Der Schüler kann aus dem Ergebnis einer Keimprobe richtig die nötige Zahl der Samen für eine gewünschte Zahl Pflanzen berechnen.",
+   "Der Schüler kann nach den Regeln für eine faire Probe sorgfältig eine neue Keimprobe ansetzen.",
+   "Der Schüler kann auf dem Prüfsiegel begründet eine Empfehlung zum Saatgut geben."
+  ],
+  "vorher": [
+   {
+    "t": "Alte und neue Tüten sammeln, keine gebeizten Samen",
+    "tage": 10
+   },
+   {
+    "t": "Vorher prüfen: Die neuen Samen müssen innerhalb einer Woche keimen. Erbsen über Nacht einweichen",
+    "tage": 14
+   },
+   {
+    "t": "Sieben Proben mit je 10 Samen ansetzen (A bis F, dazu G als zweite Probe der Tüte A), Buchstabe, Sorte und Datum aufschreiben, feucht halten",
+    "tage": 7
+   },
+   {
+    "t": "Karten und Protokoll drucken, Siegel und Bildschritte schneiden, Zehnerfelder bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Proben zugedeckt lassen und erst in der Stunde öffnen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rechenbild Zehnerpäckchen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "10 Samen: etwa 7 Pflanzen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "20 Samen: etwa 14 Pflanzen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "30 Samen: etwa ___",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "40 Samen: etwa ___",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildschritte Keimprobe",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Zellstoff ins Schälchen",
+      "r": "",
+      "bild": "zeichen:kleben"
+     },
+     {
+      "v": "2. Gut befeuchten, kein See",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "3. 10 Samen abzählen und verteilen",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "4. Sorte und Datum aufschreiben",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "5. Hell oder dunkel nach der Tüte",
+      "r": "",
+      "bild": "zeichen:sonne"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Prüfsiegel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Sorte: ______\nGeprüft am: ______\nGekeimt: ___ von 10\ngut / dicht säen / neu kaufen\nweil: ______",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Klassenregel und Lösungen",
+    "art": "text",
+    "text": "Unsere Klassenregel:\n8 bis 10 gekeimt: gut.\n5 bis 7 gekeimt: dicht säen.\n0 bis 4 gekeimt: neues Saatgut besorgen.\n\nLösungen: 7 von 10, 28 Pflanzen: 40 Samen.\n6 von 10, 30 Pflanzen: 50 Samen.\n7 von 10, 30 Pflanzen: 5 Päckchen, 50 Samen (etwa 35 Pflanzen)."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was verspricht die Tüte?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schreibt an die Tafel: „Tüte 1: 8 von 10 keimen, 40 Samen. Tüte 2: 5 von 10 keimen, 60 Samen. Von welcher Tüte erwartet ihr mehr Pflanzen?“\nSagt: „Die Zahlen sind erfunden. Rechnet und begründet.“\nFragt: „Welche würdet ihr trotzdem lieber verschenken?“",
+   "kinder": "Rechnen: 4 mal 8 sind 32 Pflanzen, 6 mal 5 sind 30 Pflanzen.\nBegründen: „Tüte 1 gibt etwas mehr, obwohl weniger Samen drin sind.“\nWägen ab: weniger dicht säen gegen mehr Samen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel, Zehnerfeld"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Siegel früh kleben. Die Kinder müssen Keimzahl und Menge zusammen denken, statt nur die größere Zahl zu wählen. Für das Stundenziel ist das nicht nötig."
+  },
+  "dida": {
+   "gegenwart": "In vielen Schubladen und in der Schulgartenkiste liegen angebrochene Samentüten mit einem aufgedruckten Datum. Viertklässler kennen Haltbarkeitsangaben von Lebensmitteln und übertragen sie. Ob ein Samen noch lebt, sieht man ihm aber nicht an.",
+   "zukunft": "Aus einem Anteil auf eine größere Menge zu schließen, bereitet Verhältnisse, Wahrscheinlichkeit und Prozente vor. Dass eine kleine Stichprobe schwankt, brauchen die Kinder später, wenn sie Umfragen oder Messreihen beurteilen.",
+   "struktur": "Die Keimzahl von zehn Samen schätzt, welcher Teil einer Tüte noch keimt. Aus diesem Teil und der gewünschten Pflanzenzahl folgt die Saatmenge. Die Schätzung gilt nur bei vergleichbarer Feuchte, Wärme und Helligkeit und wird mit mehr Samen verlässlicher.",
+   "exemplar": "Die Samentüte steht für alles, was man an einer Probe prüft, weil man nicht alles prüfen kann: Wer alle Samen testet, hat keine mehr zum Säen. Der Weg von der Stichprobe über die Regel zum Urteil gilt auch für Wasserproben oder Qualitätskontrollen.",
+   "zugang": "Die Frage, ob man einer Familie alte Samen schenken darf, verlangt ein Urteil, für das andere geradestehen müssen. Die eine Woche alten Schälchen liegen zugedeckt da und geben die Antwort erst beim Öffnen preis.",
+   "bildung": "Die Kinder erfahren, dass man über Lebendiges nicht am Aussehen oder am Aufdruck entscheiden muss, sondern es befragen kann. Sie erleben sich als Prüfende, deren Urteil für andere nützlich ist und deshalb ehrlich über seine Unsicherheit spricht.",
+   "reduktion": "Ausgewählt sind zehn Samen, Vielfache von zehn und drei Urteile. Prozente, Mittelwerte und die Keimfähigkeit nach amtlichen Regeln bleiben weg. „Von 10 Samen keimen 7, von 40 etwa 28“ ist als Schätzung richtig, solange das Wort „etwa“ gesprochen wird. Die Grenzen 8 und 5 sind eine Abmachung der Klasse.",
+   "lernaufgabe": "„Prüft eure Tüte und entscheidet: verschenken, dicht säen oder ersetzen? Sagt, wie viele Samen die Familie für ihre Pflanzen braucht.“ Zählen allein reicht nicht; die Zahl muss gerechnet, mit der Regel bewertet und für Fremde begründet werden.",
+   "methodik": "Die Proben sind vorbereitet, damit die Stunde mit echten Daten rechnet statt eine Woche zu warten. Danach setzt jede Gruppe selbst an und übernimmt so das Verfahren. Erst allein, dann zu zweit zu rechnen macht verschiedene Wege sichtbar, bevor die Gruppe ein Urteil fällt.",
+   "diff": "Alle zählen, rechnen, setzen an und geben ein Siegel. Basis legt Plättchen ins Zehnerfeld, hat das Rechenbild und kreist das Urteil ein. Erweitert vergleicht Probe A und G, löst die Aufgabe, die nicht aufgeht, und begründet mit zwei Gründen. Die Lehrkraft gibt das Rechenbild, wenn ein Kind nach der Einzelzeit 28 durch Addieren von 7 nicht erreicht.",
+   "schwierig": "Ein Kind rechnet 28 plus 3 gleich 31 Samen: an zehn Samen zeigen, dass auch von den zusätzlichen nicht alle keimen. Gequollene Samen ohne Wurzel werden mitgezählt: das Merkmal Wurzel noch einmal an der Lupe festlegen. Aus 7 von 10 wird ein festes Versprechen: nach Probe G fragen.",
+   "momente": "Beim Auszählen: Zählt das Kind nach dem vereinbarten Merkmal und ein zweites Mal? Beim Rechnen: Denkt es in Päckchen, die je sieben Pflanzen bringen? In der Reflexion: Erklärt jemand den Unterschied zwischen zwei Proben mit dem Zufall bei wenigen Samen, statt eine für falsch zu halten?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Prüfprotokoll",
+   "s": {
+    "titel": "Prüfprotokoll: Keimt unser Saatgut?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Probe",
+       "Sorte",
+       "Datum auf der Tüte",
+       "Gekeimt von 10"
+      ],
+      [
+       "A",
+       "",
+       "",
+       ""
+      ],
+      [
+       "B",
+       "",
+       "",
+       ""
+      ],
+      [
+       "C",
+       "",
+       "",
+       ""
+      ],
+      [
+       "D",
+       "",
+       "",
+       ""
+      ],
+      [
+       "E",
+       "",
+       "",
+       ""
+      ],
+      [
+       "F",
+       "",
+       "",
+       ""
+      ],
+      [
+       "G",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 8,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "Vom Zählen zum Säen",
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "anw": "Die Probe zeigt: 7 von 10 Samen keimen. Du willst 28 Pflanzen. Wie viele Samen säst du?",
+     "loesung": "10 Samen ergeben 7 Pflanzen. 28 sind 4 mal 7. Also 4 mal 10 Samen, das sind 40 Samen.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Eine Probe zeigt 6 von 10. Du willst 30 Pflanzen. Wie viele Samen säst du?",
+     "loesung": "30 sind 5 mal 6. Also 5 mal 10 Samen, das sind 50 Samen.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Die Probe zeigt 7 von 10. Du willst 30 Pflanzen. Wie viele Zehnerpäckchen Samen nimmst du? Erkläre.",
+     "loesung": "4 Päckchen ergeben etwa 28 Pflanzen, das reicht nicht. Man nimmt 5 Päckchen, also 50 Samen, und erwartet etwa 35 Pflanzen.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

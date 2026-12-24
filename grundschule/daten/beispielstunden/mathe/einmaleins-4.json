@@ -1,0 +1,660 @@
+{
+ "thema": "mathe/einmaleins",
+ "titel": "Um eins ärmer: Warum ist 5 · 7 kleiner als 6 · 6?",
+ "kurz": "Die Kinder bauen Quadrate aus Plättchen um, erklären, warum immer eines übrig bleibt, und zeichnen ihren Beweis als Comic.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein Muster in Malaufgaben am Plättchenbild beschreiben und begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-7",
+    "t": "Muster beschreiben, begründen und selbst entwickeln"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute beweisen wir, warum beim Umbauen immer ein Plättchen übrig bleibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Aufgabenpaaren wie 6 · 6 und 5 · 7",
+     "mass": "richtig",
+     "inhalt": "den Unterschied der Ergebnisse",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Quadraten von 3 bis 6",
+     "erw": "auch bei zwei umgezogenen Reihen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Plättchen in zwei Farben",
+     "mass": "sorgfältig",
+     "inhalt": "ein Quadrat in das Rechteck der Nachbaraufgabe",
+     "op": "umbauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Abdeckwinkel Schritt für Schritt",
+     "erw": "mit zwei Reihen, die als zwei Spalten angelegt werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am umgebauten Punktefeld",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum genau ein Plättchen übrig bleibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang zu Reihe und Seite",
+     "erw": "für 20 · 20 ohne Ausrechnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in einem Comic mit drei Bildern",
+     "mass": "verständlich",
+     "inhalt": "die eigene Begründung",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Beispiel 4 · 4 und Zahlen unter den Bildern",
+     "erw": "mit einem vierten Bild auf der Rückseite zu zwei Reihen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Austausch im Paar",
+     "mass": "aufmerksam und freundlich",
+     "inhalt": "den Comic eines anderen Kindes",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Prüfkarte",
+     "erw": "und eine genaue Verbesserung vorschlagen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Aufgaben, fast gleich",
+    "min": 12,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt drei Päckchen untereinander an: 4 · 4 und 3 · 5, 6 · 6 und 5 · 7, 9 · 9 und 8 · 10. Gibt 3 Minuten Stillarbeit.\nWartet ab, dann: „Was fällt euch auf?“\nHält die Beobachtungen an der Tafel fest.\nFragt: „Vermutet: Was passiert bei 7 · 7? Welche Aufgabe gehört daneben?“\nSchreibt die Forscherfrage an: Warum fehlt immer genau eins?",
+    "kinder": "Rechnen die sechs Aufgaben und unterstreichen, was sich verändert.\nSagen: „Rechts ist das Ergebnis immer um eins kleiner.“ und „Eine Zahl wird um eins kleiner, die andere um eins größer.“\nNennen 6 · 8 als Nachbaraufgabe und vermuten 48.\nLesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Päckchen erzeugen eine Überraschung: Man nimmt eins weg und gibt eins dazu, und trotzdem ändert sich das Ergebnis. Das Ausrechnen klärt, dass es so ist, aber noch nicht warum."
+   },
+   {
+    "phase": "Umbauen: Vom Quadrat zum Rechteck",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht mit Plättchen am Tageslichtprojektor vor: 4 · 4 legen, die unterste Reihe auf die andere Farbe drehen.\nSagt: „Diese Reihe zieht um. Sie wird eine Spalte an der Seite. Verschiebt nur diese Plättchen.“\nGeht herum und fragt: „Wie viele Reihen habt ihr jetzt? Wie viele in jeder? Passt die ganze Reihe an die Seite?“\nLegt bei Bedarf den Abdeckwinkel an, damit das Rechteck deutlich wird.",
+    "kinder": "Legen ein Quadrat, ein Kind dreht die unterste Reihe um, das andere legt sie seitlich an. Beim nächsten Quadrat wird getauscht.\nZählen Reihen und Spalten und nennen die neue Aufgabe.\nStellen fest, dass ein Plättchen nicht mehr ins Rechteck passt.\nTragen Ergebnis, Nachbaraufgabe und Unterschied in die Tabelle ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 50 Wendeplättchen und 1 Abdeckwinkel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die zweite Farbe zeigt, wohin die Reihe gewandert ist. So bleibt die Veränderung am Ende sichtbar und lässt sich erklären.",
+    "auftrag": [
+     "18 Minuten",
+     "Baue das Quadrat um und schau, was übrig bleibt.",
+     "Zu zweit, abwechselnd umbauen",
+     "Vormachen am Projektor, Abdeckwinkel",
+     "Fertig, wenn die Tabelle bis 6 · 6 ausgefüllt ist.",
+     "Mit dem Nachbarpaar die Tabelle vergleichen",
+     "Forscherblatt, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen die Quadrate 3 · 3, 4 · 4, 5 · 5 und 6 · 6, bauen jedes um und füllen die Tabelle."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legen 4 · 4 und 6 · 6. Dann nehmen sie bei 6 · 6 zwei Reihen weg, legen sie als zwei Spalten an und finden den neuen Unterschied."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Reihen und Spalten",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft „4 Vierer“: 16 Kinder stellen sich in vier Reihen auf. Dann: „Die letzte Reihe zieht um!“\nDie anderen Kinder sagen vorher, wie viele übrig bleiben. Beim zweiten Mal („3 Dreier“) stellen sich 9 andere Kinder auf.",
+    "kinder": "Stellen sich als Quadrat auf. Die letzte Reihe stellt sich als Spalte an die Seite, ein Kind findet keinen Platz und winkt.\nDie Zuschauenden nennen die neue Aufgabe, zum Beispiel „3 Fünfer und eins“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche vor der Tafel"
+     }
+    ],
+    "kommentar": "Das Umziehen einer Reihe wird mit dem eigenen Körper wiederholt, bevor es erklärt werden soll."
+   },
+   {
+    "phase": "Warum bleibt eins übrig?",
+    "min": 18,
+    "soz": [
+     "ea",
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Warum passt die Reihe nicht an die Seite? Überlegt erst allein.“\nLässt danach zu zweit am Plättchenbild zeigen und den Satz auf dem Blatt schreiben.\nSammelt Erklärungen und fragt nach: „Wie lang ist die Reihe, die umzieht? Wie hoch ist die Seite jetzt?“\nStellt die neue Frage: „Gilt das auch für 20 · 20? Ihr dürft nicht ausrechnen.“",
+    "kinder": "Denken allein nach und tippen auf ihr Bild.\nErklären: „Die Reihe hat 6 Plättchen. Die Seite ist aber nur noch 5 hoch, weil eine Reihe fehlt. Eins bleibt übrig.“\nSchreiben die Erklärung auf.\nArgumentieren am gedachten Bild: „20 ziehen um, es passen nur 19. 19 · 21 ist eins kleiner.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "vorbereitetes 6 · 6-Feld am Projektor"
+     }
+    ],
+    "kommentar": "Die Erklärung hängt an zwei Längen: Die Reihe ist so lang wie das alte Quadrat, die neue Seite ist um eins kürzer. Die Frage nach 20 · 20 verlangt, allgemein zu denken.",
+    "auftrag": [
+     "10 Minuten",
+     "Erkläre am Bild, warum genau ein Plättchen übrig bleibt.",
+     "Erst allein, dann zu zweit",
+     "Plättchenbild, Satzanfang „Die Reihe hat … Plättchen, die Seite aber …“",
+     "Fertig, wenn dein Satz beide Längen nennt.",
+     "Dem Partnerkind vorlesen und am Bild zeigen",
+     "Forscherblatt, Aufgabe 2 und 3, für Forscher auch 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigen mit dem Finger die Länge der Reihe und die Höhe der Seite und vervollständigen den Satzanfang."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklären zusätzlich, warum bei zwei Reihen genau vier Plättchen übrig bleiben, und begründen 20 · 20."
+     }
+    ]
+   },
+   {
+    "phase": "Beweiscomic zeichnen",
+    "min": 20,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt die drei leeren Felder: „Ein Kind, das nicht dabei war, soll es nur mit eurem Comic verstehen.“\nNennt die Bilder: das Quadrat, die Reihe zieht um, eins bleibt übrig.\nGeht herum, liest mit und fragt: „Woran sieht man, woher die Plättchen kommen?“",
+    "kinder": "Zeichnen drei Bilder mit Kästchen oder Punkten und färben die umziehende Reihe.\nSetzen in jedes Bild eine kurze Sprechblase oder die passende Aufgabe.\nPrüfen, ob der Pfad der Reihe ohne Worte erkennbar ist, und bessern nach.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte in zwei Farben"
+     }
+    ],
+    "kommentar": "Im Comic muss die Veränderung Schritt für Schritt geordnet werden. Das Zeichnen zwingt dazu, die Begründung an das Bild zu binden.",
+    "auftrag": [
+     "20 Minuten",
+     "Zeichne deinen Beweis in drei Bildern.",
+     "Allein",
+     "Eigenes Plättchenbild als Vorlage",
+     "Fertig, wenn man in allen drei Bildern die umziehende Reihe erkennt.",
+     "Mit den drei Bildtiteln vergleichen",
+     "Forscherblatt, Aufgabe 5"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnen den Beweis mit 4 · 4 und schreiben unter jedes Bild die Aufgabe oder die Zahl der Plättchen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnen den Comic mit 6 · 6 und zeichnen auf der Rückseite ein viertes Bild: zwei Reihen ziehen um."
+     }
+    ]
+   },
+   {
+    "phase": "Vorstellen im Paar",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lerntempoduett",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Wer fertig ist, stellt sich an den Fensterplatz und findet ein zweites fertiges Kind.\nGibt die Regel: Erst schaut das andere Kind still, dann erzählt es, was es verstanden hat. Danach kommt eine Frage und ein Lob.\nHört zu und wählt zwei Comics für den Schluss aus.",
+    "kinder": "Tauschen die Comics und betrachten sie ohne Worte.\nErzählen den Beweis des anderen Kindes nach.\nStellen eine Frage, zum Beispiel „Wohin ist dieses Plättchen gegangen?“, und nennen etwas Gelungenes.\nÄndern eine Stelle, wenn etwas unklar war.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfkarten"
+     }
+    ],
+    "kommentar": "Wer den fremden Comic nacherzählen muss, merkt, was darin fehlt. Die Partnersuche nach Tempo vermeidet Warten.",
+    "auftrag": [
+     "10 Minuten",
+     "Erzähle den Beweis aus dem Comic des anderen Kindes.",
+     "Mit einem Kind, das auch fertig ist",
+     "Prüfkarte",
+     "Fertig, wenn beide erzählt und gefragt haben.",
+     "Das zeichnende Kind sagt, ob es so gemeint war.",
+     "Beweiscomics"
+    ]
+   },
+   {
+    "phase": "Reflexion: Gilt das immer?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt zwei ausgewählte Comics an und lässt sie erklären.\nFragt: „Was haben wir herausgefunden? Sagt es mit ‚immer‘.“\nFragt: „Warum reicht es nicht, nur viele Aufgaben auszurechnen?“\nSchreibt den Satz der Klasse an die Tafel.\nBlitzlicht: „Überzeugt hat mich …“",
+    "kinder": "Erklären die Comics am Bild.\nFormulieren zum Beispiel: „Wenn man aus einem Quadrat eine Reihe wegnimmt und als Spalte anlegt, bleibt immer ein Plättchen übrig.“\nAntworten: „Man kann nicht alle Zahlen ausrechnen, aber das Umbauen geht immer gleich.“\nSagen ihr Blitzlicht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Magnete oder Klebestreifen für die Comics"
+     }
+    ],
+    "kommentar": "Der gemeinsame Satz löst sich von den Beispielen. Die Frage nach dem Ausrechnen macht deutlich, was eine Begründung leistet."
+   }
+  ],
+  "material": "Je Paar (12): 50 Wendeplättchen in zwei Farben, 1 Abdeckwinkel aus Pappe\nJe Kind: Forscherblatt, Buntstifte\nTageslichtprojektor oder Dokumentenkamera, Magnete, Timer",
+  "notizen": "Plan B\n– Zu wenige Plättchen: Quadrate aus Karopapier ausschneiden und den untersten Streifen abschneiden.\n– Zeit knapp: Der Austausch im Paar entfällt, zwei Comics werden in der Reflexion besprochen.\nErwartete Ergebnisse\n– 9, 16, 25, 36, 81, 49 und daneben 8, 15, 24, 35, 80, 48. Unterschied immer 1.\n– Zwei Reihen: 4 · 8 = 32, 4 bleiben übrig. Drei Reihen: 3 · 9 = 27, 9 bleiben übrig.\nOrganisation\n– Die Zeile 9 · 9 wird nur gerechnet. Frühe Kinder nehmen bei 6 · 6 drei Reihen weg und sagen den Unterschied vorher.",
+  "sachanalyse": "Das Muster\n– Obwohl 5 + 7 und 6 + 6 gleich sind, ist 5 · 7 um eins kleiner als 6 · 6 [[gallin12 20]]\n– Solche Beziehungen fallen beim Lernen der Reihen kaum in den Blick [[gallin12 20]]\n– Wege in der Mal-Tabelle entlang der Quadratzahlen laden dazu ein, eine Regel zu suchen [[gallin12 20]]\nPunktefeld und Rechteck\n– Rechteckige Anordnungen machen die Struktur einer Malaufgabe besprechbar [[pkarsv 25]]\n– Eine Reihe dazulegen oder wegstreichen und nach der neuen Aufgabe fragen ist eine eigene Untersuchung [[pkarsv 45]]\n– Aufgaben wie 6 · 6 oder 9 · 9 merken sich Kinder meist leicht [[pkarsv 44]]\nBeziehungen nutzen\n– Zum Ableiten von Aufgaben braucht es die Einsicht in Tausch- und Verteilungsgesetz [[pka1x1 2]]\n– Beim Ableiten wird manchmal der falsche Faktor dazu- oder weggerechnet [[pkagmh 2]]",
+  "lernvoraussetzungen": "Die Kinder kennen Malaufgaben als Reihen mit gleich vielen Plättchen, verfügen über die Quadratzahlaufgaben weitgehend auswendig und haben schon Plättchenfelder gelegt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Malaufgaben am Punktefeld lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit mit Material arbeiten und sich abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Beobachtung in einem Satz mit „weil“ äußern",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eins mehr und eins weniger gleichen sich beim Malnehmen aus wie beim Plusrechnen."
+    },
+    {
+     "t": "Viele passende Beispiele gelten schon als Beweis."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfang und Abdeckwinkel für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei und drei Reihen als Forscherauftrag für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Reihe (quer) und Spalte (längs) vor dem Umbauen mit Gesten klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Plättchen vor der Stunde in Beutel abzählen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "12 Beutel mit je 50 Wendeplättchen und einem Abdeckwinkel packen",
+    "tage": 1
+   },
+   {
+    "t": "Forscherblatt für 24 Kinder kopieren und Prüfkarten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "4 · 4 = 16      3 · 5 = 15\n6 · 6 = 36      5 · 7 = 35\n9 · 9 = 81      8 · 10 = 80\n\nVermutung: 7 · 7 = 49      6 · 8 = 48\n\nForscherfrage: Warum fehlt immer genau eins?\n\nUnser Satz (am Ende): Wird aus einem Quadrat eine Reihe zur Spalte, bleibt immer ein Plättchen übrig."
+   },
+   {
+    "id": "k2",
+    "name": "Prüfkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ich sehe zuerst still an: Woher kommt die Reihe? Wohin zieht sie? Was bleibt übrig? Dann erzähle ich, frage einmal und lobe einmal.",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann an Aufgabenpaaren wie 6 · 6 und 5 · 7 richtig den Unterschied der Ergebnisse bestimmen.",
+   "Der Schüler kann mit Plättchen in zwei Farben sorgfältig ein Quadrat in das Rechteck der Nachbaraufgabe umbauen.",
+   "Der Schüler kann am umgebauten Punktefeld nachvollziehbar begründen, warum genau ein Plättchen übrig bleibt.",
+   "Der Schüler kann in einem Comic mit drei Bildern verständlich die eigene Begründung darstellen.",
+   "Der Schüler kann beim Austausch im Paar aufmerksam und freundlich den Comic eines anderen Kindes prüfen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Und wenn es kein Quadrat ist?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Legt 5 Achter. Lasst die unterste Reihe an die Seite ziehen. Vermutet zuerst, wie viele Plättchen übrig bleiben.“\nFragt danach: „Woran liegt es, dass es nicht nur eins ist?“",
+   "kinder": "Vermuten, legen 40 Plättchen und bauen um: Es entsteht 4 · 9 = 36, vier Plättchen bleiben übrig.\nErklären: „Die Reihe hat 8 Plättchen. Die Seite ist nur 4 hoch.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Wendeplättchen der Paare"
+    }
+   ],
+   "kommentar": "Der Beweis vom Quadrat wird auf ein Rechteck übertragen: Es bleiben so viele übrig, wie die Reihe länger ist als die neue Seite. Lohnt sich, wenn der Austausch der Comics früh fertig ist."
+  },
+  "dida": {
+   "exemplar": "Die Frage, warum 5 · 7 um eins kleiner ist als 6 · 6, steht für eine Regel, die für jedes Quadrat gilt. Die Kinder erfahren, dass man eine Aussage über unendlich viele Zahlen an einem einzigen Umbau begründen kann.",
+   "gegenwart": "Drittklässler können viele Quadratzahlen auswendig und halten das Einmaleins für abgeschlossen. Dass darin noch etwas zu entdecken ist, das sie nicht gelernt haben, begegnet ihnen an zwei Aufgaben, die fast gleich aussehen.",
+   "zukunft": "Das Argumentieren am Bild statt an Beispielen führt zu Beweisen in der Sekundarstufe. Dort wird aus dem umgebauten Feld die Gleichung, dass Vorgänger mal Nachfolger eins weniger ist als die Zahl mal sich selbst.",
+   "struktur": "Beim Umbau verliert das Quadrat eine Reihe und gewinnt eine Spalte. Die Reihe ist so lang wie die alte Seite, die neue Spalte hat aber nur Platz für eine Reihe weniger. Daraus folgt der Unterschied von eins, unabhängig von der Größe des Quadrats.",
+   "zugang": "Eins weg und eins dazu sollte nach der Erwartung aus dem Plusrechnen nichts ändern. Die drei Aufgabenpaare widersprechen dem. Die zweite Plättchenfarbe macht danach verfolgbar, wohin jedes Plättchen gewandert ist.",
+   "reduktion": "Betrachtet werden nur Quadrate und ihre direkte Nachbaraufgabe, zwei Reihen sind Zusatz. Variablen und die allgemeine Formel bleiben weg. „Immer“ wird mit Längen am Bild begründet, was für jede Quadratgröße gilt, weil beim Zeigen keine bestimmte Zahl gebraucht wird.",
+   "methodik": "Das Rechnen kommt vor dem Legen, damit die Kinder eine Vermutung haben, die sie am Material klären wollen. Der Comic steht nach dem Gespräch, weil er eine gefundene Erklärung ordnen soll. Ein Merksatz von der Tafel würde die Begründung ersetzen, deshalb erzählt ein fremdes Kind den Comic zurück.",
+   "diff": "Alle bauen um und zeichnen den Beweis. Basis: Quadrate von 3 bis 6, Abdeckwinkel, Satzanfang, Comic zu 4 · 4. Erweitert: zwei Reihen, 20 · 20 und ein viertes Bild. Nach der Tabelle entscheidet die Lehrkraft: Wer den Unterschied nur ausrechnet und nicht am Feld zeigt, baut ein weiteres Quadrat mit ihr um.",
+   "schwierig": "Die Kinder legen ein neues Rechteck, statt die Reihe zu verschieben: die zweite Farbe nutzen und nur diese Plättchen bewegen lassen. Viele Beispiele gelten als Beweis: nach einem Quadrat fragen, das niemand legen kann. Reihe und Spalte werden verwechselt: beide vor dem Umbauen mit dem Arm zeigen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Um eins ärmer",
+   "s": {
+    "titel": "Um eins ärmer",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Quadrat",
+       "Ergebnis",
+       "Nachbaraufgabe",
+       "Ergebnis",
+       "Unterschied"
+      ],
+      [
+       "3 · 3",
+       "[9]",
+       "2 · 4",
+       "[8]",
+       "[1]"
+      ],
+      [
+       "4 · 4",
+       "[16]",
+       "3 · 5",
+       "[15]",
+       "[1]"
+      ],
+      [
+       "5 · 5",
+       "[25]",
+       "4 · 6",
+       "[24]",
+       "[1]"
+      ],
+      [
+       "6 · 6",
+       "[36]",
+       "5 · 7",
+       "[35]",
+       "[1]"
+      ],
+      [
+       "9 · 9",
+       "[81]",
+       "8 · 10",
+       "[80]",
+       "[1]"
+      ],
+      [
+       "7 · 7",
+       "[49]",
+       "[6 · 8]",
+       "[48]",
+       "[1]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 5,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Rechne und baue um. Fülle die Tabelle aus."
+    },
+    {
+     "anw": "Warum bleibt ein Plättchen übrig? Erkläre am Bild.",
+     "loesung": "Die Reihe ist so lang wie das Quadrat. Die neue Seite ist um eins kürzer, weil die Reihe weg ist. Ein Plättchen passt nicht.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Gilt das auch bei 20 · 20? Erkläre, ohne auszurechnen.",
+     "loesung": "Ja. 20 Plättchen ziehen um, es passen nur 19. 19 · 21 ist um 1 kleiner als 20 · 20.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Forscher: Nimm bei 6 · 6 zwei Reihen weg. Lege sie als zwei Spalten an. Wie viele bleiben übrig und warum?",
+     "loesung": "Es entsteht 4 · 8 = 32. 4 bleiben übrig: Jede der 2 Reihen ist um 2 länger als die neue Seite.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 3,
+     "kopf": false,
+     "zh": 240,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Zeichne deinen Beweis als Comic. Bild 1: das Quadrat. Bild 2: Die Reihe zieht um. Bild 3: Eins bleibt übrig."
+    }
+   ]
+  }
+ ]
+}

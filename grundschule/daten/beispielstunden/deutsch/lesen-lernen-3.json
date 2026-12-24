@@ -1,0 +1,519 @@
+{
+ "thema": "deutsch/lesen-lernen",
+ "titel": "Handschuhschrank und Zahnbürstenbecher: Riesenwörter knacken",
+ "kurz": "Die Kinder bauen aus Bausteinkarten lange Wörter, lesen sie Teil für Teil und prüfen an Skizzen, ob sie verstanden haben.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Silben und Wortbausteine zum Lesen langer Wörter nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-14",
+    "t": "Silben und Morpheme (z. B. Vor- und Nachsilben) zum Lesen nutzen"
+   }
+  },
+  "grobziel2": "Mit Wortzusammensetzungen neue Wörter bilden und ihre Bedeutung prüfen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "Möglichkeiten der Wortbildung entdecken (Wortzusammensetzungen, Vor- und Nachsilben, Substantivierungen, Ableitungen)"
+   }
+  },
+  "kinderziel": "Heute knacke ich lange Wörter, weil ich Teile darin finde, die ich kenne.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Bausteinkarten",
+     "mass": "sinnvoll oder lustig",
+     "inhalt": "neue zusammengesetzte Wörter",
+     "op": "bilden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "aus zwei Bausteinen mit markierten Silben",
+     "erw": "aus drei oder vier Bausteinen, auch mit Klebe-n"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am gefalteten Wortstreifen",
+     "mass": "zuerst Teil für Teil und dann in einem Zug",
+     "inhalt": "ein langes Wort",
+     "op": "lesen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "zweiteilige Wörter mit dem Finger unter den Silben",
+     "erw": "Wörter aus drei oder vier Teilen ohne Silbenpunkte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu einem gelesenen Wort",
+     "mass": "passend",
+     "inhalt": "eine Blitzskizze",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "zu dem Ding, das der letzte Baustein nennt",
+     "erw": "so, dass alle Bausteine im Bild zu finden sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Wort einer anderen Gruppe",
+     "mass": "durch genaues Lesen",
+     "inhalt": "",
+     "op": "prüfen",
+     "nach": "ob Wort und Bild zusammenpassen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den Teil im Bild",
+     "erw": "mit der Erklärung, welcher Baustein sagt, was es ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Riesenschneeballschlacht",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hält den Streifen „Schneeballschlacht“ kurz hoch und dreht ihn weg.\nFragt: „Wer hat es gelesen? Und wie hast du das gemacht?“\nZeigt den Streifen wieder, jetzt an zwei Stellen geknickt, und klappt Teil für Teil auf.\nSagt: „Lange Wörter haben Nähte. Heute bauen wir selbst Riesenwörter und hängen sie zu einer Schlange.“",
+    "kinder": "Rufen, was sie gesehen haben: „Irgendwas mit Schnee!“\nBeschreiben: „Ich habe zuerst Schnee erkannt.“\nLesen mit dem Aufklappen: „Schnee, Schneeball, Schneeballschlacht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Streifen „Schneeballschlacht“, an zwei Stellen faltbar"
+     }
+    ],
+    "kommentar": "Das kurze Zeigen macht sichtbar, dass ein Ganzes in einem Blick schwer ist. Das Aufklappen führt die Strategie vor.",
+    "kommentarAp": "Ein Winterwort weckt Lust auf Spiel. Auch ein Teilerfolg beim Lesen wird gewürdigt."
+   },
+   {
+    "phase": "Vormachen: Bauen, schreiben, knicken",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Legt die Karten „Hand“ und „Schuh“ nebeneinander: „Was entsteht?“\nSchreibt „Handschuh“ auf einen Streifen mit kleinem Spalt an der Naht und knickt dort.\nLegt „Schrank“ dazu: „Und jetzt?“ Zeigt das Lesen: Finger unter Hand, dann Handschuh, dann Handschuhschrank.\nLegt „Zahn“, „Bürste“ und „Becher“: „Zahnbürstebecher? Sprecht es. Was hört ihr?“ Holt das kleine n dazu.\nZeichnet in einer Minute eine Blitzskizze.",
+    "kinder": "Rufen „Handschuh!“ und „Handschuhschrank!“\nLesen mit dem Finger mit.\nHören: „Wir sagen Zahnbürstenbecher.“\nLegen das Klebe-n an die richtige Stelle.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bausteinkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Papierstreifen, dicker Stift"
+     }
+    ],
+    "kommentar": "Der Ablauf wird ganz gezeigt. Das Klebe-n taucht nur als Hörprobe auf, ohne Fachbegriff.",
+    "kommentarAp": "Kinder sagen die Wörter gleich mit. So bleibt das Zeigen kurz und lebendig."
+   },
+   {
+    "phase": "Wörterwerkstatt",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Schreiben"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Gibt jeder der 6 Gruppen einen Kartensatz und 6 Streifen.\nSagt: „Reihum: Ein Kind baut, eins schreibt, eins knickt und liest, eins zeichnet. Dann wechselt ihr weiter.“\nGeht herum, fragt: „Lies bis zum ersten Knick. Und bis zum zweiten.“\nSagt nach 11 Minuten: „Noch ein Wort.“",
+    "kinder": "Legen Bausteine, sprechen das Wort, schreiben es auf den Streifen, knicken an den Nähten.\nLesen die Teile nacheinander und dann in einem Zug.\nZeichnen eine Blitzskizze auf die Rückseite, zum Beispiel einen Schrank voller Handschuhe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bausteinkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "36 Papierstreifen (A4 quer in drei Teile), Stifte"
+     }
+    ],
+    "kommentar": "Die Karten geben die Bausteine sicher vor, so liegt die Aufmerksamkeit beim Zusammensetzen und Gliedern. Jedes Wort wird geschrieben, geknickt und gelesen und liegt danach als Streifen für die Prüfung bereit.",
+    "kommentarAp": "Vier Rollen mit festem Wechsel beteiligen alle Kinder. Ausgedachte Wörter dürfen ausdrücklich lustig sein.",
+    "auftrag": [
+     "15 Minuten",
+     "Baut Riesenwörter, knickt, lest und zeichnet.",
+     "Vierergruppe mit vier Rollen",
+     "Rollenkarten, Silbenpunkte auf den Karten",
+     "Fertig, wenn mindestens drei Streifen gelesen und bemalt sind.",
+     "Jedes Kind liest ein Wort der Gruppe vor",
+     "Wortstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut zweiteilige Wörter, zum Beispiel Haustür, Handschuh, Zahnbürste, und liest mit dem Finger unter den Silbenpunkten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut drei- und vierteilige Wörter, zum Beispiel Haustürschlüssel, Haustürschlüsselbund, Zahnbürstenbecher, und erklärt, welcher Teil sagt, was es ist."
+     }
+    ]
+   },
+   {
+    "phase": "Tausch: Passt das Bild zum Wort?",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sagt: „Jede Gruppe gibt zwei Streifen an die Nachbargruppe, Bildseite nach unten.“\nMacht vor: erst lesen, dann umdrehen, dann prüfen.\nHängt danach die geprüften Streifen an die Wortschlange.\nFragt bei ausgedachten Wörtern: „Zahnschuh. Ist das ein Zahn oder ein Schuh?“",
+    "kinder": "Lesen die Streifen, drehen sie um und prüfen die Skizze.\nSagen: „Passt“ oder „Hier fehlt der Schrank.“\nStellen fest: „Ein Zahnschuh ist ein Schuh.“\nHängen die Streifen an.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wäscheleine oder Wand mit Schlangenkopf aus Papier, Klammern"
+     }
+    ],
+    "kommentar": "Die Nachbargruppe kennt das Wort nicht und muss wirklich lesen. Die Frage nach Zahn oder Schuh lenkt darauf, dass der letzte Baustein sagt, was gemeint ist.",
+    "kommentarAp": "Die Schlange wächst sichtbar und macht die Arbeit aller zum gemeinsamen Werk.",
+    "auftrag": [
+     "7 Minuten",
+     "Lest die Streifen der Nachbargruppe und prüft das Bild.",
+     "Vierergruppe",
+     "Knicke im Streifen",
+     "Fertig, wenn beide Streifen an der Schlange hängen.",
+     "Bild auf der Rückseite",
+     "Wortstreifen prüfen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest den kürzeren Streifen und zeigt im Bild auf den passenden Teil."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest den längeren Streifen und erklärt, welcher Baustein sagt, was es ist."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Ein Wort, das keiner kennt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Schreibt „Gartentür“ an: „Das haben wir nicht gebaut. Wie knackt ihr es?“\nSchreibt danach „Taschenlampenlicht“ an.\nFragt: „Welche Wörter aus der Schlange habt ihr wiedererkannt?“\nLässt mit dem Daumen zeigen: „Ich suche in langen Wörtern nach Teilen, die ich kenne.“",
+    "kinder": "Suchen bekannte Teile: „Tür kenne ich. Garten.“\nZerlegen „Ta-schen-lam-pen-licht“ und setzen zusammen.\nNennen Wörter: „Tür war in zwei Wörtern.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Wortschlange"
+     }
+    ],
+    "kommentar": "Zwei neue Wörter zeigen, dass die Strategie auch ohne Karten gilt.",
+    "kommentarAp": "Alle erhalten eine Denkpause, bevor gemeinsam gelesen wird."
+   }
+  ],
+  "material": "36 Papierstreifen (A4 quer in drei Teile geschnitten), 6 dicke Stifte\n1 Streifen „Schneeballschlacht“\nWäscheleine mit Klammern und ein Schlangenkopf aus Papier",
+  "notizen": "Plan B\n– Fehlt die Wäscheleine, hängt die Wortschlange mit Klebeband an der Wand.\n– Wird die Zeit knapp, wird nur ein Streifen getauscht und am Ende nur „Gartentür“ gelesen.\nErwartete Ergebnisse\n– Zweiteilig: Haustür, Handschuh, Schuhschrank, Zahnbürste. Länger: Haustürschlüssel, Handschuhschrank, Zahnbürstenbecher, Haustürschlüsselbund.\n– Ausgedachte Wörter wie Zahnschuh oder Schrankhand sind erlaubt, wenn die Gruppe sie erklären kann.\nOrganisation\n– Die Silbenpunkte stehen nur auf Karten mit mehr als einer Silbe.\n– Schnelle Gruppen erfinden ein Quatschwort, zeichnen es und lassen die Nachbargruppe raten.",
+  "sachanalyse": "Lange Wörter lesen\n– Kinder erlesen unbekannte Wörter über größere Einheiten wie Silben und Morpheme [[kmkdp22 16]]\n– Mit der Zeit nehmen Kinder Silben und Morpheme als Ganzes mit einem Blick wahr [[scheer06 520]]\n– Frith unterscheidet logografisches, alphabetisches und orthografisches Lesen, beim dritten werden Silben und Wortbausteine genutzt [[scheer06 517]]\nGliedern hilft\n– Silben zu finden gelingt vielen Kindern von selbst, andere brauchen ausdrückliche Übung [[scheer06 520]]\n– Sichtbar gemachte Silben unterstützen das Lesen, Farben oft besser als Bögen [[sks 35]]\n– Besonders schwache Leser holten in einer Untersuchung mit Scheinwörtern auf, wenn Silben getrennt sichtbar waren [[forster 108]]\nLesen mit Sinn\n– Kinder erlesen Wörter manchmal, ohne sie zu verstehen, darum lohnt die Frage nach dem Sinn [[schruender13 50]]\n– Je schneller Wörter erkannt werden, desto mehr ähnelt das Leseverstehen dem Hörverstehen [[scheer06 523]]",
+  "lernvoraussetzungen": "Die Kinder erlesen Wörter Laut für Laut oder in Silben und schreiben kurze Wörter in Druckschrift ab. Sie arbeiten in Vierergruppen mit Rollen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Silben klatschen und in Wörtern sprechen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Wörter von Karten fehlerarm abschreiben",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Aufgaben in der Gruppe reihum übernehmen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein langes Wort muss Buchstabe für Buchstabe gelesen werden."
+    },
+    {
+     "t": "Beim zusammengesetzten Wort sagt der erste Teil, was es ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zweiteilige Wörter mit Silbenpunkten für unsichere Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Drei- und vierteilige Wörter mit Erklärung für sichere Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter wie Schlüsselbund am Gegenstand zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartensätze vorher in Umschläge packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "6 Sätze Bausteinkarten und Rollenkarten drucken, schneiden und in Umschläge packen",
+    "tage": 1
+   },
+   {
+    "t": "36 Papierstreifen schneiden und den Streifen „Schneeballschlacht“ mit zwei Knicken beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Wäscheleine mit Schlangenkopf spannen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bausteinkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Haus",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tür",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schlüs·sel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bund",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hand",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schuh",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schrank",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zahn",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bürs·te",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Be·cher",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "n",
+      "n": 2,
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Bauen: Ich lege die Bausteine.",
+      "bild": "zeichen:bauen",
+      "r": ""
+     },
+     {
+      "v": "Schreiben: Ich schreibe das Wort.",
+      "bild": "zeichen:schreiben",
+      "r": ""
+     },
+     {
+      "v": "Lesen: Ich knicke und lese.",
+      "bild": "zeichen:lesen",
+      "r": ""
+     },
+     {
+      "v": "Malen: Ich zeichne schnell.",
+      "bild": "zeichen:malen",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Bausteinkarten sinnvoll oder lustig neue zusammengesetzte Wörter bilden.",
+   "Die Schülerinnen und Schüler können am gefalteten Wortstreifen zuerst Teil für Teil und dann in einem Zug ein langes Wort lesen.",
+   "Die Schülerinnen und Schüler können zu einem gelesenen Wort passend eine Blitzskizze zeichnen.",
+   "Die Schülerinnen und Schüler können am Wort einer anderen Gruppe durch genaues Lesen prüfen, ob Wort und Bild zusammenpassen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Vertauschte Teile",
+   "min": 5,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Legt „Haus“ und „Schuh“ hin: „Was ist ein Hausschuh?“\nVertauscht die Karten: „Schuhhaus. Ist das dasselbe?“\nGibt den Paaren den Auftrag: „Skizziert beide und sagt, was es ist.“\nFragt danach: „Welcher Teil sagt, was auf dem Bild groß zu sehen ist?“",
+   "kinder": "Lesen „Hausschuh“ und „Schuhhaus“.\nZeichnen zu zweit je eine schnelle Skizze.\nErklären: „Ein Hausschuh ist ein Schuh. Ein Schuhhaus ist ein Haus.“\nVertauschen selbst zwei andere Karten.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Bausteinkarten"
+    },
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Zettel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen die Bausteine sicher setzen. Dieselben zwei Teile ergeben zwei verschiedene Dinge, daran wird die Aufgabe des letzten Teils unübersehbar."
+  },
+  "dida": {
+   "exemplar": "Handschuhschrank und Zahnbürstenbecher stehen für die vielen langen Wörter, die im Deutschen aus kurzen zusammengesetzt sind. Wer die Nähte findet, liest ein langes Wort als Folge bekannter Teile und weiß zugleich, was es bedeutet.",
+   "gegenwart": "Die Kinder lesen jetzt Türschilder, Buchtitel und Aufgaben, in denen Wörter wie Hausaufgabenheft oder Turnbeutel stehen. An solchen Wörtern stockt das Lesen in Klasse 2 oft, obwohl jedes Teil bekannt ist.",
+   "zukunft": "Sachtexte ab Klasse 3 enthalten viele Zusammensetzungen und Wörter mit Vor- und Nachsilben. Die Suche nach Wortbausteinen wird später auch beim Rechtschreiben gebraucht, etwa um einen Wortstamm wiederzufinden.",
+   "struktur": "Jeder Baustein ist selbst ein Wort und besteht aus einer oder mehreren Silben. Der letzte Baustein sagt, was das Ganze ist, die vorderen sagen genauer, was für eines. Manchmal steht zwischen zwei Teilen ein zusätzlicher Laut wie das n.",
+   "zugang": "Ein Wort, das beim kurzen Zeigen nicht zu schaffen ist, wird durch zwei Knicke lesbar. Die Kinder bauen selbst, auch Unsinn wie Zahnschuh, und zeichnen, was sie gebaut haben. An der Skizze wird die Bedeutung strittig und damit prüfbar.",
+   "reduktion": "Gebaut wird nur aus Nomen. Die Begriffe Grundwort und Bestimmungswort fallen nicht, die Kinder sprechen vom letzten Teil, der sagt, was es ist. Das Klebe-n wird gehört und gelegt, eine Regel dazu gibt es nicht, weil es keine einfache gibt.",
+   "methodik": "Zuerst zeigt die Lehrkraft den ganzen Weg an einem Wort, dann bauen die Gruppen mit Karten. Karten lassen sich verschieben und vertauschen, ein Wort auf einem Arbeitsblatt nicht. Die vier Rollen sorgen dafür, dass jedes Kind abwechselnd baut, schreibt, liest und zeichnet, der Tausch am Ende erzwingt genaues Lesen.",
+   "diff": "Alle bauen, knicken und prüfen. Basis setzt zwei Teile zusammen und hat Silbenpunkte auf den Karten als Hilfe, Erweitert baut drei und vier Teile und begründet, was das Wort bedeutet. Liest ein Kind nur den ersten Teil und rät den Rest, klappt die Lehrkraft den Streifen wieder ein.",
+   "schwierig": "Ein Kind liest nur den Anfang und rät „Handschuhfach“: Der Streifen wird Teil für Teil aufgeklappt. Ein Kind hält den ersten Teil für den, der sagt, was es ist: Die Frage „Ist ein Zahnschuh ein Zahn oder ein Schuh?“ klärt es am Bild. Die Gruppe streitet, ob Schuhschrank und Schrankschuh gleich sind: Beide werden gezeichnet."
+  }
+ },
+ "blaetter": []
+}

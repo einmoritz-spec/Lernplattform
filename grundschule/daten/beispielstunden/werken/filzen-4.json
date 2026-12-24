@@ -1,0 +1,692 @@
+{
+ "thema": "werken/filzen",
+ "titel": "Eine Tasche ohne eine einzige Naht",
+ "kurz": "Die Kinder berechnen wegen des Schrumpfens eine größere Trennschablone, filzen darum eine Hülle und prüfen, ob sie zu ihrem Gegenstand passt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Eine nahtlose Filztasche vom Verwendungszweck aus planen, die Schablone berechnen und das Ergebnis prüfen",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-we-5",
+    "t": "einen Arbeitsplan zunächst mit Hilfe, dann weitgehend selbständig ordnen"
+   }
+  },
+  "kinderziel": "Heute filze ich eine Tasche ohne Naht, die genau zu meinem Gegenstand passt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem nahtlosen Etui",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie ein Hohlraum ohne Naht entsteht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Innen lag etwas, das …“",
+     "erw": "mit dem Hinweis, was ohne Trennschablone geschehen wäre"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Maßen des eigenen Gegenstands und der Rechenregel 3 zu 4",
+     "mass": "rechnerisch richtig",
+     "inhalt": "die Größe einer Trennschablone",
+     "op": "bestimmen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "III",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer fertigen Schablone, deren Innenmaß sie zurückrechnen",
+     "erw": "mit zusätzlicher Verschlussklappe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Wolle, Seifenlauge und Trennschablone",
+     "mass": "sorgfältig und in der richtigen Reihenfolge",
+     "inhalt": "eine nahtlose Hülle",
+     "op": "filzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "nach den Schrittkarten mit fertiger Schablone",
+     "erw": "nach den Schrittkarten mit eigener Schablone und Klappe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Passprobe",
+     "mass": "begründet am Gegenstand",
+     "inhalt": "die eigene Zugabe",
+     "op": "beurteilen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „zu eng, passt, zu weit“",
+     "erw": "mit einem neuen Schablonenmaß für einen zweiten Versuch"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo ist die Naht?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt das vorher gefilzte Etui herum: „Findet die Naht.“\nFragt: „Wie ist das Loch hineingekommen? Es wurde nicht genäht und nicht geklebt.“\nZeigt nach den Vermutungen die Trennschablone aus Noppenfolie und schiebt sie in das Etui.\nNennt den Auftrag: „Ihr filzt eine Hülle für etwas, das ihr wirklich braucht. Sie soll passen.“",
+    "kinder": "Tasten und suchen: „Da ist keine.“\nVermuten: „Vielleicht war etwas drin“, „Aufgeschnitten.“\nErklären: „Die Folie lag dazwischen, darum ist die Wolle innen nicht zusammengewachsen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 nahtloses Filzetui mit passender Schablone"
+     }
+    ],
+    "kommentar": "Die fehlende Naht ist ein echtes Rätsel. Die Schablone ist die Lösung, bevor ein Kind selbst filzt."
+   },
+   {
+    "phase": "Planen: Wie groß muss die Schablone sein?",
+    "min": 16,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die Probe: ein Quadrat Wolle von 20 cm, daneben der fertige Filz mit 15 cm.\nFragt: „Was heißt das für eure Tasche?“ und hält die Regel fest: Für je 3 cm Tasche braucht die Schablone 4 cm.\nRechnet das Beispiel vom Blatt gemeinsam: 14 cm lang, 6 cm breit, 3 cm dick.\nGeht herum und prüft vor allem die Maße. Gibt erst bei richtiger Rechnung die Noppenfolie aus.",
+    "kinder": "Messen die Probe nach.\nRechnen mit: Länge 14 plus 1 gleich 15, 15 geteilt durch 3 gleich 5, 5 mal 4 gleich 20.\nMessen den eigenen Gegenstand, rechnen und vergleichen mit dem Partnerkind.\nZeichnen die Schablone auf Noppenfolie und schneiden sie aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Gegenstände zum Auswählen, Lineale, Noppenfolie, wasserfeste Stifte, Scheren, Probestück"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Ohne Zugabe wird die Tasche zu klein. Die Probe macht die Zahl 3 zu 4 glaubhaft, statt sie nur zu behaupten.",
+    "auftrag": [
+     "16 Minuten",
+     "Miss deinen Gegenstand und berechne die Schablone.",
+     "Allein rechnen, mit dem Partnerkind prüfen",
+     "Beispiel auf dem Blatt, Tafelbild",
+     "Fertig, wenn die Schablone ausgeschnitten ist.",
+     "Partnerkind rechnet eine Zahl nach",
+     "Aufgabe 1 und 2 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt den Gegenstand auf die fertige Schablone S (16 mal 12 cm) oder L (20 mal 12 cm), wählt die passende und rechnet zurück, wie lang und breit die Tasche innen wird. Breite und Dicke des Gegenstands dürfen zusammen höchstens 9 cm sein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Berechnet die eigene Schablone und eine Klappe: 6 cm zur Länge der Tasche dazu, dann geteilt durch 3 und mal 4."
+     }
+    ]
+   },
+   {
+    "phase": "Legen: zwei Seiten um die Schablone",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht Seite 1 vor: Schablone auf Noppenfolie, Wolle in zwei dünnen Lagen über Kreuz, rundum 2 cm über den Rand. Mit Gaze bedecken, anfeuchten, leicht andrücken.\nZeigt das Wenden mit der Folie und das Umschlagen der Ränder auf die Schablone.\nLegt dann Seite 2 genauso, die Ränder wieder nach hinten.\nPrüft bei jedem Kind, ob die Schablone ganz verdeckt ist und die Ränder geschlossen sind.",
+    "kinder": "Legen Seite 1, befeuchten und drücken an.\nWenden mit Hilfe des Partnerkindes und schlagen die Ränder um.\nBelegen Seite 2, befeuchten, schlagen wieder um und tasten die Kanten nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten Hohlform"
+     },
+     {
+      "typ": "frei",
+      "name": "Wolle (etwa 25 g je Kind), Gaze, Sprühflaschen mit warmem Seifenwasser, Handtücher, Noppenfolie"
+     }
+    ],
+    "kommentar": "Die Ränder entscheiden über Löcher. Darum wird an jedem Rand kontrolliert, bevor gewalkt wird.",
+    "auftrag": [
+     "22 Minuten",
+     "Belege beide Seiten deiner Schablone mit Wolle.",
+     "Jedes Kind für sich, Wenden zu zweit",
+     "Schrittkarten, Vormachen",
+     "Fertig, wenn keine Folie mehr zu sehen ist.",
+     "Partnerkind tastet alle Ränder ab",
+     "Schritte 1 bis 4 auf den Karten"
+    ]
+   },
+   {
+    "phase": "Walken: aus Wolle wird Filz",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt den Rhythmus vor: 4 Minuten sanft reiben, auch auf den Kanten, dann 16 Minuten in der Folie rollen.\nSagt: „Nach 50 Mal Rollen wendet und dreht ihr die Tasche. Sonst schrumpft sie nur in eine Richtung.“\nPrüft die Fingerprobe und lässt aufschneiden erst, wenn keine Fasern mehr abgehen.\nPrüft nach 10 Minuten bei jedem Kind: Hält die Fläche, wenn man sie anhebt?",
+    "kinder": "Reiben erst sanft, dann kräftig.\nRollen, zählen, drehen und wenden.\nMachen die Fingerprobe an beiden Seiten und an den Kanten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten Hohlform"
+     },
+     {
+      "typ": "frei",
+      "name": "Rundhölzer, warmes Seifenwasser"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Häufiges Drehen verteilt das Schrumpfen gleichmäßig. Das ist der Grund, warum die berechnete Form stimmt.",
+    "auftrag": [
+     "20 Minuten",
+     "Walke deine Tasche fest.",
+     "Jedes Kind für sich, zu zweit beim Zählen",
+     "Schrittkarten, Timer",
+     "Fertig, wenn die Fingerprobe überall gelingt.",
+     "Partnerkind zupft an drei Stellen",
+     "Schritte 5 und 6 auf den Karten"
+    ]
+   },
+   {
+    "phase": "Öffnen, formen, Passprobe",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Schneidet dicht an einer kurzen Kante entlang auf. Dann zieht ihr die Folie heraus.“\nZeigt, wie man mit dem Finger innen reibt, in warmem und kaltem Wasser spült und den Filz über dem Gegenstand im Gefrierbeutel formt.\nBeobachtet die Passprobe und fragt: „Zu eng, passt, zu weit?“",
+    "kinder": "Schneiden die Öffnung, ziehen die Schablone heraus und reiben innen nach.\nSpülen, drücken im Handtuch aus und formen die Tasche über dem eingepackten Gegenstand.\nTragen das Urteil ins Blatt ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Scheren, 2 Eimer je Tischgruppe, Gefrierbeutel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten"
+     }
+    ],
+    "kommentar": "Die Passprobe zeigt sofort, ob die Rechnung stimmte. Der Beutel schützt den Gegenstand vor der Nässe.",
+    "auftrag": [
+     "10 Minuten",
+     "Schneide auf, hole die Folie heraus und probiere die Tasche an.",
+     "Jedes Kind für sich, Partnerkind hält",
+     "Vormachen, Blatt",
+     "Fertig, wenn die Folie draußen ist und das Urteil angekreuzt ist.",
+     "Partnerkind sieht, ob der Gegenstand hineingeht",
+     "Aufgabe 3 und 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreuzt „zu eng“, „passt“ oder „zu weit“ an und sagt dem Partnerkind, woran man das sieht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schneidet die Vorderseite 6 cm tiefer ein, sodass hinten eine Klappe bleibt, und nennt ein neues Maß, falls etwas nicht passt."
+     }
+    ]
+   },
+   {
+    "phase": "Aufräumen",
+    "min": 6,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [],
+    "lehrer": "Verteilt Tischaufgaben: Folie und Gaze ausspülen, Eimer leeren, Boden wischen, Taschen mit Namensschild und Zeitungsfüllung zum Trocknen legen.",
+    "kinder": "Erledigen ihre Aufgabe und stopfen die Tasche locker mit Zeitungspapier aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zeitungspapier, Namensschilder, Lappen"
+     }
+    ],
+    "kommentar": "Gefüllt trocknet die Tasche in der gewünschten Form."
+   },
+   {
+    "phase": "Reflexion: Passt es?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Zielscheibe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Bittet drei Kinder mit unterschiedlichem Ergebnis nach vorn.\nFragt: „Woran lag es? An der Rechnung, am Legen oder am Walken?“\nZielscheibe an der Tafel: „Meine Tasche passt.“ Jedes Kind setzt einen Punkt, Mitte heißt passt genau.\nFragt zum Schluss: „Was würdest du beim nächsten Mal an der Zugabe ändern?“",
+    "kinder": "Zeigen Tasche und Gegenstand.\nSagen: „Zu eng, ich habe nur in eine Richtung gerollt“ oder „Zu weit, ich habe zu kurz gewalkt.“\nSetzen ihren Punkt und antworten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel, Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Wer das Ergebnis auf eine Ursache zurückführt, lernt mehr als beim Lob für die schöne Tasche."
+   }
+  ],
+  "material": "Je Kind: etwa 25 g Wolle zum Filzen, 2 Stücke Noppenfolie (etwa 40 mal 30 cm), Gaze, 2 Handtücher, 1 Rundholz, 1 Gefrierbeutel\nZum Auswählen: kleine Gegenstände bis 14 cm Länge, etwa Lupe, Kamm, Taschentücherpäckchen (keine elektronischen Geräte)\nBasis: je 6 Schablonen S und L\nJe Paar: 1 Sprühflasche, 1 Schere, 1 Lineal, 1 wasserfester Stift\nJe Tischgruppe: 2 Eimer, 1 Lappen\nLehrkraft: Vorführetui mit Schablone, Probestück, Klebepunkte, Namensschilder, Zeitungspapier",
+  "notizen": "Plan B\n– Reicht die Zeit nicht, wird die Passprobe in der nächsten Stunde nachgeholt. Die Zielscheibe entfällt dann.\n– Geht eine Rechnung nicht auf, wird das Innenmaß auf die nächste Dreierzahl aufgerundet, etwa 13 cm auf 15 cm.\n\nErwartete Ergebnisse\n– Beispiel: Gegenstand 14 mal 6 mal 3 cm, Schablone 20 mal 12 cm, Tasche innen etwa 15 mal 9 cm.\n– Urteile „zu eng“ oder „zu weit“ sind normal und werden mit Legen, Walken oder Rechnung erklärt.\n\nSicherheit\n– Wasser nur handwarm, Seife nicht in die Augen, Boden sofort wischen.\n– Beim Aufschneiden die Schere flach und dicht an der Kante führen.\n\nOrganisation\n– Wer früh fertig ist, rollt aus Resten ein Band für die Klappe.",
+  "sachanalyse": "Warum Filz zusammenhält\n– Zum Filzen braucht es Feuchte, Wärme und Reiben, dann lassen sich die Tierfasern nicht mehr lösen [[lwlfilz]]\n– Die natürliche Kräuselung gehört zu den Eigenschaften der Wollfaser [[spkraus]]\n– Filzen ist eine sehr alte Textiltechnik, weil man nur wenige Hilfsmittel braucht [[lwlfilz]]\nSo geht das Nassfilzen\n– Zuerst richtet sich jedes Kind den Platz mit Noppenfolie und Handtuch ein [[oot 34]]\n– Gearbeitet wird mit Seifenlauge, zuerst mit sanftem Kreisen, später immer kräftiger [[oot 34]]\n– Dabei kann man beobachten, wie aus den Fasern eine geschlossene Fläche wird [[oot 34]]\n– Nach dem Filzen wird mit klarem Wasser ausgespült, nach dem Trocknen kann ein Gebrauchsgegenstand entstehen [[oot 34]]\nPlanen und Erproben\n– Techniken werden erst eingeübt und dann in offenen Aufgaben selbst angewendet [[oot 21]]\n– Ein Werkstück wird vorher selbst ausprobiert und die Umsetzung überlegt [[oot 21]]",
+  "lernvoraussetzungen": "Die Kinder kennen das Nassfilzen einer Fläche oder Kugel. Sie messen in Zentimetern, teilen durch 3 und nehmen mal 4. Eine Schablone ausschneiden können sie.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längen auf ganze Zentimeter messen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Wolle nass filzen und die Fingerprobe durchführen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "ein Ergebnis mit dem eigenen Plan vergleichen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Tasche wird so groß wie die Schablone."
+    },
+    {
+     "t": "Ein Loch kann man erst nach dem Filzen hineinschneiden, eine Trennung braucht es vorher nicht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fertige Schablonen in zwei Größen für Kinder, die beim Rechnen viel Hilfe brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Klappe und neues Maß für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Schablone, Zugabe, walken an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Probestück und Etui in Ruhe vorher filzen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Probestück filzen: 20 mal 20 cm belegen und kräftig walken, Zeit notieren. Es müssen 14 bis 16 cm bleiben, sonst die Regel auf Blatt und Tafel anpassen (bei 16 cm heißt sie 4 zu 5). Dauert das Walken viel länger als 20 Minuten, die Passprobe für die nächste Stunde einplanen",
+    "tage": 10
+   },
+   {
+    "t": "Ein nahtloses Etui mit Schablone filzen und trocknen lassen",
+    "tage": 7
+   },
+   {
+    "t": "Nach Seifenallergien und Hautproblemen fragen, Gegenstände von zu Hause nur nach Absprache mitbringen lassen",
+    "tage": 7
+   },
+   {
+    "t": "6 Schablonen S und 6 Schablonen L aus Noppenfolie schneiden, Wolle zu je 25 g abwiegen",
+    "tage": 1
+   },
+   {
+    "t": "Seifenlauge ansetzen und warm in Flaschen füllen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Filztasche ohne Naht\nProbe: 20 cm Wolle werden 15 cm Filz.\nRegel: Für 3 cm Tasche 4 cm Schablone.\nBeispiel: Länge 14 cm + 1 cm = 15 cm. 15 : 3 = 5, 5 mal 4 = 20 cm.\nBreite 6 cm + Dicke 3 cm = 9 cm. 9 : 3 = 3, 3 mal 4 = 12 cm."
+   },
+   {
+    "id": "k2",
+    "name": "Schrittkarten Hohlform",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Schablone auf die Folie",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "2 Seite 1: zwei Lagen, 2 cm Rand",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "3 Anfeuchten, wenden, Rand umschlagen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "4 Seite 2 belegen, Rand umschlagen",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "5 Sanft reiben, auch die Kanten",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "6 Rollen, drehen, Fingerprobe",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "7 Aufschneiden, spülen, formen",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können an einem nahtlosen Etui mit eigenen Worten erklären, wie ein Hohlraum ohne Naht entsteht.",
+   "Die Schülerinnen und Schüler können mit den Maßen des eigenen Gegenstands und der Rechenregel 3 zu 4 rechnerisch richtig die Größe einer Trennschablone bestimmen.",
+   "Die Schülerinnen und Schüler können mit Wolle, Seifenlauge und Trennschablone sorgfältig und in der richtigen Reihenfolge eine nahtlose Hülle filzen.",
+   "Die Schülerinnen und Schüler können bei der Passprobe begründet am Gegenstand die eigene Zugabe beurteilen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Andere Wolle, andere Regel",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Mathekonferenz",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Schreibt an: „Probe mit anderer Wolle: Aus 20 cm wurden 16 cm.“\nFragt: „Gilt unsere Regel noch? Wie groß muss die Schablone für eine 12 cm lange Tasche sein?“\nWer fertig ist: „Was passiert, wenn man mit dieser Wolle die alte Regel benutzt?“",
+   "kinder": "Teilen 20 und 16 durch 4 und finden: Für 4 cm Tasche braucht man 5 cm Schablone.\nRechnen: 12 geteilt durch 4 ist 3, 3 mal 5 ist 15 cm.\nVergleichen mit der alten Regel: 16 cm Schablone ergäben hier eine Tasche von fast 13 cm, also zu groß.",
+   "medien": [],
+   "kommentar": "Die Zahl 3 zu 4 erweist sich als Ergebnis einer Probe und nicht als Naturgesetz. Lohnt sich nach einer zügigen Werkstatt. Wer die Tasche mit der Klassenregel geplant hat, hat das Ziel schon erreicht."
+  },
+  "dida": {
+   "gegenwart": "Hüllen für Brille, Stifte oder Taschentücher benutzen Kinder dieser Klasse täglich und merken schnell, ob etwas zu eng oder zu weit ist. Nahtlose Filzhausschuhe oder Filzhüte haben manche schon angefasst, ohne sich zu fragen, wie der Hohlraum entsteht.",
+   "zukunft": "Vom Verwendungszweck ausgehen, ein Schwindmaß aus einer Probe ableiten und das Ergebnis am Zweck prüfen ist das Muster technischen Planens. Es kehrt beim Schnittmuster mit Nahtzugabe und bei Holzarbeiten mit Zugaben zum Schleifen wieder.",
+   "struktur": "Die Schablone verhindert, dass die beiden Lagen innen zusammenfilzen. Die Ränder verbinden sich dagegen, weil die Wolle dort umgeschlagen aufeinanderliegt. Weil alles schrumpft, hängt die Schablonengröße von der Zielgröße und vom Schwindmaß der verwendeten Wolle ab.",
+   "exemplar": "Die nahtlose Hülle steht für Hohlformen wie Hut, Schuh oder Puppenkopf, die alle mit einer Trennlage gefilzt werden können. Die Berechnung der Zugabe steht für jede Herstellung, bei der sich ein Werkstoff beim Verarbeiten verändert.",
+   "zugang": "Ein Etui ohne Naht, in dem sich nichts zusammenfügen ließ, verlangt nach einer Erklärung. Das Probestück mit 20 und 15 Zentimetern liegt daneben und macht das Schrumpfen messbar, bevor gerechnet wird. Der eigene Gegenstand gibt der Zahl einen Sinn.",
+   "reduktion": "Die Regel 3 zu 4 gilt nur für die erprobte Wolle und wird als Ergebnis der Probe eingeführt, nicht als Prozentrechnung. Die Dicke wird vereinfacht zur Breite addiert. Das ist für flache kleine Gegenstände genau genug, weil Filz sich beim Formen noch etwas anpassen lässt.",
+   "methodik": "Geplant wird vor dem Legen, weil sich eine zu kleine Tasche nach dem Walken nicht mehr vergrößern lässt. Die Rechnung wird zu zweit geprüft, bevor Folie zugeschnitten wird. Vorgemacht wird nur das Heikle, also Wenden und Umschlagen. Die Passprobe folgt sofort, damit Rechnung und Ergebnis noch zusammen im Kopf sind.",
+   "diff": "Alle legen, walken, öffnen und beurteilen ihre Tasche. Basis wählt zwischen zwei fertigen Schablonen und rechnet das Innenmaß zurück. Erweitert berechnet die eigene Schablone mit Klappe. Die Lehrkraft entscheidet in der Planung nach der ersten Rechnung: Stimmt das Teilen durch 3 nicht, arbeitet das Kind mit S oder L weiter.",
+   "schwierig": "Die Schablone wird so groß wie der Gegenstand geschnitten: Probestück daneben halten und fragen, was beim Walken geschieht. Am Rand bleibt ein Loch: vor dem Walken eine dünne Flocke über die Kante legen. Innen ist etwas zusammengewachsen: sofort nach dem Öffnen mit dem Finger trennen und innen reiben."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Filztasche planen",
+   "s": {
+    "titel": "Meine Tasche ohne Naht",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Unsere Probe",
+     "text": "Aus 20 cm wurden beim Filzen 15 cm. Für je 3 cm Tasche braucht die Schablone 4 cm.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Miss deinen Gegenstand. Beispiel: 14 cm lang, 6 cm breit, 3 cm dick.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Gegenstand",
+       "lang",
+       "breit",
+       "dick"
+      ],
+      [
+       "Beispiel",
+       "14 cm",
+       "6 cm",
+       "3 cm"
+      ],
+      [
+       "meiner",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Berechne die Schablone. Länge: 1 cm dazu. Breite: Dicke dazu. Runde auf eine Dreierzahl auf.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Maß",
+       "Tasche innen",
+       "geteilt durch 3",
+       "mal 4: Schablone"
+      ],
+      [
+       "Länge (Beispiel)",
+       "15 cm",
+       "5",
+       "20 cm"
+      ],
+      [
+       "Breite (Beispiel)",
+       "9 cm",
+       "3",
+       "12 cm"
+      ],
+      [
+       "meine Länge",
+       "",
+       "",
+       ""
+      ],
+      [
+       "meine Breite",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Fertige Schablone S (16 mal 12 cm) oder L (20 mal 12 cm)? Rechne zurück: geteilt durch 4, mal 3. So lang und breit wird die Tasche innen:",
+     "loesung": "S: 12 cm lang, 9 cm breit. L: 15 cm lang, 9 cm breit.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mit Klappe: Länge der Tasche plus 6 cm, dann rechnen wie oben.",
+     "loesung": "Beispiel: 15 + 6 = 21 cm. 21 : 3 = 7, 7 mal 4 = 28 cm.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Skizziere deine Schablone und schreibe beide Maße an die Seiten.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 20,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Passprobe. Kreise ein: Meine Tasche ist: zu eng / passt / zu weit.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was würdest du beim nächsten Mal an der Schablone ändern? Begründe.",
+     "loesung": "Zum Beispiel: Die Tasche war zu eng. Ich mache die Schablone 4 cm breiter, weil der Gegenstand dick ist.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "So gut ist meine Tasche gelungen:",
+     "art": "sterne",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

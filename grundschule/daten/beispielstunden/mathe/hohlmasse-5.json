@@ -1,0 +1,659 @@
+{
+ "thema": "mathe/hohlmasse",
+ "titel": "Punsch für 24: Reicht ein Topf?",
+ "kurz": "Die Kinder rechnen aus, wie viel Früchtepunsch die Klasse braucht, mischen ihn mit dem Messbecher und prüfen den Rest.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Den Bedarf an Zutaten für die ganze Klasse in Litern und Millilitern berechnen und die Menge mit dem Messbecher abmessen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-13",
+    "t": "mit Größen in Sach- und Problemaufgaben rechnen"
+   }
+  },
+  "amk": [
+   "Mathematisch modellieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute planen wir Punsch für alle und prüfen, ob unsere Rechnung stimmt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Becherkarten oder einer Rechnung",
+     "mass": "richtig",
+     "inhalt": "die Punschmenge für 24 Gläser zu 250 ml in Litern",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er 24 Becherkarten legt und je vier zu einem Liter bündelt",
+     "erw": "indem er die Menge für 30 Gläser zu 200 ml vergleicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Punschplan",
+     "mass": "schrittweise",
+     "inhalt": "das Rezept für 1 Liter auf 6 Liter",
+     "op": "hochrechnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bündeln von je zwei halben Litern zu einem Liter",
+     "erw": "mit dem Umrechnen für eine andere Gästezahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Messbecher",
+     "mass": "genau",
+     "inhalt": "500 ml Tee und je 250 ml Saft",
+     "op": "abmessen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Marke, die die Lehrkraft am Messbecher zeigt",
+     "erw": "mit dem Ablesen auf Augenhöhe und dem Prüfen des Nachbarn"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Rest im Topf und in den Packungen",
+     "mass": "mit einem Grund",
+     "inhalt": "den Punschplan",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren",
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Es hat gereicht, weil …“",
+     "erw": "mit zwei möglichen Ursachen für Abweichungen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Reicht ein Topf?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt den 5-l-Topf, eine leere 1-l-Flasche voll Wasser und ein 250-ml-Glas hin. Sagt: „Am Freitag trinken alle 24 Kinder ein Glas Punsch.“\nFragt: „Reicht dieser Topf?“ Sammelt Daumen: ja, nein, weiß nicht.\nLässt ein Kind die Flasche in Gläser gießen, ein anderes zählt mit.\nSchreibt an: 1 l = 1000 ml = 4 Gläser zu 250 ml.\nFragt: „Was brauchen wir noch, um den Topf zu entscheiden?“",
+    "kinder": "Schätzen mit dem Daumen.\nGießen und zählen: vier volle Gläser.\nSagen: „Wir müssen wissen, wie viel Punsch das für alle ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 leerer 5-l-Topf, 1 Flasche mit 1 l Wasser, 4 Gläser mit Marke bei 250 ml"
+     }
+    ],
+    "kommentar": "Vier Gläser aus einer Flasche geben ein Maß, mit dem die Kinder danach rechnen. Die Frage nach dem Topf bleibt bis zur Rechnung offen."
+   },
+   {
+    "phase": "Wie viel für 24?",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe den Punschplan, Teil A und die Frage mit dem Topf.\nLegt für die Gruppen, die es brauchen, die Becherkarten bereit.\nGeht herum: „Wie viele Liter sind acht Gläser? Und vierundzwanzig?“\nSammelt zwei verschiedene Wege an der Tafel, etwa 24 : 4 und 6 · 4 Gläser.\nHält die Entscheidung fest: 6 l passen nicht in den 5-l-Topf. Stellt den 10-l-Topf dazu.",
+    "kinder": "Rechnen oder legen allein, vergleichen dann in der Gruppe.\nFüllen die Tabelle und beantworten die Topffrage.\nErklären: „Vier Gläser sind ein Liter, also sind 24 Gläser 6 Liter.“\nStellen fest: „Der kleine Topf läuft über.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Becherkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "1 großer Topf mit 10 l"
+     }
+    ],
+    "kommentar": "Die Kinder bündeln zu Vierergruppen. So wird aus einer Zahl von 24 Gläsern eine überschaubare Literzahl, und die Topffrage bekommt eine Antwort.",
+    "auftrag": [
+     "15 Minuten",
+     "Rechnet aus, wie viel Punsch 24 Gläser sind.",
+     "Erst allein, dann in der Vierergruppe",
+     "Becherkarten",
+     "Fertig, wenn die Tabelle voll und die Topffrage beantwortet ist.",
+     "Zwei Wege an der Tafel",
+     "Teil A und Topffrage"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt 24 Becherkarten in Vierergruppen und zählt die Gruppen ab, dann Tabelle ausfüllen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet ohne Karten und beginnt schon mit der Frage zu den 30 Gästen unten auf dem Blatt."
+     }
+    ]
+   },
+   {
+    "phase": "Rezept hochrechnen",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt das Rezept für 1 Liter an die Tafel. Fragt: „Was heißt das für 6 Liter?“\nLässt die Paare Teile B und C rechnen.\nHilft bei 6 · 250 ml: „Wie viele Viertelliter sind 1 Liter? Was bleibt übrig?“\nVergleicht: „Warum kaufen wir 2 Packungen, obwohl wir nur 1 l 500 ml brauchen?“",
+    "kinder": "Rechnen 6 · 500 ml = 3 l Tee und 6 · 250 ml = 1 l 500 ml je Saft.\nPrüfen: 3 l + 1 l 500 ml + 1 l 500 ml = 6 l.\nTragen 2 Packungen und 500 ml Rest ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Liter und Milliliter getrennt zu schreiben hält die Zahlen im bekannten Raum. Die Probe in der Zeile „zusammen“ zeigt Fehler sofort.",
+    "auftrag": [
+     "17 Minuten",
+     "Rechnet das Rezept auf 6 Liter hoch und schreibt den Einkaufszettel.",
+     "Zu zweit",
+     "Rezept an der Tafel, Becherkarten",
+     "Fertig, wenn die Zeile „zusammen“ 6 l ergibt.",
+     "Partnerpaar vergleicht",
+     "Teile B und C"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Liter oder Milliliter",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft Mengen: „500 ml“, „1 Liter“, „250 ml“, „1000 ml“. Bei genau 1 l strecken sich alle, sonst gehen sie in die Hocke.",
+    "kinder": "Strecken oder hocken und erklären bei 1000 ml: „Das ist auch 1 Liter.“",
+    "medien": [],
+    "kommentar": "Kurzes Umrechnen im Körper vor dem Abmessen."
+   },
+   {
+    "phase": "Punsch mischen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Alle waschen die Hände. Richtet zwei Safttheken ein. Je drei Gruppen teilen sich eine.\nJede Gruppe misst genau 1 l: 500 ml Tee, 250 ml Apfelsaft, 250 ml Orangensaft, und kippt ihn in den 10-l-Topf.\nGibt den wartenden Gruppen den Auftrag: „Zu Hause habt ihr einen Familienkrug mit 2 Litern. Schreibt das Rezept dafür auf.“\nSchaut beim Ablesen zu: „Wo sind deine Augen?“",
+    "kinder": "Lesen am Messbecher auf Augenhöhe ab, zwei Kinder prüfen mit.\nTeilen: eine Person misst Tee, eine Apfelsaft, eine Orangensaft, eine prüft.\nRechnen beim Warten das Rezept für 2 l: 1 l Tee, 500 ml Apfelsaft, 500 ml Orangensaft.\nRühren im Topf um.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rezeptkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Messbecher, Tee in Kannen, Saftpackungen, 10-l-Topf, Schöpfkelle"
+     }
+    ],
+    "kommentar": "Jede Gruppe misst einen ganzen Liter selbst. Beim Warten wird das Rezept noch einmal in eine andere Menge übertragen, statt nur abgeschrieben.",
+    "auftrag": [
+     "18 Minuten",
+     "Messt eure Zutaten ab und kippt sie in den Topf.",
+     "In der Vierergruppe an der Safttheke",
+     "Marke am Messbecher",
+     "Fertig, wenn euer Liter im Topf und das Rezept für 2 l aufgeschrieben ist.",
+     "Ein zweites Kind liest mit",
+     "Punsch mischen"
+    ]
+   },
+   {
+    "phase": "Ausschenken und prüfen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Richtet drei Ausschenkstellen mit je einem Messbecher ein. Je 8 Kinder holen ein Glas mit 250 ml.\nFüllt für jede Stelle eine Kanne aus dem Topf und gießt Reste zurück. Hält 1 l kalten Tee als Nachschub bereit, falls das letzte Glas nicht voll wird.\nSchaut nach dem letzten Glas in den Topf und in die Packungen. Fragt: „Ist alles so wie geplant?“\nNotiert: Rest im Topf, Rest Apfelsaft, Rest Orangensaft.\nLädt zum Trinken ein.",
+    "kinder": "Schenken sich mit dem Messbecher ein, die nächsten prüfen die Marke.\nSehen nach: In den Packungen sind etwa 500 ml übrig.\nBeschreiben: „Im Topf ist ein wenig übrig“ oder „Es hat nicht ganz gereicht“.\nTrinken gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Gläser mit Marke, 3 Messbecher, Wischtücher"
+     }
+    ],
+    "kommentar": "Die Rechnung trifft auf die Wirklichkeit. Ein kleiner Rest oder ein fehlendes Glas sind der Anlass, über Messfehler zu sprechen.",
+    "auftrag": [
+     "18 Minuten",
+     "Schenkt genau 250 ml aus und seht nach, was bleibt.",
+     "An drei Ausschenkstellen",
+     "Marke am Messbecher",
+     "Fertig, wenn jedes Kind ein Glas hat.",
+     "Topf und Packungen ansehen",
+     "Ausschenken"
+    ]
+   },
+   {
+    "phase": "Reflexion: Hat unser Plan gestimmt?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Was war wie berechnet, was nicht?“\nFragt weiter: „Warum kann ein Liter aus dem Messbecher etwas mehr oder weniger sein?“\nZeigt die 30-Gäste-Aufgabe: „Wer hat gerechnet? Was ist herausgekommen?“\nZielscheibe: „Ich kann ein Rezept für viele planen.“",
+    "kinder": "Nennen Ursachen: verschüttet, schief abgelesen, Glas nicht genau voll.\nErklären: „30 kleine Gläser zu 200 ml sind auch 6 Liter.“\nSetzen einen Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder trennen Rechenfehler von Messfehlern. Die Gästefrage zeigt, dass Glasgröße und Gästezahl zusammen die Menge bestimmen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Punsch für die Parallelklasse",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Fragt: „Die Parallelklasse hat 20 Kinder. Jedes trinkt ein Glas mit 250 ml. Wie viel Punsch ist das? Wie viel Tee und Saft?“",
+   "kinder": "Rechnen 20 Gläser = 5 l, also 2 l 500 ml Tee, 1 l 250 ml Apfelsaft und 1 l 250 ml Orangensaft. Prüfen: Das passt in den 5-l-Topf, er ist dann randvoll.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Heft"
+    }
+   ],
+   "kommentar": "Die neue Zahl verlangt den ganzen Weg noch einmal und führt zur Frage, ob der kleine Topf jetzt genügt. Lohnt sich bei schnellem Ausschenken."
+  },
+  "material": "Zutaten: 4 l kalter Früchtetee (3 l für den Punsch, 1 l Nachschub), 2 Packungen Apfelsaft und 2 Packungen Orangensaft zu je 1 l\nGeräte: 1 Topf mit 5 l (leer), 1 Topf mit 10 l, 9 Messbecher mit 250-ml-Marken (6 zum Mischen, 3 zum Ausschenken), 1 Schöpfkelle, 3 Kannen für den Tee, 3 Kannen zum Ausschenken\nGläser: 24 Becher mit Marke bei 250 ml, 4 Gläser für den Einstieg, 1 Flasche mit 1 l Wasser\nHygiene: Seife, Handtücher, saubere Tücher, 6 Tabletts",
+  "notizen": "Plan B\n– Ohne Küche: Punsch durch gefärbtes Wasser ersetzen, das Rechnen bleibt.\n– Zeit knapp: nur ein Mischgang mit 3 Gruppen zu je 2 l.\nErwartete Ergebnisse\n– 24 Gläser zu 250 ml sind 6 l. Tee 3 l, Apfelsaft und Orangensaft je 1 l 500 ml, je 2 Packungen, 500 ml Rest je Saft. 30 Gläser zu 200 ml sind 6 l.\nSicherheit und Hygiene\n– Nur kaltes Getränk. Hände waschen, saubere Becher, keine angebrochenen Packungen. Allergien und Unverträglichkeiten vorher erfragen, Wasser als Ersatz anbieten.",
+  "sachanalyse": "Einheiten und Teile\n– Liter und Milliliter sind die Einheiten für Hohlmaße, ein Liter hat 1000 Milliliter [[ptbsi]]\n– Ein Viertelliter sind 250 ml, ein halber Liter 500 ml [[pkddomhohl pkddomhohl:1]]\n– Eine Maßeinheit in feinere Einheiten zerlegen zu können gehört zum Umgang mit Größen [[pkdwmessen]]\nMessen und Prüfen\n– Messen heißt, eine Einheit immer wieder zu nutzen und bei Bedarf zur kleineren zu wechseln [[pkepkmk]]\n– Beim Ablesen am Messbecher wird auf Milliliter gerundet, jede Messung ist ungenau [[pkepkmk]]\n– Trichterförmige Messbecher haben keine gleichmäßige Skala [[pkepkgv]]\nRechnen mit Vorstellung\n– Umgewandelte Größen sollen an Vorstellungen auf Plausibilität geprüft werden [[pkdwrechnen]]\n– Wie viele gefüllte Becher in einen Messbecher passen, klärt ein Versuch [[pkdkdsexp pkdkdsexp:1]]",
+  "lernvoraussetzungen": "Die Kinder kennen Liter und Milliliter aus dem Alltag, rechnen sicher mit Malaufgaben bis 100 und addieren glatte Zahlen bis 1000. Ablesen am Messbecher ist bekannt oder wird an der Marke gezeigt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "wissen, dass 1 l aus 1000 ml besteht",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Malaufgaben wie 6 · 4 sicher lösen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einen Messbecher gerade hinstellen und auf Augenhöhe ablesen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben teilen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "6 mal 250 ml ergibt 1500 und das ist mehr, als man sich vorstellen kann."
+    },
+    {
+     "t": "Zwei Packungen sind zu viel, weil nur 1 l 500 ml gebraucht werden."
+    },
+    {
+     "t": "Die Rechnung stimmt immer genau mit dem Messen überein."
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Becherkarten zum Bündeln für Gruppen, die noch zählen"
+    },
+    {
+     "art": "diff",
+     "t": "Gästeaufgabe mit anderer Glasgröße für schnelle Paare"
+    },
+    {
+     "art": "material",
+     "t": "Messbecher mit deutlicher Marke bei 250 und 500 ml"
+    },
+    {
+     "art": "sprache",
+     "t": "Die Wörter Liter, Milliliter, Viertelliter, Packung an die Tafel"
+    },
+    {
+     "art": "orga",
+     "t": "Tee kochen und kühlen, Allergien erfragen"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern nach Allergien und Unverträglichkeiten fragen, Einkauf klären",
+    "tage": 7
+   },
+   {
+    "t": "Früchtetee kochen (4 l), abkühlen lassen und kühl stellen",
+    "tage": 1
+   },
+   {
+    "t": "24 Becher mit dem Messbecher bei 250 ml markieren, 4 Gläser ebenso",
+    "tage": 1
+   },
+   {
+    "t": "Karten und Punschplan drucken",
+    "tage": 1
+   },
+   {
+    "t": "Safttheken und Ausschenkstellen aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Becherkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Glas 250 ml",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rezeptkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Früchtepunsch für 1 l: 500 ml kalter Tee, 250 ml Apfelsaft, 250 ml Orangensaft. Umrühren.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Punschplanung steht für jedes Rezept, das für mehr Menschen umgerechnet wird: Kuchen, Obstsalat, Teig. Immer wird eine kleine Menge so oft genommen, wie die Personenzahl es verlangt, und am Ende in Packungsgrößen übersetzt.",
+   "gegenwart": "Kinder dieser Klasse erleben Feste, für die Getränke gekauft werden, und hören Sätze wie „Zwei Flaschen reichen nicht“. Die Rechnung dahinter machen meist Erwachsene. Hier entscheiden sie selbst, welcher Topf und wie viele Packungen nötig sind.",
+   "zukunft": "Das Vervielfachen von Mengen führt zur Zuordnung Menge zu Personen, die in Klasse 4 in Tabellen und Sachaufgaben wiederkommt. Das Zusammenfassen von 250 ml zu Litern legt die Brüche bei Größen an.",
+   "struktur": "Drei Größen hängen zusammen: Anzahl der Gläser, Glasgröße und Gesamtmenge. Verändert sich eine, ändert sich die Menge, außer die beiden anderen gleichen es aus. Die Einzelmengen der Zutaten wachsen mit demselben Faktor, sonst schmeckt der Punsch anders.",
+   "zugang": "Ein zu kleiner Topf macht die Rechnung nötig: Ohne sie weiß niemand, ob er überläuft. Die vier Gläser aus der Flasche bieten ein Bild, an dem jedes Kind weiterzählen kann.",
+   "reduktion": "Alle Zutaten sind glatte Vielfache von 250 ml, und Mengen über 1 l werden in Liter und Milliliter geschrieben. Kommazahlen und Brüche als Zeichen fehlen. Preise kommen nicht vor, damit die Größe Volumen im Mittelpunkt bleibt.",
+   "methodik": "Zuerst rechnen, dann messen, dann ausschenken: Jeder Schritt prüft den vorigen. Die Kinder mischen je einen Liter, damit alle messen und der Topf am Ende zeigt, ob sechs Liter herauskommen. Die Ausschenkstellen verkürzen das Warten gegenüber einer einzigen Kelle.",
+   "diff": "Alle planen, messen und schenken aus. Basis: Becherkarten zum Bündeln, Marke am Messbecher. Erweitert: Gäste mit 200-ml-Gläsern und die Frage, was sich ändert. Die Lehrkraft entscheidet beim Rechnen: Wer ohne Karten zählt und dabei steckenbleibt, bekommt sie.",
+   "schwierig": "Beim 6 · 250 ml rechnen manche 1250: mit Vierergruppen aus Gläsern nachlegen. Die Packungszahl wird abgerundet: fragen, was bei nur einer Packung fehlt. Am Ende fehlt ein Glas: nicht Fehler suchen, sondern Verschütten und schiefes Ablesen als Ursachen besprechen."
+  },
+  "ziele": [
+   "Der Schüler kann mit Becherkarten oder einer Rechnung richtig die Punschmenge für 24 Gläser zu 250 ml in Litern bestimmen.",
+   "Der Schüler kann auf dem Punschplan schrittweise das Rezept für 1 Liter auf 6 Liter hochrechnen.",
+   "Der Schüler kann mit dem Messbecher genau 500 ml Tee und je 250 ml Saft abmessen.",
+   "Der Schüler kann am Rest im Topf und in den Packungen mit einem Grund den Punschplan beurteilen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Punschplan",
+   "s": {
+    "titel": "Unser Punschplan",
+    "klasse": "3",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "text": "**A** 1 Liter sind 1000 ml. Ein Glas fasst 250 ml. Fülle die Lücken.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Gläser",
+       "4",
+       "8",
+       "12",
+       "24"
+      ],
+      [
+       "Liter",
+       "[1 l]",
+       "[2 l]",
+       "[3 l]",
+       "[6 l]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": true,
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "**B** Rechnet das Rezept hoch. Schreibt Liter und Milliliter.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Zutat",
+       "für 1 l",
+       "für 6 l"
+      ],
+      [
+       "kalter Früchtetee",
+       "500 ml",
+       "[3 l]"
+      ],
+      [
+       "Apfelsaft",
+       "250 ml",
+       "[1 l 500 ml]"
+      ],
+      [
+       "Orangensaft",
+       "250 ml",
+       "[1 l 500 ml]"
+      ],
+      [
+       "zusammen",
+       "[1 l]",
+       "[6 l]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "**C** Einkaufszettel: Saft gibt es in 1-l-Packungen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Saft",
+       "Packungen",
+       "bleibt übrig"
+      ],
+      [
+       "Apfelsaft",
+       "[2]",
+       "[500 ml]"
+      ],
+      [
+       "Orangensaft",
+       "[2]",
+       "[500 ml]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Reicht ein 5-l-Topf für 6 l Punsch? Begründe.",
+     "loesung": "Nein, 6 l sind 1 l mehr als 5 l.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "30 Gäste bekommen Gläser mit 200 ml. Braucht ihr mehr Punsch als für 24 Kinder? Rechne.",
+     "loesung": "5 Gläser sind 1 l, 30 Gläser sind 6 l: gleich viel.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

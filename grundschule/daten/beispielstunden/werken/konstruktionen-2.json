@@ -146,15 +146,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Erzählt die Parkplatz-Geschichte (Text in den Notizen).\nSagt: „Stellt euch hin. Dein Körper ist der Pfosten, dein Arm ist die Stange. Schranke zu! Schranke auf!“\nFragt: „Was hat sich bewegt? Was stand still? Wo ist die Stelle, an der es sich dreht?“\nNennt das Ziel: „Ihr baut eine Schranke. Der Pfosten steht fest, der Arm geht auf und zu.“",
+    "lehrer": "Erzählt die Parkplatzgeschichte (Karte „Text zum Vorlesen“).\nSagt: „Stellt euch hin. Dein Körper ist der Pfosten, dein Arm ist die Stange. Schranke zu! Schranke auf!“\nFragt: „Was hat sich bewegt? Was stand still? Wo ist die Stelle, an der es sich dreht?“\nNennt das Ziel: „Ihr baut eine Schranke. Der Pfosten steht fest, der Arm geht auf und zu.“",
     "kinder": "Hören zu.\nHalten den Arm waagerecht und heben ihn langsam, die Beine bleiben stehen.\nZeigen auf Arm, Körper und Schulter: „Der Arm bewegt sich, ich stehe still, an der Schulter dreht es.“",
     "medien": [
      {
       "typ": "frei",
       "name": "Bild oder Skizze einer Schranke an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Text zum Vorlesen"
      }
     ],
-    "kommentar": "Die eigene Bewegung trennt drei Dinge, die später gebaut werden: festes Teil, bewegliches Teil und Drehstelle."
+    "kommentar": "Am eigenen Körper spüren die Kinder festes Teil, bewegliches Teil und Drehstelle, bevor ein Bauteil auf dem Tisch liegt. Die Geschichte gibt dem Modell einen Zweck."
    },
    {
     "phase": "Probieren: eine Schraube oder zwei?",
@@ -170,15 +175,25 @@
     "tz": [
      2
     ],
-    "lehrer": "Macht langsam vor: Schraube durch zwei Leisten, Mutter mit den Fingern andrehen, dann hält eine Hand mit dem Schlüssel die Mutter, die andere dreht die Schraube rechts herum.\nAuftrag: „Erst nur eine Schraube. Drückt an einem Ende. Dann eine zweite dazu und wieder drücken.“\nFragt: „Was macht die obere Leiste jetzt? Und jetzt?“\nHält zwei Sätze an der Tafel fest: „Eine Schraube: dreht sich. Zwei Schrauben: sitzt fest.“",
-    "kinder": "Verbinden zu zweit zwei Leisten mit einer Schraube, drücken und beobachten.\nTauschen die Aufgaben: Schlüssel und Schraubendreher.\nSetzen die zweite Schraube in das nächste Lochpaar und drücken wieder.\nSagen: „Mit einer dreht sie sich, mit zwei nicht mehr.“\nSchnelle Paare legen die Leisten über Kreuz und prüfen, ob eine Schraube dann auch Drehen erlaubt.",
+    "lehrer": "Macht langsam vor: Schraube durch zwei Leisten, Mutter mit den Fingern andrehen, dann hält eine Hand mit dem Schlüssel die Mutter, die andere dreht die Schraube rechts herum.\nAuftrag: „Erst nur eine Schraube. Drückt an einem Ende. Dann eine zweite dazu und wieder drücken.“\nFragt: „Was macht die obere Leiste jetzt? Und jetzt?“\nHeftet an die Tafel zu jeder Zahl die passende Bildkarte.",
+    "kinder": "Verbinden zu zweit zwei Leisten mit einer Schraube, drücken und beobachten.\nTauschen die Aufgaben: Schlüssel und Schraubendreher.\nSetzen die zweite Schraube in das nächste Lochpaar und drücken wieder.\nSagen: „Mit einer dreht sie sich, mit zwei nicht mehr.“",
     "medien": [
      {
       "typ": "frei",
       "name": "je Paar 2 Lochleisten, 2 Schrauben, 2 Muttern, Schraubendreher, 2 Schlüssel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten dreht sich, sitzt fest"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Derselbe Bau wird einmal verändert, deshalb ist die Ursache eindeutig: die Zahl der Schrauben.",
+    "kommentar": "Nur die Zahl der Schrauben ändert sich, alles andere bleibt gleich. So können auch Erstklässler die Ursache für das Drehen benennen.",
     "auftrag": [
      "12 Minuten",
      "Verbindet zwei Leisten erst mit einer, dann mit zwei Schrauben und drückt.",
@@ -187,6 +202,16 @@
      "Fertig, wenn ihr beide Male gedrückt habt.",
      "Zeigt der Nachbargruppe: dreht sich oder sitzt fest.",
      "Probe mit zwei Leisten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Verbinden mit größeren Teilen und zeigen nach jeder Probe auf die Bildkarte „dreht sich“ oder „sitzt fest“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legen die Leisten danach über Kreuz, vermuten erst und prüfen dann, ob eine Schraube auch so das Drehen erlaubt."
+     }
     ]
    },
    {
@@ -202,12 +227,17 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt die fertige Muster-Schranke und die Bildfolge 1 bis 4.\nFragt vorab: „Wo braucht ihr zwei Schrauben? Wo nur eine?“\nHilft beim Ansetzen und fragt: „Soll dieses Teil wackeln oder stehen?“\nErinnert beim Arm: „Nur so fest, dass du ihn noch mit einem Finger heben kannst.“",
-    "kinder": "Zeigen auf die Stellen am Muster: unten zwei, am Arm eine.\nBauen nach der Bildfolge: Winkel auf die Platte, Pfosten an den Winkel, Arm an den Pfosten, Bauklötze als Auflage unter das lange Ende.\nWechseln bei jedem Bild, wer schraubt und wer hält.\nPrüfen: Der Pfosten steht, der Arm geht auf und zu.\nSchnelle Paare beginnen das Gegengewicht.",
+    "lehrer": "Zeigt die fertige Muster-Schranke und heftet die Bildkarten 1 bis 4 an.\nFragt vorab: „Wo braucht ihr zwei Schrauben? Wo nur eine?“\nLässt die Probe-Schrauben lösen: Die kurze Leiste wird Pfosten, die lange wird Arm.\nHilft beim Ansetzen und fragt: „Soll dieses Teil wackeln oder stehen?“\nErinnert beim Arm: „Nur so fest, dass du ihn noch mit einem Finger heben kannst.“",
+    "kinder": "Zeigen auf die Stellen am Muster: unten zwei, am Arm eine.\nBauen nach den Bildern: Winkel auf die Platte, Pfosten an den Winkel, Arm an den Pfosten, Klötze unter das lange Ende.\nWechseln bei jedem Bild, wer schraubt und wer hält.\nPrüfen: Der Pfosten steht, der Arm geht auf und zu.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar Baukastenteile laut Material, Bildfolge 1 bis 4, Muster-Schranke"
+      "name": "je Paar Baukastenteile laut Material, Muster-Schranke"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bauschritte 1 bis 4"
      },
      {
       "typ": "werkz",
@@ -215,7 +245,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Jede Verschraubung bekommt eine Aufgabe: Unten soll nichts nachgeben, oben soll sich etwas drehen. So wird die Probe von vorhin angewendet.",
+    "kommentar": "Die Bildfolge ersetzt das Lesen, das Muster beantwortet Rückfragen. Die Frage vorab holt die Probe von eben in den Bau: unten soll nichts nachgeben, oben soll sich etwas drehen.",
     "auftrag": [
      "22 Minuten",
      "Baut die Schranke nach den Bildern 1 bis 4.",
@@ -224,6 +254,16 @@
      "Fertig, wenn der Pfosten fest steht und der Arm sich heben lässt.",
      "Drücktest am Pfosten, Heben mit einem Finger.",
      "Schranke aus dem Baukasten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Der Winkel sitzt schon auf der Platte. Das Paar setzt Pfosten und Arm mit großen Teilen an und zeigt auf der Bildkarte, wo es gerade ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut alles selbst und drückt danach Knete an das kurze Ende, bis sich der Arm leichter heben lässt. Fällt das lange Ende nicht mehr zurück, ist es zu viel."
+     }
     ]
    },
    {
@@ -241,19 +281,20 @@
     "tz": [
      4
     ],
-    "lehrer": "Malt bei jedem Paar einen Strich über die Mutter am Arm und die Leiste.\nSagt: „Hebt zehnmal. Zählt laut mit. Schaut dann auf den Strich.“\nFragt: „Lässt sich die Mutter mit den Fingern drehen? Was passiert, wenn das Auto jeden Tag kommt?“\nMacht das Kontern groß vor: zweite Mutter aufdrehen, untere mit einem Schlüssel festhalten, obere mit dem zweiten fest dagegen drehen.\nPrüft bei jedem Paar mit den Fingern.",
+    "lehrer": "Malt bei jedem Paar einen Strich über die Mutter am Arm und die Leiste.\nSagt: „Hebt zehnmal. Zählt laut mit. Schaut dann auf den Strich.“\nFragt: „Lässt sich die Mutter mit den Fingern drehen? Was passiert, wenn jeden Tag viele Autos kommen?“\nMacht das Kontern groß vor: zweite Mutter aufdrehen, untere mit einem Schlüssel festhalten, obere mit dem zweiten fest dagegen drehen.\nPrüft bei jedem Paar mit den Fingern.",
     "kinder": "Heben den Arm zehnmal und vergleichen den Strich.\nDrehen mit den Fingern an der Mutter und berichten: „Sie lässt sich drehen.“\nDrehen die zweite Mutter auf und kontern zu zweit: Ein Kind hält, ein Kind dreht.\nPrüfen noch einmal: Der Arm dreht sich, die Muttern lassen sich mit den Fingern nicht bewegen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar eine zweite Mutter und 2 Schlüssel"
+      "name": "je Paar eine zweite Mutter und 2 Schlüssel, ein wasserfester Stift"
      },
      {
-      "typ": "frei",
-      "name": "ein wasserfester Stift"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bildkarte 5"
      }
     ],
-    "kommentar": "Erst die lockere Mutter schafft den Bedarf für die Kontermutter. Die Fingerprobe zeigt auch dann ein Ergebnis, wenn sich nach zehnmal Heben noch nichts gelöst hat.",
+    "kommentar": "Die lose sitzende Mutter schafft zuerst den Bedarf. Die Fingerprobe zeigt ein Ergebnis auch dann, wenn sich nach zehnmal Heben noch nichts gelöst hat.",
     "auftrag": [
      "12 Minuten",
      "Hebt zehnmal, prüft die Mutter und sichert sie mit einer zweiten.",
@@ -262,6 +303,16 @@
      "Fertig, wenn der Arm sich dreht und beide Muttern fest aneinander sitzen.",
      "Fingerprobe an der Mutter, dann noch dreimal heben.",
      "Schranke kontern"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Kind hält mit dem Schlüssel die untere Mutter, die Lehrkraft führt beim ersten Mal die Hand. Das Partnerkind dreht die obere Mutter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Kontert selbst und erklärt dem Partnerkind, was ohne die zweite Mutter passieren kann."
+     }
     ]
    },
    {
@@ -280,7 +331,7 @@
      1,
      5
     ],
-    "lehrer": "Stellt je zwei Paare zusammen: „Zeigt eure Schranke. Das andere Paar fährt mit einem Finger-Auto durch.“\nAuftrag: „Zeigt: Das steht fest. Das bewegt sich. Darum habe ich hier zwei Schrauben, hier eine.“\nFragt in die Runde: „Was wäre, wenn der Arm zwei Schrauben hätte?“",
+    "lehrer": "Stellt je zwei Paare zusammen: „Zeigt eure Schranke. Das andere Paar fährt mit einem Finger-Auto durch.“\nAuftrag: „Zeigt: Das steht fest. Das bewegt sich. Darum habe ich hier zwei Schrauben, hier eine.“\nBietet den Satzanfang an: „Hier nehme ich zwei Schrauben, weil …“\nFragt in die Runde: „Was wäre, wenn der Arm zwei Schrauben hätte?“",
     "kinder": "Stellen ihre Schranke dem anderen Paar vor und zeigen die Stellen.\nLassen das Finger-Auto erst durch, wenn die Schranke offen ist.\nAntworten: „Dann bleibt sie zu und das Auto kommt nicht durch.“",
     "medien": [
      {
@@ -288,7 +339,7 @@
       "name": "die Schranken der Kinder"
      }
     ],
-    "kommentar": "Beim Zeigen am eigenen Bau begründen auch Erstklässler. Die Was-wäre-wenn-Frage verlangt, die Regel im Kopf anzuwenden."
+    "kommentar": "Am eigenen Bau zeigen und begründen fällt leichter als über ein Bild zu sprechen. Die Was-wäre-wenn-Frage verlangt, die Regel im Kopf auf eine Änderung anzuwenden."
    },
    {
     "phase": "Reflexion",
@@ -310,14 +361,19 @@
      {
       "typ": "frei",
       "name": "Schere, Zimmertür, drei Smiley-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Alltagsbeispiele lösen die Einsicht vom Baukasten. Die Smileys zeigen, wem die Regel noch unsicher ist."
+    "kommentar": "Schere und Tür drehen sich um eine Stelle wie der Arm der Schranke. Die Smileys zeigen der Lehrkraft, wem die Regel noch unsicher ist."
    }
   ],
-  "material": "Je Paar: 1 Lochplatte als Boden, 1 Winkel mit je zwei Löchern pro Seite, 1 Lochleiste als Pfosten (etwa 5 Löcher), 1 lange Lochleiste als Arm (etwa 9 Löcher)\nJe Paar: 5 Schrauben, 6 Muttern, 1 Schraubendreher, 2 Maulschlüssel, 1 Schale, einige Bauklötze als Auflage (die Probe-Leisten werden danach Pfosten und Arm)\nBildkarten je Paar: 1 Winkel mit zwei Schrauben auf der Platte, 2 Pfosten mit zwei Schrauben am Winkel, 3 Arm mit einer Schraube am zweiten Loch von hinten, 4 Klötze unter dem langen Ende, 5 zweite Mutter und zwei Schlüssel\nFür die Lehrkraft: Muster-Schranke, wasserfester Stift, Schere, drei Smiley-Karten, Bildkarten „dreht sich“ und „sitzt fest“\nBasis: große Bauteile, Winkel schon auf der Platte. Erweitert: eine walnussgroße Kugel Knete als Gegengewicht\nTimer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Um eine Schraube kann sich ein Teil drehen, mit zwei Schrauben sitzt es fest. Die zweite Mutter hält das Gelenk.\n– Streben und Dreieck sind eine andere Stunde.\n\nText zum Vorlesen: Der Parkplatz\n– „Herr Yilmaz passt auf den Parkplatz am Zoo auf. Jedes Auto soll erst halten. Aber Herr Yilmaz kann nicht den ganzen Tag den Arm ausstrecken. Er braucht eine Stange, die für ihn auf und zu geht. Wer baut ihm eine Schranke?“\n\nTafelbild\n– Eine Schraube: dreht sich.\n– Zwei Schrauben: sitzt fest.\n– Zwei Muttern gegeneinander: bleibt gesichert.\n\nAblauf beim Umbau\n– Nach der Probe beide Schrauben lösen. Die kurze Leiste wird Pfosten, die lange wird Arm.\n\nDifferenzierung\n– Basis: große Bauteile, vormontierter Winkel, Bildkarten, Zeigen statt Erklären.\n– Erweitert: Knete an das kurze Ende drücken, bis sich der Arm leichter heben lässt. Fällt das lange Ende nicht mehr von selbst zurück, ist es zu viel.\n– Wer früher fertig ist, malt ein Schild für die Schranke oder hilft mit Worten beim Nachbarpaar, ohne dessen Werkzeug zu nehmen.\n– Bei ungerader Kinderzahl bildet sich eine Dreiergruppe: halten, schrauben, Bild lesen.\n\nVorher ausprobieren\n– Die Muster-Schranke mit genau diesem Baukasten bauen.\n– Der Arm darf beim Öffnen weder Platte noch Winkel berühren.\n– Die Schraube am Arm ist lang genug für zwei Leisten und zwei Muttern.\n– Die Knetkugel haftet am kurzen Ende und berührt beim Öffnen nichts.\n– Nach dem Kontern dreht sich der Arm noch. Sonst die erste Mutter etwas lockerer stellen.\n– Hat der Winkel nur ein Loch pro Seite, zwei Winkel nebeneinander verwenden und je Paar mehr Schrauben bereitlegen.\n\nSicherheit\n– Kleinteile bleiben in der Schale und kommen nie in den Mund.\n– Der Schraubendreher liegt, wenn er nicht gebraucht wird. Beim Schrauben liegt die Platte auf dem Tisch, keine Hand unter der Spitze.\n– Finger nicht zwischen Arm und Pfosten halten.\n\nWenn die Zeit knapp wird\n– Winkel für alle vormontieren und in der Parkplatz-Schau nur zwei Schranken zeigen.",
-  "sachanalyse": "Gelenke: starr oder beweglich\n– Starre und bewegliche Gelenkverbindungen entstehen durch Schrauben und Kontern [[lpwe26 17]]\n– Eine bewegliche Gelenkverbindung wird durch eine Kontermutter gesichert [[lpwe10 18]]\n– Bei der Einlochverschraubung verbindet eine Schraube zwei Bauteile. Sie wird mit der Zweilochverschraubung durch Belastung verglichen [[lpwe10 19]]\nKonstruieren\n– Beim Konstruieren wird ein technisches Problem gelöst, und es entsteht ein funktionsfähiges Modell eines einfachen Gebrauchsgegenstandes [[swk 5]]\n– Eine technische Erkundung beobachtet ein Objekt aus der Lebenswirklichkeit genau und analysiert es, zum Beispiel eine Anlage oder ein Bauwerk [[swk 6]]\nUnterstützen\n– Bei feinmotorischen Schwierigkeiten eignen sich Baukästen mit größeren Bauteilen [[swk 18]]\n– Bildkarten zu den Handlungsschritten oder zum Endprodukt helfen beim räumlichen Vorstellen [[swk 18]]\n– Spielgeräte auf Spielplätzen enthalten viele technische Elemente, die sich untersuchen und im Modell nachbauen lassen [[swk 10]]",
+  "material": "Je Paar (12 Paare): 1 Lochplatte, 1 Winkel mit je 2 Löchern pro Seite, 1 Lochleiste als Pfosten (etwa 5 Löcher), 1 Lochleiste als Arm (etwa 9 Löcher), 5 Schrauben, 6 Muttern, 1 Schraubendreher, 2 Maulschlüssel, 1 Schale, einige Bauklötze\nBasis: große Bauteile. Erweitert: je 1 walnussgroße Kugel Knete\nLehrkraft: Muster-Schranke, wasserfester Stift, Schere, 3 Smiley-Karten, Timer",
+  "notizen": "Erwartete Ergebnisse\n– Eine Schraube: Die Leiste dreht sich. Zwei Schrauben: Sie sitzt fest.\n– Nach dem Kontern dreht sich der Arm, die Muttern lassen sich mit den Fingern nicht bewegen.\n\nPlan B\n– Dreht sich der Arm nach dem Kontern nicht: beide Muttern lösen, die erste etwas lockerer stellen, neu kontern.\n– Wird die Zeit knapp: Winkel für alle vormontieren, in der Parkplatz-Schau nur zwei Schranken zeigen.\n\nSicherheit\n– Kleinteile bleiben in der Schale und kommen nie in den Mund.\n– Schraubendreher liegen, wenn sie nicht gebraucht werden. Die Platte liegt beim Schrauben auf dem Tisch, keine Hand unter der Spitze.\n– Finger nicht zwischen Arm und Pfosten halten.\n\nOrganisation\n– Bei ungerader Zahl eine Dreiergruppe: halten, schrauben, Bild zeigen.\n– Wer früher fertig ist, malt ein Schild für die Schranke.",
+  "sachanalyse": "Gelenke: starr oder beweglich\n– Starre und bewegliche Gelenkverbindungen entstehen durch Schrauben und Kontern [[lpwe26 17]]\n– Eine bewegliche Gelenkverbindung wird durch eine Kontermutter gesichert [[lpwe10 18]]\n– Bei der Einlochverschraubung verbindet eine Schraube zwei Bauteile. Sie wird mit der Zweilochverschraubung durch Belastung verglichen [[lpwe10 19]]\nMontieren\n– Gebaut wird nach einem Modell oder Bild und in einer eingehaltenen Montagefolge [[lpwe26 17]]\n– Nach der Montage wird das Modell an den Anforderungen getestet und bei Bedarf korrigiert [[lpwe10 19]]\n– Ein Schraubendreher muss zur Schraube passen und wird beim Ansetzen gleichmäßig angedrückt und gedreht [[lihhwz]]\nKonstruieren und unterstützen\n– Beim Konstruieren wird ein technisches Problem gelöst, und es entsteht ein funktionsfähiges Modell eines einfachen Gebrauchsgegenstandes [[swk 5]]\n– Bei feinmotorischen Schwierigkeiten eignen sich Baukästen mit größeren Bauteilen [[swk 18]]\n– Bildkarten zu den Handlungsschritten oder zum Endprodukt helfen beim räumlichen Vorstellen [[swk 18]]",
   "lernvoraussetzungen": "Die Kinder haben Baukastenteile schon in der Hand gehabt und können eine Schraube mit etwas Hilfe andrehen. Sie können nach Bildern arbeiten und sich mit einem Partnerkind abwechseln.",
   "lv": {
    "vw": [
@@ -384,7 +440,137 @@
    "Die Schülerinnen und Schüler können nach der Bildfolge zu zweit funktionsfähig eine Schranke mit festem Pfosten und beweglichem Arm montieren.",
    "Die Schülerinnen und Schüler können mit zwei Schraubenschlüsseln fingerfest ein gesichertes Gelenk mit einer zweiten Mutter herstellen.",
    "Die Schülerinnen und Schüler können am eigenen Modell mit einem Weil-Satz begründen, warum an einer Stelle zwei Schrauben und an der anderen nur eine sitzen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Text zum Vorlesen",
+    "art": "text",
+    "text": "Herr Yilmaz passt auf den Parkplatz am Zoo auf.\nJedes Auto soll erst halten.\nAber Herr Yilmaz kann nicht den ganzen Tag den Arm ausstrecken.\nEr braucht eine Stange, die für ihn auf und zu geht.\nWer baut ihm eine Schranke?"
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten dreht sich, sitzt fest",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "dreht sich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='36' width='52' height='10' fill='white'/><path d='M14 52L48 22' stroke-width='10'/><circle cx='28' cy='41' r='4' fill='white'/><path d='M40 8q16 4 16 22M56 30l-7-5M56 30l5-8'/></svg>"
+     },
+     {
+      "v": "sitzt fest",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='24' width='56' height='18' fill='white'/><circle cx='20' cy='33' r='5' fill='black'/><circle cx='44' cy='33' r='5' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bauschritte 1 bis 5",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 64 56' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='2' y='50' width='60' height='6' fill='#bbb'/><path d='M20 49V18M20 47h30' stroke-width='7'/><circle cx='32' cy='50' r='3' fill='white'/><circle cx='44' cy='50' r='3' fill='white'/></svg>"
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 64 56' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='2' y='50' width='60' height='6' fill='#bbb'/><path d='M16 50V36M16 48h14' stroke-width='5'/><rect x='13' y='10' width='6' height='40' fill='white'/><circle cx='16' cy='40' r='1.5' fill='black'/><circle cx='16' cy='46' r='1.5' fill='black'/></svg>"
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 64 56' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='2' y='50' width='60' height='6' fill='#bbb'/><path d='M16 50V36M16 48h14' stroke-width='5'/><rect x='13' y='10' width='6' height='40' fill='white'/><circle cx='16' cy='40' r='1.5' fill='black'/><circle cx='16' cy='46' r='1.5' fill='black'/><rect x='6' y='13' width='56' height='6' fill='white'/><circle cx='16' cy='16' r='4' fill='black'/></svg>"
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 64 56' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='2' y='50' width='60' height='6' fill='#bbb'/><path d='M16 50V36M16 48h14' stroke-width='5'/><rect x='13' y='10' width='6' height='40' fill='white'/><circle cx='16' cy='40' r='1.5' fill='black'/><circle cx='16' cy='46' r='1.5' fill='black'/><rect x='6' y='13' width='56' height='6' fill='white'/><circle cx='16' cy='16' r='4' fill='black'/><rect x='50' y='35' width='11' height='15' fill='white'/><rect x='50' y='19' width='11' height='16' fill='white'/></svg>"
+     },
+     {
+      "v": "5",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 64 56' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='28' y='8' width='8' height='50' fill='#bbb'/><rect x='18' y='26' width='28' height='11' fill='white'/><rect x='18' y='13' width='28' height='11' fill='white'/><rect x='10' y='38' width='44' height='10' fill='white'/><path d='M50 10q10 6 4 14M54 24l-6-2M54 24l2-7'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Schranke\n\n1 Schraube:   dreht sich\n2 Schrauben:   sitzt fest\n2 Muttern gegeneinander:   bleibt gesichert\n\n(Die Bildkarten daneben heften.)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo dreht es im Klassenraum?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "im Schulhaus",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    1,
+    5
+   ],
+   "lehrer": "Sagt: „Sucht zu zweit etwas, das sich um eine Stelle dreht. Zeigt mit dem Finger auf diese Stelle. Was daran steht fest?“\nRuft nach drei Minuten drei Paare auf.",
+   "kinder": "Suchen Fenstergriff, Schranktür, Zirkel oder Schere.\nZeigen die Drehstelle und das feste Teil: „Der Rahmen steht, der Griff dreht sich.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Gegenstände im Raum"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Schranken früh fertig sind. Die Kinder übertragen die Begriffe fest, beweglich und Drehstelle vom Modell auf Dinge, die nicht als Schranke aussehen."
+  },
+  "vorher": [
+   {
+    "t": "Muster-Schranke mit genau diesem Baukasten bauen: Der Arm darf beim Öffnen weder Platte noch Winkel berühren",
+    "tage": 7
+   },
+   {
+    "t": "Prüfen, ob die Schraube am Arm lang genug für zwei Leisten und zwei Muttern ist und ob sich der Arm nach dem Kontern noch dreht. Sonst die erste Mutter etwas lockerer stellen",
+    "tage": 7
+   },
+   {
+    "t": "Hat der Winkel nur ein Loch je Seite, zwei Winkel nebeneinander vorsehen und mehr Schrauben bereitlegen",
+    "tage": 7
+   },
+   {
+    "t": "Ausprobieren, ob die Knetkugel am kurzen Ende haftet und beim Öffnen nichts berührt",
+    "tage": 2
+   },
+   {
+    "t": "Teile je Paar in Schalen abzählen, Winkel für die Basis auf die Platten schrauben",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "An der Schranke steckt beides in einem Modell: eine Verbindung, die nichts nachgeben soll, und eine, die sich bewegen muss. Die Zahl der Schrauben entscheidet darüber. Dieselbe Entscheidung stellt sich bei Schere, Klapphocker und Wippe.",
+   "gegenwart": "Erstklässler gehen an Schranken am Parkplatz oder Bahnübergang vorbei und öffnen täglich Türen und Scheren. Sie bewegen Dinge, die sich um eine Stelle drehen, ohne diese Stelle zu benennen. Die Stunde gibt ihr einen Namen und lässt sie selbst bauen.",
+   "zukunft": "In Klasse 2 lagern die Kinder Räder auf einer Achse und sichern sie durch Kontern, in Klasse 4 sichern sie bewegliche Teile an Fördermodellen. Die Unterscheidung von starr und beweglich und das Gegeneinanderdrehen zweier Muttern sind dafür die Grundlage.",
+   "struktur": "Ein Gelenk braucht genau eine Drehachse: Eine Schraube erlaubt das Drehen, eine zweite an anderer Stelle hebt es auf. Die Bewegung selbst lockert aber die Mutter, deshalb gehört zum Gelenk die Sicherung. Pfosten, Arm und Auflage hängen so zusammen, dass nur der Arm seine Lage ändern darf.",
+   "zugang": "Die Kinder spielen die Schranke erst selbst und erleben Körper, Arm und Schulter als festes Teil, bewegliches Teil und Drehstelle. Fragwürdig wird die Sache an den zwei Leisten: Dasselbe Material verhält sich je nach Schraubenzahl verschieden. Die lose Mutter wirft die zweite Frage auf.",
+   "reduktion": "Ausgewählt sind eine starre Verbindung mit zwei Schrauben, ein Gelenk mit einer Schraube und das Kontern. Streben, Gegengewicht als Gesetz und das Wort Drehmoment bleiben weg, die Knete ist nur ein Probieren für Schnelle. „Eine Schraube dreht sich“ gilt für Teile, die nicht anderswo anliegen, und so ist das Modell gebaut.",
+   "methodik": "Die Reihenfolge führt vom Körper über die Probe mit zwei Leisten zum Bau, damit beim Bauen schon bekannt ist, wofür jede Schraube steht. Bildkarten statt Anleitungstext erlauben Selbstständigkeit ohne Lesen. Gearbeitet wird zu zweit, weil eine Hand hält und eine dreht und so beide Kinder ständig gebraucht werden.",
+   "diff": "Alle prüfen eine und zwei Schrauben, bauen eine Schranke und sichern das Gelenk. Basis hat große Teile und den fertig montierten Winkel und zeigt statt zu erklären. Erweitert probiert die Leisten über Kreuz und ein Gegengewicht. Die Lehrkraft gibt Basis-Hilfe, wenn ein Kind Schraube und Mutter nach zwei Versuchen nicht ansetzen kann.",
+   "schwierig": "Die Mutter am Arm wird so fest gezogen, dass nichts mehr dreht: mit einem Finger heben lassen und ein Stück lösen. Beim Kontern drehen beide Schlüssel in dieselbe Richtung: die Hände führen und „eine hält, eine dreht“ sagen. Manche halten mehr Schrauben für besser: am Arm eine zweite einsetzen lassen und zeigen, was dann geschieht."
+  }
  },
  "blaetter": []
 }

@@ -1,0 +1,562 @@
+{
+ "thema": "sachunterricht/amphibien",
+ "titel": "Rraa, ärr, uuh: Unser Froschkonzert am Klassenteich",
+ "kurz": "Die Kinder unterscheiden drei Rufe mit den Ohren, ahmen sie in Teichgruppen nach und führen nach gelegten Bildkarten ein Konzert auf.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Tierarten der Umgebung an ihren Rufen unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene Tier- und Pflanzenarten der Schul- oder Wohnumgebung unterscheiden"
+   }
+  },
+  "kinderziel": "Heute hören wir genau hin, wer am Teich ruft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Hören mit geschlossenen Augen",
+     "mass": "passend",
+     "inhalt": "die Rufe von Laubfrosch, Kreuzkröte und Gelbbauchunke mit ihrer Körperbewegung",
+     "op": "anzeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei sehr verschiedenen Rufen, Laubfrosch und Unke",
+     "erw": "mit allen drei Rufen in wechselnder Folge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Foto der Tiere",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die Männchen rufen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Er ruft, damit …“",
+     "erw": "mit dem Zusatz, womit der Laubfrosch so laut wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in seiner Teichgruppe nach den Zeichen des Dirigentenkindes",
+     "mass": "genau",
+     "inhalt": "den Ruf des eigenen Tieres leise, laut oder gar nicht",
+     "op": "nachahmen"
+    },
+    "th": [
+     "sach",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Rufen oder Spielen auf die Zeichen des Dirigentenkindes",
+     "erw": "als Dirigentenkind, das die Zeichen selbst gibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit kleinen Hörkarten",
+     "mass": "richtig",
+     "inhalt": "die gehörte Folge der Rufe",
+     "op": "nachlegen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Rufen hintereinander",
+     "erw": "mit der Zugabe als drittem Ruf"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Augen zu: Wer ruft da?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt leise: „Es ist Abend am Teich. Macht die Augen zu und hört.“\nRuft oder spielt dreimal: „rraa rraa rra“, sehr laut. Zeigt danach dazu: Arme weit auseinander für laut.\nRuft „ärr ärr ärr“, rätschend. Zeigt: Handflächen aneinander reiben für rau.\nRuft „uuh … uuh … uuh“, weich wie ein Lied. Zeigt: sich sanft hin und her wiegen.\nMischt die Rufe. Die Kinder antworten nur mit der Bewegung, Augen bleiben zu.",
+    "kinder": "Schließen die Augen und hören.\nProbieren jede Bewegung mit.\nZeigen bei jedem Ruf die passende Bewegung, ohne zu sprechen.\nFlüstern zum Schluss, wer da rufen könnte: „Ein Frosch“, „Eine Kröte“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rufe und Bewegungen"
+     },
+     {
+      "typ": "frei",
+      "name": "Aufnahmen der Rufe, falls vorhanden"
+     }
+    ],
+    "kommentar": "Die Kinder begegnen den drei Rufen zuerst nur mit dem Ohr. Eine feste Bewegung je Ruf macht sichtbar, wer unterscheidet, ohne dass ein Kind lesen oder einen Namen wissen muss."
+   },
+   {
+    "phase": "Drei Tiere stellen sich vor",
+    "min": 9,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt die drei großen Tierkarten nacheinander in die Mitte, nennt die Namen Laubfrosch, Kreuzkröte, Gelbbauchunke und ruft dazu den Ruf. Sagt: „Kurz heißt sie Unke.“\nZeigt beim Laubfrosch auf die Kehle: „Hier bläst er eine große Schallblase auf. Darum ist er der Lauteste.“ Macht mit beiden Händen eine Kugel unter dem Kinn.\nFragt: „Wozu ruft ein Frosch den ganzen Abend so laut?“ Lässt kurz zu zweit flüstern.\nLöst auf: „Die Männchen rufen. Sie wollen Weibchen anlocken.“\nSpielt Blitzraten: ruft, die Kinder zeigen auf das Bild und machen die Bewegung.",
+    "kinder": "Schauen die Bilder an und sprechen die Namen nach.\nFormen die Schallblase mit den Händen unter dem Kinn.\nVermuten zu zweit: „Damit die anderen ihn hören“, „Weil er Hunger hat“.\nWiederholen: „Er ruft, damit ein Weibchen kommt.“\nZeigen auf das passende Bild.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "große Tierkarten"
+     }
+    ],
+    "kommentar": "Erst nach dem Hören kommen Bild und Name dazu, so hängt jeder Name an einem Klang. Die Frage nach dem Wozu gibt dem Rufen einen Sinn, den die Kinder später beim Konzert mitdenken."
+   },
+   {
+    "phase": "Teichgruppen üben ihren Ruf",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt drei Gruppen zu 8 Kindern ein und hängt jedem Kind sein Tierzeichen um. Jede Gruppe hat eine eigene Ecke.\nMacht die vier Zeichen vor: Hand tief heißt leise, Hand hoch heißt laut, Faust heißt still, offene Hand heißt wieder los.\nVerteilt je Gruppe 4 Instrumente: Kreuzkröten Guiro, Laubfrösche Klanghölzer, Unken Glockenspiel. Nach 4 Minuten wird innerhalb der Gruppe getauscht.\nGeht von Ecke zu Ecke, ruft mit und fragt: „Klingt ihr rau, laut oder weich?“",
+    "kinder": "Gehen mit ihrem Zeichen in die Ecke.\nÜben die vier Zeichen gemeinsam.\nVier Kinder rufen, vier spielen leise dazu, dann tauschen sie. Jedes Kind darf einmal Dirigentenkind sein, wenn die Zeit reicht.\nProbieren leise, laut und still, bis alle zugleich aufhören.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Umhängezeichen"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Guiros, 4 Paar Klanghölzer, 4 Glockenspiele"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke"
+     }
+    ],
+    "kommentar": "Nachahmen verlangt genaues Hinhören auf Rauheit, Lautstärke und Klang. Die Hälfte jeder Gruppe spielt, die Hälfte ruft, so hat jedes Kind zu tun und die Stimmen werden geschont.",
+    "auftrag": [
+     "9 Minuten, Klangzeichen",
+     "Übt den Ruf eures Tieres und folgt der Hand: leise, laut, still.",
+     "Teichgruppe mit 8 Kindern",
+     "Tierbild in der Ecke, die vier Handzeichen",
+     "Fertig, wenn die ganze Gruppe bei der Faust sofort still ist.",
+     "Die Lehrkraft hört kurz in jeder Ecke zu.",
+     "Ruf der eigenen Tiergruppe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ruft oder spielt das Instrument, wenn das Dirigentenkind das Zeichen gibt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ist Dirigentenkind und wählt selbst, in welcher Folge die Zeichen kommen."
+     }
+    ]
+   },
+   {
+    "phase": "Hörkarten und Froschkonzert",
+    "min": 12,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar die drei Hörkarten. Ruft zwei Tiere nacheinander, die Paare legen sie von links nach rechts.\nRuft dann eine Zugabe: „Wer mag, legt den dritten Ruf dazu.“\nHängt nach jeder Folge die großen Karten als Lösung an die Tafel. Vier Folgen.\nLegt mit den Kindern das Konzert: kleine Karte heißt leise, große heißt laut, Stillekarte heißt Pause.\nBittet ein Kind als Dirigent, mit dem Zeigestock von Karte zu Karte zu gehen. Spielt zweimal, mit zwei Dirigentenkindern.",
+    "kinder": "Hören mit geschlossenen Augen, öffnen sie und legen die Karten.\nVergleichen mit der Tafel und verbessern.\nWählen Konzertkarten aus und sagen: „Jetzt die Unke, ganz leise.“\nRufen und spielen, wenn ihre Karte dran ist, und schweigen bei der Stillekarte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Hörkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Konzertkarten laut"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Konzertkarten leise"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Hörfolgen"
+     },
+     {
+      "typ": "frei",
+      "name": "Zeigestock und Instrumente"
+     }
+    ],
+    "kommentar": "Die gelegte Folge ist eine einfache Klangschrift: Die Kinder halten fest, was sie hören, und spielen nach Zeichen. Die stille Karte übt Selbststeuerung und lässt die anderen Rufe deutlich hervortreten.",
+    "auftrag": [
+     "5 Minuten Hörkarten, 7 Minuten Konzert",
+     "Erst hören, dann legen. Die erste Karte liegt links.",
+     "Zu zweit, dann alle zusammen",
+     "Vorgemachte Folge, Bewegungen vom Anfang",
+     "Fertig, wenn die Karten liegen und nach der letzten Konzertkarte.",
+     "Die großen Karten an der Tafel zeigen die richtige Folge.",
+     "Gelegte Rufe und ein Froschkonzert"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die ersten zwei Rufe jeder Folge."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt auch die Zugabe als dritten Ruf dazu."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Ruft noch einmal einen Ruf und fragt: „Wer war das? Woran habt ihr ihn erkannt?“\nFragt: „Warum rufen die Männchen?“\nErzählt: „Draußen hören wir zu und schauen von Weitem, zum Beispiel mit dem Fernglas. Wir fangen keine Frösche, Kröten oder Unken. Sie sind geschützt.“\nLässt mit dem Daumen zeigen: „Ich kann einen Ruf erkennen.“ Schließt mit einer ganz stillen Minute und einem letzten leisen „uuh“.",
+    "kinder": "Nennen Tier und Merkmal: „Die Kreuzkröte, die klingt kratzig.“\nAntworten: „Damit ein Weibchen kommt.“\nSagen, wie sie sich am Teich verhalten: „leise sein“, „nicht anfassen“.\nZeigen den Daumen und lauschen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "große Tierkarten"
+     }
+    ],
+    "kommentar": "Die Kinder benennen, woran sie unterscheiden, und nicht nur, dass sie es können. Die Regel für draußen folgt aus dem Gehörten: Man kann Tiere erleben, ohne sie anzufassen."
+   }
+  ],
+  "material": "24 Umhängezeichen, 12 Sätze Hörkarten, Konzertkarten groß und klein, Magnete\n4 Guiros, 4 Paar Klanghölzer, 4 Glockenspiele oder Klangstäbe\nZeigestock\nAufnahmen der Rufe, falls vorhanden",
+  "notizen": "Plan B\n– Zeit knapp: nur drei Hörfolgen legen und das Konzert einmal spielen.\n– Keine Instrumente: Die Teichgruppen rufen nur mit der Stimme und klatschen leise dazu.\nErwartetes Ergebnis\n– Die Kinder ordnen die drei Rufe den Bildern zu und sagen: Er ruft, damit ein Weibchen kommt.\nSicherheit\n– Niemand ruft oder klappert einem anderen Kind ins Ohr. Bei der Faust ist sofort Ruhe.\n– Kinder mit Hörgerät oder Geräuschempfindlichkeit sitzen am Rand und dürfen Gehörschutz tragen.\n– Die Umhängezeichen dürfen sich bei Zug lösen.\nOrganisation\n– Die Schallblase sitzt an der Kehle: Hände unter das Kinn, nicht dicke Backen.",
+  "sachanalyse": "Die Rufe\n– Bei Fröschen und Kröten rufen die Männchen, um Weibchen anzulocken, manche mit Schallblasen [[tpw 124–129]]\n– Der Laubfrosch hat eine große Schallblase an der Kehle und ruft von allen heimischen Amphibien am lautesten, etwa „rraa rraa rra“ [[tpw 124–129]]\n– Die Kreuzkröte ruft laut rätschend „ärr ärr ärr“, oft ist sie kilometerweit zu hören [[tpw 124–129]]\n– Die Gelbbauchunke ruft melodisch „uuh uuh uuh“ [[tpw 124–129]]\n– Nicht alle rufen gleich: Vom Moorfrosch ist ein dumpfes „ueg ueg“ beschrieben, der Grasfrosch hat keine Schallblasen [[tpw 124–129]]\nDie Tiere des Konzerts\n– Die Gelbbauchunke ist nur 3 bis 5 cm klein, unten gelb und schwarz [[tpw 120–129]]\n– Laubfrösche haben Haftscheiben an Fingern und Zehen und können klettern [[tpw 120–129]]\n– Kröten wie die Kreuzkröte sind kräftig und haben eine warzige Haut [[tpw 120–129]]\nHören mit Abstand\n– Rufe können vorgespielt und den Tieren zugeordnet werden [[tpw 124–129]]\n– Zur Laichzeit lassen sich rufende Männchen mit Abstand beobachten, das Fernglas zeigt die Schallblasen [[tpw 51]]\n– Frösche, Kröten und Unken stehen wie alle heimischen Amphibien unter Naturschutz [[tpw 48]] [[tpw 120–129]]",
+  "lernvoraussetzungen": "Die Kinder kennen Frösche meist aus Bilderbüchern und Tierlauten im Spiel. Dass Frösche, Kröten und Unken verschieden rufen, ist den meisten neu. Sie können einen Sitzkreis bilden, Handzeichen folgen und einfache Instrumente spielen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "leise sein, zuhören und auf ein Zeichen still werden",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "laut und leise sowie einfache Klänge unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Karten in einer Reihe von links nach rechts legen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Frösche und Kröten machen „quak“."
+    },
+    {
+     "t": "Beim Zuhören zählt nur laut oder leise, der Klang wird nicht beachtet."
+    },
+    {
+     "t": "Frösche rufen, weil sie Hunger haben oder Angst."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis beginnt mit den zwei am deutlichsten verschiedenen Rufen",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert hört Folgen aus drei Rufen und dirigiert",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter laut, leise, rau, weich und still mit Bewegung einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Fotos drucken, Karten schneiden und Instrumente bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Hören mit geschlossenen Augen passend die Rufe von Laubfrosch, Kreuzkröte und Gelbbauchunke mit ihrer Körperbewegung anzeigen.",
+   "Der Schüler kann am Foto der Tiere mit eigenen Worten erklären, warum die Männchen rufen.",
+   "Der Schüler kann in seiner Teichgruppe nach den Zeichen des Dirigentenkindes genau den Ruf des eigenen Tieres leise, laut oder gar nicht nachahmen.",
+   "Der Schüler kann mit kleinen Hörkarten richtig die gehörte Folge der Rufe nachlegen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Umhängezeichen für die Teichgruppen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Laubfrosch",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/europaeischer-laubfrosch.webp",
+      "n": 8
+     },
+     {
+      "v": "Kreuzkröte",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/kreuzkroete.webp",
+      "n": 8
+     },
+     {
+      "v": "Unke",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/gelbbauchunke.webp",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Hörkarten für die Paare",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Laubfrosch",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/europaeischer-laubfrosch.webp"
+     },
+     {
+      "v": "Kreuzkröte",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/kreuzkroete.webp"
+     },
+     {
+      "v": "Unke",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/gelbbauchunke.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Konzertkarten laut (groß)",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Laubfrosch",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/europaeischer-laubfrosch.webp",
+      "n": 2
+     },
+     {
+      "v": "Kreuzkröte",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/kreuzkroete.webp",
+      "n": 2
+     },
+     {
+      "v": "Unke",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/gelbbauchunke.webp",
+      "n": 2
+     },
+     {
+      "v": "Still",
+      "r": "",
+      "bild": "zeichen:leise",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Konzertkarten leise (klein)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Laubfrosch",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/europaeischer-laubfrosch.webp",
+      "n": 2
+     },
+     {
+      "v": "Kreuzkröte",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/kreuzkroete.webp",
+      "n": 2
+     },
+     {
+      "v": "Unke",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/gelbbauchunke.webp",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Die drei Rufe und Bewegungen",
+    "art": "text",
+    "text": "Laubfrosch: „rraa rraa rra“, kurz hintereinander, am lautesten. Bewegung: Arme weit auseinander.\nKreuzkröte: „ärr ärr ärr“, rätschend, hinten im Hals. Bewegung: Handflächen aneinander reiben.\nGelbbauchunke: „uuh … uuh … uuh“, weich, mit Pausen. Bewegung: sanft hin und her wiegen."
+   },
+   {
+    "id": "k6",
+    "name": "Hörfolgen und Konzertbeispiel",
+    "art": "text",
+    "text": "Hörfolgen (erst zwei Rufe, dann die Zugabe für Erweitert)\n1: Laubfrosch, Unke. Zugabe: Kreuzkröte.\n2: Unke, Kreuzkröte. Zugabe: Laubfrosch.\n3: Kreuzkröte, Laubfrosch. Zugabe: Unke.\n4: Unke, Laubfrosch. Zugabe: Kreuzkröte.\n\nKonzert, Beispiel (leise = kleine Karte, laut = große Karte)\nUnke leise, Unke leise, Kreuzkröte laut, Still, Laubfrosch leise, Laubfrosch laut, Kreuzkröte leise, Unke laut, Still, Laubfrosch laut.\nJede Karte bedeutet: dreimal rufen, dann weiter."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer ist verstummt?",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Setzt die drei Teichgruppen an drei Seiten des Kreises. Alle rufen leise zugleich. Die Zuhörenden schließen die Augen.\nGibt einer Gruppe heimlich die Faust: „Wer ist verstummt?“ Danach wechseln die Zuhörenden.",
+   "kinder": "Rufen mit ihrer Gruppe oder hören mit geschlossenen Augen.\nZeigen am Ende die Bewegung des Tieres, das fehlt.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Rufe und Bewegungen"
+    }
+   ],
+   "kommentar": "Lohnt sich nach einem gelungenen Konzert. Drei Rufe gleichzeitig auseinanderzuhören ist schwerer als einzelne zu erkennen, die Antwort bleibt ohne Sprechen möglich."
+  },
+  "dida": {
+   "exemplar": "An drei Rufen lernen die Kinder, dass man Tierarten auch hören kann, ohne sie zu sehen. Diese Art hinzuhören lässt sich später auf Vogelstimmen und Grillen übertragen.",
+   "gegenwart": "„Quak“ kennen die Kinder aus Liedern und Bilderbüchern. Am Teich, im Urlaub oder am Gartenteich klingt es abends oft ganz anders. Die Stunde macht aus dem einen Quak drei verschiedene Stimmen.",
+   "zukunft": "Genaues Unterscheiden nach einem Merkmal ist die Grundlage für jedes spätere Bestimmen. Die gelegte Kartenfolge bereitet darauf vor, Beobachtungen der Reihe nach festzuhalten.",
+   "struktur": "Jedes Tier hat seinen eigenen Ruf, der sich in Klang und Lautstärke unterscheidet. Die Männchen rufen, um Weibchen anzulocken. Beim Laubfrosch hängt die Lautstärke mit der großen Schallblase an der Kehle zusammen.",
+   "zugang": "Die Stunde beginnt mit geschlossenen Augen, also ohne Bild und ohne Wort. Jeder Ruf bekommt eine Bewegung, sodass auch ein stilles Kind zeigen kann, was es hört.",
+   "reduktion": "Ausgewählt sind drei Rufe, die sich deutlich unterscheiden: hart und laut, rätschend, weich. Weitere Arten, Laich und Entwicklung bleiben weg. Die Gelbbauchunke heißt im Spiel kurz Unke, die nachgeahmten Rufe sind vereinfacht.",
+   "methodik": "Erst hören, dann sehen: So hängt jeder Name an einem Klang und nicht am Aussehen. In den Teichgruppen ruft jedes Kind selbst, was genaueres Hören verlangt als bloßes Raten. Die kleine und die große Karte machen leise und laut sichtbar, ohne dass jemand lesen muss.",
+   "diff": "Alle hören, rufen und spielen im Konzert. Basis legt zwei Rufe und folgt den Handzeichen. Erweitert legt den dritten Ruf dazu und dirigiert. Wer die ersten beiden Folgen sofort richtig liegen hat, bekommt den Hinweis, die Zugabe mitzulegen.",
+   "schwierig": "Beim Nachahmen wird nur geschrien: die Faust zeigen, dann die Gruppe flüsternd rufen lassen. Die Karten liegen von rechts nach links: einen Punkt links auf den Tisch kleben. Kröte und Unke werden verwechselt: noch einmal nur diese beiden im Wechsel vormachen.",
+   "bildung": "Die Kinder erfahren, dass die Natur sich unterscheidet, wenn man genau hinhört, und dass Rufe für die Tiere einen Sinn haben. Sie erleben ihr eigenes Gehör als Werkzeug zum Forschen und das leise Sein als Rücksicht.",
+   "lernaufgabe": "„Wer ruft da? Hör genau hin und zeig es ohne Worte.“ Die Frage lässt sich nur durch eigenes Unterscheiden lösen. In den Hörfolgen und im Konzert wird dieselbe Frage mit Karten beantwortet und umgekehrt: Zur Karte muss der passende Ruf kommen.",
+   "momente": "Beim Augen-zu: Kommt die Bewegung sofort oder erst nach dem Blick zum Nachbarn? Beim Legen: Stimmt die Reihenfolge oder nur die Auswahl? In der Reflexion: Nennt das Kind den Klang als Merkmal oder nur den Namen?"
+  },
+  "vorher": [
+   {
+    "t": "Die drei Rufe üben und, wenn möglich, Aufnahmen anhören: Sie müssen sich im Raum klar unterscheiden",
+    "tage": 5
+   },
+   {
+    "t": "Instrumente ausleihen (Ersatz für Guiro: Kamm und Holzstift)",
+    "tage": 2
+   },
+   {
+    "t": "Umhängezeichen, Hörkarten und Konzertkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Umhängezeichen an Ansteckklammern oder Fäden mit Sicherheitsöffnung befestigen",
+    "tage": 1
+   },
+   {
+    "t": "Drei Ecken für die Teichgruppen mit je einem Tierbild herrichten",
+    "tage": 0
+   }
+  ]
+ },
+ "blaetter": []
+}

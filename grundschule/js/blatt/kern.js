@@ -583,17 +583,18 @@ const LINEATUR = {
 const LIN_STD = JSON.parse(JSON.stringify(LINEATUR));
 function linStd(art) { const l = LIN_STD[art]; if (!l) return null; if (l.sys) { const [ob, mi, un] = l.sys; return { ob, mi, un, ab: l.raster - ob - mi - un }; } return l.einfach ? { ab: l.raster } : null; }
 /* Schreibhaus (Schreiblernhaus) am Zeilenanfang: Dach = Oberband, Erdgeschoss = Mittelband, Keller = Unterband.
-   doc.s.haus: undefined = bei Lineatur 1 und 2 an, true = bei allen Vierliniensystemen, false = aus */
-let HAUS = null;
+   doc.s.haus: undefined = nur bei Lineatur 1 und nicht ab Klasse 2, true = bei allen Vierliniensystemen, false = aus */
+let HAUS = null, HAUS_AB2 = false;
 /* Mittelband farbig (Standard) oder weiß: doc.s.band = "aus" → weiß; je Baustein b.band = "an"/"aus" */
 let BAND = true;
 /* Mindestlänge einer Schreibzeile (mm), ab der das Schreibhaus davor steht – reicht auch für 4 Aufgaben nebeneinander */
 const HAUS_MIN = 30;
-const hausAn = art => HAUS === true ? !!LINEATUR[art]?.sys : HAUS === false ? false : art === "1" || art === "2";
+const hausAn = art => HAUS === true ? !!LINEATUR[art]?.sys : HAUS === null && art === "1" && !HAUS_AB2;
 function setzeLinEigen(s = {}) {
   HAUS = s.haus === true || s.haus === "an" ? true : s.haus === false || s.haus === "aus" ? false : null;
+  HAUS_AB2 = +s.klasse >= 2;
   BAND = s.band !== "aus";
-  let sig = "h" + (HAUS === null ? "s" : +HAUS) + ";b" + (+BAND) + ";";
+  let sig = "h" + (HAUS === null ? (HAUS_AB2 ? "2" : "s") : +HAUS) + ";b" + (+BAND) + ";";
   for (const art of Object.keys(LIN_STD)) {
     const std = LIN_STD[art], l = LINEATUR[art], m = linStd(art);
     if (!m) continue;

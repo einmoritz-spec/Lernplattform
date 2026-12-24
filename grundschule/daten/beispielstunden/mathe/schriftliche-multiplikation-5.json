@@ -1,0 +1,534 @@
+{
+ "thema": "mathe/schriftliche-multiplikation",
+ "titel": "6 mal 47 Stühle: Wessen Rechenweg trägt am weitesten?",
+ "kurz": "Die Kinder finden eigene Wege für große Malaufgaben, erklären sie in einer Mathekonferenz und sammeln sie in einer Wegekartei.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "mathe/einmaleins"
+ ],
+ "plan": {
+  "grobziel": "Große Malaufgaben auf eigenen Wegen lösen, Rechenwege vergleichen und passend zu den Zahlen auswählen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "verschiedene Rechenwege beschreiben, vergleichen und bewerten"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Ich kann eine große Malaufgabe auf meinem Weg lösen und erklären.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zur Aufgabe 6 · 47",
+     "mass": "vor dem genauen Rechnen",
+     "inhalt": "das ungefähre Ergebnis",
+     "op": "überschlagen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Hilfsaufgabe 6 · 50",
+     "erw": "und begründen, ob es zu groß oder zu klein ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf einer eigenen Wegekarte",
+     "mass": "nachvollziehbar",
+     "inhalt": "den Rechenweg zu einer großen Malaufgabe",
+     "op": "notieren"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an 3 · 24 mit Zehnerstangen und Einern",
+     "erw": "mit zwei Wegen zu 12 · 25"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "in eigenen Worten",
+     "inhalt": "einen fremden Rechenweg",
+     "op": "erklären"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen am Material",
+     "erw": "und eine Rückfrage dazu stellen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Aufgaben 4 · 98 und 7 · 123",
+     "mass": "mit Blick auf die Zahlen",
+     "inhalt": "den passenden Rechenweg",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich nehme diesen Weg, weil …“",
+     "erw": "und angeben, für welche Zahlen er nicht taugt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Stühle für die Aufführung",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt von der Aufführung und schreibt: „6 Reihen, in jeder 47 Stühle. 300 Gäste.“\nSagt: „Noch nicht genau rechnen. Haben alle Platz? Überschlagt.“\nSammelt Überschläge und fragt: „Woher weißt du das?“",
+    "kinder": "Geben die Zahlen wieder.\nÜberschlagen: „6 mal 50 ist 300. 47 ist weniger als 50.“\nSchließen: „Dann sind es weniger als 300 Plätze.“\nFragen: „Wie viele fehlen genau?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Skizze mit 6 Reihen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Erzählung und Fragen"
+     }
+    ],
+    "kommentar": "Der Überschlag liefert eine Kontrolle für alle späteren Wege und zeigt, wofür ein genaues Ergebnis nötig ist."
+   },
+   {
+    "phase": "Mein Weg für 6 · 47",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Kind eine leere Karte: „Rechne 6 · 47 auf deinem Weg. Schreibe so, dass ein anderes Kind folgen kann.“\nZeigt: Zerlegen, Zeichnen und Material sind erlaubt.\nGeht herum und fragt: „Welche Zahl hast du zerlegt? Warum so?“",
+    "kinder": "Rechnen zum Beispiel 6 · 40 = 240, 6 · 7 = 42, zusammen 282.\nOder 6 · 50 = 300, minus 6 · 3 = 18, also 282.\nPrüfen mit dem Überschlag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Karten A5, Stifte, Zehnerstangen und Einerwürfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Basisaufgabe und Sternaufgabe"
+     }
+    ],
+    "kommentar": "Vor der Konferenz hat jedes Kind etwas Eigenes in der Hand, auch ein unfertiger Weg zählt. Die leere Karte gibt keine Schreibweise vor, darum werden verschiedene Wege sichtbar.",
+    "auftrag": [
+     "9 Minuten",
+     "Rechne 6 · 47 so, wie du es am sichersten kannst.",
+     "Jedes Kind für sich",
+     "Material, Überschlag an der Tafel",
+     "Fertig, wenn Weg und Ergebnis auf der Karte stehen.",
+     "Mit dem Überschlag vergleichen",
+     "Wegekarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zuerst 3 · 24 mit 6 Zehnerstangen und 12 Einern und schreibt den Weg auf. Dann 6 · 47, zuerst 6 · 40, dann 6 · 7."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet 6 · 47 und schreibt danach 12 · 25 auf zwei Wegen auf die Rückseite."
+     }
+    ]
+   },
+   {
+    "phase": "Mathekonferenz zu viert",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Teilt Gruppen mit je einem sicheren, einem unsicheren und zwei weiteren Kindern ein und legt die Ablaufkarte hin.\nGibt alle 2 Minuten das Zeichen zum Wechsel.\nSagt nach 8 Minuten: „Nehmt 4 · 98 und 7 · 123. Probiert einen Weg, der nicht eurer war.“\nFragt in den Gruppen: „Welcher Weg passt hier? Warum?“",
+    "kinder": "Legen die Karten in die Mitte.\nEin Kind erklärt, ein anderes wiederholt in eigenen Worten und stellt eine Frage.\nRechnen 4 · 98 als 400 minus 8 = 392 und 7 · 123 als 700 + 140 + 21 = 861.\nEinigen sich auf einen Satz: „Bei 98 lohnt sich der Weg über 100, weil …“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ablaufkarte der Konferenz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Prüfaufgaben"
+     },
+     {
+      "typ": "frei",
+      "name": "Wegekarten der Kinder"
+     }
+    ],
+    "kommentar": "Wiederholen mit eigenen Worten zwingt zum Zuhören. Die Zahlen 98 und 123 verlangen eine Entscheidung zwischen den Wegen.",
+    "auftrag": [
+     "14 Minuten",
+     "Erklärt eure Wege und probiert einen an neuen Aufgaben aus.",
+     "In der Vierergruppe",
+     "Ablaufkarte",
+     "Fertig, wenn alle vier erklärt haben und zu 4 · 98 ein Satz steht.",
+     "Gegenrechnen und Überschlag",
+     "Konferenz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Den eigenen Weg am Material zeigen, bei einem fremden Weg nachfragen: „Wo ist der Zehner?“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zu 4 · 98 zwei Wege rechnen und einen Weg nennen, der hier umständlich ist."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Wegekartei",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt vier Schilder mit Wegenamen auf den Boden und bittet die Gruppen, ihre Karten zuzuordnen.\nZeigt auf jedes Häufchen: „Für welche Zahlen ist dieser Weg klug?“\nSchreibt die Antwort als Satz an die Pinnwand und heftet je eine Kinderkarte daneben.",
+    "kinder": "Legen ihre Karte zu einem Weg.\nAntworten: „Fast ein Hunderter: erst zu viel, dann weg.“\nSehen, dass „Zerlegen“ fast immer geht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Namen der Wege"
+     },
+     {
+      "typ": "frei",
+      "name": "Pinnwand, Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Namen für die Wege machen sie abrufbar. Die Antwort „für welche Zahlen“ verbindet jeden Weg mit seinem Nutzen."
+   },
+   {
+    "phase": "Reflexion: Welchen Weg nimmst du?",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Schreibt an: 5 · 99. „Überschlage und rechne. Schreibe, warum du diesen Weg nimmst.“\nLässt zwei Kinder lesen.\nKehrt zur Ausgangsfrage zurück: „Reichen die 282 Plätze für 300?“",
+    "kinder": "Schreiben auf den Zettel: 500 minus 5 = 495, weil 99 fast 100 ist.\nHören zu und zeigen mit dem Daumen, ob sie zustimmen.\nAntworten: „Nein, es fehlen 18 Plätze.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel"
+     }
+    ],
+    "kommentar": "Die neue Aufgabe zeigt, ob ein Weg bewusst gewählt wird. Die Stuhlfrage schließt die Sachlage ab."
+   }
+  ],
+  "material": "24 Karten A5 und 24 Zettel\nZehnerstangen und Einerwürfel für 6 Gruppen\nPinnwand oder Tafel mit Magneten",
+  "notizen": "Plan B\n– Nur ein Weg in der Klasse: Die Lehrkraft legt einen erfundenen Kinderweg „6 · 50 minus 6 · 3“ als Karte dazu.\n– Zeit knapp: in der Konferenz nur 4 · 98, Kartei mit zwei Wegen.\nErwartete Ergebnisse\n– 6 · 47 = 282, es fehlen 18 Plätze. Weitere auf der Karte Lösungen.\nOrganisation\n– Falsche Wege nicht aussortieren, sondern in der Gruppe am Material prüfen.\n– Wegekarten einsammeln, sie bleiben als Kartei in der Klasse.",
+  "sachanalyse": "Wege beim Malnehmen\n– Halbschriftliches Rechnen nutzt ganze Zahlen und lässt verschiedene Wege zu, meist von groß nach klein [[pkbhsm 1]]\n– Beim schrittweisen Rechnen werden ein oder beide Faktoren zerlegt und die Teilprodukte addiert [[pkbhsm 1]]\n– Eigene Wege zuerst zulassen, meist entstehen Schrittweise und Malkreuz [[pkbhsm 2]]\n– Kinder können bei einer Aufgabe die Methode wählen, die ihnen am leichtesten erscheint [[pkbhsm 4]]\nZusammenhang mit späterem Rechnen\n– Das Malkreuz steht in Teilzahlen und lässt sich mit dem schriftlichen Rechnen vergleichen [[pkbsr 5]]\n– Das Normalverfahren soll später eine Methode unter mehreren sein [[pkbhsm 2]]\nGrundlage\n– 6 Vierer als 5 Vierer und 1 Vierer zu sprechen, ist leichter zu verstehen und mitzuteilen als die Rechnung in Zeichen [[pkarsv 46]]",
+  "lernvoraussetzungen": "Die Kinder kennen das kleine Einmaleins, rechnen mit Zehnern und Hundertern und zerlegen Zahlen in Stellenwerte.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen in Hunderter, Zehner und Einer zerlegen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Grundaufgaben des Einmaleins anwenden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe zuhören und nachfragen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Es gibt nur einen richtigen Weg."
+    },
+    {
+     "t": "Bei 4 · 98 zerlege ich immer in 90 und 8."
+    },
+    {
+     "t": "Beim Zerlegen reicht es, nur die Zehner malzunehmen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Material und kleine Vorstufe für Unsichere",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Wege vergleichen für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Sätze „Ich zerlege …“ und „weil …“ an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen vorher mischen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann zur Aufgabe 6 · 47 vor dem genauen Rechnen das ungefähre Ergebnis überschlagen.",
+   "Der Schüler kann auf einer eigenen Wegekarte nachvollziehbar den Rechenweg zu einer großen Malaufgabe notieren.",
+   "Der Schüler kann in der Vierergruppe in eigenen Worten einen fremden Rechenweg erklären.",
+   "Der Schüler kann an den Aufgaben 4 · 98 und 7 · 123 mit Blick auf die Zahlen den passenden Rechenweg begründen."
+  ],
+  "vorher": [
+   {
+    "t": "Vierergruppen gemischt zusammenstellen",
+    "tage": 1
+   },
+   {
+    "t": "24 Karten A5 und 24 Zettel bereitlegen, Karten und Wegeschilder drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Erzählung und Fragen",
+    "art": "text",
+    "text": "„Morgen ist unsere Aufführung. Wir stellen 6 Reihen auf, in jeder 47 Stühle. 300 Gäste kommen. Haben alle einen Platz?“"
+   },
+   {
+    "id": "k2",
+    "name": "Aufgabenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Lege und rechne: 3 · 24",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "★ 12 · 25 auf zwei Wegen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ablaufkarte der Konferenz",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Erklären",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "2. Wiederholen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "3. Fragen",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Prüfaufgaben",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "4 · 98",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "7 · 123",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Namen der Wege",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zerlegen in Hunderter, Zehner, Einer",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Erst zu viel, dann wieder weg",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verdoppeln und halbieren",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein anderer Weg",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "6 · 47 = 240 + 42 = 282 oder 300 − 18 = 282\n3 · 24 = 60 + 12 = 72\n12 · 25 = 250 + 50 = 300 oder 3 · 4 · 25 = 3 · 100 = 300\n4 · 98 = 400 − 8 = 392\n7 · 123 = 700 + 140 + 21 = 861\n5 · 99 = 500 − 5 = 495\nStühle: 300 − 282 = 18 fehlen.\nReserve: 9 · 49 = 450 − 9 = 441"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Aufgabe sucht Weg",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schreibt an: 9 · 49.\nSagt: „Welches Schild passt? Rechnet so. Erfindet dann eine Aufgabe, bei der derselbe Weg klug ist.“\nFragt: „Und eine, bei der er umständlich ist?“",
+   "kinder": "Rechnen 9 · 50 = 450, minus 9 = 441.\nErfinden zum Beispiel 5 · 199.\nNennen als Gegenbeispiel 4 · 132: „Da zerlege ich lieber.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel und Zettel"
+    }
+   ],
+   "kommentar": "Die Kinder gehen vom Weg zu den passenden Zahlen, das prüft das Auswählen von der anderen Seite. Lohnt sich, wenn die Kartei früh gefüllt ist."
+  },
+  "dida": {
+   "exemplar": "6 · 47 steht für Malaufgaben, die man nicht auswendig weiß, aber aus bekannten bauen kann. Die Zahl 47 lässt sich in 40 und 7 zerlegen oder von 50 her denken. An dieser Wahl wird sichtbar, dass Zahlen den Rechenweg mitbestimmen.",
+   "gegenwart": "Drittklässler sehen Stuhlreihen vor Aufführungen und können die Frage nach den fehlenden Plätzen nachvollziehen. Sie haben gerade das kleine Einmaleins gelernt und stoßen nun an dessen Grenze. Viele greifen dann zum langen Plusrechnen, die Stunde zeigt kürzere Wege.",
+   "zukunft": "Das Zerlegen ist die Grundlage für Malkreuz und schriftliches Verfahren in Klasse 4. Die Gewohnheit, vor dem Rechnen auf die Zahlen zu schauen, hilft auch dann, wenn ein Normalverfahren zur Verfügung steht. Die Wegekartei kann bis dorthin weiterwachsen.",
+   "struktur": "Alle Wege ersetzen eine schwere Aufgabe durch leichte, deren Ergebnisse zusammengefügt werden. Beim Zerlegen wird addiert, beim Weg über die glatte Zahl abgezogen, beim Verdoppeln und Halbieren bleibt das Produkt gleich. Welche Ersetzung leicht ist, hängt von den Faktoren ab.",
+   "zugang": "Die Frage, ob alle Gäste sitzen können, lässt sich erst grob und dann genau beantworten. Neugier entsteht in der Konferenz, wenn zwei ganz verschiedene Karten dieselbe 282 zeigen. Material macht den Weg auch für Kinder gangbar, die mit Ziffern noch unsicher sind.",
+   "reduktion": "Ein Faktor bleibt einstellig, das Verfahren untereinander fehlt bewusst. Die vier Wegenamen sind eine Auswahl, „Ein anderer Weg“ hält die Sammlung offen. Fachnamen wie Verteilungsgesetz werden nicht eingeführt.",
+   "methodik": "Erst rechnet jedes Kind allein, damit in der Gruppe nicht der Schnellste den Weg vorgibt. Das Wiederholen in der Konferenz zwingt, einem fremden Gedanken zu folgen, ein Vortrag der Lehrkraft täte das nicht. Namen erhalten die Wege erst, nachdem sie in Gebrauch waren.",
+   "diff": "Alle schreiben eine Wegekarte und erklären sie. Basis beginnt an 3 · 24 mit Material, Erweitert bewertet zwei Wege zu 12 · 25. Die Lehrkraft entscheidet beim Überschlag: Wer 6 · 50 nicht rechnen kann, bekommt zuerst die Zehnerstangen.",
+   "schwierig": "Nur die Zehner werden malgenommen, die 7 bleibt liegen: am Material sechs Siebener nachlegen lassen. Bei 4 · 98 wird 400 minus 2 gerechnet: fragen, wie oft die 2 zu viel war. Ein Weg wird als falsch abgetan, weil er anders aussieht: mit dem Überschlag gemeinsam prüfen."
+  }
+ },
+ "blaetter": []
+}

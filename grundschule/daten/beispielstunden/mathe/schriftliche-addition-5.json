@@ -1,0 +1,885 @@
+{
+ "thema": "mathe/schriftliche-addition",
+ "titel": "Zwölf Würfe, drei Zahlen: Wer kommt näher an 20 000?",
+ "kurz": "Die Kinder setzen gewürfelte Ziffern in drei Zahlen, addieren schriftlich und entwickeln Setzregeln, die sie an festen Wurffolgen prüfen.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Schriftliches Addieren mit drei Summanden sicher ausführen und im Strategiespiel Stellenwerte gezielt nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden), Multiplikation (mit mehrstelligen Faktoren) und Division (durch einstellige und wichtige zweistellige Divisoren) verständig ausführen und geläufig rechnen"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, wohin ich eine Ziffer setzen muss, um nah an 20 000 zu kommen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in jeder Spielrunde",
+     "mass": "stellengerecht und mit richtigen Überträgen",
+     "inhalt": "drei vierstellige Zahlen",
+     "op": "schriftlich addieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit drei dreistelligen Zahlen in Stellenwertspalten",
+     "erw": "mit drei vierstelligen Zahlen ohne vorgedruckte Beschriftung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem genauen Rechnen",
+     "mass": "durch Runden auf Hunderter",
+     "inhalt": "die Summe der drei Zahlen",
+     "op": "überschlagen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Runden auf ganze Hunderter mit Hilfe des Tippstreifens",
+     "erw": "indem der Überschlag zum Prüfen der Gruppenergebnisse benutzt wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Setzen der Würfelzahlen",
+     "mass": "mit dem Wort Stellenwert",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Ziffer an diese Stelle kommt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vergleich, was eine 9 als Einer oder Tausender zählt",
+     "erw": "mit der noch fehlenden Summe und den noch offenen Feldern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei festen Wurffolgen",
+     "mass": "anhand der Abstände zum Ziel",
+     "inhalt": "die Tipps der Gruppe",
+     "op": "bewerten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem Tipp für die Tausenderstelle",
+     "erw": "mit der Suche nach der bestmöglichen Verteilung aller zwölf Ziffern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "fair und verlässlich",
+     "inhalt": "bei jeder Runde die Rechnung des Nachbarkindes",
+     "op": "kontrollieren"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Überschlag des Nachbarkindes",
+     "erw": "indem Fehler an der Spalte benannt statt verbessert werden"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwölf Würfe gegen die Lehrkraft",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeichnet drei leere vierstellige Zahlen untereinander an die Tafel, zweimal nebeneinander (Klasse und Lehrkraft), und schreibt 20 000 darüber.\nWürfelt mit dem Zehnerwürfel: „Jede Ziffer sofort in ein freies Feld. Danach wird nichts mehr verschoben.“\nLässt die Klasse abstimmen, setzt selbst bewusst eine große Ziffer an die Einerstelle.\nRechnet mit der Klasse schriftlich und bildet den Abstand: 20 000 minus Summe oder Summe minus 20 000.",
+    "kinder": "Zeichnen mit, entscheiden bei jedem Wurf und rufen eine Stelle.\nRechnen die Summe laut Spalte für Spalte.\nBerechnen den Abstand und vergleichen: „Wir sind näher dran.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 großer Zehnerwürfel (0 bis 9)"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spielregeln"
+     }
+    ],
+    "kommentar": "Eine vollständige Runde klärt Regel und Ziel schneller als jede Erklärung. Die unwiderrufliche Entscheidung macht jeden Wurf spannend."
+   },
+   {
+    "phase": "Spiel zu viert",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "lehrer": "Gibt jeder Gruppe einen Zehnerwürfel und die Rollen: würfeln, ansagen, überschlagen, prüfen. Die Rollen wechseln nach jeder Runde.\nSagt: „Alle vier benutzen dieselben zwölf Würfe. Jedes Kind setzt für sich.“\nGeht herum: „Was zählt deine 7 an dieser Stelle?“ „Was überschlägst du?“",
+    "kinder": "Würfeln, setzen jedes Mal allein, überschlagen die Summe und rechnen.\nTauschen die Blätter und prüfen Spalte für Spalte.\nBerechnen die Abstände und küren die Rundensiegerin oder den Rundensieger.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Zehnerwürfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tippstreifen für Basis"
+     }
+    ],
+    "kommentar": "Weil alle dieselben Ziffern haben, hängt der Unterschied nur an den Entscheidungen. So wird Setzen und nicht Würfelglück besprechbar.",
+    "auftrag": [
+     "25 Minuten",
+     "Spielt zwei Runden und prüft euch gegenseitig.",
+     "Zu viert mit Rollen",
+     "Überschlag, Tippstreifen für Basis",
+     "Fertig, wenn zwei Runden berechnet und geprüft sind.",
+     "Nachbarkind rechnet Spalte für Spalte nach.",
+     "Spielplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Drei dreistellige Zahlen nur in H, Z und E, 9 Würfe, Ziel 2000. Die Summe darf bis in die Spalte T reichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Drei vierstellige Zahlen, Ziel 20 000. Nach der Runde mit allen 12 Ziffern die beste Verteilung suchen."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Stellenwert zeigen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft Stellen: „Einer!“ (Hände am Boden), „Zehner!“ (Hände an den Knien), „Hunderter!“ (an den Schultern), „Tausender!“ (über dem Kopf).\nRuft Ziffern dazu: „Eine 9 als Tausender ist … ?“",
+    "kinder": "Stehen auf, strecken sich passend zur Stelle und rufen den Wert: „9000!“",
+    "medien": [],
+    "kommentar": "Nach dem langen Sitzen bewegt sich alles, und der Größenunterschied der Stellen wird mit dem Körper gezeigt."
+   },
+   {
+    "phase": "Wohin mit der 9 und der 1?",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt die Frage: „Wohin mit einer 9? Wohin mit einer 1? Macht daraus eine Regel für eure Gruppe.“\nLässt die Gruppen eine Runde nach ihrer Regel spielen.\nGibt als Denkanstoß: „Wie groß dürfen die drei Tausender zusammen höchstens sein, damit ihr nicht weit über 20 000 schießt?“",
+    "kinder": "Stellen Vermutungen auf, etwa: „Große Zahlen nach vorn, aber nicht alle.“\nSpielen die dritte Runde nach ihrer Regel.\nVergleichen den Abstand mit den Runden davor und ändern die Regel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Forscherfragen"
+     }
+    ],
+    "kommentar": "Die Frage zwingt, die Stellenwerte vorauszudenken statt nur zu rechnen. Wer die Tausender betrachtet, findet den eigentlichen Hebel.",
+    "auftrag": [
+     "20 Minuten",
+     "Findet eine Setzregel und erprobt sie.",
+     "In der Vierergruppe",
+     "Forscherfragen, Tafel mit Proberunde",
+     "Fertig, wenn eine Regel aufgeschrieben und in einer Runde erprobt ist.",
+     "Der Abstand zum Ziel zeigt, ob sie hilft.",
+     "Setzregel"
+    ]
+   },
+   {
+    "phase": "Strategierat",
+    "min": 20,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sammelt die Regeln als Stichpunkte.\nNennt Wurffolge A Ziffer für Ziffer, jede Gruppe setzt nach ihrer Regel. Dann Wurffolge B. Basiskinder setzen nur die ersten neun Ziffern mit Ziel 2000.\nFragt: „Welche Regel kam beide Male nah heran? Warum?“\nZeigt für Folge A die beste Verteilung und lässt die Gruppen ihren Abstand vergleichen.",
+    "kinder": "Zeichnen auf Karopapier die leeren Felder, setzen nach der eigenen Regel, berechnen die Abstände und tragen sie an die Tafel.\nBegründen: „Unsere Tausender durften zusammen nur etwa 18 oder 19 sein.“\nSchreiben ihre drei Tipps ins Spielheft.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wurffolgen und beste Verteilungen"
+     }
+    ],
+    "kommentar": "Alle Gruppen rechnen dieselben Ziffern, die Regeln werden so fair verglichen. Die beste Verteilung zeigt, wie viel noch möglich war."
+   },
+   {
+    "phase": "Reflexion: Unser Spielheft",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Welcher Tipp gehört ins Spielheft, und warum?“\nStellt die Aufgabe: „Du hast noch eine 8 und eine 1. Frei sind ein Tausender und ein Einer. Ohne die beiden steht die Summe bei 11 000. Ziel 20 000. Wohin?“",
+    "kinder": "Nennen ihren besten Tipp.\nSchreiben auf einen Zettel: „Die 8 in die Tausender, die 1 zu den Einern. 11 000 + 8000 + 1 = 19 001. Andersherum wären es nur 12 008.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel"
+     }
+    ],
+    "kommentar": "Der Zettel zeigt, ob ein Kind Stellenwert und Abstand zusammen denkt, nicht nur rechnen kann."
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Spielregeln",
+    "art": "text",
+    "text": "Ziel: Die Summe von drei vierstelligen Zahlen soll so nah wie möglich an 20 000 liegen.\n\n1. Ein Zehnerwürfel zeigt eine Ziffer (0 bis 9).\n2. Jedes Kind trägt sie sofort in ein freies Feld ein. Verschieben ist nicht erlaubt.\n3. Nach 12 Würfen sind alle Felder voll. Auch eine 0 darf an der Tausenderstelle stehen.\n4. Erst überschlagen, dann schriftlich addieren, dann den Abstand zu 20 000 berechnen.\n5. Wer den kleinsten Abstand hat, gewinnt die Runde. Darüber oder darunter zählt gleich.\n\nBasis: drei dreistellige Zahlen, 9 Würfe, Ziel 2000."
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich würfle",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich sage die Ziffer an",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich überschlage laut",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich prüfe eine Rechnung",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Forscherfragen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wohin mit einer 9? Wohin mit einer 1?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wie groß dürfen die drei Tausender zusammen sein?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Was tut ihr mit einer 5 ganz am Anfang?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wie hilft euch ein Überschlag beim letzten Wurf?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tippstreifen für Basis",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Runde auf Hunderter: 738 wird 700.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hunderter zusammen: etwa 18 oder 19.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wurffolgen und beste Verteilungen",
+    "art": "text",
+    "text": "Wurffolge A: 7 · 2 · 9 · 4 · 1 · 8 · 3 · 6 · 0 · 5 · 8 · 2\nBeste Verteilung: 5012 + 6238 + 8749 = 19 999 (Abstand 1)\nZum Vergleich: Wer die ersten drei Würfe in die Tausender setzt, dann die Hunderter, Zehner, Einer füllt, erhält 7435 + 2168 + 9802 = 19 405 (Abstand 595).\n\nWurffolge B: 9 · 9 · 8 · 3 · 1 · 7 · 2 · 4 · 6 · 1 · 5 · 3\nBeste Verteilung: 5211 + 6394 + 8397 = 20 002 (Abstand 2)\nZum Vergleich bei derselben Reihenfolge: 9321 + 9145 + 8763 = 27 229 (Abstand 7229). Die drei großen Ziffern am Anfang dürfen nicht alle in die Tausender.\n\nDie Tausender der besten Verteilungen: 5 + 6 + 8 = 19.\n\nBasis (nur die ersten 9 Würfe, Ziel 2000):\nA: zum Beispiel 729 + 413 + 860 = 2002 (Abstand 2)\nB: zum Beispiel 998 + 743 + 261 = 2002 (Abstand 2)"
+   }
+  ],
+  "material": "6 Zehnerwürfel (0 bis 9) und 1 großer Zehnerwürfel für die Tafel\nJe Kind 1 Zettel für die Reflexion, je Gruppe 2 Blatt Karopapier für die Wurffolgen\nTafelkreide in zwei Farben\nFür die Reserve: je Gruppe 9 Ziffernkarten von 1 bis 9",
+  "vorher": [
+   {
+    "t": "Zehnerwürfel besorgen oder Ziffernkarten von 0 bis 9 als Ziehstapel vorbereiten",
+    "tage": 5
+   },
+   {
+    "t": "Spielheft kopieren, Regeln, Rollen, Fragen und Tippstreifen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Beide Wurffolgen auf die Rückseite der Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kleinste Summe",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe neun Ziffernkarten: „Bildet drei dreistellige Zahlen mit möglichst kleiner Summe. Jede Karte einmal. Warum gehören die kleinen Karten an die Hunderter?“",
+   "kinder": "Legen, addieren und vergleichen. Finden: 1, 2, 3 an die Hunderter, dann 4, 5, 6, dann 7, 8, 9, Summe 774.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe Ziffernkarten 1 bis 9"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Gruppen. Ohne Zufall lässt sich die Regel „große Ziffern nach hinten“ streng begründen."
+  },
+  "notizen": "Plan B\n– Zeit knapp: Runde 2 streichen, im Strategierat nur Wurffolge A.\n– Keine Zehnerwürfel: Ziffernkarten 0 bis 9 verdeckt ziehen und zurücklegen.\nErwartete Ergebnisse\n– Beste Abstände: A 1, B 2 (Verteilungen auf der Karte).\n– Kleinste Summe der Reserve: 147 + 258 + 369 = 774, auch bei Tausch innerhalb einer Stelle.\nOrganisation\n– Kinder mit Basisauftrag bekommen vor dem Spiel die Tippstreifen.",
+  "sachanalyse": "Ziffern setzen mit Folgen\n– Aufgaben mit Ziffernkarten sollen eine Verbindung von Rechnen und Denken herstellen [[pkbzkp 4]] [[pkbzks 1]]\n– Bei kleinen und großen Summen erkennen die Kinder, dass die Größe der Summe von der Anordnung der Ziffern in den Stellenwerten abhängt [[pkbzkp 4]] [[pkbzks 1]]\n– Aus Ziffernkarten lassen sich Zahlen mit möglichst kleiner oder großer Summe bilden [[pkbzkp 3]]\n– Eigene Zielzahlen, weniger Karten, die Null oder drei Summanden öffnen neue Aufgaben [[pkbzkp 5]]\nVerfahren und Fehler\n– Gerechnet wird Spalte für Spalte mit Ziffern, die Teilrechnungen bleiben klein [[pkbsr 2]]\n– Bei einem Teilergebnis von 13 wird die 3 notiert und eine Einheit an den nächsten Stellenwert übertragen [[pkbsr 3]]\n– Typische Fehler sind, den Übertrag zu vergessen oder von links nach rechts zu rechnen [[pkbmsk7a 138]]\n– Ein Fehler: Die weitere Stelle wird nicht berücksichtigt, weil in der anderen Zahl dort keine Ziffer steht [[pkbmsk7a 138]]\nÜberschlag\n– Eine gute Größenvorstellung und Überschlagen stützen ein richtiges Ergebnis [[pkbpadd 1]]",
+  "lernvoraussetzungen": "Die Kinder addieren schriftlich mit Übertrag, lesen und schreiben Zahlen bis 100 000 und runden auf Hunderter und Tausender. Sie können in Vierergruppen mit festen Rollen arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "schriftlich mit Übertrag addieren",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Zahlen runden und überschlagen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Regel in Worten formulieren",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "faire Spielregeln einhalten",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine große Ziffer gehört immer in die Tausender."
+    },
+    {
+     "t": "Der Zufall entscheidet, Überlegen nützt nichts."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei dreistellige Zahlen mit Ziel 2000 und Tippstreifen",
+     "art": "diff"
+    },
+    {
+     "t": "Beste Verteilung für zwölf Ziffern suchen",
+     "art": "diff"
+    },
+    {
+     "t": "Stelle, Stellenwert, Abstand, Überschlag an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "alle mit denselben Würfen, damit Entscheidungen vergleichbar sind",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "dida": {
+   "exemplar": "Das Spiel macht sichtbar, was das Verfahren sonst verdeckt: Dieselbe Ziffer wiegt je nach Stelle tausendfach verschieden. Überschlagen, abschätzen und Entscheidungen prüfen braucht man bei jeder Rechnung mit großen Zahlen.",
+   "gegenwart": "Viertklässler spielen Würfel- und Kartenspiele und rechnen Punkte zusammen. Weil hier Überlegen den Sieg mitentscheidet, addieren sie viele große Zahlen, um die eigene Setzentscheidung zu prüfen.",
+   "zukunft": "Klasse 5 rechnet mit großen Zahlen und Dezimalzahlen, das Setzen nach Stellenwert bleibt. Auch das Abwägen unter Unsicherheit, hier mit Würfel, ist eine erste Begegnung mit Fragen der Wahrscheinlichkeit.",
+   "struktur": "Die Summe setzt sich aus Tausendern, Hundertern, Zehnern und Einern zusammen, die sehr verschieden stark wirken. Die Tausender entscheiden grob, ob man nahe am Ziel ist, die übrigen Stellen füllen nach.",
+   "zugang": "Eine gespielte Proberunde schafft ein gemeinsames Ergebnis, das manche sofort besser machen wollen. Die Frage nach der 9 wird am eigenen Abstand zum Ziel dringlich.",
+   "reduktion": "Addiert werden drei Summanden bis 9999, das Ziel bleibt fest bei 20 000. Negative Zahlen, Kommazahlen und eine Berechnung von Wahrscheinlichkeiten bleiben weg. Die Regel darf eine Faustregel bleiben.",
+   "methodik": "Alle vier setzen dieselben Würfe auf eigenen Blättern, sodass sich Entscheidungen direkt vergleichen lassen. Würfeln statt fester Karten verlangt Vorausdenken. Erst nach zwei Runden wird nach Regeln gefragt, denn vorher fehlt die Erfahrung.",
+   "diff": "Alle spielen, überschlagen und prüfen. Basis rechnet dreistellig mit Ziel 2000 und hat Tippstreifen. Erweitert sucht zusätzlich die beste Verteilung aller Ziffern. Die Lehrkraft wechselt ein Kind in der Basis, wenn in Runde 1 mehr als eine Spalte falsch ist.",
+   "schwierig": "Nach dem Setzen wird heimlich verschoben: Ziffern mit Kugelschreiber schreiben. Der Abstand wird als „Ziel minus Summe“ auch bei Überschreiten gerechnet: die größere Zahl oben. Gruppen setzen alles Große nach vorn: die Summe 27 229 an der Tafel zeigen und die Tausender addieren lassen."
+  },
+  "ziele": [
+   "Der Schüler kann in jeder Spielrunde stellengerecht und mit richtigen Überträgen drei vierstellige Zahlen schriftlich addieren.",
+   "Der Schüler kann vor dem genauen Rechnen durch Runden auf Hunderter die Summe der drei Zahlen überschlagen.",
+   "Der Schüler kann beim Setzen der Würfelzahlen mit dem Wort Stellenwert begründen, warum eine Ziffer an diese Stelle kommt.",
+   "Der Schüler kann an zwei festen Wurffolgen anhand der Abstände zum Ziel die Tipps der Gruppe bewerten.",
+   "Der Schüler kann in der Vierergruppe fair und verlässlich bei jeder Runde die Rechnung des Nachbarkindes kontrollieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Spielheft: Näher an 20 000",
+   "s": {
+    "titel": "Näher an die 20 000",
+    "klasse": "4",
+    "lin": "4",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "anw": "Trage jede Ziffer sofort ein. Überschlage, addiere und berechne den Abstand zu 20 000. (Basis: Zahlen nur in H, Z, E, Ziel 2000)",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Proberunde",
+       "ZT",
+       "T",
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "1. Zahl",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "+ 2. Zahl",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "+ 3. Zahl",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Übertrag",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Summe",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Abstand",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 6,
+     "kopf": true,
+     "zh": 8,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "zellen": [
+      [
+       "Runde 1",
+       "ZT",
+       "T",
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "1. Zahl",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "+ 2. Zahl",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "+ 3. Zahl",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Übertrag",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Summe",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Abstand",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 6,
+     "kopf": true,
+     "zh": 8,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "zellen": [
+      [
+       "Runde 2",
+       "ZT",
+       "T",
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "1. Zahl",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "+ 2. Zahl",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "+ 3. Zahl",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Übertrag",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Summe",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Abstand",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 6,
+     "kopf": true,
+     "zh": 8,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "zellen": [
+      [
+       "Runde 3 mit Regel",
+       "ZT",
+       "T",
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "1. Zahl",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "+ 2. Zahl",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "+ 3. Zahl",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Übertrag",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Summe",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Abstand",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 6,
+     "kopf": true,
+     "zh": 8,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Unsere drei Tipps. Schreibt zu jedem Tipp ein „weil“.",
+     "loesung": "zum Beispiel: Die Tausender zusammen sollen etwa 18 oder 19 ergeben, weil die anderen Stellen noch etwa 1500 dazugeben. Kleine Ziffern gehören früh an die Einer. Der letzte große Wurf braucht ein freies Feld.",
+     "niveau": 0,
+     "z": 6,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Strategierat: Unser Abstand bei Wurffolge A und bei Wurffolge B.",
+     "loesung": "eigene Werte; beste Abstände 1 (A) und 2 (B)",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Forscher: Verteilt die 12 Ziffern einer eigenen Runde so, dass der Abstand möglichst klein wird. Wie geht ihr vor?",
+     "loesung": "Erst die Tausender so wählen, dass sie etwa 18 oder 19 ergeben, dann Hunderter, Zehner, Einer nachstellen.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

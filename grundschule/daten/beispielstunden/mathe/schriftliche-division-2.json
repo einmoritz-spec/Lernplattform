@@ -140,6 +140,11 @@
      {
       "typ": "frei",
       "name": "Tafel mit ▪68 : 4 = 242"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Der Klecks macht aus einer Rechnung ein Rätsel, das man nicht durch Ausführen allein löst. Die Probe mit der Umkehraufgabe kommt als Werkzeug ins Spiel [[pkemhdiv2 2–3]]."
@@ -167,13 +172,9 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Vielfachenliste steht auf dem Blatt"
-     },
-     {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "Werkstattzeit (14 Minuten)"
      }
     ],
     "kommentar": "Wer eine Lücke füllt, muss die Beziehung zwischen Teilergebnis, Divisor und Differenz nutzen. So wird sichtbar, ob der Ablauf verstanden ist und nicht nur abgearbeitet wird.",
@@ -185,6 +186,16 @@
      "Fertig, wenn A bis C gerettet und eine Probe gemacht sind. Wer kann: D, E, F.",
      "Probe: Ergebnis mal Teiler plus Rest ist der Dividend.",
      "Blatt „Klecks-Werkstatt“, Teil 1 bis 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rettet A, B und C mit den Stellenwerten H Z E und der Vielfachenliste und macht zu einer Aufgabe die Probe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rettet D und E und findet bei F alle passenden Ziffern mit Begründung."
+     }
     ]
    },
    {
@@ -202,15 +213,16 @@
      2
     ],
     "lehrer": "Bildet 6 Vierergruppen aus je zwei Paaren.\nGibt die Reihenfolge an: „Ein Kind erklärt eine Stelle, die anderen fragen: Warum nicht eine andere Ziffer?“\nSammelt kurz: „Welche Stelle habt ihr zuerst gerettet?“ und schreibt an die Tafel: „Teilergebnis = Ziffer im Ergebnis mal Teiler. Rest kleiner als Teiler.“",
-    "kinder": "Erklären reihum eine Ziffer mit den Wörtern Teilergebnis, Vielfaches und Rest.\nPrüfen Gegenvorschläge: „Bei einer 4 statt der 5 in D bliebe der Rest 10, das ist mehr als 6.“\nErgänzen den Tipp, wo man anfangen kann.",
+    "kinder": "Erklären reihum eine Ziffer mit den Wörtern Teilergebnis, Vielfaches und Rest.\nPrüfen Gegenvorschläge: „Mit einer 4 statt der 5 in D käme 24 heraus. Unter der 34 steht aber 30, und 10 übrig wäre mehr als 6.“\nErgänzen den Tipp, wo man anfangen kann.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Wortkarten Dividend, Divisor, Teilergebnis, Vielfaches, Rest, Probe"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten"
      }
     ],
     "kommentar": "Im Gespräch in der Gruppe muss jedes Kind eine Stelle begründen. Das Gegenfragen schärft, was eine eindeutige Lösung ausmacht.",
@@ -247,7 +259,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar: 3 kleine Klebezettel"
+      "name": "je Paar 3 kleine Klebezettel"
      }
     ],
     "kommentar": "Wer eine lösbare Klecksaufgabe erfindet, muss vorhersehen, welche Ziffern aus der Rechnung folgen. Der Zettel erlaubt dem Partner die Selbstkontrolle.",
@@ -281,14 +293,18 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Tafel mit ▪5 : 5 = 19, je Kind 1 Zettel"
+      "name": "Tafel mit ▪5 : 5 = 19"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel"
      }
     ],
     "kommentar": "Die Kurzaufgabe zeigt jedem Kind und der Lehrkraft, ob die Umkehrung trägt. Die letzte Frage macht Strategien bewusst."
    }
   ],
-  "material": "Tafel: ▪68 : 4 = 242 und ▪5 : 5 = 19; Wortkarten Dividend, Divisor, Teilergebnis, Vielfaches, Rest, Probe\nJe Kind: Blatt „Klecks-Werkstatt“ (Basis beginnt bei A bis C mit Vielfachenliste und Stellenwerten, Erweitert bei D, E und F)\nJe Paar: 3 kleine Klebezettel für die eigene Aufgabe; 1 Zettel je Kind für den Abschluss; Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Jeder Schritt lässt sich rückwärts prüfen. Teilergebnis mal Divisor plus Rest ergibt den Teildividenden, und der Rest ist kleiner als der Divisor.\n– Voraussetzung: Das Verfahren ist eingeführt. Kinder, die es noch nicht sicher rechnen, arbeiten zuerst mit A bis C.\n\nLösungen mit Beweis\n– Einstieg: 9, denn 242 · 4 = 968.\n– A: 7, denn die erste abgezogene 5 und der Rest 2 ergeben 7. 735 : 5 = 147.\n– B: 3, denn 12 = 3 · 4. 952 : 4 = 238.\n– C: 4, denn 2 · 7 = 14. 861 : 7 = 123.\n– D: im Dividenden 4, im Ergebnis 5, darunter 4. 947 : 6 = 157 R 5.\n– E: im Dividenden 7, darunter 7, Rest 2 und 2. 2 178 : 8 = 272 R 2.\n– F: 4 bis 9, denn 744 : 6 = 124 ohne Rest, 749 : 6 = 124 R 5. Bei 4 ist der Rest 0.\n– Abschluss: 9, denn 19 · 5 = 95.\n\nDifferenzierung\n– Basis: A bis C mit T H Z E und Vielfachenliste, eigene Aufgabe dreistellig ohne Rest mit einem Klecks.\n– Erweitert: D, E, F und eigene Aufgabe mit zwei Klecksen und Rest.\n– Früher fertig: eine Klecksaufgabe erfinden, bei der zwei Ziffern passen, und erklären, warum.\n\nOrganisation\n– Wenn eine selbst erfundene Aufgabe mehrere Lösungen hat: nicht als Fehler werten, sondern als Entdeckung besprechen.\n\nWenn die Zeit knapp wird\n– Die Anwendungsphase entfällt. Die eigene Klecksaufgabe wird Hausaufgabe oder Teil der nächsten Stunde.",
+  "material": "Je Kind: Blatt „Klecks-Werkstatt“, 1 kleiner Zettel für den Abschluss\nJe Paar: 3 kleine Klebezettel\nTafel, Magnete für die Wortstreifen\nTimer",
+  "notizen": "Plan B\n– Das Verfahren sitzt noch nicht: mit der ganzen Klasse A an der Tafel Zeile für Zeile rückwärts lesen, dann B und C zu zweit.\n– Zeit knapp: Die Anwendungsphase entfällt, die eigene Klecksaufgabe wird Hausaufgabe.\nErwartete Ergebnisse\n– Stehen mit Beweis auf der Lösungskarte.\n– Früher fertig: eine Aufgabe erfinden, bei der zwei Ziffern passen.\nOrganisation\n– Voraussetzung ist das eingeführte Verfahren.\n– Hat eine selbst erfundene Aufgabe mehrere Lösungen, wird das als Entdeckung besprochen und nicht als Fehler.",
   "sachanalyse": "Rechnen und prüfen\n– Die Umkehraufgabe, also schriftliches Malnehmen, zeigt, ob eine Division stimmt [[pkemhdiv2 pkemhdiv2:1]]\n– Gerechnet wird vom größten Stellenwert aus, je Stelle mit dem größtmöglichen Vielfachen des Divisors [[pkbsr 6]]\n– Für die Teilrechnungen gilt eine genaue Sprech- und Schreibweise, damit kein Schritt verloren geht [[pkemhdivw]]\nWo es schwierig wird\n– Ziffern werden nicht oder falsch heruntergeholt, sodass mit falschen Ziffern weitergerechnet wird [[pkemhdiv4 1–4]] [[pkemhdivw]]\n– Manchmal wird die Differenz nicht notiert oder falsch berechnet [[pkemhdiv4 pkemhdiv4:1]]\n– Ein Rest, der größer ist als der Divisor, zeigt, dass nicht das größte Vielfache genutzt wurde [[kirsd 7]] [[pkemhdiv4 1–4]]\nZugänge und Hilfen\n– Eine Vielfachenliste hilft beim ersten Zugang, ist aber bei bleibenden Einmaleins-Lücken keine Dauerlösung [[pkemhdiv2 3]]\n– Stellenwerte T H Z E über den Ziffern unterstützen die stellengerechte Notation [[pkemhdiv2 1]]\n– Beim Erklären von Rechnungen helfen Wörter wie herunterholen, subtrahieren und dividieren [[kirsd 1–8]]",
   "lernvoraussetzungen": "Die Kinder kennen das schriftliche Verfahren und können schriftlich mit einer einstelligen Zahl multiplizieren. Das Einmaleins rechnen die meisten sicher oder mit Liste.",
   "lv": {
@@ -354,6 +370,108 @@
    "Der Schüler kann in der Mathekonferenz mit den Wörtern Teilergebnis, Vielfaches und Rest begründen, warum nur diese Ziffer passt.",
    "Der Schüler kann durch Malnehmen und Addieren des Rests selbstständig eine wiederhergestellte Rechnung überprüfen.",
    "Der Schüler kann aus einer eigenen vollständigen Rechnung so eindeutig, dass ein Partnerpaar sie lösen kann, eine Klecksaufgabe erstellen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten für die Tafel",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Dividend",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Divisor",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Teilergebnis",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vielfaches",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Rest",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Probe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es muss … sein, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Lösungen mit Beweis",
+    "art": "text",
+    "text": "Einstieg: 9, denn 242 · 4 = 968.\nA: 7, denn die abgezogene 5 und der Rest 2 ergeben 7.  735 : 5 = 147\nB: 3, denn 12 = 3 · 4.  952 : 4 = 238\nC: 4, denn 2 · 7 = 14.  861 : 7 = 123\nD: Dividend 4, Ergebnis 5, darunter 4.  947 : 6 = 157 R 5\nE: Dividend 7, darunter 7, Rest 2 und 2.  2 178 : 8 = 272 R 2\nF: 4 bis 9.  744 : 6 = 124, 749 : 6 = 124 R 5\nReserve: 4, 7, 6\nAbschluss: 9, denn 19 · 5 = 95."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Klecks sitzt auf dem Teiler",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Schreibt an: 136 : ▪ = 34, 252 : ▪ = 36, 96 : ▪ = 16.\nSagt: „Jetzt ist der Teiler bekleckst. Welche Rechnung hilft euch? Begründet.“",
+   "kinder": "Rechnen rückwärts, zum Beispiel: „34 mal wie viel ist 136? 4 mal.“\nNutzen die Endziffer als Hinweis und prüfen mit der schriftlichen Division.\nErgebnisse: 4, 7 und 6.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel mit den drei Aufgaben"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn ein Paar A bis F früh gerettet hat. Gesucht ist jetzt ein Faktor, den keine Zwischenzeile verrät, deshalb müssen die Kinder die Probe als Werkzeug zum Finden nutzen."
+  },
+  "dida": {
+   "exemplar": "Eine bekleckste Rechnung steht für jede Lage, in der man ein Ergebnis nicht nur ausrechnet, sondern aus seinen Zusammenhängen erschließt. Jede fehlende Ziffer ist durch Malnehmen, Abziehen oder Herunterholen mit den anderen Zeilen verbunden.",
+   "gegenwart": "Rätsel mit verdeckten Stellen kennen Viertklässler aus Knobelheften und Spielen. Im Rechenheft dagegen schauen sie eine fertige Rechnung selten noch einmal an. Der Klecks gibt ihnen einen Grund, jede Zeile einzeln zu lesen.",
+   "zukunft": "Rückwärts schließen wird beim Lösen von Gleichungen in Klasse 5 bis 7 zur festen Methode. Auch das Prüfen fremder Rechnungen und das Begründen, dass nur eine Lösung möglich ist, braucht späterer Mathematikunterricht ständig.",
+   "struktur": "Teilergebnis gleich Ergebnisziffer mal Divisor, Differenz gleich Teildividend minus Teilergebnis, neuer Teildividend gleich Differenz und heruntergeholte Ziffer. Der Rest ist stets kleiner als der Divisor. Fehlt eine dieser Größen, bestimmen die anderen sie, manchmal aber nur auf einen Bereich.",
+   "zugang": "Die Aufgabe mit verdeckter Hunderterziffer lässt jeden sofort raten. Erst die Frage nach dem Beweis macht aus dem Raten Mathematik. Der Tintenklecks ist als Missgeschick vertraut, niemand muss dafür einen Fehler eingestehen.",
+   "reduktion": "Es gibt nur einstellige Divisoren und höchstens vierstellige Zahlen. Kleckse auf dem Divisor bleiben für die Reserve, Nullen im Ergebnis spielen keine Rolle, damit die Aufmerksamkeit beim Rückwärtsschließen liegt. F hat absichtlich mehrere Lösungen und wird als solche angekündigt.",
+   "methodik": "Partnerarbeit mit gegenseitigem Erklären geht der Konferenz voraus, damit jedes Kind eine erprobte Begründung mitbringt. Weitere Päckchen zum Ausrechnen wären einfacher vorzubereiten, ließen aber den Ablauf unbefragt. Die selbst gebaute Aufgabe steht am Schluss, weil man dafür wissen muss, was eine Ziffer rettbar macht.",
+   "diff": "Alle retten Ziffern, begründen eine davon und bauen eine eigene Aufgabe. Die Basis hat A bis C mit Vielfachenliste und Stellenwerten und eine dreistellige eigene Aufgabe mit einem Klecks. Erweitert rettet D bis F und baut zwei Kleckse mit Rest ein. Nach A entscheidet die Lehrkraft: Wer nur geraten hat, bleibt bei B und C und rechnet die Probe.",
+   "schwierig": "Ziffern werden durch Probieren eingesetzt, ohne die übrigen Zeilen zu prüfen: nach der Zeile fragen, die die Ziffer beweist. Die Probe vergisst den Rest: beide Schritte als „erst mal, dann plus Rest“ sprechen. Bei F hört ein Paar nach einer Ziffer auf: fragen, welcher Rest noch erlaubt ist."
+  },
+  "vorher": [
+   {
+    "t": "Blatt „Klecks-Werkstatt“ für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Wortstreifen drucken, Klebezettel und kleine Zettel bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Die beiden Tafelaufgaben verdeckt anschreiben",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -363,7 +481,8 @@
    "s": {
     "titel": "Die Klecks-Werkstatt",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -472,7 +591,7 @@
     },
     {
      "anw": "Bei F passt mehr als eine Ziffer unter den Klecks im Dividenden. Finde alle.",
-     "loesung": "Siehe unten.",
+     "loesung": "4, 5, 6, 7, 8 und 9.",
      "niveau": 3,
      "z": 0,
      "lin": "",

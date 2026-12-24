@@ -15,7 +15,7 @@
    ],
    "quelle": {
     "id": "th26-s-15",
-    "t": "den Freistaat Thüringen und ihre Heimatregion präsentieren in Bezug auf ausgewählte"
+    "t": "den Freistaat Thüringen und ihre Heimatregion präsentieren in Bezug auf ausgewählte Sehenswürdigkeiten/Besonderheiten und deren Bedeutung für die Region"
    }
   },
   "kinderziel": "Heute werden wir Fachleute für einen Ort in Thüringen und zeigen den anderen, warum er besonders ist.",
@@ -35,7 +35,7 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit zwei Besonderheiten und den fett gedruckten Wörtern auf der Karte",
+     "basis": "mit zwei Besonderheiten, die es vorher auf der Karte unterstrichen hat",
      "erw": "mit drei Besonderheiten und einer eigenen Frage an den Ort"
     }
    },
@@ -114,9 +114,11 @@
      "Stummer Impuls",
      "Kreisgespräch"
     ],
-    "tz": [],
-    "lehrer": "Legt ein grünes Herz auf die Karte von Deutschland, genau auf Thüringen.\nWartet und fragt dann: „Warum nennt man Thüringen das grüne Herz Deutschlands?“\nFragt weiter: „Ein Gast besucht uns. Welchen Ort zeigst du ihm?“\nStellt die Reisemesse vor: Heute wird jede und jeder Fachmann oder Fachfrau für einen Ort.",
-    "kinder": "Vermuten, zum Beispiel „Weil es in der Mitte liegt und viele Wälder hat“.\nNennen Orte, die sie kennen, und erzählen kurz davon.",
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt ein grünes Herz aus Papier auf die Deutschlandkarte, genau auf Thüringen.\nWartet und fragt dann: „Warum nennt man Thüringen das grüne Herz Deutschlands?“\nFragt weiter: „Ein Gast hat einen Tag Zeit. Welchen Ort zeigst du ihm, und warum gerade den?“\nSchreibt zwei genannte Orte mit „weil“ an die Tafel oder lässt die Begründung offen.\nStellt die Reisemesse vor: „Heute wird jedes Kind Fachmann oder Fachfrau für einen Ort. Am Ende wisst ihr, warum er für unser Land zählt.“",
+    "kinder": "Schauen auf Herz und Karte.\nVermuten zum Beispiel: „Weil es in der Mitte liegt und viele Wälder hat.“\nNennen Orte, die sie kennen, und versuchen eine Begründung: „Die Burg, weil sie alt ist.“\nMerken, dass eine gute Begründung noch fehlt.\nHören den Auftrag der Reisemesse.",
     "medien": [
      {
       "typ": "frei",
@@ -127,7 +129,7 @@
       "name": "Plakat „Unsere Reisemesse“"
      }
     ],
-    "kommentar": "Der Beiname verbindet Lage und Wälder und öffnet das Thema [[bpbth22]]. Die Frage nach dem Gast holt Erfahrungen ab und macht klar, wozu die Kinder etwas über ihren Ort wissen sollen."
+    "kommentar": "Die Frage nach dem Gast holt Erfahrungen ab und zeigt eine Lücke: Orte nennen geht leicht, begründen noch nicht. Daran arbeitet die ganze Stunde."
    },
    {
     "phase": "Erarbeitung",
@@ -145,12 +147,18 @@
      1,
      3
     ],
-    "lehrer": "Bildet Stammgruppen zu viert und verteilt die Orte: Eisenach, Weimar, Erfurt, Hainich. Schickt gleiche Orte zu Expertengruppen zusammen.\nKlärt vorab „Welterbe“: ein Ort, der für alle Menschen wertvoll ist und geschützt werden soll.\nFragt in den Gruppen: „Was würdest du einem Gast zuerst erzählen?“ und „Wo liegt dein Ort?“",
-    "kinder": "Lesen ihre Expertenkarte allein, unterstreichen Wichtiges und klären in der Expertengruppe unbekannte Wörter.\nSuchen ihren Ort im Atlas, tragen ihn im Reiseheft bei seiner Nummer ein (Erfurt ist schon gedruckt) und notieren die Besonderheiten in ihrer Zeile der Tabelle.\nÜben einen kurzen Vortrag.",
+    "lehrer": "Bildet sechs Stammgruppen zu viert und verteilt in jeder die vier Orte Eisenach, Weimar, Erfurt und Hainich.\nSchickt gleiche Orte zusammen: Jede Expertengruppe hat sechs Kinder und arbeitet in zwei Dreiergruppen.\nKlärt vorab „Welterbe“: „Ein Ort, der für alle Menschen wertvoll ist und deshalb geschützt wird.“\nFragt in den Gruppen: „Was erzählst du dem Gast zuerst?“, „Warum ist das wichtig?“ und „Wo liegt dein Ort, von Erfurt aus gesehen?“",
+    "kinder": "Lesen ihre Expertenkarte allein und unterstreichen Wichtiges.\nKlären in der Expertengruppe unbekannte Wörter.\nSuchen ihren Ort im Atlas, schreiben seinen Namen zur passenden Nummer (Erfurt ist schon eingetragen) und füllen ihre Zeile der Tabelle.\nÜben in der Dreiergruppe einen Vortrag von etwa zwei Minuten ohne Vorlesen.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Expertenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen für den Vortrag"
      },
      {
       "typ": "blatt",
@@ -166,14 +174,14 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Jede Karte ist kurz und allein nicht vollständig: Erst alle vier Fachleute ergeben ein Bild vom Land. So braucht jede Stimme die Gruppe.",
+    "kommentar": "Die Dreiergruppe in der Expertenrunde gibt jedem Kind Gelegenheit, den Vortrag einmal laut zu sagen, bevor es allein für seinen Ort verantwortlich ist.",
     "auftrag": [
      "20 Minuten",
      "Lest eure Karte, sucht den Ort auf der Karte, notiert Besonderheiten und übt den Vortrag.",
      "Zuerst allein, dann in der Expertengruppe",
      "Atlas, Wörterklärung auf der Karte, Satzanfänge an der Tafel",
      "Fertig, wenn jede und jeder den Vortrag ohne Ablesen halten kann.",
-     "Ein Kind der Gruppe hört zu und nennt, was fehlt.",
+     "Im Dreier spricht ein Kind, die anderen nennen, was noch fehlt.",
      "Expertenkarte und Reiseheft"
     ]
    },
@@ -187,11 +195,13 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
-    "lehrer": "Ruft: „Reist nach Erfurt, geht über die Krämerbrücke, klettert im Hainich auf den Baumkronenpfad.“",
-    "kinder": "Ahmen die Reise im Stehen nach und kehren zu ihren Stammgruppen zurück.",
+    "tz": [
+     3
+    ],
+    "lehrer": "Erklärt: „Die Tafel ist Norden. Ihr steht alle in Erfurt.“\nRuft nacheinander: „Zeigt nach Westen: Dort liegt Eisenach. Nach Osten: Dort liegt Weimar. Schräg nach Nordwesten: Dort liegt der Hainich.“\nLässt zu jedem Ort eine Bewegung machen: Burgzinne, Buch aufschlagen, hoch oben über die Bäume gehen.\nSchickt die Kinder danach in ihre Stammgruppen.",
+    "kinder": "Stehen auf und schauen zur Tafel.\nZeigen mit dem Arm in die Richtung und sprechen den Ortsnamen mit.\nMachen die Bewegung zum Ort.\nGehen mit Reiseheft und Atlas in die Stammgruppe.",
     "medien": [],
-    "kommentar": "Die Pause nutzt die Ortsnamen noch einmal und erleichtert den Wechsel der Gruppen."
+    "kommentar": "Die Pause übt nebenbei die Lage der Orte zueinander mit dem Körper und erleichtert den Wechsel der Gruppen."
    },
    {
     "phase": "Präsentationsphase",
@@ -208,12 +218,17 @@
      2,
      3
     ],
-    "lehrer": "Gibt die Reihenfolge vor: je Ort etwa fünf Minuten erzählen, nachfragen, eintragen.\nAchtet darauf, dass Zuhörende nicht abschreiben, sondern nachfragen: „Kannst du uns den Ort auf der Karte zeigen?“",
-    "kinder": "Stellen nacheinander ihren Ort vor und zeigen ihn auf der Karte.\nDie anderen fragen nach und ergänzen ihre Tabelle und die Nummern auf der Karte in eigenen Stichworten.",
+    "lehrer": "Gibt die Reihenfolge vor: Eisenach, Hainich, Erfurt, Weimar, also von West nach Ost, je etwa fünf Minuten erzählen, nachfragen, eintragen.\nAchtet darauf, dass niemand abschreibt, sondern nachfragt: „Zeig uns den Ort im Atlas.“ und „Warum ist das wichtig?“",
+    "kinder": "Stellen nacheinander ihren Ort vor und zeigen ihn im Atlas.\nDie anderen fragen nach und ergänzen Tabelle und Nummern auf der Karte in eigenen Stichworten.\nBitten den Experten, unklare Stellen noch einmal zu erklären.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen für den Vortrag"
      },
      {
       "typ": "frei",
@@ -225,12 +240,12 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Selbst vorstellen und zugleich für die anderen verantwortlich sein vertieft das Wissen. Die Karte verbindet Erzähltes mit der Lage.",
+    "kommentar": "Von West nach Ost ergibt die Reihenfolge eine Reise, an der sich die Lage der vier Orte ordnen lässt.",
     "auftrag": [
      "22 Minuten",
      "Stellt euren Ort vor und ergänzt Tabelle und Karte.",
      "In der Stammgruppe, nacheinander",
-     "Satzanfänge, Expertenkarte als Spickzettel nur in der Basisstufe",
+     "Satzstreifen; wer unsicher ist, darf die Expertenkarte als Spickzettel nehmen",
      "Fertig, wenn alle vier Zeilen ausgefüllt und alle Orte auf der Karte sind.",
      "Vergleicht eure Tabellen und fragt bei Unterschieden den Experten.",
      "Reiseheft Thüringen"
@@ -251,19 +266,25 @@
     "tz": [
      4
     ],
-    "lehrer": "Sammelt an der Tafel zu jedem Ort eine Begründung. Fragt: „Ist es ein Ort für Natur, für Geschichte, für Kultur?“\nFragt: „Manche Orte sind Welterbe. Was bedeutet das für uns als Besucher?“\nLässt jedes Kind die Aufgaben mit Stern bearbeiten.",
-    "kinder": "Begründen, zum Beispiel „Der Hainich ist wichtig, weil dort alte Buchenwälder geschützt werden“.\nÜberlegen Regeln wie „Ich bleibe auf den Wegen“.\nSchreiben ihre Empfehlung für den Gast auf und tauschen sie mit dem Nachbarkind aus.",
+    "lehrer": "Zeichnet die drei Spalten Natur, Geschichte, Kultur und fragt zu jedem Ort: „Wohin gehört er, und warum ist er für Thüringen wichtig?“\nZeigt, dass ein Ort in zwei Spalten stehen kann.\nFragt: „Manche Orte sind Welterbe. Was bedeutet das für uns als Besucher?“\nLässt jedes Kind auf der zweiten Seite des Reisehefts schreiben: alle die Aufgabe mit einem Stern, dann weiter, so weit die Zeit reicht.",
+    "kinder": "Begründen, zum Beispiel: „Der Hainich ist wichtig, weil dort alte Buchenwälder geschützt werden.“\nStreiten über Zweifelsfälle: „Die Wartburg ist Geschichte und Kultur.“\nÜberlegen Regeln wie „Ich bleibe auf den Wegen.“\nSchreiben ihre Empfehlung mit „weil“ und lesen sie dem Nachbarkind vor.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild mit den drei Spalten Natur, Geschichte, Kultur"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild Natur, Geschichte, Kultur"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen"
      }
     ],
-    "kommentar": "Erst das Ordnen und Begründen macht aus Einzelfakten eine Aussage über das Land. Die Schutzfrage greift den Lehrplan auf, ein Bewusstsein für historische Orte zu entwickeln."
+    "kommentar": "Das Einordnen zwingt zum Begründen und zeigt, dass Orte mehrfach bedeutsam sein können. Jedes Kind schreibt selbst eine Begründung auf."
    },
    {
     "phase": "Reflexion",
@@ -280,19 +301,19 @@
      2,
      4
     ],
-    "lehrer": "Zeigt das grüne Herz und fragt: „Was weißt du jetzt über unser Land, was du vorher nicht wusstest?“\nLässt auf einer Zielscheibe zwei Punkte setzen: Ich konnte meinen Ort erklären. Ich habe beim Zuhören nachgefragt.",
-    "kinder": "Nennen je eine Sache und kleben ihre Punkte.\nSagen, welchen Ort sie gern besuchen würden.",
+    "lehrer": "Zeigt das grüne Herz und fragt: „Ein Gast hat einen Tag. Welchen Ort empfiehlst du jetzt, und warum?“\nVergleicht mit den Begründungen vom Anfang: „Was kannst du jetzt genauer sagen?“\nLässt auf einer Zielscheibe mit zwei Feldern je einen Punkt setzen: „Ich konnte meinen Ort erklären.“ und „Ich habe beim Zuhören nachgefragt.“",
+    "kinder": "Nennen je einen Ort mit Begründung.\nVergleichen: „Vorher habe ich nur Burg gesagt, jetzt weiß ich, dass dort Luther übersetzt hat.“\nKleben ihre zwei Punkte.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Zielscheibe mit zwei Feldern, Klebepunkte, grünes Herz"
+      "name": "grünes Herz, Zielscheibe mit zwei Feldern, 48 Klebepunkte"
      }
     ],
-    "kommentar": "Die Zielscheibe trennt Sach- und Zusammenarbeit. So sieht die Lehrkraft, wo ein Ort oder das Nachfragen noch Unterstützung braucht."
+    "kommentar": "Dieselbe Frage wie im Einstieg macht den Lernzuwachs hörbar. Die Zielscheibe trennt Sache und Zusammenarbeit."
    }
   ],
-  "material": "Große Deutschlandkarte, grünes Herz aus Papier\nBlatt „Expertenkarten“, je Karte mehrfach kopiert und ausgeschnitten\nJe Kind das „Reiseheft Thüringen“, je Gruppe ein Atlas\nPlakat „Unsere Reisemesse“, Zielscheibe und Klebepunkte, Tafelbild Natur, Geschichte, Kultur, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Vier Orte stehen für das Land: Sie werden vorgestellt, verortet und in ihrer Bedeutung begründet.\n– Landkreise, Flüsse, Wappen und Geschichte folgen in eigenen Stunden. Die Gedenkstätte Buchenwald braucht eine eigene, sorgsam vorbereitete Einheit.\n\nDifferenzierung\n– Basis: Eisenach und Hainich haben die kürzesten Karten, Satzanfänge, Partnerkind in der Expertengruppe.\n– Erweitert: Erfurt und Weimar mit mehr Angaben, Vergleich zweier Orte, eigene Schutzregel.\n– Sprache: Welterbe, Ritualbad, Baumkronenpfad an der Tafel mit Bild oder Erklärung.\n– Kinder, die erst kurz in Thüringen leben, dürfen zum Vergleich von einem Ort aus ihrer früheren Heimat erzählen.\n\nErwartete Einträge im Reiseheft\n– Eisenach: Wartburg, Welterbe, Luther übersetzte das Neue Testament.\n– Weimar: Goethe und Schiller, Bauhaus 1919, Weimarer Republik.\n– Erfurt: Landeshauptstadt, Krämerbrücke, Alte Synagoge, Dom und Severikirche.\n– Hainich: Nationalpark, alte Buchenwälder, Weltnaturerbe, Baumkronenpfad.\n– Karte: 1 Eisenach, 2 Hainich, 3 Weimar.\n\nWenn die Zeit knapp wird\n– Die Sternaufgaben werden zur Hausaufgabe, in der Sicherung reicht eine Begründung je Ort.",
+  "material": "1 große Deutschlandkarte, 1 grünes Herz aus Papier\n10 Atlanten (je Gruppe einer)\n1 Zielscheibe mit zwei Feldern, 48 Klebepunkte, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Aufgaben mit zwei und drei Sternen werden zur Hausaufgabe, in der Sicherung reicht eine Begründung je Ort.\n– Ein Experte fehlt: Zwei Kinder einer anderen Gruppe mit demselben Ort tragen bei der Stammgruppe vor.\nErwartete Ergebnisse\n– Karte: 1 Eisenach, 2 Hainich, 3 Weimar.\n– Eisenach: Wartburg, Welterbe, Luther. Weimar: Goethe, Schiller, Bauhaus, Republik. Erfurt: Landeshauptstadt, Krämerbrücke, Synagoge, Mikwe, Dom. Hainich: Buchenwälder, Weltnaturerbe, Baumkronenpfad.\nOrganisation\n– Stammgruppennummern und Orte vorher an die Tafel schreiben.\n– Fragt ein Kind bei Weimar nach Buchenwald: kurz sagen, dass dort eine Gedenkstätte an Verbrechen erinnert, und eine eigene Stunde dazu zusagen.",
   "sachanalyse": "Thüringen im Überblick\n– Thüringen liegt in der Mitte Deutschlands und heißt wegen Lage und Wäldern „grünes Herz Deutschlands“ [[bpbth22]]\n– Rund 2,1 Millionen Menschen leben hier, Landeshauptstadt ist Erfurt [[thheu21]]\n\nDie vier Orte\n– Die Wartburg bei Eisenach ist UNESCO-Welterbe, Luther übersetzte dort das Neue Testament [[unwar]]\n– In Weimar gründete Walter Gropius 1919 das Bauhaus [[bauko]]\n– Weimar ist die Stadt von Goethe und Schiller und Gründungsort der Weimarer Republik (1919) [[thkre19]]\n– Die Krämerbrücke in Erfurt ist 120 m lang [[thkre19]]\n– Alte Synagoge, Mikwe und Steinernes Haus in Erfurt sind UNESCO-Welterbe [[unerf]]\n– Dom und Severikirche stehen über dem Domplatz in Erfurt [[mvpth]]\n– Der Nationalpark Hainich mit alten Buchenwäldern ist UNESCO-Weltnaturerbe [[unmpl]]\n– Im Hainich gibt es einen Baumkronenpfad [[mvpth]]\n\nVorstellungen der Kinder\n– Kinder kennen einzelne Orte, etwa von Ausflügen, aber oft nicht ihre Lage zueinander [[adaerde18 224]]",
   "lernvoraussetzungen": "Die Kinder kennen Thüringen als ihr Bundesland und haben schon einzelne Orte besucht. Sie können einen Ort im Atlas suchen und kurze Sachtexte lesen. Die Arbeit in Gruppen mit festem Auftrag ist bekannt.",
   "lv": {
@@ -364,53 +385,145 @@
    "Der Schüler kann in der Stammgruppe verständlich und mit eigenen Worten seinen Ort mit seiner Lage auf der Karte vorstellen.",
    "Der Schüler kann mit Hilfe des Atlas richtig die Orte auf der Thüringenkarte eintragen.",
    "Der Schüler kann am Beispiel eines Ortes mit einer Begründung erklären, warum er für Thüringen wichtig ist."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine Tagesreise planen",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt den Auftrag: „Ihr startet in Erfurt und besucht an einem Tag zwei der anderen Orte. Plant die Reihenfolge so, dass ihr nicht hin und her fahrt. Sagt die Himmelsrichtungen und bei jedem Ziel einen Grund.“\nLässt zwei Paare ihre Reise vorstellen und die Klasse am Atlas prüfen.",
+   "kinder": "Suchen im Atlas, wie die Orte zueinander liegen.\nSchreiben auf die Rückseite des Reisehefts zum Beispiel: „Von Erfurt nach Westen nach Eisenach, weil dort die Wartburg ist. Dann nach Nordosten zum Hainich, weil dort alte Buchen wachsen.“\nBegründen ihre Reihenfolge.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b2"
+    },
+    {
+     "typ": "frei",
+     "name": "je Paar ein Atlas"
+    }
+   ],
+   "kommentar": "Die Kinder wenden Lage und Bedeutung zugleich an und entscheiden selbst. Lohnt sich, wenn die Sicherung früh fertig ist."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Expertenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Eisenach: Hier steht die Wartburg. Martin Luther übersetzte dort das Neue Testament, einen Teil der Bibel. Die Wartburg ist Welterbe: Sie ist für alle Menschen wertvoll und wird geschützt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Weimar: die Stadt der Dichter Goethe und Schiller. 1919 gründete Walter Gropius hier das Bauhaus, eine Schule für Gestaltung. 1919 entstand hier auch die Weimarer Republik, eine Demokratie.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Erfurt: die Landeshauptstadt. Die Krämerbrücke ist 120 m lang, auf ihr stehen Häuser. Alte Synagoge, Mikwe (Ritualbad) und Steinernes Haus sind Welterbe. Am Domplatz: Dom und Severikirche.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hainich: ein Nationalpark, also ein streng geschütztes Gebiet. Hier wachsen alte Buchenwälder, sie sind Weltnaturerbe. Auf dem Baumkronenpfad läufst du hoch zwischen den Baumkronen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzstreifen für Vortrag und Begründung",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Mein Ort heißt …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dort gibt es …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Von Erfurt aus liegt er im …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Ort ist wichtig, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild Natur, Geschichte, Kultur",
+    "art": "text",
+    "text": "Warum zählt der Ort für Thüringen?\n\nNatur          Geschichte          Kultur\n\nMögliche Einträge:\nNatur: Hainich (alte Buchenwälder)\nGeschichte: Wartburg (Luther), Weimar (1919), Erfurt (Synagoge und Mikwe)\nKultur: Weimar (Goethe, Schiller, Bauhaus), Wartburg, Erfurt (Dom, Krämerbrücke)"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Expertenkarten sechsmal drucken und auf festem Papier ausschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Satzstreifen und Reisehefte für 24 Kinder kopieren",
+    "tage": 1
+   },
+   {
+    "t": "10 Atlanten mit Thüringenkarte bereitlegen und prüfen, ob Eisenach, Weimar und Hainich darin stehen",
+    "tage": 2
+   },
+   {
+    "t": "Deutschlandkarte aufhängen, grünes Herz aus Papier zuschneiden, Zielscheibe zeichnen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Vier Orte zeigen die vier Arten, wie ein Ort für ein Land bedeutsam werden kann: durch Natur, durch ein Ereignis, durch Menschen mit Werken und durch die Aufgabe als Hauptstadt. Wer an ihnen begründen gelernt hat, kann jeden weiteren Ort mit denselben Fragen prüfen. Vollständigkeit ist deshalb nicht nötig.",
+   "gegenwart": "Viertklässler sind in Erfurt, auf der Wartburg oder im Hainich gewesen, bei Ausflügen oder mit der Familie, und hören die Namen im Wetterbericht. Sie haben die Orte aber oft als einzelne Erlebnisse gespeichert. Die Stunde verbindet diese Erlebnisse mit einer Karte und einem Grund.",
+   "zukunft": "In Klasse 5 und später werden Räume über Lage, Nutzung und Bedeutung beschrieben. Das Verorten im Atlas und der Satz mit „weil“ sind die Werkzeuge dafür. Die Frage nach Schutz und Pflege bereitet das spätere Nachdenken über Denkmal- und Naturschutz vor.",
+   "struktur": "Jeder Ort verbindet eine Lage mit etwas, das dort ist, und mit einem Grund, warum es zählt. Diese drei Dinge hängen zusammen, aber sie sind nicht dasselbe: Erfurt liegt in der Mitte, hat die Krämerbrücke und ist als Hauptstadt wichtig. Die Tabelle trennt „Das gibt es dort“ bewusst von „Darum ist er wichtig“.",
+   "zugang": "Die Frage, welchen Ort man einem Gast zeigt, ist offen und gehört den Kindern. Sie führt sofort zu der Schwierigkeit, eine Wahl zu begründen. Die eigene Zuständigkeit für einen Ort und die Karte im Atlas machen die Antwort dann nachprüfbar.",
+   "bildung": "Bildungsinhalt ist, dass ein Land nicht nur aus Grenzen besteht, sondern aus Orten, denen Menschen aus Gründen Wert geben und die sie deshalb schützen. Die Kinder sollen erfahren, dass sie diese Gründe benennen, vergleichen und selbst gewichten dürfen. Sie erleben sich dabei als jemand, der anderen das eigene Land erklären kann.",
+   "reduktion": "Ausgewählt sind vier Orte mit je wenigen Angaben. Landkreise, Flüsse, Wappen und die Landesgeschichte fehlen, die Gedenkstätte Buchenwald braucht eine eigene, sorgsam geplante Einheit. „Welterbe“ wird als „für alle Menschen wertvoll und geschützt“ erklärt. Das lässt die Verfahren der UNESCO weg, trifft aber den Sinn.",
+   "lernaufgabe": "„Werde Fachfrau oder Fachmann für deinen Ort und erkläre den anderen, warum er für Thüringen zählt.“ Die Aufgabe verlangt mehr als Vorlesen, weil die Zuhörenden nachfragen und eintragen müssen. Dabei entstehen echte Fragen an die Sache.",
+   "methodik": "Im Gruppenpuzzle hat jedes Kind Wissen, das den anderen drei fehlt, und muss es verständlich weitergeben. Ein Lehrervortrag mit Bildern wäre kürzer, ließe aber die Kinder zuhören statt begründen. Der Atlas steht vor dem Vortrag, damit die Lage selbst gesucht und nicht nur gezeigt wird. Das Einordnen an der Tafel kommt erst danach, weil es Wissen über alle vier Orte braucht.",
+   "diff": "Alle arbeiten an einem Ort, verorten ihn und begründen. Unsichere Kinder bekommen die kurzen Karten zu Eisenach oder Hainich, Satzstreifen und eine Dreiergruppe mit starkem Partner. Sichere Kinder übernehmen Erfurt oder Weimar, vergleichen zwei Orte und formulieren eine Schutzregel. Kinder, die erst kurz hier leben, dürfen in der Stammgruppe zum Vergleich von einem Ort aus ihrer früheren Heimat erzählen. Entschieden wird bei der Kartenverteilung.",
+   "schwierig": "Kinder lesen die Karte ab: Die Lehrkraft lässt die Karte umdrehen und fragt nach zwei Dingen. Kinder halten Welterbe für „sehr alt“: nachfragen, wer den Ort schützt und für wen. Stadt und Bundesland werden gleichgesetzt: am Atlas Erfurt antippen und dann den ganzen Umriss nachfahren.",
+   "momente": "In der Expertengruppe: Fragt ein Kind nach einem unbekannten Wort oder überliest es es? Beim Vortrag: Zeigt es den Ort richtig im Atlas und sagt eine Richtung von Erfurt aus? Beim Schreiben: Nennt der „weil“-Satz einen Grund für das Land oder nur ein persönliches Gefallen?"
+  }
  },
  "blaetter": [
-  {
-   "id": "b1",
-   "name": "Expertenkarten",
-   "s": {
-    "titel": "Expertenkarten zum Ausschneiden",
-    "groesse": 14
-   },
-   "bs": [
-    {
-     "titel": "Expertenkarte 1: Eisenach",
-     "text": "Bei Eisenach steht die **Wartburg**. Sie ist **UNESCO-Welterbe**. Martin Luther übersetzte hier das Neue Testament.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Expertenkarte 2: Weimar",
-     "text": "Weimar ist die Stadt von **Goethe** und **Schiller**. Walter Gropius gründete hier 1919 das **Bauhaus**. In Weimar wurde 1919 auch die Weimarer Republik gegründet.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Expertenkarte 3: Erfurt",
-     "text": "Erfurt ist die **Landeshauptstadt**. Die **Krämerbrücke** ist 120 Meter lang. Die Alte Synagoge, die Mikwe (ein Ritualbad) und das Steinerne Haus sind **UNESCO-Welterbe**. Über dem Domplatz stehen der Dom und die Severikirche.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Expertenkarte 4: Hainich",
-     "text": "Der **Nationalpark Hainich** schützt alte **Buchenwälder**. Er ist **UNESCO-Weltnaturerbe**. Dort gibt es auch einen **Baumkronenpfad**.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    }
-   ]
-  },
   {
    "id": "b2",
    "name": "Reiseheft Thüringen",
    "s": {
     "titel": "Reiseheft Thüringen",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -469,7 +582,15 @@
      "anw": "Welcher Ort gefällt dir am besten? Schreibe: Am besten gefällt mir …, weil …",
      "loesung": "Zum Beispiel: Am besten gefällt mir die Wartburg, weil Luther dort das Neue Testament übersetzt hat.",
      "niveau": 1,
-     "z": 3,
+     "z": 5,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welche Frage hast du noch an einen der Orte? Schreibe sie auf.",
+     "loesung": "Zum Beispiel: Wie lange brauchte Luther für das Übersetzen?",
+     "niveau": 2,
+     "z": 4,
      "lin": "4",
      "typ": "aufgabe"
     },
@@ -477,7 +598,7 @@
      "anw": "Ein Gast hat nur einen Tag. Wohin führst du ihn? Begründe.",
      "loesung": "Zum Beispiel: Ich führe ihn in den Hainich, weil dort alte Buchenwälder geschützt werden.",
      "niveau": 2,
-     "z": 4,
+     "z": 5,
      "lin": "4",
      "typ": "aufgabe"
     },
@@ -485,7 +606,7 @@
      "anw": "Schreibe eine Regel, wie Besucher einen dieser Orte schützen können. Warum ist sie wichtig?",
      "loesung": "Zum Beispiel: Im Nationalpark bleibe ich auf den Wegen, damit Pflanzen und Tiere nicht gestört werden.",
      "niveau": 3,
-     "z": 4,
+     "z": 5,
      "lin": "4",
      "typ": "aufgabe"
     }

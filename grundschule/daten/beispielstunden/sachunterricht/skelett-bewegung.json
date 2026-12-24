@@ -1,12 +1,12 @@
 {
  "thema": "sachunterricht/skelett-bewegung",
  "titel": "Ziehen, nicht drücken: Warum dein Arm zwei Muskeln braucht",
- "kurz": "Die Kinder fühlen ihre Armmuskeln, bauen ein Modell mit zwei Gummibändern und erklären, warum Beuger und Strecker Gegenspieler sind.",
+ "kurz": "Die Kinder fühlen ihre Armmuskeln, bauen ein Modell mit zwei Schnüren und erklären, warum Beuger und Strecker Gegenspieler sind.",
  "klasse": "3",
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Zusammenhänge zwischen Lebensstil und Gesundheit erkennen",
+  "grobziel": "Am Zusammenspiel der Armmuskeln erklären, wie Bewegung entsteht, und begründen, warum regelmäßige Bewegung Muskeln gesund hält",
   "grobMeta": {
    "th": [
     "sach",
@@ -43,7 +43,7 @@
      "subj": "Der Schüler",
      "bed": "mit Hilfe der Bauschritte",
      "mass": "funktionsfähig",
-     "inhalt": "ein Armmodell mit zwei Gummibändern als Muskeln",
+     "inhalt": "ein Armmodell mit zwei Schnüren als Muskeln",
      "op": "bauen"
     },
     "th": [
@@ -53,8 +53,8 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit vorgestanzten Löchern und Klebepunkten in zwei Farben an den Befestigungsstellen",
-     "erw": "mit selbst gesuchten Befestigungsstellen und dem Vergleich zweier Stellen"
+     "basis": "mit vorgestanzten Löchern und Klebepunkten in zwei Farben",
+     "erw": "mit einer selbst gelochten zweiten Stelle für die vordere Schnur und dem Vergleich beider"
     }
    },
    {
@@ -98,7 +98,7 @@
   ],
   "phasen": [
    {
-    "phase": "Einstieg",
+    "phase": "Einstieg: Wer hebt das Mäppchen?",
     "min": 10,
     "soz": [
      "kl",
@@ -106,19 +106,21 @@
     ],
     "ort": "Halbkreis",
     "methoden": [
-     "Lernspiel",
+     "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
-    "lehrer": "Spielt das Roboter-Spiel an: „Deine Ellenbogen sind eingerostet. Versuche, dir mit steifem Arm an die Nase zu fassen.“\nFragt: „Was muss passieren, damit es doch klappt?“ Löst die Arme und lässt es noch einmal probieren.\nFragt weiter: „Der Unterarm ist aus Knochen. Ein Knochen bewegt sich nicht von allein. Wer bewegt ihn?“\nHält die Vermutungen an der Tafel fest, ohne sie zu bewerten.",
-    "kinder": "Probieren mit steifen Armen und merken, dass die Hand nicht zur Nase kommt.\nNennen das Ellenbogengelenk als Stelle, an der sich der Arm knickt.\nVermuten, zum Beispiel „Die Muskeln“, „Der Muskel drückt den Arm hoch und runter“ oder „Die Knochen machen das“.",
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt den Unterarm auf den Tisch, ein Mäppchen in der Hand, und hebt es wortlos langsam zur Schulter. Wiederholt das zweimal.\nLässt es die Kinder nachmachen und dabei mit der anderen Hand den Unterarm drücken: „Was ist darin hart?“\nFragt: „Der Knochen bewegt sich nicht von allein. Wer bewegt ihn?“\nHält die Vermutungen an der Tafel fest, ohne sie zu bewerten.\nNennt das Ziel: „Wir bauen einen Arm und finden heraus, wer ihn hebt und wer ihn senkt.“",
+    "kinder": "Heben ihr Mäppchen und spüren den harten Knochen.\nNennen den Ellenbogen als die Stelle, an der sich der Arm knickt.\nVermuten, zum Beispiel: „Die Muskeln“, „Der Muskel drückt den Arm hoch und runter“ oder „Die Knochen machen das selbst“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Tafel mit der Frage: Wer bewegt den Unterarm?"
+      "name": "je Kind das eigene Mäppchen, Tafel mit der Frage „Wer bewegt den Unterarm?“"
      }
     ],
-    "kommentar": "Die Einschränkung macht das Gelenk erlebbar, bevor es benannt wird. Die Vermutungen zeigen, ob Kinder an einen drückenden Muskel denken. Daran kann die Stunde später anknüpfen."
+    "kommentar": "Eine alltägliche Bewegung wird durch die Verlangsamung fragwürdig. Die Vermutungen zeigen, ob Kinder an einen drückenden Muskel denken, und daran wird später das Modell geprüft."
    },
    {
     "phase": "Fühlen und vermuten",
@@ -135,23 +137,19 @@
     "tz": [
      1
     ],
-    "lehrer": "Impuls: „Lege eine Hand auf deinen Oberarm. Beuge den Arm und drücke dabei die Faust unter die Tischplatte nach oben. Dann drücke mit der Faust von oben auf den Tisch. Wo wird es hart?“\nKlebt die Wortkarten Bizeps und Trizeps an ein Armschema an der Tafel.\nFragt: „Warum gibt es zwei Muskeln? Was meinst du?“ Gibt den Satzanfang „Ich vermute, dass der Arm zwei Muskeln hat, weil …“.",
+    "lehrer": "Sagt: „Lege eine Hand auf deinen Oberarm. Drücke mit der anderen Faust von unten gegen die Tischplatte. Dann drücke von oben auf den Tisch. Wo wird es hart?“\nKlebt die Wortkarten an ein Armbild an der Tafel: Bizeps vorne, Trizeps hinten.\nFragt: „Warum hat der Arm zwei Muskeln? Was vermutet ihr?“ Gibt den Satzanfang „Ich vermute, dass der Arm zwei Muskeln hat, weil …“.",
     "kinder": "Fühlen abwechselnd vorne und hinten am Oberarm und tauschen sich mit dem Partnerkind aus: „Beim Hochdrücken wird es vorne hart, beim Herunterdrücken hinten.“\nDenken zuerst allein, dann zu zweit über die Frage nach und nennen ihre Vermutung.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Wortkarten „Bizeps“, „Trizeps“, „Beuger“, „Strecker“"
-     },
-     {
-      "typ": "thema",
-      "ref": "sachunterricht/skelett-bewegung?abschnitt=versuche",
-      "name": "Versuch Muskelmodell im Thema"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Muskeln"
      }
     ],
-    "kommentar": "Das Fühlen am eigenen Körper liefert die Beobachtung, die das Modell anschließend erklärt. Mit dem Druck gegen den Tisch werden beide Muskeln deutlich spürbar. Die Vermutung bleibt offen und wird am Modell geprüft."
+    "kommentar": "Der Druck gegen den Tisch macht erst den vorderen und dann den hinteren Muskel deutlich spürbar. Diese Beobachtung am eigenen Körper soll das Modell anschließend erklären."
    },
    {
-    "phase": "Erarbeitung",
+    "phase": "Armmodell bauen und prüfen",
     "min": 28,
     "soz": [
      "pa"
@@ -165,16 +163,21 @@
      2,
      3
     ],
-    "lehrer": "Zeigt kurz ein fertiges Armmodell und bespricht die drei Bauschritte: Pappstreifen mit der Klammer verbinden, Band A vorne befestigen, Band B hinten befestigen.\nGeht herum und fragt: „An welchem Band ziehst du? Was macht der Arm? Was passiert, wenn du am Band schiebst?“\nHilft beim Einhängen der Bänder. Schnellen Paaren: „Versetzt das vordere Band näher ans Gelenk. Was ändert sich?“",
-    "kinder": "Bauen zu zweit das Modell: ein Kind hält, ein Kind befestigt, dann Wechsel.\nZiehen nacheinander an Band A und Band B und versuchen, mit einem Band zu schieben.\nTragen ihre Beobachtungen in die Tabelle ein und beantworten die Sternaufgaben.",
+    "lehrer": "Zeigt kurz ein fertiges Modell: Der senkrechte Streifen ist der Oberarm, der waagrechte der Unterarm.\nBespricht die drei Bauschritte an der Tippkarte.\nSagt: „Das Modell liegt flach auf dem Tisch. So fällt der Unterarm nicht von allein herunter.“\nGeht herum und fragt: „An welcher Schnur ziehst du? Was macht der Arm? Was passiert, wenn du an der Schnur schiebst?“\nHilft beim Knoten und hält den Kindern bei Bedarf den Oberarm fest.\nLegt für schnelle Paare den Locher bereit.",
+    "kinder": "Bauen zu zweit: Ein Kind hält, ein Kind knotet und fädelt, dann wird gewechselt.\nHalten den Oberarm fest und ziehen nacheinander oben an Schnur A und Schnur B.\nVersuchen, mit einer Schnur zu schieben.\nTragen ihre Beobachtungen in die Tabelle ein und bearbeiten die Sternaufgaben.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tippkarte Bauschritte"
+     },
+     {
       "typ": "frei",
-      "name": "je Paar: zwei Pappstreifen mit Löchern, eine Musterbeutelklammer, zwei Gummibänder, Locher"
+      "name": "je Paar 2 Pappstreifen mit Löchern, 1 Musterbeutelklammer, 2 Schnüre, 1 Locher für 4 Paare"
      },
      {
       "typ": "werkz",
@@ -182,15 +185,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Am Modell wird sichtbar, was am Arm unter der Haut verborgen bleibt: Ein Band kann nur ziehen. Erst das zweite Band bringt den Unterarm zurück. Die Schiebe-Probe prüft die Vorstellung vom drückenden Muskel direkt.",
+    "kommentar": "Am Modell wird sichtbar, was unter der Haut verborgen bleibt: Ein Zug hebt, erst ein zweiter Zug von der anderen Seite senkt. Die Schiebe-Probe prüft die Vorstellung vom drückenden Muskel direkt.",
     "auftrag": [
      "25 Minuten",
-     "Baut das Armmodell, zieht an beiden Bändern und schreibt auf, was passiert.",
+     "Baut das Armmodell, zieht an beiden Schnüren und schreibt auf, was passiert.",
      "Mit dem Partnerkind",
-     "Bauschritte an der Tafel, Bild auf dem Blatt, Tippkarte am Lehrertisch",
-     "Fertig, wenn die Tabelle voll ist und mindestens eine Sternaufgabe gelöst ist.",
-     "Zeigt eurem Nachbarpaar, wie sich euer Arm beugt und streckt.",
+     "Bild auf dem Blatt, Tippkarte, Vorführmodell",
+     "Fertig, wenn die Tabelle voll ist und eine Sternaufgabe gelöst ist.",
+     "Zeigt eurem Nachbarpaar, wie euer Arm sich beugt und streckt.",
      "Blatt „Mein Armmodell“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut mit vorgestanzten Löchern und Farbpunkten, füllt die Tabelle und malt Beuger und Strecker an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Locht eine zweite Stelle für Schnur A näher an der Klammer, vergleicht den Zug und schreibt die Begründung mit „weil“."
+     }
     ]
    },
    {
@@ -225,16 +238,17 @@
     "tz": [
      3
     ],
-    "lehrer": "Lässt ein Paar am Modell zeigen und dabei erklären. Fragt: „Welches Band ist der Beuger? Welches ist der Strecker? Was macht der andere in dieser Zeit?“\nEntwickelt an der Tafel den Merksatz: Muskeln können nur ziehen. Beuger und Strecker arbeiten als Gegenspieler.\nVergleicht Modell und Arm: „Was ist am Modell anders als an deinem Arm?“ Ergänzt: Muskeln ziehen über Sehnen an den Knochen.",
-    "kinder": "Erklären: „Wenn ich an Band A ziehe, beugt sich der Arm. Band B wird dabei mitgezogen und macht nichts.“\nOrdnen zu: Pappe ist Knochen, Klammer ist Gelenk, Gummiband ist Muskel.\nNennen Unterschiede, zum Beispiel „Mein Muskel wird dick, das Band nicht“.",
+    "lehrer": "Lässt ein Paar am großen Modell zeigen und erklären. Fragt: „Welche Schnur ist der Beuger? Welche ist der Strecker? Was macht die andere in dieser Zeit?“\nZeigt, dass das Schnurstück zwischen Loch und Unterarm beim Ziehen kürzer wird: „So wird auch der Muskel kürzer.“\nEntwickelt den Merksatz an der Tafel.\nVergleicht Modell und Arm: „Was ist anders?“ Ergänzt: Muskeln ziehen über Sehnen am Knochen.",
+    "kinder": "Erklären: „Wenn ich an Schnur A ziehe, beugt sich der Arm. Schnur B rutscht dabei mit und zieht nicht.“\nOrdnen zu: Pappe ist Knochen, Klammer ist Gelenk, Schnur ist Muskel.\nNennen Unterschiede, zum Beispiel: „Mein Muskel wird dick, die Schnur nicht.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Vorführmodell aus großen Pappstreifen"
+      "name": "großes Vorführmodell"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild mit Merksatz"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild Merksatz"
      }
     ],
     "kommentar": "Die Sprache zur Handlung sichert den Begriff Gegenspieler. Der Vergleich von Modell und Körper verhindert, dass Kinder das Modell für den Arm selbst halten."
@@ -255,7 +269,7 @@
      3,
      4
     ],
-    "lehrer": "Stellt das zweite Blatt vor. Liest bei Bedarf die Aussagen vor.\nWeist auf die Sterne hin: Alle lösen Lückentext und Ankreuzen, danach wählt jedes Kind.\nBei der Knie-Aufgabe: „Setz dich auf die Stuhlkante, strecke das Bein und fühle oben und unten am Oberschenkel.“",
+    "lehrer": "Stellt das zweite Blatt vor und liest bei Bedarf die Aussagen vor.\nSagt: „Alle lösen Aufgabe 1 und 2. Danach wählt ihr eine Sternaufgabe.“\nBei der Knie-Aufgabe: „Setz dich auf die Stuhlkante, strecke das Bein und fühle oben und unten am Oberschenkel.“",
     "kinder": "Ergänzen den Lückentext, prüfen die Aussagen und wählen eine Aufgabe mit Stern.\nVergleichen mit dem Partnerkind und begründen Unterschiede.",
     "medien": [
      {
@@ -272,6 +286,16 @@
      "Fertig, wenn Text und Kreuze fertig sind und eine Sternaufgabe gelöst ist.",
      "Vergleicht zu zweit, dann gemeinsam an der Tafel.",
      "Blatt „Beuger und Strecker“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lückentext mit Wortspeicher und Ankreuzen, dann die Knie-Aufgabe am eigenen Bein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Aufgabe 4: die Aussage von Mia prüfen und am Modell belegen."
+     }
     ]
    },
    {
@@ -289,7 +313,7 @@
      3,
      4
     ],
-    "lehrer": "Fragt noch einmal: „Wer bewegt den Unterarm? Was weißt du jetzt?“\nSagt: „Muskeln bleiben nur stark, wenn man sie übt. Wann bekommen deine Muskeln heute etwas zu tun?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum es zwei Muskeln braucht.“\nGibt den Ausblick auf die Gelenke in der nächsten Stunde.",
+    "lehrer": "Fragt noch einmal: „Wer bewegt den Unterarm? Was weißt du jetzt?“\nSagt: „Muskeln bleiben nur stark, wenn man sie übt. Wann haben deine Muskeln heute etwas zu tun?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum der Arm zwei Muskeln braucht.“",
     "kinder": "Beantworten die Frage vom Anfang: „Die Muskeln ziehen. Einer beugt, der andere streckt.“\nNennen zwei Gelegenheiten, zum Beispiel Hofpause, Schulweg zu Fuß oder Sportunterricht.\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
@@ -300,8 +324,8 @@
     "kommentar": "Die Rückkehr zur Anfangsfrage macht den Lernzuwachs hörbar. Der Blick auf den Schultag verbindet den Bau des Arms mit gesunder Lebensweise, ohne einzelne Kinder und ihren Körper zu bewerten."
    }
   ],
-  "material": "Je Paar: zwei Pappstreifen (etwa 25 cm mal 4 cm) mit vorgestanzten Löchern (beim Unterarm liegt das Loch für das Gelenk etwa 5 cm vom Ende, damit Band B dahinter befestigt werden kann), eine Musterbeutelklammer, zwei Gummibänder, ein Locher zum Nachlochen\nFür die Lehrkraft: großes Vorführmodell, Wortkarten Bizeps, Trizeps, Beuger, Strecker, Armschema an der Tafel, Bilder von Pause, Schulweg und Sport, Tippkarte mit den Bauschritten\nFür jedes Kind: Blatt „Mein Armmodell“ und Blatt „Beuger und Strecker“\nVorher ausprobieren: Das Modell mit den eigenen Gummibändern bauen und prüfen, ob es sich beugt und streckt.",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Einsicht: Ein Muskel kann nur ziehen, darum braucht es für Hin und Zurück zwei Gegenspieler. Knochennamen und Gelenkarten folgen in eigenen Stunden.\n– Fühlen, Bauen und Erklären greifen ineinander: Der eigene Arm liefert die Beobachtung, das Modell die Erklärung.\n\nDifferenzierung\n– Basis: vorbereitete Löcher mit Farbpunkten, Wortkarten, Bild auf dem Blatt, Sternaufgabe mit einem Stern.\n– Erweitert: Band versetzen und vergleichen, Knie untersuchen, Aussage vom drückenden Muskel prüfen.\n– Kinder mit Prothese, Rollstuhl oder eingeschränkter Armbewegung arbeiten am Modell und am Arm eines Partners nur, wenn beide zustimmen. Niemand muss etwas vorzeigen.\n\nSicherheit\n– Gummibänder werden nur am Modell gespannt und nicht geschnippt.\n– Die Spitzen der Klammer werden flach umgebogen.\n– Das Lochen am Pappstreifen geschieht am Tisch und nicht auf dem Schoß.\n\nWenn die Zeit knapp wird\n– Die Löcher sind vorgestanzt und das Band wird schon vorher eingeknotet.\n– In der Übung reichen Lückentext und Ankreuzen.",
+  "material": "Je Paar: 2 gelochte Pappstreifen, 1 Musterbeutelklammer, 2 Schnüre (50 cm)\n4 Locher für die schnellen Paare\nJe Kind: Blätter „Mein Armmodell“ und „Beuger und Strecker“, Rot- und Blaustift, eigenes Mäppchen\n1 großes Vorführmodell",
+  "notizen": "Plan B\n– Zeit knapp: Schnüre schon vorher am Unterarm anknoten. In der Übung reichen Aufgabe 1 und 2.\n– Arm beugt sich nicht: Klammer lockern, Loch für Schnur A weiter von der Klammer setzen.\nErwartete Ergebnisse\n– Schnur A beugt, Schnur B streckt, Schieben bewirkt nichts.\n– Beim Faustmachen spürt man Muskeln am Unterarm, am Handgelenk die Sehnen.\nSicherheit\n– Spitzen der Klammer flach umbiegen. Schnur nicht um Finger oder Hals wickeln. Am Tisch lochen.\nVielfalt\n– Wer einen Arm nicht bewegen kann oder mag, fühlt am anderen Arm oder arbeitet nur am Modell. Niemand muss etwas vorzeigen.",
   "sachanalyse": "Muskeln als Antrieb\n– Für die Bewegung sorgen Muskeln, die am Skelett befestigt sind [[gvmus]]\n– Zieht sich ein Muskel zusammen, überträgt die Sehne den Zug auf den Knochen und der Knochen bewegt sich [[iqseh]]\n– Beuger und Strecker sind Gegenspieler: Beim Beugen des Unterarms zieht sich der Bizeps zusammen, der Trizeps entspannt sich [[iqmu]]\n– Skelettmuskeln steuern wir bewusst. Herzmuskel und glatte Muskeln im Verdauungstrakt arbeiten ohne unseren Willen [[gvmus]]\n– Muskeln bleiben nur durch Übung stark, schon wenige Übungen am Tag helfen [[bzgahalt 9]]\n\nSkelett und Gelenke\n– Das Skelett eines Erwachsenen hat etwa 210 Knochen, es trägt den Körper und ist sehr beweglich [[iqsk]]\n– Das Knie lässt sich beugen, strecken und etwas drehen, es ist ein Dreh-Scharniergelenk [[iqkni]]\n– Knorpel überzieht die Knochenenden, vermindert die Reibung und verteilt den Druck [[iqge]]\n– Die Gelenkflüssigkeit wirkt wie ein Schmiermittel [[iqhue]]\n– Bänder halten die Gelenke stabil [[gbbew]]\n\nBewegung und Gesundheit\n– Sich jeden Tag bewegen und langes Sitzen unterbrechen ist wichtig [[bzgahalt 17]]\n– Haltungsschäden entstehen zum Beispiel durch langes Sitzen mit vorgebeugtem Körper oder einseitige Belastung [[bzgahalt 3]]",
   "lernvoraussetzungen": "Die Kinder benennen äußere Körperteile wie Arm, Ellenbogen und Knie und wissen meist, dass es Knochen und Muskeln gibt. Wie beide beim Bewegen zusammenwirken, ist vielen neu. Arbeiten zu zweit mit einfachem Material ist bekannt.",
   "lv": {
@@ -373,10 +397,129 @@
   },
   "ziele": [
    "Der Schüler kann am eigenen Oberarm durch Fühlen zutreffend den Muskel, der beim Beugen und beim Strecken hart wird, benennen.",
-   "Der Schüler kann mit Hilfe der Bauschritte funktionsfähig ein Armmodell mit zwei Gummibändern als Muskeln bauen.",
+   "Der Schüler kann mit Hilfe der Bauschritte funktionsfähig ein Armmodell mit zwei Schnüren als Muskeln bauen.",
    "Der Schüler kann am Armmodell mit den Wörtern ziehen und Gegenspieler begründen, warum der Arm zum Beugen und Strecken zwei Muskeln braucht.",
    "Der Schüler kann aus dem eigenen Schultag passend zwei Gelegenheiten, bei denen die Muskeln Bewegung oder Übung bekommen, nennen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo sitzt der Fingermuskel?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Lege eine Hand auf den anderen Unterarm, nah am Ellenbogen. Mache nun eine Faust und öffne sie wieder.“\nFragt: „Was bewegt sich unter deiner Hand? Wie kommt der Zug bis in die Finger?“\nLässt die Kinder am Handgelenk die Sehnen suchen.",
+   "kinder": "Spüren, dass sich am Unterarm etwas anspannt.\nTasten am Handgelenk harte Stränge.\nErklären: „Der Muskel sitzt im Arm und zieht mit Sehnen an den Fingern.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "keine Zusatzmittel, der eigene Arm"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen „Muskel zieht über eine Sehne“ auf einen Fall, in dem der Muskel weit vom bewegten Knochen sitzt. Lohnt sich, wenn die Modelle früh funktionieren."
+  },
+  "vorher": [
+   {
+    "t": "Ein Modell mit den eigenen Streifen und Schnüren bauen und prüfen, ob es sich beugt und streckt",
+    "tage": 3
+   },
+   {
+    "t": "24 Pappstreifen (etwa 25 mal 4 cm) schneiden und lochen: Unterarm mit Loch am kurzen Ende, für die Klammer 5 cm weiter und für Schnur A noch 8 cm weiter; Oberarm mit Loch für die Klammer und oben zwei Löchern nebeneinander",
+    "tage": 2
+   },
+   {
+    "t": "24 Schnüre zu je 50 cm schneiden, Material je Paar in eine Schale legen",
+    "tage": 1
+   },
+   {
+    "t": "Ein großes Vorführmodell bauen, Wortkarten und Tippkarten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten Muskeln",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Bizeps",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Trizeps",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Beuger",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Strecker",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tippkarte Bauschritte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Klammer: Steckt sie durch Oberarm und Unterarm. Biegt die Spitzen flach um.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2. Schnur A: vor der Klammer an den Unterarm knoten. Oben durch das vordere Loch fädeln.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3. Schnur B: hinter der Klammer anknoten. Oben durch das hintere Loch fädeln.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild Merksatz",
+    "art": "text",
+    "text": "Wer bewegt den Unterarm?\n\nBizeps vorne: Beuger. Er zieht den Unterarm hoch.\nTrizeps hinten: Strecker. Er zieht den Unterarm wieder herunter.\n\nMerksatz: Muskeln können nur ziehen. Beuger und Strecker arbeiten als Gegenspieler.\n\nPappe = Knochen, Klammer = Gelenk, Schnur = Muskel\nMuskeln ziehen über Sehnen am Knochen."
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Oberarm mit Bizeps und Trizeps steht für viele Stellen des Körpers, an denen zwei Muskeln gegeneinander arbeiten. Er eignet sich, weil beide Muskeln von außen tastbar sind und die Bewegung nur in einer Ebene verläuft.",
+   "gegenwart": "Die Kinder heben Ranzen, werfen Bälle und zeigen einander ihren „Muckimuskel“ vorne am Arm. Den Muskel auf der Rückseite beachtet kaum jemand, obwohl er bei jedem Strecken arbeitet.",
+   "zukunft": "Gegenspieler begegnen später bei Beinen, Rumpf und Haltung und in der Biologie der höheren Klassen. Ein Modell zu befragen und seine Grenzen zu nennen, wird in vielen Sachthemen gebraucht.",
+   "struktur": "Knochen geben die feste Form, das Gelenk erlaubt die Drehung, der Muskel zieht über die Sehne. Weil Ziehen nur in eine Richtung wirkt, braucht jede Rückbewegung einen zweiten Muskel auf der anderen Seite des Gelenks.",
+   "zugang": "Das langsame Heben eines Mäppchens macht aus einer Selbstverständlichkeit eine Frage. Fühlen am eigenen Arm und Ziehen am Modell liegen nah beieinander, sodass auch Kinder mit wenig Fachsprache mitdenken können.",
+   "bildung": "Bildungsinhalt ist, dass Bewegung eine erklärbare Ursache im eigenen Körper hat. Die Kinder erfahren, dass sie eine Vermutung an einem selbst gebauten Gerät prüfen und verwerfen können, und dass Muskeln Übung brauchen.",
+   "reduktion": "Betrachtet werden zwei Muskeln und ein Gelenk. Weitere Muskeln, Nerven und Energie bleiben weg, ebenso die Schwerkraft, die beim Senken des Arms mithilft; darum liegt das Modell flach. Die Schnur wird nicht selbst kürzer wie ein Muskel, sie wird nur durchgezogen, was die Sicherung ausspricht.",
+   "lernaufgabe": "„Baut einen Arm, den ihr heben und wieder senken könnt. Probiert, ob es auch mit Schieben geht.“ Der Auftrag führt zwingend zur zweiten Schnur und widerlegt die Idee vom drückenden Muskel durch eigenes Tun.",
+   "methodik": "Gefühlt wird vor dem Bauen, damit das Modell eine offene Frage beantwortet. Schnüre statt fest gespannter Gummibänder zeigen eindeutig, dass Schieben wirkungslos bleibt. Ein Erklärfilm wäre kürzer, ließe aber die Probe mit dem Schieben nicht zu.",
+   "diff": "Alle fühlen, bauen und erklären. Basis arbeitet mit vorgestanzten Löchern, Farbpunkten und Wortspeicher. Erweitert versetzt eine Schnur, vergleicht und prüft Mias Aussage. Wer nach zehn Minuten die Klammer noch nicht gesetzt hat, bekommt ein Modell mit angeknoteten Schnüren.",
+   "schwierig": "Das Modell wird hochgehalten und der Unterarm fällt von selbst: flach auf den Tisch legen lassen. Ein Kind sagt, der Bizeps drücke beim Strecken: an Schnur A schieben lassen. Beim Fühlen spannen beide Muskeln zugleich: nur gegen den Tisch drücken lassen und die Faust locker halten.",
+   "momente": "Beim Fühlen zeigt sich, ob ein Kind vorne und hinten unterscheidet. Beim Schieben wird sichtbar, ob es das Ergebnis mit seiner Vermutung vergleicht. In der Erklärung am Modell zeigt sich, ob es „zieht“ sagt und den zweiten Muskel mitdenkt."
+  }
  },
  "blaetter": [
   {
@@ -385,11 +528,12 @@
    "s": {
     "titel": "Mein Armmodell",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
-     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+CjxyZWN0IHg9IjE5MCIgeT0iMjAiIHdpZHRoPSI1NiIgaGVpZ2h0PSIzMDAiIHJ4PSIyOCIgZmlsbD0iI2U5ZDNhNyIgc3Ryb2tlPSIjNmI1NjM0IiBzdHJva2Utd2lkdGg9IjMiLz4KPGc+PHJlY3QgeD0iMTUwIiB5PSIyNjQiIHdpZHRoPSIzMzAiIGhlaWdodD0iNTIiIHJ4PSIyNiIgZmlsbD0iI2RmYzE4NyIgc3Ryb2tlPSIjNmI1NjM0IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+CjxjaXJjbGUgY3g9IjIxOCIgY3k9IjI5MCIgcj0iMTMiIGZpbGw9IiM4YThhOGEiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxjaXJjbGUgY3g9IjIxOCIgY3k9IjI5MCIgcj0iNCIgZmlsbD0iIzMzMyIvPgo8cGF0aCBkPSJNMjM2IDYwIFEzMDAgMTcwIDMzMCAyNzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHBhdGggZD0iTTIwMCA2MCBRMTEwIDE5MCAxNjYgMjgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtZGFzaGFycmF5PSIxNiA5Ii8+CjxjaXJjbGUgY3g9IjIzNiIgY3k9IjYwIiByPSI4IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMzMwIiBjeT0iMjcyIiByPSI4IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMjAwIiBjeT0iNjAiIHI9IjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIxNjYiIGN5PSIyODAiIHI9IjgiIGZpbGw9IiMyMjIiLz4KPGcgZm9udC1zaXplPSIyNSIgZmlsbD0iIzExMSI+Cjx0ZXh0IHg9IjMzMCIgeT0iMTIwIj5CYW5kIEE8L3RleHQ+PHBhdGggZD0iTTMyNiAxMTYgTDI5MiAxNTgiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjMwIiB5PSIxMzAiPkJhbmQgQjwvdGV4dD48cGF0aCBkPSJNMTEwIDEzOCBMMTUwIDE2NSIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iMjY4IiB5PSIzNCI+T2JlcmFybSAoUGFwcGUpPC90ZXh0PjxwYXRoIGQ9Ik0yNjQgMjggTDI0NiA0MCIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iMzg4IiB5PSIyNTAiPlVudGVyYXJtIChQYXBwZSk8L3RleHQ+PHBhdGggZD0iTTQyMCAyNTYgTDQxMCAyNjYiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjI0MCIgeT0iMzcwIj5LbGFtbWVyID0gR2VsZW5rPC90ZXh0PjxwYXRoIGQ9Ik0yNTAgMzQ4IEwyMjQgMzAzIiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMiIvPgo8L2c+PC9zdmc+",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+CjxyZWN0IHg9IjE5MCIgeT0iMjAiIHdpZHRoPSI1NiIgaGVpZ2h0PSIzMDAiIHJ4PSIyOCIgZmlsbD0iI2U5ZDNhNyIgc3Ryb2tlPSIjNmI1NjM0IiBzdHJva2Utd2lkdGg9IjMiLz4KPGc+PHJlY3QgeD0iMTUwIiB5PSIyNjQiIHdpZHRoPSIzMzAiIGhlaWdodD0iNTIiIHJ4PSIyNiIgZmlsbD0iI2RmYzE4NyIgc3Ryb2tlPSIjNmI1NjM0IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+CjxjaXJjbGUgY3g9IjIxOCIgY3k9IjI5MCIgcj0iMTMiIGZpbGw9IiM4YThhOGEiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxjaXJjbGUgY3g9IjIxOCIgY3k9IjI5MCIgcj0iNCIgZmlsbD0iIzMzMyIvPgo8cGF0aCBkPSJNMjM2IDYwIFEzMDAgMTcwIDMzMCAyNzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHBhdGggZD0iTTIwMCA2MCBRMTEwIDE5MCAxNjYgMjgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtZGFzaGFycmF5PSIxNiA5Ii8+CjxjaXJjbGUgY3g9IjIzNiIgY3k9IjYwIiByPSI4IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMzMwIiBjeT0iMjcyIiByPSI4IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMjAwIiBjeT0iNjAiIHI9IjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIxNjYiIGN5PSIyODAiIHI9IjgiIGZpbGw9IiMyMjIiLz4KPGcgZm9udC1zaXplPSIyNSIgZmlsbD0iIzExMSI+Cjx0ZXh0IHg9IjMzMCIgeT0iMTIwIj5TY2hudXIgQTwvdGV4dD48cGF0aCBkPSJNMzI2IDExNiBMMjkyIDE1OCIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iMzAiIHk9IjEzMCI+U2NobnVyIEI8L3RleHQ+PHBhdGggZD0iTTExMCAxMzggTDE1MCAxNjUiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjMwMCIgeT0iNTYiPk9iZXJhcm0gKFBhcHBlKTwvdGV4dD48cGF0aCBkPSJNMjk2IDUwIEwyNDggNjYiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjM4OCIgeT0iMjUwIj5VbnRlcmFybSAoUGFwcGUpPC90ZXh0PjxwYXRoIGQ9Ik00MjAgMjU2IEw0MTAgMjY2IiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIyNDAiIHk9IjM3MCI+S2xhbW1lciA9IEdlbGVuazwvdGV4dD48cGF0aCBkPSJNMjUwIDM0OCBMMjI0IDMwMyIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPC9nPjxwYXRoIGQ9Ik0yMzYgNjAgTDI2MiAxMCBNMjAwIDYwIEwxNzQgMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48ZyBmb250LXNpemU9IjIyIiBmaWxsPSIjMTExIj48dGV4dCB4PSIyNzQiIHk9IjIwIj5oaWVyIHppZWhlbjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMjAiPmhpZXIgemllaGVuPC90ZXh0PjwvZz48L3N2Zz4=",
      "ratio": 0.625,
      "breite": 72,
      "align": "mitte",
@@ -398,7 +542,7 @@
      "typ": "bild"
     },
     {
-     "text": "**So baust du:** Verbinde die Pappstreifen mit der Klammer. Befestige Band A vorne und Band B hinten.",
+     "text": "**So baust du:** Verbinde die Streifen mit der Klammer. Knote Schnur A vor der Klammer an, Schnur B dahinter. Fädle beide oben durch den Oberarm. Lege das Modell flach auf den Tisch.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -411,15 +555,15 @@
        "Das macht der Unterarm"
       ],
       [
-       "Ich ziehe an Band A.",
+       "Ich ziehe an Schnur A.",
        "[Er beugt sich.]"
       ],
       [
-       "Ich ziehe an Band B.",
+       "Ich ziehe an Schnur B.",
        "[Er streckt sich.]"
       ],
       [
-       "Ich schiebe an Band A.",
+       "Ich schiebe an Schnur A.",
        "[Nichts passiert.]"
       ]
      ],
@@ -435,7 +579,7 @@
     },
     {
      "anw": "Male den Beuger rot und den Strecker blau an.",
-     "loesung": "Band A ist der Beuger (rot), Band B ist der Strecker (blau).",
+     "loesung": "Schnur A ist der Beuger (rot), Schnur B ist der Strecker (blau).",
      "niveau": 1,
      "z": 0,
      "lin": "",
@@ -457,7 +601,8 @@
    "s": {
     "titel": "Beuger und Strecker",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

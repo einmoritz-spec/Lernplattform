@@ -1,0 +1,522 @@
+{
+ "thema": "werken/praesentieren-bewerten",
+ "titel": "Welches ist meins? Werkstücke so beschreiben, dass man sie findet",
+ "kurz": "Mit einem Beschreibrätsel lernen die Kinder, an ihrem Werkstück Dinge zu nennen, die man sehen oder fühlen kann, und vergleichen in einer Ausstellung.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Ein eigenes Werkstück mit sichtbaren und fühlbaren Merkmalen vorstellen und mit anderen vergleichend betrachten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "ihre Werkergebnisse präsentieren und diese vergleichend betrachten"
+   }
+  },
+  "kinderziel": "Heute beschreibe ich mein Werkstück so, dass die anderen es finden.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Beschreibrätsel im Sitzkreis",
+     "mass": "mit mindestens zwei Merkmalen zum Sehen oder Fühlen",
+     "inhalt": "das eigene Werkstück",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Merkmalkarten in der Hand",
+     "erw": "mit drei Hinweisen, von denen erst der letzte das Werkstück verrät"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Beschreibung eines anderen Kindes",
+     "mass": "aufmerksam",
+     "inhalt": "das gemeinte Werkstück",
+     "op": "auswählen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "nach jedem einzelnen Hinweis neu hinschauen",
+     "erw": "und erklären, welcher Hinweis geholfen hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor der Gruppe",
+     "mass": "in einem Satz mit „weil“",
+     "inhalt": "eine Lieblingsstelle am eigenen Werkstück",
+     "op": "begründen"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und den Satzanfang „Ich mag …“",
+     "erw": "mit einem Fachwort, zum Beispiel Falte, Kante oder Knoten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich mit dem Werkstück eines anderen Kindes",
+     "mass": "freundlich",
+     "inhalt": "eine Gemeinsamkeit und einen Unterschied",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten Farbe und Form als Suchhilfe",
+     "erw": "und dabei auch die Teile oder das Gefühl beim Anfassen vergleichen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Welches ist meins?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt fünf Faltschiffe in die Mitte (Karte „Die fünf Schiffe“).\nSagt nur: „Meins ist schön.“ und wartet, bis jemand fragt oder rät.\nSagt dann: „Meins ist weiß und hat eine rote Fahne.“\nLässt schauen: Es passen noch zwei. Ergänzt: „Es hat drei Punkte.“\nFragt: „Welcher Satz hat euch geholfen?“",
+    "kinder": "Rätseln und rufen: „Das kann jedes sein!“\nZeigen auf die zwei passenden Schiffe und dann auf das richtige.\nSagen: „Die Fahne und die Punkte, das sieht man.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "5 Faltschiffe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die fünf Schiffe"
+     }
+    ],
+    "kommentar": "„Schön“ gilt für alles. Der Vergleich zeigt sofort, warum man Dinge nennen muss, die man sehen oder fühlen kann."
+   },
+   {
+    "phase": "Unsere Merkmalkarten",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Brainstorming",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt nacheinander vier große Karten hin: Farbe, fühlt sich an, Form, wie viele Teile.\nLässt zu jeder Karte ein Schiff prüfen und sammelt Wörter: rot, glatt, rau, spitz, rund, drei.\nBeschreibt selbst ein Ding aus dem Raum mit zwei Karten und lässt raten.",
+    "kinder": "Fühlen am Schiff mit der rauen Stelle und sagen: „rau“.\nSammeln Wörter zu jeder Karte.\nRaten das Ding im Raum.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Merkmalkarten groß"
+     },
+     {
+      "typ": "frei",
+      "name": "5 Faltschiffe"
+     }
+    ],
+    "kommentar": "Die vier Karten sind die Sprachhilfe für die Gruppenrunde. Kinder, die wenig Wörter haben, halten sich daran fest."
+   },
+   {
+    "phase": "Beschreibrätsel im Sechserkreis",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Bildet vier Sechsergruppen. In jeder Mitte liegen sechs Werkstücke auf einem Tuch.\nMacht eine Runde mit einer Gruppe vor: Sprechstein halten, nicht zeigen, zwei Hinweise sagen, alle legen ihren Muggelstein.\nGeht von Gruppe zu Gruppe und hilft mit „Schau auf deine Karte: Wie fühlt es sich an?“\nAchtet darauf, dass niemand ein Werkstück schlecht redet.",
+    "kinder": "Nehmen den Sprechstein und beschreiben ihr Werkstück, ohne zu zeigen.\nAlle anderen legen ihren Muggelstein vor das gemeinte Stück.\nDas sprechende Kind sagt „Ja“ oder gibt noch einen Hinweis.\nSagt danach: „Besonders gern mag ich …, weil …“ und gibt den Sprechstein weiter. Alle nehmen ihren Muggelstein zurück.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Werkstück aus dem Unterricht"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Muggelstein"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Sprechstein, 1 Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Merkmalkarten für die Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichen für die Runde"
+     }
+    ],
+    "kommentar": "Jedes Kind spricht einmal und handelt fünfmal. Der Stein zeigt still, ob die Beschreibung reicht.",
+    "auftrag": [
+     "12 Minuten",
+     "Beschreibe dein Werkstück, ohne zu zeigen. Die anderen legen ihren Stein.",
+     "Sechsergruppe, reihum mit dem Sprechstein",
+     "Merkmalkarten, Lehrkraft",
+     "Fertig, wenn jedes Kind einmal den Sprechstein hatte.",
+     "Die Steine zeigen, ob alle das richtige Stück meinen.",
+     "Beschreibrätsel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt zwei Merkmalkarten vor sich auf den Tisch gelegt und sagt zu jeder ein Wort oder einen Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt drei Hinweise so, dass erst beim letzten alle richtig legen können."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Ausstellung",
+    "min": 9,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Partnerinterview"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt ein langes Tuch aus. Jedes Kind stellt sein Werkstück darauf und legt ein Namenskärtchen dazu, mit Bild oder Wort.\nBildet Paare mit zwei benachbarten Werkstücken.\nGibt vor: „Deins und meins sind gleich bei … und verschieden bei …“\nHört bei zwei oder drei Paaren zu.",
+    "kinder": "Malen oder schreiben den Namen ihres Werkstücks, zum Beispiel „Wellenboot“.\nStellen ihr Stück auf das Tuch.\nVergleichen zu zweit: „Beide sind rot. Deins ist rund, meins ist eckig.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 langes Tuch oder Tische als Ausstellung"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Kärtchen und Stifte"
+     }
+    ],
+    "kommentar": "Der eigene Name macht das Werkstück wichtig. Der Vergleich sucht Unterschiede, ohne zu bewerten.",
+    "auftrag": [
+     "7 Minuten",
+     "Gib deinem Werkstück einen Namen und vergleiche mit dem Nachbarn.",
+     "Zu zweit",
+     "Satzanfang, Merkmalkarten",
+     "Fertig, wenn du etwas Gleiches und etwas Verschiedenes gesagt hast.",
+     "Das Partnerkind nickt.",
+     "Ausstellung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vergleicht mit den Karten Farbe und Form."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht auch Teile und Oberfläche und nutzt ein Fachwort."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was war neu für mich?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sammelt: „Was war neu für dich?“ und „Was hat dir gefallen?“\nNimmt ein Werkstück aus der Ausstellung und fragt: „Welche zwei Dinge würdet ihr nennen, damit es alle finden?“\nDaumenprobe: „Ich kann mein Werkstück so beschreiben, dass es jemand findet.“",
+    "kinder": "Antworten: „Neu war, dass man nicht zeigen darf.“\nNennen zwei Merkmale.\nZeigen mit dem Daumen und erklären bei Bedarf, was noch schwer war.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Ausstellung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Merkmalkarten groß"
+     }
+    ],
+    "kommentar": "Die Anwendung auf ein fremdes Stück zeigt, ob die Regel übertragen wird."
+   }
+  ],
+  "material": "Je Kind: 1 eigenes Werkstück aus dem Werkunterricht, 1 Muggelstein, 1 kleines Kärtchen, Stifte\nJe Gruppe (4): 1 Tuch, 1 Sprechstein\nZum Zeigen: 5 Faltschiffe, 4 Ersatz-Werkstücke, 1 langes Tuch für die Ausstellung",
+  "notizen": "Plan B\n– Fehlen eigene Werkstücke, beschreiben die Kinder gefaltete Schiffe, die sie selbst verziert haben.\n– Reden die Gruppen durcheinander, spielt eine Gruppe in der Mitte und die anderen raten mit.\nErwartete Ergebnisse\n– Gute Hinweise nennen Farbe, Oberfläche, Form oder Zahl der Teile.\n– „Schön“ und „meins“ helfen beim Finden nicht.\nOrganisation\n– Wer beschreibt, legt die Hände auf den Rücken, damit nicht gezeigt wird.\n– Niemand sagt, welches Werkstück besser ist.\n– Niemand muss erzählen, wo oder mit wem es gebaut hat.\n– Wird die Zeit knapp, entfallen die Namenskärtchen. Der Vergleich geschieht im Kreis.\n– Frühe Gruppen beschreiben in einer zweiten Runde das Stück eines anderen Kindes.",
+  "sachanalyse": "Präsentieren am Schulanfang\n– Schon Schulanfänger stellen ihre Arbeiten vor und üben dabei die Fachsprache [[oot 23]]\n– Fragen wie „Was war neu für dich?“ helfen, Ergebnisse gemeinsam zu prüfen und zu beschreiben [[oot 23]]\n– Wort- und Bildkarten unterstützen das Einüben der Fachwörter [[oot 23]]\nSprache und Vielfalt\n– Lernen hängt an Sprache, darum wird das Handeln sprachlich begleitet [[oot 35]]\n– Themen und Ziele sollen Raum für viele verschiedene Ergebnisse lassen [[oot 35]]\n– Spott, Kritik und Druck bremsen Lernen und Kreativität [[oot 35]]\nAusstellen und Vergleichen\n– Regale, Pinnwände und Schaukästen bieten Platz, um Werkstücke zu zeigen [[oot 17, 19]]\n– Beim Präsentieren werden Werkergebnisse vergleichend betrachtet und Ausdrucksformen wertgeschätzt [[lpwe26 11]]",
+  "lernvoraussetzungen": "Die Kinder haben im Werken schon etwas hergestellt. Sie kennen Farben und die Wörter rund und eckig aus dem Alltag, aber noch nicht alle Fachwörter. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Farben benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "einer Beschreibung bis zum Ende zuhören",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "vor wenigen Kindern sprechen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "„Schön“ oder „meins“ reicht, um ein Werkstück zu beschreiben."
+    },
+    {
+     "t": "Wenn ich beschreibe, muss ich auch zeigen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Merkmalkarten als Halt für sprachlich unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Rätsel mit gestuften Hinweisen für sprachstarke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Adjektive wie glatt, rau, spitz, rund beim Anfassen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Werkstücke am Vortag einsammeln und Ersatzstücke bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Fünf Faltschiffe falten und nach der Karte „Die fünf Schiffe“ verzieren",
+    "tage": 2
+   },
+   {
+    "t": "Jedes Kind hat ein eigenes Werkstück im Raum, sonst ein Ersatzstück bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Merkmalkarten und Zeichenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Muggelsteine, Sprechsteine und Tücher zählen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Die fünf Schiffe",
+    "art": "text",
+    "text": "Schiff 1: weiß, rote Fahne, keine Punkte\nSchiff 2: weiß, blaue Fahne, zwei Punkte\nSchiff 3: weiß, rote Fahne, drei Punkte (das ist „meins“)\nSchiff 4: blaues Papier, rote Fahne, keine Punkte\nSchiff 5: weiß, keine Fahne, ein raues Stück Sandpapier\n\nLösung: „Weiß, rote Fahne“ passt zu Schiff 1 und 3. „Drei Punkte“ zeigt Schiff 3."
+   },
+   {
+    "id": "k2",
+    "name": "Merkmalkarten groß",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Farbe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%226%2018%2088%2074%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2240%22%20r%3D%2218%22%20fill%3D%22%23e2513b%22/%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2240%22%20r%3D%2218%22%20fill%3D%22%233a78c2%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2270%22%20r%3D%2218%22%20fill%3D%22%23f2c230%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Fühlt sich an",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Form",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%222%2022%20100%2054%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2250%22%20r%3D%2222%22/%3E%3Cpath%20d%3D%22M76%2026L96%2070H56Z%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Wie viele Teile?",
+      "r": "",
+      "bild": "punkte:3"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Merkmalkarten für die Gruppen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Farbe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%226%2018%2088%2074%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2240%22%20r%3D%2218%22%20fill%3D%22%23e2513b%22/%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2240%22%20r%3D%2218%22%20fill%3D%22%233a78c2%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2270%22%20r%3D%2218%22%20fill%3D%22%23f2c230%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Fühlt sich an",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Form",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%222%2022%20100%2054%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2250%22%20r%3D%2222%22/%3E%3Cpath%20d%3D%22M76%2026L96%2070H56Z%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Wie viele Teile?",
+      "r": "",
+      "bild": "punkte:3"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zeichen für die Runde",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Ein Kind spricht",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Alle hören zu",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Stein legen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%2210%2026%2080%2056%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%2066C14%2046%2034%2030%2056%2034S90%2052%2080%2068S28%2084%2020%2066Z%22%20fill%3D%22%239aa4b1%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Weitergeben",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Beschreibrätsel im Sitzkreis mit mindestens zwei Merkmalen zum Sehen oder Fühlen das eigene Werkstück beschreiben.",
+   "Die Schülerinnen und Schüler können nach der Beschreibung eines anderen Kindes aufmerksam das gemeinte Werkstück auswählen.",
+   "Die Schülerinnen und Schüler können vor der Gruppe in einem Satz mit „weil“ eine Lieblingsstelle am eigenen Werkstück begründen.",
+   "Die Schülerinnen und Schüler können beim Vergleich mit dem Werkstück eines anderen Kindes freundlich eine Gemeinsamkeit und einen Unterschied nennen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mit den Fingern wiederfinden",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Erkunden"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Ein Kind jeder Gruppe schließt die Augen. Die anderen legen ihm drei Werkstücke hin, eines davon ist seins: „Finde deins nur mit den Fingern. Woran hast du es gemerkt?“",
+   "kinder": "Fühlen die drei Stücke nacheinander mit geschlossenen Augen.\nSagen zum Beispiel: „Meins hat eine raue Stelle und eine Spitze.“\nÖffnen die Augen und prüfen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Werkstücke der Gruppen, je Gruppe 1 Tuch"
+    }
+   ],
+   "kommentar": "Nur die fühlbaren Merkmale helfen hier. So werden Wörter wie rau, glatt und spitz an der eigenen Hand geprüft. Lohnt sich für Gruppen, die ihre Runde früh beendet haben."
+  },
+  "dida": {
+   "exemplar": "Ein Werkstück so zu beschreiben, dass ein anderes Kind es findet, ist die einfachste Form des Vorstellens: Man nennt, was am Gegenstand selbst wahrnehmbar ist. Daran lässt sich zeigen, was Beschreiben von Gefallen unterscheidet.",
+   "gegenwart": "Kinder dieser Klasse suchen ständig ihre Sachen, die Jacke, das Bild, das gebastelte Stück, und sagen dabei meist nur „meins“. Dass andere damit nichts anfangen können, merken sie beim Rätsel sofort. Auf das selbst Gemachte sind sie stolz und wollen davon erzählen.",
+   "zukunft": "Die vier Merkmale sind die Vorstufe zu Fachwörtern und zu späteren Kriterien, mit denen Werkstücke geprüft werden. Wer heute Gemeinsames und Verschiedenes nennt, kann später vergleichen, ohne zu werten. Auch das genaue Zuhören bis zum letzten Hinweis wird wieder gebraucht.",
+   "struktur": "Eine Beschreibung wirkt nur, wenn ein Merkmal die Stücke unterscheidet. „Weiß“ passt auf viele Schiffe, „drei Punkte“ nur auf eines. Mehrere Merkmale zusammen grenzen immer weiter ein. Der Stein des Zuhörers zeigt dem sprechenden Kind sofort, ob das gelungen ist.",
+   "zugang": "Fünf fast gleiche Faltschiffe und der Satz „Meins ist schön“ erzeugen Widerspruch, ganz ohne Lesen. Danach haben alle ein eigenes Stück in der Mitte. Fühlen, Zeigen und Stein-Legen lassen auch Kinder mitmachen, die wenig Deutsch sprechen.",
+   "reduktion": "Ausgewählt sind vier Merkmale: Farbe, Oberfläche, Form und Anzahl der Teile. Herstellung, Material in Fachsprache und Qualität bleiben weg. Dass ein Name das Werkstück nicht beschreibt, wird erlebt, aber nicht als Regel erklärt.",
+   "methodik": "Das Rätsel steht vor den Merkmalkarten, damit die Karten eine Antwort auf ein erlebtes Problem sind. In Sechsergruppen spricht jedes Kind einmal und handelt in den anderen fünf Runden mit dem Stein, im großen Kreis müssten 23 Kinder warten. Ausgestellt wird erst danach, weil die Kinder dann Wörter für den Vergleich haben.",
+   "diff": "Alle beschreiben, finden und vergleichen. Basis hat zwei Merkmalkarten vor sich und darf mit einzelnen Wörtern antworten. Erweitert baut drei gestufte Hinweise und nutzt beim Vergleich ein Fachwort. Die Lehrkraft legt die Karten dorthin, wo ein Kind nach dem Sprechstein länger schweigt.",
+   "schwierig": "Ein Kind zeigt doch auf sein Stück: Hände auf den Rücken und neu beginnen. Alle legen sofort nach dem ersten Wort: vereinbaren, dass der Stein erst beim Klatschen liegt. Zwei Stücke sehen gleich aus: nach dem Gefühl beim Anfassen oder nach einer besonderen Stelle fragen."
+  }
+ },
+ "blaetter": []
+}

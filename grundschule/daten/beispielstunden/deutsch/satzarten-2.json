@@ -18,16 +18,16 @@
     "t": "Satzarten unterscheiden"
    }
   },
-  "grobziel2": "Mit Fragen spielerisch umgehen und sie in der Gruppe gezielt stellen",
+  "grobziel2": "Im Frage-und-Antwort-Spiel gezielt Fragen stellen",
   "grobMeta2": {
    "th": [
     "sozial",
     "methode"
    ],
-   "kb": "Sprechen",
+   "kb": "Zuhören",
    "quelle": {
-    "id": "th10-d-10",
-    "t": "mit Sprache spielerisch umgehen,"
+    "id": "th26-d-6",
+    "t": "gezielt Fragen stellen"
    }
   },
   "kinderziel": "Heute lernen wir Fragen kennen, mit denen wir viel herausfinden.",
@@ -85,7 +85,7 @@
      "methode"
     ],
     "ab": "II",
-    "kb": "Sprechen",
+    "kb": "Zuhören",
     "diff": {
      "an": true,
      "basis": "mit den Karten „wo“, „wozu“, „wie“, „ist“, „kann“, „hat“ als Satzstart",
@@ -129,12 +129,21 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt einen zugebundenen Stoffsack mit einem Schneebesen in die Mitte und wartet.\n„Ich weiß, was drin ist. Ihr dürft fragen. Nur ‚Was ist es?‘ verrate ich nicht.“\nAntwortet ehrlich und knapp und schreibt sechs Fragen der Kinder auf Streifen. Ergänzt aus den Ersatzfragen (Notizen), bis drei von jeder Art daliegen.\nFragt: „Bei welchen Antworten wisst ihr jetzt mehr als vorher?“",
+    "lehrer": "Legt einen zugebundenen Stoffsack mit einem Schneebesen in die Mitte und wartet.\n„Ich weiß, was drin ist. Ihr dürft fragen. Nur ‚Was ist es?‘ verrate ich nicht.“\nAntwortet ehrlich und knapp und schreibt sechs Fragen der Kinder auf Streifen. Ergänzt aus den Ersatzfragen (Ersatzfragen), bis drei von jeder Art daliegen.\nFragt: „Bei welchen Antworten wisst ihr jetzt mehr als vorher?“",
     "kinder": "Fragen durcheinander: „Ist es hart?“, „Kann man damit spielen?“, „Wo findet man es?“\nHören die Antworten, raten.\nStellen fest: „Manchmal sagst du nur Ja oder Nein, manchmal einen ganzen Satz.“\nDer Sack bleibt noch zu.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Stoffsack mit Schneebesen, sechs Papierstreifen, dicker Stift"
+      "name": "1 zugebundener Stoffsack mit Schneebesen"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Papierstreifen und 1 dicker Stift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ersatzfragen mit Antworten"
      }
     ],
     "kommentar": "Die Fragen entstehen aus echter Neugier. So liegen Sätze der Kinder als Untersuchungsmaterial bereit.",
@@ -161,15 +170,36 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "zwei Gymnastikreifen, zwei Schilder, Fragezeichen-Karten"
+      "name": "2 Gymnastikreifen"
      },
      {
-      "typ": "frei",
-      "name": "Tafel oder Plakat „Unsere Fragen“"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Reifenschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Antwortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Sortieren nach der Antwort kommt vor der Form. Erst wenn die zwei Gruppen stehen, fällt das erste Wort als Merkmal auf.",
-    "kommentarAp": "Das Flüstern zu zweit gibt Denkzeit. Reifen am Boden machen die Entscheidung sichtbar und beweglich."
+    "kommentarAp": "Das Flüstern zu zweit gibt Denkzeit. Reifen am Boden machen die Entscheidung sichtbar und beweglich.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hören jeden Streifen, probieren die Antwort leise aus und halten die Karte „Ja/Nein“ oder „mehr“ hoch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Entscheiden ohne Karte und erfinden für jeden Reifen eine weitere Frage."
+     }
+    ]
    },
    {
     "phase": "Spiel: Was steckt im Sack?",
@@ -187,12 +217,27 @@
      3,
      4
     ],
-    "lehrer": "Bildet sechs Vierergruppen. Jede bekommt einen Sack mit einem Gegenstand, fünf Steine und ihre Karten.\nMacht eine Proberunde mit dem Schneebesen: Frage stellen, Stein in die Mitte, Hüter antwortet.\nRuft nach je 3 Minuten: „Säcke einen Tisch weiter, neuer Hüter!“\nGeht herum und fragt: „Welche Frage hat euch viel verraten?“\nBittet nach vier Runden jede Gruppe, ihre beste Ja-Nein-Frage und ihre beste W-Frage auf je einen Streifen zu schreiben.",
-    "kinder": "Ein Kind ist Hüter, schaut allein in den Sack und antwortet, ohne den Namen zu sagen.\nDie anderen fragen reihum, je Frage ein Stein. Jede W-Frage, die etwas Neues verrät, gibt einen Extrapunkt (ein Holzplättchen).\nNach fünf Steinen oder früher wird geraten.\nNach vier Runden wählt die Gruppe ihre besten Fragen. Zwei Kinder schreiben je eine auf, die anderen kleben sie auf das Plakat.\nErweitert: verwandeln eine Ja-Nein-Frage in eine W-Frage und probieren sie aus.",
+    "lehrer": "Bildet sechs Vierergruppen. Jede bekommt einen Sack mit einem Gegenstand, fünf Steine und ihre Karten.\nMacht eine kurze Proberunde mit dem Schneebesen-Sack. Geraten wird dabei noch nicht, er bleibt zu.\nRuft nach je 3 Minuten: „Säcke einen Tisch weiter, neuer Hüter!“\nGeht herum und fragt: „Welche Frage hat euch viel verraten?“\nBittet nach vier Runden jede Gruppe, ihre beste Ja-Nein-Frage und ihre beste W-Frage auf je einen Streifen zu schreiben.",
+    "kinder": "Ein Kind ist Hüter, schaut allein in den Sack und antwortet, ohne den Namen zu sagen.\nDie anderen fragen reihum, je Frage wandert ein Stein in die Mitte. Jede W-Frage, die etwas Neues verrät, bringt ein Holzplättchen.\nNach fünf Steinen oder früher wird geraten.\nNach vier Runden wählt die Gruppe ihre besten Fragen. Zwei schreiben je eine auf, die anderen kleben sie auf das Plakat.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe 1 Sack mit Gegenstand, 5 Steine, Plättchen, Fragewort- und Verbkarten, 2 Streifen, Stift"
+      "name": "je Gruppe 1 Sack mit Gegenstand, 5 Steine, etwa 10 Plättchen, 2 Streifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fragewort- und Verbkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Umbau-Karte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Spielregeln"
      },
      {
       "typ": "werkz",
@@ -215,6 +260,16 @@
      "Fertig, wenn eure zwei besten Fragen auf dem Plakat kleben.",
      "Schaut am Ende in den Sack: Passt euer Tipp?",
      "Säcke, Steine, Karten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Haben die Fragewort- und Verbkarten in der Hand und tippen eine an, bevor sie fragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fragen ohne Karten, mit mindestens zwei W-Fragen je Runde, und bauen mit der Umbau-Karte eine Ja-Nein-Frage um."
+     }
     ]
    },
    {
@@ -237,15 +292,20 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Plakat „Unsere Fragen“, Schneebesen, drei große Smileys an der Tafel"
+      "name": "Plakat „Unsere Fragen“, Schneebesen-Sack, 3 große Smileys an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Verwandlung einer Frage zeigt den Unterschied an ein und derselben Sache. Der Merksatz fasst zusammen, was die Kinder selbst sortiert haben.",
+    "kommentar": "Die umgebaute Frage zeigt den Unterschied an ein und derselben Sache. Der Merksatz fasst nur zusammen, was die Kinder selbst sortiert haben.",
     "kommentarAp": "Das gemeinsame Öffnen des Sacks ist ein kleiner Höhepunkt, die Smileys erlauben eine Einschätzung ohne Bloßstellen."
    }
   ],
-  "material": "Für die Klasse: 1 Stoffsack mit Schneebesen (Einstieg), 6 weitere Säcke mit je einem Gegenstand: Schwamm, Löffel, Schlüssel, Zahnbürste, Wäscheklammer, Korken\nZwei Reifen, Schilder „Ja oder Nein“ und „mehr verraten“, 6 Fragezeichen-Karten, 6 Streifen für den Einstieg, dicker Stift\nFür die Basis-Paare: je 2 Antwortkarten „Ja/Nein“ und „mehr“\nJe Gruppe (6 Gruppen): 5 Steine, etwa 10 Holzplättchen, 2 Papierstreifen, Stift\nJe Gruppe Verbkarten „ist“, „kann“, „hat“ und Fragewortkarten „wo“, „wozu“, „wie“ (6 Karten, für die Basis-Kinder in die Hand)\nFür Erweitert: je Gruppe 1 Umbau-Karte „Mach aus einer Ja-Nein-Frage eine W-Frage. Welche verrät mehr?“\nPlakat „Unsere Fragen“ mit den Feldern „Ja oder Nein“ und „mehr verraten“, Klebestifte; drei Smileys; Werkzeuge: Timer, Lautstärke-Anzeige",
-  "notizen": "Didaktischer Schwerpunkt\n– Nur Fragen werden untersucht. Ja-Nein-Fragen beginnen meist mit dem Verb, W-Fragen mit einem Fragewort.\n– Die Fachwörter Fragewort und Verb dürfen fallen, wichtiger ist das Hören und Sehen des ersten Wortes.\n\nErsatzfragen für den Einstieg (Streifen, mit Antwort)\n– „Ist es weich?“ (Nein.) „Kann man damit kochen?“ (Ja.) „Hat es Räder?“ (Nein.)\n– „Wo findet man es?“ (In der Küche.) „Wozu braucht man es?“ (Zum Rühren.) „Wie fühlt es sich an?“ (Hart und kühl.)\n\nSpielregeln\n– Höchstens fünf Fragen, dann ein Rateversuch.\n– „Was ist es?“ und „Ist es ein …?“ gelten erst beim Raten.\n– Die Hüterin oder der Hüter sagt nie den Namen. Nicht gewusst: „Das weiß ich nicht.“\n– Extrapunkt: Die Antwort auf eine W-Frage verrät etwas Neues. Der Hüter entscheidet.\n– Vier Runden zu je 3 Minuten, dann wandern die Säcke, alle bleiben sitzen. So ist jedes Kind einmal Hüter.\n– 2 Minuten für die Erklärung, 3 Minuten am Schluss zum Aufschreiben.\n– Leise sprechen, damit die Nachbartische nichts hören.\n\nDifferenzierung\n– Basis: Verb- und Fragewortkarten in der Hand, als Satzstart antippen.\n– Erweitert: ohne Karten, mindestens zwei W-Fragen je Runde, Umbau-Karte: „Ist es aus Holz?“ wird zu „Woraus ist es?“.\n– Sprache: Gegenstände vorher an Bildern benennen, Kinder mit anderer Erstsprache hören die Stimme am Ende steigen und sprechen nach.\n– Schnelle Gruppen lassen den Hüter eine Frage selbst stellen und die anderen antworten.\n\nMögliche Fragen zu den Gegenständen\n– Schwamm: „Wozu braucht man es?“ (Zum Wischen.) Zahnbürste: „Wo ist es zu Hause?“ (Im Bad.) Korken: „Woraus ist es?“ (Aus Kork.)\n\nWenn die Zeit knapp wird\n– Die Proberunde streichen, je Runde 2 Minuten. Die Umbau-Karte entfällt.\n\nSicherheit\n– Nur ungefährliche Gegenstände. Zahnbürste neu und verpackt.",
+  "material": "7 Stoffsäcke: 1 mit Schneebesen, 6 mit Schwamm, Löffel, Schlüssel, neuer Zahnbürste, Wäscheklammer, Korken\n2 Gymnastikreifen, 6 Fragezeichen-Karten, 18 Papierstreifen, 1 dicker Stift\nJe Gruppe 5 Steine, etwa 10 Holzplättchen, 1 Stift\n1 Plakat, Klebestifte, 3 Smileys",
+  "notizen": "Organisation\n– Vier Runden zu je 3 Minuten, die Säcke wandern, alle bleiben sitzen. So ist jedes Kind einmal Hüter. Dazu 2 Minuten Erklärung und 3 Minuten Aufschreiben.\n– „Was ist es?“ und „Ist es ein …?“ gelten erst beim Raten. Nicht gewusst: „Das weiß ich nicht.“\n– Gegenstände vorher an Bildern benennen.\nErwartete Ergebnisse\n– Zum Beispiel „Wozu braucht man es?“ (Zum Wischen.), „Wo ist es zu Hause?“ (Im Bad.), „Woraus ist es?“ (Aus Kork.)\nPlan B\n– Ohne Proberunde und mit 2 Minuten je Runde, wenn die Zeit knapp ist.\n– Ohne Reifen zwei Kreidekreise malen.\nSicherheit\n– Nur ungefährliche Gegenstände. Niemand zieht sich einen Sack über den Kopf.",
   "sachanalyse": "Fragen und Antworten\n– Auf Entscheidungsfragen antwortet man mit Ja, Nein oder Nie, wenn man sich nicht festlegt auch mit vielleicht oder mal sehen [[gsg 108]]\n– Bei Entscheidungsfragen steht die gebeugte Verbform meistens an erster Stelle [[gsg 108]]\n– Ergänzungsfragen werden durch Fragewörter eingeleitet [[gsg 109]]\n– Man kann auf sie mit einem Wort, mehreren Wörtern oder einem Satz antworten [[gsg 109]]\n– Die gebeugte Verbform steht dabei meistens direkt hinter dem Fragewort [[gsg 109]]\nDie Fragewörter\n– Wer steht für eine Person, was für eine Sache [[gsg 110]]\n– Fragewörter nach Ort, Zeit, Grund und Art und Weise verändern ihre Form nicht [[gsg 111]]\n– Nach dem Grund oder Zweck fragt man zum Beispiel mit warum, wozu und wodurch [[gsg 111]]\n– Nach der Art und Weise fragt man mit wie, woraus oder womit [[gsg 111]]\nZeichen und Überblick\n– Ein Fragesatz endet mit einem Fragezeichen, etwa „Magst du Milch?“ [[gsg 132–133]]",
   "lernvoraussetzungen": "Die Kinder stellen im Alltag viele Fragen und kennen das Fragezeichen vom Sehen. Sie lesen kurze Sätze. Die Begriffe Verb und Fragewort sind noch wenig gesichert. Spielen in kleinen Gruppen kennen sie.",
   "lv": {
@@ -316,7 +376,168 @@
    "Die Schülerinnen und Schüler können an den sortierten Fragestreifen mit eigenen Worten für beide Fragearten beschreiben, welches Wort vorn steht.",
    "Die Schülerinnen und Schüler können im Fühlsack-Spiel verständlich und gezielt höchstens fünf Fragen stellen.",
    "Die Schülerinnen und Schüler können am Beispiel zweier Fragen aus dem Spiel nachvollziehbar begründen, welche Frage mehr verrät."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Antwort sucht Frage",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt eine Antwort: „Im Badezimmer.“ und später „Aus Holz.“\nFragt: „Welche Frage passt? Findet zu zweit eine mit Fragewort. Gibt es auch eine Ja-Nein-Frage, zu der diese Antwort passt?“",
+   "kinder": "Suchen Fragen, zum Beispiel: „Wo ist die Zahnbürste?“ „Woraus ist der Löffel?“\nProbieren: „Ist es aus Holz? Aus Holz.“ und merken, dass das nicht passt.\nSagen: „Auf eine Ja-Nein-Frage antworte ich mit Ja oder Nein.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k7",
+     "name": "Tafelbild"
+    }
+   ],
+   "kommentar": "Die Kinder gehen den Weg rückwärts, von der Antwort zur Frageform. Das festigt, welche Frage welche Auskunft holt, und lohnt sich, wenn die Säcke früh geraten sind."
+  },
+  "vorher": [
+   {
+    "t": "Sechs Säcke und den Schneebesen-Sack packen: Schwamm, Löffel, Schlüssel, neue Zahnbürste, Wäscheklammer, Korken",
+    "tage": 2
+   },
+   {
+    "t": "Reifenschilder, Antwortkarten, Fragewort- und Verbkarten, Umbau-Karten und Spielregeln drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Plakat „Unsere Fragen“ mit zwei Spalten anlegen",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Reifen und drei Smileys bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ersatzfragen mit Antworten",
+    "art": "text",
+    "text": "Ja oder Nein:\n„Ist es weich?“ (Nein.)\n„Kann man damit kochen?“ (Ja.)\n„Hat es Räder?“ (Nein.)\n\nMehr als Ja oder Nein:\n„Wo findet man es?“ (In der Küche.)\n„Wozu braucht man es?“ (Zum Rühren.)\n„Wie fühlt es sich an?“ (Hart und kühl.)"
+   },
+   {
+    "id": "k2",
+    "name": "Reifenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ja oder Nein"
+     },
+     {
+      "v": "mehr verraten"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Antwortkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ja/Nein"
+     },
+     {
+      "v": "mehr"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fragewort- und Verbkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "wo"
+     },
+     {
+      "v": "wozu"
+     },
+     {
+      "v": "wie"
+     },
+     {
+      "v": "ist"
+     },
+     {
+      "v": "kann"
+     },
+     {
+      "v": "hat"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Umbau-Karte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Mach aus einer Ja-Nein-Frage eine W-Frage. Welche verrät mehr?"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Spielregeln",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Höchstens 5 Fragen, dann wird geraten."
+     },
+     {
+      "v": "Der Hüter sagt nie den Namen."
+     },
+     {
+      "v": "W-Frage mit Neuem: 1 Plättchen."
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Fragen\n\nJa oder Nein          mehr verraten\nIst es …?             Wo …?\nKann man …?           Wozu …?\nHat es …?             Wie …?\n\nJa-Nein-Fragen beginnen meist mit dem Verb.\nW-Fragen beginnen mit einem Fragewort.\nAm Ende steht das Fragezeichen."
+   }
+  ],
+  "dida": {
+   "exemplar": "Am Rätsel um den Sack zeigt sich, was eine Frage leistet: Sie holt Auskunft, und ihre Form bestimmt, wie viel zurückkommt. Das gilt ebenso beim Nachfragen im Unterricht, beim Interview und beim Suchen nach Informationen.",
+   "gegenwart": "Zweitklässler fragen den ganzen Tag und spielen gern Ratespiele. Dass „Ist es …?“ nur ein Ja oder Nein bringt und „Wozu …?“ eine Erklärung, haben sie erlebt, aber selten verglichen.",
+   "zukunft": "Die Unterscheidung von Entscheidungs- und Ergänzungsfrage trägt später die Frageprobe für Satzglieder und gute Interviewfragen. Auch die Stellung des Verbs wird wieder gebraucht.",
+   "struktur": "Zwei Dinge hängen zusammen: das erste Wort und die Antwort, die möglich ist. Steht das Verb vorn, genügt Ja oder Nein. Steht ein Fragewort vorn, braucht die Antwort einen Inhalt, und das Fragewort sagt, welchen. Beide Formen enden mit dem Fragezeichen.",
+   "zugang": "Ein zugebundener Sack, in den nur eine Person schauen darf, macht Fragen nötig. Die Fragen der Kinder werden selbst zum Material. Sortiert wird zuerst nach dem, was sie spüren: Weiß ich jetzt mehr?",
+   "reduktion": "Untersucht werden nur Fragesätze mit den zwei Grundformen. Indirekte Fragen und Fragen mit gebeugtem Fragewort wie „wessen“ bleiben weg. „Ja-Nein-Fragen verraten wenig“ ist eine Vereinfachung: Eine kluge Ja-Nein-Frage schließt viel aus. Das Spiel lässt deshalb beide zu.",
+   "methodik": "Erst nach der Antwort sortieren, dann auf das erste Wort schauen: Die Form wird zur Erklärung für etwas schon Bemerktes. Die Grenze von fünf Fragen macht jede Frage wertvoll. Ein Arbeitsblatt zum Unterstreichen läge näher, gäbe den Fragen aber keine Wirkung.",
+   "diff": "Alle sortieren, spielen und sind einmal Hüter. Basis hat Antwortkarten und dann Fragewort- und Verbkarten als Satzstart in der Hand. Erweitert erfindet Fragen, fragt ohne Karten und baut Fragen um. Wer im Kreis selbst gefragt hat, kann meist gleich ohne Karten beginnen.",
+   "schwierig": "Kinder raten sofort Gegenstände: an die Regel erinnern und eine Karte mit „wozu“ anbieten. Der Hüter verrät den Namen: die Runde abbrechen und den Sack weitergeben. Aussagen mit angehobener Stimme („Das ist ein Ball?“): als Frage gelten lassen und gemeinsam eine mit Verb vorn daraus bauen."
+  }
  },
  "blaetter": []
 }

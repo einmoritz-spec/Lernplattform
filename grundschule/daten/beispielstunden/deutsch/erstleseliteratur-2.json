@@ -18,15 +18,15 @@
     "t": "mit Texten unterschiedlicher Textsorten handlungs- und produktionsorientiert arbeiten"
    }
   },
-  "grobziel2": "Altersgemäße Texte sinnverstehend lesen und Aussagen mit Textstellen belegen",
+  "grobziel2": "Informationen in Texten finden und Aussagen mit Textstellen belegen",
   "grobMeta2": {
    "th": [
     "sach"
    ],
    "kb": "Lesen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "Aussagen mit Textstellen belegen"
+    "id": "th26-d-15",
+    "t": "Informationen finden und diese mit Textstellen belegen"
    }
   },
   "kinderziel": "Heute bauen wir ein Buch, das Erstklässler selbst lesen können.",
@@ -70,7 +70,7 @@
     "kb": "Lesen",
     "diff": {
      "an": true,
-     "basis": "an den vorbereiteten Sätzen der Musterkarte mit vorgemalten Schnittpunkten zum Prüfen",
+     "basis": "an den vorbereiteten Sätzen der Musterstreifen mit vorgemalten Schnittpunkten zum Prüfen",
      "erw": "an selbst erfundenen Sätzen ohne Hilfspunkte, mit Begründung für einen Schnitt"
     }
    },
@@ -90,7 +90,7 @@
     "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
     "diff": {
      "an": true,
-     "basis": "nach der Musterkarte „Es klopft“ mit eigenen Tieren und Bildern",
+     "basis": "nach den Musterstreifen „Es klopft“ mit eigenen Tieren und Bildern",
      "erw": "mit eigenem Schluss, der überrascht, und einer Wörterliste auf Seite 6"
     }
    },
@@ -130,12 +130,13 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt nur die erste Zeile an der Tafel: „Der Hund beißt Tim“ und liest sie vor. Fragt: „Was passiert? Zeigt es mit dem Gesicht.“\nDeckt die zweite Zeile auf: „nicht.“\nFragt: „Was ist in eurem Kopf passiert? Flüstert es eurem Nachbarn zu.“\nSchreibt darunter „Der Hund / beißt Tim nicht.“ und lässt beide Fassungen lesen.\nSagt das Ziel: „Heute baut ihr Bücher für die erste Klasse. Darin soll niemand in eine Zeilenfalle tappen.“",
-    "kinder": "Machen ein erschrockenes Gesicht und rufen: „Der Hund beißt Tim!“\nLesen „nicht.“ und lachen.\nErzählen sich: „Erst dachte ich, er beißt. Dann doch nicht.“\nLesen beide Fassungen und zeigen auf die bessere: „Unten merkt man es gleich richtig.“\nWiederholen den Auftrag: ein Buch für Leseanfänger bauen.",
+    "lehrer": "Zeigt nur die erste Zeile an der Tafel: „Der Hund beißt Tim“ und liest sie vor. Fragt: „Was passiert? Zeigt es mit dem Gesicht.“\nDeckt die zweite Zeile auf: „nicht.“\nFragt: „Was ist in eurem Kopf passiert? Flüstert es eurem Nachbarn zu.“\nSchreibt darunter neu: „Der Hund“ in die erste, „beißt Tim nicht.“ in die zweite Zeile und lässt beide Fassungen lesen.\nSagt das Ziel: „Heute baut ihr Bücher für die erste Klasse. Darin soll niemand in eine Zeilenfalle tappen.“",
+    "kinder": "Machen ein erschrockenes Gesicht: „Oh nein, der Hund beißt!“\nLesen „nicht.“ und lachen.\nErzählen sich: „Erst dachte ich, er beißt. Dann doch nicht.“\nLesen beide Fassungen und zeigen auf die bessere: „Unten merkt man es gleich richtig.“\nWiederholen den Auftrag: ein Buch für Leseanfänger bauen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafel: „Der Hund beißt Tim / nicht.“, zweite Zeile verdeckt"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild: Zeilenfalle"
      }
     ],
     "kommentar": "Die Kinder erleben den Fehler am eigenen Leib: Die Zeile wird als fertiger Sinn gelesen. Daraus entsteht die Regel, die später beim Schneiden gebraucht wird.",
@@ -163,6 +164,11 @@
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild: Leicht-Macher"
      },
      {
       "typ": "frei",
@@ -195,12 +201,23 @@
     "tz": [
      3
     ],
-    "lehrer": "Spielt mit einem Kind vor: klopft auf den Tisch, „Wer ist da?“, „Die Maus.“, „Komm rein!“\nFragt: „Was kommt jedes Mal wieder? Was ändert sich?“\nVerteilt je Paar die Musterkarte und zeigt das gefaltete Minibuch mit den Seitenzahlen.\nSagt: „Sucht drei Gäste und einen Schluss. Erzählt die Geschichte erst, ehe ihr schreibt.“\nHört bei Paaren zu und fragt: „Was macht deinen Schluss spannend?“",
-    "kinder": "Sprechen beim zweiten Durchgang den wiederkehrenden Teil mit.\nAntworten: „Das Klopfen und „Komm rein!“ kommen wieder, das Tier ist neu.“\nBlättern das leere Buch durch: Titel, Gast 1, Gast 2, Gast 3, Schluss.\nWählen Gäste, zum Beispiel Maus, Ente, Frosch. Schluss Basis: „Jetzt ist es voll.“ Erweitert: „Dann klopft der Elefant. Das Haus wackelt!“\nErzählen ihrem Partner die Geschichte mit Klopfen.",
+    "lehrer": "Spielt mit einem Kind vor: klopft auf den Tisch, „Wer ist da?“, „Die Maus.“, „Komm rein!“\nFragt: „Was kommt jedes Mal wieder? Was ändert sich?“\nVerteilt je Paar die Musterstreifen und zeigt das gefaltete Minibuch mit den Seitenzahlen.\nSagt: „Sucht drei Gäste und einen Schluss. Erzählt die Geschichte erst, ehe ihr schreibt.“\nHört bei Paaren zu und fragt: „Was macht deinen Schluss spannend?“",
+    "kinder": "Sprechen beim zweiten Durchgang den wiederkehrenden Teil mit.\nAntworten: „Das Klopfen und ‚Komm rein!‘ kommen wieder, das Tier ist neu.“\nBlättern das leere Buch durch: Titel, Gast 1, Gast 2, Gast 3, Schluss.\nWählen drei Gäste und den Schluss.\nErzählen ihrem Partnerkind die Geschichte mit Klopfen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "12 Musterkarten „Es klopft“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Musterstreifen „Es klopft“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Musterstreifen mit Schnittpunkten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Aufbau des Minibuchs"
      },
      {
       "typ": "frei",
@@ -213,10 +230,20 @@
      "9 Minuten",
      "Spielt und erzählt eure Geschichte mit Klopfen.",
      "Zu zweit",
-     "Musterkarte „Es klopft“",
+     "Musterstreifen „Es klopft“",
      "Ihr kennt drei Gäste und den Schluss.",
      "Jeder sagt die wiederkehrenden Sätze auswendig.",
      "Plant euer Buch."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Musterstreifen mit Schnittpunkten, wählt Gäste von den Streifen und den Schluss „Jetzt ist das Haus voll.“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählt eigene Gäste und erfindet einen Schluss, der überrascht."
+     }
     ]
    },
    {
@@ -258,12 +285,17 @@
      2,
      3
     ],
-    "lehrer": "Verteilt Blatt 2 als Schreibstreifen und zeigt einmal vor: Satz in eine Zeile schreiben, leise sprechen, mit dem Stift den Schnitt markieren, schneiden, untereinander aufkleben.\nSagt: „Erst Partnercheck, dann kleben. Ein Kind schreibt Seite 2, das andere Seite 3, dann wechselt ihr.“\nGeht herum, fragt: „Lies nur diese Zeile. Verstehst du etwas Ganzes?“\nHilft Basis-Paaren mit der Musterkarte und vorgemalten Schnittpunkten.\nSchnelle Paare malen Titelbild und Gäste, Erweiterte legen die Wörterliste an.",
-    "kinder": "Probieren den Schnitt mit dem Finger, bevor sie die Schere nehmen.\nWechseln sich beim Schreiben ab, der Partner liest jede Zeile laut.\nAntworten zum Beispiel: „„Die Maus“ allein geht, „Die Maus klopft an die“ nicht.“\nSetzen Tiernamen in die Muster-Sätze ein und malen den Gast.\nSchreiben für die Wörterliste drei schwere Wörter nach dem Abc.",
+    "lehrer": "Verteilt je Paar zwei Schreibstreifen-Blätter und zeigt einmal vor: einen Satz in eine Zeile schreiben, leise sprechen, mit dem Stift den Schnitt markieren, schneiden, untereinander aufkleben. Kurze Sätze wie „Komm rein!“ werden nur ausgeschnitten.\nSagt: „Erst prüft das Partnerkind, dann klebt ihr.“\nGeht herum und fragt: „Lies nur diese Zeile. Verstehst du etwas Ganzes?“\nHilft Basis-Paaren mit den Schnittpunkten.\nSagt nach 20 Minuten: „Jetzt fehlt nur noch, was noch nicht klebt.“",
+    "kinder": "Schreiben abwechselnd nach dem Aufbau des Minibuchs.\nZeigen den Schnitt mit dem Finger, bevor sie die Schere nehmen.\nDas Partnerkind liest jede Zeile laut.\nBegründen: „‚Es klopft‘ geht allein, ‚Es klopft an der‘ nicht.“\nKleben die Streifen untereinander und malen den Gast.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Aufbau des Minibuchs"
      },
      {
       "typ": "frei",
@@ -286,10 +318,20 @@
      "28 Minuten",
      "Schreibt, sprecht, schneidet nach dem Sinn und klebt untereinander.",
      "Zu zweit, abwechselnd",
-     "Musterkarte, Plakat „Leicht-Macher“",
+     "Musterstreifen, Plakat „Leicht-Macher“",
      "Seite 1 bis 5 sind fertig: Titel, drei Gäste, Schluss.",
      "Jede Zeile allein vorlesen: Passt der Sinn?",
      "Baut euer Minibuch."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt mit den Musterstreifen, schneidet an den Schnittpunkten und prüft jede Zeile laut."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Entscheidet die Schnitte selbst, schreibt einen eigenen Schluss und legt auf Seite 6 eine Wörterliste mit drei Wörtern nach dem Abc an."
+     }
     ]
    },
    {
@@ -312,7 +354,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Klebepunkte, Reststreifen"
+      "name": "Klebepunkte, leere Reststreifen"
      },
      {
       "typ": "frei",
@@ -346,7 +388,7 @@
      1,
      4
     ],
-    "lehrer": "Legt die Bücher in die Mitte und zeigt die Zielscheibe mit drei Feldern: Zeilen, Wörter, Wiederholung.\nFragt: „Worauf hast du heute am besten geachtet? Setz deinen Punkt.“\nFragt: „Zeig eine Zeile, die du geändert hast. Warum ist sie jetzt leichter?“\nKündigt an: „Nach der Korrektur lesen Kinder der ersten Klasse eure Bücher. Schaut, wo sie stocken.“",
+    "lehrer": "Legt die Bücher in die Mitte und zeigt die Zielscheibe mit drei Feldern: „Zeilen nach Sinn“, „Wörter ganz“, „Sätze kommen wieder“.\nSagt: „Was ist in deinem Buch am besten gelungen? Setz dort deinen Punkt.“\nFragt: „Zeig eine Zeile, die du geändert hast. Warum ist sie jetzt leichter?“\nFragt: „Was würdet ihr einem Kind raten, das morgen ein Buch für die Erstklässler baut?“\nKündigt an: „Nach der Korrektur lesen Kinder der ersten Klasse eure Bücher. Wir hören, wo sie stocken.“",
     "kinder": "Setzen je einen Klebepunkt.\nZeigen eine Stelle: „Vorher stand „an die“ am Ende, jetzt steht die Tür dabei.“\nSagen in einem Satz: „Ein Leseanfänger braucht kurze Zeilen und Sätze, die wiederkommen.“\nLegen die Bücher in die Lesekiste.",
     "medien": [
      {
@@ -362,8 +404,8 @@
     "kommentarAp": "Jedes Kind sieht sein Buch in der Mitte liegen. Die Aussicht auf echte Leser gibt der Arbeit Sinn."
    }
   ],
-  "material": "Für die Stunde: Blatt 1 (1 je Kind), Blatt 2 Schreibstreifen (2 je Paar)\n12 Minibücher: je 2 Blätter A4, gemeinsam in der Mitte gefaltet und ineinandergelegt (8 Seiten), am Falz getackert, Seitenzahlen 1 bis 8 schon geschrieben\n12 Musterkarten „Es klopft“ (Text in den Notizen), davon 4 für Basis-Paare mit Schnittpunkten und vorgeschriebenen Tiernamen zum Abschauen\nPlakat „Leicht-Macher“, Zielscheibe mit 3 Feldern, Klebepunkte, Lesekiste\nJe Paar Schere, Klebestift, Buntstifte, Bleistift\nBasis: Musterkarte mit Punkten und Tiernamen; Erweitert: freie Gäste, eigener Schluss, Wörterliste\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Wo eine Zeile endet, entscheidet mit, wie leicht ein Leseanfänger versteht.\n– Die Kinder sind Macher: Sie prüfen einen Text, bauen einen und testen ihn an anderen.\n– Rechtschreibung im Minibuch wird nach der Stunde von der Lehrkraft korrigiert, ehe Erstklässler lesen.\n\nMusterkarte „Es klopft“ (je Seite eine Szene)\n– Seite 1: Titel „Wer klopft an?“\n– Seite 2: Es klopft an der kleinen Tür. / „Wer ist da?“ / „Die Maus.“ / „Komm rein!“\n– Seite 3: Es klopft an der kleinen Tür. / „Wer ist da?“ / „Die Ente.“ / „Komm rein!“\n– Seite 4: Es klopft an der kleinen Tür. / „Wer ist da?“ / „Der Frosch.“ / „Komm rein!“\n– Seite 5: Jetzt ist / das Haus voll.\n– Seite 6: Wörterliste (nur Erweitert) oder Bild. Seite 7: „Gelesen von“. Seite 8: Namen der Macher.\n– Der erste Satz auf Seite 2 bis 4 wird geschnitten: „Es klopft / an der kleinen Tür.“ Auf den 4 Basis-Karten steht er in einer Zeile mit Schnittpunkt: „Es klopft • an der kleinen Tür.“\n– Basis-Tiernamen zum Wählen: die Maus, die Ente, der Frosch, der Hund, die Katze, der Igel.\n\nBlatt 1, erwartete Gründe für Fassung B\n– Kurze Sätze; jede Zeile gehört zusammen; kein Wort ist getrennt; „Darf ich mit?“ und „Ja, komm!“ kommen wieder; Präsens statt Vergangenheit.\n– Stellen in A: „wunder-schönes“, „mit-fahren“, „dass sie einsteigen solle“.\n\nAblauf im Buch\n– Die Streifen werden in Lesehöhe untereinander geklebt, linksbündig. Bild darüber oder daneben.\n– Jedes Kind schreibt: Kind 1 Titel und Seite 2 und 4, Kind 2 Seite 3 und 5. Sind es drei Kinder, übernimmt eines den Schluss.\n\nDifferenzierung\n– Basis: Musterkarte mit Schnittpunkten, Tiernamen zum Abschauen, Bilder stützen die Wörter.\n– Erweitert: eigener Schluss mit Überraschung, Wörterliste mit drei Wörtern nach dem Abc, so geschrieben wie im Text.\n– Sprache: „klopfen“, „Gast“ und „wiederkehrend“ vormachen. Gäste dürfen zuerst gesagt werden.\n\nWenn die Zeit knapp wird\n– Nur zwei Gäste schreiben, Seite 4 entfällt. Die Bewegungspause bleibt kurz.\n– Das Testlesen nur einmal, ein Paar testet, das andere Paar testet in der nächsten Stunde.\n\nSicherheit\n– Scheren werden geschlossen weitergegeben, beim Gehen liegen sie auf dem Tisch. Tackern übernimmt die Lehrkraft vorher.",
+  "material": "12 Minibücher (je 2 Blätter A4, gefaltet, getackert, nummeriert)\n12 Scheren, 12 Klebestifte, Buntstifte, Bleistifte\n1 Plakat, 1 dicker Stift\nKlebepunkte, leere Reststreifen\n1 Zielscheibe, 1 Lesekiste",
+  "notizen": "Plan B\n– Wird die Zeit knapp, schreibt jedes Paar nur zwei Gäste. Seite 4 entfällt.\n– Das Testlesen läuft dann nur in eine Richtung, die andere folgt in der nächsten Stunde.\n\nErwartete Ergebnisse\n– Blatt 1: Fassung B, weil die Sätze kurz sind, jede Zeile zusammengehört, kein Wort getrennt ist und Fragen wiederkommen.\n– Je Paar ein Minibuch mit Titel, drei Gästen und Schluss und mindestens einer geprüften Zeile.\n\nSicherheit\n– Scheren geschlossen weitergeben, beim Gehen liegen sie auf dem Tisch. Getackert wird vorher durch die Lehrkraft.\n\nOrganisation\n– 12 Paare, beim Testen 6 Vierergruppen. Bei ungerader Zahl schreibt ein Dreierteam, das dritte Kind übernimmt den Schluss.",
   "sachanalyse": "Angemessene Texte für Anfänger\n– Texte für Leseanfänger sollen dem Kind angemessen sein und berücksichtigen, was es schon wahrnehmen und lernen kann [[conrady98 6]]\n– Bricht die Zeile nach „Der Hund beißt Tim“ um, versteht das Kind zuerst das Gegenteil; besser ist der Umbruch nach „Der Hund“ [[conrady98 10–11]]\n– Getrennte Wörter am Zeilenende ergeben allein keinen oder einen falschen Sinn, etwa Kin-der [[conrady98 10]]\n– Besonders große Schrift ist nicht besonders leicht, weil man nur ein bis zwei Buchstaben auf einmal sieht [[conrady98 9]]\nEinen Text prüfen\n– Kinder verstehen leichter, wenn sie an eigene Erfahrungen anknüpfen können und die Hauptfigur klar ist [[conrady98 6–8]]\n– Lange Zusätze vor dem Nomen, zusammengesetzte Wörter und Zeitsprünge bremsen das Lesen [[conrady98 8–9]]\n– Gewollte Wiederholung kann gut sein: Härtling lässt in „Ben liebt Anna“ viele Sätze mit „Dann“ beginnen [[conrady98 9]]\nMittel für Lesefreude\n– Ausrufe und Lautmalerei zeigen Leseanfängern, dass Sprache Spaß macht [[nefzer15 28]]\n– Eine Figur, die bewusst gegen die Erwartung gezeichnet ist, macht Komik [[nefzer15 27]]\n– Bilder gliedern die Seite und können Erwartungen bestätigen oder korrigieren [[nefzer15 29]]\n– Eine Wörterliste gehört ans Buchende und zeigt die Wortform aus dem Text [[nefzer15 29–30]]\n– Selbst geschriebene Geschichten in Sinnzeilen können als kleines Buch in die Leseecke [[conrady98 9–11]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sätze selbst und schreiben bekannte Wörter lautgetreu. Sie haben Bücher mit Bildern vorgelesen bekommen und selbst gelesen. Mit Schere und Klebestift arbeiten sie sicher. Partnerarbeit mit Abwechseln ist ihnen vertraut.",
   "lv": {
@@ -412,7 +454,7 @@
    ],
    "kons": [
     {
-     "t": "Musterkarte mit Schnittpunkten und Tiernamen für Basis-Paare",
+     "t": "Musterstreifen mit Schnittpunkten und Tiernamen für Basis-Paare",
      "art": "diff"
     },
     {
@@ -436,6 +478,149 @@
    "Die Schülerinnen und Schüler können an eigenen Satzstreifen nach dem Sinn die Zeilenumbrüche setzen.",
    "Die Schülerinnen und Schüler können zu zweit mit einem wiederkehrenden Satz eine Geschichte als Minibuch gestalten.",
    "Die Schülerinnen und Schüler können nach dem Test durch ein anderes Paar gezielt eine Stolperstelle im eigenen Buch verbessern."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Musterstreifen „Es klopft“",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Wer klopft an?",
+      "r": ""
+     },
+     {
+      "v": "Es klopft an der kleinen Tür.",
+      "r": ""
+     },
+     {
+      "v": "„Wer ist da?“",
+      "r": ""
+     },
+     {
+      "v": "„Die Maus.“",
+      "r": ""
+     },
+     {
+      "v": "„Komm rein!“",
+      "r": ""
+     },
+     {
+      "v": "Jetzt ist das Haus voll.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Musterstreifen mit Schnittpunkten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Es klopft • an der kleinen Tür.",
+      "r": ""
+     },
+     {
+      "v": "„Wer ist da?“",
+      "r": ""
+     },
+     {
+      "v": "„Die Maus.“ „Die Ente.“",
+      "r": ""
+     },
+     {
+      "v": "„Der Frosch.“ „Der Igel.“",
+      "r": ""
+     },
+     {
+      "v": "„Komm rein!“",
+      "r": ""
+     },
+     {
+      "v": "Jetzt ist • das Haus voll.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild: Zeilenfalle und Leicht-Macher",
+    "art": "text",
+    "text": "Einstieg, erste Fassung:\nDer Hund beißt Tim\nnicht.\n\nZweite Fassung:\nDer Hund\nbeißt Tim nicht.\n\nPlakat „Leicht-Macher“ (erwartete Gründe für Fassung B)\nKurze Sätze.\nJede Zeile gehört zusammen.\nKein Wort ist getrennt.\nFragen und Antworten kommen wieder.\nEs passiert jetzt, nicht früher.\n\nStolperstellen in Fassung A: „wunder-schönes“, „mit-fahren“, „dass sie einsteigen solle“."
+   },
+   {
+    "id": "k4",
+    "name": "Aufbau des Minibuchs",
+    "art": "text",
+    "text": "Seite 1: Titel „Wer klopft an?“\nSeite 2, 3, 4: je ein Gast mit „Es klopft an der kleinen Tür.“, „Wer ist da?“, Name des Gastes, „Komm rein!“\nSeite 5: der Schluss, zum Beispiel „Jetzt ist / das Haus voll.“\nSeite 6: Wörterliste mit drei Wörtern (Erweitert) oder ein Bild\nSeite 7: „Gelesen von“\nSeite 8: Namen der Macher\n\nSchreibwechsel: Kind 1 schreibt Titel, Seite 2 und 4. Kind 2 schreibt Seite 3 und 5."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zeilenfallen erfinden",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Schreibt „Oma mag Spinnen / nicht.“ an die Tafel und sagt: „Baut selbst eine Zeilenfalle. Die erste Zeile soll etwas anderes sagen als der ganze Satz.“\nLässt zwei Paare ihre Falle vorlesen, die Klasse rettet sie mit einem neuen Schnitt.",
+   "kinder": "Schreiben auf einen Reststreifen einen Satz mit „nicht“ oder „kein“, zum Beispiel „Ben isst Würmer / nicht.“\nLesen die erste Zeile vor, warten, lesen die zweite.\nSchneiden die Falle auf und setzen den Schnitt neu: „Ben / isst Würmer nicht.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Reststreifen und Scheren"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Paare vor dem Testlesen fertig sind oder am Ende Zeit bleibt. Wer eine Falle absichtlich baut, muss vorher wissen, wie ein Leser die erste Zeile versteht."
+  },
+  "dida": {
+   "exemplar": "Das Minibuch „Wer klopft an?“ steht für die Frage, was Schreibende für Leser tun können, die noch mühsam lesen. An einem einzigen wiederkehrenden Vers lässt sich zeigen, wie Zeilenende, Wortwahl und Wiederholung das Verstehen lenken. Das gilt ebenso für Plakate, Einladungen und Briefe an Jüngere.",
+   "gegenwart": "Kinder der zweiten Klasse haben das mühsame Erlesen gerade erst hinter sich oder stecken noch darin. Sie kennen Bücher, bei denen sie nach einer Seite aufgegeben haben. Als Buchmacher für die erste Klasse sind sie zum ersten Mal die Geübteren.",
+   "zukunft": "Wer Sätze nach Sinn gliedern kann, liest später mit passenden Pausen vor und überarbeitet eigene Texte mit Blick auf Leser. Der Test durch andere bereitet Schreibkonferenzen vor. Dort wird aus „gefällt mir“ eine Rückmeldung mit Textstelle.",
+   "struktur": "Ein Text ist leicht oder schwer durch mehrere Dinge zugleich: Länge der Sätze, ganze Wörter, sinnvolle Zeilen und Wiederholung. Die Zeile wird vom Auge als Einheit genommen, darum ändert ihr Ende den Sinn. Die Wiederholung entlastet nur, wenn sie jedes Mal gleich geschrieben und gleich umbrochen ist.",
+   "zugang": "Der Satz vom Hund führt die Kinder selbst in die Falle, bevor jemand eine Regel nennt. Beim Vergleich der zwei Fassungen suchen sie die Gründe im Text. Das Klopfen auf den Tisch macht das Satzmuster hörbar, ehe es geschrieben wird.",
+   "reduktion": "Von den vielen Merkmalen leichter Texte werden vier behandelt, Schriftgröße, Tempus und Bildgestaltung bleiben am Rand. „Eine Zeile ist, was zusammengehört“ ist für Anfängertexte eine brauchbare Regel, in Büchern für Geübte läuft die Zeile einfach weiter. Die Rechtschreibung im Buch korrigiert die Lehrkraft erst nach der Stunde, damit die Entscheidung über den Schnitt im Vordergrund bleibt.",
+   "methodik": "Geschnitten wird mit der Schere, weil ein Streifen sich vor dem Kleben noch verschieben und neu teilen lässt. Die Geschichte wird erst mündlich erprobt, sonst entsteht auf jeder Seite ein neuer Satzbau. Getestet wird in der Stunde an einem anderen Paar, damit noch Zeit bleibt, eine Stelle zu ändern.",
+   "diff": "Alle bauen ein Buch nach demselben Muster und testen ein fremdes. Basis hat die Musterstreifen mit Schnittpunkten und Tiernamen und prüft vorbereitete Schnitte. Erweitert setzt die Schnitte selbst, erfindet den Schluss und legt eine Wörterliste an. Wer beim ersten eigenen Satz mitten in einer Wortgruppe schneidet, bekommt für die nächste Seite die Streifen mit Schnittpunkten.",
+   "schwierig": "Kinder brechen dort um, wo das Blatt endet: Die Lehrkraft deckt die zweite Zeile ab und fragt, was die erste allein sagt. Schreiben und Kleben dauern länger als geplant: Dann entfällt Seite 4, zwei Gäste genügen. Beim Testlesen helfen die Macher sofort: Vorher wird vereinbart, dass sie bis zum Seitenende die Hand vor den Mund legen."
+  },
+  "vorher": [
+   {
+    "t": "12 Minibücher falten, am Falz tackern und die Seiten 1 bis 8 nummerieren",
+    "tage": 2
+   },
+   {
+    "t": "Blatt 1 einmal je Kind und Blatt 2 zweimal je Paar kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Musterstreifen drucken und schneiden: 8 ohne, 4 mit Schnittpunkten",
+    "tage": 1
+   },
+   {
+    "t": "Plakat „Leicht-Macher“ und Zielscheibe mit 3 Feldern vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Mit einer ersten Klasse vereinbaren, dass sie die korrigierten Bücher liest",
+    "tage": 3
+   },
+   {
+    "t": "Satz „Der Hund beißt Tim / nicht.“ an die Tafel schreiben, zweite Zeile zuklappen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -445,7 +630,8 @@
    "s": {
     "titel": "Leicht oder schwer?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -478,7 +664,8 @@
    "s": {
     "titel": "Unsere Schreibstreifen",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

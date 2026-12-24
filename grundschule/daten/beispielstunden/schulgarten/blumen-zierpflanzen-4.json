@@ -1,0 +1,697 @@
+{
+ "thema": "schulgarten/blumen-zierpflanzen",
+ "titel": "Kommt die wieder? Drei Blumenleben zum Aufklappen",
+ "kurz": "Die Kinder ordnen die Leben von Ringelblume, Bart-Nelke und Pfingstrose, bauen ein Klappbuch und beraten damit im Garten.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Entwicklung einjähriger, zweijähriger und ausdauernder Blumen über zwei Gartenjahre vergleichen und daraus eine Wahl begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "komplexere Kreisläufe im Garten, wie die Entwicklung vom Samen, über Keimung, Wachstum, Blütenbildung, Bestäubung zur Frucht/zum Samen beschreiben"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welche Blume wiederkommt, und berate damit andere.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Lebenskärtchen auf den Jahresstreifen",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Lebenslauf einer Blume über zwei Jahre",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Ringelblume oder Pfingstrose und dem eigenen Lesetext",
+     "erw": "mit der Bart-Nelke, deren Leben erst im zweiten Jahr zur Blüte führt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Klappbuch",
+     "mass": "mit den Wörtern einjährig, zweijährig und Staude",
+     "inhalt": "drei Blumen nach ihrer Lebensdauer",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Klappen, Ringelblume und Pfingstrose",
+     "erw": "mit drei Klappen und einem Satz zum Unterschied zwischen Bart-Nelke und Pfingstrose"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gartenberatung",
+     "mass": "mit einem passenden Grund",
+     "inhalt": "eine Blume zu einem Gartenwunsch",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wünschen 1 und 2 und dem Satzanfang „Nimm die …, weil …“",
+     "erw": "mit allen drei Wünschen und einer Pflanzfolge für die Bart-Nelke"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der Ringelblume",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum eine einjährige Blume trotzdem wieder auftauchen kann"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern Samen und ausstreuen",
+     "erw": "mit dem Zusatz, warum man dafür verblühte Blüten nicht zu früh abschneidet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt nacheinander die Bilder desselben Beetes: Sommer im Jahr 1 und Sommer im Jahr 2. Sagt nichts.\nFragt nach einer Weile: „Was ist gleich? Was ist anders?“\nSchreibt Vermutungen an die Tafel: „Warum ist manches weg und manches wieder da?“\nSagt: „Heute fragen wir bei jeder Blume: Kommt die wieder?“",
+    "kinder": "Vergleichen die Bilder.\nNennen Unterschiede: „Die orangen stehen woanders“, „In der Mitte blüht jetzt etwas“.\nVermuten, zum Beispiel „Die sind erfroren“, „Jemand hat neu gepflanzt“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Beetbilder"
+     }
+    ],
+    "kommentar": "Der Vergleich macht ein echtes Gartenrätsel sichtbar. Die Vermutungen zeigen, was die Kinder über das Überwintern schon denken, und werden später geprüft."
+   },
+   {
+    "phase": "Drei Leben ordnen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet 8 Gruppen zu 3. Jedes Kind bekommt das Blatt „Drei Blumenleben“ und übernimmt eine Geschichte.\nZeigt den Jahresstreifen: zwei Jahre mit je vier Jahreszeiten, drei Zeilen.\nSagt: „Erzähle deiner Gruppe dein Blumenleben. Dann legt ihr die Kärtchen.“\nHilft mit Fragen: „Wann wird gesät? Was sieht man im Winter?“\nGibt fertigen Gruppen den Lösungstext zum Vergleichen.",
+    "kinder": "Lesen ihre Geschichte leise.\nErzählen sie reihum ohne Ablesen.\nTeilen die 16 Kärtchen nach Blumen auf und legen ihre Zeile.\nVergleichen mit der Lösung und erklären Fehler.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lebenskärtchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungsstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Jahresstreifen auf A3"
+     }
+    ],
+    "kommentar": "Jedes Kind ist Fachkind für eine Blume, die Gruppe braucht alle drei. Der Zeitstreifen zwingt, Winter und zweites Jahr mitzudenken.",
+    "auftrag": [
+     "20 Minuten",
+     "Lies, erzähle und lege dein Blumenleben auf den Streifen.",
+     "In der Gruppe zu dritt",
+     "Lesetext, Jahreszeiten auf dem Streifen, Fragen an die Lehrkraft",
+     "Fertig, wenn alle drei Zeilen belegt sind.",
+     "Vergleicht mit dem Lösungsblatt.",
+     "Lebenskärtchen und Jahresstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Geschichte zur Ringelblume oder Pfingstrose und legt diese Zeile."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest die Bart-Nelke, legt ihre Zeile und erklärt, warum im ersten Jahr nichts blüht."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wer bin ich?",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft: „Ringelblume!“ (aufstehen, blühen, hinsetzen und Samen streuen), „Bart-Nelke!“ (ducken wie eine Rosette, erst beim zweiten Ruf blühen), „Pfingstrose!“ (ducken und wieder groß werden).",
+    "kinder": "Machen die Bewegungen zu jedem Ruf und achten darauf, was die Blume gerade tut.",
+    "medien": [],
+    "kommentar": "Die Bewegung wiederholt die drei Lebensläufe und entlastet nach dem Lesen."
+   },
+   {
+    "phase": "Mein Klappbuch",
+    "min": 28,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Schreiben"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt eine fertige Klappe: A5-Blatt zur Hälfte falten. Außen Name und Bild. Innen links „Jahr 1“, rechts „Jahr 2“.\nSagt: „Du baust für jede Blume eine Klappe. Innen malst und schreibst du, was in jedem Jahr passiert. Außen steht einjährig, zweijährig oder Staude.“\nZeigt auf den Wortkasten auf dem Blatt.\nHilft beim Aufkleben auf das A4-Blatt.",
+    "kinder": "Falten die erste Klappe.\nBeschriften und malen außen.\nSchreiben innen in Stichworten Jahr 1 und Jahr 2 und schauen auf den gelegten Streifen.\nKleben die Klappen nebeneinander auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 3 Blätter A5 und 1 Blatt A4, Kleber, Stifte"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Jahr 1 und Jahr 2 liegen nebeneinander. So sieht man auf einen Blick, wer blüht, wer wartet und wer neu kommt.",
+    "auftrag": [
+     "28 Minuten",
+     "Baue deine Klappen mit Jahr 1 und Jahr 2.",
+     "Allein",
+     "Gelegter Streifen, Wortkasten, Beispielklappe",
+     "Fertig, wenn jede Klappe außen und innen beschriftet ist.",
+     "Erkläre deinem Nachbarkind eine Klappe.",
+     "Klappbuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut zwei Klappen: Ringelblume und Pfingstrose."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut drei Klappen, schreibt darunter den Unterschied zwischen Bart-Nelke und Pfingstrose und löst Aufgabe 2 auf dem Blatt."
+     }
+    ]
+   },
+   {
+    "phase": "Gartenberatung",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet wieder die Dreiergruppen: Gartenbesitzerin, Berater, Prüferin. Gibt jeder Gruppe die drei Wunschkarten.\nSagt: „Berate mit deinem Klappbuch. Klapp die passende Blume auf und sag, warum.“\nRuft nach je 4 Minuten: „Rollen wechseln, nächster Wunsch.“\nFragt nach: „Woran siehst du das in deiner Klappe?“",
+    "kinder": "Gartenbesitzerin liest den Wunsch vor.\nBerater klappt eine Blume auf und sagt „Nimm die …, weil …“.\nPrüferin fragt: „Stimmt das mit Jahr 1 und Jahr 2?“\nTauschen nach jedem Wunsch die Rollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klappbücher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gartenwünsche"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Die Lebensdauer wird gebraucht, um zu entscheiden. Begründen an der eigenen Klappe verhindert bloßes Raten.",
+    "auftrag": [
+     "14 Minuten",
+     "Berate die Gartenbesitzerin und zeige die passende Klappe.",
+     "Zu dritt mit Rollenwechsel",
+     "Satzanfang „Nimm die …, weil …“",
+     "Fertig, wenn alle drei Wünsche beraten sind.",
+     "Die Prüferin vergleicht mit der Klappe.",
+     "Gartenberatung mit Klappbuch"
+    ]
+   },
+   {
+    "phase": "Warum ist sie wieder da?",
+    "min": 6,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt nochmals Bild 2: „Die Ringelblume ist einjährig. Warum steht trotzdem wieder eine da?“\nLässt erst still schreiben, dann mit dem Nachbarkind vergleichen, dann zwei Antworten vortragen.\nErgänzt: Wer will, dass sie wiederkommt, lässt Samen reifen und schneidet verblühte Blüten nicht zu früh ab.",
+    "kinder": "Schreiben die Antwort auf das Blatt.\nVergleichen zu zweit.\nErklären: „Sie hat Samen gestreut. Die neue Pflanze ist aus dem Samen gewachsen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Beetbilder"
+     }
+    ],
+    "kommentar": "Die scheinbare Ausnahme prüft, ob die Kinder Pflanze und Nachkommen unterscheiden: Die alte stirbt, eine neue wächst.",
+    "auftrag": [
+     "6 Minuten",
+     "Schreibe auf, warum die Ringelblume wieder da ist.",
+     "Erst allein, dann zu zweit",
+     "Wörter Samen und ausstreuen",
+     "Fertig, wenn dein Satz ein „weil“ hat.",
+     "Das Nachbarkind liest mit.",
+     "Frage zur Ringelblume auf dem Blatt"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Holt die Vermutungen vom Anfang: „Welche stimmt, welche nicht?“\nFragt: „Welche Blume würdest du für unseren Schulgarten wählen? Warum?“\nLässt mit Smileys einschätzen: „Ich kann erklären, warum eine Blume wiederkommt.“",
+    "kinder": "Prüfen die Vermutungen.\nNennen eine Blume und einen Grund zur Lebensdauer.\nWählen einen Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Vermutungen, Smileykarten"
+     }
+    ],
+    "kommentar": "Die eigenen Vermutungen am Ende zu prüfen zeigt den Lernweg."
+   }
+  ],
+  "material": "24 Blätter „Drei Blumenleben“\n8 Jahresstreifen (A3 quer): drei Zeilen (Ringelblume, Bart-Nelke, Pfingstrose), Spalten Frühling, Sommer, Herbst, Winter für Jahr 1 und Jahr 2\nJe Kind 3 Blätter A5 und 1 Blatt A4, Kleber, Buntstifte\n1 fertige Beispielklappe, Smileykarten\nWenn vorhanden: echte Ringelblume, Bart-Nelke, Pfingstrose",
+  "notizen": "Plan B\n– Zeit knapp: Bewegungspause kürzen, nur zwei Wünsche beraten, dritte Klappe in der nächsten Gartenstunde.\nErwartetes Ergebnis\n– Ringelblume: blüht im ersten Jahr, neue Pflanzen aus Samen. Bart-Nelke: erst Rosette, dann Blüte, dann Ende. Pfingstrose: derselbe Stock jedes Jahr.\nOrganisation\n– Bei 23 oder 25 Kindern eine Gruppe zu zweit oder zu viert.\n– Die Pfingstrose blüht im Mai und Juni, die Beetbilder zeigen den Frühsommer.\nSicherheit\n– Echte Blumen nur ansehen, nichts in den Mund.",
+  "sachanalyse": "Drei Lebensdauern\n– Einjährige Sommerblumen keimen, blühen und bilden Samen in einem Gartenjahr und sterben dann ab [[lkb 111–113]]\n– Zweijährige werden im Sommer ausgesät, überwintern als Rosette und blühen erst im zweiten Jahr, nach der Samenreife sterben sie [[lkb 113]]\n– Stauden wachsen jahrelang am gleichen Standort [[lkb 113]]\n– Stauden treiben nach dem Winter aus einer Zwiebel, einem Wurzelstock oder einem anderen Speicher wieder aus und werden nicht neu gesät [[gaf 32]]\nWiederkommen im Garten\n– Ringelblumen vermehren sich selbst, deshalb muss man sie nicht unbedingt neu säen [[lkb 111–113]]\n– Viele ein- und zweijährige Pflanzen wandern durch den Garten, wenn die Samenstände ausreifen und Verblühtes nicht zu früh abgeschnitten wird [[gaf 13]]\n– Sät man Zweijährige jedes Jahr aus, hat man immer Pflanzen mit Rosette und Pflanzen in Blüte [[lkb 113]]\nDie drei Beispiele\n– Die Garten-Ringelblume blüht gelb oder orange von April bis Oktober [[lkb 112]]\n– Die Bart-Nelke ist zweijährig und blüht rot von Juni bis August [[lkb 113]]\n– Die Gewöhnliche Pfingstrose ist eine Staude und blüht rot im Mai und Juni [[lkb 114]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Texte selbstständig und kennen die Jahreszeiten. Sie haben schon gesehen, dass Pflanzen wachsen, blühen und welken. Falten, schneiden und kleben ist geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die vier Jahreszeiten in der richtigen Reihenfolge nennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen kurzen Text lesen und in eigenen Worten erzählen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "wissen, dass aus Samen neue Pflanzen wachsen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "in einer Rolle sprechen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Blumen, die im Winter nicht zu sehen sind, seien tot."
+    },
+    {
+     "t": "Zweijährige Blumen blühten schon im ersten Jahr.",
+     "b": [
+      "lkb",
+      "113"
+     ]
+    },
+    {
+     "t": "Die wiedergekommene Ringelblume sei dieselbe Pflanze wie im Vorjahr."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Lesetexte mit unterschiedlicher Schwierigkeit, starke Leser übernehmen die Bart-Nelke",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei oder drei Klappen und Zusatzaufgabe zur Pflanzfolge",
+     "art": "diff"
+    },
+    {
+     "t": "Wortspeicher mit säen, Rosette, blühen, Samen, stirbt ab, treibt aus",
+     "art": "sprache"
+    },
+    {
+     "t": "Kärtchen, Streifen und Beetbilder vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den Lebenskärtchen auf den Jahresstreifen in der richtigen Reihenfolge den Lebenslauf einer Blume über zwei Jahre legen.",
+   "Die Schülerinnen und Schüler können am eigenen Klappbuch mit den Wörtern einjährig, zweijährig und Staude drei Blumen nach ihrer Lebensdauer vergleichen.",
+   "Die Schülerinnen und Schüler können in der Gartenberatung mit einem passenden Grund eine Blume zu einem Gartenwunsch auswählen.",
+   "Die Schülerinnen und Schüler können am Beispiel der Ringelblume in eigenen Worten erklären, warum eine einjährige Blume trotzdem wieder auftauchen kann."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Lebenskärtchen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Ringelblume: Samen säen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ringelblume: blüht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ringelblume: Samen reifen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ringelblume: stirbt ab",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ringelblume: neue Pflanze aus den Samen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ringelblume: blüht wieder",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bart-Nelke: Samen säen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bart-Nelke: Rosette überwintert",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bart-Nelke: blüht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bart-Nelke: Samen reifen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bart-Nelke: stirbt ab",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pfingstrose: treibt aus",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pfingstrose: blüht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pfingstrose: lebt im Boden weiter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pfingstrose: treibt wieder aus",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pfingstrose: blüht wieder",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zwei Beetbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Jahr 1, Sommer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 52h112' stroke='%237a5230' stroke-width='4'/><path d='M12 52v-16' stroke='%232f7d32'/><circle cx='12' cy='32' r='5' fill='%23f5861f'/><path d='M24 52v-16' stroke='%232f7d32'/><circle cx='24' cy='32' r='5' fill='%23f5861f'/><path d='M36 52v-16' stroke='%232f7d32'/><circle cx='36' cy='32' r='5' fill='%23f5861f'/><path d='M60 52q-14-2-12-8q9 0 12 8q14-2 12-8q-9 0-12 8q-3-13 0-13q3 0 0 13' stroke='%232f7d32'/><path d='M96 52v-28M96 44q-12-2-14-10M96 40q12-2 14-10' stroke='%232f7d32'/><circle cx='90' cy='20' r='8' fill='%23c8243c'/><circle cx='104' cy='24' r='7' fill='%23c8243c'/></svg>"
+     },
+     {
+      "v": "Jahr 2, Sommer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 52h112' stroke='%237a5230' stroke-width='4'/><path d='M20 52v-16' stroke='%232f7d32'/><circle cx='20' cy='32' r='5' fill='%23f5861f'/><path d='M44 52v-16' stroke='%232f7d32'/><circle cx='44' cy='32' r='5' fill='%23f5861f'/><path d='M76 52v-16' stroke='%232f7d32'/><circle cx='76' cy='32' r='5' fill='%23f5861f'/><path d='M60 52v-24M54 52l6-10 6 10' stroke='%232f7d32'/><circle cx='55' cy='26' r='4' fill='%23d81e5b'/><circle cx='62' cy='22' r='4' fill='%23d81e5b'/><circle cx='67' cy='28' r='4' fill='%23d81e5b'/><path d='M96 52v-28M96 44q-12-2-14-10M96 40q12-2 14-10' stroke='%232f7d32'/><circle cx='90' cy='20' r='8' fill='%23c8243c'/><circle cx='104' cy='24' r='7' fill='%23c8243c'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Gartenwünsche",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Wunsch 1: „Ich habe wenig Zeit zum Säen.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wunsch 2: „Es ist Frühling. Ich will noch dieses Jahr Blüten aus Samen.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wunsch 3: „Ich möchte jeden Sommer Bart-Nelken.“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen: Jahresstreifen und Wünsche",
+    "art": "text",
+    "text": "Ringelblume: Jahr 1 Frühling säen, Sommer blüht, Herbst Samen reifen, stirbt ab. Jahr 2 Frühling neue Pflanze aus den Samen, Sommer blüht wieder.\nBart-Nelke: Jahr 1 Sommer säen, Herbst und Winter Rosette. Jahr 2 Sommer blüht, Herbst Samen reifen, stirbt ab.\nPfingstrose (steht schon länger im Beet): Jahr 1 Frühling treibt aus, Frühling oder Sommer blüht, Winter lebt im Boden. Jahr 2 treibt wieder aus, blüht wieder.\n\nWunsch 1: Pfingstrose, weil sie viele Jahre bleibt. Auch richtig: Ringelblume, weil sie sich oft selbst aussät.\nWunsch 2: Ringelblume, weil sie im selben Jahr blüht.\nWunsch 3: Jeden Sommer neu säen, dann stehen immer Rosetten und blühende Pflanzen da."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Aufräumen im Herbst?",
+   "min": 7,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Erzählt: „Herr Ordentlich räumt im Oktober das Beet leer. Er zupft alle Blätterbüschel aus und schneidet alles Verblühte sofort ab.“\nFragt: „Was sucht er im nächsten Jahr vergeblich? Gebt ihm zwei Tipps.“",
+   "kinder": "Prüfen mit den Klappbüchern.\nSagen zum Beispiel: „Die Büschel der Bart-Nelke stehen lassen, sonst blüht sie nicht.“\n„Ein paar verblühte Ringelblumen lassen, damit Samen reifen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Klappbücher"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Beratung zügig lief. Die Kinder leiten aus den Lebensläufen eine Pflegeregel ab, statt sie nur aufzuzählen."
+  },
+  "vorher": [
+   {
+    "t": "Kärtchen 8-mal drucken und schneiden, je Satz in einen Umschlag",
+    "tage": 2
+   },
+   {
+    "t": "8 Jahresstreifen auf A3 zeichnen",
+    "tage": 2
+   },
+   {
+    "t": "Eine Beispielklappe falten und beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Beetbilder und Wunschkarten drucken",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Ringelblume, Bart-Nelke und Pfingstrose stehen für drei Arten zu leben: in einem Jahr fertig, in zwei Jahren, viele Jahre lang. Fast jede Blume im Beet lässt sich einer davon zuordnen. An den dreien wird sichtbar, dass „weg“ im Garten Verschiedenes bedeuten kann.",
+   "gegenwart": "Die Kinder sehen Beete, in denen Pflanzen verschwinden, an neuer Stelle auftauchen oder jedes Jahr am selben Platz stehen. Wer zu Hause oder im Schulgarten mithilft, muss entscheiden, was stehen bleibt und was herauskann.",
+   "zukunft": "Die Lebensdauer wird beim Planen von Beeten und beim Gewinnen von Saatgut wieder gebraucht. Der Lauf vom Samen zum Samen ist die Grundlage für den Kreislauf mit Bestäubung und Frucht.",
+   "struktur": "Ob eine Pflanze nach der Samenreife stirbt oder weiterlebt, bestimmt, wie sie wiederkommt. Einjährige und Zweijährige erhalten sich über Samen, Stauden über den Teil im Boden. Davon hängt ab, ob man säen, warten oder nur stehen lassen muss.",
+   "zugang": "Zwei Bilder desselben Beetes werfen ein Rätsel auf, das die Kinder ohne Vorwissen beschreiben können. Jedes Kind übernimmt ein Blumenleben in der Ich-Form. Der Streifen mit zwei Jahren macht Winter und Wartezeit zu Feldern, die man belegen muss.",
+   "bildung": "Die Kinder erfahren, dass Pflanzen unterschiedliche Lebenszeiten haben und dass ein leeres Beet im Winter nicht tot sein muss. Sie erleben sich als Ratgebende, die eine Empfehlung mit Wissen begründen.",
+   "reduktion": "Verglichen werden nur drei Beispiele und drei Wörter. Bestäubung, Vermehrung durch Teilen und Sonderfälle wie kurzlebige Stauden bleiben weg. Dass eine Ringelblume sich selbst aussät, gilt nur, wenn Samen reifen und ein passender Platz da ist. Die Stunde sagt darum „oft“ und nicht „immer“.",
+   "lernaufgabe": "„Erzähle dein Blumenleben, legt alle drei auf den Streifen und baut ein Klappbuch, mit dem ihr Gartenbesitzer beraten könnt.“ Die Beratung gibt dem Ordnen einen Zweck. Offen bleibt bis zum Schluss, warum die einjährige Ringelblume trotzdem wieder dasteht.",
+   "methodik": "Das Erzählen ohne Ablesen kommt vor dem Legen, damit jedes Kind seine Geschichte verstanden haben muss. Gelegt wird auf einen gemeinsamen Streifen, weil der Unterschied erst im Nebeneinander auffällt. Das Klappbuch baut jedes Kind allein, so wird die Gruppenlösung zur eigenen. Die Frage zur Ringelblume wird erst nach der Beratung geschrieben, weil sie die Unterscheidung von Pflanze und Nachkomme prüft.",
+   "diff": "Alle legen den Streifen, bauen Klappen, beraten und beantworten die Ringelblumenfrage. Basis liest Ringelblume oder Pfingstrose und baut zwei Klappen. Erweitert liest die Bart-Nelke, baut drei Klappen und plant drei Jahre. Verteilt werden die Geschichten nach Lesesicherheit, was die Lehrkraft vor der Stunde festlegt.",
+   "schwierig": "Die Rosette wird für eine kranke Pflanze gehalten: fragen, was die Bart-Nelke im nächsten Sommer noch vorhat. Die neue Ringelblume gilt als dieselbe Pflanze: auf das Kärtchen „stirbt ab“ zeigen und fragen, woher die neue kommt. Beim Falten geraten Jahr 1 und Jahr 2 durcheinander: erst beschriften, dann füllen lassen.",
+   "momente": "Beim Erzählen zeigt sich, ob der Winter vorkommt. Am Streifen ist sichtbar, ob die Bart-Nelke im ersten Jahr ohne Blüte bleibt. In der Beratung zählt, ob der Grund zur Lebensdauer passt. Der Satz zur Ringelblume zeigt, ob Samen als Weg zu einer neuen Pflanze gedacht werden."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Drei Blumenleben",
+   "s": {
+    "titel": "Drei Blumenleben",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Jedes Kind liest **eine** Lebensgeschichte vor und erzählt sie den anderen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "titel": "Ringelblume: einjährig (★)",
+     "text": "Mich sät man im **Frühling** ins Beet. Noch im selben Jahr blühe ich orange oder gelb, bis in den Oktober. Dann reifen meine Samen, und ich **sterbe ab**. Oft streue ich die Samen selbst aus. Aus ihnen wachsen im nächsten Jahr neue Ringelblumen.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Bart-Nelke: zweijährig (★★)",
+     "text": "Mich sät man im **Sommer**. Im ersten Jahr mache ich nur Blätter dicht am Boden, eine **Rosette**. So überstehe ich den Winter. Erst im **zweiten Jahr** blühe ich rot, von Juni bis August. Dann reifen meine Samen, und ich sterbe ab.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Pfingstrose: Staude (★)",
+     "text": "Ich bin eine **Staude** und bleibe viele Jahre am selben Platz. Im Mai und Juni blühe ich rot. Im Winter lebe ich **im Boden** weiter. Im Frühjahr treibe ich wieder aus. Man muss mich nicht neu säen.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Die Ringelblume stirbt ab. Warum steht trotzdem im nächsten Jahr wieder eine im Beet?",
+     "loesung": "Sie hat ihre Samen selbst ausgestreut. Daraus wächst eine neue Pflanze.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Plane: Du willst **ab Jahr 2** in jedem Sommer blühende Bart-Nelken. Was tust du in den Jahren 1, 2 und 3?",
+     "loesung": "Jahr 1 im Sommer säen. Jahr 2 und 3 wieder säen. Ab Jahr 2 blüht jeden Sommer die Saat vom Vorjahr.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "titel": "Wörter für dein Klappbuch",
+     "text": "säen · Rosette · blühen · Samen reifen · stirbt ab · treibt aus · einjährig · zweijährig · Staude",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  }
+ ]
+}

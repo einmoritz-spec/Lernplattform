@@ -1,0 +1,869 @@
+{
+ "thema": "deutsch/doppelkonsonant-dehnung",
+ "titel": "„Nach kurz kommt immer doppelt!“ Stimmt das wirklich?",
+ "kurz": "Die Kinder prüfen eine bekannte Faustregel an Gegenbeispielen und Störwörtern und bauen daraus in drei Fassungen eine genauere Regel.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Rechtschreibregeln zur Verdopplung von Mitlauten anwenden und begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Rechtschreibregeln anwenden (z. B. Groß- und Kleinschreibung, Getrennt- und Zusammenschreibung, Wörter mit rechtschriftlichen Besonderheiten)"
+   }
+  },
+  "grobziel2": "Aus Wortsammlungen die Bedingungen der Verdopplung von Mitlauten erschließen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "sprachliche Phänomene (z. B. Wortfamilien, Mehrdeutigkeit, Synonyme/Antonyme, Vokallänge) aus Wortsammlungen erschließen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wann ein Mitlaut wirklich doppelt geschrieben wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Lesebuch oder auf den Findekarten",
+     "mass": "gezielt",
+     "inhalt": "Gegenbeispiele zur Faustregel",
+     "op": "sammeln"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Findekarten statt mit dem Buch",
+     "erw": "im Buch und aus dem Kopf, mindestens fünf Wörter"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Störwörtern wie „kennt“ und „Banane“",
+     "mass": "begründet",
+     "inhalt": "eine Regelfassung",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "an den Karten in „passt“ und „passt nicht“ und an einem Gegenbeispiel",
+     "erw": "an allen Störwörtern mit der betonten Silbe und dem Wortstamm"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Forscherkonferenz",
+     "mass": "sachlich und verständlich",
+     "inhalt": "den Fund der Gruppe",
+     "op": "erklären"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Unser Wort passt nicht, weil …“",
+     "erw": "mit einem Vorschlag, wie die Regel heißen muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Lückenwörtern und eigenen Fehlerwörtern",
+     "mass": "mit der Regelkarte richtig",
+     "inhalt": "die Schreibung des Mitlauts",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "an den fünf Lückenwörtern mit der Regelkarte",
+     "erw": "zusätzlich mit Begründung zu sch, ch, pf, ck und tz"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase: Stimmt die Regel?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schreibt an die Tafel: „Nach kurzem Selbstlaut kommt immer ein doppelter Mitlaut.“ Darunter: Ball, Sonne, kommen. Wartet.\nSagt: „Viele sagen diesen Satz. Heute prüft ihr ihn wie Forscher.“\nLässt abstimmen: Daumen hoch, quer oder runter. Notiert die Zahlen an der Tafel.\nFragt: „Was müsste passieren, damit der Satz falsch ist?“\nNennt das Ziel.",
+    "kinder": "Lesen die Regel und die Wörter.\nStimmen ab und begründen kurz: „Bei Ball stimmt es.“\nSagen: „Wenn es ein Wort gibt, das kurz klingt und nicht doppelt geschrieben wird.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit Fassung 1"
+     }
+    ],
+    "kommentar": "Die falsche Faustregel wird offen zur Vermutung erklärt. Schon ein Gegenbeispiel reicht, um sie zu kippen. Das lohnt das Suchen.",
+    "kommentarAp": "Alle stimmen zuerst ab, auch wer sich noch nicht sicher ist. Die Frage macht Irren zum Teil der Arbeit."
+   },
+   {
+    "phase": "Erarbeitungsphase: Gegenbeispiele suchen",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Recherche",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt das Forscherprotokoll aus: „Sucht Wörter, die kurz klingen und trotzdem nicht doppelt geschrieben werden.“\nMacht ein Wort gemeinsam vor, etwa „mit“: sprechen, auf den Selbstlaut hören, Buchstaben ansehen.\nGibt den Basis-Kindern die Findekarten.\nGeht herum und fragt: „Ist der Selbstlaut wirklich kurz? Wo liegt die Betonung?“",
+    "kinder": "Blättern im Lesebuch oder sortieren die Findekarten.\nSprechen jedes Wort leise und achten auf den Mund: fest oder locker.\nSchreiben ihre Funde in Aufgabe 1.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Findekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Lesebücher"
+     }
+    ],
+    "kommentar": "Selbst gesuchte Gegenbeispiele sind überzeugender als vorgegebene. Die Suche zwingt, genau zu hören und zu lesen.",
+    "kommentarAp": "Zuerst allein, damit jedes Kind eigene Funde in die Gruppe mitbringt.",
+    "auftrag": [
+     "12 Minuten",
+     "Suche Wörter mit kurzem Selbstlaut ohne doppelten Mitlaut.",
+     "Allein",
+     "Lesebuch oder Findekarten, Lehrkraft",
+     "Fertig, wenn mindestens drei Funde auf dem Blatt stehen.",
+     "Vergleiche gleich in der Gruppe.",
+     "Aufgabe 1 im Forscherprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Findekarten auf zwei Haufen, „kurz und doppelt“ und „kurz und nicht doppelt“, und schreibt drei Wörter vom zweiten Haufen ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht im Lesebuch und im Kopf mindestens fünf Gegenbeispiele und notiert, was danach kommt."
+     }
+    ]
+   },
+   {
+    "phase": "Ordnungsphase: Warum passen sie nicht?",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Bildet sechs Vierergruppen und legt je Gruppe einen Kartensatz mit Überschriften „passt zur Fassung 1“ und „passt nicht“ aus.\nSagt: „Legt eure Funde dazu. Ordnet den Passt-nicht-Haufen nach Gründen und gebt jedem Grund einen Namen.“\nFragt beim Herumgehen: „Was steht nach dem Selbstlaut? Ein Laut oder zwei? Ist es ein ganz kleines Wort?“\nHält bei jeder Gruppe einen Grund fest.",
+    "kinder": "Legen Karten und eigene Funde auf zwei Haufen.\nSortieren die Gegenbeispiele, etwa „zwei verschiedene Mitlaute“ (Wolke, Herz, Pilz, Nest), „kleine Wörter“ (an, in, mit, man, bis, was), „sch, ch, pf“ (Tisch, Dach, Apfel), „ck und tz“ (Jacke, Katze).\nEinigen sich auf Namen für die Haufen und schreiben sie auf Zettel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Findekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Haufenschilder"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Haufen machen aus Einzelfällen Bedingungen. Die Namen erfinden die Kinder selbst, darum gehört die neue Regel ihnen.",
+    "kommentarAp": "Feste Rollen in der Gruppe halten alle beteiligt: Kartenleger, Sprecher, Zettelschreiber, Zeitwächter.",
+    "auftrag": [
+     "14 Minuten",
+     "Ordnet die Gegenbeispiele nach Gründen.",
+     "In der Vierergruppe",
+     "Karten, Lehrkraft",
+     "Fertig, wenn jeder Haufen einen Namen hat.",
+     "Die Sprecherin oder der Sprecher erklärt einen Haufen.",
+     "Kartensortierung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Karten in „passt“ und „passt nicht“ und erklärt ein Gegenbeispiel mit dem Satzanfang „Hier steht danach …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt, warum sch, ch und pf nicht verdoppelt werden und was ck und tz ersetzen."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Kurz oder lang?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Wörter: Ofen, offen, Beet, Bett, Hase, Hand, Rose, Ross.\nSagt: „Kurz: einmal hüpfen. Lang: auf die Zehen strecken.“",
+    "kinder": "Stehen auf, hüpfen oder strecken sich und sprechen das Wort nach.",
+    "medien": [],
+    "kommentar": "Der Körper wiederholt die Unterscheidung des Selbstlauts, die die Regel voraussetzt.",
+    "kommentarAp": "Kurz aufstehen nach dem langen Sitzen, ohne Wettbewerb."
+   },
+   {
+    "phase": "Erarbeitungsphase: Fassung 2 und Störwörter",
+    "min": 16,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sammelt die Gründe an der Tafel und formuliert mit den Kindern Fassung 2: „Verdoppelt wird, wenn nach dem kurzen Selbstlaut nur ein Mitlaut kommt.“\nNennt die kleinen Wörter und ck und tz an den Rand der Tafel.\nSagt: „Jetzt kommen Störwörter. Prüft, ob Fassung 2 sie erklärt.“ Verweist auf Aufgabe 2.\nFragt bei „kennt“: „Wie viele Mitlaute hört ihr nach dem e? Was passiert beim Verlängern?“\nFragt bei „Banane“: „Welche Silbe sprecht ihr am stärksten?“",
+    "kinder": "Prüfen kennt, Bett, Tische, Jacke, Katze, Banane und Salat.\nStutzen bei „kennt“: „Nach dem e kommen n und t, das sind zwei!“\nVerlängern: kennen, Betten.\nKlopfen die Silben und merken: Bei Ba-na-ne und Sa-lat liegt die Betonung weiter hinten, darum wird vorn nichts verdoppelt.\nTragen ein, was sie herausfinden.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel für Fassung 2"
+     }
+    ],
+    "kommentar": "Störwörter zeigen, wo Fassung 2 nicht reicht: Wortstamm (kennt) und betonte Silbe (Banane, Salat). So entsteht der Bedarf nach genaueren Bedingungen.",
+    "kommentarAp": "Irritation wird ausgehalten. Die Lehrkraft lobt das genaue Zweifeln, nicht die schnelle Antwort.",
+    "auftrag": [
+     "16 Minuten, davon 12 in der Gruppe",
+     "Prüft, ob Fassung 2 die Störwörter erklärt.",
+     "In der Vierergruppe",
+     "Verlängern, Silben klopfen, Lehrkraft",
+     "Fertig, wenn zu jedem Störwort etwas steht.",
+     "Vergleich mit einer zweiten Gruppe",
+     "Aufgabe 2 im Forscherprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft kennt, Bett, Jacke und Katze und verlängert die Wörter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft zusätzlich Tische, Banane und Salat und sagt, welche Bedingung in Fassung 2 fehlt."
+     }
+    ]
+   },
+   {
+    "phase": "Forscherkonferenz: Fassung 3",
+    "min": 15,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe ein Störwort: kennt, Bett, Tische, Jacke und Katze, Banane, Salat.\nSagt: „Jede Gruppe erklärt ihr Wort in höchstens einer Minute. Die anderen fragen nach.“\nSchreibt die Antworten an die Tafel und formt mit der Klasse Fassung 3.\nKlärt, was die Klasse noch nicht wissen kann, etwa „Bus“, „Job“ und „Klub“: Das sind Wörter aus anderen Sprachen, die man sich merkt.\nFragt: „Sind alle kleinen Wörter Ausnahmen? Denkt an dann und wenn.“\nLiest Fassung 3 vor und lässt sie ins Protokoll schreiben.",
+    "kinder": "Erklären: „Bett kommt von Betten.“ „Jacke hat ck statt kk.“\nFragen nach: „Und bei mit?“\nEinigen sich auf die drei Bedingungen: betonte Silbe, kurzer Selbstlaut, nur ein Mitlaut im Wortstamm.\nMerken: dann, wenn und kann haben zwei Mitlaute, die Ausnahmen sind nur einzelne kleine Wörter.\nSchreiben Fassung 3 in Aufgabe 3.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat für Fassung 3"
+     }
+    ],
+    "kommentar": "Jede Bedingung wird an einem Wort sichtbar. Die Erklärung durch Verlängern trägt auch dort, wo der Mitlaut beim Sprechen nicht doppelt zu hören ist.",
+    "kommentarAp": "Jede Gruppe ist Fachgruppe für ein Wort. Nachfragen ist ausdrücklich Aufgabe der Zuhörenden.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt das Wort, verlängert es und liest den vorbereiteten Satz aus dem Protokoll vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Leitet aus dem Wort die Bedingung ab und schlägt den Wortlaut für die Regel vor."
+     }
+    ]
+   },
+   {
+    "phase": "Anwendungsphase: Mit der Karte prüfen",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt Aufgabe 4: „Prüft jedes Lückenwort mit Fassung 3.“\nSagt: „Sucht danach im Heft drei eigene Wörter, bei denen ihr beim Doppeln unsicher wart oder einen Fehler hattet. Prüft sie ebenso.“\nSetzt sich zu den Basis-Kindern und prüft mit ihnen die ersten zwei Wörter.\nWer früher fertig ist, erfindet für das Partnerkind ein Lückenwort.",
+    "kinder": "Setzen l oder ll, m oder mm ein und begründen mit der Regel.\nSuchen Fehlerwörter im Heft und prüfen sie.\nTauschen mit dem Partnerkind und kontrollieren.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Kinder benutzen die neue Regel an eigenen Fehlern. Das zeigt, ob sie mehr ist als ein Merksatz an der Tafel.",
+    "kommentarAp": "Die eigenen Wörter geben der Übung Bedeutung, ohne dass jemand seine Fehler vor der Klasse zeigen muss.",
+    "auftrag": [
+     "12 Minuten",
+     "Fülle die Lücken und prüfe drei eigene Wörter.",
+     "Allein, dann Partnerkontrolle",
+     "Regelkarte, Wörterbuch",
+     "Fertig, wenn alle Lücken und drei Wörter geprüft sind.",
+     "Tausche mit dem Partnerkind.",
+     "Aufgaben 4 und 5 im Forscherprotokoll"
+    ]
+   },
+   {
+    "phase": "Reflexion: Unsere Regel hat eine Geschichte",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hängt Fassung 1 und Fassung 3 nebeneinander: „Was ist dazugekommen und warum?“\nFragt: „Bei welchem Wort hast du gedacht, die Regel ist kaputt?“\nWiederholt die Abstimmung vom Anfang und vergleicht die Zahlen.\nFragt zum Schluss: „Was machst du, wenn du beim Schreiben unsicher bist?“",
+    "kinder": "Nennen die neuen Bedingungen: betonte Silbe, ein Mitlaut im Stamm, die besonderen Schreibungen.\nErzählen von Stolperwörtern.\nStimmen erneut ab.\nAntworten: „Verlängern, Silben sprechen, nachschlagen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Fassung 1 und Fassung 3 an der Tafel"
+     }
+    ],
+    "kommentar": "Der Vergleich macht sichtbar, dass eine Regel durch Gegenbeispiele genauer wird. Das hilft gegen starres Auswendiglernen.",
+    "kommentarAp": "Alle schließen die Forschung mit einem eigenen Satz ab. Die zweite Abstimmung würdigt das Umdenken."
+   }
+  ],
+  "material": "Je Kind: Forscherprotokoll, Deutschheft, Lesebuch\nJe Vierergruppe 6 leere Zettel und 1 Stift\nTafel, 1 Plakat (A2), dicker Stift, Wörterbücher",
+  "notizen": "Plan B\n– Ohne Lesebücher arbeiten alle mit den Findekarten.\n– Wird die Zeit knapp: Bewegungspause verkürzen, in der Konferenz nur kennt, Bett, Banane und Jacke, Aufgabe 5 als Hausaufgabe.\nErwartete Ergebnisse\n– Lücken: Wolke, schwimmt, Puppe, Wecker, Hand.\n– Fremdwörter wie Bus, Job, Klub, Chef merkt man sich. Die Mehrzahl Busse zeigt dann doch zwei s.\n– „hat“ (von haben) ist ein Sonderfall. Nicht anstreben, bei Nachfrage als Merkwort nennen.\n– Weitere kleine Merkwörter: ab, um, ob, es.\nOrganisation\n– Feste Rollen in der Gruppe: Karten legen, Zettel schreiben, sprechen, Zeit.\n– Wörter natürlich sprechen, kein künstliches Silbensprechen wie „Sal-lat“.",
+  "sachanalyse": "Die Regel und ihre Ausnahmen\n– Nach kurz gesprochenem Vokal in betonter Silbe folgen meist mindestens zwei Konsonanten [[rdrreg]]\n– Für kleine Wörter wie an, in, mit, man, bis und was gilt das nicht [[rdrreg]]\n– Die zwei Konsonanten können verschieden sein wie in Nest oder gleich wie in Ball [[hgr 9]]\n– Für kk steht ck, für zz steht tz, wie in Jacke und Katze [[hgr 9]]\n– sch, ch und pf werden nicht verdoppelt, so in Tische, Dächer und Apfel [[hgr 9]]\nStamm und Betonung\n– Verdoppelt wird nach der amtlichen Regel erst, wenn vier Dinge zusammenkommen: kurzer Vokal, nur ein Konsonant danach, Wortstamm, betonte Silbe [[riegler19 3–4]]\n– Weil der Stamm gleich bleibt, behält er kennt die zwei n aus kennen [[riegler19 4]]\n– Einsilbige Wörter klärt man über die längere Form, etwa Bett über Betten [[riegler19 4]]\nKinder und ihre Regeln\n– Manche Kinder glauben, nach kurzem Selbstlaut komme stets ein doppelter Mitlaut, das sollte die Lehrkraft aufgreifen [[mann10 17]]\n– Beim Forschen zählen auch unerwartete Eigenregeln, die Lehrkraft bündelt sie und zeigt Irrwege [[hgr 20]]",
+  "lernvoraussetzungen": "Die Kinder unterscheiden kurze und lange Selbstlaute, kennen Wortstämme und das Verlängern und haben schon Wörter mit Doppelkonsonanten geschrieben. Gruppenarbeit mit Rollen ist vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "den Selbstlaut in einem Wort als kurz oder lang hören",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Wörter verlängern und den Wortstamm erkennen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe eigene Vermutungen vertreten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nach kurzem Selbstlaut steht immer ein doppelter Mitlaut."
+    },
+    {
+     "t": "Jede Ausnahme widerlegt die Regel ganz."
+    },
+    {
+     "t": "Zwei Mitlaute am Ende, wie in kennt, verbieten das Doppeln."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Findekarten und feste Satzanfänge für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Störwörter mit Betonung und Wortstamm für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Wortstamm und betonte Silbe vor der Arbeit kurz klären",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können im Lesebuch oder auf den Findekarten gezielt Gegenbeispiele zur Faustregel sammeln.",
+   "Die Schülerinnen und Schüler können an Störwörtern wie „kennt“ und „Banane“ begründet eine Regelfassung prüfen.",
+   "Die Schülerinnen und Schüler können in der Forscherkonferenz sachlich und verständlich den Fund der Gruppe erklären.",
+   "Die Schülerinnen und Schüler können an Lückenwörtern und eigenen Fehlerwörtern mit der Regelkarte richtig die Schreibung des Mitlauts bestimmen."
+  ],
+  "vorher": [
+   {
+    "t": "Findekarten und Haufenschilder drucken und in sechs Umschläge legen",
+    "tage": 1
+   },
+   {
+    "t": "Forscherprotokoll für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Lesebücher bereitlegen und an die Kinder ankündigen, ihr Deutschheft mitzubringen",
+    "tage": 1
+   },
+   {
+    "t": "Fassung 1 verdeckt an die Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Findekarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ball",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sonne",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "kommen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "essen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wolke",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Herz",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pilz",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nest",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "an",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "in",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "mit",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "man",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "bis",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "was",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tisch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dach",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Apfel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jacke",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Katze",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Puppe",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Haufenschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "passt zur Fassung 1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "passt nicht zur Fassung 1",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Fassung 1: Nach kurzem Selbstlaut kommt immer ein doppelter Mitlaut.\n\nPasst nicht, weil:\n– zwei verschiedene Mitlaute: Wolke, Herz, Pilz, Nest\n– einige kleine Wörter: an, in, mit, man, bis, was\n– sch, ch, pf: Tisch, Dach, Apfel\n– ck und tz statt kk und zz: Jacke, Katze\n\nFassung 2: Verdoppelt wird, wenn nach dem kurzen Selbstlaut nur ein Mitlaut kommt.\n\nStörwörter:\n– kennt: nach e stehen n und t. Verlängern: kennen.\n– Bett: verlängern: Betten.\n– Banane, Salat: Die erste Silbe ist nicht betont.\n\nFassung 3: Wir verdoppeln, wenn\n1. der Selbstlaut in der betonten Silbe steht,\n2. er kurz klingt,\n3. im Wortstamm danach nur ein Mitlaut folgt.\nck steht für kk, tz für zz. sch, ch und pf werden nie verdoppelt.\nAusnahmen, die wir uns merken: an, in, mit, man, bis, was.\nAchtung: Andere kleine Wörter folgen der Regel: dann, wenn, denn, kann."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Sind alle kleinen Wörter Ausnahmen?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schreibt an die Tafel: „Kleine Wörter werden nie verdoppelt.“ Darunter: dann, mit, wenn, bis, kann, man, denn, was.\nSagt: „Ein Kind aus einer anderen Klasse behauptet das. Prüft den Satz und schreibt ihn richtig.“\nSammelt die Fassungen.",
+   "kinder": "Sortieren die acht Wörter in zwei Spalten.\nBegründen: „kann kommt von können, mit hat keine Form mit tt.“\nSchreiben zum Beispiel: „Einige kleine Wörter wie mit, man, bis und was sind Merkwörter.“",
+   "medien": [],
+   "kommentar": "Die Kinder wenden das Vorgehen der Stunde auf eine zweite zu grobe Regel an. Lohnt sich, wenn die Anwendung früh fertig ist. Fassung 3 steht auch ohne sie."
+  },
+  "dida": {
+   "exemplar": "Die Faustregel vom doppelten Mitlaut steht für alle Merksätze, die in vielen Fällen stimmen und dann als immer gültig weitergegeben werden. An ihr lernen die Kinder, eine Regel mit Gegenbeispielen zu prüfen und um Bedingungen zu ergänzen.",
+   "gegenwart": "Viertklässler haben den Satz oft gehört und schreiben danach Wollke, Herrz oder er schwimt, je nachdem, welchen Teil sie behalten haben. Beim Überarbeiten eigener Texte brauchen sie eine Prüffrage, die sie selbst stellen können.",
+   "zukunft": "Wortstamm und betonte Silbe tragen in den weiterführenden Schulen die Schreibung langer Wörter und von Fremdwörtern. Das Vorgehen, eine Behauptung an Gegenbeispielen zu prüfen, begegnet in Sachunterricht und Mathematik wieder.",
+   "struktur": "Verdoppelt wird erst, wenn mehrere Bedingungen zugleich erfüllt sind: betonte Silbe, kurzer Selbstlaut und im Wortstamm nur ein Mitlaut dahinter. Fehlt eine, unterbleibt die Verdopplung. ck und tz ersetzen kk und zz, und der Stamm behält seine Schreibung auch in kennt.",
+   "zugang": "Ein Satz an der Tafel, dem viele zustimmen und der falsch sein könnte, fordert Widerspruch heraus. Die Abstimmung legt jedes Kind vorläufig fest. Karten, die man von „passt“ nach „passt nicht“ schieben kann, machen das Widerlegen zu einer Handlung.",
+   "reduktion": "Ausgewählt sind häufige Wörter, an denen je eine Bedingung sichtbar wird. Silbengelenk, Fremdwortschreibung und die Verdopplung in Endungen bleiben weg. Fassung 3 nennt kurze Ausnahmen als Merkwörter. Für den Wortschatz der Grundschule entscheidet sie damit richtig.",
+   "methodik": "Die Regel wird nicht vorgetragen, sondern in drei Fassungen verbessert, damit jede Bedingung als Antwort auf ein Wort entsteht. Die Einzelsuche liegt vor der Gruppenarbeit, sonst sortieren alle nur die Funde der Schnellsten. Ein Arbeitsblatt mit fertiger Regel und Lücken würde die Faustregel nicht angreifen.",
+   "diff": "Alle prüfen und wenden Fassung 3 an. Basis: Findekarten statt Buch, die Störwörter kennt, Bett, Jacke, Katze und ein Satzanfang. Erweitert: eigene Gegenbeispiele, Banane und Salat, Begründung zu sch, ch, pf und Vorschlag für den Wortlaut. Entschieden wird nach dem Einstieg: Wer keine Bedingung für „falsch“ nennen kann, beginnt mit den Karten.",
+   "schwierig": "Kinder halten nach einem Gegenbeispiel die ganze Regel für Unsinn: an Ball und Sonne zeigen, was bleibt. Bei kennt zählen sie zwei Mitlaute und wollen ein n: verlängern lassen. Bei Banane hören sie ein betontes erstes a, weil sie überdeutlich in Silben sprechen: das Wort im Satz sagen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherprotokoll",
+   "s": {
+    "titel": "Stimmt die Regel?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Fassung 1",
+     "text": "Nach kurzem Selbstlaut kommt immer ein doppelter Mitlaut.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Finde Gegenbeispiele: Der Selbstlaut klingt kurz, aber der Mitlaut steht nur einmal oder die Mitlaute sind verschieden.",
+     "loesung": "zum Beispiel: mit, was, Wolke, Herz, Nest, Tisch, Apfel",
+     "niveau": 0,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Prüfe Fassung 2: Verdoppelt wird, wenn nach dem kurzen Selbstlaut nur ein Mitlaut kommt.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wort",
+       "Erklärt Fassung 2 das Wort?",
+       "Meine Begründung"
+      ],
+      [
+       "kennt",
+       "[nein]",
+       "[nach dem e kommen n und t, aber kennen]"
+      ],
+      [
+       "Bett",
+       "[ja]",
+       "[ein Mitlaut t, Betten]"
+      ],
+      [
+       "Tische",
+       "[nein]",
+       "[sch wird nie verdoppelt]"
+      ],
+      [
+       "Jacke",
+       "[ja, mit ck]",
+       "[statt kk schreiben wir ck]"
+      ],
+      [
+       "Katze",
+       "[ja, mit tz]",
+       "[statt zz schreiben wir tz]"
+      ],
+      [
+       "Banane",
+       "[nein]",
+       "[das erste a ist nicht betont]"
+      ],
+      [
+       "Salat",
+       "[nein]",
+       "[das erste a ist nicht betont]"
+      ]
+     ],
+     "zl": 8,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Unsere Fassung 3: Wann wird ein Mitlaut verdoppelt?",
+     "loesung": "Betonte Silbe, kurzer Selbstlaut, im Stamm nur ein Mitlaut. Statt kk ck, statt zz tz. sch, ch, pf nie doppelt. Merken: an, in, mit, man, bis, was.",
+     "niveau": 0,
+     "z": 7,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Prüfe die Lückenwörter mit Fassung 3.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Lückenwort",
+       "Ich schreibe",
+       "weil …"
+      ],
+      [
+       "die Wo…ke (l oder ll)",
+       "[Wolke]",
+       "[nach o kommen l und k]"
+      ],
+      [
+       "er schwi…t (m oder mm)",
+       "[schwimmt]",
+       "[schwimmen, ein Mitlaut im Stamm]"
+      ],
+      [
+       "die Pu…e (p oder pp)",
+       "[Puppe]",
+       "[kurzes u, nur ein p]"
+      ],
+      [
+       "der We…er (k oder ck)",
+       "[Wecker]",
+       "[ck statt kk]"
+      ],
+      [
+       "die Ha…d (n oder nn)",
+       "[Hand]",
+       "[nach a kommen n und d]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Prüfe drei eigene Wörter aus deinem Heft.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Mein eigenes Wort",
+       "Betont und kurz?",
+       "So ist es richtig"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

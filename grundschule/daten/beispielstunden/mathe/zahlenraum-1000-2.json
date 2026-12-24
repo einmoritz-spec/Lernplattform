@@ -127,21 +127,21 @@
     ],
     "ort": "Sitzkreis",
     "methoden": [
-     "Stummer Impuls",
+     "Kreisgespräch",
      "Brainstorming"
     ],
     "tz": [
      4
     ],
-    "lehrer": "Legt wortlos ein Blatt Karopapier und ein 1 m langes Stück Schnur in die Mitte.\nFragt: „Passen 1000 Kästchen auf diese Seite? Zeigt mit den Händen, wie viel Platz sie brauchen.“\nFragt weiter: „1000 Zentimeter Schnur. Reicht die vom Stuhlkreis bis zur Tür? Weiter?“\nSchreibt Schätzungen an eine Liste und fragt: „Wovon könnte man noch 1000 haben?“\nKündigt an: „Unser Museum der großen Menge.“",
-    "kinder": "Betrachten die Dinge und vermuten.\nZeigen Größen mit den Händen und widersprechen sich: „Nein, die sind viel kleiner.“\nSchätzen die Schnurlänge, zum Beispiel „bis zur Tafel“ oder „bis auf den Flur“.\nNennen Dinge: Reiskörner, Klammern, Schritte, Wörter.",
+    "lehrer": "Fragt: „Wer hat schon einmal gesagt oder gehört: Das habe ich dir tausendmal gesagt? Wie viel ist tausend eigentlich?“\nZeigt ein Blatt Karopapier und ein 1 m langes Stück Schnur: „Passen 1000 Kästchen auf diese Seite? Zeigt mit den Händen, wie viel Platz sie brauchen.“\nFragt weiter: „1000 Zentimeter Schnur. Reicht die vom Stuhlkreis bis zur Tür? Weiter?“\nSchreibt Schätzungen an eine Liste und fragt: „Wovon könnte man noch 1000 haben?“\nKündigt an: „Unser Museum der großen Menge.“",
+    "kinder": "Erzählen, wann sie „tausendmal“ sagen: „Wenn etwas sehr oft ist.“\nBetrachten Blatt und Schnur und vermuten.\nZeigen Größen mit den Händen und widersprechen sich: „Nein, die sind viel kleiner.“\nSchätzen die Schnurlänge, zum Beispiel „bis zur Tafel“ oder „bis auf den Flur“.\nNennen Dinge: Reiskörner, Klammern, Schritte, Wörter.",
     "medien": [
      {
       "typ": "frei",
       "name": "1 Karoblatt A4, 1 m Schnur, Schätzliste an der Tafel"
      }
     ],
-    "kommentar": "Die Kinder bringen erst eine Vorstellung mit, die später an den Dingen geprüft wird. Zum Einstieg in große Mengen gehören Schätzen und genaues Zählen durch Ordnen [[padbenz21 84–85]]."
+    "kommentar": "Die Redensart zeigt, dass tausend bisher nur „sehr viel“ bedeutet. Die Schätzungen werden festgehalten und am Ende an den Dingen geprüft [[padbenz21 84–85]]."
    },
    {
     "phase": "Hinführungsphase",
@@ -158,12 +158,22 @@
      1,
      2
     ],
-    "lehrer": "Zählt 10 Büroklammern ab, hängt sie zur Kette: „Ein Zehner.“\nFragt: „Wie viele solche Ketten sind 100? Und wie viele Hunderter sind 1000?“\nErklärt die Museumsregel: „Zehner und Hunderter bleiben sichtbar. Wer vorbeikommt, muss nachzählen können.“\nTeilt 6 Gruppen ein, nennt die Aufgaben und die vier Ämter (Notizen).",
+    "lehrer": "Zählt 10 Büroklammern ab, hängt sie zur Kette: „Ein Zehner.“\nFragt: „Wie viele solche Ketten sind 100? Und wie viele Hunderter sind 1000?“\nErklärt die Museumsregel: „Zehner und Hunderter bleiben sichtbar. Wer vorbeikommt, muss nachzählen können.“\nTeilt 6 Gruppen ein, nennt die Aufgaben und die vier Ämter.",
     "kinder": "Zählen mit und sprechen „10, 20, 30, …“.\nAntworten: „10 Zehner sind 1 Hunderter. 10 Hunderter sind 1000.“\nWiederholen die Regel in eigenen Worten.\nHören ihren Auftrag und verteilen die Ämter.",
     "medien": [
      {
       "typ": "frei",
-      "name": "10 Büroklammern, 10 Becher, Aufgabenkarten für 6 Gruppen"
+      "name": "10 Büroklammern, 10 Becher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ämterkarten"
      },
      {
       "typ": "werkz",
@@ -193,7 +203,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Materialkisten nach Stationsliste in den Notizen"
+      "name": "6 Materialkisten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zusatzkarte"
      },
      {
       "typ": "werkz",
@@ -210,6 +225,32 @@
      "Fertig, wenn 10 Hunderter geprüft nebeneinanderliegen oder die Zeit um ist.",
      "Ein anderes Gruppenmitglied zählt jeden Hunderter nach.",
      "Unser Ausstellungsstück"
+    ],
+    "teile": [
+     {
+      "n": "Station Kästchen (Erweitert)",
+      "t": "Rahmt 10 Hunderterfelder zu 10 mal 10 Kästchen ein, malt die Zeilen abwechselnd in zwei Farben an, schneidet die Felder aus und klebt sie zu einem Streifen."
+     },
+     {
+      "n": "Station Büroklammern (Basis)",
+      "t": "Hängt Ketten zu 10 und legt je 10 Ketten in einen Becher."
+     },
+     {
+      "n": "Station Fingerabdrücke (Basis)",
+      "t": "Stempelt auf jedes Blatt 10 Reihen zu 10, jede Reihe im Farbwechsel."
+     },
+     {
+      "n": "Station Schnur (Erweitert)",
+      "t": "Schneidet 10 Stücke zu 1 m, markiert alle 10 cm einen roten Strich und legt sie im Flur hintereinander."
+     },
+     {
+      "n": "Station Wörter (Erweitert)",
+      "t": "Jedes Kind beginnt auf einer anderen Buchseite. Zwei zählen 300, zwei 200 Wörter, jeder Zehner wird ein Strich, jeder Hunderter ein Haftstreifen."
+     },
+     {
+      "n": "Station Reis (Basis)",
+      "t": "Zählt Häufchen zu 10 Körnern und gibt je 10 Häufchen in einen Becher."
+     }
     ]
    },
    {
@@ -255,6 +296,11 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Schildvorlage"
      }
     ],
     "kommentar": "Die Kinder erklären an ihrem Stück und prüfen an fremden. Beim Nachzählen nutzen sie die Struktur statt Stück für Stück bis 1000 zu gehen.",
@@ -262,7 +308,7 @@
      "25 Minuten: 8 für das Schild, 16 für den Gang",
      "Schreibt ein Schild, führt und besucht.",
      "Erst die Gruppe, dann zwei Führer und zwei Besucher",
-     "Satzanfänge an der Tafel",
+     "Satzanfänge auf der Schildvorlage",
      "Fertig, wenn euer Schild steht und du drei Stationen besucht und einen Hunderter geprüft hast.",
      "Besucher zählen nach: Stimmt euer Hunderter?",
      "Schild und Museumsgang"
@@ -289,13 +335,18 @@
      {
       "typ": "frei",
       "name": "Schätzliste, Reisbecher und Schnur, Zielscheibe an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Gegenüberstellung bündelt die Einsicht: Die Anzahl ist gleich, die Größe hängt vom Ding ab."
    }
   ],
-  "material": "Einstieg: 1 Karoblatt A4, 1 m Schnur, Schätzliste; Aufgabenkarten für 6 Gruppen; 6 Schilder A4, dicke Stifte, Klebezettel; Zielscheibe; Timer\nStation 1 Kästchen: 10 Karoblätter (5-mm-Karo), 4 Stifte in 2 Farben, Lineal, 4 Scheren, langes Plakat zum Aufkleben, Kleber\nStation 2 Büroklammern: 1000 gleich große Klammern (10 Schachteln zu 100), 10 Becher\nStation 3 Fingerabdrücke: 10 Blätter mit 10 Reihen zu je 10 Feldern (vorher mit dem Lineal zeichnen oder Karofelder 1 cm), 2 abwaschbare Stempelkissen, feuchte Tücher\nStation 4 Schnur: 10 m Schnur, Schere, 4 Meterstäbe oder Maßbänder, roter Stift, Kreppband\nStation 5 Wörter: 4 Exemplare eines Kinderbuchs oder Lesebuchs, Haftstreifen, Strichliste\nStation 6 Reis: 1000 Reiskörner reichlich in einer Schale (mehr als nötig), 10 kleine Becher, 4 helle Tücher\nJe Station ein vorbereiteter Muster-Zehner (bei den Wörtern zehn eingeklammerte Wörter auf einem Zettel)\nBasis: Stationen 2, 3, 6. Erweitert: Stationen 1, 4, 5 und Zusatzkarte „Von 100 auf 1000“",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: 1000 sind 10 Hunderter. Je nach Ding sieht diese Menge winzig oder riesig aus.\n– Nicht Tempo zählt, sondern sichtbare Zehner und Hunderter. Ein ungeprüfter Hunderter zählt nicht.\n\nÄmter in jeder Gruppe (alle zählen mit)\n– Materialholer, Zehnerprüfer, Hunderterwächter (schreibt Striche), Schildschreiber\n\nAufgabenkarten (je Gruppe eine)\n– 1 Kästchen: Rahmt 10 Hunderterfelder zu 10 mal 10 Kästchen ein. Jedes Kind malt 2 oder 3 Felder an, die Zeilen abwechselnd in zwei Farben. Schneidet die Felder aus und klebt sie zu einem Streifen.\n– 2 Büroklammern: Hängt Ketten zu 10. Legt je 10 Ketten in einen Becher.\n– 3 Fingerabdrücke: Stempelt auf jedes Blatt 10 Reihen zu 10. Jede Reihe eine Farbe im Wechsel.\n– 4 Schnur: Schneidet 10 Stücke zu 1 m. Markiert alle 10 cm einen roten Strich. Legt sie auf dem Flur hintereinander.\n– 5 Wörter: Jedes Kind beginnt auf einer anderen Seite. Zwei Kinder zählen 300 Wörter, zwei Kinder 200 Wörter (10, 20, 30 …). Für jeden Zehner gibt es einen Strich in der Strichliste, nach je 100 einen Haftstreifen ins Buch.\n– 6 Reis: Zählt Häufchen zu 10. Je 10 Häufchen kommen in einen Becher.\n– Zusatzkarte „Von 100 auf 1000“: Messt an einem Hunderter Zeit oder Länge. Was wird bei 1000? Beispiel: 100 Körner dauern 2 Minuten, also 1000 etwa 20 Minuten.\n\nSchild (Vorlage an der Tafel)\n– Bei uns liegen 1000 …\n– Wir haben so gezählt: …\n– 1000 brauchen … Platz.\n\nDifferenzierung\n– Basis: Stationen mit greifbarem Material, das sich in Zehnerhäufchen und Hunderterbecher legen lässt. Muster-Zehner liegt bereit.\n– Erweitert: Stationen mit Längen, Seiten oder Kästchen und Zusatzkarte: aus 100 hochrechnen und begründen.\n– Förderbedarf: erst 100 sicher bündeln, dann weiterzählen.\n\nSicherheit\n– Schnur liegt nur im abgesperrten Flurstück an der Wand, niemand läuft darüber oder wickelt sie um Hals oder Finger.\n– Reiskörner und Büroklammern kommen nicht in Mund, Nase oder Ohren. Verschüttetes sofort auffegen, sonst Rutschgefahr.\n– Hände nach dem Stempeln waschen.\n\nWenn die Zeit knapp wird\n– Jede Gruppe zeigt nur die fertigen Hunderter und rechnet, wie viele bis 1000 fehlen. Der Museumsgang läuft mit nur einem Wechsel.",
+  "material": "1 Karoblatt A4, 1 m Schnur\nKästchen: 10 Karoblätter (5 mm), Stifte in 2 Farben, Lineal, 4 Scheren, Plakatstreifen, Kleber\nKlammern: 1000 gleiche Büroklammern, 10 Becher\nFingerabdrücke: 10 Blätter mit 10 mal 10 Feldern, 2 abwaschbare Stempelkissen, feuchte Tücher\nSchnur: 10 m Schnur, Schere, 4 Meterstäbe, roter Stift, Kreppband\nWörter: 4 gleiche Lesebücher, Haftstreifen, Strichliste\nReis: reichlich Reis in einer Schale, 10 kleine Becher, 4 helle Tücher\n6 Muster-Zehner, 6 Blätter A4 für Schilder, dicke Stifte, Klebezettel, Zielscheibe, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Jede Gruppe zeigt ihre fertigen Hunderter und rechnet, wie viele bis 1000 fehlen. Nur ein Wechsel im Museumsgang.\n– Kein Flur für die Schnur: an der Klassenwand in Bahnen legen.\nErwartete Ergebnisse\n– Kästchen, Klammern, Reis und Fingerabdrücke brauchen wenig Platz, die Schnur ist 10 m lang, die Wörter füllen mehrere Buchseiten.\n– Nicht jede Gruppe erreicht 1000. Ein ungeprüfter Hunderter zählt nicht.\nSicherheit\n– Schnur nur im abgesperrten Stück an der Wand, nicht um Hals oder Finger wickeln, niemand läuft darüber.\n– Reis und Klammern nicht in Mund, Nase oder Ohren. Verschüttetes sofort auffegen.\n– Nach dem Stempeln Hände waschen.\nOrganisation\n– Unsichere Kinder an die Stationen 2, 3 und 6.",
   "sachanalyse": "Große Mengen ordnen\n– Eine große Würfelmenge wird geschätzt und dann durch Ordnen genau gezählt [[padbenz21 84–85]]\n– Aus 10 Würfeln wird eine Zehnerstange, aus 10 Stangen eine Hunderterplatte, aus 10 Platten ein Tausenderwürfel [[padbenz21 84–85]]\n– Nach dem additiven Prinzip setzt sich eine Zahl aus Einern, Zehnern, Hundertern und Tausendern zusammen [[pkbkzl 3]]\nZahlvorstellungen aufbauen\n– Kardinale und ordinale Zahlvorstellung und ein gefestigtes Stellenwertverständnis sind eine wichtige Grundlage für höhere Zahlräume [[pkbor1000 1]]\n– Verschiedene Darstellungsmittel helfen, mentale Vorstellungsbilder zu entwickeln [[pkbor1000 1]]\n– Vor größeren Zahlräumen braucht es ein fundiertes Zahlverständnis im kleineren Zahlraum [[pkbor1000 1]]\nStolperstellen und Hilfen\n– Manche Kinder bündeln nicht, wenn an einer Stelle mehr als neun Elemente liegen [[pkbor1000 4]]\n– Wer unsicher ist, braucht vorab Arbeit am Zahlaufbau mit strukturiertem Material [[pkbkzl 2]]\n– Wortformen, Stellentafel und Ziffernschreibweise werden miteinander verbunden, lange Zahlwörter sind schwierig [[padbenz21 86]]",
   "lernvoraussetzungen": "Die Kinder zählen sicher bis 100 und in Zehnerschritten, kennen Zehner und Hunderter am Würfelmaterial und arbeiten in Vierergruppen mit Ämtern.",
   "lv": {
@@ -362,7 +413,159 @@
    "Der Schüler kann im Gespräch am Ausstellungsstück mit den Wörtern Zehner, Hunderter und Tausender erklären, wie seine Gruppe 1000 gezählt hat.",
    "Der Schüler kann beim Museumsgang durch Nachzählen bei einer fremden Gruppe einen Hunderter überprüfen.",
    "Der Schüler kann an zwei Ausstellungsstücken anschaulich die Größe von 1000 Dingen vergleichen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Kästchen: Macht 10 Felder mit je 100.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Klammern: Macht Ketten zu 10.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Finger: Stempelt Reihen zu 10.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Schnur: Schneidet 10 Meter.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Wörter: Zählt zu zehnt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 Reis: Legt Häufchen zu 10.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zusatzkarte „Von 100 auf 1000“",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Messt an einem Hunderter die Zeit oder die Länge. Was wird bei 1000?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ämterkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Materialholer",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zehnerprüfer",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hunderterwächter: macht Striche",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schildschreiber",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Schildvorlage",
+    "art": "text",
+    "text": "Bei uns liegen 1000 …\nWir haben so gezählt: …\n1000 brauchen … Platz."
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "10 Einer = 1 Zehner\n10 Zehner = 1 Hunderter = 100\n10 Hunderter = 1 Tausender = 1000\n\nGleich viele Dinge können wenig oder viel Platz brauchen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie weit bis 2000?",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Fragt: „Ihr sollt 2000 ausstellen. Was braucht eure Gruppe? Wie viele Zehner, wie viele Hunderter?“\nSagt: „Schreibt eure Rechnung auf einen Klebezettel an euer Schild.“",
+   "kinder": "Rechnen: 2000 sind 20 Hunderter oder 200 Zehner.\nÜbertragen auf ihr Ding, etwa „20 m Schnur“ oder „20 Becher Klammern“.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Klebezettel"
+    }
+   ],
+   "kommentar": "Das Bündeln wird über 1000 hinaus gedacht, ohne dass neues Material nötig ist. Lohnt sich, wenn Gruppen vor dem Museumsgang fertig sind."
+  },
+  "vorher": [
+   {
+    "t": "Material für sechs Stationen besorgen: 1000 Büroklammern, 10 m Schnur, 4 gleiche Bücher, Stempelkissen, Reis",
+    "tage": 7
+   },
+   {
+    "t": "Flurstück für die Schnur klären und absperren",
+    "tage": 2
+   },
+   {
+    "t": "Je Station einen Muster-Zehner vorbereiten, Fingerabdruck-Blätter mit 10 mal 10 Feldern zeichnen, Karten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Materialkisten auf die Tische stellen, Schätzliste an die Tafel",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Tausend ist die erste Zahl, die Kinder kaum noch überblicken. Indem sie sie herstellen, erfahren sie, wie Bündeln eine große Menge beherrschbar macht. Dasselbe Vorgehen trägt später bei Zehntausend und einer Million, die niemand mehr auslegt.",
+   "gegenwart": "Die Kinder sagen „tausendmal“, wenn sie „sehr oft“ meinen. Puzzles mit 1000 Teilen, 1000 Meter Schulweg oder 1000 Punkte im Spiel begegnen ihnen, ohne dass sie eine Vorstellung von der Menge haben müssen.",
+   "zukunft": "Die erlebten Hunderter stützen das Rechnen bis 1000, das Umrechnen von Meter in Kilometer und Gramm in Kilogramm. Vom Hochrechnen aus 100 führt ein Weg zum Schätzen mit Stützgrößen.",
+   "struktur": "Zehn Einer bilden einen Zehner, zehn Zehner einen Hunderter, zehn Hunderter tausend. Diese Stufen sind bei jedem Ding gleich. Wie viel Platz oder Zeit tausend brauchen, hängt dagegen vom einzelnen Ding ab.",
+   "zugang": "Die Redensart „tausendmal“ ist allen vertraut, aber niemand hat die Menge je gesehen. An einer Karoseite und einem Meter Schnur legen die Kinder sich fest und widersprechen sich. Jede Gruppe prüft dann an ihrem Material eine dieser Vorstellungen.",
+   "reduktion": "Gezählt wird nur in Einern, Zehnern und Hundertern. Zahlen zwischen den Hundertern, Stellenwerttafel und Rechnen bleiben weg. Beim Reis und bei den Wörtern wird genau gezählt, nicht gewogen oder überschlagen; nur die Zusatzkarte rechnet hoch.",
+   "methodik": "Sechs verschiedene Dinge statt sechsmal Würfelmaterial, weil fertige Platten das Bündeln schon erledigt hätten. Die Regel, dass Zehner und Hunderter sichtbar bleiben, macht fremde Arbeit prüfbar. Der Museumsgang folgt auf das Schild, damit die Erklärung einmal durchdacht ist, bevor Besuch kommt.",
+   "diff": "Alle bündeln, erklären und prüfen einen fremden Hunderter. Basis arbeitet mit greifbaren Dingen, die in Häufchen und Becher passen, und hat den Muster-Zehner. Erweitert übernimmt Kästchen, Schnur oder Wörter und rechnet mit der Zusatzkarte hoch. Wer beim ersten Stopp keinen Zehner vorzeigen kann, baut zuerst mit der Lehrkraft einen Hunderter.",
+   "schwierig": "Häufchen mit 9 oder 11 Dingen: ein zweites Kind zählt jeden Zehner nach. Nach dem Hunderter wird einzeln weitergezählt: den nächsten leeren Becher hinstellen. Die Gruppe schafft 1000 nicht und ist enttäuscht: gemeinsam die fertigen Hunderter zählen und den Rest als Aufgabe auf das Schild schreiben."
+  }
  },
  "blaetter": []
 }

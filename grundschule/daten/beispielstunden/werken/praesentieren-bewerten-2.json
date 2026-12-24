@@ -136,16 +136,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Spielt mit einem Kind zuerst das magere Interview, dann das gute (Texte in den Notizen) und hält dabei ein kleines Holzboot oder ein anderes Werkstück hoch.\nFragt: „Was weißt du nach dem ersten Gespräch? Was nach dem zweiten?“\nFragt: „Welche Frage hat die Panne herausgelockt?“\nNennt das Ziel: „Heute seid ihr Reporter. Pannen sind erwünscht, denn an ihnen sieht man, wie ihr gearbeitet habt.“",
+    "lehrer": "Spielt mit einem Kind zuerst das magere Interview, dann das gute und hält dabei ein kleines Holzboot oder ein anderes Werkstück hoch.\nFragt: „Was weißt du nach dem ersten Gespräch? Was nach dem zweiten?“\nFragt: „Welche Frage hat die Panne herausgelockt?“\nNennt das Ziel: „Heute seid ihr Reporter. Pannen sind erwünscht, denn an ihnen sieht man, wie ihr gearbeitet habt.“",
     "kinder": "Hören beide Gespräche.\nVergleichen: „Beim ersten weiß man nur, dass es gut war“, „Beim zweiten erfährt man, was schiefging und wie es gelöst wurde“.\nWiederholen die Frage „Was war schwierig?“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "ein Werkstück als Beispiel"
+      "name": "1 Holzboot oder anderes Werkstück, 1 Papprolle als Mikrofon"
      },
      {
-      "typ": "frei",
-      "name": "Papprolle als Mikrofon"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zwei Interviews zum Vorspielen"
      }
     ],
     "kommentar": "Der hörbare Unterschied zeigt, warum der Arbeitsweg zur Auswertung gehört. Weil eine erwachsene Person von der Panne spricht, wird sie zu etwas Normalem."
@@ -171,6 +172,11 @@
      {
       "typ": "frei",
       "name": "Tafel mit zwei Spalten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild und Sendungsregeln"
      }
     ],
     "kommentar": "Die beiden Spalten entsprechen den prozess- und produktbezogenen Kriterien. Offene Fragen bereiten ein Gespräch vor, in dem wirklich etwas erzählt wird."
@@ -220,6 +226,16 @@
      "Fertig, wenn jedes Kind beide Rollen hatte und zwei Fragen für die Sendung ausgesucht sind.",
      "Passt alles in eine Minute? Probiert es mit dem Timer.",
      "Ein-Minuten-Reportage"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fragt mit den drei Fragekarten mit einem Stern, zeigt die Stelle am Werkstück und notiert ein Stichwort oder eine kleine Zeichnung."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Hakt als Chefreporter mit „Wie genau?“ nach, fasst zusammen und überlegt eine zweite Lösung für die Panne."
+     }
     ]
    },
    {
@@ -236,8 +252,8 @@
      3,
      4
     ],
-    "lehrer": "Kündigt an: „Sendung läuft. Publikum, merkt euch eine Panne und ihre Lösung.“\nLässt drei Paare je eine Minute senden.\nFragt nach jeder Sendung ein Kind: „Welche Panne? Welche Lösung?“\nFragt nach der dritten: „Wer hatte eine ähnliche Panne und hat sie anders gelöst?“",
-    "kinder": "Drei Paare interviewen vor der Klasse, das befragte Kind zeigt die Stelle.\nPublikum hört zu und nennt Panne und Lösung.\nVergleichen: „Bei mir wackelte es auch, ich habe aber nachgeschraubt statt geklebt.“",
+    "lehrer": "Kündigt an: „Sendung läuft. Publikum, merkt euch eine Panne und ihre Lösung.“\nLässt drei freiwillige Paare je eine Minute senden.\nNach jeder Sendung: „Sagt eurem Nachbarkind leise die Panne und die Lösung.“ Fragt dann ein Kind.\nFragt nach der dritten: „Wer hatte eine ähnliche Panne und hat sie anders gelöst?“",
+    "kinder": "Drei Paare interviewen vor der Klasse, das befragte Kind zeigt die Stelle.\nPublikum hört zu, sagt dem Nachbarkind Panne und Lösung und nennt sie dann allen.\nVergleichen: „Bei mir wackelte es auch, ich habe aber nachgeschraubt statt geklebt.“",
     "medien": [
      {
       "typ": "frei",
@@ -251,9 +267,14 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild und Sendungsregeln"
      }
     ],
-    "kommentar": "Wenige, freiwillige Sendungen halten die Aufmerksamkeit. Der Vergleich der Lösungswege würdigt verschiedene Wege, ohne eine Rangfolge zu bilden."
+    "kommentar": "Wenige freiwillige Sendungen halten die Aufmerksamkeit, der leise Satz zum Nachbarkind lässt trotzdem alle wiedergeben, was sie gehört haben. Der Vergleich der Lösungswege würdigt verschiedene Wege, ohne eine Rangfolge zu bilden."
    },
    {
     "phase": "Reflexion",
@@ -290,8 +311,8 @@
     ]
    }
   ],
-  "material": "Je Kind: ein fertiges Werkstück aus einer früheren Werkstunde, Blatt „Reporterblock“, Bleistift\nJe Paar: eine Papprolle als Mikrofon\nFür die Lehrkraft: ein Werkstück zum Vormachen (am besten ein kleines Holzboot), Tafel mit zwei Spalten, Timer\nBasis: die drei Fragekarten mit einem Stern auf dem Blatt. Erweitert: der Chefreporter-Auftrag mit drei Sternen\nWenn gewünscht: ein Aufnahmegerät der Schule",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Auch der Weg zählt. Wer eine Panne erklärt, zeigt, was er beim Arbeiten gelernt hat.\n– Es werden keine Noten oder Punkte für das Werkstück vergeben.\n\nText zum Vorspielen: mageres Interview\n– „Wie war es?“ „Gut.“ „Und dein Boot?“ „Auch gut.“ „Danke.“\n\nText zum Vorspielen: gutes Interview\n– „Was war schwierig bei deinem Boot?“\n– „Der Mast fiel immer um. Das Loch war zu groß.“\n– „Was hast du dann gemacht?“\n– „Ich habe ein Stückchen Holz mit Leim danebengesteckt. Schau, hier. Jetzt steht er.“\n– „Was ist gut gelungen?“\n– „Die Spitze ist auf beiden Seiten gleich, weil ich vorher angezeichnet habe.“\n\nTafelbild\n– Wie hast du gearbeitet? Reihenfolge, Werkzeug, sicher, Ordnung\n– Wie ist es geworden? genau, vollständig, eigene Idee\n\nRegeln für die Sendung\n– Niemand lacht über eine Panne.\n– Jedes Kind darf die Sendung ablehnen und nur zu zweit am Platz bleiben.\n\nDifferenzierung\n– Basis: Fragekarten mit Satzanfängen, Zeigen statt langer Erklärung, Stichwort oder kleine Zeichnung.\n– Erweitert: spontan nachfragen und zusammenfassen, welches Merkmal erfüllt ist.\n– Bei ungerader Zahl: ein Dreierteam mit Reporter, Befragtem und Tontechnik mit Timer, dreimal wechseln.\n– Ohne Werkstück: ein Foto davon oder das Werkstück des Partnerkindes als Reporter befragen und in der nächsten Stunde nachholen.\n– Früher fertig: die Rollen mit einer neuen Frage noch einmal tauschen.\n\nAufnahmen\n– Nur freiwillig, nur mit Einwilligung der Eltern nach den Regeln der Schule, nur auf einem Schulgerät. Danach löschen, wie vereinbart.\n\nSicherheit\n– Werkstücke nur mit Erlaubnis anfassen, spitze oder wacklige Teile bleiben auf dem Tisch.\n\nVorher\n– Merkmale vereinbaren, bevor gebaut wird. Ist das nicht geschehen, die Spalten nur zum Ordnen der Fragen nutzen und nichts danach beurteilen.\n\nWenn die Zeit knapp wird\n– Nur zwei Sendungen.",
+  "material": "Je Kind: ein fertiges eigenes Werkstück, Blatt „Reporterblock“, Bleistift\nJe Paar: 1 Papprolle als Mikrofon\nZum Vormachen: 1 kleines Holzboot oder ein anderes Werkstück, Timer\nWenn gewünscht: 1 Aufnahmegerät der Schule",
+  "notizen": "Plan B\n– Wurden keine Merkmale vereinbart, ordnen die Spalten nur die Fragen und niemand wird danach beurteilt.\n– Bei ungerader Zahl gibt es ein Dreierteam mit Reporter, befragtem Kind und Zeitwache.\n– Fehlt ein Werkstück, hilft ein Foto, oder das Kind ist nur Reporter und holt das Erzählen nach.\nErwartete Ergebnisse\n– Offene Fragen wie „Was war schwierig?“ bringen mehr als „War es gut?“.\n– Jede Panne hat eine Lösung oder eine Idee für das nächste Mal.\nSicherheit\n– Spitze oder wacklige Teile bleiben auf dem Tisch.\nOrganisation\n– Aufnahmen nur freiwillig, mit Einwilligung, auf einem Schulgerät. Danach löschen, wie vereinbart.\n– Wird die Zeit knapp, gibt es zwei Sendungen.",
   "sachanalyse": "Prozess und Produkt\n– Eine Handreichung aus Oberösterreich stellt im Fach Technik und Design Prozess und Produkt gleichermaßen in den Mittelpunkt [[oot 7]]\n– Reflektieren heißt dort vor allem, Ergebnisse zu prüfen und zu beschreiben, eigene Arbeiten zu präsentieren und die Fachsprache richtig zu verwenden [[oot 7]]\n– Das fertige Werkstück tritt beim Herstellen zurück, behält aber seine Bedeutung [[oot 17, 19]]\n– Prozessbezogene Kriterien fragen, wie gearbeitet wurde, produktbezogene, wie das Ergebnis ist [[lpwe26 21–22]]\nAuswertung\n– Zur Auswertung gehören die Fragen, wo Schwierigkeiten lagen und wie sie gelöst wurden [[swk 7, 11, 15, 20, 27]]\n– In Klasse 4 werden eigener Arbeitsprozess und Endprodukt auf Grundlage vereinbarter Kriterien beurteilt [[swk 7, 11, 15, 20, 27]]\n– Kriterien für Arbeitsprozess und Ergebnis werden schon vorab festgelegt, damit die Kinder erste Wertungen ihrer Tätigkeit und ihres Verhaltens vornehmen [[swk 15]]\n– In der 4. Schulstufe sollen Erkenntnisse auf neue Aufgaben und den Alltag übertragen werden [[oot 23]]",
   "lernvoraussetzungen": "Die Kinder haben ein eigenes Werkstück fertiggestellt und erinnern sich an den Arbeitsablauf. Sie können zu zweit ein Gespräch führen und Stichworte notieren. Vor der Klasse zu sprechen, fällt nicht allen leicht.",
   "lv": {
@@ -362,7 +383,73 @@
    "Die Schülerinnen und Schüler können am fertigen Werkstück anschaulich eine Panne und ihre Lösung erklären.",
    "Die Schülerinnen und Schüler können beim Zuhören kurz und sachlich Panne und Lösung aus einem Interview wiedergeben.",
    "Die Schülerinnen und Schüler können für das nächste Werkstück mit einem Grund einen eigenen Vorsatz ableiten."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zwei Interviews zum Vorspielen",
+    "art": "text",
+    "text": "Die Lehrkraft fragt, ein Kind antwortet. Beide halten das Boot.\n\nInterview 1\nWie war es?\nGut.\nUnd dein Boot?\nAuch gut.\nDanke.\n\nInterview 2\nWas war schwierig bei deinem Boot?\nDer Mast fiel immer um. Das Loch war zu groß.\nWas hast du dann gemacht?\nIch habe ein Stückchen Holz mit Leim danebengesteckt. Schau, hier. Jetzt steht er.\nWas ist gut gelungen?\nDie Spitze ist auf beiden Seiten gleich, weil ich vorher angezeichnet habe."
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild und Sendungsregeln",
+    "art": "text",
+    "text": "Wie hast du gearbeitet?        Wie ist es geworden?\nReihenfolge                     genau\nWerkzeug                        vollständig\nsicher gearbeitet               eigene Idee\nOrdnung am Platz\n\nPublikum: Welche Panne? Welche Lösung?\n\nRegeln\nNiemand lacht über eine Panne.\nJedes Kind darf die Sendung ablehnen und am Platz bleiben."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Pannen-Sprechstunde",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Kreisgespräch",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Setzt je zwei Paare zusammen: „Ein Kind erzählt seine Panne. Die anderen suchen eine zweite Lösung.“\nFragt: „Welche Lösung würdest du nehmen und warum?“",
+   "kinder": "Erzählen die Panne und zeigen die Stelle.\nSchlagen eine andere Lösung vor, zum Beispiel „Schrauben statt Leim“.\nWählen eine Lösung und begründen mit Halt, Zeit oder Material.",
+   "medien": [],
+   "kommentar": "Die Kinder merken, dass ein Problem mehrere Lösungen hat und dass man zwischen ihnen mit Gründen wählt. Das vertieft die erklärte Panne zum Urteil. Lohnt sich, wenn alle Paare früh geprobt haben."
+  },
+  "vorher": [
+   {
+    "t": "Merkmale für das Werkstück vereinbaren, bevor gebaut wird",
+    "tage": 14
+   },
+   {
+    "t": "Mit einem Kind die zwei Interviews kurz einüben",
+    "tage": 0
+   },
+   {
+    "t": "Je Paar eine Papprolle als Mikrofon bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Falls aufgenommen wird: Einwilligung der Eltern nach den Regeln der Schule einholen",
+    "tage": 14
+   },
+   {
+    "t": "Werkstücke der Kinder bereitstellen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Interview zur Panne steht für das Nachdenken über einen Arbeitsweg überhaupt: Was ging schief, was habe ich getan, was folgt daraus. Am selbst gebauten Werkstück lässt sich jede Antwort sofort zeigen. Dieselben Fragen passen auf ein Experiment oder ein Rechenproblem.",
+   "gegenwart": "Reporter, Mikrofon und kurze Interviews kennen die Kinder aus Sendungen und Videos. In ihrem Schulalltag wird meist nur das fertige Stück gezeigt und gelobt, obwohl viele Stunden Ärger und Einfälle darin stecken. Darüber dürfen sie hier sprechen.",
+   "zukunft": "Am Ende der Grundschule sollen Kinder den eigenen Arbeitsprozess zunehmend selbst beurteilen und Erfahrungen auf neue Aufgaben übertragen. Der Vorsatz auf dem Block ist dafür eine erste Form. Offene Fragen zu stellen hilft ihnen auch bei Befragungen im Sachunterricht.",
+   "struktur": "Zwei Fragerichtungen ordnen das Gespräch: Wie habe ich gearbeitet, und wie ist es geworden. Sie hängen zusammen, denn eine Lücke im Ergebnis hat oft ihren Grund im Vorgehen. Die Panne ist die Stelle, an der dieser Zusammenhang am deutlichsten sichtbar wird.",
+   "zugang": "Zwei vorgespielte Interviews, ein mageres und ein ergiebiges, lassen den Unterschied hören, bevor er benannt wird. Die Rolle als Reporter erlaubt neugierige Fragen. Das Werkstück in der Hand gibt stillen Kindern etwas, worauf sie zeigen können.",
+   "reduktion": "Ausgewählt ist eine Panne je Werkstück samt Lösung. Eine vollständige Beurteilung aller Merkmale, Noten und eine Rangfolge der Arbeiten bleiben weg. Die Sendung dauert nur eine Minute, was zur Auswahl zwingt, ohne die Sache zu verfälschen.",
+   "methodik": "Die Fragen werden erst gesammelt und in zwei Spalten geordnet, damit im Interview nicht alle nach dem Gefallen fragen. Zu zweit wird geprobt, bevor jemand vor der Klasse spricht. Ein Partnerinterview statt Einzelvortrag gibt durch die Fragen Halt und zwingt zum Zuhören.",
+   "diff": "Alle fragen einmal, antworten einmal und schreiben einen Vorsatz mit Grund. Basis nutzt die Fragekarten mit Satzanfängen und darf zeigen statt lang erklären. Erweitert hakt nach, fasst zusammen und nennt eine zweite Lösung. Die Lehrkraft setzt den Chefreporter ein, wenn ein Paar nach der ersten Runde schon fertig ist.",
+   "schwierig": "Manche behaupten, sie hätten keine Panne gehabt: nach einer Stelle fragen, an der sie lange überlegt haben. Ein Interview endet nach „gut“: eine Nachfrage auf die Hand geben, etwa „Wo genau sieht man das?“. Jemand lacht über eine Panne: die Sendung anhalten und an die Regel erinnern, dann eine eigene Panne erzählen."
+  }
  },
  "blaetter": [
   {
@@ -371,7 +458,8 @@
    "s": {
     "titel": "Reporterblock",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

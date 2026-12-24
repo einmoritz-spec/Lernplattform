@@ -1,0 +1,512 @@
+{
+ "thema": "schulgarten/gemueseanbau",
+ "titel": "Oben oder unten? Wo sich unser Gemüse versteckt",
+ "kurz": "Die Kinder legen Gemüse in ein Beet aus Tüchern, sehen am Beet oder an Fotos nach und ernten in Bewegungen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "schulgarten/forschen-im-garten",
+  "schulgarten/kraeuter-wildpflanzen"
+ ],
+ "plan": {
+  "grobziel": "Gemüse benennen und erkennen, ob der essbare Teil unter oder über der Erde wächst",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Pflanzen im Schulgarten erkennen und benennen (Artenkenntnis Kräuter, Gemüse)"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, ob unser Gemüse oben oder unten wächst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an echten Gemüsen",
+     "mass": "richtig und deutlich",
+     "inhalt": "mindestens fünf Gemüsearten",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem eigenen Gemüse und dem Nachsprechen im Chor",
+     "erw": "auch Kohlrabi, Zwiebel und Radieschen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Tuchbeet nach dem Nachsehen",
+     "mass": "passend",
+     "inhalt": "jedes Gemüse",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "das eigene Gemüse auf „oben“ oder „unten“ legen",
+     "erw": "zwei knifflige Gemüse legen und sagen, woran man es gesehen hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem ganzen Körper",
+     "mass": "zum Gemüse passend",
+     "inhalt": "die Erntebewegungen ziehen, schneiden, pflücken und ausgraben",
+     "op": "vormachen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "gemeinsam mit den anderen nach dem Vormachen",
+     "erw": "als Ansagerin oder Ansager für die Klasse"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Kosten von Möhre und Gurke",
+     "mass": "in einem ganzen Satz",
+     "inhalt": "",
+     "op": "sagen",
+     "nach": "ob der Teil unter oder über der Erde gewachsen ist"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich esse etwas von …“",
+     "erw": "mit dem Zusatz, wie die Pflanze dort wächst"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was ziehen wir da?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt eine Möhre unter ein braunes Tuch, so dass nur das Grün herausschaut. Zeigt darauf und wartet.\nFragt: „Was ziehen wir gleich heraus?“ Sammelt Vermutungen.\nLässt ein Kind ziehen. Sagt: „Die Möhre war versteckt. Heute finden wir heraus, wo sich Gemüse versteckt.“\nNennt das Ziel: „Wir schauen nach, welches Gemüse oben wächst und welches unten.“",
+    "kinder": "Schauen auf das Grün und überlegen.\nRaten: „eine Möhre“, „ein Radieschen“, „Gras“.\nZiehen die Möhre heraus und staunen: „Die war ganz unten!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Möhre mit Grün, 1 braunes Tuch"
+     }
+    ],
+    "kommentar": "Nur das Grün ist zu sehen. Das weckt die Neugier auf den verborgenen Teil und stellt die zentrale Frage anschaulich."
+   },
+   {
+    "phase": "Vermuten am Tuchbeet",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt das braune Tuch als Erde und das blaue als Luft nebeneinander, dazwischen eine Schnur als Boden, und legt die Karten „oben“ und „unten“ dazu. Sagt: „Das Beet ist wie aufgeschnitten.“\nGibt jedem Paar ein Gemüse. Sagt: „Flüstert: Wie heißt es? Wo wächst es, oben oder unten?“\nRuft Paar für Paar auf. Lässt das Gemüse hinlegen und spricht den Namen mit allen nach, auch geklatscht: To-ma-te.\nKommentiert nichts als richtig oder falsch, sagt: „Wir sehen nach.“",
+    "kinder": "Schauen auf die Tücher.\nFühlen, riechen und flüstern sich Vermutungen zu.\nLegen das Gemüse hin und sagen: „Die Gurke wächst oben.“\nKlatschen die Silben mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 braunes und 1 blaues Tuch, Schnur, 12 Gemüse"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichen oben und unten"
+     }
+    ],
+    "kommentar": "Die Vermutung wird sichtbar hingelegt. So kann das Nachsehen sie bestätigen oder umlegen, ohne dass jemand bloßgestellt wird."
+   },
+   {
+    "phase": "Nachsehen und Umlegen",
+    "min": 11,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Geht mit der Klasse ins Schulgartenbeet, wenn Gemüse steht. Sonst hängt die acht Karten „So wächst es“ an acht Stellen im Raum auf.\nGeht mit allen zusammen von Stelle zu Stelle. Das Paar, dessen Gemüse dort wächst, zeigt es. Sagt: „Schaut: Wo ist der Teil, den wir essen? In der Erde oder darüber?“\nZieht bei Möhre und Radieschen eine Pflanze mit den Kindern heraus, wenn das Beet es zulässt.\nGeht zurück zum Tuchbeet: „Liegt euer Gemüse richtig?“ Lässt umlegen und fragt beim Kohlrabi: „Woran habt ihr das gesehen?“",
+    "kinder": "Gehen gemeinsam mit und halten ihr Gemüse in der Hand.\nSuchen am Beet oder auf der Karte Blätter und Früchte, zeigen mit dem Finger, ohne abzubrechen.\nVergleichen: „Die Kartoffel ist in der Erde.“, „Der Kohlrabi sitzt obendrauf!“\nLegen ihr Gemüse um oder lassen es liegen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schulgartenbeet, 12 Gemüse"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "So wächst es"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösung am Tuchbeet"
+     }
+    ],
+    "kommentar": "Der Kohlrabi ist die Überraschung: Er sieht wie eine Knolle aus und sitzt doch über der Erde. Erst genaues Hinsehen klärt ihn.",
+    "auftrag": [
+     "11 Minuten",
+     "Sucht euer Gemüse und schaut nach, wo es wächst.",
+     "Zu zweit, die Klasse bleibt zusammen",
+     "Karten „So wächst es“, braune Erde auf jeder Karte",
+     "Fertig, wenn jedes Paar sein Gemüse gefunden hat.",
+     "Vergleicht mit dem Tuchbeet und legt um.",
+     "Nachsehen am Beet"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das eigene Gemüse am Beet oder auf der Karte finden, zeigen und im Tuchbeet auf „oben“ oder „unten“ legen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beim Kohlrabi oder Radieschen erklären, woran man sieht, wo der essbare Teil sitzt."
+     }
+    ]
+   },
+   {
+    "phase": "Ernte-Bewegungen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause",
+     "Vormachen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht vier Bewegungen vor: ziehen (Möhre, Radieschen), abschneiden (Salat), pflücken (Bohne, Tomate, Gurke), graben (Kartoffel).\nNennt ein Gemüse, alle machen die passende Bewegung. Danach darf ein Kind ansagen.",
+    "kinder": "Sehen zu.\nMachen die Bewegungen mit und sprechen das Wort: ziehen, schneiden, pflücken, graben.\nEin Kind ruft ein Gemüse, alle handeln.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 12 echten Gemüse"
+     }
+    ],
+    "kommentar": "Bewegen und Sprechen verbinden das Gemüse mit seiner Ernte und lockern nach dem Sitzen. Die Bewegung zeigt nebenbei, wo der Teil wächst."
+   },
+   {
+    "phase": "Kosten: von oben oder von unten?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Wäscht Möhre und Gurke, schneidet Stifte auf einem Brett (nur die Lehrkraft schneidet).\nVerteilt je Kind einen Stift von beiden auf einen Teller. Sagt: „Sagt vor dem Beißen: Ich esse etwas von …“\nFragt nach Allergien vorher, niemand muss kosten.",
+    "kinder": "Waschen die Hände.\nHalten den Stift hoch und sagen: „Ich esse etwas von unten.“, „Ich esse etwas von oben.“\nKosten oder riechen nur.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Gurke, 3 Möhren, Brett, Messer (Lehrkraft), 24 Teller, Küchentücher"
+     }
+    ],
+    "kommentar": "Geschmack und Satz sichern die Einsicht mit allen Sinnen, ohne dass ein Kind etwas probieren muss."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt ein neues Gemüse, das noch nicht vorkam: eine Zwiebel. Die Karte dazu bleibt noch verdeckt. Fragt: „Oben oder unten? Was müsst ihr tun, um es sicher zu wissen?“\nZeigt das Tuchbeet: „Nennt zwei von unten und zwei von oben.“\nLässt mit dem Daumen zeigen: „Ich kann ein Gemüse richtig hinlegen.“ Fotografiert das Riesenbeet.\nDeckt die Zwiebelkarte auf.",
+    "kinder": "Vermuten und sagen: „Nachsehen!“\nNennen Beispiele: „Möhre und Kartoffel unten, Salat und Gurke oben.“\nZeigen den Daumen und schauen sich das Foto an.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Zwiebel, Tablet für das Foto"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zwiebelbild"
+     }
+    ],
+    "kommentar": "Mit dem neuen Gemüse wird die Frage übertragen. Nachsehen statt raten ist der wichtigste Schritt, den die Kinder mitnehmen."
+   }
+  ],
+  "material": "12 Gemüse für die Paare: 2 Möhren mit Grün, 2 Bund Radieschen mit Blättern, 2 Kartoffeln, 2 Kopfsalate, 1 Tomate mit Stiel, 1 Gurke, 1 Bohnenhülse, 1 Kohlrabi mit Blättern\n1 Möhre mit Grün und 1 Zwiebel, 1 braunes und 1 blaues Tuch (je etwa 1,5 m), 1 Schnur\nKosten: 1 Gurke, 3 Möhren, Brett, Messer (nur Lehrkraft), 24 kleine Teller, Küchentücher, Schüssel zum Waschen\nTablet zum Fotografieren",
+  "notizen": "Plan B\n– Steht kein Gemüse im Beet oder regnet es, reichen die Karten „So wächst es“ im Raum.\n– Bei Zeitnot kommt das Kosten in die Frühstückspause.\nErwartete Ergebnisse\n– Unten: Möhre, Kartoffel, Radieschen. Oben: Salat, Gurke, Tomate, Bohne, Kohlrabi. Zwiebel: beides gelten lassen.\nSicherheit\n– Keine Bohne und keine rohe Kartoffel probieren. Rohe Bohnenkerne und grüne Stellen der Kartoffel sind giftig.\n– Gemüse vor dem Essen waschen, Allergien vorher erfragen, niemand muss kosten.\n– Messer nur für die Lehrkraft. Draußen nicht in fremde Beete treten.\nOrganisation\n– Die Ordnung nach Wurzel, Spross, Blatt und Frucht bleibt für später.",
+  "sachanalyse": "Von welchem Teil wir essen\n– Rettich, Radieschen, Sellerie und Karotten lassen sich nach dem Lockern leicht aus der Erde ziehen [[lkb 47–48]]\n– Salat, Spinat oder Kresse werden über der Erde abgeschnitten, ähnlich erntet man Kohlrabi [[lkb 47–48]]\n– Bei Fruchtgemüse wie Tomaten, Bohnen und Gurken wird mehrfach geerntet, weil die Früchte nacheinander reifen [[lkb 47–48]]\n– Die Kartoffel ist keine Wurzel, sondern ein verdickter Teil der Sprossachse [[splsk]]\n– Beim Hacken dürfen Wurzeln und unterirdische Speicherorgane nicht beschädigt werden [[lkb 45]]\nGemüse kennen und sicher kosten\n– Durch den Anbau lernen Kinder, dass Salat nicht aus dem Supermarkt kommt, sondern eine Pflanze ist [[lkb 141]]\n– Rohe Bohnenkerne, Beeren der Kartoffelpflanze und grün gewordene Kartoffeln sind giftig [[lkb 115–116]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Gemüse vom Essen, oft aber nicht aus dem Garten. Sie können im Sitzkreis abwechselnd sprechen und Bewegungen nachmachen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "häufige Gemüse wie Möhre und Gurke beim Essen kennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "oben und unten sicher unterscheiden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "im Kreis warten, bis man dran ist",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles Gemüse wächst an Sträuchern oder kommt aus dem Laden."
+    },
+    {
+     "t": "Was rund und dick ist, wächst immer in der Erde."
+    },
+    {
+     "t": "Die Kartoffel ist eine Wurzel."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Eigenes Gemüse benennen und zeigen als Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Knifflige Gemüse mit Begründung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Namen im Chor sprechen und klatschen, Satzanfänge vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Beet vorher ansehen, Karten „So wächst es“ drucken, Allergien erfragen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an echten Gemüsen richtig und deutlich mindestens fünf Gemüsearten benennen.",
+   "Die Schülerinnen und Schüler können am Tuchbeet nach dem Nachsehen passend jedes Gemüse einordnen.",
+   "Die Schülerinnen und Schüler können mit dem ganzen Körper zum Gemüse passend die Erntebewegungen ziehen, schneiden, pflücken und ausgraben vormachen.",
+   "Die Schülerinnen und Schüler können beim Kosten von Möhre und Gurke in einem ganzen Satz sagen, ob der Teil unter oder über der Erde gewachsen ist."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine Pflanze, oben und unten",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Stummer Impuls",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2
+   ],
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "So wächst es"
+    }
+   ],
+   "lehrer": "Legt die Karte Kartoffel groß in die Mitte: „Diese Pflanze hat oben etwas und unten etwas. Zeigt beides. Was davon essen wir?“\nLegt die Karte Möhre daneben: „Und hier? Was ist oben, was essen wir?“",
+   "kinder": "Zeigen Blätter über der Erde und Knollen darunter.\nSagen: „Bei der Kartoffel essen wir unten, die Blätter nicht.“",
+   "kommentar": "Lohnt sich, wenn das Kosten schnell geht. Die Kinder trennen die ganze Pflanze vom essbaren Teil, das ist der genaue Sinn der Frage „oben oder unten“."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichen oben und unten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "oben",
+      "r": "",
+      "bild": "zeichen:oben"
+     },
+     {
+      "v": "unten",
+      "r": "",
+      "bild": "zeichen:unten"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "So wächst es",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Möhre",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='0' y='46' width='100' height='34' fill='#c9a477' stroke='none'/><path d='M0 46h100' stroke-width='2.5'/><path d='M42 46q6 28 8 32q2-4 8-32z' fill='#f28c28'/><path d='M50 46v-18M50 40l-14-18M50 40l14-18'/><ellipse cx='34' cy='20' rx='9' ry='4' fill='#4d8b31' transform='rotate(45 34 20)'/><ellipse cx='66' cy='20' rx='9' ry='4' fill='#4d8b31' transform='rotate(-45 66 20)'/><ellipse cx='50' cy='22' rx='9' ry='4' fill='#4d8b31' transform='rotate(90 50 22)'/></svg>"
+     },
+     {
+      "v": "Radieschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='0' y='46' width='100' height='34' fill='#c9a477' stroke='none'/><path d='M0 46h100' stroke-width='2.5'/><circle cx='50' cy='50' r='11' fill='#d9362b'/><path d='M50 61q0 8-3 14M50 40v-8'/><ellipse cx='36' cy='28' rx='13' ry='6' fill='#4d8b31' transform='rotate(30 36 28)'/><ellipse cx='64' cy='28' rx='13' ry='6' fill='#4d8b31' transform='rotate(-30 64 28)'/></svg>"
+     },
+     {
+      "v": "Kartoffel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='0' y='46' width='100' height='34' fill='#c9a477' stroke='none'/><path d='M0 46h100' stroke-width='2.5'/><path d='M50 46v-24M50 36l-14-10M50 36l14-10M50 46q-10 10-20 14M50 46q8 12 20 16M50 46v26'/><ellipse cx='34' cy='24' rx='9' ry='4' fill='#4d8b31' transform='rotate(30 34 24)'/><ellipse cx='66' cy='24' rx='9' ry='4' fill='#4d8b31' transform='rotate(-30 66 24)'/><ellipse cx='50' cy='18' rx='9' ry='4' fill='#4d8b31' transform='rotate(90 50 18)'/><ellipse cx='27' cy='63' rx='10' ry='7' fill='#e8d27a'/><ellipse cx='73' cy='65' rx='10' ry='7' fill='#e8d27a'/><ellipse cx='50' cy='73' rx='9' ry='6' fill='#e8d27a'/></svg>"
+     },
+     {
+      "v": "Salat",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='0' y='46' width='100' height='34' fill='#c9a477' stroke='none'/><path d='M0 46h100' stroke-width='2.5'/><path d='M50 46v12M44 56l6-6M56 58l-6-8'/><path d='M22 44q-8-18 12-18q0-16 16-10q16-6 16 10q20 0 12 18q-12 4-28 2q-16 2-28-2z' fill='#9ccc65'/><path d='M36 42q0-14 14-18q14 4 14 18'/></svg>"
+     },
+     {
+      "v": "Gurke",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='0' y='46' width='100' height='34' fill='#c9a477' stroke='none'/><path d='M0 46h100' stroke-width='2.5'/><path d='M20 46v10M20 46q4-20 26-20t40 6'/><ellipse cx='34' cy='20' rx='12' ry='6' fill='#4d8b31' transform='rotate(-10 34 20)'/><ellipse cx='70' cy='22' rx='11' ry='5' fill='#4d8b31' transform='rotate(15 70 22)'/><rect x='44' y='32' width='34' height='11' rx='5' fill='#2e7d32'/><circle cx='22' cy='30' r='4' fill='#f5c518'/></svg>"
+     },
+     {
+      "v": "Tomate",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='0' y='46' width='100' height='34' fill='#c9a477' stroke='none'/><path d='M0 46h100' stroke-width='2.5'/><path d='M50 46v12M46 56l4-8M50 46V8M50 18h-16M50 28h18M50 12h14'/><ellipse cx='28' cy='14' rx='9' ry='4' fill='#4d8b31' transform='rotate(20 28 14)'/><ellipse cx='70' cy='8' rx='9' ry='4' fill='#4d8b31' transform='rotate(-20 70 8)'/><circle cx='34' cy='25' r='7' fill='#d9362b'/><circle cx='68' cy='36' r='7' fill='#d9362b'/><circle cx='59' cy='37' r='6' fill='#d9362b'/></svg>"
+     },
+     {
+      "v": "Bohne",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='0' y='46' width='100' height='34' fill='#c9a477' stroke='none'/><path d='M0 46h100' stroke-width='2.5'/><path d='M50 46v12M46 58l4-8M50 46V14M50 24h-14M50 30h16'/><ellipse cx='30' cy='20' rx='10' ry='5' fill='#4d8b31' transform='rotate(20 30 20)'/><ellipse cx='68' cy='18' rx='11' ry='5' fill='#4d8b31' transform='rotate(-25 68 18)'/><ellipse cx='50' cy='10' rx='10' ry='5' fill='#4d8b31' transform='rotate(90 50 10)'/><path d='M36 25q-4 12 2 18M66 31q4 8 0 13' stroke='#2e7d32' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "Kohlrabi",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='0' y='46' width='100' height='34' fill='#c9a477' stroke='none'/><path d='M0 46h100' stroke-width='2.5'/><path d='M50 46v16M46 60l4-6'/><circle cx='50' cy='34' r='13' fill='#b5d99c'/><path d='M40 28l-12-12M60 28l12-12M50 21v-9M38 36l-12-6'/><ellipse cx='24' cy='12' rx='10' ry='5' fill='#4d8b31' transform='rotate(45 24 12)'/><ellipse cx='76' cy='12' rx='10' ry='5' fill='#4d8b31' transform='rotate(-45 76 12)'/><ellipse cx='50' cy='11' rx='9' ry='4' fill='#4d8b31' transform='rotate(90 50 11)'/><ellipse cx='20' cy='28' rx='9' ry='4' fill='#4d8b31' transform='rotate(20 20 28)'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zwiebelbild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zwiebel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='0' y='46' width='100' height='34' fill='#c9a477' stroke='none'/><path d='M0 46h100' stroke-width='2.5'/><path d='M38 46q0-14 9-18q3-2 3-8q0 6 3 8q9 4 9 18q0 14-12 16q-12-2-12-16z' fill='#d9a441'/><path d='M50 20q-6-8-10-16M50 20q4-10 12-16' stroke='#4d8b31' stroke-width='4'/><path d='M46 62l-3 9M50 62v12M54 62l3 9'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösung am Tuchbeet",
+    "art": "text",
+    "text": "Unten: Möhre, Kartoffel, Radieschen (die rote Knolle schaut oft oben heraus).\nOben: Salat, Gurke, Tomate, Bohne, Kohlrabi.\nZwiebel: halb in der Erde, halb draußen. Beides gelten lassen, wenn das Kind es zeigt."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Im Schulgarten nachsehen, welches Gemüse gerade wächst. Am besten liegt die Stunde im Spätsommer.",
+    "tage": 7
+   },
+   {
+    "t": "Eltern nach Allergien fragen und Gemüse bestellen oder mitbringen lassen",
+    "tage": 7
+   },
+   {
+    "t": "Karten „So wächst es“ farbig drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Gemüse waschen, Tücher, Schnur und Kostzutaten bereitlegen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Acht bekannte Gemüse stehen für die Einsicht, dass Lebensmittel Teile von Pflanzen sind, die an ganz verschiedenen Stellen wachsen. Die Frage „oben oder unten“ lässt sich an jeder neuen Pflanze wieder stellen und durch Nachsehen beantworten.",
+   "gegenwart": "Schulanfänger essen Möhren, Gurken und Tomaten, sehen sie aber oft nur gewaschen und lose. Dass an der Möhre Blätter hängen und die Gurke an einer Ranke liegt, ist für manche eine Überraschung.",
+   "zukunft": "Aus „oben oder unten“ wird später die Ordnung nach Wurzel, Spross, Blatt und Frucht. Wer die Pflanze hinter dem Gemüse kennt, kann beim Ernten die richtige Technik wählen und beim Hacken die Knollen schonen.",
+   "struktur": "Jedes Gemüse gehört zu einer ganzen Pflanze mit Teilen über und unter der Erde. Gegessen wird nur ein bestimmter Teil, und davon hängt ab, wie man erntet: ziehen, graben, schneiden oder pflücken.",
+   "zugang": "Die Möhre unter dem Tuch zeigt nur ihr Grün und lässt raten, was darunter ist. Das Tuchbeet legt die verborgene Erde offen, sodass Kinder ihre Vermutung sichtbar ablegen und später verschieben können.",
+   "bildung": "Die Kinder erfahren, dass ihr Essen irgendwo wächst und dass man eine Frage über die Natur durch Hinschauen klären kann. Eine falsche Vermutung darf einfach umgelegt werden.",
+   "reduktion": "Unterschieden wird nur, ob der essbare Teil über oder unter der Erde gewachsen ist. Botanische Begriffe fehlen, auch dass die Kartoffel kein Wurzelteil ist. Die Zwiebel als Grenzfall erscheint erst am Ende und darf beides sein, weil sie tatsächlich halb in der Erde sitzt.",
+   "lernaufgabe": "„Schaut nach, wo euer Gemüse wächst, und legt es im Beet richtig hin.“ Jedes Paar hat für genau ein Gemüse die Verantwortung. Die Antwort steht nicht bei der Lehrkraft, sondern am Beet oder auf dem Bild.",
+   "methodik": "Erst vermuten, dann nachsehen, dann umlegen: So ist der Irrtum ein Schritt und kein Fehler. Echtes Gemüse in der Hand verbindet Name, Form und Geruch. Gezeichnete Wachstumsbilder ersetzen das Beet, wenn nichts steht, weil sie Erde und Pflanze in einem Blick zeigen.",
+   "diff": "Alle benennen, vermuten, legen um und ernten in Bewegungen. Basis trägt Verantwortung für das eigene Gemüse und zeigt. Erweitert erklärt Kohlrabi oder Radieschen. Die Lehrkraft gibt die kniffligen Gemüse an Paare, die beim Vermuten schon begründen.",
+   "schwierig": "Der Kohlrabi wird wegen seiner Knolle unter die Erde gelegt: auf die Karte schauen und die Erdlinie mit dem Finger verfolgen. Kinder streiten um das Gemüse: jedes Kind eines Paares hält abwechselnd. „Die Möhre ist die Pflanze“: am Grün zeigen, was sonst noch dazugehört.",
+   "momente": "Beim Vermuten: Nennt das Kind einen Grund, etwa die Erde an der Möhre? Beim Nachsehen: Sucht es die Erdlinie oder rät es nach dem Nachbarpaar? Beim Kosten: Stimmt der Satz „von unten“ mit dem Stift in der Hand überein?"
+  }
+ },
+ "blaetter": []
+}

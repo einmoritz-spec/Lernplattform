@@ -1,0 +1,502 @@
+{
+ "thema": "deutsch/beschreiben",
+ "titel": "Gelb auf Blau, daneben Rot: Bau, was ich dir sage!",
+ "kurz": "Hinter einem Ordner sagt ein Kind seinen Bau an, das andere baut ihn nach: Nur mit Wörtern für Farbe, Größe und Lage entstehen Zwillingstürme.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einfache Sachverhalte mit Wörtern für Farbe, Größe und Lage mündlich verständlich beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "einfache Sachverhalte beschreiben"
+   }
+  },
+  "grobziel2": "Mündlichen Beschreibungen aufmerksam zuhören und sie handelnd umsetzen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "jemanden verstehen, der etwas mündlich beschreibt oder erzählt"
+   }
+  },
+  "kinderziel": "Heute sage ich so genau, wo etwas liegt, dass du es nachbauen kannst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei Bewegungsaufträgen am eigenen Stuhl",
+     "mass": "passend",
+     "inhalt": "die Lage zu den Wörtern neben, hinter, vor und unter",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick zum vormachenden Partnerkind",
+     "erw": "ohne Vormachen und mit einem eigenen Auftrag für die Klasse"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "hinter dem Sichtschutz",
+     "mass": "verständlich und mit Wörtern für Farbe, Größe und Lage",
+     "inhalt": "den eigenen kleinen Bau",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit drei kleinen Steinen in Rot, Blau und Gelb, nur aufeinander und nebeneinander",
+     "erw": "mit fünf Steinen, bei denen erst groß oder klein die zwei roten unterscheidet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Nachbauen",
+     "mass": "genau nach den Wörtern des Bauchefs",
+     "inhalt": "den angesagten Turm",
+     "op": "bauen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit nur einem Stein pro Satz und der Bitte „Noch einmal“",
+     "erw": "über fünf Ansagen und mit Nachfragen, wenn ein Wort fehlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich der beiden Bauten",
+     "mass": "an mindestens einer Stelle",
+     "inhalt": "das Wort, das beim Ansagen gefehlt oder geholfen hat,",
+     "op": "benennen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Stelle und ein Wort",
+     "erw": "mit einem ganzen Satz, der die Ansage verbessert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Nimm den da und tu ihn dahin",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt drei Steine (Rot, Blau, Gelb) in die Mitte und zeigt ein Tuch: „Darunter steht mein Turm.“\nBittet ein Kind, die Augen zu schließen, und sagt nur: „Nimm den da und tu ihn dahin.“\nFragt: „Warum klappt das nicht? Was muss ich sagen?“\nSammelt die Antworten und legt für jede Art von Wort ein Zeichen hin: einen Farbfleck, einen großen und einen kleinen Stein, eine Hand.\nSagt das Ziel: „Heute baut ihr nur mit den Ohren.“",
+    "kinder": "Ein Kind versucht es mit geschlossenen Augen und kommt nicht weiter.\nRufen nicht hinein, melden sich.\nSagen zum Beispiel „Welchen Stein?“, „Wohin?“, „Sag die Farbe!“, „Obendrauf!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Steine in Rot, Blau, Gelb, 1 Tuch"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Zeichen: Farbfleck, großer Stein, kleiner Stein, Hand"
+     }
+    ],
+    "kommentar": "Das misslungene Kommando macht fühlbar, warum Wörter für Farbe und Lage gebraucht werden.",
+    "kommentarAp": "Alle erleben das Rätsel gemeinsam. Niemand macht einen Fehler, denn die Ansage der Lehrkraft ist schuld."
+   },
+   {
+    "phase": "Wo ist das? Wörter mit dem Körper",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt Aufträge und macht die ersten mit: „Stell dich neben deinen Stuhl. Hinter deinen Stuhl. Vor deinen Stuhl. Leg die Hand unter den Tisch.“\nLässt zwei Kinder selbst einen Auftrag erfinden.\nLegt dann vorn Rot auf Blau und fragt: „Wo ist Rot? Wo ist Blau?“\nHängt die Bildkarten oben, unten, neben, vor und hinter auf, spricht jedes Wort und zeigt es mit der Hand.",
+    "kinder": "Stellen sich um und schauen beim Partnerkind, ob es passt.\nZwei Kinder geben Aufträge.\nAntworten im Satz: „Rot liegt oben. Blau liegt unten.“\nSprechen die Wörter und zeigen dazu.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lagewörter mit Bild"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Steine"
+     }
+    ],
+    "kommentar": "Die Lagewörter werden zuerst am eigenen Körper geklärt, bevor sie am Bauwerk gebraucht werden.",
+    "kommentarAp": "Bewegung nach dem Sitzkreis. Wer unsicher ist, schaut beim Nachbarn ab und macht trotzdem mit."
+   },
+   {
+    "phase": "So spielen wir: Bauchef und Baukind",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Setzt sich mit einem Kind nebeneinander an einen Tisch, dazwischen ein aufgestellter Ordner. Beide schauen in dieselbe Richtung.\nZeigt die Rollenkarten: Mund heißt Bauchef, Baustein heißt Baukind.\nSpielt vor: „Nimm Blau. Stell ihn hin. Nimm Gelb. Gelb kommt oben auf Blau.“ Danach: „Fertig? Ordner weg!“\nKlärt die Regel: Nur reden, nicht zeigen und nicht rüberschauen.",
+    "kinder": "Schauen zu.\nDas Baukind fragt einmal: „Noch einmal, bitte.“\nRufen beim Vergleich: „Zwilling“ oder „Nicht gleich“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Ordner, 2 gleiche Sätze mit 3 Steinen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Ein einmal vorgemachter Ablauf spart in der Partnerphase Erklärungen und klärt die Sitzrichtung: Nebeneinander vertauscht sich nichts.",
+    "kommentarAp": "Das Modell zeigt auch das freundliche Nachfragen, damit niemand Angst hat, etwas nicht verstanden zu haben."
+   },
+   {
+    "phase": "Zwillingstürme bauen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar zwei Tüten und einen Ordner.\nStartet Runde 1 und wechselt nach 5 Minuten mit dem Klangzeichen die Rollen.\nGeht herum, hört zu und fragt nur beim Vergleich: „Welches Wort hat gefehlt?“\nGibt Paaren, die zwei Zwillinge gebaut haben, die Zusatztüte.\nSchreibt still zwei gelungene Sätze für die Reflexion mit.",
+    "kinder": "Bauchef baut heimlich, sagt an, Baukind baut nach.\nOrdner weg: vergleichen, auf die Stelle zeigen, die nicht passt, und den Satz besser sagen.\nWechseln die Rollen und bauen einen neuen Turm.\nPaare mit Zusatztüte bauen mit fünf Steinen weiter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 2 Tüten mit 3 Steinen, 1 Ordner, Zusatztüten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lagewörter an der Tafel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Rückmeldung kommt aus der Sache: Der Bau passt oder passt nicht. So merken die Kinder selbst, welches Wort fehlt.",
+    "kommentarAp": "Kurze Runden und Rollentausch halten beide Kinder aktiv. Die Zusatztüte fängt schnelle Paare auf, ohne andere zu bloßzustellen.",
+    "auftrag": [
+     "12 Minuten, zwei Runden",
+     "Der Bauchef sagt an, das Baukind baut nach.",
+     "Zu zweit nebeneinander mit Ordner dazwischen",
+     "Wortkarten an der Tafel, „Noch einmal, bitte“",
+     "Fertig, wenn jedes Kind einmal Bauchef war.",
+     "Ordner weg und die Türme vergleichen",
+     "Zwillingstürme"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut mit drei Steinen (Rot, Blau, Gelb) nur aufeinander oder nebeneinander. Das Baukind darf jeden Satz noch einmal hören."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nimmt die Zusatztüte dazu (großer roter, großer grüner Stein). Jetzt braucht es „groß“ und „klein“ und darf auch „vor“ und „hinter“ benutzen."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Zauberwörter",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt ein Paar seinen Turm noch einmal ansagen, die Klasse baut in der Luft mit.\nFragt: „Welches Wort hat euch gerettet?“\nKlebt die Bildkarten auf ein Plakat und bittet je ein Kind, zwei Steine so daneben zu stellen, wie das Wort sagt. Zeichnet die Lage mit zwei Kästchen nach.",
+    "kinder": "Zeigen mit den Händen die Lage.\nNennen die Wörter.\nStellen die Steine neben die Karte und sagen dazu: „Der rote ist hinter dem blauen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lagewörter mit Bild"
+     },
+     {
+      "typ": "frei",
+      "name": "je Karte 2 Steine, Plakatpapier, Klebeband, dicker Stift"
+     }
+    ],
+    "kommentar": "Vom gehandelten Stein zum Bild auf dem Plakat: So bleibt jedes Wort ohne Lesen abrufbar.",
+    "kommentarAp": "Die Kinder liefern die Bilder selbst, so gehört das Plakat ihnen."
+   },
+   {
+    "phase": "Reflexion: Was war schwer zu sagen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt vier Steine in die Mitte: kleinen und großen roten, kleinen und großen grünen.\nBaut unter dem Tuch den kleinen roten auf den großen grünen und sagt nur: „Auf den grünen kommt ein roter.“\nLässt ein Kind nach diesem Satz bauen, hebt das Tuch und fragt: „Gleich? Was hat gefehlt?“\nLiest einen mitgeschriebenen Kindersatz vor und fragt: „Was war daran gut?“\nDaumenprobe: „Ich kann sagen, wo etwas liegt.“",
+    "kinder": "Ein Kind baut und muss raten, welcher grüne und welcher rote gemeint ist.\nMerken, dass die Größe fehlt, und sagen den Satz vollständig: „Auf den großen grünen kommt der kleine rote.“\nErzählen, welches Wort sie schwer fanden.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je 1 kleiner und 1 großer Stein in Rot und in Grün, 1 Tuch"
+     }
+    ],
+    "kommentar": "Vier Steine machen den unvollständigen Satz wirklich mehrdeutig. Die Kinder hören die Lücke selbst, weil ein Kind danach bauen muss.",
+    "kommentarAp": "Der Fehler liegt wieder bei der Lehrkraft. Das stärkt die Kinder als Prüfende."
+   }
+  ],
+  "material": "26 kleine Bausteine je Farbe in Rot, Blau, Gelb (Noppensteine 2 × 2)\n12 Zusatztüten mit je 2 großen roten und 2 großen grünen Steinen (2 × 4)\nFür die Reflexion: 1 kleiner und 1 großer roter, 1 kleiner und 1 großer grüner Stein\n12 Ordner, 26 kleine Tüten, 1 Tuch, Plakatpapier, Klebeband, dicker Stift, Klangstab\nFür die Reserve: je Paar 1 Stein",
+  "notizen": "Plan B\n– Zeit knapp: nur eine Runde je Kind mit 4 Minuten, Plakat nur mündlich.\n– Paare streiten über „vor“ und „hinter“: beide schauen in dieselbe Richtung, „vor“ ist näher am Bauch.\nErwartetes Ergebnis\n– Sätze wie: „Nimm den blauen. Stell den gelben obendrauf. Der rote kommt neben den blauen.“\nOrganisation\n– Die Paare sitzen nebeneinander, damit nichts gespiegelt ist. „Links“ und „rechts“ werden nicht verlangt.\n– Frühe Paare: neue Türme mit Zusatztüte, danach den eigenen Turm aus dem Gedächtnis beschreiben.",
+  "sachanalyse": "Was beschreiben leistet\n– Beschreiben kann man Gegenstände, Personen, Orte, Bilder und Vorgänge, immer ohne eigene Wertung und in der Gegenwart [[lfbbes]]\n– Eine Beschreibung will sachlich informieren [[bbbes]]\n– Bei Gegenständen gehören Form, Farbe und Muster dazu, auch wie sich etwas anfühlt [[dudauf]]\nWörter und Aufbau\n– Anschauliche Adjektive und Vergleiche gehören zu den sprachlichen Mitteln einer Beschreibung [[lfbbes]]\n– Auch treffende Verben gehören dazu [[bbbes]]\n– Entscheidend ist die Reihenfolge: was zuerst, was danach, was gleichzeitig geschieht [[lhvor]]\n– Werden Schritte vertauscht, kann die Beschreibung falsch werden [[lhvor]]\nOrdnung\n– Erst kommt der Eindruck vom Ganzen, dann folgen die Einzelheiten [[lfbbes]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Grundfarben und die Wörter groß und klein. Mit Bausteinen wird frei gebaut. Lesen ist nicht nötig. Zuhören und abwarten gelingt in kurzen Abschnitten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Farben Rot, Blau, Gelb und Grün benennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "kurz abwechselnd sprechen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Steine aufeinanderstecken",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Partnerkind sieht, was ich sehe, also reicht „da“ und „so“."
+    },
+    {
+     "t": "Die Wörter neben, vor und hinter werden verwechselt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kleine Steinmenge und Wiederholen für Kinder, die noch unsicher sprechen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzsteine mit zwei Größen für Sichere",
+     "art": "diff"
+    },
+    {
+     "t": "Lagewörter mit Körper und Zeigen einführen, für Kinder mit Deutsch als Zweitsprache mit Bildkarte",
+     "art": "sprache"
+    },
+    {
+     "t": "Partnerpaare vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können bei Bewegungsaufträgen am eigenen Stuhl passend die Lage zu den Wörtern neben, hinter, vor und unter zeigen.",
+   "Die Schülerinnen und Schüler können hinter dem Sichtschutz verständlich und mit Wörtern für Farbe, Größe und Lage den eigenen kleinen Bau beschreiben.",
+   "Die Schülerinnen und Schüler können beim Nachbauen genau nach den Wörtern des Bauchefs den angesagten Turm bauen.",
+   "Die Schülerinnen und Schüler können beim Vergleich der beiden Bauten an mindestens einer Stelle das Wort, das beim Ansagen gefehlt oder geholfen hat, benennen."
+  ],
+  "vorher": [
+   {
+    "t": "Steine sortieren und packen: 24 Tüten (je 1 kleiner Stein in Rot, Blau, Gelb), 2 solche Tüten zum Vormachen, 12 Zusatztüten",
+    "tage": 2
+   },
+   {
+    "t": "Bildkarten und Rollenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "12 Ordner als Sichtschutz bereitstellen und Paare festlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Lagewörter mit Bild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "oben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='22' y='36' width='20' height='20' fill='none'/><rect x='22' y='14' width='20' height='20' fill='black'/></svg>"
+     },
+     {
+      "v": "unten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='22' y='36' width='20' height='20' fill='black'/><rect x='22' y='14' width='20' height='20' fill='none'/></svg>"
+     },
+     {
+      "v": "neben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='30' width='20' height='20' fill='none'/><rect x='34' y='30' width='20' height='20' fill='black'/><path d='M4 52h56'/></svg>"
+     },
+     {
+      "v": "vor",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='26' y='10' width='26' height='26' fill='none'/><rect x='12' y='28' width='26' height='26' fill='black'/></svg>"
+     },
+     {
+      "v": "hinter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='26' y='10' width='26' height='26' fill='black'/><rect x='12' y='28' width='26' height='26' fill='white'/></svg>"
+     },
+     {
+      "v": "groß",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='10' width='44' height='44' fill='black'/></svg>"
+     },
+     {
+      "v": "klein",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='25' y='34' width='14' height='14' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Bauchef",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Baukind",
+      "r": "",
+      "bild": "zeichen:bauen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Versteckter Stein",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Ein Kind hält die Augen zu. Das andere versteckt einen Stein in der Nähe. Dann sagt es, wo er ist, ohne zu zeigen.“\nMacht es einmal vor: „Der Stein ist unter dem Buch.“",
+   "kinder": "Verstecken abwechselnd und beschreiben: „neben der Mappe“, „hinter dem Ordner“, „unter dem Stuhl“.\nSuchen nur nach den Wörtern.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Stein, die Sachen am Platz"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Paare früh fertig sind. Die Lagewörter werden nun an Dingen aus dem Alltag gebraucht und nicht mehr nur an Bausteinen."
+  },
+  "dida": {
+   "exemplar": "Das Nachbauen steht für jede Lage, in der ein Zuhörer nur die Wörter hat, etwa am Telefon oder wenn jemand etwas holen soll. Am Turm aus drei Steinen sieht man sofort, ob eine Beschreibung ausgereicht hat. Farbe, Größe und Lage sind die Angaben, die in vielen solchen Lagen gebraucht werden.",
+   "gegenwart": "Erstklässler sagen beim Spielen und am Basteltisch ständig „da“, „so“ und „der da“. Das klappt, solange der andere hinsieht. Sobald etwas im Ranzen oder im Regal liegt, hilft nur ein genaues Wort.",
+   "zukunft": "Die Wörter für die Lage werden in Mathe bei Plänen und Würfelbauten und im Sachunterricht beim Verkehrsweg gebraucht. Das Beschreiben für einen, der nicht sieht, wird später zur schriftlichen Gegenstands- und Wegbeschreibung.",
+   "struktur": "Eine Lageangabe verbindet immer zwei Dinge: Der rote ist auf dem blauen. Wer nur „oben“ sagt, lässt offen, worauf. Farbe und Größe wählen aus, welcher Stein gemeint ist, die Lage sagt, wohin er kommt.",
+   "zugang": "Das Kommando „Nimm den da und tu ihn dahin“ scheitert hörbar, weil ein Kind mit geschlossenen Augen ratlos bleibt. So spüren alle, dass Zeigen nicht hilft. Die Wörter werden erst am eigenen Körper und dann am Stein erprobt, Lesen ist nirgends nötig.",
+   "reduktion": "Beschrieben werden nur drei bis fünf Steine in bekannten Farben. „Links“ und „rechts“ bleiben weg, weil sie in Klasse 1 viele Verwechslungen bringen und das Nebeneinandersitzen sie überflüssig macht. „Vor“ und „hinter“ sind nur im erweiterten Auftrag und in der Vorübung dabei. Fachwörter wie „Beschreibung“ müssen die Kinder nicht benutzen.",
+   "methodik": "Der Sichtschutz nimmt das Zeigen weg und macht Sprache nötig. Vor dem Spiel werden Lagewörter am Körper geklärt und der Ablauf einmal vorgemacht, damit in zwölf Minuten wirklich gebaut wird. Partnerarbeit ist besser als ein Kind, das der ganzen Klasse ansagt, weil so zwölf Kinder gleichzeitig sprechen und zwölf genau zuhören. Die Kontrolle übernimmt der Vergleich der Türme.",
+   "diff": "Alle sagen an, bauen nach und vergleichen. Basis hat drei Steine, nur aufeinander und nebeneinander, und darf jeden Satz noch einmal hören. Erweitert hat fünf Steine mit zwei roten in verschiedener Größe und darf „vor“ und „hinter“ nutzen. Die Zusatztüte bekommt, wer zweimal einen gleichen Turm erreicht hat.",
+   "schwierig": "Ein Kind zeigt doch über den Ordner: Die Regel „Hände an den eigenen Turm“ wird wiederholt. Das Baukind baut schon vor dem Ende des Satzes: Es legt die Hände auf den Tisch, bis der Bauchef „jetzt“ sagt. „Neben“, „vor“ und „hinter“ werden verwechselt: Das Paar stellt sich die Wörter mit dem eigenen Körper neben dem Stuhl noch einmal vor."
+  }
+ },
+ "blaetter": []
+}

@@ -100,8 +100,13 @@
     "kinder": "Überlegen still.\nMalen ihre Idee in die Luft.\nErzählen, etwa „Die Sonne schläft“ oder „Sie ist auf der anderen Seite“.\nSchauen die Tafelbilder an.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
       "typ": "frei",
-      "name": "Tafel"
+      "name": "Tafel und Kreide"
      }
     ],
     "kommentar": "Die Ideen der Kinder stehen sichtbar da und werden nicht bewertet. So gibt es am Ende etwas, woran die Kinder ihr neues Wissen messen."
@@ -122,23 +127,43 @@
      1,
      2
     ],
-    "lehrer": "Verdunkelt den Raum, stellt die Lampe in die Mitte: „Das ist die Sonne. Schaut nie hinein.“\nMacht vor: Der Punkt auf dem Bauch ist Thüringen. Bauch zur Lampe ist Mittag, Rücken zur Lampe ist Nacht.\nBildet zwei Hälften mit je 12 Kindern. Hälfte 1 stellt sich mit Armabstand im Kreis um die Lampe, Hälfte 2 sitzt außen, jedes Kind schaut auf ein Partnerkind.\nSagt an: „Start mit dem Rücken zur Lampe. Dreht euch ganz langsam nach links. Bleibt, wenn ich klatsche.“ Stoppt bei jedem Viertel und fragt: „Wo siehst du die Sonne? Welche Zeit ist es bei deinem Punkt?“\nLässt zweimal ganz drehen, dann tauschen die Hälften. Beim zweiten Mal rufen die Zuschauer die Tageszeit.",
+    "lehrer": "Verdunkelt den Raum, stellt die Lampe in die Mitte: „Das ist die Sonne. Schaut nie hinein.“\nMacht vor: Der Punkt auf dem Bauch ist Thüringen. Bauch zur Lampe ist Mittag, Rücken zur Lampe ist Nacht.\nBildet zwei Hälften mit je 12 Kindern. Hälfte 1 stellt sich mit Armabstand im Kreis um die Lampe, Hälfte 2 sitzt außen, jedes Kind schaut auf ein Partnerkind.\nSagt an: „Start mit dem Rücken zur Lampe. Dreht euch ganz langsam nach links. Bleibt, wenn ich klatsche.“ Stoppt bei jedem Viertel und fragt: „Wo siehst du die Sonne? Welche Zeit ist es bei deinem Punkt?“\nLässt zweimal ganz drehen, dann tauschen die Hälften.",
     "kinder": "Heften sich den Klebepunkt auf den Bauch.\nDrehen sich auf der Stelle nach links und halten beim Klatschen an.\nNennen, was sie sehen: Morgen „links kommt das Licht“, Mittag „vor mir“, Abend „rechts geht es weg“, Nacht „kein Licht“.\nSpielen dazu eine Tätigkeit: sich strecken, essen, Zähne putzen, schlafen.\nPartnerkinder prüfen und helfen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Lampe ohne Schirm, 24 Klebepunkte, je 12 Sätze Tageszeitkarten"
+      "name": "1 Lampe mit LED-Birne ohne Schirm, 24 Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tageszeitkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Partnerkarte Rücken an Rücken"
      }
     ],
     "kommentar": "Im eigenen Körper wird sichtbar: Die Lampe bleibt stehen, ich drehe mich, und doch sieht es so aus, als käme und ginge das Licht. Die Zuschauer haben mit dem Partner eine klare Aufgabe.",
     "auftrag": [
      "17 Minuten, je Hälfte etwa 7",
      "Dreht euch als Erde und zeigt die Tageszeit.",
-     "Erst Hälfte 1, Hälfte 2 beobachtet einen Partner, dann Tausch",
-     "Vormachen, Bildkarten",
+     "Erst Hälfte 1, Hälfte 2 beobachtet ein Partnerkind, dann Tausch",
+     "Vormachen, Tageszeitkarten",
      "Fertig, wenn du zweimal ganz gedreht und alle vier Zeiten gezeigt hast.",
      "Dein Partnerkind sagt, ob Zeit und Stellung passen.",
      "Körperspiel vor der Lampe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Halten die vier Tageszeitkarten und heben beim Klatschen die passende hoch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bilden mit der Partnerkarte zu zweit eine Erde, Rücken an Rücken, und rufen beide ihre Tageszeit."
+     }
     ]
    },
    {
@@ -162,7 +187,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Bälle mit Klebepunkt, 6 weiße Blätter, Lampe, Taschenlampe"
+      "name": "6 helle Bälle mit Klebepunkt, 6 weiße Blätter, 1 Taschenlampe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ideenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der Ball hebt die eigene Drehung auf ein kleines Modell. Dass das Modell zwischen drehender Erde und laufender Sonne nicht entscheiden kann, wird offen gesagt, statt den Versuch als Beweis auszugeben.",
@@ -174,6 +209,16 @@
      "Fertig, wenn jede Person den Punkt einmal ins Licht und in den Schatten gedreht hat.",
      "Sagt einander: Wo ist beim Punkt jetzt Nacht?",
      "Ball, Punkt und Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen die Ideenkarte „Wolke“ oder „Drehen“ neben den Ball, probieren sie aus und zeigen dabei, ob der Punkt dunkel wird."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beantworten zusätzlich: „Die Erde läuft in einem Jahr einmal um die Sonne. Dreht sie sich dabei nur einmal um sich selbst?“"
+     }
     ]
    },
    {
@@ -197,14 +242,24 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Globus, Lampe, Tafelbilder, drei Smileys"
+      "name": "1 Globus, Lampe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Smileys"
      }
     ],
     "kommentar": "Die Eingangsfrage wird mit demselben Wortlaut wieder gestellt. So merken die Kinder selbst, was sich an ihrer Antwort geändert hat."
    }
   ],
-  "material": "1 Lampe ohne Schirm mit heller LED-Birne, sicher auf einem Tisch in der Mitte (Kabel festgeklebt); Raum zum Verdunkeln; freie Fläche für einen Kreis mit 12 Kindern (etwa 5 mal 5 m)\n24 gut sichtbare Klebepunkte für die Bäuche, 6 helle Bälle mit je 1 Punkt, 6 weiße Blätter, 1 Taschenlampe, 1 Globus\n12 Sätze Tageszeitkarten (A6), je 4 Bilder mit Wort: „Morgen“ (aufstehen, strecken), „Mittag“ (essen), „Abend“ (Zähne putzen), „Nacht“ (schlafen)\nJe 6 Bildkarten „Wolke“ und „Drehen“ (Basis)\nPartnerkarte (Erweitert), 6 Stück: „Stellt euch Rücken an Rücken. Ihr seid eine Erde. Einer ruft seine Zeit, der andere ruft seine.“\n3 große Smileys (kann ich, fast, noch nicht), Tafel und Kreide",
-  "notizen": "Didaktischer Schwerpunkt\n– Tag und Nacht entstehen, weil sich die Erde dreht. Die Sonne wandert dabei nicht um uns herum.\n– Mond, Jahreszeiten und Planeten sind andere Stunden.\nSo geht das Körpermodell\n– Bauch ist Thüringen, Kopf zeigt nach oben. Start: Rücken zur Lampe (Nacht). Nach links drehen.\n– Viertel 1: Die Lampe taucht links auf (Morgen). Viertel 2: Lampe vorn (Mittag). Viertel 3: Lampe rechts (Abend). Viertel 4: wieder Rücken (Nacht).\n– Eine ganze Drehung ist ein Tag mit Nacht: Die Erde braucht 24 Stunden.\nRücken an Rücken (Erweitert)\n– Bauch des einen hat Mittag, Bauch des anderen Nacht; Morgen gegenüber Abend. Beide drehen in kleinen Schritten gemeinsam nach links (für jedes Kind ist es sein Links).\nTafelbild\n– Frage: Wo ist die Sonne, wenn du schläfst?\n– Ideenbilder der Kinder, später mit Haken oder Strich\n– Satz: Die Erde dreht sich. Auf der Seite zur Sonne ist Tag, auf der anderen Nacht.\nDifferenzierung\n– Basis: Tageszeitkarten in der Hand, die passende hochhalten, Bildkarten Wolke und Drehen.\n– Erweitert: Partnerkarte, Frage nach der anderen Erdseite. Im Ball-Versuch: „In einem Jahr läuft die Erde einmal um die Sonne. Dreht sie sich dabei oft oder nur einmal?“ (Oft, jeden Tag einmal, etwa 365-mal.)\n– Alle drehen sich, prüfen am Ball und sagen ihren Satz.\nSicherheit\n– Nie in die Sonne schauen, auch nicht mit Fernglas; nicht in die Lampe schauen.\n– Lampe wird heiß, niemand fasst sie an; Kabel festkleben, Weg frei halten.\n– Langsam drehen. Wem schwindlig wird, der setzt sich.\nWenn die Zeit knapp wird\n– Jede Hälfte dreht nur einmal. Idee 1 (Wolken) nur im Gespräch klären.",
+  "material": "1 Lampe mit LED-Birne ohne Schirm auf einem Tisch, Verlängerungskabel, Verdunkelung, Fläche für einen Kreis mit 12 Kindern\n24 gut sichtbare Klebepunkte, 6 helle Bälle mit je 1 Punkt, 6 weiße Blätter, 1 Taschenlampe, 1 Globus",
+  "notizen": "Plan B\n– Raum nicht dunkel oder zu klein: nur 6 Kinder spielen die Erde, die anderen rufen die Tageszeit, dann Wechsel.\n– Zeit knapp: Jede Hälfte dreht nur einmal, die Wolken-Idee wird nur besprochen.\nErwartete Ergebnisse\n– Start mit dem Rücken zur Lampe ist Nacht, nach links: Morgen, Mittag, Abend, Nacht. Wolken machen keine Nacht, Drehen schon.\n– Zur Zusatzfrage: Die Erde dreht sich oft, jeden Tag einmal, etwa 365-mal.\nSicherheit\n– Nie in die Sonne schauen, auch nicht mit Fernglas, und nicht in die Lampe.\n– Lampe wird heiß, Kabel festkleben. Langsam drehen, wem schwindlig wird, der setzt sich.\nOrganisation\n– Partnerkinder vorher einteilen. Rücken an Rücken dreht jedes Kind nach seinem eigenen Links.",
   "sachanalyse": "Tag und Nacht\n– Die Erde dreht sich in 24 Stunden einmal um ihre Achse [[dlrerm]]\n– Auf der Seite zur Sonne ist Tag, auf der abgewandten Seite Nacht [[dlrerm]]\n– Die Erde dreht sich von Westen nach Osten [[esajah]]\nFrühere und heutige Vorstellung\n– Lange glaubte man, die Erde stehe in der Mitte und die Sonne drehe sich um sie [[dlrmis 3]]\n– Seit Kopernikus und Galilei steht die Sonne im Mittelpunkt des Weltbildes [[dlrmis 3]]\nVorstellungen der Kinder\n– Manche meinen, die Sonne verschwinde hinter einem Hügel, oder Wolken oder der Mond verdeckten sie [[schubert18 142]]\n– In einer britischen Studie glaubten 9- bis 12-Jährige am häufigsten, die Erde laufe in einem Tag um die Sonne [[schubert18 142]]\n– Die Vorstellungen zur Gestalt der Erde reichen von der flachen Scheibe bis zur Kugel [[schubert18 140]]\nEinordnung\n– Die Sonne ist ein Stern [[hdaso]]",
   "lernvoraussetzungen": "Die Kinder kennen die Abfolge von Morgen, Mittag, Abend und Nacht aus ihrem Alltag. Links und rechts am eigenen Körper unterscheiden sie meist sicher, die Erde kennen sie als Kugel von Globus oder Bildern.",
   "lv": {
@@ -250,15 +305,15 @@
    ],
    "kons": [
     {
-     "t": "Tageszeitkarten und zwei Ideenkarten als Stütze",
+     "t": "Tageszeitkarten und Ideenkarten als Stütze",
      "art": "diff"
     },
     {
-     "t": "Rücken-an-Rücken-Karte und Frage zum Jahr für schnelle Kinder",
+     "t": "Partnerkarte und Frage zum Jahr für schnelle Kinder",
      "art": "diff"
     },
     {
-     "t": "Morgen, Mittag, Abend, Nacht, drehen mit Bild an der Tafel",
+     "t": "Morgen, Mittag, Abend, Nacht und drehen mit Bild an der Tafel",
      "art": "sprache"
     },
     {
@@ -273,7 +328,161 @@
    "Der Schüler kann als Erdkugel vor der Lampe in der richtigen Reihenfolge Morgen, Mittag, Abend und Nacht darstellen.",
    "Der Schüler kann am Körpermodell mit eigenen Worten erklären, warum es Tag und Nacht wird.",
    "Der Schüler kann mit Ball, Klebepunkt und Lampe anhand der Beobachtung zwei Ideen zur Entstehung der Nacht prüfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Bei uns ist es Mittag",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Gibt jedem Paar einen Ball mit Punkt, die Lampe bleibt an.\nSagt: „Ein Kind ruft eine Tageszeit. Das andere dreht den Ball, bis der Punkt passt. Dann sagt ihr: Welche Zeit ist gerade auf der anderen Seite?“",
+   "kinder": "Rufen Morgen, Mittag, Abend oder Nacht.\nDrehen den Ball und zeigen auf die andere Seite: „Dort ist jetzt Nacht.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Ball mit Punkt, Lampe"
+    }
+   ],
+   "kommentar": "Jetzt steuern die Kinder das Modell vom Ergebnis her und denken die Gegenseite mit. Das lohnt sich, wenn die Ideen früh geprüft sind."
+  },
+  "vorher": [
+   {
+    "t": "Freie Fläche für einen Kreis mit 12 Kindern planen (etwa 5 mal 5 m), sonst Aula oder Turnhalle reservieren",
+    "tage": 7
+   },
+   {
+    "t": "Modell im verdunkelten Raum selbst testen: Das Licht muss auf dem Bauch gut zu sehen sein",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Lampe in die Mitte stellen, Kabel festkleben, 6 Bälle mit je einem Punkt bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tageszeitkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Morgen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 46h48'/><path d='M18 46a14 14 0 0 1 28 0'/><path d='M32 22v-10M32 12l-4 5M32 12l4 5M14 32l6 4M50 32l-6 4'/></svg>"
+     },
+     {
+      "v": "Mittag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='30' r='11'/><path d='M32 8v7M32 45v7M10 30h7M47 30h7M17 15l5 5M42 40l5 5M17 45l5-5M42 20l5-5'/></svg>"
+     },
+     {
+      "v": "Abend",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 46h48'/><path d='M18 46a14 14 0 0 1 28 0'/><path d='M32 10v12M32 22l-4-5M32 22l4-5M14 32l6 4M50 32l-6 4'/></svg>"
+     },
+     {
+      "v": "Nacht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 8a24 24 0 1 0 14 40a20 20 0 0 1-14-40Z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ideenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wolke",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 46a11 11 0 0 1 0-22a15 15 0 0 1 28-3a12.5 12.5 0 0 1 0 25Z'/></svg>"
+     },
+     {
+      "v": "Drehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='13'/><path d='M8 34a24 24 0 0 1 40-20M48 14v-10M48 14h-10M56 30a24 24 0 0 1-40 20M16 50v10M16 50h10'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Partnerkarte Rücken an Rücken",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Stellt euch Rücken an Rücken. Ihr seid eine Erde. Dreht euch zusammen. Jeder ruft seine Tageszeit.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wo ist die Sonne, wenn du schläfst?\n\n(Ideenbilder der Kinder: hinter dem Berg, hinter Wolken, hinter dem Mond, sie läuft um die Erde, die Erde dreht sich)\n\nPrüfen: Haken oder Strich\n\nDie Erde dreht sich.\nAuf der Seite zur Sonne ist Tag, auf der anderen Nacht."
+   },
+   {
+    "id": "k5",
+    "name": "Smileys",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "kann ich",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "fast",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "noch nicht",
+      "r": "",
+      "bild": "zeichen:schlecht"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Tag und Nacht zeigen, dass das, was wir am Himmel sehen, durch unsere eigene Bewegung entstehen kann. An diesem Beispiel lernen die Kinder, zwischen dem Anschein und der Erklärung zu unterscheiden, was auch für Sonnenauf- und untergang gilt.",
+   "gegenwart": "Schlafengehen und Aufstehen richten sich nach Hell und Dunkel, im Winter gehen die Kinder im Dunkeln los. Sie sagen „Die Sonne geht auf“ und „Die Sonne geht unter“, ohne sich zu fragen, wo die Sonne dabei bleibt.",
+   "zukunft": "Die Drehung der Erde ist die Voraussetzung für Uhrzeit und Zeitzonen und später für die Jahreszeiten, die zusätzlich die geneigte Achse brauchen. Das Prüfen einer Idee am Modell wird im Sachunterricht immer wieder verlangt.",
+   "struktur": "Eine Lichtquelle, eine Kugel und eine Drehung genügen: Die Hälfte zur Sonne ist hell, die andere dunkel, und durch die Drehung wandert jeder Ort durch beide. Darum ist gleichzeitig auf der einen Seite Tag und auf der anderen Nacht.",
+   "zugang": "Die Frage nach der Sonne in der Nacht trifft die eigene Erfahrung und lässt viele Antworten zu. Im Spiel wird der eigene Körper zur Erde. Das Licht auf dem Bauch macht Tag und Nacht spürbar, ohne dass man etwas lesen muss.",
+   "reduktion": "Ausgewählt ist nur die Drehung um die eigene Achse. Neigung, Umlauf um die Sonne und Jahreszeiten bleiben weg. Der Körper dreht sich aufrecht um eine senkrechte Achse, die wirkliche ist geneigt. Für die Frage nach Tag und Nacht ist das ohne Folgen. Das Modell kann nicht entscheiden, ob Erde oder Sonne sich bewegt, und das wird offen gesagt.",
+   "bildung": "Die Kinder erfahren, dass man sich selbst bewegen kann und es doch so aussieht, als bewege sich etwas anderes. Sie erleben, dass viele Ideen erlaubt sind und dass man sie prüft, statt sie zu verspotten.",
+   "lernaufgabe": "„Ihr seid die Erde. Dreht euch so, dass bei euch erst Morgen, dann Mittag, Abend und Nacht ist, und findet heraus, wo die Sonne in der Nacht bleibt.“ Die Aufgabe lässt sich nur durch Drehen lösen und führt von selbst auf die Antwort, dass die Sonne stehen bleibt.",
+   "methodik": "Die Ideen werden zuerst gesammelt und bleiben stehen, damit am Ende jedes Kind vergleichen kann. Das Körpermodell kommt vor dem Ball, weil man die Drehung am eigenen Körper erlebt, bevor man sie von außen sieht. Die halbe Klasse spielt, die andere beobachtet ein Partnerkind, so hat niemand bloß zu warten.",
+   "diff": "Alle drehen sich, prüfen am Ball und antworten auf die Eingangsfrage. Basis hat Tageszeit- und Ideenkarten in der Hand. Erweitert spielt Rücken an Rücken die zwei Erdseiten und denkt an das Jahr. Entschieden wird beim ersten Drehen: Wer die Zeiten sicher ruft, bekommt die Partnerkarte.",
+   "schwierig": "Kinder drehen sich in verschiedene Richtungen: an einer Wand ein Zeichen „links“ setzen und noch einmal beginnen. Ein Kind sagt, die Sonne gehe schlafen: am Ball zeigen, dass auf der anderen Seite gerade Tag ist. Jemand hält Drehen und Umlauf für dasselbe: beides nacheinander mit dem Ball zeigen.",
+   "momente": "Beim Anhalten zeigt sich, ob die genannte Zeit zur Stellung passt. Beim Ball wird sichtbar, ob ein Kind den Punkt selbst ins Dunkle dreht. In der Reflexion ist zu hören, ob die Antwort „weg von der Sonne gedreht“ lautet oder die alte Idee wiederkehrt."
+  }
  },
  "blaetter": []
 }

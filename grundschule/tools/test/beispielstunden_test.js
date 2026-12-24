@@ -41,6 +41,13 @@ function docxText(b) {
         if (p.titel !== b.titel || p.dauer !== b.dauer || p.phasen.length !== b.plan.phasen.length || p.ziele.length !== b.plan.ziele.length) f.push("Angaben unvollständig");
         if (p.phasen.reduce((a, y) => a + y.min, 0) !== b.dauer) f.push("Zeiten passen nicht");
         if (r.n !== b.blaetter.length) f.push(`${r.n} statt ${b.blaetter.length} Blätter`);
+        for (const k of ["vorher", "karten"]) if ((p[k] || []).length !== (b.plan[k] || []).length) f.push(`${k}: ${(p[k] || []).length} statt ${(b.plan[k] || []).length}`);
+        const kid = new Set((p.karten || []).map(y => y.id)), tot = p.phasen.flatMap(y => y.medien || []).filter(m => m.typ === "karten" && !kid.has(m.ref)); if (tot.length) f.push("Karten im Verlauf fehlen: " + tot.map(m => m.name));
+        b.plan.phasen.forEach((y, i) => { if ((y.teile || []).length !== (p.phasen[i]?.teile || []).length) f.push("Gruppen fehlen in: " + y.phase); if ((y.auftrag || []).filter(Boolean).length !== (p.phasen[i]?.auftrag || []).filter(Boolean).length) f.push("Arbeitsauftrag fehlt in: " + y.phase); });
+        if (b.plan.reserve && (p.reserve?.phase !== b.plan.reserve.phase || p.reserve?.min !== b.plan.reserve.min || p.reserve?.lehrer !== b.plan.reserve.lehrer)) f.push("Didaktische Reserve unvollständig");
+        for (const [k, y] of Object.entries(b.plan.dida || {})) if (p.dida?.[k] !== y) f.push("Didaktische Überlegung fehlt: " + k);
+        for (const k of ["notizen", "material", "ziel"]) if (b.plan[k] && !p[k]) f.push(k + " leer");
+        if (!p.spalten?.kommentar) f.push("Kommentarspalte ausgeblendet");
         if (r.fehlt.length) f.push("Blatt im Verlauf fehlt: " + r.fehlt);
         if (/\[\[/.test(JSON.stringify({ ...p, belege: 0 }).replace(/:\[\[/g, ""))) f.push("Quellenmarke in der Planung");
         if (/\[\[|undefined|\[object/.test(x)) f.push("Entwurf: " + x.match(/.{0,40}(\[\[|undefined|\[object).{0,40}/)[0]);
@@ -49,7 +56,7 @@ function docxText(b) {
         const sa = b.plan.sachanalyse.split("\n").filter(y => /^–/.test(y)).map(y => y.replace(/^–\s*/, "").replace(/\s*\[\[.*/, "").replace(/\*/g, "").slice(0, 45)); for (const y of sa) if (!x.includes(y)) f.push("Sachanalyse fehlt im Entwurf: " + y);
         if (!/Literatur|Quellen/.test(x)) f.push("Literaturverzeichnis fehlt");
         f.push(...skript);
-      } catch (e) { f.push(String(e).split("\n")[0]); }
+      } catch (e) { f.push(String(e.stack || e).split("\n").slice(0, 3).join(" ")); }
       f.length ? schlecht.push(`${t}: ${f.slice(0, 4).join(" · ")}`) : gut++;
     }
   }));

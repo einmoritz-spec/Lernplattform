@@ -1,0 +1,714 @@
+{
+ "thema": "schulgarten/gartenjahr-klima",
+ "titel": "Eiskalt erwischt: Wer darf vor der Kalten Sophie ins Beet?",
+ "kurz": "Die Kinder prüfen im Gefrierfach, wie Kälte auf fünf Blätter wirkt, rechnen bis zur Kalten Sophie und schreiben Pflanzschilder.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Wirkung von Kälte auf Gartenpflanzen untersuchen und daraus Pflanzzeitpunkte ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Experimente zur Pflanzenentwicklung (z. B. Wachstumsbedingungen) durchführen und protokollieren sowie aus ihren Erkenntnissen gärtnerische Maßnahmen ableiten und umsetzen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welche Pflanzen Kälte vertragen und wann sie ins Beet dürfen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Versuch für fünf Pflanzenblätter",
+     "mass": "mit einem Grund",
+     "inhalt": "eine Vermutung zur Wirkung der Kälte",
+     "op": "notieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen und mit dem Satzanfang „Ich glaube, weil …“",
+     "erw": "mit einer Begründung aus eigener Gartenerfahrung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit zwei gleich bestückten Dosen",
+     "mass": "fair und genau",
+     "inhalt": "die Wirkung der Kälte auf Blätter",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „wie vorher“ oder „matschig“",
+     "erw": "mit der Erklärung, wozu die zweite Dose da ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Maikalender mit den Eisheiligen",
+     "mass": "richtig",
+     "inhalt": "die Tage vom 20. April bis zur Kalten Sophie",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Abzählen am Kalenderstreifen",
+     "erw": "durch Rechnen in zwei Schritten und zusätzlich für Mamertus"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf den Pflanzschildern",
+     "mass": "mit dem Versuchsergebnis",
+     "inhalt": "den Termin zum Auspflanzen",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Schildern „sofort raus“ und „erst ab Mitte Mai“",
+     "erw": "mit den Grenzen des Versuchs und der Lage des Gartens"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Raus damit?",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt eine Tomatenpflanze auf den Tisch: „Sie ist groß und die Sonne scheint. Heute ist der 20. April. Pflanzen wir sie ins Beet?“\nGibt eine Minute allein, eine Minute zu zweit.\nLässt mit dem Daumen abstimmen und hält Gründe an der Tafel fest.\nFragt: „Wie könnten wir herausfinden, was Kälte mit Blättern macht, ohne eine ganze Pflanze zu opfern?“",
+    "kinder": "Überlegen, sprechen mit dem Partnerkind und stimmen ab.\nNennen Gründe: „Es ist warm.“, „Nachts kann es kalt werden.“\nSchlagen vor: „Ein Blatt in den Kühlschrank legen.“, „Ins Gefrierfach.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Tomatenpflanze im Topf"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Frage hat eine echte Folge für den Schulgarten. Der Vorschlag mit dem Gefrierfach kommt möglichst von den Kindern."
+   },
+   {
+    "phase": "Versuch ansetzen: zweimal fünf Blätter",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt die fünf Pflanzen: Basilikum, Tomate, Bohne, Thymian, Salbei. Fragt: „Wie wird der Vergleich gerecht?“\nGibt jeder Gruppe zwei Dosen mit Papier, „Kalt“ und „Zimmer“.\nLässt vor dem Einlegen die Vermutung im Forscherbogen ankreuzen.\nSammelt die sechs Kalt-Dosen ein und stellt sie ins Gefrierfach. Notiert die Uhrzeit an der Tafel.",
+    "kinder": "Schlagen vor: „Von jeder Pflanze zwei Blätter, nur eins wird kalt.“\nPflücken oder nehmen je Pflanze zwei ähnlich große Blätter.\nLegen sie einzeln nebeneinander, beschriften die Dosen mit der Gruppennummer und schließen beide.\nKreuzen ihre Vermutung an und schreiben einen Grund.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 flache Dosen, 2 Blatt Papier; Basilikum, Tomate, Bohne, Thymian, Salbei"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Beide Dosen sind zu, beide Blattreihen gleich. Nur die Kälte unterscheidet sich.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt je Pflanze ein Blatt in die Kalt-Dose und eins in die Zimmer-Dose.",
+     "In der Vierergruppe mit Rollen",
+     "Rollenkarten, Forscherbogen, Tabelle",
+     "Fertig, wenn beide Dosen zu sind und alle angekreuzt haben.",
+     "Material-Chef zählt fünf Blätter je Dose",
+     "Versuch mit Blättern ansetzen"
+    ],
+    "teile": [
+     {
+      "n": "Material-Chef",
+      "t": "Holt von jeder Pflanze zwei ähnlich große Blätter und zählt nach."
+     },
+     {
+      "n": "Leger",
+      "t": "Legt die Blätter in beide Dosen nebeneinander, nicht übereinander."
+     },
+     {
+      "n": "Schreiber",
+      "t": "Beschriftet beide Dosen mit Gruppe und „Kalt“ oder „Zimmer“."
+     },
+     {
+      "n": "Zeitwächter",
+      "t": "Achtet auf die zwölf Minuten und bringt die Kalt-Dose nach vorn."
+     }
+    ]
+   },
+   {
+    "phase": "Warten lohnt sich: die Eisheiligen",
+    "min": 18,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erzählen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erzählt: „Viele Gärtnerinnen und Gärtner schauen im Mai auf fünf Namenstage. Man nennt sie die Eisheiligen. Ein Merksatz heißt: Pflanze nie vor der Kalten Sophie.“\nZeigt den Kalender: 20. April.\nLässt im Forscherbogen Nummer 2 rechnen und zu zweit vergleichen.\nFragt: „Heißt das, an diesem Tag friert es sicher?“ und klärt: Der Merksatz ist eine Vorsichtsregel.",
+    "kinder": "Lesen die Namen und Tage im Forscherbogen.\nZählen oder rechnen: 10 Tage im April und 15 Tage im Mai sind 25 Tage.\nVergleichen den Rechenweg mit dem Partnerkind.\nVermuten: „Es kann noch kalt werden, muss aber nicht.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Kalenderblätter April und Mai, groß"
+     }
+    ],
+    "kommentar": "Die Wartezeit im Gefrierfach wird zur Lernzeit. Das Rechnen über die Monatsgrenze macht greifbar, wie lange die Tomate noch warten muss.",
+    "auftrag": [
+     "12 Minuten",
+     "Rechne, wie viele Tage es bis zur Kalten Sophie sind.",
+     "Allein, dann zu zweit",
+     "Kalenderblätter an der Tafel",
+     "Fertig, wenn Rechnung und Antwort dastehen.",
+     "Mit dem Partnerkind vergleichen",
+     "Forscherbogen Nummer 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt mit dem Finger auf dem Kalenderblatt vom 21. April bis zum 15. Mai."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet in zwei Schritten, auch bis Mamertus, und erklärt, warum im Mittelgebirge oft später gepflanzt wird."
+     }
+    ]
+   },
+   {
+    "phase": "Auftauen und vergleichen",
+    "min": 19,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Holt die Kalt-Dosen heraus, stoppt 5 Minuten zum Auftauen.\nSagt: „Legt jedes kalte Blatt neben sein Zimmer-Blatt. Seht auf die Farbe. Fasst vorsichtig an: fest oder matschig?“\nSammelt die Ergebnisse an der Tafel als Strichliste je Pflanze.\nFragt, wenn Gruppen verschieden urteilen: „Woran kann das liegen?“",
+    "kinder": "Öffnen beide Dosen und ordnen Blattpaare.\nSehen, fühlen und beschreiben: „Dunkel“, „weich“, „wie vorher“.\nTragen in die Tabelle ein und vergleichen mit ihrer Vermutung.\nMelden ihr Ergebnis je Pflanze.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Kalt-Dosen, Küchenpapier, Lupen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der direkte Vergleich mit dem Zimmer-Blatt verhindert, dass jede Veränderung der Kälte zugeschrieben wird.",
+    "auftrag": [
+     "12 Minuten",
+     "Vergleicht jedes kalte Blatt mit seinem Zimmer-Blatt.",
+     "In der Vierergruppe, reihum eine Pflanze",
+     "Lupe, Wörter an der Tafel: wie vorher, dunkel, weich, matschig",
+     "Fertig, wenn alle fünf Zeilen ausgefüllt sind.",
+     "Vergleich mit der Nachbargruppe",
+     "Forscherbogen, Tabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vergleicht zuerst Basilikum und Thymian, Ergebnis mit den zwei Wörtern „wie vorher“ oder „matschig“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beschreibt alle fünf Paare genau und erklärt am Ende, warum die Zimmer-Dose nötig war."
+     }
+    ]
+   },
+   {
+    "phase": "Pflanzschilder und Frostplan",
+    "min": 20,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt je Gruppe fünf Holzschilder.\nSagt: „Schreibt auf jedes Schild die Pflanze und: sofort raus oder erst ab Mitte Mai. Begründet mit eurem Versuch.“\nFragt danach: „Der Wetterbericht meldet Frost. Die Tomaten stehen schon draußen. Was tun?“\nLässt drei Gruppen je ein Schild vorstellen.",
+    "kinder": "Verteilen die fünf Schilder und beschriften sie.\nFüllen Nummer 3 und 4 aus.\nSchlagen vor: „Töpfe ins Haus holen.“, „Zudecken.“\nBegründen: „Basilikum erst ab Mitte Mai, weil das kalte Blatt matschig war.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 5 Holzschilder, 1 wasserfester Stift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schildmuster"
+     }
+    ],
+    "kommentar": "Die Schilder wandern ins Beet. So bleibt das Ergebnis des Versuchs eine Gartenmaßnahme.",
+    "auftrag": [
+     "14 Minuten",
+     "Schreibt fünf Pflanzschilder und einen Frostplan.",
+     "In der Vierergruppe, jedes Kind mindestens ein Schild",
+     "Versuchsergebnis, Merksatz an der Tafel",
+     "Fertig, wenn fünf Schilder und Nummer 3 und 4 fertig sind.",
+     "Die Nachbargruppe prüft: Passt jedes Schild zum Ergebnis?",
+     "Pflanzschilder"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt die Schilder für Basilikum und Thymian nach dem Muster an der Tafel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet Nummer 5 und 6: Was zeigt der Versuch nicht, und was ändert die Lage des Gartens?"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Und die Tomate?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Kommt zur Tomatenpflanze zurück: „Raus damit? Entscheidet noch einmal.“\nFragt: „Was hat eure Meinung geändert oder bestärkt?“\nFragt: „Das Gefrierfach ist viel kälter als ein leichter Nachtfrost. Was wissen wir also sicher und was nicht?“\nLässt auf der Zielscheibe einschätzen: „Ich kann begründen, wann etwas ins Beet darf.“",
+    "kinder": "Stimmen erneut ab und begründen.\nSagen: „Kälte kann die Blätter kaputt machen.“, „Wie viel Kälte sie genau aushalten, haben wir nicht geprüft.“\nSetzen einen Klebepunkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tomatenpflanze, Zielscheibe an der Tafel, 24 Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Die zweite Abstimmung macht den Lernweg sichtbar. Die ehrliche Grenze des Versuchs gehört zum Forschen."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 2 flache Dosen mit Deckel, 2 Blatt Papier, 2 Lupen, 5 Holzschilder, 1 wasserfester Stift, Küchenpapier\nPflanzen: je 1 bis 2 Töpfe Basilikum, Tomate, Bohne; Thymian und Salbei aus dem Garten (von jeder Art mindestens 12 Blätter)\nGefrierfach mit Platz für 6 Dosen, Kalenderblätter April und Mai, 24 Klebepunkte",
+  "notizen": "Plan B\n– Zeit knapp: Nummer 5 und 6 entfallen, je Gruppe zwei Schilder.\n– Kein deutlicher Unterschied: Gefrierdauer nennen, Blätter noch einmal 10 Minuten kalt stellen und später vergleichen.\nErwartete Ergebnisse\n– Basilikum, Tomate und Bohne sind nach dem Auftauen dunkel oder matschig, Thymian und Salbei sehen eher wie vorher aus. Weicht es ab: aufschreiben, was zu sehen ist, und im Gartenbuch nachschlagen.\n– Der Versuch zeigt die Wirkung starker Kälte, nicht die Grenze.\nSicherheit\n– Blätter von Tomate und Bohne nicht in den Mund. Danach Hände waschen.\n– Das Gefrierfach öffnet nur die Lehrkraft. Versuchsblätter kommen nicht zurück in die Küche.\nOrganisation\n– Rollen mit den Karten verteilen. Frühe Gruppen zeichnen ein Blattpaar unter der Lupe.",
+  "sachanalyse": "Eisheilige und Frost\n– Die Eisheiligen liegen vom 11. bis 15. Mai: Mamertus, Pankratius, Servatius, Bonifatius und Kalte Sophie [[lkbm 6.1]]\n– Gewächse, die keinen Frost vertragen, werden erst ab Mitte Mai gesät oder ins Freie gepflanzt [[lkbm 6.1]]\n– Auch Anfang Juni kann es noch einmal kalt werden, das heißt Schafskälte [[lkbm 6.1]]\nOrt und Wetter\n– Kalender für den Garten gelten oft für warme Gegenden. Im Mittelgebirge kann das Gartenjahr bis zu vier Wochen später beginnen [[lkb 185]]\n– Phänologische Jahreszeiten setzen im Gebirge später ein als im Flachland [[lkb 147]]\nGartenarbeit\n– Tomaten werden im März im Zimmer vorgezogen [[lkbm 6.1]]\n– Ausgepflanzt werden Tomaten, Zucchini und Paprika in der zweiten Maihälfte [[lkb 186–188]]\n– Im Oktober holt man frostempfindliche Kräuter und Kübelpflanzen ins Haus [[lkbm 6.1]]",
+  "lernvoraussetzungen": "Die Kinder haben schon gesät oder gepflanzt, können eine einfache Tabelle ausfüllen und im Zahlenraum bis 100 rechnen. Rollen in der Gruppe sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Vermutung äußern und begründen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Kalender lesen und über die Monatsgrenze zählen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe eine Rolle übernehmen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn es am Tag warm ist, kann die Tomate ins Beet."
+    },
+    {
+     "t": "Tomaten darf man schon im April ins Freie pflanzen.",
+     "b": [
+      "lkbm",
+      "6.1"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Weniger Blattpaare und Wortvorgaben für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Grenzen des Versuchs und Höhenlage für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter frostempfindlich, matschig, Eisheilige klären und anschreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Pflanzen rechtzeitig anziehen oder besorgen",
+     "art": "material"
+    },
+    {
+     "t": "Vergleichsdose selbst von den Kindern vorschlagen lassen",
+     "art": "methode"
+    },
+    {
+     "t": "Gefrierfach reservieren und Auftauzeit einplanen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor dem Versuch für fünf Pflanzenblätter mit einem Grund eine Vermutung zur Wirkung der Kälte notieren.",
+   "Die Schülerinnen und Schüler können mit zwei gleich bestückten Dosen fair und genau die Wirkung der Kälte auf Blätter untersuchen.",
+   "Die Schülerinnen und Schüler können am Maikalender mit den Eisheiligen richtig die Tage vom 20. April bis zur Kalten Sophie berechnen.",
+   "Die Schülerinnen und Schüler können auf den Pflanzschildern mit dem Versuchsergebnis den Termin zum Auspflanzen begründen."
+  ],
+  "vorher": [
+   {
+    "t": "Buschbohnen in Töpfe säen, damit genug Blätter da sind",
+    "tage": 28
+   },
+   {
+    "t": "Tomatenpflanzen und einen Topf Basilikum besorgen, Thymian und Salbei im Garten ansehen",
+    "tage": 7
+   },
+   {
+    "t": "Probelauf: je ein Blatt 20 Minuten ins Gefrierfach und 5 Minuten auftauen. Basilikum, Tomate und Bohne müssen deutlich anders aussehen, Thymian und Salbei deutlich besser. Sonst die Dauer kürzen.",
+    "tage": 3
+   },
+   {
+    "t": "Gefrierfach für 6 Dosen freiräumen, Forscherbogen kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Uhrzeit für das Herausnehmen notieren, Dosen und Schilder auf Tabletts stellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten Forscherteam",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Material-Chef: holt und zählt die Blätter",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Leger: legt die Blätter in beide Dosen",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Schreiber: beschriftet die Dosen",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Zeitwächter: achtet auf die Zeit und bringt die Kalt-Dose",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wer verträgt Kälte?\nPflanze | wie vorher | matschig\nBasilikum | Tomate | Bohne | Thymian | Salbei\n\nMerksatz: Frostempfindliche Pflanzen kommen erst nach der Kalten Sophie (15. Mai) ins Beet.\n\nSchildmuster: Basilikum: erst ab Mitte Mai"
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen zum Forscherbogen",
+    "art": "text",
+    "text": "Nummer 2: 10 Tage im April und 15 Tage im Mai = 25 Tage (bis Mamertus: 21 Tage)\nNummer 3: sofort raus Thymian, Salbei. Erst ab Mitte Mai Basilikum, Tomate, Bohne (mit dem eigenen Ergebnis vergleichen).\nNummer 4: Töpfe ins Haus holen, Beetpflanzen mit Vlies oder Eimer abdecken.\nNummer 5: Das Gefrierfach ist viel kälter als ein leichter Nachtfrost. Geprüft wurden nur Blätter, keine ganzen Pflanzen.\nNummer 6: Im höher gelegenen Garten länger warten und auf Wetter und Baumblüte achten."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Frostalarm im Juni",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Rollenspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Erzählt: „Es ist Anfang Juni. Die Schafskälte kommt, und der Wetterbericht meldet für eine Nacht Frost. Im Beet stehen Tomaten, Basilikum und Thymian.“\nGibt jeder Gruppe drei Minuten: „Was rettet ihr zuerst? Womit? Was lasst ihr stehen und warum?“\nLässt zwei Gruppen als Gartenteam ihren Plan spielen.",
+   "kinder": "Ordnen die Pflanzen nach ihren Versuchsergebnissen.\nSagen: „Zuerst Basilikum in den Topf und ins Haus, die Tomaten mit Vlies abdecken, Thymian bleibt stehen.“\nBegründen mit dem Blatt aus der Kalt-Dose.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die ausgewerteten Forscherbögen"
+    }
+   ],
+   "kommentar": "Die Kinder merken, dass auch nach der Kalten Sophie nicht alles sicher ist, und nutzen ihr Ergebnis für eine Rangfolge. Lohnt sich, wenn die Schilder fertig sind."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder erleben im April warme Tage und wollen sofort pflanzen. Vielleicht haben sie schon erlebt, dass Balkonpflanzen nach einer kalten Nacht schlapp herunterhingen, ohne den Grund zu kennen.",
+   "zukunft": "Frostempfindlichkeit bestimmt jeden Pflanzplan, den die Kinder später erstellen. Der Vergleich mit einer Probe im Zimmer und das ehrliche Benennen von Grenzen gehören zu allen weiteren Experimenten.",
+   "struktur": "Ob eine Pflanze draußen überlebt, hängt von ihrer Art und von der tiefsten Temperatur ab, nicht von der Wärme am Tag. Die Eisheiligen sind eine Vorsichtsregel aus Erfahrung, die Lage des Gartens verschiebt den sicheren Zeitpunkt.",
+   "exemplar": "Fünf Blätter stehen für kälteempfindliche und kälteharte Gartenpflanzen. An ihnen lässt sich zeigen, wie man aus einem Modellversuch eine Regel für das Beet ableitet und wo diese Ableitung endet.",
+   "zugang": "Die große Tomate bei Sonne wirkt pflanzbereit, der Kalender sagt April. Diesen Widerspruch klären die Kinder mit Blättern, die vor ihren Augen ins Gefrierfach gehen und verändert zurückkommen.",
+   "bildung": "Die Kinder erfahren, dass Lebewesen unterschiedlich robust sind und dass Gärtnern Geduld und Vorsicht verlangt. Sie erleben, dass ein eigener Versuch eine Entscheidung tragen kann, die sie auf Schildern ins Beet tragen.",
+   "reduktion": "Kälte wird nur als Gefrierfach gegen Zimmer untersucht, ohne Temperaturen zu messen. Das Gefrierfach ist viel kälter als ein Nachtfrost, deshalb wird die Grenze offen benannt. Die Zellvorgänge beim Erfrieren bleiben weg.",
+   "lernaufgabe": "„Prüft, was Kälte mit fünf Blättern macht, und schreibt Pflanzschilder: Was darf sofort raus, was erst nach der Kalten Sophie?“ Die Kinder müssen ihr Versuchsergebnis in eine Gartenregel übersetzen und begründen.",
+   "methodik": "Die Dosen kommen früh ins Gefrierfach, damit die Wartezeit für die Eisheiligen genutzt wird und nichts stillsteht. Je ein Zwillingsblatt im Zimmer hält den Vergleich fair. Rollen verteilen die Handgriffe auf alle vier, die Schilder machen am Ende jeden schreiben.",
+   "diff": "Alle setzen an, vergleichen und schreiben ein Schild. Basis vergleicht zuerst zwei Blattpaare, nutzt zwei Wörter und zählt Tage am Kalender. Erweitert rechnet bis Mamertus und beurteilt Grenzen und Höhenlage. Die Lehrkraft gibt den Kalenderstreifen, wenn ein Kind über die Monatsgrenze nicht weiterkommt.",
+   "schwierig": "Kinder halten jedes Zimmerblatt für verändert, weil es welkt: beide Blätter nebeneinander anfassen lassen. Beim Rechnen wird der 20. April mitgezählt: am Kalender vom 21. an zählen. Aus dem Versuch folgt für sie „alles erfriert bei Frost“: das Gefrierfach und eine Mainacht vergleichen lassen.",
+   "momente": "Beim Ansetzen: Begründet das Kind, warum ein Blatt im Zimmer bleibt? Beim Vergleichen: Beschreibt es, was es sieht und fühlt, oder wiederholt es seine Vermutung? Beim Schild: Stützt es den Termin auf das eigene Ergebnis?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen Frost",
+   "s": {
+    "titel": "Forscherbogen: Wer verträgt Kälte?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Tabelle:** Kreuze vor dem Versuch an, was du vermutest. Trage später ein, was du siehst.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Blatt von",
+       "Ich vermute: hält Kälte aus",
+       "Ich vermute: nimmt Schaden",
+       "Nach der Kälte",
+       "Im Zimmer"
+      ],
+      [
+       "Basilikum",
+       "○",
+       "○",
+       "",
+       ""
+      ],
+      [
+       "Tomate",
+       "○",
+       "○",
+       "",
+       ""
+      ],
+      [
+       "Bohne",
+       "○",
+       "○",
+       "",
+       ""
+      ],
+      [
+       "Thymian",
+       "○",
+       "○",
+       "",
+       ""
+      ],
+      [
+       "Salbei",
+       "○",
+       "○",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 5,
+     "kopf": true,
+     "zh": 12,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Mein Grund: Ich glaube das, weil …",
+     "loesung": "Beispiel: Ich glaube das, weil Thymian auch draußen wächst.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "11. Mai",
+       "12. Mai",
+       "13. Mai",
+       "14. Mai",
+       "15. Mai"
+      ],
+      [
+       "Mamertus",
+       "Pankratius",
+       "Servatius",
+       "Bonifatius",
+       "Kalte Sophie"
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": true,
+     "zh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Heute ist der 20. April. Der April hat 30 Tage. Wie viele Tage sind es bis zur Kalten Sophie am 15. Mai? Rechne.",
+     "loesung": "10 Tage im April + 15 Tage im Mai = 25 Tage",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Welche Pflanzen dürfen sofort raus, welche erst ab Mitte Mai?",
+     "loesung": "Sofort raus: Thymian, Salbei. Erst ab Mitte Mai: Basilikum, Tomate, Bohne.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Es wird Frost gemeldet. Die jungen Tomaten stehen schon draußen. Was tust du?",
+     "loesung": "Zum Beispiel: Töpfe ins Haus holen. Pflanzen im Beet mit Vlies oder einem Eimer abdecken.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was zeigt unser Versuch nicht? Denke an die Kälte im Gefrierfach und an eine echte Nacht im Mai.",
+     "loesung": "Das Gefrierfach ist viel kälter als ein leichter Nachtfrost. Wir wissen nicht, ab welcher Kälte die Blätter Schaden nehmen. Wir haben nur Blätter geprüft, keine ganzen Pflanzen.",
+     "niveau": 3,
+     "z": 5,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Unser Garten liegt höher und kühler als ein Garten im warmen Tal. Was heißt das für das Pflanzen?",
+     "loesung": "Im kühleren Garten wartet man eher länger und schaut auf das Wetter und auf Zeichen wie die Baumblüte.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "So gut kann ich begründen, wann etwas ins Beet darf:",
+     "art": "smileys",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

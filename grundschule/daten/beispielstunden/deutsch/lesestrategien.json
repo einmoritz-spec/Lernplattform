@@ -49,13 +49,13 @@
     "diff": {
      "an": true,
      "basis": "mit dem Satzanfang „Ich vermute, im Text geht es um …“",
-     "erw": "mit einer zweiten Vermutung zu den nächsten Abschnitten"
+     "erw": "mit einer Vermutung dazu, was in den späteren Abschnitten stehen könnte"
     }
    },
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "beim Lesen in der Gruppe mit Hilfe der Strategiekarte",
+     "bed": "beim Lesen in der Gruppe mit Hilfe der Rollenkarte",
      "mass": "sachgerecht",
      "inhalt": "die eigene Aufgabe",
      "op": "ausführen"
@@ -68,7 +68,7 @@
     "kb": "Sprechen",
     "diff": {
      "an": true,
-     "basis": "mit den Satzanfängen auf der Karte und einem Partnerkind an der Seite",
+     "basis": "mit den Satzanfängen auf der Rollenkarte und einem Partnerkind an der Seite",
      "erw": "mit eigenen Nachfragen an die anderen Kinder"
     }
    },
@@ -108,7 +108,7 @@
     "diff": {
      "an": true,
      "basis": "mit den Fragen mit einem Stern",
-     "erw": "mit der Frage mit drei Sternen und einer eigenen Frage"
+     "erw": "mit den Fragen mit drei Sternen und einer eigenen Frage"
     }
    },
    {
@@ -127,8 +127,8 @@
     "kb": "Sprechen",
     "diff": {
      "an": true,
-     "basis": "mit dem Zeigen auf die Strategiekarte",
-     "erw": "mit einem Beispiel, wann die Strategie auch zu Hause hilft"
+     "basis": "mit dem Zeigen auf die Rollenkarte und einem Wort",
+     "erw": "mit einem Beispiel, wann die Strategie bei einem anderen Text hilft"
     }
    }
   ],
@@ -148,20 +148,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Schreibt nur die Überschrift an die Tafel: Das Wasser ist immer unterwegs. Wartet.\nFragt: „Wo ist Wasser unterwegs, was wisst ihr schon?“\nLässt erst allein denken, dann zu zweit sprechen, dann Vermutungen sammeln: „Worum wird es im Text gehen? Warum meint ihr das?“\nSchreibt die Vermutungen auf eine Seite der Tafel, sie bleiben bis zum Ende stehen.",
-    "kinder": "Nennen Regen, Flüsse, Meer, Wolken.\nFormulieren Vermutungen: „Ich vermute, es geht darum, wohin der Regen geht, weil die Überschrift unterwegs heißt.“",
+    "lehrer": "Schreibt nur die Überschrift an die Tafel: Der Weg des Wassers. Wartet.\nFragt: „Wo ist Wasser unterwegs? Was wisst ihr schon?“\nLässt erst allein denken, dann zu zweit sprechen, dann Vermutungen sammeln: „Worum wird es im Text gehen? Warum meint ihr das?“\nSchreibt die Vermutungen auf eine Seite der Tafel. Sie bleiben bis zum Ende stehen.",
+    "kinder": "Nennen Regen, Flüsse, Meer, Wolken.\nDenken allein, sprechen zu zweit.\nFormulieren Vermutungen: „Ich vermute, es geht darum, wohin der Regen geht, weil in der Überschrift Weg steht.“",
     "medien": [
      {
       "typ": "frei",
       "name": "Tafel mit der Überschrift"
      }
     ],
-    "kommentar": "Vorwissen wird aktiviert, bevor gelesen wird. Die Vermutungen geben dem Lesen ein Ziel [[lsb 11]].",
+    "kommentar": "Vorwissen wird wach, bevor gelesen wird. Jede Vermutung gibt dem Lesen eine Frage, die der Text beantworten oder widerlegen kann.",
     "kommentarAp": "Niemand muss das Richtige wissen. Jede Vermutung mit Begründung zählt."
    },
    {
     "phase": "Verstehensphase 1: Ich denke laut",
-    "min": 18,
+    "min": 15,
     "soz": [
      "kl"
     ],
@@ -174,25 +174,31 @@
      2,
      3
     ],
-    "lehrer": "Teilt den Text aus. Liest den ersten Abschnitt vor und denkt laut: „Ich vermute, gleich steht hier, was die Sonne macht.“\nZeigt alle vier Aufgaben nacheinander mit den Karten: eine Frage stellen, ein Wort klären (verdunstet), in einem Satz zusammenfassen, den nächsten Abschnitt vorhersagen.\nLässt Kinder nach jeder Aufgabe nachmachen.\nKlärt höchstens fünf Wörter: verdunstet, Wasserdampf, Tröpfchen, versickert, Grundwasser.",
-    "kinder": "Lesen leise mit und hören zu.\nBenennen, was die Lehrkraft gemacht hat: „Sie hat gefragt. Sie hat ein Wort erklärt.“\nProbieren je eine Aufgabe am ersten Abschnitt aus.",
+    "lehrer": "Teilt das Textblatt aus: „Deckt mit einem Blatt alles unter Abschnitt 1 ab.“\nKündigt das Ziel an: „Ich zeige euch, was gute Leser im Kopf tun.“\nLiest Abschnitt 1 vor und führt die vier Rollenkarten nacheinander laut vor: vorhersagen („Gleich steht hier wohl, was die Sonne macht.“), eine Frage stellen („Wohin steigt der Wasserdampf?“), ein Wort klären (verdunstet), in einem Satz zusammenfassen.\nFragt nach jeder Aufgabe: „Was habe ich gerade getan?“ und lässt ein Kind sie nachmachen.\nErklärt an der Tafel nur fünf Wörter: verdunstet, Wasserdampf, kondensiert, versickert, Grundwasser.",
+    "kinder": "Decken den Rest des Textes ab und lesen leise mit.\nBenennen, was die Lehrkraft gemacht hat: „Sie hat gefragt. Sie hat ein Wort erklärt.“\nProbieren je eine Aufgabe am ersten Abschnitt aus.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      },
      {
       "typ": "thema",
       "ref": "deutsch/lesestrategien?abschnitt=ideen",
-      "name": "Lesepilot mit lautem Denken aus dem Thema"
+      "name": "Ideen zum Thema: lautes Denken"
      }
     ],
-    "kommentar": "Die Lehrkraft zeigt das unsichtbare Denken sichtbar vor. So wissen die Kinder, was jede Strategie bedeutet, bevor sie allein damit arbeiten [[lsb 12]].",
-    "kommentarAp": "Die Lehrkraft gesteht auch eigene Unklarheiten ein. Das macht Nachfragen erlaubt."
+    "kommentar": "Die Lehrkraft macht das unsichtbare Denken hörbar. So wissen die Kinder, was jede Karte verlangt, bevor sie allein damit arbeiten.",
+    "kommentarAp": "Die Lehrkraft gibt auch eigene Unklarheiten zu. Das macht Nachfragen erlaubt."
    },
    {
     "phase": "Verstehensphase 2: Die Lese-Crew",
@@ -208,8 +214,8 @@
      2,
      3
     ],
-    "lehrer": "Verteilt die Strategiekarten und die Protokolle, bestimmt eine Gruppenleitung und erklärt: Nach jedem Abschnitt wandern die Karten einen Platz weiter.\nGeht von Gruppe zu Gruppe, hört zu und gibt Hilfen: „Fasse es in einem Satz. Was ist wichtig, was nebensächlich?“\nSchreibt für unsichere Kinder je zwei Schlüsselwörter an: Abschnitt 2 Wasserdampf, Wolke; Abschnitt 3 Regen, Schnee; Abschnitt 4 Grundwasser, Meer.\nStellt den Timer auf 8 Minuten je Abschnitt und sagt: „Beim letzten Abschnitt sagt ihr voraus, wie der Weg des Wassers weitergeht.“",
-    "kinder": "Lesen die Abschnitte 2 bis 4 reihum.\nJede Person übernimmt eine Aufgabe: vorhersagen, fragen, klären, zusammenfassen. Sie tauschen nach jedem Abschnitt.\nSchreiben je Abschnitt Schlüsselwörter und einen Satz ins Protokoll.",
+    "lehrer": "Bildet sechs Vierergruppen, gibt jeder die Rollenkarten und das Protokoll und bestimmt ein Kind für die Leitungskarte.\nErklärt die Runde je Abschnitt: vorhersagen, aufdecken, still lesen, fragen, klären, zusammenfassen und aufschreiben. Danach wandern die vier Rollenkarten einen Platz weiter.\nStellt den Timer auf 8 Minuten je Abschnitt.\nGeht von Gruppe zu Gruppe und fragt: „Was ist hier wichtig, was ist nur ein Beispiel?“\nSchreibt für unsichere Gruppen je zwei Schlüsselwörter an: Abschnitt 2 Wasserdampf, Tröpfchen; Abschnitt 3 Regen, Schnee; Abschnitt 4 Grundwasser, Meer.",
+    "kinder": "Sagen voraus, was im nächsten Abschnitt stehen könnte, decken ihn auf und lesen still.\nStellen eine Frage, klären ein Wort und fassen in einem Satz zusammen.\nSchreiben je Abschnitt Schlüsselwörter und den Satz ins Protokoll.\nGeben die Rollenkarten weiter.",
     "medien": [
      {
       "typ": "blatt",
@@ -217,11 +223,12 @@
      },
      {
       "typ": "blatt",
-      "ref": "b2"
+      "ref": "b3"
      },
      {
-      "typ": "blatt",
-      "ref": "b3"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
      },
      {
       "typ": "werkz",
@@ -234,20 +241,30 @@
       "name": "Gruppen bilden"
      }
     ],
-    "kommentar": "Feste Aufgaben und Reihenfolge sorgen dafür, dass jedes Kind aktiv ist. In jedem Abschnitt kommen alle vier Strategien vor, und jedes Kind übt bei drei Abschnitten drei davon selbst [[lsb 44, 45]].",
-    "kommentarAp": "Jede Person hat eine klare Aufgabe, deshalb muss niemand um Gehör kämpfen. Die Gruppenleitung achtet auf Reihenfolge und Ruhe.",
+    "kommentar": "Feste Aufgaben und eine feste Reihenfolge sorgen dafür, dass jedes Kind handelt. Über drei Abschnitte übt jedes drei der vier Strategien selbst.",
+    "kommentarAp": "Jede Person hat eine klare Aufgabe, deshalb muss niemand um Gehör kämpfen.",
     "auftrag": [
      "28 Minuten",
-     "Lest die Abschnitte 2 bis 4 und erfüllt die Aufgaben auf euren Karten.",
-     "In der Vierergruppe, Karten wandern weiter",
-     "Satzanfänge auf der Karte, Gruppenleitung",
+     "Lest die Abschnitte 2 bis 4 und erfüllt die Aufgabe auf eurer Karte.",
+     "In der Vierergruppe, die Karten wandern weiter",
+     "Satzanfänge auf der Karte, Leitungskarte, Schlüsselwörter an der Tafel",
      "Fertig, wenn zu drei Abschnitten ein Satz im Protokoll steht.",
      "Die Gruppe prüft, ob alle mit den Sätzen zufrieden sind.",
-     "Text, Strategiekarten und Protokoll"
+     "Text, Rollenkarten und Protokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest im Tandem mit einem Kind der Gruppe und nimmt die zwei Schlüsselwörter von der Tafel zum Zusammenfassen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählt die Schlüsselwörter selbst, fragt bei den anderen nach und baut in den Satz ein „weil“ ein."
+     }
     ]
    },
    {
-    "phase": "Bewegungspause",
+    "phase": "Bewegungspause: Wassertheater",
     "min": 5,
     "soz": [
      "kl"
@@ -256,16 +273,18 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
-    "lehrer": "Spricht vor: „Sonne wärmt“ (Arme hoch), „Wasser steigt“ (strecken), „Regen fällt“ (Finger trommeln).",
-    "kinder": "Machen die Bewegungen zum Wasserkreislauf mit.",
+    "tz": [
+     3
+    ],
+    "lehrer": "Spricht die vier Stationen des Weges vor und macht mit: „Sonne wärmt“ (Arme zum Kreis), „Dampf steigt“ (strecken), „Wolke schwebt“ (wiegen), „Regen fällt“ (Finger trommeln).\nLässt beim zweiten Mal die Kinder ansagen, was als Nächstes kommt.",
+    "kinder": "Bewegen sich zum Weg des Wassers.\nSagen die nächste Station an.",
     "medien": [],
-    "kommentar": "Die Bewegung wiederholt den Text in Körpersprache und lockert nach der Gruppenarbeit.",
+    "kommentar": "Die Reihenfolge des Textes wird mit dem Körper wiederholt. Das gibt allen ein Gerüst für die Frage nach dem Kreislauf.",
     "kommentarAp": "Alle machen mit, auch wer beim Lesen noch unsicher war."
    },
    {
     "phase": "Anschlussphase: Fragen am Text",
-    "min": 19,
+    "min": 22,
     "soz": [
      "ea",
      "pa"
@@ -279,28 +298,47 @@
      3,
      4
     ],
-    "lehrer": "Erklärt: „Antwortet allein und schreibt bei jeder Antwort die Zeile dazu, wo ihr sie gefunden habt.“\nZeigt, wie eine Zeilennummer notiert wird.\nPrüft die Stellen: Frage 1 in Zeile 3 und 4, Frage 2 in Zeile 5 und 6, Frage 3 in Zeile 8, Frage 4 in Zeile 3, Frage 5 in Zeile 9, Frage 6 in Zeile 11 und 12, Frage 7 in Zeile 9.\nBegleitet Kinder, die Zeit brauchen, liest gemeinsam den passenden Abschnitt und fragt: „In welcher Zeile steht es?“",
-    "kinder": "Beantworten die Fragen und notieren die Zeile.\nVergleichen mit dem Partnerkind und zeigen die Stelle im Text.\nSchnelle Kinder lösen die Frage mit drei Sternen und stellen eine eigene Frage.",
+    "lehrer": "Teilt das Fragenblatt aus: „Antwortet allein und schreibt zu jeder Antwort die Zeile, in der ihr sie gefunden habt.“\nZeigt an Frage 1, wie man eine Zeile sucht und notiert.\nBegleitet Kinder, die Zeit brauchen, und fragt: „In welchem Abschnitt suchst du? Welches Wort aus der Frage steht dort?“\nRuft nach 14 Minuten zum Vergleichen mit dem Partnerkind auf.\nKlärt zum Schluss Frage 7 mit zwei Antworten aus der Klasse: „Welcher Satz im Text trägt deine Begründung?“",
+    "kinder": "Beantworten die Fragen und notieren die Zeile.\nVergleichen mit dem Partnerkind und zeigen die Stelle im Text.\nBegründen zu Frage 7: „Das Öl kann mit dem Regen versickern und ins Grundwasser gelangen.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen zum Fragenblatt"
      }
     ],
-    "kommentar": "Das Belegen am Text zwingt zum genauen Lesen und zeigt, ob eine Antwort wirklich aus dem Text stammt und nicht nur aus dem Vorwissen.",
+    "kommentar": "Das Belegen mit der Zeile zwingt zum Nachlesen. So zeigt sich, ob eine Antwort aus dem Text stammt oder nur aus dem Vorwissen.",
     "kommentarAp": "Die Sterne erlauben eine Wahl. Das Partnerkind hilft zuerst, bevor die Lehrkraft gerufen wird.",
     "auftrag": [
-     "19 Minuten",
+     "22 Minuten",
      "Beantworte die Fragen und schreibe die Zeile dazu.",
      "Zuerst allein, dann mit dem Partnerkind",
-     "Protokoll der Gruppe, Wortliste an der Tafel",
+     "Zeilennummern, Protokoll der Gruppe",
      "Fertig, wenn alle Fragen mit ein und zwei Sternen beantwortet sind.",
      "Vergleicht eure Zeilenangaben.",
-     "Fragenblatt zum Wasser"
+     "Textblatt und Fragenblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beantwortet die Fragen mit einem Stern, dann so viele mit zwei Sternen wie möglich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beginnt bei den Fragen mit zwei Sternen, löst die mit drei Sternen und stellt dem Partnerkind eine eigene Frage."
+     }
     ]
    },
    {
-    "phase": "Reflexion",
+    "phase": "Reflexion: Was hat geholfen?",
     "min": 10,
     "soz": [
      "kl"
@@ -308,32 +346,28 @@
     "ort": "Sitzkreis",
     "methoden": [
      "Kreisgespräch",
-     "Zielscheibe"
+     "Daumenprobe"
     ],
     "tz": [
      1,
      5
     ],
-    "lehrer": "Zeigt die Vermutungen vom Anfang und fragt: „Was stimmt, was müssen wir ändern?“\nFragt: „Welche Aufgabe hat euch beim Verstehen am meisten geholfen und warum?“\nLässt an der Zielscheibe markieren: „Ich habe verstanden, was ein Kreislauf ist.“\nKündigt an: „Beim nächsten Sachtext seid ihr wieder die Crew.“",
-    "kinder": "Vergleichen die Vermutungen mit dem Text.\nNennen eine Strategie und ein Beispiel: „Klären hat geholfen, weil ich verdunstet nicht kannte.“\nSetzen ihren Punkt auf der Zielscheibe.",
+    "lehrer": "Zeigt die Vermutungen vom Anfang und fragt: „Was stimmt, was müssen wir ändern?“\nFragt: „Welche Rollenkarte hat euch beim Verstehen am meisten geholfen? Warum?“\nBittet alle, die Augen zu schließen und mit dem Daumen zu zeigen: „Ich kann erklären, warum es Kreislauf heißt.“\nKündigt an: „Beim nächsten Sachtext seid ihr wieder die Lese-Crew.“",
+    "kinder": "Vergleichen die Vermutungen mit dem Text.\nNennen eine Strategie und ein Beispiel: „Klären hat geholfen, weil ich kondensiert nicht kannte.“\nZeigen mit geschlossenen Augen den Daumen.",
     "medien": [
      {
       "typ": "frei",
       "name": "Tafel mit den Vermutungen"
-     },
-     {
-      "typ": "frei",
-      "name": "Zielscheibe an der Tafel und Klebepunkte"
      }
     ],
-    "kommentar": "Die Kinder prüfen ihre Vermutungen und denken über den Nutzen der Strategien nach. Dieses Nachdenken gehört zum Lernen der Strategien [[lsb 11]].",
-    "kommentarAp": "Die Rückmeldung bleibt anonym durch Klebepunkte. Auch „noch nicht“ ist erlaubt."
+    "kommentar": "Die Kinder prüfen ihre Vermutungen und sprechen über den Nutzen der Strategien. Ohne diesen Blick zurück bleibt es eine Gruppenaufgabe und wird keine Strategie.",
+    "kommentarAp": "Die Daumen bei geschlossenen Augen schützen vor dem Vergleich. „Noch nicht“ ist erlaubt."
    }
   ],
-  "material": "Für jedes Kind: Fragenblatt „Das Wasser ist immer unterwegs“ (Text mit Fragen), Bleistift\nFür jede Gruppe: ein Satz Strategiekarten (ausgeschnitten), ein Gruppenprotokoll\nFür die Lehrkraft: Tafel für Vermutungen, Zielscheibe, Klebepunkte, Schlüsselwörter zu den Abschnitten 2 bis 4 für die Tafel\nAus dem Thema der App: Lesepilot mit lautem Denken (Unterrichtsideen)\nWerkzeuge der App: Timer, Gruppen bilden",
-  "notizen": "Didaktischer Schwerpunkt\n– Neu ist nicht der Inhalt, sondern das Vorgehen: Die vier Strategien werden einmal vorgemacht und dann sofort angewendet.\n– Den Lesefluss vorher prüfen: Wer noch sehr stockend liest, braucht zuerst Leseflüssigkeit [[lsb 5]].\n– Die Strategien in späteren Stunden wiederholen, etwa beim Sachunterricht.\n\nDifferenzierung\n– Basis: Lesetandem in der Gruppe, Satzanfänge auf den Karten, zwei Schlüsselwörter je Abschnitt vorgegeben, Fragen mit einem Stern.\n– Erweitert: eigene Fragen stellen, die Frage mit drei Sternen, die Gruppe leiten.\n– Sprache: Höchstens fünf Wörter vorab erklären, je Wort ein Bild oder eine Geste an die Tafel.\n\nWenn die Zeit knapp wird\n– Die Gruppe liest nur die Abschnitte 2 und 3, die Frage mit drei Sternen entfällt.",
-  "sachanalyse": "Strategien vor, während und nach dem Lesen\n– Lesestrategien sind mentale Werkzeuge, mit denen Verstehensleistungen vor, während und nach dem Lesen unterstützt werden [[lsb 11]]\n– Vor dem Lesen äußern Kinder anhand von Bild oder Überschrift erste Vermutungen [[lsb 11]]\n– Nach dem Lesen wird der Inhalt zusammengefasst, reflektiert und bewertet [[lsb 11]]\n– Strategien müssen systematisch erarbeitet und angewendet werden, auch ihr Nutzen wird reflektiert [[lsb 11]]\nReziprokes Lesen\n– Reziprokes Lesen ist eine kooperative Methode, die das Leseverständnis mit bestimmten Strategien fördert [[lsb 44]]\n– Die vier Strategien sind Vorhersagen, Fragen stellen, Unklarheiten klären und Zusammenfassen [[lsb 44, 45]]\n– Die Klasse erarbeitet die Strategien zuerst gemeinsam, dann arbeiten kleine Gruppen mit wandernden Rollenkärtchen [[lsb 44, 45]]\nVoraussetzungen und Sprache\n– Wer flüssig liest, profitiert von Lesestrategien, sonst sollte zuerst die Leseflüssigkeit gefördert werden [[lsb 5]]\n– Sind zu viele Wörter unbekannt, ist ein Text nur eingeschränkt zu verstehen, höchstens fünf Wörter werden schriftlich erklärt [[lsb 6]]\n– Lautes Denken der Lehrkraft zeigt, wie ein Text mit Strategien erschlossen wird [[lsb 12]]\n– Kinder mit Deutsch als Zweitsprache brauchen ausdrücklich vermittelte Strategien und Wortschatzarbeit [[hellm12 28–29]]",
-  "lernvoraussetzungen": "Die Kinder lesen altersgemäße Sachtexte weitgehend flüssig, können in Gruppen arbeiten und haben schon einmal Fragen zu Texten beantwortet. Die vier Strategien sind neu.",
+  "material": "Für jedes Kind: Textblatt, Fragenblatt, Bleistift, 1 leeres Blatt zum Abdecken\nFür jede Gruppe: 1 Protokoll, 1 Satz Rollenkarten\nFür die Lehrkraft: Tafel",
+  "notizen": "Plan B\n– Eine Gruppe kommt nicht in Gang: Die Lehrkraft übernimmt für Abschnitt 2 die Leitung und führt eine Rolle noch einmal vor.\n– Wird die Zeit knapp: Die Gruppe fasst Abschnitt 4 nur mündlich zusammen, Frage 8 entfällt.\nErwartetes Ergebnis\n– Ein Protokoll mit drei Sätzen je Gruppe, zum Beispiel „Wasserdampf kühlt oben ab und wird zu Tröpfchen, die wir als Wolke sehen.“\nOrganisation\n– 24 Kinder ergeben sechs Gruppen. Bei Fünfergruppen liest das fünfte Kind im Tandem mit.\n– Sehr stockende Leser brauchen zusätzlich Förderung der Leseflüssigkeit, das leistet diese Stunde nicht.",
+  "sachanalyse": "Strategien vor, während und nach dem Lesen\n– Lesestrategien sind mentale Werkzeuge, mit denen Verstehensleistungen vor, während und nach dem Lesen unterstützt werden [[lsb 11]]\n– Vor dem Lesen äußern Kinder anhand von Bild oder Überschrift erste Vermutungen [[lsb 11]]\n– Nach dem Lesen wird der Inhalt zusammengefasst, reflektiert und bewertet [[lsb 11]]\n– Strategien müssen systematisch erarbeitet und angewendet werden, auch ihr Nutzen wird reflektiert [[lsb 11]]\nReziprokes Lesen\n– Reziprokes Lesen ist eine kooperative Methode, die das Leseverständnis mit bestimmten Strategien fördert [[lsb 44]]\n– Die vier Strategien sind Vorhersagen, Fragen stellen, Unklarheiten klären und Zusammenfassen [[lsb 44, 45]]\n– Die Klasse erarbeitet die Strategien zuerst gemeinsam, dann arbeiten kleine Gruppen mit wandernden Rollenkärtchen [[lsb 44, 45]]\nVoraussetzungen und Sprache\n– Wer flüssig liest, profitiert von Lesestrategien, sonst sollte zuerst die Leseflüssigkeit gefördert werden [[lsb 5]]\n– Sind zu viele Wörter unbekannt, ist ein Text nur eingeschränkt zu verstehen, schriftlich sollten höchstens fünf Wörter erklärt werden [[lsb 6]]\n– Lautes Denken der Lehrkraft zeigt, wie ein Text mit Strategien erschlossen wird [[lsb 12]]\n– Kinder mit Deutsch als Zweitsprache brauchen ausdrücklich vermittelte Strategien und Wortschatzarbeit [[hellm12 28–29]]",
+  "lernvoraussetzungen": "Die Kinder lesen altersgemäße Sachtexte weitgehend flüssig, können in Gruppen arbeiten und haben schon Fragen zu Texten beantwortet. Die vier Strategien sind neu.",
   "lv": {
    "vw": [
     {
@@ -383,7 +417,7 @@
    ],
    "kons": [
     {
-     "t": "Strategiekarten mit Satzanfängen und feste Rollen",
+     "t": "Rollenkarten mit Satzanfängen und feste Reihenfolge",
      "art": "diff"
     },
     {
@@ -391,11 +425,11 @@
      "art": "diff"
     },
     {
-     "t": "Fünf schwierige Wörter vorab erklären",
+     "t": "Fünf schwierige Wörter an der Tafel erklären",
      "art": "sprache"
     },
     {
-     "t": "Gruppen vorher einteilen und Gruppenleitungen bestimmen",
+     "t": "Gruppen und Leitungskinder vorher festlegen",
      "art": "orga"
     }
    ],
@@ -404,56 +438,219 @@
   },
   "ziele": [
    "Die Schülerinnen und Schüler können anhand der Überschrift vor dem Lesen mit einer Begründung eine Vermutung zum Inhalt formulieren.",
-   "Die Schülerinnen und Schüler können beim Lesen in der Gruppe mit Hilfe der Strategiekarte sachgerecht die eigene Aufgabe ausführen.",
+   "Die Schülerinnen und Schüler können beim Lesen in der Gruppe mit Hilfe der Rollenkarte sachgerecht die eigene Aufgabe ausführen.",
    "Die Schülerinnen und Schüler können am Ende jedes Abschnitts in einem Satz das Wichtigste zusammenfassen.",
    "Die Schülerinnen und Schüler können beim Beantworten der Fragen zum Text mit Zeilenangabe die eigene Antwort belegen.",
    "Die Schülerinnen und Schüler können im Abschlussgespräch mit eigenen Worten benennen, welche Strategie ihnen beim Verstehen geholfen hat."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Kreislauf als Skizze",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Schreiben",
+    "Textarbeit"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Zeigt das freie Feld unten auf dem Textblatt: „Zeichnet den Weg des Wassers mit Pfeilen. Schreibt an jeden Pfeil ein Wort aus dem Text.“\nFragt an einem Pfeil: „Welche Zeile beweist das?“",
+   "kinder": "Zeichnen Meer, Wolke, Regen, Boden und Fluss.\nBeschriften die Pfeile, zum Beispiel „verdunstet“ oder „versickert“, und zeigen die Zeile.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Fragen früh beantwortet sind. Der Text wird in eine Skizze übertragen, dabei fällt auf, dass der Weg sich schließt. Das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten der Lese-Crew",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Vorhersagen: Ich vermute, im nächsten Abschnitt geht es um …, weil …",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Fragen: Meine Frage an euch ist: Warum …? Wie …? Was …?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Klären: Unklar ist mir … Ich glaube, es bedeutet …",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Zusammenfassen: Hier geht es darum, dass … Schreibe den Satz auf.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Leitung (dazu): Sage, wer dran ist. Gib die Karten weiter.",
+      "r": "",
+      "bild": "zeichen:kreis"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Der Weg des Wassers\n\nUnsere Vermutungen:\n\n\nFünf Wörter:\nverdunstet = wird zu Wasserdampf\nWasserdampf = Wasser als unsichtbares Gas\nkondensiert = wird wieder flüssig\nversickert = dringt in den Boden ein\nGrundwasser = Wasser tief im Boden"
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen zum Fragenblatt",
+    "art": "text",
+    "text": "1. Ein Teil verdunstet und wird zu Wasserdampf (Zeile 3 bis 4).\n2. Aus sehr vielen winzigen Wassertröpfchen (Zeile 7 bis 8).\n3. Schnee (Zeile 11 bis 12).\n4. Oben ist die Luft kühler und kann nicht so viel Wasserdampf halten (Zeile 5 bis 6).\n5. Sie sind so klein, dass sie schweben. Erst größere sind zu schwer (Zeile 7 und 10 bis 11).\n6. Der Weg beginnt immer wieder von vorn (Zeile 16 bis 17).\n7. Öl und Gift können mit dem Regen versickern und ins Grundwasser gelangen, aus dem Trinkwasser gewonnen wird (Zeile 13 bis 15).\n8. Eigene Frage, die der Text beantwortet."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Prüfen, wer noch sehr stockend liest, und diesen Kindern ein Tandemkind zuteilen",
+    "tage": 3
+   },
+   {
+    "t": "Textblatt, Fragenblatt, Protokolle kopieren und Rollenkarten sechsmal schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Vierergruppen und je ein Leitungskind festlegen, leere Blätter zum Abdecken bereitlegen",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Text vom Weg des Wassers steht für Sachtexte, die einen Ablauf in Schritten erklären, bei dem jeder Schritt den nächsten auslöst. Wer hier vorhersagt, fragt, klärt und zusammenfasst, hat ein Vorgehen, das bei Texten über den Weg der Milch oder die Entwicklung eines Frosches ebenso trägt.",
+   "gegenwart": "Kinder der vierten Klasse lesen Sachtexte im Sachunterricht, in Kinderzeitschriften und bei eigener Suche nach Antworten. Oft lesen sie bis zum Ende und merken erst bei einer Nachfrage, dass nur einzelne Wörter hängen geblieben sind. Genau an dieser Stelle setzen die vier Karten an.",
+   "zukunft": "In der weiterführenden Schule kommt ein großer Teil des neuen Wissens aus Texten, die ohne Begleitung gelesen werden. Die vier Fragen an einen Abschnitt werden dort zum stillen Selbstgespräch. Das Belegen mit der Zeile bereitet darauf vor, Aussagen mit Textstellen zu begründen.",
+   "struktur": "Die Strategien greifen ineinander: Die Vorhersage schafft eine Erwartung, die Frage und das Klären prüfen sie, die Zusammenfassung zeigt, ob etwas verstanden ist. Der Text selbst ist eine Kette von Ursache und Wirkung, von der Wärme der Sonne bis zum Rückfluss ins Meer. Wer ein Glied nicht geklärt hat, kann den Kreislauf nicht erklären.",
+   "zugang": "Die Überschrift allein an der Tafel macht neugierig, weil jedes Kind etwas über Wasser weiß und niemand weiß, welcher Weg gemeint ist. Das Abdecken des Textes macht aus dem Lesen ein Prüfen der eigenen Vorhersage. Die Karte in der Hand zeigt, was jetzt zu tun ist.",
+   "reduktion": "Der Text nennt Verdunsten, Kondensieren, Niederschlag und Versickern, aber keine Temperaturen, keine Verdunstung durch Pflanzen im Einzelnen und keine Entstehung von Hagel. „Unsichtbarer Wasserdampf“ und „sehr viele Tröpfchen sehen wir als Wolke“ sind vereinfacht und bleiben richtig. Neu ist in dieser Stunde das Vorgehen, der Inhalt soll nicht zur zweiten Hürde werden.",
+   "methodik": "Erst führt die Lehrkraft alle vier Strategien an einem Abschnitt vor, dann arbeitet die Gruppe am Rest. Eine Erklärung ohne Vorbild ließe die Kinder raten, was „klären“ verlangt. Vierergruppen mit wandernden Karten sind gewählt, damit keines nur zuhört, und die Fragen am Schluss werden allein beantwortet, damit sichtbar wird, was jedes Kind selbst verstanden hat.",
+   "diff": "Alle lesen denselben Text und übernehmen dieselben Rollen. Basis hat ein Tandemkind, zwei Schlüsselwörter je Abschnitt und beginnt bei den Fragen mit einem Stern. Erweitert wählt die Wörter selbst, fragt nach und löst die Fragen mit drei Sternen. Die Lehrkraft entscheidet in der ersten Gruppenrunde: Wer beim stillen Lesen deutlich länger braucht als die anderen, bekommt das Tandem.",
+   "schwierig": "Kinder lesen den ganzen Text voraus: das Abdeckblatt gemeinsam anlegen und erst nach der Vorhersage schieben. Die Zusammenfassung wird eine Abschrift: nach einem Satz ohne Blick in den Text fragen. „Wasserdampf“ wird mit der sichtbaren Wolke verwechselt: auf den Satz zeigen, in dem er unsichtbar heißt, und auf die Tröpfchen im nächsten Abschnitt."
+  }
  },
  "blaetter": [
   {
    "id": "b1",
-   "name": "Das Wasser ist immer unterwegs",
+   "name": "Textblatt: Der Weg des Wassers",
    "s": {
-    "titel": "Lese-Crew: Wasser",
+    "titel": "Der Weg des Wassers",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
-     "anw": "Lies den Text. Beantworte die Fragen und schreibe die Zeile dazu.",
-     "text": "wasser",
-     "niveaus": [
-      "1",
-      "2",
-      "3"
-     ],
-     "nummern": true,
-     "zeigeNiveau": true,
-     "zeilen": 3,
-     "titel": "Mein Text",
-     "eigenText": "",
-     "eigenFragen": "★ Wer …? = \n★★ Warum …? = \n★★★ Was meinst du …? =",
-     "typ": "lesetext"
+     "text": "**1** Das Wasser auf der Erde ist ständig unterwegs. Wenn die Sonne scheint, erwärmt sie das Wasser in Meeren, Seen und Flüssen. Auch auf dem Boden und auf Pflanzen liegt Wasser. Ein Teil davon verdunstet: Es wird zu unsichtbarem Wasserdampf und steigt mit der warmen Luft nach oben.\n**2** Hoch oben ist die Luft kühler. Sie kann dort nicht mehr so viel Wasserdampf halten. Deshalb wird ein Teil davon wieder flüssig, er kondensiert. Dabei entstehen winzige Wassertröpfchen. Sie sind so klein, dass sie in der Luft schweben. Sehr viele Tröpfchen zusammen sehen wir als Wolke. Der Wind treibt die Wolken oft weit über das Land.\n**3** In der Wolke stoßen Tröpfchen zusammen und werden größer. Irgendwann sind sie zu schwer zum Schweben. Dann fallen sie als Regen auf die Erde. Ist die Luft sehr kalt, entstehen in der Wolke kleine Eiskristalle. Sie fallen als Schnee.\n**4** Ein Teil des Regens versickert im Boden. Das Wasser dringt durch Erde, Sand und Kies, bis eine dichte Schicht es aufhält. Dort sammelt es sich als Grundwasser. Aus Grundwasser wird viel Trinkwasser gewonnen. Ein anderer Teil des Regens fließt in Bäche und Flüsse und schließlich wieder ins Meer. Weil der Weg immer wieder von vorn beginnt, spricht man vom Wasserkreislauf.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": true,
+     "typ": "text"
+    },
+    {
+     "anw": "Wenn noch Zeit ist: Zeichne hier den Weg des Wassers mit Pfeilen. Schreibe an jeden Pfeil ein Wort aus dem Text.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "z": 8,
+     "lin": "0",
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
     }
    ]
   },
   {
    "id": "b2",
-   "name": "Strategiekarten",
+   "name": "Fragenblatt",
    "s": {
-    "titel": "Strategiekarten",
+    "titel": "Fragen zum Weg des Wassers",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
-     "farbe": "beige",
-     "sp": 2,
-     "hoehe": 62,
-     "linien": false,
-     "text": "Vorhersagen: Ich vermute, im nächsten Abschnitt geht es um …\nFragen: Meine Frage an euch ist: Wer? Was? Wo? Warum? …\nKlären: Ein Wort oder Satz ist mir unklar: … Ich glaube, es bedeutet …\nZusammenfassen: In diesem Abschnitt geht es darum, dass …",
-     "typ": "reflexion"
+     "anw": "Was geschieht mit einem Teil des Wassers, wenn die Sonne es erwärmt? Zeile:",
+     "loesung": "Es verdunstet und wird zu Wasserdampf.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Woraus besteht eine Wolke? Zeile:",
+     "loesung": "Aus sehr vielen winzigen Wassertröpfchen.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was fällt aus der Wolke, wenn die Luft sehr kalt ist? Zeile:",
+     "loesung": "Schnee.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum entstehen die Tröpfchen erst hoch oben? Zeile:",
+     "loesung": "Dort ist die Luft kühler und kann nicht so viel Wasserdampf halten.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum fallen die Tröpfchen nicht sofort aus der Wolke? Zeile:",
+     "loesung": "Sie sind so klein, dass sie schweben. Erst größere sind zu schwer.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum heißt der Weg des Wassers Kreislauf? Zeile:",
+     "loesung": "Weil er immer wieder von vorn beginnt.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum darf man kein Öl und kein Gift auf den Boden kippen? Begründe mit dem Text. Zeile:",
+     "loesung": "Es kann versickern und ins Grundwasser gelangen, aus dem Trinkwasser gewonnen wird.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Stelle selbst eine Frage, die der Text beantwortet. Dein Partnerkind sucht die Zeile.",
+     "loesung": "Eigene Frage.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -462,8 +659,9 @@
    "name": "Gruppenprotokoll",
    "s": {
     "titel": "Protokoll der Lese-Crew",
-    "groesse": 13,
-    "lin": "4"
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -474,17 +672,17 @@
        "Unser Satz"
       ],
       [
-       "2 (Wolken)",
-       "[Wasserdampf, Wolke]",
-       "[Kühlt der Wasserdampf ab, entsteht eine Wolke.]"
+       "2",
+       "[Wasserdampf, Tröpfchen]",
+       "[Oben kühlt der Wasserdampf ab und wird zu Tröpfchen.]"
       ],
       [
-       "3 (Regen)",
+       "3",
        "[Regen, Schnee]",
-       "[Große Tröpfchen fallen als Regen oder Schnee.]"
+       "[Schwere Tröpfchen fallen als Regen.]"
       ],
       [
-       "4 (Wege)",
+       "4",
        "[Grundwasser, Meer]",
        "[Das Wasser versickert oder fließt ins Meer.]"
       ]
@@ -492,18 +690,18 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 26,
+     "zh": 46,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "anw": "Schreibe nach jedem Abschnitt auf.",
+     "anw": "Schreibt nach jedem Abschnitt auf.",
      "senk": "oben"
     },
     {
-     "anw": "Diese Aufgabe fiel uns leicht oder schwer, weil …",
-     "loesung": "Zum Beispiel: Zusammenfassen war schwer, weil viel Wichtiges im Abschnitt stand.",
+     "anw": "Am schwersten fiel uns diese Aufgabe, weil …",
+     "loesung": "Zum Beispiel: Zusammenfassen, weil viel im Abschnitt stand.",
      "niveau": 0,
      "z": 3,
      "lin": "",

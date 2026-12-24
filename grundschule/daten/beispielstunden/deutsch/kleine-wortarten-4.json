@@ -1,0 +1,535 @@
+{
+ "thema": "deutsch/kleine-wortarten",
+ "titel": "Erst waschen, dann schneiden: Obstspieße mit Plan",
+ "kurz": "Die Kinder ordnen vier Arbeitsschritte, machen nach den Ansagen ihres Partnerkinds Obstspieße und schreiben eine Anleitung für zu Hause.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine Folge von Handlungen ordnen und als kurze Anleitung aufschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "ihre Ideen ordnen"
+   }
+  },
+  "grobziel2": "Einem Partnerkind Arbeitsschritte in verständlicher Reihenfolge mündlich beschreiben",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "einfache Sachverhalte beschreiben"
+   }
+  },
+  "kinderziel": "Heute sage ich so der Reihe nach, dass jemand es nachmachen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Bildkarten",
+     "mass": "in sinnvoller Folge",
+     "inhalt": "die vier Arbeitsschritte und die Wörter „zuerst“, „dann“, „danach“ und „zum Schluss“",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten, unter die je eine Wortkarte gelegt wird",
+     "erw": "ohne Vorlage und mit einer Begründung zum ersten Schritt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zubereiten zu zweit",
+     "mass": "klar verständlich",
+     "inhalt": "dem Partnerkind den nächsten Schritt",
+     "op": "ansagen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang auf der Wortkarte",
+     "erw": "zusätzlich mit einem Satz mit „bevor“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für zu Hause",
+     "mass": "vollständig",
+     "inhalt": "eine Anleitung in vier Sätzen",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit je einem kurzen Satz aus Reihenfolgewort und Tunwort wie „Dann schneide ich.“",
+     "erw": "mit vier verschiedenen Satzanfängen und genauen Angaben zum Obst"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einer vertauschten Anleitung",
+     "mass": "begründet",
+     "inhalt": "die tauschbaren Reihenfolgewörter",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "durch lautes Vorlesen beider Fassungen",
+     "erw": "mit einer Erklärung, warum „zuerst“ nur am Anfang passt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Das verdrehte Rezept",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt Birne, Banane und Spieß und erzählt mit ernstem Gesicht: „Ich stecke die Banane auf. Ach nein, ich muss sie vorher schälen. Dann esse ich. Oh, die Birne habe ich noch nicht gewaschen!“\nSchweigt.\nFragt: „Was ist hier los? Was rätst du mir?“\nKlärt: Unsere vier Schritte heißen waschen, schneiden, aufspießen, aufräumen. Zum Schneiden gehört bei der Banane das Schälen.",
+    "kinder": "Lachen und protestieren: „Erst waschen!“, „Du kannst nicht vor dem Schälen aufspießen!“\nSagen die richtige Folge mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Birne, Banane, Spieß, Teller"
+     }
+    ],
+    "kommentar": "Das Durcheinander zeigt, wozu Reihenfolgewörter da sind: Wer zuhört, muss wissen, was wann kommt.",
+    "kommentarAp": "Die Kinder dürfen die Lehrkraft verbessern. Das weckt Lust, es selbst genauer zu machen."
+   },
+   {
+    "phase": "Erarbeitung: Bild und Wort in eine Reihe",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Paar vier Bildkarten und vier Wortkarten: „Legt die Bilder in eine Reihe. Schiebt vor jedes Bild ein Wort.“\nSchickt dabei Tischgruppe für Tischgruppe zum Händewaschen.\nFragt: „Kann man zuerst aufräumen?“",
+    "kinder": "Legen die Reihe und lesen sie laut: „Zuerst waschen, dann schneiden, danach aufspießen, zum Schluss aufräumen.“\nWaschen sich tischweise die Hände.\nBegründen: „Vorher gibt es noch nichts aufzuräumen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten der Schritte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wörter für die Reihenfolge"
+     }
+    ],
+    "kommentar": "Erst ordnen, dann handeln: Die gelegte Reihe ist beim Kochen die Gedächtnisstütze.",
+    "kommentarAp": "Die Wartezeit am Waschbecken wird mit Legen gefüllt. Beide Kinder haben Karten in der Hand.",
+    "auftrag": [
+     "8 Minuten",
+     "Ordnet die Bilder und legt vor jedes ein Wort.",
+     "Zu zweit",
+     "Bilder, Partnerkind",
+     "Fertig, wenn ihr die Reihe zweimal vorlesen könnt.",
+     "Das Nachbarpaar liest mit.",
+     "Kartenreihe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Bilder und schiebt die Wortkarten davor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt zuerst nur die Bilder, sagt die Sätze mit eigenen Reihenfolgewörtern und prüft dann mit den Karten."
+     }
+    ]
+   },
+   {
+    "phase": "Übung: Ein Kind sagt, ein Kind macht",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erklärt die Regel: „Du darfst erst etwas tun, wenn dein Partnerkind den Satz gesagt hat. Nach jedem Satz tauscht ihr.“\nMacht mit einem Kind vor. Zeigt das Schneiden mit Krallengriff und bei der Traube den Längsschnitt und erinnert: „Die Spießspitze zeigt zum Teller.“\nHört zu und fragt: „Welches Wort kommt jetzt?“",
+    "kinder": "A sagt: „Zuerst wäschst du die Trauben.“ B tut es. B sagt: „Zuerst wäschst du die Birne.“ A tut es.\nEbenso: „Dann schneidest du …“ (die Banane wird vorher geschält, die Trauben werden längs halbiert), „Danach spießt du …“, „Zum Schluss räumst du … auf.“\nJedes Kind steckt seinen eigenen Spieß und lässt ihn auf dem Teller liegen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Obst, Kindermesser, Brettchen, Spieße, Schüsseln, Teller, Lappen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten der Schritte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wörter für die Reihenfolge"
+     }
+    ],
+    "kommentar": "Die Sätze steuern wirklich eine Handlung. Unklare Ansagen fallen sofort auf, weil das Partnerkind nicht weiterweiß.",
+    "kommentarAp": "Der ständige Wechsel sichert, dass jedes Kind jeden Schritt sagt und tut. Essen als Ziel motiviert.",
+    "auftrag": [
+     "15 Minuten",
+     "Sage den Schritt an, erst dann handelt dein Partnerkind.",
+     "Zu zweit, Wechsel nach jedem Satz",
+     "Kartenreihe auf dem Tisch",
+     "Fertig, wenn zwei Spieße auf dem Teller liegen und der Platz sauber ist.",
+     "Vergleicht euren Platz mit dem letzten Bild.",
+     "Obstspieße kochen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt die Sätze mit dem Satzanfang von der Wortkarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt jeden zweiten Schritt mit „bevor“: „Bevor du spießt, schneidest du die Banane.“"
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Unsere Anleitung für zu Hause",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt Schreibkarten (A5, liniert) und zeigt die Tafel mit den Wortkarten und den Tunwörtern.\n„Schreibe vier Sätze, damit jemand zu Hause den Spieß nachmachen kann.“\nHilft bei Tunwörtern, die an der Tafel stehen: wasche, schneide, stecke, räume auf. Macht vor, dass aus „Du wäschst“ in der eigenen Anleitung „Ich wasche“ wird.",
+    "kinder": "Schreiben zum Beispiel: „Zuerst wasche ich das Obst. Dann schneide ich es. Danach stecke ich es auf. Zum Schluss räume ich auf.“\nSchnelle malen ihren Spieß dazu.\nTauschen mit dem Partnerkind und prüfen, ob vier Sätze da sind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 linierte Karten A5, Bleistifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wörter für die Reihenfolge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Schreiben folgt direkt auf das Handeln. Die Kinder wissen, was sie schreiben, und achten auf die Satzanfänge.",
+    "kommentarAp": "Die Karte geht mit nach Hause. So bekommt der Text eine echte Leserin oder einen echten Leser.",
+    "auftrag": [
+     "8 Minuten",
+     "Schreibe deine Anleitung in vier Sätzen.",
+     "Jedes Kind allein",
+     "Wortkarten, Wörter an der Tafel",
+     "Fertig, wenn vier Sätze mit Punkt dastehen.",
+     "Partnerkind zählt Sätze und Satzanfänge.",
+     "Schreibkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt je Schritt einen kurzen Satz aus Reihenfolgewort und Tunwort, zum Beispiel „Dann schneide ich.“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt vier ganze Sätze mit dem Namen des Obstes und probiert „Bevor“ aus."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Darf man die Wörter tauschen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Alle essen ihren Spieß. Liest dann eine Anleitung vor, in der „dann“ und „danach“ getauscht sind: „Geht das?“\nTauscht „zuerst“ und „zum Schluss“ und liest wieder vor.\nBlitzlicht: „Ein Wort für die Reihenfolge, das du heute gut benutzt hast.“",
+    "kinder": "Entscheiden: „Dann und danach darf man tauschen, das klingt richtig.“\nRufen beim zweiten Mal: „Nein! Zum Schluss kann nicht am Anfang stehen.“\nNennen je ein Wort.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Obstspieße"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Probetexte"
+     }
+    ],
+    "kommentar": "Die Tauschprobe zeigt, dass manche Wörter nur an eine Stelle passen und andere einfach „weiter geht’s“ bedeuten.",
+    "kommentarAp": "Das gemeinsame Essen rundet die Stunde ab. Das Blitzlicht gibt jeder Stimme Platz."
+   }
+  ],
+  "material": "Je Paar: 1 Banane, 1 halbe reife Birne, 8 kernlose Trauben, 2 Holzspieße, 1 Kindermesser, 1 Brettchen, 2 Teller, Küchentuch\n6 Schüsseln mit Wasser, Lappen, 6 Abfallschüsseln, Seife\n24 linierte Karten A5, Bleistifte",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Sätze schreiben, die anderen beiden mündlich.\n– Kein Obst möglich: die Schritte mit gemaltem Obst und Spieß nachspielen.\nErwartete Ergebnisse\n– Zuerst waschen, dann schneiden, danach aufspießen, zum Schluss aufräumen.\nSicherheit\n– Allergien vorher abfragen, Ersatzobst bereithalten.\n– Hände waschen, Messer nur auf dem Brettchen, Krallengriff.\n– Spieße mit gekappter Spitze, niemand läuft damit.\n– Trauben beim Schneiden längs halbieren, im Sitzen essen.\nOrganisation\n– Während die Paare legen, waschen sie tischweise die Hände.",
+  "sachanalyse": "Wörter für Zeit und Reihenfolge\n– Adverbien der Zeit geben Zeitpunkt, Dauer oder Wiederholung an, etwa jetzt, gerade oder endlich [[gsg 67]]\n– Zahladverbien wie erstens und zweitens gehören zu den Zahlwörtern [[gsg 70]]\n– Die Reihenfolge lässt sich auch mit Bindewörtern wie bevor und nachdem ausdrücken [[gsg 117]]\nWas Adverbien leisten\n– Sie geben dem Satz zusätzliche Informationen [[gsg 66]]\n– Adverbien wie deshalb oder sonst nennen einen Grund [[gsg 68]]\n– Adverbien wie gern oder nebenbei sagen, auf welche Weise etwas geschieht [[gsg 68]]\n– Adverbien behalten ihre Form, nur wenige lassen sich steigern [[gsg 69]]",
+  "lernvoraussetzungen": "Die Kinder kennen das Waschen und Schälen von Obst, schreiben einfache Sätze mit Punkt und arbeiten zu zweit nach Regeln. Der Umgang mit dem Kindermesser ist unterschiedlich geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Handlungsschritte in einer Reihe erzählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "vier kurze Sätze abschreiben oder selbst schreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "mit dem Messer sicher arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Reihenfolge ist egal, man sieht ja, was zu tun ist."
+    },
+    {
+     "t": "Alle Sätze beginnen mit „und dann“."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis schreibt Satzanfang und Tunwort",
+     "art": "diff"
+    },
+    {
+     "t": "Sichere verwenden „bevor“ und vier Satzanfänge",
+     "art": "diff"
+    },
+    {
+     "t": "Die Tunwörter zu den Bildern vorsprechen und anschreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Obst, Geschirr und Wasser je Tisch bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Allergien und Unverträglichkeiten bei den Eltern abfragen",
+    "tage": 7
+   },
+   {
+    "t": "Obst und Holzspieße besorgen, Spitzen mit einer Schere kappen",
+    "tage": 2
+   },
+   {
+    "t": "Bildkarten und Wortkarten 12-mal drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Schüsseln mit Wasser, Brettchen, Messer und Obst je Tisch richten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten der Arbeitsschritte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "waschen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     },
+     {
+      "v": "schneiden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120'><path d='M20 62Q70 30 130 45V66H20Z' fill='white' stroke='black' stroke-width='5'/><rect x='130' y='45' width='60' height='21' rx='9' fill='black'/><path d='M15 90H185' stroke='black' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "aufspießen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120'><path d='M10 60H190' stroke='black' stroke-width='5'/><circle cx='60' cy='60' r='22' fill='white' stroke='black' stroke-width='4'/><circle cx='105' cy='60' r='22' fill='white' stroke='black' stroke-width='4'/><circle cx='150' cy='60' r='22' fill='white' stroke='black' stroke-width='4'/></svg>"
+     },
+     {
+      "v": "aufräumen",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wörter für die Reihenfolge",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Zuerst",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dann",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Danach",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zum Schluss",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Zuerst    Dann    Danach    Zum Schluss\nwasche    schneide    stecke    räume auf\n\nZuerst wasche ich das Obst.\nDann ..."
+   },
+   {
+    "id": "k4",
+    "name": "Probetexte für die Reflexion",
+    "art": "text",
+    "text": "Probe 1:\nZuerst wasche ich das Obst. Danach schneide ich es. Dann stecke ich es auf. Zum Schluss räume ich auf.\n\nProbe 2:\nZum Schluss wasche ich das Obst. Dann schneide ich es. Danach stecke ich es auf. Zuerst räume ich auf."
+   },
+   {
+    "id": "k5",
+    "name": "Sätze für die Reserve",
+    "art": "text",
+    "text": "Bevor du isst, wäschst du dir die Hände.\nBevor du aufspießt, schneidest du die Banane.\nNachdem du gegessen hast, räumst du den Platz auf.\nBevor du schneidest, wäschst du die Birne."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den Bildkarten in sinnvoller Folge die vier Arbeitsschritte und die Wörter „zuerst“, „dann“, „danach“ und „zum Schluss“ ordnen.",
+   "Die Schülerinnen und Schüler können beim Zubereiten zu zweit klar verständlich dem Partnerkind den nächsten Schritt ansagen.",
+   "Die Schülerinnen und Schüler können für zu Hause vollständig eine Anleitung in vier Sätzen schreiben.",
+   "Die Schülerinnen und Schüler können an einer vertauschten Anleitung begründet die tauschbaren Reihenfolgewörter bestimmen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was passiert zuerst?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Liest einen Satz mit „bevor“ oder „nachdem“ vor und sagt: „Legt die zwei Bilder so, wie es wirklich geschieht. Spielt es dann ohne Obst vor.“\nFragt: „Welches Ding wurde zuerst genannt und welches zuerst getan?“",
+   "kinder": "Legen die Bildkarten, spielen die zwei Handlungen.\nSagen zum Beispiel: „Aufspießen kommt im Satz zuerst, aber schneiden muss ich zuerst.“\nErfinden selbst einen Satz mit „bevor“.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Bildkarten der Schritte"
+    },
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Sätze für die Reserve"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Schreibkarten fertig sind. Bei „bevor“ weicht die Reihenfolge im Satz von der Reihenfolge des Tuns ab, das Legen macht diesen Unterschied sichtbar."
+  },
+  "dida": {
+   "exemplar": "Die Obstspieße stehen für jede Anleitung: Wer etwas erklärt, muss die Schritte so ordnen und verbinden, dass ein anderer sie ohne Zusehen ausführen kann. Die vier Reihenfolgewörter lassen sich auf Basteln, Spielregeln und Wege übertragen.",
+   "gegenwart": "Die Kinder erklären anderen ständig etwas, ein Spiel auf dem Hof oder wie man eine Schleife bindet, und hängen dabei oft alles mit „und dann“ aneinander. Beim Anleiten eines Partnerkinds merken sie sofort, wenn die Folge fehlt.",
+   "zukunft": "Anleitungen und Rezepte werden in Klasse 3 und 4 gelesen, befolgt und selbst verfasst. Die abwechslungsreichen Satzanfänge helfen beim Erzählen eigener Erlebnisse, und „bevor“ und „nachdem“ kommen später als Bindewörter mit Nebensatz wieder.",
+   "struktur": "Die Handlungen haben eine sachliche Folge: Waschen vor dem Schneiden, Schneiden vor dem Aufspießen, Aufräumen am Ende. Die Wörter bilden diese Folge ab. „Zuerst“ und „zum Schluss“ sind an Anfang und Ende gebunden, „dann“ und „danach“ verketten die Mitte und sind tauschbar.",
+   "zugang": "Die Lehrkraft macht alles in falscher Folge vor und bittet um Rat, die Kinder wissen sofort besser Bescheid. Danach steuern ihre eigenen Sätze die Hände eines anderen Kindes. Der fertige Spieß zeigt, ob die Ansagen getragen haben.",
+   "reduktion": "Vier Schritte und vier Wörter genügen. Der Begriff Adverb fällt nicht, Zeitformen und Mengenangaben bleiben weg. Schälen und Halbieren werden unter „schneiden“ gefasst, damit die Folge überschaubar bleibt. Die Du-Form beim Ansagen und die Ich-Form beim Schreiben werden nur vorgemacht und nicht erklärt.",
+   "methodik": "Erst ordnen die Paare Bilder und Wörter, dann sprechen sie beim Handeln, zuletzt schreiben sie. So ist der Satz schon mehrfach gesagt, bevor die Hand ihn schreiben muss. Die Regel „erst sagen, dann tun“ macht das Sprechen notwendig. Ein vorgefertigtes Rezept zum Ausschneiden hätte diese Notwendigkeit nicht.",
+   "diff": "Alle legen die Reihe, sagen an, bereiten zu und schreiben. Basis: Satzanfang von der Karte, ein Tunwort, kurze Sätze. Erweitert: ohne Vorlage ordnen, Sätze mit „bevor“, Angaben zum Obst. Die Lehrkraft entscheidet nach dem Legen: Wer die Reihe frei vorliest und den ersten Schritt begründet, bekommt den „bevor“-Auftrag.",
+   "schwierig": "Jeder Satz beginnt mit „und dann“: auf die vier Wortkarten zeigen und eine wählen lassen. Ein Kind greift schon zu, bevor der Satz gesagt ist: an die Regel erinnern und den Satz nachholen lassen. Bei „bevor“ wird die Handlung in Satzreihenfolge ausgeführt: gemeinsam fragen, was wirklich zuerst geht."
+  }
+ },
+ "blaetter": []
+}

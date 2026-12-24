@@ -91,8 +91,8 @@
      "Kreisgespräch"
     ],
     "tz": [],
-    "lehrer": "Erzählt: „Unter diesem Tuch liegt jemand, der viele Jahre miterlebt hat und nichts davon erzählen kann.“ Hebt das Tuch von der Baumscheibe.\nLässt die Scheibe von vier Kindern befühlen und beschreiben: „Was seht und fühlt ihr?“\nFragt: „Wie könnten die Ringe entstanden sein?“ Sammelt Vermutungen, ohne zu bewerten.\nErklärt an der Tafelskizze: Im Frühjahr wächst helles, breites Holz, zum Herbst hin dunkles, schmales. Beides zusammen ist ein Jahresring.\nSchreibt die Forscherfrage an: Was verraten die Ringe über ein Baumleben?",
-    "kinder": "Raten, wer unter dem Tuch liegt, und schauen.\nBeschreiben: „Kreise“, „innen ein Punkt“, „außen Rinde“, „manche Streifen sind dicker“.\nVermuten, zum Beispiel: „Jedes Jahr kommt ein Kreis dazu.“\nZeigen an der Skizze den hellen und den dunklen Teil.\nLesen die Forscherfrage.",
+    "lehrer": "Erzählt: „Unter diesem Tuch liegt jemand, der viele Jahre miterlebt hat und nichts davon erzählen kann.“ Hebt das Tuch von der Baumscheibe.\nLässt die Scheibe von vier Kindern befühlen und beschreiben: „Was seht und fühlt ihr?“\nFragt: „Wie könnten die Ringe entstanden sein?“ Sammelt Vermutungen, ohne zu bewerten.\nErklärt an der Tafelskizze: Im Frühjahr wächst helles, breites Holz, zum Herbst hin dunkles, schmales. Beides zusammen ist ein Jahresring.\nSchreibt die Forscherfrage an: Was verraten die Ringe über ein Baumleben?\nSagt das Ziel: „Heute lest ihr im Holz, wie alt ein Baum wurde und wie seine Jahre waren.“",
+    "kinder": "Raten, wer unter dem Tuch liegt, und schauen.\nBeschreiben: „Kreise“, „innen ein Punkt“, „außen Rinde“, „manche Streifen sind dicker“.\nVermuten, zum Beispiel: „Jedes Jahr kommt ein Kreis dazu.“\nZeigen an der Skizze den hellen und den dunklen Teil.\nLesen die Forscherfrage.\nWiederholen die Forscherfrage mit eigenen Worten.",
     "medien": [
      {
       "typ": "frei",
@@ -101,6 +101,11 @@
      {
       "typ": "frei",
       "name": "Tafelskizze eines Jahresrings"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Erst der Gegenstand, dann der Name: Die Kinder sehen die Ringe und vermuten, bevor das Wort Jahresring fällt."
@@ -119,8 +124,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Verteilt je Gruppe eine Baumscheibe, zwei Lupen und Zahnstocher.\nMacht vor: Die Zahnstocherspitze wandert von der Mitte nach außen, bei jedem dunklen Ring wird laut weitergezählt.\nAuftrag: „Zählt die Ringe. Sucht dann den breitesten und den schmalsten und legt je einen Zahnstocher daneben.“\nFragt an den Tischen: „Was könnte in dem schmalen Jahr gewesen sein?“\nSichert: breiter Ring gutes Jahr, schmaler Ring mageres Jahr, etwa durch Trockenheit oder Schädlinge.",
-    "kinder": "Legen die Scheibe in die Mitte.\nSchauen zu und zählen die ersten Ringe mit.\nZählen nacheinander: Ein Kind zeigt und zählt, eines zählt still mit, dann Wechsel. Legen die zwei Zahnstocher.\nVermuten: „Wenig Regen“, „Käfer haben ihn krank gemacht“.\nZeigen auf ihren breiten und ihren schmalen Ring und sprechen den Satz.",
+    "lehrer": "Verteilt je Gruppe eine Baumscheibe, zwei Lupen und Zahnstocher.\nMacht vor: Die Zahnstocherspitze wandert von der Mitte nach außen, bei jedem dunklen Ring wird laut weitergezählt.\nAuftrag: „Zählt die Ringe. Sucht dann den breitesten und den schmalsten und legt je einen Zahnstocher daneben.“\nFragt an den Tischen: „Was könnte in dem schmalen Jahr gewesen sein?“\nSichert: breiter Ring gutes Jahr, schmaler Ring mageres Jahr, etwa durch Trockenheit oder Schädlinge.\nLässt zum Schluss zwei Gruppen ihre Zahl nennen und am breitesten Ring zeigen, woran sie ihn sehen.",
+    "kinder": "Legen die Scheibe in die Mitte.\nSchauen zu und zählen die ersten Ringe mit.\nZählen nacheinander: Ein Kind zeigt und zählt, eines zählt still mit, dann Wechsel. Legen die zwei Zahnstocher.\nVermuten: „Wenig Regen“, „Käfer haben ihn krank gemacht“.\nZeigen auf ihren breiten und ihren schmalen Ring und sprechen den Satz.\nZwei Gruppen berichten ihre Zahl und zeigen den breitesten Ring.",
     "medien": [
      {
       "typ": "frei",
@@ -141,6 +146,16 @@
      "Fertig, wenn zwei Kinder gezählt haben und beide Zahnstocher liegen.",
      "Vergleicht eure beiden Zahlen. Weichen sie ab, zählt noch einmal gemeinsam.",
      "Baumscheibe untersuchen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt die ersten zehn dunklen Ringe von der Mitte aus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zählt bis zur Rinde in zwei Richtungen und erklärt, warum die Zahlen abweichen können."
+     }
     ]
    },
    {
@@ -157,16 +172,27 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeichnet an der Tafel vor: Punkt in der Mitte ist die Mitte des Stamms. Von dort misst man den Abstand zum ersten braunen Ring, danach immer vom letzten Ring aus.\nSchreibt an: normales Jahr 8 mm, mageres Jahr 3 mm, sehr gutes Jahr 16 mm (Basiskarte: 10, 4 und 20 mm).\nVerteilt Teller und verdeckt die Lebenskarten: „Zeigt eure Karte niemandem.“\nGeht herum und fragt: „Welches Jahr zeichnest du gerade? Wie breit muss der Ring sein?“\nFrühe Kinder malen die Rinde und schreiben auf die Rückseite einen Satz, was in einem der Jahre geschehen sein könnte.",
-    "kinder": "Schauen zu und sagen, wo der älteste Ring liegt: ganz innen.\nLesen die drei Maße.\nLesen ihre Karte still und schreiben den Kartenbuchstaben klein auf die Tellerrückseite.\nMessen und zeichnen Ring um Ring mit braunem Stift.\nGestalten Rinde und Satz.",
+    "lehrer": "Zeichnet an der Tafel vor: Der Punkt ist die Mitte des Stamms. Von dort misst man zum ersten braunen Ring, danach immer vom letzten Ring aus.\nSchreibt an: normales Jahr 8 mm, mageres Jahr 3 mm, sehr gutes Jahr 16 mm.\nVerteilt Teller und Karten verdeckt: „Zeigt eure Karte niemandem.“\nGeht herum und fragt: „Welches Jahr zeichnest du gerade? Wie breit muss der Ring sein?“\nWer fertig ist, malt die Rinde außen um den letzten Ring.",
+    "kinder": "Sagen, wo der älteste Ring liegt: ganz innen.\nLesen die Maße.\nLesen ihre Karte still und notieren den Kartenbuchstaben klein auf der Tellerrückseite.\nMessen und zeichnen Ring um Ring.\nMalen die Rinde.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind ein weißer Pappteller, brauner Stift, Lineal, eine Lebenskarte"
+      "name": "je Kind 1 Pappteller, brauner Stift, Lineal"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit den Maßen"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Forscherkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Basiskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Maße an der Tafel"
      }
     ],
     "kommentar": "Wer selbst entscheidet, wie weit der nächste Ring liegt, verknüpft jede Breite mit einem Jahr. Die verdeckte Karte macht den Teller später zu einem echten Rätsel.",
@@ -174,10 +200,20 @@
      "13 Minuten",
      "Zeichne die Ringe so, wie es auf deiner Karte steht.",
      "Allein, die Karte bleibt geheim",
-     "Maße an der Tafel, Lineal, Basiskarte mit größeren Maßen",
-     "Fertig, wenn so viele braune Ringe da sind wie Jahre auf der Karte.",
+     "Maße an der Tafel, Lineal",
+     "Fertig, wenn so viele Ringe da sind wie Jahre auf der Karte.",
      "Zähle deine Ringe von innen und vergleiche mit der Karte.",
      "Baumleben auf dem Teller"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet nach einer Basiskarte mit 5 oder 6 Jahren und den größeren Maßen 10, 4 und 20 mm."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet nach einer Forscherkarte mit 7 bis 9 Jahren und zwei mageren Jahren."
+     }
     ]
    },
    {
@@ -194,12 +230,27 @@
     "tz": [
      3
     ],
-    "lehrer": "Lässt Paare innerhalb der Gruppe über den Tisch tauschen: je zwei Kinder, die verschiedene Karten haben.\nSchreibt an: 1. Wie alt? 2. Welche Jahre waren mager? 3. Welches war sehr gut?\nErinnert: „Zähle von innen. Sage bei jedem Jahr, woran du es siehst.“\nGibt Paaren, die fertig sind, die beiden Holzstreifen: „Legt die Streifen so untereinander, dass alle Ringe passen, die übereinander liegen, mindestens drei. Welcher Baum hat früher zu wachsen begonnen?“",
-    "kinder": "Tauschen Teller, Karten bleiben verdeckt.\nLesen die drei Fragen.\nLesen Alter und Jahre ab, zum Beispiel: „Acht Jahre. Im sechsten und siebten war es mager, die Ringe sind ganz eng.“ Dann deckt das zeichnende Kind die Karte auf; bei Unterschied zählen beide gemeinsam nach.\nSchieben die Streifen aneinander, bis alle Ringe passen, die übereinander liegen, mindestens drei, und begründen.",
+    "lehrer": "Lässt innerhalb der Gruppe Teller tauschen: je zwei Kinder mit verschiedenen Karten.\nZeigt auf die drei Fragen an der Tafel und erinnert: „Zähle von innen. Sage bei jedem Jahr, woran du es siehst.“\nGibt Paaren, die fertig sind, die beiden Holzstreifen: „Legt sie so untereinander, dass alle übereinander liegenden Ringe passen. Welcher Baum hat früher begonnen?“",
+    "kinder": "Tauschen die Teller, die Karten bleiben verdeckt.\nBeantworten die drei Fragen, zum Beispiel: „Acht Jahre. Im sechsten und siebten war es mager.“\nDecken die Karte auf und zählen bei Unterschieden gemeinsam nach.\nSchieben die Holzstreifen aneinander und begründen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "die gezeichneten Teller, Lebenskarten, Holzstreifen"
+      "name": "die gezeichneten Teller und Lebenskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Holzstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Fragen an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösung Holzstreifen"
      }
     ],
     "kommentar": "Die Karte ist die Lösung: Beide Kinder sehen sofort, ob Zeichnung und Lesen stimmen. Die Streifen zeigen Schnellen, wie sich Ringfolgen verschiedener Hölzer aneinanderfügen.",
@@ -211,6 +262,16 @@
      "Fertig, wenn beide Teller gelesen und mit den Karten verglichen sind.",
      "Die Lebenskarte aufdecken und vergleichen.",
      "Teller-Rätsel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lesen den Teller mit dem Satzanfang „Im … Jahr war es mager, denn der Ring ist …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Lesen den Teller und ordnen danach die beiden Holzstreifen zeitlich ein."
+     }
     ]
    },
    {
@@ -228,20 +289,20 @@
      2,
      3
     ],
-    "lehrer": "Lässt die Teller im Kreis nach Alter auslegen, gleich alte übereinander gestaffelt.\nErzählt: „Die Tanzlinde in Schenklengsfeld soll rund 1120 Jahre alt sein.“ Fragt: „Wie viele Teller mit je zehn Ringen brauchen wir für sie?“\nFragt: „Ein Ring ist ganz schmal. Wissen wir dann sicher, dass es trocken war?“\nBlitzlicht: „Der Ring, der mir am meisten erzählt hat, war …“",
-    "kinder": "Legen ihren Teller in die Reihe.\nÜberlegen: „112 Teller.“ Staunen, dass die Reihe etwa 26 Meter lang wäre.\nBegründen: „Nein, es können auch Schädlinge gewesen sein.“\nSagen reihum einen Satz oder geben weiter.",
+    "lehrer": "Lässt die Teller nach Alter auslegen, gleich alte nebeneinander.\nFragt: „Stieleichen können über 1000 Jahre alt werden. Wie viele Teller mit je 10 Ringen wären das zusammen?“\nFragt: „Ein Ring ist ganz schmal. Wissen wir dann sicher, dass es trocken war?“\nBlitzlicht: „Am Teller erkenne ich …“",
+    "kinder": "Legen ihren Teller in die Reihe.\nRechnen: „100 Teller.“\nBegründen: „Nein, es können auch Käfer gewesen sein.“\nSagen reihum einen Satz oder geben weiter.",
     "medien": [
      {
       "typ": "frei",
       "name": "die Teller"
      }
     ],
-    "kommentar": "Die Reihe macht Alter sichtbar, die Linde sprengt den Maßstab. Die Frage nach der Sicherheit trennt das Ablesen vom Vermuten über die Ursache."
+    "kommentar": "Die Reihe macht Alter als Menge von Jahren sichtbar, die alte Eiche sprengt den Maßstab. Die Frage nach der Sicherheit trennt das Ablesen vom Vermuten über die Ursache."
    }
   ],
-  "material": "Für die Lehrkraft: 1 große Baumscheibe, Tuch, Tafel, braune Kreide, Timer\nJe Gruppe (6 Gruppen): 1 Baumscheibe (Durchmesser 8 bis 15 cm, Nadelholz, etwa 10 bis 30 Ringe, glatt geschliffen), 2 Lupen, 6 Zahnstocher\nJe Kind: 1 weißer Pappteller (etwa 23 cm), brauner Stift, Bleistift, Lineal, 1 Lebenskarte\nLebenskarten (A bis H je dreimal; „Jahr 1“ ist der innerste Ring), Aufschrift:\n– A: 9 Jahre. Mager: Jahr 3 und 4. Sehr gut: Jahr 7.\n– B: 8 Jahre. Mager: Jahr 6 und 7. Sehr gut: Jahr 2.\n– C: 9 Jahre. Mager: Jahr 2 und 6. Sehr gut: Jahr 8.\n– D: 8 Jahre. Mager: Jahr 4 und 7. Sehr gut: Jahr 5.\n– E: 7 Jahre. Mager: Jahr 4 und 5. Sehr gut: Jahr 2.\n– F: 9 Jahre. Mager: Jahr 5 und 8. Sehr gut: Jahr 3.\n– G: 8 Jahre. Mager: Jahr 2 und 3. Sehr gut: Jahr 6.\n– H: 7 Jahre. Mager: Jahr 3 und 6. Sehr gut: Jahr 5.\nBasiskarten (statt einer Forscherkarte, je zweimal), mit dem Vermerk „10 / 4 / 20 mm“:\n– V: 5 Jahre. Mager: Jahr 2. Sehr gut: Jahr 4.\n– W: 6 Jahre. Mager: Jahr 4. Sehr gut: Jahr 2.\n– X: 5 Jahre. Mager: Jahr 4. Sehr gut: Jahr 3.\n– Y: 6 Jahre. Mager: Jahr 3. Sehr gut: Jahr 5.\nHolzstreifen für Erweitert (3 Sätze): Pappstreifen 2 cm hoch, jeder Ring ist ein Abschnitt mit braunem Strich am rechten Ende; n = 10 mm, b = 20 mm, s = 4 mm, links ist innen\n– Streifen „Alter Balken“: n, b, n, n, s, b, s\n– Streifen „Junger Stamm“: s, b, s, n, b, n, n, b",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Ring steht für ein Jahr, seine Breite erzählt von guten und mageren Zeiten. Artbestimmung bleibt außen vor.\n– Die Ursache eines schmalen Rings bleibt eine Vermutung: Trockenheit oder Schädlinge.\nVorbereitung\n– Scheiben bei Forstamt, Sägewerk oder beim Brennholzschnitt erbitten, schleifen und selbst einmal zählen.\n– Gibt es nur eine echte Scheibe: je Gruppe eine Papierscheibe mit 12 braunen Ringen zeichnen; Jahr 4 und 5 ganz schmal, Jahr 9 sehr breit, sonst 8 mm.\n– Gruppen so setzen, dass zwei Paare verschiedene Karten haben: in einer Gruppe A, B, C, D, in der nächsten E, F, G, H.\n– Ist die glatte Tellermitte kleiner als 15 cm, einen Papierkreis mit 16 cm aufkleben.\nLösung Holzstreifen\n– Die letzten drei Ringe des alten Balkens (s, b, s) passen auf die ersten drei des jungen Stamms.\n– Der Baum des alten Balkens hat vier Jahre früher zu wachsen begonnen. Er wurde gefällt, als der junge Baum drei Ringe hatte.\n– Nur ein oder zwei passende Ringe reichen nicht, das kann Zufall sein.\n– Alle Ringe, die übereinander liegen, müssen passen. Vier gleiche Ringe mitten im Streifen reichen nicht, wenn daneben andere abweichen.\nTafelbild\n– Überschrift: Was verraten die Ringe?\n– Skizze: Scheibe mit Mitte, Ringen und Rinde; ein Ring vergrößert: hell (Frühjahr), dunkel (zum Herbst hin).\n– Ein Jahresring zeigt ein Jahr. Breit: gutes Jahr. Schmal: mageres Jahr.\n– Maße: normal 8 mm, mager 3 mm, sehr gut 16 mm.\nDifferenzierung\n– Basis: zählt die ersten zehn Ringe, zeichnet nach einer Basiskarte mit wenigen, weiten Ringen, nutzt den Satzanfang.\n– Erweitert: zählt in zwei Richtungen, zeichnet eine Forscherkarte und legt die Holzstreifen aneinander.\n– Alle zeichnen einen eigenen Teller und lesen einen fremden.\nSicherheit\n– Nur geschliffene Scheiben ohne Splitter und lose Rinde.\n– Zahnstocher sind Zeiger: nicht in den Mund, nicht auf andere richten, am Ende einsammeln.\n– Keine Scheiben von giftigen Gehölzen wie Eibe oder Goldregen verwenden.\nWenn die Zeit knapp wird\n– Nur den breitesten Ring suchen, Rinde und Rückseitensatz weglassen.\n– Die Holzstreifen in eine spätere Stunde verschieben.",
-  "sachanalyse": "Ringe als Lebensspur\n– Ein Baum wächst jedes Jahr in die Länge und in die Dicke [[wf 31]]\n– Im Frühjahr entsteht helles, großes Frühholz, zum Herbst hin dunkles, schmales Spätholz; ein Jahresring zeigt ein Jahr [[wf 31]]\n– An den Jahresringen lässt sich ablesen, wie alt ein Baum wurde und wie er gelebt hat [[wf 31]]\n– Breite Ringe bedeuten ein gutes Jahr, schmale Ringe magere Jahre mit Trockenheit oder Schädlingen [[wf 31]]\nWas Bäumen zusetzt\n– Dürre und Hitze erschweren die Wasserversorgung, der Stress schwächt die Abwehr der Bäume [[wf 80]]\n– Borkenkäfer befallen geschwächte Bäume, nagen unter der Rinde Gänge und zerstören die Wasserleitungen [[wf 80]]\nSehr alte Bäume\n– Die Tanzlinde in Schenklengsfeld soll mit rund 1120 Jahren der älteste Baum Deutschlands sein [[wb 80–81]]\n– Im Wirtschaftswald werden die meisten Bäume geerntet, lange bevor sie an Altersschwäche sterben [[wb 80–81]]\n– Stieleichen werden bis zu 800 Jahre alt, einzelne über 1000 Jahre [[wf 24–25]]\nWas Kinder mitbringen\n– Kinder übertragen oft Menschliches auf Bäume, etwa Gefühle und eigene Absichten; solche Deutungen können beim Verstehen auch helfen [[schrenk18 96]]",
+  "material": "Lehrkraft: 1 große Baumscheibe, Tuch, braune Kreide, Timer\nJe Gruppe (6 Gruppen): 1 geschliffene Baumscheibe aus Nadelholz (8 bis 15 cm, etwa 10 bis 30 Ringe), 2 Lupen, 6 Zahnstocher\nJe Kind: 1 weißer Pappteller (etwa 23 cm), brauner Stift, Lineal",
+  "notizen": "Plan B\n– Zeit knapp: Nur den breitesten Ring suchen, die Rinde weglassen, Holzstreifen in eine spätere Stunde.\nErwartete Ergebnisse\n– Gezählte Zahlen weichen um einige Ringe ab, vor allem nahe an Mitte und Rinde. Das ist normal.\n– Auf den Tellern liegen magere Jahre als enge Ringe nebeneinander.\nSicherheit\n– Nur geschliffene Scheiben ohne Splitter und lose Rinde, keine giftigen Gehölze wie Eibe oder Goldregen.\n– Zahnstocher sind Zeiger: nicht in den Mund, nicht auf andere richten, am Ende einsammeln.\nOrganisation\n– Gruppe mit Karten A bis D, nächste mit E bis H, damit beim Tauschen verschiedene Karten zusammenkommen.",
+  "sachanalyse": "Ringe als Lebensspur\n– Ein Baum wächst jedes Jahr in die Länge und in die Dicke [[wf 31]]\n– Im Frühjahr entsteht helles, großes Frühholz, zum Herbst hin dunkles, schmales Spätholz; ein Jahresring zeigt ein Jahr [[wf 31]]\n– An den Jahresringen lässt sich ablesen, wie alt ein Baum wurde und wie er gelebt hat [[wf 31]]\n– Breite Ringe bedeuten ein gutes Jahr, schmale Ringe magere Jahre mit Trockenheit oder Schädlingen [[wf 31]]\nWas Bäumen zusetzt\n– Dürre und Hitze erschweren die Wasserversorgung, der Stress schwächt die Abwehr der Bäume [[wf 80]]\n– Borkenkäfer befallen geschwächte Bäume, nagen unter der Rinde Gänge und zerstören die Wasserleitungen [[wf 80]]\nSehr alte Bäume\n– Sehr alte Bäume sind Ausnahmen; der älteste Baum Deutschlands soll die Tanzlinde in Schenklengsfeld sein [[wb 80–81]]\n– Im Wirtschaftswald werden die meisten Bäume geerntet, lange bevor sie an Altersschwäche sterben [[wb 80–81]]\n– Stieleichen werden bis zu 800 Jahre alt, einzelne über 1000 Jahre [[wf 24–25]]\nWas Kinder mitbringen\n– Kinder übertragen oft Menschliches auf Bäume, etwa Gefühle und eigene Absichten; solche Deutungen können beim Verstehen auch helfen [[schrenk18 96]]",
   "lernvoraussetzungen": "Die Kinder kennen Stamm, Äste, Krone und Rinde eines Baums und wissen, dass Bäume wachsen und Wasser brauchen. Sie können bis 30 sicher zählen und mit dem Lineal in Millimetern messen. Mit dem Holz im Inneren eines Stamms haben sich viele noch nicht gezielt befasst.",
   "lv": {
    "vw": [
@@ -307,6 +368,210 @@
    "Der Schüler kann an einer echten Baumscheibe mit einem Zahnstocher als Zeiger sorgfältig die Jahresringe zählen.",
    "Der Schüler kann nach einer Lebenskarte auf einem Pappteller gut unterscheidbar magere und sehr gute Jahre eines Baums durch schmale und breite Ringe darstellen.",
    "Der Schüler kann am Teller eines anderen Kindes mit Begründung Alter, gute und magere Jahre des Baums ablesen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Forscherkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "A: 9 Jahre. Mager: Jahr 3 und 4. Sehr gut: Jahr 7.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B: 8 Jahre. Mager: Jahr 6 und 7. Sehr gut: Jahr 2.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C: 9 Jahre. Mager: Jahr 2 und 6. Sehr gut: Jahr 8.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D: 8 Jahre. Mager: Jahr 4 und 7. Sehr gut: Jahr 5.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E: 7 Jahre. Mager: Jahr 4 und 5. Sehr gut: Jahr 2.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F: 9 Jahre. Mager: Jahr 5 und 8. Sehr gut: Jahr 3.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "G: 8 Jahre. Mager: Jahr 2 und 3. Sehr gut: Jahr 6.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "H: 7 Jahre. Mager: Jahr 3 und 6. Sehr gut: Jahr 5.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Basiskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "V: 5 Jahre. Mager: Jahr 2. Sehr gut: Jahr 4. Maße 10, 4, 20 mm",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "W: 6 Jahre. Mager: Jahr 4. Sehr gut: Jahr 2. Maße 10, 4, 20 mm",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "X: 5 Jahre. Mager: Jahr 4. Sehr gut: Jahr 3. Maße 10, 4, 20 mm",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Y: 6 Jahre. Mager: Jahr 3. Sehr gut: Jahr 5. Maße 10, 4, 20 mm",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Holzstreifen (links ist innen)",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Alter Balken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 102 24' fill='none' stroke='black' stroke-width='0.8' stroke-linecap='round' stroke-linejoin='round'><rect x='2' y='4' width='78' height='16'/><path d='M12 4v16' stroke='black' stroke-width='1.8'/><path d='M32 4v16' stroke='black' stroke-width='1.8'/><path d='M42 4v16' stroke='black' stroke-width='1.8'/><path d='M52 4v16' stroke='black' stroke-width='1.8'/><path d='M56 4v16' stroke='black' stroke-width='1.8'/><path d='M76 4v16' stroke='black' stroke-width='1.8'/><path d='M80 4v16' stroke='black' stroke-width='1.8'/></svg>"
+     },
+     {
+      "v": "Junger Stamm",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 102 24' fill='none' stroke='black' stroke-width='0.8' stroke-linecap='round' stroke-linejoin='round'><rect x='2' y='4' width='98' height='16'/><path d='M6 4v16' stroke='black' stroke-width='1.8'/><path d='M26 4v16' stroke='black' stroke-width='1.8'/><path d='M30 4v16' stroke='black' stroke-width='1.8'/><path d='M40 4v16' stroke='black' stroke-width='1.8'/><path d='M60 4v16' stroke='black' stroke-width='1.8'/><path d='M70 4v16' stroke='black' stroke-width='1.8'/><path d='M80 4v16' stroke='black' stroke-width='1.8'/><path d='M100 4v16' stroke='black' stroke-width='1.8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ereigniskarten für zwei neue Jahre",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Trockener Sommer",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Viele Käfer nagen",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Viel Regen und Wärme",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was verraten die Ringe über ein Baumleben?\n\nSkizze: Stammscheibe mit Mitte, Ringen und Rinde\nEin Ring vergrößert: hell (Frühjahr), dunkel (zum Herbst hin)\n\nEin Jahresring = ein Jahr\nbreit = gutes Jahr\nschmal = mageres Jahr\n\nBeim Zeichnen: normal 8 mm, mager 3 mm, sehr gut 16 mm\n\nTeller lesen:\n1. Wie alt?\n2. Welche Jahre waren mager?\n3. Welches war sehr gut?\n„Im … Jahr war es mager, denn der Ring ist …“"
+   },
+   {
+    "id": "k6",
+    "name": "Lösung Holzstreifen",
+    "art": "text",
+    "text": "Die letzten drei Ringe des alten Balkens (schmal, breit, schmal) passen auf die ersten drei Ringe des jungen Stamms.\nDer Baum des alten Balkens hat vier Jahre früher zu wachsen begonnen.\nEr wurde gefällt, als der junge Baum drei Jahre alt war.\nAlle Ringe, die übereinander liegen, müssen passen. Ein oder zwei gleiche Ringe können Zufall sein."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei neue Jahre",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Legt die Ereigniskarten verdeckt auf den Tisch: „Dein Baum lebt zwei Jahre weiter. Zieh zweimal und zeichne die Ringe. Dein Partnerkind liest sie, ohne die Karten zu sehen.“\nFragt danach: „Kann dein Partner wissen, welche Karte du gezogen hast?“",
+   "kinder": "Ziehen zwei Karten und zeichnen einen schmalen oder breiten Ring dazu.\nDas Partnerkind sagt „mager“ oder „sehr gut“ und vermutet die Ursache.\nErkennen am Aufdecken: Trockenheit und Käfer sehen am Ring gleich aus.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Ereigniskarten"
+    },
+    {
+     "typ": "frei",
+     "name": "die Teller und braune Stifte"
+    }
+   ],
+   "kommentar": "Die Kinder gehen vom Ereignis zum Ring und zurück. Dabei merken sie, dass der Ring nicht alles verrät. Das lohnt sich, wenn die Teller früh gelesen sind."
+  },
+  "dida": {
+   "exemplar": "Die Baumscheibe steht für Spuren in der Natur, aus denen man Vergangenes erschließt. Wachstum wird jedes Jahr festgehalten, und wer die Regel kennt, kann rückwärts lesen. So arbeiten Menschen auch mit alten Balken, Gesteinsschichten oder Fundstücken.",
+   "gegenwart": "Kinder sehen Baumstümpfe im Park, Brennholzstapel und Holzscheiben als Deko oder Untersetzer. Die Ringe sind ihnen vertraut, aber meist nur als Muster. In dieser Stunde bekommen sie eine Bedeutung, die man nachzählen kann.",
+   "zukunft": "Jahresringe führen zur Frage, was Bäume zum Wachsen brauchen und was ihnen schadet. Darauf bauen in Klasse 4 die Folgen von Dürre und Käfern im Wald auf. Die Holzstreifen bereiten vor, dass Ringfolgen alte Hölzer datieren helfen.",
+   "struktur": "Pro Jahr entsteht ein Ring aus hellem und dunklem Holz. Die Anzahl der Ringe gibt das Alter, die Breite die Wuchsbedingungen. Die Reihenfolge von innen nach außen ist die Zeitachse. Von der Breite auf die Ursache zu schließen, bleibt eine Vermutung.",
+   "zugang": "Ein verhüllter Gegenstand, der „viele Jahre miterlebt hat“, wirft die Frage auf, bevor das Fachwort fällt. Die Scheibe lässt sich fühlen und mit dem Zahnstocher abzählen. Der eigene Teller macht aus einer abstrakten Lebenszeit etwas, das man selbst wachsen lässt.",
+   "bildung": "Die Kinder erfahren, dass ein Baum eine Geschichte hat, die länger sein kann als ein Menschenleben, und dass sein Körper sie aufbewahrt. Sie lernen, zwischen dem zu unterscheiden, was man sehen kann, und dem, was man nur vermutet.",
+   "reduktion": "Gearbeitet wird mit klaren Ringbreiten in drei Stufen. Echte Ringe unterscheiden sich viel feiner und hängen auch von Licht, Platz und Alter ab. „Schmal heißt mageres Jahr“ bleibt trotzdem richtig. Zellen, Saftströme und Baumarten werden nicht behandelt.",
+   "lernaufgabe": "„Zeichne das Leben eines Baums so in Ringe, dass ein anderes Kind es lesen kann.“ Wer zeichnet, muss jedes Jahr in eine Breite übersetzen. Wer liest, muss die Breite zurückübersetzen. Der Vergleich mit der Karte zeigt ohne Lehrkraft, ob beides stimmt.",
+   "methodik": "Zuerst wird an echtem Holz gezählt, dann gezeichnet. Ein Arbeitsblatt mit vorgedruckten Ringen würde nur das Zählen üben. Der Pappteller hat die Form der Scheibe, und die verdeckte Karte macht das Lesen zu einer echten Prüfung zu zweit.",
+   "diff": "Alle zählen, zeichnen und lesen. Basis: zehn Ringe zählen, Basiskarte mit wenigen weiten Ringen, Satzanfang. Erweitert: Zählen in zwei Richtungen, Forscherkarte, Holzstreifen. Die Lehrkraft gibt die Basiskarte, wenn ein Kind beim Messen der ersten Ringe noch nicht vom letzten Ring aus weitermisst.",
+   "schwierig": "Helle und dunkle Streifen werden doppelt gezählt: am vergrößerten Ring zeigen, dass beide zu einem Jahr gehören, und nur die dunklen zählen lassen. Jeder Abstand wird von der Mitte gemessen: den Finger auf den letzten Ring legen lassen. „Der Baum war traurig“: nachfragen, was ein Baum zum Wachsen braucht.",
+   "momente": "Beim Zählen: Überspringt das Kind enge Ringe oder schaut es mit der Lupe nach? Beim Zeichnen: Sagt es zu jedem Ring Jahr und Güte? Beim Lesen: Nennt es den Grund am Ring? In der Reflexion: Sagt es „vielleicht“, wenn es um die Ursache geht?"
+  },
+  "vorher": [
+   {
+    "t": "Baumscheiben bei Forstamt, Sägewerk oder beim Brennholzschnitt erbitten",
+    "tage": 21
+   },
+   {
+    "t": "Scheiben schleifen und jede selbst einmal zählen. Ist nur eine echte Scheibe da, je Gruppe eine Papierscheibe mit 12 Ringen zeichnen (Jahr 4 und 5 ganz schmal, Jahr 9 sehr breit)",
+    "tage": 7
+   },
+   {
+    "t": "Karten drucken und schneiden, Kartensätze je Gruppe so mischen, dass Paare verschiedene Karten haben",
+    "tage": 2
+   },
+   {
+    "t": "Ist die glatte Tellermitte kleiner als 15 cm, Papierkreise mit 16 cm aufkleben",
+    "tage": 1
+   },
+   {
+    "t": "Große Baumscheibe unter ein Tuch legen, Tafelskizze vorbereiten",
+    "tage": 0
+   }
   ]
  }
 }

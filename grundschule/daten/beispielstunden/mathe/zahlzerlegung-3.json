@@ -1,0 +1,616 @@
+{
+ "thema": "mathe/zahlzerlegung",
+ "titel": "Zusammen genau 100: Wer ist mein Partner?",
+ "kurz": "In Bewegung suchen die Kinder ihren Hunderterpartner, prüfen ihn am Hunderterfeld und finden die Regel für Zehner und Einer.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Zahl 100 in zwei Teile zerlegen und die Beziehung zwischen den Teilen beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahleigenschaften (z. B. gerade/ungerade) sowie Zahlbeziehungen (z. B. durch Zerlegen einer Menge in Teilmengen) beschreiben"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute finde ich Zahlen, die zusammen genau 100 ergeben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit seiner Zahlenkarte",
+     "mass": "richtig",
+     "inhalt": "zur eigenen Zahl den Partner bis 100",
+     "op": "finden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit reinen Zehner- und Fünferzahlen",
+     "erw": "mit beliebigen Zahlen und zusätzlich mit drei Zahlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Hunderterfeld",
+     "mass": "passend mit den Wörtern „das Ganze“ und „die Teile“",
+     "inhalt": "die Zerlegung der 100",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „100 ist das Ganze, …“",
+     "erw": "zusätzlich mit beiden Plusaufgaben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den gesammelten Zahlenpaaren",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die Einer zusammen 10 und die Zehner zusammen nur 9 ergeben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen der Zehner- und Einerreihen am Feld",
+     "erw": "mit der Begründung, warum aus 10 Einern ein Zehner wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "sorgfältig",
+     "inhalt": "die Karte ohne Partner",
+     "op": "herausfinden"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er am Feld nachprüft",
+     "erw": "indem er die Einer- und Zehnerregel anwendet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: 100 auf zwei Kinder",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt das große Hunderterfeld in die Mitte und darauf die Karte 50: „Das ganze Feld sind 100. Ich habe 50. Was fehlt?“\nDeckt 30 Kästchen ab: „30 und wie viel sind 100?“\nLegt die Karte 37 hin und wartet: „Das ist schwerer. Gleich hat jedes Kind eine solche Zahl und sucht seinen Partner. Ohne Worte.“\nMacht die Zeichen vor: Zehner mit zehn gespreizten Fingern, Einer mit einzelnen Fingern.",
+    "kinder": "Schauen auf das Feld.\nAntworten: „Auch 50.“ „70.“\nÜben die Fingerzeichen für 40 und 6.\nWiederholen die Regel: leise suchen, Karte zeigen, nebeneinander stellen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großes Hunderterfeld, 1 Blatt zum Abdecken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahlenkarten"
+     }
+    ],
+    "kommentar": "Die Hundert liegt sichtbar als Ganzes in der Mitte. Ein leichtes und ein schweres Beispiel zeigen, worum es geht, ohne die Regel vorwegzunehmen."
+   },
+   {
+    "phase": "Partnersuche ohne Worte",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt die 24 Zahlenkarten verdeckt. Die Karten 20, 80, 40, 60, 45, 55, 25, 75 gehen gezielt an die Kinder der Basisgruppe.\nSagt: „Umdrehen. Sucht schweigend den Partner. Zusammen genau 100.“\nStellt sich an eine freie Stelle und wartet, bis die Paare stehen. Fragt: „Seid ihr sicher? Ihr prüft es gleich am Feld.“",
+    "kinder": "Gehen mit ihrer Karte durch den freien Raum.\nZeigen mit den Fingern, was ihnen fehlt, und rechnen im Kopf.\nStellen sich als Paar zusammen und setzen sich gemeinsam an einen Tisch.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahlenkarten"
+     }
+    ],
+    "kommentar": "Jedes Kind muss selbst ausdenken, welche Zahl ihm fehlt. Das Schweigen verhindert, dass ein schnelles Kind die Partner für alle ansagt.",
+    "auftrag": [
+     "7 Minuten",
+     "Findet schweigend euren Partner.",
+     "Allein suchen, dann zu zweit",
+     "Fingerzeichen für Zehner und Einer",
+     "Fertig seid ihr, wenn ihr als Paar am Tisch sitzt.",
+     "Gleich am Hunderterfeld",
+     "Partnersuche"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt die Karten mit Zehnern und Fünfern: 20 und 80, 40 und 60, 45 und 55, 25 und 75."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt Karten mit beliebigen Einern, zum Beispiel 93 und 7 oder 71 und 29."
+     }
+    ]
+   },
+   {
+    "phase": "Am Hunderterfeld prüfen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar ein leeres Hunderterfeld: „Jede Zeile hat 10 Kästchen. Malt die kleinere Zahl rot an: zuerst ganze Zeilen, dann die Einer. Den Rest blau.“\nGeht herum und fragt: „Ist das Blaue eure andere Karte?“\nBittet Paare, die nicht zusammenpassen, am Feld zu zeigen, was fehlt oder zu viel ist. Danach tauschen zwei solche Paare die Partner.",
+    "kinder": "Malen nach Zehnerzeilen und Einern.\nZählen die blauen Zeilen und Kästchen und vergleichen mit der Partnerkarte.\nSagen: „100 ist das Ganze, 37 und 63 sind die Teile.“\nSchreiben unter das Feld die Plusaufgabe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 roter und 1 blauer Buntstift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Hunderterfelder"
+     }
+    ],
+    "kommentar": "Am Feld füllen die blauen Einer die angebrochene rote Zeile auf. Darum bleibt ein ganzer Zehner weniger übrig, und das kann man sehen und zeigen.",
+    "auftrag": [
+     "10 Minuten",
+     "Malt euer Zahlenpaar in das Feld und prüft es.",
+     "Zu zweit, ein Kind malt rot, eines blau",
+     "Hunderterfeld mit Zehnerzeilen",
+     "Fertig, wenn Plusaufgabe unter dem Feld steht.",
+     "Blaue Kästchen zählen und mit der Karte vergleichen",
+     "Hunderterpartner"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt ganze und halbe Zeilen aus, zählt in Zehnern und Fünfern und schreibt eine Plusaufgabe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt beide Plusaufgaben, etwa 37 + 63 und 63 + 37, und sucht drei Zahlen mit dem Ganzen 100, etwa 29 + 37 + 34."
+     }
+    ]
+   },
+   {
+    "phase": "Die Galerie der Hunderterpartner",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt die 12 Felder nach der kleineren Zahl geordnet aufhängen.\nSchreibt die Paare darunter und fragt: „Schaut zuerst nur auf die Einer. Was fällt euch auf? Und bei den Zehnern?“\nZeigt am Feld von 37 und 63: „Warum sind es bei den Zehnern nur 9?“\nFragt: „Gibt es Paare, für die das nicht gilt?“",
+    "kinder": "Beschreiben: „Die Einer ergeben zusammen 10.“ „Die Zehner ergeben 9.“\nErklären am Feld: „7 rote und 3 blaue Kästchen machen noch eine volle Zeile.“\nFinden die Ausnahme: „Bei 20 und 80 sind die Einer 0, die Zehner ergeben 10.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 ausgemalte Felder, Klebeband, Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Zwölf geordnete Paare nebeneinander machen das Muster auffällig. Die Paare mit reinen Zehnern zwingen dazu, die Regel genauer zu fassen."
+   },
+   {
+    "phase": "Schwindelkarte: Wer hat keinen Partner?",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Gibt jeder Vierergruppe fünf leere Karten: „Schreibt zwei richtige Paare und eine Schwindelzahl. Sie darf zu keiner der vier Zahlen passen.“\nNennt ein Beispiel: 46 und 64 sehen verwandt aus, ergeben aber 110.\nLässt die Kartensätze mit der Nachbargruppe tauschen.",
+    "kinder": "Schreiben vier Zahlen als zwei Paare und eine fünfte Zahl, jedes Kind mindestens eine.\nTauschen die Karten.\nLegen die Paare und zeigen die Karte, die übrig bleibt, etwa: „Zu 46 müsste 54 kommen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Leere Karten"
+     }
+    ],
+    "kommentar": "Um die Schwindelzahl zu finden, muss die Gruppe jedes Paar prüfen. Beim Ausdenken überlegen die Kinder, welche Zahl verlockend falsch ist.",
+    "auftrag": [
+     "7 Minuten",
+     "Baut zwei Paare und eine Schwindelkarte und findet die Schwindelkarte der anderen.",
+     "In der Vierergruppe",
+     "Regel an der Tafel",
+     "Fertig, wenn die Schwindelkarte entlarvt ist.",
+     "Die Kartenschreiber bestätigen",
+     "Schwindelkarte"
+    ]
+   },
+   {
+    "phase": "Reflexion: Blitzpartner",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     1
+    ],
+    "lehrer": "Nennt nacheinander Zahlen: 60, 35, 82, 99. „Sagt den Partner und wie ihr ihn gefunden habt.“\nDreht die Tafel zu: „Wie heißt unsere Regel für Zehner und Einer? Wann gilt sie nicht?“\nDaumenprobe: „Ich finde den Partner zu 100.“",
+    "kinder": "Antworten: „40.“ „65, weil die Einer zusammen 10 ergeben und die Zehner 9.“ „18.“ „1.“\nNennen die Regel mit eigenen Worten.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zugedrehte Tafel"
+     }
+    ],
+    "kommentar": "Vier neue Zahlen ohne Feld zeigen, wer die Regel nutzt und wer noch zählt."
+   }
+  ],
+  "material": "Lehrkraft: 1 großes Hunderterfeld, 1 Blatt Papier zum Abdecken, Klebeband, Tafel\n12 Paare: je 1 roter und 1 blauer Buntstift",
+  "notizen": "Plan B\n– Fehlen Kinder, nimmt die Lehrkraft ganze Kartenpaare heraus. Bei ungerader Zahl spielt sie selbst mit.\n– Wird die Zeit knapp, baut die Lehrkraft die Schwindelrunde selbst an der Tafel: 36, 64, 46, 54 und als Schwindel 57.\nErwartete Ergebnisse\n– 12 Paare mit der Summe 100, siehe Tafelbild.\n– Bei einzelnen Einern: Einer zusammen 10, Zehner zusammen 90.\n– Blitzpartner: 40, 65, 18, 1.\nSicherheit\n– Vor der Partnersuche Ranzen und Stühle aus dem Weg räumen. Es wird gegangen.\nOrganisation\n– Paare mit falschem Partner werden nicht sofort verbessert, sie prüfen am Feld.\n– Fertige Paare suchen drei Zahlen zu 100.",
+  "sachanalyse": "Zerlegungen der 100\n– Teil-Ganzes-Beziehungen sind auch in größeren Zahlräumen bedeutsam, etwa 100 als 60 und 40 [[pkabk 7]]\n– Zahlen zerlegen und zusammensetzen zu können, ist für das Rechnen in größeren Zahlräumen unverzichtbar [[pkabk 7]]\n– Zerlegungen der 10 helfen beim Rechnen mit Zehnerübergang [[pkazzh 1]]\n– Eine Teil-Teil-Ganzes-Beziehung verbindet ein Ganzes mit seinen Teilen [[pkarsv 22]]\nMaterial und Sprache\n– Die Mathesprache begleitet die Handlung, etwa „Ich zerlege 8 in 5 und 3“ [[pkazz 2]]\n– Teilmengen sollen zunehmend symbolisch bestimmt werden [[pkaw20zz]]\nSchwierigkeiten\n– Ein fehlendes Teil-Ganzes-Verständnis ist eine häufige Fehlerquelle beim Plus- und Minusrechnen [[pkarsv 22]]\n– Manche Kinder bestimmen Teilmengen zählend und brauchen lange [[pkazzh 5]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Zahlen bis 100, die Zehnerpartner bis 10 und das Hunderterfeld mit Zehnerreihen. Sie schreiben Plusaufgaben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zehnerpartner bis 10 kennen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Zahlen bis 100 in Zehner und Einer zerlegen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "leise suchen und dabei den Körper einsetzen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zu 37 passt 73, weil beide eine 3 und eine 7 haben."
+    },
+    {
+     "t": "Die Zehner müssen wie die Einer zusammen 10 ergeben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zehner- und Fünferzahlen für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Drei Summanden und Tauschaufgaben für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter „das Ganze“ und „die Teile“ an der Galerie wiederholen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartensatz vorher sortieren und die Basiskarten gezielt verteilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit seiner Zahlenkarte richtig zur eigenen Zahl den Partner bis 100 finden.",
+   "Der Schüler kann am Hunderterfeld passend mit den Wörtern „das Ganze“ und „die Teile“ die Zerlegung der 100 beschreiben.",
+   "Der Schüler kann an den gesammelten Zahlenpaaren mit eigenen Worten erklären, warum die Einer zusammen 10 und die Zehner zusammen nur 9 ergeben.",
+   "Der Schüler kann in der Vierergruppe sorgfältig die Karte ohne Partner herausfinden."
+  ],
+  "vorher": [
+   {
+    "t": "Zahlenkarten drucken und schneiden, die 8 Basiskarten getrennt legen",
+    "tage": 1
+   },
+   {
+    "t": "12 Hunderterfelder drucken, 2 als Ersatz",
+    "tage": 1
+   },
+   {
+    "t": "30 leere Kärtchen für die Schwindelrunde schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Freie Fläche für die Partnersuche schaffen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zahlenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "20",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "80",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "40",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "60",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "45",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "55",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "25",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "75",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "37",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "63",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "28",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "72",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "16",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "84",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "49",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "51",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "34",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "66",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "58",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "42",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "93",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "7",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "71",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "29",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Hunderterfelder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 14,
+    "liste": [
+     {
+      "v": "______ + ______ = 100",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M0 0V100M0 0H100M10 0V100M0 10H100M20 0V100M0 20H100M30 0V100M0 30H100M40 0V100M0 40H100M50 0V100M0 50H100M60 0V100M0 60H100M70 0V100M0 70H100M80 0V100M0 80H100M90 0V100M0 90H100M100 0V100M0 100H100\" fill=\"none\" stroke=\"#999\" stroke-width=\"0.5\"/><path d=\"M50 0V100M0 50H100\" stroke=\"#222\" stroke-width=\"1.2\"/><rect width=\"100\" height=\"100\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.2\"/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Leere Karten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 30,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Zusammen genau 100\n\n 7 + 93     16 + 84     20 + 80     25 + 75\n28 + 72     29 + 71     34 + 66     37 + 63\n40 + 60     42 + 58     45 + 55     49 + 51\n\nEinzelne Einer: zusammen 10. Dann ergeben die Zehner 9.\n37 + 63: 7 + 3 = 10 und 30 + 60 = 90, zusammen 100.\n\nKeine einzelnen Einer: Die Zehner ergeben 10.\n20 + 80"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Nachbarpartner",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Schreibt 37 + 63 = 100 an und darunter 38 + ___ = 100: „Findet den Partner, ohne neu zu rechnen. Erklärt es eurem Nachbarkind.“\nSetzt fort mit 36 und mit 47.",
+   "kinder": "Sagen: „38 ist 1 mehr, also ist der Partner 1 weniger: 62.“\nFinden 64 und 53 und begründen: „10 mehr, also 10 weniger.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Regel schnell sitzt. Die Kinder nutzen die Beziehung zwischen zwei Zerlegungen und kommen ohne die Ziffernregel aus."
+  },
+  "dida": {
+   "exemplar": "An den Paaren zur 100 wird sichtbar, wie man Zerlegungen im größeren Zahlenraum aus bekannten aufbaut: aus Partnern zur 10 bei den Einern und aus Partnern zur 90 bei den Zehnern. Dieselbe Überlegung trägt bei 1000 und bei anderen Zielzahlen wie 60. Das Beispiel zeigt auch, dass eine naheliegende Übertragung falsch sein kann.",
+   "gegenwart": "Zweitklässlerinnen und Zweitklässler begegnen der 100 beim Geld, beim Hunderterfeld und beim Sammeln von Punkten oder Stickern. Die Frage, wie viel noch bis 100 fehlt, stellt sich dort ganz von selbst. In der Stunde wird sie zur Suche nach einem Menschen mit der passenden Zahl.",
+   "zukunft": "Ergänzen zum vollen Hunderter braucht man beim halbschriftlichen Rechnen, beim Rückgeld von einem Euro und später bei der schriftlichen Subtraktion durch Ergänzen. Wer den Übertrag bei den Einern hier gesehen hat, versteht ihn dort als Bündeln. Bei 1000 wiederholt sich die Struktur mit einer Stelle mehr.",
+   "struktur": "Ein Teil bestimmt den anderen. Haben beide Teile einzelne Einer, ergänzen sich diese zu 10 und bilden einen neuen Zehner, deshalb fehlen den Zehnern nur noch 9. Sind die Einer null, entsteht kein neuer Zehner und die Zehner ergeben 10. Ändert sich ein Teil um 1, ändert sich der andere um 1 in Gegenrichtung.",
+   "zugang": "Jedes Kind ist selbst ein Teil und hat ein Problem, das es lösen muss: Wer passt zu mir? Die Verwechslung von 37 mit 73 oder die Vermutung, dass auch die Zehner 10 ergeben, führt zu falschen Paaren, die das Feld sichtbar macht. Daraus entsteht die Frage nach der fehlenden Zeile.",
+   "reduktion": "Betrachtet werden Zerlegungen der 100 in zwei Teile, drei Teile nur als Zusatz. Die Regel wird an Zehnern und Einern beschrieben und nicht als Rechenverfahren mit Übertrag notiert. Die Zerlegungen mit 0 kommen nicht vor, weil sie beim Suchen eines Partners nichts Neues zeigen.",
+   "methodik": "Die Partnersuche steht vor dem Feld, damit die Kinder erst im Kopf suchen und das Material zum Prüfen brauchen. Ein Arbeitsblatt mit Ergänzungsaufgaben würde dieselbe Rechnung verlangen, aber keinen Vergleich vieler Paare liefern. Die ausgemalten Felder werden deshalb zur gemeinsamen Galerie.",
+   "diff": "Alle suchen einen Partner, malen ein Feld und sehen die Galerie. Die Basis bekommt Zahlen mit 0 oder 5 an der Einerstelle und kann in halben Zeilen denken. Erweitert hat beliebige Zahlen, schreibt Tauschaufgaben und sucht drei Teile. Die Lehrkraft verteilt die Karten gezielt und setzt sich beim Malen zu Paaren, die die Kästchen einzeln abzählen.",
+   "schwierig": "Kinder ergänzen die Einer zu 10 und die Zehner zu 100 und nennen zu 37 die 73; beim Ausmalen beider Zahlen reicht dann das Feld nicht. Manche beginnen mit Blau eine neue Zeile und lassen die angebrochene rote Zeile offen, dann füllt die Lehrkraft mit ihnen zuerst diese Zeile. Andere übertragen die neue Regel auf 20 und nennen 70, hier zählt das Kind am Feld die blauen Zehnerzeilen."
+  }
+ },
+ "blaetter": []
+}

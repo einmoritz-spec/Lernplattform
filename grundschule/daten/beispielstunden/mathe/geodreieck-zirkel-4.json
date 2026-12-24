@@ -1,0 +1,621 @@
+{
+ "thema": "mathe/geodreieck-zirkel",
+ "titel": "Punkt zu Punkt zum Stern: Geheimnisse der Zeichenuhr",
+ "kurz": "Erst werfen sich die Kinder als lebende Uhr ein Knäuel zu, dann zeichnen sie mit dem Lineal Dreieck, Quadrat, Sechseck und Stern.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Regelmäßige Figuren an der Zeichenuhr mit dem Lineal genau zeichnen und nach ihrer Schrittregel vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "Strecken, Flächen, ebene Figuren und Muster frei Hand sowie mit Hilfsmitteln zeichnen (u. a. mit Lineal, Geodreieck, Zirkel, Schablone, auf Rasterpapier), mit digitalen Mathematikwerkzeugen darstellen und passend bezeichnen"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, welche Figuren in der Zeichenuhr stecken.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Zeichenuhr mit dem Lineal",
+     "mass": "genau von Punkt zu Punkt",
+     "inhalt": "Figuren nach einer Schrittregel",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "auf großen Uhren mit eingekreisten Zielpunkten",
+     "erw": "auf kleinen Uhren auch mit den Schritten 6 und 7"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Zeichnen",
+     "mass": "durch Zählen oder Zeigen auf der Uhr",
+     "inhalt": "die Figur zu einer neuen Schrittregel",
+     "op": "vermuten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger Sprung für Sprung auf der Uhr",
+     "erw": "ohne Zeigen mit einem Grund, etwa mit den getroffenen Zahlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich der vier Uhren",
+     "mass": "mit den Wörtern „Ecken“ und „Punkte“",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "wie die Schrittzahl die Figur verändert"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Bei immer … weiter treffe ich … Punkte.“",
+     "erw": "mit einer Begründung, warum bei immer 5 weiter alle Punkte an die Reihe kommen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die lebende Uhr",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt zwei Uhren mit je 12 Kindern auf und gibt jedem Kind eine Zahlenkarte von 1 bis 12.\nGibt der 12 ein Wollknäuel: „Halte den Anfang fest und wirf zum vierten Kind nach dir. Alle zählen laut mit.“\nFragt nach dem dritten Wurf: „Wir sind wieder bei der 12. Welche Figur liegt in eurer Uhr?“\nZweite Runde: „Jetzt immer 3 weiter. Vermutet zuerst: Mehr Ecken oder weniger?“",
+    "kinder": "Stellen sich wie auf einem Zifferblatt auf.\nZählen „eins, zwei, drei, vier“ und werfen: 12, 4, 8, 12. Sagen: „Ein Dreieck.“\nVermuten mit den Fingern die Zahl der Ecken und spielen 12, 3, 6, 9, 12. Sagen: „Ein Viereck.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahlenkarten der Uhr"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Wollknäuel"
+     }
+    ],
+    "kommentar": "Die Regel „immer gleich viele weiter“ wird gegangen und gehört, bevor sie auf Papier kommt. Zwei Uhren halten alle beteiligt."
+   },
+   {
+    "phase": "Die Uhr auf dem Papier",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt Uhr A unter der Kamera: „Start bei der 12. Vier Sprünge mit dem Finger, dann Punkt merken. Erst jetzt kommt das Lineal.“\nMacht eine Linie vor: „Lineal knapp unter beide Punkte, festhalten, ziehen.“\nSagt: „Zeichne A und B. Fülle dann die Tabelle für A und B aus.“\nGeht zuerst zu den Kindern mit den großen Uhren.",
+    "kinder": "Zählen die Sprünge mit dem Finger und verbinden 12, 4, 8, 12 und dann 12, 3, 6, 9, 12.\nTragen ein: 3 Punkte, Dreieck; 4 Punkte, Viereck.\nPrüfen zu zweit, ob jede Linie genau in den Punkten beginnt und endet.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Uhren Basis"
+     }
+    ],
+    "kommentar": "Die Figuren aus dem Kreisspiel entstehen noch einmal. So liegt der Anspruch heute im genauen Zeichnen und nicht schon im Entdecken.",
+    "auftrag": [
+     "8 Minuten",
+     "Zeichne in Uhr A immer 4 weiter und in Uhr B immer 3 weiter.",
+     "Jedes Kind für sich, dann Blick zum Nachbarkind",
+     "Finger zählt die Sprünge, Lehrkraft",
+     "Fertig, wenn beide Figuren geschlossen sind.",
+     "Partnerkontrolle: Treffen die Linien die Punkte?",
+     "Blatt „Geheimnisse der Zeichenuhr“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei große Uhren auf Karten, die Zielpunkte sind schon eingekreist. Danach Uhr A und B auf dem Blatt nur, wenn noch Zeit ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Uhr A und B auf dem Blatt ohne Hilfe."
+     }
+    ]
+   },
+   {
+    "phase": "Vermuten, dann zeichnen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Schreibt „immer 2 weiter“ und „immer 5 weiter“ an: „Vermute zuerst für jede Uhr. Wie viele Ecken? Sag es deinem Partner.“\nSammelt Vermutungen als Striche an der Tafel, ohne zu bewerten.\nSagt: „Jetzt prüft mit dem Lineal. Hört erst auf, wenn ihr wieder bei der 12 seid.“\nFragt bei D: „Du bist bei der 10. Bist du schon zu Hause?“\nFragt nach dem Zeichnen: „Stimmt deine Vermutung? Sag deinem Partner, was anders war.“",
+    "kinder": "Vermuten bei 5 zum Beispiel „zwei Ecken“, weil die Figuren vorher immer weniger Ecken bekamen.\nZeichnen C: Sechseck mit 6 Punkten.\nZeichnen D: 12, 5, 10, 3, 8, 1, 6, 11, 4, 9, 2, 7, 12. Staunen über den Stern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Forscheruhren Erweitert"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Bis Uhr C gilt: je größer der Schritt, desto weniger Ecken. Uhr D widerspricht dem und macht neugierig.",
+    "auftrag": [
+     "10 Minuten",
+     "Vermute und zeichne immer 2 weiter und immer 5 weiter.",
+     "Zu zweit, jedes Kind auf seinem Blatt",
+     "Sprünge mit dem Finger, bei D Zahlen nacheinander aufschreiben",
+     "Fertig, wenn beide Linienzüge wieder bei der 12 sind.",
+     "Partner vergleichen die Figuren",
+     "Uhren C und D und die Tabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Uhr C auf dem Blatt. Uhr D zusammen: Ein Kind sagt die Sprünge an, das andere zieht die Linie."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Uhr C und D, dann auf Forscheruhren immer 6 und immer 7 weiter: Welche Figur kennst du schon?"
+     }
+    ]
+   },
+   {
+    "phase": "Unser Sternenfenster",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Kind ein Stück Transparentpapier: „Wähle deine liebste Uhr. Lege das Papier darauf und zieh die Figur mit Lineal nach.“\nSagt: „Male die Felder aus. Schreib darunter deine Regel: immer … weiter.“\nHängt fertige Fenster an die Scheibe.",
+    "kinder": "Pausen die Figur mit dem Lineal durch.\nMalen Felder aus und schreiben die Regel darunter.\nKleben ihr Fenster zu den Fenstern mit der gleichen Regel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Blätter Transparentpapier (A5), Büroklammern, Buntstifte, Klebestreifen"
+     }
+    ],
+    "kommentar": "Das Durchzeichnen ist eine zweite Übung am Lineal. Die Regel unter dem Bild verbindet Figur und Zahl.",
+    "auftrag": [
+     "8 Minuten",
+     "Zeichne deine liebste Figur durch und male sie aus.",
+     "Jedes Kind für sich",
+     "Büroklammer hält das Papier auf der Uhr",
+     "Fertig, wenn Figur und Regel auf dem Fenster stehen.",
+     "Die Regel passt zur Figur, das prüft das Nachbarkind",
+     "Sternenfenster"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Unterrichtsgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Gibt eine Minute zum stillen Ansehen der Fenster an der Scheibe. Hängt dann je ein Fenster zu 2, 3, 4 und 5 weiter nebeneinander: „Was passiert mit der Figur, wenn der Sprung größer wird?“\nHakt nach: „Gilt das auch bei 5?“\nFragt: „Warum ist der Stern erst so spät wieder bei der 12?“\nStellt ein Rätsel: „Immer 1 weiter. Was entsteht?“\nBlitzlicht: „Beim Zeichnen ist mir gut gelungen …“",
+    "kinder": "Gehen an den Fenstern entlang.\nSagen: „Bei 2 sind es 6 Ecken, bei 3 sind es 4, bei 4 sind es 3.“\nBemerken: „Bei 5 sind es auf einmal ganz viele.“\nErklären: „Er trifft erst jede Zahl einmal. Dafür geht es fünfmal um die Uhr.“\nVermuten: „Eine Figur mit 12 Ecken, fast rund.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Sternenfenster"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Der Vergleich nebeneinander trennt, was die Kinder gezeichnet haben, von der Regel dahinter."
+   }
+  ],
+  "material": "2 Wollknäuel\nJe Kind: Lineal, gespitzter Bleistift, Buntstifte, 1 Stück Transparentpapier (A5), 1 Büroklammer\nDokumentenkamera, Klebestreifen für die Fensterscheibe",
+  "notizen": "Plan B\n– Verknotet sich die Wolle, legt die Uhr das Netz auf dem Boden ab, statt es zurückzuwickeln.\n– Kein Platz für zwei Stehkreise: eine Uhr mit 12 Kindern spielt, die anderen 12 zeigen die Würfe auf der Uhr mit, dann Wechsel.\n– Zeitnot: Das Sternenfenster entfällt, die Kinder malen eine Figur auf dem Blatt aus.\n– Wer früh fertig ist, gestaltet ein zweites Fenster mit anderer Regel.\nErwartete Ergebnisse\n– A Dreieck (3 Punkte), B Quadrat (4), C Sechseck (6), D Stern (alle 12 Punkte).\n– Oft wird der Startpunkt als erster Sprung mitgezählt. Dann schließt sich die Figur nicht.\nSicherheit\n– Das Wollknäuel wird von unten und sanft geworfen. Die gespannten Fäden liegen in Bauchhöhe, niemand läuft hindurch.\nOrganisation\n– Die Zahlenkarten liegen als Kreis am Boden bereit, bevor die Kinder kommen.",
+  "sachanalyse": "Die Zeichenuhr\n– Die Zeichenuhr ist ein gleichmäßig geteilter Kreis, mit dem sich durch Verbinden von Punkten mit gleichen Abständen regelmäßige und symmetrische Figuren zeichnen lassen [[pkepkzuhr pkepkzuhr:1]]\n– Ohne Nummern zählen die Kinder ständig Striche, darum hat die Uhr besser ein vollständiges Ziffernblatt [[pkepkzuhr pkepkzuhr:1]]\nGenau zeichnen\n– Geodreieck oder Lineal hält die Nichtschreibhand fest, während die Schreibhand zeichnet [[pkepkze]]\n– Unsichere Kinder können sich in einem Beraterkreis mit der Lehrkraft über das Zeichnen mit dem Lineal austauschen [[pkepkze]]\n– Auf Punktrastern verlieren Kinder leicht den Überblick, welche Punkte sie verbinden sollen [[pkepkze]]\nZiele und Muster\n– Linien, Figuren und Muster sollen mit Hilfsmitteln gezeichnet werden [[pkcwze]]\n– Zum Zeichnen gehört das Wissen, wie eine Zeichnung ausgeführt wird [[pkepkze]]",
+  "lernvoraussetzungen": "Die Kinder zählen bis 12 und in gleichen Schritten weiter, kennen das Zifferblatt und die Wörter Dreieck und Viereck. Sie haben schon mit dem Lineal gezeichnet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "von einer Zahl aus eine bestimmte Anzahl weiterzählen, auch über 12 hinaus zur 1",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "ein Lineal an zwei Punkten anlegen und festhalten",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Dreieck und Viereck benennen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Startpunkt wird als erster Schritt mitgezählt."
+    },
+    {
+     "t": "Je größer der Sprung, desto immer weniger Ecken hat die Figur."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Große Uhren mit eingekreisten Zielpunkten für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Forscheruhren mit weiteren Schrittzahlen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „immer … weiter“ mit dem Finger auf der Uhr sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zwei Uhrenkreise räumlich trennen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an der Zeichenuhr mit dem Lineal genau von Punkt zu Punkt Figuren nach einer Schrittregel zeichnen.",
+   "Der Schüler kann vor dem Zeichnen durch Zählen oder Zeigen auf der Uhr die Figur zu einer neuen Schrittregel vermuten.",
+   "Der Schüler kann beim Vergleich der vier Uhren mit den Wörtern „Ecken“ und „Punkte“ beschreiben, wie die Schrittzahl die Figur verändert."
+  ],
+  "vorher": [
+   {
+    "t": "Zahlenkarten, große Uhren und Forscheruhren drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Die vier Figuren selbst auf dem Blatt zeichnen und prüfen, ob die Uhren gut kopiert sind",
+    "tage": 1
+   },
+   {
+    "t": "Blatt kopieren, Transparentpapier auf A5 schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Platz für zwei Stehkreise schaffen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zahlenkarten der Uhr",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "7",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "8",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "9",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "10",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "11",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "12",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Große Uhren Basis",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='10 10 180 180'><circle cx='100' cy='100' r='72' fill='none' stroke='gray'/><path stroke='black' stroke-width='6' stroke-linecap='round' d='M136 38h0M162 64h0M172 100h0M162 136h0M136 162h0M100 172h0M64 162h0M38 136h0M28 100h0M38 64h0M64 38h0M100 28h0'/><circle cx='100' cy='28' r='7' fill='none' stroke='black'/><circle cx='162' cy='136' r='7' fill='none' stroke='black'/><circle cx='38' cy='136' r='7' fill='none' stroke='black'/><g font-family='sans-serif' font-size='11' text-anchor='middle'><text x='142' y='30'>1</text><text x='174' y='61'>2</text><text x='185' y='104'>3</text><text x='174' y='146'>4</text><text x='142' y='177'>5</text><text x='100' y='189'>6</text><text x='58' y='177'>7</text><text x='26' y='146'>8</text><text x='15' y='104'>9</text><text x='26' y='61'>10</text><text x='57' y='30'>11</text><text x='100' y='19'>12</text></g><text x='100' y='105' font-family='sans-serif' font-size='15' font-weight='bold' text-anchor='middle'>immer 4 weiter</text></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='10 10 180 180'><circle cx='100' cy='100' r='72' fill='none' stroke='gray'/><path stroke='black' stroke-width='6' stroke-linecap='round' d='M136 38h0M162 64h0M172 100h0M162 136h0M136 162h0M100 172h0M64 162h0M38 136h0M28 100h0M38 64h0M64 38h0M100 28h0'/><circle cx='100' cy='28' r='7' fill='none' stroke='black'/><circle cx='172' cy='100' r='7' fill='none' stroke='black'/><circle cx='100' cy='172' r='7' fill='none' stroke='black'/><circle cx='28' cy='100' r='7' fill='none' stroke='black'/><g font-family='sans-serif' font-size='11' text-anchor='middle'><text x='142' y='30'>1</text><text x='174' y='61'>2</text><text x='185' y='104'>3</text><text x='174' y='146'>4</text><text x='142' y='177'>5</text><text x='100' y='189'>6</text><text x='58' y='177'>7</text><text x='26' y='146'>8</text><text x='15' y='104'>9</text><text x='26' y='61'>10</text><text x='57' y='30'>11</text><text x='100' y='19'>12</text></g><text x='100' y='105' font-family='sans-serif' font-size='15' font-weight='bold' text-anchor='middle'>immer 3 weiter</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Forscheruhren Erweitert",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='10 10 180 180'><circle cx='100' cy='100' r='72' fill='none' stroke='gray'/><path stroke='black' stroke-width='6' stroke-linecap='round' d='M136 38h0M162 64h0M172 100h0M162 136h0M136 162h0M100 172h0M64 162h0M38 136h0M28 100h0M38 64h0M64 38h0M100 28h0'/><g font-family='sans-serif' font-size='11' text-anchor='middle'><text x='142' y='30'>1</text><text x='174' y='61'>2</text><text x='185' y='104'>3</text><text x='174' y='146'>4</text><text x='142' y='177'>5</text><text x='100' y='189'>6</text><text x='58' y='177'>7</text><text x='26' y='146'>8</text><text x='15' y='104'>9</text><text x='26' y='61'>10</text><text x='57' y='30'>11</text><text x='100' y='19'>12</text></g><text x='100' y='105' font-family='sans-serif' font-size='15' font-weight='bold' text-anchor='middle'>immer 6 weiter</text></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='10 10 180 180'><circle cx='100' cy='100' r='72' fill='none' stroke='gray'/><path stroke='black' stroke-width='6' stroke-linecap='round' d='M136 38h0M162 64h0M172 100h0M162 136h0M136 162h0M100 172h0M64 162h0M38 136h0M28 100h0M38 64h0M64 38h0M100 28h0'/><g font-family='sans-serif' font-size='11' text-anchor='middle'><text x='142' y='30'>1</text><text x='174' y='61'>2</text><text x='185' y='104'>3</text><text x='174' y='146'>4</text><text x='142' y='177'>5</text><text x='100' y='189'>6</text><text x='58' y='177'>7</text><text x='26' y='146'>8</text><text x='15' y='104'>9</text><text x='26' y='61'>10</text><text x='57' y='30'>11</text><text x='100' y='19'>12</text></g><text x='100' y='105' font-family='sans-serif' font-size='15' font-weight='bold' text-anchor='middle'>immer 7 weiter</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rätseluhren",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='10 10 180 180'><circle cx='100' cy='100' r='72' fill='none' stroke='gray'/><path stroke='black' stroke-width='6' stroke-linecap='round' d='M136 38h0M162 64h0M172 100h0M162 136h0M136 162h0M100 172h0M64 162h0M38 136h0M28 100h0M38 64h0M64 38h0M100 28h0'/><g font-family='sans-serif' font-size='11' text-anchor='middle'><text x='142' y='30'>1</text><text x='174' y='61'>2</text><text x='185' y='104'>3</text><text x='174' y='146'>4</text><text x='142' y='177'>5</text><text x='100' y='189'>6</text><text x='58' y='177'>7</text><text x='26' y='146'>8</text><text x='15' y='104'>9</text><text x='26' y='61'>10</text><text x='57' y='30'>11</text><text x='100' y='19'>12</text></g><text x='100' y='105' font-family='sans-serif' font-size='15' font-weight='bold' text-anchor='middle'>immer 9 weiter</text></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='10 10 180 180'><circle cx='100' cy='100' r='72' fill='none' stroke='gray'/><path stroke='black' stroke-width='6' stroke-linecap='round' d='M136 38h0M162 64h0M172 100h0M162 136h0M136 162h0M100 172h0M64 162h0M38 136h0M28 100h0M38 64h0M64 38h0M100 28h0'/><g font-family='sans-serif' font-size='11' text-anchor='middle'><text x='142' y='30'>1</text><text x='174' y='61'>2</text><text x='185' y='104'>3</text><text x='174' y='146'>4</text><text x='142' y='177'>5</text><text x='100' y='189'>6</text><text x='58' y='177'>7</text><text x='26' y='146'>8</text><text x='15' y='104'>9</text><text x='26' y='61'>10</text><text x='57' y='30'>11</text><text x='100' y='19'>12</text></g><text x='100' y='105' font-family='sans-serif' font-size='15' font-weight='bold' text-anchor='middle'>immer 8 weiter</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "immer 4 weiter: 12, 4, 8, 12. Dreieck, 3 Punkte.\nimmer 3 weiter: 12, 3, 6, 9, 12. Viereck (Quadrat), 4 Punkte.\nimmer 2 weiter: 12, 2, 4, 6, 8, 10, 12. Sechseck, 6 Punkte.\nimmer 5 weiter: 12, 5, 10, 3, 8, 1, 6, 11, 4, 9, 2, 7, 12. Stern, alle 12 Punkte.\nimmer 6 weiter: 12, 6, 12. Nur eine Linie hin und zurück.\nimmer 7 weiter: 12, 7, 2, 9, 4, 11, 6, 1, 8, 3, 10, 5, 12. Derselbe Stern wie bei 5, nur andersherum gezeichnet.\nimmer 1 weiter: Zwölfeck, alle 12 Punkte.\n\nReserve: immer 9 weiter: 12, 9, 6, 3, 12, dasselbe Quadrat wie bei 3. immer 8 weiter: 12, 8, 4, 12, dasselbe Dreieck wie bei 4."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Vorwärts wie rückwärts",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Gibt jedem Paar die zwei Rätseluhren: „Immer 9 weiter. Welche Figur entsteht? Vermutet erst.“\nLässt zeichnen und dann immer 8 weiter vermuten.\nFragt: „Warum kommt bei 9 dieselbe Figur wie bei 3? Zeig es mit dem Finger rückwärts.“",
+   "kinder": "Vermuten, dann zeichnet ein Kind und das andere sagt die Zahlen an.\nSehen: 9 weiter trifft 12, 9, 6, 3.\nZeigen mit dem Finger: „9 vor ist wie 3 zurück.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Rätseluhren"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, die C und D geprüft haben. Dieselbe Figur aus zwei Regeln zeigt, dass es auf die getroffenen Punkte ankommt und nicht auf die Richtung."
+  },
+  "dida": {
+   "exemplar": "Die Zeichenuhr zeigt an zwölf Punkten, wie eine einfache Regel eine regelmäßige Figur erzeugt. Dasselbe geschieht bei Mustern, Reihen und Ornamenten: Gleiche Schritte, immer wieder, bis man wieder am Anfang ist. Die Kinder erfahren, dass sich das Ergebnis einer Regel vorhersagen und zeichnend prüfen lässt.",
+   "gegenwart": "Das Zifferblatt kennen Zweitklässler von der Uhr, die sie gerade lesen lernen. Sterne und Vielecke malen sie gern, meist frei Hand und schief. Hier entsteht ein gleichmäßiger Stern, den sie sich allein kaum zugetraut hätten.",
+   "zukunft": "Die Sprünge auf der Uhr bereiten die Einmaleinsreihen und später Teiler und Vielfache vor. Genaues Verbinden von Punkt zu Punkt braucht man bei jeder Figur und bei Symmetrie. In Klasse 4 entstehen regelmäßige Figuren mit dem Zirkel.",
+   "struktur": "Zwölf Punkte liegen in gleichen Abständen auf einem Kreis. Die Schrittzahl bestimmt, welche Punkte der Linienzug trifft, und damit die Zahl der Ecken: bei 2 sind es sechs, bei 3 vier, bei 4 drei. Bei 5 werden alle zwölf getroffen, bevor sich die Figur schließt.",
+   "zugang": "Als lebende Uhr sind die Kinder selbst die Punkte und sehen am Faden, wie eine Figur wächst. Die Vermutung zur 5 läuft gegen das Muster der ersten drei Uhren. Der unerwartete Stern macht neugierig, warum er so lange braucht.",
+   "reduktion": "Die Uhr hat hier nur die zwölf Stundenpunkte statt aller 60 Striche. Winkel, Teiler und das Wort regelmäßig werden nicht erklärt; die Kinder sagen „alle Seiten sehen gleich aus“. Dass 5 und 12 keinen gemeinsamen Teiler haben, bleibt weg, die Kinder sehen nur, dass alle Zahlen drankommen.",
+   "methodik": "Die ersten beiden Regeln werden gespielt und danach gezeichnet, damit beim Zeichnen die Genauigkeit die einzige neue Hürde ist. Vor C und D wird vermutet, sonst wäre das Ergebnis nur nachgezogen. Eine Uhr mit Zahlen erspart das Abzählen von Strichen, und das Nachpausen auf Transparentpapier ist eine zweite Übung am Lineal mit einem Produkt für die Scheibe.",
+   "diff": "Alle zeichnen Figuren nach einer Schrittregel und vergleichen. Basis beginnt mit den großen Uhren mit eingekreisten Zielpunkten und zeichnet D zu zweit mit Ansagen. Erweitert arbeitet auf dem Blatt ohne Hilfe und danach mit den Forscheruhren 6 und 7. Die Lehrkraft entscheidet in der lebenden Uhr: Wer den Start mitzählt oder beim Weiterzählen über die 12 stockt, bekommt die großen Uhren.",
+   "schwierig": "Der Startpunkt wird als erster Sprung gezählt: Der Finger steht auf der 12, gezählt wird erst beim Weiterhüpfen. Die Linie läuft am Punkt vorbei: Lineal knapp unter beide Punkte legen und vor dem Ziehen nachsehen. Bei D hören Kinder bei der 10 auf: Die Frage „Bist du schon bei der 12?“ schickt sie weiter, die Zahlen werden daneben notiert."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Geheimnisse der Zeichenuhr",
+   "s": {
+    "titel": "Geheimnisse der Zeichenuhr",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Starte bei der 12. Verbinde mit dem Lineal.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 410 390'><text x='100' y='13' font-size='13' font-family='sans-serif' font-weight='bold' text-anchor='middle'>A: immer 4 weiter</text><circle cx='100' cy='105' r='70' fill='none' stroke='gray'/><path stroke='black' stroke-width='5' stroke-linecap='round' d='M135 44h0M161 70h0M170 105h0M161 140h0M135 166h0M100 175h0M65 166h0M39 140h0M30 105h0M39 70h0M65 44h0M100 35h0'/><g font-family='sans-serif' font-size='10' text-anchor='middle'><text x='140' y='38'>1</text><text x='170' y='68'>2</text><text x='181' y='108'>3</text><text x='170' y='149'>4</text><text x='140' y='179'>5</text><text x='100' y='190'>6</text><text x='60' y='179'>7</text><text x='30' y='149'>8</text><text x='19' y='109'>9</text><text x='30' y='68'>10</text><text x='59' y='38'>11</text><text x='100' y='28'>12</text></g><text x='310' y='13' font-size='13' font-family='sans-serif' font-weight='bold' text-anchor='middle'>B: immer 3 weiter</text><circle cx='310' cy='105' r='70' fill='none' stroke='gray'/><path stroke='black' stroke-width='5' stroke-linecap='round' d='M345 44h0M371 70h0M380 105h0M371 140h0M345 166h0M310 175h0M275 166h0M249 140h0M240 105h0M249 70h0M275 44h0M310 35h0'/><g font-family='sans-serif' font-size='10' text-anchor='middle'><text x='350' y='38'>1</text><text x='380' y='68'>2</text><text x='391' y='108'>3</text><text x='380' y='149'>4</text><text x='350' y='179'>5</text><text x='310' y='190'>6</text><text x='270' y='179'>7</text><text x='240' y='149'>8</text><text x='229' y='109'>9</text><text x='240' y='68'>10</text><text x='269' y='38'>11</text><text x='310' y='28'>12</text></g><text x='100' y='213' font-size='13' font-family='sans-serif' font-weight='bold' text-anchor='middle'>C: immer 2 weiter</text><circle cx='100' cy='305' r='70' fill='none' stroke='gray'/><path stroke='black' stroke-width='5' stroke-linecap='round' d='M135 244h0M161 270h0M170 305h0M161 340h0M135 366h0M100 375h0M65 366h0M39 340h0M30 305h0M39 270h0M65 244h0M100 235h0'/><g font-family='sans-serif' font-size='10' text-anchor='middle'><text x='140' y='238'>1</text><text x='170' y='268'>2</text><text x='181' y='308'>3</text><text x='170' y='349'>4</text><text x='140' y='379'>5</text><text x='100' y='390'>6</text><text x='60' y='379'>7</text><text x='30' y='349'>8</text><text x='19' y='308'>9</text><text x='30' y='268'>10</text><text x='59' y='238'>11</text><text x='100' y='228'>12</text></g><text x='310' y='213' font-size='13' font-family='sans-serif' font-weight='bold' text-anchor='middle'>D: immer 5 weiter</text><circle cx='310' cy='305' r='70' fill='none' stroke='gray'/><path stroke='black' stroke-width='5' stroke-linecap='round' d='M345 244h0M371 270h0M380 305h0M371 340h0M345 366h0M310 375h0M275 366h0M249 340h0M240 305h0M249 270h0M275 244h0M310 235h0'/><g font-family='sans-serif' font-size='10' text-anchor='middle'><text x='350' y='238'>1</text><text x='380' y='268'>2</text><text x='391' y='308'>3</text><text x='380' y='349'>4</text><text x='350' y='379'>5</text><text x='310' y='390'>6</text><text x='270' y='379'>7</text><text x='240' y='349'>8</text><text x='229' y='308'>9</text><text x='240' y='268'>10</text><text x='269' y='238'>11</text><text x='310' y='228'>12</text></g></svg>",
+     "ratio": 0.951,
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "Uhr",
+       "immer weiter",
+       "Punkte getroffen",
+       "Meine Figur"
+      ],
+      [
+       "A",
+       "4",
+       "[3]",
+       "[Dreieck]"
+      ],
+      [
+       "B",
+       "3",
+       "[4]",
+       "[Viereck]"
+      ],
+      [
+       "C",
+       "2",
+       "[6]",
+       "[Sechseck]"
+      ],
+      [
+       "D",
+       "5",
+       "[12]",
+       "[Stern]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}
