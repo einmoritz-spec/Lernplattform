@@ -51,6 +51,16 @@
   const TEILEN = '<svg viewBox="0 0 24 24"><path d="M12 15V3.5m0 0L7.5 8M12 3.5 16.5 8M7 11H5.5A1.5 1.5 0 0 0 4 12.5v6A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5v-6a1.5 1.5 0 0 0-1.5-1.5H17"/></svg>';
   const MENUE = '<svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></svg>';
 
+  // über der Leiste schweben, aber nur, wenn sie sichtbar ist und unten liegt (sie ist fest, darum kein offsetParent)
+  function platz() {
+    if (!el) return;
+    const leiste = d('ueber', '') && document.querySelector(d('ueber', ''));
+    const r = leiste && leiste.getClientRects().length ? leiste.getBoundingClientRect() : null;
+    const h = r && r.top > innerHeight / 2 ? r.height : 0;
+    el.style.bottom = `calc(${Math.round(h)}px + 12px + ${h ? '0px' : 'env(safe-area-inset-bottom, 0px)'})`;
+  }
+  window.addEventListener('hashchange', () => setTimeout(platz, 100));
+
   async function zeigen(art) {
     await pruefung;
     if (el || installiert || standalone()) return;
@@ -70,9 +80,7 @@
       <img class="ih-symbol" src="${d('symbol', '')}" alt="">
       <button class="ih-los" type="button"><b>Auf den Startbildschirm legen</b>${zeile}</button>
       <button class="ih-zu" type="button" aria-label="Nicht mehr anzeigen"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>`;
-    const leiste = d('ueber', '') && document.querySelector(d('ueber', ''));
-    const h = leiste && leiste.offsetParent ? leiste.getBoundingClientRect().height : 0;
-    el.style.bottom = `calc(${Math.round(h)}px + 12px + ${h ? '0px' : 'env(safe-area-inset-bottom, 0px)'})`;
+    platz();
     document.body.appendChild(el);
     requestAnimationFrame(() => requestAnimationFrame(() => el && el.classList.add('ih-an')));
     el.querySelector('.ih-zu').onclick = () => { merken(); weg(); };

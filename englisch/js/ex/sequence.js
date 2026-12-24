@@ -9,7 +9,8 @@ export function sequence(set, ctx){
     check(){
       state = order.map((i, p) => i === p);
       draw();
-      return { correct: state.filter(Boolean).length, total: order.length };
+      return { correct: state.filter(Boolean).length, total: order.length,
+        falsch: order.flatMap((i, p) => state[p] ? [] : [{ i: p, q: `Reihenfolge, Platz ${p + 1}`, e: set.items[i], r: set.items[p] }]) };
     },
     solve(){ order = set.items.map((_, i) => i); state = order.map(() => true); draw(); },
     reset: start

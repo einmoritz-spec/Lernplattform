@@ -1,0 +1,626 @@
+{
+ "thema": "sachunterricht/hilfe-institutionen",
+ "titel": "110 oder 112? Und was darf die Polizei eigentlich?",
+ "kurz": "Die Kinder entscheiden bei acht Fällen, wen sie rufen, sortieren Aufgaben der Polizei und prüfen, ob sie alles darf.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Die Polizei und andere Helfer bei Gefahr und Streit in das eigene Handeln einbeziehen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-24",
+    "t": "Ämter und Institutionen beim Umgang mit Konfliktsituationen in ihr Handeln einbeziehen"
+   }
+  },
+  "kinderziel": "Heute lerne ich, wann die 110 und wann die 112 hilft und was die Polizei darf.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Bildkarten",
+     "mass": "mit eigenen Worten",
+     "inhalt": "zwei Aufgaben der Polizei",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine Bildkarte und ein Wort",
+     "erw": "mit je einem Beispiel, das sie selbst erzählen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei den vorgelesenen Fällen",
+     "mass": "durch Hinlaufen zu einem von drei Plätzen",
+     "inhalt": "die passende Hilfe",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf das Fallbild",
+     "erw": "mit einem Satz, warum gerade diese Hilfe passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch über zwei kurze Geschichten",
+     "mass": "mit einem „weil“ oder „denn“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man nicht selbst hauen darf"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Nicht hauen, sondern …“",
+     "erw": "warum auch die Polizei sich an Regeln halten muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der Merkkarte",
+     "mass": "passend zu jeder Nummer",
+     "inhalt": "je einen Fall",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Aufkleben eines fertigen Fallbildchens",
+     "erw": "durch Malen eines eigenen Falls, bei dem zwei Helfer kommen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Woran erkennst du die Polizei?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt Polizeimütze (oder ein Bild), Kelle und das Bild vom Polizeiauto in die Mitte und wartet.\nFragt: „Wer ist das? Woran erkennst du es?“\nLegt sechs Bildkarten dazu und fragt bei jeder: „Macht das die Polizei?“ Die Karte wandert zum Ja oder Nein.\nSagt: „Die Polizei hat zwei große Aufgaben: Sie schützt vor Gefahren und sie sucht Leute, die etwas Verbotenes getan haben.“\nZeigt die 110 und die 112: „Heute findet ihr heraus, wann ihr welche Nummer braucht.“",
+    "kinder": "Sagen zum Beispiel „Polizei“, „Blaulicht“, „Uniform“, „Mütze“, „Auto mit Schrift“.\nEntscheiden: Verkehr regeln, Diebe suchen, beim Fest aufpassen und absperren sind Polizei. Feuer löschen und Brot backen nicht.\nErzählen kurz, wo sie die Polizei schon gesehen haben. Wer nichts erzählen mag, hört zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Polizeimütze oder Bild, Kelle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Polizei oder nicht?"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bild vom Polizeiauto"
+     }
+    ],
+    "kommentar": "Die Kinder kennen Polizei meist nur als Auto mit Blaulicht. Das Sortieren zeigt, dass mehrere Aufgaben dazugehören und andere Arbeit anderen gehört."
+   },
+   {
+    "phase": "Drei Plätze: Wen rufst du?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernspiel",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt drei Schilder in drei Ecken: 110, 112 und „Erst einem Großen sagen“. Legt in die Ecken 110 und 112 je ein Spielzeugtelefon.\nErklärt: „Notruf heißt: Jemand ist jetzt in Gefahr. Ist ein Großer da, hol ihn sofort. Zum Spielen wählen wir nie echte Nummern.“\nLiest einen Fall vor, zeigt das Bild: „Finger auf den Mund und überlegen.“ Nach dem Klatschen gehen alle zu einem Platz.\nLässt ein Kind am Telefon sagen: „Wo ist es? Was ist passiert?“ Fragt danach: „Warum hier?“\nNennt die Lösung und sagt beim Unfall: „Die Polizei kommt oft dazu.“",
+    "kinder": "Überlegen still und gehen dann ohne Rennen zum Platz.\nSpielen kurz den Anruf: „In der Schulstraße brennt es!“\nBegründen: „Da ist Rauch, das ist Feuer.“ oder „Der Roller ist schon lange weg, das hat Zeit.“\nWer falsch steht, geht ohne Kommentar zum neuen Platz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Eckenschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fallbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fälle zum Vorlesen"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Spielzeugtelefone"
+     }
+    ],
+    "kommentar": "Die Entscheidung mit dem ganzen Körper gelingt ohne Lesen. Der dritte Platz verhindert, dass jede Sorge als Notruf gilt.",
+    "auftrag": [
+     "12 Minuten",
+     "Hör den Fall, überlege still und geh zum passenden Schild.",
+     "Alle zusammen, jedes Kind entscheidet selbst",
+     "Fallbild und Schilder mit Bildern",
+     "Fertig, wenn alle acht Fälle gespielt sind.",
+     "Nach jedem Fall nennt die Lehrkraft die Lösung",
+     "Acht Fälle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zum Fallbild schauen, hingehen und beim Schild auf das Bild zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Am Platz mit „weil“ sagen, warum es diese Hilfe ist, und bei Fall 7 nennen, wer noch kommen muss."
+     }
+    ]
+   },
+   {
+    "phase": "Darf die Polizei alles? Darfst du selbst hauen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erzählt von Lea und Tim und zeigt das Streitbild: „Tim nimmt Lea den Ball weg.“\nSagt: „Lea ist im Recht, also darf sie Tim hauen.“ Stimmt: aufstehen, stimmt nicht: sitzen bleiben.\nFragt: „Was kann Lea stattdessen tun?“\nErzählt: „Ein Polizist hat Hunger und nimmt sich ein Eis, ohne zu bezahlen. Darf er das?“\nFasst zusammen: „Wer im Recht ist, darf trotzdem nicht einfach zuhauen. Die Polizei darf Leute festhalten, wenn ein Gesetz es erlaubt. Auch sie muss sich an Gesetze halten.“",
+    "kinder": "Stehen auf oder bleiben sitzen.\nSchlagen vor: „Stopp sagen“, „Eine Lehrerin holen“, „Mit Tim reden“.\nSagen: „Nein, der Polizist muss auch bezahlen.“\nWiederholen den Satz: „Nicht hauen, sondern Hilfe holen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Geschichten von Lea und Tim"
+     }
+    ],
+    "kommentar": "Die eigene Streitlage macht greifbar, warum Gewalt nicht jeder selbst anwenden darf. Das Eis zeigt, dass auch die Helfer Regeln haben."
+   },
+   {
+    "phase": "Meine Merkkarte: Wann rufe ich wen?",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Zeigt das Blatt und faltet es in der Mitte zur Karte.\nSagt: „Links die 110, rechts die 112. Zu jeder Nummer kommt ein Fall.“\nGibt Basiskindern Fallbildchen und Kleber.\nGeht herum und fragt: „Was ist auf deinem Bild passiert? Wer hilft?“\nBittet am Ende: „Zeig dein Bild dem Nachbarn. Der rät die Nummer.“",
+    "kinder": "Falten, malen oder kleben je einen Fall unter jede Nummer.\nZeigen dem Nachbarkind ihr Bild, es rät: „Hundertzehn.“\nBessern aus, wenn die Nummer nicht passt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Fallbildchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte, Klebestifte"
+     }
+    ],
+    "kommentar": "Jedes Kind legt für sich fest, welcher Fall zu welcher Nummer gehört. Das Raten beim Nachbarn prüft, ob das Bild eindeutig ist.",
+    "auftrag": [
+     "8 Minuten malen, 2 Minuten zeigen",
+     "Male oder klebe zu jeder Nummer einen Fall.",
+     "Jedes Kind für sich, dann zu zweit",
+     "Fallbilder an der Tafel",
+     "Fertig, wenn unter jeder Nummer ein Bild ist.",
+     "Das Nachbarkind errät die Nummer",
+     "Merkkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Je zwei fertige Fallbildchen aussuchen und unter 110 und 112 kleben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Selbst malen. Unter einer Nummer einen Fall, bei dem zwei Helfer zusammenkommen, und sagen, wer was tut."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was rätst du Kim?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Liest vor: „Kim ist allein zu Hause. Draußen hört sie Krach. Jemand bricht die Haustür nebenan auf.“\nFragt: „Was soll Kim tun? Erklärt es mit zwei Sätzen.“\nSichert: „Kim bleibt drinnen und geht nicht nachsehen. Sie ruft an.“\nFragt: „Und wenn Kims Puppe kaputt ist?“\nDaumenprobe: „Ich weiß, wann ich die 110 wähle und wann die 112.“\nLegt die Karte in die Mitte: „Nehmt eure Merkkarte mit nach Hause.“",
+    "kinder": "Raten: „110. Sie sagt, wo sie ist und was sie hört.“\nSagen: „Das ist kein Notruf, das sagt sie einem Großen.“\nZeigen mit dem Daumen und nennen offene Fragen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fall Kim"
+     }
+    ],
+    "kommentar": "Ein neuer Fall zeigt, ob die Regel übertragen wird und nicht nur die acht Antworten behalten sind."
+   }
+  ],
+  "material": "3 Eckschilder (Karten), 8 große Fallbilder, 6 Karten „Polizei oder nicht“, 2 Spielzeugtelefone, Polizeimütze oder Bild, Kelle aus Pappe\nJe Kind: 1 Blatt, Buntstifte, Klebestift\nFür etwa 8 Kinder: Fallbildchen zum Aufkleben",
+  "notizen": "Plan B\n– Zu wenig Platz für drei Ecken: Jedes Kind zeigt im Sitzen mit den Fingern 1 (110), 2 (112) oder die offene Hand (Großen).\n– Zeit knapp: nur sechs Fälle (1, 2, 3, 4, 6, 7) spielen.\nErwartete Lösungen\n– 1, 4, 7: 112. 2, 5: 110. 3, 6, 8: einem Großen sagen. Bei 7 ist auch 110 richtig begründbar, weil die Polizei Unfälle aufnimmt und Hilfe weitergibt.\nSicherheit\n– Nie echte Nummern wählen. Telefone ohne SIM und ohne Akku oder Spielzeug.\nSensibel\n– Manche Kinder haben schlechte Erfahrungen mit Polizei. Niemand muss erzählen. Berichtet ein Kind von Gewalt zu Hause, ruhig zuhören, später allein weiterreden und das Schutzkonzept der Schule beachten.",
+  "sachanalyse": "Zwei Nummern\n– Die 110 ist die bundesweit einheitliche Rufnummer der Polizei [[bnetza110]]\n– Die 112 ist die deutschlandweite, kostenlose Notrufnummer, sie erreicht die nächste Rettungsleitstelle und gilt europaweit [[dguveh 8]]\n– Die 112 ist auch der Notruf für die Feuerwehr [[bpbfw]]\nWas die Polizei tut\n– Sie ist mit der Abwehr von Gefahren und mit der Verfolgung von Straftaten betraut [[bpbpoliz]]\n– Zu ihren Aufgaben gehören auch die Verkehrssicherheit und der Schutz bei Großveranstaltungen [[gross25]]\n– Im Alltag begegnet man ihr vor allem bei Verkehrskontrollen, beim Aufnehmen von Anzeigen, etwa nach Diebstahl, und im öffentlichen Raum [[gross25]]\nWas sie darf\n– Sie ist bei ihrer Arbeit an Recht und Gesetz gebunden und muss verhältnismäßig handeln [[bpbpoliz]]\n– Zwang darf sie nur anwenden, wenn ihr das rechtlich erlaubt ist [[bpbpoliz]]\n– Der Gedanke hinter dem Gewaltmonopol: Menschen sollen sich nicht mit Gewalt aneinander rächen [[grutzpalk]]\n– Die Grenze der Staatsgewalt liegt nach allgemeiner Auffassung in den Gesetzen [[grutzpalk]]",
+  "lernvoraussetzungen": "Die Kinder kennen Polizei und Feuerwehr vom Sehen und haben schon gestritten und Hilfe geholt. Lesen ist nicht nötig, Ziffern werden gezeigt und nachgesprochen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Ziffern 0, 1 und 2 wiedererkennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "beim Bewegen auf ein Signal warten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Meinung mit Aufstehen oder Sitzenbleiben zeigen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die 112 und die 110 sind austauschbar.",
+     "b": [
+      "dguveh",
+      "8"
+     ]
+    },
+    {
+     "t": "Die Polizei darf alles."
+    },
+    {
+     "t": "Wer im Recht ist, darf dafür hauen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fertige Fallbildchen zum Aufkleben für Kinder, die noch nicht malen mögen",
+     "art": "diff"
+    },
+    {
+     "t": "Begründen und Zwei-Helfer-Fall für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Notruf, Polizei, Feuerwehr, Gefahr mit Bild und Geste einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Drei Ecken frei räumen, Wege besprechen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eckschilder, Fallbilder, Fallbildchen und die Karten „Polizei oder nicht“ drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Polizeimütze oder Bild, Kelle und zwei Spielzeugtelefone bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Überlegen, ob ein Kind schwierige Erfahrungen mit der Polizei hat, und mit der Klassenleitung abstimmen",
+    "tage": 3
+   },
+   {
+    "t": "Drei Ecken im Raum freiräumen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fallbilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Rauch in der Küche",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='12' y='30' width='76' height='62' rx='0' fill='none'/><path d='M50 30V92M12 60H88'/><path d='M28 88C16 80 22 70 28 66C28 74 34 74 34 66C44 74 44 84 36 88Z' fill='%23888'/><path d='M62 26C54 22 58 14 66 16C66 6 82 6 82 16C92 16 92 28 82 28H64Z' fill='%23ccc'/><path d='M60 55q6-8 0-16M72 55q6-8 0-16'/></svg>"
+     },
+     {
+      "v": "Zwei schlagen sich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(28 34) scale(1.2)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M-10 18L0 8L20 2'/></g><g transform='translate(72 34) scale(1.2)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M10 18L0 8L-20 2'/></g><path d='M50 18L53 30L64 26L56 36L66 44L53 43L50 56L47 43L34 44L44 36L36 26L47 30Z' fill='%23bbb' stroke-width='2'/><path d='M6 92H94'/></svg>"
+     },
+     {
+      "v": "Roller weg",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 74H64L72 30M64 30H82' stroke-dasharray='6 6'/><circle cx='20' cy='80' r='9' stroke-dasharray='5 5'/><circle cx='70' cy='80' r='9' stroke-dasharray='5 5'/><text x='38' y='50' font-size='40' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>?</text><path d='M6 92H94'/></svg>"
+     },
+     {
+      "v": "Vom Baum gefallen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 92V50M30 92V50'/><circle cx='26' cy='34' r='22' fill='%23ddd'/><path d='M6 92H96'/><circle cx='52' cy='82' r='8' fill='none'/><path d='M60 84L76 82L90 90M76 82L92 76M66 83L70 72'/><text x='64' y='58' font-size='17' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Au!</text></svg>"
+     },
+     {
+      "v": "Fenster kaputt, jemand klettert",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='34' y='14' width='56' height='62' rx='0' fill='none'/><path d='M62 14V76M34 45H90'/><path d='M46 22L54 34L48 40L58 52M54 34L62 30' stroke-width='2'/><circle cx='20' cy='46' r='9' fill='white'/><rect x='11' y='36' width='18' height='7' rx='0' fill='black'/><path d='M20 55L26 72L44 66M26 72L16 92M26 72L34 92M22 60L42 46'/><path d='M6 92H94'/></svg>"
+     },
+     {
+      "v": "Knie aufgeschürft",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='30' cy='24' r='11' fill='none'/><path d='M30 35L34 62L64 50L70 86M34 62L56 66L56 88M32 44L54 44'/><rect x='56' y='43' width='16' height='13' rx='4' fill='%23999'/><path d='M60 46L68 52M68 46L60 52' stroke='white' stroke-width='2'/><path d='M10 90H92'/></svg>"
+     },
+     {
+      "v": "Unfall an der Kreuzung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 76V62L10 60L16 48H30L38 60L42 62V76Z'/><circle cx='13' cy='78' r='6' fill='black'/><circle cx='33' cy='78' r='6' fill='black'/><circle cx='46' cy='84' r='11' fill='none'/><circle cx='84' cy='84' r='11' fill='none'/><path d='M46 84L60 70L84 84M60 70L54 62M60 70L74 66'/><circle cx='58' cy='42' r='7' fill='none'/><path d='M66 45L82 46L94 56M82 46L90 34'/><path d='M40 34L34 24M46 30L44 18M52 30L58 20'/></svg>"
+     },
+     {
+      "v": "Schlüssel verloren",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='30' cy='62' r='16' fill='none'/><circle cx='30' cy='62' r='6' fill='none'/><path d='M46 62H88M76 62V76M86 62V74'/><text x='58' y='40' font-size='38' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>?</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Eckenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "110 Polizei",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 76V58L20 55L32 38H68L82 55L94 60V76Z'/><path d='M35 44H48V55H27ZM54 44H65L75 55H54Z'/><rect x='42' y='28' width='18' height='9' rx='2' fill='black'/><path d='M36 26L31 21M66 26L71 21M51 22V16'/><circle cx='25' cy='78' r='9' fill='black'/><circle cx='25' cy='78' r='3' fill='white'/><circle cx='75' cy='78' r='9' fill='black'/><circle cx='75' cy='78' r='3' fill='white'/><text x='50' y='66' font-size='9' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>POLIZEI</text></svg>"
+     },
+     {
+      "v": "112 Feuerwehr, Rettung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='42' width='56' height='34' rx='0' fill='%23bbb'/><path d='M62 50H82L94 62V76H62Z'/><rect x='68' y='54' width='12' height='9' rx='0' fill='white'/><path d='M8 30H70M8 38H70M16 30V38M28 30V38M40 30V38M52 30V38M64 30V38'/><rect x='74' y='42' width='10' height='7' rx='0' fill='black'/><circle cx='22' cy='78' r='9' fill='black'/><circle cx='22' cy='78' r='3' fill='white'/><circle cx='78' cy='78' r='9' fill='black'/><circle cx='78' cy='78' r='3' fill='white'/></svg>"
+     },
+     {
+      "v": "Großen sagen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(38 28) scale(1.35)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M-13 22L0 7L16 24'/></g><g transform='translate(70 52) scale(0.85)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M-12 22L0 8L10 18'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Polizei oder nicht?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Verkehr regeln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(30 34) scale(1.2)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M-10 20L0 8L18 -6'/><rect x='-9' y='-19' width='18' height='6' rx='0' fill='black'/><path d='M-11 -13H11'/></g><circle cx='58' cy='20' r='9' fill='white'/><path d='M52 14L64 26'/><path d='M56 80V70L62 68L68 60H86L92 68L96 70V80Z'/><circle cx='66' cy='82' r='6' fill='black'/><circle cx='88' cy='82' r='6' fill='black'/><path d='M6 92H96'/></svg>"
+     },
+     {
+      "v": "Diebe suchen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='40' cy='38' r='24' fill='white'/><path d='M57 56L82 82' stroke-width='9'/><g fill='black' stroke='none'><ellipse cx='32' cy='44' rx='5' ry='8'/><ellipse cx='48' cy='30' rx='5' ry='8'/></g><path d='M10 90h8M30 90h8M50 90h8'/></svg>"
+     },
+     {
+      "v": "Beim Fest aufpassen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(24 42) scale(1.1)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M-12 20L0 8L12 20'/><rect x='-9' y='-19' width='18' height='6' rx='0' fill='black'/><path d='M-11 -13H11'/></g><circle cx='56' cy='24' r='9' fill='%23999'/><circle cx='74' cy='18' r='9' fill='white'/><circle cx='88' cy='30' r='9' fill='%23ccc'/><path d='M56 33L64 62M74 27L68 62M88 39L70 62'/><g transform='translate(66 66) scale(0.6)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M-10 18L0 8L4 -4'/></g><g transform='translate(88 68) scale(0.6)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M-10 18L0 8L10 18'/></g></svg>"
+     },
+     {
+      "v": "Gefahr absperren",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(78 34) scale(1.2)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M-22 10L0 8L12 20'/><rect x='-9' y='-19' width='18' height='6' rx='0' fill='black'/><path d='M-11 -13H11'/></g><path d='M6 56L56 56M6 66L56 66M12 56L18 66M26 56L32 66M40 56L46 66'/><path d='M8 48V88M54 48V88'/><path d='M22 90L32 70L42 90Z' fill='%23999'/><path d='M4 92H96'/></svg>"
+     },
+     {
+      "v": "Feuer löschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(28 38) scale(1.15)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M-10 20L0 8L18 14'/></g><rect x='19' y='16' width='18' height='9' rx='4' fill='black'/><path d='M48 54q18-16 34 6M48 54q16-6 30 16' stroke-dasharray='3 5'/><path d='M80 90C66 82 72 68 80 62C80 72 86 72 86 64C98 74 96 88 88 90Z' fill='%23888'/><path d='M6 92H96'/></svg>"
+     },
+     {
+      "v": "Brot backen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='14' y='24' width='72' height='66' rx='4' fill='white'/><path d='M14 40H86'/><circle cx='28' cy='32' r='3' fill='black'/><circle cx='42' cy='32' r='3' fill='black'/><rect x='24' y='50' width='52' height='30' rx='0' fill='none'/><path d='M32 76C28 56 72 56 68 76Z' fill='%23bbb'/><path d='M42 62l6 8M54 62l6 8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fälle und Geschichten",
+    "art": "text",
+    "text": "1 Frau Adler sieht: Bei den Nachbarn brennt die Küche. Aus dem Fenster kommt dicker Rauch. (112)\n2 Auf dem Marktplatz schlagen sich zwei Männer und hören nicht auf. (110)\n3 Ben ruft: Mein Roller ist seit gestern weg! (Großen)\n4 Ali ist vom Baum gefallen. Er liegt da und kann nicht aufstehen. (112)\n5 Jemand schlägt gerade das Fenster nebenan ein und klettert ins Haus. (110)\n6 Mia ist hingefallen. Ihr Knie ist ein bisschen aufgeschürft. (Großen)\n7 An der Kreuzung ist ein Auto gegen ein Fahrrad gefahren. Die Frau liegt am Boden und blutet. (112)\n8 Jule hat ihren Haustürschlüssel verloren. (Großen)\nRegel: Ist ein Großer in der Nähe, hol ihn sofort.\n\nLea und Tim: Tim nimmt Lea den Ball weg. Lea wird wütend. Stimmt das: Lea ist im Recht, also darf sie Tim hauen?\n\nDas Eis: Ein Polizist hat Hunger. Er nimmt sich ein Eis und bezahlt nicht. Darf er das?\n\nKim: Kim ist allein zu Hause. Draußen hört sie Krach. Jemand bricht die Haustür nebenan auf. Was soll Kim tun?"
+   },
+   {
+    "id": "k5",
+    "name": "Fallbildchen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Rauch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='12' y='30' width='76' height='62' rx='0' fill='none'/><path d='M50 30V92M12 60H88'/><path d='M28 88C16 80 22 70 28 66C28 74 34 74 34 66C44 74 44 84 36 88Z' fill='%23888'/><path d='M62 26C54 22 58 14 66 16C66 6 82 6 82 16C92 16 92 28 82 28H64Z' fill='%23ccc'/><path d='M60 55q6-8 0-16M72 55q6-8 0-16'/></svg>"
+     },
+     {
+      "v": "Sturz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 92V50M30 92V50'/><circle cx='26' cy='34' r='22' fill='%23ddd'/><path d='M6 92H96'/><circle cx='52' cy='82' r='8' fill='none'/><path d='M60 84L76 82L90 90M76 82L92 76M66 83L70 72'/><text x='64' y='58' font-size='17' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Au!</text></svg>"
+     },
+     {
+      "v": "Einbruch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='34' y='14' width='56' height='62' rx='0' fill='none'/><path d='M62 14V76M34 45H90'/><path d='M46 22L54 34L48 40L58 52M54 34L62 30' stroke-width='2'/><circle cx='20' cy='46' r='9' fill='white'/><rect x='11' y='36' width='18' height='7' rx='0' fill='black'/><path d='M20 55L26 72L44 66M26 72L16 92M26 72L34 92M22 60L42 46'/><path d='M6 92H94'/></svg>"
+     },
+     {
+      "v": "Schlägerei",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(28 34) scale(1.2)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M-10 18L0 8L20 2'/></g><g transform='translate(72 34) scale(1.2)'><circle cx='0' cy='-8' r='8' fill='none'/><path d='M0 0V26L-9 46M0 26L9 46'/><path d='M10 18L0 8L-20 2'/></g><path d='M50 18L53 30L64 26L56 36L66 44L53 43L50 56L47 43L34 44L44 36L36 26L47 30Z' fill='%23bbb' stroke-width='2'/><path d='M6 92H94'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Helfer, ein Unfall",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Zeigt noch einmal Fall 7 (Unfall an der Kreuzung).\nSagt: „Einer ist Rettung, einer ist Polizei. Was tut jeder an der Unfallstelle?“\nFragt zwei Paare: „Warum braucht es beide?“",
+   "kinder": "Spielen: Die Rettung versorgt die Frau, die Polizei sperrt ab und regelt den Verkehr.\nSagen: „Damit nicht noch ein Unfall passiert und die Frau Hilfe bekommt.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Fallbild Unfall"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Merkkarten früh fertig sind. Das Spiel zeigt, dass Helfer mit verschiedenen Aufgaben zusammenarbeiten."
+  },
+  "dida": {
+   "exemplar": "Die Polizei steht für Einrichtungen, die für alle da sind und dabei selbst an Regeln gebunden sind. An ihr lässt sich früh zeigen, dass Helfen und Macht zusammengehören und dass Macht Grenzen braucht.",
+   "gegenwart": "Die Kinder sehen Polizeiautos auf dem Schulweg und hören Sirenen. Streit um Dinge auf dem Pausenhof kennen alle, und viele haben zu Hause gehört, dass man bei Gefahr eine Nummer wählt.",
+   "zukunft": "Aus der Unterscheidung Notfall oder nicht wächst später das Absetzen eines vollständigen Notrufs. Die Frage, was die Polizei darf, führt in Klasse 3 und 4 zu Regeln, Gesetzen und Rechten.",
+   "struktur": "Die Wahl der Hilfe hängt davon ab, ob jemand jetzt in Gefahr ist und was für eine Gefahr es ist. Die Polizei schützt und verfolgt Straftaten, darf das aber nur nach Gesetz. Wer im Recht ist, holt Hilfe, statt selbst zuzuschlagen.",
+   "zugang": "Mütze, Kelle und Blaulichtauto sind sofort erkennbar. Die acht Fälle mit Bild lassen sich ohne Lesen entscheiden, weil das Laufen zum Schild die Antwort ist. Die Geschichte vom Ball holt den eigenen Streit herein.",
+   "reduktion": "Gewählt sind zwei Nummern und eine dritte Antwort für alles, was Zeit hat. Gewaltmonopol, Verhältnismäßigkeit und Zuständigkeiten bleiben weg. Der Satz „auch die Polizei muss sich an Gesetze halten“ vereinfacht den Rechtsstaat, bleibt aber richtig.",
+   "methodik": "Erst wird geklärt, wer die Polizei ist, dann entschieden, wann man sie ruft. Die Frage nach den Grenzen kommt danach, weil die Kinder dafür schon wissen müssen, was Polizei tut. Die Merkkarte sichert die Zuordnung zum Mitnehmen.",
+   "diff": "Alle entscheiden bei den Fällen und gestalten die Merkkarte. Basis klebt fertige Bildchen und antwortet durch Zeigen. Erweitert malt selbst, begründet und erfindet den Fall mit zwei Helfern. Wer beim dritten Fall nur den anderen nachläuft, bekommt vorher das Fallbild in die Hand.",
+   "schwierig": "Kinder wählen bei jedem Fall 110 oder 112, auch beim Schlüssel: dann fragen, ob jetzt jemand in Gefahr ist. Kinder glauben, selbst hauen sei erlaubt, wenn man im Recht ist: auf die Folge für Tim lenken. Ein Kind hat Angst vor der Polizei: nicht ausfragen, ruhig erklären, wozu sie da ist.",
+   "bildung": "Die Kinder erfahren, dass sie bei Gefahr nicht allein sind und selbst handeln können, indem sie Hilfe holen. Sie erleben, dass auch Stärkere und Helfer an Regeln gebunden sind.",
+   "lernaufgabe": "„Wen rufst du, und warum?“ Acht Fälle verlangen eine eigene Entscheidung, bevor die Lösung genannt wird. Weil ein Fall erlaubt, gar keinen Notruf zu wählen, müssen die Kinder wirklich prüfen.",
+   "momente": "Beim Loslaufen: Schaut das Kind auf das Bild oder auf die anderen? Beim Begründen: Nennt es die Gefahr? Bei Lea und Tim: Schlägt es eine gewaltfreie Lösung vor? Bei Kim: Wählt es die 110 und sagt, wo und was."
+  },
+  "ziele": [
+   "Der Schüler kann an den Bildkarten mit eigenen Worten zwei Aufgaben der Polizei nennen.",
+   "Der Schüler kann bei den vorgelesenen Fällen durch Hinlaufen zu einem von drei Plätzen die passende Hilfe auswählen.",
+   "Der Schüler kann im Gespräch über zwei kurze Geschichten mit einem „weil“ oder „denn“ begründen, warum man nicht selbst hauen darf.",
+   "Der Schüler kann auf der Merkkarte passend zu jeder Nummer je einen Fall darstellen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "klasse": "1",
+   "name": "Meine Merkkarte: Wann rufe ich wen?",
+   "kurz": "Zu 110 und 112 je einen Fall malen oder kleben.",
+   "s": {
+    "titel": "Wann rufe ich wen?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Male oder klebe zu jeder Nummer einen Fall.",
+     "loesung": "110: Einbruch. 112: Rauch.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 92' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(36 0) scale(0.9)'><path d='M6 76V58L20 55L32 38H68L82 55L94 60V76Z'/><path d='M35 44H48V55H27ZM54 44H65L75 55H54Z'/><rect x='42' y='28' width='18' height='9' rx='2' fill='black'/><path d='M36 26L31 21M66 26L71 21M51 22V16'/><circle cx='25' cy='78' r='9' fill='black'/><circle cx='25' cy='78' r='3' fill='white'/><circle cx='75' cy='78' r='9' fill='black'/><circle cx='75' cy='78' r='3' fill='white'/><text x='50' y='66' font-size='9' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>POLIZEI</text></g><g transform='translate(222 0) scale(0.9)'><rect x='6' y='42' width='56' height='34' rx='0' fill='%23bbb'/><path d='M62 50H82L94 62V76H62Z'/><rect x='68' y='54' width='12' height='9' rx='0' fill='white'/><path d='M8 30H70M8 38H70M16 30V38M28 30V38M40 30V38M52 30V38M64 30V38'/><rect x='74' y='42' width='10' height='7' rx='0' fill='black'/><circle cx='22' cy='78' r='9' fill='black'/><circle cx='22' cy='78' r='3' fill='white'/><circle cx='78' cy='78' r='9' fill='black'/><circle cx='78' cy='78' r='3' fill='white'/></g><text x='22' y='52' font-size='24' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>110</text><text x='207' y='52' font-size='24' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>112</text><path d='M180 0V90' stroke-dasharray='5 5'/></svg>",
+     "ratio": 0.2556,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 180,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "n": 2,
+     "h": 145,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ]
+  }
+ ]
+}

@@ -42,6 +42,10 @@ Neue Bilder (aus PDFs ausgeschnitten oder einzeln hochgeladen) immer als WebP ab
 
 Stand 15.12.2026: Alle Bilder unter `bilder/` sind WebP (keine PNG/JPG mehr). Eingescannte Kopiervorlagen aus Materialbänden (`bilder/material/`, A4 mit 300 dpi) immer verlustfrei speichern (`lossless=True`), damit der Druck nicht leidet; Fotos dürfen visuell verlustfrei sein. Bausteine hängen `".webp"` an (Standard in `bausteine-bild.js`/`bausteine-spiele.js`). Nachschlage-PDFs unter `literatur/` sind mit Ghostscript verkleinert (Fotos 200 dpi, Strichbilder 600 dpi, Text unverändert); Duden-Bände außer gsg und lkb sind Originale, weil sie kaum kleiner wurden.
 
+## Bildquellen (Moritz, 24.12.2026)
+- **Kein Bild ohne Quelle:** Jedes Bild, das in die App oder auf ein Blatt kommt, auch jeder Ausschnitt, den Moritz schickt, bekommt im selben Schritt seine Quelle in `tools/bildquellen.json` (Buchkürzel und gedruckte Seite). Ist sie unklar, Moritz fragen, nie raten.
+- Danach `python3 tools/bildquellen_pruefen.py` (muss „0 Fehler“ melden). Aufbau und Regeln: `plan/BILDQUELLEN.md`.
+
 ## Lizenzen (seit BZfE, Dezember 2026)
 - Hefte mit freier Lizenz (z. B. CC BY-NC-SA 4.0): PDF nach `literatur/<reihe>/<id>.pdf`, in `literatur.json` `"pdf"` und `"lizenz"` eintragen (erscheint klein unter dem Werk). Zeichnungen und eigene Fotos daraus dürfen mit Lizenzangabe ins Portal.
 - Voucher-/Download-Zugänge (Links, Passwörter) nie ins Repo schreiben.

@@ -1,0 +1,645 @@
+{
+ "thema": "sachunterricht/energie",
+ "titel": "Die Batterie ist leer. Wo ist die Energie hin?",
+ "kurz": "An vier Stationen verfolgen die Kinder die Energie, legen Energieketten und finden heraus, dass am Ende Wärme bleibt, die niemand mehr nutzen kann.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An Versuchen erforschen, dass Energie umgewandelt wird und am Ende oft als nicht mehr nutzbare Wärme bleibt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "aus Phänomenen sinnvolle Fragen ableiten und die Bedeutung des Experimentierens für das Erforschen von naturwissenschaftlichen Zusammenhängen erkennen (BO),"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wohin die Energie geht, wenn etwas „leer“ ist oder stehen bleibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den vier Stationen",
+     "mass": "mit den Forscherfragen",
+     "inhalt": "die beobachteten Veränderungen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit „erst“ und „dann“",
+     "erw": "mit der Angabe, woher die Energie kommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Kettenkarten",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "zu jedem Versuch eine Energiekette",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Karten",
+     "erw": "mit allen Zwischenschritten wie Spannung, Höhe oder Strom"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Ketten an der Tafel",
+     "mass": "mit einem Beispiel",
+     "inhalt": "die Wärme am Ende",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an der Kette der reibenden Hände",
+     "erw": "auch dort, wo man die Wärme nicht fühlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "ohne das Wort „weg“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wohin die Energie der leeren Batterie gegangen ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Energie ist jetzt …“",
+     "erw": "mit dem Grund, warum man die Wärme nicht zurückholen kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Lampe bleibt dunkel",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Knipst wortlos eine Taschenlampe mit leerer Batterie an. Nichts passiert. Legt eine neue Batterie ein: Sie leuchtet.\nHält die alte Batterie hoch: „Die ist leer, sagt man. In ihr war Energie. Wo ist sie jetzt?“\nSchreibt drei Vermutungen mit Namen an die Tafel, ohne zu bewerten.",
+    "kinder": "Vermuten: „Die ist weg.“ „Die hat die Lampe verbraucht.“ „Die ist im Licht.“\nEin Kind fragt vielleicht: „Kann man sie wieder reintun?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Taschenlampe, 1 leere und 1 neue Batterie"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Lösung"
+     }
+    ],
+    "kommentar": "Die echte dunkle Lampe macht aus der Redewendung eine Frage. Die Vermutungen mit Namen bleiben stehen und werden am Ende geprüft."
+   },
+   {
+    "phase": "Forscherauftrag: Ketten legen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Ihr jagt heute die Energie. An jedem Ort fragt ihr: Was verändert sich? Woher kommt die Energie? Wohin geht sie?“\nMacht es vor: Hebt ein Buch hoch und heftet die Karten „Muskel“ und „Höhe“ nebeneinander: „Erst steckt die Energie in meinen Muskeln, dann im hochgehobenen Buch.“\nLiest alle acht Kartenwörter vor und erklärt „Spannung“ mit einem gedehnten Gummiband.\nZeigt die vier Stationen und den Wechsel im Uhrzeigersinn.",
+    "kinder": "Sprechen die Wörter nach und zeigen zu jedem eine Bewegung.\nFragen nach: „Ist Spannung wie beim Gummi?“\nWiederholen den Auftrag in eigenen Worten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Kettenkarten für die Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Buch, 1 Gummiband"
+     }
+    ],
+    "kommentar": "Die Karten sind vor dem Versuch bekannt. So können die Kinder an den Stationen über die Sache reden und müssen nicht nach Wörtern suchen."
+   },
+   {
+    "phase": "Auf Energiejagd an vier Stationen",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Hat jede Station doppelt aufgebaut, acht Tische für acht Gruppen zu dritt.\nStellt den Timer auf 4 Minuten und gibt das Wechselzeichen.\nGeht herum und fragt: „Wodurch hat es sich bewegt?“ „Und als es stehen blieb?“\nGibt Gruppen, die nicht beginnen, nur die drei Karten für die kurze Kette.",
+    "kinder": "Probieren aus, legen die Karten in eine Reihe und tragen die Kette in ihr Blatt ein.\nPrüfen mit der Hand oder Wange, ob sie Wärme fühlen, und kreuzen an.\nStellen fest: „Bei den Händen ist es warm. Bei der Murmel merkt man nichts.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kettenkarten für die Tische"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Energiejagd"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Handkurbel-Lampen, 2 Aufziehtiere, 2 Schüsseln mit je 1 Murmel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Vier verschiedene Vorgänge mit denselben drei Fragen zeigen, dass Energie überall nur den Ort und das Aussehen wechselt. Dass man Wärme oft nicht spürt, wird selbst erlebt.",
+    "auftrag": [
+     "17 Minuten, 4 Minuten je Station",
+     "Probiert, legt die Kette und schreibt sie auf.",
+     "In der Dreiergruppe: ein Kind macht, eins legt, eins schreibt, dann Rollenwechsel",
+     "Stationskarte, Kettenkarten, Lehrkraft",
+     "Fertig, wenn an jeder Station eine Kette und ein Kreuz im Blatt stehen.",
+     "Vergleich an der Tafel",
+     "Blatt „Energiejagd“, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe legt an jeder Station eine kurze Kette aus drei Karten: Muskel, Bewegung und das, was zuletzt passiert (Wärme, bei der Lampe Licht)."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe legt die ganze Kette mit Spannung, Höhe oder Strom und überlegt, wo am Ende die Wärme bleibt."
+     }
+    ]
+   },
+   {
+    "phase": "Wo steckt am Ende die Wärme?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt vier Gruppen je eine Kette an die Tafel heften, die anderen prüfen.\nFragt an jedem Kettenende: „Wird hier etwas warm? Habt ihr es gefühlt?“ und heftet eine Wärmekarte mit Fragezeichen daneben, wo niemand etwas fühlte.\nErklärt: „Auch die rollende Murmel und das Aufziehtier erwärmen ihre Umgebung ein ganz kleines bisschen. Das ist so wenig, dass man es nicht spürt. Nachweisen kann man es nur mit sehr genauen Messgeräten.“\nFragt: „Kann ich die Wärme aus dem Zimmer einsammeln und damit die Lampe wieder leuchten lassen?“\nBittet: „Ergänzt in eurem Blatt die Wärme, wo sie noch fehlt.“",
+    "kinder": "Heften, vergleichen und berichtigen.\nSagen: „Bei der Kurbellampe kommt nach dem Licht noch Wärme.“\nÜberlegen: „Die Wärme ist überall verteilt, die kann man nicht fangen.“\nTragen in ihrem Blatt die Wärme am Ende nach, wo sie noch fehlt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Kettenkarten für die Tafel"
+     }
+    ],
+    "kommentar": "Erst an der Tafel wird das Gemeinsame sichtbar: Jede Kette endet bei der Wärme. Die Grenze des Fühlens wird offen gesagt statt behauptet, man spüre es immer."
+   },
+   {
+    "phase": "Reflexion: Weg ist nicht weg",
+    "min": 7,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Zeigt wieder die leere Batterie und die Vermutungen vom Anfang.\nSagt: „Schreibe den Satz „Die Batterie ist leer“ neu und sage, wohin die Energie ging. Das Wort „weg“ ist verboten.“\nLässt drei Kinder vorlesen, heftet dabei die Kette „Batterie, Strom, Licht, Wärme“ an und vergleicht mit den Vermutungen an der Tafel.\nSammelt die Blätter ein.",
+    "kinder": "Schreiben zum Beispiel: „Die Energie aus der Batterie ist zu Licht und Wärme geworden.“\nLesen vor und sagen, was sie über ihre erste Vermutung jetzt denken.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Energiejagd"
+     }
+    ],
+    "kommentar": "Der umgeschriebene Satz verlangt, den neuen Ort der Energie zu benennen. Daran sieht die Lehrkraft, wer die Umwandlung verstanden hat.",
+    "auftrag": [
+     "7 Minuten",
+     "Schreibe den Satz neu, ohne das Wort „weg“.",
+     "Allein",
+     "Die Ketten an der Tafel",
+     "Fertig, wenn ein Satz mit Licht oder Wärme dasteht.",
+     "Drei Kinder lesen vor, die Klasse prüft: Kommt „weg“ vor?",
+     "Blatt „Energiejagd“, Aufgaben 2 und 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 2 mit dem Satzanfang „Die Energie ist jetzt …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Aufgabe 3: erklären, warum die Wärme im Zimmer nicht zurück in die Batterie kommt."
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Unsere Kette von zu Hause",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Sucht euch zu zweit ein Gerät aus der Klasse oder von zu Hause, zum Beispiel Föhn, Fahrradlampe oder Toaster. Ihr schaltet nichts ein. Legt die Kette und sagt, wo die Wärme ist.“\nFragt nach: „Womit beginnt eure Kette?“",
+   "kinder": "Legen mit den Karten zum Beispiel „Strom, Bewegung, Wärme“ für den Föhn und begründen: „Hinten ist er auch warm.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Kettenkarten für die Tische"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Ketten an der Tafel schnell geklärt sind. Die Kinder übertragen die drei Fragen auf ein Gerät, das sie nicht ausprobiert haben. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "material": "Einstieg: 1 Taschenlampe, 1 leere und 1 neue Batterie; 1 Buch, 1 Gummiband\nStationen, je zweimal: 2 Handkurbel-Lampen, 2 Aufziehtiere, 2 flache Schüsseln mit je 1 Murmel, Station A ohne Material\n8 Stationskarten, 8 Sätze Kettenkarten für die Tische, Tafelkarten mit Magneten\n24 Blätter b1",
+  "notizen": "Plan B\n– Keine Kurbellampe: Station mit einem Fahrraddynamo am umgedrehten Rad, nur mit der Lehrkraft, sonst diese Station weglassen.\n– Zeit knapp: jede Gruppe macht nur drei Stationen, A ist für alle.\nErwartete Ergebnisse\n– Wärme wird meist nur beim Händereiben gefühlt. Das ist richtig so und Thema der Auswertung.\n– Auch Licht wird am Ende zu Wärme, wenn es auf Wände und Dinge trifft.\nSicherheit\n– Nur unbeschädigte Batterien, nicht öffnen. Murmeln bleiben in der Schüssel und nicht im Mund.\n– Kurbeln ohne Gewalt. Gummibänder nur die Lehrkraft.",
+  "sachanalyse": "Energie wird umgewandelt\n– Die Gesamtmenge an Energie bleibt erhalten, bei vielen Vorgängen wird aber ein Teil entwertet, etwa als Wärme an die Umgebung abgegeben [[hadenfeldt18 110]]\n– Diese Wärme lässt sich nicht mehr nutzen, um etwas zu tun [[hadenfeldt18 110]]\n– Energie kann von einem System auf ein anderes übertragen werden, dabei kann sich ihre Form ändern [[hadenfeldt18 110]]\n– Eine einfache Definition gibt es nicht, neuere Konzepte führen Energie als Fähigkeit ein, Veränderungen hervorzurufen [[hadenfeldt18 109–110]]\nWas Kinder mitbringen\n– Die Vorstellung, Energie werde verbraucht, passt zum Alltag: Die Murmel bleibt liegen, Heißes kühlt ab, die Batterie ist leer [[hadenfeldt18 111]]\n– Die leichte Erwärmung der Umgebung kann man nicht wahrnehmen [[hadenfeldt18 111]]\n– Zu Beginn der Grundschule ist die Vorstellung von Energie als Vorrat in Batterien weit verbreitet [[hadenfeldt18 111]]\nFür den Unterricht\n– Drei Fragen helfen: Wo verändert sich etwas, wo ändert sich die Energie, woher kommt sie und wohin geht sie [[hadenfeldt18 113]]\n– Beim Reiben der Hände wird Bewegungsenergie in Wärmeenergie umgewandelt [[hadenfeldt18 112]]\n– Gewohnte Formulierungen dürfen bleiben und werden nach und nach erweitert [[hadenfeldt18 113]]",
+  "lernvoraussetzungen": "Die Kinder kennen Batterien und Lampen aus dem Alltag, arbeiten in Dreiergruppen und können kurze Aufträge lesen. Der Begriff Energie ist ihnen als Wort bekannt, eine Erklärung wird nicht erwartet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Beobachtungen in Abfolge beschreiben",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Rollen in der Gruppe übernehmen und wechseln",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "wissen, dass Lampen Strom oder eine Batterie brauchen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Energie wird verbraucht und ist dann verschwunden.",
+     "b": [
+      "hadenfeldt18",
+      "111"
+     ]
+    },
+    {
+     "t": "Energie steckt als Vorrat in Batterien.",
+     "b": [
+      "hadenfeldt18",
+      "111"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurze Ketten aus drei Karten für unsichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Ganze Ketten und die Frage nach der Rückgewinnung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Kettenwörter mit Bewegung und Bild einführen, Spannung am Gummiband zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stationen doppelt aufbauen und vorher ausprobieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an den vier Stationen mit den Forscherfragen die beobachteten Veränderungen beschreiben.",
+   "Der Schüler kann mit den Kettenkarten in der richtigen Reihenfolge zu jedem Versuch eine Energiekette legen.",
+   "Der Schüler kann an den Ketten an der Tafel mit einem Beispiel die Wärme am Ende benennen.",
+   "Der Schüler kann am Ende der Stunde ohne das Wort „weg“ erklären, wohin die Energie der leeren Batterie gegangen ist."
+  ],
+  "vorher": [
+   {
+    "t": "Handkurbel-Lampen ausprobieren: Am besten ist eine, die ohne Kurbeln sofort ausgeht. Leuchtet sie weiter, hat sie einen Speicher: dann an der Station sagen, dass sie Strom eine Weile aufbewahren kann.",
+    "tage": 5
+   },
+   {
+    "t": "Eine wirklich leere Batterie heraussuchen, mit der die Taschenlampe dunkel bleibt, und eine neue bereitlegen",
+    "tage": 2
+   },
+   {
+    "t": "Zwei Aufziehtiere und zwei Schüsseln mit Murmel besorgen und testen",
+    "tage": 3
+   },
+   {
+    "t": "Stationskarten und Kettenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Acht Stationstische aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Station A: Hände\nReibt 10 Sekunden fest eure Hände. Legt sie dann an die Wangen.\nWoher kommt die Energie? Wohin geht sie? Legt die Kette.",
+      "r": ""
+     },
+     {
+      "v": "Station B: Kurbellampe\nDreht die Kurbel. Hört auf zu drehen. Schaut auf die Lampe.\nWoher kommt die Energie? Wohin geht sie? Legt die Kette.",
+      "r": ""
+     },
+     {
+      "v": "Station C: Aufziehtier\nZieht das Tier auf und lasst es laufen, bis es steht.\nWoher kommt die Energie? Wohin geht sie? Legt die Kette.",
+      "r": ""
+     },
+     {
+      "v": "Station D: Murmel\nHebt die Murmel an den Schüsselrand und lasst los. Wartet, bis sie liegt.\nWoher kommt die Energie? Wohin geht sie? Legt die Kette.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kettenkarten für die Tische",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Muskel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 40C14 32 24 32 30 38C35 30 36 24 37 19L34 14C36 6 48 6 50 13C53 24 58 36 55 46C48 58 20 58 4 54z'/><path d='M30 38c4 4 9 5 14 3'/></svg>"
+     },
+     {
+      "v": "Bewegung",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Spannung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 56h48M14 50l36-7-36-7 36-7-36-7 36-7'/><path d='M8 10h48'/></svg>"
+     },
+     {
+      "v": "Höhe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 56h52M32 50V10M20 22L32 8l12 14'/><circle cx='50' cy='18' r='6' fill='black'/></svg>"
+     },
+     {
+      "v": "Strom",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M36 4L14 36h16l-4 24 24-34H34z'/></svg>"
+     },
+     {
+      "v": "Licht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='28' r='16'/><path d='M25 44h14M26 50h12M29 56h6M32 4v4M6 28h6M52 28h6M12 10l5 5M52 10l-5 5'/></svg>"
+     },
+     {
+      "v": "Wärme",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6c6 14 18 18 16 34-1 12-8 18-16 18S17 52 16 40c-1-10 6-14 8-22 4 4 6 8 6 12 4-6 4-14 2-24z'/></svg>"
+     },
+     {
+      "v": "Batterie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='16' y='14' width='32' height='46' rx='4'/><rect x='26' y='6' width='12' height='8'/><path d='M26 28h12M32 22v12M26 48h12'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Kettenkarten für die Tafel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Muskel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 40C14 32 24 32 30 38C35 30 36 24 37 19L34 14C36 6 48 6 50 13C53 24 58 36 55 46C48 58 20 58 4 54z'/><path d='M30 38c4 4 9 5 14 3'/></svg>",
+      "n": 4
+     },
+     {
+      "v": "Bewegung",
+      "r": "",
+      "bild": "zeichen:bewegen",
+      "n": 4
+     },
+     {
+      "v": "Spannung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 56h48M14 50l36-7-36-7 36-7-36-7 36-7'/><path d='M8 10h48'/></svg>"
+     },
+     {
+      "v": "Höhe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 56h52M32 50V10M20 22L32 8l12 14'/><circle cx='50' cy='18' r='6' fill='black'/></svg>"
+     },
+     {
+      "v": "Strom",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M36 4L14 36h16l-4 24 24-34H34z'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "Licht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='28' r='16'/><path d='M25 44h14M26 50h12M29 56h6M32 4v4M6 28h6M52 28h6M12 10l5 5M52 10l-5 5'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "Wärme",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6c6 14 18 18 16 34-1 12-8 18-16 18S17 52 16 40c-1-10 6-14 8-22 4 4 6 8 6 12 4-6 4-14 2-24z'/></svg>",
+      "n": 5
+     },
+     {
+      "v": "Batterie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='16' y='14' width='32' height='46' rx='4'/><rect x='26' y='6' width='12' height='8'/><path d='M26 28h12M32 22v12M26 48h12'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Lösung",
+    "art": "text",
+    "text": "Die Batterie ist leer. Wo ist die Energie hin?\n\nDrei Forscherfragen\n1. Was verändert sich?\n2. Woher kommt die Energie?\n3. Wohin geht sie?\n\nA  Muskel, Bewegung, Wärme\nB  Muskel, Bewegung, Strom, Licht, Wärme\nC  Muskel, Spannung, Bewegung, Wärme\nD  Muskel, Höhe, Bewegung, Wärme\nLampe  Batterie, Strom, Licht, Wärme\n\nDie Energie ist nicht verschwunden.\nSie wurde umgewandelt.\nAm Ende ist sie als Wärme im Raum. Dort können wir sie nicht mehr nutzen."
+   }
+  ],
+  "dida": {
+   "exemplar": "Die leere Batterie steht für alle Vorgänge, bei denen scheinbar etwas verschwindet: ein Ball bleibt liegen, der Tee wird kalt, der Akku ist alle. Wer hier nach dem neuen Ort der Energie fragt, kann überall so fragen.",
+   "gegenwart": "Leere Batterien und leere Akkus kennt jedes Kind vom Spielzeug und vom Tablet. „Leer“ und „verbraucht“ gehören zu ihrer Sprache, ohne dass jemand fragt, wohin etwas geht.",
+   "zukunft": "Umwandeln und Entwerten sind die Grundlage dafür, später Kraftwerke, Wirkungsgrad und Energiesparen zu verstehen. Auch die Frage, warum Sparen nötig ist, obwohl nichts verschwindet, wird damit beantwortbar.",
+   "struktur": "Jeder Vorgang hat eine Herkunft und ein Ziel der Energie. Dazwischen wechselt sie ihre Erscheinung, und ein Teil landet verstreut als Wärme. Die Gesamtmenge bleibt, der nutzbare Teil wird kleiner.",
+   "zugang": "Eine dunkle Taschenlampe wirft die Frage auf. Die Kinder verfolgen die Energie mit den Händen und Karten durch vier Vorgänge, die sie selbst auslösen. Die Wange fühlt die Wärme dort, wo sie groß genug ist.",
+   "bildung": "Die Kinder erfahren, dass ein Alltagswort wie „verbraucht“ nur halb stimmt und dass man mit genauem Fragen weiterkommt. Sie erleben auch, dass Forschung Dinge annimmt, die man nicht spürt, und sagt, womit sie sie sichtbar macht.",
+   "reduktion": "Ausgewählt sind vier mechanische und elektrische Vorgänge und die Batterie. Chemische Vorgänge in der Batterie, Einheiten, Kraftwerke und das Gesetz der Erhaltung als Formel bleiben weg. „Die Energie wird zu Wärme im Raum“ ist vereinfacht, trifft aber den Kern: Sie ist noch da und kaum mehr zu nutzen.",
+   "lernaufgabe": "„Jagt die Energie: Woher kommt sie und wohin geht sie?“ Die Aufgabe hat an jeder Station dieselbe Frage und eine andere Antwort. Weil am Ende jeder Kette etwas fehlt, entsteht die Frage nach der Wärme von selbst.",
+   "methodik": "Die Kartenwörter kommen vor den Stationen, damit dort über die Vorgänge gesprochen wird. Karten lassen sich umlegen, ein geschriebener Satz nicht. Die Wärme wird erst in der Auswertung zum gemeinsamen Muster gemacht, ein Merksatz zu Beginn würde das Suchen überflüssig machen.",
+   "diff": "Alle probieren alle Stationen aus und schreiben Aufgabe 2. Basis legt kurze Ketten aus drei Karten und nutzt den Satzanfang. Erweitert legt alle Zwischenschritte und beantwortet Aufgabe 3. Die Lehrkraft entscheidet an der ersten Station: Wer nach einer Minute keine Karte gelegt hat, bekommt die kurze Kette.",
+   "schwierig": "Kinder setzen Energie mit Bewegung gleich und lassen die Kette beim Stehenbleiben enden: fragen, ob irgendwo etwas warm geworden sein könnte. Ein Kind sagt, die Energie sei einfach weg: mit der Hand reiben lassen und fragen, wo die Bewegung geblieben ist. Die Kurbellampe leuchtet nach: als Speicher benennen.",
+   "momente": "Beim Legen: Beginnt die Kette beim Muskel oder beim Gegenstand? Beim Händereiben: Verbindet das Kind Reiben und Wärme in einem Satz? Beim letzten Satz: Nennt es einen neuen Ort der Energie oder nur das Ende des Leuchtens?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Energiejagd",
+   "s": {
+    "titel": "Energiejagd",
+    "klasse": "3",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe zu jeder Station deine Kette. Kreuze an, ob du Wärme gefühlt hast.\nWörter: Muskel, Spannung, Höhe, Bewegung, Strom, Licht, Wärme",
+     "loesung": "A Muskel, Bewegung, Wärme. B Muskel, Bewegung, Strom, Licht, Wärme. C Muskel, Spannung, Bewegung, Wärme. D Muskel, Höhe, Bewegung, Wärme.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Station",
+       "Meine Energiekette",
+       "Wärme gefühlt?"
+      ],
+      [
+       "A Hände",
+       "",
+       "☐ ja   ☐ nein"
+      ],
+      [
+       "B Kurbellampe",
+       "",
+       "☐ ja   ☐ nein"
+      ],
+      [
+       "C Aufziehtier",
+       "",
+       "☐ ja   ☐ nein"
+      ],
+      [
+       "D Murmel",
+       "",
+       "☐ ja   ☐ nein"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 18,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "32, 0, 34",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Die Batterie ist leer. Schreibe auf, wohin ihre Energie gegangen ist. Benutze das Wort „weg“ nicht.",
+     "loesung": "Zum Beispiel: Die Energie ist jetzt Licht und Wärme im Raum.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum bekommst du die Wärme nicht wieder in die Batterie zurück?",
+     "loesung": "Sie ist im Raum verteilt. Man kann sie nicht einsammeln.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

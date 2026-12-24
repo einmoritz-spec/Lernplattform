@@ -8,6 +8,7 @@ import { SchrittAnsicht } from '../ui/schritt.js';
 import { Grafik, FARBEN } from '../ui/grafik.js';
 import { SAMMLUNGEN } from './aufgaben/index.js';
 import { baue } from './schritte.js';
+import { meldeLauf } from '../melden.js';
 
 const FARBE = '#0ea5e9';
 const $ = (s, r = document) => r.querySelector(s);
@@ -91,7 +92,7 @@ async function aufgabeSeite(ansicht, s, def, { speicher, sichern, flash }) {
 
   const fl = $('.ueben-flaeche');
   const grafik = new Grafik($('#grafik'), { einheiten: { x: 12, y: 10 } });
-  let aufgabe;
+  let aufgabe, lauf;
   const ansichtSchritte = new SchrittAnsicht($('#schritte'), {
     erklaerung: def.anleitung || null, titel: def.titel, mitLeiste: false,
     onGrafik: (st, ctx) => {
@@ -100,11 +101,13 @@ async function aufgabeSeite(ansicht, s, def, { speicher, sichern, flash }) {
     },
     // Angefangenes merken, damit es nach dem Neuladen weitergeht
     onProtokoll: (p) => {
+      lauf.protokoll(p);
       const offen = (speicher.nachhilfeOffen ||= {});
       if (p.fertig) delete offen[schluessel(s, def)];
-      else offen[schluessel(s, def)] = { schritte: p.schritte };
+      else offen[schluessel(s, def)] = { schritte: p.schritte, lauf: lauf.merk() };
       sichern();
     },
+    onFehler: (st, a) => lauf.fehler(aufgabe, st, a),
     onFertig: ({ ohneHilfe, nurMelden, nochmal }) => {
       if (nochmal) { starte(); return; }
       if (nurMelden) {
@@ -118,6 +121,7 @@ async function aufgabeSeite(ansicht, s, def, { speicher, sichern, flash }) {
   });
   const starte = (fortsetzen = null) => {
     aufgabe = baue(def);
+    lauf = meldeLauf({ u: `nachhilfe:${schluessel(s, def)}`, t: def.titel, th: `Nachhilfe: ${s.titel}`, art: 'nachhilfe' }, fortsetzen?.lauf);
     ansichtSchritte.starte(aufgabe, { fortsetzen });
     // Abbildung aus dem Buch (als SVG nachgezeichnet) direkt in den Aufgabenkasten
     if (def.bild) $('#schritte .aufgabe').insertAdjacentHTML('beforeend', `<div class="nh-bild">${def.bild}</div>`);

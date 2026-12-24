@@ -1,6 +1,6 @@
 // Auswahl-Aufgaben: Multiple Choice, Richtig/Falsch, Form + Begründung
 import { esc, words, shuffle } from '../util.js';
-import { makeCard, themaTag } from './card.js';
+import { makeCard, themaTag, dreier } from './card.js';
 import { note } from '../mistakes.js';
 
 // Betonte Silbe: „pho-TO-graph“ → betonte Silbe fett unterstrichen, alles klein
@@ -13,15 +13,25 @@ function stress(o){
 }
 const KEYS = 'ABCDEF';
 function optionGroup(options, attrs, keys = true){
-  return `<div class="opts">${options.map((o, k) =>
-    `<button class="opt ${String(o).length > 34 ? 'long' : ''}${stress(o).includes('<u>') ? ' nw' : ''}" ${attrs} data-o="${k}">${keys ? `<kbd class="key">${KEYS[k]}</kbd>` : ''}<span>${stress(o)}</span></button>`).join('')}</div>`;
+  const box = document.createElement('div');
+  box.className = 'opts';
+  if(options.length === 3) dreier(box, options);
+  box.innerHTML = options.map((o, k) =>
+    `<button class="opt ${String(o).length > 34 ? 'long' : ''}${stress(o).includes('<u>') ? ' nw' : ''}" ${attrs} data-o="${k}">${keys ? `<kbd class="key">${KEYS[k]}</kbd>` : ''}<span>${stress(o)}</span></button>`).join('');
+  return box.outerHTML;
 }
 // Auswahl; die Frage merkt sich, dass sie beantwortet ist (für Tastatur und Anzeige)
 function pick(b){
-  const group = b.parentElement;
+  const group = b.parentElement, neu = !b.classList.contains('sel');
   group.querySelectorAll('.opt').forEach(x => x.classList.toggle('sel', x === b));
   const q = b.closest('.mc-q, .tf');
-  if(q){ q.classList.add('answered'); q.classList.remove('ok', 'bad'); }
+  if(q) q.classList.add('answered');
+  // andere Auswahl nach dem Prüfen: Farben und Ergebnis zurücknehmen
+  if(neu){
+    group.querySelectorAll('.opt').forEach(x => x.classList.remove('ok', 'bad'));
+    q?.classList.remove('ok', 'bad', 'miss');
+    b.dispatchEvent(new CustomEvent('antwort', { bubbles: true }));
+  }
 }
 function wireSelect(body){
   body.addEventListener('click', e => {
@@ -43,8 +53,14 @@ function focusQ(body, q, soft){
   if(q) q.classList.add('cur');
 }
 document.addEventListener('keydown', e => {
-  if(!activeBody || !activeBody.isConnected || activeBody.offsetParent === null) return;
   if(e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, textarea, select, [contenteditable]')) return;
+  // Knöpfe und Links behalten ihr Enter (nur eine schon gewählte Antwort prüft damit)
+  const knopf = e.key === 'Enter' && e.target.closest('a, button, summary');
+  if(knopf && !knopf.matches('.opt.sel')) return;
+  // die zuletzt gebaute Karte kann ausgeblendet sein (andere Runde) → erste sichtbare nehmen
+  if(!activeBody?.isConnected || activeBody.offsetParent === null)
+    activeBody = [...document.querySelectorAll('.ex-body')].find(b => b.offsetParent && b.querySelector('.mc-q'));
+  if(!activeBody) return;
   const k = e.key.toUpperCase();
   if(KEYS.includes(k) && k.length === 1){
     const q = activeBody.querySelector('.mc-q.cur') || activeBody.querySelector('.mc-q:not(.answered)');
@@ -63,13 +79,14 @@ function mark(group, right){
   group.querySelectorAll('.opt').forEach(x => {
     const k = +x.dataset.o;
     x.classList.remove('ok', 'bad');
+    if(pick < 0) return;          // nicht beantwortet: nichts verraten
     if(k === right) x.classList.add('ok');
     else if(k === pick) x.classList.add('bad');
   });
   return pick === right;
 }
 const clear = body => { body.querySelectorAll('.opt').forEach(x => x.classList.remove('sel', 'ok', 'bad'));
-  body.querySelectorAll('.mc-q, .tf').forEach(q => q.classList.remove('ok', 'bad', 'answered', 'cur')); };
+  body.querySelectorAll('.mc-q, .tf').forEach(q => q.classList.remove('ok', 'bad', 'miss', 'answered', 'cur')); };
 const state = (q, ok, picked) => { q.classList.toggle('ok', ok); q.classList.toggle('bad', !ok && picked); q.classList.toggle('miss', !ok && !picked); };
 
 // Antwortmöglichkeiten bei jedem Aufruf neu mischen (sonst lernt man die Position statt der Form)
@@ -83,14 +100,14 @@ export function mc(set0, ctx){
   const set = ctx.keepOrder || ctx.fest ? set0 : { ...set0, items: set0.items.map(shuffleOptions) };
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check(){
-      let c = 0;
+      let c = 0; const falsch = [];
       card.body.querySelectorAll('.mc-q').forEach((q, i) => {
         const g = q.querySelector('.opts'), picked = chosen(g) >= 0, ok = mark(g, set.items[i].correctIndex);
         state(q, ok, picked);
-        if(ok) c++;
-        if(picked){ if(!ctx.keepOrder) note(ctx, 'm', set0.items[i], ok); ctx.onItem?.(set0.items[i], ok); }
+        if(ok) c++; else if(picked){ const it = set.items[i]; falsch.push({ i, q: it.question, e: it.options[chosen(g)], r: it.options[it.correctIndex] }); }
+        if(picked && !card.revealed){ if(!ctx.keepOrder) note(ctx, 'm', set0.items[i], ok); ctx.onItem?.(set0.items[i], ok); }
       });
-      return { correct: c, total: set.items.length };
+      return { correct: c, total: set.items.length, falsch };
     },
     reset: () => clear(card.body)
   });
@@ -105,9 +122,9 @@ export function mc(set0, ctx){
 export function truefalse(set, ctx){
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor,
     check(){
-      let c = 0;
-      card.body.querySelectorAll('.tf').forEach((row, i) => { const g = row.querySelector('.opts'), picked = chosen(g) >= 0, ok = mark(g, set.items[i].true ? 0 : 1); state(row, ok, picked); if(ok) c++; });
-      return { correct: c, total: set.items.length };
+      let c = 0; const falsch = [];
+      card.body.querySelectorAll('.tf').forEach((row, i) => { const g = row.querySelector('.opts'), picked = chosen(g) >= 0, ok = mark(g, set.items[i].true ? 0 : 1); state(row, ok, picked); if(ok) c++; else if(picked) falsch.push({ i, q: set.items[i].statement, e: chosen(g) ? 'falsch' : 'richtig', r: set.items[i].true ? 'richtig' : 'falsch' }); });
+      return { correct: c, total: set.items.length, falsch };
     },
     reset: () => clear(card.body)
   });
@@ -118,18 +135,24 @@ export function truefalse(set, ctx){
 }
 
 // {title, items:[{question, options, correctIndex, reasons, correctReasonIndex}]}
-export function mcreason(set, ctx){
+export function mcreason(set0, ctx){
+  // Formen und Begründungen mischen
+  const set = ctx.keepOrder || ctx.fest ? set0 : { ...set0, items: set0.items.map(it => {
+    const b = shuffleOptions({ options: it.reasons, correctIndex: it.correctReasonIndex });
+    return { ...shuffleOptions(it), reasons: b.options, correctReasonIndex: b.correctIndex };
+  }) };
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor,
     check(){
-      let c = 0;
+      let c = 0; const falsch = [];
       card.body.querySelectorAll('.mc-q').forEach((q, i) => {
         const it = set.items[i];
         const [g1, g2] = q.querySelectorAll('.opts');
         const a = mark(g1, it.correctIndex), b = mark(g2, it.correctReasonIndex);
         state(q, a && b, chosen(g1) >= 0 || chosen(g2) >= 0);
         if(a && b) c++;
+        else if(chosen(g1) >= 0 || chosen(g2) >= 0) falsch.push({ i, q: it.question, e: `${it.options[chosen(g1)] ?? '–'} (${it.reasons[chosen(g2)] ?? '–'})`, r: `${it.options[it.correctIndex]} (${it.reasons[it.correctReasonIndex]})` });
       });
-      return { correct: c, total: set.items.length };
+      return { correct: c, total: set.items.length, falsch };
     },
     reset: () => clear(card.body)
   });

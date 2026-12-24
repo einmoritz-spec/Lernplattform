@@ -9,14 +9,14 @@ export function sort(set, ctx){
   let assign, order, sel = null, checked = false;
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check(){
-      let c = 0;
+      let c = 0; const falsch = [];
       card.body.querySelectorAll('.sort-cat .tok').forEach(t => {
         const i = +t.dataset.i, ok = set.items[i].cat === assign[i];
         t.classList.add(ok ? 'ok' : 'bad');
-        if(ok) c++;
+        if(ok) c++; else falsch.push({ i, q: set.items[i].text, e: set.categories[assign[i]], r: set.categories[set.items[i].cat] });
       });
       checked = true;
-      return { correct: c, total: set.items.length };
+      return { correct: c, total: set.items.length, falsch };
     },
     solve(){ set.items.forEach((it, i) => assign[i] = it.cat); sel = null; draw(); card.body.querySelectorAll('.sort-cat .tok').forEach(t => t.classList.add('ok')); },
     reset: start
@@ -34,6 +34,7 @@ export function sort(set, ctx){
           <div class="sort-h"><h4>${esc(c)}</h4><span>${inside.length}</span></div>
           <div class="items-in">${inside.map(tok).join('')}<div class="drop">hier ablegen</div></div></div>`;
       }).join('')}</div>
+      ${sel !== null ? `<div class="sort-bar">${set.categories.map((c, k) => `<button type="button" class="t-${TONES[k % TONES.length]}" data-put="${k}">${esc(c)}</button>`).join('')}</div>` : ''}
       ${set.reflection ? `<div class="open-q" style="margin-top:18px"><p>${esc(set.reflection.prompt)}</p>
         <textarea class="field" style="min-height:80px"></textarea>
         <button class="btn ghost small" data-sample style="margin-top:8px">Musterantwort</button>
@@ -43,8 +44,11 @@ export function sort(set, ctx){
   const put = (i, k) => { if(k === null) delete assign[i]; else assign[i] = k; sel = null; if(checked){ checked = false; card.clearResult(); } draw(); };
   card.body.addEventListener('click', e => {
     if(e.target.closest('[data-sample]')){ const s = card.body.querySelector('.sample'); s.hidden = !s.hidden; return; }
+    const b = e.target.closest('[data-put]');
+    if(b){ if(sel !== null) put(sel, +b.dataset.put); return; }
+    // ist etwas ausgewählt, zählt ein Tipp auf eine schon liegende Karte als Tipp in ihren Korb
     const t = e.target.closest('.tok');
-    if(t){
+    if(t && !(sel !== null && t.closest('.sort-cat'))){
       const i = +t.dataset.i;
       if(t.closest('.sort-cat')) put(i, null);
       else { sel = sel === i ? null : i; draw(); }

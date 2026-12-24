@@ -1,0 +1,704 @@
+{
+ "thema": "deutsch/adjektive",
+ "titel": "Aus Glück wird glücklich: Die Adjektiv-Werkstatt",
+ "kurz": "Die Kinder bauen aus Nomen, Verben und Wortbausteinen neue Adjektive, prüfen sie im Probesatz und erfinden eigene Wörter.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Aus Nomen und Verben mit Wortbausteinen neue Adjektive bilden und ihre Bedeutung untersuchen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "Möglichkeiten der Wortbildung entdecken (Wortzusammensetzungen, Vor- und Nachsilben, Substantivierungen, Ableitungen)"
+   }
+  },
+  "grobziel2": "Einem Partnerkind ein selbst gebautes Wort verständlich erklären",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "in überschaubaren Situationen sinnvoll strukturiert sowie adressatenbezogen formulieren"
+   }
+  },
+  "kinderziel": "Heute baue ich neue Wiewörter und prüfe, was sie bedeuten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Bausteinkarten",
+     "mass": "passend",
+     "inhalt": "aus Nomen oder Verben und einem Wortbaustein neue Adjektive",
+     "op": "bilden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit sechs Nomen und den Bausteinen -ig, -lich und -los",
+     "erw": "mit Nomen und Verben und den Bausteinen -bar, -sam und -isch"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Probesatz „ein …es Kind, ein …es Ding oder ein …er Tag“",
+     "mass": "sorgfältig",
+     "inhalt": "die gebauten Wörter",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzrahmen auf dem Blatt und lautem Vorsprechen",
+     "erw": "zusätzlich mit dem Wörterbuch, wenn das Paar sich nicht einig ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei Wörtern aus der Tabelle",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie ein Wortbaustein die Bedeutung verändert"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "am Paar „mutig“ und „mutlos“",
+     "erw": "an „brauchbar“, „sparsam“ und „biegsam“, ob ein Baustein immer dasselbe bedeutet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für ein Partnerkind",
+     "mass": "verständlich",
+     "inhalt": "die Bedeutung eines selbst erfundenen Adjektivs",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ein …es Kind ist eines, das …“",
+     "erw": "mit einem Beispielsatz, in dem das neue Wort gebeugt vorkommt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Voller Glück, ohne Glück",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Brainstorming",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Heftet die Karte „das Glück“ an die Tafel und wartet.\nSagt: „Ein Mensch voller Glück ist …“ und lässt ergänzen. Schreibt „glücklich“ darunter.\nSagt: „Ein Mensch ohne Glück ist …“ und sammelt zwei Antworten.\nFragt: „Was ist mit dem Wort das Glück passiert?“\nHeftet „-lich“, „un-“ und „-los“ daneben und nennt das Ziel: „Heute baut ihr solche Wörter selbst.“",
+    "kinder": "Antworten: „glücklich“.\nSchlagen „unglücklich“ oder „glücklos“ vor.\nEntdecken: „Hinten ist etwas dazugekommen.“, „Es wird klein geschrieben.“, „Vorn steht un-.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelkarten"
+     }
+    ],
+    "kommentar": "Zwei Sätze mit derselben Lücke ergeben zwei verschiedene Wege zum Gegenteil. So wird aus dem bekannten Wort sofort eine Bauaufgabe.",
+    "kommentarAp": "Jede Antwort wird angeschrieben. Auch ein Wort, das es nicht gibt, ist ein guter Vorschlag und wird später geprüft."
+   },
+   {
+    "phase": "Werkstatt: Wörter bauen und prüfen",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht am Muster vor: legt „der Mut“ und „-ig“ zusammen, sagt „ein mutiges Kind“ und trägt „mutig“ in die Tabelle ein. Legt zum Vergleich „-lich“ an: „Ein mutliches Kind? Habt ihr das schon gehört?“\nVerteilt Umschläge und Blätter und stellt den Timer.\nGeht herum und fragt: „Sag den Probesatz. Was bedeutet dein Wort?“\nBei Streit: „Legt das Wort in die Zweifelecke und schlagt nach.“",
+    "kinder": "Ziehen ein Wort, legen nacheinander die Bausteine daran und sprechen den Probesatz.\nTragen Wörter, die es gibt, in die Tabelle ein.\nSetzen un- davor und lassen nur passende Wörter stehen.\nSchnelle erfinden schon ein eigenes Wort.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Arbeitsblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bausteinkarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bausteinkarten Erweitert"
+     },
+     {
+      "typ": "frei",
+      "name": "Wörterbuch, 4 Stück"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder probieren alle Bausteine aus und erleben, dass nur manche passen. Der Probesatz gibt ihnen ein eigenes Prüfmittel.",
+    "kommentarAp": "Zu zweit wechselt das Bauen und das Sprechen nach jedem Wort. So kommt jedes Kind dran.",
+    "auftrag": [
+     "13 Minuten",
+     "Baut Wörter mit den Karten und prüft jedes im Probesatz.",
+     "Zu zweit, abwechselnd bauen und sprechen",
+     "Probesatz auf dem Blatt, Wörterbuch",
+     "Fertig, wenn sechs Wörter in der Tabelle stehen.",
+     "Partnerkind spricht den Probesatz nach",
+     "Arbeitsblatt Adjektiv-Werkstatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Umschlag mit sechs Nomen und -ig, -lich, -los, un-. Baut Wörter wie mutig, mutlos, freundlich und prüft sie laut."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Umschlag mit sechs Verben, zwei Nomen und -bar, -sam, -isch, un-. Prüft bei „stürmisch“, was sich außer der Endung ändert."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Was Bausteine verraten",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Ruft je Baustein ein Paar auf und schreibt das Wort in die passende Spalte.\nUnterstreicht den Baustein farbig und fragt: „Welches Wort bedeutet ohne, welches voll?“\nZeigt „brauchbar“ und „drehbar“: „Was kann man mit einem drehbaren Stuhl tun?“\nFragt die Erweitert-Paare: „Heißt -sam bei sparsam dasselbe wie bei biegsam?“\nZeigt „Sturm“ und „stürmisch“: „Was ist noch anders?“\nSchreibt den Merksatz: „Wortbausteine machen aus Nomen und Verben Adjektive. Adjektive schreiben wir klein.“",
+    "kinder": "Nennen Wörter und lesen den Probesatz.\nErklären: „mutlos heißt ohne Mut.“, „Drehbar heißt, man kann ihn drehen.“\nErweitert stellt fest: „Sparsam ist, wer spart. Biegsam ist etwas, das man biegen kann.“\nSehen: „Aus u wird ü.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Arbeitsblatt"
+     }
+    ],
+    "kommentar": "Die Spalten zeigen, dass ein Baustein an verschiedenen Wörtern dieselbe Aufgabe haben kann, aber nicht immer genau dieselbe Bedeutung.",
+    "kommentarAp": "Die Erweitert-Paare bringen ihre Entdeckung ein. Ihr Ergebnis wird für alle gebraucht."
+   },
+   {
+    "phase": "Erfinderwörter",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Erfindet ein Adjektiv, das es noch nicht gibt. Euer Partnerkind rät, was es bedeutet.“\nMacht vor: „schlafsam: Was könnte das für ein Tier sein?“\nHilft beim Aufschreiben der Erklärung.",
+    "kinder": "Bauen ein neues Wort, zum Beispiel „lachsam“ oder „tanzbar“.\nLesen es vor, das Partnerkind rät.\nSchreiben eine kurze Erklärung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Arbeitsblatt"
+     }
+    ],
+    "kommentar": "Ein erfundenes Wort lässt sich nur verstehen, wenn man die Bausteine kennt. So wird die Regel auf Neues angewandt.",
+    "kommentarAp": "Lustige Wörter sind erlaubt. Namen von Kindern kommen in den Erklärungen nicht vor.",
+    "auftrag": [
+     "6 Minuten",
+     "Erfinde ein Wort, lass es raten und schreibe die Erklärung auf.",
+     "Zu zweit, erst einzeln erfinden",
+     "Bausteinkarten und Satzanfang an der Tafel",
+     "Fertig, wenn das Partnerkind geraten hat.",
+     "Partnerkind sagt, ob die Erklärung passt",
+     "Aufgabe 3 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Erfindet ein Wort aus den eigenen Karten und sagt die Erklärung mit dem Satzanfang „Ein …es Kind ist eines, das …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Erklärung und einen Beispielsatz, in dem das neue Wort eine Endung bekommt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest zwei Erfinderwörter vor und lässt raten.\nZeigt „das Glück“ und fragt: „Wie viele Wörter könnt ihr daraus bauen?“\nFragt: „Woran habt ihr gemerkt, ob es ein Wort gibt?“\nDaumenprobe: „Ich kann mit Bausteinen neue Adjektive bauen.“",
+    "kinder": "Raten die Bedeutung und begründen mit dem Baustein.\nNennen „glücklich“, „unglücklich“, „glücklos“.\nSagen: „Der Probesatz hat sich komisch angehört.“, „Wir haben nachgeschlagen.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelkarten"
+     }
+    ],
+    "kommentar": "Der Rückbezug auf das Glück vom Anfang zeigt den Zuwachs: Jetzt können die Kinder mehrere Wörter bilden und begründen.",
+    "kommentarAp": "Die Daumenprobe lässt auch leise Kinder antworten."
+   }
+  ],
+  "material": "Je Paar 1 Umschlag mit Bausteinkarten (8 Basis, 4 Erweitert, dazu je 1 Satz für Tafel und Ersatz), 1 Arbeitsblatt je Kind\n4 Wörterbücher\nMagnete für die Tafel, farbige Kreide",
+  "notizen": "Plan B\n– Zeit knapp: Erfinderwörter nur mündlich.\n– Ohne Wörterbuch: Zweifelwörter an die Tafel, am Ende gemeinsam klären.\nErwartete Ergebnisse\n– Basis: freundlich, freundlos, glücklich, glücklos, mutig, mutlos, windig, windlos, lustig, lustlos, erfolglos.\n– Erweitert: brauchbar, drehbar, essbar, sparsam, biegsam (auch biegbar), wachsam, neidisch, stürmisch (passt zu Sturm und stürmen).\n– Mit un-: unfreundlich, unglücklich, unlustig, unbrauchbar, unbiegsam, unsparsam. Vorsicht: „unmutig“ bedeutet verärgert, das Gegenteil von mutig ist mutlos oder feige.\nOrganisation\n– Karten je Satz in Umschläge, Umschläge mit Punkt für Erweitert kennzeichnen, ohne das zu benennen.",
+  "lernvoraussetzungen": "Die Kinder erkennen Nomen, Verben und Adjektive an einfachen Beispielen. Sie wissen, dass Nomen großgeschrieben werden, und können in einer Wörterliste nachschlagen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Nomen und Verben unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd handeln und sprechen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "ein Wort im Wörterbuch suchen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jeder Baustein passt an jedes Wort."
+    },
+    {
+     "t": "Das neue Wort bleibt groß, weil das Ausgangswort groß war."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Kartensätze: Nomen mit -ig, -lich, -los oder Verben mit -bar, -sam, -isch",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten mit Artikel, Nachfragen zur Bedeutung für Kinder mit Deutsch als Zweitsprache",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter im Probesatz laut sprechen lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Umschläge vorher packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Bausteinkarten drucken, schneiden und je Paar in einen Umschlag packen",
+    "tage": 2
+   },
+   {
+    "t": "Arbeitsblätter kopieren, Wörterbücher bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Tafelkarten in Reihenfolge legen: das Glück, -lich, un-, -los",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bausteinkarten Basis",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 9,
+    "liste": [
+     {
+      "v": "der Freund",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Glück",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Mut",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Wind",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Lust",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Erfolg",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "-ig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "-lich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "-los",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "un-",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bausteinkarten Erweitert",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "brauchen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "drehen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "essen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "sparen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "biegen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wachen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Neid",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Sturm",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "-bar",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "-sam",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "-isch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "un-",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "das Glück",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "-lich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "un-",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "-los",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Aus Nomen und Verben werden Adjektive\n\n-ig: mutig, windig\n-lich: freundlich, glücklich\n-los: mutlos, erfolglos\n-bar: drehbar, essbar\n-sam: sparsam, biegsam\n-isch: neidisch, stürmisch\n\nun- kehrt um: freundlich, unfreundlich\n\nMerke: Wortbausteine machen aus Nomen und Verben Adjektive.\nAdjektive schreiben wir klein."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Bauwort gesucht",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Liest Erklärungen abwechselnd vor: „Ein Kind ohne Mut.“, „Etwas, das man essen kann.“, „Ein Tag voller Wind.“, „Ein Mensch, der gern spart.“\nSagt: „Legt das Wort, wenn ihr die Karten dafür habt. Sonst flüstert euch den Baustein zu.“\nFragt nach jedem Wort: „Welcher Baustein steckt darin?“",
+   "kinder": "Legen je nach Umschlag „mutlos“ und „windig“ oder „essbar“ und „sparsam“, die anderen Paare überlegen den Baustein.\nBegründen: „los heißt ohne.“, „bar heißt, man kann es.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Bausteinkarten Basis"
+    },
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Bausteinkarten Erweitert"
+    }
+   ],
+   "kommentar": "Jetzt geht es umgekehrt von der Bedeutung zum Wort. Das lohnt sich, wenn die Erfinderwörter schnell fertig sind. Das Stundenziel ist auch ohne die Reserve erreicht.",
+   "kommentarAp": "Die Paare dürfen sich Karten ausleihen und helfen einander."
+  },
+  "dida": {
+   "exemplar": "An wenigen Wortbausteinen wird sichtbar, dass Sprache aus Teilen gebaut ist, die immer wieder vorkommen. Wer weiß, dass -los „ohne“ anzeigt, kann auch ein fremdes Wort wie sorglos deuten. Diese Haltung trägt bei der Wortbildung von Nomen und Verben weiter.",
+   "gegenwart": "Kinder hören und sagen Wörter wie lustig, essbar oder neidisch täglich, meist ohne ihren Bau zu bemerken. Das Erfinden von Wörtern kennen sie aus Spielen, Büchern und Werbung.",
+   "zukunft": "Bausteine helfen später beim Rechtschreiben, etwa bei der Endung -ig oder -lich, und beim Erschließen langer Wörter im Sachtext. Auch das Ableiten in der Wortfamilie baut darauf auf.",
+   "struktur": "Ein Ausgangswort und ein Baustein ergeben ein neues Wort mit anderer Wortart und Bedeutung. Nicht jede Verbindung wird gebraucht, und manchmal ändert sich dabei auch der Stamm wie bei stürmisch. un- ändert die Wortart nicht, sondern kehrt die Bedeutung um.",
+   "zugang": "Die Lücke im Satz „Ein Mensch voller Glück ist …“ löst sofort ein Wort aus, das die Kinder kennen. Erst beim Zerlegen merken sie, dass sie gerade gebaut haben. Die Karten machen die Teile greifbar.",
+   "reduktion": "Ausgewählt sind sechs nachgestellte Bausteine und un-. Seltene wie -haft, -isch an Ländernamen oder ur- bleiben weg. Die Regel „Bausteine machen aus Nomen und Verben Adjektive“ lässt weg, dass auch Adjektive abgeleitet werden. Das bleibt richtig, weil es sich um Beispiele handelt und un- an Adjektiven gezeigt wird.",
+   "methodik": "Erst bauen alle, dann ordnet die Klasse. Das Sortieren nach Bausteinen vorweg würde die Entdeckung vorwegnehmen. Der Probesatz ersetzt das Raten, ob ein Wort „richtig klingt“, durch eine Handlung. Das Erfinden am Ende prüft, ob die Bedeutung der Teile verstanden ist.",
+   "diff": "Alle bauen, prüfen und erfinden. Basis hat Nomenkarten mit -ig, -lich, -los und un- in der Hand, Erweitert Verben, zwei Nomen und -bar, -sam, -isch. Entschieden wird vor der Stunde nach Sicherheit mit Wortarten, am Platz kann ein Paar den zweiten Umschlag dazunehmen.",
+   "schwierig": "Kinder schreiben das neue Wort groß: Den Probesatz aufschreiben lassen und fragen, ob das Wort ein Ding benennt. Sie halten jedes gebaute Wort für richtig: Wörterbuch oder Sitznachbarn fragen. Sie legen „unfreundlich“ als un- und Freund ohne -lich: Die Reihenfolge der Karten von links nach rechts nachsprechen."
+  },
+  "sachanalyse": "Wie Adjektive gebaut werden\n– Aus Nomen werden mit -lich, -isch, -ig und -los Adjektive: freundlich, neidisch, lustig, erfolglos [[gsg 81]]\n– Aus Verben werden mit -bar, -lich, -sam und -isch Adjektive: brauchbar, beweglich, sparsam, stürmisch [[gsg 81]]\n– Die Vorsilben un-, ur- und hyper- bilden aus Adjektiven neue Adjektive: ungeduldig, uralt, hypermodern [[gsg 79]]\n– Nachgestellte Bausteine können auch an ein Adjektiv treten, wie bei kleinlich, süßlich und gelblich [[gsg 81]]\n– Adjektive werden vor allem durch Ableitung mit Endungen gebildet, daneben durch Zusammensetzung wie hellblau [[gramadj]]\nWas Adjektive tun\n– Adjektive bezeichnen Eigenschaften und Merkmale von Lebewesen, Gegenständen und Gefühlen [[gsg 26]]\n– Direkt vor dem Nomen wird das Adjektiv gebeugt und richtet sich nach ihm [[gsg 27]]\n– Nach dem Nomen mit sein, werden oder bleiben verändert es seine Form nicht: Die Suppe ist salzig [[gsg 29]]",
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den Bausteinkarten passend aus Nomen oder Verben und einem Wortbaustein neue Adjektive bilden.",
+   "Die Schülerinnen und Schüler können mit dem Probesatz „ein …es Kind, ein …es Ding oder ein …er Tag“ sorgfältig die gebauten Wörter prüfen.",
+   "Die Schülerinnen und Schüler können an zwei Wörtern aus der Tabelle mit eigenen Worten erklären, wie ein Wortbaustein die Bedeutung verändert.",
+   "Die Schülerinnen und Schüler können für ein Partnerkind verständlich die Bedeutung eines selbst erfundenen Adjektivs beschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Adjektiv-Werkstatt",
+   "s": {
+    "titel": "Die Adjektiv-Werkstatt",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "So prüfst du ein Wort",
+     "text": "Sprich: ein **…es** Kind, ein **…es** Ding oder ein **…er** Tag.\nZum Beispiel: ein mutig**es** Kind, ein windig**er** Tag. Passt einer der Sätze?",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Baue Adjektive mit deinen Karten. Trage jedes Wort, das es gibt, in die Tabelle ein.",
+     "loesung": "z. B. mutig, mutlos, windig",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wort",
+       "Baustein",
+       "neues Adjektiv",
+       "Probe im Satz"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "34,24,48,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Setze un- vor deine Adjektive. Schreibe zwei auf, die es gibt.",
+     "loesung": "z. B. unfreundlich",
+     "niveau": 0,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erfinde ein Adjektiv, das es noch nicht gibt. Erkläre, was es bedeutet.",
+     "loesung": "z. B. schlafsam: schläft gern",
+     "niveau": 0,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

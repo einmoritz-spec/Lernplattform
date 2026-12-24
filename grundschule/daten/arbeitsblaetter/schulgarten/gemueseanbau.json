@@ -37,7 +37,12 @@
      "unter": "",
      "bmm": 0,
      "loesung": "",
-     "typ": "bild"
+     "typ": "bild",
+     "bq": {
+      "a": "buch",
+      "t": "BMLEH, Landfibel 2025, S. 54–55, 64 · BMLEH, Gartenfibel 2025, S. 16",
+      "s": ""
+     }
     },
     {
      "zellen": [
@@ -85,7 +90,12 @@
      "unter": "",
      "bmm": 0,
      "loesung": "",
-     "typ": "bild"
+     "typ": "bild",
+     "bq": {
+      "a": "buch",
+      "t": "Lehnert u. a. 2016, S. 48 · BMLEH, Gartenfibel 2025, S. 16, 17 · BMLEH, Leckerfibel 2025, S. 18–19",
+      "s": ""
+     }
     },
     {
      "zellen": [
@@ -190,7 +200,12 @@
      "unter": "",
      "bmm": 0,
      "loesung": "",
-     "typ": "bild"
+     "typ": "bild",
+     "bq": {
+      "a": "buch",
+      "t": "BMLEH, Gartenfibel 2025, S. 16, 17 · BMLEH, Leckerfibel 2025, S. 18–19 · BMLEH, Landfibel 2025, S. 54–55, 64",
+      "s": ""
+     }
     },
     {
      "zellen": [

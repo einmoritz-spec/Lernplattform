@@ -1,0 +1,794 @@
+{
+ "thema": "deutsch/brief",
+ "titel": "Turnbeutel weg, sechs Mails da: Ein Betreff, der sofort geöffnet wird",
+ "kurz": "Die Kinder wählen Betreffzeilen, vergleichen Mails und schreiben zu zweit eine echte Anfrage, die die Lehrkraft verschickt.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine E-Mail mit Betreff, Anrede, Absätzen und Gruß passend zum Empfänger schreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "Texte verständlich und strukturiert formulieren"
+   }
+  },
+  "grobziel2": "Merkmale der Textsorte E-Mail an Beispielen beschreiben",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "typische Merkmale unterschiedlicher Textsorten beschreiben und exemplarische Texte zuordnen"
+   }
+  },
+  "kinderziel": "Heute schreibe ich eine E-Mail, die man sofort versteht und beantwortet.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an sechs Zeilen eines Papier-Postfachs",
+     "mass": "mit einem Grund aus dem Inhalt",
+     "inhalt": "den passenden Betreff",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und den Satz „Ich weiß, worum es geht.“",
+     "erw": "und daraus eine Regel für gute Betreffe formulieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei E-Mails",
+     "mass": "nach Anrede, Absätzen und Gruß",
+     "inhalt": "die Sprache für Freunde und für offizielle Empfänger",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Kärtchen „für Freunde“ und „offiziell“",
+     "erw": "mit dem Ändern der zweiten E-Mail in eine offizielle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit auf dem Mailblatt",
+     "mass": "mit Betreff, Anrede, zwei Absätzen, Gruß und Vorname",
+     "inhalt": "eine Anfrage",
+     "op": "schreiben"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Satzanfängen",
+     "erw": "und dieselbe Bitte auch an ein befreundetes Kind, mit markierten Unterschieden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Prüfliste",
+     "mass": "Zeile für Zeile",
+     "inhalt": "die E-Mail",
+     "op": "überprüfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Häkchen der Prüfliste",
+     "erw": "mit einer Rückmeldung an ein anderes Paar"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei Beispielen",
+     "mass": "mit einem Grund",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "wann ein Brief und wann eine E-Mail passt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich schreibe einen Brief, wenn …“",
+     "erw": "mit Blick darauf, wer die Nachricht lesen darf"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Welche Mail zuerst?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt das Papier-Postfach mit sechs Zeilen an die Tafel und sagt: „Du hast deinen Turnbeutel verloren. Du darfst nur eine Mail öffnen. Welche?“\nGibt eine Minute zum Flüstern mit dem Nachbarkind.\nRuft Paare auf: „Warum diese? Warum nicht ‚Hallo‘?“\nFragt: „Was müsste der Absender von ‚Frage‘ tun, damit man weiß, was er will?“\nHält das Ziel fest: „Ich schreibe eine E-Mail, die man sofort versteht und beantwortet.“",
+    "kinder": "Lesen die Betreffzeilen und wählen „Turnbeutel in der Halle gefunden“.\nSagen: „Bei Hallo weiß man nicht, was drin steht.“\nSchlagen vor: „Er soll schreiben: Frage zum Ausflug.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Papier-Postfach",
+      "ref": "k1"
+     }
+    ],
+    "kommentar": "Die eigene Not beim Suchen zeigt den Zweck des Betreffs, bevor eine Regel fällt.",
+    "kommentarAp": "Die Frage nach der einzigen Mail zwingt zur Entscheidung, jedes Paar hat etwas zu sagen."
+   },
+   {
+    "phase": "Erarbeitungsphase: Was steht im Betreff?",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt das Blatt aus und liest die Aufgabe vor: „Verbindet, dann findet eigene Betreffzeilen.“\nGeht herum und fragt: „Nennt dein Betreff das Thema oder nur, dass es eine Mail ist?“\nSammelt an der Tafel zwei gute Betreffzeilen und die Regel.",
+    "kinder": "Verbinden die E-Mails mit den Betreffzeilen und vergleichen zu zweit.\nSchreiben eigene Betreffzeilen und zwei Regeln auf.\nLesen die Regel vor: „Der Betreff nennt das Thema.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "name": "Was steht im Betreff?",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Vom Zuordnen zum eigenen Finden steigt die Anforderung, die Regel entsteht aus den Beispielen.",
+    "kommentarAp": "Zu zweit verbinden heißt: Jedes Kind begründet eine Zuordnung laut.",
+    "auftrag": [
+     "14 Minuten",
+     "Ordnet Betreffzeilen zu, findet eigene und schreibt die Regel auf.",
+     "Zu zweit",
+     "Beispiel an der Tafel",
+     "Fertig, wenn zwei Regeln auf dem Blatt stehen.",
+     "Zwei Paare lesen Betreff und Regel vor",
+     "Blatt „Was steht im Betreff?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Verbindet die vier E-Mails und schreibt zu den beiden E-Mails in der Tabelle je ein Schlagwort als Betreff."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Findet Betreffe zu beiden E-Mails, die ohne Lesen der Nachricht eindeutig sind, und schreibt eine dritte Regel."
+     }
+    ]
+   },
+   {
+    "phase": "Verstehensphase: Freund oder Bücherei?",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die Mail an Leo und die Mail an die Bücherei nebeneinander.\nGibt den Basispaaren die Kärtchen „für Freunde“ und „offiziell“ zum Zuordnen.\nFragt: „Welche ist in Ordnung, welche nicht? Woran liegt das?“\nLässt zu zweit die zweite Mail verbessern, dann sammelt: „Anrede, Sätze, Gruß.“\nEntwickelt das Tafelbild: Betreff, Anrede, Absätze, Gruß, Vorname.\nSagt: „LG ist unter Freunden üblich, an die Bücherei passt es nicht. Dort schreibt man ‚Sie‘ groß.“",
+    "kinder": "Die Basispaare zeigen zu jeder Mail ein Kärtchen.\nVergleichen: „Bei der Bücherei fehlt die Anrede.“ „LG ist zu kurz.“\nVerbessern: „Sehr geehrte Frau Sommer, ich möchte wissen …“\nOrdnen den Bauplan mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Zwei E-Mails",
+      "ref": "k3"
+     },
+     {
+      "typ": "karten",
+      "name": "Tafelbild",
+      "ref": "k5"
+     },
+     {
+      "typ": "karten",
+      "ref": "k9",
+      "name": "Kärtchen für die Basis"
+     }
+    ],
+    "kommentar": "Der Vergleich macht sichtbar, dass der Ton zum Empfänger gehört und nicht zur Technik.",
+    "kommentarAp": "Die Klasse verbessert die Mail einer erfundenen Mia, niemand wird bewertet."
+   },
+   {
+    "phase": "Bewegungspause: Anrede-Sprung",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Nennt Empfänger: „Oma“, „die Bibliothekarin“, „dein Freund“, „der Schulleiter“.\nSagt: „Bei Freunden hüpft ihr locker, bei höflicher Anrede steht ihr gerade und verbeugt euch.“",
+    "kinder": "Hüpfen oder verbeugen sich und rufen die passende Anrede: „Liebe Oma“, „Sehr geehrter Herr Braun“.",
+    "medien": [],
+    "kommentar": "Die Bewegung ordnet Empfänger zu Tonfall, bevor das Schreiben beginnt.",
+    "kommentarAp": "Alle machen gleichzeitig mit, niemand steht allein im Blick."
+   },
+   {
+    "phase": "Schreibphase: Unsere Anfrage",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt die drei Empfänger, die vorher zugestimmt haben, mit Namen vor: Bücherei, Hausmeisterin, Schulsekretariat. Jedes Paar wählt eine Person, höchstens vier Paare dieselbe.\nSagt: „Was wollt ihr wirklich wissen? Schreibt zuerst den Betreff.“\nGeht herum und fragt: „Versteht die Person, was ihr wollt, ohne nachzufragen?“\nWeist auf die Höflichkeitsform hin: „Sie“ und „Ihnen“ groß.",
+    "kinder": "Einigen sich auf eine Frage, zum Beispiel: „Haben Sie Bücher über Igel?“\nSchreiben Betreff, Anrede, zwei Absätze, Gruß und Vorname auf das Mailblatt.\nLesen einander vor und verbessern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "name": "Unsere E-Mail",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "name": "Satzanfänge für die Basis",
+      "ref": "k2"
+     },
+     {
+      "typ": "karten",
+      "name": "Empfängerkarten",
+      "ref": "k4"
+     }
+    ],
+    "kommentar": "Ein echter Empfänger macht die Frage nach der Verständlichkeit dringend.",
+    "kommentarAp": "Die Paare entscheiden selbst, wen sie fragen. Das stärkt den Willen, ordentlich zu schreiben.",
+    "auftrag": [
+     "20 Minuten",
+     "Schreibt eure Anfrage als E-Mail auf Papier.",
+     "Zu zweit",
+     "Tafelbild, Satzanfänge",
+     "Fertig, wenn Betreff, Anrede, zwei Absätze, Gruß und Vorname stehen.",
+     "Prüfliste auf dem Blatt",
+     "Mailblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nutzt die drei Satzanfänge und schreibt zwei kurze Absätze."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt dieselbe Bitte ein zweites Mal an ein befreundetes Kind und unterstreicht, was sich geändert hat."
+     }
+    ]
+   },
+   {
+    "phase": "Anschlussphase: Prüfen, wählen, senden",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Fasst die Paare je Empfänger zu Gruppen zusammen. Sagt: „Lest alle Mails mit der Prüfliste. Wählt eine, die wir absenden. Sucht für jede andere Mail eine gute Stelle.“\nLegt das Klassenkonto bereit und lässt je Gruppe ein Paar die gewählte Mail tippen.\nLiest jede Mail vor dem Absenden selbst und schickt sie ab. Nennt den Kindern, wann die Antwort erwartet wird.",
+    "kinder": "Lesen reihum vor und haken die Prüfliste ab.\nWählen eine Mail: „Die ist klar, der Betreff stimmt.“\nEin Paar tippt, die anderen diktieren und kontrollieren die Zeichen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "name": "Unsere E-Mail",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "1 bis 3 Geräte mit Klassenkonto"
+     },
+     {
+      "typ": "karten",
+      "name": "Prüffragen für die Gruppe",
+      "ref": "k6"
+     }
+    ],
+    "kommentar": "Aus vielen Entwürfen wird eine Nachricht, die wirklich ankommt. Das Auswählen übt Prüfen am fremden Text.",
+    "kommentarAp": "Jede Mail wird gewürdigt, weil zu jeder eine gute Stelle gesucht wird.",
+    "auftrag": [
+     "20 Minuten",
+     "Prüft eure Mails und schickt eine pro Empfänger.",
+     "In der Gruppe",
+     "Prüfliste, Lehrkraft",
+     "Fertig, wenn die gewählte Mail getippt und von der Lehrkraft gelesen ist.",
+     "Lehrkraft liest vor dem Senden",
+     "Mailblatt und Klassenkonto"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Betreffzeile laut vor, hakt die Prüfliste ab und tippt den Betreff und die Anrede."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet der Gruppe, welche Mail abgeschickt wird, und prüft die Höflichkeitsformen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Brief oder Mail?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Legt die zwei Situationskarten hin und fragt: „Wann würdet ihr einen Brief mit der Post schicken, wann eine E-Mail?“\nZeigt einen verschlossenen Umschlag: „Dieser Brief ist für jemand anderen und liegt auf seinem Tisch. Darfst du ihn öffnen?“\nErklärt: „Fremde Post geht niemanden etwas an. Auch fremde E-Mails lesen wir nicht.“\nBlitzlicht: „Was braucht eine gute E-Mail?“",
+    "kinder": "Antworten: „Oma freut sich über einen Brief.“ „Wenn es schnell gehen soll, eine Mail.“\nSagen: „Nein, das ist nicht meine Post.“\nNennen: Betreff, Anrede, Gruß, Vorname.",
+    "medien": [
+     {
+      "typ": "karten",
+      "name": "Zwei Situationen",
+      "ref": "k7"
+     }
+    ],
+    "kommentar": "Die Frage nach der fremden Post führt vom Schreiben zum Schutz der Nachricht und zurück zum eigenen Mail-Konto.",
+    "kommentarAp": "Jedes Kind sagt ein Wort, niemand muss Privates erzählen."
+   }
+  ],
+  "material": "24 Blätter „Was steht im Betreff?“, 12 Mailblätter (und Ersatz), Klassen-E-Mail-Konto, 1 bis 3 Geräte, Umschlag für die Reflexion, Magnete",
+  "notizen": "Plan B\n– Kein Gerät oder kein Konto: Die gewählten Mails werden auf Papier in einen Umschlag gelegt und persönlich übergeben. Die Lehrkraft holt die Antwort ab.\n– Zeit knapp: Bewegungspause kürzen, nur ein Paar tippt.\n– Nur ein Gerät: Die Paare tippen nacheinander, während die anderen Gruppen prüfen. Die dritte Mail tippt die Lehrkraft notfalls nach der Stunde ab.\nErwartete Ergebnisse\n– Betreffe: Schwimmen am Freitag, Mütze gefunden, Einladung zur Party, Frage zur Hausaufgabe; Tabelle: Ali ist krank, Kein Training am Montag.\n– Mail an die Bücherei: Anrede, ganze Sätze, „Sie“ groß, Gruß ohne Abkürzung, Vorname.\nSicherheit und Organisation\n– Nur Vorname und Klasse, keine Adresse, keine Fotos. Kinder senden nie selbst, die Lehrkraft liest und verschickt vom Klassenkonto. Antwort vorlesen, sobald sie da ist.",
+  "sachanalyse": "Die E-Mail\n– Bei einer E-Mail soll der Betreff das Thema als Schlagwort nennen [[krollg19 50]]\n– Abkürzungen sind in elektronischen Nachrichten üblich, mit den Kindern wird besprochen, wann sie angemessen sind [[krollg19 50]]\n– Passende Betreffzeilen zuzuordnen und selbst zu formulieren ist eine Übung [[krollg19 50, 53]]\nAnrede und Gruß\n– Angemessene Anreden sind zum Beispiel Sehr geehrte Frau … oder Liebe … [[bbspr]]\n– Nach dem Komma der Anrede wird klein weitergeschrieben [[bbspr]]\n– Die Höflichkeitsform Sie und Ihr wird großgeschrieben [[idsanr]]\n– Du und ihr werden klein geschrieben, im Brief sind sie auch groß erlaubt [[idsanr]]\nAdressat und Post\n– Texte planen heißt auch, die Adressaten, ihr Vorwissen und ihre Leseziele zu bedenken [[kmkdp22 14]]\n– Das Brief- und Postgeheimnis schützt auch gegenüber Privatpersonen, wer unbefugt fremde Briefe öffnet, kann sich strafbar machen [[bpbbrgh]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Aufbau einer kurzen Nachricht und schreiben kurze Sätze. Sie haben schon einfache Fragen und Bitten formuliert und arbeiten zu zweit.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Fragen und Bitten aufschreiben",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Nachricht lesen und das Thema nennen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander vorlesen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Betreff ist ein Gruß, zum Beispiel „Hallo“."
+    },
+    {
+     "t": "In jeder E-Mail darf man so schreiben wie im Chat."
+    },
+    {
+     "t": "E-Mails darf jeder lesen, der sie sieht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfänge für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Fassung an ein befreundetes Kind",
+     "art": "diff"
+    },
+    {
+     "t": "Anrede und Gruß als Wortspeicher an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Mailblatt mit Prüfliste je Paar",
+     "art": "material"
+    },
+    {
+     "t": "Empfänger und Konto vorher klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Bücherei, Hausmeisterin und Sekretariat fragen, ob sie eine kurze Mail der Klasse bekommen und in einer Woche antworten möchten",
+    "tage": 14
+   },
+   {
+    "t": "Klassen-E-Mail-Konto nach den Regeln der Schule bereitstellen (nur Lehrkraft versendet), Eltern nach Schulvorgabe informieren",
+    "tage": 7
+   },
+   {
+    "t": "Karten drucken und schneiden, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Geräte laden und Konto testen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Papier-Postfach",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Von: Tim – Betreff: Hallo",
+      "r": ""
+     },
+     {
+      "v": "Von: Ida – Betreff: Frage",
+      "r": ""
+     },
+     {
+      "v": "Von: Ben – Betreff: Hi",
+      "r": ""
+     },
+     {
+      "v": "Von: Frau Kurz – Betreff: Turnbeutel in der Halle gefunden",
+      "r": ""
+     },
+     {
+      "v": "Von: Leo – Betreff: Wichtig!!!",
+      "r": ""
+     },
+     {
+      "v": "Von: Bücherei – Betreff: Bücher bis Freitag zurückgeben",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzanfänge für die Basis",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wir möchten wissen, …",
+      "r": ""
+     },
+     {
+      "v": "Können Sie uns sagen, …",
+      "r": ""
+     },
+     {
+      "v": "Wir bitten Sie, …",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zwei E-Mails",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "An: Leo\nBetreff: Samstag\nHi Leo,\nkommst du mit zum Spielplatz?\nLG Mia",
+      "r": ""
+     },
+     {
+      "v": "An: Bücherei\nBetreff: Frage\nLG, wann habt ihr auf?\nMia",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Empfängerkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Bücherei: Ihr wollt etwas zu Büchern oder Öffnungszeiten wissen.",
+      "r": ""
+     },
+     {
+      "v": "Hausmeisterin: Ihr wollt etwas über Fundsachen oder den Schulhof wissen.",
+      "r": ""
+     },
+     {
+      "v": "Schulsekretariat: Ihr wollt etwas zum Schulalltag wissen.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "E-Mail: Bauplan\n\nBetreff     nennt das Thema als Schlagwort\nAnrede      Liebe Oma,          Sehr geehrte Frau Sommer,\nAbsätze     ein Gedanke je Absatz\nGruß        Liebe Grüße         Mit freundlichen Grüßen\nName        dein Vorname\n\nUnter Freunden geht auch LG. Höflich: Sie, Ihnen, Ihr groß.\nNach der Anrede mit Komma geht es klein weiter.\n\nZiel: Ich schreibe eine E-Mail, die man sofort versteht und beantwortet."
+   },
+   {
+    "id": "k6",
+    "name": "Prüffragen für die Gruppe",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Versteht man aus dem Betreff, worum es geht?",
+      "r": ""
+     },
+     {
+      "v": "Passen Anrede und Gruß zur Person?",
+      "r": ""
+     },
+     {
+      "v": "Steht die Frage klar da?",
+      "r": ""
+     },
+     {
+      "v": "Ist „Sie“ großgeschrieben?",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Zwei Situationen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Oma hat Geburtstag. Du möchtest ihr gratulieren und ein Bild schenken.",
+      "r": ""
+     },
+     {
+      "v": "Morgen fällt das Training aus. Alle sollen es heute erfahren.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Antwort von Frau Sommer",
+    "art": "text",
+    "text": "Betreff: Antwort: Öffnungszeiten\nLiebe Kinder,\ndie Bücherei hat donnerstags bis 17 Uhr offen.\nMit freundlichen Grüßen\nA. Sommer"
+   },
+   {
+    "id": "k9",
+    "name": "Kärtchen für die Basis: Freund oder offiziell",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "für Freunde",
+      "r": ""
+     },
+     {
+      "v": "offiziell",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Antwort-Check",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar eine erfundene Antwort von „Frau Sommer“: „Liebe Kinder, die Bücherei hat donnerstags bis 17 Uhr offen. Mit freundlichen Grüßen, A. Sommer“.\nSagt: „Schreibt eine kurze Dankesmail zurück. Was steht jetzt im Betreff?“",
+   "kinder": "Schreiben Betreff, Anrede, Dank und Gruß.\nVergleichen die Betreffzeilen, zum Beispiel: „Danke für die Öffnungszeiten“.",
+   "medien": [
+    {
+     "typ": "karten",
+     "name": "Antwort von Frau Sommer",
+     "ref": "k8"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Mails früh abgeschickt sind. Die Kinder üben das Antworten, ohne neue Fragen an echte Personen zu schicken. Das Stundenziel ist auch ohne die Reserve erreicht.",
+   "kommentarAp": "Die erfundene Antwort lässt Fehler zu, weil nichts wirklich gesendet wird."
+  },
+  "dida": {
+   "exemplar": "Die Anfrage an Bücherei oder Hausmeisterin steht für jede Nachricht, auf die man eine Antwort braucht. Ein klarer Betreff, die passende Anrede und ein höflicher Schluss gelten für Mails, Zettel und förmliche Briefe.",
+   "gegenwart": "Kinder kennen Nachrichten vom Handy der Erwachsenen, manche verschicken selbst Sprachnachrichten oder chatten. Ein Chat kommt ohne Betreff und auch ohne Gruß aus. Bei der Anfrage an die Bücherei merken sie, dass das bei offiziellen Empfängern nicht trägt.",
+   "zukunft": "Später schreiben die Kinder Anfragen an Vereine, Bitten an Lehrkräfte und Bewerbungen um Praktika. Der Bauplan und die Höflichkeitsform bleiben, die Sprache wird vielfältiger.",
+   "struktur": "Betreff, Anrede, Text und Gruß richten sich alle nach Empfänger und Anliegen. Der Betreff entscheidet, ob eine Mail geöffnet wird, der Text, ob sie beantwortet werden kann.",
+   "zugang": "Das Postfach mit sechs Zeilen und einer verlorenen Sache macht die Bedeutung des Betreffs erfahrbar. Der Vergleich zweier Mails zeigt den Ton. Die echte Antwort macht die Mühe sichtbar lohnend.",
+   "reduktion": "Ausgewählt sind Betreff, Anrede, zwei Absätze, Gruß und Vorname. Anhänge, Weiterleiten, Kopien an andere und Adressfelder bleiben weg. Dass „Sie“ großgeschrieben wird, gilt für die Höflichkeitsform; „du“ darf im Brief groß oder klein sein.",
+   "methodik": "Zuordnen vor dem eigenen Schreiben, Vergleich vor dem Entwurf. Auf Papier entsteht der Text, weil Tippen in Klasse 3 sonst die ganze Zeit frisst. Am Gerät wird nur eine Mail je Empfänger getippt, die Gruppe wählt sie aus.",
+   "diff": "Alle ordnen Betreffzeilen zu, schreiben eine Anfrage und prüfen sie. Basis hat drei Satzanfänge und tippt Betreff und Anrede. Erweitert schreibt eine zweite Fassung an ein befreundetes Kind und begründet die Auswahl in der Gruppe. Die Lehrkraft gibt die Satzanfänge an Paare, die nach fünf Minuten nur den Betreff haben.",
+   "schwierig": "Kinder schreiben „Hallo“ in den Betreff: fragen, ob man daran das Thema merkt. „LG“ oder „Tschüss“ an eine fremde Person: mit dem Gruß für Freunde vergleichen lassen. „sie“ bleibt klein: die Höflichkeitsform im Satz markieren."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an sechs Zeilen eines Papier-Postfachs mit einem Grund aus dem Inhalt den passenden Betreff auswählen.",
+   "Die Schülerinnen und Schüler können an zwei E-Mails nach Anrede, Absätzen und Gruß die Sprache für Freunde und für offizielle Empfänger vergleichen.",
+   "Die Schülerinnen und Schüler können zu zweit auf dem Mailblatt mit Betreff, Anrede, zwei Absätzen, Gruß und Vorname eine Anfrage schreiben.",
+   "Die Schülerinnen und Schüler können mit der Prüfliste Zeile für Zeile die E-Mail überprüfen.",
+   "Die Schülerinnen und Schüler können an zwei Beispielen mit einem Grund begründen, wann ein Brief und wann eine E-Mail passt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Was steht im Betreff?",
+   "s": {
+    "titel": "Was steht im Betreff?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Der Betreff ist die Überschrift einer E-Mail.\nVerbinde jede E-Mail mit ihrem Betreff.",
+     "text": "Bring am Freitag deine Badehose mit. = Schwimmen am Freitag\nIch habe deine blaue Mütze gefunden. = Mütze gefunden\nMeine Party ist am 3. Mai. Kommst du? = Einladung zur Party\nHast du die Hausaufgabe notiert? = Frage zur Hausaufgabe",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "niveau": 1,
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Lies beide E-Mails. Schreibe einen passenden Betreff dazu.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "E-Mail",
+       "Betreff"
+      ],
+      [
+       "Liebe Frau Kurz, ich bin krank. Ich kann morgen nicht kommen. Viele Grüße Ali",
+       "[Ali ist krank]"
+      ],
+      [
+       "Hallo Ida, unser Training fällt am Montag aus. Liebe Grüße Ben",
+       "[Kein Training am Montag]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": true,
+     "zh": 16,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "100, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Tom schreibt in jeden Betreff nur „Hallo“. Seine Lehrerin bekommt viele E-Mails.\nWarum hilft ihr das nicht? Schreibe zwei Regeln für einen guten Betreff.",
+     "loesung": "Zum Beispiel: Die Lehrerin weiß nicht, worum es geht. Sie muss jede E-Mail öffnen.\nRegel 1: Der Betreff nennt das Thema.\nRegel 2: Er ist kurz.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:deutsch/brief#k3"
+  },
+  {
+   "id": "b2",
+   "name": "Unsere E-Mail",
+   "s": {
+    "titel": "Unsere E-Mail",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Schreibt zu zweit eure E-Mail an die Person, die ihr gewählt habt.\nBetreff als Schlagwort, Anrede, zwei Absätze, Gruß, Vorname.",
+     "sym": [
+      "schreiben"
+     ],
+     "art": "mail",
+     "pruefen": true,
+     "typ": "postblatt"
+    }
+   ]
+  }
+ ]
+}

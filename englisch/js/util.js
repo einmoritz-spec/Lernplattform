@@ -63,10 +63,27 @@ function quality(v){
   if(v.localService === false) q += 5;
   return q;
 }
-const SPEAKER_F = /^(leah|priya|amara|laura|emily|emma|mia|sophie|lucy|hannah|lena|anna|lisa|sara|sarah|jo|ms|mrs|grandma|mum|mother|woman|girl|nurse|aoife|ellie|nora|ava|zoe|chloe|olivia)\b/i;
-const SPEAKER_M = /^(sam|jake|jamie|tom|ben|max|paul|leo|jonas|daniel|mark|mr|man|boy|grandpa|dad|father|james|george|ryan|josh|luke|noah|liam|oliver)\b/i;
+// Vornamen und Rollen aus data/hoeren und data/lesen (auch „Host mum“, „Mr Hughes“)
+const SPEAKER_F = /\b(leah|priya|amara|laura|emily|emma|mia|sophie|lucy|hannah|lena|anna|lisa|sara|sarah|jo|karen|ms|mrs|grandma|mum|mother|woman|girl|nurse|waitress|aoife|ellie|nora|ava|zoe|chloe|olivia)\b/i;
+const SPEAKER_M = /\b(sam|jake|jamie|tom|tim|ben|max|paul|leo|jonas|daniel|mark|kofi|tunde|liam|mr|man|boy|grandpa|dad|father|waiter|james|george|ryan|josh|luke|noah|oliver)\b/i;
 const gender = v => FEMALE.test(v.name) ? 'f' : MALE.test(v.name) ? 'm' : '?';
-let queue = [], speaking = false, cbEnd = null;
+// „Name: Text“ am Zeilenanfang (auch „Dr Lopez:“, „Host mum:“, „KAREN (quietly):“)
+const SPEAKER_LINE = /^([A-Z][\w'’.]*(?: (?:[A-Z][\w'’.]*|mum|dad|assistant|officer)){0,2})(?: \([^)]*\))?:\s+(.*)$/;
+// Sätze trennen, aber nicht an „p.m.“, „Mr.“ oder „3.50“
+const ABBR = /^["“‘(]*(mr|mrs|ms|dr|prof|st|e\.g|i\.e|vs|approx|[a-hj-z])\.$/i, MAYBE_END = /(a\.m|p\.m|etc)\.$/i;
+const STARTER = /^(The|I|We|He|She|It|They|You|Then|But|And|So|At|In|After|Please|There|This|That|Don’t|Don't)$/;
+export function sentences(text){
+  const out = [], words = String(text).split(/\s+/).filter(Boolean);
+  let cur = [];
+  words.forEach((w, i) => {
+    cur.push(w);
+    if(!/[.!?…]["”’)]*$/.test(w) || ABBR.test(w) || (MAYBE_END.test(w) && !STARTER.test(words[i + 1] || ''))) return;
+    out.push(cur.join(' ')); cur = [];
+  });
+  if(cur.length) out.push(cur.join(' '));
+  return out;
+}
+let queue = [], speaking = false, cbEnd = null, gen = 0, watchdog = 0;
 const castCache = {};   // Sprecher → Stimme, bleibt gleich, solange die Seite offen ist
 
 export const tts = {
@@ -94,45 +111,75 @@ export const tts = {
       || free.find(v => g === '?' || gender(v) === g || gender(v) === '?') || free[0]
       || good.find(v => g !== '?' && gender(v) === g) || main;
   },
+  // text: Zeichenkette („Name: Text“ je Zeile = Dialog) oder Liste von { who, text }
   speak(text, rate, onend){
-    if(!this.ok){ toast('Dein Browser kann leider nicht vorlesen.'); return; }
+    if(!this.ok){
+      toast('Dein Browser kann leider nicht vorlesen.');
+      if(onend) setTimeout(onend, 0);   // erst nach dem Aufrufer, der den Knopf vielleicht gerade umstellt
+      return false;
+    }
     this.stop();
     const main = this.pick();
-    const cast = castCache;
-    // „Name: Text“ am Zeilenanfang = Dialog → Sprecher bekommen abwechselnd verschiedene Stimmen
-    const lines = String(text).split(/\n+/).map(l => l.trim()).filter(Boolean);
-    lines.forEach(l => {
-      const m = l.match(/^([A-Z][\w'’.]*(?: [A-Z][\w'’.]*){0,2}):\s+(.*)$/);
-      let voice = main, body = l;
-      if(m){
-        body = m[2];
-        if(!cast[m[1]]) cast[m[1]] = this.voiceFor(m[1], Object.values(cast), main);
-        voice = cast[m[1]];
+    const lines = Array.isArray(text) ? text
+      : String(text).split(/\n+/).map(l => l.trim()).filter(Boolean).map(l => { const m = l.match(SPEAKER_LINE); return m ? { who: m[1], text: m[2] } : { text: l }; });
+    lines.forEach(({ who, text }) => {
+      let role = { voice: main, pitch: 1 };
+      // Dialog → Sprecher bekommen verschiedene Stimmen, die Namen werden nicht vorgelesen
+      if(who){
+        if(!castCache[who]){
+          const roles = Object.values(castCache), voice = this.voiceFor(who, roles.map(r => r.voice), main);
+          // zu wenige Stimmen: über die Tonhöhe unterscheiden
+          const n = roles.filter(r => r.voice === voice).length;
+          castCache[who] = { voice, pitch: [1, 0.8, 1.2, 0.9, 1.1][n % 5] };
+        }
+        role = castCache[who];
       }
       // in Sätze teilen: klingt natürlicher und umgeht das Abbrechen langer Texte in Chrome
-      (body.match(/[^.!?…]+[.!?…]+["”’)]*|[^.!?…]+$/g) || [body]).forEach((sent, i, arr) =>
-        queue.push({ text: sent.trim(), voice, pause: i === arr.length - 1 ? (m ? 450 : 280) : 90 }));
+      sentences(text).forEach((sent, i, arr) => queue.push({ text: sent, ...role, pause: i === arr.length - 1 ? (who ? 450 : 280) : 90 }));
     });
     this._rate = rate || store.settings().rate || 1;
     cbEnd = onend || null;
     next();
+    return true;
   },
   resetVoices(){ for(const k in castCache) delete castCache[k]; },
-  stop(){ queue = []; speaking = false; cbEnd = null; if(this.ok) speechSynthesis.cancel(); }
+  // bricht ab und sagt dem Aufrufer Bescheid, damit sein Knopf nicht auf „Stopp“ stehen bleibt
+  stop(){
+    const cb = cbEnd; cbEnd = null; queue = []; speaking = false; gen++; clearTimeout(watchdog);
+    if(this.ok) speechSynthesis.cancel();
+    if(cb) cb();
+  }
 };
+function fail(){
+  toast('Vorlesen klappt nicht: Auf diesem Gerät fehlt eine englische Stimme.');
+  tts.stop();
+}
 function next(){
   const item = queue.shift();
   if(!item){ speaking = false; const cb = cbEnd; cbEnd = null; if(cb) cb(); return; }
   speaking = true;
-  const u = new SpeechSynthesisUtterance(item.text);
+  const g = gen, u = new SpeechSynthesisUtterance(item.text);
   if(item.voice){ u.voice = item.voice; u.lang = item.voice.lang; } else u.lang = 'en-GB';
   // natürliche Stimmen klingen bei normalem Tempo am besten, einfache etwas langsamer
   u.rate = tts._rate * (item.voice && tts.isNatural(item.voice) ? 1 : 0.95);
-  u.pitch = 1;
-  u.onend = () => { if(speaking) setTimeout(next, item.pause); };
-  u.onerror = () => { if(speaking) setTimeout(next, 50); };
+  u.pitch = item.pitch;
+  // Meldungen abgebrochener Äußerungen kommen verspätet an – nur die aktuelle zählt
+  const later = ms => { if(g === gen && speaking) setTimeout(() => { if(g === gen) next(); }, ms); };
+  u.onstart = () => clearTimeout(watchdog);
+  u.onend = () => { if(g === gen) clearTimeout(watchdog); later(item.pause); };
+  u.onerror = e => {
+    if(g !== gen) return;
+    clearTimeout(watchdog);
+    if(e.error === 'interrupted' || e.error === 'canceled') later(50);
+    else if(e.error === 'not-allowed') tts.stop();
+    else fail();
+  };
+  clearTimeout(watchdog);
+  watchdog = setTimeout(() => { if(g === gen && !speechSynthesis.speaking) fail(); }, 4000);
   speechSynthesis.speak(u);
 }
+// neue Seite → Stimmen neu verteilen
+if(typeof window !== 'undefined') window.addEventListener('hashchange', () => tts.resetVoices());
 if(tts.ok){ speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => {}; }
 
 // Schrift verkleinern, bis der Text in eine Zeile passt (min = kleinste Schriftgröße in px).
@@ -168,10 +215,32 @@ export function splitDe(de, seps = ',;/'){
   out.push(cur.trim());
   return out.filter(Boolean);
 }
-// Hinweis für Lückensätze: erste Bedeutung; weicht die Lösung von der Grundform ab (Plural, Vergangenheit …), steht „Form anpassen“ dabei
+// Hinweis für Lückensätze: die Bedeutungen (nur sehr lange Listen werden gekürzt – eine allein wäre oft mehrdeutig); weicht die Lösung von der Grundform ab (Plural, Vergangenheit …), steht „Form anpassen“ dabei
 export function gapHint(w, word){
-  const de = splitDe(w.de)[0] + (w.hint ? `; ${w.hint}` : '');   // hint: grenzt Synonyme ab, z. B. „nicht: answer“
+  let de = String(w.de).trim();
+  if(de.length > 60){
+    const [first, ...more] = splitDe(de, ',;');
+    de = first;
+    for(const m of more){ if(`${de}, ${m}`.length > 60) break; de += `, ${m}`; }
+  }
+  if(w.hint) de += `; ${w.hint}`;   // hint: grenzt Synonyme ab, z. B. „nicht: answer“
   const n = s => String(s).toLowerCase().replace(/\(.*?\)/g, '').replace(/[.,!?…–—"“”]/g, ' ').replace(/\s+/g, ' ').trim().replace(/^to /, '');
   const same = String(w.en).split(/\s*[/;]\s*/).map(n).includes(n(word));
   return same ? de : `${de}; Form anpassen`;
+}
+
+// Tabellen mit mehreren Spalten und längeren Texten bekommen die Klasse „stapel“: am Handy stehen die Spalten
+// untereinander, die Spaltenüberschrift klein davor. Kurze Tabellen (Verbformen) bleiben Tabellen.
+export function tabellen(root){
+  root.querySelectorAll('table').forEach(t => {
+    const kopf = [...(t.querySelector('tr')?.children || [])], zeilen = [...t.querySelectorAll('tr')].slice(1);
+    if(kopf.length < 3 || !kopf.every(c => c.tagName === 'TH') || t.querySelector('[colspan], [rowspan]')) return;
+    const lang = zeilen.filter(z => [...z.children].reduce((n, c) => n + c.textContent.trim().length, 0) > 60).length;
+    if(lang < zeilen.length / 2) return;
+    // ohne <thead> trotzdem als Kopf behandeln
+    if(!t.tHead){ const h = document.createElement('thead'); h.append(kopf[0].parentElement); t.prepend(h); }
+    t.classList.add('stapel');
+    zeilen.forEach(z => [...z.children].forEach((c, i) => { if(i && kopf[i]?.textContent.trim()) c.dataset.l = kopf[i].textContent.trim(); }));
+  });
+  return root;
 }

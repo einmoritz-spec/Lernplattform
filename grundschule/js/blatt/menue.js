@@ -11,7 +11,7 @@ const menge = s => new Set(s.split(" "));
 const HILFEN = menge("bsp beispiel beisp hilfe hilfen schema speicher wortspeicher wsWoerter wfSpeicher erste frageText merk erkl regel teileWahl vorgeben hinweis hinweise extra einmal plan schritte markiert wsp woerterHilfe pruefen kontrolle summeZeigen zahlenZeigen beweis kreislauf ueberHilfe punkteHilfe soll merkFarbe fz fa vq gitter");
 const AUSSEHEN = menge("align senk gr groesse hoehe h breite breiten zebra kopfSp proSeite proZeile pro rahmen farbig farbe fachFarbe zh nummern zeilenNr schrift symbol doppelt schnitt fuellen lage nebeneinander kaestchen legende eltern gefuehl sozial zeit tag material kontrolleSp pfeil zeigeRi wafarb liste unter nr anordnung niveau sterne zeigeNiveau fuell lin pos lhAus herkunftAus umfluss k_raster raster seiten plus_ boote titelText mitte name kopf stwFarben");
 const UMFANG = menge("stufe n anzahl bis von max maxL stellen keller keller_ faktorZ az zl z zeilen leer zahl schritt schritte stockwerke stufen dach vorgabe luecken k kategorien reihen strahlen haeuser versuche p gesamt cent null start0 gross folge geordnet zehner felder summanden plusZ plus beschr umweg zsumme saetzeZahl laenge");
-const EIGENE_LISTE = menge("raster stwFarben");   // eigene Felder (t: "eigen"), die nur das Aussehen betreffen
+const EIGENE_LISTE = menge("raster stwFarben bildquellen");   // eigene Felder (t: "eigen"), die nur das Aussehen betreffen
 /* Schalter „eigene Inhalte“: steht bei jedem Baustein direkt unter der Art der Aufgabe */
 const istQuelle = f => f.t === "selbst" || (f.t === "an" && /^eigene?An$/.test(f.k));
 function gruppe(typ, f) {

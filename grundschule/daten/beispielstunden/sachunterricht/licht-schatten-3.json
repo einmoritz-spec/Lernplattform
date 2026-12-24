@@ -1,0 +1,829 @@
+{
+ "thema": "sachunterricht/licht-schatten",
+ "titel": "Kleine Figur, Riesenschatten: Wie geht das?",
+ "kurz": "Die Kinder lösen ein Schattenrätsel: Sie planen einen fairen Versuch, messen Schatten an vier Stellen und erklären die Regel mit geraden Lichtwegen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit einem fairen Versuch erforschen, wie die Größe eines Schattens vom Abstand zur Lampe abhängt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf Licht und Schatten"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wann ein Schatten groß und wann er klein ist, und kann erklären, warum.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "mit nur einer veränderten Sache",
+     "inhalt": "einen fairen Versuch zur Schattengröße",
+     "op": "planen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Tabelle auf dem Forscherblatt und den Gegenständen zum Zeigen",
+     "erw": "mit einer Begründung, warum sich nur ein Abstand ändern darf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an vier markierten Stellen",
+     "mass": "auf etwa einen Zentimeter genau",
+     "inhalt": "die Höhe des Schattens",
+     "op": "messen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Tippkarte zum Anlegen des Lineals",
+     "erw": "mit einer Vorhersage vor jeder neuen Stelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der eigenen Messwerte",
+     "mass": "in einem Je-desto-Satz",
+     "inhalt": "die Regel zur Schattengröße",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ergänzen der beiden vorgegebenen Sätze",
+     "erw": "mit einem Beispiel aus den eigenen Zahlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit einem mit dem Lineal gezeichneten Lichtweg",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein Gegenstand nah an der Lampe einen größeren Schatten wirft"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen an der fertig gezeichneten Linie und am gespannten Faden",
+     "erw": "mit der Begründung der Schattenknobelei"
+    }
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann in der Vierergruppe mit nur einer veränderten Sache einen fairen Versuch zur Schattengröße planen.",
+   "Der Schüler kann an vier markierten Stellen auf etwa einen Zentimeter genau die Höhe des Schattens messen.",
+   "Der Schüler kann anhand der eigenen Messwerte in einem Je-desto-Satz die Regel zur Schattengröße formulieren.",
+   "Der Schüler kann mit einem mit dem Lineal gezeichneten Lichtweg nachvollziehbar erklären, warum ein Gegenstand nah an der Lampe einen größeren Schatten wirft."
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer wirft den Riesenschatten?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt zwei Figuren nebeneinander: eine 5 cm, eine 10 cm hoch. Geht damit hinter das gespannte Laken, verdunkelt und schaltet die Lampe ein.\nWartet. Auf dem Laken ist ein Schatten etwa 40 cm hoch, der andere etwa 20 cm.\nFragt: „Welcher Schatten gehört wohl zu welcher Figur?“\nHebt das Laken an, sodass die Aufstellung kurz zu sehen ist, aber noch ohne Erklärung: „Die kleine Figur macht den Riesenschatten. Wie geht das?“\nHält die Frage fest: „Wann ist der Schatten groß, wann klein?“ Nennt das Ziel: „Das findet ihr heute mit einem eigenen Versuch heraus.“",
+    "kinder": "Schauen still und zeigen dann auf die Schatten.\nTippen meist: „Der große Schatten ist von der großen Figur.“\nStaunen und vermuten: „Die kleine steht näher an der Lampe“, „Die Lampe ist schief“, „Die Figur ist näher am Tuch“.\nLesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Laken als Leinwand, 1 Lampe, 2 Figuren (5 cm und 10 cm)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Aufbau des Schattenrätsels"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die naheliegende Antwort wird sichtbar falsch. Daraus entsteht eine echte Frage, und die vielen Erklärungen verlangen nach einem Versuch, in dem nur eine Sache verändert wird."
+   },
+   {
+    "phase": "Wir planen einen fairen Versuch",
+    "min": 14,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt die Ideen der Kinder an: Figur, Lampe, Wand, Abstand.\nFragt: „Wenn wir Lampe und Figur zugleich verschieben und der Schatten wächst: Was war schuld?“\nStellt Lampe, Wand, Figur und Klebestreifen auf einen Tisch: „Plant in der Gruppe: Was bleibt gleich? Was ändern wir? Was messen wir?“\nSammelt die Pläne und einigt die Klasse: Lampe und Wand bleiben fest, nur die Figur wandert auf 20, 30, 40 und 60 cm.\nLässt jedes Kind eine Vermutung aufschreiben.",
+    "kinder": "Nennen, was sich verändern lässt.\nAntworten: „Dann weiß man nicht, woran es lag.“\nBesprechen den Plan in der Gruppe und füllen die Tabelle auf dem Forscherblatt aus.\nStellen ihren Plan vor und prüfen ihn an der Frage „Ändert sich nur eine Sache?“.\nSchreiben ihre Vermutung auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Modellaufbau auf dem Vorführtisch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder entscheiden selbst, was fest bleibt. Die Gegenfrage mit den zwei Verschiebungen macht klar, warum das nötig ist, bevor gemessen wird.",
+    "auftrag": [
+     "5 Minuten",
+     "Plant, was gleich bleibt, was ihr ändert und was ihr messt.",
+     "In der Vierergruppe",
+     "Zeichnung auf dem Forscherblatt, Gegenstände zum Zeigen",
+     "Fertig, wenn alle drei Zeilen gefüllt sind.",
+     "Vergleich mit den Plänen der anderen Gruppen",
+     "Forscherblatt, erste Tabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt am Modellaufbau, was sich nicht bewegen darf, und schreibt die Wörter in die Tabelle."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet zusätzlich, warum sich nur ein Abstand ändern darf."
+     }
+    ]
+   },
+   {
+    "phase": "Wir messen an vier Stellen",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt Rollenkarten und zeigt das Messen: Lineal senkrecht an die Wand, die 0 unten auf der Tischplatte.\nSagt: „Erst wenn die Figur genau auf dem Streifen steht, wird gemessen. Die Lampe bleibt liegen.“\nVerdunkelt so, dass noch gelesen werden kann, und stellt den Timer.\nGeht herum und fragt: „Was hat sich seit der letzten Stelle geändert? Was nicht?“\nLässt bei stark abweichenden Werten noch einmal messen und prüfen, ob die Lampe verrutscht ist.",
+    "kinder": "Kleben ihre Stellen an einem 120 cm langen Aufbau nach und prüfen Lampe und Wand.\nSchieben die Figur von Streifen zu Streifen, messen den Schatten und lesen die Zahl laut vor.\nJedes Kind trägt die Werte auf seinem Blatt ein. Nach jeder Stelle wechseln die Rollen.\nBemerken: „Je weiter die Figur von der Lampe weg ist, desto kleiner wird der Schatten.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tippkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Lampe, Wand aus Pappe, 8-cm-Figur, Lineal 50 cm, Maßband, Klebeband"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Vier feste Stellen machen die Werte aller Gruppen vergleichbar. Wandernde Rollen sorgen dafür, dass jedes Kind einmal schiebt, misst und schreibt.",
+    "auftrag": [
+     "20 Minuten",
+     "Stellt die Figur auf jeden Streifen und messt die Höhe des Schattens.",
+     "In der Vierergruppe mit wechselnden Rollen",
+     "Rollenkarten, Tippkarte zum Messen",
+     "Fertig, wenn vier Zahlen in jeder Tabelle stehen.",
+     "Zahlen mit der Nachbargruppe vergleichen",
+     "Forscherblatt, Messtabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Misst mit der Tippkarte und trägt die vier Zahlen ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor jeder neuen Stelle die Höhe voraus und prüft die Vorhersage."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Schatten wachsen",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt sich an eine Seite: „Hier ist die Lampe. Ihr seid Schatten.“\nRuft: „Die Figur geht zur Lampe!“ und „Die Figur geht zur Wand!“",
+    "kinder": "Recken sich beim ersten Ruf bis auf die Zehenspitzen.\nMachen sich beim zweiten Ruf klein.",
+    "medien": [],
+    "kommentar": "Nach dem Sitzen und Messen bewegen sich alle. Das Spiel übt nebenbei die gefundene Richtung."
+   },
+   {
+    "phase": "Die Regel und der Lichtweg",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Vormachen"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Trägt die Werte mehrerer Gruppen in die Tabelle an der Tafel ein: „Was fällt euch auf?“\nLässt die Sätze auf dem Blatt ergänzen: „Je näher an der Lampe, desto …“\nFragt: „Warum ist das so?“\nSpannt am Modell einen Faden vom Licht über die Kopfspitze der Figur bis zur Wand, erst nah, dann weit von der Lampe: „Der Faden zeigt den Weg des Lichts am Rand der Figur.“\nKommt auf das Rätsel zurück: „Wer kann es jetzt erklären?“",
+    "kinder": "Vergleichen: „Alle haben bei 20 cm den größten Schatten.“\nSchreiben beide Regelsätze.\nVermuten: „Die Figur hält mehr Licht auf.“\nSehen, dass der Faden bei der nahen Figur viel höher an der Wand ankommt.\nErklären: „Die kleine Figur stand ganz nah an der Lampe.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Faden (etwa 150 cm), Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Regel entsteht aus den eigenen Zahlen. Der Faden macht den unsichtbaren Weg des Lichts greifbar und bereitet das Zeichnen mit dem Lineal vor."
+   },
+   {
+    "phase": "Lichtwege zeichnen und knobeln",
+    "min": 20,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt an der Tafel, wie das Lineal an zwei Punkte gelegt wird: Licht und Hutspitze.\nSagt: „Die Linie zeigt, wo das Licht gerade noch vorbeikommt. Darunter ist es an der Wand dunkel.“\nHilft beim Anlegen und fragt: „Wo kommt kein Licht hin?“\nLässt Partner ihre Zeichnungen übereinanderhalten und bespricht die Knobelei mit zwei Kindern.",
+    "kinder": "Zeichnen die Linie in Bild A, malen den Schatten an und messen.\nSchätzen die Höhe für Bild B, zeichnen und vergleichen: Der Schatten ist nur etwa halb so hoch.\nVergleichen zu zweit und bearbeiten die Knobelei.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tippkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind Lineal und gespitzter Bleistift"
+     }
+    ],
+    "kommentar": "Beim Zeichnen wenden die Kinder die gerade Ausbreitung des Lichts an. Das Schätzen vor Bild B zwingt dazu, die Regel als Vorhersage zu benutzen.",
+    "auftrag": [
+     "14 Minuten",
+     "Zeichne die Lichtwege, miss die Schatten und löse die Knobelei.",
+     "Allein, dann Vergleich zu zweit",
+     "Tippkarte zum Zeichnen, Faden am Modell",
+     "Fertig, wenn A und B gezeichnet und gemessen sind. Seite 2 ist für drei Sterne.",
+     "Zeichnungen zu zweit übereinanderhalten",
+     "Blatt „Dem Licht auf der Spur“"
+    ],
+    "teile": [
+     {
+      "n": "Zwei Sterne",
+      "t": "Zeichnen die Lichtwege A und B, sagen die Höhe für B vorher und messen nach."
+     },
+     {
+      "n": "Drei Sterne",
+      "t": "Zeichnen auf der Rückseite C und D und begründen die Schattenknobelei schriftlich."
+     },
+     {
+      "n": "Mit Hilfe",
+      "t": "Zeichnen Bild A mit Tippkarte und Klebepunkten auf Licht und Hutspitze und erklären am Faden."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Riesen im Schattentheater",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal das Rätsel: „Stellt die Figuren jetzt so, dass beide Schatten ungefähr gleich hoch sind.“ Ein Kind schiebt, die anderen lenken.\nFragt: „Im Schattentheater soll ein Riese wachsen. Was macht die Figur?“\nFragt: „Was habt ihr gemacht, damit euer Versuch fair war?“\nDaumenprobe: „Ich kann erklären, wann ein Schatten groß wird.“",
+    "kinder": "Rücken die kleine Figur näher an die Lampe oder die große weiter weg.\nAntworten: „Sie geht langsam zur Lampe. Dann wächst der Schatten.“\nSagen: „Lampe und Wand blieben stehen.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rätselaufbau mit Laken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Rätsel vom Anfang wird jetzt gezielt gesteuert. Der Ausblick auf das Schattentheater zeigt, wofür man die Regel braucht."
+   }
+  ],
+  "material": "Rätsel: 1 weißes Laken mit Aufhängung, 1 kleine LED-Lampe mit punktförmigem Licht, 2 Figuren (5 cm und 10 cm)\nJe Gruppe (6 Gruppen): 1 kleine LED-Lampe ohne großen Spiegel, 1 Pappfigur (8 cm) mit Standfuß, 1 helle Pappwand (mindestens 60 cm hoch) mit Stütze, 2 zusammengeschobene Tische, Maßband, Lineal (50 cm), Klebeband\nVorführtisch: 1 Aufbau wie in den Gruppen, 1 Faden (etwa 150 cm)\nJe Kind: Lineal (30 cm), Bleistift\nVerdunklung",
+  "notizen": "Plan B\n– Raum lässt sich nicht verdunkeln: in einer dunklen Ecke mit Kartons als Lichtschutz oder ein Aufbau für alle, Gruppen messen reihum.\n– Zeit knapp: Seite 2 als Hausaufgabe oder weglassen.\nErwartete Ergebnisse (berechnet: 8 cm mal 120 cm durch Abstand Lampe bis Figur)\n– 20 cm: 48 cm, 30 cm: 32 cm, 40 cm: 24 cm, 60 cm: 16 cm. Das gilt, wenn das Licht auf Höhe der Tischplatte sitzt. Sitzt es 2 cm höher, sind es etwa 38, 26, 20 und 14 cm. Die Regel bleibt gleich.\n– Zeichnungen: A etwa 6,4 cm, B etwa 3,2 cm, C etwa 6,4 cm, D: Figur etwa 6,4 cm vom Licht (Ausdruck in 100 %).\nSicherheit\n– Niemandem in die Augen leuchten, nie in die Sonne schauen.\n– Keine Kerzen, kein Laserpointer. Kabel und Taschen aus den Wegen räumen, bevor verdunkelt wird.\nOrganisation\n– Die Lampe liegt auf der Tischplatte und wird festgeklebt. Blätter ohne Größenanpassung drucken.",
+  "sachanalyse": "Wie groß ist der Schatten?\n– Ein Schatten kann viel größer sein als der Gegenstand; es kommt darauf an, wie Lichtquelle, Gegenstand und Fläche zueinander stehen [[koelnlis 6]]\n– Nah an der Lichtquelle wird der Schatten eines Gegenstands größer, weiter weg und damit näher an der Fläche wird er kleiner [[koelnlis 6]]\n– Rückt die Fläche weiter vom Gegenstand weg, wird der Schatten größer [[koelnlis 6]]\n– Nah an der Lampe hält ein Gegenstand einen größeren Teil des auseinanderlaufenden Lichts auf als weit von ihr entfernt [[leilstr]]\nLichtwege\n– Von einer Lichtquelle geht Licht nach allen Richtungen aus und läuft in einem gleichmäßigen Stoff wie Luft geradlinig [[leilstr]]\n– Der Lichtstrahl ist ein Modell: eine gerade Linie, mit der sich der Weg des Lichts zeichnen lässt [[leilstr]]\n– Licht kommt hinter einem undurchsichtigen Körper nicht an und läuft nicht um ihn herum; den lichtfreien Raum dahinter nennt man Schattenraum [[boeschl18 124]]\nSchattenbild und Lampe\n– Ein Schattenbild braucht Lichtquelle, Gegenstand und Fläche und liegt auf der Seite, die der Lichtquelle abgewandt ist [[wissonn]] [[koelnlis 2]]\n– Eine sehr kleine Lichtquelle macht einen scharf begrenzten Schatten [[leischat]]\nWas Kinder mitbringen und wohin es führt\n– Kinder denken zum Beispiel, ihr Schatten sei immer größer als sie selbst oder genau so groß wie der Gegenstand [[koelntag]]\n– Im Schattentheater erscheint eine Figur riesig, wenn man sie näher an die Lampe hält [[koelnlis 6]]",
+  "lernvoraussetzungen": "Die Kinder wissen aus dem Alltag, dass Schatten entstehen, wenn etwas im Licht steht. Sie können Längen in Zentimetern mit dem Lineal messen, kurze Aufträge lesen und in einer Gruppe arbeiten. Tabellen kennen sie in ersten Ansätzen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längen in Zentimetern mit dem Lineal messen",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "wissen, dass ein Schatten Licht, Gegenstand und Fläche braucht",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe eine Aufgabe übernehmen und abgeben",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Schatten ist so groß wie der Gegenstand, oder mein Schatten ist immer größer als ich.",
+     "b": [
+      "koelntag"
+     ]
+    },
+    {
+     "t": "Die große Figur muss auch den großen Schatten werfen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tippkarten, Modellaufbau zum Zeigen und vorgegebene Regelsätze für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Vorhersagen und Schattenknobelei für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Abstand, näher, weiter und Lichtweg beim Zeigen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Lampen vorher auf scharfe Schatten prüfen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Lampen ausprobieren: Sie müssen auf der Pappwand einen scharfen Schatten werfen. Leere Batterien ersetzen.",
+    "tage": 3
+   },
+   {
+    "t": "Figuren basteln: je Gruppe eine 8 cm hohe Pappfigur mit Standfuß, dazu eine 5 cm und eine 10 cm hohe Figur",
+    "tage": 2
+   },
+   {
+    "t": "Rätselaufbau mit Laken einmal nach der Karte aufstellen und die Schatten messen",
+    "tage": 1
+   },
+   {
+    "t": "Blätter in 100 % drucken, Rollen- und Tippkarten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Tische zusammenschieben, Lampe festkleben und Streifen bei 20, 30, 40 und 60 cm vorbereiten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Aufbau des Schattenrätsels",
+    "art": "text",
+    "text": "Nur für die Lehrkraft. Maße berechnet.\nLaken als Leinwand spannen, die Kinder sitzen davor.\nDahinter, 120 cm vom Laken entfernt, die Lampe auf den Tisch legen.\nKleine Figur (5 cm): 15 cm vor der Lampe, etwas links. Schatten etwa 40 cm.\nGroße Figur (10 cm): 60 cm vor der Lampe, etwas rechts. Schatten etwa 20 cm.\nVorher ausprobieren: Beide Schatten müssen scharf und nebeneinander zu sehen sein.\nZum Schluss gleich hoch: Die kleine Figur 30 cm, die große 60 cm vor der Lampe. Beide Schatten etwa 20 cm."
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Lampenwache: Du passt auf, dass die Lampe genau an ihrem Platz bleibt.",
+      "r": ""
+     },
+     {
+      "v": "Schiebekind: Du stellst die Figur genau auf den nächsten Klebestreifen.",
+      "r": ""
+     },
+     {
+      "v": "Messkind: Du misst den Schatten von der Tischplatte bis ganz oben.",
+      "r": ""
+     },
+     {
+      "v": "Lesekind: Du liest die Zahl vom Lineal laut für alle vor.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tippkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Messen: Stell die 0 vom Lineal unten auf die Tischplatte. Halte das Lineal gerade.",
+      "r": ""
+     },
+     {
+      "v": "Regel: Vergleiche den Schatten bei 20 cm mit dem Schatten bei 60 cm.",
+      "r": ""
+     },
+     {
+      "v": "Zeichnen: Lege das Lineal an das Licht und an die Hutspitze. Zieh bis zur Wand.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wann ist der Schatten groß, wann klein?\n\nFair: Lampe und Wand bleiben. Nur die Figur wandert.\n\nLampe bis Figur      20 cm   30 cm   40 cm   60 cm\nSchatten Gruppe 1    ____    ____    ____    ____\nSchatten Gruppe 2    ____    ____    ____    ____\nSchatten Gruppe 3    ____    ____    ____    ____\n\nJe näher an der Lampe, desto größer ist der Schatten.\nLicht läuft geradeaus. Nah an der Lampe hält die Figur mehr Licht auf."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Jetzt wandert die Wand",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Die Figur bleibt bei 30 cm, die Lampe auch. Jetzt rückt die Wand von 120 cm auf 90 cm. Vermutet zuerst!“\nFragt nach dem Messen: „Was war diesmal die eine Sache, die ihr verändert habt? Wie heißt die neue Regel?“",
+   "kinder": "Vermuten, schieben die Pappwand und messen: Der Schatten sinkt von etwa 32 cm auf etwa 24 cm.\nSagen: „Je näher die Wand an der Figur ist, desto kleiner ist der Schatten.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe der Versuchsaufbau mit verschiebbarer Pappwand"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Klassen nach dem Zeichnen. Die Kinder übertragen das faire Vergleichen auf eine zweite Größe und erweitern die Regel."
+  },
+  "dida": {
+   "exemplar": "Die wandernde Figur steht für alle Fragen, bei denen eine Größe von einer anderen abhängt. An ihr lernen die Kinder, eine Sache gezielt zu verändern, die übrigen festzuhalten und aus Messwerten eine Je-desto-Regel zu gewinnen. Das Schattenbild eignet sich dafür, weil jede Veränderung sofort und groß zu sehen ist.",
+   "gegenwart": "Schatten begleiten die Kinder auf dem Schulhof, abends unter der Nachttischlampe und beim Spiel mit den Händen an der Wand. Viele haben schon erlebt, dass ein Handschatten riesig wird, ohne sagen zu können, wovon das abhängt.",
+   "zukunft": "Die gerade Ausbreitung des Lichts trägt später die Erklärung von Halbschatten, Tag und Nacht, Finsternissen und Spiegeln. Das Planen eines fairen Versuchs und das Lesen einer Messtabelle kommen in jedem weiteren Versuch und in Mathematik beim Vergrößern wieder vor.",
+   "struktur": "Drei Dinge gehören zum Schattenbild: Lichtquelle, Gegenstand und Fläche. Die Höhe des Schattens hängt nicht nur vom Gegenstand ab, sondern davon, wie weit diese drei voneinander entfernt sind. Weil Licht geradeaus läuft, legen Lichtpunkt und Oberkante der Figur fest, wo an der Wand die Oberkante des Schattens liegt.",
+   "zugang": "Das Rätsel hinter dem Laken verbirgt die Aufstellung und widerspricht der Erwartung, dass große Dinge große Schatten werfen. Anschaulich wird die Antwort durch die eigene Messreihe, den gespannten Faden und die mit dem Lineal gezogene Linie.",
+   "bildung": "Bildungsinhalt ist, dass man ein verblüffendes Bild nicht glauben oder hinnehmen muss, sondern durch geordnetes Ausprobieren klären kann. Die Kinder erfahren, dass sie selbst eine Regel finden können, mit der sich Schatten vorhersagen und absichtlich gestalten lassen.",
+   "reduktion": "Verändert wird nur der Abstand zwischen Lampe und Figur, die Wand kommt erst in der Reserve dazu. Rechnen mit Verhältnissen, Halbschatten und die Sonne bleiben weg. Die Lampe gilt als ein Lichtpunkt und der Lichtweg als gerade Linie. Das ist für eine kleine Lampe genau genug, um die Schattenhöhe vorherzusagen.",
+   "lernaufgabe": "„Die kleine Figur macht den Riesenschatten. Wie geht das? Plant einen fairen Versuch und findet heraus, wann der Schatten groß und wann er klein ist.“ Die Frage stammt aus dem eigenen Staunen, lässt mehrere Vermutungen zu und kann nur durch Planen, Handeln und Vergleichen beantwortet werden.",
+   "methodik": "Erst planen, dann messen, dann zeichnen: So dient die Zeichnung der Erklärung von etwas, das die Kinder schon beobachtet haben. Gemessen wird in Gruppen, weil eine Person allein nicht zugleich schieben und ablesen kann. Gezeichnet wird allein, damit jedes Kind die Linie selbst zieht. Ein bloßes Vorführen ließe offen, ob die Kinder die Regel selbst gewinnen.",
+   "diff": "Alle planen, messen und schreiben die Regel. Basis hat Tippkarten, den Modellaufbau zum Zeigen und vorgegebene Satzanfänge in der Regel. Erweitert sagt beim Messen Werte voraus; mit drei Sternen kommen die Zeichnungen C und D und die begründete Knobelei dazu. Beim Zeichnen entscheidet die Lehrkraft nach Bild A: Wer die Linie nicht durch beide Punkte führt, bekommt die Tippkarte und den Faden.",
+   "schwierig": "Die Lampe verrutscht beim Schieben: mit Klebeband fixieren und neu messen. Kinder messen nur den Kopf oder beginnen nicht bei der Tischplatte: die 0 gemeinsam anlegen. Kinder ziehen die Linie zum Fuß der Figur: fragen, wo das Licht gerade noch über die Figur hinwegkommt.",
+   "momente": "Beim Planen: Sagt ein Kind von sich aus, dass die Lampe liegen bleiben muss? Beim Messen: Sagt es vor dem Ablesen voraus, ob die Zahl größer oder kleiner wird? Beim Zeichnen: Führt es die Linie durch Licht und Hutspitze und malt den Schatten unterhalb der Linie an die Wand?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Wann wird der Schatten groß?",
+   "s": {
+    "titel": "Wann wird der Schatten groß?",
+    "klasse": "3",
+    "lin": "3",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzUgNTUiIHdpZHRoPSI3MDAiIGhlaWdodD0iMjIwIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiPjxsaW5lIHgxPSIyIiB5MT0iMzQiIHgyPSIxNzIiIHkyPSIzNCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjEiIC8+PHJlY3QgeD0iNSIgeT0iMjguNyIgd2lkdGg9IjYuNCIgaGVpZ2h0PSI1LjIiIHJ4PSIxIiBmaWxsPSIjOGI5NWE4IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGNpcmNsZSBjeD0iMTMiIGN5PSIzMS4zIiByPSIxLjciIGZpbGw9IiNmNmM0NDUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cmVjdCB4PSIxNjMuMCIgeT0iMyIgd2lkdGg9IjMuNSIgaGVpZ2h0PSIzMSIgZmlsbD0iI2U5ZWRmMyIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxyZWN0IHg9IjM3LjAiIHk9IjMzLjciIHdpZHRoPSIyIiBoZWlnaHQ9IjQiIGZpbGw9IiNmNmM0NDUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48dGV4dCB4PSIzOC4wIiB5PSI0My41IiBmb250LXNpemU9IjQuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyIgPjIwIGNtPC90ZXh0PjxyZWN0IHg9IjQ5LjUiIHk9IjMzLjciIHdpZHRoPSIyIiBoZWlnaHQ9IjQiIGZpbGw9IiNmNmM0NDUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48dGV4dCB4PSI1MC41IiB5PSI0My41IiBmb250LXNpemU9IjQuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyIgPjMwIGNtPC90ZXh0PjxyZWN0IHg9IjYyLjAiIHk9IjMzLjciIHdpZHRoPSIyIiBoZWlnaHQ9IjQiIGZpbGw9IiNmNmM0NDUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48dGV4dCB4PSI2My4wIiB5PSI0My41IiBmb250LXNpemU9IjQuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyIgPjQwIGNtPC90ZXh0PjxyZWN0IHg9Ijg3LjAiIHk9IjMzLjciIHdpZHRoPSIyIiBoZWlnaHQ9IjQiIGZpbGw9IiNmNmM0NDUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48dGV4dCB4PSI4OC4wIiB5PSI0My41IiBmb250LXNpemU9IjQuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyIgPjYwIGNtPC90ZXh0Pjxwb2x5Z29uIHBvaW50cz0iODguMDAsMjQuMDAgODkuODgsMjcuMTIgODYuMTIsMjcuMTIiIGZpbGw9IiNlMjUxM2IiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48Y2lyY2xlIGN4PSI4OC4wIiBjeT0iMjguMzgiIHI9IjEuMzgiIGZpbGw9IiNmNmQzYjAiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48cG9seWdvbiBwb2ludHM9Ijg4LjAwLDI5LjYyIDkwLjUwLDM0LjAwIDg1LjUwLDM0LjAwIiBmaWxsPSIjMmQ2Y2RmIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHRleHQgeD0iODguMCIgeT0iMjEiIGZvbnQtc2l6ZT0iNC4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWUyNjMzIiA+RmlndXIgKDggY20gaG9jaCk8L3RleHQ+PHRleHQgeD0iOSIgeT0iMjYiIGZvbnQtc2l6ZT0iNC4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWUyNjMzIiA+TGFtcGU8L3RleHQ+PHRleHQgeD0iMTYxLjAiIHk9IjEwIiBmb250LXNpemU9IjQuMiIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iIzFlMjYzMyIgPldhbmQ8L3RleHQ+PGxpbmUgeDE9IjEzIiB5MT0iNDguNSIgeDI9IjE2My4wIiB5Mj0iNDguNSIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNCIgLz48bGluZSB4MT0iMTMiIHkxPSI0Ni41IiB4Mj0iMTMiIHkyPSI1MC41IiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC40IiAvPjxsaW5lIHgxPSIxNjMuMCIgeTE9IjQ2LjUiIHgyPSIxNjMuMCIgeTI9IjUwLjUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjQiIC8+PHRleHQgeD0iODguMCIgeT0iNTMuNSIgZm9udC1zaXplPSI0LjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxZTI2MzMiID5Wb24gZGVyIExhbXBlIGJpcyB6dXIgV2FuZDogMTIwIGNtPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.3143,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Achtung: Leuchte niemandem in die Augen. Schau nie in die Sonne.",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "Fairer Versuch",
+       "Unser Plan"
+      ],
+      [
+       "Das bleibt gleich:",
+       "[Lampe, Wand, Figur]"
+      ],
+      [
+       "Nur das ändern wir:",
+       "[Abstand von der Lampe zur Figur]"
+      ],
+      [
+       "Das messen wir:",
+       "[Höhe des Schattens]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "55,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Plant einen fairen Versuch. Füllt die Tabelle aus.",
+     "niveau": 1
+    },
+    {
+     "anw": "Vermute: Die Figur rückt näher an die Lampe. Was macht der Schatten?",
+     "loesung": "Zum Beispiel: Ich vermute, der Schatten wird größer.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Lampe bis Figur",
+       "20 cm",
+       "30 cm",
+       "40 cm",
+       "60 cm"
+      ],
+      [
+       "Schatten in cm",
+       "[48]",
+       "[32]",
+       "[24]",
+       "[16]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": true,
+     "zh": 13,
+     "kh": 9,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "50,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Messt an jedem Klebestreifen, wie hoch der Schatten ist.",
+     "niveau": 1
+    },
+    {
+     "anw": "Vergleiche deine Zahlen. Schreibe die Regel auf.",
+     "text": "Je näher die Figur an der Lampe steht, desto [größer] ist der Schatten.\nJe näher die Figur an der Wand steht, desto [kleiner] ist der Schatten.",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext",
+     "niveau": 1
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Dem Licht auf der Spur: zeichnen und knobeln",
+   "s": {
+    "titel": "Dem Licht auf der Spur",
+    "klasse": "3",
+    "lin": "3",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "anw": "Licht läuft geradeaus. Zieh mit dem Lineal eine Linie vom Licht über die Hutspitze bis zur Wand. Male den Schatten an der Wand an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzUgNzgiIHdpZHRoPSI3MDAiIGhlaWdodD0iMzEyIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiPjxsaW5lIHgxPSIyIiB5MT0iNzAiIHgyPSIxNzQiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuOCIgLz48cmVjdCB4PSIxNzAiIHk9IjIiIHdpZHRoPSIzIiBoZWlnaHQ9IjY4IiBmaWxsPSIjZTllZGYzIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjE3MCIgeTE9IjIiIHgyPSIxNzAiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48cmVjdCB4PSIyIiB5PSI2Ny40IiB3aWR0aD0iNi40IiBoZWlnaHQ9IjUuMiIgcng9IjEiIGZpbGw9IiM4Yjk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMCIgY3k9IjcwIiByPSIxLjciIGZpbGw9IiNmNmM0NDUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cG9seWdvbiBwb2ludHM9IjUwLjAwLDU0LjAwIDUzLjAwLDU5LjAwIDQ3LjAwLDU5LjAwIiBmaWxsPSIjZTI1MTNiIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC40Ii8+PGNpcmNsZSBjeD0iNTAiIGN5PSI2MS4wMCIgcj0iMi4yMCIgZmlsbD0iI2Y2ZDNiMCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNCIvPjxwb2x5Z29uIHBvaW50cz0iNTAuMDAsNjMuMDAgNTQuMDAsNzAuMDAgNDYuMDAsNzAuMDAiIGZpbGw9IiMyZDZjZGYiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48dGV4dCB4PSI1MCIgeT0iNzYiIGZvbnQtc2l6ZT0iNC4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWUyNjMzIiA+RmlndXI8L3RleHQ+PHRleHQgeD0iMyIgeT0iOSIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxZTI2MzMiIGZvbnQtd2VpZ2h0PSJib2xkIj5BPC90ZXh0Pjx0ZXh0IHg9IjgiIHk9Ijc2IiBmb250LXNpemU9IjQuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyIgPkxpY2h0PC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSI3NiIgZm9udC1zaXplPSI0LjIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMxZTI2MzMiID5XYW5kPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.4457,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzUgNzgiIHdpZHRoPSI3MDAiIGhlaWdodD0iMzEyIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiPjxsaW5lIHgxPSIyIiB5MT0iNzAiIHgyPSIxNzQiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuOCIgLz48cmVjdCB4PSIxNzAiIHk9IjIiIHdpZHRoPSIzIiBoZWlnaHQ9IjY4IiBmaWxsPSIjZTllZGYzIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjE3MCIgeTE9IjIiIHgyPSIxNzAiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48cmVjdCB4PSIyIiB5PSI2Ny40IiB3aWR0aD0iNi40IiBoZWlnaHQ9IjUuMiIgcng9IjEiIGZpbGw9IiM4Yjk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMCIgY3k9IjcwIiByPSIxLjciIGZpbGw9IiNmNmM0NDUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cG9seWdvbiBwb2ludHM9IjUwLjAwLDU0LjAwIDUzLjAwLDU5LjAwIDQ3LjAwLDU5LjAwIiBmaWxsPSIjZTI1MTNiIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC40Ii8+PGNpcmNsZSBjeD0iNTAiIGN5PSI2MS4wMCIgcj0iMi4yMCIgZmlsbD0iI2Y2ZDNiMCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNCIvPjxwb2x5Z29uIHBvaW50cz0iNTAuMDAsNjMuMDAgNTQuMDAsNzAuMDAgNDYuMDAsNzAuMDAiIGZpbGw9IiMyZDZjZGYiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48dGV4dCB4PSI1MCIgeT0iNzYiIGZvbnQtc2l6ZT0iNC4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWUyNjMzIiA+RmlndXI8L3RleHQ+PHRleHQgeD0iMyIgeT0iOSIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxZTI2MzMiIGZvbnQtd2VpZ2h0PSJib2xkIj5BPC90ZXh0Pjx0ZXh0IHg9IjgiIHk9Ijc2IiBmb250LXNpemU9IjQuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyIgPkxpY2h0PC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSI3NiIgZm9udC1zaXplPSI0LjIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMxZTI2MzMiID5XYW5kPC90ZXh0PjxsaW5lIHgxPSIxMCIgeTE9IjcwIiB4Mj0iMTcwIiB5Mj0iNi4wIiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxsaW5lIHgxPSIxNjkuOCIgeTE9IjcwIiB4Mj0iMTY5LjgiIHkyPSI2LjAiIHN0cm9rZT0iIzNhNDc2NiIgc3Ryb2tlLXdpZHRoPSIzIiAvPjx0ZXh0IHg9IjEyOCIgeT0iMTIiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iIzFlMjYzMyIgZm9udC13ZWlnaHQ9ImJvbGQiPmV0d2EgNiw0IGNtPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.4457
+      }
+     ]
+    },
+    {
+     "anw": "Miss: Wie hoch ist der Schatten bei A?",
+     "loesung": "etwa 6,4 cm",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Bei B steht die Figur weiter weg vom Licht. Schätze zuerst die Höhe. Zeichne dann und miss.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzUgNzgiIHdpZHRoPSI3MDAiIGhlaWdodD0iMzEyIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiPjxsaW5lIHgxPSIyIiB5MT0iNzAiIHgyPSIxNzQiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuOCIgLz48cmVjdCB4PSIxNzAiIHk9IjIiIHdpZHRoPSIzIiBoZWlnaHQ9IjY4IiBmaWxsPSIjZTllZGYzIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjE3MCIgeTE9IjIiIHgyPSIxNzAiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48cmVjdCB4PSIyIiB5PSI2Ny40IiB3aWR0aD0iNi40IiBoZWlnaHQ9IjUuMiIgcng9IjEiIGZpbGw9IiM4Yjk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMCIgY3k9IjcwIiByPSIxLjciIGZpbGw9IiNmNmM0NDUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cG9seWdvbiBwb2ludHM9IjkwLjAwLDU0LjAwIDkzLjAwLDU5LjAwIDg3LjAwLDU5LjAwIiBmaWxsPSIjZTI1MTNiIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC40Ii8+PGNpcmNsZSBjeD0iOTAiIGN5PSI2MS4wMCIgcj0iMi4yMCIgZmlsbD0iI2Y2ZDNiMCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNCIvPjxwb2x5Z29uIHBvaW50cz0iOTAuMDAsNjMuMDAgOTQuMDAsNzAuMDAgODYuMDAsNzAuMDAiIGZpbGw9IiMyZDZjZGYiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48dGV4dCB4PSI5MCIgeT0iNzYiIGZvbnQtc2l6ZT0iNC4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWUyNjMzIiA+RmlndXI8L3RleHQ+PHRleHQgeD0iMyIgeT0iOSIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxZTI2MzMiIGZvbnQtd2VpZ2h0PSJib2xkIj5CPC90ZXh0Pjx0ZXh0IHg9IjgiIHk9Ijc2IiBmb250LXNpemU9IjQuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyIgPkxpY2h0PC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSI3NiIgZm9udC1zaXplPSI0LjIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMxZTI2MzMiID5XYW5kPC90ZXh0Pjx0ZXh0IHg9IjI0IiB5PSIxOCIgZm9udC1zaXplPSI1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxZTI2MzMiID5HZXNjaMOkdHp0OiBfX19fX18gY208L3RleHQ+PHRleHQgeD0iMjQiIHk9IjMwIiBmb250LXNpemU9IjUiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzFlMjYzMyIgPkdlbWVzc2VuOiBfX19fX18gY208L3RleHQ+PC9zdmc+",
+     "ratio": 0.4457,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzUgNzgiIHdpZHRoPSI3MDAiIGhlaWdodD0iMzEyIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiPjxsaW5lIHgxPSIyIiB5MT0iNzAiIHgyPSIxNzQiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuOCIgLz48cmVjdCB4PSIxNzAiIHk9IjIiIHdpZHRoPSIzIiBoZWlnaHQ9IjY4IiBmaWxsPSIjZTllZGYzIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjE3MCIgeTE9IjIiIHgyPSIxNzAiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48cmVjdCB4PSIyIiB5PSI2Ny40IiB3aWR0aD0iNi40IiBoZWlnaHQ9IjUuMiIgcng9IjEiIGZpbGw9IiM4Yjk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMCIgY3k9IjcwIiByPSIxLjciIGZpbGw9IiNmNmM0NDUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cG9seWdvbiBwb2ludHM9IjkwLjAwLDU0LjAwIDkzLjAwLDU5LjAwIDg3LjAwLDU5LjAwIiBmaWxsPSIjZTI1MTNiIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC40Ii8+PGNpcmNsZSBjeD0iOTAiIGN5PSI2MS4wMCIgcj0iMi4yMCIgZmlsbD0iI2Y2ZDNiMCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNCIvPjxwb2x5Z29uIHBvaW50cz0iOTAuMDAsNjMuMDAgOTQuMDAsNzAuMDAgODYuMDAsNzAuMDAiIGZpbGw9IiMyZDZjZGYiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48dGV4dCB4PSI5MCIgeT0iNzYiIGZvbnQtc2l6ZT0iNC4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWUyNjMzIiA+RmlndXI8L3RleHQ+PHRleHQgeD0iMyIgeT0iOSIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxZTI2MzMiIGZvbnQtd2VpZ2h0PSJib2xkIj5CPC90ZXh0Pjx0ZXh0IHg9IjgiIHk9Ijc2IiBmb250LXNpemU9IjQuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyIgPkxpY2h0PC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSI3NiIgZm9udC1zaXplPSI0LjIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMxZTI2MzMiID5XYW5kPC90ZXh0Pjx0ZXh0IHg9IjI0IiB5PSIxOCIgZm9udC1zaXplPSI1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxZTI2MzMiID5HZXNjaMOkdHp0OiBfX19fX18gY208L3RleHQ+PHRleHQgeD0iMjQiIHk9IjMwIiBmb250LXNpemU9IjUiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzFlMjYzMyIgPkdlbWVzc2VuOiBldHdhIDMsMiBjbTwvdGV4dD48bGluZSB4MT0iMTAiIHkxPSI3MCIgeDI9IjE3MCIgeTI9IjM4LjAiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSIwLjciIC8+PGxpbmUgeDE9IjE2OS44IiB5MT0iNzAiIHgyPSIxNjkuOCIgeTI9IjM4LjAiIHN0cm9rZT0iIzNhNDc2NiIgc3Ryb2tlLXdpZHRoPSIzIiAvPjx0ZXh0IHg9IjE2NiIgeT0iMzUuMCIgZm9udC1zaXplPSI1IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMWUyNjMzIiBmb250LXdlaWdodD0iYm9sZCI+ZXR3YSAzLDIgY208L3RleHQ+PC9zdmc+",
+       "ratio": 0.4457
+      }
+     ]
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Die Figur bei C ist viel kleiner als die Figur bei A und B. Zeichne den Lichtweg und miss den Schatten.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzUgNzgiIHdpZHRoPSI3MDAiIGhlaWdodD0iMzEyIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiPjxsaW5lIHgxPSIyIiB5MT0iNzAiIHgyPSIxNzQiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuOCIgLz48cmVjdCB4PSIxNzAiIHk9IjIiIHdpZHRoPSIzIiBoZWlnaHQ9IjY4IiBmaWxsPSIjZTllZGYzIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjE3MCIgeTE9IjIiIHgyPSIxNzAiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48cmVjdCB4PSIyIiB5PSI2Ny40IiB3aWR0aD0iNi40IiBoZWlnaHQ9IjUuMiIgcng9IjEiIGZpbGw9IiM4Yjk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMCIgY3k9IjcwIiByPSIxLjciIGZpbGw9IiNmNmM0NDUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cG9seWdvbiBwb2ludHM9IjM1LjAwLDYwLjAwIDM2Ljg4LDYzLjEyIDMzLjEyLDYzLjEyIiBmaWxsPSIjZTI1MTNiIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC40Ii8+PGNpcmNsZSBjeD0iMzUiIGN5PSI2NC4zOCIgcj0iMS4zOCIgZmlsbD0iI2Y2ZDNiMCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNCIvPjxwb2x5Z29uIHBvaW50cz0iMzUuMDAsNjUuNjIgMzcuNTAsNzAuMDAgMzIuNTAsNzAuMDAiIGZpbGw9IiMyZDZjZGYiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48dGV4dCB4PSIzNSIgeT0iNzYiIGZvbnQtc2l6ZT0iNC4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWUyNjMzIiA+RmlndXI8L3RleHQ+PHRleHQgeD0iMyIgeT0iOSIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxZTI2MzMiIGZvbnQtd2VpZ2h0PSJib2xkIj5DPC90ZXh0Pjx0ZXh0IHg9IjgiIHk9Ijc2IiBmb250LXNpemU9IjQuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyIgPkxpY2h0PC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSI3NiIgZm9udC1zaXplPSI0LjIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMxZTI2MzMiID5XYW5kPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.4457,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzUgNzgiIHdpZHRoPSI3MDAiIGhlaWdodD0iMzEyIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiPjxsaW5lIHgxPSIyIiB5MT0iNzAiIHgyPSIxNzQiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuOCIgLz48cmVjdCB4PSIxNzAiIHk9IjIiIHdpZHRoPSIzIiBoZWlnaHQ9IjY4IiBmaWxsPSIjZTllZGYzIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjE3MCIgeTE9IjIiIHgyPSIxNzAiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48cmVjdCB4PSIyIiB5PSI2Ny40IiB3aWR0aD0iNi40IiBoZWlnaHQ9IjUuMiIgcng9IjEiIGZpbGw9IiM4Yjk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMCIgY3k9IjcwIiByPSIxLjciIGZpbGw9IiNmNmM0NDUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cG9seWdvbiBwb2ludHM9IjM1LjAwLDYwLjAwIDM2Ljg4LDYzLjEyIDMzLjEyLDYzLjEyIiBmaWxsPSIjZTI1MTNiIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC40Ii8+PGNpcmNsZSBjeD0iMzUiIGN5PSI2NC4zOCIgcj0iMS4zOCIgZmlsbD0iI2Y2ZDNiMCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNCIvPjxwb2x5Z29uIHBvaW50cz0iMzUuMDAsNjUuNjIgMzcuNTAsNzAuMDAgMzIuNTAsNzAuMDAiIGZpbGw9IiMyZDZjZGYiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48dGV4dCB4PSIzNSIgeT0iNzYiIGZvbnQtc2l6ZT0iNC4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWUyNjMzIiA+RmlndXI8L3RleHQ+PHRleHQgeD0iMyIgeT0iOSIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxZTI2MzMiIGZvbnQtd2VpZ2h0PSJib2xkIj5DPC90ZXh0Pjx0ZXh0IHg9IjgiIHk9Ijc2IiBmb250LXNpemU9IjQuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyIgPkxpY2h0PC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSI3NiIgZm9udC1zaXplPSI0LjIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMxZTI2MzMiID5XYW5kPC90ZXh0PjxsaW5lIHgxPSIxMCIgeTE9IjcwIiB4Mj0iMTcwIiB5Mj0iNi4wIiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjxsaW5lIHgxPSIxNjkuOCIgeTE9IjcwIiB4Mj0iMTY5LjgiIHkyPSI2LjAiIHN0cm9rZT0iIzNhNDc2NiIgc3Ryb2tlLXdpZHRoPSIzIiAvPjx0ZXh0IHg9IjEyOCIgeT0iMTIiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iIzFlMjYzMyIgZm9udC13ZWlnaHQ9ImJvbGQiPmV0d2EgNiw0IGNtPC90ZXh0Pjwvc3ZnPg==",
+       "ratio": 0.4457
+      }
+     ]
+    },
+    {
+     "anw": "Schattenknobelei: Vergleiche C mit B. Warum wirft die kleine Figur den höheren Schatten? Begründe.",
+     "loesung": "Die Figur bei C ist kleiner, steht aber viel näher am Licht. Dort hält sie mehr Licht auf. Ihr Schatten ist etwa 6,4 cm hoch, bei B nur etwa 3,2 cm.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Die Figur von A soll einen 4 cm hohen Schatten werfen. Wo muss sie bei D stehen? Zeichne erst Schatten und Lichtweg.",
+     "loesung": "Etwa 6,4 cm vom Licht entfernt. Dort ist die Linie so hoch wie die Figur.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzUgNzgiIHdpZHRoPSI3MDAiIGhlaWdodD0iMzEyIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiPjxsaW5lIHgxPSIyIiB5MT0iNzAiIHgyPSIxNzQiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuOCIgLz48cmVjdCB4PSIxNzAiIHk9IjIiIHdpZHRoPSIzIiBoZWlnaHQ9IjY4IiBmaWxsPSIjZTllZGYzIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjE3MCIgeTE9IjIiIHgyPSIxNzAiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48cmVjdCB4PSIyIiB5PSI2Ny40IiB3aWR0aD0iNi40IiBoZWlnaHQ9IjUuMiIgcng9IjEiIGZpbGw9IiM4Yjk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMCIgY3k9IjcwIiByPSIxLjciIGZpbGw9IiNmNmM0NDUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48dGV4dCB4PSIzIiB5PSI5IiBmb250LXNpemU9IjciIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzFlMjYzMyIgZm9udC13ZWlnaHQ9ImJvbGQiPkQ8L3RleHQ+PHRleHQgeD0iOCIgeT0iNzYiIGZvbnQtc2l6ZT0iNC4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWUyNjMzIiA+TGljaHQ8L3RleHQ+PHRleHQgeD0iMTc0LjUiIHk9Ijc2IiBmb250LXNpemU9IjQuMiIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iIzFlMjYzMyIgPldhbmQ8L3RleHQ+PC9zdmc+",
+     "ratio": 0.4457,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 170,
+     "loesung": "",
+     "typ": "bild",
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzUgNzgiIHdpZHRoPSI3MDAiIGhlaWdodD0iMzEyIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiPjxsaW5lIHgxPSIyIiB5MT0iNzAiIHgyPSIxNzQiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuOCIgLz48cmVjdCB4PSIxNzAiIHk9IjIiIHdpZHRoPSIzIiBoZWlnaHQ9IjY4IiBmaWxsPSIjZTllZGYzIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjE3MCIgeTE9IjIiIHgyPSIxNzAiIHkyPSI3MCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48cmVjdCB4PSIyIiB5PSI2Ny40IiB3aWR0aD0iNi40IiBoZWlnaHQ9IjUuMiIgcng9IjEiIGZpbGw9IiM4Yjk1YTgiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMCIgY3k9IjcwIiByPSIxLjciIGZpbGw9IiNmNmM0NDUiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cG9seWdvbiBwb2ludHM9Ijc0LjAwLDU0LjAwIDc3LjAwLDU5LjAwIDcxLjAwLDU5LjAwIiBmaWxsPSIjZTI1MTNiIiBzdHJva2U9IiMxZTI2MzMiIHN0cm9rZS13aWR0aD0iMC40Ii8+PGNpcmNsZSBjeD0iNzQiIGN5PSI2MS4wMCIgcj0iMi4yMCIgZmlsbD0iI2Y2ZDNiMCIgc3Ryb2tlPSIjMWUyNjMzIiBzdHJva2Utd2lkdGg9IjAuNCIvPjxwb2x5Z29uIHBvaW50cz0iNzQuMDAsNjMuMDAgNzguMDAsNzAuMDAgNzAuMDAsNzAuMDAiIGZpbGw9IiMyZDZjZGYiIHN0cm9rZT0iIzFlMjYzMyIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48dGV4dCB4PSI3NCIgeT0iNzYiIGZvbnQtc2l6ZT0iNC4yIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWUyNjMzIiA+RmlndXI8L3RleHQ+PHRleHQgeD0iMyIgeT0iOSIgZm9udC1zaXplPSI3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxZTI2MzMiIGZvbnQtd2VpZ2h0PSJib2xkIj5EPC90ZXh0Pjx0ZXh0IHg9IjgiIHk9Ijc2IiBmb250LXNpemU9IjQuMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFlMjYzMyIgPkxpY2h0PC90ZXh0Pjx0ZXh0IHg9IjE3NC41IiB5PSI3NiIgZm9udC1zaXplPSI0LjIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMxZTI2MzMiID5XYW5kPC90ZXh0PjxsaW5lIHgxPSIxMCIgeTE9IjcwIiB4Mj0iMTcwIiB5Mj0iMzAuMCIgc3Ryb2tlPSIjYzAzOTJiIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48bGluZSB4MT0iMTY5LjgiIHkxPSI3MCIgeDI9IjE2OS44IiB5Mj0iMzAuMCIgc3Ryb2tlPSIjM2E0NzY2IiBzdHJva2Utd2lkdGg9IjMiIC8+PHRleHQgeD0iMTY2IiB5PSIyNy4wIiBmb250LXNpemU9IjUiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMxZTI2MzMiIGZvbnQtd2VpZ2h0PSJib2xkIj5ldHdhIDQgY208L3RleHQ+PC9zdmc+",
+       "ratio": 0.4457
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

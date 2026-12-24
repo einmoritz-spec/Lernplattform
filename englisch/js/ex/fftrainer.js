@@ -8,12 +8,15 @@ import { same } from '../check.js';
 import { note } from '../mistakes.js';
 import { makeCard } from './card.js';
 import { LEVEL_NAMES, example } from '../views/ff.js';
+import { fresh, sperre, autoOpen, LEER, statsHtml, emptyState } from './trainer.js';
 
 const KINDS = [['bedeutung', 'Bedeutung wählen'], ['satz', 'Lückensatz'], ['tippen', 'Übersetzen'], ['stimmt', 'Stimmt das?'], ['schein', 'Scheinanglizismen']];
 const pick = a => a[Math.floor(Math.random() * a.length)];
 const shuffle = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
 const first = s => String(s).split(/[;,]/)[0].trim();
 const alts = s => String(s).split(/[;,]/).map(x => x.trim()).filter(Boolean);
+// Antworten zählen auch ohne Klammerzusatz: „crisps (BE)“ → „crisps“ (die kurze Form steht vorn)
+const answersOf = s => [...new Set(alts(s).flatMap(x => [x.replace(/\(.*?\)/g, '').trim(), x]))].filter(Boolean);
 const bracket = ex => (ex.match(/\[([^\]]+)\]/) || [])[1] || '';
 
 // Aufgabe bauen: { kind, prompt (HTML), options? [Text], correct (Index) | answers [..], word, info }
@@ -48,7 +51,7 @@ function makeTask(data, f, recent){
       return { kind, key, sentence: w.ex.replace(/\[[^\]]+\]/, '___'), hint: first(w.de), options: opts, correct: opts.indexOf(right), word, info, ex: w.ex };
     }
     if(kind === 'tippen'){
-      return { kind, key, prompt: `Wie heißt <b>„${esc(w.fake.replace(/\s*\(.*\)$/, ''))}“</b> auf Englisch?`, trap: w.en, answers: alts(w.fakeEn), word: { en: first(w.fakeEn), de: w.fake.replace(/\s*\(.*\)$/, '') },
+      return { kind, key, prompt: `Wie heißt <b>„${esc(w.fake.replace(/\s*\(.*\)$/, ''))}“</b> auf Englisch?`, trap: w.en, answers: answersOf(w.fakeEn), word: { en: answersOf(w.fakeEn)[0], de: w.fake.replace(/\s*\(.*\)$/, '') },
         info: `<b>${esc(w.fake)}</b> = ${alts(w.fakeEn).map(esc).join(', ')} · <span class="ff-no">nicht ${esc(w.en)}</span> (${esc(w.en)} = ${esc(w.de)})`, ex: w.ex };
     }
     if(kind === 'stimmt'){
@@ -67,7 +70,7 @@ export function fftrainer(set, ctx){
   const k = store.settings().klasse || 0;
   const st = {
     f: { levels: k >= 9 ? [1, 2, 3] : k >= 7 ? [1, 2] : [1], kinds: KINDS.map(x => x[0]), ...(saved.f || {}) },
-    open: saved.open ?? true, task: saved.task || null, value: saved.value || '', chosen: saved.chosen ?? null, answered: !!saved.answered,
+    open: saved.open ?? autoOpen(), task: saved.task || null, value: saved.value || '', chosen: saved.chosen ?? null, answered: !!saved.answered,
     ok: saved.ok || 0, all: saved.all || 0, streak: saved.streak || 0, recent: saved.recent || []
   };
   const save = () => store.set(KEY, { f: st.f, open: st.open, task: st.task, value: st.value, chosen: st.chosen, answered: st.answered, ok: st.ok, all: st.all, streak: st.streak, recent: st.recent.slice(-30) });
@@ -77,6 +80,7 @@ export function fftrainer(set, ctx){
     <div class="gen-foot"><button class="btn" data-go>Prüfen</button><button class="btn ghost" data-skip>Überspringen</button></div></div>`;
   const $ = s => card.body.querySelector(s);
   let data = null;
+  const lock = sperre();
 
   const chip = (on, attrs, label) => `<button type="button" class="gf-chip${on ? ' on' : ''}" ${attrs}>${esc(label)}</button>`;
   const toggle = (arr, v) => arr.includes(v) ? (arr.length > 1 ? arr.filter(x => x !== v) : arr) : [...arr, v];
@@ -109,21 +113,27 @@ export function fftrainer(set, ctx){
       <div class="gen-why ff-info">${t.info}</div>${t.ex ? `<p class="ff-ex">${example(t.ex)}</p>` : ''}
       <button type="button" class="btn ghost small" data-addw>+ Wortliste</button></div>`;
   }
-  function stats(){ $('.gen-stats').innerHTML = st.all ? `<b>${st.ok}</b> von ${st.all} richtig${st.streak > 1 ? ` · Serie ${st.streak}` : ''}` : ''; }
+  function stats(){ $('.gen-stats').innerHTML = statsHtml(st); }
   function next(){
-    st.task = makeTask(data, st.f, st.recent); st.value = ''; st.chosen = null; st.answered = false;
-    if(!st.task){ $('.ff-task').innerHTML = '<p class="empty">Mit dieser Auswahl gibt es keine Aufgaben.</p>'; return; }
+    if(!data) return;
+    st.task = fresh(st, recent => makeTask(data, st.f, recent)); st.value = ''; st.chosen = null; st.answered = false;
+    lock.zu();
+    if(!st.task){ emptyState(card.body); save(); return; }
+    $('.gen-foot').hidden = false;
     st.recent = [...st.recent, st.task.key].slice(-30);
     save(); drawTask(); stats();
     $('.ff-input')?.focus({ preventScroll: true });
   }
   function answer(choice){
     const t = st.task;
-    if(t.options) st.chosen = choice; else { st.value = $('.ff-input').value; if(!st.value.trim()) return; }
-    st.answered = true;
+    if(!t) return;
+    if(t.options) st.chosen = choice; else { st.value = $('.ff-input').value; if(!st.value.trim()){ $('.gen-feedback').innerHTML = LEER; $('.ff-input').focus(); return; } }
+    st.answered = true; lock.zu();
     const right = t.options ? st.chosen === t.correct : same(st.value, t.answers);
     st.all++; if(right){ st.ok++; st.streak++; } else st.streak = 0;
     if(t.options) note(ctx, 'm', { question: (t.sentence ? t.sentence + ` (${t.hint})` : t.prompt.replace(/<[^>]+>/g, '')), options: t.options, correctIndex: t.correct }, right);
+    else note(ctx, 's', { sentence: t.prompt.replace(/<[^>]+>/g, '') + ' ___', blanks: [t.answers] }, right);
+    card.melden.antwort({ ok: right, q: t.sentence ? `${t.sentence} (${t.hint})` : t.prompt, e: t.options ? t.options[st.chosen] : st.value, r: t.options ? t.options[t.correct] : t.answers[0] });
     if(st.ok >= 15) card.done();
     card.result(st.ok, st.all, false);
     save(); drawTask(); stats();
@@ -131,6 +141,8 @@ export function fftrainer(set, ctx){
   }
   card.body.addEventListener('click', e => {
     const f = st.f; let changed = false;
+    if(lock.ist() && e.target.closest('[data-go],[data-skip],[data-opt]')) return;
+    if(e.target.closest('[data-reset]')){ st.ok = st.all = st.streak = 0; save(); stats(); card.clearResult(); return; }
     if(e.target.closest('[data-open]')){ st.open = !st.open; save(); drawFilter(); return; }
     const l = e.target.closest('[data-lv]'); if(l){ f.levels = toggle(f.levels, +l.dataset.lv); changed = true; }
     const k = e.target.closest('[data-kind]'); if(k){ f.kinds = toggle(f.kinds, k.dataset.kind); changed = true; }
@@ -140,11 +152,11 @@ export function fftrainer(set, ctx){
     if(e.target.closest('[data-skip]')){ next(); return; }
     if(e.target.closest('[data-go]')) st.answered ? next() : answer();
   });
-  card.body.addEventListener('input', e => { if(e.target.matches('.ff-input')){ st.value = e.target.value; save(); } });
+  card.body.addEventListener('input', e => { if(e.target.matches('.ff-input')){ if(!st.answered) $('.gen-feedback').innerHTML = ''; st.value = e.target.value; save(); } });
   card.body.addEventListener('keydown', e => {
     if(!e.target.closest('.gen-main')) return;
-    if(e.key === 'Enter'){ e.preventDefault(); e.stopPropagation(); st.answered ? next() : (st.task?.options ? null : answer()); }
-    if(!st.answered && st.task?.options && /^[1-4]$/.test(e.key) && !e.target.matches('input')){ answer(+e.key - 1); }
+    if(e.key === 'Enter'){ if(e.target.closest('button, a')) return; e.preventDefault(); e.stopPropagation(); st.answered ? next() : (st.task?.options ? null : answer()); }
+    if(!lock.ist() && !st.answered && st.task?.options && /^[1-4]$/.test(e.key) && !e.target.matches('input')){ answer(+e.key - 1); }
   }, true);
 
   drawFilter();

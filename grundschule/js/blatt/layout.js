@@ -265,7 +265,7 @@ function rendereInnen(b, c, nr) {
   const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
   const key = JSON.stringify(b) + "|" + c.w + (c.doc?.s?.papier || "") + (c.doc?.s?.mitskal ? "s" : "") + (c.hoehe ? "h" + c.hoehe : "") + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA) + (c.doc?.s?.sprache ? "|" + c.doc.s.sprache + (c.doc.s.spracheArt || "") + (c.doc.s.spracheNur ? "n" : "") : "")
     /* Seitengeometrie (Rand, Blattkopf, Format …): Bausteine, die die Seite füllen, hängen davon ab */
-    + (c.doc?.s ? "|" + [c.doc.s.rand, c.doc.s.kopfAn, c.doc.s.format, c.doc.s.seitenzahl, c.doc.s.loch, c.doc.s.heft, !!c.doc.s.titel, c.doc.s.klasse, c.doc.s.jg, c.doc.s.jgMarke, c.doc.s.bg || "", JSON.stringify(c.doc.s.kopf || {})].join(",") : "")
+    + (c.doc?.s ? "|" + [c.doc.s.rand, c.doc.s.kopfAn, c.doc.s.format, c.doc.s.seitenzahl, c.doc.s.loch, c.doc.s.heft, !!c.doc.s.titel, c.doc.s.klasse, c.doc.s.jg, c.doc.s.jgMarke, c.doc.s.bg || "", JSON.stringify(c.doc.s.kopf || {}), c.doc.s.bqAus ? "bq" : ""].join(",") : "")
     + (B[b.typ]?.blatt && c.doc ? "|" + bogen(c, b).ok : "");
   if (cache.has(key)) return cache.get(key);
   const def = B[b.typ];
@@ -670,6 +670,7 @@ function seiteSvg(L0, p, doc, o = {}) {
   for (const f of doc.frei || []) if ((f.seite || 0) === (p.orig ?? p.nr) && f.sym) svg += `<g data-frei-sym="${f.id}" transform="translate(${r2(f.x)} ${r2(f.y)}) scale(1)">${AB.symbol(f.sym, 0, 0, f.w)}</g>`;
   for (const f of doc.frei || []) if ((f.seite || 0) === (p.orig ?? p.nr) && f.src) svg += S.bild(f.src, f.x, f.y, f.w, f.w * (f.ratio || .75)) + (f.rahmen ? S.rect(f.x, f.y, f.w, f.w * (f.ratio || .75), { d: .35 }) : "");
   if (doc.s.seitenzahl && L.seiten.length > 1 && !bg) { const sp = doc.s.szPos || "m", x0 = L.m + (p.dx || 0); svg += txt(sp === "l" ? x0 : sp === "r" ? x0 + L.cw : x0 + L.cw / 2, L.H - L.m - (p.heftSeite === "unten" ? L.heft : 0) + 3, `${p.nr + 1}`, { fam: FAM[doc.s.schrift] || "GS", size: 8, farbe: FARBE.grau, anchor: sp === "l" ? "links" : sp === "r" ? "rechts" : "mitte" }); }
+  if (AB.bq && !o.ohneQuellen) svg += AB.bq.seitenzeile(L, p, doc, doc.s.seitenzahl && L.seiten.length > 1 && !bg ? doc.s.szPos || "m" : "");
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}mm" height="${L.H}mm" fill="#16202b" stroke="none" stroke-width="0" style="font-kerning:none">${defs ? `<defs>${defs}</defs>` : ""}<rect width="${L.W}" height="${L.H}" fill="${AB.farbeNorm?.(doc.s.bg) || "#fff"}"/>${svg}</svg>`;
 }
 
@@ -712,6 +713,7 @@ function kartenBogen(c, d, sp, zeilen, anzahl, zeichne) {
   const karte = (i, x, y, w, h) => {
     let r = zeichne(i, w, h - hk); if (r == null) return; if (typeof r === "string") r = { svg: r };
     if (!r.svg) return;
+    r = { ...r, svg: r.svg + (AB.bq?.kartenzeile(c.doc, d, r.svg, w, h, B0.ok ? B0.m : 3) || "") };
     svg += `<g transform="translate(${r2(x)} ${r2(y)})">${r.svg}${hk ? txt(0, h - .7, d.herkunft, { fam: c.fam, size: Math.min(6.5, c.size * .45), farbe: FARBE.grau }) : ""}</g>`;
     for (const z of r.zonen || []) zonen.push({ ...z, x: (z.x || 0) + x, y: (z.y || 0) + y });
   };
@@ -737,6 +739,7 @@ function kartenBogen(c, d, sp, zeilen, anzahl, zeichne) {
 function kartenBogenVar(c, d, sp, anzahl, hoehen, zeichne) {
   const B0 = bogen(c, d); let svg = ""; const br = [], zonen = [];
   const karte = (i, x, y, w, h) => { let r = zeichne(i, w, h); if (r == null) return; if (typeof r === "string") r = { svg: r }; if (!r.svg) return;
+    r = { ...r, svg: r.svg + (AB.bq?.kartenzeile(c.doc, d, r.svg, w, h, B0.ok ? B0.m : 3) || "") };
     svg += `<g transform="translate(${r2(x)} ${r2(y)})">${r.svg}</g>`; for (const z of r.zonen || []) zonen.push({ ...z, x: (z.x || 0) + x, y: (z.y || 0) + y }); };
   const reihen = hoehen.length;
   if (B0.ok) {

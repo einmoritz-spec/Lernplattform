@@ -6,8 +6,8 @@ kurz: Pflanzgefäße von XS bis XL, Hochbeete, Kartoffeln im Eimer, Kübelpflanz
 lehrplan: th26-sg-2, th26-sg-4, th10-sg-6, pr-nawi-tb4
 bild: schulgarten/gemuesebeet.svg
 laender: th
-buch: lkb 69–76 | mat 2.1, 2.2, 2.3, 2.4, 2.5 | gaf 29, 37, 42–43, 51 | risu 47–48 | fuchs22 10–12 | ubapak 3 | bgg4 1
-schlagworte: Urban Gardening, Pflanzgefäße, Hochbeet, Kistengarten, Kübelpflanzen, Kartoffel im Eimer, Autoreifen, Pflanzquadrate, Square Gardening, Container, Gießen, Bewässerung, Staunässe, Drainage, Fensterbank, Gurke, Radieschen, Mini-Hochbeet, Tischbeet, Rollibeet, Rollstuhl, unterfahrbar
+buch: lkb 69–76 | mat 2.1, 2.2, 2.3, 2.4, 2.5 | gaf 29, 37, 42–43, 51 | risu 47–48 | fuchs22 10–12 | ubapak 3 | bgg4 1 | rlpzim 4, 2, 3 | rlpstand 1 | rlptopf 1 | dguvpfl 11, 12, 74, 75, 77, 78 | cummings 253
+schlagworte: Zimmerpflanzen, Topfpflanzen, Umtopfen, Luftfeuchte, Urban Gardening, Pflanzgefäße, Hochbeet, Kistengarten, Kübelpflanzen, Kartoffel im Eimer, Autoreifen, Pflanzquadrate, Square Gardening, Container, Gießen, Bewässerung, Staunässe, Drainage, Fensterbank, Gurke, Radieschen, Mini-Hochbeet, Tischbeet, Rollibeet, Rollstuhl, unterfahrbar
 ---
 ## Sachinfo
 ### Gärtnern ohne Garten [[lkb 69]]
@@ -48,7 +48,7 @@ Hochbeete sind die **größten Elemente (XL)** für das Gärtnern ohne Garten un
 - Hochbeete lassen sich gut mit Schülern bauen. [[mat 2.4]]
 
 ### Beete für Kinder im Rollstuhl [[fuchs22 12]]
-Barrierefrei ist etwas, wenn es für Menschen mit Behinderungen ohne besondere Erschwernis und grundsätzlich ohne fremde Hilfe auffindbar, zugänglich und nutzbar ist. [[bgg4]]
+Barrierefrei ist etwas, wenn es für Menschen mit Behinderungen ohne besondere Erschwernis und grundsätzlich ohne fremde Hilfe auffindbar, zugänglich und nutzbar ist. [[bgg4 1]]
 
 An einem gewöhnlichen Hochbeet sitzt man im Rollstuhl nur seitlich. Bequemer sind Beete, unter die man mit den Knien fahren kann:
 | Beet | Vorteil | Was wächst gut |
@@ -100,6 +100,17 @@ An einem heißen Sommertag braucht eine **Feige im 70-Liter-Kübel rund zehn Lit
 - Töpfe in große Schalen mit Wasser zu stellen hilft nicht: Nur wenige, z. B. einige Palmen, vertragen das. Die meisten Pflanzen bekommen **Sauerstoffmangel im Wurzelbereich** und recht schnell einen nicht umkehrbaren **Wurzelschaden**, sie welken, obwohl sie im Wasser stehen. Das gilt auch bei **Untersetzern** bei langem Regen. Besser **keine Untersetzer** und richtig gießen. [[lkb 76]]
 - **Richtig gießen:** Erster Durchgang, bis unten Wasser herausläuft. Nach **10 Minuten** ein zweites Mal, eventuell nach weiteren 10 Minuten ein drittes Mal. [[lkb 76]]
 - War der Wurzelballen **vollständig ausgetrocknet**, läuft das Wasser auch beim dritten Gießen einfach durch. Dann hilft es, den Topf **1–2 Stunden (nicht länger)** ins Wasser zu stellen, damit sich der Ballen vollsaugt. [[lkb 76]]
+
+### Zimmerpflanzen
+**Zimmerpflanzen** stammen aus den **Tropen und Subtropen**. [[rlpzim 4]] Die **geografische Herkunft** einer Art bestimmt ihre Ansprüche an den Standort. [[rlpstand 1]]
+- **Licht:** Im Wohnraum ist Licht in der Regel der knappste Faktor. [[rlpstand 1]] Das Auge schätzt Helligkeit schlecht ein, deshalb misst man sie in **Lux**: Arten mit sehr geringem Bedarf kommen mit 500 bis 800 Lux aus, Arten mit sehr hohem Bedarf wie Kakteen brauchen über 4 300 Lux. [[rlpzim 2]]
+- **Gießen:** Der Wasserbedarf hängt von der Blattmasse, über die Wasser verdunstet, und von der Größe des Speichermediums im Topf ab, das das Wasser hält. Eine **Fingerprobe** zeigt, wie feucht das Substrat ist. Wasser darf nicht im Untersetzer oder Übertopf stehen bleiben, denn leichtes Welken überstehen Pflanzen besser als Wurzelfäule durch zu viel Wasser. [[rlpzim 3]]
+- **Luftfeuchte:** Sie ist im Wohnraum für viele Zimmerpflanzen gewöhnlich zu niedrig. [[rlpstand 1]]
+- **Umtopfen:** Nötig wird es vor allem, wenn der Topf zu klein geworden ist, erkennbar etwa an Wurzeln, die aus den Abzugslöchern wachsen. Günstig sind Frühjahr und Herbst, nicht aber die Blüte- oder Ruhezeit. Meist genügt ein Topf, der ein bis zwei Nummern größer ist; in einem zu großen wachsen vor allem die Wurzeln auf Kosten von Blättern und Trieben. [[rlptopf 1]]
+
+**Giftigkeit an Schulen:** Viele Zimmerpflanzen enthalten Wirkstoffe, die für Menschen giftig sein können, Vergiftungen oder Verletzungen durch sie sind aber kaum bekannt. Die DGUV stuft Zimmerpflanzen deshalb nicht in ihre Gefährdungskategorien ein. [[dguvpfl 74]] Allgemein gilt: Giftige Pflanzen sind in Kitas und Schulen nicht generell verboten, bei leicht giftigen bis giftigen wird im Einzelfall entschieden. [[dguvpfl 11]] Stark giftige Pflanzen (Kategorie rot) dürfen in Kitas und Grundschulen nicht verwendet werden. [[dguvpfl 12]] Bei der **Birkenfeige** (*Ficus benjamina*) kann der Milchsaft Allergien auslösen [[dguvpfl 74]], bei der **Dieffenbachie** lässt der Saft Mund und Zunge schmerzhaft anschwellen; in der Kita sollte sie nicht im Aufenthaltsbereich von Kindern unter drei Jahren stehen. [[dguvpfl 75]] Die **Grünlilie** ist in allen Teilen ungiftig [[dguvpfl 77]], die **Palmlilie** (*Yucca*) ist nicht giftig, hat aber spitze, teils scharfkantige Blätter. [[dguvpfl 78]]
+
+**Luftreinigung:** Topfpflanzen können in kleinen, abgedichteten Versuchskammern über Stunden oder Tage flüchtige organische Verbindungen aus der Luft entfernen. Auf Räume lässt sich das nicht übertragen: Nach einer Auswertung von 12 Kammerstudien wären 10 bis 1 000 Pflanzen je Quadratmeter Bodenfläche nötig, um so viel zu leisten wie der übliche Luftwechsel eines Gebäudes mit der Außenluft. [[cummings 253]]
 
 ### Eine Gurke im Klassenzimmer [[mat 2.1]]
 Ab März lassen sich Gurken auf einer sonnigen Fensterbank ziehen. Sie brauchen **Sonne, Wärme, viel Wasser, Dünger** und zum Klettern ein Gerüst oder einen Stab. Der Samen keimt im warmen Zimmer innerhalb einer Woche, nach etwa drei Wochen kommt die Jungpflanze in ein großes Gefäß von etwa 10 Litern.

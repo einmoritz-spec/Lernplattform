@@ -29,7 +29,13 @@
      "unter": "Ausschnitt, Grafik: Arnout van Son, BLE, CC BY-NC-SA 4.0",
      "bmm": 0,
      "loesung": "",
-     "typ": "bild"
+     "typ": "bild",
+     "bq": {
+      "a": "buch",
+      "t": "Brüggemann 2026, CC BY-NC-SA 4.0",
+      "s": "15"
+     },
+     "herkunftAus": true
     },
     {
      "anw": "Schau beim Januar. Welche Gemüse gibt es jetzt von hier? Schreibe alle vier auf.",

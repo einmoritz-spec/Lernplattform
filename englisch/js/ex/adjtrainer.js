@@ -1,6 +1,7 @@
 // Steigerungs-Trainer: endlos neue Aufgaben zur Steigerung der Adjektive
 // Auswahl nach Steigerungsart und Aufgabenart; Stand bleibt gespeichert.
 import { esc, words, toast, fitLine } from '../util.js';
+import { fresh, sperre, autoOpen, LEER, ruleLink, ruleClick, statsHtml, solutionHtml, emptyState } from './trainer.js';
 import { store } from '../store.js';
 import { same, splitBlanks } from '../check.js';
 import { note } from '../mistakes.js';
@@ -14,7 +15,7 @@ export function adjtrainer(set, ctx){
   const k = store.settings().klasse || 0;
   const st = {
     f: { kinds: k && k < 6 ? ['kurz', 'e', 'dopp', 'y'] : KINDS.map(x => x.id), tasks: TASKS.map(x => x.id).filter(t => k >= 7 || t !== 'jedesto'), ...(saved.f || {}) },
-    open: saved.open ?? true, task: saved.task || null, values: saved.values || [], chosen: saved.chosen ?? null, answered: !!saved.answered,
+    open: saved.open ?? autoOpen(), task: saved.task || null, values: saved.values || [], chosen: saved.chosen ?? null, answered: !!saved.answered,
     ok: saved.ok || 0, all: saved.all || 0, streak: saved.streak || 0, recent: saved.recent || []
   };
   const save = () => store.set(KEY, { f: st.f, open: st.open, task: st.task, values: st.values, chosen: st.chosen, answered: st.answered, ok: st.ok, all: st.all, streak: st.streak, recent: st.recent.slice(-30) });
@@ -23,6 +24,7 @@ export function adjtrainer(set, ctx){
     <div class="ff-task"></div><div class="gen-feedback"></div>
     <div class="gen-foot"><button class="btn" data-go>Prüfen</button><button class="btn ghost" data-skip>Überspringen</button></div></div>`;
   const $ = s => card.body.querySelector(s);
+  const lock = sperre();
   const chip = (on, attrs, label, title = '') => `<button type="button" class="gf-chip${on ? ' on' : ''}" ${attrs}${title ? ` title="${esc(title)}"` : ''}>${esc(label)}</button>`;
   const toggle = (arr, v) => arr.includes(v) ? (arr.length > 1 ? arr.filter(x => x !== v) : arr) : [...arr, v];
 
@@ -53,28 +55,33 @@ export function adjtrainer(set, ctx){
     $('[data-skip]').hidden = st.answered;
     if(st.answered){
       const ok = right();
-      const sol = t.options ? '' : `<p class="gen-solution">${splitBlanks(t.sentence).map((p, i) => words(i ? p.replace(/^\s*\([^)]*\)/, '') : p) + (i < t.blanks.length ? `<b>${esc(t.blanks[i][0])}</b>` : '')).join('')}</p>`;
+      const sol = t.options ? '' : solutionHtml(t);
       $('.gen-feedback').innerHTML = `<div class="gen-fb ${ok ? 'good' : 'bad'}"><div class="gen-fb-head">${ok ? 'Richtig!' : 'Nicht ganz – so ist es richtig:'}</div>${ok ? '' : sol}
-        <div class="gen-why">${esc(t.info)}<a href="#/grammatik/satzbau/adjektive" class="gen-rule">Regel ansehen</a></div></div>`;
+        <div class="gen-why">${esc(t.info)}${ruleLink('#/grammatik/satzbau/adjektive')}</div>
+        ${t.word ? '<button type="button" class="btn ghost small" data-addw>+ Wortliste</button>' : ''}</div>`;
     } else $('.gen-feedback').innerHTML = '';
   }
-  function stats(){ $('.gen-stats').innerHTML = st.all ? `<b>${st.ok}</b> von ${st.all} richtig${st.streak > 1 ? ` · Serie ${st.streak}` : ''}` : ''; }
+  function stats(){ $('.gen-stats').innerHTML = statsHtml(st); }
   function next(){
-    st.task = adjTask({ ...st.f, recent: st.recent }); st.values = []; st.chosen = null; st.answered = false;
-    if(!st.task){ $('.ff-task').innerHTML = '<p class="empty">Mit dieser Auswahl gibt es keine Aufgaben.</p>'; return; }
+    st.task = fresh(st, recent => adjTask({ ...st.f, recent })); st.values = []; st.chosen = null; st.answered = false;
+    lock.zu();
+    if(!st.task){ emptyState(card.body); save(); return; }
+    $('.gen-foot').hidden = false;
     st.recent = [...st.recent, st.task.sentence || st.task.question].slice(-30);
     save(); drawTask(); stats();
     card.body.querySelector('.ff-task input')?.focus({ preventScroll: true });
   }
   function answer(choice){
     const t = st.task;
+    if(!t) return;
     if(t.options) st.chosen = choice;
-    else { st.values = [...card.body.querySelectorAll('.ff-task input')].map(i => i.value); if(st.values.every(v => !v.trim())) return; }
-    st.answered = true;
+    else { st.values = [...card.body.querySelectorAll('.ff-task input')].map(i => i.value); if(st.values.every(v => !v.trim())){ $('.gen-feedback').innerHTML = LEER; $('.ff-task input').focus(); return; } }
+    st.answered = true; lock.zu();
     const ok = right();
     st.all++; if(ok){ st.ok++; st.streak++; } else st.streak = 0;
     if(t.options) note(ctx, 'm', { question: t.question, options: t.options, correctIndex: t.correct }, ok);
     else note(ctx, 's', { sentence: t.sentence, blanks: t.blanks }, ok);
+    card.melden.antwort({ ok, q: t.sentence || t.question, e: t.options ? t.options[st.chosen] : st.values.map(v => v.trim() || '–').join(' / '), r: t.options ? t.options[t.correct] : t.blanks.map(b => b[0]).join(' / ') });
     if(st.ok >= 15) card.done();
     card.result(st.ok, st.all, false);
     save(); drawTask(); stats();
@@ -82,17 +89,21 @@ export function adjtrainer(set, ctx){
   }
   card.body.addEventListener('click', e => {
     const f = st.f; let changed = false;
+    if(ruleClick(e)) return;
+    if(lock.ist() && e.target.closest('[data-go],[data-skip],[data-opt]')) return;
+    if(e.target.closest('[data-reset]')){ st.ok = st.all = st.streak = 0; save(); stats(); card.clearResult(); return; }
     if(e.target.closest('[data-open]')){ st.open = !st.open; save(); drawFilter(); return; }
     const kk = e.target.closest('[data-kind]'); if(kk){ f.kinds = toggle(f.kinds, kk.dataset.kind); changed = true; }
     const tt = e.target.closest('[data-task]'); if(tt){ f.tasks = toggle(f.tasks, tt.dataset.task); changed = true; }
     if(changed){ drawFilter(); next(); return; }
     const o = e.target.closest('[data-opt]'); if(o && !st.answered){ answer(+o.dataset.opt); return; }
+    if(e.target.closest('[data-addw]')){ const w = st.task.word; toast(store.addWord(w.en, w.de, 'Steigerungs-Trainer') ? `„${w.en}“ in der Wortliste` : 'Steht schon in der Wortliste'); return; }
     if(e.target.closest('[data-skip]')){ next(); return; }
     if(e.target.closest('[data-go]')) st.answered ? next() : answer();
   });
-  card.body.addEventListener('input', e => { if(e.target.matches('.ff-task input')){ st.values = [...card.body.querySelectorAll('.ff-task input')].map(i => i.value); save(); } });
+  card.body.addEventListener('input', e => { if(e.target.matches('.ff-task input')){ if(!st.answered) $('.gen-feedback').innerHTML = ''; st.values = [...card.body.querySelectorAll('.ff-task input')].map(i => i.value); save(); } });
   card.body.addEventListener('keydown', e => {
-    if(!e.target.closest('.gen-main') || e.key !== 'Enter') return;
+    if(!e.target.closest('.gen-main') || e.key !== 'Enter' || e.target.closest('button, a')) return;   // Knöpfe und Links reagieren selbst
     e.preventDefault(); e.stopPropagation();
     const inputs = [...card.body.querySelectorAll('.ff-task input')], i = inputs.indexOf(e.target);
     if(!st.answered && i >= 0 && i < inputs.length - 1) inputs[i + 1].focus();

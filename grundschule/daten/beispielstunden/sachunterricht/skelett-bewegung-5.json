@@ -1,0 +1,749 @@
+{
+ "thema": "sachunterricht/skelett-bewegung",
+ "titel": "Warum kreist die Schulter, aber nicht das Knie? Gelenke nachbauen",
+ "kurz": "Die Kinder testen am eigenen Körper, bauen vier Gelenkmodelle und planen damit einen Roboterarm.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "an Körper und Modellen erforschen, wie die Form eines Gelenks seine Bewegungen bestimmt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum sich nicht jedes Gelenk in jede Richtung bewegt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an sechs Körperstellen",
+     "mass": "sorgfältig",
+     "inhalt": "die möglichen Bewegungsrichtungen",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "zuerst an Schulter und Ellenbogen",
+     "erw": "zusätzlich am gebeugten Knie"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit vier Modellen aus Alltagsmaterial",
+     "mass": "richtig",
+     "inhalt": "die vier Gelenkformen den Körperstellen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "für Kugel- und Scharniergelenk",
+     "erw": "mit Grenzen der Modelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für einen Roboterarm",
+     "mass": "mit Grund",
+     "inhalt": "passende Gelenkformen",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "zwei Gelenke mit Satzanfang",
+     "erw": "drei Gelenke und ein begründeter Tausch"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Schluss",
+     "mass": "in eigenen Worten",
+     "inhalt": "den Unterschied zwischen Schulter und Knie",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Satzanfang und Modell",
+     "erw": "mit dem Sonderfall Dreh-Scharniergelenk"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Arm kreisen, Knie kreisen?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Steht in der Mitte und zieht wortlos mit gestrecktem Arm große Kreise. Setzt sich dann auf die Stuhlkante, hält den Oberschenkel mit beiden Händen fest und versucht, mit dem Unterschenkel genauso große Kreise zu ziehen.\nSchreibt an: „Warum kreist die Schulter, aber nicht das Knie?“\nSagt: „Vermutet zu zweit. Tippt dabei auf die Stelle, an der sich etwas bewegt.“\nSammelt Vermutungen an der Tafel, ohne zu werten. Fragt nach: „Bewegt sich da der Knochen selbst oder die Stelle zwischen zwei Knochen?“ Hängt das Wort Gelenk an.",
+    "kinder": "Machen die beiden Bewegungen nach, ohne Schwung.\nVermuten zum Beispiel: „Die Schulter ist runder.“ „Das Knie hat eine Scheibe.“ „Im Knie sind mehr Knochen.“\nZeigen die Stelle, an der sich etwas bewegt, und unterscheiden sie vom harten Knochen daneben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Stuhl, Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Gegensatz ist sofort sichtbar und spürbar. Die Vermutungen bleiben stehen und werden am Ende geprüft. Die Nachfrage trennt früh Gelenk und Knochen, die Kinder oft verwechseln."
+   },
+   {
+    "phase": "Sechs Stellen testen",
+    "min": 16,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Partnerinterview"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt an einem Kind die Regel: „Eine Hand hält den oberen Teil fest, nur eine Stelle bewegt sich. Niemand zieht am anderen.“\nMacht die drei Richtungen vor und zeichnet je ein Zeichen an: vor und zurück, zur Seite, um sich selbst drehen.\nSagt: „Probiert jede Stelle aus. Kreuzt an, was wirklich geht, nicht was ihr vermutet.“\nGeht umher und hält beim Ellenbogen nach: „Dreht sich da der Ellenbogen, oder dreht sich der Unterarm?“",
+    "kinder": "Testen nacheinander Schulter, Hüfte, Ellenbogen, mittleres Fingergelenk, Unterarm (Handfläche nach oben und unten) und Daumengelenk an der Handwurzel.\nHalten dem Partnerkind den oberen Teil fest und kreuzen in der Tabelle an.\nStellen fest: „Der Finger geht nur auf und zu.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Gelenke testen und erklären"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Testkarten"
+     }
+    ],
+    "kommentar": "Wer nur eine Stelle bewegt, sieht, was dieses eine Gelenk kann. Die drei Richtungen sind genau die, die später an den Modellen wieder auftauchen.",
+    "auftrag": [
+     "16 Minuten",
+     "Testet sechs Stellen am Körper und kreuzt an, welche Richtungen gehen.",
+     "Zu zweit: ein Kind testet, eins hält fest, dann Wechsel",
+     "Testkarten, Tabelle auf dem Blatt",
+     "Fertig, wenn alle sechs Zeilen ausgefüllt sind",
+     "Vergleich mit dem Nachbarpaar",
+     "Gelenke am eigenen Körper testen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Testet zuerst Schulter und Ellenbogen und zeigt den Unterschied mit dem Arm. Danach folgen die anderen Zeilen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Testet zusätzlich das Knie, gestreckt und gebeugt, und schreibt auf, was beim gebeugten Knie noch geht."
+     }
+    ]
+   },
+   {
+    "phase": "Vier Gelenke nachbauen",
+    "min": 23,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Präsentation"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt je Gruppe eine Materialschale mit vier Bauaufträgen hin: „Jedes Kind baut ein Gelenk. Probiert dann aus: Was kann dein Modell, was nicht?“\nZeigt, wie die Knete den Stab am Ball hält, und dass die Chips vorsichtig angefasst werden.\nNach 14 Minuten: „Jedes Kind führt sein Modell der Gruppe vor und nennt die Richtungen.“\nGeht umher und fragt: „Was passiert, wenn du dein Modell drehen willst?“",
+    "kinder": "Jedes Kind baut eines von vier Modellen: Ball in der Eierkarton-Mulde, Pappe mit Klebestreifen, Stab in der Papierröhre, zwei Sattelchips.\nProbieren alle drei Richtungen aus und stellen die Modelle vor, zum Beispiel: „Meins geht vor, zurück und zur Seite, aber es lässt sich nicht drehen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bauaufträge"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Tischtennisball, Knete, Holzstab, Eierkarton-Stück, 2 Pappstreifen, Klebeband, Papprolle, 2 Stapelchips"
+     }
+    ],
+    "kommentar": "Die Form der Teile entscheidet, was geht. Das erfahren die Kinder, weil sie es bauen und an ihrem Modell scheitern lassen. Vier verschiedene Aufträge geben jedem Kind eine eigene Verantwortung in der Gruppe.",
+    "auftrag": [
+     "23 Minuten",
+     "Baut vier Gelenke nach und probiert aus, was jedes Modell kann.",
+     "Vierergruppe: jedes Kind baut ein Gelenk, dann Vorführen",
+     "Bauaufträge, Materialschale",
+     "Fertig, wenn jedes Modell vorgeführt ist",
+     "Die Gruppe prüft an jedem Modell alle drei Richtungen",
+     "Gelenkmodelle bauen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut das Scharniergelenk oder das Kugelgelenk und zeigt vor, was es kann."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut das Drehgelenk oder das Sattelgelenk und erklärt, was das Modell nicht gut zeigt."
+     }
+    ]
+   },
+   {
+    "phase": "Welches Modell passt wohin?",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Sagt: „Stellt zu jeder getesteten Stelle das passende Modell. Die Tabelle hilft: Gleiche Kreuze, gleiches Modell.“\nVerteilt die Namenskarten erst, wenn die Gruppe zugeordnet hat.\nBespricht gemeinsam: Schulter und Hüfte zum Ball, Ellenbogen und Finger zur Pappe, Unterarm zur Röhre, Daumen zu den Chips.\nFragt: „Wo in eurem Zuhause bewegt sich etwas genauso?“",
+    "kinder": "Ordnen die Modelle den Körperstellen zu und begründen mit den Kreuzen: „Ellenbogen und Finger haben nur ein Kreuz, wie die Pappe.“\nDrehen die Namenskarten um und vergleichen.\nNennen Alltagsbeispiele wie Tür, Drehverschluss oder Sattel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Namenskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Gelenke testen und erklären"
+     }
+    ],
+    "kommentar": "Die Kreuze sind der Beleg für die Zuordnung. Erst danach kommen die Fachwörter, so benennen sie etwas, das die Kinder schon unterschieden haben."
+   },
+   {
+    "phase": "Bewegungspause: Gelenk-Ansage",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft eine Gelenkart, die Kinder bewegen eine passende Stelle: „Scharniergelenk!“ Wartet, schaut und ruft die nächste.\nMacht ohne Schwung mit.",
+    "kinder": "Bewegen zu jeder Ansage eine passende Stelle, zum Beispiel Finger beugen oder Arm kreisen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche neben den Tischen"
+     }
+    ],
+    "kommentar": "Die Pause holt die Kinder vom Basteln weg und wiederholt die Namen mit Bewegung."
+   },
+   {
+    "phase": "Warum reibt nichts?",
+    "min": 9,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt je Gruppe ein Tablett mit zwei glatten Kunststoffdeckeln und einem Küchentuch: „Reibt die Deckel trocken aufeinander. Dabei fest drücken. Dann kommen zwei Tropfen Öl dazwischen.“\nTropft selbst, die Kinder reiben nur.\nFragt: „Was ändert sich? Was übernimmt das Öl im Gelenk?“\nErklärt: Glatter Knorpel liegt auf den Knochenenden, die Gelenkschmiere lässt sie leicht gleiten.",
+    "kinder": "Reiben trocken und mit Öl und beschreiben: „Mit Öl rutscht es leiser und leichter.“\nÜbertragen: „Im Gelenk ist der Knorpel die glatte Fläche und die Schmiere wie das Öl.“\nWischen die Deckel ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Kunststoffdeckel, 1 Tablett, Küchentuch, Speiseöl mit Tropfer (nur Lehrkraft)"
+     }
+    ],
+    "kommentar": "Modell und Gelenk haben eines nicht gemeinsam: In den Modellen reibt Pappe an Pappe. Der Versuch zeigt, was dem Körper dagegen hilft."
+   },
+   {
+    "phase": "Lernaufgabe: Der Trinkarm",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt einen Becher vor sich: „Ein Roboterarm soll diesen Becher zum Mund bringen und so kippen, dass man trinken kann. Er darf nur eure vier Gelenke benutzen.“\nSagt: „Zeichnet den Arm, schreibt an jede Stelle das Gelenk und den Grund.“\nLässt nach 7 Minuten Partner prüfen: „Spielt den Arm eures Partnerkinds mit dem eigenen Arm nach. Kommt der Becher an?“",
+    "kinder": "Zeichnen einen Arm mit Gelenken und begründen, zum Beispiel: „Am Ellenbogen ein Scharniergelenk, weil der Arm nur hoch muss.“\nSpielen die Bewegung beim Partnerkind nach und ändern eine Stelle, wenn der Becher nicht ankommt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Gelenke testen und erklären"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Becher"
+     }
+    ],
+    "kommentar": "Jetzt entscheiden die Kinder selbst, welche Form zu welcher Bewegung passt. Mehrere Lösungen sind richtig, wenn der Grund stimmt.",
+    "auftrag": [
+     "12 Minuten",
+     "Plant einen Roboterarm, der einen Becher zum Mund führt.",
+     "Jedes Kind für sich, nach 7 Minuten Partnerprüfung",
+     "Tabelle, Modelle, Satzanfang „Hier passt ein …gelenk, weil …“",
+     "Fertig, wenn an jeder Stelle ein Gelenk und ein Grund steht",
+     "Das Partnerkind spielt den Arm nach",
+     "Roboterarm planen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet zwei Gelenke ein, zum Beispiel oben und in der Mitte, und nutzt den Satzanfang."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant drei Gelenke und erklärt, was nicht mehr ginge, wenn man eines durch ein Scharnier ersetzt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Und das Knie?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Wiederholt die Kreise von Arm und Knie und fragt: „Wer kann jetzt erklären, warum das nicht gleich geht?“\nZeigt auf die Vermutungen vom Anfang: „Was bleibt, was streichen wir?“\nSagt: „Das Knie beugt und streckt und lässt sich gebeugt ein wenig drehen. Darum heißt es Dreh-Scharniergelenk.“\nSchließt mit Daumenprobe: „Ich kann erklären, was die Form mit der Bewegung zu tun hat.“",
+    "kinder": "Erklären zum Beispiel: „Die Schulter hat eine Kugel in einer Pfanne, das Knie mehr wie ein Scharnier.“\nStreichen oder bestätigen Vermutungen und zeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Gelenke testen und erklären"
+     }
+    ],
+    "kommentar": "Die Stunde kehrt zur Ausgangsfrage zurück. Das Knie zeigt, dass die vier Formen eine Vereinfachung sind."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): Tischtennisball, Knete, Holzstab, Stück Eierkarton, 2 Pappstreifen, Klebeband, Papprolle, 2 Stapelchips (plus Ersatz), 2 Kunststoffdeckel, Tablett, Küchentuch\nLehrkraft: Speiseöl mit Tropfer, 1 Becher, Tafel",
+  "notizen": "Plan B\n– Keine Chips: ein Sattel aus Knete formen und das Modell nur vorführen.\n– Zeit knapp: Der Ölversuch als Vorführung, Reserve weglassen.\nErwartete Ergebnisse\n– Ankreuzen siehe Lösungsblatt. Schulter kreist, Knie beugt und streckt und dreht gebeugt nur wenig.\n– Beim Daumen ist Kreisen möglich, weil vor, zurück und Seite zusammenkommen. Um sich selbst drehen geht kaum.\nSicherheit und Organisation\n– Nur sanft bewegen, niemand zieht an fremden Gelenken. Kinder mit Verletzung oder Einschränkung beobachten und erklären.\n– Chips nicht essen. Öl nur tropfen lassen, Tabletts und Tücher gegen Rutschen.",
+  "sachanalyse": "Wie die Form wirkt\n– Die Form der Gelenkflächen gibt vor, in welche Richtungen sich ein Gelenk bewegen kann [[iqge]]\n– Der Spielraum hängt auch von Weichteilen, Bändern und Knochen ab [[iqge]]\nGelenkformen\n– Das Schultergelenk ist das beweglichste Gelenk, der Arm kann in fast alle Richtungen [[iqsch]]\n– Das Hüftgelenk ist eine Sonderform des Kugelgelenks, die Beine gehen in alle Richtungen [[iqhue]]\n– Ein Scharniergelenk erlaubt nur Beugen und Strecken [[dwdsschar]]\n– Das Gelenk zwischen Elle und Speiche dreht um die Längsachse [[gvgel]]\n– Das Sattelgelenk am Daumen erlaubt vor, zurück und seitlich [[gvgel]]\n– Das Knie beugt, streckt und dreht etwas, ein Dreh-Scharniergelenk [[iqkni]]\nWeniger Reibung\n– Eine glatte Knorpelschicht sorgt dafür, dass die Knochen wenig aufeinander reiben [[iqge]]\n– Die Gelenkschmiere ernährt den Knorpel und lässt die Flächen reibungslos gleiten [[iqge]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Wörter Knochen und Gelenk vom Alltag her, können Arm und Bein beugen und strecken und können eine Tabelle ankreuzen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einzelne Körperteile still halten und eines bewegen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Kreuze in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Vermutungen begründen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gelenk und Knochen sind dasselbe."
+    },
+    {
+     "t": "Jedes Gelenk kann sich in alle Richtungen bewegen."
+    },
+    {
+     "t": "Das Knie kann sich gar nicht drehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Testkarten mit kurzen Sätzen und vormachen",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert: Knie und Modellgrenzen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang für den Roboterarm",
+     "art": "sprache"
+    },
+    {
+     "t": "Materialschalen je Gruppe vorab füllen",
+     "art": "orga"
+    },
+    {
+     "t": "Behutsam bewegen, niemand zieht am anderen",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an sechs Körperstellen sorgfältig die möglichen Bewegungsrichtungen prüfen.",
+   "Der Schüler kann mit vier Modellen aus Alltagsmaterial richtig die vier Gelenkformen den Körperstellen zuordnen.",
+   "Der Schüler kann für einen Roboterarm mit Grund passende Gelenkformen auswählen.",
+   "Der Schüler kann am Schluss in eigenen Worten den Unterschied zwischen Schulter und Knie erklären."
+  ],
+  "vorher": [
+   {
+    "t": "Tischtennisbälle, Knete, Holzstäbe, Eierkartons, Pappe, Klebeband, Papprollen, Kunststoffdeckel und Tabletts sammeln",
+    "tage": 7
+   },
+   {
+    "t": "Sattelförmige Stapelchips besorgen und vorher ausprobieren, ob sich zwei ineinanderlegen und kippen, aber nicht verdrehen lassen",
+    "tage": 3
+   },
+   {
+    "t": "Alle vier Modelle selbst bauen und beim Ölversuch prüfen, ob man den Unterschied an den Deckeln deutlich spürt",
+    "tage": 2
+   },
+   {
+    "t": "Blätter drucken, Karten ausschneiden, Materialschalen je Gruppe richten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Testkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "1 Schulter: Arm gestreckt. Schulterblatt nicht hochziehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Hüfte: am Stuhl festhalten, ein Bein bewegen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Ellenbogen: Oberarm festhalten, Unterarm bewegen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Finger: Glied an der Hand halten, nächstes beugen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Unterarm: Ellenbogen an den Körper. Hand umdrehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 Daumen: Hand festhalten, Daumen ganz unten bewegen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bauaufträge",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Kugelgelenk: Stab mit Knete an den Ball. Ball in die Mulde.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Scharniergelenk: zwei Pappstreifen mit Klebeband aneinanderkleben.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Drehgelenk: Stab in die Papprolle stecken und drehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sattelgelenk: zwei Sattelchips ineinanderlegen. Ganz sanft!",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Namenskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Kugelgelenk",
+      "r": "Schulter, Hüfte: in viele Richtungen. Wie ein Joystick.",
+      "bild": ""
+     },
+     {
+      "v": "Scharniergelenk",
+      "r": "Ellenbogen, Finger: beugen und strecken. Wie eine Tür.",
+      "bild": ""
+     },
+     {
+      "v": "Drehgelenk",
+      "r": "Unterarm: drehen. Wie ein Schraubdeckel.",
+      "bild": ""
+     },
+     {
+      "v": "Sattelgelenk",
+      "r": "Daumen: vor, zurück und zur Seite. Wie ein Reiter.",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Warum kreist die Schulter, aber nicht das Knie?\n\nGelenk = bewegliche Verbindung zweier Knochen\n\nDie Form bestimmt, wohin es sich bewegt:\nKugelgelenk: viele Richtungen\nScharniergelenk: beugen und strecken\nDrehgelenk: drehen\nSattelgelenk: vor, zurück, zur Seite\n\nKnorpel und Gelenkschmiere: wenig Reibung"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gelenk-Kette",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Partnerinterview"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Macht eine Alltagsbewegung vor, zum Beispiel die Schultasche aufsetzen. Das Partnerkind zählt auf, welche Gelenke nacheinander arbeiten.“",
+   "kinder": "Spielen eine Bewegung vor und benennen die Gelenke: „Schulter, dann Ellenbogen, dann Finger.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Namenskarten"
+    }
+   ],
+   "kommentar": "Alltagsbewegungen brauchen fast immer mehrere Gelenke zusammen. Die Reserve passt, wenn der Trinkarm früh fertig ist."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder bewegen sich ständig, ohne darüber nachzudenken: werfen, klettern, Türklinken drücken. Wenn ein Gelenk einmal verstaucht oder eingegipst ist, merken sie, wie viel davon abhängt. Die Frage nach Arm und Knie können sie sofort am eigenen Körper prüfen.",
+   "zukunft": "Form und Funktion zusammen zu denken hilft beim Verstehen von Pflanzen, Tieren, Werkzeugen und Maschinen. Wer weiß, wie Gelenke arbeiten, versteht später Sportverletzungen und Schonhaltungen besser und kann über Prothesen und Roboter sachlich sprechen.",
+   "struktur": "Ein Gelenk ist die bewegliche Verbindung zweier Knochen. Die Form der Gelenkflächen gibt vor, in welche Richtungen sich ein Gelenk bewegen kann. Bänder, Muskeln und Knochen begrenzen den Spielraum zusätzlich. Knorpel und Gelenkschmiere sorgen dafür, dass wenig reibt.",
+   "exemplar": "An Schulter, Ellenbogen, Unterarm und Daumen lässt sich das Prinzip „Form bestimmt Bewegung“ an vier klar verschiedenen Fällen zeigen. Dasselbe Prinzip gilt bei Türbändern, Schraubdeckeln, Kameraköpfen und Tierbeinen.",
+   "zugang": "Der misslungene Kniekreis ist ein Widerspruch, den jedes Kind selbst erlebt. Testen am Körper kommt vor jedem Fachwort. Die Modelle machen das Innere sichtbar, das man am Körper nur fühlt. Die Roboterfrage verlangt, das Gelernte für einen Zweck zu verwenden.",
+   "bildung": "Bildungsinhalt ist, den eigenen Körper als sinnvoll gebaut zu erfahren und Beobachtungen mit Begründungen zu verbinden. Die Kinder erleben, dass man eine Vermutung durch Ausprobieren prüfen und durch ein Modell erklären kann.",
+   "reduktion": "Vier Grundformen reichen: Kugel, Scharnier, Dreh und Sattel. Die Schulter gilt als Kugelgelenk, obwohl an ihr mehrere Gelenke mitarbeiten. Gelenke ohne Spielraum, etwa am Schädel, bleiben weg. Das Knie wird als Sonderfall angesprochen, damit die Ordnung nicht starr wirkt.",
+   "lernaufgabe": "„Plant einen Roboterarm, der einen Becher zum Mund führt. Welches Gelenk gehört an welche Stelle, und warum?“ Die Aufgabe hat mehrere richtige Lösungen. Sie verlangt eine Entscheidung zwischen den vier Formen und einen Grund, der aus den Tests und Modellen stammt.",
+   "methodik": "Erst testen, dann bauen, dann benennen: So stehen die Fachwörter am Ende einer eigenen Unterscheidung. Jedes Kind baut ein Modell, damit niemand nur zuschaut. Der Ölversuch trennt die Bewegungsrichtung von der Reibung, und der Roboterarm überträgt beides.",
+   "diff": "Alle testen, bauen, ordnen zu und planen. Basis: zuerst Schulter und Ellenbogen testen, Kugel- oder Scharniermodell bauen, zwei Gelenke mit Satzanfang einplanen. Erweitert: das gebeugte Knie prüfen, Dreh- oder Sattelmodell bauen, drei Gelenke planen und den Tausch eines Gelenks begründen.",
+   "schwierig": "Kinder nennen den Knochen statt des Gelenks: „Wo knickt es?“ Sie bewegen beim Test mehrere Gelenke mit: Partnerkind hält den oberen Teil fest. Unterarm drehen wird dem Ellenbogen zugerechnet: Hand flach auf den Tisch, Ellenbogen bleibt liegen. Ein Kind mit Gips oder Einschränkung beobachtet und erklärt.",
+   "momente": "Beim Testen: Hält das Kind den oberen Teil still? Beim Bauen: Sagt es, was sein Modell nicht kann? Beim Zuordnen: Begründet es mit den Kreuzen? Beim Trinkarm: Passt die gewählte Form zur gewünschten Bewegung? Am Ende: Erklärt es Arm und Knie mit der Form?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Gelenke testen und erklären",
+   "s": {
+    "titel": "Meine Gelenke",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Teste sechs Stellen. Kreuze an, was geht.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Stelle",
+       "vor und zurück",
+       "zur Seite",
+       "um sich selbst drehen",
+       "Modell"
+      ],
+      [
+       "Schulter",
+       "[x]",
+       "[x]",
+       "[x]",
+       "[Ball]"
+      ],
+      [
+       "Hüfte",
+       "[x]",
+       "[x]",
+       "[x]",
+       "[Ball]"
+      ],
+      [
+       "Ellenbogen",
+       "[x]",
+       "",
+       "",
+       "[Pappe]"
+      ],
+      [
+       "Finger (Mitte)",
+       "[x]",
+       "",
+       "",
+       "[Pappe]"
+      ],
+      [
+       "Unterarm",
+       "",
+       "",
+       "[x]",
+       "[Röhre]"
+      ],
+      [
+       "Daumen (unten)",
+       "[x]",
+       "[x]",
+       "",
+       "[Chips]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 5,
+     "kopf": true,
+     "zh": 11,
+     "kh": 14,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "38, 26, 24, 34, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Warum kann ein Arm aus der Schulter kreisen, das Knie aber nicht? Erkläre mit der Form.",
+     "loesung": "In der Schulter sitzt ein runder Kopf in einer Pfanne, das lässt viele Richtungen zu. Das Knie arbeitet fast wie ein Scharnier.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "n": 1,
+     "h": 110,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Plane einen Roboterarm, der einen Becher zum Mund führt. Schreibe an jede Stelle das Gelenk.",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Warum passen deine Gelenke? Hier passt ein …gelenk, weil …",
+     "loesung": "Zum Beispiel: Oben ein Kugelgelenk, weil der Arm in viele Richtungen muss. In der Mitte ein Scharniergelenk, weil er nur beugen muss. Am Ende ein Drehgelenk zum Kippen.",
+     "niveau": 2,
+     "z": 5,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was ginge nicht mehr, wenn oben ein Scharniergelenk wäre?",
+     "loesung": "Zum Beispiel: Der Arm könnte den Becher nicht zur Seite holen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

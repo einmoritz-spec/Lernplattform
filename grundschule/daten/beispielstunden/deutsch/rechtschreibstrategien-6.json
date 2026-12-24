@@ -1,0 +1,737 @@
+{
+ "thema": "deutsch/rechtschreibstrategien",
+ "titel": "Lesen, merken, losflitzen: Wie schreibt man ohne Fehler ab?",
+ "kurz": "Die Kinder zählen ihre Blicke, erfinden vier Abschreibschritte und üben sie mit Dosen-, Lauf- und Tauchdiktat.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Sätze mit Merkwörtern richtig abschreiben und dabei eine Arbeitstechnik anwenden",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sach"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Wörter, Wortgruppen, Sätze und Texte richtig abschreiben"
+   }
+  },
+  "grobziel2": "Schreibbesonderheiten in Merkwörtern entdecken und sich einprägen",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "gesprochene und geschriebene Sprache miteinander vergleichen und davon ausgehend Schreibbesonderheiten entdecken"
+   }
+  },
+  "kinderziel": "Ich lese, merke mir das Wort, schreibe verdeckt und vergleiche.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Abschreiben mit dem Partner",
+     "mass": "ehrlich",
+     "inhalt": "die eigenen Blicke zur Vorlage",
+     "op": "zählen"
+    },
+    "th": [
+     "selbst",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Sätzen",
+     "erw": "mit drei Sätzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Stationen",
+     "mass": "sorgfältig",
+     "inhalt": "Wörter aus dem Gedächtnis",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Wortgruppen aus zwei Wörtern",
+     "erw": "mit ganzen Sätzen und Komma"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Kontrollblatt",
+     "mass": "Wort für Wort",
+     "inhalt": "das Geschriebene",
+     "op": "berichtigen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigefinger unter jedem Wort",
+     "erw": "mit Bleistiftpunkt bei Zweifeln"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Abschreibkarte",
+     "mass": "in richtiger Reihenfolge",
+     "inhalt": "die vier Schritte",
+     "op": "festhalten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildern",
+     "erw": "mit eigenen Sätzen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Selbstversuch: Wie oft schaust du hoch?",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Heute untersuchen wir uns selbst. Wie schreibt ihr ab?“\nMacht vor: Ein Kind schreibt, das andere macht für jedes Hochschauen einen Strich.\nTeilt Versuch 1 aus und gibt jedem Kind einen Strichzettel für die Blicke des Partners.\nRuft nach vier Minuten zum Wechsel und sammelt am Ende Zahlen: „Wer hat wie oft geschaut?“",
+    "kinder": "Das eine Kind schreibt wie immer ab, das andere zählt still die Blicke mit Strichen.\nWechseln die Rollen.\nNennen ihre Zahlen und staunen: „Ich habe sehr oft hochgeschaut.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Versuch 1"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Strichzettel"
+     }
+    ],
+    "kommentar": "Die Kinder sehen an eigenen Zahlen, wie sie bisher abschreiben. Das erzeugt die Frage, ob es auch anders geht.",
+    "kommentarAp": "Die Zahlen werden nicht verglichen oder bewertet. Jeder Zettel gehört dem Kind.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibt wie immer ab und zählt die Blicke.",
+     "Zu zweit, einer schreibt, einer zählt",
+     "Partnerkind erinnert an die Rolle",
+     "Beide haben geschrieben und gezählt.",
+     "Strichzettel",
+     "Versuch 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt die ersten zwei Sätze."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt alle drei Sätze."
+     }
+    ]
+   },
+   {
+    "phase": "Wege erfinden: Vier Schritte",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Wie könnte man abschreiben, ohne nach jedem Buchstaben hochzuschauen?“\nSchreibt „Vogel“ groß an und fragt: „Welche Stelle ist schwierig?“\nMacht vor: lesen, das V ansehen, Zettel umdrehen, schreiben, vergleichen.\nSammelt die vier Schritte mit den Kindern und hängt das Tafelbild auf.",
+    "kinder": "Schlagen Wege vor: „Das ganze Wort merken.“, „Nachschauen erst am Ende.“\nZeigen auf das V: „Man hört F, schreibt aber V.“\nSprechen die Schritte mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Vier Schritte"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarte Vogel"
+     }
+    ],
+    "kommentar": "Die vier Schritte entstehen aus den Vorschlägen der Kinder. Das Vormachen macht die Pause zwischen Lesen und Schreiben sichtbar.",
+    "kommentarAp": "Kinder formulieren die Schritte selbst, das macht sie zu ihren eigenen."
+   },
+   {
+    "phase": "Stationen: Dose, Laufen, Tauchen",
+    "min": 30,
+    "soz": [
+     "ea"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt jede Station kurz und lässt sie von einem Kind vormachen.\nSagt: „Lesen, merken, weg damit. Ihr schreibt ins Heft. Schaut erst am Ende nach.“\nGibt nach neun Minuten das Zeichen zum Wechseln, eine Minute Umräumen.\nBeobachtet an den Stationen: Wer merkt sich Wörter, wer Buchstaben?",
+    "kinder": "Gehen in Vierergruppen von Station zu Station.\nDose: Streifen lesen, in die Dose stecken, schreiben.\nLauf: zum Satz an der Wand gehen, merken, zurück, schreiben.\nTauch: Streifen lesen, unter das Heft schieben, schreiben.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Dosendiktat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Laufdiktat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tauchdiktat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Sätze mit Komma"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Dosen, 24 Hefte"
+     }
+    ],
+    "kommentar": "Jede Station erzwingt auf andere Weise eine Pause zwischen Sehen und Schreiben. So wird das Merken ganzer Wörter notwendig.",
+    "kommentarAp": "Laufen und Verstecken bringen Spannung. Gehen statt Rennen wird vor dem Start vereinbart.",
+    "auftrag": [
+     "30 Minuten, je Station 9",
+     "Lest, merkt, verdeckt und schreibt.",
+     "Allein an der Station",
+     "Vier Schritte an der Tafel",
+     "Zwei Sätze an jeder Station stehen im Heft.",
+     "Kontrolle am Ende mit dem Kontrollblatt",
+     "Drei Stationen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Merkt sich immer zwei Wörter auf einmal und darf so oft nachsehen wie nötig."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Merkt sich den ganzen Satz, schreibt auch den Satz mit Komma (an jeder Station liegt einer dazu) und setzt unter eine Stelle, bei der es zweifelt, einen Bleistiftpunkt."
+     },
+     {
+      "n": "Stationen",
+      "t": "2 Tische Dosendiktat, 2 Tische Laufdiktat, 2 Tische Tauchdiktat mit je 4 Kindern. Nach 9 Minuten geht jede Gruppe zum nächsten Stationstyp weiter."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Buchstaben in der Luft",
+    "min": 3,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Spricht ein Wort: „Vogel.“ Lässt die Kinder es mit dem Arm groß in die Luft schreiben und dabei die Stolperstelle stampfen.",
+    "kinder": "Schreiben in der Luft, stampfen beim V, lockern die Schultern.",
+    "medien": [],
+    "kommentar": "Die Pause lockert nach dem Laufen und Sitzen und wiederholt nebenbei das Merkwort.",
+    "kommentarAp": "Kurz und fröhlich, alle stehen."
+   },
+   {
+    "phase": "Kontrollieren: Wort für Wort zurück",
+    "min": 9,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Selbstkontrolle",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt das Kontrollblatt auf jeden Tisch.\nSagt: „Vergleicht Wort für Wort, auch von hinten nach vorn. Markiert, wo ein Fehler ist, und schreibt das Wort richtig darüber.“\nFragt leise: „Bei welchem Wort hast du gezweifelt?“",
+    "kinder": "Vergleichen mit dem Kontrollblatt, lesen rückwärts, streichen und verbessern.\nZeigen dem Partner eine berichtigte Stelle.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Kontrollblatt"
+     }
+    ],
+    "kommentar": "Das Rückwärtslesen verhindert, dass das Auge den Sinn ergänzt und Fehler übersieht.",
+    "kommentarAp": "Fehler werden als gefundene Stellen gelobt, nicht gezählt.",
+    "auftrag": [
+     "9 Minuten",
+     "Vergleicht Wort für Wort und berichtigt.",
+     "Allein, dann zu zweit",
+     "Kontrollblatt",
+     "Jede Stelle ist geprüft und verbessert.",
+     "Partner zeigt eine berichtigte Stelle",
+     "Kontrollieren"
+    ]
+   },
+   {
+    "phase": "Versuch 2: Jetzt mit meinen Schritten",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Sagt: „Gleich viele Sätze wie am Anfang. Nutzt jetzt die Schritte. Der Partner zählt wieder.“\nTeilt Versuch 2 und neue Strichzettel aus.\nErinnert an das Umdrehen der Vorlage mit einem Heft.\nSammelt: „Was ging anders?“",
+    "kinder": "Decken die Sätze mit einem Heft ab, schreiben und vergleichen.\nZählen die Blicke des Partners.\nSagen: „Ich habe seltener geschaut.“ oder „Es war noch schwer.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Versuch 2"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Strichzettel"
+     }
+    ],
+    "kommentar": "Der Vergleich mit dem ersten Versuch zeigt jedem den eigenen Fortschritt, auch einen kleinen.",
+    "kommentarAp": "Ehrlich sein darf man: Es gibt keine Rangliste.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibt mit den vier Schritten ab.",
+     "Zu zweit, abwechselnd",
+     "Vier Schritte auf dem Blatt",
+     "Alle Sätze stehen da und sind verglichen.",
+     "Mit der Vorlage vergleichen",
+     "Versuch 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt zwei Sätze und deckt nach zwei Wörtern ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt alle drei und merkt sich je Satz den ganzen Satz."
+     }
+    ]
+   },
+   {
+    "phase": "Sichern: Meine Abschreibkarte",
+    "min": 6,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Hefteintrag"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Schreibt oder malt, wie ihr jeden Schritt macht. Kreuzt an, welche Station euch am meisten geholfen hat.“\nHilft beim Ausfüllen.",
+    "kinder": "Füllen die vier Felder mit Wort oder Bild und kreuzen den Lieblingsweg an.\nFalten das Blatt einmal und kleben es vorn in das Heft.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3",
+      "name": "Meine Abschreibkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "Kleber"
+     }
+    ],
+    "kommentar": "Die eigene Karte macht den Weg für die nächste Abschreibaufgabe verfügbar.",
+    "kommentarAp": "Malen ist eine gleichwertige Antwort.",
+    "auftrag": [
+     "6 Minuten",
+     "Schreibt oder malt, wie ihr jeden Schritt macht.",
+     "Allein",
+     "Tafelbild der vier Schritte",
+     "Alle vier Felder sind gefüllt.",
+     "Nachbar liest die Schritte vor",
+     "Abschreibkarte"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was nehme ich mit?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Fragt: „Welcher Weg hat euch geholfen? Warum?“\nHält ein Wort hoch: „Vier. Wo ist die Stolperstelle?“\nSagt: „Wann könnt ihr die vier Schritte brauchen?“\nLässt mit dem Daumen zeigen: „Ich schreibe jetzt sicherer ab.“",
+    "kinder": "Antworten: „Das Tauchdiktat, weil ich nicht schummeln konnte.“\n„Das V, man hört ein F.“\n„Beim Aufschreiben der Hausaufgaben.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wortkarte vier"
+     }
+    ],
+    "kommentar": "Die Kinder übertragen die Schritte in den Alltag. Die ehrliche Einschätzung gehört dazu.",
+    "kommentarAp": "Jede Antwort zählt, auch „noch nicht“."
+   }
+  ],
+  "material": "8 Dosen, 24 Hefte, 48 Strichzettel (24 für Versuch 1, 24 für Versuch 2)\nSatzstreifen und Aushänge (siehe Karten), 2 Kontrollblätter je Tisch\n24 Blätter Versuch 1, 24 Blätter Versuch 2, 24 Abschreibkarten, Kleber\nBleistifte und Buntstifte",
+  "notizen": "Plan B\n– Zu laut beim Laufen: nur Dosen- und Tauchdiktat an sechs Tischen.\n– Zeit knapp: Jede Station nur mit dem ersten Satz.\nErwartete Ergebnisse\n– Die Blickzahl sinkt bei vielen Kindern, aber nicht bei allen. Fehler kommen vor allem bei V, vier, voll und viel vor.\nSicherheit\n– Gehen statt Rennen, Wege frei halten, Taschen unter den Tisch.\n– Dosen ohne scharfe Ränder.\nOrganisation\n– Vor der Stunde sechs Tische als Stationen aufbauen, Aushänge in Lesehöhe an zwei Wände. Streifen je Dose abzählen.",
+  "sachanalyse": "Abschreiben mit Abstand\n– Beim Abschreiben prägen sich Kinder wiederkehrende Wortstrukturen ein [[kleinschm13 41]]\n– Dosen-, Lauf- und Tauchdiktat unterbinden, dass Kinder ständig zur Vorlage sehen [[kleinschm13 41]]\n– Beim Dosendiktat wird ein Satz gelesen, eingeprägt, in die Dose gesteckt und aufgeschrieben [[kleinschm13 41]]\n– Beim Tauchdiktat verschwindet die Vorlage beim Schreiben unter dem Heft [[kleinschm13 42]]\n– Beim Schleichdiktat wird die Strecke zwischen Text und Heft leise zurückgelegt [[kleinschm13 42]]\nKontrollieren\n– Beim Abschreiben ist die Selbstkontrolle angebracht [[kleinschm13 46–47]]\n– Stellen mit Zweifel kann man zunächst mit Bleistift markieren [[kleinschm13 46–47]]\n– Man kontrolliert Wort für Wort, auch rückwärts [[gwb 205]]\nÜben und Merken\n– Ansehen, Abdecken, Schreiben und Vergleichen ist ein Weg, bei dem Studien das Lernen der geübten Wörter belegen [[funke21 62–63]]\n– Merkwörter muss man mehrmals genau ansehen, abschreiben, auswendig schreiben und kontrollieren [[ssf 34]]\n– Sinnvolles Üben setzt voraus, dass die geübte Struktur verstanden ist [[betzdroll20 17–18]]",
+  "lernvoraussetzungen": "Die Kinder schreiben Druck- oder Schreibschrift sicher genug, um kurze Sätze abzuschreiben, und arbeiten an Stationen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Sätze leserlich aufschreiben",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "zu zweit Rollen wechseln und leise an Stationen arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder malen Buchstabe für Buchstabe ab."
+    },
+    {
+     "t": "Merkwörter werden lautgetreu geschrieben, wie Fater."
+    },
+    {
+     "t": "Manche Kinder halten häufiges Nachschauen für gründlich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortgruppen aus zwei Wörtern für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Ganze Sätze mit Komma für die Erweiterung",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter mit V vorab klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Stationen vor der Stunde aufbauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Satzstreifen, Aushänge und 12 Kontrollblätter drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Dosen sammeln und prüfen, ob keine scharfen Ränder da sind",
+    "tage": 3
+   },
+   {
+    "t": "Arbeitsblätter kopieren, Strichzettel schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Stationstische und zwei Aushänge aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Dosendiktat: Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Vater füttert den Vogel."
+     },
+     {
+      "v": "Der Vogel trinkt viel Wasser."
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Laufdiktat: Aushänge",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Vier Vögel fliegen fort."
+     },
+     {
+      "v": "Mein Vater ruft sie."
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tauchdiktat: Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Das Haus ist heute voll."
+     },
+     {
+      "v": "Viele Gäste kommen gern."
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Sätze mit Komma für Schnelle",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Der Vogel singt, wenn die Sonne scheint."
+     },
+     {
+      "v": "Wir warten, bis Vater kommt."
+     },
+     {
+      "v": "Vier Kinder lachen, weil es schneit."
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Kontrollblatt: alle Sätze",
+    "art": "text",
+    "text": "DOSE\nVater füttert den Vogel.\nDer Vogel trinkt viel Wasser.\n\nLAUF\nVier Vögel fliegen fort.\nMein Vater ruft sie.\n\nTAUCH\nDas Haus ist heute voll.\nViele Gäste kommen gern.\n\nSCHNELLE\nDer Vogel singt, wenn die Sonne scheint.\nWir warten, bis Vater kommt.\nVier Kinder lachen, weil es schneit."
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild: Vier Schritte",
+    "art": "text",
+    "text": "1. Lesen und merken\n2. Die Stolperstelle anschauen\n3. Verdeckt schreiben\n4. Vergleichen: Wort für Wort, auch rückwärts"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Schleichdiktat",
+   "min": 8,
+   "soz": [
+    "ea"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Hängt das Blatt mit den Sätzen aus Versuch 1 am anderen Ende des Raums auf. Sagt: „Wer fertig ist, schleicht hin, merkt sich einen Satz und schreibt ihn.“",
+   "kinder": "Schleichen hin, lesen, schleichen zurück, schreiben ins Heft und vergleichen am Ende.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Aushang mit den Sätzen aus Versuch 1"
+    }
+   ],
+   "kommentar": "Lohnt sich für Kinder, die früh fertig sind. Das leise Gehen beruhigt und zwingt, sich länger zu merken."
+  },
+  "dida": {
+   "exemplar": "Am Abschreiben von Sätzen mit Vater, Vogel, vier und voll zeigt sich ein Weg für jedes Wort, das man sich merken muss: erst verstehen, dann aus dem Kopf schreiben, dann vergleichen.",
+   "gegenwart": "Zweitklässler schreiben Hausaufgaben, Merksätze und Überschriften von der Tafel ab. Wer dabei nach jedem Buchstaben hochschauen muss, kommt langsam voran und verliert leicht die Stelle.",
+   "zukunft": "Wer sich ganze Wörter einprägt und selbst kontrolliert, braucht das beim Üben mit der Lernkartei, beim Eigendiktat und beim Überarbeiten eigener Texte.",
+   "struktur": "Das Abschreiben verbindet Lesen, Merken, Schreiben und Vergleichen. Je länger die Pause zwischen Sehen und Schreiben, desto mehr muss das Gedächtnis das ganze Wort halten. Die Kontrolle schließt den Weg.",
+   "zugang": "Die eigenen Striche beim Zählen machen die Gewohnheit sichtbar und fragwürdig. Dose, Laufen und Tauchen machen die Pause spielerisch spürbar.",
+   "reduktion": "Die Sätze sind kurz und enthalten nur wenige Merkstellen. Das Diktat als Prüfungsform kommt nicht vor. Nicht behauptet wird, dass weniger Aufschauen allein zu richtiger Schreibung führt, dazu gehören das Vergleichen und das Verstehen.",
+   "methodik": "Erst der unveränderte Versuch, dann die gemeinsamen Schritte, dann die Stationen und am Ende der Vergleich. So wird die Technik gegen die eigene Gewohnheit geprüft. Ein Vortrag über richtiges Abschreiben hätte keinen Anlass.",
+   "diff": "Alle schreiben, kontrollieren und vergleichen. Basis merkt sich Wortgruppen aus zwei Wörtern und darf häufiger nachsehen. Erweitert merkt sich ganze Sätze, auch mit Komma, und setzt Zweifelpunkte. Die Lehrkraft entscheidet nach dem ersten Versuch, wer welche Gruppengröße wählt.",
+   "schwierig": "Kinder spähen beim Tauchdiktat unter das Heft: Gemeinsam vereinbaren, erst zu schreiben, dann nachzuschauen. Fater statt Vater: Das V farbig markieren und nochmals verdeckt schreiben. Ein Kind rennt: Die Station wechselt auf Schleichdiktat mit leisen Schritten."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Abschreiben mit dem Partner ehrlich die eigenen Blicke zur Vorlage zählen.",
+   "Die Schülerinnen und Schüler können an den Stationen sorgfältig Wörter aus dem Gedächtnis aufschreiben.",
+   "Die Schülerinnen und Schüler können mit dem Kontrollblatt Wort für Wort das Geschriebene berichtigen.",
+   "Die Schülerinnen und Schüler können auf der Abschreibkarte in richtiger Reihenfolge die vier Schritte festhalten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein erster Versuch",
+   "s": {
+    "titel": "Versuch 1: So schreibe ich sonst",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe die Sätze ab, so wie immer.",
+     "wahl": "eigen",
+     "text": "Mein Vater hat vier Vögel.\nEin Vogel sitzt auf dem Baum.\nDer Napf ist voll Futter.",
+     "lin": "2",
+     "schritte": false,
+     "wafarb": false,
+     "typ": "abschreiben"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein zweiter Versuch",
+   "s": {
+    "titel": "Versuch 2: Mit meinen vier Schritten",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "titel": "Meine vier Schritte",
+     "text": "1. Lesen und merken\n2. Stolperstelle anschauen\n3. Verdeckt schreiben\n4. Vergleichen",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe die Sätze ab. Nutze deine vier Schritte.",
+     "wahl": "eigen",
+     "text": "Ein Vogel singt am Morgen.\nVier Kinder hören ihm zu.\nDer Garten ist voll Blumen.",
+     "lin": "2",
+     "schritte": false,
+     "wafarb": false,
+     "typ": "abschreiben"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Meine Abschreibkarte",
+   "s": {
+    "titel": "Meine Abschreibkarte",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe oder male, wie du jeden Schritt machst.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 50,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "1. Lesen und merken\n2. Stolperstelle anschauen",
+     "z": 1,
+     "lin": "2",
+     "typ": "zeichnen"
+    },
+    {
+     "n": 2,
+     "h": 50,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "3. Verdeckt schreiben\n4. Vergleichen",
+     "z": 1,
+     "lin": "2",
+     "typ": "zeichnen"
+    },
+    {
+     "text": "So lerne ich am liebsten: ☐ Dose   ☐ Laufen   ☐ Tauchen",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    }
+   ]
+  }
+ ]
+}

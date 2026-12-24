@@ -1,0 +1,588 @@
+{
+ "thema": "schulgarten/aussaat-keimung",
+ "titel": "Perlen auf dem Papierband: Radieschen säen mit Abstand",
+ "kurz": "Die Kinder kleben Radieschensamen auf ein Band aus Toilettenpapier, säen es ins Beet und vergleichen es mit gestreuten Samen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "schulgarten/gemueseanbau"
+ ],
+ "plan": {
+  "grobziel": "Radieschen mit gleichem Abstand und richtiger Tiefe in ein vorbereitetes Beet säen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Beete nach Plan bestellen (säen und bepflanzen)"
+   }
+  },
+  "kinderziel": "Heute säe ich Radieschen so, dass jeder Samen seinen Platz hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Samentüte",
+     "mass": "richtig",
+     "inhalt": "Abstand und Saattiefe der Radieschen",
+     "op": "ablesen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "auf der Beispielkarte, auf der die Zahlen farbig eingekreist sind",
+     "erw": "auf einer echten Tüte und mit dem Lineal zeigen, wie weit 3 cm sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Kleister, Toilettenpapier und Pappstreifen",
+     "mass": "genau",
+     "inhalt": "ein Saatband mit gleichen Abständen",
+     "op": "herstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "auf den vorgezeichneten Strichen der Pappe",
+     "erw": "mit selbst gemessenen Strichen und vorher gezählten Samen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Beet in der richtigen Reihenfolge",
+     "mass": "sorgsam",
+     "inhalt": "das Saatband",
+     "op": "einsäen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "Schritt für Schritt nach den Bildkarten",
+     "erw": "und das Schild mit Pflanze, Datum und Zeichen beschriften"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Vergleich der beiden Kästen",
+     "mass": "in einem Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum Samen mit Abstand in die Erde kommen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Dann hat jedes Radieschen …“",
+     "erw": "mit einer Vorhersage, was in der gestreuten Reihe passiert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Kästen, ein Rätsel",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt zwei Kästen mit Radieschenpflanzen in den Kreis: im einen stehen sie dicht gedrängt, im anderen mit Lücken. Wartet.\nFragt: „Gleiche Samen, gleiche Erde. Was war anders?“\nLässt die Kinder zeigen und vermuten.\nSagt: „Heute säen wir selbst. Jeder Samen soll seinen Platz bekommen.“",
+    "kinder": "Schauen in beide Kästen und zeigen auf die Unterschiede.\nVermuten: „Da sind die ganz eng“, „Jemand hat viele auf einmal hineingeworfen“, „Die hier haben Platz“.\nNennen Ideen, wie man Abstand halten könnte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Balkonkästen mit Radieschen, einer dicht, einer mit 3 cm Abstand"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bilder, falls die Kästen fehlen"
+     }
+    ],
+    "kommentar": "Zwei echte Kästen zeigen das Ergebnis vor dem Säen. So hat das Abstandhalten von Anfang an einen Zweck."
+   },
+   {
+    "phase": "Was sagt die Samentüte?",
+    "min": 5,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar eine Karte mit der Beispieltüte. Fragt: „Wie weit auseinander? Wie tief?“\nLässt die 3 cm mit zwei Fingern zeigen und am Lineal nachmessen.\nErklärt: „3 cm Abstand, 1 cm tief. Das ist ganz flach.“",
+    "kinder": "Suchen die Zahlen auf der Karte: „3 cm Abstand“, „1 cm tief“.\nZeigen die 3 cm mit den Fingern und halten das Lineal daneben.\nSchreiben beide Zahlen oben auf ihr Blatt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Beispieltüte Radieschen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Radieschen-Blatt, Aufgabe 1"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Lineale, 1 bis 2 echte Samentüten"
+     }
+    ],
+    "kommentar": "Die Kinder holen die Regel selbst aus der Tüte und brauchen sie gleich darauf beim Band."
+   },
+   {
+    "phase": "Unser Saatband",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht vor: Drei Blätter Toilettenpapier am Stück auf die Pappe legen, an jedem Strich einen kleinen Kleisterpunkt tupfen, je einen Samen darauf, das Papier längs zuklappen und sacht andrücken.\nVerteilt je Paar Pappe, Papier, Kleister und 9 Samen im Becher.\nGeht herum und fragt: „Liegt wirklich nur ein Samen auf jedem Punkt?“",
+    "kinder": "Ein Kind tupft Kleister, das andere legt mit dem Zahnstocher oder der feuchten Fingerspitze je einen Samen auf.\nTauschen nach vier Punkten.\nKlappen das Band zu und streichen vorsichtig darüber.\nZählen nach: „9 Samen, 9 Punkte.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Pappstreifen mit Strichen, 3 Blatt Toilettenpapier, 1 Klecks Kleister, 9 Samen"
+     }
+    ],
+    "kommentar": "Das Band macht den Abstand sichtbar und zählbar, bevor er in der Erde verschwindet. Die Pappe trägt das weiche Papier bis ins Beet.",
+    "auftrag": [
+     "11 Minuten",
+     "Klebt 9 Samen mit Abstand auf das Band.",
+     "Zu zweit: tupfen und legen, dann tauschen",
+     "Striche auf der Pappe, Schrittkarten",
+     "Fertig, wenn auf jedem Punkt ein Samen klebt und das Band zugeklappt ist.",
+     "Gemeinsam die Samen zählen",
+     "Saatband"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Auf der Pappe sind alle neun Striche schon gezogen. Die Kinder tupfen genau auf die Striche."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Pappe ist leer. Die Kinder messen selbst alle 3 cm einen Strich, den ersten bei 3 cm, den letzten bei 27 cm, und zählen dann, wie viele Samen sie brauchen (9)."
+     }
+    ]
+   },
+   {
+    "phase": "Ab ins Beet",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Geht mit den Kindern zu den zwei vorbereiteten Beeten. Zeigt an der Schnur: Rille 1 cm tief ziehen, Band von der Pappe hineingleiten lassen, mit Erde zudecken, flach andrücken, mit der Brause langsam gießen, Schild stecken. Am Ende Hände waschen.\nTeilt vier Reihenteams mit je drei Paaren ein.\nLässt neben den Bandreihen in jedem Beet eine Reihe mit 27 Samen aus der Hand streuen.",
+    "kinder": "Knien auf dem Weg, niemand tritt ins Beet.\nNacheinander legen die drei Paare eines Teams ihr Band in die Rille, decken zu und drücken an.\nWer wartet, beschriftet das Schild mit Bleistift.\nEin Paar je Beet streut die 27 Samen in die Vergleichsreihe und deckt sie zu.\nGießen gemeinsam, bis die Erde dunkel ist.\nWaschen sich am Eimer die Hände.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Beete mit je 3 Schnüren, 2 Kannen mit Brause, 14 Schilder, 4 Bleistifte, 2 Becher mit je 27 Samen"
+     }
+    ],
+    "kommentar": "Gleich viele Samen in beiden Reihen machen den Vergleich fair: Nur die Verteilung ist anders.",
+    "auftrag": [
+     "15 Minuten",
+     "Sät euer Band ein und beschriftet ein Schild.",
+     "Zu zweit im Reihenteam, nacheinander",
+     "Schnur, Schrittkarten, Lehrkraft",
+     "Fertig, wenn euer Band zugedeckt, gegossen und beschildert ist.",
+     "Schild lesen und Reihe mit dem Finger zeigen",
+     "Saatband ins Beet"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Paar legt, deckt und drückt Schritt für Schritt nach den Bildkarten und malt auf das Schild ein Radieschen. Das Datum ergänzt die Lehrkraft."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Paare schreiben Pflanze, Datum und Zeichen auf ihr Schild. Ein Paar je Beet streut zusätzlich die Vergleichsreihe mit 27 Samen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Platz für jedes Radieschen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Zeigt wieder die zwei Kästen: „Wie werden unsere Reihen aussehen?“\nLässt Aufgabe 2 und 3 bearbeiten und liest ein paar Sätze vor.\nFragt: „Was machen wir in drei Wochen?“\nDaumenprobe: „Ich kann erklären, warum wir Abstand halten.“",
+    "kinder": "Malen ihre Vermutung zur Band-Reihe und zur gestreuten Reihe.\nSchreiben oder sagen: „Dann hat jedes Radieschen Platz und Wasser.“\nSchlagen vor, die Reihen regelmäßig zu gießen und in drei Wochen zu vergleichen.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Radieschen-Blatt, Aufgaben 2 und 3"
+     },
+     {
+      "typ": "frei",
+      "name": "die zwei Kästen"
+     }
+    ],
+    "kommentar": "Die Vermutung wird aufgeschrieben, damit die Kinder in drei Wochen wirklich etwas vergleichen können."
+   }
+  ],
+  "material": "Für 24 Kinder: 2 Balkonkästen mit Radieschen, 2 vorbereitete Beete (je 1 m mal 1 m, locker und glatt, Weg ringsum), 6 Schnüre\n12 Pappstreifen (34 cm lang, 8 cm breit), 36 Blatt unbedrucktes Toilettenpapier (12 Streifen zu 3 Blatt), 1 Tasse Kleister, 12 Becher mit je 9 ungebeizten Radieschensamen, 2 Becher mit je 27 Samen, 30 Zahnstocher\n12 Lineale, 2 Kannen mit Brause, 14 Steckschilder, 4 Bleistifte, Eimer mit Wasser, Handtücher",
+  "notizen": "Plan B\n– Regen oder kein Beet: Bänder in zwei lange Kisten mit Erde säen.\n– Band reißt: Samen einzeln an den Strichen der Pappe entlang in die Rille legen.\n– Garten weit weg: Reflexion am Beet im Stehen führen, die Blätter danach bearbeiten.\nErwartetes Ergebnis\n– Nach etwa einer Woche sind Keimlinge zu sehen. In der gestreuten Reihe gibt es meist Büschel und Lücken. Manche Samen keimen nicht, das ist normal.\nSicherheit\n– Nur ungebeiztes Saatgut. Samen und Kleister nicht in den Mund.\n– Bei Weizenallergie Handschuhe geben oder Kleister aus Kartoffelstärke nehmen.\n– Schnüre gut sichtbar spannen, Hände am Ende waschen.\nPflege\n– Band und Reihe in den ersten zwei Wochen nie austrocknen lassen. Gießdienst festlegen.",
+  "sachanalyse": "Säen mit Abstand\n– Welche Abstände zwischen Reihen und Pflanzen passen, steht auf der Samentüte [[lkb 35]]\n– Ein Saatband legt die Abstände der einzelnen Samen zueinander fest [[lkb 35]]\n– Richtwerte für Radieschen: 10 cm zwischen den Reihen, 3 cm in der Reihe, 1 cm Saattiefe [[lkb 44]]\n– Kleinere Samen sät man besser 1 bis 2 cm tief, damit sie nicht so schnell austrocknen [[lkb 35]]\nIn die Erde bringen\n– Bei der Reihensaat zieht man entlang einer Pflanzschnur eine gerade Rille [[lkb 36]]\n– Kleine Samen kann man dabei direkt aus der Tüte streuen [[lkb 36]]\n– Angegossen wird mit dem Brausekopf, damit die Samen nicht verschwemmt werden [[lkb 35]]\n– Jede Aussaat bekommt ein Schild, damit man sie erkennt, gießt und von Wildkräutern unterscheidet [[lkb 35]]\n– Das Aussaatdatum hilft, den Überblick zu behalten und bei Bedarf neu zu säen [[lkb 35]]\nRadieschen\n– Als kälteunempfindliche Pflanzen können Radieschen schon im März ins Freiland gesät werden [[lkb 35]]\n– Bis zur Ernte vergehen etwa 45 bis 60 Tage, je nach Standort und Klima [[lkb 44]]",
+  "lernvoraussetzungen": "Die Kinder kennen Samen und wissen, dass daraus Pflanzen wachsen. Sie können zu zweit nach gezeigten Schritten arbeiten, Zentimeter am Lineal ablesen und kurze Sätze schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit dem Lineal bis 30 cm messen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "mit kleinen Dingen ruhig arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "wissen, dass Samen Erde und Wasser brauchen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Viele Samen auf einer Stelle bringen viele Radieschen."
+    },
+    {
+     "t": "Samen müssen ganz tief in die Erde."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Pappstreifen mit vorgezeichneten Strichen für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Selbst messen und Samenzahl bestimmen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Abstand, tief und Rille beim Tun sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kisten mit Erde als Ersatz bereithalten",
+     "art": "material"
+    },
+    {
+     "t": "Beete vorher lockern, glatt ziehen und Schnüre spannen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Zwei Balkonkästen mit Radieschen ansäen: einen dick gestreut, einen mit 3 cm Abstand, hell stellen und gießen",
+    "tage": 21
+   },
+   {
+    "t": "Auf einigen Beispielkarten für Basiskinder die zwei Zahlen farbig einkreisen",
+    "tage": 1
+   },
+   {
+    "t": "Ein Probeband in einem Topf säen und prüfen, ob die Samen durch das Papier keimen",
+    "tage": 14
+   },
+   {
+    "t": "Zwei Beete lockern, glatt ziehen und je drei Schnüre im Abstand von 10 cm spannen",
+    "tage": 1
+   },
+   {
+    "t": "12 Pappstreifen mit Strichen bei 3, 6, 9, 12, 15, 18, 21, 24 und 27 cm (6 davon leer lassen für Erweitert), Toilettenpapier abreißen, Samen abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Kleister aus Mehl und etwas Wasser dick anrühren, in Deckel verteilen",
+    "tage": 0
+   },
+   {
+    "t": "Nach etwa drei Wochen mit der Klasse die Reihen vergleichen (Termin eintragen)",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Beispieltüte Radieschen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Radieschen (Beispiel)\nAbstand: 3 cm\nTief: 1 cm",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 4h36v56H14ZM14 14h36'/><circle cx='32' cy='36' r='10'/><path d='M32 26v-6M32 25q-8 -1 -8 -8q8 0 8 8q0 -8 8 -8q0 7 -8 8M32 46v8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schrittkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Rille ziehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 30h22l6 10l6 -10h22'/><path d='M44 6L32 36'/></svg>"
+     },
+     {
+      "v": "2 Band hinein",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 36h56v10H4Z'/><circle cx='14' cy='41' r='2'/><circle cx='26' cy='41' r='2'/><circle cx='38' cy='41' r='2'/><circle cx='50' cy='41' r='2'/><path d='M32 8v20m-6-7l6 7 6-7'/></svg>"
+     },
+     {
+      "v": "3 Zudecken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 44h56'/><path d='M14 32q18-14 36 0'/><path d='M22 14h20v10H22ZM32 24v14'/></svg>"
+     },
+     {
+      "v": "4 Gießen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 18h24v22H18ZM42 24l16-10M18 22q-12 4 0 14'/><path d='M52 24l-2 6M58 22l-1 8M46 28l-3 5M6 56h52'/></svg>"
+     },
+     {
+      "v": "5 Schild",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 8h32v22H16ZM32 30v26M22 16h20M22 23h14'/><path d='M8 56h48'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bilder zum Vergleichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Gedrängt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 58' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M2 44h124'/><circle cx='10' cy='44' r='4'/><path d='M10 40v-8M10 34q-6 -3 -5 -10q7 1 5 10q0 -9 6 -10q1 7 -6 10'/><circle cx='19' cy='44' r='4'/><path d='M19 40v-8M19 34q-6 -3 -5 -10q7 1 5 10q0 -9 6 -10q1 7 -6 10'/><circle cx='28' cy='44' r='4'/><path d='M28 40v-8M28 34q-6 -3 -5 -10q7 1 5 10q0 -9 6 -10q1 7 -6 10'/><circle cx='37' cy='44' r='4'/><path d='M37 40v-8M37 34q-6 -3 -5 -10q7 1 5 10q0 -9 6 -10q1 7 -6 10'/><circle cx='46' cy='44' r='4'/><path d='M46 40v-8M46 34q-6 -3 -5 -10q7 1 5 10q0 -9 6 -10q1 7 -6 10'/><circle cx='76' cy='44' r='4'/><path d='M76 40v-8M76 34q-6 -3 -5 -10q7 1 5 10q0 -9 6 -10q1 7 -6 10'/><circle cx='85' cy='44' r='4'/><path d='M85 40v-8M85 34q-6 -3 -5 -10q7 1 5 10q0 -9 6 -10q1 7 -6 10'/><circle cx='94' cy='44' r='4'/><path d='M94 40v-8M94 34q-6 -3 -5 -10q7 1 5 10q0 -9 6 -10q1 7 -6 10'/></svg>"
+     },
+     {
+      "v": "Mit Platz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 58' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M2 44h124'/><circle cx='18' cy='44' r='7'/><path d='M18 37v-14M18 31q-6 -3 -5 -10q7 1 5 10q0 -9 6 -10q1 7 -6 10'/><circle cx='42' cy='44' r='7'/><path d='M42 37v-14M42 31q-6 -3 -5 -10q7 1 5 10q0 -9 6 -10q1 7 -6 10'/><circle cx='66' cy='44' r='7'/><path d='M66 37v-14M66 31q-6 -3 -5 -10q7 1 5 10q0 -9 6 -10q1 7 -6 10'/><circle cx='90' cy='44' r='7'/><path d='M90 37v-14M90 31q-6 -3 -5 -10q7 1 5 10q0 -9 6 -10q1 7 -6 10'/><circle cx='114' cy='44' r='7'/><path d='M114 37v-14M114 31q-6 -3 -5 -10q7 1 5 10q0 -9 6 -10q1 7 -6 10'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zu nah? Was nun?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Legt 9 Samen in einem Häufchen und 9 mit Abstand auf zwei Blätter. Sagt: „In der gestreuten Reihe stehen bald drei Keimlinge auf einer Stelle. Was können wir tun?“",
+   "kinder": "Schieben die Samen auseinander und überlegen: „Einen stehen lassen“, „Die anderen vorsichtig herausziehen“, „Beim nächsten Mal gleich Abstand lassen“.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 2 weiße Blätter und 18 trockene Erbsen als Ersatzsamen"
+    }
+   ],
+   "kommentar": "Die Kinder denken vom gestreuten Häufchen aus weiter zum Vereinzeln, das in drei Wochen ansteht. Lohnt sich bei Regen oder wenn das Säen schnell ging. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Das Saatband mit Radieschen steht für jede Aussaat in Reihen: Jeder Samen braucht seinen Platz, seine Tiefe, Wasser und ein Schild. Was die Kinder hier mit 3 cm üben, gilt später für Möhren, Salat oder Bohnen mit anderen Zahlen.",
+   "gegenwart": "Viele Samen auf einen Fleck zu streuen liegt nahe, denn es verspricht viel Ernte. Radieschen kennen die Kinder vielleicht als Bund vom Markt. Im Schulgarten sehen sie nach wenigen Tagen selbst, ob ihre Reihe dicht oder locker geraten ist, und ernten noch vor den Sommerferien.",
+   "zukunft": "Abstände aus der Tüte ablesen und Reihen anlegen gehört später zum eigenen Beetplan. Messen in Zentimetern und gleiche Schritte wiederholen sich in Mathe, und der Vergleich zweier Reihen bereitet faire Versuche vor.",
+   "struktur": "Abstand, Tiefe und Wasser hängen zusammen mit dem, was der Keimling braucht. Zu eng nimmt einer dem anderen Platz weg. Zu flach trocknet der Samen aus, zu tief schafft er es schwer. Das Schild hält fest, was man nicht mehr sieht.",
+   "zugang": "Zwei Kästen zeigen das Ergebnis zweier Säweisen, bevor die Kinder selbst säen. Das Band macht den Abstand sichtbar und nachzählbar, und jedes Paar hat mit seinem Stück Band eine eigene Verantwortung im Beet.",
+   "bildung": "Die Kinder erfahren, dass ein Samen ein Lebewesen mit eigenem Bedarf ist und dass Sorgfalt am Anfang über die Ernte mitbestimmt. Sie erleben, dass sie mit wenig Material etwas Lebendiges ins Wachsen bringen können.",
+   "reduktion": "Ausgewählt sind Abstand, Tiefe, Angießen und Schild. Lichtkeimer, Keimbedingungen und Vorziehen bleiben weg. Dass Radieschen 3 cm brauchen, ist ein Richtwert. Die gleiche Samenzahl in beiden Reihen hält den Vergleich einfach und fair.",
+   "lernaufgabe": "„Sät neun Radieschen so, dass jedes seinen Platz hat, und findet heraus, ob es in der gestreuten Reihe anders wird.“ Die Aufgabe verbindet genaues Handwerk mit einer Frage, die erst in drei Wochen beantwortet wird.",
+   "methodik": "Erst die Kästen als Problem, dann die Tüte als Quelle der Regel, dann das Band am Tisch, erst danach das Beet. Am Tisch lässt sich ruhig arbeiten, was draußen im Knien schwer wäre. Die Reihenteams vermeiden Gedränge. Ein Lehrfilm würde das Gefühl für den Abstand nicht ersetzen.",
+   "diff": "Alle kleben ein Band, säen es ein und vermuten das Ergebnis. Basis hat vorgezeichnete Striche und Bildkarten. Erweitert misst selbst, zählt die Samen voraus, und zwei dieser Paare streuen die Vergleichsreihe. Entschieden wird beim Messen: Wer am Lineal nicht bei Null anlegt, bekommt die Pappe mit Strichen.",
+   "schwierig": "Mehrere Samen kleben auf einem Punkt: mit dem Zahnstocher bis auf einen wegnehmen. Das nasse Band reißt: nur mit der Pappe tragen. Kinder treten ins Beet: Weg mit Schnur zeigen und vom Weg aus knien lassen.",
+   "momente": "Bei der Tüte: Findet das Kind die Zahlen und unterscheidet Abstand und Tiefe? Beim Kleben: Legt es von selbst nur einen Samen und gleiche Lücken? Am Ende: Nennt es Platz oder Wasser als Grund für den Abstand?"
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können auf der Samentüte richtig Abstand und Saattiefe der Radieschen ablesen.",
+   "Die Schülerinnen und Schüler können mit Kleister, Toilettenpapier und Pappstreifen genau ein Saatband mit gleichen Abständen herstellen.",
+   "Die Schülerinnen und Schüler können im Beet in der richtigen Reihenfolge sorgsam das Saatband einsäen.",
+   "Die Schülerinnen und Schüler können am Vergleich der beiden Kästen in einem Satz begründen, warum Samen mit Abstand in die Erde kommen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Radieschen-Blatt",
+   "s": {
+    "titel": "Mein Radieschen-Blatt",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Abstand",
+       "[3] cm"
+      ],
+      [
+       "Tiefe",
+       "[1] cm"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 15,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Das sagt die Tüte. Trage die Zahlen ein."
+    },
+    {
+     "anw": "So stelle ich mir die Reihen vor. Male.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 38,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Saatband\nGestreut",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Warum braucht jeder Samen Platz?",
+     "loesung": "Dann hat jedes Radieschen Platz und Wasser.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Nach 3 Wochen: Male, wie die Reihen wirklich aussehen.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 38,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Saatband\nGestreut",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ]
+  }
+ ]
+}

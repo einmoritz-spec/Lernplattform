@@ -1,0 +1,738 @@
+{
+ "thema": "mathe/zahlenraum-million",
+ "titel": "Eine Million Kästchen: Passt sie an unsere Wand?",
+ "kurz": "Die Klasse schätzt, rechnet und baut aus Millimeterpapier ein Bild mit einer Million Kästchen und erlebt das Bündeln bis zur neuen Stelle.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Million durch fortgesetztes Bündeln aufbauen und in der Stellenwerttafel darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "das dezimale Stellenwertsystem verständig nutzen (Bündelungs- und Stellenwertprinzip, Funktion der Null)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute bauen wir ein Bild aus einer Million Kästchen und finden heraus, wie groß es ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Bauen",
+     "mass": "mit einem Grund",
+     "inhalt": "die Größe einer Million Millimeterkästchen",
+     "op": "schätzen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Legen eines Steins zu einem der drei Schilder",
+     "erw": "mit einer Überschlagsrechnung zur Länge einer Reihe von Kästchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem 10-cm-Quadrat",
+     "mass": "durch fortgesetztes Zehnerbündeln",
+     "inhalt": "die Anzahlen 100, 10 000, 100 000 und 1 000 000",
+     "op": "herleiten"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er in Zehntausenderschritten zählt",
+     "erw": "indem er zu jeder Stufe die Malaufgabe mit 10 oder 100 notiert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Wandbild und der Stellenwerttafel",
+     "mass": "mit den Fachwörtern bündeln und Stelle",
+     "inhalt": "den Zusammenhang von Menge und Stellenwert",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er auf der Wand zeigt, was zur Zahl in der Tafel gehört",
+     "erw": "indem er erklärt, warum zehn Hunderttausender eine Million sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Schneiden und Kleben mit der Gruppe",
+     "mass": "sorgfältig und absprachegemäß",
+     "inhalt": "die eigenen Quadrate zum Wandbild",
+     "op": "zusammenfügen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er zusammen mit einem Partnerkind die Kanten aneinander legt",
+     "erw": "indem er die Streifen der Gruppe abzählt und den Stand meldet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wie groß ist eine Million?",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält ein Blatt Millimeterpapier hoch: „Jedes kleine Kästchen ist ein Millimeter lang. Jetzt soll ein Bild mit einer Million solcher Kästchen entstehen.“\nLegt die drei Schilder auf den Boden: Heftblatt, Tafel, Turnhallenboden.\n„Lege deinen Stein zum kleinsten Ort, auf dem das Bild noch Platz hat. Sage einen Grund in einem Satz.“\nZu schnellen Kindern: „Wie lang sind 1 000 Kästchen nebeneinander? Hilft dir das?“\nSammelt ohne Wertung und nennt das Ziel: „Heute bauen wir es und prüfen.“",
+    "kinder": "Schauen auf das Blatt.\nLegen den Stein zu einem Schild und begründen: „Die Kästchen sind winzig, das passt aufs Heft.“ oder „Eine Million ist riesig, das braucht die Turnhalle.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schätzschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Blatt Millimeterpapier"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Steine"
+     }
+    ],
+    "kommentar": "Die Steine halten die eigene Vermutung fest. Das Ergebnis überrascht fast jeden und gibt dem Rechnen einen Anlass."
+   },
+   {
+    "phase": "Von einem Kästchen zum Quadrat",
+    "min": 15,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt Blatt und Millimeterpapier. „Zeigt ein Zentimeterkästchen. Wie viele Millimeterkästchen liegen darin? Rechnet, zählt nicht.“\nLässt umranden: ein Quadrat mit 10 cm Seitenlänge.\n„Wie viele Zentimeterkästchen passen hinein? Und wie viele Millimeterkästchen?“\nFragt dann: „Wie viele solche Quadrate braucht ihr für eine Million?“",
+    "kinder": "Zählen 10 Kästchen in einer Reihe, rechnen 10 · 10 = 100.\nUmranden das Quadrat und rechnen 100 Zentimeterkästchen mal 100 = 10 000.\nVermuten zu zweit: „100 Quadrate, weil 100 · 10 000 = 1 000 000.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 2 Blatt Millimeterpapier, Lineal"
+     }
+    ],
+    "kommentar": "Erst die Rechnung mit 100, dann der Schritt zu 10 000. Die Kinder rechnen die Größe aus, statt die Million nachzuzählen.",
+    "auftrag": [
+     "15 Minuten",
+     "Findet heraus, wie viele Millimeterkästchen in einem 10-cm-Quadrat liegen.",
+     "Allein, dann zu zweit",
+     "Das Zentimeterkästchen als Bündel",
+     "Fertig, wenn die ersten beiden Zeilen der Tabelle ausgefüllt sind.",
+     "Im Gespräch mit Zeigen auf das Quadrat",
+     "Millimeterpapier und Blatt „Vom Kästchen zur Million“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt am Lineal 10 Millimeter in einem Zentimeterkästchen und legt 10 Zentimeterreihen mit dem Finger ab. Die Lehrkraft rechnet 10 · 10 mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Notiert zu jeder Stufe die Malaufgabe und überlegt, warum beim Quadrat mal 100 und bei der Länge mal 10 gerechnet wird."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Zehnersprünge",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft Zahlen: „Zehntausend“ (ein Klatschen), „Hunderttausend“ (ein Sprung), „eine Million“ (Arme hoch).\nSteigert das Tempo und wiederholt „zehn Hunderttausender“.",
+    "kinder": "Bewegen sich passend und rufen die Zahl.",
+    "medien": [],
+    "kommentar": "Die drei Größen werden körperlich unterschieden. Nach dem Sitzen ist vor dem Schneiden Bewegung nötig."
+   },
+   {
+    "phase": "Quadrate schneiden und zu Streifen legen",
+    "min": 26,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Jedes Kind schneidet 4 Quadrate mit 10 cm Seite aus, die Lehrkraft schneidet 4 dazu.\nSagt: „Jede Gruppe legt genau zehn Quadrate zu einem Streifen und klebt ihn auf der Rückseite zusammen.“\nSechs Gruppen ergeben 6 Streifen, die übrigen 40 Quadrate werden auf 4 Streifen verteilt.\nFragt: „Wie viele Kästchen hat ein Streifen?“",
+    "kinder": "Schneiden genau entlang der dicken Linie.\nLegen 10 Quadrate Kante an Kante, kleben mit Klebeband und beschriften den Streifen mit „100 000“.\nZwei schnelle Gruppen legen die vier letzten Streifen aus den Resten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 2 Blatt Millimeterpapier, Schere"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zehntausender legen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Forscherfragen"
+     }
+    ],
+    "kommentar": "Zehn Quadrate werden zu einem neuen Ganzen gebündelt. Die Streifen machen aus 100 Einzelteilen zehn zählbare Einheiten.",
+    "auftrag": [
+     "26 Minuten",
+     "Schneidet Quadrate und baut Streifen aus genau zehn Stück.",
+     "Schneiden allein, Legen in der Gruppe",
+     "Legt erst, dann klebt. Klebeband auf die Rückseite.",
+     "Fertig, wenn euer Streifen 10 Quadrate hat und beschriftet ist.",
+     "Ein anderes Gruppenkind zählt nach.",
+     "Quadrate, Streifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Arbeitet mit den Karten „Zehntausender legen“ und zählt beim Antippen in Zehntausenderschritten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wenn der Streifen fertig ist: die Forscherfragen lösen und die Lösung im Heft mit Rechnung begründen."
+     }
+    ]
+   },
+   {
+    "phase": "Die Wand wächst",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Befestigt zwei Tapetenbahnen nebeneinander als Grundfläche von 1 m mal 1 m.\nLässt die Gruppen nacheinander ihre Streifen aufkleben und die Klasse zählen: „100 000, 200 000 …“\nSchreibt bei jedem Schritt die Zahl in die Stellenwerttafel.\nBeim zehnten Streifen: „Was passiert mit den zehn Hunderttausendern?“",
+    "kinder": "Kleben die Streifen nebeneinander auf und zählen laut mit.\nSehen: Zehn Hunderttausender ergeben 1 000 000, in der Tafel kommt eine Stelle dazu.\nVergleichen mit ihrem Stein: „Es passt an die Wand, kleiner als die Tafel.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schilder für die Stufen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Tapetenbahnen 1,10 m, Klebestifte"
+     }
+    ],
+    "kommentar": "Das Bild macht sichtbar, dass die Million eine Menge ist und keine bloße Folge von Ziffern. Die Tafel wächst gleichzeitig mit."
+   },
+   {
+    "phase": "Raumprobe und Milliarde",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Baut mit 8 Kindern aus Gliedermaßstäben die Kanten eines Würfels von 1 m.\nZeigt einen Tausenderwürfel: „Seine Kante ist 10 cm. Wie viele passen auf den Boden, wie viele in den ganzen Kasten?“\nFragt weiter: „Und wie viele kleine Einerwürfel?“\nÖffnet den Blick: „Eine Milliarde sind tausend Millionen. Wie viele Wände wären das?“",
+    "kinder": "Halten die Kanten.\nRechnen 10 · 10 = 100 Würfel auf dem Boden, 10 Schichten ergeben 1 000 Tausenderwürfel, also 1 000 000 Einerwürfel.\nAntworten: „1 000 Wände.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Gliedermaßstäbe, 1 Tausenderwürfel"
+     }
+    ],
+    "kommentar": "Die Million erscheint einmal als Fläche, einmal als Raum. So wird sie nicht auf das eine Bild festgelegt. Die Milliarde bleibt ein Ausblick, der über das Bauen hinausgeht."
+   },
+   {
+    "phase": "Reflexion: Und dein Stein?",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt auf das Wandbild und die drei Schilder: „Wo lag dein Stein, und was weißt du jetzt?“\nFragt: „Was hat dich überrascht?“\nZeigt auf die Stellenwerttafel: „Warum hat eine Million sieben Ziffern?“",
+    "kinder": "Vergleichen Vermutung und Ergebnis.\nSagen zum Beispiel: „Eine Million passt auf einen Quadratmeter.“ „Zehnmal bündeln macht jedes Mal eine neue Stelle.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Vermutung vom Anfang wird geprüft. Die Frage nach den sieben Ziffern verbindet Bild und Stellenwerttafel."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie lang wäre eine Million?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "„Stellt euch die Millimeterkästchen in einer langen Reihe vor. Wie lang wäre die Reihe?“\nHilft mit: „1 000 Millimeter sind 1 Meter.“",
+   "kinder": "Rechnen: 1 000 000 mm = 1 000 m = 1 km.\nVermuten, welcher bekannte Ort etwa 1 km vom Schulhaus entfernt ist.",
+   "medien": [],
+   "kommentar": "Dieselbe Million als Länge. Lohnt sich, wenn die Wand früh fertig ist, und verknüpft mit den Längeneinheiten."
+  },
+  "material": "60 Blatt Millimeterpapier A4 (druckecht: 10 cm müssen 10 cm sein), 25 Scheren, 6 Rollen Klebeband, 6 Klebestifte\n2 Tapetenbahnen je 1,10 m, 12 Gliedermaßstäbe (auf 1 m Länge geklappt, das sind die Kanten), 1 Tausenderwürfel\n24 Steine, Lineale\nKarten k1, k2, k3 (4 Sätze), k4 (4 Sätze), Tafelbild k5, Blatt b1 je Kind",
+  "notizen": "Plan B\n– Zu wenig Zeit zum Schneiden: die Lehrkraft schneidet am Vortag 40 Quadrate vor.\n– Wandfläche fehlt: die Streifen auf dem Boden im Flur legen.\n– Würfelkanten halten nicht: nur drei Kanten in eine Raumecke legen.\nErwartete Ergebnisse\n– 100, 10 000, 100 000, 1 000 000. Die Wand misst 1 m mal 1 m.\n– 1 000 Tage, knapp 3 Jahre. 1 000 Wände für eine Milliarde, das sind 1 000 Quadratmeter, mehr als zwei Turnhallen von 15 m mal 27 m.\n– Die Reihe von 1 000 000 Millimetern ist 1 km lang.\nSicherheit und Organisation\n– Scheren nur sitzend. Gliedermaßstäbe nicht schwenken. Die unteren Ecken liegen auf dem Boden, die oberen halten die Kinder in Hüfthöhe.",
+  "sachanalyse": "Die Million\n– Eine Million ist tausend mal tausend [[dwmill]]\n– Zehn Hunderttausender sind eine Million [[mrdk 146]]\n– Immer zehn Einheiten werden zur nächstgrößeren getauscht, dabei kommt eine Stelle dazu [[mrdk 146]]\n– Würfel, Stange und Platte setzen sich fort: Zehntausenderstange, Hunderttausenderplatte, Millionenwürfel [[mrdk 146]]\nDarstellen\n– Konkretes Material für große Zahlen ist schwer darzustellen, darum bietet sich die Stellenwerttafel an [[mrdk 146]]\n– Würfelmaterial ist im Zahlenraum bis 1 000 000 schlecht bildlich darstellbar [[pkbormio 1]]\n– Die Stellenwerttafel trennt die Stellenwerte und verdeutlicht die Beziehung zwischen ihnen [[pkbormio 1]]\n– Zuerst muss das Zahlverständnis im kleineren Zahlenraum aufgebaut sein [[pkbormio 1]]\nDarüber hinaus\n– Eine Milliarde sind tausend Millionen [[dwmrd]]\n– Die deutsche Billion ist eine Million Millionen, die amerikanische „billion“ dagegen entspricht der Milliarde [[dwbill]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Stellenwerte bis Zehntausender, rechnen im Kopf mit 10 und 100 und messen mit dem Lineal in Zentimetern und Millimetern.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 100 000 lesen und in die Stellenwerttafel schreiben",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "mit 10 und 100 im Kopf multiplizieren",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit Lineal in Millimetern messen und sauber schneiden",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "in Gruppen Aufgaben aufteilen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Million Kästchen braucht mindestens die Turnhalle."
+    },
+    {
+     "t": "Zehn Hunderttausender sind „zehnhunderttausend“ und noch keine neue Stelle."
+    },
+    {
+     "t": "Ein Quadrat von 10 cm Seite hat 100 Millimeterkästchen statt 10 000."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zehntausender-Karten für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Forscherfragen zu Zeit und Milliarde für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter bündeln, Stelle, Zehntausender, Million an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Millimeterpapier prüfen, ob die Maße stimmen",
+     "art": "material"
+    },
+    {
+     "t": "Wandfläche und Klebeband vorher vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Millimeterpapier besorgen und prüfen, ob zwei Quadrate mit 10 cm Seite auf ein Blatt passen und die Maße stimmen",
+    "tage": 5
+   },
+   {
+    "t": "12 Gliedermaßstäbe und 1 Tausenderwürfel aus der Sammlung holen",
+    "tage": 2
+   },
+   {
+    "t": "Zwei Tapetenbahnen 1,10 m zuschneiden und freie Wandfläche von etwa 1,1 mal 1,1 m festlegen",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, Blatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "4 eigene Quadrate vorschneiden",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schätzschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ein Heftblatt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Tafel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Turnhallenboden",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schilder für die Stufen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "100 Kästchen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "10 000",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "100 000",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1 000 000 Kästchen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zehntausender legen (Basis)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Lege 10 Quadrate in eine Reihe. Tippe jedes an und zähle: 10 000, 20 000, 30 000 …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Klebe sie auf der Rückseite mit Klebeband zusammen. Schreibe auf den Streifen, wie viele Kästchen er hat.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Forscherfragen (Erweitert)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Du malst jeden Tag 1 000 Kästchen aus. Wie viele Tage brauchst du für 1 000 000? Wie viele Jahre sind das ungefähr?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wie viele solche Wände braucht man für eine Milliarde Kästchen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "100 · 100 = 10 000      1 Quadrat\n10 · 10 000 = 100 000      1 Streifen\n10 · 100 000 = 1 000 000      die Wand\n\nImmer zehn gleiche Teile werden zum nächstgrößeren gebündelt.\n\nM 1 | HT 0 | ZT 0 | T 0 | H 0 | Z 0 | E 0"
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Millionenquadrat steht für den Aufbau jeder Stelle: zehn gleiche Einheiten werden zu einer größeren. Wer das am Wandbild erlebt hat, versteht den Aufbau von Zahlwörtern und Ziffern auch oberhalb der Million.",
+   "gegenwart": "Von Millionen hören Viertklässler ständig, etwa bei Einwohnerzahlen, Aufrufen oder Geldbeträgen. „Million“ kennen sie auch als Wort für „sehr viel“. Wie groß die Menge wirklich ist, lässt sich beim bloßen Hören nicht ablesen.",
+   "zukunft": "Stellenwert, Bündeln und Zehnerpotenzen tragen das Rechnen mit großen Zahlen, das Runden und später Dezimalzahlen und Größenumrechnungen. Die Vorstellung der Fläche wird beim Flächeninhalt wieder aufgegriffen.",
+   "struktur": "Drei Beziehungen hängen zusammen: 100 Millimeterkästchen bilden ein Zentimeterkästchen, 100 Zentimeterkästchen ein Quadrat, und je zehn Quadrate oder Streifen eine neue Stufe. So wird aus jeder Stufe das Zehnfache, und die Stellenwerttafel erhält jeweils eine weitere Stelle.",
+   "zugang": "Die Frage, wohin eine Million Kästchen passt, verlangt eine Vermutung, bevor gerechnet wird. Danach entsteht das Bild wirklich und in Lebensgröße vor der Klasse, die Antwort ist zu sehen.",
+   "reduktion": "Bewusst ausgewählt sind nur die Stufen 100, 10 000, 100 000 und 1 000 000. Zehnerpotenzen als Schreibweise, das Lesen beliebiger Zahlen und das Rechnen mit Millionen bleiben weg. Die Milliarde erscheint nur als Ausblick mit der Frage nach den Wänden.",
+   "methodik": "Zuerst wird gerechnet, dann gebaut: So prüft der Bau eine eigene Vorhersage. Würden 100 Quadrate einfach gezählt und geklebt, ginge die Struktur verloren. Darum bündelt jede Gruppe erst zehn Quadrate zum Streifen. Ein fertiges Millionenposter wäre nur anzusehen, nicht nachzubauen.",
+   "diff": "Alle schneiden und bauen am selben Bild. Basis nutzt die Karten zum Zehntausenderzählen und zeigt Stufen an der Wand. Erweitert rechnet die Zeit zum Ausmalen und die Wände für die Milliarde. Die Lehrkraft entscheidet beim Herleiten: Wer 10 · 10 nicht auf Flächen übertragen kann, bekommt die Basiskarten.",
+   "schwierig": "10 cm mal 10 cm werden als 100 Kästchen gelesen: Im Zentimeterkästchen noch einmal die 100 Millimeterkästchen zeigen. Schief geschnittene Quadrate: Kanten an die Tischkante legen und nur Überstände abschneiden. Streifen mit 9 Quadraten: Die Nachbargruppe zählt nach."
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Bauen mit einem Grund die Größe einer Million Millimeterkästchen schätzen.",
+   "Der Schüler kann an einem 10-cm-Quadrat durch fortgesetztes Zehnerbündeln die Anzahlen 100, 10 000, 100 000 und 1 000 000 herleiten.",
+   "Der Schüler kann mit dem Wandbild und der Stellenwerttafel mit den Fachwörtern bündeln und Stelle den Zusammenhang von Menge und Stellenwert erklären.",
+   "Der Schüler kann beim Schneiden und Kleben mit der Gruppe sorgfältig und absprachegemäß die eigenen Quadrate zum Wandbild zusammenfügen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Vom Kästchen zur Million",
+   "s": {
+    "titel": "Vom Kästchen zur Million",
+    "groesse": 14,
+    "klasse": "4",
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Fülle die Tabelle aus. Rechne vom Kleinen zum Großen.",
+     "loesung": "Zentimeterkästchen: 100, einhundert. Quadrat: 10 000, zehntausend. Streifen: 100 000, einhunderttausend. Wand: 1 000 000, eine Million.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das Stück",
+       "Millimeterkästchen",
+       "So heißt die Zahl"
+      ],
+      [
+       "1 Zentimeterkästchen",
+       "",
+       ""
+      ],
+      [
+       "1 Quadrat (10 cm mal 10 cm)",
+       "",
+       ""
+      ],
+      [
+       "1 Streifen (10 Quadrate)",
+       "",
+       ""
+      ],
+      [
+       "Die Wand (10 Streifen)",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 14,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "62,50,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe die vier Zahlen in die Stellenwerttafel.",
+     "loesung": "100: eine 1 bei H. 10 000: eine 1 bei ZT. 100 000: eine 1 bei HT. 1 000 000: eine 1 bei M, sonst Nullen.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "M",
+       "HT",
+       "ZT",
+       "T",
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 7,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Von 10 000 zu 100 000 und von 100 000 zu 1 000 000 kommt jeweils eine Stelle dazu. Warum? Begründe in einem Satz.",
+     "loesung": "Weil immer zehn gleiche Teile zum nächstgrößeren gebündelt werden.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

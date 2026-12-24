@@ -10,10 +10,41 @@
 import { esc, words, toast, fitLine } from '../util.js';
 import { store } from '../store.js';
 import { same, splitBlanks } from '../check.js';
-import { note } from '../mistakes.js';
+import { note, openRule } from '../mistakes.js';
 import { makeCard } from './card.js';
 
 const shuffle = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+
+// ---- Bausteine, die auch die eigenen Trainer (Steigerung, Verben, False Friends, Generator) nutzen
+// Aufgabe holen; findet sich wegen „nicht gleich wiederholen“ nichts mehr, wird die ältere Hälfte vergessen
+export function fresh(st, make){
+  let r = st.recent, t = make(r);
+  while(!t && r.length){ r = r.slice(Math.ceil(r.length / 2)); t = make(r); }
+  st.recent = r;
+  return t;
+}
+// kurze Sperre, damit schnelles Doppeltippen weder Rückmeldung noch Aufgabe überspringt
+export function sperre(){ let bis = 0; return { zu(){ bis = Date.now() + 350; }, ist: () => Date.now() < bis }; }
+export const autoOpen = () => innerWidth > 700;   // am Handy ist die Auswahl anfangs zu
+export const LEER = '<p class="gen-why">Erst Antworten eintragen</p>';
+export const ruleLink = href => `<a href="${href}" class="gen-rule" data-rule="${href.slice(2)}">Regel ansehen</a>`;
+// „Regel ansehen“ öffnet die Erklärung als Fenster über der Übung
+export function ruleClick(e){
+  const a = e.target.closest('[data-rule]');
+  if(a){ e.preventDefault(); openRule(a.dataset.rule); }
+  return !!a;
+}
+export const statsHtml = st => st.all ? `<b>${st.ok}</b> von ${st.all} richtig${st.streak > 1 ? ` · Serie ${st.streak}` : ''}<button type="button" data-reset title="Bilanz zurücksetzen" aria-label="Bilanz zurücksetzen">↺</button>` : '';
+// Lösungssatz: Antworten einsetzen, den Hinweis „(…)“ nach der Lücke weglassen (auch mit Klammer in der Klammer)
+const HINT = /\s*\((?:[^()]|\([^()]*\))*\)/;
+export const solutionHtml = t => `<p class="gen-solution">${splitBlanks(t.sentence).map((p, i) => words(i ? p.replace(HINT, '') : p) + (i < t.blanks.length ? `<b>${esc(t.blanks[i][0])}</b>` : '')).join('')}</p>`;
+// ohne Aufgabe: Meldung zeigen, Knöpfe und alte Rückmeldung weg
+export function emptyState(body){
+  body.querySelector('.ff-task').innerHTML = '<p class="empty">Mit dieser Auswahl gibt es keine Aufgaben.</p>';
+  body.querySelector('.gen-feedback').innerHTML = '';
+  body.querySelector('.gen-badge').textContent = '';
+  body.querySelector('.gen-foot').hidden = true;
+}
 
 export function trainer(def){
   return function(set, ctx){
@@ -21,7 +52,7 @@ export function trainer(def){
     const saved = store.settings()[def.key] || {};
     const k = store.settings().klasse || 0;
     const st = {
-      f: { ...def.defaults(k), ...(saved.f || {}) }, open: saved.open ?? true, q: '',
+      f: { ...def.defaults(k), ...(saved.f || {}) }, open: saved.open ?? autoOpen(), q: '',
       task: saved.task || null, values: saved.values || [], chosen: saved.chosen ?? null, built: saved.built || [], answered: !!saved.answered,
       ok: saved.ok || 0, all: saved.all || 0, streak: saved.streak || 0, recent: saved.recent || []
     };
@@ -32,6 +63,7 @@ export function trainer(def){
       <div class="gen-foot"><button class="btn" data-go>Prüfen</button><button class="btn ghost" data-skip>Überspringen</button></div></div>`;
     const $ = s => card.body.querySelector(s);
     let data = null;
+    const lock = sperre();
 
     // ------------------------------------------------------------ Auswahl
     const chip = (on, attrs, label, title = '') => `<button type="button" class="gf-chip${on ? ' on' : ''}" ${attrs}${title ? ` title="${esc(title)}"` : ''}>${esc(label)}</button>`;
@@ -69,6 +101,13 @@ export function trainer(def){
       if(s) s.addEventListener('input', () => { st.q = s.value; const pos = s.selectionStart; drawFilter(); const n = $('.gf-search'); n.focus(); n.setSelectionRange(pos, pos); });
     }
 
+    // neu zeichnen, aufgeklappte Gruppen bleiben offen
+    function redraw(){
+      const open = [...card.body.querySelectorAll('.gf-pick details[open] summary span')].map(s => s.textContent);
+      drawFilter();
+      card.body.querySelectorAll('.gf-pick details').forEach(d => { if(open.includes(d.querySelector('summary span').textContent)) d.open = true; });
+    }
+
     // ------------------------------------------------------------ Aufgabe
     const isRight = () => {
       const t = st.task;
@@ -103,19 +142,22 @@ export function trainer(def){
       if(A){
         const ok = isRight();
         let sol = '';
-        if(!ok && t.type === 'blanks') sol = `<p class="gen-solution">${splitBlanks(t.sentence).map((p, i) => words(i ? p.replace(/^\s*\([^)]*\)/, '') : p) + (i < t.blanks.length ? `<b>${esc(t.blanks[i][0])}</b>` : '')).join('')}</p>`;
+        if(!ok && t.type === 'blanks') sol = solutionHtml(t);
         if(!ok && t.type === 'type') sol = `<p class="gen-solution"><b>${esc(t.answers[0])}</b></p>`;
         if(!ok && t.type === 'order') sol = `<p class="gen-solution">${words(t.answer + (t.end || ''))}</p>`;
         const rule = def.rule?.(t);
         $('.gen-feedback').innerHTML = `<div class="gen-fb ${ok ? 'good' : 'bad'}"><div class="gen-fb-head">${ok ? 'Richtig!' : 'Nicht ganz – so ist es richtig:'}</div>${sol}
-          ${t.info || rule ? `<div class="gen-why">${t.info ? esc(t.info) : ''}${rule ? `<a href="${rule}" class="gen-rule">Regel ansehen</a>` : ''}</div>` : ''}
+          ${t.info || rule ? `<div class="gen-why">${t.info ? esc(t.info) : ''}${rule ? ruleLink(rule) : ''}</div>` : ''}
           ${t.word ? '<button type="button" class="btn ghost small" data-addw>+ Wortliste</button>' : ''}</div>`;
       } else $('.gen-feedback').innerHTML = '';
     }
-    function stats(){ $('.gen-stats').innerHTML = st.all ? `<b>${st.ok}</b> von ${st.all} richtig${st.streak > 1 ? ` · Serie ${st.streak}` : ''}` : ''; }
+    function stats(){ $('.gen-stats').innerHTML = statsHtml(st); }
     function next(){
-      st.task = def.make(st.f, st.recent, data); st.values = []; st.chosen = null; st.built = []; st.answered = false;
-      if(!st.task){ $('.ff-task').innerHTML = '<p class="empty">Mit dieser Auswahl gibt es keine Aufgaben.</p>'; $('.gen-feedback').innerHTML = ''; return; }
+      if(def.load && !data) return;   // Wörter noch nicht geladen
+      st.task = fresh(st, r => def.make(st.f, r, data)); st.values = []; st.chosen = null; st.built = []; st.answered = false;
+      lock.zu();
+      if(!st.task){ emptyState(card.body); save(); return; }
+      $('.gen-foot').hidden = false;
       if(st.task.type === 'order' && !st.task.shuffled){ const idx = shuffle(st.task.tokens.map((_, i) => i)); st.task.tokens = idx.map(i => st.task.tokens[i]); st.task.shuffled = true; }
       st.recent = [...st.recent, st.task.key || st.task.sentence || st.task.question || st.task.answer].slice(-40);
       save(); drawTask(); stats();
@@ -123,33 +165,42 @@ export function trainer(def){
     }
     function answer(choice){
       const t = st.task;
+      if(!t) return;
       if(t.type === 'mc') st.chosen = choice;
-      else if(t.type === 'order'){ if(!st.built.length) return; }
-      else { st.values = [...card.body.querySelectorAll('.ff-task input')].map(i => i.value); if(st.values.every(v => !v.trim())) return; }
-      st.answered = true;
+      else if(t.type === 'order'){ if(!st.built.length){ $('.gen-feedback').innerHTML = LEER; return; } }
+      else { st.values = [...card.body.querySelectorAll('.ff-task input')].map(i => i.value); if(st.values.every(v => !v.trim())){ $('.gen-feedback').innerHTML = LEER; $('.ff-task input').focus(); return; } }
+      st.answered = true; lock.zu();
       const ok = isRight();
       st.all++; if(ok){ st.ok++; st.streak++; } else st.streak = 0;
       if(t.type === 'mc') note(ctx, 'm', { question: (t.lead ? t.lead + ' ' : '') + t.question, options: t.options, correctIndex: t.correct }, ok);
       if(t.type === 'blanks') note(ctx, 's', { sentence: t.sentence, blanks: t.blanks }, ok);
+      if(t.type === 'type') note(ctx, 's', { sentence: `${t.question} ___`, blanks: [t.answers] }, ok);
+      if(t.type === 'order') note(ctx, 's', { sentence: `${t.tokens.join(' / ')} → ___`, blanks: [[t.answer, ...(t.alts || [])].map(a => a + (t.end || ''))] }, ok);
+      const satz = l => l.join(' ');
+      card.melden.antwort({ ok, q: t.type === 'mc' ? `${t.lead ? t.lead + ' ' : ''}${t.question}` : t.type === 'order' ? t.lead || 'Wörter ordnen' : t.sentence || t.question,
+        e: t.type === 'mc' ? t.options[st.chosen] : t.type === 'order' ? satz(st.built.map(i => t.tokens[i])) : st.values.map(v => v.trim() || '–').join(' / '),
+        r: t.type === 'mc' ? t.options[t.correct] : t.type === 'order' ? t.answer + (t.end || '') : t.type === 'type' ? t.answers[0] : t.blanks.map(b => b[0]).join(' / ') });
       if(st.ok >= 15) card.done();
       card.result(st.ok, st.all, false);
       save(); drawTask(); stats();
       $('[data-go]').focus({ preventScroll: true });
     }
     card.body.addEventListener('click', e => {
+      if(ruleClick(e)) return;
+      if(lock.ist() && e.target.closest('[data-go],[data-skip],[data-opt]')) return;
+      if(e.target.closest('[data-reset]')){ st.ok = st.all = st.streak = 0; save(); stats(); card.clearResult(); return; }
       if(e.target.closest('[data-open]')){ st.open = !st.open; save(); drawFilter(); return; }
       const ga = e.target.closest('[data-gall]');
       if(ga){ e.preventDefault(); const flt = def.filters.find(x => x.id === ga.dataset.fid), g = flt.groups.find(x => x.label === ga.dataset.gall), vals = g.options.map(o => o[0]);
         const cur = st.f[flt.id], allOn = vals.every(v => cur.includes(v));
         let nv = allOn ? cur.filter(v => !vals.includes(v)) : [...new Set([...cur, ...vals])];
-        if(!nv.length) return; st.f[flt.id] = nv; drawFilter(); next(); return; }
+        if(!nv.length){ toast('Mindestens ein Thema muss ausgewählt bleiben'); return; }
+        st.f[flt.id] = nv; redraw(); next(); return; }
       const fb = e.target.closest('[data-f]');
       if(fb){ const flt = def.filters.find(x => x.id === fb.dataset.f), v = fb.dataset.v;
         if(flt.kind === 'one') st.f[flt.id] = v;
         else { const cur = st.f[flt.id]; st.f[flt.id] = cur.includes(v) ? (cur.length > 1 ? cur.filter(x => x !== v) : cur) : [...cur, v]; }
-        const open = [...card.body.querySelectorAll('.gf-pick details[open] summary span')].map(s => s.textContent);
-        drawFilter(); card.body.querySelectorAll('.gf-pick details').forEach(d => { if(open.includes(d.querySelector('summary span').textContent)) d.open = true; });
-        next(); return; }
+        redraw(); next(); return; }
       const o = e.target.closest('[data-opt]'); if(o && !st.answered){ answer(+o.dataset.opt); return; }
       const tk = e.target.closest('[data-tok]'); if(tk && !st.answered){ st.built.push(+tk.dataset.tok); save(); drawTask(); return; }
       const bk = e.target.closest('[data-back]'); if(bk && !st.answered){ st.built.splice(+bk.dataset.back, 1); save(); drawTask(); return; }
@@ -157,9 +208,9 @@ export function trainer(def){
       if(e.target.closest('[data-skip]')){ next(); return; }
       if(e.target.closest('[data-go]')) st.answered ? next() : answer();
     });
-    card.body.addEventListener('input', e => { if(e.target.matches('.ff-task input')){ st.values = [...card.body.querySelectorAll('.ff-task input')].map(i => i.value); save(); } });
+    card.body.addEventListener('input', e => { if(e.target.matches('.ff-task input')){ if(!st.answered) $('.gen-feedback').innerHTML = ''; st.values = [...card.body.querySelectorAll('.ff-task input')].map(i => i.value); save(); } });
     card.body.addEventListener('keydown', e => {
-      if(!e.target.closest('.gen-main') || e.key !== 'Enter') return;
+      if(!e.target.closest('.gen-main') || e.key !== 'Enter' || e.target.closest('button, a')) return;   // Knöpfe und Links reagieren selbst
       e.preventDefault(); e.stopPropagation();
       const inputs = [...card.body.querySelectorAll('.ff-task input')], i = inputs.indexOf(e.target);
       if(!st.answered && i >= 0 && i < inputs.length - 1) inputs[i + 1].focus();

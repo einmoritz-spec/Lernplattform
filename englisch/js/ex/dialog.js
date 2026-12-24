@@ -8,8 +8,10 @@ import { shuffleOptions } from './choice.js';
 const TONES = ['#1b2b4f', '#e8493a', '#17905f', '#b8860b', '#8b3fd1'];
 
 export function dialog(set0, ctx){
-  const set = { ...set0, lines: set0.lines.map(l => l.options ? shuffleOptions(l) : l) };
+  const set = { ...set0, lines: set0.lines };
   const choiceIdx = set.lines.map((l, i) => l.options ? i : -1).filter(i => i >= 0);
+  const said = l => ({ who: l.who === 'you' ? 'You' : l.who, text: l.options ? l.options[l.correctIndex] : l.text });
+  let timer = 0, playing = false;
   const people = [...new Set(set.lines.filter(l => l.who !== 'you').map(l => l.who))];
   const tone = who => TONES[Math.max(0, people.indexOf(who)) % TONES.length];
   let shown, missed, wrong, busy, finished;
@@ -27,9 +29,16 @@ export function dialog(set0, ctx){
     : `<div class="cm"><span class="av" style="--t:${tone(l.who)}" title="${esc(l.who)}">${esc(l.who.charAt(0).toUpperCase())}</span>
         <div class="cb"><small>${esc(l.who)}</small>${words(l.text)}<button class="cs" data-say="${i}" aria-label="Vorlesen">${icon('speaker')}</button></div></div>`;
 
+  // Knopf „Gespräch anhören“ ↔ „Stopp“
+  const playLabel = () => playing ? `${icon('stop')} Stopp` : `${icon('speaker')} Gespräch anhören`;
+  const setPlaying = on => { playing = on; const b = card.body.querySelector('[data-all]'); if(b){ b.innerHTML = playLabel(); b.classList.toggle('on', on); } };
+
   function start(){
+    clearTimeout(timer);
+    if(playing) tts.stop();
+    set.lines = set0.lines.map(l => l.options ? shuffleOptions(l) : l);   // Antworten neu mischen
     shown = 0; missed = new Set(); wrong = {}; busy = false; finished = false;
-    res.textContent = ''; res.className = 'result';
+    res.textContent = ''; res.className = 'result'; card.melden.neu();
     advance(true);
   }
   // bis zur nächsten eigenen Antwort aufdecken
@@ -38,7 +47,7 @@ export function dialog(set0, ctx){
     if(next < 0) next = set.lines.length;
     if(instant || next === shown){ shown = next; draw(); return finish(); }
     busy = true; draw(true);
-    setTimeout(() => { busy = false; shown = next; draw(); finish(); card.body.querySelector('.c-ans')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, 650);
+    timer = setTimeout(() => { busy = false; shown = next; draw(); finish(); card.body.querySelector('.c-ans')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, 650);
   }
   function finish(){
     if(shown < set.lines.length || finished) return;
@@ -59,22 +68,28 @@ export function dialog(set0, ctx){
         `<button class="c-opt${(wrong[shown] || []).includes(k) ? ' bad' : ''}" data-o="${k}" ${(wrong[shown] || []).includes(k) ? 'disabled' : ''}>${words(o)}</button>`).join('')}</div>` : ''}</div>
       <aside class="c-side">${set.situation ? `<div class="c-sit">${esc(set.situation)}</div>` : ''}
         ${choiceIdx.length ? `<div class="c-box"><b>Deine Antworten</b><div class="c-steps">${steps}</div></div>` : ''}
-        <button class="btn ghost c-play" data-all>${icon('speaker')} Gespräch anhören</button></aside>`;
+        <button class="btn ghost c-play${playing ? ' on' : ''}" data-all>${playLabel()}</button></aside>`;
     count.textContent = choiceIdx.length ? `Antwort ${Math.min(done + (cur?.options ? 1 : 0), choiceIdx.length)} von ${choiceIdx.length}` : '';
   }
   card.body.addEventListener('click', e => {
-    if(e.target.closest('[data-all]')){ tts.speak(set.lines.slice(0, shown).map(l => l.options ? l.options[l.correctIndex] : l.text).join(' ')); return; }
-    const s = e.target.closest('[data-say]'); if(s){ const l = set.lines[+s.dataset.say]; tts.speak(l.text); return; }
+    if(e.target.closest('[data-all]')){
+      if(playing) tts.stop();
+      else if(tts.speak(set.lines.slice(0, shown).map(said), 0, () => setPlaying(false))) setPlaying(true);
+      return;
+    }
+    const s = e.target.closest('[data-say]'); if(s){ tts.speak([said(set.lines[+s.dataset.say])]); return; }
     const b = e.target.closest('.c-opt'); if(!b || b.disabled || busy) return;
     const k = +b.dataset.o, l = set.lines[shown];
-    if(k === l.correctIndex){ shown++; advance(false); }
+    if(k === l.correctIndex){
+      card.melden.antwort({ ok: !missed.has(shown), q: set.lines[shown - 1]?.text || set.situation || '', e: l.options[wrong[shown]?.[0]], r: l.options[k] });
+      shown++; advance(false); }
     else {
       missed.add(shown); (wrong[shown] = wrong[shown] || []).push(k);
       b.classList.add('bad', 'shake'); b.disabled = true;
     }
   });
   foot.querySelector('[data-r]').addEventListener('click', start);
-  foot.querySelector('[data-s]').addEventListener('click', () => { shown = set.lines.length; finished = true; draw(); count.textContent = ''; });
+  foot.querySelector('[data-s]').addEventListener('click', () => { clearTimeout(timer); busy = false; shown = set.lines.length; finished = true; draw(); count.textContent = ''; });
   start();
   return card.el;
 }

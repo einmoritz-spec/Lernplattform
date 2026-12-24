@@ -6,6 +6,8 @@ import { load, href } from '../data.js';
 import { store } from '../store.js';
 import { pageHead, setTotals, sidebarFor } from './common.js';
 import { attachCheck } from '../write/panel.js';
+import { notebook } from '../write/notebook.js';
+import { meldeText } from '../melden.js';
 
 let HILFEN = null;
 const hilfen = async () => HILFEN || (HILFEN = await load('schreiben/schreibhilfen.json'));
@@ -36,18 +38,19 @@ function helpHtml(sets, H, open){
     `<div class="wt-hgroup"><small>${esc(s.title)}</small><div>${s.items.map(x => `<button type="button" class="chip-btn" data-ins="${esc(x)}">${esc(x)}</button>`).join('')}</div></div>`).join('')}</details>`;
 }
 function insertAt(ta, phrase){
-  const p = phrase.replace(/\s*…$/, ' ').replace(/…/g, '');
+  // „…“ mitten in der Wendung: dort steht danach die Schreibmarke
+  const open = phrase.replace(/\s*…$/, ' '), gap = open.indexOf('…'), p = open.replace(/…/g, '');
   const s = ta.selectionStart ?? ta.value.length, e = ta.selectionEnd ?? s, before = ta.value.slice(0, s);
   const pre = before && !/[\s(]$/.test(before) ? ' ' : '';
   ta.value = before + pre + p + ta.value.slice(e);
-  const pos = (before + pre + p).length;
+  const pos = (before + pre).length + (gap >= 0 ? gap : p.length);
   ta.focus(); ta.setSelectionRange(pos, pos);
   ta.dispatchEvent(new Event('input', { bubbles: true }));
 }
 
 // ---------- eine Aufgabe
 function itemCard(entry, data, it, i, H, ids){
-  const key = `${entry.key}/${i}`, id = ids[i];
+  const key = it.key || `${entry.key}/${i}`, id = ids[i];
   const checks = it.checks || [];
   const card = el(`<section class="card wt-item" id="a${i + 1}">
     <div class="ex-head"><h3>${data.items.length > 1 ? `${i + 1}. ` : ''}${esc(it.title || data.itemTitle || 'Aufgabe')}</h3><span class="score"></span></div>
@@ -67,13 +70,13 @@ function itemCard(entry, data, it, i, H, ids){
   if(store.isDone(id)) done();
   live();
   ta.addEventListener('input', () => { store.setDraft(key, ta.value); live(); });
-  attachCheck(ta, { id: key, draft: key, title: `${data.title} – ${i + 1}`, task: [it.prompt, it.given].filter(Boolean).join(' – '), href: href(entry) }, {
+  attachCheck(ta, { id: key, draft: key, title: `${data.title} – ${i + 1}`, task: [it.task || it.prompt, it.given].filter(Boolean).join(' – '), href: href(entry) }, {
     after: lis.length ? card.querySelector('.wt-checks') : ta,
     onCheck(found){
       live();
       const allOk = checks.every(c => testCheck(c, ta.value));
       const errs = found.filter(f => !f.done && (f.cat === 'grammatik' || f.cat === 'rechtschreibung')).length;
-      if(allOk && !errs && wc(ta.value) >= 3){ if(!store.isDone(id)) toast('Stark – Aufgabe geschafft!'); store.markDone(id); done(); }
+      if(allOk && !errs && wc(ta.value) >= 3){ if(!store.isDone(id)){ toast('Stark – Aufgabe geschafft!'); meldeText(entry); } store.markDone(id); done(); }
       else if(!allOk) toast('Schau noch auf die Punkte in der Liste.');
     }
   });
@@ -99,13 +102,20 @@ export async function writingView(entry, main){
     setTotals(entry.key, ids);
     // Frage des Tages als Überschrift, rechts daneben „andere Frage“
     const make = () => {
-      const off = +(sessionStorage.getItem('lae.impuls') || 0), it = items[(day + off) % items.length];
-      const card = itemCard(entry, { ...data, items: [it] }, { ...it, title: it.prompt, prompt: null }, 0, H, ids);
+      const off = +(sessionStorage.getItem('lae.impuls') || 0), n = (day + off) % items.length, it = items[n];
+      // eigener Schlüssel je Tag und Frage – sonst stünde der alte Text unter der neuen Frage
+      const card = itemCard(entry, { ...data, items: [it] }, { ...it, key: `${entry.key}/d${day}-${n}`, task: it.prompt, title: it.prompt, prompt: null }, 0, H, ids);
       card.classList.add('wt-daycard');
       card.querySelector('.ex-head').insertAdjacentHTML('beforeend', `<button type="button" class="icon-btn plain wt-other" data-other data-tip="Andere Frage" aria-label="Andere Frage">${icon('reset')}</button>`);
       card.querySelector('[data-other]').addEventListener('click', () => { sessionStorage.setItem('lae.impuls', off + 1); card.replaceWith(make()); });
       return card;
     };
+    // früher lagen alle Tage unter einem Schlüssel: diesen Text einmalig ins Schreibheft legen
+    const oldKey = `${entry.key}/0`, old = store.draft(oldKey);
+    if(old && !notebook.get(oldKey)){
+      notebook.upsert({ id: oldKey, title: data.title, href: href(entry) }, old);
+      if(notebook.get(oldKey)) store.setDraft(oldKey, '');
+    }
     main.append(make());
     return;
   }
@@ -163,7 +173,7 @@ function stepsView(entry, main, data, H){
     onCheck(found){
       const allOk = data.checks.every(c => testCheck(c, text.value));
       const errs = found.filter(f => !f.done && (f.cat === 'grammatik' || f.cat === 'rechtschreibung')).length;
-      if(allOk && errs <= 1){ if(!store.isDone(id)) toast('Text geschafft – super!'); store.markDone(id); }
+      if(allOk && errs <= 1){ if(!store.isDone(id)){ toast('Text geschafft – super!'); meldeText(entry); } store.markDone(id); }
       else if(!allOk) toast('Schau noch auf die Punkte in der Liste.');
     }
   });

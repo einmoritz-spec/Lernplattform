@@ -3,13 +3,14 @@ import { el, esc, icon } from '../util.js';
 import { store } from '../store.js';
 import { ruleHint } from '../mistakes.js';
 import { entryByKey } from '../data.js';
+import { meldeKarte } from '../melden.js';
 
 export function makeCard({ id, title, check, solve, reset, anchor, rule }){
   const foot = check ? `
     <div class="ex-foot">
       <button class="btn" data-a="check">${icon('check')} Prüfen</button>
       ${solve ? '<button class="btn ghost" data-a="solve">Lösung</button>' : ''}
-      ${reset ? `<button class="btn ghost icon-only" data-a="reset" data-tip="Neue Aufgaben" aria-label="Neue Aufgaben">${icon('reset')}</button>` : ''}
+      ${reset ? `<button class="btn ghost icon-only" data-a="reset" data-tip="Zurücksetzen" aria-label="Zurücksetzen">${icon('reset')}</button>` : ''}
       <span class="result"></span>
     </div>` : '';
   const card = el(`<section class="card ex" ${anchor ? `id="${anchor}"` : ''}>
@@ -22,6 +23,7 @@ export function makeCard({ id, title, check, solve, reset, anchor, rule }){
   const hint = rule && check ? ruleHint(rule) : null;
   if(hint){ const f = card.querySelector('.ex-foot'); f ? f.before(hint) : card.append(hint); }
 
+  const melden = meldeKarte(id);   // für „Mit Lehrer verbinden“
   const markBtn = card.querySelector('[data-mark]');
   const showScore = () => {
     const r = store.result(id) || {}, done = !!id && store.isDone(id);
@@ -42,37 +44,78 @@ export function makeCard({ id, title, check, solve, reset, anchor, rule }){
     showScore();
   });
 
+  // Lösung angesehen → Ergebnis wird gezeigt, aber bis zum Zurücksetzen nicht gewertet.
+  // Der Merker steht als Klasse am Ergebnisfeld, damit ihn der Tagesmix beim Neuladen mitspeichert.
+  const gesehen = () => !!resultEl?.classList.contains('seen');
+  const zeige = (text, art) => { if(!resultEl) return; resultEl.textContent = text;
+    resultEl.className = 'result' + (art ? ' ' + art : '') + (gesehen() ? ' seen' : ''); };
+  // noch gar nichts eingegeben bzw. angetippt? Karten ohne Eingaben (Reihenfolge) sind nie leer.
+  const leer = () => {
+    const felder = [...body.querySelectorAll('input:not([type=checkbox]):not([type=radio]), textarea.blank, select')];
+    if(!felder.length && !body.querySelector('.opt, .sp, .order, .sort-cat')) return false;
+    return !felder.some(f => f.value.trim()) && !body.querySelector('.opt.sel, .sp.sel, .order-answer .tok, .sort-cat .tok');
+  };
+
   const api = {
     el: card, body,
+    get revealed(){ return gesehen(); },
     result(correct, total, save = true){
-      if(resultEl){
-        resultEl.textContent = `${correct} / ${total} richtig`;
-        const q = total ? correct / total : 0;
-        resultEl.className = 'result ' + (q === 1 ? 'good' : q >= .6 ? 'mid' : 'low');
-      }
-      if(save && id){ store.save(id, correct, total); showScore(); }
+      const q = total ? correct / total : 0;
+      zeige(`${correct} / ${total} richtig${gesehen() ? ' · nicht gewertet' : ''}`, q === 1 ? 'good' : q >= .6 ? 'mid' : 'low');
+      if(save && id && !gesehen()){ store.save(id, correct, total); showScore(); }
     },
-    clearResult(){ if(resultEl){ resultEl.textContent = ''; resultEl.className = 'result'; } },
-    done(){ if(id){ store.markDone(id); showScore(); } }
+    clearResult(){ zeige('', ''); },
+    done(){ if(id){ store.markDone(id); showScore(); } },
+    melden
   };
 
   card.addEventListener('click', e => {
     const b = e.target.closest('[data-a]');
     if(!b || !card.contains(b)) return;
-    if(b.dataset.a === 'check' && check){ const r = check(); if(r){ api.result(r.correct, r.total); if(hint) hint.hidden = r.correct === r.total; } }
-    if(b.dataset.a === 'solve' && solve) solve();
-    if(b.dataset.a === 'reset' && reset){ reset(); api.clearResult(); if(hint) hint.hidden = true; }
+    if(b.dataset.a === 'check' && check){
+      if(leer()) zeige('Erst Antworten eintragen', 'mid');
+      else { const r = check(); if(r){ if(!gesehen()) melden.geprueft(r); api.result(r.correct, r.total); if(hint) hint.hidden = r.correct === r.total; } }
+    }
+    if(b.dataset.a === 'solve' && solve){ if(!gesehen()) melden.loesung(); solve(); resultEl?.classList.add('seen'); }
+    if(b.dataset.a === 'reset' && reset){ reset(); melden.neu(); resultEl?.classList.remove('seen'); api.clearResult(); if(hint) hint.hidden = true; }
   });
+  // Antwort geändert → alte Farben und das alte Ergebnis passen nicht mehr
+  const geaendert = e => {
+    if(!check) return;
+    const t = e.target;
+    if(e.type === 'input'){
+      if(!t.matches('input, textarea.blank')) return;
+      t.classList.remove('ok', 'bad'); t.closest('.free')?.classList.remove('ok', 'bad');
+    }
+    api.clearResult();
+  };
+  card.addEventListener('input', geaendert);
+  card.addEventListener('antwort', geaendert);
+  // Trainer: drei Antworten wie bei Multiple Choice nebeneinander oder untereinander
+  new MutationObserver(() => body.querySelectorAll('.ff-opts:not(.n3)').forEach(o => {
+    if(o.children.length === 3) dreier(o, [...o.children].map(x => x.textContent));
+  })).observe(body, { childList: true, subtree: true });
   // Enter springt zur nächsten Lücke, in der letzten wird geprüft
   card.addEventListener('keydown', e => {
-    if(e.key !== 'Enter' || !e.target.matches('input.blank')) return;
+    if(e.key !== 'Enter' || e.shiftKey || e.isComposing || !e.target.matches('input.blank, textarea.blank')) return;
     e.preventDefault();
-    const inputs = [...card.querySelectorAll('input.blank')];
+    const inputs = [...card.querySelectorAll('input.blank, textarea.blank')];
     const i = inputs.indexOf(e.target);
-    if(i < inputs.length - 1) inputs[i + 1].focus();
-    else card.querySelector('[data-a="check"]')?.click();
+    if(i < inputs.length - 1) return inputs[i + 1].focus();
+    const btn = card.querySelector('[data-a="check"]');
+    if(!btn) return;
+    // Handy/Tablet: Tastatur schließen, damit Ergebnis und Knöpfe zu sehen sind
+    if(matchMedia('(pointer: coarse)').matches) e.target.blur();
+    btn.click();
+    card.querySelector('.ex-foot').scrollIntoView({ block: 'nearest' });
   });
   return api;
+}
+
+// Genau drei Antworten: CSS stellt sie nebeneinander, wenn die längste (--l Zeichen) Platz hat, sonst untereinander
+export function dreier(box, texte){
+  box.classList.add('n3');
+  box.style.setProperty('--l', Math.max(...texte.map(t => String(t).length)));
 }
 
 // Breite eines Eingabefelds: gleich für alle Lücken eines Sets (verrät nichts), wächst beim Tippen mit

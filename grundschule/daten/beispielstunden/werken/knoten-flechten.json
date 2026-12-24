@@ -584,7 +584,8 @@
      "align": "mitte",
      "rahmen": false,
      "unter": "Zeichnung: Stilfehler, Wikimedia Commons, CC BY-SA 3.0",
-     "typ": "bild"
+     "typ": "bild",
+     "herkunftAus": true
     },
     {
      "titel": "Schritt für Schritt",
@@ -600,7 +601,8 @@
      "align": "mitte",
      "rahmen": false,
      "unter": "Überhandknoten (Zeichnung: Buz11, Wikimedia Commons, CC BY-SA 4.0, bearbeitet)",
-     "typ": "bild"
+     "typ": "bild",
+     "herkunftAus": true
     }
    ]
   },
