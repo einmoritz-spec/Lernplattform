@@ -638,7 +638,7 @@
    "s": {
     "titel": "Unser Waagen-Forscherblatt",
     "groesse": 15,
-    "lin": "k7",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -653,33 +653,33 @@
      "zellen": [
       [
        "Gegenstand",
-       "Ich schätze",
-       "Gewogen",
-       "Unterschied"
+       "Ich schätze (g)",
+       "Gewogen (g)",
+       "Unterschied (g)"
       ],
       [
        "Mathebuch",
-       "g",
-       "g",
-       "g"
+       "",
+       "",
+       ""
       ],
       [
        "Apfel",
-       "g",
-       "g",
-       "g"
+       "",
+       "",
+       ""
       ],
       [
        "Trinkflasche",
-       "g",
-       "g",
-       "g"
+       "",
+       "",
+       ""
       ],
       [
        "Federmäppchen",
-       "g",
-       "g",
-       "g"
+       "",
+       "",
+       ""
       ]
      ],
      "zl": 5,
@@ -778,10 +778,10 @@
     },
     {
      "anw": "Muss das Große immer schwerer sein? Erkläre mit einem Paar.",
-     "loesung": "Nein. Die leere Flasche ist größer als der Apfel, aber der Apfel ist schwerer.",
+     "loesung": "Nein. Der Apfel ist kleiner, aber schwerer als die Flasche.",
      "niveau": 3,
-     "z": 3,
-     "lin": "",
+     "z": 1,
+     "lin": "3",
      "typ": "aufgabe"
     }
    ]
@@ -792,7 +792,7 @@
    "s": {
     "titel": "Gramm und Kilogramm",
     "groesse": 15,
-    "lin": "k7",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -918,15 +918,15 @@
      "loesung": "250 g, 1 kg 50 g, 1500 g, 2 kg",
      "niveau": 2,
      "z": 2,
-     "lin": "",
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Ein leerer Rucksack wiegt 650 g. Hinein kommt ein Buch mit 400 g. Ist der Rucksack jetzt schwerer als 1 kg? Rechne und erkläre.",
      "loesung": "650 g + 400 g = 1050 g. 1 kg sind 1000 g. 1050 g sind mehr, der Rucksack ist schwerer als 1 kg.",
      "niveau": 3,
-     "z": 3,
-     "lin": "",
+     "z": 5,
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]

@@ -589,7 +589,7 @@
     "titel": "Museumsführer: Warum so eilig?",
     "klasse": "4",
     "lin": "4",
-    "groesse": 13
+    "groesse": 14
    },
    "bs": [
     {
@@ -630,7 +630,7 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 16,
+     "zh": 12,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -658,7 +658,7 @@
      "anw": "Was könnte ein sehr milder Winter ändern? Begründe.",
      "loesung": "Die ersten Frühblüher könnten schon im Januar blühen, weil Wärme und Sonne früher kommen.",
      "niveau": 2,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },

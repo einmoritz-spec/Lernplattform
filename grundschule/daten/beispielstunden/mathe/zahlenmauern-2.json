@@ -564,7 +564,7 @@
    "s": {
     "titel": "Wer stört im Päckchen?",
     "groesse": 15,
-    "lin": "k7",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -605,7 +605,7 @@
      "zl": 6,
      "sp": 2,
      "kopf": true,
-     "zh": 13,
+     "zh": 11,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
@@ -624,8 +624,8 @@
      "anw": "Störenfried Nummer … So passt er:",
      "loesung": "Beispiel: Nummer 4. So passt er: 53 + 14 = 67",
      "niveau": 0,
-     "z": 2,
-     "lin": "",
+     "z": 3,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -645,7 +645,7 @@
      "loesung": "Beispiel: Nummer 4, erste Zahl immer 10 mehr",
      "niveau": 0,
      "z": 2,
-     "lin": "",
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]

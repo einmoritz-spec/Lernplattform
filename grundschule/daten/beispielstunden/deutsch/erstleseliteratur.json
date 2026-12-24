@@ -715,8 +715,8 @@
      "bf": 0.1
     },
     {
-     "anw": "Male an: Nein, nein, nein.",
-     "loesung": "Nein, nein, nein.",
+     "anw": "Male „Nein, nein, nein“ gelb an.",
+     "loesung": "Gelb wird jede Zeile „Nein, nein, nein.“",
      "niveau": 1,
      "z": 0,
      "lin": "",
@@ -729,7 +729,7 @@
    "name": "Wo ist Mimi? (ganzer Text)",
    "s": {
     "titel": "Mein Lesebuch",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
@@ -753,7 +753,7 @@
      "bf": 0.35
     },
     {
-     "anw": "Unterstreiche, was wieder kommt.",
+     "anw": "Unterstreiche, was wiederkommt.",
      "loesung": "„Ist Mimi …?“ und „Nein, nein, nein.“",
      "niveau": 2,
      "z": 0,
@@ -764,7 +764,7 @@
      "anw": "Schreibe eine neue Frage. Im Bett? Im Korb?",
      "loesung": "Ist Mimi im Korb?",
      "niveau": 3,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }

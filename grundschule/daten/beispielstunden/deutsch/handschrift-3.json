@@ -486,7 +486,7 @@
    },
    "bs": [
     {
-     "anw": "Zuerst krumm sitzen: Schreibe: Im Winter schlafen Igel.",
+     "anw": "Setze dich krumm hin. Schreibe: Im Winter schlafen Igel.",
      "loesung": "Im Winter schlafen Igel.",
      "niveau": 0,
      "z": 1,
@@ -534,7 +534,7 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "zh": 11,
+     "zh": 15,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

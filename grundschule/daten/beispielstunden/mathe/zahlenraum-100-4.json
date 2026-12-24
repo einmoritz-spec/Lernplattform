@@ -558,7 +558,7 @@
    "s": {
     "titel": "Tafel-Forscher",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -567,7 +567,7 @@
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": "4",
+     "lin": "",
      "typ": "aufgabe"
     },
     {
@@ -611,7 +611,7 @@
      "zl": 5,
      "sp": 5,
      "kopf": true,
-     "zh": 10,
+     "zh": 11,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -622,16 +622,16 @@
      "anw": "In welcher Tafel bleibt die Einerziffer beim Schritt nach unten gleich? Begründe mit der Reihenlänge.",
      "loesung": "In der Zehnertafel. Nach unten geht man eine Reihe weiter, das sind 10. Plus 10 ändert nur die Zehner.",
      "niveau": 0,
-     "z": 3,
-     "lin": "4",
+     "z": 2,
+     "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Dein Rätsel: Schreib eine Zahl oben in das mittlere Feld, darunter die Zahl, die in deiner Tafel darunter steht. Nimm keine Zahl vom Rand.",
+     "anw": "Dein Rätsel: Wähle eine Zahl, die nicht am Rand steht. Schreibe sie oben in das mittlere Feld. Darunter kommt die Zahl, die in deiner Tafel unter ihr steht.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": "4",
+     "lin": "",
      "typ": "aufgabe"
     },
     {
@@ -655,7 +655,7 @@
      "zl": 3,
      "sp": 3,
      "kopf": false,
-     "zh": 13,
+     "zh": 11,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -666,8 +666,8 @@
      "anw": "Für Profis: Denk dir eine Tafel, in der schräg rechts unten immer plus 8 ist. Wie lang ist die Reihe? Begründe.",
      "loesung": "Die Reihe hat 7 Zahlen. Nach unten sind es 7, nach rechts noch 1.",
      "niveau": 3,
-     "z": 3,
-     "lin": "4",
+     "z": 2,
+     "lin": "",
      "typ": "aufgabe"
     }
    ]

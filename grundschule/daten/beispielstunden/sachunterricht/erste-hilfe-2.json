@@ -527,7 +527,7 @@
    "name": "Profikarten",
    "s": {
     "titel": "Profikarten und Fallkarten",
-    "groesse": 13,
+    "groesse": 14,
     "klasse": "4",
     "lin": "4"
    },
@@ -554,13 +554,6 @@
      "typ": "kasten"
     },
     {
-     "titel": "Profi Seitenlage",
-     "text": "**Nur wenn die Person nicht antwortet, aber normal atmet.** Rufe: Hilfe! Ein Kind holt Erwachsene und ruft 112.\n1. Knie dich neben die Person.\n2. Lege den Arm auf deiner Seite angewinkelt nach oben, Handfläche nach oben.\n3. Nimm ihre andere Hand. Lege den Handrücken an ihre Wange auf deiner Seite und halte ihn fest.\n4. Fasse das Bein auf der anderen Seite am Knie und stelle es auf.\n5. Ziehe am Knie die Person zu dir herüber.\n6. Lege das obere Bein angewinkelt vor den Körper.\n7. Kopf sanft nach hinten, Mund leicht öffnen und nach unten.\n8. Zudecken und immer auf die Atmung achten.\n**Prüft:** Liegt die Person stabil auf der Seite? Ist der Mund offen und unten? Zugedeckt und beobachtet?",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
      "titel": "Fall 1",
      "text": "Tarek stößt mit der Stirn an die Tischkante. Er weint und redet mit dir.",
      "stil": "strich",
@@ -571,6 +564,16 @@
      "titel": "Fall 2",
      "text": "Mila hat ein heißes Blech angefasst. Eine Fingerspitze ist rot.",
      "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "titel": "Profi Seitenlage",
+     "text": "**Nur wenn die Person nicht antwortet, aber normal atmet.** Rufe: Hilfe! Ein Kind holt Erwachsene und ruft 112.\n1. Knie dich neben die Person.\n2. Lege den Arm auf deiner Seite angewinkelt nach oben, Handfläche nach oben.\n3. Nimm ihre andere Hand. Lege den Handrücken an ihre Wange auf deiner Seite und halte ihn fest.\n4. Fasse das Bein auf der anderen Seite am Knie und stelle es auf.\n5. Ziehe am Knie die Person zu dir herüber.\n6. Lege das obere Bein angewinkelt vor den Körper.\n7. Kopf sanft nach hinten, Mund leicht öffnen und nach unten.\n8. Zudecken und immer auf die Atmung achten.\n**Prüft:** Liegt die Person stabil auf der Seite? Ist der Mund offen und unten? Zugedeckt und beobachtet?",
+     "stil": "rahmen",
      "align": "links",
      "typ": "kasten"
     },
@@ -646,7 +649,7 @@
      "anw": "Diese Hilfe kann ich vormachen:",
      "loesung": "Beispiel: Ich kann eine Beule kühlen.",
      "niveau": 0,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -654,7 +657,7 @@
      "anw": "Einen Erwachsenen hole ich, weil …",
      "loesung": "Beispiel: … ich nicht alles allein entscheiden muss und Hilfe gebraucht wird.",
      "niveau": 0,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -662,7 +665,7 @@
      "anw": "Für Schnelle: Warum kühlt man eine große Verbrennung nicht?",
      "loesung": "Weil der Körper dabei auskühlen kann.",
      "niveau": 3,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

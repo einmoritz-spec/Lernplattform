@@ -561,8 +561,8 @@
    "name": "Untersuchungsbänder",
    "s": {
     "titel": "Untersuchungsbänder",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 14,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -576,7 +576,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 770 84' width='770' height='84'><text x='14' y='52' font-family='Arial' font-size='30' font-weight='bold'>A</text><path stroke='%23222' stroke-width='2' d='M44 2h722M44 82h722'/><path stroke='%23bbb' stroke-dasharray='4 4' d='M44 42h722'/><path fill='%23444' d='M72 10h5v64h-5zM75 10 117 23 75 36zM162 10h5v64h-5zM165 10 207 23 165 36zM252 10h5v64h-5zM255 10 297 23 255 36zM342 10h5v64h-5zM345 10 387 23 345 36zM432 10h5v64h-5zM435 10 477 23 435 36zM522 10h5v64h-5zM525 10 567 23 525 36zM612 10h5v64h-5zM615 10 657 23 615 36zM702 10h5v64h-5zM705 10 747 23 705 36z'/></svg>",
      "ratio": 0.10909090909090909,
-     "breite": 100,
+     "breite": 78,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -585,7 +585,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 770 84' width='770' height='84'><text x='14' y='52' font-family='Arial' font-size='30' font-weight='bold'>B</text><path stroke='%23222' stroke-width='2' d='M44 2h722M44 82h722'/><path stroke='%23bbb' stroke-dasharray='4 4' d='M44 42h722'/><path fill='%23444' d='M73 10h5v64h-5zM75 10 117 23 75 36zM193 10h5v64h-5zM195 36 153 23 195 10zM253 10h5v64h-5zM255 10 297 23 255 36zM373 10h5v64h-5zM375 36 333 23 375 10zM433 10h5v64h-5zM435 10 477 23 435 36zM553 10h5v64h-5zM555 36 513 23 555 10zM613 10h5v64h-5zM615 10 657 23 615 36zM733 10h5v64h-5zM735 36 693 23 735 10z'/></svg>",
      "ratio": 0.10909090909090909,
-     "breite": 100,
+     "breite": 78,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -594,7 +594,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 770 84' width='770' height='84'><text x='14' y='52' font-family='Arial' font-size='30' font-weight='bold'>C</text><path stroke='%23222' stroke-width='2' d='M44 2h722M44 82h722'/><path stroke='%23bbb' stroke-dasharray='4 4' d='M44 42h722'/><path fill='%23444' d='M86 56h8v22h-8zM90 8 113 58 67 58zM176 56h8v22h-8zM180 8 203 58 157 58zM266 56h8v22h-8zM270 8 293 58 247 58zM356 56h8v22h-8zM360 8 383 58 337 58zM446 56h8v22h-8zM450 8 473 58 427 58zM536 56h8v22h-8zM540 8 563 58 517 58zM626 56h8v22h-8zM630 8 653 58 607 58zM716 56h8v22h-8zM720 8 743 58 697 58z'/></svg>",
      "ratio": 0.10909090909090909,
-     "breite": 100,
+     "breite": 78,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -603,7 +603,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 770 84' width='770' height='84'><text x='14' y='52' font-family='Arial' font-size='30' font-weight='bold'>D</text><path stroke='%23222' stroke-width='2' d='M44 2h722M44 82h722'/><path stroke='%23bbb' stroke-dasharray='4 4' d='M44 42h722'/><path fill='%23444' d='M115 34 67 34 67 8zM67 76 67 50 115 50zM205 34 157 34 157 8zM157 76 157 50 205 50zM295 34 247 34 247 8zM247 76 247 50 295 50zM385 34 337 34 337 8zM337 76 337 50 385 50zM475 34 427 34 427 8zM427 76 427 50 475 50zM565 34 517 34 517 8zM517 76 517 50 565 50zM655 34 607 34 607 8zM607 76 607 50 655 50zM745 34 697 34 697 8zM697 76 697 50 745 50z'/></svg>",
      "ratio": 0.10909090909090909,
-     "breite": 100,
+     "breite": 78,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -612,7 +612,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 770 84' width='770' height='84'><text x='14' y='52' font-family='Arial' font-size='30' font-weight='bold'>E</text><path stroke='%23222' stroke-width='2' d='M44 2h722M44 82h722'/><path stroke='%23bbb' stroke-dasharray='4 4' d='M44 42h722'/><path fill='%23444' d='M115 34 67 34 67 8zM67 76 67 50 115 50zM203 8 203 34 155 34zM155 50 203 50 203 76zM295 34 247 34 247 8zM247 76 247 50 295 50zM383 8 383 34 335 34zM335 50 383 50 383 76zM475 34 427 34 427 8zM427 76 427 50 475 50zM563 8 563 34 515 34zM515 50 563 50 563 76zM655 34 607 34 607 8zM607 76 607 50 655 50zM743 8 743 34 695 34zM695 50 743 50 743 76z'/></svg>",
      "ratio": 0.10909090909090909,
-     "breite": 100,
+     "breite": 78,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -621,7 +621,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 770 84' width='770' height='84'><text x='14' y='52' font-family='Arial' font-size='30' font-weight='bold'>F</text><path stroke='%23222' stroke-width='2' d='M44 2h722M44 82h722'/><path stroke='%23bbb' stroke-dasharray='4 4' d='M44 42h722'/><path fill='%23444' d='M115 34 67 34 67 8zM157 76 157 50 205 50zM295 34 247 34 247 8zM337 76 337 50 385 50zM475 34 427 34 427 8zM517 76 517 50 565 50zM655 34 607 34 607 8zM697 76 697 50 745 50z'/></svg>",
      "ratio": 0.10909090909090909,
-     "breite": 100,
+     "breite": 78,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -682,7 +682,7 @@
      "zl": 7,
      "sp": 5,
      "kopf": true,
-     "zh": 9,
+     "zh": 11,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
@@ -698,7 +698,7 @@
    "s": {
     "titel": "Mein Band",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

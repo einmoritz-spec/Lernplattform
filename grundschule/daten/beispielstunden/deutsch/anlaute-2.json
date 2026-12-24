@@ -488,7 +488,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 42,
+     "zh": 64,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -503,7 +503,7 @@
    "name": "Laute legen: Profis",
    "s": {
     "titel": "Laute legen: Profis",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },
@@ -543,7 +543,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 42,
+     "zh": 30,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",

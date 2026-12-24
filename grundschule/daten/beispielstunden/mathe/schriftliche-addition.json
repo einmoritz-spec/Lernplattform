@@ -499,7 +499,7 @@
    "s": {
     "titel": "Zwei Wege, eine Aufgabe",
     "groesse": 15,
-    "lin": "k7",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -507,8 +507,8 @@
      "anw": "Rechne 347 + 125 halbschriftlich. Beginne mit den Einern.",
      "loesung": "7 + 5 = 12, 40 + 20 = 60, 300 + 100 = 400, 12 + 60 + 400 = 472",
      "niveau": 0,
-     "z": 4,
-     "lin": "",
+     "z": 5,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -566,7 +566,7 @@
      "anw": "Male in beiden Wegen gleiche Zahlen in der gleichen Farbe an. Woher kommt die kleine 1?",
      "loesung": "Die 1 ist ein Zehner. 7 Einer und 5 Einer sind 12 Einer. 10 Einer werden zu 1 Zehner getauscht.",
      "niveau": 1,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -574,8 +574,8 @@
      "anw": "Rechne 476 + 258 schriftlich. Erkläre beide Überträge.",
      "loesung": "476 + 258 = 734. 14 Einer sind 1 Zehner und 4 Einer. 13 Zehner sind 1 Hunderter und 3 Zehner.",
      "niveau": 3,
-     "z": 4,
-     "lin": "",
+     "z": 7,
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]
@@ -586,7 +586,7 @@
    "s": {
     "titel": "Rechne schriftlich",
     "groesse": 15,
-    "lin": "k7",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -695,16 +695,16 @@
      "anw": "Ben rechnet 241 + 582 = 723. Überschlage und berichtige.",
      "loesung": "Überschlag: 200 + 600 = 800. Ben hat den Übertrag vergessen. Richtig ist 823.",
      "niveau": 1,
-     "z": 3,
-     "lin": "",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Für Schnelle: Schreibe eine Rechnung mit einem Fehler für ein anderes Kind.",
      "loesung": "Eigene Aufgabe, zum Beispiel 356 + 271 = 527. Richtig ist 627.",
      "niveau": 3,
-     "z": 4,
-     "lin": "k7",
+     "z": 5,
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]

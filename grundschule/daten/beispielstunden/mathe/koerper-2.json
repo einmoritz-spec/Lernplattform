@@ -553,12 +553,28 @@
      "typ": "bild"
     },
     {
-     "anw": "Male oder schreibe ein Ding, das rollen kann.",
-     "loesung": "Zum Beispiel Ball oder Dose.",
+     "anw": "Male ein Ding, das rollen kann.",
+     "loesung": "Kugel: immer. Zylinder, Kegel: liegend. Würfel, Quader: nie.",
      "niveau": 0,
-     "z": 1,
-     "lin": "1",
+     "z": 0,
+     "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 24,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

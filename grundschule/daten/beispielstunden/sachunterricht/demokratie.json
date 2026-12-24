@@ -689,7 +689,7 @@
      "anw": "Wähle einen Fall mit „nein“. Wie wird die Wahl fair?",
      "loesung": "Zum Beispiel Fall 3: Jedes Kind kreuzt allein auf einem Zettel an.",
      "niveau": 1,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -697,7 +697,7 @@
      "anw": "Warum ist die geheime Wahl wichtig, wenn ein Kind sehr beliebt ist?",
      "loesung": "Niemand sieht meine Stimme. Ich kann wählen, was ich will, ohne Ärger zu bekommen.",
      "niveau": 2,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -705,7 +705,7 @@
      "anw": "Es gibt noch die Regel unmittelbar. Sie bedeutet: Wir wählen direkt. Erfinde einen Fall, in dem sie fehlt.",
      "loesung": "Zum Beispiel: Die Klasse wählt nur drei Kinder, und die drei bestimmen dann den Klassensprecher.",
      "niveau": 3,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -752,7 +752,7 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 14,
+     "zh": 18,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -763,7 +763,7 @@
      "anw": "Welches Spiel hat die meisten Stimmen?",
      "loesung": "Das Spiel mit den meisten Strichen. Die Antwort hängt von unserer Wahl ab.",
      "niveau": 1,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },

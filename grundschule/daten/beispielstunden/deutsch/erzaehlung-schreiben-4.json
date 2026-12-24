@@ -680,7 +680,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Bumm, bumm, bumm: Dein Herzklopf-Moment",
+     "anw": "Bumm, bumm, bumm: Schreibe deinen Herzklopf-Moment.",
      "loesung": "Oben waren meine Knie weich. Ich dachte: Soll ich wirklich?",
      "niveau": 0,
      "z": 4,
@@ -704,13 +704,14 @@
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 720' width='1000' height='720' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 10 H990 V710 H10 Z'/%3E%3Cpath d='M70 72 C35 52 30 30 50 24 C60 22 68 28 70 36 C72 28 80 22 90 24 C110 30 105 52 70 72 Z' fill='%23f5b7b1'/%3E%3C/svg%3E",
-     "ratio": 0.72,
-     "breite": 100,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "Mein Moment als Bild",
-     "typ": "bild"
+     "n": 1,
+     "h": 160,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Mein Moment als Bild",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

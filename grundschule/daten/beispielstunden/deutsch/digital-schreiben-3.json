@@ -590,7 +590,7 @@
     },
     {
      "anw": "Male die Taste zum Löschen rot an.",
-     "loesung": "Rot wird die Taste „← weg“ oben rechts.",
+     "loesung": "Die Taste „← weg“.",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -598,7 +598,7 @@
     },
     {
      "anw": "Für Schnelle: Kreise die große Taste für den Abstand ein.",
-     "loesung": "Eingekreist wird die lange Taste unten, die Leertaste.",
+     "loesung": "Die lange Taste ganz unten.",
      "niveau": 2,
      "z": 0,
      "lin": "",
@@ -606,7 +606,7 @@
     },
     {
      "anw": "Male hier etwas, das du gern magst.",
-     "loesung": "Jedes Kind malt sein eigenes Bild.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -621,7 +621,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 38,
+     "zh": 46,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",

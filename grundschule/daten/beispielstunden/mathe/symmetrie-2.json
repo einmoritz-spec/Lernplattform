@@ -577,8 +577,8 @@
    "name": "Prüfbogen",
    "s": {
     "titel": "Prüfbogen: Drehen oder spiegeln?",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -659,7 +659,7 @@
     },
     {
      "titel": "Gruppen",
-     "text": "drehen · spiegeln · beides · keins. Drehen zählt nur, wenn die Figur **mindestens 2 mal** passt.",
+     "text": "drehen · spiegeln · beides · keins. Drehen zählt nur, wenn die Figur **mindestens 2-mal** passt.",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"
@@ -697,16 +697,16 @@
      "anw": "Warum ist dein Windrad trotzdem regelmäßig? Beschreibe: Beim Drehen … Beim Falten …",
      "loesung": "Beim Drehen sieht es nach jeder Vierteldrehung wieder genauso aus. Beim Falten liegen die Flügel aber nicht aufeinander.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Für Profis: Zeichne eine eigene Figur, die genau 3 mal oder 6 mal passt. Hat sie eine Spiegelachse?",
+     "anw": "Für Profis: Zeichne eine eigene Figur, die genau 3-mal oder 6-mal passt. Hat sie eine Spiegelachse?",
      "loesung": "Zum Beispiel ein Stern mit 6 gleichen Zacken (mit Achsen) oder 3 gleiche schiefe Fähnchen (ohne Achse).",
      "niveau": 3,
-     "z": 5,
-     "lin": "",
+     "z": 7,
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]

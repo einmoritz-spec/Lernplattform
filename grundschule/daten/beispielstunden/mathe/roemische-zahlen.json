@@ -660,7 +660,7 @@
      "anw": "Auf manchen Uhren steht IIII. Wie müsste es nach der Regel heißen?",
      "loesung": "Nach der Regel heißt es IV. IIII ist auf Uhren aber üblich.",
      "niveau": 3,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -668,7 +668,7 @@
      "anw": "Ein Kind schreibt für 99 die Zahl IC. Was ist falsch? Schreibe richtig.",
      "loesung": "I darf nur vor V und X stehen. Richtig ist XCIX.",
      "niveau": 3,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

@@ -594,7 +594,7 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 13,
+     "zh": 12,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
@@ -605,7 +605,7 @@
      "anw": "Vergleiche A und B. Was macht das Licht?",
      "loesung": "Im Licht steigen mehr Bläschen auf als im Dunkeln.",
      "niveau": 0,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -651,12 +651,13 @@
      "zl": 6,
      "sp": 2,
      "kopf": true,
-     "zh": 9,
+     "zh": 10,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "gruen",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Fülle die Tabelle aus."
     },
     {
      "anw": "Ergänze die Wortgleichung.",
@@ -689,7 +690,7 @@
      "anw": "Kresse aus dem dunklen Schrank ist gelb, lang und dünn. Erkläre.",
      "loesung": "Ohne Licht bildet sie kein Blattgrün. Sie wächst lang, um schnell ans Licht zu kommen.",
      "niveau": 2,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },

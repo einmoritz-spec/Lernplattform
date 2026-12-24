@@ -584,7 +584,7 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Male die Börse mit den wenigsten Stücken rot an und die mit den meisten blau.",
+     "anw": "Male rot: die wenigsten Stücke. Male blau: die meisten Stücke.",
      "loesung": "Die wenigsten Stücke: Börse 1. Die meisten: sieben 1-Euro-Münzen.",
      "niveau": 0,
      "z": 0,
@@ -598,7 +598,7 @@
    "name": "Wie viel ist es?",
    "s": {
     "titel": "Wie viel ist es?",
-    "groesse": 17,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
@@ -639,8 +639,8 @@
      ]
     },
     {
-     "anw": "Tom hat weniger Stücke als Mia, aber mehr Geld. Male.",
-     "loesung": "Ein Beispiel steht in der Tabelle: Tom hat 2 Stücke, Mia 3 Stücke.",
+     "anw": "Tom hat mehr Geld als Mia. Aber er hat weniger Stücke. Male.",
+     "loesung": "",
      "niveau": 3,
      "z": 0,
      "lin": "",

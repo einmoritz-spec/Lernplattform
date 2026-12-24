@@ -675,8 +675,8 @@
    "name": "Neue Sorten",
    "s": {
     "titel": "Neue Sorten für unser Buffet",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -701,16 +701,16 @@
      "anw": "Für das dunkle Brot sieht der Baum genauso aus. Wie viele Sorten sind es zusammen? Rechne.",
      "loesung": "Je Aufstrich 3 Äste: G, P, T. 2 · 3 · 3 = 18 Sorten.",
      "niveau": 1,
-     "z": 2,
-     "lin": "",
+     "z": 3,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Ohne Tomate: Was bringt mehr Sorten, Vollkornbrot als drittes Brot oder Hummus als vierter Aufstrich? Rechne beides und begründe.",
      "loesung": "Brot: 3 · 3 · 2 = 18. Aufstrich: 2 · 4 · 2 = 16. Das Brot bringt 6 neue Enden, der Aufstrich nur 4.",
      "niveau": 2,
-     "z": 4,
-     "lin": "",
+     "z": 5,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -718,7 +718,7 @@
      "loesung": "Zum Beispiel 2 Brote, 4 Aufstriche, 3 Gemüse: 2 · 4 · 3 = 24.",
      "niveau": 3,
      "z": 3,
-     "lin": "",
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]

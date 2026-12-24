@@ -628,8 +628,8 @@
      "niveau": 2
     },
     {
-     "anw": "Male ein Quadrat. Male links neben das Quadrat ein Dreieck und über das Quadrat einen Kreis.",
-     "loesung": "Dreieck links neben dem Quadrat, Kreis über dem Quadrat.",
+     "anw": "Male ein Quadrat. Male links daneben ein Dreieck. Male über das Quadrat einen Kreis.",
+     "loesung": "Kreis oben, Dreieck links vom Quadrat.",
      "niveau": 3,
      "z": 5,
      "lin": "k7",

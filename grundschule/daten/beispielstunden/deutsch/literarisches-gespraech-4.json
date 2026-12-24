@@ -462,6 +462,24 @@
      "gr": "riesig",
      "zeilenNr": false,
      "typ": "text"
+    },
+    {
+     "anw": "Unterstreiche eine Stelle, die dir gefällt oder komisch ist.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 48,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Das sehe ich in meinem Kopf",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

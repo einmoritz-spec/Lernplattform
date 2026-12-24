@@ -560,7 +560,7 @@
    "s": {
     "titel": "Unsere Würfelnetze",
     "groesse": 15,
-    "lin": "k7",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -584,7 +584,7 @@
      "loesung": "Höchstens 11 (gedrehte zählen nur einmal).",
      "niveau": 0,
      "z": 1,
-     "lin": "",
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
@@ -602,7 +602,7 @@
    "s": {
     "titel": "Würfelnetz oder nicht?",
     "groesse": 15,
-    "lin": "k7",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

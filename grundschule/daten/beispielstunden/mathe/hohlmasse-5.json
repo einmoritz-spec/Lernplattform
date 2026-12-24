@@ -550,7 +550,7 @@
      "zl": 2,
      "sp": 5,
      "kopf": true,
-     "zh": 8,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -595,7 +595,7 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 8,
+     "zh": 11,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
@@ -630,7 +630,7 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "zh": 8,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -641,7 +641,7 @@
      "anw": "Reicht ein 5-l-Topf für 6 l Punsch? Begründe.",
      "loesung": "Nein, 6 l sind 1 l mehr als 5 l.",
      "niveau": 1,
-     "z": 2,
+     "z": 1,
      "lin": "3",
      "typ": "aufgabe"
     },
@@ -649,8 +649,8 @@
      "anw": "30 Gäste bekommen Gläser mit 200 ml. Braucht ihr mehr Punsch als für 24 Kinder? Rechne.",
      "loesung": "5 Gläser sind 1 l, 30 Gläser sind 6 l: gleich viel.",
      "niveau": 3,
-     "z": 2,
-     "lin": "3",
+     "z": 5,
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]

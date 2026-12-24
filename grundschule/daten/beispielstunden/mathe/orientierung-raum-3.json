@@ -576,7 +576,7 @@
    "s": {
     "titel": "Mein Kipp-Protokoll",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -600,39 +600,39 @@
       ],
       [
        "rechts",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
+       "[4]",
+       "[2]",
+       "[1]",
+       "[3]",
+       "[5]",
+       "[6]"
       ],
       [
        "links",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
+       "[3]",
+       "[2]",
+       "[6]",
+       "[4]",
+       "[5]",
+       "[1]"
       ],
       [
        "vorn",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
+       "[5]",
+       "[1]",
+       "[3]",
+       "[2]",
+       "[6]",
+       "[4]"
       ],
       [
        "hinten",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
+       "[2]",
+       "[6]",
+       "[3]",
+       "[5]",
+       "[1]",
+       "[4]"
       ]
      ],
      "zl": 5,
@@ -650,14 +650,14 @@
      "loesung": "Die Zahl rechts bleibt rechts und die Zahl links bleibt links.",
      "niveau": 1,
      "z": 2,
-     "lin": "4",
+     "lin": "",
      "typ": "aufgabe"
     },
     {
      "anw": "Zeichne deine Kippbahn: ein Startfeld und Pfeile. Die Lösung sagst du erst nach dem Tausch.",
      "loesung": "Eigene Bahn. Prüfen durch Kippen.",
      "niveau": 2,
-     "z": 9,
+     "z": 7,
      "lin": "k5",
      "typ": "aufgabe"
     },
@@ -665,7 +665,7 @@
      "anw": "Für Profis: Zeichne zwei Wege zum selben Feld, bei denen verschiedene Zahlen oben liegen.",
      "loesung": "Beispiel: rechts, vorn: oben 5. vorn, rechts: oben 4.",
      "niveau": 3,
-     "z": 6,
+     "z": 5,
      "lin": "k5",
      "typ": "aufgabe"
     }

@@ -620,6 +620,16 @@
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"
+    },
+    {
+     "n": 1,
+     "h": 55,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Male die Stelle, die du gern erzählst.",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   },
@@ -665,7 +675,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Welche Aufgabe ist schwer?",
+     "anw": "Was ist im Märchen schwer zu schaffen?",
      "loesung": "Stroh zu Gold spinnen, den Namen finden",
      "niveau": 0,
      "z": 1,

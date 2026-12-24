@@ -424,7 +424,7 @@
     {
      "text": "gestern waren wir im Garten | dort saß eine Amsel",
      "align": "links",
-     "gr": "normal",
+     "gr": "gross",
      "zeilenNr": false,
      "typ": "text"
     },
@@ -435,7 +435,7 @@
     {
      "text": "sie suchte Würmer unter dem Laub dann flog sie weg",
      "align": "links",
-     "gr": "normal",
+     "gr": "gross",
      "zeilenNr": false,
      "typ": "text"
     },
@@ -479,7 +479,7 @@
     {
      "text": "gestern waren wir im Garten dort saß eine Amsel",
      "align": "links",
-     "gr": "normal",
+     "gr": "gross",
      "zeilenNr": false,
      "typ": "text"
     },
@@ -490,7 +490,7 @@
     {
      "text": "sie suchte Würmer unter dem Laub dann kam eine Katze",
      "align": "links",
-     "gr": "normal",
+     "gr": "gross",
      "zeilenNr": false,
      "typ": "text"
     },
@@ -501,7 +501,7 @@
     {
      "text": "die Amsel flog schnell weg wir riefen laut",
      "align": "links",
-     "gr": "normal",
+     "gr": "gross",
      "zeilenNr": false,
      "typ": "text"
     },
@@ -512,7 +512,7 @@
     {
      "text": "nun ist die Amsel wieder da",
      "align": "links",
-     "gr": "normal",
+     "gr": "gross",
      "zeilenNr": false,
      "typ": "text"
     },

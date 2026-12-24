@@ -616,13 +616,13 @@
    "s": {
     "titel": "Unser Erfinderplan",
     "groesse": 14,
-    "lin": "5",
+    "lin": "4",
     "klasse": "4"
    },
    "bs": [
     {
      "anw": "Welches Problem wollt ihr lösen?",
-     "loesung": "",
+     "loesung": "Beispiel: Unser Turnbeutel geht immer auf.",
      "niveau": 0,
      "z": 1,
      "lin": "",
@@ -641,13 +641,13 @@
      "h": 95,
      "rahmen": "voll",
      "grund": "",
-     "titel": "So sieht unsere Erfindung aus (beschriftet)",
+     "titel": "Zeichnet eure Erfindung und beschriftet sie.",
      "z": 0,
      "lin": "",
      "typ": "zeichnen"
     },
     {
-     "anw": "Das haben wir übernommen. Das haben wir geändert.",
+     "anw": "Was habt ihr von der Natur übernommen? Was habt ihr geändert?",
      "loesung": "Beispiel: Übernommen haben wir die Haken. Geändert haben wir das Material.",
      "niveau": 2,
      "z": 2,

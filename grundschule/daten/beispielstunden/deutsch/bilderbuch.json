@@ -197,7 +197,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Schreibt ganze Sätze, begründet bei Seite 3 mit „weil“ und erfindet in Aufgabe 5 einen Satz, der zum Bild passt."
+      "t": "Schreibt ganze Sätze, begründet bei Seite 3 mit „weil“ und erfindet in Aufgabe 4 einen Satz, der zum Bild passt."
      }
     ]
    },
@@ -618,18 +618,18 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Vergleiche Satz und Bild auf Seite 3. Erzählen beide dasselbe? Begründe mit „weil“.",
-     "loesung": "Nein, weil Mama im Bild erschrickt und sich nicht freut.",
-     "niveau": 3,
-     "z": 3,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
      "anw": "Erfinde für Seite 3 einen neuen Satz, der zum Bild passt.",
      "loesung": "Mama bekommt einen Schreck.",
      "niveau": 2,
      "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Vergleiche Satz und Bild auf Seite 3. Erzählen beide dasselbe? Begründe mit „weil“.",
+     "loesung": "Nein, weil Mama im Bild erschrickt und sich nicht freut.",
+     "niveau": 3,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -670,7 +670,7 @@
      "typ": "bild"
     },
     {
-     "anw": "Schreibe in zwei Sätzen, was dein Bild verrät, das der Satz nicht sagt.",
+     "anw": "Was zeigt dein Bild, was der Satz nicht sagt? Schreibe zwei Sätze.",
      "loesung": "Der Hund schläft gar nicht. Er nascht.",
      "niveau": 2,
      "z": 2,
@@ -678,7 +678,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Erfinde eine zweite Seite auf der Rückseite: ein Satz und ein Bild, das ihm widerspricht.",
+     "anw": "Male auf die Rückseite eine neue Seite. Satz und Bild sollen nicht zusammenpassen.",
      "loesung": "Zum Beispiel: Im Bild versteckt Oma den Kuchen.",
      "niveau": 3,
      "z": 0,

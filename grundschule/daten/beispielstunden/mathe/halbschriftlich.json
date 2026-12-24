@@ -494,7 +494,7 @@
    "s": {
     "titel": "Zu viel bezahlt",
     "groesse": 15,
-    "lin": "k7",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -527,16 +527,16 @@
      "anw": "Jonas rechnet 543 − 198 so: 543 − 200 = 343 und 343 − 2 = 341. Was ist falsch? Verbessere.",
      "loesung": "Er hat 200 weggenommen, das sind 2 zu viel. Er muss 2 zurückholen: 343 + 2 = 345.",
      "niveau": 2,
-     "z": 5,
-     "lin": "",
+     "z": 8,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Bei welchen Aufgaben lohnt sich der Trick? 625 − 299, 625 − 247, 802 − 397. Rechne eine davon aus und begründe.",
      "loesung": "Bei 625 − 299 und 802 − 397, denn 299 ist fast 300 und 397 fast 400. Zum Beispiel 802 − 400 + 3 = 405. 247 liegt weit von 300 weg.",
      "niveau": 3,
-     "z": 5,
-     "lin": "",
+     "z": 9,
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]

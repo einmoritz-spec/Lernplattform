@@ -795,36 +795,44 @@
    "bs": [
     {
      "titel": "So kannst du beginnen",
-     "text": "Liebe … , oder Lieber … ,",
+     "text": "„Liebe …,“ oder „Lieber …,“",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"
     },
     {
+     "anw": "Ergänze deine Einladung.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
      "zellen": [
       [
        "Liebe/Lieber",
-       ""
+       "[Ela]"
       ],
       [
        "komm zu",
-       ""
+       "[unserer Spielestunde]"
       ],
       [
        "am",
-       ""
+       "[Freitag]"
       ],
       [
        "um",
-       ""
+       "[10 Uhr]"
       ],
       [
        "Treffpunkt ist",
-       ""
+       "[Raum 3]"
       ],
       [
        "Bring bitte",
-       "mit."
+       "[ein Spiel] mit."
       ]
      ],
      "zl": 6,
