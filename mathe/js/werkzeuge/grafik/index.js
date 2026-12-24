@@ -6,8 +6,7 @@ import { zufallsMenue } from '../../ui/zufallsmenue.js';
 import { icon } from '../../ui/icons.js';
 import { formel } from '../../ui/formel.js';
 import { feld } from '../../ui/eingabe.js';
-import { einlesen, variablen } from '../../core/ausdruck.js';
-import { Kurve, schnittpunkte, parameterVon } from '../../core/kurve.js';
+import { einlesenFunktion, istStueckweise, kurveAus, funktionTex, parameterVonFunktion, schnittpunkte } from '../../core/stueckweise.js';
 import { listenSchalter, hinweisLeiste } from './liste.js';
 import { leer, neueFunktion, neueId, NAMEN_F, NAMEN_P, alsLink, ausLink, ergaenzen } from './zustand.js';
 
@@ -54,7 +53,7 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
         <button class="symbol" data-g="neu" data-tip="Alles leeren" aria-label="Leeren">${icon('reset')}</button>
       </div>
       <div class="g-funktionen"></div>
-      <div class="g-plus-zeile"><button class="knopf leise g-plus" data-g="plus">${icon('plus')}<span>Funktion</span></button><button class="knopf leise g-plus" data-g="zufall" data-tip="Zufällige Funktion einer Kategorie">${icon('zufall')}<span>Zufall</span></button></div>
+      <div class="g-plus-zeile"><button class="knopf leise g-plus" data-g="plus">${icon('plus')}<span>Funktion</span></button><button class="knopf leise g-plus" data-g="zufall" data-tip="Zufällige Funktion einer Kategorie">${icon('zufall')}<span>Zufall</span></button><button class="knopf leise g-plus" data-g="stueck" data-tip="Verschiedene Terme für verschiedene Abschnitte der x-Achse">${icon('stueck')}<span>Abschnitte</span></button></div>
       <div class="g-parameter"></div>
       <div class="g-objekte"></div>
       <div class="g-tabelle" hidden></div>
@@ -74,9 +73,9 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
     for (const f of z.funktionen) {
       if (!f.term.trim()) continue;
       try {
-        const baum = einlesen(ohneKopf(f.term));
-        if (variablen(baum).has('y')) throw new Error('Hier gibt es nur x. Ein y kannst du nicht verwenden.');
-        kurven.set(f.id, { kurve: new Kurve(baum, werte), baum });
+        const baum = einlesenFunktion(ohneKopf(f.term));
+        if (parameterVonFunktion(baum).has('y')) throw new Error('Hier gibt es nur x. Ein y kannst du nicht verwenden.');
+        kurven.set(f.id, { kurve: kurveAus(baum, werte), baum });
       } catch (e) { kurven.set(f.id, { fehler: e.message }); }
     }
   }
@@ -97,7 +96,7 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
   };
   const merk = (id, art) => {
     const k = kurveVon(id), b = ansicht();
-    const schluessel = k.poly ? art : `${art} ${b.xMin} ${b.xMax}`;
+    const schluessel = k.ganz ? art : `${art} ${b.xMin} ${b.xMax}`;
     k.merker ||= new Map();
     if (!k.merker.has(schluessel)) { if (k.merker.size > 40) k.merker.clear(); k.merker.set(schluessel, k[art]({ xMin: b.xMin, xMax: b.xMax })); }
     return k.merker.get(schluessel);
@@ -153,6 +152,12 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
   }
 
   function zeichneOben(p) {
+    // Ränder der Abschnitte: gefüllt = gehört dazu, offen = gehört nicht dazu
+    for (const f of sichtbar()) for (const q of kurveVon(f.id).raender?.() || []) {
+      const { ctx } = p;
+      ctx.save(); ctx.beginPath(); ctx.arc(p.px(q.x), p.py(q.y), 4.5, 0, Math.PI * 2);
+      ctx.fillStyle = q.voll ? f.farbe : '#fff'; ctx.fill(); ctx.strokeStyle = f.farbe; ctx.lineWidth = 2; ctx.stroke(); ctx.restore();
+    }
     for (const f of sichtbar()) {
       const m = merkmale(f);
       const marke = (liste, buchst, farbe) => {
@@ -419,10 +424,13 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
         <div class="g-f-chips">
           ${[['ns', 'Nullstellen'], ['ex', 'Extrema'], ['wp', 'Wendepunkte'], ['abl', `${f.name}′`]].map(([k, t]) => `<button class="g-chip${f[k] ? ' an' : ''}" data-a="${k}">${t}</button>`).join('')}
         </div>
+        <div class="g-f-stueck"></div>
         <div class="g-f-erg"></div>
         <div class="g-f-fehler"></div>`;
       zeile.querySelector('.g-f-feld').append(fe);
-      fe.querySelector('input').addEventListener('input', (e) => { f.term = e.target.value; aendern(true, false); });
+      const tasten = () => { const i = fe.querySelector('input'); if (istStueckweise(f.term)) i.dataset.tastaturExtra = 'für ; < > ≤ ≥ ␣'; else delete i.dataset.tastaturExtra; };
+      tasten();
+      fe.querySelector('input').addEventListener('input', (e) => { f.term = e.target.value; tasten(); aendern(true, false); });
       zeile.addEventListener('click', (e) => {
         const a = e.target.closest('[data-a]')?.dataset.a;
         if (!a) return;
@@ -441,7 +449,7 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
 
   function baueParameter() {
     const genutzt = new Set();
-    for (const f of z.funktionen) { try { parameterVon(einlesen(ohneKopf(f.term))).forEach((p) => genutzt.add(p)); } catch { /* Tippfehler */ } }
+    for (const f of z.funktionen) { try { parameterVonFunktion(einlesenFunktion(ohneKopf(f.term))).forEach((p) => { if (p !== 'x' && p !== 'y') genutzt.add(p); }); } catch { /* Tippfehler */ } }
     for (const p of genutzt) z.parameter[p] ||= { wert: 1, min: -5, max: 5, schritt: 0.1 };
     const box = $('.g-parameter');
     const vorhanden = [...box.querySelectorAll('[data-p]')].map((e) => e.dataset.p).join();
@@ -519,6 +527,8 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
       const e = kurven.get(f.id);
       zeile.classList.toggle('fehler', !!e?.fehler);
       zeile.querySelector('.g-f-fehler').textContent = e?.fehler || '';
+      const st = zeile.querySelector('.g-f-stueck'), stTex = e?.baum?.t === 'stueck' && f.an ? `${f.name}(x) = ${funktionTex(e.baum)}` : '';
+      if ((st.dataset.s || '') !== stTex) { st.innerHTML = stTex ? formel(stTex) : ''; st.dataset.s = stTex; }
       const box = zeile.querySelector('.g-f-erg');
       if (!e?.kurve || !f.an) { if (box.innerHTML) box.innerHTML = ''; continue; }
       const m = merkmale(f);
@@ -531,10 +541,11 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
         zeilen.push(m.ex.length ? kurz([...hp.map((q, i) => pkt(texIndex('H', i, hp.length), q)), ...tp.map((q, i) => pkt(texIndex('T', i, tp.length), q))]) : ['\\text{keine Extrempunkte}']);
       }
       if (f.wp) zeilen.push(m.wp.length ? kurz(m.wp.map((q, i) => pkt(q.art === 'SP' ? 'SP' : texIndex('W', i, m.wp.length), q))) : ['\\text{keine Wendepunkte}']);
-      if (f.abl && e.kurve.poly) zeilen.push([`${f.name}'(x) = ${e.kurve.poly.ableitung().tex()}`]);
-      if (f.abl && !e.kurve.poly) zeilen.push([`\\text{${f.name}′ ist gestrichelt gezeichnet}`]);
+      const abl = f.abl && (e.kurve.poly ? e.kurve.poly.ableitung().tex() : e.kurve.ableitungTex?.());
+      if (abl) zeilen.push([`${f.name}'(x) = ${abl}`]);
+      if (f.abl && !abl) zeilen.push([`\\text{${f.name}′ ist gestrichelt gezeichnet}`]);
       // bei nicht ganzrationalen Funktionen wird nur im Bild gesucht
-      if (!e.kurve.poly && (f.ns || f.ex || f.wp)) zeilen.push(['\\text{gesucht im sichtbaren Bereich}']);
+      if (!e.kurve.ganz && (f.ns || f.ex || f.wp)) zeilen.push(['\\text{gesucht im sichtbaren Bereich}']);
       const neu = zeilen.map((z1) => `<div class="g-pkte">${z1.map((t) => `<span>${formel(t)}</span>`).join('')}</div>`).join('');
       if (box.dataset.s !== neu) { box.innerHTML = neu; box.dataset.s = neu; }
     }
@@ -630,6 +641,16 @@ export function grafikWerkzeug(huelle, { speicher, sichern, flash }) {
   huelle.querySelector('.werkzeug-liste').addEventListener('click', async (e) => {
     const a = e.target.closest('[data-g]')?.dataset.g;
     if (a === 'plus') { z.funktionen.push(frischeFunktion()); aendern(true); huelle.querySelector('.g-f:last-child input').focus(); }
+    if (a === 'stueck') {
+      const muster = 'x^2 für x < 1; 2x - 1 für x ≥ 1';
+      const frei = z.funktionen.find((f) => !f.term.trim());
+      const f = frei || frischeFunktion();
+      f.term = muster;
+      if (!frei) z.funktionen.push(f);
+      aendern(true);
+      const i = huelle.querySelector(`.g-f[data-id="${f.id}"] input`);
+      i.scrollIntoView({ block: 'nearest' }); i.focus(); i.select();
+    }
     if (a === 'zufall') {
       zufallsMenue(e.target.closest('[data-g]'), KATEGORIEN_2D, (id) => {
         const leer = z.funktionen.find((f) => !f.term.trim());

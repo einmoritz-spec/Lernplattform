@@ -371,4 +371,4 @@ Vorgabe von Moritz: nur wirklich Gutes. Übernommen sind Ideen, neu gebaut, kein
 
 **Bewusst nicht:** Gesichtsfeld (2, keine freie Quelle mit Anleitung gefunden), Kartoffelbatterie (17, laut Karte unzuverlässig), Regenbogen im Glas (21, Dichte zeigt das schwimmende Ei einfacher), Ball im Luftstrom (29, Föhn, Erklärung zu schwer).
 
-**Ohne Thema in der App:** Licht und Schatten (24), Spiegel (25), Münze und Lichtbrechung (32). „Licht und Schatten“ steht im Thüringer Lehrplan 2026 (th26-s-8), ein eigenes Thema fehlt.
+**Eigenes Thema „Licht und Schatten“:** Für Licht und Schatten (24), Spiegel (25), Münze und Lichtbrechung (32) fehlte ein Thema, obwohl es im Thüringer Lehrplan 2026 steht (th26-s-8). Es ist jetzt da (`inhalte/sachunterricht/licht-schatten.md`), mit neu geschriebenen und frei belegten Versuchen, eigenen Zeichnungen und fünf Beispielstunden.
