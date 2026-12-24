@@ -22,7 +22,7 @@ import hefte_trennen as trenner
 PRIVAT = Path(os.environ.get("LP_HEFTE") or GS.parent.parent / "lernplattform-privat")
 QUELLEN, DATEIEN = PRIVAT / "quellen" / "grundschule", PRIVAT / "dateien"
 ZS = "zeitschriften"
-ERZEUGT_JS = ["js/blatt/steckbrief-daten.js", "js/blatt/klassenleben-karten.js"]
+ERZEUGT_JS = ["js/blatt/steckbrief-daten.js", "js/blatt/klassenleben-karten.js", "js/blatt/bildquellen-daten.js"]
 # weitere geschützte Bilder (z. B. bilder/praxis/m01.webp) liegen in dateien/, geschützte Fassungen von Skripten in quellen/…/js/
 PRIV_MAT = QUELLEN / "material.json"        # Material-Seiten aus geschützten Werken, kommen nur in die vollständige Fassung
 EIGENE = [b["id"] for b in json.loads((GS / "daten" / "literatur.json").read_text(encoding="utf-8")) if str(b.get("pdf") or (b.get("teile") or [{}])[0].get("pdf")).startswith("buecher/")]

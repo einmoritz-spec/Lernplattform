@@ -209,7 +209,7 @@ function baueBrowser(wurzel, opt) {
     vor.hidden = false;
   }
   const vorschauZu = () => { vor.hidden = true; vor.innerHTML = ""; const f = inhalt.querySelector(`[data-i="${z.vorschauI}"]`); f?.focus({ preventScroll: true }); z.vorschauI = -1; };
-  const nehmen = i => { const b = z.liste[i]; if (!b) return; if (!opt.waehlen) { vorschau(i); return; } merkeZuletzt(b); opt.waehlen({ src: b.src, titel: b.titel }); };
+  const nehmen = i => { const b = z.liste[i]; if (!b) return; if (!opt.waehlen) { vorschau(i); return; } merkeZuletzt(b); opt.waehlen({ src: b.src, titel: b.titel, ...(b.bq ? { bq: b.bq } : {}) }); };
 
   /* ---------- Ereignisse ---------- */
   wurzel.addEventListener("click", async e => {

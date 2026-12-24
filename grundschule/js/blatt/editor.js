@@ -649,12 +649,30 @@ function alleWuerfeln(nurIds, teile) {
   meldung(`${[n ? `${n} ${n === 1 ? "Baustein" : "Bausteine"}` : "", na ? `${na} ${na === 1 ? "Aufgabe" : "Aufgaben"}` : ""].filter(Boolean).join(" und ")} neu gewürfelt${fest ? ` · ${fest} gesperrt` : ""}`);
 }
 
+/* „Quelle anzeigen“ (Standard: an) und darunter die Quellen der Bilder zum Ändern (bildquellen.js) */
+function quellenFelder(b) {
+  const st = b.typ && L?.seiten.flatMap(p => p.stuecke).find(x => x.b.id === b.id), l = AB.bq.liste(b, st?.r), fremd = l.filter(x => x.q?.a !== "eigen");
+  const eigene = l.filter(x => x.q?.a === "eigen" && !/^data:image\/svg|^bilder\//.test(x.src));   // selbst gemachte Fotos: auch später änderbar
+  if (!b.herkunft && !fremd.length && !eigene.length) return [];
+  const zeigen = [...fremd, ...eigene], gruppen = new Map();
+  for (const x of zeigen) { const t = x.q ? x.q.a === "eigen" ? "Selbst gemacht" : AB.bq.text(x.q) : ""; if (!gruppen.has(t)) gruppen.set(t, []); gruppen.get(t).push(x); }
+  const reihe = ([t, xs]) => `<button type="button" class="ab-bq-el${t ? "" : " fehlt"}" data-bqsrc="${zeigen.indexOf(xs[0])}">${/^data:|^bilder\//.test(xs[0].src) ? `<img src="${esc(xs[0].src)}" alt="" loading="lazy">` : ""}<span>${t ? esc(t) : "Quelle fehlt"}${xs.length > 1 ? `<small>${xs.length} Bilder</small>` : ""}</span><em>${t ? "Ändern" : "Eintragen"}</em></button>`;
+  const an = !b.herkunftAus;
+  return [...(b.herkunft || fremd.length ? [{ t: "an", k: "herkunftAus", l: "Quelle anzeigen", um: true }] : []),
+    ...(zeigen.length && an ? [{ t: "eigen", k: "bildquellen", l: zeigen.length > 1 ? "Quellen der Bilder" : "Quelle des Bilds", html: () => `<div class="ab-bq-liste">${[...gruppen].sort((a, c) => !!a[0] - !!c[0]).map(reihe).join("")}</div>`, srcs: zeigen, gruppen }] : [])];
+}
+/* Quelle erfragen und eintragen; gilt für alle übergebenen Bilder des Bausteins */
+async function quelleAendern(b, xs) {
+  const q = await ABQuelle.frage({ src: xs[0].src, q: xs[0].q, aendern: true }); if (q === undefined) return false;
+  merken(); for (const x of xs) AB.bq.setzen(b, x.src, q); geaendert(true); zeigeEig(); return true;
+}
+
 /* Felder der aktuellen Auswahl (Baustein, Kopf oder freies Bild) */
 function auswahlFelder() {
   if (wahlFrei) {
     const f = doc.frei.find(x => x.id === wahlFrei); if (!f) return null;
     if (f.sym) return { d: f, istB: true, titel: "Symbol", frei: true, alle: [{ t: "eigen", k: "sym", l: "", html: d => symRasterHtml(d.sym) }] };
-    return { d: f, istB: true, titel: "Freies Bild", frei: true, alle: [{ t: "bild", k: "src" }, { t: "zahl", k: "w", l: "Breite (mm)", min: 10, max: 280 }, { t: "an", k: "rahmen", l: "Rahmen" }, { t: "knopf", a: "freiZurueck", l: "In den Textfluss setzen" }] };
+    return { d: f, istB: true, titel: "Freies Bild", frei: true, alle: [{ t: "bild", k: "src" }, { t: "zahl", k: "w", l: "Breite (mm)", min: 10, max: 280 }, { t: "an", k: "rahmen", l: "Rahmen" }, ...quellenFelder(f), { t: "knopf", a: "freiZurueck", l: "In den Textfluss setzen" }] };
   }
   if (wahl === "#kopf") return { d: doc.s, istB: false, titel: "Kopf", kopf: true, alle: [
     { t: "an", k: "kopfAn", l: "Kopf anzeigen", standard: true },
@@ -673,7 +691,7 @@ function auswahlFelder() {
   if (b.typ === "bild" && !b.frei) hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
   if (b.frei) hinten.push({ t: "knopf", a: "ablauf", l: "Zurück in den Ablauf" });
   if (AB.lesehilfeVon?.(doc, {})) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
-  if (b.herkunft) hinten.push({ t: "an", k: "herkunftAus", l: "Ohne Quellenangabe" });
+  hinten.push(...quellenFelder(b));
   // mehrere Teile (Häuser, Quadrate, Mauern …): Teilaufgaben a), b), c) einschaltbar
   // Ein Feld in einer Zeile: „a), b), c)“ Aus | Teil | Reihe | Spalte
   if (teileMoeglich(b)) {
@@ -688,7 +706,7 @@ function auswahlFelder() {
   if (!def.f.some(f => f.t === "lin") && L?.seiten.some(p => p.stuecke.some(st => st.b.id === b.id && st.r.svg?.includes(`data-lin="${b.id}"`)))) hinten.unshift({ t: "lin", k: "lin", l: "Lineatur" });
   if (b.typ === "bild" && b.frei) return { d: b, istB: true, titel: def.name, def, alle: [{ t: "bild", k: "src" }, { t: "zahl", k: "fw", l: "Breite (mm)", min: 8, max: 400 },
     { t: "wahl", k: "umfluss", l: "Text", o: [["oben", "Oben und unten"], ["vor", "Vor dem Text"], ["hinter", "Hinter dem Text"]], std: "oben" },
-    { t: "text", k: "unter", l: "Bildunterschrift" }, { t: "an", k: "rahmen", l: "Rahmen" }, { t: "knopf", a: "ablauf", l: "In den Textfluss setzen" }] };
+    { t: "text", k: "unter", l: "Bildunterschrift" }, { t: "an", k: "rahmen", l: "Rahmen" }, ...quellenFelder(b), { t: "knopf", a: "ablauf", l: "In den Textfluss setzen" }] };
   return { d: b, istB: true, titel: def.name, def, alle: [...vorne, ...def.f.filter(f => !f.t || f.t !== "suche" || app.aufgabenListe), ...hinten] };
 }
 /* Teilaufgaben a), b), c) nur anbieten, wenn der Baustein mehrere Teile hat und die Buchstaben sauber daneben passen */
@@ -1028,7 +1046,7 @@ function menueFeld(f, d, id, W, o = {}) {
   if (f.wenn && !f.wenn(d)) return "";
   const [lt, lh] = teileLabel(o.name || f.l), lab = lt ? `<label for="${id}">${esc(lt)}${hinweisHtml(lh)}</label>` : "", lw = textB(lt, 13.5);
   const wert = f.ziel === "doc" ? doc[f.k] : f.k === "wahlFest" ? AB.behalten(d) : d[f.k];
-  const attr = `data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.gen ? "data-gen" : ""}`;
+  const attr = `data-k="${f.k}" ${f.um ? "data-um" : ""} ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.gen ? "data-gen" : ""}`;
   if (AB.menue.istQuelle(f)) {
     const selbst = f.t === "selbst"; if (selbst && !B[d.typ]?.selbst) return "";
     const an = selbst ? !!d.eigen : f.standard ? wert !== false : !!wert, name = (selbst ? "" : lt) || "Eigene Zahlen";
@@ -1046,7 +1064,7 @@ function menueFeld(f, d, id, W, o = {}) {
       return oeffnerHtml(lab, id, `data-auswahl="${nr}" ${attr}`, opt.find(x => String(x[0]) === akt)?.[1] ?? "Bitte wählen");
     }
     case "an": {
-      const an = f.standard ? wert !== false : !!wert;
+      const an = f.um ? !wert : f.standard ? wert !== false : !!wert;
       if (o.chip) return `<label class="am-chip"${lh ? ` data-tip="${esc(lh)}"` : ""}><input type="checkbox" ${attr} ${an ? "checked" : ""}><span>${esc(lt)}</span></label>`;
       return `<label class="ab-f am-schalter"><em>${esc(lt)}${hinweisHtml(lh)}</em><input type="checkbox" role="switch" ${attr} ${an ? "checked" : ""}><span></span></label>`;
     }
@@ -1318,7 +1336,7 @@ function bandAktion(a, el) {
         <div class="ab-seg ab-papier">${["a2", "a3", "a4", "a5"].map(v => `<button data-papier="${v}" class="${(s.papier || "a4") === v ? "an" : ""}">${v.toUpperCase()}</button>`).join("")}</div>
         ${s.papier ? F([{ t: "an", k: "mitskal", l: "Inhalt mitskalieren" }], "pbp") : ""}</section>
       <section><h5>Kopf</h5>${F([{ t: "an", k: "kopfAn", l: "Kopf anzeigen", standard: true }, { t: "text", k: "titel", l: "Überschrift", platzhalter: "Überschrift", wenn: s => s.kopfAn !== false }, { t: "mehr", k: "kopf", wenn: s => s.kopfAn !== false, o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] }, { t: "an", k: "kopfLinie", l: "Trennlinie unter dem Kopf", standard: true, wenn: s => s.kopfAn !== false }], "pbk")}</section>
-      <section><h5>Seite</h5>${F([{ t: "farbe", k: "bg", l: "Blattfarbe", titel: "Blatt-Hintergrund", standard: "", standardLabel: "Ohne Farbe (Weiß)", vorschau: () => "#FFFFFF", kontrastGegen: "#16202B", namen: { "": "Weiß" } }, { t: "zahl", k: "rand", l: "Seitenrand (mm)", min: 6, max: 30, std: 14 }, { t: "an", k: "nummern", l: "Aufgaben nummerieren", standard: true }], "pbs")}
+      <section><h5>Seite</h5>${F([{ t: "farbe", k: "bg", l: "Blattfarbe", titel: "Blatt-Hintergrund", standard: "", standardLabel: "Ohne Farbe (Weiß)", vorschau: () => "#FFFFFF", kontrastGegen: "#16202B", namen: { "": "Weiß" } }, { t: "zahl", k: "rand", l: "Seitenrand (mm)", min: 6, max: 30, std: 14 }, { t: "an", k: "nummern", l: "Aufgaben nummerieren", standard: true }, { t: "an", k: "bqAus", l: "Bildquellen anzeigen", um: true }], "pbs")}
         <div class="ab-f"><label>Seitenzahlen</label><div class="ab-seg" data-sz>${[["", "Aus"], ["l", "Links"], ["m", "Mitte"], ["r", "Rechts"]].map(([v, n]) => `<button data-v="${v}" class="${(v ? s.seitenzahl && (s.szPos || "m") === v : !s.seitenzahl) ? "an" : ""}">${n}</button>`).join("")}</div></div></section>
       <section><h5>Abheften</h5>${F([{ t: "an", k: "loch", l: "Lochrand" }, ...(s.loch ? [{ t: "wahl", k: "lochSeite", l: "Lochung", o: [["links", "Links"], ["oben", "Oben"]], std: "links" }, { t: "zahl", k: "heft", l: "Breite (mm)", min: 18, max: 40, std: 25 }, { t: "an", k: "duplex", l: "Beidseitig drucken" }] : [])], "pbh")}</section></div>`;
   }, pop => { bindeFelder(pop, s, false); pop.onclick = e => {
@@ -2721,14 +2739,36 @@ function zeichne() {
         ${st.b.id === wahl && !geteilt && (st.r.zieh || anzahlFeld(st.b)) && !st.off ? `<span class="ab-oben" data-tip="${esc(hoeheTipp(st))}"></span>` : ""}
         ${st.b.id === wahl && !st.off && !geteilt ? wzHtml(st, seitlich) : ""}</div>`;
     }).join("")}
-    ${platzHtml(p)}
+    ${platzHtml(p)}${geteilt ? "" : quelleFehltHtml(p)}
     ${geteilt ? "" : symGriffe(p, L)}
     ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.sym ? "sym" : ""} ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
     </div></div>`; }).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${tn() && istHandy() ? "Unten auf „Baustein“ tippen, um Aufgaben hinzuzufügen." : istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
+  $$("[data-bqfehlt]", box).forEach(b => { b.onpointerdown = e => e.stopPropagation(); b.onclick = e => { e.stopPropagation(); const p = L.seiten.find(x => x.nr === +b.dataset.bqfehlt), da = new Set(); if (p) quellenErgaenzen(AB.bq.seite(doc, p).fehlt.filter(x => !da.has(x.src) && da.add(x.src))); }; });
   $$(".ab-fmt", box).forEach(b => { b.onpointerdown = e => e.stopPropagation(); b.onclick = e => { e.stopPropagation(); if (b.dataset.seiteweg != null) seiteLoeschen(+b.dataset.seiteweg); else seiteFormat(+b.dataset.fmtseite); }; });
   zonenEngen(box);
   inlinePos(); elPos(); mehrMarken(); a4Knopf(); linGriffe(); bibZiel();
   fmtZustand(); selbstVerdecktZeigen(); wzHalten();
+}
+/* „Quelle fehlt“ unten an der Seite: nur im Editor, nie im Druck. Ein Tipp fragt nach der Quelle. */
+function quelleFehltHtml(p) {
+  const n = new Set(AB.bq.seite(doc, p).fehlt.map(x => x.src)).size;
+  return n ? `<button type="button" class="ab-bqfehlt" data-bqfehlt="${p.nr}" data-tip="Quelle eintragen">${n === 1 ? "Quelle fehlt" : n + " Quellen fehlen"}</button>` : "";
+}
+async function quellenErgaenzen(liste) {
+  for (const { b, src } of liste) {
+    if (b.typ) { wahl = b.id; wahlFrei = null; } else { wahlFrei = b.id; wahl = null; }
+    zeichne(); zeigeEig(); $(b.typ ? `.ab-bs[data-id="${b.id}"]` : `[data-frei="${b.id}"]`)?.scrollIntoView({ block: "nearest" });
+    if (!await quelleAendern(b, [{ src, q: null }])) return false;
+  }
+  return true;
+}
+/* Vor Druck, PDF und Word: an fehlende Quellen erinnern. true = weiter */
+async function quellenPruefen(ja) {
+  if (geteilt) return true;
+  const l = AB.bq.fehlend(doc, layout(doc, { loes: false })), n = new Set(l.map(x => x.src)).size; if (!n) return true;
+  const w = await ABFrage.frage({ titel: n === 1 ? "Bei einem Bild fehlt die Quelle" : `Bei ${n} Bildern fehlt die Quelle`, text: "Du kannst sie jetzt eintragen oder ohne Angabe weitermachen.", ja, nein: "Eintragen" });
+  if (w === false) await quellenErgaenzen(l);
+  return w === true;
 }
 /* Klickflächen für Texte nur so breit wie der Text selbst (nicht über die ganze Zeile) */
 /* Klickflächen der Textfelder auf die Wörter verkleinern. Erst alles messen, dann alles setzen – abwechselnd lesen und
@@ -3859,7 +3899,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
       case "lang": if (f.rich) return `<div class="ab-f">${lab}${richFeld(f.k, wert, f.zeilen || 4, f.gen)}</div>`;
         return `<div class="ab-f">${lab}<textarea id="${id}" data-k="${f.k}" rows="${f.zeilen || 4}" ${f.gen ? "data-gen" : ""} ${f.platzhalter ? `placeholder="${esc(f.platzhalter)}"` : ""} spellcheck="false">${esc(wert ?? "")}</textarea></div>`;
       case "zahl": return zahlFeld(f, id, wert, lab);
-      case "an": return `<label class="ab-f ab-schalter"><input type="checkbox" data-k="${f.k}" ${f.gen ? "data-gen" : ""} ${(f.standard ? wert !== false : wert) ? "checked" : ""}><span></span><em>${esc(lt)}${lh ? `<small>${esc(lh)}</small>` : ""}</em></label>`;
+      case "an": return `<label class="ab-f ab-schalter"><input type="checkbox" data-k="${f.k}" ${f.um ? "data-um" : ""} ${f.gen ? "data-gen" : ""} ${(f.um ? !wert : f.standard ? wert !== false : wert) ? "checked" : ""}><span></span><em>${esc(lt)}${lh ? `<small>${esc(lh)}</small>` : ""}</em></label>`;
       case "wahl": {
         const akt = String(f.akt ? f.akt() : wert ?? f.std), lang = Math.max(...f.o.map(o => o[1].length));
         const breite = f.o.reduce((a, o) => a + o[1].length * 7 + 18, 0);
@@ -4976,7 +5016,8 @@ function bindeFelder(box, d, istBaustein) {
     ansichtZeigen(box, d);
   });
   $$("[data-p^='luecke:']", box).forEach(bt => bt.onpointerdown = bt.onmousedown = e => e.preventDefault());   // Markierung im Text behalten
-  $$("input[type=checkbox][data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.checked, false, true));
+  $$("input[type=checkbox][data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.hasAttribute("data-um") ? !el.checked : el.checked, false, true));
+  $$("[data-bqsrc]", box).forEach(bt => bt.onclick = () => { const f = quellenFelder(d).find(x => x.k === "bildquellen"), x = f?.srcs[+bt.dataset.bqsrc]; if (x) quelleAendern(d, [...f.gruppen.values()].find(g => g.includes(x))); });
   $$("select[data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.value, false, true));
   $$(".ab-lin[data-k]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; setze(seg, seg.dataset.k, bt.dataset.v, false, true); });
   $$(".ab-seg[data-k]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; setze(seg, seg.dataset.k, bt.dataset.v, false, true); });
@@ -5175,7 +5216,7 @@ function bindeFelder(box, d, istBaustein) {
     }
     else if (a === "stationenWahl") { const c = AB.sammlung(B.stationen.thema(d)); if (c) sammlungPopup({ ...c, gewaehlt: d.karten, ersetze: d }); }
     else if (a === "vqAlle") { merken(); let n = 0; for (const x of doc.bs) if (B[x.typ]?.anw !== undefined && (x.anw || "").trim()) { x.vq = true; const W = AB.vorleseWahl(d, doc.s); delete x.vqSpr; delete x.vqArt; x.vqModus = W.wahl; x.vqListe = [...W.liste]; n++; } AB.cacheLeeren?.(); geaendert(true); meldung(n === 1 ? "QR-Code an 1 Aufgabe" : `QR-Codes an ${n} Aufgaben`); }
-    else if (a === "freiZurueck") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); const b = { ...neuerBaustein("bild"), src: d.src, ratio: d.ratio, rahmen: d.rahmen }; doc.bs.push(b); wahlFrei = null; wahl = b.id; geaendert(true); }
+    else if (a === "freiZurueck") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); const b = { ...neuerBaustein("bild"), src: d.src, ratio: d.ratio, rahmen: d.rahmen, ...(d.bq ? { bq: d.bq } : {}), ...(d.herkunftAus ? { herkunftAus: true } : {}) }; doc.bs.push(b); wahlFrei = null; wahl = b.id; geaendert(true); }
     else if (a === "freiweg") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); wahlFrei = null; geaendert(true); }
     else if (a === "klasseAlle") { merken(); for (const b of doc.bs) { const kv = AB.klassenVorgabe?.(b.typ, doc.s.klasse, doc.s.hj); if (kv) { Object.assign(b, kv); B[b.typ].gen?.(b); } } geaendert(true); }
     else if (a === "lhKopie") {
@@ -5277,7 +5318,8 @@ function bildHochladen() {
           const png = f.type === "image/png" || f.type === "image/gif";
           if (!png) { g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); }
           g.drawImage(img, 0, 0, c.width, c.height);
-          ok({ src: c.toDataURL(png ? "image/png" : "image/jpeg", .88), ratio: c.height / c.width });
+          const src = c.toDataURL(png ? "image/png" : "image/jpeg", .88);
+          ABQuelle.frage({ src }).then(q => ok({ src, ratio: c.height / c.width, bq: q || undefined }));
         };
         img.onerror = () => ok(null); img.src = fr.result;
       };
@@ -5290,19 +5332,19 @@ function galerie(fertig, mitHochladen) {
   /* eigene (hochgeladene) Bilder aus allen gespeicherten Blättern */
   const eigene = () => {
     const out = [], gesehen = new Set();
-    const rein = (src, titel) => { if (src && src.startsWith("data:") && !gesehen.has(src)) { gesehen.add(src); out.push({ src, titel }); } };
+    const rein = (src, titel, bq) => { if (src && src.startsWith("data:") && !gesehen.has(src)) { gesehen.add(src); out.push({ src, titel, bq }); } };
     for (const dd of [doc, ...ABSpeicher.liste()]) {
       if (!dd) continue;
       const n = dd.name || "Arbeitsblatt";
-      for (const b of dd.bs || []) { rein(b.src, n); for (const x of b.bilder || []) rein(x?.src, n); }
-      for (const f of dd.frei || []) rein(f.src, n);
+      for (const b of dd.bs || []) { rein(b.src, n, b.bq); for (const x of b.bilder || []) rein(x?.src, n, x?.bq); }
+      for (const f of dd.frei || []) rein(f.src, n, f.bq);
     }
     return out;
   };
   Bildbrowser.oeffnen({
     eigene,
     hochladen: mitHochladen ? bildHochladen : null,
-    waehlen: async (b, hochgeladen) => fertig(hochgeladen ? b : { src: b.src, ratio: await bildMasse(b.src) }),
+    waehlen: async (b, hochgeladen) => fertig(hochgeladen ? b : { src: b.src, ratio: await bildMasse(b.src), bq: b.bq }),
   });
 }
 
@@ -5423,7 +5465,8 @@ function zurTafel(bausteinId) {
   } catch (e) { console.error(e); }
   location.hash = "#/klasse/blatt";
 }
-function drucken(art, seiten) {   // seiten: fertige Seiten von außen (z. B. mehrere Wochen aus dem Planer)
+async function drucken(art, seiten) {   // seiten: fertige Seiten von außen (z. B. mehrere Wochen aus dem Planer)
+  if (!seiten && !await quellenPruefen("Trotzdem drucken")) return;
   /* „Als PDF speichern“ im Druckdialog schlägt den Seitentitel als Dateinamen vor */
   const titel0 = document.title; document.title = seiten?.name || dateiname(doc, art);
   const { svgs, dims } = seiten || seitenFuer(art);
@@ -5441,6 +5484,7 @@ function drucken(art, seiten) {   // seiten: fertige Seiten von außen (z. B. me
 async function exportieren(wie, art, seiten) {
   if (wie === "word" && doc.s.papier === "a2" && !doc.s.mitskal) { meldung("Word kann höchstens 55,8 cm – A2 bitte als PDF"); return; }
   if (wie === "word" && doc.s.mitskal) { meldung("Mitskalierten Inhalt kann nur PDF oder Drucken"); return; }
+  if (!seiten && !await quellenPruefen("Trotzdem speichern")) return;
   const m = arbeitet(wie === "pdf" ? "PDF wird erstellt …" : "Word-Datei wird erstellt …");
   await new Promise(r => setTimeout(r, 30));
   try {
@@ -5667,6 +5711,11 @@ function ablageVonEvent(dt) {
   const bild = [...dt.items || []].find(i => i.kind === "file" && i.type.startsWith("image/"))?.getAsFile() || [...dt.files || []].find(f => f.type.startsWith("image/")) || null;
   return { text: dt.getData("text/plain") || "", html: dt.getData("text/html") || "", bild };
 }
+/* von einer Webseite kopiertes Bild: der Browser legt meist die Adresse des Bilds dazu */
+function ablageAdresse(html) {
+  if (!html) return ""; const s = new DOMParser().parseFromString(html, "text/html").querySelector("img[src]")?.getAttribute("src") || "";
+  return /^https?:\/\//i.test(s) && s.length < 2000 ? s : "";
+}
 async function ablageLesen() {
   const a = { text: "", html: "", bild: null };
   for (const it of await navigator.clipboard.read()) for (const t of it.types) {
@@ -5738,9 +5787,11 @@ async function ablageEinfuegen(a, o = {}) {
   } else if (art === "bild") {
     if (!a.bild) return meldung("Kein Bild in der Zwischenablage");
     let r; try { r = await ablageBild(a.bild); } catch (e) { console.error(e); return meldung("Bild lässt sich nicht einfügen"); }
-    const breite = ablageBreite(r.ratio, r.px);
-    if (ziel?.typ === "bild" && !ziel.src && !ziel.fest) { merken(); Object.assign(ziel, { src: r.src, ratio: r.ratio, breite }); geaendert(true); zeigeEig(); return; }
-    const b = neuerBaustein("bild"); Object.assign(b, { src: r.src, ratio: r.ratio, breite, align: "mitte" }); einfuegen(b, o.index); zeigeEig();
+    const breite = ablageBreite(r.ratio, r.px), blatt = doc.id;
+    const bq = await ABQuelle.frage({ src: r.src, u: ablageAdresse(a.html) }) || undefined;
+    if (doc?.id !== blatt) return;   // inzwischen ein anderes Blatt offen
+    if (ziel?.typ === "bild" && !ziel.src && !ziel.fest) { merken(); Object.assign(ziel, { src: r.src, ratio: r.ratio, breite, bq }); geaendert(true); zeigeEig(); return; }
+    const b = neuerBaustein("bild"); Object.assign(b, { src: r.src, ratio: r.ratio, breite, align: "mitte", bq }); einfuegen(b, o.index); zeigeEig();
   } else if (zwischen.length) bausteineEinfuegen(o.index);
   else meldung("Die Zwischenablage ist leer");
 }

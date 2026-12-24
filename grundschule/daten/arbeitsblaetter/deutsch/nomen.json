@@ -31,7 +31,12 @@
      "bmm": 0,
      "loesung": "",
      "typ": "bild",
-     "anw": ""
+     "anw": "",
+     "bq": {
+      "a": "buch",
+      "t": "Duden – Basiswissen Grundschule Deutsch, Zusatzmaterial",
+      "s": ""
+     }
     },
     {
      "zellen": [
@@ -167,7 +172,12 @@
      "bmm": 0,
      "loesung": "",
      "typ": "bild",
-     "anw": ""
+     "anw": "",
+     "bq": {
+      "a": "buch",
+      "t": "Duden – Basiswissen Grundschule Deutsch, Zusatzmaterial",
+      "s": ""
+     }
     },
     {
      "zellen": [
