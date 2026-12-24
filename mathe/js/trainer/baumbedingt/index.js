@@ -153,7 +153,7 @@ const ART = {
     if (stufe === 'leicht') {
       const { w, ab, nab, text } = haeufig(sz);
       return mitBaum(sz, w, [
-        zahl({ id: 'anz', titel: 'Häufigkeiten', frage: `In wie vielen Fällen tritt \\(${B}\\) ein, mit \\(${A}\\) und ohne \\(${A}\\)?`, felder: [{ label: `${A} \\cap ${B}:`, soll: ab }, { label: `${quer(A)} \\cap ${B}:`, soll: nab }], tol: 0.5, tipps: ['Zuerst die 10 000 Fälle auf die erste Stufe aufteilen.', `\\(10\\,000 \\cdot ${z(w.pA)}\\) Fälle mit \\(${A}\\). Davon der Anteil ${z(w.q1)}.`], falsch: [[[nab, ab], 'Die beiden Felder sind vertauscht.']], loesung: `\\(${A} \\cap ${B}\\): ${ab}, \\(${quer(A)} \\cap ${B}\\): ${nab}` }),
+        zahl({ id: 'anz', titel: 'Häufigkeiten', frage: `In wie vielen Fällen tritt \\(${B}\\) ein, mit \\(${A}\\) und ohne \\(${A}\\)?`, felder: [{ label: `${A} \\cap ${B}:`, soll: ab }, { label: `${quer(A)} \\cap ${B}:`, soll: nab }], tol: 0.5, tipps: ['Zuerst die 10 000 Fälle auf die erste Stufe aufteilen.', `\\(10\\,000 \\cdot ${z(w.pA)}\\) Fälle mit \\(${A}\\). Davon der Anteil \\(${z(w.q1)}\\).`], falsch: [[[nab, ab], 'Die beiden Felder sind vertauscht.']], loesung: `\\(${A} \\cap ${B}\\): ${ab}, \\(${quer(A)} \\cap ${B}\\): ${nab}` }),
         P({ id: 'anteil', titel: 'Anteil', frage: `Man weiß, dass ${sz.wennB}. Wie groß ist die Wahrscheinlichkeit, dass ${sz.dassA}? (vier Nachkommastellen)`, label: `P_{${B}}(${A}) \\approx`, soll: ab / (ab + nab), tipps: [`Nur die Fälle mit \\(${B}\\) zählen.`, `\\(\\dfrac{${ab}}{${ab} + ${nab}}\\)`], falsch: [[w.q1, 'Das ist die Umkehrung.'], [ab / 10000, 'Teile nur durch die Fälle, die zur Bedingung gehören.']], loesung: `\\(\\dfrac{${ab}}{${ab + nab}} ${gl(ab / (ab + nab))}\\)` }),
       ], text, ALLES);
     }

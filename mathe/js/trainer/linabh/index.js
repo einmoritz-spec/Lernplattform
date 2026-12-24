@@ -73,7 +73,7 @@ function drei(stufe) {
   const abh = stufe === 'schwer' || Math.random() < 0.5, t = c[2];
   if (!abh) c[2] += nichtNull(-3, 3);
   const zeile = (i) => gl([a[i], b[i]], ['r', 's'], c[i]);
-  const lgs = `\\(\\text{I: } ${zeile(0)}\\),\\quad \\(\\text{II: } ${zeile(1)}\\)`;
+  const lgs = `\\(\\text{I: } ${zeile(0)}\\), \\(\\text{II: } ${zeile(1)}\\)`;
   const rsSchritt = zahlSchritt({ id: 'rs', titel: 'Erste zwei Zeilen lösen', frage: 'Setze \\(r \\cdot \\vec{a} + s \\cdot \\vec{b} = \\vec{c}\\) an und löse die ersten beiden Zeilen.', felder: [{ label: 'r =', soll: r }, { label: 's =', soll: s }], tipps: [lgs, 'Eine Variable eliminieren (Additions- oder Einsetzungsverfahren).', `Um \\(s\\) zu eliminieren: Gleichung I mit \\(${k(b[1])}\\) und Gleichung II mit \\(${k(b[0])}\\) multiplizieren und dann voneinander subtrahieren (bei \\(0\\) als Faktor stattdessen direkt nach \\(r\\) auflösen).`], loesung: `\\(r = ${r},\\ s = ${s}\\)`, falsch: r !== s ? [{ werte: [s, r], hinweis: '\\(r\\) und \\(s\\) vertauscht: \\(r\\) gehört zu \\(\\vec{a}\\), \\(s\\) zu \\(\\vec{b}\\).' }] : [] });
   const ctex = stufe === 'schwer' ? [c[0], c[1], 't'] : c;
   const ziel = `\\vec{c} = \\begin{pmatrix} ${ctex.join(' \\\\ ')} \\end{pmatrix}`;
@@ -140,7 +140,7 @@ function drei3() {
   return mitRaum(folge({
     text: 'Untersuche, ob die drei Vektoren linear abhängig sind.', tex: [`\\vec{a} = ${vt(a)}`, `\\vec{b} = ${vt(b)}`, `\\vec{c} = ${vt(c)}`],
     schritte: [
-      zahlSchritt({ id: 'rs', titel: 'Erste zwei Zeilen lösen', frage: 'Setze \\(r \\cdot \\vec{a} + s \\cdot \\vec{b} = \\vec{c}\\) an und löse die ersten beiden Zeilen (Brüche sind möglich).', felder: [{ label: 'r =', soll: r }, { label: 's =', soll: s }], tipps: [`\\(\\text{I: } ${gl([a[0], b[0]], ['r', 's'], c[0])}\\),\\quad \\(\\text{II: } ${gl([a[1], b[1]], ['r', 's'], c[1])}\\)`, 'Eliminiere eine Unbekannte mit dem Additionsverfahren.'], loesung: `\\(r = ${dezTex(r)},\\ s = ${dezTex(s)}\\)` }),
+      zahlSchritt({ id: 'rs', titel: 'Erste zwei Zeilen lösen', frage: 'Setze \\(r \\cdot \\vec{a} + s \\cdot \\vec{b} = \\vec{c}\\) an und löse die ersten beiden Zeilen (Brüche sind möglich).', felder: [{ label: 'r =', soll: r }, { label: 's =', soll: s }], tipps: [`\\(\\text{I: } ${gl([a[0], b[0]], ['r', 's'], c[0])}\\), \\(\\text{II: } ${gl([a[1], b[1]], ['r', 's'], c[1])}\\)`, 'Eliminiere eine Unbekannte mit dem Additionsverfahren.'], loesung: `\\(r = ${dezTex(r)},\\ s = ${dezTex(s)}\\)` }),
       auswahlSchritt({ id: 'u', titel: 'Entscheidung', frage: 'Prüfe die dritte Zeile. Was folgt?', optionen: URTEIL, soll: abh ? 'ab' : 'un', tipps: ['Berechne \\(r \\cdot a_3 + s \\cdot b_3\\) und vergleiche mit \\(c_3\\).', `\\(${k(r)} \\cdot ${k(a[2])} + ${k(s)} \\cdot ${k(b[2])}\\) mit \\(c_3 = ${c[2]}\\) vergleichen.`], loesung: abh ? `\\(${dezTex(t)} = ${c[2]}\\): linear abhängig.` : `\\(${dezTex(t)} \\neq ${c[2]}\\): linear unabhängig.` }),
     ],
   }), [a, b, c], ['a', 'b', 'c']);

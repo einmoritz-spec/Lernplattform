@@ -78,7 +78,7 @@ function relativ(stufe) {
   let p;
   do { p = [5 * zufall(2, 8), 5 * zufall(2, 8), 5 * zufall(2, 8)]; p.push(100 - summe(p)); } while (p[3] < 5 || p.some((x) => (x * n) % 100));
   const f = zufall(0, 3), gezeigt = p.map((x, l) => (l === f ? '?' : x));
-  return folge({ text: `${c.was}: Von ${n} erfassten Werten sind nur die relativen Häufigkeiten (in %) bekannt, eine fehlt. ${LEGENDE}`, tex: tabelle(g, gezeigt, 'h in %'), schritte: [
+  return folge({ text: `${c.was}: Von ${n} erfassten Werten sind nur die relativen Häufigkeiten (in %) bekannt, eine fehlt. ${LEGENDE}`, tex: tabelle(g, gezeigt, 'h in \\%'), schritte: [
     S({ id: 'f', titel: 'Fehlende Klasse', frage: `Wie groß ist die relative Häufigkeit der Klasse ${klasse(g, f)}?`, felder: [proz('h =', p[f])], tipps: ['Alle relativen Häufigkeiten ergeben zusammen 100 %.'], loesung: `\\(100\\,\\% - (${p.filter((_, l) => l !== f).join(' + ')})\\,\\% = ${p[f]}\\,\\%\\)` }),
     S({ id: 'a', titel: 'Anzahlen', frage: 'Wie viele Werte liegen in jeder Klasse?', felder: p.map((x, l) => anz(`\\text{${g[l]}–${g[l + 1]}:}`, (x * n) / 100)), tipps: [`\\(h \\cdot ${n}\\) für jede Klasse.`], loesung: p.map((x, l) => `\\(${nz(x / 100)} \\cdot ${n} = ${(x * n) / 100}\\)`).join(', ') }),
     S({ id: 'm', titel: 'Mindestens', frage: `Wie viele Werte sind mindestens ${g[j]}?`, felder: [anz('\\text{Anzahl} =', (summe(p.slice(j)) * n) / 100)], tipps: [`Alle Klassen ab ${g[j]} zählen.`], loesung: `\\(${p.slice(j).map((x) => (x * n) / 100).join(' + ')} = ${(summe(p.slice(j)) * n) / 100}\\)` }),

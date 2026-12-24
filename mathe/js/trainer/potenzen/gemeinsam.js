@@ -14,7 +14,8 @@ export function zahlTeil({ titel, frage = '', einheit = '', tex, label = '=', so
       for (const f of falsch) if (Math.abs(v - f.wert) <= 0.006) return { ok: false, hinweis: f.hinweis };
       return { ok: false, hinweis: tipps[0] || 'Noch nicht richtig.' };
     },
-    tipps, loesung: `\\(${loesung ? (!frage && label === '=' && !loesung.includes(tex) ? `${tex} = ${loesung}` : loesung) : `${tex} ${runden ? '\\approx' : '='} ${runden ? dezTex(soll, 2) : dezTex(soll, 6)}`}\\)`,
+    // Lösungstexte mit eigenen Formeln (\( … \)) bleiben, wie sie sind; reines TeX wird gesetzt
+    tipps, loesung: loesung?.includes('\\(') ? loesung : `\\(${loesung ? (!frage && label === '=' && !loesung.includes(tex) ? `${tex} = ${loesung}` : loesung) : `${tex} ${runden ? '\\approx' : '='} ${runden ? dezTex(soll, 2) : dezTex(soll, 6)}`}\\)`,
   };
 }
 

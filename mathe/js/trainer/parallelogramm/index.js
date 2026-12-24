@@ -23,7 +23,7 @@ function parallelogramm(stufe) {
   }
   if (stufe === 'mittel') {
     const g = zufall(5, 12), h = zufall(3, 8), b = h + zufall(1, 3), fest = wahl([['ein Grundstück', 'm', 'Ein Zaun soll ringsum gesetzt werden.'], ['eine Glasscheibe', 'dm', 'Der Rand wird mit Dichtband beklebt.'], ['ein Blumenbeet', 'm', 'Das Beet bekommt ringsum eine Kante aus Steinen.']]);
-    const [was, e, satz] = fest, preis = wahl([3, 4, 5, 6]);
+    const [was, e, satz] = fest, preis = e === 'dm' ? wahl([1, 2]) : wahl([3, 4, 5, 6]);
     return folge({ text: `${was[0].toUpperCase()}${was.slice(1)} hat die Form eines Parallelogramms. ${satz}${paraBild(g, h, b, `${g} ${e}`, `${h} ${e}`, `${b} ${e}`)}`, schritte: [
       zahlSchritt({ id: 'a', titel: 'Flächeninhalt', frage: 'Wie groß ist die Fläche?', felder: [flaeche(g * h, e)], tipps: ['\\(A = g \\cdot h\\)'], loesung: `\\(A = ${g} \\cdot ${h} = ${g * h}\\ \\text{${e}}^2\\)`, falsch: [{ werte: [g * b], hinweis: 'Nimm die Höhe, nicht die schräge Seite.' }] }),
       zahlSchritt({ id: 'u', titel: 'Kosten für den Rand', frage: `1 ${e} Rand kostet ${preis} €. Was kostet der ganze Rand?`, felder: [{ label: '\\text{Kosten} =', soll: 2 * (g + b) * preis, nach: '\\text{ €}' }], tipps: ['Berechne zuerst den Umfang.'], loesung: `\\(u = 2 \\cdot (${g} + ${b}) = ${2 * (g + b)}\\ \\text{${e}},\\ ${2 * (g + b)} \\cdot ${preis} = ${2 * (g + b) * preis}\\ \\text{€}\\)` }),

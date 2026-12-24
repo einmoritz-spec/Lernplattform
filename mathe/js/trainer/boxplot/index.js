@@ -96,7 +96,7 @@ function kennwerte(stufe) {
   if (stufe === 'schwer') {
     const d = daten(sz, 16), K = kennzahlen(d);
     const nach = [...d, sz.max + zufall(4, 9)], K2 = kennzahlen(nach);
-    return mitGrafik(sz.text, d, ['median', 'quartile', 'neu'], { neu: () => S({ id: 'neu', titel: 'Ein Wert kommt dazu', frage: `Zusätzlich wird der Wert ${nach[16]} gemessen. Wie heißen jetzt Median und oberes Quartil?`, felder: [{ label: '\\tilde{x} =', soll: K2.q2 }, { label: 'q_3 =', soll: K2.q3 }], tipps: ['Jetzt sind es 17 Werte. Der neue Wert steht ganz rechts.', 'Der Median ist nun der 9. Wert. Die obere Hälfte sind der 10. bis 17. Wert.'], loesung: `\\(\\tilde{x} = ${z(K2.q2)}\\) (vorher ${nz(K.q2)}), \\(q_3 = ${z(K2.q3)}\\) (vorher ${nz(K.q3)})` }) });
+    return mitGrafik(sz.text, d, ['median', 'quartile', 'neu'], { neu: () => S({ id: 'neu', titel: 'Ein Wert kommt dazu', frage: `Zusätzlich wird der Wert ${nach[16]} gemessen. Wie heißen jetzt Median und oberes Quartil?`, felder: [{ label: '\\tilde{x} =', soll: K2.q2 }, { label: 'q_3 =', soll: K2.q3 }], tipps: ['Jetzt sind es 17 Werte. Der neue Wert steht ganz rechts.', 'Der Median ist nun der 9. Wert. Die obere Hälfte sind der 10. bis 17. Wert.'], loesung: `\\(\\tilde{x} = ${z(K2.q2)}\\) (vorher \\(${nz(K.q2)}\\)), \\(q_3 = ${z(K2.q3)}\\) (vorher \\(${nz(K.q3)}\\))` }) });
   }
   return mitGrafik(sz.text, daten(sz, stufe === 'leicht' ? wahl([7, 11]) : wahl([10, 12, 14])), ['minmax', 'median', 'quartile']);
 }
@@ -107,7 +107,7 @@ function streuung(stufe) {
   if (stufe === 'mittel') return mitGrafik(sz.text, daten(sz, wahl([10, 12, 13])), ['minmax', 'median', 'quartile', 'streu']);
   let d, K, K2, aus;
   do { d = daten(sz, 11); K = kennzahlen(d); aus = K.mx + zufall(10, 20); K2 = kennzahlen([...d, aus]); } while (K.q3 === K.q1);
-  return mitGrafik(sz.text, d, ['quartile', 'streu', 'aus'], { aus: () => S({ id: 'aus', titel: 'Mit Ausreißer', frage: `Nun kommt der Wert ${aus} hinzu. Wie groß sind jetzt Spannweite und Quartilsabstand?`, felder: [{ label: 'w =', soll: K2.mx - K2.mn }, { label: 'q_3 - q_1 =', soll: K2.q3 - K2.q1 }], tipps: ['Es sind jetzt 12 Werte, also zwei Hälften zu je 6.', 'Die Quartile sind jeweils der Mittelwert aus dem 3. und 4. Wert einer Hälfte.'], loesung: `\\(w = ${K2.mx} - ${K2.mn} = ${K2.mx - K2.mn}\\), \\(q_3 - q_1 = ${z(K2.q3 - K2.q1)}\\). Die Spannweite wächst viel stärker als der Quartilsabstand (vorher ${nz(K.q3 - K.q1)}).` }) });
+  return mitGrafik(sz.text, d, ['quartile', 'streu', 'aus'], { aus: () => S({ id: 'aus', titel: 'Mit Ausreißer', frage: `Nun kommt der Wert ${aus} hinzu. Wie groß sind jetzt Spannweite und Quartilsabstand?`, felder: [{ label: 'w =', soll: K2.mx - K2.mn }, { label: 'q_3 - q_1 =', soll: K2.q3 - K2.q1 }], tipps: ['Es sind jetzt 12 Werte, also zwei Hälften zu je 6.', 'Die Quartile sind jeweils der Mittelwert aus dem 3. und 4. Wert einer Hälfte.'], loesung: `\\(w = ${K2.mx} - ${K2.mn} = ${K2.mx - K2.mn}\\), \\(q_3 - q_1 = ${z(K2.q3 - K2.q1)}\\). Die Spannweite wächst viel stärker als der Quartilsabstand (vorher \\(${nz(K.q3 - K.q1)}\\)).` }) });
 }
 
 function mittelArt(stufe) {

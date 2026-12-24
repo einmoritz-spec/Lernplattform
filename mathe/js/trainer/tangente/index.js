@@ -55,7 +55,7 @@ function aufbau({ p, x0, m, y0 }, stufe, art, extra) {
   const S = {
     y0: () => ({
       id: 'y0', titel: 'Berührpunkt',
-      frage: `Berechne den Punkt auf dem Graphen an der Stelle \\(x_0 = ${T(x0)}\\).`,
+      frage: `Berechne den Punkt auf dem Graphen an der Stelle \\(x_0 = ${T(x0)}\\).${reihe.includes('normale') ? ' Bestimme dort auch die Normale.' : ''}${reihe.includes('xs') ? ' Berechne außerdem, wo die Tangente die x-Achse schneidet.' : ''}`,
       eingabe: { art: 'felder', felder: [{ name: 'y', label: `f(${T(x0)}) =` }] },
       pruefe: (w) => {
         if (zahlGleich(w.y, y0.wert)) return { ok: true };
@@ -179,7 +179,7 @@ function aufbau({ p, x0, m, y0 }, stufe, art, extra) {
 
   if (extra) Object.assign(S, extra.schritte(S));
   return {
-    text: extra?.text ?? `Bestimme die Tangente an den Graphen von \\(f\\) an der Stelle \\(x_0 = ${T(x0)}\\).`,
+    text: extra?.text ?? `Bestimme die Tangente an den Graphen von \\(f\\) an der Stelle \\(x_0 = ${T(x0)}\\).${reihe.includes('normale') ? ' Bestimme dort auch die Normale.' : ''}${reihe.includes('xs') ? ' Berechne außerdem, wo die Tangente die \\(x\\)-Achse schneidet.' : ''}`,
     tex: `f(x) = ${fTex}`,
     werte: { p, x0, y0, m, n, mN, nN, xT, d, antworten: extra?.antworten },
     grafik: { ...bild(), mitte: extra?.mitte ?? { x: x0.wert, y: y0.wert }, einheiten: { x: 12, y: 10 } },

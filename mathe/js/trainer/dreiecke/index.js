@@ -192,7 +192,7 @@ function umfang(stufe) {
   return folge({ text: `In einem gleichschenkligen Dreieck ist jeder Schenkel \\(${d}\\) cm länger als die Basis. Der Umfang ist \\(${u}\\) cm.`, schritte: [
     zahlSchritt({ id: 'c', titel: 'Basis', frage: 'Wie lang ist die Basis \\(c\\)?', felder: [{ label: 'c =', soll: c, nach: '\\text{ cm}' }], tipps: ['Schreibe den Schenkel als c + etwas.', `u = c + (c + ${d}) + (c + ${d})`], loesung: `\\(3c + ${2 * d} = ${u}\\), also \\(c = (${u} - ${2 * d}) : 3 = ${c}\\) cm` }),
     zahlSchritt({ id: 's', titel: 'Schenkel', frage: 'Wie lang ist ein Schenkel?', felder: [{ label: 's =', soll: s, nach: '\\text{ cm}' }], tipps: ['Addiere den Unterschied zur Basis.'], loesung: `\\(s = ${c} + ${d} = ${s}\\) cm` }),
-    zahlSchritt({ id: 'g', titel: 'Gleichseitig', frage: `Ein gleichseitiges Dreieck hat den Umfang \\(${gleich}\\) cm. Wie lang ist eine Seite?`, felder: [{ label: 'a =', soll: gleich / 3, nach: '\\text{ cm}' }], tipps: ['Alle drei Seiten sind gleich lang.'], loesung: `\\(a = ${gleich} : 3 = ${gleich / 3}\\) cm` }),
+    zahlSchritt({ id: 'g', titel: 'Gleichseitig', frage: `Zum Vergleich: Ein anderes, gleichseitiges Dreieck hat den Umfang \\(${gleich}\\) cm. Wie lang ist eine Seite?`, felder: [{ label: 'a =', soll: gleich / 3, nach: '\\text{ cm}' }], tipps: ['Alle drei Seiten sind gleich lang.'], loesung: `\\(a = ${gleich} : 3 = ${gleich / 3}\\) cm` }),
   ] });
 }
 

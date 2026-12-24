@@ -528,7 +528,8 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
     const i = grafik.inhalt || {};
     const leer = !aufgabe.grafik || ['funktionen', 'punkte', 'kreuze', 'flaechen', 'polygone', 'texte', 'boegen'].every((k) => !i[k]?.length);
     const vorher = fl.classList.contains('ohne-grafik');
-    const jetzt = leer && !aufgabe.raum && !aufgabe.balken;
+    const leereBalken = aufgabe.balken && !(balken?.daten || aufgabe.balken).werte?.some((w) => w);
+    const jetzt = leer && !aufgabe.raum && (!aufgabe.balken || leereBalken);
     fl.classList.toggle('ohne-grafik', jetzt);
     if (vorher && !jetzt) requestAnimationFrame(() => window.dispatchEvent(new Event('resize')));
   };
